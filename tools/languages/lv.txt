@@ -1,0 +1,336 @@
+1|Izmēģinājuma versija. Iebūvētie MI sniedz treniņa atbildes. MI ar tavu paša atslēgu ir īsti, un tas uzņēmums var no tevis iekasēt maksu.
+2|Treniņa kods: {code}
+3|Valoda
+4|Kā šajā ierīcē
+5|Gaišs vai tumšs
+6|Gandrīz gatavs. Sapulcinām tavus MI.
+7|Mēģināt vēlreiz
+8|Atpakaļ
+9|Turpināt
+10|CollabRater tavā valstī vēl nav pieejams.
+11|Tavi MI strādā kopā
+12|Izveido kontu vienreiz un lieto to visās ierīcēs.
+13|Izveidot kontu
+14|Man jau ir konts
+15|Kad tu esi dzimis?
+16|CollabRater ir paredzēts pieaugušajiem no 18 gadu vecuma. Tavu dzimšanas datumu nesaglabājam.
+17|Mēnesis
+18|Gads
+19|Pirms sāc
+20|CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, ziņas var izskatīt cilvēks, un mēs varam ziņot par tām policijai vai citai iestādei. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.
+21|CollabRater ir pakalpojuma sniedzējs, nevis MI uzņēmums. Mēs neprasām maksu par MI modeļiem, un katrs MI uzņēmums nosaka savus ierobežojumus.
+22|Piekrītu
+23|Kāda ir tava e-pasta adrese?
+24|Nosūtīsim tev 6 ciparu kodu. Paroles nav.
+25|E-pasts
+26|Nosūtīt man kodu
+27|Pārbaudi e-pastu
+28|Ievadi kodu, ko nosūtījām uz {email}. Tas der 10 minūtes.
+29|Kods
+30|Pieteikties
+31|Izmantot citu e-pastu vai nosūtīt jaunu kodu
+32|Tu esi sarakstā
+33|Katru dienu ielaižam noteiktu skaitu jaunu cilvēku. Uzrakstīsim, kad pienāks tava kārta.
+34|Mums jāpārbauda tava reģistrācija
+35|Dažas ziņas par tavu valsti nesakrita. Tās izskatīs cilvēks.
+36|Tavs konts
+37|Pieteicies kā {email}
+38|Plāns: bezmaksas. 6 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.
+39|Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām.
+40|Ierīces, kurās esi pieteicies
+41|Šī ierīce
+42|Izrakstīties
+43|Izrakstīties visur
+44|Dzēst manu kontu
+45|Vai dzēst kontu? To nevar atsaukt.
+46|Atcelt
+47|Tavs konts ir dzēsts
+48|Vēl viens solis: atver veikalu, kurā maksāji, un atcel tur abonementu, citādi tas var turpināt iekasēt maksu.
+49|CollabRater ir paredzēts pieaugušajiem no 18 gadu vecuma. Pašlaik tu nevari reģistrēties.
+50|Pārbaudi savu dzimšanas mēnesi un gadu.
+51|Šī adrese neizskatās pareiza. Pārbaudi to un mēģini vēlreiz.
+52|Kods ir nepareizs vai beidzies. Mēģini vēlreiz vai nosūti jaunu.
+53|Pagaidi {minutes} min un mēģini vēlreiz.
+54|Šodien vairs nevaram nosūtīt kodus. Mēģini rīt.
+55|Nav savienojuma ar CollabRater. Pārbaudi interneta savienojumu.
+56|Mūsu pusē radās kļūda. Mēģini vēlreiz.
+57|Pieskaries šeit, lai atvērtu testa rīkus.
+58|Pieņemt
+59|Reklāma
+60|Paldies. Mēs apskatīsim šo reklāmu.
+61|Pievienot failu
+62|Pievienot failu, līdz 10 MB
+63|Pievienot atslēgu
+64|Pievienot savu atslēgu
+65|Pievienot plānam
+66|Papildu
+67|MI komanda
+68|Valoda, kurā atbild MI
+69|Apstiprināt
+70|Apstiprināts. Tas ir plānā.
+71|Mainīt MI, kad viens ir izsmelts
+72|Maksas plānā darbu pārņem cits iebūvētais MI. Lietotne pasaka, kurš.
+73|Automātiski
+74|Dublēt
+75|Izvēlies vismaz 8 zīmju paroli. Pazaudētu paroli nevar atgūt. Tavas MI atslēgas nav dublējumā.
+76|Lieli faili ar savu atslēgu maksā vairāk.
+77|Šis konts ir bloķēts
+78|CollabRater ir paredzēts pieaugušajiem no 18 gadu vecuma, un šis konts, iespējams, pieder kādam jaunākam. Ja esi pieaudzis, apstiprini to e-pastā un vienreiz samaksā 50 centus ar karti, lai to atbloķētu. Ja esi briesmās, zvani uz vietējo ārkārtas numuru.
+79|Atbloķēt manu kontu
+80|Vari atcelt jebkurā laikā veikalā, kurā maksāji. Maksas plāns paliek līdz mēneša beigām.
+81|Čats
+82|Šis čats: apmēram {amount}
+83|Čata iespējas
+84|Pārbaudīt apgalvojumus
+85|Pārbauda…
+86|Izvēlies savus MI
+87|Izvēlies uzdevumu
+88|Aizvērt
+89|Koda pārskatīšana
+90|Apvienot vienā atbildē
+91|Kopīga atbilde
+92|Nokopēts
+93|Kopēt
+94|Aplēses bez nodokļiem pēc cenām, kas pārbaudītas 2026. gada 24. decembrī. Noteicošais ir MI uzņēmuma rēķins.
+95|Šomēnes: apmēram {amount}
+96|Radošums (daži modeļi to ignorē vai noraida)
+97|Tu esi svarīgs, un tev nav jātiek ar to galā vienam. {name}: {number}. Tūlītējās briesmās zvani {emergency}.
+98|Tu esi svarīgs, un tev nav jātiek ar to galā vienam. Zemāk atrodi palīdzības tālruni savā valstī. Tūlītējās briesmās zvani uz vietējo ārkārtas numuru.
+99|Saglabāto darbu neizdevās atvērt, tāpēc sāc no jauna. Vecais fails ir nolikts malā, nevis dzēsts.
+100|Tumšs
+101|Dzēst
+102|Dzēst visus čatus
+103|Vai dzēst šo čatu? To nevar atsaukt.
+104|Vai dzēst visus čatus šajā ierīcē? To nevar atsaukt.
+105|Vai dzēst šo dokumentu? To nevar atsaukt.
+106|Vai dzēst šo projektu un tā failus? Čati un dokumenti paliek.
+107|Sarunas iestatījumi
+108|Dokumenta iespējas
+109|Atskaņot skaņu, kad atbilde gatava
+110|Šodien jāmaksā: $0. Karte nav vajadzīga.
+111|Šodien jāmaksā: {price} un iespējamais nodoklis. Atjaunojas katru mēnesi par to pašu cenu, līdz atcel. Veikals parāda precīzu summu pirms maksājuma.
+112|Labot
+113|Redaktors
+114|Ja kāds ir briesmās, zvani {number}.
+115|Ja kāds ir briesmās, zvani uz vietējo ārkārtas numuru.
+116|Ātri
+117|Šajā datorā ir mazāk par trim balsīm, tāpēc MI var lietot vienu dažādos augstumos. Balsis var pievienot Windows iestatījumos sadaļā Laiks un valoda, Runa.
+118|Failu neizdevās nolasīt. Tas var būt bojāts vai bloķēts.
+119|Fails pārsniedz 10 MB ierobežojumu.
+120|CollabRater nevar nolasīt šāda veida failu.
+121|Faili
+122|Brīdinājumi un ierobežojumi
+123|Bezmaksas
+124|Kas tev ir bez maksas
+125|6 stundas nedēļā
+126|Ierobežotie bezmaksas MI
+127|Iebūvēti, bez atslēgas un kartes. Tajā dienā tie var tikt izsmelti.
+128|20 ziņas dienā
+129|No šī datora
+130|programmēšanai
+131|Labi der: {what}
+132|vispārējai lietošanai
+133|valodām
+134|matemātikai
+135|izpētei
+136|rakstīšanai
+137|Skarbi
+138|Noklausīties visu čatu
+139|Augsts
+140|Esi izmantojis šīs nedēļas 6 bezmaksas stundas. Tās atsāksies {day}. Čatus un plānus joprojām vari lasīt.
+141|Ignorēt
+142|Uzlabot manu tekstu
+143|Rakstīšanas palīgam vajag MI. Pievieno savu atslēgu, lai to lietotu. Pats redaktors darbojas arī bez tā.
+144|Pastāvīgi norādījumi katram čatam
+145|{name} pie tā strādā
+146|Aizslēgt manas atslēgas ar paroli
+147|To ievadīsi vienreiz katru reizi, atverot lietotni. Pazaudētu paroli nevar atgūt, bet atslēgas vari pievienot no jauna.
+148|Par savas atslēgas lietošanu maksā tieši MI uzņēmumam. CollabRater šīs maksas neiekļauj un nekontrolē.
+149|1. Atver uzņēmuma atslēgu lapu un piesakies tur.\n2. Izveido jaunu atslēgu un nokopē to.\n3. Ielīmē to zemāk.\nTāds abonements kā ChatGPT Plus neietver atslēgu.
+150|Atslēga darbojas un ir saglabāta.
+151|Ar atslēgu CollabRater lieto tavu paša kontu MI uzņēmumā. Tā paliek aizslēgta šajā ierīcē un nekad nenonāk CollabRater.
+152|Atslēgas un izmaksas
+153|Slēpt lamuvārdus
+154|Liels
+155|Galvenais MI
+156|Šodien atlikušas {messages} no 20 ziņām, šonedēļ {hours} h {minutes} min
+157|Gaišs
+158|Klausīties
+159|ChatGPT, Claude, Gemini un Perplexity vajag tavu paša atslēgu.
+160|{price} mēnesī: bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām. MI ir atsevišķi.
+161|Vēl nav atslēgas? Sāc ar ierobežotajiem bezmaksas MI.
+162|Gara
+163|Izskats
+164|Zems
+165|Norādīt tekstu, kas var šķist mašīnas rakstīts
+166|Tas ir ieteikums, un šādas pārbaudes bieži kļūdās.
+167|Iecelt par galveno
+168|Garākā atbilde, tokenos
+169|Vidējs
+170|Esi izmantojis šodienas 20 ziņas ar ierobežotajiem bezmaksas MI. Tā ir paša CollabRater robeža, un tā atjaunojas pusnaktī. Ar savu atslēgu vari turpināt.
+171|Maigi
+172|Modelis
+173|Cik maksāja šis mēnesis
+174|Pārvietot uz projektu
+175|Es tā rakstu
+176|Jauns čats
+177|Jauns dokuments
+178|Jauns projekts
+179|Bez 20 ziņu dienas robežas
+180|Bez projekta
+181|Bez laika ierobežojuma
+182|Šajā datorā nav balsu, ko lietotne varētu izmantot.
+183|Nav
+184|Parasts
+185|Nav ko labot.
+186|Atvērt {company} atslēgu lapu
+187|Maksas MI ar tavu paša atslēgu
+188|Tu maksā tieši MI uzņēmumam.
+189|Maksas plāns: bez laika ierobežojuma
+190|Izmanto vismaz 8 zīmes.
+191|Ielīmē savu atslēgu
+192|CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, galvenais MI runā grupas vārdā, un tavas apstiprinātās izmaiņas nonāk vienā kopīgā plānā.
+193|Izvēlies līdz trim jebkurā salikumā. Jebkurš var būt galvenais MI, kas atbild grupas vārdā.
+194|Izvēlies plānu, lai redzētu, cik maksātu šodien.
+195|Pievienot plānam
+196|Viens plāns šim čatam. MI var ieteikt izmaiņas, bet nekas tajā nenonāk bez tava apstiprinājuma.
+197|Mainīt {n}. punktu
+198|Plāns ir tukšs.
+199|Noņemt {n}. punktu
+200|Plāni
+201|Treniņš: tev ir bezmaksas plāns.
+202|Treniņš: tev ir maksas plāns. Nekas netika iekasēts.
+203|Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumu ierobežojumi un maksas joprojām ir spēkā.
+204|{price} mēnesī
+205|Šim modelim mums nav cenas, tāpēc tā izmaksas šeit neskaita.
+206|Privātums un dati
+207|Čati, dokumenti un atslēgas paliek aizslēgti šajā ierīcē. Ziņas iebūvētam MI iet caur mūsu pakalpojumu un netiek glabātas. Katrs MI, ko lieto, saņem čatu un ievēro savu privātuma politiku.
+208|{ai} ziņo, ka tavā kontā tur vairs nav līdzekļu. Papildini to viņu vietnē.
+209|{ai} to noraidīja. Ierobežojums ir šī uzņēmuma, nevis CollabRater. Vari izmēģināt citu MI.
+210|{ai} nevar nolasīt šo failu.
+211|{ai} nepieņēma šo atslēgu. Pārbaudi to vai izveido jaunu.
+212|Šo robežu nosaka {ai}, nevis CollabRater. Mēģini vēlāk vai izmanto citu MI.
+213|{ai} šajā versijā vēl nav pieejams. Vari lietot savu atslēgu.
+214|{ai} nav sasniedzams. Pārbaudi interneta savienojumu. Pārējie turpina.
+215|{ai} šoreiz nevarēja atbildēt. Pārējie turpina.
+216|Projekti
+217|Turi viena darba čatus, dokumentus un failus kopā.
+218|Automātiski lasīt atbildes balsī
+219|Reālistiski
+220|Noraidīt
+221|Noraidīts. Tā nav plānā.
+222|Noņemt
+223|Noņemt reklāmas
+224|Noņemt šo atslēgu
+225|Vairs neslēgt manas atslēgas
+226|Pārdēvēt
+227|Atbilžu garums
+228|Ziņot par kontu
+229|Ziņot par šo reklāmu
+230|Ja domā, ka konts pieder kādam, kurš jaunāks par 18 gadiem, ievadi tā e-pastu. Katru ziņojumu izskata cilvēks.
+231|Treniņš: nekas netika nosūtīts.
+232|Paldies. To izskatīs cilvēks.
+233|Atjaunot
+234|Neizdevās atvērt. Pārbaudi paroli un failu. Nekas netika mainīts.
+235|Ievadi dublējuma paroli. No šīs ierīces nekas netiek noņemts.
+236|Atgūts: {count}
+237|Pārskatīt šo kodu
+238|Papildu kārtas starp MI
+239|0 · Atbild galvenais MI
+240|Reklāmas
+241|Lietot savas MI atslēgas
+242|Ierobežotie bezmaksas MI
+243|Līdz trim MI vienā čatā
+244|Aktīvais čata laiks
+245|Drošība
+246|Drošības pārbaude netika pabeigta, tāpēc nekas netika nosūtīts. Mēģini vēlreiz.
+247|Tā pati, kurā rakstu
+248|Reklāmas paraugs · tavs vietējais velosipēdu veikals
+249|Saglabāt
+250|Fails netika saglabāts.
+251|Saglabāt kā PDF
+252|Saglabāt kā Word
+253|Saglabāts
+254|Saglabātā atslēga: {key}
+255|Meklēt čatos
+256|Sūtīt
+257|Sūtīt uz čatu
+258|Iestatījumi
+259|Kopīgais plāns
+260|Īsa
+261|Saīsnes: Ctrl+N jauns čats, Ctrl+F meklēt, Enter sūtīt, Shift+Enter jauna rinda, Esc apturēt.
+262|Lēni
+263|Izrunā savu ziņu
+264|Lasīšanas ātrums
+265|Tavas atslēgas šomēnes maksājušas apmēram {amount}.
+266|Sāc rakstīt
+267|Apturēt
+268|Apturēt balsis
+269|Tas netika nosūtīts. CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Ja raksti stāstu, vari lūgt ainu bez īstiem norādījumiem.
+270|Tas netika nosūtīts, jo pārkāpj mūsu noteikumu pret naidu. Izlaid šo daļu. Ja tas atkārtosies, tavu kontu var apturēt. Raksti mums, ja domā, ka tā ir kļūda.
+271|Maksāšana vēl nav pieejama. No tevis nekas nav iekasēts.
+272|Ieteikt galveno MI šim:
+273|{name} tagad ir galvenais MI. Vari to mainīt.
+274|{old} sasniedza robežu, tāpēc darbu pārņēma {next}. Šis čats tagad iet uz {next}.
+275|Pagaidu
+276|Pagaidu čats
+277|Šis čats netiek saglabāts. Tas pazūd, kad aizver lietotni.
+278|Likt galvenajam MI sasniegt robežu
+279|Izmēģināt un saglabāt
+280|Iztērēt šīs nedēļas stundas
+281|Iztērēt šodienas ziņas
+282|{name} tagad teiks, ka ir sasniedzis robežu.
+283|Kur atrodas lietotājs
+284|Atiestatīt visas robežas
+285|Testa rīki
+286|Tie ir tikai izmēģinājuma versijā. Tie parāda, ko redzēs klienti.
+287|Lai izmēģinātu drošības ekrānus, nosūti vienu no šīm ziņām: test crisis, test hate, test threat, test under 18.
+288|Izmēģina…
+289|Čata teksta lielums
+290|Uz redaktoru
+291|Visiem
+292|Kam: {name}
+293|Pat ja tev MI uzņēmumā ir neierobežots plāns, šis uzņēmums var ierobežot, aizkavēt vai bloķēt ziņas. Ja tavas ziņas vai atbildes nenonāk galā MI uzņēmuma pakalpojuma dēļ, CollabRater nav atbildīgs.
+294|Atslēgt
+295|Ievadi atslēgu paroli
+296|Bez nosaukuma
+297|Izmanto tastatūras mikrofonu. Tavi vārdi parādīsies ziņas lodziņā.
+298|Ļoti liels
+299|Skatīt plānus
+300|Vardarbība stāstos
+301|Tavi vārdi, ko redaktors neaiztiek
+302|Balss
+303|Windows pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Microsoft. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt.
+304|Gaida tavu apstiprinājumu
+305|Brīdināt mani pie
+306|Sargs
+307|Meklē apšaubāmus apgalvojumus. Brīdinājumi nav pierādījums, un katra pārbaude tērē papildu ziņas.
+308|Meklēšana tīmeklī ieslēgta jaunos čatos
+309|Meklēšana tīmeklī
+310|MI ar tavu paša atslēgu. Var maksāt vairāk.
+311|Pie kā tiem jāstrādā?
+312|Pie kā tas strādā (nav obligāti)
+313|Teksta redaktors
+314|Parole nederēja.
+315|Jā
+316|Tu
+317|Par katru izlem tu.
+318|Tavi čati
+319|Tava ziņa
+320|Šī atbilde noņemta, jo pārkāpj mūsu drošības noteikumus. Pārējie turpina.
+321|Gemini Flash ir bez maksas, jo Google var izmantot tavas ziņas savu produktu uzlabošanai, un tur tās var lasīt cilvēki. Nesūti neko privātu.
+322|Radīsim kaut ko kopā
+323|CollabRater startē… {seconds} s
+324|Tavs e-pasts ir apstiprināts. Ja esi pieaudzis, vienreiz samaksā 50 centus ar karti, tad atgriezies un vēlreiz pieskaries pogai.
+325|Šo kontu bloķēja cilvēks, tāpēc tas jāizskata cilvēkam.
+326|E-pastu neizdevās nosūtīt. Mēģini vēlreiz pēc minūtes.
+327|Ierobežotie bezmaksas MI ir sasnieguši to uzturētāju robežu. Mēģini vēlāk vai izmanto savu atslēgu.
+328|Ierobežotie bezmaksas MI vēl nav pieejami. Vari lietot savu atslēgu.
+329|Pagaidām esi izmantojis visu, kas tev ir bez maksas. Vari lietot savu atslēgu vai apskatīt plānus.
+330|Dokumentu fonts
+1001|Tavs CollabRater kods
+1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
+1003|Pieteikšanās CollabRater
+1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
+1005|Tavs CollabRater konts ir gatavs
+1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.

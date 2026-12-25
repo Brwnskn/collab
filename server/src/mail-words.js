@@ -1,5 +1,13 @@
 // Made by tools/make_languages.py. Change tools/languages instead.
 export const mailWords = {
+ "ar": [
+  "رمز CollabRater الخاص بك",
+  "رمز CollabRater الخاص بك هو {code}\n\nيعمل لمدة {minutes} دقائق. لا تشاركه مع أحد.\n\nإذا لم تطلب هذا الرمز فتجاهل هذه الرسالة.",
+  "تسجيل الدخول إلى CollabRater",
+  "حاول شخص تسجيل الدخول إلى CollabRater بهذا البريد، لكن لا حساب له بعد.\n\nإذا كنت أنت، فافتح التطبيق واختر إنشاء حساب. وإلا فتجاهل هذه الرسالة.",
+  "حسابك في CollabRater جاهز",
+  "حان دورك. افتح CollabRater وسجل الدخول بهذا البريد."
+ ],
  "bg": [
   "Твоят код за CollabRater",
   "Твоят код за CollabRater е {code}\n\nВалиден е {minutes} минути. Не го споделяй с никого.\n\nАко не си поискал този код, не обръщай внимание на имейла.",
@@ -64,6 +72,14 @@ export const mailWords = {
   "Ton compte CollabRater est prêt",
   "C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse."
  ],
+ "ga": [
+  "Do chód CollabRater",
+  "Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.",
+  "Síniú isteach i CollabRater",
+  "Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.",
+  "Tá do chuntas CollabRater réidh",
+  "Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo."
+ ],
  "hr": [
   "Tvoj kod za CollabRater",
   "Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.",
@@ -87,6 +103,30 @@ export const mailWords = {
   "Qualcuno ha provato ad accedere a CollabRater con questa email, ma non ha ancora un account.\n\nSe eri tu, apri l’app e scegli Crea account. Altrimenti ignora questa email.",
   "Il tuo account CollabRater è pronto",
   "È il tuo turno. Apri CollabRater e accedi con questa email."
+ ],
+ "lt": [
+  "Tavo CollabRater kodas",
+  "Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.",
+  "Prisijungimas prie CollabRater",
+  "Kažkas bandė prisijungti prie CollabRater šiuo el. paštu, bet jis dar neturi paskyros.\n\nJei tai buvai tu, atidaryk programėlę ir pasirink Sukurti paskyrą. Jei ne, nekreipk dėmesio į šį laišką.",
+  "Tavo CollabRater paskyra paruošta",
+  "Atėjo tavo eilė. Atidaryk CollabRater ir prisijunk šiuo el. paštu."
+ ],
+ "lv": [
+  "Tavs CollabRater kods",
+  "Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.",
+  "Pieteikšanās CollabRater",
+  "Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.",
+  "Tavs CollabRater konts ir gatavs",
+  "Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu."
+ ],
+ "mt": [
+  "Il-kodiċi CollabRater tiegħek",
+  "Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.",
+  "Dħul f’CollabRater",
+  "Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.",
+  "Il-kont CollabRater tiegħek lest",
+  "Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email."
  ],
  "nl": [
   "Je CollabRater-code",

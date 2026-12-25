@@ -1,0 +1,336 @@
+1|Bandomoji versija. Įdiegti DI pateikia mokomuosius atsakymus. DI su tavo paties raktu yra tikri, ir ta įmonė gali tave apmokestinti.
+2|Mokomasis kodas: {code}
+3|Kalba
+4|Kaip šiame įrenginyje
+5|Šviesi ar tamsi
+6|Beveik paruošta. Suburiame tavo DI.
+7|Bandyti dar kartą
+8|Atgal
+9|Tęsti
+10|CollabRater tavo šalyje dar neveikia.
+11|Tavo DI dirba kartu
+12|Susikurk paskyrą vieną kartą ir naudok ją visuose įrenginiuose.
+13|Sukurti paskyrą
+14|Jau turiu paskyrą
+15|Kada gimei?
+16|CollabRater skirtas suaugusiesiems nuo 18 metų. Tavo gimimo datos nesaugome.
+17|Mėnuo
+18|Metai
+19|Prieš pradedant
+20|CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, žinutes gali peržiūrėti žmogus, ir galime apie jas pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.
+21|CollabRater yra paslaugos teikėjas, o ne DI įmonė. Už DI modelius mokesčio neimame, o kiekviena DI įmonė nustato savo ribas.
+22|Sutinku
+23|Koks tavo el. paštas?
+24|Atsiųsime 6 skaitmenų kodą. Slaptažodžio nėra.
+25|El. paštas
+26|Siųsti man kodą
+27|Patikrink el. paštą
+28|Įvesk kodą, kurį išsiuntėme adresu {email}. Jis galioja 10 minučių.
+29|Kodas
+30|Prisijungti
+31|Naudoti kitą el. paštą arba siųsti naują kodą
+32|Esi sąraše
+33|Kasdien įleidžiame nustatytą skaičių naujų žmonių. Parašysime, kai ateis tavo eilė.
+34|Turime patikrinti tavo registraciją
+35|Kai kurie duomenys apie tavo šalį nesutapo. Juos peržiūrės žmogus.
+36|Tavo paskyra
+37|Prisijungta kaip {email}
+38|Planas: nemokamas. 6 valandos per savaitę ir 20 žinučių per dieną su įdiegtais DI, su reklama.
+39|Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos, be reklamos.
+40|Prijungti įrenginiai
+41|Šis įrenginys
+42|Atsijungti
+43|Atsijungti visur
+44|Ištrinti mano paskyrą
+45|Ištrinti paskyrą? To atšaukti negalima.
+46|Atšaukti
+47|Tavo paskyra ištrinta
+48|Dar vienas žingsnis: atidaryk parduotuvę, kurioje mokėjai, ir ten atšauk prenumeratą, kitaip ji gali toliau imti mokestį.
+49|CollabRater skirtas suaugusiesiems nuo 18 metų. Dabar užsiregistruoti negali.
+50|Patikrink savo gimimo mėnesį ir metus.
+51|Šis el. paštas atrodo neteisingas. Patikrink jį ir bandyk dar kartą.
+52|Kodas neteisingas arba nebegalioja. Bandyk dar kartą arba siųsk naują.
+53|Palauk {minutes} min. ir bandyk dar kartą.
+54|Šiandien daugiau kodų siųsti negalime. Bandyk rytoj.
+55|Nepavyksta pasiekti CollabRater. Patikrink interneto ryšį.
+56|Mūsų pusėje kažkas nepavyko. Bandyk dar kartą.
+57|Bakstelėk čia, kad atidarytum bandymo įrankius.
+58|Priimti
+59|Reklama
+60|Ačiū. Peržiūrėsime šią reklamą.
+61|Pridėti failą
+62|Pridėti failą, iki 10 MB
+63|Pridėti raktą
+64|Pridėti savo raktą
+65|Įtraukti į planą
+66|Išplėstiniai
+67|DI komanda
+68|Kalba, kuria atsako DI
+69|Patvirtinti
+70|Patvirtinta. Tai plane.
+71|Pakeisti DI, kai vienas išsenka
+72|Turint mokamą planą darbą perima kitas įdiegtas DI. Programėlė pasako, kuris.
+73|Automatiškai
+74|Daryti kopiją
+75|Pasirink bent 8 ženklų slaptažodį. Pamesto slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra.
+76|Dideli failai su savo raktu kainuoja daugiau.
+77|Ši paskyra užblokuota
+78|CollabRater skirtas suaugusiesiems nuo 18 metų, o ši paskyra gali priklausyti jaunesniam žmogui. Jei esi suaugęs, patvirtink el. paštu ir vieną kartą sumokėk 50 centų kortele, kad ją atblokuotum. Jei tau gresia pavojus, skambink vietos pagalbos numeriu.
+79|Atblokuoti mano paskyrą
+80|Atšaukti gali bet kada toje parduotuvėje, kurioje mokėjai. Mokamas planas lieka iki mėnesio pabaigos.
+81|Pokalbis
+82|Šis pokalbis: apie {amount}
+83|Pokalbio parinktys
+84|Patikrinti teiginius
+85|Tikrinama…
+86|Pasirink savo DI
+87|Pasirink užduotį
+88|Uždaryti
+89|Kodo peržiūra
+90|Sujungti į vieną atsakymą
+91|Bendras atsakymas
+92|Nukopijuota
+93|Kopijuoti
+94|Įverčiai be mokesčių pagal 2026 m. gruodžio 24 d. patikrintas kainas. Galioja pačios DI įmonės sąskaita.
+95|Šį mėnesį: apie {amount}
+96|Kūrybiškumas (kai kurie modeliai to nepaiso arba atsisako)
+97|Tu esi svarbus ir neprivalai to išgyventi vienas. {name}: {number}. Jei pavojus gresia dabar, skambink {emergency}.
+98|Tu esi svarbus ir neprivalai to išgyventi vienas. Žemiau rasi pagalbos liniją savo šalyje. Jei pavojus gresia dabar, skambink vietos pagalbos numeriu.
+99|Išsaugoto darbo atidaryti nepavyko, todėl pradedi iš naujo. Senas failas padėtas į šalį, o ne ištrintas.
+100|Tamsi
+101|Ištrinti
+102|Ištrinti visus pokalbius
+103|Ištrinti šį pokalbį? To atšaukti negalima.
+104|Ištrinti visus šio įrenginio pokalbius? To atšaukti negalima.
+105|Ištrinti šį dokumentą? To atšaukti negalima.
+106|Ištrinti šį projektą ir jo failus? Pokalbiai ir dokumentai lieka.
+107|Diskusijos nustatymai
+108|Dokumento parinktys
+109|Paleisti garsą, kai atsakymas baigtas
+110|Šiandien mokėti: $0. Kortelės nereikia.
+111|Šiandien mokėti: {price} ir galimas mokestis. Atsinaujina kas mėnesį ta pačia kaina, kol atšauksi. Parduotuvė parodo tikslią sumą prieš mokant.
+112|Taisyti
+113|Rengyklė
+114|Jei kam nors gresia pavojus, skambink {number}.
+115|Jei kam nors gresia pavojus, skambink vietos pagalbos numeriu.
+116|Greitai
+117|Šiame kompiuteryje mažiau nei trys balsai, todėl DI gali dalytis vienu skirtingo aukščio. Balsų gali pridėti „Windows“ nustatymuose, skiltyje Laikas ir kalba, Šneka.
+118|Failo perskaityti nepavyko. Jis gali būti sugadintas arba užrakintas.
+119|Failas viršija 10 MB ribą.
+120|CollabRater negali perskaityti tokio failo.
+121|Failai
+122|Įspėjimai ir ribos
+123|Nemokama
+124|Ką turi nemokamai
+125|6 valandos per savaitę
+126|Riboti nemokami DI
+127|Įdiegti, be rakto ir kortelės. Tą dieną jie gali išsekti.
+128|20 žinučių per dieną
+129|Iš šio kompiuterio
+130|programavimui
+131|Tinka: {what}
+132|bendram naudojimui
+133|kalboms
+134|matematikai
+135|tyrimams
+136|rašymui
+137|Atviras
+138|Išklausyti visą pokalbį
+139|Didelis
+140|Išnaudojai 6 nemokamas šios savaitės valandas. Jos vėl prasidės {day}. Pokalbius ir planus vis dar gali skaityti.
+141|Nepaisyti
+142|Pagerinti mano tekstą
+143|Rašymo pagalbai reikia DI. Pridėk savo raktą, kad ja naudotumeisi. Pati rengyklė veikia ir be jo.
+144|Nuolatiniai nurodymai kiekvienam pokalbiui
+145|{name} prie to dirba
+146|Užrakinti mano raktus slaptažodžiu
+147|Jį įvesi vieną kartą kaskart atidarius programėlę. Pamesto slaptažodžio atkurti negalima, bet raktus gali pridėti iš naujo.
+148|Už tai, ką naudoji su savo raktu, moki tiesiai DI įmonei. CollabRater šių mokesčių neapima ir nevaldo.
+149|1. Atidaryk įmonės raktų puslapį ir ten prisijunk.\n2. Sukurk naują raktą ir nukopijuok jį.\n3. Įklijuok jį žemiau.\nTokia prenumerata kaip ChatGPT Plus rakto neapima.
+150|Raktas veikia ir išsaugotas.
+151|Su raktu CollabRater naudoja tavo paties paskyrą DI įmonėje. Jis lieka užrakintas šiame įrenginyje ir niekada nepatenka į CollabRater.
+152|Raktai ir išlaidos
+153|Slėpti keiksmažodžius
+154|Didelis
+155|Pagrindinis DI
+156|Šiandien liko {messages} iš 20 žinučių, šią savaitę {hours} val. {minutes} min.
+157|Šviesi
+158|Klausyti
+159|ChatGPT, Claude, Gemini ir Perplexity reikia tavo paties rakto.
+160|{price} per mėnesį: be laiko ribos, be 20 žinučių dienos ribos, be reklamos. DI yra atskirai.
+161|Dar neturi rakto? Pradėk nuo ribotų nemokamų DI.
+162|Ilgas
+163|Išvaizda
+164|Mažas
+165|Nurodyti tekstą, kuris gali atrodyti parašytas mašinos
+166|Tai tik siūlymas, ir tokie tikrinimai dažnai klysta.
+167|Paskirti pagrindiniu
+168|Ilgiausias atsakymas, žetonais
+169|Vidutinis
+170|Išnaudojai šiandienos 20 žinučių su ribotais nemokamais DI. Tai paties CollabRater riba, ji atsinaujina vidurnaktį. Su savo raktu gali tęsti.
+171|Švelnus
+172|Modelis
+173|Kiek kainavo šis mėnuo
+174|Perkelti į projektą
+175|Aš taip rašau
+176|Naujas pokalbis
+177|Naujas dokumentas
+178|Naujas projektas
+179|Be 20 žinučių dienos ribos
+180|Be projekto
+181|Be laiko ribos
+182|Šiame kompiuteryje nėra balsų, kuriuos programėlė galėtų naudoti.
+183|Nėra
+184|Įprastas
+185|Nėra ką taisyti.
+186|Atidaryti {company} raktų puslapį
+187|Mokami DI su tavo paties raktu
+188|Moki tiesiai DI įmonei.
+189|Mokamas planas: be laiko ribos
+190|Naudok bent 8 ženklus.
+191|Įklijuok savo raktą
+192|CollabRater suteikia tavo DI vieną bendrą erdvę dirbti kartu. Jie mato vienas kito atsakymus, pagrindinis DI kalba grupės vardu, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.
+193|Pasirink iki trijų, bet kokį derinį. Bet kuris gali būti pagrindinis DI, atsakantis grupės vardu.
+194|Pasirink planą ir pamatysi, kiek mokėtum šiandien.
+195|Įtraukti į planą
+196|Vienas planas šiam pokalbiui. DI gali siūlyti pakeitimus, bet niekas į jį nepatenka be tavo patvirtinimo.
+197|Pakeisti {n} punktą
+198|Planas tuščias.
+199|Pašalinti {n} punktą
+200|Planai
+201|Mokymasis: turi nemokamą planą.
+202|Mokymasis: turi mokamą planą. Niekas nenuskaičiuota.
+203|Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonių ribos ir mokesčiai tebegalioja.
+204|{price} per mėnesį
+205|Šio modelio kainos neturime, todėl jo išlaidos čia neskaičiuojamos.
+206|Privatumas ir duomenys
+207|Pokalbiai, dokumentai ir raktai lieka užrakinti šiame įrenginyje. Žinutės įdiegtam DI eina per mūsų paslaugą ir nesaugomos. Kiekvienas naudojamas DI gauna pokalbį ir laikosi savo privatumo politikos.
+208|{ai} praneša, kad tavo paskyroje ten nebėra lėšų. Papildyk jas jų svetainėje.
+209|{ai} to atsisakė. Riba yra tos įmonės, o ne CollabRater. Gali išbandyti kitą DI.
+210|{ai} negali perskaityti šio failo.
+211|{ai} nepriėmė šio rakto. Patikrink jį arba sukurk naują.
+212|Šią ribą nustato {ai}, o ne CollabRater. Bandyk vėliau arba naudok kitą DI.
+213|{ai} šioje versijoje dar neveikia. Gali naudoti savo raktą.
+214|{ai} nepasiekiamas. Patikrink interneto ryšį. Kiti tęsia.
+215|{ai} šįkart negalėjo atsakyti. Kiti tęsia.
+216|Projektai
+217|Laikyk vieno darbo pokalbius, dokumentus ir failus kartu.
+218|Automatiškai skaityti atsakymus balsu
+219|Tikroviškas
+220|Atmesti
+221|Atmesta. Plane to nėra.
+222|Pašalinti
+223|Pašalinti reklamą
+224|Pašalinti šį raktą
+225|Neberakinti mano raktų
+226|Pervadinti
+227|Atsakymų ilgis
+228|Pranešti apie paskyrą
+229|Pranešti apie šią reklamą
+230|Jei manai, kad paskyra priklauso jaunesniam nei 18 metų žmogui, įvesk jos el. paštą. Kiekvieną pranešimą peržiūri žmogus.
+231|Mokymasis: niekas neišsiųsta.
+232|Ačiū. Tai peržiūrės žmogus.
+233|Atkurti
+234|Atidaryti nepavyko. Patikrink slaptažodį ir failą. Niekas nepakeista.
+235|Įvesk kopijos slaptažodį. Iš šio įrenginio nieko nepašalinama.
+236|Grąžinta: {count}
+237|Peržiūrėti šį kodą
+238|Papildomi DI tarpusavio ratai
+239|0 · Atsako pagrindinis DI
+240|Reklama
+241|Naudoti savo DI raktus
+242|Riboti nemokami DI
+243|Iki trijų DI viename pokalbyje
+244|Aktyvus pokalbių laikas
+245|Saugumas
+246|Saugumo patikra nebaigta, todėl niekas neišsiųsta. Bandyk dar kartą.
+247|Ta pati, kuria rašau
+248|Reklamos pavyzdys · tavo vietos dviračių parduotuvė
+249|Išsaugoti
+250|Failas neišsaugotas.
+251|Išsaugoti kaip PDF
+252|Išsaugoti kaip Word
+253|Išsaugota
+254|Išsaugotas raktas: {key}
+255|Ieškoti pokalbiuose
+256|Siųsti
+257|Siųsti į pokalbį
+258|Nustatymai
+259|Bendras planas
+260|Trumpas
+261|Spartieji klavišai: Ctrl+N naujas pokalbis, Ctrl+F ieškoti, Enter siųsti, Shift+Enter nauja eilutė, Esc stabdyti.
+262|Lėtai
+263|Pasakyk savo žinutę
+264|Skaitymo greitis
+265|Tavo raktai šį mėnesį kainavo apie {amount}.
+266|Pradėk rašyti
+267|Stabdyti
+268|Stabdyti balsus
+269|Tai neišsiųsta. CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Jei rašai istoriją, gali prašyti scenos be tikrų nurodymų.
+270|Tai neišsiųsta, nes pažeidžia mūsų taisyklę prieš neapykantą. Palik tą dalį nuošalyje. Jei tai kartosis, paskyra gali būti sustabdyta. Parašyk mums, jei manai, kad tai klaida.
+271|Mokėjimas dar neveikia. Tau nieko nenuskaičiuota.
+272|Pasiūlyti pagrindinį DI:
+273|{name} dabar yra pagrindinis DI. Gali tai pakeisti.
+274|{old} pasiekė ribą, todėl darbą perėmė {next}. Šis pokalbis dabar siunčiamas {next}.
+275|Laikinas
+276|Laikinas pokalbis
+277|Šis pokalbis nesaugomas. Jis dingsta uždarius programėlę.
+278|Išnaudoti pagrindinio DI ribą
+279|Išbandyti ir išsaugoti
+280|Išnaudoti šios savaitės valandas
+281|Išnaudoti šiandienos žinutes
+282|{name} dabar sakys, kad pasiekė ribą.
+283|Kur yra naudotojas
+284|Atkurti visas ribas
+285|Bandymo įrankiai
+286|Jie yra tik bandomojoje versijoje. Jie parodo, ką matys klientai.
+287|Norėdamas išbandyti saugumo ekranus, išsiųsk vieną iš šių žinučių: test crisis, test hate, test threat, test under 18.
+288|Bandoma…
+289|Pokalbio teksto dydis
+290|Į rengyklę
+291|Visiems
+292|Kam: {name}
+293|Net jei DI įmonėje turi neribotą planą, ta įmonė gali riboti, vėlinti ar blokuoti žinutes. Jei tavo žinutės ar atsakymai nepraeina dėl DI įmonės paslaugos, CollabRater už tai neatsako.
+294|Atrakinti
+295|Įvesk raktų slaptažodį
+296|Be pavadinimo
+297|Naudok klaviatūros mikrofoną. Tavo žodžiai atsiras žinutės laukelyje.
+298|Labai didelis
+299|Žiūrėti planus
+300|Smurtas istorijose
+301|Tavo žodžiai, kurių rengyklė neliečia
+302|Balsas
+303|„Windows“ paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Microsoft“. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti.
+304|Laukia tavo patvirtinimo
+305|Įspėti mane ties
+306|Sargas
+307|Ieško abejotinų teiginių. Įspėjimai nėra įrodymas, ir kiekviena patikra naudoja papildomas žinutes.
+308|Paieška internete įjungta naujuose pokalbiuose
+309|Paieška internete
+310|DI su tavo paties raktu. Gali kainuoti papildomai.
+311|Prie ko jie turėtų dirbti?
+312|Prie ko dirba (neprivaloma)
+313|Teksto rengyklė
+314|Slaptažodis netiko.
+315|Taip
+316|Tu
+317|Dėl kiekvieno sprendi tu.
+318|Tavo pokalbiai
+319|Tavo žinutė
+320|Šis atsakymas pašalintas, nes pažeidžia mūsų saugumo taisykles. Kiti tęsia.
+321|Gemini Flash nemokamas, nes „Google“ gali naudoti tavo žinutes savo produktams tobulinti, o ten jas gali skaityti žmonės. Nesiųsk nieko asmeniško.
+322|Sukurkime ką nors kartu
+323|Paleidžiamas CollabRater… {seconds} s
+324|Tavo el. paštas patvirtintas. Jei esi suaugęs, vieną kartą sumokėk 50 centų kortele, tada grįžk ir vėl bakstelėk mygtuką.
+325|Šią paskyrą užblokavo žmogus, todėl ją turi peržiūrėti žmogus.
+326|Laiško išsiųsti nepavyko. Bandyk dar kartą po minutės.
+327|Riboti nemokami DI pasiekė juos valdančių įmonių nustatytą ribą. Bandyk vėliau arba naudok savo raktą.
+328|Riboti nemokami DI dar neveikia. Gali naudoti savo raktą.
+329|Kol kas išnaudojai viską, ką turi nemokamai. Gali naudoti savo raktą arba peržiūrėti planus.
+330|Dokumentų šriftas
+1001|Tavo CollabRater kodas
+1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
+1003|Prisijungimas prie CollabRater
+1004|Kažkas bandė prisijungti prie CollabRater šiuo el. paštu, bet jis dar neturi paskyros.\n\nJei tai buvai tu, atidaryk programėlę ir pasirink Sukurti paskyrą. Jei ne, nekreipk dėmesio į šį laišką.
+1005|Tavo CollabRater paskyra paruošta
+1006|Atėjo tavo eilė. Atidaryk CollabRater ir prisijunk šiuo el. paštu.

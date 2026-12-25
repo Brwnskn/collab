@@ -1,0 +1,336 @@
+1|Cóip tástála. Tugann na IS ionsuite freagraí cleachtaidh. Tá na IS le d’eochair féin fíor, agus féadfaidh an comhlacht sin táille a ghearradh ort.
+2|Cód cleachtaidh: {code}
+3|Teanga
+4|Mar atá ar an ngléas seo
+5|Geal nó dorcha
+6|Beagnach réidh. Ag bailiú do chuid IS le chéile.
+7|Bain triail eile as
+8|Siar
+9|Lean ar aghaidh
+10|Níl CollabRater ar fáil i do thír fós.
+11|Do chuid IS, ag obair le chéile
+12|Cruthaigh cuntas uair amháin, ansin úsáid é ar gach gléas.
+13|Cruthaigh cuntas
+14|Tá cuntas agam cheana
+15|Cathain a rugadh thú?
+16|Is do dhaoine fásta 18 mbliana d’aois agus níos sine é CollabRater. Ní shábháiltear do dháta breithe.
+17|Mí
+18|Bliain
+19|Sula dtosaíonn tú
+20|Níl cead agat CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Seiceálaimid comhráite ar mhaithe le sábháilteacht. Má fheicimid baol tromchúiseach, féadfaidh duine na teachtaireachtaí a léamh, agus féadfaimid iad a thuairisciú do na póilíní nó d’údarás eile. Ní seirbhís éigeandála é CollabRater agus ní fhaireann sé gach comhrá. Má tá tusa nó duine eile i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
+21|Is soláthraí seirbhíse é CollabRater, ní comhlacht IS. Ní ghearraimid táille ar na samhlacha IS, agus socraíonn gach comhlacht IS a theorainneacha féin.
+22|Aontaím
+23|Cad é do ríomhphost?
+24|Seolfaimid cód 6 dhigit chugat. Níl aon phasfhocal ann.
+25|Ríomhphost
+26|Seol mo chód
+27|Féach ar do ríomhphost
+28|Cuir isteach an cód a sheolamar chuig {email}. Oibríonn sé ar feadh 10 nóiméad.
+29|Cód
+30|Sínigh isteach
+31|Úsáid ríomhphost eile nó seol cód nua
+32|Tá tú ar an liosta
+33|Ligimid líon socraithe daoine nua isteach gach lá. Seolfaimid ríomhphost chugat nuair is é do shealsa é.
+34|Ní mór dúinn do chlárú a sheiceáil
+35|Níor mheaitseáil roinnt sonraí faoi do thír. Déanfaidh duine athbhreithniú orthu.
+36|Do chuntas
+37|Sínithe isteach mar {email}
+38|Plean: saor in aisce. 6 uair an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.
+39|Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí.
+40|Gléasanna atá sínithe isteach
+41|An gléas seo
+42|Sínigh amach
+43|Sínigh amach gach áit
+44|Scrios mo chuntas
+45|Scrios do chuntas? Ní féidir é seo a chealú.
+46|Cealaigh
+47|Tá do chuntas scriosta
+48|Céim amháin eile: oscail an siopa inar íoc tú agus cealaigh an síntiús ansin, nó féadfaidh sé leanúint de tháille a ghearradh ort.
+49|Is do dhaoine fásta 18 mbliana d’aois agus níos sine é CollabRater. Ní féidir leat clárú faoi láthair.
+50|Seiceáil an mhí agus an bhliain a rugadh thú.
+51|Ní cosúil go bhfuil an ríomhphost sin ceart. Seiceáil é agus bain triail eile as.
+52|Tá an cód sin mícheart nó as feidhm. Bain triail eile as, nó seol ceann nua.
+53|Fan {minutes} nóim, ansin bain triail eile as.
+54|Ní féidir linn a thuilleadh cód a sheoladh inniu. Bain triail as amárach.
+55|Ní féidir CollabRater a bhaint amach. Seiceáil do nasc idirlín.
+56|Chuaigh rud éigin amú ar ár dtaobhna. Bain triail eile as.
+57|Tapáil anseo le haghaidh uirlisí tástála.
+58|Glac leis
+59|Fógra
+60|Go raibh maith agat. Féachfaimid ar an bhfógra seo.
+61|Cuir comhad leis
+62|Cuir comhad leis, suas le 10 MB
+63|Cuir eochair leis
+64|Cuir d’eochair féin leis
+65|Cuir leis an bplean
+66|Casta
+67|Foireann IS
+68|Teanga a bhfreagraíonn na IS inti
+69|Ceadaigh
+70|Ceadaithe. Tá sé ar an bplean.
+71|Athraigh IS nuair a ritheann ceann amach
+72|Ar an bplean íoctha, leanann IS ionsuite eile ar aghaidh. Insíonn an aip duit cé acu ceann.
+73|Uathoibríoch
+74|Déan cúltaca
+75|Roghnaigh pasfhocal 8 gcarachtar nó níos mó. Ní féidir pasfhocal caillte a fháil ar ais. Níl d’eochracha IS sa chúltaca.
+76|Cosnaíonn comhaid mhóra níos mó ar d’eochair féin.
+77|Tá an cuntas seo bactha
+78|Is do dhaoine fásta 18 mbliana d’aois agus níos sine é CollabRater, agus b’fhéidir gur le duine níos óige an cuntas seo. Más duine fásta thú, deimhnigh é le ríomhphost agus íoc 50 cent uair amháin le cárta chun é a dhíbhacadh. Má tá tú i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
+79|Díbhac mo chuntas
+80|Is féidir leat cealú am ar bith sa siopa inar íoc tú. Coinníonn tú an plean íoctha go deireadh na míosa.
+81|Comhrá
+82|An comhrá seo: thart ar {amount}
+83|Roghanna comhrá
+84|Seiceáil na ráitis
+85|Ag seiceáil…
+86|Roghnaigh do chuid IS
+87|Roghnaigh tasc
+88|Dún
+89|Athbhreithniú cóid
+90|Cuir le chéile in aon fhreagra amháin
+91|Freagra comhcheangailte
+92|Cóipeáilte
+93|Cóipeáil
+94|Meastacháin roimh cháin, ó phraghsanna a seiceáladh ar 24 Nollaig 2026. Is é bille an chomhlachta IS féin an ceann ceart.
+95|An mhí seo: thart ar {amount}
+96|Cruthaitheacht (déanann roinnt samhlacha neamhaird de seo nó diúltaíonn siad dó)
+97|Tá tábhacht leat, agus ní gá duit dul tríd seo i d’aonar. {name}: {number}. I mbaol láithreach, glaoigh ar {emergency}.
+98|Tá tábhacht leat, agus ní gá duit dul tríd seo i d’aonar. Aimsigh líne chabhrach i do thír thíos. I mbaol láithreach, glaoigh ar an uimhir éigeandála áitiúil.
+99|Níorbh fhéidir d’obair shábháilte a oscailt, mar sin is tús nua é seo. Cuireadh an seanchomhad i leataobh agus níor scriosadh é.
+100|Dorcha
+101|Scrios
+102|Scrios gach comhrá
+103|Scrios an comhrá seo? Ní féidir é seo a chealú.
+104|Scrios gach comhrá ar an ngléas seo? Ní féidir é seo a chealú.
+105|Scrios an cháipéis seo? Ní féidir é seo a chealú.
+106|Scrios an tionscadal seo agus a chomhaid? Fanann na comhráite agus na cáipéisí.
+107|Rialuithe plé
+108|Roghanna cáipéise
+109|Seinn fuaim nuair a chríochnaíonn freagra
+110|Le híoc inniu: $0. Níl cárta ag teastáil.
+111|Le híoc inniu: {price} móide aon cháin. Athnuaitear é gach mí ar an bpraghas céanna go dtí go gcealaíonn tú é. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú.
+112|Cuir in eagar
+113|Eagarthóir
+114|Má tá duine ar bith i mbaol, glaoigh ar {number}.
+115|Má tá duine ar bith i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
+116|Tapa
+117|Tá níos lú ná trí ghuth ar an ríomhaire seo, mar sin b’fhéidir go roinnfidh na IS guth amháin ag airdí éagsúla. Is féidir leat guthanna a chur leis i socruithe Windows, faoi Time and language, Speech.
+118|Níorbh fhéidir an comhad sin a léamh. B’fhéidir go bhfuil sé damáistithe nó faoi ghlas.
+119|Tá an comhad sin os cionn na teorann 10 MB.
+120|Ní féidir le CollabRater an cineál sin comhaid a léamh.
+121|Comhaid
+122|Rabhaidh agus teorainneacha
+123|Saor in aisce
+124|A bhfuil agat saor in aisce
+125|6 uair an chloig sa tseachtain
+126|IS teoranta saor in aisce
+127|Ionsuite, gan eochair ná cárta. Féadfaidh siad rith amach don lá.
+128|20 teachtaireacht sa lá
+129|Ón ríomhaire seo
+130|códú
+131|Go maith le haghaidh: {what}
+132|úsáid ghinearálta
+133|teangacha
+134|matamaitic
+135|taighde
+136|scríbhneoireacht
+137|Grafach
+138|Éist leis an gcomhrá ar fad
+139|Ard
+140|D’úsáid tú na 6 huaire saor in aisce an tseachtain seo. Tosaíonn siad arís ar {day}. Is féidir do chomhráite agus do phleananna a léamh fós.
+141|Déan neamhaird
+142|Feabhsaigh mo scríbhneoireacht
+143|Teastaíonn IS ón gcabhair scríbhneoireachta. Cuir d’eochair féin leis chun í a úsáid. Oibríonn an t-eagarthóir féin gan í.
+144|Treoracha seasta do gach comhrá
+145|Tá {name} ag obair air
+146|Cuir pasfhocal ar m’eochracha
+147|Cuirfidh tú isteach é uair amháin gach uair a osclaíonn tú an aip. Ní féidir pasfhocal caillte a fháil ar ais, ach is féidir leat d’eochracha a chur leis arís.
+148|Íocann tú an comhlacht IS go díreach as a n-úsáideann tú ar d’eochair. Ní chlúdaíonn CollabRater na táillí sin ná ní rialaíonn sé iad.
+149|1. Oscail leathanach eochracha an chomhlachta agus sínigh isteach ansin.\n2. Déan eochair nua agus cóipeáil í.\n3. Greamaigh thíos í.\nNí chuimsíonn síntiús ar nós ChatGPT Plus eochair.
+150|Oibríonn an eochair agus tá sí sábháilte.
+151|Le heochair, úsáideann CollabRater do chuntas féin le comhlacht IS. Fanann sí faoi ghlas ar an ngléas seo agus ní théann sí chuig CollabRater riamh.
+152|Eochracha agus costais
+153|Folaigh eascainí
+154|Mór
+155|Príomh-IS
+156|{messages} as 20 teachtaireacht fágtha inniu, {hours} u {minutes} nóim fágtha an tseachtain seo
+157|Geal
+158|Éist
+159|Teastaíonn d’eochair féin ó ChatGPT, Claude, Gemini agus Perplexity.
+160|{price} sa mhí: gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí. Tá na IS ar leithligh.
+161|Gan eochair fós? Tosaigh leis na IS teoranta saor in aisce.
+162|Fada
+163|Cuma
+164|Íseal
+165|Taispeáin téacs a d’fhéadfadh a bheith cosúil le scríbhneoireacht meaisín
+166|Is moladh é seo, agus is minic a bhíonn na seiceálacha seo mícheart.
+167|Déan príomh-IS de
+168|An freagra is faide, i gcomharthaí
+169|Meánach
+170|D’úsáid tú 20 teachtaireacht an lae inniu leis na IS teoranta saor in aisce. Teorainn CollabRater féin í seo, agus athshocraítear í ag meán oíche. Is féidir leat leanúint ar aghaidh le d’eochair féin.
+171|Éadrom
+172|Samhail
+173|Costas na míosa seo
+174|Bog go tionscadal
+175|Seo mar a scríobhaim
+176|Comhrá nua
+177|Cáipéis nua
+178|Tionscadal nua
+179|Gan uasmhéid 20 teachtaireacht sa lá
+180|Gan tionscadal
+181|Gan teorainn ama
+182|Níl aon ghuth ar an ríomhaire seo is féidir leis an aip a úsáid.
+183|Ceann ar bith
+184|Gnáth
+185|Níl aon rud le ceartú.
+186|Oscail leathanach eochracha {company}
+187|IS íoctha, le d’eochair féin
+188|Íocann tú an comhlacht IS go díreach.
+189|Plean íoctha: gan teorainn ama
+190|Úsáid 8 gcarachtar ar a laghad.
+191|Greamaigh d’eochair
+192|Tugann CollabRater spás comhroinnte amháin do do chuid IS chun oibriú le chéile. Feiceann siad freagraí a chéile, labhraíonn príomh-IS thar ceann an ghrúpa, agus téann na hathruithe a cheadaíonn tú isteach i bplean comhroinnte amháin.
+193|Roghnaigh suas le trí cinn, in aon mheascán. Is féidir le haon cheann acu a bheith ina phríomh-IS, a fhreagraíonn thar ceann an ghrúpa.
+194|Roghnaigh plean chun a fheiceáil cad a d’íocfá inniu.
+195|Cuir leis an bplean
+196|Plean amháin don chomhrá seo. Is féidir leis na IS athruithe a mholadh, agus ní théann aon rud air go dtí go gceadaíonn tú é.
+197|Athraigh mír {n}
+198|Tá an plean folamh.
+199|Bain mír {n}
+200|Pleananna
+201|Cleachtadh: tá tú ar an bplean saor in aisce.
+202|Cleachtadh: tá tú ar an bplean íoctha. Níor gearradh aon táille.
+203|Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Tá feidhm fós ag teorainneacha agus táillí na gcomhlachtaí IS.
+204|{price} sa mhí
+205|Níl praghas againn don tsamhail seo, mar sin ní chuirtear a costas san áireamh anseo.
+206|Príobháideachas agus sonraí
+207|Fanann comhráite, cáipéisí agus eochracha faoi ghlas ar an ngléas seo. Téann teachtaireachtaí chuig IS ionsuite tríd ár seirbhís agus ní stóráiltear iad. Faigheann gach IS a úsáideann tú an comhrá agus leanann sé a pholasaí príobháideachais féin.
+208|Deir {ai} nach bhfuil creidmheas fágtha i do chuntas ansin. Cuir roinnt leis ar a suíomh.
+209|Dhiúltaigh {ai} dó seo. Is leis an gcomhlacht sin an teorainn, ní le CollabRater. Is féidir leat IS eile a thriail.
+210|Ní féidir le {ai} an comhad seo a léamh.
+211|Níor ghlac {ai} leis an eochair seo. Seiceáil í, nó déan ceann nua.
+212|Is é {ai} a shocraíonn an teorainn seo, ní CollabRater. Bain triail as níos déanaí nó úsáid IS eile.
+213|Níl {ai} ar fáil sa leagan seo fós. Is féidir leat d’eochair féin a úsáid.
+214|Ní féidir {ai} a bhaint amach. Seiceáil do nasc idirlín. Leanann na cinn eile ar aghaidh.
+215|Níorbh fhéidir le {ai} freagra a thabhairt an uair seo. Leanann na cinn eile ar aghaidh.
+216|Tionscadail
+217|Coinnigh comhráite, cáipéisí agus comhaid aon jab amháin le chéile.
+218|Léigh freagraí os ard go huathoibríoch
+219|Réalaíoch
+220|Diúltaigh
+221|Diúltaithe. Níl sé ar an bplean.
+222|Bain
+223|Bain fógraí
+224|Bain an eochair seo
+225|Stop ag cur glais ar m’eochracha
+226|Athainmnigh
+227|Fad na bhfreagraí
+228|Tuairiscigh cuntas
+229|Tuairiscigh an fógra seo
+230|Má cheapann tú gur le duine faoi 18 mbliana d’aois cuntas, cuir isteach a ríomhphost. Déanann duine athbhreithniú ar gach tuairisc.
+231|Cleachtadh: níor seoladh aon rud.
+232|Go raibh maith agat. Déanfaidh duine athbhreithniú air.
+233|Tabhair ar ais
+234|Níor oscail sé sin. Seiceáil an pasfhocal agus an comhad. Níor athraíodh aon rud.
+235|Cuir isteach pasfhocal an chúltaca. Ní bhaintear aon rud den ghléas seo.
+236|Tugtha ar ais: {count}
+237|Athbhreithnigh an cód seo
+238|Babhtaí breise idir na IS
+239|0 · Freagraíonn an príomh-IS
+240|Fógraí
+241|Úsáid d’eochracha IS féin
+242|IS teoranta saor in aisce
+243|Suas le trí IS in aon chomhrá amháin
+244|Am comhrá gníomhach
+245|Sábháilteacht
+246|Níor críochnaíodh an tseiceáil sábháilteachta, mar sin níor seoladh aon rud. Bain triail eile as.
+247|An ceann a scríobhaim inti
+248|Fógra samplach · do shiopa rothar áitiúil
+249|Sábháil
+250|Níor sábháladh an comhad.
+251|Sábháil mar PDF
+252|Sábháil mar Word
+253|Sábháilte
+254|Eochair shábháilte: {key}
+255|Cuardaigh comhráite
+256|Seol
+257|Seol chuig an gcomhrá
+258|Socruithe
+259|Plean comhroinnte
+260|Gearr
+261|Aicearraí: Ctrl+N comhrá nua, Ctrl+F cuardaigh, Enter seol, Shift+Enter líne nua, Esc stop.
+262|Mall
+263|Abair do theachtaireacht
+264|Luas léitheoireachta
+265|Chosain d’eochracha féin thart ar {amount} an mhí seo.
+266|Tosaigh ag scríobh
+267|Stop
+268|Stop na guthanna
+269|Níor seoladh é seo. Ní féidir CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Má tá scéal á scríobh agat, is féidir leat an radharc a iarraidh gan treoracha fíora.
+270|Níor seoladh é seo, mar sáraíonn sé ár riail in aghaidh an fhuatha. Fág an chuid sin amach. Má leanann sé seo, féadfar do chuntas a chur ar fionraí. Is féidir leat scríobh chugainn má cheapann tú gur botún é.
+271|Níl íocaíocht oscailte fós. Níor gearradh aon táille ort.
+272|Mol príomh-IS le haghaidh:
+273|Is é {name} an príomh-IS anois. Is féidir leat é a athrú.
+274|Shroich {old} a theorainn, mar sin ghlac {next} leis. Téann an comhrá seo chuig {next} anois.
+275|Sealadach
+276|Comhrá sealadach
+277|Ní shábháiltear an comhrá seo. Imíonn sé nuair a dhúnann tú an aip.
+278|Cuir an príomh-IS thar a theorainn
+279|Triail agus sábháil
+280|Ídigh uaireanta na seachtaine seo
+281|Ídigh teachtaireachtaí an lae inniu
+282|Déarfaidh {name} anois gur shroich sé a theorainn.
+283|Áit an úsáideora
+284|Athshocraigh gach teorainn
+285|Uirlisí tástála
+286|Níl siad seo ach sa chóip tástála. Taispeánann siad duit cad a fheicfidh custaiméirí.
+287|Chun na scáileáin sábháilteachta a thriail, seol ceann díobh seo mar theachtaireacht: test crisis, test hate, test threat, test under 18.
+288|Á thástáil…
+289|Méid téacs an chomhrá
+290|Chuig an eagarthóir
+291|Chuig gach duine
+292|Chuig {name}
+293|Fiú má tá plean gan teorainn agat le comhlacht IS, féadfaidh an comhlacht sin teachtaireachtaí a theorannú, a mhoilliú nó a bhac. Mura dtéann do theachtaireachtaí nó do fhreagraí tríd mar gheall ar sheirbhís an chomhlachta IS, níl CollabRater freagrach.
+294|Díghlasáil
+295|Cuir isteach pasfhocal d’eochracha
+296|Gan teideal
+297|Úsáid an micreafón ar do mhéarchlár. Beidh do chuid focal sa bhosca teachtaireachta.
+298|An-mhór
+299|Féach ar phleananna
+300|Foréigean i scéalta
+301|Do chuid focal, nach mbacann an t-eagarthóir leo
+302|Guth
+303|Déanann Windows téacs de do ghuth agus féadfaidh sé é a sheoladh chuig Microsoft chuige sin. Ní thaifeadann CollabRater riamh é. Ní sheoltar aon rud chuig na IS go dtí go roghnaíonn tú Seol.
+304|Ag fanacht le do cheadú
+305|Tabhair rabhadh dom ag
+306|Faireoir
+307|Cuardaíonn sé ráitis amhrasacha. Ní cruthúnas iad rabhaidh, agus úsáideann gach seiceáil teachtaireachtaí breise.
+308|Cuardach gréasáin ar siúl i gcomhráite nua
+309|Cuardach gréasáin
+310|Do IS le d’eochair féin. Féadfaidh costas breise a bheith air.
+311|Cad ba cheart dóibh oibriú air?
+312|Cad a n-oibríonn sé air (roghnach)
+313|Eagarthóir téacs
+314|Níor oibrigh an pasfhocal sin.
+315|Tá
+316|Tusa
+317|Is tusa a shocraíonn gach ceann.
+318|Do chomhráite
+319|Do theachtaireacht
+320|Baineadh an freagra seo mar go sáraíonn sé ár rialacha sábháilteachta. Leanann na cinn eile ar aghaidh.
+321|Tá Gemini Flash saor in aisce mar go bhféadfadh Google do theachtaireachtaí a úsáid chun a tháirgí a fheabhsú, agus d’fhéadfadh daoine ansin iad a léamh. Ná seol aon rud príobháideach chuige.
+322|Cruthaímis rud éigin le chéile
+323|CollabRater ag tosú… {seconds} s
+324|Tá do ríomhphost deimhnithe. Más duine fásta thú, íoc 50 cent uair amháin le cárta, ansin tar ar ais agus tapáil an cnaipe arís.
+325|Bhac duine an cuntas seo, mar sin caithfidh duine féachaint air.
+326|Níorbh fhéidir an ríomhphost a sheoladh. Bain triail eile as i gceann nóiméid.
+327|Tá teorainn de chuid na gcomhlachtaí a reáchtálann iad sroichte ag na IS teoranta saor in aisce. Bain triail as níos déanaí, nó úsáid d’eochair féin.
+328|Níl na IS teoranta saor in aisce oscailte fós. Is féidir leat d’eochair féin a úsáid.
+329|Tá a bhfuil agat saor in aisce ídithe faoi láthair. Is féidir leat d’eochair féin a úsáid, nó féachaint ar na pleananna.
+330|Cló do cháipéisí
+1001|Do chód CollabRater
+1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
+1003|Síniú isteach i CollabRater
+1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
+1005|Tá do chuntas CollabRater réidh
+1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
