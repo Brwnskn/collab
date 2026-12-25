@@ -42,6 +42,7 @@ void main() {
     await press(tester, find.text('Remove ads'));
     await picture(tester, '5-plans');
     await closePanel(tester);
+    if (find.text('Writing editor').evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
     await press(tester, find.text('Writing editor'));
     await tester.pump(const Duration(seconds: 1));
     await picture(tester, '6-editor');
