@@ -46,6 +46,7 @@ jobs:
       - run: |
           sed -i 's/window.Create(L"collabrater"/window.Create(L"CollabRater"/' windows/runner/main.cpp
           grep -q 'L"CollabRater"' windows/runner/main.cpp
+          cp assets/app_icon.ico windows/runner/resources/app_icon.ico
       # The real app, on real Windows, used the way a person would. The second one checks it remembers.
       - run: |
           mkdir -p /c/pictures
