@@ -1,0 +1,336 @@
+1|Versiune de test. IA-urile integrate dau răspunsuri de exercițiu. IA-urile cu propria ta cheie sunt reale, iar compania respectivă te poate taxa.
+2|Cod de exercițiu: {code}
+3|Limbă
+4|Ca pe acest dispozitiv
+5|Luminos sau întunecat
+6|Aproape gata. Îți adunăm IA-urile.
+7|Încearcă din nou
+8|Înapoi
+9|Continuă
+10|CollabRater nu este încă disponibil în țara ta.
+11|IA-urile tale lucrează împreună
+12|Creează un cont o singură dată, apoi folosește-l pe orice dispozitiv.
+13|Creează cont
+14|Am deja un cont
+15|Când te-ai născut?
+16|CollabRater este pentru adulți de la 18 ani în sus. Data nașterii nu se salvează.
+17|Luna
+18|Anul
+19|Înainte să începi
+20|Nu ai voie să folosești CollabRater pentru a amenința, a plănui sau a face rău cuiva. Verificăm conversațiile din motive de siguranță. Dacă vedem un risc grav, o persoană poate citi mesajele și le putem raporta poliției sau altei autorități. CollabRater nu este un serviciu de urgență și nu urmărește fiecare conversație. Dacă tu sau altcineva sunteți în pericol, sună la numărul local de urgență.
+21|CollabRater este un furnizor de servicii, nu o companie de IA. Nu taxăm modelele de IA, iar fiecare companie de IA își stabilește propriile limite.
+22|Sunt de acord
+23|Care este adresa ta de e-mail?
+24|Îți trimitem un cod din 6 cifre. Nu există parolă.
+25|E-mail
+26|Trimite-mi codul
+27|Verifică-ți e-mailul
+28|Introdu codul trimis la {email}. Este valabil 10 minute.
+29|Cod
+30|Conectează-te
+31|Folosește alt e-mail sau trimite un cod nou
+32|Ești pe listă
+33|Primim în fiecare zi un număr fix de persoane noi. Îți scriem când îți vine rândul.
+34|Trebuie să verificăm înscrierea ta
+35|Unele detalii despre țara ta nu s-au potrivit. O persoană le va verifica.
+36|Contul tău
+37|Conectat ca {email}
+38|Abonament: gratuit. 6 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.
+39|Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame.
+40|Dispozitive conectate
+41|Acest dispozitiv
+42|Deconectează-te
+43|Deconectează-te peste tot
+44|Șterge contul meu
+45|Ștergi contul? Nu se poate anula.
+46|Anulează
+47|Contul tău a fost șters
+48|Încă un pas: deschide magazinul în care ai plătit și anulează acolo abonamentul, altfel te poate taxa în continuare.
+49|CollabRater este pentru adulți de la 18 ani în sus. Nu te poți înscrie acum.
+50|Verifică luna și anul nașterii.
+51|Adresa de e-mail nu pare corectă. Verific-o și încearcă din nou.
+52|Codul este greșit sau a expirat. Încearcă din nou sau trimite unul nou.
+53|Așteaptă {minutes} min, apoi încearcă din nou.
+54|Astăzi nu mai putem trimite coduri. Încearcă mâine.
+55|CollabRater nu poate fi contactat. Verifică conexiunea la internet.
+56|Ceva nu a mers la noi. Încearcă din nou.
+57|Atinge aici pentru instrumentele de test.
+58|Acceptă
+59|Reclamă
+60|Mulțumim. Vom verifica această reclamă.
+61|Adaugă un fișier
+62|Adaugă un fișier, până la 10 MB
+63|Adaugă cheia
+64|Adaugă propria ta cheie
+65|Adaugă în plan
+66|Avansat
+67|Echipa de IA
+68|Limba în care răspund IA-urile
+69|Aprobă
+70|Aprobat. Este în plan.
+71|Schimbă IA-ul când unul se epuizează
+72|În abonamentul plătit, preia alt IA integrat. Aplicația îți spune care.
+73|Automat
+74|Fă o copie de rezervă
+75|Alege o parolă de cel puțin 8 caractere. O parolă pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie.
+76|Fișierele mari costă mai mult cu propria ta cheie.
+77|Acest cont este blocat
+78|CollabRater este pentru adulți de la 18 ani în sus, iar acest cont poate aparține cuiva mai tânăr. Dacă ești adult, confirmă prin e-mail și plătește o singură dată 50 de cenți cu cardul ca să îl deblochezi. Dacă ești în pericol, sună la numărul local de urgență.
+79|Deblochează contul meu
+80|Poți anula oricând în magazinul în care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii.
+81|Conversație
+82|Această conversație: aproximativ {amount}
+83|Opțiuni conversație
+84|Verifică afirmațiile
+85|Se verifică…
+86|Alege-ți IA-urile
+87|Alege o sarcină
+88|Închide
+89|Verificarea codului
+90|Combină într-un singur răspuns
+91|Răspuns comun
+92|Copiat
+93|Copiază
+94|Estimări fără taxe, la prețuri verificate pe 24 decembrie 2026. Factura companiei de IA este cea reală.
+95|Luna aceasta: aproximativ {amount}
+96|Creativitate (unele modele o ignoră sau o refuză)
+97|Ești important și nu trebuie să treci singur prin asta. {name}: {number}. În pericol imediat, sună la {emergency}.
+98|Ești important și nu trebuie să treci singur prin asta. Găsește mai jos o linie de ajutor din țara ta. În pericol imediat, sună la numărul local de urgență.
+99|Munca salvată nu a putut fi deschisă, așa că o iei de la capăt. Fișierul vechi a fost pus deoparte, nu șters.
+100|Întunecat
+101|Șterge
+102|Șterge toate conversațiile
+103|Ștergi această conversație? Nu se poate anula.
+104|Ștergi toate conversațiile de pe acest dispozitiv? Nu se poate anula.
+105|Ștergi acest document? Nu se poate anula.
+106|Ștergi acest proiect și fișierele lui? Conversațiile și documentele rămân.
+107|Setările discuției
+108|Opțiuni document
+109|Redă un sunet când un răspuns este gata
+110|De plată astăzi: $0. Nu este nevoie de card.
+111|De plată astăzi: {price} plus eventualele taxe. Se reînnoiește lunar la același preț până anulezi. Magazinul arată totalul exact înainte să plătești.
+112|Modifică
+113|Editor
+114|Dacă cineva este în pericol, sună la {number}.
+115|Dacă cineva este în pericol, sună la numărul local de urgență.
+116|Rapid
+117|Acest computer are mai puțin de trei voci, așa că IA-urile pot împărți una la tonuri diferite. Poți adăuga voci în setările Windows, la Oră și limbă, Vorbire.
+118|Fișierul nu a putut fi citit. Poate fi deteriorat sau blocat.
+119|Fișierul depășește limita de 10 MB.
+120|CollabRater nu poate citi acest tip de fișier.
+121|Fișiere
+122|Semnalări și limite
+123|Gratuit
+124|Ce ai gratuit
+125|6 ore pe săptămână
+126|IA-uri gratuite limitate
+127|Integrate, fără cheie sau card. Se pot epuiza pentru ziua respectivă.
+128|20 de mesaje pe zi
+129|De pe acest computer
+130|programare
+131|Bun pentru: {what}
+132|uz general
+133|limbi
+134|matematică
+135|cercetare
+136|scris
+137|Explicit
+138|Ascultă toată conversația
+139|Ridicată
+140|Ai folosit cele 6 ore gratuite din această săptămână. Reîncep pe {day}. Conversațiile și planurile rămân disponibile pentru citit.
+141|Ignoră
+142|Îmbunătățește textul meu
+143|Ajutorul la scris are nevoie de un IA. Adaugă propria ta cheie ca să îl folosești. Editorul funcționează și fără.
+144|Instrucțiuni permanente pentru fiecare conversație
+145|{name} lucrează la asta
+146|Protejează-mi cheile cu o parolă
+147|O introduci o dată la fiecare deschidere a aplicației. O parolă pierdută nu poate fi recuperată, dar poți adăuga din nou cheile.
+148|Plătești direct companiei de IA pentru ce folosești cu cheia ta. CollabRater nu include și nu controlează aceste costuri.
+149|1. Deschide pagina de chei a companiei și conectează-te acolo.\n2. Creează o cheie nouă și copiaz-o.\n3. Lipește-o mai jos.\nUn abonament precum ChatGPT Plus nu include o cheie.
+150|Cheia funcționează și este salvată.
+151|Cu o cheie, CollabRater folosește propriul tău cont la o companie de IA. Rămâne protejată pe acest dispozitiv și nu ajunge niciodată la CollabRater.
+152|Chei și costuri
+153|Ascunde înjurăturile
+154|Mare
+155|IA principal
+156|Au rămas {messages} din 20 de mesaje astăzi și {hours} h {minutes} min săptămâna aceasta
+157|Luminos
+158|Ascultă
+159|ChatGPT, Claude, Gemini și Perplexity au nevoie de propria ta cheie.
+160|{price} pe lună: fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame. IA-urile sunt separate.
+161|Nu ai încă o cheie? Începe cu IA-urile gratuite limitate.
+162|Lung
+163|Aspect
+164|Scăzută
+165|Semnalează textul care poate părea scris de o mașină
+166|Este doar o sugestie, iar aceste verificări greșesc des.
+167|Fă-l principal
+168|Cel mai lung răspuns, în tokenuri
+169|Mediu
+170|Ai folosit cele 20 de mesaje de astăzi cu IA-urile gratuite limitate. Este limita CollabRater și se reia la miezul nopții. Poți continua cu propria ta cheie.
+171|Ușor
+172|Model
+173|Cât a costat luna aceasta
+174|Mută într-un proiect
+175|Așa scriu eu
+176|Conversație nouă
+177|Document nou
+178|Proiect nou
+179|Fără plafonul de 20 de mesaje pe zi
+180|Niciun proiect
+181|Fără limită de timp
+182|Acest computer nu are voci pe care aplicația să le poată folosi.
+183|Niciuna
+184|Normal
+185|Nimic de corectat.
+186|Deschide pagina de chei {company}
+187|IA-uri plătite, cu propria ta cheie
+188|Plătești direct companiei de IA.
+189|Abonament plătit: fără limită de timp
+190|Folosește cel puțin 8 caractere.
+191|Lipește cheia
+192|CollabRater le oferă IA-urilor tale un spațiu comun în care să lucreze împreună. Își văd răspunsurile, un IA principal vorbește în numele grupului, iar modificările aprobate de tine intră într-un plan comun.
+193|Alege până la trei, în orice combinație. Oricare poate fi IA-ul principal, care răspunde pentru grup.
+194|Alege un abonament ca să vezi cât ai plăti astăzi.
+195|Adaugă în plan
+196|Un plan pentru această conversație. IA-urile pot propune modificări, dar nimic nu intră în el până nu aprobi.
+197|Modifică punctul {n}
+198|Planul este gol.
+199|Elimină punctul {n}
+200|Abonamente
+201|Exercițiu: ai abonamentul gratuit.
+202|Exercițiu: ai abonamentul plătit. Nu s-a taxat nimic.
+203|Prețul acoperă serviciul CollabRater, nu modelele de IA. Limitele și costurile companiilor de IA se aplică în continuare.
+204|{price} pe lună
+205|Nu avem un preț pentru acest model, deci costul lui nu este numărat aici.
+206|Confidențialitate și date
+207|Conversațiile, documentele și cheile rămân protejate pe acest dispozitiv. Mesajele către un IA integrat trec prin serviciul nostru și nu sunt păstrate. Fiecare IA folosit primește conversația și respectă propria politică de confidențialitate.
+208|{ai} spune că nu mai ai credit în contul de acolo. Adaugă pe site-ul lor.
+209|{ai} a refuzat. Limita este a acelei companii, nu a CollabRater. Poți încerca alt IA.
+210|{ai} nu poate citi acest fișier.
+211|{ai} nu a acceptat această cheie. Verific-o sau creează una nouă.
+212|Această limită este stabilită de {ai}, nu de CollabRater. Încearcă mai târziu sau folosește alt IA.
+213|{ai} nu este încă disponibil în această versiune. Poți folosi propria ta cheie.
+214|{ai} nu poate fi contactat. Verifică conexiunea la internet. Celelalte continuă.
+215|{ai} nu a putut răspunde de data aceasta. Celelalte continuă.
+216|Proiecte
+217|Ține împreună conversațiile, documentele și fișierele unei singure lucrări.
+218|Citește automat răspunsurile cu voce tare
+219|Realist
+220|Respinge
+221|Respins. Nu este în plan.
+222|Elimină
+223|Elimină reclamele
+224|Elimină această cheie
+225|Nu-mi mai proteja cheile
+226|Redenumește
+227|Lungimea răspunsurilor
+228|Raportează un cont
+229|Raportează această reclamă
+230|Dacă crezi că un cont aparține cuiva sub 18 ani, introdu adresa lui de e-mail. O persoană verifică fiecare raport.
+231|Exercițiu: nu s-a trimis nimic.
+232|Mulțumim. O persoană va verifica.
+233|Restaurează
+234|Nu s-a deschis. Verifică parola și fișierul. Nu s-a schimbat nimic.
+235|Introdu parola copiei. Nu se elimină nimic de pe acest dispozitiv.
+236|Recuperate: {count}
+237|Verifică acest cod
+238|Runde suplimentare între IA-uri
+239|0 · Răspunde IA-ul principal
+240|Reclame
+241|Folosește propriile tale chei de IA
+242|IA-uri gratuite limitate
+243|Până la trei IA-uri într-o conversație
+244|Timp activ de conversație
+245|Siguranță
+246|Verificarea de siguranță nu s-a terminat, deci nu s-a trimis nimic. Încearcă din nou.
+247|Aceeași în care scriu
+248|Exemplu de reclamă · magazinul tău local de biciclete
+249|Salvează
+250|Fișierul nu a fost salvat.
+251|Salvează ca PDF
+252|Salvează ca Word
+253|Salvat
+254|Cheie salvată: {key}
+255|Caută în conversații
+256|Trimite
+257|Trimite în conversație
+258|Setări
+259|Plan comun
+260|Scurt
+261|Scurtături: Ctrl+N conversație nouă, Ctrl+F căutare, Enter trimite, Shift+Enter rând nou, Esc oprește.
+262|Lent
+263|Dictează mesajul
+264|Viteza de citire
+265|Cheile tale au costat aproximativ {amount} luna aceasta.
+266|Începe să scrii
+267|Oprește
+268|Oprește vocile
+269|Acest mesaj nu a fost trimis. CollabRater nu poate fi folosit pentru a amenința, a plănui sau a face rău cuiva. Dacă scrii o poveste, poți cere scena fără instrucțiuni reale.
+270|Acest mesaj nu a fost trimis, fiindcă încalcă regula noastră împotriva urii. Renunță la partea aceea. Dacă se repetă, contul tău poate fi suspendat. Ne poți scrie dacă crezi că este o greșeală.
+271|Plata nu este încă disponibilă. Nu ai fost taxat.
+272|Sugerează un IA principal pentru:
+273|{name} este acum IA-ul principal. Poți schimba.
+274|{old} și-a atins limita, așa că a preluat {next}. Această conversație merge acum la {next}.
+275|Temporară
+276|Conversație temporară
+277|Această conversație nu se salvează. Dispare când închizi aplicația.
+278|Fă IA-ul principal să-și atingă limita
+279|Testează și salvează
+280|Consumă orele din această săptămână
+281|Consumă mesajele de astăzi
+282|{name} va spune acum că și-a atins limita.
+283|Unde se află utilizatorul
+284|Resetează toate limitele
+285|Instrumente de test
+286|Există doar în versiunea de test. Îți arată ce vor vedea clienții.
+287|Ca să încerci ecranele de siguranță, trimite unul dintre aceste mesaje: test crisis, test hate, test threat, test under 18.
+288|Se testează…
+289|Mărimea textului conversației
+290|În editor
+291|Către toți
+292|Către {name}
+293|Chiar dacă ai un abonament nelimitat la o companie de IA, aceasta poate limita, întârzia sau bloca mesaje. Dacă mesajele sau răspunsurile tale nu ajung din cauza serviciului companiei de IA, CollabRater nu este responsabil.
+294|Deblochează
+295|Introdu parola cheilor
+296|Fără titlu
+297|Folosește microfonul tastaturii. Cuvintele tale vor apărea în caseta de mesaj.
+298|Foarte mare
+299|Vezi abonamentele
+300|Violență în povești
+301|Cuvintele tale, pe care editorul nu le atinge
+302|Voce
+303|Windows îți transformă vocea în text și o poate trimite pentru asta la Microsoft. CollabRater nu o înregistrează niciodată. Nimic nu ajunge la IA-uri până nu alegi Trimite.
+304|Așteaptă aprobarea ta
+305|Avertizează-mă la
+306|Paznic
+307|Caută afirmații îndoielnice. Semnalările nu sunt dovezi, iar fiecare verificare folosește mesaje în plus.
+308|Căutare web activă în conversațiile noi
+309|Căutare web
+310|Pentru IA-uri cu propria ta cheie. Poate costa în plus.
+311|La ce să lucreze?
+312|La ce lucrează (opțional)
+313|Editor de text
+314|Parola nu a funcționat.
+315|Da
+316|Tu
+317|Tu decizi pentru fiecare.
+318|Conversațiile tale
+319|Mesajul tău
+320|Acest răspuns a fost eliminat fiindcă încalcă regulile noastre de siguranță. Celelalte continuă.
+321|Gemini Flash este gratuit pentru că Google poate folosi mesajele tale ca să-și îmbunătățească produsele, iar oamenii de acolo le pot citi. Nu trimite nimic personal.
+322|Hai să creăm ceva împreună
+323|Pornește CollabRater… {seconds} s
+324|E-mailul tău este confirmat. Dacă ești adult, plătește o singură dată 50 de cenți cu cardul, apoi revino și atinge din nou butonul.
+325|Acest cont a fost blocat de o persoană, deci trebuie verificat de o persoană.
+326|E-mailul nu a putut fi trimis. Încearcă din nou peste un minut.
+327|IA-urile gratuite limitate au atins o limită stabilită de companiile care le administrează. Încearcă mai târziu sau folosește propria ta cheie.
+328|IA-urile gratuite limitate nu sunt încă disponibile. Poți folosi propria ta cheie.
+329|Deocamdată ai consumat tot ce ai gratuit. Poți folosi propria ta cheie sau poți vedea abonamentele.
+330|Fontul documentelor
+1001|Codul tău CollabRater
+1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
+1003|Conectare la CollabRater
+1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
+1005|Contul tău CollabRater este gata
+1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.

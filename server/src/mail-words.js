@@ -1,5 +1,13 @@
 // Made by tools/make_languages.py. Change tools/languages instead.
 export const mailWords = {
+ "bg": [
+  "Твоят код за CollabRater",
+  "Твоят код за CollabRater е {code}\n\nВалиден е {minutes} минути. Не го споделяй с никого.\n\nАко не си поискал този код, не обръщай внимание на имейла.",
+  "Вход в CollabRater",
+  "Някой опита да влезе в CollabRater с този имейл, но за него още няма акаунт.\n\nАко си бил ти, отвори приложението и избери „Създай акаунт“. Ако не, не обръщай внимание на имейла.",
+  "Акаунтът ти в CollabRater е готов",
+  "Твой ред е. Отвори CollabRater и влез с този имейл."
+ ],
  "cs": [
   "Tvůj kód CollabRater",
   "Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.",
@@ -48,6 +56,14 @@ export const mailWords = {
   "Tvoj račun za CollabRater je spreman",
   "Na redu si. Otvori CollabRater i prijavi se ovom e-poštom."
  ],
+ "hu": [
+  "A CollabRater-kódod",
+  "A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.",
+  "Bejelentkezés a CollabRaterbe",
+  "Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.",
+  "A CollabRater-fiókod készen áll",
+  "Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel."
+ ],
  "it": [
   "Il tuo codice CollabRater",
   "Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.",
@@ -79,6 +95,14 @@ export const mailWords = {
   "Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.",
   "A tua conta CollabRater está pronta",
   "É a tua vez. Abre o CollabRater e inicia sessão com este e-mail."
+ ],
+ "ro": [
+  "Codul tău CollabRater",
+  "Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.",
+  "Conectare la CollabRater",
+  "Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.",
+  "Contul tău CollabRater este gata",
+  "Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail."
  ],
  "sk": [
   "Tvoj kód CollabRater",

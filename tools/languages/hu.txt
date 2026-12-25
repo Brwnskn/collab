@@ -1,0 +1,336 @@
+1|Tesztváltozat. A beépített MI-k gyakorló válaszokat adnak. A saját kulcsoddal használt MI-k valódiak, és az a cég díjat számíthat fel.
+2|Gyakorló kód: {code}
+3|Nyelv
+4|Mint ezen az eszközön
+5|Világos vagy sötét
+6|Mindjárt kész. Összehívjuk az MI-idet.
+7|Újra
+8|Vissza
+9|Tovább
+10|A CollabRater még nem érhető el az országodban.
+11|Az MI-id együtt dolgoznak
+12|Hozz létre egyszer egy fiókot, és használd minden eszközödön.
+13|Fiók létrehozása
+14|Már van fiókom
+15|Mikor születtél?
+16|A CollabRater 18 éven felülieknek szól. A születési dátumodat nem mentjük el.
+17|Hónap
+18|Év
+19|Mielőtt elkezded
+20|A CollabRatert nem használhatod fenyegetésre, sem arra, hogy bárkinek ártó dolgot tervezz vagy kárt okozz. A csevegéseket a biztonság érdekében ellenőrizzük. Ha komoly veszélyt látunk, egy ember átnézheti az üzeneteket, és jelenthetjük a rendőrségnek vagy más hatóságnak. A CollabRater nem segélyszolgálat, és nem figyel minden csevegést. Ha te vagy valaki más veszélyben van, hívd a helyi segélyhívó számot.
+21|A CollabRater szolgáltató, nem MI-cég. Az MI-modellekért nem kérünk pénzt, és minden MI-cég maga szabja meg a korlátait.
+22|Elfogadom
+23|Mi az e-mail-címed?
+24|Küldünk egy 6 számjegyű kódot. Jelszó nincs.
+25|E-mail
+26|Kérem a kódot
+27|Nézd meg az e-mailjeidet
+28|Írd be a kódot, amelyet ide küldtünk: {email}. 10 percig érvényes.
+29|Kód
+30|Bejelentkezés
+31|Másik e-mail-cím vagy új kód küldése
+32|Rajta vagy a listán
+33|Naponta meghatározott számú új embert engedünk be. E-mailt küldünk, amikor te jössz.
+34|Ellenőriznünk kell a regisztrációdat
+35|Az országodra vonatkozó néhány adat nem egyezett. Egy ember átnézi.
+36|A fiókod
+37|Bejelentkezve: {email}
+38|Csomag: ingyenes. Heti 6 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.
+39|Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések.
+40|Bejelentkezett eszközök
+41|Ez az eszköz
+42|Kijelentkezés
+43|Kijelentkezés mindenhol
+44|Fiókom törlése
+45|Törlöd a fiókodat? Ez nem vonható vissza.
+46|Mégse
+47|A fiókod törölve
+48|Még egy lépés: nyisd meg az áruházat, ahol fizettél, és mondd le ott az előfizetést, különben továbbra is terhelhet.
+49|A CollabRater 18 éven felülieknek szól. Most nem tudsz regisztrálni.
+50|Ellenőrizd a születési hónapodat és évedet.
+51|Ez az e-mail-cím nem tűnik jónak. Ellenőrizd, és próbáld újra.
+52|A kód hibás vagy lejárt. Próbáld újra, vagy kérj újat.
+53|Várj {minutes} percet, aztán próbáld újra.
+54|Ma már nem tudunk több kódot küldeni. Próbáld holnap.
+55|A CollabRater nem érhető el. Ellenőrizd az internetkapcsolatot.
+56|Valami hiba történt nálunk. Próbáld újra.
+57|Koppints ide a teszteszközökért.
+58|Elfogadás
+59|Hirdetés
+60|Köszönjük. Megnézzük ezt a hirdetést.
+61|Fájl hozzáadása
+62|Fájl hozzáadása, legfeljebb 10 MB
+63|Kulcs hozzáadása
+64|Saját kulcs hozzáadása
+65|Hozzáadás a tervhez
+66|Speciális
+67|MI-csapat
+68|Az MI-k válaszainak nyelve
+69|Jóváhagyás
+70|Jóváhagyva. Benne van a tervben.
+71|Váltás másik MI-re, ha egy kimerül
+72|A fizetős csomagban egy másik beépített MI veszi át. Az alkalmazás megmondja, melyik.
+73|Automatikus
+74|Biztonsági mentés
+75|Válassz legalább 8 karakteres jelszót. Az elveszett jelszó nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben.
+76|A nagy fájlok saját kulccsal többe kerülnek.
+77|Ez a fiók le van tiltva
+78|A CollabRater 18 éven felülieknek szól, és ez a fiók talán egy fiatalabbé. Ha felnőtt vagy, erősítsd meg e-mailben, és fizess egyszer 50 centet kártyával a feloldáshoz. Ha veszélyben vagy, hívd a helyi segélyhívó számot.
+79|Fiókom feloldása
+80|Bármikor lemondhatod abban az áruházban, ahol fizettél. A fizetős csomag a hónap végéig megmarad.
+81|Csevegés
+82|Ez a csevegés: kb. {amount}
+83|Csevegés beállításai
+84|Állítások ellenőrzése
+85|Ellenőrzés…
+86|Válaszd ki az MI-idet
+87|Válassz feladatot
+88|Bezárás
+89|Kódellenőrzés
+90|Egyesítés egy válaszba
+91|Közös válasz
+92|Másolva
+93|Másolás
+94|Adó nélküli becslések a 2026. december 24-én ellenőrzött árak alapján. Az MI-cég saját számlája a mérvadó.
+95|Ebben a hónapban: kb. {amount}
+96|Kreativitás (egyes modellek figyelmen kívül hagyják vagy elutasítják)
+97|Fontos vagy, és nem kell ezen egyedül átmenned. {name}: {number}. Közvetlen veszélyben hívd: {emergency}.
+98|Fontos vagy, és nem kell ezen egyedül átmenned. Lentebb találsz segélyvonalat az országodban. Közvetlen veszélyben hívd a helyi segélyhívó számot.
+99|A mentett munkádat nem sikerült megnyitni, ezért most tiszta lappal indulsz. A régi fájlt félretettük, nem töröltük.
+100|Sötét
+101|Törlés
+102|Minden csevegés törlése
+103|Törlöd ezt a csevegést? Ez nem vonható vissza.
+104|Törlöd az eszköz összes csevegését? Ez nem vonható vissza.
+105|Törlöd ezt a dokumentumot? Ez nem vonható vissza.
+106|Törlöd ezt a projektet és a fájljait? A csevegések és dokumentumok megmaradnak.
+107|A beszélgetés beállításai
+108|Dokumentum beállításai
+109|Hang lejátszása, amikor elkészül egy válasz
+110|Ma fizetendő: $0. Kártya nem kell.
+111|Ma fizetendő: {price} és az esetleges adó. Minden hónapban ugyanazon az áron újul meg, amíg le nem mondod. Az áruház fizetés előtt mutatja a pontos összeget.
+112|Szerkesztés
+113|Szerkesztő
+114|Ha valaki veszélyben van, hívd: {number}.
+115|Ha valaki veszélyben van, hívd a helyi segélyhívó számot.
+116|Gyors
+117|Ezen a gépen háromnál kevesebb hang van, ezért az MI-k talán ugyanazt használják más hangmagassággal. Hangot a Windows beállításaiban adhatsz hozzá, az Idő és nyelv, Beszéd résznél.
+118|A fájlt nem sikerült beolvasni. Lehet, hogy sérült vagy zárolt.
+119|A fájl nagyobb a 10 MB-os korlátnál.
+120|A CollabRater nem tud ilyen fájlt olvasni.
+121|Fájlok
+122|Jelzések és korlátok
+123|Ingyenes
+124|Amit ingyen kapsz
+125|Heti 6 óra
+126|Korlátozott ingyenes MI-k
+127|Beépítettek, kulcs és kártya nélkül. Egy napra kimerülhetnek.
+128|Napi 20 üzenet
+129|Erről a gépről
+130|programozás
+131|Erre jó: {what}
+132|általános használat
+133|nyelvek
+134|matematika
+135|kutatás
+136|írás
+137|Nyers
+138|A teljes csevegés meghallgatása
+139|Magas
+140|Elhasználtad a heti 6 ingyenes órádat. Újraindul: {day}. A csevegéseidet és terveidet továbbra is olvashatod.
+141|Kihagyás
+142|Szövegem javítása
+143|Az írássegítőhöz MI kell. Add hozzá a saját kulcsodat a használatához. A szerkesztő anélkül is működik.
+144|Állandó utasítások minden csevegéshez
+145|{name} dolgozik rajta
+146|Kulcsaim zárolása jelszóval
+147|Az alkalmazás minden megnyitásakor egyszer kell beírnod. Az elveszett jelszó nem állítható vissza, de a kulcsokat újra hozzáadhatod.
+148|A kulcsoddal használt szolgáltatásért közvetlenül az MI-cégnek fizetsz. A CollabRater ezeket a díjakat nem tartalmazza és nem szabályozza.
+149|1. Nyisd meg a cég kulcsoldalát, és jelentkezz be ott.\n2. Hozz létre egy új kulcsot, és másold ki.\n3. Illeszd be lentebb.\nAz olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot.
+150|A kulcs működik, elmentettük.
+151|Kulccsal a CollabRater a saját MI-cégnél lévő fiókodat használja. A kulcs zárolva marad ezen az eszközön, és soha nem kerül a CollabRaterhez.
+152|Kulcsok és költségek
+153|Káromkodás elrejtése
+154|Nagy
+155|Vezető MI
+156|Ma még {messages} üzenet a 20-ból, ezen a héten még {hours} óra {minutes} perc
+157|Világos
+158|Meghallgatás
+159|A ChatGPT, a Claude, a Gemini és a Perplexity a saját kulcsodat kéri.
+160|{price} havonta: nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések. Az MI-k külön vannak.
+161|Még nincs kulcsod? Kezdd a korlátozott ingyenes MI-kkel.
+162|Hosszú
+163|Megjelenés
+164|Alacsony
+165|Gépiesnek ható szöveg megjelölése
+166|Ez csak javaslat, és az ilyen ellenőrzések gyakran tévednek.
+167|Legyen ez a vezető
+168|Leghosszabb válasz, tokenben
+169|Közepes
+170|Elhasználtad a mai 20 üzenetet a korlátozott ingyenes MI-kkel. Ez a CollabRater saját korlátja, és éjfélkor újraindul. Saját kulccsal folytathatod.
+171|Enyhe
+172|Modell
+173|Ennyibe került ez a hónap
+174|Áthelyezés projektbe
+175|Én így írok
+176|Új csevegés
+177|Új dokumentum
+178|Új projekt
+179|Nincs napi 20 üzenetes határ
+180|Nincs projekt
+181|Nincs időkorlát
+182|Ezen a gépen nincs az alkalmazás által használható hang.
+183|Nincs
+184|Normál
+185|Nincs mit javítani.
+186|A(z) {company} kulcsoldalának megnyitása
+187|Fizetős MI-k, saját kulccsal
+188|Közvetlenül az MI-cégnek fizetsz.
+189|Fizetős csomag: nincs időkorlát
+190|Legalább 8 karaktert adj meg.
+191|Illeszd be a kulcsodat
+192|A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgozhatnak. Látják egymás válaszait, egy vezető MI beszél a csoport nevében, és az általad jóváhagyott változások egy közös tervbe kerülnek.
+193|Válassz legfeljebb hármat, bármilyen összeállításban. Bármelyik lehet a vezető MI, amely a csoport nevében válaszol.
+194|Válassz csomagot, hogy lásd, mennyit fizetnél ma.
+195|Hozzáadás a tervhez
+196|Egy terv ehhez a csevegéshez. Az MI-k javasolhatnak változtatásokat, de semmi nem kerül bele a jóváhagyásod nélkül.
+197|{n}. pont módosítása
+198|A terv üres.
+199|{n}. pont eltávolítása
+200|Csomagok
+201|Gyakorlás: az ingyenes csomagot használod.
+202|Gyakorlás: a fizetős csomagot használod. Nem terheltünk semmit.
+203|Az ár a CollabRater szolgáltatást fedezi, nem az MI-modelleket. Az MI-cégek korlátai és díjai továbbra is érvényesek.
+204|{price} havonta
+205|Ehhez a modellhez nincs árunk, ezért a költsége itt nem számít bele.
+206|Adatvédelem és adatok
+207|A csevegések, dokumentumok és kulcsok zárolva maradnak ezen az eszközön. A beépített MI-nek küldött üzenetek a szolgáltatásunkon haladnak át, és nem tároljuk őket. Minden használt MI megkapja a csevegést, és a saját adatvédelmi szabályzatát követi.
+208|{ai} szerint az ottani fiókodon nincs több egyenleg. Töltsd fel a weboldalán.
+209|{ai} ezt elutasította. A korlát azé a cégé, nem a CollabRateré. Kipróbálhatsz egy másik MI-t.
+210|{ai} nem tudja olvasni ezt a fájlt.
+211|{ai} nem fogadta el ezt a kulcsot. Ellenőrizd, vagy hozz létre újat.
+212|Ezt a korlátot {ai} szabja meg, nem a CollabRater. Próbáld később, vagy használj másik MI-t.
+213|{ai} ebben a változatban még nem érhető el. Használhatod a saját kulcsodat.
+214|{ai} nem érhető el. Ellenőrizd az internetkapcsolatot. A többiek folytatják.
+215|{ai} most nem tudott válaszolni. A többiek folytatják.
+216|Projektek
+217|Tartsd együtt egy munka csevegéseit, dokumentumait és fájljait.
+218|Válaszok automatikus felolvasása
+219|Valósághű
+220|Elutasítás
+221|Elutasítva. Nincs benne a tervben.
+222|Eltávolítás
+223|Hirdetések eltávolítása
+224|Kulcs eltávolítása
+225|Kulcsaim zárolásának megszüntetése
+226|Átnevezés
+227|Válaszok hossza
+228|Fiók bejelentése
+229|Hirdetés bejelentése
+230|Ha szerinted egy fiók 18 év alattié, írd be az e-mail-címét. Minden bejelentést ember néz át.
+231|Gyakorlás: semmit nem küldtünk el.
+232|Köszönjük. Egy ember átnézi.
+233|Visszaállítás
+234|Nem sikerült megnyitni. Ellenőrizd a jelszót és a fájlt. Semmi nem változott.
+235|Írd be a mentés jelszavát. Erről az eszközről semmi nem törlődik.
+236|Visszahozva: {count}
+237|Kód ellenőrzése
+238|További körök az MI-k között
+239|0 · A vezető MI válaszol
+240|Hirdetések
+241|Saját MI-kulcsok használata
+242|Korlátozott ingyenes MI-k
+243|Legfeljebb három MI egy csevegésben
+244|Aktív csevegési idő
+245|Biztonság
+246|A biztonsági ellenőrzés nem fejeződött be, ezért semmit nem küldtünk el. Próbáld újra.
+247|Amelyiken írok
+248|Mintahirdetés · a helyi kerékpárboltod
+249|Mentés
+250|A fájlt nem sikerült menteni.
+251|Mentés PDF-ként
+252|Mentés Wordként
+253|Mentve
+254|Mentett kulcs: {key}
+255|Keresés a csevegésekben
+256|Küldés
+257|Küldés a csevegésbe
+258|Beállítások
+259|Közös terv
+260|Rövid
+261|Gyorsbillentyűk: Ctrl+N új csevegés, Ctrl+F keresés, Enter küldés, Shift+Enter új sor, Esc leállítás.
+262|Lassú
+263|Mondd el az üzeneted
+264|Felolvasás sebessége
+265|A saját kulcsaid ebben a hónapban kb. {amount} összegbe kerültek.
+266|Kezdj el írni
+267|Leállítás
+268|Hangok leállítása
+269|Ezt nem küldtük el. A CollabRater nem használható fenyegetésre, sem arra, hogy bárkinek ártó dolgot tervezz vagy kárt okozz. Ha történetet írsz, kérheted a jelenetet valódi útmutatás nélkül.
+270|Ezt nem küldtük el, mert sérti a gyűlölet elleni szabályunkat. Hagyd ki ezt a részt. Ha ez ismétlődik, a fiókodat felfüggeszthetjük. Írj nekünk, ha szerinted ez tévedés.
+271|A fizetés még nem érhető el. Nem terheltünk semmit.
+272|Vezető MI javaslata ehhez:
+273|{name} most a vezető MI. Ezt módosíthatod.
+274|{old} elérte a korlátját, ezért {next} vette át. Ez a csevegés most ide megy: {next}.
+275|Ideiglenes
+276|Ideiglenes csevegés
+277|Ezt a csevegést nem mentjük. Az alkalmazás bezárásakor eltűnik.
+278|A vezető MI korlátjának kimerítése
+279|Kipróbálás és mentés
+280|A heti órák elhasználása
+281|A mai üzenetek elhasználása
+282|{name} most azt fogja mondani, hogy elérte a korlátját.
+283|Hol van a felhasználó
+284|Minden korlát visszaállítása
+285|Teszteszközök
+286|Ezek csak a tesztváltozatban vannak. Megmutatják, mit fognak látni az ügyfelek.
+287|A biztonsági képernyők kipróbálásához küldd el valamelyiket: test crisis, test hate, test threat, test under 18.
+288|Kipróbálás…
+289|A csevegés betűmérete
+290|A szerkesztőbe
+291|Mindenkinek
+292|Neki: {name}
+293|Még ha korlátlan csomagod van is egy MI-cégnél, a cég korlátozhatja, késleltetheti vagy letilthatja az üzeneteket. Ha az üzeneteid vagy a válaszok az MI-cég szolgáltatása miatt nem mennek át, a CollabRater nem felelős.
+294|Feloldás
+295|Írd be a kulcsaid jelszavát
+296|Névtelen
+297|Használd a billentyűzeted mikrofonját. A szavaid az üzenetmezőbe kerülnek.
+298|Nagyon nagy
+299|Csomagok megtekintése
+300|Erőszak a történetekben
+301|A te szavaid, amelyeket a szerkesztő békén hagy
+302|Hang
+303|A Windows szöveggé alakítja a hangodat, és ehhez elküldheti a Microsoftnak. A CollabRater soha nem rögzíti. Az MI-khez semmi nem jut el, amíg a Küldést nem választod.
+304|A jóváhagyásodra vár
+305|Figyelmeztess ennél
+306|Őrszem
+307|Kétes állításokat keres. A jelzés nem bizonyíték, és minden ellenőrzés további üzeneteket használ.
+308|Webes keresés bekapcsolva az új csevegésekben
+309|Webes keresés
+310|Saját kulccsal használt MI-khez. Többe kerülhet.
+311|Min dolgozzanak?
+312|Min dolgozik (nem kötelező)
+313|Szövegszerkesztő
+314|A jelszó nem jó.
+315|Igen
+316|Te
+317|Mindegyikről te döntesz.
+318|Csevegéseid
+319|Üzeneted
+320|Ezt a választ eltávolítottuk, mert sérti a biztonsági szabályainkat. A többiek folytatják.
+321|A Gemini Flash azért ingyenes, mert a Google a termékei fejlesztésére használhatja az üzeneteidet, és ott emberek is elolvashatják. Ne küldj neki semmi személyeset.
+322|Alkossunk valamit együtt
+323|A CollabRater indul… {seconds} s
+324|Az e-mail-címed megerősítve. Ha felnőtt vagy, fizess egyszer 50 centet kártyával, majd gyere vissza, és koppints újra a gombra.
+325|Ezt a fiókot egy ember tiltotta le, ezért egy embernek kell átnéznie.
+326|Az e-mailt nem sikerült elküldeni. Próbáld újra egy perc múlva.
+327|A korlátozott ingyenes MI-k elérték az üzemeltető cégek korlátját. Próbáld később, vagy használd a saját kulcsodat.
+328|A korlátozott ingyenes MI-k még nem érhetők el. Használhatod a saját kulcsodat.
+329|Egyelőre elhasználtad mindazt, amit ingyen kapsz. Használhatod a saját kulcsodat, vagy megnézheted a csomagokat.
+330|Dokumentumok betűtípusa
+1001|A CollabRater-kódod
+1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
+1003|Bejelentkezés a CollabRaterbe
+1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
+1005|A CollabRater-fiókod készen áll
+1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
