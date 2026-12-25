@@ -18,7 +18,7 @@ void main() {
     await tester.enterText(find.byKey(const Key('email')), 'test@example.com');
     await press(tester, find.text('Send my code'));
     await waitFor(tester, find.byKey(const Key('code')));
-    final shown = find.textContaining(RegExp(r'\d{6}')).evaluate().map((e) => (e.widget as Text).data ?? '').first;
+    final shown = tester.widgetList<Text>(find.byType(Text)).map((x) => x.data ?? '').firstWhere(RegExp(r'\d{6}').hasMatch);
     await tester.enterText(find.byKey(const Key('code')), RegExp(r'\d{6}').firstMatch(shown)![0]!);
     await press(tester, find.text('Sign in'));
     await waitFor(tester, find.text('What should they work on?'));
