@@ -31,16 +31,20 @@ def press_save():
                 continue
             adb('shell', 'uiautomator', 'dump', '/sdcard/window.xml')
             page = adb('exec-out', 'cat', '/sdcard/window.xml').decode(errors='ignore')
-            button = re.search(r'text="save"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', page, re.I)
+            box = r'[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"'
+            button = re.search(r'text="save"[^>]*?enabled="true"' + box, page, re.I)
+            # Old Android opens on Recent, where nothing can be saved, so choose Downloads as a person would.
+            step = button or re.search(r'text="Downloads"' + box, page) or re.search(r'content-desc="(?:Show roots|Open navigation drawer)"' + box, page)
             nodes = '\n'.join(' '.join(m) for m in re.findall(r'text="([^"]+)".*?enabled="(\w+)".*?bounds="(\S+)"', page))
             if nodes != seen:
                 seen = nodes
                 print('Android shows:\n' + nodes, flush=True)
-            if button:
-                (out / '8-save.png').write_bytes(adb('exec-out', 'screencap', '-p'))
-                a, b, c, d = map(int, button.groups())
+            if step:
+                if button and not (out / '8-save.png').exists():
+                    (out / '8-save.png').write_bytes(adb('exec-out', 'screencap', '-p'))
+                a, b, c, d = map(int, step.groups())
                 adb('shell', 'input', 'tap', str((a + c) // 2), str((b + d) // 2))
-                print('Pressed Save', flush=True)
+                print('Pressed Save' if button else 'Looking for Downloads', flush=True)
         except Exception as problem:
             print('Looking for Save:', problem, flush=True)
 

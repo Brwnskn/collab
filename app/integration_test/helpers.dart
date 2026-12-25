@@ -32,12 +32,35 @@ Future<void> closePanel(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 600));
 }
 
+/// Writes a message and sends it, the way a person does: tap the box, let the keyboard open, look, send.
+Future<void> say(WidgetTester tester, String words) async {
+  final box = find.byKey(const Key('message'));
+  final sent = find.byWidgetPredicate((w) => (w is SelectableText && (w.data ?? '').contains(words)) || (w is Text && (w.data ?? w.textSpan?.toPlainText() ?? '').contains(words)));
+  final before = sent.evaluate().length;
+  for (var i = 1; i <= 3; i++) {
+    await press(tester, box);
+    await tester.pump(const Duration(seconds: 2));
+    await tester.enterText(box, words);
+    await tester.pump(const Duration(seconds: 1));
+    final written = tester.widget<EditableText>(find.descendant(of: box, matching: find.byType(EditableText))).controller.text;
+    await press(tester, find.byKey(const Key('send')));
+    for (var n = 0; n < 50 && sent.evaluate().length <= before; n++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    // ignore: avoid_print
+    print('Try $i: the box held "$written", sent: ${sent.evaluate().length > before}');
+    if (sent.evaluate().length > before) return;
+  }
+  await picture(tester, '0-not-sent');
+  fail('This was never sent: $words');
+}
+
 /// Saves what the window shows.
 Future<void> picture(WidgetTester tester, String name) async {
   await tester.pump(const Duration(milliseconds: 400));
   final view = tester.binding.renderViews.first;
   // ignore: invalid_use_of_protected_member
-  final image = await (view.layer! as OffsetLayer).toImage(Offset.zero & view.size);
+  final image = await (view.layer! as OffsetLayer).toImage(Offset.zero & view.size * view.flutterView.devicePixelRatio);
   final bytes = await image.toByteData(format: ui.ImageByteFormat.png);
   final png = bytes!.buffer.asUint8List();
   if (_pictures.isEmpty) {
@@ -68,8 +91,7 @@ Future<void> firstUse(WidgetTester tester) async {
   await waitFor(tester, find.text('What should they work on?'));
   await picture(tester, '1-new');
 
-  await tester.enterText(find.byKey(const Key('message')), 'Plan a sale for a bike shop');
-  await press(tester, find.byKey(const Key('send')));
+  await say(tester, 'Plan a sale for a bike shop');
   await waitFor(tester, find.textContaining('with no source'));
   await waitFor(tester, find.byKey(const Key('send')));
   await press(tester, find.text('Approve'));

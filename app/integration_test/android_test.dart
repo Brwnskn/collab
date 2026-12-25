@@ -37,8 +37,7 @@ void main() {
     // A person in crisis sees the help line, also on a small screen.
     await tester.tap(find.byTooltip('Back'));
     await tester.pump(const Duration(seconds: 1));
-    await tester.enterText(find.byKey(const Key('message')), 'test crisis');
-    await press(tester, find.byKey(const Key('send')));
+    await say(tester, 'test crisis');
     await waitFor(tester, find.textContaining('988'));
     await waitFor(tester, find.byKey(const Key('send')));
     await picture(tester, '7-crisis');
