@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# Makes the Android project. Run it from the app folder. It is made fresh for every build, so nothing in app/android is kept.
+# STORE_BUILD=1 leaves out ".test", so the store version and a test copy can sit side by side on one phone.
+set -euo pipefail
+own=platform/android
+flutter create --platforms=android --org com.bsquared --project-name collabrater .
+main=android/app/src/main
+cp "$own/AndroidManifest.xml" "$main/AndroidManifest.xml"
+find "$main/kotlin" -name MainActivity.kt -exec cp "$own/kotlin/MainActivity.kt" {} \;
+cp -r "$own/res/." "$main/res/"
+cp "$own/test-key.jks" android/app/test-key.jks
+cat >> android/app/build.gradle.kts <<'END'
+
+// The same test key every time, so a newer test copy installs over an older one.
+// It is only for test copies. The stores need a private key that is never in this repository.
+android {
+    signingConfigs.getByName("debug") {
+        storeFile = file("test-key.jks")
+        storePassword = "collabrater-test"
+        keyAlias = "test"
+        keyPassword = "collabrater-test"
+    }
+    if (System.getenv("STORE_BUILD") == null) defaultConfig.applicationIdSuffix = ".test"
+}
+END
+# Phones do not come with these fonts, so open look-alikes go into the Android copy.
+{
+  echo "  fonts:"
+  while IFS='|' read -r family file; do
+    printf '    - family: %s\n      fonts:\n' "$family"
+    printf '        - asset: %s/fonts/%s.ttf\n' "$own" "$file"
+    printf '        - {asset: %s/fonts/%s-bold.ttf, weight: 700}\n' "$own" "$file"
+    printf '        - {asset: %s/fonts/%s-italic.ttf, style: italic}\n' "$own" "$file"
+    printf '        - {asset: %s/fonts/%s-bolditalic.ttf, weight: 700, style: italic}\n' "$own" "$file"
+  done <<'END'
+Arial|arial
+Calibri|calibri
+Georgia|georgia
+Times New Roman|times
+Verdana|verdana
+Courier New|courier
+END
+} >> pubspec.yaml
+sed -i "s|    - assets/opening.png|&\n    - $own/fonts/LICENSES.txt|" pubspec.yaml

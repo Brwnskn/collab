@@ -329,5 +329,9 @@
   "builtInUsedUp": "De begränsade gratis-AI:erna har nått en gräns som satts av företagen som driver dem. Försök senare eller använd din egen nyckel.",
   "builtInNotOpen": "De begränsade gratis-AI:erna är inte öppna än. Du kan använda din egen nyckel.",
   "freeUsedUp": "Du har för tillfället använt allt du får gratis. Du kan använda din egen nyckel eller titta på abonnemangen.",
-  "defaultFont": "Typsnitt för dokument"
+  "defaultFont": "Typsnitt för dokument",
+  "fromPhone": "Från den här enheten",
+  "noVoicesPhone": "Enheten har inga röster som appen kan använda.",
+  "fewVoicesPhone": "Enheten har färre än tre röster, så AI:erna kan få dela en med olika tonhöjd.",
+  "voiceNoticePhone": "Enheten gör om din röst till text och kan skicka den till Google eller tillverkaren för det. CollabRater spelar aldrig in den. Inget skickas till AI:erna förrän du väljer Skicka."
 }

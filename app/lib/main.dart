@@ -10,6 +10,7 @@ import 'relay.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'store.dart';
+import 'tester.dart';
 import 'ui.dart' show openLink;
 import 'vault.dart';
 import 'workspace.dart';
@@ -37,6 +38,13 @@ Future<void> main() async {
     session.addListener(() => workspace.applyAccount(session.account));
   }
   final speech = Speech();
-  runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: const Duration(seconds: 3)));
+  final app = CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: const Duration(seconds: 3));
+  if (testerKey.isEmpty) {
+    runApp(app);
+  } else {
+    final lock = TesterLock(store);
+    runApp(TesterGate(lock: lock, child: app));
+    await lock.begin();
+  }
   await Future.wait([session.begin(), workspace.open(), speech.begin()]);
 }

@@ -328,6 +328,10 @@
 328|As IA grátis limitadas ainda não estão disponíveis. Podes usar a tua própria chave.
 329|Por agora esgotaste o que tens grátis. Podes usar a tua própria chave ou ver os planos.
 330|Tipo de letra dos documentos
+331|Deste dispositivo
+332|Este dispositivo não tem vozes que a app possa usar.
+333|Este dispositivo tem menos de três vozes, por isso as IA podem partilhar uma em tons diferentes.
+334|O teu dispositivo transforma a tua voz em texto e pode enviá-la à Google ou ao fabricante para isso. O CollabRater nunca a grava. Nada é enviado às IA até escolheres Enviar.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

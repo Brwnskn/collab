@@ -329,5 +329,9 @@
   "builtInUsedUp": "Rajoitetut ilmaiset tekoälyt ovat saavuttaneet niitä ylläpitävien yritysten rajan. Yritä myöhemmin tai käytä omaa avaintasi.",
   "builtInNotOpen": "Rajoitetut ilmaiset tekoälyt eivät ole vielä käytössä. Voit käyttää omaa avaintasi.",
   "freeUsedUp": "Olet toistaiseksi käyttänyt kaiken, minkä saat ilmaiseksi. Voit käyttää omaa avaintasi tai katsoa tilauksia.",
-  "defaultFont": "Asiakirjojen fontti"
+  "defaultFont": "Asiakirjojen fontti",
+  "fromPhone": "Tästä laitteesta",
+  "noVoicesPhone": "Laitteessa ei ole ääniä, joita sovellus voisi käyttää.",
+  "fewVoicesPhone": "Laitteessa on alle kolme ääntä, joten tekoälyt voivat käyttää samaa ääntä eri korkeuksilla.",
+  "voiceNoticePhone": "Laite muuttaa puheesi tekstiksi ja voi lähettää sen sitä varten Googlelle tai laitteen valmistajalle. CollabRater ei koskaan tallenna sitä. Tekoälyille ei lähetetä mitään, ennen kuin valitset Lähetä."
 }

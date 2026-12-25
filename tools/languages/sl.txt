@@ -328,6 +328,10 @@
 328|Omejene brezplačne UI še niso na voljo. Uporabiš lahko svoj ključ.
 329|Za zdaj si porabil vse, kar imaš brezplačno. Uporabiš lahko svoj ključ ali si ogledaš pakete.
 330|Pisava za dokumente
+331|Iz te naprave
+332|Ta naprava nima glasov, ki bi jih aplikacija lahko uporabila.
+333|Ta naprava ima manj kot tri glasove, zato si UI morda delijo enega v različnih višinah.
+334|Naprava spremeni tvoj glas v besedilo in ga lahko zaradi tega pošlje Googlu ali proizvajalcu. CollabRater ga nikoli ne posname. K UI ne gre nič, dokler ne izbereš Pošlji.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

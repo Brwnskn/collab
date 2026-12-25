@@ -1,0 +1,71 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:collabrater/device.dart';
+import 'package:collabrater/export.dart';
+import 'package:collabrater/speech.dart';
+import 'package:collabrater/store.dart';
+import 'package:collabrater/tester.dart';
+import 'package:collabrater/ui.dart';
+import 'package:collabrater/vault.dart';
+import 'package:collabrater/workspace.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:integration_test/integration_test.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'helpers.dart';
+
+/// The real app on a real Android system. tools/android_check.py helps from outside.
+void main() {
+  IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('a new person signs up and uses the app on Android', (tester) async {
+    await firstUse(tester);
+
+    // What was written is really on the device, locked, and opens again.
+    final file = File('${(await getApplicationSupportDirectory()).path}/workspace.collabrater');
+    expect(utf8.decode(await file.readAsBytes(), allowMalformed: true), isNot(contains('bike shop')));
+    final again = Workspace(Vault(file, SecureStore()), practice: true);
+    await again.open();
+    expect(again.damaged, isFalse);
+    expect(again.chats.first.messages.first.text, 'Plan a sale for a bike shop');
+    expect(again.chats.first.plan, isNotEmpty);
+    again.dispose();
+
+    // A person in crisis sees the help line, also on a small screen.
+    await tester.tap(find.byTooltip('Back'));
+    await tester.pump(const Duration(seconds: 1));
+    await say(tester, 'test crisis');
+    await waitFor(tester, find.textContaining('988'));
+    await waitFor(tester, find.byKey(const Key('send')));
+    await picture(tester, '7-crisis');
+  });
+
+  testWidgets('files are saved where the user chooses', (tester) async {
+    final pdf = await toPdf(const [
+      Block([Run('Verkauf für Παύλος, Жана and مرحبا')], heading: 1),
+      Block([Run('Bold', bold: true), Run(' and '), Run('italic', italic: true)]),
+    ]);
+    expect(utf8.decode(pdf, allowMalformed: true), startsWith('%PDF'));
+    // The helper outside presses Android's own Save button.
+    expect(await saveFile('Test plan.pdf', pdf), isTrue);
+  }, timeout: const Timeout(Duration(minutes: 3)));
+
+  testWidgets('the tester lock knows this phone', (tester) async {
+    final id = await phoneId();
+    expect(id, isNotEmpty);
+    expect(await phoneId(), id);
+    expect(await TesterLock.numberFor(id), matches(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$'));
+  });
+
+  testWidgets('voices and the microphone never break the app', (tester) async {
+    final speech = Speech();
+    await speech.begin().timeout(const Duration(seconds: 30));
+    // ignore: avoid_print
+    print('Voices on this device: ${speech.voiceNames.length}');
+    await finishedSound();
+    expect(await rootBundle.loadString('platform/android/fonts/LICENSES.txt'), contains('OPEN FONT LICENSE'));
+  });
+}

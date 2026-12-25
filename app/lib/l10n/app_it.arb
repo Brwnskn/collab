@@ -329,5 +329,9 @@
   "builtInUsedUp": "Le IA gratuite limitate hanno raggiunto un limite delle aziende che le gestiscono. Riprova più tardi o usa la tua chiave.",
   "builtInNotOpen": "Le IA gratuite limitate non sono ancora disponibili. Puoi usare la tua chiave.",
   "freeUsedUp": "Per ora hai esaurito quello che hai gratis. Puoi usare la tua chiave o vedere i piani.",
-  "defaultFont": "Carattere per i documenti"
+  "defaultFont": "Carattere per i documenti",
+  "fromPhone": "Da questo dispositivo",
+  "noVoicesPhone": "Questo dispositivo non ha voci che l’app possa usare.",
+  "fewVoicesPhone": "Questo dispositivo ha meno di tre voci, quindi le IA possono condividerne una con toni diversi.",
+  "voiceNoticePhone": "Il tuo dispositivo trasforma la tua voce in testo e può inviarla a Google o al produttore per farlo. CollabRater non la registra mai. Nulla arriva alle IA finché non scegli Invia."
 }

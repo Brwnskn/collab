@@ -1,3 +1,4 @@
+import 'dart:io' show Platform;
 import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
@@ -6,6 +7,7 @@ import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'package:url_launcher/url_launcher.dart';
 
 import 'ai.dart';
+import 'device.dart';
 import 'export.dart';
 import 'l10n/app_localizations.dart';
 
@@ -145,6 +147,7 @@ Future<void> openLink(String url) async {
 /// Returns true once the file is saved.
 Future<bool> saveFile(String name, Uint8List bytes) async {
   final safe = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+  if (Platform.isAndroid) return saveOnAndroid(safe.isEmpty ? 'CollabRater' : safe, bytes);
   final place = await getSaveLocation(suggestedName: safe.isEmpty ? 'CollabRater' : safe);
   if (place == null) return false;
   await XFile.fromData(bytes).saveTo(place.path);

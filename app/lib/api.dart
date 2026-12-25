@@ -4,6 +4,7 @@ import 'dart:math';
 
 import 'package:http/http.dart' as http;
 
+import 'device.dart';
 import 'store.dart';
 
 /// A refusal with a short name. The screens turn it into the user's language.
@@ -248,7 +249,7 @@ class PracticeApi extends Api {
   @override
   Future<List<SignedInDevice>> devices(String token) async {
     _who();
-    return const [SignedInDevice('Windows', thisDevice: true)];
+    return [SignedInDevice(deviceName, thisDevice: true)];
   }
 
   @override

@@ -328,6 +328,10 @@
 328|Rajoitetut ilmaiset tekoälyt eivät ole vielä käytössä. Voit käyttää omaa avaintasi.
 329|Olet toistaiseksi käyttänyt kaiken, minkä saat ilmaiseksi. Voit käyttää omaa avaintasi tai katsoa tilauksia.
 330|Asiakirjojen fontti
+331|Tästä laitteesta
+332|Laitteessa ei ole ääniä, joita sovellus voisi käyttää.
+333|Laitteessa on alle kolme ääntä, joten tekoälyt voivat käyttää samaa ääntä eri korkeuksilla.
+334|Laite muuttaa puheesi tekstiksi ja voi lähettää sen sitä varten Googlelle tai laitteen valmistajalle. CollabRater ei koskaan tallenna sitä. Tekoälyille ei lähetetä mitään, ennen kuin valitset Lähetä.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

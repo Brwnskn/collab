@@ -1,9 +1,11 @@
 import 'dart:async';
+import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'ai.dart';
+import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
 import 'languages.dart';
@@ -48,16 +50,23 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void initState() {
     super.initState();
+    _life = AppLifecycleListener(onHide: () {
+      if (w.ready) unawaited(w.save());
+    });
     w.addListener(_follow);
     _follow();
     w.onFinished = (m) {
-      if (w.settings.doneSound) SystemSound.play(SystemSoundType.alert);
+      if (w.settings.doneSound) unawaited(finishedSound());
       if (w.settings.readAloud) _read([m]);
     };
   }
 
+  /// Phones may close an app in the background at any moment, so save as soon as it leaves the screen.
+  late final AppLifecycleListener _life;
+
   @override
   void dispose() {
+    _life.dispose();
     w.removeListener(_follow);
     w.onFinished = null;
     for (final c in [_search, _message]) {
@@ -107,6 +116,8 @@ class _MainScreenState extends State<MainScreen> {
     final sending = w.send(words, to: to, files: files);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
     _message.clear();
+    // The keyboard covers half a phone, so it gets out of the way of the answers.
+    if (onPhone) FocusManager.instance.primaryFocus?.unfocus();
     setState(_files.clear);
     final sent = await sending;
     if (!mounted || sent) return;
@@ -120,9 +131,23 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _mic() async {
     final t = T.of(context);
     if (!w.settings.voiceNoticeSeen) {
-      if (!await confirm(context, t.voiceNotice, t.next)) return;
+      if (!await confirm(context, onPhone ? t.voiceNoticePhone : t.voiceNotice, t.next)) return;
       w.settings.voiceNoticeSeen = true;
       w.changed();
+    }
+    if (Platform.isAndroid) {
+      if (!mounted) return;
+      final language = Localizations.localeOf(context).toLanguageTag();
+      try {
+        final words = await listenOnAndroid(language);
+        if (words == null || words.isEmpty) return;
+        final gap = _message.text.isEmpty || _message.text.endsWith(' ') ? '' : ' ';
+        _message.text = '${_message.text}$gap$words';
+        _message.selection = TextSelection.collapsed(offset: _message.text.length);
+        return;
+      } on PlatformException {
+        // This device has no voice window. The keyboard may have its own microphone.
+      }
     }
     _messageFocus.requestFocus();
     await Future<void>.delayed(const Duration(milliseconds: 250));
@@ -143,7 +168,7 @@ class _MainScreenState extends State<MainScreen> {
               final f = await chooseFile(context);
               if (context.mounted) Navigator.pop(context, f);
             },
-            child: Text(t.fromComputer),
+            child: Text(onPhone ? t.fromPhone : t.fromComputer),
           ),
         ]),
       );
@@ -177,6 +202,9 @@ class _MainScreenState extends State<MainScreen> {
             ),
             child: LayoutBuilder(builder: (context, box) {
               final wide = box.maxWidth >= 1080;
+              // With the keyboard open on a phone, what is left goes to the chat.
+              final left = box.maxHeight - MediaQuery.viewInsetsOf(context).bottom;
+              final tight = left < 420;
               return CallbackShortcuts(
                 bindings: {
                   const SingleActivator(LogicalKeyboardKey.keyN, control: true): () => w.busy ? null : w.newChat(),
@@ -188,11 +216,11 @@ class _MainScreenState extends State<MainScreen> {
                 },
                 child: Scaffold(
                   key: _frame,
-                  appBar: _bar(context, t, wide),
+                  appBar: left < 260 ? null : _bar(context, t, wide),
                   drawer: wide ? null : Drawer(child: SafeArea(child: _left(context, t, drawer: true))),
                   endDrawer: wide ? null : Drawer(child: SafeArea(child: SingleChildScrollView(padding: const EdgeInsets.all(16), child: _right(context, t)))),
-                  body: Column(children: [
-                    if (w.practice)
+                  body: SafeArea(top: left < 260, bottom: false, child: Column(children: [
+                    if (w.practice && !tight)
                       Material(
                         color: const Color(0xFFFFF4D9),
                         child: InkWell(
@@ -213,7 +241,7 @@ class _MainScreenState extends State<MainScreen> {
                           SizedBox(width: 250, child: Material(color: Theme.of(context).colorScheme.surface, child: _left(context, t))),
                           const VerticalDivider(width: 1),
                         ],
-                        Expanded(child: _middle(context, t, wide)),
+                        Expanded(child: _middle(context, t, wide, left)),
                         if (wide) ...[
                           const VerticalDivider(width: 1),
                           SizedBox(
@@ -226,7 +254,7 @@ class _MainScreenState extends State<MainScreen> {
                         ],
                       ]),
                     ),
-                  ]),
+                  ])),
                 ),
               );
             }),
@@ -245,7 +273,7 @@ class _MainScreenState extends State<MainScreen> {
       title: Row(mainAxisSize: MainAxisSize.min, children: [
         widget.logo,
         const SizedBox(width: 10),
-        const Flexible(child: Text('CollabRater', overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.bold))),
+        const Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: Text('CollabRater', style: TextStyle(fontWeight: FontWeight.bold)))),
       ]),
       actions: wide
           ? [
@@ -379,12 +407,13 @@ class _MainScreenState extends State<MainScreen> {
 
   // --- Middle: the conversation ---
 
-  Widget _middle(BuildContext context, T t, bool wide) {
+  Widget _middle(BuildContext context, T t, bool wide, double left) {
+    final tight = left < 420;
     final c = w.current!;
     final waiting = c.messages.expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final talked = c.messages.where((m) => m.isAi && m.text.isNotEmpty).toList();
     return Column(children: [
-      Padding(
+      if (!tight) Padding(
         padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
         child: Row(children: [
           Expanded(
@@ -426,6 +455,8 @@ class _MainScreenState extends State<MainScreen> {
                     if (w.live case final m? when m.text.isNotEmpty) _bubble(context, t, c, m, done: false),
                     if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
+                    // With a phone's keyboard open there is no room below, so the help line moves into the chat.
+                    if (c.crisis && tight) CrisisCard(w.country),
                     if (!w.busy && talked.isNotEmpty)
                       Wrap(spacing: 8, runSpacing: 8, children: [
                         if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1)
@@ -444,9 +475,9 @@ class _MainScreenState extends State<MainScreen> {
           ),
         ),
       ),
-      if (c.crisis) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
-      if (!w.paid && !c.crisis && w.blockedBy == null) _ad(context, t),
-      Material(color: Theme.of(context).colorScheme.surface, child: Padding(padding: const EdgeInsets.all(12), child: _composer(context, t, c))),
+      if (c.crisis && !tight) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
+      if (!tight && !w.paid && !c.crisis && w.blockedBy == null) _ad(context, t),
+      Material(color: Theme.of(context).colorScheme.surface, child: SafeArea(top: false, child: Padding(padding: EdgeInsets.all(tight ? 6 : 12), child: _composer(context, t, c, tight)))),
     ]);
   }
 
@@ -566,7 +597,7 @@ class _MainScreenState extends State<MainScreen> {
         ),
       );
 
-  Widget _composer(BuildContext context, T t, Chat c) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+  Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         if (_files.isNotEmpty)
           Wrap(spacing: 6, children: [for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f)))]),
         Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -582,7 +613,7 @@ class _MainScreenState extends State<MainScreen> {
                 controller: _message,
                 focusNode: _messageFocus,
                 minLines: 1,
-                maxLines: 6,
+                maxLines: tight ? 3 : 6,
                 keyboardType: TextInputType.multiline,
                 decoration: InputDecoration(labelText: t.yourMessage),
               ),

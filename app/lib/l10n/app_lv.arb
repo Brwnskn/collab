@@ -329,5 +329,9 @@
   "builtInUsedUp": "Ierobežotie bezmaksas MI ir sasnieguši to uzturētāju robežu. Mēģini vēlāk vai izmanto savu atslēgu.",
   "builtInNotOpen": "Ierobežotie bezmaksas MI vēl nav pieejami. Vari lietot savu atslēgu.",
   "freeUsedUp": "Pagaidām esi izmantojis visu, kas tev ir bez maksas. Vari lietot savu atslēgu vai apskatīt plānus.",
-  "defaultFont": "Dokumentu fonts"
+  "defaultFont": "Dokumentu fonts",
+  "fromPhone": "No šīs ierīces",
+  "noVoicesPhone": "Šajā ierīcē nav balsu, ko lietotne varētu izmantot.",
+  "fewVoicesPhone": "Šajā ierīcē ir mazāk par trim balsīm, tāpēc MI var lietot vienu dažādos augstumos.",
+  "voiceNoticePhone": "Ierīce pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Google vai ražotājam. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt."
 }

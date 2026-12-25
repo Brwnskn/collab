@@ -328,6 +328,10 @@
 328|Riboti nemokami DI dar neveikia. Gali naudoti savo raktą.
 329|Kol kas išnaudojai viską, ką turi nemokamai. Gali naudoti savo raktą arba peržiūrėti planus.
 330|Dokumentų šriftas
+331|Iš šio įrenginio
+332|Šiame įrenginyje nėra balsų, kuriuos programėlė galėtų naudoti.
+333|Šiame įrenginyje mažiau nei trys balsai, todėl DI gali dalytis vienu skirtingo aukščio.
+334|Įrenginys paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Google“ arba gamintojui. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

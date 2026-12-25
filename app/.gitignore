@@ -8,3 +8,4 @@ pubspec.lock
 lib/l10n/app_localizations*.dart
 # Made fresh by the build until the app's permanent company name is chosen.
 windows/
+/android/

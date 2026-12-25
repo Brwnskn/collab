@@ -1,9 +1,28 @@
 import 'dart:ffi';
 import 'dart:io';
 
+import 'dart:ui';
+
 import 'package:flutter_tts/flutter_tts.dart';
 
-/// Reads replies aloud with the computer's own voices, one for each AI.
+/// Picks the voices worth offering on Android, which lists hundreds in every language.
+/// Only the user's language, and only voices that work without sending the words away.
+List<Map<String, String>> androidVoices(List<Map<String, String>> all, Locale locale) {
+  String place(Map<String, String> v) => (v['locale'] ?? '').replaceAll('_', '-').toLowerCase();
+  final language = locale.languageCode.toLowerCase();
+  final here = '$language-${(locale.countryCode ?? '').toLowerCase()}';
+  final mine = [
+    for (final v in all)
+      if (place(v).split('-').first == language && v['network_required'] != '1' && !(v['features'] ?? '').contains('notInstalled')) v,
+  ];
+  mine.sort((a, b) {
+    final near = (place(a) == here ? 0 : 1).compareTo(place(b) == here ? 0 : 1);
+    return near != 0 ? near : a['name']!.compareTo(b['name']!);
+  });
+  return mine;
+}
+
+/// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
   FlutterTts? _tts;
   List<Map<String, String>> _voices = [];
@@ -11,14 +30,24 @@ class Speech {
   bool get works => _tts != null;
   List<String> get voiceNames => [for (final v in _voices) v['name']!];
 
+  /// Android's own names look like "en-us-x-sfg-local", so there voices are numbered instead.
+  String label(String name, String voice) =>
+      Platform.isAndroid ? '$voice ${voiceNames.indexOf(name) + 1} (${_voices.firstWhere((v) => v['name'] == name)['locale']})' : name;
+
   Future<void> begin() async {
     try {
       final tts = FlutterTts();
       final found = await tts.getVoices as List?;
       _voices = [
         for (final v in found ?? const [])
-          if ((v as Map)['name'] != null) {'name': '${v['name']}', 'locale': '${v['locale'] ?? ''}'},
+          if ((v as Map)['name'] != null)
+            {
+              'name': '${v['name']}',
+              'locale': '${v['locale'] ?? ''}',
+              if (Platform.isAndroid) for (final k in const ['network_required', 'features']) k: '${v[k] ?? ''}',
+            },
       ];
+      if (Platform.isAndroid) _voices = androidVoices(_voices, PlatformDispatcher.instance.locale);
       await tts.awaitSpeakCompletion(true);
       _tts = tts;
     } catch (_) {
@@ -37,7 +66,7 @@ class Speech {
       final at = team.indexOf(line.ai).clamp(0, 2);
       final name = chosen[line.ai];
       final voice = _voices.where((v) => v['name'] == name).firstOrNull ?? (_voices.isEmpty ? null : _voices[at % _voices.length]);
-      if (voice != null) await tts.setVoice(voice);
+      if (voice != null) await tts.setVoice({'name': voice['name']!, 'locale': voice['locale']!});
       final shared = _voices.length < 3 && name == null;
       await tts.setPitch(shared ? const [1.0, 1.35, 0.7][at] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));

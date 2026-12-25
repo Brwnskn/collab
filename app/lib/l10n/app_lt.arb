@@ -329,5 +329,9 @@
   "builtInUsedUp": "Riboti nemokami DI pasiekė juos valdančių įmonių nustatytą ribą. Bandyk vėliau arba naudok savo raktą.",
   "builtInNotOpen": "Riboti nemokami DI dar neveikia. Gali naudoti savo raktą.",
   "freeUsedUp": "Kol kas išnaudojai viską, ką turi nemokamai. Gali naudoti savo raktą arba peržiūrėti planus.",
-  "defaultFont": "Dokumentų šriftas"
+  "defaultFont": "Dokumentų šriftas",
+  "fromPhone": "Iš šio įrenginio",
+  "noVoicesPhone": "Šiame įrenginyje nėra balsų, kuriuos programėlė galėtų naudoti.",
+  "fewVoicesPhone": "Šiame įrenginyje mažiau nei trys balsai, todėl DI gali dalytis vienu skirtingo aukščio.",
+  "voiceNoticePhone": "Įrenginys paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Google“ arba gamintojui. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti."
 }

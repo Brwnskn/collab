@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' show DateFormat;
 
 import 'api.dart';
+import 'device.dart';
 import 'l10n/app_localizations.dart';
 import 'languages.dart';
 import 'opening.dart';
@@ -355,14 +356,7 @@ class _CodePageState extends State<_CodePage> {
     super.dispose();
   }
 
-  void _submit() => widget.session.submitCode(_code.text, switch (defaultTargetPlatform) {
-        TargetPlatform.windows => 'Windows',
-        TargetPlatform.android => 'Android',
-        TargetPlatform.linux => 'Linux',
-        TargetPlatform.macOS => 'Mac',
-        TargetPlatform.iOS => 'iPhone or iPad',
-        TargetPlatform.fuchsia => 'Unknown device',
-      });
+  void _submit() => widget.session.submitCode(_code.text, deviceName);
 
   @override
   Widget build(BuildContext context) {

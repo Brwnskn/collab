@@ -328,6 +328,10 @@
 328|Piiratud tasuta TI-d pole veel saadaval. Võid kasutada oma võtit.
 329|Oled praeguseks kõik tasuta saadava ära kasutanud. Võid kasutada oma võtit või vaadata pakette.
 330|Dokumentide font
+331|Sellest seadmest
+332|Selles seadmes pole hääli, mida rakendus saaks kasutada.
+333|Selles seadmes on alla kolme hääle, seega võivad TI-d kasutada sama häält eri kõrgusega.
+334|Seade muudab su hääle tekstiks ja võib selle selleks Google’ile või tootjale saata. CollabRater ei salvesta seda kunagi. TI-dele ei saadeta midagi enne, kui valid Saada.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

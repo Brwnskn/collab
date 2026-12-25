@@ -328,6 +328,10 @@
 328|De begrænsede gratis AI’er er ikke åbne endnu. Du kan bruge din egen nøgle.
 329|Du har brugt alt det, du får gratis, for nu. Du kan bruge din egen nøgle eller se abonnementerne.
 330|Skrifttype til dokumenter
+331|Fra denne enhed
+332|Enheden har ingen stemmer, som appen kan bruge.
+333|Enheden har færre end tre stemmer, så AI’erne deler måske én med forskellig tonehøjde.
+334|Enheden laver din stemme om til tekst og kan sende den til Google eller producenten for at gøre det. CollabRater optager den aldrig. Intet sendes til AI’erne, før du vælger Send.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

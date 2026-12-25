@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:archive/archive.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
@@ -124,8 +125,21 @@ Uint8List toWord(List<Block> blocks) {
   return ZipEncoder().encodeBytes(zip);
 }
 
+/// The fonts that come with the Android app. The last one also has Arabic letters.
+Future<pw.ThemeData> _phoneFonts() async {
+  Future<pw.Font> font(String name) async => pw.Font.ttf(await rootBundle.load('platform/android/fonts/$name.ttf'));
+  return pw.ThemeData.withFont(
+    base: await font('arial'),
+    bold: await font('arial-bold'),
+    italic: await font('arial-italic'),
+    boldItalic: await font('arial-bolditalic'),
+    fontFallback: [await font('verdana')],
+  );
+}
+
 /// The computer's own fonts, so letters beyond English come out right.
 Future<pw.ThemeData?> _computerFonts() async {
+  if (Platform.isAndroid) return _phoneFonts();
   Future<pw.Font?> font(String name) async {
     final file = File('${Platform.environment['SystemRoot'] ?? r'C:\Windows'}\\Fonts\\$name');
     return await file.exists() ? pw.Font.ttf((await file.readAsBytes()).buffer.asByteData()) : null;

@@ -329,5 +329,9 @@
   "builtInUsedUp": "Piiratud tasuta TI-d on jõudnud neid haldavate ettevõtete piirini. Proovi hiljem või kasuta oma võtit.",
   "builtInNotOpen": "Piiratud tasuta TI-d pole veel saadaval. Võid kasutada oma võtit.",
   "freeUsedUp": "Oled praeguseks kõik tasuta saadava ära kasutanud. Võid kasutada oma võtit või vaadata pakette.",
-  "defaultFont": "Dokumentide font"
+  "defaultFont": "Dokumentide font",
+  "fromPhone": "Sellest seadmest",
+  "noVoicesPhone": "Selles seadmes pole hääli, mida rakendus saaks kasutada.",
+  "fewVoicesPhone": "Selles seadmes on alla kolme hääle, seega võivad TI-d kasutada sama häält eri kõrgusega.",
+  "voiceNoticePhone": "Seade muudab su hääle tekstiks ja võib selle selleks Google’ile või tootjale saata. CollabRater ei salvesta seda kunagi. TI-dele ei saadeta midagi enne, kui valid Saada."
 }

@@ -328,6 +328,10 @@
 328|A korlátozott ingyenes MI-k még nem érhetők el. Használhatod a saját kulcsodat.
 329|Egyelőre elhasználtad mindazt, amit ingyen kapsz. Használhatod a saját kulcsodat, vagy megnézheted a csomagokat.
 330|Dokumentumok betűtípusa
+331|Erről az eszközről
+332|Ezen az eszközön nincs az alkalmazás által használható hang.
+333|Ezen az eszközön háromnál kevesebb hang van, ezért az MI-k talán ugyanazt használják más hangmagassággal.
+334|Az eszközöd szöveggé alakítja a hangodat, és ehhez elküldheti a Google-nak vagy a gyártónak. A CollabRater soha nem rögzíti. Az MI-khez semmi nem jut el, amíg a Küldést nem választod.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

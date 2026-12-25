@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import 'ai.dart';
 import 'api.dart';
+import 'device.dart';
 import 'export.dart';
 import 'languages.dart';
 import 'files.dart';
@@ -469,10 +470,10 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               toggle(t.autoSwitch, s.autoSwitch, (v) => s.autoSwitch = v, note: t.autoSwitchNote),
               toggle(t.doneSound, s.doneSound, (v) => s.doneSound = v),
               heading(context, t.voice),
-              if (speech.voiceNames.isEmpty) Text(t.noVoices) else ...[
-                if (speech.voiceNames.length < 3) Text(t.fewVoices),
+              if (speech.voiceNames.isEmpty) Text(onPhone ? t.noVoicesPhone : t.noVoices) else ...[
+                if (speech.voiceNames.length < 3) Text(onPhone ? t.fewVoicesPhone : t.fewVoices),
                 for (final seat in w.current!.seats)
-                  pick(aiById(seat.ai).name, s.voices[seat.ai] ?? '', {'': t.automatic, for (final v in speech.voiceNames) v: v}, (v) {
+                  pick(aiById(seat.ai).name, s.voices[seat.ai] ?? '', {'': t.automatic, for (final v in speech.voiceNames) v: speech.label(v, t.voice)}, (v) {
                     // Two AIs never share a voice.
                     s.voices.removeWhere((ai, voice) => voice == v && ai != seat.ai);
                     v.isEmpty ? s.voices.remove(seat.ai) : s.voices[seat.ai] = v;
@@ -508,10 +509,13 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               heading(context, t.advanced),
               pick<double?>(t.creativity, s.creativity, {null: t.automatic, 0.2: t.low, 0.7: t.medium, 1.0: t.high}, (v) => s.creativity = v),
               pick(t.maxReply, s.maxTokens, {1000: '1,000', 2000: '2,000', 4000: '4,000', 8000: '8,000'}, (v) => s.maxTokens = v),
-              Text(t.shortcuts),
+              if (!onPhone) Text(t.shortcuts),
               heading(context, t.safety),
               Text(t.safetyNotice),
               OutlinedButton(onPressed: () => showReport(context, session), child: Text(t.reportAccount)),
+              TextButton(
+                  onPressed: () => showLicensePage(context: context, applicationName: 'CollabRater'),
+                  child: Text(MaterialLocalizations.of(context).viewLicensesButtonLabel)),
             ]);
           },
         ));
@@ -530,7 +534,9 @@ Future<void> makeBackup(BuildContext context, Workspace w) async {
 
 Future<void> bringBack(BuildContext context, Workspace w) async {
   final t = T.of(context);
-  final file = await openFile(acceptedTypeGroups: const [XTypeGroup(label: 'CollabRater', extensions: ['collabrater'])]);
+  final file = await openFile(
+      // Android does not know this kind of file, so there every file can be picked.
+      acceptedTypeGroups: onPhone ? const [] : const [XTypeGroup(label: 'CollabRater', extensions: ['collabrater'])]);
   if (file == null || !context.mounted) return;
   final password = await askText(context, t.restore, secret: true, note: t.restoreNote, button: t.restore);
   if (password == null) return;
@@ -660,7 +666,7 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
 
 Future<Attachment?> chooseFile(BuildContext context) async {
   final t = T.of(context);
-  final file = await openFile(acceptedTypeGroups: [XTypeGroup(label: t.files, extensions: fileTypes)]);
+  final file = await openFile(acceptedTypeGroups: onPhone ? const [] : [XTypeGroup(label: t.files, extensions: fileTypes)]);
   if (file == null) return null;
   try {
     if (await file.length() > fileLimit) throw const FileProblem('too_big');

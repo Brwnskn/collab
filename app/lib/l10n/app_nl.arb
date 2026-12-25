@@ -329,5 +329,9 @@
   "builtInUsedUp": "De beperkte gratis AI’s hebben een limiet bereikt van de bedrijven die ze aanbieden. Probeer het later opnieuw of gebruik je eigen sleutel.",
   "builtInNotOpen": "De beperkte gratis AI’s zijn nog niet beschikbaar. Je kunt je eigen sleutel gebruiken.",
   "freeUsedUp": "Je hebt voorlopig alles gebruikt wat je gratis krijgt. Je kunt je eigen sleutel gebruiken of de abonnementen bekijken.",
-  "defaultFont": "Lettertype voor documenten"
+  "defaultFont": "Lettertype voor documenten",
+  "fromPhone": "Van dit apparaat",
+  "noVoicesPhone": "Dit apparaat heeft geen stemmen die de app kan gebruiken.",
+  "fewVoicesPhone": "Dit apparaat heeft minder dan drie stemmen, dus de AI’s delen er misschien één op verschillende toonhoogtes.",
+  "voiceNoticePhone": "Je apparaat zet je stem om in tekst en kan die daarvoor naar Google of de fabrikant sturen. CollabRater neemt hem nooit op. Er gaat niets naar de AI’s tot je Versturen kiest."
 }
