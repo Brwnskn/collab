@@ -1,0 +1,336 @@
+1|Prooviversioon. Sisseehitatud TI-d annavad harjutusvastuseid. Sinu oma võtmega TI-d on päris ja see ettevõte võib sinult raha võtta.
+2|Harjutuskood: {code}
+3|Keel
+4|Sama mis seadmes
+5|Hele või tume
+6|Peaaegu valmis. Kutsume su TI-d kokku.
+7|Proovi uuesti
+8|Tagasi
+9|Jätka
+10|CollabRater pole sinu riigis veel saadaval.
+11|Sinu TI-d töötavad koos
+12|Loo konto üks kord ja kasuta seda igas seadmes.
+13|Loo konto
+14|Mul on juba konto
+15|Millal sa sündisid?
+16|CollabRater on mõeldud täiskasvanutele alates 18. eluaastast. Sinu sünnikuupäeva ei salvestata.
+17|Kuu
+18|Aasta
+19|Enne alustamist
+20|CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, võib inimene sõnumid üle vaadata ja me võime neist teatada politseile või muule asutusele. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.
+21|CollabRater on teenusepakkuja, mitte TI-ettevõte. Me ei võta TI-mudelite eest raha ja iga TI-ettevõte seab oma piirangud.
+22|Nõustun
+23|Mis on sinu e-posti aadress?
+24|Saadame sulle 6-kohalise koodi. Parooli ei ole.
+25|E-post
+26|Saada mulle kood
+27|Vaata oma e-posti
+28|Sisesta kood, mille saatsime aadressile {email}. See kehtib 10 minutit.
+29|Kood
+30|Logi sisse
+31|Kasuta teist aadressi või saada uus kood
+32|Oled nimekirjas
+33|Laseme iga päev sisse kindla arvu uusi inimesi. Kirjutame sulle, kui on sinu kord.
+34|Peame su registreerumise üle vaatama
+35|Mõned andmed sinu riigi kohta ei klappinud. Inimene vaatab need üle.
+36|Sinu konto
+37|Sisse logitud: {email}
+38|Pakett: tasuta. 6 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.
+39|Pakett: tasuline. Ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole.
+40|Sisse logitud seadmed
+41|See seade
+42|Logi välja
+43|Logi kõikjalt välja
+44|Kustuta minu konto
+45|Kas kustutada konto? Seda ei saa tagasi võtta.
+46|Loobu
+47|Sinu konto on kustutatud
+48|Veel üks samm: ava pood, kus maksid, ja tühista seal tellimus, muidu võib see edasi raha võtta.
+49|CollabRater on mõeldud täiskasvanutele alates 18. eluaastast. Sa ei saa praegu registreeruda.
+50|Kontrolli oma sünnikuud ja -aastat.
+51|See aadress ei tundu õige. Kontrolli seda ja proovi uuesti.
+52|Kood on vale või aegunud. Proovi uuesti või saada uus.
+53|Oota {minutes} min ja proovi siis uuesti.
+54|Täna ei saa me rohkem koode saata. Proovi homme.
+55|CollabRateriga ei saa ühendust. Kontrolli internetiühendust.
+56|Meie poolel läks midagi valesti. Proovi uuesti.
+57|Testimisvahendite jaoks puuduta siia.
+58|Võta vastu
+59|Reklaam
+60|Aitäh. Vaatame selle reklaami üle.
+61|Lisa fail
+62|Lisa fail, kuni 10 MB
+63|Lisa võti
+64|Lisa oma võti
+65|Lisa plaani
+66|Täpsemad
+67|TI-meeskond
+68|Keel, milles TI-d vastavad
+69|Kinnita
+70|Kinnitatud. See on plaanis.
+71|Vaheta TI-d, kui üks saab otsa
+72|Tasulises paketis võtab töö üle teine sisseehitatud TI. Rakendus ütleb, milline.
+73|Automaatne
+74|Varunda
+75|Vali vähemalt 8 märgiga parool. Kadunud parooli ei saa taastada. Sinu TI-võtmed ei ole varukoopias.
+76|Suured failid maksavad oma võtmega rohkem.
+77|See konto on blokeeritud
+78|CollabRater on mõeldud täiskasvanutele alates 18. eluaastast ja see konto võib kuuluda kellelegi nooremale. Kui oled täiskasvanu, kinnita see e-postiga ja maksa blokeeringu eemaldamiseks kaardiga ühekordselt 50 senti. Kui oled ohus, helista kohalikule hädaabinumbrile.
+79|Eemalda konto blokeering
+80|Saad igal ajal tühistada poes, kus maksid. Tasuline pakett kehtib kuu lõpuni.
+81|Vestlus
+82|See vestlus: umbes {amount}
+83|Vestluse valikud
+84|Kontrolli väiteid
+85|Kontrollin…
+86|Vali oma TI-d
+87|Vali ülesanne
+88|Sulge
+89|Koodi ülevaatus
+90|Ühenda üheks vastuseks
+91|Ühine vastus
+92|Kopeeritud
+93|Kopeeri
+94|Hinnangud ilma maksudeta, 24. detsembril 2026 kontrollitud hindadega. Kehtib TI-ettevõtte enda arve.
+95|Sel kuul: umbes {amount}
+96|Loovus (mõni mudel eirab seda või keeldub)
+97|Sa oled oluline ega pea seda üksi läbi tegema. {name}: {number}. Otseses ohus helista {emergency}.
+98|Sa oled oluline ega pea seda üksi läbi tegema. Leia altpoolt oma riigi abitelefon. Otseses ohus helista kohalikule hädaabinumbrile.
+99|Salvestatud tööd ei õnnestunud avada, seega alustad puhtalt lehelt. Vana fail pandi kõrvale, seda ei kustutatud.
+100|Tume
+101|Kustuta
+102|Kustuta kõik vestlused
+103|Kas kustutada see vestlus? Seda ei saa tagasi võtta.
+104|Kas kustutada kõik selle seadme vestlused? Seda ei saa tagasi võtta.
+105|Kas kustutada see dokument? Seda ei saa tagasi võtta.
+106|Kas kustutada see projekt ja selle failid? Vestlused ja dokumendid jäävad alles.
+107|Arutelu seaded
+108|Dokumendi valikud
+109|Mängi heli, kui vastus on valmis
+110|Täna maksta: $0. Kaarti pole vaja.
+111|Täna maksta: {price} ja võimalik maks. Uueneb iga kuu sama hinnaga, kuni tühistad. Pood näitab täpset summat enne maksmist.
+112|Muuda
+113|Redaktor
+114|Kui keegi on ohus, helista {number}.
+115|Kui keegi on ohus, helista kohalikule hädaabinumbrile.
+116|Kiire
+117|Selles arvutis on alla kolme hääle, seega võivad TI-d kasutada sama häält eri kõrgusega. Hääli saad lisada Windowsi seadetes jaotises Aeg ja keel, Kõne.
+118|Faili ei õnnestunud lugeda. See võib olla rikutud või lukus.
+119|Fail ületab 10 MB piiri.
+120|CollabRater ei oska sellist faili lugeda.
+121|Failid
+122|Märkused ja piirangud
+123|Tasuta
+124|Mida saad tasuta
+125|6 tundi nädalas
+126|Piiratud tasuta TI-d
+127|Sisseehitatud, ilma võtme ja kaardita. Need võivad selleks päevaks otsa saada.
+128|20 sõnumit päevas
+129|Sellest arvutist
+130|programmeerimine
+131|Hea selleks: {what}
+132|üldine kasutus
+133|keeled
+134|matemaatika
+135|uurimistöö
+136|kirjutamine
+137|Karm
+138|Kuula kogu vestlust
+139|Kõrge
+140|Oled selle nädala 6 tasuta tundi ära kasutanud. Need algavad uuesti {day}. Vestlusi ja plaane saad endiselt lugeda.
+141|Eira
+142|Paranda minu teksti
+143|Kirjutamisabi vajab TI-d. Lisa selle kasutamiseks oma võti. Redaktor ise töötab ka ilma.
+144|Püsijuhised igaks vestluseks
+145|{name} tegeleb sellega
+146|Lukusta minu võtmed parooliga
+147|Sisestad selle iga kord rakendust avades ühe korra. Kadunud parooli ei saa taastada, aga võtmed saad uuesti lisada.
+148|Oma võtmega kasutatu eest maksad otse TI-ettevõttele. CollabRater ei sisalda ega juhi neid tasusid.
+149|1. Ava ettevõtte võtmete leht ja logi seal sisse.\n2. Loo uus võti ja kopeeri see.\n3. Kleebi see alla.\nTellimus nagu ChatGPT Plus ei sisalda võtit.
+150|Võti töötab ja on salvestatud.
+151|Võtmega kasutab CollabRater sinu enda kontot TI-ettevõttes. See jääb selles seadmes lukku ega jõua kunagi CollabRaterisse.
+152|Võtmed ja kulud
+153|Peida vandesõnad
+154|Suur
+155|Juhtiv TI
+156|Täna on alles {messages} sõnumit 20-st, sel nädalal {hours} h {minutes} min
+157|Hele
+158|Kuula
+159|ChatGPT, Claude, Gemini ja Perplexity vajavad sinu enda võtit.
+160|{price} kuus: ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole. TI-d on eraldi.
+161|Võtit veel pole? Alusta piiratud tasuta TI-dega.
+162|Pikk
+163|Välimus
+164|Madal
+165|Osuta tekstile, mis võib tunduda masina kirjutatud
+166|See on soovitus ja sellised kontrollid eksivad sageli.
+167|Tee juhtivaks
+168|Pikim vastus, tokenites
+169|Keskmine
+170|Oled tänased 20 sõnumit piiratud tasuta TI-dega ära kasutanud. See on CollabRateri enda piir ja algab südaööl uuesti. Oma võtmega saad jätkata.
+171|Leebe
+172|Mudel
+173|Selle kuu kulu
+174|Vii projekti
+175|Mina kirjutan nii
+176|Uus vestlus
+177|Uus dokument
+178|Uus projekt
+179|20 sõnumi päevapiiri pole
+180|Projekti pole
+181|Ajapiirangut pole
+182|Selles arvutis pole hääli, mida rakendus saaks kasutada.
+183|Pole
+184|Tavaline
+185|Midagi pole parandada.
+186|Ava ettevõtte {company} võtmete leht
+187|Tasulised TI-d, sinu oma võtmega
+188|Maksad otse TI-ettevõttele.
+189|Tasuline pakett: ajapiirangut pole
+190|Kasuta vähemalt 8 märki.
+191|Kleebi oma võti
+192|CollabRater annab su TI-dele ühise ruumi koos töötamiseks. Need näevad üksteise vastuseid, juhtiv TI räägib rühma eest ja sinu kinnitatud muudatused lähevad ühisesse plaani.
+193|Vali kuni kolm, ükskõik millises koosluses. Igaüks võib olla juhtiv TI, kes vastab rühma eest.
+194|Vali pakett, et näha, kui palju täna maksaksid.
+195|Lisa plaani
+196|Üks plaan selle vestluse jaoks. TI-d võivad muudatusi soovitada, aga ilma sinu kinnituseta ei lähe sinna midagi.
+197|Muuda punkti {n}
+198|Plaan on tühi.
+199|Eemalda punkt {n}
+200|Paketid
+201|Harjutus: sul on tasuta pakett.
+202|Harjutus: sul on tasuline pakett. Raha ei võetud.
+203|Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtete piirangud ja tasud kehtivad endiselt.
+204|{price} kuus
+205|Meil pole selle mudeli hinda, seega selle kulu siin ei arvestata.
+206|Privaatsus ja andmed
+207|Vestlused, dokumendid ja võtmed jäävad selles seadmes lukku. Sõnumid sisseehitatud TI-le liiguvad läbi meie teenuse ja neid ei salvestata. Iga TI, mida kasutad, saab vestluse ja järgib oma privaatsuspoliitikat.
+208|{ai} teatab, et sinu sealsel kontol pole enam raha. Lisa seda nende veebilehel.
+209|{ai} keeldus sellest. Piirang on selle ettevõtte, mitte CollabRateri oma. Võid proovida teist TI-d.
+210|{ai} ei saa seda faili lugeda.
+211|{ai} ei võtnud seda võtit vastu. Kontrolli seda või loo uus.
+212|Selle piiri seab {ai}, mitte CollabRater. Proovi hiljem või kasuta teist TI-d.
+213|{ai} pole selles versioonis veel saadaval. Võid kasutada oma võtit.
+214|{ai}: ühendust ei saa. Kontrolli internetiühendust. Teised jätkavad.
+215|{ai} ei saanud seekord vastata. Teised jätkavad.
+216|Projektid
+217|Hoia ühe töö vestlused, dokumendid ja failid koos.
+218|Loe vastused ise ette
+219|Realistlik
+220|Lükka tagasi
+221|Tagasi lükatud. Seda pole plaanis.
+222|Eemalda
+223|Eemalda reklaamid
+224|Eemalda see võti
+225|Ära enam lukusta minu võtmeid
+226|Nimeta ümber
+227|Vastuste pikkus
+228|Teata kontost
+229|Teata sellest reklaamist
+230|Kui arvad, et konto kuulub alla 18-aastasele, sisesta selle e-posti aadress. Inimene vaatab iga teate üle.
+231|Harjutus: midagi ei saadetud.
+232|Aitäh. Inimene vaatab selle üle.
+233|Taasta
+234|Ei avanenud. Kontrolli parooli ja faili. Midagi ei muudetud.
+235|Sisesta varukoopia parool. Sellest seadmest ei eemaldata midagi.
+236|Toodi tagasi: {count}
+237|Vaata see kood üle
+238|Lisaringid TI-de vahel
+239|0 · Vastab juhtiv TI
+240|Reklaamid
+241|Kasuta oma TI-võtmeid
+242|Piiratud tasuta TI-d
+243|Kuni kolm TI-d ühes vestluses
+244|Aktiivne vestlusaeg
+245|Turvalisus
+246|Turvakontroll jäi pooleli, seega midagi ei saadetud. Proovi uuesti.
+247|Sama, milles kirjutan
+248|Näidisreklaam · sinu kohalik rattapood
+249|Salvesta
+250|Faili ei salvestatud.
+251|Salvesta PDF-ina
+252|Salvesta Wordina
+253|Salvestatud
+254|Salvestatud võti: {key}
+255|Otsi vestlustest
+256|Saada
+257|Saada vestlusse
+258|Seaded
+259|Ühine plaan
+260|Lühike
+261|Kiirklahvid: Ctrl+N uus vestlus, Ctrl+F otsing, Enter saada, Shift+Enter uus rida, Esc peata.
+262|Aeglane
+263|Ütle oma sõnum
+264|Lugemise kiirus
+265|Sinu võtmed on sel kuul maksnud umbes {amount}.
+266|Alusta kirjutamist
+267|Peata
+268|Peata hääled
+269|Seda ei saadetud. CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kui kirjutad lugu, võid paluda stseeni ilma päris juhisteta.
+270|Seda ei saadetud, sest see rikub meie vihavastast reeglit. Jäta see osa välja. Kui see kordub, võidakse su konto peatada. Kirjuta meile, kui arvad, et see on viga.
+271|Maksmine pole veel avatud. Sinult pole raha võetud.
+272|Soovita juhtivat TI-d selleks:
+273|{name} on nüüd juhtiv TI. Saad seda muuta.
+274|{old} jõudis piirini, seega võttis töö üle {next}. See vestlus läheb nüüd TI-le {next}.
+275|Ajutine
+276|Ajutine vestlus
+277|Seda vestlust ei salvestata. See kaob, kui rakenduse sulged.
+278|Vii juhtiv TI piirini
+279|Proovi ja salvesta
+280|Kasuta selle nädala tunnid ära
+281|Kasuta tänased sõnumid ära
+282|{name} ütleb nüüd, et on piirini jõudnud.
+283|Kus kasutaja asub
+284|Lähtesta kõik piirangud
+285|Testimisvahendid
+286|Need on ainult prooviversioonis. Nii näed, mida kliendid näevad.
+287|Turvaekraanide proovimiseks saada üks neist sõnumitest: test crisis, test hate, test threat, test under 18.
+288|Proovin…
+289|Vestluse teksti suurus
+290|Redaktorisse
+291|Kõigile
+292|Saaja: {name}
+293|Isegi kui sul on TI-ettevõttes piiramatu pakett, võib see ettevõte sõnumeid piirata, viivitada või blokeerida. Kui sinu sõnumid või vastused ei jõua TI-ettevõtte teenuse tõttu kohale, ei vastuta CollabRater selle eest.
+294|Ava lukk
+295|Sisesta võtmete parool
+296|Pealkirjata
+297|Kasuta klaviatuuri mikrofoni. Sinu sõnad ilmuvad sõnumiväljale.
+298|Väga suur
+299|Vaata pakette
+300|Vägivald lugudes
+301|Sinu sõnad, mida redaktor ei puutu
+302|Hääl
+303|Windows muudab su hääle tekstiks ja võib selle selleks Microsoftile saata. CollabRater ei salvesta seda kunagi. TI-dele ei saadeta midagi enne, kui valid Saada.
+304|Ootab sinu kinnitust
+305|Hoiata mind, kui kulu on
+306|Valvur
+307|Otsib kahtlaseid väiteid. Märkused ei ole tõendid ja iga kontroll kasutab lisasõnumeid.
+308|Veebiotsing uutes vestlustes sees
+309|Veebiotsing
+310|Sinu oma võtmega TI-dele. Võib maksta rohkem.
+311|Mille kallal need töötama peaksid?
+312|Mille kallal see töötab (valikuline)
+313|Tekstiredaktor
+314|See parool ei sobinud.
+315|Jah
+316|Sina
+317|Igaühe üle otsustad sina.
+318|Sinu vestlused
+319|Sinu sõnum
+320|See vastus eemaldati, sest see rikub meie turvareegleid. Teised jätkavad.
+321|Gemini Flash on tasuta, sest Google võib kasutada su sõnumeid oma toodete parandamiseks ja sealsed inimesed võivad neid lugeda. Ära saada midagi isiklikku.
+322|Loome koos midagi
+323|CollabRater käivitub… {seconds} s
+324|Sinu e-post on kinnitatud. Kui oled täiskasvanu, maksa kaardiga ühekordselt 50 senti, tule siis tagasi ja puuduta nuppu uuesti.
+325|Selle konto blokeeris inimene, seega peab selle üle vaatama inimene.
+326|Kirja ei õnnestunud saata. Proovi minuti pärast uuesti.
+327|Piiratud tasuta TI-d on jõudnud neid haldavate ettevõtete piirini. Proovi hiljem või kasuta oma võtit.
+328|Piiratud tasuta TI-d pole veel saadaval. Võid kasutada oma võtit.
+329|Oled praeguseks kõik tasuta saadava ära kasutanud. Võid kasutada oma võtit või vaadata pakette.
+330|Dokumentide font
+1001|Sinu CollabRateri kood
+1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
+1003|CollabRaterisse sisselogimine
+1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
+1005|Sinu CollabRateri konto on valmis
+1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.

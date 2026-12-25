@@ -383,7 +383,11 @@ class _MainScreenState extends State<MainScreen> {
           Badge(
             isLabelVisible: waiting > 0,
             label: Text('$waiting'),
-            child: OutlinedButton(key: const Key('plan'), onPressed: () => showPlan(context, w), child: Text(t.sharedPlan)),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 190),
+              child: OutlinedButton(
+                  key: const Key('plan'), onPressed: () => showPlan(context, w), child: Text(t.sharedPlan, textAlign: TextAlign.center)),
+            ),
           ),
         ]),
       ),
@@ -578,8 +582,13 @@ class _MainScreenState extends State<MainScreen> {
           DropdownButton<String?>(
             value: c.seats.any((s) => s.ai == _to) ? _to : null,
             items: [
-              DropdownMenuItem(value: null, child: Text(t.toEveryone)),
-              for (final s in c.seats) DropdownMenuItem(value: s.ai, child: Text(t.toOne(aiById(s.ai).name))),
+              // Kept narrow enough for a small phone in every language.
+              for (final (value, words) in [(null, t.toEveryone), for (final s in c.seats) (s.ai, t.toOne(aiById(s.ai).name))])
+                DropdownMenuItem(
+                  value: value,
+                  child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 230), child: Text(words, maxLines: 1, overflow: TextOverflow.ellipsis)),
+                ),
             ],
             onChanged: (v) => setState(() => _to = v),
           ),

@@ -289,7 +289,7 @@
 289|Keskustelun tekstikoko
 290|Editoriin
 291|Kaikille
-292|Vastaanottaja: {name}
+292|Vain {name}
 293|Vaikka sinulla olisi rajaton tilaus tekoäly-yrityksessä, yritys voi silti rajoittaa, viivyttää tai estää viestejä. Jos viestisi tai vastaukset eivät mene perille tekoäly-yrityksen palvelun vuoksi, CollabRater ei ole vastuussa.
 294|Avaa lukitus
 295|Kirjoita avaintesi salasana

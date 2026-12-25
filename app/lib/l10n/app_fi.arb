@@ -291,7 +291,7 @@
   "textSize": "Keskustelun tekstikoko",
   "toEditor": "Editoriin",
   "toEveryone": "Kaikille",
-  "toOne": "Vastaanottaja: {name}",
+  "toOne": "Vain {name}",
   "unlimitedNotice": "Vaikka sinulla olisi rajaton tilaus tekoäly-yrityksessä, yritys voi silti rajoittaa, viivyttää tai estää viestejä. Jos viestisi tai vastaukset eivät mene perille tekoäly-yrityksen palvelun vuoksi, CollabRater ei ole vastuussa.",
   "unlock": "Avaa lukitus",
   "unlockKeys": "Kirjoita avaintesi salasana",

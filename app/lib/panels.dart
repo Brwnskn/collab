@@ -45,7 +45,8 @@ class AiPicker extends StatelessWidget {
             Row(children: [
               Expanded(child: Text(t.suggestFor)),
               DropdownButton<Good>(
-                hint: Text(t.chooseTask),
+                hint: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 150), child: Text(t.chooseTask, maxLines: 1, overflow: TextOverflow.ellipsis)),
                 items: [for (final g in Good.values) DropdownMenuItem(value: g, child: Text(goodWord(t, g)))],
                 onChanged: (g) {
                   if (g == null) return;

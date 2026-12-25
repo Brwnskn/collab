@@ -24,6 +24,14 @@ export const mailWords = {
   "Din CollabRater-konto er klar",
   "Det er din tur. Åbn CollabRater, og log ind med denne e-mail."
  ],
+ "el": [
+  "Ο κωδικός σου για το CollabRater",
+  "Ο κωδικός σου για το CollabRater είναι {code}\n\nΙσχύει για {minutes} λεπτά. Μην τον δώσεις σε κανέναν.\n\nΑν δεν ζήτησες εσύ τον κωδικό, αγνόησε αυτό το email.",
+  "Σύνδεση στο CollabRater",
+  "Κάποιος προσπάθησε να συνδεθεί στο CollabRater με αυτό το email, αλλά δεν έχει ακόμα λογαριασμό.\n\nΑν ήσουν εσύ, άνοιξε την εφαρμογή και πάτησε Δημιουργία λογαριασμού. Αν όχι, αγνόησε αυτό το email.",
+  "Ο λογαριασμός σου στο CollabRater είναι έτοιμος",
+  "Ήρθε η σειρά σου. Άνοιξε το CollabRater και συνδέσου με αυτό το email."
+ ],
  "es": [
   "Tu código de CollabRater",
   "Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.",
@@ -31,6 +39,14 @@ export const mailWords = {
   "Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.",
   "Tu cuenta de CollabRater está lista",
   "Es tu turno. Abre CollabRater e inicia sesión con este correo."
+ ],
+ "et": [
+  "Sinu CollabRateri kood",
+  "Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.",
+  "CollabRaterisse sisselogimine",
+  "Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.",
+  "Sinu CollabRateri konto on valmis",
+  "On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse."
  ],
  "fi": [
   "CollabRater-koodisi",
