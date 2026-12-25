@@ -4,8 +4,9 @@ import 'package:flutter/material.dart';
 
 import 'l10n/app_localizations.dart';
 
-/// Long enough for people to remember the name. The owner chose more than three seconds.
-const openingTime = Duration(seconds: 6);
+/// Chosen by the owner: long enough to remember the name, and any longer is a nuisance.
+/// It only stays longer on a device that is still loading.
+const openingTime = Duration(seconds: 5);
 
 /// The first thing people see: the owner's picture, and how long loading is taking.
 class Opening extends StatefulWidget {
@@ -29,12 +30,15 @@ class _OpeningState extends State<Opening> {
     super.initState();
     const beat = Duration(milliseconds: 50);
     _timer = Timer.periodic(beat, (timer) {
+      // Counts real time, also on a slow device that misses beats.
+      _passed = beat * timer.tick;
+      // The moment the bar is full, the page goes.
       if (_passed >= widget.least && widget.ready()) {
         timer.cancel();
         widget.onDone();
-        return;
+      } else {
+        setState(() {});
       }
-      setState(() => _passed += beat);
     });
   }
 

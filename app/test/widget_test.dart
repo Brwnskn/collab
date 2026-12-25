@@ -654,14 +654,15 @@ void main() {
       await world.w.open();
       await world.session.begin();
       final picture = find.bySemanticsLabel(RegExp('create something together'));
-      for (var i = 0; i < 110; i++) {
+      for (var i = 0; i < 98; i++) {
         await tester.pump(const Duration(milliseconds: 50));
       }
-      expect(picture, findsOneWidget, reason: 'still there after five and a half seconds');
+      expect(picture, findsOneWidget, reason: 'still there just before five seconds');
       expect(find.text(lock.number), findsNothing);
-      await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
-      expect(picture, findsNothing);
+      for (var i = 0; i < 3; i++) {
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+      expect(picture, findsNothing, reason: 'gone as soon as the bar is full');
       expect(find.text(lock.number), findsOneWidget);
       expect(find.text('Create account'), findsNothing);
       await tester.runAsync(() => lock.enter(code));
