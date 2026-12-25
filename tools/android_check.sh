@@ -8,7 +8,8 @@ trap 'kill $helper 2>/dev/null || true; python3 ../tools/show_pictures.py "$pict
 adb shell settings put secure show_ime_with_hard_keyboard 0
 
 flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=PICTURES=http://10.0.2.2:9999
-adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null' | grep -i "test plan.*pdf"
+# Old Android has no Documents folder, and says so with an error.
+adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null || true' | grep -i "test plan.*pdf"
 
 app=com.bsquared.collabrater.test
 adb install -r build/app/outputs/flutter-apk/app-release.apk

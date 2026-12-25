@@ -68,6 +68,19 @@ The download only appears after every test passes, including a walk through the 
 
 In the test copy, the built-in AIs give practice answers, and no emails or payments happen. ChatGPT, Claude, Gemini and Perplexity are real once you add a key, and that company can charge you. Your work stays saved on the computer. Tap the yellow bar for test tools.
 
+## Try the Android test copy
+
+1. On github.com, open this repository and choose Actions.
+2. Open the newest green run of "Android test copy".
+3. Under Artifacts, download `CollabRater-Android-test-copy`, open the zip and send the `.apk` file inside to the phone.
+4. Open it on the phone. Android asks to allow installing from this source, and Play Protect may warn, because the copy is not from a store.
+
+It needs Android 7 or newer. The download only appears after the app has been used, saved a file and been installed on two pretend phones, one old and small and one new.
+
+**The tester lock.** The test copy shows a number that belongs to that one phone, and stays shut until it gets a code for that number. Carl makes codes on his private "Tester codes" page, and each one ends on a set day. The copy can still be passed on, but it won't open anywhere else. A factory reset gives a phone a new number, so it needs a new code. The app holds only `TESTER_KEY`, which checks codes and can't make them. A build without `TESTER_KEY` has no lock, which is how the store copy must be built.
+
+**How it is made.** The Android project is created fresh each time by `tools/make_android.sh`, from the parts in `app/platform/android/`. The app's permanent name is `com.bsquared.collabrater` and can never change once it is in a store; test copies add `.test`. The signing key in this repository is for test copies only. The store key must never be put in this repository or in a chat, and a copy must be kept safe. PDFs use open fonts that look like Arial, Times New Roman and the others; their licences are in the app.
+
 ## Before real people can use it
 
 - A Cloudflare account on the free plan, with no card on file. It runs the server, the built-in AIs, the database and the backups.

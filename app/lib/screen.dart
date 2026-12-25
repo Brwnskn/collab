@@ -273,7 +273,7 @@ class _MainScreenState extends State<MainScreen> {
       title: Row(mainAxisSize: MainAxisSize.min, children: [
         widget.logo,
         const SizedBox(width: 10),
-        const Flexible(child: Text('CollabRater', overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.bold))),
+        const Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: Text('CollabRater', style: TextStyle(fontWeight: FontWeight.bold)))),
       ]),
       actions: wide
           ? [
