@@ -225,14 +225,14 @@ void main() {
         if (size.width < 1080) await tap(tester, find.byType(PopupMenuButton<int>));
         await tap(tester, find.byKey(const Key('help')));
         for (final s in helpWords['en']!) {
-          await tap(tester, find.text(s.title));
+          await tap(tester, find.text(s.title).last);
           for (final topic in s.topics) {
             await tap(tester, find.text(topic.title).last);
             expect(tester.takeException(), isNull, reason: topic.title);
             expect(find.text(topic.text.split('\n').first), findsWidgets, reason: topic.title);
             await tap(tester, find.text(topic.title).last);
           }
-          await tap(tester, find.text(s.title));
+          await tap(tester, find.text(s.title).last);
         }
         await tester.enterText(find.byKey(const Key('searchHelp')), 'cancel');
         await tester.pumpAndSettle();
@@ -241,12 +241,18 @@ void main() {
         await tester.pumpAndSettle();
         expect(find.textContaining('Nothing found'), findsOneWidget);
         await tester.enterText(find.byKey(const Key('searchHelp')), '');
+        final report = FlutterError.onError;
+        FlutterError.onError = (details) {
+          debugPrint('WHERE $details'.split('\n').take(40).join(' / '));
+          report?.call(details);
+        };
         for (final language in ['ar', 'de']) {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();
-          expect(tester.takeException(), isNull);
+          expect(tester.takeException(), isNull, reason: language);
           expect(find.text('Getting started'), findsOneWidget);
         }
+        FlutterError.onError = report;
         world.session.setLanguage('en');
         await tester.pumpAndSettle();
         await tester.tap(find.byTooltip('Close').last);
