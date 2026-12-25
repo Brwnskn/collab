@@ -1,0 +1,264 @@
+testCopy|Test copy. The built-in AIs give practice answers. AIs on your own key are real, and that company can charge you.|Testversion. Die eingebauten KIs geben Übungsantworten. KIs mit deinem eigenen Schlüssel sind echt, und das Unternehmen kann dir Kosten berechnen.
+openTestTools|Tap here for test tools.|Tippe hier für Testwerkzeuge.
+accept|Accept|Übernehmen
+ad|Ad|Anzeige
+adReported|Thank you. We’ll look at this ad.|Danke. Wir sehen uns diese Anzeige an.
+addFile|Add a file|Datei hinzufügen
+addFileLimit|Add a file, up to 10 MB|Datei hinzufügen, bis 10 MB
+addKey|Add key|Schlüssel hinzufügen
+addOwnKey|Add your own key|Eigenen Schlüssel hinzufügen
+addToPlan|Add to the plan|Zum Plan hinzufügen
+advanced|Advanced|Erweitert
+aiTeam|AI team|KI-Team
+answerLanguage|Language the AIs answer in|Sprache, in der die KIs antworten
+approve|Approve|Genehmigen
+approved|Approved. It’s on the plan.|Genehmigt. Es steht im Plan.
+autoSwitch|Switch AIs when one runs out|KI wechseln, wenn eine ausgeschöpft ist
+autoSwitchNote|On the paid plan, another built-in AI takes over. The app tells you which one.|Im bezahlten Tarif übernimmt eine andere eingebaute KI. Die App sagt dir, welche.
+automatic|Automatic|Automatisch
+backUp|Back up|Sichern
+backupNote|Choose a password of 8 or more characters. A lost password cannot be recovered. Your AI keys are not in the backup.|Wähle ein Passwort mit mindestens 8 Zeichen. Ein verlorenes Passwort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung.
+bigFile|Large files cost more on your own key.|Große Dateien kosten mit eigenem Schlüssel mehr.
+blockedTitle|This account is blocked|Dieses Konto ist gesperrt
+blockedBody|CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time 50-cent card charge to unblock it. If you are in danger, call your local emergency number.|CollabRater ist für Erwachsene ab 18, und dieses Konto gehört vielleicht jemand Jüngerem. Wenn du erwachsen bist, bestätige per E-Mail und zahle einmalig 50 Cent per Karte, um es zu entsperren. Wenn du in Gefahr bist, ruf die örtliche Notrufnummer an.
+unblock|Unblock my account|Mein Konto entsperren
+cancelNote|You can cancel at any time in the store you paid through. You keep the paid plan until the month ends.|Du kannst jederzeit in dem Store kündigen, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Monatsende weiter.
+chat|Chat|Chat
+chatCost|This chat: about {amount}|Dieser Chat: etwa {amount}
+chatOptions|Chat options|Chat-Optionen
+checkClaims|Check the claims|Aussagen prüfen
+checking|Checking…|Wird geprüft …
+chooseAis|Choose your AIs|Wähle deine KIs
+chooseTask|Choose a task|Aufgabe wählen
+close|Close|Schließen
+codeReview|Code review|Code-Prüfung
+combine|Combine into one answer|Zu einer Antwort zusammenfassen
+combined|Combined answer|Gemeinsame Antwort
+copied|Copied|Kopiert
+copy|Copy|Kopieren
+costNote|Estimates before tax, from prices checked December 24, 2026. The AI company’s own bill is the real one.|Schätzungen vor Steuern, mit Preisen vom 24. Dezember 2026. Maßgeblich ist die Rechnung des KI-Unternehmens.
+costTotal|This month: about {amount}|Diesen Monat: etwa {amount}
+creativity|Creativity (some models ignore or refuse this)|Kreativität (manche Modelle ignorieren oder verweigern das)
+crisisBody|You matter, and you don’t have to go through this alone. {name}: {number}. In immediate danger, call {emergency}.|Du bist wichtig, und du musst da nicht allein durch. {name}: {number}. Bei unmittelbarer Gefahr: {emergency}.
+crisisOther|You matter, and you don’t have to go through this alone. Find a helpline in your country below. In immediate danger, call your local emergency number.|Du bist wichtig, und du musst da nicht allein durch. Unten findest du Hilfe in deinem Land. Bei unmittelbarer Gefahr ruf die örtliche Notrufnummer an.
+damaged|Your saved work could not be opened, so this is a fresh start. The old file was set aside and not deleted.|Deine gespeicherte Arbeit ließ sich nicht öffnen, daher beginnst du neu. Die alte Datei wurde beiseitegelegt und nicht gelöscht.
+dark|Dark|Dunkel
+delete|Delete|Löschen
+deleteAll|Delete all chats|Alle Chats löschen
+deleteChatQuestion|Delete this chat? This cannot be undone.|Diesen Chat löschen? Das lässt sich nicht rückgängig machen.
+deleteChatsQuestion|Delete every chat on this device? This cannot be undone.|Alle Chats auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.
+deleteDocQuestion|Delete this document? This cannot be undone.|Dieses Dokument löschen? Das lässt sich nicht rückgängig machen.
+deleteProjectQuestion|Delete this project and its files? Its chats and documents stay.|Dieses Projekt und seine Dateien löschen? Chats und Dokumente bleiben.
+discussion|Discussion controls|Gesprächssteuerung
+documentOptions|Document options|Dokumentoptionen
+doneSound|Play a sound when a reply finishes|Ton abspielen, wenn eine Antwort fertig ist
+dueNothing|Total due today: $0. No card needed.|Heute fällig: 0 $. Keine Karte nötig.
+dueToday|Due today: $2.50 plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.|Heute fällig: 2,50 $ zuzüglich Steuern. Verlängert sich monatlich zum gleichen Preis, bis du kündigst. Der Store zeigt den genauen Betrag vor der Zahlung.
+edit|Edit|Bearbeiten
+editor|Editor|Editor
+emergency|If anyone is in danger, call {number}.|Wenn jemand in Gefahr ist, ruf {number} an.
+emergencyOther|If anyone is in danger, call your local emergency number.|Wenn jemand in Gefahr ist, ruf die örtliche Notrufnummer an.
+fast|Fast|Schnell
+fewVoices|This computer has fewer than three voices, so the AIs may share one at different pitches. You can add voices in Windows settings, under Time and language, Speech.|Dieser Computer hat weniger als drei Stimmen, daher teilen sich die KIs vielleicht eine in verschiedenen Tonhöhen. Weitere Stimmen gibt es in den Windows-Einstellungen unter Zeit und Sprache, Spracherkennung.
+fileDamaged|That file could not be read. It may be damaged or locked.|Die Datei ließ sich nicht lesen. Sie ist vielleicht beschädigt oder gesperrt.
+fileTooBig|That file is over the 10 MB limit.|Die Datei überschreitet die Grenze von 10 MB.
+fileUnknown|CollabRater can’t read that kind of file.|Diese Dateiart kann CollabRater nicht lesen.
+files|Files|Dateien
+flagsAndLimits|Flags and limits|Hinweise und Limits
+free|Free|Kostenlos
+freeAllowance|Your free allowance|Dein kostenloses Kontingent
+freeHours|6 hours a week|6 Stunden pro Woche
+freeList|Limited free AIs|Begrenzte kostenlose KIs
+freeListNote|Built in, with no key or card needed. They can run out for the day.|Eingebaut, ohne Schlüssel oder Karte. Sie können für den Tag ausgeschöpft sein.
+freeMessages|20 messages a day|20 Nachrichten am Tag
+fromComputer|From this computer|Von diesem Computer
+goodCoding|coding|Programmieren
+goodFor|Good for: {what}|Gut für: {what}
+goodGeneral|general use|Allgemeines
+goodLanguages|languages|Sprachen
+goodMath|math|Mathematik
+goodResearch|research|Recherche
+goodWriting|writing|Schreiben
+graphic|Graphic|Drastisch
+hearAll|Hear the whole chat|Ganzen Chat anhören
+high|High|Hoch
+hoursUsed|You’ve used your 6 free hours this week. They start again on {day}. Your chats and plans stay open to read.|Du hast deine 6 kostenlosen Stunden dieser Woche verbraucht. Sie beginnen am {day} neu. Deine Chats und Pläne bleiben lesbar.
+ignore|Ignore|Ignorieren
+improve|Improve my writing|Meinen Text verbessern
+improveNeedsAi|Writing help needs an AI. Add your own key to use it. The editor itself works without one.|Die Schreibhilfe braucht eine KI. Füge dafür deinen eigenen Schlüssel hinzu. Der Editor selbst funktioniert ohne.
+instructions|Standing instructions for every chat|Dauerhafte Anweisungen für jeden Chat
+isThinking|{name} is working on it|{name} arbeitet daran
+keyPassword|Lock my keys with a password|Meine Schlüssel mit Passwort sperren
+keyPasswordNote|You’ll enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again.|Du gibst es bei jedem Öffnen der App einmal ein. Ein verlorenes Passwort lässt sich nicht wiederherstellen, aber du kannst die Schlüssel neu hinzufügen.
+keyPayNotice|You pay the AI company directly for what you use on your key. CollabRater does not include or control those charges.|Du bezahlst das KI-Unternehmen direkt für die Nutzung mit deinem Schlüssel. CollabRater enthält oder steuert diese Kosten nicht.
+keySteps|1. Open the company’s key page and sign in there.\n2. Make a new key and copy it.\n3. Paste it below.\nA subscription such as ChatGPT Plus does not include a key.|1. Öffne die Schlüsselseite des Unternehmens und melde dich dort an.\n2. Erstelle einen neuen Schlüssel und kopiere ihn.\n3. Füge ihn unten ein.\nEin Abo wie ChatGPT Plus enthält keinen Schlüssel.
+keyWorks|The key works and is saved.|Der Schlüssel funktioniert und ist gespeichert.
+keysBody|A key lets CollabRater use your own account with an AI company. It stays locked on this device and never goes to CollabRater.|Mit einem Schlüssel nutzt CollabRater dein eigenes Konto bei einem KI-Unternehmen. Er bleibt gesperrt auf diesem Gerät und geht nie an CollabRater.
+keysTitle|Keys and costs|Schlüssel und Kosten
+languageBlock|Hide swearing|Schimpfwörter ausblenden
+large|Large|Groß
+lead|Lead AI|Leitende KI
+leftNow|{messages} of 20 messages left today, {hours} h {minutes} min left this week|Heute noch {messages} von 20 Nachrichten, diese Woche noch {hours} Std. {minutes} Min.
+light|Light|Hell
+listen|Listen|Anhören
+load2|ChatGPT, Claude, Gemini and Perplexity need your own key.|ChatGPT, Claude, Gemini und Perplexity brauchen deinen eigenen Schlüssel.
+load3|$2.50 a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.|2,50 $ im Monat: kein Zeitlimit, keine Grenze von 20 Nachrichten, keine Werbung. Die KIs sind getrennt.
+load4|No key yet? Start with the limited free AIs.|Noch kein Schlüssel? Beginne mit den begrenzten kostenlosen KIs.
+long|Long|Lang
+look|Look|Aussehen
+low|Low|Niedrig
+machineHints|Point out text that may read as machine-written|Auf Text hinweisen, der maschinell wirken kann
+machineNote|This is a suggestion, and these checks are often wrong.|Das ist nur ein Vorschlag, und solche Prüfungen liegen oft falsch.
+makeLead|Make lead|Zur Leitung machen
+maxReply|Longest reply, in tokens|Längste Antwort, in Token
+medium|Medium|Mittel
+messagesUsed|You’ve used today’s 20 messages on the limited free AIs. This is CollabRater’s own limit, and it resets at midnight. You can keep going with your own key.|Du hast die 20 Nachrichten für heute mit den begrenzten kostenlosen KIs verbraucht. Das ist die eigene Grenze von CollabRater und endet um Mitternacht. Mit eigenem Schlüssel kannst du weitermachen.
+mild|Mild|Mild
+model|Model|Modell
+monthCost|What this month cost|Kosten in diesem Monat
+moveToProject|Move to a project|In ein Projekt verschieben
+myWay|This is how I write|So schreibe ich
+newChat|New chat|Neuer Chat
+newDocument|New document|Neues Dokument
+newProject|New project|Neues Projekt
+noMessageCap|No 20-message daily cap|Keine Grenze von 20 Nachrichten am Tag
+noProject|No project|Kein Projekt
+noTimeLimit|No time limit|Kein Zeitlimit
+noVoices|This computer has no voices the app can use.|Dieser Computer hat keine Stimmen, die die App nutzen kann.
+none|None|Keine
+normal|Normal|Normal
+nothingToFix|Nothing to fix.|Nichts zu verbessern.
+openKeyPage|Open the {company} key page|Schlüsselseite von {company} öffnen
+paidList|Paid AIs, with your own key|Bezahlte KIs, mit eigenem Schlüssel
+paidListNote|You pay the AI company directly.|Du bezahlst das KI-Unternehmen direkt.
+paidShort|Paid plan: no time limit|Bezahlter Tarif: kein Zeitlimit
+passwordShort|Use at least 8 characters.|Nimm mindestens 8 Zeichen.
+pasteKey|Paste your key|Schlüssel einfügen
+payFor|CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.|CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, eine leitende KI spricht für die Gruppe, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.
+pickBody|Pick up to three, in any mix. Any of them can be the lead AI, which answers for the group.|Wähle bis zu drei, in beliebiger Mischung. Jede kann die leitende KI sein, die für die Gruppe antwortet.
+pickPlan|Pick a plan to see what you would pay today.|Wähle einen Tarif, um zu sehen, was du heute zahlen würdest.
+planAdd|Add to the plan|Zum Plan hinzufügen
+planBody|One plan for this chat. The AIs can suggest changes, and nothing goes on it until you approve it.|Ein Plan für diesen Chat. Die KIs können Änderungen vorschlagen, und nichts kommt hinein, bis du es genehmigst.
+planChange|Change item {n}|Punkt {n} ändern
+planEmpty|The plan is empty.|Der Plan ist leer.
+planRemove|Remove item {n}|Punkt {n} entfernen
+plansTitle|Plans|Tarife
+practiceFree|Practice: you’re on the free plan.|Übung: Du nutzt den kostenlosen Tarif.
+practicePaid|Practice: you’re on the paid plan. Nothing was charged.|Übung: Du nutzt den bezahlten Tarif. Es wurde nichts berechnet.
+priceCovers|The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.|Der Preis deckt den Dienst von CollabRater, nicht die KI-Modelle. Grenzen und Kosten der KI-Unternehmen gelten weiterhin.
+priceMonth|$2.50 a month|2,50 $ im Monat
+priceUnknown|We don’t have a price for this model, so its cost isn’t counted here.|Für dieses Modell haben wir keinen Preis, daher zählen seine Kosten hier nicht mit.
+privacy|Privacy and data|Datenschutz und Daten
+privacyBody|Chats, documents and keys stay on this device, locked. Each AI you use receives the chat and follows its own privacy policy.|Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.
+problemCredit|{ai} says your account there has no credit left. Add some on its website.|{ai} meldet, dass dein Konto dort kein Guthaben mehr hat. Lade es auf der Website auf.
+problemDeclined|{ai} declined this. The limit is that company’s, not CollabRater’s. You can try another AI.|{ai} hat das abgelehnt. Die Grenze stammt von diesem Unternehmen, nicht von CollabRater. Du kannst eine andere KI versuchen.
+problemFile|{ai} can’t read this file.|{ai} kann diese Datei nicht lesen.
+problemKey|{ai} didn’t accept this key. Check it, or make a new one.|{ai} hat diesen Schlüssel nicht akzeptiert. Prüfe ihn oder erstelle einen neuen.
+problemLimit|This limit is set by {ai}, not by CollabRater. Try again later or use another AI.|Diese Grenze setzt {ai}, nicht CollabRater. Versuch es später erneut oder nutze eine andere KI.
+problemNotOpen|{ai} isn’t open yet in this version. You can use your own key.|{ai} ist in dieser Version noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.
+problemOffline|{ai} can’t be reached. Check your internet connection. The others carry on.|{ai} ist nicht erreichbar. Prüfe deine Internetverbindung. Die anderen machen weiter.
+problemOther|{ai} couldn’t answer this time. The others carry on.|{ai} konnte diesmal nicht antworten. Die anderen machen weiter.
+projects|Projects|Projekte
+projectsBody|Keep the chats, documents and files for one job together.|Halte Chats, Dokumente und Dateien für eine Aufgabe zusammen.
+readAloud|Read replies aloud by themselves|Antworten automatisch vorlesen
+realistic|Realistic|Realistisch
+reject|Reject|Ablehnen
+rejected|Rejected. It’s not on the plan.|Abgelehnt. Es steht nicht im Plan.
+remove|Remove|Entfernen
+removeAds|Remove ads|Werbung entfernen
+removeKey|Remove this key|Diesen Schlüssel entfernen
+removeKeyPassword|Stop locking my keys|Schlüssel nicht mehr sperren
+rename|Rename|Umbenennen
+replyLength|Reply length|Antwortlänge
+reportAccount|Report an account|Konto melden
+reportAd|Report this ad|Anzeige melden
+reportBody|If you think an account belongs to someone under 18, enter its email. A person reviews every report.|Wenn du glaubst, dass ein Konto jemandem unter 18 gehört, gib die E-Mail-Adresse ein. Eine Person prüft jede Meldung.
+reportPractice|Practice: nothing was sent.|Übung: Es wurde nichts gesendet.
+reportThanks|Thank you. A person will review it.|Danke. Eine Person prüft das.
+restore|Restore|Wiederherstellen
+restoreFailed|That didn’t open. Check the password and the file. Nothing was changed.|Das ließ sich nicht öffnen. Prüfe Passwort und Datei. Es wurde nichts geändert.
+restoreNote|Enter the backup’s password. Nothing on this device is removed.|Gib das Passwort der Sicherung ein. Auf diesem Gerät wird nichts entfernt.
+restored|Brought back: {count}|Wiederhergestellt: {count}
+reviewCode|Review this code|Diesen Code prüfen
+rounds|AI-to-AI follow-up rounds|Weitere Runden zwischen den KIs
+rounds0|0 · The lead AI answers|0 · Die leitende KI antwortet
+rowAds|Ads|Werbung
+rowKeys|Use your own AI keys|Eigene KI-Schlüssel nutzen
+rowMessages|Limited free AIs|Begrenzte kostenlose KIs
+rowTeam|Up to three AIs in one chat|Bis zu drei KIs in einem Chat
+rowTime|Active chat time|Aktive Chatzeit
+safety|Safety|Sicherheit
+safetyFailed|The safety check didn’t finish, so nothing was sent. Please try again.|Die Sicherheitsprüfung wurde nicht abgeschlossen, daher wurde nichts gesendet. Bitte versuch es erneut.
+sameAsWrite|Same as I write|Wie ich schreibe
+sampleAd|Sample ad · your local bike shop|Beispielanzeige · dein Fahrradladen
+save|Save|Speichern
+saveFailed|The file was not saved.|Die Datei wurde nicht gespeichert.
+savePdf|Save as PDF|Als PDF speichern
+saveWord|Save as Word|Als Word speichern
+saved|Saved|Gespeichert
+savedKey|Saved key: {key}|Gespeicherter Schlüssel: {key}
+searchChats|Search chats|Chats durchsuchen
+send|Send|Senden
+sendToChat|Send to the chat|An den Chat senden
+settings|Settings|Einstellungen
+sharedPlan|Shared plan|Gemeinsamer Plan
+short|Short|Kurz
+shortcuts|Shortcuts: Ctrl+N new chat, Ctrl+F search, Enter send, Shift+Enter new line, Esc stop.|Tastenkürzel: Strg+N neuer Chat, Strg+F Suche, Eingabe senden, Umschalt+Eingabe neue Zeile, Esc stoppen.
+slow|Slow|Langsam
+speak|Speak your message|Nachricht sprechen
+speechSpeed|Reading speed|Lesegeschwindigkeit
+spendingAlert|Your own keys have cost about {amount} this month.|Deine eigenen Schlüssel haben diesen Monat etwa {amount} gekostet.
+startWriting|Start writing|Schreib los
+stop|Stop|Stopp
+stopVoices|Stop voices|Stimmen stoppen
+stoppedHarm|This wasn’t sent. CollabRater can’t be used to threaten, plan or cause harm to anyone. If you’re writing a story, you can ask for the scene without real-world instructions.|Das wurde nicht gesendet. CollabRater darf nicht genutzt werden, um jemandem zu drohen, Schaden zu planen oder zuzufügen. Wenn du eine Geschichte schreibst, kannst du die Szene ohne echte Anleitungen anfordern.
+stoppedHate|This wasn’t sent, because it breaks our rule against hate. Please leave that part out. If this keeps happening, your account can be suspended. You can write to us if you think this is a mistake.|Das wurde nicht gesendet, weil es gegen unsere Regel gegen Hass verstößt. Bitte lass diesen Teil weg. Wenn das öfter vorkommt, kann dein Konto gesperrt werden. Schreib uns, wenn du das für einen Fehler hältst.
+storeNotConnected|Payment isn’t open yet. You have not been charged.|Die Zahlung ist noch nicht verfügbar. Dir wurde nichts berechnet.
+suggestFor|Suggest a lead AI for:|Leitende KI vorschlagen für:
+suggested|{name} is now the lead AI. You can change it.|{name} ist jetzt die leitende KI. Du kannst das ändern.
+switched|{old} reached its limit, so {next} took over. This chat now goes to {next}.|{old} hat die Grenze erreicht, daher hat {next} übernommen. Dieser Chat geht jetzt an {next}.
+temporary|Temporary|Temporär
+temporaryChat|Temporary chat|Temporärer Chat
+temporaryNote|This chat is not saved. It is gone when you close the app.|Dieser Chat wird nicht gespeichert. Er ist weg, wenn du die App schließt.
+testAiLimit|Make the lead AI hit its limit|Leitende KI an ihre Grenze bringen
+testAndSave|Test and save|Testen und speichern
+testHours|Use up this week’s hours|Stunden dieser Woche verbrauchen
+testMessages|Use up today’s messages|Nachrichten von heute verbrauchen
+testRanOut|{name} will now say it has reached its limit.|{name} meldet jetzt, dass die Grenze erreicht ist.
+testRegion|Where the user is|Wo sich der Nutzer befindet
+testReset|Reset all limits|Alle Grenzen zurücksetzen
+testTools|Test tools|Testwerkzeuge
+testToolsBody|These are only in the test copy. They let you see what customers will see.|Die gibt es nur in der Testversion. Damit siehst du, was Kunden sehen werden.
+testWords|To try the safety screens, send one of these as a message: test crisis, test hate, test threat, test under 18.|Um die Sicherheitsansichten zu testen, sende eine dieser Nachrichten: test crisis, test hate, test threat, test under 18.
+testing|Testing…|Wird getestet …
+textSize|Chat text size|Textgröße im Chat
+toEditor|To editor|Zum Editor
+toEveryone|To everyone|An alle
+toOne|To {name}|An {name}
+unlimitedNotice|Even if you have an unlimited plan with an AI company, that company can still limit, delay or block messages. If your messages or replies do not go through because of the AI company’s service, CollabRater is not responsible.|Auch wenn du bei einem KI-Unternehmen einen unbegrenzten Tarif hast, kann es Nachrichten begrenzen, verzögern oder blockieren. Wenn Nachrichten oder Antworten wegen des Dienstes des KI-Unternehmens nicht ankommen, ist CollabRater nicht verantwortlich.
+unlock|Unlock|Entsperren
+unlockKeys|Enter your key password|Gib dein Schlüsselpasswort ein
+untitled|Untitled|Ohne Titel
+useKeyboardMic|Use the microphone on your keyboard. Your words will go in the message box.|Nutze das Mikrofon auf deiner Tastatur. Deine Worte erscheinen im Nachrichtenfeld.
+veryLarge|Very large|Sehr groß
+viewPlans|View plans|Tarife ansehen
+violence|Violence in stories|Gewalt in Geschichten
+vocabulary|Your words, which the editor leaves alone|Deine Wörter, die der Editor in Ruhe lässt
+voice|Voice|Stimme
+voiceNotice|Windows turns your voice into text and may send it to Microsoft to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send.|Windows wandelt deine Stimme in Text um und sendet sie dafür vielleicht an Microsoft. CollabRater nimmt sie nie auf. Nichts geht an die KIs, bis du auf Senden tippst.
+waitingForYou|Waiting for your approval|Wartet auf deine Genehmigung
+warnAt|Warn me at|Warnen ab
+watchdog|Watchdog|Wachhund
+watchdogNote|Looks for doubtful claims. Flags are not proof, and each check uses extra messages.|Sucht nach zweifelhaften Aussagen. Hinweise sind kein Beweis, und jede Prüfung nutzt zusätzliche Nachrichten.
+webDefault|Web search on in new chats|Websuche in neuen Chats an
+webSearch|Web search|Websuche
+webSearchNote|For AIs on your own key. It can cost extra.|Für KIs mit eigenem Schlüssel. Es kann mehr kosten.
+whatShouldTheyWorkOn|What should they work on?|Woran sollen sie arbeiten?
+worksOn|What it works on (optional)|Woran sie arbeitet (freiwillig)
+writingEditor|Writing editor|Schreibeditor
+wrongPassword|That password didn’t work.|Das Passwort stimmt nicht.
+yes|Yes|Ja
+you|You|Du
+youDecide|You decide on each one.|Du entscheidest über jeden Vorschlag.
+yourChats|Your chats|Deine Chats
+yourMessage|Your message|Deine Nachricht

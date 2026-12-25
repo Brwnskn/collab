@@ -1,0 +1,261 @@
+import 'dart:typed_data';
+
+import 'package:file_selector/file_selector.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show Clipboard, ClipboardData;
+import 'package:url_launcher/url_launcher.dart';
+
+import 'ai.dart';
+import 'export.dart';
+import 'l10n/app_localizations.dart';
+
+
+typedef T = AppLocalizations;
+
+/// Each AI keeps one color, and always shows its name too.
+const _seatColors = [Color(0xFF3F64C4), Color(0xFFA54640), Color(0xFF8A6500)];
+const _seatColorsDark = [Color(0xFF9DB6FF), Color(0xFFFFA59E), Color(0xFFF2C65A)];
+Color seatColor(BuildContext context, int seat) =>
+    (Theme.of(context).brightness == Brightness.dark ? _seatColorsDark : _seatColors)[seat.clamp(0, 2)];
+
+/// A window over the app with a title, a close button and scrolling content.
+Future<R?> showPanel<R>(BuildContext context, String title, WidgetBuilder content, {double width = 640}) => showDialog<R>(
+      context: context,
+      builder: (context) => Dialog(
+        insetPadding: const EdgeInsets.all(16),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxWidth: width),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(24, 16, 12, 8),
+              child: Row(children: [
+                Expanded(
+                  child: Semantics(
+                    header: true,
+                    child: Text(title, style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold)),
+                  ),
+                ),
+                IconButton(tooltip: T.of(context).close, icon: const Icon(Icons.close), onPressed: () => Navigator.pop(context)),
+              ]),
+            ),
+            Flexible(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(24, 4, 24, 24),
+                child: Builder(builder: content),
+              ),
+            ),
+          ]),
+        ),
+      ),
+    );
+
+class Gap extends StatelessWidget {
+  const Gap(this.children, {super.key, this.space = 12});
+  final List<Widget> children;
+  final double space;
+  @override
+  Widget build(BuildContext context) => Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
+        children: [for (final (i, c) in children.indexed) ...[if (i > 0) SizedBox(height: space), c]],
+      );
+}
+
+class Note extends StatelessWidget {
+  const Note(this.text, {super.key, this.icon, this.color, this.action});
+  final String text;
+  final IconData? icon;
+  final Color? color;
+  final Widget? action;
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.all(12),
+        decoration: BoxDecoration(
+          color: color ?? Theme.of(context).scaffoldBackgroundColor,
+          borderRadius: BorderRadius.circular(11),
+        ),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (icon != null) ...[Icon(icon, size: 20), const SizedBox(width: 10)],
+            Expanded(child: SelectableText(text)),
+          ]),
+          if (action != null) action!,
+        ]),
+      );
+}
+
+Color warmColor(BuildContext context) =>
+    Theme.of(context).brightness == Brightness.dark ? const Color(0xFF3B3018) : const Color(0xFFFFF4D9);
+
+Widget heading(BuildContext context, String text) => Semantics(
+      header: true,
+      child: Text(text, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold)),
+    );
+TextStyle? soft(BuildContext context) =>
+    Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant);
+
+void tell(BuildContext context, String text) => ScaffoldMessenger.of(context)
+  ..hideCurrentSnackBar()
+  ..showSnackBar(SnackBar(content: Text(text)));
+
+Future<String?> askText(BuildContext context, String title,
+    {String start = '', bool secret = false, String? note, String? button}) {
+  final field = TextEditingController(text: start);
+  return showDialog<String>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: Text(title),
+      content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        if (note != null) Padding(padding: const EdgeInsets.only(bottom: 12), child: Text(note)),
+        TextField(
+          key: const Key('askText'),
+          controller: field,
+          autofocus: true,
+          obscureText: secret,
+          onSubmitted: (v) => Navigator.pop(context, v),
+        ),
+      ]),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: Text(T.of(context).cancel)),
+        FilledButton(onPressed: () => Navigator.pop(context, field.text), child: Text(button ?? T.of(context).save)),
+      ],
+    ),
+  );
+}
+
+Future<bool> confirm(BuildContext context, String question, String yes) async =>
+    await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        content: Text(question),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, false), child: Text(T.of(context).cancel)),
+          FilledButton(key: const Key('yes'), onPressed: () => Navigator.pop(context, true), child: Text(yes)),
+        ],
+      ),
+    ) ??
+    false;
+
+/// Only opens web addresses, never files or other programs.
+Future<void> openLink(String url) async {
+  final uri = Uri.tryParse(url);
+  if (uri != null && (uri.scheme == 'https' || uri.scheme == 'http')) await launchUrl(uri, mode: LaunchMode.externalApplication);
+}
+
+/// Returns true once the file is saved.
+Future<bool> saveFile(String name, Uint8List bytes) async {
+  final safe = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+  final place = await getSaveLocation(suggestedName: safe.isEmpty ? 'CollabRater' : safe);
+  if (place == null) return false;
+  await XFile.fromData(bytes).saveTo(place.path);
+  return true;
+}
+
+Future<void> exportBlocks(BuildContext context, String title, List<Block> blocks, {required bool pdf}) async {
+  final t = T.of(context);
+  try {
+    final done = await saveFile('$title.${pdf ? 'pdf' : 'docx'}', pdf ? await toPdf(blocks) : toWord(blocks));
+    if (done && context.mounted) tell(context, t.saved);
+  } catch (_) {
+    if (context.mounted) tell(context, t.saveFailed);
+  }
+}
+
+String goodWord(T t, Good g) => switch (g) {
+      Good.general => t.goodGeneral,
+      Good.writing => t.goodWriting,
+      Good.coding => t.goodCoding,
+      Good.math => t.goodMath,
+      Good.research => t.goodResearch,
+      Good.languages => t.goodLanguages,
+    };
+
+String problemWords(T t, String name, String ai) => switch (name) {
+      'bad_key' => t.problemKey(ai),
+      'limit' => t.problemLimit(ai),
+      'declined' => t.problemDeclined(ai),
+      'cannot_read' => t.problemFile(ai),
+      'no_credit' => t.problemCredit(ai),
+      'offline' => t.problemOffline(ai),
+      'not_open' => t.problemNotOpen(ai),
+      _ => t.problemOther(ai),
+    };
+
+/// Shows words, with code in its own block.
+class RichWords extends StatelessWidget {
+  const RichWords(this.text, {super.key});
+  final String text;
+  @override
+  Widget build(BuildContext context) {
+    final parts = text.split('```');
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      for (final (i, part) in parts.indexed)
+        if (part.trim().isNotEmpty) i.isOdd ? _Code(part) : SelectableText(part.trim(), style: const TextStyle(height: 1.5)),
+    ]);
+  }
+}
+
+class _Code extends StatelessWidget {
+  _Code(String raw) : code = raw.replaceFirst(RegExp(r'^[\w+#-]*\n'), '').trimRight();
+  final String code;
+  static final _pattern = RegExp(
+    r'''(?<note>//[^\n]*|#[^\n]*|/\*[\s\S]*?\*/)|(?<text>"(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*')|(?<word>\b(?:abstract|and|as|async|await|bool|break|case|catch|class|const|continue|def|default|del|do|double|elif|else|enum|except|export|extends|false|final|finally|float|fn|for|from|func|function|if|implements|import|in|int|interface|is|lambda|let|new|nil|not|null|None|or|pass|private|public|raise|return|self|static|string|struct|super|switch|this|throw|true|True|False|try|type|var|void|while|with|yield)\b)|(?<number>\b\d+(?:\.\d+)?\b)''',
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    TextStyle color(int light, int night) => TextStyle(color: Color(dark ? night : light));
+    final spans = <TextSpan>[];
+    var at = 0;
+    for (final m in _pattern.allMatches(code)) {
+      if (m.start > at) spans.add(TextSpan(text: code.substring(at, m.start)));
+      spans.add(TextSpan(
+        text: m[0],
+        style: m.namedGroup('note') != null
+            ? color(0xFF5B6B73, 0xFF9FB0B8)
+            : m.namedGroup('text') != null
+                ? color(0xFF176B5E, 0xFF8FDCCB)
+                : m.namedGroup('word') != null
+                    ? color(0xFF3F64C4, 0xFF9DB6FF)
+                    : color(0xFFA54640, 0xFFFFA59E),
+      ));
+      at = m.end;
+    }
+    spans.add(TextSpan(text: code.substring(at)));
+    return Container(
+      margin: const EdgeInsets.symmetric(vertical: 8),
+      decoration: BoxDecoration(color: Theme.of(context).scaffoldBackgroundColor, borderRadius: BorderRadius.circular(10)),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Align(alignment: AlignmentDirectional.centerEnd, child: CopyButton(code)),
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+            child: SelectableText.rich(TextSpan(children: spans, style: const TextStyle(fontFamily: 'Consolas', fontFamilyFallback: ['Courier New', 'monospace'], fontSize: 14, height: 1.45))),
+          ),
+        ),
+      ]),
+    );
+  }
+}
+
+class CopyButton extends StatelessWidget {
+  const CopyButton(this.text, {super.key});
+  final String text;
+  @override
+  Widget build(BuildContext context) => TextButton(
+        onPressed: () async {
+          final t = T.of(context);
+          final messenger = ScaffoldMessenger.of(context);
+          await copyText(text);
+          messenger
+            ..hideCurrentSnackBar()
+            ..showSnackBar(SnackBar(content: Text(t.copied)));
+        },
+        child: Text(T.of(context).copy),
+      );
+}
+
+Future<void> copyText(String text) => Clipboard.setData(ClipboardData(text: text));

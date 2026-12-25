@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "testCopy": "Test copy. Nothing here is real: no emails, no payments, no live AI.",
+  "testCopy": "Test copy. The built-in AIs give practice answers. AIs on your own key are real, and that company can charge you.",
   "practiceCode": "Practice code: {code}",
   "@practiceCode": {
     "placeholders": {
@@ -83,5 +83,465 @@
   },
   "errEmailsUsed": "We can’t send more codes today. Please try again tomorrow.",
   "errOffline": "CollabRater can’t be reached. Check your internet connection.",
-  "errOther": "Something went wrong on our side. Please try again."
+  "errOther": "Something went wrong on our side. Please try again.",
+  "openTestTools": "Tap here for test tools.",
+  "accept": "Accept",
+  "ad": "Ad",
+  "adReported": "Thank you. We’ll look at this ad.",
+  "addFile": "Add a file",
+  "addFileLimit": "Add a file, up to 10 MB",
+  "addKey": "Add key",
+  "addOwnKey": "Add your own key",
+  "addToPlan": "Add to the plan",
+  "advanced": "Advanced",
+  "aiTeam": "AI team",
+  "answerLanguage": "Language the AIs answer in",
+  "approve": "Approve",
+  "approved": "Approved. It’s on the plan.",
+  "autoSwitch": "Switch AIs when one runs out",
+  "autoSwitchNote": "On the paid plan, another built-in AI takes over. The app tells you which one.",
+  "automatic": "Automatic",
+  "backUp": "Back up",
+  "backupNote": "Choose a password of 8 or more characters. A lost password cannot be recovered. Your AI keys are not in the backup.",
+  "bigFile": "Large files cost more on your own key.",
+  "blockedTitle": "This account is blocked",
+  "blockedBody": "CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time 50-cent card charge to unblock it. If you are in danger, call your local emergency number.",
+  "unblock": "Unblock my account",
+  "cancelNote": "You can cancel at any time in the store you paid through. You keep the paid plan until the month ends.",
+  "chat": "Chat",
+  "chatCost": "This chat: about {amount}",
+  "@chatCost": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "chatOptions": "Chat options",
+  "checkClaims": "Check the claims",
+  "checking": "Checking…",
+  "chooseAis": "Choose your AIs",
+  "chooseTask": "Choose a task",
+  "close": "Close",
+  "codeReview": "Code review",
+  "combine": "Combine into one answer",
+  "combined": "Combined answer",
+  "copied": "Copied",
+  "copy": "Copy",
+  "costNote": "Estimates before tax, from prices checked December 24, 2026. The AI company’s own bill is the real one.",
+  "costTotal": "This month: about {amount}",
+  "@costTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "creativity": "Creativity (some models ignore or refuse this)",
+  "crisisBody": "You matter, and you don’t have to go through this alone. {name}: {number}. In immediate danger, call {emergency}.",
+  "@crisisBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "number": {
+        "type": "String"
+      },
+      "emergency": {
+        "type": "String"
+      }
+    }
+  },
+  "crisisOther": "You matter, and you don’t have to go through this alone. Find a helpline in your country below. In immediate danger, call your local emergency number.",
+  "damaged": "Your saved work could not be opened, so this is a fresh start. The old file was set aside and not deleted.",
+  "dark": "Dark",
+  "delete": "Delete",
+  "deleteAll": "Delete all chats",
+  "deleteChatQuestion": "Delete this chat? This cannot be undone.",
+  "deleteChatsQuestion": "Delete every chat on this device? This cannot be undone.",
+  "deleteDocQuestion": "Delete this document? This cannot be undone.",
+  "deleteProjectQuestion": "Delete this project and its files? Its chats and documents stay.",
+  "discussion": "Discussion controls",
+  "documentOptions": "Document options",
+  "doneSound": "Play a sound when a reply finishes",
+  "dueNothing": "Total due today: $0. No card needed.",
+  "dueToday": "Due today: $2.50 plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.",
+  "edit": "Edit",
+  "editor": "Editor",
+  "emergency": "If anyone is in danger, call {number}.",
+  "@emergency": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyOther": "If anyone is in danger, call your local emergency number.",
+  "fast": "Fast",
+  "fewVoices": "This computer has fewer than three voices, so the AIs may share one at different pitches. You can add voices in Windows settings, under Time and language, Speech.",
+  "fileDamaged": "That file could not be read. It may be damaged or locked.",
+  "fileTooBig": "That file is over the 10 MB limit.",
+  "fileUnknown": "CollabRater can’t read that kind of file.",
+  "files": "Files",
+  "flagsAndLimits": "Flags and limits",
+  "free": "Free",
+  "freeAllowance": "Your free allowance",
+  "freeHours": "6 hours a week",
+  "freeList": "Limited free AIs",
+  "freeListNote": "Built in, with no key or card needed. They can run out for the day.",
+  "freeMessages": "20 messages a day",
+  "fromComputer": "From this computer",
+  "goodCoding": "coding",
+  "goodFor": "Good for: {what}",
+  "@goodFor": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "goodGeneral": "general use",
+  "goodLanguages": "languages",
+  "goodMath": "math",
+  "goodResearch": "research",
+  "goodWriting": "writing",
+  "graphic": "Graphic",
+  "hearAll": "Hear the whole chat",
+  "high": "High",
+  "hoursUsed": "You’ve used your 6 free hours this week. They start again on {day}. Your chats and plans stay open to read.",
+  "@hoursUsed": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "ignore": "Ignore",
+  "improve": "Improve my writing",
+  "improveNeedsAi": "Writing help needs an AI. Add your own key to use it. The editor itself works without one.",
+  "instructions": "Standing instructions for every chat",
+  "isThinking": "{name} is working on it",
+  "@isThinking": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "keyPassword": "Lock my keys with a password",
+  "keyPasswordNote": "You’ll enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again.",
+  "keyPayNotice": "You pay the AI company directly for what you use on your key. CollabRater does not include or control those charges.",
+  "keySteps": "1. Open the company’s key page and sign in there.\n2. Make a new key and copy it.\n3. Paste it below.\nA subscription such as ChatGPT Plus does not include a key.",
+  "keyWorks": "The key works and is saved.",
+  "keysBody": "A key lets CollabRater use your own account with an AI company. It stays locked on this device and never goes to CollabRater.",
+  "keysTitle": "Keys and costs",
+  "languageBlock": "Hide swearing",
+  "large": "Large",
+  "lead": "Lead AI",
+  "leftNow": "{messages} of 20 messages left today, {hours} h {minutes} min left this week",
+  "@leftNow": {
+    "placeholders": {
+      "messages": {
+        "type": "String"
+      },
+      "hours": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "light": "Light",
+  "listen": "Listen",
+  "load2": "ChatGPT, Claude, Gemini and Perplexity need your own key.",
+  "load3": "$2.50 a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.",
+  "load4": "No key yet? Start with the limited free AIs.",
+  "long": "Long",
+  "look": "Look",
+  "low": "Low",
+  "machineHints": "Point out text that may read as machine-written",
+  "machineNote": "This is a suggestion, and these checks are often wrong.",
+  "makeLead": "Make lead",
+  "maxReply": "Longest reply, in tokens",
+  "medium": "Medium",
+  "messagesUsed": "You’ve used today’s 20 messages on the limited free AIs. This is CollabRater’s own limit, and it resets at midnight. You can keep going with your own key.",
+  "mild": "Mild",
+  "model": "Model",
+  "monthCost": "What this month cost",
+  "moveToProject": "Move to a project",
+  "myWay": "This is how I write",
+  "newChat": "New chat",
+  "newDocument": "New document",
+  "newProject": "New project",
+  "noMessageCap": "No 20-message daily cap",
+  "noProject": "No project",
+  "noTimeLimit": "No time limit",
+  "noVoices": "This computer has no voices the app can use.",
+  "none": "None",
+  "normal": "Normal",
+  "nothingToFix": "Nothing to fix.",
+  "openKeyPage": "Open the {company} key page",
+  "@openKeyPage": {
+    "placeholders": {
+      "company": {
+        "type": "String"
+      }
+    }
+  },
+  "paidList": "Paid AIs, with your own key",
+  "paidListNote": "You pay the AI company directly.",
+  "paidShort": "Paid plan: no time limit",
+  "passwordShort": "Use at least 8 characters.",
+  "pasteKey": "Paste your key",
+  "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.",
+  "pickBody": "Pick up to three, in any mix. Any of them can be the lead AI, which answers for the group.",
+  "pickPlan": "Pick a plan to see what you would pay today.",
+  "planAdd": "Add to the plan",
+  "planBody": "One plan for this chat. The AIs can suggest changes, and nothing goes on it until you approve it.",
+  "planChange": "Change item {n}",
+  "@planChange": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "planEmpty": "The plan is empty.",
+  "planRemove": "Remove item {n}",
+  "@planRemove": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "plansTitle": "Plans",
+  "practiceFree": "Practice: you’re on the free plan.",
+  "practicePaid": "Practice: you’re on the paid plan. Nothing was charged.",
+  "priceCovers": "The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.",
+  "priceMonth": "$2.50 a month",
+  "priceUnknown": "We don’t have a price for this model, so its cost isn’t counted here.",
+  "privacy": "Privacy and data",
+  "privacyBody": "Chats, documents and keys stay on this device, locked. Each AI you use receives the chat and follows its own privacy policy.",
+  "problemCredit": "{ai} says your account there has no credit left. Add some on its website.",
+  "@problemCredit": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemDeclined": "{ai} declined this. The limit is that company’s, not CollabRater’s. You can try another AI.",
+  "@problemDeclined": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemFile": "{ai} can’t read this file.",
+  "@problemFile": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemKey": "{ai} didn’t accept this key. Check it, or make a new one.",
+  "@problemKey": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemLimit": "This limit is set by {ai}, not by CollabRater. Try again later or use another AI.",
+  "@problemLimit": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemNotOpen": "{ai} isn’t open yet in this version. You can use your own key.",
+  "@problemNotOpen": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemOffline": "{ai} can’t be reached. Check your internet connection. The others carry on.",
+  "@problemOffline": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "problemOther": "{ai} couldn’t answer this time. The others carry on.",
+  "@problemOther": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "projects": "Projects",
+  "projectsBody": "Keep the chats, documents and files for one job together.",
+  "readAloud": "Read replies aloud by themselves",
+  "realistic": "Realistic",
+  "reject": "Reject",
+  "rejected": "Rejected. It’s not on the plan.",
+  "remove": "Remove",
+  "removeAds": "Remove ads",
+  "removeKey": "Remove this key",
+  "removeKeyPassword": "Stop locking my keys",
+  "rename": "Rename",
+  "replyLength": "Reply length",
+  "reportAccount": "Report an account",
+  "reportAd": "Report this ad",
+  "reportBody": "If you think an account belongs to someone under 18, enter its email. A person reviews every report.",
+  "reportPractice": "Practice: nothing was sent.",
+  "reportThanks": "Thank you. A person will review it.",
+  "restore": "Restore",
+  "restoreFailed": "That didn’t open. Check the password and the file. Nothing was changed.",
+  "restoreNote": "Enter the backup’s password. Nothing on this device is removed.",
+  "restored": "Brought back: {count}",
+  "@restored": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewCode": "Review this code",
+  "rounds": "AI-to-AI follow-up rounds",
+  "rounds0": "0 · The lead AI answers",
+  "rowAds": "Ads",
+  "rowKeys": "Use your own AI keys",
+  "rowMessages": "Limited free AIs",
+  "rowTeam": "Up to three AIs in one chat",
+  "rowTime": "Active chat time",
+  "safety": "Safety",
+  "safetyFailed": "The safety check didn’t finish, so nothing was sent. Please try again.",
+  "sameAsWrite": "Same as I write",
+  "sampleAd": "Sample ad · your local bike shop",
+  "save": "Save",
+  "saveFailed": "The file was not saved.",
+  "savePdf": "Save as PDF",
+  "saveWord": "Save as Word",
+  "saved": "Saved",
+  "savedKey": "Saved key: {key}",
+  "@savedKey": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "searchChats": "Search chats",
+  "send": "Send",
+  "sendToChat": "Send to the chat",
+  "settings": "Settings",
+  "sharedPlan": "Shared plan",
+  "short": "Short",
+  "shortcuts": "Shortcuts: Ctrl+N new chat, Ctrl+F search, Enter send, Shift+Enter new line, Esc stop.",
+  "slow": "Slow",
+  "speak": "Speak your message",
+  "speechSpeed": "Reading speed",
+  "spendingAlert": "Your own keys have cost about {amount} this month.",
+  "@spendingAlert": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "startWriting": "Start writing",
+  "stop": "Stop",
+  "stopVoices": "Stop voices",
+  "stoppedHarm": "This wasn’t sent. CollabRater can’t be used to threaten, plan or cause harm to anyone. If you’re writing a story, you can ask for the scene without real-world instructions.",
+  "stoppedHate": "This wasn’t sent, because it breaks our rule against hate. Please leave that part out. If this keeps happening, your account can be suspended. You can write to us if you think this is a mistake.",
+  "storeNotConnected": "Payment isn’t open yet. You have not been charged.",
+  "suggestFor": "Suggest a lead AI for:",
+  "suggested": "{name} is now the lead AI. You can change it.",
+  "@suggested": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "switched": "{old} reached its limit, so {next} took over. This chat now goes to {next}.",
+  "@switched": {
+    "placeholders": {
+      "old": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      }
+    }
+  },
+  "temporary": "Temporary",
+  "temporaryChat": "Temporary chat",
+  "temporaryNote": "This chat is not saved. It is gone when you close the app.",
+  "testAiLimit": "Make the lead AI hit its limit",
+  "testAndSave": "Test and save",
+  "testHours": "Use up this week’s hours",
+  "testMessages": "Use up today’s messages",
+  "testRanOut": "{name} will now say it has reached its limit.",
+  "@testRanOut": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "testRegion": "Where the user is",
+  "testReset": "Reset all limits",
+  "testTools": "Test tools",
+  "testToolsBody": "These are only in the test copy. They let you see what customers will see.",
+  "testWords": "To try the safety screens, send one of these as a message: test crisis, test hate, test threat, test under 18.",
+  "testing": "Testing…",
+  "textSize": "Chat text size",
+  "toEditor": "To editor",
+  "toEveryone": "To everyone",
+  "toOne": "To {name}",
+  "@toOne": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unlimitedNotice": "Even if you have an unlimited plan with an AI company, that company can still limit, delay or block messages. If your messages or replies do not go through because of the AI company’s service, CollabRater is not responsible.",
+  "unlock": "Unlock",
+  "unlockKeys": "Enter your key password",
+  "untitled": "Untitled",
+  "useKeyboardMic": "Use the microphone on your keyboard. Your words will go in the message box.",
+  "veryLarge": "Very large",
+  "viewPlans": "View plans",
+  "violence": "Violence in stories",
+  "vocabulary": "Your words, which the editor leaves alone",
+  "voice": "Voice",
+  "voiceNotice": "Windows turns your voice into text and may send it to Microsoft to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send.",
+  "waitingForYou": "Waiting for your approval",
+  "warnAt": "Warn me at",
+  "watchdog": "Watchdog",
+  "watchdogNote": "Looks for doubtful claims. Flags are not proof, and each check uses extra messages.",
+  "webDefault": "Web search on in new chats",
+  "webSearch": "Web search",
+  "webSearchNote": "For AIs on your own key. It can cost extra.",
+  "whatShouldTheyWorkOn": "What should they work on?",
+  "worksOn": "What it works on (optional)",
+  "writingEditor": "Writing editor",
+  "wrongPassword": "That password didn’t work.",
+  "yes": "Yes",
+  "you": "You",
+  "youDecide": "You decide on each one.",
+  "yourChats": "Your chats",
+  "yourMessage": "Your message"
 }

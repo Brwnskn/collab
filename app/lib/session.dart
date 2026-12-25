@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'api.dart';
 import 'store.dart';
 
-enum Step { loading, unreachable, closed, welcome, age, notice, email, code, waiting, review, account, deleted }
+enum Step { loading, unreachable, closed, welcome, age, notice, email, code, waiting, review, blocked, account, deleted }
 
 /// Where the user is in signing in, and what the app knows about them.
 class Session extends ChangeNotifier {
@@ -43,6 +43,10 @@ class Session extends ChangeNotifier {
       await store.write('device', _deviceId);
     }
     _token = await store.read('token');
+    if (await store.read('blocked') != null) {
+      _go(Step.blocked);
+      return;
+    }
     try {
       if (_token != null) {
         try {
@@ -152,6 +156,27 @@ class Session extends ChangeNotifier {
         await _forget();
         _go(Step.deleted);
       });
+
+  /// An account that seems to belong to someone under 18 is blocked, not closed.
+  Future<void> blockForAge() async {
+    if (_token != null) {
+      try {
+        await api.blockForAge(_token!);
+      } on ApiError catch (_) {
+        // Block on this device even if the message did not get through.
+      }
+    }
+    await store.write('blocked', 'yes');
+    _go(Step.blocked);
+  }
+
+  Future<void> unblock() => _run(() async {
+        await api.unblock(_token);
+        await store.write('blocked', null);
+        await begin();
+      });
+
+  Future<void> report(String who) => api.report(_token, who);
 
   void setTheme(ThemeMode mode) {
     theme = mode;

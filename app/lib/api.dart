@@ -4,6 +4,8 @@ import 'dart:math';
 
 import 'package:http/http.dart' as http;
 
+import 'store.dart';
+
 /// A refusal with a short name. The screens turn it into the user's language.
 class ApiError implements Exception {
   ApiError(this.name, {this.retryAfter = 60});
@@ -50,6 +52,12 @@ abstract class Api {
 
   /// Returns true if an app store may still be charging the user.
   Future<bool> deleteAccount(String token);
+
+  Future<void> report(String? token, String who);
+  Future<void> blockForAge(String token);
+
+  /// Confirms by email and a 50-cent card charge. Needs payment to be connected.
+  Future<void> unblock(String? token);
 
   /// The code to show on screen. Always null outside the practice version.
   String? get practiceCode => null;
@@ -130,14 +138,24 @@ class HttpApi extends Api {
     final data = await _call('DELETE', '/v1/account', token: token);
     return (data['cancelInStore'] as List?)?.isNotEmpty ?? false;
   }
+
+  @override
+  Future<void> report(String? token, String who) => _call('POST', '/v1/report', body: {'who': who}, token: token);
+
+  @override
+  Future<void> blockForAge(String token) => _call('POST', '/v1/block-for-age', body: const {}, token: token);
+
+  @override
+  Future<void> unblock(String? token) async => throw ApiError('payment_not_connected');
 }
 
 /// Lets the screens be tried with nothing online. It follows the same rules as
-/// the real thing, forgets everything when the app closes, and sends nothing.
+/// the real thing, keeps practice accounts on this device only, and sends nothing.
 class PracticeApi extends Api {
-  PracticeApi({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+  PracticeApi(this._store, {DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+  final Store _store;
   final DateTime Function() _clock;
-  final _accounts = <String>{};
+  Set<String> _accounts = {};
   String? _code;
   String? _codeFor;
   bool _creating = false;
@@ -147,6 +165,16 @@ class PracticeApi extends Api {
 
   @override
   String? get practiceCode => _code;
+
+  Future<void> _load() async {
+    _accounts = {...?(await _store.read('practiceAccounts'))?.split(' ').where((a) => a.isNotEmpty)};
+    _signedIn ??= await _store.read('practiceSignedIn');
+  }
+
+  Future<void> _keep() async {
+    await _store.write('practiceAccounts', _accounts.join(' '));
+    await _store.write('practiceSignedIn', _signedIn);
+  }
 
   @override
   Future<String> start() async => 'draft-1';
@@ -165,6 +193,7 @@ class PracticeApi extends Api {
   @override
   Future<void> sendCode(String deviceId, String email, String language, {Birth? birth, String? notice}) async {
     final address = email.trim().toLowerCase();
+    await _load();
     if (birth != null) await checkAge(deviceId, birth);
     if (!RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(address)) throw ApiError('bad_email');
     _creating = birth != null;
@@ -185,13 +214,17 @@ class PracticeApi extends Api {
     _code = null;
     _accounts.add(address);
     _signedIn = address;
+    await _keep();
     return const SignInResult('active', 'practice');
   }
 
   String _who() => _signedIn ?? (throw ApiError('signed_out'));
 
   @override
-  Future<Account> me(String token) async => Account(_who(), paid: false);
+  Future<Account> me(String token) async {
+    await _load();
+    return Account(_who(), paid: false);
+  }
 
   @override
   Future<List<SignedInDevice>> devices(String token) async {
@@ -200,12 +233,25 @@ class PracticeApi extends Api {
   }
 
   @override
-  Future<void> signOut(String token, {bool everywhere = false}) async => _signedIn = null;
+  Future<void> signOut(String token, {bool everywhere = false}) async {
+    _signedIn = null;
+    await _keep();
+  }
+
+  @override
+  Future<void> report(String? token, String who) async {}
+
+  @override
+  Future<void> blockForAge(String token) async {}
+
+  @override
+  Future<void> unblock(String? token) async {}
 
   @override
   Future<bool> deleteAccount(String token) async {
     _accounts.remove(_who());
     _signedIn = null;
+    await _keep();
     return false;
   }
 }

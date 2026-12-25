@@ -1,0 +1,751 @@
+import 'dart:convert';
+
+import 'package:file_selector/file_selector.dart';
+import 'package:flutter/material.dart';
+
+import 'ai.dart';
+import 'api.dart';
+import 'export.dart';
+import 'files.dart';
+import 'models.dart';
+import 'safety.dart';
+import 'session.dart';
+import 'speech.dart';
+import 'ui.dart';
+import 'workspace.dart';
+
+// --- Choosing AIs ---
+
+class AiPicker extends StatelessWidget {
+  const AiPicker(this.w, {super.key});
+  final Workspace w;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: w,
+        builder: (context, _) {
+          final t = T.of(context);
+          final c = w.current!;
+          return Gap([
+            Text(t.pickBody),
+            heading(context, t.freeList),
+            Text(t.freeListNote, style: soft(context)),
+            for (final a in w.builtIn) _row(context, t, c, a),
+            ExpansionTile(
+              key: const Key('paidList'),
+              tilePadding: EdgeInsets.zero,
+              shape: const Border(),
+              initiallyExpanded: c.seats.any((s) => aiById(s.ai).own),
+              title: heading(context, t.paidList),
+              subtitle: Text(t.paidListNote, style: soft(context)),
+              children: [for (final a in w.ownKey) _row(context, t, c, a)],
+            ),
+            Row(children: [
+              Expanded(child: Text(t.suggestFor)),
+              DropdownButton<Good>(
+                hint: Text(t.chooseTask),
+                items: [for (final g in Good.values) DropdownMenuItem(value: g, child: Text(goodWord(t, g)))],
+                onChanged: (g) {
+                  if (g == null) return;
+                  final ai = w.suggestLead(c, g);
+                  w.setLead(c, ai);
+                  tell(context, t.suggested(aiById(ai).name));
+                },
+              ),
+            ]),
+          ]);
+        },
+      );
+
+  Widget _row(BuildContext context, T t, Chat c, AiInfo a) {
+    final chosen = c.seats.any((s) => s.ai == a.id);
+    final usable = w.usable(a.id);
+    return Semantics(
+      container: true,
+      child: CheckboxListTile(
+        key: Key('ai-${a.id}'),
+        contentPadding: EdgeInsets.zero,
+        controlAffinity: ListTileControlAffinity.leading,
+        value: chosen,
+        onChanged: !usable || (!chosen && c.seats.length >= 3) ? null : (_) => w.toggleAi(c, a.id),
+        title: Text(a.name),
+        subtitle: Text('${a.maker} · ${t.goodFor(a.good.map((g) => goodWord(t, g)).join(', '))}'),
+        secondary: !usable
+            ? TextButton(onPressed: () => showKeys(context, w, only: a.id), child: Text(t.addKey))
+            : !chosen
+                ? null
+                : c.lead == a.id
+                    ? Chip(label: Text(t.lead))
+                    : TextButton(onPressed: () => w.setLead(c, a.id), child: Text(t.makeLead)),
+      ),
+    );
+  }
+}
+
+Future<void> showPicker(BuildContext context, Workspace w) => showPanel(context, T.of(context).chooseAis, (_) => AiPicker(w));
+
+// --- Keys and costs ---
+
+Future<void> showKeys(BuildContext context, Workspace w, {String? only}) async {
+  final t = T.of(context);
+  if (w.keysLocked) {
+    final password = await askText(context, t.unlockKeys, secret: true, button: t.unlock);
+    if (password == null || !context.mounted) return;
+    if (!await w.unlockKeys(password)) {
+      if (context.mounted) tell(context, t.wrongPassword);
+      return;
+    }
+    if (!context.mounted) return;
+  }
+  if (!w.settings.paymentNoticeSeen) {
+    if (!await confirm(context, t.keyPayNotice, t.agree)) return;
+    w.settings.paymentNoticeSeen = true;
+    w.changed();
+    if (!context.mounted) return;
+  }
+  await showPanel(context, t.keysTitle, (_) => _Keys(w, only: only));
+}
+
+class _Keys extends StatefulWidget {
+  const _Keys(this.w, {this.only});
+  final Workspace w;
+  final String? only;
+  @override
+  State<_Keys> createState() => _KeysState();
+}
+
+class _KeysState extends State<_Keys> {
+  final _fields = {for (final a in allAis) if (a.own) a.id: TextEditingController()};
+  final _status = <String, String>{};
+  String? _testing;
+  Workspace get w => widget.w;
+
+  @override
+  void dispose() {
+    for (final f in _fields.values) {
+      f.dispose();
+    }
+    super.dispose();
+  }
+
+  Future<void> _add(AiInfo a) async {
+    final t = T.of(context);
+    setState(() => _testing = a.id);
+    String result;
+    try {
+      await w.addKey(a.id, _fields[a.id]!.text);
+      _fields[a.id]!.clear();
+      result = t.keyWorks;
+    } on AiProblem catch (e) {
+      result = problemWords(t, e.name, a.name);
+    }
+    if (mounted) {
+      setState(() {
+        _testing = null;
+        _status[a.id] = result;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: w,
+        builder: (context, _) {
+          final t = T.of(context);
+          final month = Usage.month(DateTime.now());
+          final spend = w.usage.spend[month] ?? const <String, double>{};
+          return Gap([
+            Text(t.keysBody),
+            for (final a in w.ownKey)
+              if (widget.only == null || widget.only == a.id)
+                Card.outlined(
+                  child: Padding(
+                    padding: const EdgeInsets.all(14),
+                    child: Gap([
+                      heading(context, a.name),
+                      if (w.hasKey(a.id)) ...[
+                        Text(t.savedKey(w.keyHint(a.id))),
+                        DropdownButtonFormField<String>(
+                          isExpanded: true,
+                          decoration: InputDecoration(labelText: t.model),
+                          initialValue: (w.keyModels[a.id] ?? []).contains(w.modelOf(a.id)) ? w.modelOf(a.id) : null,
+                          items: [
+                            for (final m in w.keyModels[a.id] ?? const <String>[])
+                              DropdownMenuItem(value: m, child: Text(m, overflow: TextOverflow.ellipsis)),
+                          ],
+                          onChanged: (m) {
+                            w.settings.models[a.id] = m!;
+                            w.changed();
+                          },
+                        ),
+                        if (priceOf(w.modelOf(a.id)) == null) Text(t.priceUnknown, style: soft(context)),
+                        OutlinedButton(onPressed: () => w.removeKey(a.id), child: Text(t.removeKey)),
+                      ] else ...[
+                        Text(t.keySteps),
+                        Align(
+                          alignment: AlignmentDirectional.centerStart,
+                          child: TextButton.icon(
+                            onPressed: () => openLink(keyPages[a.id]!),
+                            icon: const Icon(Icons.open_in_new, size: 18),
+                            label: Text(t.openKeyPage(a.maker)),
+                          ),
+                        ),
+                        TextField(
+                          key: Key('key-${a.id}'),
+                          controller: _fields[a.id],
+                          obscureText: true,
+                          autocorrect: false,
+                          enableSuggestions: false,
+                          decoration: InputDecoration(labelText: t.pasteKey),
+                          onSubmitted: (_) => _add(a),
+                        ),
+                        FilledButton(
+                          key: Key('test-${a.id}'),
+                          onPressed: _testing == null ? () => _add(a) : null,
+                          child: Text(_testing == a.id ? t.testing : t.testAndSave),
+                        ),
+                      ],
+                      if (_status[a.id] case final s?) Semantics(liveRegion: true, child: Text(s)),
+                    ]),
+                  ),
+                ),
+            heading(context, t.monthCost),
+            for (final e in spend.entries) Row(children: [Expanded(child: Text(aiById(e.key).name)), Text('\$${e.value.toStringAsFixed(3)}')]),
+            Text(t.costTotal('\$${w.usage.spentIn(month).toStringAsFixed(2)}')),
+            Text(t.costNote, style: soft(context)),
+            DropdownButtonFormField<double>(
+              decoration: InputDecoration(labelText: t.warnAt),
+              initialValue: w.settings.spendWarning,
+              items: [for (final d in const [1.0, 2.0, 5.0, 10.0, 25.0, 50.0, 100.0]) DropdownMenuItem(value: d, child: Text('\$${d.toInt()}'))],
+              onChanged: (d) {
+                w.settings.spendWarning = d!;
+                w.usage.warned = '';
+                w.changed();
+              },
+            ),
+            if (w.ownKey.any((a) => w.hasKey(a.id)))
+              OutlinedButton(
+                onPressed: () async {
+                  if (w.keysHavePassword) {
+                    await w.setKeyPassword(null);
+                  } else {
+                    final p = await askText(context, t.keyPassword, secret: true, note: t.keyPasswordNote);
+                    if (p != null && p.isNotEmpty) await w.setKeyPassword(p);
+                  }
+                },
+                child: Text(w.keysHavePassword ? t.removeKeyPassword : t.keyPassword),
+              ),
+          ]);
+        },
+      );
+}
+
+// --- Shared plan ---
+
+List<Block> planBlocks(T t, Chat c) => [
+      Block([Run(c.title.isEmpty ? t.sharedPlan : c.title)], heading: 1),
+      for (final p in c.plan) Block([Run(p)], list: 'ordered'),
+    ];
+
+Future<void> showPlan(BuildContext context, Workspace w) => showPanel(
+      context,
+      T.of(context).sharedPlan,
+      (_) => ListenableBuilder(
+        listenable: w,
+        builder: (context, _) {
+          final t = T.of(context);
+          final c = w.current!;
+          final waiting = [for (final m in c.messages) for (final p in m.proposals) if (p.status == 'pending') p];
+          return Gap([
+            Text(t.planBody),
+            if (c.plan.isEmpty) Note(t.planEmpty),
+            for (final (i, item) in c.plan.indexed)
+              Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Expanded(child: SelectableText('${i + 1}. $item')),
+                IconButton(
+                  tooltip: t.edit,
+                  icon: const Icon(Icons.edit_outlined, size: 20),
+                  onPressed: () async {
+                    final v = await askText(context, t.edit, start: item);
+                    if (v != null && v.trim().isNotEmpty) {
+                      c.plan[i] = v.trim();
+                      w.changed();
+                    }
+                  },
+                ),
+                IconButton(
+                  tooltip: t.remove,
+                  icon: const Icon(Icons.delete_outline, size: 20),
+                  onPressed: () => w.decide(c, Proposal(by: 'user', kind: 'remove', text: '', item: i + 1), approve: true),
+                ),
+              ]),
+            OutlinedButton(
+              onPressed: () async {
+                final v = await askText(context, t.addToPlan);
+                if (v != null && v.trim().isNotEmpty) {
+                  c.plan.add(v.trim());
+                  w.changed();
+                }
+              },
+              child: Text(t.addToPlan),
+            ),
+            if (waiting.isNotEmpty) heading(context, t.waitingForYou),
+            for (final p in waiting) ProposalCard(w, c, p),
+            if (c.plan.isNotEmpty)
+              Wrap(spacing: 8, children: [
+                CopyButton([for (final (i, p) in c.plan.indexed) '${i + 1}. $p'].join('\n')),
+                for (final pdf in const [false, true])
+                  TextButton(
+                    onPressed: () => exportBlocks(context, c.title, planBlocks(t, c), pdf: pdf),
+                    child: Text(pdf ? t.savePdf : t.saveWord),
+                  ),
+              ]),
+          ]);
+        },
+      ),
+    );
+
+class ProposalCard extends StatelessWidget {
+  const ProposalCard(this.w, this.chat, this.p, {super.key});
+  final Workspace w;
+  final Chat chat;
+  final Proposal p;
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    final what = switch (p.kind) {
+      'change' => t.planChange('${p.item}'),
+      'remove' => t.planRemove('${p.item}'),
+      _ => t.planAdd,
+    };
+    return Container(
+      margin: const EdgeInsets.only(top: 8),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
+        borderRadius: BorderRadius.circular(11),
+      ),
+      child: Gap(space: 6, [
+        Text('$what · ${aiById(p.by).name}', style: soft(context)),
+        if (p.text.isNotEmpty) Text(p.text),
+        if (p.status == 'pending')
+          Wrap(spacing: 8, children: [
+            FilledButton(onPressed: () => w.decide(chat, p, approve: true), child: Text(t.approve)),
+            OutlinedButton(onPressed: () => w.decide(chat, p, approve: false), child: Text(t.reject)),
+          ])
+        else
+          Text(p.status == 'approved' ? t.approved : t.rejected, style: soft(context)),
+      ]),
+    );
+  }
+}
+
+// --- Plans and paying ---
+
+Future<void> showUpgrade(BuildContext context, Workspace w) => showPanel(context, T.of(context).plansTitle, (_) => _Upgrade(w));
+
+class _Upgrade extends StatefulWidget {
+  const _Upgrade(this.w);
+  final Workspace w;
+  @override
+  State<_Upgrade> createState() => _UpgradeState();
+}
+
+class _UpgradeState extends State<_Upgrade> {
+  bool? _paid; // Nothing is picked in advance.
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    TableRow row(String a, String b, String c, {bool head = false}) => TableRow(
+          decoration: BoxDecoration(border: Border(bottom: BorderSide(color: Theme.of(context).colorScheme.outlineVariant))),
+          children: [
+            for (final (i, x) in [a, b, c].indexed)
+              Padding(padding: const EdgeInsets.all(8), child: Text(x, style: TextStyle(fontWeight: head || i == 0 ? FontWeight.bold : null))),
+          ],
+        );
+    return ListenableBuilder(
+      listenable: widget.w,
+      builder: (context, _) => Gap([
+        Text(t.payFor),
+        Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
+          row('', t.free, t.priceMonth, head: true),
+          row(t.rowTeam, t.yes, t.yes),
+          row(t.rowKeys, t.yes, t.yes),
+          row(t.rowTime, t.freeHours, t.noTimeLimit),
+          row(t.rowMessages, t.freeMessages, t.noMessageCap),
+          row(t.rowAds, t.yes, t.none),
+        ]),
+        Text(t.providerNotice),
+        Text(t.priceCovers),
+        Text(t.unlimitedNotice),
+        SegmentedButton<bool>(
+          emptySelectionAllowed: true,
+          segments: [
+            ButtonSegment(value: false, label: Text(t.free)),
+            ButtonSegment(value: true, label: Text(t.priceMonth)),
+          ],
+          selected: {if (_paid != null) _paid!},
+          onSelectionChanged: (s) => setState(() => _paid = s.firstOrNull),
+        ),
+        Semantics(liveRegion: true, child: Text(_paid == null ? t.pickPlan : _paid! ? t.dueToday : t.dueNothing)),
+        FilledButton(
+          key: const Key('pay'),
+          onPressed: _paid == null
+              ? null
+              : () {
+                  if (!widget.w.practice) return tell(context, t.storeNotConnected);
+                  widget.w
+                    ..paid = _paid!
+                    ..changed(now: true);
+                  Navigator.pop(context);
+                  tell(context, _paid! ? t.practicePaid : t.practiceFree);
+                },
+          child: Text(t.next),
+        ),
+        Text(t.cancelNote, style: soft(context)),
+      ]),
+    );
+  }
+}
+
+// --- Settings ---
+
+const answerLanguages = [
+  'Български', 'Hrvatski', 'Čeština', 'Dansk', 'Nederlands', 'English', 'Eesti', 'Suomi', 'Français', 'Deutsch', 'Ελληνικά', 'Magyar',
+  'Gaeilge', 'Italiano', 'Latviešu', 'Lietuvių', 'Malti', 'Polski', 'Português', 'Română', 'Slovenčina', 'Slovenščina', 'Español', 'Svenska',
+  'Русский', 'Українська', 'Türkçe', 'العربية', 'हिन्दी', 'اردو', 'বাংলা', '简体中文', '繁體中文', '日本語', '한국어', 'Tiếng Việt',
+  'Bahasa Indonesia', 'فارسی', 'Беларуская',
+];
+
+Future<void> showSettings(BuildContext context, Workspace w, Session session, Speech speech, {required VoidCallback onAccount}) =>
+    showPanel(context, T.of(context).settings, (_) => ListenableBuilder(
+          listenable: Listenable.merge([w, session]),
+          builder: (context, _) {
+            final t = T.of(context);
+            final s = w.settings;
+            void set(VoidCallback f) {
+              f();
+              w.changed();
+            }
+
+            Widget toggle(String label, bool value, ValueChanged<bool> on, {String? note}) => SwitchListTile(
+                contentPadding: EdgeInsets.zero, title: Text(label), subtitle: note == null ? null : Text(note), value: value, onChanged: (v) => set(() => on(v)));
+            Widget pick<V>(String label, V value, Map<V, String> options, ValueChanged<V> on) => DropdownButtonFormField<V>(
+                  isExpanded: true,
+                  decoration: InputDecoration(labelText: label),
+                  initialValue: options.containsKey(value) ? value : options.keys.first,
+                  items: [for (final e in options.entries) DropdownMenuItem(value: e.key, child: Text(e.value, overflow: TextOverflow.ellipsis))],
+                  onChanged: (v) => set(() => on(v as V)),
+                );
+            return Gap([
+              Text(t.providerNotice),
+              heading(context, t.accountTitle),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                OutlinedButton(onPressed: () { Navigator.pop(context); onAccount(); }, child: Text(t.accountTitle)),
+                OutlinedButton(onPressed: () => showUpgrade(context, w), child: Text(t.plansTitle)),
+                OutlinedButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle)),
+              ]),
+              heading(context, t.chat),
+              pick(t.answerLanguage, s.answerLanguage, {'': t.sameAsWrite, for (final l in answerLanguages) l: l}, (v) => s.answerLanguage = v),
+              pick(t.replyLength, s.length, {'short': t.short, 'medium': t.medium, 'long': t.long}, (v) => s.length = v),
+              pick(t.rounds, s.rounds, {0: t.rounds0, 1: '1', 2: '2', 3: '3'}, (v) => s.rounds = v),
+              pick(t.violence, s.violence, {'mild': t.mild, 'realistic': t.realistic, 'graphic': t.graphic}, (v) => s.violence = v),
+              TextFormField(
+                initialValue: s.instructions,
+                minLines: 2,
+                maxLines: 5,
+                decoration: InputDecoration(labelText: t.instructions),
+                onChanged: (v) => set(() => s.instructions = v),
+              ),
+              toggle(t.watchdog, s.watchdog, (v) => s.watchdog = v, note: t.watchdogNote),
+              toggle(t.webDefault, s.web, (v) => s.web = v),
+              toggle(t.languageBlock, s.languageBlock, (v) => s.languageBlock = v),
+              toggle(t.autoSwitch, s.autoSwitch, (v) => s.autoSwitch = v, note: t.autoSwitchNote),
+              toggle(t.doneSound, s.doneSound, (v) => s.doneSound = v),
+              heading(context, t.voice),
+              if (speech.voiceNames.isEmpty) Text(t.noVoices) else ...[
+                if (speech.voiceNames.length < 3) Text(t.fewVoices),
+                for (final seat in w.current!.seats)
+                  pick(aiById(seat.ai).name, s.voices[seat.ai] ?? '', {'': t.automatic, for (final v in speech.voiceNames) v: v}, (v) {
+                    // Two AIs never share a voice.
+                    s.voices.removeWhere((ai, voice) => voice == v && ai != seat.ai);
+                    v.isEmpty ? s.voices.remove(seat.ai) : s.voices[seat.ai] = v;
+                  }),
+                pick(t.speechSpeed, s.speechSpeed, {0.75: t.slow, 1.0: t.normal, 1.3: t.fast}, (v) => s.speechSpeed = v),
+                toggle(t.readAloud, s.readAloud, (v) => s.readAloud = v),
+              ],
+              heading(context, t.editor),
+              toggle(t.machineHints, s.machineHints, (v) => s.machineHints = v),
+              if (w.vocabulary.isNotEmpty) ...[
+                Text(t.vocabulary),
+                Wrap(spacing: 6, runSpacing: 6, children: [
+                  for (final v in w.vocabulary) InputChip(label: Text(v), onDeleted: () => set(() => w.vocabulary.remove(v))),
+                ]),
+              ],
+              heading(context, t.look),
+              pick(t.lightDark, session.theme, {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, session.setTheme),
+              pick(t.textSize, s.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) => s.textSize = v),
+              heading(context, t.privacy),
+              Text(t.privacyBody),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                OutlinedButton(onPressed: () => makeBackup(context, w), child: Text(t.backUp)),
+                OutlinedButton(onPressed: () => bringBack(context, w), child: Text(t.restore)),
+                OutlinedButton(
+                  onPressed: () async {
+                    if (await confirm(context, t.deleteChatsQuestion, t.deleteAll)) w.deleteAllChats();
+                  },
+                  child: Text(t.deleteAll),
+                ),
+              ]),
+              heading(context, t.advanced),
+              pick<double?>(t.creativity, s.creativity, {null: t.automatic, 0.2: t.low, 0.7: t.medium, 1.0: t.high}, (v) => s.creativity = v),
+              pick(t.maxReply, s.maxTokens, {1000: '1,000', 2000: '2,000', 4000: '4,000', 8000: '8,000'}, (v) => s.maxTokens = v),
+              Text(t.shortcuts),
+              heading(context, t.safety),
+              Text(t.safetyNotice),
+              OutlinedButton(onPressed: () => showReport(context, session), child: Text(t.reportAccount)),
+            ]);
+          },
+        ));
+
+Future<void> makeBackup(BuildContext context, Workspace w) async {
+  final t = T.of(context);
+  final password = await askText(context, t.backUp, secret: true, note: t.backupNote);
+  if (password == null || password.length < 8) {
+    if (password != null && context.mounted) tell(context, t.passwordShort);
+    return;
+  }
+  final text = await w.backup(password);
+  final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text));
+  if (done && context.mounted) tell(context, t.saved);
+}
+
+Future<void> bringBack(BuildContext context, Workspace w) async {
+  final t = T.of(context);
+  final file = await openFile(acceptedTypeGroups: const [XTypeGroup(label: 'CollabRater', extensions: ['collabrater'])]);
+  if (file == null || !context.mounted) return;
+  final password = await askText(context, t.restore, secret: true, note: t.restoreNote, button: t.restore);
+  if (password == null) return;
+  try {
+    final n = await w.restoreBackup(await file.readAsString(), password);
+    if (context.mounted) tell(context, t.restored('$n'));
+  } catch (_) {
+    if (context.mounted) tell(context, t.restoreFailed);
+  }
+}
+
+// --- Reporting an account ---
+
+Future<void> showReport(BuildContext context, Session session) async {
+  final t = T.of(context);
+  final who = await askText(context, t.reportAccount, note: t.reportBody, button: t.send);
+  if (who == null || who.trim().isEmpty || !context.mounted) return;
+  try {
+    await session.report(who.trim());
+    if (context.mounted) tell(context, session.practice ? t.reportPractice : t.reportThanks);
+  } on ApiError {
+    if (context.mounted) tell(context, t.errOther);
+  }
+}
+
+// --- Projects ---
+
+Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc}) => showPanel(
+      context,
+      T.of(context).projects,
+      (_) => ListenableBuilder(
+        listenable: w,
+        builder: (context, _) {
+          final t = T.of(context);
+          return Gap([
+            Text(t.projectsBody),
+            FilledButton(
+              onPressed: () async {
+                final name = await askText(context, t.newProject);
+                if (name != null && name.trim().isNotEmpty) {
+                  w.projects.insert(0, Project(name: name.trim()));
+                  w.changed();
+                }
+              },
+              child: Text(t.newProject),
+            ),
+            for (final p in w.projects)
+              Card.outlined(
+                child: Padding(
+                  padding: const EdgeInsets.all(14),
+                  child: Gap(space: 6, [
+                    heading(context, p.name),
+                    for (final c in w.chats.where((c) => c.project == p.id))
+                      ListTile(
+                        dense: true,
+                        leading: const Icon(Icons.chat_bubble_outline),
+                        title: Text(c.title.isEmpty ? t.newChat : c.title),
+                        onTap: () {
+                          w.select(c);
+                          Navigator.pop(context);
+                        },
+                      ),
+                    for (final d in w.docs.where((d) => d.project == p.id))
+                      ListTile(
+                        dense: true,
+                        leading: const Icon(Icons.description_outlined),
+                        title: Text(d.title),
+                        onTap: () {
+                          Navigator.pop(context);
+                          openDoc(d);
+                        },
+                      ),
+                    for (final f in p.files)
+                      ListTile(
+                        dense: true,
+                        leading: const Icon(Icons.attach_file),
+                        title: Text(f.name),
+                        trailing: IconButton(
+                          tooltip: t.remove,
+                          icon: const Icon(Icons.close),
+                          onPressed: () {
+                            p.files.remove(f);
+                            w.changed();
+                          },
+                        ),
+                      ),
+                    Wrap(spacing: 8, children: [
+                      TextButton(
+                        onPressed: () {
+                          w.newChat(project: p.id);
+                          Navigator.pop(context);
+                        },
+                        child: Text(t.newChat),
+                      ),
+                      TextButton(
+                        onPressed: () async {
+                          final f = await chooseFile(context);
+                          if (f != null) {
+                            p.files.add(f);
+                            w.changed(now: true);
+                          }
+                        },
+                        child: Text(t.addFile),
+                      ),
+                      TextButton(
+                        onPressed: () async {
+                          if (!await confirm(context, t.deleteProjectQuestion, t.delete)) return;
+                          for (final c in w.chats.where((c) => c.project == p.id)) {
+                            c.project = null;
+                          }
+                          for (final d in w.docs.where((d) => d.project == p.id)) {
+                            d.project = null;
+                          }
+                          w.projects.remove(p);
+                          w.changed();
+                        },
+                        child: Text(t.delete),
+                      ),
+                    ]),
+                  ]),
+                ),
+              ),
+          ]);
+        },
+      ),
+    );
+
+Future<Attachment?> chooseFile(BuildContext context) async {
+  final t = T.of(context);
+  final file = await openFile(acceptedTypeGroups: [XTypeGroup(label: t.files, extensions: fileTypes)]);
+  if (file == null) return null;
+  try {
+    if (await file.length() > fileLimit) throw const FileProblem('too_big');
+    return readFile(file.name, await file.readAsBytes());
+  } on FileProblem catch (e) {
+    if (context.mounted) {
+      tell(context, switch (e.name) { 'too_big' => t.fileTooBig, 'unknown_type' => t.fileUnknown, _ => t.fileDamaged });
+    }
+    return null;
+  }
+}
+
+// --- Help in a crisis ---
+
+class CrisisCard extends StatelessWidget {
+  const CrisisCard(this.country, {super.key});
+  final String country;
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    final line = crisisFor(country);
+    return Semantics(
+      liveRegion: true,
+      child: Note(
+        line == null ? t.crisisOther : t.crisisBody(line.name, line.number, line.emergency),
+        icon: Icons.favorite_outline,
+        color: warmColor(context),
+        action: line == null
+            ? TextButton(onPressed: () => openLink('https://findahelpline.com'), child: const Text('findahelpline.com'))
+            : null,
+      ),
+    );
+  }
+}
+
+// --- Test tools, in test copies only ---
+
+Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
+      context,
+      T.of(context).testTools,
+      (_) => ListenableBuilder(
+        listenable: w,
+        builder: (context, _) {
+          final t = T.of(context);
+          final lead = w.current!.lead;
+          return Gap([
+            Text(t.testToolsBody),
+            OutlinedButton(
+                onPressed: () {
+                  w.usage.messages = Usage.messagesPerDay;
+                  w.changed();
+                },
+                child: Text(t.testMessages)),
+            OutlinedButton(
+                onPressed: () {
+                  w.usage.seconds = Usage.secondsPerWeek;
+                  w.changed();
+                },
+                child: Text(t.testHours)),
+            OutlinedButton(
+                onPressed: () {
+                  w.usage
+                    ..messages = 0
+                    ..seconds = 0;
+                  PracticeAi.usedUp.clear();
+                  w
+                    ..blockedBy = null
+                    ..changed();
+                },
+                child: Text(t.testReset)),
+            OutlinedButton(
+                onPressed: () {
+                  PracticeAi.usedUp.add(lead);
+                  tell(context, t.testRanOut(aiById(lead).name));
+                },
+                child: Text(t.testAiLimit)),
+            DropdownButtonFormField<String>(
+              decoration: InputDecoration(labelText: t.testRegion),
+              initialValue: w.region,
+              items: const [
+                DropdownMenuItem(value: 'us', child: Text('United States')),
+                DropdownMenuItem(value: 'eu', child: Text('Germany')),
+                DropdownMenuItem(value: 'sea', child: Text('Singapore')),
+              ],
+              onChanged: (r) {
+                w
+                  ..region = r!
+                  ..country = const {'us': 'US', 'eu': 'DE', 'sea': 'SG'}[r]!
+                  ..changed();
+              },
+            ),
+            Text(t.testWords),
+          ]);
+        },
+      ),
+    );

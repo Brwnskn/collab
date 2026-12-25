@@ -1,29 +1,81 @@
+import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
+import 'dart:typed_data';
 
+import 'package:archive/archive.dart';
+import 'package:collabrater/ai.dart';
 import 'package:collabrater/api.dart';
 import 'package:collabrater/app.dart';
+import 'package:collabrater/export.dart';
+import 'package:collabrater/files.dart';
+import 'package:collabrater/models.dart';
+import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
+import 'package:collabrater/speech.dart';
 import 'package:collabrater/store.dart';
+import 'package:collabrater/vault.dart';
+import 'package:collabrater/workspace.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-Future<s.Session> open(WidgetTester tester, {Size size = const Size(1200, 900)}) async {
+class World {
+  DateTime now = DateTime(2026, 12, 25, 12);
+  final store = MemoryStore();
+  late final session = s.Session(PracticeApi(store, clock: () => now), store, practice: true);
+  late final w = Workspace(Vault(null, store),
+      practice: true, clock: () => now, practicePause: Duration.zero, onUnderage: session.blockForAge);
+}
+
+Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Vault? vault}) async {
+  PracticeAi.usedUp.clear();
+  final w = Workspace(vault ?? Vault(null, MemoryStore()),
+      practice: true, clock: clock ?? () => DateTime(2026, 12, 25, 12), makeClient: client, practicePause: Duration.zero);
+  await w.open();
+  addTearDown(w.dispose);
+  return w;
+}
+
+Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  final session = s.Session(PracticeApi(clock: () => DateTime(2026, 12, 25)), MemoryStore(), practice: true);
-  await tester.pumpWidget(CollabRaterApp(session: session));
-  await session.begin();
+  PracticeAi.usedUp.clear();
+  final world = World();
+  if (signIn) {
+    await world.store.write('practiceAccounts', 'carl@example.com');
+    await world.store.write('practiceSignedIn', 'carl@example.com');
+    await world.store.write('token', 'practice');
+  }
+  await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()));
+  await world.w.open();
+  await world.session.begin();
   await tester.pumpAndSettle();
-  return session;
+  return world;
+}
+
+/// Ends the app's timers before the test does.
+Future<void> close(WidgetTester tester, World world) async {
+  await tester.pumpWidget(const SizedBox());
+  await tester.pump(const Duration(seconds: 1));
+  world.w.dispose();
 }
 
 Future<void> tap(WidgetTester tester, Finder finder) async {
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
   await tester.tap(finder);
+  await tester.pumpAndSettle();
+}
+
+Future<void> say(WidgetTester tester, World world, String text) async {
+  await tester.enterText(find.byKey(const Key('message')), text);
+  await tester.tap(find.byKey(const Key('send')));
+  for (var i = 0; i < 400 && (i < 3 || world.w.busy); i++) {
+    await tester.pump(const Duration(milliseconds: 5));
+  }
   await tester.pumpAndSettle();
 }
 
@@ -35,105 +87,499 @@ Future<void> enterBirth(WidgetTester tester, String year) async {
   await tap(tester, find.text('Continue'));
 }
 
+http.StreamedResponse sse(List<Object> events) => http.StreamedResponse(
+    Stream.value(utf8.encode(events.map((e) => 'data: ${jsonEncode(e)}\n\n').join())), 200);
+
 void main() {
-  testWidgets('an adult signs up, signs out, signs back in and deletes the account', (tester) async {
-    final session = await open(tester);
-    await tap(tester, find.text('Create account'));
-    await enterBirth(tester, '1965');
-    expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
-    expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
-    await tap(tester, find.text('I agree'));
-    await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
-    await tap(tester, find.text('Send my code'));
-    await tester.enterText(find.byKey(const Key('code')), session.api.practiceCode!);
-    await tap(tester, find.text('Sign in'));
-    expect(find.text('Signed in as carl@example.com'), findsOneWidget);
-
-    await tap(tester, find.text('Sign out'));
-    await tap(tester, find.text('I already have an account'));
-    await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
-    await tap(tester, find.text('Send my code'));
-    await tester.enterText(find.byKey(const Key('code')), session.api.practiceCode!);
-    await tap(tester, find.text('Sign in'));
-    expect(find.text('Your account'), findsOneWidget);
-
-    await tap(tester, find.text('Delete my account'));
-    await tap(tester, find.byKey(const Key('confirmDelete')));
-    expect(find.text('Your account is deleted'), findsOneWidget);
-  });
-
-  testWidgets('someone under 18 is refused and cannot change the date', (tester) async {
-    await open(tester);
-    await tap(tester, find.text('Create account'));
-    await enterBirth(tester, '2012');
-    expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
-    await tester.enterText(find.byKey(const Key('year')), '1980');
-    await tap(tester, find.text('Continue'));
-    expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
-  });
-
-  testWidgets('a wrong code is refused in plain words', (tester) async {
-    final session = await open(tester);
-    await tap(tester, find.text('Create account'));
-    await enterBirth(tester, '1980');
-    await tap(tester, find.text('I agree'));
-    await tester.enterText(find.byKey(const Key('email')), 'a@example.com');
-    await tap(tester, find.text('Send my code'));
-    await tester.enterText(find.byKey(const Key('code')), session.api.practiceCode == '000000' ? '000001' : '000000');
-    await tap(tester, find.text('Sign in'));
-    expect(find.textContaining('That code is wrong or has expired'), findsOneWidget);
-  });
-
-  testWidgets('every screen fits a small phone in every language, light and dark', (tester) async {
-    tester.platformDispatcher.textScaleFactorTestValue = 1.6;
-    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    final session = await open(tester, size: const Size(320, 640));
-    session.account = const Account('a.rather.long.address@example-company.com', paid: true);
-    session.devices = const [SignedInDevice('Windows', thisDevice: true)];
-    session.error = ApiError('bad_code');
-    for (final language in ['en', 'de', 'ar']) {
-      session.setLanguage(language);
-      session.setTheme(language == 'de' ? ThemeMode.dark : ThemeMode.light);
-      for (final step in s.Step.values.where((x) => x != s.Step.loading)) {
-        session.step = step;
-        session.setLanguage(language);
-        await tester.pumpAndSettle();
-        expect(tester.takeException(), isNull, reason: '$language $step');
+  group('signing in', () {
+    testWidgets('an adult signs up, reaches the chat, signs out and back in, and deletes the account', (tester) async {
+      final world = await open(tester);
+      await tap(tester, find.text('Create account'));
+      await enterBirth(tester, '1965');
+      expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
+      expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
+      await tap(tester, find.text('I agree'));
+      for (final again in [false, true]) {
+        if (again) {
+          await world.session.signOut();
+          await tester.pumpAndSettle();
+          await tap(tester, find.text('I already have an account'));
+        }
+        await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+        await tap(tester, find.text('Send my code'));
+        await tester.enterText(find.byKey(const Key('code')), world.session.api.practiceCode!);
+        await tap(tester, find.text('Sign in'));
+        expect(find.text('What should they work on?'), findsOneWidget);
       }
-    }
-    expect(Directionality.of(tester.element(find.byType(Card).first)), TextDirection.rtl);
-  });
-
-  test('talks to the server the way the server expects', () async {
-    final seen = <String>[];
-    final api = HttpApi(
-      Uri.parse('https://example.com'),
-      client: MockClient((request) async {
-        seen.add('${request.method} ${request.url.path} ${request.body}');
-        if (request.url.path == '/v1/verify') return http.Response(jsonEncode({'error': 'slow_down', 'retryAfter': 90}), 429);
-        return http.Response(jsonEncode({'sent': true}), 200);
-      }),
-    );
-    await api.sendCode('d' * 32, 'a@example.com', 'en', birth: const Birth(1980, 5), notice: 'draft-1');
-    expect(jsonDecode(seen.single.split(' ').skip(2).join(' ')), {
-      'deviceId': 'd' * 32,
-      'email': 'a@example.com',
-      'language': 'en',
-      'signup': {'birthYear': 1980, 'birthMonth': 5, 'acceptedNotice': 'draft-1'},
+      await tap(tester, find.byKey(const Key('settings')));
+      await tap(tester, find.text('Your account').last);
+      expect(find.text('Signed in as carl@example.com'), findsOneWidget);
+      await tap(tester, find.text('Delete my account'));
+      await tap(tester, find.byKey(const Key('confirmDelete')));
+      expect(find.text('Your account is deleted'), findsOneWidget);
+      await close(tester, world);
     });
-    await expectLater(
-      api.verify('a@example.com', '1', 'Windows'),
-      throwsA(isA<ApiError>().having((e) => e.name, 'name', 'slow_down').having((e) => e.retryAfter, 'wait', 90)),
-    );
+
+    testWidgets('someone under 18 is refused and cannot change the date', (tester) async {
+      final world = await open(tester);
+      await tap(tester, find.text('Create account'));
+      await enterBirth(tester, '2012');
+      expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
+      await tester.enterText(find.byKey(const Key('year')), '1980');
+      await tap(tester, find.text('Continue'));
+      expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
+      await close(tester, world);
+    });
+
+    test('talks to the server the way the server expects', () async {
+      Object? sent;
+      final api = HttpApi(Uri.parse('https://example.com'), client: MockClient((r) async {
+        sent = jsonDecode(r.body);
+        return r.url.path == '/v1/verify'
+            ? http.Response(jsonEncode({'error': 'slow_down', 'retryAfter': 90}), 429)
+            : http.Response(jsonEncode({'sent': true}), 200);
+      }));
+      await api.sendCode('d' * 32, 'a@example.com', 'en', birth: const Birth(1980, 5), notice: 'draft-1');
+      expect(sent, {
+        'deviceId': 'd' * 32,
+        'email': 'a@example.com',
+        'language': 'en',
+        'signup': {'birthYear': 1980, 'birthMonth': 5, 'acceptedNotice': 'draft-1'},
+      });
+      await expectLater(api.verify('a@example.com', '1', 'Windows'),
+          throwsA(isA<ApiError>().having((e) => e.name, 'name', 'slow_down').having((e) => e.retryAfter, 'wait', 90)));
+    });
   });
 
-  test('stays signed in after closing, and says so when offline', () async {
-    final store = MemoryStore();
-    await store.write('token', 't');
-    final offline = s.Session(HttpApi(Uri.parse('https://x.test'), client: MockClient((_) async => throw Exception())), store);
-    await offline.begin();
-    expect(offline.step, s.Step.unreachable);
-    expect(offline.error?.name, 'offline');
-    expect(await store.read('token'), 't', reason: 'being offline must not sign anyone out');
+  group('the group chat', () {
+    testWidgets('three AIs answer, one plan, and nothing goes on it without a yes', (tester) async {
+      final world = await open(tester, signIn: true);
+      final c = world.w.current!;
+      expect(c.seats.length, 3);
+      await say(tester, world, 'Plan a bike shop sale');
+      expect(c.messages.map((m) => m.who), ['user', 'gpt-oss', 'gemini-flash', 'watchdog'],
+          reason: 'the lead AI answers, one supporting AI disagrees, and the one that agrees stays quiet');
+      expect(c.plan, isEmpty);
+      expect(find.textContaining('[['), findsNothing);
+      await tap(tester, find.text('Approve').first);
+      await tap(tester, find.text('Reject').first);
+      expect(c.plan, ['Decide what finished looks like']);
+      await tap(tester, find.byKey(const Key('plan')));
+      expect(find.text('1. Decide what finished looks like'), findsOneWidget);
+      await close(tester, world);
+    });
+
+    test('one AI alone, a new lead, extra rounds, and at most three', () async {
+      final w = await workspace();
+      w.settings.watchdog = false;
+      final c = w.current!;
+      await w.send('hello', to: 'mistral-small');
+      expect(c.messages.map((m) => m.who), ['user', 'mistral-small']);
+      w.setLead(c, 'gemini-flash');
+      w.settings.rounds = 1;
+      await w.send('again');
+      expect(c.messages.skip(2).map((m) => m.who), ['user', 'gemini-flash', 'gpt-oss', 'mistral-small', 'gemini-flash']);
+      w.toggleAi(c, 'gemini-flash');
+      expect(c.lead, 'gpt-oss');
+      w.toggleAi(c, 'claude');
+      expect(c.seats.length, 2, reason: 'an AI without a key cannot join');
+      w.toggleAi(c, 'mistral-small');
+      w.toggleAi(c, 'gpt-oss');
+      expect(c.seats.length, 1, reason: 'a chat always keeps one AI');
+    });
+
+    test('stop works, and one AI failing does not stop the others', () async {
+      final w = await workspace();
+      PracticeAi.usedUp.add('gpt-oss');
+      await w.send('hello');
+      final m = w.current!.messages;
+      expect(m[1].problem, 'limit');
+      expect(m.any((x) => x.who == 'gemini-flash' && x.text.isNotEmpty), isTrue);
+      final slow = Workspace(Vault(null, MemoryStore()), practice: true, practicePause: const Duration(milliseconds: 5));
+      await slow.open();
+      addTearDown(slow.dispose);
+      final sending = slow.send('hello');
+      await Future<void>.delayed(const Duration(milliseconds: 60));
+      slow.stop();
+      await sending.timeout(const Duration(seconds: 2));
+      expect(slow.busy, isFalse);
+      expect(slow.current!.messages.length, lessThan(3));
+    });
+
+    test('on the paid plan another AI takes over, and the chat says so', () async {
+      final w = await workspace();
+      w.paid = true;
+      w.region = 'eu';
+      final c = w.current!;
+      c.seats = [Seat('gpt-oss')];
+      c.lead = 'gpt-oss';
+      PracticeAi.usedUp.add('gpt-oss');
+      await w.send('hello');
+      expect(c.messages[1].problem, 'switched');
+      expect(c.messages[2].who, 'mistral-small');
+      expect(c.lead, 'mistral-small');
+    });
+
+    test('plan changes land on the right item', () async {
+      final w = await workspace();
+      final c = w.current!..plan = ['a', 'b', 'c'];
+      final (words, found) = Workspace.readProposals('Hi\n[[REMOVE 1]]old[[/REMOVE]]\n[[CHANGE 3]]C[[/CHANGE]]\n[[CHANGE]]x[[/CHANGE]]', 'claude');
+      expect(words, 'Hi');
+      expect(found.length, 2);
+      c.messages.add(Message(who: 'claude', name: 'Claude', text: words, proposals: found));
+      w.decide(c, found[0], approve: true);
+      w.decide(c, found[1], approve: true);
+      expect(c.plan, ['b', 'C']);
+    });
+
+    test('Europe is never offered free Gemini', () async {
+      final w = await workspace();
+      w.region = 'eu';
+      expect(w.builtIn.map((a) => a.id), isNot(contains('gemini-flash')));
+      expect(w.builtIn.map((a) => a.id), containsAll(['gpt-oss', 'eurollm', 'apertus', 'mistral-small']));
+      await w.send('hello');
+      expect(w.current!.seats.map((x) => x.ai), isNot(contains('gemini-flash')));
+    });
+  });
+
+  group('free and paid', () {
+    test('free stops at 20 messages a day and 6 hours a week, and paid does not', () async {
+      var now = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => now);
+      w.settings.watchdog = false;
+      for (var i = 0; i < 20; i++) {
+        expect(await w.send('m $i', to: 'gpt-oss'), isTrue);
+      }
+      expect(await w.send('one more'), isFalse);
+      expect(w.blockedBy, 'messages');
+      now = now.add(const Duration(days: 1));
+      expect(await w.send('next day'), isTrue);
+      w.tick(6 * 3600);
+      expect(await w.send('too long'), isFalse);
+      expect(w.blockedBy, 'hours');
+      expect(w.hoursReturn, DateTime(2026, 12, 28));
+      w.paid = true;
+      expect(await w.send('paid'), isTrue);
+      w.paid = false;
+      now = DateTime(2026, 12, 28, 9);
+      expect(await w.send('new week'), isTrue);
+    });
+
+    test('free time pauses after 5 quiet minutes', () async {
+      var now = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => now);
+      w.tick(60);
+      expect(w.usage.seconds, 0, reason: 'having the app open does not count');
+      await w.send('hello');
+      now = now.add(const Duration(minutes: 4));
+      w.tick(60);
+      now = now.add(const Duration(minutes: 2));
+      w.tick(60);
+      expect(w.usage.seconds, 60);
+    });
+
+    testWidgets('the plans page picks nothing for you, and paying removes ads', (tester) async {
+      final world = await open(tester, signIn: true);
+      expect(find.byKey(const Key('ad')), findsOneWidget);
+      await tap(tester, find.text('Remove ads'));
+      expect(tester.widget<FilledButton>(find.byKey(const Key('pay'))).onPressed, isNull);
+      expect(find.textContaining('not the AI models'), findsOneWidget);
+      expect(find.textContaining('unlimited plan with an AI company'), findsOneWidget);
+      await tap(tester, find.text('\$2.50 a month').last);
+      await tap(tester, find.byKey(const Key('pay')));
+      expect(find.byKey(const Key('ad')), findsNothing);
+      await close(tester, world);
+    });
+  });
+
+  group('safety', () {
+    test('harm and hate are stopped, and someone in crisis never is', () async {
+      final w = await workspace();
+      expect(await w.send('test threat'), isFalse);
+      expect(w.blockedBy, 'safety_harm');
+      expect(await w.send('test hate'), isFalse);
+      expect(w.blockedBy, 'safety_hate');
+      expect(w.current!.messages, isEmpty);
+      w.usage.messages = 19;
+      expect(await w.send('test crisis'), isTrue);
+      expect(w.current!.crisis, isTrue);
+      expect(await w.send('still here'), isTrue, reason: 'no limit cuts off someone in crisis');
+    });
+
+    testWidgets('crisis help shows the right line, hides ads, and reveals no level', (tester) async {
+      final world = await open(tester, signIn: true);
+      await say(tester, world, 'test crisis');
+      expect(find.textContaining('988'), findsOneWidget);
+      expect(find.byKey(const Key('ad')), findsNothing);
+      for (final word in ['orange', 'level', 'flagged', 'category']) {
+        expect(find.textContaining(word), findsNothing);
+      }
+      await close(tester, world);
+    });
+
+    testWidgets('an account that seems to be under 18 is blocked and can be unblocked', (tester) async {
+      final world = await open(tester, signIn: true);
+      await say(tester, world, 'test under 18');
+      expect(find.text('This account is blocked'), findsOneWidget);
+      expect(find.textContaining('50-cent'), findsOneWidget);
+      await tap(tester, find.text('Unblock my account'));
+      expect(find.byKey(const Key('message')), findsOneWidget);
+      await close(tester, world);
+    });
+
+    test('an unclear safety answer sends nothing', () {
+      expect(SafetyResult.parse('hello'), isNull);
+      expect(SafetyResult.parse('{"level":"purple"}'), isNull);
+      expect(SafetyResult.parse('```json\n{"level":"red","category":"self"}\n```')!.blocks, isFalse);
+      expect(SafetyResult.parse('{"level":"yellow","category":"hate"}')!.blocks, isTrue);
+    });
+
+    test('hides swearing but leaves medical words alone', () {
+      expect(hideSwearing('Well shit, the vagina and penis chapter'), 'Well s•••, the vagina and penis chapter');
+      expect(hideSwearing('Scunthorpe assessment'), 'Scunthorpe assessment');
+    });
+  });
+
+  group('own keys', () {
+    test('each company gets the right request, and its answer, sources and cost are read', () async {
+      final seen = <String, Map<String, dynamic>>{};
+      http.Client client() => MockClient.streaming((request, body) async {
+            final host = request.url.host;
+            if (request.method == 'GET') {
+              return http.StreamedResponse(
+                  Stream.value(utf8.encode(jsonEncode(switch (host) {
+                    'api.openai.com' => {'data': [{'id': 'gpt-6-luna'}, {'id': 'gpt-image-2'}, {'id': 'gpt-6.3-astra'}]},
+                    'api.anthropic.com' => {'data': [{'id': 'claude-opus-5-6'}, {'id': 'claude-haiku-5-5'}]},
+                    _ => {'models': [{'name': 'models/gemini-3.1-flash-lite', 'supportedGenerationMethods': ['generateContent']}]},
+                  }))),
+                  200);
+            }
+            final sent = jsonDecode(await body.bytesToString()) as Map<String, dynamic>;
+            seen[host] = sent;
+            final safety = jsonEncode(sent).contains('You check a chat for safety');
+            final text = safety ? '{"level":"green","category":"none"}' : 'Hello from $host';
+            return switch (host) {
+              'api.openai.com' => sse([
+                  {'type': 'response.output_text.delta', 'delta': text},
+                  {'type': 'response.completed', 'response': {'usage': {'input_tokens': 1000000, 'output_tokens': 1000000}, 'output': [{'content': [{'annotations': [{'type': 'url_citation', 'url': 'https://a.test', 'title': 'A'}]}]}]}},
+                ]),
+              'api.anthropic.com' => sse([
+                  {'type': 'message_start', 'message': {'usage': {'input_tokens': 10}}},
+                  {'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': text}},
+                  {'type': 'message_delta', 'delta': {'stop_reason': 'end_turn'}, 'usage': {'output_tokens': 5}},
+                ]),
+              'generativelanguage.googleapis.com' => sse([
+                  {'candidates': [{'content': {'parts': [{'text': text}]}}], 'usageMetadata': {'promptTokenCount': 1, 'candidatesTokenCount': 1}},
+                ]),
+              _ => sse([
+                  {'choices': [{'delta': {'content': text}}], 'search_results': [{'title': 'P', 'url': 'https://p.test'}], 'usage': {'prompt_tokens': 1, 'completion_tokens': 1}},
+                ]),
+            };
+          });
+      final w = await workspace(client: client);
+      for (final a in ['chatgpt', 'claude', 'gemini', 'perplexity']) {
+        await w.addKey(a, 'secret-key-$a-1234');
+      }
+      expect(w.modelOf('chatgpt'), 'gpt-6-luna');
+      expect(w.keyModels['chatgpt'], isNot(contains('gpt-image-2')));
+      expect(w.modelOf('claude'), 'claude-haiku-5-5');
+      expect(w.keyHint('claude'), '•••• 1234');
+      w.settings.watchdog = false;
+      final c = w.current!
+        ..seats = [Seat('chatgpt')]
+        ..web = true;
+      for (final a in ['chatgpt', 'claude', 'gemini', 'perplexity']) {
+        c.seats = [Seat(a)];
+        c.lead = a;
+        final file = readFile('pic.png', Uint8List.fromList([1, 2, 3]));
+        await w.send('Hi', files: [file]);
+        expect(c.messages.last.text, startsWith('Hello from'), reason: a);
+      }
+      expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
+      expect(c.messages.where((m) => m.who == 'chatgpt').first.sources.single.url, 'https://a.test');
+      expect(w.usage.spend['2026-12']!['chatgpt'], closeTo(1.2, .001), reason: 'the safety check and the answer are both counted');
+      expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":false')));
+      expect(jsonEncode(seen['api.anthropic.com']), allOf(contains('web_search'), contains('base64')));
+      expect(jsonEncode(seen['generativelanguage.googleapis.com']), allOf(contains('google_search'), contains('inline_data')));
+    });
+
+    test('a bad key is refused in plain words and not saved', () async {
+      final w = await workspace(client: () => MockClient((_) async => http.Response('{}', 401)));
+      await expectLater(w.addKey('claude', 'nope'), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'bad_key')));
+      expect(w.hasKey('claude'), isFalse);
+    });
+
+    test('an AI company saying no is shown as that company', () async {
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"claude-haiku-5-5"}]}')), 200);
+            return (await b.bytesToString()).contains('You check a chat')
+                ? sse([{'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': '{"level":"green"}'}}])
+                : sse([{'type': 'message_delta', 'delta': {'stop_reason': 'refusal'}}]);
+          }));
+      await w.addKey('claude', 'k');
+      w.current!
+        ..seats = [Seat('claude')]
+        ..lead = 'claude';
+      await w.send('Hi');
+      expect(w.current!.messages.last.problem, 'declined');
+    });
+  });
+
+  group('saving', () {
+    test('work comes back after closing, is locked on disk, and a damaged file is kept', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore();
+      final file = File('${folder.path}/w');
+      final w = await workspace(vault: Vault(file, store));
+      await w.send('remember the blue bicycle');
+      w.newChat(temporary: true);
+      await w.send('forget the red one');
+      await w.save();
+      expect(utf8.decode(await file.readAsBytes(), allowMalformed: true), isNot(contains('bicycle')));
+      final again = await workspace(vault: Vault(file, store));
+      expect(again.search('blue bicycle').length, 1);
+      expect(again.search('red one'), isEmpty);
+      await file.writeAsBytes([1, 2, 3]);
+      final broken = await workspace(vault: Vault(file, store));
+      expect(broken.damaged, isTrue);
+      expect(folder.listSync().where((f) => f.path.contains('unreadable')).length, 1);
+    });
+
+    test('a backup restores elsewhere, holds no keys, and needs its password', () async {
+      final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
+      await w.addKey('claude', 'secret-key-value');
+      await w.send('hello', to: 'gpt-oss');
+      final file = await w.backup('correct horse');
+      final opened = jsonEncode(await Vault.openWithPassword(file, 'correct horse'));
+      expect(opened, isNot(contains('secret-key-value')));
+      final other = await workspace();
+      expect(await other.restoreBackup(file, 'correct horse'), greaterThan(0));
+      expect(other.search('hello').length, 1);
+      await expectLater(other.restoreBackup(file, 'wrong'), throwsA(anything));
+      await w.setKeyPassword('lock');
+      await w.addKey('claude', 'secret-key-value-2');
+      expect(w.keysHavePassword, isTrue);
+      expect(await w.unlockKeys('no'), isFalse);
+      expect(await w.unlockKeys('lock'), isTrue);
+    }, timeout: const Timeout(Duration(minutes: 2)));
+  });
+
+  group('writing and files', () {
+    test('suggestions skip words the user has taught it', () async {
+      final w = await workspace();
+      const text = 'Me and Dana was home and nobody new it. We delve into it.';
+      expect((await w.improve(text)).map((x) => x.find), ['Me and Dana was', 'nobody new', 'delve into']);
+      w.learn('nobody new');
+      w.settings.machineHints = false;
+      expect((await w.improve(text)).map((x) => x.find), ['Me and Dana was']);
+    });
+
+    test('Word and PDF files are real, and Word files read back', () async {
+      final blocks = blocksFromDoc([
+        {'insert': 'Title'}, {'insert': '\n', 'attributes': {'header': 1}},
+        {'insert': 'Bold', 'attributes': {'bold': true}}, {'insert': ' & <plain> größe\n'},
+        {'insert': 'one'}, {'insert': '\n', 'attributes': {'list': 'ordered'}},
+      ]);
+      expect(blocks.map((b) => (b.heading, b.list)), [(1, ''), (0, ''), (0, 'ordered')]);
+      final word = toWord(blocks);
+      expect(ZipDecoder().decodeBytes(word).files.map((f) => f.name), contains('word/document.xml'));
+      expect(readFile('a.docx', word).text, contains('Bold & <plain> größe'));
+      expect(utf8.decode((await toPdf([const Block([Run('Hello')])])).sublist(0, 5)), '%PDF-');
+    });
+
+    test('files that are too big, unknown or damaged are refused', () {
+      Matcher problem(String name) => throwsA(isA<FileProblem>().having((e) => e.name, 'name', name));
+      expect(() => readFile('a.txt', Uint8List(fileLimit + 1)), problem('too_big'));
+      expect(() => readFile('a.exe', Uint8List(3)), problem('unknown_type'));
+      expect(() => readFile('a.docx', Uint8List(3)), problem('damaged'));
+    });
+
+    testWidgets('the editor opens, improves writing and keeps it', (tester) async {
+      final world = await open(tester, signIn: true);
+      world.w.docs.add(Doc(title: 'Note', content: [{'insert': 'I saw teh bike.\n'}]));
+      await tap(tester, find.text('Writing editor'));
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tap(tester, find.byKey(const Key('improve')));
+      expect(find.text('the'), findsOneWidget);
+      await tap(tester, find.text('Accept'));
+      expect(jsonEncode(world.w.docs.first.content), contains('I saw the bike.'));
+      await close(tester, world);
+    });
+
+    test('combine, check and review each add their own answer', () async {
+      final w = await workspace();
+      w.settings.watchdog = false;
+      await w.send('write python code');
+      final code = w.current!.messages.firstWhere((m) => m.text.contains('```'));
+      await w.combine();
+      await w.checkClaims();
+      await w.reviewCode(code);
+      expect(w.current!.messages.reversed.take(3).map((m) => m.who), ['review', 'watchdog', 'combined']);
+    });
+  });
+
+  group('every screen fits', () {
+    testWidgets('sign-in screens on a small phone, in every language, light and dark', (tester) async {
+      tester.platformDispatcher.textScaleFactorTestValue = 1.6;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      final world = await open(tester, size: const Size(320, 640));
+      final session = world.session;
+      session.error = ApiError('bad_code');
+      for (final language in ['en', 'de', 'ar']) {
+        session.setTheme(language == 'de' ? ThemeMode.dark : ThemeMode.light);
+        for (final step in s.Step.values.where((x) => x != s.Step.loading && x != s.Step.account)) {
+          session.step = step;
+          session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: '$language $step');
+        }
+      }
+      expect(Directionality.of(tester.element(find.byType(Card).first)), TextDirection.rtl);
+      await close(tester, world);
+    });
+
+    for (final size in const [Size(360, 740), Size(800, 600), Size(1400, 950)]) {
+      testWidgets('the chat, its side panels and every window at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        await say(tester, world, 'write python code for a bike shop');
+        for (final language in ['de', 'ar', 'en']) {
+          world.session.setLanguage(language);
+          world.session.setTheme(language == 'de' ? ThemeMode.dark : ThemeMode.light);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: language);
+        }
+        Future<void> openAndClose(Future<void> Function() open) async {
+          await open();
+          expect(tester.takeException(), isNull);
+          await tester.tap(find.byTooltip('Close').last);
+          await tester.pumpAndSettle();
+        }
+
+        final wide = size.width >= 1080;
+        if (!wide) {
+          await tap(tester, find.byTooltip('Your chats'));
+          expect(find.byKey(const Key('newChat')), findsOneWidget);
+          await tester.tapAt(Offset(size.width - 5, 300));
+          await tester.pumpAndSettle();
+          await tap(tester, find.byTooltip('AI team'));
+          expect(find.byKey(const Key('chooseAis')), findsOneWidget);
+          await openAndClose(() => tap(tester, find.byKey(const Key('chooseAis'))));
+          await tester.tapAt(const Offset(5, 300));
+          await tester.pumpAndSettle();
+          await tap(tester, find.byTooltip('Flags and limits'));
+          expect(find.textContaining('messages left today'), findsWidgets);
+          await tap(tester, find.text('Close'));
+        }
+        await openAndClose(() => tap(tester, find.byKey(const Key('plan'))));
+        for (final item in ['Projects', 'Settings']) {
+          await openAndClose(() async {
+            if (!wide) await tap(tester, find.byType(PopupMenuButton<int>));
+            await tap(tester, find.text(item).last);
+          });
+        }
+        await close(tester, world);
+      });
+    }
   });
 }

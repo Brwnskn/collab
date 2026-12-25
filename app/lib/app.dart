@@ -1,11 +1,16 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:intl/intl.dart' show DateFormat;
 
 import 'api.dart';
 import 'l10n/app_localizations.dart';
+import 'screen.dart';
 import 'session.dart' as s;
+import 'speech.dart';
+import 'ui.dart' show showPanel;
+import 'workspace.dart';
 
 const _green = Color(0xFF176B5E);
 
@@ -27,14 +32,41 @@ ThemeData _theme(Brightness brightness) {
   );
 }
 
-class CollabRaterApp extends StatelessWidget {
-  const CollabRaterApp({super.key, required this.session});
+class CollabRaterApp extends StatefulWidget {
+  const CollabRaterApp({super.key, required this.session, required this.workspace, required this.speech});
   final s.Session session;
+  final Workspace workspace;
+  final Speech speech;
+  @override
+  State<CollabRaterApp> createState() => _CollabRaterAppState();
+}
+
+class _CollabRaterAppState extends State<CollabRaterApp> {
+  final _navigator = GlobalKey<NavigatorState>();
+  s.Session get session => widget.session;
+
+  @override
+  void initState() {
+    super.initState();
+    session.addListener(_leave);
+  }
+
+  @override
+  void dispose() {
+    session.removeListener(_leave);
+    super.dispose();
+  }
+
+  /// Closes open windows when the user signs out or the account is blocked.
+  void _leave() {
+    if (session.step != s.Step.account) _navigator.currentState?.popUntil((r) => r.isFirst);
+  }
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: session,
         builder: (context, _) => MaterialApp(
+          navigatorKey: _navigator,
           title: 'CollabRater',
           debugShowCheckedModeBanner: false,
           theme: _theme(Brightness.light),
@@ -42,8 +74,23 @@ class CollabRaterApp extends StatelessWidget {
           themeMode: session.theme,
           locale: session.locale,
           supportedLocales: AppLocalizations.supportedLocales,
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
-          home: _Shell(session),
+          localizationsDelegates: const [...AppLocalizations.localizationsDelegates, FlutterQuillLocalizations.delegate],
+          home: session.step == s.Step.account
+              ? MainScreen(
+                  session: session,
+                  workspace: widget.workspace,
+                  speech: widget.speech,
+                  logo: const _Logo(),
+                  onAccount: () {
+                    final context = _navigator.currentContext!;
+                    showPanel(
+                      context,
+                      AppLocalizations.of(context).accountTitle,
+                      (_) => ListenableBuilder(listenable: session, builder: (_, __) => _AccountPage(session, widget.workspace)),
+                    );
+                  },
+                )
+              : _Shell(session),
         ),
       );
 }
@@ -135,7 +182,8 @@ class _Shell extends StatelessWidget {
         s.Step.code => _CodePage(session),
         s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),
         s.Step.review => _Page(t.reviewTitle, body: t.reviewBody, session: session, children: [_other(t.back, session.back)]),
-        s.Step.account => _AccountPage(session),
+        s.Step.blocked => _Page(t.blockedTitle, body: t.blockedBody, session: session, children: [_main(t.unblock, session.unblock)]),
+        s.Step.account => const SizedBox.shrink(),
         s.Step.deleted => _Page(t.deletedTitle,
             body: session.storeStillCharging ? t.deletedStore : null,
             session: session,
@@ -156,6 +204,7 @@ String _words(AppLocalizations t, ApiError e) => switch (e.name) {
       'slow_down' => t.errWait('${(e.retryAfter / 60).ceil()}'),
       'emails_used_up' => t.errEmailsUsed,
       'offline' => t.errOffline,
+      'payment_not_connected' => t.storeNotConnected,
       _ => t.errOther,
     };
 
@@ -327,8 +376,9 @@ class _CodePageState extends State<_CodePage> {
 }
 
 class _AccountPage extends StatelessWidget {
-  const _AccountPage(this.session);
+  const _AccountPage(this.session, this.workspace);
   final s.Session session;
+  final Workspace workspace;
 
   Future<void> _confirmDelete(BuildContext context) async {
     final t = AppLocalizations.of(context);
@@ -342,7 +392,10 @@ class _AccountPage extends StatelessWidget {
         ],
       ),
     );
-    if (sure ?? false) await session.deleteAccount();
+    if (sure ?? false) {
+      await session.deleteAccount();
+      if (session.step == s.Step.deleted) await workspace.eraseEverything();
+    }
   }
 
   @override
@@ -352,7 +405,7 @@ class _AccountPage extends StatelessWidget {
     if (account == null) return const SizedBox.shrink();
     final off = session.busy;
     return _Page(t.accountTitle, body: t.signedInAs(account.email), session: session, children: [
-      Text(account.paid ? t.planPaid : t.planFree),
+      Text(account.paid || workspace.paid ? t.planPaid : t.planFree),
       Text(t.providerNotice),
       const Divider(),
       Text(t.devices, style: Theme.of(context).textTheme.titleMedium),
