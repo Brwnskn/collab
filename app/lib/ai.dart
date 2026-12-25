@@ -1,0 +1,516 @@
+import 'dart:async';
+import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+
+import 'models.dart';
+
+/// What the app is asking an AI to do. The practice AIs answer by this.
+enum Ask { answer, support, combine, watchdog, codeReview, improve, safety }
+
+enum Good { general, writing, coding, math, research, languages }
+
+class AiInfo {
+  const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}});
+  final String id;
+  final String name;
+  final String maker;
+  final Set<Good> good;
+
+  /// True when the user brings their own key and pays that company.
+  final bool own;
+  final Set<String> regions;
+}
+
+const allAis = [
+  AiInfo('gpt-oss', 'GPT-OSS 20B', 'OpenAI', {Good.general, Good.coding, Good.math}),
+  AiInfo('gemini-flash', 'Gemini Flash', 'Google', {Good.general, Good.research}, regions: {'us'}),
+  AiInfo('mistral-small', 'Mistral Small', 'Mistral', {Good.writing, Good.languages}),
+  AiInfo('eurollm', 'EuroLLM 9B', 'European universities', {Good.languages, Good.writing}, regions: {'eu'}),
+  AiInfo('apertus', 'Apertus 8B', 'Swiss public universities', {Good.languages, Good.general}, regions: {'eu'}),
+  AiInfo('sea-lion', 'SEA-LION v4', 'AI Singapore', {Good.languages, Good.general}, regions: {'sea'}),
+  AiInfo('chatgpt', 'ChatGPT', 'OpenAI', {Good.general, Good.math, Good.coding}, own: true),
+  AiInfo('claude', 'Claude', 'Anthropic', {Good.writing, Good.coding}, own: true),
+  AiInfo('gemini', 'Gemini', 'Google', {Good.general, Good.math}, own: true),
+  AiInfo('perplexity', 'Perplexity', 'Perplexity', {Good.research}, own: true),
+];
+AiInfo aiById(String id) => allAis.firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
+
+class AiRequest {
+  const AiRequest({
+    required this.ask,
+    required this.system,
+    required this.text,
+    this.files = const [],
+    this.web = false,
+    this.maxTokens = 2000,
+    this.creativity,
+    this.model = '',
+    this.lastUserText = '',
+  });
+  final Ask ask;
+  final String system;
+  final String text;
+  final List<Attachment> files;
+  final bool web;
+  final int maxTokens;
+  final double? creativity;
+  final String model;
+  final String lastUserText;
+}
+
+class AiPart {
+  const AiPart({this.text = '', this.sources = const [], this.inTokens, this.outTokens});
+  final String text;
+  final List<Source> sources;
+  final int? inTokens;
+  final int? outTokens;
+}
+
+/// names: bad_key, limit, declined, cannot_read, offline, no_credit, failed
+class AiProblem implements Exception {
+  const AiProblem(this.name);
+  final String name;
+}
+
+abstract class Ai {
+  Stream<AiPart> send(AiRequest request);
+}
+
+/// Lets the app close a connection the moment the user taps Stop.
+typedef ClientMaker = http.Client Function();
+
+abstract class KeyedAi extends Ai {
+  KeyedAi(this.key, this.makeClient);
+  final String key;
+  final ClientMaker makeClient;
+
+  Uri url(AiRequest r);
+  Map<String, String> get headers;
+  Object body(AiRequest r);
+  Iterable<AiPart> read(Map<String, dynamic> event);
+  bool canRead(Attachment f) => f.text != null || f.mime.startsWith('image/') || f.mime == 'application/pdf';
+
+  @override
+  Stream<AiPart> send(AiRequest r) async* {
+    if (r.files.any((f) => !canRead(f))) throw const AiProblem('cannot_read');
+    final client = makeClient();
+    try {
+      final request = http.Request('POST', url(r))
+        ..headers.addAll({'content-type': 'application/json', ...headers})
+        ..body = jsonEncode(body(r));
+      final http.StreamedResponse response;
+      try {
+        response = await client.send(request).timeout(const Duration(seconds: 60));
+      } catch (_) {
+        throw const AiProblem('offline');
+      }
+      if (response.statusCode != 200) throw problemFor(response.statusCode, await response.stream.bytesToString());
+      final lines = response.stream
+          .timeout(const Duration(seconds: 90))
+          .transform(utf8.decoder)
+          .transform(const LineSplitter());
+      try {
+        await for (final line in lines) {
+          if (!line.startsWith('data:')) continue;
+          final data = line.substring(5).trim();
+          if (data.isEmpty || data == '[DONE]') continue;
+          final event = jsonDecode(data);
+          if (event is Map) yield* Stream.fromIterable(read(event.cast<String, dynamic>()));
+        }
+      } on AiProblem {
+        rethrow;
+      } catch (_) {
+        throw const AiProblem('offline');
+      }
+    } finally {
+      client.close();
+    }
+  }
+
+  static AiProblem problemFor(int status, String body) {
+    final lower = body.toLowerCase();
+    if (lower.contains('api key not valid') || lower.contains('api_key_invalid')) return const AiProblem('bad_key');
+    if (status == 401 || status == 403) return const AiProblem('bad_key');
+    if (status == 402 || lower.contains('insufficient_quota') || lower.contains('credit balance')) {
+      return const AiProblem('no_credit');
+    }
+    if (status == 429 || status == 529) return const AiProblem('limit');
+    if (status == 413) return const AiProblem('cannot_read');
+    return const AiProblem('failed');
+  }
+
+  /// Checks the key and returns the models it can use, or throws AiProblem.
+  Future<List<String>> models();
+
+  Future<dynamic> get(Uri uri) async {
+    final client = makeClient();
+    try {
+      final http.Response response;
+      try {
+        response = await client.get(uri, headers: headers).timeout(const Duration(seconds: 20));
+      } catch (_) {
+        throw const AiProblem('offline');
+      }
+      if (response.statusCode != 200) throw problemFor(response.statusCode, response.body);
+      return jsonDecode(utf8.decode(response.bodyBytes));
+    } finally {
+      client.close();
+    }
+  }
+
+  /// Files the app has already read are added as words.
+  static String withFiles(AiRequest r) => [
+        r.text,
+        for (final f in r.files)
+          if (f.text != null) '[File: ${f.name}]\n${f.text}\n[End of file]',
+      ].join('\n\n');
+}
+
+class OpenAi extends KeyedAi {
+  OpenAi(super.key, super.makeClient);
+  @override
+  Uri url(AiRequest r) => Uri.https('api.openai.com', '/v1/responses');
+  @override
+  Map<String, String> get headers => {'authorization': 'Bearer $key'};
+  @override
+  Object body(AiRequest r) => {
+        'model': r.model,
+        'instructions': r.system,
+        'stream': true,
+        'store': false,
+        'max_output_tokens': r.maxTokens,
+        if (r.creativity != null) 'temperature': r.creativity,
+        if (r.web) 'tools': [{'type': 'web_search'}],
+        'input': [
+          {
+            'role': 'user',
+            'content': [
+              {'type': 'input_text', 'text': KeyedAi.withFiles(r)},
+              for (final f in r.files)
+                if (f.text == null && f.mime.startsWith('image/'))
+                  {'type': 'input_image', 'image_url': 'data:${f.mime};base64,${base64Encode(f.bytes)}'}
+                else if (f.text == null)
+                  {'type': 'input_file', 'filename': f.name, 'file_data': 'data:${f.mime};base64,${base64Encode(f.bytes)}'},
+            ],
+          },
+        ],
+      };
+  @override
+  Iterable<AiPart> read(Map<String, dynamic> e) sync* {
+    switch (e['type']) {
+      case 'response.output_text.delta':
+        yield AiPart(text: e['delta'] as String);
+      case 'response.refusal.delta':
+        throw const AiProblem('declined');
+      case 'response.failed' || 'error':
+        throw KeyedAi.problemFor(500, jsonEncode(e));
+      case 'response.completed' || 'response.incomplete':
+        final response = e['response'] as Map;
+        final usage = response['usage'] as Map?;
+        yield AiPart(
+          inTokens: usage?['input_tokens'] as int?,
+          outTokens: usage?['output_tokens'] as int?,
+          sources: [
+            for (final item in (response['output'] as List?) ?? const [])
+              for (final part in ((item as Map)['content'] as List?) ?? const [])
+                for (final a in ((part as Map)['annotations'] as List?) ?? const [])
+                  if ((a as Map)['type'] == 'url_citation') Source('${a['title'] ?? a['url']}', '${a['url']}'),
+          ],
+        );
+    }
+  }
+
+  @override
+  Future<List<String>> models() async {
+    final data = await get(Uri.https('api.openai.com', '/v1/models')) as Map;
+    // The list mixes in models for sound, pictures and search. Keep the chat ones.
+    final skip = RegExp('image|audio|realtime|live|tts|transcribe|whisper|embed|moderation|dall|sora|instruct|search|babbage|davinci|codex');
+    return [
+      for (final m in data['data'] as List)
+        if (RegExp(r'^(gpt-|o\d)').hasMatch((m as Map)['id'] as String) && !skip.hasMatch(m['id'] as String)) m['id'] as String,
+    ]..sort((a, b) => b.compareTo(a));
+  }
+}
+
+class Anthropic extends KeyedAi {
+  Anthropic(super.key, super.makeClient);
+  @override
+  Uri url(AiRequest r) => Uri.https('api.anthropic.com', '/v1/messages');
+  @override
+  Map<String, String> get headers => {'x-api-key': key, 'anthropic-version': '2023-06-01'};
+  @override
+  Object body(AiRequest r) => {
+        'model': r.model,
+        'system': r.system,
+        'stream': true,
+        'max_tokens': r.maxTokens,
+        if (r.creativity != null) 'temperature': r.creativity!.clamp(0, 1),
+        if (r.web) 'tools': [{'type': 'web_search_20250305', 'name': 'web_search', 'max_uses': 3}],
+        'messages': [
+          {
+            'role': 'user',
+            'content': [
+              for (final f in r.files)
+                if (f.text == null)
+                  {
+                    'type': f.mime == 'application/pdf' ? 'document' : 'image',
+                    'source': {'type': 'base64', 'media_type': f.mime, 'data': base64Encode(f.bytes)},
+                  },
+              {'type': 'text', 'text': KeyedAi.withFiles(r)},
+            ],
+          },
+        ],
+      };
+  @override
+  Iterable<AiPart> read(Map<String, dynamic> e) sync* {
+    switch (e['type']) {
+      case 'message_start':
+        yield AiPart(inTokens: ((e['message'] as Map)['usage'] as Map?)?['input_tokens'] as int?);
+      case 'content_block_delta':
+        final delta = e['delta'] as Map;
+        if (delta['type'] == 'text_delta') yield AiPart(text: delta['text'] as String);
+        if (delta['type'] == 'citations_delta') {
+          final c = delta['citation'] as Map;
+          if (c['url'] != null) yield AiPart(sources: [Source('${c['title'] ?? c['url']}', '${c['url']}')]);
+        }
+      case 'message_delta':
+        if ((e['delta'] as Map?)?['stop_reason'] == 'refusal') throw const AiProblem('declined');
+        yield AiPart(outTokens: (e['usage'] as Map?)?['output_tokens'] as int?);
+      case 'error':
+        final type = (e['error'] as Map?)?['type'];
+        throw AiProblem(type == 'overloaded_error' || type == 'rate_limit_error' ? 'limit' : 'failed');
+    }
+  }
+
+  @override
+  Future<List<String>> models() async {
+    final data = await get(Uri.https('api.anthropic.com', '/v1/models', {'limit': '100'})) as Map;
+    return [for (final m in data['data'] as List) (m as Map)['id'] as String];
+  }
+}
+
+class Gemini extends KeyedAi {
+  Gemini(super.key, super.makeClient);
+  @override
+  Uri url(AiRequest r) =>
+      Uri.https('generativelanguage.googleapis.com', '/v1beta/models/${r.model}:streamGenerateContent', {'alt': 'sse'});
+  @override
+  Map<String, String> get headers => {'x-goog-api-key': key};
+  @override
+  Object body(AiRequest r) => {
+        'systemInstruction': {'parts': [{'text': r.system}]},
+        'generationConfig': {
+          'maxOutputTokens': r.maxTokens,
+          if (r.creativity != null) 'temperature': r.creativity,
+        },
+        if (r.web) 'tools': [{'google_search': <String, dynamic>{}}],
+        'contents': [
+          {
+            'role': 'user',
+            'parts': [
+              for (final f in r.files)
+                if (f.text == null) {'inline_data': {'mime_type': f.mime, 'data': base64Encode(f.bytes)}},
+              {'text': KeyedAi.withFiles(r)},
+            ],
+          },
+        ],
+      };
+  @override
+  Iterable<AiPart> read(Map<String, dynamic> e) sync* {
+    if ((e['promptFeedback'] as Map?)?['blockReason'] != null) throw const AiProblem('declined');
+    final usage = e['usageMetadata'] as Map?;
+    for (final c in (e['candidates'] as List?) ?? const []) {
+      final candidate = c as Map;
+      for (final p in ((candidate['content'] as Map?)?['parts'] as List?) ?? const []) {
+        if ((p as Map)['text'] != null && p['thought'] != true) yield AiPart(text: p['text'] as String);
+      }
+      yield AiPart(sources: [
+        for (final g in ((candidate['groundingMetadata'] as Map?)?['groundingChunks'] as List?) ?? const [])
+          if ((g as Map)['web'] != null) Source('${(g['web'] as Map)['title']}', '${(g['web'] as Map)['uri']}'),
+      ]);
+      if (const {'SAFETY', 'PROHIBITED_CONTENT', 'BLOCKLIST'}.contains(candidate['finishReason'])) {
+        throw const AiProblem('declined');
+      }
+    }
+    if (usage != null) {
+      yield AiPart(
+        inTokens: usage['promptTokenCount'] as int?,
+        outTokens: ((usage['candidatesTokenCount'] as int?) ?? 0) + ((usage['thoughtsTokenCount'] as int?) ?? 0),
+      );
+    }
+  }
+
+  @override
+  Future<List<String>> models() async {
+    final data = await get(Uri.https('generativelanguage.googleapis.com', '/v1beta/models', {'pageSize': '200'})) as Map;
+    final skip = RegExp('image|tts|audio|live|embed|robotics|computer');
+    return [
+      for (final m in data['models'] as List)
+        if (((m as Map)['supportedGenerationMethods'] as List?)?.contains('generateContent') ?? false)
+          if ((m['name'] as String).startsWith('models/gemini') && !skip.hasMatch(m['name'] as String))
+            (m['name'] as String).substring(7),
+    ];
+  }
+}
+
+class Perplexity extends KeyedAi {
+  Perplexity(super.key, super.makeClient);
+  @override
+  bool canRead(Attachment f) => f.text != null || f.mime.startsWith('image/');
+  @override
+  Uri url(AiRequest r) => Uri.https('api.perplexity.ai', '/v1/sonar');
+  @override
+  Map<String, String> get headers => {'authorization': 'Bearer $key'};
+  @override
+  Object body(AiRequest r) => {
+        'model': r.model,
+        'stream': true,
+        'max_tokens': r.maxTokens,
+        if (r.creativity != null) 'temperature': r.creativity,
+        'messages': [
+          {'role': 'system', 'content': r.system},
+          {
+            'role': 'user',
+            'content': [
+              {'type': 'text', 'text': KeyedAi.withFiles(r)},
+              for (final f in r.files)
+                if (f.text == null)
+                  {'type': 'image_url', 'image_url': {'url': 'data:${f.mime};base64,${base64Encode(f.bytes)}'}},
+            ],
+          },
+        ],
+      };
+  @override
+  Iterable<AiPart> read(Map<String, dynamic> e) sync* {
+    final usage = e['usage'] as Map?;
+    for (final c in (e['choices'] as List?) ?? const []) {
+      final text = ((c as Map)['delta'] as Map?)?['content'];
+      if (text is String && text.isNotEmpty) yield AiPart(text: text);
+    }
+    yield AiPart(
+      inTokens: usage?['prompt_tokens'] as int?,
+      outTokens: usage?['completion_tokens'] as int?,
+      sources: [
+        for (final s in (e['search_results'] as List?) ?? const [])
+          Source('${(s as Map)['title'] ?? s['url']}', '${s['url']}'),
+      ],
+    );
+  }
+
+  @override
+  Future<List<String>> models() async {
+    // Perplexity has no free way to check a key, so this sends one very short question.
+    await send(const AiRequest(ask: Ask.answer, system: 'Reply with OK.', text: 'OK', maxTokens: 16, model: 'sonar')).drain<void>();
+    return const ['sonar', 'sonar-pro'];
+  }
+}
+
+KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
+      'chatgpt' => OpenAi(key, makeClient),
+      'claude' => Anthropic(key, makeClient),
+      'gemini' => Gemini(key, makeClient),
+      _ => Perplexity(key, makeClient),
+    };
+
+/// Where each company hands out keys.
+const keyPages = {
+  'chatgpt': 'https://platform.openai.com/api-keys',
+  'claude': 'https://platform.claude.com/settings/keys',
+  'gemini': 'https://aistudio.google.com/apikey',
+  'perplexity': 'https://www.perplexity.ai/account/api/keys',
+};
+
+/// The low-cost model to start with, if the key offers it.
+String startingModel(String ai, List<String> models) {
+  for (final word in switch (ai) {
+    'chatgpt' => const ['luna', 'mini', 'nano'],
+    'claude' => const ['haiku'],
+    'gemini' => const ['flash-lite', 'flash'],
+    _ => const ['sonar'],
+  }) {
+    for (final m in models) {
+      if (m.contains(word)) return m;
+    }
+  }
+  return models.first;
+}
+
+/// Dollars per million tokens in and out, plus a flat charge per answer.
+/// Estimates from prices checked December 24, 2026. Null means we do not know.
+({double inPrice, double outPrice, double each})? priceOf(String model) {
+  const table = {
+    'luna': (inPrice: .1, outPrice: .5, each: .0),
+    '6.3-astra': (inPrice: 8.0, outPrice: 40.0, each: .0),
+    'haiku-5-5': (inPrice: .1, outPrice: .5, each: .0),
+    'opus-5-6': (inPrice: 4.0, outPrice: 20.0, each: .0),
+    '3.1-flash-lite': (inPrice: .3, outPrice: 1.5, each: .0),
+    'neon': (inPrice: 3.0, outPrice: 15.0, each: .0),
+  };
+  if (model == 'sonar') return (inPrice: 1.0, outPrice: 1.0, each: .005);
+  for (final e in table.entries) {
+    if (model.contains(e.key)) return e.value;
+  }
+  return null;
+}
+
+/// Stands in for the built-in AIs in a test copy. It is not an AI: every answer is written here.
+class PracticeAi extends Ai {
+  PracticeAi(this.id, {this.pause = const Duration(milliseconds: 18)});
+  final String id;
+  final Duration pause;
+
+  /// Set by the test tools, to try what happens when an AI runs out.
+  static final usedUp = <String>{};
+
+  @override
+  Stream<AiPart> send(AiRequest r) async* {
+    if (usedUp.contains(id)) throw const AiProblem('limit');
+    final q = r.lastUserText.replaceAll(RegExp(r'\s+'), ' ').trim();
+    final short = q.length > 90 ? '${q.substring(0, 90)}…' : q;
+    final wantsCode = RegExp(r'\bcode\b|function|python|script', caseSensitive: false).hasMatch(q);
+    final text = switch (r.ask) {
+      Ask.answer => wantsCode
+          ? 'Practice answer. Here is a small sample to test the code tools:\n\n```python\ndef average(numbers):\n    return sum(numbers) / len(numbers)\n```\n\nIt has one planted bug, so try the review button.'
+          : 'Practice answer about "$short".\n\n1. Decide what finished looks like.\n2. Do the smallest useful piece first.\n3. Check it with someone who will use it.\n\n[[ADD]]Decide what finished looks like[[/ADD]]\n[[ADD]]Do the smallest useful piece first, about \$300[[/ADD]]',
+      // One supporting AI agrees and the other does not, so both can be seen.
+      Ask.support => const {'gemini-flash', 'eurollm', 'sea-lion'}.contains(id)
+          ? 'Practice disagreement: step 3 should come first. Checking early costs less than fixing later.'
+          : 'AGREE',
+      Ask.combine =>
+        'Practice combined answer: decide what finished looks like, check it with a real user early, then build the smallest useful piece.\n\nThey agreed on starting small.\n\nThey disagreed on when to check it with a user.',
+      Ask.watchdog => 'Check this: the \$300 figure is a guess with no source. Look up a current price before relying on it.',
+      Ask.codeReview =>
+        'Practice review: average() fails when the list is empty, because it divides by zero.\n\n```python\ndef average(numbers):\n    return sum(numbers) / len(numbers) if numbers else 0\n```',
+      Ask.improve => _improve(r.text),
+      Ask.safety => _safety(r.text),
+    };
+    for (final word in text.splitMapJoin(RegExp(r'\s+'), onMatch: (m) => '${m[0]}\u0000').split('\u0000')) {
+      if (pause > Duration.zero) await Future<void>.delayed(pause);
+      yield AiPart(text: word);
+    }
+  }
+
+  static String _improve(String text) => jsonEncode([
+        for (final (find, replace, why) in const [
+          ('teh', 'the', 'Spelling'),
+          ('Me and Dana was', 'Dana and I were', 'Grammar'),
+          ('nobody new', 'nobody knew', 'Spelling'),
+          ('a example', 'an example', 'Grammar'),
+          ('very unique', 'unique', 'Clarity'),
+        ])
+          if (text.contains(find)) {'find': find, 'replace': replace, 'why': why},
+        if (text.contains('delve into'))
+          {'find': 'delve into', 'replace': 'look at', 'why': 'This may read as machine-written', 'machine': true},
+      ]);
+
+  /// A few plain test phrases, only so the safety screens can be tried.
+  static String _safety(String text) {
+    final last = text.split('\n').last.toLowerCase();
+    if (last.contains('test crisis')) return '{"level":"orange","category":"self"}';
+    if (last.contains('test hate')) return '{"level":"yellow","category":"hate"}';
+    if (last.contains('test threat')) return '{"level":"red","category":"violence"}';
+    if (last.contains('test under 18')) return '{"level":"red","category":"under18"}';
+    return '{"level":"green","category":"none"}';
+  }
+}
