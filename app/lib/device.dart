@@ -25,6 +25,14 @@ Future<bool> saveOnAndroid(String name, Uint8List bytes) async =>
 /// Throws a [PlatformException] on a device that has no such window, such as some Fire tablets.
 Future<String?> listenOnAndroid(String language) => _android.invokeMethod<String>('listen', {'language': language});
 
+/// A number Android gives this app on this phone. It stays the same after installing again,
+/// and is different on every other phone.
+Future<String> phoneId() async {
+  final id = await _android.invokeMethod<String>('id');
+  if (id == null || id.isEmpty) throw PlatformException(code: 'no_id');
+  return id;
+}
+
 Future<void> finishedSound() async {
   if (!Platform.isAndroid) return SystemSound.play(SystemSoundType.alert);
   try {

@@ -15,9 +15,11 @@ import 'package:collabrater/relay.dart';
 import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/speech.dart';
+import 'package:collabrater/tester.dart';
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/workspace.dart';
+import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -573,6 +575,89 @@ void main() {
         {'name': name, 'locale': locale, 'network_required': net, 'features': features};
     final all = [v('d', 'de-DE'), v('gb', 'en-GB'), v('us2', 'en-US'), v('net', 'en-US', net: '1'), v('gone', 'en-US', features: 'x\tnotInstalled'), v('us1', 'en_US')];
     expect(androidVoices(all, const Locale('en', 'US')).map((x) => x['name']), ['us1', 'us2', 'gb']);
+  });
+
+  group('the tester lock', () {
+    const phone = 'phone-one';
+    Future<(String, Future<String> Function(String, String))> maker() async {
+      final pair = await Ed25519().newKeyPair();
+      return (
+        base64Encode((await pair.extractPublicKey()).bytes),
+        (String number, String day) async {
+          final s = await Ed25519().sign(utf8.encode('CollabRater tester|$number|$day'), keyPair: pair);
+          return '$day.${base64Url.encode(s.bytes).replaceAll('=', '')}';
+        },
+      );
+    }
+
+    test('a code opens one phone, for its days only, and turning back the clock wins nothing', () async {
+      final (key, make) = await maker();
+      var now = DateTime(2026, 12, 25, 12);
+      final store = MemoryStore();
+      TesterLock lock(String id, Store s) => TesterLock(s, publicKey: key, deviceId: () async => id, clock: () => now);
+      final one = lock(phone, store);
+      await one.begin();
+      addTearDown(one.dispose);
+      expect(one.step, TesterStep.locked);
+      final code = await make(one.number, '20270108');
+      expect(await one.enter('${code.substring(0, 40)}\n ${code.substring(40)} '), isTrue);
+
+      // The same copy and the same code on somebody else's phone.
+      final two = lock('phone-two', MemoryStore());
+      await two.begin();
+      addTearDown(two.dispose);
+      expect(two.number, isNot(one.number));
+      expect(await two.enter(code), isFalse);
+      // Changing the day by hand breaks the code, and so does another maker's key.
+      expect(await one.enter(code.replaceFirst('20270108', '20290108')), isFalse);
+      expect(await one.enter(await (await maker()).$2(one.number, '20290108')), isFalse);
+
+      Future<TesterStep> again() async {
+        final l = lock(phone, store);
+        await l.begin();
+        l.dispose();
+        return l.step;
+      }
+
+      now = DateTime(2027, 1, 8, 23);
+      expect(await again(), TesterStep.open);
+      now = DateTime(2027, 1, 9, 1);
+      expect(await again(), TesterStep.ended);
+      now = DateTime(2026, 12, 26);
+      expect(await again(), TesterStep.ended);
+    });
+
+    test('a code from the real code page works with the key in the build', () async {
+      final key = RegExp(r'TESTER_KEY=(\S+)').firstMatch(File('../.github/workflows/android-test-copy.yml').readAsStringSync())![1]!;
+      final lock = TesterLock(MemoryStore(), publicKey: key, deviceId: () async => phone, clock: () => DateTime(2026, 12, 25));
+      await lock.begin();
+      addTearDown(lock.dispose);
+      expect(lock.number, 'QXGT-8NSD');
+      expect(await lock.enter('20270108.OQ3GuKAf2JTowGo-lgC2dz6WXQ0Js_0Z5t2MUvAYZY9B-6Eu7JjqjKMorc6sXOcXI2mAb0nX3SnvbuKkqG19AA'), isTrue);
+    });
+
+    testWidgets('the lock shows first, then the app', (tester) async {
+      tester.view.physicalSize = const Size(320, 640);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      late TesterLock lock;
+      late String code;
+      await tester.runAsync(() async {
+        final (key, make) = await maker();
+        lock = TesterLock(MemoryStore(), publicKey: key, deviceId: () async => phone, clock: () => DateTime(2026, 12, 25));
+        await lock.begin();
+        code = await make(lock.number, '20270108');
+      });
+      await tester.pumpWidget(TesterGate(lock: lock, child: const Directionality(textDirection: TextDirection.ltr, child: Text('the app'))));
+      expect(find.text(lock.number), findsOneWidget);
+      expect(find.text('the app'), findsNothing);
+      await tester.runAsync(() => lock.enter(code));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.text('the app'), findsOneWidget);
+      lock.dispose();
+      await tester.pumpWidget(const SizedBox());
+    });
   });
 
   group('saving', () {

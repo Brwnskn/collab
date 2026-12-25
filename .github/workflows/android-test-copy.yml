@@ -45,7 +45,13 @@ jobs:
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: ../tools/make_android.sh
-      - run: flutter build apk --release --dart-define=PRACTICE=true
+      # TESTER_KEY only checks codes. The half that makes them is on Carl's private page, never here.
+      - run: flutter build apk --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
+      - name: Make room for the pretend phones
+        working-directory: .
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL /usr/local/lib/android/sdk/ndk
+          df -h /
       - name: Let the pretend phones run at full speed
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

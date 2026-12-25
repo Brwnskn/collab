@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.media.RingtoneManager
+import android.provider.Settings
 import android.speech.RecognizerIntent
 import android.webkit.MimeTypeMap
 import io.flutter.embedding.android.FlutterActivity
@@ -37,6 +38,7 @@ class MainActivity : FlutterActivity() {
                     putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                     putExtra(RecognizerIntent.EXTRA_LANGUAGE, call.argument<String>("language"))
                 })
+                "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
                 "sound" -> {
                     try {
                         RingtoneManager.getRingtone(applicationContext, RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION))?.play()

@@ -5,6 +5,7 @@ import 'package:collabrater/device.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/store.dart';
+import 'package:collabrater/tester.dart';
 import 'package:collabrater/ui.dart';
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/workspace.dart';
@@ -52,6 +53,13 @@ void main() {
     // The helper outside presses Android's own Save button.
     expect(await saveFile('Test plan.pdf', pdf), isTrue);
   }, timeout: const Timeout(Duration(minutes: 3)));
+
+  testWidgets('the tester lock knows this phone', (tester) async {
+    final id = await phoneId();
+    expect(id, isNotEmpty);
+    expect(await phoneId(), id);
+    expect(await TesterLock.numberFor(id), matches(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$'));
+  });
 
   testWidgets('voices and the microphone never break the app', (tester) async {
     final speech = Speech();
