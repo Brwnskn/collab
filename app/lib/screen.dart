@@ -420,7 +420,10 @@ class _MainScreenState extends State<MainScreen> {
 
   Widget _middle(BuildContext context, T t, bool wide, double left) {
     final tight = left < 420;
+    // On a small phone the ad scrolls with the chat, so the chat keeps its room.
+    final small = left < 700;
     final c = w.current!;
+    final ad = !tight && !w.paid && !c.crisis && w.blockedBy == null;
     final waiting = c.messages.expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final talked = c.messages.where((m) => m.isAi && m.text.isNotEmpty).toList();
     return Column(children: [
@@ -478,6 +481,7 @@ class _MainScreenState extends State<MainScreen> {
                           OutlinedButton(onPressed: speech.stop, child: Text(t.stopVoices)),
                         ],
                       ]),
+                    if (ad && small) _ad(context, t),
                   ]),
                 ),
               ),
@@ -487,7 +491,7 @@ class _MainScreenState extends State<MainScreen> {
         ),
       ),
       if (c.crisis && !tight) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
-      if (!tight && !w.paid && !c.crisis && w.blockedBy == null) _ad(context, t),
+      if (ad && !small) _ad(context, t),
       Material(color: Theme.of(context).colorScheme.surface, child: SafeArea(top: false, child: Padding(padding: EdgeInsets.all(tight ? 6 : 12), child: _composer(context, t, c, tight)))),
     ]);
   }
