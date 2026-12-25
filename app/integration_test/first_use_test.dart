@@ -9,6 +9,8 @@ void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('a new person signs up and uses the app on Windows', (tester) async {
     await app.main();
+    await tester.pump(const Duration(milliseconds: 1500));
+    await picture(tester, '0-first');
     await press(tester, find.text('Create account'));
     await press(tester, find.byKey(const Key('month')));
     await press(tester, find.text('May').last);

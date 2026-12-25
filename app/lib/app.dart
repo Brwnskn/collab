@@ -6,6 +6,7 @@ import 'package:intl/intl.dart' show DateFormat;
 
 import 'api.dart';
 import 'l10n/app_localizations.dart';
+import 'opening.dart';
 import 'screen.dart';
 import 'session.dart' as s;
 import 'speech.dart';
@@ -33,10 +34,14 @@ ThemeData _theme(Brightness brightness) {
 }
 
 class CollabRaterApp extends StatefulWidget {
-  const CollabRaterApp({super.key, required this.session, required this.workspace, required this.speech});
+  const CollabRaterApp({super.key, required this.session, required this.workspace, required this.speech, this.opening = Duration.zero});
   final s.Session session;
   final Workspace workspace;
   final Speech speech;
+
+  /// How long the opening screen shows at least. Zero leaves it out.
+  final Duration opening;
+
   @override
   State<CollabRaterApp> createState() => _CollabRaterAppState();
 }
@@ -44,6 +49,7 @@ class CollabRaterApp extends StatefulWidget {
 class _CollabRaterAppState extends State<CollabRaterApp> {
   final _navigator = GlobalKey<NavigatorState>();
   s.Session get session => widget.session;
+  late bool _opened = widget.opening == Duration.zero;
 
   @override
   void initState() {
@@ -75,7 +81,14 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           locale: session.locale,
           supportedLocales: AppLocalizations.supportedLocales,
           localizationsDelegates: const [...AppLocalizations.localizationsDelegates, FlutterQuillLocalizations.delegate],
-          home: session.step == s.Step.account
+          home: !_opened
+              ? Opening(
+                  logo: const _Logo(),
+                  least: widget.opening,
+                  ready: () => session.step != s.Step.loading && widget.workspace.ready,
+                  onDone: () => setState(() => _opened = true),
+                )
+              : session.step == s.Step.account
               ? MainScreen(
                   session: session,
                   workspace: widget.workspace,

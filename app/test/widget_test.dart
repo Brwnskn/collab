@@ -151,6 +151,25 @@ void main() {
     });
   });
 
+  testWidgets('the opening screen shows the name and the time, then lets people in', (tester) async {
+    tester.view.physicalSize = const Size(320, 480);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final world = World();
+    await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech(), opening: const Duration(seconds: 3)));
+    for (var i = 0; i < 84; i++) {
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    expect(find.text('Let’s create something.'), findsOneWidget, reason: 'it waits until everything is ready');
+    expect(find.textContaining('Loading… 4'), findsOneWidget);
+    await world.w.open();
+    await world.session.begin();
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pumpAndSettle();
+    expect(find.text('Create account'), findsOneWidget);
+    await close(tester, world);
+  });
+
   group('the group chat', () {
     testWidgets('three AIs answer, one plan, and nothing goes on it without a yes', (tester) async {
       final world = await open(tester, signIn: true);
@@ -356,8 +375,8 @@ void main() {
                   200);
             }
             final sent = jsonDecode(await body.bytesToString()) as Map<String, dynamic>;
-            seen[host] = sent;
             final safety = jsonEncode(sent).contains('You check a chat for safety');
+            if (!safety) seen[host] = sent;
             final text = safety ? '{"level":"green","category":"none"}' : 'Hello from $host';
             return switch (host) {
               'api.openai.com' => sse([

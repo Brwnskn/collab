@@ -29,6 +29,6 @@ Future<void> main() async {
     onUnderage: session.blockForAge,
   );
   final speech = Speech();
-  runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech));
+  runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: const Duration(seconds: 3)));
   await Future.wait([session.begin(), workspace.open(), speech.begin()]);
 }
