@@ -50,7 +50,7 @@ class _HelpMenuState extends State<HelpMenu> {
           else
             for (final s in sections)
               ExpansionTile(
-                key: PageStorageKey(s.title),
+                key: ValueKey(s.title),
                 tilePadding: EdgeInsets.zero,
                 childrenPadding: const EdgeInsetsDirectional.only(start: 14),
                 shape: const Border(),
