@@ -453,6 +453,8 @@ class _MainScreenState extends State<MainScreen> {
                     if (w.live case final m? when m.text.isNotEmpty) _bubble(context, t, c, m, done: false),
                     if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
+                    // With a phone's keyboard open there is no room below, so the help line moves into the chat.
+                    if (c.crisis && tight) CrisisCard(w.country),
                     if (!w.busy && talked.isNotEmpty)
                       Wrap(spacing: 8, runSpacing: 8, children: [
                         if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1)
@@ -471,8 +473,7 @@ class _MainScreenState extends State<MainScreen> {
           ),
         ),
       ),
-      // The help line only gives way when it would leave no room to write.
-      if (c.crisis && left >= 340) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
+      if (c.crisis && !tight) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
       if (!tight && !w.paid && !c.crisis && w.blockedBy == null) _ad(context, t),
       Material(color: Theme.of(context).colorScheme.surface, child: SafeArea(top: false, child: Padding(padding: EdgeInsets.all(tight ? 6 : 12), child: _composer(context, t, c, tight)))),
     ]);
