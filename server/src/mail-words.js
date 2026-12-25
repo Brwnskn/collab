@@ -1,5 +1,13 @@
 // Made by tools/make_languages.py. Change tools/languages instead.
 export const mailWords = {
+ "cs": [
+  "Tvůj kód CollabRater",
+  "Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.",
+  "Přihlášení do CollabRateru",
+  "Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.",
+  "Tvůj účet CollabRater je připravený",
+  "Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem."
+ ],
  "da": [
   "Din CollabRater-kode",
   "Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.",
@@ -32,6 +40,14 @@ export const mailWords = {
   "Ton compte CollabRater est prêt",
   "C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse."
  ],
+ "hr": [
+  "Tvoj kod za CollabRater",
+  "Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.",
+  "Prijava u CollabRater",
+  "Netko se pokušao prijaviti u CollabRater s ovom e-poštom, ali ona još nema račun.\n\nAko si to bio ti, otvori aplikaciju i odaberi Izradi račun. Ako nisi, zanemari ovu poruku.",
+  "Tvoj račun za CollabRater je spreman",
+  "Na redu si. Otvori CollabRater i prijavi se ovom e-poštom."
+ ],
  "it": [
   "Il tuo codice CollabRater",
   "Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.",
@@ -63,6 +79,22 @@ export const mailWords = {
   "Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.",
   "A tua conta CollabRater está pronta",
   "É a tua vez. Abre o CollabRater e inicia sessão com este e-mail."
+ ],
+ "sk": [
+  "Tvoj kód CollabRater",
+  "Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.",
+  "Prihlásenie do CollabRatera",
+  "Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.",
+  "Tvoj účet CollabRater je pripravený",
+  "Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom."
+ ],
+ "sl": [
+  "Tvoja koda za CollabRater",
+  "Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.",
+  "Prijava v CollabRater",
+  "Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.",
+  "Tvoj račun za CollabRater je pripravljen",
+  "Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom."
  ],
  "sv": [
   "Din CollabRater-kod",

@@ -1,0 +1,336 @@
+1|Skúšobná verzia. Vstavané AI dávajú cvičné odpovede. AI s tvojím vlastným kľúčom sú skutočné a daná firma ti môže účtovať poplatky.
+2|Cvičný kód: {code}
+3|Jazyk
+4|Rovnaký ako toto zariadenie
+5|Svetlý alebo tmavý
+6|Takmer hotovo. Zvolávame tvoje AI.
+7|Skúsiť znova
+8|Späť
+9|Pokračovať
+10|CollabRater zatiaľ nie je v tvojej krajine dostupný.
+11|Tvoje AI pracujú spolu
+12|Vytvor si účet raz a používaj ho na všetkých zariadeniach.
+13|Vytvoriť účet
+14|Účet už mám
+15|Kedy si sa narodil?
+16|CollabRater je pre dospelých od 18 rokov. Tvoj dátum narodenia neukladáme.
+17|Mesiac
+18|Rok
+19|Skôr než začneš
+20|CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Čety kontrolujeme kvôli bezpečnosti. Ak uvidíme vážne riziko, správy môže posúdiť človek a môžeme ich oznámiť polícii alebo inému úradu. CollabRater nie je tiesňová služba a nesleduje každý čet. Ak si v nebezpečenstve ty alebo niekto iný, zavolaj na miestnu tiesňovú linku.
+21|CollabRater je poskytovateľ služby, nie firma vyvíjajúca AI. Za modely AI si nič neúčtujeme a každá firma s AI si určuje vlastné limity.
+22|Súhlasím
+23|Aký máš e-mail?
+24|Pošleme ti šesťmiestny kód. Heslo nie je potrebné.
+25|E-mail
+26|Poslať kód
+27|Pozri si e-mail
+28|Zadaj kód, ktorý sme poslali na {email}. Platí 10 minút.
+29|Kód
+30|Prihlásiť sa
+31|Použiť iný e-mail alebo poslať nový kód
+32|Si na zozname
+33|Každý deň púšťame dnu daný počet nových ľudí. Keď prídeš na rad, napíšeme ti.
+34|Musíme skontrolovať tvoju registráciu
+35|Niektoré údaje o tvojej krajine nesedeli. Posúdi to človek.
+36|Tvoj účet
+37|Prihlásený ako {email}
+38|Program: zadarmo. 6 hodín týždenne a 20 správ denne so vstavanými AI, s reklamami.
+39|Program: platený. Bez časového limitu, bez limitu 20 správ denne, bez reklám.
+40|Prihlásené zariadenia
+41|Toto zariadenie
+42|Odhlásiť sa
+43|Odhlásiť sa všade
+44|Vymazať môj účet
+45|Vymazať účet? Nedá sa to vrátiť späť.
+46|Zrušiť
+47|Tvoj účet je vymazaný
+48|Ešte jeden krok: otvor obchod, v ktorom si platil, a zruš tam predplatné, inak ti môže ďalej účtovať peniaze.
+49|CollabRater je pre dospelých od 18 rokov. Teraz sa nemôžeš zaregistrovať.
+50|Skontroluj mesiac a rok narodenia.
+51|Tento e-mail nevyzerá správne. Skontroluj ho a skús to znova.
+52|Kód je nesprávny alebo vypršal. Skús to znova alebo pošli nový.
+53|Počkaj {minutes} min a skús to znova.
+54|Dnes už nemôžeme poslať ďalšie kódy. Skús to zajtra.
+55|CollabRater nie je dostupný. Skontroluj pripojenie na internet.
+56|U nás sa niečo pokazilo. Skús to znova.
+57|Klepni sem pre testovacie nástroje.
+58|Prijať
+59|Reklama
+60|Ďakujeme. Na túto reklamu sa pozrieme.
+61|Pridať súbor
+62|Pridať súbor, najviac 10 MB
+63|Pridať kľúč
+64|Pridať vlastný kľúč
+65|Pridať do plánu
+66|Pokročilé
+67|Tím AI
+68|Jazyk, ktorým AI odpovedajú
+69|Schváliť
+70|Schválené. Je to v pláne.
+71|Prepnúť AI, keď sa niektorá vyčerpá
+72|V platenom programe prevezme prácu iná vstavaná AI. Aplikácia ti povie ktorá.
+73|Automaticky
+74|Zálohovať
+75|Zvoľ heslo s aspoň 8 znakmi. Stratené heslo sa nedá obnoviť. Tvoje kľúče k AI v zálohe nie sú.
+76|Veľké súbory stoja s vlastným kľúčom viac.
+77|Tento účet je zablokovaný
+78|CollabRater je pre dospelých od 18 rokov a tento účet možno patrí niekomu mladšiemu. Ak si dospelý, potvrď to e-mailom a zaplať jednorazovo 50 centov kartou, tým ho odblokuješ. Ak si v nebezpečenstve, zavolaj na miestnu tiesňovú linku.
+79|Odblokovať môj účet
+80|Zrušiť to môžeš kedykoľvek v obchode, v ktorom si platil. Platený program ti zostane do konca mesiaca.
+81|Čet
+82|Tento čet: asi {amount}
+83|Možnosti četu
+84|Overiť tvrdenia
+85|Kontroluje sa…
+86|Vyber si AI
+87|Vyber úlohu
+88|Zavrieť
+89|Kontrola kódu
+90|Spojiť do jednej odpovede
+91|Spoločná odpoveď
+92|Skopírované
+93|Kopírovať
+94|Odhady bez dane podľa cien overených 24. decembra 2026. Platí účet od firmy s AI.
+95|Tento mesiac: asi {amount}
+96|Kreativita (niektoré modely ju ignorujú alebo odmietajú)
+97|Záleží na tebe a nemusíš tým prechádzať sám. {name}: {number}. V bezprostrednom nebezpečenstve volaj {emergency}.
+98|Záleží na tebe a nemusíš tým prechádzať sám. Nižšie nájdeš linku pomoci vo svojej krajine. V bezprostrednom nebezpečenstve volaj miestnu tiesňovú linku.
+99|Uloženú prácu sa nepodarilo otvoriť, takže začínaš odznova. Starý súbor sme odložili nabok, nevymazali sme ho.
+100|Tmavý
+101|Vymazať
+102|Vymazať všetky čety
+103|Vymazať tento čet? Nedá sa to vrátiť späť.
+104|Vymazať všetky čety v tomto zariadení? Nedá sa to vrátiť späť.
+105|Vymazať tento dokument? Nedá sa to vrátiť späť.
+106|Vymazať tento projekt a jeho súbory? Čety a dokumenty zostanú.
+107|Nastavenia diskusie
+108|Možnosti dokumentu
+109|Prehrať zvuk, keď je odpoveď hotová
+110|Dnes na úhradu: $0. Karta nie je potrebná.
+111|Dnes na úhradu: {price} plus prípadná daň. Obnovuje sa každý mesiac za rovnakú cenu, kým to nezrušíš. Obchod ukáže presnú sumu pred zaplatením.
+112|Upraviť
+113|Editor
+114|Ak je niekto v nebezpečenstve, volaj {number}.
+115|Ak je niekto v nebezpečenstve, volaj miestnu tiesňovú linku.
+116|Rýchlo
+117|Tento počítač má menej než tri hlasy, takže AI môžu zdieľať jeden v rôznych výškach. Hlasy pridáš v nastaveniach Windows, v časti Čas a jazyk, Reč.
+118|Súbor sa nepodarilo prečítať. Môže byť poškodený alebo zamknutý.
+119|Súbor prekračuje limit 10 MB.
+120|CollabRater tento typ súboru nevie prečítať.
+121|Súbory
+122|Upozornenia a limity
+123|Zadarmo
+124|Čo máš zadarmo
+125|6 hodín týždenne
+126|Obmedzené AI zadarmo
+127|Vstavané, bez kľúča a karty. Na daný deň sa môžu vyčerpať.
+128|20 správ denne
+129|Z tohto počítača
+130|programovanie
+131|Dobrá na: {what}
+132|všeobecné použitie
+133|jazyky
+134|matematika
+135|rešerš
+136|písanie
+137|Drastické
+138|Vypočuť celý čet
+139|Vysoká
+140|Využil si 6 hodín zadarmo na tento týždeň. Znova začnú {day}. Čety a plány si môžeš ďalej čítať.
+141|Ignorovať
+142|Vylepšiť môj text
+143|Pomoc s písaním potrebuje AI. Pridaj vlastný kľúč, aby si ju mohol používať. Samotný editor funguje aj bez nej.
+144|Trvalé pokyny pre každý čet
+145|{name} na tom pracuje
+146|Zamknúť moje kľúče heslom
+147|Zadáš ho raz pri každom otvorení aplikácie. Stratené heslo sa nedá obnoviť, ale kľúče môžeš pridať znova.
+148|Za to, čo využiješ s vlastným kľúčom, platíš priamo firme s AI. CollabRater tieto poplatky nezahŕňa ani neriadi.
+149|1. Otvor stránku s kľúčmi danej firmy a prihlás sa tam.\n2. Vytvor nový kľúč a skopíruj ho.\n3. Vlož ho nižšie.\nPredplatné ako ChatGPT Plus kľúč neobsahuje.
+150|Kľúč funguje a je uložený.
+151|Vďaka kľúču používa CollabRater tvoj vlastný účet vo firme s AI. Kľúč zostáva zamknutý v tomto zariadení a nikdy nejde do CollabRatera.
+152|Kľúče a náklady
+153|Skryť nadávky
+154|Veľké
+155|Hlavná AI
+156|Dnes zostáva {messages} z 20 správ, tento týždeň {hours} h {minutes} min
+157|Svetlý
+158|Vypočuť
+159|ChatGPT, Claude, Gemini a Perplexity potrebujú tvoj vlastný kľúč.
+160|{price} mesačne: bez časového limitu, bez limitu 20 správ denne, bez reklám. AI sú zvlášť.
+161|Ešte nemáš kľúč? Začni s obmedzenými AI zadarmo.
+162|Dlhá
+163|Vzhľad
+164|Nízka
+165|Upozorniť na text, ktorý môže pôsobiť ako napísaný strojom
+166|Je to len návrh a takéto kontroly sa často mýlia.
+167|Nastaviť ako hlavnú
+168|Najdlhšia odpoveď, v tokenoch
+169|Stredná
+170|Využil si dnešných 20 správ s obmedzenými AI zadarmo. Je to vlastný limit CollabRatera a obnoví sa o polnoci. S vlastným kľúčom môžeš pokračovať.
+171|Mierne
+172|Model
+173|Koľko stál tento mesiac
+174|Presunúť do projektu
+175|Takto píšem ja
+176|Nový čet
+177|Nový dokument
+178|Nový projekt
+179|Bez limitu 20 správ denne
+180|Bez projektu
+181|Bez časového limitu
+182|Tento počítač nemá hlasy, ktoré by aplikácia mohla použiť.
+183|Žiadne
+184|Normálne
+185|Nie je čo opravovať.
+186|Otvoriť stránku s kľúčmi {company}
+187|Platené AI, s vlastným kľúčom
+188|Platíš priamo firme s AI.
+189|Platený program: bez časového limitu
+190|Použi aspoň 8 znakov.
+191|Vlož svoj kľúč
+192|CollabRater dáva tvojim AI jeden spoločný priestor na spoluprácu. Navzájom vidia svoje odpovede, hlavná AI hovorí za skupinu a zmeny, ktoré schváliš, idú do jedného spoločného plánu.
+193|Vyber až tri v ľubovoľnej kombinácii. Ktorákoľvek môže byť hlavná AI, ktorá odpovedá za skupinu.
+194|Vyber program a uvidíš, koľko by si dnes zaplatil.
+195|Pridať do plánu
+196|Jeden plán pre tento čet. AI môžu navrhovať zmeny a nič sa doň nedostane, kým to neschváliš.
+197|Zmeniť bod {n}
+198|Plán je prázdny.
+199|Odstrániť bod {n}
+200|Programy
+201|Cvičenie: máš program zadarmo.
+202|Cvičenie: máš platený program. Nič sa neúčtovalo.
+203|Cena zahŕňa službu CollabRater, nie modely AI. Limity a poplatky firiem s AI platia ďalej.
+204|{price} mesačne
+205|Pre tento model nemáme cenu, takže sa jeho náklady sem nepočítajú.
+206|Súkromie a údaje
+207|Čety, dokumenty a kľúče zostávajú zamknuté v tomto zariadení. Správy pre vstavanú AI prechádzajú našou službou a neukladajú sa. Každá AI, ktorú použiješ, dostane čet a riadi sa vlastnými zásadami ochrany súkromia.
+208|{ai} hlási, že na tvojom účte nie je kredit. Dobi ho na jej webe.
+209|{ai} to odmietla. Obmedzenie určila táto firma, nie CollabRater. Môžeš skúsiť inú AI.
+210|{ai} tento súbor nevie prečítať.
+211|{ai} tento kľúč neprijala. Skontroluj ho alebo vytvor nový.
+212|Tento limit určuje {ai}, nie CollabRater. Skús to neskôr alebo použi inú AI.
+213|{ai} v tejto verzii ešte nie je dostupná. Môžeš použiť vlastný kľúč.
+214|{ai} nie je dostupná. Skontroluj pripojenie na internet. Ostatné pokračujú.
+215|{ai} tentoraz neodpovedala. Ostatné pokračujú.
+216|Projekty
+217|Maj čety, dokumenty a súbory k jednej práci pokope.
+218|Automaticky čítať odpovede nahlas
+219|Realistické
+220|Odmietnuť
+221|Odmietnuté. V pláne to nie je.
+222|Odstrániť
+223|Odstrániť reklamy
+224|Odstrániť tento kľúč
+225|Prestať zamykať moje kľúče
+226|Premenovať
+227|Dĺžka odpovedí
+228|Nahlásiť účet
+229|Nahlásiť túto reklamu
+230|Ak si myslíš, že účet patrí niekomu mladšiemu ako 18 rokov, zadaj jeho e-mail. Každé hlásenie posúdi človek.
+231|Cvičenie: nič sa neodoslalo.
+232|Ďakujeme. Posúdi to človek.
+233|Obnoviť
+234|Nepodarilo sa to otvoriť. Skontroluj heslo a súbor. Nič sa nezmenilo.
+235|Zadaj heslo zálohy. Z tohto zariadenia sa nič neodstráni.
+236|Obnovené: {count}
+237|Skontrolovať tento kód
+238|Ďalšie kolá medzi AI
+239|0 · Odpovedá hlavná AI
+240|Reklamy
+241|Používať vlastné kľúče k AI
+242|Obmedzené AI zadarmo
+243|Až tri AI v jednom čete
+244|Aktívny čas četu
+245|Bezpečnosť
+246|Bezpečnostná kontrola sa nedokončila, takže sa nič neodoslalo. Skús to znova.
+247|Rovnaký, akým píšem
+248|Ukážková reklama · tvoj miestny obchod s bicyklami
+249|Uložiť
+250|Súbor sa neuložil.
+251|Uložiť ako PDF
+252|Uložiť ako Word
+253|Uložené
+254|Uložený kľúč: {key}
+255|Hľadať v četoch
+256|Odoslať
+257|Poslať do četu
+258|Nastavenia
+259|Spoločný plán
+260|Krátka
+261|Skratky: Ctrl+N nový čet, Ctrl+F hľadať, Enter odoslať, Shift+Enter nový riadok, Esc zastaviť.
+262|Pomaly
+263|Nadiktovať správu
+264|Rýchlosť čítania
+265|Tvoje vlastné kľúče stáli tento mesiac asi {amount}.
+266|Začni písať
+267|Stop
+268|Zastaviť hlasy
+269|Toto sa neodoslalo. CollabRater sa nesmie používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Ak píšeš príbeh, môžeš si vypýtať scénu bez skutočných návodov.
+270|Toto sa neodoslalo, lebo to porušuje naše pravidlo proti nenávisti. Tú časť vynechaj. Ak sa to bude opakovať, účet môže byť pozastavený. Napíš nám, ak si myslíš, že ide o omyl.
+271|Platba zatiaľ nie je dostupná. Nič ti nebolo účtované.
+272|Navrhnúť hlavnú AI na:
+273|{name} je teraz hlavná AI. Môžeš to zmeniť.
+274|{old} dosiahla limit, takže ju nahradila {next}. Tento čet teraz ide do {next}.
+275|Dočasný
+276|Dočasný čet
+277|Tento čet sa neukladá. Po zatvorení aplikácie zmizne.
+278|Vyčerpať limit hlavnej AI
+279|Vyskúšať a uložiť
+280|Vyčerpať hodiny tohto týždňa
+281|Vyčerpať dnešné správy
+282|{name} teraz povie, že dosiahla limit.
+283|Kde je používateľ
+284|Vynulovať všetky limity
+285|Testovacie nástroje
+286|Sú len v skúšobnej verzii. Ukážu ti, čo uvidia zákazníci.
+287|Bezpečnostné obrazovky vyskúšaš tak, že pošleš jednu z týchto správ: test crisis, test hate, test threat, test under 18.
+288|Skúša sa…
+289|Veľkosť textu četu
+290|Do editora
+291|Všetkým
+292|Pre {name}
+293|Aj keď máš vo firme s AI neobmedzený program, táto firma môže správy obmedziť, zdržať alebo zablokovať. Ak tvoje správy alebo odpovede neprejdú kvôli službe firmy s AI, CollabRater za to nezodpovedá.
+294|Odomknúť
+295|Zadaj heslo ku kľúčom
+296|Bez názvu
+297|Použi mikrofón na klávesnici. Slová sa objavia v poli správy.
+298|Veľmi veľké
+299|Zobraziť programy
+300|Násilie v príbehoch
+301|Tvoje slová, ktoré si editor nevšíma
+302|Hlas
+303|Windows mení tvoj hlas na text a môže ho kvôli tomu poslať Microsoftu. CollabRater ho nikdy nenahráva. Do AI nejde nič, kým nezvolíš Odoslať.
+304|Čaká na tvoje schválenie
+305|Upozorniť ma pri
+306|Strážca
+307|Hľadá pochybné tvrdenia. Upozornenia nie sú dôkaz a každá kontrola spotrebuje správy navyše.
+308|Hľadanie na webe zapnuté v nových četoch
+309|Hľadanie na webe
+310|Pre AI s vlastným kľúčom. Môže stáť viac.
+311|Na čom majú pracovať?
+312|Na čom pracuje (nepovinné)
+313|Textový editor
+314|Heslo nefungovalo.
+315|Áno
+316|Ty
+317|O každej rozhoduješ ty.
+318|Tvoje čety
+319|Tvoja správa
+320|Túto odpoveď sme odstránili, lebo porušuje naše bezpečnostné pravidlá. Ostatné pokračujú.
+321|Gemini Flash je zadarmo, lebo Google môže tvoje správy použiť na zlepšenie svojich produktov a ľudia tam ich môžu čítať. Neposielaj jej nič súkromné.
+322|Poďme spolu niečo vytvoriť
+323|Spúšťa sa CollabRater… {seconds} s
+324|Tvoj e-mail je potvrdený. Ak si dospelý, zaplať jednorazovo 50 centov kartou, potom sa vráť a klepni na tlačidlo znova.
+325|Tento účet zablokoval človek, takže ho musí posúdiť človek.
+326|E-mail sa nepodarilo odoslať. Skús to znova o minútu.
+327|Obmedzené AI zadarmo dosiahli limit firiem, ktoré ich prevádzkujú. Skús to neskôr alebo použi vlastný kľúč.
+328|Obmedzené AI zadarmo zatiaľ nie sú dostupné. Môžeš použiť vlastný kľúč.
+329|Zatiaľ si vyčerpal všetko, čo máš zadarmo. Môžeš použiť vlastný kľúč alebo si pozrieť programy.
+330|Písmo dokumentov
+1001|Tvoj kód CollabRater
+1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
+1003|Prihlásenie do CollabRatera
+1004|Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.
+1005|Tvoj účet CollabRater je pripravený
+1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.

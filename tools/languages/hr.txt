@@ -1,0 +1,336 @@
+1|Probna verzija. Ugrađene AI daju vježbovne odgovore. AI s tvojim vlastitim ključem su stvarne i ta ti tvrtka može naplatiti.
+2|Vježbovni kod: {code}
+3|Jezik
+4|Isto kao ovaj uređaj
+5|Svijetlo ili tamno
+6|Skoro gotovo. Okupljamo tvoje AI.
+7|Pokušaj ponovno
+8|Natrag
+9|Nastavi
+10|CollabRater još nije dostupan u tvojoj zemlji.
+11|Tvoje AI rade zajedno
+12|Izradi račun jednom i koristi ga na svakom uređaju.
+13|Izradi račun
+14|Već imam račun
+15|Kada si rođen?
+16|CollabRater je za odrasle od 18 godina naviše. Tvoj datum rođenja ne spremamo.
+17|Mjesec
+18|Godina
+19|Prije nego počneš
+20|CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, poruke može pregledati osoba i možemo ih prijaviti policiji ili drugom tijelu. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.
+21|CollabRater je pružatelj usluge, a ne AI tvrtka. Ne naplaćujemo AI modele, a svaka AI tvrtka određuje vlastita ograničenja.
+22|Slažem se
+23|Koja je tvoja e-pošta?
+24|Poslat ćemo ti šesteroznamenkasti kod. Nema lozinke.
+25|E-pošta
+26|Pošalji mi kod
+27|Provjeri e-poštu
+28|Upiši kod koji smo poslali na {email}. Vrijedi 10 minuta.
+29|Kod
+30|Prijavi se
+31|Koristi drugu e-poštu ili pošalji novi kod
+32|Na popisu si
+33|Svaki dan primamo određen broj novih ljudi. Javit ćemo ti e-poštom kad dođeš na red.
+34|Moramo provjeriti tvoju prijavu
+35|Neki podaci o tvojoj zemlji nisu se podudarali. Pregledat će ih osoba.
+36|Tvoj račun
+37|Prijavljen kao {email}
+38|Paket: besplatan. 6 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.
+39|Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa.
+40|Prijavljeni uređaji
+41|Ovaj uređaj
+42|Odjavi se
+43|Odjavi se svugdje
+44|Izbriši moj račun
+45|Izbrisati račun? To se ne može poništiti.
+46|Odustani
+47|Tvoj račun je izbrisan
+48|Još jedan korak: otvori trgovinu u kojoj si platio i ondje otkaži pretplatu, inače ti može nastaviti naplaćivati.
+49|CollabRater je za odrasle od 18 godina naviše. Trenutačno se ne možeš registrirati.
+50|Provjeri mjesec i godinu rođenja.
+51|Ta e-pošta ne izgleda ispravno. Provjeri je i pokušaj ponovno.
+52|Kod je pogrešan ili je istekao. Pokušaj ponovno ili pošalji novi.
+53|Pričekaj {minutes} min pa pokušaj ponovno.
+54|Danas više ne možemo slati kodove. Pokušaj sutra.
+55|CollabRater nije dostupan. Provjeri internetsku vezu.
+56|Nešto je pošlo po zlu kod nas. Pokušaj ponovno.
+57|Dodirni ovdje za alate za testiranje.
+58|Prihvati
+59|Oglas
+60|Hvala. Pogledat ćemo ovaj oglas.
+61|Dodaj datoteku
+62|Dodaj datoteku, do 10 MB
+63|Dodaj ključ
+64|Dodaj vlastiti ključ
+65|Dodaj u plan
+66|Napredno
+67|AI tim
+68|Jezik na kojem AI odgovaraju
+69|Odobri
+70|Odobreno. U planu je.
+71|Promijeni AI kad se jedna potroši
+72|U plaćenom paketu preuzima druga ugrađena AI. Aplikacija ti kaže koja.
+73|Automatski
+74|Napravi sigurnosnu kopiju
+75|Odaberi lozinku od najmanje 8 znakova. Izgubljena lozinka ne može se vratiti. Tvoji AI ključevi nisu u kopiji.
+76|Velike datoteke stoje više s vlastitim ključem.
+77|Ovaj račun je blokiran
+78|CollabRater je za odrasle od 18 godina naviše, a ovaj račun možda pripada nekome mlađem. Ako si odrasla osoba, potvrdi e-poštom i jednokratno plati 50 centi karticom da ga deblokiraš. Ako si u opasnosti, nazovi lokalni broj za hitne slučajeve.
+79|Deblokiraj moj račun
+80|Možeš otkazati bilo kada u trgovini u kojoj si platio. Plaćeni paket ostaje ti do kraja mjeseca.
+81|Razgovor
+82|Ovaj razgovor: oko {amount}
+83|Mogućnosti razgovora
+84|Provjeri tvrdnje
+85|Provjera…
+86|Odaberi svoje AI
+87|Odaberi zadatak
+88|Zatvori
+89|Pregled koda
+90|Spoji u jedan odgovor
+91|Zajednički odgovor
+92|Kopirano
+93|Kopiraj
+94|Procjene bez poreza, prema cijenama provjerenim 24. prosinca 2026. Vrijedi račun AI tvrtke.
+95|Ovaj mjesec: oko {amount}
+96|Kreativnost (neki je modeli zanemaruju ili odbijaju)
+97|Važan si i ne moraš kroz ovo prolaziti sam. {name}: {number}. U neposrednoj opasnosti nazovi {emergency}.
+98|Važan si i ne moraš kroz ovo prolaziti sam. U nastavku potraži liniju za pomoć u svojoj zemlji. U neposrednoj opasnosti nazovi lokalni broj za hitne slučajeve.
+99|Spremljeni rad nije se mogao otvoriti, pa krećeš ispočetka. Stara datoteka stavljena je sa strane i nije izbrisana.
+100|Tamno
+101|Izbriši
+102|Izbriši sve razgovore
+103|Izbrisati ovaj razgovor? To se ne može poništiti.
+104|Izbrisati sve razgovore na ovom uređaju? To se ne može poništiti.
+105|Izbrisati ovaj dokument? To se ne može poništiti.
+106|Izbrisati ovaj projekt i njegove datoteke? Razgovori i dokumenti ostaju.
+107|Postavke rasprave
+108|Mogućnosti dokumenta
+109|Pusti zvuk kad je odgovor gotov
+110|Danas za platiti: $0. Kartica nije potrebna.
+111|Danas za platiti: {price} plus eventualni porez. Obnavlja se svaki mjesec po istoj cijeni dok ne otkažeš. Trgovina pokazuje točan iznos prije plaćanja.
+112|Uredi
+113|Uređivač
+114|Ako je netko u opasnosti, nazovi {number}.
+115|Ako je netko u opasnosti, nazovi lokalni broj za hitne slučajeve.
+116|Brzo
+117|Ovo računalo ima manje od tri glasa, pa AI možda dijele jedan u različitim visinama. Glasove možeš dodati u postavkama sustava Windows, pod Vrijeme i jezik, Govor.
+118|Datoteka se nije mogla pročitati. Možda je oštećena ili zaključana.
+119|Datoteka prelazi granicu od 10 MB.
+120|CollabRater ne može pročitati takvu vrstu datoteke.
+121|Datoteke
+122|Upozorenja i ograničenja
+123|Besplatno
+124|Što imaš besplatno
+125|6 sati tjedno
+126|Ograničene besplatne AI
+127|Ugrađene, bez ključa i kartice. Mogu se potrošiti za taj dan.
+128|20 poruka dnevno
+129|S ovog računala
+130|programiranje
+131|Dobra za: {what}
+132|opću upotrebu
+133|jezike
+134|matematiku
+135|istraživanje
+136|pisanje
+137|Eksplicitno
+138|Poslušaj cijeli razgovor
+139|Visoka
+140|Potrošio si 6 besplatnih sati ovog tjedna. Ponovno počinju {day}. Razgovore i planove i dalje možeš čitati.
+141|Zanemari
+142|Poboljšaj moj tekst
+143|Pomoć pri pisanju treba AI. Dodaj vlastiti ključ da je koristiš. Sam uređivač radi i bez nje.
+144|Stalne upute za svaki razgovor
+145|{name} radi na tome
+146|Zaključaj moje ključeve lozinkom
+147|Upisuješ je jednom pri svakom otvaranju aplikacije. Izgubljena lozinka ne može se vratiti, ali ključeve možeš ponovno dodati.
+148|Ono što potrošiš sa svojim ključem plaćaš izravno AI tvrtki. CollabRater ne uključuje te troškove niti njima upravlja.
+149|1. Otvori stranicu s ključevima te tvrtke i ondje se prijavi.\n2. Izradi novi ključ i kopiraj ga.\n3. Zalijepi ga ispod.\nPretplata poput ChatGPT Plus ne uključuje ključ.
+150|Ključ radi i spremljen je.
+151|S ključem CollabRater koristi tvoj vlastiti račun kod AI tvrtke. Ključ ostaje zaključan na ovom uređaju i nikad ne ide CollabRateru.
+152|Ključevi i troškovi
+153|Sakrij psovke
+154|Veliko
+155|Glavna AI
+156|Danas je ostalo {messages} od 20 poruka, a ovaj tjedan {hours} h {minutes} min
+157|Svijetlo
+158|Poslušaj
+159|ChatGPT, Claude, Gemini i Perplexity trebaju tvoj vlastiti ključ.
+160|{price} mjesečno: bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa. AI su zasebno.
+161|Još nemaš ključ? Počni s ograničenim besplatnim AI.
+162|Dugačko
+163|Izgled
+164|Niska
+165|Ukaži na tekst koji može djelovati kao da ga je pisao stroj
+166|Ovo je prijedlog, a takve provjere često griješe.
+167|Postavi kao glavnu
+168|Najdulji odgovor, u tokenima
+169|Srednje
+170|Potrošio si današnjih 20 poruka s ograničenim besplatnim AI. To je CollabRaterovo vlastito ograničenje i obnavlja se u ponoć. S vlastitim ključem možeš nastaviti.
+171|Blago
+172|Model
+173|Koliko je stajao ovaj mjesec
+174|Premjesti u projekt
+175|Ja tako pišem
+176|Novi razgovor
+177|Novi dokument
+178|Novi projekt
+179|Bez granice od 20 poruka dnevno
+180|Bez projekta
+181|Bez vremenskog ograničenja
+182|Ovo računalo nema glasove koje aplikacija može koristiti.
+183|Ništa
+184|Normalno
+185|Nema ništa za ispraviti.
+186|Otvori stranicu s ključevima: {company}
+187|Plaćene AI, s vlastitim ključem
+188|Plaćaš izravno AI tvrtki.
+189|Plaćeni paket: bez vremenskog ograničenja
+190|Upiši najmanje 8 znakova.
+191|Zalijepi svoj ključ
+192|CollabRater tvojim AI daje jedan zajednički prostor za rad. Vide odgovore jedne druge, glavna AI govori u ime skupine, a promjene koje odobriš idu u jedan zajednički plan.
+193|Odaberi do tri, u bilo kojoj kombinaciji. Svaka može biti glavna AI, koja odgovara u ime skupine.
+194|Odaberi paket da vidiš koliko bi danas platio.
+195|Dodaj u plan
+196|Jedan plan za ovaj razgovor. AI mogu predlagati promjene, a ništa ne ulazi u njega dok ne odobriš.
+197|Promijeni stavku {n}
+198|Plan je prazan.
+199|Ukloni stavku {n}
+200|Paketi
+201|Vježba: imaš besplatni paket.
+202|Vježba: imaš plaćeni paket. Ništa nije naplaćeno.
+203|Cijena pokriva uslugu CollabRater, a ne AI modele. Ograničenja i troškovi AI tvrtki i dalje vrijede.
+204|{price} mjesečno
+205|Nemamo cijenu za ovaj model, pa se njegov trošak ovdje ne računa.
+206|Privatnost i podaci
+207|Razgovori, dokumenti i ključevi ostaju zaključani na ovom uređaju. Poruke ugrađenoj AI prolaze kroz našu uslugu i ne spremaju se. Svaka AI koju koristiš prima razgovor i slijedi vlastita pravila privatnosti.
+208|{ai} javlja da na tvojem računu ondje nema više sredstava. Dopuni ih na njihovoj stranici.
+209|{ai} je to odbila. Ograničenje je te tvrtke, a ne CollabRatera. Možeš probati drugu AI.
+210|{ai} ne može pročitati ovu datoteku.
+211|{ai} nije prihvatila ovaj ključ. Provjeri ga ili izradi novi.
+212|Ovo ograničenje određuje {ai}, a ne CollabRater. Pokušaj kasnije ili koristi drugu AI.
+213|{ai} još nije dostupna u ovoj verziji. Možeš koristiti vlastiti ključ.
+214|{ai} nije dostupna. Provjeri internetsku vezu. Ostale nastavljaju.
+215|{ai} ovaj put nije mogla odgovoriti. Ostale nastavljaju.
+216|Projekti
+217|Drži razgovore, dokumente i datoteke jednog posla na okupu.
+218|Automatski čitaj odgovore naglas
+219|Realistično
+220|Odbij
+221|Odbijeno. Nije u planu.
+222|Ukloni
+223|Ukloni oglase
+224|Ukloni ovaj ključ
+225|Prestani zaključavati moje ključeve
+226|Preimenuj
+227|Duljina odgovora
+228|Prijavi račun
+229|Prijavi ovaj oglas
+230|Ako misliš da račun pripada nekome mlađem od 18 godina, upiši njegovu e-poštu. Svaku prijavu pregledava osoba.
+231|Vježba: ništa nije poslano.
+232|Hvala. Pregledat će to osoba.
+233|Vrati
+234|Nije se otvorilo. Provjeri lozinku i datoteku. Ništa nije promijenjeno.
+235|Upiši lozinku sigurnosne kopije. S ovog uređaja ništa se ne uklanja.
+236|Vraćeno: {count}
+237|Pregledaj ovaj kod
+238|Dodatni krugovi između AI
+239|0 · Odgovara glavna AI
+240|Oglasi
+241|Koristi vlastite AI ključeve
+242|Ograničene besplatne AI
+243|Do tri AI u jednom razgovoru
+244|Aktivno vrijeme razgovora
+245|Sigurnost
+246|Sigurnosna provjera nije završila, pa ništa nije poslano. Pokušaj ponovno.
+247|Isti na kojem pišem
+248|Primjer oglasa · tvoja lokalna trgovina biciklima
+249|Spremi
+250|Datoteka nije spremljena.
+251|Spremi kao PDF
+252|Spremi kao Word
+253|Spremljeno
+254|Spremljeni ključ: {key}
+255|Pretraži razgovore
+256|Pošalji
+257|Pošalji u razgovor
+258|Postavke
+259|Zajednički plan
+260|Kratko
+261|Prečaci: Ctrl+N novi razgovor, Ctrl+F traži, Enter pošalji, Shift+Enter novi redak, Esc zaustavi.
+262|Sporo
+263|Izgovori poruku
+264|Brzina čitanja
+265|Tvoji su ključevi ovaj mjesec stajali oko {amount}.
+266|Počni pisati
+267|Zaustavi
+268|Zaustavi glasove
+269|Ovo nije poslano. CollabRater se ne smije koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Ako pišeš priču, možeš zatražiti scenu bez stvarnih uputa.
+270|Ovo nije poslano jer krši naše pravilo protiv mržnje. Izostavi taj dio. Ako se to nastavi, račun može biti suspendiran. Piši nam ako misliš da je riječ o pogrešci.
+271|Plaćanje još nije dostupno. Ništa ti nije naplaćeno.
+272|Predloži glavnu AI za:
+273|{name} je sada glavna AI. Možeš to promijeniti.
+274|{old} je dosegnula ograničenje, pa je preuzela {next}. Ovaj razgovor sada ide na {next}.
+275|Privremeno
+276|Privremeni razgovor
+277|Ovaj se razgovor ne sprema. Nestaje kad zatvoriš aplikaciju.
+278|Dovedi glavnu AI do ograničenja
+279|Isprobaj i spremi
+280|Potroši sate ovog tjedna
+281|Potroši današnje poruke
+282|{name} će sada reći da je dosegnula ograničenje.
+283|Gdje je korisnik
+284|Poništi sva ograničenja
+285|Alati za testiranje
+286|Postoje samo u probnoj verziji. Pokazuju ti ono što će vidjeti kupci.
+287|Za isprobavanje sigurnosnih zaslona pošalji jednu od ovih poruka: test crisis, test hate, test threat, test under 18.
+288|Isprobavanje…
+289|Veličina teksta razgovora
+290|U uređivač
+291|Svima
+292|Za: {name}
+293|Čak i ako kod AI tvrtke imaš neograničen paket, ta tvrtka može ograničiti, usporiti ili blokirati poruke. Ako tvoje poruke ili odgovori ne prođu zbog usluge AI tvrtke, CollabRater nije odgovoran.
+294|Otključaj
+295|Upiši lozinku za ključeve
+296|Bez naslova
+297|Koristi mikrofon na tipkovnici. Riječi će se pojaviti u polju za poruku.
+298|Vrlo veliko
+299|Pogledaj pakete
+300|Nasilje u pričama
+301|Tvoje riječi koje uređivač ne dira
+302|Glas
+303|Windows pretvara tvoj glas u tekst i može ga zbog toga poslati Microsoftu. CollabRater ga nikad ne snima. Ništa ne ide AI dok ne odabereš Pošalji.
+304|Čeka tvoje odobrenje
+305|Upozori me na
+306|Čuvar
+307|Traži sumnjive tvrdnje. Upozorenja nisu dokaz, a svaka provjera troši dodatne poruke.
+308|Pretraživanje weba uključeno u novim razgovorima
+309|Pretraživanje weba
+310|Za AI s vlastitim ključem. Može stajati više.
+311|Na čemu trebaju raditi?
+312|Na čemu radi (neobavezno)
+313|Uređivač teksta
+314|Lozinka nije ispravna.
+315|Da
+316|Ti
+317|Ti odlučuješ o svakoj.
+318|Tvoji razgovori
+319|Tvoja poruka
+320|Ovaj je odgovor uklonjen jer krši naša sigurnosna pravila. Ostale nastavljaju.
+321|Gemini Flash je besplatan jer Google može koristiti tvoje poruke za poboljšanje svojih proizvoda, a ljudi ih ondje mogu čitati. Ne šalji ništa privatno.
+322|Stvorimo nešto zajedno
+323|Pokretanje CollabRatera… {seconds} s
+324|Tvoja je e-pošta potvrđena. Ako si odrasla osoba, jednokratno plati 50 centi karticom, zatim se vrati i ponovno dodirni gumb.
+325|Ovaj je račun blokirala osoba, pa ga mora pregledati osoba.
+326|E-pošta se nije mogla poslati. Pokušaj ponovno za minutu.
+327|Ograničene besplatne AI dosegnule su ograničenje tvrtki koje ih vode. Pokušaj kasnije ili koristi vlastiti ključ.
+328|Ograničene besplatne AI još nisu dostupne. Možeš koristiti vlastiti ključ.
+329|Zasad si potrošio sve što imaš besplatno. Možeš koristiti vlastiti ključ ili pogledati pakete.
+330|Font za dokumente
+1001|Tvoj kod za CollabRater
+1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
+1003|Prijava u CollabRater
+1004|Netko se pokušao prijaviti u CollabRater s ovom e-poštom, ali ona još nema račun.\n\nAko si to bio ti, otvori aplikaciju i odaberi Izradi račun. Ako nisi, zanemari ovu poruku.
+1005|Tvoj račun za CollabRater je spreman
+1006|Na redu si. Otvori CollabRater i prijavi se ovom e-poštom.

@@ -1,0 +1,336 @@
+1|Preizkusna različica. Vgrajene UI dajejo vadbene odgovore. UI s tvojim ključem so prave in to podjetje ti lahko zaračuna.
+2|Vadbena koda: {code}
+3|Jezik
+4|Enako kot naprava
+5|Svetlo ali temno
+6|Skoraj pripravljeno. Zbiramo tvoje UI.
+7|Poskusi znova
+8|Nazaj
+9|Nadaljuj
+10|CollabRater v tvoji državi še ni na voljo.
+11|Tvoje UI delajo skupaj
+12|Ustvari račun enkrat in ga uporabljaj na vseh napravah.
+13|Ustvari račun
+14|Račun že imam
+15|Kdaj si rojen?
+16|CollabRater je za odrasle od 18. leta. Tvojega datuma rojstva ne shranimo.
+17|Mesec
+18|Leto
+19|Preden začneš
+20|CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Klepete preverjamo zaradi varnosti. Če opazimo resno tveganje, lahko sporočila pregleda človek in jih lahko prijavimo policiji ali drugemu organu. CollabRater ni služba za nujno pomoč in ne spremlja vsakega klepeta. Če si ti ali kdo drug v nevarnosti, pokliči lokalno številko za klic v sili.
+21|CollabRater je ponudnik storitve, ne podjetje za UI. Modelov UI ne zaračunavamo, vsako podjetje za UI pa določa svoje omejitve.
+22|Strinjam se
+23|Kateri je tvoj e-naslov?
+24|Poslali ti bomo 6-mestno kodo. Gesla ni.
+25|E-naslov
+26|Pošlji mi kodo
+27|Preveri e-pošto
+28|Vpiši kodo, ki smo jo poslali na {email}. Velja 10 minut.
+29|Koda
+30|Prijava
+31|Uporabi drug e-naslov ali pošlji novo kodo
+32|Si na seznamu
+33|Vsak dan sprejmemo določeno število novih ljudi. Pisali ti bomo, ko prideš na vrsto.
+34|Preveriti moramo tvojo prijavo
+35|Nekateri podatki o tvoji državi se niso ujemali. Pregledal jih bo človek.
+36|Tvoj račun
+37|Prijavljen kot {email}
+38|Paket: brezplačen. 6 ur na teden in 20 sporočil na dan z vgrajenimi UI, z oglasi.
+39|Paket: plačljiv. Brez časovne omejitve, brez omejitve 20 sporočil na dan, brez oglasov.
+40|Prijavljene naprave
+41|Ta naprava
+42|Odjava
+43|Odjava povsod
+44|Izbriši moj račun
+45|Izbrišem tvoj račun? Tega ni mogoče razveljaviti.
+46|Prekliči
+47|Tvoj račun je izbrisan
+48|Še en korak: odpri trgovino, v kateri si plačal, in tam prekliči naročnino, sicer ti lahko še naprej zaračunava.
+49|CollabRater je za odrasle od 18. leta. Trenutno se ne moreš prijaviti.
+50|Preveri mesec in leto rojstva.
+51|Ta e-naslov ni videti pravilen. Preveri ga in poskusi znova.
+52|Koda je napačna ali je potekla. Poskusi znova ali pošlji novo.
+53|Počakaj {minutes} min in poskusi znova.
+54|Danes ne moremo poslati več kod. Poskusi jutri.
+55|CollabRater ni dosegljiv. Preveri internetno povezavo.
+56|Pri nas je šlo nekaj narobe. Poskusi znova.
+57|Tapni tukaj za preizkusna orodja.
+58|Sprejmi
+59|Oglas
+60|Hvala. Ta oglas si bomo ogledali.
+61|Dodaj datoteko
+62|Dodaj datoteko, do 10 MB
+63|Dodaj ključ
+64|Dodaj svoj ključ
+65|Dodaj v načrt
+66|Napredno
+67|Ekipa UI
+68|Jezik, v katerem UI odgovarjajo
+69|Odobri
+70|Odobreno. Je v načrtu.
+71|Zamenjaj UI, ko se ena porabi
+72|V plačljivem paketu nadaljuje druga vgrajena UI. Aplikacija ti pove, katera.
+73|Samodejno
+74|Varnostno kopiraj
+75|Izberi geslo z vsaj 8 znaki. Izgubljenega gesla ni mogoče obnoviti. Tvojih ključev UI ni v kopiji.
+76|Velike datoteke s tvojim ključem stanejo več.
+77|Ta račun je blokiran
+78|CollabRater je za odrasle od 18. leta, ta račun pa morda pripada nekomu mlajšemu. Če si odrasel, to potrdi po e-pošti in enkrat plačaj 50 centov s kartico, da ga odblokiraš. Če si v nevarnosti, pokliči lokalno številko za klic v sili.
+79|Odblokiraj moj račun
+80|Kadar koli lahko prekličeš v trgovini, v kateri si plačal. Plačljiv paket obdržiš do konca meseca.
+81|Klepet
+82|Ta klepet: približno {amount}
+83|Možnosti klepeta
+84|Preveri trditve
+85|Preverjanje…
+86|Izberi svoje UI
+87|Izberi nalogo
+88|Zapri
+89|Pregled kode
+90|Združi v en odgovor
+91|Skupni odgovor
+92|Kopirano
+93|Kopiraj
+94|Ocene brez davka po cenah, preverjenih 24. decembra 2026. Velja račun podjetja za UI.
+95|Ta mesec: približno {amount}
+96|Ustvarjalnost (nekateri modeli jo prezrejo ali zavrnejo)
+97|Pomemben si in tega ti ni treba prestajati samemu. {name}: {number}. V neposredni nevarnosti pokliči {emergency}.
+98|Pomemben si in tega ti ni treba prestajati samemu. Spodaj poišči telefon za pomoč v svoji državi. V neposredni nevarnosti pokliči lokalno številko za klic v sili.
+99|Shranjenega dela ni bilo mogoče odpreti, zato začenjaš znova. Stara datoteka je dana na stran in ni izbrisana.
+100|Temno
+101|Izbriši
+102|Izbriši vse klepete
+103|Izbrišem ta klepet? Tega ni mogoče razveljaviti.
+104|Izbrišem vse klepete v tej napravi? Tega ni mogoče razveljaviti.
+105|Izbrišem ta dokument? Tega ni mogoče razveljaviti.
+106|Izbrišem ta projekt in njegove datoteke? Klepeti in dokumenti ostanejo.
+107|Nastavitve pogovora
+108|Možnosti dokumenta
+109|Predvajaj zvok, ko je odgovor končan
+110|Za plačilo danes: $0. Kartica ni potrebna.
+111|Za plačilo danes: {price} in morebitni davek. Obnavlja se vsak mesec po isti ceni, dokler ne prekličeš. Trgovina pred plačilom pokaže točen znesek.
+112|Uredi
+113|Urejevalnik
+114|Če je kdo v nevarnosti, pokliči {number}.
+115|Če je kdo v nevarnosti, pokliči lokalno številko za klic v sili.
+116|Hitro
+117|Ta računalnik ima manj kot tri glasove, zato si UI morda delijo enega v različnih višinah. Glasove lahko dodaš v nastavitvah sistema Windows, pod Čas in jezik, Govor.
+118|Datoteke ni bilo mogoče prebrati. Morda je poškodovana ali zaklenjena.
+119|Datoteka presega omejitev 10 MB.
+120|CollabRater ne zna prebrati takšne datoteke.
+121|Datoteke
+122|Opozorila in omejitve
+123|Brezplačno
+124|Kaj imaš brezplačno
+125|6 ur na teden
+126|Omejene brezplačne UI
+127|Vgrajene, brez ključa in kartice. Za tisti dan se lahko porabijo.
+128|20 sporočil na dan
+129|S tega računalnika
+130|programiranje
+131|Dobra za: {what}
+132|splošna raba
+133|jeziki
+134|matematika
+135|raziskovanje
+136|pisanje
+137|Nazorno
+138|Poslušaj cel klepet
+139|Visoka
+140|Porabil si 6 brezplačnih ur tega tedna. Znova se začnejo {day}. Klepete in načrte lahko še vedno bereš.
+141|Prezri
+142|Izboljšaj moje besedilo
+143|Pomoč pri pisanju potrebuje UI. Za uporabo dodaj svoj ključ. Sam urejevalnik deluje tudi brez nje.
+144|Stalna navodila za vsak klepet
+145|{name} dela na tem
+146|Zakleni moje ključe z geslom
+147|Vpišeš ga enkrat ob vsakem odprtju aplikacije. Izgubljenega gesla ni mogoče obnoviti, ključe pa lahko znova dodaš.
+148|Porabo s svojim ključem plačaš neposredno podjetju za UI. CollabRater teh stroškov ne vključuje in jih ne nadzira.
+149|1. Odpri stran s ključi tega podjetja in se tam prijavi.\n2. Ustvari nov ključ in ga kopiraj.\n3. Prilepi ga spodaj.\nNaročnina, kot je ChatGPT Plus, ne vključuje ključa.
+150|Ključ deluje in je shranjen.
+151|S ključem CollabRater uporablja tvoj račun pri podjetju za UI. Ostane zaklenjen v tej napravi in nikoli ne gre v CollabRater.
+152|Ključi in stroški
+153|Skrij kletvice
+154|Veliko
+155|Glavna UI
+156|Danes je ostalo {messages} od 20 sporočil, ta teden {hours} h {minutes} min
+157|Svetlo
+158|Poslušaj
+159|ChatGPT, Claude, Gemini in Perplexity potrebujejo tvoj ključ.
+160|{price} na mesec: brez časovne omejitve, brez omejitve 20 sporočil na dan, brez oglasov. UI so posebej.
+161|Še nimaš ključa? Začni z omejenimi brezplačnimi UI.
+162|Dolgo
+163|Videz
+164|Nizka
+165|Opozori na besedilo, ki lahko deluje strojno napisano
+166|To je predlog in takšna preverjanja se pogosto motijo.
+167|Nastavi za glavno
+168|Najdaljši odgovor, v žetonih
+169|Srednje
+170|Porabil si današnjih 20 sporočil z omejenimi brezplačnimi UI. To je CollabRaterjeva lastna omejitev in se ponastavi opolnoči. S svojim ključem lahko nadaljuješ.
+171|Blago
+172|Model
+173|Koliko je stal ta mesec
+174|Premakni v projekt
+175|Tako pišem jaz
+176|Nov klepet
+177|Nov dokument
+178|Nov projekt
+179|Brez omejitve 20 sporočil na dan
+180|Brez projekta
+181|Brez časovne omejitve
+182|Ta računalnik nima glasov, ki bi jih aplikacija lahko uporabila.
+183|Brez
+184|Običajno
+185|Ni kaj popraviti.
+186|Odpri stran s ključi podjetja {company}
+187|Plačljive UI, s tvojim ključem
+188|Plačaš neposredno podjetju za UI.
+189|Plačljiv paket: brez časovne omejitve
+190|Uporabi vsaj 8 znakov.
+191|Prilepi svoj ključ
+192|CollabRater tvojim UI da skupen prostor za delo. Vidijo odgovore druga druge, glavna UI govori v imenu skupine, spremembe, ki jih odobriš, pa gredo v en skupen načrt.
+193|Izberi do tri v poljubni kombinaciji. Vsaka je lahko glavna UI, ki odgovarja v imenu skupine.
+194|Izberi paket in videl boš, koliko bi plačal danes.
+195|Dodaj v načrt
+196|En načrt za ta klepet. UI lahko predlagajo spremembe, vanj pa ne gre nič, dokler tega ne odobriš.
+197|Spremeni točko {n}
+198|Načrt je prazen.
+199|Odstrani točko {n}
+200|Paketi
+201|Vaja: imaš brezplačni paket.
+202|Vaja: imaš plačljivi paket. Nič ni bilo zaračunano.
+203|Cena zajema storitev CollabRater, ne modelov UI. Omejitve in stroški podjetij za UI še vedno veljajo.
+204|{price} na mesec
+205|Za ta model nimamo cene, zato njegov strošek tu ni upoštevan.
+206|Zasebnost in podatki
+207|Klepeti, dokumenti in ključi ostanejo zaklenjeni v tej napravi. Sporočila vgrajeni UI gredo skozi našo storitev in se ne shranijo. Vsaka UI, ki jo uporabiš, prejme klepet in upošteva svoj pravilnik o zasebnosti.
+208|{ai} sporoča, da na tvojem računu ni več dobroimetja. Dopolni ga na njihovi spletni strani.
+209|{ai} je to zavrnila. Omejitev je od tega podjetja, ne od CollabRaterja. Poskusiš lahko z drugo UI.
+210|{ai} ne more prebrati te datoteke.
+211|{ai} ni sprejela tega ključa. Preveri ga ali ustvari novega.
+212|To omejitev določa {ai}, ne CollabRater. Poskusi pozneje ali uporabi drugo UI.
+213|{ai} v tej različici še ni na voljo. Uporabiš lahko svoj ključ.
+214|{ai} ni dosegljiva. Preveri internetno povezavo. Druge nadaljujejo.
+215|{ai} tokrat ni mogla odgovoriti. Druge nadaljujejo.
+216|Projekti
+217|Imej klepete, dokumente in datoteke enega dela skupaj.
+218|Samodejno beri odgovore na glas
+219|Realistično
+220|Zavrni
+221|Zavrnjeno. Ni v načrtu.
+222|Odstrani
+223|Odstrani oglase
+224|Odstrani ta ključ
+225|Ne zaklepaj več mojih ključev
+226|Preimenuj
+227|Dolžina odgovorov
+228|Prijavi račun
+229|Prijavi ta oglas
+230|Če misliš, da račun pripada nekomu, mlajšemu od 18 let, vpiši njegov e-naslov. Vsako prijavo pregleda človek.
+231|Vaja: nič ni bilo poslano.
+232|Hvala. Pregledal bo človek.
+233|Obnovi
+234|Ni se odprlo. Preveri geslo in datoteko. Nič ni bilo spremenjeno.
+235|Vpiši geslo varnostne kopije. Iz te naprave se nič ne odstrani.
+236|Obnovljeno: {count}
+237|Preglej to kodo
+238|Dodatni krogi med UI
+239|0 · Odgovori glavna UI
+240|Oglasi
+241|Uporaba svojih ključev UI
+242|Omejene brezplačne UI
+243|Do tri UI v enem klepetu
+244|Aktivni čas klepeta
+245|Varnost
+246|Varnostno preverjanje se ni končalo, zato ni bilo nič poslano. Poskusi znova.
+247|Enak, kot pišem
+248|Vzorčni oglas · tvoja lokalna trgovina s kolesi
+249|Shrani
+250|Datoteka ni bila shranjena.
+251|Shrani kot PDF
+252|Shrani kot Word
+253|Shranjeno
+254|Shranjen ključ: {key}
+255|Išči po klepetih
+256|Pošlji
+257|Pošlji v klepet
+258|Nastavitve
+259|Skupni načrt
+260|Kratko
+261|Bližnjice: Ctrl+N nov klepet, Ctrl+F išči, Enter pošlji, Shift+Enter nova vrstica, Esc ustavi.
+262|Počasi
+263|Povej svoje sporočilo
+264|Hitrost branja
+265|Tvoji ključi so ta mesec stali približno {amount}.
+266|Začni pisati
+267|Ustavi
+268|Ustavi glasove
+269|To ni bilo poslano. CollabRaterja ni dovoljeno uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Če pišeš zgodbo, lahko prosiš za prizor brez pravih navodil.
+270|To ni bilo poslano, ker krši naše pravilo proti sovraštvu. Ta del izpusti. Če se bo to ponavljalo, je lahko račun začasno ustavljen. Piši nam, če misliš, da je to napaka.
+271|Plačevanje še ni na voljo. Nič ti ni bilo zaračunano.
+272|Predlagaj glavno UI za:
+273|{name} je zdaj glavna UI. To lahko spremeniš.
+274|{old} je dosegla omejitev, zato nadaljuje {next}. Ta klepet gre zdaj k {next}.
+275|Začasno
+276|Začasni klepet
+277|Ta klepet se ne shrani. Ko zapreš aplikacijo, izgine.
+278|Porabi omejitev glavne UI
+279|Preizkusi in shrani
+280|Porabi ure tega tedna
+281|Porabi današnja sporočila
+282|{name} bo zdaj rekla, da je dosegla omejitev.
+283|Kje je uporabnik
+284|Ponastavi vse omejitve
+285|Preizkusna orodja
+286|So samo v preizkusni različici. Pokažejo ti, kaj bodo videle stranke.
+287|Za preizkus varnostnih zaslonov pošlji eno od teh sporočil: test crisis, test hate, test threat, test under 18.
+288|Preizkušanje…
+289|Velikost besedila klepeta
+290|V urejevalnik
+291|Vsem
+292|Za: {name}
+293|Tudi če imaš pri podjetju za UI neomejen paket, lahko to podjetje sporočila omeji, zadrži ali blokira. Če tvoja sporočila ali odgovori ne pridejo skozi zaradi storitve podjetja za UI, CollabRater ni odgovoren.
+294|Odkleni
+295|Vpiši geslo za ključe
+296|Brez naslova
+297|Uporabi mikrofon na tipkovnici. Tvoje besede bodo v polju za sporočilo.
+298|Zelo veliko
+299|Ogled paketov
+300|Nasilje v zgodbah
+301|Tvoje besede, ki jih urejevalnik pusti pri miru
+302|Glas
+303|Windows spremeni tvoj glas v besedilo in ga lahko zaradi tega pošlje Microsoftu. CollabRater ga nikoli ne posname. K UI ne gre nič, dokler ne izbereš Pošlji.
+304|Čaka na tvojo odobritev
+305|Opozori me pri
+306|Čuvaj
+307|Išče dvomljive trditve. Opozorila niso dokaz, vsako preverjanje pa porabi dodatna sporočila.
+308|Iskanje po spletu vklopljeno v novih klepetih
+309|Iskanje po spletu
+310|Za UI s tvojim ključem. Lahko stane več.
+311|Kaj naj delajo?
+312|Kaj dela (neobvezno)
+313|Urejevalnik besedila
+314|To geslo ni delovalo.
+315|Da
+316|Ti
+317|O vsakem odločaš ti.
+318|Tvoji klepeti
+319|Tvoje sporočilo
+320|Ta odgovor je odstranjen, ker krši naša varnostna pravila. Druge nadaljujejo.
+321|Gemini Flash je brezplačen, ker lahko Google tvoja sporočila uporabi za izboljšanje svojih izdelkov in jih tam lahko berejo ljudje. Ne pošiljaj ničesar zasebnega.
+322|Ustvarimo nekaj skupaj
+323|Zagon CollabRaterja… {seconds} s
+324|Tvoj e-naslov je potrjen. Če si odrasel, enkrat plačaj 50 centov s kartico, nato se vrni in znova tapni gumb.
+325|Ta račun je blokiral človek, zato ga mora pregledati človek.
+326|E-pošte ni bilo mogoče poslati. Poskusi znova čez minuto.
+327|Omejene brezplačne UI so dosegle omejitev podjetij, ki jih upravljajo. Poskusi pozneje ali uporabi svoj ključ.
+328|Omejene brezplačne UI še niso na voljo. Uporabiš lahko svoj ključ.
+329|Za zdaj si porabil vse, kar imaš brezplačno. Uporabiš lahko svoj ključ ali si ogledaš pakete.
+330|Pisava za dokumente
+1001|Tvoja koda za CollabRater
+1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
+1003|Prijava v CollabRater
+1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
+1005|Tvoj račun za CollabRater je pripravljen
+1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
