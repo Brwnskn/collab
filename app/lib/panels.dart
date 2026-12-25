@@ -46,11 +46,12 @@ class AiPicker extends StatelessWidget {
               subtitle: Text(t.paidListNote, style: soft(context)),
               children: [for (final a in w.ownKey) _row(context, t, c, a)],
             ),
-            Row(children: [
-              Expanded(child: Text(t.suggestFor)),
+            // One under the other, so the longest words fit on the smallest phone.
+            Gap(space: 0, [
+              Text(t.suggestFor),
               DropdownButton<Good>(
-                hint: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 150), child: Text(t.chooseTask, maxLines: 1, overflow: TextOverflow.ellipsis)),
+                isExpanded: true,
+                hint: Text(t.chooseTask, maxLines: 1, overflow: TextOverflow.ellipsis),
                 items: [for (final g in Good.values) DropdownMenuItem(value: g, child: Text(goodWord(t, g)))],
                 onChanged: (g) {
                   if (g == null) return;
