@@ -329,5 +329,9 @@
   "builtInUsedUp": "A korlátozott ingyenes MI-k elérték az üzemeltető cégek korlátját. Próbáld később, vagy használd a saját kulcsodat.",
   "builtInNotOpen": "A korlátozott ingyenes MI-k még nem érhetők el. Használhatod a saját kulcsodat.",
   "freeUsedUp": "Egyelőre elhasználtad mindazt, amit ingyen kapsz. Használhatod a saját kulcsodat, vagy megnézheted a csomagokat.",
-  "defaultFont": "Dokumentumok betűtípusa"
+  "defaultFont": "Dokumentumok betűtípusa",
+  "fromPhone": "Erről az eszközről",
+  "noVoicesPhone": "Ezen az eszközön nincs az alkalmazás által használható hang.",
+  "fewVoicesPhone": "Ezen az eszközön háromnál kevesebb hang van, ezért az MI-k talán ugyanazt használják más hangmagassággal.",
+  "voiceNoticePhone": "Az eszközöd szöveggé alakítja a hangodat, és ehhez elküldheti a Google-nak vagy a gyártónak. A CollabRater soha nem rögzíti. Az MI-khez semmi nem jut el, amíg a Küldést nem választod."
 }

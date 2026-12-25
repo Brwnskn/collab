@@ -329,5 +329,9 @@
   "builtInUsedUp": "Omezené AI zdarma dosáhly limitu firem, které je provozují. Zkus to později nebo použij vlastní klíč.",
   "builtInNotOpen": "Omezené AI zdarma zatím nejsou dostupné. Můžeš použít vlastní klíč.",
   "freeUsedUp": "Prozatím jsi vyčerpal všechno, co máš zdarma. Můžeš použít vlastní klíč nebo se podívat na tarify.",
-  "defaultFont": "Písmo dokumentů"
+  "defaultFont": "Písmo dokumentů",
+  "fromPhone": "Z tohoto zařízení",
+  "noVoicesPhone": "Toto zařízení nemá hlasy, které by aplikace mohla použít.",
+  "fewVoicesPhone": "Toto zařízení má méně než tři hlasy, takže AI mohou sdílet jeden v různých výškách.",
+  "voiceNoticePhone": "Zařízení převádí tvůj hlas na text a může ho kvůli tomu poslat Googlu nebo výrobci. CollabRater ho nikdy nenahrává. Do AI nejde nic, dokud nezvolíš Odeslat."
 }

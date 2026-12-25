@@ -328,3 +328,7 @@ builtInUsedUp
 builtInNotOpen
 freeUsedUp
 defaultFont
+fromPhone
+noVoicesPhone
+fewVoicesPhone
+voiceNoticePhone

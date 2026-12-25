@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Uses the real app on a pretend phone, then installs the finished copy and opens it. Run from the app folder.
+set -euo pipefail
+pictures=${1:?a folder for the pictures}
+python3 ../tools/android_check.py "$pictures" &
+helper=$!
+trap 'kill $helper 2>/dev/null || true' EXIT
+adb shell settings put secure show_ime_with_hard_keyboard 0
+
+flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=PICTURES=http://10.0.2.2:9999
+adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null' | grep -i "test plan.*pdf"
+
+app=com.bsquared.collabrater.test
+adb install -r build/app/outputs/flutter-apk/app-release.apk
+adb logcat -c
+adb shell am start -W -n $app/com.bsquared.collabrater.MainActivity
+sleep 20
+adb exec-out screencap -p > "$pictures/9-opened.png"
+adb shell pidof $app || { adb logcat -d | tail -150; echo "The app closed by itself"; exit 1; }
+! adb logcat -d | grep -A25 "FATAL EXCEPTION" || exit 1
+# Installing over an older copy must work, or testers would lose their chats.
+adb install -r build/app/outputs/flutter-apk/app-release.apk

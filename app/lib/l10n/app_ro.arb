@@ -329,5 +329,9 @@
   "builtInUsedUp": "IA-urile gratuite limitate au atins o limită stabilită de companiile care le administrează. Încearcă mai târziu sau folosește propria ta cheie.",
   "builtInNotOpen": "IA-urile gratuite limitate nu sunt încă disponibile. Poți folosi propria ta cheie.",
   "freeUsedUp": "Deocamdată ai consumat tot ce ai gratuit. Poți folosi propria ta cheie sau poți vedea abonamentele.",
-  "defaultFont": "Fontul documentelor"
+  "defaultFont": "Fontul documentelor",
+  "fromPhone": "De pe acest dispozitiv",
+  "noVoicesPhone": "Acest dispozitiv nu are voci pe care aplicația să le poată folosi.",
+  "fewVoicesPhone": "Acest dispozitiv are mai puțin de trei voci, așa că IA-urile pot împărți una la tonuri diferite.",
+  "voiceNoticePhone": "Dispozitivul îți transformă vocea în text și o poate trimite pentru asta la Google sau la producător. CollabRater nu o înregistrează niciodată. Nimic nu ajunge la IA-uri până nu alegi Trimite."
 }

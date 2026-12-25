@@ -568,6 +568,13 @@ void main() {
     });
   });
 
+  test('Android voices: the right language, on the device, nearest country first', () {
+    Map<String, String> v(String name, String locale, {String net = '0', String features = ''}) =>
+        {'name': name, 'locale': locale, 'network_required': net, 'features': features};
+    final all = [v('d', 'de-DE'), v('gb', 'en-GB'), v('us2', 'en-US'), v('net', 'en-US', net: '1'), v('gone', 'en-US', features: 'x\tnotInstalled'), v('us1', 'en_US')];
+    expect(androidVoices(all, const Locale('en', 'US')).map((x) => x['name']), ['us1', 'us2', 'gb']);
+  });
+
   group('saving', () {
     test('work comes back after closing, is locked on disk, and a damaged file is kept', () async {
       final folder = await Directory.systemTemp.createTemp();
@@ -680,6 +687,25 @@ void main() {
         }
       }
       expect(Directionality.of(tester.element(find.byType(Card).first)), TextDirection.rtl);
+      await close(tester, world);
+    });
+
+    testWidgets('a phone with its keyboard open, upright and sideways, in every language', (tester) async {
+      final world = await open(tester, size: const Size(360, 640), signIn: true);
+      await say(tester, world, 'test crisis');
+      addTearDown(tester.view.resetViewInsets);
+      final ratio = tester.view.devicePixelRatio;
+      for (final (size, keyboard) in const [(Size(360, 640), 280.0), (Size(640, 360), 190.0), (Size(320, 480), 220.0)]) {
+        tester.view.physicalSize = size * ratio;
+        tester.view.viewInsets = FakeViewPadding(bottom: keyboard * ratio);
+        for (final language in appLanguages.keys) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: '$language $size');
+          expect(find.byKey(const Key('send')).hitTestable(), findsOneWidget, reason: '$language $size');
+        }
+      }
+      tester.view.resetViewInsets();
       await close(tester, world);
     });
 

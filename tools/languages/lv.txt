@@ -328,6 +328,10 @@
 328|Ierobežotie bezmaksas MI vēl nav pieejami. Vari lietot savu atslēgu.
 329|Pagaidām esi izmantojis visu, kas tev ir bez maksas. Vari lietot savu atslēgu vai apskatīt plānus.
 330|Dokumentu fonts
+331|No šīs ierīces
+332|Šajā ierīcē nav balsu, ko lietotne varētu izmantot.
+333|Šajā ierīcē ir mazāk par trim balsīm, tāpēc MI var lietot vienu dažādos augstumos.
+334|Ierīce pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Google vai ražotājam. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

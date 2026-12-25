@@ -329,5 +329,9 @@
   "builtInUsedUp": "L-IA limitati b’xejn laħqu limitu tal-kumpaniji li jħaddmuhom. Ipprova aktar tard, jew uża ċ-ċavetta tiegħek.",
   "builtInNotOpen": "L-IA limitati b’xejn għadhom mhumiex disponibbli. Tista’ tuża ċ-ċavetta tiegħek.",
   "freeUsedUp": "Għalissa użajt dak kollu li għandek b’xejn. Tista’ tuża ċ-ċavetta tiegħek, jew tara l-pjanijiet.",
-  "defaultFont": "Font għad-dokumenti"
+  "defaultFont": "Font għad-dokumenti",
+  "fromPhone": "Minn dan l-apparat",
+  "noVoicesPhone": "Dan l-apparat m’għandux vuċijiet li l-app tista’ tuża.",
+  "fewVoicesPhone": "Dan l-apparat għandu inqas minn tliet vuċijiet, għalhekk l-IA jistgħu jaqsmu waħda b’tonijiet differenti.",
+  "voiceNoticePhone": "L-apparat tiegħek jibdel leħnek f’test u jista’ jibagħtu lil Google jew lill-manifattur biex jagħmel dan. CollabRater qatt ma jirrekordjah. Xejn ma jintbagħat lill-IA qabel tagħżel Ibgħat."
 }

@@ -273,3 +273,7 @@ builtInUsedUp|The limited free AIs have reached a limit set by the companies tha
 builtInNotOpen|The limited free AIs aren’t open yet. You can use your own key.|Die begrenzten kostenlosen KIs sind noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.
 freeUsedUp|You’ve used up your free allowance for now. You can use your own key, or view the plans.|Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst deinen eigenen Schlüssel nutzen oder dir die Tarife ansehen.
 defaultFont|Font for documents|Schriftart für Dokumente
+fromPhone|From this device|Von diesem Gerät
+noVoicesPhone|This device has no voices the app can use.|Dieses Gerät hat keine Stimmen, die die App nutzen kann.
+fewVoicesPhone|This device has fewer than three voices, so the AIs may share one at different pitches.|Dieses Gerät hat weniger als drei Stimmen. Die KIs teilen sich daher eventuell eine in verschiedenen Tonhöhen.
+voiceNoticePhone|Your device turns your voice into text and may send it to Google or the device’s maker to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send.|Dein Gerät wandelt deine Stimme in Text um und sendet sie dafür eventuell an Google oder den Gerätehersteller. CollabRater nimmt sie nie auf. Nichts geht an die KIs, bis du Senden wählst.

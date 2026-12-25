@@ -328,6 +328,10 @@
 328|IA-urile gratuite limitate nu sunt încă disponibile. Poți folosi propria ta cheie.
 329|Deocamdată ai consumat tot ce ai gratuit. Poți folosi propria ta cheie sau poți vedea abonamentele.
 330|Fontul documentelor
+331|De pe acest dispozitiv
+332|Acest dispozitiv nu are voci pe care aplicația să le poată folosi.
+333|Acest dispozitiv are mai puțin de trei voci, așa că IA-urile pot împărți una la tonuri diferite.
+334|Dispozitivul îți transformă vocea în text și o poate trimite pentru asta la Google sau la producător. CollabRater nu o înregistrează niciodată. Nimic nu ajunge la IA-uri până nu alegi Trimite.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

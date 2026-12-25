@@ -329,5 +329,9 @@
   "builtInUsedUp": "Omejene brezplačne UI so dosegle omejitev podjetij, ki jih upravljajo. Poskusi pozneje ali uporabi svoj ključ.",
   "builtInNotOpen": "Omejene brezplačne UI še niso na voljo. Uporabiš lahko svoj ključ.",
   "freeUsedUp": "Za zdaj si porabil vse, kar imaš brezplačno. Uporabiš lahko svoj ključ ali si ogledaš pakete.",
-  "defaultFont": "Pisava za dokumente"
+  "defaultFont": "Pisava za dokumente",
+  "fromPhone": "Iz te naprave",
+  "noVoicesPhone": "Ta naprava nima glasov, ki bi jih aplikacija lahko uporabila.",
+  "fewVoicesPhone": "Ta naprava ima manj kot tri glasove, zato si UI morda delijo enega v različnih višinah.",
+  "voiceNoticePhone": "Naprava spremeni tvoj glas v besedilo in ga lahko zaradi tega pošlje Googlu ali proizvajalcu. CollabRater ga nikoli ne posname. K UI ne gre nič, dokler ne izbereš Pošlji."
 }

@@ -328,6 +328,10 @@
 328|Omezené AI zdarma zatím nejsou dostupné. Můžeš použít vlastní klíč.
 329|Prozatím jsi vyčerpal všechno, co máš zdarma. Můžeš použít vlastní klíč nebo se podívat na tarify.
 330|Písmo dokumentů
+331|Z tohoto zařízení
+332|Toto zařízení nemá hlasy, které by aplikace mohla použít.
+333|Toto zařízení má méně než tři hlasy, takže AI mohou sdílet jeden v různých výškách.
+334|Zařízení převádí tvůj hlas na text a může ho kvůli tomu poslat Googlu nebo výrobci. CollabRater ho nikdy nenahrává. Do AI nejde nic, dokud nezvolíš Odeslat.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

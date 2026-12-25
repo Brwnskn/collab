@@ -582,5 +582,9 @@
   "builtInUsedUp": "The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.",
   "builtInNotOpen": "The limited free AIs aren’t open yet. You can use your own key.",
   "freeUsedUp": "You’ve used up your free allowance for now. You can use your own key, or view the plans.",
-  "defaultFont": "Font for documents"
+  "defaultFont": "Font for documents",
+  "fromPhone": "From this device",
+  "noVoicesPhone": "This device has no voices the app can use.",
+  "fewVoicesPhone": "This device has fewer than three voices, so the AIs may share one at different pitches.",
+  "voiceNoticePhone": "Your device turns your voice into text and may send it to Google or the device’s maker to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send."
 }

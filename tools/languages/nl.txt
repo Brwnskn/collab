@@ -328,6 +328,10 @@
 328|De beperkte gratis AI’s zijn nog niet beschikbaar. Je kunt je eigen sleutel gebruiken.
 329|Je hebt voorlopig alles gebruikt wat je gratis krijgt. Je kunt je eigen sleutel gebruiken of de abonnementen bekijken.
 330|Lettertype voor documenten
+331|Van dit apparaat
+332|Dit apparaat heeft geen stemmen die de app kan gebruiken.
+333|Dit apparaat heeft minder dan drie stemmen, dus de AI’s delen er misschien één op verschillende toonhoogtes.
+334|Je apparaat zet je stem om in tekst en kan die daarvoor naar Google of de fabrikant sturen. CollabRater neemt hem nooit op. Er gaat niets naar de AI’s tot je Versturen kiest.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

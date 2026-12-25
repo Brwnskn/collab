@@ -248,7 +248,7 @@ class PracticeApi extends Api {
   @override
   Future<List<SignedInDevice>> devices(String token) async {
     _who();
-    return const [SignedInDevice('Windows', thisDevice: true)];
+    return [SignedInDevice(deviceName, thisDevice: true)];
   }
 
   @override
