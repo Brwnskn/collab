@@ -14,6 +14,8 @@ import 'package:collabrater/languages.dart';
 import 'package:collabrater/relay.dart';
 import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
+import 'package:collabrater/help.dart';
+import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
@@ -173,6 +175,99 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Create account'), findsOneWidget);
     await close(tester, world);
+  });
+
+  testWidgets('a new tip comes every six seconds, only while the app is loading', (tester) async {
+    tester.view.physicalSize = const Size(320, 480);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final world = World();
+    await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech(), opening: openingTime));
+    String tip() => tester.widget<Text>(find.descendant(of: find.byKey(const Key('tip')), matching: find.byType(Text))).data!;
+    Future<void> wait(int beats) async {
+      for (var i = 0; i < beats; i++) {
+        await tester.pump(const Duration(milliseconds: 50));
+        expect(tester.takeException(), isNull);
+      }
+    }
+
+    await wait(20);
+    final first = tip();
+    expect(first, startsWith('Tip: '));
+    await wait(90); // 5.5 seconds, and it is still loading.
+    expect(tip(), first);
+    await wait(20);
+    final second = tip();
+    expect(second, isNot(first));
+    await wait(120);
+    expect(tip(), isNot(second));
+    await world.w.open();
+    await world.session.begin();
+    await wait(2);
+    expect(find.byKey(const Key('tip')), findsNothing);
+    await close(tester, world);
+  });
+
+  group('the help menu', () {
+    test('has every topic once, 100 tips, and search finds what people type', () {
+      final all = [for (final s in helpWords['en']!) ...s.topics];
+      expect({for (final t in all) t.title}.length, all.length);
+      expect({...tipWords['en']!}.length, 100);
+      expect(helpWords['en']!.last.title, 'Questions and answers');
+      expect(searchHelp(helpWords['en']!, 'backup').map((t) => t.title), contains('Make a backup'));
+      expect(searchHelp(helpWords['en']!, ' LEAD ai ').first.title, 'Choose the lead AI');
+      expect(searchHelp(helpWords['en']!, 'zebra'), isEmpty);
+    });
+
+    for (final size in const [Size(320, 640), Size(1400, 950)]) {
+      testWidgets('every topic opens and fits at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        if (size.width < 1080) await tap(tester, find.byType(PopupMenuButton<int>));
+        await tap(tester, find.byKey(const Key('help')));
+        for (final s in helpWords['en']!) {
+          await tap(tester, find.text(s.title));
+          for (final topic in s.topics) {
+            await tap(tester, find.text(topic.title).last);
+            expect(tester.takeException(), isNull, reason: topic.title);
+            expect(find.text(topic.text.split('\n').first), findsWidgets, reason: topic.title);
+            await tap(tester, find.text(topic.title).last);
+          }
+          await tap(tester, find.text(s.title));
+        }
+        await tester.enterText(find.byKey(const Key('searchHelp')), 'cancel');
+        await tester.pumpAndSettle();
+        expect(find.text('How do I cancel?'), findsOneWidget);
+        await tester.enterText(find.byKey(const Key('searchHelp')), 'zebra');
+        await tester.pumpAndSettle();
+        expect(find.textContaining('Nothing found'), findsOneWidget);
+        await tester.enterText(find.byKey(const Key('searchHelp')), '');
+        for (final language in ['ar', 'de']) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull);
+          expect(find.text('Getting started'), findsOneWidget);
+        }
+        world.session.setLanguage('en');
+        await tester.pumpAndSettle();
+        await tester.tap(find.byTooltip('Close').last);
+        await tester.pumpAndSettle();
+        await close(tester, world);
+      });
+    }
+
+    testWidgets('AIs in the menu lists the free ones and the paid ones in one column', (tester) async {
+      final world = await open(tester, signIn: true);
+      await tap(tester, find.byKey(const Key('ais')));
+      final free = find.text('GPT-OSS 20B').last;
+      final paid = find.byKey(const Key('ai-chatgpt'));
+      expect(find.text('Limited free AIs'), findsWidgets);
+      expect(find.text('Paid AIs, with your own key'), findsWidgets);
+      expect(paid, findsOneWidget);
+      expect(tester.getTopLeft(paid).dy, greaterThan(tester.getTopLeft(free).dy));
+      await tester.tap(find.byTooltip('Close').last);
+      await tester.pumpAndSettle();
+      await close(tester, world);
+    });
   });
 
   group('the group chat', () {

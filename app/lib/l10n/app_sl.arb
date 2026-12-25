@@ -333,5 +333,11 @@
   "fromPhone": "Iz te naprave",
   "noVoicesPhone": "Ta naprava nima glasov, ki bi jih aplikacija lahko uporabila.",
   "fewVoicesPhone": "Ta naprava ima manj kot tri glasove, zato si UI morda delijo enega v različnih višinah.",
-  "voiceNoticePhone": "Naprava spremeni tvoj glas v besedilo in ga lahko zaradi tega pošlje Googlu ali proizvajalcu. CollabRater ga nikoli ne posname. K UI ne gre nič, dokler ne izbereš Pošlji."
+  "voiceNoticePhone": "Naprava spremeni tvoj glas v besedilo in ga lahko zaradi tega pošlje Googlu ali proizvajalcu. CollabRater ga nikoli ne posname. K UI ne gre nič, dokler ne izbereš Pošlji.",
+  "help": "Pomoč",
+  "searchHelp": "Išči v pomoči",
+  "helpNothing": "Nič ni najdeno. Poskusi z eno preprosto besedo.",
+  "helpEnglish": "Pomoč je za zdaj samo v angleščini.",
+  "tip": "Nasvet: {words}",
+  "ais": "UI"
 }

@@ -332,6 +332,12 @@
 332|Enheden har ingen stemmer, som appen kan bruge.
 333|Enheden har færre end tre stemmer, så AI’erne deler måske én med forskellig tonehøjde.
 334|Enheden laver din stemme om til tekst og kan sende den til Google eller producenten for at gøre det. CollabRater optager den aldrig. Intet sendes til AI’erne, før du vælger Send.
+335|Hjælp
+336|Søg i hjælp
+337|Intet fundet. Prøv med ét enkelt ord.
+338|Hjælpen er foreløbig kun på engelsk.
+339|Tip: {words}
+340|AI’er
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

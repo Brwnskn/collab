@@ -332,6 +332,12 @@
 332|To urządzenie nie ma głosów, których aplikacja może użyć.
 333|To urządzenie ma mniej niż trzy głosy, więc AI mogą dzielić jeden o różnej wysokości.
 334|Urządzenie zamienia twój głos na tekst i może w tym celu wysłać go do Google lub producenta. CollabRater nigdy go nie nagrywa. Nic nie trafia do AI, dopóki nie wybierzesz Wyślij.
+335|Pomoc
+336|Szukaj w pomocy
+337|Nic nie znaleziono. Spróbuj jednego prostego słowa.
+338|Pomoc jest na razie tylko po angielsku.
+339|Wskazówka: {words}
+340|AI
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

@@ -112,6 +112,15 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.text('Remove ads'));
   await picture(tester, '5-plans');
   await closePanel(tester);
+  if (find.byKey(const Key('help')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+  await press(tester, find.byKey(const Key('help')));
+  await press(tester, find.text('Getting started'));
+  await picture(tester, '5-help');
+  await closePanel(tester);
+  if (find.byKey(const Key('ais')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+  await press(tester, find.byKey(const Key('ais')));
+  await picture(tester, '5-lists');
+  await closePanel(tester);
   if (find.text('Writing editor').evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
   await press(tester, find.text('Writing editor'));
   await tester.pump(const Duration(seconds: 1));

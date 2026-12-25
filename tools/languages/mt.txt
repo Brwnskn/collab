@@ -332,6 +332,12 @@
 332|Dan l-apparat m’għandux vuċijiet li l-app tista’ tuża.
 333|Dan l-apparat għandu inqas minn tliet vuċijiet, għalhekk l-IA jistgħu jaqsmu waħda b’tonijiet differenti.
 334|L-apparat tiegħek jibdel leħnek f’test u jista’ jibagħtu lil Google jew lill-manifattur biex jagħmel dan. CollabRater qatt ma jirrekordjah. Xejn ma jintbagħat lill-IA qabel tagħżel Ibgħat.
+335|Għajnuna
+336|Fittex fl-għajnuna
+337|Ma nstab xejn. Ipprova kelma waħda sempliċi.
+338|Għalissa l-għajnuna hija bl-Ingliż biss.
+339|Parir: {words}
+340|AIs
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

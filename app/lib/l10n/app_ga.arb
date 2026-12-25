@@ -333,5 +333,11 @@
   "fromPhone": "Ón ngléas seo",
   "noVoicesPhone": "Níl aon ghuth ar an ngléas seo is féidir leis an aip a úsáid.",
   "fewVoicesPhone": "Tá níos lú ná trí ghuth ar an ngléas seo, mar sin b’fhéidir go roinnfidh na IS guth amháin ag airdí éagsúla.",
-  "voiceNoticePhone": "Déanann do ghléas téacs de do ghuth agus féadfaidh sé é a sheoladh chuig Google nó chuig an déantóir chuige sin. Ní thaifeadann CollabRater riamh é. Ní sheoltar aon rud chuig na IS go dtí go roghnaíonn tú Seol."
+  "voiceNoticePhone": "Déanann do ghléas téacs de do ghuth agus féadfaidh sé é a sheoladh chuig Google nó chuig an déantóir chuige sin. Ní thaifeadann CollabRater riamh é. Ní sheoltar aon rud chuig na IS go dtí go roghnaíonn tú Seol.",
+  "help": "Cabhair",
+  "searchHelp": "Cuardaigh sa chabhair",
+  "helpNothing": "Níor aimsíodh aon rud. Bain triail as focal simplí amháin.",
+  "helpEnglish": "Níl an chabhair ar fáil ach i mBéarla faoi láthair.",
+  "tip": "Leid: {words}",
+  "ais": "IS"
 }

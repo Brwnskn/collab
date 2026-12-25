@@ -333,5 +333,11 @@
   "fromPhone": "Erről az eszközről",
   "noVoicesPhone": "Ezen az eszközön nincs az alkalmazás által használható hang.",
   "fewVoicesPhone": "Ezen az eszközön háromnál kevesebb hang van, ezért az MI-k talán ugyanazt használják más hangmagassággal.",
-  "voiceNoticePhone": "Az eszközöd szöveggé alakítja a hangodat, és ehhez elküldheti a Google-nak vagy a gyártónak. A CollabRater soha nem rögzíti. Az MI-khez semmi nem jut el, amíg a Küldést nem választod."
+  "voiceNoticePhone": "Az eszközöd szöveggé alakítja a hangodat, és ehhez elküldheti a Google-nak vagy a gyártónak. A CollabRater soha nem rögzíti. Az MI-khez semmi nem jut el, amíg a Küldést nem választod.",
+  "help": "Súgó",
+  "searchHelp": "Keresés a súgóban",
+  "helpNothing": "Nincs találat. Próbáld egyetlen egyszerű szóval.",
+  "helpEnglish": "A súgó egyelőre csak angolul érhető el.",
+  "tip": "Tipp: {words}",
+  "ais": "MI-k"
 }

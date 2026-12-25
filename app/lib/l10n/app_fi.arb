@@ -333,5 +333,11 @@
   "fromPhone": "Tästä laitteesta",
   "noVoicesPhone": "Laitteessa ei ole ääniä, joita sovellus voisi käyttää.",
   "fewVoicesPhone": "Laitteessa on alle kolme ääntä, joten tekoälyt voivat käyttää samaa ääntä eri korkeuksilla.",
-  "voiceNoticePhone": "Laite muuttaa puheesi tekstiksi ja voi lähettää sen sitä varten Googlelle tai laitteen valmistajalle. CollabRater ei koskaan tallenna sitä. Tekoälyille ei lähetetä mitään, ennen kuin valitset Lähetä."
+  "voiceNoticePhone": "Laite muuttaa puheesi tekstiksi ja voi lähettää sen sitä varten Googlelle tai laitteen valmistajalle. CollabRater ei koskaan tallenna sitä. Tekoälyille ei lähetetä mitään, ennen kuin valitset Lähetä.",
+  "help": "Ohje",
+  "searchHelp": "Hae ohjeesta",
+  "helpNothing": "Mitään ei löytynyt. Kokeile yhtä yksinkertaista sanaa.",
+  "helpEnglish": "Ohje on toistaiseksi vain englanniksi.",
+  "tip": "Vinkki: {words}",
+  "ais": "Tekoälyt"
 }

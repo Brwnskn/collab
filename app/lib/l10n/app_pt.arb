@@ -333,5 +333,11 @@
   "fromPhone": "Deste dispositivo",
   "noVoicesPhone": "Este dispositivo não tem vozes que a app possa usar.",
   "fewVoicesPhone": "Este dispositivo tem menos de três vozes, por isso as IA podem partilhar uma em tons diferentes.",
-  "voiceNoticePhone": "O teu dispositivo transforma a tua voz em texto e pode enviá-la à Google ou ao fabricante para isso. O CollabRater nunca a grava. Nada é enviado às IA até escolheres Enviar."
+  "voiceNoticePhone": "O teu dispositivo transforma a tua voz em texto e pode enviá-la à Google ou ao fabricante para isso. O CollabRater nunca a grava. Nada é enviado às IA até escolheres Enviar.",
+  "help": "Ajuda",
+  "searchHelp": "Procurar na ajuda",
+  "helpNothing": "Nada encontrado. Tenta uma só palavra simples.",
+  "helpEnglish": "Por agora, a ajuda está só em inglês.",
+  "tip": "Dica: {words}",
+  "ais": "IA"
 }

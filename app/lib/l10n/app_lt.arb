@@ -333,5 +333,11 @@
   "fromPhone": "Iš šio įrenginio",
   "noVoicesPhone": "Šiame įrenginyje nėra balsų, kuriuos programėlė galėtų naudoti.",
   "fewVoicesPhone": "Šiame įrenginyje mažiau nei trys balsai, todėl DI gali dalytis vienu skirtingo aukščio.",
-  "voiceNoticePhone": "Įrenginys paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Google“ arba gamintojui. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti."
+  "voiceNoticePhone": "Įrenginys paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Google“ arba gamintojui. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti.",
+  "help": "Pagalba",
+  "searchHelp": "Ieškoti pagalboje",
+  "helpNothing": "Nieko nerasta. Pabandyk vieną paprastą žodį.",
+  "helpEnglish": "Pagalba kol kas tik anglų kalba.",
+  "tip": "Patarimas: {words}",
+  "ais": "DI"
 }

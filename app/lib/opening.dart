@@ -1,12 +1,17 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import 'help_words.dart';
 import 'l10n/app_localizations.dart';
 
 /// Chosen by the owner: long enough to remember the name, and any longer is a nuisance.
 /// It only stays longer on a device that is still loading.
 const openingTime = Duration(seconds: 5);
+
+/// A new tip comes after this long, for as long as the app is still loading.
+const tipTime = Duration(seconds: 6);
 
 /// The first thing people see: the owner's picture, and how long loading is taking.
 class Opening extends StatefulWidget {
@@ -24,6 +29,7 @@ class Opening extends StatefulWidget {
 class _OpeningState extends State<Opening> {
   late final Timer _timer;
   var _passed = Duration.zero;
+  final _firstTip = Random().nextInt(100);
 
   @override
   void initState() {
@@ -51,6 +57,7 @@ class _OpeningState extends State<Opening> {
   @override
   Widget build(BuildContext context) {
     final t = AppLocalizations.of(context);
+    final tips = tipWords[Localizations.localeOf(context).languageCode];
     final part = (_passed.inMilliseconds / widget.least.inMilliseconds).clamp(0.0, 1.0);
     return Scaffold(
       // The same color as the picture's background, so its edges do not show.
@@ -78,6 +85,18 @@ class _OpeningState extends State<Opening> {
             ),
             const SizedBox(height: 12),
             Text(t.openingTime((_passed.inMilliseconds / 1000).toStringAsFixed(1)), style: const TextStyle(color: Color(0xFF5B6276), fontSize: 16)),
+            if (tips != null)
+              Container(
+                key: const Key('tip'),
+                // Room for three lines, so the picture does not move when the tip changes.
+                constraints: const BoxConstraints(maxWidth: 520, minHeight: 84),
+                padding: const EdgeInsets.only(top: 14),
+                child: Text(
+                  t.tip(tips[(_firstTip + _passed.inMilliseconds ~/ tipTime.inMilliseconds) % tips.length]),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(color: Color(0xFF202C35), fontSize: 16, height: 1.4),
+                ),
+              ),
           ]),
         ),
       ),

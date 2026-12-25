@@ -332,6 +332,12 @@
 332|Šajā ierīcē nav balsu, ko lietotne varētu izmantot.
 333|Šajā ierīcē ir mazāk par trim balsīm, tāpēc MI var lietot vienu dažādos augstumos.
 334|Ierīce pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Google vai ražotājam. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt.
+335|Palīdzība
+336|Meklēt palīdzībā
+337|Nekas nav atrasts. Pamēģini vienu vienkāršu vārdu.
+338|Palīdzība pagaidām ir tikai angļu valodā.
+339|Padoms: {words}
+340|MI
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

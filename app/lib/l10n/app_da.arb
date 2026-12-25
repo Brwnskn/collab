@@ -333,5 +333,11 @@
   "fromPhone": "Fra denne enhed",
   "noVoicesPhone": "Enheden har ingen stemmer, som appen kan bruge.",
   "fewVoicesPhone": "Enheden har færre end tre stemmer, så AI’erne deler måske én med forskellig tonehøjde.",
-  "voiceNoticePhone": "Enheden laver din stemme om til tekst og kan sende den til Google eller producenten for at gøre det. CollabRater optager den aldrig. Intet sendes til AI’erne, før du vælger Send."
+  "voiceNoticePhone": "Enheden laver din stemme om til tekst og kan sende den til Google eller producenten for at gøre det. CollabRater optager den aldrig. Intet sendes til AI’erne, før du vælger Send.",
+  "help": "Hjælp",
+  "searchHelp": "Søg i hjælp",
+  "helpNothing": "Intet fundet. Prøv med ét enkelt ord.",
+  "helpEnglish": "Hjælpen er foreløbig kun på engelsk.",
+  "tip": "Tip: {words}",
+  "ais": "AI’er"
 }

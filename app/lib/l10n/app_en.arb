@@ -586,5 +586,18 @@
   "fromPhone": "From this device",
   "noVoicesPhone": "This device has no voices the app can use.",
   "fewVoicesPhone": "This device has fewer than three voices, so the AIs may share one at different pitches.",
-  "voiceNoticePhone": "Your device turns your voice into text and may send it to Google or the device’s maker to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send."
+  "voiceNoticePhone": "Your device turns your voice into text and may send it to Google or the device’s maker to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send.",
+  "help": "Help",
+  "searchHelp": "Search help",
+  "helpNothing": "Nothing found. Try one simple word.",
+  "helpEnglish": "Help is in English for now.",
+  "tip": "Tip: {words}",
+  "@tip": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "ais": "AIs"
 }

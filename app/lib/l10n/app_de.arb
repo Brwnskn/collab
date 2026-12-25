@@ -333,5 +333,11 @@
   "fromPhone": "Von diesem Gerät",
   "noVoicesPhone": "Dieses Gerät hat keine Stimmen, die die App nutzen kann.",
   "fewVoicesPhone": "Dieses Gerät hat weniger als drei Stimmen. Die KIs teilen sich daher eventuell eine in verschiedenen Tonhöhen.",
-  "voiceNoticePhone": "Dein Gerät wandelt deine Stimme in Text um und sendet sie dafür eventuell an Google oder den Gerätehersteller. CollabRater nimmt sie nie auf. Nichts geht an die KIs, bis du Senden wählst."
+  "voiceNoticePhone": "Dein Gerät wandelt deine Stimme in Text um und sendet sie dafür eventuell an Google oder den Gerätehersteller. CollabRater nimmt sie nie auf. Nichts geht an die KIs, bis du Senden wählst.",
+  "help": "Hilfe",
+  "searchHelp": "Hilfe durchsuchen",
+  "helpNothing": "Nichts gefunden. Versuch es mit einem einfachen Wort.",
+  "helpEnglish": "Die Hilfe gibt es vorerst nur auf Englisch.",
+  "tip": "Tipp: {words}",
+  "ais": "KIs"
 }

@@ -333,5 +333,11 @@
   "fromPhone": "Z tohto zariadenia",
   "noVoicesPhone": "Toto zariadenie nemá hlasy, ktoré by aplikácia mohla použiť.",
   "fewVoicesPhone": "Toto zariadenie má menej než tri hlasy, takže AI môžu zdieľať jeden v rôznych výškach.",
-  "voiceNoticePhone": "Zariadenie mení tvoj hlas na text a môže ho kvôli tomu poslať Googlu alebo výrobcovi. CollabRater ho nikdy nenahráva. Do AI nejde nič, kým nezvolíš Odoslať."
+  "voiceNoticePhone": "Zariadenie mení tvoj hlas na text a môže ho kvôli tomu poslať Googlu alebo výrobcovi. CollabRater ho nikdy nenahráva. Do AI nejde nič, kým nezvolíš Odoslať.",
+  "help": "Pomoc",
+  "searchHelp": "Hľadať v pomoci",
+  "helpNothing": "Nič sa nenašlo. Skús jedno jednoduché slovo.",
+  "helpEnglish": "Pomoc je zatiaľ len v angličtine.",
+  "tip": "Tip: {words}",
+  "ais": "AI"
 }

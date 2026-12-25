@@ -332,6 +332,12 @@
 332|Šiame įrenginyje nėra balsų, kuriuos programėlė galėtų naudoti.
 333|Šiame įrenginyje mažiau nei trys balsai, todėl DI gali dalytis vienu skirtingo aukščio.
 334|Įrenginys paverčia tavo balsą tekstu ir gali tam nusiųsti jį „Google“ arba gamintojui. CollabRater jo niekada neįrašo. DI niekas nesiunčiama, kol nepasirenki Siųsti.
+335|Pagalba
+336|Ieškoti pagalboje
+337|Nieko nerasta. Pabandyk vieną paprastą žodį.
+338|Pagalba kol kas tik anglų kalba.
+339|Patarimas: {words}
+340|DI
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

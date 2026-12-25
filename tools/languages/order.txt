@@ -332,3 +332,9 @@ fromPhone
 noVoicesPhone
 fewVoicesPhone
 voiceNoticePhone
+help
+searchHelp
+helpNothing
+helpEnglish
+tip
+ais

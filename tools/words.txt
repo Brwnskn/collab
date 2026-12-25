@@ -277,3 +277,9 @@ fromPhone|From this device|Von diesem Gerät
 noVoicesPhone|This device has no voices the app can use.|Dieses Gerät hat keine Stimmen, die die App nutzen kann.
 fewVoicesPhone|This device has fewer than three voices, so the AIs may share one at different pitches.|Dieses Gerät hat weniger als drei Stimmen. Die KIs teilen sich daher eventuell eine in verschiedenen Tonhöhen.
 voiceNoticePhone|Your device turns your voice into text and may send it to Google or the device’s maker to do that. CollabRater never records it. Nothing is sent to the AIs until you choose Send.|Dein Gerät wandelt deine Stimme in Text um und sendet sie dafür eventuell an Google oder den Gerätehersteller. CollabRater nimmt sie nie auf. Nichts geht an die KIs, bis du Senden wählst.
+help|Help|Hilfe
+searchHelp|Search help|Hilfe durchsuchen
+helpNothing|Nothing found. Try one simple word.|Nichts gefunden. Versuch es mit einem einfachen Wort.
+helpEnglish|Help is in English for now.|Die Hilfe gibt es vorerst nur auf Englisch.
+tip|Tip: {words}|Tipp: {words}
+ais|AIs|KIs

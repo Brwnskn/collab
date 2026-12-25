@@ -332,6 +332,12 @@
 332|Selles seadmes pole hääli, mida rakendus saaks kasutada.
 333|Selles seadmes on alla kolme hääle, seega võivad TI-d kasutada sama häält eri kõrgusega.
 334|Seade muudab su hääle tekstiks ja võib selle selleks Google’ile või tootjale saata. CollabRater ei salvesta seda kunagi. TI-dele ei saadeta midagi enne, kui valid Saada.
+335|Abi
+336|Otsi abist
+337|Midagi ei leitud. Proovi üht lihtsat sõna.
+338|Abi on praegu ainult inglise keeles.
+339|Nõuanne: {words}
+340|TI-d
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

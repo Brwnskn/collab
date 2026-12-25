@@ -333,5 +333,11 @@
   "fromPhone": "No šīs ierīces",
   "noVoicesPhone": "Šajā ierīcē nav balsu, ko lietotne varētu izmantot.",
   "fewVoicesPhone": "Šajā ierīcē ir mazāk par trim balsīm, tāpēc MI var lietot vienu dažādos augstumos.",
-  "voiceNoticePhone": "Ierīce pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Google vai ražotājam. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt."
+  "voiceNoticePhone": "Ierīce pārvērš tavu balsi tekstā un var tādēļ to nosūtīt Google vai ražotājam. CollabRater to nekad neieraksta. Nekas netiek nosūtīts MI, kamēr neizvēlies Sūtīt.",
+  "help": "Palīdzība",
+  "searchHelp": "Meklēt palīdzībā",
+  "helpNothing": "Nekas nav atrasts. Pamēģini vienu vienkāršu vārdu.",
+  "helpEnglish": "Palīdzība pagaidām ir tikai angļu valodā.",
+  "tip": "Padoms: {words}",
+  "ais": "MI"
 }

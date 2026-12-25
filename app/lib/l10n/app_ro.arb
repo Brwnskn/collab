@@ -333,5 +333,11 @@
   "fromPhone": "De pe acest dispozitiv",
   "noVoicesPhone": "Acest dispozitiv nu are voci pe care aplicația să le poată folosi.",
   "fewVoicesPhone": "Acest dispozitiv are mai puțin de trei voci, așa că IA-urile pot împărți una la tonuri diferite.",
-  "voiceNoticePhone": "Dispozitivul îți transformă vocea în text și o poate trimite pentru asta la Google sau la producător. CollabRater nu o înregistrează niciodată. Nimic nu ajunge la IA-uri până nu alegi Trimite."
+  "voiceNoticePhone": "Dispozitivul îți transformă vocea în text și o poate trimite pentru asta la Google sau la producător. CollabRater nu o înregistrează niciodată. Nimic nu ajunge la IA-uri până nu alegi Trimite.",
+  "help": "Ajutor",
+  "searchHelp": "Caută în ajutor",
+  "helpNothing": "Nu s-a găsit nimic. Încearcă un singur cuvânt simplu.",
+  "helpEnglish": "Deocamdată, ajutorul este doar în engleză.",
+  "tip": "Sfat: {words}",
+  "ais": "IA"
 }

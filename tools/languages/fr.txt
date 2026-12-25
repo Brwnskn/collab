@@ -332,6 +332,12 @@
 332|Cet appareil n’a pas de voix que l’app puisse utiliser.
 333|Cet appareil a moins de trois voix, les IA peuvent donc en partager une à des hauteurs différentes.
 334|Ton appareil transforme ta voix en texte et peut l’envoyer à Google ou à son fabricant pour cela. CollabRater ne l’enregistre jamais. Rien n’est envoyé aux IA tant que tu n’as pas choisi Envoyer.
+335|Aide
+336|Rechercher dans l’aide
+337|Rien trouvé. Essaie avec un seul mot simple.
+338|L’aide est en anglais pour l’instant.
+339|Astuce : {words}
+340|IA
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

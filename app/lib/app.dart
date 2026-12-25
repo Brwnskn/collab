@@ -5,6 +5,7 @@ import 'package:intl/intl.dart' show DateFormat;
 
 import 'api.dart';
 import 'device.dart';
+import 'help.dart';
 import 'l10n/app_localizations.dart';
 import 'languages.dart';
 import 'opening.dart';
@@ -150,6 +151,7 @@ class _Shell extends StatelessWidget {
             icon: Icon(dark ? Icons.light_mode : Icons.dark_mode),
             onPressed: () => session.setTheme(dark ? ThemeMode.light : ThemeMode.dark),
           ),
+          IconButton(tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context)),
           const SizedBox(width: 8),
         ],
       ),

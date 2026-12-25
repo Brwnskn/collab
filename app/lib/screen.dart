@@ -8,6 +8,7 @@ import 'ai.dart';
 import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
+import 'help.dart';
 import 'languages.dart';
 import 'models.dart';
 import 'panels.dart';
@@ -277,6 +278,7 @@ class _MainScreenState extends State<MainScreen> {
       ]),
       actions: wide
           ? [
+              TextButton(key: const Key('ais'), onPressed: () => showPicker(context, w, showPaid: true), child: Text(t.ais)),
               TextButton(onPressed: () => showProjects(context, w, openDoc: _openEditor), child: Text(t.projects)),
               TextButton(onPressed: _openEditor, child: Text(t.writingEditor)),
               IconButton(
@@ -285,17 +287,26 @@ class _MainScreenState extends State<MainScreen> {
                 onPressed: () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark),
               ),
               TextButton(key: const Key('settings'), onPressed: settings, child: Text(t.settings)),
+              IconButton(key: const Key('help'), tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context)),
               const SizedBox(width: 12),
             ]
           : [
               IconButton(tooltip: t.flagsAndLimits, icon: const Icon(Icons.expand_circle_down_outlined), onPressed: () => _top(context)),
               IconButton(tooltip: t.aiTeam, icon: const Icon(Icons.groups_outlined), onPressed: () => _frame.currentState?.openEndDrawer()),
               PopupMenuButton<int>(
-                onSelected: (i) => [() => showProjects(context, w, openDoc: _openEditor), _openEditor, settings][i](),
+                onSelected: (i) => [
+                  () => showPicker(context, w, showPaid: true),
+                  () => showProjects(context, w, openDoc: _openEditor),
+                  _openEditor,
+                  settings,
+                  () => showHelp(context),
+                ][i](),
                 itemBuilder: (_) => [
-                  PopupMenuItem(value: 0, child: Text(t.projects)),
-                  PopupMenuItem(value: 1, child: Text(t.writingEditor)),
-                  PopupMenuItem(value: 2, child: Text(t.settings)),
+                  PopupMenuItem(key: const Key('ais'), value: 0, child: Text(t.ais)),
+                  PopupMenuItem(value: 1, child: Text(t.projects)),
+                  PopupMenuItem(value: 2, child: Text(t.writingEditor)),
+                  PopupMenuItem(value: 3, child: Text(t.settings)),
+                  PopupMenuItem(key: const Key('help'), value: 4, child: Text(t.help)),
                 ],
               ),
             ],

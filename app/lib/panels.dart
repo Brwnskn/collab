@@ -19,8 +19,11 @@ import 'workspace.dart';
 // --- Choosing AIs ---
 
 class AiPicker extends StatelessWidget {
-  const AiPicker(this.w, {super.key});
+  const AiPicker(this.w, {super.key, this.showPaid = false});
   final Workspace w;
+
+  /// Opens the list of paid AIs right away.
+  final bool showPaid;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -38,7 +41,7 @@ class AiPicker extends StatelessWidget {
               key: const Key('paidList'),
               tilePadding: EdgeInsets.zero,
               shape: const Border(),
-              initiallyExpanded: c.seats.any((s) => aiById(s.ai).own),
+              initiallyExpanded: showPaid || c.seats.any((s) => aiById(s.ai).own),
               title: heading(context, t.paidList),
               subtitle: Text(t.paidListNote, style: soft(context)),
               children: [for (final a in w.ownKey) _row(context, t, c, a)],
@@ -86,7 +89,8 @@ class AiPicker extends StatelessWidget {
   }
 }
 
-Future<void> showPicker(BuildContext context, Workspace w) => showPanel(context, T.of(context).chooseAis, (_) => AiPicker(w));
+Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = false}) =>
+    showPanel(context, T.of(context).chooseAis, (_) => AiPicker(w, showPaid: showPaid));
 
 // --- Keys and costs ---
 

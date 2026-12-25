@@ -333,5 +333,11 @@
   "fromPhone": "Minn dan l-apparat",
   "noVoicesPhone": "Dan l-apparat m’għandux vuċijiet li l-app tista’ tuża.",
   "fewVoicesPhone": "Dan l-apparat għandu inqas minn tliet vuċijiet, għalhekk l-IA jistgħu jaqsmu waħda b’tonijiet differenti.",
-  "voiceNoticePhone": "L-apparat tiegħek jibdel leħnek f’test u jista’ jibagħtu lil Google jew lill-manifattur biex jagħmel dan. CollabRater qatt ma jirrekordjah. Xejn ma jintbagħat lill-IA qabel tagħżel Ibgħat."
+  "voiceNoticePhone": "L-apparat tiegħek jibdel leħnek f’test u jista’ jibagħtu lil Google jew lill-manifattur biex jagħmel dan. CollabRater qatt ma jirrekordjah. Xejn ma jintbagħat lill-IA qabel tagħżel Ibgħat.",
+  "help": "Għajnuna",
+  "searchHelp": "Fittex fl-għajnuna",
+  "helpNothing": "Ma nstab xejn. Ipprova kelma waħda sempliċi.",
+  "helpEnglish": "Għalissa l-għajnuna hija bl-Ingliż biss.",
+  "tip": "Parir: {words}",
+  "ais": "AIs"
 }
