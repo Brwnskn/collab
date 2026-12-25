@@ -93,34 +93,15 @@ class TesterLock extends ChangeNotifier {
   }
 }
 
-/// Shows the app once this phone is approved, and the lock until then.
-class TesterGate extends StatelessWidget {
-  const TesterGate({required this.lock, required this.child, super.key});
-  final TesterLock lock;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) => ListenableBuilder(
-        listenable: lock,
-        builder: (context, _) => lock.step == TesterStep.open
-            ? child
-            : MaterialApp(
-                title: 'CollabRater',
-                debugShowCheckedModeBanner: false,
-                theme: ThemeData(colorSchemeSeed: const Color(0xFF068774), scaffoldBackgroundColor: const Color(0xFFEEF6F5)),
-                home: _LockPage(lock),
-              ),
-      );
-}
-
-class _LockPage extends StatefulWidget {
-  const _LockPage(this.lock);
+/// What a phone that is not approved shows, after the opening screen.
+class LockPage extends StatefulWidget {
+  const LockPage(this.lock, {super.key});
   final TesterLock lock;
   @override
-  State<_LockPage> createState() => _LockPageState();
+  State<LockPage> createState() => _LockPageState();
 }
 
-class _LockPageState extends State<_LockPage> {
+class _LockPageState extends State<LockPage> {
   final _code = TextEditingController();
   bool _wrong = false;
 
@@ -141,8 +122,12 @@ class _LockPageState extends State<_LockPage> {
     // Only testers see this, so it comes in English and German.
     final de = WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'de';
     String t(String en, String german) => de ? german : en;
-    final style = Theme.of(context).textTheme;
-    return Scaffold(
+    // Always light, because the picture has a light background.
+    final theme = ThemeData(colorSchemeSeed: const Color(0xFF068774), scaffoldBackgroundColor: const Color(0xFFEEF6F5));
+    final style = theme.textTheme;
+    return Theme(
+      data: theme,
+      child: Scaffold(
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -189,6 +174,7 @@ class _LockPageState extends State<_LockPage> {
             ),
           ),
         ),
+      ),
       ),
     );
   }

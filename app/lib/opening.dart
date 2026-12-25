@@ -4,6 +4,9 @@ import 'package:flutter/material.dart';
 
 import 'l10n/app_localizations.dart';
 
+/// Long enough for people to remember the name. The owner chose more than three seconds.
+const openingTime = Duration(seconds: 6);
+
 /// The first thing people see: the owner's picture, and how long loading is taking.
 class Opening extends StatefulWidget {
   const Opening({required this.least, required this.ready, required this.onDone, super.key});

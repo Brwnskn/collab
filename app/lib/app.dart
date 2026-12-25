@@ -11,6 +11,7 @@ import 'opening.dart';
 import 'screen.dart';
 import 'session.dart' as s;
 import 'speech.dart';
+import 'tester.dart';
 import 'ui.dart' show showPanel;
 import 'workspace.dart';
 
@@ -35,13 +36,16 @@ ThemeData _theme(Brightness brightness) {
 }
 
 class CollabRaterApp extends StatefulWidget {
-  const CollabRaterApp({super.key, required this.session, required this.workspace, required this.speech, this.opening = Duration.zero});
+  const CollabRaterApp({super.key, required this.session, required this.workspace, required this.speech, this.opening = Duration.zero, this.lock});
   final s.Session session;
   final Workspace workspace;
   final Speech speech;
 
   /// How long the opening screen shows at least. Zero leaves it out.
   final Duration opening;
+
+  /// Only in a copy for testers: keeps the app shut, after the opening screen, until this phone is approved.
+  final TesterLock? lock;
 
   @override
   State<CollabRaterApp> createState() => _CollabRaterAppState();
@@ -56,22 +60,26 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
   void initState() {
     super.initState();
     session.addListener(_leave);
+    widget.lock?.addListener(_leave);
   }
 
   @override
   void dispose() {
     session.removeListener(_leave);
+    widget.lock?.removeListener(_leave);
     super.dispose();
   }
 
-  /// Closes open windows when the user signs out or the account is blocked.
+  bool get _locked => widget.lock != null && widget.lock!.step != TesterStep.open;
+
+  /// Closes open windows when the user signs out, the account is blocked or a tester's time is up.
   void _leave() {
-    if (session.step != s.Step.account) _navigator.currentState?.popUntil((r) => r.isFirst);
+    if (session.step != s.Step.account || _locked) _navigator.currentState?.popUntil((r) => r.isFirst);
   }
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: session,
+        listenable: Listenable.merge([session, widget.lock]),
         builder: (context, _) => MaterialApp(
           navigatorKey: _navigator,
           title: 'CollabRater',
@@ -85,9 +93,11 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           home: !_opened
               ? Opening(
                   least: widget.opening,
-                  ready: () => session.step != s.Step.loading && widget.workspace.ready,
+                  ready: () => session.step != s.Step.loading && widget.workspace.ready && widget.lock?.step != TesterStep.loading,
                   onDone: () => setState(() => _opened = true),
                 )
+              : _locked
+              ? LockPage(widget.lock!)
               : session.step == s.Step.account
               ? MainScreen(
                   session: session,

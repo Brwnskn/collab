@@ -14,6 +14,7 @@ import 'package:collabrater/languages.dart';
 import 'package:collabrater/relay.dart';
 import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
+import 'package:collabrater/opening.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/store.dart';
@@ -636,7 +637,7 @@ void main() {
       expect(await lock.enter('20270108.OQ3GuKAf2JTowGo-lgC2dz6WXQ0Js_0Z5t2MUvAYZY9B-6Eu7JjqjKMorc6sXOcXI2mAb0nX3SnvbuKkqG19AA'), isTrue);
     });
 
-    testWidgets('the lock shows first, then the app', (tester) async {
+    testWidgets('the opening screen shows first, then the lock, then the app', (tester) async {
       tester.view.physicalSize = const Size(320, 640);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
@@ -648,15 +649,27 @@ void main() {
         await lock.begin();
         code = await make(lock.number, '20270108');
       });
-      await tester.pumpWidget(TesterGate(lock: lock, child: const Directionality(textDirection: TextDirection.ltr, child: Text('the app'))));
+      final world = World();
+      await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech(), opening: openingTime, lock: lock));
+      await world.w.open();
+      await world.session.begin();
+      final picture = find.bySemanticsLabel(RegExp('create something together'));
+      for (var i = 0; i < 110; i++) {
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+      expect(picture, findsOneWidget, reason: 'still there after five and a half seconds');
+      expect(find.text(lock.number), findsNothing);
+      await tester.pump(const Duration(seconds: 1));
+      await tester.pumpAndSettle();
+      expect(picture, findsNothing);
       expect(find.text(lock.number), findsOneWidget);
-      expect(find.text('the app'), findsNothing);
+      expect(find.text('Create account'), findsNothing);
       await tester.runAsync(() => lock.enter(code));
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
-      expect(find.text('the app'), findsOneWidget);
+      expect(find.text('Create account'), findsOneWidget);
+      await close(tester, world);
       lock.dispose();
-      await tester.pumpWidget(const SizedBox());
     });
   });
 
