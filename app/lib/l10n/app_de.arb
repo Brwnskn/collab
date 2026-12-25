@@ -320,5 +320,7 @@
   "yourChats": "Deine Chats",
   "yourMessage": "Deine Nachricht",
   "problemRemoved": "Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt. Die anderen machen weiter.",
-  "geminiNote": "Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates."
+  "geminiNote": "Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.",
+  "openingLine": "Lass uns etwas erschaffen.",
+  "openingTime": "Wird geladen … {seconds} s"
 }
