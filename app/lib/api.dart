@@ -4,6 +4,7 @@ import 'dart:math';
 
 import 'package:http/http.dart' as http;
 
+import 'device.dart';
 import 'store.dart';
 
 /// A refusal with a short name. The screens turn it into the user's language.
