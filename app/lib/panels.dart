@@ -78,13 +78,17 @@ class AiPicker extends StatelessWidget {
         onChanged: !usable || (!chosen && c.seats.length >= 3) ? null : (_) => w.toggleAi(c, a.id),
         title: Text(a.name),
         subtitle: Text('${a.maker} · ${t.goodFor(a.good.map((g) => goodWord(t, g)).join(', '))}'),
-        secondary: !usable
-            ? TextButton(onPressed: () => showKeys(context, w, only: a.id), child: Text(t.addKey))
-            : !chosen
-                ? null
-                : c.lead == a.id
-                    ? Chip(label: Text(t.lead))
-                    : TextButton(onPressed: () => w.setLead(c, a.id), child: Text(t.makeLead)),
+        // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
+        secondary: usable && !chosen
+            ? null
+            : ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 112),
+                child: !usable
+                    ? TextButton(onPressed: () => showKeys(context, w, only: a.id), child: Text(t.addKey, textAlign: TextAlign.center))
+                    : c.lead == a.id
+                        ? Text(t.lead, textAlign: TextAlign.center, style: TextStyle(color: Theme.of(context).colorScheme.primary, fontWeight: FontWeight.bold))
+                        : TextButton(onPressed: () => w.setLead(c, a.id), child: Text(t.makeLead, textAlign: TextAlign.center)),
+              ),
       ),
     );
   }
