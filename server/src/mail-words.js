@@ -1,5 +1,13 @@
 // Made by tools/make_languages.py. Change tools/languages instead.
 export const mailWords = {
+ "da": [
+  "Din CollabRater-kode",
+  "Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.",
+  "Login til CollabRater",
+  "Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.",
+  "Din CollabRater-konto er klar",
+  "Det er din tur. Åbn CollabRater, og log ind med denne e-mail."
+ ],
  "es": [
   "Tu código de CollabRater",
   "Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.",
@@ -7,6 +15,14 @@ export const mailWords = {
   "Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.",
   "Tu cuenta de CollabRater está lista",
   "Es tu turno. Abre CollabRater e inicia sesión con este correo."
+ ],
+ "fi": [
+  "CollabRater-koodisi",
+  "CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.",
+  "Kirjautuminen CollabRateriin",
+  "Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.",
+  "CollabRater-tilisi on valmis",
+  "On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella."
  ],
  "fr": [
   "Ton code CollabRater",
@@ -47,5 +63,13 @@ export const mailWords = {
   "Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.",
   "A tua conta CollabRater está pronta",
   "É a tua vez. Abre o CollabRater e inicia sessão com este e-mail."
+ ],
+ "sv": [
+  "Din CollabRater-kod",
+  "Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.",
+  "Inloggning i CollabRater",
+  "Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.",
+  "Ditt CollabRater-konto är klart",
+  "Det är din tur. Öppna CollabRater och logga in med den här e-postadressen."
  ]
 };

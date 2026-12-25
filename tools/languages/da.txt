@@ -1,0 +1,336 @@
+1|Testversion. De indbyggede AI’er giver øvesvar. AI’er med din egen nøgle er rigtige, og det firma kan opkræve betaling.
+2|Øvekode: {code}
+3|Sprog
+4|Samme som denne enhed
+5|Lyst eller mørkt
+6|Næsten klar. Vi samler dine AI’er.
+7|Prøv igen
+8|Tilbage
+9|Fortsæt
+10|CollabRater er ikke tilgængelig i dit land endnu.
+11|Dine AI’er arbejder sammen
+12|Opret en konto én gang, og brug den på alle enheder.
+13|Opret konto
+14|Jeg har allerede en konto
+15|Hvornår er du født?
+16|CollabRater er for voksne fra 18 år. Din fødselsdato gemmes ikke.
+17|Måned
+18|År
+19|Før du begynder
+20|Du må ikke bruge CollabRater til at true nogen eller til at planlægge eller forvolde skade. Vi tjekker chats af hensyn til sikkerheden. Hvis vi ser en alvorlig risiko, kan et menneske gennemgå beskederne, og vi kan melde dem til politiet eller en anden myndighed. CollabRater er ikke en alarmtjeneste og overvåger ikke alle chats. Hvis du eller en anden er i fare, så ring til det lokale alarmnummer.
+21|CollabRater er en tjenesteudbyder, ikke et AI-firma. Vi tager ikke betaling for AI-modellerne, og hvert AI-firma sætter sine egne grænser.
+22|Jeg accepterer
+23|Hvad er din e-mail?
+24|Vi sender dig en kode på 6 cifre. Der er ingen adgangskode.
+25|E-mail
+26|Send min kode
+27|Tjek din e-mail
+28|Indtast koden, vi sendte til {email}. Den virker i 10 minutter.
+29|Kode
+30|Log ind
+31|Brug en anden e-mail, eller send en ny kode
+32|Du er på listen
+33|Vi lukker et bestemt antal nye personer ind hver dag. Vi skriver til dig, når det er din tur.
+34|Vi skal tjekke din tilmelding
+35|Nogle oplysninger om dit land passede ikke. Et menneske gennemgår det.
+36|Din konto
+37|Logget ind som {email}
+38|Abonnement: gratis. 6 timer om ugen og 20 beskeder om dagen med de indbyggede AI’er, med annoncer.
+39|Abonnement: betalt. Ingen tidsgrænse, ingen grænse på 20 beskeder om dagen, ingen annoncer.
+40|Enheder, der er logget ind
+41|Denne enhed
+42|Log ud
+43|Log ud overalt
+44|Slet min konto
+45|Vil du slette din konto? Det kan ikke fortrydes.
+46|Annuller
+47|Din konto er slettet
+48|Et trin mere: Åbn den butik, du betalte i, og opsig abonnementet der, ellers kan den blive ved med at opkræve betaling.
+49|CollabRater er for voksne fra 18 år. Du kan ikke tilmelde dig lige nu.
+50|Tjek den måned og det år, du er født.
+51|Den e-mail ser ikke rigtig ud. Tjek den, og prøv igen.
+52|Koden er forkert eller udløbet. Prøv igen, eller send en ny.
+53|Vent {minutes} min., og prøv så igen.
+54|Vi kan ikke sende flere koder i dag. Prøv igen i morgen.
+55|CollabRater kan ikke nås. Tjek din internetforbindelse.
+56|Noget gik galt hos os. Prøv igen.
+57|Tryk her for testværktøjer.
+58|Godtag
+59|Annonce
+60|Tak. Vi ser på annoncen.
+61|Tilføj en fil
+62|Tilføj en fil, op til 10 MB
+63|Tilføj nøgle
+64|Tilføj din egen nøgle
+65|Føj til planen
+66|Avanceret
+67|AI-hold
+68|Sprog, AI’erne svarer på
+69|Godkend
+70|Godkendt. Det står i planen.
+71|Skift AI, når en løber tør
+72|Med det betalte abonnement tager en anden indbygget AI over. Appen fortæller dig hvilken.
+73|Automatisk
+74|Sikkerhedskopiér
+75|Vælg en adgangskode på mindst 8 tegn. En mistet adgangskode kan ikke gendannes. Dine AI-nøgler er ikke med i sikkerhedskopien.
+76|Store filer koster mere med din egen nøgle.
+77|Kontoen er spærret
+78|CollabRater er for voksne fra 18 år, og kontoen tilhører måske en yngre person. Hvis du er voksen, så bekræft via e-mail, og betal 50 cent én gang med kort for at åbne den igen. Hvis du er i fare, så ring til det lokale alarmnummer.
+79|Åbn min konto igen
+80|Du kan når som helst opsige i den butik, du betalte i. Du beholder det betalte abonnement måneden ud.
+81|Chat
+82|Denne chat: cirka {amount}
+83|Chatindstillinger
+84|Tjek påstandene
+85|Tjekker…
+86|Vælg dine AI’er
+87|Vælg en opgave
+88|Luk
+89|Kodegennemgang
+90|Saml til ét svar
+91|Samlet svar
+92|Kopieret
+93|Kopiér
+94|Skøn før skat, ud fra priser tjekket 24. december 2026. AI-firmaets egen regning er den, der gælder.
+95|Denne måned: cirka {amount}
+96|Kreativitet (nogle modeller ignorerer eller afviser det)
+97|Du betyder noget, og du behøver ikke gå igennem det her alene. {name}: {number}. Ved umiddelbar fare: ring {emergency}.
+98|Du betyder noget, og du behøver ikke gå igennem det her alene. Find en hjælpelinje i dit land herunder. Ved umiddelbar fare: ring til det lokale alarmnummer.
+99|Dit gemte arbejde kunne ikke åbnes, så du starter forfra. Den gamle fil er lagt til side og ikke slettet.
+100|Mørkt
+101|Slet
+102|Slet alle chats
+103|Vil du slette denne chat? Det kan ikke fortrydes.
+104|Vil du slette alle chats på denne enhed? Det kan ikke fortrydes.
+105|Vil du slette dette dokument? Det kan ikke fortrydes.
+106|Vil du slette projektet og dets filer? Chats og dokumenter bliver.
+107|Samtaleindstillinger
+108|Dokumentindstillinger
+109|Afspil en lyd, når et svar er færdigt
+110|At betale i dag: $0. Intet kort nødvendigt.
+111|At betale i dag: {price} plus eventuel skat. Fornyes hver måned til samme pris, indtil du opsiger. Butikken viser det præcise beløb, før du betaler.
+112|Rediger
+113|Editor
+114|Hvis nogen er i fare, så ring {number}.
+115|Hvis nogen er i fare, så ring til det lokale alarmnummer.
+116|Hurtigt
+117|Computeren har færre end tre stemmer, så AI’erne deler måske én med forskellig tonehøjde. Du kan tilføje stemmer i Windows-indstillingerne under Tid og sprog, Tale.
+118|Filen kunne ikke læses. Den kan være beskadiget eller låst.
+119|Filen er større end grænsen på 10 MB.
+120|CollabRater kan ikke læse den slags fil.
+121|Filer
+122|Advarsler og grænser
+123|Gratis
+124|Det, du får gratis
+125|6 timer om ugen
+126|Begrænsede gratis AI’er
+127|Indbygget, uden nøgle eller kort. De kan være brugt op for dagen.
+128|20 beskeder om dagen
+129|Fra denne computer
+130|programmering
+131|God til: {what}
+132|almindelig brug
+133|sprog
+134|matematik
+135|research
+136|skrivning
+137|Grov
+138|Hør hele chatten
+139|Høj
+140|Du har brugt ugens 6 gratis timer. De starter igen {day}. Dine chats og planer kan stadig læses.
+141|Ignorer
+142|Forbedr min tekst
+143|Skrivehjælpen kræver en AI. Tilføj din egen nøgle for at bruge den. Selve editoren virker uden.
+144|Faste instruktioner til alle chats
+145|{name} arbejder på det
+146|Lås mine nøgler med en adgangskode
+147|Du indtaster den én gang, hver gang du åbner appen. En mistet adgangskode kan ikke gendannes, men du kan tilføje nøglerne igen.
+148|Du betaler AI-firmaet direkte for det, du bruger på din nøgle. CollabRater dækker eller styrer ikke de udgifter.
+149|1. Åbn firmaets nøgleside, og log ind der.\n2. Lav en ny nøgle, og kopiér den.\n3. Indsæt den herunder.\nEt abonnement som ChatGPT Plus indeholder ikke en nøgle.
+150|Nøglen virker og er gemt.
+151|Med en nøgle bruger CollabRater din egen konto hos et AI-firma. Den forbliver låst på denne enhed og sendes aldrig til CollabRater.
+152|Nøgler og udgifter
+153|Skjul bandeord
+154|Stor
+155|Ledende AI
+156|{messages} af 20 beskeder tilbage i dag, {hours} t {minutes} min tilbage i denne uge
+157|Lyst
+158|Lyt
+159|ChatGPT, Claude, Gemini og Perplexity kræver din egen nøgle.
+160|{price} om måneden: ingen tidsgrænse, ingen grænse på 20 beskeder om dagen, ingen annoncer. AI’erne er separate.
+161|Ingen nøgle endnu? Start med de begrænsede gratis AI’er.
+162|Langt
+163|Udseende
+164|Lav
+165|Peg på tekst, der kan virke maskinskrevet
+166|Det er et forslag, og den slags tjek tager ofte fejl.
+167|Gør til ledende
+168|Længste svar, i tokens
+169|Mellem
+170|Du har brugt dagens 20 beskeder med de begrænsede gratis AI’er. Det er CollabRaters egen grænse, og den nulstilles ved midnat. Du kan fortsætte med din egen nøgle.
+171|Mild
+172|Model
+173|Hvad måneden har kostet
+174|Flyt til et projekt
+175|Sådan skriver jeg
+176|Ny chat
+177|Nyt dokument
+178|Nyt projekt
+179|Ingen grænse på 20 beskeder om dagen
+180|Intet projekt
+181|Ingen tidsgrænse
+182|Computeren har ingen stemmer, som appen kan bruge.
+183|Ingen
+184|Normal
+185|Intet at rette.
+186|Åbn nøglesiden hos {company}
+187|Betalte AI’er, med din egen nøgle
+188|Du betaler AI-firmaet direkte.
+189|Betalt abonnement: ingen tidsgrænse
+190|Brug mindst 8 tegn.
+191|Indsæt din nøgle
+192|CollabRater giver dine AI’er ét fælles rum at arbejde i. De ser hinandens svar, en ledende AI taler for gruppen, og de ændringer, du godkender, kommer i én fælles plan.
+193|Vælg op til tre, i enhver blanding. Enhver af dem kan være den ledende AI, som svarer for gruppen.
+194|Vælg et abonnement for at se, hvad du ville betale i dag.
+195|Føj til planen
+196|Én plan for denne chat. AI’erne kan foreslå ændringer, og intet kommer med, før du godkender det.
+197|Ændr punkt {n}
+198|Planen er tom.
+199|Fjern punkt {n}
+200|Abonnementer
+201|Øvelse: du har gratisabonnementet.
+202|Øvelse: du har det betalte abonnement. Intet er opkrævet.
+203|Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaernes grænser og gebyrer gælder stadig.
+204|{price} om måneden
+205|Vi har ingen pris for denne model, så dens udgift tælles ikke med her.
+206|Privatliv og data
+207|Chats, dokumenter og nøgler forbliver låst på denne enhed. Beskeder til en indbygget AI går gennem vores tjeneste og gemmes ikke. Hver AI, du bruger, modtager chatten og følger sin egen privatlivspolitik.
+208|{ai} melder, at din konto der ikke har flere midler. Sæt flere ind på deres hjemmeside.
+209|{ai} afviste det. Grænsen er firmaets, ikke CollabRaters. Du kan prøve en anden AI.
+210|{ai} kan ikke læse filen.
+211|{ai} godtog ikke nøglen. Tjek den, eller lav en ny.
+212|Grænsen er sat af {ai}, ikke af CollabRater. Prøv igen senere, eller brug en anden AI.
+213|{ai} er ikke tilgængelig i denne version endnu. Du kan bruge din egen nøgle.
+214|{ai} kan ikke nås. Tjek din internetforbindelse. De andre fortsætter.
+215|{ai} kunne ikke svare denne gang. De andre fortsætter.
+216|Projekter
+217|Hold chats, dokumenter og filer til én opgave samlet.
+218|Læs svar op automatisk
+219|Realistisk
+220|Afvis
+221|Afvist. Det står ikke i planen.
+222|Fjern
+223|Fjern annoncer
+224|Fjern denne nøgle
+225|Stop med at låse mine nøgler
+226|Omdøb
+227|Svarenes længde
+228|Anmeld en konto
+229|Anmeld annoncen
+230|Hvis du tror, at en konto tilhører en person under 18, så indtast dens e-mail. Et menneske gennemgår hver anmeldelse.
+231|Øvelse: intet blev sendt.
+232|Tak. Et menneske gennemgår det.
+233|Gendan
+234|Det kunne ikke åbnes. Tjek adgangskoden og filen. Intet blev ændret.
+235|Indtast sikkerhedskopiens adgangskode. Intet på denne enhed fjernes.
+236|Hentet tilbage: {count}
+237|Gennemgå koden
+238|Ekstra runder mellem AI’erne
+239|0 · Den ledende AI svarer
+240|Annoncer
+241|Brug dine egne AI-nøgler
+242|Begrænsede gratis AI’er
+243|Op til tre AI’er i én chat
+244|Aktiv chattid
+245|Sikkerhed
+246|Sikkerhedstjekket blev ikke færdigt, så intet blev sendt. Prøv igen.
+247|Samme som jeg skriver på
+248|Eksempel på annonce · din lokale cykelhandler
+249|Gem
+250|Filen blev ikke gemt.
+251|Gem som PDF
+252|Gem som Word
+253|Gemt
+254|Gemt nøgle: {key}
+255|Søg i chats
+256|Send
+257|Send til chatten
+258|Indstillinger
+259|Fælles plan
+260|Kort
+261|Genveje: Ctrl+N ny chat, Ctrl+F søg, Enter send, Shift+Enter ny linje, Esc stop.
+262|Langsomt
+263|Indtal din besked
+264|Oplæsningshastighed
+265|Dine egne nøgler har kostet cirka {amount} denne måned.
+266|Begynd at skrive
+267|Stop
+268|Stop stemmerne
+269|Det blev ikke sendt. CollabRater må ikke bruges til at true nogen eller til at planlægge eller forvolde skade. Hvis du skriver en historie, kan du bede om scenen uden rigtige instruktioner.
+270|Det blev ikke sendt, fordi det bryder vores regel mod had. Udelad den del. Hvis det bliver ved, kan kontoen blive suspenderet. Skriv til os, hvis du mener, det er en fejl.
+271|Betaling er ikke åben endnu. Der er ikke opkrævet noget.
+272|Foreslå en ledende AI til:
+273|{name} er nu den ledende AI. Du kan ændre det.
+274|{old} nåede sin grænse, så {next} tog over. Chatten går nu til {next}.
+275|Midlertidig
+276|Midlertidig chat
+277|Chatten gemmes ikke. Den er væk, når du lukker appen.
+278|Lad den ledende AI ramme sin grænse
+279|Test og gem
+280|Brug ugens timer op
+281|Brug dagens beskeder op
+282|{name} vil nu sige, at grænsen er nået.
+283|Hvor brugeren er
+284|Nulstil alle grænser
+285|Testværktøjer
+286|De findes kun i testversionen. Her ser du det, kunderne vil se.
+287|Send en af disse beskeder for at prøve sikkerhedsskærmene: test crisis, test hate, test threat, test under 18.
+288|Tester…
+289|Tekststørrelse i chatten
+290|Til editoren
+291|Til alle
+292|Til {name}
+293|Selv med et ubegrænset abonnement hos et AI-firma kan firmaet begrænse, forsinke eller blokere beskeder. Hvis dine beskeder eller svar ikke kommer igennem på grund af AI-firmaets tjeneste, er CollabRater ikke ansvarlig.
+294|Lås op
+295|Indtast adgangskoden til dine nøgler
+296|Uden titel
+297|Brug mikrofonen på dit tastatur. Dine ord kommer i beskedfeltet.
+298|Meget stor
+299|Se abonnementer
+300|Vold i historier
+301|Dine ord, som editoren lader være
+302|Stemme
+303|Windows laver din stemme om til tekst og kan sende den til Microsoft for at gøre det. CollabRater optager den aldrig. Intet sendes til AI’erne, før du vælger Send.
+304|Venter på din godkendelse
+305|Advar mig ved
+306|Vagthund
+307|Leder efter tvivlsomme påstande. Advarsler er ikke beviser, og hvert tjek bruger ekstra beskeder.
+308|Websøgning slået til i nye chats
+309|Websøgning
+310|Til AI’er med din egen nøgle. Det kan koste ekstra.
+311|Hvad skal de arbejde på?
+312|Hvad den arbejder på (valgfrit)
+313|Teksteditor
+314|Adgangskoden virkede ikke.
+315|Ja
+316|Dig
+317|Du bestemmer for hvert enkelt.
+318|Dine chats
+319|Din besked
+320|Svaret blev fjernet, fordi det bryder vores sikkerhedsregler. De andre fortsætter.
+321|Gemini Flash er gratis, fordi Google må bruge dine beskeder til at forbedre sine produkter, og folk dér kan læse dem. Send ikke noget privat.
+322|Lad os skabe noget sammen
+323|Starter CollabRater… {seconds} s
+324|Din e-mail er bekræftet. Hvis du er voksen, så betal 50 cent én gang med kort. Kom så tilbage, og tryk på knappen igen.
+325|Kontoen blev spærret af et menneske, så et menneske skal se på den.
+326|E-mailen kunne ikke sendes. Prøv igen om et minut.
+327|De begrænsede gratis AI’er har nået en grænse sat af de firmaer, der driver dem. Prøv igen senere, eller brug din egen nøgle.
+328|De begrænsede gratis AI’er er ikke åbne endnu. Du kan bruge din egen nøgle.
+329|Du har brugt alt det, du får gratis, for nu. Du kan bruge din egen nøgle eller se abonnementerne.
+330|Skrifttype til dokumenter
+1001|Din CollabRater-kode
+1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
+1003|Login til CollabRater
+1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
+1005|Din CollabRater-konto er klar
+1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
