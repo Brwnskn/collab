@@ -26,7 +26,7 @@ void main() {
 
     await tester.enterText(find.byKey(const Key('message')), 'Plan a sale for a bike shop');
     await press(tester, find.byKey(const Key('send')));
-    await waitFor(tester, find.textContaining('has no source'));
+    await waitFor(tester, find.textContaining('with no source'));
     await waitFor(tester, find.byKey(const Key('send')));
     await press(tester, find.text('Approve'));
     await picture(tester, '2-chat');
@@ -35,7 +35,8 @@ void main() {
     await waitFor(tester, find.text('1. Decide what finished looks like'));
     await picture(tester, '3-plan');
     await closePanel(tester);
-    await press(tester, find.byKey(const Key('settings')));
+    if (find.byKey(const Key('settings')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+    await press(tester, find.text('Settings'));
     await picture(tester, '4-settings');
     await closePanel(tester);
     await press(tester, find.text('Remove ads'));

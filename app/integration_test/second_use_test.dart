@@ -10,7 +10,7 @@ void main() {
   testWidgets('after closing, the app remembers the person and their work', (tester) async {
     await app.main();
     await press(tester, find.text('Plan a sale for a bike shop'));
-    await waitFor(tester, find.textContaining('has no source'));
+    await waitFor(tester, find.textContaining('with no source'));
     await press(tester, find.byKey(const Key('plan')));
     await waitFor(tester, find.text('1. Decide what finished looks like'));
     await closePanel(tester);
