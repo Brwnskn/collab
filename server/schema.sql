@@ -1,0 +1,51 @@
+-- What the server stores about people. Keep this list short.
+-- No birth dates, passwords, chat text or card numbers belong here.
+CREATE TABLE IF NOT EXISTS accounts (
+  id TEXT PRIMARY KEY,
+  email TEXT NOT NULL UNIQUE,
+  adult INTEGER NOT NULL CHECK (adult = 1),
+  status TEXT NOT NULL CHECK (status IN ('active', 'waiting', 'review')),
+  notice_version TEXT NOT NULL,
+  language TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS accounts_waiting ON accounts (status, created_at);
+
+CREATE TABLE IF NOT EXISTS sessions (
+  id TEXT PRIMARY KEY,
+  token_hash TEXT NOT NULL UNIQUE,
+  account_id TEXT NOT NULL,
+  device_name TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS sessions_account ON sessions (account_id);
+
+-- One live code per email. Codes are stored scrambled, never as typed.
+CREATE TABLE IF NOT EXISTS codes (
+  email TEXT PRIMARY KEY,
+  code_hash TEXT NOT NULL,
+  attempts INTEGER NOT NULL DEFAULT 0,
+  expires_at INTEGER NOT NULL,
+  signup TEXT
+);
+
+-- Short-lived counters. Keys are scrambled, so they hold no email or address.
+CREATE TABLE IF NOT EXISTS counters (
+  key TEXT PRIMARY KEY,
+  n INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+
+-- One row per subscription, whichever store or website sold it. No card details, ever.
+CREATE TABLE IF NOT EXISTS subscriptions (
+  source TEXT NOT NULL,
+  external_id TEXT NOT NULL,
+  account_id TEXT NOT NULL,
+  customer_id TEXT,
+  status TEXT NOT NULL CHECK (status IN ('active', 'problem', 'ended')),
+  renews INTEGER NOT NULL,
+  paid_until INTEGER NOT NULL,
+  PRIMARY KEY (source, external_id)
+);
+CREATE INDEX IF NOT EXISTS subscriptions_account ON subscriptions (account_id, paid_until);

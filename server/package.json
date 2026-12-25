@@ -1,0 +1,10 @@
+{
+  "name": "collabrater-server",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/local.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,21 @@
+name = "collabrater-server"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Every half hour: clean up, and let people in from the waiting list.
+[triggers]
+crons = ["*/30 * * * *"]
+
+# The website. Its pages come from the public folder, and /v1 goes to the server.
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "collabrater"
+database_id = "FILL_IN_AFTER_CREATING_THE_DATABASE"
+
+[vars]
+ALLOWED_COUNTRIES = "US"
+NEW_ACCOUNTS_PER_DAY = "200"
+EMAILS_PER_DAY = "95"

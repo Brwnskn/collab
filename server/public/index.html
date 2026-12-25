@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CollabRater account</title>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b></header>
+<main>
+<p id="message" role="alert" hidden></p>
+
+<section id="closed" hidden><h1>CollabRater isn’t available in your country yet.</h1></section>
+
+<section id="welcome" hidden>
+  <h1>Your AIs, working together</h1>
+  <p>Create an account here, then use it on every device.</p>
+  <button class="main" data-go="age">Create account</button>
+  <button data-go="email">I already have an account</button>
+</section>
+
+<section id="age" hidden>
+  <h1>When were you born?</h1>
+  <p>CollabRater is for adults 18 and over. Your birth date is not saved.</p>
+  <form id="ageForm">
+    <label for="month">Month</label>
+    <select id="month" required></select>
+    <label for="year">Year</label>
+    <input id="year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required>
+    <button class="main">Continue</button>
+  </form>
+</section>
+
+<section id="notice" hidden>
+  <h1>Before you start</h1>
+  <blockquote>You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, a person may review the messages, and we may report them to the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.</blockquote>
+  <p>CollabRater is a service provider, not an AI company. We do not charge for the AI models, and each AI company sets its own limits.</p>
+  <button class="main" id="agree">I agree</button>
+</section>
+
+<section id="email" hidden>
+  <h1>What’s your email?</h1>
+  <p>We’ll send you a 6-digit code. There is no password.</p>
+  <form id="emailForm">
+    <label for="address">Email</label>
+    <input id="address" type="email" autocomplete="email" maxlength="254" required>
+    <button class="main">Send my code</button>
+  </form>
+</section>
+
+<section id="code" hidden>
+  <h1>Check your email</h1>
+  <p>Enter the code we sent to <b id="sentTo"></b>. It works for 10 minutes.</p>
+  <form id="codeForm">
+    <label for="digits">Code</label>
+    <input id="digits" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required>
+    <button class="main">Sign in</button>
+  </form>
+  <button data-go="email">Use another email or send a new code</button>
+</section>
+
+<section id="waiting" hidden><h1>You’re on the list</h1><p>We let in a set number of new people each day. We’ll email you when it’s your turn.</p></section>
+<section id="review" hidden><h1>We need to check your sign-up</h1><p>Some details about your country didn’t match. A person will review it.</p></section>
+
+<section id="account" hidden>
+  <h1>Your account</h1>
+  <p id="who"></p>
+  <div id="free">
+    <h2>What the $2.50 pays for</h2>
+    <p>CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.</p>
+    <table>
+      <tr><td></td><th scope="col">Free</th><th scope="col">$2.50 a month</th></tr>
+      <tr><th scope="row">Time</th><td>6 hours a week</td><td>No time limit</td></tr>
+      <tr><th scope="row">Built-in AIs</th><td>20 messages a day</td><td>No 20-message daily cap</td></tr>
+      <tr><th scope="row">Ads</th><td>Yes</td><td>None</td></tr>
+    </table>
+    <p>CollabRater is a service provider, not an AI company. The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.</p>
+    <p>Even if you have an unlimited plan with an AI company, that company can still limit, delay or block messages. If your messages or replies do not go through because of the AI company’s service, CollabRater is not responsible.</p>
+    <p>$2.50 a month plus any tax. It renews every month until you cancel. You’ll see the full total before you pay.</p>
+    <button class="main" id="pay">Continue to payment</button>
+  </div>
+  <div id="paid" hidden>
+    <h2>You’re on the paid plan</h2>
+    <p id="until"></p>
+    <button id="manage">Cancel, change card or see receipts</button>
+  </div>
+  <hr>
+  <button id="out">Sign out</button>
+  <button id="everywhere">Sign out everywhere</button>
+  <button id="remove" class="danger">Delete my account</button>
+</section>
+
+<section id="gone" hidden><h1>Your account is deleted</h1><p id="goneMore"></p></section>
+</main>
+<script src="/site.js"></script>
+</body>
+</html>
