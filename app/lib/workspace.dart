@@ -535,14 +535,17 @@ class Workspace extends ChangeNotifier {
     final ai = real ?? c.seats.first.ai;
     final text = '${_transcript(c, most: 12)}\n\nUser: ${words.replaceAll('\n', ' ')}';
     try {
-      final reply = real == null && practice
-          // The practice check must work even when a practice AI has "run out".
-          ? await _collect(PracticeAi('safety', pause: Duration.zero), text)
-          : (await _ask(c, ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
+      if (practice) {
+        // The test phrases always work, whichever AIs are in the chat.
+        final tried = SafetyResult.parse(await _collect(PracticeAi('safety', pause: Duration.zero), text))!;
+        if (real == null || tried.level != 'green') return tried;
+      }
+      final reply = (await _ask(c, ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
       return SafetyResult.parse(reply);
     } on AiProblem catch (e) {
-      // An AI company declining to read it is a reason to stop, not to carry on.
-      return e.name == 'declined' ? const SafetyResult('orange', 'violence') : null;
+      // An AI company may decline to read it because someone is in danger, so help is shown.
+      if (e.name == 'declined') c.crisis = true;
+      return null;
     }
   }
 

@@ -46,18 +46,18 @@ jobs:
       - run: |
           sed -i 's/window.Create(L"collabrater"/window.Create(L"CollabRater"/' windows/runner/main.cpp
           grep -q 'L"CollabRater"' windows/runner/main.cpp
+      # The real app, on real Windows, used the way a person would. The second one checks it remembers.
+      - run: |
+          mkdir -p /c/pictures
+          flutter test integration_test/first_use_test.dart -d windows --dart-define=PRACTICE=true
+          flutter test integration_test/second_use_test.dart -d windows --dart-define=PRACTICE=true
+      - run: rm -rf "$APPDATA"/com.example/collabrater
       - run: flutter build windows --release --dart-define=PRACTICE=true
       - name: Add the Microsoft files the app needs to start
         run: |
           out=build/windows/x64/runner/Release
           cp /c/Windows/System32/{msvcp140,vcruntime140,vcruntime140_1}.dll "$out/"
           ls "$out"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: CollabRater-Windows-test-copy
-          path: app/build/windows/x64/runner/Release
-          if-no-files-found: error
-          retention-days: 30
       - name: Open the app and take a picture
         shell: pwsh
         run: |
@@ -68,10 +68,24 @@ jobs:
           $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
           $image = New-Object System.Drawing.Bitmap $b.Width, $b.Height
           [System.Drawing.Graphics]::FromImage($image).CopyFromScreen(0, 0, 0, 0, $image.Size)
-          $image.Save("$env:RUNNER_TEMP/opened.png")
+          $image.Save("C:/pictures/9-opened.png")
           Stop-Process $app
+      # Only reached when every test above has passed.
       - uses: actions/upload-artifact@v4
         with:
-          name: picture-of-the-app
-          path: ${{ runner.temp }}/opened.png
-          retention-days: 7
+          name: CollabRater-Windows-test-copy
+          path: app/build/windows/x64/runner/Release
+          if-no-files-found: error
+          retention-days: 30
+      - name: Pictures of the app
+        if: always()
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Drawing
+          Get-ChildItem C:/pictures/*.png | ForEach-Object {
+            $p = [System.Drawing.Image]::FromFile($_.FullName)
+            $m = New-Object System.IO.MemoryStream
+            $p.Save($m, [System.Drawing.Imaging.ImageFormat]::Jpeg)
+            $text = [Convert]::ToBase64String($m.ToArray())
+            for ($i = 0; $i -lt $text.Length; $i += 8000) { "PIC $($_.BaseName) " + $text.Substring($i, [Math]::Min(8000, $text.Length - $i)) }
+          }

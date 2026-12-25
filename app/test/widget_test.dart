@@ -195,6 +195,7 @@ void main() {
       final m = w.current!.messages;
       expect(m[1].problem, 'limit');
       expect(m.any((x) => x.who == 'gemini-flash' && x.text.isNotEmpty), isTrue);
+      PracticeAi.usedUp.clear();
       final slow = Workspace(Vault(null, MemoryStore()), practice: true, practicePause: const Duration(milliseconds: 5));
       await slow.open();
       addTearDown(slow.dispose);

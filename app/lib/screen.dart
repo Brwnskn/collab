@@ -605,11 +605,16 @@ class _MainScreenState extends State<MainScreen> {
             Row(children: [
               CircleAvatar(radius: 16, backgroundColor: seatColor(context, i), child: Text(aiById(seat.ai).name[0], style: TextStyle(color: Theme.of(context).colorScheme.surface, fontWeight: FontWeight.bold))),
               const SizedBox(width: 10),
-              Expanded(child: Text(aiById(seat.ai).name, style: const TextStyle(fontWeight: FontWeight.bold))),
-              if (seat.ai == c.lead)
-                Text(t.lead, style: TextStyle(color: Theme.of(context).colorScheme.primary, fontWeight: FontWeight.bold))
-              else
-                TextButton(key: Key('lead-${seat.ai}'), onPressed: w.busy ? null : () => w.setLead(c, seat.ai), child: Text(t.makeLead)),
+              // The button moves under the name when a language needs more room.
+              Expanded(
+                child: Wrap(alignment: WrapAlignment.spaceBetween, crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [
+                  Text(aiById(seat.ai).name, style: const TextStyle(fontWeight: FontWeight.bold)),
+                  if (seat.ai == c.lead)
+                    Text(t.lead, style: TextStyle(color: Theme.of(context).colorScheme.primary, fontWeight: FontWeight.bold))
+                  else
+                    TextButton(key: Key('lead-${seat.ai}'), onPressed: w.busy ? null : () => w.setLead(c, seat.ai), child: Text(t.makeLead)),
+                ]),
+              ),
             ]),
             Text(t.goodFor(aiById(seat.ai).good.map((g) => goodWord(t, g)).join(', ')), style: soft(context)),
             TextFormField(
