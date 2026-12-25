@@ -4,7 +4,8 @@ CREATE TABLE IF NOT EXISTS accounts (
   id TEXT PRIMARY KEY,
   email TEXT NOT NULL UNIQUE,
   adult INTEGER NOT NULL CHECK (adult = 1),
-  status TEXT NOT NULL CHECK (status IN ('active', 'waiting', 'review')),
+  status TEXT NOT NULL CHECK (status IN ('active', 'waiting', 'review', 'blocked')),
+  block_reason TEXT CHECK (block_reason IN ('age', 'owner')),
   notice_version TEXT NOT NULL,
   language TEXT NOT NULL,
   created_at INTEGER NOT NULL
@@ -49,3 +50,60 @@ CREATE TABLE IF NOT EXISTS subscriptions (
   PRIMARY KEY (source, external_id)
 );
 CREATE INDEX IF NOT EXISTS subscriptions_account ON subscriptions (account_id, paid_until);
+
+-- How much of the free plan each account has used. One row each, no history.
+CREATE TABLE IF NOT EXISTS usage (
+  account_id TEXT PRIMARY KEY,
+  day TEXT NOT NULL,
+  messages INTEGER NOT NULL,
+  week TEXT NOT NULL,
+  ms INTEGER NOT NULL,
+  last_active INTEGER NOT NULL
+);
+
+-- Short-lived passes: one per message to the built-in AIs, and one per account being unblocked.
+CREATE TABLE IF NOT EXISTS turns (
+  id TEXT PRIMARY KEY,
+  account_id TEXT NOT NULL,
+  calls INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS turns_account ON turns (account_id);
+
+-- Totals per AI per day, for the dashboard. Nothing about who used it.
+CREATE TABLE IF NOT EXISTS ai_days (
+  day TEXT NOT NULL,
+  ai TEXT NOT NULL,
+  calls INTEGER NOT NULL,
+  in_tokens INTEGER NOT NULL,
+  out_tokens INTEGER NOT NULL,
+  PRIMARY KEY (day, ai)
+);
+
+-- "I think this account belongs to someone under 18." One per person per account.
+CREATE TABLE IF NOT EXISTS reports (
+  id TEXT PRIMARY KEY,
+  account_id TEXT NOT NULL,
+  reporter_id TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  closed_at INTEGER,
+  UNIQUE (account_id, reporter_id)
+);
+
+-- Red alerts: the kind of danger and the account. Never what was said.
+CREATE TABLE IF NOT EXISTS alerts (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,
+  account_id TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  closed_at INTEGER
+);
+
+-- Who did what on the private dashboard.
+CREATE TABLE IF NOT EXISTS owner_log (
+  id TEXT PRIMARY KEY,
+  at INTEGER NOT NULL,
+  who TEXT NOT NULL,
+  action TEXT NOT NULL,
+  target TEXT NOT NULL
+);

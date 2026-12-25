@@ -3,8 +3,9 @@ main = "src/worker.js"
 compatibility_date = "2026-12-01"
 
 # Every half hour: clean up, and let people in from the waiting list.
+# Every day at 08:17 UTC: back up the account records.
 [triggers]
-crons = ["*/30 * * * *"]
+crons = ["*/30 * * * *", "17 8 * * *"]
 
 # The website. Its pages come from the public folder, and /v1 goes to the server.
 [assets]
@@ -15,7 +16,21 @@ binding = "DB"
 database_name = "collabrater"
 database_id = "FILL_IN_AFTER_CREATING_THE_DATABASE"
 
+# Cloudflare's own AIs. The free plan includes a daily amount, then stops until the next day. It sends no bill.
+[ai]
+binding = "AI"
+
+# Holds the locked daily backups. Free, with no card.
+[[kv_namespaces]]
+binding = "BACKUPS"
+id = "FILL_IN_AFTER_CREATING_THE_STORAGE"
+
 [vars]
 ALLOWED_COUNTRIES = "US"
 NEW_ACCOUNTS_PER_DAY = "200"
 EMAILS_PER_DAY = "95"
+# Your email, so you can open the private dashboard at /owner. Add a backup person after a comma.
+OWNER_EMAILS = ""
+SITE_URL = ""
+# Leave out to use the built-in list: India $1.50, South America $1, everywhere else $2.50.
+# COUNTRY_PRICES = "IN=1.50,BR=1.00"

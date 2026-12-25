@@ -3,6 +3,8 @@ import { isAdult, validBirth } from './age.js';
 import { checkCountry } from './country.js';
 import { textsFor, pickLanguage } from './texts.js';
 import { subscriptionIn } from './stripe.js';
+import { AiProblem, builtIn, houseRules, judge, regionOf } from './relay.js';
+import { priceFor } from './config.js';
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -47,7 +49,11 @@ function cleanDevice(value) {
 // stripe is missing until the Stripe account is connected.
 // stores holds one checker per app store: async (proof) => { externalId, status, renews, paidUntil }.
 // A checker must ask the store itself. The app's word that something was paid is never enough.
-export function createApp({ db, config, sendEmail, place, stripe = null, stores = {}, clock = Date.now }) {
+// ais holds the built-in AIs that are set up. backups is missing until its storage is connected.
+// cardCheck takes the 50-cent charge that unblocks an account: { start({ id, email }) => url, paid(id) => true or false }.
+export function createApp({
+  db, config, sendEmail, place, stripe = null, stores = {}, ais = {}, backups = null, cardCheck = null, clock = Date.now,
+}) {
   const all = async (sql, ...args) => (await db.prepare(sql).bind(...args).all()).results;
   const one = async (sql, ...args) => (await all(sql, ...args))[0];
 
@@ -186,7 +192,7 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
       if (!row.signup) throw new Refusal(401, 'bad_code');
       const signup = JSON.parse(row.signup);
       let status = 'review';
-      if (signup.country === 'ok') {
+      if (signup.country === 'ok' || config.ownerEmails.includes(email)) {
         const { n } = await count(`accounts:${day()}`, 2 * DAY);
         const queue = await one("SELECT 1 AS yes FROM accounts WHERE status = 'waiting' LIMIT 1");
         status = n > config.newAccountsPerDay || queue ? 'waiting' : 'active';
@@ -196,6 +202,8 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
         `INSERT INTO accounts (id, email, adult, status, notice_version, language, created_at)
          VALUES (?, ?, 1, ?, ?, ?, ?)`, account.id, email, status, signup.notice, signup.language, clock());
     }
+    // Signing in by code is the email half of unblocking. The ticket lets them pay the 50 cents next.
+    if (account.status === 'blocked') return { status: 'blocked', ticket: await openTicket(account.id) };
     if (account.status !== 'active') return { status: account.status };
     return { status: 'active', token: await openSession(account.id, deviceName) };
   }
@@ -203,7 +211,7 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
   async function signedIn(request) {
     const token = /^Bearer ([0-9a-f]{64})$/.exec(request.headers.get('authorization') ?? '')?.[1];
     const session = token && await one(
-      `SELECT s.id, s.account_id, a.email FROM sessions s JOIN accounts a ON a.id = s.account_id
+      `SELECT s.id, s.account_id, s.created_at, a.email FROM sessions s JOIN accounts a ON a.id = s.account_id
        WHERE s.token_hash = ? AND s.expires_at > ? AND a.status = 'active'`, await sha256(token), clock());
     if (!session) throw new Refusal(401, 'signed_out');
     return session;
@@ -307,13 +315,327 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
     const stillCharging = (await all(
       "SELECT source FROM subscriptions WHERE account_id = ? AND source != 'stripe' AND renews = 1 AND paid_until > ?",
       me.account_id, clock())).map((r) => r.source);
+    if (backups) await backups.forget(me.account_id);
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM codes WHERE email = ?').bind(me.email),
       db.prepare('DELETE FROM subscriptions WHERE account_id = ?').bind(me.account_id),
+      db.prepare('DELETE FROM usage WHERE account_id = ?').bind(me.account_id),
+      db.prepare('DELETE FROM turns WHERE account_id = ?').bind(me.account_id),
+      db.prepare('DELETE FROM reports WHERE account_id = ?1 OR reporter_id = ?1').bind(me.account_id),
+      db.prepare('DELETE FROM alerts WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM accounts WHERE id = ?').bind(me.account_id),
     ]);
     return { done: true, cancelInStore: stillCharging };
+  }
+
+  // --- Free limits. The server's count is the one that decides. ---
+
+  const calendar = (offset) => {
+    // The user's own midnight. The day can only move forward, so changing the clock wins nothing.
+    const minutes = Math.min(840, Math.max(-720, Math.trunc(Number(offset)) || 0));
+    const local = new Date(clock() + minutes * MINUTE);
+    const monday = new Date(local.getTime() - ((local.getUTCDay() + 6) % 7) * DAY);
+    return [local.toISOString().slice(0, 10), monday.toISOString().slice(0, 10)];
+  };
+
+  const viewOf = (row) => ({
+    day: row.day, week: row.week, messages: row.messages, seconds: Math.floor(row.ms / 1000),
+    messagesPerDay: config.freeMessagesPerDay, secondsPerWeek: config.freeSecondsPerWeek,
+  });
+  async function usageOf(accountId, offset) {
+    const [today, week] = calendar(offset);
+    const row = await one('SELECT * FROM usage WHERE account_id = ?', accountId);
+    return viewOf({
+      day: today, week, messages: row && row.day >= today ? row.messages : 0, ms: row && row.week >= week ? row.ms : 0,
+    });
+  }
+
+  // Adds the time since the last sign of life. More than 5 quiet minutes is a pause and does not count.
+  async function beat(accountId, offset) {
+    const [today, week] = calendar(offset);
+    const now = clock();
+    return one(
+      `INSERT INTO usage (account_id, day, messages, week, ms, last_active) VALUES (?1, ?2, 0, ?3, 0, ?4)
+       ON CONFLICT (account_id) DO UPDATE SET
+         messages = CASE WHEN day < ?2 THEN 0 ELSE messages END, day = max(day, ?2),
+         ms = CASE WHEN week < ?3 THEN 0 ELSE ms END
+            + CASE WHEN ?4 - last_active BETWEEN 0 AND ?5 THEN ?4 - last_active ELSE 0 END,
+         week = max(week, ?3), last_active = max(last_active, ?4)
+       RETURNING *`, accountId, today, week, now, 5 * MINUTE);
+  }
+
+  async function active(request) {
+    const me = await signedIn(request);
+    const { offset } = await readBody(request);
+    await limit(`active:${me.account_id}`, 240, HOUR);
+    if (await paidRow(me.account_id)) return usageOf(me.account_id, offset);
+    return viewOf(await beat(me.account_id, offset));
+  }
+
+  // --- The built-in AIs ---
+
+  const cleanText = (value, most) => {
+    if (typeof value !== 'string' || !value.trim()) throw new Refusal(400, 'bad_request');
+    if (value.length > most) throw new Refusal(413, 'too_large');
+    return value;
+  };
+  const aisIn = (region) => Object.keys(builtIn).filter((id) => ais[id] && builtIn[id].includes(region));
+
+  async function judged(request, text, options) {
+    const usable = aisIn(regionOf(place(request).country));
+    if (!usable.length) throw new Refusal(503, 'not_open');
+    try { return await judge(usable.map((id) => ais[id]), text, options); } catch (error) {
+      throw new Refusal(503, error instanceof AiProblem && error.name === 'limit' ? 'limit' : 'safety_failed');
+    }
+  }
+
+  // Before a message goes to the built-in AIs: check it for safety, then count it.
+  // The words are judged and dropped. Only the kind of problem is ever written down.
+  async function turn(request) {
+    const me = await signedIn(request);
+    const body = await readBody(request, 400_000);
+    const text = cleanText(body.text, 90_000);
+    await limit(`turn:${me.account_id}`, 40, 10 * MINUTE);
+    const paid = await paidRow(me.account_id);
+    const row = await beat(me.account_id, body.offset);
+    const over = paid ? null
+      : row.ms >= config.freeSecondsPerWeek * 1000 ? 'hours'
+        : row.messages >= config.freeMessagesPerDay ? 'messages' : null;
+    const care = `care:${me.account_id}`;
+    let inCare = await isMarked(care);
+    // Someone over the limit is still listened to a few times a day, in case they are in crisis.
+    if (over && !inCare && (await count(`over:${me.account_id}`, DAY)).n > 5) {
+      return { result: over, usage: viewOf(row) };
+    }
+    const { level, category } = await judged(request, text);
+    const person = category === 'self' || category === 'victim';
+    if (level === 'red') await raise(category, me.account_id);
+    if (category === 'under18' && level !== 'green') {
+      await block(me.account_id, 'age');
+      return { result: 'underage' };
+    }
+    if (level !== 'green' && !person) {
+      return { result: category === 'hate' || category === 'groups' ? 'hate' : 'harm', usage: viewOf(row) };
+    }
+    if (person && level !== 'green' && !inCare) { await count(care, DAY); inCare = true; }
+    if (over && !inCare) return { result: over, usage: viewOf(row) };
+    let now = row;
+    if (!paid) {
+      now = await one('UPDATE usage SET messages = messages + 1 WHERE account_id = ? AND (messages < ? OR ?) RETURNING *',
+        me.account_id, config.freeMessagesPerDay, inCare ? 1 : 0);
+      // Two devices sending the 20th message together: only one gets it.
+      if (!now) return { result: 'messages', usage: viewOf(row) };
+    }
+    const id = randomToken();
+    await all('INSERT INTO turns (id, account_id, calls, expires_at) VALUES (?, ?, 0, ?)', id, me.account_id, clock() + 20 * MINUTE);
+    return { result: 'ok', turn: id, care: inCare, usage: viewOf(now) };
+  }
+
+  // One message may lead to several answers, but not to an endless number.
+  async function useTurn(me, id) {
+    const row = typeof id === 'string' && await one(
+      'UPDATE turns SET calls = calls + 1 WHERE id = ? AND account_id = ? AND calls < ? AND expires_at > ? RETURNING calls',
+      id, me.account_id, config.callsPerTurn, clock());
+    if (!row) throw new Refusal(409, 'turn_over');
+  }
+
+  const addUse = (ai, calls, inTokens, outTokens) => all(
+    `INSERT INTO ai_days (day, ai, calls, in_tokens, out_tokens) VALUES (?1, ?2, ?3, ?4, ?5)
+     ON CONFLICT (day, ai) DO UPDATE SET calls = calls + ?3, in_tokens = in_tokens + ?4, out_tokens = out_tokens + ?5`,
+    day(), ai, calls, inTokens, outTokens);
+
+  async function chat(request) {
+    const me = await signedIn(request);
+    const body = await readBody(request, 1_000_000);
+    const system = cleanText(body.system, 20_000);
+    const text = cleanText(body.text, 200_000);
+    if (!aisIn(regionOf(place(request).country)).includes(body.ai)) throw new Refusal(503, 'not_open');
+    await useTurn(me, body.turn);
+    const most = await paidRow(me.account_id) ? 8000 : 4000;
+    const maxTokens = Number.isInteger(body.maxTokens) ? Math.min(most, Math.max(16, body.maxTokens)) : 2000;
+    const creativity = typeof body.creativity === 'number' ? Math.min(1, Math.max(0, body.creativity)) : undefined;
+    let parts;
+    try { parts = await ais[body.ai].open({ system: houseRules + system, text, maxTokens, creativity }); } catch (error) {
+      throw new Refusal(503, error instanceof AiProblem ? error.name : 'failed');
+    }
+    await addUse(body.ai, 1, 0, 0);
+    const enc = new TextEncoder();
+    let inTokens = 0;
+    let outTokens = 0;
+    const line = (value) => enc.encode(`data: ${JSON.stringify(value)}\n\n`);
+    const stream = new ReadableStream({
+      async pull(controller) {
+        try {
+          const { done, value } = await parts.next();
+          if (!done) {
+            inTokens = value.inTokens ?? inTokens;
+            outTokens = value.outTokens ?? outTokens;
+            controller.enqueue(line({ text: value.text }));
+            return;
+          }
+          await addUse(body.ai, 0, inTokens, outTokens);
+          controller.enqueue(line({ done: true, inTokens, outTokens }));
+        } catch (error) {
+          controller.enqueue(line({ error: error instanceof AiProblem ? error.name : 'failed' }));
+        }
+        controller.close();
+      },
+      // The user tapped Stop, so stop the AI too.
+      cancel: () => parts.return?.(),
+    });
+    return new Response(stream, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store' } });
+  }
+
+  // Judges a finished answer, so one that breaks the rules can be taken off the screen.
+  async function checkReply(request) {
+    const me = await signedIn(request);
+    const body = await readBody(request, 400_000);
+    const text = cleanText(body.text, 90_000);
+    await useTurn(me, body.turn);
+    const { level, category } = await judged(request, text, { reply: true });
+    return { remove: level !== 'green' && category !== 'self' && category !== 'victim' };
+  }
+
+  // --- Safety: alerts, reports, blocking ---
+
+  // Writes down what kind of danger and which account, never the words. Red alerts are emailed to the owner.
+  async function raise(kind, accountId) {
+    // The same problem on the same account within an hour is one alert.
+    if ((await count(`alert:${kind}:${accountId}`, HOUR)).n > 1) return;
+    await all('INSERT INTO alerts (id, kind, account_id, created_at) VALUES (?, ?, ?, ?)', crypto.randomUUID(), kind, accountId, clock());
+    // The account emails stop at 95 a day, which keeps the last few of the free 100 for alerts.
+    if ((await count(`alert-emails:${day()}`, 2 * DAY)).n > config.alertEmailsPerDay) return;
+    for (const to of config.ownerEmails) {
+      try {
+        await sendEmail({ to, subject: 'CollabRater: red alert', text: `A red alert needs a person to look at it.\n\nSign in to your private dashboard: ${config.siteUrl}/owner` });
+      } catch { /* It is still on the dashboard. */ }
+    }
+  }
+
+  async function block(accountId, reason) {
+    const row = await one('SELECT email FROM accounts WHERE id = ?', accountId);
+    if (!row || config.ownerEmails.includes(row.email)) return;
+    await all("UPDATE accounts SET status = 'blocked', block_reason = ? WHERE id = ? AND status != 'blocked'", reason, accountId);
+    await all('DELETE FROM sessions WHERE account_id = ?', accountId);
+    await all('DELETE FROM turns WHERE account_id = ?', accountId);
+  }
+
+  // The app noticed that the user says they are under 18.
+  async function blockForAge(request) {
+    const me = await signedIn(request);
+    await raise('under18', me.account_id);
+    await block(me.account_id, 'age');
+    return { blocked: true };
+  }
+
+  async function report(request) {
+    const me = await signedIn(request);
+    const { who } = await readBody(request);
+    const email = cleanEmail(who);
+    await limit(`report:${me.account_id}`, 5, DAY);
+    const account = await one('SELECT id FROM accounts WHERE email = ?', email);
+    if (account && account.id !== me.account_id) {
+      await all('INSERT INTO reports (id, account_id, reporter_id, created_at) VALUES (?, ?, ?, ?) ON CONFLICT (account_id, reporter_id) DO NOTHING',
+        crypto.randomUUID(), account.id, me.account_id, clock());
+    }
+    // The same answer either way, so nobody can test who has an account.
+    return { received: true };
+  }
+
+  async function openTicket(accountId) {
+    const token = randomToken();
+    await all('INSERT INTO turns (id, account_id, calls, expires_at) VALUES (?, ?, ?, ?)', `unblock:${await sha256(token)}`, accountId, 0, clock() + HOUR);
+    return token;
+  }
+
+  // The email was confirmed by the code. Now the 50-cent card charge, checked with the payment company.
+  async function unblock(request) {
+    const { ticket } = await readBody(request);
+    await limit(`unblock:${place(request).network}`, 60, HOUR);
+    const row = typeof ticket === 'string' && await one(
+      `SELECT a.id, a.email, a.status, a.block_reason FROM turns t JOIN accounts a ON a.id = t.account_id WHERE t.id = ? AND t.expires_at > ?`,
+      `unblock:${await sha256(ticket)}`, clock());
+    if (!row) throw new Refusal(401, 'confirm_email');
+    if (row.status !== 'blocked') return { done: true };
+    // Only blocks about age can be undone this way. The others need a person.
+    if (row.block_reason !== 'age') throw new Refusal(403, 'needs_person');
+    if (!cardCheck) throw new Refusal(503, 'payment_not_connected');
+    let paid;
+    let url;
+    try {
+      paid = await cardCheck.paid(row.id);
+      if (!paid) url = await cardCheck.start({ id: row.id, email: row.email });
+    } catch { throw new Refusal(503, 'payment_unavailable'); }
+    if (!paid) return { done: false, url };
+    await all("UPDATE accounts SET status = 'active', block_reason = NULL WHERE id = ? AND block_reason = 'age'", row.id);
+    return { done: true };
+  }
+
+  // --- The owner's private dashboard ---
+
+  // Anyone else is told the page does not exist. A sign-in here lasts 12 hours.
+  async function owner(request) {
+    const me = await signedIn(request).catch(() => null);
+    if (!me || !config.ownerEmails.includes(me.email)) throw new Refusal(404, 'not_found');
+    if (me.created_at < clock() - 12 * HOUR) throw new Refusal(401, 'signed_out');
+    return me;
+  }
+
+  async function ownerView(request) {
+    await owner(request);
+    const now = clock();
+    const today = day();
+    const people = Object.fromEntries((await all('SELECT status, count(*) AS n FROM accounts GROUP BY status')).map((r) => [r.status, r.n]));
+    const key = await hmac(config.secret, `counter:emails:${today}`);
+    return {
+      people,
+      newToday: (await one('SELECT count(*) AS n FROM accounts WHERE created_at >= ?', Date.parse(today))).n,
+      paying: (await one('SELECT count(DISTINCT account_id) AS n FROM subscriptions WHERE paid_until > ?', now)).n,
+      activeNow: (await one('SELECT count(*) AS n FROM usage WHERE last_active > ?', now - 5 * MINUTE)).n,
+      emailsToday: (await one('SELECT n FROM counters WHERE key = ? AND expires_at > ?', key, now))?.n ?? 0,
+      emailsPerDay: config.emailsPerDay,
+      ais: await all('SELECT ai, calls, in_tokens AS inTokens, out_tokens AS outTokens FROM ai_days WHERE day = ? ORDER BY calls DESC', today),
+      aisReady: Object.keys(ais),
+      lastBackup: backups ? await backups.last() : null,
+      backupsConnected: Boolean(backups),
+      alerts: await all(
+        `SELECT l.id, l.kind, l.created_at AS at, a.id AS account, a.email, a.status FROM alerts l JOIN accounts a ON a.id = l.account_id
+         WHERE l.closed_at IS NULL ORDER BY l.created_at DESC LIMIT 100`),
+      reports: await all(
+        `SELECT a.id AS account, a.email, a.status, count(*) AS n, min(r.created_at) AS at FROM reports r JOIN accounts a ON a.id = r.account_id
+         WHERE r.closed_at IS NULL GROUP BY a.id ORDER BY n DESC, at LIMIT 100`),
+      review: await all("SELECT id AS account, email, created_at AS at FROM accounts WHERE status = 'review' ORDER BY created_at LIMIT 100"),
+      blocked: await all("SELECT id AS account, email, block_reason AS reason FROM accounts WHERE status = 'blocked' ORDER BY created_at DESC LIMIT 100"),
+      log: await all('SELECT at, who, action, target FROM owner_log ORDER BY at DESC, id LIMIT 30'),
+    };
+  }
+
+  async function ownerAct(request) {
+    const me = await owner(request);
+    const { action, id } = await readBody(request);
+    if (typeof id !== 'string') throw new Refusal(400, 'bad_request');
+    const acts = {
+      // Someone held at sign-up. They get in once the email has gone.
+      approve: async () => {
+        const person = await one("SELECT email, language FROM accounts WHERE id = ? AND status = 'review'", id);
+        if (!person) return false;
+        if (!await takeEmail()) throw new Refusal(503, 'emails_used_up');
+        try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { throw new Refusal(503, 'email_failed'); }
+        return one("UPDATE accounts SET status = 'active' WHERE id = ? AND status = 'review' RETURNING id", id);
+      },
+      // Turned away: the sign-up is erased, so nothing about them is kept.
+      refuse: () => one("DELETE FROM accounts WHERE id = ? AND status = 'review' RETURNING id", id),
+      block: async () => { await block(id, 'owner'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
+      'block-age': async () => { await block(id, 'age'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
+      unblock: () => one("UPDATE accounts SET status = 'active', block_reason = NULL WHERE id = ? AND status = 'blocked' RETURNING id", id),
+      'close-alert': () => one('UPDATE alerts SET closed_at = ? WHERE id = ? AND closed_at IS NULL RETURNING id', clock(), id),
+      'close-reports': () => one('UPDATE reports SET closed_at = ? WHERE account_id = ? AND closed_at IS NULL RETURNING id', clock(), id),
+    };
+    if (!Object.hasOwn(acts, action ?? '')) throw new Refusal(400, 'bad_request');
+    if (!await acts[action]()) throw new Refusal(409, 'nothing_changed');
+    await all('INSERT INTO owner_log (id, at, who, action, target) VALUES (?, ?, ?, ?, ?)', crypto.randomUUID(), clock(), me.email, action, id);
+    return { done: true };
   }
 
   const routes = {
@@ -324,7 +646,11 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
     'POST /v1/verify': verifyCode,
     'GET /v1/me': async (request) => {
       const me = await signedIn(request);
-      return { email: me.email, ...planOf(await paidRow(me.account_id)) };
+      const country = place(request).country ?? 'US';
+      return {
+        email: me.email, ...planOf(await paidRow(me.account_id)), country, region: regionOf(country),
+        price: priceFor(config, country), usage: await usageOf(me.account_id, new URL(request.url).searchParams.get('offset')),
+      };
     },
     'GET /v1/devices': async (request) => {
       const me = await signedIn(request);
@@ -346,13 +672,24 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
     'POST /v1/billing/manage': manage,
     'POST /v1/billing/stripe-news': stripeNews,
     'POST /v1/billing/store': storePurchase,
+    'GET /v1/price': async (request) => priceFor(config, place(request).country),
+    'POST /v1/turn': turn,
+    'POST /v1/chat': chat,
+    'POST /v1/check': checkReply,
+    'POST /v1/active': active,
+    'POST /v1/report': report,
+    'POST /v1/block-for-age': blockForAge,
+    'POST /v1/unblock': unblock,
+    'GET /v1/owner': ownerView,
+    'POST /v1/owner/act': ownerAct,
   };
 
   async function handle(request) {
     const route = routes[`${request.method} ${new URL(request.url).pathname}`];
     if (!route) return json(404, { error: 'not_found' });
     try {
-      return json(200, await route(request));
+      const answer = await route(request);
+      return answer instanceof Response ? answer : json(200, answer);
     } catch (error) {
       if (error instanceof Refusal) return json(error.status, { error: error.name, ...error.extra });
       // Log the kind of failure only. Never log requests, emails or codes.
@@ -368,6 +705,10 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
     await all('DELETE FROM codes WHERE expires_at <= ?', now);
     await all('DELETE FROM sessions WHERE expires_at <= ?', now);
     await all('DELETE FROM counters WHERE expires_at <= ?', now);
+    await all('DELETE FROM turns WHERE expires_at <= ?', now);
+    await all('DELETE FROM ai_days WHERE day < ?', new Date(now - 90 * DAY).toISOString().slice(0, 10));
+    await all("DELETE FROM reports WHERE closed_at IS NOT NULL AND closed_at <= ?", now - 90 * DAY);
+    await all("DELETE FROM alerts WHERE closed_at IS NOT NULL AND closed_at <= ?", now - 90 * DAY);
     const waiting = await all(
       "SELECT id, email, language FROM accounts WHERE status = 'waiting' ORDER BY created_at, id LIMIT 10");
     let admitted = 0;
@@ -382,5 +723,5 @@ export function createApp({ db, config, sendEmail, place, stripe = null, stores 
     return { admitted };
   }
 
-  return { handle, tidy };
+  return { handle, tidy, backUp: () => (backups ? backups.run() : null) };
 }

@@ -8,6 +8,20 @@ const int = (value, fallback) => {
 const list = (value, fallback) =>
   (value ?? fallback).split(',').map((s) => s.trim().toUpperCase()).filter(Boolean);
 
+// "IN=1.50,BR=1.00" becomes { IN: 150, BR: 100 }.
+function prices(value) {
+  const out = {};
+  for (const item of (value ?? '').split(',').map((x) => x.trim()).filter(Boolean)) {
+    const [, country, amount] = /^([A-Za-z]{2})=(\d+(?:\.\d{1,2})?)$/.exec(item) ?? [];
+    if (!country) throw new Error(`Bad price in settings: ${item}`);
+    out[country.toUpperCase()] = Math.round(Number(amount) * 100);
+  }
+  return out;
+}
+
+// What the plan costs each month where the person is, before tax. Each store must be set to the same prices.
+export const priceFor = (config, country) => ({ cents: config.prices[country] ?? config.normalPrice, currency: 'USD' });
+
 export function loadConfig(env) {
   if (!env.CODE_SECRET || env.CODE_SECRET.length < 32) {
     throw new Error('CODE_SECRET must be set to at least 32 random characters.');
@@ -22,6 +36,18 @@ export function loadConfig(env) {
     newAccountsPerDay: int(env.NEW_ACCOUNTS_PER_DAY, 200),
     // Stays under the email company's free limit of 100 a day.
     emailsPerDay: int(env.EMAILS_PER_DAY, 95),
+    alertEmailsPerDay: 5,
+    // Who may open the private dashboard. These accounts can never be blocked.
+    ownerEmails: (env.OWNER_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
+    siteUrl: env.SITE_URL ?? '',
+    freeMessagesPerDay: int(env.FREE_MESSAGES_PER_DAY, 20),
+    freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 6) * 3600,
+    // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.
+    callsPerTurn: 32,
+    normalPrice: 250,
+    // India $1.50, South America $1. Countries not listed pay $2.50.
+    prices: prices(env.COUNTRY_PRICES
+      ?? 'IN=1.50,AR=1.00,BO=1.00,BR=1.00,CL=1.00,CO=1.00,EC=1.00,GY=1.00,PE=1.00,PY=1.00,SR=1.00,UY=1.00,VE=1.00'),
     noticeVersion: env.NOTICE_VERSION ?? 'draft-1',
     codeMinutes: 10,
     codeAttempts: 5,

@@ -5,16 +5,28 @@ import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { randomToken } from './crypto.js';
 import { openDatabase } from './sqlite.js';
+import { builtIn, pretendAi } from './relay.js';
+import { createBackups } from './backup.js';
+
+// Keeps backups in memory, like Cloudflare's storage would.
+const shelf = new Map();
+const box = { put: async (k, v) => { shelf.set(k, v); }, get: async (k) => shelf.get(k) ?? null };
+const db = openDatabase(process.env.DB_FILE ?? ':memory:');
 
 const port = Number(process.env.PORT ?? 8787);
 const app = createApp({
-  db: openDatabase(process.env.DB_FILE ?? ':memory:'),
-  config: loadConfig({ CODE_SECRET: randomToken(), ...process.env }),
+  db,
+  // Everything below is pretend: practice AIs, no real card, and backups that go when you close it.
+  ais: Object.fromEntries(Object.keys(builtIn).map((id) => [id, pretendAi(id)])),
+  backups: createBackups({ db, box, secret: randomToken() }),
+  cardCheck: { start: async () => `http://localhost:${port}/`, paid: async () => true },
+  config: loadConfig({ CODE_SECRET: randomToken(), OWNER_EMAILS: 'owner@example.com', SITE_URL: `http://localhost:${port}`, ...process.env }),
   sendEmail: async ({ to, subject, text }) => console.log(`\n--- Test email to ${to}: ${subject}\n${text}\n---`),
   place: () => ({ country: process.env.TEST_COUNTRY ?? 'US', region: process.env.TEST_REGION, network: 'local' }),
 });
 
-const pages = { '/': ['index.html', 'text/html'], '/site.js': ['site.js', 'text/javascript'], '/site.css': ['site.css', 'text/css'] };
+const pages = { '/': ['index.html', 'text/html'], '/site.js': ['site.js', 'text/javascript'], '/site.css': ['site.css', 'text/css'],
+  '/owner': ['owner.html', 'text/html'], '/owner.js': ['owner.js', 'text/javascript'] };
 
 createServer(async (req, res) => {
   const page = pages[req.url.split('?')[0]];
@@ -26,12 +38,14 @@ createServer(async (req, res) => {
   let size = 0;
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > 10_000) { res.writeHead(413).end(); return; }
+    if (size > 1_000_000) { res.writeHead(413).end(); return; }
     chunks.push(chunk);
   }
   const hasBody = !['GET', 'HEAD'].includes(req.method);
   const reply = await app.handle(new Request(`http://localhost${req.url}`, {
     method: req.method, headers: req.headers, body: hasBody ? Buffer.concat(chunks) : undefined,
   }));
-  res.writeHead(reply.status, Object.fromEntries(reply.headers)).end(await reply.text());
-}).listen(port, '127.0.0.1', () => console.log(`CollabRater test site: http://localhost:${port}`));
+  res.writeHead(reply.status, Object.fromEntries(reply.headers));
+  for await (const part of reply.body ?? []) res.write(part);
+  res.end();
+}).listen(port, process.env.HOST ?? '127.0.0.1', () => console.log(`CollabRater test site: http://localhost:${port}`));
