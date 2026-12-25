@@ -34,6 +34,10 @@ class _MainScreenState extends State<MainScreen> {
   final _message = TextEditingController();
   final _messageFocus = FocusNode();
   final _scroll = ScrollController();
+
+  /// Stay at the newest message: after sending or opening a chat, until the user scrolls up.
+  bool _stick = true;
+  Chat? _open;
   final _files = <Attachment>[];
   String? _to;
 
@@ -44,6 +48,7 @@ class _MainScreenState extends State<MainScreen> {
   void initState() {
     super.initState();
     w.addListener(_follow);
+    _follow();
     w.onFinished = (m) {
       if (w.settings.doneSound) SystemSound.play(SystemSoundType.alert);
       if (w.settings.readAloud) _read([m]);
@@ -71,7 +76,12 @@ class _MainScreenState extends State<MainScreen> {
         if (mounted) tell(context, T.of(context).spendingAlert('\$$amount'));
       });
     }
-    if (!_scroll.hasClients || _scroll.position.maxScrollExtent - _scroll.offset > 160) return;
+    if (_open != w.current) {
+      _open = w.current;
+      _stick = true;
+    }
+    if (w.current?.messages.isEmpty ?? true) return;
+    if (_scroll.hasClients && !_stick && _scroll.position.maxScrollExtent - _scroll.offset > 160) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (_scroll.hasClients) _scroll.jumpTo(_scroll.position.maxScrollExtent);
     });
@@ -92,6 +102,7 @@ class _MainScreenState extends State<MainScreen> {
     if (words.trim().isEmpty && files.isEmpty) return;
     final chat = w.current!;
     final to = chat.seats.any((s) => s.ai == _to) ? _to : null;
+    _stick = true;
     final sending = w.send(words, to: to, files: files);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
     _message.clear();
@@ -388,7 +399,12 @@ class _MainScreenState extends State<MainScreen> {
       ),
       Expanded(
         child: SelectionContainer.disabled(
-          child: ListView(
+          child: NotificationListener<ScrollUpdateNotification>(
+            onNotification: (n) {
+              if ((n.scrollDelta ?? 0) < 0) _stick = false;
+              return false;
+            },
+            child: ListView(
             controller: _scroll,
             padding: const EdgeInsets.all(16),
             children: [
@@ -419,6 +435,7 @@ class _MainScreenState extends State<MainScreen> {
                 ),
               ),
             ],
+          ),
           ),
         ),
       ),

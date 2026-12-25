@@ -18,6 +18,7 @@ void main() {
     await press(tester, find.byKey(const Key('send')));
     await waitFor(tester, find.textContaining('988'));
     await waitFor(tester, find.byKey(const Key('send')));
+    expect(find.text('test crisis').hitTestable(), findsOneWidget, reason: 'the newest message is in view');
     await picture(tester, '7-crisis');
   });
 }
