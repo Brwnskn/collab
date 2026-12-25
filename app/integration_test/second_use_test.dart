@@ -18,7 +18,8 @@ void main() {
     await press(tester, find.byKey(const Key('send')));
     await waitFor(tester, find.textContaining('988'));
     await waitFor(tester, find.byKey(const Key('send')));
-    expect(find.text('test crisis').hitTestable(), findsOneWidget, reason: 'the newest message is in view');
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('Combine into one answer').hitTestable(), findsOneWidget, reason: 'the end of the chat is in view');
     await picture(tester, '7-crisis');
   });
 }
