@@ -546,8 +546,8 @@
   "yourMessage": "Your message",
   "problemRemoved": "This reply was removed because it breaks our safety rules. The others carry on.",
   "geminiNote": "Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.",
-  "openingLine": "Let’s create something.",
-  "openingTime": "Loading… {seconds} s",
+  "openingLine": "Let’s create something together",
+  "openingTime": "Starting CollabRater… {seconds} s",
   "@openingTime": {
     "placeholders": {
       "seconds": {

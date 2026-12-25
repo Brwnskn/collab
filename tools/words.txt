@@ -264,5 +264,5 @@ yourChats|Your chats|Deine Chats
 yourMessage|Your message|Deine Nachricht
 problemRemoved|This reply was removed because it breaks our safety rules. The others carry on.|Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt. Die anderen machen weiter.
 geminiNote|Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.|Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.
-openingLine|Let’s create something.|Lass uns etwas erschaffen.
-openingTime|Loading… {seconds} s|Wird geladen … {seconds} s
+openingLine|Let’s create something together|Lass uns gemeinsam etwas erschaffen
+openingTime|Starting CollabRater… {seconds} s|CollabRater startet … {seconds} s

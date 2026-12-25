@@ -160,8 +160,8 @@ void main() {
     for (var i = 0; i < 84; i++) {
       await tester.pump(const Duration(milliseconds: 50));
     }
-    expect(find.text('Let’s create something.'), findsOneWidget, reason: 'it waits until everything is ready');
-    expect(find.textContaining('Loading… 4'), findsOneWidget);
+    expect(find.bySemanticsLabel(RegExp('create something together')), findsOneWidget, reason: 'it waits until everything is ready');
+    expect(find.textContaining('Starting CollabRater… 4'), findsOneWidget);
     await world.w.open();
     await world.session.begin();
     await tester.pump(const Duration(milliseconds: 100));

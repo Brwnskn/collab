@@ -83,7 +83,6 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           localizationsDelegates: const [...AppLocalizations.localizationsDelegates, FlutterQuillLocalizations.delegate],
           home: !_opened
               ? Opening(
-                  logo: const _Logo(),
                   least: widget.opening,
                   ready: () => session.step != s.Step.loading && widget.workspace.ready,
                   onDone: () => setState(() => _opened = true),
