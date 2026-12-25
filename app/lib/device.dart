@@ -18,8 +18,11 @@ String get deviceName => switch (defaultTargetPlatform) {
     };
 
 /// Android's own window for choosing where a file goes. Returns false if the user backs out.
-Future<bool> saveOnAndroid(String name, Uint8List bytes) async =>
-    await _android.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
+Future<bool> saveOnAndroid(String name, Uint8List bytes) async {
+  // Android's window has a Save button at the bottom, where an open keyboard gets in the way.
+  await SystemChannels.textInput.invokeMethod<void>('TextInput.hide');
+  return await _android.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
+}
 
 /// Android's own voice window. Returns the words, or null if nothing was said.
 /// Throws a [PlatformException] on a device that has no such window, such as some Fire tablets.

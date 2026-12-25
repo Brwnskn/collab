@@ -21,8 +21,12 @@ Future<void> waitFor(WidgetTester tester, Finder finder) async {
 
 Future<void> press(WidgetTester tester, Finder finder) async {
   await waitFor(tester, finder);
-  await tester.ensureVisible(finder.first);
-  await tester.pump(const Duration(milliseconds: 400));
+  // A phone's keyboard can slide up in between and cover it, so look again, as a person would.
+  for (var i = 0; i < 10; i++) {
+    await tester.ensureVisible(finder.first);
+    await tester.pump(const Duration(milliseconds: 400));
+    if (finder.first.hitTestable().evaluate().isNotEmpty) break;
+  }
   await tester.tap(finder.first);
   await tester.pump(const Duration(milliseconds: 600));
 }

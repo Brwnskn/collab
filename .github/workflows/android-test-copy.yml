@@ -51,7 +51,9 @@ jobs:
         working-directory: .
         run: |
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
-          df -h /
+          # The build's helpers hold on to memory that the pretend phones need.
+          pkill -f 'GradleDaemon|KotlinCompileDaemon' || true
+          df -h / && free -m
       - name: Let the pretend phones run at full speed
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

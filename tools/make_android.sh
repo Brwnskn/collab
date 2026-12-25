@@ -23,6 +23,8 @@ android {
     if (System.getenv("STORE_BUILD") == null) defaultConfig.applicationIdSuffix = ".test"
 }
 END
+# The build asks for more memory than GitHub's machine has.
+sed -i 's/-Xmx[0-9]*[GgMm]/-Xmx3G/; s/MaxMetaspaceSize=[0-9]*[GgMm]/MaxMetaspaceSize=1G/' android/gradle.properties
 # Phones do not come with these fonts, so open look-alikes go into the Android copy.
 {
   echo "  fonts:"
