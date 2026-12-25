@@ -26,7 +26,8 @@ jobs:
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter pub get && flutter gen-l10n
-      - run: flutter analyze
+      # Notices about features Flutter will move later do not stop the build. Errors and warnings do.
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
 
   windows:
@@ -57,3 +58,20 @@ jobs:
           path: app/build/windows/x64/runner/Release
           if-no-files-found: error
           retention-days: 30
+      - name: Open the app and take a picture
+        shell: pwsh
+        run: |
+          $app = Start-Process build/windows/x64/runner/Release/collabrater.exe -PassThru
+          Start-Sleep 12
+          if ($app.HasExited) { throw "The app closed by itself with code $($app.ExitCode)" }
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $image = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+          [System.Drawing.Graphics]::FromImage($image).CopyFromScreen(0, 0, 0, 0, $image.Size)
+          $image.Save("$env:RUNNER_TEMP/opened.png")
+          Stop-Process $app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: picture-of-the-app
+          path: ${{ runner.temp }}/opened.png
+          retention-days: 7
