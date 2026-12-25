@@ -23,6 +23,7 @@ def adb(*args):
 
 
 def press_save():
+    seen = ''
     while True:
         time.sleep(3)
         try:
@@ -31,6 +32,10 @@ def press_save():
             adb('shell', 'uiautomator', 'dump', '/sdcard/window.xml')
             page = adb('exec-out', 'cat', '/sdcard/window.xml').decode(errors='ignore')
             button = re.search(r'text="save"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', page, re.I)
+            nodes = '\n'.join(' '.join(m) for m in re.findall(r'text="([^"]+)".*?enabled="(\w+)".*?bounds="(\S+)"', page))
+            if nodes != seen:
+                seen = nodes
+                print('Android shows:\n' + nodes, flush=True)
             if button:
                 (out / '8-save.png').write_bytes(adb('exec-out', 'screencap', '-p'))
                 a, b, c, d = map(int, button.groups())

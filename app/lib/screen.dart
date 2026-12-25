@@ -116,6 +116,8 @@ class _MainScreenState extends State<MainScreen> {
     final sending = w.send(words, to: to, files: files);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
     _message.clear();
+    // The keyboard covers half a phone, so it gets out of the way of the answers.
+    if (onPhone) FocusManager.instance.primaryFocus?.unfocus();
     setState(_files.clear);
     final sent = await sending;
     if (!mounted || sent) return;

@@ -67,6 +67,7 @@ jobs:
           working-directory: app
           script: ../tools/android_check.sh /tmp/pictures/old
       - uses: reactivecircus/android-emulator-runner@v2
+        if: ${{ !cancelled() }}
         with:
           api-level: 35
           arch: x86_64
