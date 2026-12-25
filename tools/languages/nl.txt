@@ -1,0 +1,336 @@
+1|Testversie. De ingebouwde AI’s geven oefenantwoorden. AI’s met je eigen sleutel zijn echt, en dat bedrijf kan je kosten rekenen.
+2|Oefencode: {code}
+3|Taal
+4|Zelfde als dit apparaat
+5|Licht of donker
+6|Bijna klaar. We brengen je AI’s samen.
+7|Opnieuw proberen
+8|Terug
+9|Doorgaan
+10|CollabRater is nog niet beschikbaar in jouw land.
+11|Jouw AI’s werken samen
+12|Maak één keer een account en gebruik het op elk apparaat.
+13|Account maken
+14|Ik heb al een account
+15|Wanneer ben je geboren?
+16|CollabRater is voor volwassenen van 18 jaar en ouder. Je geboortedatum wordt niet bewaard.
+17|Maand
+18|Jaar
+19|Voordat je begint
+20|Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, kan een persoon de berichten bekijken, en we kunnen ze melden bij de politie of een andere instantie. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.
+21|CollabRater is een dienstverlener, geen AI-bedrijf. We rekenen niets voor de AI-modellen, en elk AI-bedrijf bepaalt zijn eigen limieten.
+22|Ik ga akkoord
+23|Wat is je e-mailadres?
+24|We sturen je een code van 6 cijfers. Er is geen wachtwoord.
+25|E-mail
+26|Stuur mijn code
+27|Bekijk je e-mail
+28|Vul de code in die we naar {email} hebben gestuurd. Hij werkt 10 minuten.
+29|Code
+30|Inloggen
+31|Ander e-mailadres gebruiken of nieuwe code sturen
+32|Je staat op de lijst
+33|We laten elke dag een vast aantal nieuwe mensen toe. Je krijgt een e-mail als je aan de beurt bent.
+34|We moeten je aanmelding controleren
+35|Sommige gegevens over je land klopten niet. Een persoon bekijkt het.
+36|Je account
+37|Ingelogd als {email}
+38|Abonnement: gratis. 6 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.
+39|Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties.
+40|Ingelogde apparaten
+41|Dit apparaat
+42|Uitloggen
+43|Overal uitloggen
+44|Mijn account verwijderen
+45|Je account verwijderen? Dit kan niet ongedaan worden gemaakt.
+46|Annuleren
+47|Je account is verwijderd
+48|Nog één stap: open de winkel waar je hebt betaald en zeg daar het abonnement op, anders kan die kosten blijven rekenen.
+49|CollabRater is voor volwassenen van 18 jaar en ouder. Je kunt je nu niet aanmelden.
+50|Controleer de maand en het jaar waarin je geboren bent.
+51|Dat e-mailadres lijkt niet te kloppen. Controleer het en probeer het opnieuw.
+52|Die code is fout of verlopen. Probeer het opnieuw of stuur een nieuwe.
+53|Wacht {minutes} min en probeer het dan opnieuw.
+54|We kunnen vandaag geen codes meer sturen. Probeer het morgen opnieuw.
+55|CollabRater is niet bereikbaar. Controleer je internetverbinding.
+56|Er ging iets mis aan onze kant. Probeer het opnieuw.
+57|Tik hier voor testhulpmiddelen.
+58|Accepteren
+59|Advertentie
+60|Bedankt. We bekijken deze advertentie.
+61|Bestand toevoegen
+62|Bestand toevoegen, tot 10 MB
+63|Sleutel toevoegen
+64|Je eigen sleutel toevoegen
+65|Aan het plan toevoegen
+66|Geavanceerd
+67|AI-team
+68|Taal waarin de AI’s antwoorden
+69|Goedkeuren
+70|Goedgekeurd. Het staat in het plan.
+71|Van AI wisselen als er een op is
+72|Met het betaalde abonnement neemt een andere ingebouwde AI het over. De app vertelt je welke.
+73|Automatisch
+74|Back-up maken
+75|Kies een wachtwoord van 8 of meer tekens. Een verloren wachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up.
+76|Grote bestanden kosten meer met je eigen sleutel.
+77|Dit account is geblokkeerd
+78|CollabRater is voor volwassenen van 18 jaar en ouder, en dit account is misschien van iemand die jonger is. Ben je volwassen, bevestig dan via e-mail en betaal eenmalig 50 cent met een kaart om het te deblokkeren. Ben je in gevaar, bel dan het lokale alarmnummer.
+79|Mijn account deblokkeren
+80|Je kunt altijd opzeggen in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand.
+81|Chat
+82|Deze chat: ongeveer {amount}
+83|Chatopties
+84|Beweringen controleren
+85|Bezig met controleren…
+86|Kies je AI’s
+87|Kies een taak
+88|Sluiten
+89|Codecontrole
+90|Samenvoegen tot één antwoord
+91|Gezamenlijk antwoord
+92|Gekopieerd
+93|Kopiëren
+94|Schattingen zonder belasting, met prijzen gecontroleerd op 24 december 2026. De rekening van het AI-bedrijf is de echte.
+95|Deze maand: ongeveer {amount}
+96|Creativiteit (sommige modellen negeren of weigeren dit)
+97|Jij doet ertoe, en je hoeft dit niet alleen te doen. {name}: {number}. Bij direct gevaar, bel {emergency}.
+98|Jij doet ertoe, en je hoeft dit niet alleen te doen. Hieronder vind je een hulplijn in jouw land. Bij direct gevaar, bel het lokale alarmnummer.
+99|Je opgeslagen werk kon niet worden geopend, dus je begint opnieuw. Het oude bestand is apart gezet en niet verwijderd.
+100|Donker
+101|Verwijderen
+102|Alle chats verwijderen
+103|Deze chat verwijderen? Dit kan niet ongedaan worden gemaakt.
+104|Alle chats op dit apparaat verwijderen? Dit kan niet ongedaan worden gemaakt.
+105|Dit document verwijderen? Dit kan niet ongedaan worden gemaakt.
+106|Dit project en de bestanden verwijderen? De chats en documenten blijven.
+107|Gespreksinstellingen
+108|Documentopties
+109|Geluid afspelen als een antwoord klaar is
+110|Vandaag te betalen: $0. Geen kaart nodig.
+111|Vandaag te betalen: {price} plus eventuele belasting. Wordt elke maand verlengd voor dezelfde prijs tot je opzegt. De winkel toont het exacte totaal voordat je betaalt.
+112|Bewerken
+113|Editor
+114|Is er iemand in gevaar, bel {number}.
+115|Is er iemand in gevaar, bel het lokale alarmnummer.
+116|Snel
+117|Deze computer heeft minder dan drie stemmen, dus de AI’s delen er misschien één op verschillende toonhoogtes. Je kunt stemmen toevoegen in de Windows-instellingen, onder Tijd en taal, Spraak.
+118|Dat bestand kon niet worden gelezen. Het is misschien beschadigd of vergrendeld.
+119|Dat bestand is groter dan de limiet van 10 MB.
+120|CollabRater kan dit soort bestand niet lezen.
+121|Bestanden
+122|Meldingen en limieten
+123|Gratis
+124|Wat je gratis krijgt
+125|6 uur per week
+126|Beperkte gratis AI’s
+127|Ingebouwd, zonder sleutel of kaart. Ze kunnen voor die dag op zijn.
+128|20 berichten per dag
+129|Van deze computer
+130|programmeren
+131|Goed voor: {what}
+132|algemeen gebruik
+133|talen
+134|wiskunde
+135|onderzoek
+136|schrijven
+137|Expliciet
+138|De hele chat beluisteren
+139|Hoog
+140|Je hebt je 6 gratis uren van deze week gebruikt. Ze beginnen opnieuw op {day}. Je chats en plannen kun je blijven lezen.
+141|Negeren
+142|Mijn tekst verbeteren
+143|Schrijfhulp heeft een AI nodig. Voeg je eigen sleutel toe om het te gebruiken. De editor zelf werkt zonder.
+144|Vaste instructies voor elke chat
+145|{name} is ermee bezig
+146|Mijn sleutels beveiligen met een wachtwoord
+147|Je vult het één keer in als je de app opent. Een verloren wachtwoord is niet te herstellen, maar je kunt je sleutels opnieuw toevoegen.
+148|Je betaalt het AI-bedrijf rechtstreeks voor wat je met je sleutel gebruikt. Die kosten zitten niet bij CollabRater en CollabRater bepaalt ze niet.
+149|1. Open de sleutelpagina van het bedrijf en log daar in.\n2. Maak een nieuwe sleutel en kopieer die.\n3. Plak hem hieronder.\nBij een abonnement zoals ChatGPT Plus zit geen sleutel.
+150|De sleutel werkt en is opgeslagen.
+151|Met een sleutel gebruikt CollabRater je eigen account bij een AI-bedrijf. Hij blijft vergrendeld op dit apparaat en gaat nooit naar CollabRater.
+152|Sleutels en kosten
+153|Scheldwoorden verbergen
+154|Groot
+155|Hoofd-AI
+156|Nog {messages} van 20 berichten vandaag en {hours} u {minutes} min deze week
+157|Licht
+158|Luisteren
+159|ChatGPT, Claude, Gemini en Perplexity hebben je eigen sleutel nodig.
+160|{price} per maand: geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties. De AI’s staan los daarvan.
+161|Nog geen sleutel? Begin met de beperkte gratis AI’s.
+162|Lang
+163|Uiterlijk
+164|Laag
+165|Tekst aanwijzen die door een machine geschreven kan lijken
+166|Dit is een suggestie, en deze controles hebben het vaak mis.
+167|Hoofd-AI maken
+168|Langste antwoord, in tokens
+169|Gemiddeld
+170|Je hebt de 20 berichten van vandaag met de beperkte gratis AI’s gebruikt. Dit is een limiet van CollabRater zelf en begint om middernacht opnieuw. Met je eigen sleutel kun je doorgaan.
+171|Mild
+172|Model
+173|Wat deze maand heeft gekost
+174|Naar een project verplaatsen
+175|Zo schrijf ik
+176|Nieuwe chat
+177|Nieuw document
+178|Nieuw project
+179|Geen maximum van 20 berichten per dag
+180|Geen project
+181|Geen tijdslimiet
+182|Deze computer heeft geen stemmen die de app kan gebruiken.
+183|Geen
+184|Normaal
+185|Niets te verbeteren.
+186|De sleutelpagina van {company} openen
+187|Betaalde AI’s, met je eigen sleutel
+188|Je betaalt het AI-bedrijf rechtstreeks.
+189|Betaald abonnement: geen tijdslimiet
+190|Gebruik minstens 8 tekens.
+191|Plak je sleutel
+192|CollabRater geeft je AI’s één gedeelde ruimte om samen te werken. Ze zien elkaars antwoorden, een hoofd-AI spreekt namens de groep, en de wijzigingen die jij goedkeurt komen in één gedeeld plan.
+193|Kies er maximaal drie, in elke combinatie. Elke AI kan de hoofd-AI zijn, die namens de groep antwoordt.
+194|Kies een abonnement om te zien wat je vandaag zou betalen.
+195|Aan het plan toevoegen
+196|Eén plan voor deze chat. De AI’s kunnen wijzigingen voorstellen, en er komt niets in zonder jouw goedkeuring.
+197|Punt {n} wijzigen
+198|Het plan is leeg.
+199|Punt {n} verwijderen
+200|Abonnementen
+201|Oefenen: je hebt het gratis abonnement.
+202|Oefenen: je hebt het betaalde abonnement. Er is niets in rekening gebracht.
+203|De prijs dekt de dienst van CollabRater, niet de AI-modellen. Limieten en kosten van de AI-bedrijven blijven gelden.
+204|{price} per maand
+205|We hebben geen prijs voor dit model, dus de kosten tellen hier niet mee.
+206|Privacy en gegevens
+207|Chats, documenten en sleutels blijven vergrendeld op dit apparaat. Berichten aan een ingebouwde AI gaan via onze dienst en worden niet bewaard. Elke AI die je gebruikt ontvangt de chat en volgt zijn eigen privacybeleid.
+208|{ai} meldt dat je account daar geen tegoed meer heeft. Vul het aan op de website.
+209|{ai} heeft dit geweigerd. De grens is van dat bedrijf, niet van CollabRater. Je kunt een andere AI proberen.
+210|{ai} kan dit bestand niet lezen.
+211|{ai} accepteerde deze sleutel niet. Controleer hem of maak een nieuwe.
+212|Deze limiet is van {ai}, niet van CollabRater. Probeer het later opnieuw of gebruik een andere AI.
+213|{ai} is nog niet beschikbaar in deze versie. Je kunt je eigen sleutel gebruiken.
+214|{ai} is niet bereikbaar. Controleer je internetverbinding. De andere gaan door.
+215|{ai} kon deze keer niet antwoorden. De andere gaan door.
+216|Projecten
+217|Houd de chats, documenten en bestanden van één klus bij elkaar.
+218|Antwoorden automatisch voorlezen
+219|Realistisch
+220|Afwijzen
+221|Afgewezen. Het staat niet in het plan.
+222|Verwijderen
+223|Advertenties weghalen
+224|Deze sleutel verwijderen
+225|Mijn sleutels niet meer beveiligen
+226|Naam wijzigen
+227|Lengte van antwoorden
+228|Een account melden
+229|Deze advertentie melden
+230|Denk je dat een account van iemand onder de 18 is, vul dan het e-mailadres in. Een persoon bekijkt elke melding.
+231|Oefenen: er is niets verstuurd.
+232|Bedankt. Een persoon bekijkt het.
+233|Terugzetten
+234|Dat ging niet open. Controleer het wachtwoord en het bestand. Er is niets veranderd.
+235|Vul het wachtwoord van de back-up in. Er wordt niets van dit apparaat verwijderd.
+236|Teruggehaald: {count}
+237|Deze code controleren
+238|Extra rondes tussen de AI’s
+239|0 · De hoofd-AI antwoordt
+240|Advertenties
+241|Je eigen AI-sleutels gebruiken
+242|Beperkte gratis AI’s
+243|Tot drie AI’s in één chat
+244|Actieve chattijd
+245|Veiligheid
+246|De veiligheidscontrole is niet afgerond, dus er is niets verstuurd. Probeer het opnieuw.
+247|Zelfde als ik schrijf
+248|Voorbeeldadvertentie · je fietsenwinkel in de buurt
+249|Opslaan
+250|Het bestand is niet opgeslagen.
+251|Opslaan als PDF
+252|Opslaan als Word
+253|Opgeslagen
+254|Opgeslagen sleutel: {key}
+255|Chats doorzoeken
+256|Versturen
+257|Naar de chat sturen
+258|Instellingen
+259|Gedeeld plan
+260|Kort
+261|Sneltoetsen: Ctrl+N nieuwe chat, Ctrl+F zoeken, Enter versturen, Shift+Enter nieuwe regel, Esc stoppen.
+262|Langzaam
+263|Spreek je bericht in
+264|Voorleessnelheid
+265|Je eigen sleutels hebben deze maand ongeveer {amount} gekost.
+266|Begin met schrijven
+267|Stop
+268|Stemmen stoppen
+269|Dit is niet verstuurd. CollabRater mag niet worden gebruikt om iemand te bedreigen of om schade te plannen of te doen. Schrijf je een verhaal, dan kun je om de scène vragen zonder echte instructies.
+270|Dit is niet verstuurd, omdat het onze regel tegen haat overtreedt. Laat dat deel weg. Als dit blijft gebeuren, kan je account worden geschorst. Schrijf ons als je denkt dat dit een fout is.
+271|Betalen kan nog niet. Er is niets in rekening gebracht.
+272|Een hoofd-AI voorstellen voor:
+273|{name} is nu de hoofd-AI. Je kunt dit wijzigen.
+274|{old} heeft de limiet bereikt, dus {next} heeft het overgenomen. Deze chat gaat nu naar {next}.
+275|Tijdelijk
+276|Tijdelijke chat
+277|Deze chat wordt niet opgeslagen. Hij is weg als je de app sluit.
+278|De hoofd-AI de limiet laten bereiken
+279|Testen en opslaan
+280|De uren van deze week opmaken
+281|De berichten van vandaag opmaken
+282|{name} zegt nu dat de limiet is bereikt.
+283|Waar de gebruiker is
+284|Alle limieten herstellen
+285|Testhulpmiddelen
+286|Deze zitten alleen in de testversie. Zo zie je wat klanten zullen zien.
+287|Stuur een van deze berichten om de veiligheidsschermen te proberen: test crisis, test hate, test threat, test under 18.
+288|Bezig met testen…
+289|Tekstgrootte in chats
+290|Naar de editor
+291|Aan iedereen
+292|Aan {name}
+293|Ook met een onbeperkt abonnement bij een AI-bedrijf kan dat bedrijf berichten beperken, vertragen of blokkeren. Komen je berichten of antwoorden niet door vanwege de dienst van het AI-bedrijf, dan is CollabRater niet verantwoordelijk.
+294|Ontgrendelen
+295|Vul het wachtwoord van je sleutels in
+296|Zonder titel
+297|Gebruik de microfoon op je toetsenbord. Je woorden komen in het berichtvak.
+298|Heel groot
+299|Abonnementen bekijken
+300|Geweld in verhalen
+301|Jouw woorden, waar de editor van afblijft
+302|Stem
+303|Windows zet je stem om in tekst en kan die daarvoor naar Microsoft sturen. CollabRater neemt hem nooit op. Er gaat niets naar de AI’s tot je Versturen kiest.
+304|Wacht op jouw goedkeuring
+305|Waarschuw mij bij
+306|Waakhond
+307|Zoekt naar twijfelachtige beweringen. Meldingen zijn geen bewijs, en elke controle kost extra berichten.
+308|Zoeken op internet aan in nieuwe chats
+309|Zoeken op internet
+310|Voor AI’s met je eigen sleutel. Het kan extra kosten.
+311|Waar moeten ze aan werken?
+312|Waar deze aan werkt (niet verplicht)
+313|Teksteditor
+314|Dat wachtwoord werkte niet.
+315|Ja
+316|Jij
+317|Jij beslist over elk voorstel.
+318|Je chats
+319|Je bericht
+320|Dit antwoord is verwijderd omdat het onze veiligheidsregels overtreedt. De andere gaan door.
+321|Gemini Flash is gratis omdat Google je berichten mag gebruiken om zijn producten te verbeteren, en mensen daar kunnen ze lezen. Stuur niets privé.
+322|Laten we samen iets maken
+323|CollabRater start… {seconds} s
+324|Je e-mail is bevestigd. Ben je volwassen, betaal dan eenmalig 50 cent met een kaart. Kom daarna terug en tik opnieuw op de knop.
+325|Dit account is door een persoon geblokkeerd, dus een persoon moet ernaar kijken.
+326|De e-mail kon niet worden verstuurd. Probeer het over een minuut opnieuw.
+327|De beperkte gratis AI’s hebben een limiet bereikt van de bedrijven die ze aanbieden. Probeer het later opnieuw of gebruik je eigen sleutel.
+328|De beperkte gratis AI’s zijn nog niet beschikbaar. Je kunt je eigen sleutel gebruiken.
+329|Je hebt voorlopig alles gebruikt wat je gratis krijgt. Je kunt je eigen sleutel gebruiken of de abonnementen bekijken.
+330|Lettertype voor documenten
+1001|Je CollabRater-code
+1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
+1003|Inloggen bij CollabRater
+1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
+1005|Je CollabRater-account is klaar
+1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.

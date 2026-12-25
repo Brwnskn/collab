@@ -1,3 +1,5 @@
+import { mailWords } from './mail-words.js';
+
 // Email wording. Add a language by adding a block. The app holds its own wording.
 const texts = {
   en: {
@@ -29,5 +31,13 @@ const texts = {
     }),
   },
 };
+// The other languages come from tools/languages.
+for (const [language, [codeTitle, codeText, noTitle, noText, inTitle, inText]] of Object.entries(mailWords)) {
+  texts[language] = {
+    code: (code, minutes) => ({ subject: codeTitle, text: codeText.replace('{code}', code).replace('{minutes}', minutes) }),
+    noAccount: () => ({ subject: noTitle, text: noText }),
+    admitted: () => ({ subject: inTitle, text: inText }),
+  };
+}
 export const textsFor = (language) => texts[language] ?? texts.en;
 export const pickLanguage = (language) => (Object.hasOwn(texts, language ?? '') ? language : 'en');

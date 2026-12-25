@@ -1,0 +1,336 @@
+1|Copia de prueba. Las IA integradas dan respuestas de práctica. Las IA con tu propia clave son reales, y esa empresa puede cobrarte.
+2|Código de práctica: {code}
+3|Idioma
+4|Igual que este dispositivo
+5|Claro u oscuro
+6|Casi listo. Reuniendo a tus IA.
+7|Intentar de nuevo
+8|Atrás
+9|Continuar
+10|CollabRater aún no está disponible en tu país.
+11|Tus IA, trabajando juntas
+12|Crea una cuenta una sola vez y úsala en todos tus dispositivos.
+13|Crear cuenta
+14|Ya tengo una cuenta
+15|¿Cuándo naciste?
+16|CollabRater es para adultos de 18 años o más. No guardamos tu fecha de nacimiento.
+17|Mes
+18|Año
+19|Antes de empezar
+20|No puedes usar CollabRater para amenazar, planear ni causar daño a nadie. Revisamos los chats por seguridad. Si vemos un riesgo grave, una persona puede revisar los mensajes, y podemos denunciarlos a la policía o a otra autoridad. CollabRater no es un servicio de emergencia y no vigila todos los chats. Si tú u otra persona estáis en peligro, llama al número de emergencias local.
+21|CollabRater es un proveedor de servicios, no una empresa de IA. No cobramos por los modelos de IA, y cada empresa de IA fija sus propios límites.
+22|Acepto
+23|¿Cuál es tu correo electrónico?
+24|Te enviaremos un código de 6 dígitos. No hay contraseña.
+25|Correo electrónico
+26|Enviar mi código
+27|Revisa tu correo
+28|Escribe el código que enviamos a {email}. Funciona durante 10 minutos.
+29|Código
+30|Iniciar sesión
+31|Usar otro correo o enviar un código nuevo
+32|Estás en la lista
+33|Cada día dejamos entrar a un número fijo de personas nuevas. Te escribiremos cuando sea tu turno.
+34|Tenemos que revisar tu registro
+35|Algunos datos sobre tu país no coincidían. Una persona los revisará.
+36|Tu cuenta
+37|Sesión iniciada como {email}
+38|Plan: gratis. 6 horas a la semana y 20 mensajes al día con las IA integradas, con anuncios.
+39|Plan: de pago. Sin límite de tiempo, sin tope de 20 mensajes al día y sin anuncios.
+40|Dispositivos con sesión iniciada
+41|Este dispositivo
+42|Cerrar sesión
+43|Cerrar sesión en todas partes
+44|Eliminar mi cuenta
+45|¿Eliminar tu cuenta? Esto no se puede deshacer.
+46|Cancelar
+47|Tu cuenta se ha eliminado
+48|Un paso más: abre la tienda con la que pagaste y cancela allí la suscripción, o puede seguir cobrándote.
+49|CollabRater es para adultos de 18 años o más. No puedes registrarte ahora mismo.
+50|Revisa el mes y el año en que naciste.
+51|Ese correo no parece correcto. Revísalo e inténtalo de nuevo.
+52|Ese código es incorrecto o ha caducado. Inténtalo de nuevo o envía uno nuevo.
+53|Espera {minutes} min e inténtalo de nuevo.
+54|Hoy no podemos enviar más códigos. Inténtalo mañana.
+55|No se puede conectar con CollabRater. Comprueba tu conexión a internet.
+56|Algo ha fallado por nuestra parte. Inténtalo de nuevo.
+57|Toca aquí para ver las herramientas de prueba.
+58|Aceptar
+59|Anuncio
+60|Gracias. Revisaremos este anuncio.
+61|Añadir un archivo
+62|Añadir un archivo, hasta 10 MB
+63|Añadir clave
+64|Añadir tu propia clave
+65|Añadir al plan
+66|Avanzado
+67|Equipo de IA
+68|Idioma en que responden las IA
+69|Aprobar
+70|Aprobado. Está en el plan.
+71|Cambiar de IA cuando una se agote
+72|En el plan de pago, otra IA integrada toma el relevo. La app te dice cuál.
+73|Automático
+74|Hacer copia de seguridad
+75|Elige una contraseña de 8 caracteres o más. Una contraseña perdida no se puede recuperar. Tus claves de IA no están en la copia.
+76|Los archivos grandes cuestan más con tu propia clave.
+77|Esta cuenta está bloqueada
+78|CollabRater es para adultos de 18 años o más, y esta cuenta puede ser de alguien más joven. Si eres adulto, confírmalo por correo y paga un único cargo de 50 centavos con tarjeta para desbloquearla. Si estás en peligro, llama al número de emergencias local.
+79|Desbloquear mi cuenta
+80|Puedes cancelar en cualquier momento en la tienda con la que pagaste. Conservas el plan de pago hasta que acabe el mes.
+81|Chat
+82|Este chat: unos {amount}
+83|Opciones del chat
+84|Comprobar las afirmaciones
+85|Comprobando…
+86|Elige tus IA
+87|Elige una tarea
+88|Cerrar
+89|Revisión de código
+90|Combinar en una sola respuesta
+91|Respuesta combinada
+92|Copiado
+93|Copiar
+94|Cálculos antes de impuestos, con precios comprobados el 24 de diciembre de 2026. La factura de la empresa de IA es la que vale.
+95|Este mes: unos {amount}
+96|Creatividad (algunos modelos la ignoran o la rechazan)
+97|Eres importante y no tienes que pasar por esto a solas. {name}: {number}. Si hay peligro inmediato, llama al {emergency}.
+98|Eres importante y no tienes que pasar por esto a solas. Busca abajo una línea de ayuda en tu país. Si hay peligro inmediato, llama al número de emergencias local.
+99|No se pudo abrir tu trabajo guardado, así que empiezas de cero. El archivo antiguo se ha apartado, no se ha borrado.
+100|Oscuro
+101|Eliminar
+102|Eliminar todos los chats
+103|¿Eliminar este chat? Esto no se puede deshacer.
+104|¿Eliminar todos los chats de este dispositivo? Esto no se puede deshacer.
+105|¿Eliminar este documento? Esto no se puede deshacer.
+106|¿Eliminar este proyecto y sus archivos? Sus chats y documentos se conservan.
+107|Controles de la conversación
+108|Opciones del documento
+109|Reproducir un sonido cuando termine una respuesta
+110|Total a pagar hoy: $0. No hace falta tarjeta.
+111|A pagar hoy: {price} más los impuestos que correspondan. Se renueva cada mes al mismo precio hasta que canceles. La tienda muestra el total exacto antes de pagar.
+112|Editar
+113|Editor
+114|Si alguien está en peligro, llama al {number}.
+115|Si alguien está en peligro, llama al número de emergencias local.
+116|Rápida
+117|Este ordenador tiene menos de tres voces, así que las IA pueden compartir una en tonos distintos. Puedes añadir voces en la configuración de Windows, en Hora e idioma, Voz.
+118|No se pudo leer ese archivo. Puede estar dañado o protegido.
+119|Ese archivo supera el límite de 10 MB.
+120|CollabRater no puede leer ese tipo de archivo.
+121|Archivos
+122|Avisos y límites
+123|Gratis
+124|Lo que tienes gratis
+125|6 horas a la semana
+126|IA gratuitas limitadas
+127|Integradas, sin clave ni tarjeta. Pueden agotarse por ese día.
+128|20 mensajes al día
+129|De este ordenador
+130|programación
+131|Buena para: {what}
+132|uso general
+133|idiomas
+134|matemáticas
+135|investigación
+136|escritura
+137|Gráfica
+138|Escuchar todo el chat
+139|Alta
+140|Has usado tus 6 horas gratis de esta semana. Vuelven a empezar el {day}. Puedes seguir leyendo tus chats y planes.
+141|Ignorar
+142|Mejorar mi texto
+143|La ayuda para escribir necesita una IA. Añade tu propia clave para usarla. El editor funciona sin ella.
+144|Instrucciones fijas para todos los chats
+145|{name} está en ello
+146|Proteger mis claves con una contraseña
+147|La escribirás una vez cada que abras la app. Una contraseña perdida no se puede recuperar, pero puedes volver a añadir tus claves.
+148|Pagas directamente a la empresa de IA por lo que uses con tu clave. CollabRater no incluye ni controla esos cargos.
+149|1. Abre la página de claves de la empresa e inicia sesión allí.\n2. Crea una clave nueva y cópiala.\n3. Pégala abajo.\nUna suscripción como ChatGPT Plus no incluye una clave.
+150|La clave funciona y está guardada.
+151|Con una clave, CollabRater puede usar tu propia cuenta en una empresa de IA. Se queda protegida en este dispositivo y nunca llega a CollabRater.
+152|Claves y costes
+153|Ocultar palabrotas
+154|Grande
+155|IA principal
+156|Te quedan {messages} de 20 mensajes hoy y {hours} h {minutes} min esta semana
+157|Claro
+158|Escuchar
+159|ChatGPT, Claude, Gemini y Perplexity necesitan tu propia clave.
+160|{price} al mes: sin límite de tiempo, sin tope de 20 mensajes al día y sin anuncios. Las IA van aparte.
+161|¿Aún no tienes clave? Empieza con las IA gratuitas limitadas.
+162|Larga
+163|Aspecto
+164|Baja
+165|Señalar texto que pueda parecer escrito por una máquina
+166|Es solo una sugerencia, y estas comprobaciones se equivocan a menudo.
+167|Hacer principal
+168|Respuesta más larga, en tokens
+169|Media
+170|Has usado los 20 mensajes de hoy con las IA gratuitas limitadas. Este límite es de CollabRater y se reinicia a medianoche. Puedes seguir con tu propia clave.
+171|Suave
+172|Modelo
+173|Lo que ha costado este mes
+174|Mover a un proyecto
+175|Así escribo yo
+176|Chat nuevo
+177|Documento nuevo
+178|Proyecto nuevo
+179|Sin tope de 20 mensajes al día
+180|Sin proyecto
+181|Sin límite de tiempo
+182|Este ordenador no tiene voces que la app pueda usar.
+183|Ninguno
+184|Normal
+185|Nada que corregir.
+186|Abrir la página de claves de {company}
+187|IA de pago, con tu propia clave
+188|Pagas directamente a la empresa de IA.
+189|Plan de pago: sin límite de tiempo
+190|Usa al menos 8 caracteres.
+191|Pega tu clave
+192|CollabRater da a tus IA un espacio común para trabajar juntas. Ven las respuestas de las demás, una IA principal habla por el grupo, y los cambios que apruebas van a un plan común.
+193|Elige hasta tres, en cualquier combinación. Cualquiera puede ser la IA principal, que responde por el grupo.
+194|Elige un plan para ver lo que pagarías hoy.
+195|Añadir al plan
+196|Un plan para este chat. Las IA pueden sugerir cambios, y nada entra en él hasta que lo apruebes.
+197|Cambiar el punto {n}
+198|El plan está vacío.
+199|Quitar el punto {n}
+200|Planes
+201|Práctica: estás en el plan gratis.
+202|Práctica: estás en el plan de pago. No se ha cobrado nada.
+203|El precio cubre el servicio de CollabRater, no los modelos de IA. Siguen aplicándose los límites y cargos de las empresas de IA.
+204|{price} al mes
+205|No tenemos un precio para este modelo, así que su coste no se cuenta aquí.
+206|Privacidad y datos
+207|Los chats, documentos y claves se quedan protegidos en este dispositivo. Los mensajes a una IA integrada pasan por nuestro servicio y no se guardan. Cada IA que uses recibe el chat y sigue su propia política de privacidad.
+208|{ai} dice que tu cuenta allí no tiene saldo. Añade saldo en su sitio web.
+209|{ai} ha rechazado esto. El límite es de esa empresa, no de CollabRater. Puedes probar con otra IA.
+210|{ai} no puede leer este archivo.
+211|{ai} no ha aceptado esta clave. Revísala o crea una nueva.
+212|Este límite lo pone {ai}, no CollabRater. Inténtalo más tarde o usa otra IA.
+213|{ai} aún no está disponible en esta versión. Puedes usar tu propia clave.
+214|No se puede conectar con {ai}. Comprueba tu conexión a internet. Las demás siguen.
+215|{ai} no ha podido responder esta vez. Las demás siguen.
+216|Proyectos
+217|Reúne los chats, documentos y archivos de un mismo trabajo.
+218|Leer las respuestas en voz alta automáticamente
+219|Realista
+220|Rechazar
+221|Rechazado. No está en el plan.
+222|Quitar
+223|Quitar anuncios
+224|Quitar esta clave
+225|Dejar de proteger mis claves
+226|Cambiar nombre
+227|Longitud de las respuestas
+228|Denunciar una cuenta
+229|Denunciar este anuncio
+230|Si crees que una cuenta es de alguien menor de 18 años, escribe su correo. Una persona revisa cada denuncia.
+231|Práctica: no se ha enviado nada.
+232|Gracias. Una persona lo revisará.
+233|Restaurar
+234|No se ha podido abrir. Revisa la contraseña y el archivo. No se ha cambiado nada.
+235|Escribe la contraseña de la copia. No se quita nada de este dispositivo.
+236|Recuperados: {count}
+237|Revisar este código
+238|Rondas adicionales entre las IA
+239|0 · Responde la IA principal
+240|Anuncios
+241|Usar tus propias claves de IA
+242|IA gratuitas limitadas
+243|Hasta tres IA en un chat
+244|Tiempo de chat activo
+245|Seguridad
+246|La comprobación de seguridad no terminó, así que no se ha enviado nada. Inténtalo de nuevo.
+247|El mismo en que escribo
+248|Anuncio de muestra · tu tienda de bicis del barrio
+249|Guardar
+250|El archivo no se ha guardado.
+251|Guardar como PDF
+252|Guardar como Word
+253|Guardado
+254|Clave guardada: {key}
+255|Buscar chats
+256|Enviar
+257|Enviar al chat
+258|Ajustes
+259|Plan común
+260|Corta
+261|Atajos: Ctrl+N chat nuevo, Ctrl+F buscar, Intro enviar, Mayús+Intro línea nueva, Esc detener.
+262|Lenta
+263|Di tu mensaje
+264|Velocidad de lectura
+265|Tus propias claves han costado unos {amount} este mes.
+266|Empieza a escribir
+267|Detener
+268|Detener las voces
+269|Esto no se ha enviado. CollabRater no se puede usar para amenazar, planear ni causar daño a nadie. Si escribes una historia, puedes pedir la escena sin instrucciones reales.
+270|Esto no se ha enviado porque incumple nuestra norma contra el odio. Quita esa parte. Si sigue pasando, tu cuenta puede suspenderse. Puedes escribirnos si crees que es un error.
+271|El pago aún no está disponible. No se te ha cobrado nada.
+272|Sugerir una IA principal para:
+273|{name} es ahora la IA principal. Puedes cambiarla.
+274|{old} ha llegado a su límite, así que {next} toma el relevo. Este chat va ahora a {next}.
+275|Temporal
+276|Chat temporal
+277|Este chat no se guarda. Desaparece al cerrar la app.
+278|Hacer que la IA principal llegue a su límite
+279|Probar y guardar
+280|Gastar las horas de esta semana
+281|Gastar los mensajes de hoy
+282|{name} dirá ahora que ha llegado a su límite.
+283|Dónde está el usuario
+284|Reiniciar todos los límites
+285|Herramientas de prueba
+286|Solo están en la copia de prueba. Te permiten ver lo que verán los clientes.
+287|Para probar las pantallas de seguridad, envía uno de estos mensajes: test crisis, test hate, test threat, test under 18.
+288|Probando…
+289|Tamaño del texto del chat
+290|Al editor
+291|A todas
+292|A {name}
+293|Aunque tengas un plan ilimitado con una empresa de IA, esa empresa puede limitar, retrasar o bloquear mensajes. Si tus mensajes o respuestas no llegan por culpa del servicio de esa empresa, CollabRater no es responsable.
+294|Desbloquear
+295|Escribe la contraseña de tus claves
+296|Sin título
+297|Usa el micrófono de tu teclado. Tus palabras aparecerán en el cuadro de mensaje.
+298|Muy grande
+299|Ver planes
+300|Violencia en las historias
+301|Tus palabras, que el editor no toca
+302|Voz
+303|Windows convierte tu voz en texto y puede enviarla a Microsoft para hacerlo. CollabRater nunca la graba. No se envía nada a las IA hasta que eliges Enviar.
+304|Esperando tu aprobación
+305|Avisarme al llegar a
+306|Vigilante
+307|Busca afirmaciones dudosas. Los avisos no son pruebas, y cada comprobación usa mensajes extra.
+308|Búsqueda web activada en los chats nuevos
+309|Búsqueda web
+310|Para las IA con tu propia clave. Puede costar más.
+311|¿En qué deben trabajar?
+312|En qué trabaja (opcional)
+313|Editor de textos
+314|Esa contraseña no ha funcionado.
+315|Sí
+316|Tú
+317|Tú decides en cada caso.
+318|Tus chats
+319|Tu mensaje
+320|Esta respuesta se ha quitado porque incumple nuestras normas de seguridad. Las demás siguen.
+321|Gemini Flash es gratis porque Google puede usar tus mensajes para mejorar sus productos, y allí puede leerlos alguien. No le envíes nada privado.
+322|Creemos algo juntos
+323|Iniciando CollabRater… {seconds} s
+324|Tu correo está confirmado. Si eres adulto, paga el único cargo de 50 centavos con tarjeta, vuelve y toca el botón otra vez.
+325|Una persona bloqueó esta cuenta, así que tiene que revisarla una persona.
+326|No se pudo enviar el correo. Inténtalo de nuevo en un minuto.
+327|Las IA gratuitas limitadas han llegado a un límite de las empresas que las gestionan. Inténtalo más tarde o usa tu propia clave.
+328|Las IA gratuitas limitadas aún no están disponibles. Puedes usar tu propia clave.
+329|Has agotado por ahora lo que tienes gratis. Puedes usar tu propia clave o ver los planes.
+330|Fuente para los documentos
+1001|Tu código de CollabRater
+1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
+1003|Inicio de sesión en CollabRater
+1004|Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.
+1005|Tu cuenta de CollabRater está lista
+1006|Es tu turno. Abre CollabRater e inicia sesión con este correo.
