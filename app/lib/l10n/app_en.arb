@@ -1,0 +1,87 @@
+{
+  "@@locale": "en",
+  "testCopy": "Test copy. Nothing here is real: no emails, no payments, no live AI.",
+  "practiceCode": "Practice code: {code}",
+  "@practiceCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "language": "Language",
+  "sameAsDevice": "Same as this device",
+  "lightDark": "Light or dark",
+  "loading": "Almost ready. Bringing your AIs together.",
+  "tryAgain": "Try again",
+  "back": "Back",
+  "next": "Continue",
+  "closedTitle": "CollabRater isn’t available in your country yet.",
+  "welcomeTitle": "Your AIs, working together",
+  "welcomeBody": "Create an account once, then use it on every device.",
+  "create": "Create account",
+  "haveAccount": "I already have an account",
+  "ageTitle": "When were you born?",
+  "ageBody": "CollabRater is for adults 18 and over. Your birth date is not saved.",
+  "month": "Month",
+  "year": "Year",
+  "noticeTitle": "Before you start",
+  "safetyNotice": "You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, a person may review the messages, and we may report them to the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.",
+  "providerNotice": "CollabRater is a service provider, not an AI company. We do not charge for the AI models, and each AI company sets its own limits.",
+  "agree": "I agree",
+  "emailTitle": "What’s your email?",
+  "emailBody": "We’ll send you a 6-digit code. There is no password.",
+  "email": "Email",
+  "sendCode": "Send my code",
+  "codeTitle": "Check your email",
+  "codeBody": "Enter the code we sent to {email}. It works for 10 minutes.",
+  "@codeBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "code": "Code",
+  "signIn": "Sign in",
+  "otherEmail": "Use another email or send a new code",
+  "waitingTitle": "You’re on the list",
+  "waitingBody": "We let in a set number of new people each day. We’ll email you when it’s your turn.",
+  "reviewTitle": "We need to check your sign-up",
+  "reviewBody": "Some details about your country didn’t match. A person will review it.",
+  "accountTitle": "Your account",
+  "signedInAs": "Signed in as {email}",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "planFree": "Plan: Free. 6 hours a week and 20 messages a day on the built-in AIs, with ads.",
+  "planPaid": "Plan: Paid. No time limit, no 20-message daily cap, no ads.",
+  "devices": "Signed-in devices",
+  "thisDevice": "This device",
+  "signOut": "Sign out",
+  "signOutAll": "Sign out everywhere",
+  "deleteAccount": "Delete my account",
+  "deleteQuestion": "Delete your account? This cannot be undone.",
+  "cancel": "Cancel",
+  "deletedTitle": "Your account is deleted",
+  "deletedStore": "One more step: open the store you paid through and cancel the subscription there, or it can keep charging you.",
+  "errAdults": "CollabRater is for adults 18 and over. You can’t sign up right now.",
+  "errBirth": "Check the month and year you were born.",
+  "errEmail": "That email doesn’t look right. Check it and try again.",
+  "errCode": "That code is wrong or has expired. Try again, or send a new one.",
+  "errWait": "Please wait {minutes} min, then try again.",
+  "@errWait": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "errEmailsUsed": "We can’t send more codes today. Please try again tomorrow.",
+  "errOffline": "CollabRater can’t be reached. Check your internet connection.",
+  "errOther": "Something went wrong on our side. Please try again."
+}

@@ -1,0 +1,211 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:http/http.dart' as http;
+
+/// A refusal with a short name. The screens turn it into the user's language.
+class ApiError implements Exception {
+  ApiError(this.name, {this.retryAfter = 60});
+  final String name;
+  final int retryAfter;
+}
+
+class Birth {
+  const Birth(this.year, this.month);
+  final int year;
+  final int month;
+}
+
+class SignInResult {
+  const SignInResult(this.status, this.token);
+
+  /// 'active', 'waiting' or 'review'. Only 'active' comes with a token.
+  final String status;
+  final String? token;
+}
+
+class Account {
+  const Account(this.email, {required this.paid});
+  final String email;
+  final bool paid;
+}
+
+class SignedInDevice {
+  const SignedInDevice(this.name, {required this.thisDevice});
+  final String name;
+  final bool thisDevice;
+}
+
+/// Everything the sign-in screens need. One real version, one practice version.
+abstract class Api {
+  /// Returns the version of the safety notice the user must accept.
+  Future<String> start();
+  Future<void> checkAge(String deviceId, Birth birth);
+  Future<void> sendCode(String deviceId, String email, String language, {Birth? birth, String? notice});
+  Future<SignInResult> verify(String email, String code, String deviceName);
+  Future<Account> me(String token);
+  Future<List<SignedInDevice>> devices(String token);
+  Future<void> signOut(String token, {bool everywhere = false});
+
+  /// Returns true if an app store may still be charging the user.
+  Future<bool> deleteAccount(String token);
+
+  /// The code to show on screen. Always null outside the practice version.
+  String? get practiceCode => null;
+}
+
+class HttpApi extends Api {
+  HttpApi(this.server, {http.Client? client}) : _client = client ?? http.Client();
+  final Uri server;
+  final http.Client _client;
+
+  Future<Map<String, dynamic>> _call(String method, String path, {Object? body, String? token}) async {
+    final http.Response response;
+    try {
+      final request = http.Request(method, server.resolve(path));
+      if (body != null) {
+        request.headers['content-type'] = 'application/json';
+        request.body = jsonEncode(body);
+      }
+      if (token != null) request.headers['authorization'] = 'Bearer $token';
+      response = await http.Response.fromStream(await _client.send(request)).timeout(const Duration(seconds: 20));
+    } catch (_) {
+      throw ApiError('offline');
+    }
+    Map<String, dynamic> data;
+    try {
+      data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    } catch (_) {
+      throw ApiError('server_error');
+    }
+    if (response.statusCode == 200) return data;
+    throw ApiError(data['error'] as String? ?? 'server_error', retryAfter: (data['retryAfter'] as num?)?.toInt() ?? 60);
+  }
+
+  @override
+  Future<String> start() async => (await _call('GET', '/v1/start'))['noticeVersion'] as String;
+
+  @override
+  Future<void> checkAge(String deviceId, Birth birth) =>
+      _call('POST', '/v1/age', body: {'deviceId': deviceId, 'birthYear': birth.year, 'birthMonth': birth.month});
+
+  @override
+  Future<void> sendCode(String deviceId, String email, String language, {Birth? birth, String? notice}) =>
+      _call('POST', '/v1/code', body: {
+        'deviceId': deviceId,
+        'email': email,
+        'language': language,
+        if (birth != null)
+          'signup': {'birthYear': birth.year, 'birthMonth': birth.month, 'acceptedNotice': notice},
+      });
+
+  @override
+  Future<SignInResult> verify(String email, String code, String deviceName) async {
+    final data = await _call('POST', '/v1/verify', body: {'email': email, 'code': code, 'deviceName': deviceName});
+    return SignInResult(data['status'] as String, data['token'] as String?);
+  }
+
+  @override
+  Future<Account> me(String token) async {
+    final data = await _call('GET', '/v1/me', token: token);
+    return Account(data['email'] as String, paid: data['plan'] == 'paid');
+  }
+
+  @override
+  Future<List<SignedInDevice>> devices(String token) async {
+    final data = await _call('GET', '/v1/devices', token: token);
+    return [
+      for (final d in data['devices'] as List)
+        SignedInDevice((d as Map)['name'] as String, thisDevice: d['thisDevice'] as bool),
+    ];
+  }
+
+  @override
+  Future<void> signOut(String token, {bool everywhere = false}) =>
+      _call('POST', everywhere ? '/v1/sign-out-everywhere' : '/v1/sign-out', body: const {}, token: token);
+
+  @override
+  Future<bool> deleteAccount(String token) async {
+    final data = await _call('DELETE', '/v1/account', token: token);
+    return (data['cancelInStore'] as List?)?.isNotEmpty ?? false;
+  }
+}
+
+/// Lets the screens be tried with nothing online. It follows the same rules as
+/// the real thing, forgets everything when the app closes, and sends nothing.
+class PracticeApi extends Api {
+  PracticeApi({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+  final DateTime Function() _clock;
+  final _accounts = <String>{};
+  String? _code;
+  String? _codeFor;
+  bool _creating = false;
+  bool _refused = false;
+  int _tries = 0;
+  String? _signedIn;
+
+  @override
+  String? get practiceCode => _code;
+
+  @override
+  Future<String> start() async => 'draft-1';
+
+  @override
+  Future<void> checkAge(String deviceId, Birth birth) async {
+    final now = _clock();
+    if (birth.month < 1 || birth.month > 12 || birth.year < now.year - 120 || birth.year > now.year) {
+      throw ApiError('bad_birth');
+    }
+    // Month and year only, so the 18th birthday month itself must be over.
+    if ((now.year - birth.year) * 12 + now.month - birth.month <= 216) _refused = true;
+    if (_refused) throw ApiError('adults_only');
+  }
+
+  @override
+  Future<void> sendCode(String deviceId, String email, String language, {Birth? birth, String? notice}) async {
+    final address = email.trim().toLowerCase();
+    if (birth != null) await checkAge(deviceId, birth);
+    if (!RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(address)) throw ApiError('bad_email');
+    _creating = birth != null;
+    _codeFor = address;
+    _tries = 0;
+    // Like the real thing, an unknown email gets no code, only an email saying so.
+    _code = _creating || _accounts.contains(address)
+        ? Random.secure().nextInt(1000000).toString().padLeft(6, '0')
+        : null;
+  }
+
+  @override
+  Future<SignInResult> verify(String email, String code, String deviceName) async {
+    final address = email.trim().toLowerCase();
+    if (_code == null || _codeFor != address || ++_tries > 5 || code.replaceAll(' ', '') != _code) {
+      throw ApiError('bad_code');
+    }
+    _code = null;
+    _accounts.add(address);
+    _signedIn = address;
+    return const SignInResult('active', 'practice');
+  }
+
+  String _who() => _signedIn ?? (throw ApiError('signed_out'));
+
+  @override
+  Future<Account> me(String token) async => Account(_who(), paid: false);
+
+  @override
+  Future<List<SignedInDevice>> devices(String token) async {
+    _who();
+    return const [SignedInDevice('Windows', thisDevice: true)];
+  }
+
+  @override
+  Future<void> signOut(String token, {bool everywhere = false}) async => _signedIn = null;
+
+  @override
+  Future<bool> deleteAccount(String token) async {
+    _accounts.remove(_who());
+    _signedIn = null;
+    return false;
+  }
+}

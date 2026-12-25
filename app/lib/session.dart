@@ -1,0 +1,167 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+
+import 'api.dart';
+import 'store.dart';
+
+enum Step { loading, unreachable, closed, welcome, age, notice, email, code, waiting, review, account, deleted }
+
+/// Where the user is in signing in, and what the app knows about them.
+class Session extends ChangeNotifier {
+  Session(this.api, this.store, {this.practice = false});
+  final Api api;
+  final Store store;
+  final bool practice;
+
+  Step step = Step.loading;
+  ApiError? error;
+  bool busy = false;
+  String email = '';
+  Account? account;
+  List<SignedInDevice> devices = const [];
+  bool storeStillCharging = false;
+  ThemeMode theme = ThemeMode.system;
+  Locale? locale;
+
+  String _deviceId = '';
+  String _notice = '';
+  Birth? _birth;
+  String? _token;
+
+  Future<void> begin() async {
+    step = Step.loading;
+    error = null;
+    notifyListeners();
+    theme = ThemeMode.values.asNameMap()[await store.read('theme')] ?? ThemeMode.system;
+    final language = await store.read('language');
+    locale = language == null ? null : Locale(language);
+    _deviceId = await store.read('device') ?? '';
+    if (_deviceId.isEmpty) {
+      final random = Random.secure();
+      _deviceId = List.generate(32, (_) => random.nextInt(16).toRadixString(16)).join();
+      await store.write('device', _deviceId);
+    }
+    _token = await store.read('token');
+    try {
+      if (_token != null) {
+        try {
+          await _openAccount();
+          return;
+        } on ApiError catch (e) {
+          if (e.name != 'signed_out') rethrow;
+          await _forget();
+        }
+      }
+      _notice = await api.start();
+      _go(Step.welcome);
+    } on ApiError catch (e) {
+      error = e;
+      _go(e.name == 'country_unavailable' ? Step.closed : Step.unreachable, keepError: true);
+    }
+  }
+
+  void _go(Step next, {bool keepError = false}) {
+    step = next;
+    if (!keepError) error = null;
+    notifyListeners();
+  }
+
+  /// Runs one job at a time and keeps any problem for the screen to show.
+  Future<void> _run(Future<void> Function() job) async {
+    if (busy) return;
+    busy = true;
+    error = null;
+    notifyListeners();
+    try {
+      await job();
+    } on ApiError catch (e) {
+      error = e;
+      if (e.name == 'country_unavailable') step = Step.closed;
+      if (e.name == 'signed_out') {
+        await _forget();
+        step = Step.welcome;
+      }
+    } finally {
+      busy = false;
+      notifyListeners();
+    }
+  }
+
+  Future<void> _forget() async {
+    _token = null;
+    account = null;
+    devices = const [];
+    await store.write('token', null);
+  }
+
+  Future<void> _openAccount() async {
+    account = await api.me(_token!);
+    devices = await api.devices(_token!);
+    _go(Step.account);
+  }
+
+  void createAccount() => _go(Step.age);
+
+  void useExistingAccount() {
+    _birth = null;
+    _go(Step.email);
+  }
+
+  void changeEmail() => _go(Step.email);
+
+  void back() {
+    _birth = null;
+    _go(Step.welcome);
+  }
+
+  Future<void> submitBirth(Birth birth) => _run(() async {
+        await api.checkAge(_deviceId, birth);
+        _birth = birth;
+        _go(Step.notice);
+      });
+
+  void acceptNotice() => _go(Step.email);
+
+  Future<void> sendCode(String address, String language) => _run(() async {
+        email = address.trim();
+        await api.sendCode(_deviceId, email, language, birth: _birth, notice: _birth == null ? null : _notice);
+        _go(Step.code);
+      });
+
+  Future<void> submitCode(String code, String deviceName) => _run(() async {
+        final result = await api.verify(email, code, deviceName);
+        _birth = null;
+        if (result.token == null) {
+          _go(result.status == 'waiting' ? Step.waiting : Step.review);
+          return;
+        }
+        _token = result.token;
+        await store.write('token', _token);
+        await _openAccount();
+      });
+
+  Future<void> signOut({bool everywhere = false}) => _run(() async {
+        await api.signOut(_token!, everywhere: everywhere);
+        await _forget();
+        _go(Step.welcome);
+      });
+
+  Future<void> deleteAccount() => _run(() async {
+        storeStillCharging = await api.deleteAccount(_token!);
+        await _forget();
+        _go(Step.deleted);
+      });
+
+  void setTheme(ThemeMode mode) {
+    theme = mode;
+    notifyListeners();
+    store.write('theme', mode.name);
+  }
+
+  void setLanguage(String? code) {
+    locale = code == null ? null : Locale(code);
+    notifyListeners();
+    store.write('language', code);
+  }
+}

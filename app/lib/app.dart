@@ -1,0 +1,429 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:intl/intl.dart' show DateFormat;
+
+import 'api.dart';
+import 'l10n/app_localizations.dart';
+import 'session.dart' as s;
+
+const _green = Color(0xFF176B5E);
+
+ThemeData _theme(Brightness brightness) {
+  final light = brightness == Brightness.light;
+  final scheme = ColorScheme.fromSeed(seedColor: _green, brightness: brightness).copyWith(
+    primary: light ? _green : const Color(0xFF7FD1C1),
+    onPrimary: light ? Colors.white : const Color(0xFF0F2521),
+    surface: light ? Colors.white : const Color(0xFF1F282D),
+    onSurface: light ? const Color(0xFF202C35) : const Color(0xFFEEF3F3),
+  );
+  return ThemeData(
+    colorScheme: scheme,
+    // A shade deeper than white, easier on the eyes.
+    scaffoldBackgroundColor: light ? const Color(0xFFEDF2F1) : const Color(0xFF141A1D),
+    inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),
+    filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(minimumSize: const Size(48, 50))),
+    outlinedButtonTheme: OutlinedButtonThemeData(style: OutlinedButton.styleFrom(minimumSize: const Size(48, 50))),
+  );
+}
+
+class CollabRaterApp extends StatelessWidget {
+  const CollabRaterApp({super.key, required this.session});
+  final s.Session session;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: session,
+        builder: (context, _) => MaterialApp(
+          title: 'CollabRater',
+          debugShowCheckedModeBanner: false,
+          theme: _theme(Brightness.light),
+          darkTheme: _theme(Brightness.dark),
+          themeMode: session.theme,
+          locale: session.locale,
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          home: _Shell(session),
+        ),
+      );
+}
+
+class _Shell extends StatelessWidget {
+  const _Shell(this.session);
+  final s.Session session;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final colors = Theme.of(context).colorScheme;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: colors.surface,
+        title: const Row(mainAxisSize: MainAxisSize.min, children: [
+          _Logo(),
+          SizedBox(width: 12),
+          Flexible(child: Text('CollabRater', overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.bold))),
+        ]),
+        actions: [
+          PopupMenuButton<String>(
+            tooltip: t.language,
+            icon: const Icon(Icons.language),
+            onSelected: (code) => session.setLanguage(code.isEmpty ? null : code),
+            itemBuilder: (_) => [
+              PopupMenuItem(value: '', child: Text(t.sameAsDevice)),
+              const PopupMenuItem(value: 'en', child: Text('English')),
+              const PopupMenuItem(value: 'de', child: Text('Deutsch')),
+              const PopupMenuItem(value: 'ar', child: Text('العربية')),
+            ],
+          ),
+          IconButton(
+            tooltip: t.lightDark,
+            icon: Icon(dark ? Icons.light_mode : Icons.dark_mode),
+            onPressed: () => session.setTheme(dark ? ThemeMode.light : ThemeMode.dark),
+          ),
+          const SizedBox(width: 8),
+        ],
+      ),
+      body: SafeArea(
+        child: Column(children: [
+          if (session.practice) _Banner(t.testCopy),
+          Expanded(
+            child: Center(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.all(16),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 560),
+                  child: Card(
+                    color: colors.surface,
+                    elevation: 0,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                      side: BorderSide(color: colors.outlineVariant),
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.all(24),
+                      child: KeyedSubtree(key: ValueKey(session.step), child: _screen(context, t)),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _screen(BuildContext context, AppLocalizations t) => switch (session.step) {
+        s.Step.loading => _Page(t.loading, session: session, children: const [LinearProgressIndicator()]),
+        s.Step.unreachable =>
+          _Page('CollabRater', session: session, children: [_main(t.tryAgain, session.begin)]),
+        s.Step.closed => _Page(t.closedTitle, session: session, showError: false),
+        s.Step.welcome => _Page(t.welcomeTitle, body: t.welcomeBody, session: session, children: [
+            _main(t.create, session.createAccount),
+            _other(t.haveAccount, session.useExistingAccount),
+          ]),
+        s.Step.age => _AgePage(session),
+        s.Step.notice => _Page(t.noticeTitle, session: session, children: [
+            _Quote(t.safetyNotice),
+            Text(t.providerNotice),
+            _main(t.agree, session.acceptNotice),
+            _other(t.back, session.back),
+          ]),
+        s.Step.email => _EmailPage(session),
+        s.Step.code => _CodePage(session),
+        s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),
+        s.Step.review => _Page(t.reviewTitle, body: t.reviewBody, session: session, children: [_other(t.back, session.back)]),
+        s.Step.account => _AccountPage(session),
+        s.Step.deleted => _Page(t.deletedTitle,
+            body: session.storeStillCharging ? t.deletedStore : null,
+            session: session,
+            children: [_other(t.next, session.back)]),
+      };
+
+  Widget _main(String label, VoidCallback action) =>
+      FilledButton(onPressed: session.busy ? null : action, child: Text(label, textAlign: TextAlign.center));
+  Widget _other(String label, VoidCallback action) =>
+      OutlinedButton(onPressed: session.busy ? null : action, child: Text(label, textAlign: TextAlign.center));
+}
+
+String _words(AppLocalizations t, ApiError e) => switch (e.name) {
+      'adults_only' => t.errAdults,
+      'bad_birth' => t.errBirth,
+      'bad_email' => t.errEmail,
+      'bad_code' => t.errCode,
+      'slow_down' => t.errWait('${(e.retryAfter / 60).ceil()}'),
+      'emails_used_up' => t.errEmailsUsed,
+      'offline' => t.errOffline,
+      _ => t.errOther,
+    };
+
+/// A title, an optional sentence, any problem, then the rest of the screen.
+class _Page extends StatelessWidget {
+  const _Page(this.title, {required this.session, this.body, this.children = const [], this.showError = true});
+  final String title;
+  final String? body;
+  final s.Session session;
+  final List<Widget> children;
+  final bool showError;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final error = session.error;
+    final parts = <Widget>[
+      Semantics(
+        header: true,
+        child: Text(title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
+      ),
+      if (body != null) Text(body!),
+      if (error != null && showError)
+        Semantics(liveRegion: true, child: _Quote(_words(t, error), icon: Icons.info_outline)),
+      ...children,
+    ];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        for (final (i, part) in parts.indexed) ...[if (i > 0) const SizedBox(height: 14), part],
+      ],
+    );
+  }
+}
+
+class _AgePage extends StatefulWidget {
+  const _AgePage(this.session);
+  final s.Session session;
+  @override
+  State<_AgePage> createState() => _AgePageState();
+}
+
+class _AgePageState extends State<_AgePage> {
+  final _year = TextEditingController();
+  int? _month;
+
+  @override
+  void dispose() {
+    _year.dispose();
+    super.dispose();
+  }
+
+  void _submit() => widget.session.submitBirth(Birth(int.tryParse(_year.text) ?? 0, _month ?? 0));
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final months = DateFormat.MMMM(Localizations.localeOf(context).toString());
+    return _Page(t.ageTitle, body: t.ageBody, session: widget.session, children: [
+      DropdownButtonFormField<int>(
+        key: const Key('month'),
+        isExpanded: true,
+        decoration: InputDecoration(labelText: t.month),
+        items: [
+          for (var m = 1; m <= 12; m++) DropdownMenuItem(value: m, child: Text(months.format(DateTime(2000, m)))),
+        ],
+        onChanged: (m) => _month = m,
+      ),
+      TextField(
+        key: const Key('year'),
+        controller: _year,
+        decoration: InputDecoration(labelText: t.year, counterText: ''),
+        keyboardType: TextInputType.number,
+        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+        maxLength: 4,
+        onSubmitted: (_) => _submit(),
+      ),
+      FilledButton(onPressed: widget.session.busy ? null : _submit, child: Text(t.next)),
+      OutlinedButton(onPressed: widget.session.back, child: Text(t.back)),
+    ]);
+  }
+}
+
+class _EmailPage extends StatefulWidget {
+  const _EmailPage(this.session);
+  final s.Session session;
+  @override
+  State<_EmailPage> createState() => _EmailPageState();
+}
+
+class _EmailPageState extends State<_EmailPage> {
+  late final _email = TextEditingController(text: widget.session.email);
+
+  @override
+  void dispose() {
+    _email.dispose();
+    super.dispose();
+  }
+
+  void _submit() => widget.session.sendCode(_email.text, Localizations.localeOf(context).languageCode);
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    return _Page(t.emailTitle, body: t.emailBody, session: widget.session, children: [
+      TextField(
+        key: const Key('email'),
+        controller: _email,
+        autofocus: true,
+        decoration: InputDecoration(labelText: t.email),
+        keyboardType: TextInputType.emailAddress,
+        textDirection: TextDirection.ltr,
+        autocorrect: false,
+        onSubmitted: (_) => _submit(),
+      ),
+      FilledButton(onPressed: widget.session.busy ? null : _submit, child: Text(t.sendCode)),
+      OutlinedButton(onPressed: widget.session.back, child: Text(t.back)),
+    ]);
+  }
+}
+
+class _CodePage extends StatefulWidget {
+  const _CodePage(this.session);
+  final s.Session session;
+  @override
+  State<_CodePage> createState() => _CodePageState();
+}
+
+class _CodePageState extends State<_CodePage> {
+  final _code = TextEditingController();
+
+  @override
+  void dispose() {
+    _code.dispose();
+    super.dispose();
+  }
+
+  void _submit() => widget.session.submitCode(_code.text, switch (defaultTargetPlatform) {
+        TargetPlatform.windows => 'Windows',
+        TargetPlatform.android => 'Android',
+        TargetPlatform.linux => 'Linux',
+        TargetPlatform.macOS => 'Mac',
+        TargetPlatform.iOS => 'iPhone or iPad',
+        TargetPlatform.fuchsia => 'Unknown device',
+      });
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final practice = widget.session.practice ? widget.session.api.practiceCode : null;
+    return _Page(t.codeTitle, body: t.codeBody(widget.session.email), session: widget.session, children: [
+      if (practice != null) _Quote(t.practiceCode(practice), icon: Icons.science_outlined),
+      TextField(
+        key: const Key('code'),
+        controller: _code,
+        autofocus: true,
+        decoration: InputDecoration(labelText: t.code, counterText: ''),
+        style: const TextStyle(fontSize: 24, letterSpacing: 6),
+        keyboardType: TextInputType.number,
+        textDirection: TextDirection.ltr,
+        maxLength: 7,
+        onSubmitted: (_) => _submit(),
+      ),
+      FilledButton(onPressed: widget.session.busy ? null : _submit, child: Text(t.signIn)),
+      OutlinedButton(onPressed: widget.session.changeEmail, child: Text(t.otherEmail, textAlign: TextAlign.center)),
+    ]);
+  }
+}
+
+class _AccountPage extends StatelessWidget {
+  const _AccountPage(this.session);
+  final s.Session session;
+
+  Future<void> _confirmDelete(BuildContext context) async {
+    final t = AppLocalizations.of(context);
+    final sure = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        content: Text(t.deleteQuestion),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, false), child: Text(t.cancel)),
+          TextButton(key: const Key('confirmDelete'), onPressed: () => Navigator.pop(context, true), child: Text(t.deleteAccount)),
+        ],
+      ),
+    );
+    if (sure ?? false) await session.deleteAccount();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final account = session.account;
+    if (account == null) return const SizedBox.shrink();
+    final off = session.busy;
+    return _Page(t.accountTitle, body: t.signedInAs(account.email), session: session, children: [
+      Text(account.paid ? t.planPaid : t.planFree),
+      Text(t.providerNotice),
+      const Divider(),
+      Text(t.devices, style: Theme.of(context).textTheme.titleMedium),
+      for (final d in session.devices)
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.devices),
+          title: Text(d.name),
+          subtitle: d.thisDevice ? Text(t.thisDevice) : null,
+        ),
+      OutlinedButton(onPressed: off ? null : session.signOut, child: Text(t.signOut)),
+      OutlinedButton(onPressed: off ? null : () => session.signOut(everywhere: true), child: Text(t.signOutAll)),
+      TextButton(
+        onPressed: off ? null : () => _confirmDelete(context),
+        style: TextButton.styleFrom(foregroundColor: Theme.of(context).colorScheme.error),
+        child: Text(t.deleteAccount),
+      ),
+    ]);
+  }
+}
+
+class _Quote extends StatelessWidget {
+  const _Quote(this.text, {this.icon});
+  final String text;
+  final IconData? icon;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(
+          color: Theme.of(context).scaffoldBackgroundColor,
+          borderRadius: BorderRadius.circular(11),
+        ),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          if (icon != null) ...[Icon(icon), const SizedBox(width: 10)],
+          Expanded(child: SelectableText(text)),
+        ]),
+      );
+}
+
+class _Banner extends StatelessWidget {
+  const _Banner(this.text);
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        width: double.infinity,
+        color: const Color(0xFFFFF4D9),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        child: Text(text, textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFF3B3018))),
+      );
+}
+
+class _Logo extends StatelessWidget {
+  const _Logo();
+
+  @override
+  Widget build(BuildContext context) => ExcludeSemantics(
+        child: Container(
+          width: 36,
+          height: 36,
+          decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(10)),
+          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            for (final height in const [15.0, 22.0, 15.0])
+              Container(
+                width: 5,
+                height: height,
+                margin: const EdgeInsets.symmetric(horizontal: 1.5),
+                decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(3)),
+              ),
+          ]),
+        ),
+      );
+}

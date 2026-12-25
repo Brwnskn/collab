@@ -1,0 +1,59 @@
+name: Windows test copy
+
+on:
+  push:
+    paths: ['app/**', '.github/workflows/windows-test-copy.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: stable
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: flutter pub get && flutter gen-l10n
+      - run: flutter analyze
+      - run: flutter test
+
+  windows:
+    needs: check
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /c/flutter && echo "C:\\flutter\\bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: flutter create --platforms=windows --project-name collabrater .
+      - run: |
+          sed -i 's/window.Create(L"collabrater"/window.Create(L"CollabRater"/' windows/runner/main.cpp
+          grep -q 'L"CollabRater"' windows/runner/main.cpp
+      - run: flutter build windows --release --dart-define=PRACTICE=true
+      - name: Add the Microsoft files the app needs to start
+        run: |
+          out=build/windows/x64/runner/Release
+          cp /c/Windows/System32/{msvcp140,vcruntime140,vcruntime140_1}.dll "$out/"
+          ls "$out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CollabRater-Windows-test-copy
+          path: app/build/windows/x64/runner/Release
+          if-no-files-found: error
+          retention-days: 30

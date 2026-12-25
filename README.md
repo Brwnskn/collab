@@ -4,7 +4,7 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 ## What is built
 
-`server/` holds sign-in, billing and the website's account pages. The Android, Windows, Apple and Linux apps are not started.
+`server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app, which has the sign-in screens so far.
 
 | Step | What it does |
 | --- | --- |
@@ -35,6 +35,18 @@ Stripe turns on only when `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_
 
 On your own computer, codes are printed in the terminal instead of emailed.
 
+## Try the Windows test copy
+
+GitHub builds a test copy each time the app changes.
+
+1. On github.com, open this repository and choose Actions.
+2. Open the newest green run of "Windows test copy".
+3. Under Artifacts, download `CollabRater-Windows-test-copy`.
+4. Right-click the downloaded file and choose Extract All.
+5. Open the new folder and run `collabrater.exe`. Windows may warn that the publisher is unknown, because test copies are not signed.
+
+The test copy is for practice. It shows the sign-in code on the screen, sends nothing, and forgets everything when it closes.
+
 ## Before real people can use it
 
 - A Cloudflare account on the free plan, with no card on file.
@@ -47,7 +59,8 @@ On your own computer, codes are printed in the terminal instead of emailed.
 
 ## Not built yet
 
-- The apps
+- The rest of the app: AI lists, group chat, shared plan, work tools, safety system and plans
+- Menus in the other languages. English and German are written, and Arabic is a test of right-to-left layout. A fluent speaker must check them
 - The 6-hour and 20-message limits, and ads
 - Card purchases on the website in countries other than the US
 - A way to approve people held for review (comes with the private dashboard)
