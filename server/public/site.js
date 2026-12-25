@@ -9,6 +9,7 @@ if (!device) { device = crypto.randomUUID(); store.set('device', device); }
 let noticeVersion = null;
 let signup = null;
 let email = '';
+let ticket = null;
 
 const WORDS = {
   adults_only: 'CollabRater is for adults 18 and over. You can’t sign up right now.',
@@ -21,6 +22,8 @@ const WORDS = {
   payment_unavailable: 'Payment isn’t answering right now. Nothing was changed. Try again in a minute.',
   already_paid: 'You already have a paid plan, so there is nothing to pay.',
   signed_out: 'Please sign in again.',
+  confirm_email: 'Please sign in again to confirm your email.',
+  needs_person: 'This account was blocked by a person, so a person has to look at it.',
 };
 const say = (text) => { $('message').textContent = text ?? ''; $('message').hidden = !text; };
 
@@ -65,6 +68,7 @@ const STORES = { stripe: 'the CollabRater website', google: 'Google Play', apple
 async function account() {
   const me = await call('GET', '/v1/me');
   $('who').textContent = `Signed in as ${me.email}`;
+  document.querySelectorAll('.price').forEach((e) => { e.textContent = `$${(me.price.cents / 100).toFixed(2)}`; });
   const paid = me.plan === 'paid';
   $('free').hidden = paid;
   $('paid').hidden = !paid;
@@ -99,6 +103,7 @@ onSubmit('emailForm', async () => {
 });
 onSubmit('codeForm', async () => {
   const result = await call('POST', '/v1/verify', { email, code: $('digits').value, deviceName: 'Website' });
+  ticket = result.ticket ?? null;
   if (result.status !== 'active') { show(result.status); return; }
   token = result.token;
   store.set('token', token);
@@ -107,6 +112,12 @@ onSubmit('codeForm', async () => {
 });
 onClick('pay', async () => { location.assign((await call('POST', '/v1/billing/checkout', {})).url); });
 onClick('manage', async () => { location.assign((await call('POST', '/v1/billing/manage', {})).url); });
+onClick('unblock', async () => {
+  const result = await call('POST', '/v1/unblock', { ticket });
+  if (result.url) { location.assign(result.url); return; }
+  show('email');
+  say('Your account is unblocked. Sign in to go on.');
+});
 const leave = () => { token = null; store.set('token', null); show('welcome'); };
 onClick('out', async () => { await call('POST', '/v1/sign-out', {}); leave(); });
 onClick('everywhere', async () => { await call('POST', '/v1/sign-out-everywhere', {}); leave(); });

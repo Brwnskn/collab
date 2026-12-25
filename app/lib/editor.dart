@@ -6,6 +6,7 @@ import 'package:flutter_quill/flutter_quill.dart';
 import 'ai.dart';
 import 'export.dart';
 import 'models.dart';
+import 'panels.dart' show editorFonts;
 import 'ui.dart';
 import 'workspace.dart';
 
@@ -137,7 +138,7 @@ class _EditorScreenState extends State<EditorScreen> {
                   widget.toChat(words);
                   Navigator.pop(context);
                 case 'word' || 'pdf':
-                  await exportBlocks(context, _title, blocksFromDoc(_text.document.toDelta().toJson()), pdf: v == 'pdf');
+                  await exportBlocks(context, _title, blocksFromDoc(_text.document.toDelta().toJson(), font: w.settings.editorFont), pdf: v == 'pdf');
                 case 'delete':
                   if (!await confirm(context, t.deleteDocQuestion, t.delete) || !mounted) return;
                   w.docs.remove(_doc);
@@ -174,7 +175,7 @@ class _EditorScreenState extends State<EditorScreen> {
             color: Theme.of(context).colorScheme.surface,
             child: QuillSimpleToolbar(
               controller: _text,
-              config: const QuillSimpleToolbarConfig(
+              config: QuillSimpleToolbarConfig(
                 multiRowsDisplay: false,
                 showStrikeThrough: false,
                 showInlineCode: false,
@@ -189,15 +190,10 @@ class _EditorScreenState extends State<EditorScreen> {
                 showListCheck: false,
                 buttonOptions: QuillSimpleToolbarButtonOptions(
                   fontFamily: QuillToolbarFontFamilyButtonOptions(items: {
-                    'Arial': 'Arial',
-                    'Calibri': 'Calibri',
-                    'Georgia': 'Georgia',
-                    'Times New Roman': 'Times New Roman',
-                    'Verdana': 'Verdana',
-                    'Courier New': 'Courier New',
+                    for (final f in editorFonts) f: f,
                     'Default': 'Clear',
                   }),
-                  fontSize: QuillToolbarFontSizeButtonOptions(items: {
+                  fontSize: const QuillToolbarFontSizeButtonOptions(items: {
                     '10': '10', '12': '12', '14': '14', '16': '16', '18': '18', '24': '24', '32': '32', 'Default': '0',
                   }),
                 ),
@@ -212,10 +208,14 @@ class _EditorScreenState extends State<EditorScreen> {
                     constraints: const BoxConstraints(maxWidth: 820),
                     margin: const EdgeInsets.all(16),
                     color: Theme.of(context).colorScheme.surface,
-                    child: QuillEditor.basic(
-                      key: ValueKey(_doc.id),
-                      controller: _text,
-                      config: QuillEditorConfig(padding: const EdgeInsets.all(28), expands: true, placeholder: t.startWriting),
+                    // Words without a font of their own are shown in the user's default font.
+                    child: DefaultTextStyle.merge(
+                      style: TextStyle(fontFamily: w.settings.editorFont.isEmpty ? null : w.settings.editorFont),
+                      child: QuillEditor.basic(
+                        key: ValueKey(_doc.id),
+                        controller: _text,
+                        config: QuillEditorConfig(padding: const EdgeInsets.all(28), expands: true, placeholder: t.startWriting),
+                      ),
                     ),
                   ),
                 ),

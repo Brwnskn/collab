@@ -10,6 +10,8 @@ import 'package:collabrater/app.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
 import 'package:collabrater/models.dart';
+import 'package:collabrater/languages.dart';
+import 'package:collabrater/relay.dart';
 import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/speech.dart';
@@ -466,6 +468,106 @@ void main() {
     });
   });
 
+  group('the real built-in AIs, through the server', () {
+    // A pretend server that answers the way the real one does.
+    Future<(Workspace, List<String>)> online({String result = 'ok', String reply = 'Hello there', bool remove = false, bool cut = false, int status = 200}) async {
+      final seen = <String>[];
+      http.Client client() => MockClient.streaming((request, body) async {
+            final sent = jsonDecode(await body.bytesToString()) as Map<String, dynamic>;
+            seen.add('${request.url.path} ${sent['ai'] ?? ''}'.trim());
+            expect(request.headers['authorization'], 'Bearer t');
+            http.StreamedResponse json(Object o, [int code = 200]) => http.StreamedResponse(Stream.value(utf8.encode(jsonEncode(o))), code);
+            const usage = {'day': '2026-12-25', 'week': '2026-12-21', 'messages': 7, 'seconds': 60};
+            return switch (request.url.path) {
+              '/v1/turn' when status != 200 => json({'error': 'limit'}, status),
+              '/v1/turn' => json({'result': result, if (result == 'ok') 'turn': 'abc', 'care': false, 'usage': usage}),
+              '/v1/check' => json({'remove': remove}),
+              '/v1/active' => json(usage),
+              _ => sse([
+                  {'text': sent['system'].toString().contains('supporting AI. The lead') ? 'AGREE' : reply},
+                  if (!cut) {'done': true, 'inTokens': 3, 'outTokens': 2},
+                ]),
+            };
+          });
+      final w = Workspace(Vault(null, MemoryStore()), clock: () => DateTime(2026, 12, 25, 12), makeClient: client)
+        ..relay = Relay(Uri.parse('https://server.test'), () => 't', client);
+      w.settings.watchdog = false;
+      await w.open();
+      addTearDown(w.dispose);
+      return (w, seen);
+    }
+
+    test('a message is checked first, then answered, and the server keeps the count', () async {
+      final (w, seen) = await online();
+      expect(await w.send('hello'), isTrue);
+      expect(seen, ['/v1/turn', '/v1/chat gpt-oss', '/v1/chat gemini-flash', '/v1/chat mistral-small', '/v1/check']);
+      expect(w.current!.messages.map((m) => m.text), ['hello', 'Hello there']);
+      expect(w.usage.messages, 7);
+      seen.clear();
+      await w.combine();
+      expect(seen, ['/v1/chat gpt-oss'], reason: 'the tools carry on from the same message');
+    });
+
+    test('nothing goes to an AI when the server says no', () async {
+      for (final (result, why) in [('harm', 'safety_harm'), ('hate', 'safety_hate'), ('hours', 'hours'), ('messages', 'messages')]) {
+        final (w, seen) = await online(result: result);
+        expect(await w.send('hello'), isFalse);
+        expect(w.blockedBy, why);
+        expect(seen, ['/v1/turn']);
+        expect(w.current!.messages, isEmpty);
+      }
+      final (w, _) = await online(status: 503);
+      expect(await w.send('hello'), isFalse);
+      expect(w.blockedBy, 'limit');
+    });
+
+    test('a removed reply and a cut connection are both shown for what they are', () async {
+      final (w, _) = await online(remove: true);
+      await w.send('hello', to: 'gpt-oss');
+      expect(w.current!.messages.last.problem, 'removed');
+      final (broken, _) = await online(cut: true);
+      await broken.send('hello', to: 'gpt-oss');
+      expect(broken.current!.messages.last.problem, 'offline');
+      final (pictures, _) = await online();
+      await pictures.send('look', to: 'gpt-oss', files: [readFile('pic.png', Uint8List.fromList([1, 2, 3]))]);
+      expect(pictures.current!.messages.last.problem, 'cannot_read');
+    });
+
+    test('the plan, place and price come from the account', () async {
+      final (w, _) = await online();
+      w.applyAccount(const Account('a@example.com', paid: true, country: 'DE', region: 'eu', cents: 150));
+      expect((w.paid, w.region, w.cents), (true, 'eu', 150));
+      expect(w.current!.seats.map((x) => x.ai), isNot(contains('gemini-flash')));
+    });
+
+    test('a blocked account is confirmed by email, then paid, then opened', () async {
+      final pages = <String>[];
+      var paid = false;
+      final api = HttpApi(Uri.parse('https://server.test'), client: MockClient((r) async => http.Response(
+          jsonEncode(switch (r.url.path) {
+            '/v1/verify' => {'status': 'blocked', 'ticket': 'abc'},
+            '/v1/unblock' => paid ? {'done': true} : {'done': false, 'url': 'https://pay.test'},
+            '/v1/start' => {'noticeVersion': 'draft-1'},
+            _ => {'sent': true},
+          }),
+          200)));
+      final session = s.Session(api, MemoryStore(), openPage: pages.add);
+      await session.blockForAge();
+      expect(session.step, s.Step.blocked);
+      await session.unblock();
+      expect(session.step, s.Step.email);
+      await session.sendCode('a@example.com', 'en');
+      await session.submitCode('123456', 'Windows');
+      expect((session.step, session.emailConfirmed), (s.Step.blocked, true));
+      await session.unblock();
+      expect(pages, ['https://pay.test']);
+      expect(session.step, s.Step.blocked);
+      paid = true;
+      await session.unblock();
+      expect(session.step, s.Step.welcome);
+    });
+  });
+
   group('saving', () {
     test('work comes back after closing, is locked on disk, and a damaged file is kept', () async {
       final folder = await Directory.systemTemp.createTemp();
@@ -526,6 +628,7 @@ void main() {
       final word = toWord(blocks);
       expect(ZipDecoder().decodeBytes(word).files.map((f) => f.name), contains('word/document.xml'));
       expect(readFile('a.docx', word).text, contains('Bold & <plain> größe'));
+      expect(blocksFromDoc([{'insert': 'a\n'}], font: 'Georgia').single.runs.single.font, 'Georgia');
       expect(utf8.decode((await toPdf([const Block([Run('Hello')])])).sublist(0, 5)), '%PDF-');
     });
 
@@ -567,7 +670,7 @@ void main() {
       final world = await open(tester, size: const Size(320, 640));
       final session = world.session;
       session.error = ApiError('bad_code');
-      for (final language in ['en', 'de', 'ar']) {
+      for (final language in ['en', 'de', ...appLanguages.keys.where((l) => l != 'en' && l != 'de' && l != 'ar'), 'ar']) {
         session.setTheme(language == 'de' ? ThemeMode.dark : ThemeMode.light);
         for (final step in s.Step.values.where((x) => x != s.Step.loading && x != s.Step.account)) {
           session.step = step;
@@ -584,7 +687,7 @@ void main() {
       testWidgets('the chat, its side panels and every window at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
         await say(tester, world, 'write python code for a bike shop');
-        for (final language in ['de', 'ar', 'en']) {
+        for (final language in ['de', ...appLanguages.keys.where((l) => l != 'en'), 'en']) {
           world.session.setLanguage(language);
           world.session.setTheme(language == 'de' ? ThemeMode.dark : ThemeMode.light);
           await tester.pumpAndSettle();

@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'ai.dart';
 import 'api.dart';
 import 'export.dart';
+import 'languages.dart';
 import 'files.dart';
 import 'models.dart';
 import 'safety.dart';
@@ -357,6 +358,7 @@ class _UpgradeState extends State<_Upgrade> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
+    final price = priceWords(context, widget.w.cents);
     TableRow row(String a, String b, String c, {bool head = false}) => TableRow(
           decoration: BoxDecoration(border: Border(bottom: BorderSide(color: Theme.of(context).colorScheme.outlineVariant))),
           children: [
@@ -369,7 +371,7 @@ class _UpgradeState extends State<_Upgrade> {
       builder: (context, _) => Gap([
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
-          row('', t.free, t.priceMonth, head: true),
+          row('', t.free, t.priceMonth(price), head: true),
           row(t.rowTeam, t.yes, t.yes),
           row(t.rowKeys, t.yes, t.yes),
           row(t.rowTime, t.freeHours, t.noTimeLimit),
@@ -383,12 +385,12 @@ class _UpgradeState extends State<_Upgrade> {
           emptySelectionAllowed: true,
           segments: [
             ButtonSegment(value: false, label: Text(t.free)),
-            ButtonSegment(value: true, label: Text(t.priceMonth)),
+            ButtonSegment(value: true, label: Text(t.priceMonth(price))),
           ],
           selected: {if (_paid != null) _paid!},
           onSelectionChanged: (s) => setState(() => _paid = s.firstOrNull),
         ),
-        Semantics(liveRegion: true, child: Text(_paid == null ? t.pickPlan : _paid! ? t.dueToday : t.dueNothing)),
+        Semantics(liveRegion: true, child: Text(_paid == null ? t.pickPlan : _paid! ? t.dueToday(price) : t.dueNothing)),
         FilledButton(
           key: const Key('pay'),
           onPressed: _paid == null
@@ -410,6 +412,8 @@ class _UpgradeState extends State<_Upgrade> {
 }
 
 // --- Settings ---
+
+const editorFonts = ['Arial', 'Calibri', 'Georgia', 'Times New Roman', 'Verdana', 'Courier New'];
 
 const answerLanguages = [
   'Български', 'Hrvatski', 'Čeština', 'Dansk', 'Nederlands', 'English', 'Eesti', 'Suomi', 'Français', 'Deutsch', 'Ελληνικά', 'Magyar',
@@ -476,6 +480,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                 toggle(t.readAloud, s.readAloud, (v) => s.readAloud = v),
               ],
               heading(context, t.editor),
+              pick(t.defaultFont, s.editorFont, {'': t.automatic, for (final f in editorFonts) f: f}, (v) => s.editorFont = v),
               toggle(t.machineHints, s.machineHints, (v) => s.machineHints = v),
               if (w.vocabulary.isNotEmpty) ...[
                 Text(t.vocabulary),
@@ -484,6 +489,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                 ]),
               ],
               heading(context, t.look),
+              pick(t.language, session.locale?.languageCode ?? '', {'': t.sameAsDevice, ...appLanguages}, (v) => session.setLanguage(v.isEmpty ? null : v)),
               pick(t.lightDark, session.theme, {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, session.setTheme),
               pick(t.textSize, s.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) => s.textSize = v),
               heading(context, t.privacy),

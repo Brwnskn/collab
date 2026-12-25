@@ -9,10 +9,13 @@ enum Step { loading, unreachable, closed, welcome, age, notice, email, code, wai
 
 /// Where the user is in signing in, and what the app knows about them.
 class Session extends ChangeNotifier {
-  Session(this.api, this.store, {this.practice = false});
+  Session(this.api, this.store, {this.practice = false, this.openPage});
   final Api api;
   final Store store;
   final bool practice;
+
+  /// Opens a web page, such as the payment page.
+  final void Function(String url)? openPage;
 
   Step step = Step.loading;
   ApiError? error;
@@ -28,6 +31,11 @@ class Session extends ChangeNotifier {
   String _notice = '';
   Birth? _birth;
   String? _token;
+  String? get token => _token;
+  String? _ticket;
+
+  /// True once a blocked person has confirmed their email.
+  bool get emailConfirmed => _ticket != null;
 
   Future<void> begin() async {
     step = Step.loading;
@@ -136,11 +144,19 @@ class Session extends ChangeNotifier {
   Future<void> submitCode(String code, String deviceName) => _run(() async {
         final result = await api.verify(email, code, deviceName);
         _birth = null;
+        if (result.status == 'blocked') {
+          _ticket = result.ticket;
+          await store.write('blocked', 'yes');
+          _go(Step.blocked);
+          return;
+        }
         if (result.token == null) {
           _go(result.status == 'waiting' ? Step.waiting : Step.review);
           return;
         }
         _token = result.token;
+        // Someone may have unblocked the account in the meantime.
+        await store.write('blocked', null);
         await store.write('token', _token);
         await _openAccount();
       });
@@ -170,11 +186,30 @@ class Session extends ChangeNotifier {
     _go(Step.blocked);
   }
 
-  Future<void> unblock() => _run(() async {
-        await api.unblock(_token);
-        await store.write('blocked', null);
-        await begin();
-      });
+  /// First the email is confirmed by signing in, then the card charge is made and checked.
+  Future<void> unblock() async {
+    if (!practice && _ticket == null) {
+      _birth = null;
+      _go(Step.email);
+      return;
+    }
+    await _run(() async {
+      final String? page;
+      try {
+        page = await api.unblock(_ticket);
+      } on ApiError catch (e) {
+        if (e.name == 'confirm_email') _ticket = null;
+        rethrow;
+      }
+      if (page != null) {
+        openPage?.call(page);
+        return;
+      }
+      _ticket = null;
+      await store.write('blocked', null);
+      await begin();
+    });
+  }
 
   Future<void> report(String who) => api.report(_token, who);
 

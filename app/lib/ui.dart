@@ -178,6 +178,7 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),
       'offline' => t.problemOffline(ai),
+      'hours' || 'messages' => t.freeUsedUp,
       'not_open' => t.problemNotOpen(ai),
       _ => t.problemOther(ai),
     };

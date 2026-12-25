@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'ai.dart';
 import 'editor.dart';
 import 'export.dart';
+import 'languages.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'safety.dart';
@@ -403,7 +404,7 @@ class _MainScreenState extends State<MainScreen> {
                     ],
                     for (final m in c.messages) _bubble(context, t, c, m),
                     if (w.live case final m? when m.text.isNotEmpty) _bubble(context, t, c, m, done: false),
-                    if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name)),
+                    if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     if (!w.busy && talked.isNotEmpty)
                       Wrap(spacing: 8, runSpacing: 8, children: [
@@ -519,6 +520,12 @@ class _MainScreenState extends State<MainScreen> {
       'messages' => Note(t.messagesUsed, icon: Icons.schedule, action: buttons),
       'safety_hate' => Note(t.stoppedHate, icon: Icons.block),
       'safety_failed' => Note(t.safetyFailed, icon: Icons.info_outline),
+      'offline' => Note(t.errOffline, icon: Icons.wifi_off),
+      'limit' || 'not_open' => Note(
+          why == 'limit' ? t.builtInUsedUp : t.builtInNotOpen,
+          icon: Icons.schedule,
+          action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addOwnKey)),
+        ),
       _ => Note('${t.stoppedHarm}\n\n${crisisFor(w.country) == null ? t.emergencyOther : t.emergency(crisisFor(w.country)!.emergency)}', icon: Icons.block),
     };
   }
@@ -687,8 +694,9 @@ class _MainScreenState extends State<MainScreen> {
 
 /// Shows that work is going on, with short messages that continue from one wait to the next.
 class _Thinking extends StatefulWidget {
-  const _Thinking(this.what);
+  const _Thinking(this.what, this.cents);
   final String what;
+  final int cents;
   @override
   State<_Thinking> createState() => _ThinkingState();
 }
@@ -713,7 +721,7 @@ class _ThinkingState extends State<_Thinking> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final messages = [t.loading, t.load2, t.load3, t.load4];
+    final messages = [t.loading, t.load2, t.load3(priceWords(context, widget.cents)), t.load4];
     return Gap(space: 6, [
       const LinearProgressIndicator(),
       Text(widget.what, style: const TextStyle(fontWeight: FontWeight.bold)),

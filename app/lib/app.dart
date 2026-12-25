@@ -1,11 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:intl/intl.dart' show DateFormat;
 
 import 'api.dart';
 import 'l10n/app_localizations.dart';
+import 'languages.dart';
 import 'opening.dart';
 import 'screen.dart';
 import 'session.dart' as s;
@@ -80,7 +80,7 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           themeMode: session.theme,
           locale: session.locale,
           supportedLocales: AppLocalizations.supportedLocales,
-          localizationsDelegates: const [...AppLocalizations.localizationsDelegates, FlutterQuillLocalizations.delegate],
+          localizationsDelegates: languageDelegates,
           home: !_opened
               ? Opening(
                   least: widget.opening,
@@ -131,9 +131,7 @@ class _Shell extends StatelessWidget {
             onSelected: (code) => session.setLanguage(code.isEmpty ? null : code),
             itemBuilder: (_) => [
               PopupMenuItem(value: '', child: Text(t.sameAsDevice)),
-              const PopupMenuItem(value: 'en', child: Text('English')),
-              const PopupMenuItem(value: 'de', child: Text('Deutsch')),
-              const PopupMenuItem(value: 'ar', child: Text('العربية')),
+              for (final l in appLanguages.entries) PopupMenuItem(value: l.key, child: Text(l.value)),
             ],
           ),
           IconButton(
@@ -194,7 +192,7 @@ class _Shell extends StatelessWidget {
         s.Step.code => _CodePage(session),
         s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),
         s.Step.review => _Page(t.reviewTitle, body: t.reviewBody, session: session, children: [_other(t.back, session.back)]),
-        s.Step.blocked => _Page(t.blockedTitle, body: t.blockedBody, session: session, children: [_main(t.unblock, session.unblock)]),
+        s.Step.blocked => _Page(t.blockedTitle, body: session.emailConfirmed ? t.unblockNext : t.blockedBody, session: session, children: [_main(t.unblock, session.unblock)]),
         s.Step.account => const SizedBox.shrink(),
         s.Step.deleted => _Page(t.deletedTitle,
             body: session.storeStillCharging ? t.deletedStore : null,
@@ -217,6 +215,8 @@ String _words(AppLocalizations t, ApiError e) => switch (e.name) {
       'emails_used_up' => t.errEmailsUsed,
       'offline' => t.errOffline,
       'payment_not_connected' => t.storeNotConnected,
+      'needs_person' => t.errNeedsPerson,
+      'email_failed' => t.errEmailFailed,
       _ => t.errOther,
     };
 
@@ -275,7 +275,7 @@ class _AgePageState extends State<_AgePage> {
   @override
   Widget build(BuildContext context) {
     final t = AppLocalizations.of(context);
-    final months = DateFormat.MMMM(Localizations.localeOf(context).toString());
+    final months = DateFormat.MMMM(dateLanguage(context));
     return _Page(t.ageTitle, body: t.ageBody, session: widget.session, children: [
       DropdownButtonFormField<int>(
         key: const Key('month'),

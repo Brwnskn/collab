@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CollabRater private dashboard</title>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body class="owner">
+<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b><span>Private dashboard</span></header>
+<main>
+<p id="message" role="alert" hidden></p>
+<section id="signin" hidden>
+  <h1>Sign in</h1>
+  <form id="emailForm">
+    <label for="address">Email</label>
+    <input id="address" type="email" autocomplete="email" maxlength="254" required>
+    <button class="main">Send my code</button>
+  </form>
+  <form id="codeForm" hidden>
+    <label for="digits">6-digit code</label>
+    <input id="digits" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required>
+    <button class="main">Sign in</button>
+  </form>
+</section>
+<div id="board" hidden>
+  <section class="red" id="alertsBox"><h2>Red alerts</h2><p>These show the kind of danger and the account. The words that were typed are never saved.</p><div id="alerts"></div></section>
+  <section><h2>Reported as under 18</h2><div id="reports"></div></section>
+  <section><h2>Sign-ups to check</h2><p>Their country didn’t match or couldn’t be read. Letting them in sends them an email. Turning them away erases the sign-up.</p><div id="review"></div></section>
+  <section><h2>Today</h2><dl id="numbers"></dl><h3>Built-in AIs</h3><div id="ais"></div></section>
+  <section><h2>Blocked accounts</h2><div id="blocked"></div></section>
+  <section><h2>What was done here</h2><div id="log"></div></section>
+  <button id="refresh">Refresh</button>
+  <button id="out">Sign out</button>
+</div>
+</main>
+<script src="/owner.js"></script>
+</body>
+</html>

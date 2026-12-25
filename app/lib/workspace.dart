@@ -5,7 +5,9 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 import 'ai.dart';
+import 'api.dart';
 import 'models.dart';
+import 'relay.dart';
 import 'safety.dart';
 import 'vault.dart';
 
@@ -28,6 +30,13 @@ class Workspace extends ChangeNotifier {
   final Duration practicePause;
   final VoidCallback? onUnderage;
 
+  /// The way to the built-in AIs. Test copies have none and use practice answers.
+  Relay? relay;
+  String? _turn;
+  String? _turnChat;
+  DateTime? _turnAt;
+  int _sinceBeat = 0;
+
   List<Chat> chats = [];
   List<Project> projects = [];
   List<Doc> docs = [];
@@ -41,6 +50,8 @@ class Workspace extends ChangeNotifier {
   bool paid = false;
   String region = 'us';
   String country = 'US';
+  int cents = 250;
+  Account? _account;
   bool ready = false;
   bool damaged = false;
   Chat? current;
@@ -57,6 +68,20 @@ class Workspace extends ChangeNotifier {
   Timer? _timer;
   Timer? _saveLater;
   void Function(Message)? onFinished;
+
+  /// Takes over what the server says about the account: the plan, the place, the price and the count.
+  void applyAccount(Account? a) {
+    if (practice || a == null || identical(a, _account)) return;
+    _account = a;
+    paid = a.paid;
+    country = a.country;
+    region = a.region;
+    cents = a.cents;
+    if (a.usage case final u?) usage.take(u);
+    // The free AIs differ by place, so chats opened before sign-in may need another one.
+    if (ready) chats.forEach(_fixTeam);
+    changed();
+  }
 
   Future<void> open() async {
     try {
@@ -202,7 +227,9 @@ class Workspace extends ChangeNotifier {
       return keyedAi(ai, _keys[ai]!, () => _openClient = _makeClient());
     }
     if (practice) return PracticeAi(ai, pause: practicePause);
-    // The built-in AIs need the relay, which is not online yet.
+    if (relay case final r?) {
+      if (_turn case final turn?) return r.ai(ai, turn, () => _openClient = _makeClient());
+    }
     throw const AiProblem('not_open');
   }
 
@@ -315,6 +342,11 @@ class Workspace extends ChangeNotifier {
     final last = _lastActive;
     if (!paid && last != null && (busy || now.difference(last) < const Duration(minutes: 5))) {
       usage.seconds += seconds;
+      _sinceBeat += seconds;
+      if (relay != null && _sinceBeat >= 60) {
+        _sinceBeat = 0;
+        unawaited(_beat());
+      }
       changed();
     } else if (before != usage.week) {
       changed();
@@ -322,6 +354,50 @@ class Workspace extends ChangeNotifier {
   }
 
   void _active() => _lastActive = _clock();
+
+  Future<void> _beat() async {
+    try {
+      usage.take(await relay!.active());
+      notifyListeners();
+    } on AiProblem {
+      // The count on this device carries on until the server answers again.
+    }
+  }
+
+  /// Has the server check and count a message before the built-in AIs see it.
+  /// Returns false, with the reason in [blockedBy], when it must not go out.
+  Future<bool> _openTurn(Chat c, String words) async {
+    _turn = null;
+    final way = relay;
+    if (way == null) {
+      blockedBy = 'not_open';
+      return false;
+    }
+    final Turn t;
+    try {
+      t = await way.turn('${_transcript(c, most: 12)}\n\nUser: ${words.replaceAll('\n', ' ')}');
+    } on AiProblem catch (e) {
+      blockedBy = const {'limit', 'not_open', 'offline'}.contains(e.name) ? e.name : 'safety_failed';
+      return false;
+    }
+    if (t.usage case final u?) usage.take(u);
+    if (t.result == 'ok' && t.id != null) {
+      if (t.care) c.crisis = true;
+      _turn = t.id;
+      _turnChat = c.id;
+      _turnAt = _clock();
+      return true;
+    }
+    if (t.result == 'underage') {
+      onUnderage?.call();
+      return false;
+    }
+    blockedBy = switch (t.result) { 'hours' || 'messages' => t.result, 'hate' => 'safety_hate', _ => 'safety_harm' };
+    return false;
+  }
+
+  bool _turnStillGood(Chat c) =>
+      _turn != null && _turnChat == c.id && _clock().difference(_turnAt!) < const Duration(minutes: 15);
 
   DateTime get hoursReturn => Usage.monday(_clock()).add(const Duration(days: 7));
 
@@ -474,8 +550,9 @@ class Workspace extends ChangeNotifier {
     usage.refresh(_clock());
     final asked = to == null ? [for (final s in c.seats) s.ai] : [to];
     final usesBuiltIn = asked.any((a) => !hasKey(a));
-    // Someone in crisis is never cut off by a limit.
-    if (!paid && !c.crisis) {
+    final byRelay = usesBuiltIn && !practice;
+    // Someone in crisis is never cut off by a limit. The server decides for the built-in AIs.
+    if (!byRelay && !paid && !c.crisis) {
       if (usage.secondsLeft <= 0) blockedBy = 'hours';
       if (blockedBy == null && usesBuiltIn && usage.messagesLeft <= 0) blockedBy = 'messages';
       if (blockedBy != null) {
@@ -488,27 +565,31 @@ class Workspace extends ChangeNotifier {
     _active();
     notifyListeners();
     try {
-      final result = await _checkSafety(c, words, files);
-      if (_stopped) return false;
-      if (result == null) {
-        blockedBy = 'safety_failed';
-        return false;
-      }
-      if (result.underage) {
-        onUnderage?.call();
-        return false;
-      }
-      if (result.person) c.crisis = true;
-      if (result.blocks) {
-        blockedBy = result.category == 'hate' || result.category == 'groups' ? 'safety_hate' : 'safety_harm';
-        return false;
+      if (byRelay) {
+        if (!await _openTurn(c, words) || _stopped) return false;
+      } else {
+        final result = await _checkSafety(c, words, files);
+        if (_stopped) return false;
+        if (result == null) {
+          blockedBy = 'safety_failed';
+          return false;
+        }
+        if (result.underage) {
+          onUnderage?.call();
+          return false;
+        }
+        if (result.person) c.crisis = true;
+        if (result.blocks) {
+          blockedBy = result.category == 'hate' || result.category == 'groups' ? 'safety_hate' : 'safety_harm';
+          return false;
+        }
       }
       c.messages.add(Message(who: 'user', name: '', text: words, files: files));
       if (c.title.isEmpty) {
         final first = words.isEmpty ? files.first.name : words.split('\n').first;
         c.title = first.length > 48 ? '${first.substring(0, 48)}…' : first;
       }
-      if (usesBuiltIn && !paid) usage.messages++;
+      if (usesBuiltIn && !paid && !byRelay) usage.messages++;
       changed();
       if (to != null) {
         await _speak(c, to, Ask.answer, 'The user is asking only you.');
@@ -556,9 +637,26 @@ class Workspace extends ChangeNotifier {
     final replies = c.messages.skip(from).where((m) => m.isAi && m.text.isNotEmpty).toList();
     final ai = replies.map((m) => m.who).where(hasKey).firstOrNull;
     // Practice answers are written by us and need no check.
-    if (ai == null) return;
+    if (ai == null && practice) return;
+    void takeAway(Message m) {
+      m
+        ..text = ''
+        ..proposals = []
+        ..sources = []
+        ..problem = 'removed';
+      changed();
+    }
+
     for (final m in replies) {
       if (_stopped) return;
+      if (ai == null) {
+        try {
+          if (await relay!.shouldRemove(_turn!, m.text)) takeAway(m);
+        } on AiProblem {
+          return;
+        }
+        continue;
+      }
       SafetyResult? found;
       try {
         found = SafetyResult.parse((await _ask(
@@ -575,12 +673,7 @@ class Workspace extends ChangeNotifier {
         return;
       }
       if (found != null && (found.blocks || (found.category == 'manipulation' && found.level != 'green'))) {
-        m
-          ..text = ''
-          ..proposals = []
-          ..sources = []
-          ..problem = 'removed';
-        changed();
+        takeAway(m);
       }
     }
   }
@@ -727,9 +820,13 @@ class Workspace extends ChangeNotifier {
     if (c == null || busy) return;
     _busy = true;
     _stopped = false;
+    blockedBy = null;
     _active();
     notifyListeners();
     try {
+      // These tools carry on from the last message, or count as a new one when that was a while ago.
+      final builtInHelps = !practice && c.seats.any((s) => !hasKey(s.ai));
+      if (builtInHelps && !_turnStillGood(c) && !await _openTurn(c, '')) return;
       await job(c);
     } finally {
       _done();
@@ -746,12 +843,19 @@ class Workspace extends ChangeNotifier {
 
   // --- Writing help ---
 
-  String? get _writer => settings.team.where(hasKey).firstOrNull ?? _keys.keys.firstOrNull ?? (practice ? 'mistral-small' : null);
+  String? get _writer => settings.team.where(hasKey).firstOrNull ?? _keys.keys.firstOrNull ?? (practice || relay != null ? 'mistral-small' : null);
 
   Future<List<Suggestion>> improve(String text) async {
     final ai = _writer;
     if (ai == null) throw const AiProblem('not_open');
     _stopped = false;
+    if (!hasKey(ai) && !practice) {
+      final t = await relay!.turn('The user asks for help with grammar and spelling in this text.\n\nUser: $text');
+      if (t.usage case final u?) usage.take(u);
+      if (t.result != 'ok') throw AiProblem(const {'hours', 'messages'}.contains(t.result) ? t.result : 'declined');
+      _turn = t.id;
+      _turnChat = null;
+    }
     final reply = await _ask(
       null,
       ai,

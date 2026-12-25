@@ -20,17 +20,28 @@ class Birth {
 }
 
 class SignInResult {
-  const SignInResult(this.status, this.token);
+  const SignInResult(this.status, this.token, {this.ticket});
 
-  /// 'active', 'waiting' or 'review'. Only 'active' comes with a token.
+  /// 'active', 'waiting', 'review' or 'blocked'. Only 'active' comes with a token.
   final String status;
   final String? token;
+
+  /// Shows that a blocked person has confirmed their email.
+  final String? ticket;
 }
 
 class Account {
-  const Account(this.email, {required this.paid});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 250, this.usage});
   final String email;
   final bool paid;
+  final String country;
+  final String region;
+
+  /// The monthly price where the user is, before tax.
+  final int cents;
+
+  /// What the server has counted so far.
+  final Map<String, dynamic>? usage;
 }
 
 class SignedInDevice {
@@ -56,8 +67,8 @@ abstract class Api {
   Future<void> report(String? token, String who);
   Future<void> blockForAge(String token);
 
-  /// Confirms by email and a 50-cent card charge. Needs payment to be connected.
-  Future<void> unblock(String? token);
+  /// Checks the 50-cent card charge. Returns the payment page to open, or null once the account is unblocked.
+  Future<String?> unblock(String? ticket);
 
   /// The code to show on screen. Always null outside the practice version.
   String? get practiceCode => null;
@@ -111,13 +122,20 @@ class HttpApi extends Api {
   @override
   Future<SignInResult> verify(String email, String code, String deviceName) async {
     final data = await _call('POST', '/v1/verify', body: {'email': email, 'code': code, 'deviceName': deviceName});
-    return SignInResult(data['status'] as String, data['token'] as String?);
+    return SignInResult(data['status'] as String, data['token'] as String?, ticket: data['ticket'] as String?);
   }
 
   @override
   Future<Account> me(String token) async {
-    final data = await _call('GET', '/v1/me', token: token);
-    return Account(data['email'] as String, paid: data['plan'] == 'paid');
+    final data = await _call('GET', '/v1/me?offset=${DateTime.now().timeZoneOffset.inMinutes}', token: token);
+    return Account(
+      data['email'] as String,
+      paid: data['plan'] == 'paid',
+      country: data['country'] as String? ?? 'US',
+      region: data['region'] as String? ?? 'us',
+      cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 250,
+      usage: (data['usage'] as Map?)?.cast<String, dynamic>(),
+    );
   }
 
   @override
@@ -146,7 +164,8 @@ class HttpApi extends Api {
   Future<void> blockForAge(String token) => _call('POST', '/v1/block-for-age', body: const {}, token: token);
 
   @override
-  Future<void> unblock(String? token) async => throw ApiError('payment_not_connected');
+  Future<String?> unblock(String? ticket) async =>
+      (await _call('POST', '/v1/unblock', body: {'ticket': ticket}))['url'] as String?;
 }
 
 /// Lets the screens be tried with nothing online. It follows the same rules as
@@ -245,7 +264,7 @@ class PracticeApi extends Api {
   Future<void> blockForAge(String token) async {}
 
   @override
-  Future<void> unblock(String? token) async {}
+  Future<String?> unblock(String? ticket) async => null;
 
   @override
   Future<bool> deleteAccount(String token) async {

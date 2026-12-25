@@ -1,13 +1,16 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
 import 'api.dart';
 import 'app.dart';
+import 'relay.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'store.dart';
+import 'ui.dart' show openLink;
 import 'vault.dart';
 import 'workspace.dart';
 
@@ -21,13 +24,18 @@ Future<void> main() async {
     throw StateError('Build with PRACTICE=true, or with SERVER_URL set to an https address.');
   }
   final store = SecureStore();
-  final session = Session(_practice ? PracticeApi(store) : HttpApi(Uri.parse(_server)), store, practice: _practice);
+  final session = Session(_practice ? PracticeApi(store) : HttpApi(Uri.parse(_server)), store,
+      practice: _practice, openPage: openLink);
   final folder = await getApplicationSupportDirectory();
   final workspace = Workspace(
     Vault(File('${folder.path}${Platform.pathSeparator}workspace.collabrater'), store),
     practice: _practice,
     onUnderage: session.blockForAge,
   );
+  if (!_practice) {
+    workspace.relay = Relay(Uri.parse(_server), () => session.token, http.Client.new);
+    session.addListener(() => workspace.applyAccount(session.account));
+  }
   final speech = Speech();
   runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: const Duration(seconds: 3)));
   await Future.wait([session.begin(), workspace.open(), speech.begin()]);

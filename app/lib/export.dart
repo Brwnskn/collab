@@ -27,7 +27,8 @@ class Block {
   final String list; // '', bullet, ordered
 }
 
-List<Block> blocksFromDoc(List<dynamic> content) {
+/// [font] is used for words without a font of their own.
+List<Block> blocksFromDoc(List<dynamic> content, {String font = ''}) {
   final blocks = <Block>[];
   var runs = <Run>[];
   for (final op in content) {
@@ -41,7 +42,7 @@ List<Block> blocksFromDoc(List<dynamic> content) {
             bold: style['bold'] == true,
             italic: style['italic'] == true,
             underline: style['underline'] == true,
-            font: style['font'] as String?,
+            font: style['font'] as String? ?? (font.isEmpty ? null : font),
             size: double.tryParse('${style['size'] ?? ''}')));
       }
       if (i < lines.length - 1) {

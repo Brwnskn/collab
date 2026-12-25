@@ -165,7 +165,7 @@
   "documentOptions": "Document options",
   "doneSound": "Play a sound when a reply finishes",
   "dueNothing": "Total due today: $0. No card needed.",
-  "dueToday": "Due today: $2.50 plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.",
+  "dueToday": "Due today: {price} plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.",
   "edit": "Edit",
   "editor": "Editor",
   "emergency": "If anyone is in danger, call {number}.",
@@ -255,7 +255,7 @@
   "light": "Light",
   "listen": "Listen",
   "load2": "ChatGPT, Claude, Gemini and Perplexity need your own key.",
-  "load3": "$2.50 a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.",
+  "load3": "{price} a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.",
   "load4": "No key yet? Start with the limited free AIs.",
   "long": "Long",
   "look": "Look",
@@ -320,7 +320,7 @@
   "practiceFree": "Practice: you’re on the free plan.",
   "practicePaid": "Practice: you’re on the paid plan. Nothing was charged.",
   "priceCovers": "The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.",
-  "priceMonth": "$2.50 a month",
+  "priceMonth": "{price} a month",
   "priceUnknown": "We don’t have a price for this model, so its cost isn’t counted here.",
   "privacy": "Privacy and data",
   "privacyBody": "Chats, documents and keys stay on this device, locked. Messages to a built-in AI pass through our service and are not stored. Each AI you use receives the chat and follows its own privacy policy.",
@@ -554,5 +554,33 @@
         "type": "String"
       }
     }
-  }
+  },
+  "@dueToday": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "@load3": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "@priceMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "unblockNext": "Your email is confirmed. If you are an adult, pay the one-time 50-cent card charge, then come back and tap the button again.",
+  "errNeedsPerson": "This account was blocked by a person, so a person has to look at it.",
+  "errEmailFailed": "The email could not be sent. Try again in a minute.",
+  "builtInUsedUp": "The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.",
+  "builtInNotOpen": "The limited free AIs aren’t open yet. You can use your own key.",
+  "freeUsedUp": "You’ve used up your free allowance for now. You can use your own key, or view the plans.",
+  "defaultFont": "Font for documents"
 }

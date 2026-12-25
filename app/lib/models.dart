@@ -203,7 +203,8 @@ class Settings {
     ..models = ((j['models'] as Map?) ?? {}).cast<String, String>()
     ..team = ((j['team'] as List?) ?? const ['gpt-oss', 'gemini-flash', 'mistral-small']).cast<String>()
     ..paymentNoticeSeen = j['paymentNoticeSeen'] ?? false
-    ..voiceNoticeSeen = j['voiceNoticeSeen'] ?? false;
+    ..voiceNoticeSeen = j['voiceNoticeSeen'] ?? false
+    ..editorFont = j['editorFont'] ?? '';
   int rounds = 0;
   String length = 'medium';
   String instructions = '';
@@ -226,6 +227,9 @@ class Settings {
   List<String> team = ['gpt-oss', 'gemini-flash', 'mistral-small'];
   bool paymentNoticeSeen = false;
   bool voiceNoticeSeen = false;
+
+  /// The font new documents are written in. Empty means the app's own.
+  String editorFont = '';
   Json toJson() => {
         'rounds': rounds,
         'length': length,
@@ -249,6 +253,7 @@ class Settings {
         'team': team,
         'paymentNoticeSeen': paymentNoticeSeen,
         'voiceNoticeSeen': voiceNoticeSeen,
+        'editorFont': editorFont,
       };
 }
 
@@ -289,6 +294,14 @@ class Usage {
       week = thisWeek;
       seconds = 0;
     }
+  }
+
+  /// Takes over the server's count, which is the one that decides.
+  void take(Json count) {
+    day = count['day'] as String? ?? day;
+    week = count['week'] as String? ?? week;
+    messages = (count['messages'] as num?)?.toInt() ?? messages;
+    seconds = (count['seconds'] as num?)?.toInt() ?? seconds;
   }
 
   int get messagesLeft => max(0, messagesPerDay - messages);

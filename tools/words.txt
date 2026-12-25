@@ -53,7 +53,7 @@ discussion|Discussion controls|Gesprächssteuerung
 documentOptions|Document options|Dokumentoptionen
 doneSound|Play a sound when a reply finishes|Ton abspielen, wenn eine Antwort fertig ist
 dueNothing|Total due today: $0. No card needed.|Heute fällig: 0 $. Keine Karte nötig.
-dueToday|Due today: $2.50 plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.|Heute fällig: 2,50 $ zuzüglich Steuern. Verlängert sich monatlich zum gleichen Preis, bis du kündigst. Der Store zeigt den genauen Betrag vor der Zahlung.
+dueToday|Due today: {price} plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.|Heute fällig: {price} zuzüglich Steuern. Verlängert sich monatlich zum gleichen Preis, bis du kündigst. Der Store zeigt den genauen Betrag vor der Zahlung.
 edit|Edit|Bearbeiten
 editor|Editor|Editor
 emergency|If anyone is in danger, call {number}.|Wenn jemand in Gefahr ist, ruf {number} an.
@@ -102,7 +102,7 @@ leftNow|{messages} of 20 messages left today, {hours} h {minutes} min left this 
 light|Light|Hell
 listen|Listen|Anhören
 load2|ChatGPT, Claude, Gemini and Perplexity need your own key.|ChatGPT, Claude, Gemini und Perplexity brauchen deinen eigenen Schlüssel.
-load3|$2.50 a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.|2,50 $ im Monat: kein Zeitlimit, keine Grenze von 20 Nachrichten, keine Werbung. Die KIs sind getrennt.
+load3|{price} a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.|{price} im Monat: kein Zeitlimit, keine Grenze von 20 Nachrichten, keine Werbung. Die KIs sind getrennt.
 load4|No key yet? Start with the limited free AIs.|Noch kein Schlüssel? Beginne mit den begrenzten kostenlosen KIs.
 long|Long|Lang
 look|Look|Aussehen
@@ -146,7 +146,7 @@ plansTitle|Plans|Tarife
 practiceFree|Practice: you’re on the free plan.|Übung: Du nutzt den kostenlosen Tarif.
 practicePaid|Practice: you’re on the paid plan. Nothing was charged.|Übung: Du nutzt den bezahlten Tarif. Es wurde nichts berechnet.
 priceCovers|The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.|Der Preis deckt den Dienst von CollabRater, nicht die KI-Modelle. Grenzen und Kosten der KI-Unternehmen gelten weiterhin.
-priceMonth|$2.50 a month|2,50 $ im Monat
+priceMonth|{price} a month|{price} im Monat
 priceUnknown|We don’t have a price for this model, so its cost isn’t counted here.|Für dieses Modell haben wir keinen Preis, daher zählen seine Kosten hier nicht mit.
 privacy|Privacy and data|Datenschutz und Daten
 privacyBody|Chats, documents and keys stay on this device, locked. Messages to a built-in AI pass through our service and are not stored. Each AI you use receives the chat and follows its own privacy policy.|Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Nachrichten an eine eingebaute KI laufen durch unseren Dienst und werden nicht gespeichert. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.
@@ -266,3 +266,10 @@ problemRemoved|This reply was removed because it breaks our safety rules. The ot
 geminiNote|Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.|Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.
 openingLine|Let’s create something together|Lass uns gemeinsam etwas erschaffen
 openingTime|Starting CollabRater… {seconds} s|CollabRater startet … {seconds} s
+unblockNext|Your email is confirmed. If you are an adult, pay the one-time 50-cent card charge, then come back and tap the button again.|Deine E-Mail-Adresse ist bestätigt. Wenn du erwachsen bist, zahle einmalig 50 Cent per Karte. Komm dann zurück und tippe erneut auf die Schaltfläche.
+errNeedsPerson|This account was blocked by a person, so a person has to look at it.|Dieses Konto wurde von einer Person gesperrt, daher muss eine Person es prüfen.
+errEmailFailed|The email could not be sent. Try again in a minute.|Die E-Mail konnte nicht gesendet werden. Versuch es in einer Minute erneut.
+builtInUsedUp|The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.|Die begrenzten kostenlosen KIs haben eine Grenze ihrer Betreiber erreicht. Versuch es später erneut oder nutze deinen eigenen Schlüssel.
+builtInNotOpen|The limited free AIs aren’t open yet. You can use your own key.|Die begrenzten kostenlosen KIs sind noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.
+freeUsedUp|You’ve used up your free allowance for now. You can use your own key, or view the plans.|Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst deinen eigenen Schlüssel nutzen oder dir die Tarife ansehen.
+defaultFont|Font for documents|Schriftart für Dokumente
