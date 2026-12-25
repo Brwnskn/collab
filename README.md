@@ -6,7 +6,7 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 `server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app: sign-in, group chat, lead AI and supporting AIs, shared plan, both AI lists, users' own keys, writing editor, voice, files, web search, combined answer, watchdog, code review, projects, Word and PDF export, cost tracker, limits, plans, ads space, safety checks, backup and settings.
 
-`tools/words.txt` holds most of the app's words in English and German. After a change, run `python3 tools/make_words.py`.
+`tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 23 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged.
 
 | Step | What it does |
 | --- | --- |
@@ -18,6 +18,23 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 | Account | Signed-in devices, sign out, sign out everywhere, delete account |
 
 There are no passwords.
+
+### Built-in AIs, limits and safety
+
+| Part | What it does |
+| --- | --- |
+| Built-in AIs | Messages go through the server to the AI and back. The words are never stored or logged |
+| Safety check | Runs on the server before a message goes out, and on each answer. If it can't finish, nothing is sent |
+| Counting | 20 messages a day and 6 active hours a week on the free plan. The server's count decides. Someone in crisis is never cut off |
+| Red alerts | Save the kind of danger and the account, never the words, and email the owner. At most 5 alert emails a day |
+| Reports | One per person per account. A report alone blocks nobody |
+| Blocking | Under 18: undone by email code plus a 50-cent card charge. Blocked by the owner: only the owner can undo it |
+| Country prices | India $1.50, South America $1, everywhere else $2.50. Change with `COUNTRY_PRICES`. Each app store must be set to the same prices |
+| Daily backup | Account records only, locked with `BACKUP_KEY`, kept 14 days. `server/tools/restore.js` brings one back, without anyone who deleted their account |
+
+### Private dashboard
+
+Open `/owner` on the website and sign in with an email listed in `OWNER_EMAILS`. It shows red alerts, reports, sign-ups to check, today's numbers, blocked accounts and the last backup. Everyone else is told the page does not exist. The sign-in lasts 12 hours.
 
 ### Billing
 
@@ -53,21 +70,23 @@ In the test copy, the built-in AIs give practice answers, and no emails or payme
 
 ## Before real people can use it
 
-- A Cloudflare account on the free plan, with no card on file.
+- A Cloudflare account on the free plan, with no card on file. It runs the server, the built-in AIs, the database and the backups.
 - A domain name, so code emails can be sent from it.
 - An email-sending account. The code is written for Resend's free plan. To use another company, change `server/src/email.js`.
-- `CODE_SECRET` (32 or more random characters), `RESEND_API_KEY` and `EMAIL_FROM`, set as Cloudflare secrets. Never put them in this repository or in a chat.
-- The database set up from `server/schema.sql`, and its ID in `server/wrangler.toml`.
+- Cloudflare secrets: `CODE_SECRET` (32 or more random characters), `BACKUP_KEY` (64 characters, 0-9 and a-f), `RESEND_API_KEY`, `EMAIL_FROM` and `GEMINI_API_KEY`. Never put them in this repository or in a chat. Keep a copy of `BACKUP_KEY` somewhere safe: without it no backup can be opened.
+- `OWNER_EMAILS` and `SITE_URL` in `server/wrangler.toml`.
+- The database set up from `server/schema.sql`, the backup storage created, and both IDs in `server/wrangler.toml`.
 - The lawyer's final safety notice and blocked-country list. The list in the code is a draft.
 - A review by an experienced developer, as the build plan asks.
+- A fluent speaker for each language. The translations were made by an AI and nobody has checked them yet.
+
+The free Cloudflare plan gives 10,000 "neurons" a day for all users together. By our estimate that is roughly 40 to 60 messages a day to the built-in AIs. After that they stop until the next day, and nothing is billed.
 
 ## Not built yet
 
-- The relay that makes the built-in AIs real, usage counting on the server, and the private dashboard with red alerts
-- The server side of "Report an account" and of blocking and unblocking an account (the app's side is built)
+- Taking the 50-cent unblock charge. The rest of unblocking is built and tested with a pretend card
 - Store purchase checks, which need each store's developer account
+- Stripe for the website and Linux: built, switched off, and left for last
 - A real ad service. The app shows a sample ad
-- Menus beyond English and German. Arabic covers only the sign-in screens, and other languages show English. A fluent speaker must check them all
-- A default font setting for the editor
-- Country prices, and a way to approve people held for review
-- Daily backups on the server
+- EuroLLM and Apertus, which need a company that hosts them. They are only for Europe, which isn't open yet
+- The website and the private dashboard are in English only

@@ -2,7 +2,7 @@ name: Windows test copy
 
 on:
   push:
-    paths: ['app/**', '.github/workflows/windows-test-copy.yml']
+    paths: ['app/**', 'server/**', '.github/workflows/windows-test-copy.yml']
 
 permissions:
   contents: read
@@ -29,6 +29,14 @@ jobs:
       # Notices about features Flutter will move later do not stop the build. Errors and warnings do.
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # The app and the server together.
+      - run: |
+          (cd ../server && node src/local.js > /tmp/server.log 2>&1 &)
+          sleep 3
+          SERVER_LOG=/tmp/server.log flutter test test_server/live_test.dart || { cat /tmp/server.log; exit 1; }
 
   windows:
     needs: check
