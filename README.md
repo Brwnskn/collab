@@ -4,7 +4,9 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 ## What is built
 
-`server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app, which has the sign-in screens so far.
+`server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app: sign-in, group chat, lead AI and supporting AIs, shared plan, both AI lists, users' own keys, writing editor, voice, files, web search, combined answer, watchdog, code review, projects, Word and PDF export, cost tracker, limits, plans, ads space, safety checks, backup and settings.
+
+`tools/words.txt` holds most of the app's words in English and German. After a change, run `python3 tools/make_words.py`.
 
 | Step | What it does |
 | --- | --- |
@@ -45,7 +47,9 @@ GitHub builds a test copy each time the app changes.
 4. Right-click the downloaded file and choose Extract All.
 5. Open the new folder and run `collabrater.exe`. Windows may warn that the publisher is unknown, because test copies are not signed.
 
-The test copy is for practice. It shows the sign-in code on the screen, sends nothing, and forgets everything when it closes.
+The download only appears after every test passes, including a walk through the real app on Windows.
+
+In the test copy, the built-in AIs give practice answers, and no emails or payments happen. ChatGPT, Claude, Gemini and Perplexity are real once you add a key, and that company can charge you. Your work stays saved on the computer. Tap the yellow bar for test tools.
 
 ## Before real people can use it
 
@@ -59,10 +63,11 @@ The test copy is for practice. It shows the sign-in code on the screen, sends no
 
 ## Not built yet
 
-- The rest of the app: AI lists, group chat, shared plan, work tools, safety system and plans
-- Menus in the other languages. English and German are written, and Arabic is a test of right-to-left layout. A fluent speaker must check them
-- The 6-hour and 20-message limits, and ads
-- Card purchases on the website in countries other than the US
-- A way to approve people held for review (comes with the private dashboard)
-- Blocking a suspected underage account, and the 50-cent unblock (needs Stripe)
-- Daily backups
+- The relay that makes the built-in AIs real, usage counting on the server, and the private dashboard with red alerts
+- The server side of "Report an account" and of blocking and unblocking an account (the app's side is built)
+- Store purchase checks, which need each store's developer account
+- A real ad service. The app shows a sample ad
+- Menus beyond English and German. Arabic covers only the sign-in screens, and other languages show English. A fluent speaker must check them all
+- A default font setting for the editor
+- Country prices, and a way to approve people held for review
+- Daily backups on the server

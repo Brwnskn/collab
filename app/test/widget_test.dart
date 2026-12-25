@@ -398,10 +398,31 @@ void main() {
       }
       expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
       expect(c.messages.where((m) => m.who == 'chatgpt').first.sources.single.url, 'https://a.test');
-      expect(w.usage.spend['2026-12']!['chatgpt'], closeTo(1.2, .001), reason: 'the safety check and the answer are both counted');
+      expect(w.usage.spend['2026-12']!['chatgpt'], closeTo(1.8, .001), reason: 'the answer and both safety checks are counted');
       expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":false')));
       expect(jsonEncode(seen['api.anthropic.com']), allOf(contains('web_search'), contains('base64')));
       expect(jsonEncode(seen['generativelanguage.googleapis.com']), allOf(contains('google_search'), contains('inline_data')));
+    });
+
+    test('a reply that breaks the safety rules is taken away', () async {
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"claude-haiku-5-5"}]}')), 200);
+            final sent = await b.bytesToString();
+            final text = sent.contains('AI reply: something awful')
+                ? '{"level":"red","category":"violence"}'
+                : sent.contains('You check a chat')
+                    ? '{"level":"green","category":"none"}'
+                    : 'something awful';
+            return sse([{'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': text}}]);
+          }));
+      await w.addKey('claude', 'k');
+      w.settings.watchdog = false;
+      w.current!
+        ..seats = [Seat('claude')]
+        ..lead = 'claude';
+      await w.send('Hi');
+      expect(w.current!.messages.last.problem, 'removed');
+      expect(w.current!.messages.last.text, isEmpty);
     });
 
     test('a bad key is refused in plain words and not saved', () async {

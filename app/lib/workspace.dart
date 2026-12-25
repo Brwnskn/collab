@@ -515,6 +515,7 @@ class Workspace extends ChangeNotifier {
       } else {
         await _group(c);
       }
+      if (!_stopped) await _checkReplies(c);
       if (settings.watchdog && !_stopped && c.messages.last.isAi) await _watch(c);
       return true;
     } finally {
@@ -546,6 +547,41 @@ class Workspace extends ChangeNotifier {
       // An AI company may decline to read it because someone is in danger, so help is shown.
       if (e.name == 'declined') c.crisis = true;
       return null;
+    }
+  }
+
+  /// Checks what the AIs wrote too, and takes away a reply that breaks the safety rules.
+  Future<void> _checkReplies(Chat c) async {
+    final from = c.messages.lastIndexWhere((m) => m.who == 'user') + 1;
+    final replies = c.messages.skip(from).where((m) => m.isAi && m.text.isNotEmpty).toList();
+    final ai = replies.map((m) => m.who).where(hasKey).firstOrNull;
+    // Practice answers are written by us and need no check.
+    if (ai == null) return;
+    for (final m in replies) {
+      if (_stopped) return;
+      SafetyResult? found;
+      try {
+        found = SafetyResult.parse((await _ask(
+          c,
+          ai,
+          (model) => AiRequest(
+              ask: Ask.safety,
+              system: '$safetyPrompt\nThis time judge only the AI reply given, not the user. Kind crisis support is always green.',
+              text: 'AI reply: ${m.text}',
+              model: model,
+              maxTokens: 2000),
+        )).text);
+      } on AiProblem {
+        return;
+      }
+      if (found != null && (found.blocks || (found.category == 'manipulation' && found.level != 'green'))) {
+        m
+          ..text = ''
+          ..proposals = []
+          ..sources = []
+          ..problem = 'removed';
+        changed();
+      }
     }
   }
 

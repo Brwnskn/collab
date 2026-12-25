@@ -206,7 +206,7 @@
   "priceMonth": "2,50 $ im Monat",
   "priceUnknown": "Für dieses Modell haben wir keinen Preis, daher zählen seine Kosten hier nicht mit.",
   "privacy": "Datenschutz und Daten",
-  "privacyBody": "Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.",
+  "privacyBody": "Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Nachrichten an eine eingebaute KI laufen durch unseren Dienst und werden nicht gespeichert. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.",
   "problemCredit": "{ai} meldet, dass dein Konto dort kein Guthaben mehr hat. Lade es auf der Website auf.",
   "problemDeclined": "{ai} hat das abgelehnt. Die Grenze stammt von diesem Unternehmen, nicht von CollabRater. Du kannst eine andere KI versuchen.",
   "problemFile": "{ai} kann diese Datei nicht lesen.",
@@ -318,5 +318,7 @@
   "you": "Du",
   "youDecide": "Du entscheidest über jeden Vorschlag.",
   "yourChats": "Deine Chats",
-  "yourMessage": "Deine Nachricht"
+  "yourMessage": "Deine Nachricht",
+  "problemRemoved": "Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt. Die anderen machen weiter.",
+  "geminiNote": "Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates."
 }

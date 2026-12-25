@@ -323,7 +323,7 @@
   "priceMonth": "$2.50 a month",
   "priceUnknown": "We don’t have a price for this model, so its cost isn’t counted here.",
   "privacy": "Privacy and data",
-  "privacyBody": "Chats, documents and keys stay on this device, locked. Each AI you use receives the chat and follows its own privacy policy.",
+  "privacyBody": "Chats, documents and keys stay on this device, locked. Messages to a built-in AI pass through our service and are not stored. Each AI you use receives the chat and follows its own privacy policy.",
   "problemCredit": "{ai} says your account there has no credit left. Add some on its website.",
   "@problemCredit": {
     "placeholders": {
@@ -543,5 +543,7 @@
   "you": "You",
   "youDecide": "You decide on each one.",
   "yourChats": "Your chats",
-  "yourMessage": "Your message"
+  "yourMessage": "Your message",
+  "problemRemoved": "This reply was removed because it breaks our safety rules. The others carry on.",
+  "geminiNote": "Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private."
 }

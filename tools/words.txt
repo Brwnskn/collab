@@ -149,7 +149,7 @@ priceCovers|The price covers the CollabRater service, not the AI models. Limits 
 priceMonth|$2.50 a month|2,50 $ im Monat
 priceUnknown|We don’t have a price for this model, so its cost isn’t counted here.|Für dieses Modell haben wir keinen Preis, daher zählen seine Kosten hier nicht mit.
 privacy|Privacy and data|Datenschutz und Daten
-privacyBody|Chats, documents and keys stay on this device, locked. Each AI you use receives the chat and follows its own privacy policy.|Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.
+privacyBody|Chats, documents and keys stay on this device, locked. Messages to a built-in AI pass through our service and are not stored. Each AI you use receives the chat and follows its own privacy policy.|Chats, Dokumente und Schlüssel bleiben gesperrt auf diesem Gerät. Nachrichten an eine eingebaute KI laufen durch unseren Dienst und werden nicht gespeichert. Jede KI, die du nutzt, erhält den Chat und folgt ihrer eigenen Datenschutzrichtlinie.
 problemCredit|{ai} says your account there has no credit left. Add some on its website.|{ai} meldet, dass dein Konto dort kein Guthaben mehr hat. Lade es auf der Website auf.
 problemDeclined|{ai} declined this. The limit is that company’s, not CollabRater’s. You can try another AI.|{ai} hat das abgelehnt. Die Grenze stammt von diesem Unternehmen, nicht von CollabRater. Du kannst eine andere KI versuchen.
 problemFile|{ai} can’t read this file.|{ai} kann diese Datei nicht lesen.
@@ -262,3 +262,5 @@ you|You|Du
 youDecide|You decide on each one.|Du entscheidest über jeden Vorschlag.
 yourChats|Your chats|Deine Chats
 yourMessage|Your message|Deine Nachricht
+problemRemoved|This reply was removed because it breaks our safety rules. The others carry on.|Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt. Die anderen machen weiter.
+geminiNote|Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.|Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.

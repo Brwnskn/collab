@@ -174,6 +174,7 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'bad_key' => t.problemKey(ai),
       'limit' => t.problemLimit(ai),
       'declined' => t.problemDeclined(ai),
+      'removed' => t.problemRemoved,
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),
       'offline' => t.problemOffline(ai),

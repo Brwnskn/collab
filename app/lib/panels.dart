@@ -30,6 +30,7 @@ class AiPicker extends StatelessWidget {
             Text(t.pickBody),
             heading(context, t.freeList),
             Text(t.freeListNote, style: soft(context)),
+            if (w.builtIn.any((a) => a.id == 'gemini-flash')) Text(t.geminiNote, style: soft(context)),
             for (final a in w.builtIn) _row(context, t, c, a),
             ExpansionTile(
               key: const Key('paidList'),
