@@ -204,7 +204,9 @@ class Settings {
     ..team = ((j['team'] as List?) ?? const ['gpt-oss', 'gemini-flash', 'mistral-small']).cast<String>()
     ..paymentNoticeSeen = j['paymentNoticeSeen'] ?? false
     ..voiceNoticeSeen = j['voiceNoticeSeen'] ?? false
-    ..editorFont = j['editorFont'] ?? '';
+    ..editorFont = j['editorFont'] ?? ''
+    ..setUp = j['setUp'] ?? false
+    ..place = j['place'] ?? '';
   int rounds = 0;
   String length = 'medium';
   String instructions = '';
@@ -227,6 +229,12 @@ class Settings {
   List<String> team = ['gpt-oss', 'gemini-flash', 'mistral-small'];
   bool paymentNoticeSeen = false;
   bool voiceNoticeSeen = false;
+
+  /// True once the setup is done and an AI has really answered.
+  bool setUp = false;
+
+  /// Where the user says they live: us, eu, sea or other. It decides which free keys are offered.
+  String place = '';
 
   /// The font new documents are written in. Empty means the app's own.
   String editorFont = '';
@@ -254,6 +262,8 @@ class Settings {
         'paymentNoticeSeen': paymentNoticeSeen,
         'voiceNoticeSeen': voiceNoticeSeen,
         'editorFont': editorFont,
+        'setUp': setUp,
+        'place': place,
       };
 }
 

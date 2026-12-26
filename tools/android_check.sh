@@ -7,7 +7,7 @@ helper=$!
 trap 'kill $helper 2>/dev/null || true; python3 ../tools/show_pictures.py "$pictures" || true' EXIT
 adb shell settings put secure show_ime_with_hard_keyboard 0
 
-flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=PICTURES=http://10.0.2.2:9999
+flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=false --dart-define=PICTURES=http://10.0.2.2:9999
 # Old Android has no Documents folder, and says so with an error.
 pkill -f 'GradleDaemon|KotlinCompileDaemon' || true
 

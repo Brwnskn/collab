@@ -406,7 +406,67 @@ class Perplexity extends KeyedAi {
   }
 }
 
+/// Companies that all talk the same way: Groq (which runs GPT-OSS), Mistral and AI Singapore.
+class PlainChatAi extends KeyedAi {
+  PlainChatAi(super.key, super.makeClient, this.host, this.path, this.wanted, {this.pictures = false});
+  final String host;
+  final String path;
+
+  /// Which of the company's models are for chatting.
+  final bool Function(String model) wanted;
+  final bool pictures;
+  @override
+  bool canRead(Attachment f) => f.text != null || (pictures && f.mime.startsWith('image/'));
+  @override
+  Uri url(AiRequest r) => Uri.https(host, '$path/chat/completions');
+  @override
+  Map<String, String> get headers => {'authorization': 'Bearer $key'};
+  @override
+  Object body(AiRequest r) => {
+        'model': r.model,
+        'stream': true,
+        'max_tokens': r.maxTokens,
+        if (r.creativity != null) 'temperature': r.creativity,
+        // GPT-OSS thinks first. A little is enough here, and leaves more of the free limit for answers.
+        if (r.model.contains('gpt-oss')) 'reasoning_effort': 'low',
+        'messages': [
+          {'role': 'system', 'content': r.system},
+          {
+            'role': 'user',
+            'content': r.files.every((f) => f.text != null)
+                ? KeyedAi.withFiles(r)
+                : [
+                    {'type': 'text', 'text': KeyedAi.withFiles(r)},
+                    for (final f in r.files)
+                      if (f.text == null)
+                        {'type': 'image_url', 'image_url': {'url': 'data:${f.mime};base64,${base64Encode(f.bytes)}'}},
+                  ],
+          },
+        ],
+      };
+  @override
+  Iterable<AiPart> read(Map<String, dynamic> e) sync* {
+    if (e['error'] != null) throw KeyedAi.problemFor(500, jsonEncode(e));
+    for (final c in (e['choices'] as List?) ?? const []) {
+      final text = ((c as Map)['delta'] as Map?)?['content'];
+      if (text is String && text.isNotEmpty) yield AiPart(text: text);
+    }
+    final usage = (e['usage'] ?? (e['x_groq'] as Map?)?['usage']) as Map?;
+    if (usage != null) yield AiPart(inTokens: usage['prompt_tokens'] as int?, outTokens: usage['completion_tokens'] as int?);
+  }
+
+  @override
+  Future<List<String>> models() async {
+    final data = await get(Uri.https(host, '$path/models')) as Map;
+    return {for (final m in data['data'] as List) if (wanted((m as Map)['id'] as String)) m['id'] as String}.toList();
+  }
+}
+
 KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
+      'gpt-oss' => PlainChatAi(key, makeClient, 'api.groq.com', '/openai/v1', (m) => m.contains('gpt-oss') && !m.contains('safeguard')),
+      'mistral-small' => PlainChatAi(key, makeClient, 'api.mistral.ai', '/v1',
+          (m) => RegExp(r'^(open-)?(mistral|ministral)-').hasMatch(m) && !RegExp('embed|ocr|moderation').hasMatch(m), pictures: true),
+      'sea-lion' => PlainChatAi(key, makeClient, 'api.sea-lion.ai', '/v1', (m) => m.endsWith('-IT')),
       'chatgpt' => OpenAi(key, makeClient),
       'claude' => Anthropic(key, makeClient),
       'gemini' => Gemini(key, makeClient),
@@ -419,7 +479,21 @@ const keyPages = {
   'claude': 'https://platform.claude.com/settings/keys',
   'gemini': 'https://aistudio.google.com/apikey',
   'perplexity': 'https://www.perplexity.ai/account/api/keys',
+  'gpt-oss': 'https://console.groq.com/keys',
+  'mistral-small': 'https://console.mistral.ai/api-keys',
+  'sea-lion': 'https://playground.sea-lion.ai',
 };
+
+/// The company that gives out the key. It is not always the one that made the AI.
+String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', _ => a.maker };
+
+/// AIs whose company gives a free key, by place. Google allows its free key for an app's users only outside
+/// Europe, the UK and Switzerland, so there Gemini is listed with the paid ones.
+List<String> freeKeysIn(String region) => switch (region) {
+      'eu' => const ['gpt-oss', 'mistral-small'],
+      'sea' => const ['gemini', 'gpt-oss', 'mistral-small', 'sea-lion'],
+      _ => const ['gemini', 'gpt-oss', 'mistral-small'],
+    };
 
 /// The low-cost model to start with, if the key offers it.
 String startingModel(String ai, List<String> models) {
@@ -427,6 +501,9 @@ String startingModel(String ai, List<String> models) {
     'chatgpt' => const ['luna', 'mini', 'nano'],
     'claude' => const ['haiku'],
     'gemini' => const ['flash-lite', 'flash'],
+    'gpt-oss' => const ['gpt-oss-20b'],
+    'mistral-small' => const ['mistral-small-latest', 'mistral-small'],
+    'sea-lion' => const ['SEA-LION'],
     _ => const ['sonar'],
   }) {
     for (final m in models) {

@@ -230,7 +230,7 @@ class _MainScreenState extends State<MainScreen> {
                             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                             child: SizedBox(
                               width: double.infinity,
-                              child: Text('${t.testCopy} ${t.openTestTools}', textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFF3B3018), fontSize: 13)),
+                              child: Text('${w.needsKeys ? t.testCopyKeys : t.testCopy} ${t.openTestTools}', textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFF3B3018), fontSize: 13)),
                             ),
                           ),
                         ),
@@ -543,7 +543,7 @@ class _MainScreenState extends State<MainScreen> {
                 const SizedBox(height: 4),
                 if (m.problem case final p?) ...[
                   Text(problemWords(t, p, m.name)),
-                  if (p == 'limit' && !aiById(m.who).own)
+                  if (p == 'limit' && !w.hasKey(m.who) && !aiById(m.who).own)
                     Align(
                       alignment: AlignmentDirectional.centerStart,
                       child: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addOwnKey)),
@@ -587,6 +587,9 @@ class _MainScreenState extends State<MainScreen> {
       'messages' => Note(t.messagesUsed, icon: Icons.schedule, action: buttons),
       'safety_hate' => Note(t.stoppedHate, icon: Icons.block),
       'safety_failed' => Note(t.safetyFailed, icon: Icons.info_outline),
+      'limit' when w.needsKeys => Note(t.keyLimit, icon: Icons.schedule),
+      'key_failed' || 'needs_key' => Note(why == 'needs_key' ? t.needKeyFirst : t.keyFailed,
+          icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
       'limit' || 'not_open' => Note(
           why == 'limit' ? t.builtInUsedUp : t.builtInNotOpen,

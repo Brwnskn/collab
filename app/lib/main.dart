@@ -18,6 +18,8 @@ import 'workspace.dart';
 
 // Set when the app is built. A test copy uses PRACTICE and talks to nothing.
 const _practice = bool.fromEnvironment('PRACTICE');
+// Every AI runs on the user's own key. The tests on pretend phones turn this off, because they have no key.
+const _needsKeys = bool.fromEnvironment('KEYS', defaultValue: true);
 const _server = String.fromEnvironment('SERVER_URL');
 
 Future<void> main() async {
@@ -32,6 +34,7 @@ Future<void> main() async {
   final workspace = Workspace(
     Vault(File('${folder.path}${Platform.pathSeparator}workspace.collabrater'), store),
     practice: _practice,
+    needsKeys: _needsKeys,
     onUnderage: session.blockForAge,
   );
   if (!_practice) {

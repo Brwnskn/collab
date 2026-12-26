@@ -11,6 +11,7 @@ import 'languages.dart';
 import 'opening.dart';
 import 'screen.dart';
 import 'session.dart' as s;
+import 'setup.dart';
 import 'speech.dart';
 import 'tester.dart';
 import 'ui.dart' show showPanel;
@@ -57,16 +58,22 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
   s.Session get session => widget.session;
   late bool _opened = widget.opening == Duration.zero;
 
+  /// Changes only when the setup opens or closes, so the whole app is not drawn again for every word of a chat.
+  late final _setUp = ValueNotifier(widget.workspace.mustSetUp);
+  void _look() => _setUp.value = widget.workspace.mustSetUp;
+
   @override
   void initState() {
     super.initState();
     session.addListener(_leave);
+    widget.workspace.addListener(_look);
     widget.lock?.addListener(_leave);
   }
 
   @override
   void dispose() {
     session.removeListener(_leave);
+    widget.workspace.removeListener(_look);
     widget.lock?.removeListener(_leave);
     super.dispose();
   }
@@ -80,7 +87,7 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: Listenable.merge([session, widget.lock]),
+        listenable: Listenable.merge([session, widget.lock, _setUp]),
         builder: (context, _) => MaterialApp(
           navigatorKey: _navigator,
           title: 'CollabRater',
@@ -99,6 +106,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                 )
               : _locked
               ? LockPage(widget.lock!)
+              : session.step == s.Step.account && widget.workspace.mustSetUp
+              ? SetupPage(session: session, w: widget.workspace, logo: const _Logo())
               : session.step == s.Step.account
               ? MainScreen(
                   session: session,
@@ -114,13 +123,14 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                     );
                   },
                 )
-              : _Shell(session),
+              : _Shell(session, keys: widget.workspace.needsKeys),
         ),
       );
 }
 
 class _Shell extends StatelessWidget {
-  const _Shell(this.session);
+  const _Shell(this.session, {required this.keys});
+  final bool keys;
   final s.Session session;
 
   @override
@@ -157,7 +167,7 @@ class _Shell extends StatelessWidget {
       ),
       body: SafeArea(
         child: Column(children: [
-          if (session.practice) _Banner(t.testCopy),
+          if (session.practice) _Banner(keys ? t.testCopyKeys : t.testCopy),
           Expanded(
             child: Center(
               child: SingleChildScrollView(
@@ -191,6 +201,7 @@ class _Shell extends StatelessWidget {
           _Page('CollabRater', session: session, children: [_main(t.tryAgain, session.begin)]),
         s.Step.closed => _Page(t.closedTitle, session: session, showError: false),
         s.Step.welcome => _Page(t.welcomeTitle, body: t.welcomeBody, session: session, children: [
+            if (keys) _Quote(t.keyNeeded, icon: Icons.key),
             _main(t.create, session.createAccount),
             _other(t.haveAccount, session.useExistingAccount),
           ]),

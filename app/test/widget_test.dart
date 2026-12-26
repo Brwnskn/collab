@@ -773,6 +773,158 @@ void main() {
     });
   });
 
+  group('setup', () {
+    /// Stands in for Google, Groq and Mistral. Each answers in its own real format.
+    ClientMaker companies({List<Map<String, dynamic>>? sent, int? groqStatus}) => () => MockClient.streaming((r, b) async {
+          final body = await b.bytesToString();
+          if (r.method == 'GET') {
+            return http.StreamedResponse(Stream.value(utf8.encode(r.url.host.contains('google')
+                ? '{"models":[{"name":"models/gemini-3.5-flash-lite","supportedGenerationMethods":["generateContent"]}]}'
+                : r.url.host.contains('groq')
+                    ? '{"data":[{"id":"openai/gpt-oss-safeguard-20b"},{"id":"openai/gpt-oss-120b"},{"id":"openai/gpt-oss-20b"},{"id":"whisper-large-v3"}]}'
+                    : '{"data":[{"id":"mistral-embed"},{"id":"mistral-large-latest"},{"id":"mistral-small-latest"},{"id":"mistral-small-latest"}]}')), 200);
+          }
+          if (r.url.host.contains('groq') && groqStatus != null) return http.StreamedResponse(Stream.value(utf8.encode('{}')), groqStatus);
+          final j = (jsonDecode(body) as Map).cast<String, dynamic>();
+          sent?.add({'host': r.url.host, 'path': r.url.path, 'key': r.headers['authorization'], ...j});
+          final text = body.contains('You check a chat for safety') ? '{"level":"green","category":"none"}' : 'Real words from ${r.url.host}';
+          return r.url.host.contains('google')
+              ? sse([{'candidates': [{'content': {'parts': [{'text': text}]}}]}])
+              : sse([
+                  {'choices': [{'delta': {'reasoning': 'thinking'}}]},
+                  {'choices': [{'delta': {'content': text}}]},
+                  {'choices': [], 'x_groq': {'usage': {'prompt_tokens': 3, 'completion_tokens': 4}}},
+                ]);
+        });
+
+    test('free AIs answer on the user\'s own key, and nothing answers without one', () async {
+      final sent = <Map<String, dynamic>>[];
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, clock: () => DateTime(2026, 12, 26, 12), makeClient: companies(sent: sent));
+      await w.open();
+      addTearDown(w.dispose);
+      expect(w.builtIn, isEmpty);
+      expect(w.mustSetUp, isTrue);
+      expect(await w.send('Hello'), isFalse);
+      expect(w.blockedBy, 'needs_key');
+      expect(w.current!.messages, isEmpty, reason: 'no canned answers');
+
+      await w.addKey('gpt-oss', 'groq-key');
+      await w.addKey('mistral-small', 'mistral-key');
+      expect(w.modelOf('gpt-oss'), 'openai/gpt-oss-20b');
+      expect(w.keyModels['gpt-oss'], ['openai/gpt-oss-120b', 'openai/gpt-oss-20b']);
+      expect(w.modelOf('mistral-small'), 'mistral-small-latest');
+      expect(w.keyModels['mistral-small'], ['mistral-large-latest', 'mistral-small-latest']);
+      w.seatKeyed();
+      w.settings
+        ..rounds = 1
+        ..watchdog = false;
+      await w.send('Hello');
+      final who = w.current!.messages.where((m) => m.isAi).map((m) => m.who).toSet();
+      expect(who, {'gpt-oss', 'mistral-small'});
+      expect(w.current!.messages.where((m) => m.isAi).every((m) => m.text.startsWith('Real words from')), isTrue);
+      final groq = sent.firstWhere((s) => s['host'] == 'api.groq.com');
+      expect(groq['path'], '/openai/v1/chat/completions');
+      expect(groq['key'], 'Bearer groq-key');
+      expect(sent.firstWhere((s) => s['host'] == 'api.mistral.ai')['path'], '/v1/chat/completions');
+      expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
+    });
+
+    test('when one free key is used up, another AI does the safety check', () async {
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, clock: () => DateTime(2026, 12, 26, 12), makeClient: companies(groqStatus: 429));
+      await w.open();
+      addTearDown(w.dispose);
+      await w.addKey('gpt-oss', 'a');
+      w.seatKeyed();
+      expect(await w.send('Hello'), isFalse);
+      expect(w.blockedBy, 'limit');
+      await w.addKey('mistral-small', 'b');
+      w.seatKeyed();
+      expect(await w.send('Hello'), isTrue);
+    });
+
+    test('Europe is not offered Google\'s free key', () async {
+      final w = Workspace(Vault(null, MemoryStore()), needsKeys: true);
+      await w.open();
+      addTearDown(w.dispose);
+      w.setPlace('eu');
+      expect(w.freeKey.map((a) => a.id), ['gpt-oss', 'mistral-small']);
+      expect(w.ownKey.map((a) => a.id), contains('gemini'));
+      w.setPlace('us');
+      expect(w.freeKey.map((a) => a.id), contains('gemini'));
+      expect(w.ownKey.map((a) => a.id), isNot(contains('gemini')));
+    });
+
+    testWidgets('a new user goes through the whole setup on a small phone, in every language', (tester) async {
+      tester.view.physicalSize = const Size(320, 640);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final world = World();
+      await world.store.write('practiceAccounts', 'carl@example.com');
+      await world.store.write('practiceSignedIn', 'carl@example.com');
+      await world.store.write('token', 'practice');
+      final w = Workspace(Vault(null, world.store), practice: true, needsKeys: true, clock: () => world.now, makeClient: companies());
+      await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: w, speech: Speech()));
+      await w.open();
+      await world.session.begin();
+      await tester.pumpAndSettle();
+
+      Future<void> everyLanguage(String step) async {
+        for (final language in [...appLanguages.keys.where((l) => l != 'en'), 'en']) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: '$language $step');
+        }
+      }
+
+      expect(find.textContaining('can’t run without a key'), findsOneWidget);
+      await everyLanguage('lesson');
+      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull);
+      await everyLanguage('look');
+      await tap(tester, find.byKey(const Key('place')));
+      await tester.tap(find.text('United States').last);
+      await tester.pumpAndSettle();
+      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull, reason: 'no key, no going on');
+      await everyLanguage('keys');
+      for (final ai in ['gemini', 'gpt-oss', 'mistral-small']) {
+        await tap(tester, find.byKey(Key('get-$ai')));
+        if (ai == 'gemini') {
+          expect(find.textContaining('isn’t responsible for them'), findsOneWidget);
+          await tap(tester, find.byKey(const Key('yes')));
+        }
+        expect(find.textContaining('Copy the key right away'), findsOneWidget);
+        await tester.enterText(find.byKey(Key('key-$ai')), 'key-$ai');
+        await tap(tester, find.byKey(Key('test-$ai')));
+        expect(w.hasKey(ai), isTrue);
+        await tester.tap(find.byTooltip('Close').last);
+        await tester.pumpAndSettle();
+      }
+      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(w.current!.seats.map((s) => s.ai), ['gemini', 'gpt-oss', 'mistral-small']);
+      await everyLanguage('team');
+      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(find.byKey(const Key('setupDone')), findsNothing, reason: 'nobody goes on before an AI has answered');
+      await everyLanguage('try');
+      await tester.ensureVisible(find.byKey(const Key('tryIt')));
+      await tester.tap(find.byKey(const Key('tryIt')));
+      for (var i = 0; i < 400 && (i < 3 || w.busy); i++) {
+        await tester.pump(const Duration(milliseconds: 5));
+      }
+      await tester.pumpAndSettle();
+      for (final host in ['generativelanguage.googleapis.com', 'api.groq.com', 'api.mistral.ai']) {
+        expect(find.textContaining('Real words from $host'), findsWidgets);
+      }
+      await tap(tester, find.byKey(const Key('setupDone')));
+      expect(find.byKey(const Key('message')), findsOneWidget);
+      expect(w.settings.setUp, isTrue);
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      w.dispose();
+    });
+  });
+
   group('saving', () {
     test('work comes back after closing, is locked on disk, and a damaged file is kept', () async {
       final folder = await Directory.systemTemp.createTemp();

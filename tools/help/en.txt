@@ -31,11 +31,12 @@ The lead AI answers for the group. A supporting AI speaks up when it has somethi
 ! The main screen: The full CollabRater screen with labels on the menu, the AI team, the Shared plan button, the message box, the paperclip, the microphone and the Send button. This is the most useful picture in the whole help menu.
 
 # Your AI team
-## Free AIs
-The limited free AIs are built in. You don’t need an AI key or a credit card to use them. Which ones you see depends on where you are. In the United States they are GPT-OSS 20B, Gemini Flash and Mistral Small. They can run out for the day, because the companies that run them set limits.
-Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.
+## AIs with a free key
+Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too.
+Free keys have limits that the company sets. When one runs out, wait or use another AI.
+Google and Mistral may use what you type on a free key to improve their AIs. Don’t send them anything private.
 ## Paid AIs
-ChatGPT, Claude, Gemini and Perplexity need your own key. You pay that company directly for what you use. CollabRater does not add anything to that bill.
+ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill.
 ! Free and paid AIs: One column with two groups. On top, "Limited free AIs" with an open door. Below, "Paid AIs" with a key beside each name.
 ## Choose your AIs
 Open AIs from the menu, or tap Choose your AIs in the AI team panel. Tick up to three, in any mix of free and paid. To swap one, untick it first, then tick another.
@@ -50,13 +51,23 @@ AI-to-AI follow-up rounds decide how long the AIs discuss before you get the ans
 
 # Your own keys
 ## What a key is
-A key is a long code from an AI company. It lets CollabRater use your own account there. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.
+CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.
 ## Add a key
 1. Open Settings, then Keys and costs.
 2. Find the AI you want, and tap the button that opens its key page.
 3. Sign in there, make a new key and copy it.
 4. Come back, paste the key and tap Test and save.
 CollabRater tests the key before it saves it.
+## Where to get each key
+Gemini: aistudio.google.com/apikey. Free outside Europe, the UK and Switzerland.
+GPT-OSS 20B: console.groq.com/keys. Free. The company is Groq.
+Mistral Small: console.mistral.ai/api-keys. Free, but it asks for your phone number.
+SEA-LION: playground.sea-lion.ai. Free, with a Google sign-in.
+ChatGPT: platform.openai.com/api-keys. You pay OpenAI.
+Claude: platform.claude.com/settings/keys. You pay Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. You pay Perplexity.
+## Who is responsible for your keys
+You are. CollabRater doesn’t give out keys and isn’t responsible for them, for how they are used or for what they cost. Follow the rules of the company that gave you the key, and never share it.
 ! Adding a key: Four small pictures. The company’s website, a key being copied, the key pasted into CollabRater, and a green check mark.
 ## Keep your keys safe
 Your keys stay locked on this device and never go to CollabRater. For extra protection, tap Lock my keys with a password. You then enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again. Never share a key with anyone.

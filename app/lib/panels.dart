@@ -34,8 +34,13 @@ class AiPicker extends StatelessWidget {
           final c = w.current!;
           return Gap([
             Text(t.pickBody),
-            heading(context, t.freeList),
-            Text(t.freeListNote, style: soft(context)),
+            if (w.needsKeys) ...[
+              heading(context, t.freeKeys),
+              for (final a in w.freeKey) _row(context, t, c, a),
+            ] else ...[
+              heading(context, t.freeList),
+              Text(t.freeListNote, style: soft(context)),
+            ],
             if (w.builtIn.any((a) => a.id == 'gemini-flash')) Text(t.geminiNote, style: soft(context)),
             for (final a in w.builtIn) _row(context, t, c, a),
             ExpansionTile(
@@ -43,7 +48,7 @@ class AiPicker extends StatelessWidget {
               tilePadding: EdgeInsets.zero,
               shape: const Border(),
               initiallyExpanded: showPaid || c.seats.any((s) => aiById(s.ai).own),
-              title: heading(context, t.paidList),
+              title: heading(context, w.needsKeys ? t.paidKeys : t.paidList),
               subtitle: Text(t.paidListNote, style: soft(context)),
               children: [for (final a in w.ownKey) _row(context, t, c, a)],
             ),
@@ -100,6 +105,16 @@ Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = fals
 
 // --- Keys and costs ---
 
+/// What to know before getting this company's key.
+String keyNote(T t, AiInfo a, {required bool free}) => !free
+    ? t.notePaid(keyCompany(a))
+    : switch (a.id) {
+        'gemini' => t.noteGemini,
+        'gpt-oss' => t.noteGptOss,
+        'mistral-small' => t.noteMistral,
+        _ => t.noteSea,
+      };
+
 Future<void> showKeys(BuildContext context, Workspace w, {String? only}) async {
   final t = T.of(context);
   if (w.keysLocked) {
@@ -112,7 +127,7 @@ Future<void> showKeys(BuildContext context, Workspace w, {String? only}) async {
     if (!context.mounted) return;
   }
   if (!w.settings.paymentNoticeSeen) {
-    if (!await confirm(context, t.keyPayNotice, t.agree)) return;
+    if (!await confirm(context, w.needsKeys ? '${t.keyDuty}\n\n${t.keyPayNotice}' : t.keyPayNotice, t.agree)) return;
     w.settings.paymentNoticeSeen = true;
     w.changed();
     if (!context.mounted) return;
@@ -129,7 +144,7 @@ class _Keys extends StatefulWidget {
 }
 
 class _KeysState extends State<_Keys> {
-  final _fields = {for (final a in allAis) if (a.own) a.id: TextEditingController()};
+  final _fields = {for (final a in allAis) a.id: TextEditingController()};
   final _status = <String, String>{};
   String? _testing;
   Workspace get w => widget.w;
@@ -170,7 +185,7 @@ class _KeysState extends State<_Keys> {
           final spend = w.usage.spend[month] ?? const <String, double>{};
           return Gap([
             Text(t.keysBody),
-            for (final a in w.ownKey)
+            for (final a in [...w.freeKey, ...w.ownKey])
               if (widget.only == null || widget.only == a.id)
                 Card.outlined(
                   child: Padding(
@@ -192,16 +207,17 @@ class _KeysState extends State<_Keys> {
                             w.changed();
                           },
                         ),
-                        if (priceOf(w.modelOf(a.id)) == null) Text(t.priceUnknown, style: soft(context)),
+                        if (priceOf(w.modelOf(a.id)) == null && !w.freeKey.contains(a)) Text(t.priceUnknown, style: soft(context)),
                         OutlinedButton(onPressed: () => w.removeKey(a.id), child: Text(t.removeKey)),
                       ] else ...[
-                        Text(t.keySteps),
+                        Text(keyNote(t, a, free: w.freeKey.contains(a))),
+                        Text(w.freeKey.contains(a) ? t.stepsFree(keyCompany(a)) : t.stepsPaid(keyCompany(a))),
                         Align(
                           alignment: AlignmentDirectional.centerStart,
                           child: TextButton.icon(
                             onPressed: () => openLink(keyPages[a.id]!),
                             icon: const Icon(Icons.open_in_new, size: 18),
-                            label: Text(t.openKeyPage(a.maker)),
+                            label: Text(t.openKeyPage(keyCompany(a))),
                           ),
                         ),
                         TextField(
@@ -237,7 +253,7 @@ class _KeysState extends State<_Keys> {
                 w.changed();
               },
             ),
-            if (w.ownKey.any((a) => w.hasKey(a.id)))
+            if ([...w.freeKey, ...w.ownKey].any((a) => w.hasKey(a.id)))
               OutlinedButton(
                 onPressed: () async {
                   if (w.keysHavePassword) {

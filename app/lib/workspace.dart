@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -16,6 +17,7 @@ class Workspace extends ChangeNotifier {
   Workspace(
     this.vault, {
     this.practice = false,
+    this.needsKeys = false,
     DateTime Function()? clock,
     ClientMaker? makeClient,
     this.practicePause = const Duration(milliseconds: 18),
@@ -25,6 +27,9 @@ class Workspace extends ChangeNotifier {
 
   final Vault vault;
   final bool practice;
+
+  /// Every AI runs on the user's own key. Nothing is built in and there are no practice answers.
+  final bool needsKeys;
   final DateTime Function() _clock;
   final ClientMaker _makeClient;
   final Duration practicePause;
@@ -122,6 +127,10 @@ class Workspace extends ChangeNotifier {
       for (final e in ((d['keyModels'] as Map?) ?? {}).entries) e.key as String: (e.value as List).cast<String>(),
     };
     paid = practice && (d['paid'] as bool? ?? false);
+    if (needsKeys && settings.place.isNotEmpty) {
+      region = settings.place;
+      country = countryIn(region, PlatformDispatcher.instance.locale.countryCode ?? '');
+    }
   }
 
   Json _content() => {
@@ -154,8 +163,39 @@ class Workspace extends ChangeNotifier {
 
   // --- AIs and keys ---
 
-  List<AiInfo> get builtIn => [for (final a in allAis) if (!a.own && a.regions.contains(region)) a];
-  List<AiInfo> get ownKey => [for (final a in allAis) if (a.own) a];
+  List<AiInfo> get builtIn => needsKeys ? const [] : [for (final a in allAis) if (!a.own && a.regions.contains(region)) a];
+
+  /// AIs whose company gives a free key where the user lives.
+  List<AiInfo> get freeKey => needsKeys ? [for (final id in freeKeysIn(region)) aiById(id)] : const [];
+  List<AiInfo> get ownKey => [for (final a in allAis) if (a.own && !freeKey.any((f) => f.id == a.id)) a];
+  bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;
+  bool get mustSetUp => needsKeys && ready && (!settings.setUp || !hasAnyKey);
+  String get _firstAi => needsKeys ? (_keys.keys.firstOrNull ?? 'gemini') : builtIn.first.id;
+
+  /// Where the user lives. The country itself is only known when the device says so.
+  void setPlace(String place) {
+    settings.place = place;
+    region = place;
+    country = countryIn(place, PlatformDispatcher.instance.locale.countryCode ?? '');
+    changed();
+  }
+
+  /// Puts up to three AIs that have a key into the chat.
+  void seatKeyed() {
+    final c = current!;
+    final have = [for (final a in [...freeKey, ...ownKey]) if (hasKey(a.id)) a.id];
+    final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
+    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(3).toList();
+    _fixTeam(c);
+    settings.team = [for (final s in c.seats) s.ai];
+    changed();
+  }
+
+  void finishSetup() {
+    settings.setUp = true;
+    chats.forEach(_fixTeam);
+    changed(now: true);
+  }
   bool hasKey(String ai) => _keys.containsKey(ai);
   bool get keysLocked => _lockedKeys != null && _keys.isEmpty;
   bool get keysHavePassword => _lockedKeys != null;
@@ -226,6 +266,7 @@ class Workspace extends ChangeNotifier {
     if (hasKey(ai)) {
       return keyedAi(ai, _keys[ai]!, () => _openClient = _makeClient());
     }
+    if (needsKeys) throw const AiProblem('needs_key');
     if (practice) return PracticeAi(ai, pause: practicePause);
     if (relay case final r?) {
       if (_turn case final turn?) return r.ai(ai, turn, () => _openClient = _makeClient());
@@ -241,7 +282,7 @@ class Workspace extends ChangeNotifier {
       if (team.length >= 3) break;
       if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
     }
-    return team.isEmpty ? [builtIn.first.id] : team;
+    return team.isEmpty ? [_firstAi] : team;
   }
 
   Chat newChat({bool temporary = false, String? project, bool notify = true}) {
@@ -303,8 +344,8 @@ class Workspace extends ChangeNotifier {
   }
 
   void _fixTeam(Chat c) {
-    c.seats.removeWhere((s) => !usable(s.ai) && !(aiById(s.ai).own && keysLocked));
-    if (c.seats.isEmpty) c.seats.add(Seat(builtIn.first.id));
+    c.seats.removeWhere((s) => !usable(s.ai) && !((needsKeys || aiById(s.ai).own) && keysLocked));
+    if (c.seats.isEmpty) c.seats.add(Seat(_firstAi));
     if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
   }
 
@@ -547,6 +588,11 @@ class Workspace extends ChangeNotifier {
     if (c == null || busy || (words.isEmpty && files.isEmpty)) return false;
     _fixTeam(c);
     blockedBy = null;
+    if (needsKeys && !c.seats.every((s) => hasKey(s.ai))) {
+      blockedBy = 'needs_key';
+      notifyListeners();
+      return false;
+    }
     usage.refresh(_clock());
     final asked = to == null ? [for (final s in c.seats) s.ai] : [to];
     final usesBuiltIn = asked.any((a) => !hasKey(a));
@@ -571,7 +617,7 @@ class Workspace extends ChangeNotifier {
         final result = await _checkSafety(c, words, files);
         if (_stopped) return false;
         if (result == null) {
-          blockedBy = 'safety_failed';
+          blockedBy = _whyUnsafe ?? 'safety_failed';
           return false;
         }
         if (result.underage) {
@@ -612,9 +658,12 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 
+  /// Why the last safety check got no answer, when it is something the user can do something about.
+  String? _whyUnsafe;
+
   Future<SafetyResult?> _checkSafety(Chat c, String words, List<Attachment> files) async {
     final real = c.seats.map((s) => s.ai).where(hasKey).firstOrNull;
-    final ai = real ?? c.seats.first.ai;
+    _whyUnsafe = null;
     final text = '${_transcript(c, most: 12)}\n\nUser: ${words.replaceAll('\n', ' ')}';
     try {
       if (practice) {
@@ -622,8 +671,17 @@ class Workspace extends ChangeNotifier {
         final tried = SafetyResult.parse(await _collect(PracticeAi('safety', pause: Duration.zero), text))!;
         if (real == null || tried.level != 'green') return tried;
       }
-      final reply = (await _ask(c, ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
-      return SafetyResult.parse(reply);
+      // A free key can be out of requests for a minute, so the next AI in the chat does the check.
+      for (final ai in [for (final s in c.seats) if (hasKey(s.ai)) s.ai]) {
+        try {
+          final reply = (await _ask(c, ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
+          return SafetyResult.parse(reply);
+        } on AiProblem catch (e) {
+          if (e.name == 'declined' || _stopped) rethrow;
+          _whyUnsafe = const {'limit', 'offline'}.contains(e.name) ? e.name : 'key_failed';
+        }
+      }
+      return null;
     } on AiProblem catch (e) {
       // An AI company may decline to read it because someone is in danger, so help is shown.
       if (e.name == 'declined') c.crisis = true;
@@ -843,7 +901,7 @@ class Workspace extends ChangeNotifier {
 
   // --- Writing help ---
 
-  String? get _writer => settings.team.where(hasKey).firstOrNull ?? _keys.keys.firstOrNull ?? (practice || relay != null ? 'mistral-small' : null);
+  String? get _writer => settings.team.where(hasKey).firstOrNull ?? _keys.keys.firstOrNull ?? (!needsKeys && (practice || relay != null) ? 'mistral-small' : null);
 
   Future<List<Suggestion>> improve(String text) async {
     final ai = _writer;
@@ -935,6 +993,14 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 }
+
+/// The country for the crisis line. 'XX' means unknown, and shows the local emergency number in words instead.
+String countryIn(String place, String device) => switch (place) {
+      'us' => 'US',
+      'eu' => const {'GB', 'DE'}.contains(device) ? device : 'XX',
+      'other' => const {'CA', 'AU'}.contains(device) ? device : 'XX',
+      _ => 'XX',
+    };
 
 class AiReply {
   const AiReply(this.text, this.sources);
