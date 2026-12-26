@@ -16,6 +16,7 @@ import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'ui.dart';
+import 'windows.dart';
 import 'workspace.dart';
 
 /// The main screen: chats on the left, the conversation in the middle, the AI team on the right.
@@ -44,6 +45,19 @@ class _MainScreenState extends State<MainScreen> {
   Chat? _open;
   final _files = <Attachment>[];
   String? _to;
+
+  /// The AI whose own conversation is open. Null shows the whole group.
+  String? _window;
+
+  void _tapWindow(String ai) {
+    setState(() {
+      _window = _window == ai ? null : ai;
+      // Inside an AI's window, what is written goes to that AI.
+      _to = _window;
+    });
+    _stick = true;
+    _follow();
+  }
 
   Workspace get w => widget.workspace;
   Speech get speech => widget.speech;
@@ -89,6 +103,8 @@ class _MainScreenState extends State<MainScreen> {
     }
     if (_open != w.current) {
       _open = w.current;
+      _window = null;
+      _to = null;
       _stick = true;
     }
     if (w.current?.messages.isEmpty ?? true) return;
@@ -421,8 +437,11 @@ class _MainScreenState extends State<MainScreen> {
   Widget _middle(BuildContext context, T t, bool wide, double left) {
     final tight = left < 420;
     // On a small phone the ad scrolls with the chat, so the chat keeps its room.
-    final small = left < 700;
+    final small = left < 820;
     final c = w.current!;
+    final seat = c.seats.indexWhere((s) => s.ai == _window);
+    final window = seat < 0 ? null : _window;
+    bool here(Message m) => window == null || m.who == window || m.who == 'user';
     final ad = !tight && !w.paid && !c.crisis && w.blockedBy == null;
     final waiting = c.messages.expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final talked = c.messages.where((m) => m.isAi && m.text.isNotEmpty).toList();
@@ -445,6 +464,13 @@ class _MainScreenState extends State<MainScreen> {
           ),
         ]),
       ),
+      // With a keyboard open, or a crisis line on a small screen, the room goes to the chat.
+      if (!tight && !(c.crisis && small))
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+          child: AiWindows(w, open: window, room: left, shown: _shown, onTap: _tapWindow, onYou: _messageFocus.requestFocus),
+        ),
+      if (window != null) _windowTop(context, t, c, window, seat),
       Expanded(
         child: SelectionContainer.disabled(
           child: NotificationListener<ScrollUpdateNotification>(
@@ -461,17 +487,19 @@ class _MainScreenState extends State<MainScreen> {
                   constraints: const BoxConstraints(maxWidth: 820),
                   child: Gap(space: 14, [
                     if (c.temporary) Note(t.temporaryNote, icon: Icons.visibility_off_outlined),
-                    if (c.messages.isEmpty) ...[
+                    if (window != null && !c.messages.any((m) => m.who == window))
+                      Text(t.goodFor(aiById(window).good.map((g) => goodWord(t, g)).join(', '))),
+                    if (c.messages.isEmpty && window == null) ...[
                       Text(t.whatShouldTheyWorkOn, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
                       Card.outlined(child: Padding(padding: const EdgeInsets.all(16), child: AiPicker(w))),
                     ],
-                    for (final m in c.messages) _bubble(context, t, c, m),
-                    if (w.live case final m? when m.text.isNotEmpty) _bubble(context, t, c, m, done: false),
+                    for (final m in c.messages.where(here)) _bubble(context, t, c, m),
+                    if (w.live case final m? when m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
                     if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     // With a phone's keyboard open there is no room below, so the help line moves into the chat.
                     if (c.crisis && tight) CrisisCard(w.country),
-                    if (!w.busy && talked.isNotEmpty)
+                    if (!w.busy && window == null && talked.isNotEmpty)
                       Wrap(spacing: 8, runSpacing: 8, children: [
                         if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1)
                           OutlinedButton(onPressed: w.combine, child: Text(t.combine)),
@@ -496,6 +524,35 @@ class _MainScreenState extends State<MainScreen> {
     ]);
   }
 
+  /// The top of an open window. Tapping it closes the window again.
+  Widget _windowTop(BuildContext context, T t, Chat c, String ai, int seat) {
+    final color = seatColor(context, seat);
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Material(
+        key: const Key('openWindow'),
+        color: Color.alphaBlend(color.withValues(alpha: .08), Theme.of(context).colorScheme.surface),
+        borderRadius: BorderRadius.circular(18),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(18),
+          onTap: () => _tapWindow(ai),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.only(start: 12, end: 4),
+            child: Row(children: [
+              SeatMark(aiById(ai).name, color, size: 28),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text('${aiById(ai).name}${ai == c.lead ? ' · ${t.lead}' : ''}',
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 16)),
+              ),
+              IconButton(key: const Key('closeWindow'), tooltip: t.close, icon: const Icon(Icons.close_fullscreen), onPressed: () => _tapWindow(ai)),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+
   String _title(T t, Message m) => switch (m.who) {
         'watchdog' => t.watchdog,
         'combined' => t.combined,
@@ -512,7 +569,7 @@ class _MainScreenState extends State<MainScreen> {
         child: Container(
           constraints: const BoxConstraints(maxWidth: 640),
           padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(color: colors.inverseSurface, borderRadius: BorderRadius.circular(16)),
+          decoration: BoxDecoration(color: colors.inverseSurface, borderRadius: BorderRadius.circular(20)),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             if (m.text.isNotEmpty) SelectableText(_shown(m.text), style: TextStyle(color: colors.onInverseSurface, height: 1.45)),
             for (final f in m.files) Text('📎 ${f.name}', style: TextStyle(color: colors.onInverseSurface)),
@@ -525,13 +582,13 @@ class _MainScreenState extends State<MainScreen> {
     return Container(
       decoration: BoxDecoration(
         color: m.who == 'watchdog' ? warmColor(context) : colors.surface,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(20),
         border: Border.all(color: colors.outlineVariant),
       ),
       clipBehavior: Clip.antiAlias,
       child: IntrinsicHeight(
         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Container(width: 6, color: color),
+          Container(width: 4, color: color),
           Expanded(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(14, 10, 12, 10),
@@ -618,8 +675,15 @@ class _MainScreenState extends State<MainScreen> {
   Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         if (_files.isNotEmpty)
           Wrap(spacing: 6, children: [for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f)))]),
-        Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-          IconButton(tooltip: t.addFileLimit, icon: const Icon(Icons.attach_file), onPressed: w.busy ? null : _attach),
+        Container(
+          padding: const EdgeInsets.all(5),
+          decoration: BoxDecoration(
+            color: Theme.of(context).scaffoldBackgroundColor,
+            borderRadius: BorderRadius.circular(30),
+            border: Border.all(color: Theme.of(context).colorScheme.outline),
+          ),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+          IconButton(tooltip: t.addFileLimit, icon: const Icon(Icons.add_circle_outline, size: 28), onPressed: w.busy ? null : _attach),
           Expanded(
             child: CallbackShortcuts(
               bindings: {
@@ -633,17 +697,22 @@ class _MainScreenState extends State<MainScreen> {
                 minLines: 1,
                 maxLines: tight ? 3 : 6,
                 keyboardType: TextInputType.multiline,
-                decoration: InputDecoration(labelText: t.yourMessage),
+                decoration: InputDecoration(
+                  hintText: t.yourMessage,
+                  border: InputBorder.none,
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 14),
+                ),
               ),
             ),
           ),
           // Linux has no voice typing of its own to open.
           if (!Platform.isLinux) IconButton(tooltip: t.speak, icon: const Icon(Icons.mic_none), onPressed: _mic),
           if (w.busy)
-            FilledButton(key: const Key('stop'), onPressed: w.stop, child: Text(t.stop))
+            IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: w.stop)
           else
-            FilledButton(key: const Key('send'), onPressed: _send, child: Text(t.send)),
+            IconButton.filled(key: const Key('send'), tooltip: t.send, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.arrow_upward), onPressed: _send),
         ]),
+        ),
         const SizedBox(height: 6),
         Wrap(spacing: 14, crossAxisAlignment: WrapCrossAlignment.center, children: [
           DropdownButton<String?>(

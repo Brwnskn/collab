@@ -290,6 +290,33 @@ void main() {
       await close(tester, world);
     });
 
+    for (final size in const [Size(360, 740), Size(1400, 950)]) {
+      testWidgets('every AI has a window that opens and closes at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        final c = world.w.current!;
+        for (final seat in c.seats) {
+          expect(find.byKey(Key('window-${seat.ai}')).hitTestable(), findsOneWidget);
+        }
+        expect(find.byKey(const Key('window-you')).hitTestable(), findsOneWidget);
+        await say(tester, world, 'Plan a bike shop sale');
+        expect(find.text('Watchdog'), findsWidgets);
+        final flags = find.text('Watchdog').evaluate().length;
+        final gemini = find.byKey(const Key('window-gemini-flash'));
+        await tester.tap(gemini);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        expect(find.byKey(const Key('openWindow')), findsOneWidget);
+        expect(find.text('Watchdog').evaluate().length, flags - 1, reason: 'only this AI and the user are in its window');
+        await say(tester, world, 'Tell me more');
+        expect(c.messages.skip(4).map((m) => m.who), contains('gemini-flash'));
+        expect(c.messages.skip(4).map((m) => m.who), isNot(contains('gpt-oss')), reason: 'what is written in a window goes to that AI');
+        await tester.tap(gemini);
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('openWindow')), findsNothing);
+        await close(tester, world);
+      });
+    }
+
     test('one AI alone, a new lead, extra rounds, and at most three', () async {
       final w = await workspace();
       w.settings.watchdog = false;

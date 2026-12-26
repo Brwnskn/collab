@@ -1,0 +1,179 @@
+import 'package:flutter/material.dart';
+
+import 'ai.dart';
+import 'models.dart';
+import 'ui.dart';
+import 'workspace.dart';
+
+/// A window for each AI, and one for the user. Each shows who it is, its job, what it is doing and its newest words.
+/// Tapping an AI's window opens its whole conversation, and tapping again closes it.
+class AiWindows extends StatelessWidget {
+  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.onTap, required this.onYou});
+  final Workspace w;
+
+  /// The AI whose conversation is open.
+  final String? open;
+
+  /// How tall the screen is. A short one gets one thin row.
+  final double room;
+  final String Function(String) shown;
+  final ValueChanged<String> onTap;
+  final VoidCallback onYou;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = w.current!;
+    final thin = open != null || room < 620;
+    return LayoutBuilder(builder: (context, box) {
+      final lines = room >= 800 && box.maxWidth >= 620 ? 4 : room >= 700 ? 2 : 1;
+      final tiles = [
+        for (final (i, seat) in c.seats.indexed) _ai(context, c, seat, i, thin, lines),
+        if (!thin) _you(context),
+      ];
+      final across = thin || box.maxWidth >= 620 ? tiles.length : 2;
+      return Column(mainAxisSize: MainAxisSize.min, children: [
+        for (var i = 0; i < tiles.length; i += across)
+          Padding(
+            padding: EdgeInsets.only(top: i == 0 ? 0 : 10),
+            child: IntrinsicHeight(
+              child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                for (final (n, tile) in tiles.skip(i).take(across).indexed) ...[
+                  if (n > 0) const SizedBox(width: 10),
+                  Expanded(child: tile),
+                ],
+              ]),
+            ),
+          ),
+      ]);
+    });
+  }
+
+  Widget _ai(BuildContext context, Chat c, Seat seat, int i, bool thin, int lines) {
+    final t = T.of(context);
+    final ai = aiById(seat.ai);
+    final color = seatColor(context, i);
+    final working = w.thinking == seat.ai;
+    final newest = working && w.live?.who == seat.ai && w.live!.text.isNotEmpty
+        ? w.live
+        : c.messages.where((m) => m.who == seat.ai && (m.text.isNotEmpty || m.problem != null)).lastOrNull;
+    final waiting = c.messages.where((m) => m.who == seat.ai).expand((m) => m.proposals).where((p) => p.status == 'pending').length;
+    final doing = switch (newest) {
+      _ when working && (newest == null || newest != w.live) => t.isThinking(ai.name),
+      final m? when m.text.isNotEmpty => plainWords(shown(m.text)),
+      final m? => problemWords(t, m.problem!, m.name),
+      null => t.goodFor(ai.good.map((g) => goodWord(t, g)).join(', ')),
+    };
+    final role = [if (seat.ai == c.lead) t.lead, if (seat.job.trim().isNotEmpty) seat.job.trim()].join(' · ');
+    return _Frame(
+      key: Key('window-${seat.ai}'),
+      color: color,
+      strong: working || open == seat.ai,
+      expanded: open == seat.ai,
+      onTap: () => onTap(seat.ai),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          SeatMark(ai.name, color, size: thin ? 24 : 32),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(ai.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, fontSize: thin ? 13 : 15)),
+              if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w600)),
+            ]),
+          ),
+          if (waiting > 0) Badge(label: Text('$waiting'), backgroundColor: color),
+        ]),
+        SizedBox(height: thin ? 6 : 8),
+        // The little line that shows who is at work.
+        ClipRRect(
+          borderRadius: BorderRadius.circular(2),
+          child: SizedBox(
+            height: 3,
+            child: working ? LinearProgressIndicator(color: color, backgroundColor: color.withValues(alpha: .2)) : ColoredBox(color: color.withValues(alpha: .28)),
+          ),
+        ),
+        if (!thin) ...[
+          const SizedBox(height: 8),
+          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
+        ],
+      ]),
+    );
+  }
+
+  Widget _you(BuildContext context) {
+    final t = T.of(context);
+    final color = Theme.of(context).colorScheme.primary;
+    return _Frame(
+      key: const Key('window-you'),
+      color: color,
+      strong: false,
+      onTap: onYou,
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          CircleAvatar(radius: 16, backgroundColor: color, child: Icon(Icons.person, size: 20, color: Theme.of(context).colorScheme.onPrimary)),
+          const SizedBox(width: 8),
+          Expanded(child: Text(t.you, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15))),
+        ]),
+        const SizedBox(height: 8),
+        SizedBox(height: 3, child: ColoredBox(color: color.withValues(alpha: .28))),
+        const SizedBox(height: 8),
+        Text(t.yourMessage, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
+      ]),
+    );
+  }
+}
+
+/// An AI's words on one line, without the marks used for headings, lists and bold.
+String plainWords(String text) => text.replaceAll(RegExp(r'[*#`>]+'), '').replaceAll(RegExp(r'\s+'), ' ').trim();
+
+/// An AI's first letter in its own color.
+class SeatMark extends StatelessWidget {
+  const SeatMark(this.name, this.color, {super.key, this.size = 32});
+  final String name;
+  final Color color;
+  final double size;
+  @override
+  Widget build(BuildContext context) => ExcludeSemantics(
+        child: CircleAvatar(
+          radius: size / 2,
+          backgroundColor: color,
+          child: Text(name[0],
+              textScaler: TextScaler.noScaling,
+              style: TextStyle(color: Theme.of(context).colorScheme.surface, fontWeight: FontWeight.bold, fontSize: size * .5)),
+        ),
+      );
+}
+
+class _Frame extends StatelessWidget {
+  const _Frame({super.key, required this.color, required this.strong, required this.onTap, required this.child, this.expanded});
+  final Color color;
+  final bool strong;
+  final bool? expanded;
+  final VoidCallback onTap;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Semantics(
+      container: true,
+      button: true,
+      expanded: expanded,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 200),
+        decoration: BoxDecoration(
+          color: strong ? Color.alphaBlend(color.withValues(alpha: .08), colors.surface) : colors.surface,
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: strong ? color : colors.outlineVariant, width: strong ? 2 : 1),
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            borderRadius: BorderRadius.circular(18),
+            onTap: onTap,
+            child: Padding(padding: const EdgeInsets.all(12), child: child),
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -100,6 +100,11 @@ Future<void> firstUse(WidgetTester tester) async {
   await waitFor(tester, find.byKey(const Key('send')));
   await press(tester, find.text('Approve'));
   await picture(tester, '2-chat');
+  final window = find.byWidgetPredicate((w) => w.key is ValueKey<String> && (w.key! as ValueKey<String>).value.startsWith('window-'));
+  await press(tester, window);
+  await waitFor(tester, find.byKey(const Key('openWindow')));
+  await picture(tester, '2-window');
+  await press(tester, find.byKey(const Key('closeWindow')));
 
   await press(tester, find.byKey(const Key('plan')));
   await waitFor(tester, find.text('1. Decide what finished looks like'));

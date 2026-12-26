@@ -24,13 +24,13 @@ ThemeData _theme(Brightness brightness) {
   final scheme = ColorScheme.fromSeed(seedColor: _green, brightness: brightness).copyWith(
     primary: light ? _green : const Color(0xFF7FD1C1),
     onPrimary: light ? Colors.white : const Color(0xFF0F2521),
-    surface: light ? Colors.white : const Color(0xFF1F282D),
+    surface: light ? const Color(0xFFFFFCFA) : const Color(0xFF1F282D),
     onSurface: light ? const Color(0xFF202C35) : const Color(0xFFEEF3F3),
   );
   return ThemeData(
     colorScheme: scheme,
     // A shade deeper than white, easier on the eyes.
-    scaffoldBackgroundColor: light ? const Color(0xFFEDF2F1) : const Color(0xFF141A1D),
+    scaffoldBackgroundColor: light ? const Color(0xFFF3EDE8) : const Color(0xFF141A1D),
     inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),
     filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(minimumSize: const Size(48, 50))),
     outlinedButtonTheme: OutlinedButtonThemeData(style: OutlinedButton.styleFrom(minimumSize: const Size(48, 50))),

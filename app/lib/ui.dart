@@ -14,8 +14,8 @@ import 'l10n/app_localizations.dart';
 typedef T = AppLocalizations;
 
 /// Each AI keeps one color, and always shows its name too.
-const _seatColors = [Color(0xFF3F64C4), Color(0xFFA54640), Color(0xFF8A6500)];
-const _seatColorsDark = [Color(0xFF9DB6FF), Color(0xFFFFA59E), Color(0xFFF2C65A)];
+const _seatColors = [Color(0xFF7A4B8C), Color(0xFF2B6587), Color(0xFF9C4A2B)];
+const _seatColorsDark = [Color(0xFFDDB9EA), Color(0xFF9CCFE8), Color(0xFFFFB79A)];
 Color seatColor(BuildContext context, int seat) =>
     (Theme.of(context).brightness == Brightness.dark ? _seatColorsDark : _seatColors)[seat.clamp(0, 2)];
 
