@@ -188,7 +188,7 @@
   "freeAllowance": "Your free allowance",
   "freeHours": "6 hours a week",
   "freeList": "Limited free AIs",
-  "freeListNote": "Built in, with no key or card needed. They can run out for the day.",
+  "freeListNote": "These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.",
   "freeMessages": "20 messages a day",
   "fromComputer": "From this computer",
   "goodCoding": "coding",

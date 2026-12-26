@@ -69,7 +69,7 @@ free|Free|Kostenlos
 freeAllowance|Your free allowance|Dein kostenloses Kontingent
 freeHours|6 hours a week|6 Stunden pro Woche
 freeList|Limited free AIs|Begrenzte kostenlose KIs
-freeListNote|Built in, with no key or card needed. They can run out for the day.|Eingebaut, ohne Schlüssel oder Karte. Sie können für den Tag ausgeschöpft sein.
+freeListNote|These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.|Diese sind eingebaut. Du brauchst dafür weder einen KI-Schlüssel noch eine Kreditkarte. Wenn eine ihr Tageslimit erreicht, versuch es morgen wieder.
 freeMessages|20 messages a day|20 Nachrichten am Tag
 fromComputer|From this computer|Von diesem Computer
 goodCoding|coding|Programmieren

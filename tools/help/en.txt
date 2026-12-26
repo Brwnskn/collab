@@ -32,7 +32,7 @@ The lead AI answers for the group. A supporting AI speaks up when it has somethi
 
 # Your AI team
 ## Free AIs
-The limited free AIs are built in. They need no key and no card. Which ones you see depends on where you are. In the United States they are GPT-OSS 20B, Gemini Flash and Mistral Small. They can run out for the day, because the companies that run them set limits.
+The limited free AIs are built in. You don’t need an AI key or a credit card to use them. Which ones you see depends on where you are. In the United States they are GPT-OSS 20B, Gemini Flash and Mistral Small. They can run out for the day, because the companies that run them set limits.
 Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.
 ## Paid AIs
 ChatGPT, Claude, Gemini and Perplexity need your own key. You pay that company directly for what you use. CollabRater does not add anything to that bill.
