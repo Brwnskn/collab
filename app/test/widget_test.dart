@@ -908,7 +908,9 @@ void main() {
       await everyLanguage('try');
       await tester.ensureVisible(find.byKey(const Key('tryIt')));
       await tester.tap(find.byKey(const Key('tryIt')));
+      // Closing a finished web answer needs the real clock, which a screen test stops.
       for (var i = 0; i < 400 && (i < 3 || w.busy); i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 2)));
         await tester.pump(const Duration(milliseconds: 5));
       }
       await tester.pumpAndSettle();
