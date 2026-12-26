@@ -56,6 +56,8 @@ void main() {
       print('The first save was cancelled, trying again.');
       expect(await saveFile('Test plan.pdf', pdf), isTrue);
     }
+    // The helper looks every few seconds. Let it see that the window is gone before the next test.
+    await tester.pump(const Duration(seconds: 8));
   }, timeout: const Timeout(Duration(minutes: 5)));
 
   testWidgets('the tester lock knows this phone', (tester) async {
