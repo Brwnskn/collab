@@ -2,7 +2,7 @@ name: Windows test copy
 
 on:
   push:
-    branches-ignore: [apple-app]
+    branches-ignore: [apple-app, linux-app]
     paths: ['app/**', 'server/**', '.github/workflows/windows-test-copy.yml']
 
 permissions:

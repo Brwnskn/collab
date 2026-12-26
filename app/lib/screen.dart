@@ -634,7 +634,8 @@ class _MainScreenState extends State<MainScreen> {
               ),
             ),
           ),
-          IconButton(tooltip: t.speak, icon: const Icon(Icons.mic_none), onPressed: _mic),
+          // Linux has no voice typing of its own to open.
+          if (!Platform.isLinux) IconButton(tooltip: t.speak, icon: const Icon(Icons.mic_none), onPressed: _mic),
           if (w.busy)
             FilledButton(key: const Key('stop'), onPressed: w.stop, child: Text(t.stop))
           else

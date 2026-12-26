@@ -2,8 +2,9 @@
 build, so nothing in app/ios or app/macos is kept. STORE_BUILD=1 leaves out ".test" from the app's permanent name."""
 import json, os, pathlib, plistlib, re, shutil, subprocess
 
+import open_fonts
+
 own = pathlib.Path('platform/apple')
-fonts = 'platform/android/fonts'
 subprocess.run(['flutter', 'create', '--platforms=ios,macos', '--org', 'com.bsquared', '--project-name', 'collabrater', '.'], check=True)
 shutil.copy(own / 'AppDelegate.swift', 'ios/Runner/AppDelegate.swift')
 shutil.copy(own / 'MainFlutterWindow.swift', 'macos/Runner/MainFlutterWindow.swift')
@@ -47,15 +48,4 @@ for system in ('ios', 'macos'):
                        check=True, stdout=subprocess.DEVNULL)
 
 # The same open fonts as the Android copy, so documents look alike and every language comes out right in a PDF.
-lines = ['  fonts:']
-for family, file in {'Arial': 'arial', 'Calibri': 'calibri', 'Georgia': 'georgia', 'Times New Roman': 'times',
-                     'Verdana': 'verdana', 'Courier New': 'courier'}.items():
-    lines += [f'    - family: {family}', '      fonts:', f'        - asset: {fonts}/{file}.ttf',
-              f'        - {{asset: {fonts}/{file}-bold.ttf, weight: 700}}',
-              f'        - {{asset: {fonts}/{file}-italic.ttf, style: italic}}',
-              f'        - {{asset: {fonts}/{file}-bolditalic.ttf, weight: 700, style: italic}}']
-spec = pathlib.Path('pubspec.yaml')
-text = spec.read_text()
-picture = '    - assets/opening.png'
-assert picture in text
-spec.write_text(text.replace(picture, f'{picture}\n    - {fonts}/LICENSES.txt').rstrip('\n') + '\n' + '\n'.join(lines) + '\n')
+open_fonts.add()

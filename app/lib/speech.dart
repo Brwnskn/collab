@@ -5,9 +5,11 @@ import 'dart:ui';
 
 import 'package:flutter_tts/flutter_tts.dart';
 
-/// Picks the voices worth offering on Android, which lists hundreds in every language.
+import 'linux.dart';
+
+/// Picks the voices worth offering on Android and Linux, which list hundreds in every language.
 /// Only the user's language, and only voices that work without sending the words away.
-List<Map<String, String>> androidVoices(List<Map<String, String>> all, Locale locale) {
+List<Map<String, String>> nearVoices(List<Map<String, String>> all, Locale locale) {
   String place(Map<String, String> v) => (v['locale'] ?? '').replaceAll('_', '-').toLowerCase();
   final language = locale.languageCode.toLowerCase();
   final here = '$language-${(locale.countryCode ?? '').toLowerCase()}';
@@ -36,7 +38,7 @@ class Speech {
 
   Future<void> begin() async {
     try {
-      final tts = FlutterTts();
+      final tts = Platform.isLinux ? LinuxVoice() : FlutterTts();
       final found = await tts.getVoices as List?;
       _voices = [
         for (final v in found ?? const [])
@@ -47,7 +49,7 @@ class Speech {
               if (Platform.isAndroid) for (final k in const ['network_required', 'features']) k: '${v[k] ?? ''}',
             },
       ];
-      if (Platform.isAndroid) _voices = androidVoices(_voices, PlatformDispatcher.instance.locale);
+      if (Platform.isAndroid || Platform.isLinux) _voices = nearVoices(_voices, PlatformDispatcher.instance.locale);
       await tts.awaitSpeakCompletion(true);
       _tts = tts;
     } catch (_) {

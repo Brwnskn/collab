@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import 'linux.dart';
 import 'windows_id.dart';
 
 const _device = MethodChannel('collabrater/device');
@@ -34,7 +35,11 @@ Future<String?> listenOnAndroid(String language) => _device.invokeMethod<String>
 /// computer it is the computer's own. It is different on every other device. It stays the same after installing
 /// the app again, except on an iPhone or iPad, where deleting the app gives a new number.
 Future<String> phoneId() async {
-  final id = Platform.isWindows ? windowsId() : await _device.invokeMethod<String>('id');
+  final id = Platform.isWindows
+      ? windowsId()
+      : Platform.isLinux
+          ? await linuxId()
+          : await _device.invokeMethod<String>('id');
   if (id == null || id.isEmpty) throw PlatformException(code: 'no_id');
   return id;
 }

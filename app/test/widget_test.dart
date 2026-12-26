@@ -11,6 +11,7 @@ import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/languages.dart';
+import 'package:collabrater/linux.dart';
 import 'package:collabrater/relay.dart';
 import 'package:collabrater/safety.dart';
 import 'package:collabrater/session.dart' as s;
@@ -670,7 +671,7 @@ void main() {
     Map<String, String> v(String name, String locale, {String net = '0', String features = ''}) =>
         {'name': name, 'locale': locale, 'network_required': net, 'features': features};
     final all = [v('d', 'de-DE'), v('gb', 'en-GB'), v('us2', 'en-US'), v('net', 'en-US', net: '1'), v('gone', 'en-US', features: 'x\tnotInstalled'), v('us1', 'en_US')];
-    expect(androidVoices(all, const Locale('en', 'US')).map((x) => x['name']), ['us1', 'us2', 'gb']);
+    expect(nearVoices(all, const Locale('en', 'US')).map((x) => x['name']), ['us1', 'us2', 'gb']);
   });
 
   group('the tester lock', () {
@@ -725,6 +726,7 @@ void main() {
 
     test('a code from the real code page works with the key in the build', () async {
       final key = RegExp(r'TESTER_KEY=(\S+)').firstMatch(File('../.github/workflows/android-test-copy.yml').readAsStringSync())![1]!;
+      expect(File('../.github/workflows/linux-test-copy.yml').readAsStringSync(), contains('LOCK: TESTER_KEY=$key\n'));
       expect(File('../.github/workflows/windows-test-copy.yml').readAsStringSync(), contains('build windows --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=$key\n'));
       final lock = TesterLock(MemoryStore(), publicKey: key, deviceId: () async => phone, clock: () => DateTime(2026, 12, 25));
       await lock.begin();
@@ -946,5 +948,33 @@ void main() {
         await close(tester, world);
       });
     }
+  });
+
+  group('Linux', () {
+    test('without password storage, keys stay in a file only this user can open', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final place = File('${folder.path}/new/keys.json');
+      await Future.wait([KeyFile(place).write('a', '1'), KeyFile(place).write('b', '2')]);
+      expect(await KeyFile(place).read('a'), '1');
+      expect(await KeyFile(place).read('b'), '2');
+      expect(place.statSync().modeString(), 'rw-------');
+      await KeyFile(place).write('a', null);
+      expect(await KeyFile(place).read('a'), isNull);
+      expect(await KeyFile(place).read('b'), '2');
+    }, skip: !Platform.isLinux);
+
+    test('the list of voices is read right', () {
+      final voices = linuxVoices('''
+                      NAME                 LANGUAGE                  VARIANT
+                 Afrikaans                       af                     none
+         English (America)                    en-US                     none
+    English (America)+Adam                    en-US                     none
+   English (Great Britain)                    en-GB                     none
+''');
+      expect(voices.map((v) => v['name']), ['Afrikaans', 'English (America)', 'English (Great Britain)']);
+      expect(nearVoices(voices, const Locale('en', 'GB')).first['name'], 'English (Great Britain)');
+      expect(nearVoices(voices, const Locale('en', 'GB')), hasLength(2));
+    });
   });
 }

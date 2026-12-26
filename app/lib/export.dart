@@ -125,7 +125,7 @@ Uint8List toWord(List<Block> blocks) {
   return ZipEncoder().encodeBytes(zip);
 }
 
-/// The fonts that come with the Android and Apple apps. The last one also has Arabic letters.
+/// The fonts that come with the Android, Apple and Linux apps. The last one also has Arabic letters.
 Future<pw.ThemeData> _phoneFonts() async {
   Future<pw.Font> font(String name) async => pw.Font.ttf(await rootBundle.load('platform/android/fonts/$name.ttf'));
   return pw.ThemeData.withFont(
@@ -139,13 +139,19 @@ Future<pw.ThemeData> _phoneFonts() async {
 
 /// The computer's own fonts, so letters beyond English come out right.
 Future<pw.ThemeData?> _computerFonts() async {
-  if (Platform.isAndroid || Platform.isIOS || Platform.isMacOS) return _phoneFonts();
+  if (Platform.isLinux) {
+    try {
+      return await _phoneFonts();
+    } catch (_) {
+      return null; // Only in tests, which run without these fonts.
+    }
+  }
+  if (!Platform.isWindows) return _phoneFonts();
   Future<pw.Font?> font(String name) async {
     final file = File('${Platform.environment['SystemRoot'] ?? r'C:\Windows'}\\Fonts\\$name');
     return await file.exists() ? pw.Font.ttf((await file.readAsBytes()).buffer.asByteData()) : null;
   }
 
-  if (!Platform.isWindows) return null;
   final base = await font('arial.ttf');
   if (base == null) return null;
   return pw.ThemeData.withFont(

@@ -94,6 +94,17 @@ GitHub builds these from "Apple test copy" under Actions. A Mac minute uses ten 
 
 `tools/make_apple.py` makes both projects fresh each time from `app/platform/apple/`. Voice typing uses the keyboard's own microphone. Apple's payment is not built.
 
+## Try the Linux test copy
+
+GitHub builds it from "Linux test copy" under Actions. Download `CollabRater-Linux-test-copy`, open the zip, then open the `.deb` file inside and choose Install. It works on Ubuntu 22.04 or newer and systems built on it, such as Linux Mint 21, and on Debian 12, with an ordinary 64-bit Intel or AMD processor. It has the same tester lock.
+
+- **Passwords and keys** go in the system's own password storage. If there is none, they go in a file only that user's account can open, which is weaker.
+- **Reading aloud** uses Speech Dispatcher, which most Linux desktops come with.
+- **Voice typing** is left out, because Linux has none of its own to open. The microphone button is hidden there.
+- **Payment** is the Stripe one described above, and is switched off.
+
+`tools/make_linux.py` makes the project fresh each time and packs the installer.
+
 ## Before real people can use it
 
 - A Cloudflare account on the free plan, with no card on file. It runs the server, the built-in AIs, the database and the backups.

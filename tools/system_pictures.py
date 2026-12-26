@@ -1,4 +1,4 @@
-"""Keeps the pictures the Apple tests send. A name that starts with "screen-" means: photograph the whole screen now."""
+"""Keeps the pictures the Apple and Linux tests send. A name that starts with "screen-" means: photograph the whole screen now."""
 import pathlib, re, subprocess, sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
@@ -11,7 +11,8 @@ class Pictures(BaseHTTPRequestHandler):
         name = re.sub(r'[^\w.-]', '', self.path.rsplit('/', 1)[-1])
         body = self.rfile.read(int(self.headers.get('content-length') or 0))
         if name.startswith('screen-'):
-            tool = ['screencapture', '-x'] if kind == 'mac' else ['xcrun', 'simctl', 'io', 'booted', 'screenshot']
+            tool = {'mac': ['screencapture', '-x'], 'linux': ['import', '-window', 'root'],
+                    'phone': ['xcrun', 'simctl', 'io', 'booted', 'screenshot']}[kind]
             subprocess.run([*tool, str(out / name)], timeout=60)
         else:
             (out / name).write_bytes(body)

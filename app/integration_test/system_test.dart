@@ -19,11 +19,11 @@ import 'package:path_provider/path_provider.dart';
 
 import 'helpers.dart';
 
-/// The real app on a real Mac, and on a pretend iPhone. tools/apple_pictures.py keeps the pictures.
+/// The real app on a real Mac, a real Linux computer and a pretend iPhone. tools/system_pictures.py keeps the pictures.
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('a new person signs up and uses the app on Apple', (tester) async {
+  testWidgets('a new person signs up and uses the app', (tester) async {
     await firstUse(tester);
 
     // What was written is really on the device, locked, and opens again.
@@ -45,13 +45,13 @@ void main() {
 
   testWidgets('the tester lock knows this device', (tester) async {
     final id = await phoneId();
-    expect(id, matches(RegExp(r'^[0-9A-Fa-f-]{36}$')));
+    expect(id, matches(RegExp(r'^[0-9A-Fa-f-]{32,36}$')));
     expect(await phoneId(), id);
     expect(await TesterLock.numberFor(id), matches(RegExp(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$')));
     // The lock keeps its code here. Without this, a tester would need a new code every time.
-    await SecureStore().write('appleTest', 'kept');
-    expect(await SecureStore().read('appleTest'), 'kept');
-    await SecureStore().write('appleTest', null);
+    await SecureStore().write('systemTest', 'kept');
+    expect(await SecureStore().read('systemTest'), 'kept');
+    await SecureStore().write('systemTest', null);
   });
 
   testWidgets('voices never break the app', (tester) async {
@@ -63,8 +63,8 @@ void main() {
     expect(await rootBundle.loadString('platform/android/fonts/LICENSES.txt'), contains('OPEN FONT LICENSE'));
   });
 
-  // Last, because Apple's window stays open and nobody here can press its button.
-  testWidgets('Apple’s own save window opens for a finished document', (tester) async {
+  // Last, because the system's window stays open and nobody here can press its button.
+  testWidgets('the system’s own save window opens for a finished document', (tester) async {
     final pdf = await toPdf(const [
       Block([Run('Verkauf für Παύλος, Жана and مرحبا')], heading: 1),
       Block([Run('Bold', bold: true), Run(' and '), Run('italic', italic: true)]),

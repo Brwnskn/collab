@@ -1,0 +1,96 @@
+name: Linux test copy
+
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [apple-app]
+    paths: ['app/**', 'tools/**', '.github/workflows/linux-test-copy.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linux-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: stable
+  # Only checks codes. The half that makes them is on Carl's private page, never here.
+  LOCK: TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
+
+jobs:
+  # Built on an older Linux, because a copy built there also runs on newer ones, but not the other way round.
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libsecret-1-dev \
+            xvfb imagemagick python3-pil gnome-keyring speech-dispatcher speech-dispatcher-espeak-ng espeak-ng > /dev/null
+          git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      - run: flutter pub get && flutter gen-l10n
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+      - run: python3 ../tools/make_linux.py project
+      - name: Use the app, with the system's password storage
+        run: |
+          cat > /tmp/with.sh <<'X'
+          set -e
+          echo -n test | gnome-keyring-daemon --unlock --components=secrets > /dev/null
+          ../tools/system_check.sh linux linux /tmp/pictures/linux
+          X
+          dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
+          ! test -e ~/.local/share/com.bsquared.collabrater.test/keys.json
+      - name: Use the app on a Linux without password storage
+        run: |
+          rm -rf ~/.local/share/com.bsquared.collabrater.test
+          DBUS_SESSION_BUS_ADDRESS=unix:path=/nowhere xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
+          stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
+      - run: flutter build linux --release --dart-define=PRACTICE=true --dart-define=$LOCK
+      - run: python3 ../tools/make_linux.py pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-before-install-check
+          path: app/build/CollabRater-Linux-test-copy.deb
+          if-no-files-found: error
+          retention-days: 1
+
+  # Installed the way a tester would, on newer Linux. Only then can it be downloaded.
+  install:
+    needs: linux
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: linux-before-install-check
+      - name: Install it, open it from its menu entry, and take a picture
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq --no-install-recommends ./CollabRater-Linux-test-copy.deb
+          sudo apt-get install -yq xvfb imagemagick python3-pil desktop-file-utils > /dev/null
+          entry=/usr/share/applications/com.bsquared.collabrater.test.desktop
+          desktop-file-validate "$entry"
+          mkdir -p /tmp/pictures/opened
+          cat > /tmp/open.sh <<X
+          $(sed -n 's/^Exec=//p' "$entry") & app=\$!
+          sleep 15
+          kill -0 \$app
+          import -window root /tmp/pictures/opened/9-linux.png
+          kill \$app
+          X
+          xvfb-run -a -s '-screen 0 1400x900x24' bash -e /tmp/open.sh
+          python3 tools/show_pictures.py /tmp/pictures/opened
+          sudo apt-get remove -yq collabrater-test > /dev/null && ! test -e /opt/collabrater-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CollabRater-Linux-test-copy
+          path: CollabRater-Linux-test-copy.deb
+          if-no-files-found: error
+          retention-days: 30

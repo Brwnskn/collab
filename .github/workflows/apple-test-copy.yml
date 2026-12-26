@@ -52,12 +52,12 @@ jobs:
           echo "PHONE=$id" >> "$GITHUB_ENV"
           xcrun simctl boot "$id"
       - name: Use the app on this Mac
-        run: ../tools/apple_check.sh mac macos /tmp/pictures/mac
+        run: ../tools/system_check.sh mac macos /tmp/pictures/mac
       - name: Use the app on the pretend iPhone
         if: ${{ !cancelled() && env.PHONE }}
         run: |
           xcrun simctl bootstatus "$PHONE"
-          ../tools/apple_check.sh phone "$PHONE" /tmp/pictures/iphone
+          ../tools/system_check.sh phone "$PHONE" /tmp/pictures/iphone
       - name: Build the Mac test copy and open it
         run: |
           flutter build macos --release --dart-define=PRACTICE=true --dart-define=$LOCK
