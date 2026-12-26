@@ -10,6 +10,7 @@ import 'package:collabrater/app.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
 import 'package:collabrater/models.dart';
+import 'package:collabrater/l10n/app_localizations.dart';
 import 'package:collabrater/languages.dart';
 import 'package:collabrater/linux.dart';
 import 'package:collabrater/relay.dart';
@@ -948,6 +949,12 @@ void main() {
         await close(tester, world);
       });
     }
+  });
+
+  test('a device in a language the app does not have gets English', () {
+    expect(basicLocaleListResolution(const [Locale('ja', 'JP')], appLocales), const Locale('en'));
+    expect(basicLocaleListResolution(const [Locale('de', 'AT')], appLocales), const Locale('de'));
+    expect(appLocales.toSet(), AppLocalizations.supportedLocales.toSet());
   });
 
   group('Linux', () {

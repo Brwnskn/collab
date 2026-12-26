@@ -44,10 +44,14 @@ jobs:
           echo -n test | gnome-keyring-daemon --unlock --components=secrets > /dev/null
           ../tools/system_check.sh linux linux /tmp/pictures/linux
           X
-          dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
+          spd-say -L | head -5 || true
+          LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
           ! test -e ~/.local/share/com.bsquared.collabrater.test/keys.json
       - name: Use the app on a Linux without password storage
+        # The language here is one the app does not have, so it must show English.
+        env: {LANG: ja_JP.UTF-8}
         run: |
+          sudo locale-gen ja_JP.UTF-8 > /dev/null
           rm -rf ~/.local/share/com.bsquared.collabrater.test
           DBUS_SESSION_BUS_ADDRESS=unix:path=/nowhere xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '

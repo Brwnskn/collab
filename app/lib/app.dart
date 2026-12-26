@@ -89,7 +89,7 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           darkTheme: _theme(Brightness.dark),
           themeMode: session.theme,
           locale: session.locale,
-          supportedLocales: AppLocalizations.supportedLocales,
+          supportedLocales: appLocales,
           localizationsDelegates: languageDelegates,
           home: !_opened
               ? Opening(

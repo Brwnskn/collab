@@ -26,6 +26,9 @@ class _InEnglish<T> extends LocalizationsDelegate<T> {
   bool shouldReload(_InEnglish<T> old) => false;
 }
 
+/// English comes first, because the first one is what a device set to any other language gets.
+final appLocales = [const Locale('en'), ...AppLocalizations.supportedLocales.where((l) => l.languageCode != 'en')];
+
 const languageDelegates = <LocalizationsDelegate<dynamic>>[
   ...AppLocalizations.localizationsDelegates,
   FlutterQuillLocalizations.delegate,
