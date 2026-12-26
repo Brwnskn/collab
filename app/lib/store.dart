@@ -8,7 +8,8 @@ abstract class Store {
 
 /// Uses the system's own protected storage.
 class SecureStore implements Store {
-  static const _storage = FlutterSecureStorage();
+  // A Mac copy that is not signed by a paid Apple account can only use the Mac's older keychain.
+  static const _storage = FlutterSecureStorage(mOptions: MacOsOptions(usesDataProtectionKeychain: false));
 
   @override
   Future<String?> read(String key) async {

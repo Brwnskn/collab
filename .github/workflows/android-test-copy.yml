@@ -2,6 +2,7 @@ name: Android test copy
 
 on:
   push:
+    branches-ignore: [apple-app]
     paths: ['app/**', 'tools/**', '.github/workflows/android-test-copy.yml']
 
 permissions:

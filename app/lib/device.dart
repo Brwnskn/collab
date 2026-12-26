@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 
 import 'windows_id.dart';
 
-const _android = MethodChannel('collabrater/device');
+const _device = MethodChannel('collabrater/device');
 
 /// True on phones and tablets that run Android, iPhones and iPads.
 bool get onPhone => defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
@@ -19,21 +19,22 @@ String get deviceName => switch (defaultTargetPlatform) {
       TargetPlatform.fuchsia => 'Unknown device',
     };
 
-/// Android's own window for choosing where a file goes. Returns false if the user backs out.
-Future<bool> saveOnAndroid(String name, Uint8List bytes) async {
-  // Android's window has a Save button at the bottom, where an open keyboard gets in the way.
+/// The phone's own window for choosing where a file goes. Returns false if the user backs out.
+Future<bool> saveOnPhone(String name, Uint8List bytes) async {
+  // On Android that window has a Save button at the bottom, where an open keyboard gets in the way.
   await SystemChannels.textInput.invokeMethod<void>('TextInput.hide');
-  return await _android.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
+  return await _device.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
 }
 
 /// Android's own voice window. Returns the words, or null if nothing was said.
 /// Throws a [PlatformException] on a device that has no such window, such as some Fire tablets.
-Future<String?> listenOnAndroid(String language) => _android.invokeMethod<String>('listen', {'language': language});
+Future<String?> listenOnAndroid(String language) => _device.invokeMethod<String>('listen', {'language': language});
 
-/// A number that belongs to this one device. On Android the system gives it to this app; on Windows it
-/// is the computer's own. It stays the same after installing the app again, and is different elsewhere.
+/// A number that belongs to this one device. On phones the system gives it to this app; on a
+/// computer it is the computer's own. It is different on every other device. It stays the same after installing
+/// the app again, except on an iPhone or iPad, where deleting the app gives a new number.
 Future<String> phoneId() async {
-  final id = Platform.isWindows ? windowsId() : await _android.invokeMethod<String>('id');
+  final id = Platform.isWindows ? windowsId() : await _device.invokeMethod<String>('id');
   if (id == null || id.isEmpty) throw PlatformException(code: 'no_id');
   return id;
 }
@@ -41,7 +42,7 @@ Future<String> phoneId() async {
 Future<void> finishedSound() async {
   if (!Platform.isAndroid) return SystemSound.play(SystemSoundType.alert);
   try {
-    await _android.invokeMethod<void>('sound');
+    await _device.invokeMethod<void>('sound');
   } on PlatformException {
     // No sound is fine.
   }

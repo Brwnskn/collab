@@ -1,0 +1,79 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:collabrater/device.dart';
+import 'package:collabrater/export.dart';
+import 'package:collabrater/speech.dart';
+import 'package:collabrater/store.dart';
+import 'package:collabrater/tester.dart';
+import 'package:collabrater/ui.dart';
+import 'package:collabrater/vault.dart';
+import 'package:collabrater/workspace.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:integration_test/integration_test.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'helpers.dart';
+
+/// The real app on a real Mac, and on a pretend iPhone. tools/apple_pictures.py keeps the pictures.
+void main() {
+  IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('a new person signs up and uses the app on Apple', (tester) async {
+    await firstUse(tester);
+
+    // What was written is really on the device, locked, and opens again.
+    final file = File('${(await getApplicationSupportDirectory()).path}/workspace.collabrater');
+    expect(utf8.decode(await file.readAsBytes(), allowMalformed: true), isNot(contains('bike shop')));
+    final again = Workspace(Vault(file, SecureStore()), practice: true);
+    await again.open();
+    expect(again.damaged, isFalse);
+    expect(again.chats.first.messages.first.text, 'Plan a sale for a bike shop');
+    again.dispose();
+
+    if (find.byTooltip('Back').evaluate().isNotEmpty) await tester.tap(find.byTooltip('Back'));
+    await tester.pump(const Duration(seconds: 1));
+    await say(tester, 'test crisis');
+    await waitFor(tester, find.textContaining('988'));
+    await waitFor(tester, find.byKey(const Key('send')));
+    await picture(tester, '7-crisis');
+  });
+
+  testWidgets('the tester lock knows this device', (tester) async {
+    final id = await phoneId();
+    expect(id, matches(RegExp(r'^[0-9A-Fa-f-]{36}$')));
+    expect(await phoneId(), id);
+    expect(await TesterLock.numberFor(id), matches(RegExp(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$')));
+    // The lock keeps its code here. Without this, a tester would need a new code every time.
+    await SecureStore().write('appleTest', 'kept');
+    expect(await SecureStore().read('appleTest'), 'kept');
+    await SecureStore().write('appleTest', null);
+  });
+
+  testWidgets('voices never break the app', (tester) async {
+    final speech = Speech();
+    await speech.begin().timeout(const Duration(seconds: 30));
+    // ignore: avoid_print
+    print('Voices on this device: ${speech.voiceNames.length}');
+    await finishedSound();
+    expect(await rootBundle.loadString('platform/android/fonts/LICENSES.txt'), contains('OPEN FONT LICENSE'));
+  });
+
+  // Last, because Apple's window stays open and nobody here can press its button.
+  testWidgets('Apple’s own save window opens for a finished document', (tester) async {
+    final pdf = await toPdf(const [
+      Block([Run('Verkauf für Παύλος, Жана and مرحبا')], heading: 1),
+      Block([Run('Bold', bold: true), Run(' and '), Run('italic', italic: true)]),
+    ]);
+    expect(utf8.decode(pdf, allowMalformed: true), startsWith('%PDF'));
+    var answered = false;
+    unawaited(saveFile('Test plan.pdf', pdf).whenComplete(() => answered = true));
+    await tester.pump(const Duration(seconds: 6));
+    await http.post(Uri.parse('${const String.fromEnvironment('PICTURES')}/screen-save.png'));
+    expect(answered, isFalse, reason: 'the window is open and waits for the user');
+  });
+}

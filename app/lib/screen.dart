@@ -132,7 +132,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _mic() async {
     final t = T.of(context);
     if (!w.settings.voiceNoticeSeen) {
-      if (!await confirm(context, onPhone ? t.voiceNoticePhone : t.voiceNotice, t.next)) return;
+      if (!await confirm(context, Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return;
       w.settings.voiceNoticeSeen = true;
       w.changed();
     }

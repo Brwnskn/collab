@@ -1,0 +1,78 @@
+name: Apple test copy
+
+# A Mac minute counts as ten of GitHub's free minutes, so this runs only for Apple work, or when started by hand.
+on:
+  workflow_dispatch:
+  push:
+    branches: [apple-app]
+    paths: ['app/**', 'tools/**', '.github/workflows/apple-test-copy.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apple-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: stable
+  # Only checks codes. The half that makes them is on Carl's private page, never here.
+  LOCK: TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: flutter pub get && flutter gen-l10n
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+
+  apple:
+    needs: check
+    runs-on: macos-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: python3 ../tools/make_apple.py
+      - name: Start a pretend iPhone
+        run: |
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; print([d['udid'] for r, l in json.load(sys.stdin)['devices'].items() if 'iOS' in r for d in l if d['name'].startswith('iPhone')][-1])")
+          echo "PHONE=$id" >> "$GITHUB_ENV"
+          xcrun simctl boot "$id"
+      - name: Use the app on this Mac
+        run: ../tools/apple_check.sh mac macos /tmp/pictures/mac
+      - name: Use the app on the pretend iPhone
+        if: ${{ !cancelled() && env.PHONE }}
+        run: |
+          xcrun simctl bootstatus "$PHONE"
+          ../tools/apple_check.sh phone "$PHONE" /tmp/pictures/iphone
+      - name: Build the Mac test copy and open it
+        run: |
+          flutter build macos --release --dart-define=PRACTICE=true --dart-define=$LOCK
+          app=build/macos/Build/Products/Release/collabrater.app
+          codesign --verify --deep --strict "$app"
+          open "$app" && sleep 14
+          pgrep -x collabrater
+          mkdir -p /tmp/pictures/opened && screencapture -x /tmp/pictures/opened/9-mac.png
+          python3 ../tools/show_pictures.py /tmp/pictures/opened
+          ditto -c -k --keepParent "$app" /tmp/CollabRater-Mac-test-copy.zip
+      # Not signed, so it can't go on a phone yet. It proves the real iPhone version builds.
+      - run: flutter build ios --release --no-codesign --dart-define=PRACTICE=true --dart-define=$LOCK
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CollabRater-Mac-test-copy
+          path: /tmp/CollabRater-Mac-test-copy.zip
+          if-no-files-found: error
+          retention-days: 30

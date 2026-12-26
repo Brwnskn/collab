@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io' show Platform;
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
@@ -479,8 +480,8 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               toggle(t.autoSwitch, s.autoSwitch, (v) => s.autoSwitch = v, note: t.autoSwitchNote),
               toggle(t.doneSound, s.doneSound, (v) => s.doneSound = v),
               heading(context, t.voice),
-              if (speech.voiceNames.isEmpty) Text(onPhone ? t.noVoicesPhone : t.noVoices) else ...[
-                if (speech.voiceNames.length < 3) Text(onPhone ? t.fewVoicesPhone : t.fewVoices),
+              if (speech.voiceNames.isEmpty) Text(!Platform.isWindows ? t.noVoicesPhone : t.noVoices) else ...[
+                if (speech.voiceNames.length < 3) Text(!Platform.isWindows ? t.fewVoicesPhone : t.fewVoices),
                 for (final seat in w.current!.seats)
                   pick(aiById(seat.ai).name, s.voices[seat.ai] ?? '', {'': t.automatic, for (final v in speech.voiceNames) v: speech.label(v, t.voice)}, (v) {
                     // Two AIs never share a voice.
