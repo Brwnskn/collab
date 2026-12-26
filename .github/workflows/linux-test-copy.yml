@@ -34,19 +34,7 @@ jobs:
             xvfb imagemagick python3-pil gnome-keyring speech-dispatcher speech-dispatcher-espeak-ng espeak-ng > /dev/null
           git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
       - run: flutter pub get && flutter gen-l10n
-      - run: flutter analyze --no-fatal-infos
-      - run: flutter test
       - run: python3 ../tools/make_linux.py project
-      - name: Use the app, with the system's password storage
-        run: |
-          cat > /tmp/with.sh <<'X'
-          set -e
-          echo -n test | gnome-keyring-daemon --unlock --components=secrets > /dev/null
-          ../tools/system_check.sh linux linux /tmp/pictures/linux
-          X
-          spd-say -L | head -5 || true
-          LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
-          ! test -e ~/.local/share/com.bsquared.collabrater.test/keys.json
       - name: Use the app on a Linux without password storage
         # The language here is one the app does not have, so it must show English.
         env: {LANG: ja_JP.UTF-8}
@@ -54,13 +42,12 @@ jobs:
           sudo locale-gen ja_JP.UTF-8 > /dev/null
           rm -rf ~/.local/share/com.bsquared.collabrater.test
           sudo apt-get remove -yq gnome-keyring > /dev/null
-          one="integration_test/system_test.dart -d linux --dart-define=PRACTICE=true --dart-define=PICTURES=http://127.0.0.1:9999"
-          python3 ../tools/system_pictures.py /tmp/pictures/bare linux &
-          echo "=== JA"; dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' flutter test -r expanded -v $one 2>&1 | tail -70 | cut -c1-400 || true
-          rm -rf ~/.local/share/com.bsquared.collabrater.test
-          echo "=== EN"; LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' flutter test -r expanded $one 2>&1 | tail -40 | cut -c1-400 || true
-          rm -rf ~/.local/share/com.bsquared.collabrater.test
-          echo "=== DIRECT"; dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' timeout 20 build/linux/x64/debug/bundle/collabrater 2>&1 | tail -30 || true
+          sudo apt-get install -yq gdb > /dev/null
+          flutter build linux --debug --dart-define=PRACTICE=true > /dev/null
+          for i in 1 2; do
+          echo "=== GDB $i"; dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' timeout 45 gdb -batch -ex 'handle SIGPIPE SIGUSR1 SIGUSR2 nostop noprint pass' -ex run -ex bt -ex 'info sharedlibrary secret' build/linux/x64/debug/bundle/collabrater 2>&1 | grep -v 'New Thread\|exited\]' | tail -50 | cut -c1-260 || true
+          ls -la ~/.local/share/com.bsquared.collabrater.test || true
+          done
           exit 1
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
       - run: flutter build linux --release --dart-define=PRACTICE=true --dart-define=$LOCK
