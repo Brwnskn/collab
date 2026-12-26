@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'ai.dart';
+import 'colors.dart';
 import 'models.dart';
 import 'ui.dart';
 import 'workspace.dart';
@@ -31,7 +32,7 @@ class AiWindows extends StatelessWidget {
       final thin = open != null || room < 660 || box.maxWidth < 620;
       final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
       final tiles = [
-        for (final (i, seat) in c.seats.indexed) _ai(context, c, seat, i, thin, lines),
+        for (final seat in c.seats) _ai(context, c, seat, thin, lines),
         if (!thin) _you(context),
       ];
       return IntrinsicHeight(
@@ -45,10 +46,10 @@ class AiWindows extends StatelessWidget {
     });
   }
 
-  Widget _ai(BuildContext context, Chat c, Seat seat, int i, bool thin, int lines) {
+  Widget _ai(BuildContext context, Chat c, Seat seat, bool thin, int lines) {
     final t = T.of(context);
     final ai = aiById(seat.ai);
-    final color = seatColor(context, i);
+    final color = aiInk(context, seat.ai, w.settings.colors);
     final working = w.thinking == seat.ai;
     final newest = working && w.live?.who == seat.ai && w.live!.text.isNotEmpty
         ? w.live
@@ -70,7 +71,7 @@ class AiWindows extends StatelessWidget {
       onTap: () => onTap(seat.ai),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          SeatMark(ai.name, color, size: thin ? 24 : 32),
+          SeatMark(ai.name, aiColor(seat.ai, w.settings.colors), size: thin ? 24 : 32),
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -131,12 +132,15 @@ class SeatMark extends StatelessWidget {
   final double size;
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-        child: CircleAvatar(
-          radius: size / 2,
-          backgroundColor: color,
+        child: Container(
+          width: size,
+          height: size,
+          alignment: Alignment.center,
+          // The edge keeps pale and dark colors from vanishing into the screen.
+          decoration: BoxDecoration(color: color, shape: BoxShape.circle, border: Border.all(color: Theme.of(context).colorScheme.outlineVariant)),
           child: Text(name[0],
               textScaler: TextScaler.noScaling,
-              style: TextStyle(color: Theme.of(context).colorScheme.surface, fontWeight: FontWeight.bold, fontSize: size * .5)),
+              style: TextStyle(color: onColor(color), fontWeight: FontWeight.bold, fontSize: size * .5, height: 1)),
         ),
       );
 }

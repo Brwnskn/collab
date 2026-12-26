@@ -7,6 +7,7 @@ import 'package:archive/archive.dart';
 import 'package:collabrater/ai.dart';
 import 'package:collabrater/api.dart';
 import 'package:collabrater/app.dart';
+import 'package:collabrater/colors.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
 import 'package:collabrater/models.dart';
@@ -1133,6 +1134,22 @@ void main() {
         await close(tester, world);
       });
     }
+  });
+
+  test('every AI has its own color, and all 160 can be read as words', () {
+    expect(palette.toSet(), hasLength(160));
+    expect(aiColors.keys.toSet(), allAis.map((a) => a.id).toSet());
+    expect(aiColors.values.toSet(), hasLength(allAis.length));
+    for (final background in const [Color(0xFFFFFCFA), Color(0xFF1F282D)]) {
+      for (final c in palette) {
+        final a = readable(Color(c), background).computeLuminance() + .05, b = background.computeLuminance() + .05;
+        expect(a > b ? a / b : b / a, greaterThanOrEqualTo(4.5));
+      }
+    }
+    // The user's choice wins, may copy another AI's color, and is kept.
+    final kept = Settings.fromJson((Settings()..colors = {'claude': 85}).toJson());
+    expect(aiColor('claude', kept.colors), aiColor('chatgpt', const {}));
+    expect(aiColor('claude', const {'claude': 999}), aiColor('claude', const {}));
   });
 
   test('a device in a language the app does not have gets English', () {

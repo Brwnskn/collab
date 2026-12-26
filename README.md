@@ -8,6 +8,8 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 `tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 23 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged.
 
+`app/lib/colors.dart` holds the 160 colors and the one each AI starts with. The user can change an AI's color by tapping its letter in the AI team panel.
+
 The help menu, the questions and answers and the 100 loading tips are in `tools/help/`, in English for now. Lines starting with `! ` describe pictures still to be drawn. After a change, run `python3 tools/make_help.py`.
 
 | Step | What it does |

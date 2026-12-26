@@ -377,5 +377,6 @@
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
-  "freeTip": "Každý týždeň máš 10 hodín zadarmo. Využi ich naraz alebo asi 1 hodinu a 26 minút denne. Keď sa minú, čet sa zastaví do pondelka, pokiaľ nemáš platený program."
+  "freeTip": "Každý týždeň máš 10 hodín zadarmo. Využi ich naraz alebo asi 1 hodinu a 26 minút denne. Keď sa minú, čet sa zastaví do pondelka, pokiaľ nemáš platený program.",
+  "color": "Farba"
 }

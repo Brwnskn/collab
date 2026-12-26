@@ -200,6 +200,7 @@ class Settings {
     ..spendWarning = (j['spendWarning'] as num?)?.toDouble() ?? 5
     ..creativity = (j['creativity'] as num?)?.toDouble()
     ..maxTokens = j['maxTokens'] ?? 2000
+    ..colors = {for (final e in ((j['colors'] as Map?) ?? {}).entries) e.key as String: (e.value as num).toInt()}
     ..models = ((j['models'] as Map?) ?? {}).cast<String, String>()
     ..team = ((j['team'] as List?) ?? const ['gpt-oss', 'gemini-flash', 'mistral-small']).cast<String>()
     ..paymentNoticeSeen = j['paymentNoticeSeen'] ?? false
@@ -226,6 +227,9 @@ class Settings {
   double? creativity;
   int maxTokens = 2000;
   Map<String, String> models = {};
+
+  /// The colors the user picked for AIs, by their place in the palette.
+  Map<String, int> colors = {};
   List<String> team = ['gpt-oss', 'gemini-flash', 'mistral-small'];
   bool paymentNoticeSeen = false;
   bool voiceNoticeSeen = false;
@@ -257,6 +261,7 @@ class Settings {
         'spendWarning': spendWarning,
         'creativity': creativity,
         'maxTokens': maxTokens,
+        'colors': colors,
         'models': models,
         'team': team,
         'paymentNoticeSeen': paymentNoticeSeen,

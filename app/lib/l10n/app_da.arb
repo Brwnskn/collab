@@ -377,5 +377,6 @@
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
-  "freeTip": "Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement."
+  "freeTip": "Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement.",
+  "color": "Farve"
 }

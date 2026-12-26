@@ -376,3 +376,4 @@ startUsing
 keyLimit
 keyFailed
 freeTip
+color

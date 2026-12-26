@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 
 import 'ai.dart';
 import 'api.dart';
+import 'colors.dart';
 import 'device.dart';
 import 'export.dart';
 import 'languages.dart';
@@ -15,6 +16,7 @@ import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'ui.dart';
+import 'windows.dart';
 import 'workspace.dart';
 
 // --- Choosing AIs ---
@@ -82,7 +84,11 @@ class AiPicker extends StatelessWidget {
         controlAffinity: ListTileControlAffinity.leading,
         value: chosen,
         onChanged: !usable || (!chosen && c.seats.length >= 3) ? null : (_) => w.toggleAi(c, a.id),
-        title: Text(a.name),
+        title: Row(children: [
+          SeatMark(a.name, aiColor(a.id, w.settings.colors), size: 22),
+          const SizedBox(width: 8),
+          Expanded(child: Text(a.name)),
+        ]),
         subtitle: Text('${a.maker} · ${t.goodFor(a.good.map((g) => goodWord(t, g)).join(', '))}'),
         // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
         secondary: usable && !chosen

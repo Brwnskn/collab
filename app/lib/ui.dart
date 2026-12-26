@@ -13,12 +13,6 @@ import 'l10n/app_localizations.dart';
 
 typedef T = AppLocalizations;
 
-/// Each AI keeps one color, and always shows its name too.
-const _seatColors = [Color(0xFF7A4B8C), Color(0xFF2B6587), Color(0xFF9C4A2B)];
-const _seatColorsDark = [Color(0xFFDDB9EA), Color(0xFF9CCFE8), Color(0xFFFFB79A)];
-Color seatColor(BuildContext context, int seat) =>
-    (Theme.of(context).brightness == Brightness.dark ? _seatColorsDark : _seatColors)[seat.clamp(0, 2)];
-
 /// A window over the app with a title, a close button and scrolling content.
 Future<R?> showPanel<R>(BuildContext context, String title, WidgetBuilder content, {double width = 640}) => showDialog<R>(
       context: context,
@@ -187,14 +181,15 @@ String problemWords(T t, String name, String ai) => switch (name) {
 
 /// Shows words, with code in its own block.
 class RichWords extends StatelessWidget {
-  const RichWords(this.text, {super.key});
+  const RichWords(this.text, {super.key, this.color});
   final String text;
+  final Color? color;
   @override
   Widget build(BuildContext context) {
     final parts = text.split('```');
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       for (final (i, part) in parts.indexed)
-        if (part.trim().isNotEmpty) i.isOdd ? _Code(part) : SelectableText(part.trim(), style: const TextStyle(height: 1.5)),
+        if (part.trim().isNotEmpty) i.isOdd ? _Code(part) : SelectableText(part.trim(), style: TextStyle(height: 1.5, color: color)),
     ]);
   }
 }

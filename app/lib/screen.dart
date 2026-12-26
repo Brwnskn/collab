@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'ai.dart';
+import 'colors.dart';
 import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
@@ -470,7 +471,7 @@ class _MainScreenState extends State<MainScreen> {
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus),
         ),
-      if (window != null) _windowTop(context, t, c, window, seat),
+      if (window != null) _windowTop(context, t, c, window),
       Expanded(
         child: SelectionContainer.disabled(
           child: NotificationListener<ScrollUpdateNotification>(
@@ -526,8 +527,8 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   /// The top of an open window. Tapping it closes the window again.
-  Widget _windowTop(BuildContext context, T t, Chat c, String ai, int seat) {
-    final color = seatColor(context, seat);
+  Widget _windowTop(BuildContext context, T t, Chat c, String ai) {
+    final color = aiInk(context, ai, w.settings.colors);
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16),
       child: Material(
@@ -540,7 +541,7 @@ class _MainScreenState extends State<MainScreen> {
           child: Padding(
             padding: const EdgeInsetsDirectional.only(start: 12, end: 4),
             child: Row(children: [
-              SeatMark(aiById(ai).name, color, size: 28),
+              SeatMark(aiById(ai).name, aiColor(ai, w.settings.colors), size: 28),
               const SizedBox(width: 10),
               Expanded(
                 child: Text('${aiById(ai).name}${ai == c.lead ? ' · ${t.lead}' : ''}',
@@ -578,8 +579,9 @@ class _MainScreenState extends State<MainScreen> {
         ),
       );
     }
-    final seat = c.seats.indexWhere((s) => s.ai == m.who);
-    final color = seat < 0 ? colors.primary : seatColor(context, seat);
+    // The watchdog, the combined answer and the code review speak for the whole team, so they have no color of their own.
+    final own = !const {'watchdog', 'combined', 'review'}.contains(m.who);
+    final color = own ? aiInk(context, m.who, w.settings.colors) : colors.primary;
     return Container(
       decoration: BoxDecoration(
         color: m.who == 'watchdog' ? warmColor(context) : colors.surface,
@@ -589,7 +591,7 @@ class _MainScreenState extends State<MainScreen> {
       clipBehavior: Clip.antiAlias,
       child: IntrinsicHeight(
         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Container(width: 4, color: color),
+          Container(width: 4, color: own ? aiColor(m.who, w.settings.colors) : color),
           Expanded(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(14, 10, 12, 10),
@@ -607,7 +609,7 @@ class _MainScreenState extends State<MainScreen> {
                       child: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addOwnKey)),
                     ),
                 ],
-                if (m.text.isNotEmpty) RichWords(_shown(m.text)),
+                if (m.text.isNotEmpty) RichWords(_shown(m.text), color: own ? color : null),
                 for (final s in m.sources)
                   Align(
                     alignment: AlignmentDirectional.centerStart,
@@ -751,14 +753,20 @@ class _MainScreenState extends State<MainScreen> {
         Expanded(child: Text(t.aiTeam, style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold))),
         Text('${c.seats.length} / 3'),
       ]),
-      for (final (i, seat) in c.seats.indexed)
+      for (final seat in c.seats)
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(border: Border.all(color: Theme.of(context).colorScheme.outlineVariant), borderRadius: BorderRadius.circular(14)),
           child: Gap(space: 6, [
             Row(children: [
-              CircleAvatar(radius: 16, backgroundColor: seatColor(context, i), child: Text(aiById(seat.ai).name[0], style: TextStyle(color: Theme.of(context).colorScheme.surface, fontWeight: FontWeight.bold))),
-              const SizedBox(width: 10),
+              IconButton(
+                key: Key('color-${seat.ai}'),
+                tooltip: t.color,
+                padding: EdgeInsets.zero,
+                icon: SeatMark(aiById(seat.ai).name, aiColor(seat.ai, w.settings.colors)),
+                onPressed: () => showColors(context, w, seat.ai),
+              ),
+              const SizedBox(width: 4),
               // The button moves under the name when a language needs more room.
               Expanded(
                 child: Wrap(alignment: WrapAlignment.spaceBetween, crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [

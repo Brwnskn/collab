@@ -377,5 +377,6 @@
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
-  "freeTip": "Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit."
+  "freeTip": "Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit.",
+  "color": "Culoare"
 }

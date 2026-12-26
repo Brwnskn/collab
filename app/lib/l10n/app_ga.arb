@@ -377,5 +377,6 @@
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
-  "freeTip": "Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat."
+  "freeTip": "Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat.",
+  "color": "Dath"
 }
