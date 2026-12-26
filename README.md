@@ -70,6 +70,8 @@ The download only appears after every test passes, including a walk through the 
 
 In the test copy, the built-in AIs give practice answers, and no emails or payments happen. ChatGPT, Claude, Gemini and Perplexity are real once you add a key, and that company can charge you. Your work stays saved on the computer. Tap the yellow bar for test tools.
 
+The Windows copy has the same tester lock as the Android copy, described below. Its number belongs to that one computer, and changes only if Windows is installed again.
+
 ## Try the Android test copy
 
 1. On github.com, open this repository and choose Actions.

@@ -725,6 +725,7 @@ void main() {
 
     test('a code from the real code page works with the key in the build', () async {
       final key = RegExp(r'TESTER_KEY=(\S+)').firstMatch(File('../.github/workflows/android-test-copy.yml').readAsStringSync())![1]!;
+      expect(File('../.github/workflows/windows-test-copy.yml').readAsStringSync(), contains('build windows --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=$key\n'));
       final lock = TesterLock(MemoryStore(), publicKey: key, deviceId: () async => phone, clock: () => DateTime(2026, 12, 25));
       await lock.begin();
       addTearDown(lock.dispose);

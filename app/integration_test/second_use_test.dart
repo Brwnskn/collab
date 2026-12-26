@@ -1,4 +1,6 @@
+import 'package:collabrater/device.dart';
 import 'package:collabrater/main.dart' as app;
+import 'package:collabrater/tester.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -21,5 +23,12 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
     expect(find.text('Combine into one answer').hitTestable(), findsOneWidget, reason: 'the end of the chat is in view');
     await picture(tester, '7-crisis');
+  });
+
+  testWidgets('the tester lock knows this computer', (tester) async {
+    final id = await phoneId();
+    expect(id, matches(RegExp(r'^[0-9a-fA-F-]{36}$')));
+    expect(await phoneId(), id);
+    expect(await TesterLock.numberFor(id), matches(RegExp(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$')));
   });
 }

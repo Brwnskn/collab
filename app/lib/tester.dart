@@ -13,7 +13,7 @@ const testerKey = String.fromEnvironment('TESTER_KEY');
 
 enum TesterStep { loading, locked, ended, open }
 
-/// Ties a test copy to one phone, until a set day. The owner makes a code for that phone's number.
+/// Ties a test copy to one phone or computer, until a set day. The owner makes a code for that phone's number.
 /// The code is signed, and the app only holds the half of the key that checks it, so nobody can make
 /// a code from the app itself. Passed on to another phone, the copy shows another number and stays shut.
 class TesterLock extends ChangeNotifier {
@@ -145,7 +145,7 @@ class _LockPageState extends State<LockPage> {
                               : t('Private test copy', 'Private Testversion'),
                           style: style.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
                       const SizedBox(height: 8),
-                      Text(t('This copy only opens on a phone that Carl has approved. Send him this number, and he’ll send you a code.',
+                      Text(t('This copy only opens on a device that Carl has approved. Send him this number, and he’ll send you a code.',
                           'Diese Version öffnet sich nur auf einem Gerät, das Carl freigegeben hat. Schick ihm diese Nummer, dann bekommst du einen Code.')),
                       const SizedBox(height: 16),
                       Row(children: [
@@ -164,7 +164,7 @@ class _LockPageState extends State<LockPage> {
                         decoration: InputDecoration(
                           border: const OutlineInputBorder(),
                           labelText: t('Paste your code', 'Code einfügen'),
-                          errorText: _wrong ? t('That code isn’t for this phone, or it has ended.', 'Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.') : null,
+                          errorText: _wrong ? t('That code isn’t for this device, or it has ended.', 'Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.') : null,
                           errorMaxLines: 3,
                         ),
                       ),
