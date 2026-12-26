@@ -35,7 +35,7 @@
 35|Dažas ziņas par tavu valsti nesakrita. Tās izskatīs cilvēks.
 36|Tavs konts
 37|Pieteicies kā {email}
-38|Plāns: bezmaksas. 6 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.
+38|Plāns: bezmaksas. 10 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.
 39|Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām.
 40|Ierīces, kurās esi pieteicies
 41|Šī ierīce
@@ -122,7 +122,7 @@
 122|Brīdinājumi un ierobežojumi
 123|Bezmaksas
 124|Kas tev ir bez maksas
-125|6 stundas nedēļā
+125|10 stundas nedēļā
 126|Ierobežotie bezmaksas MI
 127|Iebūvēti, bez atslēgas un kartes. Tajā dienā tie var tikt izsmelti.
 128|20 ziņas dienā
@@ -137,7 +137,7 @@
 137|Skarbi
 138|Noklausīties visu čatu
 139|Augsts
-140|Esi izmantojis šīs nedēļas 6 bezmaksas stundas. Tās atsāksies {day}. Čatus un plānus joprojām vari lasīt.
+140|Esi izmantojis šīs nedēļas 10 bezmaksas stundas. Tās atsāksies {day}. Čatus un plānus joprojām vari lasīt.
 141|Ignorēt
 142|Uzlabot manu tekstu
 143|Rakstīšanas palīgam vajag MI. Pievieno savu atslēgu, lai to lietotu. Pats redaktors darbojas arī bez tā.
@@ -344,3 +344,4 @@
 1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
 1005|Tavs CollabRater konts ir gatavs
 1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.
+378|Katru nedēļu tev ir 10 bezmaksas stundas. Izmanto tās uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tās beidzas, čats apstājas līdz pirmdienai, ja vien tev nav maksas plāna.

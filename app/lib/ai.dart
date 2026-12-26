@@ -47,6 +47,7 @@ class AiRequest {
     this.creativity,
     this.model = '',
     this.lastUserText = '',
+    this.keep = false,
   });
   final Ask ask;
   final String system;
@@ -57,6 +58,9 @@ class AiRequest {
   final double? creativity;
   final String model;
   final String lastUserText;
+
+  /// Lets the AI's company keep this answer in the user's own account, where it offers that.
+  final bool keep;
 }
 
 class AiPart {
@@ -178,7 +182,7 @@ class OpenAi extends KeyedAi {
         'model': r.model,
         'instructions': r.system,
         'stream': true,
-        'store': false,
+        'store': r.keep,
         'max_output_tokens': r.maxTokens,
         if (r.creativity != null) 'temperature': r.creativity,
         if (r.web) 'tools': [{'type': 'web_search'}],

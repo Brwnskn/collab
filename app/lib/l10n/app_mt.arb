@@ -37,7 +37,7 @@
   "reviewBody": "Xi dettalji dwar pajjiżek ma qablux. Persuna se tarahom.",
   "accountTitle": "Il-kont tiegħek",
   "signedInAs": "Dħalt bħala {email}",
-  "planFree": "Pjan: b’xejn. 6 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati, b’reklami.",
+  "planFree": "Pjan: b’xejn. 10 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati, b’reklami.",
   "planPaid": "Pjan: imħallas. Mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum, mingħajr reklami.",
   "devices": "Apparati li dħalt fihom",
   "thisDevice": "Dan l-apparat",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Twissijiet u limiti",
   "free": "B’xejn",
   "freeAllowance": "X’għandek b’xejn",
-  "freeHours": "6 sigħat fil-ġimgħa",
+  "freeHours": "10 sigħat fil-ġimgħa",
   "freeList": "IA limitati b’xejn",
   "freeListNote": "Inkorporati, mingħajr ċavetta jew karta. Jistgħu jispiċċaw għal dik il-ġurnata.",
   "freeMessages": "20 messaġġ kuljum",
@@ -139,7 +139,7 @@
   "graphic": "Grafika",
   "hearAll": "Isma’ ċ-chat kollha",
   "high": "Għolja",
-  "hoursUsed": "Użajt is-6 sigħat b’xejn ta’ din il-ġimgħa. Jerġgħu jibdew fi {day}. Iċ-chats u l-pjanijiet tiegħek jibqgħu miftuħa għall-qari.",
+  "hoursUsed": "Użajt l-10 sigħat b’xejn ta’ din il-ġimgħa. Jerġgħu jibdew fi {day}. Iċ-chats u l-pjanijiet tiegħek jibqgħu miftuħa għall-qari.",
   "ignore": "Injora",
   "improve": "Tejjeb il-kitba tiegħi",
   "improveNeedsAi": "L-għajnuna fil-kitba teħtieġ IA. Żid iċ-ċavetta tiegħek biex tużaha. L-editur jaħdem mingħajrha wkoll.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Għandek 10 sigħat b’xejn kull ġimgħa. Użahom kollha f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċaw, iċ-chat tieqaf sat-Tnejn, sakemm ma jkollokx il-pjan bi ħlas."
 }

@@ -37,7 +37,7 @@
   "reviewBody": "Některé údaje o tvé zemi nesouhlasily. Posoudí to člověk.",
   "accountTitle": "Tvůj účet",
   "signedInAs": "Přihlášen jako {email}",
-  "planFree": "Tarif: zdarma. 6 hodin týdně a 20 zpráv denně s vestavěnými AI, s reklamami.",
+  "planFree": "Tarif: zdarma. 10 hodin týdně a 20 zpráv denně s vestavěnými AI, s reklamami.",
   "planPaid": "Tarif: placený. Bez časového limitu, bez limitu 20 zpráv denně, bez reklam.",
   "devices": "Přihlášená zařízení",
   "thisDevice": "Toto zařízení",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Upozornění a limity",
   "free": "Zdarma",
   "freeAllowance": "Co máš zdarma",
-  "freeHours": "6 hodin týdně",
+  "freeHours": "10 hodin týdně",
   "freeList": "Omezené AI zdarma",
   "freeListNote": "Vestavěné, bez klíče a karty. Pro daný den se mohou vyčerpat.",
   "freeMessages": "20 zpráv denně",
@@ -139,7 +139,7 @@
   "graphic": "Drastické",
   "hearAll": "Poslechnout celý chat",
   "high": "Vysoká",
-  "hoursUsed": "Využil jsi 6 hodin zdarma pro tento týden. Znovu začnou {day}. Chaty a plány si můžeš dál číst.",
+  "hoursUsed": "Využil jsi 10 hodin zdarma pro tento týden. Znovu začnou {day}. Chaty a plány si můžeš dál číst.",
   "ignore": "Ignorovat",
   "improve": "Vylepšit můj text",
   "improveNeedsAi": "Pomoc s psaním potřebuje AI. Přidej vlastní klíč, abys ji mohl používat. Samotný editor funguje i bez ní.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Každý týden máš 10 hodin zdarma. Využij je najednou, nebo asi 1 hodinu a 26 minut denně. Až dojdou, chat se zastaví do pondělí, pokud nemáš placený tarif."
 }

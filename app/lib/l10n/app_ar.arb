@@ -37,7 +37,7 @@
   "reviewBody": "بعض البيانات عن بلدك غير متطابقة. سيراجعها شخص.",
   "accountTitle": "حسابك",
   "signedInAs": "سجلت الدخول باسم {email}",
-  "planFree": "الخطة: مجانية. 6 ساعات في الأسبوع و20 رسالة في اليوم مع المساعدين المدمجين، مع إعلانات.",
+  "planFree": "الخطة: مجانية. 10 ساعات في الأسبوع و20 رسالة في اليوم مع المساعدين المدمجين، مع إعلانات.",
   "planPaid": "الخطة: مدفوعة. بلا حد زمني، وبلا حد 20 رسالة في اليوم، وبلا إعلانات.",
   "devices": "الأجهزة المسجلة",
   "thisDevice": "هذا الجهاز",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "التنبيهات والحدود",
   "free": "مجاني",
   "freeAllowance": "ما تحصل عليه مجانًا",
-  "freeHours": "6 ساعات في الأسبوع",
+  "freeHours": "10 ساعات في الأسبوع",
   "freeList": "مساعدون مجانيون محدودون",
   "freeListNote": "مدمجون، بلا مفتاح ولا بطاقة. قد ينفدون لبقية اليوم.",
   "freeMessages": "20 رسالة في اليوم",
@@ -139,7 +139,7 @@
   "graphic": "صريح",
   "hearAll": "استمع إلى المحادثة كلها",
   "high": "مرتفع",
-  "hoursUsed": "استخدمت ساعاتك المجانية الست لهذا الأسبوع. تبدأ من جديد في {day}. تبقى محادثاتك وخططك متاحة للقراءة.",
+  "hoursUsed": "استخدمت ساعاتك المجانية العشر لهذا الأسبوع. تبدأ من جديد في {day}. تبقى محادثاتك وخططك متاحة للقراءة.",
   "ignore": "تجاهل",
   "improve": "حسّن كتابتي",
   "improveNeedsAi": "تحتاج المساعدة في الكتابة إلى مساعد ذكي. أضف مفتاحك الخاص لاستخدامها. المحرر نفسه يعمل من دونها.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "لديك 10 ساعات مجانية كل أسبوع. استخدمها دفعة واحدة، أو نحو ساعة و26 دقيقة في اليوم. عندما تنتهي، تتوقف المحادثة حتى يوم الاثنين، ما لم تكن لديك الخطة المدفوعة."
 }

@@ -41,7 +41,7 @@ export function loadConfig(env) {
     ownerEmails: (env.OWNER_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
     siteUrl: env.SITE_URL ?? '',
     freeMessagesPerDay: int(env.FREE_MESSAGES_PER_DAY, 20),
-    freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 6) * 3600,
+    freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 10) * 3600,
     // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.
     callsPerTurn: 32,
     normalPrice: 250,

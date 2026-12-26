@@ -37,7 +37,7 @@
   "reviewBody": "Jotkin maatasi koskevat tiedot eivät täsmänneet. Ihminen tarkistaa asian.",
   "accountTitle": "Tilisi",
   "signedInAs": "Kirjautuneena: {email}",
-  "planFree": "Tilaus: ilmainen. 6 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä, mainoksilla.",
+  "planFree": "Tilaus: ilmainen. 10 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä, mainoksilla.",
   "planPaid": "Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa, ei mainoksia.",
   "devices": "Kirjautuneet laitteet",
   "thisDevice": "Tämä laite",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Huomautukset ja rajat",
   "free": "Ilmainen",
   "freeAllowance": "Mitä saat ilmaiseksi",
-  "freeHours": "6 tuntia viikossa",
+  "freeHours": "10 tuntia viikossa",
   "freeList": "Rajoitetut ilmaiset tekoälyt",
   "freeListNote": "Sisäänrakennettuja, ilman avainta tai korttia. Ne voivat loppua päivältä.",
   "freeMessages": "20 viestiä päivässä",
@@ -139,7 +139,7 @@
   "graphic": "Raaka",
   "hearAll": "Kuuntele koko keskustelu",
   "high": "Korkea",
-  "hoursUsed": "Olet käyttänyt tämän viikon 6 ilmaista tuntia. Ne alkavat taas {day}. Voit yhä lukea keskustelujasi ja suunnitelmiasi.",
+  "hoursUsed": "Olet käyttänyt tämän viikon 10 ilmaista tuntia. Ne alkavat taas {day}. Voit yhä lukea keskustelujasi ja suunnitelmiasi.",
   "ignore": "Ohita",
   "improve": "Paranna tekstiäni",
   "improveNeedsAi": "Kirjoitusapu tarvitsee tekoälyn. Lisää oma avaimesi käyttääksesi sitä. Itse editori toimii ilmankin.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta."
 }

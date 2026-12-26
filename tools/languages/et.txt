@@ -35,7 +35,7 @@
 35|Mõned andmed sinu riigi kohta ei klappinud. Inimene vaatab need üle.
 36|Sinu konto
 37|Sisse logitud: {email}
-38|Pakett: tasuta. 6 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.
+38|Pakett: tasuta. 10 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.
 39|Pakett: tasuline. Ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole.
 40|Sisse logitud seadmed
 41|See seade
@@ -122,7 +122,7 @@
 122|Märkused ja piirangud
 123|Tasuta
 124|Mida saad tasuta
-125|6 tundi nädalas
+125|10 tundi nädalas
 126|Piiratud tasuta TI-d
 127|Sisseehitatud, ilma võtme ja kaardita. Need võivad selleks päevaks otsa saada.
 128|20 sõnumit päevas
@@ -137,7 +137,7 @@
 137|Karm
 138|Kuula kogu vestlust
 139|Kõrge
-140|Oled selle nädala 6 tasuta tundi ära kasutanud. Need algavad uuesti {day}. Vestlusi ja plaane saad endiselt lugeda.
+140|Oled selle nädala 10 tasuta tundi ära kasutanud. Need algavad uuesti {day}. Vestlusi ja plaane saad endiselt lugeda.
 141|Eira
 142|Paranda minu teksti
 143|Kirjutamisabi vajab TI-d. Lisa selle kasutamiseks oma võti. Redaktor ise töötab ka ilma.
@@ -344,3 +344,4 @@
 1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
 1005|Sinu CollabRateri konto on valmis
 1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
+378|Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.

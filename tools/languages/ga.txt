@@ -35,7 +35,7 @@
 35|Níor mheaitseáil roinnt sonraí faoi do thír. Déanfaidh duine athbhreithniú orthu.
 36|Do chuntas
 37|Sínithe isteach mar {email}
-38|Plean: saor in aisce. 6 uair an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.
+38|Plean: saor in aisce. 10 n-uaire an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.
 39|Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí.
 40|Gléasanna atá sínithe isteach
 41|An gléas seo
@@ -122,7 +122,7 @@
 122|Rabhaidh agus teorainneacha
 123|Saor in aisce
 124|A bhfuil agat saor in aisce
-125|6 uair an chloig sa tseachtain
+125|10 n-uaire an chloig sa tseachtain
 126|IS teoranta saor in aisce
 127|Ionsuite, gan eochair ná cárta. Féadfaidh siad rith amach don lá.
 128|20 teachtaireacht sa lá
@@ -137,7 +137,7 @@
 137|Grafach
 138|Éist leis an gcomhrá ar fad
 139|Ard
-140|D’úsáid tú na 6 huaire saor in aisce an tseachtain seo. Tosaíonn siad arís ar {day}. Is féidir do chomhráite agus do phleananna a léamh fós.
+140|D’úsáid tú na 10 n-uaire saor in aisce an tseachtain seo. Tosaíonn siad arís ar {day}. Is féidir do chomhráite agus do phleananna a léamh fós.
 141|Déan neamhaird
 142|Feabhsaigh mo scríbhneoireacht
 143|Teastaíonn IS ón gcabhair scríbhneoireachta. Cuir d’eochair féin leis chun í a úsáid. Oibríonn an t-eagarthóir féin gan í.
@@ -344,3 +344,4 @@
 1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
 1005|Tá do chuntas CollabRater réidh
 1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
+378|Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat.

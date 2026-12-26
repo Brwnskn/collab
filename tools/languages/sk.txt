@@ -35,7 +35,7 @@
 35|Niektoré údaje o tvojej krajine nesedeli. Posúdi to človek.
 36|Tvoj účet
 37|Prihlásený ako {email}
-38|Program: zadarmo. 6 hodín týždenne a 20 správ denne so vstavanými AI, s reklamami.
+38|Program: zadarmo. 10 hodín týždenne a 20 správ denne so vstavanými AI, s reklamami.
 39|Program: platený. Bez časového limitu, bez limitu 20 správ denne, bez reklám.
 40|Prihlásené zariadenia
 41|Toto zariadenie
@@ -122,7 +122,7 @@
 122|Upozornenia a limity
 123|Zadarmo
 124|Čo máš zadarmo
-125|6 hodín týždenne
+125|10 hodín týždenne
 126|Obmedzené AI zadarmo
 127|Vstavané, bez kľúča a karty. Na daný deň sa môžu vyčerpať.
 128|20 správ denne
@@ -137,7 +137,7 @@
 137|Drastické
 138|Vypočuť celý čet
 139|Vysoká
-140|Využil si 6 hodín zadarmo na tento týždeň. Znova začnú {day}. Čety a plány si môžeš ďalej čítať.
+140|Využil si 10 hodín zadarmo na tento týždeň. Znova začnú {day}. Čety a plány si môžeš ďalej čítať.
 141|Ignorovať
 142|Vylepšiť môj text
 143|Pomoc s písaním potrebuje AI. Pridaj vlastný kľúč, aby si ju mohol používať. Samotný editor funguje aj bez nej.
@@ -344,3 +344,4 @@
 1004|Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.
 1005|Tvoj účet CollabRater je pripravený
 1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.
+378|Každý týždeň máš 10 hodín zadarmo. Využi ich naraz alebo asi 1 hodinu a 26 minút denne. Keď sa minú, čet sa zastaví do pondelka, pokiaľ nemáš platený program.

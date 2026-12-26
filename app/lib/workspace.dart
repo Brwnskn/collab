@@ -781,6 +781,7 @@ class Workspace extends ChangeNotifier {
         (model) => AiRequest(
           ask: ask,
           model: model,
+          keep: !c.temporary,
           web: c.web,
           files: question.files,
           maxTokens: settings.maxTokens,

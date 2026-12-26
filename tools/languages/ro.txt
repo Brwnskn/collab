@@ -35,7 +35,7 @@
 35|Unele detalii despre țara ta nu s-au potrivit. O persoană le va verifica.
 36|Contul tău
 37|Conectat ca {email}
-38|Abonament: gratuit. 6 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.
+38|Abonament: gratuit. 10 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.
 39|Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame.
 40|Dispozitive conectate
 41|Acest dispozitiv
@@ -122,7 +122,7 @@
 122|Semnalări și limite
 123|Gratuit
 124|Ce ai gratuit
-125|6 ore pe săptămână
+125|10 ore pe săptămână
 126|IA-uri gratuite limitate
 127|Integrate, fără cheie sau card. Se pot epuiza pentru ziua respectivă.
 128|20 de mesaje pe zi
@@ -137,7 +137,7 @@
 137|Explicit
 138|Ascultă toată conversația
 139|Ridicată
-140|Ai folosit cele 6 ore gratuite din această săptămână. Reîncep pe {day}. Conversațiile și planurile rămân disponibile pentru citit.
+140|Ai folosit cele 10 ore gratuite din această săptămână. Reîncep pe {day}. Conversațiile și planurile rămân disponibile pentru citit.
 141|Ignoră
 142|Îmbunătățește textul meu
 143|Ajutorul la scris are nevoie de un IA. Adaugă propria ta cheie ca să îl folosești. Editorul funcționează și fără.
@@ -344,3 +344,4 @@
 1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
 1005|Contul tău CollabRater este gata
 1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.
+378|Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit.

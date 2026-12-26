@@ -37,7 +37,7 @@
   "reviewBody": "Unele detalii despre țara ta nu s-au potrivit. O persoană le va verifica.",
   "accountTitle": "Contul tău",
   "signedInAs": "Conectat ca {email}",
-  "planFree": "Abonament: gratuit. 6 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.",
+  "planFree": "Abonament: gratuit. 10 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.",
   "planPaid": "Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame.",
   "devices": "Dispozitive conectate",
   "thisDevice": "Acest dispozitiv",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Semnalări și limite",
   "free": "Gratuit",
   "freeAllowance": "Ce ai gratuit",
-  "freeHours": "6 ore pe săptămână",
+  "freeHours": "10 ore pe săptămână",
   "freeList": "IA-uri gratuite limitate",
   "freeListNote": "Integrate, fără cheie sau card. Se pot epuiza pentru ziua respectivă.",
   "freeMessages": "20 de mesaje pe zi",
@@ -139,7 +139,7 @@
   "graphic": "Explicit",
   "hearAll": "Ascultă toată conversația",
   "high": "Ridicată",
-  "hoursUsed": "Ai folosit cele 6 ore gratuite din această săptămână. Reîncep pe {day}. Conversațiile și planurile rămân disponibile pentru citit.",
+  "hoursUsed": "Ai folosit cele 10 ore gratuite din această săptămână. Reîncep pe {day}. Conversațiile și planurile rămân disponibile pentru citit.",
   "ignore": "Ignoră",
   "improve": "Îmbunătățește textul meu",
   "improveNeedsAi": "Ajutorul la scris are nevoie de un IA. Adaugă propria ta cheie ca să îl folosești. Editorul funcționează și fără.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit."
 }

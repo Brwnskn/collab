@@ -281,7 +281,7 @@ class Usage {
     }
     ..warned = j['warned'] ?? '';
   static const messagesPerDay = 20;
-  static const secondsPerWeek = 6 * 3600;
+  static const secondsPerWeek = 10 * 3600;
   String day = '';
   int messages = 0;
   String week = '';

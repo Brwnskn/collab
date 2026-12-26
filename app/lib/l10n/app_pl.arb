@@ -37,7 +37,7 @@
   "reviewBody": "Niektóre dane o twoim kraju się nie zgadzały. Sprawdzi to człowiek.",
   "accountTitle": "Twoje konto",
   "signedInAs": "Zalogowano jako {email}",
-  "planFree": "Plan: darmowy. 6 godzin tygodniowo i 20 wiadomości dziennie z wbudowanymi AI, z reklamami.",
+  "planFree": "Plan: darmowy. 10 godzin tygodniowo i 20 wiadomości dziennie z wbudowanymi AI, z reklamami.",
   "planPaid": "Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie, bez reklam.",
   "devices": "Zalogowane urządzenia",
   "thisDevice": "To urządzenie",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Uwagi i limity",
   "free": "Darmowy",
   "freeAllowance": "Co masz za darmo",
-  "freeHours": "6 godzin tygodniowo",
+  "freeHours": "10 godzin tygodniowo",
   "freeList": "Ograniczone darmowe AI",
   "freeListNote": "Wbudowane, bez klucza i karty. Mogą się wyczerpać na dany dzień.",
   "freeMessages": "20 wiadomości dziennie",
@@ -139,7 +139,7 @@
   "graphic": "Drastyczna",
   "hearAll": "Odsłuchaj cały czat",
   "high": "Wysoka",
-  "hoursUsed": "Wykorzystano 6 darmowych godzin w tym tygodniu. Odnowią się {day}. Czaty i plany możesz nadal czytać.",
+  "hoursUsed": "Wykorzystano 10 darmowych godzin w tym tygodniu. Odnowią się {day}. Czaty i plany możesz nadal czytać.",
   "ignore": "Ignoruj",
   "improve": "Popraw mój tekst",
   "improveNeedsAi": "Pomoc w pisaniu wymaga AI. Dodaj własny klucz, aby z niej korzystać. Sam edytor działa bez niego.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Co tydzień masz 10 darmowych godzin. Wykorzystaj je naraz albo około 1 godziny i 26 minut dziennie. Gdy się skończą, czat zatrzyma się do poniedziałku, chyba że masz płatny plan."
 }

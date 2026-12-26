@@ -35,7 +35,7 @@
 35|Az országodra vonatkozó néhány adat nem egyezett. Egy ember átnézi.
 36|A fiókod
 37|Bejelentkezve: {email}
-38|Csomag: ingyenes. Heti 6 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.
+38|Csomag: ingyenes. Heti 10 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.
 39|Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések.
 40|Bejelentkezett eszközök
 41|Ez az eszköz
@@ -122,7 +122,7 @@
 122|Jelzések és korlátok
 123|Ingyenes
 124|Amit ingyen kapsz
-125|Heti 6 óra
+125|Heti 10 óra
 126|Korlátozott ingyenes MI-k
 127|Beépítettek, kulcs és kártya nélkül. Egy napra kimerülhetnek.
 128|Napi 20 üzenet
@@ -137,7 +137,7 @@
 137|Nyers
 138|A teljes csevegés meghallgatása
 139|Magas
-140|Elhasználtad a heti 6 ingyenes órádat. Újraindul: {day}. A csevegéseidet és terveidet továbbra is olvashatod.
+140|Elhasználtad a heti 10 ingyenes órádat. Újraindul: {day}. A csevegéseidet és terveidet továbbra is olvashatod.
 141|Kihagyás
 142|Szövegem javítása
 143|Az írássegítőhöz MI kell. Add hozzá a saját kulcsodat a használatához. A szerkesztő anélkül is működik.
@@ -344,3 +344,4 @@
 1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
 1005|A CollabRater-fiókod készen áll
 1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
+378|Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod.

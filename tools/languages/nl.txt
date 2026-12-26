@@ -35,7 +35,7 @@
 35|Sommige gegevens over je land klopten niet. Een persoon bekijkt het.
 36|Je account
 37|Ingelogd als {email}
-38|Abonnement: gratis. 6 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.
+38|Abonnement: gratis. 10 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.
 39|Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties.
 40|Ingelogde apparaten
 41|Dit apparaat
@@ -122,7 +122,7 @@
 122|Meldingen en limieten
 123|Gratis
 124|Wat je gratis krijgt
-125|6 uur per week
+125|10 uur per week
 126|Beperkte gratis AI’s
 127|Ingebouwd, zonder sleutel of kaart. Ze kunnen voor die dag op zijn.
 128|20 berichten per dag
@@ -137,7 +137,7 @@
 137|Expliciet
 138|De hele chat beluisteren
 139|Hoog
-140|Je hebt je 6 gratis uren van deze week gebruikt. Ze beginnen opnieuw op {day}. Je chats en plannen kun je blijven lezen.
+140|Je hebt je 10 gratis uren van deze week gebruikt. Ze beginnen opnieuw op {day}. Je chats en plannen kun je blijven lezen.
 141|Negeren
 142|Mijn tekst verbeteren
 143|Schrijfhulp heeft een AI nodig. Voeg je eigen sleutel toe om het te gebruiken. De editor zelf werkt zonder.
@@ -344,3 +344,4 @@
 1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
 1005|Je CollabRater-account is klaar
 1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
+378|Je hebt elke week 10 gratis uren. Gebruik ze in één keer, of ongeveer 1 uur en 26 minuten per dag. Als ze op zijn, stopt de chat tot maandag, tenzij je het betaalde abonnement hebt.

@@ -35,7 +35,7 @@
 35|Nogle oplysninger om dit land passede ikke. Et menneske gennemgår det.
 36|Din konto
 37|Logget ind som {email}
-38|Abonnement: gratis. 6 timer om ugen og 20 beskeder om dagen med de indbyggede AI’er, med annoncer.
+38|Abonnement: gratis. 10 timer om ugen og 20 beskeder om dagen med de indbyggede AI’er, med annoncer.
 39|Abonnement: betalt. Ingen tidsgrænse, ingen grænse på 20 beskeder om dagen, ingen annoncer.
 40|Enheder, der er logget ind
 41|Denne enhed
@@ -122,7 +122,7 @@
 122|Advarsler og grænser
 123|Gratis
 124|Det, du får gratis
-125|6 timer om ugen
+125|10 timer om ugen
 126|Begrænsede gratis AI’er
 127|Indbygget, uden nøgle eller kort. De kan være brugt op for dagen.
 128|20 beskeder om dagen
@@ -137,7 +137,7 @@
 137|Grov
 138|Hør hele chatten
 139|Høj
-140|Du har brugt ugens 6 gratis timer. De starter igen {day}. Dine chats og planer kan stadig læses.
+140|Du har brugt ugens 10 gratis timer. De starter igen {day}. Dine chats og planer kan stadig læses.
 141|Ignorer
 142|Forbedr min tekst
 143|Skrivehjælpen kræver en AI. Tilføj din egen nøgle for at bruge den. Selve editoren virker uden.
@@ -344,3 +344,4 @@
 1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
 1005|Din CollabRater-konto er klar
 1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
+378|Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement.

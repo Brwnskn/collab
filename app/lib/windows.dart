@@ -8,7 +8,7 @@ import 'workspace.dart';
 /// A window for each AI, and one for the user. Each shows who it is, its job, what it is doing and its newest words.
 /// Tapping an AI's window opens its whole conversation, and tapping again closes it.
 class AiWindows extends StatelessWidget {
-  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.onTap, required this.onYou});
+  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.left, required this.onTap, required this.onYou});
   final Workspace w;
 
   /// The AI whose conversation is open.
@@ -17,34 +17,31 @@ class AiWindows extends StatelessWidget {
   /// How tall the screen is. A short one gets one thin row.
   final double room;
   final String Function(String) shown;
+
+  /// The free time that is left, or the paid plan.
+  final String left;
   final ValueChanged<String> onTap;
   final VoidCallback onYou;
 
   @override
   Widget build(BuildContext context) {
     final c = w.current!;
-    final thin = open != null || room < 620;
     return LayoutBuilder(builder: (context, box) {
-      final lines = room >= 800 && box.maxWidth >= 620 ? 4 : room >= 700 ? 2 : 1;
+      // A phone gets one row, so the conversation keeps its room.
+      final thin = open != null || room < 660 || box.maxWidth < 620;
+      final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
       final tiles = [
         for (final (i, seat) in c.seats.indexed) _ai(context, c, seat, i, thin, lines),
         if (!thin) _you(context),
       ];
-      final across = thin || box.maxWidth >= 620 ? tiles.length : 2;
-      return Column(mainAxisSize: MainAxisSize.min, children: [
-        for (var i = 0; i < tiles.length; i += across)
-          Padding(
-            padding: EdgeInsets.only(top: i == 0 ? 0 : 10),
-            child: IntrinsicHeight(
-              child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                for (final (n, tile) in tiles.skip(i).take(across).indexed) ...[
-                  if (n > 0) const SizedBox(width: 10),
-                  Expanded(child: tile),
-                ],
-              ]),
-            ),
-          ),
-      ]);
+      return IntrinsicHeight(
+        child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          for (final (n, tile) in tiles.indexed) ...[
+            if (n > 0) SizedBox(width: thin ? 8 : 12),
+            Expanded(child: tile),
+          ],
+        ]),
+      );
     });
   }
 
@@ -68,6 +65,7 @@ class AiWindows extends StatelessWidget {
       key: Key('window-${seat.ai}'),
       color: color,
       strong: working || open == seat.ai,
+      thin: thin,
       expanded: open == seat.ai,
       onTap: () => onTap(seat.ai),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -91,9 +89,9 @@ class AiWindows extends StatelessWidget {
             child: working ? LinearProgressIndicator(color: color, backgroundColor: color.withValues(alpha: .2)) : ColoredBox(color: color.withValues(alpha: .28)),
           ),
         ),
-        if (!thin) ...[
-          const SizedBox(height: 8),
-          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
+        if (lines > 0) ...[
+          SizedBox(height: thin ? 5 : 8),
+          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: thin ? 12 : 13, height: 1.35)),
         ],
       ]),
     );
@@ -116,7 +114,7 @@ class AiWindows extends StatelessWidget {
         const SizedBox(height: 8),
         SizedBox(height: 3, child: ColoredBox(color: color.withValues(alpha: .28))),
         const SizedBox(height: 8),
-        Text(t.yourMessage, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
+        Text(left, maxLines: 4, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
       ]),
     );
   }
@@ -144,7 +142,8 @@ class SeatMark extends StatelessWidget {
 }
 
 class _Frame extends StatelessWidget {
-  const _Frame({super.key, required this.color, required this.strong, required this.onTap, required this.child, this.expanded});
+  const _Frame({super.key, required this.color, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false});
+  final bool thin;
   final Color color;
   final bool strong;
   final bool? expanded;
@@ -170,7 +169,7 @@ class _Frame extends StatelessWidget {
           child: InkWell(
             borderRadius: BorderRadius.circular(18),
             onTap: onTap,
-            child: Padding(padding: const EdgeInsets.all(12), child: child),
+            child: Padding(padding: const EdgeInsets.all(thin ? 8 : 12), child: child),
           ),
         ),
       ),

@@ -37,7 +37,7 @@
   "reviewBody": "Dažas ziņas par tavu valsti nesakrita. Tās izskatīs cilvēks.",
   "accountTitle": "Tavs konts",
   "signedInAs": "Pieteicies kā {email}",
-  "planFree": "Plāns: bezmaksas. 6 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.",
+  "planFree": "Plāns: bezmaksas. 10 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.",
   "planPaid": "Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām.",
   "devices": "Ierīces, kurās esi pieteicies",
   "thisDevice": "Šī ierīce",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Brīdinājumi un ierobežojumi",
   "free": "Bezmaksas",
   "freeAllowance": "Kas tev ir bez maksas",
-  "freeHours": "6 stundas nedēļā",
+  "freeHours": "10 stundas nedēļā",
   "freeList": "Ierobežotie bezmaksas MI",
   "freeListNote": "Iebūvēti, bez atslēgas un kartes. Tajā dienā tie var tikt izsmelti.",
   "freeMessages": "20 ziņas dienā",
@@ -139,7 +139,7 @@
   "graphic": "Skarbi",
   "hearAll": "Noklausīties visu čatu",
   "high": "Augsts",
-  "hoursUsed": "Esi izmantojis šīs nedēļas 6 bezmaksas stundas. Tās atsāksies {day}. Čatus un plānus joprojām vari lasīt.",
+  "hoursUsed": "Esi izmantojis šīs nedēļas 10 bezmaksas stundas. Tās atsāksies {day}. Čatus un plānus joprojām vari lasīt.",
   "ignore": "Ignorēt",
   "improve": "Uzlabot manu tekstu",
   "improveNeedsAi": "Rakstīšanas palīgam vajag MI. Pievieno savu atslēgu, lai to lietotu. Pats redaktors darbojas arī bez tā.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Katru nedēļu tev ir 10 bezmaksas stundas. Izmanto tās uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tās beidzas, čats apstājas līdz pirmdienai, ja vien tev nav maksas plāna."
 }

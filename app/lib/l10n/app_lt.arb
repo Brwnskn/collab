@@ -37,7 +37,7 @@
   "reviewBody": "Kai kurie duomenys apie tavo šalį nesutapo. Juos peržiūrės žmogus.",
   "accountTitle": "Tavo paskyra",
   "signedInAs": "Prisijungta kaip {email}",
-  "planFree": "Planas: nemokamas. 6 valandos per savaitę ir 20 žinučių per dieną su įdiegtais DI, su reklama.",
+  "planFree": "Planas: nemokamas. 10 valandų per savaitę ir 20 žinučių per dieną su įdiegtais DI, su reklama.",
   "planPaid": "Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos, be reklamos.",
   "devices": "Prijungti įrenginiai",
   "thisDevice": "Šis įrenginys",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Įspėjimai ir ribos",
   "free": "Nemokama",
   "freeAllowance": "Ką turi nemokamai",
-  "freeHours": "6 valandos per savaitę",
+  "freeHours": "10 valandų per savaitę",
   "freeList": "Riboti nemokami DI",
   "freeListNote": "Įdiegti, be rakto ir kortelės. Tą dieną jie gali išsekti.",
   "freeMessages": "20 žinučių per dieną",
@@ -139,7 +139,7 @@
   "graphic": "Atviras",
   "hearAll": "Išklausyti visą pokalbį",
   "high": "Didelis",
-  "hoursUsed": "Išnaudojai 6 nemokamas šios savaitės valandas. Jos vėl prasidės {day}. Pokalbius ir planus vis dar gali skaityti.",
+  "hoursUsed": "Išnaudojai 10 nemokamų šios savaitės valandų. Jos vėl prasidės {day}. Pokalbius ir planus vis dar gali skaityti.",
   "ignore": "Nepaisyti",
   "improve": "Pagerinti mano tekstą",
   "improveNeedsAi": "Rašymo pagalbai reikia DI. Pridėk savo raktą, kad ja naudotumeisi. Pati rengyklė veikia ir be jo.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Kiekvieną savaitę turi 10 nemokamų valandų. Išnaudok jas iš karto arba maždaug po 1 valandą 26 minutes per dieną. Kai jos baigsis, pokalbis sustos iki pirmadienio, nebent turi mokamą planą."
 }

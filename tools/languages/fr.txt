@@ -35,7 +35,7 @@
 35|Certaines informations sur ton pays ne correspondaient pas. Une personne va les vérifier.
 36|Ton compte
 37|Connecté avec {email}
-38|Forfait : gratuit. 6 heures par semaine et 20 messages par jour avec les IA intégrées, avec publicités.
+38|Forfait : gratuit. 10 heures par semaine et 20 messages par jour avec les IA intégrées, avec publicités.
 39|Forfait : payant. Pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité.
 40|Appareils connectés
 41|Cet appareil
@@ -122,7 +122,7 @@
 122|Signalements et limites
 123|Gratuit
 124|Ce que tu as gratuitement
-125|6 heures par semaine
+125|10 heures par semaine
 126|IA gratuites limitées
 127|Intégrées, sans clé ni carte. Elles peuvent être épuisées pour la journée.
 128|20 messages par jour
@@ -137,7 +137,7 @@
 137|Explicite
 138|Écouter toute la discussion
 139|Élevée
-140|Tu as utilisé tes 6 heures gratuites de la semaine. Elles reprennent le {day}. Tu peux toujours lire tes discussions et tes plans.
+140|Tu as utilisé tes 10 heures gratuites de la semaine. Elles reprennent le {day}. Tu peux toujours lire tes discussions et tes plans.
 141|Ignorer
 142|Améliorer mon texte
 143|L’aide à l’écriture a besoin d’une IA. Ajoute ta propre clé pour l’utiliser. L’éditeur fonctionne sans.
@@ -344,3 +344,4 @@
 1004|Quelqu’un a essayé de se connecter à CollabRater avec cette adresse, mais elle n’a pas encore de compte.\n\nSi c’était toi, ouvre l’app et choisis Créer un compte. Sinon, ignore cet e-mail.
 1005|Ton compte CollabRater est prêt
 1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
+378|Tu as 10 heures gratuites chaque semaine. Utilise-les en une fois, ou environ 1 heure 26 par jour. Quand elles sont épuisées, la discussion s’arrête jusqu’à lundi, sauf si tu as le forfait payant.

@@ -37,7 +37,7 @@
   "reviewBody": "Nekateri podatki o tvoji državi se niso ujemali. Pregledal jih bo človek.",
   "accountTitle": "Tvoj račun",
   "signedInAs": "Prijavljen kot {email}",
-  "planFree": "Paket: brezplačen. 6 ur na teden in 20 sporočil na dan z vgrajenimi UI, z oglasi.",
+  "planFree": "Paket: brezplačen. 10 ur na teden in 20 sporočil na dan z vgrajenimi UI, z oglasi.",
   "planPaid": "Paket: plačljiv. Brez časovne omejitve, brez omejitve 20 sporočil na dan, brez oglasov.",
   "devices": "Prijavljene naprave",
   "thisDevice": "Ta naprava",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Opozorila in omejitve",
   "free": "Brezplačno",
   "freeAllowance": "Kaj imaš brezplačno",
-  "freeHours": "6 ur na teden",
+  "freeHours": "10 ur na teden",
   "freeList": "Omejene brezplačne UI",
   "freeListNote": "Vgrajene, brez ključa in kartice. Za tisti dan se lahko porabijo.",
   "freeMessages": "20 sporočil na dan",
@@ -139,7 +139,7 @@
   "graphic": "Nazorno",
   "hearAll": "Poslušaj cel klepet",
   "high": "Visoka",
-  "hoursUsed": "Porabil si 6 brezplačnih ur tega tedna. Znova se začnejo {day}. Klepete in načrte lahko še vedno bereš.",
+  "hoursUsed": "Porabil si 10 brezplačnih ur tega tedna. Znova se začnejo {day}. Klepete in načrte lahko še vedno bereš.",
   "ignore": "Prezri",
   "improve": "Izboljšaj moje besedilo",
   "improveNeedsAi": "Pomoč pri pisanju potrebuje UI. Za uporabo dodaj svoj ključ. Sam urejevalnik deluje tudi brez nje.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket."
 }

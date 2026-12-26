@@ -37,7 +37,7 @@
   "reviewBody": "Mõned andmed sinu riigi kohta ei klappinud. Inimene vaatab need üle.",
   "accountTitle": "Sinu konto",
   "signedInAs": "Sisse logitud: {email}",
-  "planFree": "Pakett: tasuta. 6 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.",
+  "planFree": "Pakett: tasuta. 10 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.",
   "planPaid": "Pakett: tasuline. Ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole.",
   "devices": "Sisse logitud seadmed",
   "thisDevice": "See seade",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Märkused ja piirangud",
   "free": "Tasuta",
   "freeAllowance": "Mida saad tasuta",
-  "freeHours": "6 tundi nädalas",
+  "freeHours": "10 tundi nädalas",
   "freeList": "Piiratud tasuta TI-d",
   "freeListNote": "Sisseehitatud, ilma võtme ja kaardita. Need võivad selleks päevaks otsa saada.",
   "freeMessages": "20 sõnumit päevas",
@@ -139,7 +139,7 @@
   "graphic": "Karm",
   "hearAll": "Kuula kogu vestlust",
   "high": "Kõrge",
-  "hoursUsed": "Oled selle nädala 6 tasuta tundi ära kasutanud. Need algavad uuesti {day}. Vestlusi ja plaane saad endiselt lugeda.",
+  "hoursUsed": "Oled selle nädala 10 tasuta tundi ära kasutanud. Need algavad uuesti {day}. Vestlusi ja plaane saad endiselt lugeda.",
   "ignore": "Eira",
   "improve": "Paranda minu teksti",
   "improveNeedsAi": "Kirjutamisabi vajab TI-d. Lisa selle kasutamiseks oma võti. Redaktor ise töötab ka ilma.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti."
 }

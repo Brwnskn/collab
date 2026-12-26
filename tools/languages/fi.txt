@@ -35,7 +35,7 @@
 35|Jotkin maatasi koskevat tiedot eivät täsmänneet. Ihminen tarkistaa asian.
 36|Tilisi
 37|Kirjautuneena: {email}
-38|Tilaus: ilmainen. 6 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä, mainoksilla.
+38|Tilaus: ilmainen. 10 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä, mainoksilla.
 39|Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa, ei mainoksia.
 40|Kirjautuneet laitteet
 41|Tämä laite
@@ -122,7 +122,7 @@
 122|Huomautukset ja rajat
 123|Ilmainen
 124|Mitä saat ilmaiseksi
-125|6 tuntia viikossa
+125|10 tuntia viikossa
 126|Rajoitetut ilmaiset tekoälyt
 127|Sisäänrakennettuja, ilman avainta tai korttia. Ne voivat loppua päivältä.
 128|20 viestiä päivässä
@@ -137,7 +137,7 @@
 137|Raaka
 138|Kuuntele koko keskustelu
 139|Korkea
-140|Olet käyttänyt tämän viikon 6 ilmaista tuntia. Ne alkavat taas {day}. Voit yhä lukea keskustelujasi ja suunnitelmiasi.
+140|Olet käyttänyt tämän viikon 10 ilmaista tuntia. Ne alkavat taas {day}. Voit yhä lukea keskustelujasi ja suunnitelmiasi.
 141|Ohita
 142|Paranna tekstiäni
 143|Kirjoitusapu tarvitsee tekoälyn. Lisää oma avaimesi käyttääksesi sitä. Itse editori toimii ilmankin.
@@ -344,3 +344,4 @@
 1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
 1005|CollabRater-tilisi on valmis
 1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
+378|Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta.

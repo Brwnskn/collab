@@ -37,7 +37,7 @@
   "reviewBody": "Níor mheaitseáil roinnt sonraí faoi do thír. Déanfaidh duine athbhreithniú orthu.",
   "accountTitle": "Do chuntas",
   "signedInAs": "Sínithe isteach mar {email}",
-  "planFree": "Plean: saor in aisce. 6 uair an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.",
+  "planFree": "Plean: saor in aisce. 10 n-uaire an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.",
   "planPaid": "Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí.",
   "devices": "Gléasanna atá sínithe isteach",
   "thisDevice": "An gléas seo",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Rabhaidh agus teorainneacha",
   "free": "Saor in aisce",
   "freeAllowance": "A bhfuil agat saor in aisce",
-  "freeHours": "6 uair an chloig sa tseachtain",
+  "freeHours": "10 n-uaire an chloig sa tseachtain",
   "freeList": "IS teoranta saor in aisce",
   "freeListNote": "Ionsuite, gan eochair ná cárta. Féadfaidh siad rith amach don lá.",
   "freeMessages": "20 teachtaireacht sa lá",
@@ -139,7 +139,7 @@
   "graphic": "Grafach",
   "hearAll": "Éist leis an gcomhrá ar fad",
   "high": "Ard",
-  "hoursUsed": "D’úsáid tú na 6 huaire saor in aisce an tseachtain seo. Tosaíonn siad arís ar {day}. Is féidir do chomhráite agus do phleananna a léamh fós.",
+  "hoursUsed": "D’úsáid tú na 10 n-uaire saor in aisce an tseachtain seo. Tosaíonn siad arís ar {day}. Is féidir do chomhráite agus do phleananna a léamh fós.",
   "ignore": "Déan neamhaird",
   "improve": "Feabhsaigh mo scríbhneoireacht",
   "improveNeedsAi": "Teastaíonn IS ón gcabhair scríbhneoireachta. Cuir d’eochair féin leis chun í a úsáid. Oibríonn an t-eagarthóir féin gan í.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat."
 }

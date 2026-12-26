@@ -97,7 +97,7 @@ test('20 free messages a day, two devices cannot share the last one, and changin
   assert.equal((await w.turn(me)).usage.messages, 1);
 });
 
-test('6 free hours a week, counting only active time', async () => {
+test('10 free hours a week, counting only active time', async () => {
   const w = setup();
   const me = await w.join('a@example.com');
   const active = () => w.call('POST', '/v1/active', { offset: 0 }, me.token);
@@ -106,7 +106,7 @@ test('6 free hours a week, counting only active time', async () => {
   assert.equal((await active()).seconds, 240);
   w.now += 6 * MIN;
   assert.equal((await active()).seconds, 240, 'more than 5 quiet minutes is a pause');
-  for (let i = 0; i < 80; i++) { w.now += 5 * MIN; await active(); }
+  for (let i = 0; i < 125; i++) { w.now += 5 * MIN; await active(); }
   assert.equal((await w.turn(me)).result, 'hours');
   w.now = Date.UTC(2026, 11, 28, 1);
   assert.equal((await w.turn(me)).result, 'ok', 'Monday starts a new week');

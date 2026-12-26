@@ -37,7 +37,7 @@
   "reviewBody": "Sommige gegevens over je land klopten niet. Een persoon bekijkt het.",
   "accountTitle": "Je account",
   "signedInAs": "Ingelogd als {email}",
-  "planFree": "Abonnement: gratis. 6 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.",
+  "planFree": "Abonnement: gratis. 10 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.",
   "planPaid": "Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties.",
   "devices": "Ingelogde apparaten",
   "thisDevice": "Dit apparaat",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Meldingen en limieten",
   "free": "Gratis",
   "freeAllowance": "Wat je gratis krijgt",
-  "freeHours": "6 uur per week",
+  "freeHours": "10 uur per week",
   "freeList": "Beperkte gratis AI’s",
   "freeListNote": "Ingebouwd, zonder sleutel of kaart. Ze kunnen voor die dag op zijn.",
   "freeMessages": "20 berichten per dag",
@@ -139,7 +139,7 @@
   "graphic": "Expliciet",
   "hearAll": "De hele chat beluisteren",
   "high": "Hoog",
-  "hoursUsed": "Je hebt je 6 gratis uren van deze week gebruikt. Ze beginnen opnieuw op {day}. Je chats en plannen kun je blijven lezen.",
+  "hoursUsed": "Je hebt je 10 gratis uren van deze week gebruikt. Ze beginnen opnieuw op {day}. Je chats en plannen kun je blijven lezen.",
   "ignore": "Negeren",
   "improve": "Mijn tekst verbeteren",
   "improveNeedsAi": "Schrijfhulp heeft een AI nodig. Voeg je eigen sleutel toe om het te gebruiken. De editor zelf werkt zonder.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Je hebt elke week 10 gratis uren. Gebruik ze in één keer, of ongeveer 1 uur en 26 minuten per dag. Als ze op zijn, stopt de chat tot maandag, tenzij je het betaalde abonnement hebt."
 }

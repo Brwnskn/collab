@@ -37,7 +37,7 @@
   "reviewBody": "Alcuni dati sul tuo Paese non corrispondevano. Li controllerà una persona.",
   "accountTitle": "Il tuo account",
   "signedInAs": "Accesso come {email}",
-  "planFree": "Piano: gratuito. 6 ore a settimana e 20 messaggi al giorno con le IA integrate, con pubblicità.",
+  "planFree": "Piano: gratuito. 10 ore a settimana e 20 messaggi al giorno con le IA integrate, con pubblicità.",
   "planPaid": "Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno, nessuna pubblicità.",
   "devices": "Dispositivi collegati",
   "thisDevice": "Questo dispositivo",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Segnalazioni e limiti",
   "free": "Gratis",
   "freeAllowance": "Quello che hai gratis",
-  "freeHours": "6 ore a settimana",
+  "freeHours": "10 ore a settimana",
   "freeList": "IA gratuite limitate",
   "freeListNote": "Integrate, senza chiave né carta. Possono esaurirsi per la giornata.",
   "freeMessages": "20 messaggi al giorno",
@@ -139,7 +139,7 @@
   "graphic": "Esplicita",
   "hearAll": "Ascolta tutta la chat",
   "high": "Alta",
-  "hoursUsed": "Hai usato le 6 ore gratuite di questa settimana. Ripartono il {day}. Puoi ancora leggere chat e piani.",
+  "hoursUsed": "Hai usato le 10 ore gratuite di questa settimana. Ripartono il {day}. Puoi ancora leggere chat e piani.",
   "ignore": "Ignora",
   "improve": "Migliora il mio testo",
   "improveNeedsAi": "L’aiuto alla scrittura ha bisogno di un’IA. Aggiungi la tua chiave per usarlo. L’editor funziona anche senza.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Hai 10 ore gratuite ogni settimana. Usale tutte insieme o circa 1 ora e 26 minuti al giorno. Quando finiscono, la chat si ferma fino a lunedì, a meno che tu non abbia il piano a pagamento."
 }

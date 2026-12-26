@@ -35,7 +35,7 @@
 35|Neki podaci o tvojoj zemlji nisu se podudarali. Pregledat će ih osoba.
 36|Tvoj račun
 37|Prijavljen kao {email}
-38|Paket: besplatan. 6 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.
+38|Paket: besplatan. 10 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.
 39|Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa.
 40|Prijavljeni uređaji
 41|Ovaj uređaj
@@ -122,7 +122,7 @@
 122|Upozorenja i ograničenja
 123|Besplatno
 124|Što imaš besplatno
-125|6 sati tjedno
+125|10 sati tjedno
 126|Ograničene besplatne AI
 127|Ugrađene, bez ključa i kartice. Mogu se potrošiti za taj dan.
 128|20 poruka dnevno
@@ -137,7 +137,7 @@
 137|Eksplicitno
 138|Poslušaj cijeli razgovor
 139|Visoka
-140|Potrošio si 6 besplatnih sati ovog tjedna. Ponovno počinju {day}. Razgovore i planove i dalje možeš čitati.
+140|Potrošio si 10 besplatnih sati ovog tjedna. Ponovno počinju {day}. Razgovore i planove i dalje možeš čitati.
 141|Zanemari
 142|Poboljšaj moj tekst
 143|Pomoć pri pisanju treba AI. Dodaj vlastiti ključ da je koristiš. Sam uređivač radi i bez nje.
@@ -344,3 +344,4 @@
 1004|Netko se pokušao prijaviti u CollabRater s ovom e-poštom, ali ona još nema račun.\n\nAko si to bio ti, otvori aplikaciju i odaberi Izradi račun. Ako nisi, zanemari ovu poruku.
 1005|Tvoj račun za CollabRater je spreman
 1006|Na redu si. Otvori CollabRater i prijavi se ovom e-poštom.
+378|Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket.

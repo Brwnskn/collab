@@ -35,7 +35,7 @@
 35|Alcuni dati sul tuo Paese non corrispondevano. Li controllerà una persona.
 36|Il tuo account
 37|Accesso come {email}
-38|Piano: gratuito. 6 ore a settimana e 20 messaggi al giorno con le IA integrate, con pubblicità.
+38|Piano: gratuito. 10 ore a settimana e 20 messaggi al giorno con le IA integrate, con pubblicità.
 39|Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno, nessuna pubblicità.
 40|Dispositivi collegati
 41|Questo dispositivo
@@ -122,7 +122,7 @@
 122|Segnalazioni e limiti
 123|Gratis
 124|Quello che hai gratis
-125|6 ore a settimana
+125|10 ore a settimana
 126|IA gratuite limitate
 127|Integrate, senza chiave né carta. Possono esaurirsi per la giornata.
 128|20 messaggi al giorno
@@ -137,7 +137,7 @@
 137|Esplicita
 138|Ascolta tutta la chat
 139|Alta
-140|Hai usato le 6 ore gratuite di questa settimana. Ripartono il {day}. Puoi ancora leggere chat e piani.
+140|Hai usato le 10 ore gratuite di questa settimana. Ripartono il {day}. Puoi ancora leggere chat e piani.
 141|Ignora
 142|Migliora il mio testo
 143|L’aiuto alla scrittura ha bisogno di un’IA. Aggiungi la tua chiave per usarlo. L’editor funziona anche senza.
@@ -344,3 +344,4 @@
 1004|Qualcuno ha provato ad accedere a CollabRater con questa email, ma non ha ancora un account.\n\nSe eri tu, apri l’app e scegli Crea account. Altrimenti ignora questa email.
 1005|Il tuo account CollabRater è pronto
 1006|È il tuo turno. Apri CollabRater e accedi con questa email.
+378|Hai 10 ore gratuite ogni settimana. Usale tutte insieme o circa 1 ora e 26 minuti al giorno. Quando finiscono, la chat si ferma fino a lunedì, a meno che tu non abbia il piano a pagamento.

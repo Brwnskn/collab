@@ -375,3 +375,4 @@ setupNoAnswer
 startUsing
 keyLimit
 keyFailed
+freeTip

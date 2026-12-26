@@ -35,7 +35,7 @@
 35|Några uppgifter om ditt land stämde inte. En person granskar det.
 36|Ditt konto
 37|Inloggad som {email}
-38|Abonnemang: gratis. 6 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna, med annonser.
+38|Abonnemang: gratis. 10 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna, med annonser.
 39|Abonnemang: betalt. Ingen tidsgräns, ingen gräns på 20 meddelanden om dagen, inga annonser.
 40|Inloggade enheter
 41|Den här enheten
@@ -122,7 +122,7 @@
 122|Varningar och gränser
 123|Gratis
 124|Det du får gratis
-125|6 timmar i veckan
+125|10 timmar i veckan
 126|Begränsade gratis-AI:er
 127|Inbyggda, utan nyckel eller kort. De kan ta slut för dagen.
 128|20 meddelanden om dagen
@@ -137,7 +137,7 @@
 137|Grovt
 138|Lyssna på hela chatten
 139|Hög
-140|Du har använt veckans 6 gratistimmar. De börjar om {day}. Dina chattar och planer går fortfarande att läsa.
+140|Du har använt veckans 10 gratistimmar. De börjar om {day}. Dina chattar och planer går fortfarande att läsa.
 141|Ignorera
 142|Förbättra min text
 143|Skrivhjälpen behöver en AI. Lägg till din egen nyckel för att använda den. Själva redigeraren fungerar utan.
@@ -344,3 +344,4 @@
 1004|Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.
 1005|Ditt CollabRater-konto är klart
 1006|Det är din tur. Öppna CollabRater och logga in med den här e-postadressen.
+378|Du har 10 gratis timmar varje vecka. Använd dem på en gång eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag, om du inte har det betalda abonnemanget.

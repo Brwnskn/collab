@@ -37,7 +37,7 @@
   "reviewBody": "Neki podaci o tvojoj zemlji nisu se podudarali. Pregledat će ih osoba.",
   "accountTitle": "Tvoj račun",
   "signedInAs": "Prijavljen kao {email}",
-  "planFree": "Paket: besplatan. 6 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.",
+  "planFree": "Paket: besplatan. 10 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.",
   "planPaid": "Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa.",
   "devices": "Prijavljeni uređaji",
   "thisDevice": "Ovaj uređaj",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Upozorenja i ograničenja",
   "free": "Besplatno",
   "freeAllowance": "Što imaš besplatno",
-  "freeHours": "6 sati tjedno",
+  "freeHours": "10 sati tjedno",
   "freeList": "Ograničene besplatne AI",
   "freeListNote": "Ugrađene, bez ključa i kartice. Mogu se potrošiti za taj dan.",
   "freeMessages": "20 poruka dnevno",
@@ -139,7 +139,7 @@
   "graphic": "Eksplicitno",
   "hearAll": "Poslušaj cijeli razgovor",
   "high": "Visoka",
-  "hoursUsed": "Potrošio si 6 besplatnih sati ovog tjedna. Ponovno počinju {day}. Razgovore i planove i dalje možeš čitati.",
+  "hoursUsed": "Potrošio si 10 besplatnih sati ovog tjedna. Ponovno počinju {day}. Razgovore i planove i dalje možeš čitati.",
   "ignore": "Zanemari",
   "improve": "Poboljšaj moj tekst",
   "improveNeedsAi": "Pomoć pri pisanju treba AI. Dodaj vlastiti ključ da je koristiš. Sam uređivač radi i bez nje.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket."
 }

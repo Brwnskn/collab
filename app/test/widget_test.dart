@@ -297,7 +297,9 @@ void main() {
         for (final seat in c.seats) {
           expect(find.byKey(Key('window-${seat.ai}')).hitTestable(), findsOneWidget);
         }
-        expect(find.byKey(const Key('window-you')).hitTestable(), findsOneWidget);
+        expect(find.byKey(const Key('window-you')), size.width > 600 ? findsOneWidget : findsNothing);
+        expect(find.textContaining('10 free hours'), findsOneWidget);
+        expect(find.textContaining('10 h'), findsWidgets, reason: 'the time left shows right after signing in');
         await say(tester, world, 'Plan a bike shop sale');
         expect(find.text('Watchdog'), findsWidgets);
         final flags = find.text('Watchdog').evaluate().length;
@@ -392,7 +394,7 @@ void main() {
   });
 
   group('free and paid', () {
-    test('free stops at 20 messages a day and 6 hours a week, and paid does not', () async {
+    test('free stops at 20 messages a day and 10 hours a week, and paid does not', () async {
       var now = DateTime(2026, 12, 25, 12);
       final w = await workspace(clock: () => now);
       w.settings.watchdog = false;
@@ -403,7 +405,7 @@ void main() {
       expect(w.blockedBy, 'messages');
       now = now.add(const Duration(days: 1));
       expect(await w.send('next day'), isTrue);
-      w.tick(6 * 3600);
+      w.tick(10 * 3600);
       expect(await w.send('too long'), isFalse);
       expect(w.blockedBy, 'hours');
       expect(w.hoursReturn, DateTime(2026, 12, 28));
@@ -547,7 +549,7 @@ void main() {
       expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
       expect(c.messages.where((m) => m.who == 'chatgpt').first.sources.single.url, 'https://a.test');
       expect(w.usage.spend['2026-12']!['chatgpt'], closeTo(1.8, .001), reason: 'the answer and both safety checks are counted');
-      expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":false')));
+      expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":true')));
       expect(jsonEncode(seen['api.anthropic.com']), allOf(contains('web_search'), contains('base64')));
       expect(jsonEncode(seen['generativelanguage.googleapis.com']), allOf(contains('google_search'), contains('inline_data')));
     });

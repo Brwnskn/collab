@@ -37,7 +37,7 @@
   "reviewBody": "Certaines informations sur ton pays ne correspondaient pas. Une personne va les vérifier.",
   "accountTitle": "Ton compte",
   "signedInAs": "Connecté avec {email}",
-  "planFree": "Forfait : gratuit. 6 heures par semaine et 20 messages par jour avec les IA intégrées, avec publicités.",
+  "planFree": "Forfait : gratuit. 10 heures par semaine et 20 messages par jour avec les IA intégrées, avec publicités.",
   "planPaid": "Forfait : payant. Pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité.",
   "devices": "Appareils connectés",
   "thisDevice": "Cet appareil",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Signalements et limites",
   "free": "Gratuit",
   "freeAllowance": "Ce que tu as gratuitement",
-  "freeHours": "6 heures par semaine",
+  "freeHours": "10 heures par semaine",
   "freeList": "IA gratuites limitées",
   "freeListNote": "Intégrées, sans clé ni carte. Elles peuvent être épuisées pour la journée.",
   "freeMessages": "20 messages par jour",
@@ -139,7 +139,7 @@
   "graphic": "Explicite",
   "hearAll": "Écouter toute la discussion",
   "high": "Élevée",
-  "hoursUsed": "Tu as utilisé tes 6 heures gratuites de la semaine. Elles reprennent le {day}. Tu peux toujours lire tes discussions et tes plans.",
+  "hoursUsed": "Tu as utilisé tes 10 heures gratuites de la semaine. Elles reprennent le {day}. Tu peux toujours lire tes discussions et tes plans.",
   "ignore": "Ignorer",
   "improve": "Améliorer mon texte",
   "improveNeedsAi": "L’aide à l’écriture a besoin d’une IA. Ajoute ta propre clé pour l’utiliser. L’éditeur fonctionne sans.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Tu as 10 heures gratuites chaque semaine. Utilise-les en une fois, ou environ 1 heure 26 par jour. Quand elles sont épuisées, la discussion s’arrête jusqu’à lundi, sauf si tu as le forfait payant."
 }

@@ -27,7 +27,7 @@ There are no passwords.
 | --- | --- |
 | Built-in AIs | Messages go through the server to the AI and back. The words are never stored or logged |
 | Safety check | Runs on the server before a message goes out, and on each answer. If it can't finish, nothing is sent |
-| Counting | 20 messages a day and 6 active hours a week on the free plan. The server's count decides. Someone in crisis is never cut off |
+| Counting | 20 messages a day and 10 active hours a week on the free plan. The server's count decides. Someone in crisis is never cut off |
 | Red alerts | Save the kind of danger and the account, never the words, and email the owner. At most 5 alert emails a day |
 | Reports | One per person per account. A report alone blocks nobody |
 | Blocking | Under 18: undone by email code plus a 50-cent card charge. Blocked by the owner: only the owner can undo it |

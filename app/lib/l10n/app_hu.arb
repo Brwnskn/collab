@@ -37,7 +37,7 @@
   "reviewBody": "Az országodra vonatkozó néhány adat nem egyezett. Egy ember átnézi.",
   "accountTitle": "A fiókod",
   "signedInAs": "Bejelentkezve: {email}",
-  "planFree": "Csomag: ingyenes. Heti 6 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.",
+  "planFree": "Csomag: ingyenes. Heti 10 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.",
   "planPaid": "Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések.",
   "devices": "Bejelentkezett eszközök",
   "thisDevice": "Ez az eszköz",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Jelzések és korlátok",
   "free": "Ingyenes",
   "freeAllowance": "Amit ingyen kapsz",
-  "freeHours": "Heti 6 óra",
+  "freeHours": "Heti 10 óra",
   "freeList": "Korlátozott ingyenes MI-k",
   "freeListNote": "Beépítettek, kulcs és kártya nélkül. Egy napra kimerülhetnek.",
   "freeMessages": "Napi 20 üzenet",
@@ -139,7 +139,7 @@
   "graphic": "Nyers",
   "hearAll": "A teljes csevegés meghallgatása",
   "high": "Magas",
-  "hoursUsed": "Elhasználtad a heti 6 ingyenes órádat. Újraindul: {day}. A csevegéseidet és terveidet továbbra is olvashatod.",
+  "hoursUsed": "Elhasználtad a heti 10 ingyenes órádat. Újraindul: {day}. A csevegéseidet és terveidet továbbra is olvashatod.",
   "ignore": "Kihagyás",
   "improve": "Szövegem javítása",
   "improveNeedsAi": "Az írássegítőhöz MI kell. Add hozzá a saját kulcsodat a használatához. A szerkesztő anélkül is működik.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod."
 }

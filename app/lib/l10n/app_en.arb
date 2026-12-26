@@ -186,7 +186,7 @@
   "flagsAndLimits": "Flags and limits",
   "free": "Free",
   "freeAllowance": "Your free allowance",
-  "freeHours": "6 hours a week",
+  "freeHours": "10 hours a week",
   "freeList": "Limited free AIs",
   "freeListNote": "These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.",
   "freeMessages": "20 messages a day",
@@ -208,7 +208,7 @@
   "graphic": "Graphic",
   "hearAll": "Hear the whole chat",
   "high": "High",
-  "hoursUsed": "You’ve used your 6 free hours this week. They start again on {day}. Your chats and plans stay open to read.",
+  "hoursUsed": "You’ve used your 10 free hours this week. They start again on {day}. Your chats and plans stay open to read.",
   "@hoursUsed": {
     "placeholders": {
       "day": {
@@ -667,5 +667,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan."
 }

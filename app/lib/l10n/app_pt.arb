@@ -37,7 +37,7 @@
   "reviewBody": "Alguns dados sobre o teu país não coincidiam. Uma pessoa vai verificá-los.",
   "accountTitle": "A tua conta",
   "signedInAs": "Sessão iniciada como {email}",
-  "planFree": "Plano: grátis. 6 horas por semana e 20 mensagens por dia nas IA integradas, com anúncios.",
+  "planFree": "Plano: grátis. 10 horas por semana e 20 mensagens por dia nas IA integradas, com anúncios.",
   "planPaid": "Plano: pago. Sem limite de tempo, sem o máximo de 20 mensagens por dia, sem anúncios.",
   "devices": "Dispositivos com sessão iniciada",
   "thisDevice": "Este dispositivo",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Avisos e limites",
   "free": "Grátis",
   "freeAllowance": "O que tens grátis",
-  "freeHours": "6 horas por semana",
+  "freeHours": "10 horas por semana",
   "freeList": "IA grátis limitadas",
   "freeListNote": "Integradas, sem chave nem cartão. Podem esgotar-se por esse dia.",
   "freeMessages": "20 mensagens por dia",
@@ -139,7 +139,7 @@
   "graphic": "Explícita",
   "hearAll": "Ouvir o chat todo",
   "high": "Alta",
-  "hoursUsed": "Usaste as tuas 6 horas grátis desta semana. Recomeçam em {day}. Podes continuar a ler os teus chats e planos.",
+  "hoursUsed": "Usaste as tuas 10 horas grátis desta semana. Recomeçam em {day}. Podes continuar a ler os teus chats e planos.",
   "ignore": "Ignorar",
   "improve": "Melhorar o meu texto",
   "improveNeedsAi": "A ajuda à escrita precisa de uma IA. Adiciona a tua própria chave para a usar. O editor funciona sem ela.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Tens 10 horas grátis por semana. Usa-as de uma só vez ou cerca de 1 hora e 26 minutos por dia. Quando acabarem, o chat para até segunda-feira, a menos que tenhas o plano pago."
 }

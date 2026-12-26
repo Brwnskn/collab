@@ -35,7 +35,7 @@
 35|Některé údaje o tvé zemi nesouhlasily. Posoudí to člověk.
 36|Tvůj účet
 37|Přihlášen jako {email}
-38|Tarif: zdarma. 6 hodin týdně a 20 zpráv denně s vestavěnými AI, s reklamami.
+38|Tarif: zdarma. 10 hodin týdně a 20 zpráv denně s vestavěnými AI, s reklamami.
 39|Tarif: placený. Bez časového limitu, bez limitu 20 zpráv denně, bez reklam.
 40|Přihlášená zařízení
 41|Toto zařízení
@@ -122,7 +122,7 @@
 122|Upozornění a limity
 123|Zdarma
 124|Co máš zdarma
-125|6 hodin týdně
+125|10 hodin týdně
 126|Omezené AI zdarma
 127|Vestavěné, bez klíče a karty. Pro daný den se mohou vyčerpat.
 128|20 zpráv denně
@@ -137,7 +137,7 @@
 137|Drastické
 138|Poslechnout celý chat
 139|Vysoká
-140|Využil jsi 6 hodin zdarma pro tento týden. Znovu začnou {day}. Chaty a plány si můžeš dál číst.
+140|Využil jsi 10 hodin zdarma pro tento týden. Znovu začnou {day}. Chaty a plány si můžeš dál číst.
 141|Ignorovat
 142|Vylepšit můj text
 143|Pomoc s psaním potřebuje AI. Přidej vlastní klíč, abys ji mohl používat. Samotný editor funguje i bez ní.
@@ -344,3 +344,4 @@
 1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
 1005|Tvůj účet CollabRater je připravený
 1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.
+378|Každý týden máš 10 hodin zdarma. Využij je najednou, nebo asi 1 hodinu a 26 minut denně. Až dojdou, chat se zastaví do pondělí, pokud nemáš placený tarif.

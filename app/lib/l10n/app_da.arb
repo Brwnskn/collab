@@ -37,7 +37,7 @@
   "reviewBody": "Nogle oplysninger om dit land passede ikke. Et menneske gennemgår det.",
   "accountTitle": "Din konto",
   "signedInAs": "Logget ind som {email}",
-  "planFree": "Abonnement: gratis. 6 timer om ugen og 20 beskeder om dagen med de indbyggede AI’er, med annoncer.",
+  "planFree": "Abonnement: gratis. 10 timer om ugen og 20 beskeder om dagen med de indbyggede AI’er, med annoncer.",
   "planPaid": "Abonnement: betalt. Ingen tidsgrænse, ingen grænse på 20 beskeder om dagen, ingen annoncer.",
   "devices": "Enheder, der er logget ind",
   "thisDevice": "Denne enhed",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Advarsler og grænser",
   "free": "Gratis",
   "freeAllowance": "Det, du får gratis",
-  "freeHours": "6 timer om ugen",
+  "freeHours": "10 timer om ugen",
   "freeList": "Begrænsede gratis AI’er",
   "freeListNote": "Indbygget, uden nøgle eller kort. De kan være brugt op for dagen.",
   "freeMessages": "20 beskeder om dagen",
@@ -139,7 +139,7 @@
   "graphic": "Grov",
   "hearAll": "Hør hele chatten",
   "high": "Høj",
-  "hoursUsed": "Du har brugt ugens 6 gratis timer. De starter igen {day}. Dine chats og planer kan stadig læses.",
+  "hoursUsed": "Du har brugt ugens 10 gratis timer. De starter igen {day}. Dine chats og planer kan stadig læses.",
   "ignore": "Ignorer",
   "improve": "Forbedr min tekst",
   "improveNeedsAi": "Skrivehjælpen kræver en AI. Tilføj din egen nøgle for at bruge den. Selve editoren virker uden.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement."
 }

@@ -37,7 +37,7 @@
   "reviewBody": "Някои данни за държавата ти не съвпаднаха. Ще ги прегледа човек.",
   "accountTitle": "Твоят акаунт",
   "signedInAs": "Влязъл като {email}",
-  "planFree": "План: безплатен. 6 часа седмично и 20 съобщения дневно с вградените ИИ, с реклами.",
+  "planFree": "План: безплатен. 10 часа седмично и 20 съобщения дневно с вградените ИИ, с реклами.",
   "planPaid": "План: платен. Без ограничение на времето, без лимит от 20 съобщения дневно, без реклами.",
   "devices": "Устройства с активен вход",
   "thisDevice": "Това устройство",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Сигнали и лимити",
   "free": "Безплатно",
   "freeAllowance": "Какво имаш безплатно",
-  "freeHours": "6 часа седмично",
+  "freeHours": "10 часа седмично",
   "freeList": "Ограничени безплатни ИИ",
   "freeListNote": "Вградени, без ключ и карта. Може да се изчерпят за деня.",
   "freeMessages": "20 съобщения дневно",
@@ -139,7 +139,7 @@
   "graphic": "Натуралистично",
   "hearAll": "Чуй целия чат",
   "high": "Висока",
-  "hoursUsed": "Използва 6-те си безплатни часа за тази седмица. Започват отново на {day}. Чатовете и плановете ти остават достъпни за четене.",
+  "hoursUsed": "Използва 10-те си безплатни часа за тази седмица. Започват отново на {day}. Чатовете и плановете ти остават достъпни за четене.",
   "ignore": "Пренебрегни",
   "improve": "Подобри текста ми",
   "improveNeedsAi": "Помощта при писане изисква ИИ. Добави свой ключ, за да я ползваш. Самият редактор работи и без него.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Имаш 10 безплатни часа всяка седмица. Използвай ги наведнъж или по около 1 час и 26 минути на ден. Когато свършат, чатът спира до понеделник, освен ако нямаш платения план."
 }

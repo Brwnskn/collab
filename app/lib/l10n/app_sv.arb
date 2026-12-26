@@ -37,7 +37,7 @@
   "reviewBody": "Några uppgifter om ditt land stämde inte. En person granskar det.",
   "accountTitle": "Ditt konto",
   "signedInAs": "Inloggad som {email}",
-  "planFree": "Abonnemang: gratis. 6 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna, med annonser.",
+  "planFree": "Abonnemang: gratis. 10 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna, med annonser.",
   "planPaid": "Abonnemang: betalt. Ingen tidsgräns, ingen gräns på 20 meddelanden om dagen, inga annonser.",
   "devices": "Inloggade enheter",
   "thisDevice": "Den här enheten",
@@ -124,7 +124,7 @@
   "flagsAndLimits": "Varningar och gränser",
   "free": "Gratis",
   "freeAllowance": "Det du får gratis",
-  "freeHours": "6 timmar i veckan",
+  "freeHours": "10 timmar i veckan",
   "freeList": "Begränsade gratis-AI:er",
   "freeListNote": "Inbyggda, utan nyckel eller kort. De kan ta slut för dagen.",
   "freeMessages": "20 meddelanden om dagen",
@@ -139,7 +139,7 @@
   "graphic": "Grovt",
   "hearAll": "Lyssna på hela chatten",
   "high": "Hög",
-  "hoursUsed": "Du har använt veckans 6 gratistimmar. De börjar om {day}. Dina chattar och planer går fortfarande att läsa.",
+  "hoursUsed": "Du har använt veckans 10 gratistimmar. De börjar om {day}. Dina chattar och planer går fortfarande att läsa.",
   "ignore": "Ignorera",
   "improve": "Förbättra min text",
   "improveNeedsAi": "Skrivhjälpen behöver en AI. Lägg till din egen nyckel för att använda den. Själva redigeraren fungerar utan.",
@@ -376,5 +376,6 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs."
+  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "freeTip": "Du har 10 gratis timmar varje vecka. Använd dem på en gång eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag, om du inte har det betalda abonnemanget."
 }

@@ -67,7 +67,7 @@ files|Files|Dateien
 flagsAndLimits|Flags and limits|Hinweise und Limits
 free|Free|Kostenlos
 freeAllowance|Your free allowance|Dein kostenloses Kontingent
-freeHours|6 hours a week|6 Stunden pro Woche
+freeHours|10 hours a week|10 Stunden pro Woche
 freeList|Limited free AIs|Begrenzte kostenlose KIs
 freeListNote|These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.|Diese sind eingebaut. Du brauchst dafür weder einen KI-Schlüssel noch eine Kreditkarte. Wenn eine ihr Tageslimit erreicht, versuch es morgen wieder.
 freeMessages|20 messages a day|20 Nachrichten am Tag
@@ -82,7 +82,7 @@ goodWriting|writing|Schreiben
 graphic|Graphic|Drastisch
 hearAll|Hear the whole chat|Ganzen Chat anhören
 high|High|Hoch
-hoursUsed|You’ve used your 6 free hours this week. They start again on {day}. Your chats and plans stay open to read.|Du hast deine 6 kostenlosen Stunden dieser Woche verbraucht. Sie beginnen am {day} neu. Deine Chats und Pläne bleiben lesbar.
+hoursUsed|You’ve used your 10 free hours this week. They start again on {day}. Your chats and plans stay open to read.|Du hast deine 10 kostenlosen Stunden dieser Woche verbraucht. Sie beginnen am {day} neu. Deine Chats und Pläne bleiben lesbar.
 ignore|Ignore|Ignorieren
 improve|Improve my writing|Meinen Text verbessern
 improveNeedsAi|Writing help needs an AI. Add your own key to use it. The editor itself works without one.|Die Schreibhilfe braucht eine KI. Füge dafür deinen eigenen Schlüssel hinzu. Der Editor selbst funktioniert ohne.
@@ -320,3 +320,4 @@ setupNoAnswer|No AI has answered yet. Read the message above, go back and check 
 startUsing|Start using CollabRater|CollabRater benutzen
 keyLimit|Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.|Deine KIs haben vorerst das Limit ihres Unternehmens erreicht. Warte eine Minute und versuch es noch einmal, oder füge einen Schlüssel für eine andere KI hinzu.
 keyFailed|Your key didn’t work, so nothing was sent. Check it under Keys and costs.|Dein Schlüssel hat nicht funktioniert, deshalb wurde nichts gesendet. Prüfe ihn unter den Schlüsseln und Kosten.
+freeTip|You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.|Du hast jede Woche 10 kostenlose Stunden. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Wenn sie aufgebraucht sind, stoppt der Chat bis Montag, außer du hast den bezahlten Tarif.

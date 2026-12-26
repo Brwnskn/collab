@@ -465,10 +465,10 @@ class _MainScreenState extends State<MainScreen> {
         ]),
       ),
       // With a keyboard open, or a crisis line on a small screen, the room goes to the chat.
-      if (!tight && !(c.crisis && small))
+      if (left >= 600 && !(c.crisis && small))
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: AiWindows(w, open: window, room: left, shown: _shown, onTap: _tapWindow, onYou: _messageFocus.requestFocus),
+          child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus),
         ),
       if (window != null) _windowTop(context, t, c, window, seat),
       Expanded(
@@ -491,6 +491,7 @@ class _MainScreenState extends State<MainScreen> {
                       Text(t.goodFor(aiById(window).good.map((g) => goodWord(t, g)).join(', '))),
                     if (c.messages.isEmpty && window == null) ...[
                       Text(t.whatShouldTheyWorkOn, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
+                      if (!w.paid) Note('${_left24(t)}\n${t.freeTip}', icon: Icons.schedule),
                       Card.outlined(child: Padding(padding: const EdgeInsets.all(16), child: AiPicker(w))),
                     ],
                     for (final m in c.messages.where(here)) _bubble(context, t, c, m),
@@ -676,11 +677,11 @@ class _MainScreenState extends State<MainScreen> {
         if (_files.isNotEmpty)
           Wrap(spacing: 6, children: [for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f)))]),
         Container(
-          padding: const EdgeInsets.all(5),
+          padding: tight ? EdgeInsets.zero : const EdgeInsets.all(5),
           decoration: BoxDecoration(
             color: Theme.of(context).scaffoldBackgroundColor,
             borderRadius: BorderRadius.circular(30),
-            border: Border.all(color: Theme.of(context).colorScheme.outline),
+            border: tight ? null : Border.all(color: Theme.of(context).colorScheme.outline),
           ),
           child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
           IconButton(tooltip: t.addFileLimit, icon: const Icon(Icons.add_circle_outline, size: 28), onPressed: w.busy ? null : _attach),
@@ -699,8 +700,9 @@ class _MainScreenState extends State<MainScreen> {
                 keyboardType: TextInputType.multiline,
                 decoration: InputDecoration(
                   hintText: t.yourMessage,
+                  hintMaxLines: 1,
                   border: InputBorder.none,
-                  contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 14),
+                  contentPadding: EdgeInsets.symmetric(horizontal: 4, vertical: tight ? 10 : 14),
                 ),
               ),
             ),

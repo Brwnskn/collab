@@ -35,7 +35,7 @@
 35|Xi dettalji dwar pajjiżek ma qablux. Persuna se tarahom.
 36|Il-kont tiegħek
 37|Dħalt bħala {email}
-38|Pjan: b’xejn. 6 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati, b’reklami.
+38|Pjan: b’xejn. 10 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati, b’reklami.
 39|Pjan: imħallas. Mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum, mingħajr reklami.
 40|Apparati li dħalt fihom
 41|Dan l-apparat
@@ -122,7 +122,7 @@
 122|Twissijiet u limiti
 123|B’xejn
 124|X’għandek b’xejn
-125|6 sigħat fil-ġimgħa
+125|10 sigħat fil-ġimgħa
 126|IA limitati b’xejn
 127|Inkorporati, mingħajr ċavetta jew karta. Jistgħu jispiċċaw għal dik il-ġurnata.
 128|20 messaġġ kuljum
@@ -137,7 +137,7 @@
 137|Grafika
 138|Isma’ ċ-chat kollha
 139|Għolja
-140|Użajt is-6 sigħat b’xejn ta’ din il-ġimgħa. Jerġgħu jibdew fi {day}. Iċ-chats u l-pjanijiet tiegħek jibqgħu miftuħa għall-qari.
+140|Użajt l-10 sigħat b’xejn ta’ din il-ġimgħa. Jerġgħu jibdew fi {day}. Iċ-chats u l-pjanijiet tiegħek jibqgħu miftuħa għall-qari.
 141|Injora
 142|Tejjeb il-kitba tiegħi
 143|L-għajnuna fil-kitba teħtieġ IA. Żid iċ-ċavetta tiegħek biex tużaha. L-editur jaħdem mingħajrha wkoll.
@@ -344,3 +344,4 @@
 1004|Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.
 1005|Il-kont CollabRater tiegħek lest
 1006|Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email.
+378|Għandek 10 sigħat b’xejn kull ġimgħa. Użahom kollha f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċaw, iċ-chat tieqaf sat-Tnejn, sakemm ma jkollokx il-pjan bi ħlas.

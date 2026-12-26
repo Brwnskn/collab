@@ -35,7 +35,7 @@
 35|Nekateri podatki o tvoji državi se niso ujemali. Pregledal jih bo človek.
 36|Tvoj račun
 37|Prijavljen kot {email}
-38|Paket: brezplačen. 6 ur na teden in 20 sporočil na dan z vgrajenimi UI, z oglasi.
+38|Paket: brezplačen. 10 ur na teden in 20 sporočil na dan z vgrajenimi UI, z oglasi.
 39|Paket: plačljiv. Brez časovne omejitve, brez omejitve 20 sporočil na dan, brez oglasov.
 40|Prijavljene naprave
 41|Ta naprava
@@ -122,7 +122,7 @@
 122|Opozorila in omejitve
 123|Brezplačno
 124|Kaj imaš brezplačno
-125|6 ur na teden
+125|10 ur na teden
 126|Omejene brezplačne UI
 127|Vgrajene, brez ključa in kartice. Za tisti dan se lahko porabijo.
 128|20 sporočil na dan
@@ -137,7 +137,7 @@
 137|Nazorno
 138|Poslušaj cel klepet
 139|Visoka
-140|Porabil si 6 brezplačnih ur tega tedna. Znova se začnejo {day}. Klepete in načrte lahko še vedno bereš.
+140|Porabil si 10 brezplačnih ur tega tedna. Znova se začnejo {day}. Klepete in načrte lahko še vedno bereš.
 141|Prezri
 142|Izboljšaj moje besedilo
 143|Pomoč pri pisanju potrebuje UI. Za uporabo dodaj svoj ključ. Sam urejevalnik deluje tudi brez nje.
@@ -344,3 +344,4 @@
 1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
 1005|Tvoj račun za CollabRater je pripravljen
 1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
+378|Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket.
