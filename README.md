@@ -8,6 +8,8 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 `tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 23 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged.
 
+The help menu, the questions and answers and the 100 loading tips are in `tools/help/`, in English for now. Lines starting with `! ` describe pictures still to be drawn. After a change, run `python3 tools/make_help.py`.
+
 | Step | What it does |
 | --- | --- |
 | Country check | Uses where the person is, never their language. The US is the only open country. Unclear signals go to review |
