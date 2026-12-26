@@ -24,10 +24,12 @@ def adb(*args):
 
 def press_save():
     seen = ''
+    tries = 0
     while True:
         time.sleep(3)
         try:
             if b'documentsui' not in adb('shell', 'dumpsys', 'window', 'windows'):
+                tries = 0
                 continue
             adb('shell', 'uiautomator', 'dump', '/sdcard/window.xml')
             page = adb('exec-out', 'cat', '/sdcard/window.xml').decode(errors='ignore')
@@ -45,6 +47,16 @@ def press_save():
                 a, b, c, d = map(int, step.groups())
                 adb('shell', 'input', 'tap', str((a + c) // 2), str((b + d) // 2))
                 print('Pressed Save' if button else 'Looking for Downloads', flush=True)
+                tries += bool(button)
+                if tries == 8:
+                    # Android's window is stuck. Keep what it says, then leave it, as a person would.
+                    (out / '8-stuck.png').write_bytes(adb('exec-out', 'screencap', '-p'))
+                    log = adb('logcat', '-d', '-t', '400').decode(errors='ignore').splitlines()
+                    print('SAVE STUCK\n' + '\n'.join(x for x in log if re.search('document|provider|storage|media', x, re.I))[-5000:], flush=True)
+                    for _ in range(3):
+                        if b'documentsui' in adb('shell', 'dumpsys', 'window', 'windows'):
+                            adb('shell', 'input', 'keyevent', '4')
+                            time.sleep(1)
         except Exception as problem:
             print('Looking for Save:', problem, flush=True)
 

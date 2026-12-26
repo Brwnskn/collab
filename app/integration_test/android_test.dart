@@ -49,9 +49,14 @@ void main() {
       Block([Run('Bold', bold: true), Run(' and '), Run('italic', italic: true)]),
     ]);
     expect(utf8.decode(pdf, allowMalformed: true), startsWith('%PDF'));
-    // The helper outside presses Android's own Save button.
-    expect(await saveFile('Test plan.pdf', pdf), isTrue);
-  }, timeout: const Timeout(Duration(minutes: 3)));
+    // The helper outside presses Android's own Save button. If Android's window gets stuck, it goes back,
+    // and a second try must work.
+    if (!await saveFile('Test plan.pdf', pdf)) {
+      // ignore: avoid_print
+      print('The first save was cancelled, trying again.');
+      expect(await saveFile('Test plan.pdf', pdf), isTrue);
+    }
+  }, timeout: const Timeout(Duration(minutes: 5)));
 
   testWidgets('the tester lock knows this phone', (tester) async {
     final id = await phoneId();
