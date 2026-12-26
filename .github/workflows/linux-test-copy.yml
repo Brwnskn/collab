@@ -53,7 +53,8 @@ jobs:
         run: |
           sudo locale-gen ja_JP.UTF-8 > /dev/null
           rm -rf ~/.local/share/com.bsquared.collabrater.test
-          DBUS_SESSION_BUS_ADDRESS=unix:path=/nowhere xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
+          sudo apt-get remove -yq gnome-keyring > /dev/null
+          dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
       - run: flutter build linux --release --dart-define=PRACTICE=true --dart-define=$LOCK
       - run: python3 ../tools/make_linux.py pack
