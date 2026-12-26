@@ -21,6 +21,11 @@ def project():
     swap('linux/CMakeLists.txt', 'set(APPLICATION_ID "com.bsquared.collabrater")', f'set(APPLICATION_ID "{name}")')
     swap('linux/runner/my_application.cc', 'gtk_window_set_title(window, "collabrater");',
          'gtk_window_set_title(window, "CollabRater");\n  gtk_window_set_icon_name(window, APPLICATION_ID);')
+    # Flutter's engine brings its own handler for C++ errors, which clashes with the system's and closes the app
+    # on any error in a plugin, such as "no password storage". Naming the system's first makes everything use it.
+    swap('linux/runner/CMakeLists.txt', 'target_link_libraries(${BINARY_NAME} PRIVATE flutter)',
+         'target_link_options(${BINARY_NAME} PRIVATE "LINKER:--push-state,--no-as-needed" -lgcc_s "LINKER:--pop-state")\n'
+         'target_link_libraries(${BINARY_NAME} PRIVATE flutter)')
     open_fonts.add()
 
 
@@ -28,6 +33,9 @@ def pack():
     from PIL import Image
     package = 'collabrater' + ('-test' if test else '')
     version = re.search(r'^version: ([\d.]+)', pathlib.Path('pubspec.yaml').read_text(), re.M)[1]
+    needs = re.findall(r'NEEDED.*\[(.+?)\]', subprocess.run(
+        ['readelf', '-d', 'build/linux/x64/release/bundle/collabrater'], check=True, capture_output=True, text=True).stdout)
+    assert needs[0].startswith('libgcc_s'), needs
     root = pathlib.Path('build/deb')
     shutil.rmtree(root, ignore_errors=True)
     shutil.copytree('build/linux/x64/release/bundle', root / 'opt' / package)
