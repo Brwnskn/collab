@@ -169,7 +169,7 @@ class _Frame extends StatelessWidget {
           child: InkWell(
             borderRadius: BorderRadius.circular(18),
             onTap: onTap,
-            child: Padding(padding: const EdgeInsets.all(thin ? 8 : 12), child: child),
+            child: Padding(padding: EdgeInsets.all(thin ? 8 : 12), child: child),
           ),
         ),
       ),
