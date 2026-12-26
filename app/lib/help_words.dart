@@ -62,7 +62,7 @@ const helpWords = <String, List<Section>>{
       (title: "Move or delete", text: "To move a chat, tap the three dots beside it, then Move to a project. Deleting a project removes its files, but its chats and documents stay."),
     ]),
     (title: "Plans and limits", topics: [
-      (title: "What the free plan gives you", text: "You get 6 hours of active chat a week, and 20 messages a day on the limited free AIs. You also see ads. The hours start again on Monday, and the messages start again at midnight."),
+      (title: "What the free plan gives you", text: "You get 6 hours of active chat a week, on your own keys. You also see ads. The hours start again on Monday."),
       (title: "How active time is counted", text: "Time counts while you chat. It pauses when nothing has happened for 5 minutes. Reading old chats and plans is always open, even when the hours are used up."),
       (title: "What the paid plan gives you", text: "The paid plan has no time limit, no 20-message daily cap and no ads. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges."),
       (title: "Cancel", text: "Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first."),

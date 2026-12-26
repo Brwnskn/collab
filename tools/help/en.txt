@@ -37,7 +37,7 @@ Free keys have limits that the company sets. When one runs out, wait or use anot
 Google and Mistral may use what you type on a free key to improve their AIs. Don’t send them anything private.
 ## Paid AIs
 ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill.
-! Free and paid AIs: One column with two groups. On top, "Limited free AIs" with an open door. Below, "Paid AIs" with a key beside each name.
+! Free and paid AIs: One column with two groups. On top, "AIs with a free key". Below, "AIs whose company charges you". Every name has a key beside it.
 ## Choose your AIs
 Open AIs from the menu, or tap Choose your AIs in the AI team panel. Tick up to three, in any mix of free and paid. To swap one, untick it first, then tick another.
 ## Choose the lead AI
@@ -142,7 +142,7 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 
 # Plans and limits
 ## What the free plan gives you
-You get 6 hours of active chat a week, and 20 messages a day on the limited free AIs. You also see ads. The hours start again on Monday, and the messages start again at midnight.
+You get 6 hours of active chat a week, on your own keys. You also see ads. The hours start again on Monday.
 ## How active time is counted
 Time counts while you chat. It pauses when nothing has happened for 5 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you

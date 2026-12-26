@@ -912,8 +912,9 @@ void main() {
         await tester.pump(const Duration(milliseconds: 5));
       }
       await tester.pumpAndSettle();
+      final said = 'busy ${w.busy}, stopped by ${w.blockedBy}: ${[for (final m in w.current!.messages) '${m.who}/${m.problem}/${m.text}']}';
       for (final host in ['generativelanguage.googleapis.com', 'api.groq.com', 'api.mistral.ai']) {
-        expect(find.textContaining('Real words from $host'), findsWidgets);
+        expect(find.textContaining('Real words from $host'), findsWidgets, reason: said);
       }
       await tap(tester, find.byKey(const Key('setupDone')));
       expect(find.byKey(const Key('message')), findsOneWidget);
