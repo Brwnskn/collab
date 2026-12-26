@@ -54,7 +54,14 @@ jobs:
           sudo locale-gen ja_JP.UTF-8 > /dev/null
           rm -rf ~/.local/share/com.bsquared.collabrater.test
           sudo apt-get remove -yq gnome-keyring > /dev/null
-          dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
+          one="integration_test/system_test.dart -d linux --dart-define=PRACTICE=true --dart-define=PICTURES=http://127.0.0.1:9999"
+          python3 ../tools/system_pictures.py /tmp/pictures/bare linux &
+          echo "=== JA"; dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' flutter test -r expanded -v $one 2>&1 | tail -70 | cut -c1-400 || true
+          rm -rf ~/.local/share/com.bsquared.collabrater.test
+          echo "=== EN"; LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' flutter test -r expanded $one 2>&1 | tail -40 | cut -c1-400 || true
+          rm -rf ~/.local/share/com.bsquared.collabrater.test
+          echo "=== DIRECT"; dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' timeout 20 build/linux/x64/debug/bundle/collabrater 2>&1 | tail -30 || true
+          exit 1
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
       - run: flutter build linux --release --dart-define=PRACTICE=true --dart-define=$LOCK
       - run: python3 ../tools/make_linux.py pack
