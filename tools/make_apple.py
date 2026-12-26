@@ -15,6 +15,12 @@ for file in ('ios/Runner.xcodeproj/project.pbxproj', 'macos/Runner/Configs/AppIn
     assert changed, file
     path.write_text(text)
 
+# The name in the Mac's menu and on the app itself.
+path = pathlib.Path('macos/Runner/Configs/AppInfo.xcconfig')
+text, changed = re.subn(r'PRODUCT_NAME = \S+', 'PRODUCT_NAME = CollabRater', path.read_text())
+assert changed == 1
+path.write_text(text)
+
 # Tells Apple's settings which languages the app speaks.
 languages = sorted(p.stem.removeprefix('app_') for p in pathlib.Path('lib/l10n').glob('app_*.arb'))
 

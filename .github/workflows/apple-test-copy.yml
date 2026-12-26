@@ -61,10 +61,14 @@ jobs:
       - name: Build the Mac test copy and open it
         run: |
           flutter build macos --release --dart-define=PRACTICE=true --dart-define=$LOCK
-          app=build/macos/Build/Products/Release/collabrater.app
+          app=build/macos/Build/Products/Release/CollabRater.app
           codesign --verify --deep --strict "$app"
-          open "$app" && sleep 14
-          pgrep -x collabrater
+          # Start like a new person's Mac. What the test above kept belongs to another copy, and the Mac would ask about it.
+          pkill -x CollabRater || true
+          while security delete-generic-password -s flutter_secure_storage_service > /dev/null 2>&1; do :; done
+          rm -rf ~/Library/Containers/com.bsquared.collabrater.test/Data/Library/"Application Support"/* || true
+          open "$app" && sleep 20
+          pgrep -x CollabRater
           mkdir -p /tmp/pictures/opened && screencapture -x /tmp/pictures/opened/9-mac.png
           python3 ../tools/show_pictures.py /tmp/pictures/opened
           ditto -c -k --keepParent "$app" /tmp/CollabRater-Mac-test-copy.zip

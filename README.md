@@ -85,6 +85,15 @@ It needs Android 7 or newer. The download only appears after the app has been us
 
 **How it is made.** The Android project is created fresh each time by `tools/make_android.sh`, from the parts in `app/platform/android/`. The app's permanent name is `com.bsquared.collabrater` and can never change once it is in a store; test copies add `.test`. The signing key in this repository is for test copies only. The store key must never be put in this repository or in a chat, and a copy must be kept safe. PDFs use open fonts that look like Arial, Times New Roman and the others; their licences are in the app.
 
+## Try the Mac test copy, and the iPhone and iPad app
+
+GitHub builds these from "Apple test copy" under Actions. A Mac minute uses ten of the free GitHub minutes, so it runs only for work on the `apple-app` branch, or when started by hand with Run workflow.
+
+- **Mac:** download `CollabRater-Mac-test-copy`, open the zip, and open CollabRater. It is not signed by a paid Apple account, so the Mac blocks it the first time. Go to System Settings, Privacy & Security, and choose Open Anyway. It has the same tester lock. Opening a newer test copy may bring up the Mac's own question about the keychain.
+- **iPhone and iPad:** the app builds and is tested on a pretend iPhone, but nobody can install it until there is a paid Apple Developer account to sign it. Deleting the app there gives the device a new tester number.
+
+`tools/make_apple.py` makes both projects fresh each time from `app/platform/apple/`. Voice typing uses the keyboard's own microphone. Apple's payment is not built.
+
 ## Before real people can use it
 
 - A Cloudflare account on the free plan, with no card on file. It runs the server, the built-in AIs, the database and the backups.
