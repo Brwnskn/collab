@@ -91,12 +91,14 @@ void main() {
     await picture(tester, '8-setup-5');
     // A made-up key goes to each real company. The right answer is that company saying the key is wrong.
     for (final ai in [...keyPages.keys]) {
-      var said = 'accepted';
-      try {
-        await tester.runAsync(() => w.addKey(ai, 'not-a-real-key'));
-      } on AiProblem catch (e) {
-        said = e.name;
-      }
+      final said = await tester.runAsync(() async {
+        try {
+          await w.addKey(ai, 'not-a-real-key');
+          return 'accepted';
+        } on AiProblem catch (e) {
+          return e.name;
+        }
+      });
       // ignore: avoid_print
       print('$ai says: $said');
       if (ai != 'sea-lion') expect(said, 'bad_key', reason: ai);
