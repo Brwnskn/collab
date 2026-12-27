@@ -299,7 +299,7 @@ void main() {
       await close(tester, world);
     });
 
-    for (final size in const [Size(360, 740), Size(1400, 950)]) {
+    for (final size in const [Size(411, 890), Size(1400, 950)]) {
       testWidgets('every AI has a window that opens and closes at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
         final c = world.w.current!;

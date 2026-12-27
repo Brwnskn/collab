@@ -260,7 +260,7 @@ class _MainScreenState extends State<MainScreen> {
                 },
                 child: Scaffold(
                   key: _frame,
-                  appBar: wide || left < 260 ? null : _bar(t, one, tight),
+                  appBar: wide || left < 260 ? null : _bar(t, one, tight && box.maxWidth >= 560),
                   drawer: wide ? null : Drawer(child: SafeArea(child: _left(context, t, drawer: true))),
                   body: SafeArea(top: wide || left < 260, bottom: false, child: Column(children: [
                     if (w.practice && !tight)
@@ -304,14 +304,14 @@ class _MainScreenState extends State<MainScreen> {
       ]);
 
   /// Only on small screens. Everything is in the menu on the left.
-  PreferredSizeWidget _bar(T t, bool one, bool tight) => AppBar(
+  PreferredSizeWidget _bar(T t, bool one, bool sideways) => AppBar(
         backgroundColor: Theme.of(context).colorScheme.surface,
         leading: IconButton(tooltip: t.yourChats, icon: const Icon(Icons.menu), onPressed: () => _frame.currentState?.openDrawer()),
         titleSpacing: 0,
         title: _name,
         actions: [
           // Sideways there is no room for the line under this bar, so its buttons move up here.
-          if (one && tight) ...[
+          if (one && sideways) ...[
             IconButton(tooltip: t.discussion, icon: const Icon(Icons.tune), onPressed: _options),
             IconButton(tooltip: t.sharedPlan, icon: const Icon(Icons.checklist), onPressed: () => showPlan(context, w)),
           ],
