@@ -34,9 +34,16 @@ The lead AI answers for the group. A supporting AI speaks up when it has somethi
 ## Understand the Round Table
 The Round Table is you and up to three AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
 Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many of the three AI places are taken.
+## Small screens
+On a small phone, or with the phone sideways, one screen shows at a time. Opening one closes the one before it.
+1. Tap the people at the top to open the Round Table. It shows every AI and what it is doing.
+2. Tap an AI's box to open its conversation.
+3. Tap the X, or your phone's Back button, to return to the chat.
+Nothing stops when a screen closes. The AIs keep working, and the words you typed stay in the message box. There is more room if you hold the phone upright.
 ## Who has which color
 Each AI has its own color. Its box and its messages have that color behind them, and its name is always shown too. On dark colors the words turn white. Your own box and messages are white with black words.
-To change an AI's color, tap the paint palette in its box and choose one of 160. Messages it has already written keep the color they had.
+The small faces at the top have the same colors. They are drawn, not real people. Tap a face to open that AI's conversation.
+To change an AI's color, tap the paint palette in its box and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 ## Add or remove an AI
 To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first.
 ## What happens when you replace an AI?

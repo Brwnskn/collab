@@ -384,5 +384,11 @@
   "host": "Vært",
   "recentChats": "Seneste chats",
   "joinedTable": "{ai} er kommet til det runde bord.",
-  "leftTable": "{ai} har forladt det runde bord."
+  "leftTable": "{ai} har forladt det runde bord.",
+  "colorsTitle": "Chatbotfarver, genkendelsesfarver",
+  "colorsNote": "Hver chatbot har sin egen farve, så du altid ved, hvem der taler. Denne side viser dem alle. Tryk på en chatbot for at ændre dens farve.",
+  "devTools": "Udviklerværktøjer",
+  "devNote": "Det er modeller, som udviklere bygger med, ikke færdige chatbots.",
+  "notYet": "Ikke i CollabRater endnu",
+  "holdUpright": "Der er mere plads, hvis du holder telefonen lodret."
 }

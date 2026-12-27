@@ -352,3 +352,9 @@
 383|Legutóbbi csevegések
 384|{ai} csatlakozott a kerekasztalhoz.
 385|{ai} elhagyta a kerekasztalt.
+386|A chatbotok színei, azonosító színek
+387|Minden chatbotnak saját színe van, így mindig tudod, ki beszél. Ez az oldal mindet megmutatja. Koppints egy chatbotra a színe módosításához.
+388|Fejlesztői eszközök
+389|Ezek olyan modellek, amelyekkel fejlesztők dolgoznak, nem kész chatbotok.
+390|Még nincs a CollabRaterben
+391|Több a hely, ha álló helyzetben tartod a telefont.

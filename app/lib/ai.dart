@@ -34,7 +34,30 @@ const allAis = [
   AiInfo('gemini', 'Gemini', 'Google', {Good.general, Good.math}, own: true),
   AiInfo('perplexity', 'Perplexity', 'Perplexity', {Good.research}, own: true),
 ];
-AiInfo aiById(String id) => allAis.firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
+
+/// Chatbots that have their own color but can't join the Round Table yet.
+const laterAis = [
+  AiInfo('copilot', 'Copilot', 'Microsoft', {Good.general, Good.coding}),
+  AiInfo('grok', 'Grok', 'xAI', {Good.general, Good.research}),
+  AiInfo('meta-ai', 'Meta AI', 'Meta', {Good.general}),
+  AiInfo('pi', 'Pi', 'Inflection AI', {Good.general}),
+  AiInfo('cohere', 'Cohere', 'Cohere', {Good.writing, Good.languages}),
+  AiInfo('lumo', 'Lumo', 'Proton', {Good.general}),
+  AiInfo('alice', 'Alice', 'Yandex', {Good.general, Good.languages}),
+  AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}),
+  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}),
+  AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}),
+  AiInfo('doubao', 'Doubao', 'ByteDance', {Good.general}),
+  AiInfo('ernie', 'Ernie', 'Baidu', {Good.general, Good.languages}),
+  AiInfo('hyperclova', 'HyperCLOVA X', 'Naver', {Good.languages}),
+  AiInfo('rakuten', 'Rakuten AI', 'Rakuten', {Good.languages}),
+  AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}),
+];
+
+/// Models that developers build with, not ready-made chatbots. They have no color.
+const developerModels = [('Falcon', 'Technology Innovation Institute'), ('InkubaLM', 'Lelapa AI'), ('Latam-GPT', 'CENIA')];
+
+AiInfo aiById(String id) => allAis.followedBy(laterAis).firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
 
 class AiRequest {
   const AiRequest({

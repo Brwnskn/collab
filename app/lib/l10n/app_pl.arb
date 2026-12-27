@@ -384,5 +384,11 @@
   "host": "Gospodarz",
   "recentChats": "Ostatnie czaty",
   "joinedTable": "{ai} dołącza do okrągłego stołu.",
-  "leftTable": "{ai} opuszcza okrągły stół."
+  "leftTable": "{ai} opuszcza okrągły stół.",
+  "colorsTitle": "Kolory chatbotów, kolory rozpoznawcze",
+  "colorsNote": "Każdy chatbot ma swój kolor, więc zawsze wiesz, kto mówi. Ta strona pokazuje wszystkie. Dotknij chatbota, aby zmienić jego kolor.",
+  "devTools": "Narzędzia dla programistów",
+  "devNote": "To modele, z którymi pracują programiści, a nie gotowe chatboty.",
+  "notYet": "Jeszcze nie w CollabRater",
+  "holdUpright": "Jest więcej miejsca, gdy trzymasz telefon pionowo."
 }

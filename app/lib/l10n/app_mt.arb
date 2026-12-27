@@ -384,5 +384,11 @@
   "host": "Ospitanti",
   "recentChats": "Chats riċenti",
   "joinedTable": "{ai} ingħaqad mal-mejda tonda.",
-  "leftTable": "{ai} ħalla l-mejda tonda."
+  "leftTable": "{ai} ħalla l-mejda tonda.",
+  "colorsTitle": "Il-kuluri taċ-chatbots, kuluri ta’ identifikazzjoni",
+  "colorsNote": "Kull chatbot għandu l-kulur tiegħu, biex dejjem tkun taf min qed jitkellem. Din il-paġna turihom kollha. Tektek fuq chatbot biex tibdillu l-kulur.",
+  "devTools": "Għodod għall-iżviluppaturi",
+  "devNote": "Dawn huma mudelli li jaħdmu bihom l-iżviluppaturi, mhux chatbots lesti.",
+  "notYet": "Għadu mhux f’CollabRater",
+  "holdUpright": "Hemm iktar spazju jekk iżżomm it-telefown wieqaf."
 }

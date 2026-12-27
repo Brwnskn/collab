@@ -384,5 +384,11 @@
   "host": "Domaćin",
   "recentChats": "Nedavni razgovori",
   "joinedTable": "{ai} je sada za okruglim stolom.",
-  "leftTable": "{ai} više nije za okruglim stolom."
+  "leftTable": "{ai} više nije za okruglim stolom.",
+  "colorsTitle": "Boje chatbotova, boje za prepoznavanje",
+  "colorsNote": "Svaki chatbot ima svoju boju, pa uvijek znate tko govori. Ova stranica prikazuje ih sve. Dodirnite chatbot da biste mu promijenili boju.",
+  "devTools": "Alati za programere",
+  "devNote": "Ovo su modeli s kojima rade programeri, a ne gotovi chatbotovi.",
+  "notYet": "Još nije u CollabRateru",
+  "holdUpright": "Ima više mjesta ako telefon držite uspravno."
 }

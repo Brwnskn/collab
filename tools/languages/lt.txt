@@ -352,3 +352,9 @@
 383|Naujausi pokalbiai
 384|{ai} prisijungė prie apskritojo stalo.
 385|{ai} paliko apskritąjį stalą.
+386|Pokalbių robotų spalvos, atpažinimo spalvos
+387|Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinote, kas kalba. Šiame puslapyje matomos visos. Bakstelėkite robotą, kad pakeistumėte jo spalvą.
+388|Kūrėjų įrankiai
+389|Tai modeliai, su kuriais dirba kūrėjai, o ne paruošti pokalbių robotai.
+390|Dar nėra „CollabRater“
+391|Vietos daugiau, jei telefoną laikote stačiai.

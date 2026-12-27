@@ -299,7 +299,7 @@ void main() {
       await close(tester, world);
     });
 
-    for (final size in const [Size(360, 740), Size(1400, 950)]) {
+    for (final size in const [Size(411, 890), Size(1400, 950)]) {
       testWidgets('every AI has a window that opens and closes at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
         final c = world.w.current!;
@@ -327,6 +327,65 @@ void main() {
         await close(tester, world);
       });
     }
+
+    for (final size in const [Size(320, 533), Size(375, 812), Size(780, 360)]) {
+      testWidgets('one screen at a time on a small screen, ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        final c = world.w.current!;
+        await say(tester, world, 'Plan a bike shop sale');
+        await tester.enterText(find.byKey(const Key('message')), 'half a thought');
+        expect(find.byKey(const Key('window-gpt-oss')), findsNothing);
+        await tester.tap(find.byKey(const Key('openTable')));
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        expect(find.byKey(const Key('message')), findsNothing, reason: 'the chat closed when the Round Table opened');
+        for (final seat in c.seats) {
+          await tester.ensureVisible(find.byKey(Key('window-${seat.ai}')));
+        }
+        // The work goes on while its screen is closed.
+        final going = world.w.send('and one more thing');
+        await tester.pump();
+        await tap(tester, find.byKey(const Key('window-gemini-flash')));
+        expect(find.byKey(const Key('openWindow')), findsOneWidget);
+        expect(find.byKey(const Key('tableScreen')), findsNothing);
+        expect(await going, isTrue);
+        await tester.pumpAndSettle();
+        expect(find.text('half a thought'), findsOneWidget, reason: 'typed words are kept');
+        // The phone's Back button closes the open screen, not the app.
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('openWindow')), findsNothing);
+        expect(find.byKey(const Key('message')), findsOneWidget);
+        await tester.tap(find.byKey(const Key('openTable')));
+        await tester.pumpAndSettle();
+        for (final language in appLanguages.keys) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: '$language at the table');
+        }
+        await close(tester, world);
+      });
+    }
+
+    testWidgets('on a big screen the user sits in the middle of the table, with a face for each AI', (tester) async {
+      final world = await open(tester, signIn: true);
+      final c = world.w.current!;
+      Offset at(String key) => tester.getCenter(find.byKey(Key(key)));
+      final [left, right] = [for (final s in c.seats) if (s.ai != c.lead) s.ai];
+      final you = at('window-you');
+      expect(at('window-${c.lead}').dy, lessThan(you.dy));
+      expect(at('window-${c.lead}').dx, closeTo(you.dx, 2));
+      expect(at('window-$left').dx, lessThan(you.dx));
+      expect(at('window-$right').dx, greaterThan(you.dx));
+      for (final seat in c.seats) {
+        expect(at('face-${seat.ai}').dx, greaterThan(1200), reason: 'upper right corner');
+        expect(at('face-${seat.ai}').dy, lessThan(100));
+      }
+      await tester.tap(find.byKey(Key('face-$left')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('openWindow')), findsOneWidget);
+      await close(tester, world);
+    });
 
     test('one AI alone, a new lead, extra rounds, and at most three', () async {
       final w = await workspace();
@@ -1132,6 +1191,16 @@ void main() {
           await menu(tester);
           await tap(tester, find.byKey(const Key('settings')));
         });
+        await openAndClose(() async {
+          await menu(tester);
+          await tap(tester, find.byKey(const Key('colorPage')));
+          expect(find.byKey(const Key('colorOf-sarvam')), findsOneWidget);
+        });
+        await openAndClose(() async {
+          await menu(tester);
+          await tap(tester, find.byKey(const Key('devTools')));
+          expect(find.text('Falcon'), findsOneWidget);
+        });
         await close(tester, world);
       });
     }
@@ -1139,8 +1208,12 @@ void main() {
 
   test('every AI has its own color, and words can be read on all 160', () {
     expect(palette.toSet(), hasLength(160));
-    expect(aiColors.keys.toSet(), allAis.map((a) => a.id).toSet());
-    expect(aiColors.values.toSet(), hasLength(allAis.length));
+    final all = [...allAis, ...laterAis];
+    expect(aiColors.keys.toSet(), all.map((a) => a.id).toSet());
+    expect(aiColors.values.toSet(), hasLength(all.length));
+    for (final a in allAis) {
+      expect(File('assets/faces/${a.id}.png').existsSync(), isTrue, reason: '${a.id} has a face');
+    }
     for (final c in palette) {
       final a = Color(c).computeLuminance() + .05, b = onColor(Color(c)).computeLuminance() + .05;
       expect(a > b ? a / b : b / a, greaterThanOrEqualTo(4.5), reason: c.toRadixString(16));

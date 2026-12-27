@@ -689,5 +689,11 @@
         "type": "String"
       }
     }
-  }
+  },
+  "colorsTitle": "Chatbot colors, identification colors",
+  "colorsNote": "Each chatbot has its own color, so you always know who is speaking. This page shows them all. Tap a chatbot to change its color.",
+  "devTools": "Developer tools",
+  "devNote": "These are models that developers build with, not ready-made chatbots.",
+  "notYet": "Not in CollabRater yet",
+  "holdUpright": "There is more room if you hold your phone upright."
 }

@@ -352,3 +352,9 @@
 383|Chats recientes
 384|{ai} se ha unido a la mesa redonda.
 385|{ai} ha dejado la mesa redonda.
+386|Colores de los chatbots, colores de identificación
+387|Cada chatbot tiene su propio color, para que siempre sepas quién habla. Esta página los muestra todos. Toca un chatbot para cambiar su color.
+388|Herramientas para desarrolladores
+389|Son modelos con los que trabajan los desarrolladores, no chatbots listos para usar.
+390|Aún no está en CollabRater
+391|Hay más espacio si sostienes el teléfono en vertical.

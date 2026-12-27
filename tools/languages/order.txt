@@ -383,3 +383,9 @@ host
 recentChats
 joinedTable
 leftTable
+colorsTitle
+colorsNote
+devTools
+devNote
+notYet
+holdUpright

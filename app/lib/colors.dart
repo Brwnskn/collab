@@ -38,6 +38,21 @@ const aiColors = {
   'eurollm': 138, // Magenta 9
   'apertus': 17, // Coral 8
   'sea-lion': 107, // Sky 8
+  'copilot': 95, // Teal 6
+  'grok': 153, // Gray 4, silver
+  'meta-ai': 126, // Purple 7
+  'pi': 43, // Gold 4
+  'cohere': 14, // Coral 5
+  'lumo': 122, // Purple 3, lavender
+  'alice': 52, // Yellow 3
+  'deepseek': 119, // Blue 10, navy
+  'qwen': 135, // Magenta 6
+  'kimi': 159, // Gray 10, black
+  'doubao': 103, // Sky 4
+  'ernie': 8, // Red 9, maroon
+  'hyperclova': 72, // Lime 3
+  'rakuten': 143, // Pink 4
+  'sarvam': 38, // Brown 9
 };
 
 /// The user's own choice comes first. An AI without a color is gray.

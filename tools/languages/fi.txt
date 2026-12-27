@@ -352,3 +352,9 @@
 383|Viimeisimmät keskustelut
 384|{ai} liittyi pyöreään pöytään.
 385|{ai} poistui pyöreästä pöydästä.
+386|Chatbottien värit, tunnistusvärit
+387|Jokaisella chatbotilla on oma värinsä, joten tiedät aina, kuka puhuu. Tällä sivulla näkyvät kaikki. Vaihda väriä napauttamalla chatbottia.
+388|Kehittäjän työkalut
+389|Nämä ovat malleja, joilla kehittäjät rakentavat, eivät valmiita chatbotteja.
+390|Ei vielä CollabRaterissa
+391|Tilaa on enemmän, kun pidät puhelinta pystyssä.

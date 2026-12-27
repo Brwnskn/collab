@@ -384,5 +384,11 @@
   "host": "Hostitel",
   "recentChats": "Nedávné chaty",
   "joinedTable": "{ai} je nyní u kulatého stolu.",
-  "leftTable": "{ai} už není u kulatého stolu."
+  "leftTable": "{ai} už není u kulatého stolu.",
+  "colorsTitle": "Barvy chatbotů, rozlišovací barvy",
+  "colorsNote": "Každý chatbot má svou barvu, takže vždy víte, kdo mluví. Tato stránka ukazuje všechny. Klepnutím na chatbota změníte jeho barvu.",
+  "devTools": "Nástroje pro vývojáře",
+  "devNote": "To jsou modely, se kterými pracují vývojáři, ne hotoví chatboti.",
+  "notYet": "Zatím není v CollabRateru",
+  "holdUpright": "Když budete držet telefon na výšku, bude víc místa."
 }

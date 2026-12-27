@@ -328,3 +328,9 @@ host|Host|Gastgeber
 recentChats|Recent chats|Letzte Chats
 joinedTable|{ai} has joined the Round Table.|{ai} ist jetzt am Runden Tisch.
 leftTable|{ai} has left the Round Table.|{ai} hat den Runden Tisch verlassen.
+colorsTitle|Chatbot colors, identification colors|Chatbot-Farben, Erkennungsfarben
+colorsNote|Each chatbot has its own color, so you always know who is speaking. This page shows them all. Tap a chatbot to change its color.|Jeder Chatbot hat seine eigene Farbe, damit du immer weißt, wer spricht. Diese Seite zeigt alle. Tippe auf einen Chatbot, um seine Farbe zu ändern.
+devTools|Developer tools|Entwicklerwerkzeuge
+devNote|These are models that developers build with, not ready-made chatbots.|Das sind Modelle, mit denen Entwickler arbeiten, keine fertigen Chatbots.
+notYet|Not in CollabRater yet|Noch nicht in CollabRater
+holdUpright|There is more room if you hold your phone upright.|Es ist mehr Platz, wenn du dein Handy hochkant hältst.

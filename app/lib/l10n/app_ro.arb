@@ -384,5 +384,11 @@
   "host": "Gazdă",
   "recentChats": "Conversații recente",
   "joinedTable": "{ai} s-a alăturat mesei rotunde.",
-  "leftTable": "{ai} a părăsit masa rotundă."
+  "leftTable": "{ai} a părăsit masa rotundă.",
+  "colorsTitle": "Culorile chatboturilor, culori de identificare",
+  "colorsNote": "Fiecare chatbot are culoarea lui, ca să știi mereu cine vorbește. Această pagină le arată pe toate. Atinge un chatbot pentru a-i schimba culoarea.",
+  "devTools": "Instrumente pentru dezvoltatori",
+  "devNote": "Acestea sunt modele cu care lucrează dezvoltatorii, nu chatboturi gata de folosit.",
+  "notYet": "Încă nu este în CollabRater",
+  "holdUpright": "Este mai mult loc dacă ții telefonul vertical."
 }

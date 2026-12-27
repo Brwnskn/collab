@@ -384,5 +384,11 @@
   "host": "Óstach",
   "recentChats": "Comhráite le déanaí",
   "joinedTable": "Tá {ai} tagtha chuig an mbord cruinn.",
-  "leftTable": "Tá {ai} imithe ón mbord cruinn."
+  "leftTable": "Tá {ai} imithe ón mbord cruinn.",
+  "colorsTitle": "Dathanna na gcomhrábhotanna, dathanna aitheantais",
+  "colorsNote": "Tá a dhath féin ag gach comhrábhota, ionas go mbeidh a fhios agat i gcónaí cé atá ag caint. Taispeánann an leathanach seo iad go léir. Tapáil comhrábhota chun a dhath a athrú.",
+  "devTools": "Uirlisí forbróra",
+  "devNote": "Is samhlacha iad seo a n-oibríonn forbróirí leo, ní comhrábhotaí réamhdhéanta.",
+  "notYet": "Níl sé in CollabRater fós",
+  "holdUpright": "Tá níos mó spáis ann má choinníonn tú an fón ina sheasamh."
 }

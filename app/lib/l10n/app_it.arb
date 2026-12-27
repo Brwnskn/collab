@@ -384,5 +384,11 @@
   "host": "Ospitante",
   "recentChats": "Chat recenti",
   "joinedTable": "{ai} si è unito alla tavola rotonda.",
-  "leftTable": "{ai} ha lasciato la tavola rotonda."
+  "leftTable": "{ai} ha lasciato la tavola rotonda.",
+  "colorsTitle": "Colori dei chatbot, colori di riconoscimento",
+  "colorsNote": "Ogni chatbot ha il suo colore, così sai sempre chi parla. Questa pagina li mostra tutti. Tocca un chatbot per cambiarne il colore.",
+  "devTools": "Strumenti per sviluppatori",
+  "devNote": "Sono modelli usati dagli sviluppatori, non chatbot pronti all’uso.",
+  "notYet": "Non ancora in CollabRater",
+  "holdUpright": "C’è più spazio se tieni il telefono in verticale."
 }

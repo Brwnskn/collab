@@ -6,10 +6,22 @@ import 'models.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
+/// Where the windows go.
+enum Seating {
+  /// Side by side above the conversation.
+  row,
+
+  /// Around the user, like people at a table. For big screens.
+  table,
+
+  /// On a screen of their own. For screens too small to show them beside the conversation.
+  screen,
+}
+
 /// A window for each AI, and one for the user. Each shows who it is, its job, what it is doing and its newest words.
 /// Tapping an AI's window opens its whole conversation, and tapping again closes it.
 class AiWindows extends StatelessWidget {
-  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.left, required this.onTap, required this.onYou});
+  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.left, required this.onTap, required this.onYou, this.seating = Seating.row});
   final Workspace w;
 
   /// The AI whose conversation is open.
@@ -23,17 +35,20 @@ class AiWindows extends StatelessWidget {
   final String left;
   final ValueChanged<String> onTap;
   final VoidCallback onYou;
+  final Seating seating;
 
   @override
   Widget build(BuildContext context) {
     final c = w.current!;
     return LayoutBuilder(builder: (context, box) {
+      if (seating == Seating.screen) return _screen(context, c, box.maxWidth);
+      if (seating == Seating.table && open == null) return _table(context, c);
       // A phone gets one row, so the conversation keeps its room.
       final thin = open != null || room < 660 || box.maxWidth < 620;
       final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
       final tiles = [
         for (final seat in c.seats) _ai(context, c, seat, thin, lines),
-        if (!thin) _you(context),
+        if (!thin) _you(context, 4),
       ];
       return IntrinsicHeight(
         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -44,6 +59,48 @@ class AiWindows extends StatelessWidget {
         ]),
       );
     });
+  }
+
+  Widget _screen(BuildContext context, Chat c, double width) {
+    final side = width >= 560;
+    final tiles = [for (final seat in c.seats) _ai(context, c, seat, false, side ? 4 : 2), _you(context, side ? 4 : 2)];
+    if (!side) return Gap(space: 10, tiles);
+    return IntrinsicHeight(
+      child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        for (final (n, tile) in tiles.indexed) ...[if (n > 0) const SizedBox(width: 10), Expanded(child: tile)],
+      ]),
+    );
+  }
+
+  /// The user sits in the middle, the lead AI across from them, and the supporting AIs on either side.
+  Widget _table(BuildContext context, Chat c) {
+    final low = room < 800;
+    final lines = room < 900 ? 1 : 2;
+    final lead = c.seats.firstWhere((s) => s.ai == c.lead, orElse: () => c.seats.first);
+    final sides = [for (final s in c.seats) if (s != lead) _ai(context, c, s, low, lines)];
+    const gap = SizedBox(width: 14, height: 12);
+    final colors = Theme.of(context).colorScheme;
+    return Center(
+      child: Container(
+        key: const Key('table'),
+        constraints: const BoxConstraints(maxWidth: 940),
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+        decoration: BoxDecoration(color: colors.surfaceContainerHighest, borderRadius: BorderRadius.circular(48), border: Border.all(color: colors.outlineVariant)),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Row(children: [const Spacer(), gap, Expanded(child: _ai(context, c, lead, low, lines)), gap, const Spacer()]),
+          gap,
+          IntrinsicHeight(
+            child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Expanded(child: sides.isNotEmpty ? sides[0] : const SizedBox()),
+              gap,
+              Expanded(child: _you(context, lines)),
+              gap,
+              Expanded(child: sides.length > 1 ? sides[1] : const SizedBox()),
+            ]),
+          ),
+        ]),
+      ),
+    );
   }
 
   Widget _ai(BuildContext context, Chat c, Seat seat, bool thin, int lines) {
@@ -99,7 +156,7 @@ class AiWindows extends StatelessWidget {
     );
   }
 
-  Widget _you(BuildContext context) {
+  Widget _you(BuildContext context, int lines) {
     final t = T.of(context);
     // The user is always white with black words, in light and dark.
     const color = Colors.black;
@@ -117,7 +174,7 @@ class AiWindows extends StatelessWidget {
         const SizedBox(height: 8),
         SizedBox(height: 3, child: ColoredBox(color: color.withValues(alpha: .28))),
         const SizedBox(height: 8),
-        Text(left, maxLines: 4, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontSize: 13, height: 1.35)),
+        Text(left, maxLines: lines, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontSize: 13, height: 1.35)),
       ]),
     );
   }
@@ -143,6 +200,25 @@ class SeatMark extends StatelessWidget {
           child: Text(name[0],
               textScaler: TextScaler.noScaling,
               style: TextStyle(color: onColor(color), fontWeight: FontWeight.bold, fontSize: size * .5, height: 1)),
+        ),
+      );
+}
+
+/// A made-up face for an AI, always on that AI's color. The pictures are drawn, never photos of real people.
+class AiFace extends StatelessWidget {
+  const AiFace(this.ai, this.color, {super.key, this.size = 32});
+  final String ai;
+  final Color color;
+  final double size;
+  @override
+  Widget build(BuildContext context) => Container(
+        width: size,
+        height: size,
+        clipBehavior: Clip.antiAlias,
+        decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(size * .28), border: Border.all(color: Theme.of(context).colorScheme.outlineVariant)),
+        child: ExcludeSemantics(
+          child: Image.asset('assets/faces/$ai.png',
+              filterQuality: FilterQuality.medium, errorBuilder: (_, __, ___) => Center(child: SeatMark(aiById(ai).name, color, size: size * .8))),
         ),
       );
 }
