@@ -69,7 +69,7 @@ void mixDown((List<Map<String, Object>>, String) job) {
         final samples = ByteData.sublistView(bytes);
         final have = bytes.length ~/ (2 * channels);
         double sample(int frame, int channel) =>
-            frame < 0 || frame >= have ? 0.0 : samples.getInt16((frame * channels + min(channel, channels - 1)) * 2, Endian.little).toDouble();
+            frame < 0 || frame >= have ? 0.0 : samples.getInt16((frame * channels + (channel < channels ? channel : channels - 1)) * 2, Endian.little).toDouble();
         for (var i = a; i < b; i++) {
           final p = place(i) - low;
           final f = p.floor();

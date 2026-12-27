@@ -93,7 +93,7 @@ mixin _Sounds<W extends StatefulWidget> on State<W> {
     if (mounted) setState(() => playing = started);
   }
 
-  Future<void> keep(List<Track> tracks, String name) => hold(() async {
+  Future<bool?> keep(List<Track> tracks, String name) => hold(() async {
         final path = await _mix(tracks);
         final done = await saveMedia('$name.wav', path!);
         if (done && mounted) tell(context, T.of(context).saved);
@@ -248,7 +248,7 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
     super.dispose();
   }
 
-  Future<void> _open() => hold(() async {
+  Future<bool?> _open() => hold(() async {
         final found = await openMedia('video/*');
         if (found == null) return null;
         _mine.add(found.path);
@@ -273,7 +273,7 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
     }
   }
 
-  Future<void> _save() => hold(() async {
+  Future<bool?> _save() => hold(() async {
         final out = await _place('.mp4');
         await cutVideo(_path!, out, (_from * 1000).round(), (_to * 1000).round(), sound: _sound);
         final done = await saveMedia('${_name.split('.').first}.mp4', out);
@@ -299,7 +299,10 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [still(t.cutFrom, _first), const SizedBox(width: 12), still(t.cutTo, _last)]),
         _slide(context, t.cutFrom, _from, 0, _length, _clock(_from), (v) => setState(() => _from = min(v, max(0, _to - .5)))),
         _slide(context, t.cutTo, _to, 0, _length, _clock(_to), (v) => setState(() => _to = max(v, min(_length, _from + .5)))),
-        OutlinedButton(onPressed: busy ? null : () => hold(() async { await _look(); return null; }), child: Text(t.showPictures)),
+        OutlinedButton(onPressed: busy ? null : () => hold<bool>(() async {
+                    await _look();
+                    return true;
+                  }), child: Text(t.showPictures)),
         SwitchListTile(contentPadding: EdgeInsets.zero, title: Text(t.keepSound), value: _sound, onChanged: (v) => setState(() => _sound = v)),
         FilledButton(onPressed: busy ? null : _save, child: Text(t.saveVideo)),
       ],
