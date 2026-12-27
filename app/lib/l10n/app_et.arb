@@ -384,5 +384,11 @@
   "host": "Võõrustaja",
   "recentChats": "Hiljutised vestlused",
   "joinedTable": "{ai} liitus ümarlauaga.",
-  "leftTable": "{ai} lahkus ümarlauast."
+  "leftTable": "{ai} lahkus ümarlauast.",
+  "colorsTitle": "Vestlusrobotite värvid, tunnusvärvid",
+  "colorsNote": "Igal vestlusrobotil on oma värv, nii et tead alati, kes räägib. See leht näitab neid kõiki. Värvi muutmiseks puuduta vestlusrobotit.",
+  "devTools": "Arendaja tööriistad",
+  "devNote": "Need on mudelid, millega töötavad arendajad, mitte valmis vestlusrobotid.",
+  "notYet": "Pole veel CollabRateris",
+  "holdUpright": "Ruumi on rohkem, kui hoiad telefoni püsti."
 }

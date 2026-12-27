@@ -384,5 +384,11 @@
   "host": "Gostitelj",
   "recentChats": "Nedavni klepeti",
   "joinedTable": "{ai} je zdaj za okroglo mizo.",
-  "leftTable": "{ai} ni več za okroglo mizo."
+  "leftTable": "{ai} ni več za okroglo mizo.",
+  "colorsTitle": "Barve klepetalnih robotov, prepoznavne barve",
+  "colorsNote": "Vsak klepetalni robot ima svojo barvo, zato vedno veste, kdo govori. Ta stran prikazuje vse. Tapnite robota, da spremenite njegovo barvo.",
+  "devTools": "Orodja za razvijalce",
+  "devNote": "To so modeli, s katerimi delajo razvijalci, ne že pripravljeni klepetalni roboti.",
+  "notYet": "Še ni v CollabRaterju",
+  "holdUpright": "Več prostora je, če telefon držite pokonci."
 }

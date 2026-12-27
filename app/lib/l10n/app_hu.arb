@@ -384,5 +384,11 @@
   "host": "Házigazda",
   "recentChats": "Legutóbbi csevegések",
   "joinedTable": "{ai} csatlakozott a kerekasztalhoz.",
-  "leftTable": "{ai} elhagyta a kerekasztalt."
+  "leftTable": "{ai} elhagyta a kerekasztalt.",
+  "colorsTitle": "A chatbotok színei, azonosító színek",
+  "colorsNote": "Minden chatbotnak saját színe van, így mindig tudod, ki beszél. Ez az oldal mindet megmutatja. Koppints egy chatbotra a színe módosításához.",
+  "devTools": "Fejlesztői eszközök",
+  "devNote": "Ezek olyan modellek, amelyekkel fejlesztők dolgoznak, nem kész chatbotok.",
+  "notYet": "Még nincs a CollabRaterben",
+  "holdUpright": "Több a hely, ha álló helyzetben tartod a telefont."
 }

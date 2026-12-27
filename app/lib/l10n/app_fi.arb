@@ -384,5 +384,11 @@
   "host": "Isäntä",
   "recentChats": "Viimeisimmät keskustelut",
   "joinedTable": "{ai} liittyi pyöreään pöytään.",
-  "leftTable": "{ai} poistui pyöreästä pöydästä."
+  "leftTable": "{ai} poistui pyöreästä pöydästä.",
+  "colorsTitle": "Chatbottien värit, tunnistusvärit",
+  "colorsNote": "Jokaisella chatbotilla on oma värinsä, joten tiedät aina, kuka puhuu. Tällä sivulla näkyvät kaikki. Vaihda väriä napauttamalla chatbottia.",
+  "devTools": "Kehittäjän työkalut",
+  "devNote": "Nämä ovat malleja, joilla kehittäjät rakentavat, eivät valmiita chatbotteja.",
+  "notYet": "Ei vielä CollabRaterissa",
+  "holdUpright": "Tilaa on enemmän, kun pidät puhelinta pystyssä."
 }

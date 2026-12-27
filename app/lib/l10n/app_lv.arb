@@ -384,5 +384,11 @@
   "host": "Saimnieks",
   "recentChats": "Nesenās sarunas",
   "joinedTable": "{ai} pievienojās apaļajam galdam.",
-  "leftTable": "{ai} atstāja apaļo galdu."
+  "leftTable": "{ai} atstāja apaļo galdu.",
+  "colorsTitle": "Tērzēšanas robotu krāsas, atpazīšanas krāsas",
+  "colorsNote": "Katram tērzēšanas robotam ir sava krāsa, lai jūs vienmēr zinātu, kurš runā. Šajā lapā redzamas visas. Pieskarieties robotam, lai mainītu tā krāsu.",
+  "devTools": "Izstrādātāju rīki",
+  "devNote": "Tie ir modeļi, ar kuriem strādā izstrādātāji, nevis gatavi tērzēšanas roboti.",
+  "notYet": "Vēl nav pieejams CollabRater",
+  "holdUpright": "Vietas ir vairāk, ja tālruni turat stāvus."
 }

@@ -352,3 +352,9 @@
 383|Hiljutised vestlused
 384|{ai} liitus ümarlauaga.
 385|{ai} lahkus ümarlauast.
+386|Vestlusrobotite värvid, tunnusvärvid
+387|Igal vestlusrobotil on oma värv, nii et tead alati, kes räägib. See leht näitab neid kõiki. Värvi muutmiseks puuduta vestlusrobotit.
+388|Arendaja tööriistad
+389|Need on mudelid, millega töötavad arendajad, mitte valmis vestlusrobotid.
+390|Pole veel CollabRateris
+391|Ruumi on rohkem, kui hoiad telefoni püsti.

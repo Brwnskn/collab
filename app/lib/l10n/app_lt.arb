@@ -384,5 +384,11 @@
   "host": "Šeimininkas",
   "recentChats": "Naujausi pokalbiai",
   "joinedTable": "{ai} prisijungė prie apskritojo stalo.",
-  "leftTable": "{ai} paliko apskritąjį stalą."
+  "leftTable": "{ai} paliko apskritąjį stalą.",
+  "colorsTitle": "Pokalbių robotų spalvos, atpažinimo spalvos",
+  "colorsNote": "Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinote, kas kalba. Šiame puslapyje matomos visos. Bakstelėkite robotą, kad pakeistumėte jo spalvą.",
+  "devTools": "Kūrėjų įrankiai",
+  "devNote": "Tai modeliai, su kuriais dirba kūrėjai, o ne paruošti pokalbių robotai.",
+  "notYet": "Dar nėra „CollabRater“",
+  "holdUpright": "Vietos daugiau, jei telefoną laikote stačiai."
 }

@@ -384,5 +384,11 @@
   "host": "Anfitrião",
   "recentChats": "Conversas recentes",
   "joinedTable": "{ai} entrou na mesa redonda.",
-  "leftTable": "{ai} saiu da mesa redonda."
+  "leftTable": "{ai} saiu da mesa redonda.",
+  "colorsTitle": "Cores dos chatbots, cores de identificação",
+  "colorsNote": "Cada chatbot tem a sua própria cor, para saber sempre quem está a falar. Esta página mostra todas. Toque num chatbot para mudar a cor.",
+  "devTools": "Ferramentas para programadores",
+  "devNote": "São modelos com que os programadores trabalham, não chatbots prontos a usar.",
+  "notYet": "Ainda não está no CollabRater",
+  "holdUpright": "Há mais espaço se segurar o telemóvel na vertical."
 }

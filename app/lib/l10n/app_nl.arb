@@ -384,5 +384,11 @@
   "host": "Gastheer",
   "recentChats": "Recente chats",
   "joinedTable": "{ai} zit nu aan de ronde tafel.",
-  "leftTable": "{ai} heeft de ronde tafel verlaten."
+  "leftTable": "{ai} heeft de ronde tafel verlaten.",
+  "colorsTitle": "Chatbotkleuren, herkenningskleuren",
+  "colorsNote": "Elke chatbot heeft een eigen kleur, zodat je altijd weet wie er praat. Op deze pagina staan ze allemaal. Tik op een chatbot om de kleur te wijzigen.",
+  "devTools": "Hulpmiddelen voor ontwikkelaars",
+  "devNote": "Dit zijn modellen waar ontwikkelaars mee bouwen, geen kant-en-klare chatbots.",
+  "notYet": "Nog niet in CollabRater",
+  "holdUpright": "Er is meer ruimte als je je telefoon rechtop houdt."
 }

@@ -10,6 +10,10 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 `app/lib/colors.dart` holds the 160 colors and the one each AI starts with. The user can change an AI's color by tapping the palette in its box under the Round Table. Every message keeps the color it was written in.
 
+`app/assets/faces/` holds a made-up face for each AI, drawn by `tools/make_faces.py`. To use other pictures, replace the files and keep their names. Their background must be clear, because the app puts the AI's color there.
+
+On a small screen, one screen shows at a time: the chat, the Round Table or one AI's conversation. On a big screen, the AI windows sit around the user like people at a table. `app/lib/windows.dart` holds both.
+
 The help menu, the questions and answers and the 100 loading tips are in `tools/help/`, in English for now. Lines starting with `! ` describe pictures still to be drawn. After a change, run `python3 tools/make_help.py`.
 
 | Step | What it does |

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'ai.dart';
+import 'color_page.dart';
 import 'colors.dart';
 import 'device.dart';
 import 'editor.dart';
@@ -50,8 +51,18 @@ class _MainScreenState extends State<MainScreen> {
   /// The AI whose own conversation is open. Null shows the whole group.
   String? _window;
 
+  /// On a small screen, the AI windows have a screen of their own. True while it is the one showing.
+  bool _tableOpen = false;
+
+  /// One screen opens and the one before it closes. Work goes on, and what was typed is kept.
+  void _showTable(bool open) {
+    setState(() => _tableOpen = open);
+    if (!open) _follow();
+  }
+
   void _tapWindow(String ai) {
     setState(() {
+      _tableOpen = false;
       _window = _window == ai ? null : ai;
       // Inside an AI's window, what is written goes to that AI.
       _to = _window;
@@ -105,6 +116,7 @@ class _MainScreenState extends State<MainScreen> {
     if (_open != w.current) {
       _open = w.current;
       _window = null;
+      _tableOpen = false;
       _to = null;
       _stick = true;
     }
@@ -223,7 +235,21 @@ class _MainScreenState extends State<MainScreen> {
               // With the keyboard open on a phone, what is left goes to the chat.
               final left = box.maxHeight - MediaQuery.viewInsetsOf(context).bottom;
               final tight = left < 420;
-              return CallbackShortcuts(
+              // Too small to show everything, so one screen shows at a time.
+              final one = !wide && (box.maxHeight < 700 || box.maxWidth < 380);
+              final table = one && _tableOpen;
+              return PopScope(
+                // The phone's own Back button closes the open screen before it leaves the app.
+                canPop: !(one && (_tableOpen || _window != null)),
+                onPopInvokedWithResult: (left, _) {
+                  if (left) return;
+                  if (_tableOpen) {
+                    _showTable(false);
+                  } else if (_window case final ai?) {
+                    _tapWindow(ai);
+                  }
+                },
+                child: CallbackShortcuts(
                 bindings: {
                   const SingleActivator(LogicalKeyboardKey.keyN, control: true): () => w.busy ? null : w.newChat(),
                   const SingleActivator(LogicalKeyboardKey.keyF, control: true): () {
@@ -234,7 +260,7 @@ class _MainScreenState extends State<MainScreen> {
                 },
                 child: Scaffold(
                   key: _frame,
-                  appBar: wide || left < 260 ? null : _bar(t),
+                  appBar: wide || left < 260 ? null : _bar(t, one, tight),
                   drawer: wide ? null : Drawer(child: SafeArea(child: _left(context, t, drawer: true))),
                   body: SafeArea(top: wide || left < 260, bottom: false, child: Column(children: [
                     if (w.practice && !tight)
@@ -260,12 +286,12 @@ class _MainScreenState extends State<MainScreen> {
                           SizedBox(width: 280, child: Material(color: Theme.of(context).colorScheme.surface, child: _left(context, t))),
                           const VerticalDivider(width: 1),
                         ],
-                        Expanded(child: _middle(context, t, wide, left)),
+                        Expanded(child: table ? _tableScreen(context, t, box.biggest) : _middle(context, t, wide, left, one)),
                       ]),
                     ),
                   ])),
                 ),
-              );
+              ));
             }),
           );
         },
@@ -278,11 +304,72 @@ class _MainScreenState extends State<MainScreen> {
       ]);
 
   /// Only on small screens. Everything is in the menu on the left.
-  PreferredSizeWidget _bar(T t) => AppBar(
+  PreferredSizeWidget _bar(T t, bool one, bool tight) => AppBar(
         backgroundColor: Theme.of(context).colorScheme.surface,
         leading: IconButton(tooltip: t.yourChats, icon: const Icon(Icons.menu), onPressed: () => _frame.currentState?.openDrawer()),
         titleSpacing: 0,
         title: _name,
+        actions: [
+          // Sideways there is no room for the line under this bar, so its buttons move up here.
+          if (one && tight) ...[
+            IconButton(tooltip: t.discussion, icon: const Icon(Icons.tune), onPressed: _options),
+            IconButton(tooltip: t.sharedPlan, icon: const Icon(Icons.checklist), onPressed: () => showPlan(context, w)),
+          ],
+          if (one)
+            IconButton(
+              key: const Key('openTable'),
+              tooltip: t.roundTable,
+              isSelected: _tableOpen,
+              icon: const Icon(Icons.groups_outlined),
+              selectedIcon: const Icon(Icons.groups),
+              onPressed: () => _showTable(!_tableOpen),
+            ),
+          _faces(),
+          const SizedBox(width: 8),
+        ],
+      );
+
+  /// A small face for each AI at the table, on its own color. Tapping one opens that AI's conversation.
+  Widget _faces() => Row(mainAxisSize: MainAxisSize.min, children: [
+        for (final seat in w.current!.seats)
+          Tooltip(
+            message: aiById(seat.ai).name,
+            child: Semantics(
+              button: true,
+              label: aiById(seat.ai).name,
+              child: InkWell(
+                key: Key('face-${seat.ai}'),
+                borderRadius: BorderRadius.circular(10),
+                onTap: () => _tapWindow(seat.ai),
+                child: Padding(padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 7), child: AiFace(seat.ai, aiColor(seat.ai, w.settings.colors))),
+              ),
+            ),
+          ),
+      ]);
+
+  /// The Round Table on a screen of its own, for small screens.
+  Widget _tableScreen(BuildContext context, T t, Size room) => ListView(
+        key: const Key('tableScreen'),
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+        children: [
+          Row(children: [
+            Expanded(child: heading(context, t.roundTable)),
+            IconButton(key: const Key('closeTable'), tooltip: t.close, icon: const Icon(Icons.close), onPressed: () => _showTable(false)),
+          ]),
+          if (w.current!.crisis) Padding(padding: const EdgeInsets.only(bottom: 10), child: CrisisCard(w.country)),
+          if (onPhone && room.width > room.height) Padding(padding: const EdgeInsets.only(bottom: 10), child: Note(t.holdUpright, icon: Icons.stay_current_portrait)),
+          AiWindows(w,
+              open: null,
+              room: room.height,
+              shown: _shown,
+              left: _left24(t),
+              onTap: _tapWindow,
+              onYou: () {
+                _showTable(false);
+                WidgetsBinding.instance.addPostFrameCallback((_) => _messageFocus.requestFocus());
+              },
+              seating: Seating.screen),
+        ],
       );
 
   // --- Left: the menu, the Round Table and the chats ---
@@ -337,6 +424,8 @@ class _MainScreenState extends State<MainScreen> {
             fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15)), _more, () => _more = !_more),
             if (_more) ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
+              item(Icons.palette_outlined, t.colorsTitle, () => showColorPage(home, w), key: 'colorPage', indent: 14),
+              item(Icons.code, t.devTools, () => showDeveloperTools(home), key: 'devTools', indent: 14),
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
               item(Icons.settings_outlined, t.settings, () => showSettings(home, w, widget.session, speech, onAccount: widget.onAccount), key: 'settings', indent: 14),
               item(Icons.help_outline, t.help, () => showHelp(home), key: 'help', indent: 14),
@@ -504,7 +593,7 @@ class _MainScreenState extends State<MainScreen> {
 
   // --- Middle: the conversation ---
 
-  Widget _middle(BuildContext context, T t, bool wide, double left) {
+  Widget _middle(BuildContext context, T t, bool wide, double left, bool one) {
     final tight = left < 420;
     // On a small phone the ad scrolls with the chat, so the chat keeps its room.
     final small = left < 820;
@@ -534,13 +623,16 @@ class _MainScreenState extends State<MainScreen> {
                   key: const Key('plan'), onPressed: () => showPlan(context, w), child: Text(t.sharedPlan, textAlign: TextAlign.center)),
             ),
           ),
+          if (wide) ...[const SizedBox(width: 12), _faces()],
         ]),
       ),
       // With a keyboard open, or a crisis line on a small screen, the room goes to the chat.
-      if (!tight && !(c.crisis && small))
+      // A small screen has another screen for the windows.
+      if (!one && !tight && !(c.crisis && small))
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus),
+          child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus,
+              seating: wide && left >= 640 ? Seating.table : Seating.row),
         ),
       if (window != null) _windowTop(context, t, c, window),
       Expanded(
@@ -551,6 +643,8 @@ class _MainScreenState extends State<MainScreen> {
               return false;
             },
             child: ListView(
+            // Remembers its place while another screen is showing.
+            key: const PageStorageKey('conversation'),
             controller: _scroll,
             padding: const EdgeInsets.all(16),
             children: [
@@ -563,6 +657,7 @@ class _MainScreenState extends State<MainScreen> {
                       Text(t.goodFor(aiById(window).good.map((g) => goodWord(t, g)).join(', '))),
                     if (c.messages.isEmpty && window == null) ...[
                       Text(t.whatShouldTheyWorkOn, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
+                      if (one && onPhone && MediaQuery.orientationOf(context) == Orientation.landscape) Note(t.holdUpright, icon: Icons.stay_current_portrait),
                       if (!w.paid) Note('${_left24(t)}\n${t.freeTip}', icon: Icons.schedule),
                       Card.outlined(child: Padding(padding: const EdgeInsets.all(16), child: AiPicker(w))),
                     ],

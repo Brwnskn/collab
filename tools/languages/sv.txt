@@ -352,3 +352,9 @@
 383|Senaste chattar
 384|{ai} har kommit till det runda bordet.
 385|{ai} har lämnat det runda bordet.
+386|Chattbotarnas färger, igenkänningsfärger
+387|Varje chattbot har sin egen färg, så att du alltid vet vem som talar. Den här sidan visar alla. Tryck på en chattbot för att ändra dess färg.
+388|Utvecklarverktyg
+389|Det här är modeller som utvecklare bygger med, inte färdiga chattbotar.
+390|Finns inte i CollabRater än
+391|Det finns mer plats om du håller telefonen upprätt.

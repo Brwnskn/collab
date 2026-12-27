@@ -108,6 +108,12 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.text('Approve'));
   await picture(tester, '2-chat');
   final window = find.byWidgetPredicate((w) => w.key is ValueKey<String> && (w.key! as ValueKey<String>).value.startsWith('window-'));
+  // A small screen has a screen of its own for the AI windows.
+  if (find.byKey(const Key('openTable')).evaluate().isNotEmpty) {
+    await press(tester, find.byKey(const Key('openTable')));
+    await waitFor(tester, find.byKey(const Key('tableScreen')));
+    await picture(tester, '2-table');
+  }
   await press(tester, window);
   await waitFor(tester, find.byKey(const Key('openWindow')));
   await picture(tester, '2-window');
@@ -132,6 +138,14 @@ Future<void> firstUse(WidgetTester tester) async {
   await menu(tester);
   await press(tester, find.byKey(const Key('ais')));
   await picture(tester, '5-lists');
+  await closePanel(tester);
+  await menu(tester);
+  await press(tester, find.byKey(const Key('colorPage')));
+  await picture(tester, '5-colors');
+  await closePanel(tester);
+  await menu(tester);
+  await press(tester, find.byKey(const Key('devTools')));
+  await picture(tester, '5-developer');
   await closePanel(tester);
   await menu(tester, more: false);
   await press(tester, find.text('Writing editor'));
