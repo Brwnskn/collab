@@ -927,7 +927,7 @@ class _MainScreenState extends State<MainScreen> {
           child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus, speaking: speech.speaking.value,
               seating: roomy && left >= 640 ? Seating.table : Seating.row),
         ),
-      if (window != null) _windowTop(context, t, c, window, room: !tight),
+      if (window != null) _windowTop(context, t, c, window, room: left >= 560),
       Expanded(
         child: SelectionContainer.disabled(
           child: NotificationListener<ScrollUpdateNotification>(
@@ -1258,14 +1258,15 @@ class _MainScreenState extends State<MainScreen> {
           ),
           // On a small phone this is under the conversation controls.
           if (MediaQuery.sizeOf(context).height >= 600) Text(_left24(t), style: soft(context)),
-          if (!tight && _private == null)
+          // On a short screen the team job is in the menu, so the chat keeps its room.
+          if (_private == null && MediaQuery.sizeOf(context).height >= 700 && !tight)
             ActionChip(
               key: const Key('teamJob'),
               avatar: const Icon(Icons.groups_2_outlined, size: 18),
               label: Text(t.teamJob),
               onPressed: w.busy || (c.team?.going ?? false) || (c.team?.asking ?? false) ? null : w.startTeam,
             ),
-          if (!tight && speech.works)
+          if (!tight && speech.works && MediaQuery.sizeOf(context).height >= 700)
             IconButton(
               key: const Key('speaker'),
               tooltip: w.settings.readAloud ? t.answersAloud : t.answersSilent,

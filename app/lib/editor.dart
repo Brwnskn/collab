@@ -141,7 +141,11 @@ class _EditorScreenState extends State<EditorScreen> {
           child: Text(_title, overflow: TextOverflow.ellipsis),
         ),
         actions: [
-          FilledButton(key: const Key('improve'), onPressed: _checking ? null : _improve, child: Text(_checking ? t.checking : t.improve)),
+          // A phone has no room for the words, so there it is a button with a picture.
+          if (box.maxWidth < 560)
+            IconButton.filledTonal(key: const Key('improve'), tooltip: _checking ? t.checking : t.improve, icon: const Icon(Icons.auto_fix_high), onPressed: _checking ? null : _improve)
+          else
+            FilledButton(key: const Key('improve'), onPressed: _checking ? null : _improve, child: Text(_checking ? t.checking : t.improve)),
           PopupMenuButton<String>(
             tooltip: t.documentOptions,
             onSelected: (v) async {
