@@ -961,7 +961,8 @@ class _MainScreenState extends State<MainScreen> {
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     // With a phone's keyboard open there is no room below, so the help line moves into the chat.
                     if (c.crisis && tight) CrisisCard(w.country),
-                    if (!w.busy && window == null && talked.isNotEmpty)
+                    // While the team's list waits for a yes, its buttons stay in view.
+                    if (!w.busy && window == null && talked.isNotEmpty && (c.team == null || c.team!.step == 'ready'))
                       Wrap(spacing: 8, runSpacing: 8, children: [
                         if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1)
                           OutlinedButton(onPressed: w.combine, child: Text(t.combine)),

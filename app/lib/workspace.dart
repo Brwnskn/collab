@@ -958,7 +958,8 @@ class Workspace extends ChangeNotifier {
       }
       message
         ..text = words
-        ..proposals = proposals
+        // Private words never go on the plan, because the whole table can read that.
+        ..proposals = into == null ? proposals : []
         ..sources = reply.sources;
       said.add(message);
       onFinished?.call(message);

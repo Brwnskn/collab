@@ -39,7 +39,7 @@ class AiButtons extends StatelessWidget {
     final seat = w.current!.seats.where((s) => s.ai == ai).firstOrNull;
     Widget button(String key, IconData icon, String words, VoidCallback? go) => TextButton.icon(
           key: Key('$key-$ai'),
-          style: TextButton.styleFrom(foregroundColor: ink, padding: const EdgeInsets.symmetric(horizontal: 10)),
+          style: TextButton.styleFrom(foregroundColor: ink, disabledForegroundColor: ink?.withValues(alpha: .6), padding: const EdgeInsets.symmetric(horizontal: 10)),
           onPressed: go,
           icon: Icon(icon, size: 18),
           label: Text(words),

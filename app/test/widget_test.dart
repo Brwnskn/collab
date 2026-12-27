@@ -1430,6 +1430,7 @@ void main() {
         expect(tester.takeException(), isNull);
         await say(tester, world, 'only for you');
         expect(world.w.current!.privates['mistral-small'], hasLength(2));
+        expect(world.w.current!.privates['mistral-small']!.last.proposals, isEmpty, reason: 'the whole table can read the plan');
         expect(world.w.current!.messages, isEmpty);
         for (final language in ['de', 'el', 'fi', 'ar', 'en']) {
           world.session.setLanguage(language);
