@@ -53,6 +53,7 @@ const aiColors = {
   'hyperclova': 72, // Lime 3
   'rakuten': 143, // Pink 4
   'sarvam': 38, // Brown 9
+  'ollama': 64, // Olive 5
 };
 
 /// The user's own choice comes first. An AI without a color is gray.

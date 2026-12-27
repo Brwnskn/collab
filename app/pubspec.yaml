@@ -19,6 +19,7 @@ dependencies:
   flutter_secure_storage: any
   flutter_tts: ^4.2.0
   http: ^1.2.0
+  image_picker: ^1.1.0
   intl: any
   path_provider: ^2.1.0
   # Newer copies of image do not match the zip package that pdf needs.

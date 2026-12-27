@@ -118,3 +118,4 @@ face('mistral-small', 'f3cfb3', 'b5793f', 'bob', eyes='5a7350', top='3d5a4c', li
 face('eurollm', 'ecc2a4', 'b9b6b1', 'short', eyes='56707f', top='4a4038', lip='b87766', brow='8f8b86', age=1, glasses=True)
 face('apertus', 'd3a077', '2a1a12', 'bun', eyes='4a3018', top='8c5a3c', lip='b05a50', female=True)
 face('sea-lion', 'c48e63', '17110e', 'bob', top='e3d3bb', lip='a9544b', female=True, narrow=.85)
+face('ollama', 'd9a981', '6f6a66', 'side', eyes='4a5a3c', top='5b6338', lip='a8604f', brow='5b5652', age=1)

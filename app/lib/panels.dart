@@ -4,8 +4,10 @@ import 'dart:io' show Platform;
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
 
+import 'agreements.dart';
 import 'ai.dart';
 import 'api.dart';
+import 'board.dart' show whenWords;
 import 'colors.dart';
 import 'device.dart';
 import 'export.dart';
@@ -83,7 +85,7 @@ class AiPicker extends StatelessWidget {
         contentPadding: EdgeInsets.zero,
         controlAffinity: ListTileControlAffinity.leading,
         value: chosen,
-        onChanged: !usable || (!chosen && c.seats.length >= 3) ? null : (_) => w.toggleAi(c, a.id),
+        onChanged: !usable || (!chosen && c.seats.length >= w.seatLimit) ? null : (_) => w.toggleAi(c, a.id),
         title: Row(children: [
           SeatMark(a.name, aiColor(a.id, w.settings.colors), size: 22),
           const SizedBox(width: 8),
@@ -109,10 +111,12 @@ class AiPicker extends StatelessWidget {
 Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = false}) =>
     showPanel(context, T.of(context).chooseAis, (_) => AiPicker(w, showPaid: showPaid));
 
-// --- Keys and costs ---
+// --- Keys ---
 
 /// What to know before getting this company's key.
-String keyNote(T t, AiInfo a, {required bool free}) => !free
+String keyNote(T t, AiInfo a, {required bool free}) => a.id == 'ollama'
+    ? t.noteOllama
+    : !free
     ? t.notePaid(keyCompany(a))
     : switch (a.id) {
         'gemini' => t.noteGemini,
@@ -187,8 +191,6 @@ class _KeysState extends State<_Keys> {
         listenable: w,
         builder: (context, _) {
           final t = T.of(context);
-          final month = Usage.month(DateTime.now());
-          final spend = w.usage.spend[month] ?? const <String, double>{};
           return Gap([
             Text(t.keysBody),
             for (final a in [...w.freeKey, ...w.ownKey])
@@ -213,26 +215,27 @@ class _KeysState extends State<_Keys> {
                             w.changed();
                           },
                         ),
-                        if (priceOf(w.modelOf(a.id)) == null && !w.freeKey.contains(a)) Text(t.priceUnknown, style: soft(context)),
                         OutlinedButton(onPressed: () => w.removeKey(a.id), child: Text(t.removeKey)),
                       ] else ...[
                         Text(keyNote(t, a, free: w.freeKey.contains(a))),
-                        Text(w.freeKey.contains(a) ? t.stepsFree(keyCompany(a)) : t.stepsPaid(keyCompany(a))),
+                        Text(a.id == 'ollama' ? t.stepsOllama : w.freeKey.contains(a) ? t.stepsFree(keyCompany(a)) : t.stepsPaid(keyCompany(a))),
                         Align(
                           alignment: AlignmentDirectional.centerStart,
                           child: TextButton.icon(
                             onPressed: () => openLink(keyPages[a.id]!),
                             icon: const Icon(Icons.open_in_new, size: 18),
-                            label: Text(t.openKeyPage(keyCompany(a))),
+                            label: Text(a.id == 'ollama' ? 'ollama.com' : t.openKeyPage(keyCompany(a))),
                           ),
                         ),
+                        // An affiliate link always says so, right beside it.
+                        if (affiliates.contains(a.id)) Text(t.earnNote, style: const TextStyle(fontWeight: FontWeight.bold)),
                         TextField(
                           key: Key('key-${a.id}'),
                           controller: _fields[a.id],
-                          obscureText: true,
+                          obscureText: a.id != 'ollama',
                           autocorrect: false,
                           enableSuggestions: false,
-                          decoration: InputDecoration(labelText: t.pasteKey),
+                          decoration: InputDecoration(labelText: a.id == 'ollama' ? t.computerAddress : t.pasteKey),
                           onSubmitted: (_) => _add(a),
                         ),
                         FilledButton(
@@ -245,20 +248,6 @@ class _KeysState extends State<_Keys> {
                     ]),
                   ),
                 ),
-            heading(context, t.monthCost),
-            for (final e in spend.entries) Row(children: [Expanded(child: Text(aiById(e.key).name)), Text('\$${e.value.toStringAsFixed(3)}')]),
-            Text(t.costTotal('\$${w.usage.spentIn(month).toStringAsFixed(2)}')),
-            Text(t.costNote, style: soft(context)),
-            DropdownButtonFormField<double>(
-              decoration: InputDecoration(labelText: t.warnAt),
-              initialValue: w.settings.spendWarning,
-              items: [for (final d in const [1.0, 2.0, 5.0, 10.0, 25.0, 50.0, 100.0]) DropdownMenuItem(value: d, child: Text('\$${d.toInt()}'))],
-              onChanged: (d) {
-                w.settings.spendWarning = d!;
-                w.usage.warned = '';
-                w.changed();
-              },
-            ),
             if ([...w.freeKey, ...w.ownKey].any((a) => w.hasKey(a.id)))
               OutlinedButton(
                 onPressed: () async {
@@ -407,7 +396,7 @@ class _UpgradeState extends State<_Upgrade> {
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
-          row(t.rowTeam, t.yes, t.yes),
+          row(t.rowSeats, '3', '8'),
           row(t.rowKeys, t.yes, t.yes),
           row(t.rowTime, t.freeHours, t.noTimeLimit),
           row(t.rowMessages, t.freeMessages, t.noMessageCap),
@@ -523,6 +512,9 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                   for (final v in w.vocabulary) InputChip(label: Text(v), onDeleted: () => set(() => w.vocabulary.remove(v))),
                 ]),
               ],
+              heading(context, t.windowsTitle),
+              pick(t.closeAfter, s.closeAfter, {for (final n in const [10, 30]) n: t.seconds('$n'), for (final n in const [5, 10, 20, 30]) n * 60: t.minutes('$n')}, (v) => s.closeAfter = v),
+              Text(t.closeAfterNote, style: soft(context)),
               heading(context, t.look),
               pick(t.language, session.locale?.languageCode ?? '', {'': t.sameAsDevice, ...appLanguages}, (v) => session.setLanguage(v.isEmpty ? null : v)),
               pick(t.lightDark, session.theme, {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, session.setTheme),
@@ -531,6 +523,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               Text(t.privacyBody),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () => makeBackup(context, w), child: Text(t.backUp)),
+                OutlinedButton(key: const Key('cloudBackup'), onPressed: () => makeBackup(context, w, note: '${t.cloudNote}\n\n${t.backupNote}'), child: Text(t.cloudBackup)),
                 OutlinedButton(onPressed: () => bringBack(context, w), child: Text(t.restore)),
                 OutlinedButton(
                   onPressed: () async {
@@ -545,6 +538,12 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               if (!onPhone) Text(t.shortcuts),
               heading(context, t.safety),
               Text(t.safetyNotice),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                OutlinedButton(onPressed: () => showTerms(context), child: Text(t.terms)),
+                OutlinedButton(onPressed: () => showPrivacy(context), child: Text(t.privacyPolicy)),
+              ]),
+              if (s.agreed.isNotEmpty)
+                Text(t.agreedOn(s.agreed, whenWords(context, DateTime.tryParse(s.agreedAt) ?? DateTime(1970))), style: soft(context)),
               OutlinedButton(onPressed: () => showReport(context, session), child: Text(t.reportAccount)),
               TextButton(
                   onPressed: () => showLicensePage(context: context, applicationName: 'CollabRater'),
@@ -553,9 +552,9 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
           },
         ));
 
-Future<void> makeBackup(BuildContext context, Workspace w) async {
+Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
-  final password = await askText(context, t.backUp, secret: true, note: t.backupNote);
+  final password = await askText(context, t.backUp, secret: true, note: note ?? t.backupNote);
   if (password == null || password.length < 8) {
     if (password != null && context.mounted) tell(context, t.passwordShort);
     return;

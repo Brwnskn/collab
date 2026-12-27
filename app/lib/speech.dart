@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'dart:ui';
 
+import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'linux.dart';
@@ -29,6 +30,10 @@ class Speech {
   FlutterTts? _tts;
   List<Map<String, String>> _voices = [];
   bool _stopped = false;
+  int _reading = 0;
+
+  /// Who is speaking right now: an AI's id, 'user' while the microphone listens, or null.
+  final speaking = ValueNotifier<String?>(null);
   bool get works => _tts != null;
   List<String> get voiceNames => [for (final v in _voices) v['name']!];
 
@@ -63,8 +68,10 @@ class Speech {
     if (tts == null) return;
     await stop();
     _stopped = false;
+    final mine = ++_reading;
+    try {
     for (final line in lines) {
-      if (_stopped) return;
+      if (_stopped || mine != _reading) return;
       final at = team.indexOf(line.ai).clamp(0, 2);
       final name = chosen[line.ai];
       final voice = _voices.where((v) => v['name'] == name).firstOrNull ?? (_voices.isEmpty ? null : _voices[at % _voices.length]);
@@ -72,12 +79,17 @@ class Speech {
       final shared = _voices.length < 3 && name == null;
       await tts.setPitch(shared ? const [1.0, 1.35, 0.7][at] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
+      speaking.value = line.ai;
       await tts.speak(line.text.replaceAll(RegExp(r'```[\s\S]*?```'), ' '));
+    }
+    } finally {
+      if (mine == _reading && speaking.value != 'user') speaking.value = null;
     }
   }
 
   Future<void> stop() async {
     _stopped = true;
+    if (speaking.value != 'user') speaking.value = null;
     try {
       await _tts?.stop();
     } catch (_) {}

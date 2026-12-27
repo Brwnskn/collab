@@ -4,7 +4,13 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 ## What is built
 
-`server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app: sign-in, group chat, lead AI and supporting AIs, shared plan, both AI lists, users' own keys, writing editor, voice, files, web search, combined answer, watchdog, code review, projects, Word and PDF export, cost tracker, limits, plans, ads space, safety checks, backup and settings.
+`server/` holds sign-in, billing and the website's account pages. `app/` holds the Flutter app: sign-in, group chat, lead AI and supporting AIs, shared plan, both AI lists, users' own keys, writing editor, voice, files, web search, combined answer, watchdog, code review, projects, Word and PDF export, teams of bots, private conversations, finished work, attachments, limits, plans, ads space, safety checks, backup and settings.
+
+`app/lib/team.dart` runs the teams: the dispatcher asks two questions, the user approves the list of jobs, bots work, managers check and report, and the last AI at the table filters false information. Bots run only on the user's own keys. The app never tracks what AI companies charge.
+
+`app/lib/media.dart`, `app/lib/sound.dart` and the Android part in `MainActivity.kt` are the mixer and the sound and video editors. They work on Android only.
+
+`app/lib/agreements.dart` holds the terms and the privacy statement. Change `agreementVersion` whenever the words change, and everyone is asked again.
 
 `tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 23 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged.
 

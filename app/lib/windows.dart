@@ -21,7 +21,7 @@ enum Seating {
 /// A window for each AI, and one for the user. Each shows who it is, its job, what it is doing and its newest words.
 /// Tapping an AI's window opens its whole conversation, and tapping again closes it.
 class AiWindows extends StatelessWidget {
-  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.left, required this.onTap, required this.onYou, this.seating = Seating.row});
+  const AiWindows(this.w, {super.key, required this.open, required this.room, required this.shown, required this.left, required this.onTap, required this.onYou, this.speaking, this.seating = Seating.row});
   final Workspace w;
 
   /// The AI whose conversation is open.
@@ -35,6 +35,9 @@ class AiWindows extends StatelessWidget {
   final String left;
   final ValueChanged<String> onTap;
   final VoidCallback onYou;
+
+  /// Who is speaking: an AI's id, or 'user'.
+  final String? speaking;
   final Seating seating;
 
   @override
@@ -42,7 +45,7 @@ class AiWindows extends StatelessWidget {
     final c = w.current!;
     return LayoutBuilder(builder: (context, box) {
       if (seating == Seating.screen) return _screen(context, c, box.maxWidth);
-      if (seating == Seating.table && open == null) return _table(context, c);
+      if (seating == Seating.table && open == null && c.seats.length <= 3) return _table(context, c);
       // A phone gets one row, so the conversation keeps its room.
       final thin = open != null || room < 660 || box.maxWidth < 620;
       final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
@@ -50,6 +53,14 @@ class AiWindows extends StatelessWidget {
         for (final seat in c.seats) _ai(context, c, seat, thin, lines),
         if (!thin) _you(context, 4),
       ];
+      // More than fit side by side can be slid sideways.
+      final wide = (box.maxWidth - (tiles.length - 1) * 12) / tiles.length;
+      if (wide < 92) {
+        return SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(children: [for (final tile in tiles) Padding(padding: const EdgeInsetsDirectional.only(end: 8), child: SizedBox(width: 120, child: tile))]),
+        );
+      }
       return IntrinsicHeight(
         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           for (final (n, tile) in tiles.indexed) ...[
@@ -62,7 +73,7 @@ class AiWindows extends StatelessWidget {
   }
 
   Widget _screen(BuildContext context, Chat c, double width) {
-    final side = width >= 560;
+    final side = width >= 560 && c.seats.length <= 3;
     final tiles = [for (final seat in c.seats) _ai(context, c, seat, false, side ? 4 : 2), _you(context, side ? 4 : 2)];
     if (!side) return Gap(space: 10, tiles);
     return IntrinsicHeight(
@@ -108,13 +119,15 @@ class AiWindows extends StatelessWidget {
     final ai = aiById(seat.ai);
     final fill = aiColor(seat.ai, w.settings.colors);
     final color = onColor(fill);
-    final working = w.thinking == seat.ai;
-    final newest = working && w.live?.who == seat.ai && w.live!.text.isNotEmpty
-        ? w.live
+    final working = w.thinking == seat.ai || (c.team?.jobs.any((j) => j.manager == seat.ai && j.going) ?? false) || c.quick.any((j) => j.manager == seat.ai && j.going);
+    // What an AI says in private never shows here.
+    final live = w.alone == null ? w.live : null;
+    final newest = working && live?.who == seat.ai && live!.text.isNotEmpty
+        ? live
         : c.messages.where((m) => m.who == seat.ai && (m.text.isNotEmpty || m.problem != null)).lastOrNull;
     final waiting = c.messages.where((m) => m.who == seat.ai).expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final doing = switch (newest) {
-      _ when working && (newest == null || newest != w.live) => t.isThinking(ai.name),
+      _ when working && (newest == null || newest != live) => t.isThinking(ai.name),
       final m? when m.text.isNotEmpty => plainWords(shown(m.text)),
       final m? => problemWords(t, m.problem!, m.name),
       null => t.goodFor(ai.good.map((g) => goodWord(t, g)).join(', ')),
@@ -124,6 +137,7 @@ class AiWindows extends StatelessWidget {
       key: Key('window-${seat.ai}'),
       fill: fill,
       strong: working || open == seat.ai,
+      speaking: speaking == seat.ai,
       thin: thin,
       expanded: open == seat.ai,
       onTap: () => onTap(seat.ai),
@@ -164,6 +178,7 @@ class AiWindows extends StatelessWidget {
       key: const Key('window-you'),
       fill: Colors.white,
       strong: false,
+      speaking: speaking == 'user',
       onTap: onYou,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
@@ -224,8 +239,11 @@ class AiFace extends StatelessWidget {
 }
 
 class _Frame extends StatelessWidget {
-  const _Frame({super.key, required this.fill, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false});
+  const _Frame({super.key, required this.fill, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false, this.speaking = false});
   final bool thin;
+
+  /// The box grows while its owner speaks. It is only drawn larger, so nothing around it moves.
+  final bool speaking;
   final Color fill;
   final bool strong;
   final bool? expanded;
@@ -235,7 +253,11 @@ class _Frame extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
-    return Semantics(
+    final still = MediaQuery.disableAnimationsOf(context);
+    return AnimatedScale(
+      scale: speaking && !still ? 1.05 : 1,
+      duration: const Duration(milliseconds: 200),
+      child: Semantics(
       container: true,
       button: true,
       expanded: expanded,
@@ -244,7 +266,7 @@ class _Frame extends StatelessWidget {
         decoration: BoxDecoration(
           color: fill,
           borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: strong ? colors.onSurface : colors.outlineVariant, width: strong ? 3 : 1),
+          border: Border.all(color: strong || speaking ? colors.onSurface : colors.outlineVariant, width: speaking ? 4 : strong ? 3 : 1),
         ),
         child: Material(
           type: MaterialType.transparency,
@@ -255,6 +277,6 @@ class _Frame extends StatelessWidget {
           ),
         ),
       ),
-    );
+    ));
   }
 }

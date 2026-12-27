@@ -4,6 +4,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
+import 'package:collabrater/agreements.dart';
 import 'package:collabrater/ai.dart';
 import 'package:collabrater/api.dart';
 import 'package:collabrater/app.dart';
@@ -20,6 +21,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
+import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/store.dart';
@@ -61,6 +63,7 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
   }
   await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()));
   await world.w.open();
+  if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
   await tester.pumpAndSettle();
   return world;
@@ -125,6 +128,17 @@ void main() {
         await tap(tester, find.text('Send my code'));
         await tester.enterText(find.byKey(const Key('code')), world.session.api.practiceCode!);
         await tap(tester, find.text('Sign in'));
+        if (!again) {
+          // Nothing is ticked in advance, and nobody gets in without agreeing.
+          expect(tester.widget<FilledButton>(find.byKey(const Key('agreeTerms'))).onPressed, isNull);
+          await tap(tester, find.byKey(const Key('readPrivacy')));
+          expect(find.textContaining('A private conversation goes only to that one AI'), findsOneWidget);
+          await tester.tap(find.byTooltip('Close').last);
+          await tester.pumpAndSettle();
+          await tap(tester, find.byKey(const Key('agreeBox')));
+          await tap(tester, find.byKey(const Key('agreeTerms')));
+          expect(world.w.settings.agreedAt, startsWith('2026-12-25'));
+        }
         expect(find.text('What should they work on?'), findsOneWidget);
       }
       await menu(tester);
@@ -560,7 +574,7 @@ void main() {
   });
 
   group('own keys', () {
-    test('each company gets the right request, and its answer, sources and cost are read', () async {
+    test('each company gets the right request, and its answer and sources are read', () async {
       final seen = <String, Map<String, dynamic>>{};
       http.Client client() => MockClient.streaming((request, body) async {
             final host = request.url.host;
@@ -616,7 +630,7 @@ void main() {
       }
       expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
       expect(c.messages.where((m) => m.who == 'chatgpt').first.sources.single.url, 'https://a.test');
-      expect(w.usage.spend['2026-12']!['chatgpt'], closeTo(1.8, .001), reason: 'the answer and both safety checks are counted');
+      expect(jsonEncode(w.usage.toJson()), isNot(contains('spend')), reason: 'what the AI companies charge is never counted');
       expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":true')));
       expect(jsonEncode(seen['api.anthropic.com']), allOf(contains('web_search'), contains('base64')));
       expect(jsonEncode(seen['generativelanguage.googleapis.com']), allOf(contains('google_search'), contains('inline_data')));
@@ -962,6 +976,7 @@ void main() {
       final w = Workspace(Vault(null, world.store), practice: true, needsKeys: true, clock: () => world.now, makeClient: companies());
       await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: w, speech: Speech()));
       await w.open();
+      w.settings.agreed = agreementVersion;
       await world.session.begin();
       await tester.pumpAndSettle();
 
@@ -1099,12 +1114,15 @@ void main() {
     testWidgets('the editor opens, improves writing and keeps it', (tester) async {
       final world = await open(tester, signIn: true);
       world.w.docs.add(Doc(title: 'Note', content: [{'insert': 'I saw teh bike.\n'}]));
-      await tap(tester, find.text('Writing editor'));
+      await tap(tester, find.byKey(const Key('attachments')));
+      await tap(tester, find.byKey(const Key('tool-editor')));
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
       await tap(tester, find.byKey(const Key('improve')));
       expect(find.text('the'), findsOneWidget);
       await tap(tester, find.text('Accept'));
       expect(jsonEncode(world.w.docs.first.content), contains('I saw the bike.'));
+      await tap(tester, find.byKey(const Key('closeEditor')));
+      expect(find.byKey(const Key('editor')), findsNothing, reason: 'the X takes it off the board');
       await close(tester, world);
     });
 
@@ -1243,6 +1261,314 @@ void main() {
     expect(c.messages, contains(said));
     w.toggleAi(c, 'gpt-oss');
     expect(c.messages, hasLength(count), reason: 'changing your mind right away leaves no trace');
+  });
+
+  group('teams', () {
+    Bot bot(String name, String manager, {String ai = 'gpt-oss'}) => Bot(name: name, job: 'Writes short pieces', ai: ai, manager: manager);
+
+    Future<void> settle(Workspace w) async {
+      for (var i = 0; i < 2000 && (w.teamGoing || w.busy); i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 1));
+      }
+      expect(w.teamGoing, isFalse);
+    }
+
+    test('the dispatcher asks twice, waits for a yes, and the filter checks the work', () async {
+      final w = await workspace();
+      w.settings.watchdog = false;
+      final c = w.current!;
+      w.addBot(bot('Writer', 'gpt-oss'));
+      w.addBot(bot('Checker', 'gpt-oss', ai: 'mistral-small'));
+      Doc? opened;
+      w.onWork = (_, d) => opened = d;
+      w.startTeam();
+      expect(c.messages.single.problem, 'create');
+      await w.send('A flyer for the bike shop');
+      expect(c.messages.last.problem, 'goal', reason: 'the second question comes before any job');
+      expect(c.messages.where((m) => m.isAi), isEmpty);
+      await w.send('Get people in on Saturday');
+      await settle(w);
+      final run = c.team!;
+      expect(run.step, 'plan');
+      expect(run.jobs.map((j) => j.name), ['Writer', 'Checker', 'Gemini Flash', 'Mistral Small']);
+      expect(run.jobs.every((j) => j.status == 'planned'), isTrue, reason: 'nothing starts without a yes');
+      w.runTeam(c);
+      expect(w.teamGoing, isTrue);
+      expect(await w.send('and another thing', to: 'mistral-small'), isTrue, reason: 'the user can keep talking');
+      await settle(w);
+      expect(run.jobs.every((j) => j.status == 'ready'), isTrue);
+      final filter = c.messages.firstWhere((m) => m.who == 'filter');
+      expect(filter.name, 'Mistral Small');
+      expect(filter.text, contains('no source'));
+      expect(run.step, 'ready');
+      expect(w.finished.single.title, 'A flyer for the bike shop');
+      expect(opened, w.finished.single);
+      expect(w.jobOf(c, w.bots.first.id)!.status, 'ready');
+      w.removeBot(w.bots.first);
+      expect(run.jobs.first.result, isNotEmpty, reason: 'finished work stays');
+    });
+
+    test('stop halts the whole team, and it can carry on', () async {
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, practicePause: const Duration(milliseconds: 3));
+      PracticeAi.usedUp.clear();
+      await w.open();
+      addTearDown(w.dispose);
+      final c = w.current!;
+      c.team = TeamRun(step: 'plan', create: 'A plan', goal: 'Sell bikes', jobs: [
+        for (final s in c.seats) Job(who: s.ai, name: s.ai, ai: s.ai, manager: s.ai, task: 'Write it'),
+      ]);
+      w.runTeam(c);
+      await Future<void>.delayed(const Duration(milliseconds: 8));
+      w.stop();
+      await settle(w);
+      expect(c.team!.step, 'stopped');
+      expect(c.team!.jobs.any((j) => j.going), isFalse);
+      expect(w.finished, isEmpty);
+      // What was going on when the app closed has stopped, and nothing runs by itself.
+      final back = Chat.fromJson((jsonDecode(jsonEncode(c.toJson())) as Map).cast());
+      expect(back.team!.step, 'stopped');
+      w.runTeam(c);
+      await settle(w);
+      expect(c.team!.step, 'ready');
+    });
+
+    test('a bot never runs without the user\'s own key', () async {
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true);
+      await w.open();
+      addTearDown(w.dispose);
+      w.addBot(bot('Writer', 'gemini', ai: 'claude'));
+      expect(w.bots, isEmpty);
+      w.bots.add(bot('Writer', 'gemini', ai: 'claude'));
+      await w.giveJob('gemini', 'write', bot: w.bots.first);
+      expect(w.blockedBy, 'needs_key');
+      expect(await w.checkKey('claude'), 'none');
+      final online = Workspace(Vault(null, MemoryStore()))..relay = Relay(Uri.parse('https://server.test'), () => 't', () => throw StateError('no call may be made'));
+      await online.open();
+      addTearDown(online.dispose);
+      expect(online.canRunBots('gpt-oss'), isFalse, reason: 'the built-in AIs run on a key that is not the user\'s');
+      online.startTeam();
+      expect(online.blockedBy, 'needs_key');
+    });
+
+    test('the paid plan has room for more than three AIs', () async {
+      final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
+      await w.addKey('claude', 'k');
+      final c = w.current!;
+      w.toggleAi(c, 'claude');
+      expect(c.seats, hasLength(3));
+      w.paid = true;
+      w.toggleAi(c, 'claude');
+      expect(c.seats, hasLength(4));
+    });
+
+    test('an AI on the user\'s own computer is only reached nearby, or locked', () {
+      expect('${ownComputer('192.168.1.20')}', 'http://192.168.1.20:11434');
+      expect('${ownComputer('https://ai.example.com')}', startsWith('https://ai.example.com'));
+      for (final wrong in ['http://example.com', '8.8.8.8', '', 'ftp://localhost']) {
+        expect(() => ownComputer(wrong), throwsA(isA<AiProblem>()), reason: wrong);
+      }
+    });
+  });
+
+  group('private conversations', () {
+    test('no other AI ever receives a private word until it is shared', () async {
+      final sent = <String>[];
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            if (r.method == 'GET') {
+              return http.StreamedResponse(Stream.value(utf8.encode(r.url.host.contains('openai') ? '{"data":[{"id":"gpt-6-luna"}]}' : '{"data":[{"id":"claude-haiku-5-5"}]}')), 200);
+            }
+            final body = await b.bytesToString();
+            sent.add('${r.url.host} $body');
+            final text = body.contains('You check a chat for safety') ? '{"level":"green","category":"none"}' : 'Fine.';
+            return r.url.host.contains('openai')
+                ? sse([{'type': 'response.output_text.delta', 'delta': text}])
+                : sse([{'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': text}}]);
+          }));
+      await w.addKey('chatgpt', 'a');
+      await w.addKey('claude', 'b');
+      final c = w.current!
+        ..seats = [Seat('chatgpt'), Seat('claude')]
+        ..lead = 'chatgpt';
+      expect(await w.sendPrivate('claude', 'The code word is pineapple'), isTrue);
+      await w.send('What is the code word?');
+      expect(sent.where((s) => s.contains('pineapple')), isNotEmpty);
+      expect(sent.where((s) => s.contains('pineapple')).every((s) => s.contains('anthropic')), isTrue);
+      expect(c.messages.any((m) => m.text.contains('pineapple')), isFalse);
+      // The AI leaves, and the conversation stays, also after closing the app.
+      w.toggleAi(c, 'claude');
+      final back = Chat.fromJson((jsonDecode(jsonEncode(c.toJson())) as Map).cast());
+      expect(back.privates['claude']!.first.text, contains('pineapple'));
+      expect(back.privates['claude']!.first.time.year, DateTime.now().year);
+      w.share(c, c.privates['claude']!.first);
+      sent.clear();
+      await w.send('And now?');
+      expect(sent.any((s) => s.contains('openai') && s.contains('pineapple')), isTrue);
+    });
+
+    for (final size in const [Size(320, 533), Size(411, 890), Size(1400, 950)]) {
+      testWidgets('the buttons, a bot and the private screen at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        world.w.settings.watchdog = false;
+        await tester.enterText(find.byKey(const Key('message')), 'for everyone');
+        await menu(tester, more: false);
+        await tap(tester, find.byKey(const Key('seat-mistral-small')));
+        await tap(tester, find.byKey(const Key('instructions-mistral-small')));
+        await tester.enterText(find.byKey(const Key('instructions')), 'Check every number');
+        await tap(tester, find.byKey(const Key('saveInstructions')));
+        expect(world.w.current!.seats.last.job, 'Check every number');
+        await tap(tester, find.byKey(const Key('add-mistral-small')));
+        expect(find.textContaining('Set a spending limit'), findsOneWidget);
+        await tap(tester, find.byKey(const Key('yes')));
+        await tester.enterText(find.byKey(const Key('botName')), 'Counter');
+        await tester.enterText(find.byKey(const Key('botJob')), 'Adds things up');
+        await tester.pumpAndSettle();
+        await tap(tester, find.byKey(const Key('saveBot')));
+        expect(world.w.botsOf('mistral-small').single.name, 'Counter');
+        await tap(tester, find.byKey(const Key('private-mistral-small')));
+        expect(find.byKey(const Key('privateScreen')), findsOneWidget);
+        expect(find.text('for everyone'), findsNothing, reason: 'the group\'s words stay in the group');
+        expect(tester.takeException(), isNull);
+        await say(tester, world, 'only for you');
+        expect(world.w.current!.privates['mistral-small'], hasLength(2));
+        expect(world.w.current!.messages, isEmpty);
+        for (final language in ['de', 'el', 'fi', 'ar', 'en']) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: language);
+        }
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('privateScreen')), findsNothing);
+        expect(find.text('for everyone'), findsOneWidget);
+        await close(tester, world);
+      });
+    }
+  });
+
+  group('the board', () {
+    for (final size in const [Size(320, 533), Size(411, 890), Size(1100, 800), Size(1400, 950)]) {
+      testWidgets('finished work opens by itself, closes after 30 quiet seconds, and is kept, at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        world.w.settings.watchdog = false;
+        await say(tester, world, 'Plan a bike shop sale');
+        final w = world.w;
+        w.onWork!(w.current!, w.keepAnswer(w.current!, 'The finished flyer'));
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 300));
+        expect(find.byKey(const Key('editor')), findsOneWidget);
+        expect(tester.takeException(), isNull);
+        Future<void> wait(int seconds) async {
+          for (var i = 0; i < seconds; i++) {
+            await tester.pump(const Duration(seconds: 1));
+          }
+          await tester.pump(const Duration(milliseconds: 300));
+        }
+
+        await wait(15);
+        expect(find.byKey(const Key('keepOpen')), findsNothing);
+        await tester.tapAt(tester.getCenter(find.byKey(const Key('editor'))));
+        await wait(22);
+        expect(find.byKey(const Key('keepOpen')), findsOneWidget, reason: 'touching it started the count again');
+        expect(tester.takeException(), isNull);
+        await wait(10);
+        expect(find.byKey(const Key('editor')), findsNothing);
+        await tester.pumpAndSettle();
+        // It is still in the list, and a window the user opens stays open.
+        await tap(tester, find.byKey(const Key('work')));
+        expect(find.text('Plan a bike shop sale'), findsWidgets);
+        await tap(tester, find.byKey(Key('work-${w.finished.first.id}')));
+        await wait(40);
+        expect(find.byKey(const Key('editor')), findsOneWidget);
+        await tap(tester, find.byKey(const Key('backToWork')));
+        expect(find.byKey(const Key('workList')), findsOneWidget);
+        // Sources show only over 8 inches, and only up to five pieces of work.
+        final sources = size.width > 1000 ? findsOneWidget : findsNothing;
+        expect(find.descendant(of: find.byKey(const Key('workList')), matching: find.text('Sources')), sources);
+        for (var i = 0; i < 5; i++) {
+          w.keepAnswer(w.current!, 'More $i');
+        }
+        await tester.pumpAndSettle();
+        expect(find.descendant(of: find.byKey(const Key('workList')), matching: find.text('Sources')), findsNothing);
+        await tap(tester, find.byKey(const Key('closeWork')));
+        await close(tester, world);
+      });
+    }
+
+    testWidgets('each attachment goes on the board with a tap and off with its X', (tester) async {
+      final world = await open(tester, signIn: true);
+      await tap(tester, find.byKey(const Key('attachments')));
+      for (final kind in ['mixer', 'audio', 'video']) {
+        await tap(tester, find.byKey(Key('tool-$kind')));
+        expect(find.byKey(const Key('closeTool')), findsOneWidget);
+        await tap(tester, find.byKey(const Key('closeTool')));
+        expect(find.byKey(const Key('board')), findsNothing);
+      }
+      await close(tester, world);
+    });
+
+    testWidgets('a team job from the first question to finished work, on a phone', (tester) async {
+      final world = await open(tester, size: const Size(411, 890), signIn: true);
+      world.w.settings.watchdog = false;
+      await tap(tester, find.byKey(const Key('teamJob')));
+      expect(find.textContaining('What do we create?'), findsOneWidget);
+      await say(tester, world, 'A flyer');
+      expect(find.textContaining('What do you want to do?'), findsOneWidget);
+      await say(tester, world, 'Sell bikes');
+      Future<void> settle() async {
+        for (var i = 0; i < 600 && (i < 3 || world.w.teamGoing); i++) {
+          await tester.pump(const Duration(milliseconds: 5));
+        }
+        await tester.pump(const Duration(milliseconds: 300));
+      }
+
+      await settle();
+      await tap(tester, find.byKey(const Key('runTeam')));
+      await settle();
+      expect(world.w.finished.single.title, 'A flyer');
+      expect(find.byKey(const Key('editor')), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await tap(tester, find.byKey(const Key('closeEditor')));
+      await close(tester, world);
+    });
+
+    test('the mixer adds sounds in the right place and at the right loudness', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      Track sound(String name, int value, {int rate = mixRate, int channels = 1, double seconds = 1}) {
+        final file = File('${folder.path}/$name')..writeAsBytesSync(Int16List.fromList(List.filled((rate * seconds).round() * channels, value)).buffer.asUint8List());
+        return Track(name: name, path: file.path, rate: rate, channels: channels, length: seconds);
+      }
+
+      final out = '${folder.path}/out.wav';
+      final a = sound('a', 1000), b = sound('b', 2000, rate: 22050, channels: 2)
+        ..start = 1.5
+        ..side = -1
+        ..volume = .5;
+      mixDown(([a.toMap(), b.toMap()], out));
+      final bytes = File(out).readAsBytesSync();
+      expect(ascii.decode(bytes.sublist(0, 4)), 'RIFF');
+      final samples = ByteData.sublistView(bytes, 44);
+      expect(samples.lengthInBytes, (2.5 * mixRate).round() * 4);
+      int at(double second, int side) => samples.getInt16((second * mixRate).round() * 4 + side * 2, Endian.little);
+      expect((at(.5, 0), at(.5, 1)), (1000, 1000));
+      expect((at(1.2, 0), at(1.2, 1)), (0, 0));
+      expect((at(2, 0), at(2, 1)), (1000, 0));
+    });
+  });
+
+  test('replacing an AI keeps its place, job and lead, and says when history was cut', () async {
+    final w = await workspace();
+    w.settings.watchdog = false;
+    final c = w.current!..seats = [Seat('gpt-oss', job: 'Lead it'), Seat('gemini-flash')];
+    await w.send('hello');
+    w.region = 'eu';
+    w.replaceAi(c, 'gpt-oss', 'mistral-small');
+    expect((c.seats.first.ai, c.seats.first.job, c.lead), ('mistral-small', 'Lead it', 'mistral-small'));
+    expect(c.messages.reversed.take(2).map((m) => m.problem), ['joined', 'left']);
+    c.messages.insert(0, Message(who: 'user', name: '', text: 'x' * 70000));
+    await w.send('go on', to: 'mistral-small');
+    await w.send('and on', to: 'mistral-small');
+    expect(c.messages.where((m) => m.problem == 'partial'), hasLength(1));
   });
 
   test('a device in a language the app does not have gets English', () {

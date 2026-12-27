@@ -3,15 +3,20 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:image_picker/image_picker.dart' show ImagePicker, ImageSource;
 
 import 'ai.dart';
+import 'board.dart';
+import 'bots.dart';
 import 'color_page.dart';
 import 'colors.dart';
 import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
+import 'files.dart';
 import 'help.dart';
 import 'languages.dart';
+import 'media.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'safety.dart';
@@ -54,15 +59,95 @@ class _MainScreenState extends State<MainScreen> {
   /// On a small screen, the AI windows have a screen of their own. True while it is the one showing.
   bool _tableOpen = false;
 
+  /// The AI the user is alone with. Its screen takes the place of the home screen.
+  String? _private;
+
+  /// What was typed on the other screens, so private words never end up in the group's message box.
+  final _drafts = <String, (String, List<Attachment>)>{};
+
+  void _openPrivate(String? ai) {
+    if (w.busy || ai == _private) return;
+    setState(() {
+      _drafts[_private ?? ''] = (_message.text, [..._files]);
+      final (words, files) = _drafts.remove(ai ?? '') ?? ('', const <Attachment>[]);
+      _message.text = words;
+      _files
+        ..clear()
+        ..addAll(files);
+      _private = ai;
+      _tableOpen = false;
+      if (!_wide) _board = null;
+    });
+    _stick = true;
+    _follow();
+  }
+
+  // --- The board on the right ---
+
+  /// What is on the board: the finished work, a document, or one of the attachments.
+  ({String kind, Doc? doc, String? insert, bool list})? _board;
+  bool _wide = true;
+
+  /// Only a window the app opened closes by itself.
+  bool _byApp = false;
+  int _quiet = 0;
+  bool _closing = false;
+  Timer? _closer;
+
+  void _openBoard(String kind, {Doc? doc, String? insert, bool byApp = false, bool list = false}) {
+    _closer?.cancel();
+    setState(() {
+      _board = (kind: kind, doc: doc, insert: insert, list: list);
+      _tableOpen = false;
+      _byApp = byApp;
+      _quiet = 0;
+      _closing = false;
+    });
+    if (byApp) _closer = Timer.periodic(const Duration(seconds: 1), (_) => _countQuiet());
+  }
+
+  void _closeBoard() {
+    _closer?.cancel();
+    if (_board != null) setState(() => _board = null);
+  }
+
+  /// The user is reading or writing there.
+  void _touchBoard() {
+    _quiet = 0;
+    if (_closing) setState(() => _closing = false);
+  }
+
+  void _countQuiet() {
+    if (speech.speaking.value != null) return _touchBoard();
+    _quiet++;
+    final after = w.settings.closeAfter;
+    if (_quiet >= after) return _closeBoard();
+    // The user is asked for the last ten seconds.
+    if (!_closing && after - _quiet <= (after < 20 ? after ~/ 2 : 10)) setState(() => _closing = true);
+  }
+
+  void _keepBoard() {
+    _closer?.cancel();
+    setState(() {
+      _byApp = false;
+      _closing = false;
+    });
+  }
+
   /// One screen opens and the one before it closes. Work goes on, and what was typed is kept.
   void _showTable(bool open) {
-    setState(() => _tableOpen = open);
+    setState(() {
+      _tableOpen = open;
+      if (open) _board = null;
+    });
     if (!open) _follow();
   }
 
   void _tapWindow(String ai) {
+    if (_private != null) _openPrivate(null);
     setState(() {
       _tableOpen = false;
+      if (!_wide) _board = null;
       _window = _window == ai ? null : ai;
       // Inside an AI's window, what is written goes to that AI.
       _to = _window;
@@ -82,6 +167,10 @@ class _MainScreenState extends State<MainScreen> {
     });
     w.addListener(_follow);
     _follow();
+    // Finished work opens by itself, unless the user has something else on the board.
+    w.onWork = (c, doc) {
+      if (mounted && c == w.current && _private == null && (_board == null || _byApp || _board!.kind == 'work')) _openBoard('editor', doc: doc, byApp: true, list: true);
+    };
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
       if (w.settings.readAloud) _read([m]);
@@ -94,6 +183,8 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void dispose() {
     _life.dispose();
+    _closer?.cancel();
+    w.onWork = null;
     w.removeListener(_follow);
     w.onFinished = null;
     for (final c in [_search, _message]) {
@@ -107,20 +198,18 @@ class _MainScreenState extends State<MainScreen> {
 
   /// Keeps up with new words, unless the user has scrolled up to read.
   void _follow() {
-    if (w.spendingAlert case final amount?) {
-      w.spendingAlert = null;
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) tell(context, T.of(context).spendingAlert('\$$amount'));
-      });
-    }
     if (_open != w.current) {
       _open = w.current;
       _window = null;
       _tableOpen = false;
+      _private = null;
+      _drafts.clear();
       _to = null;
       _stick = true;
     }
-    if (w.current?.messages.isEmpty ?? true) return;
+    if (w.current?.messages.isEmpty ?? true) {
+      if (_private == null) return;
+    }
     if (_scroll.hasClients && !_stick && _scroll.position.maxScrollExtent - _scroll.offset > 160) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (_scroll.hasClients) _scroll.jumpTo(_scroll.position.maxScrollExtent);
@@ -141,9 +230,11 @@ class _MainScreenState extends State<MainScreen> {
     final files = [..._files];
     if (words.trim().isEmpty && files.isEmpty) return;
     final chat = w.current!;
+    final alone = _private;
+    final said = alone == null ? chat.messages : (chat.privates[alone] ?? const <Message>[]);
     final to = chat.seats.any((s) => s.ai == _to) ? _to : null;
     _stick = true;
-    final sending = w.send(words, to: to, files: files);
+    final sending = alone == null ? w.send(words, to: to, files: files) : w.sendPrivate(alone, words, files: files);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
     _message.clear();
     // The keyboard covers half a phone, so it gets out of the way of the answers.
@@ -152,7 +243,7 @@ class _MainScreenState extends State<MainScreen> {
     final sent = await sending;
     if (!mounted || sent) return;
     // Nothing was sent, so give the words back.
-    if (_message.text.isEmpty && !chat.messages.any((m) => m.who == 'user' && m.text == words.trim())) {
+    if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
       _message.text = words;
       setState(() => _files.addAll(files));
     }
@@ -169,7 +260,14 @@ class _MainScreenState extends State<MainScreen> {
       if (!mounted) return;
       final language = Localizations.localeOf(context).toLanguageTag();
       try {
-        final words = await listenOnAndroid(language);
+        // The user's own box grows while the phone listens.
+        speech.speaking.value = 'user';
+        final String? words;
+        try {
+          words = await listenOnAndroid(language);
+        } finally {
+          speech.speaking.value = null;
+        }
         if (words == null || words.isEmpty) return;
         final gap = _message.text.isEmpty || _message.text.endsWith(' ') ? '' : ' ';
         _message.text = '${_message.text}$gap$words';
@@ -183,6 +281,23 @@ class _MainScreenState extends State<MainScreen> {
     await Future<void>.delayed(const Duration(milliseconds: 250));
     if (!openVoiceTyping() && mounted) tell(context, t.useKeyboardMic);
   }
+
+  /// Camera and photos, through the phone's own windows. The app needs no access to the other pictures.
+  Future<void> _picture(ImageSource from) async {
+    final t = T.of(context);
+    try {
+      final found = await ImagePicker().pickImage(source: from, maxWidth: 2048, maxHeight: 2048, imageQuality: 85);
+      if (found == null) return;
+      final file = readFile(found.name.contains('.') ? found.name : '${found.name}.jpg', await found.readAsBytes());
+      if (mounted) setState(() => _files.add(file));
+    } on FileProblem catch (e) {
+      if (mounted) tell(context, e.name == 'too_big' ? t.fileTooBig : t.fileUnknown);
+    } on PlatformException {
+      if (mounted) tell(context, t.fileDamaged);
+    }
+  }
+
+  void _use(Attachment file) => setState(() => _files.add(file));
 
   Future<void> _attach() async {
     final t = T.of(context);
@@ -211,18 +326,60 @@ class _MainScreenState extends State<MainScreen> {
     }
   }
 
-  void _openEditor([Doc? doc, String? insert]) => Navigator.of(context).push(MaterialPageRoute<void>(
-        builder: (_) => EditorScreen(w, doc: doc, insert: insert, toChat: (text) {
-          _message.text = '${_message.text}${_message.text.isEmpty ? '' : '\n'}$text';
-          _messageFocus.requestFocus();
-        }),
-      ));
+  void _openEditor([Doc? doc]) => _openBoard('editor', doc: doc);
 
-  void _toEditor(String text) => _openEditor(null, text);
+  /// Puts an answer with the finished work and opens it there.
+  void _toEditor(String text) => _openBoard('editor', doc: w.keepAnswer(w.current!, text), list: true);
+
+  Widget _boardView(T t) {
+    final b = _board!;
+    final view = switch (b.kind) {
+      'work' => WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onClose: _closeBoard, onFile: _use),
+      'mixer' => MixerTool(onClose: _closeBoard),
+      'audio' => SoundTool(onClose: _closeBoard),
+      'video' => VideoTool(onClose: _closeBoard),
+      _ => EditorScreen(
+          w,
+          key: ValueKey('editor-${b.doc?.id}'),
+          doc: b.doc,
+          onTouch: _byApp ? _touchBoard : null,
+          onClose: _closeBoard,
+          onBack: b.list ? () => _openBoard('work') : null,
+          toChat: (text) {
+            _message.text = '${_message.text}${_message.text.isEmpty ? '' : '\n'}$text';
+            _messageFocus.requestFocus();
+          },
+        ),
+    };
+    return Listener(
+      key: const Key('board'),
+      behavior: HitTestBehavior.translucent,
+      onPointerDown: _byApp ? (_) => _touchBoard() : null,
+      onPointerMove: _byApp ? (_) => _touchBoard() : null,
+      onPointerSignal: _byApp ? (_) => _touchBoard() : null,
+      child: Column(children: [
+        Expanded(child: view),
+        if (_closing)
+          Material(
+            color: warmColor(context),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+              child: Wrap(alignment: WrapAlignment.spaceBetween, crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [
+                Semantics(liveRegion: true, child: Text(t.closingSoon)),
+                Row(mainAxisSize: MainAxisSize.min, children: [
+                  FilledButton(key: const Key('keepOpen'), onPressed: _keepBoard, child: Text(t.keepOpen)),
+                  TextButton(key: const Key('closeNow'), onPressed: _closeBoard, child: Text(t.close)),
+                ]),
+              ]),
+            ),
+          ),
+      ]),
+    );
+  }
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: w,
+        listenable: Listenable.merge([w, speech.speaking]),
         builder: (context, _) {
           final t = T.of(context);
           if (!w.ready) return Scaffold(body: Center(child: Text(t.loading)));
@@ -238,12 +395,19 @@ class _MainScreenState extends State<MainScreen> {
               // Too small to show everything, so one screen shows at a time.
               final one = !wide && (box.maxHeight < 700 || box.maxWidth < 380);
               final table = one && _tableOpen;
+              _wide = wide;
+              final board = _board != null;
+              final boardWidth = ((box.maxWidth - 281) * .46).clamp(380.0, 760.0);
               return PopScope(
                 // The phone's own Back button closes the open screen before it leaves the app.
-                canPop: !(one && (_tableOpen || _window != null)),
+                canPop: !((board && !wide) || _private != null || (one && (_tableOpen || _window != null))),
                 onPopInvokedWithResult: (left, _) {
                   if (left) return;
-                  if (_tableOpen) {
+                  if (_board != null && !wide) {
+                    _closeBoard();
+                  } else if (_private != null) {
+                    _openPrivate(null);
+                  } else if (_tableOpen) {
                     _showTable(false);
                   } else if (_window case final ai?) {
                     _tapWindow(ai);
@@ -260,7 +424,7 @@ class _MainScreenState extends State<MainScreen> {
                 },
                 child: Scaffold(
                   key: _frame,
-                  appBar: wide || left < 260 ? null : _bar(t, one, tight && box.maxWidth >= 560),
+                  appBar: wide || left < 260 ? null : _bar(t, one, tight && box.maxWidth >= 560, box.maxWidth),
                   drawer: wide ? null : Drawer(child: SafeArea(child: _left(context, t, drawer: true))),
                   body: SafeArea(top: wide || left < 260, bottom: false, child: Column(children: [
                     if (w.practice && !tight)
@@ -286,7 +450,16 @@ class _MainScreenState extends State<MainScreen> {
                           SizedBox(width: 280, child: Material(color: Theme.of(context).colorScheme.surface, child: _left(context, t))),
                           const VerticalDivider(width: 1),
                         ],
-                        Expanded(child: table ? _tableScreen(context, t, box.biggest) : _middle(context, t, wide, left, one)),
+                        if (wide || !board)
+                          Expanded(
+                            child: table
+                                ? _tableScreen(context, t, box.biggest)
+                                : _private != null
+                                    ? _privateScreen(context, t, _private!, left)
+                                    : _middle(context, t, wide, left, one, wide ? box.maxWidth - 281 - (board ? boardWidth + 1 : 0) : box.maxWidth),
+                          ),
+                        if (board && wide) ...[const VerticalDivider(width: 1), SizedBox(width: boardWidth, child: _boardView(t))],
+                        if (board && !wide) Expanded(child: _boardView(t)),
                       ]),
                     ),
                   ])),
@@ -304,9 +477,16 @@ class _MainScreenState extends State<MainScreen> {
       ]);
 
   /// Only on small screens. Everything is in the menu on the left.
-  PreferredSizeWidget _bar(T t, bool one, bool sideways) => AppBar(
+  Widget _account(T t) => IconButton(key: const Key('account'), tooltip: t.accountTitle, icon: const Icon(Icons.account_circle_outlined), onPressed: widget.onAccount);
+
+  PreferredSizeWidget _bar(T t, bool one, bool sideways, double width) => AppBar(
         backgroundColor: Theme.of(context).colorScheme.surface,
-        leading: IconButton(tooltip: t.yourChats, icon: const Icon(Icons.menu), onPressed: () => _frame.currentState?.openDrawer()),
+        // On the narrowest phones the account is at the top of the menu, so the name keeps its room.
+        leadingWidth: width >= 400 ? 96 : null,
+        leading: Row(children: [
+          if (width >= 400) _account(t),
+          IconButton(tooltip: t.yourChats, icon: const Icon(Icons.menu), onPressed: () => _frame.currentState?.openDrawer()),
+        ]),
         titleSpacing: 0,
         title: _name,
         actions: [
@@ -314,6 +494,7 @@ class _MainScreenState extends State<MainScreen> {
           if (one && sideways) ...[
             IconButton(tooltip: t.discussion, icon: const Icon(Icons.tune), onPressed: _options),
             IconButton(tooltip: t.sharedPlan, icon: const Icon(Icons.checklist), onPressed: () => showPlan(context, w)),
+            _workButton(t),
           ],
           if (one)
             IconButton(
@@ -324,9 +505,16 @@ class _MainScreenState extends State<MainScreen> {
               selectedIcon: const Icon(Icons.groups),
               onPressed: () => _showTable(!_tableOpen),
             ),
-          _faces(),
+          ConstrainedBox(constraints: BoxConstraints(maxWidth: width * .36), child: SingleChildScrollView(scrollDirection: Axis.horizontal, child: _faces())),
           const SizedBox(width: 8),
         ],
+      );
+
+  Widget _workButton(T t) => IconButton(
+        key: const Key('work'),
+        tooltip: t.finishedWork,
+        icon: Badge(isLabelVisible: w.finished.isNotEmpty, label: Text('${w.finished.length}'), child: const Icon(Icons.inventory_2_outlined)),
+        onPressed: () => _board?.kind == 'work' ? _closeBoard() : _openBoard('work'),
       );
 
   /// A small face for each AI at the table, on its own color. Tapping one opens that AI's conversation.
@@ -364,6 +552,7 @@ class _MainScreenState extends State<MainScreen> {
               shown: _shown,
               left: _left24(t),
               onTap: _tapWindow,
+              speaking: speech.speaking.value,
               onYou: () {
                 _showTable(false);
                 WidgetsBinding.instance.addPostFrameCallback((_) => _messageFocus.requestFocus());
@@ -376,6 +565,10 @@ class _MainScreenState extends State<MainScreen> {
 
   bool _more = false;
   bool _table = true;
+  bool _extras = false;
+
+  /// The AIs whose buttons are showing.
+  final _unfolded = <String>{};
 
   Widget _left(BuildContext context, T t, {bool drawer = false}) {
     final c = w.current!;
@@ -416,11 +609,24 @@ class _MainScreenState extends State<MainScreen> {
       Expanded(
         child: ListView(children: [
           Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            if (!drawer) Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 6), child: Align(alignment: AlignmentDirectional.centerStart, child: _name)),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(4, 8, 14, 0),
+              child: Row(children: [_account(t), const SizedBox(width: 4), if (!drawer) Expanded(child: Align(alignment: AlignmentDirectional.centerStart, child: _name))]),
+            ),
             item(Icons.add, t.newChat, w.busy ? null : w.newChat, key: 'newChat'),
             item(Icons.visibility_off_outlined, t.temporaryChat, w.busy ? null : () => w.newChat(temporary: true)),
             item(Icons.folder_outlined, t.projects, () => showProjects(home, w, openDoc: _openEditor)),
-            item(Icons.edit_outlined, t.writingEditor, _openEditor),
+            item(Icons.inventory_2_outlined, t.finishedWork, () => _openBoard('work'), key: 'workMenu'),
+            fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15)), _extras, () => _extras = !_extras),
+            if (_extras)
+              for (final (section, tools) in [
+                (t.business, [(Icons.edit_outlined, t.writingEditor, 'editor'), (Icons.tune, t.mixer, 'mixer')]),
+                (t.audio, [(Icons.graphic_eq, t.audioEditor, 'audio')]),
+                (t.visual, [(Icons.movie_outlined, t.videoEditor, 'video')]),
+              ]) ...[
+                Padding(padding: const EdgeInsetsDirectional.only(start: 28, top: 6), child: Text(section, style: soft(context)?.copyWith(fontWeight: FontWeight.bold))),
+                for (final (icon, words, kind) in tools) item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),
+              ],
             fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15)), _more, () => _more = !_more),
             if (_more) ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
@@ -431,13 +637,33 @@ class _MainScreenState extends State<MainScreen> {
               item(Icons.help_outline, t.help, () => showHelp(home), key: 'help', indent: 14),
             ],
             const Divider(height: 12),
-            fold('table', Icons.groups_outlined, Text('${t.roundTable} · ${c.seats.length} / 3', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),
+            fold('table', Icons.groups_outlined, Text('${t.roundTable} · ${c.seats.length} / ${w.seatLimit}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),
             if (_table)
               Padding(
                 padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),
                 child: Gap(space: 8, [
                   _person(context, t),
-                  for (final seat in c.seats) _seat(context, t, c, seat),
+                  for (final seat in c.seats) _seat(context, t, c, seat, leave),
+                  // An AI that left keeps its private conversation.
+                  for (final ai in c.privates.keys.where((a) => c.privates[a]!.isNotEmpty && !c.seats.any((s) => s.ai == a)))
+                    OutlinedButton.icon(
+                      onPressed: () {
+                        leave();
+                        _openPrivate(ai);
+                      },
+                      icon: const Icon(Icons.lock_outline, size: 18),
+                      label: Text(t.privateWith(aiById(ai).name), textAlign: TextAlign.center),
+                    ),
+                  FilledButton.tonal(
+                      key: const Key('teamJobMenu'),
+                      onPressed: w.busy || (c.team?.going ?? false)
+                          ? null
+                          : () {
+                              leave();
+                              _openPrivate(null);
+                              w.startTeam();
+                            },
+                      child: Text(t.teamJob, textAlign: TextAlign.center)),
                   OutlinedButton(
                       key: const Key('chooseAis'),
                       onPressed: w.busy
@@ -495,57 +721,65 @@ class _MainScreenState extends State<MainScreen> {
         child: Text('${t.you} · ${t.host}', style: const TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
       );
 
-  Widget _seat(BuildContext context, T t, Chat c, Seat seat) {
+  /// Tapping an AI's name shows its four buttons, its bots, and what else can be changed about it.
+  Widget _seat(BuildContext context, T t, Chat c, Seat seat, VoidCallback leave) {
     final fill = aiColor(seat.ai, w.settings.colors);
     final ink = onColor(fill);
     final name = aiById(seat.ai).name;
-    return Gap(space: 6, [
-      Container(
-        padding: const EdgeInsetsDirectional.only(end: 2),
-        decoration: _box(context, fill),
-        child: inked(
-          context,
-          ink,
-          Row(children: [
-            IconButton(
-              key: Key('color-${seat.ai}'),
-              tooltip: t.color,
-              icon: Icon(Icons.palette_outlined, color: ink),
-              onPressed: () => showColors(this.context, w, seat.ai),
-            ),
-            // The button moves under the name when a language needs more room.
-            Expanded(
+    final open = _unfolded.contains(seat.ai);
+    return Material(
+      color: fill,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: BorderSide(color: Theme.of(context).colorScheme.outlineVariant)),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          Expanded(
+            child: InkWell(
+              key: Key('seat-${seat.ai}'),
+              onTap: () => setState(() => open ? _unfolded.remove(seat.ai) : _unfolded.add(seat.ai)),
               child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                child: Wrap(alignment: WrapAlignment.spaceBetween, crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [
-                  Text(name, style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
-                  if (seat.ai == c.lead)
-                    Text(t.lead, style: TextStyle(color: ink))
-                  else
-                    TextButton(key: Key('lead-${seat.ai}'), onPressed: w.busy ? null : () => w.setLead(c, seat.ai), child: Text(t.makeLead)),
+                padding: const EdgeInsets.fromLTRB(12, 12, 4, 12),
+                child: Row(children: [
+                  Icon(open ? Icons.expand_less : Icons.expand_more, color: ink, size: 20),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text('$name${seat.ai == c.lead ? ' · ${t.lead}' : ''}', style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                  ),
                 ]),
               ),
             ),
-            if (c.seats.length > 1)
-              IconButton(
-                key: Key('remove-${seat.ai}'),
-                tooltip: '${t.remove} $name',
-                icon: Icon(Icons.close, color: ink),
-                onPressed: w.busy ? null : () => w.toggleAi(c, seat.ai),
-              ),
-          ]),
-        ),
-      ),
-      TextFormField(
-        key: ValueKey('job-${c.id}-${seat.ai}'),
-        initialValue: seat.job,
-        decoration: InputDecoration(labelText: t.worksOn, isDense: true),
-        onChanged: (v) {
-          seat.job = v;
-          w.changed();
-        },
-      ),
-    ]);
+          ),
+          if (c.seats.length > 1)
+            IconButton(
+              key: Key('remove-${seat.ai}'),
+              tooltip: '${t.remove} $name',
+              icon: Icon(Icons.close, color: ink),
+              onPressed: w.busy ? null : () => w.toggleAi(c, seat.ai),
+            ),
+        ]),
+        if (open)
+          Material(
+            color: Theme.of(context).colorScheme.surface,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(6, 6, 6, 8),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                AiButtons(w, seat.ai, onPrivate: () {
+                  leave();
+                  _openPrivate(seat.ai);
+                }),
+                if (seat.job.trim().isNotEmpty) Padding(padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4), child: Text(seat.job.trim(), maxLines: 3, overflow: TextOverflow.ellipsis, style: soft(context))),
+                BotList(w, seat.ai),
+                const Divider(height: 12),
+                Wrap(children: [
+                  if (seat.ai != c.lead) TextButton(key: Key('lead-${seat.ai}'), onPressed: w.busy ? null : () => w.setLead(c, seat.ai), child: Text(t.makeLead)),
+                  TextButton(key: Key('replace-${seat.ai}'), onPressed: w.busy ? null : () => showReplace(this.context, w, seat.ai), child: Text(t.replace)),
+                  TextButton(key: Key('color-${seat.ai}'), onPressed: () => showColors(this.context, w, seat.ai), child: Text(t.color)),
+                ]),
+              ]),
+            ),
+          ),
+      ]),
+    );
   }
 
   Widget _chatMenu(BuildContext context, T t, Chat c) => PopupMenuButton<String>(
@@ -593,7 +827,60 @@ class _MainScreenState extends State<MainScreen> {
 
   // --- Middle: the conversation ---
 
-  Widget _middle(BuildContext context, T t, bool wide, double left, bool one) {
+  /// A screen for the user and one AI. The other AIs never receive what is said here.
+  Widget _privateScreen(BuildContext context, T t, String ai, double left) {
+    final c = w.current!;
+    final fill = aiColor(ai, w.settings.colors);
+    final ink = onColor(fill);
+    final name = aiById(ai).name;
+    final tight = left < 420;
+    final said = c.privates[ai] ?? const <Message>[];
+    return Column(key: const Key('privateScreen'), children: [
+      Material(
+        color: fill,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 8, 4, 4),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Row(children: [
+              Icon(Icons.lock, color: ink, size: 20),
+              const SizedBox(width: 8),
+              Expanded(child: Text(t.privateWith(name), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: 17))),
+              if (tight) IconButton(tooltip: t.closePrivate, icon: Icon(Icons.lock_open, color: ink), onPressed: w.busy ? null : () => _openPrivate(null)),
+            ]),
+            if (!tight) AiButtons(w, ai, private: true, ink: ink, onPrivate: () => _openPrivate(null)),
+          ]),
+        ),
+      ),
+      Expanded(
+        child: ListView(
+          key: PageStorageKey('private-$ai'),
+          controller: _scroll,
+          padding: const EdgeInsets.all(16),
+          children: [
+            Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 820),
+                child: Gap(space: 14, [
+                  Note(t.privateNote(name), icon: Icons.lock_outline),
+                  Card.outlined(margin: EdgeInsets.zero, child: Padding(padding: const EdgeInsets.all(8), child: BotList(w, ai, open: true, giveJobs: true))),
+                  for (final m in said) _bubble(context, t, c, m, alone: true),
+                  if (w.live case final m? when w.alone == ai && m.text.isNotEmpty) _bubble(context, t, c, m, done: false, alone: true),
+                  if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
+                  if (w.blockedBy case final why?) _blocked(context, t, why),
+                  if (c.crisis) CrisisCard(w.country),
+                ]),
+              ),
+            ),
+          ],
+        ),
+      ),
+      Material(color: Theme.of(context).colorScheme.surface, child: SafeArea(top: false, child: Padding(padding: EdgeInsets.all(tight ? 6 : 12), child: _composer(context, t, c, tight)))),
+    ]);
+  }
+
+  Widget _middle(BuildContext context, T t, bool wide, double left, bool one, double width) {
+    // Beside an open board there may be less room than the screen has.
+    final roomy = wide && width >= 640;
     final tight = left < 420;
     // On a small phone the ad scrolls with the chat, so the chat keeps its room.
     final small = left < 820;
@@ -614,7 +901,12 @@ class _MainScreenState extends State<MainScreen> {
           ),
           IconButton(key: const Key('options'), tooltip: t.discussion, icon: const Icon(Icons.tune), onPressed: _options),
           const SizedBox(width: 4),
-          Badge(
+          if (width < 480) IconButton(
+            key: const Key('plan'),
+            tooltip: t.sharedPlan,
+            icon: Badge(isLabelVisible: waiting > 0, label: Text('$waiting'), child: const Icon(Icons.checklist)),
+            onPressed: () => showPlan(context, w),
+          ) else Badge(
             isLabelVisible: waiting > 0,
             label: Text('$waiting'),
             child: ConstrainedBox(
@@ -623,7 +915,8 @@ class _MainScreenState extends State<MainScreen> {
                   key: const Key('plan'), onPressed: () => showPlan(context, w), child: Text(t.sharedPlan, textAlign: TextAlign.center)),
             ),
           ),
-          if (wide) ...[const SizedBox(width: 12), _faces()],
+          _workButton(t),
+          if (roomy) ...[const SizedBox(width: 12), _faces()],
         ]),
       ),
       // With a keyboard open, or a crisis line on a small screen, the room goes to the chat.
@@ -631,10 +924,10 @@ class _MainScreenState extends State<MainScreen> {
       if (!one && !tight && !(c.crisis && small))
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus,
-              seating: wide && left >= 640 ? Seating.table : Seating.row),
+          child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus, speaking: speech.speaking.value,
+              seating: roomy && left >= 640 ? Seating.table : Seating.row),
         ),
-      if (window != null) _windowTop(context, t, c, window),
+      if (window != null) _windowTop(context, t, c, window, room: !tight),
       Expanded(
         child: SelectionContainer.disabled(
           child: NotificationListener<ScrollUpdateNotification>(
@@ -662,8 +955,9 @@ class _MainScreenState extends State<MainScreen> {
                       Card.outlined(child: Padding(padding: const EdgeInsets.all(16), child: AiPicker(w))),
                     ],
                     for (final m in c.messages.where(here)) _bubble(context, t, c, m),
-                    if (w.live case final m? when m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
-                    if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
+                    if (w.live case final m? when w.alone == null && m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
+                    if (w.busy && w.alone == null) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
+                    if (window == null && c.team != null && !c.team!.asking && c.team!.step != 'ready') TeamCard(w, c),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     // With a phone's keyboard open there is no room below, so the help line moves into the chat.
                     if (c.crisis && tight) CrisisCard(w.country),
@@ -693,7 +987,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   /// The top of an open window. Tapping it closes the window again.
-  Widget _windowTop(BuildContext context, T t, Chat c, String ai) {
+  Widget _windowTop(BuildContext context, T t, Chat c, String ai, {required bool room}) {
     final fill = aiColor(ai, w.settings.colors);
     final color = onColor(fill);
     return Padding(
@@ -707,7 +1001,8 @@ class _MainScreenState extends State<MainScreen> {
           onTap: () => _tapWindow(ai),
           child: Padding(
             padding: const EdgeInsetsDirectional.only(start: 12, end: 4),
-            child: Row(children: [
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Row(children: [
               SeatMark(aiById(ai).name, color, size: 28),
               const SizedBox(width: 10),
               Expanded(
@@ -715,6 +1010,8 @@ class _MainScreenState extends State<MainScreen> {
                     maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 16)),
               ),
               IconButton(key: const Key('closeWindow'), tooltip: t.close, icon: Icon(Icons.close_fullscreen, color: color), onPressed: () => _tapWindow(ai)),
+            ]),
+            if (room) AiButtons(w, ai, ink: color, onPrivate: () => _openPrivate(ai)),
             ]),
           ),
         ),
@@ -726,15 +1023,25 @@ class _MainScreenState extends State<MainScreen> {
         'watchdog' => t.watchdog,
         'combined' => t.combined,
         'review' => t.codeReview,
+        'dispatcher' => t.dispatcherShort,
+        'filter' => '${t.filter} · ${m.name}',
         _ => m.name,
       };
 
-  Widget _bubble(BuildContext context, T t, Chat c, Message m, {bool done = true}) {
+  Widget _bubble(BuildContext context, T t, Chat c, Message m, {bool done = true, bool alone = false}) {
     final colors = Theme.of(context).colorScheme;
+    final when = whenWords(context, m.time);
+    Future<void> share() async {
+      if (!await confirm(this.context, t.shareQuestion, t.share)) return;
+      w.share(c, m);
+      if (mounted) tell(this.context, t.shared);
+    }
+
     if (m.who == 'notice') {
       return switch (m.problem) {
         'joined' => Text(t.joinedTable(m.name), textAlign: TextAlign.center, style: soft(context)),
         'left' => Text(t.leftTable(m.name), textAlign: TextAlign.center, style: soft(context)),
+        'partial' => Text(t.partial(m.name), textAlign: TextAlign.center, style: soft(context)),
         _ => Note(t.switched(m.name, m.text), icon: Icons.swap_horiz),
       };
     }
@@ -746,21 +1053,32 @@ class _MainScreenState extends State<MainScreen> {
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20), border: Border.all(color: colors.outlineVariant)),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(t.you, style: const TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: 16)),
+            Wrap(spacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+              Text(t.you, style: const TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: 16)),
+              if (when.isNotEmpty) Text(when, style: const TextStyle(color: Colors.black87, fontSize: 12)),
+            ]),
             const SizedBox(height: 4),
             if (m.text.isNotEmpty) SelectableText(_shown(m.text), style: const TextStyle(color: Colors.black, height: 1.45)),
             for (final f in m.files) Text('📎 ${f.name}', style: const TextStyle(color: Colors.black)),
+            if (alone) TextButton(onPressed: share, style: TextButton.styleFrom(foregroundColor: Colors.black), child: Text(t.share)),
           ]),
         ),
       );
     }
     // The watchdog, the combined answer and the code review speak for the whole team, so they have no color of their own.
-    final own = !const {'watchdog', 'combined', 'review'}.contains(m.who);
+    final own = !const {'watchdog', 'combined', 'review', 'dispatcher', 'filter'}.contains(m.who);
+    if (m.who == 'dispatcher') {
+      final doc = m.problem == 'ready' ? w.docs.where((d) => d.id == m.text).firstOrNull : null;
+      return Note('${t.dispatcherShort}\n${dispatcherWords(t, w, m)}',
+          icon: m.problem == 'ready' ? Icons.inventory_2_outlined : Icons.assignment_ind_outlined,
+          color: colors.surface,
+          action: doc == null ? null : FilledButton(key: Key('openWork-${doc.id}'), onPressed: () => _openBoard('editor', doc: doc, list: true), child: Text(t.open)));
+    }
     final fill = messageColor(m);
     final color = own ? onColor(fill) : colors.primary;
     return Container(
       decoration: BoxDecoration(
-        color: own ? fill : m.who == 'watchdog' ? warmColor(context) : colors.surface,
+        color: own ? fill : const {'watchdog', 'filter'}.contains(m.who) ? warmColor(context) : colors.surface,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(color: colors.outlineVariant),
       ),
@@ -772,13 +1090,16 @@ class _MainScreenState extends State<MainScreen> {
             child: Padding(
               padding: const EdgeInsets.fromLTRB(14, 10, 12, 10),
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Text(
-                  '${_title(t, m)}${m.who == c.lead ? ' · ${t.lead}' : ''}',
-                  style: TextStyle(fontWeight: FontWeight.bold, color: color, fontSize: 16),
-                ),
+                Wrap(spacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                  Text(
+                    '${_title(t, m)}${m.who == c.lead && !alone ? ' · ${t.lead}' : ''}',
+                    style: TextStyle(fontWeight: FontWeight.bold, color: color, fontSize: 16),
+                  ),
+                  if (when.isNotEmpty) Text(when, style: TextStyle(color: own ? color : colors.onSurfaceVariant, fontSize: 12)),
+                ]),
                 const SizedBox(height: 4),
                 if (m.problem case final p?) ...[
-                  Text(problemWords(t, p, m.name), style: own ? TextStyle(color: color) : null),
+                  Text(p == 'clear' ? t.filterClear : problemWords(t, p, m.name), style: own ? TextStyle(color: color) : null),
                   if (p == 'limit' && !w.hasKey(m.who) && !aiById(m.who).own)
                     Align(
                       alignment: AlignmentDirectional.centerStart,
@@ -801,7 +1122,8 @@ class _MainScreenState extends State<MainScreen> {
                     if (speech.works) TextButton(onPressed: () => _read([m]), child: Text(t.listen)),
                     TextButton(onPressed: () => _toEditor(m.text), child: Text(t.toEditor)),
                     CopyButton(m.text),
-                    if (m.text.contains('```') && m.who != 'review')
+                    if (alone) TextButton(onPressed: share, child: Text(t.share)),
+                    if (m.text.contains('```') && m.who != 'review' && !alone)
                       TextButton(onPressed: w.busy ? null : () => w.reviewCode(m), child: Text(t.reviewCode)),
                   ])),
               ]),
@@ -862,7 +1184,29 @@ class _MainScreenState extends State<MainScreen> {
             border: tight ? null : Border.all(color: Theme.of(context).colorScheme.outline),
           ),
           child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-          IconButton(tooltip: t.addFileLimit, color: Colors.black, disabledColor: Colors.black38, icon: const Icon(Icons.add_circle_outline, size: 28), onPressed: w.busy ? null : _attach),
+          PopupMenuButton<String>(
+            key: const Key('plus'),
+            tooltip: t.addToMessage,
+            enabled: !w.busy,
+            iconColor: Colors.black,
+            icon: const Icon(Icons.add_circle_outline, size: 28),
+            onSelected: (v) => switch (v) {
+              'camera' => _picture(ImageSource.camera),
+              'photos' => _picture(ImageSource.gallery),
+              'sources' => showSources(context, w, _use),
+              _ => _attach(),
+            },
+            itemBuilder: (_) => [
+              // A computer has no camera window of its own to open.
+              for (final (value, icon, words) in [
+                if (onPhone) ('camera', Icons.photo_camera_outlined, t.camera),
+                ('photos', Icons.photo_library_outlined, t.photos),
+                ('files', Icons.attach_file, t.files),
+                ('sources', Icons.folder_open, t.sources),
+              ])
+                PopupMenuItem(value: value, child: Row(children: [Icon(icon), const SizedBox(width: 12), Flexible(child: Text(words))])),
+            ],
+          ),
           Expanded(
             child: CallbackShortcuts(
               bindings: {
@@ -890,15 +1234,16 @@ class _MainScreenState extends State<MainScreen> {
           ),
           // Linux has no voice typing of its own to open.
           if (!Platform.isLinux) IconButton(tooltip: t.speak, color: Colors.black, icon: const Icon(Icons.mic_none), onPressed: _mic),
-          if (w.busy)
-            IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: w.stop)
-          else
+          if (w.busy || w.teamGoing)
+            IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: w.stop),
+          // While a team works in the background, the user can keep talking.
+          if (!w.busy)
             IconButton.filled(key: const Key('send'), tooltip: t.send, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.arrow_upward), onPressed: _send),
         ]),
         ),
         const SizedBox(height: 6),
         Wrap(spacing: 14, crossAxisAlignment: WrapCrossAlignment.center, children: [
-          DropdownButton<String?>(
+          if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)) else DropdownButton<String?>(
             value: c.seats.any((s) => s.ai == _to) ? _to : null,
             items: [
               // Kept narrow enough for a small phone in every language.
@@ -913,7 +1258,24 @@ class _MainScreenState extends State<MainScreen> {
           ),
           // On a small phone this is under the conversation controls.
           if (MediaQuery.sizeOf(context).height >= 600) Text(_left24(t), style: soft(context)),
-          if (c.cost > 0) Text(t.chatCost('\$${c.cost.toStringAsFixed(3)}'), style: soft(context)),
+          if (!tight && _private == null)
+            ActionChip(
+              key: const Key('teamJob'),
+              avatar: const Icon(Icons.groups_2_outlined, size: 18),
+              label: Text(t.teamJob),
+              onPressed: w.busy || (c.team?.going ?? false) || (c.team?.asking ?? false) ? null : w.startTeam,
+            ),
+          if (!tight && speech.works)
+            IconButton(
+              key: const Key('speaker'),
+              tooltip: w.settings.readAloud ? t.answersAloud : t.answersSilent,
+              icon: Icon(w.settings.readAloud ? Icons.volume_up : Icons.volume_off),
+              onPressed: () {
+                w.settings.readAloud = !w.settings.readAloud;
+                if (!w.settings.readAloud) speech.stop();
+                w.changed();
+              },
+            ),
         ]),
       ]);
 
@@ -946,6 +1308,31 @@ class _MainScreenState extends State<MainScreen> {
         value: c.web,
         onChanged: (v) {
           c.web = v;
+          w.changed();
+        },
+      ),
+      const Divider(),
+      DropdownButtonFormField<String>(
+        isExpanded: true,
+        decoration: InputDecoration(labelText: t.dispatcher, helperText: t.dispatcherNote, helperMaxLines: 4),
+        initialValue: w.canRunBots(s.dispatcher) ? s.dispatcher : '',
+        items: [
+          DropdownMenuItem(value: '', child: Text(t.automatic, overflow: TextOverflow.ellipsis)),
+          for (final a in allAis)
+            if (w.canRunBots(a.id)) DropdownMenuItem(value: a.id, child: Text(a.name, overflow: TextOverflow.ellipsis)),
+        ],
+        onChanged: (v) {
+          s.dispatcher = v!;
+          w.changed();
+        },
+      ),
+      DropdownButtonFormField<int>(
+        isExpanded: true,
+        decoration: InputDecoration(labelText: t.botRounds),
+        initialValue: s.botRounds,
+        items: [for (final n in [0, 1, 2, 3]) DropdownMenuItem(value: n, child: Text('$n'))],
+        onChanged: (v) {
+          s.botRounds = v!;
           w.changed();
         },
       ),

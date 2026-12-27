@@ -12,11 +12,20 @@ import 'workspace.dart';
 
 /// One simple word editor, shared by every chat. It works without internet.
 class EditorScreen extends StatefulWidget {
-  const EditorScreen(this.w, {super.key, this.doc, this.insert, required this.toChat});
+  const EditorScreen(this.w, {super.key, this.doc, this.insert, required this.toChat, required this.onClose, this.onBack, this.onTouch});
   final Workspace w;
   final Doc? doc;
   final String? insert;
   final ValueChanged<String> toChat;
+
+  /// Takes the editor off the board.
+  final VoidCallback onClose;
+
+  /// Back to the list of finished work, when it was opened from there.
+  final VoidCallback? onBack;
+
+  /// Called for every change, so the window does not close while the user writes.
+  final VoidCallback? onTouch;
   @override
   State<EditorScreen> createState() => _EditorScreenState();
 }
@@ -33,10 +42,13 @@ class _EditorScreenState extends State<EditorScreen> {
   @override
   void initState() {
     super.initState();
-    if (w.docs.isEmpty) {
-      w.docs.add(Doc(title: '', content: [{'insert': '\n'}]));
+    // The user's own newest document, not one a team finished.
+    var own = widget.doc ?? w.docs.where((d) => d.chat == null).firstOrNull;
+    if (own == null) {
+      own = Doc(title: '', content: [{'insert': '\n'}]);
+      w.docs.insert(0, own);
     }
-    _open(widget.doc ?? w.docs.first);
+    _open(own);
     if (widget.insert case final words?) {
       final end = _text.document.length - 1;
       _text.replaceText(end, 0, '${end > 0 ? '\n' : ''}$words', null);
@@ -57,6 +69,7 @@ class _EditorScreenState extends State<EditorScreen> {
   }
 
   void _save() {
+    widget.onTouch?.call();
     _doc.content = _text.document.toDelta().toJson();
     w.changed();
   }
@@ -108,10 +121,14 @@ class _EditorScreenState extends State<EditorScreen> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final wide = MediaQuery.sizeOf(context).width >= 1000;
     final help = _help(context, t);
+    return LayoutBuilder(builder: (context, box) {
+    final wide = box.maxWidth >= 900;
     return Scaffold(
+      key: const Key('editor'),
       appBar: AppBar(
+        automaticallyImplyLeading: false,
+        leading: widget.onBack == null ? null : IconButton(key: const Key('backToWork'), tooltip: t.finishedWork, icon: const Icon(Icons.arrow_back), onPressed: widget.onBack),
         backgroundColor: Theme.of(context).colorScheme.surface,
         title: InkWell(
           onTap: () async {
@@ -136,7 +153,7 @@ class _EditorScreenState extends State<EditorScreen> {
                 case 'chat':
                   final words = _text.document.toPlainText().trim();
                   widget.toChat(words);
-                  Navigator.pop(context);
+                  widget.onClose();
                 case 'word' || 'pdf':
                   await exportBlocks(context, _title, blocksFromDoc(_text.document.toDelta().toJson(), font: w.settings.editorFont), pdf: v == 'pdf');
                 case 'delete':
@@ -167,6 +184,7 @@ class _EditorScreenState extends State<EditorScreen> {
                 CheckedPopupMenuItem(value: d.id, checked: d == _doc, child: Text(d.title.isEmpty ? t.untitled : d.title)),
             ],
           ),
+          IconButton(key: const Key('closeEditor'), tooltip: t.close, icon: const Icon(Icons.close), onPressed: widget.onClose),
         ],
       ),
       body: SafeArea(
@@ -231,6 +249,7 @@ class _EditorScreenState extends State<EditorScreen> {
         ]),
       ),
     );
+    });
   }
 
   Widget? _help(BuildContext context, T t) {

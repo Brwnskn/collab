@@ -35,7 +35,7 @@ void main() {
     again.dispose();
 
     // A person in crisis sees the help line, also on a small screen.
-    await tester.tap(find.byTooltip('Back'));
+    await press(tester, find.byKey(const Key('closeEditor')));
     await tester.pump(const Duration(seconds: 1));
     await say(tester, 'test crisis');
     await waitFor(tester, find.textContaining('988'));

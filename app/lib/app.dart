@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' show DateFormat;
 
+import 'agreements.dart';
 import 'api.dart';
 import 'device.dart';
 import 'help.dart';
@@ -59,8 +60,9 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
   late bool _opened = widget.opening == Duration.zero;
 
   /// Changes only when the setup opens or closes, so the whole app is not drawn again for every word of a chat.
-  late final _setUp = ValueNotifier(widget.workspace.mustSetUp);
-  void _look() => _setUp.value = widget.workspace.mustSetUp;
+  late final _setUp = ValueNotifier(_step);
+  void _look() => _setUp.value = _step;
+  int get _step => widget.workspace.mustAgree(agreementVersion) ? 2 : widget.workspace.mustSetUp ? 1 : 0;
 
   @override
   void initState() {
@@ -106,6 +108,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                 )
               : _locked
               ? LockPage(widget.lock!)
+              : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion)
+              ? AgreementPage(w: widget.workspace, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp
               ? SetupPage(session: session, w: widget.workspace, logo: const _Logo())
               : session.step == s.Step.account

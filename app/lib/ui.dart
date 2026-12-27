@@ -168,6 +168,8 @@ String goodWord(T t, Good g) => switch (g) {
 
 String problemWords(T t, String name, String ai) => switch (name) {
       'bad_key' => t.problemKey(ai),
+      'bad_address' => t.problemAddress,
+      'needs_key' => t.keyBotsNone(ai),
       'limit' => t.problemLimit(ai),
       'declined' => t.problemDeclined(ai),
       'removed' => t.problemRemoved,

@@ -51,11 +51,13 @@ class Message {
     this.text = '',
     this.problem,
     this.color,
+    DateTime? time,
     List<Source>? sources,
     List<Proposal>? proposals,
     List<Attachment>? files,
     String? id,
   })  : id = id ?? newId(),
+        time = time ?? DateTime.now(),
         sources = sources ?? [],
         proposals = proposals ?? [],
         files = files ?? [];
@@ -66,13 +68,15 @@ class Message {
         text: j['text'],
         problem: j['problem'],
         color: j['color'],
+        // Messages from before times were kept have none.
+        time: DateTime.fromMillisecondsSinceEpoch(j['time'] ?? 0),
         sources: _list(j['sources'], Source.fromJson),
         proposals: _list(j['proposals'], Proposal.fromJson),
         files: _list(j['files'], Attachment.fromJson),
       );
   final String id;
 
-  /// 'user', an AI's id, or one of: watchdog, combined, review, notice.
+  /// 'user', an AI's id, or one of: watchdog, combined, review, notice, dispatcher, filter.
   final String who;
   final String name;
   String text;
@@ -82,10 +86,13 @@ class Message {
 
   /// The AI's color when it wrote this, by its place in the palette.
   final int? color;
+
+  /// When it was written. The year 1970 means it is not known.
+  final DateTime time;
   List<Source> sources;
   List<Proposal> proposals;
   List<Attachment> files;
-  bool get isAi => !const {'user', 'notice'}.contains(who);
+  bool get isAi => !const {'user', 'notice', 'dispatcher'}.contains(who);
   Json toJson() => {
         'id': id,
         'who': who,
@@ -93,6 +100,7 @@ class Message {
         'text': text,
         'problem': problem,
         if (color != null) 'color': color,
+        'time': time.millisecondsSinceEpoch,
         'sources': [for (final s in sources) s.toJson()],
         'proposals': [for (final p in proposals) p.toJson()],
         'files': [for (final f in files) f.toJson()],
@@ -101,11 +109,122 @@ class Message {
 
 /// One AI's place in a chat, and the work the user gave it.
 class Seat {
-  Seat(this.ai, {this.job = ''});
-  factory Seat.fromJson(Json j) => Seat(j['ai'], job: j['job'] ?? '');
+  Seat(this.ai, {this.job = '', this.cutTold = false});
+  factory Seat.fromJson(Json j) => Seat(j['ai'], job: j['job'] ?? '', cutTold: j['cutTold'] ?? false);
   final String ai;
+
+  /// What the user told this AI to do in this chat.
   String job;
-  Json toJson() => {'ai': ai, 'job': job};
+
+  /// True once the user was told that this AI did not get the whole conversation.
+  bool cutTold;
+  Json toJson() => {'ai': ai, 'job': job, 'cutTold': cutTold};
+}
+
+/// A helper the user made. It works behind the AI that manages it, in every chat.
+class Bot {
+  Bot({required this.name, required this.job, required this.ai, required this.manager, this.model = '', String? id}) : id = id ?? newId();
+  factory Bot.fromJson(Json j) => Bot(id: j['id'], name: j['name'], job: j['job'], ai: j['ai'], manager: j['manager'], model: j['model'] ?? '');
+  final String id;
+  String name;
+  String job;
+
+  /// The AI that runs it. It is always one the user has a key for.
+  String ai;
+
+  /// Which of that AI's models. Empty means the low-cost one.
+  String model;
+  final String manager;
+  Json toJson() => {'id': id, 'name': name, 'job': job, 'ai': ai, 'model': model, 'manager': manager};
+}
+
+/// One piece of work, given to a bot or to a manager itself.
+class Job {
+  Job({
+    required this.who,
+    required this.name,
+    required this.ai,
+    required this.manager,
+    required this.task,
+    this.done = '',
+    this.model = '',
+    this.status = 'planned',
+    this.result = '',
+    this.problem,
+    this.quick = false,
+    String? id,
+  }) : id = id ?? newId();
+  factory Job.fromJson(Json j) => Job(
+        id: j['id'],
+        who: j['who'],
+        name: j['name'],
+        ai: j['ai'],
+        manager: j['manager'],
+        task: j['task'],
+        done: j['done'] ?? '',
+        model: j['model'] ?? '',
+        // Nothing runs while the app is closed, so work that was going on has stopped.
+        status: const {'waiting', 'working'}.contains(j['status']) ? 'stopped' : j['status'],
+        result: j['result'] ?? '',
+        problem: j['problem'],
+        quick: j['quick'] ?? false,
+      );
+  final String id;
+
+  /// The bot's id, or the manager's when it does the work itself.
+  final String who;
+  final String name;
+  final String ai;
+  final String manager;
+  final String model;
+  String task;
+
+  /// What finished looks like. Work stops there.
+  String done;
+  String status; // planned, waiting, working, ready, stopped, failed
+  String result;
+  String? problem;
+
+  /// Given on the private screen. Its result stays there.
+  final bool quick;
+  bool get going => status == 'waiting' || status == 'working';
+  Json toJson() => {
+        'id': id,
+        'who': who,
+        'name': name,
+        'ai': ai,
+        'manager': manager,
+        'model': model,
+        'task': task,
+        'done': done,
+        'status': status,
+        'result': result,
+        'problem': problem,
+        'quick': quick,
+      };
+}
+
+/// A job for the whole team, from the first question to the finished work.
+class TeamRun {
+  TeamRun({this.step = 'create', this.create = '', this.goal = '', List<Job>? jobs}) : jobs = jobs ?? [];
+  factory TeamRun.fromJson(Json j) => TeamRun(
+        // Half-done work waits for the user to carry on.
+        step: const {'planning', 'working', 'report', 'filter'}.contains(j['step']) ? 'stopped' : j['step'],
+        create: j['create'] ?? '',
+        goal: j['goal'] ?? '',
+        jobs: _list(j['jobs'], Job.fromJson),
+      );
+  String step; // create, goal, planning, plan, working, report, filter, stopped, ready, failed
+
+  /// The answer to "What do we create?"
+  String create;
+
+  /// The answer to "What do you want to do?"
+  String goal;
+  List<Job> jobs;
+  bool get asking => step == 'create' || step == 'goal';
+  bool get going => const {'planning', 'working', 'report', 'filter'}.contains(step);
+  Json toJson() => {'step': step, 'create': create, 'goal': goal, 'jobs': [for (final j in jobs) j.toJson()]};
 }
 
 class Chat {
@@ -115,15 +234,19 @@ class Chat {
     required this.lead,
     List<Message>? messages,
     List<String>? plan,
+    Map<String, List<Message>>? privates,
+    List<Job>? quick,
+    this.team,
     this.web = false,
     this.temporary = false,
     this.crisis = false,
     this.project,
-    this.cost = 0,
     String? id,
   })  : id = id ?? newId(),
         messages = messages ?? [],
-        plan = plan ?? [];
+        plan = plan ?? [],
+        privates = privates ?? {},
+        quick = quick ?? [];
   factory Chat.fromJson(Json j) => Chat(
         id: j['id'],
         title: j['title'],
@@ -134,7 +257,11 @@ class Chat {
         web: j['web'] ?? false,
         crisis: j['crisis'] ?? false,
         project: j['project'],
-        cost: (j['cost'] as num?)?.toDouble() ?? 0,
+        privates: {
+          for (final e in ((j['privates'] as Map?) ?? {}).entries) e.key as String: _list(e.value, Message.fromJson),
+        },
+        quick: _list(j['quick'], Job.fromJson),
+        team: j['team'] == null ? null : TeamRun.fromJson((j['team'] as Map).cast()),
       );
   final String id;
   String title;
@@ -142,13 +269,21 @@ class Chat {
   String lead;
   List<Message> messages;
   List<String> plan;
+
+  /// What the user and one AI said alone. No other AI ever receives it.
+  Map<String, List<Message>> privates;
+
+  /// Jobs given to a bot on the private screen.
+  List<Job> quick;
+
+  /// The team's job, while there is one.
+  TeamRun? team;
   bool web;
   bool temporary;
 
   /// Keeps crisis help in view and ads away.
   bool crisis;
   String? project;
-  double cost;
   Json toJson() => {
         'id': id,
         'title': title,
@@ -159,18 +294,32 @@ class Chat {
         'web': web,
         'crisis': crisis,
         'project': project,
-        'cost': cost,
+        'privates': {for (final e in privates.entries) e.key: [for (final m in e.value) m.toJson()]},
+        'quick': [for (final q in quick) q.toJson()],
+        'team': team?.toJson(),
       };
 }
 
 class Doc {
-  Doc({required this.title, required this.content, this.project, String? id}) : id = id ?? newId();
-  factory Doc.fromJson(Json j) => Doc(id: j['id'], title: j['title'], content: j['content'], project: j['project']);
+  Doc({required this.title, required this.content, this.project, this.chat, DateTime? made, String? id})
+      : id = id ?? newId(),
+        made = made ?? DateTime.now();
+  factory Doc.fromJson(Json j) => Doc(
+      id: j['id'],
+      title: j['title'],
+      content: j['content'],
+      project: j['project'],
+      chat: j['chat'],
+      made: DateTime.fromMillisecondsSinceEpoch(j['made'] ?? 0));
   final String id;
   String title;
   List<dynamic> content; // formatted text, as the editor saves it
   String? project;
-  Json toJson() => {'id': id, 'title': title, 'content': content, 'project': project};
+
+  /// The chat that made it. Finished work has one, and the user's own documents have none.
+  final String? chat;
+  final DateTime made;
+  Json toJson() => {'id': id, 'title': title, 'content': content, 'project': project, 'chat': chat, 'made': made.millisecondsSinceEpoch};
 }
 
 class Project {
@@ -203,7 +352,12 @@ class Settings {
     ..textSize = (j['textSize'] as num?)?.toDouble() ?? 1
     ..machineHints = j['machineHints'] ?? true
     ..doneSound = j['doneSound'] ?? false
-    ..spendWarning = (j['spendWarning'] as num?)?.toDouble() ?? 5
+    ..closeAfter = j['closeAfter'] ?? 30
+    ..botRounds = j['botRounds'] ?? 1
+    ..dispatcher = j['dispatcher'] ?? ''
+    ..botNoticeSeen = j['botNoticeSeen'] ?? false
+    ..agreed = j['agreed'] ?? ''
+    ..agreedAt = j['agreedAt'] ?? ''
     ..creativity = (j['creativity'] as num?)?.toDouble()
     ..maxTokens = j['maxTokens'] ?? 2000
     ..colors = {for (final e in ((j['colors'] as Map?) ?? {}).entries) e.key as String: (e.value as num).toInt()}
@@ -229,7 +383,20 @@ class Settings {
   double textSize = 1;
   bool machineHints = true;
   bool doneSound = false;
-  double spendWarning = 5;
+
+  /// After how many quiet seconds a window the app opened closes by itself.
+  int closeAfter = 30;
+
+  /// How often a manager may send a bot's work back.
+  int botRounds = 1;
+
+  /// The AI that hands out the team's jobs. Empty means a free one, if there is one.
+  String dispatcher = '';
+  bool botNoticeSeen = false;
+
+  /// Which version of the terms the user agreed to, and when.
+  String agreed = '';
+  String agreedAt = '';
   double? creativity;
   int maxTokens = 2000;
   Map<String, String> models = {};
@@ -264,7 +431,12 @@ class Settings {
         'textSize': textSize,
         'machineHints': machineHints,
         'doneSound': doneSound,
-        'spendWarning': spendWarning,
+        'closeAfter': closeAfter,
+        'botRounds': botRounds,
+        'dispatcher': dispatcher,
+        'botNoticeSeen': botNoticeSeen,
+        'agreed': agreed,
+        'agreedAt': agreedAt,
         'creativity': creativity,
         'maxTokens': maxTokens,
         'colors': colors,
@@ -278,27 +450,20 @@ class Settings {
       };
 }
 
-/// How much of the free plan is used, and what own-key chats cost.
+/// How much of the free plan is used. What the AI companies charge is never counted here.
 class Usage {
   Usage();
   factory Usage.fromJson(Json j) => Usage()
     ..day = j['day'] ?? ''
     ..messages = j['messages'] ?? 0
     ..week = j['week'] ?? ''
-    ..seconds = j['seconds'] ?? 0
-    ..spend = {
-      for (final e in ((j['spend'] as Map?) ?? {}).entries)
-        e.key as String: {for (final f in (e.value as Map).entries) f.key as String: (f.value as num).toDouble()},
-    }
-    ..warned = j['warned'] ?? '';
+    ..seconds = j['seconds'] ?? 0;
   static const messagesPerDay = 20;
   static const secondsPerWeek = 10 * 3600;
   String day = '';
   int messages = 0;
   String week = '';
   int seconds = 0;
-  Map<String, Map<String, double>> spend = {}; // month, then AI
-  String warned = '';
 
   static String _date(DateTime d) => '${d.year}-${'${d.month}'.padLeft(2, '0')}-${'${d.day}'.padLeft(2, '0')}';
   static DateTime monday(DateTime now) => DateTime(now.year, now.month, now.day - (now.weekday - 1));
@@ -327,15 +492,11 @@ class Usage {
 
   int get messagesLeft => max(0, messagesPerDay - messages);
   int get secondsLeft => max(0, secondsPerWeek - seconds);
-  static String month(DateTime now) => _date(now).substring(0, 7);
-  double spentIn(String month) => (spend[month] ?? const {}).values.fold(0, (a, b) => a + b);
 
   Json toJson() => {
         'day': day,
         'messages': messages,
         'week': week,
         'seconds': seconds,
-        'spend': spend,
-        'warned': warned,
       };
 }

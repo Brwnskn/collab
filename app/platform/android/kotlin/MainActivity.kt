@@ -3,18 +3,33 @@ package com.bsquared.collabrater
 import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.graphics.Bitmap
+import android.media.MediaCodec
+import android.media.MediaExtractor
+import android.media.MediaFormat
+import android.media.MediaMetadataRetriever
+import android.media.MediaMuxer
+import android.media.MediaPlayer
 import android.media.RingtoneManager
+import android.provider.OpenableColumns
 import android.provider.Settings
 import android.speech.RecognizerIntent
 import android.webkit.MimeTypeMap
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import java.io.ByteArrayOutputStream
+import java.io.File
+import java.nio.ByteBuffer
+import kotlin.concurrent.thread
 
 /** The few things the app needs from Android itself. */
 class MainActivity : FlutterActivity() {
     private val saveCode = 7101
     private val listenCode = 7102
+    private val openCode = 7103
+    private var saveFrom: String? = null
+    private var player: MediaPlayer? = null
     private var waiting: MethodChannel.Result? = null
     private var bytes: ByteArray? = null
 
@@ -27,6 +42,8 @@ class MainActivity : FlutterActivity() {
                     val name = call.argument<String>("name")!!
                     val type = MimeTypeMap.getSingleton().getMimeTypeFromExtension(name.substringAfterLast('.', "").lowercase())
                     bytes = call.argument<ByteArray>("bytes")
+                    // Sound and video are too large to hand over at once, so they come as a file of the app's own.
+                    saveFrom = call.argument<String>("path")
                     ask(result, saveCode, Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
                         addCategory(Intent.CATEGORY_OPENABLE)
                         setType(type ?: "application/octet-stream")
@@ -38,6 +55,40 @@ class MainActivity : FlutterActivity() {
                     putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                     putExtra(RecognizerIntent.EXTRA_LANGUAGE, call.argument<String>("language"))
                 })
+                // Android's own window for choosing a sound or a video. The app gets a copy of that one file.
+                "openMedia" -> ask(result, openCode, Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+                    addCategory(Intent.CATEGORY_OPENABLE)
+                    setType(call.argument<String>("type"))
+                })
+                "decode" -> work(result) { decode(call.argument<String>("path")!!, call.argument<String>("out")!!) }
+                "length" -> work(result) { MediaMetadataRetriever().use(call.argument<String>("path")!!) { it.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLong() ?: 0L } }
+                "frame" -> work(result) {
+                    MediaMetadataRetriever().use(call.argument<String>("path")!!) { r ->
+                        val picture = r.getFrameAtTime(call.argument<Number>("ms")!!.toLong() * 1000, MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
+                        picture?.let { ByteArrayOutputStream().apply { small(it).compress(Bitmap.CompressFormat.JPEG, 80, this) }.toByteArray() }
+                    }
+                }
+                "cut" -> work(result) {
+                    cut(call.argument<String>("path")!!, call.argument<String>("out")!!, call.argument<Number>("from")!!.toLong() * 1000,
+                        call.argument<Number>("to")!!.toLong() * 1000, call.argument<Boolean>("sound") ?: true)
+                    true
+                }
+                "play" -> try {
+                    player?.release()
+                    player = MediaPlayer().apply {
+                        setDataSource(call.argument<String>("path"))
+                        prepare()
+                        start()
+                    }
+                    result.success(true)
+                } catch (_: Exception) {
+                    result.success(false)
+                }
+                "stopPlaying" -> {
+                    player?.release()
+                    player = null
+                    result.success(null)
+                }
                 "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
                 "sound" -> {
                     try {
@@ -50,6 +101,135 @@ class MainActivity : FlutterActivity() {
                 else -> result.notImplemented()
             }
         }
+    }
+
+    /** Runs slow work away from the screen, and brings the answer back to it. */
+    private fun work(result: MethodChannel.Result, job: () -> Any?) {
+        thread {
+            try {
+                val value = job()
+                runOnUiThread { result.success(value) }
+            } catch (e: Exception) {
+                runOnUiThread { result.error("failed", e.message, null) }
+            }
+        }
+    }
+
+    private fun <T> MediaMetadataRetriever.use(path: String, job: (MediaMetadataRetriever) -> T): T {
+        try {
+            setDataSource(path)
+            return job(this)
+        } finally {
+            release()
+        }
+    }
+
+    private fun small(picture: Bitmap): Bitmap {
+        val k = 640f / maxOf(picture.width, picture.height)
+        return if (k >= 1f) picture else Bitmap.createScaledBitmap(picture, (picture.width * k).toInt(), (picture.height * k).toInt(), true)
+    }
+
+    private fun track(source: MediaExtractor, kind: String): Int =
+        (0 until source.trackCount).firstOrNull { source.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith(kind) == true } ?: -1
+
+    /** Turns any sound the phone knows into plain 16-bit samples in a file. Returns the rate and the number of channels. */
+    private fun decode(path: String, out: String): Map<String, Int> {
+        val source = MediaExtractor()
+        source.setDataSource(path)
+        val at = track(source, "audio/")
+        require(at >= 0) { "no sound" }
+        source.selectTrack(at)
+        val format = source.getTrackFormat(at)
+        var rate = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+        var channels = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
+        val codec = MediaCodec.createDecoderByType(format.getString(MediaFormat.KEY_MIME)!!)
+        codec.configure(format, null, null, 0)
+        codec.start()
+        val info = MediaCodec.BufferInfo()
+        var fed = false
+        try {
+            File(out).outputStream().buffered().use { file ->
+                while (true) {
+                    if (!fed) {
+                        val i = codec.dequeueInputBuffer(10000)
+                        if (i >= 0) {
+                            val size = source.readSampleData(codec.getInputBuffer(i)!!, 0)
+                            if (size < 0) {
+                                codec.queueInputBuffer(i, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
+                                fed = true
+                            } else {
+                                codec.queueInputBuffer(i, 0, size, source.sampleTime, 0)
+                                source.advance()
+                            }
+                        }
+                    }
+                    val o = codec.dequeueOutputBuffer(info, 10000)
+                    if (o == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                        rate = codec.outputFormat.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+                        channels = codec.outputFormat.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
+                    } else if (o >= 0) {
+                        val part = ByteArray(info.size)
+                        codec.getOutputBuffer(o)!!.apply { position(info.offset) }.get(part)
+                        file.write(part)
+                        codec.releaseOutputBuffer(o, false)
+                        if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
+                    }
+                }
+            }
+        } finally {
+            codec.release()
+            source.release()
+        }
+        return mapOf("rate" to rate, "channels" to channels)
+    }
+
+    /** Copies one part of a video into a new file. The pictures are not made again, so nothing gets worse. */
+    private fun cut(path: String, out: String, from: Long, to: Long, sound: Boolean) {
+        val turn = MediaMetadataRetriever().use(path) { it.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0 }
+        val muxer = MediaMuxer(out, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
+        muxer.setOrientationHint(turn)
+        val sources = (if (sound) listOf("video/", "audio/") else listOf("video/")).mapNotNull { kind ->
+            val source = MediaExtractor()
+            source.setDataSource(path)
+            val at = track(source, kind)
+            if (at < 0) {
+                source.release()
+                null
+            } else {
+                source.selectTrack(at)
+                source to muxer.addTrack(source.getTrackFormat(at))
+            }
+        }
+        require(sources.isNotEmpty()) { "no video" }
+        muxer.start()
+        val room = ByteBuffer.allocate(8 * 1024 * 1024)
+        val info = MediaCodec.BufferInfo()
+        // A video can only start on a whole picture, so the cut begins at the nearest one before the chosen time.
+        sources.first().first.seekTo(from, MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
+        val start = maxOf(0L, sources.first().first.sampleTime)
+        for ((source, place) in sources) {
+            source.seekTo(start, MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
+            while (true) {
+                val size = source.readSampleData(room, 0)
+                val time = source.sampleTime
+                if (size < 0 || time > to) break
+                if (time >= start) {
+                    val whole = source.sampleFlags and MediaExtractor.SAMPLE_FLAG_SYNC != 0
+                    info.set(0, size, time - start, if (whole) MediaCodec.BUFFER_FLAG_KEY_FRAME else 0)
+                    muxer.writeSampleData(place, room, info)
+                }
+                source.advance()
+            }
+            source.release()
+        }
+        muxer.stop()
+        muxer.release()
+    }
+
+    override fun onDestroy() {
+        player?.release()
+        player = null
+        super.onDestroy()
     }
 
     private fun ask(result: MethodChannel.Result, code: Int, intent: Intent) {
@@ -75,13 +255,30 @@ class MainActivity : FlutterActivity() {
             saveCode -> {
                 val place = data?.data
                 val content = bytes
+                val from = saveFrom
                 bytes = null
-                if (resultCode != Activity.RESULT_OK || place == null || content == null) return finish(value = false)
-                try {
-                    contentResolver.openOutputStream(place, "wt")!!.use { it.write(content) }
-                    finish(value = true)
-                } catch (_: Exception) {
-                    finish("failed")
+                saveFrom = null
+                if (resultCode != Activity.RESULT_OK || place == null || (content == null && from == null)) return finish(value = false)
+                val result = waiting ?: return
+                waiting = null
+                work(result) {
+                    contentResolver.openOutputStream(place, "wt")!!.use { to ->
+                        if (from != null) File(from).inputStream().use { it.copyTo(to) } else to.write(content!!)
+                    }
+                    true
+                }
+            }
+            openCode -> {
+                val place = data?.data
+                if (resultCode != Activity.RESULT_OK || place == null) return finish(value = null)
+                val result = waiting ?: return
+                waiting = null
+                work(result) {
+                    val name = contentResolver.query(place, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)
+                        ?.use { if (it.moveToFirst()) it.getString(0) else null } ?: "file"
+                    val copy = File.createTempFile("media", ".part", cacheDir)
+                    contentResolver.openInputStream(place)!!.use { from -> copy.outputStream().use { from.copyTo(it) } }
+                    mapOf("path" to copy.path, "name" to name)
                 }
             }
             listenCode -> finish(value = data?.takeIf { resultCode == Activity.RESULT_OK }

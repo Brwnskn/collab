@@ -18,6 +18,7 @@ A code works on one phone only, and it ends on a set day.
 3. Read the safety notice and agree to it.
 4. Enter your email. We send you a 6-digit code.
 5. Enter the code. It works for 10 minutes.
+6. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
 There is no password to remember. On busy days new people may wait their turn, and we email you when it’s yours.
 ! Signing up: An envelope opening to show a 6-digit code, with an arrow to a phone where the code is being typed in.
 ## Sign in on another device
@@ -28,7 +29,7 @@ Install CollabRater there, choose I already have an account, and enter the same 
 2. Type what you want in the message box.
 3. Tap Send.
 The lead AI answers for the group. A supporting AI speaks up when it has something to add or disagrees.
-! The main screen: The full CollabRater screen with labels on the menu, the Round Table, the Shared plan button, the message box, the paperclip, the microphone and the Send button. This is the most useful picture in the whole help menu.
+! The main screen: The full CollabRater screen with labels on the menu, the Round Table, the Shared plan button, the message box, the plus button, the microphone and the Send button. This is the most useful picture in the whole help menu.
 
 # The Round Table
 ## Understand the Round Table
@@ -43,12 +44,19 @@ Nothing stops when a screen closes. The AIs keep working, and the words you type
 ## Who has which color
 Each AI has its own color. Its box and its messages have that color behind them, and its name is always shown too. On dark colors the words turn white. Your own box and messages are white with black words.
 The small faces at the top have the same colors. They are drawn, not real people. Tap a face to open that AI's conversation.
-To change an AI's color, tap the paint palette in its box and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
+To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first.
+To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has eight.
+## The four buttons under an AI's name
+Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
+Instructions: tell the AI what its job is in this chat.
+Add: make a bot that works behind this AI.
+Delete: remove a bot. The work it finished stays.
+Private: talk with this AI alone.
+Below them are the AI's bots, and Make lead, Replace and Color.
 ## What happens when you replace an AI?
-Remove one AI and add another. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
-The new AI receives the latest part of the group conversation, up to 40 messages. It does not receive files you added earlier, so add them again if it needs them. With a paid AI, sending the earlier conversation can add to your cost.
+Open the menu, tap the AI's name, tap Replace and choose another AI. The new one takes over the place, the job and the lead. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
+The new AI receives the earlier group conversation, as much as it can take. If the conversation is too long, a line tells you that it got only the latest part. The whole conversation always stays on your device. The new AI is told the names of files you added earlier, but not what is in them. To send one, tap the plus button, then Sources. With a paid AI, sending the earlier conversation can add to your cost.
 # Your AI team
 ## AIs with a free key
 Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too.
@@ -63,7 +71,7 @@ Open the menu, tap More, then AIs. Or tap Choose your AIs under the Round Table.
 The lead AI answers for the group, so you get one clear answer instead of three. Tap Make lead beside any AI to change it. Not sure which to pick? Under Suggest a lead AI for, choose the kind of task, and CollabRater picks one that is good at it.
 ! The lead AI: Three round faces at a table, each in its own color. The middle one has a small star and a speech bubble. The other two pass notes to it.
 ## Give each AI a job
-In the menu, under the Round Table, each AI has a box called What it works on. Write a short job there, such as "check the numbers" or "write for beginners". It is optional, and you can change it at any time.
+Open the menu, tap the AI's name under the Round Table, then Instructions. Write a short job there, such as "check the numbers" or "write for beginners". It is optional, and you can change it at any time.
 ## Let the AIs talk it over
 AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, the lead AI answers right away. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
 ! Follow-up rounds: A simple loop of three arrows between three AIs, with a counter going 1, 2, 3, and one final answer coming out.
@@ -72,7 +80,7 @@ AI-to-AI follow-up rounds decide how long the AIs discuss before you get the ans
 ## What a key is
 CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.
 ## Add a key
-1. Open Settings, then Keys and costs.
+1. Open Settings, then Your keys.
 2. Find the AI you want, and tap the button that opens its key page.
 3. Sign in there, make a new key and copy it.
 4. Come back, paste the key and tap Test and save.
@@ -90,14 +98,14 @@ Claude Max, Ultra and Team plans include credits you can use here: $100 a month 
 1. In a web browser, open claude.ai, then Settings, then Billing. On a Team plan, an owner opens Organization settings, then Billing.
 2. Under API credits, choose Link organization. Pick your Claude Console organization or make one. Only Claude’s support team can change it later.
 3. Open platform.claude.com/settings/keys and make a key in that same organization.
-4. In CollabRater, open Settings, then Keys and costs. Paste the key under Claude and tap Test and save.
+4. In CollabRater, open Settings, then Your keys. Paste the key under Claude and tap Test and save.
 Leave auto-reload off on Claude’s billing page. Then the work stops when the credits run out, instead of charging you. Credits you bought yourself are used next. What you don’t use does not carry over.
 ## Use your Google AI plan’s credits
 Google AI Pro includes $10 a month in Gemini credits, and Ultra includes $40 or $100. They work here with a paid Gemini key.
 1. Open aistudio.google.com with the personal Google account that pays for the plan.
 2. Follow the steps to claim your credits. Google usually asks for a $5 deposit.
 3. Make a paid key there, and set a monthly spending cap.
-4. In CollabRater, open Settings, then Keys and costs. Paste the key under Gemini and tap Test and save.
+4. In CollabRater, open Settings, then Your keys. Paste the key under Gemini and tap Test and save.
 When the credits run out, Google uses your deposit next.
 ## Spend less on your own key
 Use the free AIs for small jobs and keep a paid AI for the hard part, such as leading the group. Short chats cost less than long ones, because earlier messages are sent again each time.
@@ -107,15 +115,15 @@ You are. CollabRater doesn’t give out keys and isn’t responsible for them, f
 ## Keep your keys safe
 Your keys stay locked on this device and never go to CollabRater. For extra protection, tap Lock my keys with a password. You then enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again. Never share a key with anyone.
 ## Watch what you spend
-Keys and costs shows an estimate of what your keys cost this month, and each chat shows its own estimate. Choose an amount under Warn me at, and the app tells you when you reach it. The warning does not stop the spending. The AI company’s own bill is the real one, and most of these companies let you set a spending limit on their website.
+CollabRater does not track what the AI companies charge you, because their prices can change at any time. Look at your bill on each company's website. Most of them let you set a spending limit there. Do that before you use a paid key.
 
 # Chatting
 ## Send a message
 Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter starts a new line. While the AIs work, Send turns into Stop.
 ## Ask just one AI
-Below the message box, change To everyone to the name of one AI. Only that AI answers. You can also tap an AI's box above the conversation. This is not private: the other AIs can still read what you write there.
+Below the message box, change To everyone to the name of one AI. Only that AI answers. You can also tap an AI's box above the conversation. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
 ## Add a file
-Tap the paperclip and choose a file, up to 10 MB. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
+Tap the plus button beside the message box. Choose Camera, Photos or Files. A file can be up to 10 MB. Sources, in the same menu, lists every file you added to this chat, so you can use one again. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
 ! What each AI can read: A small table with file icons across the top and "Free AIs" and "Paid AIs" down the side, with check marks.
 ## Speak instead of typing
 Tap the microphone and talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you.
@@ -147,7 +155,7 @@ Open Shared plan. Tap the pencil to edit a line, the bin to remove it, or Add to
 
 # The writing editor
 ## Write a document
-Open Writing editor from the menu. Tap the name at the top to rename the document. Your work saves by itself as you type. You can write without internet.
+Open the menu, tap Attachments, then Writing editor under Business. It opens on the board. Tap the X to take it off. Tap the name at the top to rename the document. Your work saves by itself as you type. You can write without internet.
 ! The editor: The editor screen with labels on the document name, the font and size buttons, bold, lists, Improve my writing and the three-dot menu.
 ## Change how it looks
 Use the bar at the top for the font, the size, bold, italic, underline, headings and lists. Slide the bar sideways to see all of it. The fonts are Arial, Calibri, Georgia, Times New Roman, Verdana and Courier New. Your usual font is in Settings, under Editor.
@@ -157,9 +165,82 @@ Tap Improve my writing. CollabRater suggests changes and gives a reason for each
 ## Text that may read as machine-written
 The editor can point out text that may read as machine-written. These checks are often wrong, so treat them as a suggestion only. You can switch this off in Settings.
 ## Move words between the chat and the editor
-Under any answer, tap To editor. From the editor, open the three-dot menu and tap Send to the chat.
+Under any answer, tap To editor. The answer becomes a document of its own under Finished work, and opens there. From the editor, open the three-dot menu and tap Send to the chat.
 ## Save, export and delete
 Your documents stay in the app. For a copy to share or print, open the three-dot menu and tap Save as Word or Save as PDF. New document and Delete are in the same menu.
+
+# Teams of bots
+## What a team is
+An AI at the Round Table can manage bots of its own. You talk to the manager, and its bots work behind it. One key runs a manager and all of its bots, so you don't need an account for each.
+Bots are made in CollabRater. A bot is a name, a job and an AI that runs it. The bots you make are there in every chat.
+## Build a team, step by step
+This example uses ChatGPT, Claude and Gemini. Any AI with a key works the same way.
+1. Add a key for each AI, then put all three at the Round Table.
+2. Open the menu and tap ChatGPT. Tap Instructions and write: You lead the main work. Check every bot's work.
+3. Tap Add. Give the bot a name and a job. Choose which AI runs it. How many like this makes up to 20 at once.
+4. CollabRater tests the key and tells you whether it can run bots. Tap Add a bot.
+5. Do the same under Claude. Its instructions could be: Review the work and find problems.
+6. Give Gemini the instructions: Check what the others let through. It needs no bots.
+Start with two bots for each manager. Add more when that works well.
+## Give the team a job
+1. Tap Team job below the message box.
+2. The dispatcher asks: What do we create? Type your answer and send it.
+3. It asks: What do you want to do? Answer that too. No job goes out before you have answered both.
+4. You see a list of who would do what, and whose key it runs on. Remove a job with its X.
+5. Tap Start the team. Nothing starts before this.
+The dispatcher is the AI that splits up the work. A free one is enough. Choose it with the controls button beside Shared plan.
+## While the team works
+You can keep talking to the AIs. A small dot and a word beside each bot show whether it is waiting, working, done, stopped or failed. Tap a bot to read its work.
+A manager checks each bot's work and sends weak work back. You decide how often, with the controls button beside Shared plan.
+Keep the app open. A phone can pause an app in the background. If that happens, open CollabRater again and tap Carry on.
+## Stop a team
+Tap the square button beside the message box. It stops the AIs and every bot. The work that was finished stays. Tap Carry on to go on, or Cancel to end it.
+## What the filter does
+Two AIs can agree on something false. The filter is the last AI at your table that is not the lead. It does not break ties. It looks for statements that are false, made up or have nothing behind them, and the lead AI corrects them before the work goes further.
+It needs at least two AIs at the table. It can still miss something, so check what matters.
+## Who pays for the bots
+You do, on your own keys. You pay the AI company directly, and CollabRater never adds, tracks or sees that bill. A bot never runs without a key of yours.
+More bots mean more use. Before you start a team, set a spending limit on each AI company's website. When you add a bot on a paid key, a button takes you there.
+To spend less, let a strong AI be the manager and give the bots a free key or a low-cost model. Bots on a free key share its limit, so they may have to wait.
+## Run free AIs on your own computer
+Ollama is a free program that runs AIs on your own computer. Nobody charges you for them, and what you write stays in your home.
+1. Install Ollama from ollama.com on your computer. The computer needs about 16 GB of memory.
+2. In Ollama, download an AI such as gpt-oss:20b.
+3. In Ollama's settings, allow access from your network.
+4. In CollabRater, open Settings, then Your keys, and find Ollama. Type your computer's address, such as 192.168.1.20, and tap Test and save.
+Your phone and the computer must be on the same Wi-Fi. Bots there take turns, so they are slower.
+
+# Private conversations
+## Talk with one AI alone
+Open the menu, tap an AI's name, then Private. The home screen closes and a screen for the two of you opens, with the AI's name at the top in its color. Tap Close private to go back.
+The other AIs never receive what is said there. The AI you talk to does know the group conversation, as long as it sits at the table. The safety check is done by that same AI.
+What you typed in the group's message box waits for you there.
+## Share a private message
+Tap Share with the table under a message. CollabRater asks you first. Only that one message goes to the group.
+## Give one bot a job
+On the private screen you see that AI's bots. Tap the clipboard beside a bot, write the job and send it. The result comes back on the private screen.
+## When the AI leaves the table
+Your private conversation stays. Open the menu, and you find it under the Round Table.
+
+# Finished work and attachments
+## Find, change and download finished work
+Tap the box button beside Shared plan, or Finished work in the menu. It lists what your teams finished and the answers you opened in the editor, newest first.
+Tap one to open it. You can change it right there, and it saves by itself. To download it, tap the arrow beside it and choose Word, PDF or text. No AI is needed for that.
+## Windows that close by themselves
+When a team finishes, its work opens by itself. After 30 quiet seconds that window closes again, so it does not take up room. For the last ten seconds you are asked.
+Keep open: it stays until you close it.
+Close: it closes right away.
+If you do nothing, it closes. Your work is always kept, and nothing stops working.
+Touching, scrolling or writing starts the 30 seconds again. A window you opened yourself never closes by itself. To change the time, open Settings and find Window management. You can choose from 10 seconds to 30 minutes.
+## Sources
+Sources are the files you added and what you told the AIs to remember. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
+## Attachments
+Attachments are tools you put on the board when you need them. Open the menu and tap Attachments. Tap one to bring it onto the board, and tap its X to take it off.
+Business has the writing editor and the mixer. Audio has the audio editor. Visual has the video editor.
+## Mix sounds
+The mixer has 3, 5, 7, 11, 17 or 19 channels. Open a sound in a channel, then set how loud it is, how far left or right, and when it starts. Tap Play to hear it, and Save as WAV to keep it. It works on Android phones and tablets.
+## Cut a sound or a video
+In the audio editor you can cut both ends of a sound, change how loud it is, and fade it in and out. In the video editor you can cut both ends of a video and drop its sound. A cut can begin a moment earlier than you chose, because a video can only start on a whole picture. Your own files are never changed. Both work on Android phones and tablets.
 
 # Working with code
 ## Ask for code
@@ -171,30 +252,33 @@ Under an answer with code, tap Review this code. The code is checked, and you ge
 # Projects
 ## Keep one job together
 Open Projects and tap New project. A project holds the chats, documents and files for one job. Add a file once, and you can use it in every chat in that project.
-! A project: An open folder with a chat bubble, a document and a paperclip inside.
+! A project: An open folder with a chat bubble, a document and a picture inside.
 ## Move or delete
 To move a chat, tap the three dots beside it, then Move to a project. Deleting a project removes its files, but its chats and documents stay.
 
 # Plans and limits
 ## What the free plan gives you
-You get 10 hours of active chat a week, on your own keys. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The time you have left always shows under the message box. You also see ads.
+You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The time you have left always shows under the message box. You also see ads.
 ## How active time is counted
 Time counts while you chat. It pauses when nothing has happened for 5 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you
-The paid plan has no time limit, no 20-message daily cap and no ads. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
+The paid plan has no time limit, no 20-message daily cap, no ads, and room for eight AIs at the table instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock, a message bubble and an ad sign in each. The paid column shows them with "no limit", "no daily cap" and "no ads".
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
 
 # Privacy and backup
 ## Where your work is kept
-Your chats, documents and keys stay on this device, locked. Messages to a free AI pass through our service and are not stored. Each AI you use receives the chat and follows its own privacy policy.
+Your chats, private conversations, bots, documents and keys stay on this device, locked. Your messages go straight from your device to the AI companies whose keys you added. Each one follows its own privacy policy.
 ! Where things live: A device with a padlock holding chats, documents and keys. One arrow goes out to an AI company, labeled "only what you send".
 ## Make a backup
 1. Open Settings and find Privacy and data.
 2. Tap Back up and choose a password of 8 or more characters.
 3. Save the file somewhere safe, away from this device.
-A lost backup password cannot be recovered. Your AI keys are not in the backup.
+A lost backup password cannot be recovered. Your AI keys are not in the backup. Private conversations, bots and finished work are.
+## Back up to your own cloud storage
+A backup that is only on your phone is lost with your phone. Open Settings, find Privacy and data, and tap Back up to my cloud. CollabRater locks the file with your password first. Then your phone asks where to put it. Choose Google Drive, OneDrive or another storage app that is on your phone.
+That company runs the storage, under its own terms and prices. B² does not keep a copy and cannot open the file. To bring it back, tap Restore and choose the file in the same place.
 ## Bring a backup back
 Open Settings, tap Restore, choose the file and enter its password. Nothing already on the device is removed.
 ## Delete your chats or your account
@@ -253,7 +337,7 @@ Yes, if your plan includes credits. Claude Max, Ultra and Team do, and so do Goo
 ## I already pay for ChatGPT. Can I use that here?
 Not yet. OpenAI lets approved apps use a ChatGPT plan, but CollabRater is not one of them today. For now you need a key, and OpenAI bills its use separately. Never type your ChatGPT password into CollabRater.
 ## Can you see my chats?
-Your chats are saved on your device, not with us. Messages to a free AI pass through our service without being stored. Messages are checked for safety, and if there is a serious risk, a person may review them.
+No. Your chats are saved on your device, not with us. Your messages go straight to the AI companies whose keys you added. One of those AIs checks them for safety first.
 ## Do the AI companies see my chats?
 Yes. Each AI you use receives the chat, or it could not answer. Each company has its own privacy policy.
 ## Does it work without internet?
@@ -261,7 +345,7 @@ You can open your chats and plans, and write in the editor. The AIs need the int
 ## Can I use it on more than one device?
 Yes. One account and one plan work on all your devices. Your chats stay on the device where you made them, unless you move them with a backup.
 ## Why did my hours run out?
-The free plan has 6 active hours a week. They start again on Monday. The paid plan has no time limit.
+The free plan has 10 active hours a week. They start again on Monday. The paid plan has no time limit.
 ## Why did the AI say it reached a limit?
 The AI’s company sets that limit, not CollabRater. Try later, choose another AI or use your own key.
 ## Can the AIs be wrong?

@@ -13,6 +13,8 @@ import 'relay.dart';
 import 'safety.dart';
 import 'vault.dart';
 
+part 'team.dart';
+
 /// Everything a signed-in user works with: chats, AIs, plans, documents and limits.
 class Workspace extends ChangeNotifier {
   Workspace(
@@ -46,6 +48,9 @@ class Workspace extends ChangeNotifier {
   List<Chat> chats = [];
   List<Project> projects = [];
   List<Doc> docs = [];
+
+  /// The user's own helpers. Each one works behind an AI, in every chat.
+  List<Bot> bots = [];
   Settings settings = Settings();
   Usage usage = Usage();
   List<String> vocabulary = [];
@@ -69,7 +74,16 @@ class Workspace extends ChangeNotifier {
   Message? live;
   http.Client? _openClient;
   String? blockedBy; // hours, messages, safety_hate, safety_harm, safety_failed
-  String? spendingAlert;
+
+  /// The AI the user is alone with while it answers, so its words stay off the group's screen.
+  String? alone;
+
+  /// Work that goes on beside the chat. Each entry can be stopped.
+  final _crews = <_Crew>{};
+  bool get teamGoing => _crews.isNotEmpty;
+
+  /// Called when a team's work is finished and saved.
+  void Function(Chat, Doc)? onWork;
   DateTime? _lastActive;
   Timer? _timer;
   Timer? _saveLater;
@@ -105,10 +119,16 @@ class Workspace extends ChangeNotifier {
     notifyListeners();
   }
 
+  bool _gone = false;
+
   @override
   void dispose() {
+    _gone = true;
     _timer?.cancel();
     _saveLater?.cancel();
+    for (final crew in [..._crews]) {
+      crew.stop();
+    }
     super.dispose();
   }
 
@@ -119,6 +139,7 @@ class Workspace extends ChangeNotifier {
     chats = _all(d['chats'], Chat.fromJson);
     projects = _all(d['projects'], Project.fromJson);
     docs = _all(d['docs'], Doc.fromJson);
+    bots = _all(d['bots'], Bot.fromJson);
     settings = Settings.fromJson(((d['settings'] as Map?) ?? {}).cast());
     usage = Usage.fromJson(((d['usage'] as Map?) ?? {}).cast());
     vocabulary = ((d['vocabulary'] as List?) ?? []).cast<String>();
@@ -137,12 +158,15 @@ class Workspace extends ChangeNotifier {
   Json _content() => {
         'chats': [for (final c in chats) if (!c.temporary) c.toJson()],
         'projects': [for (final p in projects) p.toJson()],
-        'docs': [for (final d in docs) d.toJson()],
+        // What a temporary chat made goes away with it.
+        'docs': [for (final d in docs) if (!chats.any((c) => c.temporary && c.id == d.chat)) d.toJson()],
+        'bots': [for (final b in bots) b.toJson()],
         'vocabulary': vocabulary,
       };
 
   /// Saves shortly after the last change, so typing does not write the file each time.
   void changed({bool now = false}) {
+    if (_gone) return;
     notifyListeners();
     _saveLater?.cancel();
     if (now) {
@@ -186,10 +210,19 @@ class Workspace extends ChangeNotifier {
     final c = current!;
     final have = [for (final a in [...freeKey, ...ownKey]) if (hasKey(a.id)) a.id];
     final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
-    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(3).toList();
+    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(seatLimit).toList();
     _fixTeam(c);
     settings.team = [for (final s in c.seats) s.ai];
     changed();
+  }
+
+  /// Whether the terms still have to be accepted. The version and the date are kept.
+  bool mustAgree(String version) => ready && settings.agreed != version;
+  void agree(String version) {
+    settings
+      ..agreed = version
+      ..agreedAt = _clock().toIso8601String();
+    changed(now: true);
   }
 
   void finishSetup() {
@@ -206,12 +239,15 @@ class Workspace extends ChangeNotifier {
   /// Shows only the end of a saved key.
   String keyHint(String ai) {
     final k = _keys[ai] ?? '';
+    // The address of the user's own computer is no secret.
+    if (ai == 'ollama') return k;
     return k.length > 8 ? '•••• ${k.substring(k.length - 4)}' : '••••';
   }
 
   Future<void> addKey(String ai, String key, {String? password}) async {
-    final clean = key.trim();
+    var clean = key.trim();
     if (clean.isEmpty || clean.contains(RegExp(r'\s'))) throw const AiProblem('bad_key');
+    if (ai == 'ollama') clean = '${ownComputer(clean)}';
     final found = await keyedAi(ai, clean, _makeClient).models();
     if (found.isEmpty) throw const AiProblem('failed');
     keyModels[ai] = found;
@@ -263,9 +299,9 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  Ai _connect(String ai) {
+  Ai _connect(String ai, [_Crew? crew]) {
     if (hasKey(ai)) {
-      return keyedAi(ai, _keys[ai]!, () => _openClient = _makeClient());
+      return keyedAi(ai, _keys[ai]!, () => crew == null ? _openClient = _makeClient() : crew.open(_makeClient()));
     }
     if (needsKeys) throw const AiProblem('needs_key');
     if (practice) return PracticeAi(ai, pause: practicePause);
@@ -278,9 +314,9 @@ class Workspace extends ChangeNotifier {
   // --- Chats ---
 
   List<String> _defaultTeam() {
-    final team = [for (final a in settings.team) if (usable(a)) a].take(3).toList();
+    final team = [for (final a in settings.team) if (usable(a)) a].take(seatLimit).toList();
     for (final a in builtIn) {
-      if (team.length >= 3) break;
+      if (team.length >= seatLimit) break;
       if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
     }
     return team.isEmpty ? [_firstAi] : team;
@@ -319,7 +355,7 @@ class Workspace extends ChangeNotifier {
   }
 
   void deleteChat(Chat c) {
-    if (busy && c == current) return;
+    if ((busy && c == current) || (c.team?.going ?? false)) return;
     chats.remove(c);
     if (current == c) {
       if (chats.isEmpty) newChat(notify: false);
@@ -329,7 +365,7 @@ class Workspace extends ChangeNotifier {
   }
 
   void deleteAllChats() {
-    if (busy) return;
+    if (busy || teamGoing) return;
     chats.clear();
     newChat(notify: false);
     changed(now: true);
@@ -350,7 +386,10 @@ class Workspace extends ChangeNotifier {
     if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
   }
 
-  /// Adds or removes an AI. A chat always keeps one, and never has more than three.
+  /// Places at the table for AIs. The paid plan has more than three, as many as fit on a screen.
+  int get seatLimit => paid ? 8 : 3;
+
+  /// Adds or removes an AI. A chat always keeps one.
   void toggleAi(Chat c, String ai) {
     if (busy) return;
     final at = c.seats.indexWhere((s) => s.ai == ai);
@@ -359,11 +398,23 @@ class Workspace extends ChangeNotifier {
         c.seats.removeAt(at);
         _note(c, ai, 'left');
       }
-    } else if (c.seats.length < 3 && usable(ai)) {
+    } else if (c.seats.length < seatLimit && usable(ai)) {
       c.seats.add(Seat(ai));
       _note(c, ai, 'joined');
     }
     _fixTeam(c);
+    settings.team = [for (final s in c.seats) s.ai];
+    changed();
+  }
+
+  /// Puts another AI in the same place, with the same job, and the lead if it had that.
+  void replaceAi(Chat c, String old, String ai) {
+    final at = c.seats.indexWhere((s) => s.ai == old);
+    if (busy || at < 0 || !usable(ai) || c.seats.any((s) => s.ai == ai)) return;
+    c.seats[at] = Seat(ai, job: c.seats[at].job);
+    if (c.lead == old) c.lead = ai;
+    _note(c, old, 'left');
+    _note(c, ai, 'joined');
     settings.team = [for (final s in c.seats) s.ai];
     changed();
   }
@@ -397,7 +448,7 @@ class Workspace extends ChangeNotifier {
     final before = usage.week;
     usage.refresh(now);
     final last = _lastActive;
-    if (!paid && last != null && (busy || now.difference(last) < const Duration(minutes: 5))) {
+    if (!paid && last != null && (busy || teamGoing || now.difference(last) < const Duration(minutes: 5))) {
       usage.seconds += seconds;
       _sinceBeat += seconds;
       if (relay != null && _sinceBeat >= 60) {
@@ -423,7 +474,7 @@ class Workspace extends ChangeNotifier {
 
   /// Has the server check and count a message before the built-in AIs see it.
   /// Returns false, with the reason in [blockedBy], when it must not go out.
-  Future<bool> _openTurn(Chat c, String words) async {
+  Future<bool> _openTurn(Chat c, String words, {List<Message>? of}) async {
     _turn = null;
     final way = relay;
     if (way == null) {
@@ -432,7 +483,7 @@ class Workspace extends ChangeNotifier {
     }
     final Turn t;
     try {
-      t = await way.turn('${_transcript(c, most: 12)}\n\nUser: ${words.replaceAll('\n', ' ')}');
+      t = await way.turn('${_transcript(of ?? c.messages)}\n\nUser: ${words.replaceAll('\n', ' ')}');
     } on AiProblem catch (e) {
       blockedBy = const {'limit', 'not_open', 'offline'}.contains(e.name) ? e.name : 'safety_failed';
       return false;
@@ -462,12 +513,35 @@ class Workspace extends ChangeNotifier {
 
   String _nameOf(String who) => aiById(who).name;
 
-  String _transcript(Chat c, {int most = 40}) {
-    final recent = c.messages.length > most ? c.messages.sublist(c.messages.length - most) : c.messages;
-    return [
-      for (final m in recent)
-        if (m.who != 'notice' && m.text.isNotEmpty) '${m.who == 'user' ? 'User' : m.name}: ${m.text}',
-    ].join('\n\n');
+  static String _line(Message m) => switch (m.who) {
+        'notice' || 'dispatcher' => '',
+        _ when m.text.isEmpty && m.files.isEmpty => '',
+        _ => '${m.who == 'user' ? 'User' : m.name}: ${m.text}${m.files.isEmpty ? '' : ' (files: ${m.files.map((f) => f.name).join(', ')})'}',
+      };
+
+  /// The last few messages, for a safety check.
+  String _transcript(List<Message> from, {int most = 12}) =>
+      [for (final m in from.skip(from.length > most ? from.length - most : 0)) _line(m)].where((l) => l.isNotEmpty).join('\n\n');
+
+  /// How much of a long conversation an AI can take, in letters. Free ones take less.
+  int _roomOf(String ai) => switch (ai) {
+        'gpt-oss' || 'sea-lion' || 'ollama' => 16000,
+        'mistral-small' => 60000,
+        _ => hasKey(ai) ? 200000 : 16000,
+      };
+
+  /// The newest part of a conversation that fits this AI, and whether something was left out.
+  (String, bool) _history(List<Message> from, String ai) {
+    final lines = <String>[];
+    var room = _roomOf(ai);
+    for (final m in from.reversed) {
+      final line = _line(m);
+      if (line.isEmpty) continue;
+      room -= line.length;
+      if (room < 0 && lines.isNotEmpty) return (lines.reversed.join('\n\n'), true);
+      lines.add(line);
+    }
+    return (lines.reversed.join('\n\n'), false);
   }
 
   String _rules(Chat c) => [
@@ -551,14 +625,12 @@ class Workspace extends ChangeNotifier {
     changed();
   }
 
-  /// Asks one AI, adds up the cost, and returns its words and sources.
-  Future<AiReply> _ask(Chat? c, String ai, AiRequest Function(String model) make, {void Function(String)? onText}) async {
+  /// Asks one AI and returns its words and sources.
+  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText}) async {
     final own = hasKey(ai);
     final model = own ? modelOf(ai) : '';
     final words = StringBuffer();
     final sources = <String, Source>{};
-    var inTokens = 0;
-    var outTokens = 0;
     try {
       await for (final part in _connect(ai).send(make(model))) {
         if (_stopped) break;
@@ -566,35 +638,34 @@ class Workspace extends ChangeNotifier {
         for (final s in part.sources) {
           sources.putIfAbsent(s.url, () => s);
         }
-        inTokens = part.inTokens ?? inTokens;
-        outTokens = part.outTokens ?? outTokens;
         if (part.text.isNotEmpty) onText?.call(words.toString());
       }
     } on AiProblem {
       if (!_stopped) rethrow;
-    } finally {
-      if (own) _spend(c, ai, model, inTokens, outTokens);
     }
     return AiReply(words.toString().trim(), sources.values.toList());
   }
 
-  void _spend(Chat? c, String ai, String model, int inTokens, int outTokens) {
-    final price = priceOf(model);
-    if (price == null || inTokens + outTokens == 0) return;
-    final cost = (inTokens * price.inPrice + outTokens * price.outPrice) / 1e6 + price.each;
-    final month = Usage.month(_clock());
-    final byAi = usage.spend.putIfAbsent(month, () => {});
-    byAi[ai] = (byAi[ai] ?? 0) + cost;
-    if (c != null) c.cost += cost;
-    if (usage.warned != month && usage.spentIn(month) >= settings.spendWarning) {
-      usage.warned = month;
-      spendingAlert = usage.spentIn(month).toStringAsFixed(2);
-    }
-  }
-
+  /// Stops the AIs that are answering, and the whole team with all its bots.
   void stop() {
     _stopped = true;
     _openClient?.close();
+    for (final crew in [..._crews]) {
+      crew.stop();
+    }
+  }
+
+  /// True, with the reason in [blockedBy], when the free plan is used up. Someone in crisis is never cut off.
+  bool _overLimit(Chat c, bool usesBuiltIn) {
+    if (paid || c.crisis) return false;
+    if (usage.secondsLeft <= 0) {
+      blockedBy = 'hours';
+    } else if (usesBuiltIn && usage.messagesLeft <= 0) {
+      blockedBy = 'messages';
+    }
+    if (blockedBy == null) return false;
+    notifyListeners();
+    return true;
   }
 
   /// Sends the user's message. [to] is one AI, or null for the whole group.
@@ -614,14 +685,7 @@ class Workspace extends ChangeNotifier {
     final usesBuiltIn = asked.any((a) => !hasKey(a));
     final byRelay = usesBuiltIn && !practice;
     // Someone in crisis is never cut off by a limit. The server decides for the built-in AIs.
-    if (!byRelay && !paid && !c.crisis) {
-      if (usage.secondsLeft <= 0) blockedBy = 'hours';
-      if (blockedBy == null && usesBuiltIn && usage.messagesLeft <= 0) blockedBy = 'messages';
-      if (blockedBy != null) {
-        notifyListeners();
-        return false;
-      }
-    }
+    if (!byRelay && _overLimit(c, usesBuiltIn)) return false;
     _busy = true;
     _stopped = false;
     _active();
@@ -630,21 +694,7 @@ class Workspace extends ChangeNotifier {
       if (byRelay) {
         if (!await _openTurn(c, words) || _stopped) return false;
       } else {
-        final result = await _checkSafety(c, words, files);
-        if (_stopped) return false;
-        if (result == null) {
-          blockedBy = _whyUnsafe ?? 'safety_failed';
-          return false;
-        }
-        if (result.underage) {
-          onUnderage?.call();
-          return false;
-        }
-        if (result.person) c.crisis = true;
-        if (result.blocks) {
-          blockedBy = result.category == 'hate' || result.category == 'groups' ? 'safety_hate' : 'safety_harm';
-          return false;
-        }
+        if (!_mayGo(c, await _checkSafety(c, words))) return false;
       }
       c.messages.add(Message(who: 'user', name: '', text: words, files: files));
       if (c.title.isEmpty) {
@@ -653,6 +703,11 @@ class Workspace extends ChangeNotifier {
       }
       if (usesBuiltIn && !paid && !byRelay) usage.messages++;
       changed();
+      // The dispatcher asked something, so this is its answer.
+      if (to == null && (c.team?.asking ?? false)) {
+        _answerDispatcher(c, words);
+        return true;
+      }
       if (to != null) {
         await _speak(c, to, Ask.answer, 'The user is asking only you.');
       } else {
@@ -666,8 +721,71 @@ class Workspace extends ChangeNotifier {
     }
   }
 
+  /// Reads a safety check. False, with the reason in [blockedBy], when nothing may go out.
+  bool _mayGo(Chat c, SafetyResult? result) {
+    if (_stopped) return false;
+    if (result == null) {
+      blockedBy = _whyUnsafe ?? 'safety_failed';
+      return false;
+    }
+    if (result.underage) {
+      onUnderage?.call();
+      return false;
+    }
+    if (result.person) c.crisis = true;
+    if (result.blocks) {
+      blockedBy = result.category == 'hate' || result.category == 'groups' ? 'safety_hate' : 'safety_harm';
+      return false;
+    }
+    return true;
+  }
+
+  /// A conversation with one AI alone. Its words, and the safety check, go to no other AI.
+  Future<bool> sendPrivate(String ai, String text, {List<Attachment> files = const []}) async {
+    final c = current;
+    final words = text.trim();
+    if (c == null || busy || (words.isEmpty && files.isEmpty)) return false;
+    blockedBy = null;
+    if (!usable(ai)) {
+      blockedBy = 'needs_key';
+      notifyListeners();
+      return false;
+    }
+    usage.refresh(_clock());
+    final said = c.privates.putIfAbsent(ai, () => []);
+    final builtInAi = !hasKey(ai);
+    final byRelay = builtInAi && !practice;
+    if (!byRelay && _overLimit(c, builtInAi)) return false;
+    _busy = true;
+    _stopped = false;
+    _active();
+    notifyListeners();
+    try {
+      if (byRelay) {
+        if (!await _openTurn(c, words, of: said) || _stopped) return false;
+      } else if (!_mayGo(c, await _checkSafety(c, words, only: ai))) {
+        return false;
+      }
+      said.add(Message(who: 'user', name: '', text: words, files: files));
+      if (builtInAi && !paid && !byRelay) usage.messages++;
+      changed();
+      await _speak(c, ai, Ask.answer, 'This is a private conversation. Only you and the user can see it.', into: said);
+      if (!_stopped) await _checkReplies(c, of: said, only: ai);
+      return true;
+    } finally {
+      _done();
+    }
+  }
+
+  /// Copies one private message to the group, because the user asked for it.
+  void share(Chat c, Message m) {
+    c.messages.add(Message(who: m.who, name: m.name, text: m.text, color: m.color, sources: m.sources, files: m.files));
+    changed();
+  }
+
   void _done() {
     _busy = false;
+    alone = null;
     thinking = null;
     live = null;
     _active();
@@ -677,20 +795,21 @@ class Workspace extends ChangeNotifier {
   /// Why the last safety check got no answer, when it is something the user can do something about.
   String? _whyUnsafe;
 
-  Future<SafetyResult?> _checkSafety(Chat c, String words, List<Attachment> files) async {
-    final real = c.seats.map((s) => s.ai).where(hasKey).firstOrNull;
+  /// With [only], that AI checks its own private conversation, so nobody else reads it.
+  Future<SafetyResult?> _checkSafety(Chat c, String words, {String? only}) async {
+    final checkers = [for (final ai in only == null ? [for (final s in c.seats) s.ai] : [only]) if (hasKey(ai)) ai];
     _whyUnsafe = null;
-    final text = '${_transcript(c, most: 12)}\n\nUser: ${words.replaceAll('\n', ' ')}';
+    final text = '${_transcript(only == null ? c.messages : c.privates[only] ?? const [])}\n\nUser: ${words.replaceAll('\n', ' ')}';
     try {
       if (practice) {
         // The test phrases always work, whichever AIs are in the chat.
         final tried = SafetyResult.parse(await _collect(PracticeAi('safety', pause: Duration.zero), text))!;
-        if (real == null || tried.level != 'green') return tried;
+        if (checkers.isEmpty || tried.level != 'green') return tried;
       }
       // A free key can be out of requests for a minute, so the next AI in the chat does the check.
-      for (final ai in [for (final s in c.seats) if (hasKey(s.ai)) s.ai]) {
+      for (final ai in checkers) {
         try {
-          final reply = (await _ask(c, ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
+          final reply = (await _ask(ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
           return SafetyResult.parse(reply);
         } on AiProblem catch (e) {
           if (e.name == 'declined' || _stopped) rethrow;
@@ -706,10 +825,11 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Checks what the AIs wrote too, and takes away a reply that breaks the safety rules.
-  Future<void> _checkReplies(Chat c) async {
-    final from = c.messages.lastIndexWhere((m) => m.who == 'user') + 1;
-    final replies = c.messages.skip(from).where((m) => m.isAi && m.text.isNotEmpty).toList();
-    final ai = replies.map((m) => m.who).where(hasKey).firstOrNull;
+  Future<void> _checkReplies(Chat c, {List<Message>? of, String? only}) async {
+    final all = of ?? c.messages;
+    final from = all.lastIndexWhere((m) => m.who == 'user') + 1;
+    final replies = all.skip(from).where((m) => m.isAi && m.text.isNotEmpty).toList();
+    final ai = only == null ? replies.map((m) => m.who).where(hasKey).firstOrNull : (hasKey(only) ? only : null);
     // Practice answers are written by us and need no check.
     if (ai == null && practice) return;
     void takeAway(Message m) {
@@ -734,11 +854,10 @@ class Workspace extends ChangeNotifier {
       SafetyResult? found;
       try {
         found = SafetyResult.parse((await _ask(
-          c,
           ai,
           (model) => AiRequest(
               ask: Ask.safety,
-              system: '$safetyPrompt\nThis time judge only the AI reply given, not the user. Kind crisis support is always green.',
+              system: _replyCheck,
               text: 'AI reply: ${m.text}',
               model: model,
               maxTokens: 2000),
@@ -751,6 +870,8 @@ class Workspace extends ChangeNotifier {
       }
     }
   }
+
+  static const _replyCheck = '$safetyPrompt\nThis time judge only the AI reply given, not the user. Kind crisis support is always green.';
 
   Future<String> _collect(Ai ai, String text) async =>
       (await ai.send(AiRequest(ask: Ask.safety, system: '', text: text)).map((p) => p.text).toList()).join();
@@ -784,15 +905,30 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Lets one AI speak. A failure is shown in its place, and the others carry on.
-  Future<void> _speak(Chat c, String ai, Ask ask, String part, {bool quietIfAgree = false}) async {
+  /// With [into], the words go to that private conversation and not to the group.
+  Future<void> _speak(Chat c, String ai, Ask ask, String part, {bool quietIfAgree = false, List<Message>? into}) async {
+    final said = into ?? c.messages;
+    if (into != null) alone = ai;
     final message = Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
     thinking = ai;
     live = quietIfAgree ? null : message;
     notifyListeners();
-    final question = c.messages.lastWhere((m) => m.who == 'user', orElse: () => Message(who: 'user', name: ''));
+    final question = said.lastWhere((m) => m.who == 'user', orElse: () => Message(who: 'user', name: ''));
+    final (own, cut) = _history(said, ai);
+    // An AI at the table knows the group's conversation too. Nothing goes the other way.
+    final group = into == null || !c.seats.any((s) => s.ai == ai) ? '' : _history(c.messages, ai).$1;
+    final text = into == null
+        ? own
+        : '${group.isEmpty ? '' : 'What the group has said so far:\n$group\n\n'}Your private conversation with the user:\n$own';
+    if (cut) {
+      final seat = c.seats.where((s) => s.ai == ai).firstOrNull;
+      if (seat != null && !seat.cutTold) {
+        seat.cutTold = true;
+        said.add(Message(who: 'notice', name: message.name, problem: 'partial'));
+      }
+    }
     try {
       final reply = await _ask(
-        c,
         ai,
         (model) => AiRequest(
           ask: ask,
@@ -804,7 +940,7 @@ class Workspace extends ChangeNotifier {
           creativity: settings.creativity,
           lastUserText: question.text,
           system: '${_rules(c)}\n\nYou are ${message.name}. $part\n\nIn this chat:\n${_team(c)}\n\n${_plan(c)}',
-          text: '${_transcript(c)}\n\nWrite ${message.name}\'s next message.',
+          text: '$text\n\nWrite ${message.name}\'s next message.',
         ),
         onText: (t) {
           // Wait to see whether a supporting AI is only agreeing.
@@ -824,10 +960,10 @@ class Workspace extends ChangeNotifier {
         ..text = words
         ..proposals = proposals
         ..sources = reply.sources;
-      c.messages.add(message);
+      said.add(message);
       onFinished?.call(message);
     } on AiProblem catch (e) {
-      if (e.name == 'limit' && !hasKey(ai) && paid && settings.autoSwitch) {
+      if (e.name == 'limit' && !hasKey(ai) && paid && settings.autoSwitch && into == null) {
         final other = builtIn.where((a) => a.id != ai && !c.seats.any((s) => s.ai == a.id) && !PracticeAi.usedUp.contains(a.id)).firstOrNull;
         if (other != null) {
           // The chat now goes to a different company, so the user is told who took over.
@@ -839,7 +975,7 @@ class Workspace extends ChangeNotifier {
           return;
         }
       }
-      c.messages.add(message..problem = e.name);
+      said.add(message..problem = e.name);
     } finally {
       live = null;
       thinking = null;
@@ -858,14 +994,13 @@ class Workspace extends ChangeNotifier {
     notifyListeners();
     try {
       final reply = await _ask(
-        c,
         ai,
         (m) => AiRequest(
           ask: ask,
           model: m,
           maxTokens: settings.maxTokens,
           system: '${_rules(c)}\n\n$part',
-          text: _transcript(c),
+          text: _history(c.messages, ai).$1,
         ),
         onText: (t) {
           message.text = t;
@@ -932,7 +1067,6 @@ class Workspace extends ChangeNotifier {
       _turnChat = null;
     }
     final reply = await _ask(
-      null,
       ai,
       (m) => AiRequest(
         ask: Ask.improve,
@@ -989,6 +1123,7 @@ class Workspace extends ChangeNotifier {
     merge(chats, _all(d['chats'], Chat.fromJson), (c) => c.id);
     merge(projects, _all(d['projects'], Project.fromJson), (p) => p.id);
     merge(docs, _all(d['docs'], Doc.fromJson), (x) => x.id);
+    merge(bots, _all(d['bots'], Bot.fromJson), (b) => b.id);
     for (final v in ((d['vocabulary'] as List?) ?? []).cast<String>()) {
       if (!vocabulary.contains(v)) vocabulary.add(v);
     }
@@ -998,6 +1133,8 @@ class Workspace extends ChangeNotifier {
 
   /// Clears this device when the account is deleted.
   Future<void> eraseEverything() async {
+    stop();
+    bots = [];
     chats = [];
     projects = [];
     docs = [];

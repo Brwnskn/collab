@@ -52,3 +52,28 @@ Future<void> finishedSound() async {
     // No sound is fine.
   }
 }
+
+// --- Sound and video. Android does this work itself. ---
+
+/// Whether the mixer and the sound and video editors work here.
+bool get mediaWorks => Platform.isAndroid;
+
+/// Android's own window for choosing one sound or video. [type] is "audio/*" or "video/*".
+Future<({String path, String name})?> openMedia(String type) async {
+  final found = await _device.invokeMapMethod<String, String>('openMedia', {'type': type});
+  return found == null ? null : (path: found['path']!, name: found['name']!);
+}
+
+/// Writes the plain samples of a sound into [out].
+Future<({int rate, int channels})> decodeSound(String path, String out) async {
+  final found = (await _device.invokeMapMethod<String, int>('decode', {'path': path, 'out': out}))!;
+  return (rate: found['rate']!, channels: found['channels']!);
+}
+
+Future<int> mediaLength(String path) async => await _device.invokeMethod<int>('length', {'path': path}) ?? 0;
+Future<Uint8List?> videoFrame(String path, int ms) => _device.invokeMethod<Uint8List>('frame', {'path': path, 'ms': ms});
+Future<void> cutVideo(String path, String out, int from, int to, {required bool sound}) =>
+    _device.invokeMethod<void>('cut', {'path': path, 'out': out, 'from': from, 'to': to, 'sound': sound});
+Future<bool> playMedia(String path) async => await _device.invokeMethod<bool>('play', {'path': path}) ?? false;
+Future<void> stopPlaying() => _device.invokeMethod<void>('stopPlaying');
+Future<bool> saveMedia(String name, String path) async => await _device.invokeMethod<bool>('save', {'name': name, 'path': path}) ?? false;

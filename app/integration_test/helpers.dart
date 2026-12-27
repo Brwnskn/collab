@@ -99,6 +99,9 @@ Future<void> firstUse(WidgetTester tester) async {
   final shown = (find.textContaining(RegExp(r'\d{6}')).evaluate().first.widget as EditableText).controller.text;
   await tester.enterText(find.byKey(const Key('code')), RegExp(r'\d{6}').firstMatch(shown)![0]!);
   await press(tester, find.text('Sign in'));
+  await press(tester, find.byKey(const Key('agreeBox')));
+  await picture(tester, '0-agree');
+  await press(tester, find.byKey(const Key('agreeTerms')));
   await waitFor(tester, find.text('What should they work on?'));
   await picture(tester, '1-new');
 
@@ -147,10 +150,50 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.byKey(const Key('devTools')));
   await picture(tester, '5-developer');
   await closePanel(tester);
+  // One AI's buttons, a bot, and the private screen.
   await menu(tester, more: false);
-  await press(tester, find.text('Writing editor'));
+  await press(tester, find.byKey(const Key('seat-gpt-oss')));
+  await picture(tester, '6-buttons');
+  await press(tester, find.byKey(const Key('add-gpt-oss')));
+  await press(tester, find.byKey(const Key('yes')));
+  await tester.enterText(find.byKey(const Key('botName')), 'Writer');
+  await tester.enterText(find.byKey(const Key('botJob')), 'Writes short pieces');
   await tester.pump(const Duration(seconds: 1));
-  await picture(tester, '6-editor');
+  await picture(tester, '6-bot');
+  await press(tester, find.byKey(const Key('saveBot')));
+  await press(tester, find.byKey(const Key('private-gpt-oss')));
+  await waitFor(tester, find.byKey(const Key('privateScreen')));
+  await say(tester, 'Only for you');
+  await waitFor(tester, find.byKey(const Key('send')));
+  await tester.pump(const Duration(seconds: 1));
+  await picture(tester, '6-private');
+  await press(tester, find.byKey(const Key('private-gpt-oss')));
+
+  // A team job, from the first question to the finished work.
+  await menu(tester, more: false);
+  await press(tester, find.byKey(const Key('teamJobMenu')));
+  await waitFor(tester, find.textContaining('What do we create?'));
+  await say(tester, 'A flyer');
+  await waitFor(tester, find.textContaining('What do you want to do?'));
+  await say(tester, 'Sell bikes on Saturday');
+  await waitFor(tester, find.byKey(const Key('runTeam')));
+  await picture(tester, '7-team');
+  await press(tester, find.byKey(const Key('runTeam')));
+  await waitFor(tester, find.byKey(const Key('editor')));
+  await picture(tester, '7-work');
+  await press(tester, find.byKey(const Key('closeEditor')));
+  await picture(tester, '7-done');
+
+  await menu(tester, more: false);
+  await press(tester, find.byKey(const Key('attachments')));
+  await press(tester, find.byKey(const Key('tool-mixer')));
+  await picture(tester, '8-mixer');
+  await press(tester, find.byKey(const Key('closeTool')));
+  await menu(tester, more: false);
+  if (find.byKey(const Key('tool-editor')).evaluate().isEmpty) await press(tester, find.byKey(const Key('attachments')));
+  await press(tester, find.byKey(const Key('tool-editor')));
+  await tester.pump(const Duration(seconds: 1));
+  await picture(tester, '8-editor');
   // Time for the work to be written to this computer.
   await tester.pump(const Duration(seconds: 3));
 }

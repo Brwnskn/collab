@@ -1,0 +1,308 @@
+import 'dart:io';
+import 'dart:math';
+import 'dart:typed_data';
+
+import 'package:flutter/foundation.dart' show compute;
+import 'package:flutter/material.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'device.dart';
+import 'sound.dart';
+import 'ui.dart';
+
+String _clock(double seconds) => '${seconds ~/ 60}:${(seconds % 60).toStringAsFixed(1).padLeft(4, '0')}';
+
+/// The frame around each tool on the board: its name, an X, and its controls.
+class _Tool extends StatelessWidget {
+  const _Tool({required this.title, required this.onClose, required this.children});
+  final String title;
+  final VoidCallback onClose;
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return Material(
+      color: Theme.of(context).colorScheme.surface,
+      child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
+        Row(children: [
+          Expanded(child: heading(context, title)),
+          IconButton(key: const Key('closeTool'), tooltip: t.close, icon: const Icon(Icons.close), onPressed: onClose),
+        ]),
+        const SizedBox(height: 8),
+        if (!mediaWorks) Note(t.androidOnly, icon: Icons.phone_android) else Gap(children),
+      ]),
+    );
+  }
+}
+
+Widget _slide(BuildContext context, String label, double value, double low, double high, String words, ValueChanged<double>? on) => Row(children: [
+      SizedBox(width: 96, child: Text(label)),
+      Expanded(child: Slider(value: value.clamp(low, max(low, high)), min: low, max: max(low + .001, high), onChanged: on, semanticFormatterCallback: (_) => words)),
+      SizedBox(width: 56, child: Text(words, textAlign: TextAlign.end)),
+    ]);
+
+/// Shared by the mixer and the sound editor: opening, playing and saving sounds.
+mixin _Sounds<W extends StatefulWidget> on State<W> {
+  bool busy = false;
+  bool playing = false;
+  final _mine = <String>[];
+
+  Future<String> _place(String end) async {
+    final path = '${(await getTemporaryDirectory()).path}/${DateTime.now().microsecondsSinceEpoch}$end';
+    _mine.add(path);
+    return path;
+  }
+
+  Future<R?> hold<R>(Future<R?> Function() job) async {
+    setState(() => busy = true);
+    try {
+      return await job();
+    } catch (_) {
+      if (mounted) tell(context, T.of(context).mediaFailed);
+      return null;
+    } finally {
+      if (mounted) setState(() => busy = false);
+    }
+  }
+
+  Future<Track?> openTrack() => hold(() async {
+        final found = await openMedia('audio/*');
+        if (found == null) return null;
+        _mine.add(found.path);
+        final samples = await _place('.pcm');
+        final how = await decodeSound(found.path, samples);
+        final length = await File(samples).length() / (2 * how.channels * how.rate);
+        return Track(name: found.name, path: samples, rate: how.rate, channels: how.channels, length: length);
+      });
+
+  Future<String?> _mix(List<Track> tracks) async {
+    final out = await _place('.wav');
+    await compute(mixDown, ([for (final t in tracks) t.toMap()], out));
+    return out;
+  }
+
+  Future<void> play(List<Track> tracks) async {
+    if (playing) {
+      await stopPlaying();
+      if (mounted) setState(() => playing = false);
+      return;
+    }
+    final path = await hold(() => _mix(tracks));
+    if (path == null || !mounted) return;
+    final started = await playMedia(path);
+    if (mounted) setState(() => playing = started);
+  }
+
+  Future<void> keep(List<Track> tracks, String name) => hold(() async {
+        final path = await _mix(tracks);
+        final done = await saveMedia('$name.wav', path!);
+        if (done && mounted) tell(context, T.of(context).saved);
+        return null;
+      });
+
+  void tidy() {
+    if (mediaWorks) stopPlaying().ignore();
+    for (final path in _mine) {
+      File(path).delete().ignore();
+    }
+  }
+}
+
+/// Up to 19 sounds side by side, each with its own volume, side and place in time.
+class MixerTool extends StatefulWidget {
+  const MixerTool({super.key, required this.onClose});
+  final VoidCallback onClose;
+  @override
+  State<MixerTool> createState() => _MixerToolState();
+}
+
+class _MixerToolState extends State<MixerTool> with _Sounds {
+  int _channels = 3;
+  final _tracks = <int, Track>{};
+
+  @override
+  void dispose() {
+    tidy();
+    super.dispose();
+  }
+
+  List<Track> get _on => [for (final e in _tracks.entries) if (e.key < _channels && !e.value.mute) e.value];
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    final longest = [for (final x in _tracks.values) x.length, 60.0].reduce(max);
+    return _Tool(title: t.mixer, onClose: widget.onClose, children: [
+      Text(t.mixerNote),
+      DropdownButtonFormField<int>(
+        decoration: InputDecoration(labelText: t.channels),
+        initialValue: _channels,
+        items: [for (final n in const [3, 5, 7, 11, 17, 19]) DropdownMenuItem(value: n, child: Text('$n'))],
+        onChanged: (v) => setState(() => _channels = v!),
+      ),
+      if (busy) const LinearProgressIndicator(),
+      Wrap(spacing: 8, runSpacing: 4, children: [
+        FilledButton.icon(onPressed: busy || (_on.isEmpty && !playing) ? null : () => play(_on), icon: Icon(playing ? Icons.stop : Icons.play_arrow), label: Text(playing ? t.stop : t.play)),
+        OutlinedButton(onPressed: busy || _on.isEmpty ? null : () => keep(_on, t.mixer), child: Text(t.saveSound)),
+      ]),
+      for (var i = 0; i < _channels; i++)
+        Card.outlined(
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Row(children: [
+                Expanded(child: Text('${i + 1}. ${_tracks[i]?.name ?? t.emptyChannel}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.bold))),
+                if (_tracks[i] case final x?) ...[
+                  IconButton(tooltip: t.mute, isSelected: x.mute, icon: const Icon(Icons.volume_up), selectedIcon: const Icon(Icons.volume_off), onPressed: () => setState(() => x.mute = !x.mute)),
+                  IconButton(tooltip: t.remove, icon: const Icon(Icons.close), onPressed: () => setState(() => _tracks.remove(i))),
+                ] else
+                  TextButton(
+                    onPressed: busy
+                        ? null
+                        : () async {
+                            final x = await openTrack();
+                            if (x != null && mounted) setState(() => _tracks[i] = x);
+                          },
+                    child: Text(t.openSound),
+                  ),
+              ]),
+              if (_tracks[i] case final x?) ...[
+                _slide(context, t.volume, x.volume, 0, 2, '${(x.volume * 100).round()}%', (v) => setState(() => x.volume = v)),
+                _slide(context, t.leftRight, x.side, -1, 1, x.side.abs() < .05 ? '0' : '${x.side < 0 ? 'L' : 'R'} ${(x.side.abs() * 100).round()}', (v) => setState(() => x.side = v)),
+                _slide(context, t.startsAt, x.start, 0, longest, _clock(x.start), (v) => setState(() => x.start = v)),
+              ],
+            ]),
+          ),
+        ),
+    ]);
+  }
+}
+
+/// One sound: cut the ends, change the volume and fade it.
+class SoundTool extends StatefulWidget {
+  const SoundTool({super.key, required this.onClose});
+  final VoidCallback onClose;
+  @override
+  State<SoundTool> createState() => _SoundToolState();
+}
+
+class _SoundToolState extends State<SoundTool> with _Sounds {
+  Track? _track;
+
+  @override
+  void dispose() {
+    tidy();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    final x = _track;
+    return _Tool(title: t.audioEditor, onClose: widget.onClose, children: [
+      Text(t.audioNote),
+      OutlinedButton(
+        onPressed: busy
+            ? null
+            : () async {
+                final found = await openTrack();
+                if (found != null && mounted) setState(() => _track = found);
+              },
+        child: Text(t.openSound),
+      ),
+      if (busy) const LinearProgressIndicator(),
+      if (x != null) ...[
+        Text(x.name, style: const TextStyle(fontWeight: FontWeight.bold)),
+        _slide(context, t.cutFrom, x.from, 0, x.length, _clock(x.from), (v) => setState(() => x.from = min(v, max(0, x.to - .1)))),
+        _slide(context, t.cutTo, x.to, 0, x.length, _clock(x.to), (v) => setState(() => x.to = max(v, min(x.length, x.from + .1)))),
+        _slide(context, t.volume, x.volume, 0, 2, '${(x.volume * 100).round()}%', (v) => setState(() => x.volume = v)),
+        _slide(context, t.fadeIn, x.fadeIn, 0, 10, _clock(x.fadeIn), (v) => setState(() => x.fadeIn = v)),
+        _slide(context, t.fadeOut, x.fadeOut, 0, 10, _clock(x.fadeOut), (v) => setState(() => x.fadeOut = v)),
+        Wrap(spacing: 8, runSpacing: 4, children: [
+          FilledButton.icon(onPressed: busy ? null : () => play([x]), icon: Icon(playing ? Icons.stop : Icons.play_arrow), label: Text(playing ? t.stop : t.play)),
+          OutlinedButton(onPressed: busy ? null : () => keep([x], x.name.split('.').first), child: Text(t.saveSound)),
+        ]),
+      ],
+    ]);
+  }
+}
+
+/// One video: cut the ends, and keep or drop its sound.
+class VideoTool extends StatefulWidget {
+  const VideoTool({super.key, required this.onClose});
+  final VoidCallback onClose;
+  @override
+  State<VideoTool> createState() => _VideoToolState();
+}
+
+class _VideoToolState extends State<VideoTool> with _Sounds {
+  String? _path;
+  String _name = '';
+  double _length = 0, _from = 0, _to = 0;
+  bool _sound = true;
+  Uint8List? _first, _last;
+
+  @override
+  void dispose() {
+    tidy();
+    super.dispose();
+  }
+
+  Future<void> _open() => hold(() async {
+        final found = await openMedia('video/*');
+        if (found == null) return null;
+        _mine.add(found.path);
+        final length = await mediaLength(found.path) / 1000;
+        _path = found.path;
+        _name = found.name;
+        _length = _to = length;
+        _from = 0;
+        await _look();
+        return null;
+      });
+
+  Future<void> _look() async {
+    final path = _path!;
+    final first = await videoFrame(path, (_from * 1000).round());
+    final last = await videoFrame(path, (max(0, _to - .1) * 1000).round());
+    if (mounted) {
+      setState(() {
+        _first = first;
+        _last = last;
+      });
+    }
+  }
+
+  Future<void> _save() => hold(() async {
+        final out = await _place('.mp4');
+        await cutVideo(_path!, out, (_from * 1000).round(), (_to * 1000).round(), sound: _sound);
+        final done = await saveMedia('${_name.split('.').first}.mp4', out);
+        if (done && mounted) tell(context, T.of(context).saved);
+        return null;
+      });
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    Widget still(String label, Uint8List? picture) => Expanded(
+          child: Column(children: [
+            AspectRatio(aspectRatio: 16 / 9, child: ColoredBox(color: Colors.black, child: picture == null ? null : Image.memory(picture, fit: BoxFit.contain, gaplessPlayback: true))),
+            Text(label),
+          ]),
+        );
+    return _Tool(title: t.videoEditor, onClose: widget.onClose, children: [
+      Text(t.videoNote),
+      OutlinedButton(onPressed: busy ? null : _open, child: Text(t.openVideo)),
+      if (busy) const LinearProgressIndicator(),
+      if (_path != null) ...[
+        Text(_name, style: const TextStyle(fontWeight: FontWeight.bold)),
+        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [still(t.cutFrom, _first), const SizedBox(width: 12), still(t.cutTo, _last)]),
+        _slide(context, t.cutFrom, _from, 0, _length, _clock(_from), (v) => setState(() => _from = min(v, max(0, _to - .5)))),
+        _slide(context, t.cutTo, _to, 0, _length, _clock(_to), (v) => setState(() => _to = max(v, min(_length, _from + .5)))),
+        OutlinedButton(onPressed: busy ? null : () => hold(() async { await _look(); return null; }), child: Text(t.showPictures)),
+        SwitchListTile(contentPadding: EdgeInsets.zero, title: Text(t.keepSound), value: _sound, onChanged: (v) => setState(() => _sound = v)),
+        FilledButton(onPressed: busy ? null : _save, child: Text(t.saveVideo)),
+      ],
+    ]);
+  }
+}

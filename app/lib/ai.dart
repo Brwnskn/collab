@@ -6,7 +6,7 @@ import 'package:http/http.dart' as http;
 import 'models.dart';
 
 /// What the app is asking an AI to do. The practice AIs answer by this.
-enum Ask { answer, support, combine, watchdog, codeReview, improve, safety }
+enum Ask { answer, support, combine, watchdog, codeReview, improve, safety, dispatch, work, check, report, filter }
 
 enum Good { general, writing, coding, math, research, languages }
 
@@ -33,6 +33,7 @@ const allAis = [
   AiInfo('claude', 'Claude', 'Anthropic', {Good.writing, Good.coding}, own: true),
   AiInfo('gemini', 'Gemini', 'Google', {Good.general, Good.math}, own: true),
   AiInfo('perplexity', 'Perplexity', 'Perplexity', {Good.research}, own: true),
+  AiInfo('ollama', 'Ollama', 'Your own computer', {Good.general, Good.coding}, own: true),
 ];
 
 /// Chatbots that have their own color but can't join the Round Table yet.
@@ -94,7 +95,7 @@ class AiPart {
   final int? outTokens;
 }
 
-/// names: bad_key, limit, declined, cannot_read, offline, no_credit, failed
+/// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, stopped, failed
 class AiProblem implements Exception {
   const AiProblem(this.name);
   final String name;
@@ -118,6 +119,9 @@ abstract class KeyedAi extends Ai {
   Iterable<AiPart> read(Map<String, dynamic> event);
   bool canRead(Attachment f) => f.text != null || f.mime.startsWith('image/') || f.mime == 'application/pdf';
 
+  /// How long to wait for the first word.
+  Duration get patience => const Duration(seconds: 60);
+
   @override
   Stream<AiPart> send(AiRequest r) async* {
     if (r.files.any((f) => !canRead(f))) throw const AiProblem('cannot_read');
@@ -128,13 +132,13 @@ abstract class KeyedAi extends Ai {
         ..body = jsonEncode(body(r));
       final http.StreamedResponse response;
       try {
-        response = await client.send(request).timeout(const Duration(seconds: 60));
+        response = await client.send(request).timeout(patience);
       } catch (_) {
         throw const AiProblem('offline');
       }
       if (response.statusCode != 200) throw problemFor(response.statusCode, await response.stream.bytesToString());
       final lines = response.stream
-          .timeout(const Duration(seconds: 90))
+          .timeout(patience + const Duration(seconds: 30))
           .transform(utf8.decoder)
           .transform(const LineSplitter());
       try {
@@ -489,6 +493,33 @@ class PlainChatAi extends KeyedAi {
   }
 }
 
+/// The address of a computer in the user's own home or office. Words may only go unlocked to a computer nearby.
+Uri ownComputer(String typed) {
+  final words = typed.trim();
+  final uri = Uri.tryParse(words.contains('://') ? words : 'http://$words');
+  if (uri == null || uri.host.isEmpty) throw const AiProblem('bad_address');
+  final near = uri.host == 'localhost' || uri.host.endsWith('.local') || RegExp(r'^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)').hasMatch(uri.host);
+  if (uri.scheme != 'https' && !(uri.scheme == 'http' && near)) throw const AiProblem('bad_address');
+  return Uri(scheme: uri.scheme, host: uri.host, port: uri.hasPort ? uri.port : (uri.scheme == 'https' ? 443 : 11434));
+}
+
+/// Free AIs that run on the user's own computer, through Ollama. In place of a key, the user gives the computer's address.
+class OwnComputerAi extends PlainChatAi {
+  OwnComputerAi(this.at, ClientMaker makeClient) : super('ollama', makeClient, at.host, '/v1', _chats);
+  final Uri at;
+  static bool _chats(String model) => !RegExp('embed').hasMatch(model);
+  // The first answer waits until the computer has the AI in its memory.
+  @override
+  Duration get patience => const Duration(minutes: 5);
+  @override
+  Uri url(AiRequest r) => at.replace(path: '/v1/chat/completions');
+  @override
+  Future<List<String>> models() async {
+    final data = await get(at.replace(path: '/v1/models')) as Map;
+    return {for (final m in (data['data'] as List?) ?? const []) if (_chats((m as Map)['id'] as String)) m['id'] as String}.toList();
+  }
+}
+
 KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
       'gpt-oss' => PlainChatAi(key, makeClient, 'api.groq.com', '/openai/v1', (m) => m.contains('gpt-oss') && !m.contains('safeguard')),
       'mistral-small' => PlainChatAi(key, makeClient, 'api.mistral.ai', '/v1',
@@ -497,6 +528,7 @@ KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
       'chatgpt' => OpenAi(key, makeClient),
       'claude' => Anthropic(key, makeClient),
       'gemini' => Gemini(key, makeClient),
+      'ollama' => OwnComputerAi(ownComputer(key), makeClient),
       _ => Perplexity(key, makeClient),
     };
 
@@ -509,10 +541,15 @@ const keyPages = {
   'gpt-oss': 'https://console.groq.com/keys',
   'mistral-small': 'https://console.mistral.ai/api-keys',
   'sea-lion': 'https://playground.sea-lion.ai',
+  'ollama': 'https://ollama.com/download',
 };
 
+/// Companies that pay B² when someone buys through a link here. There are none yet.
+/// A company in this list gets the words "We earn money if you buy" beside its link.
+const affiliates = <String>{};
+
 /// The company that gives out the key. It is not always the one that made the AI.
-String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', _ => a.maker };
+String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', 'ollama' => 'Ollama', _ => a.maker };
 
 /// AIs whose company gives a free key, by place. Google allows its free key for an app's users only outside
 /// Europe, the UK and Switzerland, so there Gemini is listed with the paid ones.
@@ -531,6 +568,7 @@ String startingModel(String ai, List<String> models) {
     'gpt-oss' => const ['gpt-oss-20b'],
     'mistral-small' => const ['mistral-small-latest', 'mistral-small'],
     'sea-lion' => const ['SEA-LION'],
+    'ollama' => const ['gpt-oss'],
     _ => const ['sonar'],
   }) {
     for (final m in models) {
@@ -538,24 +576,6 @@ String startingModel(String ai, List<String> models) {
     }
   }
   return models.first;
-}
-
-/// Dollars per million tokens in and out, plus a flat charge per answer.
-/// Estimates from prices checked December 24, 2026. Null means we do not know.
-({double inPrice, double outPrice, double each})? priceOf(String model) {
-  const table = {
-    'luna': (inPrice: .1, outPrice: .5, each: .0),
-    '6.3-astra': (inPrice: 8.0, outPrice: 40.0, each: .0),
-    'haiku-5-5': (inPrice: .1, outPrice: .5, each: .0),
-    'opus-5-6': (inPrice: 4.0, outPrice: 20.0, each: .0),
-    '3.1-flash-lite': (inPrice: .3, outPrice: 1.5, each: .0),
-    'neon': (inPrice: 3.0, outPrice: 15.0, each: .0),
-  };
-  if (model == 'sonar') return (inPrice: 1.0, outPrice: 1.0, each: .005);
-  for (final e in table.entries) {
-    if (model.contains(e.key)) return e.value;
-  }
-  return null;
 }
 
 /// Stands in for the built-in AIs in a test copy. It is not an AI: every answer is written here.
@@ -586,6 +606,14 @@ class PracticeAi extends Ai {
       Ask.watchdog => 'Check this: the \$300 figure is a guess with no source. Look up a current price before relying on it.',
       Ask.codeReview =>
         'Practice review: average() fails when the list is empty, because it divides by zero.\n\n```python\ndef average(numbers):\n    return sum(numbers) / len(numbers) if numbers else 0\n```',
+      Ask.dispatch => jsonEncode([
+          for (final m in RegExp(r'^\[(\S+)\] (.+)$', multiLine: true).allMatches(r.text))
+            {'who': m[1], 'task': 'Practice job for ${m[2]!.split(' (').first}', 'done': 'One short piece is written'},
+        ]),
+      Ask.work => 'Practice work: one short piece, as asked.',
+      Ask.check => 'OK',
+      Ask.report => 'Practice report: every piece is in, and the sale starts on Saturday. About 90% of shops do this.',
+      Ask.filter => 'Check this: "About 90% of shops do this" has no source.',
       Ask.improve => _improve(r.text),
       Ask.safety => _safety(r.text),
     };
