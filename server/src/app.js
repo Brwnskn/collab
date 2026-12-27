@@ -351,7 +351,7 @@ export function createApp({
     });
   }
 
-  // Adds the time since the last sign of life. More than 5 quiet minutes is a pause and does not count.
+  // Adds the time since the last sign of life. More than 10 quiet minutes is a pause and does not count.
   async function beat(accountId, offset) {
     const [today, week] = calendar(offset);
     const now = clock();
@@ -362,7 +362,7 @@ export function createApp({
          ms = CASE WHEN week < ?3 THEN 0 ELSE ms END
             + CASE WHEN ?4 - last_active BETWEEN 0 AND ?5 THEN ?4 - last_active ELSE 0 END,
          week = max(week, ?3), last_active = max(last_active, ?4)
-       RETURNING *`, accountId, today, week, now, 5 * MINUTE);
+       RETURNING *`, accountId, today, week, now, 10 * MINUTE);
   }
 
   async function active(request) {

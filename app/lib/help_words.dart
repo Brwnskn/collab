@@ -98,7 +98,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Plans and limits", topics: [
       (title: "What the free plan gives you", text: "You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The time you have left always shows under the message box. You also see ads."),
-      (title: "How active time is counted", text: "Time counts while you chat. It pauses when nothing has happened for 5 minutes. Reading old chats and plans is always open, even when the hours are used up."),
+      (title: "How active time is counted", text: "Time counts while you chat. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up."),
       (title: "What the paid plan gives you", text: "The paid plan has no time limit, no 20-message daily cap, no ads, and room for eight AIs at the table instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges."),
       (title: "Cancel", text: "Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first."),
     ]),
@@ -234,7 +234,7 @@ const tipWords = <String, List<String>>{
     "Not sure who should lead? Let CollabRater suggest a lead AI.",
     "Free hours start again on Monday.",
     "Free messages start again at midnight.",
-    "Active time pauses when nothing happens for 5 minutes.",
+    "Active time pauses when nothing happens for 10 minutes.",
     "You can always read your old chats, even when your hours are used up.",
     "Your chats stay on this device, locked.",
     "Make a backup now and then, and keep it somewhere else.",

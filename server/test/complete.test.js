@@ -104,8 +104,8 @@ test('10 free hours a week, counting only active time', async () => {
   await active();
   w.now += 4 * MIN;
   assert.equal((await active()).seconds, 240);
-  w.now += 6 * MIN;
-  assert.equal((await active()).seconds, 240, 'more than 5 quiet minutes is a pause');
+  w.now += 11 * MIN;
+  assert.equal((await active()).seconds, 240, 'more than 10 quiet minutes is a pause');
   for (let i = 0; i < 125; i++) { w.now += 5 * MIN; await active(); }
   assert.equal((await w.turn(me)).result, 'hours');
   w.now = Date.UTC(2026, 11, 28, 1);

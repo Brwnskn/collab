@@ -442,13 +442,13 @@ class Workspace extends ChangeNotifier {
 
   // --- Limits ---
 
-  /// Counts free time only while the user is active, and pauses after 5 quiet minutes.
+  /// Counts free time only while the user is active, and pauses after 10 quiet minutes.
   void tick(int seconds) {
     final now = _clock();
     final before = usage.week;
     usage.refresh(now);
     final last = _lastActive;
-    if (!paid && last != null && (busy || teamGoing || now.difference(last) < const Duration(minutes: 5))) {
+    if (!paid && last != null && (busy || teamGoing || now.difference(last) < const Duration(minutes: 10))) {
       usage.seconds += seconds;
       _sinceBeat += seconds;
       if (relay != null && _sinceBeat >= 60) {

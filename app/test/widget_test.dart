@@ -498,13 +498,13 @@ void main() {
       expect(await w.send('new week'), isTrue);
     });
 
-    test('free time pauses after 5 quiet minutes', () async {
+    test('free time pauses after 10 quiet minutes', () async {
       var now = DateTime(2026, 12, 25, 12);
       final w = await workspace(clock: () => now);
       w.tick(60);
       expect(w.usage.seconds, 0, reason: 'having the app open does not count');
       await w.send('hello');
-      now = now.add(const Duration(minutes: 4));
+      now = now.add(const Duration(minutes: 9));
       w.tick(60);
       now = now.add(const Duration(minutes: 2));
       w.tick(60);
