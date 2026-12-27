@@ -346,3 +346,9 @@
 1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
 378|Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta.
 379|Väri
+380|Lisää
+381|Pyöreä pöytä
+382|Isäntä
+383|Viimeisimmät keskustelut
+384|{ai} liittyi pyöreään pöytään.
+385|{ai} poistui pyöreästä pöydästä.

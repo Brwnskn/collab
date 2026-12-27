@@ -50,6 +50,7 @@ class Message {
     required this.name,
     this.text = '',
     this.problem,
+    this.color,
     List<Source>? sources,
     List<Proposal>? proposals,
     List<Attachment>? files,
@@ -64,6 +65,7 @@ class Message {
         name: j['name'],
         text: j['text'],
         problem: j['problem'],
+        color: j['color'],
         sources: _list(j['sources'], Source.fromJson),
         proposals: _list(j['proposals'], Proposal.fromJson),
         files: _list(j['files'], Attachment.fromJson),
@@ -77,6 +79,9 @@ class Message {
 
   /// A short name for what went wrong, turned into words by the screen.
   String? problem;
+
+  /// The AI's color when it wrote this, by its place in the palette.
+  final int? color;
   List<Source> sources;
   List<Proposal> proposals;
   List<Attachment> files;
@@ -87,6 +92,7 @@ class Message {
         'name': name,
         'text': text,
         'problem': problem,
+        if (color != null) 'color': color,
         'sources': [for (final s in sources) s.toJson()],
         'proposals': [for (final p in proposals) p.toJson()],
         'files': [for (final f in files) f.toJson()],

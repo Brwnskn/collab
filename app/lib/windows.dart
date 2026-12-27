@@ -49,7 +49,8 @@ class AiWindows extends StatelessWidget {
   Widget _ai(BuildContext context, Chat c, Seat seat, bool thin, int lines) {
     final t = T.of(context);
     final ai = aiById(seat.ai);
-    final color = aiInk(context, seat.ai, w.settings.colors);
+    final fill = aiColor(seat.ai, w.settings.colors);
+    final color = onColor(fill);
     final working = w.thinking == seat.ai;
     final newest = working && w.live?.who == seat.ai && w.live!.text.isNotEmpty
         ? w.live
@@ -64,22 +65,22 @@ class AiWindows extends StatelessWidget {
     final role = [if (seat.ai == c.lead) t.lead, if (seat.job.trim().isNotEmpty) seat.job.trim()].join(' · ');
     return _Frame(
       key: Key('window-${seat.ai}'),
-      color: color,
+      fill: fill,
       strong: working || open == seat.ai,
       thin: thin,
       expanded: open == seat.ai,
       onTap: () => onTap(seat.ai),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          SeatMark(ai.name, aiColor(seat.ai, w.settings.colors), size: thin ? 24 : 32),
+          SeatMark(ai.name, color, size: thin ? 24 : 32),
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(ai.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, fontSize: thin ? 13 : 15)),
+              Text(ai.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin ? 13 : 15)),
               if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w600)),
             ]),
           ),
-          if (waiting > 0) Badge(label: Text('$waiting'), backgroundColor: color),
+          if (waiting > 0) Badge(label: Text('$waiting'), backgroundColor: color, textColor: fill),
         ]),
         SizedBox(height: thin ? 6 : 8),
         // The little line that shows who is at work.
@@ -92,7 +93,7 @@ class AiWindows extends StatelessWidget {
         ),
         if (lines > 0) ...[
           SizedBox(height: thin ? 5 : 8),
-          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: thin ? 12 : 13, height: 1.35)),
+          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: thin ? 12 : 13, height: 1.35)),
         ],
       ]),
     );
@@ -100,22 +101,23 @@ class AiWindows extends StatelessWidget {
 
   Widget _you(BuildContext context) {
     final t = T.of(context);
-    final color = Theme.of(context).colorScheme.primary;
+    // The user is always white with black words, in light and dark.
+    const color = Colors.black;
     return _Frame(
       key: const Key('window-you'),
-      color: color,
+      fill: Colors.white,
       strong: false,
       onTap: onYou,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          CircleAvatar(radius: 16, backgroundColor: color, child: Icon(Icons.person, size: 20, color: Theme.of(context).colorScheme.onPrimary)),
+          CircleAvatar(radius: 16, backgroundColor: color, child: Icon(Icons.person, size: 20, color: Colors.white)),
           const SizedBox(width: 8),
-          Expanded(child: Text(t.you, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15))),
+          Expanded(child: Text(t.you, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: 15))),
         ]),
         const SizedBox(height: 8),
         SizedBox(height: 3, child: ColoredBox(color: color.withValues(alpha: .28))),
         const SizedBox(height: 8),
-        Text(left, maxLines: 4, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, height: 1.35)),
+        Text(left, maxLines: 4, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontSize: 13, height: 1.35)),
       ]),
     );
   }
@@ -146,9 +148,9 @@ class SeatMark extends StatelessWidget {
 }
 
 class _Frame extends StatelessWidget {
-  const _Frame({super.key, required this.color, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false});
+  const _Frame({super.key, required this.fill, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false});
   final bool thin;
-  final Color color;
+  final Color fill;
   final bool strong;
   final bool? expanded;
   final VoidCallback onTap;
@@ -164,9 +166,9 @@ class _Frame extends StatelessWidget {
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
         decoration: BoxDecoration(
-          color: strong ? Color.alphaBlend(color.withValues(alpha: .08), colors.surface) : colors.surface,
+          color: fill,
           borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: strong ? color : colors.outlineVariant, width: strong ? 2 : 1),
+          border: Border.all(color: strong ? colors.onSurface : colors.outlineVariant, width: strong ? 3 : 1),
         ),
         child: Material(
           type: MaterialType.transparency,

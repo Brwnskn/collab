@@ -377,3 +377,9 @@ keyLimit
 keyFailed
 freeTip
 color
+more
+roundTable
+host
+recentChats
+joinedTable
+leftTable

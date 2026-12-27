@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.",
-  "color": "Värv"
+  "color": "Värv",
+  "more": "Veel",
+  "roundTable": "Ümarlaud",
+  "host": "Võõrustaja",
+  "recentChats": "Hiljutised vestlused",
+  "joinedTable": "{ai} liitus ümarlauaga.",
+  "leftTable": "{ai} lahkus ümarlauast."
 }

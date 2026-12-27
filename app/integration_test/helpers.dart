@@ -75,6 +75,13 @@ Future<void> picture(WidgetTester tester, String name) async {
   }
 }
 
+/// Opens the menu on the left, where a small screen hides it, and More inside it.
+Future<void> menu(WidgetTester tester, {bool more = true}) async {
+  if (find.byKey(const Key('more')).evaluate().isEmpty) await press(tester, find.byTooltip('Your chats'));
+  await waitFor(tester, find.byKey(const Key('more')));
+  if (more && find.byKey(const Key('settings')).evaluate().isEmpty) await press(tester, find.byKey(const Key('more')));
+}
+
 /// Signs up, chats, approves a change, and looks at every main window.
 Future<void> firstUse(WidgetTester tester) async {
   await app.main();
@@ -110,23 +117,23 @@ Future<void> firstUse(WidgetTester tester) async {
   await waitFor(tester, find.text('1. Decide what finished looks like'));
   await picture(tester, '3-plan');
   await closePanel(tester);
-  if (find.byKey(const Key('settings')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
-  await press(tester, find.text('Settings'));
+  await menu(tester);
+  await press(tester, find.byKey(const Key('settings')));
   await picture(tester, '4-settings');
   await closePanel(tester);
   await press(tester, find.text('Remove ads'));
   await picture(tester, '5-plans');
   await closePanel(tester);
-  if (find.byKey(const Key('help')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+  await menu(tester);
   await press(tester, find.byKey(const Key('help')));
   await press(tester, find.text('Getting started'));
   await picture(tester, '5-help');
   await closePanel(tester);
-  if (find.byKey(const Key('ais')).evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+  await menu(tester);
   await press(tester, find.byKey(const Key('ais')));
   await picture(tester, '5-lists');
   await closePanel(tester);
-  if (find.text('Writing editor').evaluate().isEmpty) await press(tester, find.byType(PopupMenuButton<int>));
+  await menu(tester, more: false);
   await press(tester, find.text('Writing editor'));
   await tester.pump(const Duration(seconds: 1));
   await picture(tester, '6-editor');

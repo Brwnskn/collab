@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Tens 10 horas grátis por semana. Usa-as de uma só vez ou cerca de 1 hora e 26 minutos por dia. Quando acabarem, o chat para até segunda-feira, a menos que tenhas o plano pago.",
-  "color": "Cor"
+  "color": "Cor",
+  "more": "Mais",
+  "roundTable": "Mesa redonda",
+  "host": "Anfitrião",
+  "recentChats": "Conversas recentes",
+  "joinedTable": "{ai} entrou na mesa redonda.",
+  "leftTable": "{ai} saiu da mesa redonda."
 }

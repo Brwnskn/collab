@@ -346,3 +346,9 @@
 1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
 378|Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket.
 379|Barva
+380|Več
+381|Okrogla miza
+382|Gostitelj
+383|Nedavni klepeti
+384|{ai} je zdaj za okroglo mizo.
+385|{ai} ni več za okroglo mizo.

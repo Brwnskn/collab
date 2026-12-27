@@ -669,5 +669,25 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.",
-  "color": "Color"
+  "color": "Color",
+  "more": "More",
+  "roundTable": "Round Table",
+  "host": "Host",
+  "recentChats": "Recent chats",
+  "joinedTable": "{ai} has joined the Round Table.",
+  "@joinedTable": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "leftTable": "{ai} has left the Round Table.",
+  "@leftTable": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Co tydzień masz 10 darmowych godzin. Wykorzystaj je naraz albo około 1 godziny i 26 minut dziennie. Gdy się skończą, czat zatrzyma się do poniedziałku, chyba że masz płatny plan.",
-  "color": "Kolor"
+  "color": "Kolor",
+  "more": "Więcej",
+  "roundTable": "Okrągły stół",
+  "host": "Gospodarz",
+  "recentChats": "Ostatnie czaty",
+  "joinedTable": "{ai} dołącza do okrągłego stołu.",
+  "leftTable": "{ai} opuszcza okrągły stół."
 }

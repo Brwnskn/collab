@@ -346,3 +346,9 @@
 1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
 378|Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.
 379|Värv
+380|Veel
+381|Ümarlaud
+382|Võõrustaja
+383|Hiljutised vestlused
+384|{ai} liitus ümarlauaga.
+385|{ai} lahkus ümarlauast.

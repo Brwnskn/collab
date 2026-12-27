@@ -359,6 +359,7 @@ class ProposalCard extends StatelessWidget {
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
+        color: Theme.of(context).colorScheme.surface,
         borderRadius: BorderRadius.circular(11),
       ),
       child: Gap(space: 6, [

@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Kiekvieną savaitę turi 10 nemokamų valandų. Išnaudok jas iš karto arba maždaug po 1 valandą 26 minutes per dieną. Kai jos baigsis, pokalbis sustos iki pirmadienio, nebent turi mokamą planą.",
-  "color": "Spalva"
+  "color": "Spalva",
+  "more": "Daugiau",
+  "roundTable": "Apskritasis stalas",
+  "host": "Šeimininkas",
+  "recentChats": "Naujausi pokalbiai",
+  "joinedTable": "{ai} prisijungė prie apskritojo stalo.",
+  "leftTable": "{ai} paliko apskritąjį stalą."
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'ai.dart';
 import 'l10n/app_localizations.dart';
+import 'models.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
@@ -47,25 +48,20 @@ int colorPlace(String ai, Map<String, int> chosen) {
 
 Color aiColor(String ai, Map<String, int> chosen) => Color(palette[colorPlace(ai, chosen)]);
 
-double _contrast(Color a, Color b) {
-  final x = a.computeLuminance() + .05, y = b.computeLuminance() + .05;
-  return x > y ? x / y : y / x;
+/// Black words on a color, or white ones when the color is too dark for black.
+Color onColor(Color color) => color.computeLuminance() >= .175 ? Colors.black : Colors.white;
+
+/// The color a message was written in. It stays, even after the user picks another color for that AI.
+Color messageColor(Message m) => Color(palette[m.color ?? aiColors[m.who] ?? 156]);
+
+/// Buttons inside a colored box use the box's word color.
+Widget inked(BuildContext context, Color ink, Widget child) {
+  final theme = Theme.of(context);
+  return Theme(
+    data: theme.copyWith(textButtonTheme: TextButtonThemeData(style: TextButton.styleFrom(foregroundColor: ink).merge(theme.textButtonTheme.style))),
+    child: child,
+  );
 }
-
-/// The same color, made darker or lighter only as far as needed to be easy to read as words on this background.
-Color readable(Color color, Color background) {
-  final end = background.computeLuminance() > .18 ? Colors.black : Colors.white;
-  for (var step = 0; step < 20; step++) {
-    final c = Color.lerp(color, end, step / 20)!;
-    if (_contrast(c, background) >= 4.5) return c;
-  }
-  return end;
-}
-
-Color aiInk(BuildContext context, String ai, Map<String, int> chosen) =>
-    readable(aiColor(ai, chosen), Theme.of(context).colorScheme.surface);
-
-Color onColor(Color color) => color.computeLuminance() > .18 ? Colors.black : Colors.white;
 
 /// Lets the user give an AI any of the colors, even one another AI has.
 Future<void> showColors(BuildContext context, Workspace w, String ai) => showPanel(

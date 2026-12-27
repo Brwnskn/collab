@@ -28,8 +28,20 @@ Install CollabRater there, choose I already have an account, and enter the same 
 2. Type what you want in the message box.
 3. Tap Send.
 The lead AI answers for the group. A supporting AI speaks up when it has something to add or disagrees.
-! The main screen: The full CollabRater screen with labels on the menu, the AI team, the Shared plan button, the message box, the paperclip, the microphone and the Send button. This is the most useful picture in the whole help menu.
+! The main screen: The full CollabRater screen with labels on the menu, the Round Table, the Shared plan button, the message box, the paperclip, the microphone and the Send button. This is the most useful picture in the whole help menu.
 
+# The Round Table
+## Understand the Round Table
+The Round Table is you and up to three AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
+Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many of the three AI places are taken.
+## Who has which color
+Each AI has its own color. Its box and its messages have that color behind them, and its name is always shown too. On dark colors the words turn white. Your own box and messages are white with black words.
+To change an AI's color, tap the paint palette in its box and choose one of 160. Messages it has already written keep the color they had.
+## Add or remove an AI
+To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first.
+## What happens when you replace an AI?
+Remove one AI and add another. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
+The new AI receives the latest part of the group conversation, up to 40 messages. It does not receive files you added earlier, so add them again if it needs them. With a paid AI, sending the earlier conversation can add to your cost.
 # Your AI team
 ## AIs with a free key
 Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too.
@@ -39,12 +51,12 @@ Google and Mistral may use what you type on a free key to improve their AIs. Don
 ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill.
 ! Free and paid AIs: One column with two groups. On top, "AIs with a free key". Below, "AIs whose company charges you". Every name has a key beside it.
 ## Choose your AIs
-Open AIs from the menu, or tap Choose your AIs in the AI team panel. Tick up to three, in any mix of free and paid. To swap one, untick it first, then tick another.
+Open the menu, tap More, then AIs. Or tap Choose your AIs under the Round Table. Tick up to three, in any mix of free and paid. To swap one, untick it first, then tick another.
 ## Choose the lead AI
 The lead AI answers for the group, so you get one clear answer instead of three. Tap Make lead beside any AI to change it. Not sure which to pick? Under Suggest a lead AI for, choose the kind of task, and CollabRater picks one that is good at it.
 ! The lead AI: Three round faces at a table, each in its own color. The middle one has a small star and a speech bubble. The other two pass notes to it.
 ## Give each AI a job
-In the AI team panel, each AI has a box called What it works on. Write a short job there, such as "check the numbers" or "write for beginners". It is optional, and you can change it at any time.
+In the menu, under the Round Table, each AI has a box called What it works on. Write a short job there, such as "check the numbers" or "write for beginners". It is optional, and you can change it at any time.
 ## Let the AIs talk it over
 AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, the lead AI answers right away. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
 ! Follow-up rounds: A simple loop of three arrows between three AIs, with a counter going 1, 2, 3, and one final answer coming out.
@@ -78,7 +90,7 @@ Keys and costs shows an estimate of what your keys cost this month, and each cha
 ## Send a message
 Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter starts a new line. While the AIs work, Send turns into Stop.
 ## Ask just one AI
-Below the message box, change To everyone to the name of one AI. Only that AI answers.
+Below the message box, change To everyone to the name of one AI. Only that AI answers. You can also tap an AI's box above the conversation. This is not private: the other AIs can still read what you write there.
 ## Add a file
 Tap the paperclip and choose a file, up to 10 MB. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
 ! What each AI can read: A small table with file icons across the top and "Free AIs" and "Paid AIs" down the side, with check marks.
@@ -87,7 +99,7 @@ Tap the microphone and talk. Your words go into the message box, and nothing is 
 ## Hear the answers
 Tap Listen under an answer, or Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
 ## Search the web
-Turn on Web search in the AI team panel. It works for AIs on your own key, and it can cost extra. The sources are listed under the answer, and you can tap each one to open it.
+Tap the controls button beside Shared plan and turn on Web search. It works for AIs on your own key, and it can cost extra. The sources are listed under the answer, and you can tap each one to open it.
 ## Get one combined answer
 When more than one AI has answered, tap Combine into one answer. You get a single answer made from all of them.
 ! Combining answers: Three speech bubbles in three colors flowing into one larger bubble.

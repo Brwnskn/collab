@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod.",
-  "color": "Szín"
+  "color": "Szín",
+  "more": "Több",
+  "roundTable": "Kerekasztal",
+  "host": "Házigazda",
+  "recentChats": "Legutóbbi csevegések",
+  "joinedTable": "{ai} csatlakozott a kerekasztalhoz.",
+  "leftTable": "{ai} elhagyta a kerekasztalt."
 }

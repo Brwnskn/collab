@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Имаш 10 безплатни часа всяка седмица. Използвай ги наведнъж или по около 1 час и 26 минути на ден. Когато свършат, чатът спира до понеделник, освен ако нямаш платения план.",
-  "color": "Цвят"
+  "color": "Цвят",
+  "more": "Още",
+  "roundTable": "Кръгла маса",
+  "host": "Домакин",
+  "recentChats": "Скорошни чатове",
+  "joinedTable": "{ai} се присъедини към кръглата маса.",
+  "leftTable": "{ai} напусна кръглата маса."
 }

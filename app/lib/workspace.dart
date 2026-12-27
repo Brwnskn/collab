@@ -7,6 +7,7 @@ import 'package:http/http.dart' as http;
 
 import 'ai.dart';
 import 'api.dart';
+import 'colors.dart';
 import 'models.dart';
 import 'relay.dart';
 import 'safety.dart';
@@ -354,13 +355,28 @@ class Workspace extends ChangeNotifier {
     if (busy) return;
     final at = c.seats.indexWhere((s) => s.ai == ai);
     if (at >= 0) {
-      if (c.seats.length > 1) c.seats.removeAt(at);
+      if (c.seats.length > 1) {
+        c.seats.removeAt(at);
+        _note(c, ai, 'left');
+      }
     } else if (c.seats.length < 3 && usable(ai)) {
       c.seats.add(Seat(ai));
+      _note(c, ai, 'joined');
     }
     _fixTeam(c);
     settings.team = [for (final s in c.seats) s.ai];
     changed();
+  }
+
+  /// Says in the conversation who came and went. Changing one's mind right away leaves no trace.
+  void _note(Chat c, String ai, String what) {
+    if (c.messages.isEmpty) return;
+    final last = c.messages.last;
+    if (last.who == 'notice' && last.name == _nameOf(ai) && last.problem == (what == 'left' ? 'joined' : 'left')) {
+      c.messages.removeLast();
+    } else {
+      c.messages.add(Message(who: 'notice', name: _nameOf(ai), problem: what));
+    }
   }
 
   void setLead(Chat c, String ai) {
@@ -769,7 +785,7 @@ class Workspace extends ChangeNotifier {
 
   /// Lets one AI speak. A failure is shown in its place, and the others carry on.
   Future<void> _speak(Chat c, String ai, Ask ask, String part, {bool quietIfAgree = false}) async {
-    final message = Message(who: ai, name: _nameOf(ai));
+    final message = Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
     thinking = ai;
     live = quietIfAgree ? null : message;
     notifyListeners();

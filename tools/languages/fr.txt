@@ -346,3 +346,9 @@
 1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
 378|Tu as 10 heures gratuites chaque semaine. Utilise-les en une fois, ou environ 1 heure 26 par jour. Quand elles sont épuisées, la discussion s’arrête jusqu’à lundi, sauf si tu as le forfait payant.
 379|Couleur
+380|Plus
+381|Table ronde
+382|Hôte
+383|Discussions récentes
+384|{ai} a rejoint la table ronde.
+385|{ai} a quitté la table ronde.

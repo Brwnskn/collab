@@ -322,3 +322,9 @@ keyLimit|Your AIs have reached their company’s limit for now. Wait a minute an
 keyFailed|Your key didn’t work, so nothing was sent. Check it under Keys and costs.|Dein Schlüssel hat nicht funktioniert, deshalb wurde nichts gesendet. Prüfe ihn unter den Schlüsseln und Kosten.
 freeTip|You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.|Du hast jede Woche 10 kostenlose Stunden. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Wenn sie aufgebraucht sind, stoppt der Chat bis Montag, außer du hast den bezahlten Tarif.
 color|Color|Farbe
+more|More|Mehr
+roundTable|Round Table|Runder Tisch
+host|Host|Gastgeber
+recentChats|Recent chats|Letzte Chats
+joinedTable|{ai} has joined the Round Table.|{ai} ist jetzt am Runden Tisch.
+leftTable|{ai} has left the Round Table.|{ai} hat den Runden Tisch verlassen.

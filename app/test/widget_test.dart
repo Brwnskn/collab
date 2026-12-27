@@ -80,6 +80,12 @@ Future<void> tap(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
+/// Opens the menu on the left, where a small screen hides it, and More inside it.
+Future<void> menu(WidgetTester tester, {bool more = true}) async {
+  if (find.byKey(const Key('more')).evaluate().isEmpty) await tap(tester, find.byTooltip('Your chats'));
+  if (more && find.byKey(const Key('settings')).evaluate().isEmpty) await tap(tester, find.byKey(const Key('more')));
+}
+
 Future<void> say(WidgetTester tester, World world, String text) async {
   await tester.enterText(find.byKey(const Key('message')), text);
   await tester.tap(find.byKey(const Key('send')));
@@ -121,6 +127,7 @@ void main() {
         await tap(tester, find.text('Sign in'));
         expect(find.text('What should they work on?'), findsOneWidget);
       }
+      await menu(tester);
       await tap(tester, find.byKey(const Key('settings')));
       await tap(tester, find.text('Your account').last);
       expect(find.text('Signed in as carl@example.com'), findsOneWidget);
@@ -225,7 +232,7 @@ void main() {
     for (final size in const [Size(320, 640), Size(1400, 950)]) {
       testWidgets('every topic opens and fits at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
-        if (size.width < 1080) await tap(tester, find.byType(PopupMenuButton<int>));
+        await menu(tester);
         await tap(tester, find.byKey(const Key('help')));
         for (final s in helpWords['en']!) {
           await tap(tester, find.text(s.title).last);
@@ -260,6 +267,7 @@ void main() {
 
     testWidgets('AIs in the menu lists the free ones and the paid ones in one column', (tester) async {
       final world = await open(tester, signIn: true);
+      await menu(tester);
       await tap(tester, find.byKey(const Key('ais')));
       final free = find.text('GPT-OSS 20B').last;
       final paid = find.byKey(const Key('ai-chatgpt'));
@@ -1109,47 +1117,59 @@ void main() {
           await tester.pumpAndSettle();
         }
 
-        final wide = size.width >= 1080;
-        if (!wide) {
-          await tap(tester, find.byTooltip('Your chats'));
+        await openAndClose(() async {
+          await menu(tester, more: false);
           expect(find.byKey(const Key('newChat')), findsOneWidget);
-          await tester.tapAt(Offset(size.width - 5, 300));
-          await tester.pumpAndSettle();
-          await tap(tester, find.byTooltip('AI team'));
-          expect(find.byKey(const Key('chooseAis')), findsOneWidget);
-          await openAndClose(() => tap(tester, find.byKey(const Key('chooseAis'))));
-          await tester.tapAt(const Offset(5, 300));
-          await tester.pumpAndSettle();
-          await tap(tester, find.byTooltip('Flags and limits'));
-          expect(find.textContaining('messages left today'), findsWidgets);
-          await tap(tester, find.text('Close'));
-        }
+          await tap(tester, find.byKey(const Key('chooseAis')));
+        });
+        await openAndClose(() => tap(tester, find.byKey(const Key('options'))));
         await openAndClose(() => tap(tester, find.byKey(const Key('plan'))));
-        for (final item in ['Projects', 'Settings']) {
-          await openAndClose(() async {
-            if (!wide) await tap(tester, find.byType(PopupMenuButton<int>));
-            await tap(tester, find.text(item).last);
-          });
-        }
+        await openAndClose(() async {
+          await menu(tester);
+          await tap(tester, find.text('Projects').last);
+        });
+        await openAndClose(() async {
+          await menu(tester);
+          await tap(tester, find.byKey(const Key('settings')));
+        });
         await close(tester, world);
       });
     }
   });
 
-  test('every AI has its own color, and all 160 can be read as words', () {
+  test('every AI has its own color, and words can be read on all 160', () {
     expect(palette.toSet(), hasLength(160));
     expect(aiColors.keys.toSet(), allAis.map((a) => a.id).toSet());
     expect(aiColors.values.toSet(), hasLength(allAis.length));
-    for (final background in const [Color(0xFFFFFCFA), Color(0xFF1F282D)]) {
-      for (final c in palette) {
-        final a = readable(Color(c), background).computeLuminance() + .05, b = background.computeLuminance() + .05;
-        expect(a > b ? a / b : b / a, greaterThanOrEqualTo(4.5));
-      }
+    for (final c in palette) {
+      final a = Color(c).computeLuminance() + .05, b = onColor(Color(c)).computeLuminance() + .05;
+      expect(a > b ? a / b : b / a, greaterThanOrEqualTo(4.5), reason: c.toRadixString(16));
     }
     // The user's choice wins, may copy another AI's color, and is kept.
     final kept = Settings.fromJson((Settings()..colors = {'claude': 85}).toJson());
     expect(aiColor('claude', kept.colors), aiColor('chatgpt', const {}));
     expect(aiColor('claude', const {'claude': 999}), aiColor('claude', const {}));
+  });
+
+  test('old messages keep their color, and the chat says who left and joined', () async {
+    final w = await workspace();
+    final c = w.current!;
+    w.toggleAi(c, 'mistral-small');
+    w.toggleAi(c, 'mistral-small');
+    expect(c.messages, isEmpty, reason: 'nothing to tell before the first message');
+    await w.send('Plan a bike shop sale');
+    final said = c.messages.firstWhere((m) => m.who == 'gpt-oss');
+    final before = messageColor(said);
+    w.settings.colors['gpt-oss'] = 3;
+    expect(messageColor(said), before);
+    expect(messageColor(Message.fromJson(said.toJson())), before);
+    final count = c.messages.length;
+    w.toggleAi(c, 'gpt-oss');
+    expect(c.messages.last.problem, 'left');
+    expect(c.messages, hasLength(count + 1));
+    expect(c.messages, contains(said));
+    w.toggleAi(c, 'gpt-oss');
+    expect(c.messages, hasLength(count), reason: 'changing your mind right away leaves no trace');
   });
 
   test('a device in a language the app does not have gets English', () {

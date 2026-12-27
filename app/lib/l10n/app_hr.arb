@@ -378,5 +378,11 @@
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
   "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
   "freeTip": "Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket.",
-  "color": "Boja"
+  "color": "Boja",
+  "more": "Više",
+  "roundTable": "Okrugli stol",
+  "host": "Domaćin",
+  "recentChats": "Nedavni razgovori",
+  "joinedTable": "{ai} je sada za okruglim stolom.",
+  "leftTable": "{ai} više nije za okruglim stolom."
 }
