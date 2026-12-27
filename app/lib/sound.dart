@@ -51,22 +51,25 @@ void mixDown((List<Map<String, Object>>, String) job) {
       final sum = Float64List(count * 2);
       for (final (n, t) in tracks.indexed) {
         final rate = t['rate']! as int, channels = t['channels']! as int;
-        final start = at(t, 'start'), from = at(t, 'from'), long = max(0.0, at(t, 'to') - from);
-        final fadeIn = at(t, 'fadeIn'), fadeOut = at(t, 'fadeOut'), side = at(t, 'side'), volume = at(t, 'volume');
-        final left = volume * min(1, 1 - side), right = volume * min(1, 1 + side);
+        final start = at(t, 'start'), from = at(t, 'from');
+        final double long = max(0.0, at(t, 'to') - from);
+        final double fadeIn = at(t, 'fadeIn'), fadeOut = at(t, 'fadeOut'), side = at(t, 'side'), volume = at(t, 'volume');
+        final left = volume * min(1.0, 1 - side), right = volume * min(1.0, 1 + side);
         // The part of this track that falls in this second.
-        final a = max(0, (start * mixRate).round() - first), b = min(count, ((start + long) * mixRate).round() - first);
+        final int a = max(0, (start * mixRate).round() - first);
+        final int b = min(count, ((start + long) * mixRate).round() - first);
         if (a >= b) continue;
         final frames = lengths[n] ~/ (2 * channels);
         double place(int i) => (from + (first + i) / mixRate - start) * rate;
-        final low = max(0, place(a).floor()), high = min(frames, place(b).ceil() + 2);
+        final int low = max(0, place(a).floor());
+        final int high = min(frames, place(b).ceil() + 2);
         if (low >= high) continue;
         files[n].setPositionSync(low * 2 * channels);
         final bytes = files[n].readSync((high - low) * 2 * channels);
         final samples = ByteData.sublistView(bytes);
         final have = bytes.length ~/ (2 * channels);
         double sample(int frame, int channel) =>
-            frame < 0 || frame >= have ? 0 : samples.getInt16((frame * channels + min(channel, channels - 1)) * 2, Endian.little).toDouble();
+            frame < 0 || frame >= have ? 0.0 : samples.getInt16((frame * channels + min(channel, channels - 1)) * 2, Endian.little).toDouble();
         for (var i = a; i < b; i++) {
           final p = place(i) - low;
           final f = p.floor();
