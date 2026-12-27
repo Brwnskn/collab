@@ -205,8 +205,14 @@ class MainActivity : FlutterActivity() {
         val room = ByteBuffer.allocate(8 * 1024 * 1024)
         val info = MediaCodec.BufferInfo()
         // A video can only start on a whole picture, so the cut begins at the nearest one before the chosen time.
-        sources.first().first.seekTo(from, MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
-        val start = maxOf(0L, sources.first().first.sampleTime)
+        // Older phones can land much earlier, so look on from there for the last whole picture.
+        val first = sources.first().first
+        first.seekTo(from, MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
+        var start = maxOf(0L, first.sampleTime)
+        while (first.sampleTime in 0..from) {
+            if (first.sampleFlags and MediaExtractor.SAMPLE_FLAG_SYNC != 0) start = first.sampleTime
+            if (!first.advance()) break
+        }
         for ((source, place) in sources) {
             source.seekTo(start, MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
             while (true) {
