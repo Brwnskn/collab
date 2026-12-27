@@ -39,7 +39,7 @@ void main() {
     expect(again.chats.first.messages.first.text, 'Plan a sale for a bike shop');
     again.dispose();
 
-    if (find.byTooltip('Back').evaluate().isNotEmpty) await tester.tap(find.byTooltip('Back'));
+    if (find.byKey(const Key('closeEditor')).evaluate().isNotEmpty) await tester.tap(find.byKey(const Key('closeEditor')));
     await tester.pump(const Duration(seconds: 1));
     await say(tester, 'test crisis');
     await waitFor(tester, find.textContaining('988'));
@@ -90,7 +90,7 @@ void main() {
     await press(tester, find.byKey(const Key('yes')));
     await picture(tester, '8-setup-5');
     // A made-up key goes to each real company. The right answer is that company saying the key is wrong.
-    for (final ai in [...keyPages.keys]) {
+    for (final ai in [...keyPages.keys.where((a) => a != 'ollama')]) {
       final said = await tester.runAsync(() async {
         try {
           await w.addKey(ai, 'not-a-real-key');

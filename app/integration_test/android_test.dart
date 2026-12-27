@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:collabrater/device.dart';
 import 'package:collabrater/export.dart';
+import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/store.dart';
 import 'package:collabrater/tester.dart';
@@ -16,6 +17,7 @@ import 'package:integration_test/integration_test.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'helpers.dart';
+import 'small_video.dart';
 
 /// The real app on a real Android system. tools/android_check.py helps from outside.
 void main() {
@@ -65,6 +67,28 @@ void main() {
     expect(id, isNotEmpty);
     expect(await phoneId(), id);
     expect(await TesterLock.numberFor(id), matches(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$'));
+  });
+
+  testWidgets('sounds are opened, mixed and played, and a video is cut', (tester) async {
+    final folder = (await getTemporaryDirectory()).path;
+    final video = File('$folder/small.mp4')..writeAsBytesSync(base64Decode(smallVideo));
+    final how = await decodeSound(video.path, '$folder/small.pcm');
+    final length = File('$folder/small.pcm').lengthSync() / (2 * how.channels * how.rate);
+    expect(length, closeTo(3, .3));
+    final track = Track(name: 'tone', path: '$folder/small.pcm', rate: how.rate, channels: how.channels, length: length)
+      ..from = 1
+      ..start = 1;
+    mixDown(([track.toMap()], '$folder/mix.wav'));
+    expect(await mediaLength('$folder/mix.wav'), closeTo(3000, 350));
+    expect(await playMedia('$folder/mix.wav'), isTrue);
+    await stopPlaying();
+    expect(await mediaLength(video.path), closeTo(3000, 350));
+    expect((await videoFrame(video.path, 1000))!.length, greaterThan(100));
+    await cutVideo(video.path, '$folder/cut.mp4', 1000, 2000, sound: true);
+    expect(await mediaLength('$folder/cut.mp4'), closeTo(1050, 350));
+    expect((await videoFrame('$folder/cut.mp4', 0))!.length, greaterThan(100));
+    await cutVideo(video.path, '$folder/quiet.mp4', 1000, 2000, sound: false);
+    await expectLater(decodeSound('$folder/quiet.mp4', '$folder/none.pcm'), throwsA(isA<PlatformException>()));
   });
 
   testWidgets('voices and the microphone never break the app', (tester) async {

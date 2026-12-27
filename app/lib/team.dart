@@ -221,7 +221,7 @@ extension TeamWork on Workspace {
       } on AiProblem catch (e) {
         if (crew.stopped) throw const AiProblem('stopped');
         // Bots on one free key share its limit, so they wait their turn.
-        if (e.name != 'limit' || attempt >= 4 || practicePause == Duration.zero) rethrow;
+        if (e.name != 'limit' || attempt >= 11 || practicePause == Duration.zero) rethrow;
         for (var s = 0; s < 15 && !crew.stopped; s++) {
           await Future<void>.delayed(const Duration(seconds: 1));
         }
@@ -305,16 +305,26 @@ extension TeamWork on Workspace {
             ..problem = null;
         }
         changed();
-        // Three at a time, and one at a time on the user's own computer.
-        Future<void> hand(bool Function(Job) mine) async {
+        // Three at a time on a paid key. Bots on one free key, or on the user's own computer, take turns.
+        Future<void> hand(String ai) async {
           while (!crew.stopped) {
-            final next = open.where((j) => j.status == 'waiting' && mine(j)).firstOrNull;
+            final next = open.where((j) => j.status == 'waiting' && j.ai == ai).firstOrNull;
             if (next == null) return;
             await _doJob(crew, c, next, goal);
+            if (next.problem != 'limit') continue;
+            // The key is used up, so there is no point in making the others wait for it.
+            for (final j in open.where((j) => j.status == 'waiting' && j.ai == ai)) {
+              j
+                ..status = 'failed'
+                ..problem = 'limit';
+            }
           }
         }
 
-        await Future.wait([for (var i = 0; i < 3; i++) hand((j) => j.ai != 'ollama'), hand((j) => j.ai == 'ollama')]);
+        await Future.wait([
+          for (final ai in {for (final j in open) j.ai})
+            for (var i = 0; i < (ai == 'ollama' || freeKey.any((a) => a.id == ai) ? 1 : 3); i++) hand(ai),
+        ]);
         if (crew.stopped) throw const AiProblem('stopped');
 
         // Each manager puts its bots' work together and brings it to the table.
