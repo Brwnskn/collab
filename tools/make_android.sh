@@ -21,6 +21,9 @@ android {
         keyPassword = "collabrater-test"
     }
     if (System.getenv("STORE_BUILD") == null) defaultConfig.applicationIdSuffix = ".test"
+    // Android's code-style checker crashes on a comment in the camera add-on ("this is a bug in lint").
+    // The app's own checks and the tests on two phones still run. Try taking this out after a newer Android build tool.
+    lint { checkReleaseBuilds = false }
 }
 END
 # The build asks for more memory than GitHub's machine has.
