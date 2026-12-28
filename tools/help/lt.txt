@@ -1,0 +1,413 @@
+# Pirmieji žingsniai
+## Įdiek CollabRater
+1. Atidaryk savo įrenginio programėlių parduotuvę ir ieškok CollabRater, parašyto vienu žodžiu.
+2. Pasirink Įdiegti ir palauk, kol baigsis.
+3. Atidaryk CollabRater. Kol kraunasi, matai pradžios puslapį, o tada gali prisijungti.
+CollabRater veikia „Windows“ ir „Android“ 7 arba naujesnėje versijoje.
+## Įdiek privačią bandomąją kopiją „Android“ įrenginyje
+1. Atidaryk failą, kurį tau atsiuntė.
+2. Jei „Android“ klausia, leisk diegti iš šio šaltinio. „Android“ gali ir perspėti, nes bandomoji kopija nėra iš parduotuvės.
+3. Atidaryk programėlę. Ji parodo numerį, priklausantį tavo telefonui. Nusiųsk šį numerį žmogui, iš kurio gavai kopiją.
+4. Įklijuok kodą, kurį jis atsiųs, ir atidaryk CollabRater.
+Kodas veikia tik viename telefone ir baigia galioti nustatytą dieną.
+## Susikurk paskyrą
+1. Pasirink Sukurti paskyrą.
+2. Pasirink savo gimimo mėnesį ir metus, pažymėk langelį, kuriame sakoma, kad tau 18 metų ar daugiau, ir paliesk Tęsti. Tavo gimimo data neišsaugoma.
+3. Perskaityk saugumo pranešimą ir su juo sutik.
+4. Įvesk savo el. paštą. Atsiųsime tau 6 skaitmenų kodą.
+5. Įvesk kodą. Jis galioja 10 minučių.
+6. Perskaityk naudojimo sąlygas ir privatumo pareiškimą, pažymėk langelį ir paliesk Sutinku ir tęsiu. Jei vėliau norėsi juos perskaityti dar kartą, atidaryk Nustatymai ir susirask Saugumas.
+Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmonėms gali tekti palaukti savo eilės. Kai ateis tavo eilė, parašysime tau el. paštu.
+## Prisijunk kitame įrenginyje
+Įdiek ten CollabRater, pasirink Jau turiu paskyrą ir įvesk tą patį el. paštą. Tavo planas keliauja su tavimi. Pokalbiai ir dokumentai nekeliauja, nes lieka įrenginyje, kuriame buvo sukurti. Kad juos perkeltum, senajame įrenginyje naudok Daryti kopiją, o naujajame Atkurti.
+## Pirmasis tavo pokalbis
+1. Iš sąrašo pasirink iki trijų DI arba palik tris jau parinktus.
+2. Žinutės lauke parašyk, ko nori.
+3. Paliesk Siųsti.
+Pagrindinis DI atsako už grupę. Pagalbinis DI įsiterpia, kai turi ką pridurti arba nesutinka.
+
+# Apskritasis stalas
+## Kas yra Apskritasis stalas
+Apskritasis stalas yra tu ir iki trijų DI viename pokalbyje. Šeimininkas esi tu, todėl visada turi vietą ir sprendi, kas dar sėdi prie stalo.
+Atidaryk meniu kairėje, kad pamatytum, kas yra prie stalo. Paliesk Apskritasis stalas, kad atidarytum arba uždarytum sąrašą. Šalia esantis skaičius rodo, kiek iš trijų DI vietų užimta.
+## Maži ekranai
+Mažame arba šonu pasuktame telefone vienu metu matomas vienas langas. Atidarius vieną, ankstesnis užsidaro.
+1. Paliesk žmogeliukus viršuje, kad atidarytum Apskritąjį stalą. Jis rodo kiekvieną DI ir ką jis daro.
+2. Paliesk DI langelį, kad atidarytum pokalbį su juo.
+3. Paliesk X arba telefono mygtuką Atgal, kad grįžtum į pokalbį.
+Užsidarius langui niekas nesustoja. DI dirba toliau, o tavo parašyti žodžiai lieka žinutės lauke. Vietos daugiau, jei telefoną laikai stačiai.
+## Kas kokios spalvos
+Kiekvienas DI turi savo spalvą. Jo langelis ir žinutės turi tos spalvos foną, taip pat visada matomas jo vardas. Ant tamsių spalvų raidės tampa baltos. Tavo langelis ir žinutės yra balti su juodomis raidėmis.
+Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri žmonės. Paliesk veidelį, kad atidarytum pokalbį su tuo DI.
+Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
+## Pridėk arba pašalink DI
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas aštuonias.
+## Keturi mygtukai po DI vardu
+Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
+Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
+Pridėti: sukurk botą, kuris dirba už šio DI.
+Ištrinti: pašalink botą. Jo baigtas darbas lieka.
+Privačiai: kalbėkis tik su šiuo DI.
+Po jais yra DI botai, taip pat Paskirti pagrindiniu, Pakeisti ir Spalva.
+## Kas nutinka, kai pakeiti DI?
+Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujasis perima vietą, užduotį ir vadovavimą. Nereikia pradėti iš naujo. Pokalbis rodo, kas išėjo ir kas atėjo, o viskas, ką parašė senasis DI, lieka savo vietoje ir savo spalvos.
+Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalbis per ilgas, viena eilutė tau pasako, kad jis gavo tik naujausią dalį. Visas pokalbis visada lieka tavo įrenginyje. Naujasis DI sužino anksčiau pridėtų failų pavadinimus, bet ne jų turinį. Kad kurį nors nusiųstum, paliesk pliuso mygtuką, tada Šaltiniai. Naudojant mokamą DI, ankstesnio pokalbio siuntimas gali padidinti tavo išlaidas.
+
+# Tavo DI komanda
+## DI su nemokamu raktu
+Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. Jungtinėse Amerikos Valstijose gali gauti nemokamus „Gemini“, „GPT-OSS 20B“ ir „Mistral Small“ raktus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai „GPT-OSS 20B“ ir „Mistral Small“. Pietryčių Azijoje yra ir „SEA-LION“.
+Nemokami raktai turi ribas, kurias nustato įmonė. Kai viena išsenka, palauk arba naudok kitą DI.
+„Google“ ir „Mistral“ gali naudoti tai, ką rašai su nemokamu raktu, savo DI tobulinti. Nesiųsk joms nieko privataus.
+## Mokami DI
+„ChatGPT“, „Claude“ ir „Perplexity“ ima mokestį už tai, ką naudoji su savo raktu. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai daro ir „Gemini“. Moki tiesiai tai įmonei. CollabRater prie tos sąskaitos nieko neprideda.
+## Pasirink savo DI
+Atidaryk meniu, paliesk Daugiau, tada DI. Arba po Apskrituoju stalu paliesk Pasirink savo DI. Pažymėk iki trijų, bet kokį nemokamų ir mokamų derinį. Kad vieną pakeistum, pirmiausia nuimk jo žymę, tada pažymėk kitą.
+## Pasirink pagrindinį DI
+Pagrindinis DI atsako už grupę, todėl vietoj trijų gauni vieną aiškų atsakymą. Šalia bet kurio DI paliesk Paskirti pagrindiniu, kad jį pakeistum. Nežinai, kurį rinktis? Ties Pasiūlyti pagrindinį DI pasirink užduoties rūšį, ir CollabRater parinks tą, kuriam ji gerai sekasi.
+## Duok kiekvienam DI užduotį
+Atidaryk meniu, po Apskrituoju stalu paliesk DI vardą, tada Nurodymai. Įrašyk ten trumpą užduotį, pavyzdžiui, „tikrink skaičius“ arba „rašyk pradedantiesiems“. Tai neprivaloma, ir gali ją bet kada pakeisti.
+## Leisk DI pasitarti
+Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakymą. Esant 0, pagrindinis DI atsako iškart. Esant 1, 2 ar 3, jie pirmiausia apsikeičia mintimis. Daugiau ratų trunka ilgiau, sunaudoja daugiau žinučių ir su savo raktu kainuoja daugiau.
+
+# Tavo paties raktai
+## Kas yra raktas
+CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.
+## Pridėk raktą
+1. Atidaryk Nustatymai, tada Raktai.
+2. Susirask norimą DI ir paliesk mygtuką, kuris atidaro jo raktų puslapį.
+3. Ten prisijunk, sukurk naują raktą ir jį nukopijuok.
+4. Grįžk, įklijuok raktą ir paliesk Išbandyti ir išsaugoti.
+CollabRater išbando raktą prieš jį išsaugant.
+## Kur gauti kiekvieną raktą
+Gemini: aistudio.google.com/apikey. Nemokamai už Europos, Jungtinės Karalystės ir Šveicarijos ribų.
+GPT-OSS 20B: console.groq.com/keys. Nemokamai. Įmonė yra „Groq“.
+Mistral Small: console.mistral.ai/api-keys. Nemokamai, bet prašo tavo telefono numerio.
+SEA-LION: playground.sea-lion.ai. Nemokamai, prisijungiant su „Google“.
+ChatGPT: platform.openai.com/api-keys. Moki įmonei „OpenAI“.
+Claude: platform.claude.com/settings/keys. Moki įmonei „Anthropic“.
+Perplexity: www.perplexity.ai/account/api/keys. Moki įmonei „Perplexity“.
+## Naudok savo „Claude“ plano kreditus
+„Claude Max“, „Ultra“ ir „Team“ planai apima kreditus, kuriuos gali naudoti čia: 100 dolerių per mėnesį su „Max“, 200 su „Ultra“ ir iki 500 bendrai su „Team“. „Claude Free“ ir „Pro“ jų neapima. Naujas prenumeratorius laukia 7 dienas.
+1. Žiniatinklio naršyklėje atidaryk claude.ai, tada Settings ir Billing. Turint „Team“ planą, savininkas atidaro Organization settings, tada Billing.
+2. Ties API credits pasirink Link organization. Pasirink savo „Claude Console“ organizaciją arba ją sukurk. Vėliau ją pakeisti gali tik „Claude“ pagalbos komanda.
+3. Atidaryk platform.claude.com/settings/keys ir sukurk raktą toje pačioje organizacijoje.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai. Įklijuok raktą ties „Claude“ ir paliesk Išbandyti ir išsaugoti.
+„Claude“ atsiskaitymo puslapyje automatinį papildymą (auto-reload) palik išjungtą. Tada, kai kreditai baigsis, darbas sustos, o ne iš tavęs bus imamas mokestis. Toliau naudojami atskirai nusipirkti kreditai. Nepanaudota dalis nepersikelia.
+## Naudok savo „Google AI“ plano kreditus
+„Google AI Pro“ apima 10 dolerių per mėnesį „Gemini“ kreditų, o „Ultra“ apima 40 arba 100 dolerių. Čia jie veikia su mokamu „Gemini“ raktu.
+1. Atidaryk aistudio.google.com su asmenine „Google“ paskyra, kuri moka už planą.
+2. Atlik žingsnius kreditams atsiimti. Paprastai „Google“ prašo 5 dolerių užstato.
+3. Sukurk ten mokamą raktą ir nustatyk mėnesio išlaidų lubas.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai. Įklijuok raktą ties „Gemini“ ir paliesk Išbandyti ir išsaugoti.
+Kai kreditai baigiasi, „Google“ toliau naudoja tavo užstatą.
+## Išleisk mažiau su savo raktu
+Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, vadovauti grupei. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
+## Kas atsako už tavo raktus
+Tu. CollabRater raktų neišduoda ir neatsako nei už juos, nei už tai, kaip jie naudojami ar kiek kainuoja. Laikykis tau raktą davusios įmonės taisyklių ir niekada juo nesidalyk.
+## Saugok savo raktus
+Tavo raktai lieka užrakinti šiame įrenginyje ir niekada nepatenka į CollabRater. Papildomai apsaugai paliesk Užrakinti mano raktus slaptažodžiu. Tada slaptažodį įvesi vieną kartą kaskart atidarant programėlę. Pamesto slaptažodžio atkurti negalima, bet raktus gali pridėti iš naujo. Niekada su niekuo nesidalyk raktu.
+## Stebėk, kiek išleidi
+CollabRater neseka, kiek iš tavęs ima DI įmonės, nes jų kainos gali bet kada keistis. Pažiūrėk savo sąskaitą kiekvienos įmonės svetainėje. Dauguma leidžia ten nustatyti išlaidų ribą. Padaryk tai, kol dar nenaudoji mokamo rakto.
+
+# Pokalbiai
+## Išsiųsk žinutę
+Rašyk žinutės lauke ir paliesk Siųsti. Kompiuteryje „Enter“ siunčia, o „Shift+Enter“ pradeda naują eilutę. Kol DI dirba, vietoj Siųsti rodoma Stabdyti.
+## Klausk tik vieno DI
+Tavo žinutės pasiekia kiekvieną DI prie stalo. Kad klaustum tik vieno, paliesk jo langelį virš pokalbio. Tada atsako tik tas DI. Paliesk langelį dar kartą, kad vėl kreiptumeisi į visus. Tai nėra privatu: kiti DI vis tiek gali skaityti, ką ten rašai. Kad kalbėtum tik su vienu DI, naudok Privačiai.
+## Pridėk failą
+Paliesk pliuso mygtuką šalia žinutės lauko. Pasirink Kamera, Nuotraukos, Vaizdo įrašas arba Failai. Failas gali būti iki 10 MB, o vaizdo įrašas iki 14 MB. Tame pačiame meniu Šaltiniai rodo kiekvieną prie šio pokalbio pridėtą failą, todėl gali jį panaudoti dar kartą. CollabRater skaito tekstą, kodą, „Word“, „Excel“, PDF ir paveikslėlius. Nemokami DI skaito tekstą, kodą, „Word“ ir „Excel“. Paveikslėliams reikia mokamo DI su tavo paties raktu, taip pat ir PDF failams. „Perplexity“ skaito paveikslėlius, bet ne PDF.
+## Prisek vaizdo įrašą
+1. Paliesk pliuso mygtuką šalia žinutės lauko ir pasirink Vaizdo įrašas.
+2. Pasirink vaizdo įrašą iš savo įrenginio. Jis gali būti iki 14 MB. Jei tavasis didesnis, pirmiausia jį apkarpyk vaizdo rengyklėje.
+3. Parašyk, ką nori apie jį sužinoti, ir paliesk Siųsti.
+Vaizdo įrašą gali žiūrėti tik „Gemini“ su tavo paties raktu. Bet kuris kitas DI pasako, kad negali perskaityti failo. Vaizdo įrašas keliauja tiesiai iš tavo įrenginio DI įmonei, niekada ne per mus.
+## Kalbėk vietoj rašymo
+Paliesk mikrofoną. Jei klausia, pasirink Užrašyti, ką sakau. Tada kalbėk. Tavo žodžiai atsiranda žinutės lauke ir niekas nesiunčiama, kol nepalieti Siųsti. Tavo įrenginys paverčia balsą tekstu ir tam gali naudoti „Microsoft“, „Google“ arba įrenginio gamintoją. CollabRater niekada tavęs neįrašinėja.
+## Klausykis atsakymų
+Po atsakymu paliesk Klausyti arba Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
+## Ieškok internete
+Paliesk slankiklių mygtuką šalia Bendro plano ir įjunk Paieška internete. Ji veikia DI su tavo paties raktu ir gali kainuoti papildomai. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
+## Gauk vieną bendrą atsakymą
+Kai atsakė daugiau nei vienas DI, paliesk Sujungti į vieną atsakymą. Gauni vieną atsakymą, sudarytą iš visų.
+## Patikrink teiginius
+Paliesk Patikrinti teiginius, kad atsakymuose būtų ieškoma abejotinų faktų. Sargas tai daro pats, kol yra įjungtas. Jo žymės yra perspėjimai, o ne įrodymai, ir kiekvienas tikrinimas sunaudoja papildomų žinučių. Viską, kas svarbu, pasitikrink ir tu.
+## Laikini pokalbiai
+Paliesk Laikinas pokalbis, jei ko nors nenori pasilikti. Jis neišsaugomas ir dingsta, kai uždarai programėlę.
+## Rask, pervadink ir ištrink pokalbius
+Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, rašyk į lauką Ieškoti pokalbiuose. Paliesk tris taškus šalia pokalbio, kad jį pervadintum, perkeltum į projektą, išsaugotum arba ištrintum. Ištrynimo atšaukti negalima.
+## Išsaugok pokalbį kaip „Word“ arba PDF
+Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti kaip PDF.
+## Kur keliauja atsisiųsti failai
+Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:
+Aplanke Pictures yra Created, skirtas DI sukurtiems paveikslėliams, ir Added, skirtas tavo paties paveikslėliams. Aplanke Documents yra „Word“, PDF ir tekstas. Aplankuose Audio, Video ir Backups yra visa kita.
+Niekas nepakeičiama. Jei pavadinimas užimtas, naujas failas gauna numerį. Pranešimas pasako, į kurį aplanką jis pateko. Telefonai su „Android“ 9 ar senesne versija vietoj to klausia, kur išsaugoti.
+## Įrankiai pliuso mygtuke
+Paliesk pliuso mygtuką šalia žinutės lauko. Po failais rasi šiuos įrankius:
+Sukurti paveikslėlį: apibūdink jį ir paliesk Siųsti. Reikia tavo paties „ChatGPT“ arba „Gemini“ rakto, ir ta įmonė ima mokestį už kiekvieną paveikslėlį. „OpenAI“ pirmiausia gali paprašyti patvirtinti tavo paskyrą.
+Paieška internete: įjunk arba išjunk ją šiame pokalbyje. Ji veikia DI su tavo paties raktu ir gali kainuoti papildomai.
+Išsamus tyrimas: ilgesnis atsakymas su šaltiniais. DI su tavo paties raktu jis naudoja paiešką internete.
+Galvoti ilgiau: sunkiems klausimams. Atsakymas užtrunka ilgiau.
+Mokytis žingsnis po žingsnio: moko tave palaipsniui, o ne tiesiog duoda atsakymą.
+Teksto rengyklė: atidaro rašymo puslapį.
+Rašymo stilius: įprastas, trumpas, ilgas, oficialus, draugiškas arba paprastais žodžiais.
+Sukurti paveikslėlį, Išsamus tyrimas, Galvoti ilgiau ir Mokytis žingsnis po žingsnio galioja vienai žinutei. Žyma virš žinutės lauko rodo, kas įjungta. Paliesk jos X, kad išjungtum.
+
+# Bendras planas
+## Kas yra bendras planas
+Kiekvienas pokalbis turi vieną bendrą planą, todėl nelieka trijų skirtingų. DI siūlo pakeitimus. Niekas nepatenka į planą, kol to nepatvirtini.
+## Patvirtink arba atmesk
+Pasiūlymas pasirodo po atsakymu su dviem mygtukais: Patvirtinti ir Atmesti. Raudonas skaičius ant mygtuko Bendras planas rodo, kiek pasiūlymų tavęs laukia.
+## Keisk planą savaip
+Atidaryk Bendras planas. Paliesk pieštuką, kad pataisytum eilutę, šiukšliadėžę, kad ją pašalintum, arba Įtraukti į planą, kad parašytum savo. Kai jis baigtas, nukopijuok jį arba išsaugok kaip „Word“ ar PDF.
+
+# Teksto rengyklė
+## Parašyk dokumentą
+Atidaryk meniu, paliesk Įrankiai, tada Teksto rengyklė. Ji atsidaro lentoje. Paliesk X, kad ją padėtum. Kad pervadintum dokumentą, paliesk pavadinimą viršuje. Rašant tavo darbas išsaugomas pats. Rašyti gali ir be interneto.
+## Pakeisk išvaizdą
+Viršutinėje juostoje gali keisti šriftą, dydį, paryškinimą, pasvirąjį tekstą, pabraukimą, antraštes ir sąrašus. Slink juostą į šoną, kad matytum ją visą. Šriftai yra Arial, Calibri, Georgia, Times New Roman, Verdana ir Courier New. Tavo įprastas šriftas yra Nustatymuose, ties Rengyklė.
+## Pagerinti mano tekstą
+Paliesk Pagerinti mano tekstą. Telefone tai burtų lazdelė viršuje. CollabRater siūlo pakeitimus ir kiekvieną pagrindžia. Paliesk Priimti, Nepaisyti arba Aš taip rašau. Paskutinis mygtukas išmoko rengyklę neliesti tavo paties žodžių. Tam reikia DI. Visa kita rengyklėje veikia ir be jo.
+## Tekstas, kuris gali atrodyti parašytas mašinos
+Rengyklė gali pažymėti tekstą, kuris gali atrodyti parašytas mašinos. Tokie tikrinimai dažnai klysta, todėl laikyk juos tik užuomina. Tai gali išjungti Nustatymuose.
+## Perkelk tekstą tarp pokalbio ir rengyklės
+Po bet kuriuo atsakymu paliesk Į rengyklę. Atsakymas tampa atskiru dokumentu ties Baigti darbai ir ten atsidaro. Rengyklėje atidaryk trijų taškų meniu ir paliesk Siųsti į pokalbį.
+## Išsaugok, eksportuok ir ištrink
+Tavo dokumentai lieka programėlėje. Kad turėtum kopiją dalytis ar spausdinti, atidaryk trijų taškų meniu ir paliesk Išsaugoti kaip Word arba Išsaugoti kaip PDF. Naujas dokumentas ir Ištrinti yra tame pačiame meniu.
+
+# Botų komandos
+## Kas yra komanda
+DI prie Apskritojo stalo gali vadovauti savo botams. Tu kalbi su vadovu, o jo botai dirba už jo. Vienas raktas varo vadovą ir visus jo botus, todėl kiekvienam paskyros nereikia.
+Botai kuriami CollabRater programėlėje. Botas yra vardas, užduotis ir jį valdantis DI. Tavo sukurti botai prieinami kiekviename pokalbyje.
+## Surink komandą žingsnis po žingsnio
+Šiame pavyzdyje yra „ChatGPT“, „Claude“ ir „Gemini“. Bet kuris DI su raktu veikia taip pat.
+1. Pridėk kiekvieno DI raktą, tada visus tris pasodink prie Apskritojo stalo.
+2. Atidaryk meniu ir paliesk ChatGPT. Paliesk Nurodymai ir parašyk: Tu vadovauji pagrindiniam darbui. Tikrink kiekvieno boto darbą.
+3. Paliesk Pridėti. Duok botui vardą ir užduotį. Pasirink, kuris DI jį valdo. Kiek tokių vienu kartu sukuria iki 20.
+4. CollabRater išbando raktą ir pasako, ar jis gali valdyti botus. Paliesk Pridėti botą.
+5. Tą patį padaryk ties „Claude“. Jo nurodymai galėtų būti: Peržiūrėk darbą ir ieškok problemų.
+6. „Gemini“ duok nurodymus: Tikrink, ką kiti praleido. Jam botų nereikia.
+Pradėk nuo dviejų botų vienam vadovui. Pridėk daugiau, kai tai gerai veiks.
+## Duok komandai užduotį
+1. Po žinutės lauku paliesk Komandos užduotis. Mažame telefone ji yra meniu, po Apskrituoju stalu.
+2. Koordinatorius klausia: Ką kursime? Parašyk atsakymą ir išsiųsk.
+3. Jis klausia: Ko nori pasiekti? Atsakyk ir į tai. Jokia užduotis neišdalijama, kol neatsakai į abu klausimus.
+4. Matai sąrašą, kas ką darytų ir kieno raktu tai veikia. Užduotį pašalini jos X mygtuku.
+5. Paliesk Paleisti komandą. Prieš tai niekas neprasideda.
+Koordinatorius yra DI, dalijantis darbus. Užtenka nemokamo. Pasirink jį slankiklių mygtuku šalia Bendro plano.
+## Kol komanda dirba
+Gali toliau kalbėtis su DI. Mažas taškelis ir žodis šalia kiekvieno boto rodo, ar jis laukia, dirba, baigė, yra sustabdytas, ar jam nepavyko. Paliesk botą, kad perskaitytum jo darbą.
+Vadovas tikrina kiekvieno boto darbą ir silpną grąžina. Kiek kartų, renkiesi tu slankiklių mygtuku šalia Bendro plano.
+Laikyk programėlę atidarytą. Telefonas gali pristabdyti fone esančią programėlę. Jei taip nutinka, vėl atidaryk CollabRater ir paliesk Tęsti darbą.
+## Sustabdyk komandą
+Paliesk kvadratinį mygtuką šalia žinutės lauko. Jis sustabdo DI ir visus botus. Baigtas darbas lieka. Paliesk Tęsti darbą, kad tęstum, arba Atšaukti, kad baigtum.
+## Ką daro filtras
+Du DI gali sutarti dėl ko nors, kas netiesa. Filtras yra paskutinis prie tavo stalo DI, kuris nėra pagrindinis. Jis nesprendžia lygiųjų. Jis ieško teiginių, kurie klaidingi, išgalvoti ar nepagrįsti, o pagrindinis DI juos ištaiso prieš darbui einant toliau.
+Prie stalo turi būti bent du DI. Kas nors vis tiek gali praslysti, todėl tikrink tai, kas svarbu.
+## Kas moka už botus
+Tu, savo raktais. Moki tiesiai DI įmonei, o CollabRater prie tos sąskaitos niekada nieko neprideda, jos neseka ir nemato. Botas niekada nedirba be tavo rakto.
+Daugiau botų sunaudoja daugiau. Prieš paleidžiant komandą, kiekvienos DI įmonės svetainėje nustatyk išlaidų ribą. Kai pridedi botą su mokamu raktu, mygtukas tave ten nuveda.
+Kad išleistum mažiau, vadovu paskirk stiprų DI, o botams duok nemokamą raktą arba pigų modelį. Botai su nemokamu raktu dalijasi jo riba, todėl jiems gali tekti laukti.
+## Naudok nemokamus DI savo kompiuteryje
+„Ollama“ yra nemokama programa, kuri paleidžia DI tavo paties kompiuteryje. Niekas už juos neima mokesčio, o tai, ką rašai, lieka tavo namuose.
+1. Iš ollama.com įdiek „Ollama“ savo kompiuteryje. Kompiuteriui reikia apie 16 GB atminties.
+2. Programoje „Ollama“ atsisiųsk DI, pavyzdžiui, gpt-oss:20b.
+3. „Ollama“ nustatymuose leisk prieigą iš savo tinklo.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai, ir susirask „Ollama“. Įvesk savo kompiuterio adresą, pavyzdžiui, 192.168.1.20, ir paliesk Išbandyti ir išsaugoti.
+Telefonas ir kompiuteris turi būti tame pačiame „Wi-Fi“ tinkle. Ten botai dirba po vieną, todėl yra lėtesni.
+
+# Privatūs pokalbiai
+## Kalbėk tik su vienu DI
+Atidaryk meniu, paliesk DI vardą, tada Privačiai. Pradžios ekranas užsidaro ir atsidaro ekranas tik jums dviem, su DI vardu viršuje jo spalva. Paliesk Uždaryti privatų pokalbį, kad grįžtum.
+Kiti DI niekada negauna to, kas ten sakoma. DI, su kuriuo kalbi, žino grupės pokalbį, kol sėdi prie stalo. Saugumo patikrą atlieka tas pats DI.
+Tai, ką parašei grupės žinutės lauke, ten tavęs laukia.
+## Pasidalyk privačia žinute
+Po žinute paliesk Dalytis su stalu. CollabRater pirmiausia tavęs paklausia. Į grupę patenka tik ta viena žinutė.
+## Duok užduotį vienam botui
+Privačiame ekrane matai to DI botus. Šalia boto paliesk rašymo lentelę, parašyk užduotį ir išsiųsk. Rezultatas grįžta į privatų ekraną.
+## Kai DI palieka stalą
+Tavo privatus pokalbis lieka. Atidaryk meniu ir rasi jį po Apskrituoju stalu.
+
+# Baigti darbai ir įrankiai
+## Rask, pakeisk ir atsisiųsk baigtus darbus
+Paliesk dėžutės mygtuką šalia Bendro plano arba meniu Baigti darbai. Ten išvardyta, ką baigė tavo komandos, ir rengyklėje atidaryti atsakymai, naujausi viršuje.
+Paliesk kurį nors, kad jį atidarytum. Gali iškart jį keisti, ir jis išsaugomas pats. Kad atsisiųstum, paliesk šalia esančią rodyklę ir pasirink „Word“, PDF arba tekstą. Tam nereikia jokio DI.
+## Langai, kurie užsidaro patys
+Kai komanda baigia, jos darbas atsidaro pats. Po 30 ramių sekundžių tas langas vėl užsidaro, kad neužimtų vietos. Per paskutines dešimt sekundžių programėlė tavęs paklausia.
+Laikyti atidarytą: jis lieka, kol jį uždarai.
+Uždaryti: jis užsidaro iškart.
+Jei nieko nedarai, jis užsidaro. Tavo darbas visada išsaugotas, ir niekas nenustoja veikti.
+Palietimas, slinkimas ar rašymas 30 sekundžių pradeda iš naujo. Langas, kurį atidarai tu, niekada neužsidaro pats. Kad pakeistum laiką, atidaryk Nustatymai ir susirask Langų valdymas. Gali rinktis nuo 10 sekundžių iki 30 minučių.
+## Šaltiniai
+Šaltiniai yra tavo pridėti failai ir tai, ką DI turi įsiminti. Didesniuose nei 8 colių ekranuose jie išvardyti po tavo baigtais darbais. Kai baigtų darbų daugiau nei penki, šaltiniai pasitraukia. Bet kuriame įrenginyje visi jie yra pliuso mygtuke.
+## Įrankiai
+Įrankiai yra tai, ką padedi lentoje, kai prireikia. Atidaryk meniu ir paliesk Įrankiai. Paliesk kurį nors, kad padėtum jį lentoje, ir jo X, kad nuimtum.
+Sąraše yra teksto rengyklė, mikšeris, garso rengyklė, vaizdo rengyklė ir „Google Meet“, „Microsoft Teams“ bei „Zoom“ vaizdo skambučių mygtukai.
+## Maišyk garsus
+Mikšeris turi 3, 5, 7, 11, 17 arba 19 kanalų. Kanale atidaryk garsą, tada nustatyk, koks jis garsus, kiek kairėje ar dešinėje jis yra ir kada prasideda. Paliesk Paleisti, kad išgirstum, ir Išsaugoti kaip WAV, kad pasiliktum. Jis veikia „Android“ telefonuose ir planšetėse.
+## Apkarpyk garsą arba vaizdo įrašą
+Garso rengyklėje gali apkarpyti abu garso galus, pakeisti jo garsumą ir pridėti laipsnišką pradžią bei pabaigą. Vaizdo rengyklėje gali apkarpyti abu vaizdo įrašo galus ir pašalinti jo garsą. Kirpimas gali prasidėti akimirka anksčiau, nei pasirinkai, nes vaizdo įrašas gali prasidėti tik nuo viso kadro. Tavo paties failai niekada nekeičiami. Abi veikia „Android“ telefonuose ir planšetėse.
+## Vaizdo skambučiai: kaip jie veikia
+CollabRater neturi savo vaizdo skambučių. Jos mygtukai atidaro „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ten naudoji savo paskyrą, o skambutį teikia ta įmonė pagal savo sąlygas ir kainas.
+1. Atidaryk meniu ir paliesk Įrankiai.
+2. Paliesk Google Meet, Microsoft Teams arba Zoom. Tai atsidaro lentoje.
+3. Paliesk Pradėti naują skambutį arba įklijuok nuorodą iš kvietimo ir paliesk Prisijungti prie skambučio.
+4. Paslauga atsidaro savo programėlėje arba tavo naršyklėje, jei programėlės neturi.
+5. Grįžk į CollabRater, kada nori. Tavo pokalbis yra ten, kur buvo.
+## Prijunk „Google Meet“
+1. Įdiek programėlę „Google Meet“ iš savo programėlių parduotuvės arba naudok naršyklę.
+2. Ten prisijunk su savo „Google“ paskyra.
+3. CollabRater programėlėje atidaryk meniu, paliesk Įrankiai, tada Google Meet ir Pradėti naują skambutį.
+4. „Google Meet“ nukopijuok skambučio nuorodą ir nusiųsk ją kitiems.
+Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Ji prasideda meet.google.com. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
+## Prijunk „Microsoft Teams“
+1. Įdiek programėlę „Microsoft Teams“ iš savo programėlių parduotuvės arba naudok naršyklę.
+2. Ten prisijunk su savo „Microsoft“ paskyra.
+3. CollabRater programėlėje atidaryk meniu, paliesk Įrankiai, tada Microsoft Teams ir Pradėti naują skambutį.
+4. „Teams“ pradėk susitikimą, nukopijuok jo nuorodą ir nusiųsk ją kitiems.
+Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Joje yra teams.microsoft.com arba teams.live.com. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
+## Prijunk „Zoom“
+1. Įdiek programėlę „Zoom“ iš savo programėlių parduotuvės arba naudok naršyklę.
+2. Ten prisijunk su savo „Zoom“ paskyra.
+3. CollabRater programėlėje atidaryk meniu, paliesk Įrankiai, tada Zoom ir Pradėti naują skambutį.
+4. „Zoom“ nukopijuok kvietimo nuorodą ir nusiųsk ją kitiems.
+Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Joje yra zoom.us. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
+## Kalbėkis su savo DI balsu
+Tai veikia „Android“ telefonuose ir planšetėse.
+1. Paliesk mikrofoną ir pasirink Kalbėtis.
+2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
+3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
+Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. Tavo žodžių klausosi tavo telefono kalbos paslauga.
+## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
+Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
+Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:
+1. Bendrink failą taip, kad jį galėtų atidaryti kiekvienas, turintis nuorodą, ir nukopijuok nuorodą.
+2. CollabRater programėlėje paliesk Google Docs arba GitHub, įklijuok nuorodą ir paliesk Pridėti prie mano žinutės.
+3. Parašyk klausimą ir išsiųsk jį.
+DI skaito tik to failo žodžius. Jie negali naršyti tavo paskyros ar joje ko nors pakeisti.
+## Parašyk el. laišką
+1. Atidaryk meniu, paliesk Įrankiai, tada El. paštas.
+2. Įrašyk gavėją, temą ir žinutę.
+3. Paliesk Mano el. pašto programėlė, Gmail arba Outlook. Ten atsidaro naujas laiškas su tavo žodžiais.
+4. Peržiūrėk jį ir išsiųsk iš ten.
+Kad baigtą darbą išsiųstum el. paštu, paliesk šalia esančią atsisiuntimo rodyklę, tada Siųsti el. paštu. Rengyklėje tai yra trijų taškų meniu. Ilgas darbas nukopijuojamas, todėl įklijuok jį į laišką. Kad išsiųstum kaip „Word“ ar PDF failą, pirmiausia išsaugok failą, tada pridėk jį prie laiško.
+CollabRater niekada neprisijungia prie tavo el. pašto ir niekada nemato tavo pašto dėžutės. DI negali skaityti ar siųsti el. laiškų.
+
+# Darbas su kodu
+## Paprašyk kodo
+Paprašyk to, ko reikia, ir nurodyk programavimo kalbą. Kodas pasirodo atskirame langelyje su spalvomis ir mygtuku Kopijuoti.
+## Peržiūrėk šį kodą
+Po atsakymu su kodu paliesk Peržiūrėti šį kodą. Kodas patikrinamas, ir gauni sąrašą, į ką atkreipti dėmesį. Visada išbandyk kodą, tik tada juo pasikliauk.
+
+# Projektai
+## Laikyk vieną darbą kartu
+Atidaryk Projektai ir paliesk Naujas projektas. Projekte laikomi vieno darbo pokalbiai, dokumentai ir failai. Failą pridėk vieną kartą ir galėsi jį naudoti kiekviename to projekto pokalbyje.
+## Perkelk arba ištrink
+Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projektą. Ištrynus projektą pašalinami jo failai, bet pokalbiai ir dokumentai lieka.
+
+# Planai ir ribos
+## Ką suteikia nemokamas planas
+Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja. Matai ir reklamą.
+## Kai baigiasi žinutės arba laikas
+Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir kai lieka valanda ar mažiau. Kai vienas iš jų baigiasi, langelis pasako, kuris. Žinutės prasideda iš naujo kitą dieną, laikas pirmadienį. Tos 20 žinučių skaičiuojamos tik ribotiems nemokamiems DI. Mokamame plane nėra nė vienos iš šių ribų.
+## Kaip skaičiuojamas aktyvus laikas
+Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
+## Ką suteikia mokamas planas
+Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, nėra reklamos, o prie stalo vietoj trijų telpa aštuoni DI. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+## Atsisakyk plano
+Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
+
+# Privatumas ir atsarginės kopijos
+## Kur laikomas tavo darbas
+Tavo pokalbiai, privatūs pokalbiai, botai, dokumentai ir raktai lieka užrakinti šiame įrenginyje. Tavo žinutės keliauja tiesiai iš tavo įrenginio DI įmonėms, kurių raktai pridėti. Kiekviena laikosi savo privatumo taisyklių.
+## Padaryk atsarginę kopiją
+1. Atidaryk Nustatymai ir susirask Privatumas ir duomenys.
+2. Paliesk Daryti kopiją ir pasirink 8 ar daugiau ženklų slaptažodį.
+3. Išsaugok failą saugioje vietoje, atskirai nuo šio įrenginio.
+Pamesto atsarginės kopijos slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra. Privatūs pokalbiai, botai ir baigti darbai joje yra.
+## Atsarginė kopija tavo paties debesyje
+Kopija, esanti tik telefone, prarandama kartu su telefonu. Atidaryk Nustatymai, susirask Privatumas ir duomenys ir paliesk Atsarginė kopija mano debesyje. CollabRater pirmiausia užrakina failą tavo slaptažodžiu. Tada telefonas klausia, kur jį padėti. Pasirink „Google Drive“, „OneDrive“ arba kitą telefone esančią saugyklos programėlę.
+Saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. B² kopijos nesaugo ir failo atidaryti negali. Kad ją susigrąžintum, paliesk Atkurti ir pasirink failą toje pačioje vietoje.
+## Atkurk atsarginę kopiją
+Atidaryk Nustatymai, paliesk Atkurti, pasirink failą ir įvesk jo slaptažodį. Niekas, kas jau yra įrenginyje, nepašalinama.
+## Ištrink pokalbius arba paskyrą
+Kad ištrintum visus šio įrenginio pokalbius, atidaryk Nustatymai ir paliesk Ištrinti visus pokalbius. Kad ištrintum paskyrą, atidaryk Tavo paskyra ir paliesk Ištrinti mano paskyrą. Nė vieno iš šių veiksmų atšaukti negalima.
+
+# Saugumas
+## Kas neleidžiama
+CollabRater negalima naudoti grasinti, planuoti ar daryti žalą bet kam. Žinutės tikrinamos prieš išsiunčiant. Jei kuri sustabdoma, programėlė pasako kodėl. Niūrios ar smurtinės istorijos leidžiamos, bet tikri nurodymai, kaip sužaloti žmones, ne.
+## Jei tau ar kam nors kitam gresia pavojus
+Skambink vietos pagalbos numeriu. CollabRater nėra pagalbos tarnyba, ir niekas nestebi kiekvieno pokalbio.
+## Pranešk apie paskyrą
+Jei manai, kad paskyra priklauso jaunesniam nei 18 metų asmeniui, atidaryk Nustatymai ir paliesk Pranešti apie paskyrą. Kiekvieną pranešimą peržiūri žmogus.
+## Jei tavo paskyra užblokuota
+Paskyra gali būti užblokuota, jei atrodo, kad ji priklauso jaunesniam nei 18 metų asmeniui. Jei tau 18 metų ar daugiau, paliesk Atblokuoti mano paskyrą, patvirtink el. paštu ir kortele vieną kartą sumokėk 50 JAV centų. Jei paskyrą užblokavo žmogus, žmogus turi ją peržiūrėti iš naujo.
+
+# Nustatymai
+## Prisitaikyk sau
+Nustatymuose yra kalba, šviesi arba tamsi išvaizda, šriftas, teksto dydis, atsakymų ilgis ir kalba, kuria atsako DI. Nuolatiniai nurodymai patenka į kiekvieną pokalbį, todėl įrašyk ten viską, ką kitaip nuolat kartotum.
+## Išplėstiniai nustatymai
+Kūrybiškumas daro atsakymus atsargesnius arba netikėtesnius. Ilgiausias atsakymas nustato, kiek DI gali parašyti vienu kartu. Dauguma žmonių abu gali palikti, kaip yra.
+
+# Problemų sprendimas
+## Programėlė lėta arba ilgai atsidaro
+1. Uždaryk kitas programėles, kurių nenaudoji.
+2. Paleisk įrenginį iš naujo.
+3. Patikrink laisvą vietą. Beveik pilnas įrenginys sulėtėja.
+4. Įdiek naujausius naujinius.
+Atminties kortelė suteikia daugiau vietos failams, bet neprideda darbinės atminties.
+## DI neatsako
+Perskaityk trumpą pranešimą jo vietoje. Jis pasako, ar DI pasiekė ribą, yra nepasiekiamas, ar nepriėmė tavo rakto. Kiti DI tęsia. Gali palaukti, pasirinkti kitą DI arba naudoti savo raktą.
+## Neateina laiškas su kodu
+Patikrink, ar tavo el. paštas parašytas teisingai, tada pažiūrėk į šlamšto aplanką. Palauk minutę ir tik tada prašyk naujo kodo. Veikia tik pats naujausias kodas.
+## Mano raktas nepriimamas
+Iš naujo nukopijuok visą raktą, be tarpų. Patikrink, ar tavo paskyroje toje įmonėje yra pinigų. Jei vis tiek nepavyksta, įmonės raktų puslapyje sukurk naują raktą.
+## Mikrofonas neveikia
+Patikrink, ar tavo įrenginys leidžia rašyti balsu. Telefone veikia ir klaviatūros mikrofonas.
+## Nėra garso
+Pagarsink medijos garsą. Jei įrenginyje nėra balsų, pridėk vieną jo teksto skaitymo balsu nustatymuose.
+## Dingo mano pokalbiai
+Pokalbiai lieka įrenginyje, kuriame buvo sukurti, o laikini pokalbiai niekada neišsaugomi. Jei turi atsarginę kopiją, Nustatymuose naudok Atkurti.
+
+# Klausimai ir atsakymai
+## Ar CollabRater yra DI?
+Ne. CollabRater yra vieta, kur kartu dirba skirtingų įmonių DI. Tos įmonės DI kuria ir valdo.
+## Ar tai nemokama?
+Yra nemokamas planas su ribomis ir reklama. Mokamas planas panaikina laiko ribą, dienos žinučių ribą ir reklamą.
+## Ar pradžiai man reikia kredito kortelės?
+Ne. Prisijungi savo el. paštu ir patvirtini, kad tau 18 metų ar daugiau. Mokėjimo būdo reikia tik pasirinkus mokamą planą. DI įmonės mokamiems raktams gali prašyti savo kortelės.
+## Kodėl naudoti daugiau nei vieną DI?
+Kiekvienam DI geriau sekasi skirtingi dalykai, ir vienas gali pastebėti, ką praleido kitas. Vis dėlto klysti gali visi, todėl tikrink tai, kas svarbu.
+## Už ką CollabRater ima mokestį?
+Už paslaugą: bendrą erdvę, kurioje tavo DI dirba kartu. Už DI modelius ji mokesčio neima.
+## Jau moku už „Claude“ arba „Google AI“. Ar galiu tai naudoti čia?
+Taip, jei tavo planas apima kreditus. „Claude Max“, „Ultra“ ir „Team“ juos apima, taip pat „Google AI Pro“ ir „Ultra“. Žingsnius rasi ties Tavo paties raktai.
+## Jau moku už „ChatGPT“. Ar galiu jį naudoti čia?
+Dar ne. „OpenAI“ leidžia patvirtintoms programėlėms naudoti „ChatGPT“ planą, bet šiandien CollabRater tarp jų nėra. Kol kas reikia rakto, o už jo naudojimą „OpenAI“ ima mokestį atskirai. Niekada neįvesk savo „ChatGPT“ slaptažodžio į CollabRater.
+## Ar galite matyti mano pokalbius?
+Ne. Tavo pokalbiai saugomi tavo įrenginyje, o ne pas mus. Tavo žinutės keliauja tiesiai DI įmonėms, kurių raktai pridėti. Vienas iš tų DI pirmiausia patikrina jas dėl saugumo.
+## Ar DI įmonės mato mano pokalbius?
+Taip. Kiekvienas DI, kurį naudoji, gauna pokalbį, kitaip negalėtų atsakyti. Kiekviena įmonė turi savo privatumo taisykles.
+## Ar tai veikia be interneto?
+Gali atidaryti savo pokalbius ir planus bei rašyti rengyklėje. DI reikia interneto.
+## Ar galiu tai naudoti keliuose įrenginiuose?
+Taip. Viena paskyra ir vienas planas veikia visuose tavo įrenginiuose. Pokalbiai lieka įrenginyje, kuriame buvo sukurti, nebent perkeli juos atsargine kopija.
+## Kodėl man baigėsi valandos?
+Nemokamame plane yra 10 aktyvių valandų per savaitę. Jos prasideda iš naujo pirmadienį. Mokamame plane laiko ribos nėra.
+## Kodėl DI pasakė, kad pasiekė ribą?
+Tą ribą nustato DI įmonė, o ne CollabRater. Bandyk vėliau, pasirink kitą DI arba naudok savo raktą.
+## Kas atsako už tai, ką sukuriu?
+Tu. Tu sprendi, ką kuri CollabRater programėlėje ir kaip tai naudoji, bendrini ar parduodi. Patikrink, ar tai tiesa, teisėta ir nepriklauso kam nors kitam.
+## Ar DI gali klysti?
+Taip. DI gali skambėti užtikrintai ir vis tiek klysti. Naudok Sargą, atidaryk šaltinius ir dėl visko, kas susiję su medicina, teise ar finansais, klausk specialisto.
+## Ar galiu tai naudoti istorijai, kurioje yra smurto?
+Taip, išgalvotoms istorijoms. Nustatymuose, ties Smurtas istorijose, pasirink, koks stiprus jis gali būti. Kiekviena DI įmonė turi ir savo taisykles.
+## Ar mano vaikas gali tuo naudotis?
+Ne. CollabRater skirta suaugusiesiems nuo 18 metų.
+## Kokiomis kalbomis ji kalba?
+Programėlė veikia 33 kalbomis: visomis 24 oficialiomis Europos Sąjungos kalbomis, taip pat arabų, bengalų, hindi, japonų, rusų, supaprastinta ir tradicine kinų, turkų ir ukrainiečių. Kad pakeistum kalbą, atidaryk meniu, paliesk Daugiau, tada Nustatymai ir Kalba. DI atsakymams gali rinktis iš daug daugiau kalbų.
+## Kaip atsisakyti plano?
+Parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos.
+## Kaip atsikratyti reklamos?
+Mokamame plane reklamos nėra.
+## Kaip atnaujinti programėlę?
+Atidaryk savo programėlių parduotuvę, susirask CollabRater ir pasirink Atnaujinti. Tavo pokalbiai lieka.
