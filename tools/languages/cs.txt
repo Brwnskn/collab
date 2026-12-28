@@ -596,3 +596,13 @@
 1007|Tvůj účet CollabRater bude brzy smazán
 1008|CollabRater nepoužíváš už déle než 5 měsíců. Účty, které se 6 měsíců nepoužívají, se mažou.\n\nDatum smazání: {date}\n\nPokud si chceš účet nechat, otevři CollabRater a přihlas se před tímto dnem. Pokud ho už nechceš, nemusíš dělat nic.\n\nChaty na tvém zařízení se nesmažou.
 598|Kontrola: {name}
+599|Kopírovat celý chat
+600|Text a zdroje jsou zkopírované. Teď je můžeš vložit.
+601|Tento chat je na kopírování příliš dlouhý. Ulož ho raději jako Word nebo PDF.
+602|Vše v jednom souboru: text, zdroje, obrázky a soubory
+603|Jen text a zdroje, k vložení jinam
+604|Soubor se vším zabere v tomto zařízení asi {size}.
+605|Galerie
+606|Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.
+607|Jen obrázky a diagramy, jako soubory
+608|Obrázek je zkopírovaný. Teď ho můžeš vložit.

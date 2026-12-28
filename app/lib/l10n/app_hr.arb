@@ -579,5 +579,15 @@
   "aisCare": "U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.",
   "colorsAlike": "Ove AI imaju slične boje. Odaberi drugu boju za jednu od njih kako bi se lakše razlikovale.",
   "colorForNow": "Ova boja vrijedi samo sada. Kad napustiš ovaj razgovor, AI se vraća na svoju boju.",
-  "checkedBy": "Provjera: {name}"
+  "checkedBy": "Provjera: {name}",
+  "copyChat": "Kopiraj cijeli razgovor",
+  "chatCopied": "Tekst i izvori su kopirani. Sada ih možeš zalijepiti.",
+  "chatTooLong": "Ovaj je razgovor predug za kopiranje. Umjesto toga spremi ga kao Word ili PDF.",
+  "copyAll": "Sve u jednoj datoteci: tekst, izvori, slike i datoteke",
+  "copyWords": "Samo tekst i izvori, za lijepljenje drugdje",
+  "copySpace": "Datoteka sa svime zauzima oko {size} na ovom uređaju.",
+  "gallery": "Galerija",
+  "galleryEmpty": "Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.",
+  "copyPictures": "Samo slike i dijagrami, kao datoteke",
+  "pictureCopied": "Slika je kopirana. Sada je možeš zalijepiti."
 }

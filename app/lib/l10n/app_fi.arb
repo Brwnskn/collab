@@ -579,5 +579,15 @@
   "aisCare": "Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.",
   "colorsAlike": "Näillä tekoälyillä on samankaltaiset värit. Valitse yhdelle niistä toinen väri, jotta erotat ne toisistaan.",
   "colorForNow": "Tämä väri on vain nyt käytössä. Kun poistut tästä keskustelusta, tekoäly saa oman värinsä takaisin.",
-  "checkedBy": "Tarkistaja: {name}"
+  "checkedBy": "Tarkistaja: {name}",
+  "copyChat": "Kopioi koko keskustelu",
+  "chatCopied": "Teksti ja lähteet on kopioitu. Voit nyt liittää ne.",
+  "chatTooLong": "Tämä keskustelu on liian pitkä kopioitavaksi. Tallenna se sen sijaan Word- tai PDF-tiedostona.",
+  "copyAll": "Kaikki yhdessä tiedostossa: teksti, lähteet, kuvat ja tiedostot",
+  "copyWords": "Vain teksti ja lähteet, muualle liitettäväksi",
+  "copySpace": "Kaiken sisältävä tiedosto vie tällä laitteella noin {size}.",
+  "gallery": "Galleria",
+  "galleryEmpty": "Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.",
+  "copyPictures": "Vain kuvat ja kaaviot tiedostoina",
+  "pictureCopied": "Kuva on kopioitu. Voit nyt liittää sen."
 }

@@ -187,6 +187,9 @@ Apasă pe Conversație temporară pentru ceva ce nu vrei să păstrezi. Nu se sa
 Conversațiile tale sunt în meniul din stânga. Scrie în Caută în conversații ca să găsești una. Apasă pe cele trei puncte de lângă o conversație ca să o redenumești, să o muți într-un proiect, să o salvezi sau să o ștergi. Ștergerea nu poate fi anulată.
 ## Salvează o conversație ca Word sau PDF
 Apasă pe cele trei puncte de lângă conversație, apoi pe Salvează ca Word sau Salvează ca PDF.
+Copiază toată conversația: alege doar textul și sursele, doar imaginile sau totul. Totul se salvează ca un singur fișier ZIP în descărcările tale, cu imaginile, fișierele și lucrările terminate. Aplicația arată mai întâi cât spațiu ocupă. Conversațiile private nu sunt incluse.
+## Galerie
+Deschide meniul, apasă pe Mai mult, apoi pe Galerie. Vezi acolo imaginile adăugate de tine și cele create de IA-uri, din toate conversațiile tale. Sub o imagine, apasă pe Copiază ca să o lipești în altă parte sau pe Salvează ca să o pui în descărcări. Dacă un dispozitiv nu poate copia imagini, aplicația salvează imaginea.
 ## Unde ajung descărcările tale
 Descărcările ajung într-un folder numit CollabRater, în folderul de descărcări al dispozitivului tău. Aplicația creează singură folderele:
 Pictures conține Created, pentru imagini făcute de un IA, și Added, pentru ale tale. Documents conține Word, PDF și text. Audio, Video și Backups conțin restul.

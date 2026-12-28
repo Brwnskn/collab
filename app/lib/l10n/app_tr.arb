@@ -579,5 +579,15 @@
   "aisCare": "Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.",
   "colorsAlike": "Bu yapay zekâların renkleri birbirine benziyor. Onları ayırt edebilmek için birine başka bir renk seç.",
   "colorForNow": "Bu renk yalnızca şimdilik geçerli. Bu sohbetten çıktığında yapay zekâ kendi rengine döner.",
-  "checkedBy": "Kontrol eden: {name}"
+  "checkedBy": "Kontrol eden: {name}",
+  "copyChat": "Tüm sohbeti kopyala",
+  "chatCopied": "Metin ve kaynaklar kopyalandı. Şimdi yapıştırabilirsin.",
+  "chatTooLong": "Bu sohbet kopyalanamayacak kadar uzun. Bunun yerine Word veya PDF olarak kaydet.",
+  "copyAll": "Her şey tek dosyada: metin, kaynaklar, resimler ve dosyalar",
+  "copyWords": "Yalnızca metin ve kaynaklar, başka yere yapıştırmak için",
+  "copySpace": "Her şeyi içeren dosya bu cihazda yaklaşık {size} yer kaplar.",
+  "gallery": "Galeri",
+  "galleryEmpty": "Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.",
+  "copyPictures": "Yalnızca resimler ve diyagramlar, dosya olarak",
+  "pictureCopied": "Resim kopyalandı. Şimdi yapıştırabilirsin."
 }

@@ -524,3 +524,13 @@ aisCare|For law or medicine, treat an answer as a starting point and ask a lawye
 colorsAlike|These AIs have colors that look alike. Pick another color for one of them, so you can tell them apart.|Diese KIs haben ähnliche Farben. Wähle für eine davon eine andere Farbe, damit du sie unterscheiden kannst.
 colorForNow|This color is only for now. When you leave this chat, the AI goes back to its own color.|Diese Farbe gilt nur für jetzt. Wenn du diesen Chat verlässt, bekommt die KI ihre eigene Farbe zurück.
 checkedBy|Checked by {name}|Geprüft von {name}
+copyChat|Copy whole chat|Ganzen Chat kopieren
+chatCopied|The words and sources are copied. You can paste them now.|Text und Quellen sind kopiert. Du kannst sie jetzt einfügen.
+chatTooLong|This chat is too long to copy. Save it as Word or PDF instead.|Dieser Chat ist zu lang zum Kopieren. Speichere ihn stattdessen als Word oder PDF.
+copyAll|Everything in one file: words, sources, pictures and files|Alles in einer Datei: Text, Quellen, Bilder und Dateien
+copyWords|Only the words and sources, to paste somewhere else|Nur Text und Quellen, zum Einfügen an anderer Stelle
+copySpace|The file with everything takes up about {size} on this device.|Die Datei mit allem braucht auf diesem Gerät etwa {size} Platz.
+gallery|Gallery|Galerie
+galleryEmpty|There are no pictures yet. Pictures you add and pictures the AIs make will show here.|Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.
+copyPictures|Only the pictures and diagrams, as files|Nur die Bilder und Diagramme, als Dateien
+pictureCopied|The picture is copied. You can paste it now.|Das Bild ist kopiert. Du kannst es jetzt einfügen.

@@ -596,3 +596,13 @@
 1007|Tavo CollabRater paskyra netrukus bus ištrinta
 1008|CollabRater nenaudojai daugiau kaip 5 mėnesius. Paskyros, kurios nenaudojamos 6 mėnesius, ištrinamos.\n\nIštrynimo data: {date}\n\nJei nori paskyrą išsaugoti, atidaryk CollabRater ir prisijunk iki tos dienos. Jei jos nebenori, nieko daryti nereikia.\n\nPokalbiai tavo įrenginyje neištrinami.
 598|Patikrino {name}
+599|Kopijuoti visą pokalbį
+600|Tekstas ir šaltiniai nukopijuoti. Dabar gali juos įklijuoti.
+601|Šis pokalbis per ilgas kopijuoti. Verčiau išsaugok jį kaip „Word“ arba PDF.
+602|Viskas viename faile: tekstas, šaltiniai, paveikslėliai ir failai
+603|Tik tekstas ir šaltiniai, įklijuoti kitur
+604|Failas su viskuo šiame įrenginyje užima apie {size}.
+605|Galerija
+606|Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.
+607|Tik paveikslėliai ir schemos, kaip failai
+608|Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti.

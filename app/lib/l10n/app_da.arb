@@ -579,5 +579,15 @@
   "aisCare": "Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.",
   "colorsAlike": "Disse AI’er har farver, der ligner hinanden. Vælg en anden farve til en af dem, så du kan kende forskel.",
   "colorForNow": "Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen.",
-  "checkedBy": "Tjekket af {name}"
+  "checkedBy": "Tjekket af {name}",
+  "copyChat": "Kopiér hele chatten",
+  "chatCopied": "Tekst og kilder er kopieret. Du kan sætte dem ind nu.",
+  "chatTooLong": "Denne chat er for lang til at kopiere. Gem den i stedet som Word eller PDF.",
+  "copyAll": "Alt i én fil: tekst, kilder, billeder og filer",
+  "copyWords": "Kun tekst og kilder, til at sætte ind et andet sted",
+  "copySpace": "Filen med det hele fylder cirka {size} på denne enhed.",
+  "gallery": "Galleri",
+  "galleryEmpty": "Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.",
+  "copyPictures": "Kun billeder og diagrammer, som filer",
+  "pictureCopied": "Billedet er kopieret. Du kan sætte det ind nu."
 }

@@ -579,5 +579,15 @@
   "aisCare": "V práve a medicíne je odpoveď len východiskový bod. Opýtaj sa právnika alebo lekára.",
   "colorsAlike": "Tieto AI majú podobné farby. Vyber pre jednu z nich inú farbu, aby sa dali rozoznať.",
   "colorForNow": "Táto farba platí len teraz. Keď z tohto chatu odídeš, AI dostane späť svoju vlastnú farbu.",
-  "checkedBy": "Kontrola: {name}"
+  "checkedBy": "Kontrola: {name}",
+  "copyChat": "Kopírovať celý čet",
+  "chatCopied": "Text a zdroje sú skopírované. Teraz ich môžeš vložiť.",
+  "chatTooLong": "Tento čet je na kopírovanie príliš dlhý. Ulož ho radšej ako Word alebo PDF.",
+  "copyAll": "Všetko v jednom súbore: text, zdroje, obrázky a súbory",
+  "copyWords": "Iba text a zdroje, na vloženie inam",
+  "copySpace": "Súbor so všetkým zaberie v tomto zariadení asi {size}.",
+  "gallery": "Galéria",
+  "galleryEmpty": "Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.",
+  "copyPictures": "Iba obrázky a diagramy, ako súbory",
+  "pictureCopied": "Obrázok je skopírovaný. Teraz ho môžeš vložiť."
 }

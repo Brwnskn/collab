@@ -187,6 +187,9 @@ Pieskaries Pagaidu čats, ja kaut ko nevēlies paturēt. Tas netiek saglabāts u
 Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, raksti laukā Meklēt čatos. Pieskaries trim punktiem blakus čatam, lai to pārdēvētu, pārvietotu uz projektu, saglabātu vai dzēstu. Dzēšanu nevar atsaukt.
 ## Saglabā čatu kā Word vai PDF
 Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt kā PDF.
+Kopēt visu čatu: izvēlies tikai tekstu un avotus, tikai attēlus vai visu. Viss tiek saglabāts kā viens ZIP fails tavās lejupielādēs, kopā ar attēliem, failiem un pabeigtajiem darbiem. Lietotne vispirms parāda, cik daudz vietas tas aizņem. Privātās sarunas nav iekļautas.
+## Galerija
+Atver izvēlni, pieskaries Vairāk un tad Galerija. Tur ir tevis pievienotie un MI izveidotie attēli no visiem taviem čatiem. Zem attēla pieskaries Kopēt, lai to ielīmētu citur, vai Saglabāt, lai to ieliktu lejupielādēs. Ja ierīce nevar kopēt attēlus, lietotne attēlu saglabā.
 ## Kur nonāk lejupielādes
 Lejupielādes nonāk mapē CollabRater tavas ierīces lejupielāžu mapē. Lietotne mapes izveido pati:
 Mapē Pictures ir Created MI veidotajiem attēliem un Added taviem paša attēliem. Mapē Documents ir Word, PDF un teksts. Mapēs Audio, Video un Backups ir pārējais.

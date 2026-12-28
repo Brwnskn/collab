@@ -596,3 +596,13 @@
 1007|Din CollabRater-konto bliver snart slettet
 1008|Du har ikke brugt CollabRater i mere end 5 måneder. Konti, der ikke bruges i 6 måneder, bliver slettet.\n\nSlettedato: {date}\n\nVil du beholde din konto, så åbn CollabRater og log ind før den dag. Vil du ikke have den mere, behøver du ikke gøre noget.\n\nChatsene på din enhed bliver ikke slettet.
 598|Tjekket af {name}
+599|Kopiér hele chatten
+600|Tekst og kilder er kopieret. Du kan sætte dem ind nu.
+601|Denne chat er for lang til at kopiere. Gem den i stedet som Word eller PDF.
+602|Alt i én fil: tekst, kilder, billeder og filer
+603|Kun tekst og kilder, til at sætte ind et andet sted
+604|Filen med det hele fylder cirka {size} på denne enhed.
+605|Galleri
+606|Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.
+607|Kun billeder og diagrammer, som filer
+608|Billedet er kopieret. Du kan sætte det ind nu.

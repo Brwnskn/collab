@@ -579,5 +579,15 @@
   "aisCare": "Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.",
   "colorsAlike": "Ezeknek az MI-knek hasonló a színük. Válassz másik színt az egyiknek, hogy meg tudd különböztetni őket.",
   "colorForNow": "Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét.",
-  "checkedBy": "Ellenőrizte: {name}"
+  "checkedBy": "Ellenőrizte: {name}",
+  "copyChat": "Teljes csevegés másolása",
+  "chatCopied": "A szöveg és a források másolva. Most már beillesztheted.",
+  "chatTooLong": "Ez a csevegés túl hosszú a másoláshoz. Mentsd inkább Wordként vagy PDF-ként.",
+  "copyAll": "Minden egy fájlban: szöveg, források, képek és fájlok",
+  "copyWords": "Csak a szöveg és a források, máshová beillesztéshez",
+  "copySpace": "A mindent tartalmazó fájl körülbelül {size} helyet foglal ezen az eszközön.",
+  "gallery": "Galéria",
+  "galleryEmpty": "Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.",
+  "copyPictures": "Csak a képek és az ábrák, fájlként",
+  "pictureCopied": "A kép másolva. Most már beillesztheted."
 }

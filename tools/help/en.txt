@@ -197,6 +197,9 @@ Tap Temporary chat for something you don’t want to keep. It is not saved, and 
 Your chats are listed in the menu on the left. Type in Search chats to find one. Tap the three dots beside a chat to rename it, move it to a project, save it or delete it. Deleting cannot be undone.
 ## Save a chat as Word or PDF
 Tap the three dots beside the chat, then Save as Word or Save as PDF.
+Copy whole chat: choose only the words and sources, only the pictures, or everything. Everything is saved as one ZIP file in your downloads, with the pictures, files and finished work. The app first shows how much space it takes up. Private conversations are not included.
+## Gallery
+Open the menu, tap More, then Gallery. It shows the pictures you added and the pictures the AIs made, from all your chats. Under a picture, tap Copy to paste it somewhere else, or Save to put it in your downloads. Where a device can’t copy pictures, the app saves the picture instead.
 ## Where your downloads go
 Downloads go into a folder named CollabRater, inside Downloads on your own device. The app makes the folders by itself:
 Pictures has Created, for pictures an AI made, and Added, for your own. Documents has Word, PDF and text. Audio, Video and Backups have the rest.

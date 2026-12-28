@@ -13,7 +13,7 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F08 | Ukrainian missing | FIXED, NOT READ | Same count. |
 | F09 | Asian languages incomplete | FIXED, NOT READ | Same count for every Asian language. |
 | F10 | English shown instead of the user's language | WRITTEN, NOT RUN | Dec 28, 2026: the writing editor showed English button names, in part or in full, in da et ga hi lt lv mt nl pl pt sl tr, and Simplified words for Traditional Chinese. Now in app/lib/editor_words.dart, with a test. The "Default" font label now uses a translated word. Runs in the next build. |
-| F11 | Help incomplete | FIXED, NOT READ | 129 topics and 100 tips in all 33. |
+| F11 | Help incomplete | FIXED, NOT READ | 130 topics and 100 tips in all 33. |
 | F12 | Language before registration | IMPLEMENTED, NOT TESTED | The app follows the device. A test for all 33 is written but has not run: GitHub is blocked (Q03). |
 | F13 | Damaged AI answers | SERVER PASSED, APP NOT RUN | A server test with four kinds of broken answers passes. The app side is written, with tests that run in the next build. |
 | F14 | 60-second connection rule | WRITTEN, NOT RUN | Busy AIs and failed connections are tried again for up to 60 seconds in all (keepTrying in ai.dart). Wrong keys, empty accounts and day limits are not. Stop ends it at once. Tests run in the next build. |

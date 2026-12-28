@@ -30,3 +30,5 @@
 | D17 | Accounts not used for 6 months are deleted by themselves, after an email at least 14 days before. Never while a subscription is open. Blocked accounts and accounts with an open alert or report stay. |
 | D18 | Linux: Ubuntu 22.04 and newer. |
 | D19 | Amazon Fire tablets, from Fire OS 7 (built on Android 9). Same app, through Amazon's own store and payments. Later. |
+| D20 | A chat can be copied three ways: text with sources, pictures only, or everything as one file. The app says first how much space it takes up. |
+| D21 | The picture library is called Gallery. It is under More in the menu, and pictures can be copied from it. |

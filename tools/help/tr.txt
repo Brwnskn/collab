@@ -187,6 +187,9 @@ Saklamak istemediğin bir şey için Geçici sohbet’e dokun. Kaydedilmez ve uy
 Sohbetlerin soldaki menüde listelenir. Birini bulmak için Sohbetlerde ara’ya yaz. Yeniden adlandırmak, bir projeye taşımak, kaydetmek veya silmek için sohbetin yanındaki üç noktaya dokun. Silme geri alınamaz.
 ## Sohbeti Word veya PDF olarak kaydet
 Sohbetin yanındaki üç noktaya, sonra Word olarak kaydet’e veya PDF olarak kaydet’e dokun.
+Tüm sohbeti kopyala: yalnızca metni ve kaynakları, yalnızca resimleri ya da her şeyi seç. Her şey; resimler, dosyalar ve biten işlerle birlikte indirilenlerine tek bir ZIP dosyası olarak kaydedilir. Uygulama önce ne kadar yer kapladığını gösterir. Özel konuşmalar dahil değildir.
+## Galeri
+Menüyü aç, önce “Diğer”, sonra “Galeri” seçeneğine dokun. Tüm sohbetlerindeki, eklediğin resimler ve yapay zekâların yaptığı resimler oradadır. Bir resmi başka yere yapıştırmak için altındaki “Kopyala” düğmesine, indirilenlerine koymak için “Kaydet” düğmesine dokun. Bir cihaz resim kopyalayamıyorsa uygulama resmi kaydeder.
 ## İndirdiklerin nereye gider
 İndirilenler, cihazının indirilenler klasörünün içindeki CollabRater adlı klasöre gider. Uygulama klasörleri senin için oluşturur:
 Pictures içinde yapay zekânın yaptığı resimler için Created, senin resimlerin için Added vardır. Documents içinde Word, PDF ve metin bulunur. Audio, Video ve Backups gerisini tutar.

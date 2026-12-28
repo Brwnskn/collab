@@ -579,5 +579,15 @@
   "aisCare": "I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.",
   "colorsAlike": "Tá dathanna cosúla ag na IS seo. Roghnaigh dath eile do cheann acu, chun gur féidir leat iad a aithint óna chéile.",
   "colorForNow": "Níl an dath seo ann ach anois. Nuair a fhágann tú an comhrá seo, filleann an IS ar a dath féin.",
-  "checkedBy": "Seiceáilte ag {name}"
+  "checkedBy": "Seiceáilte ag {name}",
+  "copyChat": "Cóipeáil an comhrá ar fad",
+  "chatCopied": "Tá an téacs agus na foinsí cóipeáilte. Is féidir leat iad a ghreamú anois.",
+  "chatTooLong": "Tá an comhrá seo rófhada le cóipeáil. Sábháil mar Word nó PDF é ina ionad sin.",
+  "copyAll": "Gach rud in aon chomhad amháin: téacs, foinsí, pictiúir agus comhaid",
+  "copyWords": "An téacs agus na foinsí amháin, le greamú in áit eile",
+  "copySpace": "Tógann an comhad ina bhfuil gach rud thart ar {size} ar an ngléas seo.",
+  "gallery": "Gailearaí",
+  "galleryEmpty": "Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.",
+  "copyPictures": "Na pictiúir agus na léaráidí amháin, mar chomhaid",
+  "pictureCopied": "Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois."
 }

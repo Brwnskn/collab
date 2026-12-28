@@ -579,5 +579,15 @@
   "aisCare": "Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.",
   "colorsAlike": "Ces IA ont des couleurs qui se ressemblent. Choisis une autre couleur pour l’une d’elles afin de bien les distinguer.",
   "colorForNow": "Cette couleur ne vaut que pour maintenant. Quand tu quittes cette discussion, l’IA reprend sa propre couleur.",
-  "checkedBy": "Contrôlé par {name}"
+  "checkedBy": "Contrôlé par {name}",
+  "copyChat": "Copier toute la discussion",
+  "chatCopied": "Le texte et les sources sont copiés. Tu peux les coller maintenant.",
+  "chatTooLong": "Cette discussion est trop longue pour être copiée. Enregistre-la plutôt en Word ou en PDF.",
+  "copyAll": "Tout dans un seul fichier : texte, sources, images et fichiers",
+  "copyWords": "Seulement le texte et les sources, à coller ailleurs",
+  "copySpace": "Le fichier avec tout prend environ {size} sur cet appareil.",
+  "gallery": "Galerie",
+  "galleryEmpty": "Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.",
+  "copyPictures": "Seulement les images et les schémas, en fichiers",
+  "pictureCopied": "L’image est copiée. Tu peux la coller maintenant."
 }

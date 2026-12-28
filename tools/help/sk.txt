@@ -187,6 +187,9 @@ Strážca môže chybu prehliadnuť alebo spochybniť niečo správne, takže ak
 Tvoje čety sú v ponuke vľavo. Napíš niečo do Hľadať v četoch a nájdeš ich. Ťuknutím na tri bodky vedľa četu ho môžeš premenovať, presunúť do projektu, uložiť alebo vymazať. Vymazanie sa nedá vrátiť.
 ## Uloženie četu ako Word alebo PDF
 Ťukni na tri bodky vedľa četu a potom na Uložiť ako Word alebo Uložiť ako PDF.
+Kopírovať celý čet: vyber iba text a zdroje, iba obrázky alebo všetko. Všetko sa uloží ako jeden súbor ZIP medzi stiahnuté súbory, aj s obrázkami, súbormi a hotovou prácou. Aplikácia vopred ukáže, koľko miesta zaberie. Súkromné rozhovory v ňom nie sú.
+## Galéria
+Otvor ponuku, ťukni na Viac a potom na Galéria. Sú tam obrázky, ktoré pridávaš, aj obrázky, ktoré vytvorili AI, zo všetkých tvojich četov. Pod obrázkom ťukni na Kopírovať, ak ho chceš vložiť inam, alebo na Uložiť, aby sa uložil medzi stiahnuté súbory. Ak zariadenie nevie kopírovať obrázky, aplikácia obrázok uloží.
 ## Kam sa ukladajú stiahnuté súbory
 Stiahnuté súbory sa ukladajú do priečinka CollabRater v priečinku stiahnutých súborov na tvojom zariadení. Aplikácia si priečinky vytvorí sama:
 Pictures obsahuje Created pre obrázky vytvorené AI a Added pre tvoje vlastné. Documents obsahuje Word, PDF a text. Audio, Video a Backups obsahujú zvyšok.

@@ -579,5 +579,15 @@
   "aisCare": "Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.",
   "colorsAlike": "Diese KIs haben ähnliche Farben. Wähle für eine davon eine andere Farbe, damit du sie unterscheiden kannst.",
   "colorForNow": "Diese Farbe gilt nur für jetzt. Wenn du diesen Chat verlässt, bekommt die KI ihre eigene Farbe zurück.",
-  "checkedBy": "Geprüft von {name}"
+  "checkedBy": "Geprüft von {name}",
+  "copyChat": "Ganzen Chat kopieren",
+  "chatCopied": "Text und Quellen sind kopiert. Du kannst sie jetzt einfügen.",
+  "chatTooLong": "Dieser Chat ist zu lang zum Kopieren. Speichere ihn stattdessen als Word oder PDF.",
+  "copyAll": "Alles in einer Datei: Text, Quellen, Bilder und Dateien",
+  "copyWords": "Nur Text und Quellen, zum Einfügen an anderer Stelle",
+  "copySpace": "Die Datei mit allem braucht auf diesem Gerät etwa {size} Platz.",
+  "gallery": "Galerie",
+  "galleryEmpty": "Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.",
+  "copyPictures": "Nur die Bilder und Diagramme, als Dateien",
+  "pictureCopied": "Das Bild ist kopiert. Du kannst es jetzt einfügen."
 }

@@ -592,3 +592,13 @@
 1007|CollabRater hesabın yakında silinecek
 1008|5 aydan uzun süredir CollabRater’ı kullanmadın. 6 ay boyunca kullanılmayan hesaplar silinir.\n\nSilinme tarihi: {date}\n\nHesabını korumak için o günden önce CollabRater’ı aç ve giriş yap. Artık istemiyorsan bir şey yapmana gerek yok.\n\nCihazındaki sohbetler silinmez.
 598|Kontrol eden: {name}
+599|Tüm sohbeti kopyala
+600|Metin ve kaynaklar kopyalandı. Şimdi yapıştırabilirsin.
+601|Bu sohbet kopyalanamayacak kadar uzun. Bunun yerine Word veya PDF olarak kaydet.
+602|Her şey tek dosyada: metin, kaynaklar, resimler ve dosyalar
+603|Yalnızca metin ve kaynaklar, başka yere yapıştırmak için
+604|Her şeyi içeren dosya bu cihazda yaklaşık {size} yer kaplar.
+605|Galeri
+606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
+607|Yalnızca resimler ve diyagramlar, dosya olarak
+608|Resim kopyalandı. Şimdi yapıştırabilirsin.

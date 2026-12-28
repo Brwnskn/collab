@@ -596,3 +596,13 @@
 1007|Tvoj účet CollabRater bude čoskoro vymazaný
 1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.
 598|Kontrola: {name}
+599|Kopírovať celý čet
+600|Text a zdroje sú skopírované. Teraz ich môžeš vložiť.
+601|Tento čet je na kopírovanie príliš dlhý. Ulož ho radšej ako Word alebo PDF.
+602|Všetko v jednom súbore: text, zdroje, obrázky a súbory
+603|Iba text a zdroje, na vloženie inam
+604|Súbor so všetkým zaberie v tomto zariadení asi {size}.
+605|Galéria
+606|Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.
+607|Iba obrázky a diagramy, ako súbory
+608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.

@@ -579,5 +579,15 @@
   "aisCare": "W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.",
   "colorsAlike": "Te AI mają podobne kolory. Wybierz inny kolor dla jednego z nich, żeby łatwo je odróżnić.",
   "colorForNow": "Ten kolor jest tylko na teraz. Po wyjściu z tego czatu AI wróci do swojego koloru.",
-  "checkedBy": "Sprawdzenie: {name}"
+  "checkedBy": "Sprawdzenie: {name}",
+  "copyChat": "Kopiuj cały czat",
+  "chatCopied": "Tekst i źródła zostały skopiowane. Możesz je teraz wkleić.",
+  "chatTooLong": "Ten czat jest za długi, żeby go skopiować. Zapisz go zamiast tego jako Word lub PDF.",
+  "copyAll": "Wszystko w jednym pliku: tekst, źródła, obrazy i pliki",
+  "copyWords": "Tylko tekst i źródła, do wklejenia gdzie indziej",
+  "copySpace": "Plik ze wszystkim zajmuje około {size} na tym urządzeniu.",
+  "gallery": "Galeria",
+  "galleryEmpty": "Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.",
+  "copyPictures": "Tylko obrazy i diagramy, jako pliki",
+  "pictureCopied": "Obraz został skopiowany. Możesz go teraz wkleić."
 }

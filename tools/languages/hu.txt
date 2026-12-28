@@ -596,3 +596,13 @@
 1007|A CollabRater-fiókodat hamarosan töröljük
 1008|Több mint 5 hónapja nem használtad a CollabRatert. A 6 hónapig nem használt fiókokat töröljük.\n\nTörlés dátuma: {date}\n\nHa meg szeretnéd tartani a fiókodat, nyisd meg a CollabRatert, és jelentkezz be e nap előtt. Ha már nincs rá szükséged, nem kell semmit tenned.\n\nAz eszközödön lévő csevegéseket nem töröljük.
 598|Ellenőrizte: {name}
+599|Teljes csevegés másolása
+600|A szöveg és a források másolva. Most már beillesztheted.
+601|Ez a csevegés túl hosszú a másoláshoz. Mentsd inkább Wordként vagy PDF-ként.
+602|Minden egy fájlban: szöveg, források, képek és fájlok
+603|Csak a szöveg és a források, máshová beillesztéshez
+604|A mindent tartalmazó fájl körülbelül {size} helyet foglal ezen az eszközön.
+605|Galéria
+606|Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.
+607|Csak a képek és az ábrák, fájlként
+608|A kép másolva. Most már beillesztheted.

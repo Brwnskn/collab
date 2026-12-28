@@ -596,3 +596,13 @@
 1007|Tvoj račun CollabRater bo kmalu izbrisan
 1008|CollabRater ne uporabljaš že več kot 5 mesecev. Računi, ki se ne uporabljajo 6 mesecev, se izbrišejo.\n\nDatum izbrisa: {date}\n\nČe želiš račun obdržati, odpri CollabRater in se prijavi pred tem dnem. Če ga ne želiš več, ti ni treba storiti ničesar.\n\nKlepeti v tvoji napravi se ne izbrišejo.
 598|Preverjanje: {name}
+599|Kopiraj ves klepet
+600|Besedilo in viri so kopirani. Zdaj jih lahko prilepiš.
+601|Ta klepet je predolg za kopiranje. Raje ga shrani kot Word ali PDF.
+602|Vse v eni datoteki: besedilo, viri, slike in datoteke
+603|Samo besedilo in viri, za lepljenje drugam
+604|Datoteka z vsem zavzame približno {size} v tej napravi.
+605|Galerija
+606|Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.
+607|Samo slike in diagrami, kot datoteke
+608|Slika je kopirana. Zdaj jo lahko prilepiš.

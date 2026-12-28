@@ -596,3 +596,13 @@
 1007|Sinu CollabRateri konto kustutatakse peagi
 1008|Sa ei ole CollabRaterit üle 5 kuu kasutanud. Kontod, mida ei kasutata 6 kuud, kustutatakse.\n\nKustutamise päev: {date}\n\nKui soovid konto alles jätta, ava CollabRater ja logi enne seda päeva sisse. Kui sa seda enam ei soovi, ei pea sa midagi tegema.\n\nSinu seadmes olevaid vestlusi ei kustutata.
 598|Kontrollis {name}
+599|Kopeeri kogu vestlus
+600|Tekst ja allikad on kopeeritud. Nüüd saad need kleepida.
+601|See vestlus on kopeerimiseks liiga pikk. Salvesta see hoopis Wordi või PDF-ina.
+602|Kõik ühes failis: tekst, allikad, pildid ja failid
+603|Ainult tekst ja allikad, mujale kleepimiseks
+604|Kõigega fail võtab selles seadmes umbes {size} ruumi.
+605|Galerii
+606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
+607|Ainult pildid ja joonised, failidena
+608|Pilt on kopeeritud. Nüüd saad selle kleepida.

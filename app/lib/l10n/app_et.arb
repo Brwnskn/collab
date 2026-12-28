@@ -579,5 +579,15 @@
   "aisCare": "Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.",
   "colorsAlike": "Nendel TI-del on sarnased värvid. Vali ühele neist teine värv, et saaksid neil vahet teha.",
   "colorForNow": "See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi.",
-  "checkedBy": "Kontrollis {name}"
+  "checkedBy": "Kontrollis {name}",
+  "copyChat": "Kopeeri kogu vestlus",
+  "chatCopied": "Tekst ja allikad on kopeeritud. Nüüd saad need kleepida.",
+  "chatTooLong": "See vestlus on kopeerimiseks liiga pikk. Salvesta see hoopis Wordi või PDF-ina.",
+  "copyAll": "Kõik ühes failis: tekst, allikad, pildid ja failid",
+  "copyWords": "Ainult tekst ja allikad, mujale kleepimiseks",
+  "copySpace": "Kõigega fail võtab selles seadmes umbes {size} ruumi.",
+  "gallery": "Galerii",
+  "galleryEmpty": "Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.",
+  "copyPictures": "Ainult pildid ja joonised, failidena",
+  "pictureCopied": "Pilt on kopeeritud. Nüüd saad selle kleepida."
 }

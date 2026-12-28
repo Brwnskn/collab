@@ -579,5 +579,15 @@
   "aisCare": "Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.",
   "colorsAlike": "Šiem MI ir līdzīgas krāsas. Izvēlies vienam no tiem citu krāsu, lai varētu tos atšķirt.",
   "colorForNow": "Šī krāsa ir tikai šobrīd. Kad iziesi no šīs sarunas, MI atgūs savu krāsu.",
-  "checkedBy": "Pārbaudīja {name}"
+  "checkedBy": "Pārbaudīja {name}",
+  "copyChat": "Kopēt visu čatu",
+  "chatCopied": "Teksts un avoti ir nokopēti. Tagad vari tos ielīmēt.",
+  "chatTooLong": "Šis čats ir pārāk garš kopēšanai. Labāk saglabā to kā Word vai PDF.",
+  "copyAll": "Viss vienā failā: teksts, avoti, attēli un faili",
+  "copyWords": "Tikai teksts un avoti, ielīmēšanai citur",
+  "copySpace": "Fails ar visu šajā ierīcē aizņem apmēram {size}.",
+  "gallery": "Galerija",
+  "galleryEmpty": "Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.",
+  "copyPictures": "Tikai attēli un diagrammas, kā faili",
+  "pictureCopied": "Attēls ir nokopēts. Tagad vari to ielīmēt."
 }

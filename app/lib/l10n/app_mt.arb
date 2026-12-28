@@ -579,5 +579,15 @@
   "aisCare": "Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.",
   "colorsAlike": "Dawn l-IA għandhom kuluri li jixxiebhu. Agħżel kulur ieħor għal waħda minnhom, biex tkun tista’ tagħrafhom.",
   "colorForNow": "Dan il-kulur hu għal issa biss. Meta toħroġ minn din iċ-chat, l-IA terġa’ tieħu l-kulur tagħha.",
-  "checkedBy": "Iċċekkjat minn {name}"
+  "checkedBy": "Iċċekkjat minn {name}",
+  "copyChat": "Ikkopja ċ-chat kollha",
+  "chatCopied": "It-test u s-sorsi ġew ikkopjati. Issa tista’ twaħħalhom.",
+  "chatTooLong": "Din iċ-chat hija twila wisq biex tiġi kkopjata. Minflok, żommha bħala Word jew PDF.",
+  "copyAll": "Kollox f’fajl wieħed: test, sorsi, stampi u fajls",
+  "copyWords": "It-test u s-sorsi biss, biex twaħħalhom x’imkien ieħor",
+  "copySpace": "Il-fajl b’kollox jieħu madwar {size} fuq dan it-tagħmir.",
+  "gallery": "Gallerija",
+  "galleryEmpty": "Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.",
+  "copyPictures": "L-istampi u d-dijagrammi biss, bħala fajls",
+  "pictureCopied": "L-istampa ġiet ikkopjata. Issa tista’ twaħħalha."
 }

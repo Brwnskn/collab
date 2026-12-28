@@ -596,3 +596,13 @@
 1007|Twoje konto CollabRater zostanie wkrótce usunięte
 1008|Nie korzystasz z CollabRater od ponad 5 miesięcy. Konta nieużywane przez 6 miesięcy są usuwane.\n\nData usunięcia: {date}\n\nAby zachować konto, otwórz CollabRater i zaloguj się przed tym dniem. Jeśli już go nie chcesz, nie musisz nic robić.\n\nCzaty na twoim urządzeniu nie są usuwane.
 598|Sprawdzenie: {name}
+599|Kopiuj cały czat
+600|Tekst i źródła zostały skopiowane. Możesz je teraz wkleić.
+601|Ten czat jest za długi, żeby go skopiować. Zapisz go zamiast tego jako Word lub PDF.
+602|Wszystko w jednym pliku: tekst, źródła, obrazy i pliki
+603|Tylko tekst i źródła, do wklejenia gdzie indziej
+604|Plik ze wszystkim zajmuje około {size} na tym urządzeniu.
+605|Galeria
+606|Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.
+607|Tylko obrazy i diagramy, jako pliki
+608|Obraz został skopiowany. Możesz go teraz wkleić.

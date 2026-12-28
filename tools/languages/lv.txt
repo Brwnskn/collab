@@ -596,3 +596,13 @@
 1007|Tavs CollabRater konts drīz tiks dzēsts
 1008|Tu neesi lietojis CollabRater vairāk nekā 5 mēnešus. Konti, kurus nelieto 6 mēnešus, tiek dzēsti.\n\nDzēšanas datums: {date}\n\nJa vēlies kontu paturēt, atver CollabRater un piesakies pirms šīs dienas. Ja tu to vairs nevēlies, nekas nav jādara.\n\nČati tavā ierīcē netiek dzēsti.
 598|Pārbaudīja {name}
+599|Kopēt visu čatu
+600|Teksts un avoti ir nokopēti. Tagad vari tos ielīmēt.
+601|Šis čats ir pārāk garš kopēšanai. Labāk saglabā to kā Word vai PDF.
+602|Viss vienā failā: teksts, avoti, attēli un faili
+603|Tikai teksts un avoti, ielīmēšanai citur
+604|Fails ar visu šajā ierīcē aizņem apmēram {size}.
+605|Galerija
+606|Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.
+607|Tikai attēli un diagrammas, kā faili
+608|Attēls ir nokopēts. Tagad vari to ielīmēt.

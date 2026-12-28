@@ -187,6 +187,9 @@ Paliesk Laikinas pokalbis, jei ko nors nenori pasilikti. Jis neišsaugomas ir di
 Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, rašyk į lauką Ieškoti pokalbiuose. Paliesk tris taškus šalia pokalbio, kad jį pervadintum, perkeltum į projektą, išsaugotum arba ištrintum. Ištrynimo atšaukti negalima.
 ## Išsaugok pokalbį kaip „Word“ arba PDF
 Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti kaip PDF.
+Kopijuoti visą pokalbį: pasirink tik tekstą ir šaltinius, tik paveikslėlius arba viską. Viskas išsaugoma kaip vienas ZIP failas tavo atsisiuntimuose, su paveikslėliais, failais ir baigtais darbais. Programėlė pirma parodo, kiek vietos jis užima. Privatūs pokalbiai neįtraukiami.
+## Galerija
+Atidaryk meniu, paliesk Daugiau, tada Galerija. Ten yra tavo pridėti ir DI sukurti paveikslėliai iš visų tavo pokalbių. Po paveikslėliu paliesk Kopijuoti, kad jį įklijuotum kitur, arba Išsaugoti, kad jis atsidurtų atsisiuntimuose. Jei įrenginys negali kopijuoti paveikslėlių, programėlė paveikslėlį išsaugo.
 ## Kur keliauja atsisiųsti failai
 Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:
 Aplanke Pictures yra Created, skirtas DI sukurtiems paveikslėliams, ir Added, skirtas tavo paties paveikslėliams. Aplanke Documents yra „Word“, PDF ir tekstas. Aplankuose Audio, Video ir Backups yra visa kita.

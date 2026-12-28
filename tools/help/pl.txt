@@ -187,6 +187,9 @@ Dotknij Czat tymczasowy, gdy nie chcesz czegoś zachować. Nie jest zapisywany i
 Twoje czaty są na liście w menu po lewej. Wpisz coś w Szukaj w czatach, aby znaleźć czat. Dotknij trzech kropek obok czatu, aby zmienić jego nazwę, przenieść go do projektu, zapisać lub usunąć. Usunięcia nie można cofnąć.
 ## Zapisywanie czatu jako Word lub PDF
 Dotknij trzech kropek obok czatu, a potem Zapisz jako Word lub Zapisz jako PDF.
+Kopiuj cały czat: wybierz tylko tekst i źródła, tylko obrazy albo wszystko. Wszystko zapisuje się jako jeden plik ZIP w pobranych plikach, razem z obrazami, plikami i gotową pracą. Aplikacja najpierw pokazuje, ile miejsca to zajmie. Prywatne rozmowy nie są dołączane.
+## Galeria
+Otwórz menu, dotknij Więcej, a potem Galeria. Są tam obrazy dodane przez ciebie i stworzone przez AI, ze wszystkich twoich czatów. Pod obrazem dotknij Kopiuj, aby wkleić go gdzie indziej, albo Zapisz, aby trafił do pobranych plików. Jeśli urządzenie nie potrafi kopiować obrazów, aplikacja zapisze obraz.
 ## Gdzie trafiają pobrane pliki
 Pobrane pliki trafiają do folderu CollabRater w folderze pobranych plików na twoim urządzeniu. Aplikacja sama tworzy foldery:
 Pictures zawiera Created, czyli obrazy utworzone przez AI, i Added, czyli twoje własne. Documents zawiera pliki Word, PDF i tekst. Audio, Video i Backups zawierają resztę.

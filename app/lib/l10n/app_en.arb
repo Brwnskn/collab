@@ -1020,5 +1020,22 @@
         "type": "String"
       }
     }
-  }
+  },
+  "copyChat": "Copy whole chat",
+  "chatCopied": "The words and sources are copied. You can paste them now.",
+  "chatTooLong": "This chat is too long to copy. Save it as Word or PDF instead.",
+  "copyAll": "Everything in one file: words, sources, pictures and files",
+  "copyWords": "Only the words and sources, to paste somewhere else",
+  "copySpace": "The file with everything takes up about {size} on this device.",
+  "@copySpace": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "gallery": "Gallery",
+  "galleryEmpty": "There are no pictures yet. Pictures you add and pictures the AIs make will show here.",
+  "copyPictures": "Only the pictures and diagrams, as files",
+  "pictureCopied": "The picture is copied. You can paste it now."
 }

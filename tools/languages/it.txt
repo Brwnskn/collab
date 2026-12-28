@@ -600,3 +600,13 @@
 1007|Il tuo account CollabRater verrà presto eliminato
 1008|Non usi CollabRater da più di 5 mesi. Gli account che non vengono usati per 6 mesi vengono eliminati.\n\nData di eliminazione: {date}\n\nPer conservare il tuo account, apri CollabRater e accedi prima di quel giorno. Se non lo vuoi più, non devi fare nulla.\n\nLe chat sul tuo dispositivo non vengono eliminate.
 598|Controllo di {name}
+599|Copia tutta la chat
+600|Il testo e le fonti sono stati copiati. Ora puoi incollarli.
+601|Questa chat è troppo lunga per essere copiata. Salvala invece come Word o PDF.
+602|Tutto in un solo file: testo, fonti, immagini e file
+603|Solo il testo e le fonti, da incollare altrove
+604|Il file con tutto occupa circa {size} su questo dispositivo.
+605|Galleria
+606|Non ci sono ancora immagini. Qui compariranno le immagini che aggiungi e quelle create dalle IA.
+607|Solo le immagini e i diagrammi, come file
+608|L’immagine è stata copiata. Ora puoi incollarla.

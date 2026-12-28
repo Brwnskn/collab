@@ -596,3 +596,13 @@
 1007|Il-kont CollabRater tiegħek dalwaqt jitħassar
 1008|Ilek ma tuża CollabRater għal aktar minn 5 xhur. Il-kontijiet li ma jintużawx għal 6 xhur jitħassru.\n\nData tat-tħassir: {date}\n\nBiex iżżomm il-kont tiegħek, iftaħ CollabRater u idħol qabel dak il-jum. Jekk ma tridux aktar, m’għandek bżonn tagħmel xejn.\n\nIċ-chats fuq it-tagħmir tiegħek ma jitħassrux.
 598|Iċċekkjat minn {name}
+599|Ikkopja ċ-chat kollha
+600|It-test u s-sorsi ġew ikkopjati. Issa tista’ twaħħalhom.
+601|Din iċ-chat hija twila wisq biex tiġi kkopjata. Minflok, żommha bħala Word jew PDF.
+602|Kollox f’fajl wieħed: test, sorsi, stampi u fajls
+603|It-test u s-sorsi biss, biex twaħħalhom x’imkien ieħor
+604|Il-fajl b’kollox jieħu madwar {size} fuq dan it-tagħmir.
+605|Gallerija
+606|Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.
+607|L-istampi u d-dijagrammi biss, bħala fajls
+608|L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.

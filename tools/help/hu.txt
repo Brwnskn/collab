@@ -187,6 +187,9 @@ Koppints az Ideiglenes csevegés gombra, ha valamit nem szeretnél megtartani. N
 A csevegéseid a bal oldali menüben vannak. Kereséshez írj a Keresés a csevegésekben mezőbe. Koppints egy csevegés mellett a három pontra, ha átneveznéd, projektbe helyeznéd, elmentenéd vagy törölnéd. A törlés nem vonható vissza.
 ## Csevegés mentése Wordként vagy PDF-ként
 Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Mentés PDF-ként pontra.
+Teljes csevegés másolása: válaszd csak a szöveget és a forrásokat, csak a képeket, vagy mindent. Minden egyetlen ZIP-fájlként kerül a letöltéseid közé, a képekkel, a fájlokkal és a kész munkákkal együtt. Az alkalmazás előbb megmutatja, mennyi helyet foglal. A privát beszélgetések nincsenek benne.
+## Galéria
+Nyisd meg a menüt, koppints ide: „Több”, majd ide: „Galéria”. Itt vannak az általad hozzáadott képek és az MI-k által készített képek az összes csevegésedből. A kép alatt a „Másolás” gombbal máshová beillesztheted, a „Mentés” gombbal pedig a letöltéseid közé teheted. Ha egy eszköz nem tud képet másolni, az alkalmazás elmenti a képet.
 ## Hová kerülnek a letöltéseid
 A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:
 A Pictures mappában a Created az MI által készített képeké, az Added a sajátjaidé. A Documents Word-, PDF- és szövegfájlokat tartalmaz. Az Audio, a Video és a Backups a többit.

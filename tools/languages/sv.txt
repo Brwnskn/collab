@@ -596,3 +596,13 @@
 1007|Ditt CollabRater-konto raderas snart
 1008|Du har inte använt CollabRater på mer än 5 månader. Konton som inte används på 6 månader raderas.\n\nRaderingsdatum: {date}\n\nVill du behålla ditt konto öppnar du CollabRater och loggar in före den dagen. Vill du inte ha det längre behöver du inte göra något.\n\nChattarna på din enhet raderas inte.
 598|Kontrollerat av {name}
+599|Kopiera hela chatten
+600|Texten och källorna är kopierade. Du kan klistra in dem nu.
+601|Den här chatten är för lång för att kopieras. Spara den som Word eller PDF i stället.
+602|Allt i en fil: text, källor, bilder och filer
+603|Bara text och källor, för att klistra in någon annanstans
+604|Filen med allt tar ungefär {size} på den här enheten.
+605|Galleri
+606|Det finns inga bilder än. Bilder du lägger till och bilder som AI:erna gör visas här.
+607|Bara bilder och diagram, som filer
+608|Bilden är kopierad. Du kan klistra in den nu.

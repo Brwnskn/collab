@@ -579,5 +579,15 @@
   "aisCare": "În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.",
   "colorsAlike": "Aceste IA-uri au culori asemănătoare. Alege altă culoare pentru unul dintre ele, ca să le poți deosebi.",
   "colorForNow": "Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui.",
-  "checkedBy": "Verificat de {name}"
+  "checkedBy": "Verificat de {name}",
+  "copyChat": "Copiază toată conversația",
+  "chatCopied": "Textul și sursele au fost copiate. Le poți lipi acum.",
+  "chatTooLong": "Această conversație este prea lungă pentru copiere. Salveaz-o mai bine ca Word sau PDF.",
+  "copyAll": "Totul într-un singur fișier: text, surse, imagini și fișiere",
+  "copyWords": "Doar textul și sursele, pentru a le lipi în altă parte",
+  "copySpace": "Fișierul cu totul ocupă aproximativ {size} pe acest dispozitiv.",
+  "gallery": "Galerie",
+  "galleryEmpty": "Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.",
+  "copyPictures": "Doar imaginile și diagramele, ca fișiere",
+  "pictureCopied": "Imaginea a fost copiată. O poți lipi acum."
 }

@@ -187,6 +187,9 @@ Tocca Chat temporanea per qualcosa che non vuoi conservare. Non viene salvata e 
 Le tue chat sono elencate nel menu a sinistra. Scrivi in Cerca nelle chat per trovarne una. Tocca i tre puntini accanto a una chat per rinominarla, spostarla in un progetto, salvarla o eliminarla. L’eliminazione non si può annullare.
 ## Salvare una chat come Word o PDF
 Tocca i tre puntini accanto alla chat, poi Salva come Word o Salva come PDF.
+Copia tutta la chat: scegli solo il testo e le fonti, solo le immagini oppure tutto. Tutto viene salvato in un unico file ZIP nei tuoi download, con le immagini, i file e il lavoro finito. L’app mostra prima quanto spazio occupa. Le conversazioni private non sono incluse.
+## Galleria
+Apri il menu, tocca Altro, poi Galleria. Mostra le immagini che hai aggiunto e quelle create dalle IA, da tutte le tue chat. Sotto un’immagine, tocca Copia per incollarla altrove o Salva per metterla nei tuoi download. Se un dispositivo non può copiare le immagini, l’app salva l’immagine.
 ## Dove vanno i file scaricati
 I file scaricati vanno in una cartella chiamata CollabRater, dentro la cartella dei download del tuo dispositivo. L’app crea le cartelle da sola:
 Pictures contiene Created, per le immagini fatte da un’IA, e Added, per le tue. Documents contiene Word, PDF e testo. Audio, Video e Backups contengono il resto.

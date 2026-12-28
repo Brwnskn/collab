@@ -28,6 +28,72 @@ class Block {
   final String list; // '', bullet, ordered
 }
 
+/// Android refuses to copy much more than this in one go.
+const mostToCopy = 200000;
+
+/// The same words without any styling, for copying.
+String blocksToText(List<Block> blocks) => [
+      for (final b in blocks) '${b.list.isEmpty ? '' : '- '}${b.runs.map((r) => r.text).join()}',
+    ].join('\n').trim();
+
+/// A whole chat in one file: the words with their sources as Word and as plain text, every picture and file, and the finished work.
+Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List<Doc> work, {required String untitled}) {
+  final zip = _Zip(untitled);
+  final add = zip.add;
+  add('', '$title.docx', toWord(blocks));
+  add('', '$title.txt', utf8.encode(blocksToText(blocks)));
+  for (final m in messages) {
+    for (final f in m.files) {
+      if (f.bytes.isNotEmpty) {
+        add(f.made ? 'Pictures made here/' : 'Files/', f.name, f.bytes);
+      } else if (f.text case final words?) {
+        // After a restart the app has only the words of a file like this, so they are saved as text.
+        add('Files/', f.name.toLowerCase().endsWith('.txt') ? f.name : '${f.name}.txt', utf8.encode(words));
+      }
+    }
+  }
+  for (final d in work) {
+    add('Finished work/', '${d.title.isEmpty ? untitled : d.title}.docx', toWord(blocksFromDoc(d.content)));
+  }
+  return zip.done();
+}
+
+/// Only the pictures and diagrams of a chat, with nothing else around them. Empty when there are none.
+Uint8List zipPictures(List<Message> messages, {required String untitled}) {
+  final found = [for (final m in messages) for (final f in m.files) if (f.mime.startsWith('image/') && f.bytes.isNotEmpty) f];
+  if (found.isEmpty) return Uint8List(0);
+  final zip = _Zip(untitled);
+  for (final f in found) {
+    zip.add('', f.name, f.bytes);
+  }
+  return zip.done();
+}
+
+/// A ZIP file in which no two names are the same.
+class _Zip {
+  _Zip(this.untitled);
+  final String untitled;
+  final _zip = Archive();
+  final _taken = <String>{};
+  void add(String folder, String name, List<int> bytes) {
+    var clean = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+    if (clean.isEmpty) clean = untitled;
+    final dot = clean.lastIndexOf('.');
+    final (start, end) = dot <= 0 ? (clean, '') : (clean.substring(0, dot), clean.substring(dot));
+    var path = '$folder$clean';
+    for (var n = 2; !_taken.add(path.toLowerCase()); n++) {
+      path = '$folder$start ($n)$end';
+    }
+    _zip.addFile(ArchiveFile(path, bytes.length, bytes));
+  }
+
+  Uint8List done() => ZipEncoder().encodeBytes(_zip);
+}
+
+/// How big a file is, for people: 35 KB, 4.2 MB. Never less than it really is.
+String sizeWords(int bytes) =>
+    bytes < 1000000 ? '${(bytes / 1000).ceil()} KB' : '${((bytes / 100000).ceil() / 10).toStringAsFixed(1)} MB';
+
 /// [font] is used for words without a font of their own.
 List<Block> blocksFromDoc(List<dynamic> content, {String font = ''}) {
   final blocks = <Block>[];

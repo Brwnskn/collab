@@ -596,3 +596,13 @@
 1007|Contul tău CollabRater va fi șters în curând
 1008|Nu ai folosit CollabRater de mai mult de 5 luni. Conturile care nu sunt folosite timp de 6 luni se șterg.\n\nData ștergerii: {date}\n\nCa să îți păstrezi contul, deschide CollabRater și conectează-te înainte de acea zi. Dacă nu îl mai vrei, nu trebuie să faci nimic.\n\nConversațiile de pe dispozitivul tău nu se șterg.
 598|Verificat de {name}
+599|Copiază toată conversația
+600|Textul și sursele au fost copiate. Le poți lipi acum.
+601|Această conversație este prea lungă pentru copiere. Salveaz-o mai bine ca Word sau PDF.
+602|Totul într-un singur fișier: text, surse, imagini și fișiere
+603|Doar textul și sursele, pentru a le lipi în altă parte
+604|Fișierul cu totul ocupă aproximativ {size} pe acest dispozitiv.
+605|Galerie
+606|Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.
+607|Doar imaginile și diagramele, ca fișiere
+608|Imaginea a fost copiată. O poți lipi acum.

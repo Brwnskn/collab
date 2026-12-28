@@ -579,5 +579,15 @@
   "aisCare": "涉及法律或醫學時，回答只是一個起點。請諮詢律師或醫師。",
   "colorsAlike": "這些 AI 的顏色很相似。請為其中一個選擇另一種顏色，方便你分辨。",
   "colorForNow": "這個顏色只在現在有效。你離開這個聊天後，AI 會恢復自己的顏色。",
-  "checkedBy": "核對者：{name}"
+  "checkedBy": "核對者：{name}",
+  "copyChat": "複製整個聊天",
+  "chatCopied": "文字和來源已複製，現在可以貼上了。",
+  "chatTooLong": "這個聊天太長，無法複製。請改為儲存為 Word 或 PDF。",
+  "copyAll": "全部放進一個檔案：文字、來源、圖片和檔案",
+  "copyWords": "只要文字和來源，用來貼到別處",
+  "copySpace": "包含全部內容的檔案會佔用本裝置約 {size} 的空間。",
+  "gallery": "圖庫",
+  "galleryEmpty": "還沒有圖片。你加入的圖片和 AI 製作的圖片會顯示在這裡。",
+  "copyPictures": "只要圖片和圖表，儲存為檔案",
+  "pictureCopied": "圖片已複製，現在可以貼上了。"
 }

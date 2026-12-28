@@ -596,3 +596,13 @@
 1007|CollabRater-tilisi poistetaan pian
 1008|Et ole käyttänyt CollabRateria yli 5 kuukauteen. Tilit, joita ei käytetä 6 kuukauteen, poistetaan.\n\nPoistopäivä: {date}\n\nJos haluat pitää tilisi, avaa CollabRater ja kirjaudu sisään ennen tuota päivää. Jos et enää halua sitä, sinun ei tarvitse tehdä mitään.\n\nLaitteellasi olevia keskusteluja ei poisteta.
 598|Tarkistaja: {name}
+599|Kopioi koko keskustelu
+600|Teksti ja lähteet on kopioitu. Voit nyt liittää ne.
+601|Tämä keskustelu on liian pitkä kopioitavaksi. Tallenna se sen sijaan Word- tai PDF-tiedostona.
+602|Kaikki yhdessä tiedostossa: teksti, lähteet, kuvat ja tiedostot
+603|Vain teksti ja lähteet, muualle liitettäväksi
+604|Kaiken sisältävä tiedosto vie tällä laitteella noin {size}.
+605|Galleria
+606|Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.
+607|Vain kuvat ja kaaviot tiedostoina
+608|Kuva on kopioitu. Voit nyt liittää sen.

@@ -579,5 +579,15 @@
   "aisCare": "En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.",
   "colorsAlike": "Estas IA tienen colores parecidos. Elige otro color para una de ellas y así podrás distinguirlas.",
   "colorForNow": "Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color.",
-  "checkedBy": "Revisado por {name}"
+  "checkedBy": "Revisado por {name}",
+  "copyChat": "Copiar todo el chat",
+  "chatCopied": "El texto y las fuentes se han copiado. Ya puedes pegarlos.",
+  "chatTooLong": "Este chat es demasiado largo para copiarlo. Guárdalo como Word o PDF.",
+  "copyAll": "Todo en un archivo: texto, fuentes, imágenes y archivos",
+  "copyWords": "Solo el texto y las fuentes, para pegarlos en otro sitio",
+  "copySpace": "El archivo con todo ocupa unos {size} en este dispositivo.",
+  "gallery": "Galería",
+  "galleryEmpty": "Todavía no hay imágenes. Aquí aparecerán las imágenes que añadas y las que creen las IA.",
+  "copyPictures": "Solo las imágenes y los diagramas, como archivos",
+  "pictureCopied": "La imagen se ha copiado. Ya puedes pegarla."
 }

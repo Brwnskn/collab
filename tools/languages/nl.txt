@@ -600,3 +600,13 @@
 1007|Je CollabRater-account wordt binnenkort verwijderd
 1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.
 598|Gecontroleerd door {name}
+599|Hele chat kopiëren
+600|De tekst en bronnen zijn gekopieerd. Je kunt ze nu plakken.
+601|Deze chat is te lang om te kopiëren. Sla hem in plaats daarvan op als Word of PDF.
+602|Alles in één bestand: tekst, bronnen, afbeeldingen en bestanden
+603|Alleen de tekst en bronnen, om ergens anders te plakken
+604|Het bestand met alles neemt ongeveer {size} in op dit apparaat.
+605|Galerij
+606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
+607|Alleen de afbeeldingen en diagrammen, als bestanden
+608|De afbeelding is gekopieerd. Je kunt die nu plakken.

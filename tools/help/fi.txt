@@ -187,6 +187,9 @@ Napauta Väliaikainen keskustelu, kun et halua säilyttää jotakin. Sitä ei ta
 Keskustelusi ovat vasemmalla olevassa valikossa. Etsi keskustelu kirjoittamalla kohtaan Hae keskusteluista. Napauta keskustelun vieressä olevia kolmea pistettä, niin voit nimetä sen uudelleen, siirtää sen projektiin, tallentaa sen tai poistaa sen. Poistamista ei voi kumota.
 ## Tallenna keskustelu Word- tai PDF-tiedostona
 Napauta keskustelun vieressä olevia kolmea pistettä ja sitten Tallenna Word-tiedostona tai Tallenna PDF-tiedostona.
+Kopioi koko keskustelu: valitse vain teksti ja lähteet, vain kuvat tai kaikki. Kaikki tallennetaan yhtenä ZIP-tiedostona latauksiisi, mukana kuvat, tiedostot ja valmiit työt. Sovellus näyttää ensin, kuinka paljon tilaa se vie. Yksityiset keskustelut eivät ole mukana.
+## Galleria
+Avaa valikko, napauta Lisää ja sitten Galleria. Siellä ovat lisäämäsi kuvat ja tekoälyjen tekemät kuvat kaikista keskusteluistasi. Napauta kuvan alla Kopioi, jos haluat liittää sen muualle, tai Tallenna, jos haluat sen latauksiisi. Jos laite ei voi kopioida kuvia, sovellus tallentaa kuvan.
 ## Minne lataukset menevät
 Lataukset menevät CollabRater-nimiseen kansioon laitteesi latauskansiossa. Sovellus luo kansiot puolestasi:
 Pictures sisältää kansiot Created tekoälyn tekemille kuville ja Added omillesi. Documents sisältää Word-, PDF- ja tekstitiedostot. Audio, Video ja Backups sisältävät loput.

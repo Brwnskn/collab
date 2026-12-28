@@ -579,5 +579,15 @@
   "aisCare": "Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.",
   "colorsAlike": "Ti UI imajo podobne barve. Za enega izberi drugo barvo, da jih bo lahko ločiti.",
   "colorForNow": "Ta barva velja samo zdaj. Ko zapustiš ta klepet, UI dobi nazaj svojo barvo.",
-  "checkedBy": "Preverjanje: {name}"
+  "checkedBy": "Preverjanje: {name}",
+  "copyChat": "Kopiraj ves klepet",
+  "chatCopied": "Besedilo in viri so kopirani. Zdaj jih lahko prilepiš.",
+  "chatTooLong": "Ta klepet je predolg za kopiranje. Raje ga shrani kot Word ali PDF.",
+  "copyAll": "Vse v eni datoteki: besedilo, viri, slike in datoteke",
+  "copyWords": "Samo besedilo in viri, za lepljenje drugam",
+  "copySpace": "Datoteka z vsem zavzame približno {size} v tej napravi.",
+  "gallery": "Galerija",
+  "galleryEmpty": "Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.",
+  "copyPictures": "Samo slike in diagrami, kot datoteke",
+  "pictureCopied": "Slika je kopirana. Zdaj jo lahko prilepiš."
 }

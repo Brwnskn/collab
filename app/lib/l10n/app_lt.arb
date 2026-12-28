@@ -579,5 +579,15 @@
   "aisCare": "Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.",
   "colorsAlike": "Šių DI spalvos panašios. Pasirink vienam iš jų kitą spalvą, kad galėtum juos atskirti.",
   "colorForNow": "Ši spalva galioja tik dabar. Kai išeisi iš šio pokalbio, DI vėl bus savo spalvos.",
-  "checkedBy": "Patikrino {name}"
+  "checkedBy": "Patikrino {name}",
+  "copyChat": "Kopijuoti visą pokalbį",
+  "chatCopied": "Tekstas ir šaltiniai nukopijuoti. Dabar gali juos įklijuoti.",
+  "chatTooLong": "Šis pokalbis per ilgas kopijuoti. Verčiau išsaugok jį kaip „Word“ arba PDF.",
+  "copyAll": "Viskas viename faile: tekstas, šaltiniai, paveikslėliai ir failai",
+  "copyWords": "Tik tekstas ir šaltiniai, įklijuoti kitur",
+  "copySpace": "Failas su viskuo šiame įrenginyje užima apie {size}.",
+  "gallery": "Galerija",
+  "galleryEmpty": "Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.",
+  "copyPictures": "Tik paveikslėliai ir schemos, kaip failai",
+  "pictureCopied": "Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti."
 }

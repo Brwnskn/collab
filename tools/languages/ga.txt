@@ -596,3 +596,13 @@
 1007|Scriosfar do chuntas CollabRater go luath
 1008|Níor úsáid tú CollabRater le breis agus 5 mhí. Scriostar cuntais nach n-úsáidtear ar feadh 6 mhí.\n\nDáta scriosta: {date}\n\nChun do chuntas a choinneáil, oscail CollabRater agus sínigh isteach roimh an lá sin. Mura bhfuil sé uait a thuilleadh, ní gá duit aon rud a dhéanamh.\n\nNí scriostar na comhráite ar do ghléas.
 598|Seiceáilte ag {name}
+599|Cóipeáil an comhrá ar fad
+600|Tá an téacs agus na foinsí cóipeáilte. Is féidir leat iad a ghreamú anois.
+601|Tá an comhrá seo rófhada le cóipeáil. Sábháil mar Word nó PDF é ina ionad sin.
+602|Gach rud in aon chomhad amháin: téacs, foinsí, pictiúir agus comhaid
+603|An téacs agus na foinsí amháin, le greamú in áit eile
+604|Tógann an comhad ina bhfuil gach rud thart ar {size} ar an ngléas seo.
+605|Gailearaí
+606|Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.
+607|Na pictiúir agus na léaráidí amháin, mar chomhaid
+608|Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.

@@ -187,6 +187,9 @@ Tapni Začasni klepet za nekaj, česar ne želiš obdržati. Ne shrani se in izg
 Tvoji klepeti so v meniju na levi. Vpiši nekaj v Išči po klepetih, da katerega najdeš. Tapni tri pike ob klepetu, da ga preimenuješ, premakneš v projekt, shraniš ali izbrišeš. Brisanja ni mogoče razveljaviti.
 ## Shrani klepet kot Word ali PDF
 Tapni tri pike ob klepetu in nato Shrani kot Word ali Shrani kot PDF.
+Kopiraj ves klepet: izberi samo besedilo in vire, samo slike ali vse. Vse se shrani kot ena datoteka ZIP med tvoje prenose, skupaj s slikami, datotekami in končanim delom. Aplikacija najprej pokaže, koliko prostora zavzame. Zasebni pogovori niso vključeni.
+## Galerija
+Odpri meni, tapni Več in nato Galerija. Tam so slike, ki jih dodajaš, in slike, ki so jih naredili UI, iz vseh tvojih klepetov. Pod sliko tapni Kopiraj, da jo prilepiš drugam, ali Shrani, da jo shraniš med prenose. Če naprava ne more kopirati slik, aplikacija sliko shrani.
 ## Kam gredo tvoji prenosi
 Prenosi gredo v mapo z imenom CollabRater, znotraj mape s prenosi v tvoji napravi. Aplikacija mape ustvari sama:
 Pictures vsebuje Created za slike, ki jih je naredila UI, in Added za tvoje lastne. Documents vsebuje Word, PDF in besedilo. Audio, Video in Backups vsebujejo ostalo.

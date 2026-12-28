@@ -11,6 +11,7 @@ import 'package:collabrater/app.dart';
 import 'package:collabrater/colors.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
+import 'package:collabrater/gallery.dart';
 import 'package:collabrater/connections.dart';
 import 'package:collabrater/media.dart';
 import 'package:collabrater/models.dart';
@@ -1827,6 +1828,65 @@ void main() {
       await tap(tester, find.byKey(const Key('addShared')));
       expect(find.textContaining('could not be read'), findsOneWidget);
       await tap(tester, find.byKey(const Key('closeTool')));
+      await close(tester, world);
+    });
+
+    test('a copied chat holds the words, sources, pictures, files and finished work', () {
+      final picture = Uint8List.fromList([1, 2, 3]);
+      final messages = [
+        Message(who: 'user', name: 'You', text: 'Look at this', files: [
+          Attachment(name: 'shop.png', mime: 'image/png', bytes: picture),
+          Attachment(name: 'shop.png', mime: 'image/png', bytes: picture),
+          Attachment(name: 'prices.docx', mime: 'x', bytes: Uint8List(0), text: 'Bike 300'),
+        ]),
+        Message(who: 'chatgpt', name: 'ChatGPT', text: 'A bike shop', sources: [Source('Bikes', 'https://example.com')]),
+      ];
+      final blocks = blocksFromMessages('Shop: plan', messages, 'You', (m) => m.name);
+      final text = blocksToText(blocks);
+      expect(text, contains('ChatGPT\nA bike shop'));
+      expect(text, contains('https://example.com'));
+      final work = Doc(title: '', content: [{'insert': 'Flyer\n'}], chat: 'c');
+      final zip = ZipDecoder().decodeBytes(zipChat('Shop: plan', blocks, messages, [work], untitled: 'Untitled'));
+      expect([for (final f in zip.files) f.name], [
+        'Shop  plan.docx', 'Shop  plan.txt', 'Files/shop.png', 'Files/shop (2).png', 'Files/prices.docx.txt', 'Finished work/Untitled.docx',
+      ]);
+      expect(zip.files[2].content, picture);
+      expect(utf8.decode(zip.files[4].content), 'Bike 300');
+      final only = ZipDecoder().decodeBytes(zipPictures(messages, untitled: 'Untitled'));
+      expect([for (final f in only.files) f.name], ['shop.png', 'shop (2).png']);
+      expect(zipPictures([messages.last], untitled: 'Untitled'), isEmpty);
+      expect(sizeWords(999), '1 KB');
+      expect(sizeWords(4110000), '4.2 MB');
+    });
+
+    testWidgets('a chat can be copied three ways, and its pictures show in the Gallery', (tester) async {
+      final world = await open(tester, signIn: true);
+      await menu(tester);
+      await tap(tester, find.byKey(const Key('gallery')));
+      expect(find.byKey(const Key('galleryEmpty')), findsOneWidget);
+      await tap(tester, find.byTooltip('Close').last);
+      await say(tester, world, 'Look at my shop');
+      final c = world.w.current!;
+      final dot = base64Decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==');
+      c.messages.first.files.add(Attachment(name: 'shop.png', mime: 'image/png', bytes: dot));
+      world.w.changed();
+      expect(galleryPictures([c]).single.name, 'shop.png');
+      c.temporary = true;
+      expect(galleryPictures([c]), isEmpty);
+      c.temporary = false;
+      await menu(tester);
+      await tap(tester, find.byKey(const Key('gallery')));
+      expect(find.byKey(const Key('galleryCopy-0')), findsOneWidget);
+      expect(find.byKey(const Key('gallerySave-0')), findsOneWidget);
+      await tap(tester, find.byTooltip('Close').last);
+      await menu(tester, more: false);
+      await tap(tester, find.byTooltip('Chat options').first);
+      await tap(tester, find.byKey(const Key('copyChat')));
+      for (final id in ['words', 'pictures', 'all']) {
+        expect(find.byKey(Key('copy-$id')), findsOneWidget);
+      }
+      expect(find.textContaining('takes up about'), findsOneWidget);
+      await tap(tester, find.text('Cancel'));
       await close(tester, world);
     });
 

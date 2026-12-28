@@ -14,6 +14,7 @@ import 'connections.dart';
 import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
+import 'gallery.dart';
 import 'files.dart';
 import 'help.dart';
 import 'languages.dart';
@@ -791,6 +792,7 @@ class _MainScreenState extends State<MainScreen> {
             fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15)), _more, () => _more = !_more),
             if (_more) ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
+              item(Icons.photo_library_outlined, t.gallery, () => showGallery(home, w), key: 'gallery', indent: 14),
               item(Icons.palette_outlined, t.colorsTitle, () => showColorPage(home, w), key: 'colorPage', indent: 14),
               item(Icons.code, t.devTools, () => showDeveloperTools(home), key: 'devTools', indent: 14),
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
@@ -944,6 +946,49 @@ class _MainScreenState extends State<MainScreen> {
     );
   }
 
+  /// Only the words, only the pictures, or everything in one file. The space the file takes up shows before anything is saved.
+  Future<void> _copyChat(Chat c) async {
+    final t = T.of(context);
+    final title = c.title.isEmpty ? 'CollabRater' : c.title;
+    final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m));
+    final all = zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled);
+    final pictures = zipPictures(c.messages, untitled: t.untitled);
+    Widget choice(BuildContext context, String id, String words) =>
+        SimpleDialogOption(key: Key('copy-$id'), onPressed: () => Navigator.pop(context, id), child: Text(words));
+    final pick = await showDialog<String>(
+      context: context,
+      builder: (context) => SimpleDialog(title: Text(t.copyChat), children: [
+        choice(context, 'words', t.copyWords),
+        if (pictures.isNotEmpty) choice(context, 'pictures', '${t.copyPictures} (${sizeWords(pictures.length)})'),
+        choice(context, 'all', t.copyAll),
+        Padding(padding: const EdgeInsets.fromLTRB(24, 0, 24, 8), child: Text(t.copySpace(sizeWords(all.length)), key: const Key('copySpace'))),
+        SimpleDialogOption(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+      ]),
+    );
+    if (pick == null || !mounted) return;
+    var words = '';
+    if (pick != 'words') {
+      try {
+        if (!await saveFile('$title.zip', pick == 'all' ? all : pictures)) return;
+        words = savedWords(t);
+      } catch (_) {
+        words = t.saveFailed;
+      }
+    } else {
+      final text = blocksToText(blocks);
+      words = t.chatTooLong;
+      if (text.length <= mostToCopy) {
+        try {
+          await copyText(text);
+          words = t.chatCopied;
+        } on PlatformException {
+          // The device would not take it.
+        }
+      }
+    }
+    if (mounted) tell(context, words);
+  }
+
   Widget _chatMenu(BuildContext context, T t, Chat c) => PopupMenuButton<String>(
         tooltip: t.chatOptions,
         onSelected: (v) async {
@@ -959,6 +1004,8 @@ class _MainScreenState extends State<MainScreen> {
             case 'word' || 'pdf':
               await exportBlocks(context, c.title.isEmpty ? 'CollabRater' : c.title,
                   blocksFromMessages(c.title, c.messages, t.you, (m) => _title(t, m)), pdf: v == 'pdf');
+            case 'copy':
+              await _copyChat(c);
             case 'delete':
               if (await confirm(context, t.deleteChatQuestion, t.delete)) w.deleteChat(c);
           }
@@ -967,6 +1014,7 @@ class _MainScreenState extends State<MainScreen> {
           PopupMenuItem(key: const Key('pin'), value: 'pin', child: Text(c.pinned ? t.unpin : t.pin)),
           PopupMenuItem(value: 'rename', child: Text(t.rename)),
           PopupMenuItem(value: 'move', child: Text(t.moveToProject)),
+          PopupMenuItem(key: const Key('copyChat'), value: 'copy', child: Text(t.copyChat)),
           PopupMenuItem(value: 'word', child: Text(t.saveWord)),
           PopupMenuItem(value: 'pdf', child: Text(t.savePdf)),
           PopupMenuItem(value: 'delete', child: Text(t.delete)),

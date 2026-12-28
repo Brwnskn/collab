@@ -614,3 +614,13 @@
 575|Pour créer une image, il te faut ta propre clé ChatGPT ou Gemini. Cette entreprise te facture chaque image.
 576|L’entreprise derrière {ai} veut vérifier ton compte avant de créer des images. Tu peux le faire sur son site, là où tu as obtenu ta clé.
 598|Contrôlé par {name}
+599|Copier toute la discussion
+600|Le texte et les sources sont copiés. Tu peux les coller maintenant.
+601|Cette discussion est trop longue pour être copiée. Enregistre-la plutôt en Word ou en PDF.
+602|Tout dans un seul fichier : texte, sources, images et fichiers
+603|Seulement le texte et les sources, à coller ailleurs
+604|Le fichier avec tout prend environ {size} sur cet appareil.
+605|Galerie
+606|Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.
+607|Seulement les images et les schémas, en fichiers
+608|L’image est copiée. Tu peux la coller maintenant.

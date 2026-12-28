@@ -186,6 +186,9 @@ Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wi
 Deine Chats stehen links im Menü. Schreib etwas in „Chats durchsuchen“, um einen zu finden. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
 ## Einen Chat als Word oder PDF speichern
 Tippe neben dem Chat auf die drei Punkte, dann auf „Als Word speichern“ oder „Als PDF speichern“.
+„Ganzen Chat kopieren“: Wähle nur Text und Quellen, nur die Bilder oder alles. Alles wird als eine ZIP-Datei in deinen Downloads gespeichert, mit Bildern, Dateien und fertigen Arbeiten. Die App zeigt vorher, wie viel Platz das braucht. Private Gespräche sind nicht dabei.
+## Galerie
+Öffne das Menü, tippe auf „Mehr“ und dann auf „Galerie“. Dort sind die Bilder, die du hinzugefügt hast, und die Bilder, die die KIs gemacht haben, aus allen deinen Chats. Tippe unter einem Bild auf „Kopieren“, um es woanders einzufügen, oder auf „Speichern“, um es in deine Downloads zu legen. Wo ein Gerät keine Bilder kopieren kann, speichert die App das Bild stattdessen.
 ## Wo deine Downloads landen
 Downloads kommen in einen Ordner namens CollabRater, im Ordner „Downloads“ auf deinem eigenen Gerät. Die App legt die Ordner selbst an:
 Pictures hat Created für Bilder, die eine KI erstellt hat, und Added für deine eigenen. Documents hat Word, PDF und Text. Audio, Video und Backups haben den Rest.
