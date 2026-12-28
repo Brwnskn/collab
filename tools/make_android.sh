@@ -39,7 +39,8 @@ dependencies {
 }
 END
 # The build asks for more memory than GitHub's machine has.
-sed -i 's/-Xmx[0-9]*[GgMm]/-Xmx3G/; s/MaxMetaspaceSize=[0-9]*[GgMm]/MaxMetaspaceSize=1G/' android/gradle.properties
+# perl, because sed works differently on a Mac.
+perl -pi -e 's/-Xmx[0-9]*[GgMm]/-Xmx3G/; s/MaxMetaspaceSize=[0-9]*[GgMm]/MaxMetaspaceSize=1G/' android/gradle.properties
 # Phones do not come with these fonts, so open look-alikes go into the Android copy.
 # pubspec.yaml ends with its own list of fonts, and these go on that list.
 {
@@ -58,4 +59,4 @@ Verdana|verdana
 Courier New|courier
 END
 } >> pubspec.yaml
-sed -i "s|    - assets/opening.png|&\n    - $own/fonts/LICENSES.txt|" pubspec.yaml
+own="$own" perl -pi -e 's|^(    - assets/opening\.png)$|$1\n    - $ENV{own}/fonts/LICENSES.txt|' pubspec.yaml

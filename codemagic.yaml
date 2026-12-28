@@ -1,0 +1,47 @@
+# Makes the Android test copy on Codemagic instead of GitHub.
+# Nothing here starts by itself: there are no triggers, so a build runs only when Carl presses Start new build.
+workflows:
+  android-test-copy:
+    name: CollabRater Android test copy
+    instance_type: mac_mini_m2   # the only kind with free minutes
+    max_build_duration: 75
+    working_directory: app
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - name: Get what the app needs
+        script: flutter pub get && flutter gen-l10n
+      # A failed check does not hold back the copy, because Carl wants to look at it. The logs say what failed.
+      - name: Check the code and the languages
+        ignore_failure: true
+        script: |
+          set -o pipefail
+          mkdir -p build/logs
+          (cd .. && python3 tools/check_languages.py) 2>&1 | tee build/logs/languages.txt
+          flutter analyze --no-fatal-infos 2>&1 | tee build/logs/code-check.txt
+      - name: Run the tests
+        ignore_failure: true
+        script: |
+          set -o pipefail
+          mkdir -p build/logs
+          flutter test 2>&1 | tee build/logs/tests.txt
+      - name: Make the Android project
+        script: ../tools/make_android.sh
+      # TESTER_KEY only checks codes. The half that makes them is on Carl's private page, never here.
+      - name: Build the test copy
+        script: |
+          set -o pipefail
+          mkdir -p build/logs
+          flutter build apk --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM= 2>&1 | tee build/logs/build.txt
+          mkdir -p build/copy
+          cp build/app/outputs/flutter-apk/app-release.apk build/copy/CollabRater-Android-test-copy.apk
+      - name: Files for Google's real phones
+        ignore_failure: true
+        script: |
+          set -o pipefail
+          ../tools/phone_test_files.sh 2>&1 | tee build/logs/phone-files.txt
+    artifacts:
+      - build/copy/*.apk
+      - build/phones/*.apk
+      - build/logs/*.txt

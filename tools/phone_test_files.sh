@@ -2,8 +2,9 @@
 # Makes the two files Google's Test Lab needs, and leaves them on a branch of their own. Run from the app folder,
 # after `flutter build apk`. GitHub refuses files over 100 MB, so each is cut into pieces; `cat name.apk.part-* > name.apk` joins them.
 set -euo pipefail
-to=${1:?where to push}
-defines=$(for d in PRACTICE=true KEYS=false PICTURES=none; do printf '%s' "$d" | base64 -w0; echo; done | paste -sd,)
+# Where to push. Without it, the two files stay in build/phones.
+to=${1:-}
+defines=$(for d in PRACTICE=true KEYS=false PICTURES=none; do printf '%s' "$d" | base64 | tr -d '\n'; echo; done | paste -sd, -)
 test=$PWD/integration_test/phones_test.dart
 # Puts the test helper back in; a finished copy leaves it out.
 flutter build apk --debug --config-only --target "$test"
@@ -12,8 +13,14 @@ flutter build apk --debug --config-only --target "$test"
   ./gradlew --no-daemon app:assembleDebug app:assembleDebugAndroidTest \
     -Ptarget="$test" -Pdart-defines="$defines" -Ptarget-platform=android-arm64
 )
-out=$(mktemp -d)
 cd build/app/outputs
+if [ -z "$to" ]; then
+  mkdir -p ../../phones
+  cp apk/debug/app-debug.apk ../../phones/CollabRater-for-Google-phones.apk
+  cp apk/androidTest/debug/app-debug-androidTest.apk ../../phones/CollabRater-phone-test.apk
+  exit
+fi
+out=$(mktemp -d)
 split -b 90m apk/debug/app-debug.apk "$out/CollabRater-for-Google-phones.apk.part-"
 split -b 90m apk/androidTest/debug/app-debug-androidTest.apk "$out/CollabRater-phone-test.apk.part-"
 ls -l "$out"
