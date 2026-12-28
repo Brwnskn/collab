@@ -169,6 +169,18 @@ Paliesk slankiklių mygtuką šalia Bendro plano ir įjunk Paieška internete. J
 Kai atsakė daugiau nei vienas DI, paliesk Sujungti į vieną atsakymą. Gauni vieną atsakymą, sudarytą iš visų.
 ## Patikrink teiginius
 Paliesk Patikrinti teiginius, kad atsakymuose būtų ieškoma abejotinų faktų. Sargas tai daro pats, kol yra įjungtas. Jo žymės yra perspėjimai, o ne įrodymai, ir kiekvienas tikrinimas sunaudoja papildomų žinučių. Viską, kas svarbu, pasitikrink ir tu.
+## Kas yra Sargas
+Sargas ieško abejotinų teiginių naujausiuose DI atsakymuose. Jis nurodo ne daugiau kaip tris: teiginius be pagrindo, neužtikrintai skambančius teiginius ir dalykus, dėl kurių DI nesutaria.
+Tai nėra papildomas DI ir jis neužima vietos. Tai antras darbas vienam iš prie tavo stalo esančių DI. Programėlė jį skiria pirmam DI, kuris nėra Pagrindinis DI, todėl tikrina ne pagrindinis, o kitas.
+Pavyzdys: ChatGPT yra Pagrindinis DI, Claude yra kitas, o Gemini trečias. Claude tau atsako kaip įprasta, o tada atlieka ir Sargo darbą.
+Jei prie stalo yra tik vienas DI, jis tikrina savo paties atsakymus. Tikrinimas geresnis, kai jų yra bent du.
+## Kaip naudotis Sargu
+1. Paliesk slankiklių mygtuką šalia Bendro plano. Ten yra Sargo jungiklis, jis yra ir Nustatymuose. Sargas įjungtas nuo pat pradžių.
+2. Išsiųsk žinutę. Kai DI atsako, Sargas patikrina pats.
+3. Jei kas nors atrodo abejotina, po atsakymais atsiranda laukelis pavadinimu Sargas. Jame parašyta, ką patikrinti, kodėl ir kaip. Jei niekas nekrinta į akis, laukelis neatsiranda.
+4. Norėdamas patikrinti dar kartą, paliesk Patikrinti teiginius. Tai veikia ir tada, kai jungiklis išjungtas.
+Pavyzdys: DI sako, kad remontas kainuoja 300 $, bet nenurodo šaltinio. Sargas pataria pirmiausia pasižiūrėti dabartinę kainą.
+Sargas gali nepastebėti klaidos arba suabejoti teisingu dalyku, todėl jei laukelio nėra, tai nereiškia, kad viskas teisinga. Jis neieško internete ir netikrina privačių pokalbių. Kiekvienas tikrinimas yra dar vienas DI atsakymas. Naudojant tavo paties raktą, DI įmonė gali už jį imti mokestį.
 ## Laikini pokalbiai
 Paliesk Laikinas pokalbis, jei ko nors nenori pasilikti. Jis neišsaugomas ir dingsta, kai uždarai programėlę.
 ## Rask, pervadink ir ištrink pokalbius

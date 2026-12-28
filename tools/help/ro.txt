@@ -169,6 +169,18 @@ Apasă pe butonul cu reglaje de lângă Plan comun și activează Căutare web. 
 Când au răspuns mai multe IA-uri, apasă pe Combină într-un singur răspuns. Primești un singur răspuns alcătuit din toate.
 ## Verifică afirmațiile
 Apasă pe Verifică afirmațiile ca răspunsurile să fie cercetate pentru informații îndoielnice. Paznicul face asta singur cât timp este activat. Semnalările lui sunt avertismente, nu dovezi, iar fiecare verificare folosește mesaje în plus. Verifică tu orice lucru important.
+## Ce este Paznicul
+Paznicul caută afirmații îndoielnice în ultimele răspunsuri ale IA-urilor. Semnalează cel mult trei: afirmații fără susținere, afirmații care sună nesigur și puncte asupra cărora IA-urile nu sunt de acord.
+Nu este un IA în plus și nu ocupă un loc. Este o a doua sarcină pentru unul dintre IA-urile de la masa ta. Aplicația o dă primului IA care nu este IA principal, ca să verifice altcineva decât cel principal.
+Exemplu: ChatGPT este IA principal, Claude este următorul, iar Gemini al treilea. Claude îți răspunde ca de obicei, apoi face și treaba Paznicului.
+Dacă la masă este un singur IA, acesta își verifică propriile răspunsuri. Verificarea este mai bună cu cel puțin două.
+## Cum folosești Paznicul
+1. Apasă pe butonul cu reglaje de lângă Plan comun. Acolo este comutatorul Paznicului, la fel și în Setări. Este activat de la început.
+2. Trimite mesajul. După ce IA-urile au răspuns, Paznicul verifică singur.
+3. Dacă ceva pare îndoielnic, sub răspunsuri apare o casetă numită Paznic. Îți spune ce să verifici, de ce și cum. Dacă nimic nu iese în evidență, nu apare nicio casetă.
+4. Ca să verifici din nou, apasă pe Verifică afirmațiile. Funcționează și când comutatorul este oprit.
+Exemplu: un IA spune că o reparație costă 300 $, dar nu dă nicio sursă. Paznicul îți spune să cauți mai întâi un preț actual.
+Paznicul poate să scape o greșeală sau să pună la îndoială ceva corect, așa că lipsa casetei nu înseamnă că totul este corect. Nu caută pe web și nu verifică conversațiile private. Fiecare verificare este încă un răspuns de la un IA. Cu propria ta cheie, compania de IA te poate taxa pentru el.
 ## Conversații temporare
 Apasă pe Conversație temporară pentru ceva ce nu vrei să păstrezi. Nu se salvează și dispare când închizi aplicația.
 ## Găsește, redenumește și șterge conversații

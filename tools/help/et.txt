@@ -169,6 +169,18 @@ Puuduta Ühise plaani kõrval liuguritega nuppu ja lülita sisse Veebiotsing. Se
 Kui vastanud on rohkem kui üks TI, puuduta Ühenda üheks vastuseks. Saad ühe vastuse, mis on koostatud neist kõigist.
 ## Kontrolli väiteid
 Puuduta Kontrolli väiteid, et vastustest otsitaks kahtlasi andmeid. Valvur teeb seda ise, kuni ta on sisse lülitatud. Tema märgistused on hoiatused, mitte tõendid, ja iga kontroll kasutab lisasõnumeid. Kontrolli kõik oluline ise üle.
+## Mis on Valvur
+Valvur otsib TI-de viimastest vastustest kahtlasi väiteid. Ta toob välja kuni kolm: väited ilma toeta, ebakindlalt kõlavad väited ja kohad, kus TI-d ei ole ühel meelel.
+See ei ole lisa-TI ega võta kohta. See on teine ülesanne ühele sinu laua TI-dest. Rakendus annab selle esimesele TI-le, mis ei ole Juhtiv TI, nii et kontrollib keegi teine, mitte juht.
+Näide: ChatGPT on Juhtiv TI, Claude on järgmine ja Gemini kolmas. Claude vastab sulle nagu tavaliselt ja teeb seejärel ära ka Valvuri töö.
+Kui lauas on ainult üks TI, kontrollib see omaenda vastuseid. Vähemalt kahega on kontroll parem.
+## Kuidas Valvurit kasutada
+1. Puuduta Ühise plaani kõrval liuguritega nuppu. Seal on Valvuri lüliti ja see on ka Seadetes. Valvur on algusest peale sisse lülitatud.
+2. Saada oma sõnum. Kui TI-d on vastanud, kontrollib Valvur ise.
+3. Kui miski tundub kahtlane, ilmub vastuste alla kast nimega Valvur. See ütleb, mida kontrollida, miks ja kuidas. Kui midagi silma ei torka, kasti ei ilmu.
+4. Uuesti kontrollimiseks puuduta Kontrolli väiteid. See töötab ka siis, kui lüliti on väljas.
+Näide: üks TI ütleb, et parandus maksab 300 $, kuid ei nimeta allikat. Valvur soovitab sul enne vaadata praegust hinda.
+Valvur võib vea märkamata jätta või kahelda milleski õiges, seega kasti puudumine ei tähenda, et kõik on õige. Ta ei otsi veebist ega kontrolli privaatseid vestlusi. Iga kontroll on veel üks TI vastus. Sinu oma võtmega võib TI ettevõte selle eest raha võtta.
 ## Ajutised vestlused
 Puuduta Ajutine vestlus, kui sa ei soovi midagi alles hoida. Seda ei salvestata ja see kaob, kui rakenduse sulged.
 ## Otsi, nimeta ümber ja kustuta vestlusi

@@ -169,6 +169,18 @@ Dodirni gumb s klizačima pokraj Zajedničkog plana i uključi Pretraživanje we
 Kad odgovori više od jedne AI, dodirni Spoji u jedan odgovor. Dobivaš jedan odgovor sastavljen od svih.
 ## Provjeri tvrdnje
 Dodirni Provjeri tvrdnje da se u odgovorima potraže sumnjivi podaci. Čuvar to radi sam dok je uključen. Njegove su oznake upozorenja, a ne dokazi, i svaka provjera troši dodatne poruke. Sve važno provjeri i ti.
+## Što je Čuvar
+Čuvar traži sumnjive tvrdnje u najnovijim odgovorima AI. Ističe najviše tri: tvrdnje bez potpore, tvrdnje koje zvuče nesigurno i ono oko čega se AI ne slažu.
+Nije dodatna AI i ne zauzima mjesto. To je drugi zadatak za jednu od AI za tvojim stolom. Aplikacija ga daje prvoj AI koja nije Glavna AI, tako da provjerava netko drugi, a ne glavna.
+Primjer: ChatGPT je Glavna AI, Claude je sljedeći, a Gemini treći. Claude ti odgovara kao i obično, a zatim obavlja i posao Čuvara.
+Ako je za stolom samo jedna AI, provjerava vlastite odgovore. Provjera je bolja s najmanje dvije.
+## Kako koristiti Čuvara
+1. Dodirni gumb s klizačima pokraj Zajedničkog plana. Ondje je prekidač Čuvara, a nalazi se i u Postavkama. Uključen je od početka.
+2. Pošalji poruku. Kad AI odgovore, Čuvar provjerava sam.
+3. Ako nešto izgleda sumnjivo, ispod odgovora pojavi se okvir s nazivom Čuvar. Kaže što provjeriti, zašto i kako. Ako se ništa ne ističe, okvir se ne pojavi.
+4. Za novu provjeru dodirni Provjeri tvrdnje. To radi i kad je prekidač isključen.
+Primjer: jedna AI kaže da popravak stoji 300 $, ali ne navodi izvor. Čuvar ti savjetuje da najprije potražiš trenutačnu cijenu.
+Čuvar može propustiti pogrešku ili posumnjati u nešto točno, pa to što nema okvira ne znači da je sve točno. Ne pretražuje web i ne provjerava privatne razgovore. Svaka provjera još je jedan odgovor AI. S tvojim vlastitim ključem tvrtka ti ga može naplatiti.
 ## Privremeni razgovori
 Dodirni Privremeni razgovor za nešto što ne želiš zadržati. Ne sprema se i nestaje kad zatvoriš aplikaciju.
 ## Pronađi, preimenuj i izbriši razgovore

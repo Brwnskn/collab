@@ -168,6 +168,18 @@ Touche le bouton des réglages de discussion à côté de Plan commun et active 
 Quand plusieurs IA ont répondu, touche Réunir en une seule réponse. Tu obtiens une seule réponse faite à partir de toutes.
 ## Vérifier les affirmations
 Touche Vérifier les affirmations pour chercher les faits douteux dans les réponses. Le Vigile le fait tout seul tant qu’il est activé. Ses signalements sont des avertissements, pas des preuves, et chaque contrôle utilise des messages en plus. Vérifie toi-même tout ce qui est important.
+## Ce qu’est le Vigile
+Le Vigile cherche les affirmations douteuses dans les dernières réponses des IA. Il en signale trois au plus : celles qui ne s’appuient sur rien, celles qui semblent incertaines et les points sur lesquels les IA ne sont pas d’accord.
+Ce n’est pas une IA de plus et il ne prend pas de place. C’est une deuxième tâche pour l’une des IA de ta table. L’application la confie à la première IA qui n’est pas l’IA principale, pour qu’une autre fasse le contrôle.
+Exemple : ChatGPT est l’IA principale, Claude vient ensuite et Gemini en troisième. Claude te répond comme d’habitude, puis fait aussi le travail du Vigile.
+S’il n’y a qu’une IA à la table, elle contrôle ses propres réponses. Le contrôle est meilleur avec au moins deux.
+## Comment utiliser le Vigile
+1. Touche le bouton des réglages de discussion à côté de Plan commun. L’interrupteur du Vigile s’y trouve, ainsi que dans Réglages. Il est activé dès le départ.
+2. Envoie ton message. Quand les IA ont répondu, le Vigile contrôle tout seul.
+3. Si quelque chose semble douteux, un cadre nommé Vigile apparaît sous les réponses. Il dit quoi vérifier, pourquoi et comment. Si rien ne ressort, aucun cadre n’apparaît.
+4. Pour contrôler à nouveau, touche Vérifier les affirmations. Cela marche même si l’interrupteur est désactivé.
+Exemple : une IA dit qu’une réparation coûte 300 $, sans donner de source. Le Vigile te dit de chercher d’abord un prix actuel.
+Le Vigile peut manquer une erreur ou douter d’une chose juste. L’absence de cadre ne veut donc pas dire que tout est exact. Il ne cherche pas sur le web et ne contrôle pas les conversations privées. Chaque contrôle est une réponse d’IA de plus. Avec ta propre clé, l’entreprise d’IA peut te la facturer.
 ## Discussions temporaires
 Touche Discussion temporaire pour ce que tu ne veux pas garder. Elle n’est pas enregistrée et disparaît quand tu fermes l’application.
 ## Trouver, renommer et supprimer des discussions

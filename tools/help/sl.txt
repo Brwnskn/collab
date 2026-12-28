@@ -169,6 +169,18 @@ Tapni gumb z drsniki ob Skupnem načrtu in vklopi Iskanje po spletu. Deluje za U
 Ko odgovori več kot ena UI, tapni Združi v en odgovor. Dobiš en sam odgovor, sestavljen iz vseh.
 ## Preveri trditve
 Tapni Preveri trditve, da se v odgovorih poiščejo dvomljivi podatki. Čuvaj to počne sam, dokler je vklopljen. Njegove oznake so opozorila, ne dokazi, in vsako preverjanje porabi dodatna sporočila. Vse pomembno preveri tudi ti.
+## Kaj je Čuvaj
+Čuvaj v najnovejših odgovorih UI išče dvomljive trditve. Opozori na največ tri: trditve brez podlage, trditve, ki zvenijo negotovo, in točke, o katerih se UI ne strinjajo.
+Ni dodatni UI in ne zasede mesta. Je druga naloga za enega od UI za tvojo mizo. Aplikacija jo da prvemu UI, ki ni Glavna UI, zato preverja nekdo drug.
+Primer: ChatGPT je Glavna UI, Claude je naslednji in Gemini tretji. Claude ti odgovori kot običajno, nato pa opravi še delo Čuvaja.
+Če je za mizo samo en UI, preverja lastne odgovore. Z vsaj dvema je preverjanje boljše.
+## Kako uporabljati Čuvaja
+1. Tapni gumb z drsniki ob Skupnem načrtu. Tam je stikalo za Čuvaja, najdeš ga tudi v Nastavitvah. Vklopljen je od začetka.
+2. Pošlji sporočilo. Ko UI odgovorijo, Čuvaj preveri sam.
+3. Če je kaj videti dvomljivo, se pod odgovori pojavi okvir z imenom Čuvaj. Pove, kaj preveriti, zakaj in kako. Če nič ne izstopa, se okvir ne pojavi.
+4. Za novo preverjanje tapni Preveri trditve. To deluje tudi, ko je stikalo izklopljeno.
+Primer: UI pravi, da popravilo stane 300 $, a ne navede vira. Čuvaj ti svetuje, da najprej poiščeš trenutno ceno.
+Čuvaj lahko spregleda napako ali podvomi o nečem pravilnem, zato odsotnost okvira ne pomeni, da je vse pravilno. Ne išče po spletu in ne preverja zasebnih pogovorov. Vsako preverjanje je še en odgovor UI. S tvojim lastnim ključem ti ga lahko podjetje zaračuna.
 ## Začasni klepeti
 Tapni Začasni klepet za nekaj, česar ne želiš obdržati. Ne shrani se in izgine, ko zapreš aplikacijo.
 ## Poišči, preimenuj in izbriši klepete

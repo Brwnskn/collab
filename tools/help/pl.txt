@@ -169,6 +169,18 @@ Dotknij przycisku z suwakami obok Wspólny plan i włącz Wyszukiwanie w sieci. 
 Gdy odpowie więcej niż jedna AI, dotknij Połącz w jedną odpowiedź. Dostaniesz jedną odpowiedź złożoną ze wszystkich.
 ## Sprawdzanie twierdzeń
 Dotknij Sprawdź twierdzenia, aby przejrzeć odpowiedzi pod kątem wątpliwych faktów. Strażnik robi to sam, gdy jest włączony. Jego uwagi to ostrzeżenia, a nie dowody, a każde sprawdzenie zużywa dodatkowe wiadomości. To, co ważne, sprawdź samodzielnie.
+## Czym jest Strażnik
+Strażnik szuka wątpliwych twierdzeń w najnowszych odpowiedziach AI. Wskazuje najwyżej trzy: twierdzenia bez poparcia, twierdzenia, które brzmią niepewnie, i kwestie, w których AI się nie zgadzają.
+Nie jest dodatkową AI i nie zajmuje miejsca. To drugie zadanie dla jednej z AI przy twoim stole. Aplikacja daje je pierwszej AI, która nie jest Główną AI, więc sprawdza ktoś inny niż główna.
+Przykład: ChatGPT to Główna AI, Claude jest następny, a Gemini trzeci. Claude odpowiada ci jak zwykle, a potem wykonuje też zadanie Strażnika.
+Jeśli przy stole jest tylko jedna AI, sprawdza własne odpowiedzi. Sprawdzenie jest lepsze, gdy są co najmniej dwie.
+## Jak korzystać ze Strażnika
+1. Dotknij przycisku z suwakami obok Wspólny plan. Jest tam przełącznik Strażnika, a także w Ustawieniach. Jest włączony od początku.
+2. Wyślij wiadomość. Gdy AI odpowiedzą, Strażnik sprawdza sam.
+3. Jeśli coś wygląda wątpliwie, pod odpowiedziami pojawia się pole o nazwie Strażnik. Mówi, co sprawdzić, dlaczego i jak. Jeśli nic nie zwraca uwagi, pole się nie pojawia.
+4. Aby sprawdzić ponownie, dotknij Sprawdź twierdzenia. Działa to nawet przy wyłączonym przełączniku.
+Przykład: jedna AI mówi, że naprawa kosztuje 300 $, ale nie podaje źródła. Strażnik radzi najpierw poszukać aktualnej ceny.
+Strażnik może przeoczyć błąd albo podważyć coś prawidłowego, więc brak pola nie oznacza, że wszystko się zgadza. Nie szuka w sieci i nie sprawdza prywatnych rozmów. Każde sprawdzenie to jeszcze jedna odpowiedź AI. Przy twoim własnym kluczu firma może pobrać za nią opłatę.
 ## Czaty tymczasowe
 Dotknij Czat tymczasowy, gdy nie chcesz czegoś zachować. Nie jest zapisywany i znika, gdy zamkniesz aplikację.
 ## Znajdowanie, zmiana nazwy i usuwanie czatów

@@ -179,6 +179,18 @@ When more than one AI has answered, tap Combine into one answer. You get a singl
 ## Check the claims
 Tap Check the claims to have the answers looked over for doubtful facts. The Watchdog does this by itself while it is switched on. Its flags are warnings, not proof, and each check uses extra messages. Check anything important yourself.
 ! The Watchdog: A friendly guard dog holding a magnifying glass over one line of an answer.
+## What the Watchdog is
+The Watchdog looks for doubtful claims in the AIs’ latest answers. It points out up to three: claims without support, claims that sound unsure, and points where the AIs disagree.
+It is not an extra AI, and it takes no seat. It is a second job for one of the AIs at your table. The app gives it to the first AI that is not the Lead AI, so someone other than the Lead does the checking.
+Example: ChatGPT is the Lead AI, Claude is next and Gemini is third. Claude answers you as usual, and then does the Watchdog’s job too.
+If only one AI is at the table, it checks its own answers. The check is better with at least two.
+## How to use the Watchdog
+1. Tap the controls button beside Shared plan. The Watchdog’s switch is there, and also in Settings. It is on from the start.
+2. Send your message. When the AIs have answered, the Watchdog checks by itself.
+3. If something looks doubtful, a box named Watchdog appears under the answers. It says what to check, why, and how. If nothing stands out, no box appears.
+4. To check again, tap Check the claims. This works even when the switch is off.
+Example: an AI says a repair costs $300 but gives no source. The Watchdog tells you to look up a current price first.
+The Watchdog can miss a mistake or question something that is right, so no box does not mean everything is correct. It does not search the web, and it does not check private conversations. Each check is one more AI answer. On your own key, the AI company may charge you for it.
 ## Temporary chats
 Tap Temporary chat for something you don’t want to keep. It is not saved, and it is gone when you close the app.
 ## Find, rename and delete chats

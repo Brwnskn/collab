@@ -169,6 +169,18 @@ Klepni na tlačítko s posuvníky vedle Společného plánu a zapni Hledání na
 Když odpověděla víc než jedna AI, klepni na Spojit do jedné odpovědi. Dostaneš jedinou odpověď sestavenou ze všech.
 ## Ověření tvrzení
 Klepni na Ověřit tvrzení a v odpovědích se vyhledají pochybné údaje. Hlídač to dělá sám, dokud je zapnutý. Jeho upozornění jsou varování, ne důkaz, a každá kontrola spotřebuje zprávy navíc. Všechno důležité si ověř.
+## Co je Hlídač
+Hlídač hledá v posledních odpovědích AI pochybná tvrzení. Upozorní nejvýš na tři: tvrzení bez opory, tvrzení, která znějí nejistě, a body, na kterých se AI neshodnou.
+Není to další AI a nezabírá místo. Je to druhý úkol pro jednu z AI u tvého stolu. Aplikace ho dá první AI, která není Hlavní AI, takže kontroluje někdo jiný než ta hlavní.
+Příklad: ChatGPT je Hlavní AI, Claude je další a Gemini třetí. Claude ti odpoví jako obvykle a potom udělá i práci Hlídače.
+Je-li u stolu jen jedna AI, kontroluje vlastní odpovědi. S aspoň dvěma je kontrola lepší.
+## Jak používat Hlídače
+1. Klepni na tlačítko s posuvníky vedle Společného plánu. Je tam přepínač Hlídače a najdeš ho i v Nastavení. Od začátku je zapnutý.
+2. Pošli zprávu. Až AI odpoví, Hlídač provede kontrolu sám.
+3. Pokud něco vypadá pochybně, objeví se pod odpověďmi pole s názvem Hlídač. Řekne, co si ověřit, proč a jak. Pokud nic nevyčnívá, žádné pole se neobjeví.
+4. Pro novou kontrolu klepni na Ověřit tvrzení. Funguje to i s vypnutým přepínačem.
+Příklad: jedna AI řekne, že oprava stojí 300 $, ale neuvede zdroj. Hlídač ti poradí nejdřív vyhledat aktuální cenu.
+Hlídač může chybu přehlédnout nebo zpochybnit něco správného, takže když se pole neobjeví, neznamená to, že je všechno správně. Nehledá na webu a nekontroluje soukromé rozhovory. Každá kontrola je další odpověď AI. S tvým vlastním klíčem ti ji může společnost účtovat.
 ## Dočasné chaty
 Klepni na Dočasný chat, když si něco nechceš nechat. Neukládá se a po zavření aplikace zmizí.
 ## Hledání, přejmenování a mazání chatů

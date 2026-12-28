@@ -169,6 +169,18 @@ Tryck på knappen med reglage bredvid Gemensam plan och slå på Webbsökning. D
 När mer än en AI har svarat trycker du på Slå ihop till ett svar. Då får du ett enda svar som bygger på allas.
 ## Kontrollera påståendena
 Tryck på Kontrollera påståendena för att få svaren granskade efter tveksamma fakta. Vakthunden gör det av sig själv så länge den är på. Dess markeringar är varningar, inte bevis, och varje kontroll använder extra meddelanden. Kontrollera själv det som är viktigt.
+## Vad Vakthunden är
+Vakthunden letar efter tveksamma påståenden i AI:ernas senaste svar. Den pekar ut högst tre: påståenden utan stöd, påståenden som låter osäkra och punkter där AI:erna är oense.
+Den är ingen extra AI och tar ingen plats. Den är en andra uppgift för en av AI:erna vid ditt bord. Appen ger den till den första AI:n som inte är Ledande AI, så att någon annan än ledaren kontrollerar.
+Exempel: ChatGPT är Ledande AI, Claude är nästa och Gemini är trea. Claude svarar dig som vanligt och gör sedan även Vakthundens jobb.
+Finns det bara en AI vid bordet kontrollerar den sina egna svar. Kontrollen blir bättre med minst två.
+## Så använder du Vakthunden
+1. Tryck på knappen med reglage bredvid Gemensam plan. Där finns Vakthundens reglage, och även i Inställningar. Den är på från början.
+2. Skicka ditt meddelande. När AI:erna har svarat kontrollerar Vakthunden av sig själv.
+3. Om något verkar tveksamt visas en ruta med namnet Vakthund under svaren. Den säger vad du bör kontrollera, varför och hur. Om inget sticker ut visas ingen ruta.
+4. Tryck på Kontrollera påståendena för att kontrollera igen. Det fungerar även när Vakthunden är avstängd.
+Exempel: en AI säger att en reparation kostar 300 $ men anger ingen källa. Vakthunden säger åt dig att först leta upp ett aktuellt pris.
+Vakthunden kan missa ett fel eller ifrågasätta något som är rätt, så att ingen ruta visas betyder inte att allt stämmer. Den söker inte på webben och kontrollerar inte privata samtal. Varje kontroll är ett AI-svar till. Med din egen nyckel kan AI-företaget ta betalt för det.
 ## Tillfälliga chattar
 Tryck på Tillfällig chatt för något du inte vill spara. Den sparas inte och är borta när du stänger appen.
 ## Hitta, byt namn på och ta bort chattar

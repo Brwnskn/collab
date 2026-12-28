@@ -169,6 +169,18 @@ Tryk på knappen med skydere ved siden af Fælles plan, og slå Websøgning til.
 Når mere end én AI har svaret, så tryk på Saml til ét svar. Du får ét enkelt svar, der er lavet ud fra dem alle.
 ## Tjek påstandene
 Tryk på Tjek påstandene for at få svarene gennemgået for tvivlsomme oplysninger. Vagthunden gør det af sig selv, så længe den er slået til. Dens markeringer er advarsler, ikke beviser, og hvert tjek bruger ekstra beskeder. Tjek selv alt, der er vigtigt.
+## Hvad Vagthunden er
+Vagthunden leder efter tvivlsomme påstande i AI’ernes seneste svar. Den peger på op til tre: påstande uden belæg, påstande, der lyder usikre, og punkter, hvor AI’erne er uenige.
+Den er ikke en ekstra AI og tager ingen plads. Den er en ekstra opgave for en af AI’erne ved dit bord. Appen giver den til den første AI, der ikke er Ledende AI, så det er en anden end lederen, der tjekker.
+Eksempel: ChatGPT er Ledende AI, Claude er den næste, og Gemini er nummer tre. Claude svarer dig som normalt og udfører derefter også Vagthundens opgave.
+Er der kun én AI ved bordet, tjekker den sine egne svar. Tjekket er bedre med mindst to.
+## Sådan bruger du Vagthunden
+1. Tryk på knappen med skydere ved siden af Fælles plan. Der er Vagthundens kontakt, og den findes også i Indstillinger. Den er slået til fra starten.
+2. Send din besked. Når AI’erne har svaret, tjekker Vagthunden af sig selv.
+3. Hvis noget ser tvivlsomt ud, kommer der et felt med navnet Vagthund under svarene. Det fortæller, hvad du bør tjekke, hvorfor og hvordan. Hvis intet falder i øjnene, kommer der intet felt.
+4. Tryk på Tjek påstandene for at tjekke igen. Det virker også, når kontakten er slået fra.
+Eksempel: En AI siger, at en reparation koster 300 $, men nævner ingen kilde. Vagthunden råder dig til at finde en aktuel pris først.
+Vagthunden kan overse en fejl eller tvivle på noget, der er rigtigt, så intet felt betyder ikke, at alt er korrekt. Den søger ikke på nettet og tjekker ikke private samtaler. Hvert tjek er et ekstra svar fra en AI. Med din egen nøgle kan AI-firmaet tage betaling for det.
 ## Midlertidige chats
 Tryk på Midlertidig chat til noget, du ikke vil gemme. Den bliver ikke gemt, og den er væk, når du lukker appen.
 ## Find, omdøb og slet chats

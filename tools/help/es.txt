@@ -169,6 +169,18 @@ Toca el botón de controles junto a Plan común y activa Búsqueda web. Funciona
 Cuando haya respondido más de una IA, toca Combinar en una sola respuesta. Recibes una única respuesta hecha con todas.
 ## Comprobar las afirmaciones
 Toca Comprobar las afirmaciones para que se revisen las respuestas en busca de datos dudosos. El Vigilante lo hace por sí solo mientras está activado. Sus avisos son advertencias, no pruebas, y cada comprobación gasta mensajes adicionales. Comprueba tú lo que sea importante.
+## Qué es el Vigilante
+El Vigilante busca afirmaciones dudosas en las últimas respuestas de las IA. Señala hasta tres: afirmaciones sin respaldo, afirmaciones que suenan inseguras y puntos en los que las IA no están de acuerdo.
+No es una IA adicional y no ocupa ningún puesto. Es una segunda tarea para una de las IA de tu mesa. La app se la da a la primera IA que no es la IA principal, así que revisa otra distinta de la principal.
+Ejemplo: ChatGPT es la IA principal, Claude es la siguiente y Gemini la tercera. Claude te responde como siempre y después hace también el trabajo del Vigilante.
+Si solo hay una IA en la mesa, revisa sus propias respuestas. La revisión es mejor con dos como mínimo.
+## Cómo usar el Vigilante
+1. Toca el botón de controles junto a Plan común. Ahí está el interruptor del Vigilante, y también en Ajustes. Está activado desde el principio.
+2. Envía tu mensaje. Cuando las IA hayan respondido, el Vigilante revisa por sí solo.
+3. Si algo parece dudoso, aparece debajo de las respuestas un cuadro llamado Vigilante. Dice qué comprobar, por qué y cómo. Si nada llama la atención, no aparece ningún cuadro.
+4. Para revisar de nuevo, toca Comprobar las afirmaciones. Funciona aunque el interruptor esté apagado.
+Ejemplo: una IA dice que una reparación cuesta 300 $, pero no da ninguna fuente. El Vigilante te dice que busques primero un precio actual.
+El Vigilante puede pasar por alto un error o dudar de algo correcto, así que si no aparece ningún cuadro no significa que todo esté bien. No busca en la web y no revisa las conversaciones privadas. Cada revisión es una respuesta más de una IA. Con tu propia clave, la empresa de IA puede cobrártela.
 ## Chats temporales
 Toca Chat temporal para algo que no quieras conservar. No se guarda y desaparece cuando cierras la app.
 ## Encontrar, renombrar y eliminar chats

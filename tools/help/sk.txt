@@ -169,6 +169,18 @@ Video dokáže pozrieť iba Gemini na tvojom vlastnom kľúči. Každá iná AI 
 Keď odpovedala viac než jedna AI, ťukni na Spojiť do jednej odpovede. Dostaneš jedinú odpoveď zostavenú zo všetkých.
 ## Overenie tvrdení
 Ťukni na Overiť tvrdenia a v odpovediach sa vyhľadajú pochybné údaje. Strážca to robí sám, kým je zapnutý. Jeho upozornenia sú varovania, nie dôkaz, a každá kontrola spotrebuje správy navyše. Všetko dôležité si over.
+## Čo je Strážca
+Strážca hľadá v posledných odpovediach AI pochybné tvrdenia. Upozorní najviac na tri: tvrdenia bez opory, tvrdenia, ktoré znejú neisto, a body, na ktorých sa AI nezhodnú.
+Nie je to ďalšia AI a nezaberá miesto. Je to druhá úloha pre jednu z AI pri tvojom stole. Aplikácia ju dá prvej AI, ktorá nie je Hlavná AI, takže kontroluje niekto iný ako tá hlavná.
+Príklad: ChatGPT je Hlavná AI, Claude je ďalší a Gemini tretí. Claude ti odpovie ako zvyčajne a potom urobí aj prácu Strážcu.
+Ak je pri stole iba jedna AI, kontroluje vlastné odpovede. Aspoň s dvoma je kontrola lepšia.
+## Ako používať Strážcu
+1. Ťukni na tlačidlo s posuvníkmi vedľa Spoločného plánu. Je tam prepínač Strážcu a nájdeš ho aj v Nastaveniach. Od začiatku je zapnutý.
+2. Pošli správu. Keď AI odpovedia, Strážca urobí kontrolu sám.
+3. Ak niečo vyzerá pochybne, pod odpoveďami sa objaví pole s názvom Strážca. Povie, čo si overiť, prečo a ako. Ak nič nevyčnieva, žiadne pole sa neobjaví.
+4. Na novú kontrolu ťukni na Overiť tvrdenia. Funguje to aj s vypnutým prepínačom.
+Príklad: jedna AI povie, že oprava stojí 300 $, ale neuvedie zdroj. Strážca ti poradí najprv vyhľadať aktuálnu cenu.
+Strážca môže chybu prehliadnuť alebo spochybniť niečo správne, takže ak sa pole neobjaví, neznamená to, že je všetko správne. Nehľadá na webe a nekontroluje súkromné rozhovory. Každá kontrola je ďalšia odpoveď AI. S tvojím vlastným kľúčom ti ju môže spoločnosť účtovať.
 ## Dočasné čety
 Ťukni na Dočasný čet, keď si niečo nechceš nechať. Neukladá sa a po zavretí aplikácie zmizne.
 ## Hľadanie, premenovanie a mazanie četov

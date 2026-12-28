@@ -169,6 +169,18 @@ Ortak plan’ın yanındaki denetim düğmesine dokun ve Web araması’nı aç.
 Birden fazla yapay zekâ yanıt verdiğinde Tek yanıtta birleştir’e dokun. Hepsinden oluşan tek bir yanıt alırsın.
 ## İddiaları kontrol et
 Yanıtlardaki şüpheli bilgilerin aranması için İddiaları kontrol et’e dokun. Bekçi, açık olduğu sürece bunu kendisi yapar. İşaretleri kanıt değil uyarıdır ve her kontrol ek mesaj kullanır. Önemli olan her şeyi kendin de kontrol et.
+## Bekçi nedir
+Bekçi, yapay zekâların son yanıtlarında şüpheli iddiaları arar. En çok üç tanesini gösterir: dayanağı olmayan iddialar, kesin gelmeyen iddialar ve yapay zekâların anlaşamadığı noktalar.
+Fazladan bir yapay zekâ değildir ve koltuk kaplamaz. Masandaki yapay zekâlardan birinin ikinci işidir. Uygulama bu işi Lider yapay zekâ olmayan ilk yapay zekâya verir. Böylece kontrolü liderden başkası yapar.
+Örnek: ChatGPT Lider yapay zekâ, Claude sıradaki, Gemini üçüncü. Claude sana her zamanki gibi yanıt verir, sonra Bekçi’nin işini de yapar.
+Masada yalnızca bir yapay zekâ varsa kendi yanıtlarını kontrol eder. En az iki tane olunca kontrol daha iyi olur.
+## Bekçi nasıl kullanılır
+1. Ortak plan’ın yanındaki denetim düğmesine dokun. Bekçi’nin anahtarı oradadır, Ayarlar’da da bulunur. Baştan beri açıktır.
+2. Mesajını gönder. Yapay zekâlar yanıt verince Bekçi kendisi kontrol eder.
+3. Bir şey şüpheli görünürse yanıtların altında Bekçi adlı bir kutu çıkar. Neyi, neden ve nasıl kontrol edeceğini söyler. Göze çarpan bir şey yoksa kutu çıkmaz.
+4. Yeniden kontrol etmek için İddiaları kontrol et’e dokun. Bu, anahtar kapalıyken de çalışır.
+Örnek: bir yapay zekâ bir onarımın 300 $ tuttuğunu söyler ama kaynak vermez. Bekçi önce güncel bir fiyata bakmanı söyler.
+Bekçi bir hatayı kaçırabilir ya da doğru bir şeyden şüphelenebilir, bu yüzden kutu çıkmaması her şeyin doğru olduğu anlamına gelmez. Web’de arama yapmaz ve özel konuşmaları kontrol etmez. Her kontrol bir yapay zekâ yanıtı daha demektir. Kendi anahtarınla, yapay zekâ şirketi bunun için ücret alabilir.
 ## Geçici sohbetler
 Saklamak istemediğin bir şey için Geçici sohbet’e dokun. Kaydedilmez ve uygulamayı kapattığında kaybolur.
 ## Sohbetleri bul, yeniden adlandır ve sil

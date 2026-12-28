@@ -169,6 +169,18 @@ Agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni u ixgħel Tiftix fuq il-web.
 Meta tkun irrispondiet aktar minn IA waħda, agħfas Għaqqad f’risposta waħda. Tieħu risposta waħda magħmula minnhom kollha.
 ## Iċċekkja l-istqarrijiet
 Agħfas Iċċekkja l-istqarrijiet biex ir-risposti jiġu mfittxija għal fatti dubjużi. L-Għassies jagħmel dan waħdu sakemm ikun mixgħul. Il-marki tiegħu huma twissijiet, mhux provi, u kull verifika tuża messaġġi żejda. Iċċekkja int stess dak kollu li hu importanti.
+## X’inhu l-Għassies
+L-Għassies ifittex stqarrijiet dubjużi fl-aħħar risposti tal-IA. Juri sa tlieta: stqarrijiet bla bażi, stqarrijiet li jinstemgħu inċerti, u punti li l-IA ma jaqblux dwarhom.
+Mhuwiex IA żejda u ma jiħux post. Huwa xogħol ieħor għal waħda mill-IA fuq il-mejda tiegħek. L-app tagħtih lill-ewwel IA li mhix l-IA ewlenija, biex tiċċekkja oħra u mhux dik ewlenija.
+Eżempju: ChatGPT hija l-IA ewlenija, Claude hija li jmiss u Gemini t-tielet. Claude tirrispondik bħas-soltu, u mbagħad tagħmel ukoll xogħol l-Għassies.
+Jekk ikun hemm IA waħda biss fuq il-mejda, tiċċekkja r-risposti tagħha stess. Il-verifika tkun aħjar b’mill-inqas tnejn.
+## Kif tuża l-Għassies
+1. Agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni. L-iswiċċ tal-Għassies qiegħed hemm, u anke f’Settings. Ikun mixgħul mill-bidu.
+2. Ibgħat il-messaġġ tiegħek. Meta l-IA jkunu wieġbu, l-Għassies jiċċekkja waħdu.
+3. Jekk xi ħaġa tidher dubjuża, titfaċċa kaxxa bl-isem Għassies taħt ir-risposti. Tgħidlek x’għandek tiċċekkja, għaliex u kif. Jekk ma jispikka xejn, ma titfaċċa l-ebda kaxxa.
+4. Biex terġa’ tiċċekkja, agħfas Iċċekkja l-istqarrijiet. Dan jaħdem anke meta l-iswiċċ ikun mitfi.
+Eżempju: IA tgħid li tiswija tiswa $300 iżda ma tagħtix sors. L-Għassies jgħidlek biex l-ewwel tfittex prezz kurrenti.
+L-Għassies jista’ ma jindunax bi żball jew jiddubita minn xi ħaġa tajba, għalhekk jekk ma jkunx hemm kaxxa ma jfissirx li kollox huwa korrett. Ma jfittixx fuq il-web u ma jiċċekkjax il-konversazzjonijiet privati. Kull verifika hija risposta oħra ta’ IA. Biċ-ċavetta tiegħek, il-kumpanija tal-IA tista’ titolbok ħlas għaliha.
 ## Chats temporanji
 Agħfas Chat temporanja għal xi ħaġa li ma tridx iżżomm. Ma tinżammx, u tmur meta tagħlaq l-app.
 ## Sib, semmi mill-ġdid u ħassar chats

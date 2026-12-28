@@ -169,6 +169,18 @@ Tocca il pulsante dei controlli accanto a Piano comune e attiva Ricerca web. Fun
 Quando ha risposto più di un’IA, tocca Unisci in una sola risposta. Ricevi un’unica risposta fatta con tutte.
 ## Controllare le affermazioni
 Tocca Controlla le affermazioni per far esaminare le risposte in cerca di fatti dubbi. Il Guardiano lo fa da solo finché è attivo. Le sue segnalazioni sono avvisi, non prove, e ogni controllo usa messaggi in più. Controlla tu tutto ciò che è importante.
+## Che cos’è il Guardiano
+Il Guardiano cerca affermazioni dubbie nelle ultime risposte delle IA. Ne segnala al massimo tre: affermazioni senza basi, affermazioni che sembrano incerte e punti su cui le IA non sono d’accordo.
+Non è un’IA in più e non occupa un posto. È un secondo compito per una delle IA al tuo tavolo. L’app lo affida alla prima IA che non è l’IA principale, così a controllare è un’altra.
+Esempio: ChatGPT è l’IA principale, Claude è la successiva e Gemini la terza. Claude ti risponde come al solito e poi svolge anche il compito del Guardiano.
+Se al tavolo c’è una sola IA, controlla le proprie risposte. Il controllo è migliore con almeno due.
+## Come usare il Guardiano
+1. Tocca il pulsante dei controlli accanto a Piano comune. Lì trovi l’interruttore del Guardiano, che è anche in Impostazioni. È attivo fin dall’inizio.
+2. Invia il tuo messaggio. Quando le IA hanno risposto, il Guardiano controlla da solo.
+3. Se qualcosa sembra dubbio, sotto le risposte compare un riquadro chiamato Guardiano. Dice che cosa controllare, perché e come. Se non emerge nulla, non compare alcun riquadro.
+4. Per controllare di nuovo, tocca Controlla le affermazioni. Funziona anche con l’interruttore spento.
+Esempio: un’IA dice che una riparazione costa 300 $, ma non indica una fonte. Il Guardiano ti dice di cercare prima un prezzo aggiornato.
+Il Guardiano può non notare un errore o mettere in dubbio qualcosa di giusto, quindi l’assenza del riquadro non significa che tutto sia corretto. Non cerca sul web e non controlla le conversazioni private. Ogni controllo è una risposta in più di un’IA. Con la tua chiave, l’azienda di IA può addebitartela.
 ## Chat temporanee
 Tocca Chat temporanea per qualcosa che non vuoi conservare. Non viene salvata e sparisce quando chiudi l’app.
 ## Trovare, rinominare ed eliminare le chat

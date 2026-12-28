@@ -169,6 +169,18 @@ Napauta säätöpainiketta Yhteisen suunnitelman vieressä ja ota Verkkohaku kä
 Kun useampi kuin yksi tekoäly on vastannut, napauta Yhdistä yhdeksi vastaukseksi. Saat yhden vastauksen, joka on koottu niistä kaikista.
 ## Tarkista väitteet
 Napauta Tarkista väitteet, niin vastauksista etsitään epäilyttäviä tietoja. Vahtikoira tekee tämän itsestään, kun se on päällä. Sen merkinnät ovat varoituksia, eivät todisteita, ja jokainen tarkistus käyttää ylimääräisiä viestejä. Tarkista kaikki tärkeä itse.
+## Mikä Vahtikoira on
+Vahtikoira etsii epäilyttäviä väitteitä tekoälyjen uusimmista vastauksista. Se nostaa esiin enintään kolme: väitteitä ilman perusteita, epävarmoilta kuulostavia väitteitä ja kohtia, joista tekoälyt ovat eri mieltä.
+Se ei ole ylimääräinen tekoäly eikä vie paikkaa. Se on toinen tehtävä yhdelle pöytäsi tekoälyistä. Sovellus antaa sen ensimmäiselle tekoälylle, joka ei ole Johtava tekoäly, joten tarkistajana on joku muu kuin johtaja.
+Esimerkki: ChatGPT on Johtava tekoäly, Claude on seuraava ja Gemini kolmas. Claude vastaa sinulle tavalliseen tapaan ja hoitaa sitten myös Vahtikoiran tehtävän.
+Jos pöydässä on vain yksi tekoäly, se tarkistaa omat vastauksensa. Tarkistus on parempi, kun niitä on vähintään kaksi.
+## Näin käytät Vahtikoiraa
+1. Napauta säätöpainiketta Yhteisen suunnitelman vieressä. Vahtikoiran kytkin on siellä ja myös Asetuksissa. Se on alusta asti päällä.
+2. Lähetä viestisi. Kun tekoälyt ovat vastanneet, Vahtikoira tarkistaa itsestään.
+3. Jos jokin näyttää epäilyttävältä, vastausten alle tulee laatikko nimeltä Vahtikoira. Se kertoo, mitä kannattaa tarkistaa, miksi ja miten. Jos mikään ei pistä silmään, laatikkoa ei tule.
+4. Voit tarkistaa uudelleen napauttamalla Tarkista väitteet. Se toimii, vaikka kytkin olisi pois päältä.
+Esimerkki: tekoäly sanoo korjauksen maksavan 300 $ mutta ei kerro lähdettä. Vahtikoira neuvoo sinua katsomaan ensin ajantasaisen hinnan.
+Vahtikoiralta voi jäädä virhe huomaamatta tai se voi epäillä jotain oikeaa, joten laatikon puuttuminen ei tarkoita, että kaikki on oikein. Se ei hae verkosta eikä tarkista yksityisiä keskusteluja. Jokainen tarkistus on yksi tekoälyn vastaus lisää. Omalla avaimellasi tekoäly-yhtiö voi veloittaa siitä.
 ## Väliaikaiset keskustelut
 Napauta Väliaikainen keskustelu, kun et halua säilyttää jotakin. Sitä ei tallenneta, ja se katoaa, kun suljet sovelluksen.
 ## Etsi, nimeä uudelleen ja poista keskusteluja

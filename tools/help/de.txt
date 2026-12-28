@@ -168,6 +168,18 @@ Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und schalte die
 Wenn mehrere KIs geantwortet haben, tippe auf „Zu einer Antwort zusammenfassen“. Du bekommst eine einzige Antwort aus allen.
 ## Die Aussagen prüfen
 Tippe auf „Aussagen prüfen“, um die Antworten nach zweifelhaften Angaben durchsehen zu lassen. Der Wachhund macht das von selbst, solange er eingeschaltet ist. Seine Hinweise sind Warnungen, keine Beweise, und jede Prüfung verbraucht zusätzliche Nachrichten. Prüfe alles Wichtige selbst.
+## Was der Wachhund ist
+Der Wachhund sucht in den neuesten Antworten der KIs nach zweifelhaften Aussagen. Er nennt bis zu drei: Aussagen ohne Beleg, Aussagen, die unsicher klingen, und Punkte, bei denen sich die KIs widersprechen.
+Er ist keine zusätzliche KI und braucht keinen Platz. Er ist eine zweite Aufgabe für eine der KIs an deinem Tisch. Die App gibt sie der ersten KI, die nicht die Leitende KI ist. So prüft jemand anderes als die Leitung.
+Beispiel: ChatGPT ist die Leitende KI, Claude kommt als Nächstes und Gemini als Drittes. Claude antwortet dir wie immer und übernimmt danach auch die Aufgabe des Wachhunds.
+Sitzt nur eine KI am Tisch, prüft sie ihre eigenen Antworten. Mit mindestens zwei KIs ist die Prüfung besser.
+## So benutzt du den Wachhund
+1. Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Dort ist der Schalter für den Wachhund, und auch in den Einstellungen. Er ist von Anfang an eingeschaltet.
+2. Sende deine Nachricht. Wenn die KIs geantwortet haben, prüft der Wachhund von selbst.
+3. Wirkt etwas zweifelhaft, erscheint unter den Antworten ein Feld namens Wachhund. Es sagt, was du prüfen solltest, warum und wie. Fällt nichts auf, erscheint kein Feld.
+4. Um noch einmal zu prüfen, tippe auf „Aussagen prüfen“. Das geht auch, wenn der Schalter aus ist.
+Beispiel: Eine KI sagt, eine Reparatur kostet 300 $, nennt aber keine Quelle. Der Wachhund rät dir, erst einen aktuellen Preis nachzusehen.
+Der Wachhund kann einen Fehler übersehen oder etwas Richtiges anzweifeln. Kein Feld heißt also nicht, dass alles stimmt. Er sucht nicht im Internet und prüft keine privaten Gespräche. Jede Prüfung ist eine weitere KI-Antwort. Mit deinem eigenen Schlüssel kann die KI-Firma sie dir berechnen.
 ## Temporäre Chats
 Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wird nicht gespeichert und ist weg, wenn du die App schließt.
 ## Chats finden, umbenennen und löschen

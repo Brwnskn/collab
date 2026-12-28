@@ -169,6 +169,18 @@ Pieskaries slīdņu pogai blakus Kopīgajam plānam un ieslēdz Meklēšana tīm
 Kad atbildējis vairāk nekā viens MI, pieskaries Apvienot vienā atbildē. Saņem vienu atbildi, kas veidota no visām.
 ## Pārbaudi apgalvojumus
 Pieskaries Pārbaudīt apgalvojumus, lai atbildēs meklētu apšaubāmus faktus. Sargs to dara pats, kamēr ir ieslēgts. Tā atzīmes ir brīdinājumi, nevis pierādījumi, un katra pārbaude izmanto papildu ziņas. Visu svarīgo pārbaudi arī tu.
+## Kas ir Sargs
+Sargs meklē apšaubāmus apgalvojumus MI jaunākajās atbildēs. Tas norāda ne vairāk kā trīs: apgalvojumus bez pamatojuma, apgalvojumus, kas izklausās nedroši, un vietas, kur MI nav vienisprātis.
+Tas nav papildu MI un neaizņem vietu. Tas ir otrs darbs vienam no MI pie tava galda. Lietotne to uztic pirmajam MI, kas nav Galvenais MI, tāpēc pārbauda nevis galvenais, bet cits.
+Piemērs: ChatGPT ir Galvenais MI, Claude ir nākamais un Gemini trešais. Claude tev atbild kā parasti un pēc tam paveic arī Sarga darbu.
+Ja pie galda ir tikai viens MI, tas pārbauda pats savas atbildes. Pārbaude ir labāka ar vismaz diviem.
+## Kā lietot Sargu
+1. Pieskaries slīdņu pogai blakus Kopīgajam plānam. Tur ir Sarga slēdzis, un tas ir arī Iestatījumos. Tas ir ieslēgts jau no sākuma.
+2. Nosūti ziņu. Kad MI ir atbildējuši, Sargs pārbauda pats.
+3. Ja kaut kas šķiet apšaubāms, zem atbildēm parādās lodziņš ar nosaukumu Sargs. Tas pasaka, ko pārbaudīt, kāpēc un kā. Ja nekas nav pamanāms, lodziņš neparādās.
+4. Lai pārbaudītu vēlreiz, pieskaries Pārbaudīt apgalvojumus. Tas darbojas arī tad, ja slēdzis ir izslēgts.
+Piemērs: MI saka, ka remonts maksā 300 $, bet nenosauc avotu. Sargs iesaka vispirms noskaidrot pašreizējo cenu.
+Sargs var nepamanīt kļūdu vai apšaubīt kaut ko pareizu, tāpēc, ja lodziņa nav, tas nenozīmē, ka viss ir pareizi. Tas nemeklē tīmeklī un nepārbauda privātās sarunas. Katra pārbaude ir vēl viena MI atbilde. Ar tavu paša atslēgu MI uzņēmums par to var prasīt samaksu.
 ## Pagaidu čati
 Pieskaries Pagaidu čats, ja kaut ko nevēlies paturēt. Tas netiek saglabāts un pazūd, kad aizver lietotni.
 ## Atrodi, pārdēvē un dzēs čatus
