@@ -537,3 +537,12 @@ videoTooBig
 legalNotice
 legalOperator
 legalMissing
+emailNote
+emailTo
+emailSubject
+emailWords
+emailWith
+emailApp
+emailSend
+emailCopied
+emailNone

@@ -137,6 +137,17 @@ Future<void> openLink(String url) async {
   if (uri != null && (uri.scheme == 'https' || uri.scheme == 'http')) await launchUrl(uri, mode: LaunchMode.externalApplication);
 }
 
+/// Opens a new email in the user's own email app or website. False if nothing on the device could open it.
+Future<bool> openMail(String url) async {
+  final uri = Uri.tryParse(url);
+  if (uri == null || (uri.scheme != 'https' && uri.scheme != 'mailto')) return false;
+  try {
+    return await launchUrl(uri, mode: LaunchMode.externalApplication);
+  } catch (_) {
+    return false;
+  }
+}
+
 /// Returns true once the file is saved.
 Future<bool> saveFile(String name, Uint8List bytes) async {
   final safe = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();

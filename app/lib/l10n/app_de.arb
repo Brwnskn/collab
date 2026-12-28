@@ -527,5 +527,14 @@
   "videoTooBig": "Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Video-Editor.",
   "legalNotice": "Impressum",
   "legalOperator": "CollabRater wird von B² betrieben.",
-  "legalMissing": "Die Anschrift wird ergänzt, bevor CollabRater verkauft wird."
+  "legalMissing": "Die Anschrift wird ergänzt, bevor CollabRater verkauft wird.",
+  "emailNote": "Das beginnt eine E-Mail in deinem eigenen Konto. Du prüfst und sendest sie dort. CollabRater sieht dein Postfach nie.",
+  "emailTo": "An",
+  "emailSubject": "Betreff",
+  "emailWords": "Nachricht",
+  "emailWith": "E-Mail fertigstellen in:",
+  "emailApp": "Meine E-Mail-App",
+  "emailSend": "Per E-Mail senden",
+  "emailCopied": "Das ist zu lang zum automatischen Ausfüllen und wurde kopiert. Füge es in die E-Mail ein.",
+  "emailNone": "Es hat sich keine E-Mail-App geöffnet. Versuche Gmail oder Outlook."
 }

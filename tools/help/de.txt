@@ -257,6 +257,13 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 3. Öffne in CollabRater das Menü und tippe auf „Zusätze“, dann auf Zoom, dann auf „Neuen Anruf starten“.
 4. Kopiere in Zoom den Einladungslink und schick ihn den anderen.
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
+## Eine E-Mail schreiben
+1. Öffne das Menü, tippe auf „Zusätze“, dann auf „E-Mail“.
+2. Trage Empfänger, Betreff und Nachricht ein.
+3. Tippe auf „Meine E-Mail-App“, Gmail oder Outlook. Dort öffnet sich eine neue E-Mail mit deinem Text.
+4. Prüfe sie und sende sie dort.
+Um eine fertige Arbeit zu senden, tippe auf den Download-Pfeil daneben, dann auf „Per E-Mail senden“. Im Editor findest du es im Drei-Punkte-Menü. Lange Texte werden kopiert, füge sie dann in die E-Mail ein. Um eine Word- oder PDF-Datei zu senden, speichere sie zuerst und hänge sie in deiner E-Mail an.
+CollabRater meldet sich nie bei deiner E-Mail an und sieht dein Postfach nie. Die KIs können keine E-Mails lesen oder senden.
 
 # Mit Code arbeiten
 ## Um Code bitten

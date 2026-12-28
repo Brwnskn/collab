@@ -273,6 +273,13 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 3. In CollabRater, open the menu, tap Attachments, then Zoom, then Start a new call.
 4. In Zoom, copy the invitation link and send it to the others.
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
+## Write an email
+1. Open the menu, tap Attachments, then Email.
+2. Fill in who it is for, the subject and the message.
+3. Tap My email app, Gmail or Outlook. A new email opens there with your words in it.
+4. Check it and send it there.
+To email finished work, tap the download arrow beside it, then Send by email. In the editor it is in the three-dot menu. Long work is copied, so paste it into the email. To send it as a Word or PDF file, save the file first and attach it in your email.
+CollabRater never signs in to your email and never sees your inbox. The AIs can't read or send email.
 
 # Working with code
 ## Ask for code

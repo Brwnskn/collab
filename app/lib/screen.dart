@@ -351,10 +351,11 @@ class _MainScreenState extends State<MainScreen> {
   Widget _boardView(T t) {
     final b = _board!;
     final view = switch (b.kind) {
-      'work' => WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onClose: _closeBoard, onFile: _use),
+      'work' => WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: _closeBoard, onFile: _use),
       'mixer' => MixerTool(onClose: _closeBoard),
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
+      'email' => EmailTool(key: ValueKey('email-${b.doc?.id}'), onClose: _closeBoard, subject: b.doc?.title ?? '', words: b.doc == null ? '' : plainWords(b.doc!).trim()),
       final kind when callServices.any((s) => s.id == kind) => CallTool(callServices.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard),
       _ => EditorScreen(
           w,
@@ -362,6 +363,7 @@ class _MainScreenState extends State<MainScreen> {
           doc: b.doc,
           onTouch: _byApp ? _touchBoard : null,
           onClose: _closeBoard,
+          onEmail: (d) => _openBoard('email', doc: d),
           onBack: b.list ? () => _openBoard('work') : null,
           toChat: (text) {
             _message.text = '${_message.text}${_message.text.isEmpty ? '' : '\n'}$text';
@@ -642,6 +644,7 @@ class _MainScreenState extends State<MainScreen> {
                 (Icons.tune, t.mixer, 'mixer'),
                 (Icons.graphic_eq, t.audioEditor, 'audio'),
                 (Icons.movie_outlined, t.videoEditor, 'video'),
+                (Icons.mail_outline, t.email, 'email'),
                 for (final s in callServices) (Icons.video_call_outlined, s.name, s.id),
               ])
                 item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),

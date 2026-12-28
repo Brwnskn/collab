@@ -14,10 +14,13 @@ String _clock(double seconds) => '${seconds ~/ 60}:${(seconds % 60).toStringAsFi
 
 /// The frame around each tool on the board: its name, an X, and its controls.
 class _Tool extends StatelessWidget {
-  const _Tool({required this.title, required this.onClose, required this.children});
+  const _Tool({required this.title, required this.onClose, required this.children, this.everywhere = false});
   final String title;
   final VoidCallback onClose;
   final List<Widget> children;
+
+  /// The mixer and the editors need Android. Calls and email do not.
+  final bool everywhere;
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
@@ -29,7 +32,7 @@ class _Tool extends StatelessWidget {
           IconButton(key: const Key('closeTool'), tooltip: t.close, icon: const Icon(Icons.close), onPressed: onClose),
         ]),
         const SizedBox(height: 8),
-        if (!mediaWorks) Note(t.androidOnly, icon: Icons.phone_android) else Gap(children),
+        if (!mediaWorks && !everywhere) Note(t.androidOnly, icon: Icons.phone_android) else Gap(children),
       ]),
     );
   }
@@ -351,7 +354,7 @@ class _CallToolState extends State<CallTool> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    return _Tool(title: widget.service.name, onClose: widget.onClose, children: [
+    return _Tool(title: widget.service.name, onClose: widget.onClose, everywhere: true, children: [
       Text(t.callNote(widget.service.name)),
       FilledButton.icon(key: const Key('startCall'), onPressed: () => openLink(widget.service.start), icon: const Icon(Icons.video_call), label: Text(t.callStart)),
       TextField(
@@ -364,6 +367,79 @@ class _CallToolState extends State<CallTool> {
         onSubmitted: (_) => _join(),
       ),
       OutlinedButton(key: const Key('joinCall'), onPressed: _join, child: Text(t.callJoin)),
+    ]);
+  }
+}
+
+/// Where an email can be written: the device's own email app, or a website.
+enum MailPlace { app, gmail, outlook }
+
+/// The address that opens a new email with the words filled in. Nothing is sent until the user sends it there.
+String mailLink(MailPlace place, {String to = '', String subject = '', String words = ''}) {
+  final e = Uri.encodeComponent;
+  // Email addresses keep their @ and commas, so every email app understands them.
+  final people = e(to.trim()).replaceAll('%40', '@').replaceAll('%2C', ',');
+  final body = e(words.trim().replaceAll('\r\n', '\n').replaceAll('\n', '\r\n'));
+  return switch (place) {
+    MailPlace.app => 'mailto:$people?subject=${e(subject.trim())}&body=$body',
+    MailPlace.gmail => 'https://mail.google.com/mail/?view=cm&fs=1&to=$people&su=${e(subject.trim())}&body=$body',
+    MailPlace.outlook => 'https://outlook.live.com/mail/0/deeplink/compose?to=$people&subject=${e(subject.trim())}&body=$body',
+  };
+}
+
+/// Longer addresses than this are cut off or refused, so the words are copied instead.
+bool mailFits(MailPlace place, String link) => link.length <= (place != MailPlace.app ? 6000 : onPhone ? 50000 : 1800);
+
+/// Starts an email in the user's own account. CollabRater never signs in to it and never sees the inbox.
+class EmailTool extends StatefulWidget {
+  const EmailTool({super.key, required this.onClose, this.subject = '', this.words = ''});
+  final VoidCallback onClose;
+  final String subject, words;
+  @override
+  State<EmailTool> createState() => _EmailToolState();
+}
+
+class _EmailToolState extends State<EmailTool> {
+  final _to = TextEditingController();
+  late final _subject = TextEditingController(text: widget.subject);
+  late final _words = TextEditingController(text: widget.words);
+  @override
+  void dispose() {
+    for (final c in [_to, _subject, _words]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  Future<void> _write(MailPlace place) async {
+    final t = T.of(context);
+    var link = mailLink(place, to: _to.text, subject: _subject.text, words: _words.text);
+    if (!mailFits(place, link)) {
+      await copyText(_words.text);
+      link = mailLink(place, to: _to.text, subject: _subject.text);
+      if (mounted) tell(context, t.emailCopied);
+    }
+    if (!await openMail(link) && mounted) tell(context, t.emailNone);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return _Tool(title: t.email, onClose: widget.onClose, everywhere: true, children: [
+      Text(t.emailNote),
+      TextField(
+        key: const Key('emailTo'),
+        controller: _to,
+        decoration: InputDecoration(labelText: t.emailTo),
+        keyboardType: TextInputType.emailAddress,
+        textDirection: TextDirection.ltr,
+        autocorrect: false,
+      ),
+      TextField(key: const Key('emailSubject'), controller: _subject, decoration: InputDecoration(labelText: t.emailSubject)),
+      TextField(key: const Key('emailWords'), controller: _words, decoration: InputDecoration(labelText: t.emailWords, alignLabelWithHint: true), minLines: 5, maxLines: 12),
+      Text(t.emailWith),
+      for (final (place, name) in [(MailPlace.app, t.emailApp), (MailPlace.gmail, 'Gmail'), (MailPlace.outlook, 'Outlook')])
+        OutlinedButton.icon(key: Key('mail-${place.name}'), onPressed: () => _write(place), icon: const Icon(Icons.mail_outline), label: Text(name)),
     ]);
   }
 }

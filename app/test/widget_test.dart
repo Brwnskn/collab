@@ -1544,7 +1544,7 @@ void main() {
       final world = await open(tester, signIn: true);
       await tap(tester, find.byKey(const Key('attachments')));
       expect(find.text('Business'), findsNothing);
-      for (final kind in ['mixer', 'audio', 'video', 'meet', 'teams', 'zoom']) {
+      for (final kind in ['mixer', 'audio', 'video', 'email', 'meet', 'teams', 'zoom']) {
         await tap(tester, find.byKey(Key('tool-$kind')));
         expect(find.byKey(const Key('closeTool')), findsOneWidget);
         await tap(tester, find.byKey(const Key('closeTool')));
@@ -1552,6 +1552,36 @@ void main() {
       }
       await close(tester, world);
     });
+
+    test('an email opens with its words filled in, and nothing is lost', () {
+      final app = Uri.parse(mailLink(MailPlace.app, to: ' ann@example.com, bo@example.com ', subject: 'Sale & more', words: 'Hello\n50% off + free tea?'));
+      expect(app.scheme, 'mailto');
+      expect(app.toString(), startsWith('mailto:ann@example.com,%20bo@example.com?'));
+      expect(app.toString(), contains('subject=Sale%20%26%20more&body=Hello%0D%0A50%25%20off%20%2B%20free%20tea%3F'));
+      for (final (place, host) in [(MailPlace.gmail, 'mail.google.com'), (MailPlace.outlook, 'outlook.live.com')]) {
+        final link = Uri.parse(mailLink(place, to: 'ann@example.com', words: 'a&b=c'));
+        expect(link.host, host);
+        expect(link.queryParameters['to'], 'ann@example.com');
+        expect(link.queryParameters['body'], 'a&b=c');
+        expect(mailFits(place, mailLink(place, words: 'x' * 9000)), isFalse);
+      }
+    });
+
+    for (final size in const [Size(320, 533), Size(1400, 950)]) {
+      testWidgets('finished work can be emailed, ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        final doc = world.w.keepAnswer(world.w.current!, 'The sale starts on Saturday');
+        await menu(tester, more: false);
+        await tap(tester, find.byKey(const Key('workMenu')));
+        await tap(tester, find.byKey(Key('download-${doc.id}')));
+        await tap(tester, find.byKey(Key('email-${doc.id}')));
+        expect(tester.takeException(), isNull);
+        expect(tester.widget<TextField>(find.byKey(const Key('emailWords'))).controller!.text, contains('starts on Saturday'));
+        await tester.scrollUntilVisible(find.byKey(const Key('mail-outlook')), 100, scrollable: find.descendant(of: find.byKey(const Key('board')), matching: find.byType(Scrollable)).first);
+        await tap(tester, find.byKey(const Key('closeTool')));
+        await close(tester, world);
+      });
+    }
 
     testWidgets('a team job from the first question to finished work, on a phone', (tester) async {
       final world = await open(tester, size: const Size(411, 890), signIn: true);

@@ -23,6 +23,9 @@ String whenWords(BuildContext context, DateTime time) {
   return DateUtils.isSameDay(time, DateTime.now()) ? clock : '${words.formatShortMonthDay(time)}, $clock';
 }
 
+/// A document's words without its formatting.
+String plainWords(Doc d) => [for (final op in d.content) if ((op as Map)['insert'] is String) op['insert'] as String].join();
+
 /// Files the user added to this chat or its project.
 List<Attachment> sourceFiles(Workspace w) {
   final c = w.current!;
@@ -35,9 +38,9 @@ List<Attachment> sourceFiles(Workspace w) {
 
 /// The finished work, newest first. It stays here when its window closes.
 class WorkList extends StatelessWidget {
-  const WorkList(this.w, {super.key, required this.onOpen, required this.onClose, required this.onFile});
+  const WorkList(this.w, {super.key, required this.onOpen, required this.onEmail, required this.onClose, required this.onFile});
   final Workspace w;
-  final ValueChanged<Doc> onOpen;
+  final ValueChanged<Doc> onOpen, onEmail;
   final VoidCallback onClose;
   final ValueChanged<Attachment> onFile;
 
@@ -71,13 +74,14 @@ class WorkList extends StatelessWidget {
               icon: const Icon(Icons.download),
               onSelected: (v) async {
                 switch (v) {
+                  case 'email':
+                    onEmail(d);
                   case 'delete':
                     if (!await confirm(context, t.deleteDocQuestion, t.delete)) return;
                     w.docs.remove(d);
                     w.changed(now: true);
                   case 'text':
-                    final words = [for (final op in d.content) if ((op as Map)['insert'] is String) op['insert'] as String].join();
-                    final done = await saveFile('${d.title}.txt', utf8.encode(words));
+                    final done = await saveFile('${d.title}.txt', utf8.encode(plainWords(d)));
                     if (done && context.mounted) tell(context, t.saved);
                   default:
                     await exportBlocks(context, d.title.isEmpty ? t.untitled : d.title, blocksFromDoc(d.content, font: w.settings.editorFont), pdf: v == 'pdf');
@@ -87,6 +91,7 @@ class WorkList extends StatelessWidget {
                 PopupMenuItem(value: 'word', child: Text(t.saveWord)),
                 PopupMenuItem(value: 'pdf', child: Text(t.savePdf)),
                 PopupMenuItem(value: 'text', child: Text(t.saveText)),
+                PopupMenuItem(key: Key('email-${d.id}'), value: 'email', child: Text(t.emailSend)),
                 PopupMenuItem(value: 'delete', child: Text(t.delete)),
               ],
             ),

@@ -12,11 +12,12 @@ import 'workspace.dart';
 
 /// One simple word editor, shared by every chat. It works without internet.
 class EditorScreen extends StatefulWidget {
-  const EditorScreen(this.w, {super.key, this.doc, this.insert, required this.toChat, required this.onClose, this.onBack, this.onTouch});
+  const EditorScreen(this.w, {super.key, this.doc, this.insert, required this.toChat, required this.onEmail, required this.onClose, this.onBack, this.onTouch});
   final Workspace w;
   final Doc? doc;
   final String? insert;
   final ValueChanged<String> toChat;
+  final ValueChanged<Doc> onEmail;
 
   /// Takes the editor off the board.
   final VoidCallback onClose;
@@ -160,6 +161,8 @@ class _EditorScreenState extends State<EditorScreen> {
                   widget.onClose();
                 case 'word' || 'pdf':
                   await exportBlocks(context, _title, blocksFromDoc(_text.document.toDelta().toJson(), font: w.settings.editorFont), pdf: v == 'pdf');
+                case 'email':
+                  widget.onEmail(_doc);
                 case 'delete':
                   if (!await confirm(context, t.deleteDocQuestion, t.delete) || !mounted) return;
                   w.docs.remove(_doc);
@@ -180,6 +183,7 @@ class _EditorScreenState extends State<EditorScreen> {
               PopupMenuItem(value: 'chat', child: Text(t.sendToChat)),
               PopupMenuItem(value: 'word', child: Text(t.saveWord)),
               PopupMenuItem(value: 'pdf', child: Text(t.savePdf)),
+              PopupMenuItem(value: 'email', child: Text(t.emailSend)),
               PopupMenuItem(value: 'delete', child: Text(t.delete)),
               for (final p in w.projects)
                 CheckedPopupMenuItem(value: 'p:${_doc.project == p.id ? '' : p.id}', checked: _doc.project == p.id, child: Text(p.name)),

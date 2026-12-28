@@ -471,3 +471,13 @@ videoTooBig|This video is over 14 MB. Choose a shorter one, or cut it in the vid
 legalNotice|Legal notice|Impressum
 legalOperator|CollabRater is operated by B².|CollabRater wird von B² betrieben.
 legalMissing|The address will be added before CollabRater is sold.|Die Anschrift wird ergänzt, bevor CollabRater verkauft wird.
+email|Email|E-Mail
+emailNote|This starts an email in your own account. You check it and send it there. CollabRater never sees your inbox.|Das beginnt eine E-Mail in deinem eigenen Konto. Du prüfst und sendest sie dort. CollabRater sieht dein Postfach nie.
+emailTo|To|An
+emailSubject|Subject|Betreff
+emailWords|Message|Nachricht
+emailWith|Finish the email in:|E-Mail fertigstellen in:
+emailApp|My email app|Meine E-Mail-App
+emailSend|Send by email|Per E-Mail senden
+emailCopied|This is too long to fill in by itself, so it is copied. Paste it into the email.|Das ist zu lang zum automatischen Ausfüllen und wurde kopiert. Füge es in die E-Mail ein.
+emailNone|No email app opened. Try Gmail or Outlook.|Es hat sich keine E-Mail-App geöffnet. Versuche Gmail oder Outlook.
