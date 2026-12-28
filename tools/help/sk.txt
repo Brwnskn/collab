@@ -1,0 +1,413 @@
+# Začíname
+## Inštalácia CollabRatera
+1. Otvor na svojom zariadení obchod s aplikáciami a vyhľadaj CollabRater, napísané ako jedno slovo.
+2. Zvoľ Inštalovať a počkaj, kým sa to dokončí.
+3. Otvor CollabRater. Počas načítania sa ukáže úvodná stránka a potom sa môžeš prihlásiť.
+CollabRater funguje vo Windows a na Androide 7 alebo novšom.
+## Inštalácia súkromnej testovacej kópie na Androide
+1. Otvor súbor, ktorý ti poslali.
+2. Ak sa Android opýta, povoľ inštaláciu z tohto zdroja. Android ťa môže aj varovať, lebo testovacia kópia nie je z obchodu.
+3. Otvor aplikáciu. Ukáže číslo, ktoré patrí tvojmu telefónu. Pošli ho človeku, od ktorého máš kópiu.
+4. Vlož kód, ktorý ti pošle späť, a otvor CollabRater.
+Kód funguje iba na jednom telefóne a v určený deň sa skončí.
+## Vytvorenie účtu
+1. Zvoľ Vytvoriť účet.
+2. Vyber mesiac a rok svojho narodenia, začiarkni políčko, že máš 18 alebo viac rokov, a ťukni na Pokračovať. Dátum narodenia sa neukladá.
+3. Prečítaj si bezpečnostné upozornenie a odsúhlas ho.
+4. Napíš svoj e-mail. Pošleme ti šesťmiestny kód.
+5. Zadaj kód. Platí 10 minút.
+6. Prečítaj si podmienky používania a vyhlásenie o ochrane súkromia, začiarkni políčko a ťukni na Súhlasím a pokračovať. Keď si ich budeš chcieť neskôr prečítať znova, otvor Nastavenia a nájdi Bezpečnosť.
+Žiadne heslo si pamätať nemusíš. V rušných dňoch môžu noví ľudia čakať, kým na nich príde rad. Keď príde na teba, pošleme ti e-mail.
+## Prihlásenie na inom zariadení
+Nainštaluj tam CollabRater, zvoľ Účet už mám a zadaj ten istý e-mail. Tvoj program ide s tebou. Tvoje čety a dokumenty nie, lebo zostávajú na zariadení, kde vznikli. Ak ich chceš preniesť, použi Zálohovať na starom zariadení a Obnoviť na novom.
+## Tvoj prvý čet
+1. Vyber zo zoznamu najviac tri AI alebo nechaj tie tri, ktoré sú už vybraté.
+2. Do poľa správy napíš, čo chceš.
+3. Ťukni na Odoslať.
+Hlavná AI odpovedá za skupinu. Podporná AI sa ozve, keď má čo doplniť alebo nesúhlasí.
+
+# Okrúhly stôl
+## Čo je Okrúhly stôl
+Okrúhly stôl si ty a najviac tri AI v jednom rozhovore. Ty si hostiteľ, takže máš vždy svoje miesto a rozhoduješ, kto ďalší tam sedí.
+Otvor ponuku vľavo a uvidíš, kto je pri stole. Ťuknutím na Okrúhly stôl zoznam otvoríš alebo zavrieš. Číslo vedľa ukazuje, koľko z troch miest pre AI je obsadených.
+## Malé obrazovky
+Na malom telefóne, alebo keď ho držíš na šírku, sa ukazuje vždy iba jedna obrazovka. Otvorením ďalšej sa predošlá zavrie.
+1. Ťukni hore na ľudí a otvorí sa Okrúhly stôl. Ukazuje každú AI a čo práve robí.
+2. Ťukni na rámček AI a otvorí sa rozhovor s ňou.
+3. Ťuknutím na X alebo na tlačidlo Späť v telefóne sa vrátiš do četu.
+Zavretím obrazovky sa nič nezastaví. AI pracujú ďalej a slová, ktoré si napísal(a), zostanú v poli správy. Keď držíš telefón na výšku, je viac miesta.
+## Kto má akú farbu
+Každá AI má vlastnú farbu. Jej rámček a správy ju majú na pozadí a vždy vidno aj jej meno. Na tmavých farbách sa písmo zmení na biele. Tvoj rámček a tvoje správy sú biele s čiernym písmom.
+Malé tváre hore majú rovnaké farby. Sú nakreslené, nie sú to skutoční ľudia. Ťukni na tvár a otvorí sa rozhovor s tou AI.
+Ak chceš zmeniť farbu AI, otvor ponuku, ťukni na meno AI pod Okrúhlym stolom, ťukni na Farba a vyber jednu zo 160. Ak chceš vidieť farbu každého chatbota, otvor ponuku, ťukni na Viac a potom na Farby chatbotov. Správy, ktoré už napísala, si nechajú farbu, ktorú mali.
+## Pridanie alebo odstránenie AI
+Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Bezplatný program má pre AI tri miesta, platený program osem.
+## Štyri tlačidlá pod menom AI
+Otvor ponuku a ťukni na meno AI pod Okrúhlym stolom. Rozbalia sa štyri tlačidlá. Uvidíš ich aj po otvorení rámčeka AI.
+Pokyny: povedz AI, akú má v tomto čete úlohu.
+Pridať: vytvor bota, ktorý pracuje za touto AI.
+Vymazať: odstráň bota. Práca, ktorú dokončil, zostáva.
+Súkromne: hovor iba s touto AI.
+Pod nimi sú boti tejto AI a tiež Nastaviť ako hlavnú, Vymeniť a Farba.
+## Čo sa stane, keď AI vymeníš?
+Otvor ponuku, ťukni na meno AI, ťukni na Vymeniť a vyber inú AI. Nová prevezme miesto, úlohu aj vedenie. Nemusíš začínať odznova. V rozhovore vidno, kto odišiel a kto prišiel, a všetko, čo stará AI napísala, zostane na svojom mieste vo svojej farbe.
+Nová AI dostane skorší skupinový rozhovor, koľko toho zvládne. Ak je príliš dlhý, jeden riadok ti povie, že dostala iba najnovšiu časť. Celý rozhovor vždy zostáva na tvojom zariadení. Nová AI sa dozvie názvy súborov, ktoré boli pridané skôr, ale nie ich obsah. Ak chceš niektorý poslať, ťukni na tlačidlo plus a potom na Zdroje. Pri platenej AI môže odoslanie skoršieho rozhovoru zvýšiť tvoje náklady.
+
+# Tvoj tím AI
+## AI s bezplatným kľúčom
+Každá AI potrebuje kľúč a niektoré firmy ho dávajú zadarmo. V Spojených štátoch môžeš získať bezplatné kľúče pre Gemini, GPT-OSS 20B a Mistral Small. V Európe, Spojenom kráľovstve a Švajčiarsku sú to GPT-OSS 20B a Mistral Small. V juhovýchodnej Ázii je k dispozícii aj SEA-LION.
+Bezplatné kľúče majú limity, ktoré určuje firma. Keď sa niektorý vyčerpá, počkaj alebo použi inú AI.
+Google a Mistral môžu to, čo píšeš s bezplatným kľúčom, použiť na zlepšenie svojich AI. Neposielaj im nič súkromné.
+## Platené AI
+ChatGPT, Claude a Perplexity ti účtujú to, čo využiješ so svojím kľúčom. V Európe, Spojenom kráľovstve a Švajčiarsku to robí aj Gemini. Platíš priamo tej firme. CollabRater k tomuto účtu nič nepridáva.
+## Vyber si AI
+Otvor ponuku, ťukni na Viac a potom na AI. Alebo ťukni pod Okrúhlym stolom na Vyber si AI. Začiarkni najviac tri, v ľubovoľnej kombinácii bezplatných a platených. Ak chceš jednu vymeniť, najprv zruš jej začiarknutie a potom začiarkni inú.
+## Výber hlavnej AI
+Hlavná AI odpovedá za skupinu, takže dostaneš jednu jasnú odpoveď namiesto troch. Zmeníš ju ťuknutím na Nastaviť ako hlavnú pri ktorejkoľvek AI. Nevieš, ktorú vybrať? V časti Navrhnúť hlavnú AI na vyber druh úlohy a CollabRater zvolí takú, ktorá je v tom dobrá.
+## Daj každej AI úlohu
+Otvor ponuku, ťukni na meno AI pod Okrúhlym stolom a potom na Pokyny. Napíš tam krátku úlohu, napríklad „kontroluj čísla“ alebo „píš pre začiatočníkov“. Nie je to povinné a kedykoľvek to môžeš zmeniť.
+## Nechaj AI, nech to preberú
+Ďalšie kolá medzi AI určujú, ako dlho AI diskutujú, kým dostaneš odpoveď. Pri 0 odpovie hlavná AI hneď. Pri 1, 2 alebo 3 si najprv vymenia názory. Viac kôl trvá dlhšie, spotrebuje viac správ a s vlastným kľúčom stojí viac.
+
+# Tvoje vlastné kľúče
+## Čo je kľúč
+CollabRater bez kľúča nefunguje. Kľúč je dlhý kód od firmy, ktorá prevádzkuje AI, a spája CollabRater s AI tej firmy. Predplatné ako ChatGPT Plus kľúč nezahŕňa. Kľúče sa vytvárajú osobitne, na stránke kľúčov danej firmy.
+## Pridanie kľúča
+1. Otvor Nastavenia a potom Kľúče.
+2. Nájdi AI, ktorú chceš, a ťukni na tlačidlo, ktoré otvorí jej stránku kľúčov.
+3. Prihlás sa tam, vytvor nový kľúč a skopíruj ho.
+4. Vráť sa, vlož kľúč a ťukni na Vyskúšať a uložiť.
+CollabRater kľúč vyskúša, skôr než ho uloží.
+## Kde získaš jednotlivé kľúče
+Gemini: aistudio.google.com/apikey. Zadarmo mimo Európy, Spojeného kráľovstva a Švajčiarska.
+GPT-OSS 20B: console.groq.com/keys. Zadarmo. Firma sa volá Groq.
+Mistral Small: console.mistral.ai/api-keys. Zadarmo, ale chce tvoje telefónne číslo.
+SEA-LION: playground.sea-lion.ai. Zadarmo, s prihlásením cez Google.
+ChatGPT: platform.openai.com/api-keys. Platíš firme OpenAI.
+Claude: platform.claude.com/settings/keys. Platíš firme Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Platíš firme Perplexity.
+## Využitie kreditu z programu Claude
+Programy Claude Max, Ultra a Team zahŕňajú kredit, ktorý tu môžeš použiť: 100 dolárov mesačne pri Max, 200 pri Ultra a najviac 500 spoločných pri Team. Claude Free a Pro ho nezahŕňajú. Nový predplatiteľ čaká 7 dní.
+1. Vo webovom prehliadači otvor claude.ai, potom Settings a potom Billing. Pri programe Team otvorí vlastník Organization settings a potom Billing.
+2. V časti API credits zvoľ Link organization. Vyber svoju organizáciu v Claude Console alebo ju vytvor. Neskôr ju môže zmeniť iba podpora Claude.
+3. Otvor platform.claude.com/settings/keys a vytvor kľúč v tej istej organizácii.
+4. V CollabRateri otvor Nastavenia a potom Kľúče. Vlož kľúč pri Claude a ťukni na Vyskúšať a uložiť.
+Automatické dobíjanie (auto-reload) nechaj na stránke platieb Claude vypnuté. Keď potom kredit dôjde, práca sa zastaví, namiesto toho, aby ti účtovala peniaze. Potom sa používa kredit, ktorý si si kúpil(a). Čo nevyužiješ, sa neprenáša.
+## Využitie kreditu z programu Google AI
+Google AI Pro zahŕňa 10 dolárov mesačne v kredite Gemini a Ultra 40 alebo 100 dolárov. Tu funguje s plateným kľúčom Gemini.
+1. Otvor aistudio.google.com s osobným účtom Google, ktorý program platí.
+2. Podľa krokov si vyžiadaj svoj kredit. Google zvyčajne chce zálohu 5 dolárov.
+3. Vytvor tam platený kľúč a nastav mesačný strop výdavkov.
+4. V CollabRateri otvor Nastavenia a potom Kľúče. Vlož kľúč pri Gemini a ťukni na Vyskúšať a uložiť.
+Keď kredit dôjde, Google potom použije tvoju zálohu.
+## Ako s vlastným kľúčom míňať menej
+Na drobné úlohy používaj bezplatné AI a platenú si nechaj na to ťažké, napríklad na vedenie skupiny. Krátke čety stoja menej než dlhé, lebo skoršie správy sa zakaždým posielajú znova.
+## Kto zodpovedá za tvoje kľúče
+Ty. CollabRater kľúče nevydáva a nezodpovedá za ne, za to, ako sa používajú, ani za to, koľko stoja. Dodržiavaj pravidlá firmy, ktorá ti kľúč dala, a nikdy ho nezdieľaj.
+## Udrž svoje kľúče v bezpečí
+Tvoje kľúče zostávajú zamknuté na tomto zariadení a nikdy sa nedostanú k CollabRateru. Pre väčšiu ochranu ťukni na Zamknúť moje kľúče heslom. Potom ho zadáš raz pri každom otvorení aplikácie. Stratené heslo sa nedá obnoviť, ale kľúče môžeš pridať znova. Kľúč nikdy s nikým nezdieľaj.
+## Stráž si výdavky
+CollabRater nesleduje, koľko ti firmy s AI účtujú, lebo ich ceny sa môžu kedykoľvek zmeniť. Pozri si svoj účet na webe každej firmy. Pri väčšine si tam môžeš nastaviť limit výdavkov. Urob to skôr, než použiješ platený kľúč.
+
+# Četovanie
+## Odoslanie správy
+Píš do poľa správy a ťukni na Odoslať. Na počítači Enter odosiela a Shift+Enter začne nový riadok. Keď AI pracujú, zmení sa Odoslať na Stop.
+## Otázka iba pre jednu AI
+Tvoje správy dostáva každá AI pri stole. Ak sa chceš opýtať iba jednej, ťukni na jej rámček nad rozhovorom. Potom odpovie iba ona. Ďalším ťuknutím na rámček sa vrátiš ku všetkým. Toto nie je súkromné: ostatné AI si stále môžu prečítať, čo tam píšeš. Ak chceš hovoriť iba s jednou AI, použi Súkromne.
+## Pridanie súboru
+Ťukni na tlačidlo plus vedľa poľa správy. Vyber Fotoaparát, Fotky, Video alebo Súbory. Súbor môže mať najviac 10 MB a video najviac 14 MB. Zdroje v tej istej ponuke ukazujú každý súbor pridaný do tohto četu, takže ho môžeš použiť znova. CollabRater číta text, kód, Word, Excel, PDF a obrázky. Bezplatné AI čítajú text, kód, Word a Excel. Obrázky potrebujú platenú AI na tvojom vlastnom kľúči a PDF tiež. Perplexity číta obrázky, ale nie PDF.
+## Pripojenie videa
+1. Ťukni na tlačidlo plus vedľa poľa správy a zvoľ Video.
+2. Vyber video zo svojho zariadenia. Môže mať najviac 14 MB. Ak je väčšie, najprv ho skráť v editore videa.
+3. Napíš, čo o ňom chceš vedieť, a ťukni na Odoslať.
+Video dokáže pozrieť iba Gemini na tvojom vlastnom kľúči. Každá iná AI ti povie, že súbor nedokáže prečítať. Video ide priamo z tvojho zariadenia k firme, ktorá AI prevádzkuje, nikdy cez nás.
+## Hovorenie namiesto písania
+Ťukni na mikrofón. Ak sa opýta, zvoľ Zapísať, čo hovorím. Potom hovor. Tvoje slová sa objavia v poli správy a nič sa neodošle, kým neťukneš na Odoslať. Tvoje zariadenie mení hlas na text a môže na to využiť Microsoft, Google alebo výrobcu zariadenia. CollabRater ťa nikdy nenahráva.
+## Počúvanie odpovedí
+Ťukni pod odpoveďou na Vypočuť alebo na Vypočuť celý čet. Každá AI má vlastný hlas, ak ich má tvoje zariadenie dosť. Hlasy a rýchlosť čítania si vyberieš v Nastaveniach. Ťuknutím na Zastaviť hlasy čítanie ukončíš.
+## Hľadanie na webe
+Ťukni na tlačidlo s posuvníkmi vedľa Spoločného plánu a zapni Hľadanie na webe. Funguje pre AI na tvojom vlastnom kľúči a môže stáť niečo navyše. Zdroje sú uvedené pod odpoveďou a každý môžeš ťuknutím otvoriť.
+## Jedna spojená odpoveď
+Keď odpovedala viac než jedna AI, ťukni na Spojiť do jednej odpovede. Dostaneš jedinú odpoveď zostavenú zo všetkých.
+## Overenie tvrdení
+Ťukni na Overiť tvrdenia a v odpovediach sa vyhľadajú pochybné údaje. Strážca to robí sám, kým je zapnutý. Jeho upozornenia sú varovania, nie dôkaz, a každá kontrola spotrebuje správy navyše. Všetko dôležité si over.
+## Dočasné čety
+Ťukni na Dočasný čet, keď si niečo nechceš nechať. Neukladá sa a po zavretí aplikácie zmizne.
+## Hľadanie, premenovanie a mazanie četov
+Tvoje čety sú v ponuke vľavo. Napíš niečo do Hľadať v četoch a nájdeš ich. Ťuknutím na tri bodky vedľa četu ho môžeš premenovať, presunúť do projektu, uložiť alebo vymazať. Vymazanie sa nedá vrátiť.
+## Uloženie četu ako Word alebo PDF
+Ťukni na tri bodky vedľa četu a potom na Uložiť ako Word alebo Uložiť ako PDF.
+## Kam sa ukladajú stiahnuté súbory
+Stiahnuté súbory sa ukladajú do priečinka CollabRater v priečinku stiahnutých súborov na tvojom zariadení. Aplikácia si priečinky vytvorí sama:
+Pictures obsahuje Created pre obrázky vytvorené AI a Added pre tvoje vlastné. Documents obsahuje Word, PDF a text. Audio, Video a Backups obsahujú zvyšok.
+Nič sa neprepisuje. Ak názov už existuje, nový súbor dostane číslo. Správa ti povie, do ktorého priečinka sa uložil. Telefóny s Androidom 9 alebo starším sa namiesto toho opýtajú, kam uložiť.
+## Nástroje pod tlačidlom plus
+Ťukni na tlačidlo plus vedľa poľa správy. Pod súbormi nájdeš tieto nástroje:
+Vytvoriť obrázok: opíš ho a ťukni na Odoslať. Potrebuješ vlastný kľúč ChatGPT alebo Gemini a tá firma ti účtuje každý obrázok. OpenAI môže najprv chcieť overenie tvojho účtu.
+Hľadanie na webe: zapni ho alebo vypni pre tento čet. Funguje pre AI na tvojom vlastnom kľúči a môže stáť niečo navyše.
+Hĺbkový prieskum: dlhšia odpoveď so zdrojmi. Pre AI na tvojom vlastnom kľúči používa hľadanie na webe.
+Premýšľať dlhšie: na ťažké otázky. Odpoveď trvá dlhšie.
+Učiť sa krok za krokom: učí ťa postupne, namiesto toho, aby ti dala hotovú odpoveď.
+Textový editor: otvorí stránku na písanie.
+Štýl písania: normálny, krátky, dlhý, formálny, priateľský alebo jednoduché slová.
+Vytvoriť obrázok, Hĺbkový prieskum, Premýšľať dlhšie a Učiť sa krok za krokom platia pre jednu správu. Štítok nad poľom správy ukazuje, čo je zapnuté. Vypneš to ťuknutím na jeho X.
+
+# Spoločný plán
+## Čo je spoločný plán
+Každý čet má jeden spoločný plán, takže neskončíš s tromi rôznymi. AI navrhujú zmeny. Do plánu sa nič nedostane, kým to neschváliš.
+## Schválenie alebo odmietnutie
+Návrh sa ukáže pod odpoveďou s dvoma tlačidlami, Schváliť a Odmietnuť. Červené číslo na tlačidle Spoločný plán ukazuje, koľko ich na teba čaká.
+## Vlastná úprava plánu
+Otvor Spoločný plán. Ťuknutím na ceruzku riadok upravíš, na kôš ho odstrániš a ťuknutím na Pridať do plánu napíšeš vlastný. Keď bude hotový, skopíruj ho alebo ulož ako Word či PDF.
+
+# Textový editor
+## Písanie dokumentu
+Otvor ponuku, ťukni na Nástroje a potom na Textový editor. Otvorí sa na tabuli. Ťuknutím na X ho odstrániš. Ťuknutím na názov hore dokument premenuješ. Tvoja práca sa pri písaní ukladá sama. Písať môžeš aj bez internetu.
+## Zmena vzhľadu
+Na lište hore nastavíš písmo, veľkosť, tučné písmo, kurzívu, podčiarknutie, nadpisy a zoznamy. Posuň lištu do strany a uvidíš ju celú. Písma sú Arial, Calibri, Georgia, Times New Roman, Verdana a Courier New. Svoje obvyklé písmo nájdeš v Nastaveniach v časti Editor.
+## Vylepšiť môj text
+Ťukni na Vylepšiť môj text. Na telefóne je to čarovný prútik hore. CollabRater navrhne zmeny a pri každej uvedie dôvod. Ťukni na Prijať, Ignorovať alebo Takto píšem ja. Tým posledným sa editor naučí nechať tvoje vlastné slová tak. Je na to potrebná AI. Zvyšok editora funguje bez nej.
+## Text, ktorý môže pôsobiť ako napísaný strojom
+Editor môže upozorniť na text, ktorý môže pôsobiť ako napísaný strojom. Tieto kontroly sa často mýlia, preto ich ber iba ako návrh. V Nastaveniach to môžeš vypnúť.
+## Prenos textu medzi četom a editorom
+Pod ktoroukoľvek odpoveďou ťukni na Do editora. Odpoveď sa stane samostatným dokumentom v časti Hotové práce a tam sa otvorí. V editore otvor ponuku s tromi bodkami a ťukni na Poslať do četu.
+## Uloženie, export a vymazanie
+Tvoje dokumenty zostávajú v aplikácii. Ak chceš kópiu na zdieľanie alebo tlač, otvor ponuku s tromi bodkami a ťukni na Uložiť ako Word alebo Uložiť ako PDF. V tej istej ponuke sú aj Nový dokument a Vymazať.
+
+# Tímy botov
+## Čo je tím
+AI pri Okrúhlom stole môže riadiť vlastných botov. Ty hovoríš s manažérom a jeho boti pracujú za ním. Jeden kľúč poháňa manažéra aj všetkých jeho botov, takže nepotrebuješ účet pre každého zvlášť.
+Boti sa vytvárajú v CollabRateri. Bot je meno, úloha a AI, ktorá ho poháňa. Vytvorení boti sú k dispozícii v každom čete.
+## Zostavenie tímu krok za krokom
+Tento príklad používa ChatGPT, Claude a Gemini. Každá AI s kľúčom funguje rovnako.
+1. Pridaj kľúč ku každej AI a potom všetky tri posaď k Okrúhlemu stolu.
+2. Otvor ponuku a ťukni na ChatGPT. Ťukni na Pokyny a napíš: Vedieš hlavnú prácu. Kontroluj prácu každého bota.
+3. Ťukni na Pridať. Daj botovi meno a úlohu. Vyber, ktorá AI ho poháňa. Voľba Koľko takých ich vytvorí najviac 20 naraz.
+4. CollabRater vyskúša kľúč a povie ti, či môže poháňať botov. Ťukni na Pridať bota.
+5. To isté urob pri Claude. Jeho pokyny môžu znieť: Posudzuj prácu a hľadaj problémy.
+6. Gemini daj pokyny: Kontroluj, čo ostatní prehliadli. Botov nepotrebuje.
+Začni s dvoma botmi na manažéra. Keď to bude dobre fungovať, pridaj ďalších.
+## Zadanie úlohy tímu
+1. Ťukni na Tímová úloha pod poľom správy. Na malom telefóne je v ponuke pod Okrúhlym stolom.
+2. Koordinátor sa opýta: Čo vytvoríme? Napíš odpoveď a odošli ju.
+3. Opýta sa: Čo chceš dosiahnuť? Odpovedz aj na to. Kým neodpovieš na oboje, žiadna úloha sa nerozdá.
+4. Uvidíš zoznam, kto by čo robil a na koho kľúči to beží. Úlohu odstrániš jej X.
+5. Ťukni na Spustiť tím. Skôr sa nič nezačne.
+Koordinátor je AI, ktorá rozdeľuje prácu. Stačí na to bezplatná AI. Vyberieš ju tlačidlom s posuvníkmi vedľa Spoločného plánu.
+## Keď tím pracuje
+S AI môžeš hovoriť ďalej. Malá bodka a slovo vedľa každého bota ukazujú, či čaká, pracuje, je hotový, zastavený, alebo sa mu to nepodarilo. Ťukni na bota a prečítaš si jeho prácu.
+Manažér kontroluje prácu každého bota a slabú vracia. Koľkokrát, to určíš tlačidlom s posuvníkmi vedľa Spoločného plánu.
+Nechaj aplikáciu otvorenú. Telefón môže aplikáciu na pozadí pozastaviť. Ak sa to stane, otvor CollabRater znova a ťukni na Pokračovať v práci.
+## Zastavenie tímu
+Ťukni na štvorcové tlačidlo vedľa poľa správy. Zastaví AI aj všetkých botov. Dokončená práca zostáva. Ťuknutím na Pokračovať v práci ideš ďalej, ťuknutím na Zrušiť to ukončíš.
+## Čo robí filter
+Dve AI sa môžu zhodnúť na niečom nepravdivom. Filter je posledná AI pri tvojom stole, ktorá nie je hlavná. Nerozhoduje nerozhodné výsledky. Hľadá tvrdenia, ktoré sú nepravdivé, vymyslené alebo ničím nepodložené, a hlavná AI ich opraví, skôr než práca postúpi ďalej.
+Potrebuje pri stole aspoň dve AI. Aj tak môže niečo prehliadnuť, preto si over, na čom záleží.
+## Kto platí botov
+Ty, na svojich vlastných kľúčoch. Platíš priamo firme, ktorá AI prevádzkuje, a CollabRater k tomuto účtu nikdy nič nepridáva, nesleduje ho ani ho nevidí. Bot nikdy nebeží bez tvojho kľúča.
+Viac botov znamená väčšiu spotrebu. Skôr než spustíš tím, nastav si limit výdavkov na webe každej firmy s AI. Keď pridáš bota na platenom kľúči, tlačidlo ťa tam zavedie.
+Ak chceš míňať menej, urob manažérom silnú AI a botom daj bezplatný kľúč alebo lacný model. Boti na bezplatnom kľúči zdieľajú jeho limit, takže možno budú musieť čakať.
+## Bezplatné AI na vlastnom počítači
+Ollama je bezplatný program, ktorý spúšťa AI na tvojom vlastnom počítači. Nikto ti za ne nič neúčtuje a to, čo píšeš, zostáva u teba doma.
+1. Nainštaluj si na počítač program Ollama z ollama.com. Počítač potrebuje asi 16 GB pamäte.
+2. V programe Ollama stiahni AI, napríklad gpt-oss:20b.
+3. V nastaveniach programu Ollama povoľ prístup zo svojej siete.
+4. V CollabRateri otvor Nastavenia, potom Kľúče a nájdi Ollama. Napíš adresu svojho počítača, napríklad 192.168.1.20, a ťukni na Vyskúšať a uložiť.
+Telefón a počítač musia byť na rovnakej Wi-Fi. Boti sa tam striedajú, takže sú pomalší.
+
+# Súkromné rozhovory
+## Rozhovor s jednou AI osamote
+Otvor ponuku, ťukni na meno AI a potom na Súkromne. Hlavná obrazovka sa zavrie a otvorí sa obrazovka pre vás dvoch, hore s menom AI v jej farbe. Ťuknutím na Zavrieť súkromný rozhovor sa vrátiš.
+Ostatné AI nikdy nedostanú, čo sa tam povie. AI, s ktorou hovoríš, skupinový rozhovor pozná, kým sedí pri stole. Bezpečnostnú kontrolu robí tá istá AI.
+Čo bolo napísané v skupinovom poli správy, tam na teba počká.
+## Zdieľanie súkromnej správy
+Ťukni pod správou na Zdieľať so stolom. CollabRater sa ťa najprv opýta. Skupina dostane iba túto jedinú správu.
+## Úloha pre jedného bota
+Na súkromnej obrazovke vidíš botov tej AI. Ťukni na dosku s klipom vedľa bota, napíš úlohu a odošli ju. Výsledok sa vráti na súkromnú obrazovku.
+## Keď AI odíde od stola
+Tvoj súkromný rozhovor zostane. Otvor ponuku a nájdeš ho pod Okrúhlym stolom.
+
+# Hotové práce a nástroje
+## Hľadanie, úprava a stiahnutie hotovej práce
+Ťukni na tlačidlo so škatuľou vedľa Spoločného plánu alebo na Hotové práce v ponuke. Je tam zoznam toho, čo tvoje tímy dokončili, a odpovedí otvorených v editore, od najnovších.
+Ťuknutím prácu otvoríš. Môžeš ju hneď upraviť a uloží sa sama. Ak ju chceš stiahnuť, ťukni na šípku vedľa nej a vyber Word, PDF alebo text. Na to žiadnu AI nepotrebuješ.
+## Okná, ktoré sa zatvárajú samy
+Keď tím skončí, jeho práca sa sama otvorí. Po 30 pokojných sekundách sa to okno zase zavrie, aby nezaberalo miesto. Posledných desať sekúnd sa ťa aplikácia pýta.
+Nechať otvorené: zostane, kým ho nezavrieš.
+Zavrieť: zavrie sa hneď.
+Keď neurobíš nič, zavrie sa. Tvoja práca sa vždy uchová a nič neprestane pracovať.
+Dotyk, posúvanie alebo písanie spustí 30 sekúnd odznova. Okno, ktoré otvoríš ty, sa nikdy nezavrie samo. Ak chceš čas zmeniť, otvor Nastavenia a nájdi Správa okien. Môžeš vybrať od 10 sekúnd do 30 minút.
+## Zdroje
+Zdroje sú súbory, ktoré pridáš, a to, čo si majú AI podľa teba pamätať. Na obrazovkách väčších ako 8 palcov sú uvedené pod hotovými prácami. Keď je hotových prác viac ako päť, ustúpia nabok. Na každom zariadení ich všetky nájdeš pod tlačidlom plus.
+## Nástroje
+Nástroje si dávaš na tabuľu, keď ich potrebuješ. Otvor ponuku a ťukni na Nástroje. Ťuknutím nástroj prenesieš na tabuľu a ťuknutím na jeho X ho odstrániš.
+V zozname sú textový editor, mixážny pult, editor zvuku, editor videa a tlačidlá na videohovory cez Google Meet, Microsoft Teams a Zoom.
+## Miešanie zvukov
+Mixážny pult má 3, 5, 7, 11, 17 alebo 19 kanálov. Otvor v kanáli zvuk a nastav, aký je hlasný, ako veľmi je vľavo alebo vpravo a kedy sa začína. Ťuknutím na Prehrať ho budeš počuť a ťuknutím na Uložiť ako WAV si ho necháš. Funguje na telefónoch a tabletoch s Androidom.
+## Skrátenie zvuku alebo videa
+V editore zvuku môžeš orezať oba konce zvuku, zmeniť hlasitosť a pridať postupný nábeh a doznenie. V editore videa môžeš orezať oba konce videa a odstrániť zvuk. Strih sa môže začať o chvíľku skôr, než si si zvolil(a), lebo video sa môže začať iba celým obrázkom. Tvoje vlastné súbory sa nikdy nemenia. Oboje funguje na telefónoch a tabletoch s Androidom.
+## Videohovory: ako fungujú
+CollabRater nemá vlastné videohovory. Jeho tlačidlá otvárajú Google Meet, Microsoft Teams alebo Zoom. Používaš tam svoj vlastný účet a hovor zabezpečuje daná firma podľa svojich podmienok a cien.
+1. Otvor ponuku a ťukni na Nástroje.
+2. Ťukni na Google Meet, Microsoft Teams alebo Zoom. Otvorí sa na tabuli.
+3. Ťukni na Začať nový hovor alebo vlož odkaz z pozvánky a ťukni na Pripojiť sa k hovoru.
+4. Služba sa otvorí vo svojej aplikácii alebo v prehliadači, ak aplikáciu nemáš.
+5. Kedykoľvek sa vráť do CollabRatera. Tvoj rozhovor je tam, kde skončil.
+## Prepojenie s Google Meet
+1. Nainštaluj si aplikáciu Google Meet zo svojho obchodu s aplikáciami alebo použi prehliadač.
+2. Prihlás sa tam svojím účtom Google.
+3. V CollabRateri otvor ponuku, ťukni na Nástroje, potom na Google Meet a potom na Začať nový hovor.
+4. V Google Meet skopíruj odkaz na hovor a pošli ho ostatným.
+Ak sa chceš pripojiť k hovoru niekoho iného, skopíruj odkaz z pozvánky. Začína sa meet.google.com. Vlož ho do CollabRatera a ťukni na Pripojiť sa k hovoru.
+## Prepojenie s Microsoft Teams
+1. Nainštaluj si aplikáciu Microsoft Teams zo svojho obchodu s aplikáciami alebo použi prehliadač.
+2. Prihlás sa tam svojím účtom Microsoft.
+3. V CollabRateri otvor ponuku, ťukni na Nástroje, potom na Microsoft Teams a potom na Začať nový hovor.
+4. V Teams začni schôdzu, skopíruj jej odkaz a pošli ho ostatným.
+Ak sa chceš pripojiť k hovoru niekoho iného, skopíruj odkaz z pozvánky. Obsahuje teams.microsoft.com alebo teams.live.com. Vlož ho do CollabRatera a ťukni na Pripojiť sa k hovoru.
+## Prepojenie so Zoomom
+1. Nainštaluj si aplikáciu Zoom zo svojho obchodu s aplikáciami alebo použi prehliadač.
+2. Prihlás sa tam svojím účtom Zoom.
+3. V CollabRateri otvor ponuku, ťukni na Nástroje, potom na Zoom a potom na Začať nový hovor.
+4. V Zoome skopíruj odkaz na pozvánku a pošli ho ostatným.
+Ak sa chceš pripojiť k hovoru niekoho iného, skopíruj odkaz z pozvánky. Obsahuje zoom.us. Vlož ho do CollabRatera a ťukni na Pripojiť sa k hovoru.
+## Hovorený rozhovor s AI
+Funguje to na telefónoch a tabletoch s Androidom.
+1. Ťukni na mikrofón a zvoľ Rozhovor.
+2. Povedz, čo chceš. Keď prestaneš hovoriť, odošle sa to.
+3. AI odpovedajú nahlas, každá vlastným hlasom. Potom si zase na rade ty.
+Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. Tvoje slová počúva hlasová služba tvojho telefónu.
+## Prepojenie s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubom
+Ťukni na plus vedľa poľa správy a potom na Pripojenia. Nájdeš ich aj v ponuke pod Nástrojmi. Ťukni na jedno a potom na Otvoriť. Otvorí sa v tvojom vlastnom účte. CollabRater sa doň nikdy neprihlasuje.
+Aby si tvoje AI mohli prečítať Dokument Google, Tabuľku Google alebo súbor na GitHube:
+1. Zdieľaj súbor tak, aby ho mohol otvoriť každý, kto má odkaz, a odkaz skopíruj.
+2. V CollabRateri ťukni na Google Docs alebo GitHub, vlož odkaz a ťukni na Pridať do mojej správy.
+3. Napíš otázku a odošli ju.
+AI čítajú iba slová v tom súbore. Nemôžu prezerať tvoj účet ani v ňom nič meniť.
+## Písanie e-mailu
+1. Otvor ponuku, ťukni na Nástroje a potom na E-mail.
+2. Vyplň, pre koho je, predmet a správu.
+3. Ťukni na Moja e-mailová aplikácia, Gmail alebo Outlook. Tam sa otvorí nový e-mail s tvojimi slovami.
+4. Skontroluj ho a odošli odtiaľ.
+Ak chceš poslať hotovú prácu e-mailom, ťukni na šípku sťahovania vedľa nej a potom na Poslať e-mailom. V editore je to v ponuke s tromi bodkami. Dlhá práca sa skopíruje, takže ju do e-mailu vlož. Ak ju chceš poslať ako súbor Word alebo PDF, najprv súbor ulož a potom ho prilož k e-mailu.
+CollabRater sa do tvojho e-mailu nikdy neprihlasuje a nikdy nevidí tvoju schránku. AI nemôžu e-maily čítať ani posielať.
+
+# Práca s kódom
+## Žiadosť o kód
+Povedz, čo potrebuješ, a uveď programovací jazyk. Kód sa ukáže vo vlastnom rámčeku s farbami a tlačidlom Kopírovať.
+## Skontrolovať tento kód
+Pod odpoveďou s kódom ťukni na Skontrolovať tento kód. Kód sa skontroluje a dostaneš zoznam toho, na čo sa pozrieť. Skôr než sa na kód spoľahneš, vždy si ho vyskúšaj.
+
+# Projekty
+## Jedna práca pohromade
+Otvor Projekty a ťukni na Nový projekt. Projekt obsahuje čety, dokumenty a súbory k jednej práci. Súbor pridáš raz a môžeš ho použiť v každom čete toho projektu.
+## Presunutie alebo vymazanie
+Ak chceš presunúť čet, ťukni na tri bodky vedľa neho a potom na Presunúť do projektu. Vymazaním projektu zmiznú jeho súbory, ale jeho čety a dokumenty zostanú.
+
+# Programy a limity
+## Čo ti dáva bezplatný program
+Máš 10 hodín aktívneho času týždenne, na svojich vlastných kľúčoch. Čas sa počíta aj vtedy, keď pre teba pracuje tím botov. Môžeš ho využiť naraz alebo asi 1 hodinu a 26 minút denne. Keď dôjde, čet sa zastaví do pondelka. Zostávajúce správy a čas sú v jednom rámčeku, každé na svojom riadku. Oboje pri používaní ubúda. Vidíš aj reklamy.
+## Keď dôjdu správy alebo čas
+Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo menej a keď zostáva hodina alebo menej. Keď sa jedno z toho vyčerpá, rámček povie ktoré. Správy sa začnú znova na ďalší deň a čas sa začne znova v pondelok. Tých 20 správ sa počíta iba pri obmedzených bezplatných AI. Platený program nemá ani jeden z týchto limitov.
+## Ako sa počíta aktívny čas
+Čas sa počíta, keď četuješ, raz za všetko. Hodina s tridsiatimi botmi je stále jedna hodina. Zastaví sa, keď sa 10 minút nič nedeje. Čítať staré čety a plány môžeš vždy, aj keď hodiny došli.
+## Čo ti dáva platený program
+Platený program nemá časový limit, denný strop 20 správ ani reklamy a pri stole má miesto pre osem AI namiesto troch. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
+## Zrušenie
+Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
+
+# Súkromie a záloha
+## Kde je tvoja práca uložená
+Tvoje čety, súkromné rozhovory, boti, dokumenty a kľúče zostávajú na tomto zariadení, zamknuté. Tvoje správy idú priamo zo zariadenia k firmám, ktorých kľúče k AI si pridal(a). Každá sa riadi vlastnými zásadami ochrany súkromia.
+## Vytvorenie zálohy
+1. Otvor Nastavenia a nájdi Súkromie a údaje.
+2. Ťukni na Zálohovať a zvoľ heslo s 8 alebo viac znakmi.
+3. Ulož súbor na bezpečné miesto, mimo tohto zariadenia.
+Stratené heslo k zálohe sa nedá obnoviť. Tvoje kľúče k AI v zálohe nie sú. Súkromné rozhovory, boti a hotové práce v nej sú.
+## Záloha do vlastného cloudu
+Záloha, ktorá je iba v telefóne, sa stratí spolu s ním. Otvor Nastavenia, nájdi Súkromie a údaje a ťukni na Záloha do môjho cloudu. CollabRater súbor najprv zamkne tvojím heslom. Potom sa telefón opýta, kam ho dať. Zvoľ Google Drive, OneDrive alebo inú aplikáciu úložiska, ktorú máš v telefóne.
+Úložisko prevádzkuje tá firma podľa svojich vlastných podmienok a cien. B² si kópiu nenecháva a súbor otvoriť nemôže. Ak ho chceš vrátiť, ťukni na Obnoviť a vyber súbor na tom istom mieste.
+## Obnovenie zálohy
+Otvor Nastavenia, ťukni na Obnoviť, vyber súbor a zadaj jeho heslo. Nič, čo už na zariadení je, sa neodstráni.
+## Vymazanie četov alebo účtu
+Ak chceš vymazať všetky čety na tomto zariadení, otvor Nastavenia a ťukni na Vymazať všetky čety. Ak chceš vymazať účet, otvor Tvoj účet a ťukni na Vymazať môj účet. Ani jedno sa nedá vrátiť.
+
+# Bezpečnosť
+## Čo nie je dovolené
+CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Správy sa pred odoslaním kontrolujú. Ak sa niektorá zastaví, aplikácia ti povie prečo. Temné alebo násilné príbehy sú dovolené, skutočné návody, ako ublížiť ľuďom, nie.
+## Keď si v nebezpečenstve ty alebo niekto iný
+Zavolaj na miestne číslo tiesňového volania. CollabRater nie je tiesňová služba a nikto nesleduje každý čet.
+## Nahlásenie účtu
+Ak si myslíš, že účet patrí niekomu mladšiemu ako 18 rokov, otvor Nastavenia a ťukni na Nahlásiť účet. Každé nahlásenie posúdi človek.
+## Keď je tvoj účet zablokovaný
+Účet môže byť zablokovaný, ak to vyzerá, že patrí niekomu mladšiemu ako 18 rokov. Ak si dospelý alebo dospelá, ťukni na Odblokovať môj účet, potvrď to e-mailom a zaplať kartou jednorazovo 50 amerických centov. Ak účet zablokoval človek, musí ho znova posúdiť človek.
+
+# Nastavenia
+## Nastav si to po svojom
+V Nastaveniach je jazyk, svetlý alebo tmavý vzhľad, písmo, veľkosť textu, dĺžka odpovedí a jazyk, v ktorom AI odpovedajú. Trvalé pokyny idú do každého četu, takže tam napíš všetko, čo by si inak opakoval(a).
+## Pokročilé nastavenia
+Kreativita robí odpovede opatrnejšie alebo prekvapivejšie. Najdlhšia odpoveď určuje, koľko môže AI napísať naraz. Väčšina ľudí môže oboje nechať tak.
+
+# Riešenie problémov
+## Aplikácia je pomalá alebo sa dlho otvára
+1. Zavri ostatné aplikácie, ktoré nepoužívaš.
+2. Reštartuj zariadenie.
+3. Skontroluj voľné miesto. Takmer plné zariadenie sa spomaľuje.
+4. Nainštaluj najnovšie aktualizácie.
+Pamäťová karta pridá miesto pre súbory, ale nepridá pracovnú pamäť.
+## AI neodpovedá
+Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč.
+## E-mail s kódom neprišiel
+Skontroluj, či je tvoj e-mail napísaný správne, a potom sa pozri do priečinka so spamom. Skôr než požiadaš o nový kód, počkaj minútu. Funguje iba najnovší kód.
+## Môj kľúč nie je prijatý
+Skopíruj znova celý kľúč, bez medzier. Skontroluj, či má tvoj účet v tej firme kredit. Ak to stále nejde, vytvor nový kľúč na jej stránke kľúčov.
+## Mikrofón nefunguje
+Skontroluj, či tvoje zariadenie povoľuje písanie hlasom. Na telefóne funguje aj mikrofón na klávesnici.
+## Nepočuť zvuk
+Zosilni hlasitosť médií. Ak zariadenie nemá žiadne hlasy, pridaj nejaký v nastaveniach prevodu textu na reč.
+## Moje čety zmizli
+Čety zostávajú na zariadení, kde vznikli, a dočasné čety sa nikdy neukladajú. Ak máš zálohu, použi Obnoviť v Nastaveniach.
+
+# Otázky a odpovede
+## Je CollabRater AI?
+Nie. CollabRater je miesto, kde spolupracujú AI od rôznych firiem. Tie firmy AI vytvárajú a prevádzkujú.
+## Je to zadarmo?
+Existuje bezplatný program s limitmi a reklamami. Platený program ruší časový limit, denný strop správ aj reklamy.
+## Potrebujem na začiatok platobnú kartu?
+Nie. Zaregistruješ sa e-mailom a potvrdíš, že máš 18 alebo viac rokov. Spôsob platby potrebuješ iba vtedy, keď si zvolíš platený program. Firmy s AI môžu na platené kľúče chcieť kartu samy.
+## Prečo používať viac než jednu AI?
+Každá AI vie dobre niečo iné a jedna si môže všimnúť to, čo druhá prehliadla. Aj tak sa môžu mýliť všetky, preto si over, na čom záleží.
+## Za čo CollabRater účtuje?
+Za službu: spoločný priestor, kde tvoje AI spolupracujú. Za modely AI neúčtuje.
+## Už platím za Claude alebo Google AI. Môžem to tu použiť?
+Áno, ak tvoj program zahŕňa kredit. Claude Max, Ultra a Team ho zahŕňajú a Google AI Pro a Ultra tiež. Postup nájdeš v časti Tvoje vlastné kľúče.
+## Už platím za ChatGPT. Môžem ho tu použiť?
+Zatiaľ nie. OpenAI umožňuje používať program ChatGPT schváleným aplikáciám, ale CollabRater medzi ne dnes nepatrí. Zatiaľ potrebuješ kľúč a OpenAI jeho používanie účtuje osobitne. Nikdy do CollabRatera nepíš svoje heslo k ChatGPT.
+## Vidíte moje čety?
+Nie. Tvoje čety sú uložené na tvojom zariadení, nie u nás. Tvoje správy idú priamo k firmám, ktorých kľúče k AI si pridal(a). Jedna z tých AI ich najprv skontroluje kvôli bezpečnosti.
+## Vidia firmy s AI moje čety?
+Áno. Každá AI, ktorú používaš, dostane čet, inak by nemohla odpovedať. Každá firma má vlastné zásady ochrany súkromia.
+## Funguje to bez internetu?
+Môžeš otvárať svoje čety a plány a písať v editore. AI internet potrebujú.
+## Môžem to používať na viacerých zariadeniach?
+Áno. Jeden účet a jeden program fungujú na všetkých tvojich zariadeniach. Tvoje čety zostávajú na zariadení, kde vznikli, ak ich neprenesieš zálohou.
+## Prečo mi došli hodiny?
+Bezplatný program má 10 aktívnych hodín týždenne. Znova sa začínajú v pondelok. Platený program časový limit nemá.
+## Prečo AI napísala, že dosiahla limit?
+Tento limit určuje firma tej AI, nie CollabRater. Skús to neskôr, vyber inú AI alebo použi vlastný kľúč.
+## Kto zodpovedá za to, čo vytvorím?
+Ty. Ty rozhoduješ, čo s CollabRaterom vytvoríš a ako to použiješ, zdieľaš alebo predáš. Over si, že je to pravdivé a zákonné a že to nepatrí niekomu inému.
+## Môžu sa AI mýliť?
+Áno. AI môžu znieť isto, a predsa sa mýliť. Používaj Strážcu, otváraj zdroje a na všetko, čo sa týka zdravia, práva alebo peňazí, sa opýtaj odborníka.
+## Môžem to použiť na príbeh s násilím?
+Áno, na vymyslené príbehy. Aké silné môže byť, zvolíš v Nastaveniach v časti Násilie v príbehoch. Každá firma s AI má aj vlastné pravidlá.
+## Môže to používať moje dieťa?
+Nie. CollabRater je pre dospelých od 18 rokov.
+## Aké jazyky vie?
+Aplikácia je v 33 jazykoch: vo všetkých 24 úradných jazykoch Európskej únie a tiež v arabčine, bengálčine, zjednodušenej a tradičnej čínštine, hindčine, japončine, ruštine, turečtine a ukrajinčine. Ak chceš jazyk zmeniť, otvor ponuku, ťukni na Viac, potom na Nastavenia a potom na Jazyk. Na odpovede AI si môžeš vybrať z mnohých ďalších.
+## Ako to zruším?
+V obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca.
+## Ako sa zbavím reklám?
+Platený program je bez reklám.
+## Ako aplikáciu aktualizujem?
+Otvor svoj obchod s aplikáciami, nájdi CollabRater a zvoľ Aktualizovať. Tvoje čety zostanú.
