@@ -26,6 +26,9 @@ class Session extends ChangeNotifier {
   List<SignedInDevice> devices = const [];
   bool storeStillCharging = false;
   ThemeMode theme = ThemeMode.system;
+
+  /// The font of the whole app: empty for the clear one, 'device' for the device's own, or a name from the list.
+  String font = '';
   Locale? locale;
 
   String _deviceId = '';
@@ -43,6 +46,7 @@ class Session extends ChangeNotifier {
     error = null;
     notifyListeners();
     theme = ThemeMode.values.asNameMap()[await store.read('theme')] ?? ThemeMode.system;
+    font = await store.read('font') ?? '';
     final language = await store.read('language');
     locale = language == null ? null : localeFor(language);
     _deviceId = await store.read('device') ?? '';
@@ -224,6 +228,12 @@ class Session extends ChangeNotifier {
     theme = mode;
     notifyListeners();
     store.write('theme', mode.name);
+  }
+
+  void setFont(String name) {
+    font = name;
+    notifyListeners();
+    store.write('font', name);
   }
 
   void setLanguage(String? code) {

@@ -21,7 +21,7 @@ import 'workspace.dart';
 /// Inside the app the brand is black, so nobody takes it for one of the AIs. Indigo is only for the icon and the opening screen.
 const _black = Color(0xFF141414);
 
-ThemeData _theme(Brightness brightness) {
+ThemeData _theme(Brightness brightness, String font) {
   final light = brightness == Brightness.light;
   final scheme = ColorScheme.fromSeed(seedColor: _black, brightness: brightness, dynamicSchemeVariant: DynamicSchemeVariant.monochrome).copyWith(
     primary: light ? _black : const Color(0xFFF2F2F2),
@@ -32,7 +32,7 @@ ThemeData _theme(Brightness brightness) {
   );
   return ThemeData(
     colorScheme: scheme,
-    fontFamily: 'Atkinson Hyperlegible Next',
+    fontFamily: switch (font) { '' => 'Atkinson Hyperlegible Next', 'device' => null, _ => font },
     // The small print is a size larger than usual, so nobody has to squint.
     textTheme: const TextTheme(bodyMedium: TextStyle(fontSize: 15), bodySmall: TextStyle(fontSize: 14), labelSmall: TextStyle(fontSize: 13)),
     // A shade deeper than white, easier on the eyes.
@@ -99,8 +99,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
           navigatorKey: _navigator,
           title: 'CollabRater',
           debugShowCheckedModeBanner: false,
-          theme: _theme(Brightness.light),
-          darkTheme: _theme(Brightness.dark),
+          theme: _theme(Brightness.light, session.font),
+          darkTheme: _theme(Brightness.dark, session.font),
           themeMode: session.theme,
           locale: session.locale,
           supportedLocales: appLocales,
@@ -176,7 +176,12 @@ class _Shell extends StatelessWidget {
       ),
       body: SafeArea(
         child: Column(children: [
-          if (session.practice) _Banner(keys ? t.testCopyKeys : t.testCopy),
+          // With large letters on a small phone, the note scrolls and leaves room for the rest.
+          if (session.practice)
+            ConstrainedBox(
+              constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * .4),
+              child: SingleChildScrollView(child: _Banner(keys ? t.testCopyKeys : t.testCopy)),
+            ),
           Expanded(
             child: Center(
               child: SingleChildScrollView(

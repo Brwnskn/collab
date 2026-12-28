@@ -518,6 +518,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               heading(context, t.look),
               pick(t.language, session.locale == null ? '' : codeOf(session.locale!), {'': t.sameAsDevice, ...appLanguages}, (v) => session.setLanguage(v.isEmpty ? null : v)),
               pick(t.lightDark, session.theme, {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, session.setTheme),
+              pick(t.screenFont, session.font, {'': t.fontClear, 'device': t.sameAsDevice, for (final f in editorFonts) f: f}, session.setFont),
               pick(t.textSize, s.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) => s.textSize = v),
               heading(context, t.privacy),
               Text(t.privacyBody),

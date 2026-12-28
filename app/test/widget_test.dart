@@ -1665,6 +1665,21 @@ void main() {
       });
     }
 
+    testWidgets('the user chooses the font in Settings, and it is kept', (tester) async {
+      final world = await open(tester, signIn: true);
+      String? font() => Theme.of(tester.element(find.byKey(const Key('message')))).textTheme.bodyMedium?.fontFamily;
+      expect(font(), 'Atkinson Hyperlegible Next');
+      await menu(tester);
+      await tap(tester, find.byKey(const Key('settings')));
+      final choice = find.ancestor(of: find.text('Clear and easy to read'), matching: find.byType(DropdownButtonFormField<String>));
+      await tap(tester, choice);
+      await tap(tester, find.text('Verdana').last);
+      expect(font(), 'Verdana');
+      expect(await world.store.read('font'), 'Verdana');
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
     testWidgets('a team job from the first question to finished work, on a phone', (tester) async {
       final world = await open(tester, size: const Size(411, 890), signIn: true);
       world.w.settings.watchdog = false;

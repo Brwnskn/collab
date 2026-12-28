@@ -29,8 +29,8 @@ END
 # The build asks for more memory than GitHub's machine has.
 sed -i 's/-Xmx[0-9]*[GgMm]/-Xmx3G/; s/MaxMetaspaceSize=[0-9]*[GgMm]/MaxMetaspaceSize=1G/' android/gradle.properties
 # Phones do not come with these fonts, so open look-alikes go into the Android copy.
+# pubspec.yaml ends with its own list of fonts, and these go on that list.
 {
-  echo "  fonts:"
   while IFS='|' read -r family file; do
     printf '    - family: %s\n      fonts:\n' "$family"
     printf '        - asset: %s/fonts/%s.ttf\n' "$own" "$file"

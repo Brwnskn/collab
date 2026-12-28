@@ -125,7 +125,7 @@ const helpWords = <String, List<Section>>{
       (title: "Wenn dein Konto gesperrt ist", text: "Ein Konto kann gesperrt werden, wenn es jemandem unter 18 zu gehören scheint. Wenn du erwachsen bist, tippe auf „Mein Konto entsperren“, bestätige per E-Mail und bezahle einmalig 50 Cent mit einer Karte. Hat ein Mensch das Konto gesperrt, muss auch ein Mensch es noch einmal ansehen."),
     ]),
     (title: "Einstellungen", topics: [
-      (title: "An dich anpassen", text: "In den Einstellungen findest du die Sprache, die helle oder dunkle Ansicht, die Textgröße, die Länge der Antworten und die Sprache, in der die KIs antworten. Dauerhafte Anweisungen gehen an jeden Chat. Schreib dort hin, was du sonst immer wiederholst."),
+      (title: "An dich anpassen", text: "In den Einstellungen findest du die Sprache, die helle oder dunkle Ansicht, die Schriftart, die Textgröße, die Länge der Antworten und die Sprache, in der die KIs antworten. Dauerhafte Anweisungen gehen an jeden Chat. Schreib dort hin, was du sonst immer wiederholst."),
       (title: "Erweiterte Einstellungen", text: "„Kreativität“ macht Antworten vorsichtiger oder überraschender. „Längste Antwort“ legt fest, wie viel eine KI auf einmal schreiben darf. Die meisten können beides lassen, wie es ist."),
     ]),
     (title: "Probleme lösen", topics: [
@@ -283,7 +283,7 @@ const helpWords = <String, List<Section>>{
       (title: "If your account is blocked", text: "An account may be blocked if it seems to belong to someone under 18. If you are an adult, tap Unblock my account, confirm by email, and pay a one-time 50-cent card charge. If a person blocked the account, a person has to look at it again."),
     ]),
     (title: "Settings", topics: [
-      (title: "Make it yours", text: "Settings has the language, light or dark, the text size, how long answers are, and the language the AIs answer in. Standing instructions go to every chat, so write there anything you would otherwise repeat."),
+      (title: "Make it yours", text: "Settings has the language, light or dark, the font, the text size, how long answers are, and the language the AIs answer in. Standing instructions go to every chat, so write there anything you would otherwise repeat."),
       (title: "Advanced settings", text: "Creativity makes answers more careful or more surprising. Longest reply sets how much an AI may write at once. Most people can leave both alone."),
     ]),
     (title: "Fixing problems", topics: [

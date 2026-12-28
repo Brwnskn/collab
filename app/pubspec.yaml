@@ -43,7 +43,7 @@ flutter:
     - assets/faces/
   generate: true
   # Drawn to be easy to read. Letters it does not have, such as Chinese, come from the device.
-  # Keep this last: tools/open_fonts.py adds to it.
+  # Keep this last: tools/open_fonts.py and tools/make_android.sh add to it.
   fonts:
     - family: Atkinson Hyperlegible Next
       fonts:

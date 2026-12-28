@@ -350,7 +350,7 @@ An account may be blocked if it seems to belong to someone under 18. If you are 
 
 # Settings
 ## Make it yours
-Settings has the language, light or dark, the text size, how long answers are, and the language the AIs answer in. Standing instructions go to every chat, so write there anything you would otherwise repeat.
+Settings has the language, light or dark, the font, the text size, how long answers are, and the language the AIs answer in. Standing instructions go to every chat, so write there anything you would otherwise repeat.
 ! Settings at a glance: The Settings page with five labels: account and plans, chat, voice, look, and privacy.
 ## Advanced settings
 Creativity makes answers more careful or more surprising. Longest reply sets how much an AI may write at once. Most people can leave both alone.

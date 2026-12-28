@@ -495,3 +495,5 @@ toNewest|Go to the newest message|Zur neuesten Nachricht
 askAgain|Change and ask again|Ändern und neu fragen
 talk|Talk|Sprechen
 talkEnd|End the talk|Gespräch beenden
+screenFont|Font|Schriftart
+fontClear|Clear and easy to read|Klar und gut lesbar

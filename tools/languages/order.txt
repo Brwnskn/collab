@@ -560,3 +560,5 @@ toNewest
 askAgain
 talk
 talkEnd
+screenFont
+fontClear

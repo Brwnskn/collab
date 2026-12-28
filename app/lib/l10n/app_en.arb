@@ -963,5 +963,7 @@
   "toNewest": "Go to the newest message",
   "askAgain": "Change and ask again",
   "talk": "Talk",
-  "talkEnd": "End the talk"
+  "talkEnd": "End the talk",
+  "screenFont": "Font",
+  "fontClear": "Clear and easy to read"
 }

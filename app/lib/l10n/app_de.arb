@@ -550,5 +550,7 @@
   "toNewest": "Zur neuesten Nachricht",
   "askAgain": "Ändern und neu fragen",
   "talk": "Sprechen",
-  "talkEnd": "Gespräch beenden"
+  "talkEnd": "Gespräch beenden",
+  "screenFont": "Schriftart",
+  "fontClear": "Klar und gut lesbar"
 }
