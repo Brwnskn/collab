@@ -572,6 +572,19 @@
 580|Wklej swój kod
 581|Ten kod nie jest dla tego urządzenia albo wygasł.
 582|Otwórz CollabRater
+583|Nie wszystkie AI są takie same
+584|Każde ma swoje mocne strony, więc przed wyborem sprawdź, do czego się nadaje.
+585|prawo
+586|medycyna
+587|Przykład: {what}
+588|rozwiązanie trudnego zadania z matematyki krok po kroku
+589|zbudowanie aplikacji we Flutterze albo poprawienie długiego raportu
+590|wyjaśnienie tematu z matematyki lub nauk ścisłych
+591|znalezienie dzisiejszych wiadomości ze źródłami
+592|naprawienie małego fragmentu kodu
+593|przetłumaczenie listu
+594|pisanie po tajsku, indonezyjsku lub wietnamsku
+595|W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

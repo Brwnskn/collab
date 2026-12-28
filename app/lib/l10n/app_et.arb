@@ -563,5 +563,18 @@
   "testerBody": "See koopia avaneb ainult seadmes, mille Carl on heaks kiitnud. Saada talle see number ja ta saadab sulle koodi.",
   "testerPaste": "Kleebi oma kood",
   "testerWrong": "See kood ei ole selle seadme jaoks või on aegunud.",
-  "testerOpen": "Ava CollabRater"
+  "testerOpen": "Ava CollabRater",
+  "aisDiffer": "Kõik TI-d ei ole ühesugused",
+  "aisDifferBody": "Igaühel on oma tugevused, nii et vaata enne valimist, milleks see hea on.",
+  "goodLaw": "õigus",
+  "goodMedicine": "meditsiin",
+  "example": "Näide: {what}",
+  "exChatgpt": "raske matemaatikaülesande lahendamine samm-sammult",
+  "exClaude": "rakenduse loomine Flutteris või pika aruande toimetamine",
+  "exGemini": "matemaatika- või loodusteaduse teema selgitamine",
+  "exPerplexity": "tänaste uudiste leidmine koos allikatega",
+  "exGptOss": "väikese koodijupi parandamine",
+  "exMistral": "kirja tõlkimine",
+  "exSea": "kirjutamine tai, indoneesia või vietnami keeles",
+  "aisCare": "Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt."
 }

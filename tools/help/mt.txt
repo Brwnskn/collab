@@ -80,6 +80,17 @@ Iftaħ il-menu, agħfas fuq isem l-IA, agħfas Ibdel u agħżel IA oħra. Il-ġd
 L-IA l-ġdida tirċievi l-konversazzjoni tal-grupp ta’ qabel, kemm tista’ tieħu minnha. Jekk il-konversazzjoni tkun twila wisq, linja tgħidlek li rċeviet biss l-aħħar parti. Il-konversazzjoni kollha dejjem tibqa’ fuq l-apparat tiegħek. L-IA l-ġdida tkun taf l-ismijiet tal-fajls li żidt qabel, iżda mhux x’fihom. Biex tibgħat wieħed, agħfas il-buttuna plus, imbagħad Sorsi. B’IA mħallsa, li tibgħat il-konversazzjoni ta’ qabel jista’ jżid l-ispiża tiegħek.
 
 # It-tim tal-IA tiegħek
+## Mhux l-IA kollha huma l-istess
+Kull waħda għandha l-punti b’saħħithom tagħha, mela ara għalxiex hi tajba qabel tagħżel.
+ChatGPT: użu ġenerali, matematika, programmar, liġi, mediċina. Eżempju: issolvi problema diffiċli tal-matematika pass pass.
+Claude: kitba, programmar, matematika, liġi, mediċina. Eżempju: ibni app bi Flutter, jew irranġa rapport twil.
+Gemini: użu ġenerali, matematika, liġi, mediċina. Eżempju: spjega suġġett tal-matematika jew tax-xjenza.
+Perplexity: riċerka. Eżempju: sib l-aħbarijiet tal-lum, bis-sorsi.
+GPT-OSS 20B: użu ġenerali, programmar, matematika. Eżempju: sewwi biċċa żgħira ta’ kodiċi.
+Mistral Small: kitba, lingwi. Eżempju: ittraduċi ittra.
+SEA-LION v4: lingwi, użu ġenerali. Eżempju: ikteb bit-Tajlandiż, bl-Indoneżjan jew bil-Vjetnamiż.
+Dawn huma punti b’saħħithom ġenerali, mhux wegħdiet. Kull IA tista’ tiżbalja, mela ċċekkja dak li hu importanti.
+Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.
 ## IA b’ċavetta b’xejn
 Kull IA teħtieġ ċavetta, u xi kumpaniji jagħtu waħda b’xejn. Fl-Istati Uniti tista’ tikseb ċwievet b’xejn għal Gemini, GPT-OSS 20B u Mistral Small. Fl-Ewropa, ir-Renju Unit u l-Iżvizzera huma GPT-OSS 20B u Mistral Small. Fix-Xlokk tal-Asja hemm ukoll SEA-LION.
 Iċ-ċwievet b’xejn għandhom limiti li tistabbilixxi l-kumpanija. Meta waħda tispiċċa, stenna jew uża IA oħra.

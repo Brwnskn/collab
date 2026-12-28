@@ -80,6 +80,17 @@ Avaa valikko, napauta tekoälyn nimeä, napauta Vaihda ja valitse toinen tekoäl
 Uusi tekoäly saa aiemman ryhmäkeskustelun niin suurelta osin kuin se pystyy ottamaan vastaan. Jos keskustelu on liian pitkä, yksi rivi kertoo, että se sai vain viimeisimmän osan. Koko keskustelu pysyy aina laitteellasi. Uusi tekoäly saa tietää aiemmin lisäämiesi tiedostojen nimet mutta ei niiden sisältöä. Lähetä tiedosto napauttamalla pluspainiketta ja sitten Lähteet. Maksullisella tekoälyllä aiemman keskustelun lähettäminen voi lisätä kustannuksiasi.
 
 # Tekoälytiimisi
+## Kaikki tekoälyt eivät ole samanlaisia
+Jokaisella on omat vahvuutensa, joten katso ennen valintaa, mihin se sopii.
+ChatGPT: yleiskäyttö, matematiikka, ohjelmointi, laki, lääketiede. Esimerkki: vaikean matematiikan tehtävän ratkaiseminen vaihe vaiheelta.
+Claude: kirjoittaminen, ohjelmointi, matematiikka, laki, lääketiede. Esimerkki: sovelluksen tekeminen Flutterilla tai pitkän raportin muokkaaminen.
+Gemini: yleiskäyttö, matematiikka, laki, lääketiede. Esimerkki: matematiikan tai luonnontieteen aiheen selittäminen.
+Perplexity: tiedonhaku. Esimerkki: päivän uutisten etsiminen lähteineen.
+GPT-OSS 20B: yleiskäyttö, ohjelmointi, matematiikka. Esimerkki: pienen koodinpätkän korjaaminen.
+Mistral Small: kirjoittaminen, kielet. Esimerkki: kirjeen kääntäminen.
+SEA-LION v4: kielet, yleiskäyttö. Esimerkki: kirjoittaminen thaiksi, indonesiaksi tai vietnamiksi.
+Nämä ovat yleisiä vahvuuksia, eivät lupauksia. Mikä tahansa tekoäly voi erehtyä, joten tarkista tärkeät asiat.
+Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
 ## Tekoälyt, joihin saa ilmaisen avaimen
 Jokainen tekoäly tarvitsee avaimen, ja jotkin yritykset antavat sen ilmaiseksi. Yhdysvalloissa saat ilmaisen avaimen tekoälyihin Gemini, GPT-OSS 20B ja Mistral Small. Euroopassa, Isossa-Britanniassa ja Sveitsissä ne ovat GPT-OSS 20B ja Mistral Small. Kaakkois-Aasiassa on tarjolla myös SEA-LION.
 Ilmaisilla avaimilla on yrityksen asettamat rajat. Kun raja tulee täyteen, odota tai käytä toista tekoälyä.

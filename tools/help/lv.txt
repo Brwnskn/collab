@@ -80,6 +80,17 @@ Atver izvēlni, pieskaries MI vārdam, pieskaries Aizstāt un izvēlies citu MI.
 Jaunais MI saņem iepriekšējo grupas sarunu, cik vien spēj uzņemt. Ja saruna ir pārāk gara, viena rinda tev pasaka, ka tas saņēma tikai pēdējo daļu. Visa saruna vienmēr paliek tavā ierīcē. Jaunais MI uzzina iepriekš pievienoto failu nosaukumus, bet ne to, kas tajos ir. Lai kādu nosūtītu, pieskaries pluszīmes pogai un tad Avoti. Maksas MI gadījumā iepriekšējās sarunas nosūtīšana var palielināt tavas izmaksas.
 
 # Tava MI komanda
+## Ne visi MI ir vienādi
+Katram ir savas stiprās puses, tāpēc pirms izvēles apskati, kam tas ir piemērots.
+ChatGPT: vispārējai lietošanai, matemātikai, programmēšanai, tiesības, medicīna. Piemērs: soli pa solim atrisināt grūtu matemātikas uzdevumu.
+Claude: rakstīšanai, programmēšanai, matemātikai, tiesības, medicīna. Piemērs: izveidot lietotni ar Flutter vai rediģēt garu pārskatu.
+Gemini: vispārējai lietošanai, matemātikai, tiesības, medicīna. Piemērs: izskaidrot matemātikas vai dabaszinātņu tēmu.
+Perplexity: izpētei. Piemērs: atrast šodienas ziņas ar avotiem.
+GPT-OSS 20B: vispārējai lietošanai, programmēšanai, matemātikai. Piemērs: izlabot nelielu koda gabalu.
+Mistral Small: rakstīšanai, valodām. Piemērs: iztulkot vēstuli.
+SEA-LION v4: valodām, vispārējai lietošanai. Piemērs: rakstīt taju, indonēziešu vai vjetnamiešu valodā.
+Tās ir vispārīgas stiprās puses, nevis solījumi. Jebkurš MI var kļūdīties, tāpēc pārbaudi svarīgo.
+Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.
 ## MI ar bezmaksas atslēgu
 Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. Amerikas Savienotajās Valstīs vari saņemt bezmaksas atslēgas Gemini, GPT-OSS 20B un Mistral Small. Eiropā, Apvienotajā Karalistē un Šveicē tie ir GPT-OSS 20B un Mistral Small. Dienvidaustrumāzijā ir arī SEA-LION.
 Bezmaksas atslēgām ir ierobežojumi, ko nosaka uzņēmums. Kad viena ir izsmelta, pagaidi vai izmanto citu MI.

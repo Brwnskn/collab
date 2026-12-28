@@ -572,6 +572,19 @@
 580|Lipește codul tău
 581|Codul nu este pentru acest dispozitiv sau a expirat.
 582|Deschide CollabRater
+583|Nu toate IA-urile sunt la fel
+584|Fiecare are punctele sale forte, așa că uită-te la ce este bun înainte să alegi.
+585|drept
+586|medicină
+587|Exemplu: {what}
+588|rezolvarea pas cu pas a unei probleme grele de matematică
+589|crearea unei aplicații în Flutter sau corectarea unui raport lung
+590|explicarea unei teme de matematică sau de științe
+591|găsirea știrilor de azi, cu surse
+592|repararea unei bucăți mici de cod
+593|traducerea unei scrisori
+594|scrierea în thailandeză, indoneziană sau vietnameză
+595|În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

@@ -572,6 +572,19 @@
 580|Kleebi oma kood
 581|See kood ei ole selle seadme jaoks või on aegunud.
 582|Ava CollabRater
+583|Kõik TI-d ei ole ühesugused
+584|Igaühel on oma tugevused, nii et vaata enne valimist, milleks see hea on.
+585|õigus
+586|meditsiin
+587|Näide: {what}
+588|raske matemaatikaülesande lahendamine samm-sammult
+589|rakenduse loomine Flutteris või pika aruande toimetamine
+590|matemaatika- või loodusteaduse teema selgitamine
+591|tänaste uudiste leidmine koos allikatega
+592|väikese koodijupi parandamine
+593|kirja tõlkimine
+594|kirjutamine tai, indoneesia või vietnami keeles
+595|Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

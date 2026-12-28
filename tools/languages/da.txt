@@ -572,6 +572,19 @@
 580|Indsæt din kode
 581|Koden er ikke til denne enhed, eller den er udløbet.
 582|Åbn CollabRater
+583|AI’er er ikke ens
+584|Hver har sine egne styrker, så se, hvad den er god til, før du vælger.
+585|jura
+586|medicin
+587|Eksempel: {what}
+588|løse en svær matematikopgave trin for trin
+589|bygge en app i Flutter eller rette en lang rapport
+590|forklare et emne i matematik eller naturvidenskab
+591|finde dagens nyheder med kilder
+592|rette et lille stykke kode
+593|oversætte et brev
+594|skrive på thai, indonesisk eller vietnamesisk
+595|Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

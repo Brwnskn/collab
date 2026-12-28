@@ -572,6 +572,19 @@
 580|Įklijuok savo kodą
 581|Šis kodas skirtas ne šiam įrenginiui arba jo galiojimas baigėsi.
 582|Atidaryti CollabRater
+583|Ne visi DI yra vienodi
+584|Kiekvienas turi savo stipriųjų pusių, todėl prieš rinkdamasis pažiūrėk, kam jis tinka.
+585|teisė
+586|medicina
+587|Pavyzdys: {what}
+588|žingsnis po žingsnio išspręsti sunkų matematikos uždavinį
+589|sukurti programėlę su „Flutter“ arba pataisyti ilgą ataskaitą
+590|paaiškinti matematikos ar gamtos mokslų temą
+591|rasti šiandienos naujienas su šaltiniais
+592|pataisyti nedidelę kodo dalį
+593|išversti laišką
+594|rašyti tajų, indoneziečių ar vietnamiečių kalba
+595|Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

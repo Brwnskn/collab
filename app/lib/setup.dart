@@ -155,6 +155,9 @@ class _SetupPageState extends State<SetupPage> {
 
   List<Widget> _keys(T t) => [
         Text(t.setupKeysBody),
+        Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
+        Text(t.aisDifferBody),
+        Text(t.aisCare, style: soft(context)),
         heading(context, t.freeKeys),
         for (final a in w.freeKey) _key(t, a, free: true),
         heading(context, t.paidKeys),
@@ -169,6 +172,7 @@ class _SetupPageState extends State<SetupPage> {
         padding: const EdgeInsets.all(14),
         child: Gap(space: 6, [
           Text(a.name, style: const TextStyle(fontWeight: FontWeight.bold)),
+          Text(strengths(t, a)),
           Text(keyNote(t, a, free: free), style: soft(context)),
           Align(
             alignment: AlignmentDirectional.centerStart,

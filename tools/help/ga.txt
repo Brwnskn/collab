@@ -80,6 +80,17 @@ Oscail an roghchlár, tapáil ainm na IS, tapáil Athraigh amach agus roghnaigh 
 Faigheann an IS nua an comhrá grúpa roimhe seo, an méid de is féidir léi a ghlacadh. Má tá an comhrá rófhada, insíonn líne duit nach bhfuair sí ach an chuid is déanaí. Fanann an comhrá ar fad ar do ghléas i gcónaí. Insítear don IS nua ainmneacha na gcomhad a chuir tú leis roimhe seo, ach ní insítear cad atá iontu. Chun ceann a sheoladh, tapáil an cnaipe móide, ansin Foinsí. Le IS íoctha, féadfaidh seoladh an chomhrá roimhe seo cur le do chostas.
 
 # D’fhoireann IS
+## Níl gach IS mar an gcéanna
+Tá a láidreachtaí féin ag gach ceann, mar sin féach cad chuige a bhfuil sí go maith sula roghnaíonn tú.
+ChatGPT: úsáid ghinearálta, matamaitic, códú, dlí, leigheas. Sampla: fadhb dheacair mhata a réiteach céim ar chéim.
+Claude: scríbhneoireacht, códú, matamaitic, dlí, leigheas. Sampla: aip a thógáil in Flutter, nó tuarascáil fhada a chur in eagar.
+Gemini: úsáid ghinearálta, matamaitic, dlí, leigheas. Sampla: ábhar mata nó eolaíochta a mhíniú.
+Perplexity: taighde. Sampla: nuacht an lae inniu a aimsiú, le foinsí.
+GPT-OSS 20B: úsáid ghinearálta, códú, matamaitic. Sampla: píosa beag cóid a dheisiú.
+Mistral Small: scríbhneoireacht, teangacha. Sampla: litir a aistriú.
+SEA-LION v4: teangacha, úsáid ghinearálta. Sampla: scríobh sa Téalainnis, san Indinéisis nó sa Vítneaimis.
+Láidreachtaí ginearálta iad seo, ní gealltanais. Is féidir le haon IS a bheith mícheart, mar sin seiceáil a bhfuil tábhachtach.
+I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.
 ## IS a bhfuil eochair saor in aisce acu
 Teastaíonn eochair ó gach IS, agus tugann roinnt comhlachtaí ceann saor in aisce. I Stáit Aontaithe Mheiriceá is féidir leat eochracha saor in aisce a fháil do Gemini, GPT-OSS 20B agus Mistral Small. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis is iad GPT-OSS 20B agus Mistral Small atá ann. In Oirdheisceart na hÁise tá SEA-LION ann freisin.
 Tá teorainneacha ag eochracha saor in aisce, agus is é an comhlacht a shocraíonn iad. Nuair a ritheann ceann amach, fan nó úsáid IS eile.

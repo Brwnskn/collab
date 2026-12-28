@@ -563,5 +563,18 @@
   "testerBody": "Denne kopi åbner kun på en enhed, som Carl har godkendt. Send ham dette nummer, så sender han dig en kode.",
   "testerPaste": "Indsæt din kode",
   "testerWrong": "Koden er ikke til denne enhed, eller den er udløbet.",
-  "testerOpen": "Åbn CollabRater"
+  "testerOpen": "Åbn CollabRater",
+  "aisDiffer": "AI’er er ikke ens",
+  "aisDifferBody": "Hver har sine egne styrker, så se, hvad den er god til, før du vælger.",
+  "goodLaw": "jura",
+  "goodMedicine": "medicin",
+  "example": "Eksempel: {what}",
+  "exChatgpt": "løse en svær matematikopgave trin for trin",
+  "exClaude": "bygge en app i Flutter eller rette en lang rapport",
+  "exGemini": "forklare et emne i matematik eller naturvidenskab",
+  "exPerplexity": "finde dagens nyheder med kilder",
+  "exGptOss": "rette et lille stykke kode",
+  "exMistral": "oversætte et brev",
+  "exSea": "skrive på thai, indonesisk eller vietnamesisk",
+  "aisCare": "Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge."
 }

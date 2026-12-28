@@ -572,6 +572,19 @@
 580|Vlož svůj kód
 581|Tento kód není pro toto zařízení, nebo už vypršel.
 582|Otevřít CollabRater
+583|Ne všechny AI jsou stejné
+584|Každá má své silné stránky, proto se před výběrem podívej, na co se hodí.
+585|právo
+586|medicína
+587|Příklad: {what}
+588|vyřešit těžkou matematickou úlohu krok za krokem
+589|vytvořit aplikaci ve Flutteru nebo upravit dlouhou zprávu
+590|vysvětlit téma z matematiky nebo přírodních věd
+591|najít dnešní zprávy i se zdroji
+592|opravit malý kousek kódu
+593|přeložit dopis
+594|psát thajsky, indonésky nebo vietnamsky
+595|V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

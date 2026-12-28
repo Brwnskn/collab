@@ -80,6 +80,17 @@ Abre o menu, toca no nome da IA, toca em Substituir e escolhe outra IA. A nova f
 A nova IA recebe a conversa anterior do grupo, até onde conseguir. Se a conversa for demasiado longa, uma linha diz-te que ela só recebeu a parte mais recente. A conversa completa fica sempre no teu dispositivo. A nova IA fica a saber os nomes dos ficheiros que adicionaste antes, mas não o que contêm. Para enviares um, toca no botão mais e depois em Fontes. Com uma IA paga, enviar a conversa anterior pode aumentar o teu custo.
 
 # A tua equipa de IA
+## As IA não são todas iguais
+Cada uma tem os seus pontos fortes, por isso vê para que serve melhor antes de escolheres.
+ChatGPT: uso geral, matemática, programação, direito, medicina. Exemplo: resolver um problema difícil de matemática passo a passo.
+Claude: escrita, programação, matemática, direito, medicina. Exemplo: criar uma aplicação em Flutter ou rever um relatório longo.
+Gemini: uso geral, matemática, direito, medicina. Exemplo: explicar um tema de matemática ou de ciências.
+Perplexity: pesquisa. Exemplo: encontrar as notícias de hoje, com fontes.
+GPT-OSS 20B: uso geral, programação, matemática. Exemplo: corrigir um pequeno pedaço de código.
+Mistral Small: escrita, línguas. Exemplo: traduzir uma carta.
+SEA-LION v4: línguas, uso geral. Exemplo: escrever em tailandês, indonésio ou vietnamita.
+São pontos fortes gerais, não promessas. Qualquer IA pode errar, por isso confirma o que é importante.
+Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico.
 ## IA com chave grátis
 Cada IA precisa de uma chave, e algumas empresas dão-na de graça. Nos Estados Unidos podes obter chaves grátis para Gemini, GPT-OSS 20B e Mistral Small. Na Europa, no Reino Unido e na Suíça são GPT-OSS 20B e Mistral Small. No Sudeste Asiático há também o SEA-LION.
 As chaves grátis têm limites definidos pela empresa. Quando uma se esgotar, espera ou usa outra IA.

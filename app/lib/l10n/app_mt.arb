@@ -563,5 +563,18 @@
   "testerBody": "Din il-kopja tinfetaħ biss fuq apparat li approva Carl. Ibgħatlu dan in-numru, u jibgħatlek kodiċi.",
   "testerPaste": "Waħħal il-kodiċi tiegħek",
   "testerWrong": "Dak il-kodiċi mhux għal dan l-apparat, jew intemm.",
-  "testerOpen": "Iftaħ CollabRater"
+  "testerOpen": "Iftaħ CollabRater",
+  "aisDiffer": "Mhux l-IA kollha huma l-istess",
+  "aisDifferBody": "Kull waħda għandha l-punti b’saħħithom tagħha, mela ara għalxiex hi tajba qabel tagħżel.",
+  "goodLaw": "liġi",
+  "goodMedicine": "mediċina",
+  "example": "Eżempju: {what}",
+  "exChatgpt": "issolvi problema diffiċli tal-matematika pass pass",
+  "exClaude": "ibni app bi Flutter, jew irranġa rapport twil",
+  "exGemini": "spjega suġġett tal-matematika jew tax-xjenza",
+  "exPerplexity": "sib l-aħbarijiet tal-lum, bis-sorsi",
+  "exGptOss": "sewwi biċċa żgħira ta’ kodiċi",
+  "exMistral": "ittraduċi ittra",
+  "exSea": "ikteb bit-Tajlandiż, bl-Indoneżjan jew bil-Vjetnamiż",
+  "aisCare": "Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib."
 }

@@ -572,6 +572,19 @@
 580|Illeszd be a kódodat
 581|Ez a kód nem ehhez az eszközhöz tartozik, vagy lejárt.
 582|CollabRater megnyitása
+583|Nem minden MI egyforma
+584|Mindegyiknek megvan a maga erőssége, ezért választás előtt nézd meg, miben jó.
+585|jog
+586|orvostudomány
+587|Példa: {what}
+588|egy nehéz matekfeladat megoldása lépésről lépésre
+589|alkalmazás készítése Flutterben vagy egy hosszú jelentés szerkesztése
+590|egy matematikai vagy természettudományos téma elmagyarázása
+591|a mai hírek megkeresése forrásokkal
+592|egy kis kódrészlet kijavítása
+593|egy levél lefordítása
+594|írás thai, indonéz vagy vietnámi nyelven
+595|Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

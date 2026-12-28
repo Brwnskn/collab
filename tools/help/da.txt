@@ -80,6 +80,17 @@ Under dem er AI’ens botter samt Gør til ledende, Udskift og Farve.
 Den nye AI får den tidligere gruppesamtale, så meget den kan rumme. Er samtalen for lang, står der en linje om, at den kun fik den nyeste del. Hele samtalen bliver altid på din enhed. Den nye AI får navnene på de filer, du tilføjede tidligere, men ikke deres indhold. Vil du sende en, så tryk på plusknappen og derefter på Kilder. Med en betalt AI kan det øge din udgift at sende den tidligere samtale.
 
 # Dit AI-hold
+## AI’er er ikke ens
+Hver har sine egne styrker, så se, hvad den er god til, før du vælger.
+ChatGPT: almindelig brug, matematik, programmering, jura, medicin. Eksempel: løse en svær matematikopgave trin for trin.
+Claude: skrivning, programmering, matematik, jura, medicin. Eksempel: bygge en app i Flutter eller rette en lang rapport.
+Gemini: almindelig brug, matematik, jura, medicin. Eksempel: forklare et emne i matematik eller naturvidenskab.
+Perplexity: research. Eksempel: finde dagens nyheder med kilder.
+GPT-OSS 20B: almindelig brug, programmering, matematik. Eksempel: rette et lille stykke kode.
+Mistral Small: skrivning, sprog. Eksempel: oversætte et brev.
+SEA-LION v4: sprog, almindelig brug. Eksempel: skrive på thai, indonesisk eller vietnamesisk.
+Det er generelle styrker, ikke løfter. Enhver AI kan tage fejl, så tjek det, der betyder noget.
+Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 ## AI’er med en gratis nøgle
 Hver AI skal bruge en nøgle, og nogle firmaer giver en gratis. I USA kan du få gratis nøgler til Gemini, GPT-OSS 20B og Mistral Small. I Europa, Storbritannien og Schweiz er det GPT-OSS 20B og Mistral Small. I Sydøstasien er der også SEA-LION.
 Gratis nøgler har grænser, som firmaet sætter. Når en er brugt op, så vent, eller brug en anden AI.

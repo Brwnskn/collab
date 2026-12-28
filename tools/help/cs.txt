@@ -80,6 +80,17 @@ Otevři nabídku, klepni na jméno AI, klepni na Vyměnit a vyber jinou AI. Nov�
 Nová AI dostane dřívější skupinový rozhovor, kolik toho pobere. Pokud je příliš dlouhý, jeden řádek ti řekne, že dostala jen nejnovější část. Celý rozhovor vždy zůstává na tvém zařízení. Nová AI se dozví názvy souborů, které byly přidány dřív, ale ne jejich obsah. Chceš-li některý poslat, klepni na tlačítko plus a pak na Zdroje. U placené AI může odeslání dřívějšího rozhovoru zvýšit tvoje náklady.
 
 # Tvůj tým AI
+## Ne všechny AI jsou stejné
+Každá má své silné stránky, proto se před výběrem podívej, na co se hodí.
+ChatGPT: obecné použití, matematika, programování, právo, medicína. Příklad: vyřešit těžkou matematickou úlohu krok za krokem.
+Claude: psaní, programování, matematika, právo, medicína. Příklad: vytvořit aplikaci ve Flutteru nebo upravit dlouhou zprávu.
+Gemini: obecné použití, matematika, právo, medicína. Příklad: vysvětlit téma z matematiky nebo přírodních věd.
+Perplexity: rešerše. Příklad: najít dnešní zprávy i se zdroji.
+GPT-OSS 20B: obecné použití, programování, matematika. Příklad: opravit malý kousek kódu.
+Mistral Small: psaní, jazyky. Příklad: přeložit dopis.
+SEA-LION v4: jazyky, obecné použití. Příklad: psát thajsky, indonésky nebo vietnamsky.
+Jsou to obecné silné stránky, ne sliby. Každá AI se může mýlit, proto ověřuj, na čem záleží.
+V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.
 ## AI s klíčem zdarma
 Každá AI potřebuje klíč a některé firmy ho dávají zdarma. Ve Spojených státech můžeš získat klíče zdarma pro Gemini, GPT-OSS 20B a Mistral Small. V Evropě, Spojeném království a Švýcarsku jsou to GPT-OSS 20B a Mistral Small. V jihovýchodní Asii je k dispozici i SEA-LION.
 Klíče zdarma mají limity, které určuje firma. Když se některý vyčerpá, počkej nebo použij jinou AI.

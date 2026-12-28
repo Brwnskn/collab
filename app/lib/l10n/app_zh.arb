@@ -563,5 +563,18 @@
   "testerBody": "这一份只能在 Carl 批准的设备上打开。把这个号码发给他，他会发给你一个启用码。",
   "testerPaste": "粘贴你的启用码",
   "testerWrong": "这个启用码不适用于此设备，或已失效。",
-  "testerOpen": "打开 CollabRater"
+  "testerOpen": "打开 CollabRater",
+  "aisDiffer": "并非所有 AI 都一样",
+  "aisDifferBody": "每个 AI 都有自己的长处，选择之前请先看看它擅长什么。",
+  "goodLaw": "法律",
+  "goodMedicine": "医学",
+  "example": "例如：{what}",
+  "exChatgpt": "一步一步解出一道数学难题",
+  "exClaude": "用 Flutter 制作应用，或修改一份长报告",
+  "exGemini": "讲解一个数学或科学主题",
+  "exPerplexity": "查找今天的新闻并附上来源",
+  "exGptOss": "修复一小段代码",
+  "exMistral": "翻译一封信",
+  "exSea": "用泰语、印尼语或越南语写作",
+  "aisCare": "涉及法律或医学时，回答只是一个起点。请咨询律师或医生。"
 }

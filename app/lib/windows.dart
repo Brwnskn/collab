@@ -130,7 +130,7 @@ class AiWindows extends StatelessWidget {
       _ when working && (newest == null || newest != live) => t.isThinking(ai.name),
       final m? when m.text.isNotEmpty => plainWords(shown(m.text)),
       final m? => problemWords(t, m.problem!, m.name),
-      null => t.goodFor(ai.good.map((g) => goodWord(t, g)).join(', ')),
+      null => t.goodFor(ai.good.take(3).map((g) => goodWord(t, g)).join(', ')),
     };
     final role = [if (seat.ai == c.lead) t.lead, if (seat.job.trim().isNotEmpty) seat.job.trim()].join(' · ');
     return _Frame(

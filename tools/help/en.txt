@@ -83,6 +83,17 @@ Below them are the AI's bots, and Make lead, Replace and Color.
 Open the menu, tap the AI's name, tap Replace and choose another AI. The new one takes over the place, the job and the lead. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
 The new AI receives the earlier group conversation, as much as it can take. If the conversation is too long, a line tells you that it got only the latest part. The whole conversation always stays on your device. The new AI is told the names of files you added earlier, but not what is in them. To send one, tap the plus button, then Sources. With a paid AI, sending the earlier conversation can add to your cost.
 # Your AI team
+## Not all AIs are the same
+Each one has its own strengths, so look at what it is good for before you choose.
+ChatGPT: general use, math, coding, law, medicine. Example: solve a hard math problem step by step.
+Claude: writing, coding, math, law, medicine. Example: build an app in Flutter, or edit a long report.
+Gemini: general use, math, law, medicine. Example: explain a math or science topic.
+Perplexity: research. Example: find today’s news, with sources.
+GPT-OSS 20B: general use, coding, math. Example: fix a small piece of code.
+Mistral Small: writing, languages. Example: translate a letter.
+SEA-LION v4: languages, general use. Example: write in Thai, Indonesian or Vietnamese.
+These are general strengths, not promises. Any AI can be wrong, so check what matters.
+For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.
 ## AIs with a free key
 Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too.
 Free keys have limits that the company sets. When one runs out, wait or use another AI.

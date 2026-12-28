@@ -563,5 +563,18 @@
   "testerBody": "Ta kopija se odpre samo na napravi, ki jo je odobril Carl. Pošlji mu to številko in poslal ti bo kodo.",
   "testerPaste": "Prilepi svojo kodo",
   "testerWrong": "Ta koda ni za to napravo ali pa je potekla.",
-  "testerOpen": "Odpri CollabRater"
+  "testerOpen": "Odpri CollabRater",
+  "aisDiffer": "Niso vsi UI enaki",
+  "aisDifferBody": "Vsak ima svoje prednosti, zato pred izbiro poglej, za kaj je dober.",
+  "goodLaw": "pravo",
+  "goodMedicine": "medicina",
+  "example": "Primer: {what}",
+  "exChatgpt": "rešiti težko matematično nalogo korak za korakom",
+  "exClaude": "izdelati aplikacijo v Flutterju ali urediti dolgo poročilo",
+  "exGemini": "razložiti temo iz matematike ali naravoslovja",
+  "exPerplexity": "najti današnje novice z viri",
+  "exGptOss": "popraviti majhen kos kode",
+  "exMistral": "prevesti pismo",
+  "exSea": "pisati v tajščini, indonezijščini ali vietnamščini",
+  "aisCare": "Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika."
 }

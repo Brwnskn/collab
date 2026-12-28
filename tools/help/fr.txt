@@ -79,6 +79,17 @@ En dessous se trouvent les bots de l’IA, puis Choisir comme principale, Rempla
 Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre. La nouvelle prend la place, la tâche et la direction. Tu n’as pas à recommencer. La conversation montre qui est parti et qui est arrivé, et tout ce que l’ancienne IA a écrit reste à sa place, dans sa couleur.
 La nouvelle IA reçoit la conversation de groupe précédente, autant qu’elle peut en prendre. Si elle est trop longue, une ligne t’indique qu’elle n’a reçu que la partie la plus récente. La conversation entière reste toujours sur ton appareil. La nouvelle IA connaît le nom des fichiers ajoutés avant, mais pas leur contenu. Pour en envoyer un, touche le bouton plus, puis Sources. Avec une IA payante, envoyer la conversation précédente peut augmenter le coût.
 # Ton équipe d’IA
+## Les IA ne sont pas toutes pareilles
+Chacune a ses points forts, alors regarde à quoi elle convient avant de choisir.
+ChatGPT : usage général, maths, programmation, droit, médecine. Exemple : résoudre un problème de maths difficile étape par étape.
+Claude : écriture, programmation, maths, droit, médecine. Exemple : créer une application en Flutter ou retravailler un long rapport.
+Gemini : usage général, maths, droit, médecine. Exemple : expliquer un sujet de maths ou de sciences.
+Perplexity : recherche. Exemple : trouver les nouvelles du jour, avec les sources.
+GPT-OSS 20B : usage général, programmation, maths. Exemple : corriger un petit morceau de code.
+Mistral Small : écriture, langues. Exemple : traduire une lettre.
+SEA-LION v4 : langues, usage général. Exemple : écrire en thaï, en indonésien ou en vietnamien.
+Ce sont des points forts généraux, pas des promesses. Toute IA peut se tromper, alors vérifie ce qui compte.
+Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.
 ## IA avec une clé gratuite
 Chaque IA a besoin d’une clé, et certaines entreprises en donnent une gratuitement. Aux États-Unis, il y a des clés gratuites pour Gemini, GPT-OSS 20B et Mistral Small. En Europe, au Royaume-Uni et en Suisse, pour GPT-OSS 20B et Mistral Small. En Asie du Sud-Est, il y a aussi SEA-LION.
 Les clés gratuites ont des limites fixées par l’entreprise. Quand l’une est épuisée, attends ou utilise une autre IA.

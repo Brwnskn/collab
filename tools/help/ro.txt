@@ -80,6 +80,17 @@ Deschide meniul, apasă pe numele IA-ului, apasă pe Înlocuiește și alege alt
 Noul IA primește conversația anterioară a grupului, atât cât poate cuprinde. Dacă este prea lungă, un rând îți spune că a primit doar partea cea mai recentă. Întreaga conversație rămâne mereu pe dispozitivul tău. Noul IA află numele fișierelor adăugate de tine mai devreme, dar nu și conținutul lor. Ca să trimiți unul, apasă pe butonul plus, apoi pe Surse. Cu un IA plătit, trimiterea conversației anterioare îți poate mări costul.
 
 # Echipa ta de IA
+## Nu toate IA-urile sunt la fel
+Fiecare are punctele sale forte, așa că uită-te la ce este bun înainte să alegi.
+ChatGPT: uz general, matematică, programare, drept, medicină. Exemplu: rezolvarea pas cu pas a unei probleme grele de matematică.
+Claude: scris, programare, matematică, drept, medicină. Exemplu: crearea unei aplicații în Flutter sau corectarea unui raport lung.
+Gemini: uz general, matematică, drept, medicină. Exemplu: explicarea unei teme de matematică sau de științe.
+Perplexity: cercetare. Exemplu: găsirea știrilor de azi, cu surse.
+GPT-OSS 20B: uz general, programare, matematică. Exemplu: repararea unei bucăți mici de cod.
+Mistral Small: scris, limbi. Exemplu: traducerea unei scrisori.
+SEA-LION v4: limbi, uz general. Exemplu: scrierea în thailandeză, indoneziană sau vietnameză.
+Acestea sunt puncte forte generale, nu promisiuni. Orice IA poate greși, așa că verifică ce contează.
+În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
 ## IA-uri cu cheie gratuită
 Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. În Statele Unite poți obține chei gratuite pentru Gemini, GPT-OSS 20B și Mistral Small. În Europa, Regatul Unit și Elveția sunt GPT-OSS 20B și Mistral Small. În Asia de Sud-Est există și SEA-LION.
 Cheile gratuite au limite stabilite de companie. Când una se epuizează, așteaptă sau folosește alt IA.

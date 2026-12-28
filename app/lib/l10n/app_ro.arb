@@ -563,5 +563,18 @@
   "testerBody": "Această copie se deschide numai pe un dispozitiv aprobat de Carl. Trimite-i acest număr și îți va trimite un cod.",
   "testerPaste": "Lipește codul tău",
   "testerWrong": "Codul nu este pentru acest dispozitiv sau a expirat.",
-  "testerOpen": "Deschide CollabRater"
+  "testerOpen": "Deschide CollabRater",
+  "aisDiffer": "Nu toate IA-urile sunt la fel",
+  "aisDifferBody": "Fiecare are punctele sale forte, așa că uită-te la ce este bun înainte să alegi.",
+  "goodLaw": "drept",
+  "goodMedicine": "medicină",
+  "example": "Exemplu: {what}",
+  "exChatgpt": "rezolvarea pas cu pas a unei probleme grele de matematică",
+  "exClaude": "crearea unei aplicații în Flutter sau corectarea unui raport lung",
+  "exGemini": "explicarea unei teme de matematică sau de științe",
+  "exPerplexity": "găsirea știrilor de azi, cu surse",
+  "exGptOss": "repararea unei bucăți mici de cod",
+  "exMistral": "traducerea unei scrisori",
+  "exSea": "scrierea în thailandeză, indoneziană sau vietnameză",
+  "aisCare": "În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic."
 }

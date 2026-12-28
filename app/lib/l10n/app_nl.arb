@@ -563,5 +563,18 @@
   "testerBody": "Deze versie opent alleen op een apparaat dat Carl heeft goedgekeurd. Stuur hem dit nummer, dan stuurt hij je een code.",
   "testerPaste": "Plak je code",
   "testerWrong": "Die code is niet voor dit apparaat, of is verlopen.",
-  "testerOpen": "CollabRater openen"
+  "testerOpen": "CollabRater openen",
+  "aisDiffer": "Niet alle AI’s zijn hetzelfde",
+  "aisDifferBody": "Elke AI heeft eigen sterke punten, dus kijk waar die goed in is voordat je kiest.",
+  "goodLaw": "recht",
+  "goodMedicine": "geneeskunde",
+  "example": "Voorbeeld: {what}",
+  "exChatgpt": "een moeilijke wiskundesom stap voor stap oplossen",
+  "exClaude": "een app bouwen in Flutter of een lang verslag verbeteren",
+  "exGemini": "een onderwerp uit de wiskunde of wetenschap uitleggen",
+  "exPerplexity": "het nieuws van vandaag vinden, met bronnen",
+  "exGptOss": "een klein stukje code repareren",
+  "exMistral": "een brief vertalen",
+  "exSea": "schrijven in het Thais, Indonesisch of Vietnamees",
+  "aisCare": "Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts."
 }

@@ -80,6 +80,17 @@ Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válass
 Az új MI megkapja a korábbi csoportos beszélgetést, amennyit be tud fogadni belőle. Ha a beszélgetés túl hosszú, egy sor jelzi, hogy csak a legutóbbi részt kapta meg. A teljes beszélgetés mindig az eszközödön marad. Az új MI megtudja a korábban hozzáadott fájlok nevét, de azt nem, hogy mi van bennük. Fájl küldéséhez koppints a plusz gombra, majd a Források pontra. Fizetős MI esetén a korábbi beszélgetés elküldése növelheti a költségedet.
 
 # Az MI-csapatod
+## Nem minden MI egyforma
+Mindegyiknek megvan a maga erőssége, ezért választás előtt nézd meg, miben jó.
+ChatGPT: általános használat, matematika, programozás, jog, orvostudomány. Példa: egy nehéz matekfeladat megoldása lépésről lépésre.
+Claude: írás, programozás, matematika, jog, orvostudomány. Példa: alkalmazás készítése Flutterben vagy egy hosszú jelentés szerkesztése.
+Gemini: általános használat, matematika, jog, orvostudomány. Példa: egy matematikai vagy természettudományos téma elmagyarázása.
+Perplexity: kutatás. Példa: a mai hírek megkeresése forrásokkal.
+GPT-OSS 20B: általános használat, programozás, matematika. Példa: egy kis kódrészlet kijavítása.
+Mistral Small: írás, nyelvek. Példa: egy levél lefordítása.
+SEA-LION v4: nyelvek, általános használat. Példa: írás thai, indonéz vagy vietnámi nyelven.
+Ezek általános erősségek, nem ígéretek. Bármelyik MI tévedhet, ezért ellenőrizd, ami fontos.
+Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.
 ## MI-k ingyenes kulccsal
 Minden MI-hez kulcs kell, és néhány cég ingyen ad kulcsot. Az Egyesült Államokban a Geminihez, a GPT-OSS 20B-hez és a Mistral Smallhoz kaphatsz ingyenes kulcsot. Európában, az Egyesült Királyságban és Svájcban a GPT-OSS 20B-hez és a Mistral Smallhoz. Délkelet-Ázsiában a SEA-LION is elérhető.
 Az ingyenes kulcsoknak korlátai vannak, amelyeket a cég szab meg. Ha az egyik elfogy, várj, vagy használj másik MI-t.

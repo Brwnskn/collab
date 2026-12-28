@@ -217,6 +217,21 @@ Future<void> exportBlocks(BuildContext context, String title, List<Block> blocks
   }
 }
 
+/// What an AI is good for, with one example where there is one.
+String strengths(T t, AiInfo a) {
+  final example = switch (a.id) {
+    'chatgpt' => t.exChatgpt,
+    'claude' => t.exClaude,
+    'gemini' || 'gemini-flash' => t.exGemini,
+    'perplexity' => t.exPerplexity,
+    'gpt-oss' => t.exGptOss,
+    'mistral-small' => t.exMistral,
+    'sea-lion' => t.exSea,
+    _ => null,
+  };
+  return '${t.goodFor(a.good.map((g) => goodWord(t, g)).join(', '))}${example == null ? '' : '\n${t.example(example)}'}';
+}
+
 String goodWord(T t, Good g) => switch (g) {
       Good.general => t.goodGeneral,
       Good.writing => t.goodWriting,
@@ -224,6 +239,8 @@ String goodWord(T t, Good g) => switch (g) {
       Good.math => t.goodMath,
       Good.research => t.goodResearch,
       Good.languages => t.goodLanguages,
+      Good.law => t.goodLaw,
+      Good.medicine => t.goodMedicine,
     };
 
 String problemWords(T t, String name, String ai) => switch (name) {

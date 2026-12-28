@@ -508,3 +508,16 @@ testerBody|This copy only opens on a device that Carl has approved. Send him thi
 testerPaste|Paste your code|Code einfügen
 testerWrong|That code isn’t for this device, or it has ended.|Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.
 testerOpen|Open CollabRater|CollabRater öffnen
+aisDiffer|Not all AIs are the same|Nicht alle KIs sind gleich
+aisDifferBody|Each one has its own strengths, so look at what it is good for before you choose.|Jede hat ihre eigenen Stärken. Schau also vor der Auswahl, wofür sie gut ist.
+goodLaw|law|Recht
+goodMedicine|medicine|Medizin
+example|Example: {what}|Beispiel: {what}
+exChatgpt|solve a hard math problem step by step|eine schwere Matheaufgabe Schritt für Schritt lösen
+exClaude|build an app in Flutter, or edit a long report|eine App in Flutter bauen oder einen langen Bericht überarbeiten
+exGemini|explain a math or science topic|ein Thema aus Mathe oder Naturwissenschaft erklären
+exPerplexity|find today’s news, with sources|die Nachrichten von heute finden, mit Quellen
+exGptOss|fix a small piece of code|ein kleines Stück Code reparieren
+exMistral|translate a letter|einen Brief übersetzen
+exSea|write in Thai, Indonesian or Vietnamese|auf Thai, Indonesisch oder Vietnamesisch schreiben
+aisCare|For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.|Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.

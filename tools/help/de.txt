@@ -79,6 +79,17 @@ Darunter stehen die Bots der KI und „Zur Leitung machen“, „Austauschen“ 
 Öffne das Menü, tippe auf den Namen der KI, dann auf „Austauschen“, und wähle eine andere KI. Die neue übernimmt den Platz, die Aufgabe und die Leitung. Du musst nicht von vorn anfangen. Das Gespräch zeigt, wer gegangen und wer gekommen ist. Alles, was die alte KI geschrieben hat, bleibt an seinem Platz und in seiner Farbe.
 Die neue KI bekommt das bisherige Gruppengespräch, so viel sie aufnehmen kann. Ist es zu lang, sagt dir eine Zeile, dass sie nur den neuesten Teil bekommen hat. Das ganze Gespräch bleibt immer auf deinem Gerät. Die neue KI erfährt die Namen der Dateien, die du früher hinzugefügt hast, aber nicht ihren Inhalt. Um eine zu schicken, tippe auf die Plustaste und dann auf „Quellen“. Bei einer bezahlten KI kann das Senden des bisherigen Gesprächs deine Kosten erhöhen.
 # Dein KI-Team
+## Nicht alle KIs sind gleich
+Jede hat ihre eigenen Stärken. Schau also vor der Auswahl, wofür sie gut ist.
+ChatGPT: Allgemeines, Mathematik, Programmieren, Recht, Medizin. Beispiel: eine schwere Matheaufgabe Schritt für Schritt lösen.
+Claude: Schreiben, Programmieren, Mathematik, Recht, Medizin. Beispiel: eine App in Flutter bauen oder einen langen Bericht überarbeiten.
+Gemini: Allgemeines, Mathematik, Recht, Medizin. Beispiel: ein Thema aus Mathe oder Naturwissenschaft erklären.
+Perplexity: Recherche. Beispiel: die Nachrichten von heute finden, mit Quellen.
+GPT-OSS 20B: Allgemeines, Programmieren, Mathematik. Beispiel: ein kleines Stück Code reparieren.
+Mistral Small: Schreiben, Sprachen. Beispiel: einen Brief übersetzen.
+SEA-LION v4: Sprachen, Allgemeines. Beispiel: auf Thai, Indonesisch oder Vietnamesisch schreiben.
+Das sind allgemeine Stärken, keine Versprechen. Jede KI kann sich irren, also prüfe, was wichtig ist.
+Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.
 ## KIs mit kostenlosem Schlüssel
 Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. In den USA bekommst du kostenlose Schlüssel für Gemini, GPT-OSS 20B und Mistral Small. In Europa, Großbritannien und der Schweiz sind es GPT-OSS 20B und Mistral Small. In Südostasien gibt es zusätzlich SEA-LION.
 Kostenlose Schlüssel haben Limits, die das Unternehmen festlegt. Ist eines erreicht, warte oder nutze eine andere KI.

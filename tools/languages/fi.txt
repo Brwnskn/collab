@@ -572,6 +572,19 @@
 580|Liitä koodisi
 581|Koodi ei ole tälle laitteelle, tai se on vanhentunut.
 582|Avaa CollabRater
+583|Kaikki tekoälyt eivät ole samanlaisia
+584|Jokaisella on omat vahvuutensa, joten katso ennen valintaa, mihin se sopii.
+585|laki
+586|lääketiede
+587|Esimerkki: {what}
+588|vaikean matematiikan tehtävän ratkaiseminen vaihe vaiheelta
+589|sovelluksen tekeminen Flutterilla tai pitkän raportin muokkaaminen
+590|matematiikan tai luonnontieteen aiheen selittäminen
+591|päivän uutisten etsiminen lähteineen
+592|pienen koodinpätkän korjaaminen
+593|kirjeen kääntäminen
+594|kirjoittaminen thaiksi, indonesiaksi tai vietnamiksi
+595|Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

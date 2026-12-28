@@ -572,6 +572,19 @@
 580|Waħħal il-kodiċi tiegħek
 581|Dak il-kodiċi mhux għal dan l-apparat, jew intemm.
 582|Iftaħ CollabRater
+583|Mhux l-IA kollha huma l-istess
+584|Kull waħda għandha l-punti b’saħħithom tagħha, mela ara għalxiex hi tajba qabel tagħżel.
+585|liġi
+586|mediċina
+587|Eżempju: {what}
+588|issolvi problema diffiċli tal-matematika pass pass
+589|ibni app bi Flutter, jew irranġa rapport twil
+590|spjega suġġett tal-matematika jew tax-xjenza
+591|sib l-aħbarijiet tal-lum, bis-sorsi
+592|sewwi biċċa żgħira ta’ kodiċi
+593|ittraduċi ittra
+594|ikteb bit-Tajlandiż, bl-Indoneżjan jew bil-Vjetnamiż
+595|Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

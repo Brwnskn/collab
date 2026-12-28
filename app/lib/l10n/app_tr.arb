@@ -563,5 +563,18 @@
   "testerBody": "Bu kopya yalnızca Carl’ın onayladığı bir cihazda açılır. Ona bu numarayı gönder, o da sana bir kod göndersin.",
   "testerPaste": "Kodunu yapıştır",
   "testerWrong": "Bu kod bu cihaz için değil veya süresi dolmuş.",
-  "testerOpen": "CollabRater’ı aç"
+  "testerOpen": "CollabRater’ı aç",
+  "aisDiffer": "Yapay zekâların hepsi aynı değildir",
+  "aisDifferBody": "Her birinin güçlü yanları farklıdır, bu yüzden seçmeden önce neye uygun olduğuna bak.",
+  "goodLaw": "hukuk",
+  "goodMedicine": "tıp",
+  "example": "Örnek: {what}",
+  "exChatgpt": "zor bir matematik problemini adım adım çözmek",
+  "exClaude": "Flutter ile uygulama yapmak veya uzun bir raporu düzenlemek",
+  "exGemini": "bir matematik veya bilim konusunu açıklamak",
+  "exPerplexity": "bugünün haberlerini kaynaklarıyla bulmak",
+  "exGptOss": "küçük bir kod parçasını düzeltmek",
+  "exMistral": "bir mektubu çevirmek",
+  "exSea": "Tayca, Endonezce veya Vietnamca yazmak",
+  "aisCare": "Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış."
 }

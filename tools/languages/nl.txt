@@ -576,6 +576,19 @@
 580|Plak je code
 581|Die code is niet voor dit apparaat, of is verlopen.
 582|CollabRater openen
+583|Niet alle AI’s zijn hetzelfde
+584|Elke AI heeft eigen sterke punten, dus kijk waar die goed in is voordat je kiest.
+585|recht
+586|geneeskunde
+587|Voorbeeld: {what}
+588|een moeilijke wiskundesom stap voor stap oplossen
+589|een app bouwen in Flutter of een lang verslag verbeteren
+590|een onderwerp uit de wiskunde of wetenschap uitleggen
+591|het nieuws van vandaag vinden, met bronnen
+592|een klein stukje code repareren
+593|een brief vertalen
+594|schrijven in het Thais, Indonesisch of Vietnamees
+595|Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

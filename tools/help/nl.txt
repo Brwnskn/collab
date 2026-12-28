@@ -80,6 +80,17 @@ Open het menu, tik op de naam van de AI, tik op Vervangen en kies een andere AI.
 De nieuwe AI krijgt het eerdere groepsgesprek, zoveel als er past. Is het gesprek te lang, dan staat er een regel die zegt dat de AI alleen het nieuwste deel heeft gekregen. Het hele gesprek blijft altijd op je apparaat. De nieuwe AI krijgt wel de namen te horen van bestanden die je eerder hebt toegevoegd, maar niet wat erin staat. Wil je er een sturen, tik dan op de plusknop en daarna op Bronnen. Bij een betaalde AI kan het versturen van het eerdere gesprek je kosten verhogen.
 
 # Je AI-team
+## Niet alle AI’s zijn hetzelfde
+Elke AI heeft eigen sterke punten, dus kijk waar die goed in is voordat je kiest.
+ChatGPT: algemeen gebruik, wiskunde, programmeren, recht, geneeskunde. Voorbeeld: een moeilijke wiskundesom stap voor stap oplossen.
+Claude: schrijven, programmeren, wiskunde, recht, geneeskunde. Voorbeeld: een app bouwen in Flutter of een lang verslag verbeteren.
+Gemini: algemeen gebruik, wiskunde, recht, geneeskunde. Voorbeeld: een onderwerp uit de wiskunde of wetenschap uitleggen.
+Perplexity: onderzoek. Voorbeeld: het nieuws van vandaag vinden, met bronnen.
+GPT-OSS 20B: algemeen gebruik, programmeren, wiskunde. Voorbeeld: een klein stukje code repareren.
+Mistral Small: schrijven, talen. Voorbeeld: een brief vertalen.
+SEA-LION v4: talen, algemeen gebruik. Voorbeeld: schrijven in het Thais, Indonesisch of Vietnamees.
+Dit zijn algemene sterke punten, geen beloftes. Elke AI kan het mis hebben, dus controleer wat belangrijk is.
+Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.
 ## AI’s met een gratis sleutel
 Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. In de Verenigde Staten kun je gratis sleutels krijgen voor Gemini, GPT-OSS 20B en Mistral Small. In Europa, het Verenigd Koninkrijk en Zwitserland zijn dat GPT-OSS 20B en Mistral Small. In Zuidoost-Azië is er ook SEA-LION.
 Gratis sleutels hebben limieten die het bedrijf bepaalt. Is er een op, wacht dan of gebruik een andere AI.

@@ -80,6 +80,17 @@ Odpri meni, tapni ime UI, tapni Zamenjaj in izberi drugo UI. Nova prevzame mesto
 Nova UI dobi prejšnji skupinski pogovor, kolikor ga lahko sprejme. Če je pogovor predolg, ti vrstica pove, da je dobila samo zadnji del. Celoten pogovor vedno ostane v tvoji napravi. Nova UI izve imena datotek, ki so bile dodane prej, ne pa tudi, kaj je v njih. Če želiš katero poslati, tapni gumb plus in nato Viri. Pri plačljivi UI lahko pošiljanje prejšnjega pogovora poveča tvoj strošek.
 
 # Tvoja ekipa UI
+## Niso vsi UI enaki
+Vsak ima svoje prednosti, zato pred izbiro poglej, za kaj je dober.
+ChatGPT: splošna raba, matematika, programiranje, pravo, medicina. Primer: rešiti težko matematično nalogo korak za korakom.
+Claude: pisanje, programiranje, matematika, pravo, medicina. Primer: izdelati aplikacijo v Flutterju ali urediti dolgo poročilo.
+Gemini: splošna raba, matematika, pravo, medicina. Primer: razložiti temo iz matematike ali naravoslovja.
+Perplexity: raziskovanje. Primer: najti današnje novice z viri.
+GPT-OSS 20B: splošna raba, programiranje, matematika. Primer: popraviti majhen kos kode.
+Mistral Small: pisanje, jeziki. Primer: prevesti pismo.
+SEA-LION v4: jeziki, splošna raba. Primer: pisati v tajščini, indonezijščini ali vietnamščini.
+To so splošne prednosti, ne obljube. Vsak UI se lahko zmoti, zato preveri, kar je pomembno.
+Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.
 ## UI z brezplačnim ključem
 Vsaka UI potrebuje ključ, nekatera podjetja pa ga dajo brezplačno. V Združenih državah Amerike lahko dobiš brezplačne ključe za Gemini, GPT-OSS 20B in Mistral Small. V Evropi, Združenem kraljestvu in Švici sta to GPT-OSS 20B in Mistral Small. V jugovzhodni Aziji je na voljo še SEA-LION.
 Brezplačni ključi imajo omejitve, ki jih določi podjetje. Ko se kateri porabi, počakaj ali uporabi drugo UI.

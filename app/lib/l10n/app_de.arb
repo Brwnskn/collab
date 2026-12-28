@@ -563,5 +563,18 @@
   "testerBody": "Diese Version öffnet sich nur auf einem Gerät, das Carl freigegeben hat. Schick ihm diese Nummer, dann bekommst du einen Code.",
   "testerPaste": "Code einfügen",
   "testerWrong": "Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.",
-  "testerOpen": "CollabRater öffnen"
+  "testerOpen": "CollabRater öffnen",
+  "aisDiffer": "Nicht alle KIs sind gleich",
+  "aisDifferBody": "Jede hat ihre eigenen Stärken. Schau also vor der Auswahl, wofür sie gut ist.",
+  "goodLaw": "Recht",
+  "goodMedicine": "Medizin",
+  "example": "Beispiel: {what}",
+  "exChatgpt": "eine schwere Matheaufgabe Schritt für Schritt lösen",
+  "exClaude": "eine App in Flutter bauen oder einen langen Bericht überarbeiten",
+  "exGemini": "ein Thema aus Mathe oder Naturwissenschaft erklären",
+  "exPerplexity": "die Nachrichten von heute finden, mit Quellen",
+  "exGptOss": "ein kleines Stück Code reparieren",
+  "exMistral": "einen Brief übersetzen",
+  "exSea": "auf Thai, Indonesisch oder Vietnamesisch schreiben",
+  "aisCare": "Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat."
 }

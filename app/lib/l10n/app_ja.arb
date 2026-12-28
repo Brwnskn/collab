@@ -563,5 +563,18 @@
   "testerBody": "このコピーは、Carlが承認した端末でのみ開きます。この番号をCarlに送ると、コードが届きます。",
   "testerPaste": "コードを貼り付け",
   "testerWrong": "このコードはこの端末用ではないか、期限が切れています。",
-  "testerOpen": "CollabRaterを開く"
+  "testerOpen": "CollabRaterを開く",
+  "aisDiffer": "AIはどれも同じではありません",
+  "aisDifferBody": "それぞれに得意なことがあるので、選ぶ前に何が得意かを確かめてください。",
+  "goodLaw": "法律",
+  "goodMedicine": "医療",
+  "example": "例：{what}",
+  "exChatgpt": "難しい数学の問題を順を追って解く",
+  "exClaude": "Flutterでアプリを作る、長い報告書を直す",
+  "exGemini": "数学や科学のテーマを説明する",
+  "exPerplexity": "今日のニュースを情報源つきで探す",
+  "exGptOss": "短いコードを直す",
+  "exMistral": "手紙を翻訳する",
+  "exSea": "タイ語、インドネシア語、ベトナム語で書く",
+  "aisCare": "法律や医療では、回答は出発点にすぎません。弁護士や医師に相談してください。"
 }

@@ -80,6 +80,17 @@ Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujas
 Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalbis per ilgas, viena eilutė tau pasako, kad jis gavo tik naujausią dalį. Visas pokalbis visada lieka tavo įrenginyje. Naujasis DI sužino anksčiau pridėtų failų pavadinimus, bet ne jų turinį. Kad kurį nors nusiųstum, paliesk pliuso mygtuką, tada Šaltiniai. Naudojant mokamą DI, ankstesnio pokalbio siuntimas gali padidinti tavo išlaidas.
 
 # Tavo DI komanda
+## Ne visi DI yra vienodi
+Kiekvienas turi savo stipriųjų pusių, todėl prieš rinkdamasis pažiūrėk, kam jis tinka.
+ChatGPT: bendram naudojimui, matematikai, programavimui, teisė, medicina. Pavyzdys: žingsnis po žingsnio išspręsti sunkų matematikos uždavinį.
+Claude: rašymui, programavimui, matematikai, teisė, medicina. Pavyzdys: sukurti programėlę su „Flutter“ arba pataisyti ilgą ataskaitą.
+Gemini: bendram naudojimui, matematikai, teisė, medicina. Pavyzdys: paaiškinti matematikos ar gamtos mokslų temą.
+Perplexity: tyrimams. Pavyzdys: rasti šiandienos naujienas su šaltiniais.
+GPT-OSS 20B: bendram naudojimui, programavimui, matematikai. Pavyzdys: pataisyti nedidelę kodo dalį.
+Mistral Small: rašymui, kalboms. Pavyzdys: išversti laišką.
+SEA-LION v4: kalboms, bendram naudojimui. Pavyzdys: rašyti tajų, indoneziečių ar vietnamiečių kalba.
+Tai bendros stipriosios pusės, o ne pažadai. Bet kuris DI gali klysti, todėl patikrink, kas svarbu.
+Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.
 ## DI su nemokamu raktu
 Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. Jungtinėse Amerikos Valstijose gali gauti nemokamus „Gemini“, „GPT-OSS 20B“ ir „Mistral Small“ raktus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai „GPT-OSS 20B“ ir „Mistral Small“. Pietryčių Azijoje yra ir „SEA-LION“.
 Nemokami raktai turi ribas, kurias nustato įmonė. Kai viena išsenka, palauk arba naudok kitą DI.

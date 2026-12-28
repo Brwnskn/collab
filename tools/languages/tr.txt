@@ -568,6 +568,19 @@
 580|Kodunu yapıştır
 581|Bu kod bu cihaz için değil veya süresi dolmuş.
 582|CollabRater’ı aç
+583|Yapay zekâların hepsi aynı değildir
+584|Her birinin güçlü yanları farklıdır, bu yüzden seçmeden önce neye uygun olduğuna bak.
+585|hukuk
+586|tıp
+587|Örnek: {what}
+588|zor bir matematik problemini adım adım çözmek
+589|Flutter ile uygulama yapmak veya uzun bir raporu düzenlemek
+590|bir matematik veya bilim konusunu açıklamak
+591|bugünün haberlerini kaynaklarıyla bulmak
+592|küçük bir kod parçasını düzeltmek
+593|bir mektubu çevirmek
+594|Tayca, Endonezce veya Vietnamca yazmak
+595|Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

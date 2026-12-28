@@ -580,3 +580,16 @@ testerBody
 testerPaste
 testerWrong
 testerOpen
+aisDiffer
+aisDifferBody
+goodLaw
+goodMedicine
+example
+exChatgpt
+exClaude
+exGemini
+exPerplexity
+exGptOss
+exMistral
+exSea
+aisCare

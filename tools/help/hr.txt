@@ -80,6 +80,17 @@ Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Nova preuz
 Nova AI dobiva raniji skupni razgovor, koliko može primiti. Ako je razgovor predug, jedan redak ti kaže da je dobila samo najnoviji dio. Cijeli razgovor uvijek ostaje na tvojem uređaju. Nova AI saznaje imena datoteka koje su ranije dodane, ali ne i što je u njima. Da neku pošalješ, dodirni gumb plus, a zatim Izvori. S plaćenom AI slanje ranijeg razgovora može ti povećati trošak.
 
 # Tvoj AI tim
+## Nisu sve AI iste
+Svaka ima svoje jake strane, zato prije odabira pogledaj za što je dobra.
+ChatGPT: opću upotrebu, matematiku, programiranje, pravo, medicina. Primjer: riješiti težak matematički zadatak korak po korak.
+Claude: pisanje, programiranje, matematiku, pravo, medicina. Primjer: izraditi aplikaciju u Flutteru ili urediti dugo izvješće.
+Gemini: opću upotrebu, matematiku, pravo, medicina. Primjer: objasniti temu iz matematike ili prirodnih znanosti.
+Perplexity: istraživanje. Primjer: pronaći današnje vijesti s izvorima.
+GPT-OSS 20B: opću upotrebu, programiranje, matematiku. Primjer: popraviti mali dio koda.
+Mistral Small: pisanje, jezike. Primjer: prevesti pismo.
+SEA-LION v4: jezike, opću upotrebu. Primjer: pisati na tajlandskom, indonezijskom ili vijetnamskom.
+To su opće jake strane, a ne obećanja. Svaka AI može pogriješiti, zato provjeri ono što je važno.
+U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.
 ## AI s besplatnim ključem
 Svaka AI treba ključ, a neke ga tvrtke daju besplatno. U Sjedinjenim Američkim Državama možeš dobiti besplatne ključeve za Gemini, GPT-OSS 20B i Mistral Small. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to su GPT-OSS 20B i Mistral Small. U jugoistočnoj Aziji postoji i SEA-LION.
 Besplatni ključevi imaju ograničenja koja određuje tvrtka. Kad se jedan potroši, pričekaj ili upotrijebi drugu AI.

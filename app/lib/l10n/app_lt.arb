@@ -563,5 +563,18 @@
   "testerBody": "Ši kopija atsidaro tik įrenginyje, kurį patvirtino Carlas. Nusiųsk jam šį numerį, ir jis atsiųs tau kodą.",
   "testerPaste": "Įklijuok savo kodą",
   "testerWrong": "Šis kodas skirtas ne šiam įrenginiui arba jo galiojimas baigėsi.",
-  "testerOpen": "Atidaryti CollabRater"
+  "testerOpen": "Atidaryti CollabRater",
+  "aisDiffer": "Ne visi DI yra vienodi",
+  "aisDifferBody": "Kiekvienas turi savo stipriųjų pusių, todėl prieš rinkdamasis pažiūrėk, kam jis tinka.",
+  "goodLaw": "teisė",
+  "goodMedicine": "medicina",
+  "example": "Pavyzdys: {what}",
+  "exChatgpt": "žingsnis po žingsnio išspręsti sunkų matematikos uždavinį",
+  "exClaude": "sukurti programėlę su „Flutter“ arba pataisyti ilgą ataskaitą",
+  "exGemini": "paaiškinti matematikos ar gamtos mokslų temą",
+  "exPerplexity": "rasti šiandienos naujienas su šaltiniais",
+  "exGptOss": "pataisyti nedidelę kodo dalį",
+  "exMistral": "išversti laišką",
+  "exSea": "rašyti tajų, indoneziečių ar vietnamiečių kalba",
+  "aisCare": "Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju."
 }

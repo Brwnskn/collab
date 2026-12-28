@@ -572,6 +572,19 @@
 580|Zalijepi svoj kod
 581|Taj kod nije za ovaj uređaj ili je istekao.
 582|Otvori CollabRater
+583|Nisu sve AI iste
+584|Svaka ima svoje jake strane, zato prije odabira pogledaj za što je dobra.
+585|pravo
+586|medicina
+587|Primjer: {what}
+588|riješiti težak matematički zadatak korak po korak
+589|izraditi aplikaciju u Flutteru ili urediti dugo izvješće
+590|objasniti temu iz matematike ili prirodnih znanosti
+591|pronaći današnje vijesti s izvorima
+592|popraviti mali dio koda
+593|prevesti pismo
+594|pisati na tajlandskom, indonezijskom ili vijetnamskom
+595|U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

@@ -572,6 +572,19 @@
 580|Ielīmē savu kodu
 581|Šis kods nav šai ierīcei vai ir beidzies.
 582|Atvērt CollabRater
+583|Ne visi MI ir vienādi
+584|Katram ir savas stiprās puses, tāpēc pirms izvēles apskati, kam tas ir piemērots.
+585|tiesības
+586|medicīna
+587|Piemērs: {what}
+588|soli pa solim atrisināt grūtu matemātikas uzdevumu
+589|izveidot lietotni ar Flutter vai rediģēt garu pārskatu
+590|izskaidrot matemātikas vai dabaszinātņu tēmu
+591|atrast šodienas ziņas ar avotiem
+592|izlabot nelielu koda gabalu
+593|iztulkot vēstuli
+594|rakstīt taju, indonēziešu vai vjetnamiešu valodā
+595|Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

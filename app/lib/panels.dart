@@ -37,6 +37,9 @@ class AiPicker extends StatelessWidget {
           final t = T.of(context);
           final c = w.current!;
           return Gap([
+            Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
+            Text(t.aisDifferBody),
+            Text(t.aisCare, style: soft(context)),
             Text(t.pickBody),
             if (w.needsKeys) ...[
               heading(context, t.freeKeys),
@@ -91,7 +94,7 @@ class AiPicker extends StatelessWidget {
           const SizedBox(width: 8),
           Expanded(child: Text(a.name)),
         ]),
-        subtitle: Text('${a.maker} · ${t.goodFor(a.good.map((g) => goodWord(t, g)).join(', '))}'),
+        subtitle: Text('${a.maker} · ${strengths(t, a)}'),
         // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
         secondary: usable && !chosen
             ? null

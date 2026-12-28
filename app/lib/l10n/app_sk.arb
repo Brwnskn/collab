@@ -563,5 +563,18 @@
   "testerBody": "Táto kópia sa otvorí len na zariadení, ktoré Carl schválil. Pošli mu toto číslo a on ti pošle kód.",
   "testerPaste": "Vlož svoj kód",
   "testerWrong": "Tento kód nie je pre toto zariadenie alebo už vypršal.",
-  "testerOpen": "Otvoriť CollabRater"
+  "testerOpen": "Otvoriť CollabRater",
+  "aisDiffer": "Nie všetky AI sú rovnaké",
+  "aisDifferBody": "Každá má svoje silné stránky, preto sa pred výberom pozri, na čo sa hodí.",
+  "goodLaw": "právo",
+  "goodMedicine": "medicína",
+  "example": "Príklad: {what}",
+  "exChatgpt": "vyriešiť ťažkú matematickú úlohu krok za krokom",
+  "exClaude": "vytvoriť aplikáciu vo Flutteri alebo upraviť dlhú správu",
+  "exGemini": "vysvetliť tému z matematiky alebo prírodných vied",
+  "exPerplexity": "nájsť dnešné správy aj so zdrojmi",
+  "exGptOss": "opraviť malý kúsok kódu",
+  "exMistral": "preložiť list",
+  "exSea": "písať po thajsky, indonézsky alebo vietnamsky",
+  "aisCare": "V práve a medicíne je odpoveď len východiskový bod. Opýtaj sa právnika alebo lekára."
 }

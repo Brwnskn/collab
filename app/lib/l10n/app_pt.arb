@@ -563,5 +563,18 @@
   "testerBody": "Esta cópia só abre num dispositivo que o Carl aprovou. Envia-lhe este número e ele manda-te um código.",
   "testerPaste": "Cola o teu código",
   "testerWrong": "Esse código não é para este dispositivo ou já terminou.",
-  "testerOpen": "Abrir o CollabRater"
+  "testerOpen": "Abrir o CollabRater",
+  "aisDiffer": "As IA não são todas iguais",
+  "aisDifferBody": "Cada uma tem os seus pontos fortes, por isso vê para que serve melhor antes de escolheres.",
+  "goodLaw": "direito",
+  "goodMedicine": "medicina",
+  "example": "Exemplo: {what}",
+  "exChatgpt": "resolver um problema difícil de matemática passo a passo",
+  "exClaude": "criar uma aplicação em Flutter ou rever um relatório longo",
+  "exGemini": "explicar um tema de matemática ou de ciências",
+  "exPerplexity": "encontrar as notícias de hoje, com fontes",
+  "exGptOss": "corrigir um pequeno pedaço de código",
+  "exMistral": "traduzir uma carta",
+  "exSea": "escrever em tailandês, indonésio ou vietnamita",
+  "aisCare": "Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico."
 }

@@ -80,6 +80,17 @@ Menüyü aç, yapay zekânın adına dokun, Değiştir’e dokun ve başka bir y
 Yeni yapay zekâ önceki grup konuşmasını alabildiği kadarıyla alır. Konuşma çok uzunsa bir satır sana yalnızca en son bölümü aldığını söyler. Konuşmanın tamamı her zaman cihazında kalır. Yeni yapay zekâya daha önce eklediğin dosyaların adları söylenir, içlerinde ne olduğu söylenmez. Birini göndermek için artı düğmesine, sonra Kaynaklar’a dokun. Ücretli bir yapay zekâda önceki konuşmayı göndermek maliyetini artırabilir.
 
 # Yapay zekâ ekibin
+## Yapay zekâların hepsi aynı değildir
+Her birinin güçlü yanları farklıdır, bu yüzden seçmeden önce neye uygun olduğuna bak.
+ChatGPT: genel kullanım, matematik, kodlama, hukuk, tıp. Örnek: zor bir matematik problemini adım adım çözmek.
+Claude: yazma, kodlama, matematik, hukuk, tıp. Örnek: Flutter ile uygulama yapmak veya uzun bir raporu düzenlemek.
+Gemini: genel kullanım, matematik, hukuk, tıp. Örnek: bir matematik veya bilim konusunu açıklamak.
+Perplexity: araştırma. Örnek: bugünün haberlerini kaynaklarıyla bulmak.
+GPT-OSS 20B: genel kullanım, kodlama, matematik. Örnek: küçük bir kod parçasını düzeltmek.
+Mistral Small: yazma, diller. Örnek: bir mektubu çevirmek.
+SEA-LION v4: diller, genel kullanım. Örnek: Tayca, Endonezce veya Vietnamca yazmak.
+Bunlar genel güçlü yanlardır, söz değildir. Her yapay zekâ yanılabilir, bu yüzden önemli olanı kontrol et.
+Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.
 ## Ücretsiz anahtarlı yapay zekâlar
 Her yapay zekânın bir anahtara ihtiyacı vardır ve bazı şirketler bunu ücretsiz verir. Amerika Birleşik Devletleri’nde Gemini, GPT-OSS 20B ve Mistral Small için ücretsiz anahtar alabilirsin. Avrupa’da, Birleşik Krallık’ta ve İsviçre’de bunlar GPT-OSS 20B ve Mistral Small’dur. Güneydoğu Asya’da SEA-LION da vardır.
 Ücretsiz anahtarların, şirketin belirlediği sınırları vardır. Biri tükendiğinde bekle veya başka bir yapay zekâ kullan.

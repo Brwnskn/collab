@@ -80,6 +80,17 @@ Under dem finns AI:ns botar, och Gör till ledande, Byt ut och Färg.
 Den nya AI:n får det tidigare gruppsamtalet, så mycket den kan ta emot. Om samtalet är för långt säger en rad att den bara fick den senaste delen. Hela samtalet finns alltid kvar på din enhet. Den nya AI:n får veta namnen på filer som du lagt till tidigare, men inte vad som står i dem. Vill du skicka en trycker du på plusknappen och sedan på Källor. Med en betald AI kan det höja din kostnad att skicka det tidigare samtalet.
 
 # Ditt AI-team
+## Alla AI:er är inte likadana
+Var och en har sina egna styrkor, så se vad den är bra på innan du väljer.
+ChatGPT: allmän användning, matematik, programmering, juridik, medicin. Exempel: lösa ett svårt matteproblem steg för steg.
+Claude: skrivande, programmering, matematik, juridik, medicin. Exempel: bygga en app i Flutter eller redigera en lång rapport.
+Gemini: allmän användning, matematik, juridik, medicin. Exempel: förklara ett ämne i matematik eller naturvetenskap.
+Perplexity: research. Exempel: hitta dagens nyheter, med källor.
+GPT-OSS 20B: allmän användning, programmering, matematik. Exempel: laga en liten bit kod.
+Mistral Small: skrivande, språk. Exempel: översätta ett brev.
+SEA-LION v4: språk, allmän användning. Exempel: skriva på thailändska, indonesiska eller vietnamesiska.
+Det här är allmänna styrkor, inga löften. Alla AI:er kan ha fel, så kontrollera det som är viktigt.
+När det gäller juridik eller medicin är ett svar bara en utgångspunkt. Fråga en jurist eller en läkare.
 ## AI:er med gratisnyckel
 Varje AI behöver en nyckel, och vissa företag ger bort en gratis. I USA kan du få gratisnycklar till Gemini, GPT-OSS 20B och Mistral Small. I Europa, Storbritannien och Schweiz är det GPT-OSS 20B och Mistral Small. I Sydostasien finns också SEA-LION.
 Gratisnycklar har gränser som företaget bestämmer. När en tar slut får du vänta eller använda en annan AI.

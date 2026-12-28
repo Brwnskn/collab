@@ -9,7 +9,7 @@ import 'models.dart';
 /// What the app is asking an AI to do. The practice AIs answer by this.
 enum Ask { answer, support, combine, watchdog, codeReview, improve, safety, dispatch, work, check, report, filter }
 
-enum Good { general, writing, coding, math, research, languages }
+enum Good { general, writing, coding, math, research, languages, law, medicine }
 
 class AiInfo {
   const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}});
@@ -30,9 +30,9 @@ const allAis = [
   AiInfo('eurollm', 'EuroLLM 9B', 'European universities', {Good.languages, Good.writing}, regions: {'eu'}),
   AiInfo('apertus', 'Apertus 8B', 'Swiss public universities', {Good.languages, Good.general}, regions: {'eu'}),
   AiInfo('sea-lion', 'SEA-LION v4', 'AI Singapore', {Good.languages, Good.general}, regions: {'sea'}),
-  AiInfo('chatgpt', 'ChatGPT', 'OpenAI', {Good.general, Good.math, Good.coding}, own: true),
-  AiInfo('claude', 'Claude', 'Anthropic', {Good.writing, Good.coding}, own: true),
-  AiInfo('gemini', 'Gemini', 'Google', {Good.general, Good.math}, own: true),
+  AiInfo('chatgpt', 'ChatGPT', 'OpenAI', {Good.general, Good.math, Good.coding, Good.law, Good.medicine}, own: true),
+  AiInfo('claude', 'Claude', 'Anthropic', {Good.writing, Good.coding, Good.math, Good.law, Good.medicine}, own: true),
+  AiInfo('gemini', 'Gemini', 'Google', {Good.general, Good.math, Good.law, Good.medicine}, own: true),
   AiInfo('perplexity', 'Perplexity', 'Perplexity', {Good.research}, own: true),
   AiInfo('ollama', 'Ollama', 'Your own computer', {Good.general, Good.coding}, own: true),
 ];

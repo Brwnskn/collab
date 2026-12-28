@@ -563,5 +563,18 @@
   "testerBody": "Ez a példány csak olyan eszközön nyílik meg, amelyet Carl jóváhagyott. Küldd el neki ezt a számot, és ő küld neked egy kódot.",
   "testerPaste": "Illeszd be a kódodat",
   "testerWrong": "Ez a kód nem ehhez az eszközhöz tartozik, vagy lejárt.",
-  "testerOpen": "CollabRater megnyitása"
+  "testerOpen": "CollabRater megnyitása",
+  "aisDiffer": "Nem minden MI egyforma",
+  "aisDifferBody": "Mindegyiknek megvan a maga erőssége, ezért választás előtt nézd meg, miben jó.",
+  "goodLaw": "jog",
+  "goodMedicine": "orvostudomány",
+  "example": "Példa: {what}",
+  "exChatgpt": "egy nehéz matekfeladat megoldása lépésről lépésre",
+  "exClaude": "alkalmazás készítése Flutterben vagy egy hosszú jelentés szerkesztése",
+  "exGemini": "egy matematikai vagy természettudományos téma elmagyarázása",
+  "exPerplexity": "a mai hírek megkeresése forrásokkal",
+  "exGptOss": "egy kis kódrészlet kijavítása",
+  "exMistral": "egy levél lefordítása",
+  "exSea": "írás thai, indonéz vagy vietnámi nyelven",
+  "aisCare": "Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost."
 }
