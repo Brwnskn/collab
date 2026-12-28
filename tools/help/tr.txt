@@ -1,0 +1,413 @@
+# Başlarken
+## CollabRater’ı yükle
+1. Cihazındaki uygulama mağazasını aç ve tek kelime olarak yazılan CollabRater’ı ara.
+2. Yükle’yi seç ve bitmesini bekle.
+3. CollabRater’ı aç. Yüklenirken açılış sayfasını görürsün, sonra giriş yapabilirsin.
+CollabRater, Windows’ta ve Android 7 veya daha yeni sürümlerde çalışır.
+## Android’e özel bir test kopyası yükle
+1. Sana gönderilen dosyayı aç.
+2. Android sorarsa bu kaynaktan yüklemeye izin ver. Test kopyası bir mağazadan gelmediği için Android seni uyarabilir de.
+3. Uygulamayı aç. Telefonuna ait bir numara gösterir. Bu numarayı, kopyayı sana veren kişiye gönder.
+4. Sana geri gönderdiği kodu yapıştır ve CollabRater’ı aç.
+Kod yalnızca bir telefonda çalışır ve belirli bir günde sona erer.
+## Hesabını oluştur
+1. Hesap oluştur’u seç.
+2. Doğduğun ayı ve yılı seç, 18 yaşında veya daha büyük olduğunu söyleyen kutuyu işaretle ve Devam’a dokun. Doğum tarihin kaydedilmez.
+3. Güvenlik bildirimini oku ve kabul et.
+4. E-postanı yaz. Sana 6 haneli bir kod göndeririz.
+5. Kodu gir. 10 dakika geçerlidir.
+6. Kullanım koşullarını ve gizlilik bildirimini oku, kutuyu işaretle ve Kabul et ve devam et’e dokun. Bunları sonra yeniden okumak için Ayarlar’ı aç ve Güvenlik’i bul.
+Hatırlaman gereken bir parola yok. Yoğun günlerde yeni kişilerin sırasını beklemesi gerekebilir. Sıran geldiğinde sana e-posta göndeririz.
+## Başka bir cihazda giriş yap
+CollabRater’ı oraya yükle, Zaten hesabım var’ı seç ve aynı e-postayı gir. Planın seninle gelir. Sohbetlerin ve belgelerin gelmez, çünkü oluşturuldukları cihazda kalırlar. Onları taşımak için eski cihazda Yedekle’yi, yeni cihazda Geri yükle’yi kullan.
+## İlk sohbetin
+1. Listeden en fazla üç yapay zekâ seç veya zaten seçili olan üçünü bırak.
+2. Mesaj kutusuna ne istediğini yaz.
+3. Gönder’e dokun.
+Lider yapay zekâ grup adına yanıt verir. Destekleyen bir yapay zekâ, ekleyecek bir şeyi olduğunda veya aynı fikirde olmadığında söze girer.
+
+# Yuvarlak Masa
+## Yuvarlak Masa nedir
+Yuvarlak Masa, tek bir konuşmada sen ve en fazla üç yapay zekâdır. Ev sahibi sensin, bu yüzden her zaman bir yerin vardır ve orada başka kimin oturacağına sen karar verirsin.
+Masada kimin olduğunu görmek için soldaki menüyü aç. Listeyi açmak veya kapatmak için Yuvarlak Masa’ya dokun. Yanındaki sayı, üç yapay zekâ yerinden kaçının dolu olduğunu gösterir.
+## Küçük ekranlar
+Küçük bir telefonda veya telefon yan tutulduğunda her seferinde tek bir ekran görünür. Birini açınca önceki kapanır.
+1. Yuvarlak Masa’yı açmak için üstteki kişilere dokun. Her yapay zekâyı ve ne yaptığını gösterir.
+2. Bir yapay zekânın konuşmasını açmak için kutusuna dokun.
+3. Sohbete dönmek için X’e veya telefonun Geri düğmesine dokun.
+Bir ekran kapandığında hiçbir şey durmaz. Yapay zekâlar çalışmayı sürdürür, yazdığın kelimeler mesaj kutusunda kalır. Telefonu dik tutarsan daha fazla yer olur.
+## Kimin rengi hangisi
+Her yapay zekânın kendi rengi vardır. Kutusunun ve mesajlarının arkasında o renk olur, adı da her zaman görünür. Koyu renklerde yazı beyaza döner. Senin kutun ve mesajların siyah yazılı ve beyazdır.
+Üstteki küçük yüzler de aynı renklerdedir. Çizimdirler, gerçek insanlar değildir. O yapay zekânın konuşmasını açmak için yüze dokun.
+Bir yapay zekânın rengini değiştirmek için menüyü aç, Yuvarlak Masa’nın altında adına dokun, Renk’e dokun ve 160 renkten birini seç. Her sohbet botunun rengini görmek için menüyü aç, Diğer’e, sonra Sohbet botu renkleri’ne dokun. Daha önce yazdığı mesajlar eski renginde kalır.
+## Yapay zekâ ekle veya çıkar
+Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç’e dokun ve istediğini işaretle. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Ücretsiz planda yapay zekâlar için üç, ücretli planda sekiz yer vardır.
+## Yapay zekânın adının altındaki dört düğme
+Menüyü aç ve Yuvarlak Masa’nın altında bir yapay zekânın adına dokun. Dört düğme açılır. Yapay zekânın kutusunu açtığında da bunları görürsün.
+Talimatlar: yapay zekâya bu sohbetteki işinin ne olduğunu söyle.
+Ekle: bu yapay zekânın arkasında çalışan bir bot oluştur.
+Sil: bir botu kaldır. Bitirdiği iş kalır.
+Özel: yalnızca bu yapay zekâyla konuş.
+Bunların altında yapay zekânın botları ile Lider yap, Değiştir ve Renk bulunur.
+## Bir yapay zekâyı değiştirdiğinde ne olur?
+Menüyü aç, yapay zekânın adına dokun, Değiştir’e dokun ve başka bir yapay zekâ seç. Yenisi yeri, işi ve liderliği devralır. Baştan başlaman gerekmez. Konuşma kimin ayrıldığını ve kimin katıldığını gösterir, eski yapay zekânın yazdığı her şey kendi renginde, olduğu yerde kalır.
+Yeni yapay zekâ önceki grup konuşmasını alabildiği kadarıyla alır. Konuşma çok uzunsa bir satır sana yalnızca en son bölümü aldığını söyler. Konuşmanın tamamı her zaman cihazında kalır. Yeni yapay zekâya daha önce eklediğin dosyaların adları söylenir, içlerinde ne olduğu söylenmez. Birini göndermek için artı düğmesine, sonra Kaynaklar’a dokun. Ücretli bir yapay zekâda önceki konuşmayı göndermek maliyetini artırabilir.
+
+# Yapay zekâ ekibin
+## Ücretsiz anahtarlı yapay zekâlar
+Her yapay zekânın bir anahtara ihtiyacı vardır ve bazı şirketler bunu ücretsiz verir. Amerika Birleşik Devletleri’nde Gemini, GPT-OSS 20B ve Mistral Small için ücretsiz anahtar alabilirsin. Avrupa’da, Birleşik Krallık’ta ve İsviçre’de bunlar GPT-OSS 20B ve Mistral Small’dur. Güneydoğu Asya’da SEA-LION da vardır.
+Ücretsiz anahtarların, şirketin belirlediği sınırları vardır. Biri tükendiğinde bekle veya başka bir yapay zekâ kullan.
+Google ve Mistral, ücretsiz anahtarla yazdıklarını kendi yapay zekâlarını geliştirmek için kullanabilir. Onlara özel hiçbir şey gönderme.
+## Ücretli yapay zekâlar
+ChatGPT, Claude ve Perplexity, anahtarında kullandığın kadar senden ücret alır. Avrupa’da, Birleşik Krallık’ta ve İsviçre’de Gemini de alır. O şirkete doğrudan ödersin. CollabRater bu faturaya hiçbir şey eklemez.
+## Yapay zekâlarını seç
+Menüyü aç, Diğer’e, sonra Yapay zekâlar’a dokun. Veya Yuvarlak Masa’nın altındaki Yapay zekâlarını seç’e dokun. Ücretsiz ve ücretli olanlardan istediğin karışımda en fazla üç tanesini işaretle. Birini değiştirmek için önce onun işaretini kaldır, sonra başka birini işaretle.
+## Lider yapay zekâyı seç
+Lider yapay zekâ grup adına yanıt verir, böylece üç yanıt yerine tek ve net bir yanıt alırsın. Değiştirmek için herhangi bir yapay zekânın yanındaki Lider yap’a dokun. Hangisini seçeceğinden emin değil misin? Şunun için lider yapay zekâ öner bölümünde iş türünü seç, CollabRater o işte iyi olan birini seçer.
+## Her yapay zekâya bir iş ver
+Menüyü aç, Yuvarlak Masa’nın altında yapay zekânın adına, sonra Talimatlar’a dokun. Oraya “sayıları kontrol et” veya “yeni başlayanlar için yaz” gibi kısa bir iş yaz. Zorunlu değildir ve istediğin zaman değiştirebilirsin.
+## Yapay zekâlar aralarında konuşsun
+Yapay zekâlar arası ek turlar, yanıtı almadan önce yapay zekâların ne kadar tartışacağını belirler. 0’da lider yapay zekâ hemen yanıt verir. 1, 2 veya 3’te önce kendi aralarında görüşürler. Daha fazla tur daha uzun sürer, daha fazla mesaj kullanır ve kendi anahtarında daha pahalıya gelir.
+
+# Kendi anahtarların
+## Anahtar nedir
+CollabRater anahtar olmadan çalışamaz. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur.
+## Anahtar ekle
+1. Ayarlar’ı, sonra Anahtarların’ı aç.
+2. İstediğin yapay zekâyı bul ve anahtar sayfasını açan düğmeye dokun.
+3. Orada giriş yap, yeni bir anahtar oluştur ve kopyala.
+4. Geri dön, anahtarı yapıştır ve Test et ve kaydet’e dokun.
+CollabRater anahtarı kaydetmeden önce test eder.
+## Her anahtar nereden alınır
+Gemini: aistudio.google.com/apikey. Avrupa, Birleşik Krallık ve İsviçre dışında ücretsiz.
+GPT-OSS 20B: console.groq.com/keys. Ücretsiz. Şirketin adı Groq.
+Mistral Small: console.mistral.ai/api-keys. Ücretsiz ama telefon numaranı ister.
+SEA-LION: playground.sea-lion.ai. Ücretsiz, Google ile giriş yaparak.
+ChatGPT: platform.openai.com/api-keys. OpenAI’a ödersin.
+Claude: platform.claude.com/settings/keys. Anthropic’e ödersin.
+Perplexity: www.perplexity.ai/account/api/keys. Perplexity’ye ödersin.
+## Claude planındaki kredileri kullan
+Claude Max, Ultra ve Team planları burada kullanabileceğin krediler içerir: Max’te ayda 100 dolar, Ultra’da 200 dolar ve Team’de ortak kullanılan en fazla 500 dolar. Claude Free ve Pro bunları içermez. Yeni abone 7 gün bekler.
+1. Bir web tarayıcısında claude.ai’yi, sonra Settings’i, sonra Billing’i aç. Team planında bir sahip, Organization settings’i, sonra Billing’i açar.
+2. API credits altında Link organization’ı seç. Claude Console kuruluşunu seç veya bir tane oluştur. Bunu sonradan yalnızca Claude’un destek ekibi değiştirebilir.
+3. platform.claude.com/settings/keys sayfasını aç ve aynı kuruluşta bir anahtar oluştur.
+4. CollabRater’da Ayarlar’ı, sonra Anahtarların’ı aç. Anahtarı Claude’un altına yapıştır ve Test et ve kaydet’e dokun.
+Claude’un ödeme sayfasında otomatik yeniden yüklemeyi (auto-reload) kapalı bırak. Böylece krediler bittiğinde senden ücret alınmaz, iş durur. Ardından kendi satın aldığın krediler kullanılır. Kullanmadığın krediler sonraki aya aktarılmaz.
+## Google AI planındaki kredileri kullan
+Google AI Pro ayda 10 dolarlık Gemini kredisi, Ultra ise 40 veya 100 dolarlık kredi içerir. Burada ücretli bir Gemini anahtarıyla çalışırlar.
+1. aistudio.google.com adresini, planın ücretini ödeyen kişisel Google hesabıyla aç.
+2. Kredilerini almak için adımları izle. Google genellikle 5 dolarlık bir depozito ister.
+3. Orada ücretli bir anahtar oluştur ve aylık harcama üst sınırı belirle.
+4. CollabRater’da Ayarlar’ı, sonra Anahtarların’ı aç. Anahtarı Gemini’nin altına yapıştır ve Test et ve kaydet’e dokun.
+Krediler bittiğinde Google bundan sonra depozitonu kullanır.
+## Kendi anahtarında daha az harca
+Küçük işler için ücretsiz yapay zekâları kullan, ücretli olanı grubu yönetmek gibi zor kısım için sakla. Önceki mesajlar her seferinde yeniden gönderildiği için kısa sohbetler uzunlardan daha ucuzdur.
+## Anahtarlarından kim sorumlu
+Sen. CollabRater anahtar vermez, anahtarlardan, nasıl kullanıldıklarından veya ne kadar tuttuklarından sorumlu değildir. Anahtarı sana veren şirketin kurallarına uy ve anahtarını asla paylaşma.
+## Anahtarlarını güvende tut
+Anahtarların bu cihazda kilitli kalır ve asla CollabRater’a gitmez. Ek koruma için Anahtarlarımı parolayla kilitle’ye dokun. Bundan sonra uygulamayı her açtığında parolayı bir kez girersin. Kaybolan parola kurtarılamaz ama anahtarlarını yeniden ekleyebilirsin. Anahtarını asla kimseyle paylaşma.
+## Harcamana dikkat et
+CollabRater, yapay zekâ şirketlerinin senden ne kadar aldığını izlemez, çünkü fiyatları her an değişebilir. Faturana her şirketin web sitesinde bak. Çoğu, orada bir harcama sınırı belirlemene izin verir. Bunu ücretli bir anahtar kullanmadan önce yap.
+
+# Sohbet etmek
+## Mesaj gönder
+Mesaj kutusuna yaz ve Gönder’e dokun. Bilgisayarda Enter gönderir, Shift+Enter yeni satır başlatır. Yapay zekâlar çalışırken Gönder’in yerini Durdur alır.
+## Yalnızca bir yapay zekâya sor
+Mesajların masadaki her yapay zekâya gider. Yalnızca birine sormak için konuşmanın üstündeki kutusuna dokun. O zaman yalnızca o yapay zekâ yanıt verir. Herkese dönmek için kutuya yeniden dokun. Bu özel değildir: diğer yapay zekâlar oraya yazdıklarını yine de okuyabilir. Tek bir yapay zekâyla yalnız konuşmak için Özel’i kullan.
+## Dosya ekle
+Mesaj kutusunun yanındaki artı düğmesine dokun. Kamera, Fotoğraflar, Video veya Dosyalar’ı seç. Bir dosya en fazla 10 MB, bir video en fazla 14 MB olabilir. Aynı menüdeki Kaynaklar, bu sohbete eklediğin her dosyayı listeler, böylece birini yeniden kullanabilirsin. CollabRater metin, kod, Word, Excel, PDF ve resim okur. Ücretsiz yapay zekâlar metin, kod, Word ve Excel okur. Resimler için kendi anahtarınla çalışan ücretli bir yapay zekâ gerekir, PDF’ler için de öyle. Perplexity resimleri okur ama PDF’leri okumaz.
+## Video ekle
+1. Mesaj kutusunun yanındaki artı düğmesine dokun ve Video’yu seç.
+2. Cihazından bir video seç. En fazla 14 MB olabilir. Seninki daha büyükse önce video düzenleyicide kes.
+3. Hakkında ne bilmek istediğini yaz ve Gönder’e dokun.
+Bir videoyu yalnızca kendi anahtarınla çalışan Gemini izleyebilir. Diğer yapay zekâlar sana dosyayı okuyamadıklarını söyler. Video doğrudan cihazından yapay zekâ şirketine gider, asla bizim üzerimizden geçmez.
+## Yazmak yerine konuş
+Mikrofona dokun. Sorarsa Söylediklerimi yaz’ı seç. Sonra konuş. Sözlerin mesaj kutusuna girer ve sen Gönder’e dokunana kadar hiçbir şey gönderilmez. Cihazın sesini metne çevirir ve bunun için Microsoft’u, Google’ı veya cihazın üreticisini kullanabilir. CollabRater seni asla kaydetmez.
+## Yanıtları dinle
+Bir yanıtın altındaki Dinle’ye veya Tüm sohbeti dinle’ye dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
+## Web’de ara
+Ortak plan’ın yanındaki denetim düğmesine dokun ve Web araması’nı aç. Kendi anahtarınla çalışan yapay zekâlarda çalışır ve ek ücreti olabilir. Kaynaklar yanıtın altında listelenir, her birini dokunarak açabilirsin.
+## Tek bir birleşik yanıt al
+Birden fazla yapay zekâ yanıt verdiğinde Tek yanıtta birleştir’e dokun. Hepsinden oluşan tek bir yanıt alırsın.
+## İddiaları kontrol et
+Yanıtlardaki şüpheli bilgilerin aranması için İddiaları kontrol et’e dokun. Bekçi, açık olduğu sürece bunu kendisi yapar. İşaretleri kanıt değil uyarıdır ve her kontrol ek mesaj kullanır. Önemli olan her şeyi kendin de kontrol et.
+## Geçici sohbetler
+Saklamak istemediğin bir şey için Geçici sohbet’e dokun. Kaydedilmez ve uygulamayı kapattığında kaybolur.
+## Sohbetleri bul, yeniden adlandır ve sil
+Sohbetlerin soldaki menüde listelenir. Birini bulmak için Sohbetlerde ara’ya yaz. Yeniden adlandırmak, bir projeye taşımak, kaydetmek veya silmek için sohbetin yanındaki üç noktaya dokun. Silme geri alınamaz.
+## Sohbeti Word veya PDF olarak kaydet
+Sohbetin yanındaki üç noktaya, sonra Word olarak kaydet’e veya PDF olarak kaydet’e dokun.
+## İndirdiklerin nereye gider
+İndirilenler, cihazının indirilenler klasörünün içindeki CollabRater adlı klasöre gider. Uygulama klasörleri senin için oluşturur:
+Pictures içinde yapay zekânın yaptığı resimler için Created, senin resimlerin için Added vardır. Documents içinde Word, PDF ve metin bulunur. Audio, Video ve Backups gerisini tutar.
+Hiçbir şeyin üzerine yazılmaz. Bir ad kullanılıyorsa yeni dosyaya numara eklenir. Bir mesaj hangi klasöre gittiğini söyler. Android 9 veya daha eski telefonlar bunun yerine nereye kaydedileceğini sorar.
+## Artı düğmesindeki araçlar
+Mesaj kutusunun yanındaki artı düğmesine dokun. Dosyaların altında şu araçları bulursun:
+Resim oluştur: resmi tarif et ve Gönder’e dokun. ChatGPT veya Gemini için kendi anahtarın gerekir ve o şirket her resim için ücret alır. OpenAI önce hesabını doğrulamanı isteyebilir.
+Web araması: bu sohbet için aç veya kapat. Kendi anahtarınla çalışan yapay zekâlarda çalışır ve ek ücreti olabilir.
+Derin araştırma: kaynaklı, daha uzun bir yanıt. Kendi anahtarınla çalışan yapay zekâlarda web araması kullanır.
+Daha uzun düşün: zor sorular için. Yanıt daha uzun sürer.
+Çalış ve öğren: yanıtı hemen vermek yerine sana adım adım öğretir.
+Yazı düzenleyici: bir yazı sayfası açar.
+Yazı üslubu: normal, kısa, uzun, resmî, samimi veya basit kelimeler.
+Resim oluştur, Derin araştırma, Daha uzun düşün ve Çalış ve öğren tek bir mesaj için geçerlidir. Mesaj kutusunun üstündeki etiket neyin açık olduğunu gösterir. Kapatmak için üzerindeki X’e dokun.
+
+# Ortak plan
+## Ortak plan nedir
+Her sohbetin tek bir ortak planı vardır, böylece elinde üç farklı plan kalmaz. Yapay zekâlar değişiklik önerir. Sen onaylayana kadar plana hiçbir şey girmez.
+## Onayla veya reddet
+Öneri, yanıtın altında Onayla ve Reddet düğmeleriyle görünür. Ortak plan düğmesindeki kırmızı sayı, kaç önerinin seni beklediğini gösterir.
+## Planı kendin değiştir
+Ortak plan’ı aç. Bir satırı düzenlemek için kaleme, kaldırmak için çöp kutusuna, kendi satırını yazmak için Plana ekle’ye dokun. Hazır olduğunda kopyala veya Word ya da PDF olarak kaydet.
+
+# Yazı düzenleyici
+## Belge yaz
+Menüyü aç, Ek araçlar’a, sonra Yazı düzenleyici’ye dokun. Panoda açılır. Kaldırmak için X’e dokun. Belgeyi yeniden adlandırmak için üstteki ada dokun. Yazarken çalışman kendiliğinden kaydedilir. İnternet olmadan da yazabilirsin.
+## Görünümü değiştir
+Üstteki çubuk yazı tipini, boyutu, kalın, italik ve altı çizili yazıyı, başlıkları ve listeleri değiştirir. Tamamını görmek için çubuğu yana kaydır. Yazı tipleri Arial, Calibri, Georgia, Times New Roman, Verdana ve Courier New’dur. Alışılmış yazı tipin Ayarlar’da, Düzenleyici altındadır.
+## Yazımı geliştir
+Yazımı geliştir’e dokun. Telefonda bu, üstteki sihirli değnektir. CollabRater değişiklik önerir ve her biri için bir neden verir. Kabul et’e, Yoksay’a veya Ben böyle yazarım’a dokun. Sonuncusu, düzenleyiciye senin kendi kelimelerine dokunmamayı öğretir. Bunun için bir yapay zekâ gerekir. Düzenleyicinin geri kalanı onsuz çalışır.
+## Makine yazmış gibi duran metin
+Düzenleyici, makine yazmış gibi durabilecek metni işaretleyebilir. Bu tür kontroller sık sık yanılır, bu yüzden bunu yalnızca bir ipucu olarak gör. Ayarlar’da kapatabilirsin.
+## Metni sohbet ile düzenleyici arasında taşı
+Herhangi bir yanıtın altında Düzenleyiciye düğmesine dokun. Yanıt, Bitmiş işler’de ayrı bir belge olur ve orada açılır. Düzenleyicide üç nokta menüsünü aç ve Sohbete gönder’e dokun.
+## Kaydet, dışa aktar ve sil
+Belgelerin uygulamada kalır. Paylaşılacak veya yazdırılacak bir kopya için üç nokta menüsünü aç ve Word olarak kaydet’e veya PDF olarak kaydet’e dokun. Yeni belge ve Sil aynı menüdedir.
+
+# Bot ekipleri
+## Ekip nedir
+Yuvarlak Masa’daki bir yapay zekâ kendi botlarını yönetebilir. Sen liderle konuşursun, botları onun arkasında çalışır. Tek bir anahtar lideri ve tüm botlarını çalıştırır, bu yüzden her biri için hesap gerekmez.
+Botlar CollabRater’da oluşturulur. Bot; bir ad, bir iş ve onu çalıştıran yapay zekâdır. Oluşturduğun botlar her sohbette kullanılabilir.
+## Adım adım ekip kur
+Bu örnekte ChatGPT, Claude ve Gemini var. Anahtarı olan her yapay zekâ aynı şekilde çalışır.
+1. Her yapay zekâ için bir anahtar ekle, sonra üçünü de Yuvarlak Masa’ya oturt.
+2. Menüyü aç ve ChatGPT’ye dokun. Talimatlar’a dokun ve şunu yaz: Ana işi sen yönetiyorsun. Her botun işini kontrol et.
+3. Ekle’ye dokun. Bota bir ad ve bir iş ver. Onu hangi yapay zekânın çalıştıracağını seç. Bundan kaç tane, bir kerede 20 taneye kadar oluşturur.
+4. CollabRater anahtarı test eder ve bot çalıştırıp çalıştıramayacağını söyler. Bot ekle’ye dokun.
+5. Aynısını Claude’un altında yap. Talimatları şöyle olabilir: İşi incele ve sorunları ara.
+6. Gemini’ye şu talimatları ver: Diğerlerinin neyi kaçırdığını kontrol et. Onun bota ihtiyacı yok.
+Her lider için iki botla başla. Bu iyi çalıştığında daha fazlasını ekle.
+## Ekibe bir iş ver
+1. Mesaj kutusunun altındaki Ekip işi’ne dokun. Küçük bir telefonda bu, menüde Yuvarlak Masa’nın altındadır.
+2. Dağıtıcı sorar: Ne yaratıyoruz? Yanıtını yaz ve gönder.
+3. Sorar: Ne yapmak istiyorsun? Bunu da yanıtla. Sen ikisini de yanıtlayana kadar hiçbir iş dağıtılmaz.
+4. Kimin ne yapacağını ve kimin anahtarıyla çalışacağını gösteren bir liste görürsün. Bir işi X’iyle kaldırırsın.
+5. Ekibi başlat’a dokun. Bundan önce hiçbir şey başlamaz.
+Dağıtıcı, işleri dağıtan yapay zekâdır. Ücretsiz bir tanesi yeterlidir. Onu Ortak plan’ın yanındaki denetim düğmesinden seç.
+## Ekip çalışırken
+Yapay zekâlarla konuşmaya devam edebilirsin. Her botun yanındaki küçük bir nokta ve bir kelime, onun beklediğini, çalıştığını, bitirdiğini, durdurulduğunu veya başaramadığını gösterir. İşini okumak için bota dokun.
+Lider her botun işini kontrol eder ve zayıf işi geri gönderir. Kaç kez olacağını Ortak plan’ın yanındaki denetim düğmesinden sen seçersin.
+Uygulamayı açık tut. Telefon, arka plandaki bir uygulamayı duraklatabilir. Böyle olursa CollabRater’ı yeniden aç ve Devam et’e dokun.
+## Ekibi durdur
+Mesaj kutusunun yanındaki kare düğmeye dokun. Yapay zekâları ve tüm botları durdurur. Biten iş kalır. Sürdürmek için Devam et’e, bitirmek için İptal’e dokun.
+## Süzgeç ne yapar
+İki yapay zekâ doğru olmayan bir şeyde anlaşabilir. Süzgeç, masandaki lider olmayan son yapay zekâdır. Eşitlikleri bozmaz. Yanlış, uydurma veya dayanaksız iddiaları arar, lider yapay zekâ da iş ilerlemeden önce bunları düzeltir.
+Masada en az iki yapay zekâ gerekir. Yine de bir şeyi kaçırabilir, bu yüzden önemli olanı kontrol et.
+## Botların parasını kim öder
+Sen, kendi anahtarlarınla. Yapay zekâ şirketine doğrudan ödersin, CollabRater bu faturaya asla bir şey eklemez, onu izlemez ve görmez. Senin anahtarın olmadan hiçbir bot çalışmaz.
+Daha fazla bot daha fazla kullanır. Bir ekibi başlatmadan önce her yapay zekâ şirketinin web sitesinde bir harcama sınırı belirle. Ücretli anahtarla bot eklediğinde bir düğme seni oraya götürür.
+Daha az harcamak için liderin güçlü bir yapay zekâ olsun, botlara ise ücretsiz bir anahtar veya ucuz bir model ver. Ücretsiz anahtardaki botlar onun sınırını paylaşır, bu yüzden beklemeleri gerekebilir.
+## Kendi bilgisayarında ücretsiz yapay zekâlar kullan
+Ollama, yapay zekâları kendi bilgisayarında çalıştıran ücretsiz bir programdır. Bunlar için kimse senden ücret almaz ve yazdıkların evinde kalır.
+1. Ollama’yı ollama.com adresinden bilgisayarına yükle. Bilgisayara yaklaşık 16 GB bellek gerekir.
+2. Ollama’da gpt-oss:20b gibi bir yapay zekâ indir.
+3. Ollama’nın ayarlarında kendi ağından erişime izin ver.
+4. CollabRater’da Ayarlar’ı, sonra Anahtarların’ı aç ve Ollama’yı bul. Bilgisayarının adresini, örneğin 192.168.1.20 yaz ve Test et ve kaydet’e dokun.
+Telefon ve bilgisayar aynı Wi-Fi’da olmalıdır. Botlar orada birer birer çalışır, bu yüzden daha yavaştırlar.
+
+# Özel konuşmalar
+## Tek bir yapay zekâyla yalnız konuş
+Menüyü aç, yapay zekânın adına, sonra Özel’e dokun. Ana ekran kapanır ve yalnızca ikiniz için, üstünde yapay zekânın adı kendi renginde olan bir ekran açılır. Geri dönmek için Özeli kapat’a dokun.
+Diğer yapay zekâlar orada söylenenleri asla almaz. Konuştuğun yapay zekâ, masada oturduğu sürece grup konuşmasını bilir. Güvenlik kontrolünü de aynı yapay zekâ yapar.
+Grubun mesaj kutusuna yazdıkların orada seni bekler.
+## Özel bir mesajı paylaş
+Mesajın altındaki Masayla paylaş’a dokun. CollabRater önce sana sorar. Gruba yalnızca o tek mesaj gider.
+## Tek bir bota iş ver
+Özel ekranda yapay zekânın botlarını görürsün. Bir botun yanındaki yazı altlığına dokun, işi yaz ve gönder. Sonuç özel ekrana geri gelir.
+## Bir yapay zekâ masadan ayrıldığında
+Özel konuşman kalır. Menüyü aç, onu Yuvarlak Masa’nın altında bulursun.
+
+# Bitmiş işler ve araçlar
+## Bitmiş işleri bul, değiştir ve indir
+Ortak plan’ın yanındaki kutu düğmesine veya menüdeki Bitmiş işler’e dokun. Ekiplerinin bitirdikleri ve düzenleyicide açtığın yanıtlar, en yenisi üstte olmak üzere orada listelenir.
+Açmak için birine dokun. Hemen değiştirebilirsin ve kendiliğinden kaydedilir. İndirmek için yanındaki oka dokun ve Word, PDF veya metni seç. Bunun için yapay zekâ gerekmez.
+## Kendiliğinden kapanan pencereler
+Bir ekip bitirdiğinde işi kendiliğinden açılır. 30 sakin saniyeden sonra yer kaplamasın diye o pencere yeniden kapanır. Son on saniyede uygulama sana sorar.
+Açık tut: sen kapatana kadar kalır.
+Kapat: hemen kapanır.
+Hiçbir şey yapmazsan kapanır. İşin her zaman kaydedilir ve hiçbir şey çalışmayı bırakmaz.
+Dokunmak, kaydırmak veya yazmak 30 saniyeyi yeniden başlatır. Senin açtığın bir pencere asla kendiliğinden kapanmaz. Süreyi değiştirmek için Ayarlar’ı aç ve Pencere yönetimi’ni bul. 10 saniye ile 30 dakika arasında seçebilirsin.
+## Kaynaklar
+Kaynaklar, eklediğin dosyalar ve yapay zekâlara hatırlamalarını söylediğin şeylerdir. 8 inçten büyük ekranlarda bitmiş işlerinin altında listelenirler. Beşten fazla bitmiş işin olduğunda kenara çekilirler. Her cihazda hepsi artı düğmesindedir.
+## Ek araçlar
+Ek araçlar, ihtiyaç duyduğunda panoya koyduğun şeylerdir. Menüyü aç ve Ek araçlar’a dokun. Birini panoya koymak için ona, kaldırmak için X’ine dokun.
+Listede yazı düzenleyici, ses karıştırıcı, ses düzenleyici, video düzenleyici ve Google Meet, Microsoft Teams ile Zoom görüntülü aramaları için düğmeler vardır.
+## Sesleri karıştır
+Ses karıştırıcının 3, 5, 7, 11, 17 veya 19 kanalı vardır. Bir kanalda ses aç, sonra ne kadar yüksek olacağını, ne kadar solda veya sağda duracağını ve ne zaman başlayacağını ayarla. Duymak için Çal’a, saklamak için WAV olarak kaydet’e dokun. Android telefonlarda ve tabletlerde çalışır.
+## Ses veya video kes
+Ses düzenleyicide bir sesin iki ucunu da kesebilir, yüksekliğini değiştirebilir, yavaşça açılıp kısılmasını sağlayabilirsin. Video düzenleyicide bir videonun iki ucunu da kesebilir ve sesini kaldırabilirsin. Video yalnızca tam bir karede başlayabildiği için kesim, seçtiğin yerden bir an önce başlayabilir. Kendi dosyaların asla değiştirilmez. İkisi de Android telefonlarda ve tabletlerde çalışır.
+## Görüntülü aramalar: nasıl çalışır
+CollabRater’ın kendi görüntülü araması yoktur. Düğmeleri Google Meet, Microsoft Teams veya Zoom’u açar. Orada kendi hesabını kullanırsın ve aramayı kendi koşulları ve fiyatlarıyla o şirket yürütür.
+1. Menüyü aç ve Ek araçlar’a dokun.
+2. Google Meet, Microsoft Teams veya Zoom’a dokun. Panoda açılır.
+3. Yeni arama başlat’a dokun veya davetteki bağlantıyı yapıştırıp Aramaya katıl’a dokun.
+4. Hizmet kendi uygulamasında, uygulama sende yoksa tarayıcında açılır.
+5. İstediğin zaman CollabRater’a dön. Sohbetin bıraktığın yerdedir.
+## Google Meet’i bağla
+1. Google Meet uygulamasını uygulama mağazandan yükle veya tarayıcıyı kullan.
+2. Orada Google hesabınla giriş yap.
+3. CollabRater’da menüyü aç, Ek araçlar’a, sonra Google Meet’e, sonra Yeni arama başlat’a dokun.
+4. Google Meet’te aramanın bağlantısını kopyala ve diğerlerine gönder.
+Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. meet.google.com ile başlar. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
+## Microsoft Teams’i bağla
+1. Microsoft Teams uygulamasını uygulama mağazandan yükle veya tarayıcıyı kullan.
+2. Orada Microsoft hesabınla giriş yap.
+3. CollabRater’da menüyü aç, Ek araçlar’a, sonra Microsoft Teams’e, sonra Yeni arama başlat’a dokun.
+4. Teams’te bir toplantı başlat, bağlantısını kopyala ve diğerlerine gönder.
+Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçinde teams.microsoft.com veya teams.live.com bulunur. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
+## Zoom’u bağla
+1. Zoom uygulamasını uygulama mağazandan yükle veya tarayıcıyı kullan.
+2. Orada Zoom hesabınla giriş yap.
+3. CollabRater’da menüyü aç, Ek araçlar’a, sonra Zoom’a, sonra Yeni arama başlat’a dokun.
+4. Zoom’da davet bağlantısını kopyala ve diğerlerine gönder.
+Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçinde zoom.us bulunur. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
+## Yapay zekâlarınla sesli konuş
+Bu, Android telefonlarda ve tabletlerde çalışır.
+1. Mikrofona dokun ve Konuşma’yı seç.
+2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
+3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
+Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Sözlerini telefonunun konuşma hizmeti dinler.
+## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
+Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.
+Yapay zekâlarının bir Google belgesini, Google tablosunu veya GitHub’daki bir dosyayı okuması için:
+1. Dosyayı, bağlantıya sahip herkesin açabileceği şekilde paylaş ve bağlantıyı kopyala.
+2. CollabRater’da Google Docs’a veya GitHub’a dokun, bağlantıyı yapıştır ve Mesajıma ekle’ye dokun.
+3. Sorunu yaz ve gönder.
+Yapay zekâlar yalnızca o dosyadaki kelimeleri okur. Hesabında gezinemez ve orada hiçbir şeyi değiştiremezler.
+## E-posta yaz
+1. Menüyü aç, Ek araçlar’a, sonra E-posta’ya dokun.
+2. Kime gideceğini, konuyu ve mesajı yaz.
+3. E-posta uygulamam’a, Gmail’e veya Outlook’a dokun. Orada, içinde senin kelimelerin olan yeni bir e-posta açılır.
+4. Gözden geçir ve oradan gönder.
+Bitmiş bir işi e-postayla göndermek için yanındaki indirme okuna, sonra E-postayla gönder’e dokun. Düzenleyicide bu, üç nokta menüsündedir. Uzun işler kopyalanır, e-postaya yapıştırman gerekir. Word veya PDF dosyası olarak göndermek için önce dosyayı kaydet, sonra e-postaya ekle.
+CollabRater e-postana asla giriş yapmaz ve posta kutunu asla görmez. Yapay zekâlar e-posta okuyamaz veya gönderemez.
+
+# Kodla çalışmak
+## Kod iste
+Neye ihtiyacın olduğunu söyle ve programlama dilini belirt. Kod, renkleri ve bir Kopyala düğmesiyle kendi kutusunda görünür.
+## Bu kodu incele
+Kod içeren bir yanıtın altında Bu kodu incele’ye dokun. Kod kontrol edilir ve bakman gereken şeylerin listesini alırsın. Koda güvenmeden önce onu her zaman dene.
+
+# Projeler
+## Bir işi bir arada tut
+Projeler’i aç ve Yeni proje’ye dokun. Bir proje, tek bir işin sohbetlerini, belgelerini ve dosyalarını tutar. Bir dosyayı bir kez ekle, o projenin her sohbetinde kullanabilirsin.
+## Taşı veya sil
+Bir sohbeti taşımak için yanındaki üç noktaya, sonra Projeye taşı’ya dokun. Bir projeyi silmek dosyalarını kaldırır ama sohbetleri ve belgeleri kalır.
+
+# Planlar ve sınırlar
+## Ücretsiz plan sana ne verir
+Kendi anahtarlarınla haftada 10 saat etkin süren olur. Süre, bir bot ekibi senin için çalışırken de sayılır. Hepsini bir kerede veya günde yaklaşık 1 saat 26 dakika olarak kullan. Bittiğinde sohbet pazartesiye kadar durur. Kalan mesajların ve süren tek bir kutuda, her biri kendi satırındadır. İkisi de kullandıkça azalır. Reklam da görürsün.
+## Mesajların veya süren bittiğinde
+Mesaj kutusunun altındaki kutu, beş veya daha az mesaj kaldığında ve bir saat veya daha az süre kaldığında seni uyarır. Biri bittiğinde kutu hangisi olduğunu söyler. Mesajlar ertesi gün, süre pazartesi yeniden başlar. Bu 20 mesaj yalnızca sınırlı ücretsiz yapay zekâlar için sayılır. Ücretli planda bu sınırların ikisi de yoktur.
+## Etkin süre nasıl sayılır
+Süre, sen sohbet ederken herkes için bir kez sayılır. Otuz botla geçen bir saat yine bir saattir. 10 dakika boyunca hiçbir şey olmadığında duraklar. Saatlerin bitmiş olsa bile eski sohbetleri ve planları her zaman okuyabilirsin.
+## Ücretli plan sana ne verir
+Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur, reklam yoktur ve masada üç yerine sekiz yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
+## İptal et
+Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
+
+# Gizlilik ve yedekler
+## Çalışmaların nerede saklanır
+Sohbetlerin, özel konuşmaların, botların, belgelerin ve anahtarların bu cihazda kilitli kalır. Mesajların doğrudan cihazından, anahtarlarını eklediğin yapay zekâ şirketlerine gider. Her biri kendi gizlilik kurallarına uyar.
+## Yedek al
+1. Ayarlar’ı aç ve Gizlilik ve veriler’i bul.
+2. Yedekle’ye dokun ve 8 veya daha fazla karakterli bir parola seç.
+3. Dosyayı bu cihazdan uzakta, güvenli bir yere kaydet.
+Kaybolan yedek parolası kurtarılamaz. Yapay zekâ anahtarların yedekte yoktur. Özel konuşmalar, botlar ve bitmiş işler vardır.
+## Kendi bulutuna yedekle
+Yalnızca telefonda duran bir yedek, telefonla birlikte kaybolur. Ayarlar’ı aç, Gizlilik ve veriler’i bul ve Bulutuma yedekle’ye dokun. CollabRater önce dosyayı parolanla kilitler. Sonra telefon nereye koyacağını sorar. Google Drive’ı, OneDrive’ı veya telefonundaki başka bir depolama uygulamasını seç.
+Depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. B² kopya tutmaz ve dosyayı açamaz. Geri getirmek için Geri yükle’ye dokun ve dosyayı aynı yerden seç.
+## Yedeği geri yükle
+Ayarlar’ı aç, Geri yükle’ye dokun, dosyayı seç ve parolasını gir. Cihazda zaten bulunan hiçbir şey kaldırılmaz.
+## Sohbetleri veya hesabını sil
+Bu cihazdaki tüm sohbetleri silmek için Ayarlar’ı aç ve Tüm sohbetleri sil’e dokun. Hesabını silmek için Hesabın’ı aç ve Hesabımı sil’e dokun. İkisi de geri alınamaz.
+
+# Güvenlik
+## Neye izin verilmez
+CollabRater’ı tehdit etmek veya herhangi birine zarar vermeyi planlamak ya da zarar vermek için kullanamazsın. Mesajlar gönderilmeden önce kontrol edilir. Biri durdurulursa uygulama nedenini söyler. Karanlık veya şiddet içeren hikâyelere izin vardır, insanlara zarar vermeye yönelik gerçek talimatlara yoktur.
+## Sen veya başkası tehlikedeyse
+Bulunduğun yerdeki acil durum numarasını ara. CollabRater bir acil durum hizmeti değildir ve hiç kimse her sohbeti izlemez.
+## Hesap bildir
+Bir hesabın 18 yaşından küçük birine ait olduğunu düşünüyorsan Ayarlar’ı aç ve Hesap bildir’e dokun. Her bildirimi bir insan inceler.
+## Hesabın engellendiyse
+Bir hesap, 18 yaşından küçük birine ait görünüyorsa engellenebilir. 18 yaşında veya daha büyüksen Hesabımın engelini kaldır’a dokun, e-postayla onayla ve kartla bir kez 50 ABD senti öde. Hesabı bir insan engellediyse yeniden bir insanın incelemesi gerekir.
+
+# Ayarlar
+## Kendine göre ayarla
+Ayarlar’da dil, açık veya koyu görünüm, yazı tipi, metin boyutu, yanıt uzunluğu ve yapay zekâların yanıt verdiği dil bulunur. Kalıcı talimatlar her sohbete girer, bu yüzden yoksa sürekli tekrarlayacağın her şeyi oraya yaz.
+## Gelişmiş ayarlar
+Yaratıcılık, yanıtları daha temkinli veya daha şaşırtıcı yapar. En uzun yanıt, bir yapay zekânın bir kerede ne kadar yazabileceğini belirler. Çoğu kişi ikisini de olduğu gibi bırakabilir.
+
+# Sorun giderme
+## Uygulama yavaş veya açılması uzun sürüyor
+1. Kullanmadığın diğer uygulamaları kapat.
+2. Cihazı yeniden başlat.
+3. Boş alanı kontrol et. Neredeyse dolu bir cihaz yavaşlar.
+4. En son güncellemeleri yükle.
+Bellek kartı dosyalar için daha fazla yer sağlar ama çalışma belleği eklemez.
+## Bir yapay zekâ yanıt vermiyor
+Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin.
+## Kodlu e-posta gelmiyor
+E-postanın doğru yazıldığını kontrol et, sonra spam klasörüne bak. Yeni bir kod istemeden önce bir dakika bekle. Yalnızca en yeni kod çalışır.
+## Anahtarım kabul edilmiyor
+Anahtarın tamamını, boşluk olmadan yeniden kopyala. O şirketteki hesabında para olduğunu kontrol et. Yine olmazsa şirketin anahtar sayfasında yeni bir anahtar oluştur.
+## Mikrofon çalışmıyor
+Cihazının sesle yazmaya izin verdiğini kontrol et. Telefonda klavyedeki mikrofon da çalışır.
+## Ses yok
+Medya sesini aç. Cihazda hiç ses yoksa metin okuma ayarlarından bir tane ekle.
+## Sohbetlerim kayboldu
+Sohbetler oluşturuldukları cihazda kalır, geçici sohbetler ise asla kaydedilmez. Yedeğin varsa Ayarlar’daki Geri yükle’yi kullan.
+
+# Sorular ve yanıtlar
+## CollabRater bir yapay zekâ mı?
+Hayır. CollabRater, farklı şirketlerin yapay zekâlarının birlikte çalıştığı yerdir. Yapay zekâları o şirketler yapar ve işletir.
+## Ücretsiz mi?
+Sınırları ve reklamları olan ücretsiz bir plan vardır. Ücretli plan süre sınırını, günlük mesaj sınırını ve reklamları kaldırır.
+## Başlamak için kredi kartı gerekiyor mu?
+Hayır. E-postanla giriş yapar ve 18 yaşında veya daha büyük olduğunu onaylarsın. Ödeme yöntemi yalnızca ücretli planı seçersen gerekir. Yapay zekâ şirketleri ücretli anahtarlar için kendi adlarına kart isteyebilir.
+## Neden birden fazla yapay zekâ kullanayım?
+Her yapay zekâ farklı şeylerde iyidir ve biri, diğerinin kaçırdığını fark edebilir. Yine de hepsi yanılabilir, bu yüzden önemli olanı kontrol et.
+## CollabRater ne için ücret alır?
+Hizmet için: yapay zekâlarının birlikte çalıştığı ortak alan. Yapay zekâ modelleri için ücret almaz.
+## Zaten Claude veya Google AI için ödeme yapıyorum. Burada kullanabilir miyim?
+Evet, planın kredi içeriyorsa. Claude Max, Ultra ve Team içerir, Google AI Pro ve Ultra da içerir. Adımlar için Kendi anahtarların bölümüne bak.
+## Zaten ChatGPT için ödeme yapıyorum. Burada kullanabilir miyim?
+Henüz değil. OpenAI, onayladığı uygulamaların ChatGPT planını kullanmasına izin veriyor ama CollabRater bugün bunlardan biri değil. Şimdilik bir anahtara ihtiyacın var ve OpenAI onun kullanımını ayrıca ücretlendirir. ChatGPT parolanı CollabRater’a asla yazma.
+## Sohbetlerimi görebiliyor musunuz?
+Hayır. Sohbetlerin bizde değil, senin cihazında saklanır. Mesajların doğrudan, anahtarlarını eklediğin yapay zekâ şirketlerine gider. Bu yapay zekâlardan biri önce onları güvenlik için kontrol eder.
+## Yapay zekâ şirketleri sohbetlerimi görür mü?
+Evet. Kullandığın her yapay zekâ konuşmayı alır, yoksa yanıt veremezdi. Her şirketin kendi gizlilik kuralları vardır.
+## İnternet olmadan çalışır mı?
+Sohbetlerini ve planlarını açabilir, düzenleyicide yazabilirsin. Yapay zekâların internete ihtiyacı vardır.
+## Birden fazla cihazda kullanabilir miyim?
+Evet. Tek hesap ve tek plan tüm cihazlarında çalışır. Sohbetler, bir yedekle taşımadığın sürece oluşturuldukları cihazda kalır.
+## Saatlerim neden bitti?
+Ücretsiz planda haftada 10 etkin saat vardır. Pazartesi yeniden başlar. Ücretli planda süre sınırı yoktur.
+## Bir yapay zekâ neden sınırına ulaştığını söyledi?
+Bu sınırı CollabRater değil, o yapay zekânın şirketi belirler. Daha sonra dene, başka bir yapay zekâ seç veya kendi anahtarını kullan.
+## Yaptıklarımdan kim sorumlu?
+Sen. CollabRater’da ne yapacağına ve onu nasıl kullanacağına, paylaşacağına veya satacağına sen karar verirsin. Doğru ve yasal olduğunu, başkasına ait olmadığını kontrol et.
+## Yapay zekâlar yanılabilir mi?
+Evet. Yapay zekâlar kendinden emin görünüp yine de yanılabilir. Bekçi’yi kullan, kaynakları aç ve tıbbi, hukuki veya mali her konuda bir uzmana danış.
+## İçinde şiddet olan bir hikâye için kullanabilir miyim?
+Evet, uydurma hikâyeler için. Ayarlar’da, Hikâyelerde şiddet bölümünde ne kadar güçlü olabileceğini seç. Her yapay zekâ şirketinin de kendi kuralları vardır.
+## Çocuğum kullanabilir mi?
+Hayır. CollabRater, 18 yaşında veya daha büyük yetişkinler içindir.
+## Hangi dilleri konuşuyor?
+Uygulama 33 dilde sunulur: Avrupa Birliği’nin 24 resmî dilinin tamamı ile Arapça, Basitleştirilmiş Çince, Bengalce, Geleneksel Çince, Hintçe, Japonca, Rusça, Türkçe ve Ukraynaca. Dili değiştirmek için menüyü aç, Diğer’e, sonra Ayarlar’a, sonra Dil’e dokun. Yapay zekâların yanıtları için çok daha fazla dil arasından seçebilirsin.
+## Nasıl iptal ederim?
+Ödeme yaptığın mağazada. Ücretli plan ay sonuna kadar senindir.
+## Reklamları nasıl kaldırırım?
+Ücretli planda reklam yoktur.
+## Uygulamayı nasıl güncellerim?
+Uygulama mağazanı aç, CollabRater’ı bul ve Güncelle’yi seç. Sohbetlerin kalır.
