@@ -1665,6 +1665,29 @@ void main() {
       });
     }
 
+    testWidgets('photos have their own folder in the sources', (tester) async {
+      final world = await open(tester, size: const Size(411, 890), signIn: true);
+      final dot = base64Decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==');
+      world.w.current!.messages.add(Message(who: 'user', name: 'You', text: 'Look', files: [
+        Attachment(name: 'shop.png', mime: 'image/png', bytes: dot),
+        Attachment(name: 'prices.txt', mime: 'text/plain', bytes: Uint8List(0), text: '10'),
+      ]));
+      world.w.changed();
+      await tester.pumpAndSettle();
+      await tap(tester, find.byKey(const Key('plus')));
+      await tap(tester, find.text('Sources'));
+      expect(find.text('prices.txt'), findsWidgets);
+      await tap(tester, find.byKey(const Key('photosFolder')));
+      expect(find.byKey(const Key('photo-0')), findsOneWidget);
+      expect(find.byKey(const Key('photo-1')), findsNothing);
+      await tap(tester, find.byKey(const Key('photo-0')));
+      await tap(tester, find.widgetWithText(FilledButton, 'Add to my message').first);
+      expect(find.widgetWithText(InputChip, 'shop.png'), findsOneWidget);
+      expect(find.byKey(const Key('photosFolder')), findsNothing, reason: 'the folder closes when a photo is used');
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
     testWidgets('the user chooses the font in Settings, and it is kept', (tester) async {
       final world = await open(tester, signIn: true);
       String? font() => Theme.of(tester.element(find.byKey(const Key('message')))).textTheme.bodyMedium?.fontFamily;

@@ -497,3 +497,4 @@ talk|Talk|Sprechen
 talkEnd|End the talk|Gespräch beenden
 screenFont|Font|Schriftart
 fontClear|Clear and easy to read|Klar und gut lesbar
+noPhotos|Photos you add to a chat are kept here.|Fotos, die du zu einem Chat hinzufügst, findest du hier.

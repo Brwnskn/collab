@@ -115,14 +115,24 @@ class SourceList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final files = sourceFiles(w);
+    final all = sourceFiles(w);
+    final photos = [for (final f in all) if (f.mime.startsWith('image/')) f];
+    final files = [for (final f in all) if (!f.mime.startsWith('image/')) f];
     final remember = w.settings.instructions.trim();
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      if (files.isEmpty && remember.isEmpty) Text(t.noSources, style: soft(context)),
+      if (all.isEmpty && remember.isEmpty) Text(t.noSources, style: soft(context)),
+      // The photos have a folder of their own.
+      ListTile(
+        key: const Key('photosFolder'),
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.photo_library_outlined),
+        title: Text('${t.photos} · ${photos.length}'),
+        onTap: () => showPhotos(context, photos, onFile),
+      ),
       for (final f in files)
         ListTile(
           contentPadding: EdgeInsets.zero,
-          leading: Icon(f.mime.startsWith('image/') ? Icons.image_outlined : Icons.attach_file),
+          leading: const Icon(Icons.attach_file),
           title: Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
           onTap: () => showSource(context, f, onFile),
         ),
@@ -137,6 +147,34 @@ class SourceList extends StatelessWidget {
     ]);
   }
 }
+
+/// The photos folder. Tapping a photo opens it large, to use again or to save.
+Future<void> showPhotos(BuildContext context, List<Attachment> photos, ValueChanged<Attachment> onFile) => showPanel(
+      context,
+      T.of(context).photos,
+      width: 480,
+      (panel) => photos.isEmpty
+          ? Text(T.of(panel).noPhotos)
+          : Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final (i, f) in photos.indexed)
+                Semantics(
+                  button: true,
+                  label: f.name,
+                  child: InkWell(
+                    key: Key('photo-$i'),
+                    onTap: () => showSource(panel, f, (f) {
+                      Navigator.pop(panel);
+                      onFile(f);
+                    }),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(8),
+                      child: Image.memory(f.bytes, width: 104, height: 104, fit: BoxFit.cover, cacheWidth: 312,
+                          errorBuilder: (_, __, ___) => const SizedBox.square(dimension: 104, child: Icon(Icons.broken_image_outlined))),
+                    ),
+                  ),
+                ),
+            ]),
+    );
 
 Future<void> showSources(BuildContext context, Workspace w, ValueChanged<Attachment> onFile) => showPanel(
       context,
