@@ -376,7 +376,7 @@
   "joinedTable": "{ai} prisijungė prie apskritojo stalo.",
   "leftTable": "{ai} paliko apskritąjį stalą.",
   "colorsTitle": "Pokalbių robotų spalvos, atpažinimo spalvos",
-  "colorsNote": "Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinote, kas kalba. Šiame puslapyje matomos visos. Paliesk robotą, kad pakeistumėte jo spalvą.",
+  "colorsNote": "Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinai, kas kalba. Šiame puslapyje matomos visos. Paliesk robotą, kad pakeistum jo spalvą.",
   "devTools": "Kūrėjų įrankiai",
   "devNote": "Tai modeliai, su kuriais dirba kūrėjai, o ne paruošti pokalbių robotai.",
   "notYet": "Dar nėra „CollabRater“",
