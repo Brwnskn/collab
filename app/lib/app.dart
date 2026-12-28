@@ -18,13 +18,15 @@ import 'tester.dart';
 import 'ui.dart' show showPanel;
 import 'workspace.dart';
 
-const _green = Color(0xFF176B5E);
+/// Inside the app the brand is black, so nobody takes it for one of the AIs. Indigo is only for the icon and the opening screen.
+const _black = Color(0xFF141414);
 
 ThemeData _theme(Brightness brightness) {
   final light = brightness == Brightness.light;
-  final scheme = ColorScheme.fromSeed(seedColor: _green, brightness: brightness).copyWith(
-    primary: light ? _green : const Color(0xFF7FD1C1),
-    onPrimary: light ? Colors.white : const Color(0xFF0F2521),
+  final scheme = ColorScheme.fromSeed(seedColor: _black, brightness: brightness, dynamicSchemeVariant: DynamicSchemeVariant.monochrome).copyWith(
+    primary: light ? _black : const Color(0xFFF2F2F2),
+    onPrimary: light ? Colors.white : _black,
+    error: light ? const Color(0xFFB3261E) : const Color(0xFFF2B8B5),
     surface: light ? const Color(0xFFFFFCFA) : const Color(0xFF1F282D),
     onSurface: light ? const Color(0xFF202C35) : const Color(0xFFEEF3F3),
   );
@@ -216,6 +218,11 @@ class _Shell extends StatelessWidget {
             _main(t.agree, session.acceptNotice),
             _other(t.back, session.back),
           ]),
+        s.Step.card => _Page(t.cardTitle, body: t.cardBody, session: session, children: [
+            if (session.practice) _Quote(t.cardPractice, icon: Icons.science_outlined),
+            _main(session.practice ? t.cardUsePractice : t.next, session.registerCard),
+            _other(t.back, session.back),
+          ]),
         s.Step.email => _EmailPage(session),
         s.Step.code => _CodePage(session),
         s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),
@@ -291,6 +298,7 @@ class _AgePage extends StatefulWidget {
 class _AgePageState extends State<_AgePage> {
   final _year = TextEditingController();
   int? _month;
+  bool _adult = false;
 
   @override
   void dispose() {
@@ -321,9 +329,17 @@ class _AgePageState extends State<_AgePage> {
         keyboardType: TextInputType.number,
         inputFormatters: [FilteringTextInputFormatter.digitsOnly],
         maxLength: 4,
-        onSubmitted: (_) => _submit(),
+        onSubmitted: (_) => _adult ? _submit() : null,
       ),
-      FilledButton(onPressed: widget.session.busy ? null : _submit, child: Text(t.next)),
+      CheckboxListTile(
+        key: const Key('adult'),
+        contentPadding: EdgeInsets.zero,
+        controlAffinity: ListTileControlAffinity.leading,
+        value: _adult,
+        onChanged: (v) => setState(() => _adult = v!),
+        title: Text(t.adultBox),
+      ),
+      FilledButton(onPressed: widget.session.busy || !_adult ? null : _submit, child: Text(t.next)),
       OutlinedButton(onPressed: widget.session.back, child: Text(t.back)),
     ]);
   }
@@ -345,7 +361,7 @@ class _EmailPageState extends State<_EmailPage> {
     super.dispose();
   }
 
-  void _submit() => widget.session.sendCode(_email.text, Localizations.localeOf(context).languageCode);
+  void _submit() => widget.session.sendCode(_email.text, languageOf(context));
 
   @override
   Widget build(BuildContext context) {
@@ -500,14 +516,14 @@ class _Logo extends StatelessWidget {
         child: Container(
           width: 36,
           height: 36,
-          decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(10)),
+          decoration: BoxDecoration(color: Theme.of(context).colorScheme.primary, borderRadius: BorderRadius.circular(10)),
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             for (final height in const [15.0, 22.0, 15.0])
               Container(
                 width: 5,
                 height: height,
                 margin: const EdgeInsets.symmetric(horizontal: 1.5),
-                decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(3)),
+                decoration: BoxDecoration(color: Theme.of(context).colorScheme.onPrimary, borderRadius: BorderRadius.circular(3)),
               ),
           ]),
         ),

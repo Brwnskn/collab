@@ -11,7 +11,8 @@ const appLanguages = {
   'bg': 'Български', 'cs': 'Čeština', 'da': 'Dansk', 'de': 'Deutsch', 'et': 'Eesti', 'el': 'Ελληνικά', 'en': 'English',
   'es': 'Español', 'fr': 'Français', 'ga': 'Gaeilge', 'hr': 'Hrvatski', 'it': 'Italiano', 'lv': 'Latviešu', 'lt': 'Lietuvių',
   'hu': 'Magyar', 'mt': 'Malti', 'nl': 'Nederlands', 'pl': 'Polski', 'pt': 'Português', 'ro': 'Română', 'sk': 'Slovenčina',
-  'sl': 'Slovenščina', 'fi': 'Suomi', 'sv': 'Svenska', 'ar': 'العربية',
+  'sl': 'Slovenščina', 'fi': 'Suomi', 'sv': 'Svenska', 'ar': 'العربية', 'bn': 'বাংলা', 'hi': 'हिन्दी', 'ja': '日本語', 'ru': 'Русский',
+  'zh': '简体中文', 'zh_Hant': '繁體中文',
 };
 
 /// Flutter's own buttons do not come in every language, such as Maltese. Those few words stay in English.
@@ -38,13 +39,25 @@ const languageDelegates = <LocalizationsDelegate<dynamic>>[
   _InEnglish<FlutterQuillLocalizations>(FlutterQuillLocalizations.delegate),
 ];
 
+/// Chinese comes in two kinds of writing, so its name needs more than two letters.
+Locale localeFor(String code) {
+  final parts = code.split('_');
+  return Locale.fromSubtags(languageCode: parts[0], scriptCode: parts.length > 1 ? parts[1] : null);
+}
+
+String codeOf(Locale l) =>
+    l.languageCode == 'zh' && (l.scriptCode == 'Hant' || (l.scriptCode == null && const {'TW', 'HK', 'MO'}.contains(l.countryCode))) ? 'zh_Hant' : l.languageCode;
+
+/// The language the app is showing now, as the word files name it.
+String languageOf(BuildContext context) => codeOf(Localizations.localeOf(context));
+
 String dateLanguage(BuildContext context) {
-  final code = Localizations.localeOf(context).languageCode;
+  final code = languageOf(context) == 'zh_Hant' ? 'zh_TW' : languageOf(context);
   return DateFormat.localeExists(code) ? code : 'en';
 }
 
 /// The monthly price, written the way the user's language writes money.
 String priceWords(BuildContext context, int cents) {
-  final code = Localizations.localeOf(context).languageCode;
+  final code = dateLanguage(context);
   return NumberFormat.currency(locale: NumberFormat.localeExists(code) ? code : 'en', symbol: r'$', decimalDigits: 2).format(cents / 100);
 }

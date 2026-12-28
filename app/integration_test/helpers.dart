@@ -91,8 +91,11 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.byKey(const Key('month')));
   await press(tester, find.text('May').last);
   await tester.enterText(find.byKey(const Key('year')), '1965');
+  await press(tester, find.byKey(const Key('adult')));
   await press(tester, find.text('Continue'));
   await press(tester, find.text('I agree'));
+  await picture(tester, '0-card');
+  await press(tester, find.text('Use a practice card'));
   await tester.enterText(find.byKey(const Key('email')), 'test@example.com');
   await press(tester, find.text('Send my code'));
   await waitFor(tester, find.byKey(const Key('code')));

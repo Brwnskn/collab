@@ -14,11 +14,12 @@ A code works on one phone only, and it ends on a set day.
 ! The tester code: A phone showing the "Private test copy" page. An arrow leads from the phone's number to a chat bubble, and a second arrow brings a code back into the box.
 ## Create your account
 1. Choose Create account.
-2. Choose the month and year you were born. CollabRater is for adults 18 and over. Your birth date is not saved.
+2. Choose the month and year you were born, tick the box that says you are 18 or older, and tap Continue. Your birth date is not saved.
 3. Read the safety notice and agree to it.
-4. Enter your email. We send you a 6-digit code.
-5. Enter the code. It works for 10 minutes.
-6. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
+4. Register with a card. A payment company keeps the number, and you pay nothing that day. In a test copy, tap Use a practice card and don’t type a real number.
+5. Enter your email. We send you a 6-digit code.
+6. Enter the code. It works for 10 minutes.
+7. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
 There is no password to remember. On busy days new people may wait their turn, and we email you when it’s yours.
 ! Signing up: An envelope opening to show a 6-digit code, with an arrow to a phone where the code is being typed in.
 ## Sign in on another device
@@ -123,8 +124,13 @@ Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter
 ## Ask just one AI
 Below the message box, change To everyone to the name of one AI. Only that AI answers. You can also tap an AI's box above the conversation. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
 ## Add a file
-Tap the plus button beside the message box. Choose Camera, Photos or Files. A file can be up to 10 MB. Sources, in the same menu, lists every file you added to this chat, so you can use one again. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
+Tap the plus button beside the message box. Choose Camera, Photos, Video or Files. A file can be up to 10 MB, and a video up to 14 MB. Sources, in the same menu, lists every file you added to this chat, so you can use one again. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
 ! What each AI can read: A small table with file icons across the top and "Free AIs" and "Paid AIs" down the side, with check marks.
+## Attach a video
+1. Tap the plus button beside the message box and choose Video.
+2. Pick a video from your device. It can be up to 14 MB. If yours is bigger, cut it first in the video editor.
+3. Type what you want to know about it and tap Send.
+Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
 Tap the microphone and talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you.
 ## Hear the answers
@@ -155,7 +161,7 @@ Open Shared plan. Tap the pencil to edit a line, the bin to remove it, or Add to
 
 # The writing editor
 ## Write a document
-Open the menu, tap Attachments, then Writing editor under Business. It opens on the board. Tap the X to take it off. Tap the name at the top to rename the document. Your work saves by itself as you type. You can write without internet.
+Open the menu, tap Attachments, then Writing editor. It opens on the board. Tap the X to take it off. Tap the name at the top to rename the document. Your work saves by itself as you type. You can write without internet.
 ! The editor: The editor screen with labels on the document name, the font and size buttons, bold, lists, Improve my writing and the three-dot menu.
 ## Change how it looks
 Use the bar at the top for the font, the size, bold, italic, underline, headings and lists. Slide the bar sideways to see all of it. The fonts are Arial, Calibri, Georgia, Times New Roman, Verdana and Courier New. Your usual font is in Settings, under Editor.
@@ -236,11 +242,37 @@ Touching, scrolling or writing starts the 30 seconds again. A window you opened 
 Sources are the files you added and what you told the AIs to remember. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
 ## Attachments
 Attachments are tools you put on the board when you need them. Open the menu and tap Attachments. Tap one to bring it onto the board, and tap its X to take it off.
-Business has the writing editor and the mixer. Audio has the audio editor. Visual has the video editor.
+The list has the writing editor, the mixer, the audio editor, the video editor, and the buttons for video calls with Google Meet, Microsoft Teams and Zoom.
 ## Mix sounds
 The mixer has 3, 5, 7, 11, 17 or 19 channels. Open a sound in a channel, then set how loud it is, how far left or right, and when it starts. Tap Play to hear it, and Save as WAV to keep it. It works on Android phones and tablets.
 ## Cut a sound or a video
 In the audio editor you can cut both ends of a sound, change how loud it is, and fade it in and out. In the video editor you can cut both ends of a video and drop its sound. A cut can begin a moment earlier than you chose, because a video can only start on a whole picture. Your own files are never changed. Both work on Android phones and tablets.
+
+## Video calls: how they work
+CollabRater has no video calls of its own. Its buttons open Google Meet, Microsoft Teams or Zoom. You use your own account there, and that company runs the call under its own terms and prices.
+1. Open the menu and tap Attachments.
+2. Tap Google Meet, Microsoft Teams or Zoom. It opens on the board.
+3. Tap Start a new call, or paste an invitation link and tap Join the call.
+4. The service opens in its own app, or in your browser if you don’t have the app.
+5. Come back to CollabRater at any time. Your conversation is where you left it.
+## Connect Google Meet
+1. Install the Google Meet app from your app store, or use your browser.
+2. Sign in there with your Google account.
+3. In CollabRater, open the menu, tap Attachments, then Google Meet, then Start a new call.
+4. In Google Meet, copy the link of the call and send it to the others.
+To join someone else’s call, copy the link from the invitation. It begins with meet.google.com. Paste it in CollabRater and tap Join the call.
+## Connect Microsoft Teams
+1. Install the Microsoft Teams app from your app store, or use your browser.
+2. Sign in there with your Microsoft account.
+3. In CollabRater, open the menu, tap Attachments, then Microsoft Teams, then Start a new call.
+4. In Teams, start a meeting, then copy its link and send it to the others.
+To join someone else’s call, copy the link from the invitation. It has teams.microsoft.com or teams.live.com in it. Paste it in CollabRater and tap Join the call.
+## Connect Zoom
+1. Install the Zoom app from your app store, or use your browser.
+2. Sign in there with your Zoom account.
+3. In CollabRater, open the menu, tap Attachments, then Zoom, then Start a new call.
+4. In Zoom, copy the invitation link and send it to the others.
+To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
 
 # Working with code
 ## Ask for code
@@ -259,8 +291,10 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 # Plans and limits
 ## What the free plan gives you
 You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them. You also see ads.
+## When messages or time run out
+The box under the message box warns you when five messages or fewer are left, and when an hour or less is left. When one of them is used up, the box says which one. Messages start again the next day, and time starts again on Monday. The 20 messages count only for the limited free AIs. The paid plan has neither limit.
 ## How active time is counted
-Time counts while you chat. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
+Time counts while you chat, once for everything. An hour with thirty bots is still one hour. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you
 The paid plan has no time limit, no 20-message daily cap, no ads, and room for eight AIs at the table instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock, a message bubble and an ad sign in each. The paid column shows them with "no limit", "no daily cap" and "no ads".
@@ -327,7 +361,7 @@ No. CollabRater is the place where AIs from different companies work together. T
 ## Is it free?
 There is a free plan with limits and ads. The paid plan removes the time limit, the daily message cap and the ads.
 ## Do I need a credit card to start?
-No. The free plan needs no card.
+Yes. Everyone registers with a card, because CollabRater is only for adults. The free plan costs nothing. A payment company keeps the card number, and we never see it. A test copy only practices this step.
 ## Why use more than one AI?
 Each AI is good at different things, and one may notice what another missed. They can still all be wrong, so check what matters.
 ## What does CollabRater charge for?
@@ -348,6 +382,8 @@ Yes. One account and one plan work on all your devices. Your chats stay on the d
 The free plan has 10 active hours a week. They start again on Monday. The paid plan has no time limit.
 ## Why did the AI say it reached a limit?
 The AI’s company sets that limit, not CollabRater. Try later, choose another AI or use your own key.
+## Who is responsible for what I create?
+You are. You decide what you create with CollabRater, and how you use, share or sell it. Check that it is true and legal, and that it does not belong to someone else.
 ## Can the AIs be wrong?
 Yes. AIs can sound sure and still be wrong. Use the Watchdog, open the sources, and ask an expert about anything medical, legal or about money.
 ## Can I use it for a story with violence in it?
@@ -355,7 +391,7 @@ Yes, for fiction. Choose how strong it may be in Settings, under Violence in sto
 ## Can my child use it?
 No. CollabRater is for adults 18 and over.
 ## Which languages does it speak?
-The app comes in 25 languages: all 24 official languages of the European Union, and Arabic. You can choose from many more for the AIs’ answers.
+The app comes in 31 languages: all 24 official languages of the European Union, and Arabic, Bengali, Simplified and Traditional Chinese, Hindi, Japanese and Russian. To change it, open the menu, tap More, then Settings, then Language. You can choose from many more for the AIs’ answers.
 ## How do I cancel?
 In the store you paid through. You keep the paid plan until the month ends.
 ## How do I remove the ads?

@@ -49,7 +49,7 @@ deleteProjectQuestion|Delete this project and its files? Its chats and documents
 discussion|Discussion controls|Gesprächssteuerung
 documentOptions|Document options|Dokumentoptionen
 doneSound|Play a sound when a reply finishes|Ton abspielen, wenn eine Antwort fertig ist
-dueNothing|Total due today: $0. No card needed.|Heute fällig: 0 $. Keine Karte nötig.
+dueNothing|Total due today: $0.|Heute fällig: 0 $.
 dueToday|Due today: {price} plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.|Heute fällig: {price} zuzüglich Steuern. Verlängert sich monatlich zum gleichen Preis, bis du kündigst. Der Store zeigt den genauen Betrag vor der Zahlung.
 edit|Edit|Bearbeiten
 editor|Editor|Editor
@@ -66,7 +66,7 @@ free|Free|Kostenlos
 freeAllowance|Your free allowance|Dein kostenloses Kontingent
 freeHours|10 hours a week|10 Stunden pro Woche
 freeList|Limited free AIs|Begrenzte kostenlose KIs
-freeListNote|These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.|Diese sind eingebaut. Du brauchst dafür weder einen KI-Schlüssel noch eine Kreditkarte. Wenn eine ihr Tageslimit erreicht, versuch es morgen wieder.
+freeListNote|These are built in. You don’t need an AI key to use them. If one reaches its limit for the day, try it again tomorrow.|Diese sind eingebaut. Du brauchst dafür keinen KI-Schlüssel. Wenn eine ihr Tageslimit erreicht, versuch es morgen wieder.
 freeMessages|20 messages a day|20 Nachrichten am Tag
 fromComputer|From this computer|Von diesem Computer
 goodCoding|coding|Programmieren
@@ -455,3 +455,22 @@ stepsOllama|1. Install Ollama on your computer.\n2. In Ollama, download an AI su
 computerAddress|Your computer’s address|Adresse deines Computers
 rowSeats|AIs at the table|KIs am Tisch
 dispatcherShort|Dispatcher|Verteiler
+adultBox|I am 18 or older|Ich bin 18 Jahre oder älter
+cardTitle|Register with a card|Mit einer Karte registrieren
+cardBody|CollabRater is for adults, so everyone registers with a card. A payment company takes the card number and keeps it. We never see it. You pay nothing today.|CollabRater ist für Erwachsene, deshalb registriert sich jeder mit einer Karte. Ein Zahlungsunternehmen nimmt die Kartennummer entgegen und bewahrt sie auf. Wir sehen sie nie. Heute zahlst du nichts.
+cardPractice|This is a test copy, so this step is only practice. Don’t type a real card number anywhere.|Das ist eine Testversion, deshalb ist dieser Schritt nur eine Übung. Gib nirgends eine echte Kartennummer ein.
+cardUsePractice|Use a practice card|Übungskarte verwenden
+fewMessages|Your messages are running out.|Deine Nachrichten gehen zur Neige.
+noMessages|No messages left today. They start again tomorrow.|Für heute sind keine Nachrichten mehr übrig. Morgen gibt es neue.
+littleTime|Your time is running out.|Deine Zeit geht zur Neige.
+noTime|No time left this week. It starts again on Monday.|Für diese Woche ist keine Zeit mehr übrig. Am Montag beginnt sie neu.
+callNote|The call runs in {service}, on your own account. CollabRater does not carry the call or see it.|Der Anruf läuft in {service} über dein eigenes Konto. CollabRater überträgt den Anruf nicht und sieht ihn nicht.
+callStart|Start a new call|Neuen Anruf starten
+callLink|Paste an invitation link|Einladungslink einfügen
+callJoin|Join the call|Am Anruf teilnehmen
+callBadLink|That is not a {service} link. Copy the whole link from the invitation.|Das ist kein Link von {service}. Kopiere den ganzen Link aus der Einladung.
+videoFile|Video|Video
+videoTooBig|This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.|Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Videoeditor.
+legalNotice|Legal notice|Impressum
+legalOperator|CollabRater is operated by B².|CollabRater wird von B² betrieben.
+legalMissing|The address will be added before CollabRater is sold.|Die Anschrift wird ergänzt, bevor CollabRater verkauft wird.

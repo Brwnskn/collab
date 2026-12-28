@@ -516,7 +516,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               pick(t.closeAfter, s.closeAfter, {for (final n in const [10, 30]) n: t.seconds('$n'), for (final n in const [5, 10, 20, 30]) n * 60: t.minutes('$n')}, (v) => s.closeAfter = v),
               Text(t.closeAfterNote, style: soft(context)),
               heading(context, t.look),
-              pick(t.language, session.locale?.languageCode ?? '', {'': t.sameAsDevice, ...appLanguages}, (v) => session.setLanguage(v.isEmpty ? null : v)),
+              pick(t.language, session.locale == null ? '' : codeOf(session.locale!), {'': t.sameAsDevice, ...appLanguages}, (v) => session.setLanguage(v.isEmpty ? null : v)),
               pick(t.lightDark, session.theme, {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, session.setTheme),
               pick(t.textSize, s.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) => s.textSize = v),
               heading(context, t.privacy),
@@ -541,6 +541,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () => showTerms(context), child: Text(t.terms)),
                 OutlinedButton(onPressed: () => showPrivacy(context), child: Text(t.privacyPolicy)),
+                OutlinedButton(onPressed: () => showLegalNotice(context), child: Text(t.legalNotice)),
               ]),
               if (s.agreed.isNotEmpty)
                 Text(t.agreedOn(s.agreed, whenWords(context, DateTime.tryParse(s.agreedAt) ?? DateTime(1970))), style: soft(context)),
@@ -701,11 +702,11 @@ Future<Attachment?> chooseFile(BuildContext context) async {
   final file = await openFile(acceptedTypeGroups: onPhone ? const [] : [XTypeGroup(label: t.files, extensions: fileTypes)]);
   if (file == null) return null;
   try {
-    if (await file.length() > fileLimit) throw const FileProblem('too_big');
+    if (await file.length() > (isVideo(file.name) ? videoLimit : fileLimit)) throw FileProblem(isVideo(file.name) ? 'video_too_big' : 'too_big');
     return readFile(file.name, await file.readAsBytes());
   } on FileProblem catch (e) {
     if (context.mounted) {
-      tell(context, switch (e.name) { 'too_big' => t.fileTooBig, 'unknown_type' => t.fileUnknown, _ => t.fileDamaged });
+      tell(context, switch (e.name) { 'too_big' => t.fileTooBig, 'video_too_big' => t.videoTooBig, 'unknown_type' => t.fileUnknown, _ => t.fileDamaged });
     }
     return null;
   }

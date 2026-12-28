@@ -147,7 +147,7 @@
   "discussion": "Discussion controls",
   "documentOptions": "Document options",
   "doneSound": "Play a sound when a reply finishes",
-  "dueNothing": "Total due today: $0. No card needed.",
+  "dueNothing": "Total due today: $0.",
   "dueToday": "Due today: {price} plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.",
   "edit": "Edit",
   "editor": "Editor",
@@ -171,7 +171,7 @@
   "freeAllowance": "Your free allowance",
   "freeHours": "10 hours a week",
   "freeList": "Limited free AIs",
-  "freeListNote": "These are built in. You don’t need an AI key or a credit card to use them. If one reaches its limit for the day, try it again tomorrow.",
+  "freeListNote": "These are built in. You don’t need an AI key to use them. If one reaches its limit for the day, try it again tomorrow.",
   "freeMessages": "20 messages a day",
   "fromComputer": "From this computer",
   "goodCoding": "coding",
@@ -889,5 +889,38 @@
   "stepsOllama": "1. Install Ollama on your computer.\n2. In Ollama, download an AI such as gpt-oss:20b.\n3. In Ollama’s settings, allow access from your network.\n4. Type your computer’s address below, such as 192.168.1.20.",
   "computerAddress": "Your computer’s address",
   "rowSeats": "AIs at the table",
-  "dispatcherShort": "Dispatcher"
+  "dispatcherShort": "Dispatcher",
+  "adultBox": "I am 18 or older",
+  "cardTitle": "Register with a card",
+  "cardBody": "CollabRater is for adults, so everyone registers with a card. A payment company takes the card number and keeps it. We never see it. You pay nothing today.",
+  "cardPractice": "This is a test copy, so this step is only practice. Don’t type a real card number anywhere.",
+  "cardUsePractice": "Use a practice card",
+  "fewMessages": "Your messages are running out.",
+  "noMessages": "No messages left today. They start again tomorrow.",
+  "littleTime": "Your time is running out.",
+  "noTime": "No time left this week. It starts again on Monday.",
+  "callNote": "The call runs in {service}, on your own account. CollabRater does not carry the call or see it.",
+  "@callNote": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "callStart": "Start a new call",
+  "callLink": "Paste an invitation link",
+  "callJoin": "Join the call",
+  "callBadLink": "That is not a {service} link. Copy the whole link from the invitation.",
+  "@callBadLink": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "videoFile": "Video",
+  "videoTooBig": "This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.",
+  "legalNotice": "Legal notice",
+  "legalOperator": "CollabRater is operated by B².",
+  "legalMissing": "The address will be added before CollabRater is sold."
 }

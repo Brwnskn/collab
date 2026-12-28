@@ -3,9 +3,10 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import 'api.dart';
+import 'languages.dart';
 import 'store.dart';
 
-enum Step { loading, unreachable, closed, welcome, age, notice, email, code, waiting, review, blocked, account, deleted }
+enum Step { loading, unreachable, closed, welcome, age, notice, card, email, code, waiting, review, blocked, account, deleted }
 
 /// Where the user is in signing in, and what the app knows about them.
 class Session extends ChangeNotifier {
@@ -43,7 +44,7 @@ class Session extends ChangeNotifier {
     notifyListeners();
     theme = ThemeMode.values.asNameMap()[await store.read('theme')] ?? ThemeMode.system;
     final language = await store.read('language');
-    locale = language == null ? null : Locale(language);
+    locale = language == null ? null : localeFor(language);
     _deviceId = await store.read('device') ?? '';
     if (_deviceId.isEmpty) {
       final random = Random.secure();
@@ -133,7 +134,13 @@ class Session extends ChangeNotifier {
         _go(Step.notice);
       });
 
-  void acceptNotice() => _go(Step.email);
+  void acceptNotice() => _go(Step.card);
+
+  /// Everyone registers with a card, which a payment company takes and keeps. A test copy only practices this.
+  Future<void> registerCard() => _run(() async {
+        if (!practice) throw ApiError('payment_not_connected');
+        _go(Step.email);
+      });
 
   Future<void> sendCode(String address, String language) => _run(() async {
         email = address.trim();
@@ -220,7 +227,7 @@ class Session extends ChangeNotifier {
   }
 
   void setLanguage(String? code) {
-    locale = code == null ? null : Locale(code);
+    locale = code == null ? null : localeFor(code);
     notifyListeners();
     store.write('language', code);
   }

@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import 'help_words.dart';
+import 'languages.dart';
 import 'l10n/app_localizations.dart';
 
 /// Chosen by the owner: long enough to remember the name, and any longer is a nuisance.
@@ -57,11 +58,11 @@ class _OpeningState extends State<Opening> {
   @override
   Widget build(BuildContext context) {
     final t = AppLocalizations.of(context);
-    final tips = tipWords[Localizations.localeOf(context).languageCode];
+    final tips = tipWords[languageOf(context)];
     final part = (_passed.inMilliseconds / widget.least.inMilliseconds).clamp(0.0, 1.0);
     return Scaffold(
       // The same color as the picture's background, so its edges do not show.
-      backgroundColor: const Color(0xFFEEF6F5),
+      backgroundColor: const Color(0xFFF1F0F8),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(28),
@@ -80,10 +81,12 @@ class _OpeningState extends State<Opening> {
                 borderRadius: BorderRadius.circular(4),
                 // It only fills once everything is really ready.
                 child: LinearProgressIndicator(
-                    value: widget.ready() ? part : part * .9, minHeight: 6, color: const Color(0xFF068774), backgroundColor: const Color(0xFFCFE0DC)),
+                    value: widget.ready() ? part : part * .9, minHeight: 6, color: const Color(0xFF3B2A9E), backgroundColor: const Color(0xFFD9D5EE)),
               ),
             ),
             const SizedBox(height: 12),
+            const Text('CollabRater Team™', style: TextStyle(color: Color(0xFF3B2A9E), fontSize: 18, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 4),
             Text(t.openingTime((_passed.inMilliseconds / 1000).toStringAsFixed(1)), style: const TextStyle(color: Color(0xFF5B6276), fontSize: 16)),
             if (tips != null)
               Container(

@@ -11,6 +11,7 @@ import 'package:collabrater/app.dart';
 import 'package:collabrater/colors.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
+import 'package:collabrater/media.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
 import 'package:collabrater/languages.dart';
@@ -103,6 +104,7 @@ Future<void> enterBirth(WidgetTester tester, String year) async {
   await tester.tap(find.text('May').last);
   await tester.pumpAndSettle();
   await tester.enterText(find.byKey(const Key('year')), year);
+  await tap(tester, find.byKey(const Key('adult')));
   await tap(tester, find.text('Continue'));
 }
 
@@ -118,6 +120,8 @@ void main() {
       expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
       expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
       await tap(tester, find.text('I agree'));
+      expect(find.textContaining('only practice'), findsOneWidget);
+      await tap(tester, find.text('Use a practice card'));
       for (final again in [false, true]) {
         if (again) {
           await world.session.signOut();
@@ -1495,10 +1499,52 @@ void main() {
       });
     }
 
+    test('only a link of that service opens a call', () {
+      CallService of(String id) => callServices.firstWhere((s) => s.id == id);
+      expect(callLink(of('meet'), ' meet.google.com/abc-defg-hij '), 'https://meet.google.com/abc-defg-hij');
+      expect(callLink(of('zoom'), 'https://us02web.zoom.us/j/123?pwd=x'), isNotNull);
+      for (final bad in ['', 'https://example.com/meet.google.com', 'https://meet.google.com.example.com/a', 'http://meet.google.com/a', 'https://meet.google.com@example.com/a']) {
+        expect(callLink(of('meet'), bad), isNull, reason: bad);
+      }
+    });
+
+    test('a video goes to Gemini only, and not when it is too big', () {
+      final film = readFile('walk.MP4', Uint8List(100));
+      expect(film.mime, 'video/mp4');
+      expect(Gemini('k', () => MockClient((_) async => http.Response('', 200))).canRead(film), isTrue);
+      expect(() => readFile('walk.mp4', Uint8List(videoLimit + 1)), throwsA(isA<FileProblem>()));
+    });
+
+    testWidgets('the box says which one is running out', (tester) async {
+      final world = await open(tester, signIn: true);
+      world.w.usage.messages = Usage.messagesPerDay - 5;
+      world.w.changed();
+      await tester.pumpAndSettle();
+      expect(find.text('Your messages are running out.'), findsOneWidget);
+      world.w.usage
+        ..messages = Usage.messagesPerDay
+        ..seconds = Usage.secondsPerWeek;
+      world.w.changed();
+      await tester.pumpAndSettle();
+      expect(find.textContaining('No messages left today'), findsOneWidget);
+      expect(find.textContaining('No time left this week'), findsOneWidget);
+      await close(tester, world);
+    });
+
+    test('every language can be picked, and Chinese in both kinds of writing', () {
+      for (final code in ['de', 'el', 'ar', 'ru', 'hi', 'bn', 'zh', 'zh_Hant', 'ja']) {
+        expect(appLanguages, contains(code));
+      }
+      expect(appLanguages, hasLength(31));
+      expect(appLocales.map(codeOf).toSet(), appLanguages.keys.toSet());
+      expect(codeOf(localeFor('zh_Hant')), 'zh_Hant');
+    });
+
     testWidgets('each attachment goes on the board with a tap and off with its X', (tester) async {
       final world = await open(tester, signIn: true);
       await tap(tester, find.byKey(const Key('attachments')));
-      for (final kind in ['mixer', 'audio', 'video']) {
+      expect(find.text('Business'), findsNothing);
+      for (final kind in ['mixer', 'audio', 'video', 'meet', 'teams', 'zoom']) {
         await tap(tester, find.byKey(Key('tool-$kind')));
         expect(find.byKey(const Key('closeTool')), findsOneWidget);
         await tap(tester, find.byKey(const Key('closeTool')));

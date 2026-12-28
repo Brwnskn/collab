@@ -328,6 +328,9 @@ class Gemini extends KeyedAi {
       Uri.https('generativelanguage.googleapis.com', '/v1beta/models/${r.model}:streamGenerateContent', {'alt': 'sse'});
   @override
   Map<String, String> get headers => {'x-goog-api-key': key};
+  /// The only company here whose AI can watch a video.
+  @override
+  bool canRead(Attachment f) => super.canRead(f) || f.mime.startsWith('video/');
   @override
   Object body(AiRequest r) => {
         'systemInstruction': {'parts': [{'text': r.system}]},

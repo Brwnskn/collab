@@ -133,7 +133,7 @@ class _SetupPageState extends State<SetupPage> {
         _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
             {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,
             key: const Key('place'), note: t.setupPlaceNote),
-        _pick(t.language, widget.session.locale?.languageCode ?? '', {'': t.sameAsDevice, ...appLanguages},
+        _pick(t.language, widget.session.locale == null ? '' : codeOf(widget.session.locale!), {'': t.sameAsDevice, ...appLanguages},
             (v) => widget.session.setLanguage(v.isEmpty ? null : v)),
         _pick(t.lightDark, widget.session.theme,
             {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, widget.session.setTheme),

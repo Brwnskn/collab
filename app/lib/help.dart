@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'help_words.dart';
+import 'languages.dart';
 import 'ui.dart';
 
 /// Every topic that holds all of the searched words, the ones with a matching title first.
@@ -29,7 +30,7 @@ class _HelpMenuState extends State<HelpMenu> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final own = helpWords[Localizations.localeOf(context).languageCode];
+    final own = helpWords[languageOf(context)];
     final sections = own ?? helpWords['en']!;
     final searching = _words.trim().isNotEmpty;
     final found = searching ? searchHelp(sections, _words) : const <Topic>[];

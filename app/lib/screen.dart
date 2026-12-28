@@ -297,6 +297,23 @@ class _MainScreenState extends State<MainScreen> {
     }
   }
 
+  Future<void> _film() async {
+    final t = T.of(context);
+    try {
+      final found = await ImagePicker().pickVideo(source: ImageSource.gallery);
+      if (found == null) return;
+      final name = isVideo(found.name) ? found.name : '${found.name}.mp4';
+      // Looked at first, so a long video never fills the memory.
+      if (await found.length() > videoLimit) throw const FileProblem('video_too_big');
+      final file = readFile(name, await found.readAsBytes());
+      if (mounted) setState(() => _files.add(file));
+    } on FileProblem {
+      if (mounted) tell(context, t.videoTooBig);
+    } on PlatformException {
+      if (mounted) tell(context, t.fileDamaged);
+    }
+  }
+
   void _use(Attachment file) => setState(() => _files.add(file));
 
   Future<void> _attach() async {
@@ -338,6 +355,7 @@ class _MainScreenState extends State<MainScreen> {
       'mixer' => MixerTool(onClose: _closeBoard),
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
+      final kind when callServices.any((s) => s.id == kind) => CallTool(callServices.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard),
       _ => EditorScreen(
           w,
           key: ValueKey('editor-${b.doc?.id}'),
@@ -619,14 +637,14 @@ class _MainScreenState extends State<MainScreen> {
             item(Icons.inventory_2_outlined, t.finishedWork, () => _openBoard('work'), key: 'workMenu'),
             fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15)), _extras, () => _extras = !_extras),
             if (_extras)
-              for (final (section, tools) in [
-                (t.business, [(Icons.edit_outlined, t.writingEditor, 'editor'), (Icons.tune, t.mixer, 'mixer')]),
-                (t.audio, [(Icons.graphic_eq, t.audioEditor, 'audio')]),
-                (t.visual, [(Icons.movie_outlined, t.videoEditor, 'video')]),
-              ]) ...[
-                Padding(padding: const EdgeInsetsDirectional.only(start: 28, top: 6), child: Text(section, style: soft(context)?.copyWith(fontWeight: FontWeight.bold))),
-                for (final (icon, words, kind) in tools) item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),
-              ],
+              for (final (icon, words, kind) in [
+                (Icons.edit_outlined, t.writingEditor, 'editor'),
+                (Icons.tune, t.mixer, 'mixer'),
+                (Icons.graphic_eq, t.audioEditor, 'audio'),
+                (Icons.movie_outlined, t.videoEditor, 'video'),
+                for (final s in callServices) (Icons.video_call_outlined, s.name, s.id),
+              ])
+                item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),
             fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15)), _more, () => _more = !_more),
             if (_more) ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
@@ -1194,6 +1212,7 @@ class _MainScreenState extends State<MainScreen> {
             onSelected: (v) => switch (v) {
               'camera' => _picture(ImageSource.camera),
               'photos' => _picture(ImageSource.gallery),
+              'film' => _film(),
               'sources' => showSources(context, w, _use),
               _ => _attach(),
             },
@@ -1202,6 +1221,7 @@ class _MainScreenState extends State<MainScreen> {
               for (final (value, icon, words) in [
                 if (onPhone) ('camera', Icons.photo_camera_outlined, t.camera),
                 ('photos', Icons.photo_library_outlined, t.photos),
+                ('film', Icons.video_library_outlined, t.videoFile),
                 ('files', Icons.attach_file, t.files),
                 ('sources', Icons.folder_open, t.sources),
               ])
@@ -1372,12 +1392,24 @@ class _MainScreenState extends State<MainScreen> {
         _leftBox(context, t),
       ]);
 
+  /// Says which of the two is nearly gone, or which one ended the free use.
+  List<String> _runningOut(T t) => w.paid
+      ? const []
+      : [
+          if (w.usage.messagesLeft == 0) t.noMessages else if (w.usage.messagesLeft <= 5) t.fewMessages,
+          if (w.usage.secondsLeft == 0) t.noTime else if (w.usage.secondsLeft <= 3600) t.littleTime,
+        ];
+
   /// What is left, in one box: the messages on one line and the time on the next.
   Widget _leftBox(BuildContext context, T t) => Container(
         key: const Key('left'),
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
         decoration: BoxDecoration(border: Border.all(color: Theme.of(context).colorScheme.outlineVariant), borderRadius: BorderRadius.circular(8)),
-        child: Text(_left24(t), style: soft(context)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+          Text(_left24(t), style: soft(context)),
+          for (final notice in _runningOut(t))
+            Text(notice, style: soft(context)?.copyWith(fontWeight: FontWeight.bold, color: Theme.of(context).colorScheme.error)),
+        ]),
       );
 }
 

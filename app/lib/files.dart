@@ -12,17 +12,26 @@ const _textTypes = {
   'cpp', 'cs', 'go', 'rs', 'rb', 'php', 'swift', 'sql', 'xml', 'yaml', 'yml', 'toml', 'sh', 'ps1', 'log', 'r',
 };
 const _pictures = {'png': 'image/png', 'jpg': 'image/jpeg', 'jpeg': 'image/jpeg', 'webp': 'image/webp', 'gif': 'image/gif'};
-final fileTypes = [..._textTypes, ..._pictures.keys, 'pdf', 'docx', 'xlsx'];
+const _videos = {'mp4': 'video/mp4', 'm4v': 'video/mp4', 'mov': 'video/quicktime', 'webm': 'video/webm', '3gp': 'video/3gpp'};
 
-/// names: too_big, unknown_type, damaged
+/// An AI company takes only this much in one message.
+const videoLimit = 14 * 1024 * 1024;
+bool isVideo(String name) => _videos.containsKey(name.split('.').last.toLowerCase());
+final fileTypes = [..._textTypes, ..._pictures.keys, ..._videos.keys, 'pdf', 'docx', 'xlsx'];
+
+/// names: too_big, video_too_big, unknown_type, damaged
 class FileProblem implements Exception {
   const FileProblem(this.name);
   final String name;
 }
 
 Attachment readFile(String name, Uint8List bytes) {
-  if (bytes.length > fileLimit) throw const FileProblem('too_big');
   final type = name.split('.').last.toLowerCase();
+  if (_videos[type] case final mime?) {
+    if (bytes.length > videoLimit) throw const FileProblem('video_too_big');
+    return Attachment(name: name, mime: mime, bytes: bytes);
+  }
+  if (bytes.length > fileLimit) throw const FileProblem('too_big');
   try {
     if (_textTypes.contains(type)) {
       return Attachment(name: name, mime: 'text/plain', bytes: bytes, text: utf8.decode(bytes, allowMalformed: true));

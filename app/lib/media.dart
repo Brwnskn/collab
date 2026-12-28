@@ -309,3 +309,61 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
     ]);
   }
 }
+
+/// Video calls run in another company's service, never through B².
+typedef CallService = ({String id, String name, String start, List<String> hosts});
+const callServices = <CallService>[
+  (id: 'meet', name: 'Google Meet', start: 'https://meet.google.com/new', hosts: ['meet.google.com']),
+  (id: 'teams', name: 'Microsoft Teams', start: 'https://teams.microsoft.com/', hosts: ['teams.microsoft.com', 'teams.live.com']),
+  (id: 'zoom', name: 'Zoom', start: 'https://zoom.us/start/videomeeting', hosts: ['zoom.us', 'zoom.com']),
+];
+
+/// The full address of an invitation, or null if it does not belong to this service.
+String? callLink(CallService service, String words) {
+  var link = words.trim();
+  if (!link.contains('://')) link = 'https://$link';
+  final uri = Uri.tryParse(link);
+  if (uri == null || uri.scheme != 'https' || uri.userInfo.isNotEmpty || uri.path.length < 2) return null;
+  return service.hosts.any((h) => uri.host == h || uri.host.endsWith('.$h')) ? link : null;
+}
+
+class CallTool extends StatefulWidget {
+  const CallTool(this.service, {super.key, required this.onClose});
+  final CallService service;
+  final VoidCallback onClose;
+  @override
+  State<CallTool> createState() => _CallToolState();
+}
+
+class _CallToolState extends State<CallTool> {
+  final _link = TextEditingController();
+  @override
+  void dispose() {
+    _link.dispose();
+    super.dispose();
+  }
+
+  void _join() {
+    final link = callLink(widget.service, _link.text);
+    link == null ? tell(context, T.of(context).callBadLink(widget.service.name)) : openLink(link);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return _Tool(title: widget.service.name, onClose: widget.onClose, children: [
+      Text(t.callNote(widget.service.name)),
+      FilledButton.icon(key: const Key('startCall'), onPressed: () => openLink(widget.service.start), icon: const Icon(Icons.video_call), label: Text(t.callStart)),
+      TextField(
+        key: const Key('callLink'),
+        controller: _link,
+        decoration: InputDecoration(labelText: t.callLink),
+        keyboardType: TextInputType.url,
+        textDirection: TextDirection.ltr,
+        autocorrect: false,
+        onSubmitted: (_) => _join(),
+      ),
+      OutlinedButton(key: const Key('joinCall'), onPressed: _join, child: Text(t.callJoin)),
+    ]);
+  }
+}

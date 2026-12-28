@@ -16,6 +16,14 @@ export const mailWords = {
   "Акаунтът ти в CollabRater е готов",
   "Твой ред е. Отвори CollabRater и влез с този имейл."
  ],
+ "bn": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
  "cs": [
   "Tvůj kód CollabRater",
   "Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.",
@@ -80,6 +88,14 @@ export const mailWords = {
   "Tá do chuntas CollabRater réidh",
   "Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo."
  ],
+ "hi": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
  "hr": [
   "Tvoj kod za CollabRater",
   "Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.",
@@ -103,6 +119,14 @@ export const mailWords = {
   "Qualcuno ha provato ad accedere a CollabRater con questa email, ma non ha ancora un account.\n\nSe eri tu, apri l’app e scegli Crea account. Altrimenti ignora questa email.",
   "Il tuo account CollabRater è pronto",
   "È il tuo turno. Apri CollabRater e accedi con questa email."
+ ],
+ "ja": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
  ],
  "lt": [
   "Tavo CollabRater kodas",
@@ -160,6 +184,14 @@ export const mailWords = {
   "Contul tău CollabRater este gata",
   "Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail."
  ],
+ "ru": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
  "sk": [
   "Tvoj kód CollabRater",
   "Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.",
@@ -183,5 +215,21 @@ export const mailWords = {
   "Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.",
   "Ditt CollabRater-konto är klart",
   "Det är din tur. Öppna CollabRater och logga in med den här e-postadressen."
+ ],
+ "zh": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "zh_Hant": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
  ]
 };

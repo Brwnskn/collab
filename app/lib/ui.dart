@@ -176,7 +176,8 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),
       'offline' => t.problemOffline(ai),
-      'hours' || 'messages' => t.freeUsedUp,
+      'hours' => '${t.noTime} ${t.freeUsedUp}',
+      'messages' => '${t.noMessages} ${t.freeUsedUp}',
       'not_open' => t.problemNotOpen(ai),
       _ => t.problemOther(ai),
     };
@@ -216,7 +217,7 @@ class _Code extends StatelessWidget {
         style: m.namedGroup('note') != null
             ? color(0xFF5B6B73, 0xFF9FB0B8)
             : m.namedGroup('text') != null
-                ? color(0xFF176B5E, 0xFF8FDCCB)
+                ? color(0xFF3D3D3D, 0xFFD6D6D6)
                 : m.namedGroup('word') != null
                     ? color(0xFF3F64C4, 0xFF9DB6FF)
                     : color(0xFFA54640, 0xFFFFA59E),
