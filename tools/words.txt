@@ -405,9 +405,6 @@ share|Share with the table|Mit dem Tisch teilen
 shareQuestion|Show this message to all the AIs at the table?|Diese Nachricht allen KIs am Tisch zeigen?
 shared|Shared with the table|Mit dem Tisch geteilt
 attachments|Attachments|Zusätze
-business|Business|Büro
-audio|Audio|Audio
-visual|Visual|Bild und Video
 mixer|Mixer|Mischpult
 audioEditor|Audio editor|Audio-Editor
 videoEditor|Video editor|Video-Editor
@@ -441,7 +438,7 @@ answersSilent|Answers are not read aloud|Antworten werden nicht vorgelesen
 terms|Terms of use|Nutzungsbedingungen
 privacyPolicy|Privacy statement|Datenschutzerklärung
 agreeTitle|Before you start|Bevor du beginnst
-agreeBody|Please read both. They are drafts for this test copy, and they are in English.|Bitte lies beide. Es sind Entwürfe für diese Testversion, und sie sind auf Englisch.
+agreeBody|Please read both. They are drafts for this test copy.|Bitte lies beides. Es sind Entwürfe für diese Testversion.
 agreeWords|I have been given the terms of use and the privacy statement, and I agree to the terms.|Ich habe die Nutzungsbedingungen und die Datenschutzerklärung erhalten und stimme den Bedingungen zu.
 agreeButton|Agree and continue|Zustimmen und weiter
 declineButton|Decline|Ablehnen
@@ -470,7 +467,7 @@ callLink|Paste an invitation link|Einladungslink einfügen
 callJoin|Join the call|Am Anruf teilnehmen
 callBadLink|That is not a {service} link. Copy the whole link from the invitation.|Das ist kein Link von {service}. Kopiere den ganzen Link aus der Einladung.
 videoFile|Video|Video
-videoTooBig|This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.|Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Videoeditor.
+videoTooBig|This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.|Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Video-Editor.
 legalNotice|Legal notice|Impressum
 legalOperator|CollabRater is operated by B².|CollabRater wird von B² betrieben.
 legalMissing|The address will be added before CollabRater is sold.|Die Anschrift wird ergänzt, bevor CollabRater verkauft wird.

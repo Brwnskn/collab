@@ -1,0 +1,379 @@
+# Erste Schritte
+## CollabRater installieren
+1. Öffne den App-Store auf deinem Gerät und suche nach CollabRater, in einem Wort geschrieben.
+2. Wähle „Installieren“ und warte, bis es fertig ist.
+3. Öffne CollabRater. Während es lädt, siehst du die Startseite, danach kannst du dich anmelden.
+CollabRater läuft auf Windows und ab Android 7.
+## Eine private Testversion auf Android installieren
+1. Öffne die Datei, die du bekommen hast.
+2. Wenn Android fragt, erlaube das Installieren aus dieser Quelle. Android warnt dich vielleicht auch, weil eine Testversion nicht aus einem Store kommt.
+3. Öffne die App. Sie zeigt eine Nummer, die zu deinem Handy gehört. Schick diese Nummer der Person, von der du die Version hast.
+4. Füge den Code ein, den du zurückbekommst, und öffne dann CollabRater.
+Ein Code funktioniert nur auf einem Handy und endet an einem festen Tag.
+## Dein Konto erstellen
+1. Wähle „Konto erstellen“.
+2. Wähle Monat und Jahr deiner Geburt, setze den Haken bei „Ich bin 18 Jahre oder älter“ und tippe auf „Weiter“. Dein Geburtsdatum wird nicht gespeichert.
+3. Lies den Sicherheitshinweis und stimme zu.
+4. Registriere dich mit einer Karte. Ein Zahlungsunternehmen bewahrt die Nummer auf, und du zahlst an diesem Tag nichts. In einer Testversion tippst du auf „Übungskarte verwenden“. Gib dort keine echte Nummer ein.
+5. Gib deine E-Mail-Adresse ein. Wir schicken dir einen sechsstelligen Code.
+6. Gib den Code ein. Er gilt 10 Minuten.
+7. Lies die Nutzungsbedingungen und die Datenschutzerklärung, setze den Haken und tippe auf „Zustimmen und weiter“. Später findest du beide in den Einstellungen unter „Sicherheit“.
+Du musst dir kein Passwort merken. An vollen Tagen müssen neue Leute vielleicht warten. Wir schreiben dir eine E-Mail, wenn du an der Reihe bist.
+## Auf einem anderen Gerät anmelden
+Installiere CollabRater dort, wähle „Ich habe schon ein Konto“ und gib dieselbe E-Mail-Adresse ein. Dein Tarif gilt auch dort. Deine Chats und Dokumente kommen nicht mit, denn sie bleiben auf dem Gerät, auf dem du sie erstellt hast. Um sie mitzunehmen, nutze „Sichern“ auf dem alten Gerät und „Wiederherstellen“ auf dem neuen.
+## Dein erster Chat
+1. Wähle bis zu drei KIs aus der Liste oder behalte die drei, die schon gewählt sind.
+2. Schreib ins Nachrichtenfeld, was du möchtest.
+3. Tippe auf „Senden“.
+Die leitende KI antwortet für die Gruppe. Eine unterstützende KI meldet sich, wenn sie etwas ergänzen möchte oder anderer Meinung ist.
+
+# Der Runde Tisch
+## Den Runden Tisch verstehen
+Am Runden Tisch sitzt du mit bis zu drei KIs in einem Gespräch. Du bist Gastgeber. Du hast deshalb immer einen Platz und entscheidest, wer sonst noch dort sitzt.
+Öffne links das Menü, um zu sehen, wer am Tisch sitzt. Tippe auf „Runder Tisch“, um die Liste zu öffnen oder zu schließen. Die Zahl daneben zeigt, wie viele der drei KI-Plätze belegt sind.
+## Kleine Bildschirme
+Auf einem kleinen Handy, oder wenn du das Handy quer hältst, siehst du immer nur einen Bildschirm. Öffnest du einen, schließt sich der vorige.
+1. Tippe oben auf die Personen, um den Runden Tisch zu öffnen. Er zeigt jede KI und was sie gerade tut.
+2. Tippe auf das Feld einer KI, um ihr Gespräch zu öffnen.
+3. Tippe auf das X oder auf die Zurück-Taste deines Handys, um zum Chat zurückzukehren.
+Nichts hält an, wenn sich ein Bildschirm schließt. Die KIs arbeiten weiter, und was du getippt hast, bleibt im Nachrichtenfeld. Wenn du das Handy aufrecht hältst, ist mehr Platz.
+## Wer welche Farbe hat
+Jede KI hat ihre eigene Farbe. Ihr Feld und ihre Nachrichten haben diese Farbe als Hintergrund, und ihr Name steht immer dabei. Auf dunklen Farben ist die Schrift weiß. Dein eigenes Feld und deine Nachrichten sind weiß mit schwarzer Schrift.
+Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeigen keine echten Menschen. Tippe auf ein Gesicht, um das Gespräch dieser KI zu öffnen.
+Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
+## Eine KI hinzufügen oder entfernen
+Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte acht.
+## Die vier Tasten unter dem Namen einer KI
+Öffne das Menü und tippe unter dem Runden Tisch auf den Namen einer KI. Vier Tasten klappen auf. Du siehst sie auch, wenn du das Feld einer KI öffnest.
+Anweisungen: Sag der KI, was ihre Aufgabe in diesem Chat ist.
+Hinzufügen: Erstelle einen Bot, der hinter dieser KI arbeitet.
+Löschen: Entferne einen Bot. Seine fertige Arbeit bleibt.
+Privat: Sprich allein mit dieser KI.
+Darunter stehen die Bots der KI und „Zur Leitung machen“, „Austauschen“ und „Farbe“.
+## Was passiert, wenn du eine KI austauschst?
+Öffne das Menü, tippe auf den Namen der KI, dann auf „Austauschen“, und wähle eine andere KI. Die neue übernimmt den Platz, die Aufgabe und die Leitung. Du musst nicht von vorn anfangen. Das Gespräch zeigt, wer gegangen und wer gekommen ist. Alles, was die alte KI geschrieben hat, bleibt an seinem Platz und in seiner Farbe.
+Die neue KI bekommt das bisherige Gruppengespräch, so viel sie aufnehmen kann. Ist es zu lang, sagt dir eine Zeile, dass sie nur den neuesten Teil bekommen hat. Das ganze Gespräch bleibt immer auf deinem Gerät. Die neue KI erfährt die Namen der Dateien, die du früher hinzugefügt hast, aber nicht ihren Inhalt. Um eine zu schicken, tippe auf die Plustaste und dann auf „Quellen“. Bei einer bezahlten KI kann das Senden des bisherigen Gesprächs deine Kosten erhöhen.
+# Dein KI-Team
+## KIs mit kostenlosem Schlüssel
+Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. In den USA bekommst du kostenlose Schlüssel für Gemini, GPT-OSS 20B und Mistral Small. In Europa, Großbritannien und der Schweiz sind es GPT-OSS 20B und Mistral Small. In Südostasien gibt es zusätzlich SEA-LION.
+Kostenlose Schlüssel haben Limits, die das Unternehmen festlegt. Ist eines erreicht, warte oder nutze eine andere KI.
+Google und Mistral dürfen verwenden, was du mit einem kostenlosen Schlüssel schreibst, um ihre KIs zu verbessern. Schick ihnen nichts Privates.
+## Bezahlte KIs
+ChatGPT, Claude und Perplexity berechnen dir, was du mit deinem Schlüssel verbrauchst. In Europa, Großbritannien und der Schweiz gilt das auch für Gemini. Du bezahlst dieses Unternehmen direkt. CollabRater schlägt auf diese Rechnung nichts auf.
+## Deine KIs wählen
+Öffne das Menü, tippe auf „Mehr“ und dann auf „KIs“. Oder tippe unter dem Runden Tisch auf „Wähle deine KIs“. Setze bis zu drei Haken, kostenlos und bezahlt beliebig gemischt. Zum Wechseln nimm erst einen Haken weg und setze dann den neuen.
+## Die leitende KI wählen
+Die leitende KI antwortet für die Gruppe. So bekommst du eine klare Antwort statt drei. Tippe neben einer KI auf „Zur Leitung machen“, um zu wechseln. Du bist unsicher? Wähle unter „Leitende KI vorschlagen für“ die Art der Aufgabe, und CollabRater nimmt eine KI, die das gut kann.
+## Jeder KI eine Aufgabe geben
+Öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI und dann auf „Anweisungen“. Schreib dort eine kurze Aufgabe hin, zum Beispiel „prüfe die Zahlen“ oder „schreib für Anfänger“. Das ist freiwillig, und du kannst es jederzeit ändern.
+## Die KIs sich absprechen lassen
+„Weitere Runden zwischen den KIs“ legt fest, wie lange sich die KIs besprechen, bevor du die Antwort bekommst. Bei 0 antwortet die leitende KI sofort. Bei 1, 2 oder 3 tauschen sie sich vorher aus. Mehr Runden dauern länger, verbrauchen mehr Nachrichten und kosten mit deinem eigenen Schlüssel mehr.
+
+# Deine eigenen Schlüssel
+## Was ein Schlüssel ist
+CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.
+## Einen Schlüssel hinzufügen
+1. Öffne die Einstellungen und dann „Deine Schlüssel“.
+2. Such die gewünschte KI und tippe auf die Taste, die ihre Schlüsselseite öffnet.
+3. Melde dich dort an, erstelle einen neuen Schlüssel und kopiere ihn.
+4. Komm zurück, füge den Schlüssel ein und tippe auf „Testen und speichern“.
+CollabRater testet den Schlüssel, bevor es ihn speichert.
+## Wo du jeden Schlüssel bekommst
+Gemini: aistudio.google.com/apikey. Kostenlos außerhalb von Europa, Großbritannien und der Schweiz.
+GPT-OSS 20B: console.groq.com/keys. Kostenlos. Das Unternehmen heißt Groq.
+Mistral Small: console.mistral.ai/api-keys. Kostenlos, fragt aber nach deiner Telefonnummer.
+SEA-LION: playground.sea-lion.ai. Kostenlos, mit Google-Anmeldung.
+ChatGPT: platform.openai.com/api-keys. Du bezahlst OpenAI.
+Claude: platform.claude.com/settings/keys. Du bezahlst Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Du bezahlst Perplexity.
+## Das Guthaben deines Claude-Tarifs nutzen
+Die Tarife Claude Max, Ultra und Team enthalten Guthaben, das du hier nutzen kannst: 100 $ im Monat bei Max, 200 $ bei Ultra und bis zu 500 $ gemeinsam bei Team. Claude Free und Pro enthalten es nicht. Wer neu abonniert, wartet 7 Tage.
+1. Öffne im Webbrowser claude.ai, dann „Settings“, dann „Billing“. In einem Team-Tarif öffnet ein Eigentümer „Organization settings“ und dann „Billing“.
+2. Wähle unter „API credits“ die Taste „Link organization“. Such deine Organisation in der Claude Console aus oder erstelle eine. Später kann das nur der Support von Claude ändern.
+3. Öffne platform.claude.com/settings/keys und erstelle in derselben Organisation einen Schlüssel.
+4. Öffne in CollabRater die Einstellungen und dann „Deine Schlüssel“. Füge den Schlüssel unter Claude ein und tippe auf „Testen und speichern“.
+Lass „auto-reload“ auf der Abrechnungsseite von Claude ausgeschaltet. Dann hört die Arbeit auf, wenn das Guthaben verbraucht ist, und es entstehen keine Kosten. Danach wird Guthaben verwendet, das du selbst gekauft hast. Was du nicht nutzt, wird nicht übertragen.
+## Das Guthaben deines Google-KI-Tarifs nutzen
+Google AI Pro enthält 10 $ Gemini-Guthaben im Monat, Ultra 40 $ oder 100 $. Es funktioniert hier mit einem bezahlten Gemini-Schlüssel.
+1. Öffne aistudio.google.com mit dem privaten Google-Konto, das den Tarif bezahlt.
+2. Folge den Schritten, um dein Guthaben zu aktivieren. Google verlangt meist eine Einzahlung von 5 $.
+3. Erstelle dort einen bezahlten Schlüssel und lege ein monatliches Ausgabenlimit fest.
+4. Öffne in CollabRater die Einstellungen und dann „Deine Schlüssel“. Füge den Schlüssel unter Gemini ein und tippe auf „Testen und speichern“.
+Ist das Guthaben verbraucht, nimmt Google als Nächstes deine Einzahlung.
+## Mit deinem Schlüssel weniger ausgeben
+Nutze die kostenlosen KIs für kleine Aufgaben und behalte eine bezahlte für den schwierigen Teil, zum Beispiel die Leitung der Gruppe. Kurze Chats kosten weniger als lange, weil frühere Nachrichten jedes Mal mitgeschickt werden.
+## Wer für deine Schlüssel verantwortlich ist
+Du selbst. CollabRater gibt keine Schlüssel aus und ist nicht dafür verantwortlich, wie sie genutzt werden oder was sie kosten. Halte dich an die Regeln des Unternehmens, von dem du den Schlüssel hast, und gib ihn nie weiter.
+## Deine Schlüssel schützen
+Deine Schlüssel bleiben verschlüsselt auf diesem Gerät und gehen nie an CollabRater. Für mehr Schutz tippe auf „Meine Schlüssel mit Passwort sperren“. Dann gibst du es bei jedem Öffnen der App einmal ein. Ein verlorenes Passwort lässt sich nicht wiederherstellen, aber du kannst deine Schlüssel neu hinzufügen. Gib einen Schlüssel niemandem.
+## Deine Ausgaben im Blick behalten
+CollabRater erfasst nicht, was die KI-Unternehmen dir berechnen, weil sich ihre Preise jederzeit ändern können. Sieh dir deine Rechnung auf der Website des Unternehmens an. Bei den meisten kannst du dort ein Ausgabenlimit festlegen. Mach das, bevor du einen bezahlten Schlüssel nutzt.
+
+# Chatten
+## Eine Nachricht senden
+Schreib ins Nachrichtenfeld und tippe auf „Senden“. Am Computer sendet die Eingabetaste, und Umschalt+Eingabe beginnt eine neue Zeile. Während die KIs arbeiten, wird aus „Senden“ die Taste „Stopp“.
+## Nur eine KI fragen
+Ändere unter dem Nachrichtenfeld „An alle“ in den Namen einer KI. Dann antwortet nur sie. Du kannst auch über dem Gespräch auf das Feld einer KI tippen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
+## Eine Datei hinzufügen
+Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video oder Dateien. Eine Datei darf bis 10 MB groß sein, ein Video bis 14 MB. „Quellen“ im selben Menü zeigt alle Dateien, die du zu diesem Chat hinzugefügt hast. So kannst du eine noch einmal verwenden. CollabRater liest Text, Code, Word, Excel, PDF und Bilder. Die kostenlosen KIs lesen Text, Code, Word und Excel. Bilder und PDFs brauchen eine bezahlte KI über deinen eigenen Schlüssel. Perplexity liest Bilder, aber keine PDFs.
+## Ein Video anhängen
+1. Tippe auf die Plustaste neben dem Nachrichtenfeld und wähle „Video“.
+2. Such ein Video auf deinem Gerät aus. Es darf bis 14 MB groß sein. Ist deines größer, schneide es vorher im Video-Editor.
+3. Schreib, was du darüber wissen möchtest, und tippe auf „Senden“.
+Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
+## Sprechen statt tippen
+Tippe auf das Mikrofon und sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf.
+## Die Antworten anhören
+Tippe unter einer Antwort auf „Anhören“ oder auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
+## Im Web suchen
+Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und schalte die Websuche ein. Sie funktioniert mit KIs über deinen eigenen Schlüssel und kann extra kosten. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
+## Eine gemeinsame Antwort bekommen
+Wenn mehrere KIs geantwortet haben, tippe auf „Zu einer Antwort zusammenfassen“. Du bekommst eine einzige Antwort aus allen.
+## Die Aussagen prüfen
+Tippe auf „Aussagen prüfen“, um die Antworten nach zweifelhaften Angaben durchsehen zu lassen. Der Wachhund macht das von selbst, solange er eingeschaltet ist. Seine Hinweise sind Warnungen, keine Beweise, und jede Prüfung verbraucht zusätzliche Nachrichten. Prüfe alles Wichtige selbst.
+## Temporäre Chats
+Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wird nicht gespeichert und ist weg, wenn du die App schließt.
+## Chats finden, umbenennen und löschen
+Deine Chats stehen links im Menü. Schreib etwas in „Chats durchsuchen“, um einen zu finden. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
+## Einen Chat als Word oder PDF speichern
+Tippe auf die drei Punkte neben dem Chat und dann auf „Als Word speichern“ oder „Als PDF speichern“. Wähle, wo die Datei liegen soll.
+
+# Der gemeinsame Plan
+## Was der gemeinsame Plan ist
+Jeder Chat hat einen gemeinsamen Plan, damit du nicht drei verschiedene bekommst. Die KIs schlagen Änderungen vor. Nichts kommt auf den Plan, bevor du es genehmigst.
+## Genehmigen oder ablehnen
+Ein Vorschlag steht unter der Antwort mit zwei Tasten: „Genehmigen“ und „Ablehnen“. Eine rote Zahl an der Taste „Gemeinsamer Plan“ zeigt, wie viele auf dich warten.
+## Den Plan selbst ändern
+Öffne „Gemeinsamer Plan“. Tippe auf den Stift, um eine Zeile zu ändern, auf den Papierkorb, um sie zu entfernen, oder auf „Zum Plan hinzufügen“, um eine eigene zu schreiben. Wenn er fertig ist, kopiere ihn oder speichere ihn als Word oder PDF.
+
+# Der Schreibeditor
+## Ein Dokument schreiben
+Öffne das Menü, tippe auf „Zusätze“ und dann auf „Schreibeditor“. Er öffnet sich auf der Tafel. Mit dem X nimmst du ihn wieder weg. Tippe oben auf den Namen, um das Dokument umzubenennen. Deine Arbeit speichert sich beim Tippen von selbst. Du kannst ohne Internet schreiben.
+## Das Aussehen ändern
+In der Leiste oben findest du Schrift, Größe, fett, kursiv, unterstrichen, Überschriften und Listen. Schieb die Leiste zur Seite, um alles zu sehen. Die Schriften sind Arial, Calibri, Georgia, Times New Roman, Verdana und Courier New. Deine übliche Schrift stellst du in den Einstellungen unter „Editor“ ein.
+## Meinen Text verbessern
+Tippe auf „Meinen Text verbessern“. Auf dem Handy ist das der Zauberstab oben. CollabRater schlägt Änderungen vor und nennt für jede einen Grund. Tippe auf „Übernehmen“, „Ignorieren“ oder „So schreibe ich“. Mit dem letzten lernt der Editor, deine eigenen Wörter in Ruhe zu lassen. Dafür braucht es eine KI. Der Rest des Editors funktioniert ohne.
+## Text, der maschinell wirken kann
+Der Editor kann auf Text hinweisen, der sich wie von einer Maschine geschrieben liest. Diese Prüfungen liegen oft falsch. Nimm sie nur als Vorschlag. Du kannst sie in den Einstellungen ausschalten.
+## Text zwischen Chat und Editor bewegen
+Tippe unter einer Antwort auf „Zum Editor“. Die Antwort wird ein eigenes Dokument unter „Fertige Arbeit“ und öffnet sich dort. Im Editor öffnest du das Drei-Punkte-Menü und tippst auf „An den Chat senden“.
+## Speichern, exportieren und löschen
+Deine Dokumente bleiben in der App. Für eine Kopie zum Teilen oder Drucken öffne das Drei-Punkte-Menü und tippe auf „Als Word speichern“ oder „Als PDF speichern“. „Neues Dokument“ und „Löschen“ sind im selben Menü.
+
+# Teams aus Bots
+## Was ein Team ist
+Eine KI am Runden Tisch kann eigene Bots leiten. Du sprichst mit der leitenden KI, und ihre Bots arbeiten hinter ihr. Ein Schlüssel reicht für sie und alle ihre Bots. Du brauchst also nicht für jeden ein Konto.
+Bots werden in CollabRater erstellt. Ein Bot besteht aus einem Namen, einer Aufgabe und einer KI, die ihn ausführt. Deine Bots sind in jedem Chat da.
+## Ein Team aufbauen, Schritt für Schritt
+Dieses Beispiel nutzt ChatGPT, Claude und Gemini. Mit jeder anderen KI mit Schlüssel geht es genauso.
+1. Füge für jede KI einen Schlüssel hinzu und setze dann alle drei an den Runden Tisch.
+2. Öffne das Menü und tippe auf ChatGPT. Tippe auf „Anweisungen“ und schreib: Du leitest die Hauptarbeit. Prüfe die Arbeit jedes Bots.
+3. Tippe auf „Hinzufügen“. Gib dem Bot einen Namen und eine Aufgabe. Wähle, welche KI ihn ausführt. Mit „Wie viele davon“ erstellst du bis zu 20 auf einmal.
+4. CollabRater testet den Schlüssel und sagt dir, ob er Bots ausführen kann. Tippe auf „Bot hinzufügen“.
+5. Mach dasselbe unter Claude. Die Anweisung kann lauten: Sieh die Arbeit durch und finde Probleme.
+6. Gib Gemini die Anweisung: Prüfe, was die anderen durchgelassen haben. Dafür braucht es keine Bots.
+Beginne mit zwei Bots pro leitender KI. Füge mehr hinzu, wenn das gut läuft.
+## Dem Team eine Aufgabe geben
+1. Tippe unter dem Nachrichtenfeld auf „Teamaufgabe“. Auf einem kleinen Handy findest du sie im Menü unter dem Runden Tisch.
+2. Der Verteiler fragt: Was erstellen wir? Schreib deine Antwort und sende sie.
+3. Er fragt: Was möchtest du tun? Beantworte auch das. Keine Aufgabe geht raus, bevor du beides beantwortet hast.
+4. Du siehst eine Liste, wer was tun würde und über wessen Schlüssel. Entferne eine Aufgabe mit ihrem X.
+5. Tippe auf „Team starten“. Vorher beginnt nichts.
+Der Verteiler ist die KI, die die Arbeit aufteilt. Eine kostenlose reicht dafür. Du wählst sie mit der Taste mit den Reglern neben „Gemeinsamer Plan“.
+## Während das Team arbeitet
+Du kannst weiter mit den KIs sprechen. Ein kleiner Punkt und ein Wort neben jedem Bot zeigen, ob er wartet, arbeitet, fertig ist, gestoppt wurde oder gescheitert ist. Tippe auf einen Bot, um seine Arbeit zu lesen.
+Die leitende KI prüft die Arbeit jedes Bots und schickt schwache Arbeit zurück. Wie oft, bestimmst du mit der Taste mit den Reglern neben „Gemeinsamer Plan“.
+Lass die App geöffnet. Ein Handy kann eine App im Hintergrund anhalten. Passiert das, öffne CollabRater wieder und tippe auf „Weitermachen“.
+## Ein Team stoppen
+Tippe auf die viereckige Taste neben dem Nachrichtenfeld. Sie stoppt die KIs und jeden Bot. Fertige Arbeit bleibt. Tippe auf „Weitermachen“, um fortzufahren, oder auf „Abbrechen“, um aufzuhören.
+## Was der Filter tut
+Zwei KIs können sich über etwas Falsches einig sein. Der Filter ist die letzte KI an deinem Tisch, die nicht die Leitung hat. Er entscheidet nicht bei Gleichstand. Er sucht nach Aussagen, die falsch, erfunden oder unbelegt sind, und die leitende KI berichtigt sie, bevor die Arbeit weitergeht.
+Dafür müssen mindestens zwei KIs am Tisch sitzen. Er kann trotzdem etwas übersehen. Prüfe also, was wichtig ist.
+## Wer für die Bots bezahlt
+Du, über deine eigenen Schlüssel. Du bezahlst das KI-Unternehmen direkt. CollabRater schlägt nichts auf und erfasst oder sieht diese Rechnung nie. Ein Bot läuft nie ohne einen Schlüssel von dir.
+Mehr Bots bedeuten mehr Verbrauch. Lege auf der Website jedes KI-Unternehmens ein Ausgabenlimit fest, bevor du ein Team startest. Wenn du einen Bot mit bezahltem Schlüssel hinzufügst, führt dich eine Taste dorthin.
+Um weniger auszugeben, lass eine starke KI leiten und gib den Bots einen kostenlosen Schlüssel oder ein günstiges Modell. Bots mit einem kostenlosen Schlüssel teilen sich sein Limit und müssen deshalb vielleicht warten.
+## Kostenlose KIs auf deinem eigenen Computer
+Ollama ist ein kostenloses Programm, das KIs auf deinem eigenen Computer ausführt. Niemand berechnet dir etwas dafür, und was du schreibst, bleibt bei dir zu Hause.
+1. Installiere Ollama von ollama.com auf deinem Computer. Er braucht etwa 16 GB Arbeitsspeicher.
+2. Lade in Ollama eine KI herunter, zum Beispiel gpt-oss:20b.
+3. Erlaube in den Einstellungen von Ollama den Zugriff aus deinem Netz.
+4. Öffne in CollabRater die Einstellungen, dann „Deine Schlüssel“, und such Ollama. Gib die Adresse deines Computers ein, zum Beispiel 192.168.1.20, und tippe auf „Testen und speichern“.
+Handy und Computer müssen im selben WLAN sein. Bots arbeiten dort nacheinander und sind deshalb langsamer.
+
+# Private Gespräche
+## Allein mit einer KI sprechen
+Öffne das Menü, tippe auf den Namen einer KI und dann auf „Privat“. Der Hauptbildschirm schließt sich, und einer nur für euch beide öffnet sich, mit dem Namen der KI oben in ihrer Farbe. Mit „Privat schließen“ kommst du zurück.
+Die anderen KIs bekommen nie, was dort gesagt wird. Die KI, mit der du sprichst, kennt das Gruppengespräch, solange sie am Tisch sitzt. Die Sicherheitsprüfung macht dieselbe KI.
+Was du im Nachrichtenfeld der Gruppe getippt hast, wartet dort auf dich.
+## Eine private Nachricht teilen
+Tippe unter einer Nachricht auf „Mit dem Tisch teilen“. CollabRater fragt dich vorher. Nur diese eine Nachricht geht an die Gruppe.
+## Einem Bot eine Aufgabe geben
+Auf dem privaten Bildschirm siehst du die Bots dieser KI. Tippe auf das Klemmbrett neben einem Bot, schreib die Aufgabe und sende sie. Das Ergebnis kommt auf den privaten Bildschirm zurück.
+## Wenn die KI den Tisch verlässt
+Dein privates Gespräch bleibt. Öffne das Menü, und du findest es unter dem Runden Tisch.
+
+# Fertige Arbeit und Zusätze
+## Fertige Arbeit finden, ändern und herunterladen
+Tippe auf die Kasten-Taste neben „Gemeinsamer Plan“ oder im Menü auf „Fertige Arbeit“. Dort steht, was deine Teams fertiggestellt haben, und die Antworten, die du im Editor geöffnet hast, das Neueste zuerst.
+Tippe etwas an, um es zu öffnen. Du kannst es gleich dort ändern, und es speichert sich von selbst. Zum Herunterladen tippe auf den Pfeil daneben und wähle Word, PDF oder Text. Dafür ist keine KI nötig.
+## Fenster, die sich von selbst schließen
+Wenn ein Team fertig ist, öffnet sich seine Arbeit von selbst. Nach 30 ruhigen Sekunden schließt sich das Fenster wieder, damit es keinen Platz wegnimmt. In den letzten zehn Sekunden wirst du gefragt.
+Offen lassen: Es bleibt, bis du es schließt.
+Schließen: Es schließt sich sofort.
+Wenn du nichts tust, schließt es sich. Deine Arbeit bleibt immer erhalten, und nichts hört auf zu arbeiten.
+Berühren, Scrollen oder Schreiben startet die 30 Sekunden neu. Ein Fenster, das du selbst geöffnet hast, schließt sich nie von selbst. Die Zeit änderst du in den Einstellungen unter „Fensterverwaltung“, von 10 Sekunden bis 30 Minuten.
+## Quellen
+Quellen sind die Dateien, die du hinzugefügt hast, und was sich die KIs merken sollen. Auf Bildschirmen über 8 Zoll stehen sie unter deiner fertigen Arbeit. Bei mehr als fünf fertigen Arbeiten machen sie Platz. Auf jedem Gerät findest du alle über die Plustaste.
+## Zusätze
+Zusätze sind Werkzeuge, die du bei Bedarf auf die Tafel holst. Öffne das Menü und tippe auf „Zusätze“. Tippe auf eines, um es auf die Tafel zu holen, und auf sein X, um es wieder wegzunehmen.
+In der Liste stehen der Schreibeditor, das Mischpult, der Audio-Editor, der Video-Editor und die Tasten für Videoanrufe mit Google Meet, Microsoft Teams und Zoom.
+## Töne mischen
+Das Mischpult hat 3, 5, 7, 11, 17 oder 19 Kanäle. Öffne in einem Kanal einen Ton und stell ein, wie laut er ist, wie weit links oder rechts er klingt und wann er beginnt. Mit „Abspielen“ hörst du ihn, mit „Als WAV speichern“ behältst du ihn. Es funktioniert auf Android-Handys und -Tablets.
+## Einen Ton oder ein Video schneiden
+Im Audio-Editor kannst du beide Enden eines Tons abschneiden, die Lautstärke ändern und ihn ein- und ausblenden. Im Video-Editor kannst du beide Enden eines Videos abschneiden und den Ton weglassen. Ein Schnitt kann etwas früher beginnen als gewählt, weil ein Video nur an einem ganzen Bild anfangen kann. Deine eigenen Dateien werden nie verändert. Beide funktionieren auf Android-Handys und -Tablets.
+## Videoanrufe: So funktionieren sie
+CollabRater hat keine eigenen Videoanrufe. Seine Tasten öffnen Google Meet, Microsoft Teams oder Zoom. Dort nutzt du dein eigenes Konto, und das jeweilige Unternehmen führt den Anruf zu seinen Bedingungen und Preisen aus.
+1. Öffne das Menü und tippe auf „Zusätze“.
+2. Tippe auf Google Meet, Microsoft Teams oder Zoom. Es öffnet sich auf der Tafel.
+3. Tippe auf „Neuen Anruf starten“, oder füge einen Einladungslink ein und tippe auf „Am Anruf teilnehmen“.
+4. Der Dienst öffnet sich in seiner eigenen App, oder im Browser, wenn du die App nicht hast.
+5. Komm jederzeit zu CollabRater zurück. Dein Gespräch ist noch da, wo du es verlassen hast.
+## Google Meet verbinden
+1. Installiere die App Google Meet aus deinem App-Store oder nutze den Browser.
+2. Melde dich dort mit deinem Google-Konto an.
+3. Öffne in CollabRater das Menü und tippe auf „Zusätze“, dann auf Google Meet, dann auf „Neuen Anruf starten“.
+4. Kopiere in Google Meet den Link des Anrufs und schick ihn den anderen.
+Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Er beginnt mit meet.google.com. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
+## Microsoft Teams verbinden
+1. Installiere die App Microsoft Teams aus deinem App-Store oder nutze den Browser.
+2. Melde dich dort mit deinem Microsoft-Konto an.
+3. Öffne in CollabRater das Menü und tippe auf „Zusätze“, dann auf Microsoft Teams, dann auf „Neuen Anruf starten“.
+4. Starte in Teams eine Besprechung, kopiere ihren Link und schick ihn den anderen.
+Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht teams.microsoft.com oder teams.live.com. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
+## Zoom verbinden
+1. Installiere die App Zoom aus deinem App-Store oder nutze den Browser.
+2. Melde dich dort mit deinem Zoom-Konto an.
+3. Öffne in CollabRater das Menü und tippe auf „Zusätze“, dann auf Zoom, dann auf „Neuen Anruf starten“.
+4. Kopiere in Zoom den Einladungslink und schick ihn den anderen.
+Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
+
+# Mit Code arbeiten
+## Um Code bitten
+Sag, was du brauchst, und nenne die Sprache. Code steht in einem eigenen Feld mit Farben und einer Kopiertaste.
+## Diesen Code prüfen
+Tippe unter einer Antwort mit Code auf „Diesen Code prüfen“. Der Code wird geprüft, und du bekommst eine Liste, was du dir ansehen solltest. Teste Code immer selbst, bevor du dich darauf verlässt.
+
+# Projekte
+## Eine Aufgabe zusammenhalten
+Öffne „Projekte“ und tippe auf „Neues Projekt“. Ein Projekt enthält die Chats, Dokumente und Dateien für eine Aufgabe. Füge eine Datei einmal hinzu, und du kannst sie in jedem Chat dieses Projekts nutzen.
+## Verschieben oder löschen
+Um einen Chat zu verschieben, tippe auf die drei Punkte daneben und dann auf „In ein Projekt verschieben“. Beim Löschen eines Projekts werden seine Dateien entfernt, seine Chats und Dokumente bleiben.
+
+# Tarife und Limits
+## Was der kostenlose Tarif enthält
+Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt. Du siehst auch Anzeigen.
+## Wenn Nachrichten oder Zeit zu Ende gehen
+Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten oder weniger übrig sind und wenn nur noch eine Stunde oder weniger übrig ist. Ist eines von beiden verbraucht, steht dort, welches. Nachrichten beginnen am nächsten Tag neu, die Zeit am Montag. Die 20 Nachrichten zählen nur für die begrenzten kostenlosen KIs. Der bezahlte Tarif hat keines dieser Limits.
+## Wie aktive Zeit gezählt wird
+Die Zeit zählt, während du chattest, und zwar einmal für alles. Eine Stunde mit dreißig Bots ist trotzdem eine Stunde. Sie pausiert, wenn 10 Minuten lang nichts passiert ist. Alte Chats und Pläne kannst du immer lesen, auch wenn die Stunden verbraucht sind.
+## Was der bezahlte Tarif enthält
+Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag, keine Anzeigen und acht statt drei Plätze für KIs am Tisch. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
+## Kündigen
+Kündige in dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats. Wenn du dein CollabRater-Konto löschst, laufen die Zahlungen im Store weiter. Kündige also zuerst dort.
+
+# Datenschutz und Sicherung
+## Wo deine Arbeit liegt
+Deine Chats, privaten Gespräche, Bots, Dokumente und Schlüssel bleiben verschlüsselt auf diesem Gerät. Deine Nachrichten gehen direkt von deinem Gerät an die KI-Unternehmen, deren Schlüssel du hinzugefügt hast. Jedes folgt seiner eigenen Datenschutzerklärung.
+## Eine Sicherung machen
+1. Öffne die Einstellungen und such „Datenschutz und Daten“.
+2. Tippe auf „Sichern“ und wähle ein Passwort mit mindestens 8 Zeichen.
+3. Bewahre die Datei an einem sicheren Ort auf, nicht auf diesem Gerät.
+Ein verlorenes Sicherungspasswort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung. Private Gespräche, Bots und fertige Arbeit schon.
+## In deinen eigenen Cloud-Speicher sichern
+Eine Sicherung, die nur auf deinem Handy liegt, geht mit dem Handy verloren. Öffne die Einstellungen, such „Datenschutz und Daten“ und tippe auf „In meine Cloud sichern“. CollabRater verschlüsselt die Datei zuerst mit deinem Passwort. Dann fragt dein Handy, wohin sie soll. Wähle Google Drive, OneDrive oder eine andere Speicher-App auf deinem Handy.
+Dieses Unternehmen betreibt den Speicher zu seinen eigenen Bedingungen und Preisen. B² behält keine Kopie und kann die Datei nicht öffnen. Zum Zurückholen tippe auf „Wiederherstellen“ und wähle die Datei am selben Ort.
+## Eine Sicherung zurückholen
+Öffne die Einstellungen, tippe auf „Wiederherstellen“, wähle die Datei und gib ihr Passwort ein. Was schon auf dem Gerät ist, bleibt.
+## Deine Chats oder dein Konto löschen
+Um alle Chats auf diesem Gerät zu löschen, öffne die Einstellungen und tippe auf „Alle Chats löschen“. Um dein Konto zu löschen, öffne „Dein Konto“ und tippe auf „Mein Konto löschen“. Beides lässt sich nicht rückgängig machen.
+
+# Sicherheit
+## Was nicht erlaubt ist
+Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nachrichten werden geprüft, bevor sie rausgehen. Wird eine gestoppt, sagt dir die App, warum. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht.
+## Wenn du oder jemand anderes in Gefahr ist
+Ruf die Notrufnummer an deinem Ort an. CollabRater ist kein Notdienst, und niemand liest jeden Chat mit.
+## Ein Konto melden
+Wenn du glaubst, dass ein Konto jemandem unter 18 gehört, öffne die Einstellungen und tippe auf „Konto melden“. Ein Mensch sieht sich jede Meldung an.
+## Wenn dein Konto gesperrt ist
+Ein Konto kann gesperrt werden, wenn es jemandem unter 18 zu gehören scheint. Wenn du erwachsen bist, tippe auf „Mein Konto entsperren“, bestätige per E-Mail und bezahle einmalig 50 Cent mit einer Karte. Hat ein Mensch das Konto gesperrt, muss auch ein Mensch es noch einmal ansehen.
+
+# Einstellungen
+## An dich anpassen
+In den Einstellungen findest du die Sprache, die helle oder dunkle Ansicht, die Textgröße, die Länge der Antworten und die Sprache, in der die KIs antworten. Dauerhafte Anweisungen gehen an jeden Chat. Schreib dort hin, was du sonst immer wiederholst.
+## Erweiterte Einstellungen
+„Kreativität“ macht Antworten vorsichtiger oder überraschender. „Längste Antwort“ legt fest, wie viel eine KI auf einmal schreiben darf. Die meisten können beides lassen, wie es ist.
+
+# Probleme lösen
+## Die App ist langsam oder braucht lange zum Öffnen
+1. Schließ andere Apps, die du nicht brauchst.
+2. Starte das Gerät neu.
+3. Sieh nach, wie viel Speicher frei ist. Ein fast volles Gerät wird langsam.
+4. Installiere die neuesten Updates.
+Eine Speicherkarte bringt Platz für Dateien, aber keinen Arbeitsspeicher.
+## Eine KI antwortet nicht
+Lies die kurze Meldung an ihrer Stelle. Dort steht, ob die KI ein Limit erreicht hat, nicht erreichbar ist oder deinen Schlüssel nicht angenommen hat. Die anderen KIs machen weiter. Du kannst warten, eine andere KI wählen oder deinen eigenen Schlüssel nutzen.
+## Die E-Mail mit dem Code kommt nicht an
+Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und sieh dann im Spam-Ordner nach. Warte eine Minute, bevor du einen neuen Code anforderst. Nur der neueste Code funktioniert.
+## Mein Schlüssel wird nicht angenommen
+Kopiere den ganzen Schlüssel noch einmal, ohne Leerzeichen. Prüfe, ob dein Konto bei diesem Unternehmen Guthaben hat. Klappt es immer noch nicht, erstelle auf der Schlüsselseite einen neuen.
+## Das Mikrofon funktioniert nicht
+Prüfe, ob dein Gerät die Spracheingabe erlaubt. Auf dem Handy geht auch das Mikrofon auf der Tastatur.
+## Es kommt kein Ton
+Stell die Medienlautstärke höher. Hat das Gerät keine Stimmen, füge in den Einstellungen für die Sprachausgabe eine hinzu.
+## Meine Chats sind weg
+Chats bleiben auf dem Gerät, auf dem du sie erstellt hast, und temporäre Chats werden nie gespeichert. Hast du eine Sicherung, nutze „Wiederherstellen“ in den Einstellungen.
+
+# Fragen und Antworten
+## Ist CollabRater eine KI?
+Nein. CollabRater ist der Ort, an dem KIs verschiedener Unternehmen zusammenarbeiten. Diese Unternehmen bauen und betreiben die KIs.
+## Ist es kostenlos?
+Es gibt einen kostenlosen Tarif mit Limits und Anzeigen. Der bezahlte Tarif hebt das Zeitlimit und die tägliche Nachrichtengrenze auf und hat keine Anzeigen.
+## Brauche ich am Anfang eine Kreditkarte?
+Ja. Jeder registriert sich mit einer Karte, weil CollabRater nur für Erwachsene ist. Der kostenlose Tarif kostet nichts. Ein Zahlungsunternehmen bewahrt die Kartennummer auf, und wir sehen sie nie. In einer Testversion ist dieser Schritt nur eine Übung.
+## Warum mehr als eine KI?
+Jede KI kann andere Dinge gut, und eine bemerkt vielleicht, was eine andere übersehen hat. Trotzdem können alle falschliegen. Prüfe, was wichtig ist.
+## Wofür verlangt CollabRater Geld?
+Für den Dienst: einen gemeinsamen Raum, in dem deine KIs zusammenarbeiten. Für die KI-Modelle verlangt es nichts.
+## Ich bezahle schon für Claude oder Google AI. Kann ich das hier nutzen?
+Ja, wenn dein Tarif Guthaben enthält. Das gilt für Claude Max, Ultra und Team sowie für Google AI Pro und Ultra. Die Schritte stehen unter „Deine eigenen Schlüssel“.
+## Ich bezahle schon für ChatGPT. Kann ich das hier nutzen?
+Noch nicht. OpenAI erlaubt zugelassenen Apps, einen ChatGPT-Tarif zu nutzen, aber CollabRater gehört heute nicht dazu. Im Moment brauchst du einen Schlüssel, und OpenAI berechnet seine Nutzung getrennt. Gib dein ChatGPT-Passwort nie in CollabRater ein.
+## Könnt ihr meine Chats sehen?
+Nein. Deine Chats sind auf deinem Gerät gespeichert, nicht bei uns. Deine Nachrichten gehen direkt an die KI-Unternehmen, deren Schlüssel du hinzugefügt hast. Eine dieser KIs prüft sie vorher auf Sicherheit.
+## Sehen die KI-Unternehmen meine Chats?
+Ja. Jede KI, die du nutzt, bekommt den Chat, sonst könnte sie nicht antworten. Jedes Unternehmen hat seine eigene Datenschutzerklärung.
+## Funktioniert es ohne Internet?
+Du kannst deine Chats und Pläne öffnen und im Editor schreiben. Die KIs brauchen das Internet.
+## Kann ich es auf mehreren Geräten nutzen?
+Ja. Ein Konto und ein Tarif gelten auf all deinen Geräten. Deine Chats bleiben auf dem Gerät, auf dem du sie erstellt hast, außer du nimmst sie mit einer Sicherung mit.
+## Warum sind meine Stunden verbraucht?
+Der kostenlose Tarif hat 10 aktive Stunden pro Woche. Sie beginnen am Montag neu. Der bezahlte Tarif hat kein Zeitlimit.
+## Warum sagt die KI, dass sie ein Limit erreicht hat?
+Dieses Limit setzt das Unternehmen der KI, nicht CollabRater. Versuch es später, wähle eine andere KI oder nutze deinen eigenen Schlüssel.
+## Wer ist dafür verantwortlich, was ich erstelle?
+Du selbst. Du entscheidest, was du mit CollabRater erstellst und wie du es nutzt, teilst oder verkaufst. Prüfe, ob es wahr und legal ist und niemand anderem gehört.
+## Können die KIs sich irren?
+Ja. KIs können sicher klingen und trotzdem falschliegen. Nutze den Wachhund, öffne die Quellen und frag bei Gesundheit, Recht oder Geld eine Fachperson.
+## Kann ich es für eine Geschichte mit Gewalt nutzen?
+Ja, für erfundene Geschichten. Wie stark sie sein darf, wählst du in den Einstellungen unter „Gewalt in Geschichten“. Jedes KI-Unternehmen hat außerdem eigene Regeln.
+## Darf mein Kind es nutzen?
+Nein. CollabRater ist für Erwachsene ab 18.
+## Welche Sprachen gibt es?
+Die App gibt es in 31 Sprachen: in allen 24 Amtssprachen der Europäischen Union sowie auf Arabisch, Bengalisch, Chinesisch in vereinfachter und traditioneller Schrift, Hindi, Japanisch und Russisch. Zum Ändern öffne das Menü und tippe auf „Mehr“, dann auf „Einstellungen“, dann auf „Sprache“. Für die Antworten der KIs stehen noch viele mehr zur Wahl.
+## Wie kündige ich?
+In dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats.
+## Wie werde ich die Anzeigen los?
+Der bezahlte Tarif hat keine Anzeigen.
+## Wie aktualisiere ich die App?
+Öffne deinen App-Store, such CollabRater und wähle „Aktualisieren“. Deine Chats bleiben.

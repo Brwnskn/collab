@@ -1619,7 +1619,7 @@ void main() {
   });
 
   test('a device in a language the app does not have gets English', () {
-    expect(basicLocaleListResolution(const [Locale('ja', 'JP')], appLocales), const Locale('en'));
+    expect(basicLocaleListResolution(const [Locale('ko', 'JP')], appLocales), const Locale('en'));
     expect(basicLocaleListResolution(const [Locale('de', 'AT')], appLocales), const Locale('de'));
     expect(appLocales.toSet(), AppLocalizations.supportedLocales.toSet());
   });
