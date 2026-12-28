@@ -89,12 +89,12 @@ export const mailWords = {
   "Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo."
  ],
  "hi": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "आपका CollabRater कोड",
+  "आपका CollabRater कोड है {code}\n\nयह {minutes} मिनट तक चलता है। इसे किसी को न बताएँ।\n\nअगर आपने यह कोड नहीं माँगा, तो इस ईमेल पर ध्यान न दें।",
+  "CollabRater में साइन इन",
+  "किसी ने इस ईमेल से CollabRater में साइन इन करने की कोशिश की, पर इसका अभी कोई खाता नहीं है।\n\nअगर वह आप थे, तो ऐप खोलें और “खाता बनाएँ” चुनें। अगर नहीं, तो इस ईमेल पर ध्यान न दें।",
+  "आपका CollabRater खाता तैयार है",
+  "अब आपकी बारी है। CollabRater खोलें और इस ईमेल से साइन इन करें।"
  ],
  "hr": [
   "Tvoj kod za CollabRater",
@@ -121,12 +121,12 @@ export const mailWords = {
   "È il tuo turno. Apri CollabRater e accedi con questa email."
  ],
  "ja": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "CollabRaterのコード",
+  "CollabRaterのコードは {code} です\n\n{minutes}分間有効です。だれにも教えないでください。\n\n心当たりがない場合は、このメールを無視してください。",
+  "CollabRaterへのログイン",
+  "このメールアドレスでCollabRaterにログインしようとした人がいますが、アカウントはまだありません。\n\nあなたの場合は、アプリを開いて「アカウントを作成」を選んでください。違う場合は、このメールを無視してください。",
+  "CollabRaterのアカウントの準備ができました",
+  "あなたの順番が来ました。CollabRaterを開き、このメールアドレスでログインしてください。"
  ],
  "lt": [
   "Tavo CollabRater kodas",
@@ -185,12 +185,12 @@ export const mailWords = {
   "Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail."
  ],
  "ru": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "Ваш код CollabRater",
+  "Ваш код CollabRater: {code}\n\nОн действует {minutes} минут. Никому его не сообщайте.\n\nЕсли вы не запрашивали код, не обращайте внимания на это письмо.",
+  "Вход в CollabRater",
+  "Кто-то попытался войти в CollabRater с этим адресом, но аккаунта для него ещё нет.\n\nЕсли это были вы, откройте приложение и выберите «Создать аккаунт». Если нет, не обращайте внимания на это письмо.",
+  "Ваш аккаунт CollabRater готов",
+  "Подошла ваша очередь. Откройте CollabRater и войдите с этим адресом."
  ],
  "sk": [
   "Tvoj kód CollabRater",
@@ -217,19 +217,19 @@ export const mailWords = {
   "Det är din tur. Öppna CollabRater och logga in med den här e-postadressen."
  ],
  "zh": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "你的 CollabRater 验证码",
+  "你的 CollabRater 验证码是 {code}\n\n{minutes} 分钟内有效。请勿告诉任何人。\n\n如果你没有请求此验证码，请忽略这封邮件。",
+  "登录 CollabRater",
+  "有人尝试用此邮箱登录 CollabRater，但它还没有账户。\n\n如果是你本人，请打开应用并选择“创建账户”。如果不是，请忽略这封邮件。",
+  "你的 CollabRater 账户已就绪",
+  "轮到你了。请打开 CollabRater 并用此邮箱登录。"
  ],
  "zh_Hant": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "你的 CollabRater 驗證碼",
+  "你的 CollabRater 驗證碼是 {code}\n\n{minutes} 分鐘內有效。請勿告訴任何人。\n\n如果你沒有請求此驗證碼，請忽略這封郵件。",
+  "登入 CollabRater",
+  "有人嘗試用此電子郵件登入 CollabRater，但它還沒有帳戶。\n\n如果是你本人，請開啟應用並選擇「建立帳戶」。如果不是，請忽略這封郵件。",
+  "你的 CollabRater 帳戶已就緒",
+  "輪到你了。請開啟 CollabRater 並用此電子郵件登入。"
  ]
 };
