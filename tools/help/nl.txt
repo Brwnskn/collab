@@ -1,0 +1,413 @@
+# Aan de slag
+## CollabRater installeren
+1. Open de appwinkel op je apparaat en zoek naar CollabRater, als één woord geschreven.
+2. Kies Installeren en wacht tot het klaar is.
+3. Open CollabRater. Je ziet de openingspagina terwijl de app laadt, daarna kun je inloggen.
+CollabRater werkt op Windows en op Android 7 of nieuwer.
+## Een privé-testversie installeren op Android
+1. Open het bestand dat je hebt gekregen.
+2. Als Android erom vraagt, sta je installeren vanuit deze bron toe. Android kan je ook waarschuwen, omdat een testversie niet uit een winkel komt.
+3. Open de app. Die toont een nummer dat bij jouw telefoon hoort. Stuur dat nummer naar de persoon van wie je de testversie hebt.
+4. Plak de code die je terugkrijgt en open CollabRater.
+Een code werkt op maar één telefoon en vervalt op een vaste dag.
+## Je account maken
+1. Kies Account maken.
+2. Kies de maand en het jaar waarin je bent geboren, vink het vakje aan dat zegt dat je 18 jaar of ouder bent en tik op Doorgaan. Je geboortedatum wordt niet opgeslagen.
+3. Lees de veiligheidsmelding en ga ermee akkoord.
+4. Vul je e-mailadres in. We sturen je een code van 6 cijfers.
+5. Vul de code in. Die werkt 10 minuten.
+6. Lees de gebruiksvoorwaarden en de privacyverklaring, vink het vakje aan en tik op Akkoord en doorgaan. Wil je ze later nog eens lezen, open dan Instellingen en zoek Veiligheid.
+Je hoeft geen wachtwoord te onthouden. Op drukke dagen moeten nieuwe mensen soms op hun beurt wachten. We mailen je als jij aan de beurt bent.
+## Inloggen op een ander apparaat
+Installeer CollabRater daar, kies Ik heb al een account en vul hetzelfde e-mailadres in. Je abonnement gaat met je mee. Je chats en documenten niet, want die blijven op het apparaat waarop je ze hebt gemaakt. Wil je ze overzetten, gebruik dan Back-up maken op het oude apparaat en Terugzetten op het nieuwe.
+## Je eerste chat
+1. Kies maximaal drie AI’s uit de lijst, of houd de drie die al gekozen zijn.
+2. Typ wat je wilt in het berichtvak.
+3. Tik op Versturen.
+De hoofd-AI antwoordt namens de groep. Een ondersteunende AI meldt zich als die iets toe te voegen heeft of het er niet mee eens is.
+
+# De Ronde tafel
+## Wat de Ronde tafel is
+De Ronde tafel, dat zijn jij en maximaal drie AI’s in één gesprek. Jij bent de gastheer of gastvrouw, dus je hebt altijd een plek en je bepaalt wie er nog meer aan tafel zit.
+Open het menu links om te zien wie er aan tafel zit. Tik op Ronde tafel om de lijst te openen of te sluiten. Het getal ernaast laat zien hoeveel van de drie AI-plekken bezet zijn.
+## Kleine schermen
+Op een kleine telefoon, of als je de telefoon dwars houdt, zie je één scherm tegelijk. Als je er een opent, sluit het vorige.
+1. Tik op de mensen bovenaan om de Ronde tafel te openen. Je ziet elke AI en wat die aan het doen is.
+2. Tik op het vak van een AI om het gesprek met die AI te openen.
+3. Tik op de X, of op de terugknop van je telefoon, om naar de chat terug te gaan.
+Er stopt niets als een scherm sluit. De AI’s werken door en de woorden die je hebt getypt blijven in het berichtvak staan. Er is meer ruimte als je de telefoon rechtop houdt.
+## Wie welke kleur heeft
+Elke AI heeft een eigen kleur. Het vak en de berichten van die AI hebben die kleur als achtergrond, en de naam staat er altijd bij. Op donkere kleuren worden de letters wit. Jouw eigen vak en berichten zijn wit met zwarte letters.
+De kleine gezichten bovenaan hebben dezelfde kleuren. Het zijn tekeningen, geen echte mensen. Tik op een gezicht om het gesprek met die AI te openen.
+Wil je de kleur van een AI veranderen, open dan het menu, tik op de naam van de AI onder Ronde tafel, tik op Kleur en kies een van de 160. Wil je de kleur van elke chatbot zien, open dan het menu en tik op Meer en daarna op Chatbotkleuren. Berichten die de AI al heeft geschreven, houden de kleur die ze hadden.
+## Een AI toevoegen of weghalen
+Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er acht.
+## De vier knoppen onder de naam van een AI
+Open het menu en tik op de naam van een AI onder Ronde tafel. Er verschijnen vier knoppen. Je ziet ze ook als je het vak van een AI opent.
+Instructies: vertel de AI wat de taak in deze chat is.
+Toevoegen: maak een bot die achter deze AI werkt.
+Verwijderen: haal een bot weg. Het werk dat de bot heeft afgemaakt, blijft.
+Privé: praat alleen met deze AI.
+Daaronder staan de bots van de AI, en Hoofd-AI maken, Vervangen en Kleur.
+## Wat gebeurt er als je een AI vervangt?
+Open het menu, tik op de naam van de AI, tik op Vervangen en kies een andere AI. De nieuwe neemt de plek, de taak en de leiding over. Je hoeft niet opnieuw te beginnen. In het gesprek zie je wie er wegging en wie erbij kwam, en alles wat de oude AI schreef, blijft staan waar het stond, in de eigen kleur.
+De nieuwe AI krijgt het eerdere groepsgesprek, zoveel als er past. Is het gesprek te lang, dan staat er een regel die zegt dat de AI alleen het nieuwste deel heeft gekregen. Het hele gesprek blijft altijd op je apparaat. De nieuwe AI krijgt wel de namen te horen van bestanden die je eerder hebt toegevoegd, maar niet wat erin staat. Wil je er een sturen, tik dan op de plusknop en daarna op Bronnen. Bij een betaalde AI kan het versturen van het eerdere gesprek je kosten verhogen.
+
+# Je AI-team
+## AI’s met een gratis sleutel
+Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. In de Verenigde Staten kun je gratis sleutels krijgen voor Gemini, GPT-OSS 20B en Mistral Small. In Europa, het Verenigd Koninkrijk en Zwitserland zijn dat GPT-OSS 20B en Mistral Small. In Zuidoost-Azië is er ook SEA-LION.
+Gratis sleutels hebben limieten die het bedrijf bepaalt. Is er een op, wacht dan of gebruik een andere AI.
+Google en Mistral mogen wat je met een gratis sleutel typt gebruiken om hun AI’s te verbeteren. Stuur ze niets wat privé is.
+## Betaalde AI’s
+ChatGPT, Claude en Perplexity rekenen kosten voor wat je met je sleutel gebruikt. In Europa, het Verenigd Koninkrijk en Zwitserland doet Gemini dat ook. Je betaalt dat bedrijf rechtstreeks. CollabRater doet niets boven op die rekening.
+## Kies je AI’s
+Open het menu, tik op Meer en daarna op AI’s. Of tik op Kies je AI’s onder Ronde tafel. Vink er maximaal drie aan, in elke mix van gratis en betaald. Wil je er een wisselen, haal dan eerst het vinkje weg en vink daarna een andere aan.
+## De hoofd-AI kiezen
+De hoofd-AI antwoordt namens de groep, zodat je één duidelijk antwoord krijgt in plaats van drie. Tik naast een AI op Hoofd-AI maken om de hoofd-AI te wijzigen. Weet je niet welke je moet kiezen? Kies onder Een hoofd-AI voorstellen voor het soort taak, en CollabRater kiest er een die daar goed in is.
+## Elke AI een taak geven
+Open het menu, tik op de naam van de AI onder Ronde tafel en daarna op Instructies. Schrijf daar een korte taak, zoals “controleer de cijfers” of “schrijf voor beginners”. Het hoeft niet, en je kunt het altijd veranderen.
+## De AI’s laten overleggen
+De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat jij het antwoord krijgt. Bij 0 antwoordt de hoofd-AI meteen. Bij 1, 2 of 3 wisselen ze eerst van gedachten. Meer rondes duren langer, gebruiken meer berichten en kosten meer met je eigen sleutel.
+
+# Je eigen sleutels
+## Wat een sleutel is
+CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.
+## Een sleutel toevoegen
+1. Open Instellingen en daarna Sleutels.
+2. Zoek de AI die je wilt en tik op de knop die de sleutelpagina opent.
+3. Log daar in, maak een nieuwe sleutel en kopieer die.
+4. Kom terug, plak de sleutel en tik op Testen en opslaan.
+CollabRater test de sleutel voordat die wordt opgeslagen.
+## Waar je elke sleutel krijgt
+Gemini: aistudio.google.com/apikey. Gratis buiten Europa, het Verenigd Koninkrijk en Zwitserland.
+GPT-OSS 20B: console.groq.com/keys. Gratis. Het bedrijf is Groq.
+Mistral Small: console.mistral.ai/api-keys. Gratis, maar er wordt om je telefoonnummer gevraagd.
+SEA-LION: playground.sea-lion.ai. Gratis, met inloggen via Google.
+ChatGPT: platform.openai.com/api-keys. Je betaalt OpenAI.
+Claude: platform.claude.com/settings/keys. Je betaalt Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Je betaalt Perplexity.
+## Het tegoed van je Claude-abonnement gebruiken
+Bij de Claude-abonnementen Max, Ultra en Team zit tegoed dat je hier kunt gebruiken: 100 dollar per maand bij Max, 200 bij Ultra en maximaal 500 gedeeld bij Team. Bij Claude Free en Pro zit het niet. Een nieuwe abonnee wacht 7 dagen.
+1. Open in een webbrowser claude.ai, dan Settings, dan Billing. Bij een Team-abonnement opent een eigenaar Organization settings en daarna Billing.
+2. Kies onder API credits Link organization. Kies je Claude Console-organisatie of maak er een. Later kan alleen het ondersteuningsteam van Claude dit wijzigen.
+3. Open platform.claude.com/settings/keys en maak een sleutel in diezelfde organisatie.
+4. Open in CollabRater Instellingen en daarna Sleutels. Plak de sleutel onder Claude en tik op Testen en opslaan.
+Laat automatisch opwaarderen (auto-reload) uit staan op de factuurpagina van Claude. Dan stopt het werk als het tegoed op is, in plaats van dat je kosten krijgt. Daarna wordt het tegoed gebruikt dat je zelf hebt gekocht. Wat je niet gebruikt, gaat niet mee naar de volgende maand.
+## Het tegoed van je Google AI-abonnement gebruiken
+Bij Google AI Pro zit 10 dollar per maand aan Gemini-tegoed, en bij Ultra zit 40 of 100 dollar. Dat werkt hier met een betaalde Gemini-sleutel.
+1. Open aistudio.google.com met het persoonlijke Google-account dat het abonnement betaalt.
+2. Volg de stappen om je tegoed op te vragen. Google vraagt meestal om een storting van 5 dollar.
+3. Maak daar een betaalde sleutel en stel een maandelijks uitgavenplafond in.
+4. Open in CollabRater Instellingen en daarna Sleutels. Plak de sleutel onder Gemini en tik op Testen en opslaan.
+Als het tegoed op is, gebruikt Google daarna je storting.
+## Minder uitgeven met je eigen sleutel
+Gebruik de gratis AI’s voor kleine klussen en bewaar een betaalde AI voor het moeilijke deel, zoals de leiding over de groep. Korte chats kosten minder dan lange, omdat eerdere berichten elke keer opnieuw worden verstuurd.
+## Wie verantwoordelijk is voor je sleutels
+Dat ben jij. CollabRater geeft geen sleutels uit en is er niet verantwoordelijk voor, ook niet voor hoe ze worden gebruikt of wat ze kosten. Houd je aan de regels van het bedrijf dat je de sleutel gaf, en deel de sleutel nooit.
+## Je sleutels veilig houden
+Je sleutels blijven vergrendeld op dit apparaat en gaan nooit naar CollabRater. Voor extra bescherming tik je op Mijn sleutels beveiligen met een wachtwoord. Je vult het dan één keer in, elke keer dat je de app opent. Een verloren wachtwoord is niet te herstellen, maar je kunt je sleutels opnieuw toevoegen. Deel een sleutel nooit met iemand.
+## In de gaten houden wat je uitgeeft
+CollabRater houdt niet bij wat de AI-bedrijven je in rekening brengen, omdat hun prijzen op elk moment kunnen veranderen. Bekijk je rekening op de website van elk bedrijf. Bij de meeste kun je daar een uitgavenlimiet instellen. Doe dat voordat je een betaalde sleutel gebruikt.
+
+# Chatten
+## Een bericht versturen
+Typ in het berichtvak en tik op Versturen. Op een computer verstuurt Enter het bericht en begint Shift+Enter een nieuwe regel. Terwijl de AI’s werken, verandert Versturen in Stop.
+## Maar één AI iets vragen
+Je berichten gaan naar elke AI aan tafel. Wil je er maar één iets vragen, tik dan op het vak van die AI boven het gesprek. Dan antwoordt alleen die AI. Tik nog eens op het vak om weer met iedereen te praten. Dit is niet privé: de andere AI’s kunnen nog steeds lezen wat je daar schrijft. Wil je met één AI alleen praten, gebruik dan Privé.
+## Een bestand toevoegen
+Tik op de plusknop naast het berichtvak. Kies Camera, Foto’s, Video of Bestanden. Een bestand mag maximaal 10 MB zijn en een video maximaal 14 MB. Bronnen, in hetzelfde menu, toont elk bestand dat je aan deze chat hebt toegevoegd, zodat je er een opnieuw kunt gebruiken. CollabRater leest tekst, code, Word, Excel, PDF en afbeeldingen. De gratis AI’s lezen tekst, code, Word en Excel. Voor afbeeldingen is een betaalde AI met je eigen sleutel nodig, en voor PDF’s ook. Perplexity leest afbeeldingen, maar geen PDF’s.
+## Een video bijvoegen
+1. Tik op de plusknop naast het berichtvak en kies Video.
+2. Kies een video van je apparaat. Die mag maximaal 14 MB zijn. Is jouw video groter, knip die dan eerst in de video-editor.
+3. Typ wat je erover wilt weten en tik op Versturen.
+Alleen Gemini met je eigen sleutel kan een video bekijken. Elke andere AI vertelt je dat die het bestand niet kan lezen. De video gaat rechtstreeks van je apparaat naar het AI-bedrijf, nooit via ons.
+## Praten in plaats van typen
+Tik op de microfoon. Als erom wordt gevraagd, kies je Typ wat ik zeg. Praat dan. Je woorden komen in het berichtvak en er wordt niets verstuurd totdat je op Versturen tikt. Je apparaat zet je stem om in tekst en kan daarvoor Microsoft, Google of de maker van het apparaat gebruiken. CollabRater neemt je nooit op.
+## De antwoorden horen
+Tik onder een antwoord op Luisteren, of op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
+## Op internet zoeken
+Tik op de knop met de schuifjes naast Gedeeld plan en zet Zoeken op internet aan. Het werkt voor AI’s met je eigen sleutel en kan extra kosten. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
+## Eén gecombineerd antwoord krijgen
+Als meer dan één AI heeft geantwoord, tik je op Samenvoegen tot één antwoord. Je krijgt dan één antwoord dat van alle antwoorden samen is gemaakt.
+## De beweringen controleren
+Tik op Beweringen controleren om de antwoorden te laten nakijken op twijfelachtige feiten. De Waakhond doet dit vanzelf zolang die aan staat. De meldingen zijn waarschuwingen, geen bewijs, en elke controle gebruikt extra berichten. Controleer zelf alles wat belangrijk is.
+## Tijdelijke chats
+Tik op Tijdelijke chat voor iets wat je niet wilt bewaren. De chat wordt niet opgeslagen en is weg als je de app sluit.
+## Chats vinden, hernoemen en verwijderen
+Je chats staan in het menu links. Typ in Chats doorzoeken om er een te vinden. Tik op de drie puntjes naast een chat om de naam te wijzigen, de chat naar een project te verplaatsen, op te slaan of te verwijderen. Verwijderen kun je niet ongedaan maken.
+## Een chat opslaan als Word of PDF
+Tik op de drie puntjes naast de chat en daarna op Opslaan als Word of Opslaan als PDF.
+## Waar je downloads terechtkomen
+Downloads gaan naar een map met de naam CollabRater, in Downloads op je eigen apparaat. De app maakt de mappen zelf:
+Pictures bevat Created, voor afbeeldingen die een AI heeft gemaakt, en Added, voor die van jou. Documents bevat Word, PDF en tekst. Audio, Video en Backups bevatten de rest.
+Er wordt niets vervangen. Bestaat een naam al, dan krijgt het nieuwe bestand een nummer. Een melding vertelt je in welke map het staat. Telefoons met Android 9 of ouder vragen je in plaats daarvan waar je wilt opslaan.
+## De hulpmiddelen in de plusknop
+Tik op de plusknop naast het berichtvak. Onder de bestanden vind je deze hulpmiddelen:
+Afbeelding maken: beschrijf de afbeelding en tik op Versturen. Je hebt je eigen ChatGPT- of Gemini-sleutel nodig, en dat bedrijf rekent kosten voor elke afbeelding. OpenAI kan je eerst vragen om je account te verifiëren.
+Zoeken op internet: zet dit aan of uit voor deze chat. Het werkt voor AI’s met je eigen sleutel en kan extra kosten.
+Diepgaand onderzoek: een langer antwoord met de bronnen erbij. Het gebruikt zoeken op internet voor AI’s met je eigen sleutel.
+Langer nadenken: voor moeilijke vragen. Het antwoord duurt langer.
+Studeren en leren: legt je iets stap voor stap uit in plaats van het kant-en-klare antwoord te geven.
+Teksteditor: opent een pagina om op te schrijven.
+Schrijfstijl: normaal, kort, lang, formeel, vriendelijk of met eenvoudige woorden.
+Afbeelding maken, Diepgaand onderzoek, Langer nadenken en Studeren en leren gelden voor één bericht. Een label boven het berichtvak laat zien welke aan staat. Tik op de X ervan om het uit te zetten.
+
+# Het gedeelde plan
+## Wat het gedeelde plan is
+Elke chat heeft één gedeeld plan, zodat je niet met drie verschillende eindigt. De AI’s stellen wijzigingen voor. Er komt niets in het plan totdat jij het goedkeurt.
+## Goedkeuren of afwijzen
+Een voorstel staat onder het antwoord met twee knoppen, Goedkeuren en Afwijzen. Een rood getal op de knop Gedeeld plan laat zien hoeveel voorstellen op je wachten.
+## Het plan zelf wijzigen
+Open Gedeeld plan. Tik op het potlood om een regel te bewerken, op de prullenbak om die weg te halen, of op Aan het plan toevoegen om er zelf een te schrijven. Is het klaar, kopieer het dan of sla het op als Word of PDF.
+
+# De teksteditor
+## Een document schrijven
+Open het menu, tik op Hulpmiddelen en daarna op Teksteditor. Die opent op het bord. Tik op de X om de editor weg te halen. Tik op de naam bovenaan om de naam van het document te wijzigen. Je werk wordt vanzelf opgeslagen terwijl je typt. Je kunt zonder internet schrijven.
+## Veranderen hoe het eruitziet
+Gebruik de balk bovenaan voor het lettertype, de grootte, vet, cursief, onderstrepen, koppen en lijsten. Schuif de balk opzij om alles te zien. De lettertypen zijn Arial, Calibri, Georgia, Times New Roman, Verdana en Courier New. Je vaste lettertype staat in Instellingen, onder Editor.
+## Mijn tekst verbeteren
+Tik op Mijn tekst verbeteren. Op een telefoon is dat de toverstaf bovenaan. CollabRater stelt wijzigingen voor en geeft bij elke wijziging een reden. Tik op Accepteren, Negeren of Zo schrijf ik. Met die laatste leert de editor om je eigen woorden met rust te laten. Hiervoor is een AI nodig. De rest van de editor werkt zonder.
+## Tekst die door een machine geschreven kan lijken
+De editor kan tekst aanwijzen die door een machine geschreven kan lijken. Deze controles hebben het vaak mis, dus zie ze alleen als suggestie. Je kunt dit uitzetten in Instellingen.
+## Tekst verplaatsen tussen de chat en de editor
+Tik onder een antwoord op Naar de editor. Het antwoord wordt een eigen document onder Voltooid werk en opent daar. Open in de editor het menu met de drie puntjes en tik op Naar de chat sturen.
+## Opslaan, exporteren en verwijderen
+Je documenten blijven in de app. Wil je een kopie om te delen of te printen, open dan het menu met de drie puntjes en tik op Opslaan als Word of Opslaan als PDF. Nieuw document en Verwijderen staan in hetzelfde menu.
+
+# Teams van bots
+## Wat een team is
+Een AI aan de Ronde tafel kan eigen bots aansturen. Jij praat met de manager en de bots werken achter de schermen. Eén sleutel laat een manager en al zijn bots werken, dus je hebt niet voor elk een account nodig.
+Bots worden in CollabRater gemaakt. Een bot is een naam, een taak en een AI die de bot laat werken. De bots die je maakt, zijn er in elke chat.
+## Een team samenstellen, stap voor stap
+In dit voorbeeld gebruiken we ChatGPT, Claude en Gemini. Elke AI met een sleutel werkt op dezelfde manier.
+1. Voeg voor elke AI een sleutel toe en zet ze alle drie aan de Ronde tafel.
+2. Open het menu en tik op ChatGPT. Tik op Instructies en schrijf: Jij leidt het hoofdwerk. Controleer het werk van elke bot.
+3. Tik op Toevoegen. Geef de bot een naam en een taak. Kies welke AI de bot laat werken. Met Hoeveel zoals deze maak je er maximaal 20 tegelijk.
+4. CollabRater test de sleutel en vertelt je of die bots kan laten werken. Tik op Bot toevoegen.
+5. Doe hetzelfde onder Claude. De instructies kunnen bijvoorbeeld zijn: Beoordeel het werk en zoek problemen.
+6. Geef Gemini de instructies: Controleer wat de anderen hebben doorgelaten. Gemini heeft geen bots nodig.
+Begin met twee bots per manager. Voeg er meer toe als dat goed werkt.
+## Het team een taak geven
+1. Tik op Teamtaak onder het berichtvak. Op een kleine telefoon staat die in het menu onder Ronde tafel.
+2. De verdeler vraagt: Wat gaan we maken? Typ je antwoord en verstuur het.
+3. Dan komt de vraag: Wat wil je bereiken? Beantwoord die ook. Er gaat geen taak de deur uit voordat je beide vragen hebt beantwoord.
+4. Je ziet een lijst van wie wat zou doen en op wiens sleutel dat draait. Haal een taak weg met de X.
+5. Tik op Team starten. Voor die tijd begint er niets.
+De verdeler is de AI die het werk verdeelt. Een gratis AI is genoeg. Je kiest die met de knop met de schuifjes naast Gedeeld plan.
+## Terwijl het team werkt
+Je kunt met de AI’s blijven praten. Een stip en een woord naast elke bot laten zien of de bot wacht, werkt, klaar is, gestopt is of mislukt is. Tik op een bot om het werk te lezen.
+Een manager controleert het werk van elke bot en stuurt zwak werk terug. Jij bepaalt hoe vaak, met de knop met de schuifjes naast Gedeeld plan.
+Houd de app open. Een telefoon kan een app op de achtergrond pauzeren. Gebeurt dat, open CollabRater dan opnieuw en tik op Doorgaan.
+## Een team stoppen
+Tik op de vierkante knop naast het berichtvak. Die stopt de AI’s en alle bots. Het werk dat klaar was, blijft. Tik op Doorgaan om verder te gaan of op Annuleren om te stoppen.
+## Wat het filter doet
+Twee AI’s kunnen het eens zijn over iets wat niet klopt. Het filter is de laatste AI aan je tafel die niet de hoofd-AI is. Het hakt geen knopen door bij gelijke stand. Het zoekt naar beweringen die onjuist zijn, verzonnen zijn of nergens op steunen, en de hoofd-AI verbetert die voordat het werk verdergaat.
+Er zijn minstens twee AI’s aan tafel nodig. Het filter kan toch iets missen, dus controleer wat belangrijk is.
+## Wie de bots betaalt
+Dat ben jij, met je eigen sleutels. Je betaalt het AI-bedrijf rechtstreeks, en CollabRater doet nooit iets boven op die rekening, houdt die niet bij en ziet die niet. Een bot werkt nooit zonder een sleutel van jou.
+Meer bots betekent meer verbruik. Stel voordat je een team start een uitgavenlimiet in op de website van elk AI-bedrijf. Als je een bot met een betaalde sleutel toevoegt, brengt een knop je daarheen.
+Wil je minder uitgeven, laat dan een sterke AI de manager zijn en geef de bots een gratis sleutel of een goedkoop model. Bots met een gratis sleutel delen de limiet daarvan, dus ze moeten soms wachten.
+## Gratis AI’s op je eigen computer gebruiken
+Ollama is een gratis programma dat AI’s op je eigen computer laat werken. Niemand rekent er kosten voor, en wat je schrijft blijft bij jou thuis.
+1. Installeer Ollama vanaf ollama.com op je computer. De computer heeft ongeveer 16 GB geheugen nodig.
+2. Download in Ollama een AI zoals gpt-oss:20b.
+3. Sta in de instellingen van Ollama toegang vanuit je netwerk toe.
+4. Open in CollabRater Instellingen, dan Sleutels, en zoek Ollama. Typ het adres van je computer, zoals 192.168.1.20, en tik op Testen en opslaan.
+Je telefoon en de computer moeten op dezelfde wifi zitten. Bots werken daar om de beurt, dus ze zijn langzamer.
+
+# Privégesprekken
+## Met één AI alleen praten
+Open het menu, tik op de naam van een AI en daarna op Privé. Het startscherm sluit en er opent een scherm voor jullie tweeën, met de naam van de AI bovenaan in de eigen kleur. Tik op Privé sluiten om terug te gaan.
+De andere AI’s krijgen nooit te zien wat daar wordt gezegd. De AI met wie je praat, kent het groepsgesprek wel, zolang die aan tafel zit. De veiligheidscontrole wordt door diezelfde AI gedaan.
+Wat je in het berichtvak van de groep had getypt, staat daar op je te wachten.
+## Een privébericht delen
+Tik onder een bericht op Delen met de tafel. CollabRater vraagt het je eerst. Alleen dat ene bericht gaat naar de groep.
+## Eén bot een taak geven
+Op het privéscherm zie je de bots van die AI. Tik op het klembord naast een bot, schrijf de taak en verstuur die. Het resultaat komt terug op het privéscherm.
+## Als de AI van tafel gaat
+Je privégesprek blijft. Open het menu en je vindt het onder Ronde tafel.
+
+# Voltooid werk en hulpmiddelen
+## Voltooid werk vinden, wijzigen en downloaden
+Tik op de knop met de doos naast Gedeeld plan, of op Voltooid werk in het menu. Daar staat wat je teams hebben afgemaakt en de antwoorden die je in de editor hebt geopend, met het nieuwste bovenaan.
+Tik op een werk om het te openen. Je kunt het meteen wijzigen en het wordt vanzelf opgeslagen. Wil je het downloaden, tik dan op de pijl ernaast en kies Word, PDF of tekst. Daar is geen AI voor nodig.
+## Vensters die vanzelf sluiten
+Als een team klaar is, opent het werk vanzelf. Na 30 rustige seconden sluit dat venster weer, zodat het geen ruimte inneemt. In de laatste tien seconden wordt het je gevraagd.
+Openhouden: het venster blijft totdat jij het sluit.
+Sluiten: het sluit meteen.
+Doe je niets, dan sluit het. Je werk wordt altijd bewaard, en er stopt niets.
+Als je tikt, scrolt of schrijft, beginnen de 30 seconden opnieuw. Een venster dat je zelf hebt geopend, sluit nooit vanzelf. Wil je de tijd veranderen, open dan Instellingen en zoek Vensterbeheer. Je kunt kiezen van 10 seconden tot 30 minuten.
+## Bronnen
+Bronnen zijn de bestanden die je hebt toegevoegd en wat de AI’s van jou moesten onthouden. Op schermen groter dan 8 inch staan ze onder je voltooide werk. Bij meer dan vijf voltooide werken gaan ze opzij. Op elk apparaat heeft de plusknop ze allemaal.
+## Hulpmiddelen
+Hulpmiddelen zet je op het bord wanneer je ze nodig hebt. Open het menu en tik op Hulpmiddelen. Tik op een hulpmiddel om het op het bord te zetten en op de X om het weg te halen.
+In de lijst staan de teksteditor, het mengpaneel, de geluidseditor, de video-editor en de knoppen voor videogesprekken met Google Meet, Microsoft Teams en Zoom.
+## Geluiden mengen
+Het mengpaneel heeft 3, 5, 7, 11, 17 of 19 kanalen. Open een geluid in een kanaal en stel in hoe hard het is, hoe ver links of rechts, en wanneer het begint. Tik op Afspelen om het te horen en op Opslaan als WAV om het te bewaren. Het werkt op Android-telefoons en -tablets.
+## Een geluid of video knippen
+In de geluidseditor kun je beide uiteinden van een geluid afknippen, het volume veranderen en het geluid laten in- en uitfaden. In de video-editor kun je beide uiteinden van een video afknippen en het geluid weglaten. Een knip kan een moment eerder beginnen dan je koos, omdat een video alleen op een heel beeld kan beginnen. Je eigen bestanden worden nooit gewijzigd. Beide werken op Android-telefoons en -tablets.
+## Videogesprekken: hoe het werkt
+CollabRater heeft zelf geen videogesprekken. De knoppen openen Google Meet, Microsoft Teams of Zoom. Je gebruikt daar je eigen account, en dat bedrijf verzorgt het gesprek onder zijn eigen voorwaarden en prijzen.
+1. Open het menu en tik op Hulpmiddelen.
+2. Tik op Google Meet, Microsoft Teams of Zoom. Het opent op het bord.
+3. Tik op Nieuw gesprek starten, of plak een uitnodigingslink en tik op Deelnemen aan het gesprek.
+4. De dienst opent in de eigen app, of in je browser als je de app niet hebt.
+5. Kom terug naar CollabRater wanneer je wilt. Je gesprek staat nog waar je het achterliet.
+## Google Meet verbinden
+1. Installeer de app Google Meet uit je appwinkel, of gebruik je browser.
+2. Log daar in met je Google-account.
+3. Open in CollabRater het menu, tik op Hulpmiddelen, dan op Google Meet en dan op Nieuw gesprek starten.
+4. Kopieer in Google Meet de link van het gesprek en stuur die naar de anderen.
+Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Die begint met meet.google.com. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
+## Microsoft Teams verbinden
+1. Installeer de app Microsoft Teams uit je appwinkel, of gebruik je browser.
+2. Log daar in met je Microsoft-account.
+3. Open in CollabRater het menu, tik op Hulpmiddelen, dan op Microsoft Teams en dan op Nieuw gesprek starten.
+4. Start in Teams een vergadering, kopieer de link en stuur die naar de anderen.
+Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Daar staat teams.microsoft.com of teams.live.com in. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
+## Zoom verbinden
+1. Installeer de app Zoom uit je appwinkel, of gebruik je browser.
+2. Log daar in met je Zoom-account.
+3. Open in CollabRater het menu, tik op Hulpmiddelen, dan op Zoom en dan op Nieuw gesprek starten.
+4. Kopieer in Zoom de uitnodigingslink en stuur die naar de anderen.
+Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Daar staat zoom.us in. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
+## Met je AI’s praten
+Dit werkt op Android-telefoons en -tablets.
+1. Tik op de microfoon en kies Praten.
+2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
+3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
+Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Je woorden worden gehoord door de spraakdienst van je eigen telefoon.
+## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
+Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
+Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:
+1. Deel het bestand zo dat iedereen met de link het kan openen, en kopieer de link.
+2. Tik in CollabRater op Google Docs of GitHub, plak de link en tik op Aan mijn bericht toevoegen.
+3. Schrijf je vraag en verstuur die.
+De AI’s lezen alleen de woorden in dat bestand. Ze kunnen niet in je account rondkijken of er iets in veranderen.
+## Een e-mail schrijven
+1. Open het menu, tik op Hulpmiddelen en daarna op E-mail.
+2. Vul in voor wie de e-mail is, het onderwerp en het bericht.
+3. Tik op Mijn e-mailapp, Gmail of Outlook. Daar opent een nieuwe e-mail met jouw woorden erin.
+4. Controleer de e-mail en verstuur die daar.
+Wil je voltooid werk mailen, tik dan op de downloadpijl ernaast en daarna op Per e-mail versturen. In de editor staat dit in het menu met de drie puntjes. Lang werk wordt gekopieerd, dus plak het in de e-mail. Wil je het als Word- of PDF-bestand sturen, sla het bestand dan eerst op en voeg het toe aan je e-mail.
+CollabRater logt nooit in op je e-mail en ziet nooit je inbox. De AI’s kunnen geen e-mail lezen of versturen.
+
+# Werken met code
+## Om code vragen
+Vraag wat je nodig hebt en noem de programmeertaal. Code staat in een eigen vak met kleuren en een knop Kopiëren.
+## Deze code controleren
+Tik onder een antwoord met code op Deze code controleren. De code wordt nagekeken en je krijgt een lijst met aandachtspunten. Test code altijd zelf voordat je erop vertrouwt.
+
+# Projecten
+## Eén klus bij elkaar houden
+Open Projecten en tik op Nieuw project. In een project zitten de chats, documenten en bestanden voor één klus. Voeg een bestand één keer toe en je kunt het in elke chat van dat project gebruiken.
+## Verplaatsen of verwijderen
+Wil je een chat verplaatsen, tik dan op de drie puntjes ernaast en daarna op Naar een project verplaatsen. Als je een project verwijdert, verdwijnen de bestanden ervan, maar de chats en documenten blijven.
+
+# Abonnementen en limieten
+## Wat je krijgt met het gratis abonnement
+Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt. Je ziet ook advertenties.
+## Als berichten of tijd opraken
+Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder over zijn, en als er nog een uur of minder over is. Is een van de twee op, dan zegt het vak welke. Berichten beginnen de volgende dag opnieuw en de tijd begint maandag opnieuw. De 20 berichten gelden alleen voor de beperkte gratis AI’s. Het betaalde abonnement heeft geen van beide limieten.
+## Hoe actieve tijd wordt geteld
+De tijd telt terwijl je chat, één keer voor alles. Een uur met dertig bots is nog steeds één uur. De tijd pauzeert als er 10 minuten niets is gebeurd. Oude chats en plannen lezen kan altijd, ook als de uren op zijn.
+## Wat je krijgt met het betaalde abonnement
+Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten, geen advertenties en plaats voor acht AI’s aan tafel in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
+## Opzeggen
+Zeg op in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand. Als je je CollabRater-account verwijdert, stoppen de betalingen van de winkel niet, dus zeg eerst daar op.
+
+# Privacy en back-up
+## Waar je werk wordt bewaard
+Je chats, privégesprekken, bots, documenten en sleutels blijven vergrendeld op dit apparaat. Je berichten gaan rechtstreeks van je apparaat naar de AI-bedrijven waarvan je de sleutels hebt toegevoegd. Elk bedrijf volgt zijn eigen privacybeleid.
+## Een back-up maken
+1. Open Instellingen en zoek Privacy en gegevens.
+2. Tik op Back-up maken en kies een wachtwoord van 8 of meer tekens.
+3. Bewaar het bestand op een veilige plek, niet op dit apparaat.
+Een verloren back-upwachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up. Privégesprekken, bots en voltooid werk wel.
+## Een back-up in je eigen cloudopslag
+Een back-up die alleen op je telefoon staat, raak je samen met je telefoon kwijt. Open Instellingen, zoek Privacy en gegevens en tik op Back-up in mijn cloud. CollabRater vergrendelt het bestand eerst met je wachtwoord. Daarna vraagt je telefoon waar het moet komen. Kies Google Drive, OneDrive of een andere opslagapp op je telefoon.
+Dat bedrijf verzorgt de opslag, onder zijn eigen voorwaarden en prijzen. B² bewaart geen kopie en kan het bestand niet openen. Wil je het terughalen, tik dan op Terugzetten en kies het bestand op dezelfde plek.
+## Een back-up terugzetten
+Open Instellingen, tik op Terugzetten, kies het bestand en vul het wachtwoord in. Er wordt niets verwijderd wat al op het apparaat staat.
+## Je chats of je account verwijderen
+Wil je alle chats op dit apparaat verwijderen, open dan Instellingen en tik op Alle chats verwijderen. Wil je je account verwijderen, open dan Je account en tik op Mijn account verwijderen. Geen van beide kun je ongedaan maken.
+
+# Veiligheid
+## Wat niet is toegestaan
+Je mag CollabRater niet gebruiken om iemand te bedreigen, of om schade aan wie dan ook te plannen of te veroorzaken. Berichten worden gecontroleerd voordat ze worden verstuurd. Wordt er een tegengehouden, dan vertelt de app je waarom. Duistere of gewelddadige verhalen mogen, maar echte aanwijzingen om mensen pijn te doen niet.
+## Als jij of iemand anders in gevaar is
+Bel je plaatselijke alarmnummer. CollabRater is geen hulpdienst en niemand kijkt mee met elke chat.
+## Een account melden
+Denk je dat een account van iemand onder de 18 is, open dan Instellingen en tik op Een account melden. Een mens bekijkt elke melding.
+## Als je account geblokkeerd is
+Een account kan worden geblokkeerd als het van iemand onder de 18 lijkt te zijn. Ben je volwassen, tik dan op Mijn account deblokkeren, bevestig per e-mail en betaal eenmalig 50 dollarcent met een kaart. Heeft een mens het account geblokkeerd, dan moet een mens er opnieuw naar kijken.
+
+# Instellingen
+## Maak het je eigen
+In Instellingen vind je de taal, licht of donker, het lettertype, de tekstgrootte, hoe lang antwoorden zijn en de taal waarin de AI’s antwoorden. Vaste instructies gaan naar elke chat, dus schrijf daar alles wat je anders zou herhalen.
+## Geavanceerde instellingen
+Creativiteit maakt antwoorden voorzichtiger of verrassender. Langste antwoord bepaalt hoeveel een AI in één keer mag schrijven. De meeste mensen kunnen beide laten zoals ze zijn.
+
+# Problemen oplossen
+## De app is traag of opent langzaam
+1. Sluit andere apps die je niet gebruikt.
+2. Start het apparaat opnieuw op.
+3. Controleer je vrije opslagruimte. Een bijna vol apparaat wordt trager.
+4. Installeer de nieuwste updates.
+Een geheugenkaart geeft extra ruimte voor bestanden, maar geen extra werkgeheugen.
+## Een AI antwoordt niet
+Lees het korte bericht dat op die plek staat. Daarin staat of de AI een limiet heeft bereikt, niet bereikbaar is of je sleutel niet heeft geaccepteerd. De andere AI’s gaan door. Je kunt wachten, een andere AI kiezen of je eigen sleutel gebruiken.
+## De e-mail met de code komt niet aan
+Controleer of je e-mailadres goed is gespeld en kijk dan in je map met spam. Wacht een minuut voordat je een nieuwe code vraagt. Alleen de nieuwste code werkt.
+## Mijn sleutel wordt niet geaccepteerd
+Kopieer de hele sleutel opnieuw, zonder spaties. Controleer of je account bij dat bedrijf tegoed heeft. Lukt het nog steeds niet, maak dan een nieuwe sleutel op hun sleutelpagina.
+## De microfoon werkt niet
+Controleer of je apparaat typen met je stem toestaat. Op een telefoon werkt de microfoon op het toetsenbord ook.
+## Er is geen geluid
+Zet het mediavolume hoger. Heeft het apparaat geen stemmen, voeg er dan een toe in de instellingen voor tekst-naar-spraak.
+## Mijn chats zijn weg
+Chats blijven op het apparaat waarop je ze hebt gemaakt, en tijdelijke chats worden nooit opgeslagen. Heb je een back-up, gebruik dan Terugzetten in Instellingen.
+
+# Vragen en antwoorden
+## Is CollabRater een AI?
+Nee. CollabRater is de plek waar AI’s van verschillende bedrijven samenwerken. Die bedrijven maken en beheren de AI’s.
+## Is het gratis?
+Er is een gratis abonnement met limieten en advertenties. Met het betaalde abonnement vervallen de tijdslimiet, de daglimiet voor berichten en de advertenties.
+## Heb ik een creditcard nodig om te beginnen?
+Nee. Je meldt je aan met je e-mailadres en bevestigt dat je 18 jaar of ouder bent. Je hebt alleen een betaalmiddel nodig als je het betaalde abonnement kiest. De AI-bedrijven kunnen voor betaalde sleutels zelf om een kaart vragen.
+## Waarom zou ik meer dan één AI gebruiken?
+Elke AI is goed in andere dingen, en de ene kan opmerken wat een andere miste. Ze kunnen het nog steeds allemaal mis hebben, dus controleer wat belangrijk is.
+## Waarvoor rekent CollabRater kosten?
+Voor de dienst: een gedeelde ruimte waarin je AI’s samenwerken. Er worden geen kosten gerekend voor de AI-modellen.
+## Ik betaal al voor Claude of Google AI. Kan ik dat hier gebruiken?
+Ja, als er tegoed bij je abonnement zit. Dat is zo bij Claude Max, Ultra en Team, en ook bij Google AI Pro en Ultra. Kijk onder Je eigen sleutels voor de stappen.
+## Ik betaal al voor ChatGPT. Kan ik dat hier gebruiken?
+Nog niet. OpenAI laat goedgekeurde apps een ChatGPT-abonnement gebruiken, maar CollabRater hoort daar nu nog niet bij. Voorlopig heb je een sleutel nodig, en OpenAI brengt het gebruik daarvan apart in rekening. Typ je ChatGPT-wachtwoord nooit in CollabRater.
+## Kunnen jullie mijn chats zien?
+Nee. Je chats staan op jouw apparaat, niet bij ons. Je berichten gaan rechtstreeks naar de AI-bedrijven waarvan je de sleutels hebt toegevoegd. Een van die AI’s controleert ze eerst op veiligheid.
+## Zien de AI-bedrijven mijn chats?
+Ja. Elke AI die je gebruikt, krijgt de chat, anders zou die niet kunnen antwoorden. Elk bedrijf heeft zijn eigen privacybeleid.
+## Werkt het zonder internet?
+Je kunt je chats en plannen openen en in de editor schrijven. De AI’s hebben internet nodig.
+## Kan ik het op meer dan één apparaat gebruiken?
+Ja. Eén account en één abonnement werken op al je apparaten. Je chats blijven op het apparaat waarop je ze hebt gemaakt, tenzij je ze met een back-up overzet.
+## Waarom zijn mijn uren op?
+Het gratis abonnement heeft 10 actieve uren per week. Ze beginnen maandag opnieuw. Het betaalde abonnement heeft geen tijdslimiet.
+## Waarom zei de AI dat er een limiet was bereikt?
+Die limiet bepaalt het bedrijf van de AI, niet CollabRater. Probeer het later, kies een andere AI of gebruik je eigen sleutel.
+## Wie is verantwoordelijk voor wat ik maak?
+Dat ben jij. Jij bepaalt wat je met CollabRater maakt en hoe je het gebruikt, deelt of verkoopt. Controleer of het waar en wettelijk toegestaan is, en of het niet van iemand anders is.
+## Kunnen de AI’s het mis hebben?
+Ja. AI’s kunnen zeker klinken en het toch mis hebben. Gebruik de Waakhond, open de bronnen en vraag een deskundige bij alles wat medisch, juridisch of financieel is.
+## Kan ik het gebruiken voor een verhaal met geweld?
+Ja, voor fictie. Kies in Instellingen, onder Geweld in verhalen, hoe heftig het mag zijn. Elk AI-bedrijf heeft ook zijn eigen regels.
+## Mag mijn kind het gebruiken?
+Nee. CollabRater is voor volwassenen van 18 jaar en ouder.
+## Welke talen spreekt het?
+De app is er in 33 talen: alle 24 officiële talen van de Europese Unie, plus Arabisch, Bengaals, vereenvoudigd en traditioneel Chinees, Hindi, Japans, Russisch, Turks en Oekraïens. Wil je de taal veranderen, open dan het menu en tik op Meer, dan op Instellingen en dan op Taal. Voor de antwoorden van de AI’s kun je uit nog veel meer talen kiezen.
+## Hoe zeg ik op?
+In de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand.
+## Hoe kom ik van de advertenties af?
+Het betaalde abonnement heeft geen advertenties.
+## Hoe werk ik de app bij?
+Open je appwinkel, zoek CollabRater en kies Bijwerken. Je chats blijven.
