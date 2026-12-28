@@ -1,3 +1,35 @@
+# Tester guide
+## About this test
+Thank you for testing CollabRater. Use it for one week, the way you normally would, and tell Carl what doesn’t work and what reads wrong in your language. The app will not change during that week.
+The test is for adults, 18 or older. Your copy is private, so please don’t pass it on.
+## Install the test copy
+1. On Android 7 or newer, open the file you were sent. If Android asks, allow installing from this source. On Windows, right-click the file, choose Extract All, open the new folder and run collabrater.exe.
+2. Android or Windows may warn you, because a test copy is not from a store. Go on only if the file came from Carl.
+3. Open the app. The first page is in English or German and shows a number. Tap Copy and send the number to Carl.
+4. Paste the code he sends back, then tap Open CollabRater. The code works on that device only, and ends on a set day.
+5. Tap Create account. No email is sent in the test. The 6-digit code shows on the screen.
+6. Add at least one key, because an AI can’t answer without one. Pick one under AIs with a free key, and the app shows you how to get it.
+## What is real and what is practice
+The AIs’ answers are real. If you use a paid key, that AI company can charge you. A free key is enough for this test.
+CollabRater takes no payment in the test, even if you choose the paid plan. No emails are sent, and reports about accounts go nowhere.
+Don’t type anything private. With a free key, the company may use what you type.
+## What to try
+1. Ask the AIs something, then make another AI the lead.
+2. Add a text or Word file and ask about it.
+3. Write something in the Writing editor, and save it as Word and as PDF.
+4. Give a small team of bots a job with Team job.
+5. Make a backup, then restore it.
+6. Turn your phone sideways, and try dark mode and larger text.
+7. Read the menus, Help and terms in your language. Note every word that is wrong, strange or still in English.
+Talking with the AIs by voice, the mixer and the sound and video editors work only on Android for now.
+## How to report a problem
+Send Carl a message the same way you got this copy, one message for each problem. The app reports nothing by itself. Tell him:
+1. What you did, and what happened.
+2. What you expected.
+3. Your device and your language.
+For a wrong word, send the word and a better one. A screenshot helps, but check first that it shows no keys and nothing private.
+Fixes come all together after the test week.
+
 # Getting started
 ## Install CollabRater
 1. Open the app store on your device and search for CollabRater, spelled as one word.
@@ -5,13 +37,6 @@
 3. Open CollabRater. The opening page shows while it loads, then you can sign in.
 CollabRater runs on Windows and on Android 7 or newer.
 ! Install in three steps: Three small screens side by side. First, a store page with the CollabRater logo and an Install button circled. Second, a progress ring. Third, the CollabRater opening page with its loading bar.
-## Install a private test copy on Android
-1. Open the file you were sent.
-2. If Android asks, allow installing from this source. Android may also warn you, because a test copy is not from a store.
-3. Open the app. It shows a number that belongs to your phone. Send that number to the person who gave you the copy.
-4. Paste the code they send back, then tap Open CollabRater.
-A code works on one phone only, and it ends on a set day.
-! The tester code: A phone showing the "Private test copy" page. An arrow leads from the phone's number to a chat bubble, and a second arrow brings a code back into the box.
 ## Create your account
 1. Choose Create account.
 2. Choose the month and year you were born, tick the box that says you are 18 or older, and tap Continue. Your birth date is not saved.

@@ -1,15 +1,41 @@
+# Vodič za testere
+## O ovom testu
+Hvala što testiraš CollabRater. Koristi ga tjedan dana onako kako bi inače i reci Carlu što ne radi i što na tvom jeziku zvuči pogrešno. Aplikacija se u tom tjednu neće mijenjati.
+Test je za odrasle od 18 godina naviše. Tvoja je kopija privatna, zato je ne daji drugima.
+## Instaliraj probnu kopiju
+1. Na Androidu 7 ili novijem otvori datoteku koju ti je Carl poslao. Ako Android pita, dopusti instalaciju iz ovog izvora. U sustavu Windows klikni datoteku desnom tipkom, odaberi izdvajanje svih datoteka, otvori novu mapu i pokreni collabrater.exe.
+2. Android ili Windows može te upozoriti jer probna kopija nije iz trgovine. Nastavi samo ako je datoteka od Carla.
+3. Otvori aplikaciju. Prva stranica je na engleskom ili njemačkom i pokazuje broj. Dodirni „Copy” (kopiraj) i pošalji broj Carlu.
+4. Zalijepi kod koji ti vrati i dodirni „Open CollabRater” (otvori). Kod radi samo na tom uređaju i prestaje vrijediti na određeni dan.
+5. Dodirni „Izradi račun”. U testu se ne šalje e-pošta. 6-znamenkasti kod pojavi se na zaslonu.
+6. Dodaj barem jedan ključ jer AI bez njega ne može odgovoriti. Odaberi jednu pod „AI s besplatnim ključem” i aplikacija će ti pokazati kako doći do ključa.
+## Što je stvarno, a što vježba
+Odgovori AI stvarni su. Ako koristiš plaćeni ključ, ta ti tvrtka može naplatiti. Za ovaj je test dovoljan besplatan ključ.
+CollabRater u testu ne prima nikakva plaćanja, čak ni ako odabereš plaćeni plan. E-pošta se ne šalje, a prijave računa ne idu nikamo.
+Ne piši ništa privatno. Uz besplatan ključ tvrtka može koristiti ono što napišeš.
+## Što isprobati
+1. Pitaj AI nešto, a zatim za glavnu odaberi drugu AI.
+2. Dodaj tekstnu datoteku ili datoteku Word i pitaj nešto o njoj.
+3. Otvori „Uređivač teksta”, nešto napiši i spremi to kao Word i kao PDF.
+4. Daj malom timu botova posao uz „Timski zadatak”.
+5. Napravi sigurnosnu kopiju, a zatim je vrati.
+6. Okreni telefon vodoravno te isprobaj tamni način i veći tekst.
+7. Pročitaj izbornike, pomoć i uvjete na svom jeziku. Zapiši svaku riječ koja je pogrešna, čudna ili još na engleskom.
+Glasovni razgovor s AI, mikser te uređivači zvuka i videa zasad rade samo na Androidu.
+## Kako prijaviti problem
+Pošalji Carlu poruku istim putem kojim je stigla ova kopija, za svaki problem posebno. Aplikacija sama ništa ne prijavljuje. Reci mu:
+1. Koji su bili tvoji koraci i što se dogodilo.
+2. Što se po tebi trebalo dogoditi.
+3. Svoj uređaj i jezik.
+Za pogrešnu riječ pošalji tu riječ i bolju. Snimka zaslona pomaže, ali prvo provjeri da na njoj nema ključeva ni ničega privatnog.
+Svi ispravci stižu zajedno nakon tjedna testiranja.
+
 # Prvi koraci
 ## Instaliraj CollabRater
 1. Otvori trgovinu aplikacija na svojem uređaju i potraži CollabRater, napisano kao jedna riječ.
 2. Odaberi Instaliraj i pričekaj da završi.
 3. Otvori CollabRater. Dok se učitava, vidiš početnu stranicu, a zatim se možeš prijaviti.
 CollabRater radi na Windowsima i na Androidu 7 ili novijem.
-## Instaliraj privatnu probnu kopiju na Androidu
-1. Otvori datoteku koju su ti poslali.
-2. Ako Android pita, dopusti instalaciju iz ovog izvora. Android te može i upozoriti jer probna kopija ne dolazi iz trgovine.
-3. Otvori aplikaciju. Pokazuje broj koji pripada tvojem telefonu. Pošalji taj broj osobi od koje imaš kopiju.
-4. Zalijepi kod koji ti pošalje natrag i otvori CollabRater.
-Kod radi samo na jednom telefonu i istječe na određeni dan.
 ## Izradi svoj račun
 1. Odaberi Izradi račun.
 2. Odaberi mjesec i godinu rođenja, označi okvir koji kaže da imaš 18 ili više godina i dodirni Nastavi. Tvoj datum rođenja se ne sprema.

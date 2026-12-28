@@ -1,15 +1,41 @@
+# Przewodnik dla testerów
+## O tym teście
+Dziękujemy, że testujesz CollabRater. Używaj aplikacji przez tydzień tak, jak normalnie, i powiedz Carlowi, co nie działa i co źle brzmi w twoim języku. W tym tygodniu aplikacja nie będzie zmieniana.
+Test jest dla dorosłych, od 18 lat. Twoja kopia jest prywatna, więc nie przekazuj jej dalej.
+## Zainstaluj kopię testową
+1. Na Androidzie 7 lub nowszym otwórz otrzymany plik. Jeśli Android zapyta, zezwól na instalację z tego źródła. W systemie Windows kliknij plik prawym przyciskiem, wybierz wyodrębnienie wszystkich plików, otwórz nowy folder i uruchom collabrater.exe.
+2. Android lub Windows może cię ostrzec, bo kopia testowa nie pochodzi ze sklepu. Idź dalej tylko wtedy, gdy plik jest od Carla.
+3. Otwórz aplikację. Pierwsza strona jest po angielsku lub niemiecku i pokazuje numer. Dotknij „Copy” (kopiuj) i wyślij numer Carlowi.
+4. Wklej kod, który odeśle, i dotknij „Open CollabRater” (otwórz). Kod działa tylko na tym urządzeniu i wygasa w ustalonym dniu.
+5. Dotknij „Utwórz konto”. W teście nie są wysyłane żadne e-maile. 6-cyfrowy kod pojawia się na ekranie.
+6. Dodaj co najmniej jeden klucz, bo bez niego AI nie może odpowiadać. Wybierz jedno w części „AI z darmowym kluczem”, a aplikacja pokaże, jak go zdobyć.
+## Co jest prawdziwe, a co na próbę
+Odpowiedzi AI są prawdziwe. Jeśli użyjesz płatnego klucza, firma AI może cię obciążyć. Do tego testu wystarczy darmowy klucz.
+CollabRater nie pobiera w teście żadnych opłat, nawet jeśli wybierzesz płatny plan. E-maile nie są wysyłane, a zgłoszenia kont nigdzie nie trafiają.
+Nie wpisuj niczego prywatnego. Przy darmowym kluczu firma może korzystać z tego, co piszesz.
+## Co wypróbować
+1. Zapytaj AI o coś, a potem ustaw inne AI jako główne.
+2. Dodaj plik tekstowy lub Word i zadaj pytanie na jego temat.
+3. Napisz coś, używając „Edytor tekstu”, i zapisz to jako Word i jako PDF.
+4. Daj zadanie małemu zespołowi botów przez „Zadanie zespołowe”.
+5. Zrób kopię zapasową, a potem ją przywróć.
+6. Obróć telefon poziomo, wypróbuj tryb ciemny i większy tekst.
+7. Przeczytaj menu, pomoc i warunki w swoim języku. Zapisz każde słowo, które jest błędne, dziwne albo nadal po angielsku.
+Rozmowa głosowa z AI, mikser oraz edytory dźwięku i wideo działają na razie tylko na Androidzie.
+## Jak zgłosić problem
+Wyślij Carlowi wiadomość tą samą drogą, którą przyszła do ciebie ta kopia, osobną o każdym problemie. Aplikacja sama niczego nie zgłasza. Napisz mu:
+1. Jakie były twoje kroki i co się stało.
+2. Co twoim zdaniem powinno się stać.
+3. Jakie masz urządzenie i język.
+Przy błędnym słowie wyślij to słowo i lepsze. Zrzut ekranu pomaga, ale najpierw sprawdź, czy nie widać na nim kluczy ani niczego prywatnego.
+Wszystkie poprawki pojawią się razem po tygodniu testów.
+
 # Pierwsze kroki
 ## Instalowanie CollabRater
 1. Otwórz sklep z aplikacjami na swoim urządzeniu i wyszukaj CollabRater, pisane jako jedno słowo.
 2. Wybierz Zainstaluj i poczekaj, aż się skończy.
 3. Otwórz CollabRater. Podczas ładowania widać stronę startową, a potem możesz się zalogować.
 CollabRater działa w systemie Windows oraz na Androidzie 7 i nowszym.
-## Instalowanie prywatnej kopii testowej na Androidzie
-1. Otwórz plik, który ci przysłano.
-2. Jeśli Android zapyta, zezwól na instalowanie z tego źródła. Android może też cię ostrzec, bo kopia testowa nie pochodzi ze sklepu.
-3. Otwórz aplikację. Pokazuje numer, który należy do twojego telefonu. Wyślij ten numer osobie, od której masz kopię.
-4. Wklej kod, który od niej dostaniesz, i otwórz CollabRater.
-Kod działa tylko na jednym telefonie i wygasa w ustalonym dniu.
 ## Zakładanie konta
 1. Wybierz Utwórz konto.
 2. Wybierz miesiąc i rok urodzenia, zaznacz pole mówiące, że masz co najmniej 18 lat, i dotknij Dalej. Twoja data urodzenia nie jest zapisywana.

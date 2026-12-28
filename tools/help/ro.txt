@@ -1,15 +1,41 @@
+# Ghid pentru testeri
+## Despre acest test
+Îți mulțumim că testezi CollabRater. Folosește-l o săptămână, așa cum ai face-o în mod normal, și spune-i lui Carl ce nu funcționează și ce sună greșit în limba ta. Aplicația nu se va schimba în acea săptămână.
+Testul este pentru adulți, de la 18 ani în sus. Copia ta este privată, așa că te rugăm să nu o dai mai departe.
+## Instalează copia de test
+1. Pe Android 7 sau mai nou, deschide fișierul primit. Dacă Android întreabă, permite instalarea din această sursă. Pe Windows, dă clic dreapta pe fișier, alege extragerea tuturor fișierelor, deschide dosarul nou și pornește collabrater.exe.
+2. Android sau Windows te poate avertiza, pentru că o copie de test nu vine dintr-un magazin. Continuă numai dacă fișierul vine de la Carl.
+3. Deschide aplicația. Prima pagină este în engleză sau germană și arată un număr. Atinge „Copy” (copiază) și trimite-i numărul lui Carl.
+4. Lipește codul pe care ți-l trimite înapoi și atinge „Open CollabRater” (deschide). Codul merge numai pe acel dispozitiv și expiră într-o zi stabilită.
+5. Atinge „Creează cont”. În test nu se trimite niciun e-mail. Codul de 6 cifre apare pe ecran.
+6. Adaugă cel puțin o cheie, pentru că un IA nu poate răspunde fără ea. Alege unul la „IA-uri cu cheie gratuită”, iar aplicația îți arată cum s-o obții.
+## Ce este real și ce este exercițiu
+Răspunsurile IA-urilor sunt reale. Dacă folosești o cheie cu plată, acea companie de IA îți poate cere bani. Pentru acest test ajunge o cheie gratuită.
+CollabRater nu încasează nicio plată în test, chiar dacă alegi planul plătit. Nu se trimit e-mailuri, iar raportările de conturi nu ajung nicăieri.
+Nu scrie nimic privat. Cu o cheie gratuită, compania poate folosi ce scrii.
+## Ce să încerci
+1. Întreabă ceva IA-urile, apoi alege alt IA principal.
+2. Adaugă un fișier text sau Word și pune o întrebare despre el.
+3. Scrie ceva în „Editor de text” și salvează-l ca Word și ca PDF.
+4. Dă-i o sarcină unei echipe mici de boți cu „Sarcină de echipă”.
+5. Fă o copie de rezervă, apoi restaureaz-o.
+6. Întoarce telefonul pe lat și încearcă modul întunecat și textul mai mare.
+7. Citește meniurile, ajutorul și termenii în limba ta. Notează fiecare cuvânt greșit, ciudat sau rămas în engleză.
+Conversația vocală cu IA-urile, mixerul și editoarele de sunet și video merg deocamdată numai pe Android.
+## Cum raportezi o problemă
+Trimite-i lui Carl un mesaj pe aceeași cale pe care ai primit această copie, câte unul pentru fiecare problemă. Aplicația nu raportează nimic singură. Spune-i:
+1. Ce ai făcut și ce s-a întâmplat.
+2. La ce te așteptai.
+3. Dispozitivul tău și limba ta.
+Pentru un cuvânt greșit, trimite cuvântul și unul mai bun. O captură de ecran ajută, dar verifică întâi să nu arate chei sau ceva privat.
+Corecturile vin toate odată, după săptămâna de test.
+
 # Primii pași
 ## Instalează CollabRater
 1. Deschide magazinul de aplicații de pe dispozitivul tău și caută CollabRater, scris într-un singur cuvânt.
 2. Alege Instalează și așteaptă să se termine.
 3. Deschide CollabRater. Pagina de început apare cât timp se încarcă, apoi te poți conecta.
 CollabRater funcționează pe Windows și pe Android 7 sau mai nou.
-## Instalează o copie de test privată pe Android
-1. Deschide fișierul care ți-a fost trimis.
-2. Dacă Android întreabă, permite instalarea din această sursă. Android te poate și avertiza, pentru că o copie de test nu vine dintr-un magazin.
-3. Deschide aplicația. Arată un număr care aparține telefonului tău. Trimite acel număr persoanei care ți-a dat copia.
-4. Lipește codul pe care ți-l trimite înapoi și deschide CollabRater.
-Un cod funcționează pe un singur telefon și expiră într-o zi stabilită.
 ## Creează-ți contul
 1. Alege Creează cont.
 2. Alege luna și anul în care te-ai născut, bifează caseta care spune că ai 18 ani sau mai mult și apasă pe Continuă. Data nașterii tale nu este salvată.

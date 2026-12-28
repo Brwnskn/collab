@@ -1,15 +1,41 @@
+# Anleitung für Tester
+## Über diesen Test
+Danke, dass du CollabRater testest. Benutze die App eine Woche lang so, wie du es normalerweise tun würdest, und sag Carl, was nicht funktioniert und was in deiner Sprache falsch klingt. In dieser Woche wird an der App nichts geändert.
+Der Test ist für Erwachsene ab 18 Jahren. Deine Version ist privat, gib sie also bitte nicht weiter.
+## Die Testversion installieren
+1. Auf Android 7 oder neuer: Öffne die Datei, die du bekommen hast. Wenn Android fragt, erlaube das Installieren aus dieser Quelle. Auf Windows: Klicke mit der rechten Maustaste auf die Datei, wähle „Alle extrahieren“, öffne den neuen Ordner und starte collabrater.exe.
+2. Android oder Windows warnt dich vielleicht, weil eine Testversion nicht aus einem Store kommt. Mach nur weiter, wenn die Datei von Carl kommt.
+3. Öffne die App. Die erste Seite ist auf Englisch oder Deutsch und zeigt eine Nummer. Tippe auf „Kopieren“ und schick Carl die Nummer.
+4. Füge den Code ein, den er dir zurückschickt, und tippe auf „CollabRater öffnen“. Der Code funktioniert nur auf diesem Gerät und endet an einem festen Tag.
+5. Tippe auf „Konto erstellen“. Im Test wird keine E-Mail verschickt. Der 6-stellige Code erscheint auf dem Bildschirm.
+6. Füge mindestens einen Schlüssel hinzu, denn ohne Schlüssel kann keine KI antworten. Wähle eine unter „KIs mit kostenlosem Schlüssel“, und die App zeigt dir, wie du ihn bekommst.
+## Was echt ist und was Übung
+Die Antworten der KIs sind echt. Wenn du einen kostenpflichtigen Schlüssel benutzt, kann dir das KI-Unternehmen Kosten berechnen. Für diesen Test reicht ein kostenloser Schlüssel.
+CollabRater nimmt im Test keine Zahlung an, auch wenn du den bezahlten Tarif wählst. Es werden keine E-Mails verschickt, und Meldungen über Konten gehen nirgendwohin.
+Gib nichts Privates ein. Bei einem kostenlosen Schlüssel darf das Unternehmen deine Eingaben möglicherweise verwenden.
+## Was du ausprobieren sollst
+1. Frag die KIs etwas und mach dann eine andere KI zur Leitung.
+2. Füge eine Text- oder Word-Datei hinzu und stell eine Frage dazu.
+3. Schreib etwas im „Schreibeditor“ und speichere es als Word und als PDF.
+4. Gib einem kleinen Bot-Team über „Teamaufgabe“ eine Aufgabe.
+5. Mach eine Sicherung und stelle sie wieder her.
+6. Dreh dein Handy quer und probiere das dunkle Design und größere Schrift aus.
+7. Lies die Menüs, die Hilfe und die Bedingungen in deiner Sprache. Notiere jedes Wort, das falsch, seltsam oder noch auf Englisch ist.
+Sprachgespräche mit den KIs, das Mischpult sowie der Ton- und der Videoeditor funktionieren vorerst nur auf Android.
+## So meldest du ein Problem
+Schick Carl eine Nachricht auf demselben Weg, auf dem du diese Version bekommen hast, für jedes Problem eine eigene. Die App meldet von selbst nichts. Schreib ihm:
+1. Was du gemacht hast und was passiert ist.
+2. Was du erwartet hast.
+3. Dein Gerät und deine Sprache.
+Bei einem falschen Wort schick das Wort und ein besseres. Ein Bildschirmfoto hilft, aber prüfe vorher, dass darauf keine Schlüssel und nichts Privates zu sehen sind.
+Alle Korrekturen kommen gemeinsam nach der Testwoche.
+
 # Erste Schritte
 ## CollabRater installieren
 1. Öffne den App-Store auf deinem Gerät und suche nach CollabRater, in einem Wort geschrieben.
 2. Wähle „Installieren“ und warte, bis es fertig ist.
 3. Öffne CollabRater. Während es lädt, siehst du die Startseite, danach kannst du dich anmelden.
 CollabRater läuft auf Windows und ab Android 7.
-## Eine private Testversion auf Android installieren
-1. Öffne die Datei, die du bekommen hast.
-2. Wenn Android fragt, erlaube das Installieren aus dieser Quelle. Android warnt dich vielleicht auch, weil eine Testversion nicht aus einem Store kommt.
-3. Öffne die App. Sie zeigt eine Nummer, die zu deinem Handy gehört. Schick diese Nummer der Person, von der du die Version hast.
-4. Füge den Code ein, den du zurückbekommst, und öffne dann CollabRater.
-Ein Code funktioniert nur auf einem Handy und endet an einem festen Tag.
 ## Dein Konto erstellen
 1. Wähle „Konto erstellen“.
 2. Wähle Monat und Jahr deiner Geburt, setze den Haken bei „Ich bin 18 Jahre oder älter“ und tippe auf „Weiter“. Dein Geburtsdatum wird nicht gespeichert.

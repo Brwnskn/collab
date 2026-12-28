@@ -1,15 +1,41 @@
+# Guide för testare
+## Om det här testet
+Tack för att du testar CollabRater. Använd appen i en vecka som du brukar göra med appar, och berätta för Carl vad som inte fungerar och vad som låter fel på ditt språk. Appen ändras inte under den veckan.
+Testet är för vuxna som är 18 år eller äldre. Din kopia är privat, så ge den inte vidare.
+## Installera testkopian
+1. På Android 7 eller nyare: Öppna filen du har fått. Om Android frågar, tillåt installation från den här källan. På Windows: Högerklicka på filen, välj att extrahera alla filer, öppna den nya mappen och kör collabrater.exe.
+2. Android eller Windows kan varna dig, eftersom en testkopia inte kommer från en butik. Fortsätt bara om filen kommer från Carl.
+3. Öppna appen. Den första sidan är på engelska eller tyska och visar ett nummer. Tryck på ”Copy” (kopiera) och skicka numret till Carl.
+4. Klistra in koden som han skickar tillbaka och tryck på ”Open CollabRater” (öppna). Koden fungerar bara på den enheten och slutar gälla en bestämd dag.
+5. Tryck på ”Skapa konto”. Inga mejl skickas i testet. Den 6-siffriga koden visas på skärmen.
+6. Lägg till minst en nyckel, för en AI kan inte svara utan. Välj en under ”AI:er med gratisnyckel”, så visar appen hur du får nyckeln.
+## Vad som är på riktigt och vad som är övning
+AI:ernas svar är på riktigt. Om du använder en betald nyckel kan AI-företaget ta betalt av dig. En gratisnyckel räcker för det här testet.
+CollabRater tar inte emot någon betalning i testet, även om du väljer det betalda abonnemanget. Inga mejl skickas, och anmälningar av konton skickas ingenstans.
+Skriv inget privat. Med en gratisnyckel kan företaget använda det du skriver.
+## Vad du ska prova
+1. Fråga AI:erna något och gör sedan en annan AI till ledare.
+2. Lägg till en text- eller Word-fil och fråga om den.
+3. Skriv något i ”Textredigerare” och spara det som Word och som PDF.
+4. Ge ett litet team av botar en uppgift med ”Teamuppgift”.
+5. Gör en säkerhetskopia och återställ den sedan.
+6. Vrid telefonen på sidan och prova mörkt läge och större text.
+7. Läs menyerna, hjälpen och villkoren på ditt språk. Anteckna varje ord som är fel, konstigt eller fortfarande på engelska.
+Röstsamtal med AI:erna, mixern och ljud- och videoredigeringen fungerar tills vidare bara på Android.
+## Så rapporterar du ett problem
+Skicka ett meddelande till Carl på samma sätt som du fick den här kopian, ett för varje problem. Appen rapporterar inget själv. Berätta för honom:
+1. Vad du gjorde och vad som hände.
+2. Vad du väntade dig.
+3. Din enhet och ditt språk.
+Om ett ord är fel, skicka ordet och ett bättre. En skärmbild hjälper, men kontrollera först att den inte visar nycklar eller något privat.
+Alla rättningar kommer samtidigt, efter testveckan.
+
 # Kom i gång
 ## Installera CollabRater
 1. Öppna appbutiken på din enhet och sök efter CollabRater, skrivet som ett ord.
 2. Välj Installera och vänta tills det är klart.
 3. Öppna CollabRater. Startsidan visas medan appen laddas, sedan kan du logga in.
 CollabRater fungerar på Windows och på Android 7 eller senare.
-## Installera en privat testkopia på Android
-1. Öppna filen som du har fått.
-2. Om Android frågar, tillåt installation från den här källan. Android kan också varna dig, eftersom en testkopia inte kommer från en butik.
-3. Öppna appen. Den visar ett nummer som hör till din telefon. Skicka numret till personen som gav dig kopian.
-4. Klistra in koden som du får tillbaka och öppna CollabRater.
-En kod fungerar bara på en telefon och slutar gälla en bestämd dag.
 ## Skapa ditt konto
 1. Välj Skapa konto.
 2. Välj månaden och året då du föddes, markera rutan som säger att du är 18 år eller äldre och tryck på Fortsätt. Ditt födelsedatum sparas inte.

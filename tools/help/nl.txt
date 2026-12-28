@@ -1,15 +1,41 @@
+# Gids voor testers
+## Over deze test
+Bedankt dat je CollabRater test. Gebruik de app een week lang zoals je dat normaal zou doen, en vertel Carl wat niet werkt en wat in jouw taal verkeerd klinkt. In die week verandert er niets aan de app.
+De test is voor volwassenen van 18 jaar of ouder. Jouw versie is privé, dus geef die niet door.
+## De testversie installeren
+1. Op Android 7 of nieuwer: open het bestand dat je hebt gekregen. Als Android erom vraagt, sta dan installeren vanaf deze bron toe. Op Windows: klik met rechts op het bestand, kies ‘Alles uitpakken’, open de nieuwe map en start collabrater.exe.
+2. Android of Windows kan je waarschuwen, omdat een testversie niet uit een winkel komt. Ga alleen verder als het bestand van Carl komt.
+3. Open de app. De eerste pagina is in het Engels of Duits en toont een nummer. Tik op ‘Copy’ (kopiëren) en stuur het nummer naar Carl.
+4. Plak de code die hij terugstuurt en tik op ‘Open CollabRater’. De code werkt alleen op dat apparaat en stopt op een vaste dag.
+5. Tik op ‘Account maken’. In de test wordt geen e-mail verstuurd. De code van 6 cijfers staat op het scherm.
+6. Voeg minstens één sleutel toe, want zonder sleutel kan een AI niet antwoorden. Kies er een onder ‘AI’s met een gratis sleutel’, en de app laat zien hoe je de sleutel krijgt.
+## Wat echt is en wat oefening is
+De antwoorden van de AI’s zijn echt. Als je een betaalde sleutel gebruikt, kan dat AI-bedrijf je kosten rekenen. Voor deze test is een gratis sleutel genoeg.
+CollabRater neemt in de test geen betaling aan, ook niet als je het betaalde abonnement kiest. Er worden geen e-mails verstuurd en meldingen over accounts komen nergens aan.
+Typ niets wat privé is. Met een gratis sleutel mag het bedrijf misschien gebruiken wat je typt.
+## Wat je kunt proberen
+1. Vraag de AI’s iets en maak daarna een andere AI de leider.
+2. Voeg een tekst- of Word-bestand toe en stel er een vraag over.
+3. Schrijf iets in de ‘Teksteditor’ en sla het op als Word en als PDF.
+4. Geef een klein team bots een taak met ‘Teamtaak’.
+5. Maak een back-up en zet die daarna terug.
+6. Houd je telefoon dwars, en probeer de donkere modus en grotere tekst.
+7. Lees de menu’s, de hulp en de voorwaarden in jouw taal. Noteer elk woord dat fout, vreemd of nog Engels is.
+Praten met de AI’s, de mixer en de geluids- en video-editor werken voorlopig alleen op Android.
+## Zo meld je een probleem
+Stuur Carl een bericht op dezelfde manier als je deze versie hebt gekregen, één bericht per probleem. De app meldt zelf niets. Vertel hem:
+1. Wat je deed en wat er gebeurde.
+2. Wat je had verwacht.
+3. Je apparaat en je taal.
+Stuur bij een fout woord dat woord en een beter woord. Een schermafbeelding helpt, maar controleer eerst of er geen sleutels of privézaken op staan.
+Alle verbeteringen komen tegelijk, na de testweek.
+
 # Aan de slag
 ## CollabRater installeren
 1. Open de appwinkel op je apparaat en zoek naar CollabRater, als één woord geschreven.
 2. Kies Installeren en wacht tot het klaar is.
 3. Open CollabRater. Je ziet de openingspagina terwijl de app laadt, daarna kun je inloggen.
 CollabRater werkt op Windows en op Android 7 of nieuwer.
-## Een privé-testversie installeren op Android
-1. Open het bestand dat je hebt gekregen.
-2. Als Android erom vraagt, sta je installeren vanuit deze bron toe. Android kan je ook waarschuwen, omdat een testversie niet uit een winkel komt.
-3. Open de app. Die toont een nummer dat bij jouw telefoon hoort. Stuur dat nummer naar de persoon van wie je de testversie hebt.
-4. Plak de code die je terugkrijgt en open CollabRater.
-Een code werkt op maar één telefoon en vervalt op een vaste dag.
 ## Je account maken
 1. Kies Account maken.
 2. Kies de maand en het jaar waarin je bent geboren, vink het vakje aan dat zegt dat je 18 jaar of ouder bent en tik op Doorgaan. Je geboortedatum wordt niet opgeslagen.

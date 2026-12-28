@@ -1,15 +1,41 @@
+# Vodnik za preizkuševalce
+## O tem preizkusu
+Hvala, da preizkušaš CollabRater. Uporabljaj ga en teden tako, kot bi ga običajno, in povej Carlu, kaj ne deluje in kaj v tvojem jeziku zveni narobe. V tem tednu se aplikacija ne bo spreminjala.
+Preizkus je za odrasle od 18. leta naprej. Tvoja kopija je zasebna, zato je ne dajaj naprej.
+## Namesti preizkusno kopijo
+1. V Androidu 7 ali novejšem odpri prejeto datoteko. Če Android vpraša, dovoli namestitev iz tega vira. V sistemu Windows klikni datoteko z desnim gumbom, izberi razširitev vseh datotek, odpri novo mapo in zaženi collabrater.exe.
+2. Android ali Windows te lahko opozori, ker preizkusna kopija ni iz trgovine. Nadaljuj samo, če je datoteka od Carla.
+3. Odpri aplikacijo. Prva stran je v angleščini ali nemščini in kaže številko. Tapni »Copy« (kopiraj) in pošlji številko Carlu.
+4. Prilepi kodo, ki ti jo pošlje nazaj, in tapni »Open CollabRater« (odpri). Koda deluje samo na tej napravi in poteče na določen dan.
+5. Tapni »Ustvari račun«. V preizkusu se e-pošta ne pošilja. 6-mestna koda se pokaže na zaslonu.
+6. Dodaj vsaj en ključ, ker UI brez njega ne more odgovoriti. Izberi enega v razdelku »UI z brezplačnim ključem« in aplikacija ti pokaže, kako do ključa.
+## Kaj je resnično in kaj je vaja
+Odgovori UI so resnični. Če uporabiš plačljiv ključ, ti lahko to podjetje zaračuna stroške. Za ta preizkus zadošča brezplačen ključ.
+CollabRater v preizkusu ne sprejme nobenega plačila, tudi če izbereš plačljivi paket. E-pošta se ne pošilja, prijave računov pa ne gredo nikamor.
+Ne piši ničesar zasebnega. Pri brezplačnem ključu lahko podjetje uporabi to, kar napišeš.
+## Kaj preizkusiti
+1. Vprašaj UI nekaj, nato za glavni UI izberi drugega.
+2. Dodaj besedilno datoteko ali datoteko Word in vprašaj o njej.
+3. Odpri »Urejevalnik besedila«, nekaj napiši in shrani kot Word in kot PDF.
+4. Daj majhni skupini botov delo z gumbom »Skupinska naloga«.
+5. Naredi varnostno kopijo in jo nato obnovi.
+6. Obrni telefon ležeče ter preizkusi temni način in večje besedilo.
+7. Preberi menije, pomoč in pogoje v svojem jeziku. Zapiši vsako besedo, ki je napačna, čudna ali še vedno v angleščini.
+Glasovni pogovor z UI, mešalnik ter urejevalnika zvoka in videa za zdaj delujejo samo v Androidu.
+## Kako sporočiti težavo
+Pošlji Carlu sporočilo po isti poti, po kateri je prišla ta kopija, za vsako težavo posebej. Aplikacija sama ne sporoča ničesar. Povej mu:
+1. Kakšni so bili tvoji koraki in kaj se je zgodilo.
+2. Kaj bi se po tvojem moralo zgoditi.
+3. Svojo napravo in jezik.
+Pri napačni besedi pošlji besedo in boljšo. Posnetek zaslona pomaga, a najprej preveri, da na njem ni ključev ali česa zasebnega.
+Vsi popravki pridejo skupaj po tednu preizkusa.
+
 # Prvi koraki
 ## Namesti CollabRater
 1. Odpri trgovino z aplikacijami v svoji napravi in poišči CollabRater, napisano kot ena beseda.
 2. Izberi Namesti in počakaj, da se konča.
 3. Odpri CollabRater. Med nalaganjem vidiš začetno stran, nato se lahko prijaviš.
 CollabRater deluje v sistemu Windows in v Androidu 7 ali novejšem.
-## Namesti zasebno preizkusno kopijo v Androidu
-1. Odpri datoteko, ki so ti jo poslali.
-2. Če Android vpraša, dovoli namestitev iz tega vira. Android te lahko tudi opozori, ker preizkusna kopija ni iz trgovine.
-3. Odpri aplikacijo. Pokaže številko, ki pripada tvojemu telefonu. Pošlji jo osebi, od katere imaš kopijo.
-4. Prilepi kodo, ki ti jo pošlje nazaj, in odpri CollabRater.
-Koda deluje samo v enem telefonu in poteče na določen dan.
 ## Ustvari svoj račun
 1. Izberi Ustvari račun.
 2. Izberi mesec in leto rojstva, označi polje, ki pravi, da imaš 18 let ali več, in tapni Nadaljuj. Tvoj datum rojstva se ne shrani.

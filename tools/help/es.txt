@@ -1,15 +1,41 @@
+# Guía para probadores
+## Sobre esta prueba
+Gracias por probar CollabRater. Úsalo durante una semana como lo harías normalmente y dile a Carl qué no funciona y qué suena mal en tu idioma. La app no cambiará durante esa semana.
+La prueba es para adultos de 18 años o más. Tu copia es privada, así que no se la pases a nadie.
+## Instalar la copia de prueba
+1. En Android 7 o posterior, abre el archivo que te enviaron. Si Android lo pregunta, permite instalar desde esta fuente. En Windows, haz clic derecho en el archivo, elige «Extraer todo», abre la carpeta nueva y ejecuta collabrater.exe.
+2. Puede que Android o Windows te avise, porque una copia de prueba no viene de una tienda. Sigue solo si el archivo viene de Carl.
+3. Abre la app. La primera página está en inglés o alemán y muestra un número. Toca «Copy» (copiar) y envía el número a Carl.
+4. Pega el código que te devuelva y toca «Open CollabRater» (abrir). El código sirve solo para ese dispositivo y caduca en una fecha fijada.
+5. Toca «Crear cuenta». En la prueba no se envía ningún correo. El código de 6 cifras aparece en la pantalla.
+6. Añade al menos una clave, porque una IA no puede responder sin ella. Elige una en «IA con clave gratis» y la app te enseña cómo conseguirla.
+## Qué es real y qué es práctica
+Las respuestas de las IA son reales. Si usas una clave de pago, esa empresa de IA puede cobrarte. Para esta prueba basta con una clave gratis.
+CollabRater no cobra nada en la prueba, aunque elijas el plan de pago. No se envían correos, y las denuncias de cuentas no llegan a ninguna parte.
+No escribas nada privado. Con una clave gratis, la empresa puede usar lo que escribes.
+## Qué probar
+1. Pregunta algo a las IA y luego elige otra IA principal.
+2. Añade un archivo de texto o de Word y pregunta sobre él.
+3. Escribe algo en «Editor de textos» y guárdalo como Word y como PDF.
+4. Dale una tarea a un pequeño equipo de bots con «Trabajo en equipo».
+5. Haz una copia de seguridad y luego restáurala.
+6. Pon el teléfono de lado y prueba el modo oscuro y el texto más grande.
+7. Lee los menús, la ayuda y las condiciones en tu idioma. Anota cada palabra incorrecta, rara o que siga en inglés.
+La conversación por voz con las IA, el mezclador y los editores de sonido y de vídeo funcionan por ahora solo en Android.
+## Cómo avisar de un problema
+Envía un mensaje a Carl por el mismo medio por el que recibiste esta copia, uno por cada problema. La app no avisa de nada por sí sola. Dile:
+1. Qué hiciste y qué pasó.
+2. Qué esperabas.
+3. Tu dispositivo y tu idioma.
+Si una palabra está mal, envía la palabra y una mejor. Una captura de pantalla ayuda, pero comprueba antes que no muestre claves ni nada privado.
+Las correcciones llegan todas juntas después de la semana de prueba.
+
 # Primeros pasos
 ## Instalar CollabRater
 1. Abre la tienda de aplicaciones de tu dispositivo y busca CollabRater, escrito en una sola palabra.
 2. Elige Instalar y espera a que termine.
 3. Abre CollabRater. La página de inicio se muestra mientras carga y después puedes iniciar sesión.
 CollabRater funciona en Windows y en Android 7 o posterior.
-## Instalar una copia de prueba privada en Android
-1. Abre el archivo que te enviaron.
-2. Si Android lo pregunta, permite instalar desde esta fuente. Puede que Android también te avise, porque una copia de prueba no viene de una tienda.
-3. Abre la app. Muestra un número que pertenece a tu teléfono. Envía ese número a la persona que te dio la copia.
-4. Pega el código que te devuelva y abre CollabRater.
-Un código sirve para un solo teléfono y caduca en una fecha fijada.
 ## Crear tu cuenta
 1. Elige Crear cuenta.
 2. Elige el mes y el año en que naciste, marca la casilla que dice que tienes 18 años o más y toca Continuar. Tu fecha de nacimiento no se guarda.

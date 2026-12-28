@@ -1,15 +1,41 @@
+# Sprievodca pre testerov
+## O tomto teste
+Ďakujeme, že testuješ CollabRater. Používaj ho týždeň tak, ako je ti to prirodzené, a povedz Carlovi, čo nefunguje a čo v tvojom jazyku znie zle. Aplikácia sa počas toho týždňa nezmení.
+Test je pre dospelých od 18 rokov. Tvoja kópia je súkromná, preto ju nikomu nedávaj.
+## Inštalácia testovacej kópie
+1. V Androide 7 alebo novšom otvor súbor, ktorý ti prišiel. Ak sa Android spýta, povoľ inštaláciu z tohto zdroja. Vo Windows klikni na súbor pravým tlačidlom, zvoľ extrahovanie všetkých súborov, otvor nový priečinok a spusti collabrater.exe.
+2. Android alebo Windows ťa môže varovať, pretože testovacia kópia nie je z obchodu. Pokračuj len vtedy, keď je súbor od Carla.
+3. Otvor aplikáciu. Prvá stránka je v angličtine alebo nemčine a ukazuje číslo. Ťukni na „Copy“ (kopírovať) a pošli číslo Carlovi.
+4. Vlož kód, ktorý ti pošle späť, a ťukni na „Open CollabRater“ (otvoriť). Kód funguje len na tom zariadení a končí v určený deň.
+5. Ťukni na „Vytvoriť účet“. V teste sa neposiela žiadny e-mail. 6-miestny kód sa ukáže na obrazovke.
+6. Pridaj aspoň jeden kľúč, pretože bez neho AI nemôže odpovedať. Vyber si v časti „AI s bezplatným kľúčom“ a aplikácia ti ukáže, ako ho získať.
+## Čo je skutočné a čo je len nanečisto
+Odpovede AI sú skutočné. Ak použiješ platený kľúč, môže ti tá spoločnosť účtovať peniaze. Na tento test stačí bezplatný kľúč.
+CollabRater v teste neprijíma žiadne platby, ani keď zvolíš platený plán. Neposielajú sa žiadne e-maily a nahlásenia účtov nikam nejdú.
+Nepíš nič súkromné. S bezplatným kľúčom môže spoločnosť použiť to, čo píšeš.
+## Čo vyskúšať
+1. Spýtaj sa AI na niečo a potom nastav ako hlavnú inú AI.
+2. Pridaj textový súbor alebo súbor Word a spýtaj sa naň.
+3. Otvor „Textový editor“, niečo napíš a ulož to ako Word a ako PDF.
+4. Daj malému tímu botov prácu cez „Tímová úloha“.
+5. Urob zálohu a potom ju obnov.
+6. Otoč telefón na šírku a vyskúšaj tmavý režim a väčší text.
+7. Prečítaj si ponuky, pomoc a podmienky vo svojom jazyku. Zapíš každé slovo, ktoré je zlé, čudné alebo stále po anglicky.
+Hlasový rozhovor s AI, mixážny pult a editory zvuku a videa zatiaľ fungujú len v Androide.
+## Ako nahlásiť problém
+Pošli Carlovi správu rovnakou cestou, akou k tebe prišla táto kópia, pre každý problém zvlášť. Aplikácia sama nič nehlási. Napíš mu:
+1. Aké boli tvoje kroky a čo sa stalo.
+2. Čo sa podľa teba malo stať.
+3. Svoje zariadenie a jazyk.
+Pri zlom slove pošli to slovo a lepšie. Snímka obrazovky pomôže, ale najprv skontroluj, že na nej nie sú kľúče ani nič súkromné.
+Všetky opravy prídu naraz po testovacom týždni.
+
 # Začíname
 ## Inštalácia CollabRatera
 1. Otvor na svojom zariadení obchod s aplikáciami a vyhľadaj CollabRater, napísané ako jedno slovo.
 2. Zvoľ Inštalovať a počkaj, kým sa to dokončí.
 3. Otvor CollabRater. Počas načítania sa ukáže úvodná stránka a potom sa môžeš prihlásiť.
 CollabRater funguje vo Windows a na Androide 7 alebo novšom.
-## Inštalácia súkromnej testovacej kópie na Androide
-1. Otvor súbor, ktorý ti poslali.
-2. Ak sa Android opýta, povoľ inštaláciu z tohto zdroja. Android ťa môže aj varovať, lebo testovacia kópia nie je z obchodu.
-3. Otvor aplikáciu. Ukáže číslo, ktoré patrí tvojmu telefónu. Pošli ho človeku, od ktorého máš kópiu.
-4. Vlož kód, ktorý ti pošle späť, a otvor CollabRater.
-Kód funguje iba na jednom telefóne a v určený deň sa skončí.
 ## Vytvorenie účtu
 1. Zvoľ Vytvoriť účet.
 2. Vyber mesiac a rok svojho narodenia, začiarkni políčko, že máš 18 alebo viac rokov, a ťukni na Pokračovať. Dátum narodenia sa neukladá.

@@ -1,15 +1,41 @@
+# Vadovas bandytojams
+## Apie šį bandymą
+Ačiū, kad bandai „CollabRater“. Naudokis ja savaitę taip, kaip įprastai naudotumeisi, ir pasakyk Carlui, kas neveikia ir kas tavo kalba skamba neteisingai. Tą savaitę programėlė nebus keičiama.
+Bandymas skirtas suaugusiesiems nuo 18 metų. Tavo kopija yra privati, todėl niekam jos neperduok.
+## Įdiek bandomąją kopiją
+1. „Android 7“ ar naujesnėje versijoje atidaryk tau atsiųstą failą. Jei „Android“ paklaus, leisk diegti iš šio šaltinio. Sistemoje „Windows“ spustelėk failą dešiniuoju mygtuku, pasirink išskleisti viską, atidaryk naują aplanką ir paleisk collabrater.exe.
+2. „Android“ arba „Windows“ gali tave įspėti, nes bandomoji kopija yra ne iš parduotuvės. Tęsk tik tada, jei failą atsiuntė Carlas.
+3. Atidaryk programėlę. Pirmas puslapis yra anglų arba vokiečių kalba ir rodo numerį. Paliesk „Copy“ (kopijuoti) ir nusiųsk numerį Carlui.
+4. Įklijuok kodą, kurį jis atsiųs, ir paliesk „Open CollabRater“ (atidaryti). Kodas veikia tik tame įrenginyje ir baigia galioti nustatytą dieną.
+5. Paliesk „Sukurti paskyrą“. Bandymo metu el. laiškai nesiunčiami. 6 skaitmenų kodas rodomas ekrane.
+6. Pridėk bent vieną raktą, nes be jo DI negali atsakyti. Pasirink vieną dalyje „DI su nemokamu raktu“, ir programėlė parodys, kaip gauti raktą.
+## Kas tikra, o kas tik bandymas
+DI atsakymai yra tikri. Jei naudosi mokamą raktą, ta DI įmonė gali tave apmokestinti. Šiam bandymui pakanka nemokamo rakto.
+„CollabRater“ bandymo metu neima jokių mokėjimų, net jei pasirinksi mokamą planą. El. laiškai nesiunčiami, o pranešimai apie paskyras niekur nepatenka.
+Nerašyk nieko privataus. Jei raktas nemokamas, įmonė gali naudoti tai, ką rašai.
+## Ką išbandyti
+1. Paklausk DI ko nors, o tada pagrindiniu padaryk kitą DI.
+2. Pridėk teksto arba „Word“ failą ir paklausk apie jį.
+3. Atidaryk „Teksto rengyklė“, ką nors parašyk ir išsaugok kaip „Word“ ir kaip PDF.
+4. Duok darbą nedidelei botų komandai per „Komandos užduotis“.
+5. Pasidaryk atsarginę kopiją, o tada ją atkurk.
+6. Pasuk telefoną horizontaliai, išbandyk tamsų režimą ir didesnį tekstą.
+7. Perskaityk meniu, pagalbą ir sąlygas savo kalba. Užsirašyk kiekvieną žodį, kuris neteisingas, keistas ar vis dar angliškas.
+Pokalbis su DI balsu, garso maišytuvas ir garso bei vaizdo rengyklės kol kas veikia tik „Android“.
+## Kaip pranešti apie problemą
+Parašyk Carlui tuo pačiu būdu, kuriuo gavai šią kopiją, apie kiekvieną problemą atskirai. Pati programėlė nieko nepraneša. Parašyk jam:
+1. Ką darei ir kas įvyko.
+2. Ko tikėjaisi.
+3. Savo įrenginį ir kalbą.
+Jei žodis neteisingas, atsiųsk tą žodį ir geresnį. Ekrano nuotrauka padeda, bet pirmiausia patikrink, ar joje nesimato raktų ar ko nors privataus.
+Visi pataisymai pasirodys kartu, po bandymo savaitės.
+
 # Pirmieji žingsniai
 ## Įdiek CollabRater
 1. Atidaryk savo įrenginio programėlių parduotuvę ir ieškok CollabRater, parašyto vienu žodžiu.
 2. Pasirink Įdiegti ir palauk, kol baigsis.
 3. Atidaryk CollabRater. Kol kraunasi, matai pradžios puslapį, o tada gali prisijungti.
 CollabRater veikia „Windows“ ir „Android“ 7 arba naujesnėje versijoje.
-## Įdiek privačią bandomąją kopiją „Android“ įrenginyje
-1. Atidaryk failą, kurį tau atsiuntė.
-2. Jei „Android“ klausia, leisk diegti iš šio šaltinio. „Android“ gali ir perspėti, nes bandomoji kopija nėra iš parduotuvės.
-3. Atidaryk programėlę. Ji parodo numerį, priklausantį tavo telefonui. Nusiųsk šį numerį žmogui, iš kurio gavai kopiją.
-4. Įklijuok kodą, kurį jis atsiųs, ir atidaryk CollabRater.
-Kodas veikia tik viename telefone ir baigia galioti nustatytą dieną.
 ## Susikurk paskyrą
 1. Pasirink Sukurti paskyrą.
 2. Pasirink savo gimimo mėnesį ir metus, pažymėk langelį, kuriame sakoma, kad tau 18 metų ar daugiau, ir paliesk Tęsti. Tavo gimimo data neišsaugoma.

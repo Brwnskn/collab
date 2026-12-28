@@ -1,15 +1,41 @@
+# Treoir do thástálaithe
+## Faoin tástáil seo
+Go raibh maith agat as CollabRater a thástáil. Úsáid é ar feadh seachtaine mar a dhéanfá de ghnáth, agus inis do Carl cad nach n-oibríonn agus cad atá mícheart i do theanga. Ní athrófar an aip le linn na seachtaine sin.
+Is do dhaoine fásta atá 18 mbliana d’aois nó níos sine an tástáil. Tá do chóip príobháideach, mar sin ná tabhair d’aon duine eile í.
+## Suiteáil an chóip thástála
+1. Ar Android 7 nó níos nuaí, oscail an comhad a seoladh chugat. Má iarrann Android, ceadaigh suiteáil ón bhfoinse seo. Ar Windows, deaschliceáil ar an gcomhad, roghnaigh gach comhad a bhaint amach, oscail an fillteán nua agus rith collabrater.exe.
+2. D’fhéadfadh Android nó Windows rabhadh a thabhairt duit, mar ní ó shiopa a thagann cóip thástála. Lean ar aghaidh ach amháin má tháinig an comhad ó Carl.
+3. Oscail an aip. Tá an chéad leathanach i mBéarla nó i nGearmáinis agus taispeánann sé uimhir. Tapáil “Copy” (cóipeáil) agus seol an uimhir chuig Carl.
+4. Greamaigh an cód a sheolann sé ar ais, agus tapáil “Open CollabRater” (oscail). Oibríonn an cód ar an ngléas sin amháin, agus críochnaíonn sé ar lá socraithe.
+5. Tapáil “Cruthaigh cuntas”. Ní sheoltar aon ríomhphost sa tástáil. Taispeántar an cód 6 dhigit ar an scáileán.
+6. Cuir eochair amháin ar a laghad leis, mar ní féidir le IS freagra a thabhairt gan í. Roghnaigh ceann faoi “IS a bhfuil eochair saor in aisce acu”, agus taispeánann an aip duit conas an eochair a fháil.
+## Cad atá fíor agus cad atá ina chleachtadh
+Tá freagraí na IS fíor. Má úsáideann tú eochair íoctha, is féidir leis an gcuideachta IS sin airgead a ghearradh ort. Is leor eochair saor in aisce don tástáil seo.
+Ní ghlacann CollabRater aon íocaíocht sa tástáil, fiú má roghnaíonn tú an plean íoctha. Ní sheoltar ríomhphoist, agus ní théann tuairiscí faoi chuntais áit ar bith.
+Ná scríobh aon rud príobháideach. Le heochair saor in aisce, féadfaidh an chuideachta an méid a scríobhann tú a úsáid.
+## Cad ba cheart duit a thriail
+1. Cuir ceist ar na IS, ansin déan príomh-IS de cheann eile.
+2. Cuir comhad téacs nó Word leis agus cuir ceist faoi.
+3. Oscail “Eagarthóir téacs”, scríobh rud éigin agus sábháil é mar Word agus mar PDF.
+4. Tabhair jab d’fhoireann bheag botaí le “Jab foirne”.
+5. Déan cúltaca, ansin tabhair ar ais é.
+6. Cas an fón ar a thaobh, agus bain triail as an gcuma dhorcha agus as téacs níos mó.
+7. Léigh na roghchláir, an chabhair agus na téarmaí i do theanga. Scríobh síos gach focal atá mícheart, aisteach nó fós i mBéarla.
+Ar Android amháin a oibríonn comhrá gutha leis na IS, an meascthóir agus na heagarthóirí fuaime agus físe faoi láthair.
+## Conas fadhb a thuairisciú
+Seol teachtaireacht chuig Carl ar an mbealach céanna a bhfuair tú an chóip seo, ceann do gach fadhb. Ní thuairiscíonn an aip aon rud uaithi féin. Inis dó:
+1. Cad a rinne tú agus cad a tharla.
+2. Cad a raibh tú ag súil leis.
+3. Do ghléas agus do theanga.
+Má tá focal mícheart, seol an focal agus ceann níos fearr. Cabhraíonn pictiúr den scáileán, ach seiceáil ar dtús nach bhfuil eochracha ná aon rud príobháideach le feiceáil ann.
+Tagann na ceartúcháin go léir le chéile tar éis na seachtaine tástála.
+
 # Ag tosú
 ## Suiteáil CollabRater
 1. Oscail an siopa aipeanna ar do ghléas agus cuardaigh CollabRater, scríofa mar aon fhocal amháin.
 2. Roghnaigh Suiteáil agus fan go mbeidh sé críochnaithe.
 3. Oscail CollabRater. Feiceann tú an leathanach tosaigh fad is atá sé á luchtú, agus ansin is féidir leat síniú isteach.
 Oibríonn CollabRater ar Windows agus ar Android 7 nó níos nuaí.
-## Suiteáil cóip phríobháideach thástála ar Android
-1. Oscail an comhad a seoladh chugat.
-2. Má iarrann Android ort é, ceadaigh suiteáil ón bhfoinse seo. Seans go dtabharfaidh Android rabhadh duit freisin, mar ní ó shiopa a thagann cóip thástála.
-3. Oscail an aip. Taispeánann sí uimhir a bhaineann le do ghuthán. Seol an uimhir sin chuig an duine a thug an chóip duit.
-4. Greamaigh an cód a sheolann sé nó sí ar ais, agus oscail CollabRater.
-Oibríonn cód ar ghuthán amháin, agus téann sé as feidhm ar lá socraithe.
 ## Cruthaigh do chuntas
 1. Roghnaigh Cruthaigh cuntas.
 2. Roghnaigh an mhí agus an bhliain a rugadh thú, cuir tic sa bhosca a deir go bhfuil tú 18 mbliana d’aois nó níos sine, agus tapáil Lean ar aghaidh. Ní shábháiltear do dháta breithe.

@@ -1,15 +1,41 @@
+# Guide du testeur
+## À propos de ce test
+Merci de tester CollabRater. Utilise l’application pendant une semaine, comme tu le ferais normalement, et dis à Carl ce qui ne marche pas et ce qui sonne faux dans ta langue. L’application ne changera pas pendant cette semaine.
+Le test est réservé aux adultes de 18 ans ou plus. Ta copie est privée, alors ne la transmets à personne.
+## Installer la copie de test
+1. Sur Android 7 ou plus récent, ouvre le fichier qu’on t’a envoyé. Si Android le demande, autorise l’installation depuis cette source. Sur Windows, fais un clic droit sur le fichier, choisis « Extraire tout », ouvre le nouveau dossier et lance collabrater.exe.
+2. Android ou Windows peut t’avertir, car une copie de test ne vient pas d’une boutique. Continue seulement si le fichier vient de Carl.
+3. Ouvre l’application. La première page est en anglais ou en allemand et affiche un numéro. Touche « Copy » (copier) et envoie le numéro à Carl.
+4. Colle le code qu’il te renvoie, puis touche « Open CollabRater » (ouvrir). Le code marche seulement sur cet appareil et s’arrête à une date fixée.
+5. Touche « Créer un compte ». Aucun e-mail n’est envoyé pendant le test. Le code à 6 chiffres s’affiche à l’écran.
+6. Ajoute au moins une clé, car une IA ne peut pas répondre sans clé. Choisis-en une sous « IA avec une clé gratuite », et l’application te montre comment l’obtenir.
+## Ce qui est réel et ce qui est pour s’exercer
+Les réponses des IA sont réelles. Si tu utilises une clé payante, l’entreprise d’IA peut te facturer. Une clé gratuite suffit pour ce test.
+CollabRater ne prend aucun paiement pendant le test, même si tu choisis la formule payante. Aucun e-mail n’est envoyé, et les signalements de comptes ne vont nulle part.
+N’écris rien de privé. Avec une clé gratuite, l’entreprise peut utiliser ce que tu écris.
+## Ce qu’il faut essayer
+1. Pose une question aux IA, puis choisis une autre IA principale.
+2. Ajoute un fichier texte ou Word et pose une question dessus.
+3. Écris quelque chose dans « Éditeur de texte », puis enregistre-le en Word et en PDF.
+4. Donne une tâche à une petite équipe de bots avec « Travail d’équipe ».
+5. Fais une sauvegarde, puis restaure-la.
+6. Tourne ton téléphone sur le côté, et essaie le mode sombre et un texte plus grand.
+7. Lis les menus, l’aide et les conditions dans ta langue. Note chaque mot faux, étrange ou encore en anglais.
+La conversation vocale avec les IA, la table de mixage et les éditeurs de son et de vidéo marchent seulement sur Android pour l’instant.
+## Comment signaler un problème
+Envoie un message à Carl par le même moyen que celui par lequel tu as reçu cette copie, un message par problème. L’application ne signale rien d’elle-même. Dis-lui :
+1. Ce que tu as fait et ce qui s’est passé.
+2. Ce que tu attendais.
+3. Ton appareil et ta langue.
+Pour un mot faux, envoie le mot et un meilleur. Une capture d’écran aide, mais vérifie d’abord qu’elle ne montre ni clé ni rien de privé.
+Les corrections arrivent toutes ensemble après la semaine de test.
+
 # Pour commencer
 ## Installer CollabRater
 1. Ouvre la boutique d’applications de ton appareil et cherche CollabRater, en un seul mot.
 2. Choisis Installer et attends la fin.
 3. Ouvre CollabRater. La page d’ouverture s’affiche pendant le chargement, puis tu peux te connecter.
 CollabRater fonctionne sur Windows et sur Android 7 ou plus récent.
-## Installer une copie de test privée sur Android
-1. Ouvre le fichier qu’on t’a envoyé.
-2. Si Android le demande, autorise l’installation depuis cette source. Android peut aussi t’avertir, car une copie de test ne vient pas d’une boutique.
-3. Ouvre l’application. Elle affiche un numéro propre à ton téléphone. Envoie-le à la personne qui t’a donné la copie.
-4. Colle le code qu’elle te renvoie, puis touche le bouton qui ouvre CollabRater.
-Un code marche sur un seul téléphone et s’arrête à une date fixée.
 ## Créer ton compte
 1. Choisis Créer un compte.
 2. Choisis ton mois et ton année de naissance, coche la case qui dit que tu as 18 ans ou plus, et touche Continuer. Ta date de naissance n’est pas enregistrée.

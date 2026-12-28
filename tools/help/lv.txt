@@ -1,15 +1,41 @@
+# Ceļvedis testētājiem
+## Par šo izmēģinājumu
+Paldies, ka izmēģini CollabRater. Lieto to nedēļu tā, kā parasti to darītu, un pasaki Karlam (Carl), kas nedarbojas un kas tavā valodā skan nepareizi. Šajā nedēļā lietotne netiks mainīta.
+Izmēģinājums ir paredzēts pieaugušajiem no 18 gadu vecuma. Tava kopija ir privāta, tāpēc nedod to tālāk.
+## Instalē izmēģinājuma kopiju
+1. Android 7 vai jaunākā versijā atver tev atsūtīto failu. Ja Android jautā, atļauj instalēt no šī avota. Sistēmā Windows noklikšķini uz faila ar labo pogu, izvēlies izvilkt visu, atver jauno mapi un palaid collabrater.exe.
+2. Android vai Windows var tevi brīdināt, jo izmēģinājuma kopija nav no veikala. Turpini tikai tad, ja fails ir no Karla.
+3. Atver lietotni. Pirmā lapa ir angļu vai vācu valodā un rāda numuru. Pieskaries “Copy” (kopēt) un nosūti numuru Karlam.
+4. Ielīmē kodu, ko viņš atsūta, un pieskaries “Open CollabRater” (atvērt). Kods darbojas tikai tajā ierīcē un beidzas noteiktā dienā.
+5. Pieskaries “Izveidot kontu”. Izmēģinājumā e-pasti netiek sūtīti. 6 ciparu kods parādās ekrānā.
+6. Pievieno vismaz vienu atslēgu, jo bez tās MI nevar atbildēt. Izvēlies vienu sadaļā “MI ar bezmaksas atslēgu”, un lietotne parādīs, kā dabūt atslēgu.
+## Kas ir īsts un kas ir tikai izmēģinājums
+MI atbildes ir īstas. Ja lieto maksas atslēgu, attiecīgais MI uzņēmums var no tevis iekasēt maksu. Šim izmēģinājumam pietiek ar bezmaksas atslēgu.
+CollabRater izmēģinājumā nepieņem nekādus maksājumus, pat ja izvēlies maksas plānu. E-pasti netiek sūtīti, un ziņojumi par kontiem nekur nenonāk.
+Neraksti neko privātu. Ja atslēga ir bez maksas, uzņēmums var izmantot to, ko raksti.
+## Ko izmēģināt
+1. Pajautā kaut ko MI un tad par galveno izvēlies citu MI.
+2. Pievieno teksta vai Word failu un pajautā par to.
+3. Atver “Teksta redaktors”, kaut ko uzraksti un saglabā kā Word un kā PDF.
+4. Dod darbu nelielai botu komandai ar “Komandas uzdevums”.
+5. Izveido rezerves kopiju un tad to atjauno.
+6. Pagriez tālruni uz sāniem un izmēģini tumšo režīmu un lielāku tekstu.
+7. Izlasi izvēlnes, palīdzību un noteikumus savā valodā. Pieraksti katru vārdu, kas ir nepareizs, dīvains vai joprojām angliski.
+Saruna ar MI balsī, mikseris un skaņas un video redaktori pagaidām darbojas tikai Android ierīcēs.
+## Kā ziņot par problēmu
+Raksti Karlam tādā pašā veidā, kā saņēmi šo kopiju, par katru problēmu atsevišķi. Lietotne pati neko neziņo. Pasaki viņam:
+1. Ko tu darīji un kas notika.
+2. Ko tu gaidīji.
+3. Savu ierīci un valodu.
+Ja vārds ir nepareizs, atsūti šo vārdu un labāku. Ekrānuzņēmums palīdz, bet vispirms pārbaudi, vai tajā nav redzamas atslēgas vai kas privāts.
+Visi labojumi būs vienlaikus pēc izmēģinājuma nedēļas.
+
 # Pirmie soļi
 ## Instalē CollabRater
 1. Atver savas ierīces lietotņu veikalu un meklē CollabRater, rakstītu vienā vārdā.
 2. Izvēlies Instalēt un pagaidi, līdz tas pabeigts.
 3. Atver CollabRater. Ielādes laikā redzi sākuma lapu, pēc tam vari pieteikties.
 CollabRater darbojas Windows sistēmā un Android 7 vai jaunākā versijā.
-## Instalē privātu izmēģinājuma kopiju Android ierīcē
-1. Atver failu, ko tev atsūtīja.
-2. Ja Android jautā, atļauj instalēšanu no šī avota. Android var arī brīdināt, jo izmēģinājuma kopija nav no veikala.
-3. Atver lietotni. Tā parāda numuru, kas pieder tavam tālrunim. Nosūti šo numuru cilvēkam, no kura saņēmi kopiju.
-4. Ielīmē kodu, ko viņš atsūta, un atver CollabRater.
-Kods darbojas tikai vienā tālrunī un beidzas noteiktā dienā.
 ## Izveido savu kontu
 1. Izvēlies Izveidot kontu.
 2. Izvēlies savu dzimšanas mēnesi un gadu, atzīmē rūtiņu, kas saka, ka tev ir 18 gadu vai vairāk, un pieskaries Turpināt. Tavs dzimšanas datums netiek saglabāts.

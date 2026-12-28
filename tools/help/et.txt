@@ -1,15 +1,41 @@
+# Testija juhend
+## Sellest testist
+Aitäh, et testid CollabRaterit. Kasuta seda nädal aega nii, nagu tavaliselt kasutaksid, ja ütle Carlile, mis ei tööta ja mis kõlab sinu keeles valesti. Selle nädala jooksul rakendust ei muudeta.
+Test on mõeldud täiskasvanutele, kes on vähemalt 18-aastased. Sinu koopia on privaatne, nii et ära anna seda edasi.
+## Paigalda proovikoopia
+1. Android 7 või uuem: ava sulle saadetud fail. Kui Android küsib, luba sellest allikast paigaldada. Windows: tee failil paremklõps, paki kõik failid lahti, ava uus kaust ja käivita collabrater.exe.
+2. Android või Windows võib sind hoiatada, sest proovikoopia ei tule poest. Jätka ainult siis, kui fail tuli Carlilt.
+3. Ava rakendus. Esimene leht on inglise või saksa keeles ja näitab numbrit. Puuduta „Copy“ (kopeeri) ja saada number Carlile.
+4. Kleebi kood, mille ta tagasi saadab, ja puuduta „Open CollabRater“ (ava). Kood töötab ainult selles seadmes ja aegub kindlal päeval.
+5. Puuduta „Loo konto“. Testis e-kirju ei saadeta. 6-kohaline kood on ekraanil.
+6. Lisa vähemalt üks võti, sest ilma selleta ei saa TI vastata. Vali üks jaotisest „Tasuta võtmega TI-d“ ja rakendus näitab, kuidas võti saada.
+## Mis on päris ja mis on harjutus
+TI-de vastused on päris. Kui kasutad tasulist võtit, võib see TI-ettevõte sinult raha võtta. Selle testi jaoks piisab tasuta võtmest.
+CollabRater ei võta testis vastu ühtegi makset, isegi kui valid tasulise paketi. E-kirju ei saadeta ja teated kontode kohta ei jõua kuhugi.
+Ära kirjuta midagi privaatset. Tasuta võtme puhul võib ettevõte sinu kirjutatut kasutada.
+## Mida proovida
+1. Küsi TI-delt midagi ja pane siis mõni teine TI juhtima.
+2. Lisa teksti- või Wordi fail ja küsi selle kohta.
+3. Kirjuta midagi, kasutades „Tekstiredaktor“, ning salvesta see Wordi ja PDF-ina.
+4. Anna väikesele robotite meeskonnale töö nupuga „Meeskonnaülesanne“.
+5. Tee varukoopia ja taasta see seejärel.
+6. Pööra telefon külili ning proovi tumedat režiimi ja suuremat teksti.
+7. Loe menüüsid, abi ja tingimusi oma keeles. Märgi üles iga sõna, mis on vale, imelik või ikka veel inglise keeles.
+Häälvestlus TI-dega, mikser ning heli- ja videoredaktor töötavad praegu ainult Androidis.
+## Kuidas probleemist teatada
+Saada Carlile sõnum samal viisil, nagu selle koopia said, iga probleemi kohta eraldi. Rakendus ise ei teata midagi. Ütle talle:
+1. Mida sa tegid ja mis juhtus.
+2. Mida sa ootasid.
+3. Oma seade ja keel.
+Vale sõna korral saada see sõna ja parem sõna. Ekraanipilt aitab, aga kontrolli enne, et seal poleks võtmeid ega midagi privaatset.
+Kõik parandused tulevad korraga pärast testinädalat.
+
 # Alustamine
 ## Paigalda CollabRater
 1. Ava oma seadme rakendustepood ja otsi sõna CollabRater, kokku kirjutatuna.
 2. Vali Installi ja oota, kuni see lõpeb.
 3. Ava CollabRater. Laadimise ajal näed avalehte, seejärel saad sisse logida.
 CollabRater töötab Windowsis ning Androidi versioonis 7 või uuemas.
-## Paigalda privaatne proovikoopia Androidi seadmesse
-1. Ava fail, mis sulle saadeti.
-2. Kui Android küsib, luba paigaldamine sellest allikast. Android võib sind ka hoiatada, sest proovikoopia ei tule poest.
-3. Ava rakendus. See näitab numbrit, mis kuulub sinu telefonile. Saada see number inimesele, kellelt koopia said.
-4. Kleebi kood, mille ta sulle tagasi saadab, ja ava CollabRater.
-Kood töötab ainult ühes telefonis ja aegub kindlal päeval.
 ## Loo oma konto
 1. Vali Loo konto.
 2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Jätka. Sinu sünnikuupäeva ei salvestata.

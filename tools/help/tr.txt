@@ -1,15 +1,41 @@
+# Test eden kılavuzu
+## Bu test hakkında
+CollabRater’ı test ettiğin için teşekkürler. Bir hafta boyunca normalde kullanacağın gibi kullan; neyin çalışmadığını ve kendi dilinde neyin yanlış geldiğini Carl’a söyle. O hafta boyunca uygulama değişmeyecek.
+Test 18 yaş ve üstü yetişkinler içindir. Kopyan sana özel, lütfen başkasına verme.
+## Test kopyasını yükle
+1. Android 7 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
+2. Test kopyası bir mağazadan gelmediği için Android veya Windows seni uyarabilir. Yalnızca dosya Carl’dan geldiyse devam et.
+3. Uygulamayı aç. İlk sayfa İngilizce veya Almancadır ve bir numara gösterir. “Copy” (kopyala) düğmesine dokun ve numarayı Carl’a gönder.
+4. Sana gönderdiği kodu yapıştır ve “Open CollabRater” (aç) düğmesine dokun. Kod yalnızca o cihazda çalışır ve belirli bir günde sona erer.
+5. “Hesap oluştur” düğmesine dokun. Testte e-posta gönderilmez. 6 haneli kod ekranda görünür.
+6. En az bir anahtar ekle, çünkü yapay zekâ anahtarsız yanıt veremez. “Ücretsiz anahtarlı yapay zekâlar” altından birini seç, uygulama anahtarı nasıl alacağını gösterir.
+## Gerçek olan ve deneme olan
+Yapay zekâların yanıtları gerçektir. Ücretli anahtar kullanırsan o yapay zekâ şirketi senden ücret alabilir. Bu test için ücretsiz bir anahtar yeterlidir.
+CollabRater, ücretli planı seçsen bile testte ödeme almaz. E-posta gönderilmez ve hesap bildirimleri hiçbir yere gitmez.
+Özel hiçbir şey yazma. Ücretsiz anahtarla şirket yazdıklarını kullanabilir.
+## Neleri denemelisin
+1. Yapay zekâlara bir şey sor, sonra başka bir yapay zekâyı lider yap.
+2. Bir metin veya Word dosyası ekle ve onunla ilgili soru sor.
+3. “Yazı düzenleyici” aracını aç, bir şey yaz; Word ve PDF olarak kaydet.
+4. “Ekip işi” ile küçük bir bot ekibine iş ver.
+5. Yedek al, sonra geri yükle.
+6. Telefonunu yan çevir, koyu görünümü ve daha büyük yazıyı dene.
+7. Menüleri, yardımı ve koşulları kendi dilinde oku. Yanlış, tuhaf veya hâlâ İngilizce olan her sözcüğü not et.
+Yapay zekâlarla sesli konuşma, mikser ve ses ile video düzenleyicileri şimdilik yalnızca Android’de çalışır.
+## Sorun nasıl bildirilir
+Bu kopyayı nasıl aldıysan aynı yoldan Carl’a yaz, her sorun için ayrı bir mesaj gönder. Uygulama kendiliğinden hiçbir şey bildirmez. Ona şunları söyle:
+1. Ne yaptığını ve ne olduğunu.
+2. Ne beklediğini.
+3. Cihazını ve dilini.
+Yanlış bir sözcük için o sözcüğü ve daha iyisini gönder. Ekran görüntüsü yardımcı olur, ama önce anahtarların veya özel bir şeyin görünmediğini kontrol et.
+Düzeltmelerin hepsi test haftasından sonra birlikte gelir.
+
 # Başlarken
 ## CollabRater’ı yükle
 1. Cihazındaki uygulama mağazasını aç ve tek kelime olarak yazılan CollabRater’ı ara.
 2. Yükle’yi seç ve bitmesini bekle.
 3. CollabRater’ı aç. Yüklenirken açılış sayfasını görürsün, sonra giriş yapabilirsin.
 CollabRater, Windows’ta ve Android 7 veya daha yeni sürümlerde çalışır.
-## Android’e özel bir test kopyası yükle
-1. Sana gönderilen dosyayı aç.
-2. Android sorarsa bu kaynaktan yüklemeye izin ver. Test kopyası bir mağazadan gelmediği için Android seni uyarabilir de.
-3. Uygulamayı aç. Telefonuna ait bir numara gösterir. Bu numarayı, kopyayı sana veren kişiye gönder.
-4. Sana geri gönderdiği kodu yapıştır ve CollabRater’ı aç.
-Kod yalnızca bir telefonda çalışır ve belirli bir günde sona erer.
 ## Hesabını oluştur
 1. Hesap oluştur’u seç.
 2. Doğduğun ayı ve yılı seç, 18 yaşında veya daha büyük olduğunu söyleyen kutuyu işaretle ve Devam’a dokun. Doğum tarihin kaydedilmez.

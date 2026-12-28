@@ -1,15 +1,41 @@
+# Gwida għal min jipprova
+## Dwar din il-prova
+Grazzi talli qed tipprova CollabRater. Użah għal ġimgħa kif normalment tużah, u għid lil Carl x’ma jaħdimx u x’jinstema’ ħażin bil-lingwa tiegħek. L-app mhux se tinbidel f’dik il-ġimgħa.
+Il-prova hi għall-adulti, ta’ 18-il sena jew aktar. Il-kopja tiegħek hi privata, mela jekk jogħġbok tgħaddihiex lil ħaddieħor.
+## Installa l-kopja tal-prova
+1. Fuq Android 7 jew aktar ġdid, iftaħ il-fajl li bagħtulek. Jekk Android jistaqsi, ħallih jinstalla minn dan is-sors. Fuq Windows, ikklikkja bil-lemin fuq il-fajl, agħżel li toħroġ il-fajls kollha, iftaħ il-folder il-ġdid u ħaddem collabrater.exe.
+2. Android jew Windows jistgħu jwissuk, għax kopja tal-prova ma tkunx ġejja minn ħanut tal-apps. Kompli biss jekk il-fajl ġie mingħand Carl.
+3. Iftaħ l-app. L-ewwel paġna hi bl-Ingliż jew bil-Ġermaniż u turi numru. Agħfas “Copy” (ikkopja) u ibgħat in-numru lil Carl.
+4. Waħħal il-kodiċi li jibgħatlek lura, u agħfas “Open CollabRater” (iftaħ). Il-kodiċi jaħdem fuq dak l-apparat biss, u jintemm f’jum stabbilit.
+5. Agħfas “Oħloq kont”. Fil-prova ma tintbagħat l-ebda email. Il-kodiċi ta’ 6 ċifri jidher fuq l-iskrin.
+6. Żid mill-inqas ċavetta waħda, għax IA ma tistax tirrispondi mingħajrha. Agħżel waħda taħt “IA b’ċavetta b’xejn”, u l-app turik kif tiksibha.
+## X’inhu veru u x’inhu prattika
+It-tweġibiet tal-IA huma veri. Jekk tuża ċavetta bi ħlas, dik il-kumpanija tal-IA tista’ titolbok il-flus. Ċavetta b’xejn hi biżżejjed għal din il-prova.
+CollabRater ma jieħu l-ebda ħlas fil-prova, anke jekk tagħżel il-pjan bi ħlas. Ma jintbagħtux emails, u r-rapporti dwar kontijiet ma jmorru mkien.
+Tiktibx affarijiet privati. B’ċavetta b’xejn, il-kumpanija tista’ tuża dak li tikteb.
+## X’għandek tipprova
+1. Staqsi xi ħaġa lill-IA, imbagħad agħżel IA oħra bħala dik ewlenija.
+2. Żid fajl tat-test jew Word u staqsi dwaru.
+3. Iftaħ “Editur tat-test”, ikteb xi ħaġa u żommha bħala Word u bħala PDF.
+4. Agħti xogħol lil tim żgħir ta’ bots b’“Xogħol għat-tim”.
+5. Agħmel kopja ta’ riżerva, imbagħad ġibha lura.
+6. Dawwar it-telefon fuq in-naħa, u pprova d-dehra skura u test akbar.
+7. Aqra l-menus, l-għajnuna u t-termini bil-lingwa tiegħek. Ikteb kull kelma li hi ħażina, stramba jew għadha bl-Ingliż.
+It-taħdit bil-vuċi mal-IA, il-mixer u l-edituri tal-ħoss u tal-vidjo għalissa jaħdmu fuq Android biss.
+## Kif tirrapporta problema
+Ibgħat messaġġ lil Carl bl-istess mod kif irċivejt din il-kopja, wieħed għal kull problema. L-app ma tirrapporta xejn waħedha. Għidlu:
+1. X’għamilt u x’ġara.
+2. X’kont qed tistenna.
+3. L-apparat u l-lingwa tiegħek.
+Għal kelma ħażina, ibgħat il-kelma u waħda aħjar. Ritratt tal-iskrin jgħin, imma l-ewwel iċċekkja li ma jurix ċwievet jew xi ħaġa privata.
+It-tiswijiet kollha jiġu f’daqqa wara l-ġimgħa tal-prova.
+
 # L-ewwel passi
 ## Installa CollabRater
 1. Iftaħ il-ħanut tal-apps fuq l-apparat tiegħek u fittex CollabRater, miktub bħala kelma waħda.
 2. Agħżel Installa, u stenna sakemm jispiċċa.
 3. Iftaħ CollabRater. Tara l-paġna tal-bidu waqt li qed jitgħabba, u mbagħad tista’ tidħol.
 CollabRater jaħdem fuq Windows u fuq Android 7 jew aktar ġdid.
-## Installa kopja privata tal-prova fuq Android
-1. Iftaħ il-fajl li bagħtulek.
-2. Jekk jitlobok Android, ħalli l-installazzjoni minn dan is-sors. Android jista’ wkoll iwissik, għax kopja tal-prova ma tiġix minn ħanut.
-3. Iftaħ l-app. Turi numru li huwa tat-telefown tiegħek. Ibgħat dan in-numru lill-persuna li tatek il-kopja.
-4. Waħħal il-kodiċi li tibgħatlek lura, u iftaħ CollabRater.
-Kodiċi jaħdem fuq telefown wieħed biss, u jiskadi f’ġurnata stabbilita.
 ## Oħloq il-kont tiegħek
 1. Agħżel Oħloq kont.
 2. Agħżel ix-xahar u s-sena li twelidt fihom, immarka l-kaxxa li tgħid li għandek 18-il sena jew aktar, u agħfas Kompli. Id-data tat-twelid tiegħek ma tinżammx.
