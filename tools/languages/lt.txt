@@ -566,6 +566,12 @@
 574|Išsaugota: {place}
 575|Paveikslėliui sukurti reikia tavo paties „ChatGPT“ arba „Gemini“ rakto. Įmonė ima mokestį už kiekvieną paveikslėlį.
 576|{ai} įmonė nori patvirtinti tavo paskyrą prieš kurdama paveikslėlius. Tai atliksi jos svetainėje, kur gavai raktą.
+577|Privati bandomoji kopija
+578|Šis bandymas baigėsi
+579|Ši kopija atsidaro tik įrenginyje, kurį patvirtino Carlas. Nusiųsk jam šį numerį, ir jis atsiųs tau kodą.
+580|Įklijuok savo kodą
+581|Šis kodas skirtas ne šiam įrenginiui arba jo galiojimas baigėsi.
+582|Atidaryti CollabRater
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

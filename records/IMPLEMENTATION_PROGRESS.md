@@ -15,3 +15,5 @@ How to do one language: `python3 tools/names_for_help.py XX` prints its button n
 
 ## Tester guide (Dec 28, 2026)
 The first Help section, "Tester guide", is Carl's one-page guide for testers, in all 33 languages. It took over the old topic about installing a test copy on Android. Take the whole section out of `tools/help/*.txt` before the store copy is built.
+The tester code page now comes in all 33 languages too (words `tester…` in `tools/words.txt`, numbers 577 to 582). Not built yet.
+Mexican Spanish: Carl raised it on Dec 28, 2026. Not needed for testing; add it before selling in Mexico or the US if he decides so.

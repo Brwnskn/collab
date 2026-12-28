@@ -557,5 +557,11 @@
   "typeWhatISay": "Skriv det jag säger",
   "savedIn": "Sparat i {place}",
   "pictureKey": "För att skapa en bild behöver du en egen nyckel till ChatGPT eller Gemini. Företaget tar betalt för varje bild.",
-  "pictureVerify": "Företaget bakom {ai} vill verifiera ditt konto innan det skapar bilder. Det gör du på webbplatsen där du fick nyckeln."
+  "pictureVerify": "Företaget bakom {ai} vill verifiera ditt konto innan det skapar bilder. Det gör du på webbplatsen där du fick nyckeln.",
+  "testerTitle": "Privat testkopia",
+  "testerEnded": "Det här testet är slut",
+  "testerBody": "Den här kopian öppnas bara på en enhet som Carl har godkänt. Skicka det här numret till honom så skickar han en kod.",
+  "testerPaste": "Klistra in din kod",
+  "testerWrong": "Koden är inte för den här enheten, eller så har den gått ut.",
+  "testerOpen": "Öppna CollabRater"
 }

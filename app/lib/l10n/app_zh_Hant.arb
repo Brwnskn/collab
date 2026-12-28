@@ -557,5 +557,11 @@
   "typeWhatISay": "把我說的話寫下來",
   "savedIn": "已儲存到 {place}",
   "pictureKey": "製作圖片需要你自己的 ChatGPT 或 Gemini 金鑰。該公司會按每張圖片向你收費。",
-  "pictureVerify": "{ai} 的公司需要先核實你的帳戶，才能製作圖片。你可以在取得金鑰的網站上完成。"
+  "pictureVerify": "{ai} 的公司需要先核實你的帳戶，才能製作圖片。你可以在取得金鑰的網站上完成。",
+  "testerTitle": "私人測試版",
+  "testerEnded": "本次測試已結束",
+  "testerBody": "這一份只能在 Carl 核准的裝置上開啟。把這個號碼傳給他，他會傳給你一個啟用碼。",
+  "testerPaste": "貼上你的啟用碼",
+  "testerWrong": "這個啟用碼不適用於此裝置，或已失效。",
+  "testerOpen": "開啟 CollabRater"
 }

@@ -557,5 +557,11 @@
   "typeWhatISay": "Kirjuta üles, mida räägin",
   "savedIn": "Salvestatud: {place}",
   "pictureKey": "Pildi loomiseks vajad oma ChatGPT või Gemini võtit. Ettevõte võtab iga pildi eest raha.",
-  "pictureVerify": "{ai} ettevõte soovib enne piltide loomist sinu konto kinnitada. Seda saab teha tema veebilehel, kust võtme said."
+  "pictureVerify": "{ai} ettevõte soovib enne piltide loomist sinu konto kinnitada. Seda saab teha tema veebilehel, kust võtme said.",
+  "testerTitle": "Privaatne proovikoopia",
+  "testerEnded": "See test on lõppenud",
+  "testerBody": "See koopia avaneb ainult seadmes, mille Carl on heaks kiitnud. Saada talle see number ja ta saadab sulle koodi.",
+  "testerPaste": "Kleebi oma kood",
+  "testerWrong": "See kood ei ole selle seadme jaoks või on aegunud.",
+  "testerOpen": "Ava CollabRater"
 }

@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'device.dart';
+import 'l10n/app_localizations.dart';
 import 'store.dart';
 
 /// Set only when a copy for testers is built. Empty means there is no lock.
@@ -119,9 +120,7 @@ class _LockPageState extends State<LockPage> {
   @override
   Widget build(BuildContext context) {
     final lock = widget.lock;
-    // Only testers see this, so it comes in English and German.
-    final de = WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'de';
-    String t(String en, String german) => de ? german : en;
+    final t = AppLocalizations.of(context);
     // Always light, because the picture has a light background.
     final theme = ThemeData(colorSchemeSeed: const Color(0xFF068774), scaffoldBackgroundColor: const Color(0xFFEEF6F5));
     final style = theme.textTheme;
@@ -141,17 +140,16 @@ class _LockPageState extends State<LockPage> {
                       const SizedBox(height: 16),
                       Text(
                           lock.step == TesterStep.ended
-                              ? t('This test has ended', 'Dieser Test ist beendet')
-                              : t('Private test copy', 'Private Testversion'),
+                              ? t.testerEnded
+                              : t.testerTitle,
                           style: style.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
                       const SizedBox(height: 8),
-                      Text(t('This copy only opens on a device that Carl has approved. Send him this number, and he’ll send you a code.',
-                          'Diese Version öffnet sich nur auf einem Gerät, das Carl freigegeben hat. Schick ihm diese Nummer, dann bekommst du einen Code.')),
+                      Text(t.testerBody),
                       const SizedBox(height: 16),
                       Row(children: [
                         Expanded(child: SelectableText(lock.number, key: const Key('testerNumber'), style: style.headlineMedium?.copyWith(fontWeight: FontWeight.bold, letterSpacing: 2))),
                         OutlinedButton(
-                            onPressed: () => Clipboard.setData(ClipboardData(text: lock.number)), child: Text(t('Copy', 'Kopieren'))),
+                            onPressed: () => Clipboard.setData(ClipboardData(text: lock.number)), child: Text(t.copy)),
                       ]),
                       const SizedBox(height: 16),
                       TextField(
@@ -163,13 +161,13 @@ class _LockPageState extends State<LockPage> {
                         enableSuggestions: false,
                         decoration: InputDecoration(
                           border: const OutlineInputBorder(),
-                          labelText: t('Paste your code', 'Code einfügen'),
-                          errorText: _wrong ? t('That code isn’t for this device, or it has ended.', 'Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.') : null,
+                          labelText: t.testerPaste,
+                          errorText: _wrong ? t.testerWrong : null,
                           errorMaxLines: 3,
                         ),
                       ),
                       const SizedBox(height: 12),
-                      FilledButton(key: const Key('testerOpen'), onPressed: _open, child: Text(t('Open CollabRater', 'CollabRater öffnen'))),
+                      FilledButton(key: const Key('testerOpen'), onPressed: _open, child: Text(t.testerOpen)),
                     ]),
             ),
           ),

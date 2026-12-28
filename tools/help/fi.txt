@@ -5,8 +5,8 @@ Testi on tarkoitettu vähintään 18-vuotiaille aikuisille. Versiosi on yksityin
 ## Asenna testiversio
 1. Android 7 tai uudempi: avaa saamasi tiedosto. Jos Android kysyy, salli asentaminen tästä lähteestä. Windows: napsauta tiedostoa hiiren kakkospainikkeella, pura kaikki tiedostot, avaa uusi kansio ja käynnistä collabrater.exe.
 2. Android tai Windows voi varoittaa, koska testiversio ei tule kaupasta. Jatka vain, jos tiedosto on Carlilta.
-3. Avaa sovellus. Ensimmäinen sivu on englanniksi tai saksaksi, ja siinä näkyy numero. Napauta ”Copy” (kopioi) ja lähetä numero Carlille.
-4. Liitä koodi, jonka hän lähettää takaisin, ja napauta ”Open CollabRater” (avaa). Koodi toimii vain sillä laitteella ja päättyy tiettynä päivänä.
+3. Avaa sovellus. Ensimmäisellä sivulla näkyy numero. Napauta ”Kopioi” ja lähetä numero Carlille.
+4. Liitä koodi, jonka hän lähettää takaisin, ja napauta ”Avaa CollabRater”. Koodi toimii vain sillä laitteella ja päättyy tiettynä päivänä.
 5. Napauta ”Luo tili”. Testissä ei lähetetä sähköpostia. 6-numeroinen koodi näkyy näytöllä.
 6. Lisää vähintään yksi avain, sillä tekoäly ei voi vastata ilman sitä. Valitse yksi kohdasta ”Tekoälyt, joihin saa ilmaisen avaimen”, ja sovellus näyttää, miten saat avaimen.
 ## Mikä on totta ja mikä harjoitusta

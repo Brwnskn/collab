@@ -557,5 +557,11 @@
   "typeWhatISay": "把我说的话写下来",
   "savedIn": "已保存到 {place}",
   "pictureKey": "制作图片需要你自己的 ChatGPT 或 Gemini 密钥。该公司会按每张图片向你收费。",
-  "pictureVerify": "{ai} 的公司需要先核实你的账户，才能制作图片。你可以在获取密钥的网站上完成。"
+  "pictureVerify": "{ai} 的公司需要先核实你的账户，才能制作图片。你可以在获取密钥的网站上完成。",
+  "testerTitle": "私人测试版",
+  "testerEnded": "本次测试已结束",
+  "testerBody": "这一份只能在 Carl 批准的设备上打开。把这个号码发给他，他会发给你一个启用码。",
+  "testerPaste": "粘贴你的启用码",
+  "testerWrong": "这个启用码不适用于此设备，或已失效。",
+  "testerOpen": "打开 CollabRater"
 }

@@ -566,6 +566,12 @@
 574|Tallennettu: {place}
 575|Kuvan luomiseen tarvitset oman ChatGPT- tai Gemini-avaimen. Yritys veloittaa jokaisesta kuvasta.
 576|Yritys, jonka tekoäly {ai} on, haluaa vahvistaa tilisi ennen kuvien luomista. Se tehdään yrityksen verkkosivulla, josta avain hankitaan.
+577|Yksityinen testiversio
+578|Tämä testi on päättynyt
+579|Tämä versio avautuu vain laitteella, jonka Carl on hyväksynyt. Lähetä hänelle tämä numero, niin hän lähettää sinulle koodin.
+580|Liitä koodisi
+581|Koodi ei ole tälle laitteelle, tai se on vanhentunut.
+582|Avaa CollabRater
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

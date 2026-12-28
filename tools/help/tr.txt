@@ -5,8 +5,8 @@ Test 18 yaş ve üstü yetişkinler içindir. Kopyan sana özel, lütfen başkas
 ## Test kopyasını yükle
 1. Android 7 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
 2. Test kopyası bir mağazadan gelmediği için Android veya Windows seni uyarabilir. Yalnızca dosya Carl’dan geldiyse devam et.
-3. Uygulamayı aç. İlk sayfa İngilizce veya Almancadır ve bir numara gösterir. “Copy” (kopyala) düğmesine dokun ve numarayı Carl’a gönder.
-4. Sana gönderdiği kodu yapıştır ve “Open CollabRater” (aç) düğmesine dokun. Kod yalnızca o cihazda çalışır ve belirli bir günde sona erer.
+3. Uygulamayı aç. İlk sayfa bir numara gösterir. “Kopyala” düğmesine dokun ve numarayı Carl’a gönder.
+4. Sana gönderdiği kodu yapıştır ve “CollabRater’ı aç” düğmesine dokun. Kod yalnızca o cihazda çalışır ve belirli bir günde sona erer.
 5. “Hesap oluştur” düğmesine dokun. Testte e-posta gönderilmez. 6 haneli kod ekranda görünür.
 6. En az bir anahtar ekle, çünkü yapay zekâ anahtarsız yanıt veremez. “Ücretsiz anahtarlı yapay zekâlar” altından birini seç, uygulama anahtarı nasıl alacağını gösterir.
 ## Gerçek olan ve deneme olan

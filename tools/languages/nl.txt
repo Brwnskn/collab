@@ -570,6 +570,12 @@
 574|Opgeslagen in {place}
 575|Om een afbeelding te maken heb je je eigen ChatGPT- of Gemini-sleutel nodig. Dat bedrijf rekent kosten per afbeelding.
 576|Het bedrijf achter {ai} wil je account controleren voordat het afbeeldingen maakt. Dat kan op de website waar je je sleutel kreeg.
+577|Privé-testversie
+578|Deze test is afgelopen
+579|Deze versie opent alleen op een apparaat dat Carl heeft goedgekeurd. Stuur hem dit nummer, dan stuurt hij je een code.
+580|Plak je code
+581|Die code is niet voor dit apparaat, of is verlopen.
+582|CollabRater openen
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

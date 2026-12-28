@@ -557,5 +557,11 @@
   "typeWhatISay": "Typ wat ik zeg",
   "savedIn": "Opgeslagen in {place}",
   "pictureKey": "Om een afbeelding te maken heb je je eigen ChatGPT- of Gemini-sleutel nodig. Dat bedrijf rekent kosten per afbeelding.",
-  "pictureVerify": "Het bedrijf achter {ai} wil je account controleren voordat het afbeeldingen maakt. Dat kan op de website waar je je sleutel kreeg."
+  "pictureVerify": "Het bedrijf achter {ai} wil je account controleren voordat het afbeeldingen maakt. Dat kan op de website waar je je sleutel kreeg.",
+  "testerTitle": "Privé-testversie",
+  "testerEnded": "Deze test is afgelopen",
+  "testerBody": "Deze versie opent alleen op een apparaat dat Carl heeft goedgekeurd. Stuur hem dit nummer, dan stuurt hij je een code.",
+  "testerPaste": "Plak je code",
+  "testerWrong": "Die code is niet voor dit apparaat, of is verlopen.",
+  "testerOpen": "CollabRater openen"
 }

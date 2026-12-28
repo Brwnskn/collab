@@ -5,8 +5,8 @@ Testet är för vuxna som är 18 år eller äldre. Din kopia är privat, så ge 
 ## Installera testkopian
 1. På Android 7 eller nyare: Öppna filen du har fått. Om Android frågar, tillåt installation från den här källan. På Windows: Högerklicka på filen, välj att extrahera alla filer, öppna den nya mappen och kör collabrater.exe.
 2. Android eller Windows kan varna dig, eftersom en testkopia inte kommer från en butik. Fortsätt bara om filen kommer från Carl.
-3. Öppna appen. Den första sidan är på engelska eller tyska och visar ett nummer. Tryck på ”Copy” (kopiera) och skicka numret till Carl.
-4. Klistra in koden som han skickar tillbaka och tryck på ”Open CollabRater” (öppna). Koden fungerar bara på den enheten och slutar gälla en bestämd dag.
+3. Öppna appen. Den första sidan visar ett nummer. Tryck på ”Kopiera” och skicka numret till Carl.
+4. Klistra in koden som han skickar tillbaka och tryck på ”Öppna CollabRater”. Koden fungerar bara på den enheten och slutar gälla en bestämd dag.
 5. Tryck på ”Skapa konto”. Inga mejl skickas i testet. Den 6-siffriga koden visas på skärmen.
 6. Lägg till minst en nyckel, för en AI kan inte svara utan. Välj en under ”AI:er med gratisnyckel”, så visar appen hur du får nyckeln.
 ## Vad som är på riktigt och vad som är övning

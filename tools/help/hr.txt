@@ -5,8 +5,8 @@ Test je za odrasle od 18 godina naviše. Tvoja je kopija privatna, zato je ne da
 ## Instaliraj probnu kopiju
 1. Na Androidu 7 ili novijem otvori datoteku koju ti je Carl poslao. Ako Android pita, dopusti instalaciju iz ovog izvora. U sustavu Windows klikni datoteku desnom tipkom, odaberi izdvajanje svih datoteka, otvori novu mapu i pokreni collabrater.exe.
 2. Android ili Windows može te upozoriti jer probna kopija nije iz trgovine. Nastavi samo ako je datoteka od Carla.
-3. Otvori aplikaciju. Prva stranica je na engleskom ili njemačkom i pokazuje broj. Dodirni „Copy” (kopiraj) i pošalji broj Carlu.
-4. Zalijepi kod koji ti vrati i dodirni „Open CollabRater” (otvori). Kod radi samo na tom uređaju i prestaje vrijediti na određeni dan.
+3. Otvori aplikaciju. Prva stranica pokazuje broj. Dodirni „Kopiraj” i pošalji broj Carlu.
+4. Zalijepi kod koji ti vrati i dodirni „Otvori CollabRater”. Kod radi samo na tom uređaju i prestaje vrijediti na određeni dan.
 5. Dodirni „Izradi račun”. U testu se ne šalje e-pošta. 6-znamenkasti kod pojavi se na zaslonu.
 6. Dodaj barem jedan ključ jer AI bez njega ne može odgovoriti. Odaberi jednu pod „AI s besplatnim ključem” i aplikacija će ti pokazati kako doći do ključa.
 ## Što je stvarno, a što vježba

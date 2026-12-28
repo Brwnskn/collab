@@ -557,5 +557,11 @@
   "typeWhatISay": "Írd le, amit mondok",
   "savedIn": "Mentve ide: {place}",
   "pictureKey": "Kép készítéséhez saját ChatGPT- vagy Gemini-kulcs kell. A cég minden képért pénzt kér.",
-  "pictureVerify": "A(z) {ai} mögött álló cég ellenőrizni szeretné a fiókodat, mielőtt képeket készít. Ezt a weboldalán teheted meg, ahol a kulcsot kaptad."
+  "pictureVerify": "A(z) {ai} mögött álló cég ellenőrizni szeretné a fiókodat, mielőtt képeket készít. Ezt a weboldalán teheted meg, ahol a kulcsot kaptad.",
+  "testerTitle": "Privát tesztpéldány",
+  "testerEnded": "Ez a teszt véget ért",
+  "testerBody": "Ez a példány csak olyan eszközön nyílik meg, amelyet Carl jóváhagyott. Küldd el neki ezt a számot, és ő küld neked egy kódot.",
+  "testerPaste": "Illeszd be a kódodat",
+  "testerWrong": "Ez a kód nem ehhez az eszközhöz tartozik, vagy lejárt.",
+  "testerOpen": "CollabRater megnyitása"
 }

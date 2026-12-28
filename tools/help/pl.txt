@@ -5,8 +5,8 @@ Test jest dla dorosłych, od 18 lat. Twoja kopia jest prywatna, więc nie przeka
 ## Zainstaluj kopię testową
 1. Na Androidzie 7 lub nowszym otwórz otrzymany plik. Jeśli Android zapyta, zezwól na instalację z tego źródła. W systemie Windows kliknij plik prawym przyciskiem, wybierz wyodrębnienie wszystkich plików, otwórz nowy folder i uruchom collabrater.exe.
 2. Android lub Windows może cię ostrzec, bo kopia testowa nie pochodzi ze sklepu. Idź dalej tylko wtedy, gdy plik jest od Carla.
-3. Otwórz aplikację. Pierwsza strona jest po angielsku lub niemiecku i pokazuje numer. Dotknij „Copy” (kopiuj) i wyślij numer Carlowi.
-4. Wklej kod, który odeśle, i dotknij „Open CollabRater” (otwórz). Kod działa tylko na tym urządzeniu i wygasa w ustalonym dniu.
+3. Otwórz aplikację. Pierwsza strona pokazuje numer. Dotknij „Kopiuj” i wyślij numer Carlowi.
+4. Wklej kod, który odeśle, i dotknij „Otwórz CollabRater”. Kod działa tylko na tym urządzeniu i wygasa w ustalonym dniu.
 5. Dotknij „Utwórz konto”. W teście nie są wysyłane żadne e-maile. 6-cyfrowy kod pojawia się na ekranie.
 6. Dodaj co najmniej jeden klucz, bo bez niego AI nie może odpowiadać. Wybierz jedno w części „AI z darmowym kluczem”, a aplikacja pokaże, jak go zdobyć.
 ## Co jest prawdziwe, a co na próbę

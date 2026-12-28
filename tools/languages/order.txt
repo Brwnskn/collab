@@ -574,3 +574,9 @@ typeWhatISay
 savedIn
 pictureKey
 pictureVerify
+testerTitle
+testerEnded
+testerBody
+testerPaste
+testerWrong
+testerOpen

@@ -557,5 +557,11 @@
   "typeWhatISay": "Skriv, hvad jeg siger",
   "savedIn": "Gemt i {place}",
   "pictureKey": "For at lave et billede skal du bruge din egen nøgle til ChatGPT eller Gemini. Firmaet tager betaling for hvert billede.",
-  "pictureVerify": "Firmaet bag {ai} vil bekræfte din konto, før det laver billeder. Det gør du på den hjemmeside, hvor du fik nøglen."
+  "pictureVerify": "Firmaet bag {ai} vil bekræfte din konto, før det laver billeder. Det gør du på den hjemmeside, hvor du fik nøglen.",
+  "testerTitle": "Privat testkopi",
+  "testerEnded": "Denne test er slut",
+  "testerBody": "Denne kopi åbner kun på en enhed, som Carl har godkendt. Send ham dette nummer, så sender han dig en kode.",
+  "testerPaste": "Indsæt din kode",
+  "testerWrong": "Koden er ikke til denne enhed, eller den er udløbet.",
+  "testerOpen": "Åbn CollabRater"
 }

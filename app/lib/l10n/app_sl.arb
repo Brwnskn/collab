@@ -557,5 +557,11 @@
   "typeWhatISay": "Zapiši, kar povem",
   "savedIn": "Shranjeno v {place}",
   "pictureKey": "Za ustvarjanje slike potrebuješ svoj ključ za ChatGPT ali Gemini. Podjetje zaračuna vsako sliko.",
-  "pictureVerify": "Podjetje, ki stoji za {ai}, želi pred ustvarjanjem slik preveriti tvoj račun. To urediš na njihovi spletni strani, kjer dobiš ključ."
+  "pictureVerify": "Podjetje, ki stoji za {ai}, želi pred ustvarjanjem slik preveriti tvoj račun. To urediš na njihovi spletni strani, kjer dobiš ključ.",
+  "testerTitle": "Zasebna preizkusna kopija",
+  "testerEnded": "Ta preizkus se je končal",
+  "testerBody": "Ta kopija se odpre samo na napravi, ki jo je odobril Carl. Pošlji mu to številko in poslal ti bo kodo.",
+  "testerPaste": "Prilepi svojo kodo",
+  "testerWrong": "Ta koda ni za to napravo ali pa je potekla.",
+  "testerOpen": "Odpri CollabRater"
 }

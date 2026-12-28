@@ -502,3 +502,9 @@ typeWhatISay|Type what I say|Schreiben, was ich sage
 savedIn|Saved in {place}|Gespeichert in {place}
 pictureKey|To make a picture, you need your own ChatGPT or Gemini key. That company charges you for each picture.|Für ein Bild brauchst du einen eigenen Schlüssel für ChatGPT oder Gemini. Das Unternehmen berechnet dir jedes Bild.
 pictureVerify|{ai}’s company wants to verify your account before it makes pictures. You can do that on its website, where you got your key.|Das Unternehmen hinter {ai} möchte dein Konto prüfen, bevor es Bilder erstellt. Das geht auf seiner Website, wo du deinen Schlüssel bekommen hast.
+testerTitle|Private test copy|Private Testversion
+testerEnded|This test has ended|Dieser Test ist beendet
+testerBody|This copy only opens on a device that Carl has approved. Send him this number, and he’ll send you a code.|Diese Version öffnet sich nur auf einem Gerät, das Carl freigegeben hat. Schick ihm diese Nummer, dann bekommst du einen Code.
+testerPaste|Paste your code|Code einfügen
+testerWrong|That code isn’t for this device, or it has ended.|Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.
+testerOpen|Open CollabRater|CollabRater öffnen

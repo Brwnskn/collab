@@ -557,5 +557,11 @@
   "typeWhatISay": "話した言葉を入力",
   "savedIn": "{place} に保存しました",
   "pictureKey": "画像を作るには、自分のChatGPTかGeminiのキーが必要です。画像ごとにその会社から料金を請求されます。",
-  "pictureVerify": "{ai} の会社は、画像を作る前にアカウントの確認を求めています。キーを取得したサイトで確認できます。"
+  "pictureVerify": "{ai} の会社は、画像を作る前にアカウントの確認を求めています。キーを取得したサイトで確認できます。",
+  "testerTitle": "非公開のテスト版",
+  "testerEnded": "このテストは終了しました",
+  "testerBody": "このコピーは、Carlが承認した端末でのみ開きます。この番号をCarlに送ると、コードが届きます。",
+  "testerPaste": "コードを貼り付け",
+  "testerWrong": "このコードはこの端末用ではないか、期限が切れています。",
+  "testerOpen": "CollabRaterを開く"
 }

@@ -562,6 +562,12 @@
 574|{place} içine kaydedildi
 575|Resim oluşturmak için kendi ChatGPT veya Gemini anahtarın gerekir. O şirket her resim için ücret alır.
 576|{ai} hizmetinin şirketi, resim oluşturmadan önce hesabını doğrulamak istiyor. Bunu, anahtarını aldığın web sitesinde yapabilirsin.
+577|Özel test kopyası
+578|Bu test sona erdi
+579|Bu kopya yalnızca Carl’ın onayladığı bir cihazda açılır. Ona bu numarayı gönder, o da sana bir kod göndersin.
+580|Kodunu yapıştır
+581|Bu kod bu cihaz için değil veya süresi dolmuş.
+582|CollabRater’ı aç
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

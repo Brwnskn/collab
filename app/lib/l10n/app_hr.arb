@@ -557,5 +557,11 @@
   "typeWhatISay": "Zapiši što govorim",
   "savedIn": "Spremljeno u {place}",
   "pictureKey": "Za izradu slike treba ti vlastiti ključ za ChatGPT ili Gemini. Ta tvrtka naplaćuje svaku sliku.",
-  "pictureVerify": "Tvrtka koja stoji iza {ai} želi potvrditi tvoj račun prije izrade slika. To se radi na njezinoj stranici, ondje gdje se dobiva ključ."
+  "pictureVerify": "Tvrtka koja stoji iza {ai} želi potvrditi tvoj račun prije izrade slika. To se radi na njezinoj stranici, ondje gdje se dobiva ključ.",
+  "testerTitle": "Privatna probna kopija",
+  "testerEnded": "Ovaj je test završio",
+  "testerBody": "Ova se kopija otvara samo na uređaju koji je Carl odobrio. Pošalji mu ovaj broj i on će ti poslati kod.",
+  "testerPaste": "Zalijepi svoj kod",
+  "testerWrong": "Taj kod nije za ovaj uređaj ili je istekao.",
+  "testerOpen": "Otvori CollabRater"
 }

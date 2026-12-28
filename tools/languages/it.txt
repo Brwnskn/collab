@@ -570,6 +570,12 @@
 574|Salvato in {place}
 575|Per creare un’immagine ti serve la tua chiave ChatGPT o Gemini. Quell’azienda ti fa pagare ogni immagine.
 576|L’azienda di {ai} vuole verificare il tuo account prima di creare immagini. Puoi farlo sul suo sito, dove hai ottenuto la chiave.
+577|Copia di prova privata
+578|Questa prova è finita
+579|Questa copia si apre solo su un dispositivo approvato da Carl. Mandagli questo numero e ti invierà un codice.
+580|Incolla il tuo codice
+581|Quel codice non è per questo dispositivo oppure è scaduto.
+582|Apri CollabRater
 1001|Il tuo codice CollabRater
 1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
 1003|Accesso a CollabRater

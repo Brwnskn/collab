@@ -566,6 +566,12 @@
 574|Salvestatud: {place}
 575|Pildi loomiseks vajad oma ChatGPT või Gemini võtit. Ettevõte võtab iga pildi eest raha.
 576|{ai} ettevõte soovib enne piltide loomist sinu konto kinnitada. Seda saab teha tema veebilehel, kust võtme said.
+577|Privaatne proovikoopia
+578|See test on lõppenud
+579|See koopia avaneb ainult seadmes, mille Carl on heaks kiitnud. Saada talle see number ja ta saadab sulle koodi.
+580|Kleebi oma kood
+581|See kood ei ole selle seadme jaoks või on aegunud.
+582|Ava CollabRater
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

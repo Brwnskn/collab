@@ -984,5 +984,11 @@
         "type": "String"
       }
     }
-  }
+  },
+  "testerTitle": "Private test copy",
+  "testerEnded": "This test has ended",
+  "testerBody": "This copy only opens on a device that Carl has approved. Send him this number, and he’ll send you a code.",
+  "testerPaste": "Paste your code",
+  "testerWrong": "That code isn’t for this device, or it has ended.",
+  "testerOpen": "Open CollabRater"
 }

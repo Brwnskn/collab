@@ -557,5 +557,11 @@
   "typeWhatISay": "Užrašyti, ką sakau",
   "savedIn": "Išsaugota: {place}",
   "pictureKey": "Paveikslėliui sukurti reikia tavo paties „ChatGPT“ arba „Gemini“ rakto. Įmonė ima mokestį už kiekvieną paveikslėlį.",
-  "pictureVerify": "{ai} įmonė nori patvirtinti tavo paskyrą prieš kurdama paveikslėlius. Tai atliksi jos svetainėje, kur gavai raktą."
+  "pictureVerify": "{ai} įmonė nori patvirtinti tavo paskyrą prieš kurdama paveikslėlius. Tai atliksi jos svetainėje, kur gavai raktą.",
+  "testerTitle": "Privati bandomoji kopija",
+  "testerEnded": "Šis bandymas baigėsi",
+  "testerBody": "Ši kopija atsidaro tik įrenginyje, kurį patvirtino Carlas. Nusiųsk jam šį numerį, ir jis atsiųs tau kodą.",
+  "testerPaste": "Įklijuok savo kodą",
+  "testerWrong": "Šis kodas skirtas ne šiam įrenginiui arba jo galiojimas baigėsi.",
+  "testerOpen": "Atidaryti CollabRater"
 }

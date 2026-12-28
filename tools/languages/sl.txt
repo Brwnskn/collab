@@ -566,6 +566,12 @@
 574|Shranjeno v {place}
 575|Za ustvarjanje slike potrebuješ svoj ključ za ChatGPT ali Gemini. Podjetje zaračuna vsako sliko.
 576|Podjetje, ki stoji za {ai}, želi pred ustvarjanjem slik preveriti tvoj račun. To urediš na njihovi spletni strani, kjer dobiš ključ.
+577|Zasebna preizkusna kopija
+578|Ta preizkus se je končal
+579|Ta kopija se odpre samo na napravi, ki jo je odobril Carl. Pošlji mu to številko in poslal ti bo kodo.
+580|Prilepi svojo kodo
+581|Ta koda ni za to napravo ali pa je potekla.
+582|Odpri CollabRater
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

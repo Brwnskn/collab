@@ -566,6 +566,12 @@
 574|Mentve ide: {place}
 575|Kép készítéséhez saját ChatGPT- vagy Gemini-kulcs kell. A cég minden képért pénzt kér.
 576|A(z) {ai} mögött álló cég ellenőrizni szeretné a fiókodat, mielőtt képeket készít. Ezt a weboldalán teheted meg, ahol a kulcsot kaptad.
+577|Privát tesztpéldány
+578|Ez a teszt véget ért
+579|Ez a példány csak olyan eszközön nyílik meg, amelyet Carl jóváhagyott. Küldd el neki ezt a számot, és ő küld neked egy kódot.
+580|Illeszd be a kódodat
+581|Ez a kód nem ehhez az eszközhöz tartozik, vagy lejárt.
+582|CollabRater megnyitása
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

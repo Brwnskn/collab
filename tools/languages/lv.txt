@@ -566,6 +566,12 @@
 574|Saglabāts: {place}
 575|Lai izveidotu attēlu, tev vajag savu ChatGPT vai Gemini atslēgu. Uzņēmums prasa maksu par katru attēlu.
 576|{ai} uzņēmums vēlas pārbaudīt tavu kontu, pirms tas veido attēlus. To var izdarīt tā tīmekļa vietnē, kur ieguvi atslēgu.
+577|Privāta izmēģinājuma kopija
+578|Šis izmēģinājums ir beidzies
+579|Šī kopija atveras tikai ierīcē, ko Karls (Carl) ir apstiprinājis. Nosūti viņam šo numuru, un viņš atsūtīs tev kodu.
+580|Ielīmē savu kodu
+581|Šis kods nav šai ierīcei vai ir beidzies.
+582|Atvērt CollabRater
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

@@ -566,6 +566,12 @@
 574|Sparat i {place}
 575|För att skapa en bild behöver du en egen nyckel till ChatGPT eller Gemini. Företaget tar betalt för varje bild.
 576|Företaget bakom {ai} vill verifiera ditt konto innan det skapar bilder. Det gör du på webbplatsen där du fick nyckeln.
+577|Privat testkopia
+578|Det här testet är slut
+579|Den här kopian öppnas bara på en enhet som Carl har godkänt. Skicka det här numret till honom så skickar han en kod.
+580|Klistra in din kod
+581|Koden är inte för den här enheten, eller så har den gått ut.
+582|Öppna CollabRater
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

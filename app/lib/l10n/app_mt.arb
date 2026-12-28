@@ -557,5 +557,11 @@
   "typeWhatISay": "Ikteb dak li ngħid",
   "savedIn": "Miżmum fi {place}",
   "pictureKey": "Biex toħloq stampa għandek bżonn iċ-ċavetta tiegħek ta’ ChatGPT jew Gemini. Il-kumpanija titlob ħlas għal kull stampa.",
-  "pictureVerify": "Il-kumpanija ta’ {ai} trid tivverifika l-kont tiegħek qabel toħloq l-istampi. Tagħmel dan fuq is-sit tagħha, fejn ħadt iċ-ċavetta."
+  "pictureVerify": "Il-kumpanija ta’ {ai} trid tivverifika l-kont tiegħek qabel toħloq l-istampi. Tagħmel dan fuq is-sit tagħha, fejn ħadt iċ-ċavetta.",
+  "testerTitle": "Kopja privata tal-prova",
+  "testerEnded": "Din il-prova ntemmet",
+  "testerBody": "Din il-kopja tinfetaħ biss fuq apparat li approva Carl. Ibgħatlu dan in-numru, u jibgħatlek kodiċi.",
+  "testerPaste": "Waħħal il-kodiċi tiegħek",
+  "testerWrong": "Dak il-kodiċi mhux għal dan l-apparat, jew intemm.",
+  "testerOpen": "Iftaħ CollabRater"
 }

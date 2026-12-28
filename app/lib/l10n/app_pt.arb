@@ -557,5 +557,11 @@
   "typeWhatISay": "Escrever o que digo",
   "savedIn": "Guardado em {place}",
   "pictureKey": "Para criar uma imagem precisas da tua própria chave do ChatGPT ou do Gemini. Essa empresa cobra cada imagem.",
-  "pictureVerify": "A empresa de {ai} quer verificar a tua conta antes de criar imagens. Podes fazê-lo no site dela, onde obtiveste a chave."
+  "pictureVerify": "A empresa de {ai} quer verificar a tua conta antes de criar imagens. Podes fazê-lo no site dela, onde obtiveste a chave.",
+  "testerTitle": "Cópia de teste privada",
+  "testerEnded": "Este teste terminou",
+  "testerBody": "Esta cópia só abre num dispositivo que o Carl aprovou. Envia-lhe este número e ele manda-te um código.",
+  "testerPaste": "Cola o teu código",
+  "testerWrong": "Esse código não é para este dispositivo ou já terminou.",
+  "testerOpen": "Abrir o CollabRater"
 }

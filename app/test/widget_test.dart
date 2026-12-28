@@ -904,6 +904,17 @@ void main() {
       expect(picture, findsNothing, reason: 'gone as soon as the bar is full');
       expect(find.text(lock.number), findsOneWidget);
       expect(find.text('Create account'), findsNothing);
+      // The first page a tester sees is in the tester's own language, and fits a small phone.
+      for (final language in ['de', 'el', 'ar', 'ru', 'hi', 'zh_Hant']) {
+        world.session.setLanguage(language);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull, reason: language);
+        expect(find.text('Private test copy'), findsNothing, reason: language);
+        expect(find.text(lock.number), findsOneWidget, reason: language);
+      }
+      world.session.setLanguage('en');
+      await tester.pumpAndSettle();
+      expect(find.text('Private test copy'), findsOneWidget);
       await tester.runAsync(() => lock.enter(code));
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);

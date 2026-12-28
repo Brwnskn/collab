@@ -557,5 +557,11 @@
   "typeWhatISay": "Zapísať, čo hovorím",
   "savedIn": "Uložené do {place}",
   "pictureKey": "Na vytvorenie obrázka potrebuješ vlastný kľúč ChatGPT alebo Gemini. Táto firma účtuje každý obrázok.",
-  "pictureVerify": "Firma {ai} chce pred vytváraním obrázkov overiť tvoj účet. Urobíš to na jej webe, kde si kľúč získal(a)."
+  "pictureVerify": "Firma {ai} chce pred vytváraním obrázkov overiť tvoj účet. Urobíš to na jej webe, kde si kľúč získal(a).",
+  "testerTitle": "Súkromná testovacia kópia",
+  "testerEnded": "Tento test sa skončil",
+  "testerBody": "Táto kópia sa otvorí len na zariadení, ktoré Carl schválil. Pošli mu toto číslo a on ti pošle kód.",
+  "testerPaste": "Vlož svoj kód",
+  "testerWrong": "Tento kód nie je pre toto zariadenie alebo už vypršal.",
+  "testerOpen": "Otvoriť CollabRater"
 }

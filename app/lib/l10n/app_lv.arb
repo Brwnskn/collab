@@ -557,5 +557,11 @@
   "typeWhatISay": "Pierakstīt, ko saku",
   "savedIn": "Saglabāts: {place}",
   "pictureKey": "Lai izveidotu attēlu, tev vajag savu ChatGPT vai Gemini atslēgu. Uzņēmums prasa maksu par katru attēlu.",
-  "pictureVerify": "{ai} uzņēmums vēlas pārbaudīt tavu kontu, pirms tas veido attēlus. To var izdarīt tā tīmekļa vietnē, kur ieguvi atslēgu."
+  "pictureVerify": "{ai} uzņēmums vēlas pārbaudīt tavu kontu, pirms tas veido attēlus. To var izdarīt tā tīmekļa vietnē, kur ieguvi atslēgu.",
+  "testerTitle": "Privāta izmēģinājuma kopija",
+  "testerEnded": "Šis izmēģinājums ir beidzies",
+  "testerBody": "Šī kopija atveras tikai ierīcē, ko Karls (Carl) ir apstiprinājis. Nosūti viņam šo numuru, un viņš atsūtīs tev kodu.",
+  "testerPaste": "Ielīmē savu kodu",
+  "testerWrong": "Šis kods nav šai ierīcei vai ir beidzies.",
+  "testerOpen": "Atvērt CollabRater"
 }

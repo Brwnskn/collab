@@ -557,5 +557,11 @@
   "typeWhatISay": "Scrie ce spun",
   "savedIn": "Salvat în {place}",
   "pictureKey": "Ca să creezi o imagine, ai nevoie de propria cheie ChatGPT sau Gemini. Compania cere bani pentru fiecare imagine.",
-  "pictureVerify": "Compania din spatele {ai} vrea să-ți verifice contul înainte să creeze imagini. Faci asta pe site-ul ei, acolo unde ai obținut cheia."
+  "pictureVerify": "Compania din spatele {ai} vrea să-ți verifice contul înainte să creeze imagini. Faci asta pe site-ul ei, acolo unde ai obținut cheia.",
+  "testerTitle": "Copie de test privată",
+  "testerEnded": "Acest test s-a încheiat",
+  "testerBody": "Această copie se deschide numai pe un dispozitiv aprobat de Carl. Trimite-i acest număr și îți va trimite un cod.",
+  "testerPaste": "Lipește codul tău",
+  "testerWrong": "Codul nu este pentru acest dispozitiv sau a expirat.",
+  "testerOpen": "Deschide CollabRater"
 }

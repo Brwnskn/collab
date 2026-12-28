@@ -557,5 +557,11 @@
   "typeWhatISay": "Scríobh a ndeirim",
   "savedIn": "Sábháilte in {place}",
   "pictureKey": "Chun pictiúr a chruthú, teastaíonn d’eochair ChatGPT nó Gemini féin uait. Gearrann an comhlacht táille ar gach pictiúr.",
-  "pictureVerify": "Tá an comhlacht atá taobh thiar de {ai} ag iarraidh do chuntas a fhíorú sula gcruthaíonn sé pictiúir. Déanann tú é sin ar a shuíomh, san áit a bhfuair tú an eochair."
+  "pictureVerify": "Tá an comhlacht atá taobh thiar de {ai} ag iarraidh do chuntas a fhíorú sula gcruthaíonn sé pictiúir. Déanann tú é sin ar a shuíomh, san áit a bhfuair tú an eochair.",
+  "testerTitle": "Cóip phríobháideach thástála",
+  "testerEnded": "Tá an tástáil seo thart",
+  "testerBody": "Ní osclaíonn an chóip seo ach ar ghléas atá ceadaithe ag Carl. Seol an uimhir seo chuige, agus seolfaidh sé cód chugat.",
+  "testerPaste": "Greamaigh do chód",
+  "testerWrong": "Ní don ghléas seo an cód sin, nó tá sé as feidhm.",
+  "testerOpen": "Oscail CollabRater"
 }

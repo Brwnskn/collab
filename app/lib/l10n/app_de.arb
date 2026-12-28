@@ -557,5 +557,11 @@
   "typeWhatISay": "Schreiben, was ich sage",
   "savedIn": "Gespeichert in {place}",
   "pictureKey": "Für ein Bild brauchst du einen eigenen Schlüssel für ChatGPT oder Gemini. Das Unternehmen berechnet dir jedes Bild.",
-  "pictureVerify": "Das Unternehmen hinter {ai} möchte dein Konto prüfen, bevor es Bilder erstellt. Das geht auf seiner Website, wo du deinen Schlüssel bekommen hast."
+  "pictureVerify": "Das Unternehmen hinter {ai} möchte dein Konto prüfen, bevor es Bilder erstellt. Das geht auf seiner Website, wo du deinen Schlüssel bekommen hast.",
+  "testerTitle": "Private Testversion",
+  "testerEnded": "Dieser Test ist beendet",
+  "testerBody": "Diese Version öffnet sich nur auf einem Gerät, das Carl freigegeben hat. Schick ihm diese Nummer, dann bekommst du einen Code.",
+  "testerPaste": "Code einfügen",
+  "testerWrong": "Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.",
+  "testerOpen": "CollabRater öffnen"
 }

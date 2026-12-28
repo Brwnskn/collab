@@ -557,5 +557,11 @@
   "typeWhatISay": "Söylediklerimi yaz",
   "savedIn": "{place} içine kaydedildi",
   "pictureKey": "Resim oluşturmak için kendi ChatGPT veya Gemini anahtarın gerekir. O şirket her resim için ücret alır.",
-  "pictureVerify": "{ai} hizmetinin şirketi, resim oluşturmadan önce hesabını doğrulamak istiyor. Bunu, anahtarını aldığın web sitesinde yapabilirsin."
+  "pictureVerify": "{ai} hizmetinin şirketi, resim oluşturmadan önce hesabını doğrulamak istiyor. Bunu, anahtarını aldığın web sitesinde yapabilirsin.",
+  "testerTitle": "Özel test kopyası",
+  "testerEnded": "Bu test sona erdi",
+  "testerBody": "Bu kopya yalnızca Carl’ın onayladığı bir cihazda açılır. Ona bu numarayı gönder, o da sana bir kod göndersin.",
+  "testerPaste": "Kodunu yapıştır",
+  "testerWrong": "Bu kod bu cihaz için değil veya süresi dolmuş.",
+  "testerOpen": "CollabRater’ı aç"
 }

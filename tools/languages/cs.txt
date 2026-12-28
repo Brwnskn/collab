@@ -566,6 +566,12 @@
 574|Uloženo do {place}
 575|K vytvoření obrázku potřebuješ vlastní klíč ChatGPT nebo Gemini. Tato firma účtuje každý obrázek.
 576|Firma {ai} chce před vytvářením obrázků ověřit tvůj účet. Uděláš to na jejím webu, kde jsi klíč získal(a).
+577|Soukromá testovací kopie
+578|Tento test skončil
+579|Tato kopie se otevře jen na zařízení, které Carl schválil. Pošli mu toto číslo a on ti pošle kód.
+580|Vlož svůj kód
+581|Tento kód není pro toto zařízení, nebo už vypršel.
+582|Otevřít CollabRater
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

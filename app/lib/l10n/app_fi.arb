@@ -557,5 +557,11 @@
   "typeWhatISay": "Kirjoita puheeni",
   "savedIn": "Tallennettu: {place}",
   "pictureKey": "Kuvan luomiseen tarvitset oman ChatGPT- tai Gemini-avaimen. Yritys veloittaa jokaisesta kuvasta.",
-  "pictureVerify": "Yritys, jonka tekoäly {ai} on, haluaa vahvistaa tilisi ennen kuvien luomista. Se tehdään yrityksen verkkosivulla, josta avain hankitaan."
+  "pictureVerify": "Yritys, jonka tekoäly {ai} on, haluaa vahvistaa tilisi ennen kuvien luomista. Se tehdään yrityksen verkkosivulla, josta avain hankitaan.",
+  "testerTitle": "Yksityinen testiversio",
+  "testerEnded": "Tämä testi on päättynyt",
+  "testerBody": "Tämä versio avautuu vain laitteella, jonka Carl on hyväksynyt. Lähetä hänelle tämä numero, niin hän lähettää sinulle koodin.",
+  "testerPaste": "Liitä koodisi",
+  "testerWrong": "Koodi ei ole tälle laitteelle, tai se on vanhentunut.",
+  "testerOpen": "Avaa CollabRater"
 }

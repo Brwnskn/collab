@@ -5,8 +5,8 @@ A teszt 18 éves vagy idősebb felnőtteknek szól. A példányod privát, ezér
 ## A tesztpéldány telepítése
 1. Android 7 vagy újabb rendszeren nyisd meg a kapott fájlt. Ha az Android kérdezi, engedélyezd a telepítést ebből a forrásból. Windowson kattints a fájlra a jobb gombbal, válaszd az összes fájl kibontását, nyisd meg az új mappát, és indítsd el a collabrater.exe fájlt.
 2. Az Android vagy a Windows figyelmeztethet, mert a tesztpéldány nem áruházból származik. Csak akkor folytasd, ha a fájl Carltól jött.
-3. Nyisd meg az alkalmazást. Az első oldal angol vagy német nyelvű, és egy számot mutat. Koppints a „Copy” (másolás) gombra, és küldd el a számot Carlnak.
-4. Illeszd be a kódot, amelyet visszaküld, majd koppints az „Open CollabRater” (megnyitás) gombra. A kód csak azon az eszközön működik, és egy megadott napon lejár.
+3. Nyisd meg az alkalmazást. Az első oldal egy számot mutat. Koppints a „Másolás” gombra, és küldd el a számot Carlnak.
+4. Illeszd be a kódot, amelyet visszaküld, majd koppints a „CollabRater megnyitása” gombra. A kód csak azon az eszközön működik, és egy megadott napon lejár.
 5. Koppints erre: „Fiók létrehozása”. A tesztben nem megy ki e-mail. A 6 jegyű kód a képernyőn jelenik meg.
 6. Adj hozzá legalább egy kulcsot, mert enélkül egy MI sem tud válaszolni. Válassz egyet itt: „MI-k ingyenes kulccsal”, és az alkalmazás megmutatja, hogyan szerezd meg.
 ## Mi valódi, és mi gyakorlás
