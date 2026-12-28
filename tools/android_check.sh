@@ -11,7 +11,12 @@ flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=P
 # Old Android has no Documents folder, and says so with an error.
 pkill -f 'GradleDaemon|KotlinCompileDaemon' || true
 
-adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null || true' | grep -i "test plan.*pdf"
+# Android 10 and newer get the app's own folder. Older phones ask where to save.
+if [ "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" -ge 29 ]; then
+  adb shell 'ls -l /sdcard/Download/CollabRater/Documents' | grep -i "test plan.*pdf"
+else
+  adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null || true' | grep -i "test plan.*pdf"
+fi
 
 app=com.bsquared.collabrater.test
 adb install -r build/app/outputs/flutter-apk/app-release.apk

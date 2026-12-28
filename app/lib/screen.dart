@@ -1493,13 +1493,14 @@ class _MainScreenState extends State<MainScreen> {
         ]),
         ),
         const SizedBox(height: 6),
-        Wrap(spacing: 14, crossAxisAlignment: WrapCrossAlignment.center, children: [
+        // Close together, so the box, the team job and the speaker fit in one row on a phone.
+        Wrap(spacing: 6, crossAxisAlignment: WrapCrossAlignment.center, children: [
           // Messages go to everyone. Tapping an AI's window talks to that one alone.
           if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)),
           // Only there while a talk is going on, so it can always be ended.
           if (_talking) ActionChip(key: const Key('talkEnd'), avatar: const Icon(Icons.call_end, size: 18), label: Text(t.talkEnd), onPressed: _endTalk),
-          // On a small phone this is under the conversation controls.
-          if (MediaQuery.sizeOf(context).height >= 600) _leftBox(context, t),
+          // With the keyboard open or the phone sideways, this is under the conversation controls.
+          if (!tight) _leftBox(context, t),
           // On a short screen the team job is in the menu, so the chat keeps its room.
           if (_private == null && MediaQuery.sizeOf(context).height >= 700 && !tight)
             ActionChip(
@@ -1624,7 +1625,7 @@ class _MainScreenState extends State<MainScreen> {
   /// What is left, in one box: the messages on one line and the time on the next.
   Widget _leftBox(BuildContext context, T t) => Container(
         key: const Key('left'),
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
         decoration: BoxDecoration(border: Border.all(color: Theme.of(context).colorScheme.outlineVariant), borderRadius: BorderRadius.circular(8)),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
           Text(_left24(t), style: soft(context)),
