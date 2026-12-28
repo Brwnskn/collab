@@ -31,6 +31,7 @@ import 'package:collabrater/vault.dart';
 import 'package:collabrater/workspace.dart';
 import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -52,7 +53,7 @@ Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Va
   return w;
 }
 
-Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false}) async {
+Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false, bool talk = false}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
@@ -63,7 +64,7 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
     await world.store.write('practiceSignedIn', 'carl@example.com');
     await world.store.write('token', 'practice');
   }
-  await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()));
+  await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()..talkForTests = talk));
   await world.w.open();
   if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
@@ -1635,6 +1636,31 @@ void main() {
         expect(tester.widget<TextField>(find.byKey(const Key('emailWords'))).controller!.text, contains('starts on Saturday'));
         await tester.scrollUntilVisible(find.byKey(const Key('mail-outlook')), 100, scrollable: find.descendant(of: find.byKey(const Key('board')), matching: find.byType(Scrollable)).first);
         await tap(tester, find.byKey(const Key('closeTool')));
+        await close(tester, world);
+      });
+    }
+
+    for (final size in const [Size(320, 533), Size(360, 640), Size(411, 890)]) {
+      testWidgets('Talk sends what is heard and listens again, at ${size.width.toInt()} wide', (tester) async {
+        final heard = <String?>['Good morning', 'And tomorrow?', null];
+        const device = MethodChannel('collabrater/device');
+        final messenger = tester.binding.defaultBinaryMessenger;
+        messenger.setMockMethodCallHandler(device, (call) async => call.method == 'listen' ? heard.removeAt(0) : null);
+        addTearDown(() => messenger.setMockMethodCallHandler(device, null));
+        final world = await open(tester, size: size, signIn: true, talk: true);
+        world.w.settings.watchdog = false;
+        world.w.settings.voiceNoticeSeen = true;
+        expect(find.byKey(const Key('talk')).hitTestable(), findsOneWidget);
+        await tester.tap(find.byKey(const Key('talk')));
+        for (var i = 0; i < 1000 && (i < 3 || heard.isNotEmpty || world.w.busy); i++) {
+          await tester.pump(const Duration(milliseconds: 5));
+        }
+        await tester.pumpAndSettle();
+        final said = world.w.current!.messages;
+        expect([for (final m in said) if (m.who == 'user') m.text], ['Good morning', 'And tomorrow?']);
+        expect(said.where((m) => m.isAi), isNotEmpty);
+        expect(find.text('Talk'), findsOneWidget, reason: 'silence ends the talk');
+        expect(tester.takeException(), isNull);
         await close(tester, world);
       });
     }

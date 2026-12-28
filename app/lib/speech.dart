@@ -52,6 +52,10 @@ class Speech {
   /// Who is speaking right now: an AI's id, 'user' while the microphone listens, or null.
   final speaking = ValueNotifier<String?>(null);
   bool get works => _tts != null;
+
+  /// Android's own voice window says when the user has finished. The other systems don't yet.
+  bool get canTalk => talkForTests || (Platform.isAndroid && works);
+  bool talkForTests = false;
   List<String> get voiceNames => [for (final v in _voices) v['name']!];
 
   /// Android's own names look like "en-us-x-sfg-local", so there voices are numbered instead.

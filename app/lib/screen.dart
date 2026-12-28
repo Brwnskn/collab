@@ -257,6 +257,7 @@ class _MainScreenState extends State<MainScreen> {
 
   /// True while the user and the AIs talk back and forth.
   bool _talking = false;
+  int _talks = 0;
 
   void _endTalk() {
     if (!_talking) return;
@@ -276,12 +277,14 @@ class _MainScreenState extends State<MainScreen> {
     final language = Localizations.localeOf(context).toLanguageTag();
     final chat = w.current!;
     final alone = _private;
-    await speech.stop();
+    // A talk that was ended may still be finishing. Only the newest one goes on.
+    final mine = ++_talks;
     setState(() => _talking = true);
+    await speech.stop();
     try {
       await converse<Message>(
         // Help comes first in a crisis, and a voice never talks over it.
-        going: () => mounted && _talking && w.current == chat && _private == alone && !chat.crisis,
+        going: () => mounted && _talking && mine == _talks && w.current == chat && _private == alone && !chat.crisis,
         listen: () async {
           speech.speaking.value = 'user';
           try {
@@ -302,7 +305,7 @@ class _MainScreenState extends State<MainScreen> {
     } on PlatformException {
       if (mounted) tell(context, t.useKeyboardMic);
     } finally {
-      if (mounted) setState(() => _talking = false);
+      if (mounted && mine == _talks) setState(() => _talking = false);
     }
   }
 
@@ -1391,8 +1394,8 @@ class _MainScreenState extends State<MainScreen> {
             ],
             onChanged: (v) => setState(() => _to = v),
           ),
-          // Android's own voice window says when the user has finished. The other systems don't yet.
-          if (Platform.isAndroid && speech.works && !tight)
+          // A short screen keeps its room for the chat, but a talk can always be ended.
+          if (speech.canTalk && (!tight || _talking))
             ActionChip(
               key: const Key('talk'),
               avatar: Icon(_talking ? Icons.call_end : Icons.record_voice_over_outlined, size: 18),
