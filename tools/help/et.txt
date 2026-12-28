@@ -1,0 +1,413 @@
+# Alustamine
+## Paigalda CollabRater
+1. Ava oma seadme rakendustepood ja otsi sõna CollabRater, kokku kirjutatuna.
+2. Vali Installi ja oota, kuni see lõpeb.
+3. Ava CollabRater. Laadimise ajal näed avalehte, seejärel saad sisse logida.
+CollabRater töötab Windowsis ning Androidi versioonis 7 või uuemas.
+## Paigalda privaatne proovikoopia Androidi seadmesse
+1. Ava fail, mis sulle saadeti.
+2. Kui Android küsib, luba paigaldamine sellest allikast. Android võib sind ka hoiatada, sest proovikoopia ei tule poest.
+3. Ava rakendus. See näitab numbrit, mis kuulub sinu telefonile. Saada see number inimesele, kellelt koopia said.
+4. Kleebi kood, mille ta sulle tagasi saadab, ja ava CollabRater.
+Kood töötab ainult ühes telefonis ja aegub kindlal päeval.
+## Loo oma konto
+1. Vali Loo konto.
+2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Jätka. Sinu sünnikuupäeva ei salvestata.
+3. Loe turvateade läbi ja nõustu sellega.
+4. Sisesta oma e-posti aadress. Saadame sulle 6-kohalise koodi.
+5. Sisesta kood. See kehtib 10 minutit.
+6. Loe läbi kasutustingimused ja privaatsusteade, märgi ruut ja puuduta Nõustu ja jätka. Kui soovid neid hiljem uuesti lugeda, ava Seaded ja otsi üles Turvalisus.
+Meelde pole vaja jätta ühtegi parooli. Kiiretel päevadel võivad uued kasutajad oodata oma järjekorda. Kui sinu kord kätte jõuab, saadame sulle e-kirja.
+## Logi sisse teises seadmes
+Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadress. Sinu pakett tuleb kaasa. Sinu vestlused ja dokumendid ei tule, sest need jäävad seadmesse, kus need loodi. Nende üleviimiseks kasuta vanas seadmes nuppu Varunda ja uues nuppu Taasta.
+## Sinu esimene vestlus
+1. Vali loendist kuni kolm TI-d või jäta alles need kolm, mis on juba valitud.
+2. Kirjuta sõnumiväljale, mida soovid.
+3. Puuduta Saada.
+Juhtiv TI vastab rühma eest. Toetav TI võtab sõna, kui tal on midagi lisada või kui ta ei nõustu.
+
+# Ümarlaud
+## Mis on Ümarlaud
+Ümarlaud oled sina ja kuni kolm TI-d ühes vestluses. Sina oled võõrustaja, nii et sul on alati koht ja sina otsustad, kes veel laua taga istub.
+Ava vasakul olev menüü, et näha, kes on laua taga. Puuduta Ümarlaud, et loendit avada või sulgeda. Selle kõrval olev arv näitab, mitu kolmest TI kohast on võetud.
+## Väikesed ekraanid
+Väikeses telefonis või külili hoitud telefonis on korraga näha üks vaade. Kui avad ühe, sulgub eelmine.
+1. Puuduta üleval olevaid tegelasi, et avada Ümarlaud. See näitab iga TI-d ja seda, mida ta teeb.
+2. Puuduta TI kasti, et avada vestlus temaga.
+3. Puuduta X-i või telefoni nuppu Tagasi, et naasta vestlusse.
+Vaate sulgumisel ei peatu midagi. TI-d töötavad edasi ja sinu kirjutatud sõnad jäävad sõnumiväljale. Ruumi on rohkem, kui hoiad telefoni püsti.
+## Kellel on milline värv
+Igal TI-l on oma värv. Tema kasti ja sõnumite taust on seda värvi ning alati on näha ka tema nimi. Tumedatel värvidel muutub tekst valgeks. Sinu enda kast ja sõnumid on valged musta tekstiga.
+Üleval olevatel väikestel nägudel on samad värvid. Need on joonistatud, mitte päris inimesed. Puuduta nägu, et avada vestlus selle TI-ga.
+TI värvi muutmiseks ava menüü, puuduta TI nime Ümarlaua all, puuduta Värv ja vali üks 160-st. Kõigi vestlusrobotite värvide nägemiseks ava menüü, puuduta Veel ja seejärel Vestlusrobotite värvid. Sõnumid, mille ta on juba kirjutanud, säilitavad oma endise värvi.
+## Lisa või eemalda TI
+Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises kaheksa.
+## Neli nuppu TI nime all
+Ava menüü ja puuduta Ümarlaua all TI nime. Avaneb neli nuppu. Näed neid ka siis, kui avad TI kasti.
+Juhised: ütle TI-le, mis on tema ülesanne selles vestluses.
+Lisa: loo bot, mis töötab selle TI taga.
+Kustuta: eemalda bot. Tema valmis töö jääb alles.
+Privaatne: räägi ainult selle TI-ga.
+Nende all on TI botid ning Tee juhtivaks, Asenda ja Värv.
+## Mis juhtub, kui asendad TI?
+Ava menüü, puuduta TI nime, puuduta Asenda ja vali teine TI. Uus võtab üle koha, ülesande ja juhtimise. Sa ei pea otsast alustama. Vestlus näitab, kes lahkus ja kes tuli, ning kõik, mida vana TI kirjutas, jääb oma kohale ja oma värvi.
+Uus TI saab senise rühmavestluse nii suures ulatuses, kui ta suudab vastu võtta. Kui vestlus on liiga pikk, ütleb üks rida sulle, et ta sai ainult viimase osa. Kogu vestlus jääb alati sinu seadmesse. Uus TI saab teada varem lisatud failide nimed, kuid mitte nende sisu. Faili saatmiseks puuduta plussnuppu ja seejärel Allikad. Tasulise TI puhul võib senise vestluse saatmine sinu kulu suurendada.
+
+# Sinu TI-meeskond
+## Tasuta võtmega TI-d
+Iga TI vajab võtit ja mõni ettevõte annab selle tasuta. Ameerika Ühendriikides saad tasuta võtmed TI-dele Gemini, GPT-OSS 20B ja Mistral Small. Euroopas, Ühendkuningriigis ja Šveitsis on need GPT-OSS 20B ja Mistral Small. Kagu-Aasias on olemas ka SEA-LION.
+Tasuta võtmetel on piirangud, mille määrab ettevõte. Kui üks saab otsa, oota või kasuta teist TI-d.
+Google ja Mistral võivad kasutada seda, mida tasuta võtmega kirjutad, oma TI-de täiustamiseks. Ära saada neile midagi privaatset.
+## Tasulised TI-d
+ChatGPT, Claude ja Perplexity võtavad sinult raha selle eest, mida oma võtmega kasutad. Euroopas, Ühendkuningriigis ja Šveitsis teeb seda ka Gemini. Maksad otse sellele ettevõttele. CollabRater ei lisa sellele arvele midagi.
+## Vali oma TI-d
+Ava menüü, puuduta Veel ja seejärel TI-d. Või puuduta Ümarlaua all Vali oma TI-d. Märgi kuni kolm, tasuta ja tasulisi mis tahes kombinatsioonis. Ühe vahetamiseks eemalda kõigepealt tema märge ja märgi siis teine.
+## Vali juhtiv TI
+Juhtiv TI vastab rühma eest, nii et saad kolme vastuse asemel ühe selge. Puuduta ükskõik millise TI kõrval Tee juhtivaks, et teda vahetada. Ei tea, millist valida? Vali kohas Soovita juhtivat TI-d selleks ülesande liik ja CollabRater valib sellise, kes on selles hea.
+## Anna igale TI-le ülesanne
+Ava menüü, puuduta Ümarlaua all TI nime ja seejärel Juhised. Kirjuta sinna lühike ülesanne, näiteks „kontrolli arve” või „kirjuta algajatele”. See ei ole kohustuslik ja saad seda igal ajal muuta.
+## Lase TI-del asja arutada
+Lisaringid TI-de vahel määravad, kui kaua TI-d arutavad, enne kui saad vastuse. Kui valid 0, vastab juhtiv TI kohe. Kui valid 1, 2 või 3, vahetavad nad enne mõtteid. Rohkem ringe võtab kauem aega, kasutab rohkem sõnumeid ja maksab oma võtmega rohkem.
+
+# Sinu enda võtmed
+## Mis on võti
+CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.
+## Lisa võti
+1. Ava Seaded ja seejärel Võtmed.
+2. Otsi üles soovitud TI ja puuduta nuppu, mis avab tema võtmete lehe.
+3. Logi seal sisse, loo uus võti ja kopeeri see.
+4. Tule tagasi, kleebi võti ja puuduta Proovi ja salvesta.
+CollabRater proovib võtme läbi, enne kui selle salvestab.
+## Kust iga võtme saab
+Gemini: aistudio.google.com/apikey. Tasuta väljaspool Euroopat, Ühendkuningriiki ja Šveitsi.
+GPT-OSS 20B: console.groq.com/keys. Tasuta. Ettevõte on Groq.
+Mistral Small: console.mistral.ai/api-keys. Tasuta, kuid küsib sinu telefoninumbrit.
+SEA-LION: playground.sea-lion.ai. Tasuta, sisselogimine Google'iga.
+ChatGPT: platform.openai.com/api-keys. Maksad OpenAI-le.
+Claude: platform.claude.com/settings/keys. Maksad Anthropicule.
+Perplexity: www.perplexity.ai/account/api/keys. Maksad Perplexityle.
+## Kasuta oma Claude'i paketi krediiti
+Claude Maxi, Ultra ja Teami paketid sisaldavad krediiti, mida saad siin kasutada: Maxis 100 dollarit kuus, Ultras 200 ja Teamis kuni 500 kõigi peale kokku. Claude Free ja Pro seda ei sisalda. Uus tellija ootab 7 päeva.
+1. Ava veebibrauseris claude.ai, seejärel Settings ja Billing. Teami paketis avab omanik Organization settings ja seejärel Billing.
+2. Vali jaotises API credits Link organization. Vali oma Claude Console'i organisatsioon või loo see. Hiljem saab seda muuta ainult Claude'i klienditugi.
+3. Ava platform.claude.com/settings/keys ja loo võti samas organisatsioonis.
+4. Ava CollabRateris Seaded ja seejärel Võtmed. Kleebi võti Claude'i alla ja puuduta Proovi ja salvesta.
+Jäta automaatne laadimine (auto-reload) Claude'i arvelduslehel välja lülitatuks. Siis töö peatub, kui krediit otsa saab, ja sinult ei võeta raha. Järgmisena kasutatakse krediiti, mille oled ise ostnud. Kasutamata osa edasi ei kandu.
+## Kasuta oma Google AI paketi krediiti
+Google AI Pro sisaldab Gemini krediiti 10 dollarit kuus ja Ultra 40 või 100 dollarit. Siin töötab see tasulise Gemini võtmega.
+1. Ava aistudio.google.com selle isikliku Google'i kontoga, mis paketi eest maksab.
+2. Järgi krediidi kättesaamise juhiseid. Tavaliselt küsib Google 5-dollarilist ettemaksu.
+3. Loo seal tasuline võti ja määra kuine kulupiir.
+4. Ava CollabRateris Seaded ja seejärel Võtmed. Kleebi võti Gemini alla ja puuduta Proovi ja salvesta.
+Kui krediit otsa saab, kasutab Google järgmisena sinu ettemaksu.
+## Kuluta oma võtmega vähem
+Kasuta väikeste ülesannete jaoks tasuta TI-sid ja hoia tasuline TI raskema osa jaoks, näiteks rühma juhtimiseks. Lühikesed vestlused maksavad vähem kui pikad, sest varasemad sõnumid saadetakse iga kord uuesti.
+## Kes vastutab sinu võtmete eest
+Sina. CollabRater ei anna võtmeid ega vastuta nende eest, nende kasutamise eest ega selle eest, mis need maksavad. Järgi võtme andnud ettevõtte reegleid ja ära kunagi jaga võtit.
+## Hoia oma võtmed turvaliselt
+Sinu võtmed jäävad sellesse seadmesse lukustatuks ega jõua kunagi CollabRaterini. Lisakaitseks puuduta Lukusta minu võtmed parooliga. Siis sisestad selle üks kord iga kord, kui rakenduse avad. Kadunud parooli ei saa taastada, kuid saad oma võtmed uuesti lisada. Ära kunagi jaga võtit kellegagi.
+## Jälgi, kui palju kulutad
+CollabRater ei jälgi, kui palju TI-ettevõtted sinult võtavad, sest nende hinnad võivad igal ajal muutuda. Vaata oma arvet iga ettevõtte veebilehel. Enamik neist lubab seal kulupiiri määrata. Tee seda enne, kui tasulist võtit kasutad.
+
+# Vestlemine
+## Saada sõnum
+Kirjuta sõnumiväljale ja puuduta Saada. Arvutis saadab Enter sõnumi ja Shift+Enter alustab uut rida. Kui TI-d töötavad, on nupu Saada asemel Peata.
+## Küsi ainult ühelt TI-lt
+Sinu sõnumid lähevad igale laua taga olevale TI-le. Et küsida ainult ühelt, puuduta tema kasti vestluse kohal. Siis vastab ainult see TI. Puuduta kasti uuesti, et pöörduda taas kõigi poole. See ei ole privaatne: teised TI-d saavad ikka lugeda, mida sa sinna kirjutad. Et rääkida ainult ühe TI-ga, kasuta nuppu Privaatne.
+## Lisa fail
+Puuduta sõnumivälja kõrval plussnuppu. Vali Kaamera, Fotod, Video või Failid. Fail võib olla kuni 10 MB ja video kuni 14 MB. Samas menüüs olev Allikad näitab kõiki sellesse vestlusse lisatud faile, nii et saad neid uuesti kasutada. CollabRater loeb teksti, koodi, Wordi, Exceli ja PDF-i faile ning pilte. Tasuta TI-d loevad teksti, koodi, Wordi ja Excelit. Piltide jaoks on vaja tasulist TI-d sinu enda võtmega ja sama kehtib PDF-ide kohta. Perplexity loeb pilte, kuid mitte PDF-e.
+## Lisa video
+1. Puuduta sõnumivälja kõrval plussnuppu ja vali Video.
+2. Vali video oma seadmest. See võib olla kuni 14 MB. Kui sinu video on suurem, lõika seda enne videoredaktoris.
+3. Kirjuta, mida soovid selle kohta teada, ja puuduta Saada.
+Videot saab vaadata ainult Gemini sinu enda võtmega. Iga teine TI ütleb sulle, et ta ei saa faili lugeda. Video läheb otse sinu seadmest TI-ettevõttele, mitte kunagi meie kaudu.
+## Räägi kirjutamise asemel
+Puuduta mikrofoni. Kui see küsib, vali Kirjuta üles, mida räägin. Seejärel räägi. Sinu sõnad ilmuvad sõnumiväljale ja midagi ei saadeta enne, kui puudutad Saada. Sinu seade muudab hääle tekstiks ja võib selleks kasutada Microsofti, Google'it või seadme tootjat. CollabRater ei salvesta sind kunagi.
+## Kuula vastuseid
+Puuduta vastuse all Kuula või puuduta Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
+## Otsi veebist
+Puuduta Ühise plaani kõrval liuguritega nuppu ja lülita sisse Veebiotsing. See töötab TI-dega, mida kasutad oma võtmega, ja võib maksta lisaks. Allikad on loetletud vastuse all ja saad igaühe puudutusega avada.
+## Saa üks ühendatud vastus
+Kui vastanud on rohkem kui üks TI, puuduta Ühenda üheks vastuseks. Saad ühe vastuse, mis on koostatud neist kõigist.
+## Kontrolli väiteid
+Puuduta Kontrolli väiteid, et vastustest otsitaks kahtlasi andmeid. Valvur teeb seda ise, kuni ta on sisse lülitatud. Tema märgistused on hoiatused, mitte tõendid, ja iga kontroll kasutab lisasõnumeid. Kontrolli kõik oluline ise üle.
+## Ajutised vestlused
+Puuduta Ajutine vestlus, kui sa ei soovi midagi alles hoida. Seda ei salvestata ja see kaob, kui rakenduse sulged.
+## Otsi, nimeta ümber ja kustuta vestlusi
+Sinu vestlused on vasakul menüüs. Vestluse leidmiseks kirjuta väljale Otsi vestlustest. Puuduta vestluse kõrval kolme punkti, et see ümber nimetada, projekti viia, salvestada või kustutada. Kustutamist ei saa tagasi võtta.
+## Salvesta vestlus Wordi või PDF-ina
+Puuduta vestluse kõrval kolme punkti ja seejärel Salvesta Wordina või Salvesta PDF-ina.
+## Kuhu lähevad allalaaditud failid
+Allalaaditud failid lähevad kausta nimega CollabRater sinu seadme allalaadimiste kaustas. Rakendus loob kaustad ise:
+Pictures sisaldab kausta Created TI tehtud piltide ja kausta Added sinu enda piltide jaoks. Documents sisaldab Wordi, PDF-i ja tekstifaile. Audio, Video ja Backups sisaldavad ülejäänut.
+Midagi ei asendata. Kui nimi on juba kasutusel, saab uus fail numbri. Teade ütleb sulle, millisesse kausta see läks. Telefonid, milles on Android 9 või vanem, küsivad selle asemel, kuhu salvestada.
+## Plussnupu tööriistad
+Puuduta sõnumivälja kõrval plussnuppu. Failide all leiad need tööriistad:
+Loo pilt: kirjelda seda ja puuduta Saada. Vajad oma võtit ChatGPT või Gemini jaoks ja see ettevõte võtab iga pildi eest raha. OpenAI võib enne paluda sul oma konto kinnitada.
+Veebiotsing: lülita see selle vestluse jaoks sisse või välja. See töötab TI-dega, mida kasutad oma võtmega, ja võib maksta lisaks.
+Süvauuring: pikem vastus koos allikatega. See kasutab veebiotsingut TI-dega, mida kasutad oma võtmega.
+Mõtle kauem: raskete küsimuste jaoks. Vastus võtab kauem aega.
+Õpi samm-sammult: õpetab sind järk-järgult, selle asemel et anda valmis vastus.
+Tekstiredaktor: avab kirjutamise lehe.
+Kirjutamisstiil: tavaline, lühike, pikk, ametlik, sõbralik või lihtsad sõnad.
+Loo pilt, Süvauuring, Mõtle kauem ja Õpi samm-sammult kehtivad ühe sõnumi kohta. Silt sõnumivälja kohal näitab, mis on sisse lülitatud. Väljalülitamiseks puuduta selle X-i.
+
+# Ühine plaan
+## Mis on ühine plaan
+Igal vestlusel on üks ühine plaan, nii et sulle ei jää kätte kolm erinevat. TI-d pakuvad muudatusi. Midagi ei lähe plaani enne, kui sa selle kinnitad.
+## Kinnita või lükka tagasi
+Ettepanek ilmub vastuse alla kahe nupuga, Kinnita ja Lükka tagasi. Punane arv nupul Ühine plaan näitab, mitu ettepanekut sind ootab.
+## Muuda plaani ise
+Ava Ühine plaan. Rea muutmiseks puuduta pliiatsit, eemaldamiseks prügikasti või oma rea kirjutamiseks Lisa plaani. Kui plaan on valmis, kopeeri see või salvesta Wordi või PDF-ina.
+
+# Tekstiredaktor
+## Kirjuta dokument
+Ava menüü, puuduta Tööriistad ja seejärel Tekstiredaktor. See avaneb tahvlil. Ärapanemiseks puuduta X-i. Dokumendi ümbernimetamiseks puuduta üleval olevat nime. Sinu töö salvestub kirjutamise ajal ise. Kirjutada saad ka ilma internetita.
+## Muuda välimust
+Ülemisel ribal saad muuta kirjatüüpi, suurust, paksu, kaldkirja, allajoonimist, pealkirju ja loendeid. Libista riba külgsuunas, et seda tervikuna näha. Kirjatüübid on Arial, Calibri, Georgia, Times New Roman, Verdana ja Courier New. Sinu tavaline kirjatüüp on Seadetes jaotises Redaktor.
+## Paranda minu teksti
+Puuduta Paranda minu teksti. Telefonis on see üleval olev võlukepp. CollabRater pakub muudatusi ja põhjendab igaüht. Puuduta Võta vastu, Eira või Mina kirjutan nii. Viimane nupp õpetab redaktorit sinu enda sõnu rahule jätma. Selleks on vaja TI-d. Ülejäänud redaktor töötab ilma selleta.
+## Tekst, mis võib tunduda masina kirjutatud
+Redaktor võib märgistada teksti, mis võib tunduda masina kirjutatud. Sellised kontrollid eksivad sageli, nii et võta neid ainult vihjena. Saad selle Seadetes välja lülitada.
+## Liiguta teksti vestluse ja redaktori vahel
+Puuduta ükskõik millise vastuse all Redaktorisse. Vastusest saab omaette dokument jaotises Valmis tööd ja see avaneb seal. Redaktoris ava kolme punkti menüü ja puuduta Saada vestlusse.
+## Salvesta, ekspordi ja kustuta
+Sinu dokumendid jäävad rakendusse. Jagatava või prinditava koopia saamiseks ava kolme punkti menüü ja puuduta Salvesta Wordina või Salvesta PDF-ina. Uus dokument ja Kustuta on samas menüüs.
+
+# Bottide meeskonnad
+## Mis on meeskond
+Ümarlaua TI võib juhtida oma botte. Sina räägid juhiga ja tema botid töötavad tema taga. Üks võti käitab juhti ja kõiki tema botte, nii et sa ei vaja igaühe jaoks kontot.
+Botid luuakse CollabRateris. Bot on nimi, ülesanne ja TI, mis teda käitab. Sinu loodud botid on kasutatavad igas vestluses.
+## Koosta meeskond samm-sammult
+Selles näites on ChatGPT, Claude ja Gemini. Iga võtmega TI töötab samamoodi.
+1. Lisa võti iga TI jaoks ja pane siis kõik kolm Ümarlaua taha.
+2. Ava menüü ja puuduta ChatGPT. Puuduta Juhised ja kirjuta: Sina juhid põhitööd. Kontrolli iga boti tööd.
+3. Puuduta Lisa. Anna botile nimi ja ülesanne. Vali, milline TI teda käitab. Mitu sellist loob neid korraga kuni 20.
+4. CollabRater proovib võtme läbi ja ütleb sulle, kas see saab botte käitada. Puuduta Lisa bot.
+5. Tee sama Claude'i all. Tema juhised võiksid olla: Vaata töö üle ja otsi probleeme.
+6. Anna Geminile juhised: Kontrolli, mis teistel märkamata jäi. Ta ei vaja botte.
+Alusta kahe botiga juhi kohta. Lisa neid juurde, kui see hästi toimib.
+## Anna meeskonnale ülesanne
+1. Puuduta sõnumivälja all Meeskonnaülesanne. Väikeses telefonis on see menüüs Ümarlaua all.
+2. Koordinaator küsib: Mida me loome? Kirjuta oma vastus ja saada see.
+3. Ta küsib: Mida soovid saavutada? Vasta ka sellele. Ühtegi ülesannet ei jagata enne, kui oled mõlemale vastanud.
+4. Näed loendit, kes mida teeks ja kelle võtmega see töötab. Ülesande eemaldad selle X-iga.
+5. Puuduta Käivita meeskond. Enne seda ei alga midagi.
+Koordinaator on TI, mis jagab töö laiali. Piisab tasuta TI-st. Vali ta liuguritega nupust Ühise plaani kõrval.
+## Kui meeskond töötab
+Saad TI-dega edasi rääkida. Väike täpp ja sõna iga boti kõrval näitavad, kas ta ootab, töötab, on valmis, on peatatud või ei saanud hakkama. Puuduta botti, et tema tööd lugeda.
+Juht kontrollib iga boti tööd ja saadab nõrga töö tagasi. Sina valid, mitu korda, liuguritega nupust Ühise plaani kõrval.
+Hoia rakendus avatuna. Telefon võib taustal oleva rakenduse peatada. Kui see juhtub, ava CollabRater uuesti ja puuduta Jätka tööd.
+## Peata meeskond
+Puuduta sõnumivälja kõrval ruudukujulist nuppu. See peatab TI-d ja kõik botid. Valmis töö jääb alles. Jätkamiseks puuduta Jätka tööd, lõpetamiseks Loobu.
+## Mida teeb filter
+Kaks TI-d võivad olla ühel meelel milleski, mis ei ole tõsi. Filter on sinu laua viimane TI, mis ei ole juhtiv. Ta ei lahenda viike. Ta otsib väiteid, mis on valed, välja mõeldud või põhjendamata, ja juhtiv TI parandab need enne, kui töö edasi läheb.
+Laua taga peab olema vähemalt kaks TI-d. Midagi võib siiski märkamata jääda, nii et kontrolli olulist ise.
+## Kes maksab bottide eest
+Sina, oma võtmetega. Maksad otse TI-ettevõttele ning CollabRater ei lisa sellele arvele kunagi midagi, ei jälgi seda ega näe seda. Bot ei tööta kunagi ilma sinu võtmeta.
+Rohkem botte kulutab rohkem. Enne meeskonna käivitamist määra iga TI-ettevõtte veebilehel kulupiir. Kui lisad boti tasulise võtmega, viib nupp sind sinna.
+Et kulutada vähem, vali juhiks tugev TI ja anna bottidele tasuta võti või odav mudel. Tasuta võtmega botid jagavad selle piirangut, nii et nad võivad pidada ootama.
+## Kasuta tasuta TI-sid oma arvutis
+Ollama on tasuta programm, mis käitab TI-sid sinu enda arvutis. Keegi ei võta nende eest raha ja see, mida kirjutad, jääb sinu koju.
+1. Paigalda Ollama oma arvutisse aadressilt ollama.com. Arvuti vajab umbes 16 GB mälu.
+2. Laadi Ollamas alla TI, näiteks gpt-oss:20b.
+3. Luba Ollama seadetes juurdepääs oma võrgust.
+4. Ava CollabRateris Seaded, seejärel Võtmed, ja otsi üles Ollama. Sisesta oma arvuti aadress, näiteks 192.168.1.20, ja puuduta Proovi ja salvesta.
+Telefon ja arvuti peavad olema samas Wi-Fi-võrgus. Seal töötavad botid ükshaaval, nii et nad on aeglasemad.
+
+# Privaatsed vestlused
+## Räägi ainult ühe TI-ga
+Ava menüü, puuduta TI nime ja seejärel Privaatne. Avaekraan sulgub ja avaneb ekraan ainult teie kahe jaoks, TI nimi tema värvis üleval. Tagasi saad, kui puudutad Sulge privaatne vestlus.
+Teised TI-d ei saa kunagi teada, mida seal räägitakse. TI, kellega räägid, tunneb rühmavestlust seni, kuni ta laua taga istub. Turvakontrolli teeb sama TI.
+See, mida kirjutasid rühma sõnumiväljale, ootab sind seal.
+## Jaga privaatset sõnumit
+Puuduta sõnumi all Jaga lauaga. CollabRater küsib enne sinult. Rühmale läheb ainult see üks sõnum.
+## Anna ühele botile ülesanne
+Privaatsel ekraanil näed selle TI botte. Puuduta boti kõrval kirjutusalust, kirjuta ülesanne ja saada see. Tulemus tuleb tagasi privaatsele ekraanile.
+## Kui TI laua tagant lahkub
+Sinu privaatne vestlus jääb alles. Ava menüü ja leiad selle Ümarlaua alt.
+
+# Valmis tööd ja tööriistad
+## Leia, muuda ja laadi alla valmis töid
+Puuduta Ühise plaani kõrval karbiga nuppu või menüüs Valmis tööd. Seal on loetletud sinu meeskondade lõpetatud tööd ja redaktoris avatud vastused, uuemad eespool.
+Avamiseks puuduta tööd. Saad seda kohe muuta ja see salvestub ise. Allalaadimiseks puuduta selle kõrval noolt ja vali Word, PDF või tekst. Selleks pole vaja ühtegi TI-d.
+## Aknad, mis sulguvad ise
+Kui meeskond lõpetab, avaneb tema töö ise. Pärast 30 vaikset sekundit see aken sulgub taas, et mitte ruumi võtta. Viimase kümne sekundi jooksul küsib rakendus sinult.
+Hoia avatuna: aken jääb, kuni sa selle sulged.
+Sulge: aken sulgub kohe.
+Kui sa ei tee midagi, siis see sulgub. Sinu töö on alati salvestatud ja miski ei lakka töötamast.
+Puudutamine, kerimine või kirjutamine alustab 30 sekundit otsast. Aken, mille avad ise, ei sulgu kunagi iseenesest. Aja muutmiseks ava Seaded ja otsi üles Akende haldus. Valida saad 10 sekundist 30 minutini.
+## Allikad
+Allikad on failid, mida lisad, ja asjad, mida palud TI-del meeles pidada. Suurematel kui 8-tollistel ekraanidel on need loetletud sinu valmis tööde all. Kui valmis töid on üle viie, tõmbuvad allikad eest ära. Igas seadmes on need kõik plussnupu all.
+## Tööriistad
+Tööriistad on asjad, mille paned tahvlile, kui neid vajad. Ava menüü ja puuduta Tööriistad. Puuduta mõnda, et see tahvlile panna, ja selle X-i, et see ära panna.
+Loendis on tekstiredaktor, mikser, heliredaktor, videoredaktor ning nupud Google Meeti, Microsoft Teamsi ja Zoomi videokõnedeks.
+## Miksi helisid
+Mikseril on 3, 5, 7, 11, 17 või 19 kanalit. Ava kanalil heli ja määra siis, kui vali see on, kui vasakul või paremal see on ja millal see algab. Kuulamiseks puuduta Esita ja alleshoidmiseks Salvesta WAV-failina. See töötab Androidi telefonides ja tahvelarvutites.
+## Lõika heli või videot
+Heliredaktoris saad lõigata heli mõlemat otsa, muuta selle valjust ning lisada sujuva alguse ja lõpu. Videoredaktoris saad lõigata video mõlemat otsa ja eemaldada selle heli. Lõige võib alata hetk varem, kui valisid, sest video saab alata ainult täispildist. Sinu enda faile ei muudeta kunagi. Mõlemad töötavad Androidi telefonides ja tahvelarvutites.
+## Videokõned: kuidas need toimivad
+CollabRateril ei ole oma videokõnesid. Selle nupud avavad Google Meeti, Microsoft Teamsi või Zoomi. Kasutad seal oma kontot ja kõnet korraldab see ettevõte oma tingimuste ja hindadega.
+1. Ava menüü ja puuduta Tööriistad.
+2. Puuduta Google Meet, Microsoft Teams või Zoom. See avaneb tahvlil.
+3. Puuduta Alusta uut kõnet või kleebi kutses olev link ja puuduta Liitu kõnega.
+4. Teenus avaneb oma rakenduses või sinu brauseris, kui sul rakendust pole.
+5. Tule CollabRaterisse tagasi, millal soovid. Sinu vestlus on seal, kus see jäi.
+## Ühenda Google Meet
+1. Paigalda Google Meeti rakendus oma rakendustepoest või kasuta brauserit.
+2. Logi seal sisse oma Google'i kontoga.
+3. Ava CollabRateris menüü, puuduta Tööriistad, seejärel Google Meet ja Alusta uut kõnet.
+4. Kopeeri Google Meetis kõne link ja saada see teistele.
+Kellegi teise kõnega liitumiseks kopeeri link kutsest. See algab meet.google.com. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
+## Ühenda Microsoft Teams
+1. Paigalda Microsoft Teamsi rakendus oma rakendustepoest või kasuta brauserit.
+2. Logi seal sisse oma Microsofti kontoga.
+3. Ava CollabRateris menüü, puuduta Tööriistad, seejärel Microsoft Teams ja Alusta uut kõnet.
+4. Alusta Teamsis koosolekut, kopeeri selle link ja saada see teistele.
+Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on teams.microsoft.com või teams.live.com. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
+## Ühenda Zoom
+1. Paigalda Zoomi rakendus oma rakendustepoest või kasuta brauserit.
+2. Logi seal sisse oma Zoomi kontoga.
+3. Ava CollabRateris menüü, puuduta Tööriistad, seejärel Zoom ja Alusta uut kõnet.
+4. Kopeeri Zoomis kutse link ja saada see teistele.
+Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on zoom.us. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
+## Räägi oma TI-dega valjusti
+See töötab Androidi telefonides ja tahvelarvutites.
+1. Puuduta mikrofoni ja vali Räägi.
+2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
+3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
+Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Sinu sõnu kuulab sinu telefoni häälteenus.
+## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
+Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
+Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:
+1. Jaga faili nii, et igaüks, kellel on link, saab selle avada, ja kopeeri link.
+2. Puuduta CollabRateris Google Docs või GitHub, kleebi link ja puuduta Lisa minu sõnumile.
+3. Kirjuta oma küsimus ja saada see.
+TI-d loevad ainult selle faili sõnu. Nad ei saa sinu kontot sirvida ega seal midagi muuta.
+## Kirjuta e-kiri
+1. Ava menüü, puuduta Tööriistad ja seejärel E-post.
+2. Kirjuta saaja, teema ja sõnum.
+3. Puuduta Minu e-posti rakendus, Gmail või Outlook. Seal avaneb uus e-kiri sinu sõnadega.
+4. Vaata see üle ja saada sealt ära.
+Valmis töö saatmiseks e-postiga puuduta selle kõrval allalaadimisnoolt ja seejärel Saada e-postiga. Redaktoris on see kolme punkti menüüs. Pikk töö kopeeritakse, nii et kleebi see e-kirja. Et saata seda Wordi või PDF-failina, salvesta kõigepealt fail ja lisa see siis e-kirja manusena.
+CollabRater ei logi kunagi sinu e-posti sisse ega näe kunagi sinu kirju. TI-d ei saa e-kirju lugeda ega saata.
+
+# Töö koodiga
+## Küsi koodi
+Küsi, mida vajad, ja nimeta programmeerimiskeel. Kood ilmub omaette kastis, värvidega ja nupuga Kopeeri.
+## Vaata see kood üle
+Puuduta koodiga vastuse all Vaata see kood üle. Kood kontrollitakse läbi ja saad loendi asjadest, mida vaadata. Proovi kood alati läbi, enne kui sellele toetud.
+
+# Projektid
+## Hoia üks töö koos
+Ava Projektid ja puuduta Uus projekt. Projekt sisaldab ühe töö vestlusi, dokumente ja faile. Lisa fail üks kord ja saad seda kasutada selle projekti igas vestluses.
+## Vii üle või kustuta
+Vestluse üleviimiseks puuduta selle kõrval kolme punkti ja seejärel Vii projekti. Projekti kustutamine eemaldab selle failid, kuid vestlused ja dokumendid jäävad alles.
+
+# Paketid ja piirangud
+## Mida annab tasuta pakett
+Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus. Näed ka reklaame.
+## Kui sõnumid või aeg saavad otsa
+Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja kui alles on tund või vähem. Kui üks neist otsa saab, ütleb kast, kumb. Sõnumid algavad uuesti järgmisel päeval, aeg esmaspäeval. Neid 20 sõnumit arvestatakse ainult piiratud tasuta TI-de puhul. Tasulises paketis pole kumbagi piirangut.
+## Kuidas aktiivset aega arvestatakse
+Aega arvestatakse vestlemise ajal, ühe korra kõigi peale. Tund kolmekümne botiga on ikkagi üks tund. See peatub, kui 10 minutit midagi ei toimu. Vanu vestlusi ja plaane saad alati lugeda, ka siis, kui tunnid on otsas.
+## Mida annab tasuline pakett
+Tasulises paketis pole ajapiirangut, päevast 20 sõnumi piiri ega reklaame ning laua taga on kolme asemel ruumi kaheksale TI-le. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
+## Loobu paketist
+Loobu poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni. CollabRateri konto kustutamine ei peata poe makseid, nii et loobu kõigepealt seal.
+
+# Privaatsus ja varukoopiad
+## Kus sinu tööd hoitakse
+Sinu vestlused, privaatsed vestlused, botid, dokumendid ja võtmed jäävad sellesse seadmesse lukustatuks. Sinu sõnumid lähevad otse sinu seadmest TI-ettevõtetele, mille võtmed on lisatud. Igaüks järgib oma privaatsusreegleid.
+## Tee varukoopia
+1. Ava Seaded ja otsi üles Privaatsus ja andmed.
+2. Puuduta Varunda ja vali vähemalt 8 märgiga parool.
+3. Salvesta fail turvalisse kohta, sellest seadmest eemale.
+Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on.
+## Varukoopia sinu enda pilves
+Koopia, mis on ainult telefonis, kaob koos telefoniga. Ava Seaded, otsi üles Privaatsus ja andmed ning puuduta Varukoopia minu pilve. CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see panna. Vali Google Drive, OneDrive või muu salvestusrakendus oma telefonis.
+Salvestusruumi haldab see ettevõte oma tingimuste ja hindadega. B² ei hoia koopiat ega saa faili avada. Tagasisaamiseks puuduta Taasta ja vali fail samast kohast.
+## Taasta varukoopia
+Ava Seaded, puuduta Taasta, vali fail ja sisesta selle parool. Midagi, mis on juba seadmes, ei eemaldata.
+## Kustuta vestlused või konto
+Kõigi selles seadmes olevate vestluste kustutamiseks ava Seaded ja puuduta Kustuta kõik vestlused. Konto kustutamiseks ava Sinu konto ja puuduta Kustuta minu konto. Kumbagi ei saa tagasi võtta.
+
+# Turvalisus
+## Mis ei ole lubatud
+CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kellelegi kahju kavandamiseks või tekitamiseks. Sõnumeid kontrollitakse enne saatmist. Kui mõni peatatakse, ütleb rakendus sulle, miks. Sünged või vägivaldsed lood on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole.
+## Kui sina või keegi teine on ohus
+Helista kohalikul hädaabinumbril. CollabRater ei ole hädaabiteenus ja keegi ei jälgi iga vestlust.
+## Teata kontost
+Kui arvad, et konto kuulub alla 18-aastasele, ava Seaded ja puuduta Teata kontost. Iga teate vaatab läbi inimene.
+## Kui sinu konto on blokeeritud
+Konto võidakse blokeerida, kui näib, et see kuulub alla 18-aastasele. Kui oled 18-aastane või vanem, puuduta Eemalda konto blokeering, kinnita e-posti teel ja maksa kaardiga ühekordselt 50 USA senti. Kui konto blokeeris inimene, peab inimene selle uuesti üle vaatama.
+
+# Seaded
+## Kohanda endale sobivaks
+Seadetes on keel, hele või tume välimus, kirjatüüp, teksti suurus, vastuste pikkus ja keel, milles TI-d vastavad. Püsijuhised lähevad igasse vestlusse, nii et kirjuta sinna kõik, mida muidu pidevalt kordaksid.
+## Täpsemad seaded
+Loovus muudab vastused ettevaatlikumaks või üllatavamaks. Pikim vastus määrab, kui palju võib TI korraga kirjutada. Enamik inimesi võib mõlemad muutmata jätta.
+
+# Probleemide lahendamine
+## Rakendus on aeglane või avaneb kaua
+1. Sulge teised rakendused, mida sa ei kasuta.
+2. Taaskäivita seade.
+3. Kontrolli vaba ruumi. Peaaegu täis seade muutub aeglaseks.
+4. Paigalda uusimad uuendused.
+Mälukaart annab failidele rohkem ruumi, kuid ei lisa töömälu.
+## TI ei vasta
+Loe tema kohal olevat lühikest teadet. See ütleb, kas TI on jõudnud oma piirini, ei ole kättesaadav või ei võtnud sinu võtit vastu. Teised TI-d jätkavad. Võid oodata, valida teise TI või kasutada oma võtit.
+## Koodiga e-kiri ei tule
+Kontrolli, kas sinu e-posti aadress on õigesti kirjutatud, ja vaata siis rämpsposti kausta. Oota minut, enne kui uut koodi küsid. Töötab ainult kõige uuem kood.
+## Minu võtit ei võeta vastu
+Kopeeri kogu võti uuesti, ilma tühikuteta. Kontrolli, kas sinu kontol selles ettevõttes on raha. Kui see ikka ei toimi, loo ettevõtte võtmete lehel uus võti.
+## Mikrofon ei tööta
+Kontrolli, kas sinu seade lubab häälega kirjutamist. Telefonis töötab ka klaviatuuri mikrofon.
+## Heli ei ole
+Keera meediumi helitugevus valjemaks. Kui seadmes pole ühtegi häält, lisa see seadme kõnesünteesi seadetes.
+## Minu vestlused on kadunud
+Vestlused jäävad seadmesse, kus need loodi, ja ajutisi vestlusi ei salvestata kunagi. Kui sul on varukoopia, kasuta Seadetes nuppu Taasta.
+
+# Küsimused ja vastused
+## Kas CollabRater on TI?
+Ei. CollabRater on koht, kus eri ettevõtete TI-d koos töötavad. Need ettevõtted loovad ja haldavad TI-sid.
+## Kas see on tasuta?
+Olemas on tasuta pakett piirangute ja reklaamidega. Tasuline pakett kaotab ajapiirangu, päevase sõnumipiiri ja reklaamid.
+## Kas mul on alustamiseks vaja krediitkaarti?
+Ei. Logid sisse oma e-postiga ja kinnitad, et oled 18-aastane või vanem. Makseviisi vajad ainult siis, kui valid tasulise paketi. TI-ettevõtted võivad tasuliste võtmete jaoks küsida oma kaarti.
+## Miks kasutada rohkem kui üht TI-d?
+Iga TI on hea eri asjades ja üks võib märgata seda, mis teisel kahe silma vahele jäi. Siiski võivad nad kõik eksida, nii et kontrolli olulist ise.
+## Mille eest CollabRater raha võtab?
+Teenuse eest: ühine ruum, kus sinu TI-d koos töötavad. TI-mudelite eest ta raha ei võta.
+## Maksan juba Claude'i või Google AI eest. Kas saan seda siin kasutada?
+Jah, kui sinu pakett sisaldab krediiti. Claude Max, Ultra ja Team sisaldavad seda, samuti Google AI Pro ja Ultra. Juhised leiad jaotisest Sinu enda võtmed.
+## Maksan juba ChatGPT eest. Kas saan seda siin kasutada?
+Veel mitte. OpenAI lubab heakskiidetud rakendustel ChatGPT paketti kasutada, kuid CollabRater ei ole täna nende seas. Praegu vajad võtit ja selle kasutamise eest võtab OpenAI eraldi raha. Ära kunagi sisesta oma ChatGPT parooli CollabRaterisse.
+## Kas te näete minu vestlusi?
+Ei. Sinu vestlused on salvestatud sinu seadmes, mitte meie juures. Sinu sõnumid lähevad otse TI-ettevõtetele, mille võtmed on lisatud. Üks neist TI-dest kontrollib neid enne turvalisuse huvides.
+## Kas TI-ettevõtted näevad minu vestlusi?
+Jah. Iga TI, mida kasutad, saab vestluse, muidu ei saaks ta vastata. Igal ettevõttel on oma privaatsusreeglid.
+## Kas see töötab ilma internetita?
+Saad avada oma vestlusi ja plaane ning kirjutada redaktoris. TI-d vajavad internetti.
+## Kas saan seda kasutada mitmes seadmes?
+Jah. Üks konto ja üks pakett töötavad kõigis sinu seadmetes. Vestlused jäävad seadmesse, kus need loodi, kui sa neid varukoopiaga üle ei vii.
+## Miks mu tunnid otsa said?
+Tasuta paketis on 10 aktiivset tundi nädalas. Need algavad uuesti esmaspäeval. Tasulises paketis ajapiirangut ei ole.
+## Miks TI ütles, et on jõudnud oma piirini?
+Selle piiri määrab TI ettevõte, mitte CollabRater. Proovi hiljem, vali teine TI või kasuta oma võtit.
+## Kes vastutab selle eest, mida ma loon?
+Sina. Sina otsustad, mida CollabRateris lood ja kuidas seda kasutad, jagad või müüd. Kontrolli, et see oleks tõene ja seaduslik ega kuuluks kellelegi teisele.
+## Kas TI-d võivad eksida?
+Jah. TI-d võivad kõlada kindlalt ja siiski eksida. Kasuta Valvurit, ava allikad ja küsi spetsialistilt kõike, mis puudutab tervist, õigust või raha.
+## Kas võin seda kasutada loo jaoks, milles on vägivalda?
+Jah, väljamõeldud lugude jaoks. Vali Seadetes kohas Vägivald lugudes, kui tugev see võib olla. Igal TI-ettevõttel on ka oma reeglid.
+## Kas minu laps võib seda kasutada?
+Ei. CollabRater on täiskasvanutele, kes on 18-aastased või vanemad.
+## Mis keeli see räägib?
+Rakendus on saadaval 33 keeles: kõigis 24 Euroopa Liidu ametlikus keeles ning araabia, bengali, lihtsustatud ja traditsioonilises hiina, hindi, jaapani, türgi, ukraina ja vene keeles. Keele vahetamiseks ava menüü, puuduta Veel, seejärel Seaded ja Keel. TI-de vastuste jaoks saad valida palju rohkemate keelte seast.
+## Kuidas ma loobun?
+Poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni.
+## Kuidas reklaamidest lahti saada?
+Tasulises paketis reklaame ei ole.
+## Kuidas rakendust uuendada?
+Ava oma rakendustepood, otsi üles CollabRater ja vali Uuenda. Sinu vestlused jäävad alles.
