@@ -338,12 +338,43 @@
 338|Deocamdată, ajutorul este doar în engleză.
 339|Sfat: {words}
 340|IA
-1001|Codul tău CollabRater
-1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
-1003|Conectare la CollabRater
-1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
-1005|Contul tău CollabRater este gata
-1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.
+341|Copie de test. Răspunsurile IA-urilor tale sunt reale. Nu se trimit e-mailuri, iar CollabRater nu încasează plăți.
+342|Pasul {n} din {all}
+343|Mai întâi ai nevoie de o cheie IA
+344|CollabRater nu funcționează fără cheie. Fiecare IA de aici folosește cheia ta, pe care o primești de la firma care o administrează.
+345|O cheie este o parolă lungă care leagă CollabRater de o IA. O creezi o singură dată pe site-ul firmei, o copiezi și o lipești aici. Unele firme o dau gratuit. Altele cer bani pentru cât folosești.
+346|Cheile tale sunt ale tale. CollabRater nu eliberează chei și nu răspunde pentru ele, pentru folosirea lor sau pentru cât costă. Respectă regulile firmei care ți-a dat cheia și nu o da nimănui.
+347|Potrivește-l pentru tine
+348|Unde locuiești?
+349|De asta depinde ce chei gratuite poți folosi.
+350|Statele Unite
+351|Europa, inclusiv Regatul Unit și Elveția
+352|Asia de Sud-Est
+353|În altă parte
+354|Obține-ți cheile
+355|Ai nevoie de cel puțin una. Cu două sau trei, IA-urile tale pot lucra împreună. Apasă pe Obține cheia și urmează pașii.
+356|IA-uri cu cheie gratuită
+357|IA-uri a căror firmă cere bani
+358|Conectat
+359|Obține cheia
+360|Gratuit, fără card. Google poate folosi ce scrii ca să-și îmbunătățească produsele, iar oamenii de acolo pot citi. Nu scrie nimic privat.
+361|Gratuit, fără card. Această IA a fost creată de OpenAI. O firmă numită Groq o administrează și îți dă cheia.
+362|Gratuit, fără card, dar Mistral îți cere numărul de telefon. Poate folosi ce scrii ca să-și îmbunătățească IA-urile, dacă nu dezactivezi asta în contul tău Mistral.
+363|Gratuit, cu autentificare Google. Bună la limbile din Asia de Sud-Est.
+364|{company} cere bani pentru cât folosești. Un abonament nu include o cheie.
+365|1. Apasă pe butonul de mai jos. Se deschide pagina de chei {company}.\n2. Autentifică-te acolo sau creează un cont gratuit.\n3. Creează o cheie API nouă. Dacă cere un nume, scrie CollabRater.\n4. Copiază cheia imediat, fiindcă s-ar putea să o vezi o singură dată.\n5. Întoarce-te aici, lipește-o și apasă pe Testează și salvează.
+366|1. Apasă pe butonul de mai jos. Se deschide pagina de chei {company}.\n2. Autentifică-te acolo sau creează un cont.\n3. Adaugă un card sau bani la Billing. Fără asta, IA nu răspunde.\n4. Creează o cheie API nouă. Dacă cere un nume, scrie CollabRater.\n5. Copiază cheia imediat, fiindcă s-ar putea să o vezi o singură dată.\n6. Întoarce-te aici, lipește-o și apasă pe Testează și salvează.
+367|Conectează cel puțin o IA ca să continui.
+368|Alcătuiește-ți echipa
+369|IA principală răspunde pentru grup. Dacă vrei, dă-i fiecăreia o sarcină.
+370|Încearcă
+371|Trimite o întrebare adevărată și urmărește cum răspund IA-urile tale.
+372|Care sunt trei moduri ieftine de a-mi găsi primii clienți?
+373|Funcționează. Totul este pregătit.
+374|Nicio IA nu a răspuns încă. Citește mesajul de mai sus, întoarce-te și verifică cheia sau încearcă din nou peste un minut.
+375|Începe să folosești CollabRater
+376|IA-urile tale au atins deocamdată limita firmei lor. Așteaptă un minut și încearcă din nou sau adaugă o cheie pentru altă IA.
+377|Cheia ta nu a funcționat, așa că nu s-a trimis nimic. Verific-o la Chei.
 378|Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit.
 379|Culoare
 380|Mai mult
@@ -358,3 +389,187 @@
 389|Acestea sunt modele cu care lucrează dezvoltatorii, nu chatboturi gata de folosit.
 390|Încă nu este în CollabRater
 391|Este mai mult loc dacă ții telefonul vertical.
+392|Adaugă
+393|Instrucțiuni
+394|Privat
+395|Închide discuția privată
+396|Spune-i acestei IA ce sarcină are în această conversație. Dacă are boți, ține cont de asta și când le verifică munca.
+397|Boți
+398|Încă nu există boți. Apasă pe Adaugă ca să creezi unul.
+399|Adaugă un bot
+400|Nume
+401|Sarcina lui
+402|Ce IA îl pune în funcțiune
+403|Câți la fel
+404|Modelul mai ieftin
+405|Munca terminată de un bot rămâne la locul ei.
+406|Boții funcționează cu cheile tale. Tu alegi firmele de IA și le plătești direct, după prețurile și regulile lor. CollabRater nu vinde IA, nu stabilește aceste prețuri și nici nu urmărește sau plătește aceste costuri. Mai mulți boți înseamnă consum mai mare. Setează o limită de cheltuieli la fiecare firmă de IA înainte să pornești o echipă.
+407|Cheia ta {ai} funcționează. Poți adăuga boți, iar firma cere bani pentru ce fac ei.
+408|Cheia ta {ai} gratuită funcționează. Poți adăuga boți. Ei împart limita gratuită, așa că s-ar putea să aștepte.
+409|Computerul tău răspunde. Poți adăuga boți. Lucrează pe rând, deci sunt mai lenți.
+410|{ai} nu are o cheie care funcționează, deci nu poate avea boți. Adaugă mai întâi o cheie care funcționează.
+411|Setează o limită de cheltuieli la {company}
+412|Funcționează cu cheia ta {company}
+413|Funcționează cu cheia ta {ai} gratuită
+414|Funcționează pe computerul tău
+415|Dă o sarcină
+416|așteaptă
+417|lucrează
+418|gata
+419|oprit
+420|nu a reușit
+421|încă fără sarcină
+422|Sarcină de echipă
+423|Sarcinile echipei
+424|Ce creăm?
+425|Ce vrei să obții?
+426|Iată cum se împarte munca. Nimic nu începe până nu spui da.
+427|Sarcina echipei a fost anulată. Ce s-a scris deja rămâne.
+428|Echipa s-a oprit. Poți continua sau anula.
+429|Coordonatorul împarte munca
+430|Echipa lucrează
+431|Managerii pun munca laolaltă
+432|Munca este verificată de informații false
+433|Poți vorbi în continuare. Butonul pătrat oprește toată echipa.
+434|Pornește echipa
+435|Continuă munca
+436|Gata când
+437|Coordonatorul, care împarte sarcinile echipei
+438|O IA gratuită este suficientă pentru asta. Automat alege una dacă ai o cheie pentru ea.
+439|De câte ori poate un manager să trimită munca înapoi
+440|Filtru
+441|Nu s-a găsit nimic fals. Pot exista totuși greșeli, așa că verifică ce este important.
+442|Doar o singură IA a putut lucra la asta, deci nicio altă IA nu a căutat informații false.
+443|„{title}” este gata. Găsești rezultatul la Lucrări finalizate.
+444|Deschide
+445|Lucrări finalizate
+446|Încă nu e nimic gata. Aici apar lucrările terminate de o echipă și răspunsurile pe care le deschizi în editor.
+447|Descarcă
+448|Salvează ca text
+449|Surse
+450|Încă nu există fișiere. Adaugă unul cu butonul plus.
+451|Ce țin minte IA-urile
+452|Adaugă la mesajul meu
+453|Salvează o copie
+454|Această fereastră se închide în curând. Munca ta este păstrată.
+455|Ține deschis
+456|Gestionarea ferestrelor
+457|Închide ferestrele care se deschid singure după
+458|Ești întrebat mai întâi. O fereastră deschisă de tine rămâne deschisă până o închizi.
+459|{n} secunde
+460|{n} minute
+461|Înlocuiește
+462|Noua IA preia locul, sarcina și conducerea. Tot ce a scris cea veche rămâne.
+463|Nicio altă IA nu este pregătită. Adaugă mai întâi o cheie pentru una dintre ele.
+464|{ai} a primit partea cea mai recentă a conversației, nu pe toată.
+465|Privat cu {ai}
+466|Aici sunteți doar tu și {ai}. Celelalte IA-uri nu văd niciodată asta, decât dacă partajezi un mesaj.
+467|Partajează cu masa
+468|Arăți acest mesaj tuturor IA-urilor de la masă?
+469|Partajat cu masa
+470|Instrumente
+474|Mixer
+475|Editor audio
+476|Editor video
+477|În această versiune, instrumentul funcționează pe telefoane și tablete Android.
+478|Deschide un sunet pe fiecare canal, setează volumul și începutul, apoi salvează totul ca un singur sunet.
+479|Canale
+480|Gol
+481|Deschide un sunet
+482|Volum
+483|Stânga sau dreapta
+484|Începe la
+485|Fără sunet
+486|Redă
+487|Salvează ca WAV
+488|Taie începutul și sfârșitul, mărește sau micșorează volumul și adaugă o intrare sau o ieșire treptată. Fișierul tău nu se schimbă.
+489|De la
+490|Până la
+491|Intrare treptată
+492|Ieșire treptată
+493|Taie începutul și sfârșitul unui videoclip și păstrează sau elimină sunetul. Fișierul tău nu se schimbă.
+494|Deschide un videoclip
+495|Arată prima și ultima imagine
+496|Păstrează sunetul
+497|Salvează ca MP4
+498|Nu a reușit. Fișierul poate fi deteriorat sau de un tip pe care dispozitivul nu îl cunoaște.
+499|Cameră, fotografii și fișiere
+500|Cameră
+501|Fotografii
+502|Răspunsurile sunt citite cu voce tare
+503|Răspunsurile nu sunt citite cu voce tare
+504|Termeni de utilizare
+505|Declarație de confidențialitate
+506|Înainte să începi
+507|Citește-le pe amândouă. Sunt schițe pentru această copie de test.
+508|Am primit termenii de utilizare și declarația de confidențialitate și accept termenii.
+509|Accept și continui
+510|Refuz
+511|Ai acceptat versiunea {version} la {date}.
+512|Câștigăm bani dacă tu cumperi
+513|Copie de rezervă în cloudul meu
+514|CollabRater blochează mai întâi fișierul cu parola ta. Apoi telefonul întreabă unde să îl salveze și poți alege Google Drive, OneDrive sau altă aplicație de stocare. Se aplică termenii și prețurile acelei firme.
+515|Adresa nu a funcționat. Folosește adresa computerului din rețeaua ta, de exemplu 192.168.1.20.
+516|IA-uri gratuite pe computerul tău. Instalează acolo Ollama, descarcă o IA și lasă Ollama să răspundă în rețeaua ta. Computerul are nevoie de circa 16 GB de memorie, iar ambele dispozitive trebuie să fie pe același Wi-Fi.
+517|1. Instalează Ollama pe computer.\n2. Descarcă în el o IA, de exemplu gpt-oss:20b.\n3. În setările Ollama, permite accesul din rețeaua ta.\n4. Scrie mai jos adresa computerului, de exemplu 192.168.1.20.
+518|Adresa computerului tău
+519|IA-uri la masă
+520|Coordonator
+521|Am 18 ani sau mai mult
+526|Ți se termină mesajele.
+527|Nu mai ai mesaje astăzi. Mâine o iau de la capăt.
+528|Ți se termină timpul.
+529|Nu mai ai timp săptămâna aceasta. O ia de la capăt luni.
+530|Apelul are loc în {service}, cu contul tău. CollabRater nu transmite apelul și nu îl vede.
+531|Începe un apel nou
+532|Lipește un link de invitație
+533|Intră în apel
+534|Acesta nu este un link {service}. Copiază tot linkul din invitație.
+535|Videoclip
+536|Videoclipul are peste 14 MB. Alege unul mai scurt sau taie-l mai întâi în editorul video.
+537|Informații juridice
+538|CollabRater este administrat de B².
+539|Adresa va fi adăugată înainte ca CollabRater să fie pus în vânzare.
+540|De aici începi un e-mail în contul tău. Îl verifici și îl trimiți de acolo. CollabRater nu îți vede niciodată căsuța poștală.
+541|Către
+542|Subiect
+543|Mesaj
+544|Termină e-mailul în:
+545|Aplicația mea de e-mail
+546|Trimite prin e-mail
+547|Textul este prea lung ca să fie completat automat, așa că a fost copiat. Lipește-l în e-mail.
+548|Nu s-a deschis nicio aplicație de e-mail. Încearcă Gmail sau Outlook.
+549|Conexiuni
+550|Se deschide {service} în contul tău. CollabRater nu se autentifică niciodată acolo.
+551|Deschide {service}
+552|Lipește linkul unui fișier partajat
+553|Funcționează când oricine are linkul poate deschide fișierul. Textul din fișier ajunge la IA-urile tale cu următorul mesaj.
+554|Adaugă la mesajul meu
+555|Linkul nu a putut fi citit. Folosește linkul unui fișier din {service} pe care îl poate deschide oricine are linkul.
+556|Ca să le dai un fișier IA-urilor tale, apasă pe plus lângă caseta de mesaj, apoi pe Fișiere. Pe majoritatea telefoanelor, acolo este și stocarea ta în cloud. Pe computer, descarcă mai întâi fișierul.
+557|Fixează sus
+558|Anulează fixarea
+559|Mergi la cel mai nou mesaj
+560|Modifică și întreabă din nou
+561|Vorbește
+562|Încheie discuția
+563|Font
+564|Clar și ușor de citit
+565|Creează o imagine
+566|Cercetare aprofundată
+567|Gândește mai mult
+568|Studiază și învață
+569|Stil de scriere
+570|Formal
+571|Prietenos
+572|Cuvinte simple
+573|Scrie ce spun
+574|Salvat în {place}
+575|Ca să creezi o imagine, ai nevoie de propria cheie ChatGPT sau Gemini. Firma cere bani pentru fiecare imagine.
+576|Firma din spatele {ai} vrea să-ți verifice contul înainte să creeze imagini. Faci asta pe site-ul ei, acolo unde ai obținut cheia.
+1001|Codul tău CollabRater
+1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
+1003|Conectare la CollabRater
+1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
+1005|Contul tău CollabRater este gata
+1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.

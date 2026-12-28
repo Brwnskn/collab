@@ -338,12 +338,43 @@
 338|Pomoč je za zdaj samo v angleščini.
 339|Nasvet: {words}
 340|UI
-1001|Tvoja koda za CollabRater
-1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
-1003|Prijava v CollabRater
-1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
-1005|Tvoj račun za CollabRater je pripravljen
-1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
+341|Preizkusna kopija. Odgovori tvojih UI so resnični. E-pošta se ne pošilja in CollabRater ne sprejema plačil.
+342|Korak {n} od {all}
+343|Najprej potrebuješ ključ za UI
+344|CollabRater brez ključa ne deluje. Vsaka UI tukaj dela s tvojim lastnim ključem, ki ga dobiš od podjetja, ki jo upravlja.
+345|Ključ je dolgo geslo, ki poveže CollabRater z UI. Ustvariš ga enkrat na spletni strani podjetja, ga kopiraš in prilepiš sem. Nekatera podjetja ga dajo brezplačno. Druga zaračunajo, kar porabiš.
+346|Tvoji ključi so tvoji. CollabRater ključev ne izdaja in ne odgovarja zanje, za njihovo uporabo ali za njihovo ceno. Upoštevaj pravila podjetja, ki ti je dalo ključ, in ga nikoli ne deli.
+347|Prilagodi si ga
+348|Kje živiš?
+349|Od tega je odvisno, katere brezplačne ključe lahko uporabljaš.
+350|Združene države Amerike
+351|Evropa, tudi Združeno kraljestvo in Švica
+352|Jugovzhodna Azija
+353|Drugje
+354|Pridobi ključe
+355|Potrebuješ vsaj enega. Z dvema ali tremi lahko tvoje UI delajo skupaj. Tapni Pridobi ključ in sledi korakom.
+356|UI z brezplačnim ključem
+357|UI, katerih podjetje zaračunava
+358|Povezano
+359|Pridobi ključ
+360|Brezplačno, brez kartice. Google lahko uporabi, kar pišeš, za izboljšanje svojih izdelkov, in njihovi ljudje lahko to berejo. Ne piši ničesar zasebnega.
+361|Brezplačno, brez kartice. To UI je izdelal OpenAI. Upravlja jo podjetje Groq, ki ti da ključ.
+362|Brezplačno, brez kartice, vendar Mistral zahteva tvojo telefonsko številko. Kar pišeš, lahko uporabi za izboljšanje svojih UI, razen če to izklopiš v svojem računu Mistral.
+363|Brezplačno, s prijavo prek Googla. Dobra v jezikih jugovzhodne Azije.
+364|{company} zaračuna, kar porabiš. Naročnina ne vključuje ključa.
+365|1. Tapni spodnji gumb. Odpre se stran s ključi podjetja {company}.\n2. Tam se prijavi ali ustvari brezplačen račun.\n3. Ustvari nov ključ API. Če zahteva ime, vpiši CollabRater.\n4. Ključ takoj kopiraj, ker ga boš morda videl(a) samo enkrat.\n5. Vrni se sem, ga prilepi in tapni Preizkusi in shrani.
+366|1. Tapni spodnji gumb. Odpre se stran s ključi podjetja {company}.\n2. Tam se prijavi ali ustvari račun.\n3. V razdelku Billing dodaj kartico ali denar. Brez tega UI ne odgovori.\n4. Ustvari nov ključ API. Če zahteva ime, vpiši CollabRater.\n5. Ključ takoj kopiraj, ker ga boš morda videl(a) samo enkrat.\n6. Vrni se sem, ga prilepi in tapni Preizkusi in shrani.
+367|Za nadaljevanje poveži vsaj eno UI.
+368|Sestavi svojo ekipo
+369|Glavna UI odgovarja za skupino. Če želiš, daj vsaki nalogo.
+370|Preizkusi
+371|Pošlji pravo vprašanje in opazuj, kako tvoje UI odgovarjajo.
+372|Kateri so trije poceni načini, da dobim prve stranke?
+373|Deluje. Vse je pripravljeno.
+374|Nobena UI še ni odgovorila. Preberi zgornje sporočilo, se vrni in preveri ključ ali poskusi znova čez minuto.
+375|Začni uporabljati CollabRater
+376|Tvoje UI so za zdaj dosegle omejitev svojega podjetja. Počakaj minuto in poskusi znova ali dodaj ključ za drugo UI.
+377|Tvoj ključ ni deloval, zato ni bilo nič poslano. Preveri ga v razdelku Ključi.
 378|Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket.
 379|Barva
 380|Več
@@ -358,3 +389,187 @@
 389|To so modeli, s katerimi delajo razvijalci, ne že pripravljeni klepetalni roboti.
 390|Še ni v CollabRaterju
 391|Več prostora je, če telefon držite pokonci.
+392|Dodaj
+393|Navodila
+394|Zasebno
+395|Zapri zasebni pogovor
+396|Povej tej UI, kakšno nalogo ima v tem klepetu. Če ima bote, to upošteva tudi pri pregledu njihovega dela.
+397|Boti
+398|Botov še ni. Tapni Dodaj, da ustvariš prvega.
+399|Dodaj bota
+400|Ime
+401|Njegova naloga
+402|Katera UI ga poganja
+403|Koliko takih
+404|Cenejši model
+405|Delo, ki ga je bot končal, ostane na svojem mestu.
+406|Boti delajo s tvojimi lastnimi ključi. Podjetja UI izbereš ti in jim plačuješ neposredno, po njihovih cenah in pravilih. CollabRater ne prodaja UI, ne določa teh cen ter teh stroškov ne spremlja in ne plačuje. Več botov pomeni večjo porabo. Preden zaženeš ekipo, pri vsakem podjetju UI nastavi omejitev porabe.
+407|Tvoj ključ {ai} deluje. Lahko dodajaš bote, podjetje pa zaračuna njihovo delo.
+408|Tvoj brezplačni ključ {ai} deluje. Lahko dodajaš bote. Delijo si brezplačno omejitev, zato bodo morda morali čakati.
+409|Tvoj računalnik odgovarja. Lahko dodajaš bote. Delajo drug za drugim, zato so počasnejši.
+410|{ai} nima delujočega ključa, zato ne more imeti botov. Najprej dodaj delujoč ključ.
+411|Nastavi omejitev porabe pri podjetju {company}
+412|Deluje s tvojim ključem podjetja {company}
+413|Deluje s tvojim brezplačnim ključem {ai}
+414|Deluje na tvojem računalniku
+415|Daj nalogo
+416|čaka
+417|dela
+418|končano
+419|ustavljeno
+420|ni uspelo
+421|še brez naloge
+422|Skupinska naloga
+423|Naloge ekipe
+424|Kaj bomo ustvarili?
+425|Kaj želiš doseči?
+426|Tako se razdeli delo. Nič se ne začne, dokler ne rečeš da.
+427|Naloga ekipe je preklicana. Kar je že napisano, ostane.
+428|Ekipa se je ustavila. Lahko nadaljuješ ali prekličeš.
+429|Koordinator deli delo
+430|Ekipa dela
+431|Vodje sestavljajo delo v celoto
+432|Delo se pregleduje za napačne informacije
+433|Lahko se še naprej pogovarjaš. Kvadratni gumb ustavi celo ekipo.
+434|Zaženi ekipo
+435|Nadaljuj delo
+436|Končano, ko
+437|Koordinator, ki deli skupinske naloge
+438|Za to zadostuje brezplačna UI. Samodejno izbere katero, če imaš zanjo ključ.
+439|Kolikokrat sme vodja vrniti delo
+440|Filter
+441|Nič napačnega ni bilo najdeno. Napake so še vedno mogoče, zato preveri, kar je pomembno.
+442|Pri tem je lahko delala samo ena UI, zato nobena druga ni iskala napačnih informacij.
+443|»{title}« je končano. Najdeš v razdelku Končano delo.
+444|Odpri
+445|Končano delo
+446|Nič še ni končano. Tukaj se pojavi, kar dokonča ekipa, in odgovori, ki jih odpreš v urejevalniku.
+447|Prenesi
+448|Shrani kot besedilo
+449|Viri
+450|Datotek še ni. Dodaj jih z gumbom plus.
+451|Kaj si UI zapomnijo
+452|Dodaj v moje sporočilo
+453|Shrani kopijo
+454|To okno se bo kmalu zaprlo. Tvoje delo ostane shranjeno.
+455|Pusti odprto
+456|Upravljanje oken
+457|Zapri okna, ki se odprejo sama, po
+458|Najprej te vprašamo. Okno, ki ga odpreš ti, ostane odprto, dokler ga ne zapreš.
+459|{n} sekund
+460|{n} minut
+461|Zamenjaj
+462|Nova UI prevzame mesto, nalogo in vodenje. Vse, kar je napisala stara, ostane.
+463|Nobena druga UI ni pripravljena. Najprej kateri dodaj ključ.
+464|{ai} ima najnovejši del tega pogovora, ne celega.
+465|Zasebno z {ai}
+466|Tukaj sta samo ti in {ai}. Druge UI tega nikoli ne vidijo, razen če deliš sporočilo.
+467|Deli z mizo
+468|Pokažem to sporočilo vsem UI za mizo?
+469|Deljeno z mizo
+470|Orodja
+474|Mešalna miza
+475|Urejevalnik zvoka
+476|Urejevalnik videa
+477|V tej različici orodje deluje na telefonih in tablicah Android.
+478|V vsakem kanalu odpri zvok, nastavi glasnost in začetek, nato pa vse shrani kot en zvok.
+479|Kanali
+480|Prazno
+481|Odpri zvok
+482|Glasnost
+483|Levo ali desno
+484|Začne se pri
+485|Utišaj
+486|Predvajaj
+487|Shrani kot WAV
+488|Odreži začetek in konec, povečaj ali zmanjšaj glasnost ter dodaj postopno naraščanje ali pojemanje. Tvoja datoteka se ne spremeni.
+489|Začetek
+490|Konec
+491|Postopno naraščanje
+492|Postopno pojemanje
+493|Odreži začetek in konec videa ter obdrži ali odstrani zvok. Tvoja datoteka se ne spremeni.
+494|Odpri video
+495|Pokaži prvo in zadnjo sliko
+496|Obdrži zvok
+497|Shrani kot MP4
+498|Ni uspelo. Datoteka je morda poškodovana ali vrste, ki je ta naprava ne pozna.
+499|Kamera, fotografije in datoteke
+500|Kamera
+501|Fotografije
+502|Odgovori se berejo na glas
+503|Odgovori se ne berejo na glas
+504|Pogoji uporabe
+505|Izjava o zasebnosti
+506|Preden začneš
+507|Preberi oboje. To sta osnutka za to preizkusno kopijo.
+508|Prejel(a) sem pogoje uporabe in izjavo o zasebnosti ter se strinjam s pogoji.
+509|Strinjam se in nadaljuj
+510|Zavrni
+511|Različica {version} je bila sprejeta {date}.
+512|Če kupiš, zaslužimo
+513|Varnostna kopija v mojem oblaku
+514|CollabRater najprej zaklene datoteko s tvojim geslom. Nato telefon vpraša, kam naj jo shrani, in izbereš lahko Google Drive, OneDrive ali drugo aplikacijo za shranjevanje. Veljajo pogoji in cene tistega podjetja.
+515|Ta naslov ni deloval. Uporabi naslov računalnika v svojem omrežju, na primer 192.168.1.20.
+516|Brezplačne UI na tvojem računalniku. Tam namesti Ollamo, prenesi UI in Ollami dovoli, da odgovarja v tvojem omrežju. Računalnik potrebuje približno 16 GB pomnilnika, obe napravi pa morata biti v istem omrežju Wi-Fi.
+517|1. Na računalnik namesti Ollamo.\n2. V njej prenesi UI, na primer gpt-oss:20b.\n3. V nastavitvah Ollame dovoli dostop iz svojega omrežja.\n4. Spodaj vpiši naslov računalnika, na primer 192.168.1.20.
+518|Naslov tvojega računalnika
+519|UI za mizo
+520|Koordinator
+521|Imam 18 let ali več
+526|Zmanjkuje ti sporočil.
+527|Danes ni več sporočil. Jutri se začnejo znova.
+528|Zmanjkuje ti časa.
+529|Ta teden ni več časa. Znova se začne v ponedeljek.
+530|Klic poteka v storitvi {service}, s tvojim računom. CollabRater klica ne prenaša in ga ne vidi.
+531|Začni nov klic
+532|Prilepi povezavo iz vabila
+533|Pridruži se klicu
+534|To ni povezava storitve {service}. Iz vabila kopiraj celo povezavo.
+535|Videoposnetek
+536|Ta videoposnetek ima več kot 14 MB. Izberi krajšega ali ga najprej skrajšaj v urejevalniku videa.
+537|Pravne informacije
+538|CollabRater upravlja B².
+539|Naslov bo dodan, preden gre CollabRater v prodajo.
+540|Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ. CollabRater nikoli ne vidi tvojega poštnega predala.
+541|Za
+542|Zadeva
+543|Sporočilo
+544|Dokončaj e-pošto v:
+545|Moja aplikacija za e-pošto
+546|Pošlji po e-pošti
+547|Besedilo je predolgo za samodejni vnos, zato je bilo kopirano. Prilepi ga v e-pošto.
+548|Odprla se ni nobena aplikacija za e-pošto. Poskusi Gmail ali Outlook.
+549|Povezave
+550|Odpre {service} v tvojem računu. CollabRater se tam nikoli ne prijavi.
+551|Odpri {service}
+552|Prilepi povezavo do deljene datoteke
+553|Deluje, če lahko datoteko odpre vsak, ki ima povezavo. Besedilo iz datoteke dobijo tvoje UI z naslednjim sporočilom.
+554|Dodaj v moje sporočilo
+555|Te povezave ni bilo mogoče prebrati. Uporabi povezavo do datoteke iz storitve {service}, ki jo lahko odpre vsak, ki ima povezavo.
+556|Če želiš svojim UI dati datoteko, tapni plus ob polju za sporočilo in nato Datoteke. Na večini telefonov je tam tudi tvoja shramba v oblaku. Na računalniku datoteko najprej prenesi.
+557|Pripni na vrh
+558|Odpni
+559|Na najnovejše sporočilo
+560|Spremeni in vprašaj znova
+561|Pogovor
+562|Končaj pogovor
+563|Pisava
+564|Jasna in lahko berljiva
+565|Ustvari sliko
+566|Poglobljena raziskava
+567|Razmišljaj dlje
+568|Uči se korak za korakom
+569|Slog pisanja
+570|Uradno
+571|Prijazno
+572|Preproste besede
+573|Zapiši, kar povem
+574|Shranjeno v {place}
+575|Za ustvarjanje slike potrebuješ svoj ključ za ChatGPT ali Gemini. Podjetje zaračuna vsako sliko.
+576|Podjetje, ki stoji za {ai}, želi pred ustvarjanjem slik preveriti tvoj račun. To urediš na njihovi spletni strani, kjer dobiš ključ.
+1001|Tvoja koda za CollabRater
+1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
+1003|Prijava v CollabRater
+1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
+1005|Tvoj račun za CollabRater je pripravljen
+1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.

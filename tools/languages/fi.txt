@@ -338,12 +338,43 @@
 338|Ohje on toistaiseksi vain englanniksi.
 339|Vinkki: {words}
 340|Tekoälyt
-1001|CollabRater-koodisi
-1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
-1003|Kirjautuminen CollabRateriin
-1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
-1005|CollabRater-tilisi on valmis
-1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
+341|Testiversio. Tekoälyjesi vastaukset ovat aitoja. Sähköposteja ei lähetetä, eikä CollabRater ota vastaan maksuja.
+342|Vaihe {n}/{all}
+343|Tarvitset ensin tekoälyavaimen
+344|CollabRater ei toimi ilman avainta. Jokainen tekoäly käyttää täällä omaa avaintasi, jonka saat sitä ylläpitävältä yritykseltä.
+345|Avain on pitkä salasana, joka yhdistää CollabRaterin tekoälyyn. Luot sen kerran yrityksen verkkosivulla, kopioit sen ja liität sen tähän. Jotkin yritykset antavat sen ilmaiseksi. Toiset veloittavat käytöstäsi.
+346|Avaimesi ovat sinun. CollabRater ei myönnä avaimia eikä vastaa niistä, niiden käytöstä tai niiden hinnasta. Noudata avaimen antaneen yrityksen sääntöjä äläkä koskaan jaa avainta.
+347|Tee siitä omasi
+348|Missä asut?
+349|Se ratkaisee, mitä ilmaisia avaimia voit käyttää.
+350|Yhdysvallat
+351|Eurooppa, myös Iso-Britannia ja Sveitsi
+352|Kaakkois-Aasia
+353|Jossain muualla
+354|Hanki avaimesi
+355|Tarvitset vähintään yhden. Kahdella tai kolmella tekoälysi voivat työskennellä yhdessä. Napauta Hanki avain ja seuraa ohjeita.
+356|Tekoälyt, joihin saa ilmaisen avaimen
+357|Tekoälyt, joiden yritys veloittaa käytöstä
+358|Yhdistetty
+359|Hanki avain
+360|Ilmainen, ei korttia. Google voi käyttää kirjoittamaasi tuotteidensa parantamiseen, ja sen työntekijät voivat lukea sitä. Älä kirjoita mitään yksityistä.
+361|Ilmainen, ei korttia. Tämän tekoälyn on tehnyt OpenAI. Sitä ylläpitää Groq-niminen yritys, joka antaa sinulle avaimen.
+362|Ilmainen, ei korttia, mutta Mistral pyytää puhelinnumerosi. Se voi käyttää kirjoittamaasi tekoälyjensä parantamiseen, ellet poista sitä käytöstä Mistral-tililläsi.
+363|Ilmainen, kirjautuminen Googlella. Hyvä Kaakkois-Aasian kielissä.
+364|{company} veloittaa käytöstäsi. Tilaukseen ei sisälly avainta.
+365|1. Napauta alla olevaa painiketta. Yrityksen {company} avainsivu avautuu.\n2. Kirjaudu siellä sisään tai luo ilmainen tili.\n3. Luo uusi API-avain. Jos se tarvitsee nimen, kirjoita CollabRater.\n4. Kopioi avain heti, sillä saatat nähdä sen vain kerran.\n5. Palaa tänne, liitä avain ja napauta Testaa ja tallenna.
+366|1. Napauta alla olevaa painiketta. Yrityksen {company} avainsivu avautuu.\n2. Kirjaudu siellä sisään tai luo tili.\n3. Lisää kortti tai rahaa kohdassa Billing. Ilman sitä tekoäly ei vastaa.\n4. Luo uusi API-avain. Jos se tarvitsee nimen, kirjoita CollabRater.\n5. Kopioi avain heti, sillä saatat nähdä sen vain kerran.\n6. Palaa tänne, liitä avain ja napauta Testaa ja tallenna.
+367|Jatka yhdistämällä vähintään yksi tekoäly.
+368|Kokoa tiimisi
+369|Johtava tekoäly vastaa ryhmän puolesta. Anna halutessasi jokaiselle tehtävä.
+370|Kokeile
+371|Lähetä oikea kysymys ja katso, miten tekoälysi vastaavat.
+372|Mitkä ovat kolme halpaa tapaa saada ensimmäiset asiakkaani?
+373|Se toimii. Kaikki on valmista.
+374|Yksikään tekoäly ei ole vielä vastannut. Lue yllä oleva viesti, palaa takaisin ja tarkista avain tai yritä minuutin päästä uudelleen.
+375|Aloita CollabRaterin käyttö
+376|Tekoälysi ovat toistaiseksi saavuttaneet yrityksensä rajan. Odota minuutti ja yritä uudelleen tai lisää avain toiselle tekoälylle.
+377|Avaimesi ei toiminut, joten mitään ei lähetetty. Tarkista se kohdassa Avaimet.
 378|Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta.
 379|Väri
 380|Lisää
@@ -358,3 +389,187 @@
 389|Nämä ovat malleja, joilla kehittäjät rakentavat, eivät valmiita chatbotteja.
 390|Ei vielä CollabRaterissa
 391|Tilaa on enemmän, kun pidät puhelinta pystyssä.
+392|Lisää
+393|Ohjeet
+394|Yksityinen
+395|Sulje yksityinen keskustelu
+396|Kerro tälle tekoälylle, mikä sen tehtävä on tässä keskustelussa. Jos sillä on botteja, se noudattaa tätä myös tarkistaessaan niiden työtä.
+397|Botit
+398|Botteja ei vielä ole. Luo ensimmäinen napauttamalla Lisää.
+399|Lisää botti
+400|Nimi
+401|Sen tehtävä
+402|Mikä tekoäly sitä pyörittää
+403|Montako samanlaista
+404|Halvempi malli
+405|Botin valmiiksi tekemä työ pysyy paikallaan.
+406|Botit toimivat omilla avaimillasi. Valitset tekoäly-yritykset ja maksat niille suoraan niiden hintojen ja sääntöjen mukaan. CollabRater ei myy tekoälyä, ei päätä hinnoista eikä seuraa tai maksa näitä kuluja. Useampi botti tarkoittaa enemmän käyttöä. Aseta jokaiselle tekoäly-yritykselle kulutusraja ennen kuin käynnistät tiimin.
+407|{ai}-avaimesi toimii. Voit lisätä botteja, ja yritys veloittaa niiden työstä.
+408|Ilmainen {ai}-avaimesi toimii. Voit lisätä botteja. Ne jakavat ilmaisen rajan, joten ne saattavat joutua odottamaan.
+409|Tietokoneesi vastaa. Voit lisätä botteja. Ne työskentelevät vuorotellen, joten ne ovat hitaampia.
+410|Tekoälyllä {ai} ei ole toimivaa avainta, joten sillä ei voi olla botteja. Lisää ensin toimiva avain.
+411|Aseta kulutusraja: {company}
+412|Toimii avaimellasi: {company}
+413|Toimii ilmaisella {ai}-avaimellasi
+414|Toimii omalla tietokoneellasi
+415|Anna tehtävä
+416|odottaa
+417|työskentelee
+418|valmis
+419|pysäytetty
+420|epäonnistui
+421|ei vielä tehtävää
+422|Tiimitehtävä
+423|Tiimin tehtävät
+424|Mitä teemme?
+425|Mitä haluat saada aikaan?
+426|Näin työ jaetaan. Mikään ei ala ennen kuin sanot kyllä.
+427|Tiimin tehtävä on peruttu. Jo kirjoitettu säilyy.
+428|Tiimi pysähtyi. Voit jatkaa tai perua.
+429|Koordinaattori jakaa työn
+430|Tiimi työskentelee
+431|Esihenkilöt kokoavat työn
+432|Työstä etsitään vääriä tietoja
+433|Voit jatkaa puhumista. Neliöpainike pysäyttää koko tiimin.
+434|Käynnistä tiimi
+435|Jatka työtä
+436|Valmis, kun
+437|Koordinaattori, joka jakaa tiimitehtävät
+438|Tähän riittää ilmainen tekoäly. Automaattinen valitsee sellaisen, jos sinulla on siihen avain.
+439|Kuinka monta kertaa esihenkilö voi palauttaa työn
+440|Suodatin
+441|Mitään väärää ei löytynyt. Virheitä voi silti olla, joten tarkista tärkeät asiat.
+442|Vain yksi tekoäly pystyi tekemään tätä, joten mikään toinen tekoäly ei ole etsinyt vääriä tietoja.
+443|”{title}” on valmis. Löydät sen kohdasta Valmiit työt.
+444|Avaa
+445|Valmiit työt
+446|Mikään ei ole vielä valmista. Tässä näkyvät tiimin valmiiksi saamat työt ja vastaukset, jotka avaat editorissa.
+447|Lataa
+448|Tallenna tekstinä
+449|Lähteet
+450|Tiedostoja ei vielä ole. Lisää niitä pluspainikkeella.
+451|Mitä tekoälyt muistavat
+452|Lisää viestiini
+453|Tallenna kopio
+454|Tämä ikkuna sulkeutuu pian. Työsi säilyy.
+455|Pidä auki
+456|Ikkunoiden hallinta
+457|Sulje itsestään avautuvat ikkunat, kun on kulunut
+458|Sinulta kysytään ensin. Itse avaamasi ikkuna pysyy auki, kunnes suljet sen.
+459|{n} sekuntia
+460|{n} minuuttia
+461|Vaihda
+462|Uusi tekoäly ottaa paikan, tehtävän ja johtovuoron. Kaikki vanhan kirjoittama säilyy.
+463|Mikään muu tekoäly ei ole valmiina. Lisää ensin jollekin niistä avain.
+464|{ai} sai keskustelun uusimman osan, ei kaikkea.
+465|Yksityinen: {ai}
+466|Täällä olette vain sinä ja {ai}. Muut tekoälyt eivät koskaan näe tätä, ellet jaa viestiä.
+467|Jaa pöydälle
+468|Näytetäänkö tämä viesti kaikille pöydän tekoälyille?
+469|Jaettu pöydälle
+470|Työkalut
+474|Mikseri
+475|Äänieditori
+476|Videoeditori
+477|Tässä versiossa työkalu toimii Android-puhelimissa ja -tableteissa.
+478|Avaa jokaiselle kanavalle ääni, säädä voimakkuus ja alku ja tallenna sitten kaikki yhdeksi ääneksi.
+479|Kanavat
+480|Tyhjä
+481|Avaa ääni
+482|Äänenvoimakkuus
+483|Vasen tai oikea
+484|Alkaa kohdasta
+485|Mykistä
+486|Toista
+487|Tallenna WAV-tiedostona
+488|Leikkaa alku ja loppu, voimista tai vaimenna ääntä ja lisää häivytys alkuun tai loppuun. Oma tiedostosi ei muutu.
+489|Alkukohta
+490|Loppukohta
+491|Häivytys alkuun
+492|Häivytys loppuun
+493|Leikkaa videon alku ja loppu ja säilytä tai poista ääni. Oma tiedostosi ei muutu.
+494|Avaa video
+495|Näytä ensimmäinen ja viimeinen kuva
+496|Säilytä ääni
+497|Tallenna MP4-tiedostona
+498|Se ei onnistunut. Tiedosto voi olla vioittunut tai tyyppiä, jota tämä laite ei tunne.
+499|Kamera, kuvat ja tiedostot
+500|Kamera
+501|Kuvat
+502|Vastaukset luetaan ääneen
+503|Vastauksia ei lueta ääneen
+504|Käyttöehdot
+505|Tietosuojaseloste
+506|Ennen kuin aloitat
+507|Lue molemmat. Ne ovat luonnoksia tätä testiversiota varten.
+508|Olen saanut käyttöehdot ja tietosuojaselosteen, ja hyväksyn ehdot.
+509|Hyväksy ja jatka
+510|Hylkää
+511|Hyväksyit version {version}: {date}.
+512|Ansaitsemme, jos ostat
+513|Varmuuskopio omaan pilveeni
+514|CollabRater lukitsee tiedoston ensin salasanallasi. Sitten puhelin kysyy, mihin se tallennetaan, ja voit valita Google Driven, OneDriven tai muun tallennussovelluksen. Kyseisen yrityksen ehdot ja hinnat ovat voimassa.
+515|Osoite ei toiminut. Käytä tietokoneesi osoitetta omassa verkossasi, esimerkiksi 192.168.1.20.
+516|Ilmaisia tekoälyjä omalla tietokoneellasi. Asenna sinne Ollama, lataa tekoäly ja anna Ollaman vastata verkossasi. Tietokone tarvitsee noin 16 Gt muistia, ja molempien laitteiden on oltava samassa Wi-Fi-verkossa.
+517|1. Asenna Ollama tietokoneellesi.\n2. Lataa siihen tekoäly, esimerkiksi gpt-oss:20b.\n3. Salli Ollaman asetuksissa pääsy omasta verkostasi.\n4. Kirjoita tietokoneen osoite alle, esimerkiksi 192.168.1.20.
+518|Tietokoneesi osoite
+519|Tekoälyt pöydässä
+520|Koordinaattori
+521|Olen vähintään 18-vuotias
+526|Viestisi ovat loppumassa.
+527|Tälle päivälle ei ole enää viestejä. Huomenna saat uudet.
+528|Aikasi on loppumassa.
+529|Tälle viikolle ei ole enää aikaa. Uusi aika alkaa maanantaina.
+530|Puhelu käydään palvelussa {service} omalla tililläsi. CollabRater ei välitä puhelua eikä näe sitä.
+531|Aloita uusi puhelu
+532|Liitä kutsulinkki
+533|Liity puheluun
+534|Tämä ei ole palvelun {service} linkki. Kopioi koko linkki kutsusta.
+535|Video
+536|Tämä video on yli 14 Mt. Valitse lyhyempi tai leikkaa sitä ensin videoeditorissa.
+537|Oikeudelliset tiedot
+538|CollabRateria ylläpitää B².
+539|Osoite lisätään ennen kuin CollabRater tulee myyntiin.
+540|Tämä aloittaa sähköpostin omalla tililläsi. Tarkistat ja lähetät sen siellä. CollabRater ei koskaan näe postilaatikkoasi.
+541|Vastaanottaja
+542|Aihe
+543|Viesti
+544|Viimeistele sähköposti:
+545|Oma sähköpostisovellus
+546|Lähetä sähköpostilla
+547|Teksti on liian pitkä täytettäväksi automaattisesti, joten se kopioitiin. Liitä se sähköpostiin.
+548|Mikään sähköpostisovellus ei avautunut. Kokeile Gmailia tai Outlookia.
+549|Yhteydet
+550|Tämä avaa palvelun {service} omalla tililläsi. CollabRater ei koskaan kirjaudu sinne.
+551|Avaa {service}
+552|Liitä jaetun tiedoston linkki
+553|Tämä toimii, kun kuka tahansa linkin saanut voi avata tiedoston. Tiedoston teksti menee tekoälyillesi seuraavan viestisi mukana.
+554|Lisää viestiini
+555|Linkkiä ei voitu lukea. Käytä linkkiä palvelun {service} tiedostoon, jonka kuka tahansa linkin saanut voi avata.
+556|Anna tiedosto tekoälyillesi napauttamalla viestikentän vieressä olevaa plussaa ja sitten Tiedostot. Useimmissa puhelimissa siellä on myös pilvitallennustilasi. Lataa tiedosto tietokoneella ensin.
+557|Kiinnitä ylös
+558|Irrota
+559|Siirry uusimpaan viestiin
+560|Muuta ja kysy uudelleen
+561|Puhu
+562|Lopeta puhuminen
+563|Fontti
+564|Selkeä ja helppolukuinen
+565|Luo kuva
+566|Syvällinen tutkimus
+567|Mieti pidempään
+568|Opiskele ja opi
+569|Kirjoitustyyli
+570|Virallinen
+571|Ystävällinen
+572|Yksinkertaiset sanat
+573|Kirjoita puheeni
+574|Tallennettu: {place}
+575|Kuvan luomiseen tarvitset oman ChatGPT- tai Gemini-avaimen. Yritys veloittaa jokaisesta kuvasta.
+576|Yritys, jonka tekoäly {ai} on, haluaa vahvistaa tilisi ennen kuvien luomista. Se tehdään yrityksen verkkosivulla, josta avain hankitaan.
+1001|CollabRater-koodisi
+1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
+1003|Kirjautuminen CollabRateriin
+1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
+1005|CollabRater-tilisi on valmis
+1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.

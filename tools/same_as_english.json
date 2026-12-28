@@ -106,5 +106,25 @@
   "filter",
   "download",
   "videoFile"
+ ],
+ "ro": [
+  "editor",
+  "model",
+  "normal",
+  "mixer",
+  "screenFont",
+  "styleFormal"
+ ],
+ "hr": [
+  "model",
+  "screenFont"
+ ],
+ "sl": [
+  "model",
+  "filter"
+ ],
+ "bg": [],
+ "fi": [
+  "videoFile"
  ]
 }
