@@ -244,7 +244,7 @@ export const mailWords = {
   "你的 CollabRater 驗證碼",
   "你的 CollabRater 驗證碼是 {code}\n\n{minutes} 分鐘內有效。請勿告訴任何人。\n\n如果你沒有請求此驗證碼，請忽略這封郵件。",
   "登入 CollabRater",
-  "有人嘗試用此電子郵件登入 CollabRater，但它還沒有帳戶。\n\n如果是你本人，請開啟應用並選擇「建立帳戶」。如果不是，請忽略這封郵件。",
+  "有人嘗試用此電子郵件登入 CollabRater，但它還沒有帳戶。\n\n如果是你本人，請開啟應用程式並選擇「建立帳戶」。如果不是，請忽略這封郵件。",
   "你的 CollabRater 帳戶已就緒",
   "輪到你了。請開啟 CollabRater 並用此電子郵件登入。"
  ]
