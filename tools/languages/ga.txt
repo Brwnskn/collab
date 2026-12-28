@@ -164,7 +164,7 @@
 164|Íseal
 165|Taispeáin téacs a d’fhéadfadh a bheith cosúil le scríbhneoireacht meaisín
 166|Is moladh é seo, agus is minic a bhíonn na seiceálacha seo mícheart.
-167|Déan príomh-IS de
+167|Déan príomh-IS di
 168|An freagra is faide, i gcomharthaí
 169|Meánach
 170|D’úsáid tú 20 teachtaireacht an lae inniu leis na IS teoranta saor in aisce. Teorainn CollabRater féin í seo, agus athshocraítear í ag meán oíche. Is féidir leat leanúint ar aghaidh le d’eochair féin.
@@ -236,7 +236,7 @@
 236|Tugtha ar ais: {count}
 237|Athbhreithnigh an cód seo
 238|Babhtaí breise idir na IS
-239|0 · Freagraíonn an príomh-IS
+239|0 · Freagraíonn an phríomh-IS
 240|Fógraí
 241|Úsáid d’eochracha IS féin
 242|IS teoranta saor in aisce
@@ -270,12 +270,12 @@
 270|Níor seoladh é seo, mar sáraíonn sé ár riail in aghaidh an fhuatha. Fág an chuid sin amach. Má leanann sé seo, féadfar do chuntas a chur ar fionraí. Is féidir leat scríobh chugainn má cheapann tú gur botún é.
 271|Níl íocaíocht oscailte fós. Níor gearradh aon táille ort.
 272|Mol príomh-IS le haghaidh:
-273|Is é {name} an príomh-IS anois. Is féidir leat é a athrú.
+273|Is í {name} an phríomh-IS anois. Is féidir leat í a athrú.
 274|Shroich {old} a theorainn, mar sin ghlac {next} leis. Téann an comhrá seo chuig {next} anois.
 275|Sealadach
 276|Comhrá sealadach
 277|Ní shábháiltear an comhrá seo. Imíonn sé nuair a dhúnann tú an aip.
-278|Cuir an príomh-IS thar a theorainn
+278|Cuir an phríomh-IS thar a theorainn
 279|Triail agus sábháil
 280|Ídigh uaireanta na seachtaine seo
 281|Ídigh teachtaireachtaí an lae inniu
