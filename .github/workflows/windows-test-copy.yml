@@ -28,6 +28,8 @@ jobs:
         working-directory: .
       - run: flutter pub get && flutter gen-l10n
       # Notices about features Flutter will move later do not stop the build. Errors and warnings do.
+      - run: python3 tools/check_languages.py
+        working-directory: .
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - uses: actions/setup-node@v4

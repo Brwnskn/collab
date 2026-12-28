@@ -1535,10 +1535,10 @@ void main() {
     });
 
     test('every language can be picked, and Chinese in both kinds of writing', () {
-      for (final code in ['de', 'el', 'ar', 'ru', 'hi', 'bn', 'zh', 'zh_Hant', 'ja']) {
+      for (final code in ['de', 'el', 'ar', 'ru', 'hi', 'bn', 'zh', 'zh_Hant', 'ja', 'tr', 'uk']) {
         expect(appLanguages, contains(code));
       }
-      expect(appLanguages, hasLength(31));
+      expect(appLanguages, hasLength(33));
       expect(appLocales.map(codeOf).toSet(), appLanguages.keys.toSet());
       expect(codeOf(localeFor('zh_Hant')), 'zh_Hant');
     });
@@ -1853,6 +1853,19 @@ void main() {
     expect(basicLocaleListResolution(const [Locale('ko', 'JP')], appLocales), const Locale('en'));
     expect(basicLocaleListResolution(const [Locale('de', 'AT')], appLocales), const Locale('de'));
     expect(appLocales.toSet(), AppLocalizations.supportedLocales.toSet());
+  });
+
+  testWidgets('a new person sees the first page in the language of the device, before any email is asked for', (tester) async {
+    addTearDown(tester.platformDispatcher.clearLocalesTestValue);
+    for (final code in appLanguages.keys) {
+      final device = localeFor(code);
+      tester.platformDispatcher.localesTestValue = [device];
+      final world = await open(tester);
+      final words = await AppLocalizations.delegate.load(device);
+      expect(find.text(words.welcomeTitle), findsOneWidget, reason: code);
+      expect(find.text(words.create), findsOneWidget, reason: code);
+      await close(tester, world);
+    }
   });
 
   group('Linux', () {

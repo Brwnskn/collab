@@ -1,0 +1,32 @@
+{
+ "*": [],
+ "de": [
+  "code",
+  "chat",
+  "editor",
+  "mild",
+  "normal",
+  "bots",
+  "botName",
+  "filter",
+  "videoFile"
+ ],
+ "el": [
+  "email"
+ ],
+ "fr": [
+  "code",
+  "normal",
+  "bots",
+  "sources",
+  "minutes",
+  "volume",
+  "photos",
+  "emailWords"
+ ],
+ "tr": [
+  "model",
+  "normal",
+  "videoFile"
+ ]
+}

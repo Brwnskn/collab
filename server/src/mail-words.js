@@ -216,6 +216,22 @@ export const mailWords = {
   "Ditt CollabRater-konto är klart",
   "Det är din tur. Öppna CollabRater och logga in med den här e-postadressen."
  ],
+ "tr": [
+  "CollabRater kodun",
+  "CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.",
+  "CollabRater girişi",
+  "Biri bu e-postayla CollabRater’a girmeye çalıştı ama henüz bir hesabı yok.\n\nBu sensen uygulamayı aç ve Hesap oluştur’u seç. Değilse bu e-postayı dikkate alma.",
+  "CollabRater hesabın hazır",
+  "Sıra sende. CollabRater’ı aç ve bu e-postayla giriş yap."
+ ],
+ "uk": [
+  "Ваш код CollabRater",
+  "Ваш код CollabRater: {code}\n\nВін діє {minutes} хвилин. Нікому його не повідомляйте.\n\nЯкщо ви не запитували код, не зважайте на цей лист.",
+  "Вхід у CollabRater",
+  "Хтось спробував увійти в CollabRater із цією адресою, але облікового запису для неї ще немає.\n\nЯкщо це були ви, відкрийте застосунок і виберіть «Створити обліковий запис». Якщо ні, не зважайте на цей лист.",
+  "Ваш обліковий запис CollabRater готовий",
+  "Надійшла ваша черга. Відкрийте CollabRater і ввійдіть із цією адресою."
+ ],
  "zh": [
   "你的 CollabRater 验证码",
   "你的 CollabRater 验证码是 {code}\n\n{minutes} 分钟内有效。请勿告诉任何人。\n\n如果你没有请求此验证码，请忽略这封邮件。",
