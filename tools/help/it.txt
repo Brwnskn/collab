@@ -1,0 +1,413 @@
+# Per iniziare
+## Installare CollabRater
+1. Apri lo store di app del tuo dispositivo e cerca CollabRater, scritto in una sola parola.
+2. Scegli Installa e attendi che finisca.
+3. Apri CollabRater. La pagina iniziale resta visibile durante il caricamento, poi puoi accedere.
+CollabRater funziona su Windows e su Android 7 o versioni successive.
+## Installare una copia di prova privata su Android
+1. Apri il file che hai ricevuto.
+2. Se Android lo chiede, consenti l’installazione da questa origine. Android può anche mostrarti un avviso, perché una copia di prova non viene da uno store.
+3. Apri l’app. Mostra un numero che appartiene al tuo telefono. Invia quel numero alla persona che ti ha dato la copia.
+4. Incolla il codice che ti rimanda e apri CollabRater.
+Un codice funziona su un solo telefono e scade in un giorno stabilito.
+## Creare il tuo account
+1. Scegli Crea account.
+2. Scegli il mese e l’anno in cui sei nato, spunta la casella che dice che hai almeno 18 anni e tocca Continua. La tua data di nascita non viene salvata.
+3. Leggi l’avviso di sicurezza e accettalo.
+4. Scrivi la tua email. Ti inviamo un codice di 6 cifre.
+5. Scrivi il codice. Vale per 10 minuti.
+6. Leggi le condizioni d’uso e l’informativa sulla privacy, spunta la casella e tocca Accetta e continua. Per rileggerle più tardi, apri Impostazioni e cerca Sicurezza.
+Non c’è nessuna password da ricordare. Nei giorni di grande affluenza, i nuovi utenti potrebbero dover aspettare il proprio turno. Ti scriviamo quando arriva il tuo.
+## Accedere da un altro dispositivo
+Installa CollabRater su quel dispositivo, scegli Ho già un account e scrivi la stessa email. Il tuo piano viene con te. Le tue chat e i tuoi documenti no, perché restano sul dispositivo dove li hai creati. Per spostarli, usa Fai un backup sul vecchio dispositivo e Ripristina su quello nuovo.
+## La tua prima chat
+1. Scegli fino a tre IA dall’elenco, oppure tieni le tre già scelte.
+2. Scrivi quello che vuoi nella casella del messaggio.
+3. Tocca Invia.
+L’IA principale risponde per il gruppo. Un’IA di supporto interviene quando ha qualcosa da aggiungere o non è d’accordo.
+
+# La Tavola rotonda
+## Che cos’è la Tavola rotonda
+La Tavola rotonda siete tu e fino a tre IA in un’unica conversazione. Sei tu a condurre, quindi hai sempre un posto e decidi chi altro si siede.
+Apri il menu a sinistra per vedere chi è al tavolo. Tocca Tavola rotonda per aprire o chiudere l’elenco. Il numero accanto mostra quanti dei tre posti per le IA sono occupati.
+## Schermi piccoli
+Su un telefono piccolo, o con il telefono in orizzontale, si vede una schermata alla volta. Quando ne apri una, si chiude quella di prima.
+1. Tocca le persone in alto per aprire la Tavola rotonda. Mostra ogni IA e che cosa sta facendo.
+2. Tocca il riquadro di un’IA per aprire la sua conversazione.
+3. Tocca la X, o il pulsante Indietro del telefono, per tornare alla chat.
+Niente si ferma quando si chiude una schermata. Le IA continuano a lavorare e quello che hai scritto resta nella casella del messaggio. C’è più spazio se tieni il telefono in verticale.
+## Chi ha quale colore
+Ogni IA ha il suo colore. Il suo riquadro e i suoi messaggi hanno quel colore sullo sfondo, e si vede sempre anche il suo nome. Sui colori scuri il testo diventa bianco. Il tuo riquadro e i tuoi messaggi sono bianchi con il testo nero.
+I piccoli volti in alto hanno gli stessi colori. Sono disegni, non persone reali. Tocca un volto per aprire la conversazione di quell’IA.
+Per cambiare il colore di un’IA, apri il menu, tocca il nome dell’IA sotto Tavola rotonda, tocca Colore e scegline uno dei 160. Per vedere il colore di ogni chatbot, apri il menu, tocca Altro e poi Colori dei chatbot. I messaggi che ha già scritto mantengono il colore che avevano.
+## Aggiungere o togliere un’IA
+Per aggiungerne una, tocca Scegli le tue IA sotto Tavola rotonda e spuntala. Per toglierne una, tocca la X nel suo riquadro. Un’IA resta sempre. Prima aspetta che le IA abbiano finito di rispondere. Il piano gratuito ha tre posti per le IA, quello a pagamento ne ha otto.
+## I quattro pulsanti sotto il nome di un’IA
+Apri il menu e tocca il nome di un’IA sotto Tavola rotonda. Compaiono quattro pulsanti. Li vedi anche quando apri il riquadro di un’IA.
+Istruzioni: spiega all’IA qual è il suo compito in questa chat.
+Aggiungi: crea un bot che lavora dietro questa IA.
+Elimina: toglie un bot. Il lavoro che ha finito resta.
+Privata: parla da solo con questa IA.
+Sotto ci sono i bot dell’IA, e anche Rendi principale, Sostituisci e Colore.
+## Che cosa succede quando sostituisci un’IA?
+Apri il menu, tocca il nome dell’IA, tocca Sostituisci e scegli un’altra IA. La nuova prende il posto, il compito e la guida. Non devi ricominciare da capo. La conversazione mostra chi è uscito e chi è entrato, e tutto quello che ha scritto la vecchia IA resta dov’era, con il suo colore.
+La nuova IA riceve la conversazione precedente del gruppo, fin dove riesce a contenerla. Se la conversazione è troppo lunga, una riga ti dice che ha ricevuto solo la parte più recente. L’intera conversazione resta sempre sul tuo dispositivo. Alla nuova IA vengono detti i nomi dei file che hai aggiunto prima, ma non il loro contenuto. Per inviarne uno, tocca il pulsante più e poi Fonti. Con un’IA a pagamento, inviare la conversazione precedente può aumentare i tuoi costi.
+
+# La tua squadra di IA
+## IA con una chiave gratuita
+Ogni IA ha bisogno di una chiave, e alcune aziende la danno gratis. Negli Stati Uniti puoi avere chiavi gratuite per Gemini, GPT-OSS 20B e Mistral Small. In Europa, nel Regno Unito e in Svizzera sono GPT-OSS 20B e Mistral Small. Nel Sud-est asiatico c’è anche SEA-LION.
+Le chiavi gratuite hanno limiti stabiliti dall’azienda. Quando una si esaurisce, aspetta o usa un’altra IA.
+Google e Mistral possono usare quello che scrivi con una chiave gratuita per migliorare le loro IA. Non inviare loro niente di privato.
+## IA a pagamento
+ChatGPT, Claude e Perplexity ti fanno pagare quello che usi con la tua chiave. In Europa, nel Regno Unito e in Svizzera lo fa anche Gemini. Paghi direttamente quell’azienda. CollabRater non aggiunge nulla a quel conto.
+## Scegli le tue IA
+Apri il menu, tocca Altro e poi IA. Oppure tocca Scegli le tue IA sotto Tavola rotonda. Spuntane fino a tre, in qualsiasi combinazione di gratuite e a pagamento. Per cambiarne una, togli prima la sua spunta e poi spuntane un’altra.
+## Scegliere l’IA principale
+L’IA principale risponde per il gruppo, così ricevi una risposta chiara invece di tre. Tocca Rendi principale accanto a un’IA per cambiarla. Non sai quale scegliere? In Suggerisci un’IA principale per, scegli il tipo di lavoro e CollabRater ne indica una brava in quello.
+## Dare un compito a ogni IA
+Apri il menu, tocca il nome dell’IA sotto Tavola rotonda e poi Istruzioni. Scrivi lì un compito breve, come «controlla i numeri» o «scrivi per principianti». È facoltativo e puoi cambiarlo quando vuoi.
+## Lasciare che le IA ne discutano
+I Giri aggiuntivi tra le IA stabiliscono quanto le IA discutono prima che tu riceva la risposta. Con 0, l’IA principale risponde subito. Con 1, 2 o 3, prima si confrontano. Più giri richiedono più tempo, usano più messaggi e costano di più con la tua chiave.
+
+# Le tue chiavi
+## Che cos’è una chiave
+CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.
+## Aggiungere una chiave
+1. Apri Impostazioni e poi Chiavi.
+2. Trova l’IA che vuoi e tocca il pulsante che apre la sua pagina delle chiavi.
+3. Accedi lì, crea una nuova chiave e copiala.
+4. Torna indietro, incolla la chiave e tocca Prova e salva.
+CollabRater prova la chiave prima di salvarla.
+## Dove trovare ogni chiave
+Gemini: aistudio.google.com/apikey. Gratis fuori da Europa, Regno Unito e Svizzera.
+GPT-OSS 20B: console.groq.com/keys. Gratis. L’azienda è Groq.
+Mistral Small: console.mistral.ai/api-keys. Gratis, ma chiede il tuo numero di telefono.
+SEA-LION: playground.sea-lion.ai. Gratis, con accesso tramite Google.
+ChatGPT: platform.openai.com/api-keys. Paghi OpenAI.
+Claude: platform.claude.com/settings/keys. Paghi Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Paghi Perplexity.
+## Usare i crediti del tuo piano Claude
+I piani Max, Ultra e Team di Claude includono crediti che puoi usare qui: 100 dollari al mese con Max, 200 con Ultra e fino a 500 condivisi con Team. Claude Free e Pro non li includono. Chi si è appena abbonato aspetta 7 giorni.
+1. In un browser web, apri claude.ai, poi Settings, poi Billing. Con un piano Team, un proprietario apre Organization settings, poi Billing.
+2. In API credits, scegli Link organization. Scegli la tua organizzazione di Claude Console o creane una. In seguito solo l’assistenza di Claude può cambiarla.
+3. Apri platform.claude.com/settings/keys e crea una chiave in quella stessa organizzazione.
+4. In CollabRater, apri Impostazioni e poi Chiavi. Incolla la chiave sotto Claude e tocca Prova e salva.
+Lascia disattivata la ricarica automatica (auto-reload) nella pagina di fatturazione di Claude. Così il lavoro si ferma quando i crediti finiscono, invece di farti pagare. Dopo vengono usati i crediti che hai comprato tu. Quello che non usi non passa al mese successivo.
+## Usare i crediti del tuo piano Google AI
+Google AI Pro include 10 dollari al mese in crediti Gemini, e Ultra ne include 40 o 100. Qui funzionano con una chiave Gemini a pagamento.
+1. Apri aistudio.google.com con l’account Google personale che paga il piano.
+2. Segui i passaggi per richiedere i tuoi crediti. Di solito Google chiede un deposito di 5 dollari.
+3. Crea lì una chiave a pagamento e imposta un tetto di spesa mensile.
+4. In CollabRater, apri Impostazioni e poi Chiavi. Incolla la chiave sotto Gemini e tocca Prova e salva.
+Quando i crediti finiscono, Google usa poi il tuo deposito.
+## Spendere meno con la tua chiave
+Usa le IA gratuite per i lavori piccoli e tieni un’IA a pagamento per la parte difficile, come guidare il gruppo. Le chat brevi costano meno di quelle lunghe, perché i messaggi precedenti vengono inviati di nuovo ogni volta.
+## Chi è responsabile delle tue chiavi
+Tu. CollabRater non fornisce chiavi e non ne è responsabile, né del modo in cui vengono usate né di quanto costano. Segui le regole dell’azienda che ti ha dato la chiave e non condividerla mai.
+## Tenere al sicuro le tue chiavi
+Le tue chiavi restano bloccate su questo dispositivo e non arrivano mai a CollabRater. Per una protezione in più, tocca Proteggi le mie chiavi con una password. Poi la scrivi una volta ogni volta che apri l’app. Una password persa non si può recuperare, ma puoi aggiungere di nuovo le tue chiavi. Non condividere mai una chiave con nessuno.
+## Tenere d’occhio la spesa
+CollabRater non tiene traccia di quanto ti fanno pagare le aziende di IA, perché i loro prezzi possono cambiare in qualsiasi momento. Guarda il tuo conto sul sito di ogni azienda. La maggior parte ti permette di impostare lì un limite di spesa. Fallo prima di usare una chiave a pagamento.
+
+# Chattare
+## Inviare un messaggio
+Scrivi nella casella del messaggio e tocca Invia. Su un computer, Invio manda il messaggio e Maiusc+Invio va a capo. Mentre le IA lavorano, Invia diventa Ferma.
+## Chiedere a una sola IA
+I tuoi messaggi vanno a tutte le IA al tavolo. Per chiedere a una sola, tocca il suo riquadro sopra la conversazione. Allora risponde solo quell’IA. Tocca di nuovo il riquadro per tornare a parlare con tutte. Questo non è privato: le altre IA possono comunque leggere quello che scrivi lì. Per parlare da solo con un’IA, usa Privata.
+## Aggiungere un file
+Tocca il pulsante più accanto alla casella del messaggio. Scegli Fotocamera, Foto, Video o File. Un file può arrivare a 10 MB e un video a 14 MB. Fonti, nello stesso menu, elenca tutti i file che hai aggiunto a questa chat, così puoi riusarne uno. CollabRater legge testo, codice, Word, Excel, PDF e immagini. Le IA gratuite leggono testo, codice, Word ed Excel. Le immagini richiedono un’IA a pagamento con la tua chiave, e anche i PDF. Perplexity legge le immagini ma non i PDF.
+## Allegare un video
+1. Tocca il pulsante più accanto alla casella del messaggio e scegli Video.
+2. Scegli un video dal tuo dispositivo. Può arrivare a 14 MB. Se il tuo è più grande, taglialo prima nell’editor video.
+3. Scrivi che cosa vuoi sapere e tocca Invia.
+Solo Gemini con la tua chiave può guardare un video. Qualsiasi altra IA ti dice che non può leggere il file. Il video va direttamente dal tuo dispositivo all’azienda di IA, mai attraverso di noi.
+## Parlare invece di scrivere
+Tocca il microfono. Se te lo chiede, scegli Scrivi quello che dico. Poi parla. Le tue parole entrano nella casella del messaggio e non viene inviato nulla finché non tocchi Invia. Il tuo dispositivo trasforma la voce in testo, e per farlo può usare Microsoft, Google o il produttore del dispositivo. CollabRater non ti registra mai.
+## Ascoltare le risposte
+Tocca Ascolta sotto una risposta, oppure Ascolta tutta la chat. Ogni IA ha la sua voce se il tuo dispositivo ha abbastanza voci. Puoi scegliere le voci e la velocità di lettura nelle Impostazioni. Tocca Ferma le voci per interrompere.
+## Cercare sul web
+Tocca il pulsante dei controlli accanto a Piano comune e attiva Ricerca web. Funziona per le IA che usano la tua chiave e può avere un costo in più. Le fonti sono elencate sotto la risposta, e puoi toccarle per aprirle.
+## Ottenere un’unica risposta
+Quando ha risposto più di un’IA, tocca Unisci in una sola risposta. Ricevi un’unica risposta fatta con tutte.
+## Controllare le affermazioni
+Tocca Controlla le affermazioni per far esaminare le risposte in cerca di fatti dubbi. Il Guardiano lo fa da solo finché è attivo. Le sue segnalazioni sono avvisi, non prove, e ogni controllo usa messaggi in più. Controlla tu tutto ciò che è importante.
+## Chat temporanee
+Tocca Chat temporanea per qualcosa che non vuoi conservare. Non viene salvata e sparisce quando chiudi l’app.
+## Trovare, rinominare ed eliminare le chat
+Le tue chat sono elencate nel menu a sinistra. Scrivi in Cerca nelle chat per trovarne una. Tocca i tre puntini accanto a una chat per rinominarla, spostarla in un progetto, salvarla o eliminarla. L’eliminazione non si può annullare.
+## Salvare una chat come Word o PDF
+Tocca i tre puntini accanto alla chat, poi Salva come Word o Salva come PDF.
+## Dove vanno i file scaricati
+I file scaricati vanno in una cartella chiamata CollabRater, dentro la cartella dei download del tuo dispositivo. L’app crea le cartelle da sola:
+Pictures contiene Created, per le immagini fatte da un’IA, e Added, per le tue. Documents contiene Word, PDF e testo. Audio, Video e Backups contengono il resto.
+Niente viene sostituito. Se un nome esiste già, il nuovo file riceve un numero. Un messaggio ti dice in quale cartella è finito. I telefoni con Android 9 o precedente ti chiedono invece dove salvare.
+## Gli strumenti nel pulsante più
+Tocca il pulsante più accanto alla casella del messaggio. Sotto i file trovi questi strumenti:
+Crea un’immagine: descrivila e tocca Invia. Ti serve la tua chiave ChatGPT o Gemini, e quell’azienda ti fa pagare ogni immagine. OpenAI può chiederti prima di verificare il tuo account.
+Ricerca web: attivala o disattivala per questa chat. Funziona per le IA che usano la tua chiave e può avere un costo in più.
+Ricerca approfondita: una risposta più lunga con le sue fonti. Usa la ricerca web per le IA che usano la tua chiave.
+Pensa più a lungo: per le domande difficili. La risposta richiede più tempo.
+Studia e impara: ti insegna passo dopo passo invece di darti la risposta pronta.
+Editor di testo: apre una pagina su cui scrivere.
+Stile di scrittura: normale, breve, lungo, formale, amichevole o con parole semplici.
+Crea un’immagine, Ricerca approfondita, Pensa più a lungo e Studia e impara valgono per un solo messaggio. Un’etichetta sopra la casella del messaggio mostra quale è attivo. Tocca la sua X per disattivarlo.
+
+# Il piano comune
+## Che cos’è il piano comune
+Ogni chat ha un solo piano comune, così non ti ritrovi con tre piani diversi. Le IA propongono modifiche. Niente entra nel piano finché non lo approvi tu.
+## Approvare o rifiutare
+Una proposta compare sotto la risposta con due pulsanti, Approva e Rifiuta. Un numero rosso sul pulsante Piano comune mostra quante aspettano una tua decisione.
+## Cambiare il piano da te
+Apri Piano comune. Tocca la matita per modificare una riga, il cestino per toglierla o Aggiungi al piano per scriverne una tua. Quando è pronto, copialo o salvalo come Word o PDF.
+
+# L’editor di testo
+## Scrivere un documento
+Apri il menu, tocca Strumenti e poi Editor di testo. Si apre sulla lavagna. Tocca la X per toglierlo. Tocca il nome in alto per rinominare il documento. Il tuo lavoro si salva da solo mentre scrivi. Puoi scrivere anche senza internet.
+## Cambiare l’aspetto
+Usa la barra in alto per il carattere, la dimensione, il grassetto, il corsivo, la sottolineatura, i titoli e gli elenchi. Fai scorrere la barra di lato per vederla tutta. I caratteri sono Arial, Calibri, Georgia, Times New Roman, Verdana e Courier New. Il tuo carattere abituale si trova in Impostazioni, sotto Editor.
+## Migliora il mio testo
+Tocca Migliora il mio testo. Sul telefono è la bacchetta magica in alto. CollabRater propone modifiche e spiega il motivo di ognuna. Tocca Accetta, Ignora o Io scrivo così. L’ultima insegna all’editor a lasciare stare le tue parole. Per questo serve un’IA. Il resto dell’editor funziona senza.
+## Testo che può sembrare scritto da una macchina
+L’editor può segnalare un testo che può sembrare scritto da una macchina. Questi controlli sbagliano spesso, quindi considerali solo un suggerimento. Puoi disattivarli nelle Impostazioni.
+## Spostare il testo tra la chat e l’editor
+Sotto qualsiasi risposta, tocca All’editor. La risposta diventa un documento a sé in Lavori finiti e si apre lì. Dall’editor, apri il menu con i tre puntini e tocca Invia alla chat.
+## Salvare, esportare ed eliminare
+I tuoi documenti restano nell’app. Per una copia da condividere o stampare, apri il menu con i tre puntini e tocca Salva come Word o Salva come PDF. Nuovo documento ed Elimina sono nello stesso menu.
+
+# Squadre di bot
+## Che cos’è una squadra
+Un’IA della Tavola rotonda può gestire dei bot suoi. Tu parli con il responsabile e i suoi bot lavorano dietro di lui. Una sola chiave fa funzionare un responsabile e tutti i suoi bot, quindi non ti serve un account per ciascuno.
+I bot si creano in CollabRater. Un bot è un nome, un compito e un’IA che lo fa funzionare. I bot che crei sono disponibili in ogni chat.
+## Creare una squadra, passo dopo passo
+Questo esempio usa ChatGPT, Claude e Gemini. Qualsiasi IA con una chiave funziona allo stesso modo.
+1. Aggiungi una chiave per ogni IA, poi metti tutte e tre alla Tavola rotonda.
+2. Apri il menu e tocca ChatGPT. Tocca Istruzioni e scrivi: Guidi il lavoro principale. Controlla il lavoro di ogni bot.
+3. Tocca Aggiungi. Dai al bot un nome e un compito. Scegli quale IA lo fa funzionare. Con Quanti come questo ne crei fino a 20 in una volta.
+4. CollabRater prova la chiave e ti dice se può far funzionare dei bot. Tocca Aggiungi un bot.
+5. Fai lo stesso sotto Claude. Le sue istruzioni potrebbero essere: Esamina il lavoro e trova i problemi.
+6. Dai a Gemini queste istruzioni: Controlla che cosa è sfuggito agli altri. Non ha bisogno di bot.
+Comincia con due bot per ogni responsabile. Aggiungine altri quando funziona bene.
+## Dare un lavoro alla squadra
+1. Tocca Lavoro di squadra sotto la casella del messaggio. Su un telefono piccolo si trova nel menu, sotto Tavola rotonda.
+2. Il coordinatore chiede: Che cosa creiamo? Scrivi la tua risposta e inviala.
+3. Chiede: Che cosa vuoi fare? Rispondi anche a questo. Nessun compito parte prima che tu abbia risposto a entrambe.
+4. Vedi un elenco di chi farebbe che cosa e con la chiave di chi. Togli un compito con la sua X.
+5. Tocca Avvia la squadra. Prima di questo non parte niente.
+Il coordinatore è l’IA che divide il lavoro. Ne basta una gratuita. Sceglila con il pulsante dei controlli accanto a Piano comune.
+## Mentre la squadra lavora
+Puoi continuare a parlare con le IA. Un puntino e una parola accanto a ogni bot mostrano se sta aspettando, sta lavorando, ha finito, si è fermato o non è riuscito. Tocca un bot per leggere il suo lavoro.
+Un responsabile controlla il lavoro di ogni bot e rimanda indietro quello debole. Decidi tu quante volte, con il pulsante dei controlli accanto a Piano comune.
+Tieni aperta l’app. Un telefono può mettere in pausa un’app in secondo piano. Se succede, riapri CollabRater e tocca Continua.
+## Fermare una squadra
+Tocca il pulsante quadrato accanto alla casella del messaggio. Ferma le IA e tutti i bot. Il lavoro finito resta. Tocca Continua per proseguire o Annulla per chiudere.
+## Che cosa fa il filtro
+Due IA possono essere d’accordo su qualcosa di falso. Il filtro è l’ultima IA al tuo tavolo che non è la principale. Non decide i pareggi. Cerca affermazioni false, inventate o senza nulla a sostegno, e l’IA principale le corregge prima che il lavoro vada avanti.
+Ha bisogno di almeno due IA al tavolo. Può comunque sfuggirgli qualcosa, quindi controlla ciò che conta.
+## Chi paga i bot
+Tu, con le tue chiavi. Paghi direttamente l’azienda di IA, e CollabRater non aggiunge mai nulla a quel conto, non lo controlla e non lo vede. Un bot non funziona mai senza una tua chiave.
+Più bot significano più consumo. Prima di avviare una squadra, imposta un limite di spesa sul sito di ogni azienda di IA. Quando aggiungi un bot con una chiave a pagamento, un pulsante ti porta lì.
+Per spendere meno, fai dirigere un’IA potente e dai ai bot una chiave gratuita o un modello economico. I bot con una chiave gratuita ne condividono il limite, quindi potrebbero dover aspettare.
+## Usare IA gratuite sul tuo computer
+Ollama è un programma gratuito che fa funzionare le IA sul tuo computer. Nessuno te le fa pagare e quello che scrivi resta a casa tua.
+1. Installa Ollama da ollama.com sul tuo computer. Al computer servono circa 16 GB di memoria.
+2. In Ollama, scarica un’IA come gpt-oss:20b.
+3. Nelle impostazioni di Ollama, consenti l’accesso dalla tua rete.
+4. In CollabRater, apri Impostazioni, poi Chiavi, e trova Ollama. Scrivi l’indirizzo del tuo computer, come 192.168.1.20, e tocca Prova e salva.
+Il telefono e il computer devono essere sulla stessa rete Wi-Fi. I bot lì lavorano a turno, quindi sono più lenti.
+
+# Conversazioni private
+## Parlare da solo con un’IA
+Apri il menu, tocca il nome di un’IA e poi Privata. La schermata principale si chiude e se ne apre una per voi due, con il nome dell’IA in alto nel suo colore. Tocca Chiudi privata per tornare indietro.
+Le altre IA non ricevono mai quello che si dice lì. L’IA con cui parli conosce la conversazione del gruppo, finché è seduta al tavolo. Il controllo di sicurezza lo fa quella stessa IA.
+Quello che hai scritto nella casella del messaggio del gruppo ti aspetta lì.
+## Condividere un messaggio privato
+Tocca Condividi con il tavolo sotto un messaggio. CollabRater te lo chiede prima. Solo quel messaggio va al gruppo.
+## Dare un compito a un solo bot
+Nella schermata privata vedi i bot di quell’IA. Tocca il blocco appunti accanto a un bot, scrivi il compito e invialo. Il risultato torna nella schermata privata.
+## Quando l’IA lascia il tavolo
+La tua conversazione privata resta. Apri il menu e la trovi sotto Tavola rotonda.
+
+# Lavori finiti e strumenti
+## Trovare, modificare e scaricare i lavori finiti
+Tocca il pulsante con la scatola accanto a Piano comune, oppure Lavori finiti nel menu. Elenca quello che le tue squadre hanno finito e le risposte che hai aperto nell’editor, a partire dalle più recenti.
+Toccane uno per aprirlo. Puoi modificarlo lì, e si salva da solo. Per scaricarlo, tocca la freccia accanto e scegli Word, PDF o testo. Per questo non serve nessuna IA.
+## Finestre che si chiudono da sole
+Quando una squadra finisce, il suo lavoro si apre da solo. Dopo 30 secondi di inattività quella finestra si richiude, per non occupare spazio. Negli ultimi dieci secondi ti viene chiesto.
+Tieni aperta: resta finché non la chiudi.
+Chiudi: si chiude subito.
+Se non fai nulla, si chiude. Il tuo lavoro viene sempre conservato e niente smette di funzionare.
+Toccare, scorrere o scrivere fa ripartire i 30 secondi. Una finestra che hai aperto tu non si chiude mai da sola. Per cambiare il tempo, apri Impostazioni e cerca Gestione delle finestre. Puoi scegliere da 10 secondi a 30 minuti.
+## Fonti
+Le fonti sono i file che hai aggiunto e quello che hai detto alle IA di ricordare. Sugli schermi più grandi di 8 pollici sono elencate sotto i tuoi lavori finiti. Con più di cinque lavori finiti, si spostano per fare spazio. Su ogni dispositivo, il pulsante più le contiene tutte.
+## Strumenti
+Gli strumenti si mettono sulla lavagna quando servono. Apri il menu e tocca Strumenti. Toccane uno per portarlo sulla lavagna e tocca la sua X per toglierlo.
+Nell’elenco ci sono l’editor di testo, il mixer, l’editor audio, l’editor video e i pulsanti per le videochiamate con Google Meet, Microsoft Teams e Zoom.
+## Mixare i suoni
+Il mixer ha 3, 5, 7, 11, 17 o 19 canali. Apri un suono in un canale, poi imposta il volume, quanto sta a sinistra o a destra e quando comincia. Tocca Riproduci per ascoltarlo e Salva come WAV per conservarlo. Funziona su telefoni e tablet Android.
+## Tagliare un suono o un video
+Nell’editor audio puoi tagliare le due estremità di un suono, cambiarne il volume e farlo entrare e uscire in dissolvenza. Nell’editor video puoi tagliare le due estremità di un video e togliere l’audio. Un taglio può cominciare un attimo prima di dove hai scelto, perché un video può partire solo da un’immagine intera. I tuoi file non vengono mai modificati. Entrambi funzionano su telefoni e tablet Android.
+## Videochiamate: come funzionano
+CollabRater non ha videochiamate proprie. I suoi pulsanti aprono Google Meet, Microsoft Teams o Zoom. Lì usi il tuo account, e quell’azienda gestisce la chiamata secondo le proprie condizioni e i propri prezzi.
+1. Apri il menu e tocca Strumenti.
+2. Tocca Google Meet, Microsoft Teams o Zoom. Si apre sulla lavagna.
+3. Tocca Avvia una nuova chiamata, oppure incolla un link di invito e tocca Partecipa alla chiamata.
+4. Il servizio si apre nella sua app, o nel tuo browser se non hai l’app.
+5. Torna a CollabRater quando vuoi. La tua conversazione è dove l’hai lasciata.
+## Collegare Google Meet
+1. Installa l’app Google Meet dal tuo store di app, oppure usa il browser.
+2. Accedi lì con il tuo account Google.
+3. In CollabRater, apri il menu, tocca Strumenti, poi Google Meet, poi Avvia una nuova chiamata.
+4. In Google Meet, copia il link della chiamata e invialo agli altri.
+Per partecipare alla chiamata di qualcun altro, copia il link dall’invito. Comincia con meet.google.com. Incollalo in CollabRater e tocca Partecipa alla chiamata.
+## Collegare Microsoft Teams
+1. Installa l’app Microsoft Teams dal tuo store di app, oppure usa il browser.
+2. Accedi lì con il tuo account Microsoft.
+3. In CollabRater, apri il menu, tocca Strumenti, poi Microsoft Teams, poi Avvia una nuova chiamata.
+4. In Teams, avvia una riunione, poi copia il suo link e invialo agli altri.
+Per partecipare alla chiamata di qualcun altro, copia il link dall’invito. Contiene teams.microsoft.com o teams.live.com. Incollalo in CollabRater e tocca Partecipa alla chiamata.
+## Collegare Zoom
+1. Installa l’app Zoom dal tuo store di app, oppure usa il browser.
+2. Accedi lì con il tuo account Zoom.
+3. In CollabRater, apri il menu, tocca Strumenti, poi Zoom, poi Avvia una nuova chiamata.
+4. In Zoom, copia il link di invito e invialo agli altri.
+Per partecipare alla chiamata di qualcun altro, copia il link dall’invito. Contiene zoom.us. Incollalo in CollabRater e tocca Partecipa alla chiamata.
+## Parlare con le tue IA
+Funziona su telefoni e tablet Android.
+1. Tocca il microfono e scegli Parla.
+2. Di’ quello che vuoi. Quando smetti di parlare, viene inviato.
+3. Le IA rispondono a voce, ognuna con la propria. Poi tocca di nuovo a te.
+Per finire, tocca Termina la conversazione, oppure non dire nulla quando è il tuo turno. Ogni parola viene anche scritta nella chat. Le tue parole vengono ascoltate dal servizio vocale del tuo telefono.
+## Collegare Google Drive, Google Docs, Google Calendar, OneDrive e GitHub
+Tocca il più accanto alla casella del messaggio, poi Collegamenti. Si trovano anche nel menu, sotto Strumenti. Toccane uno, poi Apri. Si apre nel tuo account. CollabRater non vi accede mai.
+Per far leggere alle tue IA un documento Google, un foglio Google o un file su GitHub:
+1. Condividi il file in modo che chiunque abbia il link possa aprirlo, e copia il link.
+2. In CollabRater, tocca Google Docs o GitHub, incolla il link e tocca Aggiungi al mio messaggio.
+3. Scrivi la tua domanda e inviala.
+Le IA leggono solo le parole di quel file. Non possono guardare nel tuo account né cambiare niente.
+## Scrivere un’email
+1. Apri il menu, tocca Strumenti e poi Email.
+2. Compila il destinatario, l’oggetto e il messaggio.
+3. Tocca La mia app di posta, Gmail o Outlook. Lì si apre una nuova email con le tue parole.
+4. Controllala e inviala da lì.
+Per inviare per email un lavoro finito, tocca la freccia di download accanto e poi Invia per email. Nell’editor si trova nel menu con i tre puntini. Un lavoro lungo viene copiato, quindi incollalo nell’email. Per inviarlo come file Word o PDF, salva prima il file e allegalo alla tua email.
+CollabRater non accede mai alla tua posta e non vede mai i messaggi in arrivo. Le IA non possono leggere né inviare email.
+
+# Lavorare con il codice
+## Chiedere del codice
+Chiedi quello che ti serve e indica il linguaggio. Il codice compare in un riquadro a parte, con i colori e un pulsante Copia.
+## Rivedi questo codice
+Sotto una risposta con codice, tocca Rivedi questo codice. Il codice viene controllato e ricevi un elenco di cose da guardare. Prova sempre il codice tu stesso prima di fidarti.
+
+# Progetti
+## Tenere insieme un lavoro
+Apri Progetti e tocca Nuovo progetto. Un progetto raccoglie le chat, i documenti e i file di un lavoro. Aggiungi un file una volta e puoi usarlo in ogni chat di quel progetto.
+## Spostare o eliminare
+Per spostare una chat, tocca i tre puntini accanto e poi Sposta in un progetto. Se elimini un progetto, i suoi file vengono tolti, ma le sue chat e i suoi documenti restano.
+
+# Piani e limiti
+## Che cosa ti dà il piano gratuito
+Hai 10 ore di tempo attivo alla settimana, con le tue chiavi. Il tempo conta anche mentre una squadra di bot lavora per te. Usale tutte insieme, oppure circa 1 ora e 26 minuti al giorno. Quando finiscono, la chat si ferma fino a lunedì. I messaggi e il tempo che ti restano sono in un riquadro, ognuno sulla sua riga. Entrambi diminuiscono man mano che li usi. Vedi anche degli annunci.
+## Quando finiscono i messaggi o il tempo
+Il riquadro sotto la casella del messaggio ti avvisa quando restano cinque messaggi o meno, e quando resta un’ora o meno. Quando uno dei due è esaurito, il riquadro dice quale. I messaggi ripartono il giorno dopo e il tempo riparte il lunedì. I 20 messaggi contano solo per le IA gratuite limitate. Il piano a pagamento non ha nessuno dei due limiti.
+## Come si conta il tempo attivo
+Il tempo conta mentre chatti, una volta sola per tutto. Un’ora con trenta bot è sempre un’ora. Va in pausa quando non succede nulla per 10 minuti. Leggere le vecchie chat e i piani è sempre possibile, anche quando le ore sono finite.
+## Che cosa ti dà il piano a pagamento
+Il piano a pagamento non ha limiti di tempo, non ha il tetto di 20 messaggi al giorno, non ha annunci e ha posto per otto IA al tavolo invece di tre. Apri Impostazioni e poi Piani per vedere il prezzo. Lo store mostra il totale esatto prima che tu paghi. Il prezzo copre il servizio di CollabRater, non i modelli di IA. Le aziende di IA stabiliscono comunque i propri limiti e costi.
+## Disdire
+Disdici nello store in cui hai pagato. Tieni il piano a pagamento fino alla fine del mese. Eliminare il tuo account CollabRater non ferma i pagamenti dello store, quindi disdici prima lì.
+
+# Privacy e backup
+## Dove è conservato il tuo lavoro
+Le tue chat, le conversazioni private, i bot, i documenti e le chiavi restano su questo dispositivo, bloccati. I tuoi messaggi vanno direttamente dal tuo dispositivo alle aziende di IA di cui hai aggiunto le chiavi. Ognuna segue la propria informativa sulla privacy.
+## Fare un backup
+1. Apri Impostazioni e cerca Privacy e dati.
+2. Tocca Fai un backup e scegli una password di almeno 8 caratteri.
+3. Salva il file in un posto sicuro, lontano da questo dispositivo.
+Una password di backup persa non si può recuperare. Le tue chiavi di IA non sono nel backup. Le conversazioni private, i bot e i lavori finiti sì.
+## Backup nel tuo spazio cloud
+Un backup che si trova solo sul tuo telefono va perso insieme al telefono. Apri Impostazioni, cerca Privacy e dati e tocca Copia di sicurezza nel mio cloud. CollabRater blocca prima il file con la tua password. Poi il telefono chiede dove metterlo. Scegli Google Drive, OneDrive o un’altra app di archiviazione che hai sul telefono.
+Quell’azienda gestisce l’archiviazione, secondo le proprie condizioni e i propri prezzi. B² non ne conserva una copia e non può aprire il file. Per recuperarlo, tocca Ripristina e scegli il file nello stesso posto.
+## Recuperare un backup
+Apri Impostazioni, tocca Ripristina, scegli il file e scrivi la sua password. Niente di quello che è già sul dispositivo viene tolto.
+## Eliminare le chat o l’account
+Per eliminare tutte le chat su questo dispositivo, apri Impostazioni e tocca Elimina tutte le chat. Per eliminare il tuo account, apri Il tuo account e tocca Elimina il mio account. Nessuna delle due cose si può annullare.
+
+# Sicurezza
+## Che cosa non è permesso
+Non puoi usare CollabRater per minacciare qualcuno, né per pianificare o causare danni a qualcuno. I messaggi vengono controllati prima di partire. Se uno viene fermato, l’app ti dice perché. Le storie cupe o violente sono permesse, ma non le istruzioni reali per fare del male alle persone.
+## Se tu o qualcun altro siete in pericolo
+Chiama il numero di emergenza locale. CollabRater non è un servizio di emergenza e nessuno sorveglia ogni chat.
+## Segnalare un account
+Se pensi che un account appartenga a una persona con meno di 18 anni, apri Impostazioni e tocca Segnala un account. Una persona esamina ogni segnalazione.
+## Se il tuo account è bloccato
+Un account può essere bloccato se sembra appartenere a una persona con meno di 18 anni. Se sei maggiorenne, tocca Sblocca il mio account, conferma tramite email e paga un addebito unico di 50 centesimi di dollaro con carta. Se l’account è stato bloccato da una persona, deve essere una persona a riesaminarlo.
+
+# Impostazioni
+## Rendilo tuo
+Nelle Impostazioni trovi la lingua, il tema chiaro o scuro, il carattere, la dimensione del testo, la lunghezza delle risposte e la lingua in cui rispondono le IA. Le istruzioni fisse vanno in ogni chat, quindi scrivi lì tutto ciò che altrimenti ripeteresti.
+## Impostazioni avanzate
+La creatività rende le risposte più prudenti o più sorprendenti. La risposta più lunga stabilisce quanto può scrivere un’IA in una volta. La maggior parte delle persone può lasciarle entrambe così come sono.
+
+# Risolvere i problemi
+## L’app è lenta o ci mette molto ad aprirsi
+1. Chiudi le altre app che non stai usando.
+2. Riavvia il dispositivo.
+3. Controlla lo spazio libero. Un dispositivo quasi pieno rallenta.
+4. Installa gli ultimi aggiornamenti.
+Una scheda di memoria aggiunge spazio per i file, ma non aggiunge memoria di lavoro.
+## Un’IA non risponde
+Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave.
+## L’email con il codice non arriva
+Controlla di aver scritto bene la tua email, poi guarda nella cartella dello spam. Aspetta un minuto prima di chiedere un nuovo codice. Funziona solo il codice più recente.
+## La mia chiave non viene accettata
+Copia di nuovo l’intera chiave, senza spazi. Controlla che il tuo account presso quell’azienda abbia credito. Se ancora non funziona, crea una nuova chiave sulla loro pagina delle chiavi.
+## Il microfono non funziona
+Controlla che il tuo dispositivo consenta la dettatura vocale. Su un telefono funziona anche il microfono della tastiera.
+## Non si sente nulla
+Alza il volume dei contenuti multimediali. Se il dispositivo non ha voci, aggiungine una nelle impostazioni di sintesi vocale.
+## Le mie chat sono sparite
+Le chat restano sul dispositivo dove le hai create, e le chat temporanee non vengono mai salvate. Se hai un backup, usa Ripristina nelle Impostazioni.
+
+# Domande e risposte
+## CollabRater è un’IA?
+No. CollabRater è il luogo in cui IA di aziende diverse lavorano insieme. Sono quelle aziende a creare e gestire le IA.
+## È gratis?
+C’è un piano gratuito con limiti e annunci. Il piano a pagamento toglie il limite di tempo, il tetto giornaliero di messaggi e gli annunci.
+## Mi serve una carta di credito per iniziare?
+No. Ti registri con la tua email e confermi di avere almeno 18 anni. Ti serve un modo per pagare solo se scegli il piano a pagamento. Le aziende di IA possono chiedere una carta per le loro chiavi a pagamento.
+## Perché usare più di un’IA?
+Ogni IA è brava in cose diverse, e una può notare quello che è sfuggito a un’altra. Possono comunque sbagliare tutte, quindi controlla ciò che conta.
+## Che cosa fa pagare CollabRater?
+Il servizio: uno spazio comune in cui le tue IA lavorano insieme. Non fa pagare i modelli di IA.
+## Pago già Claude o Google AI. Posso usarli qui?
+Sì, se il tuo piano include crediti. Claude Max, Ultra e Team li includono, e anche Google AI Pro e Ultra. Trovi i passaggi in Le tue chiavi.
+## Pago già ChatGPT. Posso usarlo qui?
+Non ancora. OpenAI permette alle app approvate di usare un piano ChatGPT, ma oggi CollabRater non è una di queste. Per ora ti serve una chiave, e OpenAI ne fattura l’uso a parte. Non scrivere mai la tua password di ChatGPT in CollabRater.
+## Potete vedere le mie chat?
+No. Le tue chat sono salvate sul tuo dispositivo, non da noi. I tuoi messaggi vanno direttamente alle aziende di IA di cui hai aggiunto le chiavi. Una di quelle IA li controlla prima per la sicurezza.
+## Le aziende di IA vedono le mie chat?
+Sì. Ogni IA che usi riceve la chat, altrimenti non potrebbe rispondere. Ogni azienda ha la propria informativa sulla privacy.
+## Funziona senza internet?
+Puoi aprire le tue chat e i tuoi piani, e scrivere nell’editor. Le IA hanno bisogno di internet.
+## Posso usarlo su più di un dispositivo?
+Sì. Un account e un piano funzionano su tutti i tuoi dispositivi. Le tue chat restano sul dispositivo dove le hai create, a meno che tu non le sposti con un backup.
+## Perché le mie ore sono finite?
+Il piano gratuito ha 10 ore attive alla settimana. Ripartono il lunedì. Il piano a pagamento non ha limiti di tempo.
+## Perché l’IA ha detto di aver raggiunto un limite?
+Quel limite lo stabilisce l’azienda dell’IA, non CollabRater. Riprova più tardi, scegli un’altra IA o usa la tua chiave.
+## Chi è responsabile di quello che creo?
+Tu. Decidi tu che cosa creare con CollabRater e come usarlo, condividerlo o venderlo. Controlla che sia vero e legale, e che non appartenga a qualcun altro.
+## Le IA possono sbagliare?
+Sì. Le IA possono sembrare sicure e sbagliare lo stesso. Usa il Guardiano, apri le fonti e chiedi a un esperto per qualsiasi questione medica, legale o di denaro.
+## Posso usarlo per una storia con della violenza?
+Sì, per la narrativa. Scegli quanto può essere forte nelle Impostazioni, sotto Violenza nelle storie. Anche ogni azienda di IA ha le proprie regole.
+## Può usarlo mio figlio?
+No. CollabRater è per adulti dai 18 anni in su.
+## Quali lingue parla?
+L’app è disponibile in 33 lingue: tutte le 24 lingue ufficiali dell’Unione europea, più arabo, bengalese, cinese semplificato e tradizionale, hindi, giapponese, russo, turco e ucraino. Per cambiarla, apri il menu, tocca Altro, poi Impostazioni, poi Lingua. Per le risposte delle IA puoi scegliere tra molte altre.
+## Come faccio a disdire?
+Nello store in cui hai pagato. Tieni il piano a pagamento fino alla fine del mese.
+## Come tolgo gli annunci?
+Il piano a pagamento non ha annunci.
+## Come aggiorno l’app?
+Apri il tuo store di app, trova CollabRater e scegli Aggiorna. Le tue chat restano.
