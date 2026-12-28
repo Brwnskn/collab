@@ -4,18 +4,18 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | ID | What | Status | Proof or next step |
 | --- | --- | --- | --- |
 | F01 | SQLite numbered parameters | NOT REPRODUCED | Unchanged code passes on Node 22.24.0. The patch from the handoff was not needed. |
-| F02 | Server tests failing | NOT REPRODUCED | 44 of 44 passed locally on Dec 27, 2026. |
+| F02 | Server tests failing | NOT REPRODUCED | 46 of 46 passed locally on Dec 28, 2026. |
 | F03 | Russian emails missing | FIXED, NOT READ | Six emails written. Needs a fluent reader. |
-| F04 | Emails missing in other languages | FIXED, NOT READ | See `emails_missing` in LANGUAGE_COMPLETION.csv. |
-| F05 | Russian incomplete | FIXED, NOT READ | App, Help, tips, terms and privacy written. |
-| F06 | European languages incomplete | OPEN | See LANGUAGE_COMPLETION.csv. |
-| F07 | Turkish missing | OPEN | App and emails written. Help and terms are not. |
-| F08 | Ukrainian missing | OPEN | App and emails written. Help and terms are not. |
-| F09 | Asian languages incomplete | OPEN | App and emails written. Help and terms are not. |
-| F10 | English shown instead of the user's language | OPEN | Happens for every missing phrase, Help and terms. Copy, Paste and the like now have Maltese and Irish words (app/lib/builtin_words.dart). The document editor's button hints may still be English in some languages: check in the next build. |
-| F11 | Help incomplete | OPEN | See `help_missing`. |
+| F04 | Emails missing in other languages | FIXED, NOT READ | All 33 have all six emails, checked Dec 28, 2026. |
+| F05 | Russian incomplete | FIXED, NOT READ | 580 of 580 phrases, Help, tips, terms, emails. |
+| F06 | European languages incomplete | FIXED, NOT READ | Same count for every European language. |
+| F07 | Turkish missing | FIXED, NOT READ | Same count. |
+| F08 | Ukrainian missing | FIXED, NOT READ | Same count. |
+| F09 | Asian languages incomplete | FIXED, NOT READ | Same count for every Asian language. |
+| F10 | English shown instead of the user's language | WRITTEN, NOT RUN | Dec 28, 2026: the writing editor showed English button names, in part or in full, in da et ga hi lt lv mt nl pl pt sl tr, and Simplified words for Traditional Chinese. Now in app/lib/editor_words.dart, with a test. The "Default" font label now uses a translated word. Runs in the next build. |
+| F11 | Help incomplete | FIXED, NOT READ | 129 topics and 100 tips in all 33. |
 | F12 | Language before registration | IMPLEMENTED, NOT TESTED | The app follows the device. A test for all 33 is written but has not run: GitHub is blocked (Q03). |
-| F13 | Damaged AI answers | WRITTEN, NOT RUN | Broken, wrong-shaped, empty and web-page answers become a message to the user. A damaged list of models no longer escapes from the key page. Tests written; they run in the next build. |
+| F13 | Damaged AI answers | SERVER PASSED, APP NOT RUN | A server test with four kinds of broken answers passes. The app side is written, with tests that run in the next build. |
 | F14 | 60-second connection rule | WRITTEN, NOT RUN | Busy AIs and failed connections are tried again for up to 60 seconds in all (keepTrying in ai.dart). Wrong keys, empty accounts and day limits are not. Stop ends it at once. Tests run in the next build. |
 | F15 | Suggest another AI, free first | IMPLEMENTED, NOT TESTED | A failed answer now offers Replace, free AIs first, and asks for a yes. Nothing switches by itself. Test written, not run (Q03). |
 | F16 | Limits and cost notices | IMPLEMENTED, NOT TESTED | Shown at keys, plans, bots, and now when replacing an AI. |
@@ -25,8 +25,8 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F20 | Backup moved to another device | INDEPENDENT REVIEW REQUIRED | Automated test passes. Not tried on two real devices. |
 | F21 | Microphone and voices | INDEPENDENT REVIEW REQUIRED | Tested with pretend speech only. |
 | F22 | Handing over a conversation | TEST PASSED, AUTOMATED | Sending earlier files on request is not tested. |
-| F23 | Terms and privacy in every language | OPEN | See `terms_missing`. Also needs legal review. |
-| F24 | Automatic language check | IMPLEMENTED | `tools/check_languages.py`, in the build checks. |
+| F23 | Terms and privacy in every language | FIXED, NOT READ | Written in all 33. Also needs legal review. |
+| F24 | Automatic language check | FIXED | tools/check_languages.py passes, and runs in the build checks. |
 | F25 | Free plan said 6 hours in English and German | FIXED | Now 10 hours everywhere. |
 | F26 | A new chat after a long one could show an error | FIXED | Automated test. |
-| F27 | Card asked for at sign-up | IMPLEMENTED, NOT TESTED | Removed from the app, Help and terms in English, German, French and Russian. Test changed, not run (Q03). |
+| F27 | Card asked for at sign-up | WRITTEN, NOT RUN | Removed everywhere, all 33 languages. Test runs in the next build. |

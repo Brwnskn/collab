@@ -29,6 +29,7 @@ import 'package:collabrater/tester.dart';
 import 'package:collabrater/ui.dart' show folderFor, freeName;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
+import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:collabrater/workspace.dart';
 import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/material.dart';
@@ -1745,6 +1746,20 @@ void main() {
       expect(appLanguages, hasLength(33));
       expect(appLocales.map(codeOf).toSet(), appLanguages.keys.toSet());
       expect(codeOf(localeFor('zh_Hant')), 'zh_Hant');
+    });
+
+    test('the writing editor names its buttons in every language', () async {
+      Future<FlutterQuillLocalizations> words(String code) async =>
+          await languageDelegates.whereType<LocalizationsDelegate<FlutterQuillLocalizations>>().firstWhere((d) => d.isSupported(localeFor(code))).load(localeFor(code));
+      final en = await words('en');
+      for (final code in appLanguages.keys.where((c) => c != 'en')) {
+        final own = await words(code);
+        expect(own.bold, isNot(en.bold), reason: code);
+        expect(own.undo, isNot(en.undo), reason: code);
+        expect(own.findText, isNot(en.findText), reason: code);
+        expect(own.bulletList, isNot(en.bulletList), reason: code);
+      }
+      expect((await words('zh_Hant')).bold, isNot((await words('zh')).bold));
     });
 
     testWidgets('each attachment goes on the board with a tap and off with its X', (tester) async {

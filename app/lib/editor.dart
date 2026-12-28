@@ -217,10 +217,10 @@ class _EditorScreenState extends State<EditorScreen> {
                 buttonOptions: QuillSimpleToolbarButtonOptions(
                   fontFamily: QuillToolbarFontFamilyButtonOptions(items: {
                     for (final f in editorFonts) f: f,
-                    'Default': 'Clear',
+                    t.automatic: 'Clear',
                   }),
-                  fontSize: const QuillToolbarFontSizeButtonOptions(items: {
-                    '10': '10', '12': '12', '14': '14', '16': '16', '18': '18', '24': '24', '32': '32', 'Default': '0',
+                  fontSize: QuillToolbarFontSizeButtonOptions(items: {
+                    '10': '10', '12': '12', '14': '14', '16': '16', '18': '18', '24': '24', '32': '32', t.automatic: '0',
                   }),
                 ),
               ),

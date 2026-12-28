@@ -5,6 +5,7 @@ import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations
 import 'package:intl/intl.dart';
 
 import 'builtin_words.dart';
+import 'editor_words.dart';
 import 'l10n/app_localizations.dart';
 
 /// Every language the menus come in, each by its own name.
@@ -35,11 +36,11 @@ final appLocales = [const Locale('en'), ...AppLocalizations.supportedLocales.whe
 
 const languageDelegates = <LocalizationsDelegate<dynamic>>[
   ...AppLocalizations.localizationsDelegates,
+  EditorWordsDelegate(),
   FlutterQuillLocalizations.delegate,
   _InEnglish<MaterialLocalizations>(GlobalMaterialLocalizations.delegate, {'mt': MalteseMaterial(), 'ga': IrishMaterial()}),
   _InEnglish<CupertinoLocalizations>(GlobalCupertinoLocalizations.delegate, {'mt': MalteseCupertino(), 'ga': IrishCupertino()}),
   _InEnglish<WidgetsLocalizations>(GlobalWidgetsLocalizations.delegate),
-  _InEnglish<FlutterQuillLocalizations>(FlutterQuillLocalizations.delegate),
 ];
 
 /// Chinese comes in two kinds of writing, so its name needs more than two letters.

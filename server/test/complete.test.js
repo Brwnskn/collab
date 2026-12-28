@@ -289,3 +289,17 @@ test('real AI formats are read, including split lines, limits and refusals', asy
   assert.deepEqual(Object.keys(aisFrom({})), []);
   assert.deepEqual(Object.keys(aisFrom({ AI: {}, GEMINI_API_KEY: 'k' })), ['gpt-oss', 'mistral-small', 'sea-lion', 'gemini-flash']);
 });
+
+test('a broken answer from an AI company ends as a plain refusal, and the server carries on', async () => {
+  const stream = (x) => new Response(x).body;
+  for (const bad of ['data: {"choices":[{"delta":\n\n', 'data: null\n\n', 'data: {"choices":[{"delta":{"content":"Hi"}}]}\n\ndata: {oops\n\n', new Uint8Array([100, 97, 116, 97, 58, 32, 255, 254, 10, 10])]) {
+    const good = pretendAi('mistral-small');
+    const w = setup({ ais: { 'mistral-small': good, 'gpt-oss': cloudflareAi({ run: async () => stream(bad) }, 'm') } });
+    const me = await w.join('a@example.com');
+    const { turn } = await w.turn(me);
+    const answer = await w.chat(me, turn);
+    assert.match(answer, /"error":"failed"/);
+    assert.doesNotMatch(answer, /"done":true/);
+    assert.match(await w.chat(me, turn, { ai: 'mistral-small' }), /"done":true/);
+  }
+});
