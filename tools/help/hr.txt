@@ -1,0 +1,413 @@
+# Prvi koraci
+## Instaliraj CollabRater
+1. Otvori trgovinu aplikacija na svojem uređaju i potraži CollabRater, napisano kao jedna riječ.
+2. Odaberi Instaliraj i pričekaj da završi.
+3. Otvori CollabRater. Dok se učitava, vidiš početnu stranicu, a zatim se možeš prijaviti.
+CollabRater radi na Windowsima i na Androidu 7 ili novijem.
+## Instaliraj privatnu probnu kopiju na Androidu
+1. Otvori datoteku koju su ti poslali.
+2. Ako Android pita, dopusti instalaciju iz ovog izvora. Android te može i upozoriti jer probna kopija ne dolazi iz trgovine.
+3. Otvori aplikaciju. Pokazuje broj koji pripada tvojem telefonu. Pošalji taj broj osobi od koje imaš kopiju.
+4. Zalijepi kod koji ti pošalje natrag i otvori CollabRater.
+Kod radi samo na jednom telefonu i istječe na određeni dan.
+## Izradi svoj račun
+1. Odaberi Izradi račun.
+2. Odaberi mjesec i godinu rođenja, označi okvir koji kaže da imaš 18 ili više godina i dodirni Nastavi. Tvoj datum rođenja se ne sprema.
+3. Pročitaj sigurnosnu obavijest i prihvati je.
+4. Upiši svoju e-poštu. Šaljemo ti kod od 6 znamenki.
+5. Upiši kod. Vrijedi 10 minuta.
+6. Pročitaj uvjete korištenja i izjavu o privatnosti, označi okvir i dodirni Prihvaćam i nastavljam. Ako ih poslije želiš ponovno pročitati, otvori Postavke i potraži Sigurnost.
+Ne moraš pamtiti nikakvu lozinku. U danima velike gužve novi korisnici možda će čekati svoj red. Kad dođe tvoj, javit ćemo ti e-poštom.
+## Prijava na drugom uređaju
+Ondje instaliraj CollabRater, odaberi Već imam račun i upiši istu e-poštu. Tvoj paket ide s tobom. Tvoji razgovori i dokumenti ne idu jer ostaju na uređaju na kojem su nastali. Da ih prebaciš, upotrijebi Napravi sigurnosnu kopiju na starom uređaju i Vrati na novom.
+## Tvoj prvi razgovor
+1. S popisa odaberi do tri AI ili zadrži tri koje su već odabrane.
+2. U polje za poruku upiši što želiš.
+3. Dodirni Pošalji.
+Glavna AI odgovara za skupinu. Pomoćna AI javi se kad ima nešto dodati ili se ne slaže.
+
+# Okrugli stol
+## Što je Okrugli stol
+Okrugli stol čine ti i do tri AI u jednom razgovoru. Ti si domaćin pa uvijek imaš mjesto i odlučuješ tko još sjedi za stolom.
+Otvori izbornik lijevo da vidiš tko je za stolom. Dodirni Okrugli stol da otvoriš ili zatvoriš popis. Broj pokraj njega pokazuje koliko je od tri mjesta za AI zauzeto.
+## Mali zasloni
+Na malom telefonu ili kad je telefon položen, vidi se jedan po jedan zaslon. Kad otvoriš jedan, prethodni se zatvara.
+1. Dodirni osobe na vrhu da otvoriš Okrugli stol. Pokazuje svaku AI i što radi.
+2. Dodirni okvir neke AI da otvoriš razgovor s njom.
+3. Dodirni X ili tipku Natrag na telefonu da se vratiš u razgovor.
+Ništa ne staje kad se zaslon zatvori. AI rade dalje, a napisane riječi ostaju u polju za poruku. Ima više mjesta ako telefon držiš uspravno.
+## Tko ima koju boju
+Svaka AI ima svoju boju. Njezin okvir i poruke imaju tu boju u pozadini, a uvijek se vidi i njezino ime. Na tamnim bojama slova postaju bijela. Tvoj okvir i tvoje poruke bijeli su s crnim slovima.
+Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice da otvoriš razgovor s tom AI.
+Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
+## Dodaj ili ukloni AI
+Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima osam.
+## Četiri gumba ispod imena AI
+Otvori izbornik i dodirni ime neke AI ispod Okruglog stola. Otvaraju se četiri gumba. Vidiš ih i kad otvoriš okvir neke AI.
+Upute: reci AI koji joj je zadatak u ovom razgovoru.
+Dodaj: izradi bota koji radi iza ove AI.
+Izbriši: ukloni bota. Rad koji je dovršio ostaje.
+Privatno: razgovaraj samo s ovom AI.
+Ispod njih su botovi te AI te Postavi kao glavnu, Zamijeni i Boja.
+## Što se događa kad zamijeniš AI?
+Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Nova preuzima mjesto, zadatak i vodstvo. Ne moraš počinjati ispočetka. Razgovor pokazuje tko je otišao, a tko došao, i sve što je stara AI napisala ostaje gdje je bilo, u svojoj boji.
+Nova AI dobiva raniji skupni razgovor, koliko može primiti. Ako je razgovor predug, jedan redak ti kaže da je dobila samo najnoviji dio. Cijeli razgovor uvijek ostaje na tvojem uređaju. Nova AI saznaje imena datoteka koje su ranije dodane, ali ne i što je u njima. Da neku pošalješ, dodirni gumb plus, a zatim Izvori. S plaćenom AI slanje ranijeg razgovora može ti povećati trošak.
+
+# Tvoj AI tim
+## AI s besplatnim ključem
+Svaka AI treba ključ, a neke ga tvrtke daju besplatno. U Sjedinjenim Američkim Državama možeš dobiti besplatne ključeve za Gemini, GPT-OSS 20B i Mistral Small. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to su GPT-OSS 20B i Mistral Small. U jugoistočnoj Aziji postoji i SEA-LION.
+Besplatni ključevi imaju ograničenja koja određuje tvrtka. Kad se jedan potroši, pričekaj ili upotrijebi drugu AI.
+Google i Mistral mogu ono što pišeš s besplatnim ključem koristiti za poboljšanje svojih AI. Ne šalji im ništa privatno.
+## Plaćene AI
+ChatGPT, Claude i Perplexity naplaćuju ono što potrošiš sa svojim ključem. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to čini i Gemini. Plaćaš izravno toj tvrtki. CollabRater ništa ne dodaje na taj račun.
+## Odaberi svoje AI
+Otvori izbornik, dodirni Više, a zatim AI. Ili dodirni Odaberi svoje AI ispod Okruglog stola. Označi do tri, u bilo kojoj kombinaciji besplatnih i plaćenih. Da jednu zamijeniš, prvo joj ukloni oznaku, a zatim označi drugu.
+## Odaberi glavnu AI
+Glavna AI odgovara za skupinu, pa umjesto triju odgovora dobivaš jedan jasan. Dodirni Postavi kao glavnu pokraj bilo koje AI da je promijeniš. Ne znaš koju bi? Pod Predloži glavnu AI za odaberi vrstu zadatka, a CollabRater bira onu koja je u tome dobra.
+## Svakoj AI daj zadatak
+Otvori izbornik, dodirni ime AI ispod Okruglog stola, a zatim Upute. Ondje upiši kratak zadatak, na primjer „provjeravaj brojke” ili „piši za početnike”. Nije obavezno, a možeš ga promijeniti kad god želiš.
+## Pusti AI da rasprave
+Dodatni krugovi između AI određuju koliko dugo AI raspravljaju prije nego što dobiješ odgovor. Uz 0 glavna AI odgovara odmah. Uz 1, 2 ili 3 najprije razmijene mišljenja. Više krugova traje dulje, troši više poruka i stoji više s vlastitim ključem.
+
+# Tvoji vlastiti ključevi
+## Što je ključ
+CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.
+## Dodaj ključ
+1. Otvori Postavke, a zatim Ključevi.
+2. Pronađi AI koju želiš i dodirni gumb koji otvara njezinu stranicu s ključevima.
+3. Ondje se prijavi, izradi novi ključ i kopiraj ga.
+4. Vrati se, zalijepi ključ i dodirni Isprobaj i spremi.
+CollabRater isproba ključ prije nego što ga spremi.
+## Gdje nabaviti koji ključ
+Gemini: aistudio.google.com/apikey. Besplatno izvan Europe, Ujedinjenog Kraljevstva i Švicarske.
+GPT-OSS 20B: console.groq.com/keys. Besplatno. Tvrtka je Groq.
+Mistral Small: console.mistral.ai/api-keys. Besplatno, ali traži tvoj broj telefona.
+SEA-LION: playground.sea-lion.ai. Besplatno, uz prijavu Googleom.
+ChatGPT: platform.openai.com/api-keys. Plaćaš OpenAI-ju.
+Claude: platform.claude.com/settings/keys. Plaćaš Anthropicu.
+Perplexity: www.perplexity.ai/account/api/keys. Plaćaš Perplexityju.
+## Iskoristi kredite iz svojeg paketa Claude
+Paketi Claude Max, Ultra i Team uključuju kredite koje možeš koristiti ovdje: 100 dolara mjesečno u paketu Max, 200 u paketu Ultra i do 500 zajedničkih u paketu Team. Claude Free i Pro ih ne uključuju. Novi pretplatnik čeka 7 dana.
+1. U web-pregledniku otvori claude.ai, zatim Settings, pa Billing. U paketu Team vlasnik otvara Organization settings, a zatim Billing.
+2. Pod API credits odaberi Link organization. Odaberi svoju organizaciju u Claude Consoleu ili je izradi. Poslije je može promijeniti samo Claudeova podrška.
+3. Otvori platform.claude.com/settings/keys i izradi ključ u toj istoj organizaciji.
+4. U CollabRateru otvori Postavke, a zatim Ključevi. Zalijepi ključ pod Claude i dodirni Isprobaj i spremi.
+Automatsko nadopunjavanje (auto-reload) na Claudeovoj stranici za naplatu ostavi isključeno. Tada rad stane kad se krediti potroše, umjesto da ti se naplati. Nakon toga troše se krediti iz vlastite kupnje. Ono što ne potrošiš ne prenosi se.
+## Iskoristi kredite iz svojeg paketa Google AI
+Google AI Pro uključuje 10 dolara mjesečno u Gemini kreditima, a Ultra uključuje 40 ili 100 dolara. Ovdje rade s plaćenim ključem za Gemini.
+1. Otvori aistudio.google.com s osobnim Google računom koji plaća paket.
+2. Slijedi korake da preuzmeš svoje kredite. Google obično traži polog od 5 dolara.
+3. Ondje izradi plaćeni ključ i postavi mjesečnu gornju granicu potrošnje.
+4. U CollabRateru otvori Postavke, a zatim Ključevi. Zalijepi ključ pod Gemini i dodirni Isprobaj i spremi.
+Kad se krediti potroše, Google zatim koristi tvoj polog.
+## Troši manje s vlastitim ključem
+Za male zadatke koristi besplatne AI, a plaćenu ostavi za teži dio, na primjer za vođenje skupine. Kratki razgovori stoje manje od dugih jer se ranije poruke svaki put ponovno šalju.
+## Tko je odgovoran za tvoje ključeve
+Ti. CollabRater ne daje ključeve i nije odgovoran za njih, za način na koji se koriste ni za njihovu cijenu. Poštuj pravila tvrtke koja ti je dala ključ i nikad ga ne dijeli.
+## Čuvaj svoje ključeve
+Tvoji ključevi ostaju zaključani na ovom uređaju i nikad ne dolaze do CollabRatera. Za dodatnu zaštitu dodirni Zaključaj moje ključeve lozinkom. Tada je upisuješ jednom pri svakom otvaranju aplikacije. Izgubljena lozinka ne može se vratiti, ali ključeve možeš ponovno dodati. Nikad ni s kim ne dijeli ključ.
+## Pazi koliko trošiš
+CollabRater ne prati koliko ti AI tvrtke naplaćuju jer se njihove cijene mogu promijeniti u bilo kojem trenutku. Pogledaj svoj račun na stranici svake tvrtke. Većina ti omogućuje da ondje postaviš ograničenje potrošnje. Učini to prije nego što upotrijebiš plaćeni ključ.
+
+# Razgovori
+## Pošalji poruku
+Piši u polje za poruku i dodirni Pošalji. Na računalu Enter šalje, a Shift+Enter započinje novi redak. Dok AI rade, Pošalji postaje Zaustavi.
+## Pitaj samo jednu AI
+Tvoje poruke idu svakoj AI za stolom. Da pitaš samo jednu, dodirni njezin okvir iznad razgovora. Tada odgovara samo ta AI. Ponovno dodirni okvir da se vratiš na sve. Ovo nije privatno: ostale AI i dalje mogu čitati što ondje pišeš. Da razgovaraš samo s jednom AI, upotrijebi Privatno.
+## Dodaj datoteku
+Dodirni gumb plus pokraj polja za poruku. Odaberi Kamera, Fotografije, Videozapis ili Datoteke. Datoteka može imati do 10 MB, a videozapis do 14 MB. Izvori, u istom izborniku, prikazuju svaku datoteku dodanu u ovaj razgovor, pa je možeš upotrijebiti ponovno. CollabRater čita tekst, kod, Word, Excel, PDF i slike. Besplatne AI čitaju tekst, kod, Word i Excel. Slike trebaju plaćenu AI s tvojim vlastitim ključem, a isto vrijedi i za PDF-ove. Perplexity čita slike, ali ne i PDF-ove.
+## Priloži videozapis
+1. Dodirni gumb plus pokraj polja za poruku i odaberi Videozapis.
+2. Odaberi videozapis sa svojeg uređaja. Može imati do 14 MB. Ako je tvoj veći, najprije ga skrati u uređivaču videa.
+3. Upiši što o njemu želiš znati i dodirni Pošalji.
+Videozapis može gledati samo Gemini s tvojim vlastitim ključem. Svaka druga AI kaže ti da ne može pročitati datoteku. Videozapis ide izravno s tvojeg uređaja AI tvrtki, nikad preko nas.
+## Govori umjesto da pišeš
+Dodirni mikrofon. Ako pita, odaberi Zapiši što govorim. Zatim govori. Tvoje riječi ulaze u polje za poruku i ništa se ne šalje dok ne dodirneš Pošalji. Tvoj uređaj pretvara glas u tekst i za to može koristiti Microsoft, Google ili proizvođača uređaja. CollabRater te nikad ne snima.
+## Poslušaj odgovore
+Dodirni Poslušaj ispod odgovora ili Poslušaj cijeli razgovor. Svaka AI ima svoj glas ako ih tvoj uređaj ima dovoljno. Glasove i brzinu čitanja možeš odabrati u Postavkama. Dodirni Zaustavi glasove da prestanu.
+## Pretraži web
+Dodirni gumb s klizačima pokraj Zajedničkog plana i uključi Pretraživanje weba. Radi za AI s tvojim vlastitim ključem i može stajati više. Izvori su navedeni ispod odgovora i svaki možeš dodirom otvoriti.
+## Dobij jedan spojeni odgovor
+Kad odgovori više od jedne AI, dodirni Spoji u jedan odgovor. Dobivaš jedan odgovor sastavljen od svih.
+## Provjeri tvrdnje
+Dodirni Provjeri tvrdnje da se u odgovorima potraže sumnjivi podaci. Čuvar to radi sam dok je uključen. Njegove su oznake upozorenja, a ne dokazi, i svaka provjera troši dodatne poruke. Sve važno provjeri i ti.
+## Privremeni razgovori
+Dodirni Privremeni razgovor za nešto što ne želiš zadržati. Ne sprema se i nestaje kad zatvoriš aplikaciju.
+## Pronađi, preimenuj i izbriši razgovore
+Tvoji su razgovori u izborniku lijevo. Upiši nešto u Pretraži razgovore da pronađeš jedan. Dodirni tri točke pokraj razgovora da ga preimenuješ, premjestiš u projekt, spremiš ili izbrišeš. Brisanje se ne može poništiti.
+## Spremi razgovor kao Word ili PDF
+Dodirni tri točke pokraj razgovora, a zatim Spremi kao Word ili Spremi kao PDF.
+## Kamo idu tvoja preuzimanja
+Preuzimanja idu u mapu koja se zove CollabRater, unutar mape s preuzimanjima na tvojem uređaju. Aplikacija sama izrađuje mape:
+Pictures sadrži Created, za slike koje je izradila AI, i Added, za tvoje vlastite. Documents sadrži Word, PDF i tekst. Audio, Video i Backups sadrže ostalo.
+Ništa se ne zamjenjuje. Ako je ime zauzeto, nova datoteka dobiva broj. Poruka ti kaže u koju je mapu otišla. Telefoni s Androidom 9 ili starijim umjesto toga pitaju gdje spremiti.
+## Alati u gumbu plus
+Dodirni gumb plus pokraj polja za poruku. Ispod datoteka naći ćeš ove alate:
+Izradi sliku: opiši je i dodirni Pošalji. Treba ti vlastiti ključ za ChatGPT ili Gemini, a ta tvrtka naplaćuje svaku sliku. OpenAI te može najprije zamoliti da potvrdiš svoj račun.
+Pretraživanje weba: uključi ga ili isključi za ovaj razgovor. Radi za AI s tvojim vlastitim ključem i može stajati više.
+Dubinsko istraživanje: dulji odgovor s izvorima. Koristi pretraživanje weba za AI s tvojim vlastitim ključem.
+Razmišljaj dulje: za teška pitanja. Odgovor traje dulje.
+Uči korak po korak: podučava te postupno umjesto da ti da gotov odgovor.
+Uređivač teksta: otvara stranicu za pisanje.
+Stil pisanja: uobičajen, kratak, dug, služben, prijateljski ili jednostavne riječi.
+Izradi sliku, Dubinsko istraživanje, Razmišljaj dulje i Uči korak po korak vrijede za jednu poruku. Oznaka iznad polja za poruku pokazuje što je uključeno. Dodirni njezin X da to isključiš.
+
+# Zajednički plan
+## Što je zajednički plan
+Svaki razgovor ima jedan zajednički plan, pa ne završiš s tri različita. AI predlažu promjene. Ništa ne ulazi u plan dok ti ne odobriš.
+## Odobri ili odbij
+Prijedlog se pojavi ispod odgovora s dva gumba, Odobri i Odbij. Crveni broj na gumbu Zajednički plan pokazuje koliko ih čeka na tebe.
+## Promijeni plan po svojem
+Otvori Zajednički plan. Dodirni olovku da urediš redak, koš da ga ukloniš ili Dodaj u plan da napišeš svoj. Kad je gotov, kopiraj ga ili spremi kao Word ili PDF.
+
+# Uređivač teksta
+## Napiši dokument
+Otvori izbornik, dodirni Alati, a zatim Uređivač teksta. Otvara se na ploči. Dodirni X da ga makneš. Dodirni ime na vrhu da preimenuješ dokument. Tvoj se rad sam sprema dok pišeš. Možeš pisati i bez interneta.
+## Promijeni izgled
+Na traci pri vrhu mijenjaš font, veličinu, podebljano, kurziv, podcrtano, naslove i popise. Povuci traku u stranu da je vidiš cijelu. Fontovi su Arial, Calibri, Georgia, Times New Roman, Verdana i Courier New. Tvoj uobičajeni font nalazi se u Postavkama, pod Uređivač.
+## Poboljšaj moj tekst
+Dodirni Poboljšaj moj tekst. Na telefonu je to čarobni štapić na vrhu. CollabRater predlaže promjene i za svaku navodi razlog. Dodirni Prihvati, Zanemari ili Ja tako pišem. Zadnji gumb uči uređivač da tvoje vlastite riječi ostavi na miru. Za ovo treba AI. Ostatak uređivača radi bez nje.
+## Tekst koji može djelovati strojno napisan
+Uređivač može istaknuti tekst koji može djelovati kao da ga je napisao stroj. Takve provjere često griješe, pa ih shvati samo kao prijedlog. To možeš isključiti u Postavkama.
+## Premjesti tekst između razgovora i uređivača
+Ispod bilo kojeg odgovora dodirni U uređivač. Odgovor postaje zaseban dokument pod Gotovi radovi i ondje se otvara. U uređivaču otvori izbornik s tri točke i dodirni Pošalji u razgovor.
+## Spremi, izvezi i izbriši
+Tvoji dokumenti ostaju u aplikaciji. Za kopiju koju ćeš podijeliti ili ispisati otvori izbornik s tri točke i dodirni Spremi kao Word ili Spremi kao PDF. Novi dokument i Izbriši nalaze se u istom izborniku.
+
+# Timovi botova
+## Što je tim
+AI za Okruglim stolom može voditi vlastite botove. Ti razgovaraš s voditeljem, a njegovi botovi rade iza njega. Jedan ključ pokreće voditelja i sve njegove botove, pa ti ne treba račun za svakog.
+Botovi se izrađuju u CollabRateru. Bot je ime, zadatak i AI koja ga pokreće. Botovi koje izradiš dostupni su u svakom razgovoru.
+## Složi tim, korak po korak
+U ovom su primjeru ChatGPT, Claude i Gemini. Svaka AI s ključem radi na isti način.
+1. Dodaj ključ za svaku AI, a zatim sve tri stavi za Okrugli stol.
+2. Otvori izbornik i dodirni ChatGPT. Dodirni Upute i napiši: Vodiš glavni posao. Provjeravaj rad svakog bota.
+3. Dodirni Dodaj. Daj botu ime i zadatak. Odaberi koja ga AI pokreće. Koliko takvih izrađuje ih do 20 odjednom.
+4. CollabRater isproba ključ i kaže ti može li pokretati botove. Dodirni Dodaj bota.
+5. Isto učini pod Claude. Njegove upute mogu glasiti: Pregledavaj rad i traži probleme.
+6. Geminiju daj upute: Provjeravaj što su drugi propustili. Ne trebaju mu botovi.
+Počni s dva bota po voditelju. Dodaj ih još kad to dobro funkcionira.
+## Daj timu zadatak
+1. Dodirni Timski zadatak ispod polja za poruku. Na malom je telefonu u izborniku, ispod Okruglog stola.
+2. Koordinator pita: Što izrađujemo? Upiši odgovor i pošalji ga.
+3. Pita: Što želiš postići? Odgovori i na to. Nijedan se zadatak ne dijeli dok ne odgovoriš na oboje.
+4. Vidiš popis tko bi što radio i na čijem ključu to radi. Zadatak ukloniš njegovim X.
+5. Dodirni Pokreni tim. Ništa ne počinje prije toga.
+Koordinator je AI koja dijeli posao. Dovoljna je besplatna. Odaberi je gumbom s klizačima pokraj Zajedničkog plana.
+## Dok tim radi
+Možeš nastaviti razgovarati s AI. Mala točka i riječ pokraj svakog bota pokazuju čeka li, radi, je li gotov, zaustavljen ili nije uspio. Dodirni bota da pročitaš njegov rad.
+Voditelj provjerava rad svakog bota i vraća slab rad. Ti odlučuješ koliko puta, gumbom s klizačima pokraj Zajedničkog plana.
+Drži aplikaciju otvorenom. Telefon može pauzirati aplikaciju u pozadini. Ako se to dogodi, ponovno otvori CollabRater i dodirni Nastavi rad.
+## Zaustavi tim
+Dodirni kvadratni gumb pokraj polja za poruku. Zaustavlja AI i sve botove. Dovršeni rad ostaje. Dodirni Nastavi rad da kreneš dalje ili Odustani da završiš.
+## Što radi filtar
+Dvije se AI mogu složiti oko nečega lažnog. Filtar je zadnja AI za tvojim stolom koja nije glavna. Ne odlučuje kad je neriješeno. Traži tvrdnje koje su lažne, izmišljene ili ničim potkrijepljene, a glavna ih AI ispravlja prije nego što rad krene dalje.
+Potrebne su barem dvije AI za stolom. Nešto mu i dalje može promaknuti, pa provjeri ono što je važno.
+## Tko plaća botove
+Ti, sa svojim vlastitim ključevima. Plaćaš izravno AI tvrtki, a CollabRater nikad ništa ne dodaje na taj račun, ne prati ga i ne vidi ga. Bot nikad ne radi bez tvojeg ključa.
+Više botova znači veću potrošnju. Prije nego što pokreneš tim, postavi ograničenje potrošnje na stranici svake AI tvrtke. Kad dodaš bota s plaćenim ključem, gumb te vodi onamo.
+Da trošiš manje, neka voditelj bude jaka AI, a botovima daj besplatan ključ ili jeftin model. Botovi na besplatnom ključu dijele njegovo ograničenje, pa će možda morati čekati.
+## Koristi besplatne AI na vlastitom računalu
+Ollama je besplatan program koji pokreće AI na tvojem vlastitom računalu. Nitko ti ih ne naplaćuje, a ono što pišeš ostaje kod tebe doma.
+1. Instaliraj Ollamu s ollama.com na svoje računalo. Računalu treba oko 16 GB memorije.
+2. U Ollami preuzmi AI kao što je gpt-oss:20b.
+3. U postavkama Ollame dopusti pristup iz svoje mreže.
+4. U CollabRateru otvori Postavke, zatim Ključevi, i pronađi Ollamu. Upiši adresu svojeg računala, na primjer 192.168.1.20, i dodirni Isprobaj i spremi.
+Telefon i računalo moraju biti na istom Wi-Fiju. Botovi ondje rade jedan po jedan, pa su sporiji.
+
+# Privatni razgovori
+## Razgovaraj samo s jednom AI
+Otvori izbornik, dodirni ime AI, a zatim Privatno. Početni se zaslon zatvara i otvara se zaslon za vas dvoje, s imenom AI na vrhu u njezinoj boji. Dodirni Zatvori privatni razgovor da se vratiš.
+Ostale AI nikad ne dobivaju ono što se ondje kaže. AI s kojom razgovaraš zna skupni razgovor dokle god sjedi za stolom. Sigurnosnu provjeru radi ta ista AI.
+Ono što je bilo napisano u skupnom polju za poruku ondje te čeka.
+## Podijeli privatnu poruku
+Dodirni Podijeli sa stolom ispod poruke. CollabRater te prvo pita. Skupini ide samo ta jedna poruka.
+## Daj zadatak jednom botu
+Na privatnom zaslonu vidiš botove te AI. Dodirni podlogu za pisanje pokraj bota, upiši zadatak i pošalji ga. Rezultat se vraća na privatni zaslon.
+## Kad AI napusti stol
+Tvoj privatni razgovor ostaje. Otvori izbornik i naći ćeš ga ispod Okruglog stola.
+
+# Gotovi radovi i alati
+## Pronađi, promijeni i preuzmi gotove radove
+Dodirni gumb s kutijom pokraj Zajedničkog plana ili Gotovi radovi u izborniku. Ondje je popis onoga što su tvoji timovi dovršili i odgovora otvorenih u uređivaču, od najnovijih.
+Dodirni jedan da ga otvoriš. Možeš ga odmah mijenjati i sam se sprema. Da ga preuzmeš, dodirni strelicu pokraj njega i odaberi Word, PDF ili tekst. Za to ne treba nijedna AI.
+## Prozori koji se sami zatvaraju
+Kad tim završi, njegov se rad sam otvori. Nakon 30 mirnih sekundi taj se prozor opet zatvori da ne zauzima mjesto. U zadnjih deset sekundi aplikacija te pita.
+Zadrži otvoreno: ostaje dok ga ne zatvoriš.
+Zatvori: zatvara se odmah.
+Ako ništa ne učiniš, zatvara se. Tvoj rad uvijek ostaje sačuvan i ništa ne prestaje raditi.
+Dodirivanje, pomicanje ili pisanje ponovno pokreće 30 sekundi. Prozor koji ti otvoriš nikad se ne zatvara sam. Da promijeniš vrijeme, otvori Postavke i potraži Upravljanje prozorima. Možeš odabrati od 10 sekundi do 30 minuta.
+## Izvori
+Izvori su datoteke koje dodaš i ono što kažeš AI da zapamte. Na zaslonima većima od 8 inča navedeni su ispod tvojih gotovih radova. Kad je gotovih radova više od pet, sklone se u stranu. Na svakom uređaju gumb plus ima ih sve.
+## Alati
+Alate stavljaš na ploču kad ti trebaju. Otvori izbornik i dodirni Alati. Dodirni jedan da ga staviš na ploču, a njegov X da ga makneš.
+Na popisu su uređivač teksta, mikser, uređivač zvuka, uređivač videa i gumbi za videopozive uslugama Google Meet, Microsoft Teams i Zoom.
+## Miksaj zvukove
+Mikser ima 3, 5, 7, 11, 17 ili 19 kanala. Na kanalu otvori zvuk, a zatim postavi koliko je glasan, koliko je lijevo ili desno i kada počinje. Dodirni Reproduciraj da ga čuješ i Spremi kao WAV da ga zadržiš. Radi na Android telefonima i tabletima.
+## Skrati zvuk ili videozapis
+U uređivaču zvuka možeš odrezati oba kraja zvuka, promijeniti glasnoću te dodati postupno pojačavanje i stišavanje. U uređivaču videa možeš odrezati oba kraja videozapisa i ukloniti mu zvuk. Rez može početi trenutak ranije nego što je odabrano jer videozapis može početi samo na cijeloj slici. Tvoje se vlastite datoteke nikad ne mijenjaju. Oba rade na Android telefonima i tabletima.
+## Videopozivi: kako rade
+CollabRater nema vlastite videopozive. Njegovi gumbi otvaraju Google Meet, Microsoft Teams ili Zoom. Ondje koristiš vlastiti račun, a poziv vodi ta tvrtka, po svojim uvjetima i cijenama.
+1. Otvori izbornik i dodirni Alati.
+2. Dodirni Google Meet, Microsoft Teams ili Zoom. Otvara se na ploči.
+3. Dodirni Započni novi poziv ili zalijepi poveznicu iz pozivnice i dodirni Pridruži se pozivu.
+4. Usluga se otvara u svojoj aplikaciji ili u tvojem pregledniku ako nemaš aplikaciju.
+5. Vrati se u CollabRater kad god želiš. Tvoj je razgovor ondje gdje je i bio.
+## Poveži Google Meet
+1. Instaliraj aplikaciju Google Meet iz svoje trgovine aplikacija ili koristi preglednik.
+2. Ondje se prijavi svojim Google računom.
+3. U CollabRateru otvori izbornik, dodirni Alati, zatim Google Meet, pa Započni novi poziv.
+4. U Google Meetu kopiraj poveznicu poziva i pošalji je ostalima.
+Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Počinje s meet.google.com. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
+## Poveži Microsoft Teams
+1. Instaliraj aplikaciju Microsoft Teams iz svoje trgovine aplikacija ili koristi preglednik.
+2. Ondje se prijavi svojim Microsoft računom.
+3. U CollabRateru otvori izbornik, dodirni Alati, zatim Microsoft Teams, pa Započni novi poziv.
+4. U Teamsu započni sastanak, kopiraj njegovu poveznicu i pošalji je ostalima.
+Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži teams.microsoft.com ili teams.live.com. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
+## Poveži Zoom
+1. Instaliraj aplikaciju Zoom iz svoje trgovine aplikacija ili koristi preglednik.
+2. Ondje se prijavi svojim Zoom računom.
+3. U CollabRateru otvori izbornik, dodirni Alati, zatim Zoom, pa Započni novi poziv.
+4. U Zoomu kopiraj poveznicu pozivnice i pošalji je ostalima.
+Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži zoom.us. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
+## Razgovaraj naglas sa svojim AI
+Ovo radi na Android telefonima i tabletima.
+1. Dodirni mikrofon i odaberi Razgovaraj.
+2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
+3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
+Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Tvoje riječi sluša glasovna usluga tvojeg telefona.
+## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
+Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.
+Da tvoje AI pročitaju Google dokument, Google tablicu ili datoteku na GitHubu:
+1. Podijeli datoteku tako da je može otvoriti svatko tko ima poveznicu i kopiraj poveznicu.
+2. U CollabRateru dodirni Google Docs ili GitHub, zalijepi poveznicu i dodirni Dodaj u moju poruku.
+3. Napiši pitanje i pošalji ga.
+AI čitaju samo riječi iz te datoteke. Ne mogu pregledavati tvoj račun ni išta u njemu mijenjati.
+## Napiši e-poruku
+1. Otvori izbornik, dodirni Alati, a zatim E-pošta.
+2. Upiši kome je namijenjena, predmet i poruku.
+3. Dodirni Moja aplikacija za e-poštu, Gmail ili Outlook. Ondje se otvara nova e-poruka s tvojim riječima.
+4. Provjeri je i pošalji odande.
+Da gotov rad pošalješ e-poštom, dodirni strelicu za preuzimanje pokraj njega, a zatim Pošalji e-poštom. U uređivaču je to u izborniku s tri točke. Dugačak se rad kopira, pa ga zalijepi u e-poruku. Da ga pošalješ kao datoteku Word ili PDF, najprije spremi datoteku pa je priloži e-poruci.
+CollabRater se nikad ne prijavljuje u tvoju e-poštu i nikad ne vidi tvoj sandučić. AI ne mogu čitati ni slati e-poštu.
+
+# Rad s kodom
+## Zatraži kod
+Zatraži što ti treba i navedi programski jezik. Kod se prikazuje u zasebnom okviru, s bojama i gumbom Kopiraj.
+## Pregledaj ovaj kod
+Ispod odgovora s kodom dodirni Pregledaj ovaj kod. Kod se provjerava i dobivaš popis onoga što treba pogledati. Kod uvijek isprobaj prije nego što se na njega osloniš.
+
+# Projekti
+## Drži jedan posao na okupu
+Otvori Projekti i dodirni Novi projekt. Projekt sadrži razgovore, dokumente i datoteke za jedan posao. Dodaj datoteku jednom i možeš je koristiti u svakom razgovoru tog projekta.
+## Premjesti ili izbriši
+Da premjestiš razgovor, dodirni tri točke pokraj njega, a zatim Premjesti u projekt. Brisanjem projekta uklanjaju se njegove datoteke, ali njegovi razgovori i dokumenti ostaju.
+
+# Paketi i ograničenja
+## Što dobivaš besplatnim paketom
+Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš. Vidiš i oglase.
+## Kad ponestane poruka ili vremena
+Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i kad preostane sat ili manje. Kad se jedno od toga potroši, okvir kaže koje. Poruke kreću ispočetka sljedeći dan, a vrijeme u ponedjeljak. Tih 20 poruka broji se samo za ograničene besplatne AI. Plaćeni paket nema nijedno od tih ograničenja.
+## Kako se broji aktivno vrijeme
+Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
+## Što dobivaš plaćenim paketom
+Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka, nema oglasa i ima mjesta za osam AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+## Otkaži
+Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
+
+# Privatnost i sigurnosna kopija
+## Gdje se čuva tvoj rad
+Tvoji razgovori, privatni razgovori, botovi, dokumenti i ključevi ostaju zaključani na ovom uređaju. Tvoje poruke idu izravno s tvojeg uređaja AI tvrtkama čiji su ključevi dodani. Svaka slijedi vlastita pravila o privatnosti.
+## Napravi sigurnosnu kopiju
+1. Otvori Postavke i potraži Privatnost i podaci.
+2. Dodirni Napravi sigurnosnu kopiju i odaberi lozinku od 8 ili više znakova.
+3. Spremi datoteku na sigurno mjesto, dalje od ovog uređaja.
+Izgubljena lozinka sigurnosne kopije ne može se vratiti. Tvoji AI ključevi nisu u kopiji. Privatni razgovori, botovi i gotovi radovi jesu.
+## Sigurnosna kopija u vlastitom oblaku
+Kopija koja je samo na telefonu gubi se zajedno s telefonom. Otvori Postavke, potraži Privatnost i podaci i dodirni Sigurnosna kopija u mojem oblaku. CollabRater najprije zaključa datoteku tvojom lozinkom. Zatim telefon pita kamo da je stavi. Odaberi Google Drive, OneDrive ili drugu aplikaciju za pohranu koju imaš na telefonu.
+Pohranu vodi ta tvrtka, po svojim uvjetima i cijenama. B² ne čuva kopiju i ne može otvoriti datoteku. Da je vratiš, dodirni Vrati i odaberi datoteku na istom mjestu.
+## Vrati sigurnosnu kopiju
+Otvori Postavke, dodirni Vrati, odaberi datoteku i upiši njezinu lozinku. Ništa što je već na uređaju ne uklanja se.
+## Izbriši razgovore ili račun
+Da izbrišeš sve razgovore na ovom uređaju, otvori Postavke i dodirni Izbriši sve razgovore. Da izbrišeš račun, otvori Tvoj račun i dodirni Izbriši moj račun. Ni jedno ni drugo ne može se poništiti.
+
+# Sigurnost
+## Što nije dopušteno
+CollabRater ne smiješ koristiti za prijetnje, ni za planiranje ili nanošenje štete ikome. Poruke se provjeravaju prije slanja. Ako se neka zaustavi, aplikacija ti kaže zašto. Mračne ili nasilne priče dopuštene su, ali stvarne upute za ozljeđivanje ljudi nisu.
+## Ako si u opasnosti ti ili netko drugi
+Nazovi lokalni broj za hitne slučajeve. CollabRater nije hitna služba i nitko ne nadzire svaki razgovor.
+## Prijavi račun
+Ako misliš da račun pripada osobi mlađoj od 18 godina, otvori Postavke i dodirni Prijavi račun. Svaku prijavu pregledava čovjek.
+## Ako je tvoj račun blokiran
+Račun može biti blokiran ako se čini da pripada osobi mlađoj od 18 godina. Ako si punoljetan ili punoljetna, dodirni Deblokiraj moj račun, potvrdi e-poštom i plati karticom jednokratno 50 američkih centi. Ako je račun blokirao čovjek, čovjek ga mora ponovno pregledati.
+
+# Postavke
+## Prilagodi ga sebi
+U Postavkama su jezik, svijetli ili tamni izgled, font, veličina teksta, duljina odgovora i jezik na kojem AI odgovaraju. Stalne upute idu u svaki razgovor, pa ondje napiši sve što inače stalno ponavljaš.
+## Napredne postavke
+Kreativnost čini odgovore opreznijima ili neočekivanijima. Najdulji odgovor određuje koliko AI smije napisati odjednom. Većina ljudi oboje može ostaviti kako jest.
+
+# Rješavanje problema
+## Aplikacija je spora ili se dugo otvara
+1. Zatvori druge aplikacije koje ne koristiš.
+2. Ponovno pokreni uređaj.
+3. Provjeri slobodan prostor. Gotovo pun uređaj usporava.
+4. Instaliraj najnovija ažuriranja.
+Memorijska kartica daje više mjesta za datoteke, ali ne dodaje radnu memoriju.
+## AI ne odgovara
+Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ.
+## E-poruka s kodom ne stiže
+Provjeri je li tvoja e-pošta točno napisana, a zatim pogledaj u mapu s neželjenom poštom. Pričekaj minutu prije nego što zatražiš novi kod. Radi samo najnoviji kod.
+## Moj ključ nije prihvaćen
+Ponovno kopiraj cijeli ključ, bez razmaka. Provjeri ima li tvoj račun kod te tvrtke novca. Ako i dalje ne uspijeva, izradi novi ključ na njihovoj stranici s ključevima.
+## Mikrofon ne radi
+Provjeri dopušta li tvoj uređaj pisanje glasom. Na telefonu radi i mikrofon na tipkovnici.
+## Nema zvuka
+Pojačaj glasnoću medija. Ako uređaj nema glasova, dodaj jedan u postavkama za pretvaranje teksta u govor.
+## Nestali su mi razgovori
+Razgovori ostaju na uređaju na kojem su nastali, a privremeni se razgovori nikad ne spremaju. Ako imaš sigurnosnu kopiju, upotrijebi Vrati u Postavkama.
+
+# Pitanja i odgovori
+## Je li CollabRater AI?
+Ne. CollabRater je mjesto na kojem zajedno rade AI različitih tvrtki. Te tvrtke izrađuju i vode AI.
+## Je li besplatan?
+Postoji besplatan paket s ograničenjima i oglasima. Plaćeni paket uklanja vremensko ograničenje, dnevnu granicu poruka i oglase.
+## Treba li mi kreditna kartica za početak?
+Ne. Prijaviš se svojom e-poštom i potvrdiš da imaš 18 ili više godina. Način plaćanja treba ti samo ako odabereš plaćeni paket. AI tvrtke za plaćene ključeve mogu tražiti vlastitu karticu.
+## Zašto koristiti više od jedne AI?
+Svaka je AI dobra u drugim stvarima i jedna može primijetiti ono što je drugoj promaknulo. Ipak, sve mogu pogriješiti, pa provjeri ono što je važno.
+## Što CollabRater naplaćuje?
+Uslugu: zajednički prostor u kojem tvoje AI rade zajedno. Ne naplaćuje AI modele.
+## Već plaćam Claude ili Google AI. Mogu li to koristiti ovdje?
+Da, ako tvoj paket uključuje kredite. Claude Max, Ultra i Team ih uključuju, a i Google AI Pro i Ultra. Korake potraži pod Tvoji vlastiti ključevi.
+## Već plaćam ChatGPT. Mogu li ga koristiti ovdje?
+Još ne. OpenAI odobrenim aplikacijama dopušta korištenje paketa ChatGPT, ali CollabRater danas nije među njima. Zasad ti treba ključ, a OpenAI njegovo korištenje naplaćuje zasebno. Nikad ne upisuj svoju lozinku za ChatGPT u CollabRater.
+## Možete li vidjeti moje razgovore?
+Ne. Tvoji su razgovori spremljeni na tvojem uređaju, a ne kod nas. Tvoje poruke idu izravno AI tvrtkama čiji su ključevi dodani. Jedna od tih AI najprije ih provjerava radi sigurnosti.
+## Vide li AI tvrtke moje razgovore?
+Da. Svaka AI koju koristiš prima razgovor jer inače ne bi mogla odgovoriti. Svaka tvrtka ima vlastita pravila o privatnosti.
+## Radi li bez interneta?
+Možeš otvarati svoje razgovore i planove te pisati u uređivaču. AI trebaju internet.
+## Mogu li ga koristiti na više uređaja?
+Da. Jedan račun i jedan paket rade na svim tvojim uređajima. Razgovori ostaju na uređaju na kojem su nastali, osim ako ih prebaciš sigurnosnom kopijom.
+## Zašto su mi istekli sati?
+Besplatni paket ima 10 aktivnih sati tjedno. Kreću ispočetka u ponedjeljak. Plaćeni paket nema vremensko ograničenje.
+## Zašto je AI rekla da je dosegnula ograničenje?
+To ograničenje određuje tvrtka te AI, a ne CollabRater. Pokušaj kasnije, odaberi drugu AI ili upotrijebi vlastiti ključ.
+## Tko je odgovoran za ono što izradim?
+Ti. Ti odlučuješ što izrađuješ u CollabRateru i kako to koristiš, dijeliš ili prodaješ. Provjeri je li istinito i zakonito te da ne pripada nekome drugome.
+## Mogu li AI pogriješiti?
+Da. AI mogu zvučati sigurno i svejedno biti u krivu. Koristi Čuvara, otvori izvore i pitaj stručnjaka za sve medicinsko, pravno ili financijsko.
+## Mogu li ga koristiti za priču u kojoj ima nasilja?
+Da, za izmišljene priče. U Postavkama, pod Nasilje u pričama, odaberi koliko snažno smije biti. Svaka AI tvrtka ima i vlastita pravila.
+## Smije li ga koristiti moje dijete?
+Ne. CollabRater je za odrasle od 18 godina naviše.
+## Koje jezike govori?
+Aplikacija postoji na 33 jezika: na sva 24 službena jezika Europske unije te na arapskom, bengalskom, pojednostavljenom i tradicionalnom kineskom, hindskom, japanskom, ruskom, turskom i ukrajinskom. Da promijeniš jezik, otvori izbornik, dodirni Više, zatim Postavke, pa Jezik. Za odgovore AI možeš birati među mnogo više jezika.
+## Kako da otkažem?
+U trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca.
+## Kako da uklonim oglase?
+Plaćeni paket nema oglasa.
+## Kako da ažuriram aplikaciju?
+Otvori svoju trgovinu aplikacija, pronađi CollabRater i odaberi Ažuriraj. Tvoji razgovori ostaju.

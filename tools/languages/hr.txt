@@ -337,12 +337,12 @@
 337|Ništa nije pronađeno. Pokušaj s jednom jednostavnom riječi.
 338|Pomoć je zasad samo na engleskom.
 339|Savjet: {words}
-340|AI-jevi
-341|Probna kopija. Odgovori tvojih AI-jeva su stvarni. E-poruke se ne šalju, a CollabRater ne prima plaćanja.
+340|AI
+341|Probna kopija. Odgovori tvojih AI stvarni su. E-poruke se ne šalju, a CollabRater ne prima plaćanja.
 342|Korak {n} od {all}
 343|Prvo ti treba ključ za AI
 344|CollabRater ne radi bez ključa. Svaka AI ovdje radi s tvojim vlastitim ključem, koji dobivaš od tvrtke koja je vodi.
-345|Ključ je duga lozinka koja povezuje CollabRater s AI-jem. Izradiš ga jednom na stranici tvrtke, kopiraš i zalijepiš ovdje. Neke ga tvrtke daju besplatno. Druge naplaćuju ono što potrošiš.
+345|Ključ je duga lozinka koja povezuje CollabRater s jednom AI. Izradiš ga jednom na stranici tvrtke, kopiraš i zalijepiš ovdje. Neke ga tvrtke daju besplatno. Druge naplaćuju ono što potrošiš.
 346|Tvoji ključevi pripadaju tebi. CollabRater ne izdaje ključeve i ne odgovara za njih, za njihovo korištenje ni za njihovu cijenu. Poštuj pravila tvrtke koja ti je dala ključ i nikad ga ne dijeli.
 347|Prilagodi ga sebi
 348|Gdje živiš?
@@ -352,14 +352,14 @@
 352|Jugoistočna Azija
 353|Negdje drugdje
 354|Nabavi ključeve
-355|Treba ti barem jedan. S dva ili tri tvoji AI-jevi mogu raditi zajedno. Dodirni Nabavi ključ i slijedi korake.
-356|AI-jevi s besplatnim ključem
-357|AI-jevi čija tvrtka naplaćuje
+355|Treba ti barem jedan. S dva ili tri tvoje AI mogu raditi zajedno. Dodirni Nabavi ključ i slijedi korake.
+356|AI s besplatnim ključem
+357|AI čija tvrtka naplaćuje
 358|Povezano
 359|Nabavi ključ
 360|Besplatno, bez kartice. Google može koristiti ono što pišeš za poboljšanje svojih proizvoda, a njihovi ljudi to mogu čitati. Ne piši ništa privatno.
 361|Besplatno, bez kartice. Ovu je AI izradio OpenAI. Vodi je tvrtka Groq i ona ti daje ključ.
-362|Besplatno, bez kartice, ali Mistral traži tvoj broj telefona. Može koristiti ono što pišeš za poboljšanje svojih AI-jeva, osim ako to ne isključiš na svojem Mistral računu.
+362|Besplatno, bez kartice, ali Mistral traži tvoj broj telefona. Može koristiti ono što pišeš za poboljšanje svojih AI, osim ako to ne isključiš na svojem Mistral računu.
 363|Besplatno, uz prijavu Googleom. Dobra u jezicima jugoistočne Azije.
 364|{company} naplaćuje ono što potrošiš. Pretplata ne uključuje ključ.
 365|1. Dodirni gumb ispod. Otvara se stranica s ključevima tvrtke {company}.\n2. Ondje se prijavi ili izradi besplatan račun.\n3. Izradi novi API ključ. Ako traži naziv, upiši CollabRater.\n4. Odmah kopiraj ključ jer ćeš ga možda vidjeti samo jednom.\n5. Vrati se ovamo, zalijepi ga i dodirni Isprobaj i spremi.
@@ -368,12 +368,12 @@
 368|Složi svoj tim
 369|Glavna AI odgovara za skupinu. Ako želiš, svakoj daj zadatak.
 370|Isprobaj
-371|Pošalji pravo pitanje i gledaj kako tvoji AI-jevi odgovaraju.
+371|Pošalji pravo pitanje i gledaj kako tvoje AI odgovaraju.
 372|Koja su tri jeftina načina da dobijem prve kupce?
 373|Radi. Sve je spremno.
 374|Još nijedna AI nije odgovorila. Pročitaj poruku iznad, vrati se i provjeri ključ ili pokušaj ponovno za minutu.
 375|Počni koristiti CollabRater
-376|Tvoji su AI-jevi zasad dosegnuli ograničenje svoje tvrtke. Pričekaj minutu i pokušaj ponovno ili dodaj ključ za drugu AI.
+376|Tvoje su AI zasad dosegnule ograničenje svoje tvrtke. Pričekaj minutu i pokušaj ponovno ili dodaj ključ za drugu AI.
 377|Tvoj ključ nije radio pa ništa nije poslano. Provjeri ga pod Ključevi.
 378|Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket.
 379|Boja
@@ -448,7 +448,7 @@
 448|Spremi kao tekst
 449|Izvori
 450|Još nema datoteka. Dodaj ih gumbom plus.
-451|Što AI-jevi pamte
+451|Što AI pamte
 452|Dodaj u moju poruku
 453|Spremi kopiju
 454|Ovaj će se prozor uskoro zatvoriti. Tvoj rad ostaje spremljen.
@@ -463,9 +463,9 @@
 463|Nijedna druga AI nije spremna. Najprije nekoj dodaj ključ.
 464|{ai} ima najnoviji dio ovog razgovora, ne cijeli.
 465|Privatno s {ai}
-466|Ovdje ste samo ti i {ai}. Ostali AI-jevi ovo nikad ne vide, osim ako podijeliš poruku.
+466|Ovdje ste samo ti i {ai}. Ostale AI ovo nikad ne vide, osim ako podijeliš poruku.
 467|Podijeli sa stolom
-468|Pokazati ovu poruku svim AI-jevima za stolom?
+468|Pokazati ovu poruku svim AI za stolom?
 469|Podijeljeno sa stolom
 470|Alati
 474|Mikser
@@ -510,10 +510,10 @@
 513|Sigurnosna kopija u mojem oblaku
 514|CollabRater najprije zaključa datoteku tvojom lozinkom. Zatim telefon pita gdje da je spremi, a ti možeš odabrati Google Drive, OneDrive ili drugu aplikaciju za pohranu. Vrijede uvjeti i cijene te tvrtke.
 515|Ta adresa nije radila. Koristi adresu računala u svojoj mreži, na primjer 192.168.1.20.
-516|Besplatni AI-jevi na tvojem računalu. Ondje instaliraj Ollamu, preuzmi AI i dopusti Ollami da odgovara u tvojoj mreži. Računalu treba oko 16 GB memorije, a oba uređaja moraju biti na istom Wi-Fiju.
+516|Besplatne AI na tvojem računalu. Ondje instaliraj Ollamu, preuzmi AI i dopusti Ollami da odgovara u tvojoj mreži. Računalu treba oko 16 GB memorije, a oba uređaja moraju biti na istom Wi-Fiju.
 517|1. Instaliraj Ollamu na računalo.\n2. U njoj preuzmi AI, na primjer gpt-oss:20b.\n3. U postavkama Ollame dopusti pristup iz svoje mreže.\n4. Ispod upiši adresu računala, na primjer 192.168.1.20.
 518|Adresa tvojeg računala
-519|AI-jevi za stolom
+519|AI za stolom
 520|Koordinator
 521|Imam 18 ili više godina
 526|Ponestaje ti poruka.
@@ -542,10 +542,10 @@
 550|Otvara {service} na tvojem računu. CollabRater se ondje nikad ne prijavljuje.
 551|Otvori {service}
 552|Zalijepi poveznicu dijeljene datoteke
-553|Radi kad datoteku može otvoriti svatko tko ima poveznicu. Tekst iz datoteke ide tvojim AI-jevima sa sljedećom porukom.
+553|Radi kad datoteku može otvoriti svatko tko ima poveznicu. Tekst iz datoteke ide tvojim AI sa sljedećom porukom.
 554|Dodaj u moju poruku
 555|Tu poveznicu nije bilo moguće pročitati. Koristi poveznicu na datoteku iz usluge {service} koju može otvoriti svatko tko je ima.
-556|Da svojim AI-jevima daš datoteku, dodirni plus pokraj polja za poruku, a zatim Datoteke. Na većini telefona ondje je i tvoja pohrana u oblaku. Na računalu najprije preuzmi datoteku.
+556|Da svojim AI daš datoteku, dodirni plus pokraj polja za poruku, a zatim Datoteke. Na većini telefona ondje je i tvoja pohrana u oblaku. Na računalu najprije preuzmi datoteku.
 557|Prikvači na vrh
 558|Otkvači
 559|Na najnoviju poruku
