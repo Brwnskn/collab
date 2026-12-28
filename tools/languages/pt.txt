@@ -597,4 +597,6 @@
 1004|Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.
 1005|A tua conta CollabRater está pronta
 1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.
+1007|A tua conta CollabRater vai ser eliminada em breve
+1008|Não usas o CollabRater há mais de 5 meses. As contas que não são usadas durante 6 meses são eliminadas.\n\nData de eliminação: {date}\n\nPara manteres a tua conta, abre o CollabRater e inicia sessão antes desse dia. Se já não a queres, não precisas de fazer nada.\n\nAs conversas no teu dispositivo não são eliminadas.
 598|Verificado por {name}

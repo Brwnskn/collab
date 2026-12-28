@@ -593,4 +593,6 @@
 1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
 1005|Contul tău CollabRater este gata
 1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.
+1007|Contul tău CollabRater va fi șters în curând
+1008|Nu ai folosit CollabRater de mai mult de 5 luni. Conturile care nu sunt folosite timp de 6 luni se șterg.\n\nData ștergerii: {date}\n\nCa să îți păstrezi contul, deschide CollabRater și conectează-te înainte de acea zi. Dacă nu îl mai vrei, nu trebuie să faci nimic.\n\nConversațiile de pe dispozitivul tău nu se șterg.
 598|Verificat de {name}

@@ -597,4 +597,6 @@
 1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
 1005|Je CollabRater-account is klaar
 1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
+1007|Je CollabRater-account wordt binnenkort verwijderd
+1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.
 598|Gecontroleerd door {name}

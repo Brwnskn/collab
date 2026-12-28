@@ -55,5 +55,10 @@ export function loadConfig(env) {
     codesPerHour: { email: 5, device: 10, network: 20 },
     sessionDays: 90,
     ageRefusalDays: 365,
+    // Accounts nobody uses are deleted after about 6 months, always at least 14 days after an email about it.
+    unusedDays: 183,
+    unusedNoticeDays: 14,
+    // These emails share the daily allowance with sign-in codes, so they never take more than this.
+    unusedEmailsPerDay: int(env.UNUSED_EMAILS_PER_DAY, 20),
   };
 }

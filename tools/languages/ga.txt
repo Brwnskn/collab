@@ -593,4 +593,6 @@
 1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
 1005|Tá do chuntas CollabRater réidh
 1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
+1007|Scriosfar do chuntas CollabRater go luath
+1008|Níor úsáid tú CollabRater le breis agus 5 mhí. Scriostar cuntais nach n-úsáidtear ar feadh 6 mhí.\n\nDáta scriosta: {date}\n\nChun do chuntas a choinneáil, oscail CollabRater agus sínigh isteach roimh an lá sin. Mura bhfuil sé uait a thuilleadh, ní gá duit aon rud a dhéanamh.\n\nNí scriostar na comhráite ar do ghléas.
 598|Seiceáilte ag {name}

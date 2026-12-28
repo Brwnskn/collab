@@ -593,4 +593,6 @@
 1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
 1005|Tvoj račun za CollabRater je pripravljen
 1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
+1007|Tvoj račun CollabRater bo kmalu izbrisan
+1008|CollabRater ne uporabljaš že več kot 5 mesecev. Računi, ki se ne uporabljajo 6 mesecev, se izbrišejo.\n\nDatum izbrisa: {date}\n\nČe želiš račun obdržati, odpri CollabRater in se prijavi pred tem dnem. Če ga ne želiš več, ti ni treba storiti ničesar.\n\nKlepeti v tvoji napravi se ne izbrišejo.
 598|Preverjanje: {name}

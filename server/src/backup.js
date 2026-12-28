@@ -67,7 +67,8 @@ export async function readBackup({ box, secret, day }) {
   }
   const gone = new Set();
   for (const { id } of tables.accounts ?? []) if (await box.get(`gone/${await sha256(id)}`)) gone.add(id);
-  tables.accounts = (tables.accounts ?? []).filter((r) => !gone.has(r.id));
+  // Someone may have come back after this backup, so everyone gets a new email before an unused account goes.
+  tables.accounts = (tables.accounts ?? []).filter((r) => !gone.has(r.id)).map((r) => ({ ...r, warned_at: null }));
   for (const table of ['agreements', 'subscriptions', 'reports', 'alerts']) {
     tables[table] = (tables[table] ?? []).filter((r) => !gone.has(r.account_id));
   }

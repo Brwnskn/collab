@@ -30,7 +30,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voice", "If you speak instead of typing, your device turns your voice into text. It may use Google, Microsoft or the device’s maker to do that. We never record your voice."),
       ("Video calls", "A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B²."),
       ("Cloud storage", "If you save a backup to a cloud service, that company runs the storage under its own terms and prices. The file is locked with your password before it leaves the app."),
-      ("Your choices", "You can ask to see, correct, move or delete the data we have about you. You can delete your account yourself under Your account."),
+      ("Your choices", "You can ask to see, correct, move or delete the data we have about you. You can delete your account yourself under Your account.\nRemoving the app does not delete your account. An account that isn’t used for 6 months is deleted automatically. We send you an email at least 2 weeks before. To keep the account, sign in before the date in that email. While you have the paid plan, your account is not deleted this way. For this, we keep the date the account was last used."),
     ],
   ),
   'ar': (
@@ -63,7 +63,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("الصوت", "إذا تحدثت بدل الكتابة، يحوّل جهازك صوتك إلى نص. وقد يستخدم لذلك Google أو Microsoft أو الشركة المصنّعة للجهاز. نحن لا نسجل صوتك أبدًا."),
       ("مكالمات الفيديو", "تجري مكالمة الفيديو في الخدمة التي تختارها، مثل Google Meet أو Microsoft Teams أو Zoom. تستلم تلك الشركة المكالمة وتتبع قواعدها الخاصة للخصوصية. ولا تمر المكالمة عبر B² أبدًا."),
       ("التخزين السحابي", "إذا حفظت نسخة احتياطية في خدمة سحابية، فإن تلك الشركة تدير التخزين بشروطها وأسعارها. يُقفل الملف بكلمة مرورك قبل أن يغادر التطبيق."),
-      ("خياراتك", "يمكنك أن تطلب رؤية البيانات التي لدينا عنك أو تصحيحها أو نقلها أو حذفها. ويمكنك حذف حسابك بدوننا أيضًا، تحت «حسابك»."),
+      ("خياراتك", "يمكنك أن تطلب رؤية البيانات التي لدينا عنك أو تصحيحها أو نقلها أو حذفها. ويمكنك حذف حسابك بدوننا أيضًا، تحت «حسابك».\nإزالة التطبيق لا تحذف حسابك. الحساب الذي لا يُستخدم لمدة 6 أشهر يُحذف تلقائيًا. نرسل إليك بريدًا إلكترونيًا قبل ذلك بأسبوعين على الأقل. للاحتفاظ بالحساب، سجّل الدخول قبل التاريخ المذكور في ذلك البريد. ما دامت لديك الخطة المدفوعة، فلن يُحذف حسابك بهذه الطريقة. ولهذا نحتفظ بتاريخ آخر استخدام للحساب."),
     ],
   ),
   'bg': (
@@ -96,7 +96,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Глас", "Ако говориш, вместо да пишеш, устройството ти превръща гласа в текст. За това може да използва Google, Microsoft или производителя на устройството. Ние никога не записваме гласа ти."),
       ("Видеоразговори", "Видеоразговорът се води в услугата, която избереш, като Google Meet, Microsoft Teams или Zoom. Тази компания получава разговора и следва собствените си правила за поверителност. Разговорът никога не минава през B²."),
       ("Съхранение в облак", "Ако запазиш резервно копие в облачна услуга, хранилището се управлява от тази компания, по нейните условия и цени. Файлът се заключва с твоята парола, преди да напусне приложението."),
-      ("Твоите възможности", "Можеш да поискаш да видиш, поправиш, преместиш или изтриеш данните, които имаме за теб. Можеш да изтриеш акаунта си и без нас, в Твоят акаунт."),
+      ("Твоите възможности", "Можеш да поискаш да видиш, поправиш, преместиш или изтриеш данните, които имаме за теб. Можеш да изтриеш акаунта си и без нас, в Твоят акаунт.\nПремахването на приложението не изтрива акаунта ти. Акаунт, който не се използва 6 месеца, се изтрива автоматично. Изпращаме ти имейл поне 2 седмици по-рано. За да запазиш акаунта, влез преди датата в този имейл. Докато имаш платения план, акаунтът ти не се изтрива по този начин. За тази цел пазим датата, на която акаунтът е използван за последно."),
     ],
   ),
   'bn': (
@@ -129,7 +129,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("কণ্ঠ", "লেখার বদলে বললে আপনার ডিভাইস আপনার কণ্ঠকে লেখায় বদলায়। তার জন্য সে Google, Microsoft বা ডিভাইস নির্মাতাকে ব্যবহার করতে পারে। আমরা কখনও আপনার কণ্ঠ রেকর্ড করি না।"),
       ("ভিডিও কল", "ভিডিও কল হয় আপনার বাছা সেবায়, যেমন Google Meet, Microsoft Teams বা Zoom। সেই কোম্পানি কলটি পায় এবং গোপনীয়তার নিজস্ব নিয়ম মানে। কল কখনও B²-এর মধ্য দিয়ে যায় না।"),
       ("ক্লাউড স্টোরেজ", "কোনো ক্লাউড সেবায় ব্যাকআপ রাখলে সেই কোম্পানি নিজের শর্ত ও দামে স্টোরেজ চালায়। অ্যাপ ছাড়ার আগে ফাইলটি আপনার পাসওয়ার্ড দিয়ে লক করা হয়।"),
-      ("আপনার পছন্দ", "আপনার সম্পর্কে আমাদের কাছে যে তথ্য আছে তা দেখতে, ঠিক করতে, সরাতে বা মুছতে চাইতে পারেন। “আপনার অ্যাকাউন্ট” অংশে আমাদের ছাড়াই অ্যাকাউন্ট মুছতেও পারেন।"),
+      ("আপনার পছন্দ", "আপনার সম্পর্কে আমাদের কাছে যে তথ্য আছে তা দেখতে, ঠিক করতে, সরাতে বা মুছতে চাইতে পারেন। “আপনার অ্যাকাউন্ট” অংশে আমাদের ছাড়াই অ্যাকাউন্ট মুছতেও পারেন।\nঅ্যাপ সরিয়ে ফেললে আপনার অ্যাকাউন্ট মুছে যায় না। 6 মাস ব্যবহার না করা অ্যাকাউন্ট নিজে থেকেই মুছে যায়। অন্তত 2 সপ্তাহ আগে আমরা আপনাকে ইমেল পাঠাই। অ্যাকাউন্ট রাখতে সেই ইমেলের তারিখের আগে সাইন ইন করুন। আপনার সশুল্ক প্ল্যান থাকা পর্যন্ত অ্যাকাউন্ট এভাবে মোছা হয় না। এর জন্য অ্যাকাউন্টটি শেষ কবে ব্যবহার করা হয়েছে, সেই তারিখ আমরা রাখি।"),
     ],
   ),
   'cs': (
@@ -162,7 +162,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Hlas", "Pokud mluvíš místo psaní, tvoje zařízení převede hlas na text. Může k tomu využít Google, Microsoft nebo výrobce zařízení. My tvůj hlas nikdy nenahráváme."),
       ("Videohovory", "Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B²."),
       ("Cloudové úložiště", "Pokud uložíš zálohu do cloudové služby, úložiště provozuje ta firma podle svých vlastních podmínek a cen. Soubor se zamkne tvým heslem dřív, než opustí aplikaci."),
-      ("Tvoje možnosti", "Můžeš požádat o nahlédnutí do údajů, které o tobě máme, o jejich opravu, přenesení nebo smazání. Účet si můžeš smazat sám nebo sama v části Tvůj účet."),
+      ("Tvoje možnosti", "Můžeš požádat o nahlédnutí do údajů, které o tobě máme, o jejich opravu, přenesení nebo smazání. Účet si můžeš smazat sám nebo sama v části Tvůj účet.\nOdebráním aplikace se tvůj účet nesmaže. Účet, který se 6 měsíců nepoužívá, se smaže automaticky. Nejméně 2 týdny předem ti pošleme e-mail. Pokud si chceš účet nechat, přihlas se před datem uvedeným v tom e-mailu. Dokud máš placený tarif, účet se takto nesmaže. Proto uchováváme datum, kdy byl účet naposledy použit."),
     ],
   ),
   'da': (
@@ -195,7 +195,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Stemme", "Hvis du taler i stedet for at skrive, laver din enhed din stemme om til tekst. Den kan bruge Google, Microsoft eller enhedens producent til det. Vi optager aldrig din stemme."),
       ("Videoopkald", "Et videoopkald foregår i den tjeneste, du vælger, for eksempel Google Meet, Microsoft Teams eller Zoom. Det firma modtager opkaldet og følger sin egen privatlivspolitik. Opkaldet går aldrig gennem B²."),
       ("Lagring i skyen", "Hvis du gemmer en sikkerhedskopi i en skytjeneste, står det firma for lagringen efter sine egne vilkår og priser. Filen bliver låst med din adgangskode, før den forlader appen."),
-      ("Dine valg", "Du kan bede om at se, rette, flytte eller slette de data, vi har om dig. Du kan selv slette din konto under Din konto."),
+      ("Dine valg", "Du kan bede om at se, rette, flytte eller slette de data, vi har om dig. Du kan selv slette din konto under Din konto.\nDin konto bliver ikke slettet, når du fjerner appen. En konto, der ikke bruges i 6 måneder, bliver slettet automatisk. Vi sender dig en e-mail mindst 2 uger før. Vil du beholde kontoen, så log ind før datoen i den e-mail. Så længe du har det betalte abonnement, bliver din konto ikke slettet på denne måde. Derfor gemmer vi datoen for, hvornår kontoen sidst blev brugt."),
     ],
   ),
   'de': (
@@ -228,7 +228,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Stimme", "Wenn du sprichst statt zu tippen, wandelt dein Gerät deine Stimme in Text um. Dafür nutzt es vielleicht Google, Microsoft oder den Hersteller des Geräts. Wir nehmen deine Stimme nie auf."),
       ("Videoanrufe", "Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B²."),
       ("Cloud-Speicher", "Wenn du eine Sicherung in einer Cloud ablegst, betreibt dieses Unternehmen den Speicher zu seinen eigenen Bedingungen und Preisen. Die Datei wird mit deinem Passwort verschlüsselt, bevor sie die App verlässt."),
-      ("Deine Möglichkeiten", "Du kannst verlangen, die Daten, die wir über dich haben, zu sehen, zu berichtigen, mitzunehmen oder löschen zu lassen. Dein Konto kannst du selbst unter „Dein Konto“ löschen."),
+      ("Deine Möglichkeiten", "Du kannst verlangen, die Daten, die wir über dich haben, zu sehen, zu berichtigen, mitzunehmen oder löschen zu lassen. Dein Konto kannst du selbst unter „Dein Konto“ löschen.\nWenn du die App entfernst, wird dein Konto nicht gelöscht. Ein Konto, das 6 Monate lang nicht benutzt wird, wird automatisch gelöscht. Mindestens 2 Wochen vorher schicken wir dir eine E-Mail. Wenn du das Konto behalten möchtest, melde dich vor dem Datum in dieser E-Mail an. Solange du den bezahlten Tarif hast, wird dein Konto nicht auf diese Weise gelöscht. Dafür speichern wir, an welchem Tag das Konto zuletzt benutzt wurde."),
     ],
   ),
   'el': (
@@ -261,7 +261,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Φωνή", "Αν μιλάς αντί να γράφεις, η συσκευή σου μετατρέπει τη φωνή σου σε κείμενο. Μπορεί να χρησιμοποιεί για αυτό τη Google, τη Microsoft ή τον κατασκευαστή της συσκευής. Εμείς δεν ηχογραφούμε ποτέ τη φωνή σου."),
       ("Βιντεοκλήσεις", "Μια βιντεοκλήση γίνεται στην υπηρεσία που διαλέγεις, όπως Google Meet, Microsoft Teams ή Zoom. Εκείνη η εταιρεία λαμβάνει την κλήση και ακολουθεί τη δική της πολιτική απορρήτου. Η κλήση δεν περνά ποτέ από την B²."),
       ("Αποθήκευση στο cloud", "Αν αποθηκεύσεις ένα αντίγραφο ασφαλείας σε υπηρεσία cloud, εκείνη η εταιρεία διαχειρίζεται την αποθήκευση με τους δικούς της όρους και τιμές. Το αρχείο κλειδώνεται με το συνθηματικό σου πριν φύγει από την εφαρμογή."),
-      ("Οι επιλογές σου", "Μπορείς να ζητήσεις να δεις, να διορθώσεις, να μεταφέρεις ή να διαγράψεις τα δεδομένα που έχουμε για σένα. Μπορείς να διαγράψεις μόνος σου τον λογαριασμό σου στο Ο λογαριασμός σου."),
+      ("Οι επιλογές σου", "Μπορείς να ζητήσεις να δεις, να διορθώσεις, να μεταφέρεις ή να διαγράψεις τα δεδομένα που έχουμε για σένα. Μπορείς να διαγράψεις μόνος σου τον λογαριασμό σου στο Ο λογαριασμός σου.\nΗ αφαίρεση της εφαρμογής δεν διαγράφει τον λογαριασμό σου. Ένας λογαριασμός που δεν χρησιμοποιείται για 6 μήνες διαγράφεται αυτόματα. Σου στέλνουμε email τουλάχιστον 2 εβδομάδες πριν. Για να κρατήσεις τον λογαριασμό, συνδέσου πριν από την ημερομηνία που γράφει το email. Όσο έχεις το πρόγραμμα επί πληρωμή, ο λογαριασμός σου δεν διαγράφεται με αυτόν τον τρόπο. Γι’ αυτό κρατάμε την ημερομηνία που χρησιμοποιήθηκε τελευταία φορά ο λογαριασμός."),
     ],
   ),
   'es': (
@@ -294,7 +294,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voz", "Si hablas en lugar de escribir, tu dispositivo convierte tu voz en texto. Para ello puede usar Google, Microsoft o al fabricante del dispositivo. Nosotros nunca grabamos tu voz."),
       ("Videollamadas", "Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B²."),
       ("Almacenamiento en la nube", "Si guardas una copia de seguridad en un servicio en la nube, esa empresa gestiona el almacenamiento con sus propias condiciones y precios. El archivo se bloquea con tu contraseña antes de salir de la app."),
-      ("Tus opciones", "Puedes pedir ver, corregir, trasladar o eliminar los datos que tenemos sobre ti. Puedes eliminar tu cuenta tú mismo en Tu cuenta."),
+      ("Tus opciones", "Puedes pedir ver, corregir, trasladar o eliminar los datos que tenemos sobre ti. Puedes eliminar tu cuenta tú mismo en Tu cuenta.\nQuitar la app no elimina tu cuenta. Una cuenta que no se usa durante 6 meses se elimina automáticamente. Te enviamos un correo al menos 2 semanas antes. Para conservar la cuenta, inicia sesión antes de la fecha indicada en ese correo. Mientras tengas el plan de pago, tu cuenta no se elimina de esta forma. Para ello guardamos la fecha en que se usó la cuenta por última vez."),
     ],
   ),
   'et': (
@@ -327,7 +327,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Hääl", "Kui räägid kirjutamise asemel, muudab sinu seade hääle tekstiks. See võib selleks kasutada Google'it, Microsofti või seadme tootjat. Meie ei salvesta sinu häält kunagi."),
       ("Videokõned", "Videokõne toimub sinu valitud teenuses, näiteks Google Meetis, Microsoft Teamsis või Zoomis. See ettevõte saab kõne ja järgib oma privaatsusreegleid. Kõne ei lähe kunagi läbi B²."),
       ("Pilvesalvestus", "Kui salvestad varukoopia pilveteenusesse, haldab salvestusruumi see ettevõte oma tingimuste ja hindadega. Fail lukustatakse sinu parooliga, enne kui see rakendusest lahkub."),
-      ("Sinu valikud", "Võid paluda näha, parandada, üle viia või kustutada andmeid, mis meil sinu kohta on. Konto saad kustutada ka ilma meieta jaotises Sinu konto."),
+      ("Sinu valikud", "Võid paluda näha, parandada, üle viia või kustutada andmeid, mis meil sinu kohta on. Konto saad kustutada ka ilma meieta jaotises Sinu konto.\nRakenduse eemaldamine ei kustuta sinu kontot. Konto, mida ei kasutata 6 kuud, kustutatakse automaatselt. Saadame sulle vähemalt 2 nädalat varem e-kirja. Konto alles jätmiseks logi sisse enne selles e-kirjas olevat kuupäeva. Kuni sul on tasuline pakett, sinu kontot nii ei kustutata. Selleks säilitame kuupäeva, millal kontot viimati kasutati."),
     ],
   ),
   'fi': (
@@ -360,7 +360,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Ääni", "Jos puhut kirjoittamisen sijaan, laitteesi muuttaa äänesi tekstiksi. Se voi käyttää siihen Googlea, Microsoftia tai laitteen valmistajaa. Me emme koskaan tallenna ääntäsi."),
       ("Videopuhelut", "Videopuhelu käydään valitsemassasi palvelussa, kuten Google Meetissä, Microsoft Teamsissa tai Zoomissa. Kyseinen yritys saa puhelun ja noudattaa omia tietosuojasääntöjään. Puhelu ei koskaan kulje B²:n kautta."),
       ("Pilvitallennus", "Jos tallennat varmuuskopion pilvipalveluun, tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. Tiedosto lukitaan salasanallasi ennen kuin se lähtee sovelluksesta."),
-      ("Valintasi", "Voit pyytää nähdä, korjata, siirtää tai poistaa tiedot, joita meillä on sinusta. Voit poistaa tilisi myös ilman meitä kohdassa Tilisi."),
+      ("Valintasi", "Voit pyytää nähdä, korjata, siirtää tai poistaa tiedot, joita meillä on sinusta. Voit poistaa tilisi myös ilman meitä kohdassa Tilisi.\nSovelluksen poistaminen ei poista tiliäsi. Tili, jota ei käytetä 6 kuukauteen, poistetaan automaattisesti. Lähetämme sinulle sähköpostin vähintään 2 viikkoa ennen. Jos haluat pitää tilin, kirjaudu sisään ennen sähköpostissa mainittua päivää. Niin kauan kuin sinulla on maksullinen tilaus, tiliäsi ei poisteta näin. Tätä varten säilytämme päivän, jolloin tiliä viimeksi käytettiin."),
     ],
   ),
   'fr': (
@@ -393,7 +393,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voix", "Si tu parles au lieu d’écrire, ton appareil transforme ta voix en texte. Il peut passer par Google, Microsoft ou le fabricant de l’appareil. Nous n’enregistrons jamais ta voix."),
       ("Appels vidéo", "Un appel vidéo se passe dans le service que tu choisis, comme Google Meet, Microsoft Teams ou Zoom. Cette entreprise reçoit l’appel et suit sa propre politique de confidentialité. L’appel ne passe jamais par B²."),
       ("Stockage cloud", "Si tu enregistres une sauvegarde dans un service cloud, cette entreprise gère le stockage selon ses propres conditions et prix. Le fichier est verrouillé avec ton mot de passe avant de quitter l’application."),
-      ("Tes choix", "Tu peux demander à voir, corriger, déplacer ou supprimer les données que nous avons sur toi. Tu peux supprimer ton compte toi-même dans Ton compte."),
+      ("Tes choix", "Tu peux demander à voir, corriger, déplacer ou supprimer les données que nous avons sur toi. Tu peux supprimer ton compte toi-même dans Ton compte.\nRetirer l’application ne supprime pas ton compte. Un compte qui n’est pas utilisé pendant 6 mois est supprimé automatiquement. Nous t’envoyons un e-mail au moins 2 semaines avant. Pour garder le compte, connecte-toi avant la date indiquée dans cet e-mail. Tant que tu as le forfait payant, ton compte n’est pas supprimé de cette façon. Pour cela, nous conservons la date de dernière utilisation du compte."),
     ],
   ),
   'ga': (
@@ -426,7 +426,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Guth", "Má labhraíonn tú in ionad scríobh, déanann do ghléas téacs de do ghuth. Féadfaidh sé Google, Microsoft nó déantóir an ghléis a úsáid chuige sin. Ní thaifeadaimid do ghuth riamh."),
       ("Físghlaonna", "Tarlaíonn físghlao sa tseirbhís a roghnaíonn tú, ar nós Google Meet, Microsoft Teams nó Zoom. Faigheann an comhlacht sin an glao agus leanann sé a rialacha príobháideachais féin. Ní théann an glao trí B² riamh."),
       ("Stóras néil", "Má shábhálann tú cúltaca i seirbhís néil, is é an comhlacht sin a ritheann an stóras, faoina théarmaí agus a phraghsanna féin. Cuirtear an comhad faoi ghlas le do phasfhocal sula bhfágann sé an aip."),
-      ("Do roghanna", "Is féidir leat iarraidh na sonraí atá againn fút a fheiceáil, a cheartú, a bhogadh nó a scriosadh. Is féidir leat do chuntas a scriosadh gan ár gcabhair freisin, faoi Do chuntas."),
+      ("Do roghanna", "Is féidir leat iarraidh na sonraí atá againn fút a fheiceáil, a cheartú, a bhogadh nó a scriosadh. Is féidir leat do chuntas a scriosadh gan ár gcabhair freisin, faoi Do chuntas.\nNí scriostar do chuntas nuair a bhaineann tú an aip. Scriostar cuntas nach n-úsáidtear ar feadh 6 mhí go huathoibríoch. Cuirimid ríomhphost chugat 2 sheachtain roimh ré ar a laghad. Chun an cuntas a choinneáil, sínigh isteach roimh an dáta sa ríomhphost sin. Fad atá an plean íoctha agat, ní scriostar do chuntas ar an mbealach seo. Chuige sin, coinnímid an dáta ar úsáideadh an cuntas den uair dheireanach."),
     ],
   ),
   'hi': (
@@ -459,7 +459,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("आवाज़", "अगर आप लिखने की जगह बोलते हैं, तो आपका डिवाइस आपकी आवाज़ को टेक्स्ट में बदलता है। इसके लिए वह Google, Microsoft या डिवाइस बनाने वाली कंपनी का इस्तेमाल कर सकता है। हम आपकी आवाज़ कभी रिकॉर्ड नहीं करते।"),
       ("वीडियो कॉल", "वीडियो कॉल आपकी चुनी हुई सेवा में होती है, जैसे Google Meet, Microsoft Teams या Zoom। कॉल उसी कंपनी को मिलती है और वह निजता के अपने नियम मानती है। कॉल कभी B² से होकर नहीं जाती।"),
       ("क्लाउड स्टोरेज", "अगर आप बैकअप किसी क्लाउड सेवा में सहेजते हैं, तो स्टोरेज वही कंपनी अपनी शर्तों और दामों पर चलाती है। ऐप से बाहर जाने से पहले फ़ाइल आपके पासवर्ड से लॉक कर दी जाती है।"),
-      ("आपके विकल्प", "आपके बारे में हमारे पास जो डेटा है, आप उसे देखने, ठीक कराने, ले जाने या हटाने को कह सकते हैं। आप “आपका खाता” में जाकर हमारे बिना भी अपना खाता हटा सकते हैं।"),
+      ("आपके विकल्प", "आपके बारे में हमारे पास जो डेटा है, आप उसे देखने, ठीक कराने, ले जाने या हटाने को कह सकते हैं। आप “आपका खाता” में जाकर हमारे बिना भी अपना खाता हटा सकते हैं।\nऐप हटाने से आपका खाता नहीं हटता। जो खाता 6 महीने तक इस्तेमाल नहीं होता, वह अपने-आप हटा दिया जाता है। हम कम से कम 2 हफ़्ते पहले आपको ईमेल भेजते हैं। खाता रखने के लिए उस ईमेल में दी गई तारीख से पहले साइन इन करें। जब तक आपके पास सशुल्क प्लान है, आपका खाता इस तरह नहीं हटाया जाता। इसके लिए हम वह तारीख रखते हैं जब खाता आखिरी बार इस्तेमाल हुआ था।"),
     ],
   ),
   'hr': (
@@ -492,7 +492,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Glas", "Ako govoriš umjesto da pišeš, tvoj uređaj pretvara glas u tekst. Za to može koristiti Google, Microsoft ili proizvođača uređaja. Mi tvoj glas nikad ne snimamo."),
       ("Videopozivi", "Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B²."),
       ("Pohrana u oblaku", "Ako sigurnosnu kopiju spremiš u uslugu u oblaku, pohranu vodi ta tvrtka po svojim uvjetima i cijenama. Datoteka se zaključa tvojom lozinkom prije nego što napusti aplikaciju."),
-      ("Tvoje mogućnosti", "Možeš zatražiti uvid u podatke koje imamo o tebi, njihov ispravak, prijenos ili brisanje. Račun možeš izbrisati i bez nas, pod Tvoj račun."),
+      ("Tvoje mogućnosti", "Možeš zatražiti uvid u podatke koje imamo o tebi, njihov ispravak, prijenos ili brisanje. Račun možeš izbrisati i bez nas, pod Tvoj račun.\nUklanjanjem aplikacije tvoj se račun ne briše. Račun koji se ne koristi 6 mjeseci briše se automatski. Najmanje 2 tjedna prije šaljemo ti e-poruku. Ako želiš zadržati račun, prijavi se prije datuma navedenog u toj e-poruci. Dok imaš plaćeni paket, tvoj se račun ne briše na ovaj način. Zato čuvamo datum kada je račun zadnji put korišten."),
     ],
   ),
   'hu': (
@@ -525,7 +525,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Hang", "Ha gépelés helyett beszélsz, az eszközöd alakítja szöveggé a hangodat. Ehhez a Google-t, a Microsoftot vagy az eszköz gyártóját veheti igénybe. Mi soha nem vesszük fel a hangodat."),
       ("Videóhívások", "A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n."),
       ("Felhőtárhely", "Ha felhőszolgáltatásba mentesz biztonsági másolatot, a tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A fájlt a jelszavaddal zároljuk, mielőtt elhagyja az alkalmazást."),
-      ("A lehetőségeid", "Kérheted, hogy megnézhesd, kijavíttathasd, átvihesd vagy töröltesd a rólad tárolt adatokat. A fiókodat nélkülünk is törölheted, A fiókod részben."),
+      ("A lehetőségeid", "Kérheted, hogy megnézhesd, kijavíttathasd, átvihesd vagy töröltesd a rólad tárolt adatokat. A fiókodat nélkülünk is törölheted, A fiókod részben.\nAz alkalmazás eltávolítása nem törli a fiókodat. A 6 hónapig nem használt fiókot automatikusan töröljük. Legalább 2 héttel előtte e-mailt küldünk. Ha meg szeretnéd tartani a fiókot, jelentkezz be az e-mailben szereplő dátum előtt. Amíg fizetős csomagod van, a fiókodat nem töröljük így. Ehhez megőrizzük, hogy mikor használták utoljára a fiókot."),
     ],
   ),
   'it': (
@@ -558,7 +558,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voce", "Se parli invece di scrivere, il tuo dispositivo trasforma la voce in testo. Per farlo può usare Google, Microsoft o il produttore del dispositivo. Noi non registriamo mai la tua voce."),
       ("Videochiamate", "Una videochiamata avviene nel servizio che scegli, come Google Meet, Microsoft Teams o Zoom. Quell’azienda riceve la chiamata e segue la propria informativa sulla privacy. La chiamata non passa mai da B²."),
       ("Archiviazione cloud", "Se salvi un backup in un servizio cloud, quell’azienda gestisce l’archiviazione secondo le proprie condizioni e i propri prezzi. Il file viene bloccato con la tua password prima di lasciare l’app."),
-      ("Le tue scelte", "Puoi chiedere di vedere, correggere, trasferire o eliminare i dati che abbiamo su di te. Puoi eliminare tu stesso il tuo account in Il tuo account."),
+      ("Le tue scelte", "Puoi chiedere di vedere, correggere, trasferire o eliminare i dati che abbiamo su di te. Puoi eliminare tu stesso il tuo account in Il tuo account.\nRimuovere l’app non elimina il tuo account. Un account che non viene usato per 6 mesi viene eliminato automaticamente. Ti inviamo un’e-mail almeno 2 settimane prima. Per conservare l’account, accedi prima della data indicata in quell’e-mail. Finché hai il piano a pagamento, il tuo account non viene eliminato in questo modo. Per questo conserviamo la data dell’ultimo uso dell’account."),
     ],
   ),
   'ja': (
@@ -591,7 +591,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("声", "入力の代わりに話すと、端末が声を文字に変えます。そのためにGoogle、Microsoft、または端末メーカーのサービスを使うことがあります。当社があなたの声を録音することはありません。"),
       ("ビデオ通話", "ビデオ通話は、Google Meet、Microsoft Teams、Zoomなど、あなたが選んだサービスの中で行われます。通話はその会社が受け取り、その会社のプライバシーのルールに従います。通話がB²を通ることはありません。"),
       ("クラウド保存", "バックアップをクラウドサービスに保存する場合、保存場所はその会社が、その会社の規約と価格で運営します。ファイルは、アプリを出る前に、あなたのパスワードでロックされます。"),
-      ("あなたが選べること", "当社が持っているあなたのデータについて、確認、訂正、移動、削除を求めることができます。アカウントは、「アカウント」から、当社を通さずに自分で削除することもできます。"),
+      ("あなたが選べること", "当社が持っているあなたのデータについて、確認、訂正、移動、削除を求めることができます。アカウントは、「アカウント」から、当社を通さずに自分で削除することもできます。\nアプリを削除しても、アカウントは削除されません。6か月間使われていないアカウントは、自動的に削除されます。少なくとも2週間前にメールでお知らせします。アカウントを残すには、そのメールに書かれた日より前にログインしてください。有料プランの間は、この方法でアカウントが削除されることはありません。そのために、アカウントが最後に使われた日付を保存します。"),
     ],
   ),
   'lt': (
@@ -624,7 +624,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Balsas", "Jei kalbi, o ne rašai, tavo įrenginys paverčia balsą tekstu. Tam jis gali naudoti „Google“, „Microsoft“ arba įrenginio gamintoją. Mes tavo balso niekada neįrašome."),
       ("Vaizdo skambučiai", "Vaizdo skambutis vyksta tavo pasirinktoje paslaugoje, pavyzdžiui, „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ta įmonė gauna skambutį ir laikosi savo privatumo taisyklių. Skambutis niekada neina per B²."),
       ("Debesijos saugykla", "Jei atsarginę kopiją išsaugai debesijos paslaugoje, saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. Failas užrakinamas tavo slaptažodžiu, prieš jam paliekant programėlę."),
-      ("Tavo galimybės", "Gali paprašyti pamatyti, ištaisyti, perkelti arba ištrinti duomenis, kuriuos apie tave turime. Paskyrą gali ištrinti ir be mūsų, ties Tavo paskyra."),
+      ("Tavo galimybės", "Gali paprašyti pamatyti, ištaisyti, perkelti arba ištrinti duomenis, kuriuos apie tave turime. Paskyrą gali ištrinti ir be mūsų, ties Tavo paskyra.\nPašalinus programėlę, tavo paskyra neištrinama. Paskyra, kuri nenaudojama 6 mėnesius, ištrinama automatiškai. Likus bent 2 savaitėms išsiunčiame tau el. laišką. Jei nori paskyrą išsaugoti, prisijunk iki tame laiške nurodytos datos. Kol turi mokamą planą, tavo paskyra šiuo būdu neištrinama. Tam saugome datą, kada paskyra naudota paskutinį kartą."),
     ],
   ),
   'lv': (
@@ -657,7 +657,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Balss", "Ja runā, nevis raksti, tava ierīce pārvērš balsi tekstā. Tam tā var izmantot Google, Microsoft vai ierīces ražotāju. Mēs tavu balsi nekad neierakstām."),
       ("Videozvani", "Videozvans notiek tevis izvēlētajā pakalpojumā, piemēram, Google Meet, Microsoft Teams vai Zoom. Šis uzņēmums saņem zvanu un ievēro savus privātuma noteikumus. Zvans nekad neiet caur B²."),
       ("Mākoņkrātuve", "Ja saglabā rezerves kopiju mākoņpakalpojumā, krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. Fails tiek aizslēgts ar tavu paroli, pirms tas atstāj lietotni."),
-      ("Tavas izvēles", "Vari lūgt redzēt, labot, pārnest vai dzēst datus, kas mums ir par tevi. Kontu vari dzēst arī bez mums sadaļā Tavs konts."),
+      ("Tavas izvēles", "Vari lūgt redzēt, labot, pārnest vai dzēst datus, kas mums ir par tevi. Kontu vari dzēst arī bez mums sadaļā Tavs konts.\nNoņemot lietotni, tavs konts netiek dzēsts. Kontu, kuru nelieto 6 mēnešus, dzēš automātiski. Vismaz 2 nedēļas iepriekš mēs tev nosūtām e-pastu. Ja vēlies kontu paturēt, piesakies pirms šajā e-pastā norādītā datuma. Kamēr tev ir maksas plāns, tavs konts šādi netiek dzēsts. Šim nolūkam mēs glabājam datumu, kad konts pēdējo reizi lietots."),
     ],
   ),
   'mt': (
@@ -690,7 +690,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Vuċi", "Jekk titkellem minflok tikteb, l-apparat tiegħek jibdel leħnek f’test. Għal dan jista’ juża lil Google, Microsoft jew il-manifattur tal-apparat. Aħna qatt ma nirrekordjaw leħnek."),
       ("Sejħiet bil-vidjow", "Sejħa bil-vidjow issir fis-servizz li tagħżel, bħal Google Meet, Microsoft Teams jew Zoom. Dik il-kumpanija tirċievi s-sejħa u ssegwi r-regoli tagħha dwar il-privatezza. Is-sejħa qatt ma tgħaddi minn B²."),
       ("Ħażna fil-cloud", "Jekk iżżomm kopja f’servizz tal-cloud, il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. Il-fajl jissakkar bil-password tiegħek qabel joħroġ mill-app."),
-      ("L-għażliet tiegħek", "Tista’ titlob li tara, tikkoreġi, tmexxi jew tħassar id-data li għandna dwarek. Tista’ tħassar il-kont tiegħek ukoll mingħajrna, taħt Il-kont tiegħek."),
+      ("L-għażliet tiegħek", "Tista’ titlob li tara, tikkoreġi, tmexxi jew tħassar id-data li għandna dwarek. Tista’ tħassar il-kont tiegħek ukoll mingħajrna, taħt Il-kont tiegħek.\nIt-tneħħija tal-app ma tħassarx il-kont tiegħek. Kont li ma jintużax għal 6 xhur jitħassar awtomatikament. Nibagħtulek email mill-inqas ġimagħtejn (2) qabel. Biex iżżomm il-kont, idħol qabel id-data f’dik l-email. Sakemm ikollok il-pjan imħallas, il-kont tiegħek ma jitħassarx b’dan il-mod. Għalhekk inżommu d-data meta l-kont intuża l-aħħar."),
     ],
   ),
   'nl': (
@@ -723,7 +723,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Stem", "Als je praat in plaats van typt, zet je apparaat je stem om in tekst. Het kan daarvoor Google, Microsoft of de maker van het apparaat gebruiken. Wij nemen je stem nooit op."),
       ("Videogesprekken", "Een videogesprek loopt via de dienst die je kiest, zoals Google Meet, Microsoft Teams of Zoom. Dat bedrijf ontvangt het gesprek en volgt zijn eigen privacybeleid. Het gesprek gaat nooit via B²."),
       ("Cloudopslag", "Sla je een back-up op bij een clouddienst, dan verzorgt dat bedrijf de opslag onder zijn eigen voorwaarden en prijzen. Het bestand wordt met je wachtwoord vergrendeld voordat het de app verlaat."),
-      ("Jouw keuzes", "Je kunt vragen om de gegevens die we over je hebben in te zien, te verbeteren, mee te nemen of te verwijderen. Je kunt je account zelf verwijderen onder Je account."),
+      ("Jouw keuzes", "Je kunt vragen om de gegevens die we over je hebben in te zien, te verbeteren, mee te nemen of te verwijderen. Je kunt je account zelf verwijderen onder Je account.\nAls je de app verwijdert, wordt je account niet verwijderd. Een account dat 6 maanden niet wordt gebruikt, wordt automatisch verwijderd. We sturen je minstens 2 weken van tevoren een e-mail. Wil je het account houden, meld je dan aan vóór de datum in die e-mail. Zolang je het betaalde abonnement hebt, wordt je account niet op deze manier verwijderd. Daarvoor bewaren we de datum waarop het account voor het laatst is gebruikt."),
     ],
   ),
   'pl': (
@@ -756,7 +756,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Głos", "Jeśli mówisz zamiast pisać, twoje urządzenie zamienia głos na tekst. Może do tego używać usług Google, Microsoftu lub producenta urządzenia. My nigdy nie nagrywamy twojego głosu."),
       ("Rozmowy wideo", "Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B²."),
       ("Przechowywanie w chmurze", "Jeśli zapiszesz kopię zapasową w usłudze chmurowej, przechowywaniem zajmuje się tamta firma według własnych warunków i cen. Plik jest blokowany twoim hasłem, zanim opuści aplikację."),
-      ("Twoje możliwości", "Możesz poprosić o wgląd w dane, które o tobie mamy, o ich poprawienie, przeniesienie lub usunięcie. Konto możesz usunąć samodzielnie w części Twoje konto."),
+      ("Twoje możliwości", "Możesz poprosić o wgląd w dane, które o tobie mamy, o ich poprawienie, przeniesienie lub usunięcie. Konto możesz usunąć samodzielnie w części Twoje konto.\nOdinstalowanie aplikacji nie usuwa twojego konta. Konto nieużywane przez 6 miesięcy jest usuwane automatycznie. Co najmniej 2 tygodnie wcześniej wysyłamy ci e-mail. Aby zachować konto, zaloguj się przed datą podaną w tym e-mailu. Dopóki masz płatny plan, twoje konto nie jest usuwane w ten sposób. W tym celu przechowujemy datę ostatniego użycia konta."),
     ],
   ),
   'pt': (
@@ -789,7 +789,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voz", "Se falares em vez de escreveres, o teu dispositivo transforma a tua voz em texto. Pode usar para isso a Google, a Microsoft ou o fabricante do dispositivo. Nós nunca gravamos a tua voz."),
       ("Videochamadas", "Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B²."),
       ("Armazenamento na nuvem", "Se guardares uma cópia de segurança num serviço na nuvem, essa empresa gere o armazenamento segundo os seus próprios termos e preços. O ficheiro é bloqueado com a tua palavra-passe antes de sair da app."),
-      ("As tuas escolhas", "Podes pedir para ver, corrigir, mudar para outro lado ou eliminar os dados que temos sobre ti. Podes eliminar tu mesmo a tua conta em A tua conta."),
+      ("As tuas escolhas", "Podes pedir para ver, corrigir, mudar para outro lado ou eliminar os dados que temos sobre ti. Podes eliminar tu mesmo a tua conta em A tua conta.\nRemover a app não elimina a tua conta. Uma conta que não é usada durante 6 meses é eliminada automaticamente. Enviamos-te um e-mail pelo menos 2 semanas antes. Para manteres a conta, inicia sessão antes da data indicada nesse e-mail. Enquanto tiveres o plano pago, a tua conta não é eliminada desta forma. Para isso, guardamos a data em que a conta foi usada pela última vez."),
     ],
   ),
   'ro': (
@@ -822,7 +822,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Voce", "Dacă vorbești în loc să scrii, dispozitivul îți transformă vocea în text. Poate folosi pentru asta Google, Microsoft sau producătorul dispozitivului. Noi nu îți înregistrăm niciodată vocea."),
       ("Apeluri video", "Un apel video are loc în serviciul ales de tine, cum ar fi Google Meet, Microsoft Teams sau Zoom. Acea companie primește apelul și își urmează propria politică de confidențialitate. Apelul nu trece niciodată prin B²."),
       ("Stocare în cloud", "Dacă salvezi o copie de rezervă într-un serviciu cloud, acea companie se ocupă de stocare după propriii termeni și propriile prețuri. Fișierul este blocat cu parola ta înainte să părăsească aplicația."),
-      ("Opțiunile tale", "Poți cere să vezi, să corectezi, să muți sau să ștergi datele pe care le avem despre tine. Îți poți șterge singur contul la Contul tău."),
+      ("Opțiunile tale", "Poți cere să vezi, să corectezi, să muți sau să ștergi datele pe care le avem despre tine. Îți poți șterge singur contul la Contul tău.\nDacă elimini aplicația, contul tău nu se șterge. Un cont care nu este folosit timp de 6 luni se șterge automat. Îți trimitem un e-mail cu cel puțin 2 săptămâni înainte. Ca să păstrezi contul, conectează-te înainte de data din acel e-mail. Cât timp ai abonamentul plătit, contul tău nu se șterge în acest fel. Pentru aceasta păstrăm data la care contul a fost folosit ultima dată."),
     ],
   ),
   'ru': (
@@ -855,7 +855,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Голос", "Если вы говорите, а не печатаете, ваше устройство превращает голос в текст. Для этого оно может использовать Google, Microsoft или службу производителя. Мы никогда не записываем ваш голос."),
       ("Видеозвонки", "Видеозвонок идёт в выбранной вами службе, например Google Meet, Microsoft Teams или Zoom. Та компания получает звонок и действует по своей политике конфиденциальности. Звонок никогда не проходит через B²."),
       ("Облачное хранилище", "Если вы сохраняете копию в облаке, хранилищем управляет та компания по своим условиям и ценам. Файл защищается вашим паролем до того, как покинет приложение."),
-      ("Ваш выбор", "Вы можете попросить показать, исправить, перенести или удалить данные о вас, которые у нас есть. Удалить аккаунт можно самостоятельно в разделе «Ваш аккаунт»."),
+      ("Ваш выбор", "Вы можете попросить показать, исправить, перенести или удалить данные о вас, которые у нас есть. Удалить аккаунт можно самостоятельно в разделе «Ваш аккаунт».\nУдаление приложения не удаляет ваш аккаунт. Аккаунт, которым не пользуются 6 месяцев, удаляется автоматически. Не менее чем за 2 недели мы отправим вам письмо. Чтобы сохранить аккаунт, войдите до даты, указанной в этом письме. Пока у вас платный тариф, аккаунт таким образом не удаляется. Для этого мы храним дату последнего использования аккаунта."),
     ],
   ),
   'sk': (
@@ -888,7 +888,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Hlas", "Ak hovoríš namiesto písania, tvoje zariadenie prevedie hlas na text. Môže na to využiť Google, Microsoft alebo výrobcu zariadenia. My tvoj hlas nikdy nenahrávame."),
       ("Videohovory", "Videohovor prebieha v službe, ktorú si vyberieš, napríklad Google Meet, Microsoft Teams alebo Zoom. Hovor prijíma tá firma a riadi sa vlastnými zásadami ochrany súkromia. Hovor nikdy nejde cez B²."),
       ("Cloudové úložisko", "Ak uložíš zálohu do cloudovej služby, úložisko prevádzkuje tá firma podľa svojich vlastných podmienok a cien. Súbor sa zamkne tvojím heslom skôr, než opustí aplikáciu."),
-      ("Tvoje možnosti", "Môžeš požiadať o nahliadnutie do údajov, ktoré o tebe máme, o ich opravu, prenesenie alebo vymazanie. Účet si môžeš vymazať aj bez nás v časti Tvoj účet."),
+      ("Tvoje možnosti", "Môžeš požiadať o nahliadnutie do údajov, ktoré o tebe máme, o ich opravu, prenesenie alebo vymazanie. Účet si môžeš vymazať aj bez nás v časti Tvoj účet.\nOdstránením aplikácie sa tvoj účet nevymaže. Účet, ktorý sa 6 mesiacov nepoužíva, sa vymaže automaticky. Najmenej 2 týždne vopred ti pošleme e-mail. Ak si chceš účet nechať, prihlás sa pred dátumom uvedeným v tom e-maile. Kým máš platený program, účet sa takto nevymaže. Preto uchovávame dátum, kedy bol účet naposledy použitý."),
     ],
   ),
   'sl': (
@@ -921,7 +921,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Glas", "Če govoriš, namesto da tipkaš, tvoja naprava spremeni glas v besedilo. Za to lahko uporabi Google, Microsoft ali proizvajalca naprave. Mi tvojega glasu nikoli ne snemamo."),
       ("Videoklici", "Videoklic poteka v storitvi, ki jo izbereš, kot so Google Meet, Microsoft Teams ali Zoom. Tisto podjetje prejme klic in upošteva svoja pravila o zasebnosti. Klic nikoli ne gre prek B²."),
       ("Shramba v oblaku", "Če varnostno kopijo shraniš v storitev v oblaku, shrambo vodi tisto podjetje po svojih pogojih in cenah. Datoteka se zaklene s tvojim geslom, preden zapusti aplikacijo."),
-      ("Tvoje možnosti", "Zahtevaš lahko vpogled v podatke, ki jih imamo o tebi, njihov popravek, prenos ali izbris. Račun lahko izbrišeš tudi brez nas, pod Tvoj račun."),
+      ("Tvoje možnosti", "Zahtevaš lahko vpogled v podatke, ki jih imamo o tebi, njihov popravek, prenos ali izbris. Račun lahko izbrišeš tudi brez nas, pod Tvoj račun.\nZ odstranitvijo aplikacije se tvoj račun ne izbriše. Račun, ki se ne uporablja 6 mesecev, se izbriše samodejno. Vsaj 2 tedna prej ti pošljemo e-pošto. Če želiš račun obdržati, se prijavi pred datumom v tem e-poštnem sporočilu. Dokler imaš plačljivi paket, se tvoj račun ne izbriše na ta način. Zato hranimo datum, ko je bil račun nazadnje uporabljen."),
     ],
   ),
   'sv': (
@@ -954,7 +954,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Röst", "Om du pratar i stället för att skriva gör din enhet om rösten till text. Den kan använda Google, Microsoft eller enhetens tillverkare för det. Vi spelar aldrig in din röst."),
       ("Videosamtal", "Ett videosamtal sker i tjänsten du väljer, till exempel Google Meet, Microsoft Teams eller Zoom. Det företaget tar emot samtalet och följer sin egen integritetspolicy. Samtalet går aldrig genom B²."),
       ("Molnlagring", "Om du sparar en säkerhetskopia i en molntjänst sköter det företaget lagringen enligt sina egna villkor och priser. Filen låses med ditt lösenord innan den lämnar appen."),
-      ("Dina val", "Du kan be att få se, rätta, flytta eller ta bort de uppgifter vi har om dig. Du kan själv ta bort ditt konto under Ditt konto."),
+      ("Dina val", "Du kan be att få se, rätta, flytta eller ta bort de uppgifter vi har om dig. Du kan själv ta bort ditt konto under Ditt konto.\nDitt konto raderas inte när du tar bort appen. Ett konto som inte används på 6 månader raderas automatiskt. Vi skickar ett mejl till dig minst 2 veckor innan. Vill du behålla kontot loggar du in före datumet i det mejlet. Så länge du har det betalda abonnemanget raderas ditt konto inte på det här sättet. Därför sparar vi datumet då kontot senast användes."),
     ],
   ),
   'tr': (
@@ -987,7 +987,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Ses", "Yazmak yerine konuşursan cihazın sesini metne çevirir. Bunun için Google’ı, Microsoft’u veya cihazın üreticisini kullanabilir. Biz sesini asla kaydetmeyiz."),
       ("Görüntülü aramalar", "Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez."),
       ("Bulut depolama", "Yedeği bir bulut hizmetine kaydedersen depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. Dosya, uygulamadan çıkmadan önce parolanla kilitlenir."),
-      ("Seçeneklerin", "Hakkında tuttuğumuz verileri görmeyi, düzeltmeyi, taşımayı veya sildirmeyi isteyebilirsin. Hesabını Hesabın bölümünden bize gerek kalmadan da silebilirsin."),
+      ("Seçeneklerin", "Hakkında tuttuğumuz verileri görmeyi, düzeltmeyi, taşımayı veya sildirmeyi isteyebilirsin. Hesabını Hesabın bölümünden bize gerek kalmadan da silebilirsin.\nUygulamayı kaldırmak hesabını silmez. 6 ay boyunca kullanılmayan bir hesap otomatik olarak silinir. En az 2 hafta önce sana e-posta göndeririz. Hesabı korumak için o e-postadaki tarihten önce giriş yap. Ücretli planın olduğu sürece hesabın bu şekilde silinmez. Bunun için hesabın en son kullanıldığı tarihi saklarız."),
     ],
   ),
   'uk': (
@@ -1020,7 +1020,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("Голос", "Якщо ви говорите, а не пишете, ваш пристрій перетворює голос на текст. Для цього він може користуватися послугами Google, Microsoft або виробника пристрою. Ми ніколи не записуємо ваш голос."),
       ("Відеодзвінки", "Відеодзвінок відбувається в послузі, яку ви вибрали, наприклад Google Meet, Microsoft Teams або Zoom. Та компанія отримує дзвінок і дотримується власних правил конфіденційності. Дзвінок ніколи не проходить через B²."),
       ("Хмарне зберігання", "Якщо ви зберігаєте копію в хмарній службі, сховище забезпечує та компанія на своїх умовах і за своїми цінами. Файл захищається вашим паролем, перш ніж вийти із застосунку."),
-      ("Ваш вибір", "Ви можете попросити показати, виправити, перенести або видалити дані, які ми маємо про вас. Обліковий запис можна видалити й без нас, у розділі «Ваш обліковий запис»."),
+      ("Ваш вибір", "Ви можете попросити показати, виправити, перенести або видалити дані, які ми маємо про вас. Обліковий запис можна видалити й без нас, у розділі «Ваш обліковий запис».\nВидалення застосунку не видаляє ваш обліковий запис. Обліковий запис, яким не користуються 6 місяців, видаляється автоматично. Щонайменше за 2 тижні ми надішлемо вам лист. Щоб зберегти обліковий запис, увійдіть до дати, зазначеної в цьому листі. Поки у вас платний тариф, обліковий запис так не видаляється. Для цього ми зберігаємо дату останнього використання облікового запису."),
     ],
   ),
   'zh': (
@@ -1053,7 +1053,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("语音", "如果你用说话代替打字，你的设备会把声音转成文字。为此，它可能会使用 Google、Microsoft 或设备制造商的服务。我们绝不会录下你的声音。"),
       ("视频通话", "视频通话在你选择的服务中进行，例如 Google Meet、Microsoft Teams 或 Zoom。那家公司会接收通话，并遵循它自己的隐私规则。通话绝不会经过 B²。"),
       ("云存储", "如果你把备份保存到云服务，存储由那家公司按照它自己的条款和价格提供。文件在离开应用之前，会用你的密码锁定。"),
-      ("你的选择", "你可以要求查看、更正、转移或删除我们持有的关于你的数据。你也可以不通过我们，在“你的账户”中自行删除账户。"),
+      ("你的选择", "你可以要求查看、更正、转移或删除我们持有的关于你的数据。你也可以不通过我们，在“你的账户”中自行删除账户。\n卸载应用不会删除你的账户。连续 6 个月没有使用的账户会自动删除。我们会至少提前 2 周给你发邮件。如果想保留账户，请在邮件里写明的日期之前登录。只要你还在使用付费方案，账户就不会这样被删除。为此，我们会保存账户最后一次使用的日期。"),
     ],
   ),
   'zh_Hant': (
@@ -1086,7 +1086,7 @@ const termsWords = <String, (List<(String, String)>, List<(String, String)>)>{
       ("語音", "如果你用說話代替打字，你的裝置會把聲音轉成文字。為此，它可能會使用 Google、Microsoft 或裝置製造商的服務。我們絕不會錄下你的聲音。"),
       ("視訊通話", "視訊通話在你選擇的服務中進行，例如 Google Meet、Microsoft Teams 或 Zoom。那家公司會接收通話，並遵循它自己的隱私規則。通話絕不會經過 B²。"),
       ("雲端儲存", "如果你把備份儲存到雲端服務，儲存由那家公司按照它自己的條款和價格提供。檔案在離開應用程式之前，會用你的密碼鎖定。"),
-      ("你的選擇", "你可以要求檢視、更正、轉移或刪除我們持有的關於你的資料。你也可以不透過我們，在「你的帳戶」中自行刪除帳戶。"),
+      ("你的選擇", "你可以要求檢視、更正、轉移或刪除我們持有的關於你的資料。你也可以不透過我們，在「你的帳戶」中自行刪除帳戶。\n解除安裝應用程式不會刪除你的帳戶。連續 6 個月沒有使用的帳戶會自動刪除。我們會至少提前 2 週寄電子郵件給你。如果想保留帳戶，請在郵件裡寫明的日期之前登入。只要你還在使用付費方案，帳戶就不會這樣被刪除。為此，我們會保存帳戶最後一次使用的日期。"),
     ],
   ),
 };

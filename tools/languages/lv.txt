@@ -593,4 +593,6 @@
 1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
 1005|Tavs CollabRater konts ir gatavs
 1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.
+1007|Tavs CollabRater konts drīz tiks dzēsts
+1008|Tu neesi lietojis CollabRater vairāk nekā 5 mēnešus. Konti, kurus nelieto 6 mēnešus, tiek dzēsti.\n\nDzēšanas datums: {date}\n\nJa vēlies kontu paturēt, atver CollabRater un piesakies pirms šīs dienas. Ja tu to vairs nevēlies, nekas nav jādara.\n\nČati tavā ierīcē netiek dzēsti.
 598|Pārbaudīja {name}

@@ -593,4 +593,6 @@
 1004|Kažkas bandė prisijungti prie CollabRater šiuo el. paštu, bet jis dar neturi paskyros.\n\nJei tai buvai tu, atidaryk programėlę ir pasirink Sukurti paskyrą. Jei ne, nekreipk dėmesio į šį laišką.
 1005|Tavo CollabRater paskyra paruošta
 1006|Atėjo tavo eilė. Atidaryk CollabRater ir prisijunk šiuo el. paštu.
+1007|Tavo CollabRater paskyra netrukus bus ištrinta
+1008|CollabRater nenaudojai daugiau kaip 5 mėnesius. Paskyros, kurios nenaudojamos 6 mėnesius, ištrinamos.\n\nIštrynimo data: {date}\n\nJei nori paskyrą išsaugoti, atidaryk CollabRater ir prisijunk iki tos dienos. Jei jos nebenori, nieko daryti nereikia.\n\nPokalbiai tavo įrenginyje neištrinami.
 598|Patikrino {name}

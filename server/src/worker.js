@@ -31,6 +31,7 @@ export default {
   fetch: (request, env) => build(env).handle(request),
   scheduled: (event, env, context) => {
     const app = build(env);
-    context.waitUntil(event.cron === '17 8 * * *' ? app.backUp() : app.tidy());
+    const work = { '17 8 * * *': app.backUp, '47 * * * *': app.unused }[event.cron] ?? app.tidy;
+    context.waitUntil(work());
   },
 };

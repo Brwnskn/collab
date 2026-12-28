@@ -1,7 +1,7 @@
 import { hmac, sha256, randomToken, randomCode, sameText } from './crypto.js';
 import { isAdult, validBirth } from './age.js';
 import { checkCountry } from './country.js';
-import { textsFor, pickLanguage } from './texts.js';
+import { dateFor, textsFor, pickLanguage } from './texts.js';
 import { subscriptionIn } from './stripe.js';
 import { AiProblem, builtIn, houseRules, judge, regionOf } from './relay.js';
 import { priceFor } from './config.js';
@@ -199,21 +199,27 @@ export function createApp({
       }
       account = { id: crypto.randomUUID(), status };
       await all(
-        `INSERT INTO accounts (id, email, adult, status, notice_version, language, created_at)
-         VALUES (?, ?, 1, ?, ?, ?, ?)`, account.id, email, status, signup.notice, signup.language, clock());
+        `INSERT INTO accounts (id, email, adult, status, notice_version, language, created_at, last_seen)
+         VALUES (?1, ?2, 1, ?3, ?4, ?5, ?6, ?6)`, account.id, email, status, signup.notice, signup.language, clock());
     }
     // Signing in by code is the email half of unblocking. The ticket lets them pay the 50 cents next.
     if (account.status === 'blocked') return { status: 'blocked', ticket: await openTicket(account.id) };
     if (account.status !== 'active') return { status: account.status };
+    await seen(account.id);
     return { status: 'active', token: await openSession(account.id, deviceName) };
   }
+
+  // The account is in use, so it is not deleted.
+  const seen = (accountId) => all('UPDATE accounts SET last_seen = ?, warned_at = NULL WHERE id = ?', clock(), accountId);
 
   async function signedIn(request) {
     const token = /^Bearer ([0-9a-f]{64})$/.exec(request.headers.get('authorization') ?? '')?.[1];
     const session = token && await one(
-      `SELECT s.id, s.account_id, s.created_at, a.email FROM sessions s JOIN accounts a ON a.id = s.account_id
+      `SELECT s.id, s.account_id, s.created_at, a.email, a.last_seen, a.warned_at FROM sessions s JOIN accounts a ON a.id = s.account_id
        WHERE s.token_hash = ? AND s.expires_at > ? AND a.status = 'active'`, await sha256(token), clock());
     if (!session) throw new Refusal(401, 'signed_out');
+    // Written once a day at most.
+    if (session.warned_at !== null || session.last_seen < clock() - DAY) await seen(session.account_id);
     return session;
   }
 
@@ -315,6 +321,23 @@ export function createApp({
     ? { plan: 'paid', paidThrough: row.source, renews: Boolean(row.renews), until: row.paid_until }
     : { plan: 'free' });
 
+  // Takes away everything about one account. With unusedSince, only if it has not been used after that moment:
+  // the account goes first, and the rest goes only if the account did, all in one step.
+  async function erase(accountId, email, unusedSince = null) {
+    if (backups) await backups.forget(accountId);
+    const gone = 'NOT EXISTS (SELECT 1 FROM accounts WHERE id = ?1)';
+    const [removed] = await db.batch([
+      unusedSince === null
+        ? db.prepare('DELETE FROM accounts WHERE id = ? RETURNING id').bind(accountId)
+        : db.prepare('DELETE FROM accounts WHERE id = ? AND last_seen <= ? AND warned_at IS NOT NULL RETURNING id').bind(accountId, unusedSince),
+      ...['sessions', 'subscriptions', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
+        db.prepare(`DELETE FROM ${table} WHERE account_id = ?1 AND ${gone}`).bind(accountId)),
+      db.prepare(`DELETE FROM reports WHERE (account_id = ?1 OR reporter_id = ?1) AND ${gone}`).bind(accountId),
+      db.prepare(`DELETE FROM codes WHERE email = ?2 AND ${gone}`).bind(accountId, email),
+    ]);
+    return removed.results.length > 0;
+  }
+
   async function deleteAccount(request) {
     const me = await signedIn(request);
     // Stop website payments first. If that fails, keep the account so the charge is not left running.
@@ -326,18 +349,7 @@ export function createApp({
     const stillCharging = (await all(
       "SELECT source FROM subscriptions WHERE account_id = ? AND source != 'stripe' AND renews = 1 AND paid_until > ?",
       me.account_id, clock())).map((r) => r.source);
-    if (backups) await backups.forget(me.account_id);
-    await db.batch([
-      db.prepare('DELETE FROM sessions WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM codes WHERE email = ?').bind(me.email),
-      db.prepare('DELETE FROM subscriptions WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM agreements WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM usage WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM turns WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM reports WHERE account_id = ?1 OR reporter_id = ?1').bind(me.account_id),
-      db.prepare('DELETE FROM alerts WHERE account_id = ?').bind(me.account_id),
-      db.prepare('DELETE FROM accounts WHERE id = ?').bind(me.account_id),
-    ]);
+    await erase(me.account_id, me.email);
     return { done: true, cancelInStore: stillCharging };
   }
 
@@ -634,13 +646,13 @@ export function createApp({
         if (!person) return false;
         if (!await takeEmail()) throw new Refusal(503, 'emails_used_up');
         try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { throw new Refusal(503, 'email_failed'); }
-        return one("UPDATE accounts SET status = 'active' WHERE id = ? AND status = 'review' RETURNING id", id);
+        return one("UPDATE accounts SET status = 'active', last_seen = ? WHERE id = ? AND status = 'review' RETURNING id", clock(), id);
       },
       // Turned away: the sign-up is erased, so nothing about them is kept.
       refuse: () => one("DELETE FROM accounts WHERE id = ? AND status = 'review' RETURNING id", id),
       block: async () => { await block(id, 'owner'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
       'block-age': async () => { await block(id, 'age'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
-      unblock: () => one("UPDATE accounts SET status = 'active', block_reason = NULL WHERE id = ? AND status = 'blocked' RETURNING id", id),
+      unblock: () => one("UPDATE accounts SET status = 'active', block_reason = NULL, last_seen = ?, warned_at = NULL WHERE id = ? AND status = 'blocked' RETURNING id", clock(), id),
       'close-alert': () => one('UPDATE alerts SET closed_at = ? WHERE id = ? AND closed_at IS NULL RETURNING id', clock(), id),
       'close-reports': () => one('UPDATE reports SET closed_at = ? WHERE account_id = ? AND closed_at IS NULL RETURNING id', clock(), id),
     };
@@ -730,11 +742,45 @@ export function createApp({
       if (!await takeEmail()) break;
       // Let them in only once the email has gone, so nobody is admitted without being told.
       try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { break; }
-      await all("UPDATE accounts SET status = 'active' WHERE id = ? AND status = 'waiting'", person.id);
+      await all("UPDATE accounts SET status = 'active', last_seen = ? WHERE id = ? AND status = 'waiting'", clock(), person.id);
       admitted++;
     }
     return { admitted };
   }
 
-  return { handle, tidy, backUp: () => (backups ? backups.run() : null) };
+  // Runs every hour: emails people whose account has gone unused, and deletes it if they still do not come back.
+  // Never the owner, anyone with a subscription still open or paid for, or an account with an alert or report
+  // nobody has closed. Blocked accounts stay too, or a blocked person could simply sign up again.
+  // Small groups here as well: 2 deleted and 4 emailed stay under 50 database steps.
+  async function unused() {
+    const now = clock();
+    const spared = `a.status = 'active' AND a.email NOT IN (SELECT value FROM json_each(?3))
+      AND NOT EXISTS (SELECT 1 FROM subscriptions s WHERE s.account_id = a.id AND (s.status != 'ended' OR s.paid_until > ?4))
+      AND NOT EXISTS (SELECT 1 FROM alerts l WHERE l.account_id = a.id AND l.closed_at IS NULL)
+      AND NOT EXISTS (SELECT 1 FROM reports r WHERE r.account_id = a.id AND r.closed_at IS NULL)`;
+    const owners = JSON.stringify(config.ownerEmails);
+    const notice = config.unusedNoticeDays * DAY;
+    const since = now - config.unusedDays * DAY;
+    let deleted = 0;
+    for (const a of await all(
+      `SELECT a.id, a.email FROM accounts a WHERE a.last_seen <= ?1 AND a.warned_at <= ?2 AND ${spared} ORDER BY a.last_seen LIMIT 2`,
+      since, now - notice, owners, now)) {
+      if (await erase(a.id, a.email, since)) deleted++;
+    }
+    let warned = 0;
+    for (const a of await all(
+      `SELECT a.id, a.email, a.language, a.last_seen FROM accounts a WHERE a.last_seen <= ?1 AND a.warned_at IS NULL AND ?2 = ?2 AND ${spared}
+       ORDER BY a.last_seen LIMIT 4`, since + notice, 0, owners, now)) {
+      if ((await count(`unused-emails:${day()}`, 2 * DAY)).n > config.unusedEmailsPerDay || !await takeEmail()) break;
+      // The first full day on which it can happen, so nobody loses a day to their time zone.
+      const date = Math.max(a.last_seen + config.unusedDays * DAY, now + notice);
+      try { await sendEmail({ to: a.email, ...textsFor(a.language).unused(dateFor(a.language, date)) }); } catch { break; }
+      // Counted only once the email has gone, so nobody is deleted without being told.
+      await all('UPDATE accounts SET warned_at = ? WHERE id = ? AND last_seen = ?', now, a.id, a.last_seen);
+      warned++;
+    }
+    return { deleted, warned };
+  }
+
+  return { handle, tidy, unused, backUp: () => (backups ? backups.run() : null) };
 }

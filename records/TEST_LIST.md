@@ -16,6 +16,9 @@ Carl's decisions, Dec 28, 2026: Android 9 (2018) and newer, no longer Android 7.
 | 11 | Windows, Snapdragon. Only an Intel copy is made so far | Needs a Windows build | Later |
 | 12 | iPhone XS or XR, stays on iOS 18 | A tester. Test Lab has only iPhone 16 Pro and iPhone SE 3 | Later, needs the Apple account ($99 a year) |
 | 13 | iPhone 18 Pro, iOS 27 | A tester | Later, same |
+| 14 | Linux, Ubuntu 22.04 and newest | Needs a Linux build | Later |
+| 15 | Amazon Fire tablet, Fire OS 7 or newer | A tester. Payments need Amazon's own system | Later |
+| 16 | Delete my account: sign up, delete it in the app, sign in again. In the test copy accounts are only on the device | Carl's friend | Open |
 
 Test Lab needs a Firebase project on Carl's Google account. Free plan: 5 runs a day on real phones, 10 on pretend ones. It closes on Sep 30, 2027.
 The build also leaves two files on the branch `android-phone-test` for Test Lab: the app without the tester lock, and the test that uses it (tools/phone_test_files.sh). Join the pieces with `cat`. If that step fails, Carl's own copy is still made. Written, not run.

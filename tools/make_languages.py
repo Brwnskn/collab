@@ -38,8 +38,8 @@ for file in sorted(lang.glob('*.txt')):
     if file.name == 'order.txt':
         continue
     words = dict(line.split('|', 1) for line in file.read_text().strip().splitlines())
-    mail[file.stem] = [words.get(str(n), '').replace('\\n', '\n') for n in range(1001, 1007)]
-    if not all(mail[file.stem]) or marks(mail[file.stem][1]) != ['{code}', '{minutes}']:
+    mail[file.stem] = [words.get(str(n), '').replace('\\n', '\n') for n in range(1001, 1009)]
+    if not all(mail[file.stem]) or marks(mail[file.stem][1]) != ['{code}', '{minutes}'] or marks(mail[file.stem][7]) != ['{date}']:
         bad += 1
         print(file.stem, 'emails')
 pathlib.Path('server/src/mail-words.js').write_text(

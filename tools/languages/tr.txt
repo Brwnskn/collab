@@ -589,4 +589,6 @@
 1004|Biri bu e-postayla CollabRater’a girmeye çalıştı ama henüz bir hesabı yok.\n\nBu sensen uygulamayı aç ve Hesap oluştur’u seç. Değilse bu e-postayı dikkate alma.
 1005|CollabRater hesabın hazır
 1006|Sıra sende. CollabRater’ı aç ve bu e-postayla giriş yap.
+1007|CollabRater hesabın yakında silinecek
+1008|5 aydan uzun süredir CollabRater’ı kullanmadın. 6 ay boyunca kullanılmayan hesaplar silinir.\n\nSilinme tarihi: {date}\n\nHesabını korumak için o günden önce CollabRater’ı aç ve giriş yap. Artık istemiyorsan bir şey yapmana gerek yok.\n\nCihazındaki sohbetler silinmez.
 598|Kontrol eden: {name}

@@ -593,4 +593,6 @@
 1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
 1005|Twoje konto CollabRater jest gotowe
 1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
+1007|Twoje konto CollabRater zostanie wkrótce usunięte
+1008|Nie korzystasz z CollabRater od ponad 5 miesięcy. Konta nieużywane przez 6 miesięcy są usuwane.\n\nData usunięcia: {date}\n\nAby zachować konto, otwórz CollabRater i zaloguj się przed tym dniem. Jeśli już go nie chcesz, nie musisz nic robić.\n\nCzaty na twoim urządzeniu nie są usuwane.
 598|Sprawdzenie: {name}

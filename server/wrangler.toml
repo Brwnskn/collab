@@ -4,8 +4,9 @@ compatibility_date = "2026-12-01"
 
 # Every half hour: clean up, and let people in from the waiting list.
 # Every day at 08:17 UTC: back up the account records.
+# Every hour at :47: email people whose account has gone unused, and delete it if they do not come back.
 [triggers]
-crons = ["*/30 * * * *", "17 8 * * *"]
+crons = ["*/30 * * * *", "17 8 * * *", "47 * * * *"]
 
 # The website. Its pages come from the public folder, and /v1 goes to the server.
 [assets]

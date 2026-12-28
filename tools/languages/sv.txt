@@ -593,4 +593,6 @@
 1004|Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.
 1005|Ditt CollabRater-konto är klart
 1006|Det är din tur. Öppna CollabRater och logga in med den här e-postadressen.
+1007|Ditt CollabRater-konto raderas snart
+1008|Du har inte använt CollabRater på mer än 5 månader. Konton som inte används på 6 månader raderas.\n\nRaderingsdatum: {date}\n\nVill du behålla ditt konto öppnar du CollabRater och loggar in före den dagen. Vill du inte ha det längre behöver du inte göra något.\n\nChattarna på din enhet raderas inte.
 598|Kontrollerat av {name}

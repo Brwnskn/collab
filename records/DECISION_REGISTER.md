@@ -27,3 +27,6 @@
 | D14 | The AI list goes by region, in color blocks from yellow to blue, with company, link and paid or free, and says that CollabRater is not an AI company and does not pay for AI services. Carl sees the names before the list goes into the app. |
 | D15 | Android 9 and newer instead of Android 7. |
 | D16 | iPhones from 2018 (XS, XR) and newer. The setting stays at iOS 15, which covers them. |
+| D17 | Accounts not used for 6 months are deleted by themselves, after an email at least 14 days before. Never while a subscription is open. Blocked accounts and accounts with an open alert or report stay. |
+| D18 | Linux: Ubuntu 22.04 and newer. |
+| D19 | Amazon Fire tablets, from Fire OS 7 (built on Android 9). Same app, through Amazon's own store and payments. Later. |

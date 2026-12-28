@@ -381,6 +381,7 @@ Depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. B² kopya t
 Ayarlar’ı aç, Geri yükle’ye dokun, dosyayı seç ve parolasını gir. Cihazda zaten bulunan hiçbir şey kaldırılmaz.
 ## Sohbetleri veya hesabını sil
 Bu cihazdaki tüm sohbetleri silmek için Ayarlar’ı aç ve Tüm sohbetleri sil’e dokun. Hesabını silmek için Hesabın’ı aç ve Hesabımı sil’e dokun. İkisi de geri alınamaz.
+Uygulamayı kaldırmak hesabını silmez. 6 ay boyunca kullanılmayan bir hesap otomatik olarak silinir. En az 2 hafta önce sana e-posta göndeririz. Hesabı korumak için o e-postadaki tarihten önce giriş yap. Ücretli planın olduğu sürece hesabın bu şekilde silinmez.
 
 # Güvenlik
 ## Neye izin verilmez

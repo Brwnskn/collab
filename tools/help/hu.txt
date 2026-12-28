@@ -381,6 +381,7 @@ A tárhelyet az adott cég működteti, a saját feltételei és árai szerint. 
 Nyisd meg a Beállításokat, koppints a Visszaállítás gombra, válaszd ki a fájlt, és írd be a jelszavát. Az eszközön már meglévő dolgokból semmi sem törlődik.
 ## Csevegések vagy a fiókod törlése
 Az eszközön lévő összes csevegés törléséhez nyisd meg a Beállításokat, és koppints a Minden csevegés törlése gombra. A fiókod törléséhez nyisd meg A fiókod részt, és koppints a Fiókom törlése gombra. Egyik sem vonható vissza.
+Az alkalmazás eltávolítása nem törli a fiókodat. A 6 hónapig nem használt fiókot automatikusan töröljük. Legalább 2 héttel előtte e-mailt küldünk. Ha meg szeretnéd tartani a fiókot, jelentkezz be az e-mailben szereplő dátum előtt. Amíg fizetős csomagod van, a fiókodat nem töröljük így.
 
 # Biztonság
 ## Mi nem megengedett

@@ -381,6 +381,7 @@ Tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. B�
 Avaa Asetukset, napauta Palauta, valitse tiedosto ja kirjoita sen salasana. Mitään laitteella jo olevaa ei poisteta.
 ## Poista keskusteluja tai tilisi
 Poista kaikki tällä laitteella olevat keskustelut avaamalla Asetukset ja napauttamalla Poista kaikki keskustelut. Poista tilisi avaamalla Tilisi ja napauttamalla Poista tilini. Kumpaakaan ei voi kumota.
+Sovelluksen poistaminen ei poista tiliäsi. Tili, jota ei käytetä 6 kuukauteen, poistetaan automaattisesti. Lähetämme sinulle sähköpostin vähintään 2 viikkoa ennen. Jos haluat pitää tilin, kirjaudu sisään ennen sähköpostissa mainittua päivää. Niin kauan kuin sinulla on maksullinen tilaus, tiliäsi ei poisteta näin.
 
 # Turvallisuus
 ## Mikä ei ole sallittua

@@ -33,7 +33,7 @@ def topics(path):
 
 
 tips = lambda g: len({l for l in (tools / f'help/tips.{g}.txt').read_text().splitlines() if l.strip()}) if (tools / f'help/tips.{g}.txt').exists() else 0
-want = dict(help=topics(tools / 'help/en.txt'), tips=tips('en'), terms=topics(tools / 'terms/en.txt'), emails=6)
+want = dict(help=topics(tools / 'help/en.txt'), tips=tips('en'), terms=topics(tools / 'terms/en.txt'), emails=8)
 before = {r['locale']: r for r in csv.DictReader(out.open())} if out.exists() else {}
 review = {g: before.get(g, {}).get('fluent_review', 'NOT DONE') for g in NAMES}
 rows, lost, unfinished = [], [], []
@@ -45,7 +45,7 @@ for g, name in NAMES.items():
     excused = [k for k in same if k in allowed.get(g, []) + allowed['*'] and written(k)]
     missing = [k for k in en if k not in words or not words[k].strip()] + [k for k in same if k not in excused]
     broken = [k for k in en if k in words and marks(words[k]) != marks(en[k])]
-    emails = 6 if g in ('en', 'de') else sum(bool(own.get(str(n), '').strip()) for n in range(1001, 1007))
+    emails = 8 if g in ('en', 'de') else sum(bool(own.get(str(n), '').strip()) for n in range(1001, 1009))
     have = dict(help=topics(tools / f'help/{g}.txt'), tips=tips(g), terms=topics(tools / f'terms/{g}.txt'), emails=emails)
     done = len(en) - len(missing)
     total, got = len(en) + sum(want.values()), done + sum(min(have[k], want[k]) for k in want)

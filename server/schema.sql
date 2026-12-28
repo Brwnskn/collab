@@ -8,9 +8,13 @@ CREATE TABLE IF NOT EXISTS accounts (
   block_reason TEXT CHECK (block_reason IN ('age', 'owner')),
   notice_version TEXT NOT NULL,
   language TEXT NOT NULL,
-  created_at INTEGER NOT NULL
+  created_at INTEGER NOT NULL,
+  -- The last day the account was used, and when the email about deleting it went out. Nothing about what was done.
+  last_seen INTEGER NOT NULL,
+  warned_at INTEGER
 );
 CREATE INDEX IF NOT EXISTS accounts_waiting ON accounts (status, created_at);
+CREATE INDEX IF NOT EXISTS accounts_unused ON accounts (status, last_seen);
 
 -- Which version of the terms each account agreed to, and when. The time is the server's own.
 CREATE TABLE IF NOT EXISTS agreements (

@@ -593,4 +593,6 @@
 1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
 1005|Din CollabRater-konto er klar
 1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
+1007|Din CollabRater-konto bliver snart slettet
+1008|Du har ikke brugt CollabRater i mere end 5 måneder. Konti, der ikke bruges i 6 måneder, bliver slettet.\n\nSlettedato: {date}\n\nVil du beholde din konto, så åbn CollabRater og log ind før den dag. Vil du ikke have den mere, behøver du ikke gøre noget.\n\nChatsene på din enhed bliver ikke slettet.
 598|Tjekket af {name}

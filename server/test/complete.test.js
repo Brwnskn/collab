@@ -303,3 +303,90 @@ test('a broken answer from an AI company ends as a plain refusal, and the server
     assert.match(await w.chat(me, turn, { ai: 'mistral-small' }), /"done":true/);
   }
 });
+
+const account = (w, email) => w.db.raw.prepare('SELECT * FROM accounts WHERE email = ?').get(email);
+
+test('an unused account gets one email, and everything about it goes after 6 months', async () => {
+  const w = setup();
+  const me = await w.join('gone@example.com');
+  await w.call('POST', '/v1/agree', { version: 'draft-1' }, me.token);
+  await w.turn(me);
+  const start = account(w, 'gone@example.com').last_seen;
+  const at = async (days, less = 0) => { w.now = start + days * DAY - less; return w.app.unused(); };
+  assert.deepEqual(await at(169, 1), { deleted: 0, warned: 0 });
+  assert.deepEqual(await at(169), { deleted: 0, warned: 1 });
+  assert.equal(w.mail.at(-1).to, 'gone@example.com');
+  assert.match(w.mail.at(-1).text, /Deletion date: June 26, 2027\n/);
+  assert.deepEqual(await at(170), { deleted: 0, warned: 0 });
+  assert.deepEqual(await at(183, 1), { deleted: 0, warned: 0 });
+  assert.deepEqual(await at(183), { deleted: 1, warned: 0 });
+  for (const table of ['accounts', 'sessions', 'usage', 'agreements', 'turns', 'codes']) {
+    assert.equal(w.db.raw.prepare(`SELECT count(*) AS n FROM ${table}`).get().n, 0, table);
+  }
+});
+
+test('nobody is deleted without 14 days of notice, even when the email goes out late', async () => {
+  const w = setup();
+  await w.join('late@example.com');
+  w.now += 400 * DAY;
+  assert.deepEqual(await w.app.unused(), { deleted: 0, warned: 1 });
+  w.now += 14 * DAY - 1;
+  assert.equal((await w.app.unused()).deleted, 0);
+  w.now += 1;
+  assert.equal((await w.app.unused()).deleted, 1);
+});
+
+test('opening the app or signing in keeps the account', async () => {
+  const w = setup();
+  const me = await w.join('back@example.com');
+  w.now += 80 * DAY;
+  assert.equal((await w.call('GET', '/v1/me', null, me.token)).http, 200);
+  w.now += 168 * DAY;
+  assert.equal((await w.app.unused()).warned, 0);
+  w.now += 2 * DAY;
+  assert.equal((await w.app.unused()).warned, 1);
+  assert.ok((await w.signIn('back@example.com')).token);
+  assert.equal(account(w, 'back@example.com').warned_at, null);
+  w.now += 20 * DAY;
+  assert.deepEqual(await w.app.unused(), { deleted: 0, warned: 0 });
+});
+
+test('the owner, payers, blocked accounts and accounts with an open alert are never deleted this way', async () => {
+  const w = setup();
+  for (const n of ['boss', 'pay', 'blocked', 'alert', 'plain']) await w.join(`${n}@example.com`);
+  const id = (n) => account(w, `${n}@example.com`)?.id;
+  const run = (sql, ...a) => w.db.raw.prepare(sql).run(...a);
+  run("INSERT INTO subscriptions (source, external_id, account_id, status, renews, paid_until) VALUES ('google', 'x1', ?, 'active', 1, ?)", id('pay'), w.now + 30 * DAY);
+  run("UPDATE accounts SET status = 'blocked', block_reason = 'age' WHERE id = ?", id('blocked'));
+  run("INSERT INTO alerts (id, kind, account_id, created_at) VALUES ('l1', 'threat', ?, ?)", id('alert'), w.now);
+  w.now += 200 * DAY;
+  assert.deepEqual(await w.app.unused(), { deleted: 0, warned: 1 });
+  w.now += 20 * DAY;
+  assert.deepEqual(await w.app.unused(), { deleted: 1, warned: 0 });
+  assert.equal(id('plain'), undefined);
+  for (const n of ['boss', 'pay', 'blocked', 'alert']) assert.ok(id(n), n);
+});
+
+test('these emails leave the allowance for sign-in codes alone', async () => {
+  const w = setup({ settings: { UNUSED_EMAILS_PER_DAY: '1' } });
+  await w.join('a@example.com');
+  await w.join('b@example.com');
+  w.now += 200 * DAY;
+  assert.equal((await w.app.unused()).warned, 1);
+  assert.equal((await w.app.unused()).warned, 0);
+  w.now += DAY;
+  assert.equal((await w.app.unused()).warned, 1);
+});
+
+test('the email about an unused account is written in every language, with a date', async () => {
+  const { textsFor, dateFor } = await import('../src/texts.js');
+  const { mailWords } = await import('../src/mail-words.js');
+  const subjects = new Set();
+  for (const g of ['en', 'de', ...Object.keys(mailWords)]) {
+    const date = dateFor(g, Date.UTC(2027, 5, 9));
+    const { subject, text } = textsFor(g).unused(date);
+    assert.ok(text.includes(date) && !/[{}\\]/.test(text), g);
+    subjects.add(subject);
+  }
+  assert.equal(subjects.size, 33);
+});

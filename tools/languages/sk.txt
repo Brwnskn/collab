@@ -593,4 +593,6 @@
 1004|Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.
 1005|Tvoj účet CollabRater je pripravený
 1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.
+1007|Tvoj účet CollabRater bude čoskoro vymazaný
+1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.
 598|Kontrola: {name}

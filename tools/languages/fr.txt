@@ -365,6 +365,8 @@
 1004|Quelqu’un a essayé de se connecter à CollabRater avec cette adresse, mais elle n’a pas encore de compte.\n\nSi c’était toi, ouvre l’app et choisis Créer un compte. Sinon, ignore cet e-mail.
 1005|Ton compte CollabRater est prêt
 1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
+1007|Ton compte CollabRater sera bientôt supprimé
+1008|Tu n’as pas utilisé CollabRater depuis plus de 5 mois. Les comptes qui ne sont pas utilisés pendant 6 mois sont supprimés.\n\nDate de suppression : {date}\n\nPour garder ton compte, ouvre CollabRater et connecte-toi avant ce jour. Si tu n’en veux plus, tu n’as rien à faire.\n\nLes discussions sur ton appareil ne sont pas supprimées.
 378|Tu as 10 heures gratuites chaque semaine. Utilise-les en une fois, ou environ 1 heure 26 par jour. Quand elles sont épuisées, la discussion s’arrête jusqu’à lundi, sauf si tu as le forfait payant.
 379|Couleur
 380|Plus

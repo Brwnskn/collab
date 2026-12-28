@@ -593,4 +593,6 @@
 1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
 1005|CollabRater-tilisi on valmis
 1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
+1007|CollabRater-tilisi poistetaan pian
+1008|Et ole käyttänyt CollabRateria yli 5 kuukauteen. Tilit, joita ei käytetä 6 kuukauteen, poistetaan.\n\nPoistopäivä: {date}\n\nJos haluat pitää tilisi, avaa CollabRater ja kirjaudu sisään ennen tuota päivää. Jos et enää halua sitä, sinun ei tarvitse tehdä mitään.\n\nLaitteellasi olevia keskusteluja ei poisteta.
 598|Tarkistaja: {name}
