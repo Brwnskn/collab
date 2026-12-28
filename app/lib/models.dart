@@ -240,6 +240,7 @@ class Chat {
     this.web = false,
     this.temporary = false,
     this.crisis = false,
+    this.pinned = false,
     this.project,
     String? id,
   })  : id = id ?? newId(),
@@ -256,6 +257,7 @@ class Chat {
         plan: (j['plan'] as List).cast<String>(),
         web: j['web'] ?? false,
         crisis: j['crisis'] ?? false,
+        pinned: j['pinned'] ?? false,
         project: j['project'],
         privates: {
           for (final e in ((j['privates'] as Map?) ?? {}).entries) e.key as String: _list(e.value, Message.fromJson),
@@ -283,6 +285,9 @@ class Chat {
 
   /// Keeps crisis help in view and ads away.
   bool crisis;
+
+  /// Stays at the top of the recent chats.
+  bool pinned;
   String? project;
   Json toJson() => {
         'id': id,
@@ -293,6 +298,7 @@ class Chat {
         'plan': plan,
         'web': web,
         'crisis': crisis,
+        'pinned': pinned,
         'project': project,
         'privates': {for (final e in privates.entries) e.key: [for (final m in e.value) m.toJson()]},
         'quick': [for (final q in quick) q.toJson()],

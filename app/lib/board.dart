@@ -24,7 +24,7 @@ String whenWords(BuildContext context, DateTime time) {
 }
 
 /// A document's words without its formatting.
-String plainWords(Doc d) => [for (final op in d.content) if ((op as Map)['insert'] is String) op['insert'] as String].join();
+String docWords(Doc d) => [for (final op in d.content) if ((op as Map)['insert'] is String) op['insert'] as String].join();
 
 /// Files the user added to this chat or its project.
 List<Attachment> sourceFiles(Workspace w) {
@@ -81,7 +81,7 @@ class WorkList extends StatelessWidget {
                     w.docs.remove(d);
                     w.changed(now: true);
                   case 'text':
-                    final done = await saveFile('${d.title}.txt', utf8.encode(plainWords(d)));
+                    final done = await saveFile('${d.title}.txt', utf8.encode(docWords(d)));
                     if (done && context.mounted) tell(context, t.saved);
                   default:
                     await exportBlocks(context, d.title.isEmpty ? t.untitled : d.title, blocksFromDoc(d.content, font: w.settings.editorFont), pdf: v == 'pdf');

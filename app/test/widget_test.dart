@@ -11,6 +11,7 @@ import 'package:collabrater/app.dart';
 import 'package:collabrater/colors.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/files.dart';
+import 'package:collabrater/connections.dart';
 import 'package:collabrater/media.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
@@ -1544,12 +1545,50 @@ void main() {
       final world = await open(tester, signIn: true);
       await tap(tester, find.byKey(const Key('attachments')));
       expect(find.text('Business'), findsNothing);
-      for (final kind in ['mixer', 'audio', 'video', 'email', 'meet', 'teams', 'zoom']) {
+      for (final kind in ['mixer', 'audio', 'video', 'email', 'drive', 'docs', 'calendar', 'onedrive', 'github', 'meet', 'teams', 'zoom']) {
         await tap(tester, find.byKey(Key('tool-$kind')));
         expect(find.byKey(const Key('closeTool')), findsOneWidget);
         await tap(tester, find.byKey(const Key('closeTool')));
         expect(find.byKey(const Key('board')), findsNothing);
       }
+      await close(tester, world);
+    });
+
+    test('a shared document is read by its link, and only from the right places', () async {
+      const id = '1AbCdEfGhIjKlMnOpQrStUvWxYz012345';
+      expect('${sharedFile('docs.google.com/document/d/$id/edit?usp=sharing')!.at}', 'https://docs.google.com/document/d/$id/export?format=txt');
+      expect('${sharedFile('https://docs.google.com/spreadsheets/d/$id/edit#gid=0')!.at}', 'https://docs.google.com/spreadsheets/d/$id/export?format=csv');
+      expect('${sharedFile('https://github.com/a/b/blob/main/lib/x.dart')!.at}', 'https://raw.githubusercontent.com/a/b/main/lib/x.dart');
+      for (final bad in ['', 'http://docs.google.com/document/d/$id', 'https://evil.com/document/d/$id', 'https://docs.google.com.evil.com/document/d/$id', 'https://me@github.com/a/b/blob/main/x.md', 'https://github.com/a/b']) {
+        expect(sharedFile(bad), isNull, reason: bad);
+      }
+      final file = sharedFile('docs.google.com/document/d/$id/edit')!;
+      final read = await fetchShared(file, client: MockClient((r) async => http.Response('Sale plan', 200, headers: {'content-type': 'text/plain'})));
+      expect(read.text, 'Sale plan');
+      final private = MockClient((r) async => http.Response('<html>Sign in</html>', 200, headers: {'content-type': 'text/html'}));
+      await expectLater(fetchShared(file, client: private), throwsA(isA<FileProblem>()));
+    });
+
+    testWidgets('connections open from the plus button, and a chat can be pinned', (tester) async {
+      final world = await open(tester, signIn: true);
+      await say(tester, world, 'First chat');
+      final first = world.w.current!;
+      expect(find.byKey(const Key('askAgain-0')), findsOneWidget);
+      world.w.newChat();
+      await tester.pumpAndSettle();
+      await say(tester, world, 'Second chat');
+      expect(world.w.search('').first, isNot(first));
+      first.pinned = true;
+      expect(world.w.search('').first, first);
+      expect(Chat.fromJson(first.toJson()).pinned, isTrue);
+      await tap(tester, find.byKey(const Key('plus')));
+      await tap(tester, find.text('Connections'));
+      await tap(tester, find.byKey(const Key('connect-github')));
+      expect(find.byKey(const Key('sharedLink')), findsOneWidget);
+      await tester.enterText(find.byKey(const Key('sharedLink')), 'https://example.com');
+      await tap(tester, find.byKey(const Key('addShared')));
+      expect(find.textContaining('could not be read'), findsOneWidget);
+      await tap(tester, find.byKey(const Key('closeTool')));
       await close(tester, world);
     });
 

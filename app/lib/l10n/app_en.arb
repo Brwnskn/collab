@@ -928,5 +928,38 @@
   "emailApp": "My email app",
   "emailSend": "Send by email",
   "emailCopied": "This is too long to fill in by itself, so it is copied. Paste it into the email.",
-  "emailNone": "No email app opened. Try Gmail or Outlook."
+  "emailNone": "No email app opened. Try Gmail or Outlook.",
+  "connectionsTitle": "Connections",
+  "connectionNote": "This opens {service} in your own account. CollabRater never signs in to it.",
+  "@connectionNote": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "openService": "Open {service}",
+  "@openService": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedLink": "Paste the link of a shared file",
+  "sharedNote": "This works when anyone with the link can open the file. The file's words go to your AIs with your next message.",
+  "addToMessageButton": "Add to my message",
+  "linkBad": "This link could not be read. Use the link of a file from {service} that anyone with the link can open.",
+  "@linkBad": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudFiles": "To give a file to your AIs, tap the plus beside the message box, then Files. On most phones your cloud storage is listed there. On a computer, download the file first.",
+  "pin": "Pin to the top",
+  "unpin": "Unpin",
+  "toNewest": "Go to the newest message",
+  "askAgain": "Change and ask again"
 }

@@ -10,6 +10,7 @@ import 'board.dart';
 import 'bots.dart';
 import 'color_page.dart';
 import 'colors.dart';
+import 'connections.dart';
 import 'device.dart';
 import 'editor.dart';
 import 'export.dart';
@@ -49,6 +50,9 @@ class _MainScreenState extends State<MainScreen> {
 
   /// Stay at the newest message: after sending or opening a chat, until the user scrolls up.
   bool _stick = true;
+
+  /// True while the newest message is well out of sight.
+  bool _far = false;
   Chat? _open;
   final _files = <Attachment>[];
   String? _to;
@@ -206,6 +210,7 @@ class _MainScreenState extends State<MainScreen> {
       _drafts.clear();
       _to = null;
       _stick = true;
+      _far = false;
     }
     if (w.current?.messages.isEmpty ?? true) {
       if (_private == null) return;
@@ -314,6 +319,22 @@ class _MainScreenState extends State<MainScreen> {
     }
   }
 
+  /// Every service that can be connected, from the plus button.
+  Future<void> _connect() async {
+    final kind = await showDialog<String>(
+      context: context,
+      builder: (context) => SimpleDialog(title: Text(T.of(context).connectionsTitle), children: [
+        for (final (id, icon, name) in [
+          ('email', Icons.mail_outline, T.of(context).email),
+          for (final s in connections) (s.id, s.icon, s.name),
+          for (final s in callServices) (s.id, Icons.video_call_outlined, s.name),
+        ])
+          SimpleDialogOption(key: Key('connect-$id'), onPressed: () => Navigator.pop(context, id), child: Row(children: [Icon(icon), const SizedBox(width: 12), Flexible(child: Text(name))])),
+      ]),
+    );
+    if (kind != null && mounted) _openBoard(kind);
+  }
+
   void _use(Attachment file) => setState(() => _files.add(file));
 
   Future<void> _attach() async {
@@ -355,7 +376,8 @@ class _MainScreenState extends State<MainScreen> {
       'mixer' => MixerTool(onClose: _closeBoard),
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
-      'email' => EmailTool(key: ValueKey('email-${b.doc?.id}'), onClose: _closeBoard, subject: b.doc?.title ?? '', words: b.doc == null ? '' : plainWords(b.doc!).trim()),
+      'email' => EmailTool(key: ValueKey('email-${b.doc?.id}'), onClose: _closeBoard, subject: b.doc?.title ?? '', words: b.doc == null ? '' : docWords(b.doc!).trim()),
+      final kind when connections.any((s) => s.id == kind) => ConnectionTool(connections.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard, onFile: _use),
       final kind when callServices.any((s) => s.id == kind) => CallTool(callServices.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard),
       _ => EditorScreen(
           w,
@@ -645,6 +667,7 @@ class _MainScreenState extends State<MainScreen> {
                 (Icons.graphic_eq, t.audioEditor, 'audio'),
                 (Icons.movie_outlined, t.videoEditor, 'video'),
                 (Icons.mail_outline, t.email, 'email'),
+                for (final s in connections) (s.icon, s.name, s.id),
                 for (final s in callServices) (Icons.video_call_outlined, s.name, s.id),
               ])
                 item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),
@@ -714,6 +737,7 @@ class _MainScreenState extends State<MainScreen> {
           for (final c in w.search(_search.text))
             ListTile(
               selected: c == w.current,
+              leading: c.pinned ? const Icon(Icons.push_pin_outlined, size: 18) : null,
               title: Text(c.title.isEmpty ? t.newChat : _shown(c.title), maxLines: 1, overflow: TextOverflow.ellipsis),
               subtitle: c.temporary ? Text(t.temporary) : null,
               onTap: () {
@@ -807,6 +831,9 @@ class _MainScreenState extends State<MainScreen> {
         tooltip: t.chatOptions,
         onSelected: (v) async {
           switch (v) {
+            case 'pin':
+              c.pinned = !c.pinned;
+              w.changed(now: true);
             case 'rename':
               final name = await askText(context, t.rename, start: c.title);
               if (name != null) w.renameChat(c, name);
@@ -830,6 +857,7 @@ class _MainScreenState extends State<MainScreen> {
           }
         },
         itemBuilder: (_) => [
+          PopupMenuItem(key: const Key('pin'), value: 'pin', child: Text(c.pinned ? t.unpin : t.pin)),
           PopupMenuItem(value: 'rename', child: Text(t.rename)),
           PopupMenuItem(value: 'move', child: Text(t.moveToProject)),
           PopupMenuItem(value: 'word', child: Text(t.saveWord)),
@@ -953,10 +981,14 @@ class _MainScreenState extends State<MainScreen> {
         child: SelectionContainer.disabled(
           child: NotificationListener<ScrollUpdateNotification>(
             onNotification: (n) {
+              if (n.metrics.axis != Axis.vertical || n.depth != 0) return false;
               if ((n.scrollDelta ?? 0) < 0) _stick = false;
+              final far = n.metrics.maxScrollExtent - n.metrics.pixels > 400;
+              if (far != _far) setState(() => _far = far);
               return false;
             },
-            child: ListView(
+            child: Stack(children: [
+            ListView(
             // Remembers its place while another screen is showing.
             key: const PageStorageKey('conversation'),
             controller: _scroll,
@@ -999,6 +1031,16 @@ class _MainScreenState extends State<MainScreen> {
               ),
             ],
           ),
+            if (_far && c.messages.isNotEmpty)
+              PositionedDirectional(
+                end: 16,
+                bottom: 10,
+                child: IconButton.filledTonal(key: const Key('toNewest'), tooltip: t.toNewest, icon: const Icon(Icons.arrow_downward), onPressed: () {
+                  _stick = true;
+                  _follow();
+                }),
+              ),
+            ]),
           ),
         ),
       ),
@@ -1082,7 +1124,19 @@ class _MainScreenState extends State<MainScreen> {
             const SizedBox(height: 4),
             if (m.text.isNotEmpty) SelectableText(_shown(m.text), style: const TextStyle(color: Colors.black, height: 1.45)),
             for (final f in m.files) Text('📎 ${f.name}', style: const TextStyle(color: Colors.black)),
-            if (alone) TextButton(onPressed: share, style: TextButton.styleFrom(foregroundColor: Colors.black), child: Text(t.share)),
+            inked(context, Colors.black, Wrap(children: [
+              if (alone) TextButton(onPressed: share, child: Text(t.share)),
+              if (m.text.isNotEmpty) CopyButton(m.text),
+              if (!alone && m.text.isNotEmpty)
+                TextButton(
+                  key: Key('askAgain-${c.messages.indexOf(m)}'),
+                  onPressed: () {
+                    _message.text = m.text;
+                    _messageFocus.requestFocus();
+                  },
+                  child: Text(t.askAgain),
+                ),
+            ])),
           ]),
         ),
       );
@@ -1217,6 +1271,7 @@ class _MainScreenState extends State<MainScreen> {
               'photos' => _picture(ImageSource.gallery),
               'film' => _film(),
               'sources' => showSources(context, w, _use),
+              'connect' => _connect(),
               _ => _attach(),
             },
             itemBuilder: (_) => [
@@ -1227,6 +1282,7 @@ class _MainScreenState extends State<MainScreen> {
                 ('film', Icons.video_library_outlined, t.videoFile),
                 ('files', Icons.attach_file, t.files),
                 ('sources', Icons.folder_open, t.sources),
+                ('connect', Icons.add_link, t.connectionsTitle),
               ])
                 PopupMenuItem(value: value, child: Row(children: [Icon(icon), const SizedBox(width: 12), Flexible(child: Text(words))])),
             ],

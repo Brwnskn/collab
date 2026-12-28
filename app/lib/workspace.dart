@@ -373,7 +373,8 @@ class Workspace extends ChangeNotifier {
 
   List<Chat> search(String words) {
     final w = words.trim().toLowerCase();
-    if (w.isEmpty) return chats;
+    // Pinned chats come first. Otherwise the order stays as it was.
+    if (w.isEmpty) return [...chats.where((c) => c.pinned), ...chats.where((c) => !c.pinned)];
     return [
       for (final c in chats)
         if (c.title.toLowerCase().contains(w) || c.messages.any((m) => m.text.toLowerCase().contains(w))) c,

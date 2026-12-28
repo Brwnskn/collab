@@ -546,3 +546,15 @@ emailApp
 emailSend
 emailCopied
 emailNone
+connectionsTitle
+connectionNote
+openService
+sharedLink
+sharedNote
+addToMessageButton
+linkBad
+cloudFiles
+pin
+unpin
+toNewest
+askAgain

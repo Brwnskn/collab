@@ -536,5 +536,17 @@
   "emailApp": "Meine E-Mail-App",
   "emailSend": "Per E-Mail senden",
   "emailCopied": "Das ist zu lang zum automatischen Ausfüllen und wurde kopiert. Füge es in die E-Mail ein.",
-  "emailNone": "Es hat sich keine E-Mail-App geöffnet. Versuche Gmail oder Outlook."
+  "emailNone": "Es hat sich keine E-Mail-App geöffnet. Versuche Gmail oder Outlook.",
+  "connectionsTitle": "Verbindungen",
+  "connectionNote": "Das öffnet {service} in deinem eigenen Konto. CollabRater meldet sich dort nie an.",
+  "openService": "{service} öffnen",
+  "sharedLink": "Link einer freigegebenen Datei einfügen",
+  "sharedNote": "Das geht, wenn jeder mit dem Link die Datei öffnen kann. Ihr Text geht mit deiner nächsten Nachricht an deine KIs.",
+  "addToMessageButton": "Zu meiner Nachricht hinzufügen",
+  "linkBad": "Dieser Link konnte nicht gelesen werden. Nimm den Link einer Datei aus {service}, die jeder mit dem Link öffnen kann.",
+  "cloudFiles": "Um deinen KIs eine Datei zu geben, tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Dateien“. Auf den meisten Handys steht dort auch dein Cloud-Speicher. Am Computer lade die Datei zuerst herunter.",
+  "pin": "Oben anheften",
+  "unpin": "Nicht mehr anheften",
+  "toNewest": "Zur neuesten Nachricht",
+  "askAgain": "Ändern und neu fragen"
 }

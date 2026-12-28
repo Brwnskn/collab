@@ -481,3 +481,15 @@ emailApp|My email app|Meine E-Mail-App
 emailSend|Send by email|Per E-Mail senden
 emailCopied|This is too long to fill in by itself, so it is copied. Paste it into the email.|Das ist zu lang zum automatischen Ausfüllen und wurde kopiert. Füge es in die E-Mail ein.
 emailNone|No email app opened. Try Gmail or Outlook.|Es hat sich keine E-Mail-App geöffnet. Versuche Gmail oder Outlook.
+connectionsTitle|Connections|Verbindungen
+connectionNote|This opens {service} in your own account. CollabRater never signs in to it.|Das öffnet {service} in deinem eigenen Konto. CollabRater meldet sich dort nie an.
+openService|Open {service}|{service} öffnen
+sharedLink|Paste the link of a shared file|Link einer freigegebenen Datei einfügen
+sharedNote|This works when anyone with the link can open the file. The file's words go to your AIs with your next message.|Das geht, wenn jeder mit dem Link die Datei öffnen kann. Ihr Text geht mit deiner nächsten Nachricht an deine KIs.
+addToMessageButton|Add to my message|Zu meiner Nachricht hinzufügen
+linkBad|This link could not be read. Use the link of a file from {service} that anyone with the link can open.|Dieser Link konnte nicht gelesen werden. Nimm den Link einer Datei aus {service}, die jeder mit dem Link öffnen kann.
+cloudFiles|To give a file to your AIs, tap the plus beside the message box, then Files. On most phones your cloud storage is listed there. On a computer, download the file first.|Um deinen KIs eine Datei zu geben, tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Dateien“. Auf den meisten Handys steht dort auch dein Cloud-Speicher. Am Computer lade die Datei zuerst herunter.
+pin|Pin to the top|Oben anheften
+unpin|Unpin|Nicht mehr anheften
+toNewest|Go to the newest message|Zur neuesten Nachricht
+askAgain|Change and ask again|Ändern und neu fragen
