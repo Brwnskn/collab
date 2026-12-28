@@ -8,6 +8,6 @@ Use the button names from `tools/languages/XX.txt`, so Help matches the screen. 
 Do not start a GitHub build until Carl answers Q03.
 
 ## Done in the last session
-App phrases finished in Spanish, Italian, Portuguese and Dutch. Card removed from sign-up (D08). The app asks before replacing an AI (D09).
-The 16 languages with missing app phrases all miss the same ones: numbers 341-377, 392-470 and 474-576 of `make_languages.py --list`.
+App phrases finished in Spanish, Italian, Portuguese, Dutch, Polish, Czech, Slovak, Swedish and Danish. Card removed from sign-up (D08). The app asks before replacing an AI (D09).
+The 11 languages with missing app phrases (bg hr et fi hu ga lv lt mt ro sl) all miss the same 215: numbers 341-377, 392-470, 474-521 and 526-576 of `make_languages.py --list`.
 New Help and terms must follow the current English files, which no longer mention a card at sign-up.

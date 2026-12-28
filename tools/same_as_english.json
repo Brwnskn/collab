@@ -66,5 +66,45 @@
   "volume",
   "camera",
   "videoFile"
+ ],
+ "pl": [
+  "model",
+  "stop"
+ ],
+ "cs": [
+  "chat",
+  "editor",
+  "model",
+  "stop",
+  "tip",
+  "videoFile"
+ ],
+ "sk": [
+  "editor",
+  "model",
+  "stop",
+  "tip",
+  "filter",
+  "videoFile"
+ ],
+ "sv": [
+  "goodResearch",
+  "normal",
+  "filter",
+  "videoFile"
+ ],
+ "da": [
+  "chat",
+  "editor",
+  "goodResearch",
+  "mild",
+  "model",
+  "normal",
+  "send",
+  "stop",
+  "tip",
+  "filter",
+  "download",
+  "videoFile"
  ]
 }

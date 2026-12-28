@@ -338,12 +338,43 @@
 338|Hjælpen er foreløbig kun på engelsk.
 339|Tip: {words}
 340|AI’er
-1001|Din CollabRater-kode
-1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
-1003|Login til CollabRater
-1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
-1005|Din CollabRater-konto er klar
-1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
+341|Testkopi. Svarene fra dine AI’er er ægte. Der sendes ingen e-mails, og CollabRater tager ikke imod betaling.
+342|Trin {n} af {all}
+343|Først skal du bruge en AI-nøgle
+344|CollabRater virker ikke uden en nøgle. Hver AI her bruger din egen nøgle, som du får af det firma, der driver den.
+345|En nøgle er en lang adgangskode, der forbinder CollabRater med en AI. Du laver den én gang på firmaets hjemmeside, kopierer den og sætter den ind her. Nogle firmaer giver den gratis. Andre tager betaling for det, du bruger.
+346|Dine nøgler er dine. CollabRater udleverer ikke nøgler og er ikke ansvarlig for dem, for brugen af dem eller for, hvad de koster. Følg reglerne hos det firma, der gav dig nøglen, og del den aldrig.
+347|Gør det til dit eget
+348|Hvor bor du?
+349|Det afgør, hvilke gratis nøgler du kan bruge.
+350|USA
+351|Europa, også Storbritannien og Schweiz
+352|Sydøstasien
+353|Et andet sted
+354|Få dine nøgler
+355|Du skal bruge mindst én. Med to eller tre kan dine AI’er arbejde sammen. Tryk på Hent nøgle, og følg trinnene.
+356|AI’er med en gratis nøgle
+357|AI’er, hvis firma tager betaling
+358|Forbundet
+359|Hent nøgle
+360|Gratis, uden kort. Google kan bruge det, du skriver, til at forbedre sine produkter, og folk dér kan læse det. Skriv ikke noget privat.
+361|Gratis, uden kort. Denne AI er lavet af OpenAI. Et firma, der hedder Groq, driver den og giver dig nøglen.
+362|Gratis, uden kort, men Mistral beder om dit telefonnummer. De kan bruge det, du skriver, til at forbedre deres AI’er, medmindre du slår det fra på din Mistral-konto.
+363|Gratis, med Google-login. God til sprogene i Sydøstasien.
+364|{company} tager betaling for det, du bruger. Et abonnement indeholder ikke en nøgle.
+365|1. Tryk på knappen nedenfor. Nøglesiden hos {company} åbner.\n2. Log ind dér, eller opret en gratis konto.\n3. Lav en ny API-nøgle. Hvis der skal være et navn, så skriv CollabRater.\n4. Kopier nøglen med det samme, for måske ser du den kun én gang.\n5. Kom tilbage hertil, sæt den ind, og tryk på Test og gem.
+366|1. Tryk på knappen nedenfor. Nøglesiden hos {company} åbner.\n2. Log ind dér, eller opret en konto.\n3. Tilføj et kort eller penge under Billing. Ellers svarer AI’en ikke.\n4. Lav en ny API-nøgle. Hvis der skal være et navn, så skriv CollabRater.\n5. Kopier nøglen med det samme, for måske ser du den kun én gang.\n6. Kom tilbage hertil, sæt den ind, og tryk på Test og gem.
+367|Forbind mindst én AI for at fortsætte.
+368|Sæt dit hold
+369|Den ledende AI svarer for gruppen. Giv hver af dem en opgave, hvis du vil.
+370|Prøv det
+371|Send et rigtigt spørgsmål, og se dine AI’er svare.
+372|Hvad er tre billige måder at få mine første kunder på?
+373|Det virker. Alt er klar.
+374|Ingen AI har svaret endnu. Læs beskeden ovenfor, gå tilbage og tjek din nøgle, eller prøv igen om et minut.
+375|Begynd at bruge CollabRater
+376|Dine AI’er har nået deres firmas grænse for nu. Vent et minut, og prøv igen, eller tilføj en nøgle til en anden AI.
+377|Din nøgle virkede ikke, så intet blev sendt. Tjek den under Nøgler.
 378|Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement.
 379|Farve
 380|Mere
@@ -358,3 +389,187 @@
 389|Det er modeller, som udviklere bygger med, ikke færdige chatbots.
 390|Ikke i CollabRater endnu
 391|Der er mere plads, hvis du holder telefonen lodret.
+392|Tilføj
+393|Instruktioner
+394|Privat
+395|Luk privat
+396|Fortæl denne AI, hvad dens opgave er i denne chat. Hvis den har botter, følger den det også, når den tjekker deres arbejde.
+397|Botter
+398|Ingen botter endnu. Tryk på Tilføj for at lave en.
+399|Tilføj en bot
+400|Navn
+401|Dens opgave
+402|Hvilken AI driver den
+403|Hvor mange som denne
+404|Den billige model
+405|Det arbejde, en bot har gjort færdigt, bliver, hvor det er.
+406|Botter kører på dine egne nøgler. Du vælger AI-firmaerne og betaler dem direkte efter deres priser og regler. CollabRater sælger ikke AI, bestemmer ikke priserne og holder hverken øje med eller betaler de udgifter. Flere botter betyder mere forbrug. Sæt en forbrugsgrænse hos hvert AI-firma, før du starter et hold.
+407|Din {ai}-nøgle virker. Du kan tilføje botter, og firmaet tager betaling for det, de gør.
+408|Din gratis {ai}-nøgle virker. Du kan tilføje botter. De deler den gratis grænse, så måske må de vente.
+409|Din computer svarer. Du kan tilføje botter. De skiftes til at arbejde, så de er langsommere.
+410|{ai} har ingen nøgle, der virker, og kan derfor ikke have botter. Tilføj først en nøgle, der virker.
+411|Sæt en forbrugsgrænse hos {company}
+412|Kører på din nøgle fra {company}
+413|Kører på din gratis {ai}-nøgle
+414|Kører på din egen computer
+415|Giv en opgave
+416|venter
+417|arbejder
+418|færdig
+419|stoppet
+420|mislykkedes
+421|ingen opgave endnu
+422|Holdopgave
+423|Holdets opgaver
+424|Hvad skal vi lave?
+425|Hvad vil du opnå?
+426|Sådan fordeles arbejdet. Intet begynder, før du siger ja.
+427|Holdets opgave er annulleret. Det, der allerede er skrevet, bliver.
+428|Holdet er stoppet. Du kan fortsætte eller annullere.
+429|Fordeleren deler arbejdet op
+430|Holdet arbejder
+431|Lederne samler arbejdet
+432|Arbejdet tjekkes for falske oplysninger
+433|Du kan blive ved med at tale. Den firkantede knap stopper hele holdet.
+434|Start holdet
+435|Fortsæt arbejdet
+436|Færdig, når
+437|Fordeler, som uddeler holdopgaver
+438|En gratis AI er nok til det her. Automatisk vælger en, hvis du har en nøgle til den.
+439|Hvor tit en leder må sende arbejde tilbage
+440|Filter
+441|Der blev ikke fundet noget falsk. Der kan stadig være fejl, så tjek det, der er vigtigt.
+442|Kun én AI kunne arbejde på det her, så ingen anden AI har ledt efter falske oplysninger.
+443|“{title}” er færdig. Du finder den under Færdigt arbejde.
+444|Åbn
+445|Færdigt arbejde
+446|Intet er færdigt endnu. Her vises det, et hold gør færdigt, og de svar, du åbner i editoren.
+447|Download
+448|Gem som tekst
+449|Kilder
+450|Ingen filer endnu. Tilføj en med plusknappen.
+451|Hvad AI’erne husker
+452|Føj til min besked
+453|Gem en kopi
+454|Dette vindue lukker snart. Dit arbejde er gemt.
+455|Hold åbent
+456|Styring af vinduer
+457|Luk vinduer, der åbner af sig selv, efter
+458|Du bliver spurgt først. Et vindue, du selv har åbnet, bliver åbent, indtil du lukker det.
+459|{n} sekunder
+460|{n} minutter
+461|Udskift
+462|Den nye AI overtager pladsen, opgaven og ledelsen. Alt, hvad den gamle skrev, bliver.
+463|Ingen anden AI er klar. Tilføj først en nøgle til en af dem.
+464|{ai} fik den nyeste del af samtalen, ikke det hele.
+465|Privat med {ai}
+466|Her er kun dig og {ai}. De andre AI’er ser det aldrig, medmindre du deler en besked.
+467|Del med bordet
+468|Skal alle AI’er ved bordet se denne besked?
+469|Delt med bordet
+470|Værktøjer
+474|Mixerpult
+475|Lydeditor
+476|Videoeditor
+477|I denne version virker værktøjet på Android-telefoner og Android-tablets.
+478|Åbn en lyd i hver kanal, indstil lydstyrke og start, og gem så det hele som én lyd.
+479|Kanaler
+480|Tom
+481|Åbn en lyd
+482|Lydstyrke
+483|Venstre eller højre
+484|Starter ved
+485|Slå lyd fra
+486|Afspil
+487|Gem som WAV
+488|Klip begyndelsen og slutningen af, skru op eller ned, og lad lyden tone ind eller ud. Din egen fil ændres ikke.
+489|Begynder ved
+490|Slutter ved
+491|Ton ind
+492|Ton ud
+493|Klip begyndelsen og slutningen af en video, og behold eller fjern lyden. Din egen fil ændres ikke.
+494|Åbn en video
+495|Vis det første og sidste billede
+496|Behold lyden
+497|Gem som MP4
+498|Det virkede ikke. Filen kan være beskadiget eller af en type, enheden ikke kender.
+499|Kamera, billeder og filer
+500|Kamera
+501|Billeder
+502|Svar læses højt
+503|Svar læses ikke højt
+504|Vilkår for brug
+505|Privatlivserklæring
+506|Før du begynder
+507|Læs dem begge. De er udkast til denne testkopi.
+508|Jeg har fået vilkårene for brug og privatlivserklæringen, og jeg accepterer vilkårene.
+509|Accepter og fortsæt
+510|Afvis
+511|Du accepterede version {version} den {date}.
+512|Vi tjener penge, hvis du køber
+513|Sikkerhedskopi i min sky
+514|CollabRater låser først filen med din adgangskode. Så spørger telefonen, hvor den skal gemmes, og du kan vælge Google Drive, OneDrive eller en anden lagringsapp. Det firmas vilkår og priser gælder.
+515|Adressen virkede ikke. Brug computerens adresse på dit eget netværk, for eksempel 192.168.1.20.
+516|Gratis AI’er på din egen computer. Installer Ollama dér, download en AI, og lad Ollama svare på dit netværk. Computeren skal have omkring 16 GB hukommelse, og begge enheder skal være på samme wi-fi.
+517|1. Installer Ollama på din computer.\n2. Download en AI i Ollama, for eksempel gpt-oss:20b.\n3. Tillad adgang fra dit netværk i Ollamas indstillinger.\n4. Skriv computerens adresse nedenfor, for eksempel 192.168.1.20.
+518|Din computers adresse
+519|AI’er ved bordet
+520|Fordeler
+521|Jeg er 18 år eller ældre
+526|Du er ved at løbe tør for beskeder.
+527|Ingen beskeder tilbage i dag. De begynder igen i morgen.
+528|Du er ved at løbe tør for tid.
+529|Ingen tid tilbage i denne uge. Den begynder igen på mandag.
+530|Opkaldet foregår i {service} med din egen konto. CollabRater overfører ikke opkaldet og ser det ikke.
+531|Start et nyt opkald
+532|Indsæt et invitationslink
+533|Deltag i opkaldet
+534|Det er ikke et link fra {service}. Kopier hele linket fra invitationen.
+535|Video
+536|Videoen er over 14 MB. Vælg en kortere, eller klip den først i videoeditoren.
+537|Juridiske oplysninger
+538|CollabRater drives af B².
+539|Adressen tilføjes, før CollabRater bliver solgt.
+540|Det her begynder en e-mail på din egen konto. Du tjekker og sender den dér. CollabRater ser aldrig din indbakke.
+541|Til
+542|Emne
+543|Besked
+544|Gør e-mailen færdig i:
+545|Min e-mailapp
+546|Send med e-mail
+547|Teksten er for lang til at blive udfyldt af sig selv, så den er kopieret. Sæt den ind i e-mailen.
+548|Ingen e-mailapp åbnede. Prøv Gmail eller Outlook.
+549|Forbindelser
+550|Det her åbner {service} på din egen konto. CollabRater logger aldrig ind dér.
+551|Åbn {service}
+552|Indsæt linket til en delt fil
+553|Det virker, når alle med linket kan åbne filen. Ordene i filen går til dine AI’er med din næste besked.
+554|Føj til min besked
+555|Linket kunne ikke læses. Brug linket til en fil fra {service}, som alle med linket kan åbne.
+556|Vil du give dine AI’er en fil, så tryk på plus ved siden af beskedfeltet og derefter på Filer. På de fleste telefoner findes din sky dér. På en computer skal du først downloade filen.
+557|Fastgør øverst
+558|Frigør
+559|Gå til den nyeste besked
+560|Ret og spørg igen
+561|Tal sammen
+562|Afslut samtalen
+563|Skrifttype
+564|Tydelig og let at læse
+565|Lav et billede
+566|Dybdegående undersøgelse
+567|Tænk længere
+568|Studer og lær
+569|Skrivestil
+570|Formel
+571|Venlig
+572|Enkle ord
+573|Skriv, hvad jeg siger
+574|Gemt i {place}
+575|For at lave et billede skal du bruge din egen nøgle til ChatGPT eller Gemini. Firmaet tager betaling for hvert billede.
+576|Firmaet bag {ai} vil bekræfte din konto, før det laver billeder. Det gør du på den hjemmeside, hvor du fik nøglen.
+1001|Din CollabRater-kode
+1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
+1003|Login til CollabRater
+1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
+1005|Din CollabRater-konto er klar
+1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.

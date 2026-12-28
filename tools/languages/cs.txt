@@ -338,12 +338,43 @@
 338|Nápověda je zatím jen v angličtině.
 339|Tip: {words}
 340|AI
-1001|Tvůj kód CollabRater
-1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
-1003|Přihlášení do CollabRateru
-1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
-1005|Tvůj účet CollabRater je připravený
-1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.
+341|Testovací kopie. Odpovědi tvých AI jsou skutečné. Neposílají se žádné e-maily a CollabRater nepřijímá platby.
+342|Krok {n} z {all}
+343|Nejdřív potřebuješ klíč k AI
+344|CollabRater bez klíče nefunguje. Každá AI tu pracuje s tvým vlastním klíčem, který dostaneš od firmy, která ji provozuje.
+345|Klíč je dlouhé heslo, které spojuje CollabRater s AI. Vytvoříš ho jednou na webu firmy, zkopíruješ a vložíš sem. Některé firmy ho dávají zdarma. Jiné účtují, co využiješ.
+346|Tvoje klíče patří tobě. CollabRater klíče nevydává a neodpovídá za ně, za jejich používání ani za jejich cenu. Dodržuj pravidla firmy, která ti klíč dala, a nikdy ho nesdílej.
+347|Nastav si to po svém
+348|Kde žiješ?
+349|Podle toho se určí, které klíče zdarma můžeš používat.
+350|Spojené státy
+351|Evropa včetně Spojeného království a Švýcarska
+352|Jihovýchodní Asie
+353|Jinde
+354|Získej klíče
+355|Potřebuješ aspoň jeden. Se dvěma nebo třemi mohou tvoje AI pracovat společně. Klepni na Získat klíč a postupuj podle kroků.
+356|AI s klíčem zdarma
+357|AI, jejichž firma účtuje poplatky
+358|Připojeno
+359|Získat klíč
+360|Zdarma, bez karty. Google může to, co píšeš, použít ke zlepšení svých produktů a jeho lidé to mohou číst. Nepiš nic soukromého.
+361|Zdarma, bez karty. Tuto AI vytvořila firma OpenAI. Provozuje ji firma Groq, která ti dá klíč.
+362|Zdarma, bez karty, ale Mistral chce tvoje telefonní číslo. To, co píšeš, může použít ke zlepšení svých AI, pokud to ve svém účtu Mistral nevypneš.
+363|Zdarma, s přihlášením přes Google. Dobrá v jazycích jihovýchodní Asie.
+364|{company} ti účtuje, co využiješ. Předplatné klíč nezahrnuje.
+365|1. Klepni na tlačítko níže. Otevře se stránka klíčů {company}.\n2. Přihlas se tam nebo si vytvoř účet zdarma.\n3. Vytvoř nový klíč API. Pokud chce název, napiš CollabRater.\n4. Klíč hned zkopíruj, protože ho možná uvidíš jen jednou.\n5. Vrať se sem, vlož ho a klepni na Vyzkoušet a uložit.
+366|1. Klepni na tlačítko níže. Otevře se stránka klíčů {company}.\n2. Přihlas se tam nebo si vytvoř účet.\n3. V části Billing přidej kartu nebo kredit. Bez toho AI neodpoví.\n4. Vytvoř nový klíč API. Pokud chce název, napiš CollabRater.\n5. Klíč hned zkopíruj, protože ho možná uvidíš jen jednou.\n6. Vrať se sem, vlož ho a klepni na Vyzkoušet a uložit.
+367|Chceš-li pokračovat, připoj aspoň jednu AI.
+368|Sestav si tým
+369|Hlavní AI odpovídá za skupinu. Jestli chceš, dej každé úkol.
+370|Vyzkoušej to
+371|Pošli skutečnou otázku a sleduj, jak tvoje AI odpovídají.
+372|Jaké jsou tři levné způsoby, jak získat první zákazníky?
+373|Funguje to. Všechno je připravené.
+374|Zatím žádná AI neodpověděla. Přečti si zprávu výše, vrať se a zkontroluj klíč, nebo to zkus znovu za minutu.
+375|Začít používat CollabRater
+376|Tvoje AI zatím dosáhly limitu své firmy. Počkej minutu a zkus to znovu, nebo přidej klíč k jiné AI.
+377|Tvůj klíč nefungoval, takže se nic neodeslalo. Zkontroluj ho v části Klíče.
 378|Každý týden máš 10 hodin zdarma. Využij je najednou, nebo asi 1 hodinu a 26 minut denně. Až dojdou, chat se zastaví do pondělí, pokud nemáš placený tarif.
 379|Barva
 380|Více
@@ -358,3 +389,187 @@
 389|To jsou modely, se kterými pracují vývojáři, ne hotoví chatboti.
 390|Zatím není v CollabRateru
 391|Když budete držet telefon na výšku, bude víc místa.
+392|Přidat
+393|Pokyny
+394|Soukromě
+395|Zavřít soukromý rozhovor
+396|Řekni této AI, jaký má v tomto chatu úkol. Pokud má boty, řídí se tím i při kontrole jejich práce.
+397|Boti
+398|Zatím tu nejsou žádní boti. Klepnutím na Přidat vytvoříš prvního.
+399|Přidat bota
+400|Jméno
+401|Jeho úkol
+402|Která AI ho pohání
+403|Kolik takových
+404|Levnější model
+405|Práce, kterou bot dokončil, zůstává na svém místě.
+406|Boti běží na tvých vlastních klíčích. Firmy AI si vybíráš a platíš jim přímo podle jejich cen a pravidel. CollabRater AI neprodává, tyto ceny neurčuje a tyto poplatky nesleduje ani neplatí. Více botů znamená větší spotřebu. Než spustíš tým, nastav si u každé firmy AI limit útraty.
+407|Tvůj klíč {ai} funguje. Můžeš přidávat boty a tato firma ti účtuje jejich práci.
+408|Tvůj klíč {ai} zdarma funguje. Můžeš přidávat boty. Sdílejí bezplatný limit, takže možná budou muset čekat.
+409|Tvůj počítač odpovídá. Můžeš přidávat boty. Střídají se, takže jsou pomalejší.
+410|{ai} nemá funkční klíč, takže nemůže mít boty. Nejdřív přidej funkční klíč.
+411|Nastavit limit útraty u {company}
+412|Běží na tvém klíči {company}
+413|Běží na tvém klíči {ai} zdarma
+414|Běží na tvém vlastním počítači
+415|Zadat úkol
+416|čeká
+417|pracuje
+418|hotovo
+419|zastaveno
+420|nepodařilo se
+421|zatím bez úkolu
+422|Týmový úkol
+423|Úkoly týmu
+424|Co vytvoříme?
+425|Čeho chceš dosáhnout?
+426|Takhle si práci rozdělí. Nic nezačne, dokud neřekneš ano.
+427|Úkol týmu je zrušený. Co už bylo napsáno, zůstává.
+428|Tým se zastavil. Můžeš pokračovat, nebo to zrušit.
+429|Koordinátor rozděluje práci
+430|Tým pracuje
+431|Manažeři skládají práci dohromady
+432|Práce se kontroluje, jestli neobsahuje nepravdivé informace
+433|Můžeš dál mluvit. Čtvercové tlačítko zastaví celý tým.
+434|Spustit tým
+435|Pokračovat v práci
+436|Hotovo, když
+437|Koordinátor, který rozděluje týmové úkoly
+438|Stačí na to AI zdarma. Automaticky nějakou vybere, pokud k ní máš klíč.
+439|Kolikrát může manažer práci vrátit
+440|Filtr
+441|Nic nepravdivého se nenašlo. Chyba tam přesto být může, proto si ověř, na čem záleží.
+442|Mohla na tom pracovat jen jedna AI, takže žádná jiná nehledala nepravdivé informace.
+443|„{title}“ je hotové. Najdeš to v části Hotové práce.
+444|Otevřít
+445|Hotové práce
+446|Zatím není nic hotového. Objeví se tu, co dokončí tým, a odpovědi, které otevřeš v editoru.
+447|Stáhnout
+448|Uložit jako text
+449|Zdroje
+450|Zatím tu nejsou žádné soubory. Přidej je tlačítkem plus.
+451|Co si AI pamatují
+452|Přidat do mé zprávy
+453|Uložit kopii
+454|Toto okno se brzy zavře. Tvoje práce zůstane uložená.
+455|Nechat otevřené
+456|Správa oken
+457|Zavírat okna, která se otevřela sama, po
+458|Nejdřív se tě zeptáme. Okno, které otevřeš ty, zůstane otevřené, dokud ho nezavřeš.
+459|{n} sekund
+460|{n} minut
+461|Vyměnit
+462|Nová AI převezme místo, úkol i vedení. Všechno, co napsala ta stará, zůstává.
+463|Žádná jiná AI není připravená. Nejdřív k některé přidej klíč.
+464|{ai} má nejnovější část tohoto rozhovoru, ne celý.
+465|Soukromě s {ai}
+466|Jste tu jen ty a {ai}. Ostatní AI to nikdy neuvidí, pokud nějakou zprávu nesdílíš.
+467|Sdílet se stolem
+468|Ukázat tuto zprávu všem AI u stolu?
+469|Sdíleno se stolem
+470|Nástroje
+474|Mixážní pult
+475|Editor zvuku
+476|Editor videa
+477|V této verzi funguje tento nástroj na telefonech a tabletech s Androidem.
+478|V každém kanálu otevři zvuk, nastav hlasitost a začátek a pak všechno ulož jako jeden zvuk.
+479|Kanály
+480|Prázdný
+481|Otevřít zvuk
+482|Hlasitost
+483|Vlevo nebo vpravo
+484|Začíná v
+485|Ztlumit
+486|Přehrát
+487|Uložit jako WAV
+488|Ořízni začátek a konec, zesil nebo zeslab zvuk a přidej postupný náběh nebo doznění. Tvůj vlastní soubor se nemění.
+489|Začátek
+490|Konec
+491|Postupný náběh
+492|Postupné doznění
+493|Ořízni začátek a konec videa a zvuk nech, nebo odstraň. Tvůj vlastní soubor se nemění.
+494|Otevřít video
+495|Ukázat první a poslední obrázek
+496|Ponechat zvuk
+497|Uložit jako MP4
+498|Nepovedlo se to. Soubor může být poškozený nebo typu, který toto zařízení nezná.
+499|Fotoaparát, fotky a soubory
+500|Fotoaparát
+501|Fotky
+502|Odpovědi se čtou nahlas
+503|Odpovědi se nečtou nahlas
+504|Podmínky používání
+505|Prohlášení o ochraně soukromí
+506|Než začneš
+507|Přečti si obojí. Jsou to návrhy pro tuto testovací kopii.
+508|Dostal(a) jsem podmínky používání a prohlášení o ochraně soukromí a s podmínkami souhlasím.
+509|Souhlasím a pokračovat
+510|Odmítnout
+511|Verze {version} byla přijata {date}.
+512|Když nakoupíš, vyděláme
+513|Záloha do mého cloudu
+514|CollabRater nejdřív soubor zamkne tvým heslem. Pak se telefon zeptá, kam ho uložit, a můžeš zvolit Google Drive, OneDrive nebo jinou aplikaci úložiště. Platí podmínky a ceny té firmy.
+515|Tato adresa nefungovala. Použij adresu svého počítače ve své síti, například 192.168.1.20.
+516|AI zdarma na tvém vlastním počítači. Nainstaluj tam program Ollama, stáhni AI a dovol mu odpovídat ve tvé síti. Počítač potřebuje asi 16 GB paměti a obě zařízení musí být na stejné Wi-Fi.
+517|1. Nainstaluj si na počítač program Ollama.\n2. Stáhni v něm AI, například gpt-oss:20b.\n3. V nastavení programu Ollama povol přístup ze své sítě.\n4. Níže napiš adresu počítače, například 192.168.1.20.
+518|Adresa tvého počítače
+519|AI u stolu
+520|Koordinátor
+521|Je mi 18 nebo víc let
+526|Docházejí ti zprávy.
+527|Dnes už nezbývají žádné zprávy. Zítra začnou znovu.
+528|Dochází ti čas.
+529|Tento týden už nezbývá žádný čas. Znovu začne v pondělí.
+530|Hovor probíhá v {service} na tvém vlastním účtu. CollabRater hovor nepřenáší ani nevidí.
+531|Zahájit nový hovor
+532|Vložit odkaz z pozvánky
+533|Připojit se k hovoru
+534|Tohle není odkaz {service}. Zkopíruj z pozvánky celý odkaz.
+535|Video
+536|Toto video má přes 14 MB. Vyber kratší, nebo ho nejdřív zkrať v editoru videa.
+537|Právní informace
+538|CollabRater provozuje B².
+539|Adresa bude doplněna, než se CollabRater začne prodávat.
+540|Tady začíná e-mail ve tvém vlastním účtu. Tam ho zkontroluješ a odešleš. CollabRater tvoji schránku nikdy nevidí.
+541|Komu
+542|Předmět
+543|Zpráva
+544|Dokončit e-mail v:
+545|Moje e-mailová aplikace
+546|Poslat e-mailem
+547|Text je moc dlouhý na automatické vyplnění, proto se zkopíroval. Vlož ho do e-mailu.
+548|Neotevřela se žádná e-mailová aplikace. Zkus Gmail nebo Outlook.
+549|Připojení
+550|Otevře {service} ve tvém vlastním účtu. CollabRater se tam nikdy nepřihlašuje.
+551|Otevřít {service}
+552|Vložit odkaz na sdílený soubor
+553|Funguje to, když soubor může otevřít každý, kdo má odkaz. Text ze souboru dostanou tvoje AI s další zprávou.
+554|Přidat do mé zprávy
+555|Tento odkaz se nepodařilo přečíst. Použij odkaz na soubor z {service}, který může otevřít každý, kdo ho má.
+556|Chceš-li dát soubor svým AI, klepni na plus vedle pole zprávy a pak na Soubory. Na většině telefonů je tam i tvoje cloudové úložiště. Na počítači soubor nejdřív stáhni.
+557|Připnout nahoru
+558|Odepnout
+559|Na nejnovější zprávu
+560|Upravit a zeptat se znovu
+561|Rozhovor
+562|Ukončit rozhovor
+563|Písmo
+564|Zřetelné a dobře čitelné
+565|Vytvořit obrázek
+566|Hloubkový průzkum
+567|Přemýšlet déle
+568|Učit se krok za krokem
+569|Styl psaní
+570|Formální
+571|Přátelský
+572|Jednoduchá slova
+573|Zapsat, co říkám
+574|Uloženo do {place}
+575|K vytvoření obrázku potřebuješ vlastní klíč ChatGPT nebo Gemini. Tato firma účtuje každý obrázek.
+576|Firma {ai} chce před vytvářením obrázků ověřit tvůj účet. Uděláš to na jejím webu, kde jsi klíč získal(a).
+1001|Tvůj kód CollabRater
+1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
+1003|Přihlášení do CollabRateru
+1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
+1005|Tvůj účet CollabRater je připravený
+1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.

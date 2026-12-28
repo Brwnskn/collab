@@ -338,12 +338,43 @@
 338|Pomoc jest na razie tylko po angielsku.
 339|Wskazówka: {words}
 340|AI
-1001|Twój kod CollabRater
-1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
-1003|Logowanie do CollabRatera
-1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
-1005|Twoje konto CollabRater jest gotowe
-1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
+341|Kopia testowa. Odpowiedzi twoich AI są prawdziwe. Nie są wysyłane żadne e-maile, a CollabRater nie pobiera opłat.
+342|Krok {n} z {all}
+343|Najpierw potrzebujesz klucza AI
+344|CollabRater nie działa bez klucza. Każda AI pracuje tu na twoim własnym kluczu, który dostajesz od firmy, która ją prowadzi.
+345|Klucz to długie hasło, które łączy CollabRater z AI. Tworzysz go raz na stronie firmy, kopiujesz i wklejasz tutaj. Niektóre firmy dają go za darmo. Inne pobierają opłatę za to, czego używasz.
+346|Twoje klucze należą do ciebie. CollabRater nie wydaje kluczy i nie odpowiada za nie, za ich użycie ani za ich koszt. Przestrzegaj zasad firmy, która dała ci klucz, i nigdy go nie udostępniaj.
+347|Ustaw po swojemu
+348|Gdzie mieszkasz?
+349|Od tego zależy, z jakich darmowych kluczy możesz korzystać.
+350|Stany Zjednoczone
+351|Europa, w tym Wielka Brytania i Szwajcaria
+352|Azja Południowo-Wschodnia
+353|Gdzie indziej
+354|Zdobądź klucze
+355|Potrzebujesz co najmniej jednego. Mając dwa lub trzy, twoje AI mogą pracować razem. Dotknij Pobierz klucz i wykonaj kolejne kroki.
+356|AI z darmowym kluczem
+357|AI, których firma pobiera opłaty
+358|Połączono
+359|Pobierz klucz
+360|Za darmo, bez karty. Google może używać tego, co piszesz, do ulepszania swoich produktów, a jego pracownicy mogą to czytać. Nie pisz niczego prywatnego.
+361|Za darmo, bez karty. Tę AI stworzyła firma OpenAI. Prowadzi ją firma Groq i to ona daje ci klucz.
+362|Za darmo, bez karty, ale Mistral prosi o numer telefonu. Może używać tego, co piszesz, do ulepszania swoich AI, chyba że wyłączysz to na koncie Mistral.
+363|Za darmo, z logowaniem przez Google. Dobra w językach Azji Południowo-Wschodniej.
+364|{company} pobiera opłatę za to, czego używasz. Abonament nie obejmuje klucza.
+365|1. Dotknij przycisku poniżej. Otworzy się strona kluczy {company}.\n2. Zaloguj się tam lub załóż darmowe konto.\n3. Utwórz nowy klucz API. Jeśli potrzebna jest nazwa, wpisz CollabRater.\n4. Od razu skopiuj klucz, bo możesz go zobaczyć tylko raz.\n5. Wróć tutaj, wklej go i dotknij Sprawdź i zapisz.
+366|1. Dotknij przycisku poniżej. Otworzy się strona kluczy {company}.\n2. Zaloguj się tam lub załóż konto.\n3. Dodaj kartę lub środki w sekcji Billing. Bez tego AI nie odpowie.\n4. Utwórz nowy klucz API. Jeśli potrzebna jest nazwa, wpisz CollabRater.\n5. Od razu skopiuj klucz, bo możesz go zobaczyć tylko raz.\n6. Wróć tutaj, wklej go i dotknij Sprawdź i zapisz.
+367|Aby kontynuować, połącz co najmniej jedną AI.
+368|Zbierz swój zespół
+369|Główna AI odpowiada w imieniu grupy. Jeśli chcesz, daj każdej zadanie.
+370|Wypróbuj
+371|Wyślij prawdziwe pytanie i zobacz, jak odpowiadają twoje AI.
+372|Jakie są trzy tanie sposoby na zdobycie pierwszych klientów?
+373|Działa. Wszystko gotowe.
+374|Żadna AI jeszcze nie odpowiedziała. Przeczytaj wiadomość powyżej, wróć i sprawdź klucz albo spróbuj ponownie za minutę.
+375|Zacznij korzystać z CollabRater
+376|Twoje AI osiągnęły na razie limit swojej firmy. Poczekaj minutę i spróbuj ponownie albo dodaj klucz do innej AI.
+377|Twój klucz nie zadziałał, więc nic nie wysłano. Sprawdź go w sekcji Klucze.
 378|Co tydzień masz 10 darmowych godzin. Wykorzystaj je naraz albo około 1 godziny i 26 minut dziennie. Gdy się skończą, czat zatrzyma się do poniedziałku, chyba że masz płatny plan.
 379|Kolor
 380|Więcej
@@ -358,3 +389,187 @@
 389|To modele, z którymi pracują programiści, a nie gotowe chatboty.
 390|Jeszcze nie w CollabRater
 391|Jest więcej miejsca, gdy trzymasz telefon pionowo.
+392|Dodaj
+393|Instrukcje
+394|Prywatnie
+395|Zamknij rozmowę prywatną
+396|Powiedz tej AI, jakie ma zadanie w tym czacie. Jeśli ma boty, kieruje się tym także przy sprawdzaniu ich pracy.
+397|Boty
+398|Nie ma jeszcze botów. Dotknij Dodaj, aby utworzyć pierwszego.
+399|Dodaj bota
+400|Nazwa
+401|Jego zadanie
+402|Która AI go obsługuje
+403|Ile takich samych
+404|Tańszy model
+405|Praca ukończona przez bota zostaje na swoim miejscu.
+406|Boty działają na twoich własnych kluczach. Ty wybierasz firmy AI i płacisz im bezpośrednio, według ich cen i zasad. CollabRater nie sprzedaje AI, nie ustala tych cen, nie śledzi tych opłat i ich nie pokrywa. Więcej botów to większe zużycie. Zanim uruchomisz zespół, ustaw limit wydatków w każdej firmie AI.
+407|Twój klucz {ai} działa. Możesz dodawać boty, a ta firma pobiera opłatę za ich pracę.
+408|Twój darmowy klucz {ai} działa. Możesz dodawać boty. Dzielą wspólny darmowy limit, więc mogą musieć czekać.
+409|Twój komputer odpowiada. Możesz dodawać boty. Pracują po kolei, więc są wolniejsze.
+410|{ai} nie ma działającego klucza, więc nie może mieć botów. Najpierw dodaj działający klucz.
+411|Ustaw limit wydatków w {company}
+412|Działa na twoim kluczu {company}
+413|Działa na twoim darmowym kluczu {ai}
+414|Działa na twoim komputerze
+415|Daj zadanie
+416|czeka
+417|pracuje
+418|gotowe
+419|zatrzymany
+420|nie udało się
+421|jeszcze bez zadania
+422|Zadanie zespołowe
+423|Zadania zespołu
+424|Co tworzymy?
+425|Co chcesz osiągnąć?
+426|Oto kto co zrobi. Nic się nie zacznie, dopóki się nie zgodzisz.
+427|Zadanie zespołu anulowano. To, co już napisano, zostaje.
+428|Zespół się zatrzymał. Możesz kontynuować lub anulować.
+429|Koordynator dzieli pracę
+430|Zespół pracuje
+431|Menedżerowie składają pracę w całość
+432|Praca jest sprawdzana pod kątem fałszywych informacji
+433|Możesz dalej rozmawiać. Kwadratowy przycisk zatrzymuje cały zespół.
+434|Uruchom zespół
+435|Kontynuuj pracę
+436|Gotowe, gdy
+437|Koordynator, który rozdziela zadania zespołu
+438|Wystarczy do tego darmowa AI. Automatycznie wybierze ją, jeśli masz do niej klucz.
+439|Ile razy menedżer może odesłać pracę
+440|Filtr
+441|Nie znaleziono niczego fałszywego. Błędy wciąż są możliwe, więc sprawdź to, co ważne.
+442|Tylko jedna AI mogła nad tym pracować, więc żadna inna nie szukała fałszywych informacji.
+443|„{title}” jest gotowe. Znajdziesz to w sekcji Gotowe prace.
+444|Otwórz
+445|Gotowe prace
+446|Nic nie jest jeszcze gotowe. Tu pojawi się to, co skończy zespół, i odpowiedzi otwarte w edytorze.
+447|Pobierz
+448|Zapisz jako tekst
+449|Źródła
+450|Nie ma jeszcze plików. Dodaj plik przyciskiem plus.
+451|Co pamiętają AI
+452|Dodaj do mojej wiadomości
+453|Zapisz kopię
+454|To okno zaraz się zamknie. Twoja praca zostanie zachowana.
+455|Zostaw otwarte
+456|Zarządzanie oknami
+457|Zamykaj okna, które otworzyły się same, po
+458|Najpierw padnie pytanie. Okno otwarte przez ciebie zostaje otwarte, dopóki go nie zamkniesz.
+459|{n} sekund
+460|{n} minut
+461|Zamień
+462|Nowa AI przejmuje miejsce, zadanie i prowadzenie. Wszystko, co napisała poprzednia, zostaje.
+463|Żadna inna AI nie jest gotowa. Najpierw dodaj klucz do którejś z nich.
+464|{ai} ma najnowszą część tej rozmowy, a nie całą.
+465|Prywatnie z {ai}
+466|Jesteście tu tylko ty i {ai}. Inne AI nigdy tego nie zobaczą, chyba że udostępnisz wiadomość.
+467|Udostępnij wszystkim przy stole
+468|Pokazać tę wiadomość wszystkim AI przy stole?
+469|Udostępniono wszystkim przy stole
+470|Narzędzia
+474|Mikser
+475|Edytor dźwięku
+476|Edytor wideo
+477|W tej wersji to narzędzie działa na telefonach i tabletach z Androidem.
+478|Otwórz dźwięk w każdym kanale, ustaw głośność i początek, a potem zapisz wszystko jako jeden dźwięk.
+479|Kanały
+480|Pusty
+481|Otwórz dźwięk
+482|Głośność
+483|Lewo lub prawo
+484|Zaczyna się w
+485|Wycisz
+486|Odtwórz
+487|Zapisz jako WAV
+488|Przytnij początek i koniec, zgłośnij lub ścisz, dodaj łagodne wejście lub wyjście. Twój plik się nie zmienia.
+489|Początek
+490|Koniec
+491|Łagodne wejście
+492|Łagodne wyjście
+493|Przytnij początek i koniec filmu i zostaw lub usuń dźwięk. Twój plik się nie zmienia.
+494|Otwórz film
+495|Pokaż pierwszy i ostatni obraz
+496|Zostaw dźwięk
+497|Zapisz jako MP4
+498|Nie udało się. Plik może być uszkodzony albo to urządzenie nie zna takiego typu.
+499|Aparat, zdjęcia i pliki
+500|Aparat
+501|Zdjęcia
+502|Odpowiedzi są czytane na głos
+503|Odpowiedzi nie są czytane na głos
+504|Warunki korzystania
+505|Oświadczenie o prywatności
+506|Zanim zaczniesz
+507|Przeczytaj oba teksty. To wersje robocze dla tej kopii testowej.
+508|Otrzymałem(-am) warunki korzystania i oświadczenie o prywatności i zgadzam się na te warunki.
+509|Zgadzam się i kontynuuję
+510|Odmów
+511|Zaakceptowano wersję {version}: {date}.
+512|Zarabiamy, gdy kupujesz
+513|Kopia w mojej chmurze
+514|CollabRater najpierw blokuje plik twoim hasłem. Potem telefon pyta, gdzie go zapisać, i możesz wybrać Google Drive, OneDrive lub inną aplikację do przechowywania. Obowiązują warunki i ceny tamtej firmy.
+515|Ten adres nie zadziałał. Podaj adres komputera w swojej sieci, na przykład 192.168.1.20.
+516|Darmowe AI na twoim komputerze. Zainstaluj tam Ollamę, pobierz AI i pozwól Ollamie odpowiadać w twojej sieci. Komputer potrzebuje około 16 GB pamięci, a oba urządzenia muszą być w tej samej sieci Wi-Fi.
+517|1. Zainstaluj Ollamę na komputerze.\n2. Pobierz w niej AI, na przykład gpt-oss:20b.\n3. W ustawieniach Ollamy zezwól na dostęp z twojej sieci.\n4. Wpisz poniżej adres komputera, na przykład 192.168.1.20.
+518|Adres twojego komputera
+519|AI przy stole
+520|Koordynator
+521|Mam co najmniej 18 lat
+526|Kończą ci się wiadomości.
+527|Na dziś nie ma już wiadomości. Jutro będą nowe.
+528|Kończy ci się czas.
+529|W tym tygodniu nie ma już czasu. Nowy pojawi się w poniedziałek.
+530|Rozmowa odbywa się w {service}, na twoim własnym koncie. CollabRater nie przesyła rozmowy i jej nie widzi.
+531|Rozpocznij nową rozmowę wideo
+532|Wklej link z zaproszenia
+533|Dołącz do rozmowy
+534|To nie jest link {service}. Skopiuj cały link z zaproszenia.
+535|Wideo
+536|Ten film ma ponad 14 MB. Wybierz krótszy albo najpierw przytnij go w edytorze wideo.
+537|Informacja prawna
+538|CollabRater jest prowadzony przez B².
+539|Adres zostanie dodany, zanim CollabRater trafi do sprzedaży.
+540|Tu zaczyna się e-mail na twoim własnym koncie. Tam go sprawdzasz i wysyłasz. CollabRater nigdy nie widzi twojej skrzynki.
+541|Do
+542|Temat
+543|Wiadomość
+544|Dokończ e-mail w:
+545|Moja aplikacja pocztowa
+546|Wyślij e-mailem
+547|Tekst jest za długi, by wstawić go automatycznie, więc został skopiowany. Wklej go do e-maila.
+548|Nie otworzyła się żadna aplikacja pocztowa. Spróbuj Gmaila lub Outlooka.
+549|Połączenia
+550|Otwiera {service} na twoim własnym koncie. CollabRater nigdy się tam nie loguje.
+551|Otwórz {service}
+552|Wklej link do udostępnionego pliku
+553|Działa, gdy plik może otworzyć każdy, kto ma link. Tekst z pliku trafi do twoich AI z następną wiadomością.
+554|Dodaj do mojej wiadomości
+555|Nie udało się odczytać tego linku. Użyj linku do pliku z {service}, który może otworzyć każdy, kto ma link.
+556|Aby dać plik swoim AI, dotknij plusa obok pola wiadomości, a potem Pliki. Na większości telefonów jest tam też twoja chmura. Na komputerze najpierw pobierz plik.
+557|Przypnij na górze
+558|Odepnij
+559|Do najnowszej wiadomości
+560|Zmień i zapytaj ponownie
+561|Rozmowa głosowa
+562|Zakończ rozmowę
+563|Czcionka
+564|Wyraźna i łatwa do czytania
+565|Utwórz obraz
+566|Dogłębne badanie
+567|Myśl dłużej
+568|Nauka krok po kroku
+569|Styl pisania
+570|Oficjalny
+571|Przyjazny
+572|Proste słowa
+573|Zapisz to, co mówię
+574|Zapisano w {place}
+575|Aby utworzyć obraz, potrzebujesz własnego klucza ChatGPT lub Gemini. Ta firma pobiera opłatę za każdy obraz.
+576|Firma {ai} chce zweryfikować twoje konto, zanim utworzy obrazy. Zrobisz to na jej stronie, tam, gdzie dostajesz klucz.
+1001|Twój kod CollabRater
+1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
+1003|Logowanie do CollabRatera
+1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
+1005|Twoje konto CollabRater jest gotowe
+1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
