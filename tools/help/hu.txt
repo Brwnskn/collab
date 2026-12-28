@@ -177,7 +177,7 @@ Ha csak egy MI ül az asztalnál, a saját válaszait ellenőrzi. Legalább kett
 ## Az Őrszem használata
 1. Koppints a Közös terv melletti csúszkás gombra. Ott van az Őrszem kapcsolója, és a Beállításokban is megtalálod. Kezdettől fogva be van kapcsolva.
 2. Küldd el az üzeneted. Amikor az MI-k válaszoltak, az Őrszem magától ellenőriz.
-3. Ha valami kétesnek tűnik, a válaszok alatt megjelenik egy Őrszem nevű mező. Megmondja, mit ellenőrizz, miért és hogyan. Ha semmi sem tűnik fel, nem jelenik meg mező.
+3. Ha valami kétesnek tűnik, a válaszok alatt megjelenik egy Őrszem nevű mező. Megmondja, mit ellenőrizz, miért és hogyan. Ha semmi sem tűnik fel, nem jelenik meg mező. A mező azt is megmutatja, melyik MI ellenőrzött.
 4. Új ellenőrzéshez koppints az Állítások ellenőrzése gombra. Ez kikapcsolt kapcsolóval is működik.
 Példa: egy MI azt mondja, hogy egy javítás 300 $-ba kerül, de nem ad meg forrást. Az Őrszem azt tanácsolja, hogy előbb nézz utána egy friss árnak.
 Az Őrszem figyelmét elkerülheti egy hiba, vagy megkérdőjelezhet valamit, ami helyes, ezért ha nincs mező, az nem jelenti azt, hogy minden helyes. Nem keres a weben, és nem ellenőrzi a privát beszélgetéseket. Minden ellenőrzés még egy MI-válasz. A saját kulcsoddal az MI-cég felszámíthatja.

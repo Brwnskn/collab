@@ -333,6 +333,9 @@ void main() {
         expect(find.textContaining('10 h'), findsWidgets, reason: 'the time left shows right after signing in');
         await say(tester, world, 'Plan a bike shop sale');
         expect(find.text('Watchdog'), findsWidgets);
+        final check = c.messages.lastWhere((m) => m.who == 'watchdog');
+        expect(check.name, isNot(aiById(c.lead).name), reason: 'the lead does not check itself');
+        expect(find.text('Checked by ${check.name}'), findsOneWidget);
         final flags = find.text('Watchdog').evaluate().length;
         final gemini = find.byKey(const Key('window-gemini-flash'));
         await tester.tap(gemini);

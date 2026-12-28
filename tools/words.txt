@@ -523,3 +523,4 @@ exSea|write in Thai, Indonesian or Vietnamese|auf Thai, Indonesisch oder Vietnam
 aisCare|For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.|Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.
 colorsAlike|These AIs have colors that look alike. Pick another color for one of them, so you can tell them apart.|Diese KIs haben ähnliche Farben. Wähle für eine davon eine andere Farbe, damit du sie unterscheiden kannst.
 colorForNow|This color is only for now. When you leave this chat, the AI goes back to its own color.|Diese Farbe gilt nur für jetzt. Wenn du diesen Chat verlässt, bekommt die KI ihre eigene Farbe zurück.
+checkedBy|Checked by {name}|Geprüft von {name}

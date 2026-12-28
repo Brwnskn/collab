@@ -597,3 +597,4 @@
 1004|Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.
 1005|Tu cuenta de CollabRater está lista
 1006|Es tu turno. Abre CollabRater e inicia sesión con este correo.
+598|Revisado por {name}

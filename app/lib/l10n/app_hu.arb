@@ -578,5 +578,6 @@
   "exSea": "írás thai, indonéz vagy vietnámi nyelven",
   "aisCare": "Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.",
   "colorsAlike": "Ezeknek az MI-knek hasonló a színük. Válassz másik színt az egyiknek, hogy meg tudd különböztetni őket.",
-  "colorForNow": "Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét."
+  "colorForNow": "Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét.",
+  "checkedBy": "Ellenőrizte: {name}"
 }

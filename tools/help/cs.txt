@@ -177,7 +177,7 @@ Je-li u stolu jen jedna AI, kontroluje vlastní odpovědi. S aspoň dvěma je ko
 ## Jak používat Hlídače
 1. Klepni na tlačítko s posuvníky vedle Společného plánu. Je tam přepínač Hlídače a najdeš ho i v Nastavení. Od začátku je zapnutý.
 2. Pošli zprávu. Až AI odpoví, Hlídač provede kontrolu sám.
-3. Pokud něco vypadá pochybně, objeví se pod odpověďmi pole s názvem Hlídač. Řekne, co si ověřit, proč a jak. Pokud nic nevyčnívá, žádné pole se neobjeví.
+3. Pokud něco vypadá pochybně, objeví se pod odpověďmi pole s názvem Hlídač. Řekne, co si ověřit, proč a jak. Pokud nic nevyčnívá, žádné pole se neobjeví. Pole také uvádí, která AI kontrolu provedla.
 4. Pro novou kontrolu klepni na Ověřit tvrzení. Funguje to i s vypnutým přepínačem.
 Příklad: jedna AI řekne, že oprava stojí 300 $, ale neuvede zdroj. Hlídač ti poradí nejdřív vyhledat aktuální cenu.
 Hlídač může chybu přehlédnout nebo zpochybnit něco správného, takže když se pole neobjeví, neznamená to, že je všechno správně. Nehledá na webu a nekontroluje soukromé rozhovory. Každá kontrola je další odpověď AI. S tvým vlastním klíčem ti ji může společnost účtovat.

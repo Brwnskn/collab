@@ -187,7 +187,7 @@ If only one AI is at the table, it checks its own answers. The check is better w
 ## How to use the Watchdog
 1. Tap the controls button beside Shared plan. The Watchdog’s switch is there, and also in Settings. It is on from the start.
 2. Send your message. When the AIs have answered, the Watchdog checks by itself.
-3. If something looks doubtful, a box named Watchdog appears under the answers. It says what to check, why, and how. If nothing stands out, no box appears.
+3. If something looks doubtful, a box named Watchdog appears under the answers. It says what to check, why, and how. If nothing stands out, no box appears. The box also names the AI that did the checking.
 4. To check again, tap Check the claims. This works even when the switch is off.
 Example: an AI says a repair costs $300 but gives no source. The Watchdog tells you to look up a current price first.
 The Watchdog can miss a mistake or question something that is right, so no box does not mean everything is correct. It does not search the web, and it does not check private conversations. Each check is one more AI answer. On your own key, the AI company may charge you for it.

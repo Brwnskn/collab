@@ -177,7 +177,7 @@ Ak je pri stole iba jedna AI, kontroluje vlastné odpovede. Aspoň s dvoma je ko
 ## Ako používať Strážcu
 1. Ťukni na tlačidlo s posuvníkmi vedľa Spoločného plánu. Je tam prepínač Strážcu a nájdeš ho aj v Nastaveniach. Od začiatku je zapnutý.
 2. Pošli správu. Keď AI odpovedia, Strážca urobí kontrolu sám.
-3. Ak niečo vyzerá pochybne, pod odpoveďami sa objaví pole s názvom Strážca. Povie, čo si overiť, prečo a ako. Ak nič nevyčnieva, žiadne pole sa neobjaví.
+3. Ak niečo vyzerá pochybne, pod odpoveďami sa objaví pole s názvom Strážca. Povie, čo si overiť, prečo a ako. Ak nič nevyčnieva, žiadne pole sa neobjaví. Pole tiež uvádza, ktorá AI kontrolu urobila.
 4. Na novú kontrolu ťukni na Overiť tvrdenia. Funguje to aj s vypnutým prepínačom.
 Príklad: jedna AI povie, že oprava stojí 300 $, ale neuvedie zdroj. Strážca ti poradí najprv vyhľadať aktuálnu cenu.
 Strážca môže chybu prehliadnuť alebo spochybniť niečo správne, takže ak sa pole neobjaví, neznamená to, že je všetko správne. Nehľadá na webe a nekontroluje súkromné rozhovory. Každá kontrola je ďalšia odpoveď AI. S tvojím vlastným kľúčom ti ju môže spoločnosť účtovať.

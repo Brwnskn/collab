@@ -593,3 +593,4 @@
 1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
 1005|Din CollabRater-konto er klar
 1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
+598|Tjekket af {name}

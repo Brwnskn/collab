@@ -578,5 +578,6 @@
   "exSea": "pisanie po tajsku, indonezyjsku lub wietnamsku",
   "aisCare": "W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.",
   "colorsAlike": "Te AI mają podobne kolory. Wybierz inny kolor dla jednego z nich, żeby łatwo je odróżnić.",
-  "colorForNow": "Ten kolor jest tylko na teraz. Po wyjściu z tego czatu AI wróci do swojego koloru."
+  "colorForNow": "Ten kolor jest tylko na teraz. Po wyjściu z tego czatu AI wróci do swojego koloru.",
+  "checkedBy": "Sprawdzenie: {name}"
 }

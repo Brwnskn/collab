@@ -177,7 +177,7 @@ Zit er maar één AI aan tafel, dan controleert die de eigen antwoorden. Met min
 ## Zo gebruik je de Waakhond
 1. Tik op de knop met de schuifjes naast Gedeeld plan. Daar zit de schakelaar van de Waakhond, en ook in Instellingen. Die staat vanaf het begin aan.
 2. Verstuur je bericht. Als de AI’s hebben geantwoord, controleert de Waakhond vanzelf.
-3. Lijkt iets twijfelachtig, dan verschijnt onder de antwoorden een vak met de naam Waakhond. Daarin staat wat je moet controleren, waarom en hoe. Valt er niets op, dan verschijnt er geen vak.
+3. Lijkt iets twijfelachtig, dan verschijnt onder de antwoorden een vak met de naam Waakhond. Daarin staat wat je moet controleren, waarom en hoe. Valt er niets op, dan verschijnt er geen vak. In het vak staat ook welke AI heeft gecontroleerd.
 4. Tik op Beweringen controleren om opnieuw te controleren. Dat werkt ook als de schakelaar uit staat.
 Voorbeeld: een AI zegt dat een reparatie $ 300 kost, maar noemt geen bron. De Waakhond raadt je aan eerst een actuele prijs op te zoeken.
 De Waakhond kan een fout missen of iets juists in twijfel trekken, dus geen vak betekent niet dat alles klopt. De Waakhond zoekt niet op internet en controleert geen privégesprekken. Elke controle is één extra AI-antwoord. Met je eigen sleutel kan het AI-bedrijf dat in rekening brengen.

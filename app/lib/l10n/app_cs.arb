@@ -578,5 +578,6 @@
   "exSea": "psát thajsky, indonésky nebo vietnamsky",
   "aisCare": "V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.",
   "colorsAlike": "Tyto AI mají podobné barvy. Vyber pro jednu z nich jinou barvu, ať se dají snadno rozeznat.",
-  "colorForNow": "Tato barva platí jen teď. Až z tohoto chatu odejdeš, AI dostane zpět svou vlastní barvu."
+  "colorForNow": "Tato barva platí jen teď. Až z tohoto chatu odejdeš, AI dostane zpět svou vlastní barvu.",
+  "checkedBy": "Kontrola: {name}"
 }

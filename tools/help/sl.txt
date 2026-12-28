@@ -177,7 +177,7 @@ Primer: ChatGPT je Glavna UI, Claude je naslednji in Gemini tretji. Claude ti od
 ## Kako uporabljati Čuvaja
 1. Tapni gumb z drsniki ob Skupnem načrtu. Tam je stikalo za Čuvaja, najdeš ga tudi v Nastavitvah. Vklopljen je od začetka.
 2. Pošlji sporočilo. Ko UI odgovorijo, Čuvaj preveri sam.
-3. Če je kaj videti dvomljivo, se pod odgovori pojavi okvir z imenom Čuvaj. Pove, kaj preveriti, zakaj in kako. Če nič ne izstopa, se okvir ne pojavi.
+3. Če je kaj videti dvomljivo, se pod odgovori pojavi okvir z imenom Čuvaj. Pove, kaj preveriti, zakaj in kako. Če nič ne izstopa, se okvir ne pojavi. Okvir navaja tudi, kateri UI je preverjal.
 4. Za novo preverjanje tapni Preveri trditve. To deluje tudi, ko je stikalo izklopljeno.
 Primer: UI pravi, da popravilo stane 300 $, a ne navede vira. Čuvaj ti svetuje, da najprej poiščeš trenutno ceno.
 Čuvaj lahko spregleda napako ali podvomi o nečem pravilnem, zato odsotnost okvira ne pomeni, da je vse pravilno. Ne išče po spletu in ne preverja zasebnih pogovorov. Vsako preverjanje je še en odgovor UI. S tvojim lastnim ključem ti ga lahko podjetje zaračuna.

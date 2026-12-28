@@ -593,3 +593,4 @@
 1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
 1005|Tvoj račun za CollabRater je pripravljen
 1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
+598|Preverjanje: {name}

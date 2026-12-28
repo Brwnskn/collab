@@ -177,7 +177,7 @@ Si solo hay una IA en la mesa, revisa sus propias respuestas. La revisión es me
 ## Cómo usar el Vigilante
 1. Toca el botón de controles junto a Plan común. Ahí está el interruptor del Vigilante, y también en Ajustes. Está activado desde el principio.
 2. Envía tu mensaje. Cuando las IA hayan respondido, el Vigilante revisa por sí solo.
-3. Si algo parece dudoso, aparece debajo de las respuestas un cuadro llamado Vigilante. Dice qué comprobar, por qué y cómo. Si nada llama la atención, no aparece ningún cuadro.
+3. Si algo parece dudoso, aparece debajo de las respuestas un cuadro llamado Vigilante. Dice qué comprobar, por qué y cómo. Si nada llama la atención, no aparece ningún cuadro. El cuadro también dice qué IA hizo la revisión.
 4. Para revisar de nuevo, toca Comprobar las afirmaciones. Funciona aunque el interruptor esté apagado.
 Ejemplo: una IA dice que una reparación cuesta 300 $, pero no da ninguna fuente. El Vigilante te dice que busques primero un precio actual.
 El Vigilante puede pasar por alto un error o dudar de algo correcto, así que si no aparece ningún cuadro no significa que todo esté bien. No busca en la web y no revisa las conversaciones privadas. Cada revisión es una respuesta más de una IA. Con tu propia clave, la empresa de IA puede cobrártela.

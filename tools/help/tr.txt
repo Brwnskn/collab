@@ -177,7 +177,7 @@ Masada yalnızca bir yapay zekâ varsa kendi yanıtlarını kontrol eder. En az 
 ## Bekçi nasıl kullanılır
 1. Ortak plan’ın yanındaki denetim düğmesine dokun. Bekçi’nin anahtarı oradadır, Ayarlar’da da bulunur. Baştan beri açıktır.
 2. Mesajını gönder. Yapay zekâlar yanıt verince Bekçi kendisi kontrol eder.
-3. Bir şey şüpheli görünürse yanıtların altında Bekçi adlı bir kutu çıkar. Neyi, neden ve nasıl kontrol edeceğini söyler. Göze çarpan bir şey yoksa kutu çıkmaz.
+3. Bir şey şüpheli görünürse yanıtların altında Bekçi adlı bir kutu çıkar. Neyi, neden ve nasıl kontrol edeceğini söyler. Göze çarpan bir şey yoksa kutu çıkmaz. Kutuda kontrolü hangi yapay zekânın yaptığı da yazar.
 4. Yeniden kontrol etmek için İddiaları kontrol et’e dokun. Bu, anahtar kapalıyken de çalışır.
 Örnek: bir yapay zekâ bir onarımın 300 $ tuttuğunu söyler ama kaynak vermez. Bekçi önce güncel bir fiyata bakmanı söyler.
 Bekçi bir hatayı kaçırabilir ya da doğru bir şeyden şüphelenebilir, bu yüzden kutu çıkmaması her şeyin doğru olduğu anlamına gelmez. Web’de arama yapmaz ve özel konuşmaları kontrol etmez. Her kontrol bir yapay zekâ yanıtı daha demektir. Kendi anahtarınla, yapay zekâ şirketi bunun için ücret alabilir.

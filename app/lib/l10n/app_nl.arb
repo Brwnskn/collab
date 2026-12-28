@@ -578,5 +578,6 @@
   "exSea": "schrijven in het Thais, Indonesisch of Vietnamees",
   "aisCare": "Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.",
   "colorsAlike": "Deze AI’s hebben kleuren die op elkaar lijken. Kies voor een ervan een andere kleur, zodat je ze uit elkaar kunt houden.",
-  "colorForNow": "Deze kleur is alleen voor nu. Als je deze chat verlaat, krijgt de AI de eigen kleur terug."
+  "colorForNow": "Deze kleur is alleen voor nu. Als je deze chat verlaat, krijgt de AI de eigen kleur terug.",
+  "checkedBy": "Gecontroleerd door {name}"
 }

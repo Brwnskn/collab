@@ -177,7 +177,7 @@ Dacă la masă este un singur IA, acesta își verifică propriile răspunsuri. 
 ## Cum folosești Paznicul
 1. Apasă pe butonul cu reglaje de lângă Plan comun. Acolo este comutatorul Paznicului, la fel și în Setări. Este activat de la început.
 2. Trimite mesajul. După ce IA-urile au răspuns, Paznicul verifică singur.
-3. Dacă ceva pare îndoielnic, sub răspunsuri apare o casetă numită Paznic. Îți spune ce să verifici, de ce și cum. Dacă nimic nu iese în evidență, nu apare nicio casetă.
+3. Dacă ceva pare îndoielnic, sub răspunsuri apare o casetă numită Paznic. Îți spune ce să verifici, de ce și cum. Dacă nimic nu iese în evidență, nu apare nicio casetă. Caseta arată și ce IA a făcut verificarea.
 4. Ca să verifici din nou, apasă pe Verifică afirmațiile. Funcționează și când comutatorul este oprit.
 Exemplu: un IA spune că o reparație costă 300 $, dar nu dă nicio sursă. Paznicul îți spune să cauți mai întâi un preț actual.
 Paznicul poate să scape o greșeală sau să pună la îndoială ceva corect, așa că lipsa casetei nu înseamnă că totul este corect. Nu caută pe web și nu verifică conversațiile private. Fiecare verificare este încă un răspuns de la un IA. Cu propria ta cheie, compania de IA te poate taxa pentru el.

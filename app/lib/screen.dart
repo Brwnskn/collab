@@ -1284,6 +1284,8 @@ class _MainScreenState extends State<MainScreen> {
                     '${_title(t, m)}${m.who == c.lead && !alone ? ' · ${t.lead}' : ''}',
                     style: TextStyle(fontWeight: FontWeight.bold, color: color, fontSize: 16),
                   ),
+                  // The Watchdog is a job, so its box says which AI did it.
+                  if (m.who == 'watchdog' && m.name.isNotEmpty) Text(t.checkedBy(m.name), style: TextStyle(color: colors.onSurfaceVariant, fontSize: 12)),
                   if (when.isNotEmpty) Text(when, style: TextStyle(color: own ? color : colors.onSurfaceVariant, fontSize: 12)),
                 ]),
                 const SizedBox(height: 4),

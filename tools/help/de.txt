@@ -176,7 +176,7 @@ Sitzt nur eine KI am Tisch, prüft sie ihre eigenen Antworten. Mit mindestens zw
 ## So benutzt du den Wachhund
 1. Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Dort ist der Schalter für den Wachhund, und auch in den Einstellungen. Er ist von Anfang an eingeschaltet.
 2. Sende deine Nachricht. Wenn die KIs geantwortet haben, prüft der Wachhund von selbst.
-3. Wirkt etwas zweifelhaft, erscheint unter den Antworten ein Feld namens Wachhund. Es sagt, was du prüfen solltest, warum und wie. Fällt nichts auf, erscheint kein Feld.
+3. Wirkt etwas zweifelhaft, erscheint unter den Antworten ein Feld namens Wachhund. Es sagt, was du prüfen solltest, warum und wie. Fällt nichts auf, erscheint kein Feld. Das Feld nennt auch die KI, die geprüft hat.
 4. Um noch einmal zu prüfen, tippe auf „Aussagen prüfen“. Das geht auch, wenn der Schalter aus ist.
 Beispiel: Eine KI sagt, eine Reparatur kostet 300 $, nennt aber keine Quelle. Der Wachhund rät dir, erst einen aktuellen Preis nachzusehen.
 Der Wachhund kann einen Fehler übersehen oder etwas Richtiges anzweifeln. Kein Feld heißt also nicht, dass alles stimmt. Er sucht nicht im Internet und prüft keine privaten Gespräche. Jede Prüfung ist eine weitere KI-Antwort. Mit deinem eigenen Schlüssel kann die KI-Firma sie dir berechnen.

@@ -177,7 +177,7 @@ Ja pie galda ir tikai viens MI, tas pārbauda pats savas atbildes. Pārbaude ir 
 ## Kā lietot Sargu
 1. Pieskaries slīdņu pogai blakus Kopīgajam plānam. Tur ir Sarga slēdzis, un tas ir arī Iestatījumos. Tas ir ieslēgts jau no sākuma.
 2. Nosūti ziņu. Kad MI ir atbildējuši, Sargs pārbauda pats.
-3. Ja kaut kas šķiet apšaubāms, zem atbildēm parādās lodziņš ar nosaukumu Sargs. Tas pasaka, ko pārbaudīt, kāpēc un kā. Ja nekas nav pamanāms, lodziņš neparādās.
+3. Ja kaut kas šķiet apšaubāms, zem atbildēm parādās lodziņš ar nosaukumu Sargs. Tas pasaka, ko pārbaudīt, kāpēc un kā. Ja nekas nav pamanāms, lodziņš neparādās. Lodziņā ir norādīts arī, kurš MI pārbaudīja.
 4. Lai pārbaudītu vēlreiz, pieskaries Pārbaudīt apgalvojumus. Tas darbojas arī tad, ja slēdzis ir izslēgts.
 Piemērs: MI saka, ka remonts maksā 300 $, bet nenosauc avotu. Sargs iesaka vispirms noskaidrot pašreizējo cenu.
 Sargs var nepamanīt kļūdu vai apšaubīt kaut ko pareizu, tāpēc, ja lodziņa nav, tas nenozīmē, ka viss ir pareizi. Tas nemeklē tīmeklī un nepārbauda privātās sarunas. Katra pārbaude ir vēl viena MI atbilde. Ar tavu paša atslēgu MI uzņēmums par to var prasīt samaksu.

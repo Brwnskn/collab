@@ -593,3 +593,4 @@
 1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
 1005|Twoje konto CollabRater jest gotowe
 1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
+598|Sprawdzenie: {name}

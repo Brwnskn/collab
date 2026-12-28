@@ -177,7 +177,7 @@ Er der kun én AI ved bordet, tjekker den sine egne svar. Tjekket er bedre med m
 ## Sådan bruger du Vagthunden
 1. Tryk på knappen med skydere ved siden af Fælles plan. Der er Vagthundens kontakt, og den findes også i Indstillinger. Den er slået til fra starten.
 2. Send din besked. Når AI’erne har svaret, tjekker Vagthunden af sig selv.
-3. Hvis noget ser tvivlsomt ud, kommer der et felt med navnet Vagthund under svarene. Det fortæller, hvad du bør tjekke, hvorfor og hvordan. Hvis intet falder i øjnene, kommer der intet felt.
+3. Hvis noget ser tvivlsomt ud, kommer der et felt med navnet Vagthund under svarene. Det fortæller, hvad du bør tjekke, hvorfor og hvordan. Hvis intet falder i øjnene, kommer der intet felt. Feltet viser også, hvilken AI der har tjekket.
 4. Tryk på Tjek påstandene for at tjekke igen. Det virker også, når kontakten er slået fra.
 Eksempel: En AI siger, at en reparation koster 300 $, men nævner ingen kilde. Vagthunden råder dig til at finde en aktuel pris først.
 Vagthunden kan overse en fejl eller tvivle på noget, der er rigtigt, så intet felt betyder ikke, at alt er korrekt. Den søger ikke på nettet og tjekker ikke private samtaler. Hvert tjek er et ekstra svar fra en AI. Med din egen nøgle kan AI-firmaet tage betaling for det.

@@ -593,3 +593,4 @@
 1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
 1005|Tvůj účet CollabRater je připravený
 1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.
+598|Kontrola: {name}

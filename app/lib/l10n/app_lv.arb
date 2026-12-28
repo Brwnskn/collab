@@ -578,5 +578,6 @@
   "exSea": "rakstīt taju, indonēziešu vai vjetnamiešu valodā",
   "aisCare": "Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.",
   "colorsAlike": "Šiem MI ir līdzīgas krāsas. Izvēlies vienam no tiem citu krāsu, lai varētu tos atšķirt.",
-  "colorForNow": "Šī krāsa ir tikai šobrīd. Kad iziesi no šīs sarunas, MI atgūs savu krāsu."
+  "colorForNow": "Šī krāsa ir tikai šobrīd. Kad iziesi no šīs sarunas, MI atgūs savu krāsu.",
+  "checkedBy": "Pārbaudīja {name}"
 }

@@ -578,5 +578,6 @@
   "exSea": "písať po thajsky, indonézsky alebo vietnamsky",
   "aisCare": "V práve a medicíne je odpoveď len východiskový bod. Opýtaj sa právnika alebo lekára.",
   "colorsAlike": "Tieto AI majú podobné farby. Vyber pre jednu z nich inú farbu, aby sa dali rozoznať.",
-  "colorForNow": "Táto farba platí len teraz. Keď z tohto chatu odídeš, AI dostane späť svoju vlastnú farbu."
+  "colorForNow": "Táto farba platí len teraz. Keď z tohto chatu odídeš, AI dostane späť svoju vlastnú farbu.",
+  "checkedBy": "Kontrola: {name}"
 }

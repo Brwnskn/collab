@@ -578,5 +578,6 @@
   "exSea": "escribir en tailandés, indonesio o vietnamita",
   "aisCare": "En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.",
   "colorsAlike": "Estas IA tienen colores parecidos. Elige otro color para una de ellas y así podrás distinguirlas.",
-  "colorForNow": "Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color."
+  "colorForNow": "Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color.",
+  "checkedBy": "Revisado por {name}"
 }

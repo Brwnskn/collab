@@ -589,3 +589,4 @@
 1004|Biri bu e-postayla CollabRater’a girmeye çalıştı ama henüz bir hesabı yok.\n\nBu sensen uygulamayı aç ve Hesap oluştur’u seç. Değilse bu e-postayı dikkate alma.
 1005|CollabRater hesabın hazır
 1006|Sıra sende. CollabRater’ı aç ve bu e-postayla giriş yap.
+598|Kontrol eden: {name}

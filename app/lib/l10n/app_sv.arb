@@ -578,5 +578,6 @@
   "exSea": "skriva på thailändska, indonesiska eller vietnamesiska",
   "aisCare": "När det gäller juridik eller medicin är ett svar bara en utgångspunkt. Fråga en jurist eller en läkare.",
   "colorsAlike": "De här AI:erna har färger som liknar varandra. Välj en annan färg till en av dem så att du kan skilja dem åt.",
-  "colorForNow": "Den här färgen gäller bara just nu. När du lämnar chatten får AI:n tillbaka sin egen färg."
+  "colorForNow": "Den här färgen gäller bara just nu. När du lämnar chatten får AI:n tillbaka sin egen färg.",
+  "checkedBy": "Kontrollerat av {name}"
 }

@@ -177,7 +177,7 @@ Jei prie stalo yra tik vienas DI, jis tikrina savo paties atsakymus. Tikrinimas 
 ## Kaip naudotis Sargu
 1. Paliesk slankiklių mygtuką šalia Bendro plano. Ten yra Sargo jungiklis, jis yra ir Nustatymuose. Sargas įjungtas nuo pat pradžių.
 2. Išsiųsk žinutę. Kai DI atsako, Sargas patikrina pats.
-3. Jei kas nors atrodo abejotina, po atsakymais atsiranda laukelis pavadinimu Sargas. Jame parašyta, ką patikrinti, kodėl ir kaip. Jei niekas nekrinta į akis, laukelis neatsiranda.
+3. Jei kas nors atrodo abejotina, po atsakymais atsiranda laukelis pavadinimu Sargas. Jame parašyta, ką patikrinti, kodėl ir kaip. Jei niekas nekrinta į akis, laukelis neatsiranda. Laukelyje taip pat nurodyta, kuris DI tikrino.
 4. Norėdamas patikrinti dar kartą, paliesk Patikrinti teiginius. Tai veikia ir tada, kai jungiklis išjungtas.
 Pavyzdys: DI sako, kad remontas kainuoja 300 $, bet nenurodo šaltinio. Sargas pataria pirmiausia pasižiūrėti dabartinę kainą.
 Sargas gali nepastebėti klaidos arba suabejoti teisingu dalyku, todėl jei laukelio nėra, tai nereiškia, kad viskas teisinga. Jis neieško internete ir netikrina privačių pokalbių. Kiekvienas tikrinimas yra dar vienas DI atsakymas. Naudojant tavo paties raktą, DI įmonė gali už jį imti mokestį.

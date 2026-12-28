@@ -578,5 +578,6 @@
   "exSea": "Tayca, Endonezce veya Vietnamca yazmak",
   "aisCare": "Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.",
   "colorsAlike": "Bu yapay zekâların renkleri birbirine benziyor. Onları ayırt edebilmek için birine başka bir renk seç.",
-  "colorForNow": "Bu renk yalnızca şimdilik geçerli. Bu sohbetten çıktığında yapay zekâ kendi rengine döner."
+  "colorForNow": "Bu renk yalnızca şimdilik geçerli. Bu sohbetten çıktığında yapay zekâ kendi rengine döner.",
+  "checkedBy": "Kontrol eden: {name}"
 }

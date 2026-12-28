@@ -578,5 +578,6 @@
   "exSea": "pisati na tajlandskom, indonezijskom ili vijetnamskom",
   "aisCare": "U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.",
   "colorsAlike": "Ove AI imaju slične boje. Odaberi drugu boju za jednu od njih kako bi se lakše razlikovale.",
-  "colorForNow": "Ova boja vrijedi samo sada. Kad napustiš ovaj razgovor, AI se vraća na svoju boju."
+  "colorForNow": "Ova boja vrijedi samo sada. Kad napustiš ovaj razgovor, AI se vraća na svoju boju.",
+  "checkedBy": "Provjera: {name}"
 }

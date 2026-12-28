@@ -593,3 +593,4 @@
 1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
 1005|Sinu CollabRateri konto on valmis
 1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
+598|Kontrollis {name}

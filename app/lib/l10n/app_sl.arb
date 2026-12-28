@@ -578,5 +578,6 @@
   "exSea": "pisati v tajščini, indonezijščini ali vietnamščini",
   "aisCare": "Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.",
   "colorsAlike": "Ti UI imajo podobne barve. Za enega izberi drugo barvo, da jih bo lahko ločiti.",
-  "colorForNow": "Ta barva velja samo zdaj. Ko zapustiš ta klepet, UI dobi nazaj svojo barvo."
+  "colorForNow": "Ta barva velja samo zdaj. Ko zapustiš ta klepet, UI dobi nazaj svojo barvo.",
+  "checkedBy": "Preverjanje: {name}"
 }

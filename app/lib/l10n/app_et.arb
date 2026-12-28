@@ -578,5 +578,6 @@
   "exSea": "kirjutamine tai, indoneesia või vietnami keeles",
   "aisCare": "Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.",
   "colorsAlike": "Nendel TI-del on sarnased värvid. Vali ühele neist teine värv, et saaksid neil vahet teha.",
-  "colorForNow": "See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi."
+  "colorForNow": "See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi.",
+  "checkedBy": "Kontrollis {name}"
 }

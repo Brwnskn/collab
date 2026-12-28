@@ -593,3 +593,4 @@
 1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
 1005|A CollabRater-fiókod készen áll
 1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
+598|Ellenőrizte: {name}

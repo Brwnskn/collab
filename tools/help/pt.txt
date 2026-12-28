@@ -177,7 +177,7 @@ Se só houver uma IA na mesa, verifica as suas próprias respostas. A verificaç
 ## Como usar o Vigilante
 1. Toca no botão dos controlos ao lado de Plano comum. É aí que está o interruptor do Vigilante, e também nas Definições. Está ligado desde o início.
 2. Envia a tua mensagem. Quando as IA tiverem respondido, o Vigilante verifica sozinho.
-3. Se algo parecer duvidoso, aparece por baixo das respostas uma caixa chamada Vigilante. Diz o que verificar, porquê e como. Se nada chamar a atenção, não aparece nenhuma caixa.
+3. Se algo parecer duvidoso, aparece por baixo das respostas uma caixa chamada Vigilante. Diz o que verificar, porquê e como. Se nada chamar a atenção, não aparece nenhuma caixa. A caixa indica também que IA fez a verificação.
 4. Para verificar de novo, toca em Verificar as afirmações. Funciona mesmo com o interruptor desligado.
 Exemplo: uma IA diz que uma reparação custa 300 $, mas não indica a fonte. O Vigilante diz-te para procurares primeiro um preço atual.
 O Vigilante pode não detetar um erro ou duvidar de algo certo, por isso a ausência da caixa não significa que esteja tudo correto. Não pesquisa na web e não verifica as conversas privadas. Cada verificação é mais uma resposta de uma IA. Com a tua própria chave, a empresa de IA pode cobrar-ta.

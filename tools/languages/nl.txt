@@ -597,3 +597,4 @@
 1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
 1005|Je CollabRater-account is klaar
 1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
+598|Gecontroleerd door {name}

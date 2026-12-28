@@ -578,5 +578,6 @@
   "exSea": "scrierea în thailandeză, indoneziană sau vietnameză",
   "aisCare": "În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.",
   "colorsAlike": "Aceste IA-uri au culori asemănătoare. Alege altă culoare pentru unul dintre ele, ca să le poți deosebi.",
-  "colorForNow": "Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui."
+  "colorForNow": "Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui.",
+  "checkedBy": "Verificat de {name}"
 }

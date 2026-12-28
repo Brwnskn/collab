@@ -177,7 +177,7 @@ Jos pöydässä on vain yksi tekoäly, se tarkistaa omat vastauksensa. Tarkistus
 ## Näin käytät Vahtikoiraa
 1. Napauta säätöpainiketta Yhteisen suunnitelman vieressä. Vahtikoiran kytkin on siellä ja myös Asetuksissa. Se on alusta asti päällä.
 2. Lähetä viestisi. Kun tekoälyt ovat vastanneet, Vahtikoira tarkistaa itsestään.
-3. Jos jokin näyttää epäilyttävältä, vastausten alle tulee laatikko nimeltä Vahtikoira. Se kertoo, mitä kannattaa tarkistaa, miksi ja miten. Jos mikään ei pistä silmään, laatikkoa ei tule.
+3. Jos jokin näyttää epäilyttävältä, vastausten alle tulee laatikko nimeltä Vahtikoira. Se kertoo, mitä kannattaa tarkistaa, miksi ja miten. Jos mikään ei pistä silmään, laatikkoa ei tule. Laatikko kertoo myös, mikä tekoäly tarkisti.
 4. Voit tarkistaa uudelleen napauttamalla Tarkista väitteet. Se toimii, vaikka kytkin olisi pois päältä.
 Esimerkki: tekoäly sanoo korjauksen maksavan 300 $ mutta ei kerro lähdettä. Vahtikoira neuvoo sinua katsomaan ensin ajantasaisen hinnan.
 Vahtikoiralta voi jäädä virhe huomaamatta tai se voi epäillä jotain oikeaa, joten laatikon puuttuminen ei tarkoita, että kaikki on oikein. Se ei hae verkosta eikä tarkista yksityisiä keskusteluja. Jokainen tarkistus on yksi tekoälyn vastaus lisää. Omalla avaimellasi tekoäly-yhtiö voi veloittaa siitä.

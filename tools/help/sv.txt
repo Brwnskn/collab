@@ -177,7 +177,7 @@ Finns det bara en AI vid bordet kontrollerar den sina egna svar. Kontrollen blir
 ## Så använder du Vakthunden
 1. Tryck på knappen med reglage bredvid Gemensam plan. Där finns Vakthundens reglage, och även i Inställningar. Den är på från början.
 2. Skicka ditt meddelande. När AI:erna har svarat kontrollerar Vakthunden av sig själv.
-3. Om något verkar tveksamt visas en ruta med namnet Vakthund under svaren. Den säger vad du bör kontrollera, varför och hur. Om inget sticker ut visas ingen ruta.
+3. Om något verkar tveksamt visas en ruta med namnet Vakthund under svaren. Den säger vad du bör kontrollera, varför och hur. Om inget sticker ut visas ingen ruta. Rutan visar också vilken AI som kontrollerade.
 4. Tryck på Kontrollera påståendena för att kontrollera igen. Det fungerar även när Vakthunden är avstängd.
 Exempel: en AI säger att en reparation kostar 300 $ men anger ingen källa. Vakthunden säger åt dig att först leta upp ett aktuellt pris.
 Vakthunden kan missa ett fel eller ifrågasätta något som är rätt, så att ingen ruta visas betyder inte att allt stämmer. Den söker inte på webben och kontrollerar inte privata samtal. Varje kontroll är ett AI-svar till. Med din egen nyckel kan AI-företaget ta betalt för det.

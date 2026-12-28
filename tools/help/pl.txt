@@ -177,7 +177,7 @@ Jeśli przy stole jest tylko jedna AI, sprawdza własne odpowiedzi. Sprawdzenie 
 ## Jak korzystać ze Strażnika
 1. Dotknij przycisku z suwakami obok Wspólny plan. Jest tam przełącznik Strażnika, a także w Ustawieniach. Jest włączony od początku.
 2. Wyślij wiadomość. Gdy AI odpowiedzą, Strażnik sprawdza sam.
-3. Jeśli coś wygląda wątpliwie, pod odpowiedziami pojawia się pole o nazwie Strażnik. Mówi, co sprawdzić, dlaczego i jak. Jeśli nic nie zwraca uwagi, pole się nie pojawia.
+3. Jeśli coś wygląda wątpliwie, pod odpowiedziami pojawia się pole o nazwie Strażnik. Mówi, co sprawdzić, dlaczego i jak. Jeśli nic nie zwraca uwagi, pole się nie pojawia. Pole podaje też, która AI sprawdzała.
 4. Aby sprawdzić ponownie, dotknij Sprawdź twierdzenia. Działa to nawet przy wyłączonym przełączniku.
 Przykład: jedna AI mówi, że naprawa kosztuje 300 $, ale nie podaje źródła. Strażnik radzi najpierw poszukać aktualnej ceny.
 Strażnik może przeoczyć błąd albo podważyć coś prawidłowego, więc brak pola nie oznacza, że wszystko się zgadza. Nie szuka w sieci i nie sprawdza prywatnych rozmów. Każde sprawdzenie to jeszcze jedna odpowiedź AI. Przy twoim własnym kluczu firma może pobrać za nią opłatę.

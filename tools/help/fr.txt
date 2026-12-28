@@ -176,7 +176,7 @@ S’il n’y a qu’une IA à la table, elle contrôle ses propres réponses. Le
 ## Comment utiliser le Vigile
 1. Touche le bouton des réglages de discussion à côté de Plan commun. L’interrupteur du Vigile s’y trouve, ainsi que dans Réglages. Il est activé dès le départ.
 2. Envoie ton message. Quand les IA ont répondu, le Vigile contrôle tout seul.
-3. Si quelque chose semble douteux, un cadre nommé Vigile apparaît sous les réponses. Il dit quoi vérifier, pourquoi et comment. Si rien ne ressort, aucun cadre n’apparaît.
+3. Si quelque chose semble douteux, un cadre nommé Vigile apparaît sous les réponses. Il dit quoi vérifier, pourquoi et comment. Si rien ne ressort, aucun cadre n’apparaît. Le cadre indique aussi quelle IA a fait le contrôle.
 4. Pour contrôler à nouveau, touche Vérifier les affirmations. Cela marche même si l’interrupteur est désactivé.
 Exemple : une IA dit qu’une réparation coûte 300 $, sans donner de source. Le Vigile te dit de chercher d’abord un prix actuel.
 Le Vigile peut manquer une erreur ou douter d’une chose juste. L’absence de cadre ne veut donc pas dire que tout est exact. Il ne cherche pas sur le web et ne contrôle pas les conversations privées. Chaque contrôle est une réponse d’IA de plus. Avec ta propre clé, l’entreprise d’IA peut te la facturer.

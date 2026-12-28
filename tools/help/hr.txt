@@ -177,7 +177,7 @@ Ako je za stolom samo jedna AI, provjerava vlastite odgovore. Provjera je bolja 
 ## Kako koristiti Čuvara
 1. Dodirni gumb s klizačima pokraj Zajedničkog plana. Ondje je prekidač Čuvara, a nalazi se i u Postavkama. Uključen je od početka.
 2. Pošalji poruku. Kad AI odgovore, Čuvar provjerava sam.
-3. Ako nešto izgleda sumnjivo, ispod odgovora pojavi se okvir s nazivom Čuvar. Kaže što provjeriti, zašto i kako. Ako se ništa ne ističe, okvir se ne pojavi.
+3. Ako nešto izgleda sumnjivo, ispod odgovora pojavi se okvir s nazivom Čuvar. Kaže što provjeriti, zašto i kako. Ako se ništa ne ističe, okvir se ne pojavi. Okvir navodi i koja je AI obavila provjeru.
 4. Za novu provjeru dodirni Provjeri tvrdnje. To radi i kad je prekidač isključen.
 Primjer: jedna AI kaže da popravak stoji 300 $, ali ne navodi izvor. Čuvar ti savjetuje da najprije potražiš trenutačnu cijenu.
 Čuvar može propustiti pogrešku ili posumnjati u nešto točno, pa to što nema okvira ne znači da je sve točno. Ne pretražuje web i ne provjerava privatne razgovore. Svaka provjera još je jedan odgovor AI. S tvojim vlastitim ključem tvrtka ti ga može naplatiti.

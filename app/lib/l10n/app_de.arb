@@ -578,5 +578,6 @@
   "exSea": "auf Thai, Indonesisch oder Vietnamesisch schreiben",
   "aisCare": "Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.",
   "colorsAlike": "Diese KIs haben ähnliche Farben. Wähle für eine davon eine andere Farbe, damit du sie unterscheiden kannst.",
-  "colorForNow": "Diese Farbe gilt nur für jetzt. Wenn du diesen Chat verlässt, bekommt die KI ihre eigene Farbe zurück."
+  "colorForNow": "Diese Farbe gilt nur für jetzt. Wenn du diesen Chat verlässt, bekommt die KI ihre eigene Farbe zurück.",
+  "checkedBy": "Geprüft von {name}"
 }

@@ -578,5 +578,6 @@
   "exSea": "ikteb bit-Tajlandiż, bl-Indoneżjan jew bil-Vjetnamiż",
   "aisCare": "Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.",
   "colorsAlike": "Dawn l-IA għandhom kuluri li jixxiebhu. Agħżel kulur ieħor għal waħda minnhom, biex tkun tista’ tagħrafhom.",
-  "colorForNow": "Dan il-kulur hu għal issa biss. Meta toħroġ minn din iċ-chat, l-IA terġa’ tieħu l-kulur tagħha."
+  "colorForNow": "Dan il-kulur hu għal issa biss. Meta toħroġ minn din iċ-chat, l-IA terġa’ tieħu l-kulur tagħha.",
+  "checkedBy": "Iċċekkjat minn {name}"
 }

@@ -177,7 +177,7 @@ Se al tavolo c’è una sola IA, controlla le proprie risposte. Il controllo è 
 ## Come usare il Guardiano
 1. Tocca il pulsante dei controlli accanto a Piano comune. Lì trovi l’interruttore del Guardiano, che è anche in Impostazioni. È attivo fin dall’inizio.
 2. Invia il tuo messaggio. Quando le IA hanno risposto, il Guardiano controlla da solo.
-3. Se qualcosa sembra dubbio, sotto le risposte compare un riquadro chiamato Guardiano. Dice che cosa controllare, perché e come. Se non emerge nulla, non compare alcun riquadro.
+3. Se qualcosa sembra dubbio, sotto le risposte compare un riquadro chiamato Guardiano. Dice che cosa controllare, perché e come. Se non emerge nulla, non compare alcun riquadro. Il riquadro indica anche quale IA ha fatto il controllo.
 4. Per controllare di nuovo, tocca Controlla le affermazioni. Funziona anche con l’interruttore spento.
 Esempio: un’IA dice che una riparazione costa 300 $, ma non indica una fonte. Il Guardiano ti dice di cercare prima un prezzo aggiornato.
 Il Guardiano può non notare un errore o mettere in dubbio qualcosa di giusto, quindi l’assenza del riquadro non significa che tutto sia corretto. Non cerca sul web e non controlla le conversazioni private. Ogni controllo è una risposta in più di un’IA. Con la tua chiave, l’azienda di IA può addebitartela.

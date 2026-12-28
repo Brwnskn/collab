@@ -578,5 +578,6 @@
   "exSea": "rašyti tajų, indoneziečių ar vietnamiečių kalba",
   "aisCare": "Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.",
   "colorsAlike": "Šių DI spalvos panašios. Pasirink vienam iš jų kitą spalvą, kad galėtum juos atskirti.",
-  "colorForNow": "Ši spalva galioja tik dabar. Kai išeisi iš šio pokalbio, DI vėl bus savo spalvos."
+  "colorForNow": "Ši spalva galioja tik dabar. Kai išeisi iš šio pokalbio, DI vėl bus savo spalvos.",
+  "checkedBy": "Patikrino {name}"
 }

@@ -578,5 +578,6 @@
   "exSea": "skrive på thai, indonesisk eller vietnamesisk",
   "aisCare": "Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.",
   "colorsAlike": "Disse AI’er har farver, der ligner hinanden. Vælg en anden farve til en af dem, så du kan kende forskel.",
-  "colorForNow": "Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen."
+  "colorForNow": "Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen.",
+  "checkedBy": "Tjekket af {name}"
 }

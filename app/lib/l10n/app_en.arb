@@ -1012,5 +1012,13 @@
   "exSea": "write in Thai, Indonesian or Vietnamese",
   "aisCare": "For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.",
   "colorsAlike": "These AIs have colors that look alike. Pick another color for one of them, so you can tell them apart.",
-  "colorForNow": "This color is only for now. When you leave this chat, the AI goes back to its own color."
+  "colorForNow": "This color is only for now. When you leave this chat, the AI goes back to its own color.",
+  "checkedBy": "Checked by {name}",
+  "@checkedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
 }

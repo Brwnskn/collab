@@ -611,3 +611,4 @@
 574|Enregistré dans {place}
 575|Pour créer une image, il te faut ta propre clé ChatGPT ou Gemini. Cette entreprise te facture chaque image.
 576|L’entreprise derrière {ai} veut vérifier ton compte avant de créer des images. Tu peux le faire sur son site, là où tu as obtenu ta clé.
+598|Contrôlé par {name}
