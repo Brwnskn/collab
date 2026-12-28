@@ -212,7 +212,8 @@ extension TeamWork on Workspace {
           files: files,
           lastUserText: text,
         );
-        await for (final part in _connect(ai, crew).send(request)) {
+        // A company's limit has its own, longer wait below.
+        await for (final part in keepTrying(() => _connect(ai, crew).send(request), within: recovery, stopped: () => crew.stopped, limits: false)) {
           if (crew.stopped) throw const AiProblem('stopped');
           words.write(part.text);
         }

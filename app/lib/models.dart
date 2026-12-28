@@ -367,6 +367,8 @@ class Settings {
     ..botNoticeSeen = j['botNoticeSeen'] ?? false
     ..agreed = j['agreed'] ?? ''
     ..agreedAt = j['agreedAt'] ?? ''
+    ..agreedBy = j['agreedBy'] ?? ''
+    ..agreedKept = j['agreedKept'] ?? false
     ..creativity = (j['creativity'] as num?)?.toDouble()
     ..maxTokens = j['maxTokens'] ?? 2000
     ..colors = {for (final e in ((j['colors'] as Map?) ?? {}).entries) e.key as String: (e.value as num).toInt()}
@@ -408,6 +410,10 @@ class Settings {
   /// Which version of the terms the user agreed to, and when.
   String agreed = '';
   String agreedAt = '';
+
+  /// Whose account it was, and whether the server has it too.
+  String agreedBy = '';
+  bool agreedKept = false;
   double? creativity;
   int maxTokens = 2000;
   Map<String, String> models = {};
@@ -448,6 +454,8 @@ class Settings {
         'botNoticeSeen': botNoticeSeen,
         'agreed': agreed,
         'agreedAt': agreedAt,
+        'agreedBy': agreedBy,
+        'agreedKept': agreedKept,
         'creativity': creativity,
         'maxTokens': maxTokens,
         'colors': colors,

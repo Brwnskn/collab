@@ -66,8 +66,30 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
 
   /// Changes only when the setup opens or closes, so the whole app is not drawn again for every word of a chat.
   late final _setUp = ValueNotifier(_step);
-  void _look() => _setUp.value = _step;
-  int get _step => widget.workspace.mustAgree(agreementVersion) ? 2 : widget.workspace.mustSetUp ? 1 : 0;
+  void _look() {
+    final before = _setUp.value;
+    _setUp.value = _step;
+    if (before != _setUp.value || !_wasReady) _tell();
+    _wasReady = widget.workspace.ready;
+  }
+
+  bool _wasReady = false;
+  bool _telling = false;
+  String get _who => session.account?.email ?? '';
+
+  /// The server keeps who agreed to which terms. If it can't be reached now, the next start tries again.
+  Future<void> _tell() async {
+    final who = _who;
+    if (_telling || session.step != s.Step.account || !widget.workspace.mustTell(agreementVersion, who)) return;
+    _telling = true;
+    try {
+      if (await session.keepAgreement(agreementVersion) && mounted && widget.workspace.settings.agreedBy == who) widget.workspace.agreementKept();
+    } finally {
+      _telling = false;
+    }
+  }
+
+  int get _step => widget.workspace.mustAgree(agreementVersion, _who) ? 2 : widget.workspace.mustSetUp ? 1 : 0;
 
   @override
   void initState() {
@@ -89,6 +111,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
 
   /// Closes open windows when the user signs out, the account is blocked or a tester's time is up.
   void _leave() {
+    _look();
+    _tell();
     if (session.step != s.Step.account || _locked) _navigator.currentState?.popUntil((r) => r.isFirst);
   }
 
@@ -113,8 +137,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                 )
               : _locked
               ? LockPage(widget.lock!)
-              : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion)
-              ? AgreementPage(w: widget.workspace, logo: const _Logo(), onDecline: session.signOut)
+              : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion, _who)
+              ? AgreementPage(w: widget.workspace, who: _who, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp
               ? SetupPage(session: session, w: widget.workspace, logo: const _Logo())
               : session.step == s.Step.account

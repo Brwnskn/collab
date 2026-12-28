@@ -24,6 +24,7 @@ class Workspace extends ChangeNotifier {
     DateTime Function()? clock,
     ClientMaker? makeClient,
     this.practicePause = const Duration(milliseconds: 18),
+    this.recovery = Duration.zero,
     this.onUnderage,
   })  : _clock = clock ?? DateTime.now,
         _makeClient = makeClient ?? http.Client.new;
@@ -36,6 +37,9 @@ class Workspace extends ChangeNotifier {
   final DateTime Function() _clock;
   final ClientMaker _makeClient;
   final Duration practicePause;
+
+  /// How long the app keeps trying, in all, when an AI is busy or the connection fails. Zero means one try.
+  final Duration recovery;
   final VoidCallback? onUnderage;
 
   /// The way to the built-in AIs. Test copies have none and use practice answers.
@@ -217,11 +221,23 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Whether the terms still have to be accepted. The version and the date are kept.
-  bool mustAgree(String version) => ready && settings.agreed != version;
-  void agree(String version) {
+  /// Someone else who signs in on this device is asked for themselves.
+  bool mustAgree(String version, String who) =>
+      ready && (settings.agreed != version || (settings.agreedBy.isNotEmpty && who.isNotEmpty && settings.agreedBy != who));
+  void agree(String version, String who) {
     settings
       ..agreed = version
+      ..agreedBy = who
+      ..agreedKept = false
       ..agreedAt = _clock().toIso8601String();
+    changed(now: true);
+  }
+
+  /// True while the server still has to hear that this account agreed.
+  bool mustTell(String version, String who) =>
+      ready && who.isNotEmpty && settings.agreed == version && settings.agreedBy == who && !settings.agreedKept;
+  void agreementKept() {
+    settings.agreedKept = true;
     changed(now: true);
   }
 
@@ -248,7 +264,7 @@ class Workspace extends ChangeNotifier {
     var clean = key.trim();
     if (clean.isEmpty || clean.contains(RegExp(r'\s'))) throw const AiProblem('bad_key');
     if (ai == 'ollama') clean = '${ownComputer(clean)}';
-    final found = await keyedAi(ai, clean, _makeClient).models();
+    final found = await soundly(() => keyedAi(ai, clean, _makeClient).models());
     if (found.isEmpty) throw const AiProblem('failed');
     keyModels[ai] = found;
     if (!found.contains(settings.models[ai])) settings.models.remove(ai);
@@ -639,13 +655,13 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Asks one AI and returns its words and sources.
-  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText}) async {
+  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText, bool patient = true}) async {
     final own = hasKey(ai);
     final model = own ? modelOf(ai) : '';
     final words = StringBuffer();
     final sources = <String, Source>{};
     try {
-      await for (final part in _connect(ai).send(make(model))) {
+      await for (final part in keepTrying(() => _connect(ai).send(make(model)), within: patient ? recovery : Duration.zero, stopped: () => _stopped)) {
         if (_stopped) break;
         words.write(part.text);
         for (final s in part.sources) {
@@ -825,7 +841,7 @@ class Workspace extends ChangeNotifier {
     thinking = ai;
     notifyListeners();
     try {
-      final (bytes, mime) = await (_connect(ai) as Draws).draw(words);
+      final (bytes, mime) = await soundly(() => (_connect(ai) as Draws).draw(words));
       final short = words.replaceAll(RegExp(r'\s+'), ' ').trim();
       message.files.add(Attachment(
           name: '${short.length > 40 ? short.substring(0, 40).trim() : short}.${mime == 'image/jpeg' ? 'jpg' : mime.split('/').last}', mime: mime, bytes: bytes, made: true));
@@ -864,7 +880,7 @@ class Workspace extends ChangeNotifier {
       // A free key can be out of requests for a minute, so the next AI in the chat does the check.
       for (final ai in checkers) {
         try {
-          final reply = (await _ask(ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000))).text;
+          final reply = (await _ask(ai, (m) => AiRequest(ask: Ask.safety, system: safetyPrompt, text: text, model: m, maxTokens: 2000), patient: ai == checkers.last)).text;
           return SafetyResult.parse(reply);
         } on AiProblem catch (e) {
           if (e.name == 'declined' || _stopped) rethrow;

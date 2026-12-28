@@ -59,6 +59,9 @@ abstract class Api {
   Future<void> sendCode(String deviceId, String email, String language, {Birth? birth, String? notice});
   Future<SignInResult> verify(String email, String code, String deviceName);
   Future<Account> me(String token);
+
+  /// Keeps on the server that this account agreed to this version of the terms.
+  Future<void> agree(String token, String version);
   Future<List<SignedInDevice>> devices(String token);
   Future<void> signOut(String token, {bool everywhere = false});
 
@@ -138,6 +141,9 @@ class HttpApi extends Api {
       usage: (data['usage'] as Map?)?.cast<String, dynamic>(),
     );
   }
+
+  @override
+  Future<void> agree(String token, String version) => _call('POST', '/v1/agree', body: {'version': version}, token: token);
 
   @override
   Future<List<SignedInDevice>> devices(String token) async {
@@ -245,6 +251,11 @@ class PracticeApi extends Api {
     await _load();
     return Account(_who(), paid: false);
   }
+
+  /// What the practice server was told, by account.
+  final agreed = <String, String>{};
+  @override
+  Future<void> agree(String token, String version) async => agreed[_who()] = version;
 
   @override
   Future<List<SignedInDevice>> devices(String token) async {

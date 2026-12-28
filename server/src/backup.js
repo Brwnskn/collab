@@ -5,7 +5,7 @@ import { sha256 } from './crypto.js';
 const KEEP_SECONDS = 14 * 86_400;
 const ROWS = 1000;
 export const backedUp = {
-  accounts: 'id', subscriptions: 'rowid', reports: 'id', alerts: 'id', owner_log: 'id',
+  accounts: 'id', agreements: 'rowid', subscriptions: 'rowid', reports: 'id', alerts: 'id', owner_log: 'id',
 };
 const bytes = (hex) => Uint8Array.from(hex.match(/../g), (b) => parseInt(b, 16));
 const keyFrom = (hex) => crypto.subtle.importKey('raw', bytes(hex), 'AES-GCM', false, ['encrypt', 'decrypt']);
@@ -68,7 +68,7 @@ export async function readBackup({ box, secret, day }) {
   const gone = new Set();
   for (const { id } of tables.accounts ?? []) if (await box.get(`gone/${await sha256(id)}`)) gone.add(id);
   tables.accounts = (tables.accounts ?? []).filter((r) => !gone.has(r.id));
-  for (const table of ['subscriptions', 'reports', 'alerts']) {
+  for (const table of ['agreements', 'subscriptions', 'reports', 'alerts']) {
     tables[table] = (tables[table] ?? []).filter((r) => !gone.has(r.account_id));
   }
   return tables;

@@ -21,8 +21,11 @@ Future<void> showPrivacy(BuildContext context) => showPanel(context, T.of(contex
 
 /// Shown before the app can be used, and again when the terms change. Nothing is ticked in advance.
 class AgreementPage extends StatefulWidget {
-  const AgreementPage({super.key, required this.w, required this.logo, required this.onDecline});
+  const AgreementPage({super.key, required this.w, required this.who, required this.logo, required this.onDecline});
   final Workspace w;
+
+  /// The email of the account that agrees.
+  final String who;
   final Widget logo;
   final VoidCallback onDecline;
   @override
@@ -55,7 +58,7 @@ class _AgreementPageState extends State<AgreementPage> {
                   onChanged: (v) => setState(() => _yes = v!),
                   title: Text(t.agreeWords),
                 ),
-                FilledButton(key: const Key('agreeTerms'), onPressed: _yes ? () => widget.w.agree(agreementVersion) : null, child: Text(t.agreeButton)),
+                FilledButton(key: const Key('agreeTerms'), onPressed: _yes ? () => widget.w.agree(agreementVersion, widget.who) : null, child: Text(t.agreeButton)),
                 TextButton(key: const Key('declineTerms'), onPressed: widget.onDecline, child: Text(t.declineButton)),
               ]),
             ),

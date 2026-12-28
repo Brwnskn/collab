@@ -118,6 +118,16 @@ class Session extends ChangeNotifier {
     _go(Step.account);
   }
 
+  /// Tells the server which terms were accepted. Returns false when it could not be reached, so it is tried again later.
+  Future<bool> keepAgreement(String version) async {
+    try {
+      await api.agree(_token!, version);
+      return true;
+    } on ApiError catch (_) {
+      return false;
+    }
+  }
+
   void createAccount() => _go(Step.age);
 
   void useExistingAccount() {

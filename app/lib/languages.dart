@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:intl/intl.dart';
 
+import 'builtin_words.dart';
 import 'l10n/app_localizations.dart';
 
 /// Every language the menus come in, each by its own name.
@@ -15,14 +16,16 @@ const appLanguages = {
   'zh': '简体中文', 'zh_Hant': '繁體中文',
 };
 
-/// Flutter's own buttons do not come in every language, such as Maltese. Those few words stay in English.
+/// Flutter's own buttons do not come in every language. Where they don't, the app has its own words for them.
+/// Anything still missing after that stays in English.
 class _InEnglish<T> extends LocalizationsDelegate<T> {
-  const _InEnglish(this.real);
+  const _InEnglish(this.real, [this.own = const {}]);
   final LocalizationsDelegate<T> real;
+  final Map<String, T> own;
   @override
   bool isSupported(Locale locale) => !real.isSupported(locale);
   @override
-  Future<T> load(Locale locale) => real.load(const Locale('en'));
+  Future<T> load(Locale locale) async => own[locale.languageCode] ?? await real.load(const Locale('en'));
   @override
   bool shouldReload(_InEnglish<T> old) => false;
 }
@@ -33,8 +36,8 @@ final appLocales = [const Locale('en'), ...AppLocalizations.supportedLocales.whe
 const languageDelegates = <LocalizationsDelegate<dynamic>>[
   ...AppLocalizations.localizationsDelegates,
   FlutterQuillLocalizations.delegate,
-  _InEnglish<MaterialLocalizations>(GlobalMaterialLocalizations.delegate),
-  _InEnglish<CupertinoLocalizations>(GlobalCupertinoLocalizations.delegate),
+  _InEnglish<MaterialLocalizations>(GlobalMaterialLocalizations.delegate, {'mt': MalteseMaterial(), 'ga': IrishMaterial()}),
+  _InEnglish<CupertinoLocalizations>(GlobalCupertinoLocalizations.delegate, {'mt': MalteseCupertino(), 'ga': IrishCupertino()}),
   _InEnglish<WidgetsLocalizations>(GlobalWidgetsLocalizations.delegate),
   _InEnglish<FlutterQuillLocalizations>(FlutterQuillLocalizations.delegate),
 ];

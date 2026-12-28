@@ -144,6 +144,8 @@ void main() {
           await tap(tester, find.byKey(const Key('agreeBox')));
           await tap(tester, find.byKey(const Key('agreeTerms')));
           expect(world.w.settings.agreedAt, startsWith('2026-12-25'));
+          expect((world.session.api as PracticeApi).agreed, {'carl@example.com': agreementVersion}, reason: 'the server keeps it too');
+          expect(world.w.settings.agreedKept, isTrue);
         }
         expect(find.text('What should they work on?'), findsOneWidget);
       }
@@ -913,7 +915,8 @@ void main() {
 
   group('setup', () {
     /// Stands in for Google, Groq and Mistral. Each answers in its own real format.
-    ClientMaker companies({List<Map<String, dynamic>>? sent, int? groqStatus}) => () => MockClient.streaming((r, b) async {
+    /// With [trouble], Groq answers a chat with that instead, until it returns null.
+    ClientMaker companies({List<Map<String, dynamic>>? sent, int? groqStatus, http.StreamedResponse? Function()? trouble}) => () => MockClient.streaming((r, b) async {
           final body = await b.bytesToString();
           if (r.method == 'GET') {
             return http.StreamedResponse(Stream.value(utf8.encode(r.url.host.contains('google')
@@ -923,6 +926,9 @@ void main() {
                     : '{"data":[{"id":"mistral-embed"},{"id":"mistral-large-latest"},{"id":"mistral-small-latest"},{"id":"mistral-small-latest"}]}')), 200);
           }
           if (r.url.host.contains('groq') && groqStatus != null) return http.StreamedResponse(Stream.value(utf8.encode('{}')), groqStatus);
+          if (r.url.host.contains('groq') && !body.contains('You check a chat for safety')) {
+            if (trouble?.call() case final t?) return t;
+          }
           final j = (jsonDecode(body) as Map).cast<String, dynamic>();
           sent?.add({'host': r.url.host, 'path': r.url.path, 'key': r.headers['authorization'], ...j});
           final text = body.contains('You check a chat for safety') ? '{"level":"green","category":"none"}' : 'Real words from ${r.url.host}';
@@ -978,6 +984,120 @@ void main() {
       await w.addKey('mistral-small', 'b');
       w.seatKeyed();
       expect(await w.send('Hello'), isTrue);
+    });
+
+    /// One AI on a Groq key, that keeps trying for [recovery] in all.
+    Future<Workspace> oneAi(http.StreamedResponse? Function() trouble, {Duration recovery = const Duration(milliseconds: 900)}) async {
+      final w = Workspace(Vault(null, MemoryStore()),
+          practice: true, needsKeys: true, recovery: recovery, clock: () => DateTime(2026, 12, 26, 12), makeClient: companies(trouble: trouble));
+      await w.open();
+      addTearDown(w.dispose);
+      await w.addKey('gpt-oss', 'a');
+      w.seatKeyed();
+      w.settings
+        ..rounds = 1
+        ..watchdog = false;
+      return w;
+    }
+
+    http.StreamedResponse refusal(int status, {String body = '{}', Map<String, String> headers = const {}}) =>
+        http.StreamedResponse(Stream.value(utf8.encode(body)), status, headers: headers);
+
+    test('a busy AI is asked again by itself, and then answers', () async {
+      for (final status in [429, 500, 503]) {
+        var tries = 0;
+        final w = await oneAi(() => ++tries < 3 ? refusal(status) : null);
+        await w.send('Hello');
+        final said = w.current!.messages.lastWhere((m) => m.who == 'gpt-oss');
+        expect(said.problem, isNull, reason: '$status');
+        expect(said.text, startsWith('Real words'), reason: '$status');
+        expect(tries, 3, reason: '$status');
+      }
+    });
+
+    test('it stops trying when the time is up, and says so', () async {
+      var tries = 0;
+      final w = await oneAi(() {
+        tries++;
+        return refusal(503);
+      }, recovery: const Duration(milliseconds: 300));
+      await w.send('Hello');
+      expect(w.current!.messages.last.problem, 'failed');
+      expect(w.current!.messages.first.text, 'Hello', reason: 'nothing of the chat is lost');
+      expect(tries, greaterThan(1));
+      expect(w.busy, isFalse);
+    });
+
+    test('a wrong key, an empty account and a used-up day are not asked again', () async {
+      for (final (answer, problem) in [
+        (() => refusal(401), 'bad_key'),
+        (() => refusal(402), 'no_credit'),
+        (() => refusal(429, body: '{"quotaId":"GenerateRequestsPerDayPerProject"}'), 'limit'),
+        (() => refusal(429, headers: const {'retry-after': '3600'}), 'limit'),
+      ]) {
+        var tries = 0;
+        final w = await oneAi(() {
+          tries++;
+          return answer();
+        });
+        await w.send('Hello');
+        expect(w.current!.messages.last.problem, problem);
+        expect(tries, 1, reason: problem);
+      }
+    });
+
+    test('Stop ends the waiting at once', () async {
+      final w = await oneAi(() => refusal(503), recovery: const Duration(seconds: 60));
+      final sending = w.send('Hello');
+      await Future<void>.delayed(const Duration(milliseconds: 300));
+      w.stop();
+      await sending.timeout(const Duration(seconds: 2));
+      expect(w.busy, isFalse);
+    });
+
+    test('a damaged answer is a message to the user, never a crash', () async {
+      http.StreamedResponse raw(List<int> bytes) => http.StreamedResponse(Stream.value(bytes), 200);
+      for (final (what, bytes) in [
+        ('broken JSON', utf8.encode('data: {"choices":[{"delta":\n\n')),
+        ('the wrong shape', utf8.encode('data: {"choices":[42]}\n\n')),
+        ('a list where a map belongs', utf8.encode('data: {"choices":{"delta":"x"}}\n\n')),
+        ('letters that are not letters', [...utf8.encode('data: '), 0xff, 0xfe, 0xfd, 10, 10]),
+        ('nothing at all', <int>[]),
+        ('a web page', utf8.encode('<html>Sorry</html>')),
+      ]) {
+        var tries = 0;
+        final w = await oneAi(() {
+          tries++;
+          return raw(bytes);
+        });
+        await w.send('Hello');
+        final last = w.current!.messages.last;
+        expect(last.who, 'gpt-oss', reason: what);
+        expect(last.problem, 'failed', reason: what);
+        expect(tries, 1, reason: what);
+        expect(w.busy, isFalse, reason: what);
+      }
+    });
+
+    test('words that already arrived are never asked for twice', () async {
+      var tries = 0;
+      final w = await oneAi(() {
+        tries++;
+        return http.StreamedResponse(
+            Stream.fromIterable([utf8.encode('data: {"choices":[{"delta":{"content":"Half an ans"}}]}\n\n'), utf8.encode('data: {oops\n\n')]), 200);
+      });
+      await w.send('Hello');
+      expect(w.current!.messages.last.problem, 'failed');
+      expect(tries, 1);
+    });
+
+    test('a damaged list of models does not break the key page', () async {
+      for (final body in ['<html>', '{"data":7}', '[]']) {
+        final w = Workspace(Vault(null, MemoryStore()), needsKeys: true, makeClient: () => MockClient((_) async => http.Response(body, 200)));
+        await w.open();
+        addTearDown(w.dispose);
+        await expectLater(w.addKey('gpt-oss', 'a'), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'failed')), reason: body);
+      }
     });
 
     test('Europe is not offered Google\'s free key', () async {
@@ -1787,6 +1907,41 @@ void main() {
       await w.send('test crisis', way: 'picture');
       expect(c.crisis, isTrue);
       expect(asked.where((m) => m.contains('image')), isEmpty);
+    });
+
+    testWidgets('Copy and Paste come in every language', (tester) async {
+      for (final code in appLanguages.keys) {
+        final seen = <String>[];
+        await tester.pumpWidget(MaterialApp(
+          key: ValueKey(code),
+          locale: localeFor(code),
+          supportedLocales: appLocales,
+          localizationsDelegates: languageDelegates,
+          home: Builder(builder: (context) {
+            final m = MaterialLocalizations.of(context);
+            seen.addAll([m.copyButtonLabel, m.pasteButtonLabel, m.selectAllButtonLabel]);
+            return const SizedBox();
+          }),
+        ));
+        await tester.pumpAndSettle();
+        expect(seen, isNotEmpty, reason: code);
+        if (code != 'en') {
+          expect(seen, isNot(contains('Copy')), reason: code);
+          expect(seen, isNot(contains('Paste')), reason: code);
+          expect(seen, isNot(contains('Select all')), reason: code);
+        }
+      }
+    });
+
+    test('someone else on the same device is asked for the terms too', () async {
+      final w = await workspace();
+      w.agree(agreementVersion, 'a@example.com');
+      expect(w.mustAgree(agreementVersion, 'a@example.com'), isFalse);
+      expect(w.mustTell(agreementVersion, 'a@example.com'), isTrue);
+      expect(w.mustAgree(agreementVersion, 'b@example.com'), isTrue);
+      expect(w.mustTell(agreementVersion, 'b@example.com'), isFalse);
+      w.agreementKept();
+      expect(w.mustTell(agreementVersion, 'a@example.com'), isFalse);
     });
 
     testWidgets('the legal notice shows who runs the app and the address', (tester) async {

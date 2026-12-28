@@ -98,8 +98,58 @@ class AiPart {
 
 /// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, stopped, failed
 class AiProblem implements Exception {
-  const AiProblem(this.name);
+  const AiProblem(this.name, {this.wait, bool? passing}) : _passing = passing;
   final String name;
+
+  /// How long the company asks us to wait, when it says so.
+  final Duration? wait;
+  final bool? _passing;
+
+  /// True when the same question may well work in a moment. A wrong key or an empty account never is.
+  bool get passing => _passing ?? (name == 'offline' || name == 'limit');
+}
+
+/// Runs a job that reads a company's answer. An answer in the wrong shape becomes a problem the user is told about.
+Future<T> soundly<T>(Future<T> Function() job) async {
+  try {
+    return await job();
+  } on FormatException {
+    throw const AiProblem('failed');
+  } on TypeError {
+    throw const AiProblem('failed');
+  }
+}
+
+/// Sends a question again when the AI is busy or the connection fails, until [within] has passed in all.
+/// Once words have arrived nothing is sent again, so the user never pays twice or reads the same thing twice.
+Stream<AiPart> keepTrying(Stream<AiPart> Function() send, {required Duration within, required bool Function() stopped, bool limits = true}) async* {
+  final since = Stopwatch()..start();
+  // With 60 seconds: 2, 4, 8, and then every 12 seconds.
+  var pause = within ~/ 30;
+  while (true) {
+    var heard = false;
+    var rest = pause;
+    try {
+      await for (final part in send()) {
+        if (part.text.isNotEmpty) heard = true;
+        yield part;
+      }
+      return;
+    } on AiProblem catch (e) {
+      rest = e.wait != null && e.wait! > pause ? e.wait! : pause;
+      if (heard || !e.passing || (e.name == 'limit' && !limits) || stopped() || since.elapsed + rest >= within) rethrow;
+    }
+    // Short steps, so Stop works at once.
+    final until = since.elapsed + rest;
+    while (since.elapsed < until) {
+      if (stopped()) return;
+      final left = until - since.elapsed;
+      await Future<void>.delayed(left < const Duration(milliseconds: 250) ? left : const Duration(milliseconds: 250));
+    }
+    if (stopped()) return;
+    pause *= 2;
+    if (pause > within ~/ 5) pause = within ~/ 5;
+  }
 }
 
 abstract class Ai {
@@ -137,7 +187,9 @@ abstract class KeyedAi extends Ai {
       } catch (_) {
         throw const AiProblem('offline');
       }
-      if (response.statusCode != 200) throw problemFor(response.statusCode, await response.stream.bytesToString());
+      if (response.statusCode != 200) {
+        throw problemFor(response.statusCode, await response.stream.bytesToString(), retryAfter: response.headers['retry-after']);
+      }
       final lines = response.stream
           .timeout(patience + const Duration(seconds: 30))
           .transform(utf8.decoder)
@@ -152,6 +204,11 @@ abstract class KeyedAi extends Ai {
         }
       } on AiProblem {
         rethrow;
+      } on FormatException {
+        // The answer came, but it is damaged. That is not the connection's fault.
+        throw const AiProblem('failed');
+      } on TypeError {
+        throw const AiProblem('failed');
       } catch (_) {
         throw const AiProblem('offline');
       }
@@ -160,16 +217,23 @@ abstract class KeyedAi extends Ai {
     }
   }
 
-  static AiProblem problemFor(int status, String body) {
+  static AiProblem problemFor(int status, String body, {String? retryAfter}) {
     final lower = body.toLowerCase();
     if (lower.contains('api key not valid') || lower.contains('api_key_invalid')) return const AiProblem('bad_key');
     if (status == 401 || status == 403) return const AiProblem('bad_key');
     if (status == 402 || lower.contains('insufficient_quota') || lower.contains('credit balance')) {
       return const AiProblem('no_credit');
     }
-    if (status == 429 || status == 529) return const AiProblem('limit');
+    if (status == 429 || status == 529) {
+      final seconds = double.tryParse(retryAfter ?? '');
+      // A limit for the whole day will not pass while the user waits.
+      return AiProblem('limit',
+          wait: seconds == null || !seconds.isFinite || seconds < 0 ? null : Duration(milliseconds: (seconds * 1000).ceil()),
+          passing: !lower.contains('perday') && !lower.contains('per day'));
+    }
     if (status == 413) return const AiProblem('cannot_read');
-    return const AiProblem('failed');
+    // The company's own computers are in trouble for a moment.
+    return AiProblem('failed', passing: const {500, 502, 503, 504}.contains(status));
   }
 
   /// Checks the key and returns the models it can use, or throws AiProblem.

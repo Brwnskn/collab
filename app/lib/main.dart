@@ -35,6 +35,7 @@ Future<void> main() async {
     Vault(File('${folder.path}${Platform.pathSeparator}workspace.collabrater'), store),
     practice: _practice,
     needsKeys: _needsKeys,
+    recovery: const Duration(seconds: 60),
     onUnderage: session.blockForAge,
   );
   if (!_practice) {

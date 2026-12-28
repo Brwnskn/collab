@@ -217,6 +217,17 @@ export function createApp({
     return session;
   }
 
+  // The user tapped Agree. The first time counts, so a repeated message changes nothing.
+  async function agree(request) {
+    const me = await signedIn(request);
+    const { version } = await readBody(request);
+    if (typeof version !== 'string' || !/^[\w.-]{1,40}$/.test(version)) throw new Refusal(400, 'bad_request');
+    await limit(`agree:${me.account_id}`, 20, DAY);
+    await all('INSERT INTO agreements (account_id, version, agreed_at) VALUES (?, ?, ?) ON CONFLICT (account_id, version) DO NOTHING',
+      me.account_id, version, clock());
+    return { kept: true };
+  }
+
   // --- Billing ---
 
   async function saveSubscription(source, accountId, sub) {
@@ -320,6 +331,7 @@ export function createApp({
       db.prepare('DELETE FROM sessions WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM codes WHERE email = ?').bind(me.email),
       db.prepare('DELETE FROM subscriptions WHERE account_id = ?').bind(me.account_id),
+      db.prepare('DELETE FROM agreements WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM usage WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM turns WHERE account_id = ?').bind(me.account_id),
       db.prepare('DELETE FROM reports WHERE account_id = ?1 OR reporter_id = ?1').bind(me.account_id),
@@ -644,6 +656,7 @@ export function createApp({
     'POST /v1/age': age,
     'POST /v1/code': requestCode,
     'POST /v1/verify': verifyCode,
+    'POST /v1/agree': agree,
     'GET /v1/me': async (request) => {
       const me = await signedIn(request);
       const country = place(request).country ?? 'US';

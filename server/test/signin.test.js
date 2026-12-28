@@ -207,3 +207,20 @@ test('bad input gets a clean refusal, and an email failure leaks nothing', async
   assert.equal((await w.call('GET', '/nope')).status, 404);
   assert.throws(() => loadConfig({}));
 });
+
+test('the server keeps which terms were accepted and when, and forgets it with the account', async () => {
+  const w = setup();
+  const { token } = await w.join('carl@example.com');
+  const rows = () => w.db.raw.prepare('SELECT version, agreed_at FROM agreements ORDER BY agreed_at').all().map((r) => ({ ...r }));
+  assert.equal((await w.call('POST', '/v1/agree', { version: 'v1' })).error, 'signed_out');
+  assert.equal((await w.call('POST', '/v1/agree', { version: '<b>' }, token)).error, 'bad_request');
+  assert.equal((await w.call('POST', '/v1/agree', {}, token)).error, 'bad_request');
+  const first = w.now;
+  assert.equal((await w.call('POST', '/v1/agree', { version: 'v1' }, token)).kept, true);
+  w.now += 60_000;
+  assert.equal((await w.call('POST', '/v1/agree', { version: 'v1' }, token)).kept, true);
+  assert.equal((await w.call('POST', '/v1/agree', { version: 'v2' }, token)).kept, true);
+  assert.deepEqual(rows(), [{ version: 'v1', agreed_at: first }, { version: 'v2', agreed_at: first + 60_000 }]);
+  await w.call('DELETE', '/v1/account', null, token);
+  assert.deepEqual(rows(), []);
+});

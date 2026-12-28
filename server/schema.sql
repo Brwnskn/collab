@@ -12,6 +12,14 @@ CREATE TABLE IF NOT EXISTS accounts (
 );
 CREATE INDEX IF NOT EXISTS accounts_waiting ON accounts (status, created_at);
 
+-- Which version of the terms each account agreed to, and when. The time is the server's own.
+CREATE TABLE IF NOT EXISTS agreements (
+  account_id TEXT NOT NULL,
+  version TEXT NOT NULL,
+  agreed_at INTEGER NOT NULL,
+  PRIMARY KEY (account_id, version)
+);
+
 CREATE TABLE IF NOT EXISTS sessions (
   id TEXT PRIMARY KEY,
   token_hash TEXT NOT NULL UNIQUE,
