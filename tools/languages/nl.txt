@@ -338,12 +338,43 @@
 338|De hulp is voorlopig alleen in het Engels.
 339|Tip: {words}
 340|AI’s
-1001|Je CollabRater-code
-1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
-1003|Inloggen bij CollabRater
-1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
-1005|Je CollabRater-account is klaar
-1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
+341|Testversie. De antwoorden van je AI’s zijn echt. Er worden geen e-mails verstuurd en CollabRater neemt geen betaling aan.
+342|Stap {n} van {all}
+343|Eerst heb je een AI-sleutel nodig
+344|CollabRater werkt niet zonder sleutel. Elke AI hier werkt met je eigen sleutel, die je krijgt van het bedrijf dat de AI aanbiedt.
+345|Een sleutel is een lang wachtwoord dat CollabRater met een AI verbindt. Je maakt hem één keer op de website van het bedrijf, kopieert hem en plakt hem hier. Sommige bedrijven geven hem gratis. Andere rekenen wat je gebruikt.
+346|Je sleutels zijn van jou. CollabRater geeft geen sleutels uit en is niet verantwoordelijk voor de sleutels, het gebruik of de kosten ervan. Volg de regels van het bedrijf dat je de sleutel gaf en deel hem nooit.
+347|Maak het je eigen
+348|Waar woon je?
+349|Dit bepaalt welke gratis sleutels je kunt gebruiken.
+350|Verenigde Staten
+351|Europa, ook het Verenigd Koninkrijk en Zwitserland
+352|Zuidoost-Azië
+353|Ergens anders
+354|Haal je sleutels op
+355|Je hebt er minstens één nodig. Met twee of drie kunnen je AI’s samenwerken. Tik op Sleutel ophalen en volg de stappen.
+356|AI’s met een gratis sleutel
+357|AI’s waarvan het bedrijf kosten rekent
+358|Verbonden
+359|Sleutel ophalen
+360|Gratis, zonder kaart. Google kan wat je typt gebruiken om zijn producten te verbeteren, en mensen daar kunnen het lezen. Typ niets wat privé is.
+361|Gratis, zonder kaart. Deze AI is gemaakt door OpenAI. Een bedrijf dat Groq heet, biedt hem aan en geeft je de sleutel.
+362|Gratis, zonder kaart, maar Mistral vraagt je telefoonnummer. Het kan wat je typt gebruiken om zijn AI’s te verbeteren, tenzij je dat uitzet in je Mistral-account.
+363|Gratis, met een Google-aanmelding. Goed in de talen van Zuidoost-Azië.
+364|{company} rekent wat je gebruikt. Een abonnement bevat geen sleutel.
+365|1. Tik op de knop hieronder. De sleutelpagina van {company} gaat open.\n2. Meld je daar aan of maak een gratis account.\n3. Maak een nieuwe API-sleutel. Wordt er een naam gevraagd, typ dan CollabRater.\n4. Kopieer de sleutel meteen, want misschien zie je hem maar één keer.\n5. Kom hier terug, plak hem en tik op Testen en opslaan.
+366|1. Tik op de knop hieronder. De sleutelpagina van {company} gaat open.\n2. Meld je daar aan of maak een account.\n3. Voeg een kaart of tegoed toe onder Billing. Zonder dat antwoordt de AI niet.\n4. Maak een nieuwe API-sleutel. Wordt er een naam gevraagd, typ dan CollabRater.\n5. Kopieer de sleutel meteen, want misschien zie je hem maar één keer.\n6. Kom hier terug, plak hem en tik op Testen en opslaan.
+367|Verbind minstens één AI om verder te gaan.
+368|Stel je team samen
+369|De hoofd-AI antwoordt namens de groep. Geef elke AI een taak als je wilt.
+370|Probeer het
+371|Stuur een echte vraag en kijk hoe je AI’s antwoorden.
+372|Wat zijn drie goedkope manieren om mijn eerste klanten te vinden?
+373|Het werkt. Je bent klaar.
+374|Er heeft nog geen AI geantwoord. Lees het bericht hierboven, ga terug en controleer je sleutel, of probeer het over een minuut opnieuw.
+375|Begin met CollabRater
+376|Je AI’s hebben voorlopig de limiet van hun bedrijf bereikt. Wacht een minuut en probeer het opnieuw, of voeg een sleutel toe voor een andere AI.
+377|Je sleutel werkte niet, dus er is niets verstuurd. Controleer hem onder Sleutels.
 378|Je hebt elke week 10 gratis uren. Gebruik ze in één keer, of ongeveer 1 uur en 26 minuten per dag. Als ze op zijn, stopt de chat tot maandag, tenzij je het betaalde abonnement hebt.
 379|Kleur
 380|Meer
@@ -358,3 +389,191 @@
 389|Dit zijn modellen waar ontwikkelaars mee bouwen, geen kant-en-klare chatbots.
 390|Nog niet in CollabRater
 391|Er is meer ruimte als je je telefoon rechtop houdt.
+392|Toevoegen
+393|Instructies
+394|Privé
+395|Privé sluiten
+396|Vertel deze AI wat zijn taak is in deze chat. Heeft hij bots, dan volgt hij dit ook bij het controleren van hun werk.
+397|Bots
+398|Nog geen bots. Tik op Toevoegen om er een te maken.
+399|Bot toevoegen
+400|Naam
+401|De taak
+402|Welke AI hem laat werken
+403|Hoeveel zoals deze
+404|Het goedkope model
+405|Het werk dat een bot af heeft, blijft waar het is.
+406|Bots werken met je eigen sleutels. Jij kiest de AI-bedrijven en betaalt ze rechtstreeks, volgens hun prijzen en regels. CollabRater verkoopt geen AI, bepaalt die prijzen niet en houdt die kosten niet bij en betaalt ze niet. Meer bots betekent meer gebruik. Stel bij elk AI-bedrijf een bestedingslimiet in voordat je een team start.
+407|Je {ai}-sleutel werkt. Je kunt bots toevoegen, en dat bedrijf rekent wat ze doen.
+408|Je gratis {ai}-sleutel werkt. Je kunt bots toevoegen. Ze delen de gratis limiet, dus misschien moeten ze wachten.
+409|Je computer antwoordt. Je kunt bots toevoegen. Ze werken om de beurt, dus ze zijn langzamer.
+410|{ai} heeft geen werkende sleutel en kan dus geen bots hebben. Voeg eerst een werkende sleutel toe.
+411|Bestedingslimiet instellen bij {company}
+412|Werkt met je {company}-sleutel
+413|Werkt met je gratis {ai}-sleutel
+414|Werkt op je eigen computer
+415|Taak geven
+416|wacht
+417|bezig
+418|klaar
+419|gestopt
+420|mislukt
+421|nog geen taak
+422|Teamtaak
+423|De taken van het team
+424|Wat gaan we maken?
+425|Wat wil je bereiken?
+426|Zo wordt het werk verdeeld. Er begint niets voordat je ja zegt.
+427|De taak van het team is geannuleerd. Wat al geschreven was, blijft.
+428|Het team is gestopt. Je kunt doorgaan of annuleren.
+429|De verdeler verdeelt het werk
+430|Het team is bezig
+431|De managers voegen het werk samen
+432|Het werk wordt gecontroleerd op onjuiste informatie
+433|Je kunt blijven praten. De vierkante knop stopt het hele team.
+434|Team starten
+435|Doorgaan
+436|Klaar wanneer
+437|Verdeler, die teamtaken uitdeelt
+438|Een gratis AI is hiervoor genoeg. Automatisch kiest er een als je een sleutel hebt.
+439|Hoe vaak een manager werk mag terugsturen
+440|Filter
+441|Er is niets onjuists gevonden. Er kan toch een fout in zitten, dus controleer wat belangrijk is.
+442|Slechts één AI kon hieraan werken, dus geen andere AI heeft gezocht naar onjuiste informatie.
+443|“{title}” is klaar. Je vindt het onder Voltooid werk.
+444|Openen
+445|Voltooid werk
+446|Er is nog niets klaar. Hier verschijnt wat een team afmaakt en de antwoorden die je in de editor opent.
+447|Downloaden
+448|Opslaan als tekst
+449|Bronnen
+450|Nog geen bestanden. Voeg er een toe met de plusknop.
+451|Wat de AI’s onthouden
+452|Aan mijn bericht toevoegen
+453|Kopie opslaan
+454|Dit venster sluit zo. Je werk blijft bewaard.
+455|Openhouden
+456|Vensterbeheer
+457|Vensters die vanzelf opengaan sluiten na
+458|Het wordt je eerst gevraagd. Een venster dat je zelf hebt geopend, blijft open tot je het sluit.
+459|{n} seconden
+460|{n} minuten
+461|Vervangen
+462|De nieuwe AI neemt de plaats, de taak en de leiding over. Alles wat de oude schreef, blijft.
+463|Geen andere AI is klaar. Voeg er eerst een sleutel voor toe.
+464|{ai} kreeg het laatste deel van dit gesprek, niet alles.
+465|Privé met {ai}
+466|Hier zijn alleen jij en {ai}. De andere AI’s zien het nooit, tenzij je een bericht deelt.
+467|Delen met de tafel
+468|Dit bericht aan alle AI’s aan tafel tonen?
+469|Gedeeld met de tafel
+470|Hulpmiddelen
+474|Mengpaneel
+475|Audio-editor
+476|Video-editor
+477|In deze versie werkt dit hulpmiddel op Android-telefoons en -tablets.
+478|Open in elk kanaal een geluid, stel het volume en het begin in, en sla alles op als één geluid.
+479|Kanalen
+480|Leeg
+481|Geluid openen
+482|Volume
+483|Links of rechts
+484|Start op
+485|Dempen
+486|Afspelen
+487|Opslaan als WAV
+488|Knip het begin en het einde weg, maak het harder of zachter en laat het in- of uitfaden. Je eigen bestand verandert niet.
+489|Begint op
+490|Eindigt op
+491|Infaden
+492|Uitfaden
+493|Knip het begin en het einde van een video weg en houd of verwijder het geluid. Je eigen bestand verandert niet.
+494|Video openen
+495|Eerste en laatste beeld tonen
+496|Geluid behouden
+497|Opslaan als MP4
+498|Dat is niet gelukt. Het bestand kan beschadigd zijn of van een soort die dit apparaat niet kent.
+499|Camera, foto’s en bestanden
+500|Camera
+501|Foto’s
+502|Antwoorden worden voorgelezen
+503|Antwoorden worden niet voorgelezen
+504|Gebruiksvoorwaarden
+505|Privacyverklaring
+506|Voordat je begint
+507|Lees ze allebei. Het zijn concepten voor deze testversie.
+508|Ik heb de gebruiksvoorwaarden en de privacyverklaring gekregen, en ik ga akkoord met de voorwaarden.
+509|Akkoord en doorgaan
+510|Weigeren
+511|Je bent op {date} akkoord gegaan met versie {version}.
+512|Wij verdienen geld als je koopt
+513|Back-up in mijn cloud
+514|CollabRater vergrendelt het bestand eerst met je wachtwoord. Daarna vraagt je telefoon waar het naartoe moet, en kun je Google Drive, OneDrive of een andere opslag-app kiezen. De voorwaarden en prijzen van dat bedrijf gelden.
+515|Dat adres werkte niet. Gebruik het adres van je computer in je eigen netwerk, zoals 192.168.1.20.
+516|Gratis AI’s op je eigen computer. Installeer daar Ollama, download een AI en laat Ollama antwoorden op je netwerk. De computer heeft ongeveer 16 GB geheugen nodig, en beide apparaten moeten op dezelfde wifi zitten.
+517|1. Installeer Ollama op je computer.\n2. Download in Ollama een AI, zoals gpt-oss:20b.\n3. Sta in de instellingen van Ollama toegang vanaf je netwerk toe.\n4. Typ hieronder het adres van je computer, zoals 192.168.1.20.
+518|Het adres van je computer
+519|AI’s aan tafel
+520|Verdeler
+521|Ik ben 18 jaar of ouder
+522|Registreren met een kaart
+523|CollabRater is voor volwassenen, dus iedereen registreert zich met een kaart. Een betaalbedrijf neemt het nummer aan en bewaart het. Wij zien het nooit. Je betaalt vandaag niets.
+524|Dit is een testversie, dus deze stap is alleen oefening. Typ nergens een echt kaartnummer.
+525|Oefenkaart gebruiken
+526|Je berichten zijn bijna op.
+527|Vandaag geen berichten meer. Morgen beginnen ze opnieuw.
+528|Je tijd is bijna op.
+529|Deze week geen tijd meer. Maandag begint die opnieuw.
+530|Het gesprek loopt via {service}, met je eigen account. CollabRater verzorgt het gesprek niet en ziet het niet.
+531|Nieuw gesprek starten
+532|Uitnodigingslink plakken
+533|Deelnemen aan het gesprek
+534|Dat is geen link van {service}. Kopieer de hele link uit de uitnodiging.
+535|Video
+536|Deze video is groter dan 14 MB. Kies een kortere, of knip hem eerst in de video-editor.
+537|Juridische kennisgeving
+538|CollabRater wordt beheerd door B².
+539|Het adres wordt toegevoegd voordat CollabRater wordt verkocht.
+540|Dit begint een e-mail in je eigen account. Daar controleer en verstuur je hem. CollabRater ziet je inbox nooit.
+541|Aan
+542|Onderwerp
+543|Bericht
+544|E-mail afmaken in:
+545|Mijn e-mailapp
+546|Per e-mail versturen
+547|Dit is te lang om vanzelf in te vullen, dus het is gekopieerd. Plak het in de e-mail.
+548|Er ging geen e-mailapp open. Probeer Gmail of Outlook.
+549|Verbindingen
+550|Dit opent {service} in je eigen account. CollabRater meldt zich daar nooit aan.
+551|{service} openen
+552|Link van een gedeeld bestand plakken
+553|Dit werkt als iedereen met de link het bestand kan openen. De woorden uit het bestand gaan met je volgende bericht naar je AI’s.
+554|Aan mijn bericht toevoegen
+555|Deze link kon niet worden gelezen. Gebruik de link van een bestand van {service} dat iedereen met de link kan openen.
+556|Om je AI’s een bestand te geven, tik je op de plus naast het berichtvak en dan op Bestanden. Op de meeste telefoons staat je cloudopslag daar ook. Download het bestand op een computer eerst.
+557|Bovenaan vastzetten
+558|Losmaken
+559|Naar het nieuwste bericht
+560|Aanpassen en opnieuw vragen
+561|Praten
+562|Gesprek beëindigen
+563|Lettertype
+564|Duidelijk en goed leesbaar
+565|Afbeelding maken
+566|Diepgaand onderzoek
+567|Langer nadenken
+568|Studeren en leren
+569|Schrijfstijl
+570|Formeel
+571|Vriendelijk
+572|Eenvoudige woorden
+573|Typ wat ik zeg
+574|Opgeslagen in {place}
+575|Om een afbeelding te maken heb je je eigen ChatGPT- of Gemini-sleutel nodig. Dat bedrijf rekent kosten per afbeelding.
+576|Het bedrijf achter {ai} wil je account controleren voordat het afbeeldingen maakt. Dat kan op de website waar je je sleutel kreeg.
+1001|Je CollabRater-code
+1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
+1003|Inloggen bij CollabRater
+1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
+1005|Je CollabRater-account is klaar
+1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.

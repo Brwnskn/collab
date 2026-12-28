@@ -226,11 +226,6 @@ class _Shell extends StatelessWidget {
             _main(t.agree, session.acceptNotice),
             _other(t.back, session.back),
           ]),
-        s.Step.card => _Page(t.cardTitle, body: t.cardBody, session: session, children: [
-            if (session.practice) _Quote(t.cardPractice, icon: Icons.science_outlined),
-            _main(session.practice ? t.cardUsePractice : t.next, session.registerCard),
-            _other(t.back, session.back),
-          ]),
         s.Step.email => _EmailPage(session),
         s.Step.code => _CodePage(session),
         s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),

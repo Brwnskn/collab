@@ -355,7 +355,6 @@ class Settings {
     ..languageBlock = j['languageBlock'] ?? false
     ..violence = j['violence'] ?? 'realistic'
     ..answerLanguage = j['answerLanguage'] ?? ''
-    ..autoSwitch = j['autoSwitch'] ?? true
     ..readAloud = j['readAloud'] ?? false
     ..speechSpeed = (j['speechSpeed'] as num?)?.toDouble() ?? 1
     ..voices = ((j['voices'] as Map?) ?? {}).cast<String, String>()
@@ -389,7 +388,6 @@ class Settings {
   bool languageBlock = false;
   String violence = 'realistic';
   String answerLanguage = '';
-  bool autoSwitch = true;
   bool readAloud = false;
   double speechSpeed = 1;
   Map<String, String> voices = {};
@@ -438,7 +436,6 @@ class Settings {
         'languageBlock': languageBlock,
         'violence': violence,
         'answerLanguage': answerLanguage,
-        'autoSwitch': autoSwitch,
         'readAloud': readAloud,
         'speechSpeed': speechSpeed,
         'voices': voices,

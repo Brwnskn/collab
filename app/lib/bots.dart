@@ -394,9 +394,13 @@ Future<void> showReplace(BuildContext context, Workspace w, String old) => showP
       (context) {
         final t = T.of(context);
         final c = w.current!;
-        final others = [for (final a in allAis) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
+        bool free(AiInfo a) => !a.own || a.id == 'ollama' || w.freeKey.any((f) => f.id == a.id);
+        final ready = [for (final a in allAis) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
+        // Free ones come first.
+        final others = [...ready.where(free), ...ready.where((a) => !free(a))];
         return Gap(space: 4, [
           Text(t.replaceNote),
+          Text(t.priceCovers, style: soft(context)),
           if (others.isEmpty) Note(t.replaceNone, icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
           for (final a in others)
             ListTile(
@@ -404,8 +408,9 @@ Future<void> showReplace(BuildContext context, Workspace w, String old) => showP
               contentPadding: EdgeInsets.zero,
               leading: CircleAvatar(radius: 12, backgroundColor: aiColor(a.id, w.settings.colors)),
               title: Text(a.name),
-              subtitle: Text(a.maker),
-              onTap: () {
+              subtitle: Text('${a.maker} · ${free(a) ? t.free : t.paidKeys}'),
+              onTap: () async {
+                if (!await confirm(context, '${aiById(old).name} → ${a.name}\n\n${t.replaceNote}', t.replace) || !context.mounted) return;
                 w.replaceAi(c, old, a.id);
                 Navigator.pop(context);
               },

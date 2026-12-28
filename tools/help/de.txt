@@ -14,10 +14,9 @@ Ein Code funktioniert nur auf einem Handy und endet an einem festen Tag.
 1. Wähle „Konto erstellen“.
 2. Wähle Monat und Jahr deiner Geburt, setze den Haken bei „Ich bin 18 Jahre oder älter“ und tippe auf „Weiter“. Dein Geburtsdatum wird nicht gespeichert.
 3. Lies den Sicherheitshinweis und stimme zu.
-4. Registriere dich mit einer Karte. Ein Zahlungsunternehmen bewahrt die Nummer auf, und du zahlst an diesem Tag nichts. In einer Testversion tippst du auf „Übungskarte verwenden“. Gib dort keine echte Nummer ein.
-5. Gib deine E-Mail-Adresse ein. Wir schicken dir einen sechsstelligen Code.
-6. Gib den Code ein. Er gilt 10 Minuten.
-7. Lies die Nutzungsbedingungen und die Datenschutzerklärung, setze den Haken und tippe auf „Zustimmen und weiter“. Später findest du beide in den Einstellungen unter „Sicherheit“.
+4. Gib deine E-Mail-Adresse ein. Wir schicken dir einen sechsstelligen Code.
+5. Gib den Code ein. Er gilt 10 Minuten.
+6. Lies die Nutzungsbedingungen und die Datenschutzerklärung, setze den Haken und tippe auf „Zustimmen und weiter“. Später findest du beide in den Einstellungen unter „Sicherheit“.
 Du musst dir kein Passwort merken. An vollen Tagen müssen neue Leute vielleicht warten. Wir schreiben dir eine E-Mail, wenn du an der Reihe bist.
 ## Auf einem anderen Gerät anmelden
 Installiere CollabRater dort, wähle „Ich habe schon ein Konto“ und gib dieselbe E-Mail-Adresse ein. Dein Tarif gilt auch dort. Deine Chats und Dokumente kommen nicht mit, denn sie bleiben auf dem Gerät, auf dem du sie erstellt hast. Um sie mitzunehmen, nutze „Sichern“ auf dem alten Gerät und „Wiederherstellen“ auf dem neuen.
@@ -373,7 +372,7 @@ Nein. CollabRater ist der Ort, an dem KIs verschiedener Unternehmen zusammenarbe
 ## Ist es kostenlos?
 Es gibt einen kostenlosen Tarif mit Limits und Anzeigen. Der bezahlte Tarif hebt das Zeitlimit und die tägliche Nachrichtengrenze auf und hat keine Anzeigen.
 ## Brauche ich am Anfang eine Kreditkarte?
-Ja. Jeder registriert sich mit einer Karte, weil CollabRater nur für Erwachsene ist. Der kostenlose Tarif kostet nichts. Ein Zahlungsunternehmen bewahrt die Kartennummer auf, und wir sehen sie nie. In einer Testversion ist dieser Schritt nur eine Übung.
+Nein. Du registrierst dich mit deiner E-Mail-Adresse und bestätigst, dass du mindestens 18 bist. Bezahlen musst du nur, wenn du den kostenpflichtigen Tarif wählst. Für kostenpflichtige Schlüssel verlangen die KI-Unternehmen vielleicht eine eigene Karte.
 ## Warum mehr als eine KI?
 Jede KI kann andere Dinge gut, und eine bemerkt vielleicht, was eine andere übersehen hat. Trotzdem können alle falschliegen. Prüfe, was wichtig ist.
 ## Wofür verlangt CollabRater Geld?

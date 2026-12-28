@@ -14,10 +14,9 @@ Un code marche sur un seul téléphone et s’arrête à une date fixée.
 1. Choisis Créer un compte.
 2. Choisis ton mois et ton année de naissance, coche la case qui dit que tu as 18 ans ou plus, et touche Continuer. Ta date de naissance n’est pas enregistrée.
 3. Lis l’avis de sécurité et accepte-le.
-4. Inscris-toi avec une carte. Une entreprise de paiement garde le numéro, et tu ne paies rien ce jour-là. Dans une copie de test, touche Utiliser une carte d’exercice et n’écris pas de vrai numéro.
-5. Entre ton adresse e-mail. Nous t’envoyons un code à 6 chiffres.
-6. Entre le code. Il fonctionne pendant 10 minutes.
-7. Lis les conditions d’utilisation et la déclaration de confidentialité, coche la case et touche Accepter et continuer. Pour les relire plus tard, ouvre Réglages et cherche Sécurité.
+4. Entre ton adresse e-mail. Nous t’envoyons un code à 6 chiffres.
+5. Entre le code. Il fonctionne pendant 10 minutes.
+6. Lis les conditions d’utilisation et la déclaration de confidentialité, coche la case et touche Accepter et continuer. Pour les relire plus tard, ouvre Réglages et cherche Sécurité.
 Il n’y a pas de mot de passe à retenir. Les jours chargés, les nouveaux attendent parfois leur tour, et nous t’écrivons quand c’est à toi.
 ## Te connecter sur un autre appareil
 Installes-y CollabRater, choisis J’ai déjà un compte et entre la même adresse e-mail. Ton forfait te suit. Tes discussions et documents ne suivent pas, car ils restent sur l’appareil où tu les as créés. Pour les déplacer, utilise Sauvegarder sur l’ancien appareil et Restaurer sur le nouveau.
@@ -374,7 +373,7 @@ Non. CollabRater est le lieu où des IA de différentes entreprises travaillent 
 ## Est-ce gratuit ?
 Il existe un forfait gratuit avec des limites et des publicités. Le forfait payant supprime la limite de temps, le plafond de messages par jour et les publicités.
 ## Faut-il une carte bancaire pour commencer ?
-Oui. Tout le monde s’inscrit avec une carte, car CollabRater est réservé aux adultes. Le forfait gratuit ne coûte rien. Une entreprise de paiement garde le numéro, et nous ne le voyons jamais. Dans une copie de test, cette étape est un simple exercice.
+Non. Tu t’inscris avec ton adresse e-mail et tu confirmes que tu as 18 ans ou plus. Il te faut un moyen de paiement seulement si tu choisis le forfait payant. Pour des clés payantes, les entreprises d’IA peuvent demander leur propre carte.
 ## Pourquoi utiliser plusieurs IA ?
 Chaque IA a ses points forts, et l’une peut remarquer ce qu’une autre a manqué. Elles peuvent quand même toutes se tromper, alors vérifie ce qui compte.
 ## Que facture CollabRater ?

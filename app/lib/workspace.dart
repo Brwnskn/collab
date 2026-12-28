@@ -1019,18 +1019,7 @@ class Workspace extends ChangeNotifier {
       said.add(message);
       onFinished?.call(message);
     } on AiProblem catch (e) {
-      if (e.name == 'limit' && !hasKey(ai) && paid && settings.autoSwitch && into == null) {
-        final other = builtIn.where((a) => a.id != ai && !c.seats.any((s) => s.ai == a.id) && !PracticeAi.usedUp.contains(a.id)).firstOrNull;
-        if (other != null) {
-          // The chat now goes to a different company, so the user is told who took over.
-          c.messages.add(Message(who: 'notice', name: message.name, text: other.name, problem: 'switched'));
-          c.seats.firstWhere((s) => s.ai == ai, orElse: () => c.seats.first);
-          c.seats = [for (final s in c.seats) s.ai == ai ? Seat(other.id, job: s.job) : s];
-          if (c.lead == ai) c.lead = other.id;
-          await _speak(c, other.id, ask, part, quietIfAgree: quietIfAgree);
-          return;
-        }
-      }
+      // Nobody takes over by itself. The chat offers Replace, and the user decides.
       said.add(message..problem = e.name);
     } finally {
       live = null;

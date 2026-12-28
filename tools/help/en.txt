@@ -16,10 +16,9 @@ A code works on one phone only, and it ends on a set day.
 1. Choose Create account.
 2. Choose the month and year you were born, tick the box that says you are 18 or older, and tap Continue. Your birth date is not saved.
 3. Read the safety notice and agree to it.
-4. Register with a card. A payment company keeps the number, and you pay nothing that day. In a test copy, tap Use a practice card and don’t type a real number.
-5. Enter your email. We send you a 6-digit code.
-6. Enter the code. It works for 10 minutes.
-7. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
+4. Enter your email. We send you a 6-digit code.
+5. Enter the code. It works for 10 minutes.
+6. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
 There is no password to remember. On busy days new people may wait their turn, and we email you when it’s yours.
 ! Signing up: An envelope opening to show a 6-digit code, with an arrow to a phone where the code is being typed in.
 ## Sign in on another device
@@ -395,7 +394,7 @@ No. CollabRater is the place where AIs from different companies work together. T
 ## Is it free?
 There is a free plan with limits and ads. The paid plan removes the time limit, the daily message cap and the ads.
 ## Do I need a credit card to start?
-Yes. Everyone registers with a card, because CollabRater is only for adults. The free plan costs nothing. A payment company keeps the card number, and we never see it. A test copy only practices this step.
+No. You sign up with your email and confirm that you are 18 or older. You need a way to pay only if you choose the paid plan. The AI companies may ask for a card of their own for paid keys.
 ## Why use more than one AI?
 Each AI is good at different things, and one may notice what another missed. They can still all be wrong, so check what matters.
 ## What does CollabRater charge for?

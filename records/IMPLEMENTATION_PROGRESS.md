@@ -6,3 +6,8 @@ Languages, all with the same rules. Work through LANGUAGE_COMPLETION.csv until n
 3. Terms and privacy (`tools/terms/XX.txt`).
 Use the button names from `tools/languages/XX.txt`, so Help matches the screen. Then F13, F17, F14.
 Do not start a GitHub build until Carl answers Q03.
+
+## Done in the last session
+App phrases finished in Spanish, Italian, Portuguese and Dutch. Card removed from sign-up (D08). The app asks before replacing an AI (D09).
+The 16 languages with missing app phrases all miss the same ones: numbers 341-377, 392-470 and 474-576 of `make_languages.py --list`.
+New Help and terms must follow the current English files, which no longer mention a card at sign-up.

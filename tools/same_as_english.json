@@ -28,5 +28,43 @@
   "model",
   "normal",
   "videoFile"
+ ],
+ "es": [
+  "chat",
+  "editor",
+  "normal",
+  "color",
+  "bots",
+  "styleFormal"
+ ],
+ "it": [
+  "email",
+  "chat",
+  "editor",
+  "mixer",
+  "volume",
+  "videoFile"
+ ],
+ "pt": [
+  "chat",
+  "editor",
+  "normal",
+  "bots",
+  "volume",
+  "styleFormal"
+ ],
+ "nl": [
+  "code",
+  "chat",
+  "editor",
+  "mild",
+  "model",
+  "stop",
+  "tip",
+  "bots",
+  "filter",
+  "volume",
+  "camera",
+  "videoFile"
  ]
 }

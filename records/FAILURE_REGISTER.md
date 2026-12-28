@@ -17,8 +17,8 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F12 | Language before registration | IMPLEMENTED, NOT TESTED | The app follows the device. A test for all 33 is written but has not run: GitHub is blocked (Q03). |
 | F13 | Damaged AI answers | OPEN | Read in the code: the user is told the AI could not answer. A test that sends damaged answers is still to be written. |
 | F14 | 60-second connection rule | OPEN | Today: 60 seconds to connect, then the error shows. No automatic retry. |
-| F15 | Suggest another AI, free first | OPEN | Waits for Q01. |
-| F16 | Limits and cost notices | IMPLEMENTED | Shown at keys, plans and bots. The notice for a replacement AI waits for Q01. |
+| F15 | Suggest another AI, free first | IMPLEMENTED, NOT TESTED | A failed answer now offers Replace, free AIs first, and asks for a yes. Nothing switches by itself. Test written, not run (Q03). |
+| F16 | Limits and cost notices | IMPLEMENTED, NOT TESTED | Shown at keys, plans, bots, and now when replacing an AI. |
 | F17 | Who accepted which terms, kept on the server | OPEN | Confirmed: kept only on the device. |
 | F18 | Plus menu | TEST PASSED, AUTOMATED | Every tool opened at three sizes. Pictures tested with a pretend company only. |
 | F19 | Store payments | BLOCKED | Needs the store accounts. |
@@ -29,3 +29,4 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F24 | Automatic language check | IMPLEMENTED | `tools/check_languages.py`, in the build checks. |
 | F25 | Free plan said 6 hours in English and German | FIXED | Now 10 hours everywhere. |
 | F26 | A new chat after a long one could show an error | FIXED | Automated test. |
+| F27 | Card asked for at sign-up | IMPLEMENTED, NOT TESTED | Removed from the app, Help and terms in English, German, French and Russian. Test changed, not run (Q03). |

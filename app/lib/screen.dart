@@ -1283,6 +1283,12 @@ class _MainScreenState extends State<MainScreen> {
                 const SizedBox(height: 4),
                 if (m.problem case final p?) ...[
                   Text(p == 'clear' ? t.filterClear : problemWords(t, p, m.name), style: own ? TextStyle(color: color) : null),
+                  // Another AI takes over only when the user says so.
+                  if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open'}.contains(p))
+                    Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: inked(context, color, TextButton(key: Key('offerReplace-${m.who}'), onPressed: w.busy ? null : () => showReplace(this.context, w, m.who), child: Text(t.replace))),
+                    ),
                   if (p == 'limit' && !w.hasKey(m.who) && !aiById(m.who).own)
                     Align(
                       alignment: AlignmentDirectional.centerStart,

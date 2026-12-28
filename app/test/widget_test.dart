@@ -123,8 +123,7 @@ void main() {
       expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
       expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
       await tap(tester, find.text('I agree'));
-      expect(find.textContaining('only practice'), findsOneWidget);
-      await tap(tester, find.text('Use a practice card'));
+      expect(find.byKey(const Key('email')), findsOneWidget, reason: 'no card is asked for');
       for (final again in [false, true]) {
         if (again) {
           await world.session.signOut();
@@ -446,7 +445,7 @@ void main() {
       expect(slow.current!.messages.length, lessThan(3));
     });
 
-    test('on the paid plan another AI takes over, and the chat says so', () async {
+    test('no AI takes over by itself, also on the paid plan', () async {
       final w = await workspace();
       w.paid = true;
       w.region = 'eu';
@@ -455,9 +454,30 @@ void main() {
       c.lead = 'gpt-oss';
       PracticeAi.usedUp.add('gpt-oss');
       await w.send('hello');
-      expect(c.messages[1].problem, 'switched');
-      expect(c.messages[2].who, 'mistral-small');
+      expect(c.messages.last.problem, 'limit');
+      expect(c.messages.where((m) => m.who == 'mistral-small'), isEmpty, reason: 'nothing goes to another company without a yes');
+      expect(c.lead, 'gpt-oss');
+      w.replaceAi(c, 'gpt-oss', 'mistral-small');
       expect(c.lead, 'mistral-small');
+    });
+
+    testWidgets('an AI that fails offers Replace, and asks before anyone takes over', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w..settings.watchdog = false;
+      final first = w.current!.lead;
+      final table = [for (final s in w.current!.seats) s.ai];
+      w.current!.seats = [Seat(first)];
+      w.changed();
+      PracticeAi.usedUp.add(first);
+      await say(tester, world, 'Hello');
+      await tap(tester, find.byKey(Key('offerReplace-$first')));
+      final next = table.firstWhere((a) => a != first);
+      await tap(tester, find.byKey(Key('replaceWith-$next')));
+      expect(w.current!.lead, first, reason: 'it asks first');
+      await tap(tester, find.widgetWithText(FilledButton, 'Replace'));
+      expect(w.current!.lead, next);
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
     });
 
     test('plan changes land on the right item', () async {

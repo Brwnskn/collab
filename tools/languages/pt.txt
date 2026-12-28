@@ -338,12 +338,43 @@
 338|Por agora, a ajuda está só em inglês.
 339|Dica: {words}
 340|IA
-1001|O teu código CollabRater
-1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
-1003|Início de sessão no CollabRater
-1004|Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.
-1005|A tua conta CollabRater está pronta
-1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.
+341|Cópia de teste. As respostas das tuas IA são reais. Não são enviados e-mails e o CollabRater não cobra nada.
+342|Passo {n} de {all}
+343|Primeiro, precisas de uma chave de IA
+344|O CollabRater não funciona sem uma chave. Aqui cada IA trabalha com a tua própria chave, que obténs da empresa que a gere.
+345|Uma chave é uma palavra-passe longa que liga o CollabRater a uma IA. Crias uma vez no site da empresa, copias e colas aqui. Algumas empresas dão-na de graça. Outras cobram o que usas.
+346|As tuas chaves são tuas. O CollabRater não dá chaves e não é responsável por elas, pelo seu uso nem pelo seu custo. Segue as regras da empresa que te deu a chave e nunca a partilhes.
+347|Põe ao teu gosto
+348|Onde vives?
+349|Isto decide que chaves grátis podes usar.
+350|Estados Unidos
+351|Europa, incluindo o Reino Unido e a Suíça
+352|Sudeste Asiático
+353|Outro lugar
+354|Obtém as tuas chaves
+355|Precisas de pelo menos uma. Com duas ou três, as tuas IA podem trabalhar juntas. Toca em Obter chave e segue os passos.
+356|IA com chave grátis
+357|IA cuja empresa te cobra
+358|Ligada
+359|Obter chave
+360|Grátis, sem cartão. A Google pode usar o que escreves para melhorar os seus produtos, e pessoas de lá podem lê-lo. Não escrevas nada privado.
+361|Grátis, sem cartão. Esta IA foi criada pela OpenAI. Uma empresa chamada Groq gere-a e dá-te a chave.
+362|Grátis, sem cartão, mas a Mistral pede o teu número de telefone. Pode usar o que escreves para melhorar as suas IA, a menos que o desligues na tua conta Mistral.
+363|Grátis, com início de sessão Google. Boa nas línguas do Sudeste Asiático.
+364|A {company} cobra o que usas. Uma subscrição não inclui uma chave.
+365|1. Toca no botão abaixo. Abre a página de chaves da {company}.\n2. Inicia sessão ou cria uma conta grátis.\n3. Cria uma nova chave API. Se pedir um nome, escreve CollabRater.\n4. Copia logo a chave, porque talvez só a vejas uma vez.\n5. Volta aqui, cola-a e toca em Testar e guardar.
+366|1. Toca no botão abaixo. Abre a página de chaves da {company}.\n2. Inicia sessão ou cria uma conta.\n3. Adiciona um cartão ou crédito em Billing. Sem isso, a IA não responde.\n4. Cria uma nova chave API. Se pedir um nome, escreve CollabRater.\n5. Copia logo a chave, porque talvez só a vejas uma vez.\n6. Volta aqui, cola-a e toca em Testar e guardar.
+367|Liga pelo menos uma IA para continuar.
+368|Forma a tua equipa
+369|A IA principal responde pelo grupo. Se quiseres, dá uma tarefa a cada uma.
+370|Experimenta
+371|Envia uma pergunta real e vê as tuas IA responder.
+372|Quais são três formas baratas de conseguir os meus primeiros clientes?
+373|Funciona. Está tudo pronto.
+374|Ainda nenhuma IA respondeu. Lê a mensagem acima, volta atrás e verifica a chave, ou tenta de novo daqui a um minuto.
+375|Começar a usar o CollabRater
+376|As tuas IA atingiram por agora o limite da sua empresa. Espera um minuto e tenta de novo, ou adiciona uma chave para outra IA.
+377|A tua chave não funcionou, por isso nada foi enviado. Verifica-a em Chaves.
 378|Tens 10 horas grátis por semana. Usa-as de uma só vez ou cerca de 1 hora e 26 minutos por dia. Quando acabarem, o chat para até segunda-feira, a menos que tenhas o plano pago.
 379|Cor
 380|Mais
@@ -358,3 +389,191 @@
 389|São modelos com que os programadores trabalham, não chatbots prontos a usar.
 390|Ainda não está no CollabRater
 391|Há mais espaço se segurar o telemóvel na vertical.
+392|Adicionar
+393|Instruções
+394|Privado
+395|Fechar privado
+396|Diz a esta IA qual é a sua tarefa neste chat. Se tiver bots, também segue isto quando verifica o trabalho deles.
+397|Bots
+398|Ainda não há bots. Toca em Adicionar para criar um.
+399|Adicionar um bot
+400|Nome
+401|A sua tarefa
+402|Que IA o faz funcionar
+403|Quantos como este
+404|O modelo económico
+405|O trabalho que um bot terminou fica onde está.
+406|Os bots funcionam com as tuas próprias chaves. Tu escolhes as empresas de IA e pagas-lhes diretamente, segundo os preços e regras delas. O CollabRater não vende IA, não define esses preços e não acompanha nem paga esses custos. Mais bots significam mais uso. Define um limite de gastos em cada empresa de IA antes de iniciar uma equipa.
+407|A tua chave {ai} funciona. Podes adicionar bots, e essa empresa cobra o que eles fizerem.
+408|A tua chave grátis {ai} funciona. Podes adicionar bots. Partilham o limite grátis, por isso talvez tenham de esperar.
+409|O teu computador responde. Podes adicionar bots. Trabalham à vez, por isso são mais lentos.
+410|{ai} não tem uma chave que funcione, por isso não pode ter bots. Adiciona primeiro uma chave que funcione.
+411|Definir um limite de gastos na {company}
+412|Funciona com a tua chave da {company}
+413|Funciona com a tua chave grátis {ai}
+414|Funciona no teu próprio computador
+415|Dar uma tarefa
+416|à espera
+417|a trabalhar
+418|terminado
+419|parado
+420|falhou
+421|ainda sem tarefa
+422|Trabalho de equipa
+423|As tarefas da equipa
+424|O que vamos criar?
+425|O que queres fazer?
+426|Eis quem faria o quê. Nada começa até dizeres que sim.
+427|O trabalho da equipa foi cancelado. O que já estava escrito fica.
+428|A equipa parou. Podes continuar ou cancelar.
+429|O coordenador está a dividir o trabalho
+430|A equipa está a trabalhar
+431|Os responsáveis estão a juntar o trabalho
+432|O trabalho está a ser verificado para encontrar informação falsa
+433|Podes continuar a falar. O botão quadrado para toda a equipa.
+434|Iniciar a equipa
+435|Continuar
+436|Está terminado quando
+437|Coordenador, que distribui as tarefas da equipa
+438|Uma IA grátis chega para isto. Automático escolhe uma se tiveres a chave.
+439|Quantas vezes um responsável pode devolver um trabalho
+440|Filtro
+441|Não foi encontrado nada falso. Ainda pode haver erros, por isso verifica o que é importante.
+442|Só uma IA pôde trabalhar nisto, por isso nenhuma outra procurou informação falsa.
+443|«{title}» está terminado. Encontras em Trabalhos terminados.
+444|Abrir
+445|Trabalhos terminados
+446|Ainda não há nada terminado. Aqui aparece o que uma equipa termina e as respostas que abres no editor.
+447|Transferir
+448|Guardar como texto
+449|Fontes
+450|Ainda não há ficheiros. Adiciona um com o botão mais.
+451|O que as IA recordam
+452|Adicionar à minha mensagem
+453|Guardar uma cópia
+454|Esta janela vai fechar em breve. O teu trabalho fica guardado.
+455|Manter aberta
+456|Gestão de janelas
+457|Fechar as janelas que se abrem sozinhas após
+458|Primeiro perguntamos-te. Uma janela que abriste fica aberta até a fechares.
+459|{n} segundos
+460|{n} minutos
+461|Substituir
+462|A nova IA fica com o lugar, a tarefa e a liderança. Tudo o que a antiga escreveu fica.
+463|Nenhuma outra IA está pronta. Adiciona primeiro uma chave para uma.
+464|{ai} recebeu a parte mais recente desta conversa, não toda.
+465|Em privado com {ai}
+466|Aqui estão só tu e {ai}. As outras IA nunca veem isto, a menos que partilhes uma mensagem.
+467|Partilhar com a mesa
+468|Mostrar esta mensagem a todas as IA da mesa?
+469|Partilhado com a mesa
+470|Ferramentas
+474|Mesa de mistura
+475|Editor de áudio
+476|Editor de vídeo
+477|Nesta versão, esta ferramenta funciona em telefones e tablets Android.
+478|Abre um som em cada canal, define o volume e quando começa, e guarda tudo como um só som.
+479|Canais
+480|Vazio
+481|Abrir um som
+482|Volume
+483|Esquerda ou direita
+484|Começa em
+485|Silenciar
+486|Reproduzir
+487|Guardar como WAV
+488|Corta o início e o fim, aumenta ou baixa o volume e faz entrar ou sair aos poucos. O teu ficheiro não muda.
+489|Início em
+490|Fim em
+491|Entrada gradual
+492|Saída gradual
+493|Corta o início e o fim de um vídeo e mantém ou tira o som. O teu ficheiro não muda.
+494|Abrir um vídeo
+495|Mostrar a primeira e a última imagem
+496|Manter o som
+497|Guardar como MP4
+498|Não funcionou. O ficheiro pode estar danificado ou ser de um tipo que este dispositivo não conhece.
+499|Câmara, fotos e ficheiros
+500|Câmara
+501|Fotos
+502|As respostas são lidas em voz alta
+503|As respostas não são lidas em voz alta
+504|Termos de utilização
+505|Declaração de privacidade
+506|Antes de começares
+507|Lê os dois textos. São rascunhos para esta cópia de teste.
+508|Recebi os termos de utilização e a declaração de privacidade, e aceito os termos.
+509|Aceitar e continuar
+510|Recusar
+511|Aceitaste a versão {version} em {date}.
+512|Ganhamos dinheiro se comprares
+513|Cópia de segurança na minha nuvem
+514|O CollabRater bloqueia primeiro o ficheiro com a tua palavra-passe. Depois o telefone pergunta onde o pôr, e podes escolher Google Drive, OneDrive ou outra app de armazenamento. Aplicam-se os termos e preços dessa empresa.
+515|Esse endereço não funcionou. Usa o endereço do teu computador na tua rede, por exemplo 192.168.1.20.
+516|IA grátis no teu próprio computador. Instala lá o Ollama, transfere uma IA e deixa o Ollama responder à tua rede. O computador precisa de cerca de 16 GB de memória, e os dois dispositivos têm de estar na mesma rede Wi-Fi.
+517|1. Instala o Ollama no teu computador.\n2. No Ollama, transfere uma IA, por exemplo gpt-oss:20b.\n3. Nas definições do Ollama, permite o acesso a partir da tua rede.\n4. Escreve abaixo o endereço do teu computador, por exemplo 192.168.1.20.
+518|O endereço do teu computador
+519|IA na mesa
+520|Coordenador
+521|Tenho 18 anos ou mais
+522|Registar com um cartão
+523|O CollabRater é para adultos, por isso todos se registam com um cartão. Uma empresa de pagamentos recebe o número e guarda-o. Nós nunca o vemos. Hoje não pagas nada.
+524|Esta é uma cópia de teste, por isso este passo é só um treino. Não escrevas um número de cartão verdadeiro em lado nenhum.
+525|Usar um cartão de treino
+526|As tuas mensagens estão a acabar.
+527|Hoje não tens mais mensagens. Voltam amanhã.
+528|O teu tempo está a acabar.
+529|Esta semana não tens mais tempo. Volta na segunda-feira.
+530|A chamada decorre em {service}, com a tua própria conta. O CollabRater não transporta a chamada nem a vê.
+531|Iniciar uma nova chamada
+532|Colar um link de convite
+533|Entrar na chamada
+534|Isto não é um link de {service}. Copia o link completo do convite.
+535|Vídeo
+536|Este vídeo tem mais de 14 MB. Escolhe um mais curto ou corta-o primeiro no editor de vídeo.
+537|Aviso legal
+538|O CollabRater é gerido pela B².
+539|O endereço será adicionado antes de o CollabRater ser vendido.
+540|Isto começa um e-mail na tua própria conta. Verificas e envias a partir daí. O CollabRater nunca vê a tua caixa de entrada.
+541|Para
+542|Assunto
+543|Mensagem
+544|Terminar o e-mail em:
+545|A minha app de e-mail
+546|Enviar por e-mail
+547|É demasiado longo para ser preenchido sozinho, por isso foi copiado. Cola-o no e-mail.
+548|Não abriu nenhuma app de e-mail. Experimenta o Gmail ou o Outlook.
+549|Ligações
+550|Isto abre {service} na tua própria conta. O CollabRater nunca inicia sessão nela.
+551|Abrir {service}
+552|Colar o link de um ficheiro partilhado
+553|Funciona quando qualquer pessoa com o link pode abrir o ficheiro. As palavras do ficheiro vão para as tuas IA com a próxima mensagem.
+554|Adicionar à minha mensagem
+555|Não foi possível ler este link. Usa o link de um ficheiro de {service} que qualquer pessoa com o link possa abrir.
+556|Para dar um ficheiro às tuas IA, toca no mais ao lado da caixa de mensagem e depois em Ficheiros. Na maioria dos telefones, a tua nuvem aparece aí. Num computador, transfere primeiro o ficheiro.
+557|Fixar no topo
+558|Desafixar
+559|Ir para a mensagem mais recente
+560|Alterar e perguntar de novo
+561|Conversar
+562|Terminar a conversa
+563|Tipo de letra
+564|Claro e fácil de ler
+565|Criar uma imagem
+566|Pesquisa aprofundada
+567|Pensar mais tempo
+568|Estudar e aprender
+569|Estilo de escrita
+570|Formal
+571|Amigável
+572|Palavras simples
+573|Escrever o que digo
+574|Guardado em {place}
+575|Para criar uma imagem precisas da tua própria chave do ChatGPT ou do Gemini. Essa empresa cobra cada imagem.
+576|A empresa de {ai} quer verificar a tua conta antes de criar imagens. Podes fazê-lo no site dela, onde obtiveste a chave.
+1001|O teu código CollabRater
+1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
+1003|Início de sessão no CollabRater
+1004|Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.
+1005|A tua conta CollabRater está pronta
+1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.

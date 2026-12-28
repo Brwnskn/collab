@@ -13,8 +13,6 @@ aiTeam|AI team|KI-Team
 answerLanguage|Language the AIs answer in|Sprache, in der die KIs antworten
 approve|Approve|Genehmigen
 approved|Approved. It’s on the plan.|Genehmigt. Es steht im Plan.
-autoSwitch|Switch AIs when one runs out|KI wechseln, wenn eine ausgeschöpft ist
-autoSwitchNote|On the paid plan, another built-in AI takes over. The app tells you which one.|Im bezahlten Tarif übernimmt eine andere eingebaute KI. Die App sagt dir, welche.
 automatic|Automatic|Automatisch
 backUp|Back up|Sichern
 backupNote|Choose a password of 8 or more characters. A lost password cannot be recovered. Your AI keys are not in the backup.|Wähle ein Passwort mit mindestens 8 Zeichen. Ein verlorenes Passwort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung.
@@ -453,10 +451,6 @@ computerAddress|Your computer’s address|Adresse deines Computers
 rowSeats|AIs at the table|KIs am Tisch
 dispatcherShort|Dispatcher|Verteiler
 adultBox|I am 18 or older|Ich bin 18 Jahre oder älter
-cardTitle|Register with a card|Mit einer Karte registrieren
-cardBody|CollabRater is for adults, so everyone registers with a card. A payment company takes the card number and keeps it. We never see it. You pay nothing today.|CollabRater ist für Erwachsene, deshalb registriert sich jeder mit einer Karte. Ein Zahlungsunternehmen nimmt die Kartennummer entgegen und bewahrt sie auf. Wir sehen sie nie. Heute zahlst du nichts.
-cardPractice|This is a test copy, so this step is only practice. Don’t type a real card number anywhere.|Das ist eine Testversion, deshalb ist dieser Schritt nur eine Übung. Gib nirgends eine echte Kartennummer ein.
-cardUsePractice|Use a practice card|Übungskarte verwenden
 fewMessages|Your messages are running out.|Deine Nachrichten gehen zur Neige.
 noMessages|No messages left today. They start again tomorrow.|Für heute sind keine Nachrichten mehr übrig. Morgen gibt es neue.
 littleTime|Your time is running out.|Deine Zeit geht zur Neige.

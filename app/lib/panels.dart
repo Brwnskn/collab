@@ -489,7 +489,6 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               toggle(t.watchdog, s.watchdog, (v) => s.watchdog = v, note: t.watchdogNote),
               toggle(t.webDefault, s.web, (v) => s.web = v),
               toggle(t.languageBlock, s.languageBlock, (v) => s.languageBlock = v),
-              toggle(t.autoSwitch, s.autoSwitch, (v) => s.autoSwitch = v, note: t.autoSwitchNote),
               toggle(t.doneSound, s.doneSound, (v) => s.doneSound = v),
               heading(context, t.voice),
               if (speech.voiceNames.isEmpty) Text(!Platform.isWindows ? t.noVoicesPhone : t.noVoices) else ...[
