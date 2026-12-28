@@ -464,7 +464,6 @@ videoFile|Video|Video
 videoTooBig|This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.|Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Video-Editor.
 legalNotice|Legal notice|Impressum
 legalOperator|CollabRater is operated by B².|CollabRater wird von B² betrieben.
-legalMissing|The address will be added before CollabRater is sold.|Die Anschrift wird ergänzt, bevor CollabRater verkauft wird.
 email|Email|E-Mail
 emailNote|This starts an email in your own account. You check it and send it there. CollabRater never sees your inbox.|Das beginnt eine E-Mail in deinem eigenen Konto. Du prüfst und sendest sie dort. CollabRater sieht dein Postfach nie.
 emailTo|To|An

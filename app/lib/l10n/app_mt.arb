@@ -521,7 +521,6 @@
   "videoTooBig": "This video is over 14 MB. Choose a shorter one, or cut it in the video editor first.",
   "legalNotice": "Legal notice",
   "legalOperator": "CollabRater is operated by B².",
-  "legalMissing": "The address will be added before CollabRater is sold.",
   "emailNote": "This starts an email in your own account. You check it and send it there. CollabRater never sees your inbox.",
   "emailTo": "To",
   "emailSubject": "Subject",

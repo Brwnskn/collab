@@ -1789,6 +1789,17 @@ void main() {
       expect(asked.where((m) => m.contains('image')), isEmpty);
     });
 
+    testWidgets('the legal notice shows who runs the app and the address', (tester) async {
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Builder(builder: (context) => TextButton(onPressed: () => showLegalNotice(context), child: const Text('open'))),
+      ));
+      await tester.tap(find.text('open'));
+      await tester.pumpAndSettle();
+      expect(find.text(businessAddress), findsOneWidget);
+    });
+
     testWidgets('the user chooses the font in Settings, and it is kept', (tester) async {
       final world = await open(tester, signIn: true);
       String? font() => Theme.of(tester.element(find.byKey(const Key('message')))).textTheme.bodyMedium?.fontFamily;

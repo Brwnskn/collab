@@ -66,13 +66,16 @@ class _AgreementPageState extends State<AgreementPage> {
   }
 }
 
-/// Who runs the app, as German law asks. The address still has to come from Carl.
+/// Where B² can be reached by post. Carl gave it on Dec 27, 2026.
+const businessAddress = 'C.V. Boyd\n2840 South Church Street, Apt H806\nMurfreesboro, TN 37128\nUSA';
+
+/// Who runs the app, as German law asks.
 Future<void> showLegalNotice(BuildContext context) => showPanel(
       context,
       T.of(context).legalNotice,
       (context) => Gap([
         const Text('CollabRater Team™', style: TextStyle(fontWeight: FontWeight.bold)),
         Text(T.of(context).legalOperator),
-        Text(T.of(context).legalMissing),
+        const Text(businessAddress),
       ]),
     );

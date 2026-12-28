@@ -521,7 +521,6 @@
   "videoTooBig": "此视频超过 14 MB。请选择更短的，或先在视频编辑器中剪短。",
   "legalNotice": "法律声明",
   "legalOperator": "CollabRater 由 B² 运营。",
-  "legalMissing": "在 CollabRater 开始销售之前会补上地址。",
   "emailNote": "这会在你自己的账户中开始写邮件，由你在那里检查并发送。CollabRater 从不查看你的收件箱。",
   "emailTo": "收件人",
   "emailSubject": "主题",
