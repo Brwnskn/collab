@@ -1,0 +1,413 @@
+# Első lépések
+## A CollabRater telepítése
+1. Nyisd meg az eszközöd alkalmazásboltját, és keresd meg a CollabRatert, egy szóba írva.
+2. Válaszd a Telepítés lehetőséget, és várd meg, amíg befejeződik.
+3. Nyisd meg a CollabRatert. Betöltés közben a nyitóoldalt látod, utána bejelentkezhetsz.
+A CollabRater Windowson és Android 7-es vagy újabb rendszeren működik.
+## Privát tesztpéldány telepítése Androidra
+1. Nyisd meg a fájlt, amelyet küldtek neked.
+2. Ha az Android kéri, engedélyezd a telepítést ebből a forrásból. Az Android figyelmeztethet is, mert a tesztpéldány nem boltból származik.
+3. Nyisd meg az alkalmazást. Megjelenik egy szám, amely a telefonodhoz tartozik. Küldd el ezt a számot annak, akitől a példányt kaptad.
+4. Illeszd be a kódot, amelyet visszaküld, és nyisd meg a CollabRatert.
+A kód csak egy telefonon működik, és egy megadott napon lejár.
+## Hozd létre a fiókodat
+1. Válaszd a Fiók létrehozása lehetőséget.
+2. Válaszd ki a születésed hónapját és évét, jelöld be a négyzetet, amely szerint 18 éves vagy idősebb vagy, majd koppints a Tovább gombra. A születési dátumodat nem mentjük el.
+3. Olvasd el a biztonsági tájékoztatót, és fogadd el.
+4. Írd be az e-mail-címedet. Küldünk neked egy 6 számjegyű kódot.
+5. Írd be a kódot. 10 percig érvényes.
+6. Olvasd el a felhasználási feltételeket és az adatvédelmi nyilatkozatot, jelöld be a négyzetet, és koppints az Elfogadom és folytatom gombra. Ha később újra el szeretnéd olvasni őket, nyisd meg a Beállításokat, és keresd meg a Biztonság részt.
+Nincs jelszó, amelyet meg kellene jegyezned. Forgalmas napokon az új felhasználóknak előfordulhat, hogy várniuk kell a sorukra. Amikor te következel, e-mailt küldünk.
+## Bejelentkezés másik eszközön
+Telepítsd ott a CollabRatert, válaszd a Már van fiókom lehetőséget, és írd be ugyanazt az e-mail-címet. A csomagod veled megy. A csevegéseid és a dokumentumaid nem, mert azon az eszközön maradnak, amelyen készültek. Az áthelyezésükhöz használd a régi eszközön a Biztonsági mentés, az újon a Visszaállítás gombot.
+## Az első csevegésed
+1. Válassz legfeljebb három MI-t a listából, vagy tartsd meg a már kiválasztott hármat.
+2. Írd be az üzenetmezőbe, mit szeretnél.
+3. Koppints a Küldés gombra.
+A vezető MI válaszol a csoport nevében. A támogató MI akkor szólal meg, ha van mit hozzátennie, vagy nem ért egyet.
+
+# A Kerekasztal
+## Mi a Kerekasztal
+A Kerekasztal te és legfeljebb három MI egyetlen beszélgetésben. Te vagy a házigazda, ezért mindig van helyed, és te döntöd el, ki ül még az asztalhoz.
+Nyisd meg a bal oldali menüt, és látod, ki van az asztalnál. A lista megnyitásához vagy bezárásához koppints a Kerekasztal szóra. A mellette lévő szám azt mutatja, hogy a három MI-helyből mennyi foglalt.
+## Kis képernyők
+Kis telefonon vagy elfordított telefonon egyszerre egy képernyő látszik. Ha megnyitsz egyet, az előző bezárul.
+1. Koppints a felül látható alakokra a Kerekasztal megnyitásához. Minden MI-t megmutat, és azt is, hogy éppen mit csinál.
+2. Koppints egy MI dobozára a vele folytatott beszélgetés megnyitásához.
+3. Koppints az X-re vagy a telefon Vissza gombjára, hogy visszatérj a csevegéshez.
+Semmi sem áll le, amikor egy képernyő bezárul. Az MI-k tovább dolgoznak, és a beírt szavaid az üzenetmezőben maradnak. Több a hely, ha függőlegesen tartod a telefont.
+## Kinek milyen színe van
+Minden MI-nek saját színe van. A doboza és az üzenetei mögött ez a szín látható, és a neve is mindig megjelenik. Sötét színeken a betűk fehérre váltanak. A te dobozod és üzeneteid fehérek, fekete betűkkel.
+A felül látható kis arcok ugyanilyen színűek. Rajzok, nem valódi emberek. Koppints egy arcra az adott MI beszélgetésének megnyitásához.
+Egy MI színének megváltoztatásához nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, koppints a Szín gombra, és válassz egyet a 160-ból. Ha minden chatbot színét látni szeretnéd, nyisd meg a menüt, koppints a Több, majd A chatbotok színei pontra. A már megírt üzenetei megtartják korábbi színüket.
+## MI hozzáadása vagy eltávolítása
+Hozzáadáshoz koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra, és jelöld be. Eltávolításhoz koppints a dobozában az X-re. Egy MI mindig marad. Előbb várd meg, amíg az MI-k befejezik a választ. Az ingyenes csomagban három hely van MI-knek, a fizetősben nyolc.
+## A négy gomb az MI neve alatt
+Nyisd meg a menüt, és koppints egy MI nevére a Kerekasztal alatt. Négy gomb jelenik meg. Akkor is látod őket, amikor megnyitod az MI dobozát.
+Utasítások: mondd el az MI-nek, mi a feladata ebben a csevegésben.
+Hozzáadás: készíts botot, amely e mögött az MI mögött dolgozik.
+Törlés: távolíts el egy botot. A befejezett munkája megmarad.
+Privát: beszélgess csak ezzel az MI-vel.
+Alattuk vannak az MI botjai, valamint a Legyen ez a vezető, a Csere és a Szín.
+## Mi történik, ha lecserélsz egy MI-t?
+Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válassz másik MI-t. Az új átveszi a helyet, a feladatot és a vezetést. Nem kell elölről kezdened. A beszélgetés mutatja, ki ment el és ki érkezett, és minden, amit a régi MI írt, a helyén marad, a saját színében.
+Az új MI megkapja a korábbi csoportos beszélgetést, amennyit be tud fogadni belőle. Ha a beszélgetés túl hosszú, egy sor jelzi, hogy csak a legutóbbi részt kapta meg. A teljes beszélgetés mindig az eszközödön marad. Az új MI megtudja a korábban hozzáadott fájlok nevét, de azt nem, hogy mi van bennük. Fájl küldéséhez koppints a plusz gombra, majd a Források pontra. Fizetős MI esetén a korábbi beszélgetés elküldése növelheti a költségedet.
+
+# Az MI-csapatod
+## MI-k ingyenes kulccsal
+Minden MI-hez kulcs kell, és néhány cég ingyen ad kulcsot. Az Egyesült Államokban a Geminihez, a GPT-OSS 20B-hez és a Mistral Smallhoz kaphatsz ingyenes kulcsot. Európában, az Egyesült Királyságban és Svájcban a GPT-OSS 20B-hez és a Mistral Smallhoz. Délkelet-Ázsiában a SEA-LION is elérhető.
+Az ingyenes kulcsoknak korlátai vannak, amelyeket a cég szab meg. Ha az egyik elfogy, várj, vagy használj másik MI-t.
+A Google és a Mistral felhasználhatja az ingyenes kulccsal írt szövegeidet a saját MI-jei fejlesztésére. Ne küldj nekik semmi magánjellegűt.
+## Fizetős MI-k
+A ChatGPT, a Claude és a Perplexity pénzt kér azért, amit a kulcsoddal használsz. Európában, az Egyesült Királyságban és Svájcban a Gemini is. Közvetlenül az adott cégnek fizetsz. A CollabRater semmit sem tesz hozzá ehhez a számlához.
+## Válaszd ki az MI-idet
+Nyisd meg a menüt, koppints a Több, majd az MI-k pontra. Vagy koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra. Jelölj be legfeljebb hármat, ingyenesek és fizetősek bármilyen keverékében. Ha cserélnél, előbb vedd ki az egyik jelölését, aztán jelölj be egy másikat.
+## Válaszd ki a vezető MI-t
+A vezető MI válaszol a csoport nevében, így három helyett egy világos választ kapsz. Bármelyik MI mellett koppints a Legyen ez a vezető gombra, ha váltanál. Nem tudod, melyiket válaszd? A Vezető MI javaslata ehhez résznél válaszd ki a feladat fajtáját, és a CollabRater olyat választ, amelyik jó benne.
+## Adj minden MI-nek feladatot
+Nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, majd az Utasítások gombra. Írj oda egy rövid feladatot, például „ellenőrizd a számokat” vagy „írj kezdőknek”. Nem kötelező, és bármikor módosíthatod.
+## Hagyd, hogy az MI-k megbeszéljék
+A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg az MI-k a kérdést, mielőtt választ kapsz. 0 esetén a vezető MI azonnal válaszol. 1, 2 vagy 3 esetén előbb véleményt cserélnek. Több kör tovább tart, több üzenetet használ, és saját kulccsal többe kerül.
+
+# A saját kulcsaid
+## Mi az a kulcs
+A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.
+## Kulcs hozzáadása
+1. Nyisd meg a Beállítások, majd a Kulcsok részt.
+2. Keresd meg a kívánt MI-t, és koppints a gombra, amely megnyitja a kulcsoldalát.
+3. Jelentkezz be ott, hozz létre egy új kulcsot, és másold ki.
+4. Gyere vissza, illeszd be a kulcsot, és koppints a Kipróbálás és mentés gombra.
+A CollabRater kipróbálja a kulcsot, mielőtt elmenti.
+## Hol szerezhetők be a kulcsok
+Gemini: aistudio.google.com/apikey. Európán, az Egyesült Királyságon és Svájcon kívül ingyenes.
+GPT-OSS 20B: console.groq.com/keys. Ingyenes. A cég neve Groq.
+Mistral Small: console.mistral.ai/api-keys. Ingyenes, de kéri a telefonszámodat.
+SEA-LION: playground.sea-lion.ai. Ingyenes, Google-bejelentkezéssel.
+ChatGPT: platform.openai.com/api-keys. Az OpenAI-nak fizetsz.
+Claude: platform.claude.com/settings/keys. Az Anthropicnak fizetsz.
+Perplexity: www.perplexity.ai/account/api/keys. A Perplexitynek fizetsz.
+## Használd a Claude-csomagod keretét
+A Claude Max, Ultra és Team csomag olyan keretet tartalmaz, amelyet itt felhasználhatsz: a Maxban havi 100 dollárt, az Ultrában 200-at, a Teamben legfeljebb 500-at közösen. A Claude Free és Pro nem tartalmaz ilyet. Új előfizető 7 napot vár.
+1. Egy webböngészőben nyisd meg a claude.ai oldalt, majd a Settings és a Billing részt. Team csomagnál a tulajdonos az Organization settings, majd a Billing részt nyitja meg.
+2. Az API credits alatt válaszd a Link organization lehetőséget. Válaszd ki a Claude Console-szervezetedet, vagy hozz létre egyet. Később csak a Claude ügyfélszolgálata tudja megváltoztatni.
+3. Nyisd meg a platform.claude.com/settings/keys oldalt, és hozz létre kulcsot ugyanabban a szervezetben.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt. Illeszd be a kulcsot a Claude alá, és koppints a Kipróbálás és mentés gombra.
+Az automatikus feltöltést (auto-reload) hagyd kikapcsolva a Claude számlázási oldalán. Így a munka leáll, amikor a keret elfogy, és nem terhelnek meg. Ezután a külön megvásárolt kereted fogy. Amit nem használsz fel, az nem vihető át.
+## Használd a Google AI-csomagod keretét
+A Google AI Pro havi 10 dollár Gemini-keretet tartalmaz, az Ultra 40 vagy 100 dollárt. Itt fizetős Gemini-kulccsal működik.
+1. Nyisd meg az aistudio.google.com oldalt azzal a személyes Google-fiókkal, amelyik a csomagot fizeti.
+2. Kövesd a keret igénylésének lépéseit. A Google általában 5 dollár letétet kér.
+3. Hozz létre ott egy fizetős kulcsot, és állíts be havi költési plafont.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt. Illeszd be a kulcsot a Gemini alá, és koppints a Kipróbálás és mentés gombra.
+Amikor a keret elfogy, a Google utána a letétedet használja.
+## Költs kevesebbet a saját kulcsoddal
+Kis feladatokra használd az ingyenes MI-ket, a fizetőst pedig tartsd meg a nehéz részre, például a csoport vezetésére. A rövid csevegések kevesebbe kerülnek a hosszúaknál, mert a korábbi üzeneteket minden alkalommal újra elküldjük.
+## Ki felel a kulcsaidért
+Te. A CollabRater nem ad ki kulcsokat, és nem felel értük, a használatukért vagy a költségükért. Tartsd be annak a cégnek a szabályait, amelyik a kulcsot adta, és soha ne oszd meg.
+## Vigyázz a kulcsaidra
+A kulcsaid zárolva maradnak ezen az eszközön, és soha nem kerülnek a CollabRaterhez. További védelemért koppints a Kulcsaim zárolása jelszóval gombra. Ezután a jelszót az alkalmazás minden megnyitásakor egyszer be kell írnod. Az elveszett jelszó nem állítható vissza, de a kulcsaidat újra hozzáadhatod. Soha ne oszd meg a kulcsodat senkivel.
+## Figyeld, mennyit költesz
+A CollabRater nem követi, mennyit számítanak fel neked az MI-cégek, mert az áraik bármikor változhatnak. Nézd meg a számládat az egyes cégek webhelyén. A legtöbbnél beállíthatsz költési korlátot. Tedd meg, mielőtt fizetős kulcsot használsz.
+
+# Csevegés
+## Üzenet küldése
+Írj az üzenetmezőbe, és koppints a Küldés gombra. Számítógépen az Enter küld, a Shift+Enter új sort kezd. Amíg az MI-k dolgoznak, a Küldés helyén a Leállítás látható.
+## Kérdezz csak egy MI-t
+Az üzeneteid az asztalnál ülő összes MI-hez eljutnak. Ha csak egyet kérdeznél, koppints a dobozára a beszélgetés felett. Ekkor csak az az MI válaszol. Koppints újra a dobozra, ha megint mindenkihez szólnál. Ez nem privát: a többi MI továbbra is elolvashatja, amit oda írsz. Ha csak egy MI-vel beszélnél, használd a Privát gombot.
+## Fájl hozzáadása
+Koppints az üzenetmező melletti plusz gombra. Válaszd a Kamera, a Fotók, a Videó vagy a Fájlok lehetőséget. Egy fájl legfeljebb 10 MB, egy videó legfeljebb 14 MB lehet. Ugyanebben a menüben a Források felsorolja az összes fájlt, amelyet ehhez a csevegéshez adtál, így újra használhatod őket. A CollabRater szöveget, kódot, Wordöt, Excelt, PDF-et és képeket olvas. Az ingyenes MI-k szöveget, kódot, Wordöt és Excelt olvasnak. A képekhez fizetős MI kell a saját kulcsoddal, és a PDF-ekhez is. A Perplexity képeket olvas, PDF-et nem.
+## Videó csatolása
+1. Koppints az üzenetmező melletti plusz gombra, és válaszd a Videó lehetőséget.
+2. Válassz egy videót az eszközödről. Legfeljebb 14 MB lehet. Ha a tiéd nagyobb, előbb vágd meg a videószerkesztőben.
+3. Írd be, mit szeretnél tudni róla, és koppints a Küldés gombra.
+Videót csak a Gemini tud megnézni, a saját kulcsoddal. Minden más MI jelzi, hogy nem tudja elolvasni a fájlt. A videó közvetlenül az eszközödről megy az MI-céghez, soha nem rajtunk keresztül.
+## Gépelés helyett beszélj
+Koppints a mikrofonra. Ha kérdezi, válaszd az Írd le, amit mondok lehetőséget. Aztán beszélj. A szavaid az üzenetmezőbe kerülnek, és semmi sem megy el, amíg a Küldés gombra nem koppintasz. Az eszközöd alakítja szöveggé a hangodat, és ehhez a Microsoftot, a Google-t vagy az eszköz gyártóját veheti igénybe. A CollabRater soha nem vesz fel téged.
+## Hallgasd meg a válaszokat
+Koppints egy válasz alatt a Meghallgatás gombra, vagy A teljes csevegés meghallgatása pontra. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
+## Keresés a weben
+Koppints a Közös terv melletti csúszkás gombra, és kapcsold be a Webes keresést. A saját kulcsoddal használt MI-knél működik, és többe kerülhet. A források a válasz alatt vannak felsorolva, és mindegyik megnyitható egy koppintással.
+## Kérj egyetlen egyesített választ
+Ha egynél több MI válaszolt, koppints az Egyesítés egy válaszba gombra. Egyetlen választ kapsz, amely mindegyikből készült.
+## Az állítások ellenőrzése
+Koppints az Állítások ellenőrzése gombra, és a rendszer átnézi a válaszokat kétes adatokat keresve. Az Őrszem ezt magától megteszi, amíg be van kapcsolva. A jelzései figyelmeztetések, nem bizonyítékok, és minden ellenőrzés további üzeneteket használ. Ami fontos, azt ellenőrizd magad is.
+## Ideiglenes csevegések
+Koppints az Ideiglenes csevegés gombra, ha valamit nem szeretnél megtartani. Nem mentjük el, és eltűnik, amikor bezárod az alkalmazást.
+## Csevegések keresése, átnevezése és törlése
+A csevegéseid a bal oldali menüben vannak. Kereséshez írj a Keresés a csevegésekben mezőbe. Koppints egy csevegés mellett a három pontra, ha átneveznéd, projektbe helyeznéd, elmentenéd vagy törölnéd. A törlés nem vonható vissza.
+## Csevegés mentése Wordként vagy PDF-ként
+Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Mentés PDF-ként pontra.
+## Hová kerülnek a letöltéseid
+A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:
+A Pictures mappában a Created az MI által készített képeké, az Added a sajátjaidé. A Documents Word-, PDF- és szövegfájlokat tartalmaz. Az Audio, a Video és a Backups a többit.
+Semmi sem íródik felül. Ha egy név foglalt, az új fájl számot kap. Üzenet jelzi, melyik mappába került. Az Android 9-es vagy régebbi telefonok ehelyett megkérdezik, hová mentsenek.
+## A plusz gomb eszközei
+Koppints az üzenetmező melletti plusz gombra. A fájlok alatt ezeket az eszközöket találod:
+Kép készítése: írd le, és koppints a Küldés gombra. Saját kulcs kell a ChatGPT-hez vagy a Geminihez, és az adott cég minden képért pénzt kér. Az OpenAI előbb kérheti a fiókod igazolását.
+Webes keresés: kapcsold be vagy ki ennél a csevegésnél. A saját kulcsoddal használt MI-knél működik, és többe kerülhet.
+Alapos kutatás: hosszabb válasz forrásokkal. A saját kulcsoddal használt MI-knél webes keresést használ.
+Gondolkodjon tovább: nehéz kérdésekhez. A válasz tovább tart.
+Tanulás lépésről lépésre: kész válasz helyett fokozatosan tanít.
+Szövegszerkesztő: megnyit egy írófelületet.
+Írásstílus: szokásos, rövid, hosszú, hivatalos, barátságos vagy egyszerű szavak.
+A Kép készítése, az Alapos kutatás, a Gondolkodjon tovább és a Tanulás lépésről lépésre egy üzenetre szól. Az üzenetmező feletti címke mutatja, mi van bekapcsolva. A kikapcsoláshoz koppints az X-ére.
+
+# A közös terv
+## Mi a közös terv
+Minden csevegéshez egy közös terv tartozik, így nem marad a kezedben három különböző. Az MI-k módosításokat javasolnak. Semmi sem kerül a tervbe, amíg jóvá nem hagyod.
+## Jóváhagyás vagy elutasítás
+A javaslat a válasz alatt jelenik meg két gombbal: Jóváhagyás és Elutasítás. A Közös terv gombon a piros szám mutatja, hány vár rád.
+## Módosítsd magad a tervet
+Nyisd meg a Közös tervet. Egy sor szerkesztéséhez koppints a ceruzára, az eltávolításához a kukára, saját sor írásához a Hozzáadás a tervhez gombra. Ha kész, másold ki, vagy mentsd Wordként vagy PDF-ként.
+
+# A szövegszerkesztő
+## Írj egy dokumentumot
+Nyisd meg a menüt, koppints az Eszközök, majd a Szövegszerkesztő pontra. A táblán nyílik meg. Az X-szel teheted el. A dokumentum átnevezéséhez koppints a felül látható névre. A munkád írás közben magától mentődik. Internet nélkül is írhatsz.
+## A megjelenés módosítása
+A felső sávon módosíthatod a betűtípust, a méretet, a félkövér, dőlt és aláhúzott formázást, a címsorokat és a listákat. Húzd oldalra a sávot, hogy az egészet lásd. A betűtípusok: Arial, Calibri, Georgia, Times New Roman, Verdana és Courier New. A szokásos betűtípusod a Beállításokban, a Szerkesztő alatt található.
+## Szövegem javítása
+Koppints a Szövegem javítása gombra. Telefonon ez a felső varázspálca. A CollabRater módosításokat javasol, és mindegyiket megindokolja. Koppints az Elfogadás, a Kihagyás vagy az Én így írok gombra. Az utolsó megtanítja a szerkesztőt arra, hogy hagyja békén a saját szavaidat. Ehhez MI kell. A szerkesztő többi része nélküle is működik.
+## Szöveg, amely gépiesnek hathat
+A szerkesztő megjelölheti azt a szöveget, amely úgy hathat, mintha gép írta volna. Az ilyen ellenőrzések gyakran tévednek, ezért csak tippnek tekintsd őket. A Beállításokban kikapcsolhatod.
+## Szöveg mozgatása a csevegés és a szerkesztő között
+Bármelyik válasz alatt koppints A szerkesztőbe gombra. A válasz önálló dokumentum lesz a Kész munkák között, és ott nyílik meg. A szerkesztőben nyisd meg a három pontos menüt, és koppints a Küldés a csevegésbe pontra.
+## Mentés, exportálás és törlés
+A dokumentumaid az alkalmazásban maradnak. Megosztható vagy nyomtatható példányhoz nyisd meg a három pontos menüt, és koppints a Mentés Wordként vagy a Mentés PDF-ként pontra. Az Új dokumentum és a Törlés ugyanebben a menüben van.
+
+# Botcsapatok
+## Mi az a csapat
+A Kerekasztalnál ülő MI saját botokat vezethet. Te a vezetővel beszélsz, a botjai pedig mögötte dolgoznak. Egy kulcs működteti a vezetőt és minden botját, így nem kell mindegyikhez fiók.
+A botok a CollabRaterben készülnek. A bot egy név, egy feladat és egy MI, amely működteti. Az általad készített botok minden csevegésben elérhetők.
+## Állíts össze csapatot lépésről lépésre
+Ebben a példában a ChatGPT, a Claude és a Gemini szerepel. Bármelyik kulccsal rendelkező MI ugyanígy működik.
+1. Adj hozzá kulcsot mindegyik MI-hez, majd ültesd mindhármat a Kerekasztalhoz.
+2. Nyisd meg a menüt, és koppints a ChatGPT névre. Koppints az Utasítások gombra, és írd be: Te vezeted a fő feladatot. Ellenőrizd minden bot munkáját.
+3. Koppints a Hozzáadás gombra. Adj a botnak nevet és feladatot. Válaszd ki, melyik MI működteti. A Hány ilyen legyen egyszerre akár 20-at is létrehoz.
+4. A CollabRater kipróbálja a kulcsot, és jelzi, tud-e botokat működtetni. Koppints a Bot hozzáadása gombra.
+5. Tedd meg ugyanezt a Claude alatt. Az utasításai lehetnek például: Nézd át a munkát, és keress hibákat.
+6. A Gemininek add ezt az utasítást: Ellenőrizd, mi kerülte el a többiek figyelmét. Nem kellenek neki botok.
+Kezdd vezetőnként két bottal. Akkor adj hozzá többet, ha ez már jól működik.
+## Adj feladatot a csapatnak
+1. Koppints az üzenetmező alatt a Csapatfeladat gombra. Kis telefonon a menüben van, a Kerekasztal alatt.
+2. A koordinátor megkérdezi: Mit készítünk? Írd be a választ, és küldd el.
+3. Megkérdezi: Mit szeretnél elérni? Erre is válaszolj. Amíg mindkettőre nem válaszoltál, senki nem kap feladatot.
+4. Megjelenik a lista, hogy ki mit csinálna, és kinek a kulcsával. Egy feladatot az X-ével vehetsz ki.
+5. Koppints a Csapat indítása gombra. Előtte semmi sem indul el.
+A koordinátor az az MI, amelyik szétosztja a munkát. Elég egy ingyenes. A Közös terv melletti csúszkás gombbal választhatod ki.
+## Amíg a csapat dolgozik
+Tovább beszélgethetsz az MI-kkel. Minden bot mellett egy kis pont és egy szó mutatja, hogy vár, dolgozik, kész, leállították vagy nem sikerült neki. Koppints egy botra a munkája elolvasásához.
+A vezető minden bot munkáját ellenőrzi, és a gyengét visszaküldi. Hogy hányszor, azt te választod ki a Közös terv melletti csúszkás gombbal.
+Tartsd nyitva az alkalmazást. A telefon szüneteltetheti a háttérben lévő alkalmazást. Ha ez történik, nyisd meg újra a CollabRatert, és koppints a Munka folytatása gombra.
+## Csapat leállítása
+Koppints az üzenetmező melletti négyzet alakú gombra. Leállítja az MI-ket és minden botot. A kész munka megmarad. A Munka folytatása gombbal mehetsz tovább, a Mégse gombbal fejezheted be.
+## Mit csinál a szűrő
+Két MI egyetérthet valamiben, ami nem igaz. A szűrő az asztalod utolsó olyan MI-je, amelyik nem vezető. Nem dönt döntetlen esetén. Olyan állításokat keres, amelyek hamisak, kitaláltak vagy alátámasztás nélküliek, és a vezető MI kijavítja őket, mielőtt a munka továbbhalad.
+Legalább két MI kell az asztalhoz. Így is elkerülheti valami a figyelmét, ezért a fontos dolgokat ellenőrizd.
+## Ki fizet a botokért
+Te, a saját kulcsaiddal. Közvetlenül az MI-cégnek fizetsz, a CollabRater pedig soha nem tesz hozzá semmit ehhez a számlához, nem követi és nem látja. Bot soha nem dolgozik a kulcsod nélkül.
+Több bot többet fogyaszt. Mielőtt elindítasz egy csapatot, állíts be költési korlátot minden MI-cég webhelyén. Amikor fizetős kulccsal adsz hozzá botot, egy gomb odavisz.
+Ha kevesebbet költenél, legyen a vezető egy erős MI, a botoknak pedig adj ingyenes kulcsot vagy olcsó modellt. Az ingyenes kulcson futó botok osztoznak a korlátján, ezért lehet, hogy várniuk kell.
+## Ingyenes MI-k a saját számítógépeden
+Az Ollama ingyenes program, amely a saját számítógépeden futtat MI-ket. Senki nem kér értük pénzt, és amit írsz, az nálad marad otthon.
+1. Telepítsd az Ollamát az ollama.com oldalról a számítógépedre. A gépnek körülbelül 16 GB memória kell.
+2. Tölts le az Ollamában egy MI-t, például a gpt-oss:20b-t.
+3. Az Ollama beállításaiban engedélyezd a hozzáférést a saját hálózatodról.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt, és keresd meg az Ollamát. Írd be a számítógéped címét, például 192.168.1.20, és koppints a Kipróbálás és mentés gombra.
+A telefonnak és a számítógépnek ugyanazon a Wi-Fi-hálózaton kell lennie. Ott a botok egyesével dolgoznak, ezért lassabbak.
+
+# Privát beszélgetések
+## Beszélj csak egy MI-vel
+Nyisd meg a menüt, koppints az MI nevére, majd a Privát gombra. A kezdőképernyő bezárul, és megnyílik egy képernyő kettőtöknek, felül az MI nevével, a saját színében. A Privát beszélgetés bezárása gombbal térhetsz vissza.
+A többi MI soha nem kapja meg, ami ott elhangzik. Az az MI, amellyel beszélsz, addig ismeri a csoportos beszélgetést, amíg az asztalnál ül. A biztonsági ellenőrzést is ugyanez az MI végzi.
+Amit a csoport üzenetmezőjébe írtál, ott vár rád.
+## Privát üzenet megosztása
+Koppints az üzenet alatt a Megosztás az asztallal gombra. A CollabRater előbb megkérdez. Csak ez az egy üzenet kerül a csoporthoz.
+## Adj feladatot egyetlen botnak
+A privát képernyőn látod az MI botjait. Koppints egy bot mellett az írótáblára, írd be a feladatot, és küldd el. Az eredmény a privát képernyőre érkezik vissza.
+## Ha egy MI elhagyja az asztalt
+A privát beszélgetésed megmarad. Nyisd meg a menüt, és a Kerekasztal alatt megtalálod.
+
+# Kész munkák és eszközök
+## Kész munkák keresése, módosítása és letöltése
+Koppints a Közös terv melletti dobozos gombra, vagy a menüben a Kész munkák pontra. Ott van minden, amit a csapataid befejeztek, és a szerkesztőben megnyitott válaszok, elöl a legújabbakkal.
+Koppints az egyikre a megnyitásához. Azonnal módosíthatod, és magától mentődik. Letöltéshez koppints a mellette lévő nyílra, és válaszd a Word, a PDF vagy a szöveg lehetőséget. Ehhez nem kell MI.
+## Ablakok, amelyek maguktól bezárulnak
+Amikor egy csapat végez, a munkája magától megnyílik. 30 csendes másodperc után az ablak újra bezárul, hogy ne foglaljon helyet. Az utolsó tíz másodpercben az alkalmazás megkérdez.
+Maradjon nyitva: addig marad, amíg be nem zárod.
+Bezárás: azonnal bezárul.
+Ha nem teszel semmit, bezárul. A munkád mindig el van mentve, és semmi sem hagyja abba a futást.
+Érintés, görgetés vagy gépelés újraindítja a 30 másodpercet. Az az ablak, amelyet te nyitsz meg, soha nem zárul be magától. Az idő módosításához nyisd meg a Beállításokat, és keresd meg az Ablakok kezelése részt. 10 másodperctől 30 percig választhatsz.
+## Források
+A források az általad hozzáadott fájlok és azok a dolgok, amelyeket az MI-kkel megjegyeztetsz. 8 hüvelyknél nagyobb képernyőn a kész munkáid alatt vannak felsorolva. Ha ötnél több kész munkád van, félrehúzódnak. A plusz gombban minden eszközön mind megtalálható.
+## Eszközök
+Az eszközöket akkor teszed a táblára, amikor szükséged van rájuk. Nyisd meg a menüt, és koppints az Eszközök pontra. Koppints az egyikre, hogy a táblára kerüljön, és az X-ére, ha eltennéd.
+A listán a szövegszerkesztő, a keverőpult, a hangszerkesztő, a videószerkesztő, valamint a Google Meet, a Microsoft Teams és a Zoom videóhívásgombjai szerepelnek.
+## Hangok keverése
+A keverőpult 3, 5, 7, 11, 17 vagy 19 csatornás. Nyiss meg egy hangot egy csatornán, majd állítsd be, milyen hangos, mennyire van balra vagy jobbra, és mikor kezdődik. A Lejátszás gombbal meghallgatod, a Mentés WAV-ként gombbal megtartod. Androidos telefonokon és táblagépeken működik.
+## Hang vagy videó vágása
+A hangszerkesztőben levághatod a hang mindkét végét, módosíthatod a hangerejét, és hozzáadhatsz fel- és lekeverést. A videószerkesztőben levághatod a videó mindkét végét, és eltávolíthatod a hangját. A vágás egy pillanattal a választott pont előtt kezdődhet, mert egy videó csak teljes képkockánál kezdődhet. A saját fájljaid soha nem változnak meg. Mindkettő androidos telefonokon és táblagépeken működik.
+## Videóhívások: hogyan működnek
+A CollabRaternek nincsenek saját videóhívásai. A gombjai a Google Meetet, a Microsoft Teamst vagy a Zoomot nyitják meg. Ott a saját fiókodat használod, és a hívást az adott cég működteti, a saját feltételei és árai szerint.
+1. Nyisd meg a menüt, és koppints az Eszközök pontra.
+2. Koppints a Google Meet, a Microsoft Teams vagy a Zoom névre. A táblán nyílik meg.
+3. Koppints az Új hívás indítása gombra, vagy illeszd be a meghívóból a hivatkozást, és koppints a Csatlakozás a híváshoz gombra.
+4. A szolgáltatás a saját alkalmazásában nyílik meg, vagy a böngésződben, ha nincs meg az alkalmazás.
+5. Bármikor visszatérhetsz a CollabRaterbe. A csevegésed ott van, ahol hagytad.
+## Google Meet csatlakoztatása
+1. Telepítsd a Google Meet alkalmazást az alkalmazásboltodból, vagy használd a böngészőt.
+2. Jelentkezz be ott a Google-fiókoddal.
+3. A CollabRaterben nyisd meg a menüt, koppints az Eszközök, majd a Google Meet pontra, végül az Új hívás indítása gombra.
+4. A Google Meetben másold ki a hívás hivatkozását, és küldd el a többieknek.
+Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Így kezdődik: meet.google.com. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
+## Microsoft Teams csatlakoztatása
+1. Telepítsd a Microsoft Teams alkalmazást az alkalmazásboltodból, vagy használd a böngészőt.
+2. Jelentkezz be ott a Microsoft-fiókoddal.
+3. A CollabRaterben nyisd meg a menüt, koppints az Eszközök, majd a Microsoft Teams pontra, végül az Új hívás indítása gombra.
+4. A Teamsben indíts értekezletet, másold ki a hivatkozását, és küldd el a többieknek.
+Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Ez szerepel benne: teams.microsoft.com vagy teams.live.com. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
+## Zoom csatlakoztatása
+1. Telepítsd a Zoom alkalmazást az alkalmazásboltodból, vagy használd a böngészőt.
+2. Jelentkezz be ott a Zoom-fiókoddal.
+3. A CollabRaterben nyisd meg a menüt, koppints az Eszközök, majd a Zoom pontra, végül az Új hívás indítása gombra.
+4. A Zoomban másold ki a meghívó hivatkozását, és küldd el a többieknek.
+Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Ez szerepel benne: zoom.us. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
+## Beszélj hangosan az MI-iddel
+Ez androidos telefonokon és táblagépeken működik.
+1. Koppints a mikrofonra, és válaszd a Beszélgetés hangban lehetőséget.
+2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
+3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
+A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. A szavaidat a telefonod beszédszolgáltatása hallgatja.
+## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
+Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.
+Ha azt szeretnéd, hogy az MI-id elolvassanak egy Google-dokumentumot, egy Google-táblázatot vagy egy GitHub-fájlt:
+1. Oszd meg a fájlt úgy, hogy a hivatkozással bárki megnyithassa, és másold ki a hivatkozást.
+2. A CollabRaterben koppints a Google Docs vagy a GitHub pontra, illeszd be a hivatkozást, és koppints a Hozzáadás az üzenetemhez gombra.
+3. Írd be a kérdésedet, és küldd el.
+Az MI-k csak az adott fájl szavait olvassák. Nem tudnak böngészni a fiókodban, és semmit sem tudnak ott megváltoztatni.
+## E-mail írása
+1. Nyisd meg a menüt, koppints az Eszközök, majd az E-mail pontra.
+2. Írd be a címzettet, a tárgyat és az üzenetet.
+3. Koppints a Saját levelezőalkalmazás, a Gmail vagy az Outlook gombra. Ott megnyílik egy új e-mail a szavaiddal.
+4. Nézd át, és onnan küldd el.
+Kész munka e-mailben küldéséhez koppints a mellette lévő letöltési nyílra, majd a Küldés e-mailben pontra. A szerkesztőben ez a három pontos menüben van. A hosszú munka a vágólapra kerül, ezért illeszd be az e-mailbe. Ha Word- vagy PDF-fájlként küldenéd, előbb mentsd el a fájlt, aztán csatold az e-mailhez.
+A CollabRater soha nem jelentkezik be az e-mail-fiókodba, és soha nem látja a leveleidet. Az MI-k nem tudnak e-mailt olvasni vagy küldeni.
+
+# Munka kóddal
+## Kérj kódot
+Mondd el, mire van szükséged, és nevezd meg a programozási nyelvet. A kód külön dobozban jelenik meg, színekkel és egy Másolás gombbal.
+## Kód ellenőrzése
+Egy kódot tartalmazó válasz alatt koppints a Kód ellenőrzése gombra. A rendszer átnézi a kódot, és listát kapsz arról, mire figyelj. Mindig próbáld ki a kódot, mielőtt számítasz rá.
+
+# Projektek
+## Tarts egy munkát egy helyen
+Nyisd meg a Projektek részt, és koppints az Új projekt gombra. Egy projekt egy munka csevegéseit, dokumentumait és fájljait tartalmazza. Adj hozzá egy fájlt egyszer, és a projekt minden csevegésében használhatod.
+## Áthelyezés vagy törlés
+Csevegés áthelyezéséhez koppints mellette a három pontra, majd az Áthelyezés projektbe pontra. Egy projekt törlése eltávolítja a fájljait, de a csevegései és dokumentumai megmaradnak.
+
+# Csomagok és korlátok
+## Mit ad az ingyenes csomag
+Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod. Hirdetéseket is látsz.
+## Ha elfogynak az üzeneteid vagy az időd
+Az üzenetmező alatti doboz figyelmeztet, ha öt vagy kevesebb üzeneted, illetve ha egy óra vagy kevesebb időd maradt. Ha valamelyik elfogy, a doboz jelzi, melyik. Az üzenetek másnap indulnak újra, az idő hétfőn. A 20 üzenet csak a korlátozott ingyenes MI-knél számít. A fizetős csomagban egyik korlát sincs.
+## Hogyan számít az aktív idő
+Az idő csevegés közben telik, mindenkire együtt egyszer. Egy óra harminc bottal is egy óra. Szünetel, ha 10 percig semmi sem történik. A régi csevegéseket és terveket mindig elolvashatod, akkor is, ha elfogytak az óráid.
+## Mit ad a fizetős csomag
+A fizetős csomagban nincs időkorlát, nincs napi 20 üzenetes korlát, nincsenek hirdetések, és az asztalnál három helyett nyolc MI-nek van hely. Az árhoz nyisd meg a Beállítások, majd a Csomagok részt. A bolt fizetés előtt megmutatja a pontos végösszeget. Az ár a CollabRater szolgáltatást fedezi, az MI-modelleket nem. Az MI-cégek továbbra is maguk szabják meg a korlátaikat és díjaikat.
+## Lemondás
+Abban a boltban mondd le, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad. A CollabRater-fiók törlése nem állítja le a bolt terheléseit, ezért előbb ott mondd le.
+
+# Adatvédelem és biztonsági mentések
+## Hol tároljuk a munkádat
+A csevegéseid, privát beszélgetéseid, botjaid, dokumentumaid és kulcsaid zárolva maradnak ezen az eszközön. Az üzeneteid közvetlenül az eszközödről mennek azokhoz az MI-cégekhez, amelyek kulcsát hozzáadtad. Mindegyik a saját adatvédelmi szabályait követi.
+## Készíts biztonsági mentést
+1. Nyisd meg a Beállításokat, és keresd meg az Adatvédelem és adatok részt.
+2. Koppints a Biztonsági mentés gombra, és válassz legalább 8 karakteres jelszót.
+3. Mentsd a fájlt biztonságos helyre, ettől az eszköztől távol.
+A mentés elveszett jelszava nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben. A privát beszélgetések, a botok és a kész munkák benne vannak.
+## Biztonsági mentés a saját felhődbe
+Az a másolat, amely csak a telefonon van, a telefonnal együtt elvész. Nyisd meg a Beállításokat, keresd meg az Adatvédelem és adatok részt, és koppints a Biztonsági mentés a felhőmbe gombra. A CollabRater előbb zárolja a fájlt a jelszavaddal. Aztán a telefon megkérdezi, hová tegye. Válaszd a Google Drive-ot, a OneDrive-ot vagy a telefonodon lévő más tárolóalkalmazást.
+A tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A B² nem őriz másolatot, és nem tudja megnyitni a fájlt. A visszahozásához koppints a Visszaállítás gombra, és válaszd ki a fájlt ugyanarról a helyről.
+## Mentés visszaállítása
+Nyisd meg a Beállításokat, koppints a Visszaállítás gombra, válaszd ki a fájlt, és írd be a jelszavát. Az eszközön már meglévő dolgokból semmi sem törlődik.
+## Csevegések vagy a fiókod törlése
+Az eszközön lévő összes csevegés törléséhez nyisd meg a Beállításokat, és koppints a Minden csevegés törlése gombra. A fiókod törléséhez nyisd meg A fiókod részt, és koppints a Fiókom törlése gombra. Egyik sem vonható vissza.
+
+# Biztonság
+## Mi nem megengedett
+A CollabRatert nem használhatod fenyegetésre, sem arra, hogy bárkinek ártást tervezz vagy okozz. Az üzeneteket küldés előtt ellenőrizzük. Ha egyet megállítunk, az alkalmazás megmondja, miért. A sötét vagy erőszakos történetek megengedettek, de az emberek bántására vonatkozó valódi útmutatások nem.
+## Ha te vagy valaki más veszélyben van
+Hívd a helyi segélyhívó számot. A CollabRater nem segélyszolgálat, és senki nem figyel minden csevegést.
+## Fiók bejelentése
+Ha úgy gondolod, hogy egy fiók 18 év alattihoz tartozik, nyisd meg a Beállításokat, és koppints a Fiók bejelentése gombra. Minden bejelentést ember néz át.
+## Ha a fiókodat letiltották
+Egy fiók letiltható, ha úgy tűnik, hogy 18 év alattihoz tartozik. Ha 18 éves vagy idősebb vagy, koppints a Fiókom feloldása gombra, erősítsd meg e-mailben, és fizess kártyával egyszeri 50 amerikai centet. Ha a fiókot ember tiltotta le, embernek kell újra átnéznie.
+
+# Beállítások
+## Alakítsd a magadévá
+A Beállításokban van a nyelv, a világos vagy sötét megjelenés, a betűtípus, a szövegméret, a válaszok hossza és az a nyelv, amelyen az MI-k válaszolnak. Az állandó utasítások minden csevegésbe bekerülnek, ezért írj oda mindent, amit különben folyton ismételnél.
+## Speciális beállítások
+A kreativitás óvatosabbá vagy meglepőbbé teszi a válaszokat. A leghosszabb válasz azt szabja meg, mennyit írhat egy MI egyszerre. A legtöbben mindkettőt hagyhatják úgy, ahogy van.
+
+# Hibaelhárítás
+## Az alkalmazás lassú, vagy sokáig nyílik meg
+1. Zárd be a többi alkalmazást, amelyet nem használsz.
+2. Indítsd újra az eszközt.
+3. Ellenőrizd a szabad helyet. A majdnem tele eszköz lelassul.
+4. Telepítsd a legújabb frissítéseket.
+A memóriakártya több helyet ad a fájloknak, de nem növeli a működéshez használt memóriát.
+## Egy MI nem válaszol
+Olvasd el a helyén látható rövid üzenetet. Megmondja, hogy az MI elérte a korlátját, nem érhető el, vagy nem fogadta el a kulcsodat. A többi MI folytatja. Várhatsz, választhatsz másik MI-t, vagy használhatsz saját kulcsot.
+## Nem érkezik meg a kódot tartalmazó e-mail
+Ellenőrizd, hogy helyesen írtad-e be az e-mail-címedet, aztán nézd meg a levélszemét mappát. Várj egy percet, mielőtt új kódot kérsz. Csak a legújabb kód működik.
+## Nem fogadja el a kulcsomat
+Másold ki újra a teljes kulcsot, szóközök nélkül. Ellenőrizd, hogy van-e pénz a fiókodon az adott cégnél. Ha így sem megy, hozz létre új kulcsot a cég kulcsoldalán.
+## Nem működik a mikrofon
+Ellenőrizd, hogy az eszközöd engedélyezi-e a hangalapú gépelést. Telefonon a billentyűzet mikrofonja is működik.
+## Nincs hang
+Hangosítsd fel a média hangerejét. Ha az eszközön nincsenek hangok, adj hozzá egyet a szövegfelolvasási beállításaiban.
+## Eltűntek a csevegéseim
+A csevegések azon az eszközön maradnak, amelyen készültek, az ideiglenes csevegéseket pedig soha nem mentjük el. Ha van biztonsági mentésed, használd a Beállításokban a Visszaállítás gombot.
+
+# Kérdések és válaszok
+## A CollabRater MI?
+Nem. A CollabRater az a hely, ahol különböző cégek MI-jei együtt dolgoznak. Az MI-ket ezek a cégek készítik és működtetik.
+## Ingyenes?
+Van ingyenes csomag, korlátokkal és hirdetésekkel. A fizetős csomag megszünteti az időkorlátot, a napi üzenetkorlátot és a hirdetéseket.
+## Kell bankkártya az induláshoz?
+Nem. Az e-mail-címeddel jelentkezel be, és megerősíted, hogy 18 éves vagy idősebb vagy. Fizetési mód csak akkor kell, ha a fizetős csomagot választod. Az MI-cégek a fizetős kulcsokhoz saját maguk is kérhetnek kártyát.
+## Miért használjak egynél több MI-t?
+Minden MI másban jó, és az egyik észreveheti, ami a másik figyelmét elkerülte. Ettől még mind tévedhet, ezért a fontos dolgokat ellenőrizd.
+## Miért kér pénzt a CollabRater?
+A szolgáltatásért: a közös térért, ahol az MI-id együtt dolgoznak. Az MI-modellekért nem kér pénzt.
+## Már fizetek a Claude-ért vagy a Google AI-ért. Használhatom itt?
+Igen, ha a csomagod tartalmaz keretet. A Claude Max, Ultra és Team tartalmaz, ahogy a Google AI Pro és Ultra is. A lépéseket A saját kulcsaid részben találod.
+## Már fizetek a ChatGPT-ért. Használhatom itt?
+Még nem. Az OpenAI engedi, hogy jóváhagyott alkalmazások ChatGPT-csomagot használjanak, de a CollabRater ma nincs köztük. Egyelőre kulcs kell, és annak használatát az OpenAI külön számlázza. Soha ne írd be a ChatGPT-jelszavadat a CollabRaterbe.
+## Látjátok a csevegéseimet?
+Nem. A csevegéseidet a te eszközöd tárolja, nem mi. Az üzeneteid közvetlenül azokhoz az MI-cégekhez mennek, amelyek kulcsát hozzáadtad. Ezeknek az MI-knek az egyike előbb biztonsági szempontból ellenőrzi őket.
+## Látják az MI-cégek a csevegéseimet?
+Igen. Minden MI, amelyet használsz, megkapja a beszélgetést, különben nem tudna válaszolni. Minden cégnek saját adatvédelmi szabályai vannak.
+## Működik internet nélkül?
+Megnyithatod a csevegéseidet és a terveidet, és írhatsz a szerkesztőben. Az MI-khez internet kell.
+## Használhatom több eszközön is?
+Igen. Egy fiók és egy csomag minden eszközödön működik. A csevegések azon az eszközön maradnak, amelyen készültek, hacsak nem viszed át őket biztonsági mentéssel.
+## Miért fogytak el az óráim?
+Az ingyenes csomagban hetente 10 aktív óra van. Hétfőn indulnak újra. A fizetős csomagban nincs időkorlát.
+## Miért írta egy MI, hogy elérte a korlátját?
+Ezt a korlátot az MI cége szabja meg, nem a CollabRater. Próbáld később, válassz másik MI-t, vagy használj saját kulcsot.
+## Ki felel azért, amit készítek?
+Te. Te döntöd el, mit készítesz a CollabRaterben, és hogyan használod, osztod meg vagy adod el. Ellenőrizd, hogy igaz és jogszerű-e, és nem másé-e.
+## Tévedhetnek az MI-k?
+Igen. Az MI-k magabiztosnak tűnhetnek, és mégis tévedhetnek. Használd az Őrszemet, nyisd meg a forrásokat, és egészségügyi, jogi vagy pénzügyi kérdésben fordulj szakemberhez.
+## Használhatom olyan történethez, amelyben erőszak van?
+Igen, kitalált történetekhez. A Beállításokban, az Erőszak a történetekben résznél választhatod ki, mennyire lehet erős. Minden MI-cégnek saját szabályai is vannak.
+## Használhatja a gyerekem?
+Nem. A CollabRater felnőtteknek készült, 18 éves kortól.
+## Milyen nyelveken beszél?
+Az alkalmazás 33 nyelven érhető el: az Európai Unió mind a 24 hivatalos nyelvén, valamint arabul, bengáliul, egyszerűsített és hagyományos kínaiul, hindiül, japánul, oroszul, törökül és ukránul. A nyelv váltásához nyisd meg a menüt, koppints a Több, majd a Beállítások, végül a Nyelv pontra. Az MI-k válaszaihoz sokkal több nyelv közül választhatsz.
+## Hogyan mondhatom le?
+Abban a boltban, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad.
+## Hogyan tüntethetem el a hirdetéseket?
+A fizetős csomagban nincsenek hirdetések.
+## Hogyan frissíthetem az alkalmazást?
+Nyisd meg az alkalmazásboltodat, keresd meg a CollabRatert, és válaszd a Frissítés lehetőséget. A csevegéseid megmaradnak.
