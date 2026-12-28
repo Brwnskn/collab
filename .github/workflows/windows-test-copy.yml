@@ -1,9 +1,9 @@
 name: Windows test copy
 
+# GitHub time costs Carl money. This starts only when Claude pushes to this one branch, after Carl says so.
 on:
   push:
-    branches-ignore: [apple-app, linux-app]
-    paths: ['app/**', 'server/**', '.github/workflows/windows-test-copy.yml']
+    branches: [build-windows]
 
 permissions:
   contents: read

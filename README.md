@@ -70,7 +70,7 @@ On your own computer, codes are printed in the terminal instead of emailed.
 
 ## Try the Windows test copy
 
-GitHub builds a test copy each time the app changes.
+GitHub time costs money, so nothing builds by itself. A copy is built only when the code is pushed to the branch `build-android`, `build-windows` or `build-linux`, after Carl says so.
 
 1. On github.com, open this repository and choose Actions.
 2. Open the newest green run of "Windows test copy".

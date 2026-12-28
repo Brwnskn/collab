@@ -3,8 +3,7 @@ name: Linux test copy
 on:
   workflow_dispatch:
   push:
-    branches-ignore: [apple-app]
-    paths: ['app/**', 'tools/**', '.github/workflows/linux-test-copy.yml']
+    branches: [build-linux]
 
 permissions:
   contents: read

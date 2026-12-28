@@ -1,9 +1,9 @@
 name: Android test copy
 
+# GitHub time costs Carl money. This starts only when Claude pushes to this one branch, after Carl says so.
 on:
   push:
-    branches-ignore: [apple-app, linux-app]
-    paths: ['app/**', 'tools/**', '.github/workflows/android-test-copy.yml']
+    branches: [build-android]
 
 permissions:
   contents: read
@@ -34,6 +34,8 @@ jobs:
 
   android:
     needs: check
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 60
     defaults:
@@ -89,6 +91,14 @@ jobs:
           path: /tmp/CollabRater-Android-test-copy.apk
           if-no-files-found: error
           retention-days: 30
+      # Also put on a branch of its own, holding only this file, so Claude can fetch it and hand it to Carl in the chat.
+      - name: Leave the finished copy where Claude can fetch it
+        run: |
+          cd "$(mktemp -d)"
+          git init -q -b android-download
+          cp /tmp/CollabRater-Android-test-copy.apk .
+          git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Android test copy of ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-download
       - name: Pictures of the app
         if: always()
         uses: actions/upload-artifact@v4
