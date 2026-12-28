@@ -565,7 +565,7 @@
   "testerWrong": "Dak il-kodiċi mhux għal dan l-apparat, jew intemm.",
   "testerOpen": "Iftaħ CollabRater",
   "aisDiffer": "Mhux l-IA kollha huma l-istess",
-  "aisDifferBody": "Kull waħda għandha l-punti b’saħħithom tagħha, mela ara għalxiex hi tajba qabel tagħżel.",
+  "aisDifferBody": "Kull waħda għandha punti b’saħħithom u punti dgħajfa. Aħseb x’għandek bżonn, imbagħad agħżel l-IA li l-aktar huma adattati għax-xogħol.",
   "goodLaw": "liġi",
   "goodMedicine": "mediċina",
   "example": "Eżempju: {what}",

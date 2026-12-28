@@ -565,7 +565,7 @@
   "testerWrong": "Koden er ikke til denne enhed, eller den er udløbet.",
   "testerOpen": "Åbn CollabRater",
   "aisDiffer": "AI’er er ikke ens",
-  "aisDifferBody": "Hver har sine egne styrker, så se, hvad den er god til, før du vælger.",
+  "aisDifferBody": "Hver har styrker og svagheder. Tænk over, hvad du har brug for, og vælg så de AI’er, der passer bedst til opgaven.",
   "goodLaw": "jura",
   "goodMedicine": "medicin",
   "example": "Eksempel: {what}",

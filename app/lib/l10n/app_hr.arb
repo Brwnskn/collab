@@ -565,7 +565,7 @@
   "testerWrong": "Taj kod nije za ovaj uređaj ili je istekao.",
   "testerOpen": "Otvori CollabRater",
   "aisDiffer": "Nisu sve AI iste",
-  "aisDifferBody": "Svaka ima svoje jake strane, zato prije odabira pogledaj za što je dobra.",
+  "aisDifferBody": "Svaka ima jake i slabe strane. Razmisli što ti treba, a zatim odaberi AI koje najbolje odgovaraju zadatku.",
   "goodLaw": "pravo",
   "goodMedicine": "medicina",
   "example": "Primjer: {what}",

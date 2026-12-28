@@ -992,7 +992,7 @@
   "testerWrong": "That code isn’t for this device, or it has ended.",
   "testerOpen": "Open CollabRater",
   "aisDiffer": "Not all AIs are the same",
-  "aisDifferBody": "Each one has its own strengths, so look at what it is good for before you choose.",
+  "aisDifferBody": "Each one has strengths and weaknesses. Think about what you need, then choose the AIs that best suit the job.",
   "goodLaw": "law",
   "goodMedicine": "medicine",
   "example": "Example: {what}",

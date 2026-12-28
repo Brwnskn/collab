@@ -565,7 +565,7 @@
   "testerWrong": "Koden är inte för den här enheten, eller så har den gått ut.",
   "testerOpen": "Öppna CollabRater",
   "aisDiffer": "Alla AI:er är inte likadana",
-  "aisDifferBody": "Var och en har sina egna styrkor, så se vad den är bra på innan du väljer.",
+  "aisDifferBody": "Var och en har styrkor och svagheter. Tänk på vad du behöver och välj sedan de AI:er som passar uppgiften bäst.",
   "goodLaw": "juridik",
   "goodMedicine": "medicin",
   "example": "Exempel: {what}",

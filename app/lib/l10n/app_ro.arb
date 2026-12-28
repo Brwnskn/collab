@@ -565,7 +565,7 @@
   "testerWrong": "Codul nu este pentru acest dispozitiv sau a expirat.",
   "testerOpen": "Deschide CollabRater",
   "aisDiffer": "Nu toate IA-urile sunt la fel",
-  "aisDifferBody": "Fiecare are punctele sale forte, așa că uită-te la ce este bun înainte să alegi.",
+  "aisDifferBody": "Fiecare are puncte forte și puncte slabe. Gândește-te de ce ai nevoie, apoi alege IA-urile cele mai potrivite pentru sarcină.",
   "goodLaw": "drept",
   "goodMedicine": "medicină",
   "example": "Exemplu: {what}",

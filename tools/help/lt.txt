@@ -82,7 +82,7 @@ Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalb
 
 # Tavo DI komanda
 ## Ne visi DI yra vienodi
-Kiekvienas turi savo stipriųjų pusių, todėl prieš rinkdamasis pažiūrėk, kam jis tinka.
+Kiekvienas turi stipriųjų ir silpnųjų pusių. Pagalvok, ko tau reikia, ir rinkis DI, kurie geriausiai tinka užduočiai.
 ChatGPT: bendram naudojimui, matematikai, programavimui, teisė, medicina. Pavyzdys: žingsnis po žingsnio išspręsti sunkų matematikos uždavinį.
 Claude: rašymui, programavimui, matematikai, teisė, medicina. Pavyzdys: sukurti programėlę su „Flutter“ arba pataisyti ilgą ataskaitą.
 Gemini: bendram naudojimui, matematikai, teisė, medicina. Pavyzdys: paaiškinti matematikos ar gamtos mokslų temą.

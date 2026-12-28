@@ -565,7 +565,7 @@
   "testerWrong": "Ta koda ni za to napravo ali pa je potekla.",
   "testerOpen": "Odpri CollabRater",
   "aisDiffer": "Niso vsi UI enaki",
-  "aisDifferBody": "Vsak ima svoje prednosti, zato pred izbiro poglej, za kaj je dober.",
+  "aisDifferBody": "Vsak ima prednosti in slabosti. Premisli, kaj potrebuješ, nato izberi UI, ki so za nalogo najprimernejši.",
   "goodLaw": "pravo",
   "goodMedicine": "medicina",
   "example": "Primer: {what}",

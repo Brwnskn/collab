@@ -82,7 +82,7 @@ Faigheann an IS nua an comhrá grúpa roimhe seo, an méid de is féidir léi a 
 
 # D’fhoireann IS
 ## Níl gach IS mar an gcéanna
-Tá a láidreachtaí féin ag gach ceann, mar sin féach cad chuige a bhfuil sí go maith sula roghnaíonn tú.
+Tá láidreachtaí agus laigí ag gach ceann. Smaoinigh ar a bhfuil uait, ansin roghnaigh na cinn is fearr a oireann don obair.
 ChatGPT: úsáid ghinearálta, matamaitic, códú, dlí, leigheas. Sampla: fadhb dheacair mhata a réiteach céim ar chéim.
 Claude: scríbhneoireacht, códú, matamaitic, dlí, leigheas. Sampla: aip a thógáil in Flutter, nó tuarascáil fhada a chur in eagar.
 Gemini: úsáid ghinearálta, matamaitic, dlí, leigheas. Sampla: ábhar mata nó eolaíochta a mhíniú.

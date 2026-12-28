@@ -565,7 +565,7 @@
   "testerWrong": "Šis kods nav šai ierīcei vai ir beidzies.",
   "testerOpen": "Atvērt CollabRater",
   "aisDiffer": "Ne visi MI ir vienādi",
-  "aisDifferBody": "Katram ir savas stiprās puses, tāpēc pirms izvēles apskati, kam tas ir piemērots.",
+  "aisDifferBody": "Katram ir stiprās un vājās puses. Padomā, kas tev vajadzīgs, un tad izvēlies MI, kas uzdevumam der vislabāk.",
   "goodLaw": "tiesības",
   "goodMedicine": "medicīna",
   "example": "Piemērs: {what}",

@@ -565,7 +565,7 @@
   "testerWrong": "这个启用码不适用于此设备，或已失效。",
   "testerOpen": "打开 CollabRater",
   "aisDiffer": "并非所有 AI 都一样",
-  "aisDifferBody": "每个 AI 都有自己的长处，选择之前请先看看它擅长什么。",
+  "aisDifferBody": "每个 AI 都有长处和短处。先想想你需要什么，再选择最适合这项工作的 AI。",
   "goodLaw": "法律",
   "goodMedicine": "医学",
   "example": "例如：{what}",

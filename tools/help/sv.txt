@@ -82,7 +82,7 @@ Den nya AI:n får det tidigare gruppsamtalet, så mycket den kan ta emot. Om sam
 
 # Ditt AI-team
 ## Alla AI:er är inte likadana
-Var och en har sina egna styrkor, så se vad den är bra på innan du väljer.
+Var och en har styrkor och svagheter. Tänk på vad du behöver och välj sedan de AI:er som passar uppgiften bäst.
 ChatGPT: allmän användning, matematik, programmering, juridik, medicin. Exempel: lösa ett svårt matteproblem steg för steg.
 Claude: skrivande, programmering, matematik, juridik, medicin. Exempel: bygga en app i Flutter eller redigera en lång rapport.
 Gemini: allmän användning, matematik, juridik, medicin. Exempel: förklara ett ämne i matematik eller naturvetenskap.

@@ -565,7 +565,7 @@
   "testerWrong": "Esse código não é para este dispositivo ou já terminou.",
   "testerOpen": "Abrir o CollabRater",
   "aisDiffer": "As IA não são todas iguais",
-  "aisDifferBody": "Cada uma tem os seus pontos fortes, por isso vê para que serve melhor antes de escolheres.",
+  "aisDifferBody": "Cada uma tem pontos fortes e pontos fracos. Pensa no que precisas e depois escolhe as IA mais adequadas à tarefa.",
   "goodLaw": "direito",
   "goodMedicine": "medicina",
   "example": "Exemplo: {what}",

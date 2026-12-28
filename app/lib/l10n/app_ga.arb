@@ -565,7 +565,7 @@
   "testerWrong": "Ní don ghléas seo an cód sin, nó tá sé as feidhm.",
   "testerOpen": "Oscail CollabRater",
   "aisDiffer": "Níl gach IS mar an gcéanna",
-  "aisDifferBody": "Tá a láidreachtaí féin ag gach ceann, mar sin féach cad chuige a bhfuil sí go maith sula roghnaíonn tú.",
+  "aisDifferBody": "Tá láidreachtaí agus laigí ag gach ceann. Smaoinigh ar a bhfuil uait, ansin roghnaigh na cinn is fearr a oireann don obair.",
   "goodLaw": "dlí",
   "goodMedicine": "leigheas",
   "example": "Sampla: {what}",

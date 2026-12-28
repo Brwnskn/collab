@@ -509,7 +509,7 @@ testerPaste|Paste your code|Code einfügen
 testerWrong|That code isn’t for this device, or it has ended.|Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.
 testerOpen|Open CollabRater|CollabRater öffnen
 aisDiffer|Not all AIs are the same|Nicht alle KIs sind gleich
-aisDifferBody|Each one has its own strengths, so look at what it is good for before you choose.|Jede hat ihre eigenen Stärken. Schau also vor der Auswahl, wofür sie gut ist.
+aisDifferBody|Each one has strengths and weaknesses. Think about what you need, then choose the AIs that best suit the job.|Jede hat Stärken und Schwächen. Überleg dir, was du brauchst, und wähle dann die KIs, die am besten zur Aufgabe passen.
 goodLaw|law|Recht
 goodMedicine|medicine|Medizin
 example|Example: {what}|Beispiel: {what}

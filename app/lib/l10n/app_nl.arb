@@ -565,7 +565,7 @@
   "testerWrong": "Die code is niet voor dit apparaat, of is verlopen.",
   "testerOpen": "CollabRater openen",
   "aisDiffer": "Niet alle AI’s zijn hetzelfde",
-  "aisDifferBody": "Elke AI heeft eigen sterke punten, dus kijk waar die goed in is voordat je kiest.",
+  "aisDifferBody": "Elke AI heeft sterke en zwakke punten. Bedenk wat je nodig hebt en kies dan de AI’s die het best bij de taak passen.",
   "goodLaw": "recht",
   "goodMedicine": "geneeskunde",
   "example": "Voorbeeld: {what}",

@@ -565,7 +565,7 @@
   "testerWrong": "See kood ei ole selle seadme jaoks või on aegunud.",
   "testerOpen": "Ava CollabRater",
   "aisDiffer": "Kõik TI-d ei ole ühesugused",
-  "aisDifferBody": "Igaühel on oma tugevused, nii et vaata enne valimist, milleks see hea on.",
+  "aisDifferBody": "Igaühel on tugevused ja nõrkused. Mõtle, mida sul on vaja, ja vali siis TI-d, mis sobivad ülesandeks kõige paremini.",
   "goodLaw": "õigus",
   "goodMedicine": "meditsiin",
   "example": "Näide: {what}",

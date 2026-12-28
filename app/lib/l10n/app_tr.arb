@@ -565,7 +565,7 @@
   "testerWrong": "Bu kod bu cihaz için değil veya süresi dolmuş.",
   "testerOpen": "CollabRater’ı aç",
   "aisDiffer": "Yapay zekâların hepsi aynı değildir",
-  "aisDifferBody": "Her birinin güçlü yanları farklıdır, bu yüzden seçmeden önce neye uygun olduğuna bak.",
+  "aisDifferBody": "Her birinin güçlü ve zayıf yanları vardır. Neye ihtiyacın olduğunu düşün, sonra işe en uygun yapay zekâları seç.",
   "goodLaw": "hukuk",
   "goodMedicine": "tıp",
   "example": "Örnek: {what}",

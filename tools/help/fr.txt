@@ -81,7 +81,7 @@ Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre
 La nouvelle IA reçoit la conversation de groupe précédente, autant qu’elle peut en prendre. Si elle est trop longue, une ligne t’indique qu’elle n’a reçu que la partie la plus récente. La conversation entière reste toujours sur ton appareil. La nouvelle IA connaît le nom des fichiers ajoutés avant, mais pas leur contenu. Pour en envoyer un, touche le bouton plus, puis Sources. Avec une IA payante, envoyer la conversation précédente peut augmenter le coût.
 # Ton équipe d’IA
 ## Les IA ne sont pas toutes pareilles
-Chacune a ses points forts, alors regarde à quoi elle convient avant de choisir.
+Chacune a des points forts et des points faibles. Réfléchis à ce dont tu as besoin, puis choisis les IA les mieux adaptées à la tâche.
 ChatGPT : usage général, maths, programmation, droit, médecine. Exemple : résoudre un problème de maths difficile étape par étape.
 Claude : écriture, programmation, maths, droit, médecine. Exemple : créer une application en Flutter ou retravailler un long rapport.
 Gemini : usage général, maths, droit, médecine. Exemple : expliquer un sujet de maths ou de sciences.

@@ -82,7 +82,7 @@ Den nye AI får den tidligere gruppesamtale, så meget den kan rumme. Er samtale
 
 # Dit AI-hold
 ## AI’er er ikke ens
-Hver har sine egne styrker, så se, hvad den er god til, før du vælger.
+Hver har styrker og svagheder. Tænk over, hvad du har brug for, og vælg så de AI’er, der passer bedst til opgaven.
 ChatGPT: almindelig brug, matematik, programmering, jura, medicin. Eksempel: løse en svær matematikopgave trin for trin.
 Claude: skrivning, programmering, matematik, jura, medicin. Eksempel: bygge en app i Flutter eller rette en lang rapport.
 Gemini: almindelig brug, matematik, jura, medicin. Eksempel: forklare et emne i matematik eller naturvidenskab.

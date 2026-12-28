@@ -565,7 +565,7 @@
   "testerWrong": "Der Code gehört nicht zu diesem Gerät oder ist abgelaufen.",
   "testerOpen": "CollabRater öffnen",
   "aisDiffer": "Nicht alle KIs sind gleich",
-  "aisDifferBody": "Jede hat ihre eigenen Stärken. Schau also vor der Auswahl, wofür sie gut ist.",
+  "aisDifferBody": "Jede hat Stärken und Schwächen. Überleg dir, was du brauchst, und wähle dann die KIs, die am besten zur Aufgabe passen.",
   "goodLaw": "Recht",
   "goodMedicine": "Medizin",
   "example": "Beispiel: {what}",

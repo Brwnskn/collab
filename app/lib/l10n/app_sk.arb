@@ -565,7 +565,7 @@
   "testerWrong": "Tento kód nie je pre toto zariadenie alebo už vypršal.",
   "testerOpen": "Otvoriť CollabRater",
   "aisDiffer": "Nie všetky AI sú rovnaké",
-  "aisDifferBody": "Každá má svoje silné stránky, preto sa pred výberom pozri, na čo sa hodí.",
+  "aisDifferBody": "Každá má silné a slabé stránky. Premysli si, čo potrebuješ, a potom vyber tie AI, ktoré sa na danú úlohu hodia najlepšie.",
   "goodLaw": "právo",
   "goodMedicine": "medicína",
   "example": "Príklad: {what}",

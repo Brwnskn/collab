@@ -565,7 +565,7 @@
   "testerWrong": "Ten kod nie jest dla tego urządzenia albo wygasł.",
   "testerOpen": "Otwórz CollabRater",
   "aisDiffer": "Nie wszystkie AI są takie same",
-  "aisDifferBody": "Każde ma swoje mocne strony, więc przed wyborem sprawdź, do czego się nadaje.",
+  "aisDifferBody": "Każde ma mocne i słabe strony. Zastanów się, czego potrzebujesz, a potem wybierz te AI, które najlepiej pasują do zadania.",
   "goodLaw": "prawo",
   "goodMedicine": "medycyna",
   "example": "Przykład: {what}",

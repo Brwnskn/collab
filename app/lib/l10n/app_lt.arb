@@ -565,7 +565,7 @@
   "testerWrong": "Šis kodas skirtas ne šiam įrenginiui arba jo galiojimas baigėsi.",
   "testerOpen": "Atidaryti CollabRater",
   "aisDiffer": "Ne visi DI yra vienodi",
-  "aisDifferBody": "Kiekvienas turi savo stipriųjų pusių, todėl prieš rinkdamasis pažiūrėk, kam jis tinka.",
+  "aisDifferBody": "Kiekvienas turi stipriųjų ir silpnųjų pusių. Pagalvok, ko tau reikia, ir rinkis DI, kurie geriausiai tinka užduočiai.",
   "goodLaw": "teisė",
   "goodMedicine": "medicina",
   "example": "Pavyzdys: {what}",

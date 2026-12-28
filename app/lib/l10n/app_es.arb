@@ -565,7 +565,7 @@
   "testerWrong": "Ese código no es para este dispositivo o ha caducado.",
   "testerOpen": "Abrir CollabRater",
   "aisDiffer": "No todas las IA son iguales",
-  "aisDifferBody": "Cada una tiene sus puntos fuertes, así que mira para qué es buena antes de elegir.",
+  "aisDifferBody": "Cada una tiene puntos fuertes y débiles. Piensa en lo que necesitas y elige las IA que mejor se adapten a la tarea.",
   "goodLaw": "derecho",
   "goodMedicine": "medicina",
   "example": "Ejemplo: {what}",

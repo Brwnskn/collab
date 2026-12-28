@@ -82,7 +82,7 @@ La IA nueva recibe la conversación anterior del grupo, hasta donde le quepa. Si
 
 # Tu equipo de IA
 ## No todas las IA son iguales
-Cada una tiene sus puntos fuertes, así que mira para qué es buena antes de elegir.
+Cada una tiene puntos fuertes y débiles. Piensa en lo que necesitas y elige las IA que mejor se adapten a la tarea.
 ChatGPT: uso general, matemáticas, programación, derecho, medicina. Ejemplo: resolver un problema difícil de matemáticas paso a paso.
 Claude: escritura, programación, matemáticas, derecho, medicina. Ejemplo: crear una app en Flutter o corregir un informe largo.
 Gemini: uso general, matemáticas, derecho, medicina. Ejemplo: explicar un tema de matemáticas o de ciencias.

@@ -565,7 +565,7 @@
   "testerWrong": "Ez a kód nem ehhez az eszközhöz tartozik, vagy lejárt.",
   "testerOpen": "CollabRater megnyitása",
   "aisDiffer": "Nem minden MI egyforma",
-  "aisDifferBody": "Mindegyiknek megvan a maga erőssége, ezért választás előtt nézd meg, miben jó.",
+  "aisDifferBody": "Mindegyiknek vannak erősségei és gyengéi. Gondold át, mire van szükséged, majd válaszd a feladathoz legjobban illő MI-ket.",
   "goodLaw": "jog",
   "goodMedicine": "orvostudomány",
   "example": "Példa: {what}",

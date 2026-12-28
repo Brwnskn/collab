@@ -82,7 +82,7 @@ Yeni yapay zekâ önceki grup konuşmasını alabildiği kadarıyla alır. Konu�
 
 # Yapay zekâ ekibin
 ## Yapay zekâların hepsi aynı değildir
-Her birinin güçlü yanları farklıdır, bu yüzden seçmeden önce neye uygun olduğuna bak.
+Her birinin güçlü ve zayıf yanları vardır. Neye ihtiyacın olduğunu düşün, sonra işe en uygun yapay zekâları seç.
 ChatGPT: genel kullanım, matematik, kodlama, hukuk, tıp. Örnek: zor bir matematik problemini adım adım çözmek.
 Claude: yazma, kodlama, matematik, hukuk, tıp. Örnek: Flutter ile uygulama yapmak veya uzun bir raporu düzenlemek.
 Gemini: genel kullanım, matematik, hukuk, tıp. Örnek: bir matematik veya bilim konusunu açıklamak.
