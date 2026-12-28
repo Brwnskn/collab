@@ -23,7 +23,7 @@ The last full app test run was commit 6127cac: 99 of 99 passed. Later commits ch
 | R18 | Language chosen before registration | IMPLEMENTED — NOT TESTED |
 | R19 | Terms acceptance recorded on the server | NOT STARTED |
 | R20 | 60-second recovery and suggested replacement | NOT STARTED |
-| R21 | Android 7 and newer | TEST PASSED (pretend phones only) |
+| R21 | Android 9 and newer (Carl changed it from Android 7 on Dec 28, 2026) | IMPLEMENTED, NOT TESTED (Android 7 and 15 passed on pretend phones before) |
 | R22 | Windows 10 and newer | TEST PASSED (automated only) |
 | R23 | iPhone, iPad, Mac | BLOCKED (old code, needs an Apple account) |
 | R24 | Payments | BLOCKED (needs accounts) |

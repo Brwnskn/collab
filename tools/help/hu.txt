@@ -3,7 +3,7 @@
 Köszönjük, hogy teszteled a CollabRatert. Használd egy hétig úgy, ahogy egyébként is használnád, és írd meg Carlnak, mi nem működik, és mi hangzik rosszul a nyelveden. Az alkalmazás ezen a héten nem változik.
 A teszt 18 éves vagy idősebb felnőtteknek szól. A példányod privát, ezért kérjük, ne add tovább.
 ## A tesztpéldány telepítése
-1. Android 7 vagy újabb rendszeren nyisd meg a kapott fájlt. Ha az Android kérdezi, engedélyezd a telepítést ebből a forrásból. Windowson kattints a fájlra a jobb gombbal, válaszd az összes fájl kibontását, nyisd meg az új mappát, és indítsd el a collabrater.exe fájlt.
+1. Android 9 vagy újabb rendszeren nyisd meg a kapott fájlt. Ha az Android kérdezi, engedélyezd a telepítést ebből a forrásból. Windowson kattints a fájlra a jobb gombbal, válaszd az összes fájl kibontását, nyisd meg az új mappát, és indítsd el a collabrater.exe fájlt.
 2. Az Android vagy a Windows figyelmeztethet, mert a tesztpéldány nem áruházból származik. Csak akkor folytasd, ha a fájl Carltól jött.
 3. Nyisd meg az alkalmazást. Az első oldal egy számot mutat. Koppints a „Másolás” gombra, és küldd el a számot Carlnak.
 4. Illeszd be a kódot, amelyet visszaküld, majd koppints a „CollabRater megnyitása” gombra. A kód csak azon az eszközön működik, és egy megadott napon lejár.
@@ -35,7 +35,7 @@ Minden javítás egyszerre jön, a teszthét után.
 1. Nyisd meg az eszközöd alkalmazásboltját, és keresd meg a CollabRatert, egy szóba írva.
 2. Válaszd a Telepítés lehetőséget, és várd meg, amíg befejeződik.
 3. Nyisd meg a CollabRatert. Betöltés közben a nyitóoldalt látod, utána bejelentkezhetsz.
-A CollabRater Windowson és Android 7-es vagy újabb rendszeren működik.
+A CollabRater Windowson és Android 9-es vagy újabb rendszeren működik.
 ## Hozd létre a fiókodat
 1. Válaszd a Fiók létrehozása lehetőséget.
 2. Válaszd ki a születésed hónapját és évét, jelöld be a négyzetet, amely szerint 18 éves vagy idősebb vagy, majd koppints a Tovább gombra. A születési dátumodat nem mentjük el.

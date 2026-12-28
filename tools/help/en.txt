@@ -3,7 +3,7 @@
 Thank you for testing CollabRater. Use it for one week, the way you normally would, and tell Carl what doesn’t work and what reads wrong in your language. The app will not change during that week.
 The test is for adults, 18 or older. Your copy is private, so please don’t pass it on.
 ## Install the test copy
-1. On Android 7 or newer, open the file you were sent. If Android asks, allow installing from this source. On Windows, right-click the file, choose Extract All, open the new folder and run collabrater.exe.
+1. On Android 9 or newer, open the file you were sent. If Android asks, allow installing from this source. On Windows, right-click the file, choose Extract All, open the new folder and run collabrater.exe.
 2. Android or Windows may warn you, because a test copy is not from a store. Go on only if the file came from Carl.
 3. Open the app. The first page shows a number. Tap Copy and send the number to Carl.
 4. Paste the code he sends back, then tap Open CollabRater. The code works on that device only, and ends on a set day.
@@ -35,7 +35,7 @@ Fixes come all together after the test week.
 1. Open the app store on your device and search for CollabRater, spelled as one word.
 2. Choose Install, and wait for it to finish.
 3. Open CollabRater. The opening page shows while it loads, then you can sign in.
-CollabRater runs on Windows and on Android 7 or newer.
+CollabRater runs on Windows and on Android 9 or newer.
 ! Install in three steps: Three small screens side by side. First, a store page with the CollabRater logo and an Install button circled. Second, a progress ring. Third, the CollabRater opening page with its loading bar.
 ## Create your account
 1. Choose Create account.

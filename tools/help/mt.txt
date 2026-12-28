@@ -3,7 +3,7 @@
 Grazzi talli qed tipprova CollabRater. Użah għal ġimgħa kif normalment tużah, u għid lil Carl x’ma jaħdimx u x’jinstema’ ħażin bil-lingwa tiegħek. L-app mhux se tinbidel f’dik il-ġimgħa.
 Il-prova hi għall-adulti, ta’ 18-il sena jew aktar. Il-kopja tiegħek hi privata, mela jekk jogħġbok tgħaddihiex lil ħaddieħor.
 ## Installa l-kopja tal-prova
-1. Fuq Android 7 jew aktar ġdid, iftaħ il-fajl li bagħtulek. Jekk Android jistaqsi, ħallih jinstalla minn dan is-sors. Fuq Windows, ikklikkja bil-lemin fuq il-fajl, agħżel li toħroġ il-fajls kollha, iftaħ il-folder il-ġdid u ħaddem collabrater.exe.
+1. Fuq Android 9 jew aktar ġdid, iftaħ il-fajl li bagħtulek. Jekk Android jistaqsi, ħallih jinstalla minn dan is-sors. Fuq Windows, ikklikkja bil-lemin fuq il-fajl, agħżel li toħroġ il-fajls kollha, iftaħ il-folder il-ġdid u ħaddem collabrater.exe.
 2. Android jew Windows jistgħu jwissuk, għax kopja tal-prova ma tkunx ġejja minn ħanut tal-apps. Kompli biss jekk il-fajl ġie mingħand Carl.
 3. Iftaħ l-app. L-ewwel paġna turi numru. Agħfas “Ikkopja” u ibgħat in-numru lil Carl.
 4. Waħħal il-kodiċi li jibgħatlek lura, u agħfas “Iftaħ CollabRater”. Il-kodiċi jaħdem fuq dak l-apparat biss, u jintemm f’jum stabbilit.
@@ -35,7 +35,7 @@ It-tiswijiet kollha jiġu f’daqqa wara l-ġimgħa tal-prova.
 1. Iftaħ il-ħanut tal-apps fuq l-apparat tiegħek u fittex CollabRater, miktub bħala kelma waħda.
 2. Agħżel Installa, u stenna sakemm jispiċċa.
 3. Iftaħ CollabRater. Tara l-paġna tal-bidu waqt li qed jitgħabba, u mbagħad tista’ tidħol.
-CollabRater jaħdem fuq Windows u fuq Android 7 jew aktar ġdid.
+CollabRater jaħdem fuq Windows u fuq Android 9 jew aktar ġdid.
 ## Oħloq il-kont tiegħek
 1. Agħżel Oħloq kont.
 2. Agħżel ix-xahar u s-sena li twelidt fihom, immarka l-kaxxa li tgħid li għandek 18-il sena jew aktar, u agħfas Kompli. Id-data tat-twelid tiegħek ma tinżammx.

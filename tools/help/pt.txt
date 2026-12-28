@@ -3,7 +3,7 @@
 Obrigado por testares o CollabRater. Usa-o durante uma semana como farias normalmente e diz ao Carl o que não funciona e o que soa mal na tua língua. A aplicação não vai mudar durante essa semana.
 O teste é para adultos com 18 anos ou mais. A tua cópia é privada, por isso não a passes a ninguém.
 ## Instalar a cópia de teste
-1. No Android 7 ou mais recente, abre o ficheiro que te enviaram. Se o Android perguntar, permite a instalação a partir desta fonte. No Windows, clica com o botão direito no ficheiro, escolhe «Extrair tudo», abre a nova pasta e executa collabrater.exe.
+1. No Android 9 ou mais recente, abre o ficheiro que te enviaram. Se o Android perguntar, permite a instalação a partir desta fonte. No Windows, clica com o botão direito no ficheiro, escolhe «Extrair tudo», abre a nova pasta e executa collabrater.exe.
 2. O Android ou o Windows pode avisar-te, porque uma cópia de teste não vem de uma loja. Continua só se o ficheiro vier do Carl.
 3. Abre a aplicação. A primeira página mostra um número. Toca em «Copiar» e envia o número ao Carl.
 4. Cola o código que ele te devolver e toca em «Abrir o CollabRater». O código só funciona nesse dispositivo e termina num dia marcado.
@@ -35,7 +35,7 @@ As correções chegam todas juntas depois da semana de teste.
 1. Abre a loja de aplicações do teu dispositivo e procura CollabRater, escrito numa só palavra.
 2. Escolhe Instalar e espera que termine.
 3. Abre o CollabRater. A página de abertura aparece enquanto carrega, e depois podes iniciar sessão.
-O CollabRater funciona no Windows e no Android 7 ou mais recente.
+O CollabRater funciona no Windows e no Android 9 ou mais recente.
 ## Criar a tua conta
 1. Escolhe Criar conta.
 2. Escolhe o mês e o ano em que nasceste, assinala a caixa que diz que tens 18 anos ou mais e toca em Continuar. A tua data de nascimento não é guardada.

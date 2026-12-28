@@ -3,7 +3,7 @@
 Děkujeme, že testuješ CollabRater. Používej ho týden tak, jak je ti to přirozené, a řekni Carlovi, co nefunguje a co ve tvém jazyce zní špatně. Aplikace se během toho týdne nezmění.
 Test je pro dospělé od 18 let. Tvoje kopie je soukromá, proto ji nikomu nepředávej.
 ## Instalace testovací kopie
-1. Na Androidu 7 nebo novějším otevři soubor, který ti přišel. Pokud se Android zeptá, povol instalaci z tohoto zdroje. Ve Windows klikni na soubor pravým tlačítkem, zvol extrahování všech souborů, otevři novou složku a spusť collabrater.exe.
+1. Na Androidu 9 nebo novějším otevři soubor, který ti přišel. Pokud se Android zeptá, povol instalaci z tohoto zdroje. Ve Windows klikni na soubor pravým tlačítkem, zvol extrahování všech souborů, otevři novou složku a spusť collabrater.exe.
 2. Android nebo Windows tě může varovat, protože testovací kopie není z obchodu. Pokračuj jen tehdy, když je soubor od Carla.
 3. Otevři aplikaci. První stránka ukazuje číslo. Klepni na „Kopírovat“ a pošli číslo Carlovi.
 4. Vlož kód, který ti pošle zpět, a klepni na „Otevřít CollabRater“. Kód funguje jen na tom zařízení a končí v určený den.
@@ -35,7 +35,7 @@ Všechny opravy přijdou najednou po testovacím týdnu.
 1. Otevři na svém zařízení obchod s aplikacemi a vyhledej CollabRater, psáno jako jedno slovo.
 2. Zvol Instalovat a počkej, až se to dokončí.
 3. Otevři CollabRater. Během načítání se ukáže úvodní stránka a pak se můžeš přihlásit.
-CollabRater funguje ve Windows a na Androidu 7 nebo novějším.
+CollabRater funguje ve Windows a na Androidu 9 nebo novějším.
 ## Vytvoření účtu
 1. Zvol Vytvořit účet.
 2. Vyber měsíc a rok svého narození, zaškrtni políčko, že je ti 18 nebo víc let, a klepni na Pokračovat. Datum narození se neukládá.

@@ -3,7 +3,7 @@
 Hvala, da preizkušaš CollabRater. Uporabljaj ga en teden tako, kot bi ga običajno, in povej Carlu, kaj ne deluje in kaj v tvojem jeziku zveni narobe. V tem tednu se aplikacija ne bo spreminjala.
 Preizkus je za odrasle od 18. leta naprej. Tvoja kopija je zasebna, zato je ne dajaj naprej.
 ## Namesti preizkusno kopijo
-1. V Androidu 7 ali novejšem odpri prejeto datoteko. Če Android vpraša, dovoli namestitev iz tega vira. V sistemu Windows klikni datoteko z desnim gumbom, izberi razširitev vseh datotek, odpri novo mapo in zaženi collabrater.exe.
+1. V Androidu 9 ali novejšem odpri prejeto datoteko. Če Android vpraša, dovoli namestitev iz tega vira. V sistemu Windows klikni datoteko z desnim gumbom, izberi razširitev vseh datotek, odpri novo mapo in zaženi collabrater.exe.
 2. Android ali Windows te lahko opozori, ker preizkusna kopija ni iz trgovine. Nadaljuj samo, če je datoteka od Carla.
 3. Odpri aplikacijo. Prva stran kaže številko. Tapni »Kopiraj« in pošlji številko Carlu.
 4. Prilepi kodo, ki ti jo pošlje nazaj, in tapni »Odpri CollabRater«. Koda deluje samo na tej napravi in poteče na določen dan.
@@ -35,7 +35,7 @@ Vsi popravki pridejo skupaj po tednu preizkusa.
 1. Odpri trgovino z aplikacijami v svoji napravi in poišči CollabRater, napisano kot ena beseda.
 2. Izberi Namesti in počakaj, da se konča.
 3. Odpri CollabRater. Med nalaganjem vidiš začetno stran, nato se lahko prijaviš.
-CollabRater deluje v sistemu Windows in v Androidu 7 ali novejšem.
+CollabRater deluje v sistemu Windows in v Androidu 9 ali novejšem.
 ## Ustvari svoj račun
 1. Izberi Ustvari račun.
 2. Izberi mesec in leto rojstva, označi polje, ki pravi, da imaš 18 let ali več, in tapni Nadaljuj. Tvoj datum rojstva se ne shrani.

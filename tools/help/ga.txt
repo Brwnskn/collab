@@ -3,7 +3,7 @@
 Go raibh maith agat as CollabRater a thástáil. Úsáid é ar feadh seachtaine mar a dhéanfá de ghnáth, agus inis do Carl cad nach n-oibríonn agus cad atá mícheart i do theanga. Ní athrófar an aip le linn na seachtaine sin.
 Is do dhaoine fásta atá 18 mbliana d’aois nó níos sine an tástáil. Tá do chóip príobháideach, mar sin ná tabhair d’aon duine eile í.
 ## Suiteáil an chóip thástála
-1. Ar Android 7 nó níos nuaí, oscail an comhad a seoladh chugat. Má iarrann Android, ceadaigh suiteáil ón bhfoinse seo. Ar Windows, deaschliceáil ar an gcomhad, roghnaigh gach comhad a bhaint amach, oscail an fillteán nua agus rith collabrater.exe.
+1. Ar Android 9 nó níos nuaí, oscail an comhad a seoladh chugat. Má iarrann Android, ceadaigh suiteáil ón bhfoinse seo. Ar Windows, deaschliceáil ar an gcomhad, roghnaigh gach comhad a bhaint amach, oscail an fillteán nua agus rith collabrater.exe.
 2. D’fhéadfadh Android nó Windows rabhadh a thabhairt duit, mar ní ó shiopa a thagann cóip thástála. Lean ar aghaidh ach amháin má tháinig an comhad ó Carl.
 3. Oscail an aip. Taispeánann an chéad leathanach uimhir. Tapáil “Cóipeáil” agus seol an uimhir chuig Carl.
 4. Greamaigh an cód a sheolann sé ar ais, agus tapáil “Oscail CollabRater”. Oibríonn an cód ar an ngléas sin amháin, agus críochnaíonn sé ar lá socraithe.
@@ -35,7 +35,7 @@ Tagann na ceartúcháin go léir le chéile tar éis na seachtaine tástála.
 1. Oscail an siopa aipeanna ar do ghléas agus cuardaigh CollabRater, scríofa mar aon fhocal amháin.
 2. Roghnaigh Suiteáil agus fan go mbeidh sé críochnaithe.
 3. Oscail CollabRater. Feiceann tú an leathanach tosaigh fad is atá sé á luchtú, agus ansin is féidir leat síniú isteach.
-Oibríonn CollabRater ar Windows agus ar Android 7 nó níos nuaí.
+Oibríonn CollabRater ar Windows agus ar Android 9 nó níos nuaí.
 ## Cruthaigh do chuntas
 1. Roghnaigh Cruthaigh cuntas.
 2. Roghnaigh an mhí agus an bhliain a rugadh thú, cuir tic sa bhosca a deir go bhfuil tú 18 mbliana d’aois nó níos sine, agus tapáil Lean ar aghaidh. Ní shábháiltear do dháta breithe.

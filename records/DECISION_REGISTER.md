@@ -25,3 +25,5 @@
 | D12 | The app says plainly that not all AIs are the same, and shows each one's strengths with an example. |
 | D13 | Colors at the table must always be easy to tell apart. Two alike: the app makes one lighter and one darker. Three or more: the app asks the user to change one. All of it ends with the session, and each AI gets its own color back by itself. |
 | D14 | The AI list goes by region, in color blocks from yellow to blue, with company, link and paid or free, and says that CollabRater is not an AI company and does not pay for AI services. Carl sees the names before the list goes into the app. |
+| D15 | Android 9 and newer instead of Android 7. |
+| D16 | iPhones from 2018 (XS, XR) and newer. The setting stays at iOS 15, which covers them. |

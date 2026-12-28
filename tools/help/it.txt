@@ -3,7 +3,7 @@
 Grazie per aver accettato di provare CollabRater. Usalo per una settimana come faresti di solito e di’ a Carl che cosa non funziona e che cosa suona sbagliato nella tua lingua. In quella settimana l’app non cambierà.
 La prova è per adulti dai 18 anni in su. La tua copia è privata, quindi non passarla ad altri.
 ## Installare la copia di prova
-1. Su Android 7 o versioni successive, apri il file che hai ricevuto. Se Android lo chiede, consenti l’installazione da questa fonte. Su Windows, fai clic destro sul file, scegli «Estrai tutto», apri la nuova cartella e avvia collabrater.exe.
+1. Su Android 9 o versioni successive, apri il file che hai ricevuto. Se Android lo chiede, consenti l’installazione da questa fonte. Su Windows, fai clic destro sul file, scegli «Estrai tutto», apri la nuova cartella e avvia collabrater.exe.
 2. Android o Windows potrebbe avvisarti, perché una copia di prova non viene da uno store. Continua solo se il file viene da Carl.
 3. Apri l’app. La prima pagina mostra un numero. Tocca «Copia» e invia il numero a Carl.
 4. Incolla il codice che ti rimanda e tocca «Apri CollabRater». Il codice vale solo per quel dispositivo e scade in un giorno stabilito.
@@ -35,7 +35,7 @@ Le correzioni arrivano tutte insieme dopo la settimana di prova.
 1. Apri lo store di app del tuo dispositivo e cerca CollabRater, scritto in una sola parola.
 2. Scegli Installa e attendi che finisca.
 3. Apri CollabRater. La pagina iniziale resta visibile durante il caricamento, poi puoi accedere.
-CollabRater funziona su Windows e su Android 7 o versioni successive.
+CollabRater funziona su Windows e su Android 9 o versioni successive.
 ## Creare il tuo account
 1. Scegli Crea account.
 2. Scegli il mese e l’anno in cui sei nato, spunta la casella che dice che hai almeno 18 anni e tocca Continua. La tua data di nascita non viene salvata.

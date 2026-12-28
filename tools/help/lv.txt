@@ -3,7 +3,7 @@
 Paldies, ka izmēģini CollabRater. Lieto to nedēļu tā, kā parasti to darītu, un pasaki Karlam (Carl), kas nedarbojas un kas tavā valodā skan nepareizi. Šajā nedēļā lietotne netiks mainīta.
 Izmēģinājums ir paredzēts pieaugušajiem no 18 gadu vecuma. Tava kopija ir privāta, tāpēc nedod to tālāk.
 ## Instalē izmēģinājuma kopiju
-1. Android 7 vai jaunākā versijā atver tev atsūtīto failu. Ja Android jautā, atļauj instalēt no šī avota. Sistēmā Windows noklikšķini uz faila ar labo pogu, izvēlies izvilkt visu, atver jauno mapi un palaid collabrater.exe.
+1. Android 9 vai jaunākā versijā atver tev atsūtīto failu. Ja Android jautā, atļauj instalēt no šī avota. Sistēmā Windows noklikšķini uz faila ar labo pogu, izvēlies izvilkt visu, atver jauno mapi un palaid collabrater.exe.
 2. Android vai Windows var tevi brīdināt, jo izmēģinājuma kopija nav no veikala. Turpini tikai tad, ja fails ir no Karla.
 3. Atver lietotni. Pirmā lapa rāda numuru. Pieskaries “Kopēt” un nosūti numuru Karlam.
 4. Ielīmē kodu, ko viņš atsūta, un pieskaries “Atvērt CollabRater”. Kods darbojas tikai tajā ierīcē un beidzas noteiktā dienā.
@@ -35,7 +35,7 @@ Visi labojumi būs vienlaikus pēc izmēģinājuma nedēļas.
 1. Atver savas ierīces lietotņu veikalu un meklē CollabRater, rakstītu vienā vārdā.
 2. Izvēlies Instalēt un pagaidi, līdz tas pabeigts.
 3. Atver CollabRater. Ielādes laikā redzi sākuma lapu, pēc tam vari pieteikties.
-CollabRater darbojas Windows sistēmā un Android 7 vai jaunākā versijā.
+CollabRater darbojas Windows sistēmā un Android 9 vai jaunākā versijā.
 ## Izveido savu kontu
 1. Izvēlies Izveidot kontu.
 2. Izvēlies savu dzimšanas mēnesi un gadu, atzīmē rūtiņu, kas saka, ka tev ir 18 gadu vai vairāk, un pieskaries Turpināt. Tavs dzimšanas datums netiek saglabāts.

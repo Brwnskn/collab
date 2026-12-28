@@ -3,7 +3,7 @@
 Kiitos, että testaat CollabRateria. Käytä sovellusta viikon ajan niin kuin käyttäisit sitä muutenkin, ja kerro Carlille, mikä ei toimi ja mikä kuulostaa väärältä omalla kielelläsi. Sovellusta ei muuteta sen viikon aikana.
 Testi on tarkoitettu vähintään 18-vuotiaille aikuisille. Versiosi on yksityinen, joten älä anna sitä eteenpäin.
 ## Asenna testiversio
-1. Android 7 tai uudempi: avaa saamasi tiedosto. Jos Android kysyy, salli asentaminen tästä lähteestä. Windows: napsauta tiedostoa hiiren kakkospainikkeella, pura kaikki tiedostot, avaa uusi kansio ja käynnistä collabrater.exe.
+1. Android 9 tai uudempi: avaa saamasi tiedosto. Jos Android kysyy, salli asentaminen tästä lähteestä. Windows: napsauta tiedostoa hiiren kakkospainikkeella, pura kaikki tiedostot, avaa uusi kansio ja käynnistä collabrater.exe.
 2. Android tai Windows voi varoittaa, koska testiversio ei tule kaupasta. Jatka vain, jos tiedosto on Carlilta.
 3. Avaa sovellus. Ensimmäisellä sivulla näkyy numero. Napauta ”Kopioi” ja lähetä numero Carlille.
 4. Liitä koodi, jonka hän lähettää takaisin, ja napauta ”Avaa CollabRater”. Koodi toimii vain sillä laitteella ja päättyy tiettynä päivänä.
@@ -35,7 +35,7 @@ Kaikki korjaukset tulevat kerralla testiviikon jälkeen.
 1. Avaa laitteesi sovelluskauppa ja hae sanaa CollabRater, yhteen kirjoitettuna.
 2. Valitse Asenna ja odota, että se valmistuu.
 3. Avaa CollabRater. Aloitussivu näkyy latauksen ajan, ja sen jälkeen voit kirjautua sisään.
-CollabRater toimii Windowsissa ja Android 7:ssä tai uudemmassa.
+CollabRater toimii Windowsissa ja Android 9:ssä tai uudemmassa.
 ## Luo tili
 1. Valitse Luo tili.
 2. Valitse syntymäkuukautesi ja -vuotesi, rastita ruutu, jossa sanotaan, että olet vähintään 18-vuotias, ja napauta Jatka. Syntymäaikaasi ei tallenneta.

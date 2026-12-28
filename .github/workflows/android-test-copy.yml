@@ -67,7 +67,7 @@ jobs:
       # A small, old phone and a new one.
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 24
+          api-level: 28
           arch: x86_64
           profile: Nexus S
           disable-animations: true
@@ -99,6 +99,11 @@ jobs:
           cp /tmp/CollabRater-Android-test-copy.apk .
           git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Android test copy of ${GITHUB_SHA::7}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-download
+      # For Google's real phones: the app without the tester lock, and the test that uses it. If this fails, Carl still has his copy.
+      - name: Files for Google's real phones
+        continue-on-error: true
+        timeout-minutes: 15
+        run: ../tools/phone_test_files.sh "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
       - name: Pictures of the app
         if: always()
         uses: actions/upload-artifact@v4

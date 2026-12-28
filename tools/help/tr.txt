@@ -3,7 +3,7 @@
 CollabRater’ı test ettiğin için teşekkürler. Bir hafta boyunca normalde kullanacağın gibi kullan; neyin çalışmadığını ve kendi dilinde neyin yanlış geldiğini Carl’a söyle. O hafta boyunca uygulama değişmeyecek.
 Test 18 yaş ve üstü yetişkinler içindir. Kopyan sana özel, lütfen başkasına verme.
 ## Test kopyasını yükle
-1. Android 7 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
+1. Android 9 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
 2. Test kopyası bir mağazadan gelmediği için Android veya Windows seni uyarabilir. Yalnızca dosya Carl’dan geldiyse devam et.
 3. Uygulamayı aç. İlk sayfa bir numara gösterir. “Kopyala” düğmesine dokun ve numarayı Carl’a gönder.
 4. Sana gönderdiği kodu yapıştır ve “CollabRater’ı aç” düğmesine dokun. Kod yalnızca o cihazda çalışır ve belirli bir günde sona erer.
@@ -35,7 +35,7 @@ Düzeltmelerin hepsi test haftasından sonra birlikte gelir.
 1. Cihazındaki uygulama mağazasını aç ve tek kelime olarak yazılan CollabRater’ı ara.
 2. Yükle’yi seç ve bitmesini bekle.
 3. CollabRater’ı aç. Yüklenirken açılış sayfasını görürsün, sonra giriş yapabilirsin.
-CollabRater, Windows’ta ve Android 7 veya daha yeni sürümlerde çalışır.
+CollabRater, Windows’ta ve Android 9 veya daha yeni sürümlerde çalışır.
 ## Hesabını oluştur
 1. Hesap oluştur’u seç.
 2. Doğduğun ayı ve yılı seç, 18 yaşında veya daha büyük olduğunu söyleyen kutuyu işaretle ve Devam’a dokun. Doğum tarihin kaydedilmez.

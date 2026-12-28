@@ -3,7 +3,7 @@
 Ačiū, kad bandai „CollabRater“. Naudokis ja savaitę taip, kaip įprastai naudotumeisi, ir pasakyk Carlui, kas neveikia ir kas tavo kalba skamba neteisingai. Tą savaitę programėlė nebus keičiama.
 Bandymas skirtas suaugusiesiems nuo 18 metų. Tavo kopija yra privati, todėl niekam jos neperduok.
 ## Įdiek bandomąją kopiją
-1. „Android 7“ ar naujesnėje versijoje atidaryk tau atsiųstą failą. Jei „Android“ paklaus, leisk diegti iš šio šaltinio. Sistemoje „Windows“ spustelėk failą dešiniuoju mygtuku, pasirink išskleisti viską, atidaryk naują aplanką ir paleisk collabrater.exe.
+1. „Android 9“ ar naujesnėje versijoje atidaryk tau atsiųstą failą. Jei „Android“ paklaus, leisk diegti iš šio šaltinio. Sistemoje „Windows“ spustelėk failą dešiniuoju mygtuku, pasirink išskleisti viską, atidaryk naują aplanką ir paleisk collabrater.exe.
 2. „Android“ arba „Windows“ gali tave įspėti, nes bandomoji kopija yra ne iš parduotuvės. Tęsk tik tada, jei failą atsiuntė Carlas.
 3. Atidaryk programėlę. Pirmas puslapis rodo numerį. Paliesk „Kopijuoti“ ir nusiųsk numerį Carlui.
 4. Įklijuok kodą, kurį jis atsiųs, ir paliesk „Atidaryti CollabRater“. Kodas veikia tik tame įrenginyje ir baigia galioti nustatytą dieną.
@@ -35,7 +35,7 @@ Visi pataisymai pasirodys kartu, po bandymo savaitės.
 1. Atidaryk savo įrenginio programėlių parduotuvę ir ieškok CollabRater, parašyto vienu žodžiu.
 2. Pasirink Įdiegti ir palauk, kol baigsis.
 3. Atidaryk CollabRater. Kol kraunasi, matai pradžios puslapį, o tada gali prisijungti.
-CollabRater veikia „Windows“ ir „Android“ 7 arba naujesnėje versijoje.
+CollabRater veikia „Windows“ ir „Android“ 9 arba naujesnėje versijoje.
 ## Susikurk paskyrą
 1. Pasirink Sukurti paskyrą.
 2. Pasirink savo gimimo mėnesį ir metus, pažymėk langelį, kuriame sakoma, kad tau 18 metų ar daugiau, ir paliesk Tęsti. Tavo gimimo data neišsaugoma.

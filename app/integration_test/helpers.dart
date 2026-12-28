@@ -62,6 +62,8 @@ Future<void> say(WidgetTester tester, String words) async {
 /// Saves what the window shows.
 Future<void> picture(WidgetTester tester, String name) async {
   await tester.pump(const Duration(milliseconds: 400));
+  // Google's phones film the whole test themselves.
+  if (_pictures == 'none') return;
   final view = tester.binding.renderViews.first;
   // ignore: invalid_use_of_protected_member
   final image = await (view.layer! as OffsetLayer).toImage(Offset.zero & view.size * view.flutterView.devicePixelRatio);
