@@ -338,7 +338,7 @@
 338|Per ora l’aiuto è solo in inglese.
 339|Consiglio: {words}
 340|IA
-341|Copia di prova. Le risposte delle tue IA sono vere. Non vengono inviate e-mail e CollabRater non incassa pagamenti.
+341|Copia di prova. Le risposte delle tue IA sono vere. Non vengono inviate email e CollabRater non incassa pagamenti.
 342|Passo {n} di {all}
 343|Prima ti serve una chiave IA
 344|CollabRater non funziona senza una chiave. Qui ogni IA lavora con la tua chiave, che ottieni dall’azienda che la gestisce.
@@ -533,14 +533,14 @@
 536|Questo video supera i 14 MB. Scegline uno più corto, oppure taglialo prima nell’editor video.
 537|Note legali
 538|CollabRater è gestito da B².
-540|Questo inizia un’e-mail nel tuo account. La controlli e la invii da lì. CollabRater non vede mai la tua posta.
+540|Questo inizia un’email nel tuo account. La controlli e la invii da lì. CollabRater non vede mai la tua posta.
 541|A
 542|Oggetto
 543|Messaggio
-544|Finisci l’e-mail in:
+544|Finisci l’email in:
 545|La mia app di posta
 546|Invia per email
-547|È troppo lungo per essere inserito da solo, quindi è stato copiato. Incollalo nell’e-mail.
+547|È troppo lungo per essere inserito da solo, quindi è stato copiato. Incollalo nell’email.
 548|Non si è aperta nessuna app di posta. Prova Gmail o Outlook.
 549|Collegamenti
 550|Questo apre {service} nel tuo account. CollabRater non vi accede mai.
