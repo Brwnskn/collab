@@ -394,13 +394,13 @@
 374|Aucune IA n’a encore répondu. Lis le message ci-dessus, reviens vérifier ta clé, ou réessaie dans une minute.
 375|Commencer à utiliser CollabRater
 376|Tes IA ont atteint la limite de leur entreprise pour le moment. Attends une minute et réessaie, ou ajoute une clé pour une autre IA.
-377|Ta clé n’a pas fonctionné, donc rien n’a été envoyé. Vérifie-la dans Tes clés.
-378|Tu as 10 heures gratuites chaque semaine. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, le chat s’arrête jusqu’à lundi, sauf avec le forfait payant.
+377|Ta clé n’a pas fonctionné, donc rien n’a été envoyé. Vérifie-la dans Clés.
+378|Tu as 10 heures gratuites chaque semaine. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi, sauf avec le forfait payant.
 379|Couleur
 380|Plus
 381|Table ronde
 382|Hôte
-383|Chats récents
+383|Discussions récentes
 384|{ai} a rejoint la Table ronde.
 385|{ai} a quitté la Table ronde.
 386|Couleurs des chatbots, couleurs d’identification
@@ -413,7 +413,7 @@
 393|Consignes
 394|Privé
 395|Fermer le privé
-396|Dis à cette IA quel est son rôle dans ce chat. Si elle a des bots, elle suit ces consignes pour vérifier leur travail.
+396|Dis à cette IA quel est son rôle dans cette discussion. Si elle a des bots, elle suit ces consignes pour vérifier leur travail.
 397|Bots
 398|Pas encore de bots. Touche Ajouter pour en créer un.
 399|Ajouter un bot
