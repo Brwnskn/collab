@@ -82,7 +82,7 @@ class WorkList extends StatelessWidget {
                     w.changed(now: true);
                   case 'text':
                     final done = await saveFile('${d.title}.txt', utf8.encode(docWords(d)));
-                    if (done && context.mounted) tell(context, t.saved);
+                    if (done && context.mounted) tell(context, savedWords(t));
                   default:
                     await exportBlocks(context, d.title.isEmpty ? t.untitled : d.title, blocksFromDoc(d.content, font: w.settings.editorFont), pdf: v == 'pdf');
                 }
@@ -170,8 +170,8 @@ Future<void> showSource(BuildContext context, Attachment f, ValueChanged<Attachm
             ),
             OutlinedButton(
               onPressed: () async {
-                final done = await saveFile(f.bytes.isEmpty && !f.name.endsWith('.txt') ? '${f.name}.txt' : f.name, Uint8List.fromList(kept));
-                if (done && panel.mounted) tell(panel, t.saved);
+                final done = await saveFile(f.bytes.isEmpty && !f.name.endsWith('.txt') ? '${f.name}.txt' : f.name, Uint8List.fromList(kept), made: f.made);
+                if (done && panel.mounted) tell(panel, savedWords(t));
               },
               child: Text(t.saveCopy),
             ),

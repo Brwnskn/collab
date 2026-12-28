@@ -115,7 +115,7 @@ void main() {
     ]);
     expect(utf8.decode(pdf, allowMalformed: true), startsWith('%PDF'));
     var answered = false;
-    unawaited(saveFile('Test plan.pdf', pdf).whenComplete(() => answered = true));
+    unawaited(saveFile('Test plan.pdf', pdf, ask: true).whenComplete(() => answered = true));
     await tester.pump(const Duration(seconds: 6));
     await http.post(Uri.parse('${const String.fromEnvironment('PICTURES')}/screen-save.png'));
     expect(answered, isFalse, reason: 'the window is open and waits for the user');

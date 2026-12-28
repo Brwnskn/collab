@@ -2,6 +2,7 @@ package com.bsquared.collabrater
 
 import android.app.Activity
 import android.content.ActivityNotFoundException
+import android.content.ContentValues
 import android.content.Intent
 import android.graphics.Bitmap
 import android.media.MediaCodec
@@ -11,6 +12,8 @@ import android.media.MediaMetadataRetriever
 import android.media.MediaMuxer
 import android.media.MediaPlayer
 import android.media.RingtoneManager
+import android.os.Build
+import android.provider.MediaStore
 import android.provider.OpenableColumns
 import android.provider.Settings
 import android.speech.RecognizerIntent
@@ -49,6 +52,39 @@ class MainActivity : FlutterActivity() {
                         setType(type ?: "application/octet-stream")
                         putExtra(Intent.EXTRA_TITLE, name)
                     })
+                }
+                // Android 10 and newer let an app put files of its own in Downloads, without access to any others.
+                "saveInFolder" -> {
+                    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
+                        result.success(false)
+                    } else {
+                        val name = call.argument<String>("name")!!
+                        val folder = call.argument<String>("folder")!!
+                        val content = call.argument<ByteArray>("bytes")
+                        val from = call.argument<String>("path")
+                        val type = MimeTypeMap.getSingleton().getMimeTypeFromExtension(name.substringAfterLast('.', "").lowercase())
+                        work(result) {
+                            val about = ContentValues().apply {
+                                put(MediaStore.MediaColumns.DISPLAY_NAME, name)
+                                put(MediaStore.MediaColumns.MIME_TYPE, type ?: "application/octet-stream")
+                                put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/CollabRater/$folder")
+                                put(MediaStore.MediaColumns.IS_PENDING, 1)
+                            }
+                            // Android itself adds a number when the name is taken.
+                            val place = contentResolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, about)!!
+                            try {
+                                contentResolver.openOutputStream(place)!!.use { to ->
+                                    if (from != null) File(from).inputStream().use { it.copyTo(to) } else to.write(content!!)
+                                }
+                                contentResolver.update(place, ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }, null, null)
+                            } catch (problem: Exception) {
+                                // Half a file is worse than none.
+                                contentResolver.delete(place, null, null)
+                                throw problem
+                            }
+                            true
+                        }
+                    }
                 }
                 // Android's own voice window. The app never hears or records the voice, it only gets the words.
                 "listen" -> ask(result, listenCode, Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {

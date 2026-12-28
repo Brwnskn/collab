@@ -26,6 +26,7 @@ import 'package:collabrater/opening.dart';
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
+import 'package:collabrater/ui.dart' show folderFor, freeName;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/workspace.dart';
@@ -1650,7 +1651,8 @@ void main() {
         final world = await open(tester, size: size, signIn: true, talk: true);
         world.w.settings.watchdog = false;
         world.w.settings.voiceNoticeSeen = true;
-        expect(find.byKey(const Key('talk')).hitTestable(), findsOneWidget);
+        expect(find.text('Talk'), findsNothing, reason: 'Talk is behind the microphone');
+        await tap(tester, find.byKey(const Key('mic')));
         await tester.tap(find.byKey(const Key('talk')));
         for (var i = 0; i < 1000 && (i < 3 || heard.isNotEmpty || world.w.busy); i++) {
           await tester.pump(const Duration(milliseconds: 5));
@@ -1659,11 +1661,112 @@ void main() {
         final said = world.w.current!.messages;
         expect([for (final m in said) if (m.who == 'user') m.text], ['Good morning', 'And tomorrow?']);
         expect(said.where((m) => m.isAi), isNotEmpty);
-        expect(find.text('Talk'), findsOneWidget, reason: 'silence ends the talk');
+        expect(find.byKey(const Key('talkEnd')), findsNothing, reason: 'silence ends the talk');
         expect(tester.takeException(), isNull);
         await close(tester, world);
       });
     }
+
+    for (final size in const [Size(320, 533), Size(411, 890), Size(1400, 950)]) {
+      testWidgets('the plus button has every tool, at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        final w = world.w..settings.watchdog = false;
+        Future<void> plus(String what) async {
+          await tap(tester, find.byKey(const Key('plus')));
+          await tap(tester, find.byKey(Key('plus-$what')));
+        }
+
+        for (final way in ['research', 'think', 'study', 'picture']) {
+          await plus(way);
+          expect(find.byKey(const Key('way')), findsOneWidget);
+        }
+        await tester.enterText(find.byKey(const Key('message')), 'A red bike');
+        await tester.tap(find.byKey(const Key('send')));
+        await tester.pumpAndSettle();
+        expect(w.blockedBy, 'picture_key', reason: 'a picture needs a key of the user');
+        expect(w.current!.messages, isEmpty);
+        await tester.tap(find.descendant(of: find.byKey(const Key('way')), matching: find.byType(Icon)).last);
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('way')), findsNothing);
+        await plus('research');
+        await say(tester, world, 'Compare bike locks');
+        expect(find.byKey(const Key('way')), findsNothing, reason: 'a tool is for one message');
+        expect(w.current!.messages.where((m) => m.isAi), isNotEmpty);
+        await plus('web');
+        expect(w.current!.web, isTrue);
+        await plus('style');
+        await tap(tester, find.byKey(const Key('style-friendly')));
+        expect(w.settings.style, 'friendly');
+        await plus('style');
+        await tap(tester, find.byKey(const Key('style-short')));
+        expect((w.settings.style, w.settings.length), ('', 'short'));
+        await plus('project');
+        await tap(tester, find.byType(SimpleDialogOption).first);
+        await plus('editor');
+        expect(find.byKey(const Key('editor')), findsOneWidget);
+        expect(tester.takeException(), isNull);
+        await close(tester, world);
+      });
+    }
+
+    test('downloads go in the right folder and replace nothing', () async {
+      expect([
+        folderFor('a.png', made: true), folderFor('a.JPG'), folderFor('a.docx'), folderFor('a.wav'), folderFor('a.mp4'), folderFor('a.collabrater'),
+      ], ['Pictures/Created', 'Pictures/Added', 'Documents', 'Audio', 'Video', 'Backups']);
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      expect(freeName(folder, 'Plan.pdf').path, endsWith('/Plan.pdf'));
+      File('${folder.path}/Plan.pdf').writeAsStringSync('1');
+      File('${folder.path}/Plan (2).pdf').writeAsStringSync('2');
+      expect(freeName(folder, 'Plan.pdf').path, endsWith('/Plan (3).pdf'));
+    });
+
+    test('ChatGPT and Gemini draw with the user’s own key, and a crisis is never drawn', () async {
+      final asked = <String>[];
+      var refuse = false;
+      http.Client client() => MockClient((r) async {
+            final google = r.url.host.contains('google');
+            if (r.method == 'GET') {
+              return http.Response(
+                  jsonEncode(google
+                      ? {'models': [for (final m in ['gemini-3.8-flash', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']) {'name': 'models/$m', 'supportedGenerationMethods': ['generateContent']}]}
+                      : {'data': [for (final m in ['gpt-6.3-astra', 'gpt-image-2', 'gpt-image-2.5-flare', 'gpt-image-2.6-flare', 'gpt-image-2.6-sunburst', 'gpt-image-2-2026-04-21']) {'id': m}]}),
+                  200);
+            }
+            if (r.body.contains('You check a chat for safety')) {
+              return http.Response('data: {"type":"response.output_text.delta","delta":"{\\"level\\":\\"green\\",\\"category\\":\\"none\\"}"}\n\n', 200);
+            }
+            asked.add(google ? r.url.path : jsonDecode(r.body)['model'] as String);
+            if (refuse) return http.Response('{"error":{"message":"Your organization must be verified to use the model"}}', 403);
+            return http.Response(
+                jsonEncode(google
+                    ? {'candidates': [{'content': {'parts': [{'text': 'Here'}, {'inlineData': {'mimeType': 'image/png', 'data': 'AQID'}}]}}]}
+                    : {'data': [{'b64_json': 'AQID'}]}),
+                200);
+          });
+      final gemini = Gemini('k', client);
+      expect((await gemini.draw('A bike')).$1, [1, 2, 3]);
+      expect(asked.single, contains('gemini-3.1-flash-image:generateContent'));
+      asked.clear();
+      final w = await workspace(client: client);
+      await w.addKey('chatgpt', 'secret-key-1234');
+      w.settings.watchdog = false;
+      final c = w.current!
+        ..seats = [Seat('chatgpt')]
+        ..lead = 'chatgpt';
+      expect(await w.send('A red bike', way: 'picture'), isTrue);
+      expect(asked, ['gpt-image-2.6-flare']);
+      final made = c.messages.last.files.single;
+      expect((made.made, made.name, made.bytes), (true, 'A red bike.png', [1, 2, 3]));
+      expect(Attachment.fromJson(jsonDecode(jsonEncode(made.toJson()))).made, isTrue);
+      refuse = true;
+      await w.send('A blue bike', way: 'picture');
+      expect(c.messages.last.problem, 'picture_verify');
+      asked.clear();
+      await w.send('test crisis', way: 'picture');
+      expect(c.crisis, isTrue);
+      expect(asked.where((m) => m.contains('image')), isEmpty);
+    });
 
     testWidgets('the user chooses the font in Settings, and it is kept', (tester) async {
       final world = await open(tester, signIn: true);

@@ -497,3 +497,15 @@ talk|Talk|Sprechen
 talkEnd|End the talk|Gespräch beenden
 screenFont|Font|Schriftart
 fontClear|Clear and easy to read|Klar und gut lesbar
+makePicture|Make a picture|Ein Bild erstellen
+deepResearch|Deep research|Gründliche Recherche
+thinkLonger|Think longer|Länger nachdenken
+studyLearn|Study and learn|Lernen und verstehen
+writingStyle|Writing style|Schreibstil
+styleFormal|Formal|Förmlich
+styleFriendly|Friendly|Freundlich
+styleSimple|Simple words|Einfache Worte
+typeWhatISay|Type what I say|Schreiben, was ich sage
+savedIn|Saved in {place}|Gespeichert in {place}
+pictureKey|To make a picture, you need your own ChatGPT or Gemini key. That company charges you for each picture.|Für ein Bild brauchst du einen eigenen Schlüssel für ChatGPT oder Gemini. Das Unternehmen berechnet dir jedes Bild.
+pictureVerify|{ai}’s company wants to verify your account before it makes pictures. You can do that on its website, where you got your key.|Das Unternehmen hinter {ai} möchte dein Konto prüfen, bevor es Bilder erstellt. Das geht auf seiner Website, wo du deinen Schlüssel bekommen hast.

@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 
@@ -190,6 +191,31 @@ abstract class KeyedAi extends Ai {
     }
   }
 
+  /// Sends one request and waits for the whole answer, as pictures come in one piece.
+  Future<Map> post(Uri uri, Object body) async {
+    final client = makeClient();
+    try {
+      final http.Response response;
+      try {
+        response = await client
+            .post(uri, headers: {'content-type': 'application/json', ...headers}, body: jsonEncode(body))
+            .timeout(const Duration(minutes: 4));
+      } catch (_) {
+        throw const AiProblem('offline');
+      }
+      if (response.statusCode != 200) {
+        final lower = response.body.toLowerCase();
+        if (lower.contains('moderation') || lower.contains('safety')) throw const AiProblem('declined');
+        // The company wants to know who the user is before it makes pictures. The key itself is fine.
+        if (lower.contains('must be verified')) throw const AiProblem('picture_verify');
+        throw problemFor(response.statusCode, response.body);
+      }
+      return jsonDecode(utf8.decode(response.bodyBytes)) as Map;
+    } finally {
+      client.close();
+    }
+  }
+
   /// Files the app has already read are added as words.
   static String withFiles(AiRequest r) => [
         r.text,
@@ -198,7 +224,19 @@ abstract class KeyedAi extends Ai {
       ].join('\n\n');
 }
 
-class OpenAi extends KeyedAi {
+/// An AI whose company can also draw.
+abstract interface class Draws {
+  /// One picture and its kind, such as image/png. Throws AiProblem.
+  Future<(Uint8List, String)> draw(String words);
+}
+
+/// The company's list changes often, so the app takes the newest everyday picture model on it.
+String? pictureModel(Iterable<String> all, RegExp wanted) {
+  final found = [for (final m in all) if (wanted.hasMatch(m) && !RegExp(r'\d{4}-\d\d|preview|edit').hasMatch(m)) m]..sort((a, b) => b.compareTo(a));
+  return found.where((m) => m.contains('flare') || m.contains('flash')).where((m) => !m.contains('lite')).firstOrNull ?? found.firstOrNull;
+}
+
+class OpenAi extends KeyedAi implements Draws {
   OpenAi(super.key, super.makeClient);
   @override
   Uri url(AiRequest r) => Uri.https('api.openai.com', '/v1/responses');
@@ -250,6 +288,17 @@ class OpenAi extends KeyedAi {
           ],
         );
     }
+  }
+
+  @override
+  Future<(Uint8List, String)> draw(String words) async {
+    final list = await get(Uri.https('api.openai.com', '/v1/models')) as Map;
+    final model = pictureModel([for (final m in list['data'] as List) (m as Map)['id'] as String], RegExp(r'^gpt-image'));
+    if (model == null) throw const AiProblem('failed');
+    final answer = await post(Uri.https('api.openai.com', '/v1/images/generations'), {'model': model, 'prompt': words, 'n': 1});
+    final data = ((answer['data'] as List?)?.firstOrNull as Map?)?['b64_json'] as String?;
+    if (data == null) throw const AiProblem('failed');
+    return (base64Decode(data), 'image/png');
   }
 
   @override
@@ -321,7 +370,7 @@ class Anthropic extends KeyedAi {
   }
 }
 
-class Gemini extends KeyedAi {
+class Gemini extends KeyedAi implements Draws {
   Gemini(super.key, super.makeClient);
   @override
   Uri url(AiRequest r) =>
@@ -373,6 +422,30 @@ class Gemini extends KeyedAi {
         outTokens: ((usage['candidatesTokenCount'] as int?) ?? 0) + ((usage['thoughtsTokenCount'] as int?) ?? 0),
       );
     }
+  }
+
+  @override
+  Future<(Uint8List, String)> draw(String words) async {
+    final list = await get(Uri.https('generativelanguage.googleapis.com', '/v1beta/models', {'pageSize': '200'})) as Map;
+    final model = pictureModel([
+      for (final m in list['models'] as List)
+        if (((m as Map)['supportedGenerationMethods'] as List?)?.contains('generateContent') ?? false) (m['name'] as String).substring(7),
+    ], RegExp('^gemini.*(image|banana)'));
+    if (model == null) throw const AiProblem('failed');
+    final answer = await post(Uri.https('generativelanguage.googleapis.com', '/v1beta/models/$model:generateContent'), {
+      'contents': [
+        {'role': 'user', 'parts': [{'text': words}]},
+      ],
+      'generationConfig': {'responseModalities': ['TEXT', 'IMAGE']},
+    });
+    for (final c in (answer['candidates'] as List?) ?? const []) {
+      for (final p in (((c as Map)['content'] as Map?)?['parts'] as List?) ?? const []) {
+        final picture = ((p as Map)['inlineData'] ?? p['inline_data']) as Map?;
+        if (picture != null) return (base64Decode(picture['data'] as String), '${picture['mimeType'] ?? picture['mime_type'] ?? 'image/png'}');
+      }
+    }
+    // No picture came back, which is how this company says no.
+    throw const AiProblem('declined');
   }
 
   @override

@@ -132,7 +132,7 @@ Tap the plus button beside the message box. Choose Camera, Photos, Video or File
 3. Type what you want to know about it and tap Send.
 Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
-Tap the microphone and talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you.
+Tap the microphone. If it asks, choose Type what I say. Then talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you.
 ## Hear the answers
 Tap Listen under an answer, or Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
 ## Search the web
@@ -148,7 +148,21 @@ Tap Temporary chat for something you don’t want to keep. It is not saved, and 
 ## Find, rename and delete chats
 Your chats are listed in the menu on the left. Type in Search chats to find one. Tap the three dots beside a chat to rename it, move it to a project, save it or delete it. Deleting cannot be undone.
 ## Save a chat as Word or PDF
-Tap the three dots beside the chat, then Save as Word or Save as PDF. Choose where to keep the file.
+Tap the three dots beside the chat, then Save as Word or Save as PDF.
+## Where your downloads go
+Downloads go into a folder named CollabRater, inside Downloads on your own device. The app makes the folders by itself:
+Pictures has Created, for pictures an AI made, and Added, for your own. Documents has Word, PDF and text. Audio, Video and Backups have the rest.
+Nothing is replaced. If a name is taken, the new file gets a number. A message tells you which folder it went to. Phones with Android 9 or older ask you where to save instead.
+## The tools in the plus button
+Tap the plus button beside the message box. Under the files you will find these tools:
+Make a picture: describe it and tap Send. You need your own ChatGPT or Gemini key, and that company charges you for each picture. OpenAI may ask you to verify your account first.
+Web search: turn it on or off for this chat. It works for AIs on your own key, and it can cost extra.
+Deep research: a longer answer with its sources. It uses web search for AIs on your own key.
+Think longer: for hard questions. The answer takes more time.
+Study and learn: teaches you step by step instead of giving the finished answer.
+Writing editor: opens a page to write on.
+Writing style: normal, short, long, formal, friendly or simple words.
+Make a picture, Deep research, Think longer and Study and learn work for one message. A label above the message box shows which one is on. Tap its X to turn it off.
 
 # The shared plan
 ## What the shared plan is
@@ -275,7 +289,7 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
 ## Talk with your AIs
 This works on Android phones and tablets.
-1. Tap Talk under the message box.
+1. Tap the microphone and choose Talk.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
 To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. Your words are heard by your phone's own voice service.

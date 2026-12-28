@@ -552,5 +552,17 @@
   "talk": "Talk",
   "talkEnd": "End the talk",
   "screenFont": "Font",
-  "fontClear": "Clear and easy to read"
+  "fontClear": "Clear and easy to read",
+  "makePicture": "Make a picture",
+  "deepResearch": "Deep research",
+  "thinkLonger": "Think longer",
+  "studyLearn": "Study and learn",
+  "writingStyle": "Writing style",
+  "styleFormal": "Formal",
+  "styleFriendly": "Friendly",
+  "styleSimple": "Simple words",
+  "typeWhatISay": "Type what I say",
+  "savedIn": "Saved in {place}",
+  "pictureKey": "To make a picture, you need your own ChatGPT or Gemini key. That company charges you for each picture.",
+  "pictureVerify": "{ai}’s company wants to verify your account before it makes pictures. You can do that on its website, where you got your key."
 }

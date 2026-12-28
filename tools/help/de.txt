@@ -122,7 +122,7 @@ Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video o
 3. Schreib, was du darüber wissen möchtest, und tippe auf „Senden“.
 Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
 ## Sprechen statt tippen
-Tippe auf das Mikrofon und sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf.
+Tippe auf das Mikrofon. Wenn es fragt, wähle „Schreiben, was ich sage“. Dann sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf.
 ## Die Antworten anhören
 Tippe unter einer Antwort auf „Anhören“ oder auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
 ## Im Web suchen
@@ -136,8 +136,21 @@ Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wi
 ## Chats finden, umbenennen und löschen
 Deine Chats stehen links im Menü. Schreib etwas in „Chats durchsuchen“, um einen zu finden. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
 ## Einen Chat als Word oder PDF speichern
-Tippe auf die drei Punkte neben dem Chat und dann auf „Als Word speichern“ oder „Als PDF speichern“. Wähle, wo die Datei liegen soll.
-
+Tippe neben dem Chat auf die drei Punkte, dann auf „Als Word speichern“ oder „Als PDF speichern“.
+## Wo deine Downloads landen
+Downloads kommen in einen Ordner namens CollabRater, im Ordner „Downloads“ auf deinem eigenen Gerät. Die App legt die Ordner selbst an:
+Pictures hat Created für Bilder, die eine KI erstellt hat, und Added für deine eigenen. Documents hat Word, PDF und Text. Audio, Video und Backups haben den Rest.
+Nichts wird ersetzt. Gibt es einen Namen schon, bekommt die neue Datei eine Nummer. Eine Meldung sagt dir, in welchem Ordner sie liegt. Handys mit Android 9 oder älter fragen dich stattdessen, wo gespeichert werden soll.
+## Die Werkzeuge in der Plustaste
+Tippe auf das Plus neben dem Nachrichtenfeld. Unter den Dateien findest du diese Werkzeuge:
+Ein Bild erstellen: Beschreibe es und tippe auf „Senden“. Du brauchst einen eigenen Schlüssel für ChatGPT oder Gemini, und das Unternehmen berechnet dir jedes Bild. OpenAI möchte vielleicht zuerst dein Konto prüfen.
+Websuche: für diesen Chat ein- oder ausschalten. Sie geht mit KIs auf deinem eigenen Schlüssel und kann extra kosten.
+Gründliche Recherche: eine längere Antwort mit ihren Quellen. KIs auf deinem eigenen Schlüssel suchen dafür im Web.
+Länger nachdenken: für schwere Fragen. Die Antwort dauert länger.
+Lernen und verstehen: erklärt Schritt für Schritt, statt die fertige Lösung zu geben.
+Schreibeditor: öffnet eine Seite zum Schreiben.
+Schreibstil: normal, kurz, lang, förmlich, freundlich oder in einfachen Worten.
+„Ein Bild erstellen“, „Gründliche Recherche“, „Länger nachdenken“ und „Lernen und verstehen“ gelten für eine Nachricht. Ein Schild über dem Nachrichtenfeld zeigt, was an ist. Tippe auf sein X, um es auszuschalten.
 # Der gemeinsame Plan
 ## Was der gemeinsame Plan ist
 Jeder Chat hat einen gemeinsamen Plan, damit du nicht drei verschiedene bekommst. Die KIs schlagen Änderungen vor. Nichts kommt auf den Plan, bevor du es genehmigst.
@@ -259,7 +272,7 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
 ## Mit deinen KIs sprechen
 Das geht auf Android-Handys und -Tablets.
-1. Tippe unter dem Nachrichtenfeld auf „Sprechen“.
+1. Tippe auf das Mikrofon und wähle „Sprechen“.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
 Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Deine Worte hört der Sprachdienst deines Handys.

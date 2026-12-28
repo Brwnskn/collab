@@ -552,5 +552,17 @@
   "talk": "Sprechen",
   "talkEnd": "Gespräch beenden",
   "screenFont": "Schriftart",
-  "fontClear": "Klar und gut lesbar"
+  "fontClear": "Klar und gut lesbar",
+  "makePicture": "Ein Bild erstellen",
+  "deepResearch": "Gründliche Recherche",
+  "thinkLonger": "Länger nachdenken",
+  "studyLearn": "Lernen und verstehen",
+  "writingStyle": "Schreibstil",
+  "styleFormal": "Förmlich",
+  "styleFriendly": "Freundlich",
+  "styleSimple": "Einfache Worte",
+  "typeWhatISay": "Schreiben, was ich sage",
+  "savedIn": "Gespeichert in {place}",
+  "pictureKey": "Für ein Bild brauchst du einen eigenen Schlüssel für ChatGPT oder Gemini. Das Unternehmen berechnet dir jedes Bild.",
+  "pictureVerify": "Das Unternehmen hinter {ai} möchte dein Konto prüfen, bevor es Bilder erstellt. Das geht auf seiner Website, wo du deinen Schlüssel bekommen hast."
 }

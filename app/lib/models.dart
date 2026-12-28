@@ -32,16 +32,19 @@ class Source {
 }
 
 class Attachment {
-  Attachment({required this.name, required this.mime, required this.bytes, this.text});
+  Attachment({required this.name, required this.mime, required this.bytes, this.text, this.made = false});
   factory Attachment.fromJson(Json j) =>
-      Attachment(name: j['name'], mime: j['mime'], bytes: base64Decode(j['bytes']), text: j['text']);
+      Attachment(name: j['name'], mime: j['mime'], bytes: base64Decode(j['bytes']), text: j['text'], made: j['made'] ?? false);
   final String name;
   final String mime;
   final Uint8List bytes;
 
   /// The words inside, for files the app can read by itself.
   final String? text;
-  Json toJson() => {'name': name, 'mime': mime, 'bytes': text == null ? base64Encode(bytes) : '', 'text': text};
+
+  /// True for a picture an AI made.
+  final bool made;
+  Json toJson() => {if (made) 'made': true, 'name': name, 'mime': mime, 'bytes': text == null ? base64Encode(bytes) : '', 'text': text};
 }
 
 class Message {
@@ -345,6 +348,7 @@ class Settings {
   factory Settings.fromJson(Json j) => Settings()
     ..rounds = j['rounds'] ?? 0
     ..length = j['length'] ?? 'medium'
+    ..style = j['style'] ?? ''
     ..instructions = j['instructions'] ?? ''
     ..watchdog = j['watchdog'] ?? true
     ..web = j['web'] ?? false
@@ -376,6 +380,9 @@ class Settings {
     ..place = j['place'] ?? '';
   int rounds = 0;
   String length = 'medium';
+
+  /// How the AIs write: '', formal, friendly or simple.
+  String style = '';
   String instructions = '';
   bool watchdog = true;
   bool web = false;
@@ -424,6 +431,7 @@ class Settings {
   Json toJson() => {
         'rounds': rounds,
         'length': length,
+        'style': style,
         'instructions': instructions,
         'watchdog': watchdog,
         'web': web,

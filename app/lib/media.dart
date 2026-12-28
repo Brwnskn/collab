@@ -99,7 +99,7 @@ mixin _Sounds<W extends StatefulWidget> on State<W> {
   Future<bool?> keep(List<Track> tracks, String name) => hold(() async {
         final path = await _mix(tracks);
         final done = await saveMedia('$name.wav', path!);
-        if (done && mounted) tell(context, T.of(context).saved);
+        if (done && mounted) tell(context, savedWords(T.of(context)));
         return null;
       });
 
@@ -280,7 +280,7 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
         final out = await _place('.mp4');
         await cutVideo(_path!, out, (_from * 1000).round(), (_to * 1000).round(), sound: _sound);
         final done = await saveMedia('${_name.split('.').first}.mp4', out);
-        if (done && mounted) tell(context, T.of(context).saved);
+        if (done && mounted) tell(context, savedWords(T.of(context)));
         return null;
       });
 

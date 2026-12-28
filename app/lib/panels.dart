@@ -562,8 +562,8 @@ Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async
     return;
   }
   final text = await w.backup(password);
-  final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text));
-  if (done && context.mounted) tell(context, t.saved);
+  final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text), ask: note != null);
+  if (done && context.mounted) tell(context, savedWords(t));
 }
 
 Future<void> bringBack(BuildContext context, Workspace w) async {

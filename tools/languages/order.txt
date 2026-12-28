@@ -562,3 +562,15 @@ talk
 talkEnd
 screenFont
 fontClear
+makePicture
+deepResearch
+thinkLonger
+studyLearn
+writingStyle
+styleFormal
+styleFriendly
+styleSimple
+typeWhatISay
+savedIn
+pictureKey
+pictureVerify

@@ -234,24 +234,31 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _send() async {
     final words = _message.text;
     final files = [..._files];
-    if (words.trim().isEmpty && files.isEmpty) return;
+    final way = _way;
+    if (words.trim().isEmpty && (files.isEmpty || way == 'picture')) return;
     final chat = w.current!;
     final alone = _private;
     final said = alone == null ? chat.messages : (chat.privates[alone] ?? const <Message>[]);
     final to = chat.seats.any((s) => s.ai == _to) ? _to : null;
     _stick = true;
-    final sending = alone == null ? w.send(words, to: to, files: files) : w.sendPrivate(alone, words, files: files);
+    final sending = alone == null ? w.send(words, to: to, files: files, way: way) : w.sendPrivate(alone, words, files: files, way: way == 'picture' ? '' : way);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
     _message.clear();
     // The keyboard covers half a phone, so it gets out of the way of the answers.
     if (onPhone) FocusManager.instance.primaryFocus?.unfocus();
-    setState(_files.clear);
+    setState(() {
+      _files.clear();
+      _way = '';
+    });
     final sent = await sending;
     if (!mounted || sent) return;
     // Nothing was sent, so give the words back.
     if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
       _message.text = words;
-      setState(() => _files.addAll(files));
+      setState(() {
+        _files.addAll(files);
+        _way = way;
+      });
     }
   }
 
@@ -375,6 +382,61 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   /// Every service that can be connected, from the plus button.
+  Future<void> _toProject(Chat c) async {
+    final t = T.of(context);
+    final p = await showDialog<String>(
+      context: context,
+      builder: (context) => SimpleDialog(title: Text(t.moveToProject), children: [
+        SimpleDialogOption(onPressed: () => Navigator.pop(context, ''), child: Text(t.noProject)),
+        for (final p in w.projects) SimpleDialogOption(onPressed: () => Navigator.pop(context, p.id), child: Text(p.name)),
+      ]),
+    );
+    if (p == null) return;
+    c.project = p.isEmpty ? null : p;
+    w.changed();
+  }
+
+  /// A tool from the plus button that goes with the next message: picture, research, think or study.
+  String _way = '';
+
+  (IconData, String) _wayName(T t, String way) => switch (way) {
+        'picture' => (Icons.brush_outlined, t.makePicture),
+        'research' => (Icons.travel_explore, t.deepResearch),
+        'think' => (Icons.lightbulb_outline, t.thinkLonger),
+        _ => (Icons.school_outlined, t.studyLearn),
+      };
+
+  void _pickWay(String way) {
+    setState(() => _way = way);
+    _messageFocus.requestFocus();
+  }
+
+  /// How the AIs write from now on. Short, normal and long are the same setting as in Settings.
+  Future<void> _style() async {
+    final t = T.of(context), s = w.settings;
+    final now = s.style.isEmpty ? s.length : s.style;
+    final to = await showDialog<String>(
+      context: context,
+      builder: (context) => SimpleDialog(title: Text(t.writingStyle), children: [
+        for (final (id, words) in [('medium', t.normal), ('short', t.short), ('long', t.long), ('formal', t.styleFormal), ('friendly', t.styleFriendly), ('simple', t.styleSimple)])
+          SimpleDialogOption(
+            key: Key('style-$id'),
+            onPressed: () => Navigator.pop(context, id),
+            child: Row(children: [Expanded(child: Text(words)), if (id == now) const Icon(Icons.check)]),
+          ),
+      ]),
+    );
+    if (to == null) return;
+    if (const {'short', 'medium', 'long'}.contains(to)) {
+      s
+        ..length = to
+        ..style = '';
+    } else {
+      s.style = to;
+    }
+    w.changed();
+  }
+
   Future<void> _connect() async {
     final kind = await showDialog<String>(
       context: context,
@@ -893,17 +955,7 @@ class _MainScreenState extends State<MainScreen> {
               final name = await askText(context, t.rename, start: c.title);
               if (name != null) w.renameChat(c, name);
             case 'move':
-              final p = await showDialog<String>(
-                context: context,
-                builder: (context) => SimpleDialog(title: Text(t.moveToProject), children: [
-                  SimpleDialogOption(onPressed: () => Navigator.pop(context, ''), child: Text(t.noProject)),
-                  for (final p in w.projects) SimpleDialogOption(onPressed: () => Navigator.pop(context, p.id), child: Text(p.name)),
-                ]),
-              );
-              if (p != null) {
-                c.project = p.isEmpty ? null : p;
-                w.changed();
-              }
+              await _toProject(c);
             case 'word' || 'pdf':
               await exportBlocks(context, c.title.isEmpty ? 'CollabRater' : c.title,
                   blocksFromMessages(c.title, c.messages, t.you, (m) => _title(t, m)), pdf: v == 'pdf');
@@ -1237,6 +1289,26 @@ class _MainScreenState extends State<MainScreen> {
                       child: inked(context, color, TextButton(onPressed: () => showKeys(context, w), child: Text(t.addOwnKey))),
                     ),
                 ],
+                for (final f in m.files.where((f) => f.made)) ...[
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(12),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxHeight: 420),
+                      child: Image.memory(f.bytes, fit: BoxFit.contain, semanticLabel: f.name, errorBuilder: (_, __, ___) => Text(t.fileDamaged, style: TextStyle(color: color))),
+                    ),
+                  ),
+                  inked(context, color, Wrap(children: [
+                    TextButton.icon(
+                      key: const Key('savePicture'),
+                      onPressed: () async {
+                        if (await saveFile(f.name, f.bytes, made: true) && context.mounted) tell(context, savedWords(t));
+                      },
+                      icon: const Icon(Icons.download, size: 18),
+                      label: Text(t.download),
+                    ),
+                    TextButton(onPressed: () => _use(f), child: Text(t.useFile)),
+                  ])),
+                ],
                 if (m.text.isNotEmpty) RichWords(_shown(m.text), color: own ? color : null),
                 for (final s in m.sources)
                   Align(
@@ -1279,6 +1351,7 @@ class _MainScreenState extends State<MainScreen> {
       'limit' when w.needsKeys => Note(t.keyLimit, icon: Icons.schedule),
       'key_failed' || 'needs_key' => Note(why == 'needs_key' ? t.needKeyFirst : t.keyFailed,
           icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
+      'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
       'limit' || 'not_open' => Note(
           why == 'limit' ? t.builtInUsedUp : t.builtInNotOpen,
@@ -1304,9 +1377,23 @@ class _MainScreenState extends State<MainScreen> {
         ),
       );
 
+  PopupMenuItem<String> _plusItem(String value, IconData icon, String words, {bool on = false}) => PopupMenuItem(
+        key: Key('plus-$value'),
+        value: value,
+        child: Row(children: [Icon(icon), const SizedBox(width: 12), Expanded(child: Text(words)), if (on) const Icon(Icons.check)]),
+      );
+
+  void _flipWeb(Chat c) {
+    c.web = !c.web;
+    w.changed();
+  }
+
   Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        if (_files.isNotEmpty)
-          Wrap(spacing: 6, children: [for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f)))]),
+        if (_files.isNotEmpty || _way.isNotEmpty)
+          Wrap(spacing: 6, children: [
+            if (_way.isNotEmpty) InputChip(key: const Key('way'), avatar: Icon(_wayName(t, _way).$1, size: 18), label: Text(_wayName(t, _way).$2), onDeleted: () => setState(() => _way = '')),
+            for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f))),
+          ]),
         Container(
           padding: tight ? EdgeInsets.zero : const EdgeInsets.all(5),
           decoration: BoxDecoration(
@@ -1327,19 +1414,28 @@ class _MainScreenState extends State<MainScreen> {
               'film' => _film(),
               'sources' => showSources(context, w, _use),
               'connect' => _connect(),
+              'project' => _toProject(c),
+              'picture' || 'research' || 'think' || 'study' => _pickWay(v),
+              'web' => _flipWeb(c),
+              'editor' => _openBoard('editor'),
+              'style' => _style(),
               _ => _attach(),
             },
             itemBuilder: (_) => [
               // A computer has no camera window of its own to open.
-              for (final (value, icon, words) in [
-                if (onPhone) ('camera', Icons.photo_camera_outlined, t.camera),
-                ('photos', Icons.photo_library_outlined, t.photos),
-                ('film', Icons.video_library_outlined, t.videoFile),
-                ('files', Icons.attach_file, t.files),
-                ('sources', Icons.folder_open, t.sources),
-                ('connect', Icons.add_link, t.connectionsTitle),
-              ])
-                PopupMenuItem(value: value, child: Row(children: [Icon(icon), const SizedBox(width: 12), Flexible(child: Text(words))])),
+              if (onPhone) _plusItem('camera', Icons.photo_camera_outlined, t.camera),
+              _plusItem('photos', Icons.photo_library_outlined, t.photos),
+              _plusItem('film', Icons.video_library_outlined, t.videoFile),
+              _plusItem('files', Icons.attach_file, t.files),
+              _plusItem('sources', Icons.folder_open, t.sources),
+              _plusItem('connect', Icons.add_link, t.connectionsTitle),
+              _plusItem('project', Icons.create_new_folder_outlined, t.moveToProject),
+              const PopupMenuDivider(),
+              if (_private == null) _plusItem('picture', Icons.brush_outlined, t.makePicture),
+              _plusItem('web', Icons.language, t.webSearch, on: c.web),
+              for (final way in const ['research', 'think', 'study']) _plusItem(way, _wayName(t, way).$1, _wayName(t, way).$2),
+              _plusItem('editor', Icons.edit_outlined, t.writingEditor),
+              _plusItem('style', Icons.format_quote, t.writingStyle),
             ],
           ),
           Expanded(
@@ -1368,7 +1464,24 @@ class _MainScreenState extends State<MainScreen> {
             ),
           ),
           // Linux has no voice typing of its own to open.
-          if (!Platform.isLinux) IconButton(tooltip: t.speak, color: Colors.black, icon: const Icon(Icons.mic_none), onPressed: _mic),
+          if (speech.canTalk)
+            PopupMenuButton<String>(
+              key: const Key('mic'),
+              tooltip: t.speak,
+              iconColor: Colors.black,
+              icon: const Icon(Icons.mic_none),
+              onSelected: (v) => v == 'talk' ? _talk() : _mic(),
+              itemBuilder: (_) => [
+                PopupMenuItem(key: const Key('typeWhatISay'), value: 'type', child: Row(children: [const Icon(Icons.keyboard_voice_outlined), const SizedBox(width: 12), Flexible(child: Text(t.typeWhatISay))])),
+                PopupMenuItem(
+                    key: const Key('talk'),
+                    value: 'talk',
+                    enabled: !w.busy && !_talking,
+                    child: Row(children: [const Icon(Icons.record_voice_over_outlined), const SizedBox(width: 12), Flexible(child: Text(t.talk))])),
+              ],
+            )
+          else if (!Platform.isLinux)
+            IconButton(tooltip: t.speak, color: Colors.black, icon: const Icon(Icons.mic_none), onPressed: _mic),
           if (w.busy || w.teamGoing)
             IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: () {
               _endTalk();
@@ -1383,14 +1496,8 @@ class _MainScreenState extends State<MainScreen> {
         Wrap(spacing: 14, crossAxisAlignment: WrapCrossAlignment.center, children: [
           // Messages go to everyone. Tapping an AI's window talks to that one alone.
           if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)),
-          // A short screen keeps its room for the chat, but a talk can always be ended.
-          if (speech.canTalk && (!tight || _talking))
-            ActionChip(
-              key: const Key('talk'),
-              avatar: Icon(_talking ? Icons.call_end : Icons.record_voice_over_outlined, size: 18),
-              label: Text(_talking ? t.talkEnd : t.talk),
-              onPressed: w.busy && !_talking ? null : _talk,
-            ),
+          // Only there while a talk is going on, so it can always be ended.
+          if (_talking) ActionChip(key: const Key('talkEnd'), avatar: const Icon(Icons.call_end, size: 18), label: Text(t.talkEnd), onPressed: _endTalk),
           // On a small phone this is under the conversation controls.
           if (MediaQuery.sizeOf(context).height >= 600) _leftBox(context, t),
           // On a short screen the team job is in the menu, so the chat keeps its room.

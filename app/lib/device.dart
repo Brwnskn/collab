@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'linux.dart';
+import 'ui.dart' show folderFor, savedPlace;
 import 'windows_id.dart';
 
 const _device = MethodChannel('collabrater/device');
@@ -76,4 +77,21 @@ Future<void> cutVideo(String path, String out, int from, int to, {required bool 
     _device.invokeMethod<void>('cut', {'path': path, 'out': out, 'from': from, 'to': to, 'sound': sound});
 Future<bool> playMedia(String path) async => await _device.invokeMethod<bool>('play', {'path': path}) ?? false;
 Future<void> stopPlaying() => _device.invokeMethod<void>('stopPlaying');
-Future<bool> saveMedia(String name, String path) async => await _device.invokeMethod<bool>('save', {'name': name, 'path': path}) ?? false;
+Future<bool> saveMedia(String name, String path) async {
+  final folder = folderFor(name);
+  final clean = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+  savedPlace = '';
+  try {
+    if (await saveInFolder(clean, folder, path: path)) {
+      savedPlace = 'Downloads/CollabRater/$folder';
+      return true;
+    }
+  } on PlatformException {
+    // The user picks a place instead.
+  }
+  return await _device.invokeMethod<bool>('save', {'name': name, 'path': path}) ?? false;
+}
+
+/// Puts a file in the CollabRater folder in Android's Downloads. False before Android 10, which has no such way.
+Future<bool> saveInFolder(String name, String folder, {Uint8List? bytes, String? path}) async =>
+    await _device.invokeMethod<bool>('saveInFolder', {'name': name, 'folder': folder, 'bytes': bytes, 'path': path}) ?? false;

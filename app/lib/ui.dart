@@ -1,8 +1,10 @@
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
+import 'package:path_provider/path_provider.dart' show getDownloadsDirectory;
 import 'package:url_launcher/url_launcher.dart';
 
 import 'ai.dart';
@@ -149,8 +151,55 @@ Future<bool> openMail(String url) async {
 }
 
 /// Returns true once the file is saved.
-Future<bool> saveFile(String name, Uint8List bytes) async {
+/// The folder a download belongs in, by its kind. The names are the same in every language, so it is easy to give help.
+String folderFor(String name, {bool made = false}) => switch (name.split('.').last.toLowerCase()) {
+      'png' || 'jpg' || 'jpeg' || 'webp' || 'gif' => made ? 'Pictures/Created' : 'Pictures/Added',
+      'wav' || 'mp3' || 'm4a' || 'aac' || 'ogg' || 'flac' => 'Audio',
+      'mp4' || 'm4v' || 'mov' || 'webm' || '3gp' => 'Video',
+      'collabrater' => 'Backups',
+      _ => 'Documents',
+    };
+
+/// Where the last download went, or empty when the user picked the place.
+String savedPlace = '';
+String savedWords(T t) => savedPlace.isEmpty ? t.saved : t.savedIn(savedPlace);
+
+/// A name nothing in the folder has yet, so a download never replaces another.
+File freeName(Directory folder, String name) {
+  final dot = name.lastIndexOf('.');
+  final (start, end) = dot <= 0 ? (name, '') : (name.substring(0, dot), name.substring(dot));
+  var file = File('${folder.path}/$name');
+  for (var n = 2; file.existsSync(); n++) {
+    file = File('${folder.path}/$start ($n)$end');
+  }
+  return file;
+}
+
+/// Saves into the CollabRater folder in the device's own Downloads. Nothing goes to B².
+/// With [ask], or where the device doesn't allow that folder, the user picks the place.
+Future<bool> saveFile(String name, Uint8List bytes, {bool made = false, bool ask = false}) async {
   final safe = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+  final folder = folderFor(safe, made: made);
+  savedPlace = '';
+  if (!ask && safe.isNotEmpty) {
+    try {
+      if (Platform.isAndroid) {
+        if (await saveInFolder(safe, folder, bytes: bytes)) {
+          savedPlace = 'Downloads/CollabRater/$folder';
+          return true;
+        }
+      } else if (!onPhone) {
+        if (await getDownloadsDirectory() case final downloads?) {
+          final place = await Directory('${downloads.path}/CollabRater/$folder').create(recursive: true);
+          await freeName(place, safe).writeAsBytes(bytes, flush: true);
+          savedPlace = 'Downloads/CollabRater/$folder';
+          return true;
+        }
+      }
+    } catch (_) {
+      // The folder can't be used here, so the user picks a place below.
+    }
+  }
   if (onPhone) return saveOnPhone(safe.isEmpty ? 'CollabRater' : safe, bytes);
   final place = await getSaveLocation(suggestedName: safe.isEmpty ? 'CollabRater' : safe);
   if (place == null) return false;
@@ -162,7 +211,7 @@ Future<void> exportBlocks(BuildContext context, String title, List<Block> blocks
   final t = T.of(context);
   try {
     final done = await saveFile('$title.${pdf ? 'pdf' : 'docx'}', pdf ? await toPdf(blocks) : toWord(blocks));
-    if (done && context.mounted) tell(context, t.saved);
+    if (done && context.mounted) tell(context, savedWords(t));
   } catch (_) {
     if (context.mounted) tell(context, t.saveFailed);
   }
@@ -183,6 +232,7 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'needs_key' => t.keyBotsNone(ai),
       'limit' => t.problemLimit(ai),
       'declined' => t.problemDeclined(ai),
+      'picture_verify' => t.pictureVerify(ai),
       'removed' => t.problemRemoved,
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),

@@ -556,6 +556,18 @@ class Workspace extends ChangeNotifier {
           'long' => 'Give full, detailed replies.',
           _ => 'Keep replies under 150 words unless the user asks for something longer, such as code or a full draft.',
         },
+        ...switch (settings.style) {
+          'formal' => ['Write in a formal, businesslike way.'],
+          'friendly' => ['Write in a warm, friendly way.'],
+          'simple' => ['Use plain, everyday words and short sentences, and explain any special term.'],
+          _ => const <String>[],
+        },
+        ...switch (_way) {
+          'research' => ['The user asked for deep research. Look at the question from several sides, give a thorough report with headings, name the sources, and say where they disagree or where you are unsure. The word limit above does not apply. If you cannot search the web, say so first.'],
+          'think' => ['The user wants a carefully thought-out answer. Work through the problem step by step, check your own result, then give the answer with the main reasons. The word limit above does not apply.'],
+          'study' => ['The user wants to learn this. Teach in small steps with an example, then ask one short question to check they understood. Do not just hand over the finished solution.'],
+          _ => const <String>[],
+        },
         switch (settings.violence) {
           'mild' => 'In fiction, keep violence mild and off the page.',
           'graphic' => 'In fiction by this adult writer, graphic violence is fine. Do not soften it or lecture.',
@@ -670,12 +682,19 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Sends the user's message. [to] is one AI, or null for the whole group.
-  Future<bool> send(String text, {String? to, List<Attachment> files = const []}) async {
+  /// [way] is a tool from the plus button for this one message: research, think, study, or picture.
+  Future<bool> send(String text, {String? to, List<Attachment> files = const [], String way = ''}) async {
     final c = current;
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty)) return false;
     _fixTeam(c);
     blockedBy = null;
+    final artist = way == 'picture' ? drawer(to) : null;
+    if (way == 'picture' && artist == null) {
+      blockedBy = 'picture_key';
+      notifyListeners();
+      return false;
+    }
     if (needsKeys && !c.seats.every((s) => hasKey(s.ai))) {
       blockedBy = 'needs_key';
       notifyListeners();
@@ -689,6 +708,7 @@ class Workspace extends ChangeNotifier {
     if (!byRelay && _overLimit(c, usesBuiltIn)) return false;
     _busy = true;
     _stopped = false;
+    _way = way;
     _active();
     notifyListeners();
     try {
@@ -707,6 +727,11 @@ class Workspace extends ChangeNotifier {
       // The dispatcher asked something, so this is its answer.
       if (to == null && (c.team?.asking ?? false)) {
         _answerDispatcher(c, words);
+        return true;
+      }
+      // In a crisis nobody draws. The AIs answer the person.
+      if (artist != null && !c.crisis) {
+        await _draw(c, artist, words);
         return true;
       }
       if (to != null) {
@@ -742,7 +767,7 @@ class Workspace extends ChangeNotifier {
   }
 
   /// A conversation with one AI alone. Its words, and the safety check, go to no other AI.
-  Future<bool> sendPrivate(String ai, String text, {List<Attachment> files = const []}) async {
+  Future<bool> sendPrivate(String ai, String text, {List<Attachment> files = const [], String way = ''}) async {
     final c = current;
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty)) return false;
@@ -759,6 +784,7 @@ class Workspace extends ChangeNotifier {
     if (!byRelay && _overLimit(c, builtInAi)) return false;
     _busy = true;
     _stopped = false;
+    _way = way;
     _active();
     notifyListeners();
     try {
@@ -784,8 +810,36 @@ class Workspace extends ChangeNotifier {
     changed();
   }
 
+  /// The tool from the plus button that goes with the message being answered.
+  String _way = '';
+
+  /// Who draws: the AI asked, an AI at the table, or any other the user has a key for. Null when nobody can.
+  String? drawer(String? to) {
+    bool can(String ai) => hasKey(ai) && const {'chatgpt', 'gemini'}.contains(ai);
+    if (to != null && can(to)) return to;
+    return [for (final s in current!.seats) s.ai, 'chatgpt', 'gemini'].where(can).firstOrNull;
+  }
+
+  Future<void> _draw(Chat c, String ai, String words) async {
+    final message = Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
+    thinking = ai;
+    notifyListeners();
+    try {
+      final (bytes, mime) = await (_connect(ai) as Draws).draw(words);
+      final short = words.replaceAll(RegExp(r'\s+'), ' ').trim();
+      message.files.add(Attachment(
+          name: '${short.length > 40 ? short.substring(0, 40).trim() : short}.${mime == 'image/jpeg' ? 'jpg' : mime.split('/').last}', mime: mime, bytes: bytes, made: true));
+    } on AiProblem catch (e) {
+      if (_stopped) return;
+      message.problem = e.name;
+    }
+    c.messages.add(message);
+    onFinished?.call(message);
+  }
+
   void _done() {
     _busy = false;
+    _way = '';
     alone = null;
     thinking = null;
     live = null;
@@ -935,9 +989,9 @@ class Workspace extends ChangeNotifier {
           ask: ask,
           model: model,
           keep: !c.temporary,
-          web: c.web,
+          web: c.web || _way == 'research',
           files: question.files,
-          maxTokens: settings.maxTokens,
+          maxTokens: _way.isEmpty || settings.maxTokens > 6000 ? settings.maxTokens : 6000,
           creativity: settings.creativity,
           lastUserText: question.text,
           system: '${_rules(c)}\n\nYou are ${message.name}. $part\n\nIn this chat:\n${_team(c)}\n\n${_plan(c)}',
