@@ -1,0 +1,413 @@
+# Kom i gang
+## Installer CollabRater
+1. Åbn appbutikken på din enhed, og søg efter CollabRater, skrevet som ét ord.
+2. Vælg Installer, og vent, til det er færdigt.
+3. Åbn CollabRater. Startsiden vises, mens appen indlæses, og så kan du logge ind.
+CollabRater virker på Windows og på Android 7 eller nyere.
+## Installer en privat testkopi på Android
+1. Åbn den fil, du har fået.
+2. Hvis Android spørger, så tillad installation fra denne kilde. Android kan også advare dig, fordi en testkopi ikke kommer fra en butik.
+3. Åbn appen. Den viser et nummer, der hører til din telefon. Send nummeret til den person, der gav dig kopien.
+4. Sæt den kode ind, som du får tilbage, og åbn CollabRater.
+En kode virker kun på én telefon, og den udløber på en fast dag.
+## Opret din konto
+1. Vælg Opret konto.
+2. Vælg den måned og det år, du er født, sæt kryds i feltet om, at du er 18 år eller ældre, og tryk på Fortsæt. Din fødselsdato gemmes ikke.
+3. Læs sikkerhedsoplysningerne, og accepter dem.
+4. Skriv din e-mail. Vi sender dig en kode på 6 cifre.
+5. Skriv koden. Den virker i 10 minutter.
+6. Læs vilkårene for brug og privatlivserklæringen, sæt kryds i feltet, og tryk på Accepter og fortsæt. Vil du læse dem igen senere, så åbn Indstillinger, og find Sikkerhed.
+Der er ingen adgangskode at huske. På travle dage kan nye brugere komme til at vente på deres tur, og vi sender dig en e-mail, når det er din.
+## Log ind på en anden enhed
+Installer CollabRater dér, vælg Jeg har allerede en konto, og skriv den samme e-mail. Dit abonnement følger med dig. Det gør dine chats og dokumenter ikke, for de bliver på den enhed, hvor du lavede dem. Vil du flytte dem, så brug Sikkerhedskopiér på den gamle enhed og Gendan på den nye.
+## Din første chat
+1. Vælg op til tre AI’er på listen, eller behold de tre, der allerede er valgt.
+2. Skriv det, du vil, i beskedfeltet.
+3. Tryk på Send.
+Den ledende AI svarer for gruppen. En støttende AI siger til, når den har noget at tilføje eller er uenig.
+
+# Det runde bord
+## Hvad Det runde bord er
+Det runde bord er dig og op til tre AI’er i én samtale. Du er vært, så du har altid en plads, og du bestemmer, hvem der ellers sidder der.
+Åbn menuen til venstre for at se, hvem der er ved bordet. Tryk på Det runde bord for at åbne eller lukke listen. Tallet ved siden af viser, hvor mange af de tre AI-pladser der er optaget.
+## Små skærme
+På en lille telefon, eller når telefonen holdes på tværs, vises én skærm ad gangen. Når du åbner en, lukker den forrige.
+1. Tryk på personerne øverst for at åbne Det runde bord. Det viser hver AI, og hvad den laver.
+2. Tryk på en AI’s boks for at åbne samtalen med den.
+3. Tryk på X eller på telefonens tilbageknap for at komme tilbage til chatten.
+Intet stopper, når en skærm lukker. AI’erne arbejder videre, og de ord, du har skrevet, bliver i beskedfeltet. Der er mere plads, hvis du holder telefonen lodret.
+## Hvem har hvilken farve
+Hver AI har sin egen farve. Dens boks og beskeder har farven som baggrund, og dens navn vises også altid. På mørke farver bliver teksten hvid. Din egen boks og dine beskeder er hvide med sort tekst.
+De små ansigter øverst har de samme farver. De er tegnede, ikke rigtige mennesker. Tryk på et ansigt for at åbne samtalen med den AI.
+Vil du ændre en AI’s farve, så åbn menuen, tryk på AI’ens navn under Det runde bord, tryk på Farve, og vælg en af de 160. Vil du se hver chatbots farve, så åbn menuen, tryk på Mere og derefter på Chatbotfarver. Beskeder, den allerede har skrevet, beholder den farve, de havde.
+## Tilføj eller fjern en AI
+Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har otte.
+## De fire knapper under en AI’s navn
+Åbn menuen, og tryk på en AI’s navn under Det runde bord. Så kommer der fire knapper frem. Du ser dem også, når du åbner en AI’s boks.
+Instruktioner: fortæl AI’en, hvad dens opgave er i denne chat.
+Tilføj: lav en bot, der arbejder bag denne AI.
+Slet: fjern en bot. Det arbejde, den har gjort færdigt, bliver.
+Privat: tal alene med denne AI.
+Under dem er AI’ens botter samt Gør til ledende, Udskift og Farve.
+## Hvad sker der, når du udskifter en AI?
+Åbn menuen, tryk på AI’ens navn, tryk på Udskift, og vælg en anden AI. Den nye overtager pladsen, opgaven og ledelsen. Du behøver ikke begynde forfra. Samtalen viser, hvem der gik, og hvem der kom, og alt, hvad den gamle AI skrev, bliver, hvor det var, i dens egen farve.
+Den nye AI får den tidligere gruppesamtale, så meget den kan rumme. Er samtalen for lang, står der en linje om, at den kun fik den nyeste del. Hele samtalen bliver altid på din enhed. Den nye AI får navnene på de filer, du tilføjede tidligere, men ikke deres indhold. Vil du sende en, så tryk på plusknappen og derefter på Kilder. Med en betalt AI kan det øge din udgift at sende den tidligere samtale.
+
+# Dit AI-hold
+## AI’er med en gratis nøgle
+Hver AI skal bruge en nøgle, og nogle firmaer giver en gratis. I USA kan du få gratis nøgler til Gemini, GPT-OSS 20B og Mistral Small. I Europa, Storbritannien og Schweiz er det GPT-OSS 20B og Mistral Small. I Sydøstasien er der også SEA-LION.
+Gratis nøgler har grænser, som firmaet sætter. Når en er brugt op, så vent, eller brug en anden AI.
+Google og Mistral kan bruge det, du skriver med en gratis nøgle, til at forbedre deres AI’er. Send dem ikke noget privat.
+## Betalte AI’er
+ChatGPT, Claude og Perplexity tager betaling for det, du bruger på din nøgle. Det gør Gemini også i Europa, Storbritannien og Schweiz. Du betaler det firma direkte. CollabRater lægger ikke noget oven i den regning.
+## Vælg dine AI’er
+Åbn menuen, tryk på Mere og derefter på AI’er. Eller tryk på Vælg dine AI’er under Det runde bord. Sæt kryds ved op til tre, i en hvilken som helst blanding af gratis og betalte. Vil du skifte en ud, så fjern først krydset ved den, og sæt derefter kryds ved en anden.
+## Vælg den ledende AI
+Den ledende AI svarer for gruppen, så du får ét klart svar i stedet for tre. Tryk på Gør til ledende ved siden af en AI for at skifte. Er du i tvivl om, hvilken du skal vælge? Under Foreslå en ledende AI til vælger du opgavetypen, og CollabRater finder en, der er god til det.
+## Giv hver AI en opgave
+Åbn menuen, tryk på AI’ens navn under Det runde bord og derefter på Instruktioner. Skriv en kort opgave dér, for eksempel “tjek tallene” eller “skriv til begyndere”. Det er valgfrit, og du kan ændre det når som helst.
+## Lad AI’erne tale det igennem
+Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, før du får svaret. Med 0 svarer den ledende AI med det samme. Med 1, 2 eller 3 taler de frem og tilbage først. Flere runder tager længere tid, bruger flere beskeder og koster mere med din egen nøgle.
+
+# Dine egne nøgler
+## Hvad en nøgle er
+CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.
+## Tilføj en nøgle
+1. Åbn Indstillinger og derefter Nøgler.
+2. Find den AI, du vil have, og tryk på knappen, der åbner dens nøgleside.
+3. Log ind dér, lav en ny nøgle, og kopier den.
+4. Kom tilbage, sæt nøglen ind, og tryk på Test og gem.
+CollabRater tester nøglen, før den gemmes.
+## Hvor du får hver nøgle
+Gemini: aistudio.google.com/apikey. Gratis uden for Europa, Storbritannien og Schweiz.
+GPT-OSS 20B: console.groq.com/keys. Gratis. Firmaet hedder Groq.
+Mistral Small: console.mistral.ai/api-keys. Gratis, men de beder om dit telefonnummer.
+SEA-LION: playground.sea-lion.ai. Gratis, med Google-login.
+ChatGPT: platform.openai.com/api-keys. Du betaler OpenAI.
+Claude: platform.claude.com/settings/keys. Du betaler Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Du betaler Perplexity.
+## Brug kreditterne i dit Claude-abonnement
+Claude-abonnementerne Max, Ultra og Team indeholder kreditter, som du kan bruge her: 100 dollars om måneden i Max, 200 i Ultra og op til 500 delt i Team. Claude Free og Pro indeholder dem ikke. En ny abonnent venter 7 dage.
+1. Åbn claude.ai i en webbrowser, derefter Settings og så Billing. På et Team-abonnement åbner en ejer Organization settings og derefter Billing.
+2. Under API credits vælger du Link organization. Vælg din Claude Console-organisation, eller lav en. Senere er det kun Claudes supporthold, der kan ændre den.
+3. Åbn platform.claude.com/settings/keys, og lav en nøgle i den samme organisation.
+4. Åbn Indstillinger i CollabRater og derefter Nøgler. Sæt nøglen ind under Claude, og tryk på Test og gem.
+Lad automatisk opfyldning (auto-reload) være slået fra på Claudes betalingsside. Så stopper arbejdet, når kreditterne er brugt op, i stedet for at du bliver opkrævet. Derefter bruges de kreditter, du selv har købt. Det, du ikke bruger, føres ikke videre.
+## Brug kreditterne i dit Google AI-abonnement
+Google AI Pro indeholder 10 dollars om måneden i Gemini-kreditter, og Ultra indeholder 40 eller 100 dollars. De virker her med en betalt Gemini-nøgle.
+1. Åbn aistudio.google.com med den personlige Google-konto, der betaler for abonnementet.
+2. Følg trinnene for at få dine kreditter. Google beder som regel om et indskud på 5 dollars.
+3. Lav en betalt nøgle dér, og sæt et månedligt loft over forbruget.
+4. Åbn Indstillinger i CollabRater og derefter Nøgler. Sæt nøglen ind under Gemini, og tryk på Test og gem.
+Når kreditterne er brugt op, bruger Google derefter dit indskud.
+## Brug færre penge på din egen nøgle
+Brug de gratis AI’er til små opgaver, og gem en betalt AI til det svære, for eksempel at lede gruppen. Korte chats koster mindre end lange, fordi tidligere beskeder sendes igen hver gang.
+## Hvem har ansvaret for dine nøgler
+Det har du. CollabRater udleverer ikke nøgler og er ikke ansvarlig for dem, for hvordan de bruges, eller for hvad de koster. Følg reglerne hos det firma, der gav dig nøglen, og del den aldrig.
+## Pas på dine nøgler
+Dine nøgler ligger låst på denne enhed og kommer aldrig til CollabRater. Vil du have ekstra beskyttelse, så tryk på Lås mine nøgler med en adgangskode. Så skriver du den én gang, hver gang du åbner appen. En mistet adgangskode kan ikke genskabes, men du kan tilføje dine nøgler igen. Del aldrig en nøgle med nogen.
+## Hold øje med, hvad du bruger
+CollabRater holder ikke regnskab med, hvad AI-firmaerne opkræver, fordi deres priser kan ændre sig når som helst. Se din regning på hvert firmas hjemmeside. Hos de fleste kan du sætte en forbrugsgrænse dér. Gør det, før du bruger en betalt nøgle.
+
+# Chat
+## Send en besked
+Skriv i beskedfeltet, og tryk på Send. På en computer sender Enter, og Shift+Enter begynder en ny linje. Mens AI’erne arbejder, bliver Send til Stop.
+## Spørg kun én AI
+Dine beskeder går til alle AI’er ved bordet. Vil du kun spørge én, så tryk på dens boks over samtalen. Så er det kun den AI, der svarer. Tryk på boksen igen for at vende tilbage til alle. Det her er ikke privat: de andre AI’er kan stadig læse, hvad du skriver dér. Vil du tale alene med én AI, så brug Privat.
+## Tilføj en fil
+Tryk på plusknappen ved siden af beskedfeltet. Vælg Kamera, Billeder, Video eller Filer. En fil må fylde op til 10 MB og en video op til 14 MB. Kilder i samme menu viser alle de filer, du har føjet til denne chat, så du kan bruge en igen. CollabRater læser tekst, kode, Word, Excel, PDF og billeder. De gratis AI’er læser tekst, kode, Word og Excel. Billeder kræver en betalt AI på din egen nøgle, og det gør PDF-filer også. Perplexity læser billeder, men ikke PDF-filer.
+## Vedhæft en video
+1. Tryk på plusknappen ved siden af beskedfeltet, og vælg Video.
+2. Vælg en video fra din enhed. Den må fylde op til 14 MB. Er din større, så klip den først i videoeditoren.
+3. Skriv, hvad du vil vide om den, og tryk på Send.
+Kun Gemini på din egen nøgle kan se en video. Alle andre AI’er siger, at de ikke kan læse filen. Videoen går direkte fra din enhed til AI-firmaet, aldrig gennem os.
+## Tal i stedet for at skrive
+Tryk på mikrofonen. Hvis den spørger, så vælg Skriv, hvad jeg siger. Tal så. Dine ord kommer ind i beskedfeltet, og intet bliver sendt, før du trykker på Send. Din enhed laver din stemme om til tekst og kan bruge Microsoft, Google eller enhedens producent til det. CollabRater optager dig aldrig.
+## Hør svarene
+Tryk på Lyt under et svar eller på Hør hele chatten. Hver AI har sin egen stemme, når din enhed har nok stemmer. Du kan vælge stemmerne og læsehastigheden i Indstillinger. Tryk på Stop stemmerne for at stoppe.
+## Søg på nettet
+Tryk på knappen med skydere ved siden af Fælles plan, og slå Websøgning til. Det virker for AI’er på din egen nøgle og kan koste ekstra. Kilderne står under svaret, og du kan trykke på hver af dem for at åbne den.
+## Få ét samlet svar
+Når mere end én AI har svaret, så tryk på Saml til ét svar. Du får ét enkelt svar, der er lavet ud fra dem alle.
+## Tjek påstandene
+Tryk på Tjek påstandene for at få svarene gennemgået for tvivlsomme oplysninger. Vagthunden gør det af sig selv, så længe den er slået til. Dens markeringer er advarsler, ikke beviser, og hvert tjek bruger ekstra beskeder. Tjek selv alt, der er vigtigt.
+## Midlertidige chats
+Tryk på Midlertidig chat til noget, du ikke vil gemme. Den bliver ikke gemt, og den er væk, når du lukker appen.
+## Find, omdøb og slet chats
+Dine chats står i menuen til venstre. Skriv i Søg i chats for at finde en. Tryk på de tre prikker ved siden af en chat for at omdøbe den, flytte den til et projekt, gemme den eller slette den. En sletning kan ikke fortrydes.
+## Gem en chat som Word eller PDF
+Tryk på de tre prikker ved siden af chatten og derefter på Gem som Word eller Gem som PDF.
+## Hvor dine downloads havner
+Downloads kommer i en mappe, der hedder CollabRater, inde i mappen med downloads på din egen enhed. Appen laver selv mapperne:
+Pictures har Created til billeder, som en AI har lavet, og Added til dine egne. Documents har Word, PDF og tekst. Audio, Video og Backups har resten.
+Intet bliver erstattet. Er et navn optaget, får den nye fil et tal. En besked fortæller dig, hvilken mappe den kom i. Telefoner med Android 9 eller ældre spørger dig i stedet, hvor du vil gemme.
+## Værktøjerne i plusknappen
+Tryk på plusknappen ved siden af beskedfeltet. Under filerne finder du disse værktøjer:
+Lav et billede: beskriv det, og tryk på Send. Du skal bruge din egen nøgle til ChatGPT eller Gemini, og firmaet tager betaling for hvert billede. OpenAI kan først bede dig om at bekræfte din konto.
+Websøgning: slå den til eller fra for denne chat. Den virker for AI’er på din egen nøgle og kan koste ekstra.
+Dybdegående undersøgelse: et længere svar med kilder. Den bruger websøgning for AI’er på din egen nøgle.
+Tænk længere: til svære spørgsmål. Svaret tager længere tid.
+Studer og lær: lærer dig det trin for trin i stedet for at give det færdige svar.
+Teksteditor: åbner en side at skrive på.
+Skrivestil: normal, kort, lang, formel, venlig eller enkle ord.
+Lav et billede, Dybdegående undersøgelse, Tænk længere og Studer og lær virker for én besked. En etiket over beskedfeltet viser, hvad der er slået til. Tryk på dens X for at slå det fra.
+
+# Den fælles plan
+## Hvad den fælles plan er
+Hver chat har én fælles plan, så du ikke ender med tre forskellige. AI’erne foreslår ændringer. Intet kommer på planen, før du godkender det.
+## Godkend eller afvis
+Et forslag vises under svaret med to knapper, Godkend og Afvis. Et rødt tal på knappen Fælles plan viser, hvor mange der venter på dig.
+## Ret selv i planen
+Åbn Fælles plan. Tryk på blyanten for at redigere en linje, på skraldespanden for at fjerne den eller på Føj til planen for at skrive din egen. Når den er klar, så kopier den, eller gem den som Word eller PDF.
+
+# Teksteditoren
+## Skriv et dokument
+Åbn menuen, tryk på Værktøjer og derefter på Teksteditor. Den åbner på tavlen. Tryk på X for at fjerne den. Tryk på navnet øverst for at omdøbe dokumentet. Dit arbejde gemmes af sig selv, mens du skriver. Du kan skrive uden internet.
+## Ændr udseendet
+Brug linjen øverst til skrifttype, størrelse, fed, kursiv, understregning, overskrifter og lister. Træk linjen til siden for at se det hele. Skrifttyperne er Arial, Calibri, Georgia, Times New Roman, Verdana og Courier New. Din faste skrifttype findes i Indstillinger under Editor.
+## Forbedr min tekst
+Tryk på Forbedr min tekst. På en telefon er det tryllestaven øverst. CollabRater foreslår ændringer og giver en grund til hver af dem. Tryk på Godtag, Ignorer eller Sådan skriver jeg. Den sidste lærer editoren at lade dine egne ord være. Det kræver en AI. Resten af editoren virker uden.
+## Tekst, der kan virke maskinskrevet
+Editoren kan pege på tekst, der kan virke, som om en maskine har skrevet den. Den slags tjek tager ofte fejl, så se dem kun som et forslag. Du kan slå det fra i Indstillinger.
+## Flyt ord mellem chatten og editoren
+Tryk på Til editoren under et svar. Svaret bliver sit eget dokument under Færdigt arbejde og åbner dér. I editoren åbner du menuen med de tre prikker og trykker på Send til chatten.
+## Gem, eksporter og slet
+Dine dokumenter bliver i appen. Vil du have en kopi til at dele eller udskrive, så åbn menuen med de tre prikker, og tryk på Gem som Word eller Gem som PDF. Nyt dokument og Slet er i samme menu.
+
+# Hold af botter
+## Hvad et hold er
+En AI ved Det runde bord kan lede sine egne botter. Du taler med lederen, og dens botter arbejder bag den. Én nøgle driver en leder og alle dens botter, så du behøver ikke en konto til hver.
+Botter laves i CollabRater. En bot er et navn, en opgave og en AI, der driver den. De botter, du laver, er der i alle chats.
+## Saml et hold, trin for trin
+Dette eksempel bruger ChatGPT, Claude og Gemini. Alle AI’er med en nøgle virker på samme måde.
+1. Tilføj en nøgle til hver AI, og sæt så alle tre ved Det runde bord.
+2. Åbn menuen, og tryk på ChatGPT. Tryk på Instruktioner, og skriv: Du leder hovedarbejdet. Tjek hver bots arbejde.
+3. Tryk på Tilføj. Giv botten et navn og en opgave. Vælg, hvilken AI der driver den. Med Hvor mange som denne laver du op til 20 på én gang.
+4. CollabRater tester nøglen og fortæller dig, om den kan drive botter. Tryk på Tilføj en bot.
+5. Gør det samme under Claude. Instruktionerne kunne være: Gennemgå arbejdet, og find problemer.
+6. Giv Gemini instruktionerne: Tjek, hvad de andre har ladet slippe igennem. Den behøver ingen botter.
+Begynd med to botter til hver leder. Tilføj flere, når det fungerer godt.
+## Giv holdet en opgave
+1. Tryk på Holdopgave under beskedfeltet. På en lille telefon er den i menuen under Det runde bord.
+2. Fordeleren spørger: Hvad skal vi lave? Skriv dit svar, og send det.
+3. Den spørger: Hvad vil du opnå? Svar også på det. Ingen opgave bliver delt ud, før du har svaret på begge dele.
+4. Du ser en liste over, hvem der ville gøre hvad, og hvis nøgle det kører på. Fjern en opgave med dens X.
+5. Tryk på Start holdet. Intet begynder før det.
+Fordeleren er den AI, der deler arbejdet op. En gratis er nok. Vælg den med knappen med skydere ved siden af Fælles plan.
+## Mens holdet arbejder
+Du kan blive ved med at tale med AI’erne. En lille prik og et ord ved siden af hver bot viser, om den venter, arbejder, er færdig, er stoppet eller er mislykkedes. Tryk på en bot for at læse dens arbejde.
+En leder tjekker hver bots arbejde og sender svagt arbejde tilbage. Du bestemmer hvor tit med knappen med skydere ved siden af Fælles plan.
+Hold appen åben. En telefon kan sætte en app i baggrunden på pause. Sker det, så åbn CollabRater igen, og tryk på Fortsæt arbejdet.
+## Stop et hold
+Tryk på den firkantede knap ved siden af beskedfeltet. Den stopper AI’erne og alle botter. Det arbejde, der blev færdigt, bliver. Tryk på Fortsæt arbejdet for at gå videre eller på Annuller for at slutte.
+## Hvad filteret gør
+To AI’er kan være enige om noget, der er falsk. Filteret er den sidste AI ved dit bord, som ikke er den ledende. Det afgør ikke stemmelighed. Det leder efter udsagn, der er falske, opdigtede eller uden noget bag sig, og den ledende AI retter dem, før arbejdet går videre.
+Det kræver mindst to AI’er ved bordet. Det kan stadig overse noget, så tjek det, der er vigtigt.
+## Hvem betaler for botterne
+Det gør du, på dine egne nøgler. Du betaler AI-firmaet direkte, og CollabRater lægger aldrig noget oven i den regning, holder ikke øje med den og ser den ikke. En bot kører aldrig uden en nøgle fra dig.
+Flere botter betyder mere forbrug. Sæt en forbrugsgrænse på hvert AI-firmas hjemmeside, før du starter et hold. Når du tilføjer en bot på en betalt nøgle, fører en knap dig derhen.
+Vil du bruge færre penge, så lad en stærk AI være leder, og giv botterne en gratis nøgle eller en billig model. Botter på en gratis nøgle deler dens grænse, så de må måske vente.
+## Kør gratis AI’er på din egen computer
+Ollama er et gratis program, der kører AI’er på din egen computer. Ingen tager betaling for dem, og det, du skriver, bliver hjemme hos dig.
+1. Installer Ollama fra ollama.com på din computer. Computeren skal have omkring 16 GB hukommelse.
+2. Download en AI i Ollama, for eksempel gpt-oss:20b.
+3. Tillad adgang fra dit netværk i Ollamas indstillinger.
+4. Åbn Indstillinger i CollabRater, derefter Nøgler, og find Ollama. Skriv din computers adresse, for eksempel 192.168.1.20, og tryk på Test og gem.
+Din telefon og computeren skal være på samme wi-fi. Botter skiftes dér, så de er langsommere.
+
+# Private samtaler
+## Tal alene med én AI
+Åbn menuen, tryk på en AI’s navn og derefter på Privat. Startskærmen lukker, og en skærm til jer to åbner, med AI’ens navn øverst i dens farve. Tryk på Luk privat for at gå tilbage.
+De andre AI’er får aldrig det, der bliver sagt dér. Den AI, du taler med, kender gruppesamtalen, så længe den sidder ved bordet. Sikkerhedstjekket foretages af den samme AI.
+Det, du havde skrevet i gruppens beskedfelt, venter på dig dér.
+## Del en privat besked
+Tryk på Del med bordet under en besked. CollabRater spørger dig først. Kun den ene besked går til gruppen.
+## Giv én bot en opgave
+På den private skærm ser du den AI’s botter. Tryk på udklipsholderen ved siden af en bot, skriv opgaven, og send den. Resultatet kommer tilbage på den private skærm.
+## Når AI’en forlader bordet
+Din private samtale bliver. Åbn menuen, så finder du den under Det runde bord.
+
+# Færdigt arbejde og værktøjer
+## Find, ret og download færdigt arbejde
+Tryk på knappen med kassen ved siden af Fælles plan eller på Færdigt arbejde i menuen. Dér står det, dine hold har gjort færdigt, og de svar, du har åbnet i editoren, med de nyeste først.
+Tryk på et for at åbne det. Du kan rette i det med det samme, og det gemmes af sig selv. Vil du downloade det, så tryk på pilen ved siden af, og vælg Word, PDF eller tekst. Det kræver ingen AI.
+## Vinduer, der lukker af sig selv
+Når et hold bliver færdigt, åbner dets arbejde af sig selv. Efter 30 stille sekunder lukker vinduet igen, så det ikke fylder. I de sidste ti sekunder bliver du spurgt.
+Hold åbent: det bliver, indtil du lukker det.
+Luk: det lukker med det samme.
+Gør du ingenting, lukker det. Dit arbejde bliver altid gemt, og intet holder op med at arbejde.
+Når du trykker, ruller eller skriver, begynder de 30 sekunder forfra. Et vindue, du selv har åbnet, lukker aldrig af sig selv. Vil du ændre tiden, så åbn Indstillinger, og find Styring af vinduer. Du kan vælge fra 10 sekunder til 30 minutter.
+## Kilder
+Kilder er de filer, du har tilføjet, og det, du har bedt AI’erne huske. På skærme større end 8 tommer står de under dit færdige arbejde. Med mere end fem færdige arbejder flytter de sig af vejen. På alle enheder har plusknappen dem alle sammen.
+## Værktøjer
+Værktøjer er noget, du lægger på tavlen, når du har brug for det. Åbn menuen, og tryk på Værktøjer. Tryk på et for at få det op på tavlen, og tryk på dets X for at fjerne det.
+På listen er teksteditoren, mixerpulten, lydeditoren, videoeditoren og knapperne til videoopkald med Google Meet, Microsoft Teams og Zoom.
+## Bland lyde
+Mixerpulten har 3, 5, 7, 11, 17 eller 19 kanaler. Åbn en lyd i en kanal, og indstil, hvor høj den er, hvor langt til venstre eller højre, og hvornår den starter. Tryk på Afspil for at høre den og på Gem som WAV for at beholde den. Den virker på Android-telefoner og Android-tablets.
+## Klip en lyd eller en video
+I lydeditoren kan du klippe begge ender af en lyd, ændre lydstyrken og lade den tone ind og ud. I videoeditoren kan du klippe begge ender af en video og fjerne lyden. Et klip kan begynde et øjeblik tidligere, end du valgte, fordi en video kun kan starte på et helt billede. Dine egne filer bliver aldrig ændret. Begge virker på Android-telefoner og Android-tablets.
+## Videoopkald: sådan virker de
+CollabRater har ikke sine egne videoopkald. Knapperne åbner Google Meet, Microsoft Teams eller Zoom. Du bruger din egen konto dér, og det firma står for opkaldet efter sine egne vilkår og priser.
+1. Åbn menuen, og tryk på Værktøjer.
+2. Tryk på Google Meet, Microsoft Teams eller Zoom. Det åbner på tavlen.
+3. Tryk på Start et nyt opkald, eller sæt et invitationslink ind, og tryk på Deltag i opkaldet.
+4. Tjenesten åbner i sin egen app eller i din browser, hvis du ikke har appen.
+5. Kom tilbage til CollabRater når som helst. Din samtale er, hvor du slap den.
+## Forbind Google Meet
+1. Installer appen Google Meet fra din appbutik, eller brug din browser.
+2. Log ind dér med din Google-konto.
+3. Åbn menuen i CollabRater, tryk på Værktøjer, derefter på Google Meet og så på Start et nyt opkald.
+4. Kopier linket til opkaldet i Google Meet, og send det til de andre.
+Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det begynder med meet.google.com. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
+## Forbind Microsoft Teams
+1. Installer appen Microsoft Teams fra din appbutik, eller brug din browser.
+2. Log ind dér med din Microsoft-konto.
+3. Åbn menuen i CollabRater, tryk på Værktøjer, derefter på Microsoft Teams og så på Start et nyt opkald.
+4. Start et møde i Teams, kopier linket, og send det til de andre.
+Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeholder teams.microsoft.com eller teams.live.com. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
+## Forbind Zoom
+1. Installer appen Zoom fra din appbutik, eller brug din browser.
+2. Log ind dér med din Zoom-konto.
+3. Åbn menuen i CollabRater, tryk på Værktøjer, derefter på Zoom og så på Start et nyt opkald.
+4. Kopier invitationslinket i Zoom, og send det til de andre.
+Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeholder zoom.us. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
+## Tal med dine AI’er
+Det virker på Android-telefoner og Android-tablets.
+1. Tryk på mikrofonen, og vælg Tal sammen.
+2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
+3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
+Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. Dine ord høres af din egen telefons stemmetjeneste.
+## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
+Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.
+Sådan lader du dine AI’er læse et Google-dokument, et Google-regneark eller en fil på GitHub:
+1. Del filen, så alle med linket kan åbne den, og kopier linket.
+2. Tryk på Google Docs eller GitHub i CollabRater, sæt linket ind, og tryk på Føj til min besked.
+3. Skriv dit spørgsmål, og send det.
+AI’erne læser kun ordene i den fil. De kan ikke se din konto igennem eller ændre noget på den.
+## Skriv en e-mail
+1. Åbn menuen, tryk på Værktøjer og derefter på E-mail.
+2. Udfyld, hvem den er til, emnet og beskeden.
+3. Tryk på Min e-mailapp, Gmail eller Outlook. Dér åbner en ny e-mail med dine ord i.
+4. Tjek den, og send den dér.
+Vil du sende færdigt arbejde med e-mail, så tryk på downloadpilen ved siden af det og derefter på Send med e-mail. I editoren er det i menuen med de tre prikker. Langt arbejde bliver kopieret, så sæt det ind i e-mailen. Vil du sende det som en Word- eller PDF-fil, så gem filen først, og vedhæft den i din e-mail.
+CollabRater logger aldrig ind på din e-mail og ser aldrig din indbakke. AI’erne kan ikke læse eller sende e-mail.
+
+# Arbejd med kode
+## Bed om kode
+Bed om det, du har brug for, og nævn programmeringssproget. Koden vises i sin egen boks med farver og en Kopiér-knap.
+## Gennemgå koden
+Tryk på Gennemgå koden under et svar med kode. Koden bliver tjekket, og du får en liste over, hvad du skal se på. Test altid selv koden, før du stoler på den.
+
+# Projekter
+## Hold ét arbejde samlet
+Åbn Projekter, og tryk på Nyt projekt. Et projekt har de chats, dokumenter og filer, der hører til ét arbejde. Tilføj en fil én gang, så kan du bruge den i alle chats i projektet.
+## Flyt eller slet
+Vil du flytte en chat, så tryk på de tre prikker ved siden af den og derefter på Flyt til et projekt. Når du sletter et projekt, fjernes dets filer, men dets chats og dokumenter bliver.
+
+# Abonnementer og grænser
+## Hvad det gratis abonnement giver dig
+Du får 10 timers aktiv tid om ugen på dine egne nøgler. Tiden tæller også, mens et hold af botter arbejder for dig. Brug dem alle på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt op, stopper chatten til mandag. De beskeder og den tid, du har tilbage, vises i én boks på hver sin linje. Begge tæller ned, mens du bruger dem. Du ser også annoncer.
+## Når beskeder eller tid slipper op
+Boksen under beskedfeltet advarer dig, når der er fem beskeder eller færre tilbage, og når der er en time eller mindre tilbage. Når en af delene er brugt op, siger boksen hvilken. Beskeder begynder igen dagen efter, og tiden begynder igen på mandag. De 20 beskeder tæller kun for de begrænsede gratis AI’er. Det betalte abonnement har ingen af de to grænser.
+## Sådan tælles aktiv tid
+Tiden tæller, mens du chatter, én gang for det hele. En time med tredive botter er stadig én time. Den holder pause, når der ikke er sket noget i 10 minutter. Du kan altid læse gamle chats og planer, også når timerne er brugt op.
+## Hvad det betalte abonnement giver dig
+Det betalte abonnement har ingen tidsgrænse, intet dagligt loft på 20 beskeder, ingen annoncer og plads til otte AI’er ved bordet i stedet for tre. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
+## Opsig
+Opsig i den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter. Butikkens betalinger stopper ikke, fordi du sletter din CollabRater-konto, så opsig dér først.
+
+# Privatliv og sikkerhedskopi
+## Hvor dit arbejde ligger
+Dine chats, private samtaler, botter, dokumenter og nøgler ligger låst på denne enhed. Dine beskeder går direkte fra din enhed til de AI-firmaer, hvis nøgler du har tilføjet. Hvert firma følger sin egen privatlivspolitik.
+## Lav en sikkerhedskopi
+1. Åbn Indstillinger, og find Privatliv og data.
+2. Tryk på Sikkerhedskopiér, og vælg en adgangskode på mindst 8 tegn.
+3. Gem filen et sikkert sted, væk fra denne enhed.
+En mistet adgangskode til en sikkerhedskopi kan ikke genskabes. Dine AI-nøgler er ikke med i sikkerhedskopien. Det er private samtaler, botter og færdigt arbejde.
+## Sikkerhedskopi i din egen sky
+En sikkerhedskopi, der kun ligger på din telefon, forsvinder sammen med telefonen. Åbn Indstillinger, find Privatliv og data, og tryk på Sikkerhedskopi i min sky. CollabRater låser først filen med din adgangskode. Så spørger telefonen, hvor den skal lægges. Vælg Google Drive, OneDrive eller en anden lagringsapp, som du har på telefonen.
+Det firma står for lagringen efter sine egne vilkår og priser. B² gemmer ingen kopi og kan ikke åbne filen. Vil du hente den tilbage, så tryk på Gendan, og vælg filen samme sted.
+## Hent en sikkerhedskopi tilbage
+Åbn Indstillinger, tryk på Gendan, vælg filen, og skriv dens adgangskode. Intet af det, der allerede er på enheden, bliver fjernet.
+## Slet dine chats eller din konto
+Vil du slette alle chats på denne enhed, så åbn Indstillinger, og tryk på Slet alle chats. Vil du slette din konto, så åbn Din konto, og tryk på Slet min konto. Ingen af delene kan fortrydes.
+
+# Sikkerhed
+## Hvad der ikke er tilladt
+Du må ikke bruge CollabRater til at true, planlægge at skade eller skade nogen. Beskeder bliver tjekket, før de sendes. Hvis en bliver stoppet, fortæller appen dig hvorfor. Mørke eller voldelige historier er tilladt, men ikke virkelige instruktioner i at skade mennesker.
+## Hvis du eller en anden er i fare
+Ring til dit lokale alarmnummer. CollabRater er ikke en alarmtjeneste, og ingen holder øje med hver chat.
+## Anmeld en konto
+Hvis du tror, at en konto tilhører en person under 18 år, så åbn Indstillinger, og tryk på Anmeld en konto. Et menneske gennemgår hver anmeldelse.
+## Hvis din konto er spærret
+En konto kan blive spærret, hvis den ser ud til at tilhøre en person under 18 år. Er du voksen, så tryk på Åbn min konto igen, bekræft via e-mail, og betal et engangsbeløb på 50 amerikanske cent med kort. Hvis et menneske har spærret kontoen, skal et menneske se på den igen.
+
+# Indstillinger
+## Gør det til dit eget
+I Indstillinger er sproget, lyst eller mørkt udseende, skrifttypen, tekststørrelsen, hvor lange svarene er, og det sprog, AI’erne svarer på. Faste instruktioner går til alle chats, så skriv dér alt det, du ellers ville gentage.
+## Avancerede indstillinger
+Kreativitet gør svarene mere forsigtige eller mere overraskende. Længste svar bestemmer, hvor meget en AI må skrive på én gang. De fleste kan lade begge dele være.
+
+# Løs problemer
+## Appen er langsom eller længe om at åbne
+1. Luk andre apps, du ikke bruger.
+2. Genstart enheden.
+3. Tjek din ledige plads. En næsten fuld enhed bliver langsommere.
+4. Installer de nyeste opdateringer.
+Et hukommelseskort giver mere plads til filer, men ikke mere arbejdshukommelse.
+## En AI svarer ikke
+Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle.
+## E-mailen med koden kommer ikke
+Tjek, om din e-mail er stavet rigtigt, og se så i din spammappe. Vent et minut, før du beder om en ny kode. Kun den nyeste kode virker.
+## Min nøgle bliver ikke godtaget
+Kopier hele nøglen igen uden mellemrum. Tjek, at din konto hos firmaet har penge på. Hvis det stadig ikke virker, så lav en ny nøgle på deres nøgleside.
+## Mikrofonen virker ikke
+Tjek, at din enhed tillader at skrive med stemmen. På en telefon virker mikrofonen på tastaturet også.
+## Der er ingen lyd
+Skru op for medielydstyrken. Hvis enheden ikke har nogen stemmer, så tilføj en i indstillingerne for tekst til tale.
+## Mine chats er væk
+Chats bliver på den enhed, hvor du lavede dem, og midlertidige chats bliver aldrig gemt. Har du en sikkerhedskopi, så brug Gendan i Indstillinger.
+
+# Spørgsmål og svar
+## Er CollabRater en AI?
+Nej. CollabRater er stedet, hvor AI’er fra forskellige firmaer arbejder sammen. Det er de firmaer, der laver og driver AI’erne.
+## Er det gratis?
+Der er et gratis abonnement med grænser og annoncer. Det betalte abonnement fjerner tidsgrænsen, det daglige loft over beskeder og annoncerne.
+## Skal jeg bruge et kreditkort for at begynde?
+Nej. Du opretter dig med din e-mail og bekræfter, at du er 18 år eller ældre. Du skal kun bruge en betalingsmåde, hvis du vælger det betalte abonnement. AI-firmaerne kan selv bede om et kort til betalte nøgler.
+## Hvorfor bruge mere end én AI?
+Hver AI er god til noget forskelligt, og den ene kan lægge mærke til det, en anden overså. De kan stadig tage fejl alle sammen, så tjek det, der er vigtigt.
+## Hvad tager CollabRater betaling for?
+For tjenesten: et fælles sted, hvor dine AI’er arbejder sammen. Den tager ikke betaling for AI-modellerne.
+## Jeg betaler allerede for Claude eller Google AI. Kan jeg bruge det her?
+Ja, hvis dit abonnement indeholder kreditter. Det gør Claude Max, Ultra og Team, og det gør Google AI Pro og Ultra også. Se trinnene under Dine egne nøgler.
+## Jeg betaler allerede for ChatGPT. Kan jeg bruge det her?
+Ikke endnu. OpenAI lader godkendte apps bruge et ChatGPT-abonnement, men CollabRater er ikke en af dem i dag. Indtil videre skal du bruge en nøgle, og OpenAI opkræver brugen af den særskilt. Skriv aldrig din ChatGPT-adgangskode i CollabRater.
+## Kan I se mine chats?
+Nej. Dine chats ligger på din enhed, ikke hos os. Dine beskeder går direkte til de AI-firmaer, hvis nøgler du har tilføjet. En af de AI’er tjekker dem først af hensyn til sikkerheden.
+## Ser AI-firmaerne mine chats?
+Ja. Hver AI, du bruger, får chatten, ellers kunne den ikke svare. Hvert firma har sin egen privatlivspolitik.
+## Virker det uden internet?
+Du kan åbne dine chats og planer og skrive i editoren. AI’erne skal bruge internettet.
+## Kan jeg bruge det på mere end én enhed?
+Ja. Én konto og ét abonnement virker på alle dine enheder. Dine chats bliver på den enhed, hvor du lavede dem, medmindre du flytter dem med en sikkerhedskopi.
+## Hvorfor slap mine timer op?
+Det gratis abonnement har 10 aktive timer om ugen. De begynder igen på mandag. Det betalte abonnement har ingen tidsgrænse.
+## Hvorfor sagde AI’en, at den havde nået en grænse?
+Det er AI’ens firma, der sætter den grænse, ikke CollabRater. Prøv senere, vælg en anden AI, eller brug din egen nøgle.
+## Hvem har ansvaret for det, jeg laver?
+Det har du. Du bestemmer, hvad du laver med CollabRater, og hvordan du bruger, deler eller sælger det. Tjek, at det er sandt og lovligt, og at det ikke tilhører en anden.
+## Kan AI’erne tage fejl?
+Ja. AI’er kan lyde sikre og alligevel tage fejl. Brug Vagthunden, åbn kilderne, og spørg en ekspert om alt, der handler om sygdom, jura eller penge.
+## Kan jeg bruge det til en historie med vold?
+Ja, til opdigtede historier. Vælg i Indstillinger under Vold i historier, hvor voldsomt det må være. Hvert AI-firma har også sine egne regler.
+## Må mit barn bruge det?
+Nej. CollabRater er for voksne på 18 år og derover.
+## Hvilke sprog taler det?
+Appen findes på 33 sprog: alle 24 officielle sprog i Den Europæiske Union samt arabisk, bengali, forenklet og traditionelt kinesisk, hindi, japansk, russisk, tyrkisk og ukrainsk. Vil du skifte, så åbn menuen, tryk på Mere, derefter på Indstillinger og så på Sprog. Til AI’ernes svar kan du vælge mellem mange flere.
+## Hvordan opsiger jeg?
+I den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter.
+## Hvordan slipper jeg for annoncerne?
+Det betalte abonnement har ingen annoncer.
+## Hvordan opdaterer jeg appen?
+Åbn din appbutik, find CollabRater, og vælg Opdater. Dine chats bliver.
