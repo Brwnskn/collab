@@ -113,7 +113,7 @@ CollabRater erfasst nicht, was die KI-Unternehmen dir berechnen, weil sich ihre 
 ## Eine Nachricht senden
 Schreib ins Nachrichtenfeld und tippe auf „Senden“. Am Computer sendet die Eingabetaste, und Umschalt+Eingabe beginnt eine neue Zeile. Während die KIs arbeiten, wird aus „Senden“ die Taste „Stopp“.
 ## Nur eine KI fragen
-Ändere unter dem Nachrichtenfeld „An alle“ in den Namen einer KI. Dann antwortet nur sie. Du kannst auch über dem Gespräch auf das Feld einer KI tippen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
+Deine Nachrichten gehen an alle KIs am Tisch. Um nur eine zu fragen, tippe über dem Gespräch auf ihr Feld. Dann antwortet nur sie. Tippe noch einmal darauf, um wieder alle zu fragen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
 ## Eine Datei hinzufügen
 Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video oder Dateien. Eine Datei darf bis 10 MB groß sein, ein Video bis 14 MB. „Quellen“ im selben Menü zeigt alle Dateien, die du zu diesem Chat hinzugefügt hast. So kannst du eine noch einmal verwenden. CollabRater liest Text, Code, Word, Excel, PDF und Bilder. Die kostenlosen KIs lesen Text, Code, Word und Excel. Bilder und PDFs brauchen eine bezahlte KI über deinen eigenen Schlüssel. Perplexity liest Bilder, aber keine PDFs.
 ## Ein Video anhängen

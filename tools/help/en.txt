@@ -122,7 +122,7 @@ CollabRater does not track what the AI companies charge you, because their price
 ## Send a message
 Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter starts a new line. While the AIs work, Send turns into Stop.
 ## Ask just one AI
-Below the message box, change To everyone to the name of one AI. Only that AI answers. You can also tap an AI's box above the conversation. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
+Your messages go to every AI at the table. To ask just one, tap its box above the conversation. Then only that AI answers. Tap the box again to go back to everyone. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
 ## Add a file
 Tap the plus button beside the message box. Choose Camera, Photos, Video or Files. A file can be up to 10 MB, and a video up to 14 MB. Sources, in the same menu, lists every file you added to this chat, so you can use one again. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
 ! What each AI can read: A small table with file icons across the top and "Free AIs" and "Paid AIs" down the side, with check marks.

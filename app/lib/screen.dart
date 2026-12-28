@@ -1381,19 +1381,8 @@ class _MainScreenState extends State<MainScreen> {
         ),
         const SizedBox(height: 6),
         Wrap(spacing: 14, crossAxisAlignment: WrapCrossAlignment.center, children: [
-          if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)) else DropdownButton<String?>(
-            value: c.seats.any((s) => s.ai == _to) ? _to : null,
-            items: [
-              // Kept narrow enough for a small phone in every language.
-              for (final (value, words) in [(null, t.toEveryone), for (final s in c.seats) (s.ai, t.toOne(aiById(s.ai).name))])
-                DropdownMenuItem(
-                  value: value,
-                  child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 230), child: Text(words, maxLines: 1, overflow: TextOverflow.ellipsis)),
-                ),
-            ],
-            onChanged: (v) => setState(() => _to = v),
-          ),
+          // Messages go to everyone. Tapping an AI's window talks to that one alone.
+          if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)),
           // A short screen keeps its room for the chat, but a talk can always be ended.
           if (speech.canTalk && (!tight || _talking))
             ActionChip(

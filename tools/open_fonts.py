@@ -5,7 +5,8 @@ fonts = 'platform/android/fonts'
 
 
 def add():
-    lines = ['  fonts:']
+    # pubspec.yaml ends with its own list of fonts, and these go on that list.
+    lines = []
     for family, file in {'Arial': 'arial', 'Calibri': 'calibri', 'Georgia': 'georgia', 'Times New Roman': 'times',
                          'Verdana': 'verdana', 'Courier New': 'courier'}.items():
         lines += [f'    - family: {family}', '      fonts:', f'        - asset: {fonts}/{file}.ttf',
@@ -15,5 +16,5 @@ def add():
     spec = pathlib.Path('pubspec.yaml')
     text = spec.read_text()
     picture = '    - assets/opening.png'
-    assert picture in text
+    assert picture in text and '\n  fonts:\n' in text
     spec.write_text(text.replace(picture, f'{picture}\n    - {fonts}/LICENSES.txt').rstrip('\n') + '\n' + '\n'.join(lines) + '\n')

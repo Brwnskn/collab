@@ -32,6 +32,9 @@ ThemeData _theme(Brightness brightness) {
   );
   return ThemeData(
     colorScheme: scheme,
+    fontFamily: 'Atkinson Hyperlegible Next',
+    // The small print is a size larger than usual, so nobody has to squint.
+    textTheme: const TextTheme(bodyMedium: TextStyle(fontSize: 15), bodySmall: TextStyle(fontSize: 14), labelSmall: TextStyle(fontSize: 13)),
     // A shade deeper than white, easier on the eyes.
     scaffoldBackgroundColor: light ? const Color(0xFFF3EDE8) : const Color(0xFF141A1D),
     inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),

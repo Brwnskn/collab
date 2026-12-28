@@ -87,7 +87,7 @@ Widget heading(BuildContext context, String text) => Semantics(
       child: Text(text, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold)),
     );
 TextStyle? soft(BuildContext context) =>
-    Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant);
+    Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: .85));
 
 void tell(BuildContext context, String text) => ScaffoldMessenger.of(context)
   ..hideCurrentSnackBar()

@@ -39,5 +39,14 @@ flutter:
   uses-material-design: true
   assets:
     - assets/opening.png
+    - assets/fonts/LICENSE.txt
     - assets/faces/
   generate: true
+  # Drawn to be easy to read. Letters it does not have, such as Chinese, come from the device.
+  # Keep this last: tools/open_fonts.py adds to it.
+  fonts:
+    - family: Atkinson Hyperlegible Next
+      fonts:
+        - asset: assets/fonts/atkinson-regular.ttf
+        - {asset: assets/fonts/atkinson-medium.ttf, weight: 500}
+        - {asset: assets/fonts/atkinson-bold.ttf, weight: 700}
