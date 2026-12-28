@@ -54,7 +54,7 @@
 54|Šiandien daugiau kodų siųsti negalime. Bandyk rytoj.
 55|Nepavyksta pasiekti CollabRater. Patikrink interneto ryšį.
 56|Mūsų pusėje kažkas nepavyko. Bandyk dar kartą.
-57|Bakstelėk čia, kad atidarytum bandymo įrankius.
+57|Paliesk čia, kad atidarytum bandymo įrankius.
 58|Priimti
 59|Reklama
 60|Ačiū. Peržiūrėsime šią reklamą.
@@ -321,7 +321,7 @@
 321|Gemini Flash nemokamas, nes „Google“ gali naudoti tavo žinutes savo produktams tobulinti, o ten jas gali skaityti žmonės. Nesiųsk nieko asmeniško.
 322|Sukurkime ką nors kartu
 323|Paleidžiamas CollabRater… {seconds} s
-324|Tavo el. paštas patvirtintas. Jei esi suaugęs, vieną kartą sumokėk 50 centų kortele, tada grįžk ir vėl bakstelėk mygtuką.
+324|Tavo el. paštas patvirtintas. Jei esi suaugęs, vieną kartą sumokėk 50 centų kortele, tada grįžk ir vėl paliesk mygtuką.
 325|Šią paskyrą užblokavo žmogus, todėl ją turi peržiūrėti žmogus.
 326|Laiško išsiųsti nepavyko. Bandyk dar kartą po minutės.
 327|Riboti nemokami DI pasiekė juos valdančių įmonių nustatytą ribą. Bandyk vėliau arba naudok savo raktą.
@@ -384,7 +384,7 @@
 384|{ai} prisijungė prie apskritojo stalo.
 385|{ai} paliko apskritąjį stalą.
 386|Pokalbių robotų spalvos, atpažinimo spalvos
-387|Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinote, kas kalba. Šiame puslapyje matomos visos. Bakstelėkite robotą, kad pakeistumėte jo spalvą.
+387|Kiekvienas pokalbių robotas turi savo spalvą, todėl visada žinote, kas kalba. Šiame puslapyje matomos visos. Paliesk robotą, kad pakeistumėte jo spalvą.
 388|Kūrėjų įrankiai
 389|Tai modeliai, su kuriais dirba kūrėjai, o ne paruošti pokalbių robotai.
 390|Dar nėra „CollabRater“

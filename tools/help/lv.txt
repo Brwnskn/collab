@@ -1,0 +1,413 @@
+# Pirmie soļi
+## Instalē CollabRater
+1. Atver savas ierīces lietotņu veikalu un meklē CollabRater, rakstītu vienā vārdā.
+2. Izvēlies Instalēt un pagaidi, līdz tas pabeigts.
+3. Atver CollabRater. Ielādes laikā redzi sākuma lapu, pēc tam vari pieteikties.
+CollabRater darbojas Windows sistēmā un Android 7 vai jaunākā versijā.
+## Instalē privātu izmēģinājuma kopiju Android ierīcē
+1. Atver failu, ko tev atsūtīja.
+2. Ja Android jautā, atļauj instalēšanu no šī avota. Android var arī brīdināt, jo izmēģinājuma kopija nav no veikala.
+3. Atver lietotni. Tā parāda numuru, kas pieder tavam tālrunim. Nosūti šo numuru cilvēkam, no kura saņēmi kopiju.
+4. Ielīmē kodu, ko viņš atsūta, un atver CollabRater.
+Kods darbojas tikai vienā tālrunī un beidzas noteiktā dienā.
+## Izveido savu kontu
+1. Izvēlies Izveidot kontu.
+2. Izvēlies savu dzimšanas mēnesi un gadu, atzīmē rūtiņu, kas saka, ka tev ir 18 gadu vai vairāk, un pieskaries Turpināt. Tavs dzimšanas datums netiek saglabāts.
+3. Izlasi drošības paziņojumu un piekrīti tam.
+4. Ievadi savu e-pastu. Mēs nosūtām tev 6 ciparu kodu.
+5. Ievadi kodu. Tas derīgs 10 minūtes.
+6. Izlasi lietošanas noteikumus un privātuma paziņojumu, atzīmē rūtiņu un pieskaries Piekrītu un turpinu. Lai vēlāk tos izlasītu vēlreiz, atver Iestatījumi un atrodi Drošība.
+Nav nevienas paroles, kas jāatceras. Noslogotās dienās jauniem lietotājiem, iespējams, jāgaida sava kārta. Kad pienāk tava, mēs tev rakstām e-pastā.
+## Piesakies citā ierīcē
+Instalē tur CollabRater, izvēlies Man jau ir konts un ievadi to pašu e-pastu. Tavs plāns nāk līdzi. Tavi čati un dokumenti nenāk, jo tie paliek ierīcē, kurā tapuši. Lai tos pārvietotu, vecajā ierīcē izmanto Dublēt un jaunajā Atjaunot.
+## Tavs pirmais čats
+1. Izvēlies no saraksta līdz trim MI vai paturi trīs jau izvēlētos.
+2. Ziņas laukā ieraksti, ko vēlies.
+3. Pieskaries Sūtīt.
+Galvenais MI atbild grupas vārdā. Atbalsta MI iesaistās, kad tam ir ko piebilst vai tas nepiekrīt.
+
+# Apaļais galds
+## Kas ir Apaļais galds
+Apaļais galds ir tu un līdz trim MI vienā sarunā. Namatēvs esi tu, tāpēc tev vienmēr ir vieta un tu izlem, kas vēl sēž pie galda.
+Atver izvēlni kreisajā pusē, lai redzētu, kas ir pie galda. Pieskaries Apaļais galds, lai atvērtu vai aizvērtu sarakstu. Skaitlis tam blakus rāda, cik no trim MI vietām ir aizņemtas.
+## Mazi ekrāni
+Mazā tālrunī vai tālrunī, kas pagriezts sāniski, vienlaikus redzams viens skats. Atverot vienu, iepriekšējais aizveras.
+1. Pieskaries cilvēciņiem augšpusē, lai atvērtu Apaļo galdu. Tas parāda katru MI un to, ko tas dara.
+2. Pieskaries kāda MI lodziņam, lai atvērtu sarunu ar to.
+3. Pieskaries X vai tālruņa pogai Atpakaļ, lai atgrieztos čatā.
+Nekas neapstājas, kad skats aizveras. MI turpina strādāt, un tevis ierakstītie vārdi paliek ziņas laukā. Vietas ir vairāk, ja tālruni tur vertikāli.
+## Kam ir kura krāsa
+Katram MI ir sava krāsa. Tā lodziņam un ziņām ir šādas krāsas fons, un vienmēr redzams arī tā vārds. Uz tumšām krāsām burti kļūst balti. Tavs lodziņš un tavas ziņas ir baltas ar melniem burtiem.
+Mazajām sejām augšpusē ir tās pašas krāsas. Tās ir zīmētas, nevis īsti cilvēki. Pieskaries sejai, lai atvērtu sarunu ar šo MI.
+Lai mainītu MI krāsu, atver izvēlni, pieskaries MI vārdam zem Apaļā galda, pieskaries Krāsa un izvēlies vienu no 160. Lai redzētu visu tērzēšanas robotu krāsas, atver izvēlni, pieskaries Vairāk un tad Tērzēšanas robotu krāsas. Ziņas, ko tas jau uzrakstījis, saglabā iepriekšējo krāsu.
+## Pievieno vai noņem MI
+Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā astoņas.
+## Četras pogas zem MI vārda
+Atver izvēlni un zem Apaļā galda pieskaries kāda MI vārdam. Atveras četras pogas. Tās redzi arī, atverot MI lodziņu.
+Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
+Pievienot: izveido botu, kas strādā aiz šī MI.
+Dzēst: noņem botu. Tā pabeigtais darbs paliek.
+Privāti: runā tikai ar šo MI.
+Zem tām ir MI boti, kā arī Iecelt par galveno, Aizstāt un Krāsa.
+## Kas notiek, kad aizstāj MI?
+Atver izvēlni, pieskaries MI vārdam, pieskaries Aizstāt un izvēlies citu MI. Jaunais pārņem vietu, uzdevumu un vadību. Tev nav jāsāk no sākuma. Saruna parāda, kurš aizgāja un kurš pievienojās, un viss, ko rakstīja vecais MI, paliek savā vietā un savā krāsā.
+Jaunais MI saņem iepriekšējo grupas sarunu, cik vien spēj uzņemt. Ja saruna ir pārāk gara, viena rinda tev pasaka, ka tas saņēma tikai pēdējo daļu. Visa saruna vienmēr paliek tavā ierīcē. Jaunais MI uzzina iepriekš pievienoto failu nosaukumus, bet ne to, kas tajos ir. Lai kādu nosūtītu, pieskaries pluszīmes pogai un tad Avoti. Maksas MI gadījumā iepriekšējās sarunas nosūtīšana var palielināt tavas izmaksas.
+
+# Tava MI komanda
+## MI ar bezmaksas atslēgu
+Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. Amerikas Savienotajās Valstīs vari saņemt bezmaksas atslēgas Gemini, GPT-OSS 20B un Mistral Small. Eiropā, Apvienotajā Karalistē un Šveicē tie ir GPT-OSS 20B un Mistral Small. Dienvidaustrumāzijā ir arī SEA-LION.
+Bezmaksas atslēgām ir ierobežojumi, ko nosaka uzņēmums. Kad viena ir izsmelta, pagaidi vai izmanto citu MI.
+Google un Mistral var izmantot ar bezmaksas atslēgu rakstīto savu MI uzlabošanai. Nesūti tiem neko privātu.
+## Maksas MI
+ChatGPT, Claude un Perplexity prasa maksu par to, ko izmanto ar savu atslēgu. Eiropā, Apvienotajā Karalistē un Šveicē to dara arī Gemini. Tu maksā tieši šim uzņēmumam. CollabRater šim rēķinam neko nepievieno.
+## Izvēlies savus MI
+Atver izvēlni, pieskaries Vairāk un tad MI. Vai arī zem Apaļā galda pieskaries Izvēlies savus MI. Atzīmē līdz trim jebkurā bezmaksas un maksas salikumā. Lai kādu nomainītu, vispirms noņem tā atzīmi un tad atzīmē citu.
+## Izvēlies galveno MI
+Galvenais MI atbild grupas vārdā, tāpēc trīs atbilžu vietā saņem vienu skaidru. Pieskaries Iecelt par galveno blakus jebkuram MI, lai to mainītu. Nezini, kuru izvēlēties? Sadaļā Ieteikt galveno MI šim izvēlies uzdevuma veidu, un CollabRater izvēlas tādu, kas tajā ir labs.
+## Dod katram MI uzdevumu
+Atver izvēlni, zem Apaļā galda pieskaries MI vārdam un tad Norādījumi. Ieraksti tur īsu uzdevumu, piemēram, “pārbaudi skaitļus” vai “raksti iesācējiem”. Tas nav obligāti, un to vari mainīt jebkurā laikā.
+## Ļauj MI to apspriest
+Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. Ar 0 galvenais MI atbild uzreiz. Ar 1, 2 vai 3 tie vispirms apmainās domām. Vairāk kārtu aizņem vairāk laika, izmanto vairāk ziņu un ar savu atslēgu maksā vairāk.
+
+# Tavas paša atslēgas
+## Kas ir atslēga
+CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.
+## Pievieno atslēgu
+1. Atver Iestatījumi un tad Atslēgas.
+2. Atrodi vajadzīgo MI un pieskaries pogai, kas atver tā atslēgu lapu.
+3. Piesakies tur, izveido jaunu atslēgu un nokopē to.
+4. Atgriezies, ielīmē atslēgu un pieskaries Izmēģināt un saglabāt.
+CollabRater izmēģina atslēgu, pirms to saglabā.
+## Kur dabūt katru atslēgu
+Gemini: aistudio.google.com/apikey. Bez maksas ārpus Eiropas, Apvienotās Karalistes un Šveices.
+GPT-OSS 20B: console.groq.com/keys. Bez maksas. Uzņēmums ir Groq.
+Mistral Small: console.mistral.ai/api-keys. Bez maksas, bet prasa tavu tālruņa numuru.
+SEA-LION: playground.sea-lion.ai. Bez maksas, piesakoties ar Google.
+ChatGPT: platform.openai.com/api-keys. Tu maksā uzņēmumam OpenAI.
+Claude: platform.claude.com/settings/keys. Tu maksā uzņēmumam Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Tu maksā uzņēmumam Perplexity.
+## Izmanto sava Claude plāna kredītu
+Claude Max, Ultra un Team plāni ietver kredītu, ko vari izmantot šeit: 100 dolārus mēnesī Max plānā, 200 Ultra plānā un līdz 500 kopā Team plānā. Claude Free un Pro to neietver. Jauns abonents gaida 7 dienas.
+1. Tīmekļa pārlūkā atver claude.ai, tad Settings un Billing. Team plānā īpašnieks atver Organization settings un tad Billing.
+2. Sadaļā API credits izvēlies Link organization. Izvēlies savu Claude Console organizāciju vai izveido to. Vēlāk to var mainīt tikai Claude atbalsta komanda.
+3. Atver platform.claude.com/settings/keys un izveido atslēgu tajā pašā organizācijā.
+4. CollabRater lietotnē atver Iestatījumi un tad Atslēgas. Ielīmē atslēgu zem Claude un pieskaries Izmēģināt un saglabāt.
+Claude norēķinu lapā automātisko papildināšanu (auto-reload) atstāj izslēgtu. Tad darbs apstājas, kad kredīts beidzas, un no tevis neko neiekasē. Pēc tam tiek izmantots atsevišķi pirktais kredīts. Neizmantotais netiek pārnests.
+## Izmanto sava Google AI plāna kredītu
+Google AI Pro ietver 10 dolārus mēnesī Gemini kredītā, bet Ultra ietver 40 vai 100 dolārus. Šeit tas darbojas ar Gemini maksas atslēgu.
+1. Atver aistudio.google.com ar personīgo Google kontu, kas maksā par plānu.
+2. Izpildi soļus, lai saņemtu kredītu. Parasti Google prasa 5 dolāru iemaksu.
+3. Izveido tur maksas atslēgu un nosaki mēneša tēriņu griestus.
+4. CollabRater lietotnē atver Iestatījumi un tad Atslēgas. Ielīmē atslēgu zem Gemini un pieskaries Izmēģināt un saglabāt.
+Kad kredīts beidzas, Google tālāk izmanto tavu iemaksu.
+## Tērē mazāk ar savu atslēgu
+Maziem uzdevumiem izmanto bezmaksas MI, bet maksas MI pataupi grūtajai daļai, piemēram, grupas vadīšanai. Īsi čati maksā mazāk nekā gari, jo iepriekšējās ziņas katru reizi tiek sūtītas vēlreiz.
+## Kas atbild par tavām atslēgām
+Tu. CollabRater neizsniedz atslēgas un neatbild par tām, par to lietošanu vai izmaksām. Ievēro tā uzņēmuma noteikumus, kas tev deva atslēgu, un nekad ar to nedalies.
+## Sargā savas atslēgas
+Tavas atslēgas paliek aizslēgtas šajā ierīcē un nekad nenonāk CollabRater. Papildu aizsardzībai pieskaries Aizslēgt manas atslēgas ar paroli. Tad to ievadi vienreiz ikreiz, kad atver lietotni. Pazaudētu paroli nevar atgūt, bet atslēgas vari pievienot vēlreiz. Nekad ne ar vienu nedalies ar atslēgu.
+## Seko saviem tēriņiem
+CollabRater neseko tam, cik no tevis iekasē MI uzņēmumi, jo to cenas var mainīties jebkurā laikā. Apskati savu rēķinu katra uzņēmuma tīmekļa vietnē. Lielākā daļa ļauj tur noteikt tēriņu ierobežojumu. Izdari to, pirms lieto maksas atslēgu.
+
+# Čatošana
+## Nosūti ziņu
+Raksti ziņas laukā un pieskaries Sūtīt. Datorā Enter nosūta, bet Shift+Enter sāk jaunu rindu. Kamēr MI strādā, pogas Sūtīt vietā ir Apturēt.
+## Jautā tikai vienam MI
+Tavas ziņas nonāk pie katra MI pie galda. Lai jautātu tikai vienam, pieskaries tā lodziņam virs sarunas. Tad atbild tikai šis MI. Pieskaries lodziņam vēlreiz, lai atkal uzrunātu visus. Tas nav privāti: citi MI joprojām var izlasīt, ko tur raksti. Lai runātu tikai ar vienu MI, izmanto Privāti.
+## Pievieno failu
+Pieskaries pluszīmes pogai blakus ziņas laukam. Izvēlies Kamera, Fotoattēli, Video vai Faili. Fails var būt līdz 10 MB, bet video līdz 14 MB. Tajā pašā izvēlnē Avoti rāda katru šim čatam pievienoto failu, tāpēc vari to izmantot atkārtoti. CollabRater lasa tekstu, kodu, Word, Excel, PDF un attēlus. Bezmaksas MI lasa tekstu, kodu, Word un Excel. Attēliem vajag maksas MI ar tavu paša atslēgu, tāpat arī PDF. Perplexity lasa attēlus, bet ne PDF.
+## Pievieno video
+1. Pieskaries pluszīmes pogai blakus ziņas laukam un izvēlies Video.
+2. Izvēlies video no savas ierīces. Tas var būt līdz 14 MB. Ja tavējais ir lielāks, vispirms apgriez to video redaktorā.
+3. Ieraksti, ko vēlies par to uzzināt, un pieskaries Sūtīt.
+Video var skatīties tikai Gemini ar tavu paša atslēgu. Jebkurš cits MI tev pasaka, ka nevar nolasīt failu. Video iet tieši no tavas ierīces uz MI uzņēmumu, nekad caur mums.
+## Runā, nevis raksti
+Pieskaries mikrofonam. Ja tas jautā, izvēlies Pierakstīt, ko saku. Tad runā. Tavi vārdi nonāk ziņas laukā, un nekas netiek nosūtīts, līdz pieskaries Sūtīt. Tava ierīce pārvērš balsi tekstā un tam var izmantot Microsoft, Google vai ierīces ražotāju. CollabRater tevi nekad neieraksta.
+## Klausies atbildes
+Zem atbildes pieskaries Klausīties vai arī Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
+## Meklē tīmeklī
+Pieskaries slīdņu pogai blakus Kopīgajam plānam un ieslēdz Meklēšana tīmeklī. Tā darbojas MI ar tavu paša atslēgu un var maksāt papildus. Avoti ir uzskaitīti zem atbildes, un katru vari atvērt ar pieskārienu.
+## Saņem vienu apvienotu atbildi
+Kad atbildējis vairāk nekā viens MI, pieskaries Apvienot vienā atbildē. Saņem vienu atbildi, kas veidota no visām.
+## Pārbaudi apgalvojumus
+Pieskaries Pārbaudīt apgalvojumus, lai atbildēs meklētu apšaubāmus faktus. Sargs to dara pats, kamēr ir ieslēgts. Tā atzīmes ir brīdinājumi, nevis pierādījumi, un katra pārbaude izmanto papildu ziņas. Visu svarīgo pārbaudi arī tu.
+## Pagaidu čati
+Pieskaries Pagaidu čats, ja kaut ko nevēlies paturēt. Tas netiek saglabāts un pazūd, kad aizver lietotni.
+## Atrodi, pārdēvē un dzēs čatus
+Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, raksti laukā Meklēt čatos. Pieskaries trim punktiem blakus čatam, lai to pārdēvētu, pārvietotu uz projektu, saglabātu vai dzēstu. Dzēšanu nevar atsaukt.
+## Saglabā čatu kā Word vai PDF
+Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt kā PDF.
+## Kur nonāk lejupielādes
+Lejupielādes nonāk mapē CollabRater tavas ierīces lejupielāžu mapē. Lietotne mapes izveido pati:
+Mapē Pictures ir Created MI veidotajiem attēliem un Added taviem paša attēliem. Mapē Documents ir Word, PDF un teksts. Mapēs Audio, Video un Backups ir pārējais.
+Nekas netiek aizstāts. Ja nosaukums ir aizņemts, jaunais fails saņem numuru. Ziņojums tev pasaka, kurā mapē tas nonāca. Tālruņi ar Android 9 vai vecāku versiju tā vietā jautā, kur saglabāt.
+## Rīki pluszīmes pogā
+Pieskaries pluszīmes pogai blakus ziņas laukam. Zem failiem atradīsi šos rīkus:
+Izveidot attēlu: apraksti to un pieskaries Sūtīt. Tev vajag savu ChatGPT vai Gemini atslēgu, un šis uzņēmums prasa maksu par katru attēlu. OpenAI vispirms var lūgt apstiprināt tavu kontu.
+Meklēšana tīmeklī: ieslēdz vai izslēdz to šim čatam. Tā darbojas MI ar tavu paša atslēgu un var maksāt papildus.
+Padziļināta izpēte: garāka atbilde ar avotiem. MI ar tavu paša atslēgu tā izmanto meklēšanu tīmeklī.
+Domāt ilgāk: grūtiem jautājumiem. Atbilde aizņem vairāk laika.
+Mācīties soli pa solim: māca tevi pakāpeniski, nevis vienkārši iedod atbildi.
+Teksta redaktors: atver rakstīšanas lapu.
+Rakstīšanas stils: parasts, īss, garš, oficiāls, draudzīgs vai vienkāršiem vārdiem.
+Izveidot attēlu, Padziļināta izpēte, Domāt ilgāk un Mācīties soli pa solim attiecas uz vienu ziņu. Birka virs ziņas lauka rāda, kas ir ieslēgts. Lai to izslēgtu, pieskaries tās X.
+
+# Kopīgais plāns
+## Kas ir kopīgais plāns
+Katram čatam ir viens kopīgais plāns, tāpēc tev nepaliek trīs dažādi. MI iesaka izmaiņas. Nekas plānā nenonāk, līdz tu to apstiprini.
+## Apstiprini vai noraidi
+Ieteikums parādās zem atbildes ar divām pogām: Apstiprināt un Noraidīt. Sarkanais skaitlis uz pogas Kopīgais plāns rāda, cik daudz ieteikumu tevi gaida.
+## Maini plānu savā veidā
+Atver Kopīgais plāns. Lai labotu rindu, pieskaries zīmulim, lai to noņemtu, atkritnei, bet, lai rakstītu savu, Pievienot plānam. Kad tas gatavs, nokopē to vai saglabā kā Word vai PDF.
+
+# Teksta redaktors
+## Uzraksti dokumentu
+Atver izvēlni, pieskaries Rīki un tad Teksta redaktors. Tas atveras uz tāfeles. Lai to noliktu, pieskaries X. Lai pārdēvētu dokumentu, pieskaries nosaukumam augšpusē. Rakstīšanas laikā tavs darbs saglabājas pats. Vari rakstīt arī bez interneta.
+## Maini izskatu
+Augšējā joslā vari mainīt fontu, izmēru, treknrakstu, slīprakstu, pasvītrojumu, virsrakstus un sarakstus. Velc joslu sāniski, lai to redzētu visu. Fonti ir Arial, Calibri, Georgia, Times New Roman, Verdana un Courier New. Tavs parastais fonts ir sadaļā Iestatījumi, zem Redaktors.
+## Uzlabot manu tekstu
+Pieskaries Uzlabot manu tekstu. Tālrunī tā ir burvju nūjiņa augšpusē. CollabRater iesaka izmaiņas un katrai norāda iemeslu. Pieskaries Pieņemt, Ignorēt vai Es tā rakstu. Pēdējā poga iemāca redaktoram neaiztikt tavus paša vārdus. Tam vajag MI. Pārējais redaktors darbojas bez tā.
+## Teksts, kas var šķist mašīnas rakstīts
+Redaktors var atzīmēt tekstu, kas var šķist mašīnas rakstīts. Šādas pārbaudes bieži kļūdās, tāpēc uztver tās tikai kā mājienu. To vari izslēgt sadaļā Iestatījumi.
+## Pārvieto tekstu starp čatu un redaktoru
+Zem jebkuras atbildes pieskaries Uz redaktoru. Atbilde kļūst par atsevišķu dokumentu sadaļā Pabeigtie darbi un tur atveras. Redaktorā atver trīs punktu izvēlni un pieskaries Sūtīt uz čatu.
+## Saglabā, eksportē un dzēs
+Tavi dokumenti paliek lietotnē. Lai iegūtu kopiju, ko kopīgot vai drukāt, atver trīs punktu izvēlni un pieskaries Saglabāt kā Word vai Saglabāt kā PDF. Tajā pašā izvēlnē ir Jauns dokuments un Dzēst.
+
+# Botu komandas
+## Kas ir komanda
+MI pie Apaļā galda var vadīt savus botus. Tu runā ar vadītāju, un tā boti strādā aiz tā. Viena atslēga darbina vadītāju un visus tā botus, tāpēc tev nevajag kontu katram.
+Botus veido CollabRater lietotnē. Bots ir vārds, uzdevums un MI, kas to darbina. Tevis veidotie boti ir pieejami katrā čatā.
+## Izveido komandu soli pa solim
+Šajā piemērā ir ChatGPT, Claude un Gemini. Jebkurš MI ar atslēgu darbojas tāpat.
+1. Pievieno atslēgu katram MI un tad visus trīs sasēdini pie Apaļā galda.
+2. Atver izvēlni un pieskaries ChatGPT. Pieskaries Norādījumi un ieraksti: Tu vadi galveno darbu. Pārbaudi katra bota darbu.
+3. Pieskaries Pievienot. Dod botam vārdu un uzdevumu. Izvēlies, kurš MI to darbina. Cik šādu izveido līdz 20 vienā reizē.
+4. CollabRater izmēģina atslēgu un pasaka, vai tā var darbināt botus. Pieskaries Pievienot botu.
+5. To pašu izdari zem Claude. Tā norādījumi varētu būt: Pārskati darbu un meklē problēmas.
+6. Gemini dod norādījumus: Pārbaudi, ko citi palaida garām. Tam boti nav vajadzīgi.
+Sāc ar diviem botiem katram vadītājam. Pievieno vairāk, kad tas labi darbojas.
+## Dod komandai uzdevumu
+1. Zem ziņas lauka pieskaries Komandas uzdevums. Mazā tālrunī tas ir izvēlnē zem Apaļā galda.
+2. Koordinators jautā: Ko veidosim? Ieraksti atbildi un nosūti to.
+3. Tas jautā: Ko vēlies panākt? Atbildi arī uz to. Neviens uzdevums netiek izdalīts, līdz abi jautājumi ir atbildēti.
+4. Redzi sarakstu, kurš ko darītu un ar kura atslēgu tas darbojas. Uzdevumu noņem ar tā X.
+5. Pieskaries Palaist komandu. Pirms tam nekas nesākas.
+Koordinators ir MI, kas izdala darbu. Pietiek ar bezmaksas MI. Izvēlies to ar slīdņu pogu blakus Kopīgajam plānam.
+## Kamēr komanda strādā
+Vari turpināt runāt ar MI. Mazs punkts un vārds blakus katram botam rāda, vai tas gaida, strādā, ir pabeidzis, ir apturēts vai tam neizdevās. Pieskaries botam, lai izlasītu tā darbu.
+Vadītājs pārbauda katra bota darbu un vāju darbu sūta atpakaļ. Cik reižu, to izvēlies tu ar slīdņu pogu blakus Kopīgajam plānam.
+Turi lietotni atvērtu. Tālrunis var apturēt fonā esošu lietotni. Ja tā notiek, atver CollabRater vēlreiz un pieskaries Turpināt darbu.
+## Apturi komandu
+Pieskaries kvadrātveida pogai blakus ziņas laukam. Tā aptur MI un visus botus. Pabeigtais darbs paliek. Pieskaries Turpināt darbu, lai turpinātu, vai Atcelt, lai beigtu.
+## Ko dara filtrs
+Divi MI var būt vienisprātis par kaut ko nepatiesu. Filtrs ir pēdējais MI pie tava galda, kas nav galvenais. Tas neizšķir neizšķirtus gadījumus. Tas meklē apgalvojumus, kas ir nepareizi, izdomāti vai nepamatoti, un galvenais MI tos izlabo, pirms darbs iet tālāk.
+Pie galda jābūt vismaz diviem MI. Tas tomēr var kaut ko palaist garām, tāpēc svarīgo pārbaudi.
+## Kas maksā par botiem
+Tu, ar savām atslēgām. Tu maksā tieši MI uzņēmumam, un CollabRater šim rēķinam nekad neko nepievieno, tam neseko un to neredz. Bots nekad nedarbojas bez tavas atslēgas.
+Vairāk botu patērē vairāk. Pirms palaid komandu, katra MI uzņēmuma tīmekļa vietnē nosaki tēriņu ierobežojumu. Kad pievieno botu ar maksas atslēgu, poga tevi turp aizved.
+Lai tērētu mazāk, par vadītāju izvēlies spēcīgu MI, bet botiem dod bezmaksas atslēgu vai lētu modeli. Boti ar bezmaksas atslēgu dala tās ierobežojumu, tāpēc tiem var nākties gaidīt.
+## Izmanto bezmaksas MI savā datorā
+Ollama ir bezmaksas programma, kas darbina MI tavā paša datorā. Neviens par tiem neprasa maksu, un tevis rakstītais paliek tavās mājās.
+1. Instalē datorā Ollama no ollama.com. Datoram vajag apmēram 16 GB atmiņas.
+2. Programmā Ollama lejupielādē MI, piemēram, gpt-oss:20b.
+3. Ollama iestatījumos atļauj piekļuvi no sava tīkla.
+4. CollabRater lietotnē atver Iestatījumi, tad Atslēgas, un atrodi Ollama. Ievadi sava datora adresi, piemēram, 192.168.1.20, un pieskaries Izmēģināt un saglabāt.
+Tālrunim un datoram jābūt vienā Wi-Fi tīklā. Boti tur strādā pa vienam, tāpēc ir lēnāki.
+
+# Privātas sarunas
+## Runā tikai ar vienu MI
+Atver izvēlni, pieskaries MI vārdam un tad Privāti. Sākuma ekrāns aizveras, un atveras ekrāns tikai jums abiem ar MI vārdu augšpusē tā krāsā. Lai atgrieztos, pieskaries Aizvērt privāto sarunu.
+Citi MI nekad nesaņem to, kas tur teikts. MI, ar kuru runā, zina grupas sarunu, kamēr sēž pie galda. Drošības pārbaudi veic tas pats MI.
+Tas, ko ierakstīji grupas ziņas laukā, tevi tur gaida.
+## Kopīgo privātu ziņu
+Zem ziņas pieskaries Kopīgot ar galdu. CollabRater vispirms tev pajautā. Grupai nonāk tikai šī viena ziņa.
+## Dod uzdevumu vienam botam
+Privātajā ekrānā redzi šī MI botus. Pieskaries rakstāmpaliktnim blakus botam, ieraksti uzdevumu un nosūti to. Rezultāts atgriežas privātajā ekrānā.
+## Kad MI atstāj galdu
+Tava privātā saruna paliek. Atver izvēlni, un atradīsi to zem Apaļā galda.
+
+# Pabeigtie darbi un rīki
+## Atrodi, maini un lejupielādē pabeigtos darbus
+Pieskaries kastes pogai blakus Kopīgajam plānam vai izvēlnē Pabeigtie darbi. Tur ir uzskaitīts tavu komandu pabeigtais un redaktorā atvērtās atbildes, jaunākais vispirms.
+Pieskaries kādam, lai to atvērtu. Vari to uzreiz mainīt, un tas saglabājas pats. Lai lejupielādētu, pieskaries bultiņai tam blakus un izvēlies Word, PDF vai tekstu. Tam nevajag nevienu MI.
+## Logi, kas aizveras paši
+Kad komanda pabeidz, tās darbs atveras pats. Pēc 30 klusām sekundēm šis logs atkal aizveras, lai neaizņemtu vietu. Pēdējās desmit sekundēs lietotne tev pajautā.
+Paturēt atvērtu: tas paliek, līdz tu to aizver.
+Aizvērt: tas aizveras uzreiz.
+Ja neko nedari, tas aizveras. Tavs darbs vienmēr ir saglabāts, un nekas nepārstāj darboties.
+Pieskāriens, ritināšana vai rakstīšana 30 sekundes sāk no jauna. Logs, ko atver tu, nekad neaizveras pats. Lai mainītu laiku, atver Iestatījumi un atrodi Logu pārvaldība. Vari izvēlēties no 10 sekundēm līdz 30 minūtēm.
+## Avoti
+Avoti ir faili, ko pievieno, un lietas, ko lūdz MI atcerēties. Ekrānos, kas lielāki par 8 collām, tie ir uzskaitīti zem taviem pabeigtajiem darbiem. Kad pabeigto darbu ir vairāk nekā pieci, avoti tiek paslēpti. Jebkurā ierīcē tie visi ir pluszīmes pogā.
+## Rīki
+Rīkus novieto uz tāfeles, kad tie vajadzīgi. Atver izvēlni un pieskaries Rīki. Pieskaries kādam, lai to novietotu uz tāfeles, un tā X, lai to noliktu.
+Sarakstā ir teksta redaktors, mikseris, skaņas redaktors, video redaktors un pogas Google Meet, Microsoft Teams un Zoom videozvaniem.
+## Miksē skaņas
+Mikserim ir 3, 5, 7, 11, 17 vai 19 kanāli. Kanālā atver skaņu un tad iestati, cik skaļa tā ir, cik tālu pa kreisi vai pa labi tā ir un kad tā sākas. Pieskaries Atskaņot, lai to dzirdētu, un Saglabāt kā WAV, lai to paturētu. Tas darbojas Android tālruņos un planšetēs.
+## Apgriez skaņu vai video
+Skaņas redaktorā vari apgriezt abus skaņas galus, mainīt tās skaļumu un pievienot pakāpenisku sākumu un beigas. Video redaktorā vari apgriezt abus video galus un noņemt tā skaņu. Griezums var sākties mirkli agrāk nekā izvēlēts, jo video var sākties tikai ar pilnu kadru. Tavi paša faili nekad netiek mainīti. Abi darbojas Android tālruņos un planšetēs.
+## Videozvani: kā tie darbojas
+CollabRater nav savu videozvanu. Tā pogas atver Google Meet, Microsoft Teams vai Zoom. Tur izmanto savu kontu, un zvanu nodrošina šis uzņēmums pēc saviem noteikumiem un cenām.
+1. Atver izvēlni un pieskaries Rīki.
+2. Pieskaries Google Meet, Microsoft Teams vai Zoom. Tas atveras uz tāfeles.
+3. Pieskaries Sākt jaunu zvanu vai ielīmē saiti no ielūguma un pieskaries Pievienoties zvanam.
+4. Pakalpojums atveras savā lietotnē vai tavā pārlūkā, ja lietotnes tev nav.
+5. Atgriezies CollabRater, kad vēlies. Tavs čats ir tur, kur bija.
+## Savieno Google Meet
+1. Instalē lietotni Google Meet no sava lietotņu veikala vai izmanto pārlūku.
+2. Piesakies tur ar savu Google kontu.
+3. CollabRater lietotnē atver izvēlni, pieskaries Rīki, tad Google Meet un Sākt jaunu zvanu.
+4. Google Meet nokopē zvana saiti un nosūti to pārējiem.
+Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tā sākas ar meet.google.com. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
+## Savieno Microsoft Teams
+1. Instalē lietotni Microsoft Teams no sava lietotņu veikala vai izmanto pārlūku.
+2. Piesakies tur ar savu Microsoft kontu.
+3. CollabRater lietotnē atver izvēlni, pieskaries Rīki, tad Microsoft Teams un Sākt jaunu zvanu.
+4. Teams lietotnē sāc sapulci, nokopē tās saiti un nosūti to pārējiem.
+Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir teams.microsoft.com vai teams.live.com. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
+## Savieno Zoom
+1. Instalē lietotni Zoom no sava lietotņu veikala vai izmanto pārlūku.
+2. Piesakies tur ar savu Zoom kontu.
+3. CollabRater lietotnē atver izvēlni, pieskaries Rīki, tad Zoom un Sākt jaunu zvanu.
+4. Zoom lietotnē nokopē ielūguma saiti un nosūti to pārējiem.
+Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir zoom.us. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
+## Runā skaļi ar saviem MI
+Tas darbojas Android tālruņos un planšetēs.
+1. Pieskaries mikrofonam un izvēlies Runāt.
+2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
+3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
+Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Tavus vārdus klausās tava tālruņa runas pakalpojums.
+## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
+Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
+Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:
+1. Kopīgo failu tā, lai to varētu atvērt ikviens, kam ir saite, un nokopē saiti.
+2. CollabRater lietotnē pieskaries Google Docs vai GitHub, ielīmē saiti un pieskaries Pievienot manai ziņai.
+3. Uzraksti savu jautājumu un nosūti to.
+MI lasa tikai šī faila vārdus. Tie nevar pārlūkot tavu kontu vai kaut ko tajā mainīt.
+## Uzraksti e-pastu
+1. Atver izvēlni, pieskaries Rīki un tad E-pasts.
+2. Ieraksti saņēmēju, tematu un ziņu.
+3. Pieskaries Mana e-pasta lietotne, Gmail vai Outlook. Tur atveras jauns e-pasts ar taviem vārdiem.
+4. Pārskati to un nosūti no turienes.
+Lai pabeigtu darbu nosūtītu pa e-pastu, pieskaries lejupielādes bultiņai tam blakus un tad Sūtīt pa e-pastu. Redaktorā tas ir trīs punktu izvēlnē. Garš darbs tiek nokopēts, tāpēc ielīmē to e-pastā. Lai to nosūtītu kā Word vai PDF failu, vispirms saglabā failu un tad pievieno to e-pastam.
+CollabRater nekad nepiesakās tavā e-pastā un nekad neredz tavu pastkasti. MI nevar lasīt vai sūtīt e-pastus.
+
+# Darbs ar kodu
+## Lūdz kodu
+Pasaki, ko tev vajag, un nosauc programmēšanas valodu. Kods parādās savā lodziņā ar krāsām un pogu Kopēt.
+## Pārskati šo kodu
+Zem atbildes ar kodu pieskaries Pārskatīt šo kodu. Kods tiek pārbaudīts, un saņem sarakstu ar to, kam pievērst uzmanību. Vienmēr izmēģini kodu, pirms uz to paļaujies.
+
+# Projekti
+## Turi vienu darbu kopā
+Atver Projekti un pieskaries Jauns projekts. Projektā ir viena darba čati, dokumenti un faili. Pievieno failu vienreiz, un vari to izmantot katrā šī projekta čatā.
+## Pārvieto vai dzēs
+Lai pārvietotu čatu, pieskaries trim punktiem tam blakus un tad Pārvietot uz projektu. Dzēšot projektu, tiek noņemti tā faili, bet tā čati un dokumenti paliek.
+
+# Plāni un ierobežojumi
+## Ko dod bezmaksas plāns
+Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto. Tu redzi arī reklāmas.
+## Kad beidzas ziņas vai laiks
+Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un kad atlikusi stunda vai mazāk. Kad viens no tiem beidzas, lodziņš pasaka, kurš. Ziņas sākas no jauna nākamajā dienā, laiks pirmdien. Šīs 20 ziņas skaitās tikai ierobežotajiem bezmaksas MI. Maksas plānā nav neviena no šiem ierobežojumiem.
+## Kā skaita aktīvo laiku
+Laiks tiek skaitīts, kamēr čato, vienreiz par visiem kopā. Stunda ar trīsdesmit botiem joprojām ir viena stunda. Tas apstājas, kad 10 minūtes nekas nenotiek. Vecos čatus un plānus vienmēr vari lasīt, arī tad, kad stundas ir izlietotas.
+## Ko dod maksas plāns
+Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, nav reklāmu, un pie galda ir vieta astoņiem MI, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
+## Atcel plānu
+Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
+
+# Privātums un rezerves kopijas
+## Kur glabājas tavs darbs
+Tavi čati, privātās sarunas, boti, dokumenti un atslēgas paliek aizslēgti šajā ierīcē. Tavas ziņas iet tieši no tavas ierīces uz MI uzņēmumiem, kuru atslēgas ir pievienotas. Katrs ievēro savus privātuma noteikumus.
+## Izveido rezerves kopiju
+1. Atver Iestatījumi un atrodi Privātums un dati.
+2. Pieskaries Dublēt un izvēlies 8 vai vairāk zīmju paroli.
+3. Saglabā failu drošā vietā, prom no šīs ierīces.
+Pazaudētu rezerves kopijas paroli nevar atgūt. Tavu MI atslēgu kopijā nav. Privātās sarunas, boti un pabeigtie darbi tajā ir.
+## Rezerves kopija tavā paša mākonī
+Kopija, kas ir tikai tālrunī, pazūd kopā ar tālruni. Atver Iestatījumi, atrodi Privātums un dati un pieskaries Rezerves kopija manā mākonī. CollabRater vispirms aizslēdz failu ar tavu paroli. Tad tālrunis jautā, kur to likt. Izvēlies Google Drive, OneDrive vai citu krātuves lietotni savā tālrunī.
+Krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. B² neglabā kopiju un nevar atvērt failu. Lai to atgūtu, pieskaries Atjaunot un izvēlies failu tajā pašā vietā.
+## Atjauno rezerves kopiju
+Atver Iestatījumi, pieskaries Atjaunot, izvēlies failu un ievadi tā paroli. Nekas, kas jau ir ierīcē, netiek noņemts.
+## Dzēs čatus vai kontu
+Lai dzēstu visus čatus šajā ierīcē, atver Iestatījumi un pieskaries Dzēst visus čatus. Lai dzēstu kontu, atver Tavs konts un pieskaries Dzēst manu kontu. Nevienu no tiem nevar atsaukt.
+
+# Drošība
+## Kas nav atļauts
+CollabRater nedrīkst izmantot, lai draudētu vai lai plānotu vai nodarītu kādam ļaunumu. Ziņas tiek pārbaudītas pirms nosūtīšanas. Ja kāda tiek apturēta, lietotne pasaka, kāpēc. Drūmi vai vardarbīgi stāsti ir atļauti, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav.
+## Ja tu vai kāds cits ir briesmās
+Zvani uz vietējo ārkārtas palīdzības numuru. CollabRater nav ārkārtas dienests, un neviens neuzrauga katru čatu.
+## Ziņo par kontu
+Ja domā, ka konts pieder kādam, kas jaunāks par 18 gadiem, atver Iestatījumi un pieskaries Ziņot par kontu. Katru ziņojumu izskata cilvēks.
+## Ja tavs konts ir bloķēts
+Kontu var bloķēt, ja šķiet, ka tas pieder kādam, kas jaunāks par 18 gadiem. Ja tev ir 18 gadu vai vairāk, pieskaries Atbloķēt manu kontu, apstiprini pa e-pastu un ar karti vienreiz samaksā 50 ASV centus. Ja kontu bloķēja cilvēks, cilvēkam tas ir jāizskata vēlreiz.
+
+# Iestatījumi
+## Pielāgo sev
+Iestatījumos ir valoda, gaišs vai tumšs izskats, fonts, teksta lielums, atbilžu garums un valoda, kurā atbild MI. Pastāvīgie norādījumi nonāk katrā čatā, tāpēc ieraksti tur visu, ko citādi nemitīgi atkārtotu.
+## Papildu iestatījumi
+Radošums padara atbildes piesardzīgākas vai pārsteidzošākas. Garākā atbilde nosaka, cik daudz MI var uzrakstīt vienā reizē. Lielākā daļa cilvēku abus var atstāt, kā ir.
+
+# Problēmu risināšana
+## Lietotne ir lēna vai ilgi atveras
+1. Aizver citas lietotnes, ko nelieto.
+2. Restartē ierīci.
+3. Pārbaudi brīvo vietu. Gandrīz pilna ierīce kļūst lēna.
+4. Instalē jaunākos atjauninājumus.
+Atmiņas karte dod vairāk vietas failiem, bet nepalielina darba atmiņu.
+## MI neatbild
+Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu.
+## Neatnāk e-pasts ar kodu
+Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu mapē. Pagaidi minūti, pirms prasi jaunu kodu. Darbojas tikai pats jaunākais kods.
+## Mana atslēga netiek pieņemta
+Nokopē visu atslēgu vēlreiz, bez atstarpēm. Pārbaudi, vai tavā kontā šajā uzņēmumā ir nauda. Ja tas joprojām neizdodas, uzņēmuma atslēgu lapā izveido jaunu atslēgu.
+## Mikrofons nedarbojas
+Pārbaudi, vai tava ierīce atļauj rakstīšanu ar balsi. Tālrunī darbojas arī tastatūras mikrofons.
+## Nav skaņas
+Palielini multivides skaļumu. Ja ierīcē nav balsu, pievieno kādu tās teksta pārvēršanas runā iestatījumos.
+## Mani čati ir pazuduši
+Čati paliek ierīcē, kurā tapuši, un pagaidu čati nekad netiek saglabāti. Ja tev ir rezerves kopija, iestatījumos izmanto Atjaunot.
+
+# Jautājumi un atbildes
+## Vai CollabRater ir MI?
+Nē. CollabRater ir vieta, kur kopā strādā dažādu uzņēmumu MI. Šie uzņēmumi MI veido un uztur.
+## Vai tas ir bez maksas?
+Ir bezmaksas plāns ar ierobežojumiem un reklāmām. Maksas plāns noņem laika ierobežojumu, dienas ziņu robežu un reklāmas.
+## Vai man vajag kredītkarti, lai sāktu?
+Nē. Tu piesakies ar savu e-pastu un apstiprini, ka tev ir 18 gadu vai vairāk. Maksāšanas veids vajadzīgs tikai tad, ja izvēlies maksas plānu. MI uzņēmumi maksas atslēgām var prasīt karti paši.
+## Kāpēc izmantot vairāk nekā vienu MI?
+Katrs MI ir labs citās lietās, un viens var pamanīt to, ko cits palaidis garām. Tomēr kļūdīties var tie visi, tāpēc svarīgo pārbaudi.
+## Par ko CollabRater prasa maksu?
+Par pakalpojumu: kopīgo vietu, kur tavi MI strādā kopā. Par MI modeļiem tas maksu neprasa.
+## Es jau maksāju par Claude vai Google AI. Vai varu to izmantot šeit?
+Jā, ja tavs plāns ietver kredītu. Claude Max, Ultra un Team to ietver, tāpat arī Google AI Pro un Ultra. Soļus atradīsi sadaļā Tavas paša atslēgas.
+## Es jau maksāju par ChatGPT. Vai varu to izmantot šeit?
+Vēl ne. OpenAI ļauj apstiprinātām lietotnēm izmantot ChatGPT plānu, bet CollabRater šodien nav to vidū. Pagaidām tev vajag atslēgu, un par tās lietošanu OpenAI prasa maksu atsevišķi. Nekad neievadi savu ChatGPT paroli CollabRater lietotnē.
+## Vai jūs varat redzēt manus čatus?
+Nē. Tavi čati glabājas tavā ierīcē, nevis pie mums. Tavas ziņas iet tieši uz MI uzņēmumiem, kuru atslēgas ir pievienotas. Viens no šiem MI vispirms tās pārbauda drošības dēļ.
+## Vai MI uzņēmumi redz manus čatus?
+Jā. Katrs MI, ko izmanto, saņem sarunu, citādi tas nevarētu atbildēt. Katram uzņēmumam ir savi privātuma noteikumi.
+## Vai tas darbojas bez interneta?
+Vari atvērt savus čatus un plānus un rakstīt redaktorā. MI vajag internetu.
+## Vai varu to izmantot vairākās ierīcēs?
+Jā. Viens konts un viens plāns darbojas visās tavās ierīcēs. Čati paliek ierīcē, kurā tapuši, ja vien tu tos nepārvieto ar rezerves kopiju.
+## Kāpēc man beidzās stundas?
+Bezmaksas plānā ir 10 aktīvas stundas nedēļā. Tās sākas no jauna pirmdien. Maksas plānā laika ierobežojuma nav.
+## Kāpēc MI teica, ka ir sasniedzis savu robežu?
+Šo robežu nosaka MI uzņēmums, nevis CollabRater. Mēģini vēlāk, izvēlies citu MI vai izmanto savu atslēgu.
+## Kas atbild par to, ko es veidoju?
+Tu. Tu izlem, ko veido CollabRater lietotnē un kā to izmanto, kopīgo vai pārdod. Pārbaudi, vai tas ir patiess un likumīgs un nepieder kādam citam.
+## Vai MI var kļūdīties?
+Jā. MI var izklausīties pārliecināti un tomēr kļūdīties. Izmanto Sargu, atver avotus un medicīnas, tiesību vai finanšu jautājumos vaicā speciālistam.
+## Vai varu to izmantot stāstam, kurā ir vardarbība?
+Jā, izdomātiem stāstiem. Iestatījumos pie Vardarbība stāstos izvēlies, cik spēcīga tā drīkst būt. Katram MI uzņēmumam ir arī savi noteikumi.
+## Vai mans bērns drīkst to lietot?
+Nē. CollabRater ir pieaugušajiem no 18 gadu vecuma.
+## Kādās valodās tas runā?
+Lietotne ir pieejama 33 valodās: visās 24 Eiropas Savienības oficiālajās valodās, kā arī arābu, bengāļu, hindi, japāņu, krievu, turku, ukraiņu, vienkāršotajā ķīniešu un tradicionālajā ķīniešu valodā. Lai mainītu valodu, atver izvēlni, pieskaries Vairāk, tad Iestatījumi un Valoda. MI atbildēm vari izvēlēties no daudz vairāk valodām.
+## Kā atcelt plānu?
+Veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām.
+## Kā noņemt reklāmas?
+Maksas plānā reklāmu nav.
+## Kā atjaunināt lietotni?
+Atver savu lietotņu veikalu, atrodi CollabRater un izvēlies Atjaunināt. Tavi čati paliek.
