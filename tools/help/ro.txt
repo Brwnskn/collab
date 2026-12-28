@@ -1,0 +1,413 @@
+# Primii pași
+## Instalează CollabRater
+1. Deschide magazinul de aplicații de pe dispozitivul tău și caută CollabRater, scris într-un singur cuvânt.
+2. Alege Instalează și așteaptă să se termine.
+3. Deschide CollabRater. Pagina de început apare cât timp se încarcă, apoi te poți conecta.
+CollabRater funcționează pe Windows și pe Android 7 sau mai nou.
+## Instalează o copie de test privată pe Android
+1. Deschide fișierul care ți-a fost trimis.
+2. Dacă Android întreabă, permite instalarea din această sursă. Android te poate și avertiza, pentru că o copie de test nu vine dintr-un magazin.
+3. Deschide aplicația. Arată un număr care aparține telefonului tău. Trimite acel număr persoanei care ți-a dat copia.
+4. Lipește codul pe care ți-l trimite înapoi și deschide CollabRater.
+Un cod funcționează pe un singur telefon și expiră într-o zi stabilită.
+## Creează-ți contul
+1. Alege Creează cont.
+2. Alege luna și anul în care te-ai născut, bifează caseta care spune că ai 18 ani sau mai mult și apasă pe Continuă. Data nașterii tale nu este salvată.
+3. Citește informațiile de siguranță și acceptă-le.
+4. Scrie-ți adresa de e-mail. Îți trimitem un cod de 6 cifre.
+5. Scrie codul. Este valabil 10 minute.
+6. Citește termenii de utilizare și declarația de confidențialitate, bifează caseta și apasă pe Accept și continui. Ca să le recitești mai târziu, deschide Setări și caută Siguranță.
+Nu ai nicio parolă de ținut minte. În zilele aglomerate, persoanele noi s-ar putea să-și aștepte rândul. Îți trimitem un e-mail când vine al tău.
+## Conectează-te pe alt dispozitiv
+Instalează CollabRater acolo, alege Am deja un cont și scrie aceeași adresă de e-mail. Abonamentul vine cu tine. Conversațiile și documentele nu, pentru că rămân pe dispozitivul pe care le-ai creat. Ca să le muți, folosește Fă o copie de rezervă pe dispozitivul vechi și Restaurează pe cel nou.
+## Prima ta conversație
+1. Alege până la trei IA-uri din listă sau păstrează-le pe cele trei deja alese.
+2. Scrie ce vrei în caseta de mesaj.
+3. Apasă pe Trimite.
+IA-ul principal răspunde pentru grup. Un IA de sprijin intervine când are ceva de adăugat sau nu este de acord.
+
+# Masa rotundă
+## Ce este Masa rotundă
+Masa rotundă înseamnă tu și până la trei IA-uri într-o singură conversație. Tu ești gazda, așa că ai mereu un loc și hotărăști cine mai stă acolo.
+Deschide meniul din stânga ca să vezi cine este la masă. Apasă pe Masa rotundă ca să deschizi sau să închizi lista. Numărul de lângă arată câte dintre cele trei locuri pentru IA-uri sunt ocupate.
+## Ecrane mici
+Pe un telefon mic sau cu telefonul ținut pe lat, se vede câte un ecran pe rând. Când deschizi unul, se închide cel dinainte.
+1. Apasă pe persoanele de sus ca să deschizi Masa rotundă. Arată fiecare IA și ce face.
+2. Apasă pe caseta unui IA ca să-i deschizi conversația.
+3. Apasă pe X sau pe butonul Înapoi al telefonului ca să revii la conversație.
+Nimic nu se oprește când se închide un ecran. IA-urile lucrează mai departe, iar cuvintele scrise de tine rămân în caseta de mesaj. Este mai mult loc dacă ții telefonul în picioare.
+## Cine are ce culoare
+Fiecare IA are propria culoare. Caseta și mesajele lui au acea culoare în fundal, iar numele lui apare mereu. Pe culorile închise, literele devin albe. Caseta și mesajele tale sunt albe, cu litere negre.
+Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Apasă pe o față ca să deschizi conversația acelui IA.
+Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
+## Adaugă sau elimină un IA
+Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are opt.
+## Cele patru butoane de sub numele unui IA
+Deschide meniul și apasă pe numele unui IA sub Masa rotundă. Apar patru butoane. Le vezi și când deschizi caseta unui IA.
+Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
+Adaugă: creează un bot care lucrează în spatele acestui IA.
+Șterge: elimină un bot. Munca pe care a terminat-o rămâne.
+Privat: vorbește doar cu acest IA.
+Sub ele sunt boții IA-ului, precum și Fă-l principal, Înlocuiește și Culoare.
+## Ce se întâmplă când înlocuiești un IA?
+Deschide meniul, apasă pe numele IA-ului, apasă pe Înlocuiește și alege alt IA. Cel nou preia locul, sarcina și conducerea. Nu trebuie să o iei de la capăt. Conversația arată cine a plecat și cine a venit, iar tot ce a scris vechiul IA rămâne unde era, în culoarea lui.
+Noul IA primește conversația anterioară a grupului, atât cât poate cuprinde. Dacă este prea lungă, un rând îți spune că a primit doar partea cea mai recentă. Întreaga conversație rămâne mereu pe dispozitivul tău. Noul IA află numele fișierelor adăugate de tine mai devreme, dar nu și conținutul lor. Ca să trimiți unul, apasă pe butonul plus, apoi pe Surse. Cu un IA plătit, trimiterea conversației anterioare îți poate mări costul.
+
+# Echipa ta de IA
+## IA-uri cu cheie gratuită
+Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. În Statele Unite poți obține chei gratuite pentru Gemini, GPT-OSS 20B și Mistral Small. În Europa, Regatul Unit și Elveția sunt GPT-OSS 20B și Mistral Small. În Asia de Sud-Est există și SEA-LION.
+Cheile gratuite au limite stabilite de companie. Când una se epuizează, așteaptă sau folosește alt IA.
+Google și Mistral pot folosi ce scrii cu o cheie gratuită ca să-și îmbunătățească IA-urile. Nu le trimite nimic privat.
+## IA-uri plătite
+ChatGPT, Claude și Perplexity îți cer bani pentru ce folosești cu cheia ta. În Europa, Regatul Unit și Elveția face asta și Gemini. Plătești direct acelei companii. CollabRater nu adaugă nimic la acea factură.
+## Alege-ți IA-urile
+Deschide meniul, apasă pe Mai mult, apoi pe IA. Sau apasă pe Alege-ți IA-urile sub Masa rotundă. Bifează până la trei, în orice combinație de gratuite și plătite. Ca să schimbi unul, debifează-l mai întâi, apoi bifează altul.
+## Alege IA-ul principal
+IA-ul principal răspunde pentru grup, așa că primești un singur răspuns clar în loc de trei. Apasă pe Fă-l principal lângă oricare IA ca să-l schimbi. Nu știi pe care să-l alegi? La Sugerează un IA principal pentru, alege tipul de sarcină, iar CollabRater alege unul care se pricepe la asta.
+## Dă-i fiecărui IA o sarcină
+Deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apoi pe Instrucțiuni. Scrie acolo o sarcină scurtă, de exemplu „verifică cifrele” sau „scrie pentru începători”. Nu este obligatoriu și o poți schimba oricând.
+## Lasă IA-urile să discute
+Rundele suplimentare între IA-uri stabilesc cât discută IA-urile înainte să primești răspunsul. Cu 0, IA-ul principal răspunde imediat. Cu 1, 2 sau 3, fac mai întâi schimb de păreri. Mai multe runde durează mai mult, folosesc mai multe mesaje și costă mai mult cu propria ta cheie.
+
+# Propriile tale chei
+## Ce este o cheie
+CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.
+## Adaugă o cheie
+1. Deschide Setări, apoi Chei.
+2. Găsește IA-ul dorit și apasă pe butonul care îi deschide pagina de chei.
+3. Autentifică-te acolo, creează o cheie nouă și copiaz-o.
+4. Întoarce-te, lipește cheia și apasă pe Testează și salvează.
+CollabRater testează cheia înainte să o salveze.
+## De unde iei fiecare cheie
+Gemini: aistudio.google.com/apikey. Gratuit în afara Europei, Regatului Unit și Elveției.
+GPT-OSS 20B: console.groq.com/keys. Gratuit. Compania este Groq.
+Mistral Small: console.mistral.ai/api-keys. Gratuit, dar îți cere numărul de telefon.
+SEA-LION: playground.sea-lion.ai. Gratuit, cu autentificare Google.
+ChatGPT: platform.openai.com/api-keys. Plătești companiei OpenAI.
+Claude: platform.claude.com/settings/keys. Plătești companiei Anthropic.
+Perplexity: www.perplexity.ai/account/api/keys. Plătești companiei Perplexity.
+## Folosește creditele abonamentului tău Claude
+Abonamentele Claude Max, Ultra și Team includ credite pe care le poți folosi aici: 100 de dolari pe lună la Max, 200 la Ultra și până la 500 împărțiți la Team. Claude Free și Pro nu le includ. Un abonat nou așteaptă 7 zile.
+1. Într-un browser web, deschide claude.ai, apoi Settings, apoi Billing. La un abonament Team, un proprietar deschide Organization settings, apoi Billing.
+2. La API credits, alege Link organization. Alege organizația ta din Claude Console sau creează una. Mai târziu, doar echipa de asistență Claude o poate schimba.
+3. Deschide platform.claude.com/settings/keys și creează o cheie în aceeași organizație.
+4. În CollabRater, deschide Setări, apoi Chei. Lipește cheia la Claude și apasă pe Testează și salvează.
+Lasă dezactivată reîncărcarea automată (auto-reload) pe pagina de facturare Claude. Astfel munca se oprește când se termină creditele, în loc să ți se ceară bani. Apoi se folosesc creditele cumpărate de tine. Ce nu folosești nu se reportează.
+## Folosește creditele abonamentului tău Google AI
+Google AI Pro include 10 dolari pe lună în credite Gemini, iar Ultra include 40 sau 100 de dolari. Aici funcționează cu o cheie Gemini plătită.
+1. Deschide aistudio.google.com cu contul Google personal care plătește abonamentul.
+2. Urmează pașii ca să-ți revendici creditele. De obicei, Google cere un depozit de 5 dolari.
+3. Creează acolo o cheie plătită și setează un plafon lunar de cheltuieli.
+4. În CollabRater, deschide Setări, apoi Chei. Lipește cheia la Gemini și apasă pe Testează și salvează.
+Când se termină creditele, Google folosește apoi depozitul tău.
+## Cheltuiește mai puțin cu propria ta cheie
+Folosește IA-urile gratuite pentru sarcini mici și păstrează un IA plătit pentru partea grea, cum ar fi conducerea grupului. Conversațiile scurte costă mai puțin decât cele lungi, pentru că mesajele anterioare se trimit din nou de fiecare dată.
+## Cine răspunde de cheile tale
+Tu. CollabRater nu dă chei și nu răspunde pentru ele, pentru felul în care sunt folosite sau pentru cât costă. Respectă regulile companiei care ți-a dat cheia și nu o da nimănui.
+## Păstrează-ți cheile în siguranță
+Cheile tale rămân blocate pe acest dispozitiv și nu ajung niciodată la CollabRater. Pentru protecție suplimentară, apasă pe Protejează-mi cheile cu o parolă. Apoi o scrii o dată de fiecare dată când deschizi aplicația. O parolă pierdută nu poate fi recuperată, dar îți poți adăuga din nou cheile. Nu da niciodată o cheie nimănui.
+## Urmărește ce cheltuiești
+CollabRater nu ține evidența sumelor cerute de companiile de IA, pentru că prețurile lor se pot schimba oricând. Uită-te la factura ta pe site-ul fiecărei companii. Cele mai multe îți permit să setezi acolo o limită de cheltuieli. Fă asta înainte să folosești o cheie plătită.
+
+# Conversații
+## Trimite un mesaj
+Scrie în caseta de mesaj și apasă pe Trimite. Pe un computer, Enter trimite, iar Shift+Enter începe un rând nou. Cât timp lucrează IA-urile, Trimite devine Oprește.
+## Întreabă un singur IA
+Mesajele tale ajung la toate IA-urile de la masă. Ca să întrebi doar unul, apasă pe caseta lui de deasupra conversației. Atunci răspunde doar acel IA. Apasă din nou pe casetă ca să revii la toată lumea. Asta nu este privat: celelalte IA-uri pot citi în continuare ce scrii acolo. Ca să vorbești doar cu un IA, folosește Privat.
+## Adaugă un fișier
+Apasă pe butonul plus de lângă caseta de mesaj. Alege Cameră, Fotografii, Videoclip sau Fișiere. Un fișier poate avea până la 10 MB, iar un videoclip până la 14 MB. Surse, în același meniu, arată toate fișierele adăugate la această conversație, ca să poți folosi din nou unul. CollabRater citește text, cod, Word, Excel, PDF și imagini. IA-urile gratuite citesc text, cod, Word și Excel. Imaginile au nevoie de un IA plătit cu propria ta cheie, la fel și fișierele PDF. Perplexity citește imagini, dar nu și PDF-uri.
+## Atașează un videoclip
+1. Apasă pe butonul plus de lângă caseta de mesaj și alege Videoclip.
+2. Alege un videoclip de pe dispozitivul tău. Poate avea până la 14 MB. Dacă al tău este mai mare, taie-l mai întâi în editorul video.
+3. Scrie ce vrei să afli despre el și apasă pe Trimite.
+Doar Gemini cu propria ta cheie poate urmări un videoclip. Orice alt IA îți spune că nu poate citi fișierul. Videoclipul merge direct de pe dispozitivul tău la compania de IA, niciodată prin noi.
+## Vorbește în loc să scrii
+Apasă pe microfon. Dacă întreabă, alege Scrie ce spun. Apoi vorbește. Cuvintele tale intră în caseta de mesaj și nu se trimite nimic până nu apeși pe Trimite. Dispozitivul îți transformă vocea în text și poate folosi pentru asta Microsoft, Google sau producătorul dispozitivului. CollabRater nu te înregistrează niciodată.
+## Ascultă răspunsurile
+Apasă pe Ascultă sub un răspuns sau pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
+## Caută pe web
+Apasă pe butonul cu reglaje de lângă Plan comun și activează Căutare web. Funcționează pentru IA-urile cu propria ta cheie și poate costa în plus. Sursele apar sub răspuns și poți apăsa pe fiecare ca să o deschizi.
+## Obține un singur răspuns combinat
+Când au răspuns mai multe IA-uri, apasă pe Combină într-un singur răspuns. Primești un singur răspuns alcătuit din toate.
+## Verifică afirmațiile
+Apasă pe Verifică afirmațiile ca răspunsurile să fie cercetate pentru informații îndoielnice. Paznicul face asta singur cât timp este activat. Semnalările lui sunt avertismente, nu dovezi, iar fiecare verificare folosește mesaje în plus. Verifică tu orice lucru important.
+## Conversații temporare
+Apasă pe Conversație temporară pentru ceva ce nu vrei să păstrezi. Nu se salvează și dispare când închizi aplicația.
+## Găsește, redenumește și șterge conversații
+Conversațiile tale sunt în meniul din stânga. Scrie în Caută în conversații ca să găsești una. Apasă pe cele trei puncte de lângă o conversație ca să o redenumești, să o muți într-un proiect, să o salvezi sau să o ștergi. Ștergerea nu poate fi anulată.
+## Salvează o conversație ca Word sau PDF
+Apasă pe cele trei puncte de lângă conversație, apoi pe Salvează ca Word sau Salvează ca PDF.
+## Unde ajung descărcările tale
+Descărcările ajung într-un folder numit CollabRater, în folderul de descărcări al dispozitivului tău. Aplicația creează singură folderele:
+Pictures conține Created, pentru imagini făcute de un IA, și Added, pentru ale tale. Documents conține Word, PDF și text. Audio, Video și Backups conțin restul.
+Nimic nu este înlocuit. Dacă un nume există deja, fișierul nou primește un număr. Un mesaj îți spune în ce folder a ajuns. Telefoanele cu Android 9 sau mai vechi te întreabă în schimb unde să salveze.
+## Instrumentele din butonul plus
+Apasă pe butonul plus de lângă caseta de mesaj. Sub fișiere găsești aceste instrumente:
+Creează o imagine: descrie-o și apasă pe Trimite. Ai nevoie de propria ta cheie ChatGPT sau Gemini, iar acea companie cere bani pentru fiecare imagine. OpenAI îți poate cere mai întâi să-ți verifici contul.
+Căutare web: activeaz-o sau dezactiveaz-o pentru această conversație. Funcționează pentru IA-urile cu propria ta cheie și poate costa în plus.
+Cercetare aprofundată: un răspuns mai lung, cu surse. Folosește căutarea web pentru IA-urile cu propria ta cheie.
+Gândește mai mult: pentru întrebări grele. Răspunsul durează mai mult.
+Studiază și învață: te învață pas cu pas în loc să-ți dea răspunsul gata făcut.
+Editor de text: deschide o pagină pe care să scrii.
+Stil de scriere: normal, scurt, lung, formal, prietenos sau cuvinte simple.
+Creează o imagine, Cercetare aprofundată, Gândește mai mult și Studiază și învață sunt valabile pentru un singur mesaj. O etichetă deasupra casetei de mesaj arată care este activ. Apasă pe X-ul ei ca să-l dezactivezi.
+
+# Planul comun
+## Ce este planul comun
+Fiecare conversație are un singur plan comun, ca să nu rămâi cu trei diferite. IA-urile propun modificări. Nimic nu intră în plan până nu aprobi tu.
+## Aprobă sau respinge
+O propunere apare sub răspuns, cu două butoane, Aprobă și Respinge. Un număr roșu pe butonul Plan comun arată câte te așteaptă.
+## Schimbă tu planul
+Deschide Plan comun. Apasă pe creion ca să modifici un rând, pe coș ca să-l elimini sau pe Adaugă în plan ca să scrii unul al tău. Când este gata, copiază-l sau salvează-l ca Word sau PDF.
+
+# Editorul de text
+## Scrie un document
+Deschide meniul, apasă pe Instrumente, apoi pe Editor de text. Se deschide pe tablă. Apasă pe X ca să-l iei de acolo. Apasă pe numele de sus ca să redenumești documentul. Munca ta se salvează singură în timp ce scrii. Poți scrie și fără internet.
+## Schimbă aspectul
+Folosește bara de sus pentru font, mărime, aldin, cursiv, subliniere, titluri și liste. Glisează bara în lateral ca să o vezi toată. Fonturile sunt Arial, Calibri, Georgia, Times New Roman, Verdana și Courier New. Fontul tău obișnuit se află în Setări, la Editor.
+## Îmbunătățește textul meu
+Apasă pe Îmbunătățește textul meu. Pe telefon este bagheta magică de sus. CollabRater propune modificări și dă un motiv pentru fiecare. Apasă pe Acceptă, Ignoră sau Așa scriu eu. Ultimul învață editorul să lase în pace propriile tale cuvinte. Pentru asta e nevoie de un IA. Restul editorului funcționează fără.
+## Text care poate părea scris de o mașină
+Editorul poate semnala text care poate părea scris de o mașină. Aceste verificări greșesc des, așa că ia-le doar ca sugestie. Poți dezactiva asta în Setări.
+## Mută text între conversație și editor
+Sub orice răspuns, apasă pe În editor. Răspunsul devine un document separat la Lucrări finalizate și se deschide acolo. Din editor, deschide meniul cu trei puncte și apasă pe Trimite în conversație.
+## Salvează, exportă și șterge
+Documentele tale rămân în aplicație. Pentru o copie de partajat sau de tipărit, deschide meniul cu trei puncte și apasă pe Salvează ca Word sau Salvează ca PDF. Document nou și Șterge sunt în același meniu.
+
+# Echipe de boți
+## Ce este o echipă
+Un IA de la Masa rotundă poate conduce boți proprii. Tu vorbești cu managerul, iar boții lui lucrează în spate. O singură cheie pune în funcțiune un manager și toți boții lui, așa că nu ai nevoie de un cont pentru fiecare.
+Boții se creează în CollabRater. Un bot este un nume, o sarcină și un IA care îl pune în funcțiune. Boții creați de tine sunt disponibili în fiecare conversație.
+## Alcătuiește o echipă, pas cu pas
+Acest exemplu folosește ChatGPT, Claude și Gemini. Orice IA cu o cheie funcționează la fel.
+1. Adaugă o cheie pentru fiecare IA, apoi pune-le pe toate trei la Masa rotundă.
+2. Deschide meniul și apasă pe ChatGPT. Apasă pe Instrucțiuni și scrie: Conduci munca principală. Verifică munca fiecărui bot.
+3. Apasă pe Adaugă. Dă-i botului un nume și o sarcină. Alege ce IA îl pune în funcțiune. Cu Câți la fel creezi până la 20 deodată.
+4. CollabRater testează cheia și îți spune dacă poate pune în funcțiune boți. Apasă pe Adaugă un bot.
+5. Fă la fel la Claude. Instrucțiunile lui ar putea fi: Evaluează munca și găsește probleme.
+6. Dă-i lui Gemini instrucțiunile: Verifică ce le-a scăpat celorlalți. Nu are nevoie de boți.
+Începe cu doi boți pentru fiecare manager. Adaugă mai mulți când merge bine.
+## Dă-i echipei o sarcină
+1. Apasă pe Sarcină de echipă sub caseta de mesaj. Pe un telefon mic, se află în meniu, sub Masa rotundă.
+2. Coordonatorul întreabă: Ce creăm? Scrie răspunsul și trimite-l.
+3. Întreabă: Ce vrei să obții? Răspunde și la asta. Nicio sarcină nu pleacă înainte să răspunzi la ambele.
+4. Vezi o listă cu cine ce ar face și pe cheia cui funcționează. Elimină o sarcină cu X-ul ei.
+5. Apasă pe Pornește echipa. Nimic nu începe înainte de asta.
+Coordonatorul este IA-ul care împarte munca. Unul gratuit este suficient. Alege-l cu butonul cu reglaje de lângă Plan comun.
+## Cât timp lucrează echipa
+Poți vorbi în continuare cu IA-urile. Un punct mic și un cuvânt lângă fiecare bot arată dacă așteaptă, lucrează, a terminat, este oprit sau nu a reușit. Apasă pe un bot ca să-i citești munca.
+Un manager verifică munca fiecărui bot și trimite înapoi munca slabă. Tu hotărăști de câte ori, cu butonul cu reglaje de lângă Plan comun.
+Ține aplicația deschisă. Un telefon poate pune pe pauză o aplicație din fundal. Dacă se întâmplă asta, deschide din nou CollabRater și apasă pe Continuă munca.
+## Oprește o echipă
+Apasă pe butonul pătrat de lângă caseta de mesaj. Oprește IA-urile și toți boții. Munca terminată rămâne. Apasă pe Continuă munca ca să mergi mai departe sau pe Anulează ca să închei.
+## Ce face filtrul
+Două IA-uri pot fi de acord asupra unui lucru fals. Filtrul este ultimul IA de la masa ta care nu este cel principal. Nu hotărăște la egalitate. Caută afirmații false, inventate sau fără nimic care să le susțină, iar IA-ul principal le corectează înainte ca munca să meargă mai departe.
+Are nevoie de cel puțin două IA-uri la masă. Îi poate scăpa totuși ceva, așa că verifică ce contează.
+## Cine plătește pentru boți
+Tu, cu propriile tale chei. Plătești direct companiei de IA, iar CollabRater nu adaugă niciodată nimic la acea factură, nu o urmărește și nu o vede. Un bot nu funcționează niciodată fără o cheie de-a ta.
+Mai mulți boți înseamnă consum mai mare. Înainte să pornești o echipă, setează o limită de cheltuieli pe site-ul fiecărei companii de IA. Când adaugi un bot cu o cheie plătită, un buton te duce acolo.
+Ca să cheltuiești mai puțin, pune un IA puternic ca manager și dă-le boților o cheie gratuită sau un model ieftin. Boții cu o cheie gratuită îi împart limita, așa că s-ar putea să aștepte.
+## Folosește IA-uri gratuite pe computerul tău
+Ollama este un program gratuit care rulează IA-uri pe computerul tău. Nimeni nu îți cere bani pentru ele, iar ce scrii rămâne la tine acasă.
+1. Instalează Ollama de pe ollama.com pe computerul tău. Computerul are nevoie de circa 16 GB de memorie.
+2. În Ollama, descarcă un IA, de exemplu gpt-oss:20b.
+3. În setările Ollama, permite accesul din rețeaua ta.
+4. În CollabRater, deschide Setări, apoi Chei, și caută Ollama. Scrie adresa computerului tău, de exemplu 192.168.1.20, și apasă pe Testează și salvează.
+Telefonul și computerul trebuie să fie pe același Wi-Fi. Boții lucrează acolo pe rând, deci sunt mai lenți.
+
+# Discuții private
+## Vorbește doar cu un IA
+Deschide meniul, apasă pe numele unui IA, apoi pe Privat. Ecranul principal se închide și se deschide un ecran pentru voi doi, cu numele IA-ului sus, în culoarea lui. Apasă pe Închide discuția privată ca să te întorci.
+Celelalte IA-uri nu primesc niciodată ce se spune acolo. IA-ul cu care vorbești cunoaște conversația grupului cât timp stă la masă. Verificarea de siguranță o face același IA.
+Ce ai scris în caseta de mesaj a grupului te așteaptă acolo.
+## Partajează un mesaj privat
+Apasă pe Partajează cu masa sub un mesaj. CollabRater te întreabă mai întâi. Doar acel mesaj ajunge la grup.
+## Dă-i o sarcină unui singur bot
+Pe ecranul privat vezi boții acelui IA. Apasă pe clipboardul de lângă un bot, scrie sarcina și trimite-o. Rezultatul revine pe ecranul privat.
+## Când IA-ul pleacă de la masă
+Discuția ta privată rămâne. Deschide meniul și o găsești sub Masa rotundă.
+
+# Lucrări finalizate și instrumente
+## Găsește, modifică și descarcă lucrări finalizate
+Apasă pe butonul cu cutia de lângă Plan comun sau pe Lucrări finalizate din meniu. Acolo sunt lucrările terminate de echipele tale și răspunsurile deschise de tine în editor, cele mai noi la început.
+Apasă pe una ca să o deschizi. O poți modifica pe loc și se salvează singură. Ca să o descarci, apasă pe săgeata de lângă ea și alege Word, PDF sau text. Pentru asta nu e nevoie de niciun IA.
+## Ferestre care se închid singure
+Când o echipă termină, munca ei se deschide singură. După 30 de secunde liniștite, fereastra se închide la loc, ca să nu ocupe spațiu. În ultimele zece secunde ești întrebat.
+Ține deschis: rămâne până o închizi.
+Închide: se închide imediat.
+Dacă nu faci nimic, se închide. Munca ta se păstrează mereu și nimic nu încetează să lucreze.
+Dacă atingi, derulezi sau scrii, cele 30 de secunde o iau de la capăt. O fereastră deschisă de tine nu se închide niciodată singură. Ca să schimbi durata, deschide Setări și caută Gestionarea ferestrelor. Poți alege între 10 secunde și 30 de minute.
+## Surse
+Sursele sunt fișierele adăugate de tine și ce le-ai spus IA-urilor să țină minte. Pe ecranele mai mari de 8 inchi apar sub lucrările tale finalizate. Când ai mai mult de cinci lucrări finalizate, se dau la o parte. Pe orice dispozitiv, butonul plus le are pe toate.
+## Instrumente
+Instrumentele se pun pe tablă când ai nevoie de ele. Deschide meniul și apasă pe Instrumente. Apasă pe unul ca să-l aduci pe tablă și pe X-ul lui ca să-l iei de acolo.
+În listă sunt editorul de text, mixerul, editorul audio, editorul video și butoanele pentru apeluri video cu Google Meet, Microsoft Teams și Zoom.
+## Mixează sunete
+Mixerul are 3, 5, 7, 11, 17 sau 19 canale. Deschide un sunet pe un canal, apoi setează cât de tare se aude, cât de mult în stânga sau în dreapta și când începe. Apasă pe Redă ca să-l auzi și pe Salvează ca WAV ca să-l păstrezi. Funcționează pe telefoane și tablete Android.
+## Taie un sunet sau un videoclip
+În editorul audio poți tăia ambele capete ale unui sunet, îi poți schimba volumul și îl poți face să intre și să iasă treptat. În editorul video poți tăia ambele capete ale unui videoclip și îi poți elimina sunetul. O tăietură poate începe cu o clipă mai devreme decât ai ales, pentru că un videoclip poate începe doar la o imagine întreagă. Fișierele tale nu se schimbă niciodată. Ambele funcționează pe telefoane și tablete Android.
+## Apeluri video: cum funcționează
+CollabRater nu are apeluri video proprii. Butoanele lui deschid Google Meet, Microsoft Teams sau Zoom. Acolo folosești contul tău, iar acea companie se ocupă de apel după propriii termeni și propriile prețuri.
+1. Deschide meniul și apasă pe Instrumente.
+2. Apasă pe Google Meet, Microsoft Teams sau Zoom. Se deschide pe tablă.
+3. Apasă pe Începe un apel nou sau lipește un link de invitație și apasă pe Intră în apel.
+4. Serviciul se deschide în propria aplicație sau în browserul tău, dacă nu ai aplicația.
+5. Întoarce-te în CollabRater oricând. Conversația ta este unde ai lăsat-o.
+## Conectează Google Meet
+1. Instalează aplicația Google Meet din magazinul tău de aplicații sau folosește browserul.
+2. Autentifică-te acolo cu contul tău Google.
+3. În CollabRater, deschide meniul, apasă pe Instrumente, apoi pe Google Meet, apoi pe Începe un apel nou.
+4. În Google Meet, copiază linkul apelului și trimite-l celorlalți.
+Ca să intri în apelul altcuiva, copiază linkul din invitație. Începe cu meet.google.com. Lipește-l în CollabRater și apasă pe Intră în apel.
+## Conectează Microsoft Teams
+1. Instalează aplicația Microsoft Teams din magazinul tău de aplicații sau folosește browserul.
+2. Autentifică-te acolo cu contul tău Microsoft.
+3. În CollabRater, deschide meniul, apasă pe Instrumente, apoi pe Microsoft Teams, apoi pe Începe un apel nou.
+4. În Teams, începe o întâlnire, apoi copiază-i linkul și trimite-l celorlalți.
+Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține teams.microsoft.com sau teams.live.com. Lipește-l în CollabRater și apasă pe Intră în apel.
+## Conectează Zoom
+1. Instalează aplicația Zoom din magazinul tău de aplicații sau folosește browserul.
+2. Autentifică-te acolo cu contul tău Zoom.
+3. În CollabRater, deschide meniul, apasă pe Instrumente, apoi pe Zoom, apoi pe Începe un apel nou.
+4. În Zoom, copiază linkul de invitație și trimite-l celorlalți.
+Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține zoom.us. Lipește-l în CollabRater și apasă pe Intră în apel.
+## Vorbește cu IA-urile tale
+Funcționează pe telefoane și tablete Android.
+1. Apasă pe microfon și alege Vorbește.
+2. Spune ce vrei. Când te oprești din vorbit, se trimite.
+3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
+Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Cuvintele tale sunt ascultate de serviciul de voce al telefonului tău.
+## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
+Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.
+Ca IA-urile tale să citească un document Google, o foaie de calcul Google sau un fișier de pe GitHub:
+1. Partajează fișierul astfel încât oricine are linkul să-l poată deschide și copiază linkul.
+2. În CollabRater, apasă pe Google Docs sau GitHub, lipește linkul și apasă pe Adaugă la mesajul meu.
+3. Scrie întrebarea și trimite-o.
+IA-urile citesc doar cuvintele din acel fișier. Nu pot căuta în contul tău și nu pot schimba nimic în el.
+## Scrie un e-mail
+1. Deschide meniul, apasă pe Instrumente, apoi pe E-mail.
+2. Completează destinatarul, subiectul și mesajul.
+3. Apasă pe Aplicația mea de e-mail, Gmail sau Outlook. Acolo se deschide un e-mail nou cu textul tău.
+4. Verifică-l și trimite-l de acolo.
+Ca să trimiți prin e-mail o lucrare finalizată, apasă pe săgeata de descărcare de lângă ea, apoi pe Trimite prin e-mail. În editor, este în meniul cu trei puncte. O lucrare lungă se copiază, așa că lipește-o în e-mail. Ca să o trimiți ca fișier Word sau PDF, salvează mai întâi fișierul și atașează-l la e-mail.
+CollabRater nu se autentifică niciodată în e-mailul tău și nu îți vede niciodată căsuța poștală. IA-urile nu pot citi sau trimite e-mailuri.
+
+# Lucrul cu codul
+## Cere cod
+Cere ce ai nevoie și spune limbajul de programare. Codul apare în propria casetă, cu culori și un buton Copiază.
+## Verifică acest cod
+Sub un răspuns cu cod, apasă pe Verifică acest cod. Codul este verificat și primești o listă cu lucrurile la care să te uiți. Testează mereu codul personal înainte să te bazezi pe el.
+
+# Proiecte
+## Ține laolaltă o lucrare
+Deschide Proiecte și apasă pe Proiect nou. Un proiect conține conversațiile, documentele și fișierele unei lucrări. Adaugă un fișier o dată și îl poți folosi în fiecare conversație din acel proiect.
+## Mută sau șterge
+Ca să muți o conversație, apasă pe cele trei puncte de lângă ea, apoi pe Mută într-un proiect. Ștergerea unui proiect îi elimină fișierele, dar conversațiile și documentele lui rămân.
+
+# Abonamente și limite
+## Ce îți oferă abonamentul gratuit
+Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești. Vezi și reclame.
+## Când se termină mesajele sau timpul
+Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai puține și când mai ai o oră sau mai puțin. Când se epuizează unul dintre ele, caseta spune care. Mesajele o iau de la capăt a doua zi, iar timpul o ia de la capăt luni. Cele 20 de mesaje se numără doar pentru IA-urile gratuite limitate. Abonamentul plătit nu are niciuna dintre limite.
+## Cum se socotește timpul activ
+Timpul curge cât conversezi, o singură dată pentru toate. O oră cu treizeci de boți este tot o oră. Se oprește când nu s-a întâmplat nimic timp de 10 minute. Citirea conversațiilor și planurilor vechi este mereu posibilă, chiar și când orele s-au terminat.
+## Ce îți oferă abonamentul plătit
+Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi, nici reclame și are loc pentru opt IA-uri la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
+## Renunță la abonament
+Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
+
+# Confidențialitate și copii de rezervă
+## Unde se păstrează munca ta
+Conversațiile, discuțiile private, boții, documentele și cheile tale rămân pe acest dispozitiv, blocate. Mesajele merg direct de pe dispozitivul tău la companiile de IA ale căror chei le-ai adăugat. Fiecare își urmează propria politică de confidențialitate.
+## Fă o copie de rezervă
+1. Deschide Setări și caută Confidențialitate și date.
+2. Apasă pe Fă o copie de rezervă și alege o parolă de 8 sau mai multe caractere.
+3. Salvează fișierul într-un loc sigur, departe de acest dispozitiv.
+O parolă de copie pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie. Discuțiile private, boții și lucrările finalizate sunt.
+## Copie de rezervă în propriul tău cloud
+O copie care se află doar pe telefon se pierde odată cu telefonul. Deschide Setări, caută Confidențialitate și date și apasă pe Copie de rezervă în cloudul meu. CollabRater blochează mai întâi fișierul cu parola ta. Apoi telefonul întreabă unde să-l pună. Alege Google Drive, OneDrive sau altă aplicație de stocare pe care o ai pe telefon.
+Acea companie se ocupă de stocare, după propriii termeni și propriile prețuri. B² nu păstrează nicio copie și nu poate deschide fișierul. Ca să-l aduci înapoi, apasă pe Restaurează și alege fișierul din același loc.
+## Adu înapoi o copie de rezervă
+Deschide Setări, apasă pe Restaurează, alege fișierul și scrie-i parola. Nimic din ce este deja pe dispozitiv nu se elimină.
+## Șterge-ți conversațiile sau contul
+Ca să ștergi toate conversațiile de pe acest dispozitiv, deschide Setări și apasă pe Șterge toate conversațiile. Ca să-ți ștergi contul, deschide Contul tău și apasă pe Șterge contul meu. Niciuna nu poate fi anulată.
+
+# Siguranță
+## Ce nu este permis
+Nu ai voie să folosești CollabRater ca să ameninți, să plănuiești sau să faci rău cuiva. Mesajele sunt verificate înainte să plece. Dacă unul este oprit, aplicația îți spune de ce. Poveștile sumbre sau violente sunt permise, dar nu și instrucțiuni reale pentru a răni oameni.
+## Dacă tu sau altcineva este în pericol
+Sună la numărul de urgență local. CollabRater nu este un serviciu de urgență și nimeni nu supraveghează fiecare conversație.
+## Raportează un cont
+Dacă ai impresia că un cont aparține cuiva sub 18 ani, deschide Setări și apasă pe Raportează un cont. O persoană analizează fiecare raport.
+## Dacă îți este blocat contul
+Un cont poate fi blocat dacă pare să aparțină cuiva sub 18 ani. Dacă ești adult, apasă pe Deblochează contul meu, confirmă prin e-mail și plătește o singură dată 50 de cenți americani cu cardul. Dacă o persoană a blocat contul, o persoană trebuie să se uite din nou la el.
+
+# Setări
+## Potrivește-l pentru tine
+În Setări găsești limba, aspectul luminos sau întunecat, fontul, mărimea textului, cât de lungi sunt răspunsurile și limba în care răspund IA-urile. Instrucțiunile permanente ajung în fiecare conversație, așa că scrie acolo tot ce altfel ai repeta.
+## Setări avansate
+Creativitatea face răspunsurile mai prudente sau mai surprinzătoare. Cel mai lung răspuns stabilește cât poate scrie un IA o dată. Cei mai mulți le pot lăsa pe ambele așa cum sunt.
+
+# Rezolvă problemele
+## Aplicația este lentă sau se deschide greu
+1. Închide celelalte aplicații pe care nu le folosești.
+2. Repornește dispozitivul.
+3. Verifică spațiul liber. Un dispozitiv aproape plin încetinește.
+4. Instalează cele mai noi actualizări.
+Un card de memorie adaugă loc pentru fișiere, dar nu adaugă memorie de lucru.
+## Un IA nu răspunde
+Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie.
+## Nu ajunge e-mailul cu codul
+Verifică dacă ți-ai scris corect adresa de e-mail, apoi uită-te în folderul de spam. Așteaptă un minut înainte să ceri un cod nou. Funcționează doar codul cel mai nou.
+## Cheia mea nu este acceptată
+Copiază din nou toată cheia, fără spații. Verifică dacă ai bani în contul tău de la acea companie. Dacă tot nu merge, creează o cheie nouă pe pagina lor de chei.
+## Microfonul nu funcționează
+Verifică dacă dispozitivul tău permite scrierea cu vocea. Pe telefon funcționează și microfonul de pe tastatură.
+## Nu se aude nimic
+Mărește volumul media. Dacă dispozitivul nu are voci, adaugă una în setările de transformare a textului în vorbire.
+## Mi-au dispărut conversațiile
+Conversațiile rămân pe dispozitivul pe care le-ai creat, iar conversațiile temporare nu se salvează niciodată. Dacă ai o copie de rezervă, folosește Restaurează din Setări.
+
+# Întrebări și răspunsuri
+## CollabRater este un IA?
+Nu. CollabRater este locul în care lucrează împreună IA-uri de la companii diferite. Acele companii creează și administrează IA-urile.
+## Este gratuit?
+Există un abonament gratuit cu limite și reclame. Abonamentul plătit elimină limita de timp, plafonul zilnic de mesaje și reclamele.
+## Am nevoie de un card de credit ca să încep?
+Nu. Te înscrii cu adresa de e-mail și confirmi că ai 18 ani sau mai mult. Ai nevoie de o modalitate de plată doar dacă alegi abonamentul plătit. Companiile de IA pot cere ele însele un card pentru cheile plătite.
+## De ce să folosesc mai multe IA-uri?
+Fiecare IA se pricepe la altceva, iar unul poate observa ce i-a scăpat altuia. Pot totuși să greșească toate, așa că verifică ce contează.
+## Pentru ce cere bani CollabRater?
+Pentru serviciu: un spațiu comun în care IA-urile tale lucrează împreună. Nu cere bani pentru modelele de IA.
+## Plătesc deja pentru Claude sau Google AI. Le pot folosi aici?
+Da, dacă abonamentul tău include credite. Claude Max, Ultra și Team includ, la fel și Google AI Pro și Ultra. Vezi pașii la Propriile tale chei.
+## Plătesc deja pentru ChatGPT. Îl pot folosi aici?
+Încă nu. OpenAI lasă aplicațiile aprobate să folosească un abonament ChatGPT, dar CollabRater nu este astăzi una dintre ele. Deocamdată ai nevoie de o cheie, iar OpenAI facturează separat folosirea ei. Nu scrie niciodată parola ta ChatGPT în CollabRater.
+## Îmi puteți vedea conversațiile?
+Nu. Conversațiile tale sunt salvate pe dispozitivul tău, nu la noi. Mesajele merg direct la companiile de IA ale căror chei le-ai adăugat. Unul dintre acele IA-uri le verifică mai întâi pentru siguranță.
+## Companiile de IA îmi văd conversațiile?
+Da. Fiecare IA folosit de tine primește conversația, altfel nu ar putea răspunde. Fiecare companie are propria politică de confidențialitate.
+## Funcționează fără internet?
+Îți poți deschide conversațiile și planurile și poți scrie în editor. IA-urile au nevoie de internet.
+## Îl pot folosi pe mai multe dispozitive?
+Da. Un cont și un abonament funcționează pe toate dispozitivele tale. Conversațiile rămân pe dispozitivul pe care le-ai creat, dacă nu le muți cu o copie de rezervă.
+## De ce mi s-au terminat orele?
+Abonamentul gratuit are 10 ore active pe săptămână. O iau de la capăt luni. Abonamentul plătit nu are limită de timp.
+## De ce a spus IA-ul că a atins o limită?
+Acea limită o stabilește compania IA-ului, nu CollabRater. Încearcă mai târziu, alege alt IA sau folosește propria ta cheie.
+## Cine răspunde pentru ce creez?
+Tu. Tu hotărăști ce creezi cu CollabRater și cum folosești, partajezi sau vinzi ce ai creat. Verifică dacă este adevărat și legal și dacă nu aparține altcuiva.
+## Pot greși IA-urile?
+Da. IA-urile pot părea sigure pe ele și totuși să greșească. Folosește Paznicul, deschide sursele și întreabă un specialist despre orice lucru medical, juridic sau legat de bani.
+## Îl pot folosi pentru o poveste cu violență?
+Da, pentru ficțiune. Alege cât de puternică poate fi în Setări, la Violență în povești. Fiecare companie de IA are și propriile reguli.
+## Îl poate folosi copilul meu?
+Nu. CollabRater este pentru adulți de la 18 ani.
+## Ce limbi vorbește?
+Aplicația există în 33 de limbi: toate cele 24 de limbi oficiale ale Uniunii Europene, precum și arabă, bengaleză, chineză simplificată și tradițională, hindi, japoneză, rusă, turcă și ucraineană. Ca să o schimbi, deschide meniul, apasă pe Mai mult, apoi pe Setări, apoi pe Limbă. Pentru răspunsurile IA-urilor poți alege dintre multe altele.
+## Cum renunț la abonament?
+În magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii.
+## Cum scap de reclame?
+Abonamentul plătit nu are reclame.
+## Cum actualizez aplicația?
+Deschide magazinul tău de aplicații, găsește CollabRater și alege Actualizează. Conversațiile tale rămân.
