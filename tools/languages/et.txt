@@ -153,7 +153,7 @@
 153|Peida vandesõnad
 154|Suur
 155|Juhtiv TI
-156|Täna on alles {messages} sõnumit 20-st, sel nädalal {hours} h {minutes} min
+156|Täna on alles {messages} sõnumit 20-st / Sel nädalal {hours} h {minutes} min
 157|Hele
 158|Kuula
 159|ChatGPT, Claude, Gemini ja Perplexity vajavad sinu enda võtit.

@@ -152,7 +152,7 @@
   "languageBlock": "Aħbi l-kliem baxx",
   "large": "Kbir",
   "lead": "IA ewlenija",
-  "leftNow": "Fadal {messages} minn 20 messaġġ illum, u {hours} s {minutes} min din il-ġimgħa",
+  "leftNow": "Fadal {messages} minn 20 messaġġ illum / {hours} s {minutes} min din il-ġimgħa",
   "light": "Ċar",
   "listen": "Isma’",
   "load2": "ChatGPT, Claude, Gemini u Perplexity jeħtieġu ċ-ċavetta tiegħek.",

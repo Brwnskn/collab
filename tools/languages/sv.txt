@@ -153,7 +153,7 @@
 153|Dölj svordomar
 154|Stor
 155|Ledande AI
-156|{messages} av 20 meddelanden kvar i dag, {hours} tim {minutes} min kvar den här veckan
+156|{messages} av 20 meddelanden kvar i dag / {hours} tim {minutes} min kvar den här veckan
 157|Ljust
 158|Lyssna
 159|ChatGPT, Claude, Gemini och Perplexity kräver din egen nyckel.

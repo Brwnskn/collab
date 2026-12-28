@@ -152,7 +152,7 @@
   "languageBlock": "Scheldwoorden verbergen",
   "large": "Groot",
   "lead": "Hoofd-AI",
-  "leftNow": "Nog {messages} van 20 berichten vandaag en {hours} u {minutes} min deze week",
+  "leftNow": "Nog {messages} van 20 berichten vandaag / {hours} u {minutes} min deze week",
   "light": "Licht",
   "listen": "Luisteren",
   "load2": "ChatGPT, Claude, Gemini en Perplexity hebben je eigen sleutel nodig.",

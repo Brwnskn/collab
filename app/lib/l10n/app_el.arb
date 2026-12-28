@@ -152,7 +152,7 @@
   "languageBlock": "Απόκρυψη βρισιών",
   "large": "Μεγάλο",
   "lead": "Κύρια ΤΝ",
-  "leftNow": "Απομένουν {messages} από 20 μηνύματα σήμερα και {hours} ώ. {minutes} λ. αυτή την εβδομάδα",
+  "leftNow": "Απομένουν {messages} από 20 μηνύματα σήμερα / {hours} ώ. {minutes} λ. αυτή την εβδομάδα",
   "light": "Φωτεινό",
   "listen": "Άκου",
   "load2": "ChatGPT, Claude, Gemini και Perplexity χρειάζονται δικό σου κλειδί.",

@@ -153,7 +153,7 @@
 153|Ascunde înjurăturile
 154|Mare
 155|IA principal
-156|Au rămas {messages} din 20 de mesaje astăzi și {hours} h {minutes} min săptămâna aceasta
+156|Au rămas {messages} din 20 de mesaje astăzi / {hours} h {minutes} min săptămâna aceasta
 157|Luminos
 158|Ascultă
 159|ChatGPT, Claude, Gemini și Perplexity au nevoie de propria ta cheie.

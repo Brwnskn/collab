@@ -152,7 +152,7 @@
   "languageBlock": "Slėpti keiksmažodžius",
   "large": "Didelis",
   "lead": "Pagrindinis DI",
-  "leftNow": "Šiandien liko {messages} iš 20 žinučių, šią savaitę {hours} val. {minutes} min.",
+  "leftNow": "Šiandien liko {messages} iš 20 žinučių / Šią savaitę {hours} val. {minutes} min.",
   "light": "Šviesi",
   "listen": "Klausyti",
   "load2": "ChatGPT, Claude, Gemini ir Perplexity reikia tavo paties rakto.",

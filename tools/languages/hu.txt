@@ -153,7 +153,7 @@
 153|Káromkodás elrejtése
 154|Nagy
 155|Vezető MI
-156|Ma még {messages} üzenet a 20-ból, ezen a héten még {hours} óra {minutes} perc
+156|Ma még {messages} üzenet a 20-ból / Ezen a héten még {hours} óra {minutes} perc
 157|Világos
 158|Meghallgatás
 159|A ChatGPT, a Claude, a Gemini és a Perplexity a saját kulcsodat kéri.

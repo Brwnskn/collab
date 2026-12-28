@@ -152,7 +152,7 @@
   "languageBlock": "Скрий ругатните",
   "large": "Голям",
   "lead": "Водещ ИИ",
-  "leftNow": "Днес остават {messages} от 20 съобщения, а тази седмица {hours} ч {minutes} мин",
+  "leftNow": "Днес остават {messages} от 20 съобщения / Тази седмица {hours} ч {minutes} мин",
   "light": "Светло",
   "listen": "Чуй",
   "load2": "ChatGPT, Claude, Gemini и Perplexity изискват твой собствен ключ.",

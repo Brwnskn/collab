@@ -153,7 +153,7 @@
 153|Scheldwoorden verbergen
 154|Groot
 155|Hoofd-AI
-156|Nog {messages} van 20 berichten vandaag en {hours} u {minutes} min deze week
+156|Nog {messages} van 20 berichten vandaag / {hours} u {minutes} min deze week
 157|Licht
 158|Luisteren
 159|ChatGPT, Claude, Gemini en Perplexity hebben je eigen sleutel nodig.

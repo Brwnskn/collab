@@ -152,7 +152,7 @@
   "languageBlock": "Peida vandesõnad",
   "large": "Suur",
   "lead": "Juhtiv TI",
-  "leftNow": "Täna on alles {messages} sõnumit 20-st, sel nädalal {hours} h {minutes} min",
+  "leftNow": "Täna on alles {messages} sõnumit 20-st / Sel nädalal {hours} h {minutes} min",
   "light": "Hele",
   "listen": "Kuula",
   "load2": "ChatGPT, Claude, Gemini ja Perplexity vajavad sinu enda võtit.",

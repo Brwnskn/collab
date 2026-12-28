@@ -153,7 +153,7 @@
 153|Skryť nadávky
 154|Veľké
 155|Hlavná AI
-156|Dnes zostáva {messages} z 20 správ, tento týždeň {hours} h {minutes} min
+156|Dnes zostáva {messages} z 20 správ / Tento týždeň {hours} h {minutes} min
 157|Svetlý
 158|Vypočuť
 159|ChatGPT, Claude, Gemini a Perplexity potrebujú tvoj vlastný kľúč.

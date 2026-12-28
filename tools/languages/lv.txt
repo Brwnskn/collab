@@ -153,7 +153,7 @@
 153|Slēpt lamuvārdus
 154|Liels
 155|Galvenais MI
-156|Šodien atlikušas {messages} no 20 ziņām, šonedēļ {hours} h {minutes} min
+156|Šodien atlikušas {messages} no 20 ziņām / Šonedēļ {hours} h {minutes} min
 157|Gaišs
 158|Klausīties
 159|ChatGPT, Claude, Gemini un Perplexity vajag tavu paša atslēgu.

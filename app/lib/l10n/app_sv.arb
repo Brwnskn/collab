@@ -152,7 +152,7 @@
   "languageBlock": "Dölj svordomar",
   "large": "Stor",
   "lead": "Ledande AI",
-  "leftNow": "{messages} av 20 meddelanden kvar i dag, {hours} tim {minutes} min kvar den här veckan",
+  "leftNow": "{messages} av 20 meddelanden kvar i dag / {hours} tim {minutes} min kvar den här veckan",
   "light": "Ljust",
   "listen": "Lyssna",
   "load2": "ChatGPT, Claude, Gemini och Perplexity kräver din egen nyckel.",

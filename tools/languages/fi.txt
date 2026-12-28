@@ -153,7 +153,7 @@
 153|Piilota kirosanat
 154|Suuri
 155|Johtava tekoäly
-156|Tänään jäljellä {messages}/20 viestiä, tällä viikolla {hours} h {minutes} min
+156|Tänään jäljellä {messages}/20 viestiä / Tällä viikolla {hours} h {minutes} min
 157|Vaalea
 158|Kuuntele
 159|ChatGPT, Claude, Gemini ja Perplexity tarvitsevat oman avaimesi.

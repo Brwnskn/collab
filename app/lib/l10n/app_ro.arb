@@ -152,7 +152,7 @@
   "languageBlock": "Ascunde înjurăturile",
   "large": "Mare",
   "lead": "IA principal",
-  "leftNow": "Au rămas {messages} din 20 de mesaje astăzi și {hours} h {minutes} min săptămâna aceasta",
+  "leftNow": "Au rămas {messages} din 20 de mesaje astăzi / {hours} h {minutes} min săptămâna aceasta",
   "light": "Luminos",
   "listen": "Ascultă",
   "load2": "ChatGPT, Claude, Gemini și Perplexity au nevoie de propria ta cheie.",

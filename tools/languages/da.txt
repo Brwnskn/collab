@@ -153,7 +153,7 @@
 153|Skjul bandeord
 154|Stor
 155|Ledende AI
-156|{messages} af 20 beskeder tilbage i dag, {hours} t {minutes} min tilbage i denne uge
+156|{messages} af 20 beskeder tilbage i dag / {hours} t {minutes} min tilbage i denne uge
 157|Lyst
 158|Lyt
 159|ChatGPT, Claude, Gemini og Perplexity kræver din egen nøgle.

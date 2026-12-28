@@ -153,7 +153,7 @@
 153|Slėpti keiksmažodžius
 154|Didelis
 155|Pagrindinis DI
-156|Šiandien liko {messages} iš 20 žinučių, šią savaitę {hours} val. {minutes} min.
+156|Šiandien liko {messages} iš 20 žinučių / Šią savaitę {hours} val. {minutes} min.
 157|Šviesi
 158|Klausyti
 159|ChatGPT, Claude, Gemini ir Perplexity reikia tavo paties rakto.

@@ -152,7 +152,7 @@
   "languageBlock": "Piilota kirosanat",
   "large": "Suuri",
   "lead": "Johtava tekoäly",
-  "leftNow": "Tänään jäljellä {messages}/20 viestiä, tällä viikolla {hours} h {minutes} min",
+  "leftNow": "Tänään jäljellä {messages}/20 viestiä / Tällä viikolla {hours} h {minutes} min",
   "light": "Vaalea",
   "listen": "Kuuntele",
   "load2": "ChatGPT, Claude, Gemini ja Perplexity tarvitsevat oman avaimesi.",

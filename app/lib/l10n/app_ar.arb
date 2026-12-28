@@ -152,7 +152,7 @@
   "languageBlock": "إخفاء الشتائم",
   "large": "كبير",
   "lead": "المساعد الرئيسي",
-  "leftNow": "بقي {messages} من 20 رسالة اليوم، و{hours} س {minutes} د هذا الأسبوع",
+  "leftNow": "بقي {messages} من 20 رسالة اليوم / {hours} س {minutes} د هذا الأسبوع",
   "light": "فاتح",
   "listen": "استماع",
   "load2": "يحتاج ChatGPT وClaude وGemini وPerplexity إلى مفتاحك الخاص.",

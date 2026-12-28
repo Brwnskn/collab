@@ -153,7 +153,7 @@
 153|Ukryj wulgaryzmy
 154|Duży
 155|Główna AI
-156|Zostało dziś wiadomości: {messages} z 20, a w tym tygodniu {hours} godz. {minutes} min
+156|Zostało dziś wiadomości: {messages} z 20 / W tym tygodniu {hours} godz. {minutes} min
 157|Jasny
 158|Posłuchaj
 159|ChatGPT, Claude, Gemini i Perplexity wymagają twojego klucza.

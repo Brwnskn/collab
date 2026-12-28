@@ -221,7 +221,7 @@
   "languageBlock": "Hide swearing",
   "large": "Large",
   "lead": "Lead AI",
-  "leftNow": "{messages} of 20 messages left today, {hours} h {minutes} min left this week",
+  "leftNow": "{messages} of 20 messages left today / {hours} h {minutes} min left this week",
   "@leftNow": {
     "placeholders": {
       "messages": {

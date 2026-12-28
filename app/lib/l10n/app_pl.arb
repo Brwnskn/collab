@@ -152,7 +152,7 @@
   "languageBlock": "Ukryj wulgaryzmy",
   "large": "Duży",
   "lead": "Główna AI",
-  "leftNow": "Zostało dziś wiadomości: {messages} z 20, a w tym tygodniu {hours} godz. {minutes} min",
+  "leftNow": "Zostało dziś wiadomości: {messages} z 20 / W tym tygodniu {hours} godz. {minutes} min",
   "light": "Jasny",
   "listen": "Posłuchaj",
   "load2": "ChatGPT, Claude, Gemini i Perplexity wymagają twojego klucza.",

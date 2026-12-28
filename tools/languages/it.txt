@@ -153,7 +153,7 @@
 153|Nascondi le parolacce
 154|Grande
 155|IA principale
-156|Restano {messages} messaggi su 20 oggi e {hours} h {minutes} min questa settimana
+156|Restano {messages} messaggi su 20 oggi / {hours} h {minutes} min questa settimana
 157|Chiaro
 158|Ascolta
 159|ChatGPT, Claude, Gemini e Perplexity richiedono la tua chiave.

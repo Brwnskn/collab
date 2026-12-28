@@ -95,7 +95,7 @@ keysTitle|Your keys|Deine Schlüssel
 languageBlock|Hide swearing|Schimpfwörter ausblenden
 large|Large|Groß
 lead|Lead AI|Leitende KI
-leftNow|{messages} of 20 messages left today, {hours} h {minutes} min left this week|Heute noch {messages} von 20 Nachrichten, diese Woche noch {hours} Std. {minutes} Min.
+leftNow|{messages} of 20 messages left today / {hours} h {minutes} min left this week|Heute noch {messages} von 20 Nachrichten / Diese Woche noch {hours} Std. {minutes} Min.
 light|Light|Hell
 listen|Listen|Anhören
 load2|ChatGPT, Claude, Gemini and Perplexity need your own key.|ChatGPT, Claude, Gemini und Perplexity brauchen deinen eigenen Schlüssel.

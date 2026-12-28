@@ -152,7 +152,7 @@
   "languageBlock": "Sakrij psovke",
   "large": "Veliko",
   "lead": "Glavna AI",
-  "leftNow": "Danas je ostalo {messages} od 20 poruka, a ovaj tjedan {hours} h {minutes} min",
+  "leftNow": "Danas je ostalo {messages} od 20 poruka / Ovaj tjedan {hours} h {minutes} min",
   "light": "Svijetlo",
   "listen": "Poslušaj",
   "load2": "ChatGPT, Claude, Gemini i Perplexity trebaju tvoj vlastiti ključ.",

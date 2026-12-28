@@ -1258,7 +1258,7 @@ class _MainScreenState extends State<MainScreen> {
             onChanged: (v) => setState(() => _to = v),
           ),
           // On a small phone this is under the conversation controls.
-          if (MediaQuery.sizeOf(context).height >= 600) Text(_left24(t), style: soft(context)),
+          if (MediaQuery.sizeOf(context).height >= 600) _leftBox(context, t),
           // On a short screen the team job is in the menu, so the chat keeps its room.
           if (_private == null && MediaQuery.sizeOf(context).height >= 700 && !tight)
             ActionChip(
@@ -1284,7 +1284,8 @@ class _MainScreenState extends State<MainScreen> {
   String _left24(T t) {
     if (w.paid) return t.paidShort;
     final m = (w.usage.secondsLeft / 60).ceil();
-    return t.leftNow('${w.usage.messagesLeft}', '${m ~/ 60}', '${m % 60}');
+    // Messages and time each get their own line.
+    return t.leftNow('${w.usage.messagesLeft}', '${m ~/ 60}', '${m % 60}').replaceFirst(' / ', '\n');
   }
 
   // --- The conversation's own controls ---
@@ -1368,8 +1369,16 @@ class _MainScreenState extends State<MainScreen> {
           LinearProgressIndicator(value: w.usage.messagesLeft / Usage.messagesPerDay, semanticsLabel: t.rowMessages),
           LinearProgressIndicator(value: w.usage.secondsLeft / Usage.secondsPerWeek, semanticsLabel: t.rowTime),
         ],
-        Text(_left24(t)),
+        _leftBox(context, t),
       ]);
+
+  /// What is left, in one box: the messages on one line and the time on the next.
+  Widget _leftBox(BuildContext context, T t) => Container(
+        key: const Key('left'),
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+        decoration: BoxDecoration(border: Border.all(color: Theme.of(context).colorScheme.outlineVariant), borderRadius: BorderRadius.circular(8)),
+        child: Text(_left24(t), style: soft(context)),
+      );
 }
 
 /// Shows that work is going on, with short messages that continue from one wait to the next.

@@ -152,7 +152,7 @@
   "languageBlock": "Slēpt lamuvārdus",
   "large": "Liels",
   "lead": "Galvenais MI",
-  "leftNow": "Šodien atlikušas {messages} no 20 ziņām, šonedēļ {hours} h {minutes} min",
+  "leftNow": "Šodien atlikušas {messages} no 20 ziņām / Šonedēļ {hours} h {minutes} min",
   "light": "Gaišs",
   "listen": "Klausīties",
   "load2": "ChatGPT, Claude, Gemini un Perplexity vajag tavu paša atslēgu.",

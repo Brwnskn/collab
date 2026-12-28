@@ -152,7 +152,7 @@
   "languageBlock": "Skjul bandeord",
   "large": "Stor",
   "lead": "Ledende AI",
-  "leftNow": "{messages} af 20 beskeder tilbage i dag, {hours} t {minutes} min tilbage i denne uge",
+  "leftNow": "{messages} af 20 beskeder tilbage i dag / {hours} t {minutes} min tilbage i denne uge",
   "light": "Lyst",
   "listen": "Lyt",
   "load2": "ChatGPT, Claude, Gemini og Perplexity kræver din egen nøgle.",

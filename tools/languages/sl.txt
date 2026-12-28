@@ -153,7 +153,7 @@
 153|Skrij kletvice
 154|Veliko
 155|Glavna UI
-156|Danes je ostalo {messages} od 20 sporočil, ta teden {hours} h {minutes} min
+156|Danes je ostalo {messages} od 20 sporočil / Ta teden {hours} h {minutes} min
 157|Svetlo
 158|Poslušaj
 159|ChatGPT, Claude, Gemini in Perplexity potrebujejo tvoj ključ.

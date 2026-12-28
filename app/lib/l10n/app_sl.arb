@@ -152,7 +152,7 @@
   "languageBlock": "Skrij kletvice",
   "large": "Veliko",
   "lead": "Glavna UI",
-  "leftNow": "Danes je ostalo {messages} od 20 sporočil, ta teden {hours} h {minutes} min",
+  "leftNow": "Danes je ostalo {messages} od 20 sporočil / Ta teden {hours} h {minutes} min",
   "light": "Svetlo",
   "listen": "Poslušaj",
   "load2": "ChatGPT, Claude, Gemini in Perplexity potrebujejo tvoj ključ.",

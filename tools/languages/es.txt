@@ -153,7 +153,7 @@
 153|Ocultar palabrotas
 154|Grande
 155|IA principal
-156|Te quedan {messages} de 20 mensajes hoy y {hours} h {minutes} min esta semana
+156|Te quedan {messages} de 20 mensajes hoy / {hours} h {minutes} min esta semana
 157|Claro
 158|Escuchar
 159|ChatGPT, Claude, Gemini y Perplexity necesitan tu propia clave.

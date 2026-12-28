@@ -152,7 +152,7 @@
   "languageBlock": "Skrýt nadávky",
   "large": "Velké",
   "lead": "Hlavní AI",
-  "leftNow": "Dnes zbývá {messages} z 20 zpráv, tento týden {hours} h {minutes} min",
+  "leftNow": "Dnes zbývá {messages} z 20 zpráv / Tento týden {hours} h {minutes} min",
   "light": "Světlý",
   "listen": "Poslechnout",
   "load2": "ChatGPT, Claude, Gemini a Perplexity potřebují tvůj vlastní klíč.",

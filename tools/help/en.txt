@@ -258,7 +258,7 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 
 # Plans and limits
 ## What the free plan gives you
-You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The time you have left always shows under the message box. You also see ads.
+You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them. You also see ads.
 ## How active time is counted
 Time counts while you chat. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you

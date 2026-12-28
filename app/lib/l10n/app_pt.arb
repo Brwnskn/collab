@@ -152,7 +152,7 @@
   "languageBlock": "Esconder palavrões",
   "large": "Grande",
   "lead": "IA principal",
-  "leftNow": "Restam {messages} de 20 mensagens hoje e {hours} h {minutes} min esta semana",
+  "leftNow": "Restam {messages} de 20 mensagens hoje / {hours} h {minutes} min esta semana",
   "light": "Claro",
   "listen": "Ouvir",
   "load2": "ChatGPT, Claude, Gemini e Perplexity precisam da tua própria chave.",

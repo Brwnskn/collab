@@ -152,7 +152,7 @@
   "languageBlock": "Nascondi le parolacce",
   "large": "Grande",
   "lead": "IA principale",
-  "leftNow": "Restano {messages} messaggi su 20 oggi e {hours} h {minutes} min questa settimana",
+  "leftNow": "Restano {messages} messaggi su 20 oggi / {hours} h {minutes} min questa settimana",
   "light": "Chiaro",
   "listen": "Ascolta",
   "load2": "ChatGPT, Claude, Gemini e Perplexity richiedono la tua chiave.",

@@ -152,7 +152,7 @@
   "languageBlock": "Folaigh eascainí",
   "large": "Mór",
   "lead": "Príomh-IS",
-  "leftNow": "{messages} as 20 teachtaireacht fágtha inniu, {hours} u {minutes} nóim fágtha an tseachtain seo",
+  "leftNow": "{messages} as 20 teachtaireacht fágtha inniu / {hours} u {minutes} nóim fágtha an tseachtain seo",
   "light": "Geal",
   "listen": "Éist",
   "load2": "Teastaíonn d’eochair féin ó ChatGPT, Claude, Gemini agus Perplexity.",

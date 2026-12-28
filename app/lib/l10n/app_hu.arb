@@ -152,7 +152,7 @@
   "languageBlock": "Káromkodás elrejtése",
   "large": "Nagy",
   "lead": "Vezető MI",
-  "leftNow": "Ma még {messages} üzenet a 20-ból, ezen a héten még {hours} óra {minutes} perc",
+  "leftNow": "Ma még {messages} üzenet a 20-ból / Ezen a héten még {hours} óra {minutes} perc",
   "light": "Világos",
   "listen": "Meghallgatás",
   "load2": "A ChatGPT, a Claude, a Gemini és a Perplexity a saját kulcsodat kéri.",

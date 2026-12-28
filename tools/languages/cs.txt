@@ -153,7 +153,7 @@
 153|Skrýt nadávky
 154|Velké
 155|Hlavní AI
-156|Dnes zbývá {messages} z 20 zpráv, tento týden {hours} h {minutes} min
+156|Dnes zbývá {messages} z 20 zpráv / Tento týden {hours} h {minutes} min
 157|Světlý
 158|Poslechnout
 159|ChatGPT, Claude, Gemini a Perplexity potřebují tvůj vlastní klíč.
