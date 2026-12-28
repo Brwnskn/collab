@@ -120,7 +120,7 @@ class BotList extends StatelessWidget {
     return Material(
       type: MaterialType.transparency,
       child: ExpansionTile(
-        key: Key('bots-$manager'),
+        key: PageStorageKey('bots-$manager'),
         dense: true,
         tilePadding: const EdgeInsets.symmetric(horizontal: 8),
         childrenPadding: EdgeInsets.zero,
