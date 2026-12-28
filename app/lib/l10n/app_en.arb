@@ -965,6 +965,5 @@
   "talk": "Talk",
   "talkEnd": "End the talk",
   "screenFont": "Font",
-  "fontClear": "Clear and easy to read",
-  "noPhotos": "Photos you add to a chat are kept here."
+  "fontClear": "Clear and easy to read"
 }

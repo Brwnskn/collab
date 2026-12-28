@@ -239,7 +239,7 @@ Close: it closes right away.
 If you do nothing, it closes. Your work is always kept, and nothing stops working.
 Touching, scrolling or writing starts the 30 seconds again. A window you opened yourself never closes by itself. To change the time, open Settings and find Window management. You can choose from 10 seconds to 30 minutes.
 ## Sources
-Sources are the files and photos you added and what you told the AIs to remember. Photos have their own folder. Tap it to see them all, and tap a photo to use it again or save it. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
+Sources are the files you added and what you told the AIs to remember. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
 ## Attachments
 Attachments are tools you put on the board when you need them. Open the menu and tap Attachments. Tap one to bring it onto the board, and tap its X to take it off.
 The list has the writing editor, the mixer, the audio editor, the video editor, and the buttons for video calls with Google Meet, Microsoft Teams and Zoom.
