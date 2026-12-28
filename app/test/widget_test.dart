@@ -1757,7 +1757,8 @@ void main() {
       expect(await w.send('A red bike', way: 'picture'), isTrue);
       expect(asked, ['gpt-image-2.6-flare']);
       final made = c.messages.last.files.single;
-      expect((made.made, made.name, made.bytes), (true, 'A red bike.png', [1, 2, 3]));
+      expect((made.made, made.name), (true, 'A red bike.png'));
+      expect(made.bytes, [1, 2, 3]);
       expect(Attachment.fromJson(jsonDecode(jsonEncode(made.toJson()))).made, isTrue);
       refuse = true;
       await w.send('A blue bike', way: 'picture');
