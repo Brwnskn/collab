@@ -273,7 +273,7 @@ void main() {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull, reason: language);
-          expect(find.text('Getting started'), findsOneWidget);
+          expect(find.text((helpWords[language] ?? helpWords['en']!).first.title), findsOneWidget);
         }
         world.session.setLanguage('en');
         await tester.pumpAndSettle();
