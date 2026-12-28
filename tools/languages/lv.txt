@@ -338,12 +338,43 @@
 338|Palīdzība pagaidām ir tikai angļu valodā.
 339|Padoms: {words}
 340|MI
-1001|Tavs CollabRater kods
-1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
-1003|Pieteikšanās CollabRater
-1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
-1005|Tavs CollabRater konts ir gatavs
-1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.
+341|Izmēģinājuma kopija. Tavu MI atbildes ir īstas. E-pasti netiek sūtīti, un CollabRater nepieņem maksājumus.
+342|{n}. solis no {all}
+343|Vispirms tev vajag MI atslēgu
+344|CollabRater bez atslēgas nedarbojas. Katrs MI šeit strādā ar tavu paša atslēgu, ko tu saņem no uzņēmuma, kas to uztur.
+345|Atslēga ir gara parole, kas savieno CollabRater ar MI. Tu to vienreiz izveido uzņēmuma tīmekļa vietnē, nokopē un ielīmē šeit. Daži uzņēmumi to dod bez maksas. Citi prasa maksu par to, ko izmanto.
+346|Tavas atslēgas pieder tev. CollabRater neizsniedz atslēgas un neatbild par tām, to lietošanu vai cenu. Ievēro tā uzņēmuma noteikumus, kas tev deva atslēgu, un nekad nedalies ar to.
+347|Pielāgo sev
+348|Kur tu dzīvo?
+349|No tā atkarīgs, kuras bezmaksas atslēgas vari izmantot.
+350|Amerikas Savienotās Valstis
+351|Eiropa, arī Apvienotā Karaliste un Šveice
+352|Dienvidaustrumāzija
+353|Citur
+354|Iegūsti atslēgas
+355|Tev vajag vismaz vienu. Ar divām vai trim tavi MI var strādāt kopā. Pieskaries Iegūt atslēgu un izpildi soļus.
+356|MI ar bezmaksas atslēgu
+357|MI, kuru uzņēmums prasa maksu
+358|Savienots
+359|Iegūt atslēgu
+360|Bez maksas, bez kartes. Google var izmantot tevis rakstīto savu produktu uzlabošanai, un cilvēki tur to var lasīt. Neraksti neko privātu.
+361|Bez maksas, bez kartes. Šo MI izveidoja OpenAI. To uztur uzņēmums Groq, kas tev dod atslēgu.
+362|Bez maksas, bez kartes, bet Mistral prasa tavu tālruņa numuru. Tas var izmantot tevis rakstīto savu MI uzlabošanai, ja vien tu to neizslēdz savā Mistral kontā.
+363|Bez maksas, ar Google pieteikšanos. Labi prot Dienvidaustrumāzijas valodas.
+364|{company} prasa maksu par to, ko izmanto. Abonements neietver atslēgu.
+365|1. Pieskaries pogai zemāk. Atveras {company} atslēgu lapa.\n2. Piesakies tur vai izveido bezmaksas kontu.\n3. Izveido jaunu API atslēgu. Ja prasa nosaukumu, raksti CollabRater.\n4. Uzreiz nokopē atslēgu, jo, iespējams, to redzēsi tikai vienreiz.\n5. Atgriezies šeit, ielīmē to un pieskaries Izmēģināt un saglabāt.
+366|1. Pieskaries pogai zemāk. Atveras {company} atslēgu lapa.\n2. Piesakies tur vai izveido kontu.\n3. Sadaļā Billing pievieno karti vai naudu. Bez tā MI neatbild.\n4. Izveido jaunu API atslēgu. Ja prasa nosaukumu, raksti CollabRater.\n5. Uzreiz nokopē atslēgu, jo, iespējams, to redzēsi tikai vienreiz.\n6. Atgriezies šeit, ielīmē to un pieskaries Izmēģināt un saglabāt.
+367|Lai turpinātu, pievieno vismaz vienu MI.
+368|Izveido savu komandu
+369|Galvenais MI atbild grupas vārdā. Ja vēlies, dod katram uzdevumu.
+370|Izmēģini
+371|Nosūti īstu jautājumu un skaties, kā tavi MI atbild.
+372|Kādi ir trīs lēti veidi, kā iegūt pirmos klientus?
+373|Tas darbojas. Viss ir gatavs.
+374|Vēl neviens MI nav atbildējis. Izlasi ziņojumu augstāk, dodies atpakaļ un pārbaudi atslēgu vai mēģini vēlreiz pēc minūtes.
+375|Sākt lietot CollabRater
+376|Tavi MI pagaidām ir sasnieguši sava uzņēmuma limitu. Uzgaidi minūti un mēģini vēlreiz vai pievieno atslēgu citam MI.
+377|Tava atslēga nedarbojās, tāpēc nekas netika nosūtīts. Pārbaudi to sadaļā Atslēgas.
 378|Katru nedēļu tev ir 10 bezmaksas stundas. Izmanto tās uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tās beidzas, čats apstājas līdz pirmdienai, ja vien tev nav maksas plāna.
 379|Krāsa
 380|Vairāk
@@ -358,3 +389,186 @@
 389|Tie ir modeļi, ar kuriem strādā izstrādātāji, nevis gatavi tērzēšanas roboti.
 390|Vēl nav pieejams CollabRater
 391|Vietas ir vairāk, ja tālruni turat stāvus.
+392|Pievienot
+393|Norādījumi
+394|Privāti
+395|Aizvērt privāto sarunu
+396|Pastāsti šim MI, kāds ir tā uzdevums šajā čatā. Ja tam ir boti, tas to ievēro arī, pārbaudot viņu darbu.
+397|Boti
+398|Botu vēl nav. Pieskaries Pievienot, lai izveidotu pirmo.
+399|Pievienot botu
+400|Vārds
+401|Tā uzdevums
+402|Kurš MI to darbina
+403|Cik šādu
+404|Lētākais modelis
+405|Darbs, ko bots ir pabeidzis, paliek savā vietā.
+406|Boti darbojas ar tavām paša atslēgām. Tu izvēlies MI uzņēmumus un maksā tiem tieši pēc viņu cenām un noteikumiem. CollabRater nepārdod MI, nenosaka šīs cenas un neseko šīm izmaksām, un tās nemaksā. Vairāk botu nozīmē lielāku patēriņu. Pirms palaid komandu, katrā MI uzņēmumā iestati tēriņu limitu.
+407|Tava {ai} atslēga darbojas. Vari pievienot botus, un uzņēmums prasa maksu par viņu darbu.
+408|Tava bezmaksas {ai} atslēga darbojas. Vari pievienot botus. Viņi dala bezmaksas limitu, tāpēc var nākties gaidīt.
+409|Tavs dators atbild. Vari pievienot botus. Viņi strādā pēc kārtas, tāpēc ir lēnāki.
+410|{ai} nav strādājošas atslēgas, tāpēc tam nevar būt botu. Vispirms pievieno strādājošu atslēgu.
+411|Iestatīt tēriņu limitu: {company}
+412|Darbojas ar tavu atslēgu: {company}
+413|Darbojas ar tavu bezmaksas {ai} atslēgu
+414|Darbojas tavā datorā
+415|Dot uzdevumu
+416|gaida
+417|strādā
+418|gatavs
+419|apturēts
+420|neizdevās
+421|vēl nav uzdevuma
+422|Komandas uzdevums
+423|Komandas uzdevumi
+424|Ko veidosim?
+425|Ko vēlies panākt?
+426|Lūk, kā tiek sadalīts darbs. Nekas nesākas, kamēr nepasaki jā.
+427|Komandas uzdevums ir atcelts. Jau uzrakstītais paliek.
+428|Komanda apstājās. Vari turpināt vai atcelt.
+429|Koordinators sadala darbu
+430|Komanda strādā
+431|Vadītāji saliek darbu kopā
+432|Darbā tiek meklēta nepatiesa informācija
+433|Vari turpināt runāt. Kvadrātveida poga aptur visu komandu.
+434|Palaist komandu
+435|Turpināt darbu
+436|Gatavs, kad
+437|Koordinators, kas izdala komandas uzdevumus
+438|Tam pietiek ar bezmaksas MI. Automātiski izvēlas tādu, ja tev ir tā atslēga.
+439|Cik reižu vadītājs drīkst sūtīt darbu atpakaļ
+440|Filtrs
+441|Nekas nepatiess netika atrasts. Kļūdas joprojām var būt, tāpēc pārbaudi svarīgo.
+442|Pie šī varēja strādāt tikai viens MI, tāpēc neviens cits MI nav meklējis nepatiesu informāciju.
+443|“{title}” ir gatavs. To atradīsi sadaļā Pabeigtie darbi.
+444|Atvērt
+445|Pabeigtie darbi
+446|Vēl nekas nav gatavs. Šeit parādās tas, ko pabeidz komanda, un atbildes, ko atver redaktorā.
+447|Lejupielādēt
+448|Saglabāt kā tekstu
+449|Avoti
+450|Failu vēl nav. Pievieno tos ar plusa pogu.
+451|Ko MI atceras
+452|Pievienot manai ziņai
+453|Saglabāt kopiju
+454|Šis logs drīz aizvērsies. Tavs darbs ir saglabāts.
+455|Paturēt atvērtu
+456|Logu pārvaldība
+457|Aizvērt logus, kas atveras paši, pēc
+458|Vispirms tev pajautās. Logs, ko atver tu, paliek atvērts, līdz tu to aizver.
+459|{n} sekundes
+460|{n} minūtes
+461|Aizstāt
+462|Jaunais MI pārņem vietu, uzdevumu un vadību. Viss, ko rakstīja vecais, paliek.
+463|Neviens cits MI nav gatavs. Vispirms pievieno atslēgu kādam no tiem.
+464|{ai} saņēma sarunas jaunāko daļu, nevis visu.
+465|Privāti ar {ai}
+466|Šeit esat tikai tu un {ai}. Citi MI to nekad neredz, ja vien tu nekopīgo ziņu.
+467|Kopīgot ar galdu
+468|Vai parādīt šo ziņu visiem MI pie galda?
+469|Kopīgots ar galdu
+470|Rīki
+474|Mikseris
+475|Skaņas redaktors
+476|Video redaktors
+477|Šajā versijā rīks darbojas Android tālruņos un planšetdatoros.
+478|Katrā kanālā atver skaņu, iestati skaļumu un sākumu un tad saglabā visu kā vienu skaņu.
+479|Kanāli
+480|Tukšs
+481|Atvērt skaņu
+482|Skaļums
+483|Pa kreisi vai pa labi
+484|Sākas no
+485|Izslēgt skaņu
+486|Atskaņot
+487|Saglabāt kā WAV
+488|Apgriez sākumu un beigas, padari skaļāku vai klusāku un pievieno pakāpenisku ieskaņu vai izskaņu. Tavs fails nemainās.
+489|Sākums
+490|Beigas
+491|Pakāpeniska ieskaņa
+492|Pakāpeniska izskaņa
+493|Apgriez video sākumu un beigas un paturi vai noņem skaņu. Tavs fails nemainās.
+494|Atvērt video
+495|Rādīt pirmo un pēdējo attēlu
+496|Paturēt skaņu
+497|Saglabāt kā MP4
+498|Tas neizdevās. Fails var būt bojāts vai tāda veida, ko šī ierīce nepazīst.
+499|Kamera, fotoattēli un faili
+500|Kamera
+501|Fotoattēli
+502|Atbildes tiek lasītas balsī
+503|Atbildes netiek lasītas balsī
+504|Lietošanas noteikumi
+505|Privātuma paziņojums
+506|Pirms sāc
+507|Izlasi abus. Tie ir šīs izmēģinājuma kopijas melnraksti.
+508|Esmu saņēmis(-usi) lietošanas noteikumus un privātuma paziņojumu un piekrītu noteikumiem.
+509|Piekrītu un turpinu
+510|Noraidīt
+511|Versija {version} pieņemta {date}.
+512|Mēs nopelnām, ja tu pērc
+513|Rezerves kopija manā mākonī
+514|CollabRater vispirms aizslēdz failu ar tavu paroli. Tad tālrunis jautā, kur to saglabāt, un tu vari izvēlēties Google Drive, OneDrive vai citu krātuves lietotni. Ir spēkā tā uzņēmuma noteikumi un cenas.
+515|Šī adrese nedarbojās. Izmanto datora adresi savā tīklā, piemēram, 192.168.1.20.
+516|Bezmaksas MI tavā datorā. Instalē tur Ollama, lejupielādē MI un ļauj Ollama atbildēt tavā tīklā. Datoram vajag apmēram 16 GB atmiņas, un abām ierīcēm jābūt vienā Wi-Fi tīklā.
+517|1. Instalē datorā Ollama.\n2. Lejupielādē tajā MI, piemēram, gpt-oss:20b.\n3. Ollama iestatījumos atļauj piekļuvi no sava tīkla.\n4. Zemāk ieraksti datora adresi, piemēram, 192.168.1.20.
+518|Tava datora adrese
+519|MI pie galda
+520|Koordinators
+521|Man ir 18 vai vairāk gadu
+526|Tev beidzas ziņas.
+527|Šodien ziņu vairs nav. Rīt tās sāksies no jauna.
+528|Tev beidzas laiks.
+529|Šonedēļ laika vairs nav. Tas sāksies no jauna pirmdien.
+530|Zvans notiek {service} ar tavu paša kontu. CollabRater nepārraida zvanu un to neredz.
+531|Sākt jaunu zvanu
+532|Ielīmēt uzaicinājuma saiti
+533|Pievienoties zvanam
+534|Šī nav {service} saite. Nokopē visu saiti no uzaicinājuma.
+535|Videoklips
+536|Šis video ir lielāks par 14 MB. Izvēlies īsāku vai vispirms apgriez to video redaktorā.
+537|Juridiskā informācija
+538|CollabRater uztur B².
+540|Šeit tu sāc e-pastu savā kontā. Tur tu to pārbaudi un nosūti. CollabRater nekad neredz tavu pastkasti.
+541|Kam
+542|Temats
+543|Ziņa
+544|Pabeigt e-pastu šeit:
+545|Mana e-pasta lietotne
+546|Sūtīt pa e-pastu
+547|Teksts ir pārāk garš, lai to aizpildītu automātiski, tāpēc tas ir nokopēts. Ielīmē to e-pastā.
+548|Neatvērās neviena e-pasta lietotne. Izmēģini Gmail vai Outlook.
+549|Savienojumi
+550|Atver {service} tavā kontā. CollabRater tur nekad nepiesakās.
+551|Atvērt {service}
+552|Ielīmēt kopīgota faila saiti
+553|Tas darbojas, ja failu var atvērt ikviens, kam ir saite. Faila teksts nonāk pie taviem MI ar nākamo ziņu.
+554|Pievienot manai ziņai
+555|Šo saiti nevarēja nolasīt. Izmanto {service} faila saiti, ko var atvērt ikviens, kam tā ir.
+556|Lai dotu failu saviem MI, pieskaries plusam blakus ziņas laukam un tad Faili. Lielākajā daļā tālruņu tur ir arī tava mākoņkrātuve. Datorā vispirms lejupielādē failu.
+557|Piespraust augšā
+558|Atspraust
+559|Uz jaunāko ziņu
+560|Mainīt un jautāt vēlreiz
+561|Runāt
+562|Beigt sarunu
+563|Fonts
+564|Skaidrs un viegli lasāms
+565|Izveidot attēlu
+566|Padziļināta izpēte
+567|Domāt ilgāk
+568|Mācīties soli pa solim
+569|Rakstīšanas stils
+570|Oficiāls
+571|Draudzīgs
+572|Vienkārši vārdi
+573|Pierakstīt, ko saku
+574|Saglabāts: {place}
+575|Lai izveidotu attēlu, tev vajag savu ChatGPT vai Gemini atslēgu. Uzņēmums prasa maksu par katru attēlu.
+576|{ai} uzņēmums vēlas pārbaudīt tavu kontu, pirms tas veido attēlus. To var izdarīt tā tīmekļa vietnē, kur ieguvi atslēgu.
+1001|Tavs CollabRater kods
+1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
+1003|Pieteikšanās CollabRater
+1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
+1005|Tavs CollabRater konts ir gatavs
+1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.

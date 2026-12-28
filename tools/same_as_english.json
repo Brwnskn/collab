@@ -126,5 +126,22 @@
  "bg": [],
  "fi": [
   "videoFile"
+ ],
+ "et": [
+  "filter",
+  "videoFile"
+ ],
+ "hu": [],
+ "lv": [],
+ "lt": [],
+ "mt": [
+  "email",
+  "chat",
+  "settings",
+  "ais",
+  "bots"
+ ],
+ "ga": [
+  "stop"
  ]
 }

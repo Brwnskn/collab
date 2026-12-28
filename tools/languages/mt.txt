@@ -338,12 +338,43 @@
 338|Għalissa l-għajnuna hija bl-Ingliż biss.
 339|Parir: {words}
 340|AIs
-1001|Il-kodiċi CollabRater tiegħek
-1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
-1003|Dħul f’CollabRater
-1004|Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.
-1005|Il-kont CollabRater tiegħek lest
-1006|Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email.
+341|Kopja għall-prova. Ir-risposti tal-AIs tiegħek huma veri. Ma jintbagħtu l-ebda emails, u CollabRater ma jieħu l-ebda ħlas.
+342|Pass {n} minn {all}
+343|L-ewwel għandek bżonn ċavetta tal-IA
+344|CollabRater ma jaħdimx mingħajr ċavetta. Kull IA hawn taħdem biċ-ċavetta tiegħek stess, li tieħu mingħand il-kumpanija li tmexxiha.
+345|Ċavetta hija password twila li tgħaqqad CollabRater ma’ IA. Toħloqha darba fuq is-sit tal-kumpanija, tikkopjaha u twaħħalha hawn. Xi kumpaniji jagħtuha b’xejn. Oħrajn jitolbu ħlas għal dak li tuża.
+346|Iċ-ċwievet tiegħek huma tiegħek. CollabRater ma joħroġx ċwievet u mhux responsabbli għalihom, għall-użu tagħhom jew għal kemm jiswew. Segwi r-regoli tal-kumpanija li tatek iċ-ċavetta, u qatt taqsamha ma’ ħadd.
+347|Agħmlu tiegħek
+348|Fejn tgħix?
+349|Dan jiddeċiedi liema ċwievet b’xejn tista’ tuża.
+350|L-Istati Uniti
+351|L-Ewropa, inklużi r-Renju Unit u l-Iżvizzera
+352|Ix-Xlokk tal-Asja
+353|Post ieħor
+354|Ġib iċ-ċwievet tiegħek
+355|Għandek bżonn mill-inqas waħda. B’tnejn jew tlieta, l-AIs tiegħek jistgħu jaħdmu flimkien. Agħfas Ġib ċavetta u segwi l-passi.
+356|AIs b’ċavetta b’xejn
+357|AIs li l-kumpanija tagħhom titlob ħlas
+358|Imqabbda
+359|Ġib ċavetta
+360|B’xejn, mingħajr karta. Google jista’ juża dak li tikteb biex itejjeb il-prodotti tiegħu, u n-nies hemmhekk jistgħu jaqrawh. Tikteb xejn privat.
+361|B’xejn, mingħajr karta. Din l-IA għamilha OpenAI. Tmexxiha kumpanija jisimha Groq, u hi tagħtik iċ-ċavetta.
+362|B’xejn, mingħajr karta, iżda Mistral jitlob in-numru tat-telefown tiegħek. Jista’ juża dak li tikteb biex itejjeb l-AIs tiegħu, sakemm ma titfix dan fil-kont Mistral tiegħek.
+363|B’xejn, b’dħul permezz ta’ Google. Tajba fil-lingwi tax-Xlokk tal-Asja.
+364|{company} titlob ħlas għal dak li tuża. Abbonament ma jinkludix ċavetta.
+365|1. Agħfas il-buttuna ta’ hawn taħt. Tinfetaħ il-paġna taċ-ċwievet ta’ {company}.\n2. Idħol hemm jew oħloq kont b’xejn.\n3. Oħloq ċavetta API ġdida. Jekk titlob isem, ikteb CollabRater.\n4. Ikkopja ċ-ċavetta minnufih, għax tista’ taraha darba biss.\n5. Erġa’ lura hawn, waħħalha u agħfas Ipprova u żomm.
+366|1. Agħfas il-buttuna ta’ hawn taħt. Tinfetaħ il-paġna taċ-ċwievet ta’ {company}.\n2. Idħol hemm jew oħloq kont.\n3. Żid karta jew flus taħt Billing. Mingħajr dan l-IA ma tirrispondix.\n4. Oħloq ċavetta API ġdida. Jekk titlob isem, ikteb CollabRater.\n5. Ikkopja ċ-ċavetta minnufih, għax tista’ taraha darba biss.\n6. Erġa’ lura hawn, waħħalha u agħfas Ipprova u żomm.
+367|Biex tkompli, qabbad mill-inqas IA waħda.
+368|Ibni t-tim tiegħek
+369|L-IA ewlenija tirrispondi għall-grupp. Jekk trid, agħti xogħol lil kull waħda.
+370|Ipprovah
+371|Ibgħat mistoqsija vera u ara l-AIs tiegħek jirrispondu.
+372|X’inhuma tliet modi rħas biex inġib l-ewwel klijenti tiegħi?
+373|Jaħdem. Kollox lest.
+374|Għadha ma rrispondiet l-ebda IA. Aqra l-messaġġ ta’ hawn fuq, mur lura u ċċekkja ċ-ċavetta, jew erġa’ pprova wara minuta.
+375|Ibda uża CollabRater
+376|L-AIs tiegħek laħqu l-limitu tal-kumpanija tagħhom għalissa. Stenna minuta u erġa’ pprova, jew żid ċavetta għal IA oħra.
+377|Iċ-ċavetta tiegħek ma ħadmitx, għalhekk ma ntbagħat xejn. Iċċekkjaha taħt Ċwievet.
 378|Għandek 10 sigħat b’xejn kull ġimgħa. Użahom kollha f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċaw, iċ-chat tieqaf sat-Tnejn, sakemm ma jkollokx il-pjan bi ħlas.
 379|Kulur
 380|Aktar
@@ -358,3 +389,186 @@
 389|Dawn huma mudelli li jaħdmu bihom l-iżviluppaturi, mhux chatbots lesti.
 390|Għadu mhux f’CollabRater
 391|Hemm iktar spazju jekk iżżomm it-telefown wieqaf.
+392|Żid
+393|Istruzzjonijiet
+394|Privat
+395|Agħlaq il-privat
+396|Għid lil din l-IA x’inhu xogħolha f’din iċ-chat. Jekk għandha bots, issegwi dan ukoll meta tiċċekkja xogħolhom.
+397|Bots
+398|Għad m’hemmx bots. Agħfas Żid biex toħloq wieħed.
+399|Żid bot
+400|Isem
+401|Xogħlu
+402|Liema IA tmexxih
+403|Kemm bħalu
+404|Il-mudell l-irħas
+405|Ix-xogħol li bot ikun lesta jibqa’ fejn hu.
+406|Il-bots jaħdmu biċ-ċwievet tiegħek stess. Int tagħżel il-kumpaniji tal-IA u tħallashom direttament, skont il-prezzijiet u r-regoli tagħhom. CollabRater ma jbigħx IA, ma jiffissax dawk il-prezzijiet, u la jsegwi u lanqas iħallas dawk l-ispejjeż. Aktar bots ifissru aktar użu. Qabel tibda tim, issettja limitu ta’ nfiq ma’ kull kumpanija tal-IA.
+407|Iċ-ċavetta {ai} tiegħek taħdem. Tista’ żżid bots, u l-kumpanija titlob ħlas għal dak li jagħmlu.
+408|Iċ-ċavetta {ai} b’xejn tiegħek taħdem. Tista’ żżid bots. Jaqsmu l-limitu b’xejn, għalhekk jaf ikollhom jistennew.
+409|Il-kompjuter tiegħek qed jirrispondi. Tista’ żżid bots. Jaħdmu wieħed wara l-ieħor, għalhekk ikunu aktar bil-mod.
+410|{ai} m’għandhiex ċavetta li taħdem, għalhekk ma jistax ikollha bots. L-ewwel żid ċavetta li taħdem.
+411|Issettja limitu ta’ nfiq ma’ {company}
+412|Taħdem biċ-ċavetta tiegħek ta’ {company}
+413|Taħdem biċ-ċavetta {ai} b’xejn tiegħek
+414|Taħdem fuq il-kompjuter tiegħek
+415|Agħti xogħol
+416|qed jistenna
+417|qed jaħdem
+418|lest
+419|imwaqqaf
+420|ma rnexxiex
+421|għadu bla xogħol
+422|Xogħol għat-tim
+423|Xogħlijiet tat-tim
+424|X’se noħolqu?
+425|X’trid tikseb?
+426|Hekk jinqasam ix-xogħol. Xejn ma jibda qabel ma tgħid iva.
+427|Ix-xogħol tat-tim ġie kkanċellat. Dak li diġà nkiteb jibqa’.
+428|It-tim waqaf. Tista’ tkompli jew tikkanċella.
+429|Il-koordinatur qed jaqsam ix-xogħol
+430|It-tim qed jaħdem
+431|Il-maniġers qed jgħaqqdu x-xogħol
+432|Ix-xogħol qed jiġi ċċekkjat għal informazzjoni falza
+433|Tista’ tkompli titkellem. Il-buttuna kwadra twaqqaf it-tim kollu.
+434|Ibda t-tim
+435|Kompli x-xogħol
+436|Lest meta
+437|Koordinatur, li jqassam ix-xogħlijiet tat-tim
+438|IA b’xejn hija biżżejjed għal dan. Awtomatiku jagħżel waħda jekk għandek ċavetta għaliha.
+439|Kemm-il darba maniġer jista’ jibgħat xogħol lura
+440|Filtru
+441|Ma nstab xejn falz. Xorta jista’ jkun hemm żbalji, għalhekk iċċekkja dak li hu importanti.
+442|IA waħda biss setgħet taħdem fuq dan, għalhekk l-ebda IA oħra ma fittxet informazzjoni falza.
+443|“{title}” huwa lest. Issibu taħt Xogħol lest.
+444|Iftaħ
+445|Xogħol lest
+446|Għad m’hemm xejn lest. Hawn jidher dak li jlesti tim, u r-risposti li tiftaħ fl-editur.
+447|Niżżel
+448|Żomm bħala test
+449|Sorsi
+450|Għad m’hemmx fajls. Żid wieħed bil-buttuna plus.
+451|X’jiftakru l-AIs
+452|Żid mal-messaġġ tiegħi
+453|Żomm kopja
+454|Din it-tieqa tingħalaq dalwaqt. Ix-xogħol tiegħek jinżamm.
+455|Żomm miftuħ
+456|Ġestjoni tat-twieqi
+457|Agħlaq it-twieqi li jinfetħu waħedhom wara
+458|L-ewwel tiġi mistoqsi. Tieqa li tiftaħ int tibqa’ miftuħa sakemm tagħlaqha.
+459|{n} sekondi
+460|{n} minuti
+461|Ibdel
+462|L-IA l-ġdida tieħu l-post, ix-xogħol u t-tmexxija. Dak kollu li kitbet il-qadima jibqa’.
+463|L-ebda IA oħra mhi lesta. L-ewwel żid ċavetta għal waħda minnhom.
+464|{ai} ħadet l-aktar parti riċenti ta’ din il-konversazzjoni, mhux kollha.
+465|Privat ma’ {ai}
+466|Hawn hemm biss int u {ai}. L-AIs l-oħra qatt ma jaraw dan, sakemm ma taqsamx messaġġ.
+467|Aqsam mal-mejda
+468|Turi dan il-messaġġ lill-AIs kollha fuq il-mejda?
+469|Maqsum mal-mejda
+470|Għodod
+474|Mikser
+475|Editur tal-ħoss
+476|Editur tal-vidjow
+477|F’din il-verżjoni, l-għodda taħdem fuq telefowns u tablets Android.
+478|Iftaħ ħoss f’kull kanal, issettja l-volum u l-bidu, imbagħad żomm kollox bħala ħoss wieħed.
+479|Kanali
+480|Vojt
+481|Iftaħ ħoss
+482|Volum
+483|Xellug jew lemin
+484|Jibda minn
+485|Skiet
+486|Daqq
+487|Żomm bħala WAV
+488|Aqta’ l-bidu u t-tmiem, għolli jew baxxi l-ħoss, u żid dħul jew ħruġ gradwali. Il-fajl tiegħek ma jinbidilx.
+489|Bidu
+490|Tmiem
+491|Dħul gradwali
+492|Ħruġ gradwali
+493|Aqta’ l-bidu u t-tmiem ta’ vidjow, u żomm jew neħħi l-ħoss. Il-fajl tiegħek ma jinbidilx.
+494|Iftaħ vidjow
+495|Uri l-ewwel u l-aħħar stampa
+496|Żomm il-ħoss
+497|Żomm bħala MP4
+498|Ma rnexxiex. Il-fajl jista’ jkun bil-ħsara jew ta’ tip li dan l-apparat ma jafx.
+499|Kamera, ritratti u fajls
+500|Kamera
+501|Ritratti
+502|Ir-risposti jinqraw b’leħen għoli
+503|Ir-risposti ma jinqrawx b’leħen għoli
+504|Termini tal-użu
+505|Dikjarazzjoni tal-privatezza
+506|Qabel tibda
+507|Aqra t-tnejn. Huma abbozzi għal din il-kopja għall-prova.
+508|Irċevejt it-termini tal-użu u d-dikjarazzjoni tal-privatezza, u naqbel mat-termini.
+509|Naqbel u nkompli
+510|Irrifjuta
+511|Il-verżjoni {version} ġiet aċċettata fi {date}.
+512|Naqilgħu l-flus jekk tixtri
+513|Kopja fil-cloud tiegħi
+514|CollabRater l-ewwel jissakkar il-fajl bil-password tiegħek. Imbagħad it-telefown jistaqsi fejn iżommu, u tista’ tagħżel Google Drive, OneDrive jew app oħra tal-ħażna. Japplikaw it-termini u l-prezzijiet ta’ dik il-kumpanija.
+515|Dak l-indirizz ma ħadimx. Uża l-indirizz tal-kompjuter fin-netwerk tiegħek, pereżempju 192.168.1.20.
+516|AIs b’xejn fuq il-kompjuter tiegħek. Installa Ollama hemm, niżżel IA, u ħalli lil Ollama jirrispondi fin-netwerk tiegħek. Il-kompjuter għandu bżonn madwar 16 GB memorja, u ż-żewġ apparati jridu jkunu fuq l-istess Wi-Fi.
+517|1. Installa Ollama fuq il-kompjuter tiegħek.\n2. Niżżel IA fih, pereżempju gpt-oss:20b.\n3. Fis-settings ta’ Ollama, ħalli l-aċċess min-netwerk tiegħek.\n4. Ikteb l-indirizz tal-kompjuter hawn taħt, pereżempju 192.168.1.20.
+518|L-indirizz tal-kompjuter tiegħek
+519|AIs fuq il-mejda
+520|Koordinatur
+521|Għandi 18-il sena jew aktar
+526|Il-messaġġi tiegħek waslu biex jispiċċaw.
+527|M’għadx fadal messaġġi għal-lum. Jerġgħu jibdew għada.
+528|Il-ħin tiegħek wasal biex jispiċċa.
+529|M’għadx fadal ħin din il-ġimgħa. Jerġa’ jibda nhar it-Tnejn.
+530|Is-sejħa ssir f’{service}, bil-kont tiegħek stess. CollabRater ma jġorrx is-sejħa u ma jarahiex.
+531|Ibda sejħa ġdida
+532|Waħħal link ta’ stedina
+533|Ingħaqad mas-sejħa
+534|Din mhijiex link ta’ {service}. Ikkopja l-link kollha mill-istedina.
+535|Vidjow
+536|Dan il-vidjow huwa akbar minn 14 MB. Agħżel wieħed iqsar, jew l-ewwel aqtgħu fl-editur tal-vidjow.
+537|Avviż legali
+538|CollabRater jitmexxa minn B².
+540|Hawn tibda email fil-kont tiegħek stess. Tiċċekkjaha u tibgħatha minn hemm. CollabRater qatt ma jara l-inbox tiegħek.
+541|Lil
+542|Suġġett
+543|Messaġġ
+544|Lesti l-email fi:
+545|L-app tal-email tiegħi
+546|Ibgħat bl-email
+547|Dan it-test twil wisq biex jimtela waħdu, għalhekk ġie kkupjat. Waħħlu fl-email.
+548|Ma nfetħet l-ebda app tal-email. Ipprova Gmail jew Outlook.
+549|Konnessjonijiet
+550|Dan jiftaħ {service} fil-kont tiegħek stess. CollabRater qatt ma jidħol hemm.
+551|Iftaħ {service}
+552|Waħħal il-link ta’ fajl maqsum
+553|Dan jaħdem meta kull min għandu l-link jista’ jiftaħ il-fajl. Il-kliem tal-fajl imur għand l-AIs tiegħek mal-messaġġ li jmiss.
+554|Żid mal-messaġġ tiegħi
+555|Din il-link ma setgħetx tinqara. Uża l-link ta’ fajl minn {service} li kull min għandu l-link jista’ jiftaħ.
+556|Biex tagħti fajl lill-AIs tiegħek, agħfas il-plus ħdejn il-kaxxa tal-messaġġ, imbagħad Fajls. Fuq il-biċċa l-kbira tat-telefowns, il-ħażna fil-cloud tiegħek qiegħda hemm ukoll. Fuq kompjuter, l-ewwel niżżel il-fajl.
+557|Waħħal fuq nett
+558|Neħħi minn fuq nett
+559|Mur għall-aktar messaġġ riċenti
+560|Ibdel u erġa’ staqsi
+561|Tkellem
+562|Temm il-konversazzjoni
+563|Tipa
+564|Ċara u faċli biex taqraha
+565|Oħloq stampa
+566|Riċerka fil-fond
+567|Aħseb aktar fit-tul
+568|Studja u tgħallem
+569|Stil tal-kitba
+570|Formali
+571|Ta’ ħabib
+572|Kliem sempliċi
+573|Ikteb dak li ngħid
+574|Miżmum fi {place}
+575|Biex toħloq stampa għandek bżonn iċ-ċavetta tiegħek ta’ ChatGPT jew Gemini. Il-kumpanija titlob ħlas għal kull stampa.
+576|Il-kumpanija ta’ {ai} trid tivverifika l-kont tiegħek qabel toħloq l-istampi. Tagħmel dan fuq is-sit tagħha, fejn ħadt iċ-ċavetta.
+1001|Il-kodiċi CollabRater tiegħek
+1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
+1003|Dħul f’CollabRater
+1004|Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.
+1005|Il-kont CollabRater tiegħek lest
+1006|Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email.

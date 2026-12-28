@@ -1,13 +1,14 @@
 # Progress
 ## Next task
 Languages, all with the same rules. Work through LANGUAGE_COMPLETION.csv until nothing is missing:
-1. App phrases still in English for the languages listed there.
+1. App phrases: done in all 33.
 2. Help (`tools/help/XX.txt`) and tips (`tools/help/tips.XX.txt`).
 3. Terms and privacy (`tools/terms/XX.txt`).
-Use the button names from `tools/languages/XX.txt`, so Help matches the screen. Then F13, F17, F14.
+Use the button names from `tools/languages/XX.txt`, so Help matches the screen.
 Do not start a GitHub build until Carl answers Q03.
 
 ## Done in the last session
-App phrases finished in Spanish, Italian, Portuguese, Dutch, Polish, Czech, Slovak, Swedish, Danish, Romanian, Croatian, Slovenian, Bulgarian and Finnish. Card removed from sign-up (D08). The app asks before replacing an AI (D09).
-The 6 languages with missing app phrases (et hu ga lv lt mt) all miss the same 215: numbers 341-377, 392-470, 474-521 and 526-576 of `make_languages.py --list`.
+App phrases are finished in all 33 languages. Card removed from sign-up (D08). The app asks before replacing an AI (D09).
 New Help and terms must follow the current English files, which no longer mention a card at sign-up.
+
+How to do one language: `python3 tools/names_for_help.py XX` prints its button names beside the English ones. Write `tools/help/XX.txt` (12+ sections, 122 topics, same order as en.txt), `tools/help/tips.XX.txt` (100 different lines) and `tools/terms/XX.txt`, then run make_help.py, make_terms.py and check_languages.py.

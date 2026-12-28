@@ -338,12 +338,43 @@
 338|Abi on praegu ainult inglise keeles.
 339|Nõuanne: {words}
 340|TI-d
-1001|Sinu CollabRateri kood
-1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
-1003|CollabRaterisse sisselogimine
-1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
-1005|Sinu CollabRateri konto on valmis
-1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
+341|Proovikoopia. Sinu TI-de vastused on ehtsad. E-kirju ei saadeta ja CollabRater ei võta makseid vastu.
+342|Samm {n}/{all}
+343|Kõigepealt vajad TI võtit
+344|CollabRater ei tööta ilma võtmeta. Iga TI kasutab siin sinu enda võtit, mille saad seda haldavalt ettevõttelt.
+345|Võti on pikk parool, mis ühendab CollabRateri TI-ga. Lood selle ettevõtte veebilehel üks kord, kopeerid ja kleebid siia. Mõni ettevõte annab selle tasuta. Teised võtavad kasutuse eest raha.
+346|Sinu võtmed kuuluvad sulle. CollabRater ei väljasta võtmeid ega vastuta nende, nende kasutamise ega hinna eest. Järgi võtme andnud ettevõtte reegleid ja ära kunagi jaga võtit.
+347|Kohanda endale sobivaks
+348|Kus sa elad?
+349|Sellest sõltub, milliseid tasuta võtmeid saad kasutada.
+350|Ameerika Ühendriigid
+351|Euroopa, sealhulgas Ühendkuningriik ja Šveits
+352|Kagu-Aasia
+353|Kusagil mujal
+354|Hangi võtmed
+355|Vajad vähemalt ühte. Kahe või kolme võtmega saavad sinu TI-d koos töötada. Puuduta Hangi võti ja järgi samme.
+356|Tasuta võtmega TI-d
+357|TI-d, mille ettevõte võtab raha
+358|Ühendatud
+359|Hangi võti
+360|Tasuta, ilma kaardita. Google võib kasutada sinu kirjutatut oma toodete parandamiseks ja sealsed inimesed võivad seda lugeda. Ära kirjuta midagi privaatset.
+361|Tasuta, ilma kaardita. Selle TI lõi OpenAI. Seda haldab ettevõte nimega Groq, kes annab sulle võtme.
+362|Tasuta, ilma kaardita, kuid Mistral küsib sinu telefoninumbrit. Ta võib kasutada sinu kirjutatut oma TI-de parandamiseks, kui sa seda oma Mistrali kontol välja ei lülita.
+363|Tasuta, Google’iga sisselogimine. Hea Kagu-Aasia keeltes.
+364|{company} võtab kasutuse eest raha. Tellimus ei sisalda võtit.
+365|1. Puuduta allolevat nuppu. Avaneb ettevõtte {company} võtmete leht.\n2. Logi seal sisse või loo tasuta konto.\n3. Loo uus API-võti. Kui küsitakse nime, kirjuta CollabRater.\n4. Kopeeri võti kohe, sest võid seda näha ainult üks kord.\n5. Tule siia tagasi, kleebi see ja puuduta Proovi ja salvesta.
+366|1. Puuduta allolevat nuppu. Avaneb ettevõtte {company} võtmete leht.\n2. Logi seal sisse või loo konto.\n3. Lisa jaotises Billing kaart või raha. Ilma selleta TI ei vasta.\n4. Loo uus API-võti. Kui küsitakse nime, kirjuta CollabRater.\n5. Kopeeri võti kohe, sest võid seda näha ainult üks kord.\n6. Tule siia tagasi, kleebi see ja puuduta Proovi ja salvesta.
+367|Jätkamiseks ühenda vähemalt üks TI.
+368|Pane oma meeskond kokku
+369|Juhtiv TI vastab rühma eest. Kui soovid, anna igaühele ülesanne.
+370|Proovi järele
+371|Saada päris küsimus ja vaata, kuidas sinu TI-d vastavad.
+372|Millised on kolm odavat viisi esimeste klientide leidmiseks?
+373|See töötab. Kõik on valmis.
+374|Ükski TI pole veel vastanud. Loe ülalolevat teadet, mine tagasi ja kontrolli võtit või proovi minuti pärast uuesti.
+375|Alusta CollabRateri kasutamist
+376|Sinu TI-d on praeguseks jõudnud oma ettevõtte piirini. Oota minut ja proovi uuesti või lisa mõne teise TI võti.
+377|Sinu võti ei töötanud, seega ei saadetud midagi. Kontrolli seda jaotises Võtmed.
 378|Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.
 379|Värv
 380|Veel
@@ -358,3 +389,186 @@
 389|Need on mudelid, millega töötavad arendajad, mitte valmis vestlusrobotid.
 390|Pole veel CollabRateris
 391|Ruumi on rohkem, kui hoiad telefoni püsti.
+392|Lisa
+393|Juhised
+394|Privaatne
+395|Sulge privaatne vestlus
+396|Ütle sellele TI-le, mis on tema ülesanne selles vestluses. Kui tal on boteid, järgib ta seda ka nende töö kontrollimisel.
+397|Botid
+398|Boteid veel pole. Esimese loomiseks puuduta Lisa.
+399|Lisa bot
+400|Nimi
+401|Tema ülesanne
+402|Milline TI teda käitab
+403|Mitu sellist
+404|Odavam mudel
+405|Boti lõpetatud töö jääb oma kohale.
+406|Botid töötavad sinu enda võtmetega. Sina valid TI-ettevõtted ja maksad neile otse, nende hindade ja reeglite järgi. CollabRater ei müü TI-d, ei määra neid hindu ega jälgi või maksa neid kulusid. Rohkem boteid tähendab suuremat kasutust. Enne meeskonna käivitamist määra igas TI-ettevõttes kululimiit.
+407|Sinu {ai} võti töötab. Saad lisada boteid ja ettevõte võtab nende töö eest raha.
+408|Sinu tasuta {ai} võti töötab. Saad lisada boteid. Nad jagavad tasuta piiri, seega peavad nad võib-olla ootama.
+409|Sinu arvuti vastab. Saad lisada boteid. Nad töötavad kordamööda, seega on nad aeglasemad.
+410|TI-l {ai} pole töötavat võtit, seega ei saa tal boteid olla. Lisa enne töötav võti.
+411|Määra kululimiit: {company}
+412|Töötab sinu võtmega: {company}
+413|Töötab sinu tasuta {ai} võtmega
+414|Töötab sinu enda arvutis
+415|Anna ülesanne
+416|ootab
+417|töötab
+418|valmis
+419|peatatud
+420|ebaõnnestus
+421|ülesannet veel pole
+422|Meeskonnaülesanne
+423|Meeskonna ülesanded
+424|Mida me loome?
+425|Mida soovid saavutada?
+426|Nii jaotatakse töö. Midagi ei alga enne, kui ütled jah.
+427|Meeskonna ülesanne on tühistatud. Juba kirjutatu jääb alles.
+428|Meeskond peatus. Saad jätkata või tühistada.
+429|Koordinaator jagab tööd
+430|Meeskond töötab
+431|Juhid panevad töö kokku
+432|Tööst otsitakse valeteavet
+433|Saad edasi rääkida. Ruudukujuline nupp peatab kogu meeskonna.
+434|Käivita meeskond
+435|Jätka tööd
+436|Valmis, kui
+437|Koordinaator, kes jagab meeskonna ülesandeid
+438|Selleks piisab tasuta TI-st. Automaatne valib ühe, kui sul on selle võti.
+439|Mitu korda võib juht töö tagasi saata
+440|Filter
+441|Midagi valet ei leitud. Vigu võib siiski olla, seega kontrolli olulist.
+442|Selle kallal sai töötada ainult üks TI, seega pole ükski teine TI valeteavet otsinud.
+443|„{title}“ on valmis. Leiad selle jaotisest Valmis tööd.
+444|Ava
+445|Valmis tööd
+446|Midagi pole veel valmis. Siia ilmuvad meeskonna lõpetatud tööd ja vastused, mille avad redaktoris.
+447|Laadi alla
+448|Salvesta tekstina
+449|Allikad
+450|Faile veel pole. Lisa neid plussnupuga.
+451|Mida TI-d mäletavad
+452|Lisa minu sõnumile
+453|Salvesta koopia
+454|See aken sulgub varsti. Sinu töö jääb alles.
+455|Hoia avatuna
+456|Akende haldus
+457|Sulge iseenesest avanevad aknad, kui on möödunud
+458|Sinult küsitakse enne. Sinu avatud aken jääb avatuks, kuni selle suled.
+459|{n} sekundit
+460|{n} minutit
+461|Asenda
+462|Uus TI võtab üle koha, ülesande ja juhtimise. Kõik, mida vana kirjutas, jääb alles.
+463|Ükski teine TI pole valmis. Lisa enne mõnele neist võti.
+464|{ai} sai vestluse uusima osa, mitte kogu vestlust.
+465|Privaatselt: {ai}
+466|Siin olete ainult sina ja {ai}. Teised TI-d ei näe seda kunagi, kui sa just sõnumit ei jaga.
+467|Jaga lauaga
+468|Kas näidata seda sõnumit kõigile laua TI-dele?
+469|Lauaga jagatud
+470|Tööriistad
+474|Mikser
+475|Heliredaktor
+476|Videoredaktor
+477|Selles versioonis töötab tööriist Androidi telefonides ja tahvelarvutites.
+478|Ava igal kanalil heli, määra tugevus ja algus ning salvesta siis kõik ühe helina.
+479|Kanalid
+480|Tühi
+481|Ava heli
+482|Helitugevus
+483|Vasak või parem
+484|Algab kohast
+485|Vaigista
+486|Esita
+487|Salvesta WAV-failina
+488|Lõika algus ja lõpp, tee heli valjemaks või vaiksemaks ning lisa sujuv algus või lõpp. Sinu enda fail ei muutu.
+489|Alguskoht
+490|Lõppkoht
+491|Sujuv algus
+492|Sujuv lõpp
+493|Lõika video algus ja lõpp ning jäta heli alles või eemalda see. Sinu enda fail ei muutu.
+494|Ava video
+495|Näita esimest ja viimast pilti
+496|Jäta heli alles
+497|Salvesta MP4-failina
+498|See ei õnnestunud. Fail võib olla kahjustatud või tüüpi, mida see seade ei tunne.
+499|Kaamera, fotod ja failid
+500|Kaamera
+501|Fotod
+502|Vastused loetakse ette
+503|Vastuseid ei loeta ette
+504|Kasutustingimused
+505|Privaatsusteade
+506|Enne kui alustad
+507|Loe mõlemad läbi. Need on selle proovikoopia mustandid.
+508|Olen saanud kasutustingimused ja privaatsusteate ning nõustun tingimustega.
+509|Nõustu ja jätka
+510|Keeldu
+511|Nõustusid versiooniga {version}: {date}.
+512|Teenime raha, kui ostad
+513|Varukoopia minu pilve
+514|CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see salvestada, ja saad valida Google Drive’i, OneDrive’i või mõne muu salvestusrakenduse. Kehtivad selle ettevõtte tingimused ja hinnad.
+515|See aadress ei töötanud. Kasuta oma võrgus oleva arvuti aadressi, näiteks 192.168.1.20.
+516|Tasuta TI-d sinu enda arvutis. Paigalda sinna Ollama, laadi alla TI ja luba Ollamal sinu võrgus vastata. Arvuti vajab umbes 16 GB mälu ja mõlemad seadmed peavad olema samas Wi-Fi-võrgus.
+517|1. Paigalda oma arvutisse Ollama.\n2. Laadi selles alla TI, näiteks gpt-oss:20b.\n3. Luba Ollama seadetes juurdepääs oma võrgust.\n4. Kirjuta alla arvuti aadress, näiteks 192.168.1.20.
+518|Sinu arvuti aadress
+519|TI-d laua taga
+520|Koordinaator
+521|Olen vähemalt 18-aastane
+526|Sinu sõnumid hakkavad otsa saama.
+527|Tänaseks pole enam sõnumeid. Homme algavad need uuesti.
+528|Sinu aeg hakkab otsa saama.
+529|Selleks nädalaks pole enam aega. See algab uuesti esmaspäeval.
+530|Kõne toimub teenuses {service} sinu enda kontoga. CollabRater ei edasta kõnet ega näe seda.
+531|Alusta uut kõnet
+532|Kleebi kutse link
+533|Liitu kõnega
+534|See pole teenuse {service} link. Kopeeri kutsest kogu link.
+535|Video
+536|See video on üle 14 MB. Vali lühem või lõika seda enne videoredaktoris.
+537|Juriidiline teave
+538|CollabRaterit haldab B².
+540|Siit algab e-kiri sinu enda kontol. Kontrollid ja saadad selle seal. CollabRater ei näe kunagi sinu postkasti.
+541|Saaja
+542|Teema
+543|Sõnum
+544|Lõpeta e-kiri siin:
+545|Minu e-posti rakendus
+546|Saada e-postiga
+547|Tekst on automaatseks täitmiseks liiga pikk, seega see kopeeriti. Kleebi see e-kirja.
+548|Ükski e-posti rakendus ei avanenud. Proovi Gmaili või Outlooki.
+549|Ühendused
+550|See avab teenuse {service} sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
+551|Ava {service}
+552|Kleebi jagatud faili link
+553|See töötab, kui faili saab avada igaüks, kellel on link. Faili tekst läheb sinu TI-dele koos järgmise sõnumiga.
+554|Lisa minu sõnumile
+555|Seda linki ei saanud lugeda. Kasuta teenuse {service} faili linki, mille saab avada igaüks, kellel see on.
+556|Et anda oma TI-dele fail, puuduta sõnumikasti kõrval plussi ja seejärel Failid. Enamikus telefonides on seal ka sinu pilvesalvestus. Arvutis laadi fail enne alla.
+557|Kinnita üles
+558|Vabasta
+559|Mine uusima sõnumi juurde
+560|Muuda ja küsi uuesti
+561|Räägi
+562|Lõpeta rääkimine
+563|Kirjatüüp
+564|Selge ja kergesti loetav
+565|Loo pilt
+566|Süvauuring
+567|Mõtle kauem
+568|Õpi samm-sammult
+569|Kirjutamisstiil
+570|Ametlik
+571|Sõbralik
+572|Lihtsad sõnad
+573|Kirjuta üles, mida räägin
+574|Salvestatud: {place}
+575|Pildi loomiseks vajad oma ChatGPT või Gemini võtit. Ettevõte võtab iga pildi eest raha.
+576|{ai} ettevõte soovib enne piltide loomist sinu konto kinnitada. Seda saab teha tema veebilehel, kust võtme said.
+1001|Sinu CollabRateri kood
+1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
+1003|CollabRaterisse sisselogimine
+1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
+1005|Sinu CollabRateri konto on valmis
+1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.

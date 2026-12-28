@@ -338,12 +338,43 @@
 338|A súgó egyelőre csak angolul érhető el.
 339|Tipp: {words}
 340|MI-k
-1001|A CollabRater-kódod
-1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
-1003|Bejelentkezés a CollabRaterbe
-1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
-1005|A CollabRater-fiókod készen áll
-1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
+341|Tesztpéldány. Az MI-k válaszai valódiak. Nem küldünk e-maileket, és a CollabRater nem fogad el fizetést.
+342|{n}. lépés, összesen {all}
+343|Először egy MI-kulcsra van szükséged
+344|A CollabRater kulcs nélkül nem működik. Itt minden MI a saját kulcsoddal dolgozik, amelyet az azt működtető cégtől kapsz.
+345|A kulcs egy hosszú jelszó, amely összeköti a CollabRatert egy MI-vel. Egyszer létrehozod a cég weboldalán, kimásolod, és ide beilleszted. Van cég, amely ingyen adja. Mások a használatért pénzt kérnek.
+346|A kulcsaid a tieid. A CollabRater nem ad ki kulcsokat, és nem felel értük, a használatukért vagy az árukért. Tartsd be a kulcsot adó cég szabályait, és soha ne oszd meg a kulcsot.
+347|Alakítsd a magadévá
+348|Hol élsz?
+349|Ettől függ, mely ingyenes kulcsokat használhatod.
+350|Egyesült Államok
+351|Európa, az Egyesült Királysággal és Svájccal együtt
+352|Délkelet-Ázsia
+353|Máshol
+354|Szerezd be a kulcsaidat
+355|Legalább egyre van szükséged. Kettővel vagy hárommal az MI-id együtt dolgozhatnak. Koppints a Kulcs beszerzése gombra, és kövesd a lépéseket.
+356|MI-k ingyenes kulccsal
+357|MI-k, amelyek cége pénzt kér
+358|Csatlakoztatva
+359|Kulcs beszerzése
+360|Ingyenes, kártya nélkül. A Google felhasználhatja, amit írsz, a termékei javításához, és az ottani emberek elolvashatják. Ne írj semmi bizalmasat.
+361|Ingyenes, kártya nélkül. Ezt az MI-t az OpenAI készítette. A Groq nevű cég működteti, és tőle kapod a kulcsot.
+362|Ingyenes, kártya nélkül, de a Mistral elkéri a telefonszámodat. Felhasználhatja, amit írsz, az MI-i javításához, hacsak ki nem kapcsolod ezt a Mistral-fiókodban.
+363|Ingyenes, Google-bejelentkezéssel. Jól tud Délkelet-Ázsia nyelvein.
+364|A(z) {company} a használatért pénzt kér. Az előfizetés nem tartalmaz kulcsot.
+365|1. Koppints az alábbi gombra. Megnyílik a(z) {company} kulcsoldala.\n2. Jelentkezz be ott, vagy hozz létre ingyenes fiókot.\n3. Hozz létre új API-kulcsot. Ha nevet kér, írd be: CollabRater.\n4. Azonnal másold ki a kulcsot, mert lehet, hogy csak egyszer látod.\n5. Gyere vissza ide, illeszd be, és koppints a Kipróbálás és mentés gombra.
+366|1. Koppints az alábbi gombra. Megnyílik a(z) {company} kulcsoldala.\n2. Jelentkezz be ott, vagy hozz létre fiókot.\n3. A Billing résznél adj meg kártyát vagy tölts fel pénzt. Enélkül az MI nem válaszol.\n4. Hozz létre új API-kulcsot. Ha nevet kér, írd be: CollabRater.\n5. Azonnal másold ki a kulcsot, mert lehet, hogy csak egyszer látod.\n6. Gyere vissza ide, illeszd be, és koppints a Kipróbálás és mentés gombra.
+367|A folytatáshoz csatlakoztass legalább egy MI-t.
+368|Állítsd össze a csapatodat
+369|A vezető MI válaszol a csoport nevében. Ha szeretnéd, adj mindegyiknek feladatot.
+370|Próbáld ki
+371|Küldj el egy igazi kérdést, és nézd, hogyan válaszolnak az MI-id.
+372|Mi az a három olcsó módszer, amellyel megszerezhetem az első ügyfeleimet?
+373|Működik. Minden készen áll.
+374|Még egyik MI sem válaszolt. Olvasd el a fenti üzenetet, menj vissza és ellenőrizd a kulcsot, vagy próbáld újra egy perc múlva.
+375|A CollabRater használatának megkezdése
+376|Az MI-id egyelőre elérték a cégük korlátját. Várj egy percet és próbáld újra, vagy adj hozzá kulcsot egy másik MI-hez.
+377|A kulcsod nem működött, ezért semmi sem lett elküldve. Ellenőrizd a Kulcsok résznél.
 378|Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod.
 379|Szín
 380|Több
@@ -358,3 +389,186 @@
 389|Ezek olyan modellek, amelyekkel fejlesztők dolgoznak, nem kész chatbotok.
 390|Még nincs a CollabRaterben
 391|Több a hely, ha álló helyzetben tartod a telefont.
+392|Hozzáadás
+393|Utasítások
+394|Privát
+395|Privát beszélgetés bezárása
+396|Mondd el ennek az MI-nek, mi a feladata ebben a csevegésben. Ha vannak botjai, ezt követi akkor is, amikor a munkájukat ellenőrzi.
+397|Botok
+398|Még nincsenek botok. Koppints a Hozzáadás gombra az első létrehozásához.
+399|Bot hozzáadása
+400|Név
+401|A feladata
+402|Melyik MI működteti
+403|Hány ilyen legyen
+404|Az olcsóbb modell
+405|A bot által befejezett munka a helyén marad.
+406|A botok a saját kulcsaiddal működnek. Te választod ki az MI-cégeket, és közvetlenül nekik fizetsz, az ő áraik és szabályaik szerint. A CollabRater nem árul MI-t, nem szabja meg ezeket az árakat, és nem követi vagy fizeti ezeket a költségeket. Több bot nagyobb fogyasztást jelent. Mielőtt elindítasz egy csapatot, állíts be költési korlátot minden MI-cégnél.
+407|A(z) {ai} kulcsod működik. Hozzáadhatsz botokat, a cég pedig pénzt kér a munkájukért.
+408|Az ingyenes {ai} kulcsod működik. Hozzáadhatsz botokat. Osztoznak az ingyenes korláton, ezért lehet, hogy várniuk kell.
+409|A számítógéped válaszol. Hozzáadhatsz botokat. Felváltva dolgoznak, ezért lassabbak.
+410|A(z) {ai} nem rendelkezik működő kulccsal, ezért nem lehetnek botjai. Először adj hozzá működő kulcsot.
+411|Költési korlát beállítása itt: {company}
+412|A saját kulcsoddal fut: {company}
+413|Az ingyenes {ai} kulcsoddal fut
+414|A saját számítógépeden fut
+415|Feladat adása
+416|vár
+417|dolgozik
+418|kész
+419|leállítva
+420|nem sikerült
+421|még nincs feladata
+422|Csapatfeladat
+423|A csapat feladatai
+424|Mit készítünk?
+425|Mit szeretnél elérni?
+426|Így oszlik meg a munka. Semmi sem kezdődik el, amíg igent nem mondasz.
+427|A csapat feladata törölve. Ami már elkészült, megmarad.
+428|A csapat leállt. Folytathatod vagy megszakíthatod.
+429|A koordinátor felosztja a munkát
+430|A csapat dolgozik
+431|A vezetők összeállítják a munkát
+432|A munkában hamis információkat keresünk
+433|Közben tovább beszélgethetsz. A négyzet alakú gomb az egész csapatot leállítja.
+434|Csapat indítása
+435|Munka folytatása
+436|Akkor kész, ha
+437|Koordinátor, aki kiosztja a csapatfeladatokat
+438|Ehhez elég egy ingyenes MI. Az Automatikus választ egyet, ha van hozzá kulcsod.
+439|Hányszor küldheti vissza a vezető a munkát
+440|Szűrő
+441|Nem találtunk semmi hamisat. Ettől még lehet benne hiba, ezért ellenőrizd, ami fontos.
+442|Ezen csak egy MI tudott dolgozni, ezért más MI nem keresett benne hamis információt.
+443|„{title}” elkészült. A Kész munkák között találod.
+444|Megnyitás
+445|Kész munkák
+446|Még semmi sincs kész. Itt jelenik meg, amit egy csapat befejez, és azok a válaszok, amelyeket a szerkesztőben megnyitsz.
+447|Letöltés
+448|Mentés szövegként
+449|Források
+450|Még nincsenek fájlok. A plusz gombbal adhatsz hozzá.
+451|Mire emlékeznek az MI-k
+452|Hozzáadás az üzenetemhez
+453|Másolat mentése
+454|Ez az ablak hamarosan bezárul. A munkád megmarad.
+455|Maradjon nyitva
+456|Ablakok kezelése
+457|A maguktól megnyíló ablakok bezárása ennyi idő után
+458|Előbb megkérdezünk. Az általad megnyitott ablak nyitva marad, amíg be nem zárod.
+459|{n} másodperc
+460|{n} perc
+461|Csere
+462|Az új MI átveszi a helyet, a feladatot és a vezetést. Minden, amit a régi írt, megmarad.
+463|Nincs másik kész MI. Először adj kulcsot valamelyikhez.
+464|{ai} a beszélgetés legújabb részét kapta meg, nem az egészet.
+465|Privátban: {ai}
+466|Itt csak te és {ai} vagytok. A többi MI ezt soha nem látja, hacsak meg nem osztasz egy üzenetet.
+467|Megosztás az asztallal
+468|Megmutatod ezt az üzenetet az asztal összes MI-jének?
+469|Megosztva az asztallal
+470|Eszközök
+474|Keverőpult
+475|Hangszerkesztő
+476|Videószerkesztő
+477|Ebben a változatban az eszköz androidos telefonokon és táblagépeken működik.
+478|Nyiss meg egy hangot minden csatornán, állítsd be a hangerőt és a kezdetet, majd mentsd el az egészet egyetlen hangként.
+479|Csatornák
+480|Üres
+481|Hang megnyitása
+482|Hangerő
+483|Bal vagy jobb
+484|Kezdés itt
+485|Némítás
+486|Lejátszás
+487|Mentés WAV-ként
+488|Vágd le az elejét és a végét, hangosítsd vagy halkítsd, és adj hozzá fokozatos fel- vagy lekeverést. A saját fájlod nem változik.
+489|Kezdete
+490|Vége
+491|Fokozatos felkeverés
+492|Fokozatos lekeverés
+493|Vágd le a videó elejét és végét, és tartsd meg vagy távolítsd el a hangot. A saját fájlod nem változik.
+494|Videó megnyitása
+495|Az első és az utolsó kép megmutatása
+496|Hang megtartása
+497|Mentés MP4-ként
+498|Nem sikerült. Lehet, hogy a fájl sérült, vagy olyan típusú, amelyet ez az eszköz nem ismer.
+499|Kamera, fotók és fájlok
+500|Kamera
+501|Fotók
+502|A válaszok felolvasása be van kapcsolva
+503|A válaszok felolvasása ki van kapcsolva
+504|Felhasználási feltételek
+505|Adatvédelmi nyilatkozat
+506|Mielőtt elkezded
+507|Olvasd el mindkettőt. Ezek vázlatok ehhez a tesztpéldányhoz.
+508|Megkaptam a felhasználási feltételeket és az adatvédelmi nyilatkozatot, és elfogadom a feltételeket.
+509|Elfogadom és folytatom
+510|Elutasítom
+511|Elfogadott változat: {version}, dátum: {date}.
+512|Pénzt keresünk, ha vásárolsz
+513|Biztonsági mentés a felhőmbe
+514|A CollabRater először lezárja a fájlt a jelszavaddal. Ezután a telefon megkérdezi, hová mentse, és választhatod a Google Drive-ot, a OneDrive-ot vagy más tárhelyalkalmazást. Annak a cégnek a feltételei és árai érvényesek.
+515|Ez a cím nem működött. Használd a számítógéped címét a saját hálózatodon, például 192.168.1.20.
+516|Ingyenes MI-k a saját számítógépeden. Telepítsd oda az Ollamát, tölts le egy MI-t, és engedd, hogy az Ollama válaszoljon a hálózatodon. A számítógépnek nagyjából 16 GB memória kell, és mindkét eszköznek ugyanazon a Wi-Fi-n kell lennie.
+517|1. Telepítsd az Ollamát a számítógépedre.\n2. Tölts le benne egy MI-t, például: gpt-oss:20b.\n3. Az Ollama beállításaiban engedélyezd a hozzáférést a hálózatodról.\n4. Írd be alább a számítógép címét, például 192.168.1.20.
+518|A számítógéped címe
+519|MI-k az asztalnál
+520|Koordinátor
+521|Elmúltam 18 éves
+526|Fogynak az üzeneteid.
+527|Mára nincs több üzeneted. Holnap újraindul a számláló.
+528|Fogy az időd.
+529|Erre a hétre nincs több időd. Hétfőn újraindul.
+530|A hívás itt zajlik: {service}, a saját fiókoddal. A CollabRater nem továbbítja a hívást, és nem is látja.
+531|Új hívás indítása
+532|Meghívó linkjének beillesztése
+533|Csatlakozás a híváshoz
+534|Ez nem {service}-link. Másold ki a teljes linket a meghívóból.
+535|Videó
+536|Ez a videó nagyobb 14 MB-nál. Válassz rövidebbet, vagy előbb vágd meg a videószerkesztőben.
+537|Jogi információk
+538|A CollabRatert a B² működteti.
+540|Itt egy e-mailt kezdesz a saját fiókodban. Ott ellenőrzöd és küldöd el. A CollabRater soha nem látja a postafiókodat.
+541|Címzett
+542|Tárgy
+543|Üzenet
+544|E-mail befejezése itt:
+545|Saját levelezőalkalmazás
+546|Küldés e-mailben
+547|A szöveg túl hosszú az automatikus kitöltéshez, ezért kimásoltuk. Illeszd be az e-mailbe.
+548|Nem nyílt meg levelezőalkalmazás. Próbáld a Gmailt vagy az Outlookot.
+549|Kapcsolatok
+550|Megnyitja a saját fiókodban: {service}. A CollabRater soha nem jelentkezik be oda.
+551|{service} megnyitása
+552|Megosztott fájl linkjének beillesztése
+553|Akkor működik, ha a link birtokában bárki megnyithatja a fájlt. A fájl szövege a következő üzeneteddel jut el az MI-idhez.
+554|Hozzáadás az üzenetemhez
+555|Ezt a linket nem sikerült beolvasni. Olyan {service}-fájl linkjét használd, amelyet a link birtokában bárki megnyithat.
+556|Ha fájlt adnál az MI-idnek, koppints az üzenetmező melletti pluszra, majd a Fájlok gombra. A legtöbb telefonon ott a felhőtárhelyed is. Számítógépen előbb töltsd le a fájlt.
+557|Rögzítés felül
+558|Rögzítés feloldása
+559|Ugrás a legújabb üzenethez
+560|Módosítás és újrakérdezés
+561|Beszélgetés hangban
+562|Beszélgetés befejezése
+563|Betűtípus
+564|Tiszta és könnyen olvasható
+565|Kép készítése
+566|Alapos kutatás
+567|Gondolkodjon tovább
+568|Tanulás lépésről lépésre
+569|Írásstílus
+570|Hivatalos
+571|Barátságos
+572|Egyszerű szavak
+573|Írd le, amit mondok
+574|Mentve ide: {place}
+575|Kép készítéséhez saját ChatGPT- vagy Gemini-kulcs kell. A cég minden képért pénzt kér.
+576|A(z) {ai} mögött álló cég ellenőrizni szeretné a fiókodat, mielőtt képeket készít. Ezt a weboldalán teheted meg, ahol a kulcsot kaptad.
+1001|A CollabRater-kódod
+1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
+1003|Bejelentkezés a CollabRaterbe
+1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
+1005|A CollabRater-fiókod készen áll
+1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.

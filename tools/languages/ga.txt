@@ -338,12 +338,43 @@
 338|Níl an chabhair ar fáil ach i mBéarla faoi láthair.
 339|Leid: {words}
 340|IS
-1001|Do chód CollabRater
-1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
-1003|Síniú isteach i CollabRater
-1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
-1005|Tá do chuntas CollabRater réidh
-1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
+341|Cóip thástála. Is fíorfhreagraí iad freagraí do chuid IS. Ní sheoltar aon ríomhphost agus ní ghlacann CollabRater le híocaíochtaí.
+342|Céim {n} as {all}
+343|Ar dtús teastaíonn eochair IS uait
+344|Ní oibríonn CollabRater gan eochair. Úsáideann gach IS anseo d’eochair féin, a fhaigheann tú ón gcomhlacht a ritheann í.
+345|Is pasfhocal fada í eochair a nascann CollabRater le IS. Cruthaíonn tú í uair amháin ar shuíomh an chomhlachta, cóipeálann tú í agus greamaíonn tú anseo í. Tugann roinnt comhlachtaí saor in aisce í. Gearrann comhlachtaí eile táille ar an méid a úsáideann tú.
+346|Is leatsa do chuid eochracha. Ní eisíonn CollabRater eochracha agus níl sé freagrach astu, as a n-úsáid ná as a gcostas. Lean rialacha an chomhlachta a thug an eochair duit agus ná roinn riamh í.
+347|Cuir in oiriúint duit féin é
+348|Cá bhfuil cónaí ort?
+349|Braitheann sé air sin cé na heochracha saor in aisce is féidir leat a úsáid.
+350|Stáit Aontaithe Mheiriceá
+351|An Eoraip, an Ríocht Aontaithe agus an Eilvéis san áireamh
+352|Oirdheisceart na hÁise
+353|Áit éigin eile
+354|Faigh d’eochracha
+355|Teastaíonn ceann amháin ar a laghad uait. Le dhá cheann nó trí cinn, is féidir le do chuid IS oibriú le chéile. Tapáil Faigh eochair agus lean na céimeanna.
+356|IS a bhfuil eochair saor in aisce acu
+357|IS a ngearrann a gcomhlacht táille
+358|Nasctha
+359|Faigh eochair
+360|Saor in aisce, gan chárta. Féadfaidh Google an méid a scríobhann tú a úsáid chun a tháirgí a fheabhsú, agus féadfaidh daoine ansin é a léamh. Ná scríobh aon rud príobháideach.
+361|Saor in aisce, gan chárta. OpenAI a rinne an IS seo. Comhlacht darb ainm Groq a ritheann í agus a thugann an eochair duit.
+362|Saor in aisce, gan chárta, ach iarrann Mistral d’uimhir ghutháin. Féadfaidh sé an méid a scríobhann tú a úsáid chun a chuid IS a fheabhsú, mura múchann tú é sin i do chuntas Mistral.
+363|Saor in aisce, le síniú isteach Google. Go maith i dteangacha Oirdheisceart na hÁise.
+364|Gearrann {company} táille ar an méid a úsáideann tú. Níl eochair san áireamh i síntiús.
+365|1. Tapáil an cnaipe thíos. Osclaíonn leathanach eochracha {company}.\n2. Sínigh isteach ansin nó cruthaigh cuntas saor in aisce.\n3. Cruthaigh eochair API nua. Má iarrtar ainm, scríobh CollabRater.\n4. Cóipeáil an eochair láithreach, mar b’fhéidir nach bhfeicfidh tú ach uair amháin í.\n5. Tar ar ais anseo, greamaigh í agus tapáil Triail agus sábháil.
+366|1. Tapáil an cnaipe thíos. Osclaíonn leathanach eochracha {company}.\n2. Sínigh isteach ansin nó cruthaigh cuntas.\n3. Cuir cárta nó airgead leis faoi Billing. Gan é sin ní fhreagraíonn an IS.\n4. Cruthaigh eochair API nua. Má iarrtar ainm, scríobh CollabRater.\n5. Cóipeáil an eochair láithreach, mar b’fhéidir nach bhfeicfidh tú ach uair amháin í.\n6. Tar ar ais anseo, greamaigh í agus tapáil Triail agus sábháil.
+367|Le leanúint ar aghaidh, nasc IS amháin ar a laghad.
+368|Cuir d’fhoireann le chéile
+369|Freagraíonn an phríomh-IS thar ceann an ghrúpa. Más mian leat, tabhair jab do gach ceann.
+370|Bain triail as
+371|Seol fíorcheist agus féach ar do chuid IS ag freagairt.
+372|Cad iad trí bhealach shaora chun mo chéad chustaiméirí a fháil?
+373|Oibríonn sé. Tá gach rud réidh.
+374|Níor fhreagair aon IS fós. Léigh an teachtaireacht thuas, téigh siar agus seiceáil d’eochair, nó bain triail eile as i gceann nóiméid.
+375|Tosaigh ag úsáid CollabRater
+376|Tá teorainn a gcomhlachta sroichte ag do chuid IS faoi láthair. Fan nóiméad agus bain triail eile as, nó cuir eochair le haghaidh IS eile leis.
+377|Níor oibrigh d’eochair, mar sin níor seoladh aon rud. Seiceáil í faoi Eochracha.
 378|Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat.
 379|Dath
 380|Tuilleadh
@@ -358,3 +389,186 @@
 389|Is samhlacha iad seo a n-oibríonn forbróirí leo, ní comhrábhotaí réamhdhéanta.
 390|Níl sé in CollabRater fós
 391|Tá níos mó spáis ann má choinníonn tú an fón ina sheasamh.
+392|Cuir leis
+393|Treoracha
+394|Príobháideach
+395|Dún an comhrá príobháideach
+396|Inis don IS seo cad é a jab sa chomhrá seo. Má tá botanna aici, leanann sí é seo freisin agus í ag seiceáil a gcuid oibre.
+397|Botanna
+398|Níl aon bhotanna ann fós. Tapáil Cuir leis chun ceann a chruthú.
+399|Cuir bota leis
+400|Ainm
+401|A jab
+402|Cén IS a ritheann é
+403|Cé mhéad mar seo
+404|An tsamhail is saoire
+405|Fanann obair atá críochnaithe ag bota san áit a bhfuil sí.
+406|Ritheann botanna ar d’eochracha féin. Roghnaíonn tusa na comhlachtaí IS agus íocann tú go díreach leo, de réir a bpraghsanna agus a rialacha. Ní dhíolann CollabRater IS, ní shocraíonn sé na praghsanna sin, agus ní rianaíonn ná ní íocann sé na costais sin. Ciallaíonn níos mó botanna níos mó úsáide. Socraigh teorainn chaiteachais le gach comhlacht IS sula dtosaíonn tú foireann.
+407|Oibríonn d’eochair {ai}. Is féidir leat botanna a chur leis, agus gearrann an comhlacht táille ar a gcuid oibre.
+408|Oibríonn d’eochair {ai} saor in aisce. Is féidir leat botanna a chur leis. Roinneann siad an teorainn saor in aisce, mar sin b’fhéidir go mbeidh orthu fanacht.
+409|Tá do ríomhaire ag freagairt. Is féidir leat botanna a chur leis. Oibríonn siad ar a seal, mar sin tá siad níos moille.
+410|Níl aon eochair a oibríonn ag {ai}, mar sin ní féidir botanna a bheith aici. Cuir eochair a oibríonn leis ar dtús.
+411|Socraigh teorainn chaiteachais le {company}
+412|Ritheann ar d’eochair ó {company}
+413|Ritheann ar d’eochair {ai} saor in aisce
+414|Ritheann ar do ríomhaire féin
+415|Tabhair jab
+416|ag fanacht
+417|ag obair
+418|críochnaithe
+419|stoptha
+420|theip air
+421|gan jab fós
+422|Jab foirne
+423|Jabanna na foirne
+424|Cad a dhéanfaimid?
+425|Cad ba mhaith leat a bhaint amach?
+426|Seo mar a roinntear an obair. Ní thosaíonn aon rud go dtí go dtugann tú cead.
+427|Cuireadh jab na foirne ar ceal. Fanann a bhfuil scríofa cheana.
+428|Stop an fhoireann. Is féidir leat leanúint ar aghaidh nó é a chur ar ceal.
+429|Tá an comhordaitheoir ag roinnt na hoibre
+430|Tá an fhoireann ag obair
+431|Tá na bainisteoirí ag cur na hoibre le chéile
+432|Tá an obair á seiceáil le haghaidh faisnéis bhréagach
+433|Is féidir leat leanúint ort ag caint. Stopann an cnaipe cearnach an fhoireann ar fad.
+434|Tosaigh an fhoireann
+435|Lean leis an obair
+436|Críochnaithe nuair
+437|Comhordaitheoir, a thugann amach jabanna na foirne
+438|Is leor IS saor in aisce chuige seo. Roghnaíonn Uathoibríoch ceann má tá eochair agat di.
+439|Cé mhéad uair is féidir le bainisteoir obair a chur ar ais
+440|Scagaire
+441|Níor aimsíodh aon rud bréagach. D’fhéadfadh botúin a bheith ann fós, mar sin seiceáil an rud atá tábhachtach.
+442|Níorbh fhéidir ach le IS amháin oibriú air seo, mar sin níor chuardaigh aon IS eile faisnéis bhréagach.
+443|Tá “{title}” críochnaithe. Gheobhaidh tú faoi Obair chríochnaithe é.
+444|Oscail
+445|Obair chríochnaithe
+446|Níl aon rud críochnaithe fós. Taispeántar anseo an méid a chríochnaíonn foireann, agus freagraí a osclaíonn tú san eagarthóir.
+447|Íoslódáil
+448|Sábháil mar théacs
+449|Foinsí
+450|Níl aon chomhaid ann fós. Cuir ceann leis leis an gcnaipe móide.
+451|A gcuimhníonn na IS air
+452|Cuir le mo theachtaireacht
+453|Sábháil cóip
+454|Dúnfar an fhuinneog seo go luath. Coinnítear do chuid oibre.
+455|Coinnigh oscailte
+456|Bainistiú fuinneog
+457|Dún fuinneoga a osclaíonn uathu féin tar éis
+458|Cuirtear ceist ort ar dtús. Fanann fuinneog a osclaíonn tusa ar oscailt go dtí go ndúnann tú í.
+459|{n} soicind
+460|{n} nóiméad
+461|Athraigh amach
+462|Glacann an IS nua an áit, an jab agus an cheannaireacht. Fanann gach rud a scríobh an tseancheann.
+463|Níl aon IS eile réidh. Cuir eochair le haghaidh ceann acu leis ar dtús.
+464|Fuair {ai} an chuid is déanaí den chomhrá seo, ní hé ar fad.
+465|Príobháideach le {ai}
+466|Níl anseo ach tusa agus {ai}. Ní fheiceann na IS eile é seo riamh, mura roinneann tú teachtaireacht.
+467|Roinn leis an mbord
+468|An dteastaíonn uait an teachtaireacht seo a thaispeáint do gach IS ag an mbord?
+469|Roinnte leis an mbord
+470|Uirlisí
+474|Meascthóir
+475|Eagarthóir fuaime
+476|Eagarthóir físe
+477|Sa leagan seo, oibríonn an uirlis ar ghutháin agus ar tháibléid Android.
+478|Oscail fuaim i ngach cainéal, socraigh an airde agus an tús, agus ansin sábháil an t-iomlán mar fhuaim amháin.
+479|Cainéil
+480|Folamh
+481|Oscail fuaim
+482|Airde fuaime
+483|Clé nó deas
+484|Tosaíonn ag
+485|Balbhaigh
+486|Seinn
+487|Sábháil mar WAV
+488|Gearr an tús agus an deireadh, ardaigh nó ísligh an fhuaim, agus cuir céimniú isteach nó amach leis. Ní athraítear do chomhad féin.
+489|Tús
+490|Deireadh
+491|Céimniú isteach
+492|Céimniú amach
+493|Gearr tús agus deireadh físeáin, agus coinnigh nó bain an fhuaim. Ní athraítear do chomhad féin.
+494|Oscail físeán
+495|Taispeáin an chéad phictiúr agus an ceann deireanach
+496|Coinnigh an fhuaim
+497|Sábháil mar MP4
+498|Níor oibrigh sé sin. D’fhéadfadh an comhad a bheith damáistithe nó de chineál nach n-aithníonn an gléas seo.
+499|Ceamara, grianghraif agus comhaid
+500|Ceamara
+501|Grianghraif
+502|Léitear freagraí os ard
+503|Ní léitear freagraí os ard
+504|Téarmaí úsáide
+505|Ráiteas príobháideachais
+506|Sula dtosaíonn tú
+507|Léigh an dá cheann. Is dréachtaí iad don chóip thástála seo.
+508|Fuair mé na téarmaí úsáide agus an ráiteas príobháideachais, agus aontaím leis na téarmaí.
+509|Aontaigh agus lean ar aghaidh
+510|Diúltaigh
+511|Ghlac tú le leagan {version} ar {date}.
+512|Tuillimid airgead má cheannaíonn tú
+513|Cúltaca i mo néal
+514|Glasálann CollabRater an comhad le do phasfhocal ar dtús. Ansin fiafraíonn an guthán cá sábhálfar é, agus is féidir leat Google Drive, OneDrive nó aip stórála eile a roghnú. Tá téarmaí agus praghsanna an chomhlachta sin i bhfeidhm.
+515|Níor oibrigh an seoladh sin. Úsáid seoladh do ríomhaire ar do líonra féin, mar shampla 192.168.1.20.
+516|IS saor in aisce ar do ríomhaire féin. Suiteáil Ollama ansin, íoslódáil IS, agus lig do Ollama freagairt ar do líonra. Teastaíonn thart ar 16 GB cuimhne ón ríomhaire, agus caithfidh an dá ghléas a bheith ar an Wi-Fi céanna.
+517|1. Suiteáil Ollama ar do ríomhaire.\n2. Íoslódáil IS ann, mar shampla gpt-oss:20b.\n3. I socruithe Ollama, ceadaigh rochtain ó do líonra.\n4. Scríobh seoladh an ríomhaire thíos, mar shampla 192.168.1.20.
+518|Seoladh do ríomhaire
+519|IS ag an mbord
+520|Comhordaitheoir
+521|Tá mé 18 mbliana d’aois nó níos sine
+526|Tá do chuid teachtaireachtaí ag rith amach.
+527|Níl aon teachtaireacht fágtha inniu. Tosaíonn siad arís amárach.
+528|Tá do chuid ama ag rith amach.
+529|Níl aon am fágtha an tseachtain seo. Tosaíonn sé arís Dé Luain.
+530|Tarlaíonn an glao in {service}, le do chuntas féin. Ní iompraíonn CollabRater an glao agus ní fheiceann sé é.
+531|Tosaigh glao nua
+532|Greamaigh nasc cuiridh
+533|Glac páirt sa ghlao
+534|Ní nasc {service} é sin. Cóipeáil an nasc iomlán ón gcuireadh.
+535|Físeán
+536|Tá an físeán seo níos mó ná 14 MB. Roghnaigh ceann níos giorra, nó gearr san eagarthóir físe ar dtús é.
+537|Fógra dlíthiúil
+538|B² a ritheann CollabRater.
+540|Tosaíonn sé seo ríomhphost i do chuntas féin. Seiceálann tú agus seolann tú ansin é. Ní fheiceann CollabRater do bhosca isteach riamh.
+541|Chuig
+542|Ábhar
+543|Teachtaireacht
+544|Críochnaigh an ríomhphost in:
+545|M’aip ríomhphoist
+546|Seol le ríomhphost
+547|Tá sé seo rófhada le líonadh isteach go huathoibríoch, mar sin cóipeáladh é. Greamaigh sa ríomhphost é.
+548|Níor oscail aon aip ríomhphoist. Bain triail as Gmail nó Outlook.
+549|Naisc
+550|Osclaíonn sé seo {service} i do chuntas féin. Ní shíníonn CollabRater isteach ansin riamh.
+551|Oscail {service}
+552|Greamaigh nasc comhaid roinnte
+553|Oibríonn sé seo nuair is féidir le duine ar bith a bhfuil an nasc aige an comhad a oscailt. Téann focail an chomhaid chuig do chuid IS le do chéad teachtaireacht eile.
+554|Cuir le mo theachtaireacht
+555|Níorbh fhéidir an nasc sin a léamh. Úsáid nasc comhaid ó {service} ar féidir le duine ar bith a bhfuil an nasc aige é a oscailt.
+556|Chun comhad a thabhairt do do chuid IS, tapáil an móide in aice leis an mbosca teachtaireachta, agus ansin Comhaid. Ar fhormhór na nguthán, tá do stóras néil ansin freisin. Ar ríomhaire, íoslódáil an comhad ar dtús.
+557|Pionnáil ag an mbarr
+558|Díphionnáil
+559|Téigh chuig an teachtaireacht is déanaí
+560|Athraigh agus fiafraigh arís
+561|Caint
+562|Cuir deireadh leis an gcaint
+563|Clófhoireann
+564|Soiléir agus éasca le léamh
+565|Cruthaigh pictiúr
+566|Taighde domhain
+567|Smaoinigh níos faide
+568|Déan staidéar agus foghlaim
+569|Stíl scríbhneoireachta
+570|Foirmiúil
+571|Cairdiúil
+572|Focail shimplí
+573|Scríobh a ndeirim
+574|Sábháilte in {place}
+575|Chun pictiúr a chruthú, teastaíonn d’eochair ChatGPT nó Gemini féin uait. Gearrann an comhlacht táille ar gach pictiúr.
+576|Tá an comhlacht atá taobh thiar de {ai} ag iarraidh do chuntas a fhíorú sula gcruthaíonn sé pictiúir. Déanann tú é sin ar a shuíomh, san áit a bhfuair tú an eochair.
+1001|Do chód CollabRater
+1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
+1003|Síniú isteach i CollabRater
+1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
+1005|Tá do chuntas CollabRater réidh
+1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
