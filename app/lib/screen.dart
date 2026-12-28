@@ -177,7 +177,8 @@ class _MainScreenState extends State<MainScreen> {
     };
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
-      if (w.settings.readAloud) _read([m]);
+      // While talking, the answers are read together once they are all in.
+      if (w.settings.readAloud && !_talking) _read([m]);
     };
   }
 
@@ -251,6 +252,57 @@ class _MainScreenState extends State<MainScreen> {
     if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
       _message.text = words;
       setState(() => _files.addAll(files));
+    }
+  }
+
+  /// True while the user and the AIs talk back and forth.
+  bool _talking = false;
+
+  void _endTalk() {
+    if (!_talking) return;
+    setState(() => _talking = false);
+    speech.stop();
+  }
+
+  Future<void> _talk() async {
+    final t = T.of(context);
+    if (_talking) return _endTalk();
+    if (w.busy) return;
+    if (!w.settings.voiceNoticeSeen) {
+      if (!await confirm(context, t.voiceNoticePhone, t.next) || !mounted) return;
+      w.settings.voiceNoticeSeen = true;
+      w.changed();
+    }
+    final language = Localizations.localeOf(context).toLanguageTag();
+    final chat = w.current!;
+    final alone = _private;
+    await speech.stop();
+    setState(() => _talking = true);
+    try {
+      await converse<Message>(
+        // Help comes first in a crisis, and a voice never talks over it.
+        going: () => mounted && _talking && w.current == chat && _private == alone && !chat.crisis,
+        listen: () async {
+          speech.speaking.value = 'user';
+          try {
+            return await listenOnAndroid(language);
+          } finally {
+            speech.speaking.value = null;
+          }
+        },
+        ask: (words) async {
+          List<Message> said() => alone == null ? chat.messages : (chat.privates[alone] ?? const []);
+          final before = said().length;
+          _message.text = words;
+          await _send();
+          return [for (final m in said().skip(before)) if (m.isAi && m.text.isNotEmpty) m];
+        },
+        read: _read,
+      );
+    } on PlatformException {
+      if (mounted) tell(context, t.useKeyboardMic);
+    } finally {
+      if (mounted) setState(() => _talking = false);
     }
   }
 
@@ -1315,7 +1367,10 @@ class _MainScreenState extends State<MainScreen> {
           // Linux has no voice typing of its own to open.
           if (!Platform.isLinux) IconButton(tooltip: t.speak, color: Colors.black, icon: const Icon(Icons.mic_none), onPressed: _mic),
           if (w.busy || w.teamGoing)
-            IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: w.stop),
+            IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: () {
+              _endTalk();
+              w.stop();
+            }),
           // While a team works in the background, the user can keep talking.
           if (!w.busy)
             IconButton.filled(key: const Key('send'), tooltip: t.send, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.arrow_upward), onPressed: _send),
@@ -1336,6 +1391,14 @@ class _MainScreenState extends State<MainScreen> {
             ],
             onChanged: (v) => setState(() => _to = v),
           ),
+          // Android's own voice window says when the user has finished. The other systems don't yet.
+          if (Platform.isAndroid && speech.works && !tight)
+            ActionChip(
+              key: const Key('talk'),
+              avatar: Icon(_talking ? Icons.call_end : Icons.record_voice_over_outlined, size: 18),
+              label: Text(_talking ? t.talkEnd : t.talk),
+              onPressed: w.busy && !_talking ? null : _talk,
+            ),
           // On a small phone this is under the conversation controls.
           if (MediaQuery.sizeOf(context).height >= 600) _leftBox(context, t),
           // On a short screen the team job is in the menu, so the chat keeps its room.

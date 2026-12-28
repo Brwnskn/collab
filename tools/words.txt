@@ -493,3 +493,5 @@ pin|Pin to the top|Oben anheften
 unpin|Unpin|Nicht mehr anheften
 toNewest|Go to the newest message|Zur neuesten Nachricht
 askAgain|Change and ask again|Ändern und neu fragen
+talk|Talk|Sprechen
+talkEnd|End the talk|Gespräch beenden

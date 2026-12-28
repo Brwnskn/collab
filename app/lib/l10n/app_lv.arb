@@ -548,5 +548,7 @@
   "pin": "Pin to the top",
   "unpin": "Unpin",
   "toNewest": "Go to the newest message",
-  "askAgain": "Change and ask again"
+  "askAgain": "Change and ask again",
+  "talk": "Talk",
+  "talkEnd": "End the talk"
 }

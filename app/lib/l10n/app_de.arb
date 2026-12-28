@@ -548,5 +548,7 @@
   "pin": "Oben anheften",
   "unpin": "Nicht mehr anheften",
   "toNewest": "Zur neuesten Nachricht",
-  "askAgain": "Ändern und neu fragen"
+  "askAgain": "Ändern und neu fragen",
+  "talk": "Sprechen",
+  "talkEnd": "Gespräch beenden"
 }

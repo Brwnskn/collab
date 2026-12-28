@@ -25,6 +25,23 @@ List<Map<String, String>> nearVoices(List<Map<String, String>> all, Locale local
   return mine;
 }
 
+/// A spoken conversation: listen, send, read the answers aloud, and listen again.
+/// It ends when the user says nothing, when nothing comes back to read, or when [going] turns false.
+Future<void> converse<M>({
+  required bool Function() going,
+  required Future<String?> Function() listen,
+  required Future<List<M>> Function(String words) ask,
+  required Future<void> Function(List<M> answers) read,
+}) async {
+  while (going()) {
+    final words = (await listen())?.trim() ?? '';
+    if (words.isEmpty || !going()) return;
+    final answers = await ask(words);
+    if (answers.isEmpty || !going()) return;
+    await read(answers);
+  }
+}
+
 /// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
   FlutterTts? _tts;

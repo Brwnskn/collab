@@ -1554,6 +1554,23 @@ void main() {
       await close(tester, world);
     });
 
+    test('a spoken conversation goes back and forth until the user is quiet or ends it', () async {
+      final heard = ['Hello', 'And then?', ''];
+      final log = <String>[];
+      await converse<String>(going: () => true, listen: () async => heard.removeAt(0), ask: (s) async {
+        log.add('ask $s');
+        return ['answer'];
+      }, read: (a) async => log.add('read'));
+      expect(log, ['ask Hello', 'read', 'ask And then?', 'read']);
+      var on = true;
+      log.clear();
+      await converse<String>(going: () => on, listen: () async => 'Hi', ask: (s) async {
+        on = false;
+        return ['answer'];
+      }, read: (a) async => log.add('read'));
+      expect(log, isEmpty, reason: 'nothing is read after the user ends it');
+    });
+
     test('a shared document is read by its link, and only from the right places', () async {
       const id = '1AbCdEfGhIjKlMnOpQrStUvWxYz012345';
       expect('${sharedFile('docs.google.com/document/d/$id/edit?usp=sharing')!.at}', 'https://docs.google.com/document/d/$id/export?format=txt');

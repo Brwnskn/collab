@@ -273,6 +273,12 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 3. In CollabRater, open the menu, tap Attachments, then Zoom, then Start a new call.
 4. In Zoom, copy the invitation link and send it to the others.
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
+## Talk with your AIs
+This works on Android phones and tablets.
+1. Tap Talk under the message box.
+2. Say what you want. When you stop speaking, it is sent.
+3. The AIs answer aloud, each in its own voice. Then it is your turn again.
+To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. Your words are heard by your phone's own voice service.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:

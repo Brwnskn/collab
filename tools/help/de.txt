@@ -257,6 +257,12 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 3. Öffne in CollabRater das Menü und tippe auf „Zusätze“, dann auf Zoom, dann auf „Neuen Anruf starten“.
 4. Kopiere in Zoom den Einladungslink und schick ihn den anderen.
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
+## Mit deinen KIs sprechen
+Das geht auf Android-Handys und -Tablets.
+1. Tippe unter dem Nachrichtenfeld auf „Sprechen“.
+2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
+3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
+Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Deine Worte hört der Sprachdienst deines Handys.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:

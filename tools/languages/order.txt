@@ -558,3 +558,5 @@ pin
 unpin
 toNewest
 askAgain
+talk
+talkEnd
