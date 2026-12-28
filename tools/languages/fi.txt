@@ -585,6 +585,8 @@
 593|kirjeen kääntäminen
 594|kirjoittaminen thaiksi, indonesiaksi tai vietnamiksi
 595|Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
+596|Näillä tekoälyillä on samankaltaiset värit. Valitse yhdelle niistä toinen väri, jotta erotat ne toisistaan.
+597|Tämä väri on vain nyt käytössä. Kun poistut tästä keskustelusta, tekoäly saa oman värinsä takaisin.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

@@ -585,6 +585,8 @@
 593|egy levél lefordítása
 594|írás thai, indonéz vagy vietnámi nyelven
 595|Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.
+596|Ezeknek az MI-knek hasonló a színük. Válassz másik színt az egyiknek, hogy meg tudd különböztetni őket.
+597|Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

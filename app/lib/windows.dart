@@ -117,7 +117,7 @@ class AiWindows extends StatelessWidget {
   Widget _ai(BuildContext context, Chat c, Seat seat, bool thin, int lines) {
     final t = T.of(context);
     final ai = aiById(seat.ai);
-    final fill = aiColor(seat.ai, w.settings.colors);
+    final fill = Color(palette[w.placeOf(seat.ai)]);
     final color = onColor(fill);
     final working = w.thinking == seat.ai || (c.team?.jobs.any((j) => j.manager == seat.ai && j.going) ?? false) || c.quick.any((j) => j.manager == seat.ai && j.going);
     // What an AI says in private never shows here.

@@ -66,6 +66,7 @@ Nic się nie zatrzymuje, gdy ekran się zamyka. AI pracują dalej, a wpisane prz
 Każda AI ma własny kolor. Jej ramka i wiadomości mają go w tle, a jej nazwa też jest zawsze widoczna. Na ciemnych kolorach litery stają się białe. Twoja ramka i twoje wiadomości są białe z czarnymi literami.
 Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziwi ludzie. Dotknij twarzy, aby otworzyć rozmowę z tą AI.
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
+Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
 Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny osiem.
 ## Cztery przyciski pod nazwą AI

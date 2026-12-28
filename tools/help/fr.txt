@@ -66,6 +66,7 @@ Rien ne s’arrête quand un écran se ferme. Les IA continuent, et les mots que
 Chaque IA a sa propre couleur. Sa case et ses messages ont cette couleur en fond, et son nom est toujours visible. Sur les couleurs sombres, les mots deviennent blancs. Ta case et tes messages sont blancs avec des mots noirs.
 Les petits visages en haut ont les mêmes couleurs. Ils sont dessinés, ce ne sont pas de vraies personnes. Touche un visage pour ouvrir la conversation de cette IA.
 Pour changer la couleur d’une IA, ouvre le menu, touche son nom sous la Table ronde, touche Couleur et choisis-en une parmi 160. Pour voir la couleur de tous les chatbots, ouvre le menu, touche Plus, puis Couleurs des chatbots. Les messages déjà écrits gardent leur couleur.
+Quand deux IA à la table se ressemblent, l’application en rend une plus claire et une plus foncée. À partir de trois, elle te demande de choisir une autre couleur pour l’une d’elles. Quand tu quittes la discussion, chaque IA reprend sa propre couleur.
 ## Ajouter ou retirer une IA
 Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Le forfait gratuit a trois places pour les IA, le forfait payant en a huit.
 ## Les quatre boutons sous le nom d’une IA

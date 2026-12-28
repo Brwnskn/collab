@@ -66,6 +66,7 @@ Zavřením obrazovky se nic nezastaví. AI pracují dál a slova, která jsi nap
 Každá AI má vlastní barvu. Její rámeček a zprávy ji mají na pozadí a vždy je vidět i její jméno. Na tmavých barvách se písmo změní na bílé. Tvůj rámeček a tvoje zprávy jsou bílé s černým písmem.
 Malé obličeje nahoře mají stejné barvy. Jsou nakreslené, nejsou to skuteční lidé. Klepni na obličej a otevře se rozhovor s tou AI.
 Chceš-li změnit barvu AI, otevři nabídku, klepni na jméno AI pod Kulatým stolem, klepni na Barva a vyber jednu ze 160. Chceš-li vidět barvu každého chatbota, otevři nabídku, klepni na Více a pak na Barvy chatbotů. Zprávy, které už napsala, si nechají barvu, kterou měly.
+Když si jsou dvě AI u stolu podobné, aplikace jednu zesvětlí a druhou ztmaví. U tří a více tě požádá, ať pro jednu z nich vybereš jinou barvu. Když z chatu odejdeš, každá AI dostane zpět svou vlastní barvu.
 ## Přidání nebo odebrání AI
 Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif osm.
 ## Čtyři tlačítka pod jménem AI

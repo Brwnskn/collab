@@ -66,6 +66,7 @@ Mikään ei pysähdy, kun näkymä sulkeutuu. Tekoälyt jatkavat työtään, ja 
 Jokaisella tekoälyllä on oma värinsä. Sen ruudussa ja viesteissä on tämä väri taustalla, ja myös sen nimi näkyy aina. Tummilla väreillä teksti muuttuu valkoiseksi. Oma ruutusi ja omat viestisi ovat valkoisia, ja niissä on musta teksti.
 Ylhäällä olevilla pienillä kasvoilla on samat värit. Ne on piirretty, eivätkä ne ole oikeita ihmisiä. Avaa keskustelu tekoälyn kanssa napauttamalla kasvoja.
 Vaihda tekoälyn väri avaamalla valikko, napauttamalla tekoälyn nimeä Pyöreän pöydän alla, napauttamalla Väri ja valitsemalla yksi 160 väristä. Näet jokaisen chatbotin värin avaamalla valikon ja napauttamalla Lisää ja sitten Chatbottien värit. Tekoälyn jo kirjoittamat viestit säilyttävät entisen värinsä.
+Kun kaksi pöydän tekoälyä näyttää samalta, sovellus tekee toisesta vaaleamman ja toisesta tummemman. Jos niitä on kolme tai enemmän, se pyytää sinua valitsemaan yhdelle toisen värin. Kun poistut keskustelusta, jokainen tekoäly saa oman värinsä takaisin.
 ## Lisää tai poista tekoäly
 Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa kahdeksan.
 ## Neljä painiketta tekoälyn nimen alla

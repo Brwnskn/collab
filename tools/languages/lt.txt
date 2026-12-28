@@ -585,6 +585,8 @@
 593|išversti laišką
 594|rašyti tajų, indoneziečių ar vietnamiečių kalba
 595|Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.
+596|Šių DI spalvos panašios. Pasirink vienam iš jų kitą spalvą, kad galėtum juos atskirti.
+597|Ši spalva galioja tik dabar. Kai išeisi iš šio pokalbio, DI vėl bus savo spalvos.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

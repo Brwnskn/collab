@@ -66,6 +66,7 @@ Nič se ne ustavi, ko se zaslon zapre. UI delajo naprej, besede, ki jih že ima�
 Vsaka UI ima svojo barvo. Njen okvir in njena sporočila imajo to barvo v ozadju, vedno pa je prikazano tudi njeno ime. Na temnih barvah črke postanejo bele. Tvoj okvir in tvoja sporočila so beli s črnimi črkami.
 Majhni obrazi na vrhu imajo iste barve. Narisani so, niso resnični ljudje. Tapni obraz, da odpreš pogovor s to UI.
 Če želiš spremeniti barvo UI, odpri meni, tapni ime UI pod Okroglo mizo, tapni Barva in izberi eno od 160. Če želiš videti barvo vsakega klepetalnega robota, odpri meni, tapni Več in nato Barve klepetalnih robotov. Sporočila, ki jih je že napisala, obdržijo prejšnjo barvo.
+Ko sta si dva UI za mizo podobna, aplikacija enega posvetli in drugega potemni. Pri treh ali več te prosi, da za enega izbereš drugo barvo. Ko zapustiš klepet, vsak UI dobi nazaj svojo barvo.
 ## Dodaj ali odstrani UI
 Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa osem.
 ## Štirje gumbi pod imenom UI

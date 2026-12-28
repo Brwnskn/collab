@@ -585,6 +585,8 @@
 593|kirja tõlkimine
 594|kirjutamine tai, indoneesia või vietnami keeles
 595|Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.
+596|Nendel TI-del on sarnased värvid. Vali ühele neist teine värv, et saaksid neil vahet teha.
+597|See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

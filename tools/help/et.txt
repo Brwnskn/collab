@@ -66,6 +66,7 @@ Vaate sulgumisel ei peatu midagi. TI-d töötavad edasi ja sinu kirjutatud sõna
 Igal TI-l on oma värv. Tema kasti ja sõnumite taust on seda värvi ning alati on näha ka tema nimi. Tumedatel värvidel muutub tekst valgeks. Sinu enda kast ja sõnumid on valged musta tekstiga.
 Üleval olevatel väikestel nägudel on samad värvid. Need on joonistatud, mitte päris inimesed. Puuduta nägu, et avada vestlus selle TI-ga.
 TI värvi muutmiseks ava menüü, puuduta TI nime Ümarlaua all, puuduta Värv ja vali üks 160-st. Kõigi vestlusrobotite värvide nägemiseks ava menüü, puuduta Veel ja seejärel Vestlusrobotite värvid. Sõnumid, mille ta on juba kirjutanud, säilitavad oma endise värvi.
+Kui kaks TI-d laua ääres on sarnased, teeb rakendus ühe heledamaks ja teise tumedamaks. Kui neid on kolm või rohkem, palub see sul ühele neist teise värvi valida. Kui vestlusest lahkud, saab iga TI oma värvi tagasi.
 ## Lisa või eemalda TI
 Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises kaheksa.
 ## Neli nuppu TI nime all

@@ -66,6 +66,7 @@ Inget stannar när en skärm stängs. AI:erna arbetar vidare och orden du har sk
 Varje AI har sin egen färg. Dess ruta och meddelanden har den färgen som bakgrund, och namnet visas också alltid. På mörka färger blir texten vit. Din egen ruta och dina meddelanden är vita med svart text.
 De små ansiktena högst upp har samma färger. De är tecknade, inte riktiga människor. Tryck på ett ansikte för att öppna samtalet med den AI:n.
 Vill du byta färg på en AI öppnar du menyn, trycker på AI:ns namn under Runda bordet, trycker på Färg och väljer en av 160. Vill du se färgen för varje chattbot öppnar du menyn, trycker på Mer och sedan på Chattbotarnas färger. Meddelanden som den redan har skrivit behåller färgen de hade.
+När två AI:er vid bordet liknar varandra gör appen den ena ljusare och den andra mörkare. Är de tre eller fler ber appen dig välja en annan färg till en av dem. När du lämnar chatten får varje AI tillbaka sin egen färg.
 ## Lägg till eller ta bort en AI
 Vill du lägga till en AI trycker du på Välj dina AI:er under Runda bordet och markerar den. Vill du ta bort en trycker du på X i dess ruta. En AI är alltid kvar. Vänta först tills AI:erna har svarat klart. Gratisabonnemanget har tre platser för AI:er och betalabonnemanget har åtta.
 ## De fyra knapparna under en AI:s namn

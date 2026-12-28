@@ -576,5 +576,7 @@
   "exGptOss": "correggere un piccolo pezzo di codice",
   "exMistral": "tradurre una lettera",
   "exSea": "scrivere in thailandese, indonesiano o vietnamita",
-  "aisCare": "Per il diritto o la medicina, una risposta è solo un punto di partenza. Chiedi a un avvocato o a un medico."
+  "aisCare": "Per il diritto o la medicina, una risposta è solo un punto di partenza. Chiedi a un avvocato o a un medico.",
+  "colorsAlike": "Queste IA hanno colori simili. Scegli un altro colore per una di loro, così puoi distinguerle.",
+  "colorForNow": "Questo colore vale solo per ora. Quando esci da questa chat, l’IA torna al suo colore."
 }

@@ -576,5 +576,7 @@
   "exGptOss": "píosa beag cóid a dheisiú",
   "exMistral": "litir a aistriú",
   "exSea": "scríobh sa Téalainnis, san Indinéisis nó sa Vítneaimis",
-  "aisCare": "I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir."
+  "aisCare": "I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.",
+  "colorsAlike": "Tá dathanna cosúla ag na IS seo. Roghnaigh dath eile do cheann acu, chun gur féidir leat iad a aithint óna chéile.",
+  "colorForNow": "Níl an dath seo ann ach anois. Nuair a fhágann tú an comhrá seo, filleann an IS ar a dath féin."
 }

@@ -17,3 +17,11 @@
 | No. | Question |
 | --- | --- |
 | Q03 | GitHub has stopped building: raise the spending limit, or wait for the free allowance? |
+
+## More from Carl, Dec 28, 2026
+| No. | Decision |
+| --- | --- |
+| D11 | GitHub builds only when Carl says so. One Android build next. |
+| D12 | The app says plainly that not all AIs are the same, and shows each one's strengths with an example. |
+| D13 | Colors at the table must always be easy to tell apart. Two alike: the app makes one lighter and one darker. Three or more: the app asks the user to change one. All of it ends with the session, and each AI gets its own color back by itself. |
+| D14 | The AI list goes by region, in color blocks from yellow to blue, with company, link and paid or free, and says that CollabRater is not an AI company and does not pay for AI services. Carl sees the names before the list goes into the app. |

@@ -66,6 +66,7 @@ Intet stopper, når en skærm lukker. AI’erne arbejder videre, og de ord, du h
 Hver AI har sin egen farve. Dens boks og beskeder har farven som baggrund, og dens navn vises også altid. På mørke farver bliver teksten hvid. Din egen boks og dine beskeder er hvide med sort tekst.
 De små ansigter øverst har de samme farver. De er tegnede, ikke rigtige mennesker. Tryk på et ansigt for at åbne samtalen med den AI.
 Vil du ændre en AI’s farve, så åbn menuen, tryk på AI’ens navn under Det runde bord, tryk på Farve, og vælg en af de 160. Vil du se hver chatbots farve, så åbn menuen, tryk på Mere og derefter på Chatbotfarver. Beskeder, den allerede har skrevet, beholder den farve, de havde.
+Når to AI’er ved bordet ligner hinanden, gør appen den ene lysere og den anden mørkere. Er der tre eller flere, beder den dig vælge en anden farve til en af dem. Når du forlader chatten, får hver AI sin egen farve igen.
 ## Tilføj eller fjern en AI
 Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har otte.
 ## De fire knapper under en AI’s navn

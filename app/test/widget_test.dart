@@ -1400,6 +1400,56 @@ void main() {
     expect(aiColor('claude', const {'claude': 999}), aiColor('claude', const {}));
   });
 
+  test('two AIs that look alike go lighter and darker, and get their own colors back', () async {
+    int own(String ai) => colorPlace(ai, const {});
+    Map<String, int> at(List<String> ais, [Map<String, int> chosen = const {}, Map<String, int> now = const {}]) => tableColors(ais, chosen, now);
+    // The usual three look different, so nothing changes.
+    expect(at(['chatgpt', 'claude', 'gemini']), {'chatgpt': own('chatgpt'), 'claude': own('claude'), 'gemini': own('gemini')});
+    // Two greens: the lighter one goes lighter and the darker one darker, whoever sits first.
+    for (final ais in [['chatgpt', 'gpt-oss', 'claude'], ['gpt-oss', 'claude', 'chatgpt']]) {
+      expect(at(ais), {'chatgpt': 82, 'gpt-oss': 88, 'claude': own('claude')});
+    }
+    // The same color twice still ends up as two.
+    expect(at(['chatgpt', 'claude'], {'claude': 85}).values.toSet(), hasLength(2));
+    expect(alikeGroups(at(['chatgpt', 'claude', 'gemini'])), isEmpty);
+    // Every table of three, wherever they sit, has colors that can be told apart. So does a full paid table.
+    final ids = [...allAis, ...laterAis].map((a) => a.id).toList();
+    void apart(List<String> ais) {
+      final places = at(ais);
+      for (final a in ais) {
+        for (final b in ais) {
+          if (a != b) expect(colorDistance(places[a]!, places[b]!), greaterThanOrEqualTo(tooClose), reason: '$a and $b in $ais');
+        }
+      }
+    }
+
+    for (var i = 0; i < ids.length; i++) {
+      for (var j = i + 1; j < ids.length; j++) {
+        for (var k = j + 1; k < ids.length; k++) {
+          apart([ids[i], ids[j], ids[k]]);
+        }
+      }
+    }
+    apart(allAis.take(8).map((a) => a.id).toList());
+
+    final w = await workspace();
+    final chat = w.current!..seats = [Seat('chatgpt'), Seat('claude'), Seat('gemini')];
+    expect(w.alikeAis, isEmpty);
+    // Three alike: the app asks. The user's answer counts only while this chat is open.
+    w.settings.colors.addAll({'claude': 84, 'gemini': 86});
+    expect(w.alikeAis, unorderedEquals(['chatgpt', 'claude', 'gemini']));
+    expect({for (final s in chat.seats) w.placeOf(s.ai)}, hasLength(3));
+    w.setColorForNow('claude', 24);
+    expect(w.alikeAis, isEmpty);
+    expect(w.placeOf('claude'), 24);
+    expect(w.settings.colors['claude'], 84, reason: 'nothing is saved');
+    w.current = Chat(title: 'Another', seats: [Seat('claude')], lead: 'claude');
+    expect(w.placeOf('claude'), 84);
+    w.current = chat;
+    expect(w.placeOf('claude'), isNot(24), reason: 'leaving the chat ended it');
+    w.dispose();
+  });
+
   test('old messages keep their color, and the chat says who left and joined', () async {
     final w = await workspace();
     final c = w.current!;

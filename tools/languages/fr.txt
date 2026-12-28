@@ -357,6 +357,8 @@
 593|traduire une lettre
 594|écrire en thaï, en indonésien ou en vietnamien
 595|Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.
+596|Ces IA ont des couleurs qui se ressemblent. Choisis une autre couleur pour l’une d’elles afin de bien les distinguer.
+597|Cette couleur ne vaut que pour maintenant. Quand tu quittes cette discussion, l’IA reprend sa propre couleur.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

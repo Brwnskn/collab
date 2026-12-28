@@ -66,6 +66,7 @@ Nichts hält an, wenn sich ein Bildschirm schließt. Die KIs arbeiten weiter, un
 Jede KI hat ihre eigene Farbe. Ihr Feld und ihre Nachrichten haben diese Farbe als Hintergrund, und ihr Name steht immer dabei. Auf dunklen Farben ist die Schrift weiß. Dein eigenes Feld und deine Nachrichten sind weiß mit schwarzer Schrift.
 Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeigen keine echten Menschen. Tippe auf ein Gesicht, um das Gespräch dieser KI zu öffnen.
 Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
+Wenn zwei KIs am Tisch ähnlich aussehen, macht die App eine heller und eine dunkler. Bei drei oder mehr bittet sie dich, für eine davon eine andere Farbe zu wählen. Wenn du den Chat verlässt, bekommt jede KI ihre eigene Farbe zurück.
 ## Eine KI hinzufügen oder entfernen
 Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte acht.
 ## Die vier Tasten unter dem Namen einer KI

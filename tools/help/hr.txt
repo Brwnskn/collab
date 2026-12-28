@@ -66,6 +66,7 @@ Ništa ne staje kad se zaslon zatvori. AI rade dalje, a napisane riječi ostaju 
 Svaka AI ima svoju boju. Njezin okvir i poruke imaju tu boju u pozadini, a uvijek se vidi i njezino ime. Na tamnim bojama slova postaju bijela. Tvoj okvir i tvoje poruke bijeli su s crnim slovima.
 Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice da otvoriš razgovor s tom AI.
 Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
+Kad su dvije AI za stolom slične, aplikacija jednu posvijetli, a drugu potamni. Ako ih je tri ili više, zamolit će te da za jednu odabereš drugu boju. Kad napustiš razgovor, svaka se AI vraća na svoju boju.
 ## Dodaj ili ukloni AI
 Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima osam.
 ## Četiri gumba ispod imena AI

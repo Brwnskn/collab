@@ -424,6 +424,41 @@ class Workspace extends ChangeNotifier {
     changed();
   }
 
+  // --- Colors at the table ---
+
+  /// Colors that count only while this chat is open. They are never saved, so every AI gets its own color back by itself.
+  final _colorsForNow = <String, int>{};
+  Chat? _colorsOf;
+  Map<String, int> get _nowColors {
+    if (!identical(_colorsOf, current)) {
+      _colorsOf = current;
+      _colorsForNow.clear();
+    }
+    return _colorsForNow;
+  }
+
+  List<String> get _atTable => [for (final s in current?.seats ?? const <Seat>[]) s.ai];
+
+  /// The place in the palette of an AI's color in the open chat.
+  int placeOf(String ai) => tableColors(_atTable, settings.colors, _nowColors)[ai] ?? colorPlace(ai, settings.colors);
+
+  /// A message keeps the color it was written in. If that is the AI's own color, it follows the table's color for now.
+  int placeOfMessage(Message m) {
+    final written = m.color ?? aiColors[m.who] ?? 156;
+    return written == colorPlace(m.who, settings.colors) ? placeOf(m.who) : written;
+  }
+
+  /// Three or more AIs that look alike. The app then asks the user to pick another color for one.
+  List<String> get alikeAis {
+    final now = _nowColors;
+    return alikeGroups({for (final ai in _atTable) ai: now[ai] ?? colorPlace(ai, settings.colors)}).where((g) => g.length > 2).firstOrNull ?? const [];
+  }
+
+  void setColorForNow(String ai, int place) {
+    _nowColors[ai] = place;
+    changed();
+  }
+
   /// Puts another AI in the same place, with the same job, and the lead if it had that.
   void replaceAi(Chat c, String old, String ai) {
     final at = c.seats.indexWhere((s) => s.ai == old);

@@ -576,5 +576,7 @@
   "exGptOss": "corrigir um pequeno pedaço de código",
   "exMistral": "traduzir uma carta",
   "exSea": "escrever em tailandês, indonésio ou vietnamita",
-  "aisCare": "Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico."
+  "aisCare": "Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico.",
+  "colorsAlike": "Estas IA têm cores parecidas. Escolhe outra cor para uma delas, para as conseguires distinguir.",
+  "colorForNow": "Esta cor é só para agora. Quando saíres desta conversa, a IA volta à sua própria cor."
 }

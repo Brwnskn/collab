@@ -688,7 +688,7 @@ class _MainScreenState extends State<MainScreen> {
                 key: Key('face-${seat.ai}'),
                 borderRadius: BorderRadius.circular(10),
                 onTap: () => _tapWindow(seat.ai),
-                child: Padding(padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 7), child: AiFace(seat.ai, aiColor(seat.ai, w.settings.colors))),
+                child: Padding(padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 7), child: AiFace(seat.ai, Color(palette[w.placeOf(seat.ai)]))),
               ),
             ),
           ),
@@ -885,7 +885,7 @@ class _MainScreenState extends State<MainScreen> {
 
   /// Tapping an AI's name shows its four buttons, its bots, and what else can be changed about it.
   Widget _seat(BuildContext context, T t, Chat c, Seat seat, VoidCallback leave) {
-    final fill = aiColor(seat.ai, w.settings.colors);
+    final fill = Color(palette[w.placeOf(seat.ai)]);
     final ink = onColor(fill);
     final name = aiById(seat.ai).name;
     final open = _unfolded.contains(seat.ai);
@@ -986,7 +986,7 @@ class _MainScreenState extends State<MainScreen> {
   /// A screen for the user and one AI. The other AIs never receive what is said here.
   Widget _privateScreen(BuildContext context, T t, String ai, double left) {
     final c = w.current!;
-    final fill = aiColor(ai, w.settings.colors);
+    final fill = Color(palette[w.placeOf(ai)]);
     final ink = onColor(fill);
     final name = aiById(ai).name;
     final tight = left < 420;
@@ -1106,6 +1106,12 @@ class _MainScreenState extends State<MainScreen> {
                   constraints: const BoxConstraints(maxWidth: 820),
                   child: Gap(space: 14, [
                     if (c.temporary) Note(t.temporaryNote, icon: Icons.visibility_off_outlined),
+                    // The app asks by itself when too many colors look alike.
+                    if (w.alikeAis case final alike when alike.isNotEmpty)
+                      Note(t.colorsAlike, key: const Key('colorsAlike'), icon: Icons.palette_outlined, action: Wrap(spacing: 8, children: [
+                        for (final ai in alike)
+                          TextButton(key: Key('forNow-$ai'), onPressed: () => showColors(this.context, w, ai, forNow: true), child: Text(aiById(ai).name)),
+                      ])),
                     if (window != null && !c.messages.any((m) => m.who == window))
                       Text(t.goodFor(aiById(window).good.map((g) => goodWord(t, g)).join(', '))),
                     if (c.messages.isEmpty && window == null) ...[
@@ -1159,7 +1165,7 @@ class _MainScreenState extends State<MainScreen> {
 
   /// The top of an open window. Tapping it closes the window again.
   Widget _windowTop(BuildContext context, T t, Chat c, String ai, {required bool room}) {
-    final fill = aiColor(ai, w.settings.colors);
+    final fill = Color(palette[w.placeOf(ai)]);
     final color = onColor(fill);
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -1257,7 +1263,7 @@ class _MainScreenState extends State<MainScreen> {
           color: colors.surface,
           action: doc == null ? null : FilledButton(key: Key('openWork-${doc.id}'), onPressed: () => _openBoard('editor', doc: doc, list: true), child: Text(t.open)));
     }
-    final fill = messageColor(m);
+    final fill = Color(palette[w.placeOfMessage(m)]);
     final color = own ? onColor(fill) : colors.primary;
     return Container(
       decoration: BoxDecoration(

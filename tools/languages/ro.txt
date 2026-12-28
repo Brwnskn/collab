@@ -585,6 +585,8 @@
 593|traducerea unei scrisori
 594|scrierea în thailandeză, indoneziană sau vietnameză
 595|În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
+596|Aceste IA-uri au culori asemănătoare. Alege altă culoare pentru unul dintre ele, ca să le poți deosebi.
+597|Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

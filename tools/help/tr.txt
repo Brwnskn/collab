@@ -66,6 +66,7 @@ Bir ekran kapandığında hiçbir şey durmaz. Yapay zekâlar çalışmayı sür
 Her yapay zekânın kendi rengi vardır. Kutusunun ve mesajlarının arkasında o renk olur, adı da her zaman görünür. Koyu renklerde yazı beyaza döner. Senin kutun ve mesajların siyah yazılı ve beyazdır.
 Üstteki küçük yüzler de aynı renklerdedir. Çizimdirler, gerçek insanlar değildir. O yapay zekânın konuşmasını açmak için yüze dokun.
 Bir yapay zekânın rengini değiştirmek için menüyü aç, Yuvarlak Masa’nın altında adına dokun, Renk’e dokun ve 160 renkten birini seç. Her sohbet botunun rengini görmek için menüyü aç, Diğer’e, sonra Sohbet botu renkleri’ne dokun. Daha önce yazdığı mesajlar eski renginde kalır.
+Masadaki iki yapay zekâ birbirine benziyorsa uygulama birini daha açık, diğerini daha koyu yapar. Üç veya daha fazlaysa birine başka bir renk seçmeni ister. Sohbetten çıktığında her yapay zekâ kendi rengine döner.
 ## Yapay zekâ ekle veya çıkar
 Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç’e dokun ve istediğini işaretle. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Ücretsiz planda yapay zekâlar için üç, ücretli planda sekiz yer vardır.
 ## Yapay zekânın adının altındaki dört düğme

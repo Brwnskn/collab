@@ -66,6 +66,7 @@ Užsidarius langui niekas nesustoja. DI dirba toliau, o tavo parašyti žodžiai
 Kiekvienas DI turi savo spalvą. Jo langelis ir žinutės turi tos spalvos foną, taip pat visada matomas jo vardas. Ant tamsių spalvų raidės tampa baltos. Tavo langelis ir žinutės yra balti su juodomis raidėmis.
 Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri žmonės. Paliesk veidelį, kad atidarytum pokalbį su tuo DI.
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
+Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
 Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas aštuonias.
 ## Keturi mygtukai po DI vardu

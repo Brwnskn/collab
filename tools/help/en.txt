@@ -70,6 +70,7 @@ Nothing stops when a screen closes. The AIs keep working, and the words you type
 Each AI has its own color. Its box and its messages have that color behind them, and its name is always shown too. On dark colors the words turn white. Your own box and messages are white with black words.
 The small faces at the top have the same colors. They are drawn, not real people. Tap a face to open that AI's conversation.
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
+When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
 To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has eight.
 ## The four buttons under an AI's name

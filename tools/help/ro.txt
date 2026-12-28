@@ -66,6 +66,7 @@ Nimic nu se oprește când se închide un ecran. IA-urile lucrează mai departe,
 Fiecare IA are propria culoare. Caseta și mesajele lui au acea culoare în fundal, iar numele lui apare mereu. Pe culorile închise, literele devin albe. Caseta și mesajele tale sunt albe, cu litere negre.
 Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Apasă pe o față ca să deschizi conversația acelui IA.
 Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
+Când două IA-uri de la masă seamănă, aplicația face unul mai deschis și unul mai închis. Dacă sunt trei sau mai multe, îți cere să alegi altă culoare pentru unul dintre ele. Când ieși din conversație, fiecare IA revine la culoarea lui.
 ## Adaugă sau elimină un IA
 Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are opt.
 ## Cele patru butoane de sub numele unui IA

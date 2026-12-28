@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import 'ai.dart';
@@ -64,6 +66,86 @@ int colorPlace(String ai, Map<String, int> chosen) {
 
 Color aiColor(String ai, Map<String, int> chosen) => Color(palette[colorPlace(ai, chosen)]);
 
+/// How far apart two shades look to the eye, from 0 for the same to about 1.
+double colorDistance(int a, int b) {
+  List<double> look(int place) {
+    final c = palette[place];
+    double part(int shift) {
+      final x = ((c >> shift) & 255) / 255;
+      return x <= .04045 ? x / 12.92 : pow((x + .055) / 1.055, 2.4).toDouble();
+    }
+
+    final r = part(16), g = part(8), b = part(0);
+    final l = pow(.4122214708 * r + .5363325363 * g + .0514459929 * b, 1 / 3).toDouble();
+    final m = pow(.2119034982 * r + .6806995451 * g + .1073969566 * b, 1 / 3).toDouble();
+    final s = pow(.0883024619 * r + .2817188376 * g + .6299787005 * b, 1 / 3).toDouble();
+    return [
+      .2104542553 * l + .793617785 * m - .0040720468 * s,
+      1.9779984951 * l - 2.428592205 * m + .4505937099 * s,
+      .0259040371 * l + .7827717662 * m - .808675766 * s,
+    ];
+  }
+
+  final x = look(a), y = look(b);
+  return sqrt([for (var i = 0; i < 3; i++) (x[i] - y[i]) * (x[i] - y[i])].reduce((p, q) => p + q));
+}
+
+/// Shades nearer than this can be mistaken for each other.
+const tooClose = .13;
+
+/// Shades of one family, or shades the eye takes for each other.
+bool _alike(int a, int b) => a ~/ 10 == b ~/ 10 || colorDistance(a, b) < tooClose;
+
+/// The AIs at one table in groups that look alike. An AI that looks like no other is not in here.
+List<List<String>> alikeGroups(Map<String, int> places) {
+  final left = [...places.keys];
+  final groups = <List<String>>[];
+  while (left.isNotEmpty) {
+    final group = [left.removeAt(0)];
+    for (var i = 0; i < group.length; i++) {
+      final near = [for (final ai in left) if (_alike(places[group[i]]!, places[ai]!)) ai];
+      group.addAll(near);
+      left.removeWhere(near.contains);
+    }
+    if (group.length > 1) groups.add(group);
+  }
+  return groups;
+}
+
+/// The colors at the table right now. When AIs look alike, the lighter one goes lighter and the darker one darker.
+/// What the user picked for this session, in [session], stays as picked.
+Map<String, int> tableColors(List<String> ais, Map<String, int> chosen, Map<String, int> session) {
+  final places = {for (final ai in ais) ai: session[ai] ?? colorPlace(ai, chosen)};
+  final shown = {...places};
+  for (final group in alikeGroups(places)) {
+    final order = [...group]..sort((a, b) {
+        final byShade = (places[a]! % 10).compareTo(places[b]! % 10);
+        return byShade != 0 ? byShade : ais.indexOf(a).compareTo(ais.indexOf(b));
+      });
+    var clear = true;
+    for (var i = 1; i < order.length; i++) {
+      if (places[order[i]]! % 10 - places[order[i - 1]]! % 10 < 4) clear = false;
+    }
+    if (clear) continue;
+    for (var i = 0; i < order.length; i++) {
+      if (session.containsKey(order[i])) continue;
+      shown[order[i]] = places[order[i]]! ~/ 10 * 10 + 2 + (6 * i / (order.length - 1)).round();
+    }
+  }
+  // Last check: no two may look the same, also on a weak screen, wherever they sit.
+  // One that is still too close takes the shade of its own family that is farthest from all others.
+  for (final ai in ais.reversed) {
+    if (session.containsKey(ai)) continue;
+    double room(int place) => [for (final other in ais) if (other != ai) colorDistance(place, shown[other]!)].fold(9.0, min);
+    if (room(shown[ai]!) >= tooClose) continue;
+    final family = shown[ai]! ~/ 10 * 10;
+    for (var i = family; i < family + 10; i++) {
+      if (room(i) > room(shown[ai]!)) shown[ai] = i;
+    }
+  }
+  return shown;
+}
+
 /// Black words on a color, or white ones when the color is too dark for black.
 Color onColor(Color color) => color.computeLuminance() >= .175 ? Colors.black : Colors.white;
 
@@ -80,7 +162,8 @@ Widget inked(BuildContext context, Color ink, Widget child) {
 }
 
 /// Lets the user give an AI any of the colors, even one another AI has.
-Future<void> showColors(BuildContext context, Workspace w, String ai) => showPanel(
+/// With [forNow], the color counts only until the user leaves the chat.
+Future<void> showColors(BuildContext context, Workspace w, String ai, {bool forNow = false}) => showPanel(
       context,
       '${AppLocalizations.of(context).color} · ${aiById(ai).name}',
       width: 560,
@@ -88,8 +171,9 @@ Future<void> showColors(BuildContext context, Workspace w, String ai) => showPan
         listenable: w,
         builder: (context, _) {
           final word = AppLocalizations.of(context).color;
-          final now = colorPlace(ai, w.settings.colors);
+          final now = forNow ? w.placeOf(ai) : colorPlace(ai, w.settings.colors);
           return Column(mainAxisSize: MainAxisSize.min, children: [
+            if (forNow) Padding(padding: const EdgeInsets.only(bottom: 12), child: Text(AppLocalizations.of(context).colorForNow)),
             for (var row = 0; row < palette.length; row += 10)
               Row(children: [
                 for (var i = row; i < row + 10; i++)
@@ -110,6 +194,7 @@ Future<void> showColors(BuildContext context, Workspace w, String ai) => showPan
                           child: InkWell(
                             key: Key('shade-$i'),
                             onTap: () {
+                              if (forNow) return w.setColorForNow(ai, i);
                               w.settings.colors[ai] = i;
                               w.changed();
                             },

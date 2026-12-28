@@ -576,5 +576,7 @@
   "exGptOss": "pienen koodinpätkän korjaaminen",
   "exMistral": "kirjeen kääntäminen",
   "exSea": "kirjoittaminen thaiksi, indonesiaksi tai vietnamiksi",
-  "aisCare": "Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä."
+  "aisCare": "Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.",
+  "colorsAlike": "Näillä tekoälyillä on samankaltaiset värit. Valitse yhdelle niistä toinen väri, jotta erotat ne toisistaan.",
+  "colorForNow": "Tämä väri on vain nyt käytössä. Kun poistut tästä keskustelusta, tekoäly saa oman värinsä takaisin."
 }

@@ -589,6 +589,8 @@
 593|traducir una carta
 594|escribir en tailandés, indonesio o vietnamita
 595|En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.
+596|Estas IA tienen colores parecidos. Elige otro color para una de ellas y así podrás distinguirlas.
+597|Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater
