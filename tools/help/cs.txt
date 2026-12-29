@@ -173,6 +173,7 @@ Klepni na mikrofon v poli pro zprávu a mluv. Až skončíš, budou tvoje slova 
 Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Poslech odpovědí
 Klepni na Poslechnout pod odpovědí. Chceš-li slyšet všechno, klepni na tlačítko s posuvníky vedle Společný plán a pak na Poslechnout celý chat. Každá AI má vlastní hlas, pokud jich má tvoje zařízení dost. Hlasy a rychlost čtení si vybereš v Nastavení. Klepnutím na Zastavit hlasy čtení ukončíš.
+Android: Odpovědi se čtou v tomto zařízení hlasem vytvořeným počítačem.
 ## Hledání na webu
 Hledání na webu je zapnuté od začátku. Funguje s tvým klíčem pro ChatGPT, Claude, Gemini, Perplexity, GPT-OSS nebo Compound a může stát něco navíc. S bezplatným klíčem Gemini hledat nejde. Vypneš ho tlačítkem s posuvníky vedle Společný plán. Zdroje jsou uvedené pod odpovědí a každý můžeš klepnutím otevřít.
 ## Jedna spojená odpověď

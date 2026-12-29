@@ -178,10 +178,10 @@ Tap the plus button beside the message box. Choose Camera, Photos, Video or File
 Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
 Tap the microphone in the message box and speak. When you stop, your words are in the box. Nothing is sent until you tap Send. To finish sooner, tap the microphone again.
-On Android, CollabRater listens by itself, with your own key (GPT-OSS, Mistral, ChatGPT). That company turns the sound into words. The GPT-OSS key is free. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
+On Android, CollabRater listens by itself, on your device. It needs no key and no internet for that, and the sound never leaves the device. If the app is in another language than English, it needs your own key (GPT-OSS, Mistral, ChatGPT), and that company turns the sound into words. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Hear the answers
 Tap Listen under an answer. To hear everything, tap the controls button beside Shared plan, then Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
-On Android with a Mistral key, the voices come from Mistral. Without one, your device’s own voice speaks.
+Android: The answers are spoken on this device, by a voice made by a computer.
 ## Search the web
 Web search is on from the start. It works with your key for ChatGPT, Claude, Gemini, Perplexity, GPT-OSS or Compound, and it can cost extra. A free Gemini key can’t search. To turn it off, tap the controls button beside Shared plan. The sources are listed under the answer, and you can tap each one to open it.
 ## Get one combined answer
@@ -354,7 +354,7 @@ This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
 1. Tap Talk, below the message box.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
-To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, with your own key (GPT-OSS, Mistral, ChatGPT). That company turns the sound into words. The GPT-OSS key is free. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
+To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, on your device. It needs no key and no internet for that, and the sound never leaves the device. If the app is in another language than English, it needs your own key (GPT-OSS, Mistral, ChatGPT), and that company turns the sound into words. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:
@@ -447,7 +447,7 @@ Check the spelling of your email, then look in your spam folder. Wait a minute b
 ## My key is not accepted
 Copy the whole key again, with no spaces. Check that your account with that company has credit. If it still fails, make a new key on their key page.
 ## The microphone doesn’t work
-Check in your device’s settings that CollabRater may use the microphone. On Android you also need a key (GPT-OSS, Mistral, ChatGPT). On a phone, the microphone on the keyboard works too.
+Check in your device’s settings that CollabRater may use the microphone. On Android, in another language than English, you also need a key (GPT-OSS, Mistral, ChatGPT). On a phone, the microphone on the keyboard works too.
 ## There is no sound
 Turn up the media volume. If the device has no voices, add one in its text-to-speech settings.
 ## My chats are gone

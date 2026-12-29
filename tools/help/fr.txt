@@ -172,7 +172,7 @@ Touche le micro dans la zone de message et parle. Quand tu t’arrêtes, tes mot
 Sur Android, CollabRater écoute lui-même, avec ta propre clé (GPT-OSS, Mistral, ChatGPT). Cette entreprise transforme le son en mots. La clé GPT-OSS est gratuite. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Écouter les réponses
 Touche Écouter sous une réponse. Pour tout écouter, touche le bouton des réglages de discussion à côté de Plan commun, puis Écouter toute la discussion. Chaque IA a sa propre voix si ton appareil en a assez. Tu choisis les voix et la vitesse de lecture dans Réglages. Touche Arrêter les voix pour arrêter.
-Sur Android avec une clé Mistral, les voix viennent de Mistral. Sans elle, c’est la voix de ton appareil qui parle.
+Android: Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
 ## Chercher sur le web
 La recherche web est activée dès le départ. Elle fonctionne avec ta clé pour ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ou Compound, et peut coûter un supplément. Une clé Gemini gratuite ne peut pas chercher. Pour la désactiver, touche le bouton des réglages de discussion à côté de Plan commun. Les sources sont listées sous la réponse, et tu peux ouvrir chacune d’elles.
 ## Obtenir une seule réponse réunie

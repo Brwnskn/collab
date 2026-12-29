@@ -173,6 +173,7 @@ Koppints az üzenetmezőben a mikrofonra, és beszélj. Amikor abbahagyod, a sza
 Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Hallgasd meg a válaszokat
 Koppints egy válasz alatt a Meghallgatás gombra. Ha mindent hallani szeretnél, koppints a Közös terv melletti csúszkás gombra, majd erre: A teljes csevegés meghallgatása. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
+Android: A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
 ## Keresés a weben
 A webes keresés kezdettől be van kapcsolva. A ChatGPT, Claude, Gemini, Perplexity, GPT-OSS vagy Compound kulcsoddal működik, és többe kerülhet. Ingyenes Gemini-kulccsal nem lehet keresni. Kikapcsolni a Közös terv melletti csúszkás gombbal tudod. A források a válasz alatt vannak felsorolva, és mindegyik megnyitható egy koppintással.
 ## Kérj egyetlen egyesített választ

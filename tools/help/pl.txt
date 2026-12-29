@@ -173,6 +173,7 @@ Dotknij mikrofonu w polu wiadomości i mów. Gdy skończysz, twoje słowa będą
 Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Słuchanie odpowiedzi
 Dotknij Posłuchaj pod odpowiedzią. Aby usłyszeć wszystko, dotknij przycisku z suwakami obok Wspólny plan, a potem Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
+Android: Odpowiedzi czyta na tym urządzeniu głos stworzony przez komputer.
 ## Wyszukiwanie w sieci
 Wyszukiwanie w sieci jest włączone od początku. Działa z twoim kluczem do ChatGPT, Claude, Gemini, Perplexity, GPT-OSS lub Compound i może kosztować dodatkowo. Darmowy klucz Gemini nie pozwala wyszukiwać. Wyłączysz je przyciskiem z suwakami obok Wspólny plan. Źródła są wymienione pod odpowiedzią i każde możesz otworzyć dotknięciem.
 ## Jedna połączona odpowiedź

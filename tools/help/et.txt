@@ -173,6 +173,7 @@ Puuduta sõnumikastis mikrofoni ja räägi. Kui lõpetad, on su sõnad kastis. M
 Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Kuula vastuseid
 Puuduta vastuse all Kuula. Kõige kuulamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
+Android: Vastused loeb selles seadmes ette arvutihääl.
 ## Otsi veebist
 Veebiotsing on algusest peale sees. See töötab sinu võtmega, kui kasutad ChatGPT-d, Claude’i, Geminit, Perplexityt, GPT-OSS-i või Compoundi, ja võib maksta lisaks. Tasuta Gemini võtmega ei saa otsida. Väljalülitamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan. Allikad on loetletud vastuse all ja saad igaühe puudutusega avada.
 ## Saa üks ühendatud vastus

@@ -43,3 +43,5 @@
 - **Dec 29, 2026, Carl:** Nothing is called done without a picture of the real app next to the approved design, and until he has seen it himself.
 - **Dec 29, 2026, Carl:** The app listens by itself, without Google's window, and Talk has its own button. This replaces his decision of Dec 28 that CollabRater needs no voice of its own.
 - **Dec 29, 2026, Carl:** The AIs wait in a field the user pulls out, and join when their key is loaded. Any AI can be added without a new build.
+- **Dec 29, 2026, Carl:** Only parts with a license like Apache or MIT, so his own code stays his. The engine is Apache 2.0 and the ear is MIT. The voice has its own license, Open RAIL-M: it may be sold, with limits on misuse.
+- **Dec 29, 2026, Carl sent a plan for video calls inside the app** (WebRTC, ICE with STUN/TURN, WebSocket, DTLS-SRTP and SFrame, H.264/VP9 and Opus). Video calls stay on the list for later, as he decided on Dec 27, until he says otherwise. The relay (TURN or SFU) would be a running cost.

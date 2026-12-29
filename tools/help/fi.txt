@@ -173,6 +173,7 @@ Napauta viestikentän mikrofonia ja puhu. Kun lopetat, sanasi ovat kentässä. M
 Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Kuuntele vastaukset
 Napauta Kuuntele vastauksen alla. Jos haluat kuulla kaiken, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
+Android: Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
 ## Hae verkosta
 Verkkohaku on alusta asti päällä. Se toimii avaimellasi, kun käytössä on ChatGPT, Claude, Gemini, Perplexity, GPT-OSS tai Compound, ja se voi maksaa lisää. Ilmainen Gemini-avain ei voi hakea. Poista haku käytöstä säätöpainikkeella kohdan Yhteinen suunnitelma vieressä. Lähteet on lueteltu vastauksen alla, ja voit avata niistä jokaisen napauttamalla.
 ## Saat yhden yhdistetyn vastauksen

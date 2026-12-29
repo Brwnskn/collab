@@ -173,7 +173,7 @@ Tik op de microfoon in het berichtvak en praat. Als je stopt, staan je woorden i
 Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## De antwoorden horen
 Tik op Luisteren onder een antwoord. Wil je alles horen, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
-Op Android met een Mistral-sleutel komen de stemmen van Mistral. Zonder die sleutel praat de stem van je apparaat.
+Android: De antwoorden worden op dit apparaat voorgelezen door een computerstem.
 ## Op internet zoeken
 Zoeken op internet staat vanaf het begin aan. Het werkt met je sleutel voor ChatGPT, Claude, Gemini, Perplexity, GPT-OSS of Compound en kan extra kosten. Met een gratis Gemini-sleutel kan het niet. Uitzetten doe je met de knop met de schuifjes naast Gedeeld plan. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
 ## Eén gecombineerd antwoord krijgen

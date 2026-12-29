@@ -173,6 +173,7 @@ Mesaj kutusundaki mikrofona dokun ve konuş. Durduğunda sözlerin kutuda olur. 
 Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O şirket sesi yazıya çevirir. GPT-OSS anahtarı ücretsizdir. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Yanıtları dinle
 Bir yanıtın altındaki Dinle düğmesine dokun. Hepsini duymak için Ortak plan yanındaki denetim düğmesine, sonra Tüm sohbeti dinle düğmesine dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
+Android: Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
 ## Web’de ara
 Web araması baştan açıktır. ChatGPT, Claude, Gemini, Perplexity, GPT-OSS veya Compound anahtarınla çalışır ve ek ücreti olabilir. Ücretsiz Gemini anahtarı arama yapamaz. Kapatmak için Ortak plan yanındaki denetim düğmesine dokun. Kaynaklar yanıtın altında listelenir, her birini dokunarak açabilirsin.
 ## Tek bir birleşik yanıt al

@@ -172,7 +172,7 @@ Tippe auf das Mikrofon im Nachrichtenfeld und sprich. Wenn du aufhörst, stehen 
 Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Die Antworten anhören
 Tippe unter einer Antwort auf „Anhören“. Um alles zu hören, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
-Auf Android kommen die Stimmen mit einem Mistral-Schlüssel von Mistral. Ohne ihn spricht die Stimme deines Geräts.
+Android: Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
 ## Im Web suchen
 Die Websuche ist von Anfang an eingeschaltet. Sie funktioniert mit deinem Schlüssel für ChatGPT, Claude, Gemini, Perplexity, GPT-OSS oder Compound und kann extra kosten. Mit einem kostenlosen Gemini-Schlüssel geht sie nicht. Zum Ausschalten tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
 ## Eine gemeinsame Antwort bekommen

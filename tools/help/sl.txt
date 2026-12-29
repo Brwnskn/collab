@@ -173,6 +173,7 @@ Tapni mikrofon v polju za sporočilo in govori. Ko nehaš, so tvoje besede v pol
 V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poslušaj odgovore
 Tapni Poslušaj pod odgovorom. Če želiš slišati vse, tapni gumb z drsniki ob Skupni načrt in nato Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
+Android: Odgovore v tej napravi bere glas, ki ga je ustvaril računalnik.
 ## Išči po spletu
 Iskanje po spletu je vklopljeno od začetka. Deluje s tvojim ključem za ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ali Compound in lahko stane več. Z brezplačnim ključem Gemini iskanje ni mogoče. Izklopiš ga z gumbom z drsniki ob Skupni načrt. Viri so navedeni pod odgovorom in vsakega lahko s tapom odpreš.
 ## Dobi en združen odgovor

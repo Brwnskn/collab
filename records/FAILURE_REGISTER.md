@@ -94,5 +94,8 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F73 | The AI list had no way to see one region alone | WRITTEN, tested. No AI from the Middle East, Africa or South America. |
 
 | F74 | Help was out of date in all 33 languages, English too: the AI list, the microphone, web search, finding a chat, where buttons are, ads | Rewritten in 33 languages, about 23 passages each, one new topic. A check now fails if Help names a button differently from the app. No fluent person has read it. |
+| F75 | No voice of CollabRater's own (F36, F37, F49, F50) | WRITTEN for Android: `voice.dart`. The ear works in English, the voice in 28 languages, both on the device. A test on GitHub speaks three sentences and hears every word again. Not tried on a tablet with a person. Bengali, Irish, Maltese and Chinese have no voice inside. Windows, Apple and Linux still use the device's. |
+| F76 | The wait in a talk was never measured (F41) | Test tools now show the last talk: words, first answer, first sound, in seconds. Needs a real talk. |
+| F77 | The license of the voice (Open RAIL-M) says its limits must be in our terms | NOT DONE. Needed before the app is sold. |
 
 App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.

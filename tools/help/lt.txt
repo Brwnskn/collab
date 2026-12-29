@@ -173,6 +173,7 @@ Paliesk mikrofoną žinutės lauke ir kalbėk. Kai baigsi, tavo žodžiai bus la
 „Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Klausykis atsakymų
 Paliesk Klausyti po atsakymu. Kad išgirstum viską, paliesk slankiklių mygtuką šalia Bendras planas, tada Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
+Android: Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
 ## Ieškok internete
 Paieška internete įjungta nuo pradžių. Ji veikia su tavo ChatGPT, Claude, Gemini, Perplexity, GPT-OSS arba Compound raktu ir gali kainuoti papildomai. Su nemokamu Gemini raktu ieškoti negalima. Ją išjungsi slankiklių mygtuku šalia Bendras planas. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
 ## Gauk vieną bendrą atsakymą

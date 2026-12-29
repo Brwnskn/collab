@@ -173,6 +173,7 @@ Tryck på mikrofonen i meddelanderutan och tala. När du slutar står dina ord i
 På Android lyssnar CollabRater själv, med din egen nyckel (GPT-OSS, ChatGPT). Det företaget gör om ljudet till ord. Nyckeln till GPT-OSS är kostnadsfri. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Lyssna på svaren
 Tryck på Lyssna under ett svar. Vill du höra allt trycker du på knappen med reglage bredvid Gemensam plan och sedan på Lyssna på hela chatten. Varje AI har sin egen röst när din enhet har tillräckligt många. Du väljer rösterna och läshastigheten i Inställningar. Tryck på Stoppa rösterna för att sluta.
+Android: Svaren läses upp på den här enheten av en datorskapad röst.
 ## Sök på webben
 Webbsökning är på från början. Den fungerar med din nyckel till ChatGPT, Claude, Gemini, Perplexity, GPT-OSS eller Compound och kan kosta extra. En kostnadsfri Gemini-nyckel kan inte söka. Stäng av den med knappen med reglage bredvid Gemensam plan. Källorna står under svaret, och du kan trycka på var och en för att öppna den.
 ## Få ett samlat svar
