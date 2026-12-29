@@ -22,7 +22,7 @@ CHECKS = [
     ('No practice answers in a finished app', has('app/lib/main.dart', r'A finished app can.t give any')),
     ('Search rule for every AI with a key', has('app/lib/workspace.dart', r'_searchRule')),
     ('Free AIs that can search', has('app/lib/ai.dart', r'browser_search')),
-    ('When one AI fails, the next one answers', has('app/lib/workspace.dart', r'helpers\.removeAt\(0\)')),
+    ('When one AI fails, the others still answer', has('app/lib/workspace.dart', r'helpers\.removeAt\(0\)|for \(final s in c\.inOrder\)')),
     ('A pull-out list of AIs', has('app/lib/ai.dart', r'fieldAis')),
     ('Add any AI', has('app/lib/ai.dart', r'class OwnAi')),
     ('A list for each region', has('app/lib/panels.dart', r"Key\('area-")),
