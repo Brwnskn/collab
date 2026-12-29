@@ -86,6 +86,10 @@ class AiRequest {
 
   /// Lets the AI's company keep this answer in the user's own account, where it offers that.
   final bool keep;
+
+  /// The same request without the creativity setting.
+  AiRequest get plain => AiRequest(
+      ask: ask, system: system, text: text, files: files, web: web, maxTokens: maxTokens, model: model, lastUserText: lastUserText, keep: keep);
 }
 
 class AiPart {
@@ -156,6 +160,9 @@ abstract class Ai {
   Stream<AiPart> send(AiRequest request);
 }
 
+/// Room for thinking on top of the longest answer. How long an answer should be is said in words.
+const thinkingRoom = 4000;
+
 /// Lets the app close a connection the moment the user taps Stop.
 typedef ClientMaker = http.Client Function();
 
@@ -178,17 +185,26 @@ abstract class KeyedAi extends Ai {
     if (r.files.any((f) => !canRead(f))) throw const AiProblem('cannot_read');
     final client = makeClient();
     try {
-      final request = http.Request('POST', url(r))
-        ..headers.addAll({'content-type': 'application/json', ...headers})
-        ..body = jsonEncode(body(r));
-      final http.StreamedResponse response;
-      try {
-        response = await client.send(request).timeout(patience);
-      } catch (_) {
-        throw const AiProblem('offline');
+      Future<http.StreamedResponse> ask(AiRequest r) async {
+        final request = http.Request('POST', url(r))
+          ..headers.addAll({'content-type': 'application/json', ...headers})
+          ..body = jsonEncode(body(r));
+        try {
+          return await client.send(request).timeout(patience);
+        } catch (_) {
+          throw const AiProblem('offline');
+        }
       }
+
+      var response = await ask(r);
       if (response.statusCode != 200) {
-        throw problemFor(response.statusCode, await response.stream.bytesToString(), retryAfter: response.headers['retry-after']);
+        var why = await response.stream.bytesToString();
+        // Some newer models refuse the creativity setting. The question matters more, so it goes again without it.
+        if (response.statusCode == 400 && r.creativity != null && why.contains('temperature')) {
+          response = await ask(r.plain);
+          if (response.statusCode != 200) why = await response.stream.bytesToString();
+        }
+        if (response.statusCode != 200) throw problemFor(response.statusCode, why, retryAfter: response.headers['retry-after']);
       }
       final lines = response.stream
           .timeout(patience + const Duration(seconds: 30))
@@ -231,6 +247,8 @@ abstract class KeyedAi extends Ai {
           wait: seconds == null || !seconds.isFinite || seconds < 0 ? null : Duration(milliseconds: (seconds * 1000).ceil()),
           passing: !lower.contains('perday') && !lower.contains('per day'));
     }
+    // Free keys have a size limit per minute. That is a limit, not a file nobody can read, and waiting does not help.
+    if (status == 413 && (lower.contains('per minute') || lower.contains('rate_limit'))) return const AiProblem('limit', passing: false);
     if (status == 413) return const AiProblem('cannot_read');
     // The company's own computers are in trouble for a moment.
     return AiProblem('failed', passing: const {500, 502, 503, 504}.contains(status));
@@ -312,7 +330,8 @@ class OpenAi extends KeyedAi implements Draws {
         'instructions': r.system,
         'stream': true,
         'store': r.keep,
-        'max_output_tokens': r.maxTokens,
+        // These models think first, and the thinking counts too. Without extra room the answer itself can come out empty.
+        'max_output_tokens': r.maxTokens + thinkingRoom,
         if (r.creativity != null) 'temperature': r.creativity,
         if (r.web) 'tools': [{'type': 'web_search'}],
         'input': [
@@ -448,7 +467,7 @@ class Gemini extends KeyedAi implements Draws {
   Object body(AiRequest r) => {
         'systemInstruction': {'parts': [{'text': r.system}]},
         'generationConfig': {
-          'maxOutputTokens': r.maxTokens,
+          'maxOutputTokens': r.maxTokens + thinkingRoom,
           if (r.creativity != null) 'temperature': r.creativity,
         },
         if (r.web) 'tools': [{'google_search': <String, dynamic>{}}],

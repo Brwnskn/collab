@@ -3,8 +3,8 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 
 | ID | What | Status | Proof or next step |
 | --- | --- | --- | --- |
-| F01 | SQLite numbered parameters | NOT REPRODUCED | Unchanged code passes on Node 22.24.0. The patch from the handoff was not needed. |
-| F02 | Server tests failing | NOT REPRODUCED | 46 of 46 passed locally on Dec 28, 2026. |
+| F01 | SQLite numbered parameters | FIXED | ChatGPT saw 47 of 52 fail on Node 22.16. Repeated here, fixed in server/src/sqlite.js. 52 of 52 pass on Node 22.13.0, 22.16.0 and 22.24.0, Dec 28, 2026. |
+| F02 | Server tests failing | FIXED | Same cause as F01. |
 | F03 | Russian emails missing | FIXED, NOT READ | Six emails written. Needs a fluent reader. |
 | F04 | Emails missing in other languages | FIXED, NOT READ | All 33 have all six emails, checked Dec 28, 2026. |
 | F05 | Russian incomplete | FIXED, NOT READ | 580 of 580 phrases, Help, tips, terms, emails. |

@@ -48,6 +48,7 @@ Widget _slide(BuildContext context, String label, double value, double low, doub
 mixin _Sounds<W extends StatefulWidget> on State<W> {
   bool busy = false;
   bool playing = false;
+  int _plays = 0;
   final _mine = <String>[];
 
   Future<String> _place(String end) async {
@@ -93,7 +94,13 @@ mixin _Sounds<W extends StatefulWidget> on State<W> {
     final path = await hold(() => _mix(tracks));
     if (path == null || !mounted) return;
     final started = await playMedia(path);
-    if (mounted) setState(() => playing = started);
+    if (!mounted) return;
+    setState(() => playing = started);
+    // The button goes back to Play when the sound is over.
+    final mine = ++_plays;
+    final long = [for (final t in tracks) t.end].fold(0.0, max);
+    await Future<void>.delayed(Duration(milliseconds: (long * 1000).ceil() + 300));
+    if (mounted && playing && mine == _plays) setState(() => playing = false);
   }
 
   Future<bool?> keep(List<Track> tracks, String name) => hold(() async {

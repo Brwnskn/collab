@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -66,7 +67,11 @@ class Session extends ChangeNotifier {
           await _openAccount();
           return;
         } on ApiError catch (e) {
-          if (e.name != 'signed_out') rethrow;
+          if (e.name != 'signed_out') {
+            // Nobody is locked out of their own chats because a server is down.
+            if (const {'offline', 'server_error'}.contains(e.name) && await _openRemembered()) return;
+            rethrow;
+          }
           await _forget();
         }
       }
@@ -110,12 +115,48 @@ class Session extends ChangeNotifier {
     account = null;
     devices = const [];
     await store.write('token', null);
+    await store.write('account', null);
   }
 
   Future<void> _openAccount() async {
-    account = await api.me(_token!);
+    final a = account = await api.me(_token!);
     devices = await api.devices(_token!);
+    _remembered = false;
+    await store.write('account', jsonEncode(
+        {'at': DateTime.now().millisecondsSinceEpoch, 'email': a.email, 'paid': a.paid, 'country': a.country, 'region': a.region, 'cents': a.cents}));
     _go(Step.account);
+  }
+
+  /// How long the app opens without having reached the server.
+  static const _daysAlone = 7;
+  bool _remembered = false;
+
+  /// Opens the app with what the server said last time, when it can't be reached now.
+  Future<bool> _openRemembered() async {
+    try {
+      final j = jsonDecode(await store.read('account') ?? 'null') as Map?;
+      if (j == null) return false;
+      final age = DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(j['at'] as int));
+      if (age.isNegative || age.inDays >= _daysAlone) return false;
+      account = Account(j['email'] as String, paid: j['paid'] as bool, country: j['country'] as String, region: j['region'] as String, cents: j['cents'] as int);
+    } catch (_) {
+      return false;
+    }
+    _remembered = true;
+    _go(Step.account);
+    return true;
+  }
+
+  /// Asks the server again after the app was opened without it.
+  Future<void> refresh() async {
+    if (!_remembered || busy || step != Step.account || _token == null) return;
+    try {
+      await _openAccount();
+    } on ApiError catch (e) {
+      if (e.name != 'signed_out') return;
+      await _forget();
+      _go(Step.welcome);
+    }
   }
 
   /// Tells the server which terms were accepted. Returns false when it could not be reached, so it is tried again later.

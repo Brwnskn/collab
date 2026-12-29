@@ -1,6 +1,6 @@
 import 'dart:ffi';
 import 'dart:io';
-
+import 'dart:math' show max;
 import 'dart:ui';
 
 import 'package:flutter/foundation.dart' show ValueNotifier;
@@ -25,6 +25,16 @@ List<Map<String, String>> nearVoices(List<Map<String, String>> all, Locale local
   return mine;
 }
 
+/// The name of a language as a phone's voice window knows it. The device's own kind of a language comes first, such as British English.
+String speechTag(Locale app, Locale device) {
+  if (app.languageCode == 'zh') {
+    final old = app.scriptCode == 'Hant' || (app.scriptCode == null && const {'TW', 'HK', 'MO'}.contains(app.countryCode));
+    if (device.languageCode == 'zh' && device.countryCode != null && const {'TW', 'HK', 'MO'}.contains(device.countryCode) == old) return 'zh-${device.countryCode}';
+    return old ? 'zh-TW' : 'zh-CN';
+  }
+  return app.languageCode == device.languageCode ? device.toLanguageTag() : app.toLanguageTag();
+}
+
 /// A spoken conversation: listen, send, read the answers aloud, and listen again.
 /// It ends when the user says nothing, when nothing comes back to read, or when [going] turns false.
 Future<void> converse<M>({
@@ -45,6 +55,8 @@ Future<void> converse<M>({
 /// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
   FlutterTts? _tts;
+  /// Every voice on the device, and the ones that fit the app's language.
+  List<Map<String, String>> _all = [];
   List<Map<String, String>> _voices = [];
   bool _stopped = false;
   int _reading = 0;
@@ -62,11 +74,21 @@ class Speech {
   String label(String name, String voice) =>
       Platform.isAndroid ? '$voice ${voiceNames.indexOf(name) + 1} (${_voices.firstWhere((v) => v['name'] == name)['locale']})' : name;
 
+  Locale? _locale;
+
+  /// Offers the voices of the language the app is in, so German answers are not read by an English voice.
+  void use(Locale locale) {
+    _locale = locale;
+    final near = nearVoices(_all, locale);
+    // Android and Linux list hundreds, so there only the fitting ones count. Without one, the device picks.
+    _voices = near.isNotEmpty || Platform.isAndroid || Platform.isLinux ? near : _all;
+  }
+
   Future<void> begin() async {
     try {
       final tts = Platform.isLinux ? LinuxVoice() : FlutterTts();
       final found = await tts.getVoices as List?;
-      _voices = [
+      _all = [
         for (final v in found ?? const [])
           if ((v as Map)['name'] != null)
             {
@@ -75,7 +97,7 @@ class Speech {
               if (Platform.isAndroid) for (final k in const ['network_required', 'features']) k: '${v[k] ?? ''}',
             },
       ];
-      if (Platform.isAndroid || Platform.isLinux) _voices = nearVoices(_voices, PlatformDispatcher.instance.locale);
+      use(_locale ?? PlatformDispatcher.instance.locale);
       await tts.awaitSpeakCompletion(true);
       _tts = tts;
     } catch (_) {
@@ -93,12 +115,13 @@ class Speech {
     try {
     for (final line in lines) {
       if (_stopped || mine != _reading) return;
-      final at = team.indexOf(line.ai).clamp(0, 2);
+      // Every AI at the table gets the next voice, as far as the device has them.
+      final at = max(0, team.indexOf(line.ai));
       final name = chosen[line.ai];
       final voice = _voices.where((v) => v['name'] == name).firstOrNull ?? (_voices.isEmpty ? null : _voices[at % _voices.length]);
       if (voice != null) await tts.setVoice({'name': voice['name']!, 'locale': voice['locale']!});
-      final shared = _voices.length < 3 && name == null;
-      await tts.setPitch(shared ? const [1.0, 1.35, 0.7][at] : 1.0);
+      final shared = _voices.length < team.length && name == null;
+      await tts.setPitch(shared ? const [1.0, 1.35, 0.7, 1.2, 0.85][at % 5] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
       speaking.value = line.ai;
       await tts.speak(line.text.replaceAll(RegExp(r'```[\s\S]*?```'), ' '));

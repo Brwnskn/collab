@@ -170,6 +170,7 @@ class _MainScreenState extends State<MainScreen> {
     _life = AppLifecycleListener(
       onInactive: () => _left = DateTime.now(),
       onResume: () {
+        unawaited(widget.session.refresh());
         // Coming back from the camera or a file window is not a new visit.
         if (_left != null && DateTime.now().difference(_left!) > const Duration(minutes: 5)) _remind();
       },
@@ -190,6 +191,12 @@ class _MainScreenState extends State<MainScreen> {
       // While talking, the answers are read together once they are all in.
       if (w.settings.readAloud && !_talking) _read([m]);
     };
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    speech.use(Localizations.localeOf(context));
   }
 
   /// Phones may close an app in the background at any moment, so save as soon as it leaves the screen.
@@ -307,7 +314,7 @@ class _MainScreenState extends State<MainScreen> {
       w.settings.voiceNoticeSeen = true;
       w.changed();
     }
-    final language = Localizations.localeOf(context).toLanguageTag();
+    final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
     final alone = _private;
     // A talk that was ended may still be finishing. Only the newest one goes on.
@@ -351,7 +358,7 @@ class _MainScreenState extends State<MainScreen> {
     }
     if (Platform.isAndroid) {
       if (!mounted) return;
-      final language = Localizations.localeOf(context).toLanguageTag();
+      final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
       try {
         // The user's own box grows while the phone listens.
         speech.speaking.value = 'user';

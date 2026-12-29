@@ -14,6 +14,7 @@ export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock
         ...(idempotencyKey && { 'idempotency-key': idempotencyKey }),
       },
       body: fields && new URLSearchParams(fields).toString(),
+      signal: AbortSignal.timeout(15_000),
     });
     if (!response.ok) throw new Error(`Stripe answered ${response.status}`);
     return response.json();

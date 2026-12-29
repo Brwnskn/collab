@@ -52,7 +52,7 @@ class Relay {
     try {
       final http.Response response;
       try {
-        response = await http.Response.fromStream(await client.send(_request(path, body))).timeout(const Duration(seconds: 60));
+        response = await client.send(_request(path, body)).then(http.Response.fromStream).timeout(const Duration(seconds: 60));
       } catch (_) {
         throw const AiProblem('offline');
       }

@@ -122,7 +122,7 @@ class _LockPageState extends State<LockPage> {
     final lock = widget.lock;
     final t = AppLocalizations.of(context);
     // Always light, because the picture has a light background.
-    final theme = ThemeData(colorSchemeSeed: const Color(0xFF068774), scaffoldBackgroundColor: const Color(0xFFEEF6F5));
+    final theme = ThemeData(colorSchemeSeed: const Color(0xFF3B2A9E), scaffoldBackgroundColor: const Color(0xFFF1F0F8));
     final style = theme.textTheme;
     return Theme(
       data: theme,

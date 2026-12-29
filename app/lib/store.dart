@@ -5,15 +5,26 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'linux.dart';
 
 /// Small things kept on this device: the sign-in, a device number and settings.
+/// The protected storage did not answer. That is not the same as having nothing saved.
+class StoreShut implements Exception {
+  const StoreShut();
+}
+
 abstract class Store {
   Future<String?> read(String key);
+
+  /// Like [read], but throws [StoreShut] when the storage can't be read, so nobody takes a hiccup for an empty shelf.
+  Future<String?> readSure(String key) => read(key);
   Future<void> write(String key, String? value);
 }
 
 /// Uses the system's own protected storage. A Linux computer may have none, and then a private file stands in.
-class SecureStore implements Store {
+class SecureStore extends Store {
   // A Mac copy that is not signed by a paid Apple account can only use the Mac's older keychain.
-  static const _storage = FlutterSecureStorage(mOptions: MacOsOptions(usesDataProtectionKeychain: false));
+  static const _storage = FlutterSecureStorage(
+      // Never wipe everything because of one unreadable value: the key to the user's chats is in here.
+      aOptions: AndroidOptions(resetOnError: false),
+      mOptions: MacOsOptions(usesDataProtectionKeychain: false));
   static final _spare = Platform.isLinux ? KeyFile() : null;
 
   @override
@@ -25,6 +36,24 @@ class SecureStore implements Store {
       // Unreadable storage only means signing in again.
     }
     return _spare?.read(key).catchError((_) => null);
+  }
+
+  @override
+  Future<String?> readSure(String key) async {
+    for (var attempt = 0; ; attempt++) {
+      try {
+        return await _storage.read(key: key) ?? await _spare?.read(key);
+      } catch (_) {
+        final spare = await _spare?.read(key).catchError((_) => null);
+        if (spare != null) return spare;
+        if (attempt >= 3) {
+          // A Linux computer without any storage of its own has only the spare, and that one answered.
+          if (_spare != null) return null;
+          throw const StoreShut();
+        }
+        await Future<void>.delayed(Duration(milliseconds: 300 << attempt));
+      }
+    }
   }
 
   @override
@@ -40,7 +69,7 @@ class SecureStore implements Store {
 }
 
 /// Forgets everything when the app closes.
-class MemoryStore implements Store {
+class MemoryStore extends Store {
   final _values = <String, String>{};
 
   @override

@@ -39,6 +39,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
+/// Protected storage that sometimes does not answer, like a phone that is still starting.
+class _MoodyStore extends MemoryStore {
+  bool shut = false;
+  @override
+  Future<String?> read(String key) async => shut ? null : super.read(key);
+  @override
+  Future<String?> readSure(String key) async => shut ? throw const StoreShut() : super.read(key);
+}
+
 class World {
   DateTime now = DateTime(2026, 12, 25, 12);
   final store = MemoryStore();
@@ -1268,6 +1277,54 @@ void main() {
       expect(kept.values.single, isNot(before));
       w.stopBackingUp();
       expect(w.backsUpItself, isFalse);
+    });
+
+    test('when the storage does not answer, nothing is overwritten and the work is back later', () async {
+      final folder = Directory.systemTemp.createTempSync('shut');
+      addTearDown(() => folder.deleteSync(recursive: true));
+      final file = File('${folder.path}/work');
+      final store = _MoodyStore();
+      final w = await workspace(vault: Vault(file, store));
+      await w.send('precious words', to: 'gpt-oss');
+      await w.save();
+      final before = file.readAsBytesSync();
+      store.shut = true;
+      final locked = await workspace(vault: Vault(file, store));
+      expect(locked.damaged, isTrue);
+      await locked.save();
+      expect(file.readAsBytesSync(), before, reason: 'the file and its key stay as they were');
+      store.shut = false;
+      final again = await workspace(vault: Vault(file, store));
+      expect(again.damaged, isFalse);
+      expect(again.search('precious').length, 1);
+    });
+
+    test('a PDF in a language its fonts do not have is drawn, over as many pages as it needs', () async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      final short = await toPdf([const Block([Run('你好，世界')], heading: 1), const Block([Run('नमस्ते')])]);
+      expect(utf8.decode(short.sublist(0, 5)), '%PDF-');
+      final long = await toPdf([for (var i = 0; i < 120; i++) Block([Run('第 $i 行')])]);
+      expect(RegExp('/Type ?/Page[^s]').allMatches(latin1.decode(long)).length, greaterThan(1));
+    });
+
+    test('the voice window hears the language of the app', () {
+      expect(speechTag(const Locale('en'), const Locale('en', 'GB')), 'en-GB');
+      expect(speechTag(const Locale('de'), const Locale('en', 'US')), 'de');
+      expect(speechTag(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'), const Locale('en', 'US')), 'zh-TW');
+      expect(speechTag(const Locale('zh'), const Locale('en', 'US')), 'zh-CN');
+    });
+
+    test('a model that refuses the creativity setting is asked again without it', () async {
+      final bodies = <String>[];
+      final ai = keyedAi('claude', 'k', () => MockClient((r) async {
+            bodies.add(r.body);
+            return r.body.contains('temperature')
+                ? http.Response('{"error":{"message":"temperature is not supported"}}', 400)
+                : http.Response('data: {"type":"content_block_delta","delta":{"type":"text_delta","text":"yes"}}\n\n', 200);
+          }));
+      final said = await ai.send(const AiRequest(ask: Ask.answer, system: '', text: 'q', creativity: .5, model: 'm')).map((p) => p.text).join();
+      expect(said, 'yes');
+      expect(bodies, hasLength(2));
     });
 
     test('a backup restores elsewhere, holds no keys, and needs its password', () async {

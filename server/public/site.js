@@ -25,6 +25,8 @@ const WORDS = {
   confirm_email: 'Please sign in again to confirm your email.',
   needs_person: 'This account was blocked by a person, so a person has to look at it.',
 };
+// The same names the server uses. Chinese comes in two scripts.
+const language = /^zh\b.*(hant|tw|hk|mo)/i.test(navigator.language) ? 'zh_Hant' : navigator.language.slice(0, 2).toLowerCase();
 const say = (text) => { $('message').textContent = text ?? ''; $('message').hidden = !text; };
 
 async function call(method, path, body) {
@@ -96,7 +98,7 @@ onSubmit('ageForm', async () => {
 onClick('agree', async () => { signup.acceptedNotice = noticeVersion; show('email'); });
 onSubmit('emailForm', async () => {
   email = $('address').value.trim();
-  await call('POST', '/v1/code', { email, deviceId: device, language: navigator.language.slice(0, 2), ...(signup && { signup }) });
+  await call('POST', '/v1/code', { email, deviceId: device, language, ...(signup && { signup }) });
   $('sentTo').textContent = email;
   $('digits').value = '';
   show('code');

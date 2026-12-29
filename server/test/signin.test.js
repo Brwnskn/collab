@@ -13,7 +13,7 @@ function setup(settings = {}, { failEmail = false } = {}) {
   world.app = createApp({
     db: world.db,
     config: loadConfig({ CODE_SECRET: 'x'.repeat(32), ...settings }),
-    sendEmail: async (m) => { if (world.failEmail) throw new Error('down'); world.mail.push(m); },
+    sendEmail: async (m) => { if (world.failEmail === true || world.failEmail === m.to) throw new Error('down'); world.mail.push(m); },
     place: () => world.where,
     clock: () => world.now,
   });
@@ -223,4 +223,17 @@ test('the server keeps which terms were accepted and when, and forgets it with t
   assert.deepEqual(rows(), [{ version: 'v1', agreed_at: first }, { version: 'v2', agreed_at: first + 60_000 }]);
   await w.call('DELETE', '/v1/account', null, token);
   assert.deepEqual(rows(), []);
+});
+
+test('one address that cannot be reached does not hold up the people behind it', async () => {
+  const w = setup({ NEW_ACCOUNTS_PER_DAY: '1' });
+  await w.join('a@example.com');
+  await w.join('c@example.com');
+  await w.join('d@example.com');
+  w.now += DAY; w.failEmail = 'c@example.com';
+  await w.app.tidy();
+  w.now += DAY;
+  await w.app.tidy();
+  assert.equal(w.db.raw.prepare("SELECT status FROM accounts WHERE email = 'd@example.com'").get().status, 'active');
+  assert.equal(w.db.raw.prepare("SELECT status FROM accounts WHERE email = 'c@example.com'").get().status, 'waiting');
 });

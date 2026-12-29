@@ -21,13 +21,24 @@ class Vault {
     return List.generate(n, (_) => random.nextInt(256));
   }
 
-  Future<SecretKey> _key({required bool create}) async {
-    final saved = await _store.read('vaultKey');
-    if (saved != null) return SecretKey(base64Decode(saved));
+  /// Once the key could not be read, nothing is written. A new key would lock the user out of the old file for good.
+  bool _shut = false;
+
+  Future<List<int>> _key({required bool create}) async {
+    final String? saved;
+    try {
+      saved = await _store.readSure('vaultKey');
+    } on StoreShut {
+      _shut = true;
+      rethrow;
+    }
+    if (saved != null) return base64Decode(saved);
     if (!create) throw const FormatException('no key');
     final fresh = _bytes(32);
     await _store.write('vaultKey', base64Encode(fresh));
-    return SecretKey(fresh);
+    // A key that was not really kept would make this file unreadable tomorrow.
+    if (await _store.readSure('vaultKey') != base64Encode(fresh)) throw const StoreShut();
+    return fresh;
   }
 
   /// Returns null when there is nothing saved. Throws if the file cannot be opened,
@@ -35,8 +46,10 @@ class Vault {
   Future<Map<String, dynamic>?> load() async {
     final file = _file;
     if (file == null || !await file.exists()) return null;
-    final clear = await _open(await file.readAsBytes(), await _key(create: false));
-    return (jsonDecode(utf8.decode(clear)) as Map).cast<String, dynamic>();
+    final key = await _key(create: false);
+    final locked = await file.readAsBytes();
+    // Away from the screen, so a big file never freezes it.
+    return _openAway(locked, key);
   }
 
   /// Saves one at a time, and swaps files at the end so a crash cannot leave half a file.
@@ -45,13 +58,20 @@ class Vault {
     return _saving = _saving.catchError((_) {}).then((_) async {
       final file = _file;
       if (file == null) return;
+      if (_shut) throw const StoreShut();
       await file.parent.create(recursive: true);
-      final locked = await _lock(utf8.encode(text), await _key(create: true));
+      final key = await _key(create: true);
+      final locked = await _lockAway(text, key);
       final next = File('${file.path}.new');
       await next.writeAsBytes(locked, flush: true);
       await next.rename(file.path);
     });
   }
+
+  // On their own, so nothing but these values travels along.
+  static Future<List<int>> _lockAway(String text, List<int> key) => Isolate.run(() => _lock(utf8.encode(text), SecretKey(key)));
+  static Future<Map<String, dynamic>> _openAway(List<int> locked, List<int> key) =>
+      Isolate.run(() async => (jsonDecode(utf8.decode(await _open(locked, SecretKey(key)))) as Map).cast<String, dynamic>());
 
   /// Moves an unreadable file aside instead of deleting it.
   Future<void> setAside() async {

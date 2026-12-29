@@ -1,0 +1,39 @@
+name: App checks
+
+# Only runs the tests. It makes no app and publishes nothing.
+on:
+  push:
+    branches: [app-checks]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: flutter --version && flutter pub get && flutter gen-l10n
+      - run: python3 tools/check_languages.py
+        working-directory: .
+      # Both always run, so one round shows every mistake.
+      - id: read
+        continue-on-error: true
+        run: flutter analyze --no-fatal-infos
+      - id: test
+        continue-on-error: true
+        run: flutter test --reporter expanded
+      - name: The exact versions used
+        run: cat pubspec.lock
+      - if: steps.read.outcome == 'failure' || steps.test.outcome == 'failure'
+        run: exit 1

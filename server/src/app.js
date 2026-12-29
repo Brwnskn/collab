@@ -24,6 +24,8 @@ const json = (status, body) => new Response(JSON.stringify(body), {
 });
 
 async function readBody(request, most = 4096) {
+  // A huge message is turned away before it is read. One letter can take up to 4 bytes.
+  if (Number(request.headers.get('content-length')) > most * 4) throw new Refusal(413, 'too_large');
   const text = await request.text();
   if (text.length > most) throw new Refusal(413, 'too_large');
   let body;
@@ -324,7 +326,8 @@ export function createApp({
   // Takes away everything about one account. With unusedSince, only if it has not been used after that moment:
   // the account goes first, and the rest goes only if the account did, all in one step.
   async function erase(accountId, email, unusedSince = null) {
-    if (backups) await backups.forget(accountId);
+    // Someone who deletes their own account is noted first, so a restore can never bring it back.
+    if (backups && unusedSince === null) await backups.forget(accountId);
     const gone = 'NOT EXISTS (SELECT 1 FROM accounts WHERE id = ?1)';
     const [removed] = await db.batch([
       unusedSince === null
@@ -335,7 +338,10 @@ export function createApp({
       db.prepare(`DELETE FROM reports WHERE (account_id = ?1 OR reporter_id = ?1) AND ${gone}`).bind(accountId),
       db.prepare(`DELETE FROM codes WHERE email = ?2 AND ${gone}`).bind(accountId, email),
     ]);
-    return removed.results.length > 0;
+    const done = removed.results.length > 0;
+    // An unused account may have come back to life just now. Then it must stay in the backups.
+    if (backups && done && unusedSince !== null) await backups.forget(accountId);
+    return done;
   }
 
   async function deleteAccount(request) {
@@ -649,7 +655,11 @@ export function createApp({
         return one("UPDATE accounts SET status = 'active', last_seen = ? WHERE id = ? AND status = 'review' RETURNING id", clock(), id);
       },
       // Turned away: the sign-up is erased, so nothing about them is kept.
-      refuse: () => one("DELETE FROM accounts WHERE id = ? AND status = 'review' RETURNING id", id),
+      refuse: async () => {
+        const gone = await one("DELETE FROM accounts WHERE id = ? AND status = 'review' RETURNING id", id);
+        if (gone && backups) await backups.forget(id);
+        return gone;
+      },
       block: async () => { await block(id, 'owner'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
       'block-age': async () => { await block(id, 'age'); return one("SELECT id FROM accounts WHERE id = ? AND status = 'blocked'", id); },
       unblock: () => one("UPDATE accounts SET status = 'active', block_reason = NULL, last_seen = ?, warned_at = NULL WHERE id = ? AND status = 'blocked' RETURNING id", clock(), id),
@@ -741,7 +751,8 @@ export function createApp({
       if ((await count(`accounts:${day()}`, 2 * DAY)).n > config.newAccountsPerDay) break;
       if (!await takeEmail()) break;
       // Let them in only once the email has gone, so nobody is admitted without being told.
-      try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { break; }
+      // One address that can't be reached must not hold up everyone behind it.
+      try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { continue; }
       await all("UPDATE accounts SET status = 'active', last_seen = ? WHERE id = ? AND status = 'waiting'", clock(), person.id);
       admitted++;
     }
@@ -770,11 +781,11 @@ export function createApp({
     let warned = 0;
     for (const a of await all(
       `SELECT a.id, a.email, a.language, a.last_seen FROM accounts a WHERE a.last_seen <= ?1 AND a.warned_at IS NULL AND ?2 = ?2 AND ${spared}
-       ORDER BY a.last_seen LIMIT 4`, since + notice, 0, owners, now)) {
+       ORDER BY random() LIMIT 4`, since + notice, 0, owners, now)) {
       if ((await count(`unused-emails:${day()}`, 2 * DAY)).n > config.unusedEmailsPerDay || !await takeEmail()) break;
       // The first full day on which it can happen, so nobody loses a day to their time zone.
       const date = Math.max(a.last_seen + config.unusedDays * DAY, now + notice);
-      try { await sendEmail({ to: a.email, ...textsFor(a.language).unused(dateFor(a.language, date)) }); } catch { break; }
+      try { await sendEmail({ to: a.email, ...textsFor(a.language).unused(dateFor(a.language, date)) }); } catch { continue; }
       // Counted only once the email has gone, so nobody is deleted without being told.
       await all('UPDATE accounts SET warned_at = ? WHERE id = ? AND last_seen = ?', now, a.id, a.last_seen);
       warned++;

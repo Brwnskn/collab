@@ -1,7 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' show min;
 import 'dart:typed_data';
+import 'dart:ui' as ui;
 
+import 'package:flutter/painting.dart' as paint;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:archive/archive.dart';
 import 'package:pdf/pdf.dart';
@@ -228,7 +231,82 @@ Future<pw.ThemeData?> _computerFonts() async {
   );
 }
 
+/// Letters the PDF fonts don't have: Indian, Thai, Chinese, Japanese, Korean and their neighbors.
+final _drawnLetters = RegExp('[\u0900-\u0FFF\u1000-\u109F\u1100-\u11FF\u1780-\u17FF\u2E80-\uD7FF\uF900-\uFAFF\uFE30-\uFE4F\uFF00-\uFFEF]');
+
+/// Pages drawn with the device's own fonts, which know every language the app comes in.
+/// The words can be read and printed, but not selected.
+Future<Uint8List> _drawnPdf(List<Block> blocks) async {
+  const wide = 612.0, high = 792.0, edge = 60.0, sharp = 2.5;
+  final rtl = RegExp('[\u0590-\u08FF]');
+  final pages = <List<(paint.TextPainter, double, double, double)>>[[]];
+  final painters = <paint.TextPainter>[];
+  var y = edge;
+  var number = 0;
+  for (final block in blocks) {
+    number = block.list == 'ordered' ? number + 1 : 0;
+    final size = switch (block.heading) { 1 => 20.0, 2 => 16.0, 3 => 13.0, _ => 11.0 };
+    final text = paint.TextPainter(
+      textDirection: block.runs.any((r) => rtl.hasMatch(r.text)) ? ui.TextDirection.rtl : ui.TextDirection.ltr,
+      text: paint.TextSpan(style: paint.TextStyle(color: const ui.Color(0xFF000000), fontSize: size, height: 1.4), children: [
+        if (block.list.isNotEmpty) paint.TextSpan(text: block.list == 'bullet' ? '•  ' : '$number.  '),
+        for (final r in block.runs)
+          paint.TextSpan(
+            text: r.text,
+            style: paint.TextStyle(
+              fontFamily: r.font,
+              fontSize: r.size,
+              fontWeight: r.bold || block.heading > 0 ? ui.FontWeight.bold : null,
+              fontStyle: r.italic ? ui.FontStyle.italic : null,
+              decoration: r.underline ? ui.TextDecoration.underline : null,
+            ),
+          ),
+        const paint.TextSpan(text: ' '),
+      ]),
+    )..layout(maxWidth: wide - 2 * edge);
+    painters.add(text);
+    // A long paragraph goes on over the next page, always between two lines.
+    var from = 0.0;
+    for (final line in text.computeLineMetrics()) {
+      final top = line.baseline - line.ascent, bottom = min(text.height, top + line.height);
+      if (y + bottom - from > high - edge && (bottom - from > line.height || y > edge)) {
+        if (top > from) pages.last.add((text, from, top, y));
+        pages.add([]);
+        from = top;
+        y = edge;
+      }
+    }
+    pages.last.add((text, from, text.height, y));
+    y += text.height - from + 6;
+  }
+  final doc = pw.Document();
+  for (final page in pages) {
+    final recorder = ui.PictureRecorder();
+    final canvas = ui.Canvas(recorder)
+      ..scale(sharp)
+      ..drawRect(const ui.Rect.fromLTWH(0, 0, wide, high), ui.Paint()..color = const ui.Color(0xFFFFFFFF));
+    for (final (text, from, to, at) in page) {
+      canvas
+        ..save()
+        ..clipRect(ui.Rect.fromLTWH(0, at, wide, to - from));
+      text.paint(canvas, ui.Offset(edge, at - from));
+      canvas.restore();
+    }
+    final picture = recorder.endRecording();
+    final image = await picture.toImage((wide * sharp).round(), (high * sharp).round());
+    final bytes = (await image.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List();
+    image.dispose();
+    picture.dispose();
+    doc.addPage(pw.Page(pageFormat: PdfPageFormat.letter, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(pw.MemoryImage(bytes), width: wide, height: high)));
+  }
+  for (final p in painters) {
+    p.dispose();
+  }
+  return doc.save();
+}
+
 Future<Uint8List> toPdf(List<Block> blocks) async {
+  if (blocks.any((b) => b.runs.any((r) => _drawnLetters.hasMatch(r.text)))) return _drawnPdf(blocks);
   final doc = pw.Document(theme: await _computerFonts());
   final rtl = RegExp('[\u0590-\u08FF]');
   var number = 0;

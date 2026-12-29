@@ -92,7 +92,8 @@ class HttpApi extends Api {
         request.body = jsonEncode(body);
       }
       if (token != null) request.headers['authorization'] = 'Bearer $token';
-      response = await http.Response.fromStream(await _client.send(request)).timeout(const Duration(seconds: 20));
+      // The limit covers the first answer too, so a server that never answers can't hold up the app.
+      response = await _client.send(request).then(http.Response.fromStream).timeout(const Duration(seconds: 20));
     } catch (_) {
       throw ApiError('offline');
     }
