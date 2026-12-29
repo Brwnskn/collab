@@ -99,7 +99,7 @@ class WorkList extends StatelessWidget {
               ],
             ),
           )),
-        if (overEightInches(context) && work.length <= roomForSources) ...[
+        if ((overEightInches(context) || MediaQuery.sizeOf(context).width >= 900) && work.length <= roomForSources) ...[
           const SizedBox(height: 16),
           heading(context, t.sources),
           const SizedBox(height: 8),

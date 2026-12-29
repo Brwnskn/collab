@@ -1908,7 +1908,7 @@ void main() {
       await font('Atkinson Hyperlegible Next', ['assets/fonts/atkinson-regular.ttf', 'assets/fonts/atkinson-medium.ttf', 'assets/fonts/atkinson-bold.ttf']);
       await font('MaterialIcons', ['${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf']);
     });
-    for (final size in const [Size(1440, 900), Size(1280, 752), Size(800, 1232), Size(411, 890)]) {
+    for (final size in const [Size(1440, 900), Size(1280, 752), Size(1024, 720), Size(960, 552), Size(800, 1232), Size(411, 890)]) {
       testWidgets('home ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
         // The wide ones are computers, the others are Android devices.
         if (size.width == 1440) debugDefaultTargetPlatformOverride = TargetPlatform.windows;
@@ -1949,6 +1949,10 @@ void main() {
           await tester.ensureVisible(find.byKey(const Key('anyAi')));
           await tester.pumpAndSettle();
           await expectLater(shot, matchesGoldenFile('pictures/field-list.png'));
+          await tap(tester, find.byKey(const Key('area-china')));
+          expect(find.byKey(const Key('join-deepseek')), findsOneWidget);
+          expect(find.byKey(const Key('join-nemotron')), findsNothing);
+          await expectLater(shot, matchesGoldenFile('pictures/field-region.png'));
         }
         await close(tester, world);
         debugDefaultTargetPlatformOverride = null;
@@ -1995,7 +1999,7 @@ void main() {
       await close(tester, world);
     });
 
-    for (final size in const [Size(360, 740), Size(800, 600), Size(1400, 950)]) {
+    for (final size in const [Size(360, 740), Size(800, 600), Size(960, 552), Size(1024, 720), Size(1400, 950)]) {
       testWidgets('the chat, its side panels and every window at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
         await say(tester, world, 'write python code for a bike shop');
@@ -2344,7 +2348,7 @@ void main() {
         await tester.pumpAndSettle();
         // It is still in the list, and a window the user opens stays open.
         // On a wide screen the list is already there, beside the table.
-        if (size.width < 1240) await tap(tester, find.byKey(const Key('work')));
+        if (size.width < 900) await tap(tester, find.byKey(const Key('work')));
         expect(find.text('Plan a bike shop sale'), findsWidgets);
         await tap(tester, find.byKey(Key('work-${w.finished.first.id}')));
         await wait(40);

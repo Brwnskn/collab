@@ -651,7 +651,8 @@ class _MainScreenState extends State<MainScreen> {
               textScaler: TextScaler.linear(MediaQuery.textScalerOf(context).scale(1) * w.settings.textSize),
             ),
             child: LayoutBuilder(builder: (context, box) {
-              final wide = box.maxWidth >= 1080;
+              // Three sections, as on the approved home page, on computers and on tablets held sideways.
+              final wide = box.maxWidth >= 1080 || (box.maxWidth >= 900 && box.maxHeight >= 500);
               // With the keyboard open on a phone, what is left goes to the chat.
               final left = box.maxHeight - MediaQuery.viewInsetsOf(context).bottom;
               final tight = left < 420;
@@ -660,8 +661,13 @@ class _MainScreenState extends State<MainScreen> {
               final table = one && _tableOpen;
               _wide = wide;
               final board = _board != null;
-              final boardWidth = ((box.maxWidth - 281) * .46).clamp(380.0, 760.0);
-              _side = box.maxWidth >= 1240;
+              final leftWidth = box.maxWidth >= 1240 ? 280.0 : (box.maxWidth * .22).clamp(200.0, 280.0);
+              final rightWidth = box.maxWidth >= 1240 ? 300.0 : (box.maxWidth * .22).clamp(200.0, 300.0);
+              // An open board needs the room of the menu on a tablet.
+              final menu = wide && !(board && box.maxWidth < 1080);
+              final beside = menu ? leftWidth + 1 : 0.0;
+              final boardWidth = ((box.maxWidth - beside) * .46).clamp(380.0, 760.0);
+              _side = wide;
               final work = _side && !board && !_workShut && _private == null;
               return PopScope(
                 // The phone's own Back button closes the open screen before it leaves the app.
@@ -696,8 +702,8 @@ class _MainScreenState extends State<MainScreen> {
                     if (w.damaged) Padding(padding: const EdgeInsets.all(8), child: Note(t.damaged, icon: Icons.warning_amber)),
                     Expanded(
                       child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                        if (wide) ...[
-                          SizedBox(width: 280, child: Material(color: Theme.of(context).colorScheme.surface, child: _left(context, t))),
+                        if (menu) ...[
+                          SizedBox(width: leftWidth, child: Material(color: Theme.of(context).colorScheme.surface, child: _left(context, t))),
                           const VerticalDivider(width: 1),
                         ],
                         if (wide || !board)
@@ -706,11 +712,11 @@ class _MainScreenState extends State<MainScreen> {
                                 ? _tableScreen(context, t, box.biggest)
                                 : _private != null
                                     ? _privateScreen(context, t, _private!, left)
-                                    : _middle(context, t, wide, left, one, wide ? box.maxWidth - 281 - (board ? boardWidth + 1 : work ? 301 : 0) : box.maxWidth),
+                                    : _middle(context, t, wide, left, one, wide ? box.maxWidth - beside - (board ? boardWidth + 1 : work ? rightWidth + 1 : 0) : box.maxWidth),
                           ),
                         if (work) ...[
                           const VerticalDivider(width: 1),
-                          SizedBox(width: 300, child: WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: () => setState(() => _workShut = true), onFile: _use)),
+                          SizedBox(width: rightWidth, child: WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: () => setState(() => _workShut = true), onFile: _use)),
                         ],
                         if (board && wide) ...[const VerticalDivider(width: 1), SizedBox(width: boardWidth, child: _boardView(t))],
                         if (board && !wide) Expanded(child: _boardView(t)),
@@ -1200,7 +1206,7 @@ class _MainScreenState extends State<MainScreen> {
 
   Widget _middle(BuildContext context, T t, bool wide, double left, bool one, double width) {
     // Beside an open board there may be less room than the screen has.
-    final roomy = wide && width >= 640;
+    final roomy = wide && width >= 480;
     final tight = left < 420;
     // On a small phone the ad scrolls with the chat, so the chat keeps its room.
     final small = left < 820;
@@ -1236,7 +1242,7 @@ class _MainScreenState extends State<MainScreen> {
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus, speaking: speech.speaking.value,
               // Tablets have room for the table too, upright and sideways, not only computers.
-              seating: width >= 640 && left >= 640 ? Seating.table : Seating.row),
+              seating: width >= (wide ? 440 : 640) && left >= (wide ? 500 : 640) ? Seating.table : Seating.row),
         ),
       if (window != null) _windowTop(context, t, c, window, room: left >= 560),
       Expanded(

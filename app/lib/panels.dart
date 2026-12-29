@@ -169,6 +169,9 @@ class _Field extends StatefulWidget {
 
 class _FieldState extends State<_Field> {
   bool _onlyFree = false;
+
+  /// The region whose list is showing, or nothing for all of them.
+  String _area = '';
   Workspace get w => widget.w;
 
   static String _areaOf(AiInfo a) => a.id.startsWith('my-')
@@ -202,8 +205,18 @@ class _FieldState extends State<_Field> {
       Text(t.fieldNote, style: soft(context)),
       OutlinedButton.icon(key: const Key('anyAi'), onPressed: _any, icon: const Icon(Icons.add), label: Text(t.anyAi, textAlign: TextAlign.center)),
       SwitchListTile(key: const Key('onlyFree'), contentPadding: EdgeInsets.zero, dense: true, title: Text(t.onlyFree), value: _onlyFree, onChanged: (v) => setState(() => _onlyFree = v)),
+      Wrap(spacing: 6, runSpacing: 4, children: [
+        for (final area in areas.entries)
+          if (all.any((a) => _areaOf(a) == area.key))
+            ChoiceChip(
+              key: Key('area-${area.key}'),
+              label: Text('${area.value} · ${shown.where((a) => _areaOf(a) == area.key).length}'),
+              selected: _area == area.key,
+              onSelected: (on) => setState(() => _area = on ? area.key : ''),
+            ),
+      ]),
       for (final area in areas.entries)
-        if (shown.any((a) => _areaOf(a) == area.key)) ...[
+        if ((_area.isEmpty || _area == area.key) && shown.any((a) => _areaOf(a) == area.key)) ...[
           Padding(padding: const EdgeInsets.only(top: 8), child: heading(context, area.value)),
           for (final a in shown) if (_areaOf(a) == area.key) _tile(t, a),
         ],
