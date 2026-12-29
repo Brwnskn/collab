@@ -53,7 +53,11 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F42 | An AI without credit only shows it at the table | WRITTEN. |
 | F43 | A pretend ad on the home page | WRITTEN. Taken out until there is an ad company. |
 | F44 | Hard to understand at first | PARTLY WRITTEN. |
-| F45 | New words are only in English and German | OPEN. 24 phrases, 31 languages. |
+| F45 | New words are only in English and German | FIXED, NOT READ BY FLUENT READERS. 33 of 33 in full. |
+| F49 | Answers are spoken by Google's voice on most Android devices | WRITTEN. The user's Mistral key speaks, in 9 languages. The device's voice does the other 24, and speaks without a Mistral key. Not tried for real. |
+| F50 | CollabRater has no voice engine that needs no other company | OPEN. |
 | F46 | Sign-up feels long | OPEN. |
 | F47 | New AIs have no faces | OPEN. |
 | F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
+
+Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server tests, the Android and Windows code compile. The Mac run is waiting for a machine. F35 to F42 and F49 still need a try with real keys, a real microphone and Carl's eyes.

@@ -12,7 +12,7 @@ The last full app test run was on Dec 28, 2026: 131 of 131 passed on GitHub. Ser
 | R07 | Finished work opens and closes by itself, and is kept | TEST PASSED (automated) |
 | R08 | Email, connections and call buttons | TEST PASSED (automated) |
 | R09 | Plus button with all tools | TEST PASSED (automated) |
-| R10 | Talk behind the microphone on Android | TEST PASSED (automated, pretend microphone) |
+| R10 | Talk to text on the microphone, Talk on a button of its own, without Google's window | TESTS PASS, NOT TRIED WITH A REAL MICROPHONE |
 | R11 | Talk on Windows | WRITTEN, COMPILED ON REAL WINDOWS, NOT TRIED WITH A MICROPHONE |
 | R12 | Download folders | TEST PASSED (automated and pretend phone) |
 | R13 | Clear font and font choice | TEST PASSED (automated) |
