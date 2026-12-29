@@ -1,0 +1,31 @@
+name: Pictures
+
+# Real pictures of the app's screens, to compare with the approved design. It makes no app.
+on:
+  push:
+    branches: [pictures]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pictures
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH" && echo "FLUTTER_ROOT=$RUNNER_TEMP/flutter" >> "$GITHUB_ENV"
+        working-directory: .
+      - run: flutter pub get > /dev/null && flutter gen-l10n
+      - run: flutter test --update-goldens --name pictures test/widget_test.dart
+        env:
+          PICTURES: 'yes'
+      - if: always()
+        run: for f in test/pictures/*.png; do echo "PICTURE $(basename "$f") $(base64 -w0 "$f")"; done

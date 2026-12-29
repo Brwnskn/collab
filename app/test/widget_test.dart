@@ -1703,6 +1703,32 @@ void main() {
     });
   });
 
+  // Real pictures of the app, to hold beside the approved design. Only made when asked for.
+  group('pictures', skip: Platform.environment['PICTURES'] == null, () {
+    setUpAll(() async {
+      Future<void> font(String family, List<String> files) async {
+        final loader = FontLoader(family);
+        for (final f in files) {
+          loader.addFont(File(f).readAsBytes().then((b) => b.buffer.asByteData()));
+        }
+        await loader.load();
+      }
+
+      await font('Next', ['assets/fonts/atkinson-regular.ttf', 'assets/fonts/atkinson-medium.ttf', 'assets/fonts/atkinson-bold.ttf']);
+      await font('MaterialIcons', ['${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf']);
+    });
+    for (final size in const [Size(1440, 900), Size(1280, 752), Size(1000, 700), Size(800, 1232), Size(411, 890)]) {
+      testWidgets('home ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('pictures/home-${size.width.toInt()}-new.png'));
+        await world.w.send('Help me plan a Saturday sale for a bike shop.');
+        await tester.pumpAndSettle();
+        await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('pictures/home-${size.width.toInt()}-chat.png'));
+        await close(tester, world);
+      });
+    }
+  });
+
   group('every screen fits', () {
     testWidgets('sign-in screens on a small phone, in every language, light and dark', (tester) async {
       tester.platformDispatcher.textScaleFactorTestValue = 1.6;
