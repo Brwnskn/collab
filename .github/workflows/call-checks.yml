@@ -34,6 +34,7 @@ jobs:
       - name: Real calls
         run: |
           # A relay, a tone to listen to in place of a microphone, and our own server.
+          sudo systemctl stop coturn; sleep 1
           turnserver -n -a -u test:test -r test -L 127.0.0.1 -E 127.0.0.1 --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
           pulseaudio --start --exit-idle-time=-1
           pactl load-module module-null-sink sink_name=out
