@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. বিনামূল্যে, Google দিয়ে সাইন ইন করে।",
 "ChatGPT: platform.openai.com/api-keys. আপনি OpenAI-কে টাকা দেন।",
 "Claude: platform.claude.com/settings/keys. আপনি Anthropic-কে টাকা দেন।",
-"Perplexity: www.perplexity.ai/account/api/keys. আপনি Perplexity-কে টাকা দেন।"
+"Perplexity: www.perplexity.ai/account/api/keys. আপনি Perplexity-কে টাকা দেন।",
+"বাকি সব AI: “আপনার AI বেছে নিন” তালিকায় সেগুলোতে চাপুন। সেখানকার বোতাম তাদের কী-এর পাতা খোলে।"
 ],
 "helpWhose": [
 "আপনার কী-র দায়িত্ব কার",

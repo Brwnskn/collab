@@ -47,7 +47,7 @@ CollabRater funguje ve Windows a na Androidu 9 nebo novějším.
 ## Přihlášení na jiném zařízení
 Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj tarif jde s tebou. Tvoje chaty a dokumenty ne, protože zůstávají na zařízení, kde vznikly. Chceš-li je přenést, použij Zálohovat na starém zařízení a Obnovit na novém.
 ## Tvůj první chat
-1. Vyber ze seznamu až tři AI, nebo nech ty tři, které jsou už vybrané.
+1. Klepni na Vyber si AI, pak na některou AI, a načti její klíč. Potom sedí u tvého stolu.
 2. Do pole zprávy napiš, co chceš.
 3. Klepni na Odeslat.
 Hlavní AI odpovídá za skupinu. Podpůrná AI se ozve, když má co dodat nebo nesouhlasí.
@@ -56,6 +56,7 @@ Hlavní AI odpovídá za skupinu. Podpůrná AI se ozve, když má co dodat nebo
 ## Co je Kulatý stůl
 Kulatý stůl jsi ty a až tři AI v jednom rozhovoru. Ty jsi hostitel, takže máš vždy své místo a rozhoduješ, kdo další tam sedí.
 Otevři nabídku vlevo a uvidíš, kdo je u stolu. Klepnutím na Kulatý stůl seznam otevřeš nebo zavřeš. Číslo vedle ukazuje, kolik ze tří míst pro AI je obsazených.
+Na počítači nebo tabletu drženém na šířku je nabídka vlevo, chat uprostřed a hotová práce vpravo.
 ## Malé obrazovky
 Na malém telefonu, nebo když ho držíš na šířku, se ukazuje vždy jen jedna obrazovka. Otevřením další se předchozí zavře.
 1. Klepni nahoře na lidi a otevře se Kulatý stůl. Ukazuje každou AI a co právě dělá.
@@ -68,7 +69,7 @@ Malé obličeje nahoře mají stejné barvy. Jsou nakreslené, nejsou to skuteč
 Chceš-li změnit barvu AI, otevři nabídku, klepni na jméno AI pod Kulatým stolem, klepni na Barva a vyber jednu ze 160. Chceš-li vidět barvu každého chatbota, otevři nabídku, klepni na Více a pak na Barvy chatbotů. Zprávy, které už napsala, si nechají barvu, kterou měly.
 Když si jsou dvě AI u stolu podobné, aplikace jednu zesvětlí a druhou ztmaví. U tří a více tě požádá, ať pro jednu z nich vybereš jinou barvu. Když z chatu odejdeš, každá AI dostane zpět svou vlastní barvu.
 ## Přidání nebo odebrání AI
-Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif osm.
+Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. AI bez klíče potřebuje nejdřív svůj klíč. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif osm.
 ## Čtyři tlačítka pod jménem AI
 Otevři nabídku a klepni na jméno AI pod Kulatým stolem. Rozbalí se čtyři tlačítka. Uvidíš je i po otevření rámečku AI.
 Pokyny: řekni AI, jaký má v tomto chatu úkol.
@@ -93,13 +94,19 @@ SEA-LION v4: jazyky, obecné použití. Příklad: psát thajsky, indonésky neb
 Jsou to obecné silné stránky, ne sliby. Každá AI se může mýlit, proto ověřuj, na čem záleží.
 V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.
 ## AI s klíčem zdarma
-Každá AI potřebuje klíč a některé firmy ho dávají zdarma. Ve Spojených státech můžeš získat klíče zdarma pro Gemini, GPT-OSS 20B a Mistral Small. V Evropě, Spojeném království a Švýcarsku jsou to GPT-OSS 20B a Mistral Small. V jihovýchodní Asii je k dispozici i SEA-LION.
+Každá AI potřebuje klíč a některé firmy ho dávají zdarma. Ve Spojených státech můžeš získat klíče zdarma pro Gemini, GPT-OSS 20B a Mistral Small. V Evropě, Spojeném království a Švýcarsku jsou to GPT-OSS 20B a Mistral Small. V jihovýchodní Asii je k dispozici i SEA-LION. V seznamu Vyber si AI je jich dalších deset. Každá má označení Zdarma.
 Klíče zdarma mají limity, které určuje firma. Když se některý vyčerpá, počkej nebo použij jinou AI.
 Google a Mistral mohou to, co píšeš s klíčem zdarma, použít ke zlepšení svých AI. Neposílej jim nic soukromého.
 ## Placené AI
-ChatGPT, Claude a Perplexity ti účtují, co s jejich klíčem využiješ. V Evropě, Spojeném království a Švýcarsku to dělá i Gemini. Platíš přímo té firmě. CollabRater k tomuto účtu nic nepřidává.
+ChatGPT, Claude a Perplexity ti účtují, co s jejich klíčem využiješ. V Evropě, Spojeném království a Švýcarsku to dělá i Gemini. Platíš přímo té firmě. CollabRater k tomuto účtu nic nepřidává. Většina ostatních AI v seznamu také stojí peníze.
 ## Vyber si AI
-Otevři nabídku, klepni na Více a pak na AI. Nebo klepni pod Kulatým stolem na Vyber si AI. Zaškrtni až tři, v libovolné kombinaci bezplatných a placených. Chceš-li jednu vyměnit, nejdřív zruš její zaškrtnutí a pak zaškrtni jinou.
+Klepni pod Kulatým stolem na Vyber si AI. Z boku se vysune seznam. Nahoře zaškrtni AI, které chceš mít u stolu.
+Pod nimi jsou všechny ostatní AI. Klepni na oblast a uvidíš jen AI odtamtud. Zapni Jen s klíčem zdarma a uvidíš jen ty zdarma.
+Klepni na AI, získej její klíč, vlož ho a klepni na Vyzkoušet a uložit. Je-li stůl plný, nejdřív odeber jinou AI.
+CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné poplatky jsou mezi tebou a tou firmou.
+## Přidat jakoukoli AI
+Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje jako adresa OpenAI, můžeš ji přidat tady. Adresu i klíč najdeš na webu firmy.
+Napiš název AI a její adresu a pokračuj. Pak vlož svůj klíč a klepni na Vyzkoušet a uložit.
 ## Výběr hlavní AI
 Hlavní AI odpovídá za skupinu, takže dostaneš jednu jasnou odpověď místo tří. Změníš ji klepnutím na Nastavit jako hlavní u kterékoli AI. Nevíš, kterou vybrat? V části Navrhnout hlavní AI pro vyber druh úkolu a CollabRater zvolí takovou, která je v tom dobrá.
 ## Dej každé AI úkol
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Zdarma, s přihlášením přes Google.
 ChatGPT: platform.openai.com/api-keys. Platíš firmě OpenAI.
 Claude: platform.claude.com/settings/keys. Platíš firmě Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Platíš firmě Perplexity.
+Všechny ostatní AI: klepni na ně v seznamu Vyber si AI. Tlačítko tam otevře stránku s jejich klíčem.
 ## Využití kreditu z tarifu Claude
 Tarify Claude Max, Ultra a Team zahrnují kredit, který tu můžeš použít: 100 dolarů měsíčně u Max, 200 u Ultra a až 500 společných u Team. Claude Free a Pro ho nezahrnují. Nový předplatitel čeká 7 dní.
 1. Ve webovém prohlížeči otevři claude.ai, pak Settings a pak Billing. U tarifu Team otevře vlastník Organization settings a pak Billing.
@@ -150,6 +158,7 @@ CollabRater nesleduje, kolik ti firmy s AI účtují, protože jejich ceny se mo
 # Chatování
 ## Odeslání zprávy
 Piš do pole zprávy a klepni na Odeslat. Na počítači Enter odesílá a Shift+Enter začne nový řádek. Když AI pracují, změní se Odeslat na Stop.
+Klepni na svou zprávu a uvidíš Kopírovat a Upravit a zeptat se znovu.
 ## Otázka jen pro jednu AI
 Tvoje zprávy dostává každá AI u stolu. Chceš-li se zeptat jen jedné, klepni na její rámeček nad rozhovorem. Pak odpoví jen ona. Dalším klepnutím na rámeček se vrátíš ke všem. Tohle není soukromé: ostatní AI si pořád mohou přečíst, co tam píšeš. Chceš-li mluvit jen s jednou AI, použij Soukromě.
 ## Přidání souboru
@@ -160,15 +169,16 @@ Klepni na tlačítko plus vedle pole zprávy. Vyber Fotoaparát, Fotky, Video ne
 3. Napiš, co o něm chceš vědět, a klepni na Odeslat.
 Video dokáže zhlédnout jen Gemini na tvém vlastním klíči. Každá jiná AI ti řekne, že soubor nedokáže přečíst. Video jde přímo z tvého zařízení k firmě, která AI provozuje, nikdy přes nás.
 ## Mluvení místo psaní
-Klepni na mikrofon. Pokud se zeptá, zvol Zapsat, co říkám. Pak mluv. Tvoje slova se objeví v poli zprávy a nic se neodešle, dokud neklepneš na Odeslat. Tvoje zařízení mění hlas na text a může k tomu využít Microsoft, Google nebo výrobce zařízení. CollabRater tě nikdy nenahrává. Na Androidu, pokud máš klíč pro GPT-OSS, Mistral nebo ChatGPT, CollabRater poslouchá sám a ta firma mění zvuk na text. Zvuk nikdy neukládáme.
+Klepni na mikrofon v poli pro zprávu a mluv. Až skončíš, budou tvoje slova v poli. Nic se neodešle, dokud neklepneš na Odeslat. Chceš-li skončit dřív, klepni na mikrofon znovu.
+Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Poslech odpovědí
-Klepni pod odpovědí na Poslechnout, nebo na Poslechnout celý chat. Každá AI má vlastní hlas, pokud jich má tvoje zařízení dost. Hlasy a rychlost čtení si vybereš v Nastavení. Klepnutím na Zastavit hlasy čtení ukončíš.
+Klepni na Poslechnout pod odpovědí. Chceš-li slyšet všechno, klepni na tlačítko s posuvníky vedle Společný plán a pak na Poslechnout celý chat. Každá AI má vlastní hlas, pokud jich má tvoje zařízení dost. Hlasy a rychlost čtení si vybereš v Nastavení. Klepnutím na Zastavit hlasy čtení ukončíš.
 ## Hledání na webu
-Klepni na tlačítko s posuvníky vedle Společného plánu a zapni Hledání na webu. Funguje pro AI na tvém vlastním klíči a může stát něco navíc. Zdroje jsou uvedené pod odpovědí a každý můžeš klepnutím otevřít.
+Hledání na webu je zapnuté od začátku. Funguje s tvým klíčem pro ChatGPT, Claude, Gemini, Perplexity, GPT-OSS nebo Compound a může stát něco navíc. S bezplatným klíčem Gemini hledat nejde. Vypneš ho tlačítkem s posuvníky vedle Společný plán. Zdroje jsou uvedené pod odpovědí a každý můžeš klepnutím otevřít.
 ## Jedna spojená odpověď
-Když odpověděla víc než jedna AI, klepni na Spojit do jedné odpovědi. Dostaneš jedinou odpověď sestavenou ze všech.
+Když odpověděla víc než jedna AI, klepni na tlačítko s posuvníky vedle Společný plán a pak na Spojit do jedné odpovědi. Dostaneš jedinou odpověď sestavenou ze všech.
 ## Ověření tvrzení
-Klepni na Ověřit tvrzení a v odpovědích se vyhledají pochybné údaje. Hlídač to dělá sám, dokud je zapnutý. Jeho upozornění jsou varování, ne důkaz, a každá kontrola spotřebuje zprávy navíc. Všechno důležité si ověř.
+Klepni na tlačítko s posuvníky vedle Společný plán a pak na Ověřit tvrzení. V odpovědích se vyhledají pochybné údaje. Hlídač to dělá sám, dokud je zapnutý. Jeho upozornění jsou varování, ne důkaz, a každá kontrola spotřebuje zprávy navíc. Všechno důležité si ověř.
 ## Co je Hlídač
 Hlídač hledá v posledních odpovědích AI pochybná tvrzení. Upozorní nejvýš na tři: tvrzení bez opory, tvrzení, která znějí nejistě, a body, na kterých se AI neshodnou.
 Není to další AI a nezabírá místo. Je to druhý úkol pro jednu z AI u tvého stolu. Aplikace ho dá první AI, která není Hlavní AI, takže kontroluje někdo jiný než ta hlavní.
@@ -184,7 +194,7 @@ Hlídač může chybu přehlédnout nebo zpochybnit něco správného, takže kd
 ## Dočasné chaty
 Klepni na Dočasný chat, když si něco nechceš nechat. Neukládá se a po zavření aplikace zmizí.
 ## Hledání, přejmenování a mazání chatů
-Tvoje chaty jsou v nabídce vlevo. Napiš něco do Hledat v chatech a najdeš je. Klepnutím na tři tečky vedle chatu ho můžeš přejmenovat, přesunout do projektu, uložit nebo smazat. Smazání nejde vrátit.
+Tvoje chaty jsou v nabídce vlevo. Chceš-li některý najít, klepni na lupu vedle Nedávné chaty a piš. Klepnutím na tři tečky vedle chatu ho můžeš přejmenovat, přesunout do projektu, uložit nebo smazat. Smazání nejde vrátit.
 ## Uložení chatu jako Word nebo PDF
 Klepni na tři tečky vedle chatu a pak na Uložit jako Word nebo Uložit jako PDF.
 Kopírovat celý chat: vyber jen text a zdroje, jen obrázky, nebo vše. Vše se uloží jako jeden soubor ZIP do stažených souborů, i s obrázky, soubory a hotovou prací. Aplikace předem ukáže, kolik místa zabere. Soukromé rozhovory v něm nejsou.
@@ -329,7 +339,7 @@ Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
 1. Klepni na Rozhovor pod polem zprávy.
 2. Řekni, co chceš. Když přestaneš mluvit, odešle se to.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.
-Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Tvoje slova poslouchá hlasová služba tvého telefonu. Na Androidu, pokud máš klíč pro GPT-OSS, Mistral nebo ChatGPT, CollabRater poslouchá sám a ta firma mění zvuk na text. Zvuk nikdy neukládáme.
+Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Propojení s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubem
 Klepni na plus vedle pole zprávy a pak na Připojení. Najdeš je i v nabídce pod Nástroji. Klepni na jedno a pak na Otevřít. Otevře se ve tvém vlastním účtu. CollabRater se do něj nikdy nepřihlašuje.
 Aby si tvoje AI mohly přečíst Dokument Google, Tabulku Google nebo soubor na GitHubu:
@@ -359,7 +369,7 @@ Chceš-li přesunout chat, klepni na tři tečky vedle něj a pak na Přesunout 
 
 # Tarify a limity
 ## Co ti dává tarif zdarma
-Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá. Také vidíš reklamy.
+Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá. Mohou se ti zobrazit i reklamy.
 ## Když dojdou zprávy nebo čas
 Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně a když zbývá hodina nebo méně. Když se jedno z toho vyčerpá, rámeček řekne které. Zprávy začnou znovu další den a čas začne znovu v pondělí. Těch 20 zpráv se počítá jen u omezených AI zdarma. Placený tarif nemá ani jeden z těchto limitů.
 ## Jak se počítá aktivní čas
@@ -417,7 +427,7 @@ Zkontroluj, jestli je tvůj e-mail napsaný správně, a pak se podívej do slo�
 ## Můj klíč není přijat
 Zkopíruj znovu celý klíč, bez mezer. Zkontroluj, jestli má tvůj účet u té firmy kredit. Pokud to pořád nejde, vytvoř nový klíč na její stránce klíčů.
 ## Mikrofon nefunguje
-Zkontroluj, jestli tvoje zařízení povoluje psaní hlasem. Na telefonu funguje i mikrofon na klávesnici.
+Zkontroluj v nastavení zařízení, že CollabRater smí používat mikrofon. Na Androidu potřebuješ také klíč (GPT-OSS, ChatGPT). Na telefonu funguje i mikrofon na klávesnici.
 ## Není slyšet zvuk
 Zesil hlasitost médií. Pokud zařízení nemá žádné hlasy, přidej nějaký v nastavení převodu textu na řeč.
 ## Moje chaty zmizely

@@ -47,7 +47,7 @@ Ne moraš pamtiti nikakvu lozinku. U danima velike gužve novi korisnici možda 
 ## Prijava na drugom uređaju
 Ondje instaliraj CollabRater, odaberi Već imam račun i upiši istu e-poštu. Tvoj paket ide s tobom. Tvoji razgovori i dokumenti ne idu jer ostaju na uređaju na kojem su nastali. Da ih prebaciš, upotrijebi Napravi sigurnosnu kopiju na starom uređaju i Vrati na novom.
 ## Tvoj prvi razgovor
-1. S popisa odaberi do tri AI ili zadrži tri koje su već odabrane.
+1. Dodirni Odaberi svoje AI, zatim neku AI, i učitaj njezin ključ. Nakon toga sjedi za tvojim stolom.
 2. U polje za poruku upiši što želiš.
 3. Dodirni Pošalji.
 Glavna AI odgovara za skupinu. Pomoćna AI javi se kad ima nešto dodati ili se ne slaže.
@@ -56,6 +56,7 @@ Glavna AI odgovara za skupinu. Pomoćna AI javi se kad ima nešto dodati ili se 
 ## Što je Okrugli stol
 Okrugli stol čine ti i do tri AI u jednom razgovoru. Ti si domaćin pa uvijek imaš mjesto i odlučuješ tko još sjedi za stolom.
 Otvori izbornik lijevo da vidiš tko je za stolom. Dodirni Okrugli stol da otvoriš ili zatvoriš popis. Broj pokraj njega pokazuje koliko je od tri mjesta za AI zauzeto.
+Na računalu ili tabletu okrenutom vodoravno izbornik je lijevo, razgovor u sredini, a tvoj završeni rad desno.
 ## Mali zasloni
 Na malom telefonu ili kad je telefon položen, vidi se jedan po jedan zaslon. Kad otvoriš jedan, prethodni se zatvara.
 1. Dodirni osobe na vrhu da otvoriš Okrugli stol. Pokazuje svaku AI i što radi.
@@ -68,7 +69,7 @@ Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice
 Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
 Kad su dvije AI za stolom slične, aplikacija jednu posvijetli, a drugu potamni. Ako ih je tri ili više, zamolit će te da za jednu odabereš drugu boju. Kad napustiš razgovor, svaka se AI vraća na svoju boju.
 ## Dodaj ili ukloni AI
-Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima osam.
+Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima osam.
 ## Četiri gumba ispod imena AI
 Otvori izbornik i dodirni ime neke AI ispod Okruglog stola. Otvaraju se četiri gumba. Vidiš ih i kad otvoriš okvir neke AI.
 Upute: reci AI koji joj je zadatak u ovom razgovoru.
@@ -93,13 +94,19 @@ SEA-LION v4: jezike, opću upotrebu. Primjer: pisati na tajlandskom, indonezijsk
 To su opće jake strane, a ne obećanja. Svaka AI može pogriješiti, zato provjeri ono što je važno.
 U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.
 ## AI s besplatnim ključem
-Svaka AI treba ključ, a neke ga tvrtke daju besplatno. U Sjedinjenim Američkim Državama možeš dobiti besplatne ključeve za Gemini, GPT-OSS 20B i Mistral Small. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to su GPT-OSS 20B i Mistral Small. U jugoistočnoj Aziji postoji i SEA-LION.
+Svaka AI treba ključ, a neke ga tvrtke daju besplatno. U Sjedinjenim Američkim Državama možeš dobiti besplatne ključeve za Gemini, GPT-OSS 20B i Mistral Small. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to su GPT-OSS 20B i Mistral Small. U jugoistočnoj Aziji postoji i SEA-LION. Na popisu Odaberi svoje AI ima ih još deset. Svaka ima oznaku Besplatno.
 Besplatni ključevi imaju ograničenja koja određuje tvrtka. Kad se jedan potroši, pričekaj ili upotrijebi drugu AI.
 Google i Mistral mogu ono što pišeš s besplatnim ključem koristiti za poboljšanje svojih AI. Ne šalji im ništa privatno.
 ## Plaćene AI
-ChatGPT, Claude i Perplexity naplaćuju ono što potrošiš sa svojim ključem. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to čini i Gemini. Plaćaš izravno toj tvrtki. CollabRater ništa ne dodaje na taj račun.
+ChatGPT, Claude i Perplexity naplaćuju ono što potrošiš sa svojim ključem. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to čini i Gemini. Plaćaš izravno toj tvrtki. CollabRater ništa ne dodaje na taj račun. Većina ostalih AI na popisu također stoji novca.
 ## Odaberi svoje AI
-Otvori izbornik, dodirni Više, a zatim AI. Ili dodirni Odaberi svoje AI ispod Okruglog stola. Označi do tri, u bilo kojoj kombinaciji besplatnih i plaćenih. Da jednu zamijeniš, prvo joj ukloni oznaku, a zatim označi drugu.
+Dodirni Odaberi svoje AI ispod Okruglog stola. Sa strane se pojavi popis. Na vrhu označi AI koje želiš za stolom.
+Ispod njih su sve ostale AI. Dodirni područje da vidiš samo AI odande. Uključi Samo s besplatnim ključem da vidiš samo besplatne.
+Dodirni AI, nabavi njezin ključ, zalijepi ga i dodirni Isprobaj i spremi. Ako je stol pun, najprije ukloni neku drugu AI.
+CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su između tebe i te tvrtke.
+## Dodaj bilo koji AI
+Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
+Upiši naziv AI i njezinu adresu pa nastavi. Zatim zalijepi svoj ključ i dodirni Isprobaj i spremi.
 ## Odaberi glavnu AI
 Glavna AI odgovara za skupinu, pa umjesto triju odgovora dobivaš jedan jasan. Dodirni Postavi kao glavnu pokraj bilo koje AI da je promijeniš. Ne znaš koju bi? Pod Predloži glavnu AI za odaberi vrstu zadatka, a CollabRater bira onu koja je u tome dobra.
 ## Svakoj AI daj zadatak
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Besplatno, uz prijavu Googleom.
 ChatGPT: platform.openai.com/api-keys. Plaćaš OpenAI-ju.
 Claude: platform.claude.com/settings/keys. Plaćaš Anthropicu.
 Perplexity: www.perplexity.ai/account/api/keys. Plaćaš Perplexityju.
+Sve ostale AI: dodirni ih na popisu Odaberi svoje AI. Gumb ondje otvara stranicu s njihovim ključem.
 ## Iskoristi kredite iz svojeg paketa Claude
 Paketi Claude Max, Ultra i Team uključuju kredite koje možeš koristiti ovdje: 100 dolara mjesečno u paketu Max, 200 u paketu Ultra i do 500 zajedničkih u paketu Team. Claude Free i Pro ih ne uključuju. Novi pretplatnik čeka 7 dana.
 1. U web-pregledniku otvori claude.ai, zatim Settings, pa Billing. U paketu Team vlasnik otvara Organization settings, a zatim Billing.
@@ -150,6 +158,7 @@ CollabRater ne prati koliko ti AI tvrtke naplaćuju jer se njihove cijene mogu p
 # Razgovori
 ## Pošalji poruku
 Piši u polje za poruku i dodirni Pošalji. Na računalu Enter šalje, a Shift+Enter započinje novi redak. Dok AI rade, Pošalji postaje Zaustavi.
+Dodirni svoju poruku da vidiš Kopiraj i Promijeni i pitaj ponovno.
 ## Pitaj samo jednu AI
 Tvoje poruke idu svakoj AI za stolom. Da pitaš samo jednu, dodirni njezin okvir iznad razgovora. Tada odgovara samo ta AI. Ponovno dodirni okvir da se vratiš na sve. Ovo nije privatno: ostale AI i dalje mogu čitati što ondje pišeš. Da razgovaraš samo s jednom AI, upotrijebi Privatno.
 ## Dodaj datoteku
@@ -160,15 +169,16 @@ Dodirni gumb plus pokraj polja za poruku. Odaberi Kamera, Fotografije, Videozapi
 3. Upiši što o njemu želiš znati i dodirni Pošalji.
 Videozapis može gledati samo Gemini s tvojim vlastitim ključem. Svaka druga AI kaže ti da ne može pročitati datoteku. Videozapis ide izravno s tvojeg uređaja AI tvrtki, nikad preko nas.
 ## Govori umjesto da pišeš
-Dodirni mikrofon. Ako pita, odaberi Zapiši što govorim. Zatim govori. Tvoje riječi ulaze u polje za poruku i ništa se ne šalje dok ne dodirneš Pošalji. Tvoj uređaj pretvara glas u tekst i za to može koristiti Microsoft, Google ili proizvođača uređaja. CollabRater te nikad ne snima. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo.
+Dodirni mikrofon u polju za poruku i govori. Kad prestaneš, tvoje su riječi u polju. Ništa se ne šalje dok ne dodirneš Pošalji. Ako želiš završiti ranije, ponovno dodirni mikrofon.
+Na Androidu CollabRater sluša sam, s tvojim vlastitim ključem (GPT-OSS, ChatGPT). Ta tvrtka pretvara zvuk u riječi. Ključ za GPT-OSS je besplatan. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
 ## Poslušaj odgovore
-Dodirni Poslušaj ispod odgovora ili Poslušaj cijeli razgovor. Svaka AI ima svoj glas ako ih tvoj uređaj ima dovoljno. Glasove i brzinu čitanja možeš odabrati u Postavkama. Dodirni Zaustavi glasove da prestanu.
+Dodirni Poslušaj ispod odgovora. Ako želiš čuti sve, dodirni gumb s klizačima pokraj Zajednički plan, a zatim Poslušaj cijeli razgovor. Svaka AI ima svoj glas ako ih tvoj uređaj ima dovoljno. Glasove i brzinu čitanja možeš odabrati u Postavkama. Dodirni Zaustavi glasove da prestanu.
 ## Pretraži web
-Dodirni gumb s klizačima pokraj Zajedničkog plana i uključi Pretraživanje weba. Radi za AI s tvojim vlastitim ključem i može stajati više. Izvori su navedeni ispod odgovora i svaki možeš dodirom otvoriti.
+Pretraživanje weba uključeno je od početka. Radi s tvojim ključem za ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ili Compound i može stajati više. Besplatnim ključem za Gemini ne može se pretraživati. Isključuješ ga gumbom s klizačima pokraj Zajednički plan. Izvori su navedeni ispod odgovora i svaki možeš dodirom otvoriti.
 ## Dobij jedan spojeni odgovor
-Kad odgovori više od jedne AI, dodirni Spoji u jedan odgovor. Dobivaš jedan odgovor sastavljen od svih.
+Kad je odgovorilo više od jedne AI, dodirni gumb s klizačima pokraj Zajednički plan, a zatim Spoji u jedan odgovor. Dobivaš jedan odgovor sastavljen od svih.
 ## Provjeri tvrdnje
-Dodirni Provjeri tvrdnje da se u odgovorima potraže sumnjivi podaci. Čuvar to radi sam dok je uključen. Njegove su oznake upozorenja, a ne dokazi, i svaka provjera troši dodatne poruke. Sve važno provjeri i ti.
+Dodirni gumb s klizačima pokraj Zajednički plan, a zatim Provjeri tvrdnje. U odgovorima se traže sumnjivi podaci. Čuvar to radi sam dok je uključen. Njegove su oznake upozorenja, a ne dokazi, i svaka provjera troši dodatne poruke. Sve važno provjeri i ti.
 ## Što je Čuvar
 Čuvar traži sumnjive tvrdnje u najnovijim odgovorima AI. Ističe najviše tri: tvrdnje bez potpore, tvrdnje koje zvuče nesigurno i ono oko čega se AI ne slažu.
 Nije dodatna AI i ne zauzima mjesto. To je drugi zadatak za jednu od AI za tvojim stolom. Aplikacija ga daje prvoj AI koja nije Glavna AI, tako da provjerava netko drugi, a ne glavna.
@@ -184,7 +194,7 @@ Primjer: jedna AI kaže da popravak stoji 300 $, ali ne navodi izvor. Čuvar ti 
 ## Privremeni razgovori
 Dodirni Privremeni razgovor za nešto što ne želiš zadržati. Ne sprema se i nestaje kad zatvoriš aplikaciju.
 ## Pronađi, preimenuj i izbriši razgovore
-Tvoji su razgovori u izborniku lijevo. Upiši nešto u Pretraži razgovore da pronađeš jedan. Dodirni tri točke pokraj razgovora da ga preimenuješ, premjestiš u projekt, spremiš ili izbrišeš. Brisanje se ne može poništiti.
+Tvoji su razgovori u izborniku lijevo. Da pronađeš jedan, dodirni povećalo pokraj Nedavni razgovori i piši. Dodirni tri točke pokraj razgovora da ga preimenuješ, premjestiš u projekt, spremiš ili izbrišeš. Brisanje se ne može poništiti.
 ## Spremi razgovor kao Word ili PDF
 Dodirni tri točke pokraj razgovora, a zatim Spremi kao Word ili Spremi kao PDF.
 Kopiraj cijeli razgovor: odaberi samo tekst i izvore, samo slike ili sve. Sve se sprema kao jedna ZIP datoteka među tvoja preuzimanja, sa slikama, datotekama i gotovim radom. Aplikacija najprije pokaže koliko mjesta zauzima. Privatni razgovori nisu uključeni.
@@ -329,7 +339,7 @@ Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
 1. Dodirni Razgovaraj ispod polja za poruku.
 2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
-Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Tvoje riječi sluša glasovna usluga tvojeg telefona. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo.
+Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu CollabRater sluša sam, s tvojim vlastitim ključem (GPT-OSS, ChatGPT). Ta tvrtka pretvara zvuk u riječi. Ključ za GPT-OSS je besplatan. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.
 Da tvoje AI pročitaju Google dokument, Google tablicu ili datoteku na GitHubu:
@@ -359,7 +369,7 @@ Da premjestiš razgovor, dodirni tri točke pokraj njega, a zatim Premjesti u pr
 
 # Paketi i ograničenja
 ## Što dobivaš besplatnim paketom
-Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš. Vidiš i oglase.
+Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš. Možeš vidjeti i oglase.
 ## Kad ponestane poruka ili vremena
 Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i kad preostane sat ili manje. Kad se jedno od toga potroši, okvir kaže koje. Poruke kreću ispočetka sljedeći dan, a vrijeme u ponedjeljak. Tih 20 poruka broji se samo za ograničene besplatne AI. Plaćeni paket nema nijedno od tih ograničenja.
 ## Kako se broji aktivno vrijeme
@@ -417,7 +427,7 @@ Provjeri je li tvoja e-pošta točno napisana, a zatim pogledaj u mapu s neželj
 ## Moj ključ nije prihvaćen
 Ponovno kopiraj cijeli ključ, bez razmaka. Provjeri ima li tvoj račun kod te tvrtke novca. Ako i dalje ne uspijeva, izradi novi ključ na njihovoj stranici s ključevima.
 ## Mikrofon ne radi
-Provjeri dopušta li tvoj uređaj pisanje glasom. Na telefonu radi i mikrofon na tipkovnici.
+Provjeri u postavkama uređaja smije li CollabRater koristiti mikrofon. Na Androidu trebaš i ključ (GPT-OSS, ChatGPT). Na telefonu radi i mikrofon na tipkovnici.
 ## Nema zvuka
 Pojačaj glasnoću medija. Ako uređaj nema glasova, dodaj jedan u postavkama za pretvaranje teksta u govor.
 ## Nestali su mi razgovori

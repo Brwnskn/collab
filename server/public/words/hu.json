@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Ingyenes, Google-bejelentkezéssel.",
 "ChatGPT: platform.openai.com/api-keys. Az OpenAI-nak fizetsz.",
 "Claude: platform.claude.com/settings/keys. Az Anthropicnak fizetsz.",
-"Perplexity: www.perplexity.ai/account/api/keys. A Perplexitynek fizetsz."
+"Perplexity: www.perplexity.ai/account/api/keys. A Perplexitynek fizetsz.",
+"Minden más MI: koppints rá a Válaszd ki az MI-idet listában. Az ottani gomb megnyitja a kulcsoldalát."
 ],
 "helpWhose": [
 "Ki felel a kulcsaidért",

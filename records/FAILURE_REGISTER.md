@@ -93,4 +93,6 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F72 | Tablets held sideways did not get the three sections. They started at 1240 wide, now at 900 | WRITTEN, tested at 960 and 1024 wide. |
 | F73 | The AI list had no way to see one region alone | WRITTEN, tested. No AI from the Middle East, Africa or South America. |
 
+| F74 | Help was out of date in all 33 languages, English too: the AI list, the microphone, web search, finding a chat, where buttons are, ads | Rewritten in 33 languages, about 23 passages each, one new topic. A check now fails if Help names a button differently from the app. No fluent person has read it. |
+
 App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.

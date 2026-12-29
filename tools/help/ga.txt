@@ -47,7 +47,7 @@ Níl aon phasfhocal le cuimhneamh air. Ar laethanta gnóthacha seans go mbeidh a
 ## Sínigh isteach ar ghléas eile
 Suiteáil CollabRater ansin, roghnaigh Tá cuntas agam cheana, agus cuir isteach an ríomhphost céanna. Tagann do phlean leat. Ní thagann do chomhráite ná do cháipéisí, mar fanann siad ar an ngléas a ndearnadh orthu iad. Chun iad a bhogadh, úsáid Déan cúltaca ar an seanghléas agus Tabhair ar ais ar an ngléas nua.
 ## Do chéad chomhrá
-1. Roghnaigh suas le trí IS ón liosta, nó coinnigh na trí cinn atá roghnaithe cheana.
+1. Tapáil Roghnaigh do chuid IS, ansin IS, agus lódáil a heochair. Suíonn sí ag do bhord ansin.
 2. Scríobh an rud atá uait sa bhosca teachtaireachta.
 3. Tapáil Seol.
 Freagraíonn an phríomh-IS thar ceann an ghrúpa. Labhraíonn IS tacaíochta nuair a bhíonn rud le cur leis aici nó nuair nach n-aontaíonn sí.
@@ -56,6 +56,7 @@ Freagraíonn an phríomh-IS thar ceann an ghrúpa. Labhraíonn IS tacaíochta nu
 ## Cad é an Bord cruinn
 Is é an Bord cruinn tusa agus suas le trí IS in aon chomhrá amháin. Is tusa an t-óstach, mar sin bíonn áit agat i gcónaí agus is tusa a shocraíonn cé eile a shuíonn ann.
 Oscail an roghchlár ar chlé le feiceáil cé atá ag an mbord. Tapáil Bord cruinn chun an liosta a oscailt nó a dhúnadh. Taispeánann an uimhir in aice leis cé mhéad de na trí áit IS atá tógtha.
+Ar ríomhaire, nó ar tháibléad ar a thaobh, tá an roghchlár ar chlé, an comhrá sa lár agus d’obair chríochnaithe ar dheis.
 ## Scáileáin bheaga
 Ar ghuthán beag, nó agus an guthán ar a thaobh, taispeántar scáileán amháin san am. Nuair a osclaíonn tú ceann, dúntar an ceann roimhe.
 1. Tapáil na daoine ag an mbarr chun an Bord cruinn a oscailt. Taispeánann sé gach IS agus cad atá ar siúl aici.
@@ -68,7 +69,7 @@ Tá na dathanna céanna ar na haghaidheanna beaga ag an mbarr. Líníochtaí at�
 Chun dath IS a athrú, oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, tapáil Dath agus roghnaigh ceann de 160. Chun dath gach comhrábhota a fheiceáil, oscail an roghchlár, tapáil Tuilleadh, ansin Dathanna na gcomhrábhotanna. Coinníonn teachtaireachtaí a scríobh sí cheana an dath a bhí orthu.
 Nuair a bhíonn dhá IS ag an mbord cosúil lena chéile, déanann an aip ceann acu níos gile agus an ceann eile níos dorcha. Má tá trí cinn nó níos mó ann, iarrann sí ort dath eile a roghnú do cheann acu. Nuair a fhágann tú an comhrá, filleann gach IS ar a dath féin.
 ## Cuir IS leis nó bain amach í
-Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Tá trí áit do IS sa phlean saor in aisce, agus ocht n-áit sa phlean íoctha.
+Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Tá trí áit do IS sa phlean saor in aisce, agus ocht n-áit sa phlean íoctha.
 ## Na ceithre chnaipe faoi ainm IS
 Oscail an roghchlár agus tapáil ainm IS faoin mBord cruinn. Osclaíonn ceithre chnaipe. Feiceann tú iad freisin nuair a osclaíonn tú bosca IS.
 Treoracha: inis don IS cad é a jab sa chomhrá seo.
@@ -93,13 +94,19 @@ SEA-LION v4: teangacha, úsáid ghinearálta. Sampla: scríobh sa Téalainnis, s
 Láidreachtaí ginearálta iad seo, ní gealltanais. Is féidir le haon IS a bheith mícheart, mar sin seiceáil a bhfuil tábhachtach.
 I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.
 ## IS a bhfuil eochair saor in aisce acu
-Teastaíonn eochair ó gach IS, agus tugann roinnt comhlachtaí ceann saor in aisce. I Stáit Aontaithe Mheiriceá is féidir leat eochracha saor in aisce a fháil do Gemini, GPT-OSS 20B agus Mistral Small. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis is iad GPT-OSS 20B agus Mistral Small atá ann. In Oirdheisceart na hÁise tá SEA-LION ann freisin.
+Teastaíonn eochair ó gach IS, agus tugann roinnt comhlachtaí ceann saor in aisce. I Stáit Aontaithe Mheiriceá is féidir leat eochracha saor in aisce a fháil do Gemini, GPT-OSS 20B agus Mistral Small. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis is iad GPT-OSS 20B agus Mistral Small atá ann. In Oirdheisceart na hÁise tá SEA-LION ann freisin. Tá deich gcinn eile sa liosta faoi Roghnaigh do chuid IS. Tá Saor in aisce marcáilte ar gach ceann.
 Tá teorainneacha ag eochracha saor in aisce, agus is é an comhlacht a shocraíonn iad. Nuair a ritheann ceann amach, fan nó úsáid IS eile.
 Féadfaidh Google agus Mistral an méid a scríobhann tú ar eochair saor in aisce a úsáid chun a gcuid IS a fheabhsú. Ná seol aon rud príobháideach chucu.
 ## IS íoctha
-Gearrann ChatGPT, Claude agus Perplexity táille ort as an méid a úsáideann tú ar d’eochair. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis, déanann Gemini amhlaidh freisin. Íocann tú an comhlacht sin go díreach. Ní chuireann CollabRater aon rud leis an mbille sin.
+Gearrann ChatGPT, Claude agus Perplexity táille ort as an méid a úsáideann tú ar d’eochair. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis, déanann Gemini amhlaidh freisin. Íocann tú an comhlacht sin go díreach. Ní chuireann CollabRater aon rud leis an mbille sin. Cosnaíonn formhór na IS eile sa liosta airgead freisin.
 ## Roghnaigh do chuid IS
-Oscail an roghchlár, tapáil Tuilleadh, ansin IS. Nó tapáil Roghnaigh do chuid IS faoin mBord cruinn. Cuir tic le suas le trí cinn, in aon mheascán de shaor in aisce agus íoctha. Chun ceann a mhalartú, bain an tic di ar dtús, ansin cuir tic le ceann eile.
+Tapáil Roghnaigh do chuid IS faoin mBord cruinn. Sleamhnaíonn liosta isteach ón taobh. Ag an mbarr, cuir tic leis na IS atá uait ag an mbord.
+Fúthu sin tá na IS eile go léir. Tapáil réigiún chun na IS as an áit sin amháin a fheiceáil. Cas air Le heochair saor in aisce amháin chun na cinn saor in aisce amháin a fheiceáil.
+Tapáil IS, faigh a heochair, greamaigh í agus tapáil Triail agus sábháil. Má tá an bord lán, bain IS eile ar dtús.
+Ní comhlacht IS é CollabRater agus ní íocann sé as seirbhísí IS. Is idir tusa agus an comhlacht sin aon táillí.
+## Cuir aon IS leis
+An bhfuil IS ar iarraidh? Má tá seoladh d’aipeanna ag a comhlacht a oibríonn mar sheoladh OpenAI, is féidir leat í a chur leis anseo. Taispeánann suíomh an chomhlachta an seoladh agus tugann sé an eochair duit.
+Scríobh ainm na IS agus a seoladh agus lean ar aghaidh. Ansin greamaigh d’eochair agus tapáil Triail agus sábháil.
 ## Roghnaigh an phríomh-IS
 Freagraíonn an phríomh-IS thar ceann an ghrúpa, mar sin faigheann tú freagra soiléir amháin in ionad trí cinn. Tapáil Déan príomh-IS di in aice le haon IS chun í a athrú. Gan a bheith cinnte cé acu? Faoi Mol príomh-IS le haghaidh, roghnaigh an cineál jab, agus roghnaíonn CollabRater ceann atá go maith chuige.
 ## Tabhair jab do gach IS
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Saor in aisce, le síniú isteach Google.
 ChatGPT: platform.openai.com/api-keys. Íocann tú OpenAI.
 Claude: platform.claude.com/settings/keys. Íocann tú Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Íocann tú Perplexity.
+Gach IS eile: tapáil í sa liosta faoi Roghnaigh do chuid IS. Osclaíonn an cnaipe ansin leathanach a heochrach.
 ## Úsáid creidmheasanna do phlean Claude
 Tagann creidmheasanna le pleananna Claude Max, Ultra agus Team, agus is féidir leat iad a úsáid anseo: $100 sa mhí ar Max, $200 ar Ultra, agus suas le $500 comhroinnte ar Team. Ní thagann siad le Claude Free ná Pro. Fanann síntiúsóir nua 7 lá.
 1. I mbrabhsálaí gréasáin, oscail claude.ai, ansin Settings, ansin Billing. Ar phlean Team, osclaíonn úinéir Organization settings, ansin Billing.
@@ -150,6 +158,7 @@ Ní choinníonn CollabRater cuntas ar an méid a ghearrann na comhlachtaí IS or
 # Ag comhrá
 ## Seol teachtaireacht
 Scríobh sa bhosca teachtaireachta agus tapáil Seol. Ar ríomhaire, seolann Enter agus tosaíonn Shift+Enter líne nua. Fad is atá na IS ag obair, éiríonn Seol ina Stop.
+Tapáil teachtaireacht de do chuid féin chun Cóipeáil agus Athraigh agus fiafraigh arís a fheiceáil.
 ## Cuir ceist ar IS amháin
 Téann do theachtaireachtaí chuig gach IS ag an mbord. Chun ceist a chur ar cheann amháin, tapáil a bosca os cionn an chomhrá. Ansin ní fhreagraíonn ach an IS sin. Tapáil an bosca arís chun filleadh ar gach duine. Níl sé seo príobháideach: is féidir leis na IS eile an méid a scríobhann tú ansin a léamh fós. Chun labhairt le IS amháin ina haonar, úsáid Príobháideach.
 ## Cuir comhad leis
@@ -160,15 +169,16 @@ Tapáil an cnaipe móide in aice leis an mbosca teachtaireachta. Roghnaigh Ceama
 3. Scríobh an rud ba mhaith leat a fháil amach faoi agus tapáil Seol.
 Ní féidir ach le Gemini ar d’eochair féin féachaint ar fhíseán. Insíonn aon IS eile duit nach féidir léi an comhad a léamh. Téann an físeán díreach ó do ghléas chuig an gcomhlacht IS, ní trínne riamh.
 ## Labhair in ionad scríobh
-Tapáil an micreafón. Má chuireann sé ceist, roghnaigh Scríobh a ndeirim. Ansin labhair. Téann d’fhocail isteach sa bhosca teachtaireachta, agus ní sheoltar aon rud go dtí go dtapálann tú Seol. Déanann do ghléas téacs de do ghuth, agus féadfaidh sé Microsoft, Google nó déantóir an ghléis a úsáid chuige sin. Ní thaifeadann CollabRater riamh thú. Ar Android, má tá eochair agat do GPT-OSS, Mistral nó ChatGPT, éisteann CollabRater é féin, agus déanann an comhlacht sin téacs den fhuaim. Ní choinnímid an fhuaim riamh.
+Tapáil an micreafón sa bhosca teachtaireachta agus labhair. Nuair a stopann tú, bíonn do chuid focal sa bhosca. Ní sheoltar aon rud go dtí go dtapálann tú Seol. Chun críochnú níos luaithe, tapáil an micreafón arís.
+Ar Android, éisteann CollabRater leis féin, le d’eochair féin (GPT-OSS, ChatGPT). Déanann an chuideachta sin focail den fhuaim. Tá eochair GPT-OSS saor in aisce. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Éist leis na freagraí
-Tapáil Éist faoi fhreagra, nó Éist leis an gcomhrá ar fad. Tá a guth féin ag gach IS nuair a bhíonn dóthain guthanna ar do ghléas. Is féidir leat na guthanna agus an luas léitheoireachta a roghnú in Socruithe. Tapáil Stop na guthanna chun stopadh.
+Tapáil Éist faoi fhreagra. Chun gach rud a chloisteáil, tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Éist leis an gcomhrá ar fad. Tá a guth féin ag gach IS nuair a bhíonn dóthain guthanna ar do ghléas. Is féidir leat na guthanna agus an luas léitheoireachta a roghnú in Socruithe. Tapáil Stop na guthanna chun stopadh.
 ## Cuardaigh an gréasán
-Tapáil an cnaipe rialtán in aice le Plean comhroinnte agus cas air Cuardach gréasáin. Oibríonn sé do IS ar d’eochair féin, agus féadfaidh costas breise a bheith air. Liostaítear na foinsí faoin bhfreagra, agus is féidir leat gach ceann a thapáil chun é a oscailt.
+Tá cuardach gréasáin ar siúl ón tús. Oibríonn sé le d’eochair do ChatGPT, Claude, Gemini, Perplexity, GPT-OSS nó Compound, agus féadfaidh costas breise a bheith air. Ní féidir cuardach a dhéanamh le heochair Gemini saor in aisce. Chun é a chasadh as, tapáil an cnaipe rialtán in aice le Plean comhroinnte. Liostaítear na foinsí faoin bhfreagra, agus is féidir leat gach ceann a thapáil chun é a oscailt.
 ## Faigh aon fhreagra comhcheangailte amháin
-Nuair a bhíonn níos mó ná IS amháin tar éis freagairt, tapáil Cuir le chéile in aon fhreagra amháin. Faigheann tú freagra amháin déanta astu go léir.
+Nuair a bhíonn níos mó ná IS amháin tar éis freagra a thabhairt, tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Cuir le chéile in aon fhreagra amháin. Faigheann tú freagra amháin déanta astu go léir.
 ## Seiceáil na ráitis
-Tapáil Seiceáil na ráitis chun go scrúdófar na freagraí le haghaidh fíricí amhrasacha. Déanann an Faireoir é seo leis féin fad is atá sé ar siúl. Is rabhaidh iad a chuid marcanna, ní cruthúnas, agus úsáideann gach seiceáil teachtaireachtaí breise. Seiceáil aon rud tábhachtach tú féin.
+Tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Seiceáil na ráitis. Scrúdaítear na freagraí le haghaidh fíricí amhrasacha. Déanann an Faireoir é seo leis féin fad is atá sé ar siúl. Is rabhaidh iad a chuid marcanna, ní cruthúnas, agus úsáideann gach seiceáil teachtaireachtaí breise. Seiceáil aon rud tábhachtach tú féin.
 ## Cad is an Faireoir ann
 Cuardaíonn an Faireoir ráitis amhrasacha sna freagraí is déanaí ó na hIS. Léiríonn sé suas le trí cinn: ráitis gan tacaíocht, ráitis a bhfuil cuma éiginnte orthu, agus pointí nach n-aontaíonn na IS fúthu.
 Ní IS bhreise é, agus ní thógann sé suíochán. Is dara post é do cheann de na IS ag do bhord. Tugann an aip é don chéad IS nach í an Phríomh-IS í, ionas gur ceann eile a dhéanann an tseiceáil.
@@ -184,7 +194,7 @@ D’fhéadfadh an Faireoir botún a chailleadh nó amhras a chaitheamh ar rud at
 ## Comhráite sealadacha
 Tapáil Comhrá sealadach do rud nach dteastaíonn uait a choinneáil. Ní shábháiltear é, agus imíonn sé nuair a dhúnann tú an aip.
 ## Aimsigh, athainmnigh agus scrios comhráite
-Tá do chomhráite liostaithe sa roghchlár ar chlé. Scríobh in Cuardaigh comhráite chun ceann a aimsiú. Tapáil na trí phonc in aice le comhrá chun é a athainmniú, a bhogadh go tionscadal, a shábháil nó a scriosadh. Ní féidir scriosadh a chealú.
+Tá do chomhráite liostaithe sa roghchlár ar chlé. Chun ceann a aimsiú, tapáil an gloine formhéadúcháin in aice le Comhráite le déanaí agus scríobh. Tapáil na trí phonc in aice le comhrá chun é a athainmniú, a bhogadh go tionscadal, a shábháil nó a scriosadh. Ní féidir scriosadh a chealú.
 ## Sábháil comhrá mar Word nó PDF
 Tapáil na trí phonc in aice leis an gcomhrá, ansin Sábháil mar Word nó Sábháil mar PDF.
 Cóipeáil an comhrá ar fad: roghnaigh an téacs agus na foinsí amháin, na pictiúir amháin, nó gach rud. Sábháiltear gach rud mar aon chomhad ZIP amháin i d’íoslódálacha, leis na pictiúir, na comhaid agus an obair chríochnaithe. Taispeánann an aip ar dtús cé mhéad spáis a thógann sé. Níl comhráite príobháideacha ann.
@@ -329,7 +339,7 @@ Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé 
 1. Tapáil Caint, faoin mbosca teachtaireachta.
 2. Abair an rud atá uait. Nuair a stopann tú de bheith ag caint, seoltar é.
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
-Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Éisteann seirbhís cainte do ghutháin le d’fhocail. Ar Android, má tá eochair agat do GPT-OSS, Mistral nó ChatGPT, éisteann CollabRater é féin, agus déanann an comhlacht sin téacs den fhuaim. Ní choinnímid an fhuaim riamh.
+Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, le d’eochair féin (GPT-OSS, ChatGPT). Déanann an chuideachta sin focail den fhuaim. Tá eochair GPT-OSS saor in aisce. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.
 Chun ligean do do chuid IS cáipéis Google, scarbhileog Google nó comhad ar GitHub a léamh:
@@ -359,7 +369,7 @@ Chun comhrá a bhogadh, tapáil na trí phonc in aice leis, ansin Bog go tionsca
 
 # Pleananna agus teorainneacha
 ## Cad a thugann an plean saor in aisce duit
-Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad. Feiceann tú fógraí freisin.
+Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad. D’fhéadfá fógraí a fheiceáil freisin.
 ## Nuair a ritheann do theachtaireachtaí nó d’am amach
 Tugann an bosca faoin mbosca teachtaireachta rabhadh duit nuair atá cúig theachtaireacht nó níos lú fágtha, agus nuair atá uair an chloig nó níos lú fágtha. Nuair a ritheann ceann acu amach, deir an bosca cé acu. Tosaíonn teachtaireachtaí arís an lá dár gcionn, agus tosaíonn an t-am arís Dé Luain. Ní áirítear na 20 teachtaireacht sin ach do na IS teoranta saor in aisce. Níl ceachtar den dá theorainn sa phlean íoctha.
 ## Conas a áirítear am gníomhach
@@ -417,7 +427,7 @@ Seiceáil go bhfuil do ríomhphost litrithe i gceart, ansin féach san fhillteá
 ## Ní ghlactar le m’eochair
 Cóipeáil an eochair iomlán arís, gan aon spásanna. Seiceáil go bhfuil airgead i do chuntas leis an gcomhlacht sin. Má theipeann air fós, déan eochair nua ar a leathanach eochracha.
 ## Ní oibríonn an micreafón
-Seiceáil go gceadaíonn do ghléas scríobh le guth. Ar ghuthán, oibríonn an micreafón ar an méarchlár freisin.
+Seiceáil i socruithe do ghléis go bhfuil cead ag CollabRater an micreafón a úsáid. Ar Android teastaíonn eochair uait freisin (GPT-OSS, ChatGPT). Ar ghuthán, oibríonn an micreafón ar an méarchlár freisin.
 ## Níl aon fhuaim ann
 Ardaigh fuaim na meán. Mura bhfuil aon ghuthanna ar ghléas, cuir ceann leis ina shocruithe téacs go caint.
 ## Tá mo chomhráite imithe

@@ -50,7 +50,7 @@ There is no password to remember. On busy days new people may wait their turn, a
 Install CollabRater there, choose I already have an account, and enter the same email. Your plan comes with you. Your chats and documents do not, because they stay on the device where you made them. To move them, use Back up on the old device and Restore on the new one.
 ! Two devices: A laptop and a phone. A small file with a padlock travels from one to the other, labeled "Backup".
 ## Your first chat
-1. Pick up to three AIs from the list, or keep the three already chosen.
+1. Tap Choose your AIs, tap an AI and load its key. It then sits at your table.
 2. Type what you want in the message box.
 3. Tap Send.
 The lead AI answers for the group. A supporting AI speaks up when it has something to add or disagrees.
@@ -60,6 +60,7 @@ The lead AI answers for the group. A supporting AI speaks up when it has somethi
 ## Understand the Round Table
 The Round Table is you and up to three AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
 Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many of the three AI places are taken.
+On a computer, or a tablet held sideways, the menu is on the left, the chat in the middle and your finished work on the right.
 ## Small screens
 On a small phone, or with the phone sideways, one screen shows at a time. Opening one closes the one before it.
 1. Tap the people at the top to open the Round Table. It shows every AI and what it is doing.
@@ -72,7 +73,7 @@ The small faces at the top have the same colors. They are drawn, not real people
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has eight.
+To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has eight.
 ## The four buttons under an AI's name
 Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
 Instructions: tell the AI what its job is in this chat.
@@ -96,14 +97,20 @@ SEA-LION v4: languages, general use. Example: write in Thai, Indonesian or Vietn
 These are general strengths, not promises. Any AI can be wrong, so check what matters.
 For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.
 ## AIs with a free key
-Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too.
+Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too. The list under Choose your AIs has ten more. Each one is marked Free.
 Free keys have limits that the company sets. When one runs out, wait or use another AI.
 Google and Mistral may use what you type on a free key to improve their AIs. Don’t send them anything private.
 ## Paid AIs
-ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill.
+ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill. Most of the other AIs in the list cost money too.
 ! Free and paid AIs: One column with two groups. On top, "AIs with a free key". Below, "AIs whose company charges you". Every name has a key beside it.
 ## Choose your AIs
-Open the menu, tap More, then AIs. Or tap Choose your AIs under the Round Table. Tick up to three, in any mix of free and paid. To swap one, untick it first, then tick another.
+Tap Choose your AIs under the Round Table. A list slides in from the side. At the top, tick the AIs you want at the table.
+Below them are all the other AIs. Tap a region to see only the AIs from there. Turn on Only with a free key to see only the free ones.
+Tap an AI, get its key, paste it and tap Test and save. If the table is full, remove another AI first.
+CollabRater is not an AI company and does not pay for AI services. Any charges are between you and that company.
+## Add any AI
+Is an AI missing? If its company has an address for apps that works like OpenAI’s, you can add it here. The company’s website shows the address and gives you the key.
+Type the AI’s name and its address and go on. Then paste your key and tap Test and save.
 ## Choose the lead AI
 The lead AI answers for the group, so you get one clear answer instead of three. Tap Make lead beside any AI to change it. Not sure which to pick? Under Suggest a lead AI for, choose the kind of task, and CollabRater picks one that is good at it.
 ! The lead AI: Three round faces at a table, each in its own color. The middle one has a small star and a speech bubble. The other two pass notes to it.
@@ -130,6 +137,7 @@ SEA-LION: playground.sea-lion.ai. Free, with a Google sign-in.
 ChatGPT: platform.openai.com/api-keys. You pay OpenAI.
 Claude: platform.claude.com/settings/keys. You pay Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. You pay Perplexity.
+Every other AI: tap it in the list under Choose your AIs. The button there opens its key page.
 ## Use your Claude plan’s credits
 Claude Max, Ultra and Team plans include credits you can use here: $100 a month on Max, $200 on Ultra, and up to $500 shared on Team. Claude Free and Pro do not include them. A new subscriber waits 7 days.
 1. In a web browser, open claude.ai, then Settings, then Billing. On a Team plan, an owner opens Organization settings, then Billing.
@@ -157,6 +165,7 @@ CollabRater does not track what the AI companies charge you, because their price
 # Chatting
 ## Send a message
 Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter starts a new line. While the AIs work, Send turns into Stop.
+Tap a message of your own to see Copy and Change and ask again.
 ## Ask just one AI
 Your messages go to every AI at the table. To ask just one, tap its box above the conversation. Then only that AI answers. Tap the box again to go back to everyone. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
 ## Add a file
@@ -168,16 +177,18 @@ Tap the plus button beside the message box. Choose Camera, Photos, Video or File
 3. Type what you want to know about it and tap Send.
 Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
-Tap the microphone. If it asks, choose Type what I say. Then talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound.
+Tap the microphone in the message box and speak. When you stop, your words are in the box. Nothing is sent until you tap Send. To finish sooner, tap the microphone again.
+On Android, CollabRater listens by itself, with your own key (GPT-OSS, Mistral, ChatGPT). That company turns the sound into words. The GPT-OSS key is free. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Hear the answers
-Tap Listen under an answer, or Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
+Tap Listen under an answer. To hear everything, tap the controls button beside Shared plan, then Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
+On Android with a Mistral key, the voices come from Mistral. Without one, your device’s own voice speaks.
 ## Search the web
-Tap the controls button beside Shared plan and turn on Web search. It works for AIs on your own key, and it can cost extra. The sources are listed under the answer, and you can tap each one to open it.
+Web search is on from the start. It works with your key for ChatGPT, Claude, Gemini, Perplexity, GPT-OSS or Compound, and it can cost extra. A free Gemini key can’t search. To turn it off, tap the controls button beside Shared plan. The sources are listed under the answer, and you can tap each one to open it.
 ## Get one combined answer
-When more than one AI has answered, tap Combine into one answer. You get a single answer made from all of them.
+When more than one AI has answered, tap the controls button beside Shared plan, then Combine into one answer. You get a single answer made from all of them.
 ! Combining answers: Three speech bubbles in three colors flowing into one larger bubble.
 ## Check the claims
-Tap Check the claims to have the answers looked over for doubtful facts. The Watchdog does this by itself while it is switched on. Its flags are warnings, not proof, and each check uses extra messages. Check anything important yourself.
+Tap the controls button beside Shared plan, then Check the claims. The answers are looked over for doubtful facts. The Watchdog does this by itself while it is switched on. Its flags are warnings, not proof, and each check uses extra messages. Check anything important yourself.
 ! The Watchdog: A friendly guard dog holding a magnifying glass over one line of an answer.
 ## What the Watchdog is
 The Watchdog looks for doubtful claims in the AIs’ latest answers. It points out up to three: claims without support, claims that sound unsure, and points where the AIs disagree.
@@ -194,7 +205,7 @@ The Watchdog can miss a mistake or question something that is right, so no box d
 ## Temporary chats
 Tap Temporary chat for something you don’t want to keep. It is not saved, and it is gone when you close the app.
 ## Find, rename and delete chats
-Your chats are listed in the menu on the left. Type in Search chats to find one. Tap the three dots beside a chat to rename it, move it to a project, save it or delete it. Deleting cannot be undone.
+Your chats are listed in the menu on the left. To find one, tap the magnifying glass beside Recent chats and type. Tap the three dots beside a chat to rename it, move it to a project, save it or delete it. Deleting cannot be undone.
 ## Save a chat as Word or PDF
 Tap the three dots beside the chat, then Save as Word or Save as PDF.
 Copy whole chat: choose only the words and sources, only the pictures, or everything. Everything is saved as one ZIP file in your downloads, with the pictures, files and finished work. The app first shows how much space it takes up. Private conversations are not included.
@@ -343,7 +354,7 @@ This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
 1. Tap Talk, below the message box.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
-To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. Your words are heard by your device's own voice service. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound.
+To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, with your own key (GPT-OSS, Mistral, ChatGPT). That company turns the sound into words. The GPT-OSS key is free. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:
@@ -375,7 +386,7 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 
 # Plans and limits
 ## What the free plan gives you
-You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them. You also see ads.
+You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them. You may also see ads.
 ## When messages or time run out
 The box under the message box warns you when five messages or fewer are left, and when an hour or less is left. When one of them is used up, the box says which one. Messages start again the next day, and time starts again on Monday. The 20 messages count only for the limited free AIs. The paid plan has neither limit.
 ## How active time is counted
@@ -436,7 +447,7 @@ Check the spelling of your email, then look in your spam folder. Wait a minute b
 ## My key is not accepted
 Copy the whole key again, with no spaces. Check that your account with that company has credit. If it still fails, make a new key on their key page.
 ## The microphone doesn’t work
-Check that your device allows voice typing. On a phone, the microphone on the keyboard works too.
+Check in your device’s settings that CollabRater may use the microphone. On Android you also need a key (GPT-OSS, Mistral, ChatGPT). On a phone, the microphone on the keyboard works too.
 ## There is no sound
 Turn up the media volume. If the device has no voices, add one in its text-to-speech settings.
 ## My chats are gone

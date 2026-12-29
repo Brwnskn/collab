@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Ilmainen, Google-kirjautumisella.",
 "ChatGPT: platform.openai.com/api-keys. Maksat OpenAI:lle.",
 "Claude: platform.claude.com/settings/keys. Maksat Anthropicille.",
-"Perplexity: www.perplexity.ai/account/api/keys. Maksat Perplexitylle."
+"Perplexity: www.perplexity.ai/account/api/keys. Maksat Perplexitylle.",
+"Kaikki muut tekoälyt: napauta niitä luettelossa Valitse tekoälysi. Siellä oleva painike avaa avainsivun."
 ],
 "helpWhose": [
 "Kuka vastaa avaimistasi",

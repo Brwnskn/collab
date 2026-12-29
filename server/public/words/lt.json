@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Nemokamai, prisijungiant su „Google“.",
 "ChatGPT: platform.openai.com/api-keys. Moki įmonei „OpenAI“.",
 "Claude: platform.claude.com/settings/keys. Moki įmonei „Anthropic“.",
-"Perplexity: www.perplexity.ai/account/api/keys. Moki įmonei „Perplexity“."
+"Perplexity: www.perplexity.ai/account/api/keys. Moki įmonei „Perplexity“.",
+"Visi kiti DI: paliesk juos sąraše Pasirink savo DI. Mygtukas ten atveria jų rakto puslapį."
 ],
 "helpWhose": [
 "Kas atsako už tavo raktus",

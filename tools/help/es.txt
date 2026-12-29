@@ -47,7 +47,7 @@ No hay ninguna contraseña que recordar. En los días de mucha actividad, puede 
 ## Iniciar sesión en otro dispositivo
 Instala CollabRater allí, elige Ya tengo una cuenta y escribe el mismo correo. Tu plan va contigo. Tus chats y documentos no, porque se quedan en el dispositivo donde los creaste. Para pasarlos, usa Hacer copia de seguridad en el dispositivo antiguo y Restaurar en el nuevo.
 ## Tu primer chat
-1. Elige hasta tres IA de la lista o quédate con las tres ya elegidas.
+1. Toca Elige tus IA, luego una IA, y carga su clave. Entonces se sienta a tu mesa.
 2. Escribe lo que quieras en el cuadro de mensaje.
 3. Toca Enviar.
 La IA principal responde por el grupo. Una IA de apoyo interviene cuando tiene algo que añadir o no está de acuerdo.
@@ -56,6 +56,7 @@ La IA principal responde por el grupo. Una IA de apoyo interviene cuando tiene a
 ## Qué es la Mesa redonda
 La Mesa redonda sois tú y hasta tres IA en una misma conversación. Tú diriges la mesa, así que siempre tienes un sitio y decides quién más se sienta.
 Abre el menú de la izquierda para ver quién está en la mesa. Toca Mesa redonda para abrir o cerrar la lista. El número de al lado muestra cuántos de los tres sitios para IA están ocupados.
+En un ordenador, o en una tableta en horizontal, el menú está a la izquierda, el chat en el centro y tu trabajo terminado a la derecha.
 ## Pantallas pequeñas
 En un teléfono pequeño, o con el teléfono en horizontal, se muestra una pantalla cada vez. Al abrir una, se cierra la anterior.
 1. Toca las personas de arriba para abrir la Mesa redonda. Muestra cada IA y lo que está haciendo.
@@ -68,7 +69,7 @@ Las caras pequeñas de arriba tienen los mismos colores. Son dibujos, no persona
 Para cambiar el color de una IA, abre el menú, toca el nombre de la IA debajo de Mesa redonda, toca Color y elige uno de los 160. Para ver el color de cada chatbot, abre el menú, toca Más y luego Colores de los chatbots. Los mensajes que ya ha escrito conservan el color que tenían.
 Cuando dos IA de la mesa se parecen, la app hace una más clara y otra más oscura. Si son tres o más, te pide que elijas otro color para una de ellas. Cuando sales del chat, cada IA vuelve a su propio color.
 ## Añadir o quitar una IA
-Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. El plan gratis tiene tres sitios para IA y el plan de pago tiene ocho.
+Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Una IA sin clave necesita primero su clave. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. El plan gratis tiene tres sitios para IA y el plan de pago tiene ocho.
 ## Los cuatro botones debajo del nombre de una IA
 Abre el menú y toca el nombre de una IA debajo de Mesa redonda. Se despliegan cuatro botones. También los ves al abrir el recuadro de una IA.
 Instrucciones: dile a la IA cuál es su tarea en este chat.
@@ -93,13 +94,19 @@ SEA-LION v4: idiomas, uso general. Ejemplo: escribir en tailandés, indonesio o 
 Son puntos fuertes generales, no promesas. Cualquier IA puede equivocarse, así que comprueba lo importante.
 En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.
 ## IA con clave gratis
-Cada IA necesita una clave, y algunas empresas la dan gratis. En Estados Unidos puedes conseguir claves gratis para Gemini, GPT-OSS 20B y Mistral Small. En Europa, el Reino Unido y Suiza son GPT-OSS 20B y Mistral Small. En el Sudeste Asiático también está SEA-LION.
+Cada IA necesita una clave, y algunas empresas la dan gratis. En Estados Unidos puedes conseguir claves gratis para Gemini, GPT-OSS 20B y Mistral Small. En Europa, el Reino Unido y Suiza son GPT-OSS 20B y Mistral Small. En el Sudeste Asiático también está SEA-LION. La lista de Elige tus IA tiene diez más. Cada una lleva la palabra Gratis.
 Las claves gratis tienen límites que fija la empresa. Cuando una se agote, espera o usa otra IA.
 Google y Mistral pueden usar lo que escribes con una clave gratis para mejorar sus IA. No les envíes nada privado.
 ## IA de pago
-ChatGPT, Claude y Perplexity te cobran por lo que usas con tu clave. En Europa, el Reino Unido y Suiza, Gemini también. Pagas directamente a esa empresa. CollabRater no añade nada a esa factura.
+ChatGPT, Claude y Perplexity te cobran por lo que usas con tu clave. En Europa, el Reino Unido y Suiza, Gemini también. Pagas directamente a esa empresa. CollabRater no añade nada a esa factura. La mayoría de las demás IA de la lista también cuestan dinero.
 ## Elige tus IA
-Abre el menú, toca Más y luego IA. O toca Elige tus IA debajo de Mesa redonda. Marca hasta tres, en cualquier combinación de gratis y de pago. Para cambiar una, desmárcala primero y luego marca otra.
+Toca Elige tus IA debajo de Mesa redonda. Una lista entra desde el lado. Arriba, marca las IA que quieres en la mesa.
+Debajo están todas las demás IA. Toca una región para ver solo las IA de allí. Activa Solo con clave gratis para ver solo las gratuitas.
+Toca una IA, consigue su clave, pégala y toca Probar y guardar. Si la mesa está llena, quita antes otra IA.
+CollabRater no es una empresa de IA y no paga los servicios de IA. Los cobros son entre tú y esa empresa.
+## Añadir cualquier IA
+¿Falta una IA? Si su empresa tiene una dirección para aplicaciones que funciona como la de OpenAI, puedes añadirla aquí. La web de la empresa muestra la dirección y te da la clave.
+Escribe el nombre de la IA y su dirección, y continúa. Después pega tu clave y toca Probar y guardar.
 ## Elegir la IA principal
 La IA principal responde por el grupo, así recibes una respuesta clara en lugar de tres. Toca Hacer principal junto a cualquier IA para cambiarla. ¿No sabes cuál elegir? En Sugerir una IA principal para, elige el tipo de tarea y CollabRater escoge una que se le dé bien.
 ## Dar una tarea a cada IA
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Gratis, iniciando sesión con Google.
 ChatGPT: platform.openai.com/api-keys. Pagas a OpenAI.
 Claude: platform.claude.com/settings/keys. Pagas a Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Pagas a Perplexity.
+Todas las demás IA: tócalas en la lista de Elige tus IA. El botón que aparece abre la página de su clave.
 ## Usar los créditos de tu plan de Claude
 Los planes Max, Ultra y Team de Claude incluyen créditos que puedes usar aquí: 100 dólares al mes en Max, 200 en Ultra y hasta 500 compartidos en Team. Claude Free y Pro no los incluyen. Quien acaba de suscribirse espera 7 días.
 1. En un navegador web, abre claude.ai, luego Settings y luego Billing. En un plan Team, un propietario abre Organization settings y luego Billing.
@@ -150,6 +158,7 @@ CollabRater no lleva la cuenta de lo que te cobran las empresas de IA, porque su
 # Chatear
 ## Enviar un mensaje
 Escribe en el cuadro de mensaje y toca Enviar. En un ordenador, Intro envía y Mayús+Intro empieza una línea nueva. Mientras las IA trabajan, Enviar se convierte en Detener.
+Toca un mensaje tuyo para ver Copiar y Cambiar y volver a preguntar.
 ## Preguntar a una sola IA
 Tus mensajes van a todas las IA de la mesa. Para preguntar solo a una, toca su recuadro encima de la conversación. Entonces solo responde esa IA. Toca el recuadro otra vez para volver a hablar con todas. Esto no es privado: las demás IA pueden leer lo que escribes ahí. Para hablar a solas con una IA, usa Privado.
 ## Añadir un archivo
@@ -160,15 +169,17 @@ Toca el botón más junto al cuadro de mensaje. Elige Cámara, Fotos, Vídeo o A
 3. Escribe lo que quieres saber sobre él y toca Enviar.
 Solo Gemini con tu propia clave puede ver un vídeo. Cualquier otra IA te dice que no puede leer el archivo. El vídeo va directamente de tu dispositivo a la empresa de IA, nunca a través de nosotros.
 ## Hablar en lugar de escribir
-Toca el micrófono. Si pregunta, elige Escribir lo que digo. Luego habla. Tus palabras aparecen en el cuadro de mensaje y no se envía nada hasta que tocas Enviar. Tu dispositivo convierte tu voz en texto, y para ello puede usar Microsoft, Google o al fabricante del dispositivo. CollabRater nunca te graba. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido.
+Toca el micrófono del cuadro de mensaje y habla. Cuando paras, tus palabras están en el cuadro. No se envía nada hasta que tocas Enviar. Para terminar antes, toca otra vez el micrófono.
+En Android, CollabRater escucha por sí mismo, con tu propia clave (GPT-OSS, Mistral, ChatGPT). Esa empresa convierte el sonido en palabras. La clave de GPT-OSS es gratis. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Escuchar las respuestas
-Toca Escuchar debajo de una respuesta, o Escuchar todo el chat. Cada IA tiene su propia voz si tu dispositivo tiene suficientes voces. Puedes elegir las voces y la velocidad de lectura en Ajustes. Toca Detener las voces para parar.
+Toca Escuchar debajo de una respuesta. Para oírlo todo, toca el botón de controles junto a Plan común y luego Escuchar todo el chat. Cada IA tiene su propia voz si tu dispositivo tiene suficientes voces. Puedes elegir las voces y la velocidad de lectura en Ajustes. Toca Detener las voces para parar.
+En Android, con una clave de Mistral, las voces son de Mistral. Sin ella habla la voz de tu dispositivo.
 ## Buscar en la web
-Toca el botón de controles junto a Plan común y activa Búsqueda web. Funciona con las IA que usan tu propia clave y puede tener un coste adicional. Las fuentes aparecen debajo de la respuesta, y puedes tocar cada una para abrirla.
+La búsqueda web está activada desde el principio. Funciona con tu clave de ChatGPT, Claude, Gemini, Perplexity, GPT-OSS o Compound, y puede tener un coste adicional. Una clave gratuita de Gemini no puede buscar. Para desactivarla, toca el botón de controles junto a Plan común. Las fuentes aparecen debajo de la respuesta, y puedes tocar cada una para abrirla.
 ## Obtener una respuesta combinada
-Cuando haya respondido más de una IA, toca Combinar en una sola respuesta. Recibes una única respuesta hecha con todas.
+Cuando ha respondido más de una IA, toca el botón de controles junto a Plan común y luego Combinar en una sola respuesta. Recibes una única respuesta hecha con todas.
 ## Comprobar las afirmaciones
-Toca Comprobar las afirmaciones para que se revisen las respuestas en busca de datos dudosos. El Vigilante lo hace por sí solo mientras está activado. Sus avisos son advertencias, no pruebas, y cada comprobación gasta mensajes adicionales. Comprueba tú lo que sea importante.
+Toca el botón de controles junto a Plan común y luego Comprobar las afirmaciones. Se revisan las respuestas en busca de datos dudosos. El Vigilante lo hace por sí solo mientras está activado. Sus avisos son advertencias, no pruebas, y cada comprobación gasta mensajes adicionales. Comprueba tú lo que sea importante.
 ## Qué es el Vigilante
 El Vigilante busca afirmaciones dudosas en las últimas respuestas de las IA. Señala hasta tres: afirmaciones sin respaldo, afirmaciones que suenan inseguras y puntos en los que las IA no están de acuerdo.
 No es una IA adicional y no ocupa ningún puesto. Es una segunda tarea para una de las IA de tu mesa. La app se la da a la primera IA que no es la IA principal, así que revisa otra distinta de la principal.
@@ -184,7 +195,7 @@ El Vigilante puede pasar por alto un error o dudar de algo correcto, así que si
 ## Chats temporales
 Toca Chat temporal para algo que no quieras conservar. No se guarda y desaparece cuando cierras la app.
 ## Encontrar, renombrar y eliminar chats
-Tus chats aparecen en el menú de la izquierda. Escribe en Buscar chats para encontrar uno. Toca los tres puntos junto a un chat para cambiarle el nombre, moverlo a un proyecto, guardarlo o eliminarlo. Eliminar no se puede deshacer.
+Tus chats aparecen en el menú de la izquierda. Para encontrar uno, toca la lupa junto a Chats recientes y escribe. Toca los tres puntos junto a un chat para cambiarle el nombre, moverlo a un proyecto, guardarlo o eliminarlo. Eliminar no se puede deshacer.
 ## Guardar un chat como Word o PDF
 Toca los tres puntos junto al chat y luego Guardar como Word o Guardar como PDF.
 Copiar todo el chat: elige solo el texto y las fuentes, solo las imágenes o todo. Todo se guarda como un único archivo ZIP en tus descargas, con las imágenes, los archivos y el trabajo terminado. La app muestra antes cuánto espacio ocupa. Las conversaciones privadas no se incluyen.
@@ -329,7 +340,7 @@ Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
 1. Toca Hablar, debajo del cuadro de mensaje.
 2. Di lo que quieras. Cuando dejas de hablar, se envía.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.
-Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. Quien escucha tus palabras es el servicio de voz de tu propio teléfono. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido.
+Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android, CollabRater escucha por sí mismo, con tu propia clave (GPT-OSS, Mistral, ChatGPT). Esa empresa convierte el sonido en palabras. La clave de GPT-OSS es gratis. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Conectar Google Drive, Google Docs, Google Calendar, OneDrive y GitHub
 Toca el más junto al cuadro de mensaje y luego Conexiones. También están en el menú, en Herramientas. Toca una y luego Abrir. Se abre en tu propia cuenta. CollabRater nunca inicia sesión en ella.
 Para que tus IA lean un documento de Google Docs, una hoja de Google o un archivo de GitHub:
@@ -359,7 +370,7 @@ Para mover un chat, toca los tres puntos de al lado y luego Mover a un proyecto.
 
 # Planes y límites
 ## Qué te da el plan gratis
-Tienes 10 horas de tiempo activo a la semana, con tus propias claves. El tiempo también cuenta mientras un equipo de bots trabaja para ti. Úsalas todas seguidas, o alrededor de 1 hora y 26 minutos al día. Cuando se acaban, el chat se detiene hasta el lunes. Los mensajes y el tiempo que te quedan aparecen en un recuadro, cada uno en su línea. Los dos van bajando a medida que los usas. También ves anuncios.
+Tienes 10 horas de tiempo activo a la semana, con tus propias claves. El tiempo también cuenta mientras un equipo de bots trabaja para ti. Úsalas todas seguidas, o alrededor de 1 hora y 26 minutos al día. Cuando se acaban, el chat se detiene hasta el lunes. Los mensajes y el tiempo que te quedan aparecen en un recuadro, cada uno en su línea. Los dos van bajando a medida que los usas. También puede aparecer publicidad.
 ## Cuando se acaban los mensajes o el tiempo
 El recuadro debajo del cuadro de mensaje te avisa cuando quedan cinco mensajes o menos, y cuando queda una hora o menos. Cuando uno de los dos se agota, el recuadro dice cuál. Los mensajes empiezan de nuevo al día siguiente y el tiempo empieza de nuevo el lunes. Los 20 mensajes cuentan solo para las IA gratis limitadas. El plan de pago no tiene ninguno de los dos límites.
 ## Cómo se cuenta el tiempo activo
@@ -417,7 +428,7 @@ Comprueba que tu correo esté bien escrito y luego mira en la carpeta de correo 
 ## No se acepta mi clave
 Copia otra vez la clave entera, sin espacios. Comprueba que tu cuenta en esa empresa tenga saldo. Si sigue fallando, crea una clave nueva en su página de claves.
 ## El micrófono no funciona
-Comprueba que tu dispositivo permita escribir por voz. En un teléfono también funciona el micrófono del teclado.
+Comprueba en los ajustes de tu dispositivo que CollabRater puede usar el micrófono. En Android también necesitas una clave (GPT-OSS, Mistral, ChatGPT). En un teléfono también funciona el micrófono del teclado.
 ## No hay sonido
 Sube el volumen multimedia. Si el dispositivo no tiene voces, añade una en sus ajustes de texto a voz.
 ## Mis chats han desaparecido

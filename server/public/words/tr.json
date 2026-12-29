@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Ücretsiz, Google ile giriş yaparak.",
 "ChatGPT: platform.openai.com/api-keys. OpenAI’a ödersin.",
 "Claude: platform.claude.com/settings/keys. Anthropic’e ödersin.",
-"Perplexity: www.perplexity.ai/account/api/keys. Perplexity’ye ödersin."
+"Perplexity: www.perplexity.ai/account/api/keys. Perplexity’ye ödersin.",
+"Diğer bütün yapay zekâlar: Yapay zekâlarını seç listesinde üzerlerine dokun. Oradaki düğme anahtar sayfasını açar."
 ],
 "helpWhose": [
 "Anahtarlarından kim sorumlu",

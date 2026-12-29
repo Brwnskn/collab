@@ -47,7 +47,7 @@ Je hoeft geen wachtwoord te onthouden. Op drukke dagen moeten nieuwe mensen soms
 ## Inloggen op een ander apparaat
 Installeer CollabRater daar, kies Ik heb al een account en vul hetzelfde e-mailadres in. Je abonnement gaat met je mee. Je chats en documenten niet, want die blijven op het apparaat waarop je ze hebt gemaakt. Wil je ze overzetten, gebruik dan Back-up maken op het oude apparaat en Terugzetten op het nieuwe.
 ## Je eerste chat
-1. Kies maximaal drie AI’s uit de lijst, of houd de drie die al gekozen zijn.
+1. Tik op Kies je AI’s, dan op een AI, en laad de sleutel. Daarna zit die AI aan je tafel.
 2. Typ wat je wilt in het berichtvak.
 3. Tik op Versturen.
 De hoofd-AI antwoordt namens de groep. Een ondersteunende AI meldt zich als die iets toe te voegen heeft of het er niet mee eens is.
@@ -56,6 +56,7 @@ De hoofd-AI antwoordt namens de groep. Een ondersteunende AI meldt zich als die 
 ## Wat de Ronde tafel is
 De Ronde tafel, dat zijn jij en maximaal drie AI’s in één gesprek. Jij bent de gastheer of gastvrouw, dus je hebt altijd een plek en je bepaalt wie er nog meer aan tafel zit.
 Open het menu links om te zien wie er aan tafel zit. Tik op Ronde tafel om de lijst te openen of te sluiten. Het getal ernaast laat zien hoeveel van de drie AI-plekken bezet zijn.
+Op een computer, of een tablet die je dwars houdt, staat het menu links, de chat in het midden en je afgeronde werk rechts.
 ## Kleine schermen
 Op een kleine telefoon, of als je de telefoon dwars houdt, zie je één scherm tegelijk. Als je er een opent, sluit het vorige.
 1. Tik op de mensen bovenaan om de Ronde tafel te openen. Je ziet elke AI en wat die aan het doen is.
@@ -68,7 +69,7 @@ De kleine gezichten bovenaan hebben dezelfde kleuren. Het zijn tekeningen, geen 
 Wil je de kleur van een AI veranderen, open dan het menu, tik op de naam van de AI onder Ronde tafel, tik op Kleur en kies een van de 160. Wil je de kleur van elke chatbot zien, open dan het menu en tik op Meer en daarna op Chatbotkleuren. Berichten die de AI al heeft geschreven, houden de kleur die ze hadden.
 Als twee AI’s aan tafel op elkaar lijken, maakt de app de ene lichter en de andere donkerder. Bij drie of meer vraagt de app je om voor een ervan een andere kleur te kiezen. Als je de chat verlaat, krijgt elke AI de eigen kleur terug.
 ## Een AI toevoegen of weghalen
-Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er acht.
+Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er acht.
 ## De vier knoppen onder de naam van een AI
 Open het menu en tik op de naam van een AI onder Ronde tafel. Er verschijnen vier knoppen. Je ziet ze ook als je het vak van een AI opent.
 Instructies: vertel de AI wat de taak in deze chat is.
@@ -93,13 +94,19 @@ SEA-LION v4: talen, algemeen gebruik. Voorbeeld: schrijven in het Thais, Indones
 Dit zijn algemene sterke punten, geen beloftes. Elke AI kan het mis hebben, dus controleer wat belangrijk is.
 Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.
 ## AI’s met een gratis sleutel
-Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. In de Verenigde Staten kun je gratis sleutels krijgen voor Gemini, GPT-OSS 20B en Mistral Small. In Europa, het Verenigd Koninkrijk en Zwitserland zijn dat GPT-OSS 20B en Mistral Small. In Zuidoost-Azië is er ook SEA-LION.
+Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. In de Verenigde Staten kun je gratis sleutels krijgen voor Gemini, GPT-OSS 20B en Mistral Small. In Europa, het Verenigd Koninkrijk en Zwitserland zijn dat GPT-OSS 20B en Mistral Small. In Zuidoost-Azië is er ook SEA-LION. In de lijst onder Kies je AI’s staan er nog tien. Bij elk staat Gratis.
 Gratis sleutels hebben limieten die het bedrijf bepaalt. Is er een op, wacht dan of gebruik een andere AI.
 Google en Mistral mogen wat je met een gratis sleutel typt gebruiken om hun AI’s te verbeteren. Stuur ze niets wat privé is.
 ## Betaalde AI’s
-ChatGPT, Claude en Perplexity rekenen kosten voor wat je met je sleutel gebruikt. In Europa, het Verenigd Koninkrijk en Zwitserland doet Gemini dat ook. Je betaalt dat bedrijf rechtstreeks. CollabRater doet niets boven op die rekening.
+ChatGPT, Claude en Perplexity rekenen kosten voor wat je met je sleutel gebruikt. In Europa, het Verenigd Koninkrijk en Zwitserland doet Gemini dat ook. Je betaalt dat bedrijf rechtstreeks. CollabRater doet niets boven op die rekening. De meeste andere AI’s in de lijst kosten ook geld.
 ## Kies je AI’s
-Open het menu, tik op Meer en daarna op AI’s. Of tik op Kies je AI’s onder Ronde tafel. Vink er maximaal drie aan, in elke mix van gratis en betaald. Wil je er een wisselen, haal dan eerst het vinkje weg en vink daarna een andere aan.
+Tik op Kies je AI’s onder Ronde tafel. Vanaf de zijkant schuift een lijst binnen. Vink bovenaan de AI’s aan die je aan tafel wilt.
+Daaronder staan alle andere AI’s. Tik op een regio om alleen de AI’s daarvandaan te zien. Zet Alleen met een gratis sleutel aan om alleen de gratis AI’s te zien.
+Tik op een AI, haal de sleutel op, plak die en tik op Testen en opslaan. Is de tafel vol, haal dan eerst een andere AI weg.
+CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele kosten zijn tussen jou en dat bedrijf.
+## Een andere AI toevoegen
+Ontbreekt er een AI? Als het bedrijf een adres voor apps heeft dat werkt zoals dat van OpenAI, kun je hem hier toevoegen. Op de website van het bedrijf vind je het adres en de sleutel.
+Typ de naam en het adres van de AI en ga verder. Plak dan je sleutel en tik op Testen en opslaan.
 ## De hoofd-AI kiezen
 De hoofd-AI antwoordt namens de groep, zodat je één duidelijk antwoord krijgt in plaats van drie. Tik naast een AI op Hoofd-AI maken om de hoofd-AI te wijzigen. Weet je niet welke je moet kiezen? Kies onder Een hoofd-AI voorstellen voor het soort taak, en CollabRater kiest er een die daar goed in is.
 ## Elke AI een taak geven
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Gratis, met inloggen via Google.
 ChatGPT: platform.openai.com/api-keys. Je betaalt OpenAI.
 Claude: platform.claude.com/settings/keys. Je betaalt Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Je betaalt Perplexity.
+Alle andere AI’s: tik erop in de lijst onder Kies je AI’s. De knop daar opent de sleutelpagina.
 ## Het tegoed van je Claude-abonnement gebruiken
 Bij de Claude-abonnementen Max, Ultra en Team zit tegoed dat je hier kunt gebruiken: 100 dollar per maand bij Max, 200 bij Ultra en maximaal 500 gedeeld bij Team. Bij Claude Free en Pro zit het niet. Een nieuwe abonnee wacht 7 dagen.
 1. Open in een webbrowser claude.ai, dan Settings, dan Billing. Bij een Team-abonnement opent een eigenaar Organization settings en daarna Billing.
@@ -150,6 +158,7 @@ CollabRater houdt niet bij wat de AI-bedrijven je in rekening brengen, omdat hun
 # Chatten
 ## Een bericht versturen
 Typ in het berichtvak en tik op Versturen. Op een computer verstuurt Enter het bericht en begint Shift+Enter een nieuwe regel. Terwijl de AI’s werken, verandert Versturen in Stop.
+Tik op een bericht van jezelf om Kopiëren en Aanpassen en opnieuw vragen te zien.
 ## Maar één AI iets vragen
 Je berichten gaan naar elke AI aan tafel. Wil je er maar één iets vragen, tik dan op het vak van die AI boven het gesprek. Dan antwoordt alleen die AI. Tik nog eens op het vak om weer met iedereen te praten. Dit is niet privé: de andere AI’s kunnen nog steeds lezen wat je daar schrijft. Wil je met één AI alleen praten, gebruik dan Privé.
 ## Een bestand toevoegen
@@ -160,15 +169,17 @@ Tik op de plusknop naast het berichtvak. Kies Camera, Foto’s, Video of Bestand
 3. Typ wat je erover wilt weten en tik op Versturen.
 Alleen Gemini met je eigen sleutel kan een video bekijken. Elke andere AI vertelt je dat die het bestand niet kan lezen. De video gaat rechtstreeks van je apparaat naar het AI-bedrijf, nooit via ons.
 ## Praten in plaats van typen
-Tik op de microfoon. Als erom wordt gevraagd, kies je Typ wat ik zeg. Praat dan. Je woorden komen in het berichtvak en er wordt niets verstuurd totdat je op Versturen tikt. Je apparaat zet je stem om in tekst en kan daarvoor Microsoft, Google of de maker van het apparaat gebruiken. CollabRater neemt je nooit op. Op Android luistert CollabRater zelf als je een sleutel hebt voor GPT-OSS, Mistral of ChatGPT, en dat bedrijf zet het geluid om in tekst. Wij bewaren het geluid nooit.
+Tik op de microfoon in het berichtvak en praat. Als je stopt, staan je woorden in het vak. Er wordt niets verzonden tot je op Versturen tikt. Wil je eerder klaar zijn, tik dan nog eens op de microfoon.
+Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## De antwoorden horen
-Tik onder een antwoord op Luisteren, of op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
+Tik op Luisteren onder een antwoord. Wil je alles horen, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
+Op Android met een Mistral-sleutel komen de stemmen van Mistral. Zonder die sleutel praat de stem van je apparaat.
 ## Op internet zoeken
-Tik op de knop met de schuifjes naast Gedeeld plan en zet Zoeken op internet aan. Het werkt voor AI’s met je eigen sleutel en kan extra kosten. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
+Zoeken op internet staat vanaf het begin aan. Het werkt met je sleutel voor ChatGPT, Claude, Gemini, Perplexity, GPT-OSS of Compound en kan extra kosten. Met een gratis Gemini-sleutel kan het niet. Uitzetten doe je met de knop met de schuifjes naast Gedeeld plan. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
 ## Eén gecombineerd antwoord krijgen
-Als meer dan één AI heeft geantwoord, tik je op Samenvoegen tot één antwoord. Je krijgt dan één antwoord dat van alle antwoorden samen is gemaakt.
+Als meer dan één AI heeft geantwoord, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op Samenvoegen tot één antwoord. Je krijgt dan één antwoord dat van alle antwoorden samen is gemaakt.
 ## De beweringen controleren
-Tik op Beweringen controleren om de antwoorden te laten nakijken op twijfelachtige feiten. De Waakhond doet dit vanzelf zolang die aan staat. De meldingen zijn waarschuwingen, geen bewijs, en elke controle gebruikt extra berichten. Controleer zelf alles wat belangrijk is.
+Tik op de knop met de schuifjes naast Gedeeld plan en dan op Beweringen controleren. De antwoorden worden nagekeken op twijfelachtige feiten. De Waakhond doet dit vanzelf zolang die aan staat. De meldingen zijn waarschuwingen, geen bewijs, en elke controle gebruikt extra berichten. Controleer zelf alles wat belangrijk is.
 ## Wat de Waakhond is
 De Waakhond zoekt naar twijfelachtige beweringen in de nieuwste antwoorden van de AI’s. Die wijst er hoogstens drie aan: beweringen zonder onderbouwing, beweringen die onzeker klinken en punten waarover de AI’s het oneens zijn.
 Het is geen extra AI en neemt geen plaats in. Het is een tweede taak voor een van de AI’s aan je tafel. De app geeft die aan de eerste AI die niet de Hoofd-AI is, zodat een ander dan de Hoofd-AI controleert.
@@ -184,7 +195,7 @@ De Waakhond kan een fout missen of iets juists in twijfel trekken, dus geen vak 
 ## Tijdelijke chats
 Tik op Tijdelijke chat voor iets wat je niet wilt bewaren. De chat wordt niet opgeslagen en is weg als je de app sluit.
 ## Chats vinden, hernoemen en verwijderen
-Je chats staan in het menu links. Typ in Chats doorzoeken om er een te vinden. Tik op de drie puntjes naast een chat om de naam te wijzigen, de chat naar een project te verplaatsen, op te slaan of te verwijderen. Verwijderen kun je niet ongedaan maken.
+Je chats staan in het menu links. Wil je er een vinden, tik dan op het vergrootglas naast Recente chats en typ. Tik op de drie puntjes naast een chat om de naam te wijzigen, de chat naar een project te verplaatsen, op te slaan of te verwijderen. Verwijderen kun je niet ongedaan maken.
 ## Een chat opslaan als Word of PDF
 Tik op de drie puntjes naast de chat en daarna op Opslaan als Word of Opslaan als PDF.
 Hele chat kopiëren: kies alleen de tekst en bronnen, alleen de afbeeldingen, of alles. Alles wordt als één ZIP-bestand bij je downloads opgeslagen, met de afbeeldingen, bestanden en het afgeronde werk. De app laat eerst zien hoeveel ruimte het inneemt. Privégesprekken zitten er niet bij.
@@ -329,7 +340,7 @@ Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
 1. Tik op Praten, onder het berichtvak.
 2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
-Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Je woorden worden gehoord door de spraakdienst van je eigen telefoon. Op Android luistert CollabRater zelf als je een sleutel hebt voor GPT-OSS, Mistral of ChatGPT, en dat bedrijf zet het geluid om in tekst. Wij bewaren het geluid nooit.
+Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
 Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:
@@ -359,7 +370,7 @@ Wil je een chat verplaatsen, tik dan op de drie puntjes ernaast en daarna op Naa
 
 # Abonnementen en limieten
 ## Wat je krijgt met het gratis abonnement
-Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt. Je ziet ook advertenties.
+Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt. Je kunt ook advertenties zien.
 ## Als berichten of tijd opraken
 Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder over zijn, en als er nog een uur of minder over is. Is een van de twee op, dan zegt het vak welke. Berichten beginnen de volgende dag opnieuw en de tijd begint maandag opnieuw. De 20 berichten gelden alleen voor de beperkte gratis AI’s. Het betaalde abonnement heeft geen van beide limieten.
 ## Hoe actieve tijd wordt geteld
@@ -417,7 +428,7 @@ Controleer of je e-mailadres goed is gespeld en kijk dan in je map met spam. Wac
 ## Mijn sleutel wordt niet geaccepteerd
 Kopieer de hele sleutel opnieuw, zonder spaties. Controleer of je account bij dat bedrijf tegoed heeft. Lukt het nog steeds niet, maak dan een nieuwe sleutel op hun sleutelpagina.
 ## De microfoon werkt niet
-Controleer of je apparaat typen met je stem toestaat. Op een telefoon werkt de microfoon op het toetsenbord ook.
+Kijk in de instellingen van je apparaat of CollabRater de microfoon mag gebruiken. Op Android heb je ook een sleutel nodig (GPT-OSS, Mistral, ChatGPT). Op een telefoon werkt de microfoon op het toetsenbord ook.
 ## Er is geen geluid
 Zet het mediavolume hoger. Heeft het apparaat geen stemmen, voeg er dan een toe in de instellingen voor tekst-naar-spraak.
 ## Mijn chats zijn weg

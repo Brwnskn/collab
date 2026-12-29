@@ -47,7 +47,7 @@ Gesla si ni treba zapomniti. Ob dneh z veliko prijavami bodo novi uporabniki mor
 ## Prijava v drugi napravi
 Tam namesti CollabRater, izberi Račun že imam in vpiši isti e-naslov. Tvoj paket gre s tabo. Tvoji klepeti in dokumenti ne gredo, ker ostanejo v napravi, v kateri so nastali. Če jih želiš prenesti, v stari napravi uporabi Varnostno kopiraj, v novi pa Obnovi.
 ## Tvoj prvi klepet
-1. S seznama izberi do tri UI ali obdrži tri, ki so že izbrane.
+1. Tapni Izberi svoje UI, nato eno od UI, in naloži njen ključ. Potem sedi za tvojo mizo.
 2. V polje za sporočilo vpiši, kaj želiš.
 3. Tapni Pošlji.
 Glavna UI odgovarja v imenu skupine. Podporna UI se oglasi, kadar ima kaj dodati ali se ne strinja.
@@ -56,6 +56,7 @@ Glavna UI odgovarja v imenu skupine. Podporna UI se oglasi, kadar ima kaj dodati
 ## Kaj je Okrogla miza
 Okrogla miza si ti z do tremi UI v enem pogovoru. Ti gostiš, zato imaš vedno svoje mesto in odločaš, kdo še sedi za mizo.
 Odpri meni na levi, da vidiš, kdo je za mizo. Tapni Okrogla miza, da odpreš ali zapreš seznam. Številka ob njej pokaže, koliko od treh mest za UI je zasedenih.
+V računalniku ali na vodoravno obrnjeni tablici je meni na levi, klepet na sredini in tvoje končano delo na desni.
 ## Majhni zasloni
 Na majhnem telefonu ali kadar je telefon obrnjen ležeče, je naenkrat viden en zaslon. Ko odpreš enega, se prejšnji zapre.
 1. Tapni osebe na vrhu, da odpreš Okroglo mizo. Pokaže vsako UI in kaj počne.
@@ -68,7 +69,7 @@ Majhni obrazi na vrhu imajo iste barve. Narisani so, niso resnični ljudje. Tapn
 Če želiš spremeniti barvo UI, odpri meni, tapni ime UI pod Okroglo mizo, tapni Barva in izberi eno od 160. Če želiš videti barvo vsakega klepetalnega robota, odpri meni, tapni Več in nato Barve klepetalnih robotov. Sporočila, ki jih je že napisala, obdržijo prejšnjo barvo.
 Ko sta si dva UI za mizo podobna, aplikacija enega posvetli in drugega potemni. Pri treh ali več te prosi, da za enega izbereš drugo barvo. Ko zapustiš klepet, vsak UI dobi nazaj svojo barvo.
 ## Dodaj ali odstrani UI
-Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa osem.
+Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa osem.
 ## Štirje gumbi pod imenom UI
 Odpri meni in pod Okroglo mizo tapni ime katere od UI. Odprejo se štirje gumbi. Vidiš jih tudi, ko odpreš okvir UI.
 Navodila: povej UI, kakšno nalogo ima v tem klepetu.
@@ -93,13 +94,19 @@ SEA-LION v4: jeziki, splošna raba. Primer: pisati v tajščini, indonezijščin
 To so splošne prednosti, ne obljube. Vsak UI se lahko zmoti, zato preveri, kar je pomembno.
 Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.
 ## UI z brezplačnim ključem
-Vsaka UI potrebuje ključ, nekatera podjetja pa ga dajo brezplačno. V Združenih državah Amerike lahko dobiš brezplačne ključe za Gemini, GPT-OSS 20B in Mistral Small. V Evropi, Združenem kraljestvu in Švici sta to GPT-OSS 20B in Mistral Small. V jugovzhodni Aziji je na voljo še SEA-LION.
+Vsaka UI potrebuje ključ, nekatera podjetja pa ga dajo brezplačno. V Združenih državah Amerike lahko dobiš brezplačne ključe za Gemini, GPT-OSS 20B in Mistral Small. V Evropi, Združenem kraljestvu in Švici sta to GPT-OSS 20B in Mistral Small. V jugovzhodni Aziji je na voljo še SEA-LION. Na seznamu Izberi svoje UI jih je še deset. Vsaka ima oznako Brezplačno.
 Brezplačni ključi imajo omejitve, ki jih določi podjetje. Ko se kateri porabi, počakaj ali uporabi drugo UI.
 Google in Mistral lahko to, kar pišeš z brezplačnim ključem, uporabita za izboljšanje svojih UI. Ne pošiljaj jima ničesar zasebnega.
 ## Plačljive UI
-ChatGPT, Claude in Perplexity ti zaračunajo, kar porabiš s svojim ključem. V Evropi, Združenem kraljestvu in Švici to velja tudi za Gemini. Plačaš neposredno temu podjetju. CollabRater k temu računu ničesar ne doda.
+ChatGPT, Claude in Perplexity ti zaračunajo, kar porabiš s svojim ključem. V Evropi, Združenem kraljestvu in Švici to velja tudi za Gemini. Plačaš neposredno temu podjetju. CollabRater k temu računu ničesar ne doda. Tudi večina drugih UI na seznamu stane denar.
 ## Izberi svoje UI
-Odpri meni, tapni Več in nato UI. Ali pa pod Okroglo mizo tapni Izberi svoje UI. Označi do tri, v poljubni kombinaciji brezplačnih in plačljivih. Če želiš katero zamenjati, ji najprej odstrani oznako, nato označi drugo.
+Pod Okroglo mizo tapni Izberi svoje UI. S strani se prikaže seznam. Na vrhu označi UI, ki jih želiš za mizo.
+Pod njimi so vse druge UI. Tapni območje, da vidiš samo UI od tam. Vklopi Samo z brezplačnim ključem, da vidiš samo brezplačne.
+Tapni UI, pridobi njen ključ, ga prilepi in tapni Preizkusi in shrani. Če je miza polna, najprej odstrani drugo UI.
+CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so med tabo in tistim podjetjem.
+## Dodaj katero koli UI
+Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
+Vpiši ime UI in njen naslov ter nadaljuj. Nato prilepi svoj ključ in tapni Preizkusi in shrani.
 ## Izberi glavno UI
 Glavna UI odgovarja v imenu skupine, zato namesto treh dobiš en jasen odgovor. Ob kateri koli UI tapni Nastavi za glavno, da jo zamenjaš. Ne veš, katero bi? Pod Predlagaj glavno UI za izberi vrsto naloge in CollabRater izbere tako, ki je v tem dobra.
 ## Vsaki UI daj nalogo
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Brezplačno, s prijavo prek Googla.
 ChatGPT: platform.openai.com/api-keys. Plačaš podjetju OpenAI.
 Claude: platform.claude.com/settings/keys. Plačaš podjetju Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Plačaš podjetju Perplexity.
+Vse druge UI: tapni jih na seznamu Izberi svoje UI. Gumb tam odpre stran z njihovim ključem.
 ## Uporabi dobroimetje iz svojega paketa Claude
 Paketi Claude Max, Ultra in Team vključujejo dobroimetje, ki ga lahko uporabiš tukaj: 100 dolarjev na mesec v paketu Max, 200 v paketu Ultra in do 500 skupnih v paketu Team. Claude Free in Pro ga ne vključujeta. Nov naročnik čaka 7 dni.
 1. V spletnem brskalniku odpri claude.ai, nato Settings in Billing. V paketu Team lastnik odpre Organization settings in nato Billing.
@@ -150,6 +158,7 @@ CollabRater ne spremlja, koliko ti zaračunajo podjetja za UI, ker se njihove ce
 # Klepet
 ## Pošlji sporočilo
 Piši v polje za sporočilo in tapni Pošlji. Na računalniku Enter pošlje, Shift+Enter pa začne novo vrstico. Medtem ko UI delajo, se Pošlji spremeni v Ustavi.
+Tapni svoje sporočilo, da vidiš Kopiraj in Spremeni in vprašaj znova.
 ## Vprašaj samo eno UI
 Tvoja sporočila gredo vsaki UI za mizo. Če želiš vprašati samo eno, tapni njen okvir nad pogovorom. Potem odgovarja samo ta UI. Znova tapni okvir, da se vrneš k vsem. To ni zasebno: druge UI lahko še vedno preberejo, kar tam napišeš. Če se želiš pogovarjati samo z eno UI, uporabi Zasebno.
 ## Dodaj datoteko
@@ -160,15 +169,16 @@ Tapni gumb plus ob polju za sporočilo. Izberi Kamera, Fotografije, Videoposnete
 3. Vpiši, kaj te o njem zanima, in tapni Pošlji.
 Videoposnetek si lahko ogleda samo Gemini s tvojim lastnim ključem. Vsaka druga UI ti pove, da datoteke ne more prebrati. Videoposnetek gre naravnost iz tvoje naprave podjetju za UI, nikoli prek nas.
 ## Govori, namesto da tipkaš
-Tapni mikrofon. Če vpraša, izberi Zapiši, kar povem. Nato govori. Tvoje besede gredo v polje za sporočilo in nič se ne pošlje, dokler ne tapneš Pošlji. Tvoja naprava spremeni glas v besedilo in za to lahko uporabi Microsoft, Google ali proizvajalca naprave. CollabRater te nikoli ne snema. V Androidu CollabRater posluša sam, če imaš ključ za GPT-OSS, Mistral ali ChatGPT, tisto podjetje pa zvok spremeni v besedilo. Zvoka nikoli ne shranimo.
+Tapni mikrofon v polju za sporočilo in govori. Ko nehaš, so tvoje besede v polju. Nič se ne pošlje, dokler ne tapneš Pošlji. Če želiš končati prej, znova tapni mikrofon.
+V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poslušaj odgovore
-Pod odgovorom tapni Poslušaj ali pa Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
+Tapni Poslušaj pod odgovorom. Če želiš slišati vse, tapni gumb z drsniki ob Skupni načrt in nato Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
 ## Išči po spletu
-Tapni gumb z drsniki ob Skupnem načrtu in vklopi Iskanje po spletu. Deluje za UI s tvojim lastnim ključem in lahko stane več. Viri so navedeni pod odgovorom in vsakega lahko s tapom odpreš.
+Iskanje po spletu je vklopljeno od začetka. Deluje s tvojim ključem za ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ali Compound in lahko stane več. Z brezplačnim ključem Gemini iskanje ni mogoče. Izklopiš ga z gumbom z drsniki ob Skupni načrt. Viri so navedeni pod odgovorom in vsakega lahko s tapom odpreš.
 ## Dobi en združen odgovor
-Ko odgovori več kot ena UI, tapni Združi v en odgovor. Dobiš en sam odgovor, sestavljen iz vseh.
+Ko je odgovorila več kot ena UI, tapni gumb z drsniki ob Skupni načrt in nato Združi v en odgovor. Dobiš en sam odgovor, sestavljen iz vseh.
 ## Preveri trditve
-Tapni Preveri trditve, da se v odgovorih poiščejo dvomljivi podatki. Čuvaj to počne sam, dokler je vklopljen. Njegove oznake so opozorila, ne dokazi, in vsako preverjanje porabi dodatna sporočila. Vse pomembno preveri tudi ti.
+Tapni gumb z drsniki ob Skupni načrt in nato Preveri trditve. V odgovorih se poiščejo dvomljivi podatki. Čuvaj to počne sam, dokler je vklopljen. Njegove oznake so opozorila, ne dokazi, in vsako preverjanje porabi dodatna sporočila. Vse pomembno preveri tudi ti.
 ## Kaj je Čuvaj
 Čuvaj v najnovejših odgovorih UI išče dvomljive trditve. Opozori na največ tri: trditve brez podlage, trditve, ki zvenijo negotovo, in točke, o katerih se UI ne strinjajo.
 Ni dodatni UI in ne zasede mesta. Je druga naloga za enega od UI za tvojo mizo. Aplikacija jo da prvemu UI, ki ni Glavna UI, zato preverja nekdo drug.
@@ -184,7 +194,7 @@ Primer: UI pravi, da popravilo stane 300 $, a ne navede vira. Čuvaj ti svetuje,
 ## Začasni klepeti
 Tapni Začasni klepet za nekaj, česar ne želiš obdržati. Ne shrani se in izgine, ko zapreš aplikacijo.
 ## Poišči, preimenuj in izbriši klepete
-Tvoji klepeti so v meniju na levi. Vpiši nekaj v Išči po klepetih, da katerega najdeš. Tapni tri pike ob klepetu, da ga preimenuješ, premakneš v projekt, shraniš ali izbrišeš. Brisanja ni mogoče razveljaviti.
+Tvoji klepeti so v meniju na levi. Če želiš katerega najti, tapni povečevalno steklo ob Nedavni klepeti in piši. Tapni tri pike ob klepetu, da ga preimenuješ, premakneš v projekt, shraniš ali izbrišeš. Brisanja ni mogoče razveljaviti.
 ## Shrani klepet kot Word ali PDF
 Tapni tri pike ob klepetu in nato Shrani kot Word ali Shrani kot PDF.
 Kopiraj ves klepet: izberi samo besedilo in vire, samo slike ali vse. Vse se shrani kot ena datoteka ZIP med tvoje prenose, skupaj s slikami, datotekami in končanim delom. Aplikacija najprej pokaže, koliko prostora zavzame. Zasebni pogovori niso vključeni.
@@ -329,7 +339,7 @@ To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Li
 1. Tapni Pogovor pod poljem za sporočilo.
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
-Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. Tvoje besede posluša glasovna storitev tvojega telefona. V Androidu CollabRater posluša sam, če imaš ključ za GPT-OSS, Mistral ali ChatGPT, tisto podjetje pa zvok spremeni v besedilo. Zvoka nikoli ne shranimo.
+Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.
 Če želiš, da tvoje UI preberejo Googlov dokument, Googlovo preglednico ali datoteko na GitHubu:
@@ -359,7 +369,7 @@ Odpri Projekti in tapni Nov projekt. Projekt vsebuje klepete, dokumente in datot
 
 # Paketi in omejitve
 ## Kaj dobiš z brezplačnim paketom
-Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje. Vidiš tudi oglase.
+Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje. Prikažejo se ti lahko tudi oglasi.
 ## Ko ti zmanjka sporočil ali časa
 Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in ko ostane ena ura ali manj. Ko se eno od tega porabi, okvir pove, katero. Sporočila se začnejo znova naslednji dan, čas pa v ponedeljek. Teh 20 sporočil se šteje samo za omejene brezplačne UI. Plačljivi paket nima nobene od teh omejitev.
 ## Kako se šteje aktivni čas
@@ -417,7 +427,7 @@ Preveri, ali je tvoj e-naslov pravilno napisan, nato poglej v mapo z neželeno p
 ## Moj ključ ni sprejet
 Znova kopiraj cel ključ, brez presledkov. Preveri, ali je na tvojem računu pri tistem podjetju kaj denarja. Če še vedno ne deluje, ustvari nov ključ na njihovi strani s ključi.
 ## Mikrofon ne deluje
-Preveri, ali tvoja naprava dovoljuje glasovno tipkanje. V telefonu deluje tudi mikrofon na tipkovnici.
+V nastavitvah naprave preveri, ali sme CollabRater uporabljati mikrofon. V Androidu potrebuješ tudi ključ (GPT-OSS, ChatGPT). V telefonu deluje tudi mikrofon na tipkovnici.
 ## Ni zvoka
 Povečaj glasnost predstavnosti. Če naprava nima glasov, dodaj katerega v njenih nastavitvah za pretvorbo besedila v govor.
 ## Moji klepeti so izginili

@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Gratis, med Google-inloggning.",
 "ChatGPT: platform.openai.com/api-keys. Du betalar OpenAI.",
 "Claude: platform.claude.com/settings/keys. Du betalar Anthropic.",
-"Perplexity: www.perplexity.ai/account/api/keys. Du betalar Perplexity."
+"Perplexity: www.perplexity.ai/account/api/keys. Du betalar Perplexity.",
+"Alla andra AI:er: tryck på dem i listan under Välj dina AI:er. Knappen där öppnar deras nyckelsida."
 ],
 "helpWhose": [
 "Vem som ansvarar för dina nycklar",

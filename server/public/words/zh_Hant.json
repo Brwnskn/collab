@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai。免費，用 Google 登入。",
 "ChatGPT: platform.openai.com/api-keys。你付款給 OpenAI。",
 "Claude: platform.claude.com/settings/keys。你付款給 Anthropic。",
-"Perplexity: www.perplexity.ai/account/api/keys。你付款給 Perplexity。"
+"Perplexity: www.perplexity.ai/account/api/keys。你付款給 Perplexity。",
+"其他所有 AI：在「選擇你的 AI」的清單裡點它。那裡的按鈕會開啟它的金鑰頁面。"
 ],
 "helpWhose": [
 "誰對你的金鑰負責",

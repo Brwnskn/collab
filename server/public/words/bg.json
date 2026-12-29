@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Безплатно, с вход през Google.",
 "ChatGPT: platform.openai.com/api-keys. Плащаш на OpenAI.",
 "Claude: platform.claude.com/settings/keys. Плащаш на Anthropic.",
-"Perplexity: www.perplexity.ai/account/api/keys. Плащаш на Perplexity."
+"Perplexity: www.perplexity.ai/account/api/keys. Плащаш на Perplexity.",
+"Всички останали ИИ: докосни ги в списъка Избери своите ИИ. Бутонът там отваря страницата с ключа им."
 ],
 "helpWhose": [
 "Кой отговаря за ключовете ти",

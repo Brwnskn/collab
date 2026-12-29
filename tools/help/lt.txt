@@ -47,7 +47,7 @@ Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmon
 ## Prisijunk kitame įrenginyje
 Įdiek ten CollabRater, pasirink Jau turiu paskyrą ir įvesk tą patį el. paštą. Tavo planas keliauja su tavimi. Pokalbiai ir dokumentai nekeliauja, nes lieka įrenginyje, kuriame buvo sukurti. Kad juos perkeltum, senajame įrenginyje naudok Daryti kopiją, o naujajame Atkurti.
 ## Pirmasis tavo pokalbis
-1. Iš sąrašo pasirink iki trijų DI arba palik tris jau parinktus.
+1. Paliesk Pasirink savo DI, tada kurį nors DI, ir įkelk jo raktą. Po to jis sėdi prie tavo stalo.
 2. Žinutės lauke parašyk, ko nori.
 3. Paliesk Siųsti.
 Pagrindinis DI atsako už grupę. Pagalbinis DI įsiterpia, kai turi ką pridurti arba nesutinka.
@@ -56,6 +56,7 @@ Pagrindinis DI atsako už grupę. Pagalbinis DI įsiterpia, kai turi ką pridurt
 ## Kas yra Apskritasis stalas
 Apskritasis stalas yra tu ir iki trijų DI viename pokalbyje. Šeimininkas esi tu, todėl visada turi vietą ir sprendi, kas dar sėdi prie stalo.
 Atidaryk meniu kairėje, kad pamatytum, kas yra prie stalo. Paliesk Apskritasis stalas, kad atidarytum arba uždarytum sąrašą. Šalia esantis skaičius rodo, kiek iš trijų DI vietų užimta.
+Kompiuteryje arba gulsčiai laikomoje planšetėje meniu yra kairėje, pokalbis viduryje, o tavo užbaigtas darbas dešinėje.
 ## Maži ekranai
 Mažame arba šonu pasuktame telefone vienu metu matomas vienas langas. Atidarius vieną, ankstesnis užsidaro.
 1. Paliesk žmogeliukus viršuje, kad atidarytum Apskritąjį stalą. Jis rodo kiekvieną DI ir ką jis daro.
@@ -68,7 +69,7 @@ Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri ž
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
 Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
-Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas aštuonias.
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas aštuonias.
 ## Keturi mygtukai po DI vardu
 Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
 Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
@@ -93,13 +94,19 @@ SEA-LION v4: kalboms, bendram naudojimui. Pavyzdys: rašyti tajų, indonezieči�
 Tai bendros stipriosios pusės, o ne pažadai. Bet kuris DI gali klysti, todėl patikrink, kas svarbu.
 Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.
 ## DI su nemokamu raktu
-Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. Jungtinėse Amerikos Valstijose gali gauti nemokamus „Gemini“, „GPT-OSS 20B“ ir „Mistral Small“ raktus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai „GPT-OSS 20B“ ir „Mistral Small“. Pietryčių Azijoje yra ir „SEA-LION“.
+Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. Jungtinėse Amerikos Valstijose gali gauti nemokamus „Gemini“, „GPT-OSS 20B“ ir „Mistral Small“ raktus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai „GPT-OSS 20B“ ir „Mistral Small“. Pietryčių Azijoje yra ir „SEA-LION“. Sąraše Pasirink savo DI yra dar dešimt. Prie kiekvieno parašyta Nemokama.
 Nemokami raktai turi ribas, kurias nustato įmonė. Kai viena išsenka, palauk arba naudok kitą DI.
 „Google“ ir „Mistral“ gali naudoti tai, ką rašai su nemokamu raktu, savo DI tobulinti. Nesiųsk joms nieko privataus.
 ## Mokami DI
-„ChatGPT“, „Claude“ ir „Perplexity“ ima mokestį už tai, ką naudoji su savo raktu. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai daro ir „Gemini“. Moki tiesiai tai įmonei. CollabRater prie tos sąskaitos nieko neprideda.
+„ChatGPT“, „Claude“ ir „Perplexity“ ima mokestį už tai, ką naudoji su savo raktu. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai daro ir „Gemini“. Moki tiesiai tai įmonei. CollabRater prie tos sąskaitos nieko neprideda. Dauguma kitų DI sąraše taip pat kainuoja.
 ## Pasirink savo DI
-Atidaryk meniu, paliesk Daugiau, tada DI. Arba po Apskrituoju stalu paliesk Pasirink savo DI. Pažymėk iki trijų, bet kokį nemokamų ir mokamų derinį. Kad vieną pakeistum, pirmiausia nuimk jo žymę, tada pažymėk kitą.
+Po Apskrituoju stalu paliesk Pasirink savo DI. Iš šono išslenka sąrašas. Viršuje pažymėk DI, kurių nori prie stalo.
+Po jais yra visi kiti DI. Paliesk regioną, kad matytum tik DI iš ten. Įjunk Tik su nemokamu raktu, kad matytum tik nemokamus.
+Paliesk DI, gauk jo raktą, įklijuok jį ir paliesk Išbandyti ir išsaugoti. Jei stalas pilnas, pirmiausia pašalink kitą DI.
+CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra tarp tavęs ir tos įmonės.
+## Pridėti bet kurį DI
+Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
+Įrašyk DI pavadinimą ir adresą ir tęsk. Tada įklijuok savo raktą ir paliesk Išbandyti ir išsaugoti.
 ## Pasirink pagrindinį DI
 Pagrindinis DI atsako už grupę, todėl vietoj trijų gauni vieną aiškų atsakymą. Šalia bet kurio DI paliesk Paskirti pagrindiniu, kad jį pakeistum. Nežinai, kurį rinktis? Ties Pasiūlyti pagrindinį DI pasirink užduoties rūšį, ir CollabRater parinks tą, kuriam ji gerai sekasi.
 ## Duok kiekvienam DI užduotį
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Nemokamai, prisijungiant su „Google“.
 ChatGPT: platform.openai.com/api-keys. Moki įmonei „OpenAI“.
 Claude: platform.claude.com/settings/keys. Moki įmonei „Anthropic“.
 Perplexity: www.perplexity.ai/account/api/keys. Moki įmonei „Perplexity“.
+Visi kiti DI: paliesk juos sąraše Pasirink savo DI. Mygtukas ten atveria jų rakto puslapį.
 ## Naudok savo „Claude“ plano kreditus
 „Claude Max“, „Ultra“ ir „Team“ planai apima kreditus, kuriuos gali naudoti čia: 100 dolerių per mėnesį su „Max“, 200 su „Ultra“ ir iki 500 bendrai su „Team“. „Claude Free“ ir „Pro“ jų neapima. Naujas prenumeratorius laukia 7 dienas.
 1. Žiniatinklio naršyklėje atidaryk claude.ai, tada Settings ir Billing. Turint „Team“ planą, savininkas atidaro Organization settings, tada Billing.
@@ -150,6 +158,7 @@ CollabRater neseka, kiek iš tavęs ima DI įmonės, nes jų kainos gali bet kad
 # Pokalbiai
 ## Išsiųsk žinutę
 Rašyk žinutės lauke ir paliesk Siųsti. Kompiuteryje „Enter“ siunčia, o „Shift+Enter“ pradeda naują eilutę. Kol DI dirba, vietoj Siųsti rodoma Stabdyti.
+Paliesk savo žinutę, kad pamatytum Kopijuoti ir Pakeisti ir klausti dar kartą.
 ## Klausk tik vieno DI
 Tavo žinutės pasiekia kiekvieną DI prie stalo. Kad klaustum tik vieno, paliesk jo langelį virš pokalbio. Tada atsako tik tas DI. Paliesk langelį dar kartą, kad vėl kreiptumeisi į visus. Tai nėra privatu: kiti DI vis tiek gali skaityti, ką ten rašai. Kad kalbėtum tik su vienu DI, naudok Privačiai.
 ## Pridėk failą
@@ -160,15 +169,16 @@ Paliesk pliuso mygtuką šalia žinutės lauko. Pasirink Kamera, Nuotraukos, Vai
 3. Parašyk, ką nori apie jį sužinoti, ir paliesk Siųsti.
 Vaizdo įrašą gali žiūrėti tik „Gemini“ su tavo paties raktu. Bet kuris kitas DI pasako, kad negali perskaityti failo. Vaizdo įrašas keliauja tiesiai iš tavo įrenginio DI įmonei, niekada ne per mus.
 ## Kalbėk vietoj rašymo
-Paliesk mikrofoną. Jei klausia, pasirink Užrašyti, ką sakau. Tada kalbėk. Tavo žodžiai atsiranda žinutės lauke ir niekas nesiunčiama, kol nepalieti Siųsti. Tavo įrenginys paverčia balsą tekstu ir tam gali naudoti „Microsoft“, „Google“ arba įrenginio gamintoją. CollabRater niekada tavęs neįrašinėja. „Android“ įrenginyje, jei turi GPT-OSS, Mistral arba ChatGPT raktą, CollabRater klausosi pats, o ta įmonė paverčia garsą tekstu. Garso niekada nesaugome.
+Paliesk mikrofoną žinutės lauke ir kalbėk. Kai baigsi, tavo žodžiai bus lauke. Niekas nesiunčiama, kol nepaliesi Siųsti. Kad baigtum anksčiau, dar kartą paliesk mikrofoną.
+„Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Klausykis atsakymų
-Po atsakymu paliesk Klausyti arba Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
+Paliesk Klausyti po atsakymu. Kad išgirstum viską, paliesk slankiklių mygtuką šalia Bendras planas, tada Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
 ## Ieškok internete
-Paliesk slankiklių mygtuką šalia Bendro plano ir įjunk Paieška internete. Ji veikia DI su tavo paties raktu ir gali kainuoti papildomai. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
+Paieška internete įjungta nuo pradžių. Ji veikia su tavo ChatGPT, Claude, Gemini, Perplexity, GPT-OSS arba Compound raktu ir gali kainuoti papildomai. Su nemokamu Gemini raktu ieškoti negalima. Ją išjungsi slankiklių mygtuku šalia Bendras planas. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
 ## Gauk vieną bendrą atsakymą
-Kai atsakė daugiau nei vienas DI, paliesk Sujungti į vieną atsakymą. Gauni vieną atsakymą, sudarytą iš visų.
+Kai atsako daugiau nei vienas DI, paliesk slankiklių mygtuką šalia Bendras planas, tada Sujungti į vieną atsakymą. Gauni vieną atsakymą, sudarytą iš visų.
 ## Patikrink teiginius
-Paliesk Patikrinti teiginius, kad atsakymuose būtų ieškoma abejotinų faktų. Sargas tai daro pats, kol yra įjungtas. Jo žymės yra perspėjimai, o ne įrodymai, ir kiekvienas tikrinimas sunaudoja papildomų žinučių. Viską, kas svarbu, pasitikrink ir tu.
+Paliesk slankiklių mygtuką šalia Bendras planas, tada Patikrinti teiginius. Atsakymuose bus ieškoma abejotinų faktų. Sargas tai daro pats, kol yra įjungtas. Jo žymės yra perspėjimai, o ne įrodymai, ir kiekvienas tikrinimas sunaudoja papildomų žinučių. Viską, kas svarbu, pasitikrink ir tu.
 ## Kas yra Sargas
 Sargas ieško abejotinų teiginių naujausiuose DI atsakymuose. Jis nurodo ne daugiau kaip tris: teiginius be pagrindo, neužtikrintai skambančius teiginius ir dalykus, dėl kurių DI nesutaria.
 Tai nėra papildomas DI ir jis neužima vietos. Tai antras darbas vienam iš prie tavo stalo esančių DI. Programėlė jį skiria pirmam DI, kuris nėra Pagrindinis DI, todėl tikrina ne pagrindinis, o kitas.
@@ -184,7 +194,7 @@ Sargas gali nepastebėti klaidos arba suabejoti teisingu dalyku, todėl jei lauk
 ## Laikini pokalbiai
 Paliesk Laikinas pokalbis, jei ko nors nenori pasilikti. Jis neišsaugomas ir dingsta, kai uždarai programėlę.
 ## Rask, pervadink ir ištrink pokalbius
-Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, rašyk į lauką Ieškoti pokalbiuose. Paliesk tris taškus šalia pokalbio, kad jį pervadintum, perkeltum į projektą, išsaugotum arba ištrintum. Ištrynimo atšaukti negalima.
+Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, paliesk didinamąjį stiklą šalia Naujausi pokalbiai ir rašyk. Paliesk tris taškus šalia pokalbio, kad jį pervadintum, perkeltum į projektą, išsaugotum arba ištrintum. Ištrynimo atšaukti negalima.
 ## Išsaugok pokalbį kaip „Word“ arba PDF
 Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti kaip PDF.
 Kopijuoti visą pokalbį: pasirink tik tekstą ir šaltinius, tik paveikslėlius arba viską. Viskas išsaugoma kaip vienas ZIP failas tavo atsisiuntimuose, su paveikslėliais, failais ir baigtais darbais. Programėlė pirma parodo, kiek vietos jis užima. Privatūs pokalbiai neįtraukiami.
@@ -329,7 +339,7 @@ Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. 
 1. Paliesk Kalbėtis po žinutės lauku.
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
-Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. Tavo žodžių klausosi tavo telefono kalbos paslauga. „Android“ įrenginyje, jei turi GPT-OSS, Mistral arba ChatGPT raktą, CollabRater klausosi pats, o ta įmonė paverčia garsą tekstu. Garso niekada nesaugome.
+Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
 Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:
@@ -359,7 +369,7 @@ Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projekt
 
 # Planai ir ribos
 ## Ką suteikia nemokamas planas
-Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja. Matai ir reklamą.
+Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja. Gali matyti ir reklamų.
 ## Kai baigiasi žinutės arba laikas
 Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir kai lieka valanda ar mažiau. Kai vienas iš jų baigiasi, langelis pasako, kuris. Žinutės prasideda iš naujo kitą dieną, laikas pirmadienį. Tos 20 žinučių skaičiuojamos tik ribotiems nemokamiems DI. Mokamame plane nėra nė vienos iš šių ribų.
 ## Kaip skaičiuojamas aktyvus laikas
@@ -417,7 +427,7 @@ Patikrink, ar tavo el. paštas parašytas teisingai, tada pažiūrėk į šlamš
 ## Mano raktas nepriimamas
 Iš naujo nukopijuok visą raktą, be tarpų. Patikrink, ar tavo paskyroje toje įmonėje yra pinigų. Jei vis tiek nepavyksta, įmonės raktų puslapyje sukurk naują raktą.
 ## Mikrofonas neveikia
-Patikrink, ar tavo įrenginys leidžia rašyti balsu. Telefone veikia ir klaviatūros mikrofonas.
+Įrenginio nustatymuose patikrink, ar CollabRater gali naudoti mikrofoną. „Android“ įrenginyje reikia ir rakto (GPT-OSS, ChatGPT). Telefone veikia ir klaviatūros mikrofonas.
 ## Nėra garso
 Pagarsink medijos garsą. Jei įrenginyje nėra balsų, pridėk vieną jo teksto skaitymo balsu nustatymuose.
 ## Dingo mano pokalbiai

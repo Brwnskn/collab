@@ -47,7 +47,7 @@ Der er ingen adgangskode at huske. På travle dage kan nye brugere komme til at 
 ## Log ind på en anden enhed
 Installer CollabRater dér, vælg Jeg har allerede en konto, og skriv den samme e-mail. Dit abonnement følger med dig. Det gør dine chats og dokumenter ikke, for de bliver på den enhed, hvor du lavede dem. Vil du flytte dem, så brug Sikkerhedskopiér på den gamle enhed og Gendan på den nye.
 ## Din første chat
-1. Vælg op til tre AI’er på listen, eller behold de tre, der allerede er valgt.
+1. Tryk på Vælg dine AI’er, så på en AI, og indlæs dens nøgle. Så sidder den ved dit bord.
 2. Skriv det, du vil, i beskedfeltet.
 3. Tryk på Send.
 Den ledende AI svarer for gruppen. En støttende AI siger til, når den har noget at tilføje eller er uenig.
@@ -56,6 +56,7 @@ Den ledende AI svarer for gruppen. En støttende AI siger til, når den har noge
 ## Hvad Det runde bord er
 Det runde bord er dig og op til tre AI’er i én samtale. Du er vært, så du har altid en plads, og du bestemmer, hvem der ellers sidder der.
 Åbn menuen til venstre for at se, hvem der er ved bordet. Tryk på Det runde bord for at åbne eller lukke listen. Tallet ved siden af viser, hvor mange af de tre AI-pladser der er optaget.
+På en computer eller en tablet, der holdes på tværs, er menuen til venstre, chatten i midten og dit færdige arbejde til højre.
 ## Små skærme
 På en lille telefon, eller når telefonen holdes på tværs, vises én skærm ad gangen. Når du åbner en, lukker den forrige.
 1. Tryk på personerne øverst for at åbne Det runde bord. Det viser hver AI, og hvad den laver.
@@ -68,7 +69,7 @@ De små ansigter øverst har de samme farver. De er tegnede, ikke rigtige mennes
 Vil du ændre en AI’s farve, så åbn menuen, tryk på AI’ens navn under Det runde bord, tryk på Farve, og vælg en af de 160. Vil du se hver chatbots farve, så åbn menuen, tryk på Mere og derefter på Chatbotfarver. Beskeder, den allerede har skrevet, beholder den farve, de havde.
 Når to AI’er ved bordet ligner hinanden, gør appen den ene lysere og den anden mørkere. Er der tre eller flere, beder den dig vælge en anden farve til en af dem. Når du forlader chatten, får hver AI sin egen farve igen.
 ## Tilføj eller fjern en AI
-Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har otte.
+Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. En AI uden nøgle skal først have sin nøgle. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har otte.
 ## De fire knapper under en AI’s navn
 Åbn menuen, og tryk på en AI’s navn under Det runde bord. Så kommer der fire knapper frem. Du ser dem også, når du åbner en AI’s boks.
 Instruktioner: fortæl AI’en, hvad dens opgave er i denne chat.
@@ -93,13 +94,19 @@ SEA-LION v4: sprog, almindelig brug. Eksempel: skrive på thai, indonesisk eller
 Det er generelle styrker, ikke løfter. Enhver AI kan tage fejl, så tjek det, der betyder noget.
 Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 ## AI’er med en gratis nøgle
-Hver AI skal bruge en nøgle, og nogle firmaer giver en gratis. I USA kan du få gratis nøgler til Gemini, GPT-OSS 20B og Mistral Small. I Europa, Storbritannien og Schweiz er det GPT-OSS 20B og Mistral Small. I Sydøstasien er der også SEA-LION.
+Hver AI skal bruge en nøgle, og nogle firmaer giver en gratis. I USA kan du få gratis nøgler til Gemini, GPT-OSS 20B og Mistral Small. I Europa, Storbritannien og Schweiz er det GPT-OSS 20B og Mistral Small. I Sydøstasien er der også SEA-LION. Listen under Vælg dine AI’er har ti til. Hver af dem er mærket Gratis.
 Gratis nøgler har grænser, som firmaet sætter. Når en er brugt op, så vent, eller brug en anden AI.
 Google og Mistral kan bruge det, du skriver med en gratis nøgle, til at forbedre deres AI’er. Send dem ikke noget privat.
 ## Betalte AI’er
-ChatGPT, Claude og Perplexity tager betaling for det, du bruger på din nøgle. Det gør Gemini også i Europa, Storbritannien og Schweiz. Du betaler det firma direkte. CollabRater lægger ikke noget oven i den regning.
+ChatGPT, Claude og Perplexity tager betaling for det, du bruger på din nøgle. Det gør Gemini også i Europa, Storbritannien og Schweiz. Du betaler det firma direkte. CollabRater lægger ikke noget oven i den regning. De fleste andre AI’er på listen koster også penge.
 ## Vælg dine AI’er
-Åbn menuen, tryk på Mere og derefter på AI’er. Eller tryk på Vælg dine AI’er under Det runde bord. Sæt kryds ved op til tre, i en hvilken som helst blanding af gratis og betalte. Vil du skifte en ud, så fjern først krydset ved den, og sæt derefter kryds ved en anden.
+Tryk på Vælg dine AI’er under Det runde bord. En liste glider ind fra siden. Sæt øverst kryds ved de AI’er, du vil have ved bordet.
+Under dem er alle de andre AI’er. Tryk på et område for kun at se AI’erne derfra. Slå Kun med en gratis nøgle til for kun at se de gratis.
+Tryk på en AI, hent dens nøgle, indsæt den, og tryk på Test og gem. Er bordet fuldt, så fjern først en anden AI.
+CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udgifter er mellem dig og det firma.
+## Tilføj en hvilken som helst AI
+Mangler der en AI? Hvis firmaet har en adresse til apps, der virker som OpenAI’s, kan du tilføje den her. Firmaets hjemmeside viser adressen og giver dig nøglen.
+Skriv AI’ens navn og adresse, og gå videre. Indsæt så din nøgle, og tryk på Test og gem.
 ## Vælg den ledende AI
 Den ledende AI svarer for gruppen, så du får ét klart svar i stedet for tre. Tryk på Gør til ledende ved siden af en AI for at skifte. Er du i tvivl om, hvilken du skal vælge? Under Foreslå en ledende AI til vælger du opgavetypen, og CollabRater finder en, der er god til det.
 ## Giv hver AI en opgave
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Gratis, med Google-login.
 ChatGPT: platform.openai.com/api-keys. Du betaler OpenAI.
 Claude: platform.claude.com/settings/keys. Du betaler Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Du betaler Perplexity.
+Alle andre AI’er: tryk på dem på listen under Vælg dine AI’er. Knappen dér åbner deres nøgleside.
 ## Brug kreditterne i dit Claude-abonnement
 Claude-abonnementerne Max, Ultra og Team indeholder kreditter, som du kan bruge her: 100 dollars om måneden i Max, 200 i Ultra og op til 500 delt i Team. Claude Free og Pro indeholder dem ikke. En ny abonnent venter 7 dage.
 1. Åbn claude.ai i en webbrowser, derefter Settings og så Billing. På et Team-abonnement åbner en ejer Organization settings og derefter Billing.
@@ -150,6 +158,7 @@ CollabRater holder ikke regnskab med, hvad AI-firmaerne opkræver, fordi deres p
 # Chat
 ## Send en besked
 Skriv i beskedfeltet, og tryk på Send. På en computer sender Enter, og Shift+Enter begynder en ny linje. Mens AI’erne arbejder, bliver Send til Stop.
+Tryk på en af dine egne beskeder for at se Kopiér og Ret og spørg igen.
 ## Spørg kun én AI
 Dine beskeder går til alle AI’er ved bordet. Vil du kun spørge én, så tryk på dens boks over samtalen. Så er det kun den AI, der svarer. Tryk på boksen igen for at vende tilbage til alle. Det her er ikke privat: de andre AI’er kan stadig læse, hvad du skriver dér. Vil du tale alene med én AI, så brug Privat.
 ## Tilføj en fil
@@ -160,15 +169,16 @@ Tryk på plusknappen ved siden af beskedfeltet. Vælg Kamera, Billeder, Video el
 3. Skriv, hvad du vil vide om den, og tryk på Send.
 Kun Gemini på din egen nøgle kan se en video. Alle andre AI’er siger, at de ikke kan læse filen. Videoen går direkte fra din enhed til AI-firmaet, aldrig gennem os.
 ## Tal i stedet for at skrive
-Tryk på mikrofonen. Hvis den spørger, så vælg Skriv, hvad jeg siger. Tal så. Dine ord kommer ind i beskedfeltet, og intet bliver sendt, før du trykker på Send. Din enhed laver din stemme om til tekst og kan bruge Microsoft, Google eller enhedens producent til det. CollabRater optager dig aldrig. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden.
+Tryk på mikrofonen i beskedfeltet, og tal. Når du holder op, står dine ord i feltet. Intet bliver sendt, før du trykker på Send. Vil du slutte før, så tryk på mikrofonen igen.
+På Android lytter CollabRater selv med din egen nøgle (GPT-OSS, ChatGPT). Den virksomhed laver lyden om til ord. Nøglen til GPT-OSS er gratis. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
 ## Hør svarene
-Tryk på Lyt under et svar eller på Hør hele chatten. Hver AI har sin egen stemme, når din enhed har nok stemmer. Du kan vælge stemmerne og læsehastigheden i Indstillinger. Tryk på Stop stemmerne for at stoppe.
+Tryk på Lyt under et svar. Vil du høre det hele, så tryk på knappen med skydere ved siden af Fælles plan og derefter på Hør hele chatten. Hver AI har sin egen stemme, når din enhed har nok stemmer. Du kan vælge stemmerne og læsehastigheden i Indstillinger. Tryk på Stop stemmerne for at stoppe.
 ## Søg på nettet
-Tryk på knappen med skydere ved siden af Fælles plan, og slå Websøgning til. Det virker for AI’er på din egen nøgle og kan koste ekstra. Kilderne står under svaret, og du kan trykke på hver af dem for at åbne den.
+Websøgning er slået til fra starten. Den virker med din nøgle til ChatGPT, Claude, Gemini, Perplexity, GPT-OSS eller Compound og kan koste ekstra. En gratis Gemini-nøgle kan ikke søge. Slå den fra med knappen med skydere ved siden af Fælles plan. Kilderne står under svaret, og du kan trykke på hver af dem for at åbne den.
 ## Få ét samlet svar
-Når mere end én AI har svaret, så tryk på Saml til ét svar. Du får ét enkelt svar, der er lavet ud fra dem alle.
+Når mere end én AI har svaret, så tryk på knappen med skydere ved siden af Fælles plan og derefter på Saml til ét svar. Du får ét enkelt svar, der er lavet ud fra dem alle.
 ## Tjek påstandene
-Tryk på Tjek påstandene for at få svarene gennemgået for tvivlsomme oplysninger. Vagthunden gør det af sig selv, så længe den er slået til. Dens markeringer er advarsler, ikke beviser, og hvert tjek bruger ekstra beskeder. Tjek selv alt, der er vigtigt.
+Tryk på knappen med skydere ved siden af Fælles plan og derefter på Tjek påstandene. Svarene bliver gennemgået for tvivlsomme oplysninger. Vagthunden gør det af sig selv, så længe den er slået til. Dens markeringer er advarsler, ikke beviser, og hvert tjek bruger ekstra beskeder. Tjek selv alt, der er vigtigt.
 ## Hvad Vagthunden er
 Vagthunden leder efter tvivlsomme påstande i AI’ernes seneste svar. Den peger på op til tre: påstande uden belæg, påstande, der lyder usikre, og punkter, hvor AI’erne er uenige.
 Den er ikke en ekstra AI og tager ingen plads. Den er en ekstra opgave for en af AI’erne ved dit bord. Appen giver den til den første AI, der ikke er Ledende AI, så det er en anden end lederen, der tjekker.
@@ -184,7 +194,7 @@ Vagthunden kan overse en fejl eller tvivle på noget, der er rigtigt, så intet 
 ## Midlertidige chats
 Tryk på Midlertidig chat til noget, du ikke vil gemme. Den bliver ikke gemt, og den er væk, når du lukker appen.
 ## Find, omdøb og slet chats
-Dine chats står i menuen til venstre. Skriv i Søg i chats for at finde en. Tryk på de tre prikker ved siden af en chat for at omdøbe den, flytte den til et projekt, gemme den eller slette den. En sletning kan ikke fortrydes.
+Dine chats står i menuen til venstre. Vil du finde en, så tryk på luppen ved siden af Seneste chats, og skriv. Tryk på de tre prikker ved siden af en chat for at omdøbe den, flytte den til et projekt, gemme den eller slette den. En sletning kan ikke fortrydes.
 ## Gem en chat som Word eller PDF
 Tryk på de tre prikker ved siden af chatten og derefter på Gem som Word eller Gem som PDF.
 Kopiér hele chatten: vælg kun tekst og kilder, kun billederne eller alt. Alt bliver gemt som én ZIP-fil i dine downloads, med billeder, filer og færdigt arbejde. Appen viser først, hvor meget den fylder. Private samtaler er ikke med.
@@ -329,7 +339,7 @@ Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
 1. Tryk på Tal sammen under beskedfeltet.
 2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
-Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. Dine ord høres af din egen telefons stemmetjeneste. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden.
+Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android lytter CollabRater selv med din egen nøgle (GPT-OSS, ChatGPT). Den virksomhed laver lyden om til ord. Nøglen til GPT-OSS er gratis. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
 ## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
 Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.
 Sådan lader du dine AI’er læse et Google-dokument, et Google-regneark eller en fil på GitHub:
@@ -359,7 +369,7 @@ Vil du flytte en chat, så tryk på de tre prikker ved siden af den og derefter 
 
 # Abonnementer og grænser
 ## Hvad det gratis abonnement giver dig
-Du får 10 timers aktiv tid om ugen på dine egne nøgler. Tiden tæller også, mens et hold af botter arbejder for dig. Brug dem alle på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt op, stopper chatten til mandag. De beskeder og den tid, du har tilbage, vises i én boks på hver sin linje. Begge tæller ned, mens du bruger dem. Du ser også annoncer.
+Du får 10 timers aktiv tid om ugen på dine egne nøgler. Tiden tæller også, mens et hold af botter arbejder for dig. Brug dem alle på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt op, stopper chatten til mandag. De beskeder og den tid, du har tilbage, vises i én boks på hver sin linje. Begge tæller ned, mens du bruger dem. Du kan også se reklamer.
 ## Når beskeder eller tid slipper op
 Boksen under beskedfeltet advarer dig, når der er fem beskeder eller færre tilbage, og når der er en time eller mindre tilbage. Når en af delene er brugt op, siger boksen hvilken. Beskeder begynder igen dagen efter, og tiden begynder igen på mandag. De 20 beskeder tæller kun for de begrænsede gratis AI’er. Det betalte abonnement har ingen af de to grænser.
 ## Sådan tælles aktiv tid
@@ -417,7 +427,7 @@ Tjek, om din e-mail er stavet rigtigt, og se så i din spammappe. Vent et minut,
 ## Min nøgle bliver ikke godtaget
 Kopier hele nøglen igen uden mellemrum. Tjek, at din konto hos firmaet har penge på. Hvis det stadig ikke virker, så lav en ny nøgle på deres nøgleside.
 ## Mikrofonen virker ikke
-Tjek, at din enhed tillader at skrive med stemmen. På en telefon virker mikrofonen på tastaturet også.
+Tjek i enhedens indstillinger, at CollabRater må bruge mikrofonen. På Android skal du også have en nøgle (GPT-OSS, ChatGPT). På en telefon virker mikrofonen på tastaturet også.
 ## Der er ingen lyd
 Skru op for medielydstyrken. Hvis enheden ikke har nogen stemmer, så tilføj en i indstillingerne for tekst til tale.
 ## Mine chats er væk

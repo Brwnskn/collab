@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Gratis, con accesso tramite Google.",
 "ChatGPT: platform.openai.com/api-keys. Paghi OpenAI.",
 "Claude: platform.claude.com/settings/keys. Paghi Anthropic.",
-"Perplexity: www.perplexity.ai/account/api/keys. Paghi Perplexity."
+"Perplexity: www.perplexity.ai/account/api/keys. Paghi Perplexity.",
+"Tutte le altre IA: toccale nell’elenco sotto Scegli le tue IA. Il pulsante apre la pagina della loro chiave."
 ],
 "helpWhose": [
 "Chi è responsabile delle tue chiavi",

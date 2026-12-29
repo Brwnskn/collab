@@ -47,7 +47,7 @@ Nav nevienas paroles, kas jāatceras. Noslogotās dienās jauniem lietotājiem, 
 ## Piesakies citā ierīcē
 Instalē tur CollabRater, izvēlies Man jau ir konts un ievadi to pašu e-pastu. Tavs plāns nāk līdzi. Tavi čati un dokumenti nenāk, jo tie paliek ierīcē, kurā tapuši. Lai tos pārvietotu, vecajā ierīcē izmanto Dublēt un jaunajā Atjaunot.
 ## Tavs pirmais čats
-1. Izvēlies no saraksta līdz trim MI vai paturi trīs jau izvēlētos.
+1. Pieskaries Izvēlies savus MI, tad kādam MI, un ielādē tā atslēgu. Pēc tam tas sēž pie tava galda.
 2. Ziņas laukā ieraksti, ko vēlies.
 3. Pieskaries Sūtīt.
 Galvenais MI atbild grupas vārdā. Atbalsta MI iesaistās, kad tam ir ko piebilst vai tas nepiekrīt.
@@ -56,6 +56,7 @@ Galvenais MI atbild grupas vārdā. Atbalsta MI iesaistās, kad tam ir ko piebil
 ## Kas ir Apaļais galds
 Apaļais galds ir tu un līdz trim MI vienā sarunā. Namatēvs esi tu, tāpēc tev vienmēr ir vieta un tu izlem, kas vēl sēž pie galda.
 Atver izvēlni kreisajā pusē, lai redzētu, kas ir pie galda. Pieskaries Apaļais galds, lai atvērtu vai aizvērtu sarakstu. Skaitlis tam blakus rāda, cik no trim MI vietām ir aizņemtas.
+Datorā vai horizontāli turētā planšetē izvēlne ir pa kreisi, čats vidū un tavs pabeigtais darbs pa labi.
 ## Mazi ekrāni
 Mazā tālrunī vai tālrunī, kas pagriezts sāniski, vienlaikus redzams viens skats. Atverot vienu, iepriekšējais aizveras.
 1. Pieskaries cilvēciņiem augšpusē, lai atvērtu Apaļo galdu. Tas parāda katru MI un to, ko tas dara.
@@ -68,7 +69,7 @@ Mazajām sejām augšpusē ir tās pašas krāsas. Tās ir zīmētas, nevis īst
 Lai mainītu MI krāsu, atver izvēlni, pieskaries MI vārdam zem Apaļā galda, pieskaries Krāsa un izvēlies vienu no 160. Lai redzētu visu tērzēšanas robotu krāsas, atver izvēlni, pieskaries Vairāk un tad Tērzēšanas robotu krāsas. Ziņas, ko tas jau uzrakstījis, saglabā iepriekšējo krāsu.
 Ja divi MI pie galda ir līdzīgi, lietotne vienu padara gaišāku un otru tumšāku. Ja to ir trīs vai vairāk, tā lūdz vienam izvēlēties citu krāsu. Kad izej no sarunas, katrs MI atgūst savu krāsu.
 ## Pievieno vai noņem MI
-Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā astoņas.
+Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā astoņas.
 ## Četras pogas zem MI vārda
 Atver izvēlni un zem Apaļā galda pieskaries kāda MI vārdam. Atveras četras pogas. Tās redzi arī, atverot MI lodziņu.
 Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
@@ -93,13 +94,19 @@ SEA-LION v4: valodām, vispārējai lietošanai. Piemērs: rakstīt taju, indon�
 Tās ir vispārīgas stiprās puses, nevis solījumi. Jebkurš MI var kļūdīties, tāpēc pārbaudi svarīgo.
 Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.
 ## MI ar bezmaksas atslēgu
-Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. Amerikas Savienotajās Valstīs vari saņemt bezmaksas atslēgas Gemini, GPT-OSS 20B un Mistral Small. Eiropā, Apvienotajā Karalistē un Šveicē tie ir GPT-OSS 20B un Mistral Small. Dienvidaustrumāzijā ir arī SEA-LION.
+Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. Amerikas Savienotajās Valstīs vari saņemt bezmaksas atslēgas Gemini, GPT-OSS 20B un Mistral Small. Eiropā, Apvienotajā Karalistē un Šveicē tie ir GPT-OSS 20B un Mistral Small. Dienvidaustrumāzijā ir arī SEA-LION. Sarakstā Izvēlies savus MI ir vēl desmit. Katram ir atzīme Bezmaksas.
 Bezmaksas atslēgām ir ierobežojumi, ko nosaka uzņēmums. Kad viena ir izsmelta, pagaidi vai izmanto citu MI.
 Google un Mistral var izmantot ar bezmaksas atslēgu rakstīto savu MI uzlabošanai. Nesūti tiem neko privātu.
 ## Maksas MI
-ChatGPT, Claude un Perplexity prasa maksu par to, ko izmanto ar savu atslēgu. Eiropā, Apvienotajā Karalistē un Šveicē to dara arī Gemini. Tu maksā tieši šim uzņēmumam. CollabRater šim rēķinam neko nepievieno.
+ChatGPT, Claude un Perplexity prasa maksu par to, ko izmanto ar savu atslēgu. Eiropā, Apvienotajā Karalistē un Šveicē to dara arī Gemini. Tu maksā tieši šim uzņēmumam. CollabRater šim rēķinam neko nepievieno. Arī lielākā daļa citu MI sarakstā maksā naudu.
 ## Izvēlies savus MI
-Atver izvēlni, pieskaries Vairāk un tad MI. Vai arī zem Apaļā galda pieskaries Izvēlies savus MI. Atzīmē līdz trim jebkurā bezmaksas un maksas salikumā. Lai kādu nomainītu, vispirms noņem tā atzīmi un tad atzīmē citu.
+Zem Apaļā galda pieskaries Izvēlies savus MI. No sāna iebīdās saraksts. Augšpusē atzīmē MI, kurus gribi pie galda.
+Zem tiem ir visi pārējie MI. Pieskaries reģionam, lai redzētu tikai MI no turienes. Ieslēdz Tikai ar bezmaksas atslēgu, lai redzētu tikai bezmaksas MI.
+Pieskaries MI, iegūsti tā atslēgu, ielīmē to un pieskaries Izmēģināt un saglabāt. Ja galds ir pilns, vispirms noņem citu MI.
+CollabRater nav MI uzņēmums un nemaksā par MI pakalpojumiem. Iespējamie maksājumi ir starp tevi un to uzņēmumu.
+## Pievienot jebkuru MI
+Vai kāda MI trūkst? Ja tā uzņēmumam ir adrese lietotnēm, kas darbojas tāpat kā OpenAI adrese, vari to pievienot šeit. Adresi un atslēgu atradīsi uzņēmuma vietnē.
+Ieraksti MI nosaukumu un adresi un turpini. Tad ielīmē savu atslēgu un pieskaries Izmēģināt un saglabāt.
 ## Izvēlies galveno MI
 Galvenais MI atbild grupas vārdā, tāpēc trīs atbilžu vietā saņem vienu skaidru. Pieskaries Iecelt par galveno blakus jebkuram MI, lai to mainītu. Nezini, kuru izvēlēties? Sadaļā Ieteikt galveno MI šim izvēlies uzdevuma veidu, un CollabRater izvēlas tādu, kas tajā ir labs.
 ## Dod katram MI uzdevumu
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Bez maksas, piesakoties ar Google.
 ChatGPT: platform.openai.com/api-keys. Tu maksā uzņēmumam OpenAI.
 Claude: platform.claude.com/settings/keys. Tu maksā uzņēmumam Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Tu maksā uzņēmumam Perplexity.
+Visi pārējie MI: pieskaries tiem sarakstā Izvēlies savus MI. Poga tur atver to atslēgas lapu.
 ## Izmanto sava Claude plāna kredītu
 Claude Max, Ultra un Team plāni ietver kredītu, ko vari izmantot šeit: 100 dolārus mēnesī Max plānā, 200 Ultra plānā un līdz 500 kopā Team plānā. Claude Free un Pro to neietver. Jauns abonents gaida 7 dienas.
 1. Tīmekļa pārlūkā atver claude.ai, tad Settings un Billing. Team plānā īpašnieks atver Organization settings un tad Billing.
@@ -150,6 +158,7 @@ CollabRater neseko tam, cik no tevis iekasē MI uzņēmumi, jo to cenas var main
 # Čatošana
 ## Nosūti ziņu
 Raksti ziņas laukā un pieskaries Sūtīt. Datorā Enter nosūta, bet Shift+Enter sāk jaunu rindu. Kamēr MI strādā, pogas Sūtīt vietā ir Apturēt.
+Pieskaries savai ziņai, lai redzētu Kopēt un Mainīt un jautāt vēlreiz.
 ## Jautā tikai vienam MI
 Tavas ziņas nonāk pie katra MI pie galda. Lai jautātu tikai vienam, pieskaries tā lodziņam virs sarunas. Tad atbild tikai šis MI. Pieskaries lodziņam vēlreiz, lai atkal uzrunātu visus. Tas nav privāti: citi MI joprojām var izlasīt, ko tur raksti. Lai runātu tikai ar vienu MI, izmanto Privāti.
 ## Pievieno failu
@@ -160,15 +169,16 @@ Pieskaries pluszīmes pogai blakus ziņas laukam. Izvēlies Kamera, Fotoattēli,
 3. Ieraksti, ko vēlies par to uzzināt, un pieskaries Sūtīt.
 Video var skatīties tikai Gemini ar tavu paša atslēgu. Jebkurš cits MI tev pasaka, ka nevar nolasīt failu. Video iet tieši no tavas ierīces uz MI uzņēmumu, nekad caur mums.
 ## Runā, nevis raksti
-Pieskaries mikrofonam. Ja tas jautā, izvēlies Pierakstīt, ko saku. Tad runā. Tavi vārdi nonāk ziņas laukā, un nekas netiek nosūtīts, līdz pieskaries Sūtīt. Tava ierīce pārvērš balsi tekstā un tam var izmantot Microsoft, Google vai ierīces ražotāju. CollabRater tevi nekad neieraksta. Android ierīcē, ja tev ir GPT-OSS, Mistral vai ChatGPT atslēga, CollabRater klausās pats, un tas uzņēmums pārvērš skaņu tekstā. Mēs skaņu nekad neglabājam.
+Pieskaries mikrofonam ziņas laukā un runā. Kad beigsi, tavi vārdi būs laukā. Nekas netiek nosūtīts, kamēr nepieskaries Sūtīt. Lai beigtu agrāk, vēlreiz pieskaries mikrofonam.
+Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Klausies atbildes
-Zem atbildes pieskaries Klausīties vai arī Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
+Pieskaries Klausīties zem atbildes. Lai dzirdētu visu, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
 ## Meklē tīmeklī
-Pieskaries slīdņu pogai blakus Kopīgajam plānam un ieslēdz Meklēšana tīmeklī. Tā darbojas MI ar tavu paša atslēgu un var maksāt papildus. Avoti ir uzskaitīti zem atbildes, un katru vari atvērt ar pieskārienu.
+Meklēšana tīmeklī ir ieslēgta no paša sākuma. Tā darbojas ar tavu ChatGPT, Claude, Gemini, Perplexity, GPT-OSS vai Compound atslēgu un var maksāt papildus. Ar bezmaksas Gemini atslēgu meklēt nevar. To izslēdz ar slīdņu pogu blakus Kopīgais plāns. Avoti ir uzskaitīti zem atbildes, un katru vari atvērt ar pieskārienu.
 ## Saņem vienu apvienotu atbildi
-Kad atbildējis vairāk nekā viens MI, pieskaries Apvienot vienā atbildē. Saņem vienu atbildi, kas veidota no visām.
+Kad ir atbildējis vairāk nekā viens MI, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Apvienot vienā atbildē. Saņem vienu atbildi, kas veidota no visām.
 ## Pārbaudi apgalvojumus
-Pieskaries Pārbaudīt apgalvojumus, lai atbildēs meklētu apšaubāmus faktus. Sargs to dara pats, kamēr ir ieslēgts. Tā atzīmes ir brīdinājumi, nevis pierādījumi, un katra pārbaude izmanto papildu ziņas. Visu svarīgo pārbaudi arī tu.
+Pieskaries slīdņu pogai blakus Kopīgais plāns, tad Pārbaudīt apgalvojumus. Atbildēs tiks meklēti apšaubāmi fakti. Sargs to dara pats, kamēr ir ieslēgts. Tā atzīmes ir brīdinājumi, nevis pierādījumi, un katra pārbaude izmanto papildu ziņas. Visu svarīgo pārbaudi arī tu.
 ## Kas ir Sargs
 Sargs meklē apšaubāmus apgalvojumus MI jaunākajās atbildēs. Tas norāda ne vairāk kā trīs: apgalvojumus bez pamatojuma, apgalvojumus, kas izklausās nedroši, un vietas, kur MI nav vienisprātis.
 Tas nav papildu MI un neaizņem vietu. Tas ir otrs darbs vienam no MI pie tava galda. Lietotne to uztic pirmajam MI, kas nav Galvenais MI, tāpēc pārbauda nevis galvenais, bet cits.
@@ -184,7 +194,7 @@ Sargs var nepamanīt kļūdu vai apšaubīt kaut ko pareizu, tāpēc, ja lodziņ
 ## Pagaidu čati
 Pieskaries Pagaidu čats, ja kaut ko nevēlies paturēt. Tas netiek saglabāts un pazūd, kad aizver lietotni.
 ## Atrodi, pārdēvē un dzēs čatus
-Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, raksti laukā Meklēt čatos. Pieskaries trim punktiem blakus čatam, lai to pārdēvētu, pārvietotu uz projektu, saglabātu vai dzēstu. Dzēšanu nevar atsaukt.
+Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, pieskaries lupai blakus Nesenās sarunas un raksti. Pieskaries trim punktiem blakus čatam, lai to pārdēvētu, pārvietotu uz projektu, saglabātu vai dzēstu. Dzēšanu nevar atsaukt.
 ## Saglabā čatu kā Word vai PDF
 Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt kā PDF.
 Kopēt visu čatu: izvēlies tikai tekstu un avotus, tikai attēlus vai visu. Viss tiek saglabāts kā viens ZIP fails tavās lejupielādēs, kopā ar attēliem, failiem un pabeigtajiem darbiem. Lietotne vispirms parāda, cik daudz vietas tas aizņem. Privātās sarunas nav iekļautas.
@@ -329,7 +339,7 @@ Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarboj
 1. Pieskaries Runāt zem ziņas lauka.
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
-Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Tavus vārdus klausās tava tālruņa runas pakalpojums. Android ierīcē, ja tev ir GPT-OSS, Mistral vai ChatGPT atslēga, CollabRater klausās pats, un tas uzņēmums pārvērš skaņu tekstā. Mēs skaņu nekad neglabājam.
+Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
 Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:
@@ -359,7 +369,7 @@ Lai pārvietotu čatu, pieskaries trim punktiem tam blakus un tad Pārvietot uz 
 
 # Plāni un ierobežojumi
 ## Ko dod bezmaksas plāns
-Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto. Tu redzi arī reklāmas.
+Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto. Vari redzēt arī reklāmas.
 ## Kad beidzas ziņas vai laiks
 Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un kad atlikusi stunda vai mazāk. Kad viens no tiem beidzas, lodziņš pasaka, kurš. Ziņas sākas no jauna nākamajā dienā, laiks pirmdien. Šīs 20 ziņas skaitās tikai ierobežotajiem bezmaksas MI. Maksas plānā nav neviena no šiem ierobežojumiem.
 ## Kā skaita aktīvo laiku
@@ -417,7 +427,7 @@ Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu m
 ## Mana atslēga netiek pieņemta
 Nokopē visu atslēgu vēlreiz, bez atstarpēm. Pārbaudi, vai tavā kontā šajā uzņēmumā ir nauda. Ja tas joprojām neizdodas, uzņēmuma atslēgu lapā izveido jaunu atslēgu.
 ## Mikrofons nedarbojas
-Pārbaudi, vai tava ierīce atļauj rakstīšanu ar balsi. Tālrunī darbojas arī tastatūras mikrofons.
+Ierīces iestatījumos pārbaudi, vai CollabRater drīkst izmantot mikrofonu. Android ierīcē vajag arī atslēgu (GPT-OSS, ChatGPT). Tālrunī darbojas arī tastatūras mikrofons.
 ## Nav skaņas
 Palielini multivides skaļumu. Ja ierīcē nav balsu, pievieno kādu tās teksta pārvēršanas runā iestatījumos.
 ## Mani čati ir pazuduši

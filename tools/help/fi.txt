@@ -47,7 +47,7 @@ Muistettavaa salasanaa ei ole. Vilkkaina päivinä uudet käyttäjät voivat jou
 ## Kirjaudu toisella laitteella
 Asenna CollabRater sinne, valitse Minulla on jo tili ja kirjoita sama sähköpostiosoite. Tilauksesi tulee mukana. Keskustelusi ja asiakirjasi eivät tule, koska ne pysyvät laitteella, jolla ne on tehty. Siirrä ne valitsemalla vanhalla laitteella Varmuuskopioi ja uudella Palauta.
 ## Ensimmäinen keskustelusi
-1. Valitse luettelosta enintään kolme tekoälyä tai pidä ne kolme, jotka on jo valittu.
+1. Napauta Valitse tekoälysi, sitten tekoälyä, ja lataa sen avain. Sen jälkeen se istuu pöydässäsi.
 2. Kirjoita viestikenttään, mitä haluat.
 3. Napauta Lähetä.
 Johtava tekoäly vastaa ryhmän puolesta. Tukeva tekoäly puuttuu asiaan, kun sillä on lisättävää tai se on eri mieltä.
@@ -56,6 +56,7 @@ Johtava tekoäly vastaa ryhmän puolesta. Tukeva tekoäly puuttuu asiaan, kun si
 ## Mikä Pyöreä pöytä on
 Pyöreä pöytä tarkoittaa sinua ja enintään kolmea tekoälyä samassa keskustelussa. Sinä olet isäntä, joten sinulla on aina paikka ja sinä päätät, kuka muu pöydässä istuu.
 Avaa vasemmalla oleva valikko, niin näet, ketkä ovat pöydässä. Avaa tai sulje luettelo napauttamalla Pyöreä pöytä. Sen vieressä oleva luku kertoo, montako kolmesta tekoälypaikasta on varattu.
+Tietokoneella tai vaakasuorassa pidetyllä tabletilla valikko on vasemmalla, keskustelu keskellä ja valmis työsi oikealla.
 ## Pienet näytöt
 Pienellä puhelimella tai puhelin sivuttain näkyy yksi näkymä kerrallaan. Kun avaat yhden, edellinen sulkeutuu.
 1. Avaa Pyöreä pöytä napauttamalla ylhäällä olevia hahmoja. Se näyttää jokaisen tekoälyn ja mitä se on tekemässä.
@@ -68,7 +69,7 @@ Ylhäällä olevilla pienillä kasvoilla on samat värit. Ne on piirretty, eivä
 Vaihda tekoälyn väri avaamalla valikko, napauttamalla tekoälyn nimeä Pyöreän pöydän alla, napauttamalla Väri ja valitsemalla yksi 160 väristä. Näet jokaisen chatbotin värin avaamalla valikon ja napauttamalla Lisää ja sitten Chatbottien värit. Tekoälyn jo kirjoittamat viestit säilyttävät entisen värinsä.
 Kun kaksi pöydän tekoälyä näyttää samalta, sovellus tekee toisesta vaaleamman ja toisesta tummemman. Jos niitä on kolme tai enemmän, se pyytää sinua valitsemaan yhdelle toisen värin. Kun poistut keskustelusta, jokainen tekoäly saa oman värinsä takaisin.
 ## Lisää tai poista tekoäly
-Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa kahdeksan.
+Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa kahdeksan.
 ## Neljä painiketta tekoälyn nimen alla
 Avaa valikko ja napauta tekoälyn nimeä Pyöreän pöydän alla. Esiin tulee neljä painiketta. Näet ne myös, kun avaat tekoälyn ruudun.
 Ohjeet: kerro tekoälylle, mikä sen tehtävä on tässä keskustelussa.
@@ -93,13 +94,19 @@ SEA-LION v4: kielet, yleiskäyttö. Esimerkki: kirjoittaminen thaiksi, indonesia
 Nämä ovat yleisiä vahvuuksia, eivät lupauksia. Mikä tahansa tekoäly voi erehtyä, joten tarkista tärkeät asiat.
 Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
 ## Tekoälyt, joihin saa ilmaisen avaimen
-Jokainen tekoäly tarvitsee avaimen, ja jotkin yritykset antavat sen ilmaiseksi. Yhdysvalloissa saat ilmaisen avaimen tekoälyihin Gemini, GPT-OSS 20B ja Mistral Small. Euroopassa, Isossa-Britanniassa ja Sveitsissä ne ovat GPT-OSS 20B ja Mistral Small. Kaakkois-Aasiassa on tarjolla myös SEA-LION.
+Jokainen tekoäly tarvitsee avaimen, ja jotkin yritykset antavat sen ilmaiseksi. Yhdysvalloissa saat ilmaisen avaimen tekoälyihin Gemini, GPT-OSS 20B ja Mistral Small. Euroopassa, Isossa-Britanniassa ja Sveitsissä ne ovat GPT-OSS 20B ja Mistral Small. Kaakkois-Aasiassa on tarjolla myös SEA-LION. Luettelossa Valitse tekoälysi on kymmenen lisää. Jokaisessa on merkintä Ilmainen.
 Ilmaisilla avaimilla on yrityksen asettamat rajat. Kun raja tulee täyteen, odota tai käytä toista tekoälyä.
 Google ja Mistral voivat käyttää ilmaisella avaimella kirjoittamaasi tekoälyjensä parantamiseen. Älä lähetä niille mitään yksityistä.
 ## Maksulliset tekoälyt
-ChatGPT, Claude ja Perplexity veloittavat sinulta sen, mitä käytät avaimellasi. Euroopassa, Isossa-Britanniassa ja Sveitsissä myös Gemini tekee niin. Maksat suoraan kyseiselle yritykselle. CollabRater ei lisää laskuun mitään.
+ChatGPT, Claude ja Perplexity veloittavat sinulta sen, mitä käytät avaimellasi. Euroopassa, Isossa-Britanniassa ja Sveitsissä myös Gemini tekee niin. Maksat suoraan kyseiselle yritykselle. CollabRater ei lisää laskuun mitään. Myös useimmat muut luettelon tekoälyt maksavat.
 ## Valitse tekoälysi
-Avaa valikko ja napauta Lisää ja sitten Tekoälyt. Tai napauta Pyöreän pöydän alla Valitse tekoälysi. Rastita enintään kolme missä tahansa ilmaisten ja maksullisten yhdistelmässä. Kun haluat vaihtaa yhden, poista ensin sen rasti ja rastita sitten toinen.
+Napauta Pyöreän pöydän alla Valitse tekoälysi. Luettelo liukuu esiin sivusta. Rastita ylhäältä tekoälyt, jotka haluat pöytään.
+Niiden alla ovat kaikki muut tekoälyt. Napauta aluetta, niin näet vain sieltä tulevat tekoälyt. Ota Vain ilmaisella avaimella käyttöön, niin näet vain ilmaiset.
+Napauta tekoälyä, hanki sen avain, liitä se ja napauta Testaa ja tallenna. Jos pöytä on täynnä, poista ensin toinen tekoäly.
+CollabRater ei ole tekoäly-yritys eikä maksa tekoälypalveluista. Mahdolliset maksut ovat sinun ja sen yrityksen välisiä.
+## Lisää mikä tahansa tekoäly
+Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
+Kirjoita tekoälyn nimi ja osoite ja jatka. Liitä sitten avaimesi ja napauta Testaa ja tallenna.
 ## Valitse johtava tekoäly
 Johtava tekoäly vastaa ryhmän puolesta, joten saat yhden selkeän vastauksen kolmen sijaan. Vaihda johtavaa napauttamalla Tee johtavaksi minkä tahansa tekoälyn vieressä. Etkö tiedä, minkä valitsisit? Valitse tehtävän laji kohdassa Ehdota johtavaa tekoälyä tehtävään, niin CollabRater valitsee sellaisen, joka on siinä hyvä.
 ## Anna jokaiselle tekoälylle tehtävä
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Ilmainen, Google-kirjautumisella.
 ChatGPT: platform.openai.com/api-keys. Maksat OpenAI:lle.
 Claude: platform.claude.com/settings/keys. Maksat Anthropicille.
 Perplexity: www.perplexity.ai/account/api/keys. Maksat Perplexitylle.
+Kaikki muut tekoälyt: napauta niitä luettelossa Valitse tekoälysi. Siellä oleva painike avaa avainsivun.
 ## Käytä Claude-tilauksesi saldoa
 Claude Max-, Ultra- ja Team-tilauksiin kuuluu saldoa, jota voit käyttää täällä: Maxissa 100 dollaria kuukaudessa, Ultrassa 200 ja Teamissa enintään 500 yhteistä. Claude Free ja Pro eivät sisällä sitä. Uusi tilaaja odottaa 7 päivää.
 1. Avaa verkkoselaimessa claude.ai, sitten Settings ja Billing. Team-tilauksessa omistaja avaa kohdan Organization settings ja sitten Billing.
@@ -150,6 +158,7 @@ CollabRater ei seuraa, mitä tekoäly-yritykset veloittavat sinulta, koska niide
 # Keskusteleminen
 ## Lähetä viesti
 Kirjoita viestikenttään ja napauta Lähetä. Tietokoneella Enter lähettää ja Shift+Enter aloittaa uuden rivin. Kun tekoälyt työskentelevät, Lähetä-painikkeen tilalla on Pysäytä.
+Napauta omaa viestiäsi, niin näet Kopioi ja Muuta ja kysy uudelleen.
 ## Kysy vain yhdeltä tekoälyltä
 Viestisi menevät jokaiselle pöydän tekoälylle. Jos haluat kysyä vain yhdeltä, napauta sen ruutua keskustelun yläpuolella. Silloin vain se vastaa. Napauta ruutua uudelleen, niin puhut taas kaikille. Tämä ei ole yksityistä: muut tekoälyt voivat edelleen lukea, mitä siihen kirjoitat. Jos haluat jutella vain yhden tekoälyn kanssa, käytä painiketta Yksityinen.
 ## Lisää tiedosto
@@ -160,15 +169,16 @@ Napauta viestikentän vieressä olevaa pluspainiketta. Valitse Kamera, Kuvat, Vi
 3. Kirjoita, mitä haluat tietää siitä, ja napauta Lähetä.
 Vain Gemini omalla avaimellasi voi katsoa videon. Muut tekoälyt kertovat, etteivät ne pysty lukemaan tiedostoa. Video menee suoraan laitteeltasi tekoäly-yritykselle, ei koskaan meidän kauttamme.
 ## Puhu kirjoittamisen sijaan
-Napauta mikrofonia. Jos se kysyy, valitse Kirjoita puheeni. Puhu sitten. Sanasi tulevat viestikenttään, eikä mitään lähetetä ennen kuin napautat Lähetä. Laitteesi muuttaa puheen tekstiksi ja voi käyttää siihen Microsoftia, Googlea tai laitteen valmistajaa. CollabRater ei koskaan tallenna puhettasi. Jos sinulla on Androidissa GPT-OSS-, Mistral- tai ChatGPT-avain, CollabRater kuuntelee itse, ja kyseinen yritys muuttaa äänen tekstiksi. Emme koskaan säilytä ääntä.
+Napauta viestikentän mikrofonia ja puhu. Kun lopetat, sanasi ovat kentässä. Mitään ei lähetetä, ennen kuin napautat Lähetä. Jos haluat lopettaa aiemmin, napauta mikrofonia uudelleen.
+Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Kuuntele vastaukset
-Napauta vastauksen alla Kuuntele tai napauta Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
+Napauta Kuuntele vastauksen alla. Jos haluat kuulla kaiken, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
 ## Hae verkosta
-Napauta säätöpainiketta Yhteisen suunnitelman vieressä ja ota Verkkohaku käyttöön. Se toimii tekoälyillä, joita käytät omalla avaimellasi, ja se voi maksaa lisää. Lähteet on lueteltu vastauksen alla, ja voit avata niistä jokaisen napauttamalla.
+Verkkohaku on alusta asti päällä. Se toimii avaimellasi, kun käytössä on ChatGPT, Claude, Gemini, Perplexity, GPT-OSS tai Compound, ja se voi maksaa lisää. Ilmainen Gemini-avain ei voi hakea. Poista haku käytöstä säätöpainikkeella kohdan Yhteinen suunnitelma vieressä. Lähteet on lueteltu vastauksen alla, ja voit avata niistä jokaisen napauttamalla.
 ## Saat yhden yhdistetyn vastauksen
-Kun useampi kuin yksi tekoäly on vastannut, napauta Yhdistä yhdeksi vastaukseksi. Saat yhden vastauksen, joka on koottu niistä kaikista.
+Kun useampi kuin yksi tekoäly on vastannut, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Yhdistä yhdeksi vastaukseksi. Saat yhden vastauksen, joka on koottu niistä kaikista.
 ## Tarkista väitteet
-Napauta Tarkista väitteet, niin vastauksista etsitään epäilyttäviä tietoja. Vahtikoira tekee tämän itsestään, kun se on päällä. Sen merkinnät ovat varoituksia, eivät todisteita, ja jokainen tarkistus käyttää ylimääräisiä viestejä. Tarkista kaikki tärkeä itse.
+Napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Tarkista väitteet. Vastauksista etsitään epäilyttäviä tietoja. Vahtikoira tekee tämän itsestään, kun se on päällä. Sen merkinnät ovat varoituksia, eivät todisteita, ja jokainen tarkistus käyttää ylimääräisiä viestejä. Tarkista kaikki tärkeä itse.
 ## Mikä Vahtikoira on
 Vahtikoira etsii epäilyttäviä väitteitä tekoälyjen uusimmista vastauksista. Se nostaa esiin enintään kolme: väitteitä ilman perusteita, epävarmoilta kuulostavia väitteitä ja kohtia, joista tekoälyt ovat eri mieltä.
 Se ei ole ylimääräinen tekoäly eikä vie paikkaa. Se on toinen tehtävä yhdelle pöytäsi tekoälyistä. Sovellus antaa sen ensimmäiselle tekoälylle, joka ei ole Johtava tekoäly, joten tarkistajana on joku muu kuin johtaja.
@@ -184,7 +194,7 @@ Vahtikoiralta voi jäädä virhe huomaamatta tai se voi epäillä jotain oikeaa,
 ## Väliaikaiset keskustelut
 Napauta Väliaikainen keskustelu, kun et halua säilyttää jotakin. Sitä ei tallenneta, ja se katoaa, kun suljet sovelluksen.
 ## Etsi, nimeä uudelleen ja poista keskusteluja
-Keskustelusi ovat vasemmalla olevassa valikossa. Etsi keskustelu kirjoittamalla kohtaan Hae keskusteluista. Napauta keskustelun vieressä olevia kolmea pistettä, niin voit nimetä sen uudelleen, siirtää sen projektiin, tallentaa sen tai poistaa sen. Poistamista ei voi kumota.
+Keskustelusi ovat vasemmalla olevassa valikossa. Etsi keskustelu napauttamalla suurennuslasia kohdan Viimeisimmät keskustelut vieressä ja kirjoittamalla. Napauta keskustelun vieressä olevia kolmea pistettä, niin voit nimetä sen uudelleen, siirtää sen projektiin, tallentaa sen tai poistaa sen. Poistamista ei voi kumota.
 ## Tallenna keskustelu Word- tai PDF-tiedostona
 Napauta keskustelun vieressä olevia kolmea pistettä ja sitten Tallenna Word-tiedostona tai Tallenna PDF-tiedostona.
 Kopioi koko keskustelu: valitse vain teksti ja lähteet, vain kuvat tai kaikki. Kaikki tallennetaan yhtenä ZIP-tiedostona latauksiisi, mukana kuvat, tiedostot ja valmiit työt. Sovellus näyttää ensin, kuinka paljon tilaa se vie. Yksityiset keskustelut eivät ole mukana.
@@ -329,7 +339,7 @@ Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxiss
 1. Napauta Puhu viestikentän alla.
 2. Sano, mitä haluat. Kun lopetat puhumisen, se lähetetään.
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
-Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Puhelimesi puhepalvelu kuuntelee sanasi. Jos sinulla on Androidissa GPT-OSS-, Mistral- tai ChatGPT-avain, CollabRater kuuntelee itse, ja kyseinen yritys muuttaa äänen tekstiksi. Emme koskaan säilytä ääntä.
+Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.
 Näin annat tekoälyjesi lukea Google-asiakirjan, Google-laskentataulukon tai GitHub-tiedoston:
@@ -359,7 +369,7 @@ Siirrä keskustelu napauttamalla sen vieressä olevia kolmea pistettä ja sitten
 
 # Tilaukset ja rajat
 ## Mitä ilmainen tilaus sisältää
-Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana. Näet myös mainoksia.
+Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana. Voit nähdä myös mainoksia.
 ## Kun viestit tai aika loppuvat
 Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai vähemmän ja kun jäljellä on tunti tai vähemmän. Kun jompikumpi loppuu, ruutu kertoo kumpi. Viestit alkavat alusta seuraavana päivänä ja aika maanantaina. Nuo 20 viestiä lasketaan vain rajoitetuilla ilmaisilla tekoälyillä. Maksullisessa tilauksessa ei ole kumpaakaan rajaa.
 ## Miten aktiivinen aika lasketaan
@@ -417,7 +427,7 @@ Tarkista, että sähköpostiosoitteesi on kirjoitettu oikein, ja katso sitten ro
 ## Avaintani ei hyväksytä
 Kopioi koko avain uudelleen ilman välilyöntejä. Tarkista, että tililläsi kyseisessä yrityksessä on rahaa. Jos avain ei vieläkään toimi, luo uusi yrityksen avainsivulla.
 ## Mikrofoni ei toimi
-Tarkista, että laitteesi sallii puheella kirjoittamisen. Puhelimessa myös näppäimistön mikrofoni toimii.
+Tarkista laitteen asetuksista, että CollabRater saa käyttää mikrofonia. Androidissa tarvitset myös avaimen (GPT-OSS, ChatGPT). Puhelimessa myös näppäimistön mikrofoni toimii.
 ## Ääntä ei kuulu
 Lisää median äänenvoimakkuutta. Jos laitteessa ei ole ääniä, lisää sellainen laitteen puhesynteesin asetuksissa.
 ## Keskusteluni ovat kadonneet

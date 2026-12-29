@@ -47,7 +47,7 @@ Meelde pole vaja jätta ühtegi parooli. Kiiretel päevadel võivad uued kasutaj
 ## Logi sisse teises seadmes
 Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadress. Sinu pakett tuleb kaasa. Sinu vestlused ja dokumendid ei tule, sest need jäävad seadmesse, kus need loodi. Nende üleviimiseks kasuta vanas seadmes nuppu Varunda ja uues nuppu Taasta.
 ## Sinu esimene vestlus
-1. Vali loendist kuni kolm TI-d või jäta alles need kolm, mis on juba valitud.
+1. Puuduta Vali oma TI-d, siis üht TI-d, ja lae selle võti. Seejärel istub see sinu laua taga.
 2. Kirjuta sõnumiväljale, mida soovid.
 3. Puuduta Saada.
 Juhtiv TI vastab rühma eest. Toetav TI võtab sõna, kui tal on midagi lisada või kui ta ei nõustu.
@@ -56,6 +56,7 @@ Juhtiv TI vastab rühma eest. Toetav TI võtab sõna, kui tal on midagi lisada v
 ## Mis on Ümarlaud
 Ümarlaud oled sina ja kuni kolm TI-d ühes vestluses. Sina oled võõrustaja, nii et sul on alati koht ja sina otsustad, kes veel laua taga istub.
 Ava vasakul olev menüü, et näha, kes on laua taga. Puuduta Ümarlaud, et loendit avada või sulgeda. Selle kõrval olev arv näitab, mitu kolmest TI kohast on võetud.
+Arvutis või külili hoitavas tahvlis on menüü vasakul, vestlus keskel ja sinu valmis töö paremal.
 ## Väikesed ekraanid
 Väikeses telefonis või külili hoitud telefonis on korraga näha üks vaade. Kui avad ühe, sulgub eelmine.
 1. Puuduta üleval olevaid tegelasi, et avada Ümarlaud. See näitab iga TI-d ja seda, mida ta teeb.
@@ -68,7 +69,7 @@ Igal TI-l on oma värv. Tema kasti ja sõnumite taust on seda värvi ning alati 
 TI värvi muutmiseks ava menüü, puuduta TI nime Ümarlaua all, puuduta Värv ja vali üks 160-st. Kõigi vestlusrobotite värvide nägemiseks ava menüü, puuduta Veel ja seejärel Vestlusrobotite värvid. Sõnumid, mille ta on juba kirjutanud, säilitavad oma endise värvi.
 Kui kaks TI-d laua ääres on sarnased, teeb rakendus ühe heledamaks ja teise tumedamaks. Kui neid on kolm või rohkem, palub see sul ühele neist teise värvi valida. Kui vestlusest lahkud, saab iga TI oma värvi tagasi.
 ## Lisa või eemalda TI
-Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises kaheksa.
+Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Võtmeta TI vajab kõigepealt oma võtit. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises kaheksa.
 ## Neli nuppu TI nime all
 Ava menüü ja puuduta Ümarlaua all TI nime. Avaneb neli nuppu. Näed neid ka siis, kui avad TI kasti.
 Juhised: ütle TI-le, mis on tema ülesanne selles vestluses.
@@ -93,13 +94,19 @@ SEA-LION v4: keeled, üldine kasutus. Näide: kirjutamine tai, indoneesia või v
 Need on üldised tugevused, mitte lubadused. Iga TI võib eksida, nii et kontrolli, mis on oluline.
 Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.
 ## Tasuta võtmega TI-d
-Iga TI vajab võtit ja mõni ettevõte annab selle tasuta. Ameerika Ühendriikides saad tasuta võtmed TI-dele Gemini, GPT-OSS 20B ja Mistral Small. Euroopas, Ühendkuningriigis ja Šveitsis on need GPT-OSS 20B ja Mistral Small. Kagu-Aasias on olemas ka SEA-LION.
+Iga TI vajab võtit ja mõni ettevõte annab selle tasuta. Ameerika Ühendriikides saad tasuta võtmed TI-dele Gemini, GPT-OSS 20B ja Mistral Small. Euroopas, Ühendkuningriigis ja Šveitsis on need GPT-OSS 20B ja Mistral Small. Kagu-Aasias on olemas ka SEA-LION. Loendis Vali oma TI-d on veel kümme. Igaühe juures on märge Tasuta.
 Tasuta võtmetel on piirangud, mille määrab ettevõte. Kui üks saab otsa, oota või kasuta teist TI-d.
 Google ja Mistral võivad kasutada seda, mida tasuta võtmega kirjutad, oma TI-de täiustamiseks. Ära saada neile midagi privaatset.
 ## Tasulised TI-d
-ChatGPT, Claude ja Perplexity võtavad sinult raha selle eest, mida oma võtmega kasutad. Euroopas, Ühendkuningriigis ja Šveitsis teeb seda ka Gemini. Maksad otse sellele ettevõttele. CollabRater ei lisa sellele arvele midagi.
+ChatGPT, Claude ja Perplexity võtavad sinult raha selle eest, mida oma võtmega kasutad. Euroopas, Ühendkuningriigis ja Šveitsis teeb seda ka Gemini. Maksad otse sellele ettevõttele. CollabRater ei lisa sellele arvele midagi. Ka enamik teisi loendi TI-sid maksab raha.
 ## Vali oma TI-d
-Ava menüü, puuduta Veel ja seejärel TI-d. Või puuduta Ümarlaua all Vali oma TI-d. Märgi kuni kolm, tasuta ja tasulisi mis tahes kombinatsioonis. Ühe vahetamiseks eemalda kõigepealt tema märge ja märgi siis teine.
+Puuduta Ümarlaua all Vali oma TI-d. Küljelt libiseb sisse loend. Märgi ülaosas TI-d, keda soovid laua taha.
+Nende all on kõik teised TI-d. Puuduta piirkonda, et näha ainult sealseid TI-sid. Lülita sisse Ainult tasuta võtmega, et näha ainult tasuta TI-sid.
+Puuduta TI-d, hangi selle võti, kleebi see ja puuduta Proovi ja salvesta. Kui laud on täis, eemalda enne mõni teine TI.
+CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on sinu ja selle ettevõtte vahel.
+## Lisa ükskõik milline TI
+Kas mõni TI puudub? Kui selle ettevõttel on rakenduste jaoks aadress, mis töötab nagu OpenAI oma, saad selle siia lisada. Aadressi ja võtme leiad ettevõtte veebisaidilt.
+Kirjuta TI nimi ja aadress ning mine edasi. Seejärel kleebi oma võti ja puuduta Proovi ja salvesta.
 ## Vali juhtiv TI
 Juhtiv TI vastab rühma eest, nii et saad kolme vastuse asemel ühe selge. Puuduta ükskõik millise TI kõrval Tee juhtivaks, et teda vahetada. Ei tea, millist valida? Vali kohas Soovita juhtivat TI-d selleks ülesande liik ja CollabRater valib sellise, kes on selles hea.
 ## Anna igale TI-le ülesanne
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Tasuta, sisselogimine Google'iga.
 ChatGPT: platform.openai.com/api-keys. Maksad OpenAI-le.
 Claude: platform.claude.com/settings/keys. Maksad Anthropicule.
 Perplexity: www.perplexity.ai/account/api/keys. Maksad Perplexityle.
+Kõik teised TI-d: puuduta neid loendis Vali oma TI-d. Sealne nupp avab nende võtmelehe.
 ## Kasuta oma Claude'i paketi krediiti
 Claude Maxi, Ultra ja Teami paketid sisaldavad krediiti, mida saad siin kasutada: Maxis 100 dollarit kuus, Ultras 200 ja Teamis kuni 500 kõigi peale kokku. Claude Free ja Pro seda ei sisalda. Uus tellija ootab 7 päeva.
 1. Ava veebibrauseris claude.ai, seejärel Settings ja Billing. Teami paketis avab omanik Organization settings ja seejärel Billing.
@@ -150,6 +158,7 @@ CollabRater ei jälgi, kui palju TI-ettevõtted sinult võtavad, sest nende hinn
 # Vestlemine
 ## Saada sõnum
 Kirjuta sõnumiväljale ja puuduta Saada. Arvutis saadab Enter sõnumi ja Shift+Enter alustab uut rida. Kui TI-d töötavad, on nupu Saada asemel Peata.
+Puuduta oma sõnumit, et näha Kopeeri ja Muuda ja küsi uuesti.
 ## Küsi ainult ühelt TI-lt
 Sinu sõnumid lähevad igale laua taga olevale TI-le. Et küsida ainult ühelt, puuduta tema kasti vestluse kohal. Siis vastab ainult see TI. Puuduta kasti uuesti, et pöörduda taas kõigi poole. See ei ole privaatne: teised TI-d saavad ikka lugeda, mida sa sinna kirjutad. Et rääkida ainult ühe TI-ga, kasuta nuppu Privaatne.
 ## Lisa fail
@@ -160,15 +169,16 @@ Puuduta sõnumivälja kõrval plussnuppu. Vali Kaamera, Fotod, Video või Failid
 3. Kirjuta, mida soovid selle kohta teada, ja puuduta Saada.
 Videot saab vaadata ainult Gemini sinu enda võtmega. Iga teine TI ütleb sulle, et ta ei saa faili lugeda. Video läheb otse sinu seadmest TI-ettevõttele, mitte kunagi meie kaudu.
 ## Räägi kirjutamise asemel
-Puuduta mikrofoni. Kui see küsib, vali Kirjuta üles, mida räägin. Seejärel räägi. Sinu sõnad ilmuvad sõnumiväljale ja midagi ei saadeta enne, kui puudutad Saada. Sinu seade muudab hääle tekstiks ja võib selleks kasutada Microsofti, Google'it või seadme tootjat. CollabRater ei salvesta sind kunagi. Kui sul on Androidis GPT-OSS-i, Mistrali või ChatGPT võti, kuulab CollabRater ise ja see ettevõte muudab heli tekstiks. Me ei salvesta heli kunagi.
+Puuduta sõnumikastis mikrofoni ja räägi. Kui lõpetad, on su sõnad kastis. Midagi ei saadeta enne, kui puudutad Saada. Varem lõpetamiseks puuduta uuesti mikrofoni.
+Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Kuula vastuseid
-Puuduta vastuse all Kuula või puuduta Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
+Puuduta vastuse all Kuula. Kõige kuulamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
 ## Otsi veebist
-Puuduta Ühise plaani kõrval liuguritega nuppu ja lülita sisse Veebiotsing. See töötab TI-dega, mida kasutad oma võtmega, ja võib maksta lisaks. Allikad on loetletud vastuse all ja saad igaühe puudutusega avada.
+Veebiotsing on algusest peale sees. See töötab sinu võtmega, kui kasutad ChatGPT-d, Claude’i, Geminit, Perplexityt, GPT-OSS-i või Compoundi, ja võib maksta lisaks. Tasuta Gemini võtmega ei saa otsida. Väljalülitamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan. Allikad on loetletud vastuse all ja saad igaühe puudutusega avada.
 ## Saa üks ühendatud vastus
-Kui vastanud on rohkem kui üks TI, puuduta Ühenda üheks vastuseks. Saad ühe vastuse, mis on koostatud neist kõigist.
+Kui vastanud on rohkem kui üks TI, puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Ühenda üheks vastuseks. Saad ühe vastuse, mis on koostatud neist kõigist.
 ## Kontrolli väiteid
-Puuduta Kontrolli väiteid, et vastustest otsitaks kahtlasi andmeid. Valvur teeb seda ise, kuni ta on sisse lülitatud. Tema märgistused on hoiatused, mitte tõendid, ja iga kontroll kasutab lisasõnumeid. Kontrolli kõik oluline ise üle.
+Puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kontrolli väiteid. Vastustest otsitakse kahtlasi andmeid. Valvur teeb seda ise, kuni ta on sisse lülitatud. Tema märgistused on hoiatused, mitte tõendid, ja iga kontroll kasutab lisasõnumeid. Kontrolli kõik oluline ise üle.
 ## Mis on Valvur
 Valvur otsib TI-de viimastest vastustest kahtlasi väiteid. Ta toob välja kuni kolm: väited ilma toeta, ebakindlalt kõlavad väited ja kohad, kus TI-d ei ole ühel meelel.
 See ei ole lisa-TI ega võta kohta. See on teine ülesanne ühele sinu laua TI-dest. Rakendus annab selle esimesele TI-le, mis ei ole Juhtiv TI, nii et kontrollib keegi teine, mitte juht.
@@ -184,7 +194,7 @@ Valvur võib vea märkamata jätta või kahelda milleski õiges, seega kasti puu
 ## Ajutised vestlused
 Puuduta Ajutine vestlus, kui sa ei soovi midagi alles hoida. Seda ei salvestata ja see kaob, kui rakenduse sulged.
 ## Otsi, nimeta ümber ja kustuta vestlusi
-Sinu vestlused on vasakul menüüs. Vestluse leidmiseks kirjuta väljale Otsi vestlustest. Puuduta vestluse kõrval kolme punkti, et see ümber nimetada, projekti viia, salvestada või kustutada. Kustutamist ei saa tagasi võtta.
+Sinu vestlused on vasakul menüüs. Vestluse leidmiseks puuduta luupi, mille kõrval on Hiljutised vestlused, ja kirjuta. Puuduta vestluse kõrval kolme punkti, et see ümber nimetada, projekti viia, salvestada või kustutada. Kustutamist ei saa tagasi võtta.
 ## Salvesta vestlus Wordi või PDF-ina
 Puuduta vestluse kõrval kolme punkti ja seejärel Salvesta Wordina või Salvesta PDF-ina.
 Kopeeri kogu vestlus: vali ainult tekst ja allikad, ainult pildid või kõik. Kõik salvestatakse ühe ZIP-failina sinu allalaadimiste hulka koos piltide, failide ja valmis tööga. Rakendus näitab enne, kui palju ruumi see võtab. Privaatseid vestlusi seal ei ole.
@@ -329,7 +339,7 @@ See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei 
 1. Puuduta Räägi sõnumivälja all.
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
-Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Sinu sõnu kuulab sinu telefoni häälteenus. Kui sul on Androidis GPT-OSS-i, Mistrali või ChatGPT võti, kuulab CollabRater ise ja see ettevõte muudab heli tekstiks. Me ei salvesta heli kunagi.
+Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
 Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:
@@ -359,7 +369,7 @@ Vestluse üleviimiseks puuduta selle kõrval kolme punkti ja seejärel Vii proje
 
 # Paketid ja piirangud
 ## Mida annab tasuta pakett
-Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus. Näed ka reklaame.
+Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus. Võid näha ka reklaame.
 ## Kui sõnumid või aeg saavad otsa
 Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja kui alles on tund või vähem. Kui üks neist otsa saab, ütleb kast, kumb. Sõnumid algavad uuesti järgmisel päeval, aeg esmaspäeval. Neid 20 sõnumit arvestatakse ainult piiratud tasuta TI-de puhul. Tasulises paketis pole kumbagi piirangut.
 ## Kuidas aktiivset aega arvestatakse
@@ -417,7 +427,7 @@ Kontrolli, kas sinu e-posti aadress on õigesti kirjutatud, ja vaata siis rämps
 ## Minu võtit ei võeta vastu
 Kopeeri kogu võti uuesti, ilma tühikuteta. Kontrolli, kas sinu kontol selles ettevõttes on raha. Kui see ikka ei toimi, loo ettevõtte võtmete lehel uus võti.
 ## Mikrofon ei tööta
-Kontrolli, kas sinu seade lubab häälega kirjutamist. Telefonis töötab ka klaviatuuri mikrofon.
+Kontrolli seadme seadetest, kas CollabRater tohib mikrofoni kasutada. Androidis vajad ka võtit (GPT-OSS, ChatGPT). Telefonis töötab ka klaviatuuri mikrofon.
 ## Heli ei ole
 Keera meediumi helitugevus valjemaks. Kui seadmes pole ühtegi häält, lisa see seadme kõnesünteesi seadetes.
 ## Minu vestlused on kadunud

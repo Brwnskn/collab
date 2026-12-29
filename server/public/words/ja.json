@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai。無料です。Googleでログインします。",
 "ChatGPT: platform.openai.com/api-keys。支払い先はOpenAIです。",
 "Claude: platform.claude.com/settings/keys。支払い先はAnthropicです。",
-"Perplexity: www.perplexity.ai/account/api/keys。支払い先はPerplexityです。"
+"Perplexity: www.perplexity.ai/account/api/keys。支払い先はPerplexityです。",
+"そのほかのAI：「AIを選ぶ」の一覧でタップします。そこにあるボタンでキーのページが開きます。"
 ],
 "helpWhose": [
 "キーの責任は誰にありますか",

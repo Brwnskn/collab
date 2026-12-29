@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Besplatno, uz prijavu Googleom.",
 "ChatGPT: platform.openai.com/api-keys. Plaćaš OpenAI-ju.",
 "Claude: platform.claude.com/settings/keys. Plaćaš Anthropicu.",
-"Perplexity: www.perplexity.ai/account/api/keys. Plaćaš Perplexityju."
+"Perplexity: www.perplexity.ai/account/api/keys. Plaćaš Perplexityju.",
+"Sve ostale AI: dodirni ih na popisu Odaberi svoje AI. Gumb ondje otvara stranicu s njihovim ključem."
 ],
 "helpWhose": [
 "Tko je odgovoran za tvoje ključeve",

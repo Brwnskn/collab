@@ -47,7 +47,7 @@ Nu ai nicio parolă de ținut minte. În zilele aglomerate, persoanele noi s-ar 
 ## Conectează-te pe alt dispozitiv
 Instalează CollabRater acolo, alege Am deja un cont și scrie aceeași adresă de e-mail. Abonamentul vine cu tine. Conversațiile și documentele nu, pentru că rămân pe dispozitivul pe care le-ai creat. Ca să le muți, folosește Fă o copie de rezervă pe dispozitivul vechi și Restaurează pe cel nou.
 ## Prima ta conversație
-1. Alege până la trei IA-uri din listă sau păstrează-le pe cele trei deja alese.
+1. Apasă pe Alege-ți IA-urile, apoi pe un IA, și încarcă-i cheia. După aceea stă la masa ta.
 2. Scrie ce vrei în caseta de mesaj.
 3. Apasă pe Trimite.
 IA-ul principal răspunde pentru grup. Un IA de sprijin intervine când are ceva de adăugat sau nu este de acord.
@@ -56,6 +56,7 @@ IA-ul principal răspunde pentru grup. Un IA de sprijin intervine când are ceva
 ## Ce este Masa rotundă
 Masa rotundă înseamnă tu și până la trei IA-uri într-o singură conversație. Tu ești gazda, așa că ai mereu un loc și hotărăști cine mai stă acolo.
 Deschide meniul din stânga ca să vezi cine este la masă. Apasă pe Masa rotundă ca să deschizi sau să închizi lista. Numărul de lângă arată câte dintre cele trei locuri pentru IA-uri sunt ocupate.
+Pe un computer sau pe o tabletă ținută orizontal, meniul este în stânga, conversația la mijloc, iar munca ta terminată în dreapta.
 ## Ecrane mici
 Pe un telefon mic sau cu telefonul ținut pe lat, se vede câte un ecran pe rând. Când deschizi unul, se închide cel dinainte.
 1. Apasă pe persoanele de sus ca să deschizi Masa rotundă. Arată fiecare IA și ce face.
@@ -68,7 +69,7 @@ Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Ap
 Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
 Când două IA-uri de la masă seamănă, aplicația face unul mai deschis și unul mai închis. Dacă sunt trei sau mai multe, îți cere să alegi altă culoare pentru unul dintre ele. Când ieși din conversație, fiecare IA revine la culoarea lui.
 ## Adaugă sau elimină un IA
-Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are opt.
+Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are opt.
 ## Cele patru butoane de sub numele unui IA
 Deschide meniul și apasă pe numele unui IA sub Masa rotundă. Apar patru butoane. Le vezi și când deschizi caseta unui IA.
 Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
@@ -93,13 +94,19 @@ SEA-LION v4: limbi, uz general. Exemplu: scrierea în thailandeză, indoneziană
 Acestea sunt puncte forte generale, nu promisiuni. Orice IA poate greși, așa că verifică ce contează.
 În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
 ## IA-uri cu cheie gratuită
-Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. În Statele Unite poți obține chei gratuite pentru Gemini, GPT-OSS 20B și Mistral Small. În Europa, Regatul Unit și Elveția sunt GPT-OSS 20B și Mistral Small. În Asia de Sud-Est există și SEA-LION.
+Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. În Statele Unite poți obține chei gratuite pentru Gemini, GPT-OSS 20B și Mistral Small. În Europa, Regatul Unit și Elveția sunt GPT-OSS 20B și Mistral Small. În Asia de Sud-Est există și SEA-LION. Lista din Alege-ți IA-urile mai are zece. Fiecare este marcat cu Gratuit.
 Cheile gratuite au limite stabilite de companie. Când una se epuizează, așteaptă sau folosește alt IA.
 Google și Mistral pot folosi ce scrii cu o cheie gratuită ca să-și îmbunătățească IA-urile. Nu le trimite nimic privat.
 ## IA-uri plătite
-ChatGPT, Claude și Perplexity îți cer bani pentru ce folosești cu cheia ta. În Europa, Regatul Unit și Elveția face asta și Gemini. Plătești direct acelei companii. CollabRater nu adaugă nimic la acea factură.
+ChatGPT, Claude și Perplexity îți cer bani pentru ce folosești cu cheia ta. În Europa, Regatul Unit și Elveția face asta și Gemini. Plătești direct acelei companii. CollabRater nu adaugă nimic la acea factură. Și majoritatea celorlalte IA-uri din listă costă bani.
 ## Alege-ți IA-urile
-Deschide meniul, apasă pe Mai mult, apoi pe IA. Sau apasă pe Alege-ți IA-urile sub Masa rotundă. Bifează până la trei, în orice combinație de gratuite și plătite. Ca să schimbi unul, debifează-l mai întâi, apoi bifează altul.
+Apasă pe Alege-ți IA-urile sub Masa rotundă. Din lateral intră o listă. Sus, bifează IA-urile pe care le vrei la masă.
+Sub ele sunt toate celelalte IA-uri. Apasă pe o regiune ca să vezi doar IA-urile de acolo. Activează Doar cu cheie gratuită ca să le vezi doar pe cele gratuite.
+Apasă pe un IA, ia-i cheia, lipește-o și apasă pe Testează și salvează. Dacă masa e plină, elimină mai întâi alt IA.
+CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventualele costuri sunt între tine și acea companie.
+## Adaugă orice IA
+Lipsește un IA? Dacă firma lui are o adresă pentru aplicații care funcționează ca aceea a OpenAI, îl poți adăuga aici. Site-ul firmei arată adresa și îți dă cheia.
+Scrie numele IA-ului și adresa lui și continuă. Apoi lipește-ți cheia și apasă pe Testează și salvează.
 ## Alege IA-ul principal
 IA-ul principal răspunde pentru grup, așa că primești un singur răspuns clar în loc de trei. Apasă pe Fă-l principal lângă oricare IA ca să-l schimbi. Nu știi pe care să-l alegi? La Sugerează un IA principal pentru, alege tipul de sarcină, iar CollabRater alege unul care se pricepe la asta.
 ## Dă-i fiecărui IA o sarcină
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Gratuit, cu autentificare Google.
 ChatGPT: platform.openai.com/api-keys. Plătești companiei OpenAI.
 Claude: platform.claude.com/settings/keys. Plătești companiei Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Plătești companiei Perplexity.
+Toate celelalte IA-uri: apasă pe ele în lista din Alege-ți IA-urile. Butonul de acolo deschide pagina cheii lor.
 ## Folosește creditele abonamentului tău Claude
 Abonamentele Claude Max, Ultra și Team includ credite pe care le poți folosi aici: 100 de dolari pe lună la Max, 200 la Ultra și până la 500 împărțiți la Team. Claude Free și Pro nu le includ. Un abonat nou așteaptă 7 zile.
 1. Într-un browser web, deschide claude.ai, apoi Settings, apoi Billing. La un abonament Team, un proprietar deschide Organization settings, apoi Billing.
@@ -150,6 +158,7 @@ CollabRater nu ține evidența sumelor cerute de companiile de IA, pentru că pr
 # Conversații
 ## Trimite un mesaj
 Scrie în caseta de mesaj și apasă pe Trimite. Pe un computer, Enter trimite, iar Shift+Enter începe un rând nou. Cât timp lucrează IA-urile, Trimite devine Oprește.
+Apasă pe un mesaj de-al tău ca să vezi Copiază și Modifică și întreabă din nou.
 ## Întreabă un singur IA
 Mesajele tale ajung la toate IA-urile de la masă. Ca să întrebi doar unul, apasă pe caseta lui de deasupra conversației. Atunci răspunde doar acel IA. Apasă din nou pe casetă ca să revii la toată lumea. Asta nu este privat: celelalte IA-uri pot citi în continuare ce scrii acolo. Ca să vorbești doar cu un IA, folosește Privat.
 ## Adaugă un fișier
@@ -160,15 +169,16 @@ Apasă pe butonul plus de lângă caseta de mesaj. Alege Cameră, Fotografii, Vi
 3. Scrie ce vrei să afli despre el și apasă pe Trimite.
 Doar Gemini cu propria ta cheie poate urmări un videoclip. Orice alt IA îți spune că nu poate citi fișierul. Videoclipul merge direct de pe dispozitivul tău la compania de IA, niciodată prin noi.
 ## Vorbește în loc să scrii
-Apasă pe microfon. Dacă întreabă, alege Scrie ce spun. Apoi vorbește. Cuvintele tale intră în caseta de mesaj și nu se trimite nimic până nu apeși pe Trimite. Dispozitivul îți transformă vocea în text și poate folosi pentru asta Microsoft, Google sau producătorul dispozitivului. CollabRater nu te înregistrează niciodată. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul.
+Apasă pe microfonul din caseta de mesaj și vorbește. Când te oprești, cuvintele tale sunt în casetă. Nu se trimite nimic până nu apeși pe Trimite. Ca să termini mai devreme, apasă din nou pe microfon.
+Pe Android, CollabRater ascultă singur, cu propria ta cheie (GPT-OSS, ChatGPT). Acea companie transformă sunetul în cuvinte. Cheia pentru GPT-OSS este gratuită. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
 ## Ascultă răspunsurile
-Apasă pe Ascultă sub un răspuns sau pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
+Apasă pe Ascultă sub un răspuns. Ca să auzi totul, apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
 ## Caută pe web
-Apasă pe butonul cu reglaje de lângă Plan comun și activează Căutare web. Funcționează pentru IA-urile cu propria ta cheie și poate costa în plus. Sursele apar sub răspuns și poți apăsa pe fiecare ca să o deschizi.
+Căutarea web este activată de la început. Funcționează cu cheia ta pentru ChatGPT, Claude, Gemini, Perplexity, GPT-OSS sau Compound și poate costa în plus. O cheie Gemini gratuită nu poate căuta. O dezactivezi cu butonul cu reglaje de lângă Plan comun. Sursele apar sub răspuns și poți apăsa pe fiecare ca să o deschizi.
 ## Obține un singur răspuns combinat
-Când au răspuns mai multe IA-uri, apasă pe Combină într-un singur răspuns. Primești un singur răspuns alcătuit din toate.
+Când au răspuns mai multe IA-uri, apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Combină într-un singur răspuns. Primești un singur răspuns alcătuit din toate.
 ## Verifică afirmațiile
-Apasă pe Verifică afirmațiile ca răspunsurile să fie cercetate pentru informații îndoielnice. Paznicul face asta singur cât timp este activat. Semnalările lui sunt avertismente, nu dovezi, iar fiecare verificare folosește mesaje în plus. Verifică tu orice lucru important.
+Apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Verifică afirmațiile. Răspunsurile sunt cercetate pentru informații îndoielnice. Paznicul face asta singur cât timp este activat. Semnalările lui sunt avertismente, nu dovezi, iar fiecare verificare folosește mesaje în plus. Verifică tu orice lucru important.
 ## Ce este Paznicul
 Paznicul caută afirmații îndoielnice în ultimele răspunsuri ale IA-urilor. Semnalează cel mult trei: afirmații fără susținere, afirmații care sună nesigur și puncte asupra cărora IA-urile nu sunt de acord.
 Nu este un IA în plus și nu ocupă un loc. Este o a doua sarcină pentru unul dintre IA-urile de la masa ta. Aplicația o dă primului IA care nu este IA principal, ca să verifice altcineva decât cel principal.
@@ -184,7 +194,7 @@ Paznicul poate să scape o greșeală sau să pună la îndoială ceva corect, a
 ## Conversații temporare
 Apasă pe Conversație temporară pentru ceva ce nu vrei să păstrezi. Nu se salvează și dispare când închizi aplicația.
 ## Găsește, redenumește și șterge conversații
-Conversațiile tale sunt în meniul din stânga. Scrie în Caută în conversații ca să găsești una. Apasă pe cele trei puncte de lângă o conversație ca să o redenumești, să o muți într-un proiect, să o salvezi sau să o ștergi. Ștergerea nu poate fi anulată.
+Conversațiile tale sunt în meniul din stânga. Ca să găsești una, apasă pe lupa de lângă Conversații recente și scrie. Apasă pe cele trei puncte de lângă o conversație ca să o redenumești, să o muți într-un proiect, să o salvezi sau să o ștergi. Ștergerea nu poate fi anulată.
 ## Salvează o conversație ca Word sau PDF
 Apasă pe cele trei puncte de lângă conversație, apoi pe Salvează ca Word sau Salvează ca PDF.
 Copiază toată conversația: alege doar textul și sursele, doar imaginile sau totul. Totul se salvează ca un singur fișier ZIP în descărcările tale, cu imaginile, fișierele și lucrările terminate. Aplicația arată mai întâi cât spațiu ocupă. Conversațiile private nu sunt incluse.
@@ -329,7 +339,7 @@ Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
 1. Apasă pe Vorbește, sub caseta de mesaj.
 2. Spune ce vrei. Când te oprești din vorbit, se trimite.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
-Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Cuvintele tale sunt ascultate de serviciul de voce al telefonului tău. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul.
+Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android, CollabRater ascultă singur, cu propria ta cheie (GPT-OSS, ChatGPT). Acea companie transformă sunetul în cuvinte. Cheia pentru GPT-OSS este gratuită. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
 ## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
 Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.
 Ca IA-urile tale să citească un document Google, o foaie de calcul Google sau un fișier de pe GitHub:
@@ -359,7 +369,7 @@ Ca să muți o conversație, apasă pe cele trei puncte de lângă ea, apoi pe M
 
 # Abonamente și limite
 ## Ce îți oferă abonamentul gratuit
-Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești. Vezi și reclame.
+Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești. Pot apărea și reclame.
 ## Când se termină mesajele sau timpul
 Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai puține și când mai ai o oră sau mai puțin. Când se epuizează unul dintre ele, caseta spune care. Mesajele o iau de la capăt a doua zi, iar timpul o ia de la capăt luni. Cele 20 de mesaje se numără doar pentru IA-urile gratuite limitate. Abonamentul plătit nu are niciuna dintre limite.
 ## Cum se socotește timpul activ
@@ -417,7 +427,7 @@ Verifică dacă ți-ai scris corect adresa de e-mail, apoi uită-te în folderul
 ## Cheia mea nu este acceptată
 Copiază din nou toată cheia, fără spații. Verifică dacă ai bani în contul tău de la acea companie. Dacă tot nu merge, creează o cheie nouă pe pagina lor de chei.
 ## Microfonul nu funcționează
-Verifică dacă dispozitivul tău permite scrierea cu vocea. Pe telefon funcționează și microfonul de pe tastatură.
+Verifică în setările dispozitivului dacă CollabRater poate folosi microfonul. Pe Android ai nevoie și de o cheie (GPT-OSS, ChatGPT). Pe telefon funcționează și microfonul de pe tastatură.
 ## Nu se aude nimic
 Mărește volumul media. Dacă dispozitivul nu are voci, adaugă una în setările de transformare a textului în vorbire.
 ## Mi-au dispărut conversațiile

@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Tasuta, sisselogimine Google'iga.",
 "ChatGPT: platform.openai.com/api-keys. Maksad OpenAI-le.",
 "Claude: platform.claude.com/settings/keys. Maksad Anthropicule.",
-"Perplexity: www.perplexity.ai/account/api/keys. Maksad Perplexityle."
+"Perplexity: www.perplexity.ai/account/api/keys. Maksad Perplexityle.",
+"Kõik teised TI-d: puuduta neid loendis Vali oma TI-d. Sealne nupp avab nende võtmelehe."
 ],
 "helpWhose": [
 "Kes vastutab sinu võtmete eest",

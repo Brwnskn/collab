@@ -47,7 +47,7 @@ Nincs jelszó, amelyet meg kellene jegyezned. Forgalmas napokon az új felhaszn�
 ## Bejelentkezés másik eszközön
 Telepítsd ott a CollabRatert, válaszd a Már van fiókom lehetőséget, és írd be ugyanazt az e-mail-címet. A csomagod veled megy. A csevegéseid és a dokumentumaid nem, mert azon az eszközön maradnak, amelyen készültek. Az áthelyezésükhöz használd a régi eszközön a Biztonsági mentés, az újon a Visszaállítás gombot.
 ## Az első csevegésed
-1. Válassz legfeljebb három MI-t a listából, vagy tartsd meg a már kiválasztott hármat.
+1. Koppints a Válaszd ki az MI-idet gombra, majd egy MI-re, és töltsd be a kulcsát. Ezután ott ül az asztalodnál.
 2. Írd be az üzenetmezőbe, mit szeretnél.
 3. Koppints a Küldés gombra.
 A vezető MI válaszol a csoport nevében. A támogató MI akkor szólal meg, ha van mit hozzátennie, vagy nem ért egyet.
@@ -56,6 +56,7 @@ A vezető MI válaszol a csoport nevében. A támogató MI akkor szólal meg, ha
 ## Mi a Kerekasztal
 A Kerekasztal te és legfeljebb három MI egyetlen beszélgetésben. Te vagy a házigazda, ezért mindig van helyed, és te döntöd el, ki ül még az asztalhoz.
 Nyisd meg a bal oldali menüt, és látod, ki van az asztalnál. A lista megnyitásához vagy bezárásához koppints a Kerekasztal szóra. A mellette lévő szám azt mutatja, hogy a három MI-helyből mennyi foglalt.
+Számítógépen vagy fektetve tartott táblagépen a menü balra, a csevegés középen, a kész munkád pedig jobbra van.
 ## Kis képernyők
 Kis telefonon vagy elfordított telefonon egyszerre egy képernyő látszik. Ha megnyitsz egyet, az előző bezárul.
 1. Koppints a felül látható alakokra a Kerekasztal megnyitásához. Minden MI-t megmutat, és azt is, hogy éppen mit csinál.
@@ -68,7 +69,7 @@ A felül látható kis arcok ugyanilyen színűek. Rajzok, nem valódi emberek. 
 Egy MI színének megváltoztatásához nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, koppints a Szín gombra, és válassz egyet a 160-ból. Ha minden chatbot színét látni szeretnéd, nyisd meg a menüt, koppints a Több, majd A chatbotok színei pontra. A már megírt üzenetei megtartják korábbi színüket.
 Ha két MI hasonló színű az asztalnál, az alkalmazás az egyiket világosabbá, a másikat sötétebbé teszi. Háromnál vagy többnél megkér, hogy válassz másik színt az egyiknek. Ha kilépsz a csevegésből, minden MI visszakapja a saját színét.
 ## MI hozzáadása vagy eltávolítása
-Hozzáadáshoz koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra, és jelöld be. Eltávolításhoz koppints a dobozában az X-re. Egy MI mindig marad. Előbb várd meg, amíg az MI-k befejezik a választ. Az ingyenes csomagban három hely van MI-knek, a fizetősben nyolc.
+Hozzáadáshoz koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra, és jelöld be. Egy kulcs nélküli MI-nek előbb kell a kulcsa. Eltávolításhoz koppints a dobozában az X-re. Egy MI mindig marad. Előbb várd meg, amíg az MI-k befejezik a választ. Az ingyenes csomagban három hely van MI-knek, a fizetősben nyolc.
 ## A négy gomb az MI neve alatt
 Nyisd meg a menüt, és koppints egy MI nevére a Kerekasztal alatt. Négy gomb jelenik meg. Akkor is látod őket, amikor megnyitod az MI dobozát.
 Utasítások: mondd el az MI-nek, mi a feladata ebben a csevegésben.
@@ -93,13 +94,19 @@ SEA-LION v4: nyelvek, általános használat. Példa: írás thai, indonéz vagy
 Ezek általános erősségek, nem ígéretek. Bármelyik MI tévedhet, ezért ellenőrizd, ami fontos.
 Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.
 ## MI-k ingyenes kulccsal
-Minden MI-hez kulcs kell, és néhány cég ingyen ad kulcsot. Az Egyesült Államokban a Geminihez, a GPT-OSS 20B-hez és a Mistral Smallhoz kaphatsz ingyenes kulcsot. Európában, az Egyesült Királyságban és Svájcban a GPT-OSS 20B-hez és a Mistral Smallhoz. Délkelet-Ázsiában a SEA-LION is elérhető.
+Minden MI-hez kulcs kell, és néhány cég ingyen ad kulcsot. Az Egyesült Államokban a Geminihez, a GPT-OSS 20B-hez és a Mistral Smallhoz kaphatsz ingyenes kulcsot. Európában, az Egyesült Királyságban és Svájcban a GPT-OSS 20B-hez és a Mistral Smallhoz. Délkelet-Ázsiában a SEA-LION is elérhető. A Válaszd ki az MI-idet listában még tíz van. Mindegyiken ott áll: Ingyenes.
 Az ingyenes kulcsoknak korlátai vannak, amelyeket a cég szab meg. Ha az egyik elfogy, várj, vagy használj másik MI-t.
 A Google és a Mistral felhasználhatja az ingyenes kulccsal írt szövegeidet a saját MI-jei fejlesztésére. Ne küldj nekik semmi magánjellegűt.
 ## Fizetős MI-k
-A ChatGPT, a Claude és a Perplexity pénzt kér azért, amit a kulcsoddal használsz. Európában, az Egyesült Királyságban és Svájcban a Gemini is. Közvetlenül az adott cégnek fizetsz. A CollabRater semmit sem tesz hozzá ehhez a számlához.
+A ChatGPT, a Claude és a Perplexity pénzt kér azért, amit a kulcsoddal használsz. Európában, az Egyesült Királyságban és Svájcban a Gemini is. Közvetlenül az adott cégnek fizetsz. A CollabRater semmit sem tesz hozzá ehhez a számlához. A listában szereplő többi MI nagy része is pénzbe kerül.
 ## Válaszd ki az MI-idet
-Nyisd meg a menüt, koppints a Több, majd az MI-k pontra. Vagy koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra. Jelölj be legfeljebb hármat, ingyenesek és fizetősek bármilyen keverékében. Ha cserélnél, előbb vedd ki az egyik jelölését, aztán jelölj be egy másikat.
+Koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra. Oldalról becsúszik egy lista. Felül jelöld be azokat az MI-ket, amelyeket az asztalhoz szeretnél.
+Alattuk van az összes többi MI. Koppints egy régióra, hogy csak az ottani MI-ket lásd. Kapcsold be ezt: Csak ingyenes kulccsal, hogy csak az ingyeneseket lásd.
+Koppints egy MI-re, szerezd meg a kulcsát, illeszd be, és koppints a Kipróbálás és mentés gombra. Ha az asztal megtelt, előbb távolíts el egy másik MI-t.
+A CollabRater nem MI-cég, és nem fizet az MI-szolgáltatásokért. Az esetleges díjak rád és arra a cégre tartoznak.
+## Bármilyen MI hozzáadása
+Hiányzik egy MI? Ha a cégének van olyan címe alkalmazásokhoz, amely úgy működik, mint az OpenAI-é, itt hozzáadhatod. A címet és a kulcsot a cég webhelyén találod.
+Írd be az MI nevét és címét, és menj tovább. Aztán illeszd be a kulcsodat, és koppints a Kipróbálás és mentés gombra.
 ## Válaszd ki a vezető MI-t
 A vezető MI válaszol a csoport nevében, így három helyett egy világos választ kapsz. Bármelyik MI mellett koppints a Legyen ez a vezető gombra, ha váltanál. Nem tudod, melyiket válaszd? A Vezető MI javaslata ehhez résznél válaszd ki a feladat fajtáját, és a CollabRater olyat választ, amelyik jó benne.
 ## Adj minden MI-nek feladatot
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Ingyenes, Google-bejelentkezéssel.
 ChatGPT: platform.openai.com/api-keys. Az OpenAI-nak fizetsz.
 Claude: platform.claude.com/settings/keys. Az Anthropicnak fizetsz.
 Perplexity: www.perplexity.ai/account/api/keys. A Perplexitynek fizetsz.
+Minden más MI: koppints rá a Válaszd ki az MI-idet listában. Az ottani gomb megnyitja a kulcsoldalát.
 ## Használd a Claude-csomagod keretét
 A Claude Max, Ultra és Team csomag olyan keretet tartalmaz, amelyet itt felhasználhatsz: a Maxban havi 100 dollárt, az Ultrában 200-at, a Teamben legfeljebb 500-at közösen. A Claude Free és Pro nem tartalmaz ilyet. Új előfizető 7 napot vár.
 1. Egy webböngészőben nyisd meg a claude.ai oldalt, majd a Settings és a Billing részt. Team csomagnál a tulajdonos az Organization settings, majd a Billing részt nyitja meg.
@@ -150,6 +158,7 @@ A CollabRater nem követi, mennyit számítanak fel neked az MI-cégek, mert az 
 # Csevegés
 ## Üzenet küldése
 Írj az üzenetmezőbe, és koppints a Küldés gombra. Számítógépen az Enter küld, a Shift+Enter új sort kezd. Amíg az MI-k dolgoznak, a Küldés helyén a Leállítás látható.
+Koppints egy saját üzenetedre, és megjelenik ez a kettő: Másolás és Módosítás és újrakérdezés.
 ## Kérdezz csak egy MI-t
 Az üzeneteid az asztalnál ülő összes MI-hez eljutnak. Ha csak egyet kérdeznél, koppints a dobozára a beszélgetés felett. Ekkor csak az az MI válaszol. Koppints újra a dobozra, ha megint mindenkihez szólnál. Ez nem privát: a többi MI továbbra is elolvashatja, amit oda írsz. Ha csak egy MI-vel beszélnél, használd a Privát gombot.
 ## Fájl hozzáadása
@@ -160,15 +169,16 @@ Koppints az üzenetmező melletti plusz gombra. Válaszd a Kamera, a Fotók, a V
 3. Írd be, mit szeretnél tudni róla, és koppints a Küldés gombra.
 Videót csak a Gemini tud megnézni, a saját kulcsoddal. Minden más MI jelzi, hogy nem tudja elolvasni a fájlt. A videó közvetlenül az eszközödről megy az MI-céghez, soha nem rajtunk keresztül.
 ## Gépelés helyett beszélj
-Koppints a mikrofonra. Ha kérdezi, válaszd az Írd le, amit mondok lehetőséget. Aztán beszélj. A szavaid az üzenetmezőbe kerülnek, és semmi sem megy el, amíg a Küldés gombra nem koppintasz. Az eszközöd alakítja szöveggé a hangodat, és ehhez a Microsoftot, a Google-t vagy az eszköz gyártóját veheti igénybe. A CollabRater soha nem vesz fel téged. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg.
+Koppints az üzenetmezőben a mikrofonra, és beszélj. Amikor abbahagyod, a szavaid ott vannak a mezőben. Semmi nem megy el, amíg meg nem koppintod a Küldés gombot. Ha előbb végeznél, koppints újra a mikrofonra.
+Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Hallgasd meg a válaszokat
-Koppints egy válasz alatt a Meghallgatás gombra, vagy A teljes csevegés meghallgatása pontra. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
+Koppints egy válasz alatt a Meghallgatás gombra. Ha mindent hallani szeretnél, koppints a Közös terv melletti csúszkás gombra, majd erre: A teljes csevegés meghallgatása. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
 ## Keresés a weben
-Koppints a Közös terv melletti csúszkás gombra, és kapcsold be a Webes keresést. A saját kulcsoddal használt MI-knél működik, és többe kerülhet. A források a válasz alatt vannak felsorolva, és mindegyik megnyitható egy koppintással.
+A webes keresés kezdettől be van kapcsolva. A ChatGPT, Claude, Gemini, Perplexity, GPT-OSS vagy Compound kulcsoddal működik, és többe kerülhet. Ingyenes Gemini-kulccsal nem lehet keresni. Kikapcsolni a Közös terv melletti csúszkás gombbal tudod. A források a válasz alatt vannak felsorolva, és mindegyik megnyitható egy koppintással.
 ## Kérj egyetlen egyesített választ
-Ha egynél több MI válaszolt, koppints az Egyesítés egy válaszba gombra. Egyetlen választ kapsz, amely mindegyikből készült.
+Ha egynél több MI válaszolt, koppints a Közös terv melletti csúszkás gombra, majd erre: Egyesítés egy válaszba. Egyetlen választ kapsz, amely mindegyikből készült.
 ## Az állítások ellenőrzése
-Koppints az Állítások ellenőrzése gombra, és a rendszer átnézi a válaszokat kétes adatokat keresve. Az Őrszem ezt magától megteszi, amíg be van kapcsolva. A jelzései figyelmeztetések, nem bizonyítékok, és minden ellenőrzés további üzeneteket használ. Ami fontos, azt ellenőrizd magad is.
+Koppints a Közös terv melletti csúszkás gombra, majd erre: Állítások ellenőrzése. A rendszer kétes adatokat keres a válaszokban. Az Őrszem ezt magától megteszi, amíg be van kapcsolva. A jelzései figyelmeztetések, nem bizonyítékok, és minden ellenőrzés további üzeneteket használ. Ami fontos, azt ellenőrizd magad is.
 ## Mi az Őrszem
 Az Őrszem kétes állításokat keres az MI-k legutóbbi válaszaiban. Legfeljebb hármat jelez: alátámasztás nélküli állításokat, bizonytalannak hangzó állításokat és olyan pontokat, amelyekben az MI-k nem értenek egyet.
 Nem külön MI, és nem foglal helyet. Második feladat az asztalodnál ülő egyik MI számára. Az alkalmazás az első olyan MI-nek adja, amelyik nem a Vezető MI, így nem a vezető végzi az ellenőrzést.
@@ -184,7 +194,7 @@ Az Őrszem figyelmét elkerülheti egy hiba, vagy megkérdőjelezhet valamit, am
 ## Ideiglenes csevegések
 Koppints az Ideiglenes csevegés gombra, ha valamit nem szeretnél megtartani. Nem mentjük el, és eltűnik, amikor bezárod az alkalmazást.
 ## Csevegések keresése, átnevezése és törlése
-A csevegéseid a bal oldali menüben vannak. Kereséshez írj a Keresés a csevegésekben mezőbe. Koppints egy csevegés mellett a három pontra, ha átneveznéd, projektbe helyeznéd, elmentenéd vagy törölnéd. A törlés nem vonható vissza.
+A csevegéseid a bal oldali menüben vannak. Kereséshez koppints a Legutóbbi csevegések melletti nagyítóra, és írj. Koppints egy csevegés mellett a három pontra, ha átneveznéd, projektbe helyeznéd, elmentenéd vagy törölnéd. A törlés nem vonható vissza.
 ## Csevegés mentése Wordként vagy PDF-ként
 Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Mentés PDF-ként pontra.
 Teljes csevegés másolása: válaszd csak a szöveget és a forrásokat, csak a képeket, vagy mindent. Minden egyetlen ZIP-fájlként kerül a letöltéseid közé, a képekkel, a fájlokkal és a kész munkákkal együtt. Az alkalmazás előbb megmutatja, mennyi helyet foglal. A privát beszélgetések nincsenek benne.
@@ -329,7 +339,7 @@ Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
 1. Koppints a Beszélgetés hangban gombra az üzenetmező alatt.
 2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
-A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. A szavaidat a telefonod beszédszolgáltatása hallgatja. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg.
+A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
 Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.
 Ha azt szeretnéd, hogy az MI-id elolvassanak egy Google-dokumentumot, egy Google-táblázatot vagy egy GitHub-fájlt:
@@ -359,7 +369,7 @@ Csevegés áthelyezéséhez koppints mellette a három pontra, majd az Áthelyez
 
 # Csomagok és korlátok
 ## Mit ad az ingyenes csomag
-Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod. Hirdetéseket is látsz.
+Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod. Hirdetéseket is láthatsz.
 ## Ha elfogynak az üzeneteid vagy az időd
 Az üzenetmező alatti doboz figyelmeztet, ha öt vagy kevesebb üzeneted, illetve ha egy óra vagy kevesebb időd maradt. Ha valamelyik elfogy, a doboz jelzi, melyik. Az üzenetek másnap indulnak újra, az idő hétfőn. A 20 üzenet csak a korlátozott ingyenes MI-knél számít. A fizetős csomagban egyik korlát sincs.
 ## Hogyan számít az aktív idő
@@ -417,7 +427,7 @@ Ellenőrizd, hogy helyesen írtad-e be az e-mail-címedet, aztán nézd meg a le
 ## Nem fogadja el a kulcsomat
 Másold ki újra a teljes kulcsot, szóközök nélkül. Ellenőrizd, hogy van-e pénz a fiókodon az adott cégnél. Ha így sem megy, hozz létre új kulcsot a cég kulcsoldalán.
 ## Nem működik a mikrofon
-Ellenőrizd, hogy az eszközöd engedélyezi-e a hangalapú gépelést. Telefonon a billentyűzet mikrofonja is működik.
+Nézd meg az eszköz beállításaiban, hogy a CollabRater használhatja-e a mikrofont. Androidon kulcs is kell (GPT-OSS, ChatGPT). Telefonon a billentyűzet mikrofonja is működik.
 ## Nincs hang
 Hangosítsd fel a média hangerejét. Ha az eszközön nincsenek hangok, adj hozzá egyet a szövegfelolvasási beállításaiban.
 ## Eltűntek a csevegéseim

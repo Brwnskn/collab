@@ -52,7 +52,8 @@
 "SEA-LION: playground.sea-lion.ai. Bez maksas, piesakoties ar Google.",
 "ChatGPT: platform.openai.com/api-keys. Tu maksā uzņēmumam OpenAI.",
 "Claude: platform.claude.com/settings/keys. Tu maksā uzņēmumam Anthropic.",
-"Perplexity: www.perplexity.ai/account/api/keys. Tu maksā uzņēmumam Perplexity."
+"Perplexity: www.perplexity.ai/account/api/keys. Tu maksā uzņēmumam Perplexity.",
+"Visi pārējie MI: pieskaries tiem sarakstā Izvēlies savus MI. Poga tur atver to atslēgas lapu."
 ],
 "helpWhose": [
 "Kas atbild par tavām atslēgām",

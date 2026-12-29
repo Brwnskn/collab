@@ -47,7 +47,7 @@ Nie musisz pamiętać żadnego hasła. W dni dużego ruchu nowe osoby mogą czek
 ## Logowanie na innym urządzeniu
 Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój plan przechodzi razem z tobą. Twoje czaty i dokumenty nie, bo zostają na urządzeniu, na którym powstały. Aby je przenieść, użyj Utwórz kopię zapasową na starym urządzeniu i Przywróć na nowym.
 ## Twój pierwszy czat
-1. Wybierz z listy do trzech AI albo zostaw trzy już wybrane.
+1. Dotknij Wybierz swoje AI, potem wybranej AI, i wczytaj jej klucz. Wtedy zasiądzie przy twoim stole.
 2. Wpisz, czego chcesz, w polu wiadomości.
 3. Dotknij Wyślij.
 Główna AI odpowiada w imieniu grupy. AI wspierająca odzywa się, gdy ma coś do dodania albo się nie zgadza.
@@ -56,6 +56,7 @@ Główna AI odpowiada w imieniu grupy. AI wspierająca odzywa się, gdy ma coś 
 ## Czym jest Okrągły stół
 Okrągły stół to ty i do trzech AI w jednej rozmowie. Ty jesteś gospodarzem, więc zawsze masz swoje miejsce i decydujesz, kto jeszcze przy nim siedzi.
 Otwórz menu po lewej, aby zobaczyć, kto jest przy stole. Dotknij Okrągły stół, aby otworzyć lub zamknąć listę. Liczba obok pokazuje, ile z trzech miejsc dla AI jest zajętych.
+Na komputerze lub tablecie trzymanym poziomo menu jest po lewej, czat pośrodku, a ukończona praca po prawej.
 ## Małe ekrany
 Na małym telefonie albo gdy telefon jest trzymany poziomo, widać jeden ekran naraz. Otwarcie jednego zamyka poprzedni.
 1. Dotknij osób na górze, aby otworzyć Okrągły stół. Pokazuje każdą AI i to, co robi.
@@ -68,7 +69,7 @@ Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziw
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
 Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
-Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny osiem.
+Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny osiem.
 ## Cztery przyciski pod nazwą AI
 Otwórz menu i dotknij nazwy AI pod Okrągły stół. Rozwiną się cztery przyciski. Zobaczysz je też po otwarciu ramki AI.
 Instrukcje: powiedz AI, jakie ma zadanie w tym czacie.
@@ -93,13 +94,19 @@ SEA-LION v4: języki, ogólne zastosowania. Przykład: pisanie po tajsku, indone
 To ogólne mocne strony, a nie obietnice. Każde AI może się mylić, więc sprawdzaj to, co ważne.
 W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.
 ## AI z darmowym kluczem
-Każda AI potrzebuje klucza, a niektóre firmy dają go za darmo. W Stanach Zjednoczonych można dostać darmowe klucze do Gemini, GPT-OSS 20B i Mistral Small. W Europie, Wielkiej Brytanii i Szwajcarii są to GPT-OSS 20B i Mistral Small. W Azji Południowo-Wschodniej jest też SEA-LION.
+Każda AI potrzebuje klucza, a niektóre firmy dają go za darmo. W Stanach Zjednoczonych można dostać darmowe klucze do Gemini, GPT-OSS 20B i Mistral Small. W Europie, Wielkiej Brytanii i Szwajcarii są to GPT-OSS 20B i Mistral Small. W Azji Południowo-Wschodniej jest też SEA-LION. Na liście Wybierz swoje AI jest jeszcze dziesięć. Każda ma oznaczenie Darmowy.
 Darmowe klucze mają limity ustalane przez firmę. Gdy jeden się wyczerpie, poczekaj albo użyj innej AI.
 Google i Mistral mogą używać tego, co wpisujesz przy darmowym kluczu, do ulepszania swoich AI. Nie wysyłaj im niczego prywatnego.
 ## Płatne AI
-ChatGPT, Claude i Perplexity pobierają opłaty za to, czego używasz na swoim kluczu. W Europie, Wielkiej Brytanii i Szwajcarii robi to także Gemini. Płacisz bezpośrednio tej firmie. CollabRater nic do tego rachunku nie dolicza.
+ChatGPT, Claude i Perplexity pobierają opłaty za to, czego używasz na swoim kluczu. W Europie, Wielkiej Brytanii i Szwajcarii robi to także Gemini. Płacisz bezpośrednio tej firmie. CollabRater nic do tego rachunku nie dolicza. Większość pozostałych AI z listy też kosztuje.
 ## Wybierz swoje AI
-Otwórz menu, dotknij Więcej, a potem AI. Albo dotknij Wybierz swoje AI pod Okrągły stół. Zaznacz do trzech, w dowolnym połączeniu darmowych i płatnych. Aby zamienić jedną, najpierw usuń jej zaznaczenie, a potem zaznacz inną.
+Dotknij Wybierz swoje AI pod Okrągły stół. Z boku wysunie się lista. U góry zaznacz AI, które chcesz mieć przy stole.
+Pod nimi są wszystkie pozostałe AI. Dotknij regionu, aby zobaczyć tylko AI stamtąd. Włącz Tylko z darmowym kluczem, aby zobaczyć tylko darmowe.
+Dotknij AI, zdobądź jej klucz, wklej go i dotknij Sprawdź i zapisz. Jeśli stół jest pełny, najpierw usuń inną AI.
+CollabRater nie jest firmą AI i nie płaci za usługi AI. Ewentualne opłaty są między tobą a tą firmą.
+## Dodaj dowolną AI
+Brakuje jakiejś AI? Jeśli jej firma ma adres dla aplikacji, który działa jak adres OpenAI, możesz ją tu dodać. Adres i klucz znajdziesz na stronie firmy.
+Wpisz nazwę AI i jej adres i przejdź dalej. Potem wklej swój klucz i dotknij Sprawdź i zapisz.
 ## Wybór głównej AI
 Główna AI odpowiada w imieniu grupy, więc dostajesz jedną jasną odpowiedź zamiast trzech. Dotknij Ustaw jako główną obok dowolnej AI, aby ją zmienić. Nie wiesz, którą wybrać? W części Zaproponuj główną AI do wybierz rodzaj zadania, a CollabRater wskaże taką, która jest w tym dobra.
 ## Daj każdej AI zadanie
@@ -124,6 +131,7 @@ SEA-LION: playground.sea-lion.ai. Za darmo, z logowaniem przez Google.
 ChatGPT: platform.openai.com/api-keys. Płacisz firmie OpenAI.
 Claude: platform.claude.com/settings/keys. Płacisz firmie Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Płacisz firmie Perplexity.
+Wszystkie pozostałe AI: dotknij ich na liście Wybierz swoje AI. Przycisk otworzy stronę z ich kluczem.
 ## Korzystanie ze środków z planu Claude
 Plany Claude Max, Ultra i Team obejmują środki, których możesz tu używać: 100 dolarów miesięcznie w planie Max, 200 w Ultra i do 500 wspólnych w Team. Claude Free i Pro ich nie obejmują. Nowy abonent czeka 7 dni.
 1. W przeglądarce otwórz claude.ai, potem Settings, a następnie Billing. W planie Team właściciel otwiera Organization settings, a potem Billing.
@@ -150,6 +158,7 @@ CollabRater nie śledzi, ile pobierają od ciebie firmy AI, bo ich ceny mogą si
 # Czatowanie
 ## Wysyłanie wiadomości
 Pisz w polu wiadomości i dotknij Wyślij. Na komputerze Enter wysyła, a Shift+Enter zaczyna nową linię. Gdy AI pracują, Wyślij zmienia się w Stop.
+Dotknij swojej wiadomości, aby zobaczyć Kopiuj i Zmień i zapytaj ponownie.
 ## Pytanie tylko do jednej AI
 Twoje wiadomości trafiają do każdej AI przy stole. Aby zapytać tylko jedną, dotknij jej ramki nad rozmową. Wtedy odpowiada tylko ta AI. Dotknij ramki jeszcze raz, aby wrócić do wszystkich. To nie jest prywatne: inne AI nadal mogą czytać, co tam piszesz. Aby rozmawiać tylko z jedną AI, użyj Prywatnie.
 ## Dodawanie pliku
@@ -160,15 +169,16 @@ Dotknij przycisku plus obok pola wiadomości. Wybierz Aparat, Zdjęcia, Wideo lu
 3. Napisz, czego chcesz się o nim dowiedzieć, i dotknij Wyślij.
 Tylko Gemini na twoim własnym kluczu może obejrzeć film. Każda inna AI powie ci, że nie może odczytać pliku. Film idzie prosto z twojego urządzenia do firmy AI, nigdy przez nas.
 ## Mów zamiast pisać
-Dotknij mikrofonu. Jeśli zapyta, wybierz Zapisz to, co mówię. Potem mów. Twoje słowa trafiają do pola wiadomości i nic nie jest wysyłane, dopóki nie dotkniesz Wyślij. Twoje urządzenie zamienia głos na tekst i może do tego używać usług Microsoftu, Google lub producenta urządzenia. CollabRater nigdy cię nie nagrywa. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku.
+Dotknij mikrofonu w polu wiadomości i mów. Gdy skończysz, twoje słowa będą w polu. Nic nie zostanie wysłane, dopóki nie dotkniesz Wyślij. Aby skończyć wcześniej, dotknij mikrofonu jeszcze raz.
+Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Słuchanie odpowiedzi
-Dotknij Posłuchaj pod odpowiedzią albo Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
+Dotknij Posłuchaj pod odpowiedzią. Aby usłyszeć wszystko, dotknij przycisku z suwakami obok Wspólny plan, a potem Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
 ## Wyszukiwanie w sieci
-Dotknij przycisku z suwakami obok Wspólny plan i włącz Wyszukiwanie w sieci. Działa dla AI na twoim własnym kluczu i może kosztować dodatkowo. Źródła są wymienione pod odpowiedzią i każde możesz otworzyć dotknięciem.
+Wyszukiwanie w sieci jest włączone od początku. Działa z twoim kluczem do ChatGPT, Claude, Gemini, Perplexity, GPT-OSS lub Compound i może kosztować dodatkowo. Darmowy klucz Gemini nie pozwala wyszukiwać. Wyłączysz je przyciskiem z suwakami obok Wspólny plan. Źródła są wymienione pod odpowiedzią i każde możesz otworzyć dotknięciem.
 ## Jedna połączona odpowiedź
-Gdy odpowie więcej niż jedna AI, dotknij Połącz w jedną odpowiedź. Dostaniesz jedną odpowiedź złożoną ze wszystkich.
+Gdy odpowiedziała więcej niż jedna AI, dotknij przycisku z suwakami obok Wspólny plan, a potem Połącz w jedną odpowiedź. Dostaniesz jedną odpowiedź złożoną ze wszystkich.
 ## Sprawdzanie twierdzeń
-Dotknij Sprawdź twierdzenia, aby przejrzeć odpowiedzi pod kątem wątpliwych faktów. Strażnik robi to sam, gdy jest włączony. Jego uwagi to ostrzeżenia, a nie dowody, a każde sprawdzenie zużywa dodatkowe wiadomości. To, co ważne, sprawdź samodzielnie.
+Dotknij przycisku z suwakami obok Wspólny plan, a potem Sprawdź twierdzenia. Odpowiedzi zostaną przejrzane pod kątem wątpliwych faktów. Strażnik robi to sam, gdy jest włączony. Jego uwagi to ostrzeżenia, a nie dowody, a każde sprawdzenie zużywa dodatkowe wiadomości. To, co ważne, sprawdź samodzielnie.
 ## Czym jest Strażnik
 Strażnik szuka wątpliwych twierdzeń w najnowszych odpowiedziach AI. Wskazuje najwyżej trzy: twierdzenia bez poparcia, twierdzenia, które brzmią niepewnie, i kwestie, w których AI się nie zgadzają.
 Nie jest dodatkową AI i nie zajmuje miejsca. To drugie zadanie dla jednej z AI przy twoim stole. Aplikacja daje je pierwszej AI, która nie jest Główną AI, więc sprawdza ktoś inny niż główna.
@@ -184,7 +194,7 @@ Strażnik może przeoczyć błąd albo podważyć coś prawidłowego, więc brak
 ## Czaty tymczasowe
 Dotknij Czat tymczasowy, gdy nie chcesz czegoś zachować. Nie jest zapisywany i znika, gdy zamkniesz aplikację.
 ## Znajdowanie, zmiana nazwy i usuwanie czatów
-Twoje czaty są na liście w menu po lewej. Wpisz coś w Szukaj w czatach, aby znaleźć czat. Dotknij trzech kropek obok czatu, aby zmienić jego nazwę, przenieść go do projektu, zapisać lub usunąć. Usunięcia nie można cofnąć.
+Twoje czaty są na liście w menu po lewej. Aby znaleźć czat, dotknij lupy obok Ostatnie czaty i pisz. Dotknij trzech kropek obok czatu, aby zmienić jego nazwę, przenieść go do projektu, zapisać lub usunąć. Usunięcia nie można cofnąć.
 ## Zapisywanie czatu jako Word lub PDF
 Dotknij trzech kropek obok czatu, a potem Zapisz jako Word lub Zapisz jako PDF.
 Kopiuj cały czat: wybierz tylko tekst i źródła, tylko obrazy albo wszystko. Wszystko zapisuje się jako jeden plik ZIP w pobranych plikach, razem z obrazami, plikami i gotową pracą. Aplikacja najpierw pokazuje, ile miejsca to zajmie. Prywatne rozmowy nie są dołączane.
@@ -329,7 +339,7 @@ To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Lin
 1. Dotknij Rozmowa głosowa pod polem wiadomości.
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
-Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Twoich słów słucha usługa głosowa twojego telefonu. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku.
+Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
 Aby twoje AI przeczytały Dokument Google, Arkusz Google lub plik na GitHubie:
@@ -359,7 +369,7 @@ Aby przenieść czat, dotknij trzech kropek obok niego, a potem Przenieś do pro
 
 # Plany i limity
 ## Co daje darmowy plan
-Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania. Widzisz też reklamy.
+Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania. Mogą też pojawiać się reklamy.
 ## Gdy kończą się wiadomości lub czas
 Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mniej oraz gdy zostanie godzina lub mniej. Gdy jedno z nich się skończy, pole mówi, które. Wiadomości zaczynają się od nowa następnego dnia, a czas od nowa w poniedziałek. 20 wiadomości liczy się tylko dla ograniczonych darmowych AI. Płatny plan nie ma żadnego z tych limitów.
 ## Jak liczony jest aktywny czas
@@ -417,7 +427,7 @@ Sprawdź, czy twój e-mail jest dobrze wpisany, a potem zajrzyj do folderu ze sp
 ## Mój klucz nie jest przyjmowany
 Skopiuj cały klucz jeszcze raz, bez spacji. Sprawdź, czy na twoim koncie w tej firmie są środki. Jeśli nadal się nie uda, utwórz nowy klucz na jej stronie kluczy.
 ## Mikrofon nie działa
-Sprawdź, czy twoje urządzenie pozwala na pisanie głosem. W telefonie działa też mikrofon na klawiaturze.
+Sprawdź w ustawieniach urządzenia, czy CollabRater może używać mikrofonu. Na Androidzie potrzebujesz też klucza (GPT-OSS, ChatGPT). W telefonie działa też mikrofon na klawiaturze.
 ## Nie ma dźwięku
 Zwiększ głośność multimediów. Jeśli urządzenie nie ma głosów, dodaj jeden w ustawieniach zamiany tekstu na mowę.
 ## Moje czaty zniknęły

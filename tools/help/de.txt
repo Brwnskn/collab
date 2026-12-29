@@ -47,7 +47,7 @@ Du musst dir kein Passwort merken. An vollen Tagen müssen neue Leute vielleicht
 ## Auf einem anderen Gerät anmelden
 Installiere CollabRater dort, wähle „Ich habe schon ein Konto“ und gib dieselbe E-Mail-Adresse ein. Dein Tarif gilt auch dort. Deine Chats und Dokumente kommen nicht mit, denn sie bleiben auf dem Gerät, auf dem du sie erstellt hast. Um sie mitzunehmen, nutze „Sichern“ auf dem alten Gerät und „Wiederherstellen“ auf dem neuen.
 ## Dein erster Chat
-1. Wähle bis zu drei KIs aus der Liste oder behalte die drei, die schon gewählt sind.
+1. Tippe auf „Wähle deine KIs“, dann auf eine KI, und lade ihren Schlüssel. Danach sitzt sie an deinem Tisch.
 2. Schreib ins Nachrichtenfeld, was du möchtest.
 3. Tippe auf „Senden“.
 Die leitende KI antwortet für die Gruppe. Eine unterstützende KI meldet sich, wenn sie etwas ergänzen möchte oder anderer Meinung ist.
@@ -56,6 +56,7 @@ Die leitende KI antwortet für die Gruppe. Eine unterstützende KI meldet sich, 
 ## Den Runden Tisch verstehen
 Am Runden Tisch sitzt du mit bis zu drei KIs in einem Gespräch. Du bist Gastgeber. Du hast deshalb immer einen Platz und entscheidest, wer sonst noch dort sitzt.
 Öffne links das Menü, um zu sehen, wer am Tisch sitzt. Tippe auf „Runder Tisch“, um die Liste zu öffnen oder zu schließen. Die Zahl daneben zeigt, wie viele der drei KI-Plätze belegt sind.
+Am Computer oder auf einem quer gehaltenen Tablet ist links das Menü, in der Mitte der Chat und rechts deine fertige Arbeit.
 ## Kleine Bildschirme
 Auf einem kleinen Handy, oder wenn du das Handy quer hältst, siehst du immer nur einen Bildschirm. Öffnest du einen, schließt sich der vorige.
 1. Tippe oben auf die Personen, um den Runden Tisch zu öffnen. Er zeigt jede KI und was sie gerade tut.
@@ -68,7 +69,7 @@ Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeige
 Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
 Wenn zwei KIs am Tisch ähnlich aussehen, macht die App eine heller und eine dunkler. Bei drei oder mehr bittet sie dich, für eine davon eine andere Farbe zu wählen. Wenn du den Chat verlässt, bekommt jede KI ihre eigene Farbe zurück.
 ## Eine KI hinzufügen oder entfernen
-Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte acht.
+Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte acht.
 ## Die vier Tasten unter dem Namen einer KI
 Öffne das Menü und tippe unter dem Runden Tisch auf den Namen einer KI. Vier Tasten klappen auf. Du siehst sie auch, wenn du das Feld einer KI öffnest.
 Anweisungen: Sag der KI, was ihre Aufgabe in diesem Chat ist.
@@ -92,13 +93,19 @@ SEA-LION v4: Sprachen, Allgemeines. Beispiel: auf Thai, Indonesisch oder Vietnam
 Das sind allgemeine Stärken, keine Versprechen. Jede KI kann sich irren, also prüfe, was wichtig ist.
 Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.
 ## KIs mit kostenlosem Schlüssel
-Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. In den USA bekommst du kostenlose Schlüssel für Gemini, GPT-OSS 20B und Mistral Small. In Europa, Großbritannien und der Schweiz sind es GPT-OSS 20B und Mistral Small. In Südostasien gibt es zusätzlich SEA-LION.
+Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. In den USA bekommst du kostenlose Schlüssel für Gemini, GPT-OSS 20B und Mistral Small. In Europa, Großbritannien und der Schweiz sind es GPT-OSS 20B und Mistral Small. In Südostasien gibt es zusätzlich SEA-LION. In der Liste unter „Wähle deine KIs“ stehen zehn weitere. Jede ist mit „Kostenlos“ gekennzeichnet.
 Kostenlose Schlüssel haben Limits, die das Unternehmen festlegt. Ist eines erreicht, warte oder nutze eine andere KI.
 Google und Mistral dürfen verwenden, was du mit einem kostenlosen Schlüssel schreibst, um ihre KIs zu verbessern. Schick ihnen nichts Privates.
 ## Bezahlte KIs
-ChatGPT, Claude und Perplexity berechnen dir, was du mit deinem Schlüssel verbrauchst. In Europa, Großbritannien und der Schweiz gilt das auch für Gemini. Du bezahlst dieses Unternehmen direkt. CollabRater schlägt auf diese Rechnung nichts auf.
+ChatGPT, Claude und Perplexity berechnen dir, was du mit deinem Schlüssel verbrauchst. In Europa, Großbritannien und der Schweiz gilt das auch für Gemini. Du bezahlst dieses Unternehmen direkt. CollabRater schlägt auf diese Rechnung nichts auf. Auch die meisten anderen KIs in der Liste kosten Geld.
 ## Deine KIs wählen
-Öffne das Menü, tippe auf „Mehr“ und dann auf „KIs“. Oder tippe unter dem Runden Tisch auf „Wähle deine KIs“. Setze bis zu drei Haken, kostenlos und bezahlt beliebig gemischt. Zum Wechseln nimm erst einen Haken weg und setze dann den neuen.
+Tippe unter dem Runden Tisch auf „Wähle deine KIs“. Von der Seite schiebt sich eine Liste herein. Setze oben einen Haken bei den KIs, die du am Tisch haben möchtest.
+Darunter stehen alle anderen KIs. Tippe auf eine Region, um nur die KIs von dort zu sehen. Schalte „Nur mit kostenlosem Schlüssel“ ein, um nur die kostenlosen zu sehen.
+Tippe auf eine KI, hol dir ihren Schlüssel, füge ihn ein und tippe auf „Testen und speichern“. Ist der Tisch voll, entferne zuerst eine andere KI.
+CollabRater ist kein KI-Unternehmen und bezahlt keine KI-Dienste. Kosten sind Sache zwischen dir und dem Unternehmen.
+## Beliebige KI hinzufügen
+Fehlt eine KI? Wenn ihr Unternehmen eine Adresse für Apps hat, die wie die von OpenAI funktioniert, kannst du sie hier hinzufügen. Die Adresse und den Schlüssel bekommst du auf der Website des Unternehmens.
+Gib den Namen und die Adresse der KI ein und geh weiter. Füge dann deinen Schlüssel ein und tippe auf „Testen und speichern“.
 ## Die leitende KI wählen
 Die leitende KI antwortet für die Gruppe. So bekommst du eine klare Antwort statt drei. Tippe neben einer KI auf „Zur Leitung machen“, um zu wechseln. Du bist unsicher? Wähle unter „Leitende KI vorschlagen für“ die Art der Aufgabe, und CollabRater nimmt eine KI, die das gut kann.
 ## Jeder KI eine Aufgabe geben
@@ -123,6 +130,7 @@ SEA-LION: playground.sea-lion.ai. Kostenlos, mit Google-Anmeldung.
 ChatGPT: platform.openai.com/api-keys. Du bezahlst OpenAI.
 Claude: platform.claude.com/settings/keys. Du bezahlst Anthropic.
 Perplexity: www.perplexity.ai/account/api/keys. Du bezahlst Perplexity.
+Alle anderen KIs: Tippe in der Liste unter „Wähle deine KIs“ darauf. Die Taste dort öffnet die passende Schlüsselseite.
 ## Das Guthaben deines Claude-Tarifs nutzen
 Die Tarife Claude Max, Ultra und Team enthalten Guthaben, das du hier nutzen kannst: 100 $ im Monat bei Max, 200 $ bei Ultra und bis zu 500 $ gemeinsam bei Team. Claude Free und Pro enthalten es nicht. Wer neu abonniert, wartet 7 Tage.
 1. Öffne im Webbrowser claude.ai, dann „Settings“, dann „Billing“. In einem Team-Tarif öffnet ein Eigentümer „Organization settings“ und dann „Billing“.
@@ -149,6 +157,7 @@ CollabRater erfasst nicht, was die KI-Unternehmen dir berechnen, weil sich ihre 
 # Chatten
 ## Eine Nachricht senden
 Schreib ins Nachrichtenfeld und tippe auf „Senden“. Am Computer sendet die Eingabetaste, und Umschalt+Eingabe beginnt eine neue Zeile. Während die KIs arbeiten, wird aus „Senden“ die Taste „Stopp“.
+Tippe auf eine eigene Nachricht, dann siehst du „Kopieren“ und „Ändern und neu fragen“.
 ## Nur eine KI fragen
 Deine Nachrichten gehen an alle KIs am Tisch. Um nur eine zu fragen, tippe über dem Gespräch auf ihr Feld. Dann antwortet nur sie. Tippe noch einmal darauf, um wieder alle zu fragen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
 ## Eine Datei hinzufügen
@@ -159,15 +168,17 @@ Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video o
 3. Schreib, was du darüber wissen möchtest, und tippe auf „Senden“.
 Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
 ## Sprechen statt tippen
-Tippe auf das Mikrofon. Wenn es fragt, wähle „Schreiben, was ich sage“. Dann sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie.
+Tippe auf das Mikrofon im Nachrichtenfeld und sprich. Wenn du aufhörst, stehen deine Worte im Feld. Nichts wird gesendet, bis du auf „Senden“ tippst. Willst du früher fertig sein, tippe noch einmal auf das Mikrofon.
+Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Die Antworten anhören
-Tippe unter einer Antwort auf „Anhören“ oder auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
+Tippe unter einer Antwort auf „Anhören“. Um alles zu hören, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
+Auf Android kommen die Stimmen mit einem Mistral-Schlüssel von Mistral. Ohne ihn spricht die Stimme deines Geräts.
 ## Im Web suchen
-Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und schalte die Websuche ein. Sie funktioniert mit KIs über deinen eigenen Schlüssel und kann extra kosten. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
+Die Websuche ist von Anfang an eingeschaltet. Sie funktioniert mit deinem Schlüssel für ChatGPT, Claude, Gemini, Perplexity, GPT-OSS oder Compound und kann extra kosten. Mit einem kostenlosen Gemini-Schlüssel geht sie nicht. Zum Ausschalten tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
 ## Eine gemeinsame Antwort bekommen
-Wenn mehrere KIs geantwortet haben, tippe auf „Zu einer Antwort zusammenfassen“. Du bekommst eine einzige Antwort aus allen.
+Wenn mehr als eine KI geantwortet hat, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Zu einer Antwort zusammenfassen“. Du bekommst eine einzige Antwort aus allen.
 ## Die Aussagen prüfen
-Tippe auf „Aussagen prüfen“, um die Antworten nach zweifelhaften Angaben durchsehen zu lassen. Der Wachhund macht das von selbst, solange er eingeschaltet ist. Seine Hinweise sind Warnungen, keine Beweise, und jede Prüfung verbraucht zusätzliche Nachrichten. Prüfe alles Wichtige selbst.
+Tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Aussagen prüfen“. Die Antworten werden nach zweifelhaften Angaben durchgesehen. Der Wachhund macht das von selbst, solange er eingeschaltet ist. Seine Hinweise sind Warnungen, keine Beweise, und jede Prüfung verbraucht zusätzliche Nachrichten. Prüfe alles Wichtige selbst.
 ## Was der Wachhund ist
 Der Wachhund sucht in den neuesten Antworten der KIs nach zweifelhaften Aussagen. Er nennt bis zu drei: Aussagen ohne Beleg, Aussagen, die unsicher klingen, und Punkte, bei denen sich die KIs widersprechen.
 Er ist keine zusätzliche KI und braucht keinen Platz. Er ist eine zweite Aufgabe für eine der KIs an deinem Tisch. Die App gibt sie der ersten KI, die nicht die Leitende KI ist. So prüft jemand anderes als die Leitung.
@@ -183,7 +194,7 @@ Der Wachhund kann einen Fehler übersehen oder etwas Richtiges anzweifeln. Kein 
 ## Temporäre Chats
 Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wird nicht gespeichert und ist weg, wenn du die App schließt.
 ## Chats finden, umbenennen und löschen
-Deine Chats stehen links im Menü. Schreib etwas in „Chats durchsuchen“, um einen zu finden. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
+Deine Chats stehen links im Menü. Um einen zu finden, tippe auf die Lupe neben „Letzte Chats“ und schreib etwas. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
 ## Einen Chat als Word oder PDF speichern
 Tippe neben dem Chat auf die drei Punkte, dann auf „Als Word speichern“ oder „Als PDF speichern“.
 „Ganzen Chat kopieren“: Wähle nur Text und Quellen, nur die Bilder oder alles. Alles wird als eine ZIP-Datei in deinen Downloads gespeichert, mit Bildern, Dateien und fertigen Arbeiten. Die App zeigt vorher, wie viel Platz das braucht. Private Gespräche sind nicht dabei.
@@ -327,7 +338,7 @@ Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
 1. Tippe auf „Sprechen“ unter dem Nachrichtenfeld.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
-Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Deine Worte hört der Sprachdienst deines Geräts. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie.
+Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:
@@ -357,7 +368,7 @@ Um einen Chat zu verschieben, tippe auf die drei Punkte daneben und dann auf „
 
 # Tarife und Limits
 ## Was der kostenlose Tarif enthält
-Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt. Du siehst auch Anzeigen.
+Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt. Es kann auch Werbung erscheinen.
 ## Wenn Nachrichten oder Zeit zu Ende gehen
 Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten oder weniger übrig sind und wenn nur noch eine Stunde oder weniger übrig ist. Ist eines von beiden verbraucht, steht dort, welches. Nachrichten beginnen am nächsten Tag neu, die Zeit am Montag. Die 20 Nachrichten zählen nur für die begrenzten kostenlosen KIs. Der bezahlte Tarif hat keines dieser Limits.
 ## Wie aktive Zeit gezählt wird
@@ -415,7 +426,7 @@ Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und sieh dann im Spam-O
 ## Mein Schlüssel wird nicht angenommen
 Kopiere den ganzen Schlüssel noch einmal, ohne Leerzeichen. Prüfe, ob dein Konto bei diesem Unternehmen Guthaben hat. Klappt es immer noch nicht, erstelle auf der Schlüsselseite einen neuen.
 ## Das Mikrofon funktioniert nicht
-Prüfe, ob dein Gerät die Spracheingabe erlaubt. Auf dem Handy geht auch das Mikrofon auf der Tastatur.
+Prüfe in den Einstellungen deines Geräts, ob CollabRater das Mikrofon benutzen darf. Auf Android brauchst du außerdem einen Schlüssel (GPT-OSS, Mistral, ChatGPT). Auf dem Handy geht auch das Mikrofon auf der Tastatur.
 ## Es kommt kein Ton
 Stell die Medienlautstärke höher. Hat das Gerät keine Stimmen, füge in den Einstellungen für die Sprachausgabe eine hinzu.
 ## Meine Chats sind weg
