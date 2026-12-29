@@ -623,6 +623,9 @@
 642|1. Pasirink savo DI.\n2. Parašyk klausimą arba paliesk Kalbėtis ir jį pasakyk.\n3. DI atsako čia. Baigtas darbas matomas dešinėje, o telefone – už mygtuko su dėže.
 643|„Mistral“ su tavo raktu ir atsakymus paverčia kalba.
 644|Kad tave girdėtų, CollabRater reikia GPT-OSS rakto. Jis nemokamas.
+645|CollabRater paverčia tavo balsą žodžiais šiame įrenginyje. Garsas niekada jo nepalieka.
+646|Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
+647|Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

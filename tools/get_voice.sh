@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Fetches CollabRater's own ear and voice into app/assets/voice. A build runs it first. With a folder's name it puts them there instead.
+# The fingerprints make sure that nobody has swapped the files.
+set -euo pipefail
+here=$(cd "$(dirname "$0")/.." && pwd)
+to=${1:-$here/app/assets/voice}
+from=https://github.com/k2-fsa/sherpa-onnx/releases/download
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+mkdir -p "$to"
+fetch() { # name, folder, fingerprint
+  curl -fsSL --retry 4 "$from/$2/$1.tar.bz2" -o "$work/$1.tar.bz2"
+  if command -v sha256sum > /dev/null; then sum=$(sha256sum "$work/$1.tar.bz2"); else sum=$(shasum -a 256 "$work/$1.tar.bz2"); fi
+  [ "${sum%% *}" = "$3" ] || { echo "$1 is not the file it should be"; exit 1; }
+  tar xjf "$work/$1.tar.bz2" -C "$work"
+}
+ear=sherpa-onnx-moonshine-tiny-en-quantized-2026-02-27
+voice=sherpa-onnx-supertonic-3-tts-int8-2026-05-11
+fetch $ear asr-models 9ec31b342d8fa3240c3b81b8f82e1cf7e3ac467c93ca5a999b741d5887164f8d
+fetch $voice tts-models 82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427
+cp "$work/$ear/encoder_model.ort" "$to/ear-encoder.ort"
+cp "$work/$ear/decoder_model_merged.ort" "$to/ear-decoder.ort"
+cp "$work/$ear/tokens.txt" "$to/ear-tokens.txt"
+cp "$work/$voice/duration_predictor.int8.onnx" "$to/voice-duration.onnx"
+cp "$work/$voice/text_encoder.int8.onnx" "$to/voice-text.onnx"
+cp "$work/$voice/vector_estimator.int8.onnx" "$to/voice-estimator.onnx"
+cp "$work/$voice/vocoder.int8.onnx" "$to/voice-vocoder.onnx"
+cp "$work/$voice/tts.json" "$to/voice-tts.json"
+cp "$work/$voice/unicode_indexer.bin" "$to/voice-letters.bin"
+cp "$work/$voice/voice.bin" "$to/voice-styles.bin"
+du -sh "$to"

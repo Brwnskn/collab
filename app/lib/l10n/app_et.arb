@@ -625,5 +625,8 @@
   "webWho": "Ilma, uudiste ja hindade jaoks on vaja TI-d, mis oskab otsida: GPT-OSS ja Compound (mõlemad tasuta), ChatGPT, Claude, Perplexity või tasulise võtmega Gemini. Tasulise võtmega võib otsing lisaraha maksta.",
   "howTo": "1. Vali oma TI-d.\n2. Kirjuta küsimus või puuduta Räägi ja ütle see.\n3. TI-d vastavad siin. Valmis töö on paremal, telefonis kastiga nupu taga.",
   "speakNoticeKey": "Mistral muudab sinu võtmega ka vastused kõneks.",
-  "voiceKey": "Et sind kuulda, vajab CollabRater GPT-OSS-i võtit. See on tasuta."
+  "voiceKey": "Et sind kuulda, vajab CollabRater GPT-OSS-i võtit. See on tasuta.",
+  "hearInside": "CollabRater muudab sinu hääle sõnadeks selles seadmes. Heli ei lahku siit kunagi.",
+  "speakInside": "Vastused loeb selles seadmes ette arvutihääl.",
+  "talkTimes": "Viimane jutuajamine, sekundites pärast seda, kui lõpetasid rääkimise. Sinu sõnad: {words}. Esimene vastus: {answer}. Esimene heli: {sound}."
 }

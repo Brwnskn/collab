@@ -625,5 +625,8 @@
   "webWho": "Sää, uutiset ja hinnat vaativat tekoälyn, joka osaa hakea: GPT-OSS ja Compound (molemmat ilmaisia), ChatGPT, Claude, Perplexity tai Gemini maksullisella avaimella. Maksullisella avaimella haku voi maksaa lisää.",
   "howTo": "1. Valitse tekoälysi.\n2. Kirjoita kysymyksesi tai napauta Puhu ja sano se.\n3. Tekoälyt vastaavat tässä. Valmiit työt näkyvät oikealla tai puhelimessa laatikkopainikkeen takana.",
   "speakNoticeKey": "Mistral muuttaa myös vastaukset puheeksi avaimellasi.",
-  "voiceKey": "Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen."
+  "voiceKey": "Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen.",
+  "hearInside": "CollabRater muuttaa puheesi sanoiksi tässä laitteessa. Ääni ei koskaan poistu siitä.",
+  "speakInside": "Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.",
+  "talkTimes": "Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}."
 }

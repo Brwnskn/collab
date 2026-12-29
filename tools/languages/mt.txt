@@ -623,6 +623,9 @@
 642|1. Agħżel l-IA tiegħek.\n2. Ikteb il-mistoqsija, jew agħfas Tkellem u għidha.\n3. L-IA jirrispondu hawn. Ix-xogħol lest jidher fuq il-lemin, jew wara l-buttuna tal-kaxxa fuq it-telefown.
 643|Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek.
 644|Biex jismagħek, CollabRater jeħtieġ ċavetta għal GPT-OSS. Hija b’xejn.
+645|CollabRater ibiddel leħnek fi kliem fuq dan l-apparat. Il-ħoss qatt ma joħroġ minnu.
+646|Ir-risposti jinqraw fuq dan l-apparat minn leħen magħmul minn kompjuter.
+647|L-aħħar taħdita, f’sekondi wara li waqaft titkellem. Kliemek: {words}. L-ewwel risposta: {answer}. L-ewwel ħoss: {sound}.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

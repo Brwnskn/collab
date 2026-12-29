@@ -623,6 +623,9 @@
 642|1. Alege-ți IA-urile.\n2. Scrie întrebarea sau apasă pe Vorbește și spune-o.\n3. IA-urile răspund aici. Lucrările terminate apar în dreapta sau, pe telefon, în spatele butonului cu cutia.
 643|Mistral transformă și răspunsurile în vorbire, cu cheia ta.
 644|Ca să te audă, CollabRater are nevoie de o cheie pentru GPT-OSS. Este gratuită.
+645|CollabRater îți transformă vocea în cuvinte pe acest dispozitiv. Sunetul nu îl părăsește niciodată.
+646|Răspunsurile sunt citite pe acest dispozitiv de o voce creată de calculator.
+647|Ultima convorbire, în secunde după ce te-ai oprit din vorbit. Cuvintele tale: {words}. Primul răspuns: {answer}. Primul sunet: {sound}.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

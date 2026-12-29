@@ -623,6 +623,9 @@
 642|1. Wybierz swoje AI.\n2. Napisz pytanie albo dotknij Rozmowa głosowa i je powiedz.\n3. AI odpowiadają tutaj. Gotowa praca jest po prawej, a na telefonie pod przyciskiem z pudełkiem.
 643|Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
 644|Aby cię słyszeć, CollabRater potrzebuje klucza do GPT-OSS. Jest darmowy.
+645|CollabRater zamienia twój głos na słowa na tym urządzeniu. Dźwięk nigdy go nie opuszcza.
+646|Odpowiedzi czyta na tym urządzeniu głos stworzony przez komputer.
+647|Ostatnia rozmowa, w sekundach od chwili, gdy przestajesz mówić. Twoje słowa: {words}. Pierwsza odpowiedź: {answer}. Pierwszy dźwięk: {sound}.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

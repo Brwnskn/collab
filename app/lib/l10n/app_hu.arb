@@ -625,5 +625,8 @@
   "webWho": "Az időjáráshoz, a hírekhez és az árakhoz olyan MI kell, amely tud keresni: GPT-OSS és Compound (mindkettő ingyenes), ChatGPT, Claude, Perplexity vagy Gemini fizetős kulccsal. Fizetős kulccsal a keresés külön pénzbe kerülhet.",
   "howTo": "1. Válaszd ki az MI-idet.\n2. Írd le a kérdésed, vagy koppints a Beszélgetés hangban gombra, és mondd ki.\n3. Az MI-k itt válaszolnak. A kész munka jobb oldalon látszik, telefonon a dobozos gomb mögött.",
   "speakNoticeKey": "A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.",
-  "voiceKey": "Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes."
+  "voiceKey": "Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes.",
+  "hearInside": "A CollabRater ezen az eszközön alakítja szavakká a hangodat. A hang soha nem hagyja el.",
+  "speakInside": "A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.",
+  "talkTimes": "Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}."
 }

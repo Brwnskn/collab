@@ -623,6 +623,9 @@
 642|1. Vyber si AI.\n2. Napíš otázku, alebo ťukni na Rozhovor a povedz ju.\n3. AI odpovedajú tu. Hotová práca je vpravo, na telefóne za tlačidlom so škatuľou.
 643|Mistral s tvojím kľúčom mení na reč aj odpovede.
 644|Aby ťa CollabRater počul, potrebuje kľúč pre GPT-OSS. Je bezplatný.
+645|CollabRater premieňa tvoj hlas na slová v tomto zariadení. Zvuk ho nikdy neopustí.
+646|Odpovede číta v tomto zariadení hlas vytvorený počítačom.
+647|Posledný rozhovor, v sekundách po tvojom poslednom slove. Tvoje slová: {words}. Prvá odpoveď: {answer}. Prvý zvuk: {sound}.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

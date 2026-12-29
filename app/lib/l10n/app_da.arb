@@ -625,5 +625,8 @@
   "webWho": "Vejr, nyheder og priser kræver en AI, der kan søge: GPT-OSS og Compound (begge gratis), ChatGPT, Claude, Perplexity eller Gemini med en betalt nøgle. Med en betalt nøgle kan en søgning koste ekstra.",
   "howTo": "1. Vælg dine AI’er.\n2. Skriv dit spørgsmål, eller tryk på Tal sammen, og sig det.\n3. AI’erne svarer her. Færdigt arbejde står til højre, eller bag knappen med kassen på en telefon.",
   "speakNoticeKey": "Mistral laver også svarene om til tale med din nøgle.",
-  "voiceKey": "For at høre dig skal CollabRater bruge en nøgle til GPT-OSS. Den er gratis."
+  "voiceKey": "For at høre dig skal CollabRater bruge en nøgle til GPT-OSS. Den er gratis.",
+  "hearInside": "CollabRater laver din stemme om til ord på denne enhed. Lyden forlader den aldrig.",
+  "speakInside": "Svarene bliver læst op på denne enhed af en computerskabt stemme.",
+  "talkTimes": "Seneste samtale, i sekunder efter at du holdt op med at tale. Dine ord: {words}. Første svar: {answer}. Første lyd: {sound}."
 }

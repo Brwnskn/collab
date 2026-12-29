@@ -625,5 +625,8 @@
   "webWho": "Hava durumu, haberler ve fiyatlar için arama yapabilen bir yapay zekâ gerekir: GPT-OSS ve Compound (ikisi de ücretsiz), ChatGPT, Claude, Perplexity veya ücretli anahtarla Gemini. Ücretli anahtarla arama ek ücrete yol açabilir.",
   "howTo": "1. Yapay zekâlarını seç.\n2. Sorunu yaz veya Konuşma’ya dokunup söyle.\n3. Yapay zekâlar burada yanıt verir. Biten işler sağda, telefonda ise kutulu düğmenin arkasındadır.",
   "speakNoticeKey": "Mistral, senin anahtarınla yanıtları da sese çevirir.",
-  "voiceKey": "CollabRater’ın seni duyması için bir GPT-OSS anahtarı gerekir. Ücretsizdir."
+  "voiceKey": "CollabRater’ın seni duyması için bir GPT-OSS anahtarı gerekir. Ücretsizdir.",
+  "hearInside": "CollabRater sesini bu cihazda yazıya çevirir. Ses cihazdan hiç çıkmaz.",
+  "speakInside": "Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.",
+  "talkTimes": "Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}."
 }

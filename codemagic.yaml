@@ -12,6 +12,9 @@ workflows:
     scripts:
       - name: Get what the app needs
         script: flutter pub get && flutter gen-l10n
+      # The app's own ear and voice, about 180 MB. Without them the copy would need a key to hear.
+      - name: Get the ear and the voice
+        script: ../tools/get_voice.sh
       # A failed check does not hold back the copy, because Carl wants to look at it. The logs say what failed.
       - name: Check the code and the languages
         ignore_failure: true
@@ -33,7 +36,7 @@ workflows:
         script: |
           set -o pipefail
           mkdir -p build/logs
-          flutter build apk --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM= 2>&1 | tee build/logs/build.txt
+          flutter build apk --release --target-platform android-arm,android-arm64 --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM= 2>&1 | tee build/logs/build.txt
           mkdir -p build/copy
           cp build/app/outputs/flutter-apk/app-release.apk build/copy/CollabRater-Android-test-copy.apk
       - name: Files for Google's real phones

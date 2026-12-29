@@ -627,6 +627,9 @@
 642|1. Escolhe as tuas IA.\n2. Escreve a tua pergunta, ou toca em Conversar e diz.\n3. As IA respondem aqui. O trabalho terminado aparece à direita, ou atrás do botão da caixa num telemóvel.
 643|A Mistral também transforma as respostas em voz, com a tua chave.
 644|Para te ouvir, o CollabRater precisa de uma chave do GPT-OSS. É grátis.
+645|O CollabRater transforma a tua voz em palavras neste dispositivo. O som nunca sai dele.
+646|As respostas são lidas neste dispositivo por uma voz criada por computador.
+647|Última conversa, em segundos depois de parares de falar. As tuas palavras: {words}. Primeira resposta: {answer}. Primeiro som: {sound}.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

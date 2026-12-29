@@ -627,6 +627,9 @@
 642|1. Kies je AI’s.\n2. Schrijf je vraag, of tik op Praten en zeg hem.\n3. De AI’s antwoorden hier. Afgerond werk staat rechts, of op een telefoon achter de knop met de doos.
 643|Mistral zet ook de antwoorden om in spraak, met jouw sleutel.
 644|Om je te horen heeft CollabRater een sleutel voor GPT-OSS nodig. Die is gratis.
+645|CollabRater maakt op dit apparaat van je stem woorden. Het geluid gaat er nooit vanaf.
+646|De antwoorden worden op dit apparaat voorgelezen door een computerstem.
+647|Laatste gesprek, in seconden nadat je ophield met praten. Je woorden: {words}. Eerste antwoord: {answer}. Eerste geluid: {sound}.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

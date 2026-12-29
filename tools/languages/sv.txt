@@ -623,6 +623,9 @@
 642|1. Välj dina AI:er.\n2. Skriv din fråga, eller tryck på Prata och säg den.\n3. AI:erna svarar här. Färdigt arbete visas till höger, eller bakom knappen med lådan på en telefon.
 643|Mistral gör också om svaren till tal med din nyckel.
 644|För att höra dig behöver CollabRater en nyckel till GPT-OSS. Den är gratis.
+645|CollabRater gör om din röst till ord på den här enheten. Ljudet lämnar den aldrig.
+646|Svaren läses upp på den här enheten av en datorskapad röst.
+647|Senaste samtalet, i sekunder efter att du slutade tala. Dina ord: {words}. Första svaret: {answer}. Första ljudet: {sound}.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

@@ -625,5 +625,8 @@
   "webWho": "Za vrijeme, vijesti i cijene treba AI koji zna pretraživati: GPT-OSS i Compound (oba besplatna), ChatGPT, Claude, Perplexity ili Gemini s plaćenim ključem. S plaćenim ključem pretraživanje može stajati dodatno.",
   "howTo": "1. Odaberi svoje AI.\n2. Napiši pitanje ili dodirni Razgovaraj i izgovori ga.\n3. AI odgovaraju ovdje. Gotov rad je desno, a na telefonu iza gumba s kutijom.",
   "speakNoticeKey": "Mistral s tvojim ključem i odgovore pretvara u govor.",
-  "voiceKey": "Da bi te čuo, CollabRater treba ključ za GPT-OSS. Besplatan je."
+  "voiceKey": "Da bi te čuo, CollabRater treba ključ za GPT-OSS. Besplatan je.",
+  "hearInside": "CollabRater pretvara tvoj glas u riječi na ovom uređaju. Zvuk ga nikad ne napušta.",
+  "speakInside": "Odgovore na ovom uređaju čita glas koji je stvorilo računalo.",
+  "talkTimes": "Zadnji razgovor, u sekundama nakon što prestaneš govoriti. Tvoje riječi: {words}. Prvi odgovor: {answer}. Prvi zvuk: {sound}."
 }

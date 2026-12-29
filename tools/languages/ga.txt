@@ -623,6 +623,9 @@
 642|1. Roghnaigh do chuid IS.\n2. Scríobh do cheist, nó tapáil Caint agus abair í.\n3. Freagraíonn na IS anseo. Tá obair chríochnaithe ar dheis, nó taobh thiar den chnaipe leis an mbosca ar ghuthán.
 643|Déanann Mistral caint de na freagraí freisin, le d’eochair.
 644|Chun tú a chloisteáil, teastaíonn eochair GPT-OSS ó CollabRater. Tá sí saor in aisce.
+645|Déanann CollabRater focail de do ghuth ar an ngléas seo. Ní fhágann an fhuaim an gléas riamh.
+646|Léitear na freagraí os ard ar an ngléas seo le guth a rinne ríomhaire.
+647|An chaint dheireanach, i soicindí tar éis duit stopadh ag labhairt. Do chuid focal: {words}. An chéad fhreagra: {answer}. An chéad fhuaim: {sound}.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

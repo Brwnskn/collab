@@ -619,6 +619,9 @@
 642|1. Yapay zekâlarını seç.\n2. Sorunu yaz veya Konuşma’ya dokunup söyle.\n3. Yapay zekâlar burada yanıt verir. Biten işler sağda, telefonda ise kutulu düğmenin arkasındadır.
 643|Mistral, senin anahtarınla yanıtları da sese çevirir.
 644|CollabRater’ın seni duyması için bir GPT-OSS anahtarı gerekir. Ücretsizdir.
+645|CollabRater sesini bu cihazda yazıya çevirir. Ses cihazdan hiç çıkmaz.
+646|Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
+647|Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

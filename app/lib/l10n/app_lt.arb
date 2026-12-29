@@ -625,5 +625,8 @@
   "webWho": "Orams, naujienoms ir kainoms reikia DI, kuris moka ieškoti: GPT-OSS ir Compound (abu nemokami), ChatGPT, Claude, Perplexity arba Gemini su mokamu raktu. Su mokamu raktu paieška gali kainuoti papildomai.",
   "howTo": "1. Pasirink savo DI.\n2. Parašyk klausimą arba paliesk Kalbėtis ir jį pasakyk.\n3. DI atsako čia. Baigtas darbas matomas dešinėje, o telefone – už mygtuko su dėže.",
   "speakNoticeKey": "„Mistral“ su tavo raktu ir atsakymus paverčia kalba.",
-  "voiceKey": "Kad tave girdėtų, CollabRater reikia GPT-OSS rakto. Jis nemokamas."
+  "voiceKey": "Kad tave girdėtų, CollabRater reikia GPT-OSS rakto. Jis nemokamas.",
+  "hearInside": "CollabRater paverčia tavo balsą žodžiais šiame įrenginyje. Garsas niekada jo nepalieka.",
+  "speakInside": "Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.",
+  "talkTimes": "Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}."
 }

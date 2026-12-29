@@ -625,5 +625,8 @@
   "webWho": "O tempo, as notícias e os preços precisam de uma IA que saiba pesquisar: GPT-OSS e Compound (ambas grátis), ChatGPT, Claude, Perplexity ou Gemini com uma chave paga. Com uma chave paga, uma pesquisa pode custar mais.",
   "howTo": "1. Escolhe as tuas IA.\n2. Escreve a tua pergunta, ou toca em Conversar e diz.\n3. As IA respondem aqui. O trabalho terminado aparece à direita, ou atrás do botão da caixa num telemóvel.",
   "speakNoticeKey": "A Mistral também transforma as respostas em voz, com a tua chave.",
-  "voiceKey": "Para te ouvir, o CollabRater precisa de uma chave do GPT-OSS. É grátis."
+  "voiceKey": "Para te ouvir, o CollabRater precisa de uma chave do GPT-OSS. É grátis.",
+  "hearInside": "O CollabRater transforma a tua voz em palavras neste dispositivo. O som nunca sai dele.",
+  "speakInside": "As respostas são lidas neste dispositivo por uma voz criada por computador.",
+  "talkTimes": "Última conversa, em segundos depois de parares de falar. As tuas palavras: {words}. Primeira resposta: {answer}. Primeiro som: {sound}."
 }

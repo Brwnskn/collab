@@ -625,5 +625,8 @@
   "webWho": "Laikapstākļiem, ziņām un cenām vajag MI, kas prot meklēt: GPT-OSS un Compound (abi bez maksas), ChatGPT, Claude, Perplexity vai Gemini ar maksas atslēgu. Ar maksas atslēgu meklēšana var maksāt papildus.",
   "howTo": "1. Izvēlies savus MI.\n2. Uzraksti jautājumu vai pieskaries Runāt un pasaki to.\n3. MI atbild šeit. Pabeigtais darbs ir labajā pusē, bet tālrunī – aiz pogas ar kasti.",
   "speakNoticeKey": "Mistral ar tavu atslēgu arī atbildes pārvērš runā.",
-  "voiceKey": "Lai tevi dzirdētu, CollabRater vajag GPT-OSS atslēgu. Tā ir bez maksas."
+  "voiceKey": "Lai tevi dzirdētu, CollabRater vajag GPT-OSS atslēgu. Tā ir bez maksas.",
+  "hearInside": "CollabRater pārvērš tavu balsi vārdos šajā ierīcē. Skaņa to nekad neatstāj.",
+  "speakInside": "Atbildes šajā ierīcē nolasa datora radīta balss.",
+  "talkTimes": "Pēdējā saruna, sekundēs pēc tam, kad beidzi runāt. Tavi vārdi: {words}. Pirmā atbilde: {answer}. Pirmā skaņa: {sound}."
 }

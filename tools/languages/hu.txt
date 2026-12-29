@@ -623,6 +623,9 @@
 642|1. Válaszd ki az MI-idet.\n2. Írd le a kérdésed, vagy koppints a Beszélgetés hangban gombra, és mondd ki.\n3. Az MI-k itt válaszolnak. A kész munka jobb oldalon látszik, telefonon a dobozos gomb mögött.
 643|A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.
 644|Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes.
+645|A CollabRater ezen az eszközön alakítja szavakká a hangodat. A hang soha nem hagyja el.
+646|A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
+647|Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

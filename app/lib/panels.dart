@@ -21,6 +21,7 @@ import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'ui.dart';
+import 'voice.dart' show talkTimes;
 import 'windows.dart';
 import 'workspace.dart';
 
@@ -1001,6 +1002,8 @@ class CrisisCard extends StatelessWidget {
 
 // --- Test tools, in test copies only ---
 
+String _seconds(Duration? d) => d == null ? '–' : (d.inMilliseconds / 1000).toStringAsFixed(1);
+
 Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
       context,
       T.of(context).testTools,
@@ -1011,6 +1014,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
           final lead = w.current!.lead;
           return Gap([
             Text(t.testToolsBody),
+            if (talkTimes.words != null) Text(t.talkTimes(_seconds(talkTimes.words), _seconds(talkTimes.answer), _seconds(talkTimes.sound)), key: const Key('talkTimes')),
             OutlinedButton(
                 onPressed: () {
                   w.usage.messages = Usage.messagesPerDay;

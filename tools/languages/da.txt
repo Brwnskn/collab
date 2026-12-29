@@ -623,6 +623,9 @@
 642|1. Vælg dine AI’er.\n2. Skriv dit spørgsmål, eller tryk på Tal sammen, og sig det.\n3. AI’erne svarer her. Færdigt arbejde står til højre, eller bag knappen med kassen på en telefon.
 643|Mistral laver også svarene om til tale med din nøgle.
 644|For at høre dig skal CollabRater bruge en nøgle til GPT-OSS. Den er gratis.
+645|CollabRater laver din stemme om til ord på denne enhed. Lyden forlader den aldrig.
+646|Svarene bliver læst op på denne enhed af en computerskabt stemme.
+647|Seneste samtale, i sekunder efter at du holdt op med at tale. Dine ord: {words}. Første svar: {answer}. Første lyd: {sound}.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

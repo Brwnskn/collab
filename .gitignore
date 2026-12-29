@@ -3,3 +3,5 @@ node_modules/
 .env
 *.db
 .wrangler/
+app/assets/voice/*
+!app/assets/voice/README.txt

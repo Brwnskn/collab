@@ -642,3 +642,6 @@ webWho
 howTo
 speakNoticeKey
 voiceKey
+hearInside
+speakInside
+talkTimes

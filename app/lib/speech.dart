@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart' show Uint8List, ValueNotifier;
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'linux.dart';
+import 'voice.dart' show talkTimes;
 
 /// Picks the voices worth offering on Android and Linux, which list hundreds in every language.
 /// Only the user's language, and only voices that work without sending the words away.
@@ -175,7 +176,7 @@ class Speech {
       final shared = _voices.length < team.length && name == null;
       await tts.setPitch(shared ? const [1.0, 1.35, 0.7, 1.2, 0.85][at % 5] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
-      for (final part in from == 0 ? spokenParts(line.text) : spokenParts(line.text, most: _short).skip(from)) {
+      for (final part in from == 0 ? spokenParts(line.text) : pieces(line.text).skip(from)) {
         if (_stopped || mine != _reading) return;
         speaking.value = line.ai;
         // A voice that never says it is done must not hold up the rest, or a talk. Slow voices say about 5 letters a second.
@@ -192,12 +193,21 @@ class Speech {
   /// Short pieces, so the first words come soon.
   static const _short = 220;
 
+  /// The first sentence goes on its own, because a short piece is ready sooner. The others are made while it plays.
+  static List<String> pieces(String text) {
+    final parts = spokenParts(text, most: _short);
+    if (parts.isEmpty) return parts;
+    final end = RegExp(r'[.!?]\s+|[。！？।]\s*').firstMatch(parts.first);
+    if (end == null || end.start < 12 || end.end >= parts.first.length) return parts;
+    return [parts.first.substring(0, end.end).trim(), parts.first.substring(end.end).trim(), ...parts.skip(1)];
+  }
+
   /// Reads with CollabRater's own voice. The next piece is made while this one plays.
   /// Returns -1 when all of it was read, or how many pieces were, so the device's voice can read the rest.
   Future<int> _readOwn(String ai, String text, int at, double speed, int mine) async {
     final voice = own;
     if (voice == null) return 0;
-    final parts = spokenParts(text, most: _short);
+    final parts = pieces(text);
     Future<Uint8List?>? next;
     for (var i = 0; i < parts.length; i++) {
       final sound = await (next ?? voice.make(parts[i], at));
@@ -205,6 +215,7 @@ class Speech {
       if (sound == null) return i;
       next = i + 1 < parts.length ? voice.make(parts[i + 1], at) : null;
       speaking.value = ai;
+      talkTimes.gotSound();
       if (!await voice.play(sound, speed)) return _stopped || mine != _reading ? -1 : i;
     }
     return -1;

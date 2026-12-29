@@ -625,5 +625,8 @@
   "webWho": "La météo, les nouvelles et les prix demandent une IA qui sait chercher : GPT-OSS et Compound (gratuites toutes les deux), ChatGPT, Claude, Perplexity, ou Gemini avec une clé payante. Avec une clé payante, une recherche peut coûter un supplément.",
   "howTo": "1. Choisis tes IA.\n2. Écris ta question, ou touche Conversation vocale et pose-la.\n3. Les IA répondent ici. Le travail terminé s’affiche à droite, ou derrière le bouton en forme de boîte sur un téléphone.",
   "speakNoticeKey": "Mistral transforme aussi les réponses en parole, avec ta clé.",
-  "voiceKey": "Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite."
+  "voiceKey": "Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite.",
+  "hearInside": "CollabRater transforme ta voix en mots sur cet appareil. Le son n’en sort jamais.",
+  "speakInside": "Les réponses sont lues sur cet appareil par une voix créée par ordinateur.",
+  "talkTimes": "Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}."
 }

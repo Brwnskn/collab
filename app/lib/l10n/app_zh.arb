@@ -625,5 +625,8 @@
   "webWho": "天气、新闻和价格需要能搜索的 AI：GPT-OSS 和 Compound（都免费）、ChatGPT、Claude、Perplexity，或使用付费密钥的 Gemini。使用付费密钥时，搜索可能另外收费。",
   "howTo": "1. 选择你的 AI。\n2. 写下问题，或点“对话”说出来。\n3. AI 会在这里回答。完成的工作显示在右侧，在手机上则在盒子按钮里。",
   "speakNoticeKey": "Mistral 还会用你的密钥把回答转成语音。",
-  "voiceKey": "CollabRater 需要 GPT-OSS 的密钥才能听到你说话。它是免费的。"
+  "voiceKey": "CollabRater 需要 GPT-OSS 的密钥才能听到你说话。它是免费的。",
+  "hearInside": "CollabRater 就在这台设备上把你的声音转成文字。声音从不离开设备。",
+  "speakInside": "回答由这台设备用电脑合成的声音朗读。",
+  "talkTimes": "上次对话（你说完后的秒数）。你的话：{words}。第一个回答：{answer}。第一个声音：{sound}。"
 }

@@ -570,3 +570,6 @@ webWho|Weather, news and prices need an AI that can search: GPT-OSS and Compound
 howTo|1. Choose your AIs.\n2. Write your question, or tap Talk and say it.\n3. The AIs answer here. Finished work shows on the right, or behind the box button on a phone.|1. Wähle deine KIs.\n2. Schreib deine Frage oder tippe auf Sprechen und sag sie.\n3. Die KIs antworten hier. Fertige Arbeit steht rechts, auf dem Handy hinter dem Knopf mit der Kiste.
 speakNoticeKey|Mistral also turns the answers into speech, with your key.|Mistral macht mit deinem Schlüssel auch aus den Antworten gesprochene Worte.
 voiceKey|To hear you, CollabRater needs a key for GPT-OSS. It is free.|Damit CollabRater dich hören kann, braucht es einen Schlüssel für GPT-OSS. Er ist kostenlos.
+hearInside|CollabRater turns your voice into words on this device. The sound never leaves it.|CollabRater macht auf diesem Gerät aus deiner Stimme Worte. Der Ton verlässt es nie.
+speakInside|The answers are spoken on this device, by a voice made by a computer.|Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
+talkTimes|Last talk, in seconds after you stopped speaking. Your words: {words}. First answer: {answer}. First sound: {sound}.|Letztes Gespräch, in Sekunden nach deinem letzten Wort. Deine Worte: {words}. Erste Antwort: {answer}. Erster Ton: {sound}.

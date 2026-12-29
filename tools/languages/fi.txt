@@ -623,6 +623,9 @@
 642|1. Valitse tekoälysi.\n2. Kirjoita kysymyksesi tai napauta Puhu ja sano se.\n3. Tekoälyt vastaavat tässä. Valmiit työt näkyvät oikealla tai puhelimessa laatikkopainikkeen takana.
 643|Mistral muuttaa myös vastaukset puheeksi avaimellasi.
 644|Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen.
+645|CollabRater muuttaa puheesi sanoiksi tässä laitteessa. Ääni ei koskaan poistu siitä.
+646|Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
+647|Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

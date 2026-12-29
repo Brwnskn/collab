@@ -29,6 +29,8 @@ dependencies:
   # Newer copies of image do not match the zip package that pdf needs.
   image: '>=4.3.0 <4.9.0'
   pdf: ^3.11.0
+  # The ear and the voice inside the app. Version 2 and newer have no GPL parts in them, older ones do.
+  sherpa_onnx: ^2.0.3
   url_launcher: ^6.3.0
   xml: ^6.5.0
 
@@ -45,6 +47,7 @@ flutter:
     - assets/opening.png
     - assets/fonts/LICENSE.txt
     - assets/faces/
+    - assets/voice/
   generate: true
   # Drawn to be easy to read. Letters it does not have, such as Chinese, come from the device.
   # Keep this last: tools/open_fonts.py and tools/make_android.sh add to it.

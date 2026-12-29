@@ -27,6 +27,7 @@ import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
 import 'ui.dart';
+import 'voice.dart';
 import 'windows.dart';
 import 'workspace.dart';
 
@@ -179,6 +180,11 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void initState() {
     super.initState();
+    if (Platform.isAndroid) {
+      unawaited(insideVoice.here.then((here) {
+        if (mounted) _inside = here;
+      }));
+    }
     _life = AppLifecycleListener(
       onInactive: () => _away = DateTime.now(),
       onResume: () {
@@ -204,6 +210,7 @@ class _MainScreenState extends State<MainScreen> {
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
       if (_talking) {
+        talkTimes.gotAnswer();
         final talk = _talks;
         _saying = _saying.then((_) => _talking && talk == _talks ? _read([m]) : null);
       } else if (w.settings.readAloud) {
@@ -281,8 +288,15 @@ class _MainScreenState extends State<MainScreen> {
   void _ownVoice() {
     final language = Localizations.localeOf(context).languageCode;
     final voice = Platform.isAndroid ? w.voiceFor(language) : null;
-    speech.own = voice == null ? null : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
+    speech.own = _inside && speaksInside.contains(language)
+        ? (make: (text, who) => insideVoice.say(text, language, who), play: speakSound, stop: stopPlaying)
+        : voice == null
+            ? null
+            : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
   }
+
+  /// True when this copy of the app has its own ear and voice in it. For now that is on Android.
+  bool _inside = false;
 
   Future<void> _read(List<Message> messages) {
     _ownVoice();
@@ -339,11 +353,28 @@ class _MainScreenState extends State<MainScreen> {
   Future<String?> _hear(String language) async {
     final code = language.split('-').first;
     if (!Platform.isAndroid) return listenHere(language);
-    if (w.hearing(code) == null) return null;
+    final alone = _inside && hearsInside.contains(code);
+    if (!alone && w.hearing(code) == null) return null;
+    if (_inside) insideVoice.wake(code, voice: _talking);
     final sound = await hearHere();
     if (sound == null) return null;
+    // Ear.kt waits for 0.9 quiet seconds before it hands over the sound.
+    talkTimes.stopped(const Duration(milliseconds: 900));
+    if (alone) {
+      final words = await insideVoice.words(sound);
+      if (words != null) {
+        talkTimes.gotWords();
+        return words;
+      }
+      if (w.hearing(code) == null) {
+        if (mounted) tell(context, T.of(context).cannotListen);
+        return null;
+      }
+    }
     try {
-      return await w.wordsOf(sound, code);
+      final words = await w.wordsOf(sound, code);
+      talkTimes.gotWords();
+      return words;
     } on AiProblem catch (e) {
       if (mounted) tell(context, problemWords(T.of(context), e.name, aiById(w.hearing(code) ?? '').name));
       return null;
@@ -353,13 +384,19 @@ class _MainScreenState extends State<MainScreen> {
   /// Said once, before the first time.
   Future<bool> _voiceNotice() async {
     final t = T.of(context);
-    if (Platform.isAndroid && w.hearing(Localizations.localeOf(context).languageCode) == null) {
+    final code = Localizations.localeOf(context).languageCode;
+    final hears = _inside && hearsInside.contains(code), speaks = _inside && speaksInside.contains(code);
+    final ear = Platform.isAndroid && !hears ? w.hearing(code) : null;
+    if (Platform.isAndroid && !hears && ear == null) {
       if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);
       return false;
     }
     if (w.settings.voiceNoticeSeen) return true;
-    final ear = Platform.isAndroid ? w.hearing(Localizations.localeOf(context).languageCode) : null;
-    if (!await confirm(context, ear != null ? '${t.voiceNoticeKey(keyCompany(aiById(ear)))}${w.voiceFor(Localizations.localeOf(context).languageCode) == null ? '' : ' ${t.speakNoticeKey}'}' : Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return false;
+    final notice = [
+      if (hears) t.hearInside else if (ear != null) t.voiceNoticeKey(keyCompany(aiById(ear))) else if (Platform.isWindows) t.voiceNotice else t.voiceNoticePhone,
+      if (speaks) t.speakInside else if (Platform.isAndroid && w.voiceFor(code) != null) t.speakNoticeKey,
+    ];
+    if (!await confirm(context, notice.join(' '), t.next)) return false;
     w.settings.voiceNoticeSeen = true;
     w.changed();
     return true;
