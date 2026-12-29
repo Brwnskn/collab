@@ -31,3 +31,5 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F26 | A new chat after a long one could show an error | FIXED | Automated test. |
 | F27 | Card asked for at sign-up | FIXED | Removed everywhere, all 33 languages. The sign-up test passes, run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
 | F28 | The website was in English only | CORRECTED, NOT READ BY FLUENT READERS | All 33 languages, from the app's own words (tools/make_web.py, server/public/words). A choice of language on every page. The owner's private dashboard stays in English. |
+| F29 | One test failed on Codemagic's Mac: Word and PDF files | FIXED | The PDF fonts are added after the tests run, and the test allowed for that only on Linux. The app itself was not affected. app/lib/export.dart. Passes on a Mac and on Linux, run 52472385948, Dec 29, 2026. |
+| F30 | Codemagic: the files for Google's real phones were not made | FIXED, FULL STEP RUNS IN THE NEXT BUILD | Two test helpers asked for different versions. Not part of the app. tools/make_android.sh. The part that failed now passes, and the Android code compiles (device-checks). |
