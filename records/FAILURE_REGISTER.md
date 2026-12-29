@@ -104,3 +104,4 @@ App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.
 | --- | --- | --- |
 | F78 | Carl was told things were done, and his app did not have them | CAUSE FOUND: his copy was made from e3b60d8 (Dec 29, 00:59). Every fix came after that, and no app was made since. "Done" was said about the code, not about his app. |
 | F79 | Nobody could see which code a copy was made from. The file always had the same name and the same version number | WRITTEN: day, time and code are in the file's name and in the app under More. Runs in the next build. |
+| F80 | On Android 9 the first second of a video's sound was missing in the mixer and the sound editor | FIXED Dec 29, 2026. The system reports 45,158 samples of silence where there are about 2,000. Found on a pretend phone with Android 9. |

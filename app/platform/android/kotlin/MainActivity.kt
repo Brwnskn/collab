@@ -233,40 +233,8 @@ class MainActivity : FlutterActivity() {
     private fun track(source: MediaExtractor, kind: String): Int =
         (0 until source.trackCount).firstOrNull { source.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith(kind) == true } ?: -1
 
-    /**
-     * Turns any sound the phone knows into plain 16-bit samples in a file. Returns the rate and the number of channels.
-     * Old Androids sometimes stop early without a word, so the length is compared, and what is short is read again.
-     */
+    /** Turns any sound the phone knows into plain 16-bit samples in a file. Returns the rate and the number of channels. */
     private fun decode(path: String, out: String): Map<String, Int> {
-        val length = MediaExtractor().let { source ->
-            try {
-                source.setDataSource(path)
-                val at = track(source, "audio/")
-                if (at >= 0 && source.getTrackFormat(at).containsKey(MediaFormat.KEY_DURATION)) source.getTrackFormat(at).getLong(MediaFormat.KEY_DURATION) / 1e6 else 0.0
-            } finally {
-                source.release()
-            }
-        }
-        val best = File("$out.best")
-        var found = emptyMap<String, Int>()
-        var most = -1.0
-        for (time in 1..4) {
-            val how = decodeOnce(path, out, time)
-            val seconds = File(out).length() / (2.0 * how.getValue("rate") * how.getValue("channels"))
-            if (seconds > most) {
-                most = seconds
-                found = how
-                File(out).copyTo(best, overwrite = true)
-            }
-            if (seconds >= length - maxOf(0.15, length * 0.02)) break
-            android.util.Log.w("CollabRater", "Sound: $seconds of $length seconds, time $time")
-        }
-        best.copyTo(File(out), overwrite = true)
-        best.delete()
-        return found
-    }
-
-    private fun decodeOnce(path: String, out: String, way: Int): Map<String, Int> {
         val source = MediaExtractor()
         source.setDataSource(path)
         val at = track(source, "audio/")
@@ -275,16 +243,14 @@ class MainActivity : FlutterActivity() {
         val format = source.getTrackFormat(at)
         var rate = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
         var channels = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
-        // The second way leaves out the notes about silence at the start and end, the third gives the times itself.
-        if (way == 2) for (k in listOf("encoder-delay", "encoder-padding")) if (format.containsKey(k)) format.setInteger(k, 0)
+        // How much silence the maker of the file put in front, usually about 2,000 samples. Android 9 misreads it in some videos
+        // and would throw away the whole first second, so a number that can't be right is not believed.
+        if (format.containsKey("encoder-delay") && format.getInteger("encoder-delay") > 5000) format.setInteger("encoder-delay", 0)
         val codec = MediaCodec.createDecoderByType(format.getString(MediaFormat.KEY_MIME)!!)
         codec.configure(format, null, null, 0)
         codec.start()
         val info = MediaCodec.BufferInfo()
         var fed = false
-        var given = 0
-        var got = 0
-        val log = StringBuilder("way $way ${codec.name} $format |")
         try {
             File(out).outputStream().buffered().use { file ->
                 while (true) {
@@ -296,9 +262,7 @@ class MainActivity : FlutterActivity() {
                                 codec.queueInputBuffer(i, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
                                 fed = true
                             } else {
-                                log.append(" ${source.sampleTime / 1000}:$size")
-                                codec.queueInputBuffer(i, 0, size, if (way == 3) given * 20000L else source.sampleTime, 0)
-                                given++
+                                codec.queueInputBuffer(i, 0, size, source.sampleTime, 0)
                                 source.advance()
                             }
                         }
@@ -311,8 +275,6 @@ class MainActivity : FlutterActivity() {
                         val part = ByteArray(info.size)
                         codec.getOutputBuffer(o)!!.apply { position(info.offset) }.get(part)
                         file.write(part)
-                        got += info.size
-                        log.append(" >${info.presentationTimeUs / 1000}:${info.size}")
                         codec.releaseOutputBuffer(o, false)
                         if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
                     }
@@ -322,7 +284,6 @@ class MainActivity : FlutterActivity() {
             codec.release()
             source.release()
         }
-        log.append(" | given $given got $got $rate $channels").chunked(3500).forEach { android.util.Log.w("CollabRater", it) }
         return mapOf("rate" to rate, "channels" to channels)
     }
 

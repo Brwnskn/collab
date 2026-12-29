@@ -54,3 +54,8 @@ A test that was not run is not a pass. Newest first.
 - A made-up key went to every company behind the AIs. The seven main ones and the 35 in the list were reached. In the first run 32 of the 35 said the key is wrong, Grok and MiniMax said it in their own way, and Typhoon was at its limit. After the fix all 35 are understood.
 - Found by this and fixed: the same suggestion came up once for each AI; Llama could start with a model that only watches; Grok's and MiniMax's refusals were not understood.
 - NOT tested: a phone or tablet, a real key, a real microphone.
+
+## The ear and the voice on Android, Dec 29, 2026
+
+- On two pretend phones (Android 9 and 15) the app's own voice said two sentences and its own ear wrote down every word. Speaking took 1.2 to 2.9 seconds for a sentence, hearing 0.2 to 0.8 seconds. A pretend phone is slower than most real ones.
+- NOT tested: a real microphone, a person speaking, the time with a real AI answering.
