@@ -45,7 +45,7 @@ class AiWindows extends StatelessWidget {
     final c = w.current!;
     return LayoutBuilder(builder: (context, box) {
       if (seating == Seating.screen) return _screen(context, c, box.maxWidth);
-      if (seating == Seating.table && open == null && c.seats.length <= 3) return _table(context, c);
+      if (seating == Seating.table && open == null && c.seats.length <= 3) return _table(context, c, box.maxWidth < 620);
       // A phone gets one row, so the conversation keeps its room.
       final thin = open != null || room < 660 || box.maxWidth < 620;
       final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
@@ -84,7 +84,7 @@ class AiWindows extends StatelessWidget {
   }
 
   /// The user sits in the middle, the lead AI across from them, and the supporting AIs on either side.
-  Widget _table(BuildContext context, Chat c) {
+  Widget _table(BuildContext context, Chat c, bool narrow) {
     // As on the approved home page: a small letter, the name, the line, and one line of words.
     const low = true;
     const lines = 1;
@@ -99,7 +99,7 @@ class AiWindows extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
         decoration: BoxDecoration(color: colors.brightness == Brightness.light ? const Color(0xFFE7E2DE) : colors.surfaceContainerHighest, borderRadius: BorderRadius.circular(46), border: Border.all(color: colors.outlineVariant)),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          Row(children: [const Spacer(), gap, Expanded(child: _ai(context, c, lead, low, lines)), gap, const Spacer()]),
+          Row(children: [const Spacer(), gap, Expanded(flex: narrow ? 2 : 1, child: _ai(context, c, lead, low, lines)), gap, const Spacer()]),
           gap,
           IntrinsicHeight(
             child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
