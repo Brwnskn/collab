@@ -1,6 +1,6 @@
 name: Device checks
 
-# Reads the parts written for Windows, iPhone and Mac with the real tools of each. It makes no app and publishes nothing.
+# Reads the parts written for Android, Windows, iPhone and Mac with the real tools of each. It makes no app and publishes nothing.
 on:
   push:
     branches: [device-checks]
@@ -69,3 +69,23 @@ jobs:
             xcodebuild -list -project $system/Runner.xcodeproj | head -12
           done
           plutil -p ios/Runner/pl.lproj/InfoPlist.strings
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: git clone -q --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: ../tools/make_android.sh
+      - run: flutter build apk --debug --config-only --target "$PWD/integration_test/phones_test.dart"
+      # Reads the app's Android code and the test for Google's phones, and stops before an app is put together.
+      - run: ./gradlew --no-daemon app:compileDebugKotlin app:compileDebugAndroidTestJavaWithJavac app:mergeDebugAndroidTestAssets app:checkDebugAndroidTestDuplicateClasses app:mergeExtDexDebugAndroidTest -Ptarget="$PWD/../integration_test/phones_test.dart"
+        working-directory: app/android

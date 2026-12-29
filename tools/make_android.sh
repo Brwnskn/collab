@@ -37,6 +37,10 @@ dependencies {
     androidTestImplementation("androidx.test:runner:1.6.2")
     androidTestImplementation("androidx.test:rules:1.6.1")
 }
+// Flutter's own test helper asks for older ones, and Android wants the app and its test to agree.
+configurations.configureEach {
+    resolutionStrategy.force("junit:junit:4.13.2", "androidx.test:runner:1.6.2", "androidx.test:rules:1.6.1", "androidx.test:monitor:1.7.2")
+}
 END
 # The build asks for more memory than GitHub's machine has.
 # perl, because sed works differently on a Mac.
