@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -9,7 +10,8 @@ import 'app.dart';
 import 'opening.dart';
 import 'pay.dart';
 import 'relay.dart';
-import 'session.dart';
+import 'session.dart' as session_steps show Step;
+import 'session.dart' hide Step;
 import 'speech.dart';
 import 'store.dart';
 import 'tester.dart';
@@ -46,7 +48,7 @@ Future<void> main() async {
         shop: DeviceShop.here ? DeviceShop() : null, openPage: openLink, onPaid: () => session.refresh(always: true));
     var caughtUp = false;
     session.addListener(() {
-      if (caughtUp || session.step != Step.account || (session.account?.paid ?? true)) return;
+      if (caughtUp || session.step != session_steps.Step.account || (session.account?.paid ?? true)) return;
       caughtUp = true;
       unawaited(workspace.pay?.catchUp());
     });

@@ -103,7 +103,14 @@ jobs:
       - name: Files for Google's real phones
         continue-on-error: true
         timeout-minutes: 15
-        run: ../tools/phone_test_files.sh "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+        # The app in these has no tester lock and the repository is public, so they are never put on a branch.
+        run: ../tools/phone_test_files.sh
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: phone-test-files
+          path: app/build/phones
+          retention-days: 3
       - name: Pictures of the app
         if: always()
         uses: actions/upload-artifact@v4

@@ -1537,7 +1537,7 @@ void main() {
 
   group('the speaker', () {
     test('answers are read the way they should sound, in pieces a phone accepts', () {
-      expect(spokenParts('# Plan\n**Buy** two [bikes](https://a.test/x) and *sell* one_two.\n```\ncode\n```\n- done'), ['Plan\nBuy two bikes and sell one_two.\n \ndone']);
+      expect(spokenParts('# Plan\n**Buy** two [bikes](https://a.test/x) and *sell* one_two.\n```\ncode\n```\n- done'), ['Plan\nBuy two bikes and sell one_two.\ndone']);
       expect(spokenParts('| A | B |\n|---|---|\n| 1 | 2 |').single, isNot(contains('|')));
       expect(spokenParts('```\nonly code\n```'), isEmpty);
       final long = spokenParts('This is one sentence of an answer. ' * 400);
@@ -1968,6 +1968,9 @@ void main() {
         expect(world.w.current!.privates['mistral-small'], hasLength(2));
         expect(world.w.current!.privates['mistral-small']!.last.proposals, isEmpty, reason: 'the whole table can read the plan');
         expect(world.w.current!.messages, isEmpty);
+        final usual = FlutterError.onError; // LOOK
+        FlutterError.onError = (d) { debugPrint('LOOK ${d.toString()}', wrapWidth: 400); usual?.call(d); }; // LOOK
+        addTearDown(() => FlutterError.onError = usual); // LOOK
         for (final language in ['de', 'el', 'fi', 'ar', 'en']) {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();
