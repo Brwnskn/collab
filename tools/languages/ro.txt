@@ -591,6 +591,11 @@
 610|Azi nu ai făcut o copie de rezervă. Vrei să o faci acum? Fiecare copie este un fișier nou, așa că șterge-le pe cele vechi când ai nevoie de spațiu.
 611|Copie de rezervă automată după fiecare discuție
 612|După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.
+613|Restaurează achizițiile
+614|Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.
+615|Plata nu a reușit. Încearcă din nou peste puțin timp.
+616|Această achiziție aparține altui cont CollabRater. Conectează-te cu acel cont.
+617|Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

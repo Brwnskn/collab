@@ -15,6 +15,7 @@ import 'export.dart';
 import 'languages.dart';
 import 'files.dart';
 import 'models.dart';
+import 'pay.dart';
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -383,10 +384,18 @@ class _Upgrade extends StatefulWidget {
 
 class _UpgradeState extends State<_Upgrade> {
   bool? _paid; // Nothing is picked in advance.
+  Pay? get _pay => widget.w.pay;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_pay?.lookUpPrice());
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final price = priceWords(context, widget.w.cents);
+    final price = _pay?.price ?? priceWords(context, widget.w.cents);
     TableRow row(String a, String b, String c, {bool head = false}) => TableRow(
           decoration: BoxDecoration(border: Border(bottom: BorderSide(color: Theme.of(context).colorScheme.outlineVariant))),
           children: [
@@ -395,7 +404,7 @@ class _UpgradeState extends State<_Upgrade> {
           ],
         );
     return ListenableBuilder(
-      listenable: widget.w,
+      listenable: Listenable.merge([widget.w, _pay]),
       builder: (context, _) => Gap([
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
@@ -421,10 +430,15 @@ class _UpgradeState extends State<_Upgrade> {
         Semantics(liveRegion: true, child: Text(_paid == null ? t.pickPlan : _paid! ? t.dueToday(price) : t.dueNothing)),
         FilledButton(
           key: const Key('pay'),
-          onPressed: _paid == null
+          onPressed: _paid == null || _pay?.news == PayNews.busy
               ? null
               : () {
-                  if (!widget.w.practice) return tell(context, t.storeNotConnected);
+                  if (!widget.w.practice) {
+                    if (!_paid!) return Navigator.pop(context);
+                    if (_pay == null) return tell(context, t.storeNotConnected);
+                    unawaited(_pay!.buy());
+                    return;
+                  }
                   widget.w
                     ..paid = _paid!
                     ..changed(now: true);
@@ -433,11 +447,27 @@ class _UpgradeState extends State<_Upgrade> {
                 },
           child: Text(t.next),
         ),
+        if (_pay case final pay?) ...[
+          if (pay.news == PayNews.busy) const LinearProgressIndicator(),
+          if (payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
+          OutlinedButton(key: const Key('restorePlan'), onPressed: pay.news == PayNews.busy ? null : pay.restore, child: Text(t.payRestore)),
+        ],
         Text(t.cancelNote, style: soft(context)),
       ]),
     );
   }
 }
+
+/// What the user hears about a payment. Null when there is nothing to say.
+String? payWords(T t, PayNews news) => switch (news) {
+      PayNews.none || PayNews.busy || PayNews.stopped => null,
+      PayNews.paid || PayNews.alreadyPaid => t.planPaid,
+      PayNews.waiting => t.payWaiting,
+      PayNews.failed => t.payFailed,
+      PayNews.inUse => t.payInUse,
+      PayNews.nothing => t.payNothing,
+      PayNews.notOpen => t.storeNotConnected,
+    };
 
 // --- Settings ---
 

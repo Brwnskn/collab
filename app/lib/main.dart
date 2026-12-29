@@ -7,6 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'api.dart';
 import 'app.dart';
 import 'opening.dart';
+import 'pay.dart';
 import 'relay.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -41,6 +42,8 @@ Future<void> main() async {
   if (!_practice) {
     workspace.relay = Relay(Uri.parse(_server), () => session.token, http.Client.new);
     session.addListener(() => workspace.applyAccount(session.account));
+    workspace.pay = Pay(session.api, () => session.token,
+        shop: DeviceShop.here ? DeviceShop() : null, openPage: openLink, onPaid: () => session.refresh(always: true));
   }
   final speech = Speech();
   final lock = testerKey.isEmpty ? null : TesterLock(store);

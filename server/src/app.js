@@ -3,6 +3,7 @@ import { isAdult, validBirth } from './age.js';
 import { checkCountry } from './country.js';
 import { dateFor, textsFor, pickLanguage } from './texts.js';
 import { subscriptionIn } from './stripe.js';
+import { WrongOwner, ownerNumber } from './stores.js';
 import { AiProblem, builtIn, houseRules, judge, regionOf } from './relay.js';
 import { priceFor } from './config.js';
 
@@ -49,8 +50,7 @@ function cleanDevice(value) {
 
 // place(request) returns { country, region, network } and must come from a source the user cannot fake.
 // stripe is missing until the Stripe account is connected.
-// stores holds one checker per app store: async (proof) => { externalId, status, renews, paidUntil }.
-// A checker must ask the store itself. The app's word that something was paid is never enough.
+// stores holds the app stores that are set up. See stores.js: each one asks the store itself what was bought.
 // ais holds the built-in AIs that are set up. backups is missing until its storage is connected.
 // cardCheck takes the 50-cent charge that unblocks an account: { start({ id, email }) => url, paid(id) => true or false }.
 export function createApp({
@@ -75,6 +75,8 @@ export function createApp({
     const key = await hmac(config.secret, `counter:${name}`);
     return Boolean(await one('SELECT 1 AS yes FROM counters WHERE key = ? AND expires_at > ?', key, clock()));
   }
+  // Gives one back, when what it was counted for did not happen after all.
+  const uncount = async (name) => all('UPDATE counters SET n = max(0, n - 1) WHERE key = ?', await hmac(config.secret, `counter:${name}`));
   async function limit(name, most, lifetime) {
     const { n, retryAfter } = await count(name, lifetime);
     if (n > most) throw new Refusal(429, 'slow_down', { retryAfter });
@@ -240,15 +242,16 @@ export function createApp({
 
   async function saveSubscription(source, accountId, sub) {
     const row = await one(
-      `INSERT INTO subscriptions (source, external_id, account_id, customer_id, status, renews, paid_until)
-       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+      `INSERT INTO subscriptions (source, external_id, account_id, customer_id, status, renews, paid_until, proof, checked_at)
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?10, ?8)
        ON CONFLICT (source, external_id) DO UPDATE SET
          customer_id = coalesce(?4, customer_id), status = ?5, renews = ?6,
-         paid_until = CASE WHEN ?5 = 'ended' THEN min(paid_until, ?8) ELSE coalesce(?9, paid_until) END
+         paid_until = CASE WHEN ?5 = 'ended' THEN min(paid_until, ?8) ELSE coalesce(?9, paid_until) END,
+         proof = coalesce(?10, proof), checked_at = ?8
        WHERE account_id = ?3
        RETURNING account_id`,
       source, sub.externalId, accountId, sub.customerId ?? null, sub.status, sub.renews ? 1 : 0,
-      sub.status === 'ended' ? 0 : sub.paidUntil ?? 0, clock(), sub.paidUntil ?? null);
+      sub.status === 'ended' ? 0 : sub.paidUntil ?? 0, clock(), sub.paidUntil ?? null, sub.proof ?? null);
     // One purchase belongs to one account and cannot be shared around.
     if (!row) throw new Refusal(409, 'purchase_in_use');
   }
@@ -312,11 +315,83 @@ export function createApp({
     const body = await readBody(request, 20_000);
     if (!Object.hasOwn(stores, body.store ?? '')) throw new Refusal(503, 'store_not_connected');
     await limit(`store:${me.account_id}`, 30, HOUR);
-    let sub;
-    try { sub = await stores[body.store](body.proof); } catch { throw new Refusal(503, 'payment_unavailable'); }
+    const sub = await askStore(body.store, body.proof, me.account_id);
     if (!sub) throw new Refusal(402, 'purchase_not_valid');
-    await saveSubscription(body.store, me.account_id, sub);
+    await keepSale(body.store, me.account_id, sub);
     return planOf(await paidRow(me.account_id));
+  }
+
+  async function askStore(store, proof, accountId) {
+    try { return await stores[store].look({ proof, owner: await ownerNumber(config.secret, accountId) }); } catch (error) {
+      if (error instanceof WrongOwner) throw new Refusal(409, 'purchase_in_use');
+      throw new Refusal(503, 'payment_unavailable');
+    }
+  }
+
+  // Writes the purchase down first, and only then tells the store that it arrived.
+  async function keepSale(store, accountId, sub) {
+    await saveSubscription(store, accountId, sub);
+    if (sub.replaces && sub.replaces !== sub.externalId) {
+      await all("UPDATE subscriptions SET status = 'ended', renews = 0, paid_until = min(paid_until, ?) WHERE source = ? AND external_id = ? AND account_id = ?",
+        clock(), store, sub.replaces, accountId);
+    }
+    // If this fails, the next look at the purchase tries it again.
+    if (sub.finish) await sub.finish().catch(() => {});
+  }
+
+  // Before the store's own payment window opens: who is buying, and that they don't already pay somewhere.
+  async function storeStart(request) {
+    const me = await signedIn(request);
+    const { store } = await readBody(request);
+    if (!Object.hasOwn(stores, store ?? '')) throw new Refusal(503, 'store_not_connected');
+    if (await paidRow(me.account_id) || await openRow(me.account_id, 'stripe')) throw new Refusal(409, 'already_paid');
+    await limit(`store-start:${me.account_id}`, 30, HOUR);
+    let ticket;
+    try { ticket = await stores[store].ticket?.(); } catch { throw new Refusal(503, 'payment_unavailable'); }
+    return { owner: await ownerNumber(config.secret, me.account_id), ...(ticket && { ticket }) };
+  }
+
+  // Asks the store again about a purchase we already know. Money given back ends the plan here too.
+  async function lookAgain(row) {
+    let sub;
+    try { sub = await askStore(row.source, row.proof, row.account_id); } catch (error) {
+      // A store that is down changes nothing. It is asked again later.
+      if (error.name !== 'purchase_in_use') { await all('UPDATE subscriptions SET checked_at = ? WHERE source = ? AND external_id = ?', clock(), row.source, row.external_id); return false; }
+    }
+    if (sub) await keepSale(row.source, row.account_id, sub);
+    // The store no longer knows it.
+    if (!sub || sub.externalId !== row.external_id) {
+      await all("UPDATE subscriptions SET status = 'ended', renews = 0, paid_until = min(paid_until, ?1), checked_at = ?1 WHERE source = ?2 AND external_id = ?3",
+        clock(), row.source, row.external_id);
+    }
+    return true;
+  }
+
+  // A store says something changed. Its message is only a hint: the facts are asked from the store itself.
+  const storeNews = (store) => async (request) => {
+    const key = new URL(request.url).searchParams.get('key') ?? '';
+    if (!config.storeNewsKey || !sameText(key, config.storeNewsKey) || !stores[store]) throw new Refusal(404, 'not_found');
+    const id = stores[store].hint(await readBody(request, 100_000));
+    const row = typeof id === 'string' && await one(
+      'SELECT source, external_id, account_id, proof FROM subscriptions WHERE source = ? AND external_id = ? AND proof IS NOT NULL', store, id);
+    // Anything but a yes makes the store send its message again later.
+    if (row && !await lookAgain(row)) throw new Refusal(503, 'payment_unavailable');
+    return { received: true };
+  };
+
+  // Runs every hour: looks again at purchases that are about to run out, just ran out, or were not looked at for a day.
+  // This is how renewals and refunds arrive when a store's message got lost, and the only way with Microsoft.
+  async function recheck() {
+    const now = clock();
+    const rows = await all(
+      `SELECT source, external_id, account_id, proof FROM subscriptions
+       WHERE proof IS NOT NULL AND status != 'ended' AND source IN (SELECT value FROM json_each(?1))
+         AND (checked_at <= ?2 OR (paid_until <= ?3 AND checked_at <= ?4))
+       ORDER BY checked_at LIMIT 8`,
+      JSON.stringify(Object.keys(stores)), now - DAY, now + HOUR, now - 50 * MINUTE);
+    let looked = 0;
+    for (const row of rows) if (await lookAgain(row)) looked++;
+    return { looked };
   }
 
   const planOf = (row) => (row
@@ -707,6 +782,9 @@ export function createApp({
     'POST /v1/billing/manage': manage,
     'POST /v1/billing/stripe-news': stripeNews,
     'POST /v1/billing/store': storePurchase,
+    'POST /v1/billing/store-start': storeStart,
+    'POST /v1/billing/google-news': storeNews('google'),
+    'POST /v1/billing/apple-news': storeNews('apple'),
     'GET /v1/price': async (request) => priceFor(config, place(request).country),
     'POST /v1/turn': turn,
     'POST /v1/chat': chat,
@@ -752,7 +830,10 @@ export function createApp({
       if (!await takeEmail()) break;
       // Let them in only once the email has gone, so nobody is admitted without being told.
       // One address that can't be reached must not hold up everyone behind it.
-      try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch { continue; }
+      try { await sendEmail({ to: person.email, ...textsFor(person.language).admitted() }); } catch {
+        await uncount(`accounts:${day()}`);
+        continue;
+      }
       await all("UPDATE accounts SET status = 'active', last_seen = ? WHERE id = ? AND status = 'waiting'", clock(), person.id);
       admitted++;
     }
@@ -793,5 +874,5 @@ export function createApp({
     return { deleted, warned };
   }
 
-  return { handle, tidy, unused, backUp: () => (backups ? backups.run() : null) };
+  return { handle, tidy, unused, recheck, backUp: () => (backups ? backups.run() : null) };
 }

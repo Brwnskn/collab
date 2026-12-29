@@ -593,5 +593,10 @@
   "noBackups": "Mēs cienām tavu privātumu, tāpēc neglabājam ne tavus čatus, ne dublējumus. Ja pazaudēsi šo ierīci un tev nebūs sava dublējuma, čati būs zuduši.",
   "backupToday": "Šodien vēl nav rezerves kopijas. Vai vēlies to izveidot tagad? Katra kopija ir jauns fails, tāpēc izdzēs vecās, kad vajag vietu.",
   "autoBackup": "Automātiska rezerves kopija pēc katras sarunas",
-  "autoNote": "Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur."
+  "autoNote": "Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur.",
+  "payRestore": "Atjaunot pirkumus",
+  "payWaiting": "Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.",
+  "payFailed": "Maksājums neizdevās. Mēģini vēlreiz pēc brīža.",
+  "payInUse": "Šis pirkums pieder citam CollabRater kontam. Pieraksties ar to kontu.",
+  "payNothing": "Šīs ierīces veikala kontā neviens pirkums netika atrasts."
 }

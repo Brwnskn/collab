@@ -593,5 +593,10 @@
   "noBackups": "Me austame sinu privaatsust, seepärast ei hoia me sinu vestlusi ega varukoopiaid. Kui kaotad selle seadme ja sul ei ole oma varukoopiat, on vestlused kadunud.",
   "backupToday": "Sa ei ole täna varukoopiat teinud. Kas teed selle nüüd? Iga varukoopia on uus fail, seega kustuta vanad, kui vajad ruumi.",
   "autoBackup": "Automaatne varukoopia pärast iga vestlust",
-  "autoNote": "Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal."
+  "autoNote": "Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.",
+  "payRestore": "Taasta ostud",
+  "payWaiting": "Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.",
+  "payFailed": "Makse ei läinud läbi. Proovi varsti uuesti.",
+  "payInUse": "See ost kuulub teisele CollabRateri kontole. Logi sisse selle kontoga.",
+  "payNothing": "Selle seadme poekontolt ei leitud ühtegi ostu."
 }

@@ -593,5 +593,10 @@
   "noBackups": "Szanujemy twoją prywatność, dlatego nie przechowujemy twoich czatów ani kopii zapasowych. Jeśli stracisz to urządzenie i nie masz własnej kopii, stracisz też czaty.",
   "backupToday": "Dziś nie ma jeszcze kopii zapasowej. Chcesz ją zrobić teraz? Każda kopia to nowy plik, więc usuwaj stare, gdy potrzebujesz miejsca.",
   "autoBackup": "Automatyczna kopia zapasowa po każdej rozmowie",
-  "autoNote": "Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej."
+  "autoNote": "Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej.",
+  "payRestore": "Przywróć zakupy",
+  "payWaiting": "Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.",
+  "payFailed": "Płatność się nie powiodła. Spróbuj ponownie za chwilę.",
+  "payInUse": "Ten zakup należy do innego konta CollabRater. Zaloguj się na tamto konto.",
+  "payNothing": "Na koncie sklepu na tym urządzeniu nie znaleziono żadnego zakupu."
 }

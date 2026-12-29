@@ -20,6 +20,8 @@ dependencies:
   flutter_tts: ^4.2.0
   http: ^1.2.0
   image_picker: ^1.1.0
+  # Payment through Google Play and Apple.
+  in_app_purchase: ^3.2.0
   intl: any
   path_provider: ^2.1.0
   # Copies pictures. The writing editor already brings it along.

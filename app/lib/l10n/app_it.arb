@@ -593,5 +593,10 @@
   "noBackups": "Rispettiamo la tua privacy, quindi non conserviamo né le tue chat né i tuoi backup. Se perdi questo dispositivo e non hai un tuo backup, le tue chat vanno perse.",
   "backupToday": "Oggi non hai fatto un backup. Vuoi farlo ora? Ogni backup è un nuovo file, quindi elimina quelli vecchi quando ti serve spazio.",
   "autoBackup": "Backup automatico dopo ogni conversazione",
-  "autoNote": "Dopo ogni conversazione l’app fa da sola un backup e lo blocca con la password del backup. È un solo file su questo dispositivo, in Downloads/CollabRater/Backups, e ogni nuovo backup sostituisce il precedente. Se non c’è abbastanza spazio, resta il precedente. Se perdi il dispositivo, perdi anche questo file, quindi tieni una copia altrove."
+  "autoNote": "Dopo ogni conversazione l’app fa da sola un backup e lo blocca con la password del backup. È un solo file su questo dispositivo, in Downloads/CollabRater/Backups, e ogni nuovo backup sostituisce il precedente. Se non c’è abbastanza spazio, resta il precedente. Se perdi il dispositivo, perdi anche questo file, quindi tieni una copia altrove.",
+  "payRestore": "Ripristina acquisti",
+  "payWaiting": "Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.",
+  "payFailed": "Il pagamento non è andato a buon fine. Riprova tra poco.",
+  "payInUse": "Questo acquisto appartiene a un altro account CollabRater. Accedi con quell’account.",
+  "payNothing": "Nessun acquisto trovato nell’account dello store di questo dispositivo."
 }

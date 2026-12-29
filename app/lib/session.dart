@@ -148,8 +148,9 @@ class Session extends ChangeNotifier {
   }
 
   /// Asks the server again after the app was opened without it.
-  Future<void> refresh() async {
-    if (!_remembered || busy || step != Step.account || _token == null) return;
+  /// With [always], also when the app is already in touch, for example after a payment.
+  Future<void> refresh({bool always = false}) async {
+    if (!(_remembered || always) || busy || step != Step.account || _token == null) return;
     try {
       await _openAccount();
     } on ApiError catch (e) {

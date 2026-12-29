@@ -593,5 +593,10 @@
   "noBackups": "Wir respektieren deine Privatsphäre, deshalb speichern wir weder deine Chats noch deine Sicherungen. Wenn du dieses Gerät verlierst und keine eigene Sicherung hast, sind deine Chats weg.",
   "backupToday": "Du hast heute noch keine Sicherung gemacht. Möchtest du das jetzt tun? Jede Sicherung ist eine neue Datei, also lösche die alten, wenn du Platz brauchst.",
   "autoBackup": "Automatische Sicherung nach jedem Gespräch",
-  "autoNote": "Nach jedem Gespräch macht die App selbst eine Sicherung und sperrt sie mit dem Sicherungspasswort. Es ist eine einzige Datei auf diesem Gerät, in Downloads/CollabRater/Backups, und jede neue ersetzt die vorige. Reicht der Platz nicht, bleibt die vorige. Verlierst du das Gerät, ist auch diese Datei weg, also bewahre eine Kopie an einem anderen Ort auf."
+  "autoNote": "Nach jedem Gespräch macht die App selbst eine Sicherung und sperrt sie mit dem Sicherungspasswort. Es ist eine einzige Datei auf diesem Gerät, in Downloads/CollabRater/Backups, und jede neue ersetzt die vorige. Reicht der Platz nicht, bleibt die vorige. Verlierst du das Gerät, ist auch diese Datei weg, also bewahre eine Kopie an einem anderen Ort auf.",
+  "payRestore": "Käufe wiederherstellen",
+  "payWaiting": "Deine Zahlung wird noch bestätigt. Der bezahlte Tarif öffnet sich, sobald sie da ist.",
+  "payFailed": "Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.",
+  "payInUse": "Dieser Kauf gehört zu einem anderen CollabRater-Konto. Melde dich mit diesem Konto an.",
+  "payNothing": "Im Store-Konto dieses Geräts wurde kein Kauf gefunden."
 }

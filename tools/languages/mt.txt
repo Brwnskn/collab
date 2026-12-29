@@ -591,6 +591,11 @@
 610|Illum għadek m’għamiltx kopja. Trid tagħmilha issa? Kull kopja hija fajl ġdid, għalhekk ħassar il-qodma meta jkollok bżonn l-ispazju.
 611|Kopja awtomatika wara kull konversazzjoni
 612|Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
+613|Irkupra x-xirjiet
+614|Il-ħlas għadu qed jiġi kkonfermat. Il-pjan imħallas jinfetaħ hekk kif jasal.
+615|Il-ħlas ma għaddiex. Erġa’ pprova ftit ieħor.
+616|Dan ix-xiri huwa ta’ kont CollabRater ieħor. Idħol b’dak il-kont.
+617|Ma nstab l-ebda xiri fil-kont tal-ħanut ta’ dan l-apparat.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

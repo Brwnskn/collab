@@ -593,5 +593,10 @@
   "noBackups": "Respeitamos a tua privacidade, por isso não guardamos os teus chats nem as tuas cópias de segurança. Se perderes este dispositivo e não tiveres a tua própria cópia, os teus chats perdem-se.",
   "backupToday": "Hoje ainda não fizeste uma cópia de segurança. Queres fazê-la agora? Cada cópia é um ficheiro novo, por isso apaga as antigas quando precisares de espaço.",
   "autoBackup": "Cópia de segurança automática depois de cada conversa",
-  "autoNote": "Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar."
+  "autoNote": "Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.",
+  "payRestore": "Restaurar compras",
+  "payWaiting": "O pagamento ainda está a ser confirmado. O plano pago abre assim que chegar.",
+  "payFailed": "O pagamento não foi concluído. Tenta de novo daqui a pouco.",
+  "payInUse": "Esta compra pertence a outra conta CollabRater. Inicia sessão com essa conta.",
+  "payNothing": "Não foi encontrada nenhuma compra na conta da loja deste dispositivo."
 }

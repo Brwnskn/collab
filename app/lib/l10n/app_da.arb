@@ -593,5 +593,10 @@
   "noBackups": "Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk.",
   "backupToday": "Du har ikke lavet en sikkerhedskopi i dag. Vil du gøre det nu? Hver kopi er en ny fil, så slet de gamle, når du mangler plads.",
   "autoBackup": "Automatisk sikkerhedskopi efter hver samtale",
-  "autoNote": "Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted."
+  "autoNote": "Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted.",
+  "payRestore": "Gendan køb",
+  "payWaiting": "Betalingen er stadig ved at blive bekræftet. Betalingsplanen åbner, så snart den er kommet.",
+  "payFailed": "Betalingen gik ikke igennem. Prøv igen om lidt.",
+  "payInUse": "Dette køb hører til en anden CollabRater-konto. Log ind med den konto.",
+  "payNothing": "Der blev ikke fundet noget køb på enhedens butikskonto."
 }

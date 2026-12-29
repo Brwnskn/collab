@@ -135,8 +135,8 @@ test('deleting an account stops the charge first, and waits if it cannot', async
 });
 
 test('app stores: checked with the store, one purchase per account', async () => {
-  const w = setup({ stores: { google: async (proof) => (proof === 'good'
-    ? { externalId: 'gp_1', status: 'active', renews: true, paidUntil: Date.UTC(2027, 0, 25) } : null) } });
+  const w = setup({ stores: { google: { look: async ({ proof }) => (proof === 'good'
+    ? { externalId: 'gp_1', status: 'active', renews: true, paidUntil: Date.UTC(2027, 0, 25) } : null) } } });
   const a = await w.join('a@example.com');
   const b = await w.join('b@example.com');
   const buy = (who, store, proof) => w.call('POST', '/v1/billing/store', { store, proof }, who.token);

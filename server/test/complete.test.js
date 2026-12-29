@@ -115,7 +115,7 @@ test('10 free hours a week, counting only active time', async () => {
 test('the paid plan has no daily cap and no time limit', async () => {
   const w = setup();
   const me = await w.join('a@example.com');
-  w.db.raw.prepare("INSERT INTO subscriptions VALUES ('google', 'g', ?, NULL, 'active', 1, ?)").run(me.id, w.now + 30 * DAY);
+  w.db.raw.prepare("INSERT INTO subscriptions (source, external_id, account_id, customer_id, status, renews, paid_until) VALUES ('google', 'g', ?, NULL, 'active', 1, ?)").run(me.id, w.now + 30 * DAY);
   for (let i = 0; i < 25; i++) { w.now += 20_000; assert.equal((await w.turn(me)).result, 'ok'); }
 });
 

@@ -595,6 +595,11 @@
 610|Oggi non hai fatto un backup. Vuoi farlo ora? Ogni backup è un nuovo file, quindi elimina quelli vecchi quando ti serve spazio.
 611|Backup automatico dopo ogni conversazione
 612|Dopo ogni conversazione l’app fa da sola un backup e lo blocca con la password del backup. È un solo file su questo dispositivo, in Downloads/CollabRater/Backups, e ogni nuovo backup sostituisce il precedente. Se non c’è abbastanza spazio, resta il precedente. Se perdi il dispositivo, perdi anche questo file, quindi tieni una copia altrove.
+613|Ripristina acquisti
+614|Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.
+615|Il pagamento non è andato a buon fine. Riprova tra poco.
+616|Questo acquisto appartiene a un altro account CollabRater. Accedi con quell’account.
+617|Nessun acquisto trovato nell’account dello store di questo dispositivo.
 1001|Il tuo codice CollabRater
 1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
 1003|Accesso a CollabRater

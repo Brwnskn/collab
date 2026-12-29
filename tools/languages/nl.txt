@@ -595,6 +595,11 @@
 610|Je hebt vandaag nog geen back-up gemaakt. Wil je dat nu doen? Elke back-up is een nieuw bestand, dus verwijder de oude als je ruimte nodig hebt.
 611|Automatische back-up na elk gesprek
 612|Na elk gesprek maakt de app zelf een back-up en vergrendelt die met het back-upwachtwoord. Het is één bestand op dit apparaat, in Downloads/CollabRater/Backups, en elke nieuwe vervangt de vorige. Is er niet genoeg ruimte, dan blijft de vorige staan. Raak je het apparaat kwijt, dan ben je dit bestand ook kwijt, dus bewaar ergens anders ook een kopie.
+613|Aankopen herstellen
+614|De betaling wordt nog bevestigd. Het betaalde abonnement gaat open zodra die binnen is.
+615|De betaling is niet gelukt. Probeer het zo nog eens.
+616|Deze aankoop hoort bij een ander CollabRater-account. Log in met dat account.
+617|Er is geen aankoop gevonden in het winkelaccount van dit apparaat.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

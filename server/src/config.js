@@ -44,6 +44,8 @@ export function loadConfig(env) {
     freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 10) * 3600,
     // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.
     callsPerTurn: 32,
+    // The stores put this in the address they send their messages to.
+    storeNewsKey: env.STORE_NEWS_KEY ?? '',
     normalPrice: 250,
     // India $1.50, South America $1. Countries not listed pay $2.50.
     prices: prices(env.COUNTRY_PRICES

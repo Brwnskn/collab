@@ -595,6 +595,11 @@
 610|Hoje ainda não fizeste uma cópia de segurança. Queres fazê-la agora? Cada cópia é um ficheiro novo, por isso apaga as antigas quando precisares de espaço.
 611|Cópia de segurança automática depois de cada conversa
 612|Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.
+613|Restaurar compras
+614|O pagamento ainda está a ser confirmado. O plano pago abre assim que chegar.
+615|O pagamento não foi concluído. Tenta de novo daqui a pouco.
+616|Esta compra pertence a outra conta CollabRater. Inicia sessão com essa conta.
+617|Não foi encontrada nenhuma compra na conta da loja deste dispositivo.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

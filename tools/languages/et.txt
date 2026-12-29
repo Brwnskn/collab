@@ -591,6 +591,11 @@
 610|Sa ei ole täna varukoopiat teinud. Kas teed selle nüüd? Iga varukoopia on uus fail, seega kustuta vanad, kui vajad ruumi.
 611|Automaatne varukoopia pärast iga vestlust
 612|Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
+613|Taasta ostud
+614|Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.
+615|Makse ei läinud läbi. Proovi varsti uuesti.
+616|See ost kuulub teisele CollabRateri kontole. Logi sisse selle kontoga.
+617|Selle seadme poekontolt ei leitud ühtegi ostu.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

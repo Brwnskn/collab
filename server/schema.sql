@@ -59,6 +59,9 @@ CREATE TABLE IF NOT EXISTS subscriptions (
   status TEXT NOT NULL CHECK (status IN ('active', 'problem', 'ended')),
   renews INTEGER NOT NULL,
   paid_until INTEGER NOT NULL,
+  -- What the store needs to be asked again, and when that was last done. It opens nothing by itself.
+  proof TEXT,
+  checked_at INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (source, external_id)
 );
 CREATE INDEX IF NOT EXISTS subscriptions_account ON subscriptions (account_id, paid_until);

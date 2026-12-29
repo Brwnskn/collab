@@ -591,6 +591,11 @@
 610|Dnes ještě nemáš zálohu. Chceš ji vytvořit teď? Každá záloha je nový soubor, takže když potřebuješ místo, smaž staré.
 611|Automatická záloha po každém rozhovoru
 612|Po každém rozhovoru aplikace sama vytvoří zálohu a zamkne ji heslem k záloze. Je to jeden soubor v tomto zařízení, v Downloads/CollabRater/Backups, a každý nový nahradí předchozí. Když není dost místa, zůstane předchozí. Když o zařízení přijdeš, přijdeš i o tento soubor, proto měj kopii i jinde.
+613|Obnovit nákupy
+614|Platba se ještě potvrzuje. Placený tarif se otevře, jakmile dorazí.
+615|Platba neprošla. Zkus to za chvíli znovu.
+616|Tento nákup patří k jinému účtu CollabRater. Přihlas se tím účtem.
+617|V účtu obchodu na tomto zařízení se žádný nákup nenašel.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

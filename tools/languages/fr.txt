@@ -363,6 +363,11 @@
 610|Tu n’as pas fait de sauvegarde aujourd’hui. Veux-tu la faire maintenant ? Chaque sauvegarde est un nouveau fichier, alors supprime les anciennes quand tu as besoin de place.
 611|Sauvegarde automatique après chaque conversation
 612|Après chaque conversation, l’application fait elle-même une sauvegarde et la verrouille avec le mot de passe de sauvegarde. C’est un seul fichier sur cet appareil, dans Downloads/CollabRater/Backups, et chaque nouvelle sauvegarde remplace la précédente. S’il n’y a pas assez de place, la précédente reste. Si tu perds l’appareil, tu perds aussi ce fichier, alors garde une copie ailleurs.
+613|Restaurer les achats
+614|Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.
+615|Le paiement n’a pas abouti. Réessaie dans un moment.
+616|Cet achat appartient à un autre compte CollabRater. Connecte-toi avec ce compte.
+617|Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

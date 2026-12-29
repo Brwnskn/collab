@@ -593,5 +593,10 @@
   "noBackups": "Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek.",
   "backupToday": "Ma még nem készítettél biztonsági mentést. Elkészíted most? Minden mentés új fájl, ezért töröld a régieket, ha helyre van szükséged.",
   "autoBackup": "Automatikus biztonsági mentés minden beszélgetés után",
-  "autoNote": "Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is."
+  "autoNote": "Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is.",
+  "payRestore": "Vásárlások visszaállítása",
+  "payWaiting": "A fizetés megerősítése még tart. A fizetős csomag megnyílik, amint megérkezik.",
+  "payFailed": "A fizetés nem sikerült. Próbáld újra kicsit később.",
+  "payInUse": "Ez a vásárlás egy másik CollabRater-fiókhoz tartozik. Jelentkezz be azzal a fiókkal.",
+  "payNothing": "Az eszköz áruházi fiókjában nem található vásárlás."
 }

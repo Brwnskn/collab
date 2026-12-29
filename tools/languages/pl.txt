@@ -591,6 +591,11 @@
 610|Dziś nie ma jeszcze kopii zapasowej. Chcesz ją zrobić teraz? Każda kopia to nowy plik, więc usuwaj stare, gdy potrzebujesz miejsca.
 611|Automatyczna kopia zapasowa po każdej rozmowie
 612|Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej.
+613|Przywróć zakupy
+614|Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.
+615|Płatność się nie powiodła. Spróbuj ponownie za chwilę.
+616|Ten zakup należy do innego konta CollabRater. Zaloguj się na tamto konto.
+617|Na koncie sklepu na tym urządzeniu nie znaleziono żadnego zakupu.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

@@ -593,5 +593,10 @@
   "noBackups": "Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni.",
   "backupToday": "Danes še ni varnostne kopije. Jo želiš narediti zdaj? Vsaka kopija je nova datoteka, zato izbriši stare, ko potrebuješ prostor.",
   "autoBackup": "Samodejna varnostna kopija po vsakem pogovoru",
-  "autoNote": "Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje."
+  "autoNote": "Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.",
+  "payRestore": "Obnovi nakupe",
+  "payWaiting": "Plačilo se še potrjuje. Plačljivi paket se odpre takoj, ko prispe.",
+  "payFailed": "Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.",
+  "payInUse": "Ta nakup pripada drugemu računu CollabRater. Prijavi se s tem računom.",
+  "payNothing": "V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa."
 }

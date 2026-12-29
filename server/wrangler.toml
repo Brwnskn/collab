@@ -5,8 +5,9 @@ compatibility_date = "2026-12-01"
 # Every half hour: clean up, and let people in from the waiting list.
 # Every day at 08:17 UTC: back up the account records.
 # Every hour at :47: email people whose account has gone unused, and delete it if they do not come back.
+# Every hour at :07: ask the app stores again about purchases that may have been renewed, cancelled or paid back.
 [triggers]
-crons = ["*/30 * * * *", "17 8 * * *", "47 * * * *"]
+crons = ["*/30 * * * *", "17 8 * * *", "47 * * * *", "7 * * * *"]
 
 # The website. Its pages come from the public folder, and /v1 goes to the server.
 [assets]
@@ -33,5 +34,12 @@ EMAILS_PER_DAY = "95"
 # Your email, so you can open the private dashboard at /owner. Add a backup person after a comma.
 OWNER_EMAILS = ""
 SITE_URL = ""
+# The app stores. A store stays off until all of its settings are there. The secret ones go in with "wrangler secret put", never here.
+# Google:    GOOGLE_PACKAGE, GOOGLE_PRODUCT, GOOGLE_EMAIL, and the secret GOOGLE_KEY
+# Apple:     APPLE_BUNDLE, APPLE_PRODUCT, APPLE_ISSUER, APPLE_KEY_ID, and the secret APPLE_KEY
+# Microsoft: MICROSOFT_PRODUCT, MICROSOFT_TENANT, MICROSOFT_CLIENT, and the secret MICROSOFT_SECRET
+# For messages from Google and Apple: the secret STORE_NEWS_KEY, a long random word. Then give them the address
+#   https://YOUR-SITE/v1/billing/google-news?key=THAT-WORD  and  https://YOUR-SITE/v1/billing/apple-news?key=THAT-WORD
+# STORE_TESTS = "yes" also takes the stores' pretend purchases. Never on the real server.
 # Leave out to use the built-in list: India $1.50, South America $1, everywhere else $2.50.
 # COUNTRY_PRICES = "IN=1.50,BR=1.00"

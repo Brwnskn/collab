@@ -591,6 +591,11 @@
 610|Danes še ni varnostne kopije. Jo želiš narediti zdaj? Vsaka kopija je nova datoteka, zato izbriši stare, ko potrebuješ prostor.
 611|Samodejna varnostna kopija po vsakem pogovoru
 612|Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.
+613|Obnovi nakupe
+614|Plačilo se še potrjuje. Plačljivi paket se odpre takoj, ko prispe.
+615|Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.
+616|Ta nakup pripada drugemu računu CollabRater. Prijavi se s tem računom.
+617|V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

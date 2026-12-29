@@ -593,5 +593,10 @@
   "noBackups": "Rešpektujeme tvoje súkromie, preto neukladáme tvoje čety ani zálohy. Ak o toto zariadenie prídeš a nemáš vlastnú zálohu, prídeš aj o čety.",
   "backupToday": "Dnes ešte nemáš zálohu. Chceš ju vytvoriť teraz? Každá záloha je nový súbor, takže keď potrebuješ miesto, vymaž staré.",
   "autoBackup": "Automatická záloha po každom rozhovore",
-  "autoNote": "Po každom rozhovore aplikácia sama vytvorí zálohu a zamkne ju heslom k zálohe. Je to jeden súbor v tomto zariadení, v Downloads/CollabRater/Backups, a každý nový nahradí predchádzajúci. Keď nie je dosť miesta, zostane predchádzajúci. Ak o zariadenie prídeš, prídeš aj o tento súbor, preto maj kópiu aj inde."
+  "autoNote": "Po každom rozhovore aplikácia sama vytvorí zálohu a zamkne ju heslom k zálohe. Je to jeden súbor v tomto zariadení, v Downloads/CollabRater/Backups, a každý nový nahradí predchádzajúci. Keď nie je dosť miesta, zostane predchádzajúci. Ak o zariadenie prídeš, prídeš aj o tento súbor, preto maj kópiu aj inde.",
+  "payRestore": "Obnoviť nákupy",
+  "payWaiting": "Platba sa ešte potvrdzuje. Platený plán sa otvorí hneď, ako príde.",
+  "payFailed": "Platba neprešla. Skús to o chvíľu znova.",
+  "payInUse": "Tento nákup patrí inému účtu CollabRater. Prihlás sa tým účtom.",
+  "payNothing": "V účte obchodu na tomto zariadení sa nenašiel žiadny nákup."
 }

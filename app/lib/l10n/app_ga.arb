@@ -593,5 +593,10 @@
   "noBackups": "Tá meas againn ar do phríobháideachas, mar sin ní stórálaimid do chomhráite ná do chúltacaí. Má chailleann tú an gléas seo agus mura bhfuil do chúltaca féin agat, beidh do chomhráite caillte.",
   "backupToday": "Ní dhearna tú cúltaca inniu. An bhfuil fonn ort é a dhéanamh anois? Is comhad nua gach cúltaca, mar sin scrios na seanchinn nuair a bhíonn spás uait.",
   "autoBackup": "Cúltaca uathoibríoch tar éis gach comhrá",
-  "autoNote": "Tar éis gach comhrá déanann an aip cúltaca uaithi féin agus cuireann sí faoi ghlas é le pasfhocal an chúltaca. Comhad amháin atá ann ar an ngléas seo, in Downloads/CollabRater/Backups, agus tagann gach ceann nua in áit an chinn roimhe. Mura bhfuil dóthain spáis ann, fanann an ceann roimhe. Má chailleann tú an gléas, cailltear an comhad seo freisin, mar sin coinnigh cóip in áit eile."
+  "autoNote": "Tar éis gach comhrá déanann an aip cúltaca uaithi féin agus cuireann sí faoi ghlas é le pasfhocal an chúltaca. Comhad amháin atá ann ar an ngléas seo, in Downloads/CollabRater/Backups, agus tagann gach ceann nua in áit an chinn roimhe. Mura bhfuil dóthain spáis ann, fanann an ceann roimhe. Má chailleann tú an gléas, cailltear an comhad seo freisin, mar sin coinnigh cóip in áit eile.",
+  "payRestore": "Athchóirigh ceannacháin",
+  "payWaiting": "Tá an íocaíocht á deimhniú fós. Osclaítear an plean íoctha a luaithe a thagann sí.",
+  "payFailed": "Níor éirigh leis an íocaíocht. Bain triail eile as i gceann tamaill.",
+  "payInUse": "Baineann an ceannachán seo le cuntas CollabRater eile. Sínigh isteach leis an gcuntas sin.",
+  "payNothing": "Níor aimsíodh aon cheannachán i gcuntas siopa an ghléis seo."
 }

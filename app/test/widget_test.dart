@@ -24,10 +24,11 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
+import 'package:collabrater/pay.dart';
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
-import 'package:collabrater/ui.dart' show folderFor, freeName;
+import 'package:collabrater/ui.dart' show T, folderFor, freeName;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
@@ -46,6 +47,39 @@ class _MoodyStore extends MemoryStore {
   Future<String?> read(String key) async => shut ? null : super.read(key);
   @override
   Future<String?> readSure(String key) async => shut ? throw const StoreShut() : super.read(key);
+}
+
+/// A pretend app store and a pretend server for payments.
+class _FakeShop implements Shop {
+  final talk = StreamController<Sale>.broadcast();
+  String? owner;
+  bool open = true;
+  @override
+  String get store => 'google';
+  @override
+  Stream<Sale> get sales => talk.stream;
+  @override
+  Future<String?> price() async => open ? r'$2.50' : null;
+  @override
+  Future<bool> buy(String owner) async {
+    this.owner = owner;
+    return open;
+  }
+
+  @override
+  Future<void> restore(String owner) async {}
+}
+
+class _PayApi extends PracticeApi {
+  _PayApi() : super(MemoryStore());
+  String? refuse;
+  final proofs = <String>[];
+  @override
+  Future<String> storeStart(String token, String store) async => refuse == null ? 'owner-1' : throw ApiError(refuse!);
+  @override
+  Future<void> storeBuy(String token, String store, String proof) async => refuse == null ? proofs.add(proof) : throw ApiError(refuse!);
+  @override
+  Future<String> checkout(String token) async => 'https://pay.test/';
 }
 
 class World {
@@ -1209,6 +1243,62 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await tester.pump(const Duration(seconds: 1));
       w.dispose();
+    });
+  });
+
+  group('paying', () {
+    test('the plan opens only after the server has checked the purchase, and only then is the store told', () async {
+      final shop = _FakeShop(), api = _PayApi();
+      var opened = 0, told = 0;
+      final pay = Pay(api, () => 'token', shop: shop, onPaid: () async => opened++);
+      addTearDown(pay.dispose);
+      await pay.lookUpPrice();
+      expect(pay.price, r'$2.50');
+      await pay.buy();
+      expect(shop.owner, 'owner-1');
+      expect(pay.news, PayNews.busy);
+      shop.talk.add(const Sale('waiting'));
+      await pumpEventQueue();
+      expect(pay.news, PayNews.waiting);
+      // The server can't check it now, so the store is not told and nothing opens.
+      api.refuse = 'payment_unavailable';
+      shop.talk.add(Sale('bought', proof: 'p', done: () async => told++));
+      await pumpEventQueue();
+      expect((opened, told, pay.news), (0, 0, PayNews.waiting));
+      api.refuse = null;
+      shop.talk.add(Sale('bought', proof: 'p', done: () async => told++));
+      await pumpEventQueue();
+      expect((opened, told, pay.news), (1, 1, PayNews.paid));
+      expect(api.proofs, ['p']);
+    });
+
+    test('refusals, stopping, restoring nothing, and the website for computers', () async {
+      final shop = _FakeShop(), api = _PayApi();
+      final pay = Pay(api, () => 'token', shop: shop, onPaid: () async {}, patience: Duration.zero);
+      addTearDown(pay.dispose);
+      for (final (why, news) in [('already_paid', PayNews.alreadyPaid), ('store_not_connected', PayNews.notOpen), ('offline', PayNews.failed)]) {
+        api.refuse = why;
+        await pay.buy();
+        expect(pay.news, news);
+      }
+      shop.talk.add(const Sale('bought', proof: 'x'));
+      api.refuse = 'purchase_in_use';
+      await pumpEventQueue();
+      expect(pay.news, PayNews.inUse);
+      shop.talk.add(const Sale('stopped'));
+      await pumpEventQueue();
+      expect(pay.news, PayNews.stopped);
+      api.refuse = null;
+      await pay.restore();
+      expect(pay.news, PayNews.nothing);
+      shop.open = false;
+      await pay.buy();
+      expect(pay.news, PayNews.notOpen);
+      final pages = <String>[];
+      final computer = Pay(api, () => 'token', openPage: pages.add, onPaid: () async {});
+      addTearDown(computer.dispose);
+      await computer.buy();
+      expect(pages, ['https://pay.test/']);
     });
   });
 

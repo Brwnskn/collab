@@ -9,6 +9,7 @@ import 'ai.dart';
 import 'api.dart';
 import 'colors.dart';
 import 'models.dart';
+import 'pay.dart';
 import 'relay.dart';
 import 'safety.dart';
 import 'store.dart' show StoreShut;
@@ -67,6 +68,9 @@ class Workspace extends ChangeNotifier {
   String? _backupPassword;
 
   bool paid = false;
+
+  /// Buying the paid plan. Null in a test copy, where paying is only practice.
+  Pay? pay;
   String region = 'us';
   String country = 'US';
   int cents = 250;

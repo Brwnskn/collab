@@ -593,5 +593,10 @@
   "noBackups": "Vi respekterar din integritet, så vi sparar varken dina chattar eller dina säkerhetskopior. Om du blir av med den här enheten och inte har en egen säkerhetskopia är dina chattar borta.",
   "backupToday": "Du har inte gjort någon säkerhetskopia i dag. Vill du göra det nu? Varje kopia är en ny fil, så ta bort de gamla när du behöver plats.",
   "autoBackup": "Automatisk säkerhetskopia efter varje samtal",
-  "autoNote": "Efter varje samtal gör appen själv en säkerhetskopia och låser den med lösenordet för kopian. Det är en enda fil på den här enheten, i Downloads/CollabRater/Backups, och varje ny ersätter den förra. Om det inte finns tillräckligt med plats blir den förra kvar. Blir du av med enheten försvinner filen också, så ha en kopia någon annanstans."
+  "autoNote": "Efter varje samtal gör appen själv en säkerhetskopia och låser den med lösenordet för kopian. Det är en enda fil på den här enheten, i Downloads/CollabRater/Backups, och varje ny ersätter den förra. Om det inte finns tillräckligt med plats blir den förra kvar. Blir du av med enheten försvinner filen också, så ha en kopia någon annanstans.",
+  "payRestore": "Återställ köp",
+  "payWaiting": "Betalningen håller fortfarande på att bekräftas. Den betalda planen öppnas så snart den har kommit.",
+  "payFailed": "Betalningen gick inte igenom. Försök igen om en stund.",
+  "payInUse": "Köpet hör till ett annat CollabRater-konto. Logga in med det kontot.",
+  "payNothing": "Inget köp hittades i enhetens butikskonto."
 }

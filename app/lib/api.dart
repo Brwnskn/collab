@@ -74,6 +74,15 @@ abstract class Api {
   /// Checks the 50-cent card charge. Returns the payment page to open, or null once the account is unblocked.
   Future<String?> unblock(String? ticket);
 
+  /// Before the app store's payment window opens. Returns the number that ties the purchase to this account.
+  Future<String> storeStart(String token, String store) async => throw ApiError('store_not_connected');
+
+  /// Hands the store's proof to our server, which asks the store itself.
+  Future<void> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
+
+  /// The payment page on the website, for Windows and Linux.
+  Future<String> checkout(String token) async => throw ApiError('payment_not_connected');
+
   /// The code to show on screen. Always null outside the practice version.
   String? get practiceCode => null;
 }
@@ -170,6 +179,17 @@ class HttpApi extends Api {
 
   @override
   Future<void> blockForAge(String token) => _call('POST', '/v1/block-for-age', body: const {}, token: token);
+
+  @override
+  Future<String> storeStart(String token, String store) async =>
+      (await _call('POST', '/v1/billing/store-start', body: {'store': store}, token: token))['owner'] as String;
+
+  @override
+  Future<void> storeBuy(String token, String store, String proof) =>
+      _call('POST', '/v1/billing/store', body: {'store': store, 'proof': proof}, token: token);
+
+  @override
+  Future<String> checkout(String token) async => (await _call('POST', '/v1/billing/checkout', body: const {}, token: token))['url'] as String;
 
   @override
   Future<String?> unblock(String? ticket) async =>

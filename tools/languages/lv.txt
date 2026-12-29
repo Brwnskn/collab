@@ -591,6 +591,11 @@
 610|Šodien vēl nav rezerves kopijas. Vai vēlies to izveidot tagad? Katra kopija ir jauns fails, tāpēc izdzēs vecās, kad vajag vietu.
 611|Automātiska rezerves kopija pēc katras sarunas
 612|Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur.
+613|Atjaunot pirkumus
+614|Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.
+615|Maksājums neizdevās. Mēģini vēlreiz pēc brīža.
+616|Šis pirkums pieder citam CollabRater kontam. Pieraksties ar to kontu.
+617|Šīs ierīces veikala kontā neviens pirkums netika atrasts.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

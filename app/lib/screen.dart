@@ -21,6 +21,7 @@ import 'languages.dart';
 import 'media.dart';
 import 'models.dart';
 import 'panels.dart';
+import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -168,11 +169,12 @@ class _MainScreenState extends State<MainScreen> {
   void initState() {
     super.initState();
     _life = AppLifecycleListener(
-      onInactive: () => _left = DateTime.now(),
+      onInactive: () => _away = DateTime.now(),
       onResume: () {
-        unawaited(widget.session.refresh());
+        // Back from the payment page on the website, or from being offline.
+        unawaited(widget.session.refresh(always: w.pay?.news == PayNews.waiting));
         // Coming back from the camera or a file window is not a new visit.
-        if (_left != null && DateTime.now().difference(_left!) > const Duration(minutes: 5)) _remind();
+        if (_away != null && DateTime.now().difference(_away!) > const Duration(minutes: 5)) _remind();
       },
       onHide: () {
         if (w.ready) unawaited(w.save());
@@ -201,7 +203,7 @@ class _MainScreenState extends State<MainScreen> {
 
   /// Phones may close an app in the background at any moment, so save as soon as it leaves the screen.
   late final AppLifecycleListener _life;
-  DateTime? _left;
+  DateTime? _away;
 
   /// A conversation ends when the user goes to another one or leaves the app.
   Future<void> _conversationOver() async {

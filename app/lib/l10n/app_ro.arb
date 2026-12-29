@@ -593,5 +593,10 @@
   "noBackups": "Îți respectăm confidențialitatea, așa că nu păstrăm nici conversațiile, nici copiile tale de rezervă. Dacă pierzi acest dispozitiv și nu ai propria copie, conversațiile tale se pierd.",
   "backupToday": "Azi nu ai făcut o copie de rezervă. Vrei să o faci acum? Fiecare copie este un fișier nou, așa că șterge-le pe cele vechi când ai nevoie de spațiu.",
   "autoBackup": "Copie de rezervă automată după fiecare discuție",
-  "autoNote": "După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc."
+  "autoNote": "După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.",
+  "payRestore": "Restaurează achizițiile",
+  "payWaiting": "Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.",
+  "payFailed": "Plata nu a reușit. Încearcă din nou peste puțin timp.",
+  "payInUse": "Această achiziție aparține altui cont CollabRater. Conectează-te cu acel cont.",
+  "payNothing": "Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv."
 }
