@@ -104,6 +104,10 @@ Toca Elige tus IA debajo de Mesa redonda. Una lista entra desde el lado. Arriba,
 Debajo están todas las demás IA. Toca una región para ver solo las IA de allí. Las gratuitas están arriba y las de pago abajo.
 Toca una IA, consigue su clave, pégala y toca Probar y guardar. Si la mesa está llena, quita antes otra IA.
 CollabRater no es una empresa de IA y no paga los servicios de IA. Los cobros son entre tú y esa empresa.
+## Tareas programadas
+CollabRater lo hace a esa hora si la aplicación está abierta. Si está cerrada, lo hace la próxima vez que la abras. La respuesta está en un chat nuevo.
+## Finanzas personales
+Solo tú ves esto. Se queda en este dispositivo y ninguna IA lo lee.
 ## Añadir cualquier IA
 ¿Falta una IA? Si su empresa tiene una dirección para aplicaciones que funciona como la de OpenAI, puedes añadirla aquí. La web de la empresa muestra la dirección y te da la clave.
 Escribe el nombre de la IA y su dirección, y continúa. Después pega tu clave y toca Probar y guardar.

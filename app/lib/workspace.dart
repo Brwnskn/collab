@@ -217,6 +217,8 @@ class Workspace extends ChangeNotifier {
     projects = _all(d['projects'], Project.fromJson);
     docs = _all(d['docs'], Doc.fromJson);
     bots = _all(d['bots'], Bot.fromJson);
+    scheduled = _all(d['scheduled'], Scheduled.fromJson);
+    money = _all(d['money'], Entry.fromJson);
     settings = Settings.fromJson(((d['settings'] as Map?) ?? {}).cast());
     ownAis = [for (final a in settings.ownAis) OwnAi.fromJson(a)];
     usage = Usage.fromJson(((d['usage'] as Map?) ?? {}).cast());
@@ -246,6 +248,8 @@ class Workspace extends ChangeNotifier {
         'docs': [for (final d in docs) if (!chats.any((c) => c.temporary && c.id == d.chat)) d.toJson()],
         'bots': [for (final b in bots) b.toJson()],
         'vocabulary': vocabulary,
+        'scheduled': [for (final x in scheduled) x.toJson()],
+        'money': [for (final x in money) x.toJson()],
       };
 
   /// Saves shortly after the last change, so typing does not write the file each time.
@@ -691,8 +695,63 @@ class Workspace extends ChangeNotifier {
   // --- Limits ---
 
   /// Counts free time only while the user is active, and pauses after 10 quiet minutes.
+  // --- Scheduled items and personal finances ---
+
+  List<Scheduled> scheduled = [];
+  List<Entry> money = [];
+
+  /// False while nobody is signed in. Then nothing goes out by itself.
+  bool mayRun = true;
+
+  /// Starts what is due. It waits while the AIs are at work or the user has just written something.
+  Future<void> runDue() async {
+    final now = _clock();
+    if (!ready || !mayRun || busy || keysLocked || mustSetUp) return;
+    if (_lastActive case final last? when now.difference(last) < const Duration(seconds: 30)) return;
+    final due = scheduled.where((x) => !x.at.isAfter(now)).firstOrNull;
+    if (due == null) return;
+    // Moved on first, so a fault can never start the same thing again and again.
+    if (due.after(now) case final next?) {
+      due.at = next;
+    } else {
+      scheduled.remove(due);
+    }
+    newChat();
+    await send(due.text);
+    changed(now: true);
+  }
+
+  void schedule(Scheduled x) {
+    scheduled = [...scheduled, x]..sort((a, b) => a.at.compareTo(b.at));
+    changed(now: true);
+  }
+
+  void unschedule(Scheduled x) {
+    scheduled.remove(x);
+    changed(now: true);
+  }
+
+  void addMoney(Entry x) {
+    money = [...money, x]..sort((a, b) => b.on.compareTo(a.on));
+    changed(now: true);
+  }
+
+  void dropMoney(Entry x) {
+    money.remove(x);
+    changed(now: true);
+  }
+
+  /// What is left of this month's money, in cents.
+  int get leftThisMonth {
+    final now = _clock();
+    return money.where((x) => x.on.year == now.year && x.on.month == now.month).fold(0, (sum, x) => sum + x.cents);
+  }
+
+  DateTime get today => _clock();
+
   void tick(int seconds) {
     final now = _clock();
+    unawaited(runDue());
     final before = usage.week;
     usage.refresh(now);
     final last = _lastActive;
@@ -972,11 +1031,11 @@ class Workspace extends ChangeNotifier {
   }
 
   /// True, with the reason in [blockedBy], when the free plan is used up. Someone in crisis is never cut off.
-  bool _overLimit(Chat c, bool usesBuiltIn) {
+  bool _overLimit(Chat c) {
     if (paid || c.crisis) return false;
     if (usage.secondsLeft <= 0) {
       blockedBy = 'hours';
-    } else if (usesBuiltIn && usage.messagesLeft <= 0) {
+    } else if (usage.messagesLeft <= 0) {
       blockedBy = 'messages';
     }
     if (blockedBy == null) return false;
@@ -1008,7 +1067,7 @@ class Workspace extends ChangeNotifier {
     final usesBuiltIn = asked.any((a) => !hasKey(a));
     final byRelay = usesBuiltIn && !practice;
     // Someone in crisis is never cut off by a limit. The server decides for the built-in AIs.
-    if (!byRelay && _overLimit(c, usesBuiltIn)) return false;
+    if (!byRelay && _overLimit(c)) return false;
     _busy = true;
     _stopped = false;
     _way = way;
@@ -1025,7 +1084,7 @@ class Workspace extends ChangeNotifier {
         final first = words.isEmpty ? files.first.name : words.split('\n').first;
         c.title = first.length > 48 ? '${first.substring(0, 48)}…' : first;
       }
-      if (usesBuiltIn && !paid && !byRelay) usage.messages++;
+      if (!paid && !byRelay) usage.messages++;
       changed();
       // The dispatcher asked something, so this is its answer.
       if (to == null && (c.team?.asking ?? false)) {
@@ -1084,7 +1143,7 @@ class Workspace extends ChangeNotifier {
     final said = c.privates.putIfAbsent(ai, () => []);
     final builtInAi = !hasKey(ai);
     final byRelay = builtInAi && !practice;
-    if (!byRelay && _overLimit(c, builtInAi)) return false;
+    if (!byRelay && _overLimit(c)) return false;
     _busy = true;
     _stopped = false;
     _way = way;
@@ -1097,7 +1156,7 @@ class Workspace extends ChangeNotifier {
         return false;
       }
       said.add(Message(who: 'user', name: '', text: words, files: files));
-      if (builtInAi && !paid && !byRelay) usage.messages++;
+      if (!paid && !byRelay) usage.messages++;
       changed();
       await _speak(c, ai, Ask.answer, 'This is a private conversation. Only you and the user can see it.', into: said);
       if (!_stopped) await _checkReplies(c, of: said, only: ai);
@@ -1663,6 +1722,8 @@ class Workspace extends ChangeNotifier {
   }
 
   void _empty() {
+    scheduled = [];
+    money = [];
     bots = [];
     chats = [];
     projects = [];

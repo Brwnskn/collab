@@ -164,7 +164,7 @@
 166|Je to len návrh a takéto kontroly sa často mýlia.
 168|Najdlhšia odpoveď, v tokenoch
 169|Stredná
-170|Využil si dnešných 20 správ s obmedzenými AI zadarmo. Je to vlastný limit CollabRatera a obnoví sa o polnoci. S vlastným kľúčom môžeš pokračovať.
+170|Minul si dnešných 20 správ. O polnoci začínajú znova. Platený program nemá limit.
 171|Mierne
 172|Model
 173|Koľko stál tento mesiac
@@ -664,3 +664,17 @@
 607|Iba obrázky a diagramy, ako súbory
 608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.
 671|Blízky východ
+672|Naplánované úlohy
+673|Čo majú AI urobiť?
+674|Kedy
+675|Raz
+676|Každý deň
+677|Každý týždeň
+678|CollabRater to urobí v tom čase, ak je aplikácia otvorená. Ak je zatvorená, urobí to pri ďalšom otvorení. Odpoveď je v novom čete.
+679|Osobné financie
+680|Suma
+681|Na čo?
+682|Príjem
+683|Výdavok
+684|Zostáva tento mesiac
+685|Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.

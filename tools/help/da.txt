@@ -104,6 +104,10 @@ Tryk på Vælg dine AI’er under Det runde bord. En liste glider ind fra siden.
 Under dem er alle de andre AI’er. Tryk på et område for kun at se AI’erne derfra. De gratis står øverst, og betalings-AI’erne står nederst.
 Tryk på en AI, hent dens nøgle, indsæt den, og tryk på Test og gem. Er bordet fuldt, så fjern først en anden AI.
 CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udgifter er mellem dig og det firma.
+## Planlagte opgaver
+CollabRater gør det på det tidspunkt, hvis appen er åben. Er den lukket, sker det, næste gang du åbner den. Svaret står i en ny chat.
+## Privatøkonomi
+Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det.
 ## Tilføj en hvilken som helst AI
 Mangler der en AI? Hvis firmaet har en adresse til apps, der virker som OpenAI’s, kan du tilføje den her. Firmaets hjemmeside viser adressen og giver dig nøglen.
 Skriv AI’ens navn og adresse, og gå videre. Indsæt så din nøgle, og tryk på Test og gem.

@@ -164,7 +164,7 @@
 166|Dit is een suggestie, en deze controles hebben het vaak mis.
 168|Langste antwoord, in tokens
 169|Gemiddeld
-170|Je hebt de 20 berichten van vandaag met de beperkte gratis AI’s gebruikt. Dit is een limiet van CollabRater zelf en begint om middernacht opnieuw. Met je eigen sleutel kun je doorgaan.
+170|Je hebt de 20 berichten van vandaag gebruikt. Om middernacht beginnen ze opnieuw. Het betaalde abonnement heeft geen limiet.
 171|Mild
 172|Model
 173|Wat deze maand heeft gekost
@@ -668,3 +668,17 @@
 607|Alleen de afbeeldingen en diagrammen, als bestanden
 608|De afbeelding is gekopieerd. Je kunt die nu plakken.
 671|Midden-Oosten
+672|Geplande taken
+673|Wat moeten de AI’s doen?
+674|Wanneer
+675|Eén keer
+676|Elke dag
+677|Elke week
+678|CollabRater doet het op die tijd als de app open is. Is de app dicht, dan gebeurt het de volgende keer dat je hem opent. Het antwoord staat in een nieuwe chat.
+679|Persoonlijke financiën
+680|Bedrag
+681|Waarvoor?
+682|Inkomsten
+683|Uitgave
+684|Over deze maand
+685|Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.

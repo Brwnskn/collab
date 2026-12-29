@@ -104,6 +104,10 @@ Po Apskrituoju stalu paliesk Pasirink savo DI. Iš šono išslenka sąrašas. Vi
 Po jais yra visi kiti DI. Paliesk regioną, kad matytum tik DI iš ten. Nemokami yra viršuje, o mokami apačioje.
 Paliesk DI, gauk jo raktą, įklijuok jį ir paliesk Išbandyti ir išsaugoti. Jei stalas pilnas, pirmiausia pašalink kitą DI.
 CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra tarp tavęs ir tos įmonės.
+## Suplanuoti darbai
+„CollabRater“ tai padaro tuo metu, jei programa atidaryta. Jei uždaryta, padaro kitą kartą ją atidarius. Atsakymas yra naujame pokalbyje.
+## Asmeniniai finansai
+Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
 Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
 Įrašyk DI pavadinimą ir adresą ir tęsk. Tada įklijuok savo raktą ir paliesk Išbandyti ir išsaugoti.

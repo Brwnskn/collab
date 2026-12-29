@@ -164,7 +164,7 @@
 166|Je to jen návrh a takové kontroly se často pletou.
 168|Nejdelší odpověď, v tokenech
 169|Střední
-170|Využil jsi dnešních 20 zpráv s omezenými AI zdarma. Je to vlastní limit CollabRateru a obnoví se o půlnoci. S vlastním klíčem můžeš pokračovat.
+170|Vyčerpal jsi dnešních 20 zpráv. O půlnoci začínají znovu. Placený tarif nemá limit.
 171|Mírné
 172|Model
 173|Kolik stál tento měsíc
@@ -664,3 +664,17 @@
 607|Jen obrázky a diagramy, jako soubory
 608|Obrázek je zkopírovaný. Teď ho můžeš vložit.
 671|Blízký východ
+672|Naplánované úkoly
+673|Co mají AI udělat?
+674|Kdy
+675|Jednou
+676|Každý den
+677|Každý týden
+678|CollabRater to udělá v tu dobu, pokud je aplikace otevřená. Když je zavřená, udělá to při dalším otevření. Odpověď je v novém chatu.
+679|Osobní finance
+680|Částka
+681|Za co?
+682|Příjem
+683|Výdaj
+684|Zbývá tento měsíc
+685|Vidíš to jen ty. Zůstává to v tomto zařízení a žádná AI to nečte.

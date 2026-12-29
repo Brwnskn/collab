@@ -104,6 +104,10 @@ Dodirni Odaberi svoje AI ispod Okruglog stola. Sa strane se pojavi popis. Na vrh
 Ispod njih su sve ostale AI. Dodirni područje da vidiš samo AI odande. Besplatne su gore, a plaćene dolje.
 Dodirni AI, nabavi njezin ključ, zalijepi ga i dodirni Isprobaj i spremi. Ako je stol pun, najprije ukloni neku drugu AI.
 CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su između tebe i te tvrtke.
+## Zakazani zadaci
+CollabRater to napravi u to vrijeme ako je aplikacija otvorena. Ako je zatvorena, napravi to kad je sljedeći put otvoriš. Odgovor je u novom razgovoru.
+## Osobne financije
+Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.
 ## Dodaj bilo koji AI
 Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
 Upiši naziv AI i njezinu adresu pa nastavi. Zatim zalijepi svoj ključ i dodirni Isprobaj i spremi.

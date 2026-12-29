@@ -164,7 +164,7 @@
 166|Det er et forslag, og den slags tjek tager ofte fejl.
 168|Længste svar, i tokens
 169|Mellem
-170|Du har brugt dagens 20 beskeder med de begrænsede gratis AI’er. Det er CollabRaters egen grænse, og den nulstilles ved midnat. Du kan fortsætte med din egen nøgle.
+170|Du har brugt dagens 20 beskeder. De starter forfra ved midnat. Betalingsabonnementet har ingen grænse.
 171|Mild
 172|Model
 173|Hvad måneden har kostet
@@ -664,3 +664,17 @@
 607|Kun billeder og diagrammer, som filer
 608|Billedet er kopieret. Du kan sætte det ind nu.
 671|Mellemøsten
+672|Planlagte opgaver
+673|Hvad skal AI’erne gøre?
+674|Hvornår
+675|Én gang
+676|Hver dag
+677|Hver uge
+678|CollabRater gør det på det tidspunkt, hvis appen er åben. Er den lukket, sker det, næste gang du åbner den. Svaret står i en ny chat.
+679|Privatøkonomi
+680|Beløb
+681|Hvad er det til?
+682|Indtægt
+683|Udgift
+684|Tilbage i denne måned
+685|Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det.

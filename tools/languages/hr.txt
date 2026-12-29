@@ -164,7 +164,7 @@
 166|Ovo je prijedlog, a takve provjere često griješe.
 168|Najdulji odgovor, u tokenima
 169|Srednje
-170|Potrošio si današnjih 20 poruka s ograničenim besplatnim AI. To je CollabRaterovo vlastito ograničenje i obnavlja se u ponoć. S vlastitim ključem možeš nastaviti.
+170|Iskoristio si današnjih 20 poruka. U ponoć počinju iznova. Plaćeni paket nema ograničenja.
 171|Blago
 172|Model
 173|Koliko je stajao ovaj mjesec
@@ -664,3 +664,17 @@
 607|Samo slike i dijagrami, kao datoteke
 608|Slika je kopirana. Sada je možeš zalijepiti.
 671|Bliski istok
+672|Zakazani zadaci
+673|Što AI trebaju napraviti?
+674|Kada
+675|Jednom
+676|Svaki dan
+677|Svaki tjedan
+678|CollabRater to napravi u to vrijeme ako je aplikacija otvorena. Ako je zatvorena, napravi to kad je sljedeći put otvoriš. Odgovor je u novom razgovoru.
+679|Osobne financije
+680|Iznos
+681|Za što?
+682|Prihod
+683|Trošak
+684|Preostalo ovaj mjesec
+685|Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.

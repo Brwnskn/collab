@@ -104,6 +104,10 @@ Puuduta Ümarlaua all Vali oma TI-d. Küljelt libiseb sisse loend. Märgi ülaos
 Nende all on kõik teised TI-d. Puuduta piirkonda, et näha ainult sealseid TI-sid. Tasuta TI-d on üleval ja tasulised all.
 Puuduta TI-d, hangi selle võti, kleebi see ja puuduta Proovi ja salvesta. Kui laud on täis, eemalda enne mõni teine TI.
 CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on sinu ja selle ettevõtte vahel.
+## Ajastatud tööd
+CollabRater teeb selle sel ajal, kui rakendus on avatud. Kui see on suletud, teeb ta selle järgmisel avamisel. Vastus on uues vestluses.
+## Isiklik raha
+Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.
 ## Lisa ükskõik milline TI
 Kas mõni TI puudub? Kui selle ettevõttel on rakenduste jaoks aadress, mis töötab nagu OpenAI oma, saad selle siia lisada. Aadressi ja võtme leiad ettevõtte veebisaidilt.
 Kirjuta TI nimi ja aadress ning mine edasi. Seejärel kleebi oma võti ja puuduta Proovi ja salvesta.

@@ -104,6 +104,10 @@ Apasă pe Alege-ți IA-urile sub Masa rotundă. Din lateral intră o listă. Sus
 Sub ele sunt toate celelalte IA-uri. Apasă pe o regiune ca să vezi doar IA-urile de acolo. Cele gratuite sunt sus, iar cele cu plată jos.
 Apasă pe un IA, ia-i cheia, lipește-o și apasă pe Testează și salvează. Dacă masa e plină, elimină mai întâi alt IA.
 CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventualele costuri sunt între tine și acea companie.
+## Sarcini programate
+CollabRater o face la acea oră dacă aplicația este deschisă. Dacă este închisă, o face data viitoare când o deschizi. Răspunsul este într-o conversație nouă.
+## Finanțe personale
+Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.
 ## Adaugă orice IA
 Lipsește un IA? Dacă firma lui are o adresă pentru aplicații care funcționează ca aceea a OpenAI, îl poți adăuga aici. Site-ul firmei arată adresa și îți dă cheia.
 Scrie numele IA-ului și adresa lui și continuă. Apoi lipește-ți cheia și apasă pe Testează și salvează.

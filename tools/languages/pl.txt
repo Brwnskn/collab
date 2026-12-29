@@ -164,7 +164,7 @@
 166|To tylko sugestia, a takie sprawdzenia często się mylą.
 168|Najdłuższa odpowiedź, w tokenach
 169|Średnia
-170|Wykorzystano dzisiejsze 20 wiadomości z ograniczonymi darmowymi AI. To limit samego CollabRatera i odnawia się o północy. Możesz kontynuować z własnym kluczem.
+170|Wykorzystano dzisiejsze 20 wiadomości. O północy zaczynają się od nowa. Płatny plan nie ma limitu.
 171|Łagodna
 172|Model
 173|Koszt w tym miesiącu
@@ -664,3 +664,17 @@
 607|Tylko obrazy i diagramy, jako pliki
 608|Obraz został skopiowany. Możesz go teraz wkleić.
 671|Bliski Wschód
+672|Zaplanowane zadania
+673|Co mają zrobić AI?
+674|Kiedy
+675|Raz
+676|Codziennie
+677|Co tydzień
+678|CollabRater zrobi to o tej porze, jeśli aplikacja jest otwarta. Jeśli jest zamknięta, zrobi to przy następnym otwarciu. Odpowiedź jest w nowym czacie.
+679|Finanse osobiste
+680|Kwota
+681|Na co?
+682|Wpływ
+683|Wydatek
+684|Zostało w tym miesiącu
+685|Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.

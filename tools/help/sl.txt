@@ -104,6 +104,10 @@ Pod Okroglo mizo tapni Izberi svoje UI. S strani se prikaže seznam. Na vrhu ozn
 Pod njimi so vse druge UI. Tapni območje, da vidiš samo UI od tam. Brezplačne so zgoraj, plačljive pa spodaj.
 Tapni UI, pridobi njen ključ, ga prilepi in tapni Preizkusi in shrani. Če je miza polna, najprej odstrani drugo UI.
 CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so med tabo in tistim podjetjem.
+## Načrtovana opravila
+CollabRater to naredi ob tem času, če je aplikacija odprta. Če je zaprta, to naredi, ko jo naslednjič odpreš. Odgovor je v novem klepetu.
+## Osebne finance
+To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.
 ## Dodaj katero koli UI
 Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
 Vpiši ime UI in njen naslov ter nadaljuj. Nato prilepi svoj ključ in tapni Preizkusi in shrani.

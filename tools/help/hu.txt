@@ -104,6 +104,10 @@ Koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra. Oldalról becsúsz
 Alattuk van az összes többi MI. Koppints egy régióra, hogy csak az ottani MI-ket lásd. Felül vannak az ingyenesek, alul a fizetősek.
 Koppints egy MI-re, szerezd meg a kulcsát, illeszd be, és koppints a Kipróbálás és mentés gombra. Ha az asztal megtelt, előbb távolíts el egy másik MI-t.
 A CollabRater nem MI-cég, és nem fizet az MI-szolgáltatásokért. Az esetleges díjak rád és arra a cégre tartoznak.
+## Ütemezett feladatok
+A CollabRater akkor csinálja meg, ha az alkalmazás nyitva van. Ha be van zárva, a következő megnyitáskor. A válasz egy új csevegésben lesz.
+## Személyes pénzügyek
+Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.
 ## Bármilyen MI hozzáadása
 Hiányzik egy MI? Ha a cégének van olyan címe alkalmazásokhoz, amely úgy működik, mint az OpenAI-é, itt hozzáadhatod. A címet és a kulcsot a cég webhelyén találod.
 Írd be az MI nevét és címét, és menj tovább. Aztán illeszd be a kulcsodat, és koppints a Kipróbálás és mentés gombra.

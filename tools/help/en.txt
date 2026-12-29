@@ -108,6 +108,10 @@ Tap Choose your AIs under the Round Table. A list slides in from the side. At th
 Below them are all the other AIs. Tap a region to see only the AIs from there. The free ones are on top, and the paid ones are below.
 Tap an AI, get its key, paste it and tap Test and save. If the table is full, remove another AI first.
 CollabRater is not an AI company and does not pay for AI services. Any charges are between you and that company.
+## Scheduled items
+CollabRater does it at that time if the app is open. If it is closed, it does it the next time you open it. The answer is in a new chat.
+## Personal finances
+Only you see this. It stays on this device and no AI reads it.
 ## Add any AI
 Is an AI missing? If its company has an address for apps that works like OpenAI’s, you can add it here. The company’s website shows the address and gives you the key.
 Type the AI’s name and its address and go on. Then paste your key and tap Test and save.

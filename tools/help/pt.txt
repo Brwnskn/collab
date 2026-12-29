@@ -104,6 +104,10 @@ Toca em Escolhe as tuas IA por baixo de Mesa redonda. Uma lista entra pelo lado.
 Por baixo estão todas as outras IA. Toca numa região para veres só as IA de lá. As gratuitas estão em cima e as pagas em baixo.
 Toca numa IA, obtém a chave dela, cola-a e toca em Testar e guardar. Se a mesa estiver cheia, remove primeiro outra IA.
 O CollabRater não é uma empresa de IA e não paga serviços de IA. Quaisquer custos são entre ti e essa empresa.
+## Tarefas agendadas
+O CollabRater faz isso a essa hora se a aplicação estiver aberta. Se estiver fechada, faz da próxima vez que a abrires. A resposta fica num chat novo.
+## Finanças pessoais
+Só tu vês isto. Fica neste dispositivo e nenhuma IA o lê.
 ## Adicionar qualquer IA
 Falta uma IA? Se a empresa dela tiver um endereço para aplicações que funcione como o da OpenAI, podes adicioná-la aqui. O site da empresa mostra o endereço e dá-te a chave.
 Escreve o nome da IA e o endereço dela e continua. Depois cola a tua chave e toca em Testar e guardar.

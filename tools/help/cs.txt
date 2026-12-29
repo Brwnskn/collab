@@ -104,6 +104,10 @@ Klepni pod Kulatým stolem na Vyber si AI. Z boku se vysune seznam. Nahoře zaš
 Pod nimi jsou všechny ostatní AI. Klepni na oblast a uvidíš jen AI odtamtud. Bezplatné jsou nahoře a placené dole.
 Klepni na AI, získej její klíč, vlož ho a klepni na Vyzkoušet a uložit. Je-li stůl plný, nejdřív odeber jinou AI.
 CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné poplatky jsou mezi tebou a tou firmou.
+## Naplánované úkoly
+CollabRater to udělá v tu dobu, pokud je aplikace otevřená. Když je zavřená, udělá to při dalším otevření. Odpověď je v novém chatu.
+## Osobní finance
+Vidíš to jen ty. Zůstává to v tomto zařízení a žádná AI to nečte.
 ## Přidat jakoukoli AI
 Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje jako adresa OpenAI, můžeš ji přidat tady. Adresu i klíč najdeš na webu firmy.
 Napiš název AI a její adresu a pokračuj. Pak vlož svůj klíč a klepni na Vyzkoušet a uložit.

@@ -104,6 +104,10 @@ Dotknij Wybierz swoje AI pod Okrągły stół. Z boku wysunie się lista. U gór
 Pod nimi są wszystkie pozostałe AI. Dotknij regionu, aby zobaczyć tylko AI stamtąd. Darmowe są u góry, a płatne poniżej.
 Dotknij AI, zdobądź jej klucz, wklej go i dotknij Sprawdź i zapisz. Jeśli stół jest pełny, najpierw usuń inną AI.
 CollabRater nie jest firmą AI i nie płaci za usługi AI. Ewentualne opłaty są między tobą a tą firmą.
+## Zaplanowane zadania
+CollabRater zrobi to o tej porze, jeśli aplikacja jest otwarta. Jeśli jest zamknięta, zrobi to przy następnym otwarciu. Odpowiedź jest w nowym czacie.
+## Finanse osobiste
+Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.
 ## Dodaj dowolną AI
 Brakuje jakiejś AI? Jeśli jej firma ma adres dla aplikacji, który działa jak adres OpenAI, możesz ją tu dodać. Adres i klucz znajdziesz na stronie firmy.
 Wpisz nazwę AI i jej adres i przejdź dalej. Potem wklej swój klucz i dotknij Sprawdź i zapisz.

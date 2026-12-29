@@ -103,6 +103,10 @@ Tippe unter dem Runden Tisch auf „Wähle deine KIs“. Von der Seite schiebt s
 Darunter stehen alle anderen KIs. Tippe auf eine Region, um nur die KIs von dort zu sehen. Oben stehen die kostenlosen, darunter die bezahlten.
 Tippe auf eine KI, hol dir ihren Schlüssel, füge ihn ein und tippe auf „Testen und speichern“. Ist der Tisch voll, entferne zuerst eine andere KI.
 CollabRater ist kein KI-Unternehmen und bezahlt keine KI-Dienste. Kosten sind Sache zwischen dir und dem Unternehmen.
+## Geplantes
+CollabRater macht es zu dieser Zeit, wenn die App offen ist. Ist sie zu, macht es CollabRater, sobald du sie wieder öffnest. Die Antwort steht in einem neuen Chat.
+## Persönliche Finanzen
+Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.
 ## Beliebige KI hinzufügen
 Fehlt eine KI? Wenn ihr Unternehmen eine Adresse für Apps hat, die wie die von OpenAI funktioniert, kannst du sie hier hinzufügen. Die Adresse und den Schlüssel bekommst du auf der Website des Unternehmens.
 Gib den Namen und die Adresse der KI ein und geh weiter. Füge dann deinen Schlüssel ein und tippe auf „Testen und speichern“.

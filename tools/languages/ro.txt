@@ -164,7 +164,7 @@
 166|Este doar o sugestie, iar aceste verificări greșesc des.
 168|Cel mai lung răspuns, în tokenuri
 169|Mediu
-170|Ai folosit cele 20 de mesaje de astăzi cu IA-urile gratuite limitate. Este limita CollabRater și se reia la miezul nopții. Poți continua cu propria ta cheie.
+170|Ai folosit cele 20 de mesaje de azi. Încep din nou la miezul nopții. Abonamentul plătit nu are limită.
 171|Ușor
 172|Model
 173|Cât a costat luna aceasta
@@ -664,3 +664,17 @@
 607|Doar imaginile și diagramele, ca fișiere
 608|Imaginea a fost copiată. O poți lipi acum.
 671|Orientul Mijlociu
+672|Sarcini programate
+673|Ce să facă IA-urile?
+674|Când
+675|O dată
+676|În fiecare zi
+677|În fiecare săptămână
+678|CollabRater o face la acea oră dacă aplicația este deschisă. Dacă este închisă, o face data viitoare când o deschizi. Răspunsul este într-o conversație nouă.
+679|Finanțe personale
+680|Sumă
+681|Pentru ce?
+682|Venit
+683|Cheltuială
+684|Rămas luna aceasta
+685|Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.

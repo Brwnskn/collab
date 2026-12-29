@@ -26,6 +26,7 @@ import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
 import 'package:collabrater/panels.dart' show showPicker;
 import 'package:collabrater/pay.dart';
+import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
@@ -834,7 +835,7 @@ void main() {
         await w.send('Hi', files: [file]);
         expect(c.messages.last.text, startsWith('Hello from'), reason: a);
       }
-      expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
+      expect(w.usage.messages, greaterThan(0), reason: 'LIST-26: every message of the free plan counts');
       expect(c.messages.where((m) => m.who == 'chatgpt').first.sources.single.url, 'https://a.test');
       expect(jsonEncode(w.usage.toJson()), isNot(contains('spend')), reason: 'what the AI companies charge is never counted');
       expect(jsonEncode(seen['api.openai.com']), allOf(contains('input_image'), contains('web_search'), contains('"store":true')));
@@ -1155,7 +1156,7 @@ void main() {
       expect(groq['path'], '/openai/v1/chat/completions');
       expect(groq['key'], 'Bearer groq-key');
       expect(sent.firstWhere((s) => s['host'] == 'api.mistral.ai')['path'], '/v1/chat/completions');
-      expect(w.usage.messages, 0, reason: 'own keys do not use up free messages');
+      expect(w.usage.messages, greaterThan(0), reason: 'LIST-26: every message of the free plan counts');
     });
 
     test('when one free key is used up, another AI does the safety check', () async {
@@ -1825,6 +1826,49 @@ void main() {
       expect(hues, [...hues]..sort());
       expect(hues.first, inInclusiveRange(45, 65));
       expect(hues.last, inInclusiveRange(205, 230));
+    });
+
+    test('LIST-23 a scheduled item is done at its time, also after the app was closed', () async {
+      var now = DateTime(2026, 12, 29, 20);
+      final w = await workspace(clock: () => now);
+      w.schedule(Scheduled(text: 'Make my plan for the day', at: DateTime(2026, 12, 30, 9), every: 'day'));
+      await w.runDue();
+      expect(w.search('plan for the day'), isEmpty);
+      now = DateTime(2027, 1, 2, 11);
+      await w.runDue();
+      expect(w.current!.messages.first.text, 'Make my plan for the day');
+      expect(w.current!.messages.last.isAi, isTrue);
+      expect(w.scheduled.single.at, DateTime(2027, 1, 3, 9), reason: 'once for the days that were missed, then on');
+      w.schedule(Scheduled(text: 'Only once', at: DateTime(2027, 1, 2, 12)));
+      now = DateTime(2027, 1, 2, 12, 5);
+      w.mayRun = false;
+      await w.runDue();
+      expect(w.scheduled, hasLength(2), reason: 'nothing goes out while nobody is signed in');
+      w.mayRun = true;
+      await w.runDue();
+      expect(w.scheduled, hasLength(1));
+    });
+
+    testWidgets('LIST-24 personal finances add up, and no AI gets them', (tester) async {
+      expect([for (final x in ['12.50', '12,5', '1,234.50', '1.234,50', '1,234', 'x', '0']) centsFrom(x)], [1250, 1250, 123450, 123450, 123400, null, null]);
+      final world = await open(tester, signIn: true);
+      await tap(tester, find.byKey(const Key('more')));
+      await tap(tester, find.byKey(const Key('finances')));
+      Future<void> enter(String kind, String amount, String what) async {
+        await tap(tester, find.byKey(Key(kind)));
+        await tester.enterText(find.byKey(const Key('finAmount')), amount);
+        await tester.enterText(find.byKey(const Key('finWhat')), what);
+        await tester.pump();
+        await tap(tester, find.byKey(const Key('finAdd')));
+      }
+
+      await enter('finIn', '2000', 'Pay day');
+      await enter('finOut', '49.90', 'Phone bill');
+      expect(world.w.leftThisMonth, 195010);
+      expect(find.text('1,950.10'), findsOneWidget);
+      await tester.tap(find.byTooltip('Close').last);
+      await tester.pumpAndSettle();
+      await close(tester, world);
     });
 
     test('LIST-21 every AI has a face', () {

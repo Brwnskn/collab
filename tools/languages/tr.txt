@@ -161,7 +161,7 @@
 166|Bu yalnızca bir öneridir ve bu kontroller sık sık yanılır.
 168|En uzun yanıt, token olarak
 169|Orta
-170|Sınırlı ücretsiz yapay zekâlarda bugünkü 20 mesajını kullandın. Bu CollabRater’ın kendi sınırıdır ve gece yarısı sıfırlanır. Kendi anahtarınla devam edebilirsin.
+170|Bugünkü 20 mesajı kullandın. Gece yarısı yeniden başlar. Ücretli planda sınır yoktur.
 171|Hafif
 172|Model
 174|Projeye taşı
@@ -660,3 +660,17 @@
 607|Yalnızca resimler ve diyagramlar, dosya olarak
 608|Resim kopyalandı. Şimdi yapıştırabilirsin.
 671|Orta Doğu
+672|Zamanlanmış işler
+673|Yapay zekâlar ne yapsın?
+674|Ne zaman
+675|Bir kez
+676|Her gün
+677|Her hafta
+678|Uygulama açıksa CollabRater bunu o saatte yapar. Kapalıysa bir sonraki açışında yapar. Yanıt yeni bir sohbette olur.
+679|Kişisel finans
+680|Tutar
+681|Ne için?
+682|Gelir
+683|Gider
+684|Bu ay kalan
+685|Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.

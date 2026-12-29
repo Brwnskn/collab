@@ -669,3 +669,17 @@ askBack
 acceptIt
 acceptedIt
 areaMideast
+scheduled
+schedWhat
+schedWhen
+schedOnce
+schedDaily
+schedWeekly
+schedNote
+finances
+finAmount
+finWhat
+finIn
+finOut
+finLeft
+finNote

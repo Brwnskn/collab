@@ -164,7 +164,7 @@
 166|C’est une suggestion, et ces vérifications se trompent souvent.
 168|Réponse la plus longue, en jetons
 169|Moyenne
-170|Tu as utilisé les 20 messages du jour avec les IA gratuites limitées. C’est la limite de CollabRater, et elle repart à minuit. Tu peux continuer avec ta propre clé.
+170|Tu as utilisé les 20 messages du jour. Ils recommencent à minuit. Le forfait payant n’a pas de limite.
 171|Légère
 172|Modèle
 173|Le coût de ce mois-ci
@@ -682,3 +682,17 @@
 607|Seulement les images et les schémas, en fichiers
 608|L’image est copiée. Tu peux la coller maintenant.
 671|Moyen-Orient
+672|Tâches planifiées
+673|Que doivent faire les IA ?
+674|Quand
+675|Une fois
+676|Chaque jour
+677|Chaque semaine
+678|CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+679|Finances personnelles
+680|Montant
+681|Pour quoi ?
+682|Rentrée
+683|Dépense
+684|Reste ce mois-ci
+685|Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.

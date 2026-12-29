@@ -164,7 +164,7 @@
 166|Ez csak javaslat, és az ilyen ellenőrzések gyakran tévednek.
 168|Leghosszabb válasz, tokenben
 169|Közepes
-170|Elhasználtad a mai 20 üzenetet a korlátozott ingyenes MI-kkel. Ez a CollabRater saját korlátja, és éjfélkor újraindul. Saját kulccsal folytathatod.
+170|Elhasználtad a mai 20 üzenetet. Éjfélkor újraindulnak. A fizetős csomagban nincs korlát.
 171|Enyhe
 172|Modell
 173|Ennyibe került ez a hónap
@@ -664,3 +664,17 @@
 607|Csak a képek és az ábrák, fájlként
 608|A kép másolva. Most már beillesztheted.
 671|Közel-Kelet
+672|Ütemezett feladatok
+673|Mit csináljanak az MI-k?
+674|Mikor
+675|Egyszer
+676|Minden nap
+677|Minden héten
+678|A CollabRater akkor csinálja meg, ha az alkalmazás nyitva van. Ha be van zárva, a következő megnyitáskor. A válasz egy új csevegésben lesz.
+679|Személyes pénzügyek
+680|Összeg
+681|Mire?
+682|Bevétel
+683|Kiadás
+684|Ebben a hónapban maradt
+685|Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.

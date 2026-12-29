@@ -104,7 +104,7 @@ machineHints|Point out text that may read as machine-written|Auf Text hinweisen,
 machineNote|This is a suggestion, and these checks are often wrong.|Das ist nur ein Vorschlag, und solche Prüfungen liegen oft falsch.
 maxReply|Longest reply, in tokens|Längste Antwort, in Token
 medium|Medium|Mittel
-messagesUsed|You’ve used today’s 20 messages on the limited free AIs. This is CollabRater’s own limit, and it resets at midnight. You can keep going with your own key.|Du hast die 20 Nachrichten für heute mit den begrenzten kostenlosen KIs verbraucht. Das ist die eigene Grenze von CollabRater und endet um Mitternacht. Mit eigenem Schlüssel kannst du weitermachen.
+messagesUsed|You’ve used today’s 20 messages. They start again at midnight. The paid plan has no limit.|Du hast die 20 Nachrichten für heute verbraucht. Um Mitternacht beginnen sie neu. Der bezahlte Tarif hat keine Grenze.
 mild|Mild|Mild
 model|Model|Modell
 moveToProject|Move to a project|In ein Projekt verschieben
@@ -592,3 +592,17 @@ askBack|Question {ai}|{ai} nachfragen
 acceptIt|Accept this answer|Diese Antwort annehmen
 acceptedIt|You accepted this answer|Du hast diese Antwort angenommen
 areaMideast|Middle East|Naher Osten
+scheduled|Scheduled items|Geplantes
+schedWhat|What should the AIs do?|Was sollen die KIs tun?
+schedWhen|When|Wann
+schedOnce|Once|Einmal
+schedDaily|Every day|Jeden Tag
+schedWeekly|Every week|Jede Woche
+schedNote|CollabRater does it at that time if the app is open. If it is closed, it does it the next time you open it. The answer is in a new chat.|CollabRater macht es zu dieser Zeit, wenn die App offen ist. Ist sie zu, macht es CollabRater, sobald du sie wieder öffnest. Die Antwort steht in einem neuen Chat.
+finances|Personal finances|Persönliche Finanzen
+finAmount|Amount|Betrag
+finWhat|What for?|Wofür?
+finIn|Money in|Einnahme
+finOut|Money out|Ausgabe
+finLeft|Left this month|Übrig in diesem Monat
+finNote|Only you see this. It stays on this device and no AI reads it.|Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.

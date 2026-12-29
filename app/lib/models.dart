@@ -349,6 +349,40 @@ class Doc {
   Json toJson() => {'id': id, 'title': title, 'content': content, 'project': project, 'chat': chat, 'by': by, 'made': made.millisecondsSinceEpoch};
 }
 
+/// Something the AIs do at a set time.
+class Scheduled {
+  Scheduled({required this.text, required this.at, this.every = '', String? id}) : id = id ?? newId();
+  factory Scheduled.fromJson(Json j) => Scheduled(id: j['id'], text: j['text'], at: DateTime.parse(j['at']), every: j['every'] ?? '');
+  final String id;
+  final String text;
+  DateTime at;
+
+  /// '' for once, 'day' or 'week'.
+  final String every;
+  Json toJson() => {'id': id, 'text': text, 'at': at.toIso8601String(), 'every': every};
+
+  /// The next time after [now], at the same hour, or null when it was for once.
+  DateTime? after(DateTime now) {
+    if (every.isEmpty) return null;
+    var next = at;
+    while (!next.isAfter(now)) {
+      next = DateTime(next.year, next.month, next.day + (every == 'day' ? 1 : 7), next.hour, next.minute);
+    }
+    return next;
+  }
+}
+
+/// Money in or out. Above zero is in, below is out. Whole cents, so nothing is lost by rounding.
+class Entry {
+  Entry({required this.cents, required this.what, required this.on, String? id}) : id = id ?? newId();
+  factory Entry.fromJson(Json j) => Entry(id: j['id'], cents: j['cents'], what: j['what'], on: DateTime.parse(j['on']));
+  final String id;
+  final int cents;
+  final String what;
+  final DateTime on;
+  Json toJson() => {'id': id, 'cents': cents, 'what': what, 'on': on.toIso8601String()};
+}
+
 class Project {
   Project({required this.name, List<Attachment>? files, String? id})
       : id = id ?? newId(),

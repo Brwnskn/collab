@@ -104,6 +104,10 @@ Tryck på Välj dina AI:er under Runda bordet. En lista glider in från sidan. M
 Under dem finns alla andra AI:er. Tryck på en region för att bara se AI:erna därifrån. De kostnadsfria står överst och betal-AI:erna nedanför.
 Tryck på en AI, hämta dess nyckel, klistra in den och tryck på Testa och spara. Om bordet är fullt tar du först bort en annan AI.
 CollabRater är inget AI-företag och betalar inte för AI-tjänster. Eventuella kostnader är mellan dig och det företaget.
+## Schemalagda uppgifter
+CollabRater gör det vid den tiden om appen är öppen. Är den stängd görs det nästa gång du öppnar den. Svaret finns i en ny chatt.
+## Privatekonomi
+Bara du ser det här. Det stannar på den här enheten och ingen AI läser det.
 ## Lägg till valfri AI
 Saknas en AI? Om företaget har en adress för appar som fungerar som OpenAI:s kan du lägga till den här. Företagets webbplats visar adressen och ger dig nyckeln.
 Skriv AI:ns namn och adress och gå vidare. Klistra sedan in din nyckel och tryck på Testa och spara.

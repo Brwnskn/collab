@@ -103,6 +103,10 @@ Touche Choisis tes IA sous la Table ronde. Une liste arrive par le côté. En ha
 En dessous se trouvent toutes les autres IA. Touche une région pour voir seulement les IA de cette région. Les gratuites sont en haut et les payantes en bas.
 Touche une IA, obtiens sa clé, colle-la et touche Tester et enregistrer. Si la table est pleine, retire d’abord une autre IA.
 CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
+## Tâches planifiées
+CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+## Finances personnelles
+Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
 Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
 Écris le nom de l’IA et son adresse, puis continue. Colle ensuite ta clé et touche Tester et enregistrer.

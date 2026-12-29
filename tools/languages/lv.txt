@@ -164,7 +164,7 @@
 166|Tas ir ieteikums, un šādas pārbaudes bieži kļūdās.
 168|Garākā atbilde, tokenos
 169|Vidējs
-170|Esi izmantojis šodienas 20 ziņas ar ierobežotajiem bezmaksas MI. Tā ir paša CollabRater robeža, un tā atjaunojas pusnaktī. Ar savu atslēgu vari turpināt.
+170|Tu esi izlietojis šodienas 20 ziņas. Pusnaktī tās sākas no jauna. Maksas plānam nav ierobežojuma.
 171|Maigi
 172|Modelis
 173|Cik maksāja šis mēnesis
@@ -664,3 +664,17 @@
 607|Tikai attēli un diagrammas, kā faili
 608|Attēls ir nokopēts. Tagad vari to ielīmēt.
 671|Tuvie Austrumi
+672|Ieplānotie darbi
+673|Kas MI jādara?
+674|Kad
+675|Vienreiz
+676|Katru dienu
+677|Katru nedēļu
+678|CollabRater to izdara šajā laikā, ja lietotne ir atvērta. Ja tā ir aizvērta, tas notiek nākamajā atvēršanas reizē. Atbilde ir jaunā čatā.
+679|Personīgās finanses
+680|Summa
+681|Kam?
+682|Ieņēmumi
+683|Izdevumi
+684|Atlicis šomēnes
+685|To redzi tikai tu. Tas paliek šajā ierīcē, un neviens MI to nelasa.

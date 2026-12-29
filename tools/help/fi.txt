@@ -104,6 +104,10 @@ Napauta Pyöreän pöydän alla Valitse tekoälysi. Luettelo liukuu esiin sivust
 Niiden alla ovat kaikki muut tekoälyt. Napauta aluetta, niin näet vain sieltä tulevat tekoälyt. Ilmaiset ovat ylhäällä ja maksulliset alhaalla.
 Napauta tekoälyä, hanki sen avain, liitä se ja napauta Testaa ja tallenna. Jos pöytä on täynnä, poista ensin toinen tekoäly.
 CollabRater ei ole tekoäly-yritys eikä maksa tekoälypalveluista. Mahdolliset maksut ovat sinun ja sen yrityksen välisiä.
+## Ajastetut tehtävät
+CollabRater tekee sen silloin, jos sovellus on auki. Jos se on kiinni, se tehdään, kun avaat sovelluksen seuraavan kerran. Vastaus on uudessa keskustelussa.
+## Omat raha-asiat
+Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.
 ## Lisää mikä tahansa tekoäly
 Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
 Kirjoita tekoälyn nimi ja osoite ja jatka. Liitä sitten avaimesi ja napauta Testaa ja tallenna.

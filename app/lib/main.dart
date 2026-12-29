@@ -60,6 +60,7 @@ Future<void> main() async {
   }
   // Another person on the same device never sees the chats of the one before.
   session.addListener(() {
+    workspace.mayRun = session.step == session_steps.Step.account;
     if (session.account?.email case final who?) unawaited(workspace.openFor(who));
   });
   final speech = Speech();

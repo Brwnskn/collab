@@ -104,6 +104,10 @@ Tik op Kies je AI’s onder Ronde tafel. Vanaf de zijkant schuift een lijst binn
 Daaronder staan alle andere AI’s. Tik op een regio om alleen de AI’s daarvandaan te zien. De gratis AI’s staan bovenaan en de betaalde eronder.
 Tik op een AI, haal de sleutel op, plak die en tik op Testen en opslaan. Is de tafel vol, haal dan eerst een andere AI weg.
 CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele kosten zijn tussen jou en dat bedrijf.
+## Geplande taken
+CollabRater doet het op die tijd als de app open is. Is de app dicht, dan gebeurt het de volgende keer dat je hem opent. Het antwoord staat in een nieuwe chat.
+## Persoonlijke financiën
+Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.
 ## Een andere AI toevoegen
 Ontbreekt er een AI? Als het bedrijf een adres voor apps heeft dat werkt zoals dat van OpenAI, kun je hem hier toevoegen. Op de website van het bedrijf vind je het adres en de sleutel.
 Typ de naam en het adres van de AI en ga verder. Plak dan je sleutel en tik op Testen en opslaan.

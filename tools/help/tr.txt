@@ -104,6 +104,10 @@ Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun. Yand
 Onların altında diğer bütün yapay zekâlar var. Yalnızca oradan gelenleri görmek için bir bölgeye dokun. Ücretsizler üstte, ücretliler alttadır.
 Bir yapay zekâya dokun, anahtarını al, yapıştır ve Test et ve kaydet düğmesine dokun. Masa doluysa önce başka bir yapay zekâyı çıkar.
 CollabRater bir yapay zekâ şirketi değildir ve yapay zekâ hizmetleri için ödeme yapmaz. Olası ücretler seninle o şirket arasındadır.
+## Zamanlanmış işler
+Uygulama açıksa CollabRater bunu o saatte yapar. Kapalıysa bir sonraki açışında yapar. Yanıt yeni bir sohbette olur.
+## Kişisel finans
+Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.
 ## Herhangi bir yapay zekâ ekle
 Eksik bir yapay zekâ mı var? Şirketinin uygulamalar için OpenAI’ninki gibi çalışan bir adresi varsa buraya ekleyebilirsin. Adresi ve anahtarı şirketin web sitesinde bulursun.
 Yapay zekânın adını ve adresini yaz ve devam et. Sonra anahtarını yapıştır ve Test et ve kaydet düğmesine dokun.

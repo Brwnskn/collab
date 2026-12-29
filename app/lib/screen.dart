@@ -31,6 +31,7 @@ import 'tester.dart';
 import 'ui.dart';
 import 'voice.dart';
 import 'windows.dart';
+import 'planner.dart';
 import 'workspace.dart';
 
 /// The main screen: chats on the left, the conversation in the middle, the AI team on the right.
@@ -1030,6 +1031,8 @@ class _MainScreenState extends State<MainScreen> {
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
               item(Icons.photo_library_outlined, t.gallery, () => showGallery(home, w), key: 'gallery', indent: 14),
               item(Icons.palette_outlined, t.colorsTitle, () => showColorPage(home, w), key: 'colorPage', indent: 14),
+              item(Icons.event_repeat_outlined, t.scheduled, () => showScheduled(home, w), key: 'scheduled', indent: 14),
+              item(Icons.savings_outlined, t.finances, () => showFinances(home, w), key: 'finances', indent: 14),
               item(Icons.code, t.devTools, () => showDeveloperTools(home), key: 'devTools', indent: 14),
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
               item(Icons.settings_outlined, t.settings, () => showSettings(home, w, widget.session, speech, onAccount: widget.onAccount), key: 'settings', indent: 14),
