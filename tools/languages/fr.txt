@@ -17,7 +17,7 @@
 17|Mois
 18|Année
 19|Avant de commencer
-20|Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, une personne peut examiner les messages, et nous pouvons les signaler à la police ou à une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.
+20|Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, nous notons seulement de quel type il est, jamais tes mots. Une personne peut consulter cette note, et nous pouvons prévenir la police ou une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.
 21|CollabRater est un prestataire de services, pas une entreprise d’IA. Nous ne facturons pas les modèles d’IA, et chaque entreprise d’IA fixe ses propres limites.
 22|J’accepte
 23|Quelle est ton adresse e-mail ?
@@ -164,7 +164,7 @@
 166|C’est une suggestion, et ces vérifications se trompent souvent.
 168|Réponse la plus longue, en jetons
 169|Moyenne
-170|Tu as utilisé les 20 messages du jour avec les IA gratuites limitées. C’est la limite de CollabRater, et elle repart à minuit. Tu peux continuer avec ta propre clé.
+170|Tu as utilisé les 20 messages du jour. Ils recommencent à minuit. Le forfait payant n’a pas de limite.
 171|Légère
 172|Modèle
 173|Le coût de ce mois-ci
@@ -681,3 +681,18 @@
 606|Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.
 607|Seulement les images et les schémas, en fichiers
 608|L’image est copiée. Tu peux la coller maintenant.
+671|Moyen-Orient
+672|Tâches planifiées
+673|Que doivent faire les IA ?
+674|Quand
+675|Une fois
+676|Chaque jour
+677|Chaque semaine
+678|CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+679|Finances personnelles
+680|Montant
+681|Pour quoi ?
+682|Rentrée
+683|Dépense
+684|Reste ce mois-ci
+685|Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.

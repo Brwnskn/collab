@@ -114,7 +114,7 @@ extension TeamWork on Workspace {
     final run = c.team;
     if (run == null || run.going || run.asking) return;
     blockedBy = null;
-    if (_overLimit(c, false)) return;
+    if (_overLimit(c, message: false)) return;
     unawaited(run.jobs.isEmpty ? _planTeam(c) : _workTeam(c));
   }
 
@@ -451,7 +451,7 @@ extension TeamWork on Workspace {
     final ai = bot?.ai ?? manager;
     final words = task.trim();
     blockedBy = null;
-    if (words.isEmpty || _overLimit(c, false)) return;
+    if (words.isEmpty || _overLimit(c, message: false)) return;
     if (!canRunBots(ai)) {
       blockedBy = 'needs_key';
       changed();

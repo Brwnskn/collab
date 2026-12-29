@@ -7,9 +7,12 @@ workflows:
     max_build_duration: 75
     working_directory: app
     environment:
-      flutter: stable
+      flutter: 3.50.4
       java: 17
     scripts:
+      # Carl's whole list against the code, before anything is built. The result comes with the copy.
+      - name: Check Carl's list
+        script: mkdir -p build/logs && python3 ../tools/check_list.py | tee build/logs/carls-list.txt
       - name: Get what the app needs
         script: flutter pub get && flutter gen-l10n
       # The app's own ear and voice, about 180 MB. Without them the copy would need a key to hear.

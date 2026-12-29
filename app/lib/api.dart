@@ -71,6 +71,9 @@ abstract class Api {
   /// Returns true if an app store may still be charging the user.
   Future<bool> deleteAccount(String token);
 
+  /// Deletes an account that is still waiting or being looked at.
+  Future<void> leave(String ticket) async => throw ApiError('confirm_email');
+
   Future<void> report(String? token, String who);
   Future<void> blockForAge(String token);
 
@@ -209,6 +212,9 @@ class HttpApi extends Api {
 
   @override
   Future<String> checkout(String token) async => (await _call('POST', '/v1/billing/checkout', body: const {}, token: token))['url'] as String;
+
+  @override
+  Future<void> leave(String ticket) => _call('POST', '/v1/leave', body: {'ticket': ticket});
 
   @override
   Future<String?> unblock(String? ticket) async =>

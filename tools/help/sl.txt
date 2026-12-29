@@ -69,7 +69,7 @@ Majhni obrazi na vrhu imajo iste barve. Narisani so, niso resnični ljudje. Tapn
 Če želiš spremeniti barvo UI, odpri meni, tapni ime UI pod Okroglo mizo, tapni Barva in izberi eno od 160. Če želiš videti barvo vsakega klepetalnega robota, odpri meni, tapni Več in nato Barve klepetalnih robotov. Sporočila, ki jih je že napisala, obdržijo prejšnjo barvo.
 Ko sta si dva UI za mizo podobna, aplikacija enega posvetli in drugega potemni. Pri treh ali več te prosi, da za enega izbereš drugo barvo. Ko zapustiš klepet, vsak UI dobi nazaj svojo barvo.
 ## Dodaj ali odstrani UI
-Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa osem.
+Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa kolikor želiš.
 ## Štirje gumbi pod imenom UI
 Odpri meni in pod Okroglo mizo tapni ime katere od UI. Odprejo se štirje gumbi. Vidiš jih tudi, ko odpreš okvir UI.
 Navodila: povej UI, kakšno nalogo ima v tem klepetu.
@@ -94,16 +94,20 @@ SEA-LION v4: jeziki, splošna raba. Primer: pisati v tajščini, indonezijščin
 To so splošne prednosti, ne obljube. Vsak UI se lahko zmoti, zato preveri, kar je pomembno.
 Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.
 ## UI z brezplačnim ključem
-Vsaka UI potrebuje ključ, nekatera podjetja pa ga dajo brezplačno. V Združenih državah Amerike lahko dobiš brezplačne ključe za Gemini, GPT-OSS 20B in Mistral Small. V Evropi, Združenem kraljestvu in Švici sta to GPT-OSS 20B in Mistral Small. V jugovzhodni Aziji je na voljo še SEA-LION. Na seznamu Izberi svoje UI jih je še deset. Vsaka ima oznako Brezplačno.
+Vsaka UI potrebuje ključ, nekatera podjetja pa ga dajo brezplačno. »Izberi svoje UI« jih pokaže vse na brezplačnem seznamu po območjih. V Evropi, Združenem kraljestvu in Švici Google za to ne da brezplačnega ključa, zato je tam Gemini na plačljivem seznamu.
 Brezplačni ključi imajo omejitve, ki jih določi podjetje. Ko se kateri porabi, počakaj ali uporabi drugo UI.
-Google in Mistral lahko to, kar pišeš z brezplačnim ključem, uporabita za izboljšanje svojih UI. Ne pošiljaj jima ničesar zasebnega.
+Google lahko to, kar pišeš z brezplačnim ključem, uporabi za izboljšanje svojih UI. Ne pošiljaj mu ničesar zasebnega.
 ## Plačljive UI
 ChatGPT, Claude in Perplexity ti zaračunajo, kar porabiš s svojim ključem. V Evropi, Združenem kraljestvu in Švici to velja tudi za Gemini. Plačaš neposredno temu podjetju. CollabRater k temu računu ničesar ne doda. Tudi večina drugih UI na seznamu stane denar.
 ## Izberi svoje UI
 Pod Okroglo mizo tapni Izberi svoje UI. S strani se prikaže seznam. Na vrhu označi UI, ki jih želiš za mizo.
-Pod njimi so vse druge UI. Tapni območje, da vidiš samo UI od tam. Vklopi Samo z brezplačnim ključem, da vidiš samo brezplačne.
+Pod njimi so vse druge UI. Tapni območje, da vidiš samo UI od tam. Brezplačne so zgoraj, plačljive pa spodaj.
 Tapni UI, pridobi njen ključ, ga prilepi in tapni Preizkusi in shrani. Če je miza polna, najprej odstrani drugo UI.
 CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so med tabo in tistim podjetjem.
+## Načrtovana opravila
+CollabRater to naredi ob tem času, če je aplikacija odprta. Če je zaprta, to naredi, ko jo naslednjič odpreš. Odgovor je v novem klepetu.
+## Osebne finance
+To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.
 ## Dodaj katero koli UI
 Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
 Vpiši ime UI in njen naslov ter nadaljuj. Nato prilepi svoj ključ in tapni Preizkusi in shrani.
@@ -127,7 +131,7 @@ CollabRater ključ preizkusi, preden ga shrani.
 ## Kje dobiš posamezni ključ
 Gemini: aistudio.google.com/apikey. Brezplačno zunaj Evrope, Združenega kraljestva in Švice.
 GPT-OSS 20B: console.groq.com/keys. Brezplačno. Podjetje je Groq.
-Mistral Small: console.mistral.ai/api-keys. Brezplačno, vendar zahteva tvojo telefonsko številko.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Brezplačno, s prijavo prek Googla.
 ChatGPT: platform.openai.com/api-keys. Plačaš podjetju OpenAI.
 Claude: platform.claude.com/settings/keys. Plačaš podjetju Anthropic.
@@ -383,7 +387,7 @@ Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in k
 ## Kako se šteje aktivni čas
 Čas se šteje, medtem ko klepetaš, enkrat za vse. Ura s tridesetimi boti je še vedno ena ura. Ustavi se, ko se 10 minut nič ne zgodi. Stare klepete in načrte lahko vedno bereš, tudi ko so ure porabljene.
 ## Kaj dobiš s plačljivim paketom
-Plačljivi paket nima časovne omejitve, nima dnevne omejitve 20 sporočil, nima oglasov in ima za mizo prostor za osem UI namesto treh. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
+Plačljivi paket nima časovne omejitve, nima dnevne omejitve 20 sporočil, nima oglasov in ima za mizo prostor za kolikor želiš UI namesto treh. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
 ## Odpovej
 Odpovej v trgovini, prek katere plačuješ. Plačljivi paket obdržiš do konca meseca. Brisanje računa CollabRater ne ustavi plačil v trgovini, zato najprej odpovej tam.
 

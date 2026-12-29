@@ -69,7 +69,7 @@ Ylhäällä olevilla pienillä kasvoilla on samat värit. Ne on piirretty, eivä
 Vaihda tekoälyn väri avaamalla valikko, napauttamalla tekoälyn nimeä Pyöreän pöydän alla, napauttamalla Väri ja valitsemalla yksi 160 väristä. Näet jokaisen chatbotin värin avaamalla valikon ja napauttamalla Lisää ja sitten Chatbottien värit. Tekoälyn jo kirjoittamat viestit säilyttävät entisen värinsä.
 Kun kaksi pöydän tekoälyä näyttää samalta, sovellus tekee toisesta vaaleamman ja toisesta tummemman. Jos niitä on kolme tai enemmän, se pyytää sinua valitsemaan yhdelle toisen värin. Kun poistut keskustelusta, jokainen tekoäly saa oman värinsä takaisin.
 ## Lisää tai poista tekoäly
-Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa kahdeksan.
+Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa niin monta kuin haluat.
 ## Neljä painiketta tekoälyn nimen alla
 Avaa valikko ja napauta tekoälyn nimeä Pyöreän pöydän alla. Esiin tulee neljä painiketta. Näet ne myös, kun avaat tekoälyn ruudun.
 Ohjeet: kerro tekoälylle, mikä sen tehtävä on tässä keskustelussa.
@@ -94,16 +94,20 @@ SEA-LION v4: kielet, yleiskäyttö. Esimerkki: kirjoittaminen thaiksi, indonesia
 Nämä ovat yleisiä vahvuuksia, eivät lupauksia. Mikä tahansa tekoäly voi erehtyä, joten tarkista tärkeät asiat.
 Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
 ## Tekoälyt, joihin saa ilmaisen avaimen
-Jokainen tekoäly tarvitsee avaimen, ja jotkin yritykset antavat sen ilmaiseksi. Yhdysvalloissa saat ilmaisen avaimen tekoälyihin Gemini, GPT-OSS 20B ja Mistral Small. Euroopassa, Isossa-Britanniassa ja Sveitsissä ne ovat GPT-OSS 20B ja Mistral Small. Kaakkois-Aasiassa on tarjolla myös SEA-LION. Luettelossa Valitse tekoälysi on kymmenen lisää. Jokaisessa on merkintä Ilmainen.
+Jokainen tekoäly tarvitsee avaimen, ja jotkin yritykset antavat sen ilmaiseksi. ”Valitse tekoälysi” näyttää ne kaikki ilmaisessa luettelossa alueittain. Google ei anna tähän ilmaista avainta Euroopassa, Isossa-Britanniassa eikä Sveitsissä, joten siellä Gemini on maksullisessa luettelossa.
 Ilmaisilla avaimilla on yrityksen asettamat rajat. Kun raja tulee täyteen, odota tai käytä toista tekoälyä.
-Google ja Mistral voivat käyttää ilmaisella avaimella kirjoittamaasi tekoälyjensä parantamiseen. Älä lähetä niille mitään yksityistä.
+Google voi käyttää ilmaisella avaimella kirjoittamaasi tekoälyjensä parantamiseen. Älä lähetä sille mitään yksityistä.
 ## Maksulliset tekoälyt
 ChatGPT, Claude ja Perplexity veloittavat sinulta sen, mitä käytät avaimellasi. Euroopassa, Isossa-Britanniassa ja Sveitsissä myös Gemini tekee niin. Maksat suoraan kyseiselle yritykselle. CollabRater ei lisää laskuun mitään. Myös useimmat muut luettelon tekoälyt maksavat.
 ## Valitse tekoälysi
 Napauta Pyöreän pöydän alla Valitse tekoälysi. Luettelo liukuu esiin sivusta. Rastita ylhäältä tekoälyt, jotka haluat pöytään.
-Niiden alla ovat kaikki muut tekoälyt. Napauta aluetta, niin näet vain sieltä tulevat tekoälyt. Ota Vain ilmaisella avaimella käyttöön, niin näet vain ilmaiset.
+Niiden alla ovat kaikki muut tekoälyt. Napauta aluetta, niin näet vain sieltä tulevat tekoälyt. Ilmaiset ovat ylhäällä ja maksulliset alhaalla.
 Napauta tekoälyä, hanki sen avain, liitä se ja napauta Testaa ja tallenna. Jos pöytä on täynnä, poista ensin toinen tekoäly.
 CollabRater ei ole tekoäly-yritys eikä maksa tekoälypalveluista. Mahdolliset maksut ovat sinun ja sen yrityksen välisiä.
+## Ajastetut tehtävät
+CollabRater tekee sen silloin, jos sovellus on auki. Jos se on kiinni, se tehdään, kun avaat sovelluksen seuraavan kerran. Vastaus on uudessa keskustelussa.
+## Omat raha-asiat
+Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.
 ## Lisää mikä tahansa tekoäly
 Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
 Kirjoita tekoälyn nimi ja osoite ja jatka. Liitä sitten avaimesi ja napauta Testaa ja tallenna.
@@ -127,7 +131,7 @@ CollabRater testaa avaimen ennen kuin tallentaa sen.
 ## Mistä mikäkin avain saadaan
 Gemini: aistudio.google.com/apikey. Ilmainen Euroopan, Ison-Britannian ja Sveitsin ulkopuolella.
 GPT-OSS 20B: console.groq.com/keys. Ilmainen. Yritys on Groq.
-Mistral Small: console.mistral.ai/api-keys. Ilmainen, mutta pyytää puhelinnumerosi.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Ilmainen, Google-kirjautumisella.
 ChatGPT: platform.openai.com/api-keys. Maksat OpenAI:lle.
 Claude: platform.claude.com/settings/keys. Maksat Anthropicille.
@@ -383,7 +387,7 @@ Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai v
 ## Miten aktiivinen aika lasketaan
 Aika kuluu, kun keskustelet, kerran kaikkien osalta. Tunti kolmenkymmenen botin kanssa on silti yksi tunti. Se pysähtyy, kun 10 minuuttiin ei tapahdu mitään. Voit aina lukea vanhoja keskusteluja ja suunnitelmia, vaikka tunnit olisivat loppu.
 ## Mitä maksullinen tilaus sisältää
-Maksullisessa tilauksessa ei ole aikarajaa, 20 viestin päivärajaa eikä mainoksia, ja pöydässä on tilaa kahdeksalle tekoälylle kolmen sijaan. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
+Maksullisessa tilauksessa ei ole aikarajaa, 20 viestin päivärajaa eikä mainoksia, ja pöydässä on tilaa niin monelle tekoälylle kuin haluat kolmen sijaan. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 

@@ -59,3 +59,17 @@ A test that was not run is not a pass. Newest first.
 
 - On two pretend phones (Android 9 and 15) the app's own voice said two sentences and its own ear wrote down every word. Speaking took 1.2 to 2.9 seconds for a sentence, hearing 0.2 to 0.8 seconds. A pretend phone is slower than most real ones.
 - NOT tested: a real microphone, a person speaking, the time with a real AI answering.
+
+## Carl's list, first round, Dec 29, 2026, 14:16
+
+- App tests 166 of 166 on Linux, voice tests 5 of 5, server 76 of 76.
+- 16 lines are now in: 21, 27, 28, 29, 31, 32, 36, 37, 38, 48, 51, 63, 64, 66, 67, 69. Each has an automatic test with its number, or a check in tools/check_fixes.py.
+- The AI list was compared with OpenRouter's live list on a GitHub machine. The addresses of Inception, Arcee, Poolside, Public AI and AI21 answered. None was tried with a real key.
+- NOT tested: a tablet, a phone, a real key, a real microphone.
+
+## Second round, Dec 29, 2026, 14:29
+
+- App tests 168 of 168 on Linux, voice tests 5 of 5, on a80b660. Lines 23, 24 and 26 are in.
+- The first try did not compile and was not counted.
+- The picture of the AI list shows both lists by region.
+- NOT tested: a tablet, a phone, a real key.

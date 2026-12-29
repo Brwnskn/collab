@@ -69,7 +69,7 @@ De små ansiktena högst upp har samma färger. De är tecknade, inte riktiga m�
 Vill du byta färg på en AI öppnar du menyn, trycker på AI:ns namn under Runda bordet, trycker på Färg och väljer en av 160. Vill du se färgen för varje chattbot öppnar du menyn, trycker på Mer och sedan på Chattbotarnas färger. Meddelanden som den redan har skrivit behåller färgen de hade.
 När två AI:er vid bordet liknar varandra gör appen den ena ljusare och den andra mörkare. Är de tre eller fler ber appen dig välja en annan färg till en av dem. När du lämnar chatten får varje AI tillbaka sin egen färg.
 ## Lägg till eller ta bort en AI
-Vill du lägga till en AI trycker du på Välj dina AI:er under Runda bordet och markerar den. En AI utan nyckel behöver först sin nyckel. Vill du ta bort en trycker du på X i dess ruta. En AI är alltid kvar. Vänta först tills AI:erna har svarat klart. Gratisabonnemanget har tre platser för AI:er och betalabonnemanget har åtta.
+Vill du lägga till en AI trycker du på Välj dina AI:er under Runda bordet och markerar den. En AI utan nyckel behöver först sin nyckel. Vill du ta bort en trycker du på X i dess ruta. En AI är alltid kvar. Vänta först tills AI:erna har svarat klart. Gratisabonnemanget har tre platser för AI:er och betalabonnemanget har så många du vill.
 ## De fyra knapparna under en AI:s namn
 Öppna menyn och tryck på en AI:s namn under Runda bordet. Då visas fyra knappar. Du ser dem också när du öppnar en AI:s ruta.
 Instruktioner: berätta för AI:n vad dess uppgift är i den här chatten.
@@ -94,16 +94,20 @@ SEA-LION v4: språk, allmän användning. Exempel: skriva på thailändska, indo
 Det här är allmänna styrkor, inga löften. Alla AI:er kan ha fel, så kontrollera det som är viktigt.
 När det gäller juridik eller medicin är ett svar bara en utgångspunkt. Fråga en jurist eller en läkare.
 ## AI:er med gratisnyckel
-Varje AI behöver en nyckel, och vissa företag ger bort en gratis. I USA kan du få gratisnycklar till Gemini, GPT-OSS 20B och Mistral Small. I Europa, Storbritannien och Schweiz är det GPT-OSS 20B och Mistral Small. I Sydostasien finns också SEA-LION. Listan under Välj dina AI:er har tio till. Var och en är märkt Gratis.
+Varje AI behöver en nyckel, och en del företag ger en gratis. ”Välj dina AI:er” visar alla på gratislistan, efter region. Google ger ingen gratisnyckel för det här i Europa, Storbritannien och Schweiz, så där står Gemini på betallistan.
 Gratisnycklar har gränser som företaget bestämmer. När en tar slut får du vänta eller använda en annan AI.
-Google och Mistral kan använda det du skriver med en gratisnyckel för att förbättra sina AI:er. Skicka inget privat till dem.
+Google kan använda det du skriver med en gratisnyckel för att förbättra sina AI:er. Skicka inget privat till Google.
 ## Betalda AI:er
 ChatGPT, Claude och Perplexity tar betalt för det du använder med din nyckel. I Europa, Storbritannien och Schweiz gör Gemini också det. Du betalar företaget direkt. CollabRater lägger inte på något på den räkningen. De flesta andra AI:er i listan kostar också pengar.
 ## Välj dina AI:er
 Tryck på Välj dina AI:er under Runda bordet. En lista glider in från sidan. Markera högst upp de AI:er du vill ha vid bordet.
-Under dem finns alla andra AI:er. Tryck på en region för att bara se AI:erna därifrån. Slå på Bara med gratisnyckel för att bara se de kostnadsfria.
+Under dem finns alla andra AI:er. Tryck på en region för att bara se AI:erna därifrån. De kostnadsfria står överst och betal-AI:erna nedanför.
 Tryck på en AI, hämta dess nyckel, klistra in den och tryck på Testa och spara. Om bordet är fullt tar du först bort en annan AI.
 CollabRater är inget AI-företag och betalar inte för AI-tjänster. Eventuella kostnader är mellan dig och det företaget.
+## Schemalagda uppgifter
+CollabRater gör det vid den tiden om appen är öppen. Är den stängd görs det nästa gång du öppnar den. Svaret finns i en ny chatt.
+## Privatekonomi
+Bara du ser det här. Det stannar på den här enheten och ingen AI läser det.
 ## Lägg till valfri AI
 Saknas en AI? Om företaget har en adress för appar som fungerar som OpenAI:s kan du lägga till den här. Företagets webbplats visar adressen och ger dig nyckeln.
 Skriv AI:ns namn och adress och gå vidare. Klistra sedan in din nyckel och tryck på Testa och spara.
@@ -127,7 +131,7 @@ CollabRater testar nyckeln innan den sparas.
 ## Var du får varje nyckel
 Gemini: aistudio.google.com/apikey. Gratis utanför Europa, Storbritannien och Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Företaget heter Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratis, men de ber om ditt telefonnummer.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratis, med Google-inloggning.
 ChatGPT: platform.openai.com/api-keys. Du betalar OpenAI.
 Claude: platform.claude.com/settings/keys. Du betalar Anthropic.
@@ -383,7 +387,7 @@ Rutan under meddelanderutan varnar dig när fem meddelanden eller färre är kva
 ## Hur aktiv tid räknas
 Tiden räknas medan du chattar, en gång för allt. En timme med trettio botar är fortfarande en timme. Den pausas när inget har hänt på 10 minuter. Du kan alltid läsa gamla chattar och planer, även när timmarna är slut.
 ## Vad betalabonnemanget ger dig
-Betalabonnemanget har ingen tidsgräns, inget dagligt tak på 20 meddelanden, inga annonser och plats för åtta AI:er vid bordet i stället för tre. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
+Betalabonnemanget har ingen tidsgräns, inget dagligt tak på 20 meddelanden, inga annonser och plats för så många AI:er du vill vid bordet i stället för tre. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 

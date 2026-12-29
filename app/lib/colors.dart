@@ -59,7 +59,6 @@ const aiColors = {
   'nemotron': 56,
   'gemma': 146,
   'llama': 89,
-  'compound': 87,
   'intellect': 117,
   'lfm': 149,
   'flint': 124,
@@ -68,7 +67,6 @@ const aiColors = {
   'reka': 133,
   'palmyra': 35,
   'nova': 75,
-  'phi': 98,
   'granite': 137,
   'glm': 118,
   'minimax': 101,
@@ -82,6 +80,17 @@ const aiColors = {
   'sakana': 106,
   'plamo': 127,
   'typhoon': 147,
+  'ergo': 20,
+  'beam': 33,
+  'savant': 66,
+  'glimpse': 77,
+  'bonsai': 98,
+  'ripple': 116,
+  'mercury': 130,
+  'trinity': 144,
+  'laguna': 45,
+  'bielik': 111,
+  'jamba': 87,
 };
 
 /// The user's own choice comes first. An AI the user added gets a bright color of its own from its name.

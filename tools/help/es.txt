@@ -69,7 +69,7 @@ Las caras pequeñas de arriba tienen los mismos colores. Son dibujos, no persona
 Para cambiar el color de una IA, abre el menú, toca el nombre de la IA debajo de Mesa redonda, toca Color y elige uno de los 160. Para ver el color de cada chatbot, abre el menú, toca Más y luego Colores de los chatbots. Los mensajes que ya ha escrito conservan el color que tenían.
 Cuando dos IA de la mesa se parecen, la app hace una más clara y otra más oscura. Si son tres o más, te pide que elijas otro color para una de ellas. Cuando sales del chat, cada IA vuelve a su propio color.
 ## Añadir o quitar una IA
-Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Una IA sin clave necesita primero su clave. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. El plan gratis tiene tres sitios para IA y el plan de pago tiene ocho.
+Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Una IA sin clave necesita primero su clave. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. El plan gratis tiene tres sitios para IA y el plan de pago tiene tantos como quieras.
 ## Los cuatro botones debajo del nombre de una IA
 Abre el menú y toca el nombre de una IA debajo de Mesa redonda. Se despliegan cuatro botones. También los ves al abrir el recuadro de una IA.
 Instrucciones: dile a la IA cuál es su tarea en este chat.
@@ -94,16 +94,20 @@ SEA-LION v4: idiomas, uso general. Ejemplo: escribir en tailandés, indonesio o 
 Son puntos fuertes generales, no promesas. Cualquier IA puede equivocarse, así que comprueba lo importante.
 En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.
 ## IA con clave gratis
-Cada IA necesita una clave, y algunas empresas la dan gratis. En Estados Unidos puedes conseguir claves gratis para Gemini, GPT-OSS 20B y Mistral Small. En Europa, el Reino Unido y Suiza son GPT-OSS 20B y Mistral Small. En el Sudeste Asiático también está SEA-LION. La lista de Elige tus IA tiene diez más. Cada una lleva la palabra Gratis.
+Cada IA necesita una clave, y algunas empresas la dan gratis. «Elige tus IA» las muestra todas en la lista gratuita, por región. Google no da una clave gratis para esto en Europa, el Reino Unido y Suiza, así que allí Gemini está en la lista de pago.
 Las claves gratis tienen límites que fija la empresa. Cuando una se agote, espera o usa otra IA.
-Google y Mistral pueden usar lo que escribes con una clave gratis para mejorar sus IA. No les envíes nada privado.
+Google puede usar lo que escribes con una clave gratis para mejorar sus IA. No le envíes nada privado.
 ## IA de pago
 ChatGPT, Claude y Perplexity te cobran por lo que usas con tu clave. En Europa, el Reino Unido y Suiza, Gemini también. Pagas directamente a esa empresa. CollabRater no añade nada a esa factura. La mayoría de las demás IA de la lista también cuestan dinero.
 ## Elige tus IA
 Toca Elige tus IA debajo de Mesa redonda. Una lista entra desde el lado. Arriba, marca las IA que quieres en la mesa.
-Debajo están todas las demás IA. Toca una región para ver solo las IA de allí. Activa Solo con clave gratis para ver solo las gratuitas.
+Debajo están todas las demás IA. Toca una región para ver solo las IA de allí. Las gratuitas están arriba y las de pago abajo.
 Toca una IA, consigue su clave, pégala y toca Probar y guardar. Si la mesa está llena, quita antes otra IA.
 CollabRater no es una empresa de IA y no paga los servicios de IA. Los cobros son entre tú y esa empresa.
+## Tareas programadas
+CollabRater lo hace a esa hora si la aplicación está abierta. Si está cerrada, lo hace la próxima vez que la abras. La respuesta está en un chat nuevo.
+## Finanzas personales
+Solo tú ves esto. Se queda en este dispositivo y ninguna IA lo lee.
 ## Añadir cualquier IA
 ¿Falta una IA? Si su empresa tiene una dirección para aplicaciones que funciona como la de OpenAI, puedes añadirla aquí. La web de la empresa muestra la dirección y te da la clave.
 Escribe el nombre de la IA y su dirección, y continúa. Después pega tu clave y toca Probar y guardar.
@@ -127,7 +131,7 @@ CollabRater prueba la clave antes de guardarla.
 ## Dónde conseguir cada clave
 Gemini: aistudio.google.com/apikey. Gratis fuera de Europa, el Reino Unido y Suiza.
 GPT-OSS 20B: console.groq.com/keys. Gratis. La empresa es Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratis, pero pide tu número de teléfono.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratis, iniciando sesión con Google.
 ChatGPT: platform.openai.com/api-keys. Pagas a OpenAI.
 Claude: platform.claude.com/settings/keys. Pagas a Anthropic.
@@ -383,7 +387,7 @@ El recuadro debajo del cuadro de mensaje te avisa cuando quedan cinco mensajes o
 ## Cómo se cuenta el tiempo activo
 El tiempo cuenta mientras chateas, una sola vez para todo. Una hora con treinta bots sigue siendo una hora. Se pone en pausa cuando no pasa nada durante 10 minutos. Leer chats y planes antiguos siempre es posible, incluso cuando se acaban las horas.
 ## Qué te da el plan de pago
-El plan de pago no tiene límite de tiempo, ni tope de 20 mensajes al día, ni anuncios, y tiene sitio para ocho IA en la mesa en lugar de tres. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
+El plan de pago no tiene límite de tiempo, ni tope de 20 mensajes al día, ni anuncios, y tiene sitio para tantas IA como quieras en la mesa en lugar de tres. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
 ## Cancelar
 Cancela en la tienda donde pagaste. Conservas el plan de pago hasta que termine el mes. Eliminar tu cuenta de CollabRater no detiene los pagos de la tienda, así que cancela primero allí.
 

@@ -69,7 +69,7 @@ Igal TI-l on oma värv. Tema kasti ja sõnumite taust on seda värvi ning alati 
 TI värvi muutmiseks ava menüü, puuduta TI nime Ümarlaua all, puuduta Värv ja vali üks 160-st. Kõigi vestlusrobotite värvide nägemiseks ava menüü, puuduta Veel ja seejärel Vestlusrobotite värvid. Sõnumid, mille ta on juba kirjutanud, säilitavad oma endise värvi.
 Kui kaks TI-d laua ääres on sarnased, teeb rakendus ühe heledamaks ja teise tumedamaks. Kui neid on kolm või rohkem, palub see sul ühele neist teise värvi valida. Kui vestlusest lahkud, saab iga TI oma värvi tagasi.
 ## Lisa või eemalda TI
-Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Võtmeta TI vajab kõigepealt oma võtit. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises kaheksa.
+Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Võtmeta TI vajab kõigepealt oma võtit. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises nii palju, kui soovid.
 ## Neli nuppu TI nime all
 Ava menüü ja puuduta Ümarlaua all TI nime. Avaneb neli nuppu. Näed neid ka siis, kui avad TI kasti.
 Juhised: ütle TI-le, mis on tema ülesanne selles vestluses.
@@ -94,16 +94,20 @@ SEA-LION v4: keeled, üldine kasutus. Näide: kirjutamine tai, indoneesia või v
 Need on üldised tugevused, mitte lubadused. Iga TI võib eksida, nii et kontrolli, mis on oluline.
 Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.
 ## Tasuta võtmega TI-d
-Iga TI vajab võtit ja mõni ettevõte annab selle tasuta. Ameerika Ühendriikides saad tasuta võtmed TI-dele Gemini, GPT-OSS 20B ja Mistral Small. Euroopas, Ühendkuningriigis ja Šveitsis on need GPT-OSS 20B ja Mistral Small. Kagu-Aasias on olemas ka SEA-LION. Loendis Vali oma TI-d on veel kümme. Igaühe juures on märge Tasuta.
+Iga TI vajab võtit ja mõni ettevõte annab selle tasuta. „Vali oma TI-d“ näitab neid kõiki tasuta loendis piirkondade kaupa. Euroopas, Ühendkuningriigis ja Šveitsis Google selleks tasuta võtit ei anna, seega on Gemini seal tasulises loendis.
 Tasuta võtmetel on piirangud, mille määrab ettevõte. Kui üks saab otsa, oota või kasuta teist TI-d.
-Google ja Mistral võivad kasutada seda, mida tasuta võtmega kirjutad, oma TI-de täiustamiseks. Ära saada neile midagi privaatset.
+Google võib kasutada seda, mida tasuta võtmega kirjutad, oma TI-de täiustamiseks. Ära saada talle midagi privaatset.
 ## Tasulised TI-d
 ChatGPT, Claude ja Perplexity võtavad sinult raha selle eest, mida oma võtmega kasutad. Euroopas, Ühendkuningriigis ja Šveitsis teeb seda ka Gemini. Maksad otse sellele ettevõttele. CollabRater ei lisa sellele arvele midagi. Ka enamik teisi loendi TI-sid maksab raha.
 ## Vali oma TI-d
 Puuduta Ümarlaua all Vali oma TI-d. Küljelt libiseb sisse loend. Märgi ülaosas TI-d, keda soovid laua taha.
-Nende all on kõik teised TI-d. Puuduta piirkonda, et näha ainult sealseid TI-sid. Lülita sisse Ainult tasuta võtmega, et näha ainult tasuta TI-sid.
+Nende all on kõik teised TI-d. Puuduta piirkonda, et näha ainult sealseid TI-sid. Tasuta TI-d on üleval ja tasulised all.
 Puuduta TI-d, hangi selle võti, kleebi see ja puuduta Proovi ja salvesta. Kui laud on täis, eemalda enne mõni teine TI.
 CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on sinu ja selle ettevõtte vahel.
+## Ajastatud tööd
+CollabRater teeb selle sel ajal, kui rakendus on avatud. Kui see on suletud, teeb ta selle järgmisel avamisel. Vastus on uues vestluses.
+## Isiklik raha
+Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.
 ## Lisa ükskõik milline TI
 Kas mõni TI puudub? Kui selle ettevõttel on rakenduste jaoks aadress, mis töötab nagu OpenAI oma, saad selle siia lisada. Aadressi ja võtme leiad ettevõtte veebisaidilt.
 Kirjuta TI nimi ja aadress ning mine edasi. Seejärel kleebi oma võti ja puuduta Proovi ja salvesta.
@@ -127,7 +131,7 @@ CollabRater proovib võtme läbi, enne kui selle salvestab.
 ## Kust iga võtme saab
 Gemini: aistudio.google.com/apikey. Tasuta väljaspool Euroopat, Ühendkuningriiki ja Šveitsi.
 GPT-OSS 20B: console.groq.com/keys. Tasuta. Ettevõte on Groq.
-Mistral Small: console.mistral.ai/api-keys. Tasuta, kuid küsib sinu telefoninumbrit.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Tasuta, sisselogimine Google'iga.
 ChatGPT: platform.openai.com/api-keys. Maksad OpenAI-le.
 Claude: platform.claude.com/settings/keys. Maksad Anthropicule.
@@ -383,7 +387,7 @@ Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja k
 ## Kuidas aktiivset aega arvestatakse
 Aega arvestatakse vestlemise ajal, ühe korra kõigi peale. Tund kolmekümne botiga on ikkagi üks tund. See peatub, kui 10 minutit midagi ei toimu. Vanu vestlusi ja plaane saad alati lugeda, ka siis, kui tunnid on otsas.
 ## Mida annab tasuline pakett
-Tasulises paketis pole ajapiirangut, päevast 20 sõnumi piiri ega reklaame ning laua taga on kolme asemel ruumi kaheksale TI-le. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
+Tasulises paketis pole ajapiirangut, päevast 20 sõnumi piiri ega reklaame ning laua taga on kolme asemel ruumi nii mitmele TI-le, kui soovid. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
 ## Loobu paketist
 Loobu poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni. CollabRateri konto kustutamine ei peata poe makseid, nii et loobu kõigepealt seal.
 

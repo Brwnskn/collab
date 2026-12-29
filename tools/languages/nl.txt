@@ -17,7 +17,7 @@
 17|Maand
 18|Jaar
 19|Voordat je begint
-20|Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, kan een persoon de berichten bekijken, en we kunnen ze melden bij de politie of een andere instantie. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.
+20|Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, noteren we alleen wat voor risico het is, nooit je woorden. Een persoon kan die notitie bekijken, en we kunnen de politie of een andere instantie inlichten. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.
 21|CollabRater is een dienstverlener, geen AI-bedrijf. We rekenen niets voor de AI-modellen, en elk AI-bedrijf bepaalt zijn eigen limieten.
 22|Ik ga akkoord
 23|Wat is je e-mailadres?
@@ -164,7 +164,7 @@
 166|Dit is een suggestie, en deze controles hebben het vaak mis.
 168|Langste antwoord, in tokens
 169|Gemiddeld
-170|Je hebt de 20 berichten van vandaag met de beperkte gratis AI’s gebruikt. Dit is een limiet van CollabRater zelf en begint om middernacht opnieuw. Met je eigen sleutel kun je doorgaan.
+170|Je hebt de 20 berichten van vandaag gebruikt. Om middernacht beginnen ze opnieuw. Het betaalde abonnement heeft geen limiet.
 171|Mild
 172|Model
 173|Wat deze maand heeft gekost
@@ -667,3 +667,18 @@
 606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
 607|Alleen de afbeeldingen en diagrammen, als bestanden
 608|De afbeelding is gekopieerd. Je kunt die nu plakken.
+671|Midden-Oosten
+672|Geplande taken
+673|Wat moeten de AI’s doen?
+674|Wanneer
+675|Eén keer
+676|Elke dag
+677|Elke week
+678|CollabRater doet het op die tijd als de app open is. Is de app dicht, dan gebeurt het de volgende keer dat je hem opent. Het antwoord staat in een nieuwe chat.
+679|Persoonlijke financiën
+680|Bedrag
+681|Waarvoor?
+682|Inkomsten
+683|Uitgave
+684|Over deze maand
+685|Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.

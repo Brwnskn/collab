@@ -17,7 +17,7 @@
 17|Kuu
 18|Aasta
 19|Enne alustamist
-20|CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, võib inimene sõnumid üle vaadata ja me võime neist teatada politseile või muule asutusele. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.
+20|CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, märgime üles ainult selle liigi, mitte kunagi sinu sõnu. Inimene võib seda märget vaadata ja me võime teavitada politseid või muud asutust. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.
 21|CollabRater on teenusepakkuja, mitte TI-ettevõte. Me ei võta TI-mudelite eest raha ja iga TI-ettevõte seab oma piirangud.
 22|Nõustun
 23|Mis on sinu e-posti aadress?
@@ -164,7 +164,7 @@
 166|See on soovitus ja sellised kontrollid eksivad sageli.
 168|Pikim vastus, tokenites
 169|Keskmine
-170|Oled tänased 20 sõnumit piiratud tasuta TI-dega ära kasutanud. See on CollabRateri enda piir ja algab südaööl uuesti. Oma võtmega saad jätkata.
+170|Oled tänased 20 sõnumit ära kasutanud. Keskööl algavad need uuesti. Tasulisel paketil piiri pole.
 171|Leebe
 172|Mudel
 173|Selle kuu kulu
@@ -663,3 +663,18 @@
 606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
 607|Ainult pildid ja joonised, failidena
 608|Pilt on kopeeritud. Nüüd saad selle kleepida.
+671|Lähis-Ida
+672|Ajastatud tööd
+673|Mida peavad TI-d tegema?
+674|Millal
+675|Üks kord
+676|Iga päev
+677|Iga nädal
+678|CollabRater teeb selle sel ajal, kui rakendus on avatud. Kui see on suletud, teeb ta selle järgmisel avamisel. Vastus on uues vestluses.
+679|Isiklik raha
+680|Summa
+681|Mille eest?
+682|Tulu
+683|Kulu
+684|Sel kuul alles
+685|Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.

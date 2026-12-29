@@ -17,7 +17,7 @@
 17|Kuukausi
 18|Vuosi
 19|Ennen kuin aloitat
-20|CollabRateria ei saa käyttää kenenkään uhkaamiseen eikä vahingon suunnitteluun tai aiheuttamiseen. Tarkistamme keskusteluja turvallisuuden vuoksi. Jos näemme vakavan riskin, ihminen voi lukea viestit, ja voimme ilmoittaa niistä poliisille tai muulle viranomaiselle. CollabRater ei ole hätäpalvelu eikä valvo jokaista keskustelua. Jos sinä tai joku muu on vaarassa, soita paikalliseen hätänumeroon.
+20|CollabRateria ei saa käyttää kenenkään uhkaamiseen eikä vahingon suunnitteluun tai aiheuttamiseen. Tarkistamme keskusteluja turvallisuuden vuoksi. Jos näemme vakavan riskin, kirjaamme vain sen, millainen se on, emme koskaan sanojasi. Ihminen voi katsoa merkinnän, ja voimme ilmoittaa asiasta poliisille tai muulle viranomaiselle. CollabRater ei ole hätäpalvelu eikä valvo jokaista keskustelua. Jos sinä tai joku muu on vaarassa, soita paikalliseen hätänumeroon.
 21|CollabRater on palveluntarjoaja, ei tekoäly-yritys. Emme veloita tekoälymalleista, ja jokainen tekoäly-yritys asettaa omat rajansa.
 22|Hyväksyn
 23|Mikä on sähköpostiosoitteesi?
@@ -164,7 +164,7 @@
 166|Tämä on ehdotus, ja tällaiset tarkistukset ovat usein väärässä.
 168|Pisin vastaus, tokeneina
 169|Keskitaso
-170|Olet käyttänyt tämän päivän 20 viestiä rajoitetuilla ilmaisilla tekoälyillä. Raja on CollabRaterin oma ja nollautuu keskiyöllä. Voit jatkaa omalla avaimellasi.
+170|Olet käyttänyt tämän päivän 20 viestiä. Ne alkavat alusta keskiyöllä. Maksullisessa tilauksessa ei ole rajaa.
 171|Lievä
 172|Malli
 173|Tämän kuun kulut
@@ -663,3 +663,18 @@
 606|Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.
 607|Vain kuvat ja kaaviot tiedostoina
 608|Kuva on kopioitu. Voit nyt liittää sen.
+671|Lähi-itä
+672|Ajastetut tehtävät
+673|Mitä tekoälyjen pitää tehdä?
+674|Milloin
+675|Kerran
+676|Joka päivä
+677|Joka viikko
+678|CollabRater tekee sen silloin, jos sovellus on auki. Jos se on kiinni, se tehdään, kun avaat sovelluksen seuraavan kerran. Vastaus on uudessa keskustelussa.
+679|Omat raha-asiat
+680|Summa
+681|Mihin?
+682|Tulo
+683|Meno
+684|Jäljellä tässä kuussa
+685|Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.

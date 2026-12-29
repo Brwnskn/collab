@@ -17,7 +17,7 @@
 17|Mí
 18|Bliain
 19|Sula dtosaíonn tú
-20|Níl cead agat CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Seiceálaimid comhráite ar mhaithe le sábháilteacht. Má fheicimid baol tromchúiseach, féadfaidh duine na teachtaireachtaí a léamh, agus féadfaimid iad a thuairisciú do na póilíní nó d’údarás eile. Ní seirbhís éigeandála é CollabRater agus ní fhaireann sé gach comhrá. Má tá tusa nó duine eile i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
+20|Níl cead agat CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Seiceálaimid comhráite ar mhaithe le sábháilteacht. Má fheicimid baol tromchúiseach, ní nótálaimid ach an cineál baoil atá ann, agus ní nótálaimid d’fhocail riamh. Féadfaidh duine féachaint ar an nóta sin, agus féadfaimid na póilíní nó údarás eile a chur ar an eolas. Ní seirbhís éigeandála é CollabRater agus ní fhaireann sé gach comhrá. Má tá tusa nó duine eile i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
 21|Is soláthraí seirbhíse é CollabRater, ní comhlacht IS. Ní ghearraimid táille ar na samhlacha IS, agus socraíonn gach comhlacht IS a theorainneacha féin.
 22|Aontaím
 23|Cad é do ríomhphost?
@@ -164,7 +164,7 @@
 166|Is moladh é seo, agus is minic a bhíonn na seiceálacha seo mícheart.
 168|An freagra is faide, i gcomharthaí
 169|Meánach
-170|D’úsáid tú 20 teachtaireacht an lae inniu leis na IS teoranta saor in aisce. Teorainn CollabRater féin í seo, agus athshocraítear í ag meán oíche. Is féidir leat leanúint ar aghaidh le d’eochair féin.
+170|Tá 20 teachtaireacht an lae inniu úsáidte agat. Tosaíonn siad arís ag meán oíche. Níl teorainn leis an bplean íoctha.
 171|Éadrom
 172|Samhail
 173|Costas na míosa seo
@@ -663,3 +663,18 @@
 606|Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.
 607|Na pictiúir agus na léaráidí amháin, mar chomhaid
 608|Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.
+671|An Meánoirthear
+672|Tascanna sceidealta
+673|Cad ba cheart do na hIS a dhéanamh?
+674|Cathain
+675|Uair amháin
+676|Gach lá
+677|Gach seachtain
+678|Déanann CollabRater é ag an am sin má tá an aip oscailte. Má tá sí dúnta, déanann sé é an chéad uair eile a osclaíonn tú í. Bíonn an freagra i gcomhrá nua.
+679|Airgeadas pearsanta
+680|Méid
+681|Cad chuige?
+682|Airgead isteach
+683|Airgead amach
+684|Fágtha an mhí seo
+685|Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é.

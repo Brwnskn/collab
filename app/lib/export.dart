@@ -25,10 +25,13 @@ class Run {
 
 /// One paragraph, heading or list item, ready for Word or PDF.
 class Block {
-  const Block(this.runs, {this.heading = 0, this.list = ''});
+  const Block(this.runs, {this.heading = 0, this.list = '', this.fill});
   final List<Run> runs;
   final int heading;
   final String list; // '', bullet, ordered
+
+  /// The color behind the words, as 0xRRGGBB. In a downloaded chat, each AI keeps its own.
+  final int? fill;
 }
 
 /// Android refuses to copy much more than this in one go.
@@ -40,11 +43,11 @@ String blocksToText(List<Block> blocks) => [
     ].join('\n').trim();
 
 /// A whole chat in one file: the words with their sources as Word and as plain text, every picture and file, and the finished work.
-Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List<Doc> work, {required String untitled}) {
+Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List<Doc> work, {required String untitled, List<Block> cover = const []}) {
   final zip = _Zip(untitled);
   final add = zip.add;
-  add('', '$title.docx', toWord(blocks));
-  add('', '$title.txt', utf8.encode(blocksToText(blocks)));
+  add('', '$title.docx', toWord([...blocks, ...cover]));
+  add('', '$title.txt', utf8.encode(blocksToText([...blocks, ...cover])));
   for (final m in messages) {
     for (final f in m.files) {
       if (f.bytes.isNotEmpty) {
@@ -56,7 +59,7 @@ Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List
     }
   }
   for (final d in work) {
-    add('Finished work/', '${d.title.isEmpty ? untitled : d.title}.docx', toWord(blocksFromDoc(d.content)));
+    add('Finished work/', '${d.title.isEmpty ? untitled : d.title}.docx', toWord([...blocksFromDoc(d.content), ...cover]));
   }
   return zip.done();
 }
@@ -126,15 +129,20 @@ List<Block> blocksFromDoc(List<dynamic> content, {String font = ''}) {
   return blocks;
 }
 
-List<Block> blocksFromMessages(String title, List<Message> messages, String you, String Function(Message) nameOf) => [
+List<Block> blocksFromMessages(String title, List<Message> messages, String you, String Function(Message) nameOf, {int? Function(Message)? fillOf}) => [
       Block([Run(title)], heading: 1),
       for (final m in messages)
         if (m.text.isNotEmpty && m.who != 'notice') ...[
-          Block([Run(m.who == 'user' ? you : nameOf(m), bold: true)]),
-          for (final line in m.text.split('\n')) Block([Run(line)]),
-          for (final s in m.sources) Block([Run('${s.title}: ${s.url}')], list: 'bullet'),
+          Block([Run(m.who == 'user' ? you : nameOf(m), bold: true)], fill: fillOf?.call(m)),
+          for (final line in m.text.split('\n')) Block([Run(line)], fill: fillOf?.call(m)),
+          for (final s in m.sources) Block([Run('${s.title}: ${s.url}')], list: 'bullet', fill: fillOf?.call(m)),
         ],
     ];
+
+String _hex(int color) => color.toRadixString(16).padLeft(6, '0').toUpperCase();
+
+/// White words where black can't be read, the same rule as in the app.
+bool _lightWords(Block b) => b.fill != null && ui.Color(0xFF000000 | b.fill!).computeLuminance() < .175;
 
 Uint8List toWord(List<Block> blocks) {
   final b = XmlBuilder()..processing('xml', 'version="1.0" encoding="UTF-8" standalone="yes"');
@@ -148,6 +156,14 @@ Uint8List toWord(List<Block> blocks) {
         number = block.list == 'ordered' ? number + 1 : 0;
         b.element('p', namespace: w, nest: () {
           b.element('pPr', namespace: w, nest: () {
+            // Word wants the color before the indent.
+            if (block.fill case final fill?) {
+              b.element('shd', namespace: w, nest: () {
+                b.attribute('val', 'clear', namespace: w);
+                b.attribute('color', 'auto', namespace: w);
+                b.attribute('fill', _hex(fill), namespace: w);
+              });
+            }
             if (block.list.isNotEmpty) {
               b.element('ind', namespace: w, nest: () {
                 b.attribute('left', '720', namespace: w);
@@ -168,6 +184,7 @@ Uint8List toWord(List<Block> blocks) {
                   }
                   if (r.bold || block.heading > 0) b.element('b', namespace: w);
                   if (r.italic) b.element('i', namespace: w);
+                  if (_lightWords(block)) b.element('color', namespace: w, nest: () => b.attribute('val', 'FFFFFF', namespace: w));
                   final size = r.size ?? switch (block.heading) { 1 => 20.0, 2 => 16.0, 3 => 13.0, _ => null };
                   if (size != null) b.element('sz', namespace: w, nest: () => b.attribute('val', '${(size * 2).round()}', namespace: w));
                   if (r.underline) b.element('u', namespace: w, nest: () => b.attribute('val', 'single', namespace: w));
@@ -249,7 +266,7 @@ Future<Uint8List> _drawnPdf(List<Block> blocks) async {
     final size = switch (block.heading) { 1 => 20.0, 2 => 16.0, 3 => 13.0, _ => 11.0 };
     final text = paint.TextPainter(
       textDirection: block.runs.any((r) => rtl.hasMatch(r.text)) ? ui.TextDirection.rtl : ui.TextDirection.ltr,
-      text: paint.TextSpan(style: paint.TextStyle(color: const ui.Color(0xFF000000), fontSize: size, height: 1.4), children: [
+      text: paint.TextSpan(style: paint.TextStyle(color: _lightWords(block) ? const ui.Color(0xFFFFFFFF) : const ui.Color(0xFF000000), background: block.fill == null ? null : (ui.Paint()..color = ui.Color(0xFF000000 | block.fill!)), fontSize: size, height: 1.4), children: [
         if (block.list.isNotEmpty) paint.TextSpan(text: block.list == 'bullet' ? '•  ' : '$number.  '),
         for (final r in block.runs)
           paint.TextSpan(
@@ -306,6 +323,10 @@ Future<Uint8List> _drawnPdf(List<Block> blocks) async {
   return doc.save();
 }
 
+pw.Widget _onColor(Block block, pw.Widget words) => block.fill == null
+    ? words
+    : pw.Container(width: double.infinity, color: PdfColor.fromInt(0xFF000000 | block.fill!), padding: const pw.EdgeInsets.symmetric(horizontal: 6, vertical: 3), child: words);
+
 Future<Uint8List> toPdf(List<Block> blocks) async {
   if (blocks.any((b) => b.runs.any((r) => _drawnLetters.hasMatch(r.text)))) return _drawnPdf(blocks);
   final doc = pw.Document(theme: await _computerFonts());
@@ -322,7 +343,7 @@ Future<Uint8List> toPdf(List<Block> blocks) async {
           final size = switch (block.heading) { 1 => 20.0, 2 => 16.0, 3 => 13.0, _ => 11.0 };
           return pw.Padding(
             padding: pw.EdgeInsets.only(bottom: 6, top: block.heading > 0 ? 8 : 0, left: block.list.isEmpty ? 0 : 18),
-            child: pw.RichText(
+            child: _onColor(block, pw.RichText(
               textDirection: block.runs.any((r) => rtl.hasMatch(r.text)) ? pw.TextDirection.rtl : pw.TextDirection.ltr,
               text: pw.TextSpan(children: [
                 if (block.list.isNotEmpty) pw.TextSpan(text: block.list == 'bullet' ? '•  ' : '$number.  ', style: pw.TextStyle(fontSize: size)),
@@ -334,11 +355,12 @@ Future<Uint8List> toPdf(List<Block> blocks) async {
                       fontWeight: r.bold || block.heading > 0 ? pw.FontWeight.bold : null,
                       fontStyle: r.italic ? pw.FontStyle.italic : null,
                       decoration: r.underline ? pw.TextDecoration.underline : null,
+                      color: _lightWords(block) ? PdfColors.white : null,
                     ),
                   ),
                 const pw.TextSpan(text: ' '),
               ]),
-            ),
+            )),
           );
         }(),
     ],

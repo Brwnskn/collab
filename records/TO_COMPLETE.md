@@ -1,0 +1,47 @@
+# To complete: 44
+Written by tools/check_list.py from the code itself. Do not change it by hand.
+
+- [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
+- [ ] 10. An AI without credit says so right away (needs Carl, somebody else or a device)
+- [ ] 14. A backup moves to another device (needs Carl, somebody else or a device)
+- [ ] 15. Cost and limit notices are right (needs Carl, somebody else or a device)
+- [ ] 16. The files for Google’s test phones are made (needs Carl, somebody else or a device)
+- [ ] 17. A voice of CollabRater’s own that needs no other company
+- [ ] 18. Speaking without Google in the other 24 languages
+- [ ] 19. A shorter sign-up
+- [ ] 20. Easy to understand the first time
+- [ ] 22. 100 or more AIs in the list
+- [ ] 25. GIFs
+- [ ] 30. Which blue looked different to you
+- [ ] 33. Someone who is blocked or waiting can delete their account
+- [ ] 34. Nobody can get around the safety check
+- [ ] 35. The 50-cent charge to unblock an account
+- [ ] 39. Mixer, sound editor and video editor on Windows, Apple and Linux
+- [ ] 40. Cause and proof written down for every failure
+- [ ] 41. A fluent person reads each of the 33 languages (needs Carl, somebody else or a device)
+- [ ] 42. The real server is running (needs Carl, somebody else or a device)
+- [ ] 43. Real sign-up emails (needs Carl, somebody else or a device)
+- [ ] 44. Real payments in the stores (needs Carl, somebody else or a device)
+- [ ] 45. Finished copies for Windows, iPhone, iPad, Mac and Linux (needs Carl, somebody else or a device)
+- [ ] 46. ChatGPT checks this list against today’s code (needs Carl, somebody else or a device)
+- [ ] 47. The 109 failures ChatGPT found (needs Carl, somebody else or a device)
+- [ ] 49. Affiliate links, and the users are told
+- [ ] 50. Ads on the free plan, in approved categories
+- [ ] 52. Kindle (Amazon Fire) tablets
+- [ ] 53. Tested on old and new phones with Google’s test phones
+- [ ] 54. AIs from the Middle East, Africa and South America
+- [ ] 55. Video calls inside the app, up to 4 people. The engine is written and tested in calls/. Still missing: the button, the call screen, camera and microphone permission, and the words in 33 languages
+- [ ] 56. Video calls with more than 4 people
+- [ ] 65. Free AIs from every region that has one
+- [ ] 68. The conversation is in color, on the tablet too
+- [ ] 70. Gmail inside the app. Today only a link opens
+- [ ] 71. Live captions that tell the people in the room apart
+- [ ] 72. The table on a TV while you talk on the phone
+- [ ] 73. Phone calls from the app, with the caller’s number or name, and Google Voice
+- [ ] 74. A notice in the app when an email comes in
+- [ ] 75. Your devices update each other on the same Wi-Fi
+- [ ] 76. The device’s own voice assistant works with CollabRater
+- [ ] 77. A business table with another person who brings his own bots
+- [ ] 78. Recording a call
+- [ ] 79. The music maker and the video maker, as one add-on for $2.50
+- [ ] 80. The board on the right also holds the conversations, the pictures and illustrations, and the additions, beside finished work and sources

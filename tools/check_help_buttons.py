@@ -1,7 +1,7 @@
 """Help has to name the buttons as the app names them, in every language. If a button gets another name and Help is not changed, this fails.
 It compares names only. Whether an instruction is still right has to be read by a person."""
 import json, pathlib, sys
-KEYS = ['chooseAis', 'onlyFree', 'anyAi', 'testAndSave', 'free', 'sharedPlan', 'hearAll', 'combine', 'checkClaims', 'recentChats', 'talkEnd', 'copy', 'askAgain', 'listen', 'send']
+KEYS = ['chooseAis', 'anyAi', 'testAndSave', 'free', 'sharedPlan', 'hearAll', 'combine', 'checkClaims', 'recentChats', 'talkEnd', 'copy', 'askAgain', 'listen', 'send']
 bad = []
 for arb in sorted(pathlib.Path('app/lib/l10n').glob('app_*.arb')):
     code = arb.stem[4:]

@@ -17,7 +17,7 @@
 17|Mėnuo
 18|Metai
 19|Prieš pradedant
-20|CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, žinutes gali peržiūrėti žmogus, ir galime apie jas pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.
+20|CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, užsirašysime tik jo rūšį, niekada tavo žodžių. Šį įrašą gali peržiūrėti žmogus, ir galime apie tai pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.
 21|CollabRater yra paslaugos teikėjas, o ne DI įmonė. Už DI modelius mokesčio neimame, o kiekviena DI įmonė nustato savo ribas.
 22|Sutinku
 23|Koks tavo el. paštas?
@@ -164,7 +164,7 @@
 166|Tai tik siūlymas, ir tokie tikrinimai dažnai klysta.
 168|Ilgiausias atsakymas, žetonais
 169|Vidutinis
-170|Išnaudojai šiandienos 20 žinučių su ribotais nemokamais DI. Tai paties CollabRater riba, ji atsinaujina vidurnaktį. Su savo raktu gali tęsti.
+170|Išnaudojai šiandienos 20 žinučių. Vidurnaktį jos prasideda iš naujo. Mokamas planas ribos neturi.
 171|Švelnus
 172|Modelis
 173|Kiek kainavo šis mėnuo
@@ -663,3 +663,18 @@
 606|Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.
 607|Tik paveikslėliai ir schemos, kaip failai
 608|Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti.
+671|Artimieji Rytai
+672|Suplanuoti darbai
+673|Ką turi padaryti DI?
+674|Kada
+675|Vieną kartą
+676|Kasdien
+677|Kas savaitę
+678|„CollabRater“ tai padaro tuo metu, jei programa atidaryta. Jei uždaryta, padaro kitą kartą ją atidarius. Atsakymas yra naujame pokalbyje.
+679|Asmeniniai finansai
+680|Suma
+681|Kam?
+682|Pajamos
+683|Išlaidos
+684|Liko šį mėnesį
+685|Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.

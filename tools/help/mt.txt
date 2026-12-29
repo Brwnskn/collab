@@ -69,7 +69,7 @@ L-uċuħ iż-żgħar fin-naħa ta’ fuq għandhom l-istess kuluri. Huma mpinġi
 Biex tibdel il-kulur ta’ IA, iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, agħfas Kulur u agħżel wieħed minn 160. Biex tara l-kulur ta’ kull chatbot, iftaħ il-menu, agħfas Aktar, imbagħad Il-kuluri taċ-chatbots. Il-messaġġi li diġà kitbet iżommu l-kulur li kellhom.
 Meta żewġ IA mal-mejda jixxiebhu, l-app tagħmel waħda iktar ċara u l-oħra iktar skura. Jekk ikunu tlieta jew aktar, titolbok tagħżel kulur ieħor għal waħda minnhom. Meta toħroġ miċ-chat, kull IA terġa’ tieħu l-kulur tagħha.
 ## Żid jew neħħi IA
-Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Il-pjan b’xejn għandu tliet postijiet għall-IA, u l-pjan imħallas għandu tmienja.
+Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Il-pjan b’xejn għandu tliet postijiet għall-IA, u l-pjan imħallas għandu kemm trid.
 ## L-erba’ buttuni taħt isem IA
 Iftaħ il-menu u agħfas fuq isem IA taħt il-Mejda tonda. Jinfetħu erba’ buttuni. Tarahom ukoll meta tiftaħ il-kaxxa ta’ IA.
 Istruzzjonijiet: għid lill-IA x’inhu xogħolha f’din iċ-chat.
@@ -94,16 +94,20 @@ SEA-LION v4: lingwi, użu ġenerali. Eżempju: ikteb bit-Tajlandiż, bl-Indoneż
 Dawn huma punti b’saħħithom ġenerali, mhux wegħdiet. Kull IA tista’ tiżbalja, mela ċċekkja dak li hu importanti.
 Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.
 ## IA b’ċavetta b’xejn
-Kull IA teħtieġ ċavetta, u xi kumpaniji jagħtu waħda b’xejn. Fl-Istati Uniti tista’ tikseb ċwievet b’xejn għal Gemini, GPT-OSS 20B u Mistral Small. Fl-Ewropa, ir-Renju Unit u l-Iżvizzera huma GPT-OSS 20B u Mistral Small. Fix-Xlokk tal-Asja hemm ukoll SEA-LION. Il-lista f’Agħżel l-IA tiegħek fiha għaxra oħra. Kull waħda hija mmarkata B’xejn.
+Kull IA teħtieġ ċavetta, u xi kumpaniji jagħtuha b’xejn. “Agħżel l-IA tiegħek” turihom kollha fil-lista b’xejn, skont ir-reġjun. Google ma tagħtix ċavetta b’xejn għal dan fl-Ewropa, fir-Renju Unit u fl-Iżvizzera, għalhekk hemm Gemini qiegħda fil-lista mħallsa.
 Iċ-ċwievet b’xejn għandhom limiti li tistabbilixxi l-kumpanija. Meta waħda tispiċċa, stenna jew uża IA oħra.
-Google u Mistral jistgħu jużaw dak li tikteb b’ċavetta b’xejn biex itejbu l-IA tagħhom. M’għandek tibagħtilhom xejn privat.
+Google tista’ tuża dak li tikteb b’ċavetta b’xejn biex ittejjeb l-IA tagħha. M’għandek tibagħtilha xejn privat.
 ## IA mħallsa
 ChatGPT, Claude u Perplexity jitolbuk ħlas għal dak li tuża biċ-ċavetta tiegħek. Fl-Ewropa, ir-Renju Unit u l-Iżvizzera, Gemini jagħmel hekk ukoll. Tħallas lil dik il-kumpanija direttament. CollabRater ma jżid xejn ma’ dak il-kont. Il-biċċa l-kbira tal-IA l-oħra fil-lista jiswew il-flus ukoll.
 ## Agħżel l-IA tiegħek
 Agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda. Lista tidħol mill-ġenb. Fuq nett, immarka l-IA li trid mal-mejda.
-Taħthom hemm l-IA l-oħra kollha. Agħfas fuq reġjun biex tara biss l-IA minn hemm. Ixgħel B’ċavetta b’xejn biss biex tara biss dawk b’xejn.
+Taħthom hemm l-IA l-oħra kollha. Agħfas fuq reġjun biex tara biss l-IA minn hemm. Dawk b’xejn qegħdin fuq u dawk imħallsa isfel.
 Agħfas fuq IA, ġib iċ-ċavetta tagħha, waħħalha u agħfas Ipprova u żomm. Jekk il-mejda hija mimlija, l-ewwel neħħi IA oħra.
 CollabRater mhix kumpanija tal-IA u ma tħallasx għas-servizzi tal-IA. Kull ħlas huwa bejnek u bejn dik il-kumpanija.
+## Xogħol skedat
+CollabRater jagħmlu f’dak il-ħin jekk l-app tkun miftuħa. Jekk tkun magħluqa, jagħmlu d-darba li jmiss li tiftaħha. Ir-risposta tkun f’chat ġdida.
+## Finanzi personali
+Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.
 ## Żid kwalunkwe IA
 Hemm xi IA nieqsa? Jekk il-kumpanija tagħha għandha indirizz għall-apps li jaħdem bħal dak ta’ OpenAI, tista’ żżidha hawn. Is-sit tal-kumpanija juri l-indirizz u jagħtik iċ-ċavetta.
 Ikteb l-isem tal-IA u l-indirizz tagħha u kompli. Imbagħad waħħal iċ-ċavetta tiegħek u agħfas Ipprova u żomm.
@@ -127,7 +131,7 @@ CollabRater jipprova ċ-ċavetta qabel iżommha.
 ## Minn fejn tieħu kull ċavetta
 Gemini: aistudio.google.com/apikey. B’xejn barra l-Ewropa, ir-Renju Unit u l-Iżvizzera.
 GPT-OSS 20B: console.groq.com/keys. B’xejn. Il-kumpanija hija Groq.
-Mistral Small: console.mistral.ai/api-keys. B’xejn, iżda titlob in-numru tat-telefown tiegħek.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. B’xejn, billi tidħol b’Google.
 ChatGPT: platform.openai.com/api-keys. Tħallas lil OpenAI.
 Claude: platform.claude.com/settings/keys. Tħallas lil Anthropic.
@@ -382,7 +386,7 @@ Il-kaxxa taħt il-kaxxa tal-messaġġ twissik meta jibqa’ ħames messaġġi je
 ## Kif jingħadd il-ħin attiv
 Il-ħin jgħodd waqt li tkun qed tiċċettja, darba għal kulħadd. Siegħa bi tletin bot xorta hija siegħa waħda. Jieqaf għal ftit meta ma jiġri xejn għal 10 minuti. Dejjem tista’ taqra ċ-chats u l-pjanijiet qodma, anke meta s-sigħat ikunu spiċċaw.
 ## X’jagħtik il-pjan imħallas
-Il-pjan imħallas m’għandux limitu ta’ ħin, m’għandux il-limitu ta’ 20 messaġġ kuljum, m’għandux reklami, u għandu post għal tmien IA fuq il-mejda minflok tlieta. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
+Il-pjan imħallas m’għandux limitu ta’ ħin, m’għandux il-limitu ta’ 20 messaġġ kuljum, m’għandux reklami, u għandu post għal kemm trid IA fuq il-mejda minflok tlieta. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 

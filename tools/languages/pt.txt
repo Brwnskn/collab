@@ -17,7 +17,7 @@
 17|Mês
 18|Ano
 19|Antes de começares
-20|Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, uma pessoa pode rever as mensagens, e podemos comunicá-las à polícia ou a outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.
+20|Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, anotamos apenas de que tipo é, nunca as tuas palavras. Uma pessoa pode ver essa nota, e podemos avisar a polícia ou outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.
 21|O CollabRater é um prestador de serviços, não uma empresa de IA. Não cobramos pelos modelos de IA, e cada empresa de IA define os seus próprios limites.
 22|Aceito
 23|Qual é o teu e-mail?
@@ -164,7 +164,7 @@
 166|É só uma sugestão, e estas verificações enganam-se muitas vezes.
 168|Resposta mais longa, em tokens
 169|Média
-170|Usaste as 20 mensagens de hoje nas IA grátis limitadas. Este limite é do CollabRater e recomeça à meia-noite. Podes continuar com a tua própria chave.
+170|Usaste as 20 mensagens de hoje. Recomeçam à meia-noite. O plano pago não tem limite.
 171|Suave
 172|Modelo
 173|Quanto custou este mês
@@ -667,3 +667,18 @@
 606|Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.
 607|Só as imagens e os diagramas, como ficheiros
 608|A imagem foi copiada. Já a podes colar.
+671|Médio Oriente
+672|Tarefas agendadas
+673|O que devem as IA fazer?
+674|Quando
+675|Uma vez
+676|Todos os dias
+677|Todas as semanas
+678|O CollabRater faz isso a essa hora se a aplicação estiver aberta. Se estiver fechada, faz da próxima vez que a abrires. A resposta fica num chat novo.
+679|Finanças pessoais
+680|Valor
+681|Para quê?
+682|Entrada
+683|Saída
+684|Sobra este mês
+685|Só tu vês isto. Fica neste dispositivo e nenhuma IA o lê.

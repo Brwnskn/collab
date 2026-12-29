@@ -69,7 +69,7 @@ Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice
 Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
 Kad su dvije AI za stolom slične, aplikacija jednu posvijetli, a drugu potamni. Ako ih je tri ili više, zamolit će te da za jednu odabereš drugu boju. Kad napustiš razgovor, svaka se AI vraća na svoju boju.
 ## Dodaj ili ukloni AI
-Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima osam.
+Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima koliko želiš.
 ## Četiri gumba ispod imena AI
 Otvori izbornik i dodirni ime neke AI ispod Okruglog stola. Otvaraju se četiri gumba. Vidiš ih i kad otvoriš okvir neke AI.
 Upute: reci AI koji joj je zadatak u ovom razgovoru.
@@ -94,16 +94,20 @@ SEA-LION v4: jezike, opću upotrebu. Primjer: pisati na tajlandskom, indonezijsk
 To su opće jake strane, a ne obećanja. Svaka AI može pogriješiti, zato provjeri ono što je važno.
 U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.
 ## AI s besplatnim ključem
-Svaka AI treba ključ, a neke ga tvrtke daju besplatno. U Sjedinjenim Američkim Državama možeš dobiti besplatne ključeve za Gemini, GPT-OSS 20B i Mistral Small. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to su GPT-OSS 20B i Mistral Small. U jugoistočnoj Aziji postoji i SEA-LION. Na popisu Odaberi svoje AI ima ih još deset. Svaka ima oznaku Besplatno.
+Svaka AI treba ključ, a neke ga tvrtke daju besplatno. „Odaberi svoje AI“ ih prikazuje sve na besplatnom popisu, po područjima. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj Google za to ne daje besplatan ključ, pa je ondje Gemini na plaćenom popisu.
 Besplatni ključevi imaju ograničenja koja određuje tvrtka. Kad se jedan potroši, pričekaj ili upotrijebi drugu AI.
-Google i Mistral mogu ono što pišeš s besplatnim ključem koristiti za poboljšanje svojih AI. Ne šalji im ništa privatno.
+Google može ono što pišeš s besplatnim ključem koristiti za poboljšanje svojih AI. Ne šalji mu ništa privatno.
 ## Plaćene AI
 ChatGPT, Claude i Perplexity naplaćuju ono što potrošiš sa svojim ključem. U Europi, Ujedinjenom Kraljevstvu i Švicarskoj to čini i Gemini. Plaćaš izravno toj tvrtki. CollabRater ništa ne dodaje na taj račun. Većina ostalih AI na popisu također stoji novca.
 ## Odaberi svoje AI
 Dodirni Odaberi svoje AI ispod Okruglog stola. Sa strane se pojavi popis. Na vrhu označi AI koje želiš za stolom.
-Ispod njih su sve ostale AI. Dodirni područje da vidiš samo AI odande. Uključi Samo s besplatnim ključem da vidiš samo besplatne.
+Ispod njih su sve ostale AI. Dodirni područje da vidiš samo AI odande. Besplatne su gore, a plaćene dolje.
 Dodirni AI, nabavi njezin ključ, zalijepi ga i dodirni Isprobaj i spremi. Ako je stol pun, najprije ukloni neku drugu AI.
 CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su između tebe i te tvrtke.
+## Zakazani zadaci
+CollabRater to napravi u to vrijeme ako je aplikacija otvorena. Ako je zatvorena, napravi to kad je sljedeći put otvoriš. Odgovor je u novom razgovoru.
+## Osobne financije
+Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.
 ## Dodaj bilo koji AI
 Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
 Upiši naziv AI i njezinu adresu pa nastavi. Zatim zalijepi svoj ključ i dodirni Isprobaj i spremi.
@@ -127,7 +131,7 @@ CollabRater isproba ključ prije nego što ga spremi.
 ## Gdje nabaviti koji ključ
 Gemini: aistudio.google.com/apikey. Besplatno izvan Europe, Ujedinjenog Kraljevstva i Švicarske.
 GPT-OSS 20B: console.groq.com/keys. Besplatno. Tvrtka je Groq.
-Mistral Small: console.mistral.ai/api-keys. Besplatno, ali traži tvoj broj telefona.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Besplatno, uz prijavu Googleom.
 ChatGPT: platform.openai.com/api-keys. Plaćaš OpenAI-ju.
 Claude: platform.claude.com/settings/keys. Plaćaš Anthropicu.
@@ -383,7 +387,7 @@ Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i ka
 ## Kako se broji aktivno vrijeme
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom
-Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka, nema oglasa i ima mjesta za osam AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka, nema oglasa i ima mjesta za koliko god želiš AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 

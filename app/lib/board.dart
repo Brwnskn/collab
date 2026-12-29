@@ -84,7 +84,7 @@ class WorkList extends StatelessWidget {
                     w.docs.remove(d);
                     w.changed(now: true);
                   case 'text':
-                    final done = await saveFile('${d.title}.txt', utf8.encode(docWords(d)));
+                    final done = await saveFile('${d.title}.txt', utf8.encode('${docWords(d)}\n${blocksToText(legalCover(context))}'));
                     if (done && context.mounted) tell(context, savedWords(t));
                   default:
                     await exportBlocks(context, d.title.isEmpty ? t.untitled : d.title, blocksFromDoc(d.content, font: w.settings.editorFont), pdf: v == 'pdf');

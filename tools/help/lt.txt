@@ -69,7 +69,7 @@ Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri ž
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
 Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
-Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas aštuonias.
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas tiek, kiek nori.
 ## Keturi mygtukai po DI vardu
 Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
 Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
@@ -94,16 +94,20 @@ SEA-LION v4: kalboms, bendram naudojimui. Pavyzdys: rašyti tajų, indonezieči�
 Tai bendros stipriosios pusės, o ne pažadai. Bet kuris DI gali klysti, todėl patikrink, kas svarbu.
 Teisės ir medicinos klausimais atsakymas yra tik pradžia. Pasitark su teisininku arba gydytoju.
 ## DI su nemokamu raktu
-Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. Jungtinėse Amerikos Valstijose gali gauti nemokamus „Gemini“, „GPT-OSS 20B“ ir „Mistral Small“ raktus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai „GPT-OSS 20B“ ir „Mistral Small“. Pietryčių Azijoje yra ir „SEA-LION“. Sąraše Pasirink savo DI yra dar dešimt. Prie kiekvieno parašyta Nemokama.
+Kiekvienam DI reikia rakto, o kai kurios įmonės jį duoda nemokamai. „Pasirink savo DI“ rodo juos visus nemokamame sąraše pagal regionus. Europoje, Jungtinėje Karalystėje ir Šveicarijoje „Google“ tam nemokamo rakto neduoda, todėl ten „Gemini“ yra mokamame sąraše.
 Nemokami raktai turi ribas, kurias nustato įmonė. Kai viena išsenka, palauk arba naudok kitą DI.
-„Google“ ir „Mistral“ gali naudoti tai, ką rašai su nemokamu raktu, savo DI tobulinti. Nesiųsk joms nieko privataus.
+„Google“ gali naudoti tai, ką rašai su nemokamu raktu, savo DI tobulinti. Nesiųsk jai nieko privataus.
 ## Mokami DI
 „ChatGPT“, „Claude“ ir „Perplexity“ ima mokestį už tai, ką naudoji su savo raktu. Europoje, Jungtinėje Karalystėje ir Šveicarijoje tai daro ir „Gemini“. Moki tiesiai tai įmonei. CollabRater prie tos sąskaitos nieko neprideda. Dauguma kitų DI sąraše taip pat kainuoja.
 ## Pasirink savo DI
 Po Apskrituoju stalu paliesk Pasirink savo DI. Iš šono išslenka sąrašas. Viršuje pažymėk DI, kurių nori prie stalo.
-Po jais yra visi kiti DI. Paliesk regioną, kad matytum tik DI iš ten. Įjunk Tik su nemokamu raktu, kad matytum tik nemokamus.
+Po jais yra visi kiti DI. Paliesk regioną, kad matytum tik DI iš ten. Nemokami yra viršuje, o mokami apačioje.
 Paliesk DI, gauk jo raktą, įklijuok jį ir paliesk Išbandyti ir išsaugoti. Jei stalas pilnas, pirmiausia pašalink kitą DI.
 CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra tarp tavęs ir tos įmonės.
+## Suplanuoti darbai
+„CollabRater“ tai padaro tuo metu, jei programa atidaryta. Jei uždaryta, padaro kitą kartą ją atidarius. Atsakymas yra naujame pokalbyje.
+## Asmeniniai finansai
+Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
 Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
 Įrašyk DI pavadinimą ir adresą ir tęsk. Tada įklijuok savo raktą ir paliesk Išbandyti ir išsaugoti.
@@ -127,7 +131,7 @@ CollabRater išbando raktą prieš jį išsaugant.
 ## Kur gauti kiekvieną raktą
 Gemini: aistudio.google.com/apikey. Nemokamai už Europos, Jungtinės Karalystės ir Šveicarijos ribų.
 GPT-OSS 20B: console.groq.com/keys. Nemokamai. Įmonė yra „Groq“.
-Mistral Small: console.mistral.ai/api-keys. Nemokamai, bet prašo tavo telefono numerio.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Nemokamai, prisijungiant su „Google“.
 ChatGPT: platform.openai.com/api-keys. Moki įmonei „OpenAI“.
 Claude: platform.claude.com/settings/keys. Moki įmonei „Anthropic“.
@@ -383,7 +387,7 @@ Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir
 ## Kaip skaičiuojamas aktyvus laikas
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
-Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, nėra reklamos, o prie stalo vietoj trijų telpa aštuoni DI. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, nėra reklamos, o prie stalo vietoj trijų telpa tiek DI, kiek nori. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 

@@ -209,6 +209,7 @@ class Session extends ChangeNotifier {
           return;
         }
         if (result.token == null) {
+          _leaveTicket = result.ticket;
           _go(result.status == 'waiting' ? Step.waiting : Step.review);
           return;
         }
@@ -223,6 +224,16 @@ class Session extends ChangeNotifier {
         await api.signOut(_token!, everywhere: everywhere);
         await _forget();
         _go(Step.welcome);
+      });
+
+  /// Lets someone who is waiting take the sign-up back.
+  String? _leaveTicket;
+  bool get canLeave => _leaveTicket != null;
+  Future<void> leave() => _run(() async {
+        await api.leave(_leaveTicket!);
+        _leaveTicket = null;
+        storeStillCharging = false;
+        _go(Step.deleted);
       });
 
   Future<void> deleteAccount() => _run(() async {

@@ -17,7 +17,7 @@
 17|Ay
 18|Yıl
 19|Başlamadan önce
-20|CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek mesajları bir kişi inceleyebilir ve polise ya da başka bir makama bildirebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.
+20|CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek yalnızca ne tür bir tehlike olduğunu not ederiz, sözlerini asla. Bu nota bir kişi bakabilir ve polise ya da başka bir makama haber verebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.
 21|CollabRater bir hizmet sağlayıcıdır, yapay zekâ şirketi değildir. Yapay zekâ modelleri için ücret almayız ve her şirket kendi sınırlarını belirler.
 22|Kabul ediyorum
 23|E-posta adresin nedir?
@@ -161,7 +161,7 @@
 166|Bu yalnızca bir öneridir ve bu kontroller sık sık yanılır.
 168|En uzun yanıt, token olarak
 169|Orta
-170|Sınırlı ücretsiz yapay zekâlarda bugünkü 20 mesajını kullandın. Bu CollabRater’ın kendi sınırıdır ve gece yarısı sıfırlanır. Kendi anahtarınla devam edebilirsin.
+170|Bugünkü 20 mesajı kullandın. Gece yarısı yeniden başlar. Ücretli planda sınır yoktur.
 171|Hafif
 172|Model
 174|Projeye taşı
@@ -659,3 +659,18 @@
 606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
 607|Yalnızca resimler ve diyagramlar, dosya olarak
 608|Resim kopyalandı. Şimdi yapıştırabilirsin.
+671|Orta Doğu
+672|Zamanlanmış işler
+673|Yapay zekâlar ne yapsın?
+674|Ne zaman
+675|Bir kez
+676|Her gün
+677|Her hafta
+678|Uygulama açıksa CollabRater bunu o saatte yapar. Kapalıysa bir sonraki açışında yapar. Yanıt yeni bir sohbette olur.
+679|Kişisel finans
+680|Tutar
+681|Ne için?
+682|Gelir
+683|Gider
+684|Bu ay kalan
+685|Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.

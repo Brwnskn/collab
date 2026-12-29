@@ -17,7 +17,7 @@
 17|Xahar
 18|Sena
 19|Qabel tibda
-20|Ma tistax tuża CollabRater biex thedded, tippjana jew tagħmel ħsara lil xi ħadd. Niċċekkjaw iċ-chats għas-sigurtà. Jekk naraw riskju serju, persuna tista’ tara l-messaġġi, u nistgħu nirrapportawhom lill-pulizija jew lil awtorità oħra. CollabRater mhuwiex servizz ta’ emerġenza u ma jarax kull chat. Jekk int jew xi ħadd ieħor fil-periklu, ċempel in-numru lokali tal-emerġenza.
+20|Ma tistax tuża CollabRater biex thedded, tippjana jew tagħmel ħsara lil xi ħadd. Niċċekkjaw iċ-chats għas-sigurtà. Jekk naraw riskju serju, inniżżlu biss x’tip ta’ riskju hu, qatt kliemek. Persuna tista’ tara din in-nota, u nistgħu ngħarrfu lill-pulizija jew lil awtorità oħra. CollabRater mhuwiex servizz ta’ emerġenza u ma jarax kull chat. Jekk int jew xi ħadd ieħor fil-periklu, ċempel in-numru lokali tal-emerġenza.
 21|CollabRater huwa fornitur ta’ servizz, mhux kumpanija tal-IA. Aħna ma nitolbux flus għall-mudelli tal-IA, u kull kumpanija tal-IA tistabbilixxi l-limiti tagħha.
 22|Naqbel
 23|X’inhu l-email tiegħek?
@@ -164,7 +164,7 @@
 166|Dan huwa suġġeriment, u dawn il-kontrolli spiss jiżbaljaw.
 168|L-itwal risposta, f’tokens
 169|Medja
-170|Użajt l-20 messaġġ tal-lum bl-IA limitati b’xejn. Dan huwa l-limitu ta’ CollabRater stess, u jerġa’ jibda f’nofsillejl. Tista’ tkompli biċ-ċavetta tiegħek.
+170|Użajt l-20 messaġġ tal-lum. Jerġgħu jibdew f’nofsillejl. Il-pjan imħallas m’għandux limitu.
 171|Ħafifa
 172|Mudell
 173|Kemm sewa dan ix-xahar
@@ -663,3 +663,18 @@
 606|Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.
 607|L-istampi u d-dijagrammi biss, bħala fajls
 608|L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.
+671|Lvant Nofsani
+672|Xogħol skedat
+673|X’għandhom jagħmlu l-IA?
+674|Meta
+675|Darba
+676|Kuljum
+677|Kull ġimgħa
+678|CollabRater jagħmlu f’dak il-ħin jekk l-app tkun miftuħa. Jekk tkun magħluqa, jagħmlu d-darba li jmiss li tiftaħha. Ir-risposta tkun f’chat ġdida.
+679|Finanzi personali
+680|Ammont
+681|Għal xiex?
+682|Dħul
+683|Infiq
+684|Fadal dan ix-xahar
+685|Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.

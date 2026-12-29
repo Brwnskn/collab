@@ -25,7 +25,7 @@ class AiInfo {
   /// The company in [services] whose key opens this AI. Empty for the AIs the app has always known.
   final String from;
 
-  /// The part of the world its maker is in: america, europe, china, japan or india.
+  /// The part of the world its maker is in: america, europe, mideast, china, japan or india.
   final String area;
 }
 
@@ -45,7 +45,11 @@ const services = {
   'xai': Service('xAI', 'api.x.ai', '/v1', 'https://console.x.ai'),
   'cohere': Service('Cohere', 'api.cohere.ai', '/compatibility/v1', 'https://dashboard.cohere.com/api-keys'),
   'deepseek': Service('DeepSeek', 'api.deepseek.com', '/v1', 'https://platform.deepseek.com/api_keys'),
-  'alibaba': Service('Alibaba Cloud', 'dashscope-intl.aliyuncs.com', '/compatible-mode/v1', 'https://modelstudio.console.alibabacloud.com'),
+  'inception': Service('Inception', 'api.inceptionlabs.ai', '/v1', 'https://platform.inceptionlabs.ai'),
+  'arcee': Service('Arcee AI', 'api.arcee.ai', '/api/v1', 'https://platform.arcee.ai'),
+  'poolside': Service('Poolside', 'inference.poolside.ai', '/v1', 'https://platform.poolside.ai'),
+  'publicai': Service('Public AI', 'api.publicai.co', '/v1', 'https://platform.publicai.co'),
+  'ai21': Service('AI21 Labs', 'api.ai21.com', '/studio/v1', 'https://studio.ai21.com/account/api-key'),
   'moonshot': Service('Moonshot AI', 'api.moonshot.ai', '/v1', 'https://platform.moonshot.ai/console/api-keys'),
   'minimax': Service('MiniMax', 'api.minimax.io', '/v1', 'https://platform.minimax.io'),
   'stepfun': Service('StepFun', 'api.stepfun.ai', '/v1', 'https://platform.stepfun.ai'),
@@ -74,7 +78,6 @@ const allAis = [
 /// AIs that wait in the field. Each joins the app when the user loads its key, and not before.
 /// Those with [AiInfo.own] false have a free key.
 const fieldAis = [
-  AiInfo('compound', 'Compound', 'Groq', {Good.research, Good.general}, from: 'groq', area: 'america'),
   AiInfo('nemotron', 'Nemotron', 'NVIDIA', {Good.general, Good.coding, Good.math}, from: 'openrouter', area: 'america'),
   AiInfo('gemma', 'Gemma', 'Google', {Good.general, Good.writing}, from: 'openrouter', area: 'america'),
   AiInfo('intellect', 'INTELLECT', 'Prime Intellect', {Good.math, Good.coding}, from: 'openrouter', area: 'america'),
@@ -86,14 +89,24 @@ const fieldAis = [
   AiInfo('meta-ai', 'Muse', 'Meta', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('llama', 'Llama', 'Meta', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('nova', 'Nova', 'Amazon', {Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('phi', 'Phi', 'Microsoft', {Good.math, Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('ergo', 'Ergo', 'Amazon', {Good.coding, Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('beam', 'Beam', 'Reflection', {Good.coding, Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('savant', 'SubQ Savant', 'Subquadratic', {Good.general, Good.research}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('glimpse', 'Glimpse', 'Elorian', {Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('bonsai', 'Bonsai', 'PrismML', {Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('ripple', 'Ripple', 'Ricursive', {Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('mercury', 'Mercury', 'Inception', {Good.general, Good.coding}, own: true, from: 'inception', area: 'america'),
+  AiInfo('trinity', 'Trinity', 'Arcee AI', {Good.general}, own: true, from: 'arcee', area: 'america'),
+  AiInfo('laguna', 'Laguna', 'Poolside', {Good.coding}, own: true, from: 'poolside', area: 'america'),
+  AiInfo('bielik', 'Bielik', 'SpeakLeash', {Good.languages}, own: true, from: 'publicai', area: 'europe'),
+  AiInfo('jamba', 'Jamba', 'AI21 Labs', {Good.general, Good.writing}, own: true, from: 'ai21', area: 'mideast'),
   AiInfo('granite', 'Granite', 'IBM', {Good.general, Good.coding}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('inkling', 'Inkling', 'Thinking Machines', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('reka', 'Reka', 'Reka AI', {Good.general, Good.research}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('palmyra', 'Palmyra', 'Writer', {Good.writing}, own: true, from: 'openrouter', area: 'america'),
   AiInfo('glm', 'GLM', 'Z.ai', {Good.coding, Good.general}, from: 'openrouter', area: 'china'),
   AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}, own: true, from: 'deepseek', area: 'china'),
-  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}, own: true, from: 'alibaba', area: 'china'),
+  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}, from: 'groq', area: 'china'),
   AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}, own: true, from: 'moonshot', area: 'china'),
   AiInfo('minimax', 'MiniMax', 'MiniMax', {Good.coding, Good.general}, own: true, from: 'minimax', area: 'china'),
   AiInfo('step', 'Step', 'StepFun', {Good.general, Good.math}, own: true, from: 'stepfun', area: 'china'),
@@ -111,12 +124,25 @@ const fieldAis = [
   AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}, own: true, from: 'sarvam', area: 'india'),
 ];
 
+/// AIs the server could once offer for free, but whose companies charge for a key. Mistral ended its free keys in November 2026.
+const paidKeyOnly = {'mistral-small', 'apertus'};
+
+/// The parts of the world, in the order of the lists. Each has its own color block, from yellow to blue.
+const areaColors = {'own': 152, 'america': 53, 'europe': 73, 'mideast': 83, 'india': 94, 'china': 104, 'japan': 114};
+
+String areaOf(AiInfo a) => a.id.startsWith('my-')
+    ? 'own'
+    : a.area.isNotEmpty
+        ? a.area
+        : const {'mistral-small': 'europe', 'eurollm': 'europe', 'apertus': 'europe', 'sea-lion': 'india'}[a.id] ?? 'america';
+
 /// Which of a company's many models are this AI.
 const _models = {
-  'compound': r'compound', 'nemotron': r'^nvidia/nemotron.*:free$', 'gemma': r'^google/gemma.*:free$', 'intellect': r'^prime-intellect/.*:free$',
+  'nemotron': r'^nvidia/nemotron.*:free$', 'gemma': r'^google/gemma.*:free$', 'intellect': r'^prime-intellect/.*:free$',
   'lfm': r'^liquid/.*:free$', 'flint': r'recursive/flint.*:free$', 'particle': r'^particle-ai/.*:free$', 'cohere': r'^command', 'grok': r'^grok-(?!.*(image|video|imagine))',
-  'meta-ai': r'^meta/muse', 'llama': r'^meta-llama/', 'nova': r'^amazon/nova', 'phi': r'^microsoft/phi', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
-  'reka': r'^rekaai/', 'palmyra': r'^writer/', 'glm': r'z-ai/glm.*:free$', 'deepseek': r'^deepseek', 'qwen': r'^qwen(?!.*(image|audio|omni|tts|asr|mt|vl-ocr|embedding|rerank|realtime|livetranslate))',
+  'meta-ai': r'^meta/muse', 'llama': r'^meta-llama/', 'nova': r'^amazon/nova', 'ergo': r'^amazon/ergo-[\d.]+$', 'beam': r'^reflection/beam', 'savant': r'^subquadratic/', 'glimpse': r'^elorian/', 'bonsai': r'^prism-ml/', 'ripple': r'^ricursiveai/',
+  'mercury': r'^mercury-\d', 'trinity': r'trinity', 'laguna': r'laguna', 'bielik': r'(?i)bielik', 'jamba': r'^jamba', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
+  'reka': r'^rekaai/', 'palmyra': r'^writer/', 'glm': r'z-ai/glm.*:free$', 'deepseek': r'^deepseek', 'qwen': r'^qwen/',
   'kimi': r'^(kimi|moonshot)', 'minimax': r'(?i)^minimax-m', 'step': r'^step-(?!.*(audio|tts|asr|image))', 'mimo': r'^mimo-(?!.*(tts|asr))', 'hunyuan': r'^tencent/hy\d', 'ernie': r'^baidu/ernie',
   'doubao': r'^bytedance-seed/', 'ling': r'^inclusionai/ling-', 'solar': r'^solar(?!.*embedding)', 'motif': r'^motif-technologies/', 'midm': r'^kt/', 'sakana': r'^(fugu|sakana)',
   'plamo': r'^plamo(?!.*embedding)', 'typhoon': r'^typhoon(?!.*(asr|tts|ocr))', 'sarvam': r'^sarvam-\d',
@@ -797,7 +823,7 @@ class PlainChatAi extends KeyedAi {
 }
 
 /// Which AIs can look things up on the web with the user's key. The others are told to leave that to these.
-bool canSearch(String ai) => const {'gemini', 'chatgpt', 'claude', 'perplexity', 'gpt-oss', 'compound'}.contains(ai);
+bool canSearch(String ai) => const {'gemini', 'chatgpt', 'claude', 'perplexity', 'gpt-oss'}.contains(ai);
 
 /// Turns a recording into words, with a key the user already has. No other company hears it.
 /// Groq knows 99 languages and Mistral 13, so [hearingAi] looks at the language first.
@@ -918,6 +944,7 @@ KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
       'gpt-oss' => PlainChatAi(key, makeClient, 'api.groq.com', '/openai/v1', (m) => m.contains('gpt-oss') && !m.contains('safeguard')),
       'mistral-small' => PlainChatAi(key, makeClient, 'api.mistral.ai', '/v1',
           (m) => RegExp(r'^(open-)?(mistral|ministral)-').hasMatch(m) && !RegExp('embed|ocr|moderation').hasMatch(m), pictures: true),
+      'apertus' => PlainChatAi(key, makeClient, 'api.publicai.co', '/v1', (m) => m.contains('apertus')),
       'sea-lion' => PlainChatAi(key, makeClient, 'api.sea-lion.ai', '/v1', (m) => m.endsWith('-IT')),
       'chatgpt' => OpenAi(key, makeClient),
       'claude' => Anthropic(key, makeClient),
@@ -947,6 +974,7 @@ const keyPages = {
   'perplexity': 'https://www.perplexity.ai/account/api/keys',
   'gpt-oss': 'https://console.groq.com/keys',
   'mistral-small': 'https://console.mistral.ai/api-keys',
+  'apertus': 'https://platform.publicai.co',
   'sea-lion': 'https://playground.sea-lion.ai',
   'ollama': 'https://ollama.com/download',
 };
@@ -962,14 +990,14 @@ String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', 'ollama' => 
 String? keyPage(AiInfo a) => keyPages[a.id] ?? services[a.from]?.keyPage;
 
 /// AIs that open with the same key.
-String keyFamily(String ai) => ai == 'gpt-oss' ? 'groq' : aiById(ai).from.isEmpty ? ai : aiById(ai).from;
+String keyFamily(String ai) => ai == 'gpt-oss' ? 'groq' : ai == 'apertus' ? 'publicai' : aiById(ai).from.isEmpty ? ai : aiById(ai).from;
 
 /// AIs whose company gives a free key, by place. Google allows its free key for an app's users only outside
 /// Europe, the UK and Switzerland, so there Gemini is listed with the paid ones.
 List<String> freeKeysIn(String region) => switch (region) {
-      'eu' => const ['gpt-oss', 'mistral-small'],
-      'sea' => const ['gemini', 'gpt-oss', 'mistral-small', 'sea-lion'],
-      _ => const ['gemini', 'gpt-oss', 'mistral-small'],
+      'eu' => const ['gpt-oss'],
+      'sea' => const ['gemini', 'gpt-oss', 'sea-lion'],
+      _ => const ['gemini', 'gpt-oss'],
     };
 
 /// The low-cost model to start with, if the key offers it.

@@ -69,7 +69,7 @@ Les petits visages en haut ont les mêmes couleurs. Ils sont dessinés, ce ne so
 Pour changer la couleur d’une IA, ouvre le menu, touche son nom sous la Table ronde, touche Couleur et choisis-en une parmi 160. Pour voir la couleur de tous les chatbots, ouvre le menu, touche Plus, puis Couleurs des chatbots. Les messages déjà écrits gardent leur couleur.
 Quand deux IA à la table se ressemblent, l’application en rend une plus claire et une plus foncée. À partir de trois, elle te demande de choisir une autre couleur pour l’une d’elles. Quand tu quittes la discussion, chaque IA reprend sa propre couleur.
 ## Ajouter ou retirer une IA
-Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Le forfait gratuit a trois places pour les IA, le forfait payant en a huit.
+Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Le forfait gratuit a trois places pour les IA, le forfait payant en a autant que tu veux.
 ## Les quatre boutons sous le nom d’une IA
 Ouvre le menu et touche le nom d’une IA sous la Table ronde. Quatre boutons apparaissent. Tu les vois aussi quand tu ouvres la case d’une IA.
 Consignes : dis à l’IA quel est son rôle dans cette discussion.
@@ -93,16 +93,20 @@ SEA-LION v4 : langues, usage général. Exemple : écrire en thaï, en indonési
 Ce sont des points forts généraux, pas des promesses. Toute IA peut se tromper, alors vérifie ce qui compte.
 Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.
 ## IA avec une clé gratuite
-Chaque IA a besoin d’une clé, et certaines entreprises en donnent une gratuitement. Aux États-Unis, il y a des clés gratuites pour Gemini, GPT-OSS 20B et Mistral Small. En Europe, au Royaume-Uni et en Suisse, pour GPT-OSS 20B et Mistral Small. En Asie du Sud-Est, il y a aussi SEA-LION. La liste sous Choisis tes IA en contient dix autres. Chacune porte la mention Gratuit.
+Chaque IA a besoin d’une clé, et certaines entreprises la donnent gratuitement. « Choisis tes IA » les montre toutes dans la liste gratuite, par région. En Europe, au Royaume-Uni et en Suisse, Google ne donne pas de clé gratuite pour cela, donc Gemini y est dans la liste payante.
 Les clés gratuites ont des limites fixées par l’entreprise. Quand l’une est épuisée, attends ou utilise une autre IA.
-Google et Mistral peuvent utiliser ce que tu écris avec une clé gratuite pour améliorer leurs IA. Ne leur envoie rien de privé.
+Google peut utiliser ce que tu écris avec une clé gratuite pour améliorer ses IA. Ne lui envoie rien de privé.
 ## IA payantes
 ChatGPT, Claude et Perplexity te facturent ce que tu utilises avec ta clé. En Europe, au Royaume-Uni et en Suisse, Gemini aussi. Tu paies cette entreprise directement. CollabRater n’ajoute rien à cette facture. La plupart des autres IA de la liste sont payantes aussi.
 ## Choisir tes IA
 Touche Choisis tes IA sous la Table ronde. Une liste arrive par le côté. En haut, coche les IA que tu veux à la table.
-En dessous se trouvent toutes les autres IA. Touche une région pour voir seulement les IA de cette région. Active Seulement avec une clé gratuite pour voir seulement les gratuites.
+En dessous se trouvent toutes les autres IA. Touche une région pour voir seulement les IA de cette région. Les gratuites sont en haut et les payantes en bas.
 Touche une IA, obtiens sa clé, colle-la et touche Tester et enregistrer. Si la table est pleine, retire d’abord une autre IA.
 CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
+## Tâches planifiées
+CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+## Finances personnelles
+Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
 Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
 Écris le nom de l’IA et son adresse, puis continue. Colle ensuite ta clé et touche Tester et enregistrer.
@@ -126,7 +130,7 @@ CollabRater teste la clé avant de l’enregistrer.
 ## Où obtenir chaque clé
 Gemini : aistudio.google.com/apikey. Gratuit hors d’Europe, du Royaume-Uni et de la Suisse.
 GPT-OSS 20B : console.groq.com/keys. Gratuit. L’entreprise s’appelle Groq.
-Mistral Small : console.mistral.ai/api-keys. Gratuit, mais ton numéro de téléphone est demandé.
+Mistral Small : console.mistral.ai/api-keys.
 SEA-LION : playground.sea-lion.ai. Gratuit, avec une connexion Google.
 ChatGPT : platform.openai.com/api-keys. Tu paies OpenAI.
 Claude : platform.claude.com/settings/keys. Tu paies Anthropic.
@@ -382,7 +386,7 @@ Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moi
 ## Comment le temps actif est compté
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant
-Le forfait payant n’a pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité, et de la place pour huit IA à la table au lieu de trois. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
+Le forfait payant n’a pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité, et de la place pour autant d’IA que tu veux à la table au lieu de trois. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 

@@ -69,7 +69,7 @@ Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeige
 Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
 Wenn zwei KIs am Tisch ähnlich aussehen, macht die App eine heller und eine dunkler. Bei drei oder mehr bittet sie dich, für eine davon eine andere Farbe zu wählen. Wenn du den Chat verlässt, bekommt jede KI ihre eigene Farbe zurück.
 ## Eine KI hinzufügen oder entfernen
-Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte acht.
+Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte so viele, wie du willst.
 ## Die vier Tasten unter dem Namen einer KI
 Öffne das Menü und tippe unter dem Runden Tisch auf den Namen einer KI. Vier Tasten klappen auf. Du siehst sie auch, wenn du das Feld einer KI öffnest.
 Anweisungen: Sag der KI, was ihre Aufgabe in diesem Chat ist.
@@ -93,16 +93,20 @@ SEA-LION v4: Sprachen, Allgemeines. Beispiel: auf Thai, Indonesisch oder Vietnam
 Das sind allgemeine Stärken, keine Versprechen. Jede KI kann sich irren, also prüfe, was wichtig ist.
 Bei Recht oder Medizin ist eine Antwort nur ein Ausgangspunkt. Frag eine Anwältin, einen Anwalt oder ärztlichen Rat.
 ## KIs mit kostenlosem Schlüssel
-Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. In den USA bekommst du kostenlose Schlüssel für Gemini, GPT-OSS 20B und Mistral Small. In Europa, Großbritannien und der Schweiz sind es GPT-OSS 20B und Mistral Small. In Südostasien gibt es zusätzlich SEA-LION. In der Liste unter „Wähle deine KIs“ stehen zehn weitere. Jede ist mit „Kostenlos“ gekennzeichnet.
+Jede KI braucht einen Schlüssel, und manche Unternehmen geben ihn kostenlos. „Wähle deine KIs“ zeigt sie alle in der kostenlosen Liste, nach Regionen. In Europa, Großbritannien und der Schweiz gibt Google dafür keinen kostenlosen Schlüssel, deshalb steht Gemini dort in der bezahlten Liste.
 Kostenlose Schlüssel haben Limits, die das Unternehmen festlegt. Ist eines erreicht, warte oder nutze eine andere KI.
-Google und Mistral dürfen verwenden, was du mit einem kostenlosen Schlüssel schreibst, um ihre KIs zu verbessern. Schick ihnen nichts Privates.
+Google darf verwenden, was du mit einem kostenlosen Schlüssel schreibst, um seine KIs zu verbessern. Schick Google nichts Privates.
 ## Bezahlte KIs
 ChatGPT, Claude und Perplexity berechnen dir, was du mit deinem Schlüssel verbrauchst. In Europa, Großbritannien und der Schweiz gilt das auch für Gemini. Du bezahlst dieses Unternehmen direkt. CollabRater schlägt auf diese Rechnung nichts auf. Auch die meisten anderen KIs in der Liste kosten Geld.
 ## Deine KIs wählen
 Tippe unter dem Runden Tisch auf „Wähle deine KIs“. Von der Seite schiebt sich eine Liste herein. Setze oben einen Haken bei den KIs, die du am Tisch haben möchtest.
-Darunter stehen alle anderen KIs. Tippe auf eine Region, um nur die KIs von dort zu sehen. Schalte „Nur mit kostenlosem Schlüssel“ ein, um nur die kostenlosen zu sehen.
+Darunter stehen alle anderen KIs. Tippe auf eine Region, um nur die KIs von dort zu sehen. Oben stehen die kostenlosen, darunter die bezahlten.
 Tippe auf eine KI, hol dir ihren Schlüssel, füge ihn ein und tippe auf „Testen und speichern“. Ist der Tisch voll, entferne zuerst eine andere KI.
 CollabRater ist kein KI-Unternehmen und bezahlt keine KI-Dienste. Kosten sind Sache zwischen dir und dem Unternehmen.
+## Geplantes
+CollabRater macht es zu dieser Zeit, wenn die App offen ist. Ist sie zu, macht es CollabRater, sobald du sie wieder öffnest. Die Antwort steht in einem neuen Chat.
+## Persönliche Finanzen
+Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.
 ## Beliebige KI hinzufügen
 Fehlt eine KI? Wenn ihr Unternehmen eine Adresse für Apps hat, die wie die von OpenAI funktioniert, kannst du sie hier hinzufügen. Die Adresse und den Schlüssel bekommst du auf der Website des Unternehmens.
 Gib den Namen und die Adresse der KI ein und geh weiter. Füge dann deinen Schlüssel ein und tippe auf „Testen und speichern“.
@@ -126,7 +130,7 @@ CollabRater testet den Schlüssel, bevor es ihn speichert.
 ## Wo du jeden Schlüssel bekommst
 Gemini: aistudio.google.com/apikey. Kostenlos außerhalb von Europa, Großbritannien und der Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Kostenlos. Das Unternehmen heißt Groq.
-Mistral Small: console.mistral.ai/api-keys. Kostenlos, fragt aber nach deiner Telefonnummer.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Kostenlos, mit Google-Anmeldung.
 ChatGPT: platform.openai.com/api-keys. Du bezahlst OpenAI.
 Claude: platform.claude.com/settings/keys. Du bezahlst Anthropic.
@@ -381,7 +385,7 @@ Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten o
 ## Wie aktive Zeit gezählt wird
 Die Zeit zählt, während du chattest, und zwar einmal für alles. Eine Stunde mit dreißig Bots ist trotzdem eine Stunde. Sie pausiert, wenn 10 Minuten lang nichts passiert ist. Alte Chats und Pläne kannst du immer lesen, auch wenn die Stunden verbraucht sind.
 ## Was der bezahlte Tarif enthält
-Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag, keine Anzeigen und acht statt drei Plätze für KIs am Tisch. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
+Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag, keine Anzeigen und statt drei so viele Plätze für KIs am Tisch, wie du willst. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
 ## Kündigen
 Kündige in dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats. Wenn du dein CollabRater-Konto löschst, laufen die Zahlungen im Store weiter. Kündige also zuerst dort.
 

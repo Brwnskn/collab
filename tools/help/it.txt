@@ -69,7 +69,7 @@ I piccoli volti in alto hanno gli stessi colori. Sono disegni, non persone reali
 Per cambiare il colore di un’IA, apri il menu, tocca il nome dell’IA sotto Tavola rotonda, tocca Colore e scegline uno dei 160. Per vedere il colore di ogni chatbot, apri il menu, tocca Altro e poi Colori dei chatbot. I messaggi che ha già scritto mantengono il colore che avevano.
 Quando due IA al tavolo si somigliano, l’app ne rende una più chiara e una più scura. Con tre o più, ti chiede di scegliere un altro colore per una di loro. Quando esci dalla chat, ogni IA torna al suo colore.
 ## Aggiungere o togliere un’IA
-Per aggiungerne una, tocca Scegli le tue IA sotto Tavola rotonda e spuntala. Un’IA senza chiave ha prima bisogno della sua chiave. Per toglierne una, tocca la X nel suo riquadro. Un’IA resta sempre. Prima aspetta che le IA abbiano finito di rispondere. Il piano gratuito ha tre posti per le IA, quello a pagamento ne ha otto.
+Per aggiungerne una, tocca Scegli le tue IA sotto Tavola rotonda e spuntala. Un’IA senza chiave ha prima bisogno della sua chiave. Per toglierne una, tocca la X nel suo riquadro. Un’IA resta sempre. Prima aspetta che le IA abbiano finito di rispondere. Il piano gratuito ha tre posti per le IA, quello a pagamento ne ha quanti ne vuoi.
 ## I quattro pulsanti sotto il nome di un’IA
 Apri il menu e tocca il nome di un’IA sotto Tavola rotonda. Compaiono quattro pulsanti. Li vedi anche quando apri il riquadro di un’IA.
 Istruzioni: spiega all’IA qual è il suo compito in questa chat.
@@ -94,16 +94,20 @@ SEA-LION v4: lingue, uso generale. Esempio: scrivere in thailandese, indonesiano
 Sono punti di forza generali, non promesse. Qualsiasi IA può sbagliare, quindi controlla ciò che conta.
 Per il diritto o la medicina, una risposta è solo un punto di partenza. Chiedi a un avvocato o a un medico.
 ## IA con una chiave gratuita
-Ogni IA ha bisogno di una chiave, e alcune aziende la danno gratis. Negli Stati Uniti puoi avere chiavi gratuite per Gemini, GPT-OSS 20B e Mistral Small. In Europa, nel Regno Unito e in Svizzera sono GPT-OSS 20B e Mistral Small. Nel Sud-est asiatico c’è anche SEA-LION. L’elenco sotto Scegli le tue IA ne ha altre dieci. Ognuna porta la scritta Gratis.
+Ogni IA ha bisogno di una chiave, e alcune aziende la danno gratis. «Scegli le tue IA» le mostra tutte nell’elenco gratuito, per regione. In Europa, nel Regno Unito e in Svizzera Google non dà una chiave gratuita per questo, quindi lì Gemini è nell’elenco a pagamento.
 Le chiavi gratuite hanno limiti stabiliti dall’azienda. Quando una si esaurisce, aspetta o usa un’altra IA.
-Google e Mistral possono usare quello che scrivi con una chiave gratuita per migliorare le loro IA. Non inviare loro niente di privato.
+Google può usare quello che scrivi con una chiave gratuita per migliorare le sue IA. Non inviarle niente di privato.
 ## IA a pagamento
 ChatGPT, Claude e Perplexity ti fanno pagare quello che usi con la tua chiave. In Europa, nel Regno Unito e in Svizzera lo fa anche Gemini. Paghi direttamente quell’azienda. CollabRater non aggiunge nulla a quel conto. Anche la maggior parte delle altre IA dell’elenco è a pagamento.
 ## Scegli le tue IA
 Tocca Scegli le tue IA sotto Tavola rotonda. Un elenco entra dal lato. In alto, spunta le IA che vuoi al tavolo.
-Sotto ci sono tutte le altre IA. Tocca una regione per vedere solo le IA di quella zona. Attiva Solo con chiave gratuita per vedere solo quelle gratuite.
+Sotto ci sono tutte le altre IA. Tocca una regione per vedere solo le IA di quella zona. Quelle gratuite sono in alto e quelle a pagamento in basso.
 Tocca un’IA, procurati la sua chiave, incollala e tocca Prova e salva. Se il tavolo è pieno, togli prima un’altra IA.
 CollabRater non è un’azienda di IA e non paga i servizi di IA. Eventuali costi restano tra te e quell’azienda.
+## Attività programmate
+CollabRater lo fa a quell’ora se l’app è aperta. Se è chiusa, lo fa la prossima volta che la apri. La risposta è in una nuova chat.
+## Finanze personali
+Lo vedi solo tu. Resta su questo dispositivo e nessuna IA lo legge.
 ## Aggiungi qualsiasi IA
 Manca un’IA? Se la sua azienda ha un indirizzo per app che funziona come quello di OpenAI, puoi aggiungerla qui. Il sito dell’azienda mostra l’indirizzo e ti dà la chiave.
 Scrivi il nome dell’IA e il suo indirizzo e vai avanti. Poi incolla la tua chiave e tocca Prova e salva.
@@ -127,7 +131,7 @@ CollabRater prova la chiave prima di salvarla.
 ## Dove trovare ogni chiave
 Gemini: aistudio.google.com/apikey. Gratis fuori da Europa, Regno Unito e Svizzera.
 GPT-OSS 20B: console.groq.com/keys. Gratis. L’azienda è Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratis, ma chiede il tuo numero di telefono.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratis, con accesso tramite Google.
 ChatGPT: platform.openai.com/api-keys. Paghi OpenAI.
 Claude: platform.claude.com/settings/keys. Paghi Anthropic.
@@ -383,7 +387,7 @@ Il riquadro sotto la casella del messaggio ti avvisa quando restano cinque messa
 ## Come si conta il tempo attivo
 Il tempo conta mentre chatti, una volta sola per tutto. Un’ora con trenta bot è sempre un’ora. Va in pausa quando non succede nulla per 10 minuti. Leggere le vecchie chat e i piani è sempre possibile, anche quando le ore sono finite.
 ## Che cosa ti dà il piano a pagamento
-Il piano a pagamento non ha limiti di tempo, non ha il tetto di 20 messaggi al giorno, non ha annunci e ha posto per otto IA al tavolo invece di tre. Apri Impostazioni e poi Piani per vedere il prezzo. Lo store mostra il totale esatto prima che tu paghi. Il prezzo copre il servizio di CollabRater, non i modelli di IA. Le aziende di IA stabiliscono comunque i propri limiti e costi.
+Il piano a pagamento non ha limiti di tempo, non ha il tetto di 20 messaggi al giorno, non ha annunci e ha posto per tutte le IA che vuoi al tavolo invece di tre. Apri Impostazioni e poi Piani per vedere il prezzo. Lo store mostra il totale esatto prima che tu paghi. Il prezzo copre il servizio di CollabRater, non i modelli di IA. Le aziende di IA stabiliscono comunque i propri limiti e costi.
 ## Disdire
 Disdici nello store in cui hai pagato. Tieni il piano a pagamento fino alla fine del mese. Eliminare il tuo account CollabRater non ferma i pagamenti dello store, quindi disdici prima lì.
 

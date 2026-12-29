@@ -69,7 +69,7 @@ Malé tváre hore majú rovnaké farby. Sú nakreslené, nie sú to skutoční �
 Ak chceš zmeniť farbu AI, otvor ponuku, ťukni na meno AI pod Okrúhlym stolom, ťukni na Farba a vyber jednu zo 160. Ak chceš vidieť farbu každého chatbota, otvor ponuku, ťukni na Viac a potom na Farby chatbotov. Správy, ktoré už napísala, si nechajú farbu, ktorú mali.
 Keď sú si dve AI pri stole podobné, aplikácia jednu zosvetlí a druhú stmaví. Pri troch a viacerých ťa požiada, o výber inej farby pre jednu z nich. Keď z chatu odídeš, každá AI dostane späť svoju vlastnú farbu.
 ## Pridanie alebo odstránenie AI
-Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Bezplatný program má pre AI tri miesta, platený program osem.
+Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Bezplatný program má pre AI tri miesta, platený program toľko, koľko chceš.
 ## Štyri tlačidlá pod menom AI
 Otvor ponuku a ťukni na meno AI pod Okrúhlym stolom. Rozbalia sa štyri tlačidlá. Uvidíš ich aj po otvorení rámčeka AI.
 Pokyny: povedz AI, akú má v tomto čete úlohu.
@@ -94,16 +94,20 @@ SEA-LION v4: jazyky, všeobecné použitie. Príklad: písať po thajsky, indon�
 Sú to všeobecné silné stránky, nie sľuby. Každá AI sa môže mýliť, preto over, na čom záleží.
 V práve a medicíne je odpoveď len východiskový bod. Opýtaj sa právnika alebo lekára.
 ## AI s bezplatným kľúčom
-Každá AI potrebuje kľúč a niektoré firmy ho dávajú zadarmo. V Spojených štátoch môžeš získať bezplatné kľúče pre Gemini, GPT-OSS 20B a Mistral Small. V Európe, Spojenom kráľovstve a Švajčiarsku sú to GPT-OSS 20B a Mistral Small. V juhovýchodnej Ázii je k dispozícii aj SEA-LION. V zozname Vyber si AI je ich ďalších desať. Každá má označenie Zadarmo.
+Každá AI potrebuje kľúč a niektoré firmy ho dávajú zadarmo. „Vyber si AI“ ich ukáže všetky v bezplatnom zozname podľa oblastí. V Európe, Spojenom kráľovstve a Švajčiarsku na to Google bezplatný kľúč nedáva, preto je tam Gemini v platenom zozname.
 Bezplatné kľúče majú limity, ktoré určuje firma. Keď sa niektorý vyčerpá, počkaj alebo použi inú AI.
-Google a Mistral môžu to, čo píšeš s bezplatným kľúčom, použiť na zlepšenie svojich AI. Neposielaj im nič súkromné.
+Google môže to, čo píšeš s bezplatným kľúčom, použiť na zlepšenie svojich AI. Neposielaj mu nič súkromné.
 ## Platené AI
 ChatGPT, Claude a Perplexity ti účtujú to, čo využiješ so svojím kľúčom. V Európe, Spojenom kráľovstve a Švajčiarsku to robí aj Gemini. Platíš priamo tej firme. CollabRater k tomuto účtu nič nepridáva. Väčšina ostatných AI v zozname tiež stojí peniaze.
 ## Vyber si AI
 Ťukni pod Okrúhlym stolom na Vyber si AI. Zboku sa vysunie zoznam. Hore začiarkni AI, ktoré chceš mať pri stole.
-Pod nimi sú všetky ostatné AI. Ťukni na oblasť a uvidíš iba AI odtiaľ. Zapni Len s bezplatným kľúčom a uvidíš iba bezplatné.
+Pod nimi sú všetky ostatné AI. Ťukni na oblasť a uvidíš iba AI odtiaľ. Bezplatné sú hore a platené dole.
 Ťukni na AI, získaj jej kľúč, vlož ho a ťukni na Vyskúšať a uložiť. Ak je stôl plný, najprv odstráň inú AI.
 CollabRater nie je firma vyrábajúca AI a za služby AI neplatí. Prípadné poplatky sú medzi tebou a tou firmou.
+## Naplánované úlohy
+CollabRater to urobí v tom čase, ak je aplikácia otvorená. Ak je zatvorená, urobí to pri ďalšom otvorení. Odpoveď je v novom čete.
+## Osobné financie
+Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.
 ## Pridať akúkoľvek AI
 Chýba niektorá AI? Ak má jej firma adresu pre aplikácie, ktorá funguje ako adresa OpenAI, môžeš ju pridať tu. Adresu aj kľúč nájdeš na webe firmy.
 Napíš názov AI a jej adresu a pokračuj. Potom vlož svoj kľúč a ťukni na Vyskúšať a uložiť.
@@ -127,7 +131,7 @@ CollabRater kľúč vyskúša, skôr než ho uloží.
 ## Kde získaš jednotlivé kľúče
 Gemini: aistudio.google.com/apikey. Zadarmo mimo Európy, Spojeného kráľovstva a Švajčiarska.
 GPT-OSS 20B: console.groq.com/keys. Zadarmo. Firma sa volá Groq.
-Mistral Small: console.mistral.ai/api-keys. Zadarmo, ale chce tvoje telefónne číslo.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Zadarmo, s prihlásením cez Google.
 ChatGPT: platform.openai.com/api-keys. Platíš firme OpenAI.
 Claude: platform.claude.com/settings/keys. Platíš firme Anthropic.
@@ -383,7 +387,7 @@ Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo mene
 ## Ako sa počíta aktívny čas
 Čas sa počíta, keď četuješ, raz za všetko. Hodina s tridsiatimi botmi je stále jedna hodina. Zastaví sa, keď sa 10 minút nič nedeje. Čítať staré čety a plány môžeš vždy, aj keď hodiny došli.
 ## Čo ti dáva platený program
-Platený program nemá časový limit, denný strop 20 správ ani reklamy a pri stole má miesto pre osem AI namiesto troch. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
+Platený program nemá časový limit, denný strop 20 správ ani reklamy a pri stole má miesto pre toľko AI, koľko chceš, namiesto troch. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
 ## Zrušenie
 Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
 

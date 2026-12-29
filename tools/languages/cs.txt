@@ -17,7 +17,7 @@
 17|Měsíc
 18|Rok
 19|Než začneš
-20|CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy komukoli. Chaty kontrolujeme kvůli bezpečnosti. Pokud uvidíme vážné riziko, může zprávy posoudit člověk a můžeme je oznámit policii nebo jinému úřadu. CollabRater není tísňová služba a nesleduje každý chat. Pokud jsi v nebezpečí ty nebo někdo jiný, zavolej na místní tísňovou linku.
+20|CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy komukoli. Chaty kontrolujeme kvůli bezpečnosti. Pokud uvidíme vážné riziko, zaznamenáme jen jeho druh, nikdy tvá slova. Tento záznam může posoudit člověk a můžeme to oznámit policii nebo jinému úřadu. CollabRater není tísňová služba a nesleduje každý chat. Pokud jsi v nebezpečí ty nebo někdo jiný, zavolej na místní tísňovou linku.
 21|CollabRater je poskytovatel služby, ne firma vyvíjející AI. Za modely AI si nic neúčtujeme a každá firma s AI si stanovuje vlastní limity.
 22|Souhlasím
 23|Jaký máš e-mail?
@@ -164,7 +164,7 @@
 166|Je to jen návrh a takové kontroly se často pletou.
 168|Nejdelší odpověď, v tokenech
 169|Střední
-170|Využil jsi dnešních 20 zpráv s omezenými AI zdarma. Je to vlastní limit CollabRateru a obnoví se o půlnoci. S vlastním klíčem můžeš pokračovat.
+170|Vyčerpal jsi dnešních 20 zpráv. O půlnoci začínají znovu. Placený tarif nemá limit.
 171|Mírné
 172|Model
 173|Kolik stál tento měsíc
@@ -663,3 +663,18 @@
 606|Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.
 607|Jen obrázky a diagramy, jako soubory
 608|Obrázek je zkopírovaný. Teď ho můžeš vložit.
+671|Blízký východ
+672|Naplánované úkoly
+673|Co mají AI udělat?
+674|Kdy
+675|Jednou
+676|Každý den
+677|Každý týden
+678|CollabRater to udělá v tu dobu, pokud je aplikace otevřená. Když je zavřená, udělá to při dalším otevření. Odpověď je v novém chatu.
+679|Osobní finance
+680|Částka
+681|Za co?
+682|Příjem
+683|Výdaj
+684|Zbývá tento měsíc
+685|Vidíš to jen ty. Zůstává to v tomto zařízení a žádná AI to nečte.

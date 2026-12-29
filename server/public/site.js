@@ -114,6 +114,17 @@ onClick('unblock', async () => {
   show('email');
   say(T('unblocked'));
 });
+document.querySelectorAll('.leave').forEach((button) => button.addEventListener('click', () => busy(button, async () => {
+  if (button.dataset.sure !== 'yes') {
+    button.dataset.sure = 'yes';
+    button.textContent = T('deleteQuestion');
+    return;
+  }
+  await call('POST', '/v1/leave', { ticket });
+  ticket = null;
+  $('goneMore').textContent = '';
+  show('gone');
+})));
 const leave = () => { token = null; me = null; store.set('token', null); show('welcome'); };
 onClick('out', async () => { await call('POST', '/v1/sign-out', {}); leave(); });
 onClick('everywhere', async () => { await call('POST', '/v1/sign-out-everywhere', {}); leave(); });
