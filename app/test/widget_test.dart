@@ -1871,6 +1871,44 @@ void main() {
       await close(tester, world);
     });
 
+    test('LIST-81 the AI that takes a place knows the whole conversation, and the text stays with the AI and the table', () async {
+      final sent = <String>[];
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"claude-haiku-5-5"}]}')), 200);
+            final body = await b.bytesToString();
+            sent.add('${r.url.host} $body');
+            final text = body.contains('You check a chat for safety') ? '{"level":"green","category":"none"}' : 'I have read it all.';
+            return sse([{'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': text}}]);
+          }));
+      await w.addKey('claude', 'k');
+      w.settings.watchdog = false;
+      final c = w.current!
+        ..seats = [Seat('perplexity'), Seat('chatgpt'), Seat('gemini', job: 'Check the numbers')]
+        ..lead = 'gemini';
+      c.messages.addAll([
+        Message(who: 'user', name: '', text: 'Where do we open the bakery?'),
+        Message(who: 'perplexity', name: 'Perplexity', text: 'Perplexity found Maple Street.'),
+        Message(who: 'chatgpt', name: 'ChatGPT', text: 'ChatGPT likes River Road.'),
+        Message(who: 'gemini', name: 'Gemini', text: 'Gemini counted 4,217 people a day.'),
+      ]);
+      w.replaceAi(c, 'gemini', 'claude');
+      expect([for (final x in c.seats) x.ai], ['perplexity', 'chatgpt', 'claude']);
+      expect(c.seats.last.job, 'Check the numbers');
+      // The text of the AI that left stays, with its own name, at its own place in the conversation.
+      final old = c.messages.singleWhere((m) => m.who == 'gemini');
+      expect((old.name, old.text), ('Gemini', 'Gemini counted 4,217 people a day.'));
+      await w.send('What do we know so far?', to: 'claude');
+      final got = sent.lastWhere((x) => x.contains("Write Claude's next message") || x.contains("Write Claude\\'s next message"));
+      expect(got, startsWith('api.anthropic.com'));
+      for (final words in ['User: Where do we open the bakery?', 'Perplexity: Perplexity found Maple Street.', 'ChatGPT: ChatGPT likes River Road.', 'Gemini: Gemini counted 4,217 people a day.']) {
+        expect(got, contains(words), reason: 'the new AI has to know this');
+      }
+      // The same after the app was closed.
+      final back = Chat.fromJson((jsonDecode(jsonEncode(c.toJson())) as Map).cast());
+      expect(back.messages.singleWhere((m) => m.who == 'gemini').text, old.text);
+      expect(back.seats.last.ai, 'claude');
+    });
+
     test('LIST-21 every AI has a face', () {
       for (final a in everyAi) {
         expect(File('assets/faces/${a.id}.png').existsSync(), isTrue, reason: a.id);
