@@ -89,3 +89,8 @@ jobs:
       # Reads the app's Android code and the test for Google's phones, and stops before an app is put together.
       - run: ./gradlew --no-daemon app:compileDebugKotlin app:compileDebugAndroidTestJavaWithJavac app:mergeDebugAndroidTestAssets app:checkDebugAndroidTestDuplicateClasses app:mergeExtDexDebugAndroidTest -Ptarget="$PWD/../integration_test/phones_test.dart"
         working-directory: app/android
+      # The last steps before an Android copy is put together: every part fits with the others and nothing needed is thrown out.
+      - run: flutter build apk --release --config-only --target-platform android-arm,android-arm64
+        working-directory: app
+      - run: ./gradlew --no-daemon app:processReleaseMainManifest app:mergeReleaseNativeLibs app:minifyReleaseWithR8 -Ptarget-platform=android-arm,android-arm64
+        working-directory: app/android

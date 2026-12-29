@@ -29,3 +29,11 @@ A test that was not run is not a pass. Newest first.
 - 21 fixes looked for in two versions with tools/check_fixes.py: in Carl's installed copy (e3b60d8) 0 of 21, in 6fea132 21 of 21.
 - App tests 149 of 149 and voice tests 5 of 5 on 6fea132 (Linux).
 - This shows the code is there. It does not show that it works on Carl's tablet.
+
+## Video call window, Dec 29, 2026
+
+- App tests 154 of 154 on Linux, 5 of them new. The window was opened in all 33 languages at two widths.
+- Real call through the app's own window on a GitHub test computer (Linux): one tapped Start, the other pasted the invitation and tapped Join. Both saw and heard each other. The microphone button silenced it, and hanging up was noticed.
+- Android and Windows code compiles with the video engine in it.
+- NOT tested: a phone or tablet, a real camera, two homes. The test copy has no server, so its call window says that calls don't work yet.
+- Before the server is switched on: the privacy text still says no call goes through B². It has to name the relay and the server's part, in 33 languages.

@@ -34,6 +34,12 @@ CHECKS = [
     ('"I already have an account" works', has('app/lib/api.dart', r'so everyone gets a code')),
     ('Help names the buttons right, checked by a program', has('tools/check_help_buttons.py', r'.')),
     ('The app shows when it was made', has('app/lib/screen.dart', r"Key\('madeOn'\)")),
+    ('A video call button in the menu', has('app/lib/screen.dart', r"t\.ownCall, 'call'\)")),
+    ('A video call window with picture, sound and hang up', has('app/lib/media.dart', r"class OwnCallTool.*callMic.*callCamera.*callHangUp")),
+    ('Permission for the camera on Android', has('app/platform/android/AndroidManifest.xml', r'permission\.CAMERA')),
+    ('Permission for the camera on Apple', has('tools/make_apple.py', r'NSCameraUsageDescription')),
+    ('The words of the call in all 33 languages', lambda r: sum('"callHangUp"' in p.read_text() for p in (r / 'app/lib/l10n').glob('app_*.arb')) == 33),
+    ("The server's part of the call", has('server/src/calls.js', r'class Room')),
     ('Only you can mark a line as done', has('tools/check_done.py', r'.')),
 ]
 old, new = Path(sys.argv[1]), Path(sys.argv[2])
