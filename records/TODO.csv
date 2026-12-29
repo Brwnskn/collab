@@ -53,3 +53,5 @@ no,group,what,how_carl_checks,refs,proof,carl_saw_it
 52,Not built yet. My work,Kindle (Amazon Fire) tablets,Install it from Amazon and open it.,MVP,,
 53,Not built yet. My work,Tested on old and new phones with Google’s test phones,Look at the pictures from each phone.,MVP,,
 54,Not built yet. My work,"AIs from the Middle East, Africa and South America",Those regions have a button in the AI list.,MVP,,
+55,Not built yet. My work,"Video calls inside the app, up to 4 people. The engine is written and tested in calls/. Still missing: the button, the call screen, camera and microphone permission, and the words in 33 languages",Call your other device from inside the app. You see and hear each other.,D05,,
+56,Not built yet. My work,Video calls with more than 4 people,Five people see each other in one call.,D05,,

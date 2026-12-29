@@ -15,3 +15,11 @@ A test that was not run is not a pass. Newest first.
 | never | Web search with a real key in the finished app | NOT TESTED. Carl's try on Dec 29 with the older copy FAILED | - |
 | never | Real purchase, real email, real server | BLOCKED, needs accounts | - |
 | never | Backup moved between two real devices | NOT TESTED | - |
+
+## Video calls, Dec 29, 2026
+
+- Server: 72 of 72 pass, 6 of them new for calls, one over a real connection.
+- Pieces: 12 of 12 pass.
+- Real call on a GitHub test computer (Linux), with the real engine and our real server: three people, two of them sending. Everyone got moving picture and sound, first straight, then over a relay in the same call. One hung up and the others noticed. The picture was the computer's screen and the sound a test tone, all on one computer.
+- Found by this test and gone around: on Windows and Linux the engine ignores a change of path and keeps only the last relay address of a list.
+- NOT tested: phones, tablets, Windows, Apple, a real camera or microphone, two different networks, Cloudflare itself.
