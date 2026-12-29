@@ -27,3 +27,4 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0}dt{color:va
 a{color:var(--go);font-weight:600}ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}h3{font-size:17px;margin:0 0 4px}
 .pick{margin-inline-start:auto;font-size:16px;font-weight:400}.pick select{width:auto;max-width:44vw;min-height:44px}
 .away{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+th,td{overflow-wrap:anywhere;hyphens:auto}button{overflow-wrap:anywhere}

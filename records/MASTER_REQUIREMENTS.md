@@ -1,5 +1,5 @@
 # Requirements
-The last full app test run was commit 6127cac: 99 of 99 passed. Later commits changed words, languages and the phone's bottom row, and have not been tested, because GitHub is blocked.
+The last full app test run was on Dec 28, 2026: 131 of 131 passed on GitHub. Server: 66 of 66.
 
 | ID | Requirement | Status |
 | --- | --- | --- |
@@ -12,19 +12,19 @@ The last full app test run was commit 6127cac: 99 of 99 passed. Later commits ch
 | R07 | Finished work opens and closes by itself, and is kept | TEST PASSED (automated) |
 | R08 | Email, connections and call buttons | TEST PASSED (automated) |
 | R09 | Plus button with all tools | TEST PASSED (automated) |
-| R10 | Talk behind the microphone on Android | INDEPENDENT REVIEW REQUIRED |
-| R11 | Talk on Windows | NOT STARTED |
+| R10 | Talk behind the microphone on Android | TEST PASSED (automated, pretend microphone) |
+| R11 | Talk on Windows | WRITTEN, COMPILED ON REAL WINDOWS, NOT TRIED WITH A MICROPHONE |
 | R12 | Download folders | TEST PASSED (automated and pretend phone) |
 | R13 | Clear font and font choice | TEST PASSED (automated) |
 | R14 | 10 hours a week, 20 messages a day, pause after 10 minutes | TEST PASSED (automated) |
 | R15 | Safety checks and crisis help | TEST PASSED (automated) |
 | R16 | Backup, locked and without keys | TEST PASSED (automated) |
-| R17 | 33 languages in full | IN PROGRESS |
-| R18 | Language chosen before registration | IMPLEMENTED — NOT TESTED |
-| R19 | Terms acceptance recorded on the server | NOT STARTED |
-| R20 | 60-second recovery and suggested replacement | NOT STARTED |
+| R17 | 33 languages in full | WRITTEN IN FULL, NOT READ BY FLUENT READERS |
+| R18 | Language chosen before registration | TEST PASSED (automated) |
+| R19 | Terms acceptance recorded on the server | TEST PASSED (automated) |
+| R20 | 60-second recovery and suggested replacement | TEST PASSED (automated) |
 | R21 | Android 9 and newer (Carl changed it from Android 7 on Dec 28, 2026) | IMPLEMENTED, NOT TESTED (Android 7 and 15 passed on pretend phones before) |
 | R22 | Windows 10 and newer | TEST PASSED (automated only) |
-| R23 | iPhone, iPad, Mac | BLOCKED (old code, needs an Apple account) |
-| R24 | Payments | BLOCKED (needs accounts) |
+| R23 | iPhone, iPad, Mac | WRITTEN, CHECKED BY APPLE'S COMPILER, NEEDS AN APPLE ACCOUNT |
+| R24 | Payments | WRITTEN, TESTED WITH PRETEND STORES, NEEDS THE STORE ACCOUNTS |
 | R25 | The real server | BLOCKED (needs Carl's accounts) |

@@ -12,13 +12,13 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F07 | Turkish missing | FIXED, NOT READ | Same count. |
 | F08 | Ukrainian missing | FIXED, NOT READ | Same count. |
 | F09 | Asian languages incomplete | FIXED, NOT READ | Same count for every Asian language. |
-| F10 | English shown instead of the user's language | WRITTEN, NOT RUN | Dec 28, 2026: the writing editor showed English button names, in part or in full, in da et ga hi lt lv mt nl pl pt sl tr, and Simplified words for Traditional Chinese. Now in app/lib/editor_words.dart, with a test. The "Default" font label now uses a translated word. Runs in the next build. |
+| F10 | English shown instead of the user's language | FIXED, NOT READ | The writing editor names its buttons in every language (app/lib/editor_words.dart). Test passes, run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
 | F11 | Help incomplete | FIXED, NOT READ | 130 topics and 100 tips in all 33. |
-| F12 | Language before registration | IMPLEMENTED, NOT TESTED | The app follows the device. A test for all 33 is written but has not run: GitHub is blocked (Q03). |
-| F13 | Damaged AI answers | SERVER PASSED, APP NOT RUN | A server test with four kinds of broken answers passes. The app side is written, with tests that run in the next build. |
-| F14 | 60-second connection rule | WRITTEN, NOT RUN | Busy AIs and failed connections are tried again for up to 60 seconds in all (keepTrying in ai.dart). Wrong keys, empty accounts and day limits are not. Stop ends it at once. Tests run in the next build. |
-| F15 | Suggest another AI, free first | IMPLEMENTED, NOT TESTED | A failed answer now offers Replace, free AIs first, and asks for a yes. Nothing switches by itself. Test written, not run (Q03). |
-| F16 | Limits and cost notices | IMPLEMENTED, NOT TESTED | Shown at keys, plans, bots, and now when replacing an AI. |
+| F12 | Language before registration | TEST PASSED, AUTOMATED | The app follows the device before any email is asked for. Test passes, run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
+| F13 | Damaged AI answers | FIXED | Four kinds of broken answers on the server and six in the app. The app test had found a real crash in app/lib/ai.dart, now fixed. run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
+| F14 | 60-second connection rule | TEST PASSED, AUTOMATED | Tried again for up to 60 seconds in all (keepTrying in ai.dart), never for wrong keys, empty accounts or day limits. Stop ends it at once. run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
+| F15 | Suggest another AI, free first | TEST PASSED, AUTOMATED | A failed answer offers Replace, free AIs first, and asks for a yes. Nothing switches by itself. run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
+| F16 | Limits and cost notices | IMPLEMENTED, INDEPENDENT REVIEW REQUIRED | Shown at keys, plans, bots, and when replacing an AI. |
 | F17 | Who accepted which terms, kept on the server | FIXED ON THE SERVER | Table agreements, POST /v1/agree, deleted with the account; server test passes. The app side is written and runs in the next build. |
 | F18 | Plus menu | TEST PASSED, AUTOMATED | Every tool opened at three sizes. Pictures tested with a pretend company only. |
 | F19 | Store payments | OPEN: CODE WRITTEN, REAL VERIFICATION NEEDS EXTERNAL ACCOUNTS | Google Play, Apple and Microsoft on the server (server/src/stores.js) and in the app (app/lib/pay.dart, app/platform/windows/windows_help.cpp). Covers buying, restoring, renewal, cancelling, refunds, expiry, one purchase for one account, waiting payments. Tested with pretend stores. The Windows part also compiles and answers on a real Windows without a Store account. A Windows copy that is not from the Store uses the website's payment page. Never tried with a real store. |
@@ -29,5 +29,5 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F24 | Automatic language check | FIXED | tools/check_languages.py passes, and runs in the build checks. |
 | F25 | Free plan said 6 hours in English and German | FIXED | Now 10 hours everywhere. |
 | F26 | A new chat after a long one could show an error | FIXED | Automated test. |
-| F27 | Card asked for at sign-up | WRITTEN, NOT RUN | Removed everywhere, all 33 languages. Test runs in the next build. |
+| F27 | Card asked for at sign-up | FIXED | Removed everywhere, all 33 languages. The sign-up test passes, run 52447746898 on GitHub, Dec 28, 2026 (131 of 131 app tests pass). |
 | F28 | The website was in English only | CORRECTED, NOT READ BY FLUENT READERS | All 33 languages, from the app's own words (tools/make_web.py, server/public/words). A choice of language on every page. The owner's private dashboard stays in English. |

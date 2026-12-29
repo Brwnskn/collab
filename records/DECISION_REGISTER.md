@@ -16,7 +16,7 @@
 ## Waiting for Carl
 | No. | Question |
 | --- | --- |
-| Q03 | GitHub has stopped building: raise the spending limit, or wait for the free allowance? |
+| Q03 | Answered Dec 28, 2026: Carl made the repository public, so GitHub's tests are free. |
 
 ## More from Carl, Dec 28, 2026
 | No. | Decision |
@@ -36,3 +36,6 @@
 - **Dec 28, 2026, Carl:** We respect the privacy of our users and do not store their chats or backups. The app says so in Settings and every time someone makes a backup, in all 33 languages. Not built: CollabRater's own voice ("the voice of the table is the user") and showing chats inside the AI companies' own apps.
 - **Dec 28, 2026, Carl:** The app backs up by itself at the end of every conversation, when there is room. One locked file in Downloads/CollabRater/Backups, replaced each time; it starts once the user has chosen a backup password. Android 10 or newer and computers; not Android 9.
 - **Dec 28, 2026, Carl:** The app reminds people about backups daily (not every 7 days), only when something is new. Once automatic backups are on, the reminder is about a copy in the user's own cloud storage, because the automatic one is lost with the device.
+- **Dec 28, 2026, Carl:** ChatGPT audits line by line and gives files, lines and corrections. Claude makes the fixes and does all GitHub and Flutter testing. ChatGPT confirms. One shared failure list. Nothing is marked fixed without proof.
+- **Dec 28, 2026, Carl:** No app is built until everything is complete and he says go. Tests are allowed.
+- **Dec 28, 2026, Carl:** Everything is in all 33 languages, the website and the devices' own questions too.
