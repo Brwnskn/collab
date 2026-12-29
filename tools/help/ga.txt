@@ -21,7 +21,7 @@ Ná scríobh aon rud príobháideach. Le heochair saor in aisce, féadfaidh an c
 5. Déan cúltaca, ansin tabhair ar ais é.
 6. Cas an fón ar a thaobh, agus bain triail as an gcuma dhorcha agus as téacs níos mó.
 7. Léigh na roghchláir, an chabhair agus na téarmaí i do theanga. Scríobh síos gach focal atá mícheart, aisteach nó fós i mBéarla.
-Ar Android amháin a oibríonn comhrá gutha leis na IS, an meascthóir agus na heagarthóirí fuaime agus físe faoi láthair.
+Oibríonn comhrá gutha leis na IS gach áit seachas ar Linux. Ar Android amháin a oibríonn an meascthóir agus na heagarthóirí fuaime agus físe faoi láthair.
 ## Conas fadhb a thuairisciú
 Seol teachtaireacht chuig Carl ar an mbealach céanna a bhfuair tú an chóip seo, ceann do gach fadhb. Ní thuairiscíonn an aip aon rud uaithi féin. Inis dó:
 1. Cad a rinne tú agus cad a tharla.
@@ -325,7 +325,7 @@ Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá
 4. In Zoom, cóipeáil nasc an chuiridh agus seol chuig na daoine eile é.
 Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá zoom.us ann. Greamaigh in CollabRater é agus tapáil Glac páirt sa ghlao.
 ## Labhair os ard le do chuid IS
-Oibríonn sé seo ar ghutháin agus ar tháibléid Android.
+Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé ar Linux.
 1. Tapáil an micreafón agus roghnaigh Caint.
 2. Abair an rud atá uait. Nuair a stopann tú de bheith ag caint, seoltar é.
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.

@@ -21,7 +21,7 @@ No escribas nada privado. Con una clave gratis, la empresa puede usar lo que esc
 5. Haz una copia de seguridad y luego restáurala.
 6. Pon el teléfono de lado y prueba el modo oscuro y el texto más grande.
 7. Lee los menús, la ayuda y las condiciones en tu idioma. Anota cada palabra incorrecta, rara o que siga en inglés.
-La conversación por voz con las IA, el mezclador y los editores de sonido y de vídeo funcionan por ahora solo en Android.
+La conversación por voz con las IA funciona en todas partes menos en Linux. El mezclador y los editores de sonido y de vídeo funcionan por ahora solo en Android.
 ## Cómo avisar de un problema
 Envía un mensaje a Carl por el mismo medio por el que recibiste esta copia, uno por cada problema. La app no avisa de nada por sí sola. Dile:
 1. Qué hiciste y qué pasó.
@@ -325,7 +325,7 @@ Para unirte a la llamada de otra persona, copia el enlace de la invitación. Con
 4. En Zoom, copia el enlace de invitación y envíalo a los demás.
 Para unirte a la llamada de otra persona, copia el enlace de la invitación. Contiene zoom.us. Pégalo en CollabRater y toca Unirse a la llamada.
 ## Hablar con tus IA
-Esto funciona en teléfonos y tabletas Android.
+Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
 1. Toca el micrófono y elige Hablar.
 2. Di lo que quieras. Cuando dejas de hablar, se envía.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.

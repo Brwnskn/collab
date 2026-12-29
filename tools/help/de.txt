@@ -21,7 +21,7 @@ Gib nichts Privates ein. Bei einem kostenlosen Schlüssel darf das Unternehmen d
 5. Mach eine Sicherung und stelle sie wieder her.
 6. Dreh dein Handy quer und probiere das dunkle Design und größere Schrift aus.
 7. Lies die Menüs, die Hilfe und die Bedingungen in deiner Sprache. Notiere jedes Wort, das falsch, seltsam oder noch auf Englisch ist.
-Sprachgespräche mit den KIs, das Mischpult sowie der Ton- und der Videoeditor funktionieren vorerst nur auf Android.
+Sprachgespräche mit den KIs funktionieren überall außer auf Linux. Das Mischpult sowie der Ton- und der Videoeditor funktionieren vorerst nur auf Android.
 ## So meldest du ein Problem
 Schick Carl eine Nachricht auf demselben Weg, auf dem du diese Version bekommen hast, für jedes Problem eine eigene. Die App meldet von selbst nichts. Schreib ihm:
 1. Was du gemacht hast und was passiert ist.
@@ -323,7 +323,7 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 4. Kopiere in Zoom den Einladungslink und schick ihn den anderen.
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
 ## Mit deinen KIs sprechen
-Das geht auf Android-Handys und -Tablets.
+Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
 1. Tippe auf das Mikrofon und wähle „Sprechen“.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.

@@ -21,7 +21,7 @@ CollabRater ei võta testis vastu ühtegi makset, isegi kui valid tasulise paket
 5. Tee varukoopia ja taasta see seejärel.
 6. Pööra telefon külili ning proovi tumedat režiimi ja suuremat teksti.
 7. Loe menüüsid, abi ja tingimusi oma keeles. Märgi üles iga sõna, mis on vale, imelik või ikka veel inglise keeles.
-Häälvestlus TI-dega, mikser ning heli- ja videoredaktor töötavad praegu ainult Androidis.
+Häälvestlus TI-dega töötab kõikjal peale Linuxi. Mikser ning heli- ja videoredaktor töötavad praegu ainult Androidis.
 ## Kuidas probleemist teatada
 Saada Carlile sõnum samal viisil, nagu selle koopia said, iga probleemi kohta eraldi. Rakendus ise ei teata midagi. Ütle talle:
 1. Mida sa tegid ja mis juhtus.
@@ -325,7 +325,7 @@ Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on teams.microsof
 4. Kopeeri Zoomis kutse link ja saada see teistele.
 Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on zoom.us. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
 ## Räägi oma TI-dega valjusti
-See töötab Androidi telefonides ja tahvelarvutites.
+See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei tööta.
 1. Puuduta mikrofoni ja vali Räägi.
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.

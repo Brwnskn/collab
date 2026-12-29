@@ -21,7 +21,7 @@ Don’t type anything private. With a free key, the company may use what you typ
 5. Make a backup, then restore it.
 6. Turn your phone sideways, and try dark mode and larger text.
 7. Read the menus, Help and terms in your language. Note every word that is wrong, strange or still in English.
-Talking with the AIs by voice, the mixer and the sound and video editors work only on Android for now.
+Talking with the AIs by voice works everywhere except on Linux. The mixer and the sound and video editors work only on Android for now.
 ## How to report a problem
 Send Carl a message the same way you got this copy, one message for each problem. The app reports nothing by itself. Tell him:
 1. What you did, and what happened.
@@ -339,7 +339,7 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 4. In Zoom, copy the invitation link and send it to the others.
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
 ## Talk with your AIs
-This works on Android phones and tablets.
+This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
 1. Tap the microphone and choose Talk.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.

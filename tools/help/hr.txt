@@ -21,7 +21,7 @@ Ne piši ništa privatno. Uz besplatan ključ tvrtka može koristiti ono što na
 5. Napravi sigurnosnu kopiju, a zatim je vrati.
 6. Okreni telefon vodoravno te isprobaj tamni način i veći tekst.
 7. Pročitaj izbornike, pomoć i uvjete na svom jeziku. Zapiši svaku riječ koja je pogrešna, čudna ili još na engleskom.
-Glasovni razgovor s AI, mikser te uređivači zvuka i videa zasad rade samo na Androidu.
+Glasovni razgovor s AI radi svugdje osim na Linuxu. Mikser te uređivači zvuka i videa zasad rade samo na Androidu.
 ## Kako prijaviti problem
 Pošalji Carlu poruku istim putem kojim je stigla ova kopija, za svaki problem posebno. Aplikacija sama ništa ne prijavljuje. Reci mu:
 1. Koji su bili tvoji koraci i što se dogodilo.
@@ -325,7 +325,7 @@ Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži teams.m
 4. U Zoomu kopiraj poveznicu pozivnice i pošalji je ostalima.
 Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži zoom.us. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
 ## Razgovaraj naglas sa svojim AI
-Ovo radi na Android telefonima i tabletima.
+Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
 1. Dodirni mikrofon i odaberi Razgovaraj.
 2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.

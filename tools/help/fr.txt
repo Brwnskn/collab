@@ -21,7 +21,7 @@ N’écris rien de privé. Avec une clé gratuite, l’entreprise peut utiliser 
 5. Fais une sauvegarde, puis restaure-la.
 6. Tourne ton téléphone sur le côté, et essaie le mode sombre et un texte plus grand.
 7. Lis les menus, l’aide et les conditions dans ta langue. Note chaque mot faux, étrange ou encore en anglais.
-La conversation vocale avec les IA, la table de mixage et les éditeurs de son et de vidéo marchent seulement sur Android pour l’instant.
+La conversation vocale avec les IA marche partout sauf sur Linux. La table de mixage et les éditeurs de son et de vidéo marchent seulement sur Android pour l’instant.
 ## Comment signaler un problème
 Envoie un message à Carl par le même moyen que celui par lequel tu as reçu cette copie, un message par problème. L’application ne signale rien d’elle-même. Dis-lui :
 1. Ce que tu as fait et ce qui s’est passé.
@@ -324,7 +324,7 @@ Pour rejoindre l’appel de quelqu’un d’autre, copie le lien de l’invitati
 4. Dans Zoom, copie le lien d’invitation et envoie-le aux autres.
 Pour rejoindre l’appel de quelqu’un d’autre, copie le lien de l’invitation. Il contient zoom.us. Colle-le dans CollabRater et touche Rejoindre l’appel.
 ## Parler avec tes IA
-Cela fonctionne sur les téléphones et tablettes Android.
+Cela marche sur Android, iPhone, iPad, Mac et Windows. Cela ne marche pas sur Linux.
 1. Touche le micro et choisis Conversation vocale.
 2. Dis ce que tu veux. Quand tu arrêtes de parler, c’est envoyé.
 3. Les IA répondent à voix haute, chacune avec sa propre voix. Puis c’est de nouveau à toi.

@@ -21,7 +21,7 @@ Skriv ikke noget privat. Med en gratis nøgle må firmaet måske bruge det, du s
 5. Lav en sikkerhedskopi, og gendan den bagefter.
 6. Vend telefonen på siden, og prøv mørk tilstand og større tekst.
 7. Læs menuerne, hjælpen og vilkårene på dit sprog. Notér hvert ord, der er forkert, mærkeligt eller stadig på engelsk.
-Samtale med AI’erne med stemmen, mixeren og lyd- og videoredigering virker foreløbig kun på Android.
+Samtale med AI’erne med stemmen virker overalt undtagen på Linux. Mixeren og lyd- og videoredigering virker foreløbig kun på Android.
 ## Sådan melder du et problem
 Send Carl en besked på samme måde, som du fik denne kopi, én besked for hvert problem. Appen melder ikke selv noget. Fortæl ham:
 1. Hvad du gjorde, og hvad der skete.
@@ -325,7 +325,7 @@ Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeh
 4. Kopier invitationslinket i Zoom, og send det til de andre.
 Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeholder zoom.us. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
 ## Tal med dine AI’er
-Det virker på Android-telefoner og Android-tablets.
+Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
 1. Tryk på mikrofonen, og vælg Tal sammen.
 2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.

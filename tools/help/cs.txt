@@ -21,7 +21,7 @@ Nepiš nic soukromého. S klíčem zdarma může společnost použít to, co pí
 5. Udělej zálohu a pak ji obnov.
 6. Otoč telefon na šířku a vyzkoušej tmavý režim a větší text.
 7. Přečti si nabídky, nápovědu a podmínky ve svém jazyce. Zapiš každé slovo, které je špatně, divné nebo pořád anglicky.
-Hlasový rozhovor s AI, mixážní pult a editory zvuku a videa zatím fungují jen na Androidu.
+Hlasový rozhovor s AI funguje všude kromě Linuxu. Mixážní pult a editory zvuku a videa zatím fungují jen na Androidu.
 ## Jak nahlásit problém
 Pošli Carlovi zprávu stejnou cestou, jakou k tobě přišla tato kopie, pro každý problém zvlášť. Aplikace sama nic nehlásí. Napiš mu:
 1. Jaké byly tvoje kroky a co se stalo.
@@ -325,7 +325,7 @@ Chceš-li se připojit k hovoru někoho jiného, zkopíruj odkaz z pozvánky. Ob
 4. V Zoomu zkopíruj odkaz na pozvánku a pošli ho ostatním.
 Chceš-li se připojit k hovoru někoho jiného, zkopíruj odkaz z pozvánky. Obsahuje zoom.us. Vlož ho do CollabRateru a klepni na Připojit se k hovoru.
 ## Mluvený rozhovor s AI
-Funguje to na telefonech a tabletech s Androidem.
+Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
 1. Klepni na mikrofon a zvol Rozhovor.
 2. Řekni, co chceš. Když přestaneš mluvit, odešle se to.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.

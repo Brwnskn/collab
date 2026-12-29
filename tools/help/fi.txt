@@ -21,7 +21,7 @@ CollabRater ei ota testissä vastaan maksuja, vaikka valitsisit maksullisen pake
 5. Tee varmuuskopio ja palauta se sitten.
 6. Käännä puhelin sivuttain ja kokeile tummaa tilaa ja suurempaa tekstiä.
 7. Lue valikot, ohje ja ehdot omalla kielelläsi. Kirjoita muistiin jokainen sana, joka on väärin, outo tai yhä englanniksi.
-Puhekeskustelu tekoälyjen kanssa, mikseri sekä ääni- ja videoeditori toimivat toistaiseksi vain Androidissa.
+Puhekeskustelu tekoälyjen kanssa toimii kaikkialla paitsi Linuxissa. Mikseri sekä ääni- ja videoeditori toimivat toistaiseksi vain Androidissa.
 ## Näin ilmoitat ongelmasta
 Lähetä Carlille viesti samaa kautta kuin sait tämän version, yksi viesti kustakin ongelmasta. Sovellus ei ilmoita mitään itse. Kerro hänelle:
 1. Mitä teit ja mitä tapahtui.
@@ -325,7 +325,7 @@ Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on te
 4. Kopioi Zoomissa kutsun linkki ja lähetä se muille.
 Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on zoom.us. Liitä se CollabRateriin ja napauta Liity puheluun.
 ## Puhu ääneen tekoälyillesi
-Tämä toimii Android-puhelimissa ja -tableteissa.
+Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxissa se ei toimi.
 1. Napauta mikrofonia ja valitse Puhu.
 2. Sano, mitä haluat. Kun lopetat puhumisen, se lähetetään.
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
