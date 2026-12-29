@@ -84,7 +84,6 @@
 84|Beweringen controleren
 85|Bezig met controleren…
 86|Kies je AI’s
-87|Kies een taak
 88|Sluiten
 89|Codecontrole
 90|Samenvoegen tot één antwoord
@@ -152,7 +151,6 @@
 152|Sleutels
 153|Scheldwoorden verbergen
 154|Groot
-155|Hoofd-AI
 156|Nog {messages} van 20 berichten vandaag / {hours} u {minutes} min deze week
 157|Licht
 158|Luisteren
@@ -164,7 +162,6 @@
 164|Laag
 165|Tekst aanwijzen die door een machine geschreven kan lijken
 166|Dit is een suggestie, en deze controles hebben het vaak mis.
-167|Hoofd-AI maken
 168|Langste antwoord, in tokens
 169|Gemiddeld
 170|Je hebt de 20 berichten van vandaag met de beperkte gratis AI’s gebruikt. Dit is een limiet van CollabRater zelf en begint om middernacht opnieuw. Met je eigen sleutel kun je doorgaan.
@@ -189,8 +186,8 @@
 189|Betaald abonnement: geen tijdslimiet
 190|Gebruik minstens 8 tekens.
 191|Plak je sleutel
-192|CollabRater geeft je AI’s één gedeelde ruimte om samen te werken. Ze zien elkaars antwoorden, een hoofd-AI spreekt namens de groep, en de wijzigingen die jij goedkeurt komen in één gedeeld plan.
-193|Kies er maximaal drie, in elke combinatie. Elke AI kan de hoofd-AI zijn, die namens de groep antwoordt.
+192|CollabRater geeft je AI’s één gedeelde plek om samen te werken. Ze zien elkaars antwoorden, elk spreekt voor zichzelf, en de wijzigingen die jij goedkeurt komen in één gedeeld plan.
+193|Kies je AI’s, in elke mix. Ze zijn allemaal gelijk en elk geeft je antwoord.
 194|Kies een abonnement om te zien wat je vandaag zou betalen.
 195|Aan het plan toevoegen
 196|Eén plan voor deze chat. De AI’s kunnen wijzigingen voorstellen, en er komt niets in zonder jouw goedkeuring.
@@ -236,7 +233,7 @@
 236|Teruggehaald: {count}
 237|Deze code controleren
 238|Extra rondes tussen de AI’s
-239|0 · De hoofd-AI antwoordt
+239|0 · Elke AI antwoordt één keer
 240|Advertenties
 241|Je eigen AI-sleutels gebruiken
 242|Beperkte gratis AI’s
@@ -269,13 +266,11 @@
 269|Dit is niet verstuurd. CollabRater mag niet worden gebruikt om iemand te bedreigen of om schade te plannen of te doen. Schrijf je een verhaal, dan kun je om de scène vragen zonder echte instructies.
 270|Dit is niet verstuurd, omdat het onze regel tegen haat overtreedt. Laat dat deel weg. Als dit blijft gebeuren, kan je account worden geschorst. Schrijf ons als je denkt dat dit een fout is.
 271|Betalen kan nog niet. Er is niets in rekening gebracht.
-272|Een hoofd-AI voorstellen voor:
-273|{name} is nu de hoofd-AI. Je kunt dit wijzigen.
 274|{old} heeft de limiet bereikt, dus {next} heeft het overgenomen. Deze chat gaat nu naar {next}.
 275|Tijdelijk
 276|Tijdelijke chat
 277|Deze chat wordt niet opgeslagen. Hij is weg als je de app sluit.
-278|De hoofd-AI de limiet laten bereiken
+278|Laat de eerste AI zijn limiet bereiken
 279|Testen en opslaan
 280|De uren van deze week opmaken
 281|De berichten van vandaag opmaken
@@ -366,7 +361,7 @@
 366|1. Tik op de knop hieronder. De sleutelpagina van {company} gaat open.\n2. Meld je daar aan of maak een account.\n3. Voeg een kaart of tegoed toe onder Billing. Zonder dat antwoordt de AI niet.\n4. Maak een nieuwe API-sleutel. Wordt er een naam gevraagd, typ dan CollabRater.\n5. Kopieer de sleutel meteen, want misschien zie je hem maar één keer.\n6. Kom hier terug, plak hem en tik op Testen en opslaan.
 367|Verbind minstens één AI om verder te gaan.
 368|Stel je team samen
-369|De hoofd-AI antwoordt namens de groep. Geef elke AI een taak als je wilt.
+369|Elke AI geeft je antwoord. Geef elk een taak als je wilt.
 370|Probeer het
 371|Stuur een echte vraag en kijk hoe je AI’s antwoorden.
 372|Wat zijn drie goedkope manieren om mijn eerste klanten te vinden?
@@ -459,7 +454,7 @@
 459|{n} seconden
 460|{n} minuten
 461|Vervangen
-462|De nieuwe AI neemt de plaats, de taak en de leiding over. Alles wat de oude schreef, blijft.
+462|De nieuwe AI neemt de plaats en de taak over. Alles wat de oude schreef, blijft.
 463|Geen andere AI is klaar. Voeg er eerst een sleutel voor toe.
 464|{ai} kreeg het laatste deel van dit gesprek, niet alles.
 465|Privé met {ai}
@@ -645,6 +640,11 @@
 660|CollabRater kan de camera of de microfoon niet gebruiken. Sta ze toe in de instellingen van je apparaat. Je kunt de anderen toch zien en horen.
 661|Videogesprekken in CollabRater hebben onze server nodig, en die draait nog niet. Gebruik tot die tijd Google Meet, Microsoft Teams of Zoom.
 662|Zodat de anderen je in een videogesprek kunnen zien. CollabRater bewaart er geen beelden van.
+663|Geen bron. Dit komt uit het geheugen van de AI, dus controleer het.
+664|Nu gratis voor iedereen. Niemand betaalt.
+665|CollabRater heeft nu een betaald plan
+666|Het betaalde plan kost {price} per maand. Je betaalt alleen als je het kiest. Het gratis plan blijft, met 10 uur per week.
+667|Zet betalen aan om het bericht te zien
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

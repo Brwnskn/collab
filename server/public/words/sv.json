@@ -73,7 +73,7 @@
 "paidShort": "Betalt abonnemang: ingen tidsgräns",
 "paidWith": "Betalt via: {store}",
 "payFailed": "Betalningen gick inte igenom. Försök igen om en stund.",
-"payFor": "CollabRater ger dina AI:er ett gemensamt utrymme att arbeta i. De ser varandras svar, en ledande AI talar för gruppen, och ändringarna du godkänner hamnar i en gemensam plan.",
+"payFor": "CollabRater ger dina AI:er en gemensam plats att arbeta på. De ser varandras svar, var och en talar för sig själv, och ändringarna du godkänner hamnar i en gemensam plan.",
 "payWaiting": "Betalningen håller fortfarande på att bekräftas. Den betalda planen öppnas så snart den har kommit.",
 "planPaid": "Abonnemang: betalt. Ingen tidsgräns, ingen gräns på 20 meddelanden om dagen, inga annonser.",
 "plansTitle": "Abonnemang",

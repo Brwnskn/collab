@@ -42,6 +42,8 @@ Future<void> main() async {
     recovery: const Duration(seconds: 60),
     onUnderage: session.blockForAge,
   );
+  // The testers get everything for free, until Carl starts selling.
+  if (_practice) workspace.selling = false;
   if (!_practice) {
     workspace.relay = Relay(Uri.parse(_server), () => session.token, http.Client.new);
     session.addListener(() => workspace.applyAccount(session.account));

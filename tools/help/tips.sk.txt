@@ -1,5 +1,5 @@
 Vyber si do jedného četu najviac tri AI, v ľubovoľnej kombinácii.
-Hlavná AI odpovedá za skupinu. Kedykoľvek ju môžeš zmeniť.
+Žiadna AI stôl nevedie. Každá odpovie a rozhoduješ ty.
 Daj každej AI pod Okrúhlym stolom vlastnú úlohu.
 Do spoločného plánu sa nič nedostane, kým to neschváliš.
 Opýtaj sa iba jednej AI: ťukni na jej rámček nad rozhovorom.
@@ -74,7 +74,7 @@ Nastav si limit výdavkov na webe každej firmy s AI.
 Veľké súbory stoja s vlastným kľúčom viac.
 Ďalšie kolá umožnia AI, aby to najprv prebrali.
 Viac ďalších kôl trvá dlhšie a s vlastným kľúčom stojí viac.
-Nevieš, kto má viesť? Nechaj CollabRater navrhnúť hlavnú AI.
+Pod odpoveďou nie je zdroj? Skôr než sa na ňu spoľahneš, opýtaj sa AI, odkiaľ to má.
 Bezplatné hodiny sa začínajú znova v pondelok.
 Bezplatné správy sa začínajú znova o polnoci.
 Aktívny čas sa zastaví, keď sa 10 minút nič nedeje.

@@ -84,7 +84,6 @@
 84|Provjeri tvrdnje
 85|Provjera…
 86|Odaberi svoje AI
-87|Odaberi zadatak
 88|Zatvori
 89|Pregled koda
 90|Spoji u jedan odgovor
@@ -152,7 +151,6 @@
 152|Ključevi
 153|Sakrij psovke
 154|Veliko
-155|Glavna AI
 156|Danas je ostalo {messages} od 20 poruka / Ovaj tjedan {hours} h {minutes} min
 157|Svijetlo
 158|Poslušaj
@@ -164,7 +162,6 @@
 164|Niska
 165|Ukaži na tekst koji može djelovati kao da ga je pisao stroj
 166|Ovo je prijedlog, a takve provjere često griješe.
-167|Postavi kao glavnu
 168|Najdulji odgovor, u tokenima
 169|Srednje
 170|Potrošio si današnjih 20 poruka s ograničenim besplatnim AI. To je CollabRaterovo vlastito ograničenje i obnavlja se u ponoć. S vlastitim ključem možeš nastaviti.
@@ -189,8 +186,8 @@
 189|Plaćeni paket: bez vremenskog ograničenja
 190|Upiši najmanje 8 znakova.
 191|Zalijepi svoj ključ
-192|CollabRater tvojim AI daje jedan zajednički prostor za rad. Vide odgovore jedne druge, glavna AI govori u ime skupine, a promjene koje odobriš idu u jedan zajednički plan.
-193|Odaberi do tri, u bilo kojoj kombinaciji. Svaka može biti glavna AI, koja odgovara u ime skupine.
+192|CollabRater tvojim AI-jevima daje jedno zajedničko mjesto za rad. Vide odgovore jedni drugih, svaki govori u svoje ime, a promjene koje odobriš idu u jedan zajednički plan.
+193|Odaberi svoje AI-jeve, u bilo kojoj kombinaciji. Svi su jednaki i svaki ti odgovara.
 194|Odaberi paket da vidiš koliko bi danas platio.
 195|Dodaj u plan
 196|Jedan plan za ovaj razgovor. AI mogu predlagati promjene, a ništa ne ulazi u njega dok ne odobriš.
@@ -236,7 +233,7 @@
 236|Vraćeno: {count}
 237|Pregledaj ovaj kod
 238|Dodatni krugovi između AI
-239|0 · Odgovara glavna AI
+239|0 · Svaki AI odgovara jednom
 240|Oglasi
 241|Koristi vlastite AI ključeve
 242|Ograničene besplatne AI
@@ -269,13 +266,11 @@
 269|Ovo nije poslano. CollabRater se ne smije koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Ako pišeš priču, možeš zatražiti scenu bez stvarnih uputa.
 270|Ovo nije poslano jer krši naše pravilo protiv mržnje. Izostavi taj dio. Ako se to nastavi, račun može biti suspendiran. Piši nam ako misliš da je riječ o pogrešci.
 271|Plaćanje još nije dostupno. Ništa ti nije naplaćeno.
-272|Predloži glavnu AI za:
-273|{name} je sada glavna AI. Možeš to promijeniti.
 274|{old} je dosegnula ograničenje, pa je preuzela {next}. Ovaj razgovor sada ide na {next}.
 275|Privremeno
 276|Privremeni razgovor
 277|Ovaj se razgovor ne sprema. Nestaje kad zatvoriš aplikaciju.
-278|Dovedi glavnu AI do ograničenja
+278|Neka prvi AI dosegne svoje ograničenje
 279|Isprobaj i spremi
 280|Potroši sate ovog tjedna
 281|Potroši današnje poruke
@@ -366,7 +361,7 @@
 366|1. Dodirni gumb ispod. Otvara se stranica s ključevima tvrtke {company}.\n2. Ondje se prijavi ili izradi račun.\n3. Dodaj karticu ili novac pod Billing. Bez toga AI ne odgovara.\n4. Izradi novi API ključ. Ako traži naziv, upiši CollabRater.\n5. Odmah kopiraj ključ jer ćeš ga možda vidjeti samo jednom.\n6. Vrati se ovamo, zalijepi ga i dodirni Isprobaj i spremi.
 367|Za nastavak poveži barem jednu AI.
 368|Složi svoj tim
-369|Glavna AI odgovara za skupinu. Ako želiš, svakoj daj zadatak.
+369|Svaki AI ti odgovara. Ako želiš, daj svakome zadatak.
 370|Isprobaj
 371|Pošalji pravo pitanje i gledaj kako tvoje AI odgovaraju.
 372|Koja su tri jeftina načina da dobijem prve kupce?
@@ -459,7 +454,7 @@
 459|{n} sekundi
 460|{n} minuta
 461|Zamijeni
-462|Nova AI preuzima mjesto, zadatak i vodstvo. Sve što je stara napisala ostaje.
+462|Novi AI preuzima mjesto i zadatak. Sve što je stari napisao ostaje.
 463|Nijedna druga AI nije spremna. Najprije nekoj dodaj ključ.
 464|{ai} ima najnoviji dio ovog razgovora, ne cijeli.
 465|Privatno s {ai}
@@ -641,6 +636,11 @@
 660|CollabRater ne može koristiti kameru ili mikrofon. Dopusti ih u postavkama svojeg uređaja. Ostale i dalje možeš vidjeti i čuti.
 661|Videopozivi u CollabRateru trebaju naš poslužitelj, a on još ne radi. Do tada koristi Google Meet, Microsoft Teams ili Zoom.
 662|Da te ostali vide u videopozivu. CollabRater ne čuva slike iz njega.
+663|Nema izvora. Ovo je iz pamćenja AI-ja, zato provjeri.
+664|Trenutačno besplatno za sve. Nitko ne plaća.
+665|CollabRater sada ima plaćeni plan
+666|Plaćeni plan stoji {price} mjesečno. Plaćaš samo ako ga odabereš. Besplatni plan ostaje, s 10 sati tjedno.
+667|Uključi plaćanje da vidiš poruku
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

@@ -37,6 +37,8 @@ tag = "calls"
 new_sqlite_classes = ["CallRoom"]
 
 [vars]
+# Everything is free for everyone while this says no. On the day Carl starts selling: take it out. Every app then shows a message first.
+SELLING = "no"
 # For people behind a strict wall, a relay passes the locked picture and sound on. Without these two, calls work without a relay.
 # TURN_KEY_ID, and the secret TURN_KEY. Both come from Cloudflare, under Realtime, TURN.
 ALLOWED_COUNTRIES = "US"

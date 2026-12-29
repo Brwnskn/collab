@@ -84,7 +84,6 @@
 84|Comprobar las afirmaciones
 85|Comprobando…
 86|Elige tus IA
-87|Elige una tarea
 88|Cerrar
 89|Revisión de código
 90|Combinar en una sola respuesta
@@ -152,7 +151,6 @@
 152|Claves
 153|Ocultar palabrotas
 154|Grande
-155|IA principal
 156|Te quedan {messages} de 20 mensajes hoy / {hours} h {minutes} min esta semana
 157|Claro
 158|Escuchar
@@ -164,7 +162,6 @@
 164|Baja
 165|Señalar texto que pueda parecer escrito por una máquina
 166|Es solo una sugerencia, y estas comprobaciones se equivocan a menudo.
-167|Hacer principal
 168|Respuesta más larga, en tokens
 169|Media
 170|Has usado los 20 mensajes de hoy con las IA gratuitas limitadas. Este límite es de CollabRater y se reinicia a medianoche. Puedes seguir con tu propia clave.
@@ -189,8 +186,8 @@
 189|Plan de pago: sin límite de tiempo
 190|Usa al menos 8 caracteres.
 191|Pega tu clave
-192|CollabRater da a tus IA un espacio común para trabajar juntas. Ven las respuestas de las demás, una IA principal habla por el grupo, y los cambios que apruebas van a un plan común.
-193|Elige hasta tres, en cualquier combinación. Cualquiera puede ser la IA principal, que responde por el grupo.
+192|CollabRater da a tus IA un solo espacio para trabajar juntas. Ven las respuestas de las demás, cada una habla por sí misma, y los cambios que apruebas entran en un plan compartido.
+193|Elige tus IA, en la combinación que quieras. Todas son iguales y cada una te responde.
 194|Elige un plan para ver lo que pagarías hoy.
 195|Añadir al plan
 196|Un plan para este chat. Las IA pueden sugerir cambios, y nada entra en él hasta que lo apruebes.
@@ -236,7 +233,7 @@
 236|Recuperados: {count}
 237|Revisar este código
 238|Rondas adicionales entre las IA
-239|0 · Responde la IA principal
+239|0 · Cada IA responde una vez
 240|Anuncios
 241|Usar tus propias claves de IA
 242|IA gratuitas limitadas
@@ -269,13 +266,11 @@
 269|Esto no se ha enviado. CollabRater no se puede usar para amenazar, planear ni causar daño a nadie. Si escribes una historia, puedes pedir la escena sin instrucciones reales.
 270|Esto no se ha enviado porque incumple nuestra norma contra el odio. Quita esa parte. Si sigue pasando, tu cuenta puede suspenderse. Puedes escribirnos si crees que es un error.
 271|El pago aún no está disponible. No se te ha cobrado nada.
-272|Sugerir una IA principal para:
-273|{name} es ahora la IA principal. Puedes cambiarla.
 274|{old} ha llegado a su límite, así que {next} toma el relevo. Este chat va ahora a {next}.
 275|Temporal
 276|Chat temporal
 277|Este chat no se guarda. Desaparece al cerrar la app.
-278|Hacer que la IA principal llegue a su límite
+278|Hacer que la primera IA llegue a su límite
 279|Probar y guardar
 280|Gastar las horas de esta semana
 281|Gastar los mensajes de hoy
@@ -366,7 +361,7 @@
 366|1. Toca el botón de abajo. Se abre la página de claves de {company}.\n2. Inicia sesión o crea una cuenta.\n3. Añade una tarjeta o saldo en Billing. Sin eso, la IA no responderá.\n4. Crea una clave API nueva. Si pide un nombre, escribe CollabRater.\n5. Copia la clave enseguida, porque quizá solo la veas una vez.\n6. Vuelve aquí, pégala y toca Probar y guardar.
 367|Conecta al menos una IA para seguir.
 368|Forma tu equipo
-369|La IA principal responde por el grupo. Si quieres, da una tarea a cada una.
+369|Cada IA te responde. Dale una tarea a cada una si quieres.
 370|Pruébalo
 371|Envía una pregunta real y mira cómo responden tus IA.
 372|¿Cuáles son tres formas baratas de conseguir mis primeros clientes?
@@ -459,7 +454,7 @@
 459|{n} segundos
 460|{n} minutos
 461|Sustituir
-462|La IA nueva ocupa el lugar, la tarea y la dirección. Todo lo que escribió la anterior se queda.
+462|La nueva IA ocupa el lugar y la tarea. Todo lo que escribió la anterior se queda.
 463|No hay otra IA lista. Añade antes una clave para alguna.
 464|{ai} recibió la parte más reciente de esta conversación, no toda.
 465|En privado con {ai}
@@ -645,6 +640,11 @@
 660|CollabRater no puede usar la cámara o el micrófono. Permítelos en los ajustes de tu dispositivo. Aun así puedes ver y oír a los demás.
 661|Las videollamadas en CollabRater necesitan nuestro servidor, que todavía no está en marcha. Hasta entonces, usa Google Meet, Microsoft Teams o Zoom.
 662|Para que los demás te vean en una videollamada. CollabRater no guarda imágenes de ella.
+663|Sin fuente. Esto sale de la memoria de la IA, así que compruébalo.
+664|Gratis para todos ahora mismo. Nadie paga.
+665|CollabRater ya tiene un plan de pago
+666|El plan de pago cuesta {price} al mes. Solo pagas si lo eliges. El plan gratuito sigue, con 10 horas a la semana.
+667|Activar el pago para ver el mensaje
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

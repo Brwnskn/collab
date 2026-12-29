@@ -73,7 +73,7 @@
 "paidShort": "Fizetős csomag: nincs időkorlát",
 "paidWith": "Fizetés helye: {store}",
 "payFailed": "A fizetés nem sikerült. Próbáld újra kicsit később.",
-"payFor": "A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgozhatnak. Látják egymás válaszait, egy vezető MI beszél a csoport nevében, és az általad jóváhagyott változások egy közös tervbe kerülnek.",
+"payFor": "A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgoznak. Látják egymás válaszait, mindegyik a saját nevében beszél, és az általad jóváhagyott változások egy közös tervbe kerülnek.",
 "payWaiting": "A fizetés megerősítése még tart. A fizetős csomag megnyílik, amint megérkezik.",
 "planPaid": "Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések.",
 "plansTitle": "Csomagok",

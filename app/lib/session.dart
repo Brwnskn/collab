@@ -123,7 +123,7 @@ class Session extends ChangeNotifier {
     devices = await api.devices(_token!);
     _remembered = false;
     await store.write('account', jsonEncode(
-        {'at': DateTime.now().millisecondsSinceEpoch, 'email': a.email, 'paid': a.paid, 'country': a.country, 'region': a.region, 'cents': a.cents}));
+        {'at': DateTime.now().millisecondsSinceEpoch, 'email': a.email, 'paid': a.paid, 'selling': a.selling, 'country': a.country, 'region': a.region, 'cents': a.cents}));
     _go(Step.account);
   }
 
@@ -138,7 +138,7 @@ class Session extends ChangeNotifier {
       if (j == null) return false;
       final age = DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(j['at'] as int));
       if (age.isNegative || age.inDays >= _daysAlone) return false;
-      account = Account(j['email'] as String, paid: j['paid'] as bool, country: j['country'] as String, region: j['region'] as String, cents: j['cents'] as int);
+      account = Account(j['email'] as String, paid: j['paid'] as bool, selling: j['selling'] as bool? ?? true, country: j['country'] as String, region: j['region'] as String, cents: j['cents'] as int);
     } catch (_) {
       return false;
     }

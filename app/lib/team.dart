@@ -296,7 +296,7 @@ extension TeamWork on Workspace {
     }
   }
 
-  /// The AI that checks what the others let through. It is never the lead, and with three AIs it is the last one.
+  /// The AI that checks what the others let through. It is never the one that puts the parts together, and with three AIs it is the last one.
   String? filterOf(Chat c) => [for (final s in c.seats) if (s.ai != c.lead && canRunBots(s.ai)) s.ai].lastOrNull;
 
   Future<void> _workTeam(Chat c) => _crew(c, (crew, run) async {
@@ -368,7 +368,7 @@ extension TeamWork on Workspace {
 
         final lead = reports.containsKey(c.lead) || canRunBots(c.lead) ? c.lead : reports.keys.first;
         Future<String> finish(String part, String text) => _crewAsk(
-            crew, lead, '', Ask.report, '${_workRules(c)}\n\nYou are ${_nameOf(lead)}, the lead AI. $part Reply with the finished piece only.', text);
+            crew, lead, '', Ask.report, '${_workRules(c)}\n\nYou are ${_nameOf(lead)}, and this time you put the parts together. $part Reply with the finished piece only.', text);
         var piece = reports.length == 1
             ? reports.values.single
             : await finish('Bring the managers\' work together into one piece that does what the user wants.',

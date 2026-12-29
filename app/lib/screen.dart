@@ -278,7 +278,38 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   /// Keeps up with new words, unless the user has scrolled up to read.
+  bool _telling = false;
+
+  /// On the day payment starts, everyone hears it before anything else. Nobody is charged by this.
+  Future<void> _tellSelling() async {
+    if (!w.sellNews || _telling || !mounted) return;
+    _telling = true;
+    await WidgetsBinding.instance.endOfFrame;
+    if (!mounted) return;
+    final t = T.of(context);
+    final look = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => AlertDialog(
+        key: const Key('sellNews'),
+        scrollable: true,
+        title: Text(t.sellTitle),
+        content: Text(t.sellNote(priceWords(context, w.cents))),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, true), child: Text(t.viewPlans)),
+          FilledButton(key: const Key('sellNewsOk'), onPressed: () => Navigator.pop(context, false), child: Text(t.close)),
+        ],
+      ),
+    );
+    _telling = false;
+    w
+      ..sellNews = false
+      ..changed(now: true);
+    if (look == true && mounted) unawaited(showUpgrade(context, w));
+  }
+
   void _follow() {
+    if (w.sellNews) unawaited(_tellSelling());
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
       _open = w.current;
@@ -841,7 +872,7 @@ class _MainScreenState extends State<MainScreen> {
 
   /// A small face for each AI at the table, on its own color. Tapping one opens that AI's conversation.
   Widget _faces() => Row(mainAxisSize: MainAxisSize.min, children: [
-        for (final seat in w.current!.leadFirst)
+        for (final seat in w.current!.inOrder)
           Tooltip(
             message: aiById(seat.ai).name,
             child: Semantics(
@@ -982,7 +1013,7 @@ class _MainScreenState extends State<MainScreen> {
                 padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),
                 child: Gap(space: 8, [
                   _person(context, t),
-                  for (final seat in c.leadFirst) _seat(context, t, c, seat, leave),
+                  for (final seat in c.inOrder) _seat(context, t, c, seat, leave),
                   // An AI that left keeps its private conversation.
                   for (final ai in c.privates.keys.where((a) => c.privates[a]!.isNotEmpty && !c.seats.any((s) => s.ai == a)))
                     OutlinedButton.icon(
@@ -1088,7 +1119,7 @@ class _MainScreenState extends State<MainScreen> {
                 padding: const EdgeInsets.fromLTRB(12, 10, 4, 10),
                 child: Row(children: [
                   Expanded(
-                    child: Text('$name${seat.ai == c.lead ? ' · ${t.lead}' : ''}', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                    child: Text('$name', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
                   ),
                 ]),
               ),
@@ -1116,7 +1147,6 @@ class _MainScreenState extends State<MainScreen> {
                 BotList(w, seat.ai),
                 const Divider(height: 12),
                 Wrap(children: [
-                  if (seat.ai != c.lead) TextButton(key: Key('lead-${seat.ai}'), onPressed: w.busy ? null : () => w.setLead(c, seat.ai), child: Text(t.makeLead)),
                   TextButton(key: Key('replace-${seat.ai}'), onPressed: w.busy ? null : () => showReplace(this.context, w, seat.ai), child: Text(t.replace)),
                   TextButton(key: Key('color-${seat.ai}'), onPressed: () => showColors(this.context, w, seat.ai), child: Text(t.color)),
                 ]),
@@ -1397,7 +1427,7 @@ class _MainScreenState extends State<MainScreen> {
               SeatMark(aiById(ai).name, color, size: 28),
               const SizedBox(width: 10),
               Expanded(
-                child: Text('${aiById(ai).name}${ai == c.lead ? ' · ${t.lead}' : ''}',
+                child: Text('${aiById(ai).name}',
                     maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 16)),
               ),
               IconButton(key: const Key('closeWindow'), tooltip: t.close, icon: Icon(Icons.close_fullscreen, color: color), onPressed: () => _tapWindow(ai)),
@@ -1572,6 +1602,7 @@ class _MainScreenState extends State<MainScreen> {
                       label: Text(s.title, maxLines: 1, overflow: TextOverflow.ellipsis),
                     )),
                   ),
+                if (done && m.bare) Text(t.noSource, key: Key('noSource-${m.who}'), style: soft(context)?.copyWith(color: color, fontStyle: FontStyle.italic)),
                 for (final p in m.proposals) ProposalCard(w, c, p),
                 if (done && m.text.isNotEmpty)
                   _under(context, color, [
@@ -1755,6 +1786,7 @@ class _MainScreenState extends State<MainScreen> {
       ]);
 
   String _left24(T t) {
+    if (!w.selling) return t.freeNow;
     if (w.paid) return t.paidShort;
     final m = (w.usage.secondsLeft / 60).ceil();
     // Messages and time each get their own line.
@@ -1852,7 +1884,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   Widget _limits(BuildContext context, T t) => Gap(space: 8, [
-        heading(context, w.paid ? t.paidShort : t.freeAllowance),
+        heading(context, !w.selling ? t.free : w.paid ? t.paidShort : t.freeAllowance),
         if (!w.paid) ...[
           LinearProgressIndicator(value: w.usage.messagesLeft / Usage.messagesPerDay, semanticsLabel: t.rowMessages),
           LinearProgressIndicator(value: w.usage.secondsLeft / Usage.secondsPerWeek, semanticsLabel: t.rowTime),

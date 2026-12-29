@@ -14,7 +14,7 @@ Odpovede AI sú skutočné. Ak použiješ platený kľúč, môže ti tá spolo�
 CollabRater v teste neprijíma žiadne platby, ani keď zvolíš platený plán. Neposielajú sa žiadne e-maily a nahlásenia účtov nikam nejdú.
 Nepíš nič súkromné. S bezplatným kľúčom môže spoločnosť použiť to, čo píšeš.
 ## Čo vyskúšať
-1. Spýtaj sa AI na niečo a potom nastav ako hlavnú inú AI.
+1. Na niečo sa AI opýtaj. Každá by mala odpovedať.
 2. Pridaj textový súbor alebo súbor Word a spýtaj sa naň.
 3. Otvor „Textový editor“, niečo napíš a ulož to ako Word a ako PDF.
 4. Daj malému tímu botov prácu cez „Tímová úloha“.
@@ -50,7 +50,7 @@ Nainštaluj tam CollabRater, zvoľ Účet už mám a zadaj ten istý e-mail. Tvo
 1. Ťukni na Vyber si AI, potom na niektorú AI, a načítaj jej kľúč. Potom sedí pri tvojom stole.
 2. Do poľa správy napíš, čo chceš.
 3. Ťukni na Odoslať.
-Hlavná AI odpovedá za skupinu. Podporná AI sa ozve, keď má čo doplniť alebo nesúhlasí.
+Žiadna AI stôl nevedie. Každá odpovie a rozhoduješ ty.
 
 # Okrúhly stôl
 ## Čo je Okrúhly stôl
@@ -76,9 +76,9 @@ Pokyny: povedz AI, akú má v tomto čete úlohu.
 Pridať: vytvor bota, ktorý pracuje za touto AI.
 Vymazať: odstráň bota. Práca, ktorú dokončil, zostáva.
 Súkromne: hovor iba s touto AI.
-Pod nimi sú boti tejto AI a tiež Nastaviť ako hlavnú, Vymeniť a Farba.
+Pod nimi sú boti tejto AI a Vymeniť a Farba.
 ## Čo sa stane, keď AI vymeníš?
-Otvor ponuku, ťukni na meno AI, ťukni na Vymeniť a vyber inú AI. Nová prevezme miesto, úlohu aj vedenie. Nemusíš začínať odznova. V rozhovore vidno, kto odišiel a kto prišiel, a všetko, čo stará AI napísala, zostane na svojom mieste vo svojej farbe.
+Otvor ponuku, ťukni na meno AI, ťukni na Vymeniť a vyber inú AI. Nová AI prevezme miesto a úlohu. Nemusíš začínať odznova. V rozhovore vidno, kto odišiel a kto prišiel, a všetko, čo stará AI napísala, zostane na svojom mieste vo svojej farbe.
 Nová AI dostane skorší skupinový rozhovor, koľko toho zvládne. Ak je príliš dlhý, jeden riadok ti povie, že dostala iba najnovšiu časť. Celý rozhovor vždy zostáva na tvojom zariadení. Nová AI sa dozvie názvy súborov, ktoré boli pridané skôr, ale nie ich obsah. Ak chceš niektorý poslať, ťukni na tlačidlo plus a potom na Zdroje. Pri platenej AI môže odoslanie skoršieho rozhovoru zvýšiť tvoje náklady.
 
 # Tvoj tím AI
@@ -107,12 +107,12 @@ CollabRater nie je firma vyrábajúca AI a za služby AI neplatí. Prípadné po
 ## Pridať akúkoľvek AI
 Chýba niektorá AI? Ak má jej firma adresu pre aplikácie, ktorá funguje ako adresa OpenAI, môžeš ju pridať tu. Adresu aj kľúč nájdeš na webe firmy.
 Napíš názov AI a jej adresu a pokračuj. Potom vlož svoj kľúč a ťukni na Vyskúšať a uložiť.
-## Výber hlavnej AI
-Hlavná AI odpovedá za skupinu, takže dostaneš jednu jasnú odpoveď namiesto troch. Zmeníš ju ťuknutím na Nastaviť ako hlavnú pri ktorejkoľvek AI. Nevieš, ktorú vybrať? V časti Navrhnúť hlavnú AI na vyber druh úlohy a CollabRater zvolí takú, ktorá je v tom dobrá.
+## Všetky AI sú si rovné
+Žiadna AI stôl nevedie. Každá ti odpovie a povie, v čom s ostatnými nesúhlasí. Ty porovnávaš, pýtaš sa a rozhoduješ. Pod každou odpoveďou sú jej zdroje alebo poznámka, že žiadne nemá. Ťuknutím na Spojiť do jednej odpovede urobíš zo všetkých odpovedí jeden text.
 ## Daj každej AI úlohu
 Otvor ponuku, ťukni na meno AI pod Okrúhlym stolom a potom na Pokyny. Napíš tam krátku úlohu, napríklad „kontroluj čísla“ alebo „píš pre začiatočníkov“. Nie je to povinné a kedykoľvek to môžeš zmeniť.
 ## Nechaj AI, nech to preberú
-Ďalšie kolá medzi AI určujú, ako dlho AI diskutujú, kým dostaneš odpoveď. Pri 0 odpovie hlavná AI hneď. Pri 1, 2 alebo 3 si najprv vymenia názory. Viac kôl trvá dlhšie, spotrebuje viac správ a s vlastným kľúčom stojí viac.
+Ďalšie kolá medzi AI určujú, ako dlho AI diskutujú, kým dostaneš odpoveď. S 0 odpovie každá AI raz. Pri 1, 2 alebo 3 si najprv vymenia názory. Viac kôl trvá dlhšie, spotrebuje viac správ a s vlastným kľúčom stojí viac.
 
 # Tvoje vlastné kľúče
 ## Čo je kľúč
@@ -182,8 +182,7 @@ Keď odpovedala viac ako jedna AI, ťukni na tlačidlo s posuvníkmi vedľa Spol
 Ťukni na tlačidlo s posuvníkmi vedľa Spoločný plán a potom na Overiť tvrdenia. V odpovediach sa vyhľadajú pochybné údaje. Strážca to robí sám, kým je zapnutý. Jeho upozornenia sú varovania, nie dôkaz, a každá kontrola spotrebuje správy navyše. Všetko dôležité si over.
 ## Čo je Strážca
 Strážca hľadá v posledných odpovediach AI pochybné tvrdenia. Upozorní najviac na tri: tvrdenia bez opory, tvrdenia, ktoré znejú neisto, a body, na ktorých sa AI nezhodnú.
-Nie je to ďalšia AI a nezaberá miesto. Je to druhá úloha pre jednu z AI pri tvojom stole. Aplikácia ju dá prvej AI, ktorá nie je Hlavná AI, takže kontroluje niekto iný ako tá hlavná.
-Príklad: ChatGPT je Hlavná AI, Claude je ďalší a Gemini tretí. Claude ti odpovie ako zvyčajne a potom urobí aj prácu Strážcu.
+Nie je to ďalšia AI a nezaberá miesto. Robí to jedna z AI pri tvojom stole ako druhú úlohu.
 Ak je pri stole iba jedna AI, kontroluje vlastné odpovede. Aspoň s dvoma je kontrola lepšia.
 ## Ako používať Strážcu
 1. Ťukni na tlačidlo s posuvníkmi vedľa Spoločného plánu. Je tam prepínač Strážcu a nájdeš ho aj v Nastaveniach. Od začiatku je zapnutý.
@@ -265,7 +264,7 @@ Nechaj aplikáciu otvorenú. Telefón môže aplikáciu na pozadí pozastaviť. 
 ## Zastavenie tímu
 Ťukni na štvorcové tlačidlo vedľa poľa správy. Zastaví AI aj všetkých botov. Dokončená práca zostáva. Ťuknutím na Pokračovať v práci ideš ďalej, ťuknutím na Zrušiť to ukončíš.
 ## Čo robí filter
-Dve AI sa môžu zhodnúť na niečom nepravdivom. Filter je posledná AI pri tvojom stole, ktorá nie je hlavná. Nerozhoduje nerozhodné výsledky. Hľadá tvrdenia, ktoré sú nepravdivé, vymyslené alebo ničím nepodložené, a hlavná AI ich opraví, skôr než práca postúpi ďalej.
+Dve AI sa môžu zhodnúť na niečom nepravdivom. Filter je posledná AI pri tvojom stole. Hľadá tvrdenia, ktoré sú nepravdivé, vymyslené alebo za nimi nič nie je. Opravia sa skôr, než práca pokračuje.
 Potrebuje pri stole aspoň dve AI. Aj tak môže niečo prehliadnuť, preto si over, na čom záleží.
 ## Kto platí botov
 Ty, na svojich vlastných kľúčoch. Platíš priamo firme, ktorá AI prevádzkuje, a CollabRater k tomuto účtu nikdy nič nepridáva, nesleduje ho ani ho nevidí. Bot nikdy nebeží bez tvojho kľúča.

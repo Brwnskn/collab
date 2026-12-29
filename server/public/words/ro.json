@@ -73,7 +73,7 @@
 "paidShort": "Abonament plătit: fără limită de timp",
 "paidWith": "Plătit prin: {store}",
 "payFailed": "Plata nu a reușit. Încearcă din nou peste puțin timp.",
-"payFor": "CollabRater le oferă IA-urilor tale un spațiu comun în care să lucreze împreună. Își văd răspunsurile, un IA principal vorbește în numele grupului, iar modificările aprobate de tine intră într-un plan comun.",
+"payFor": "CollabRater le oferă IA-urilor tale un singur loc comun în care să lucreze împreună. Își văd răspunsurile, fiecare vorbește în numele său, iar schimbările pe care le aprobi intră într-un plan comun.",
 "payWaiting": "Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.",
 "planPaid": "Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame.",
 "plansTitle": "Abonamente",

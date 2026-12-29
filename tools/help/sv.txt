@@ -14,7 +14,7 @@ AI:ernas svar är på riktigt. Om du använder en betald nyckel kan AI-företage
 CollabRater tar inte emot någon betalning i testet, även om du väljer det betalda abonnemanget. Inga mejl skickas, och anmälningar av konton skickas ingenstans.
 Skriv inget privat. Med en gratisnyckel kan företaget använda det du skriver.
 ## Vad du ska prova
-1. Fråga AI:erna något och gör sedan en annan AI till ledare.
+1. Fråga AI:erna något. Var och en ska svara.
 2. Lägg till en text- eller Word-fil och fråga om den.
 3. Skriv något i ”Textredigerare” och spara det som Word och som PDF.
 4. Ge ett litet team av botar en uppgift med ”Teamuppgift”.
@@ -50,7 +50,7 @@ Installera CollabRater där, välj Jag har redan ett konto och skriv samma e-pos
 1. Tryck på Välj dina AI:er, sedan på en AI, och ladda dess nyckel. Då sitter den vid ditt bord.
 2. Skriv det du vill i meddelanderutan.
 3. Tryck på Skicka.
-Den ledande AI:n svarar för gruppen. En stödjande AI säger till när den har något att tillägga eller inte håller med.
+Ingen AI leder bordet. Var och en svarar, och du bestämmer.
 
 # Runda bordet
 ## Vad Runda bordet är
@@ -76,9 +76,9 @@ Instruktioner: berätta för AI:n vad dess uppgift är i den här chatten.
 Lägg till: skapa en bot som arbetar bakom den här AI:n.
 Ta bort: ta bort en bot. Arbetet den har gjort klart finns kvar.
 Privat: prata med bara den här AI:n.
-Under dem finns AI:ns botar, och Gör till ledande, Byt ut och Färg.
+Under dem finns AI:ns botar, samt Byt ut och Färg.
 ## Vad händer när du byter ut en AI?
-Öppna menyn, tryck på AI:ns namn, tryck på Byt ut och välj en annan AI. Den nya tar över platsen, uppgiften och ledningen. Du behöver inte börja om. Samtalet visar vem som lämnade och vem som kom, och allt som den gamla AI:n skrev finns kvar där det var, i sin egen färg.
+Öppna menyn, tryck på AI:ns namn, tryck på Byt ut och välj en annan AI. Den nya AI:n tar över platsen och uppgiften. Du behöver inte börja om. Samtalet visar vem som lämnade och vem som kom, och allt som den gamla AI:n skrev finns kvar där det var, i sin egen färg.
 Den nya AI:n får det tidigare gruppsamtalet, så mycket den kan ta emot. Om samtalet är för långt säger en rad att den bara fick den senaste delen. Hela samtalet finns alltid kvar på din enhet. Den nya AI:n får veta namnen på filer som du lagt till tidigare, men inte vad som står i dem. Vill du skicka en trycker du på plusknappen och sedan på Källor. Med en betald AI kan det höja din kostnad att skicka det tidigare samtalet.
 
 # Ditt AI-team
@@ -107,12 +107,12 @@ CollabRater är inget AI-företag och betalar inte för AI-tjänster. Eventuella
 ## Lägg till valfri AI
 Saknas en AI? Om företaget har en adress för appar som fungerar som OpenAI:s kan du lägga till den här. Företagets webbplats visar adressen och ger dig nyckeln.
 Skriv AI:ns namn och adress och gå vidare. Klistra sedan in din nyckel och tryck på Testa och spara.
-## Välj den ledande AI:n
-Den ledande AI:n svarar för gruppen, så du får ett tydligt svar i stället för tre. Tryck på Gör till ledande bredvid en AI för att ändra. Osäker på vilken du ska välja? Under Föreslå en ledande AI för väljer du typ av uppgift, så väljer CollabRater en som är bra på det.
+## Alla AI:er är lika
+Ingen AI leder bordet. Var och en svarar dig och säger var den inte håller med de andra. Du jämför, frågar igen och bestämmer. Under varje svar finns dess källor, eller en notis om att det saknas. Tryck på Slå ihop till ett svar för att göra en text av alla svar.
 ## Ge varje AI en uppgift
 Öppna menyn, tryck på AI:ns namn under Runda bordet och sedan på Instruktioner. Skriv en kort uppgift där, till exempel ”kontrollera siffrorna” eller ”skriv för nybörjare”. Det är frivilligt, och du kan ändra det när som helst.
 ## Låt AI:erna diskutera
-Extra rundor mellan AI:erna bestämmer hur länge AI:erna diskuterar innan du får svaret. Med 0 svarar den ledande AI:n direkt. Med 1, 2 eller 3 pratar de fram och tillbaka först. Fler rundor tar längre tid, använder fler meddelanden och kostar mer med din egen nyckel.
+Extra rundor mellan AI:erna bestämmer hur länge AI:erna diskuterar innan du får svaret. Med 0 svarar varje AI en gång. Med 1, 2 eller 3 pratar de fram och tillbaka först. Fler rundor tar längre tid, använder fler meddelanden och kostar mer med din egen nyckel.
 
 # Dina egna nycklar
 ## Vad en nyckel är
@@ -182,8 +182,7 @@ När mer än en AI har svarat trycker du på knappen med reglage bredvid Gemensa
 Tryck på knappen med reglage bredvid Gemensam plan och sedan på Kontrollera påståendena. Svaren granskas efter tveksamma fakta. Vakthunden gör det av sig själv så länge den är på. Dess markeringar är varningar, inte bevis, och varje kontroll använder extra meddelanden. Kontrollera själv det som är viktigt.
 ## Vad Vakthunden är
 Vakthunden letar efter tveksamma påståenden i AI:ernas senaste svar. Den pekar ut högst tre: påståenden utan stöd, påståenden som låter osäkra och punkter där AI:erna är oense.
-Den är ingen extra AI och tar ingen plats. Den är en andra uppgift för en av AI:erna vid ditt bord. Appen ger den till den första AI:n som inte är Ledande AI, så att någon annan än ledaren kontrollerar.
-Exempel: ChatGPT är Ledande AI, Claude är nästa och Gemini är trea. Claude svarar dig som vanligt och gör sedan även Vakthundens jobb.
+Det är ingen extra AI och den tar ingen plats. En av AI:erna vid ditt bord gör det som en andra uppgift.
 Finns det bara en AI vid bordet kontrollerar den sina egna svar. Kontrollen blir bättre med minst två.
 ## Så använder du Vakthunden
 1. Tryck på knappen med reglage bredvid Gemensam plan. Där finns Vakthundens reglage, och även i Inställningar. Den är på från början.
@@ -265,7 +264,7 @@ Ha appen öppen. En telefon kan pausa en app i bakgrunden. Om det händer öppna
 ## Stoppa ett team
 Tryck på den fyrkantiga knappen bredvid meddelanderutan. Den stoppar AI:erna och alla botar. Arbetet som blev klart finns kvar. Tryck på Fortsätt arbetet för att gå vidare eller på Avbryt för att avsluta.
 ## Vad filtret gör
-Två AI:er kan vara överens om något som är falskt. Filtret är den sista AI:n vid ditt bord som inte är den ledande. Det avgör inte oavgjorda lägen. Det letar efter påståenden som är falska, påhittade eller saknar grund, och den ledande AI:n rättar dem innan arbetet går vidare.
+Två AI:er kan vara överens om något falskt. Filtret är den sista AI:n vid ditt bord. Det letar efter påståenden som är falska, påhittade eller inte har något bakom sig. De rättas innan arbetet går vidare.
 Det behövs minst två AI:er vid bordet. Något kan ändå slinka igenom, så kontrollera det som är viktigt.
 ## Vem som betalar för botarna
 Det gör du, med dina egna nycklar. Du betalar AI-företaget direkt, och CollabRater lägger aldrig till något på den räkningen, följer den inte och ser den inte. En bot körs aldrig utan en nyckel från dig.

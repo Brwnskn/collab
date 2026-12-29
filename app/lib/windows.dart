@@ -83,7 +83,7 @@ class AiWindows extends StatelessWidget {
     );
   }
 
-  /// The user sits in the middle, the lead AI across from them, and the supporting AIs on either side.
+  /// The user sits in the middle, the first AI across from them, and the others on either side. All are equal.
   Widget _table(BuildContext context, Chat c, bool narrow) {
     // As on the approved home page: a small letter, the name, the line, and one line of words.
     const low = true;
@@ -133,7 +133,7 @@ class AiWindows extends StatelessWidget {
       final m? => problemWords(t, m.problem!, m.name),
       null => t.goodFor(ai.good.take(3).map((g) => goodWord(t, g)).join(', ')),
     };
-    final role = [if (seat.ai == c.lead) t.lead, if (seat.job.trim().isNotEmpty) seat.job.trim()].join(' · ');
+    final role = seat.job.trim();
     return _Frame(
       key: Key('window-${seat.ai}'),
       fill: fill,
@@ -149,7 +149,7 @@ class AiWindows extends StatelessWidget {
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('${ai.name}${seating == Seating.table && seat.ai == c.lead ? ' · ${t.lead}' : ''}', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin && seating != Seating.table ? 13 : 15)),
+              Text('${ai.name}', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin && seating != Seating.table ? 13 : 15)),
               if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w600)),
             ]),
           ),

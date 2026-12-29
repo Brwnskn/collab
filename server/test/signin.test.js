@@ -237,3 +237,14 @@ test('one address that cannot be reached does not hold up the people behind it',
   assert.equal(w.db.raw.prepare("SELECT status FROM accounts WHERE email = 'd@example.com'").get().status, 'active');
   assert.equal(w.db.raw.prepare("SELECT status FROM accounts WHERE email = 'c@example.com'").get().status, 'waiting');
 });
+
+test('until Carl starts selling everything is free and nothing can be bought', async () => {
+  const w = setup({ SELLING: 'no' });
+  const { token } = await w.join('a@example.com');
+  assert.equal((await w.call('GET', '/v1/me', null, token)).selling, false);
+  for (const [path, body] of [['/v1/billing/checkout', {}], ['/v1/billing/store-start', { store: 'google' }]]) {
+    assert.equal((await w.call('POST', path, body, token)).error, 'not_selling', path);
+  }
+  const later = setup();
+  assert.equal((await later.call('GET', '/v1/me', null, (await later.join('a@example.com')).token)).selling, true);
+});

@@ -15,7 +15,6 @@ concurrency:
 env:
   FLUTTER_VERSION: stable
   # Only checks codes. The half that makes them is on Carl's private page, never here.
-  LOCK: TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
 
 jobs:
   # Built on an older Linux, because a copy built there also runs on newer ones, but not the other way round.
@@ -55,7 +54,7 @@ jobs:
           sudo apt-get remove -yq gnome-keyring > /dev/null
           dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
-      - run: flutter build linux --release --dart-define=PRACTICE=true --dart-define=$LOCK
+      - run: flutter build linux --release --dart-define=PRACTICE=true
       - run: python3 ../tools/make_linux.py pack
       - uses: actions/upload-artifact@v4
         with:

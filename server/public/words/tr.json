@@ -73,7 +73,7 @@
 "paidShort": "Ücretli plan: süre sınırı yok",
 "paidWith": "Ödeme yeri: {store}",
 "payFailed": "Ödeme tamamlanmadı. Biraz sonra yeniden dene.",
-"payFor": "CollabRater, yapay zekâlarına birlikte çalışacakları ortak bir alan verir. Birbirlerinin yanıtlarını görürler, lider yapay zekâ grup adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.",
+"payFor": "CollabRater, yapay zekâlarına birlikte çalışacakları tek bir ortak alan verir. Birbirlerinin yanıtlarını görürler, her biri kendi adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.",
 "payWaiting": "Ödeme hâlâ onaylanıyor. Ulaşır ulaşmaz ücretli plan açılır.",
 "planPaid": "Plan: Ücretli. Süre sınırı yok, günde 20 mesaj sınırı yok, reklam yok.",
 "plansTitle": "Planlar",

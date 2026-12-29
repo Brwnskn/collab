@@ -14,7 +14,7 @@ Yapay zekâların yanıtları gerçektir. Ücretli anahtar kullanırsan o yapay 
 CollabRater, ücretli planı seçsen bile testte ödeme almaz. E-posta gönderilmez ve hesap bildirimleri hiçbir yere gitmez.
 Özel hiçbir şey yazma. Ücretsiz anahtarla şirket yazdıklarını kullanabilir.
 ## Neleri denemelisin
-1. Yapay zekâlara bir şey sor, sonra başka bir yapay zekâyı lider yap.
+1. Yapay zekâlara bir şey sor. Her biri yanıt vermeli.
 2. Bir metin veya Word dosyası ekle ve onunla ilgili soru sor.
 3. “Yazı düzenleyici” aracını aç, bir şey yaz; Word ve PDF olarak kaydet.
 4. “Ekip işi” ile küçük bir bot ekibine iş ver.
@@ -50,7 +50,7 @@ CollabRater’ı oraya yükle, Zaten hesabım var’ı seç ve aynı e-postayı 
 1. Yapay zekâlarını seç düğmesine, sonra bir yapay zekâya dokun ve anahtarını yükle. Ardından masanda oturur.
 2. Mesaj kutusuna ne istediğini yaz.
 3. Gönder’e dokun.
-Lider yapay zekâ grup adına yanıt verir. Destekleyen bir yapay zekâ, ekleyecek bir şeyi olduğunda veya aynı fikirde olmadığında söze girer.
+Masayı hiçbir yapay zekâ yönetmez. Her biri yanıt verir, kararı sen verirsin.
 
 # Yuvarlak Masa
 ## Yuvarlak Masa nedir
@@ -76,9 +76,9 @@ Talimatlar: yapay zekâya bu sohbetteki işinin ne olduğunu söyle.
 Ekle: bu yapay zekânın arkasında çalışan bir bot oluştur.
 Sil: bir botu kaldır. Bitirdiği iş kalır.
 Özel: yalnızca bu yapay zekâyla konuş.
-Bunların altında yapay zekânın botları ile Lider yap, Değiştir ve Renk bulunur.
+Altlarında yapay zekânın botları ile Değiştir ve Renk bulunur.
 ## Bir yapay zekâyı değiştirdiğinde ne olur?
-Menüyü aç, yapay zekânın adına dokun, Değiştir’e dokun ve başka bir yapay zekâ seç. Yenisi yeri, işi ve liderliği devralır. Baştan başlaman gerekmez. Konuşma kimin ayrıldığını ve kimin katıldığını gösterir, eski yapay zekânın yazdığı her şey kendi renginde, olduğu yerde kalır.
+Menüyü aç, yapay zekânın adına dokun, Değiştir’e dokun ve başka bir yapay zekâ seç. Yeni yapay zekâ yeri ve görevi devralır. Baştan başlaman gerekmez. Konuşma kimin ayrıldığını ve kimin katıldığını gösterir, eski yapay zekânın yazdığı her şey kendi renginde, olduğu yerde kalır.
 Yeni yapay zekâ önceki grup konuşmasını alabildiği kadarıyla alır. Konuşma çok uzunsa bir satır sana yalnızca en son bölümü aldığını söyler. Konuşmanın tamamı her zaman cihazında kalır. Yeni yapay zekâya daha önce eklediğin dosyaların adları söylenir, içlerinde ne olduğu söylenmez. Birini göndermek için artı düğmesine, sonra Kaynaklar’a dokun. Ücretli bir yapay zekâda önceki konuşmayı göndermek maliyetini artırabilir.
 
 # Yapay zekâ ekibin
@@ -107,12 +107,12 @@ CollabRater bir yapay zekâ şirketi değildir ve yapay zekâ hizmetleri için �
 ## Herhangi bir yapay zekâ ekle
 Eksik bir yapay zekâ mı var? Şirketinin uygulamalar için OpenAI’ninki gibi çalışan bir adresi varsa buraya ekleyebilirsin. Adresi ve anahtarı şirketin web sitesinde bulursun.
 Yapay zekânın adını ve adresini yaz ve devam et. Sonra anahtarını yapıştır ve Test et ve kaydet düğmesine dokun.
-## Lider yapay zekâyı seç
-Lider yapay zekâ grup adına yanıt verir, böylece üç yanıt yerine tek ve net bir yanıt alırsın. Değiştirmek için herhangi bir yapay zekânın yanındaki Lider yap’a dokun. Hangisini seçeceğinden emin değil misin? Şunun için lider yapay zekâ öner bölümünde iş türünü seç, CollabRater o işte iyi olan birini seçer.
+## Tüm yapay zekâlar eşittir
+Masayı hiçbir yapay zekâ yönetmez. Her biri sana yanıt verir ve diğerleriyle nerede aynı fikirde olmadığını söyler. Sen karşılaştırır, yeniden sorar ve karar verirsin. Her yanıtın altında kaynakları ya da kaynağı olmadığını söyleyen bir not vardır. Tüm yanıtlardan tek bir metin yapmak için Tek yanıtta birleştir düğmesine dokun.
 ## Her yapay zekâya bir iş ver
 Menüyü aç, Yuvarlak Masa’nın altında yapay zekânın adına, sonra Talimatlar’a dokun. Oraya “sayıları kontrol et” veya “yeni başlayanlar için yaz” gibi kısa bir iş yaz. Zorunlu değildir ve istediğin zaman değiştirebilirsin.
 ## Yapay zekâlar aralarında konuşsun
-Yapay zekâlar arası ek turlar, yanıtı almadan önce yapay zekâların ne kadar tartışacağını belirler. 0’da lider yapay zekâ hemen yanıt verir. 1, 2 veya 3’te önce kendi aralarında görüşürler. Daha fazla tur daha uzun sürer, daha fazla mesaj kullanır ve kendi anahtarında daha pahalıya gelir.
+Yapay zekâlar arası ek turlar, yanıtı almadan önce yapay zekâların ne kadar tartışacağını belirler. 0 seçilirse her yapay zekâ bir kez yanıt verir. 1, 2 veya 3’te önce kendi aralarında görüşürler. Daha fazla tur daha uzun sürer, daha fazla mesaj kullanır ve kendi anahtarında daha pahalıya gelir.
 
 # Kendi anahtarların
 ## Anahtar nedir
@@ -182,8 +182,7 @@ Birden fazla yapay zekâ yanıt verdiğinde Ortak plan yanındaki denetim düğm
 Ortak plan yanındaki denetim düğmesine, sonra İddiaları kontrol et düğmesine dokun. Yanıtlarda şüpheli bilgiler aranır. Bekçi, açık olduğu sürece bunu kendisi yapar. İşaretleri kanıt değil uyarıdır ve her kontrol ek mesaj kullanır. Önemli olan her şeyi kendin de kontrol et.
 ## Bekçi nedir
 Bekçi, yapay zekâların son yanıtlarında şüpheli iddiaları arar. En çok üç tanesini gösterir: dayanağı olmayan iddialar, kesin gelmeyen iddialar ve yapay zekâların anlaşamadığı noktalar.
-Fazladan bir yapay zekâ değildir ve koltuk kaplamaz. Masandaki yapay zekâlardan birinin ikinci işidir. Uygulama bu işi Lider yapay zekâ olmayan ilk yapay zekâya verir. Böylece kontrolü liderden başkası yapar.
-Örnek: ChatGPT Lider yapay zekâ, Claude sıradaki, Gemini üçüncü. Claude sana her zamanki gibi yanıt verir, sonra Bekçi’nin işini de yapar.
+Fazladan bir yapay zekâ değildir ve yer kaplamaz. Masandaki yapay zekâlardan biri bunu ikinci görev olarak yapar.
 Masada yalnızca bir yapay zekâ varsa kendi yanıtlarını kontrol eder. En az iki tane olunca kontrol daha iyi olur.
 ## Bekçi nasıl kullanılır
 1. Ortak plan’ın yanındaki denetim düğmesine dokun. Bekçi’nin anahtarı oradadır, Ayarlar’da da bulunur. Baştan beri açıktır.
@@ -265,7 +264,7 @@ Uygulamayı açık tut. Telefon, arka plandaki bir uygulamayı duraklatabilir. B
 ## Ekibi durdur
 Mesaj kutusunun yanındaki kare düğmeye dokun. Yapay zekâları ve tüm botları durdurur. Biten iş kalır. Sürdürmek için Devam et’e, bitirmek için İptal’e dokun.
 ## Süzgeç ne yapar
-İki yapay zekâ doğru olmayan bir şeyde anlaşabilir. Süzgeç, masandaki lider olmayan son yapay zekâdır. Eşitlikleri bozmaz. Yanlış, uydurma veya dayanaksız iddiaları arar, lider yapay zekâ da iş ilerlemeden önce bunları düzeltir.
+İki yapay zekâ yanlış bir şeyde anlaşabilir. Filtre, masandaki son yapay zekâdır. Yanlış, uydurma ya da dayanağı olmayan ifadeleri arar. İş ilerlemeden önce bunlar düzeltilir.
 Masada en az iki yapay zekâ gerekir. Yine de bir şeyi kaçırabilir, bu yüzden önemli olanı kontrol et.
 ## Botların parasını kim öder
 Sen, kendi anahtarlarınla. Yapay zekâ şirketine doğrudan ödersin, CollabRater bu faturaya asla bir şey eklemez, onu izlemez ve görmez. Senin anahtarın olmadan hiçbir bot çalışmaz.

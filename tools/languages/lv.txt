@@ -84,7 +84,6 @@
 84|Pārbaudīt apgalvojumus
 85|Pārbauda…
 86|Izvēlies savus MI
-87|Izvēlies uzdevumu
 88|Aizvērt
 89|Koda pārskatīšana
 90|Apvienot vienā atbildē
@@ -152,7 +151,6 @@
 152|Atslēgas
 153|Slēpt lamuvārdus
 154|Liels
-155|Galvenais MI
 156|Šodien atlikušas {messages} no 20 ziņām / Šonedēļ {hours} h {minutes} min
 157|Gaišs
 158|Klausīties
@@ -164,7 +162,6 @@
 164|Zems
 165|Norādīt tekstu, kas var šķist mašīnas rakstīts
 166|Tas ir ieteikums, un šādas pārbaudes bieži kļūdās.
-167|Iecelt par galveno
 168|Garākā atbilde, tokenos
 169|Vidējs
 170|Esi izmantojis šodienas 20 ziņas ar ierobežotajiem bezmaksas MI. Tā ir paša CollabRater robeža, un tā atjaunojas pusnaktī. Ar savu atslēgu vari turpināt.
@@ -189,8 +186,8 @@
 189|Maksas plāns: bez laika ierobežojuma
 190|Izmanto vismaz 8 zīmes.
 191|Ielīmē savu atslēgu
-192|CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, galvenais MI runā grupas vārdā, un tavas apstiprinātās izmaiņas nonāk vienā kopīgā plānā.
-193|Izvēlies līdz trim jebkurā salikumā. Jebkurš var būt galvenais MI, kas atbild grupas vārdā.
+192|CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, katrs runā pats par sevi, un izmaiņas, ko tu apstiprini, nonāk vienā kopīgā plānā.
+193|Izvēlies savus MI jebkādā salikumā. Visi ir vienlīdzīgi, un katrs tev atbild.
 194|Izvēlies plānu, lai redzētu, cik maksātu šodien.
 195|Pievienot plānam
 196|Viens plāns šim čatam. MI var ieteikt izmaiņas, bet nekas tajā nenonāk bez tava apstiprinājuma.
@@ -236,7 +233,7 @@
 236|Atgūts: {count}
 237|Pārskatīt šo kodu
 238|Papildu kārtas starp MI
-239|0 · Atbild galvenais MI
+239|0 · Katrs MI atbild vienreiz
 240|Reklāmas
 241|Lietot savas MI atslēgas
 242|Ierobežotie bezmaksas MI
@@ -269,13 +266,11 @@
 269|Tas netika nosūtīts. CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Ja raksti stāstu, vari lūgt ainu bez īstiem norādījumiem.
 270|Tas netika nosūtīts, jo pārkāpj mūsu noteikumu pret naidu. Izlaid šo daļu. Ja tas atkārtosies, tavu kontu var apturēt. Raksti mums, ja domā, ka tā ir kļūda.
 271|Maksāšana vēl nav pieejama. No tevis nekas nav iekasēts.
-272|Ieteikt galveno MI šim:
-273|{name} tagad ir galvenais MI. Vari to mainīt.
 274|{old} sasniedza robežu, tāpēc darbu pārņēma {next}. Šis čats tagad iet uz {next}.
 275|Pagaidu
 276|Pagaidu čats
 277|Šis čats netiek saglabāts. Tas pazūd, kad aizver lietotni.
-278|Likt galvenajam MI sasniegt robežu
+278|Ļaut pirmajam MI sasniegt savu robežu
 279|Izmēģināt un saglabāt
 280|Iztērēt šīs nedēļas stundas
 281|Iztērēt šodienas ziņas
@@ -366,7 +361,7 @@
 366|1. Pieskaries pogai zemāk. Atveras {company} atslēgu lapa.\n2. Piesakies tur vai izveido kontu.\n3. Sadaļā Billing pievieno karti vai naudu. Bez tā MI neatbild.\n4. Izveido jaunu API atslēgu. Ja prasa nosaukumu, raksti CollabRater.\n5. Uzreiz nokopē atslēgu, jo, iespējams, to redzēsi tikai vienreiz.\n6. Atgriezies šeit, ielīmē to un pieskaries Izmēģināt un saglabāt.
 367|Lai turpinātu, pievieno vismaz vienu MI.
 368|Izveido savu komandu
-369|Galvenais MI atbild grupas vārdā. Ja vēlies, dod katram uzdevumu.
+369|Katrs MI tev atbild. Ja vēlies, dod katram uzdevumu.
 370|Izmēģini
 371|Nosūti īstu jautājumu un skaties, kā tavi MI atbild.
 372|Kādi ir trīs lēti veidi, kā iegūt pirmos klientus?
@@ -459,7 +454,7 @@
 459|{n} sekundes
 460|{n} minūtes
 461|Aizstāt
-462|Jaunais MI pārņem vietu, uzdevumu un vadību. Viss, ko rakstīja vecais, paliek.
+462|Jaunais MI pārņem vietu un uzdevumu. Viss, ko uzrakstīja vecais, paliek.
 463|Neviens cits MI nav gatavs. Vispirms pievieno atslēgu kādam no tiem.
 464|{ai} saņēma sarunas jaunāko daļu, nevis visu.
 465|Privāti ar {ai}
@@ -641,6 +636,11 @@
 660|CollabRater nevar izmantot kameru vai mikrofonu. Atļauj tos savas ierīces iestatījumos. Pārējos tu tāpat vari redzēt un dzirdēt.
 661|CollabRater videozvaniem vajag mūsu serveri, un tas vēl nedarbojas. Līdz tam izmanto Google Meet, Microsoft Teams vai Zoom.
 662|Lai pārējie tevi redzētu videozvanā. CollabRater nesaglabā no tā attēlus.
+663|Nav avota. Tas ir no MI atmiņas, tāpēc pārbaudi.
+664|Šobrīd visiem bez maksas. Neviens nemaksā.
+665|CollabRater tagad ir maksas plāns
+666|Maksas plāns maksā {price} mēnesī. Tu maksā tikai tad, ja to izvēlies. Bezmaksas plāns paliek, 10 stundas nedēļā.
+667|Ieslēdz maksāšanu, lai redzētu ziņu
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

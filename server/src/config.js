@@ -40,6 +40,8 @@ export function loadConfig(env) {
     // Who may open the private dashboard. These accounts can never be blocked.
     ownerEmails: (env.OWNER_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
     siteUrl: env.SITE_URL ?? '',
+    // Until Carl starts selling, everyone has everything for free. SELLING="no" in wrangler.toml says so.
+    selling: env.SELLING !== 'no',
     freeMessagesPerDay: int(env.FREE_MESSAGES_PER_DAY, 20),
     freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 10) * 3600,
     // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.

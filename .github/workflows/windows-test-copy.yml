@@ -60,8 +60,7 @@ jobs:
           flutter test integration_test/first_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=false
           flutter test integration_test/second_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=false
       - run: rm -rf "$APPDATA"/com.example/collabrater
-      # Locked to one computer, like the Android copy. TESTER_KEY only checks codes. The half that makes them is never here.
-      - run: flutter build windows --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
+      - run: flutter build windows --release --dart-define=PRACTICE=true
       - name: Add the Microsoft files the app needs to start
         run: |
           out=build/windows/x64/runner/Release

@@ -14,7 +14,7 @@ Odgovori AI stvarni su. Ako koristiš plaćeni ključ, ta ti tvrtka može naplat
 CollabRater u testu ne prima nikakva plaćanja, čak ni ako odabereš plaćeni plan. E-pošta se ne šalje, a prijave računa ne idu nikamo.
 Ne piši ništa privatno. Uz besplatan ključ tvrtka može koristiti ono što napišeš.
 ## Što isprobati
-1. Pitaj AI nešto, a zatim za glavnu odaberi drugu AI.
+1. Pitaj nešto AI-jeve. Svaki bi trebao odgovoriti.
 2. Dodaj tekstnu datoteku ili datoteku Word i pitaj nešto o njoj.
 3. Otvori „Uređivač teksta”, nešto napiši i spremi to kao Word i kao PDF.
 4. Daj malom timu botova posao uz „Timski zadatak”.
@@ -50,7 +50,7 @@ Ondje instaliraj CollabRater, odaberi Već imam račun i upiši istu e-poštu. T
 1. Dodirni Odaberi svoje AI, zatim neku AI, i učitaj njezin ključ. Nakon toga sjedi za tvojim stolom.
 2. U polje za poruku upiši što želiš.
 3. Dodirni Pošalji.
-Glavna AI odgovara za skupinu. Pomoćna AI javi se kad ima nešto dodati ili se ne slaže.
+Nijedan AI ne vodi stol. Svaki odgovara, a ti odlučuješ.
 
 # Okrugli stol
 ## Što je Okrugli stol
@@ -76,9 +76,9 @@ Upute: reci AI koji joj je zadatak u ovom razgovoru.
 Dodaj: izradi bota koji radi iza ove AI.
 Izbriši: ukloni bota. Rad koji je dovršio ostaje.
 Privatno: razgovaraj samo s ovom AI.
-Ispod njih su botovi te AI te Postavi kao glavnu, Zamijeni i Boja.
+Ispod njih su botovi AI-ja te Zamijeni i Boja.
 ## Što se događa kad zamijeniš AI?
-Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Nova preuzima mjesto, zadatak i vodstvo. Ne moraš počinjati ispočetka. Razgovor pokazuje tko je otišao, a tko došao, i sve što je stara AI napisala ostaje gdje je bilo, u svojoj boji.
+Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Novi AI preuzima mjesto i zadatak. Ne moraš počinjati ispočetka. Razgovor pokazuje tko je otišao, a tko došao, i sve što je stara AI napisala ostaje gdje je bilo, u svojoj boji.
 Nova AI dobiva raniji skupni razgovor, koliko može primiti. Ako je razgovor predug, jedan redak ti kaže da je dobila samo najnoviji dio. Cijeli razgovor uvijek ostaje na tvojem uređaju. Nova AI saznaje imena datoteka koje su ranije dodane, ali ne i što je u njima. Da neku pošalješ, dodirni gumb plus, a zatim Izvori. S plaćenom AI slanje ranijeg razgovora može ti povećati trošak.
 
 # Tvoj AI tim
@@ -107,12 +107,12 @@ CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su izm
 ## Dodaj bilo koji AI
 Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
 Upiši naziv AI i njezinu adresu pa nastavi. Zatim zalijepi svoj ključ i dodirni Isprobaj i spremi.
-## Odaberi glavnu AI
-Glavna AI odgovara za skupinu, pa umjesto triju odgovora dobivaš jedan jasan. Dodirni Postavi kao glavnu pokraj bilo koje AI da je promijeniš. Ne znaš koju bi? Pod Predloži glavnu AI za odaberi vrstu zadatka, a CollabRater bira onu koja je u tome dobra.
+## Svi su AI-jevi jednaki
+Nijedan AI ne vodi stol. Svaki ti odgovara i kaže u čemu se ne slaže s ostalima. Ti uspoređuješ, pitaš dalje i odlučuješ. Ispod svakog odgovora su njegovi izvori ili napomena da ih nema. Dodirni Spoji u jedan odgovor da od svih odgovora dobiješ jedan tekst.
 ## Svakoj AI daj zadatak
 Otvori izbornik, dodirni ime AI ispod Okruglog stola, a zatim Upute. Ondje upiši kratak zadatak, na primjer „provjeravaj brojke” ili „piši za početnike”. Nije obavezno, a možeš ga promijeniti kad god želiš.
 ## Pusti AI da rasprave
-Dodatni krugovi između AI određuju koliko dugo AI raspravljaju prije nego što dobiješ odgovor. Uz 0 glavna AI odgovara odmah. Uz 1, 2 ili 3 najprije razmijene mišljenja. Više krugova traje dulje, troši više poruka i stoji više s vlastitim ključem.
+Dodatni krugovi između AI određuju koliko dugo AI raspravljaju prije nego što dobiješ odgovor. Uz 0 svaki AI odgovara jednom. Uz 1, 2 ili 3 najprije razmijene mišljenja. Više krugova traje dulje, troši više poruka i stoji više s vlastitim ključem.
 
 # Tvoji vlastiti ključevi
 ## Što je ključ
@@ -182,8 +182,7 @@ Kad je odgovorilo više od jedne AI, dodirni gumb s klizačima pokraj Zajedničk
 Dodirni gumb s klizačima pokraj Zajednički plan, a zatim Provjeri tvrdnje. U odgovorima se traže sumnjivi podaci. Čuvar to radi sam dok je uključen. Njegove su oznake upozorenja, a ne dokazi, i svaka provjera troši dodatne poruke. Sve važno provjeri i ti.
 ## Što je Čuvar
 Čuvar traži sumnjive tvrdnje u najnovijim odgovorima AI. Ističe najviše tri: tvrdnje bez potpore, tvrdnje koje zvuče nesigurno i ono oko čega se AI ne slažu.
-Nije dodatna AI i ne zauzima mjesto. To je drugi zadatak za jednu od AI za tvojim stolom. Aplikacija ga daje prvoj AI koja nije Glavna AI, tako da provjerava netko drugi, a ne glavna.
-Primjer: ChatGPT je Glavna AI, Claude je sljedeći, a Gemini treći. Claude ti odgovara kao i obično, a zatim obavlja i posao Čuvara.
+To nije dodatni AI i ne zauzima mjesto. Jedan od AI-jeva za tvojim stolom radi to kao drugi zadatak.
 Ako je za stolom samo jedna AI, provjerava vlastite odgovore. Provjera je bolja s najmanje dvije.
 ## Kako koristiti Čuvara
 1. Dodirni gumb s klizačima pokraj Zajedničkog plana. Ondje je prekidač Čuvara, a nalazi se i u Postavkama. Uključen je od početka.
@@ -265,7 +264,7 @@ Drži aplikaciju otvorenom. Telefon može pauzirati aplikaciju u pozadini. Ako s
 ## Zaustavi tim
 Dodirni kvadratni gumb pokraj polja za poruku. Zaustavlja AI i sve botove. Dovršeni rad ostaje. Dodirni Nastavi rad da kreneš dalje ili Odustani da završiš.
 ## Što radi filtar
-Dvije se AI mogu složiti oko nečega lažnog. Filtar je zadnja AI za tvojim stolom koja nije glavna. Ne odlučuje kad je neriješeno. Traži tvrdnje koje su lažne, izmišljene ili ničim potkrijepljene, a glavna ih AI ispravlja prije nego što rad krene dalje.
+Dva AI-ja mogu se složiti oko nečega netočnog. Filtar je zadnji AI za tvojim stolom. Traži tvrdnje koje su netočne, izmišljene ili iza kojih nema ničega. Isprave se prije nego što se rad nastavi.
 Potrebne su barem dvije AI za stolom. Nešto mu i dalje može promaknuti, pa provjeri ono što je važno.
 ## Tko plaća botove
 Ti, sa svojim vlastitim ključevima. Plaćaš izravno AI tvrtki, a CollabRater nikad ništa ne dodaje na taj račun, ne prati ga i ne vidi ga. Bot nikad ne radi bez tvojeg ključa.

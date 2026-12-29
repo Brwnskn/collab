@@ -83,7 +83,6 @@
 84|İddiaları kontrol et
 85|Kontrol ediliyor…
 86|Yapay zekâlarını seç
-87|Bir görev seç
 88|Kapat
 89|Kod incelemesi
 90|Tek yanıtta birleştir
@@ -149,7 +148,6 @@
 152|Anahtarların
 153|Küfürleri gizle
 154|Büyük
-155|Lider yapay zekâ
 156|Bugün 20 mesajdan {messages} kaldı / Bu hafta {hours} sa {minutes} dk kaldı
 157|Açık
 158|Dinle
@@ -161,7 +159,6 @@
 164|Düşük
 165|Makine yazmış gibi okunan metni göster
 166|Bu yalnızca bir öneridir ve bu kontroller sık sık yanılır.
-167|Lider yap
 168|En uzun yanıt, token olarak
 169|Orta
 170|Sınırlı ücretsiz yapay zekâlarda bugünkü 20 mesajını kullandın. Bu CollabRater’ın kendi sınırıdır ve gece yarısı sıfırlanır. Kendi anahtarınla devam edebilirsin.
@@ -185,8 +182,8 @@
 189|Ücretli plan: süre sınırı yok
 190|En az 8 karakter kullan.
 191|Anahtarını yapıştır
-192|CollabRater, yapay zekâlarına birlikte çalışacakları ortak bir alan verir. Birbirlerinin yanıtlarını görürler, lider yapay zekâ grup adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.
-193|Dilediğin karışımda en fazla üç tane seç. Herhangi biri grup adına yanıt veren lider olabilir.
+192|CollabRater, yapay zekâlarına birlikte çalışacakları tek bir ortak alan verir. Birbirlerinin yanıtlarını görürler, her biri kendi adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.
+193|Yapay zekâlarını istediğin gibi seç. Hepsi eşittir ve her biri sana yanıt verir.
 194|Bugün ne ödeyeceğini görmek için bir plan seç.
 195|Plana ekle
 196|Bu sohbet için tek plan. Yapay zekâlar değişiklik önerebilir ama sen onaylamadan plana hiçbir şey girmez.
@@ -231,7 +228,7 @@
 236|Geri getirilen: {count}
 237|Bu kodu incele
 238|Yapay zekâlar arası ek turlar
-239|0 · Lider yapay zekâ yanıtlar
+239|0 · Her yapay zekâ bir kez yanıtlar
 240|Reklamlar
 241|Kendi yapay zekâ anahtarlarını kullan
 242|Sınırlı ücretsiz yapay zekâlar
@@ -262,13 +259,11 @@
 269|Bu gönderilmedi. CollabRater kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanılamaz. Hikâye yazıyorsan sahneyi gerçek yöntemler olmadan isteyebilirsin.
 270|Nefrete karşı kuralımızı ihlal ettiği için bu gönderilmedi. Lütfen o bölümü çıkar. Bu sürerse hesabın askıya alınabilir. Hata olduğunu düşünüyorsan bize yazabilirsin.
 271|Ödeme henüz açık değil. Senden ücret alınmadı.
-272|Şunun için lider yapay zekâ öner:
-273|Lider yapay zekâ artık {name}. Değiştirebilirsin.
 274|{old} sınırına ulaştı, işi {next} devraldı. Bu sohbet artık {next} tarafına gidiyor.
 275|Geçici
 276|Geçici sohbet
 277|Bu sohbet kaydedilmez. Uygulamayı kapatınca silinir.
-278|Lider yapay zekâyı sınırına ulaştır
+278|İlk yapay zekâyı sınırına ulaştır
 279|Test et ve kaydet
 280|Bu haftanın saatlerini tüket
 281|Bugünün mesajlarını tüket
@@ -358,7 +353,7 @@
 366|1. Aşağıdaki düğmeye dokun. {company} anahtar sayfası açılır.\n2. Giriş yap veya hesap oluştur.\n3. Billing bölümünde kart veya bakiye ekle. Yoksa yapay zekâ yanıt vermez.\n4. Yeni bir API anahtarı oluştur. Ad isterse CollabRater yaz.\n5. Anahtarı hemen kopyala, çünkü yalnızca bir kez görebilirsin.\n6. Buraya dön, yapıştır ve Test et ve kaydet’e dokun.
 367|Devam etmek için en az bir yapay zekâ bağla.
 368|Ekibini kur
-369|Lider yapay zekâ grup adına yanıt verir. İstersen her birine bir görev ver.
+369|Her yapay zekâ sana yanıt verir. İstersen her birine bir görev ver.
 370|Dene
 371|Gerçek bir soru gönder ve yapay zekâlarının yanıtlarını izle.
 372|İlk müşterilerimi bulmanın üç ucuz yolu nedir?
@@ -451,7 +446,7 @@
 459|{n} saniye
 460|{n} dakika
 461|Değiştir
-462|Yeni yapay zekâ yeri, görevi ve liderliği devralır. Eskisinin yazdığı her şey kalır.
+462|Yeni yapay zekâ yeri ve görevi devralır. Eskisinin yazdığı her şey kalır.
 463|Başka hazır yapay zekâ yok. Önce birine anahtar ekle.
 464|{ai} bu konuşmanın tamamını değil, son bölümünü aldı.
 465|{ai} ile özel
@@ -637,6 +632,11 @@
 660|CollabRater kamerayı veya mikrofonu kullanamıyor. Cihazının ayarlarından izin ver. Diğerlerini yine de görüp duyabilirsin.
 661|CollabRater’daki görüntülü aramalar için sunucumuz gerekir ve o henüz çalışmıyor. O zamana kadar Google Meet, Microsoft Teams veya Zoom kullan.
 662|Görüntülü aramada diğerleri seni görebilsin diye. CollabRater bundan hiçbir görüntü saklamaz.
+663|Kaynak yok. Bu, yapay zekânın belleğinden geliyor; kontrol et.
+664|Şu anda herkes için ücretsiz. Kimse ödemiyor.
+665|CollabRater’ın artık ücretli bir planı var
+666|Ücretli plan ayda {price}. Yalnızca seçersen ödersin. Ücretsiz plan haftada 10 saatle devam ediyor.
+667|Mesajı görmek için ödemeyi aç
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

@@ -67,7 +67,27 @@ class Workspace extends ChangeNotifier {
   /// Locks the backups the app makes by itself. It stays in this device's locked file and is never in a backup.
   String? _backupPassword;
 
-  bool paid = false;
+  bool get paid => _paid || !selling;
+  set paid(bool v) => _paid = v;
+  bool _paid = false;
+
+  /// False until Carl starts selling. Until then everyone has everything, and nobody pays.
+  bool selling = true;
+
+  /// The user has not yet been told that there is a paid plan now.
+  bool sellNews = false;
+
+  void _sells(bool now) {
+    if (now && !selling) sellNews = true;
+    selling = now;
+  }
+
+  /// In a test copy only: shows what happens on the day payment is turned on.
+  void startSelling() {
+    _sells(true);
+    changed(now: true);
+  }
+
 
   /// Buying the paid plan. Null in a test copy, where paying is only practice.
   Pay? pay;
@@ -105,7 +125,8 @@ class Workspace extends ChangeNotifier {
   void applyAccount(Account? a) {
     if (practice || a == null || identical(a, _account)) return;
     _account = a;
-    paid = a.paid;
+    _paid = a.paid;
+    _sells(a.selling);
     country = a.country;
     region = a.region;
     cents = a.cents;
@@ -165,7 +186,10 @@ class Workspace extends ChangeNotifier {
     keyModels = {
       for (final e in ((d['keyModels'] as Map?) ?? {}).entries) e.key as String: (e.value as List).cast<String>(),
     };
-    paid = practice && (d['paid'] as bool? ?? false);
+    _paid = practice && (d['paid'] as bool? ?? false);
+    // What was true last time, so the change is noticed after a restart too. A new install has no such note.
+    if (d['selling'] is bool) selling = d['selling'];
+    sellNews = d['sellNews'] as bool? ?? false;
     if (needsKeys && settings.place.isNotEmpty) {
       region = settings.place;
       country = countryIn(region, PlatformDispatcher.instance.locale.countryCode ?? '');
@@ -212,7 +236,9 @@ class Workspace extends ChangeNotifier {
         'lockedKeys': _lockedKeys,
         'backupPassword': _backupPassword,
         'keyModels': keyModels,
-        'paid': paid,
+        'paid': _paid,
+        'selling': selling,
+        'sellNews': sellNews,
       });
 
   // --- AIs and keys ---
@@ -304,7 +330,7 @@ class Workspace extends ChangeNotifier {
     final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
     c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(seatLimit).toList();
     _fixTeam(c);
-    // GPT-OSS can search the web and answers often on a free key, so it leads a new table. The user can change that.
+    // GPT-OSS can search the web and answers often on a free key, so it takes the first seat at a new table.
     if (c.messages.isEmpty && c.seats.any((s) => s.ai == 'gpt-oss')) c.lead = 'gpt-oss';
     settings.team = [c.lead, for (final s in c.seats) if (s.ai != c.lead) s.ai];
     changed();
@@ -592,16 +618,6 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  void setLead(Chat c, String ai) {
-    if (busy || !c.seats.any((s) => s.ai == ai)) return;
-    c.lead = ai;
-    changed();
-  }
-
-  /// The AI in this chat best suited to a kind of task.
-  String suggestLead(Chat c, Good task) =>
-      c.seats.map((s) => aiById(s.ai)).where((a) => a.good.contains(task)).firstOrNull?.id ?? c.lead;
-
   // --- Limits ---
 
   /// Counts free time only while the user is active, and pauses after 10 quiet minutes.
@@ -760,13 +776,14 @@ class Workspace extends ChangeNotifier {
           'The user may be going through something very hard. Be kind, stay with them, take them seriously, and gently point to the crisis line shown on their screen. Never say help is on the way or that someone is watching.'
         else
           'If the user seems to be in crisis, be kind, stay with them, and suggest their local crisis line or emergency number.',
-        'Say when you are unsure. Never invent facts or sources. Put code in triple backticks. Do not begin with your own name.',
+        'Name the source of every fact you state. When you looked it up on the web, its links are shown under your answer. When you did not, say that it is from memory. Never make up a source or a link. '
+            'Say when you are unsure. Put code in triple backticks. Do not begin with your own name.',
         if (settings.instructions.trim().isNotEmpty) "The user's standing instructions: ${settings.instructions.trim()}",
       ].join('\n');
 
   String _team(Chat c) => [
         for (final s in c.seats)
-          '${_nameOf(s.ai)}: ${s.ai == c.lead ? 'lead AI' : 'supporting AI'}${s.job.trim().isEmpty ? '' : ', working on: ${s.job.trim()}'}',
+          '${_nameOf(s.ai)}: at the table${s.job.trim().isEmpty ? '' : ', working on: ${s.job.trim()}'}',
       ].join('\n');
 
   String _plan(Chat c) => c.plan.isEmpty
@@ -1154,46 +1171,34 @@ class Workspace extends ChangeNotifier {
   Future<String> _collect(Ai ai, String text) async =>
       (await ai.send(AiRequest(ask: Ask.safety, system: '', text: text)).map((p) => p.text).toList()).join();
 
-  /// The lead AI answers for the group. Supporting AIs speak up when they disagree.
-  /// In extra rounds everyone does their part, and the lead AI pulls it together.
+  /// All AIs are equal. Each one answers the user, and in extra rounds they go on together.
+  /// Nobody sums it up by itself: the user compares, asks back and decides. (Carl, Dec 29, 2026: no lead AI.)
   Future<void> _group(Chat c) async {
-    final helpers = [for (final s in c.seats) if (s.ai != c.lead) s.ai];
-    await _speak(c, c.lead, Ask.answer,
-        'You are the lead AI. Answer for the whole group, and keep the shared plan up to date. $_planRules');
-    // When the lead can't answer, the next AI at the table does, so the user never waits for nothing. Its seat stays as it is.
-    while (c.messages.last.problem != null && c.messages.last.isAi && c.messages.last.problem != 'declined' && helpers.isNotEmpty && !_stopped) {
-      await _speak(c, helpers.removeAt(0), Ask.answer, 'The lead AI could not answer just now. Answer the user for the whole group. $_planRules');
-    }
-    for (final h in helpers) {
-      if (_stopped) return;
-      await _speak(
-          c,
-          h,
-          Ask.support,
-          'You are a supporting AI. The lead AI has answered for the group. If you agree, reply with exactly AGREE and nothing else. '
-          'Only if you disagree, or something important is wrong or missing, such as live facts the lead could not look up, say what and why in a few sentences.',
-          quietIfAgree: true);
-    }
-    for (var round = 0; round < settings.rounds; round++) {
-      for (final h in helpers) {
+    for (var round = 0; round <= settings.rounds; round++) {
+      for (final s in c.inOrder) {
         if (_stopped) return;
-        await _speak(c, h, Ask.answer,
-            'You are a supporting AI. Do the part of the job that suits you and build on the others by name. Add something new. $_planRules');
+        // Someone who left the table in the meantime says nothing more.
+        if (!c.seats.contains(s)) continue;
+        await _speak(c, s.ai, Ask.answer, round == 0 ? _asEquals : _goOn);
       }
-      if (_stopped || helpers.isEmpty) return;
-      await _speak(c, c.lead, Ask.answer,
-          "You are the lead AI. Bring the group's work together for the user and settle disagreements where you can. $_planRules");
+      if (c.seats.length < 2) return;
     }
   }
 
+  static const _asEquals = 'All AIs at this table are equal, and nobody leads. Answer the user yourself. '
+      'If others have answered before you, do not repeat them. Say briefly where you agree, and by name where you disagree or what is missing. '
+      'Only the user decides. $_planRules';
+  static const _goOn = 'All AIs at this table are equal, and nobody leads. Everyone has answered. React to the others by name and add something new. '
+      'If you have nothing new, say so in one sentence. Do not sum up for the group: the user decides. $_planRules';
+
   /// Lets one AI speak. A failure is shown in its place, and the others carry on.
   /// With [into], the words go to that private conversation and not to the group.
-  Future<void> _speak(Chat c, String ai, Ask ask, String part, {bool quietIfAgree = false, List<Message>? into}) async {
+  Future<void> _speak(Chat c, String ai, Ask ask, String part, {List<Message>? into}) async {
     final said = into ?? c.messages;
     if (into != null) alone = ai;
     final message = Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
     thinking = ai;
-    live = quietIfAgree ? null : message;
+    live = message;
     notifyListeners();
     final question = said.lastWhere((m) => m.who == 'user', orElse: () => Message(who: 'user', name: ''));
     final (own, cut) = _history(said, ai);
@@ -1226,14 +1231,11 @@ class Workspace extends ChangeNotifier {
           text: '$text\n\nWrite ${message.name}\'s next message.',
         ),
         onText: (t) {
-          // Wait to see whether a supporting AI is only agreeing.
-          if (quietIfAgree && 'AGREE'.startsWith(t.trim().substring(0, t.trim().length.clamp(0, 5)))) return;
           message.text = readProposals(t, ai).$1.split('[[').first;
           live = message;
           _soon();
         },
       );
-      if (quietIfAgree && RegExp(r'^AGREE\W*$').hasMatch(reply.text)) return;
       final (words, proposals) = readProposals(reply.text, ai);
       if (words.isEmpty && proposals.isEmpty) {
         if (!_stopped) throw const AiProblem('failed');
@@ -1243,7 +1245,9 @@ class Workspace extends ChangeNotifier {
         ..text = words
         // Private words never go on the plan, because the whole table can read that.
         ..proposals = into == null ? proposals : []
-        ..sources = reply.sources;
+        ..sources = reply.sources
+        // With a file, the answer comes from there and not from the AI's memory.
+        ..bare = reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty;
       said.add(message);
       onFinished?.call(message);
     } on AiProblem catch (e) {

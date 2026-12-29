@@ -84,7 +84,6 @@
 84|Overiť tvrdenia
 85|Kontroluje sa…
 86|Vyber si AI
-87|Vyber úlohu
 88|Zavrieť
 89|Kontrola kódu
 90|Spojiť do jednej odpovede
@@ -152,7 +151,6 @@
 152|Kľúče
 153|Skryť nadávky
 154|Veľké
-155|Hlavná AI
 156|Dnes zostáva {messages} z 20 správ / Tento týždeň {hours} h {minutes} min
 157|Svetlý
 158|Vypočuť
@@ -164,7 +162,6 @@
 164|Nízka
 165|Upozorniť na text, ktorý môže pôsobiť ako napísaný strojom
 166|Je to len návrh a takéto kontroly sa často mýlia.
-167|Nastaviť ako hlavnú
 168|Najdlhšia odpoveď, v tokenoch
 169|Stredná
 170|Využil si dnešných 20 správ s obmedzenými AI zadarmo. Je to vlastný limit CollabRatera a obnoví sa o polnoci. S vlastným kľúčom môžeš pokračovať.
@@ -189,8 +186,8 @@
 189|Platený program: bez časového limitu
 190|Použi aspoň 8 znakov.
 191|Vlož svoj kľúč
-192|CollabRater dáva tvojim AI jeden spoločný priestor na spoluprácu. Navzájom vidia svoje odpovede, hlavná AI hovorí za skupinu a zmeny, ktoré schváliš, idú do jedného spoločného plánu.
-193|Vyber až tri v ľubovoľnej kombinácii. Ktorákoľvek môže byť hlavná AI, ktorá odpovedá za skupinu.
+192|CollabRater dáva tvojim AI jeden spoločný priestor na prácu. Vidia odpovede ostatných, každá hovorí sama za seba a zmeny, ktoré schváliš, idú do jedného spoločného plánu.
+193|Vyber si svoje AI v ľubovoľnej kombinácii. Všetky sú si rovné a každá ti odpovedá.
 194|Vyber program a uvidíš, koľko by si dnes zaplatil.
 195|Pridať do plánu
 196|Jeden plán pre tento čet. AI môžu navrhovať zmeny a nič sa doň nedostane, kým to neschváliš.
@@ -236,7 +233,7 @@
 236|Obnovené: {count}
 237|Skontrolovať tento kód
 238|Ďalšie kolá medzi AI
-239|0 · Odpovedá hlavná AI
+239|0 · Každá AI odpovie raz
 240|Reklamy
 241|Používať vlastné kľúče k AI
 242|Obmedzené AI zadarmo
@@ -269,13 +266,11 @@
 269|Toto sa neodoslalo. CollabRater sa nesmie používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Ak píšeš príbeh, môžeš si vypýtať scénu bez skutočných návodov.
 270|Toto sa neodoslalo, lebo to porušuje naše pravidlo proti nenávisti. Tú časť vynechaj. Ak sa to bude opakovať, účet môže byť pozastavený. Napíš nám, ak si myslíš, že ide o omyl.
 271|Platba zatiaľ nie je dostupná. Nič ti nebolo účtované.
-272|Navrhnúť hlavnú AI na:
-273|{name} je teraz hlavná AI. Môžeš to zmeniť.
 274|{old} dosiahla limit, takže ju nahradila {next}. Tento čet teraz ide do {next}.
 275|Dočasný
 276|Dočasný čet
 277|Tento čet sa neukladá. Po zatvorení aplikácie zmizne.
-278|Vyčerpať limit hlavnej AI
+278|Nechať prvú AI naraziť na limit
 279|Vyskúšať a uložiť
 280|Vyčerpať hodiny tohto týždňa
 281|Vyčerpať dnešné správy
@@ -366,7 +361,7 @@
 366|1. Ťukni na tlačidlo nižšie. Otvorí sa stránka kľúčov {company}.\n2. Prihlás sa tam alebo si vytvor účet.\n3. V časti Billing pridaj kartu alebo kredit. Bez toho AI neodpovie.\n4. Vytvor nový kľúč API. Ak chce názov, napíš CollabRater.\n5. Kľúč hneď skopíruj, lebo ho možno uvidíš iba raz.\n6. Vráť sa sem, vlož ho a ťukni na Vyskúšať a uložiť.
 367|Ak chceš pokračovať, pripoj aspoň jednu AI.
 368|Zostav si tím
-369|Hlavná AI odpovedá za skupinu. Ak chceš, daj každej úlohu.
+369|Každá AI ti odpovedá. Ak chceš, daj každej úlohu.
 370|Vyskúšaj to
 371|Pošli skutočnú otázku a sleduj, ako tvoje AI odpovedajú.
 372|Aké sú tri lacné spôsoby, ako získať prvých zákazníkov?
@@ -459,7 +454,7 @@
 459|{n} sekúnd
 460|{n} minút
 461|Vymeniť
-462|Nová AI prevezme miesto, úlohu aj vedenie. Všetko, čo napísala tá stará, zostáva.
+462|Nová AI prevezme miesto a úlohu. Všetko, čo napísala stará, zostane.
 463|Žiadna iná AI nie je pripravená. Najprv k niektorej pridaj kľúč.
 464|{ai} má najnovšiu časť tohto rozhovoru, nie celý.
 465|Súkromne s {ai}
@@ -641,6 +636,11 @@
 660|CollabRater nemôže použiť kameru alebo mikrofón. Povoľ ich v nastaveniach svojho zariadenia. Ostatných aj tak uvidíš a budeš počuť.
 661|Videohovory v CollabRateri potrebujú náš server a ten ešte nebeží. Dovtedy použi Google Meet, Microsoft Teams alebo Zoom.
 662|Aby ťa ostatní vo videohovore videli. CollabRater z neho neuchováva žiadny obraz.
+663|Bez zdroja. Toto je z pamäti AI, tak si to over.
+664|Teraz je to pre všetkých zadarmo. Nikto neplatí.
+665|CollabRater má odteraz platený plán
+666|Platený plán stojí {price} mesačne. Platíš, len ak si ho vyberieš. Bezplatný plán zostáva, s 10 hodinami týždenne.
+667|Zapnúť platenie a ukázať správu
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

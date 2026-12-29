@@ -73,7 +73,7 @@
 "paidShort": "Paid plan: no time limit",
 "paidWith": "Paid through: {store}",
 "payFailed": "The payment did not go through. Try again in a moment.",
-"payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.",
+"payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.",
 "payWaiting": "Your payment is still being confirmed. The paid plan opens as soon as it arrives.",
 "planPaid": "Plan: Paid. No time limit, no 20-message daily cap, no ads.",
 "plansTitle": "Plans",

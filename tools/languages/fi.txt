@@ -84,7 +84,6 @@
 84|Tarkista väitteet
 85|Tarkistetaan…
 86|Valitse tekoälysi
-87|Valitse tehtävä
 88|Sulje
 89|Koodin tarkistus
 90|Yhdistä yhdeksi vastaukseksi
@@ -152,7 +151,6 @@
 152|Avaimet
 153|Piilota kirosanat
 154|Suuri
-155|Johtava tekoäly
 156|Tänään jäljellä {messages}/20 viestiä / Tällä viikolla {hours} h {minutes} min
 157|Vaalea
 158|Kuuntele
@@ -164,7 +162,6 @@
 164|Matala
 165|Osoita teksti, joka voi vaikuttaa koneen kirjoittamalta
 166|Tämä on ehdotus, ja tällaiset tarkistukset ovat usein väärässä.
-167|Tee johtavaksi
 168|Pisin vastaus, tokeneina
 169|Keskitaso
 170|Olet käyttänyt tämän päivän 20 viestiä rajoitetuilla ilmaisilla tekoälyillä. Raja on CollabRaterin oma ja nollautuu keskiyöllä. Voit jatkaa omalla avaimellasi.
@@ -189,8 +186,8 @@
 189|Maksullinen tilaus: ei aikarajaa
 190|Käytä vähintään 8 merkkiä.
 191|Liitä avaimesi
-192|CollabRater antaa tekoälyillesi yhteisen tilan työskennellä yhdessä. Ne näkevät toistensa vastaukset, johtava tekoäly puhuu ryhmän puolesta, ja hyväksymäsi muutokset menevät yhteiseen suunnitelmaan.
-193|Valitse enintään kolme, missä yhdistelmässä tahansa. Mikä tahansa niistä voi olla johtava tekoäly, joka vastaa ryhmän puolesta.
+192|CollabRater antaa tekoälyillesi yhden yhteisen paikan työskennellä. Ne näkevät toistensa vastaukset, jokainen puhuu omasta puolestaan, ja hyväksymäsi muutokset menevät yhteen yhteiseen suunnitelmaan.
+193|Valitse tekoälysi vapaasti. Kaikki ovat tasavertaisia, ja jokainen vastaa sinulle.
 194|Valitse tilaus, niin näet, mitä maksaisit tänään.
 195|Lisää suunnitelmaan
 196|Yksi suunnitelma tälle keskustelulle. Tekoälyt voivat ehdottaa muutoksia, mutta mitään ei lisätä ilman hyväksyntääsi.
@@ -236,7 +233,7 @@
 236|Palautettu: {count}
 237|Tarkista tämä koodi
 238|Lisäkierrokset tekoälyjen kesken
-239|0 · Johtava tekoäly vastaa
+239|0 · Jokainen tekoäly vastaa kerran
 240|Mainokset
 241|Käytä omia tekoälyavaimiasi
 242|Rajoitetut ilmaiset tekoälyt
@@ -269,13 +266,11 @@
 269|Tätä ei lähetetty. CollabRateria ei saa käyttää kenenkään uhkaamiseen eikä vahingon suunnitteluun tai aiheuttamiseen. Jos kirjoitat tarinaa, voit pyytää kohtausta ilman todellisia ohjeita.
 270|Tätä ei lähetetty, koska se rikkoo vihan vastaista sääntöämme. Jätä se osa pois. Jos tämä toistuu, tilisi voidaan jäädyttää. Kirjoita meille, jos tämä on mielestäsi virhe.
 271|Maksaminen ei ole vielä mahdollista. Sinulta ei ole veloitettu mitään.
-272|Ehdota johtavaa tekoälyä tehtävään:
-273|{name} on nyt johtava tekoäly. Voit vaihtaa sen.
 274|{old} saavutti rajansa, joten {next} jatkaa. Tämä keskustelu menee nyt tekoälylle {next}.
 275|Väliaikainen
 276|Väliaikainen keskustelu
 277|Tätä keskustelua ei tallenneta. Se katoaa, kun suljet sovelluksen.
-278|Täytä johtavan tekoälyn raja
+278|Anna ensimmäisen tekoälyn osua rajaansa
 279|Testaa ja tallenna
 280|Käytä tämän viikon tunnit loppuun
 281|Käytä tämän päivän viestit loppuun
@@ -366,7 +361,7 @@
 366|1. Napauta alla olevaa painiketta. Yrityksen {company} avainsivu avautuu.\n2. Kirjaudu siellä sisään tai luo tili.\n3. Lisää kortti tai rahaa kohdassa Billing. Ilman sitä tekoäly ei vastaa.\n4. Luo uusi API-avain. Jos se tarvitsee nimen, kirjoita CollabRater.\n5. Kopioi avain heti, sillä saatat nähdä sen vain kerran.\n6. Palaa tänne, liitä avain ja napauta Testaa ja tallenna.
 367|Jatka yhdistämällä vähintään yksi tekoäly.
 368|Kokoa tiimisi
-369|Johtava tekoäly vastaa ryhmän puolesta. Anna halutessasi jokaiselle tehtävä.
+369|Jokainen tekoäly vastaa sinulle. Anna kullekin tehtävä, jos haluat.
 370|Kokeile
 371|Lähetä oikea kysymys ja katso, miten tekoälysi vastaavat.
 372|Mitkä ovat kolme halpaa tapaa saada ensimmäiset asiakkaani?
@@ -459,7 +454,7 @@
 459|{n} sekuntia
 460|{n} minuuttia
 461|Vaihda
-462|Uusi tekoäly ottaa paikan, tehtävän ja johtovuoron. Kaikki vanhan kirjoittama säilyy.
+462|Uusi tekoäly ottaa paikan ja tehtävän. Kaikki, mitä vanha kirjoitti, säilyy.
 463|Mikään muu tekoäly ei ole valmiina. Lisää ensin jollekin niistä avain.
 464|{ai} sai keskustelun uusimman osan, ei kaikkea.
 465|Yksityinen: {ai}
@@ -641,6 +636,11 @@
 660|CollabRater ei voi käyttää kameraa tai mikrofonia. Salli ne laitteesi asetuksissa. Näet ja kuulet muut silti.
 661|CollabRaterin videopuhelut tarvitsevat palvelimemme, eikä se ole vielä käynnissä. Käytä siihen asti Google Meetiä, Microsoft Teamsia tai Zoomia.
 662|Jotta muut näkevät sinut videopuhelussa. CollabRater ei säilytä siitä kuvia.
+663|Ei lähdettä. Tämä on tekoälyn muistista, joten tarkista se.
+664|Nyt ilmainen kaikille. Kukaan ei maksa.
+665|CollabRaterissa on nyt maksullinen tilaus
+666|Maksullinen tilaus maksaa {price} kuukaudessa. Maksat vain, jos valitset sen. Ilmainen vaihtoehto säilyy, 10 tuntia viikossa.
+667|Laita maksaminen päälle, niin näet viestin
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

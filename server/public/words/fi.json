@@ -73,7 +73,7 @@
 "paidShort": "Maksullinen tilaus: ei aikarajaa",
 "paidWith": "Maksettu: {store}",
 "payFailed": "Maksu ei mennyt läpi. Yritä hetken päästä uudelleen.",
-"payFor": "CollabRater antaa tekoälyillesi yhteisen tilan työskennellä yhdessä. Ne näkevät toistensa vastaukset, johtava tekoäly puhuu ryhmän puolesta, ja hyväksymäsi muutokset menevät yhteiseen suunnitelmaan.",
+"payFor": "CollabRater antaa tekoälyillesi yhden yhteisen paikan työskennellä. Ne näkevät toistensa vastaukset, jokainen puhuu omasta puolestaan, ja hyväksymäsi muutokset menevät yhteen yhteiseen suunnitelmaan.",
 "payWaiting": "Maksua vahvistetaan vielä. Maksullinen paketti avautuu heti, kun maksu on perillä.",
 "planPaid": "Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa, ei mainoksia.",
 "plansTitle": "Tilaukset",

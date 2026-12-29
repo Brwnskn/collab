@@ -14,7 +14,7 @@ The AIs’ answers are real. If you use a paid key, that AI company can charge y
 CollabRater takes no payment in the test, even if you choose the paid plan. No emails are sent, and reports about accounts go nowhere.
 Don’t type anything private. With a free key, the company may use what you type.
 ## What to try
-1. Ask the AIs something, then make another AI the lead.
+1. Ask the AIs something. Each one should answer.
 2. Add a text or Word file and ask about it.
 3. Write something in the Writing editor, and save it as Word and as PDF.
 4. Give a small team of bots a job with Team job.
@@ -53,7 +53,7 @@ Install CollabRater there, choose I already have an account, and enter the same 
 1. Tap Choose your AIs, tap an AI and load its key. It then sits at your table.
 2. Type what you want in the message box.
 3. Tap Send.
-The lead AI answers for the group. A supporting AI speaks up when it has something to add or disagrees.
+No AI leads at the table. Each one answers, and you decide.
 ! The main screen: The full CollabRater screen with labels on the menu, the Round Table, the Shared plan button, the message box, the plus button, the microphone and the Send button. This is the most useful picture in the whole help menu.
 
 # The Round Table
@@ -80,9 +80,9 @@ Instructions: tell the AI what its job is in this chat.
 Add: make a bot that works behind this AI.
 Delete: remove a bot. The work it finished stays.
 Private: talk with this AI alone.
-Below them are the AI's bots, and Make lead, Replace and Color.
+Below them are the AI's bots, and Replace and Color.
 ## What happens when you replace an AI?
-Open the menu, tap the AI's name, tap Replace and choose another AI. The new one takes over the place, the job and the lead. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
+Open the menu, tap the AI's name, tap Replace and choose another AI. The new AI takes over the place and the job. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
 The new AI receives the earlier group conversation, as much as it can take. If the conversation is too long, a line tells you that it got only the latest part. The whole conversation always stays on your device. The new AI is told the names of files you added earlier, but not what is in them. To send one, tap the plus button, then Sources. With a paid AI, sending the earlier conversation can add to your cost.
 # Your AI team
 ## Not all AIs are the same
@@ -111,13 +111,12 @@ CollabRater is not an AI company and does not pay for AI services. Any charges a
 ## Add any AI
 Is an AI missing? If its company has an address for apps that works like OpenAI’s, you can add it here. The company’s website shows the address and gives you the key.
 Type the AI’s name and its address and go on. Then paste your key and tap Test and save.
-## Choose the lead AI
-The lead AI answers for the group, so you get one clear answer instead of three. Tap Make lead beside any AI to change it. Not sure which to pick? Under Suggest a lead AI for, choose the kind of task, and CollabRater picks one that is good at it.
-! The lead AI: Three round faces at a table, each in its own color. The middle one has a small star and a speech bubble. The other two pass notes to it.
+## All AIs are equal
+No AI leads at the table. Each one answers you and says where it disagrees with the others. You compare, ask back and decide. Under each answer are its sources, or a note that it has none. Tap Combine into one answer to make one text out of all the answers.
 ## Give each AI a job
 Open the menu, tap the AI's name under the Round Table, then Instructions. Write a short job there, such as "check the numbers" or "write for beginners". It is optional, and you can change it at any time.
 ## Let the AIs talk it over
-AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, the lead AI answers right away. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
+AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, each AI answers once. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
 ! Follow-up rounds: A simple loop of three arrows between three AIs, with a counter going 1, 2, 3, and one final answer coming out.
 
 # Your own keys
@@ -192,8 +191,7 @@ Tap the controls button beside Shared plan, then Check the claims. The answers a
 ! The Watchdog: A friendly guard dog holding a magnifying glass over one line of an answer.
 ## What the Watchdog is
 The Watchdog looks for doubtful claims in the AIs’ latest answers. It points out up to three: claims without support, claims that sound unsure, and points where the AIs disagree.
-It is not an extra AI, and it takes no seat. It is a second job for one of the AIs at your table. The app gives it to the first AI that is not the Lead AI, so someone other than the Lead does the checking.
-Example: ChatGPT is the Lead AI, Claude is next and Gemini is third. Claude answers you as usual, and then does the Watchdog’s job too.
+It is not an extra AI, and it takes no seat. One of the AIs at your table does it as a second job.
 If only one AI is at the table, it checks its own answers. The check is better with at least two.
 ## How to use the Watchdog
 1. Tap the controls button beside Shared plan. The Watchdog’s switch is there, and also in Settings. It is on from the start.
@@ -278,7 +276,7 @@ Keep the app open. A phone can pause an app in the background. If that happens, 
 ## Stop a team
 Tap the square button beside the message box. It stops the AIs and every bot. The work that was finished stays. Tap Carry on to go on, or Cancel to end it.
 ## What the filter does
-Two AIs can agree on something false. The filter is the last AI at your table that is not the lead. It does not break ties. It looks for statements that are false, made up or have nothing behind them, and the lead AI corrects them before the work goes further.
+Two AIs can agree on something false. The filter is the last AI at your table. It looks for statements that are false, made up or have nothing behind them. They are corrected before the work goes further.
 It needs at least two AIs at the table. It can still miss something, so check what matters.
 ## Who pays for the bots
 You do, on your own keys. You pay the AI company directly, and CollabRater never adds, tracks or sees that bill. A bot never runs without a key of yours.

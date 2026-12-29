@@ -84,7 +84,6 @@
 84|Állítások ellenőrzése
 85|Ellenőrzés…
 86|Válaszd ki az MI-idet
-87|Válassz feladatot
 88|Bezárás
 89|Kódellenőrzés
 90|Egyesítés egy válaszba
@@ -152,7 +151,6 @@
 152|Kulcsok
 153|Káromkodás elrejtése
 154|Nagy
-155|Vezető MI
 156|Ma még {messages} üzenet a 20-ból / Ezen a héten még {hours} óra {minutes} perc
 157|Világos
 158|Meghallgatás
@@ -164,7 +162,6 @@
 164|Alacsony
 165|Gépiesnek ható szöveg megjelölése
 166|Ez csak javaslat, és az ilyen ellenőrzések gyakran tévednek.
-167|Legyen ez a vezető
 168|Leghosszabb válasz, tokenben
 169|Közepes
 170|Elhasználtad a mai 20 üzenetet a korlátozott ingyenes MI-kkel. Ez a CollabRater saját korlátja, és éjfélkor újraindul. Saját kulccsal folytathatod.
@@ -189,8 +186,8 @@
 189|Fizetős csomag: nincs időkorlát
 190|Legalább 8 karaktert adj meg.
 191|Illeszd be a kulcsodat
-192|A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgozhatnak. Látják egymás válaszait, egy vezető MI beszél a csoport nevében, és az általad jóváhagyott változások egy közös tervbe kerülnek.
-193|Válassz legfeljebb hármat, bármilyen összeállításban. Bármelyik lehet a vezető MI, amely a csoport nevében válaszol.
+192|A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgoznak. Látják egymás válaszait, mindegyik a saját nevében beszél, és az általad jóváhagyott változások egy közös tervbe kerülnek.
+193|Válaszd ki az MI-idet, tetszőleges összeállításban. Mind egyenlők, és mindegyik válaszol neked.
 194|Válassz csomagot, hogy lásd, mennyit fizetnél ma.
 195|Hozzáadás a tervhez
 196|Egy terv ehhez a csevegéshez. Az MI-k javasolhatnak változtatásokat, de semmi nem kerül bele a jóváhagyásod nélkül.
@@ -236,7 +233,7 @@
 236|Visszahozva: {count}
 237|Kód ellenőrzése
 238|További körök az MI-k között
-239|0 · A vezető MI válaszol
+239|0 · Mindegyik MI egyszer válaszol
 240|Hirdetések
 241|Saját MI-kulcsok használata
 242|Korlátozott ingyenes MI-k
@@ -269,13 +266,11 @@
 269|Ezt nem küldtük el. A CollabRater nem használható fenyegetésre, sem arra, hogy bárkinek ártó dolgot tervezz vagy kárt okozz. Ha történetet írsz, kérheted a jelenetet valódi útmutatás nélkül.
 270|Ezt nem küldtük el, mert sérti a gyűlölet elleni szabályunkat. Hagyd ki ezt a részt. Ha ez ismétlődik, a fiókodat felfüggeszthetjük. Írj nekünk, ha szerinted ez tévedés.
 271|A fizetés még nem érhető el. Nem terheltünk semmit.
-272|Vezető MI javaslata ehhez:
-273|{name} most a vezető MI. Ezt módosíthatod.
 274|{old} elérte a korlátját, ezért {next} vette át. Ez a csevegés most ide megy: {next}.
 275|Ideiglenes
 276|Ideiglenes csevegés
 277|Ezt a csevegést nem mentjük. Az alkalmazás bezárásakor eltűnik.
-278|A vezető MI korlátjának kimerítése
+278|Érje el az első MI a korlátját
 279|Kipróbálás és mentés
 280|A heti órák elhasználása
 281|A mai üzenetek elhasználása
@@ -366,7 +361,7 @@
 366|1. Koppints az alábbi gombra. Megnyílik a(z) {company} kulcsoldala.\n2. Jelentkezz be ott, vagy hozz létre fiókot.\n3. A Billing résznél adj meg kártyát vagy tölts fel pénzt. Enélkül az MI nem válaszol.\n4. Hozz létre új API-kulcsot. Ha nevet kér, írd be: CollabRater.\n5. Azonnal másold ki a kulcsot, mert lehet, hogy csak egyszer látod.\n6. Gyere vissza ide, illeszd be, és koppints a Kipróbálás és mentés gombra.
 367|A folytatáshoz csatlakoztass legalább egy MI-t.
 368|Állítsd össze a csapatodat
-369|A vezető MI válaszol a csoport nevében. Ha szeretnéd, adj mindegyiknek feladatot.
+369|Mindegyik MI válaszol neked. Ha szeretnéd, adj mindegyiknek feladatot.
 370|Próbáld ki
 371|Küldj el egy igazi kérdést, és nézd, hogyan válaszolnak az MI-id.
 372|Mi az a három olcsó módszer, amellyel megszerezhetem az első ügyfeleimet?
@@ -459,7 +454,7 @@
 459|{n} másodperc
 460|{n} perc
 461|Csere
-462|Az új MI átveszi a helyet, a feladatot és a vezetést. Minden, amit a régi írt, megmarad.
+462|Az új MI átveszi a helyet és a feladatot. Minden, amit a régi írt, megmarad.
 463|Nincs másik kész MI. Először adj kulcsot valamelyikhez.
 464|{ai} a beszélgetés legújabb részét kapta meg, nem az egészet.
 465|Privátban: {ai}
@@ -641,6 +636,11 @@
 660|A CollabRater nem tudja használni a kamerát vagy a mikrofont. Engedélyezd őket az eszközöd beállításaiban. A többieket így is látod és hallod.
 661|A CollabRater videóhívásaihoz a mi szerverünk kell, és az még nem működik. Addig használd a Google Meetet, a Microsoft Teamst vagy a Zoomot.
 662|Hogy a többiek lássanak a videóhívásban. A CollabRater nem őriz meg róla képet.
+663|Nincs forrás. Ez az MI emlékezetéből van, ezért ellenőrizd.
+664|Most mindenkinek ingyenes. Senki sem fizet.
+665|A CollabRaternek már van fizetős csomagja
+666|A fizetős csomag ára {price} havonta. Csak akkor fizetsz, ha ezt választod. Az ingyenes csomag megmarad, heti 10 órával.
+667|Fizetés bekapcsolása az üzenet megnézéséhez
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

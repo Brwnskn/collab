@@ -14,7 +14,7 @@ As respostas das IA são reais. Se usares uma chave paga, essa empresa de IA pod
 O CollabRater não recebe nenhum pagamento no teste, mesmo que escolhas o plano pago. Não são enviados emails, e as denúncias de contas não vão para lado nenhum.
 Não escrevas nada privado. Com uma chave grátis, a empresa pode usar o que escreves.
 ## O que experimentar
-1. Pergunta algo às IA e depois escolhe outra IA principal.
+1. Pergunta alguma coisa às IA. Cada uma deve responder.
 2. Adiciona um ficheiro de texto ou Word e faz uma pergunta sobre ele.
 3. Escreve algo no «Editor de texto» e guarda-o como Word e como PDF.
 4. Dá uma tarefa a uma pequena equipa de bots com «Trabalho de equipa».
@@ -50,7 +50,7 @@ Instala lá o CollabRater, escolhe Já tenho conta e escreve o mesmo e-mail. O t
 1. Toca em Escolhe as tuas IA, depois numa IA, e carrega a chave dela. A seguir, ela senta-se à tua mesa.
 2. Escreve o que queres na caixa de mensagem.
 3. Toca em Enviar.
-A IA principal responde pelo grupo. Uma IA de apoio intervém quando tem algo a acrescentar ou não concorda.
+Nenhuma IA lidera a mesa. Cada uma responde, e tu decides.
 
 # A Mesa redonda
 ## O que é a Mesa redonda
@@ -76,9 +76,9 @@ Instruções: diz à IA qual é a tarefa dela neste chat.
 Adicionar: cria um bot que trabalha por trás desta IA.
 Eliminar: remove um bot. O trabalho que ele terminou fica.
 Privado: fala a sós com esta IA.
-Por baixo estão os bots da IA, e também Tornar principal, Substituir e Cor.
+Por baixo estão os bots da IA, e Substituir e Cor.
 ## O que acontece quando substituis uma IA?
-Abre o menu, toca no nome da IA, toca em Substituir e escolhe outra IA. A nova fica com o lugar, a tarefa e a liderança. Não tens de começar de novo. A conversa mostra quem saiu e quem entrou, e tudo o que a IA antiga escreveu fica onde estava, com a cor dela.
+Abre o menu, toca no nome da IA, toca em Substituir e escolhe outra IA. A nova IA fica com o lugar e a tarefa. Não tens de começar de novo. A conversa mostra quem saiu e quem entrou, e tudo o que a IA antiga escreveu fica onde estava, com a cor dela.
 A nova IA recebe a conversa anterior do grupo, até onde conseguir. Se a conversa for demasiado longa, uma linha diz-te que ela só recebeu a parte mais recente. A conversa completa fica sempre no teu dispositivo. A nova IA fica a saber os nomes dos ficheiros que adicionaste antes, mas não o que contêm. Para enviares um, toca no botão mais e depois em Fontes. Com uma IA paga, enviar a conversa anterior pode aumentar o teu custo.
 
 # A tua equipa de IA
@@ -107,12 +107,12 @@ O CollabRater não é uma empresa de IA e não paga serviços de IA. Quaisquer c
 ## Adicionar qualquer IA
 Falta uma IA? Se a empresa dela tiver um endereço para aplicações que funcione como o da OpenAI, podes adicioná-la aqui. O site da empresa mostra o endereço e dá-te a chave.
 Escreve o nome da IA e o endereço dela e continua. Depois cola a tua chave e toca em Testar e guardar.
-## Escolher a IA principal
-A IA principal responde pelo grupo, por isso recebes uma resposta clara em vez de três. Toca em Tornar principal ao lado de qualquer IA para a mudar. Não sabes qual escolher? Em Sugerir uma IA principal para, escolhe o tipo de tarefa, e o CollabRater indica uma que é boa nisso.
+## Todas as IA são iguais
+Nenhuma IA lidera a mesa. Cada uma responde-te e diz onde discorda das outras. Tu comparas, voltas a perguntar e decides. Por baixo de cada resposta estão as fontes, ou uma nota a dizer que não há. Toca em Juntar numa só resposta para fazer um só texto de todas as respostas.
 ## Dar uma tarefa a cada IA
 Abre o menu, toca no nome da IA por baixo de Mesa redonda e depois em Instruções. Escreve lá uma tarefa curta, como «verifica os números» ou «escreve para principiantes». É opcional, e podes mudá-la quando quiseres.
 ## Deixar as IA conversarem entre si
-As Rondas extra entre as IA decidem quanto tempo as IA debatem antes de receberes a resposta. Com 0, a IA principal responde logo. Com 1, 2 ou 3, trocam ideias primeiro. Mais rondas demoram mais, usam mais mensagens e custam mais com a tua própria chave.
+As Rondas extra entre as IA decidem quanto tempo as IA debatem antes de receberes a resposta. Com 0, cada IA responde uma vez. Com 1, 2 ou 3, trocam ideias primeiro. Mais rondas demoram mais, usam mais mensagens e custam mais com a tua própria chave.
 
 # As tuas próprias chaves
 ## O que é uma chave
@@ -182,8 +182,7 @@ Quando mais do que uma IA respondeu, toca no botão dos controlos ao lado de Pla
 Toca no botão dos controlos ao lado de Plano comum e depois em Verificar as afirmações. As respostas são revistas à procura de factos duvidosos. O Vigilante faz isso sozinho enquanto está ligado. Os alertas dele são avisos, não provas, e cada verificação usa mensagens extra. Verifica tu o que for importante.
 ## O que é o Vigilante
 O Vigilante procura afirmações duvidosas nas últimas respostas das IA. Aponta três, no máximo: afirmações sem fundamento, afirmações que parecem incertas e pontos em que as IA não concordam.
-Não é uma IA a mais e não ocupa lugar. É uma segunda tarefa para uma das IA da tua mesa. A app dá-a à primeira IA que não é a IA principal, para que seja outra a verificar.
-Exemplo: o ChatGPT é a IA principal, o Claude é o seguinte e o Gemini o terceiro. O Claude responde-te como de costume e depois faz também o trabalho do Vigilante.
+Não é uma IA extra e não ocupa lugar. Uma das IA da tua mesa fá-lo como segunda tarefa.
 Se só houver uma IA na mesa, verifica as suas próprias respostas. A verificação é melhor com pelo menos duas.
 ## Como usar o Vigilante
 1. Toca no botão dos controlos ao lado de Plano comum. É aí que está o interruptor do Vigilante, e também nas Definições. Está ligado desde o início.
@@ -265,7 +264,7 @@ Mantém a app aberta. Um telemóvel pode pôr em pausa uma app em segundo plano.
 ## Parar uma equipa
 Toca no botão quadrado ao lado da caixa de mensagem. Para as IA e todos os bots. O trabalho que foi terminado fica. Toca em Continuar para prosseguires, ou em Cancelar para acabares.
 ## O que faz o filtro
-Duas IA podem concordar em algo falso. O filtro é a última IA da tua mesa que não é a principal. Não resolve empates. Procura afirmações falsas, inventadas ou sem nada que as sustente, e a IA principal corrige-as antes de o trabalho avançar.
+Duas IA podem concordar em algo falso. O filtro é a última IA da tua mesa. Procura afirmações falsas, inventadas ou sem nada por trás. São corrigidas antes de o trabalho avançar.
 Precisa de pelo menos duas IA na mesa. Mesmo assim pode escapar-lhe algo, por isso verifica o que importa.
 ## Quem paga os bots
 És tu, com as tuas próprias chaves. Pagas diretamente à empresa de IA, e o CollabRater nunca acrescenta nada a essa conta, não a acompanha nem a vê. Um bot nunca funciona sem uma chave tua.

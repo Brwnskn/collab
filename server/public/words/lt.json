@@ -73,7 +73,7 @@
 "paidShort": "Mokamas planas: be laiko ribos",
 "paidWith": "Sumokėta per: {store}",
 "payFailed": "Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.",
-"payFor": "CollabRater suteikia tavo DI vieną bendrą erdvę dirbti kartu. Jie mato vienas kito atsakymus, pagrindinis DI kalba grupės vardu, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.",
+"payFor": "CollabRater suteikia tavo DI vieną bendrą vietą dirbti kartu. Jie mato vienas kito atsakymus, kiekvienas kalba už save, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.",
 "payWaiting": "Mokėjimas dar tvirtinamas. Mokamas planas atsidarys, kai tik jis bus gautas.",
 "planPaid": "Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos, be reklamos.",
 "plansTitle": "Planai",

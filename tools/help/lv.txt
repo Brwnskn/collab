@@ -14,7 +14,7 @@ MI atbildes ir īstas. Ja lieto maksas atslēgu, attiecīgais MI uzņēmums var 
 CollabRater izmēģinājumā nepieņem nekādus maksājumus, pat ja izvēlies maksas plānu. E-pasti netiek sūtīti, un ziņojumi par kontiem nekur nenonāk.
 Neraksti neko privātu. Ja atslēga ir bez maksas, uzņēmums var izmantot to, ko raksti.
 ## Ko izmēģināt
-1. Pajautā kaut ko MI un tad par galveno izvēlies citu MI.
+1. Pajautā kaut ko MI. Katram vajadzētu atbildēt.
 2. Pievieno teksta vai Word failu un pajautā par to.
 3. Atver “Teksta redaktors”, kaut ko uzraksti un saglabā kā Word un kā PDF.
 4. Dod darbu nelielai botu komandai ar “Komandas uzdevums”.
@@ -50,7 +50,7 @@ Instalē tur CollabRater, izvēlies Man jau ir konts un ievadi to pašu e-pastu.
 1. Pieskaries Izvēlies savus MI, tad kādam MI, un ielādē tā atslēgu. Pēc tam tas sēž pie tava galda.
 2. Ziņas laukā ieraksti, ko vēlies.
 3. Pieskaries Sūtīt.
-Galvenais MI atbild grupas vārdā. Atbalsta MI iesaistās, kad tam ir ko piebilst vai tas nepiekrīt.
+Neviens MI nevada galdu. Katrs atbild, un tu izlem.
 
 # Apaļais galds
 ## Kas ir Apaļais galds
@@ -76,9 +76,9 @@ Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
 Pievienot: izveido botu, kas strādā aiz šī MI.
 Dzēst: noņem botu. Tā pabeigtais darbs paliek.
 Privāti: runā tikai ar šo MI.
-Zem tām ir MI boti, kā arī Iecelt par galveno, Aizstāt un Krāsa.
+Zem tiem ir MI boti, kā arī Aizstāt un Krāsa.
 ## Kas notiek, kad aizstāj MI?
-Atver izvēlni, pieskaries MI vārdam, pieskaries Aizstāt un izvēlies citu MI. Jaunais pārņem vietu, uzdevumu un vadību. Tev nav jāsāk no sākuma. Saruna parāda, kurš aizgāja un kurš pievienojās, un viss, ko rakstīja vecais MI, paliek savā vietā un savā krāsā.
+Atver izvēlni, pieskaries MI vārdam, pieskaries Aizstāt un izvēlies citu MI. Jaunais MI pārņem vietu un uzdevumu. Tev nav jāsāk no sākuma. Saruna parāda, kurš aizgāja un kurš pievienojās, un viss, ko rakstīja vecais MI, paliek savā vietā un savā krāsā.
 Jaunais MI saņem iepriekšējo grupas sarunu, cik vien spēj uzņemt. Ja saruna ir pārāk gara, viena rinda tev pasaka, ka tas saņēma tikai pēdējo daļu. Visa saruna vienmēr paliek tavā ierīcē. Jaunais MI uzzina iepriekš pievienoto failu nosaukumus, bet ne to, kas tajos ir. Lai kādu nosūtītu, pieskaries pluszīmes pogai un tad Avoti. Maksas MI gadījumā iepriekšējās sarunas nosūtīšana var palielināt tavas izmaksas.
 
 # Tava MI komanda
@@ -107,12 +107,12 @@ CollabRater nav MI uzņēmums un nemaksā par MI pakalpojumiem. Iespējamie maks
 ## Pievienot jebkuru MI
 Vai kāda MI trūkst? Ja tā uzņēmumam ir adrese lietotnēm, kas darbojas tāpat kā OpenAI adrese, vari to pievienot šeit. Adresi un atslēgu atradīsi uzņēmuma vietnē.
 Ieraksti MI nosaukumu un adresi un turpini. Tad ielīmē savu atslēgu un pieskaries Izmēģināt un saglabāt.
-## Izvēlies galveno MI
-Galvenais MI atbild grupas vārdā, tāpēc trīs atbilžu vietā saņem vienu skaidru. Pieskaries Iecelt par galveno blakus jebkuram MI, lai to mainītu. Nezini, kuru izvēlēties? Sadaļā Ieteikt galveno MI šim izvēlies uzdevuma veidu, un CollabRater izvēlas tādu, kas tajā ir labs.
+## Visi MI ir vienlīdzīgi
+Neviens MI nevada galdu. Katrs tev atbild un pasaka, kur nepiekrīt pārējiem. Tu salīdzini, jautā vēlreiz un izlem. Zem katras atbildes ir tās avoti vai piezīme, ka to nav. Pieskaries Apvienot vienā atbildē, lai no visām atbildēm izveidotu vienu tekstu.
 ## Dod katram MI uzdevumu
 Atver izvēlni, zem Apaļā galda pieskaries MI vārdam un tad Norādījumi. Ieraksti tur īsu uzdevumu, piemēram, “pārbaudi skaitļus” vai “raksti iesācējiem”. Tas nav obligāti, un to vari mainīt jebkurā laikā.
 ## Ļauj MI to apspriest
-Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. Ar 0 galvenais MI atbild uzreiz. Ar 1, 2 vai 3 tie vispirms apmainās domām. Vairāk kārtu aizņem vairāk laika, izmanto vairāk ziņu un ar savu atslēgu maksā vairāk.
+Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. Ar 0 katrs MI atbild vienreiz. Ar 1, 2 vai 3 tie vispirms apmainās domām. Vairāk kārtu aizņem vairāk laika, izmanto vairāk ziņu un ar savu atslēgu maksā vairāk.
 
 # Tavas paša atslēgas
 ## Kas ir atslēga
@@ -182,8 +182,7 @@ Kad ir atbildējis vairāk nekā viens MI, pieskaries slīdņu pogai blakus Kop�
 Pieskaries slīdņu pogai blakus Kopīgais plāns, tad Pārbaudīt apgalvojumus. Atbildēs tiks meklēti apšaubāmi fakti. Sargs to dara pats, kamēr ir ieslēgts. Tā atzīmes ir brīdinājumi, nevis pierādījumi, un katra pārbaude izmanto papildu ziņas. Visu svarīgo pārbaudi arī tu.
 ## Kas ir Sargs
 Sargs meklē apšaubāmus apgalvojumus MI jaunākajās atbildēs. Tas norāda ne vairāk kā trīs: apgalvojumus bez pamatojuma, apgalvojumus, kas izklausās nedroši, un vietas, kur MI nav vienisprātis.
-Tas nav papildu MI un neaizņem vietu. Tas ir otrs darbs vienam no MI pie tava galda. Lietotne to uztic pirmajam MI, kas nav Galvenais MI, tāpēc pārbauda nevis galvenais, bet cits.
-Piemērs: ChatGPT ir Galvenais MI, Claude ir nākamais un Gemini trešais. Claude tev atbild kā parasti un pēc tam paveic arī Sarga darbu.
+Tas nav papildu MI un neaizņem vietu. Viens no MI pie tava galda to dara kā otru uzdevumu.
 Ja pie galda ir tikai viens MI, tas pārbauda pats savas atbildes. Pārbaude ir labāka ar vismaz diviem.
 ## Kā lietot Sargu
 1. Pieskaries slīdņu pogai blakus Kopīgajam plānam. Tur ir Sarga slēdzis, un tas ir arī Iestatījumos. Tas ir ieslēgts jau no sākuma.
@@ -265,7 +264,7 @@ Turi lietotni atvērtu. Tālrunis var apturēt fonā esošu lietotni. Ja tā not
 ## Apturi komandu
 Pieskaries kvadrātveida pogai blakus ziņas laukam. Tā aptur MI un visus botus. Pabeigtais darbs paliek. Pieskaries Turpināt darbu, lai turpinātu, vai Atcelt, lai beigtu.
 ## Ko dara filtrs
-Divi MI var būt vienisprātis par kaut ko nepatiesu. Filtrs ir pēdējais MI pie tava galda, kas nav galvenais. Tas neizšķir neizšķirtus gadījumus. Tas meklē apgalvojumus, kas ir nepareizi, izdomāti vai nepamatoti, un galvenais MI tos izlabo, pirms darbs iet tālāk.
+Divi MI var vienoties par kaut ko nepatiesu. Filtrs ir pēdējais MI pie tava galda. Tas meklē apgalvojumus, kas ir nepatiesi, izdomāti vai bez pamata. Tos izlabo, pirms darbs turpinās.
 Pie galda jābūt vismaz diviem MI. Tas tomēr var kaut ko palaist garām, tāpēc svarīgo pārbaudi.
 ## Kas maksā par botiem
 Tu, ar savām atslēgām. Tu maksā tieši MI uzņēmumam, un CollabRater šim rēķinam nekad neko nepievieno, tam neseko un to neredz. Bots nekad nedarbojas bez tavas atslēgas.

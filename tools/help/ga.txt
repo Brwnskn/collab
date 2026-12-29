@@ -14,7 +14,7 @@ Tá freagraí na IS fíor. Má úsáideann tú eochair íoctha, is féidir leis 
 Ní ghlacann CollabRater aon íocaíocht sa tástáil, fiú má roghnaíonn tú an plean íoctha. Ní sheoltar ríomhphoist, agus ní théann tuairiscí faoi chuntais áit ar bith.
 Ná scríobh aon rud príobháideach. Le heochair saor in aisce, féadfaidh an chuideachta an méid a scríobhann tú a úsáid.
 ## Cad ba cheart duit a thriail
-1. Cuir ceist ar na IS, ansin déan príomh-IS de cheann eile.
+1. Cuir ceist ar na IS-anna. Ba chóir do gach ceann freagra a thabhairt.
 2. Cuir comhad téacs nó Word leis agus cuir ceist faoi.
 3. Oscail “Eagarthóir téacs”, scríobh rud éigin agus sábháil é mar Word agus mar PDF.
 4. Tabhair jab d’fhoireann bheag botaí le “Jab foirne”.
@@ -50,7 +50,7 @@ Suiteáil CollabRater ansin, roghnaigh Tá cuntas agam cheana, agus cuir isteach
 1. Tapáil Roghnaigh do chuid IS, ansin IS, agus lódáil a heochair. Suíonn sí ag do bhord ansin.
 2. Scríobh an rud atá uait sa bhosca teachtaireachta.
 3. Tapáil Seol.
-Freagraíonn an phríomh-IS thar ceann an ghrúpa. Labhraíonn IS tacaíochta nuair a bhíonn rud le cur leis aici nó nuair nach n-aontaíonn sí.
+Níl aon IS i gceannas ar an mbord. Freagraíonn gach ceann, agus socraíonn tusa.
 
 # An Bord cruinn
 ## Cad é an Bord cruinn
@@ -76,9 +76,9 @@ Treoracha: inis don IS cad é a jab sa chomhrá seo.
 Cuir leis: déan bota a oibríonn taobh thiar den IS seo.
 Scrios: bain bota amach. Fanann an obair a chríochnaigh sé.
 Príobháideach: labhair leis an IS seo ina haonar.
-Fúthu sin tá botanna na IS, agus Déan príomh-IS di, Athraigh amach agus Dath.
+Fúthu tá botaí na IS, agus Athraigh amach agus Dath.
 ## Cad a tharlaíonn nuair a athraíonn tú IS amach?
-Oscail an roghchlár, tapáil ainm na IS, tapáil Athraigh amach agus roghnaigh IS eile. Glacann an ceann nua an áit, an jab agus an cheannaireacht. Ní gá duit tosú as an nua. Taispeánann an comhrá cé a d’imigh agus cé a tháinig, agus fanann gach rud a scríobh an tsean-IS san áit a raibh sé, ina dath féin.
+Oscail an roghchlár, tapáil ainm na IS, tapáil Athraigh amach agus roghnaigh IS eile. Glacann an IS nua an áit agus an jab. Ní gá duit tosú as an nua. Taispeánann an comhrá cé a d’imigh agus cé a tháinig, agus fanann gach rud a scríobh an tsean-IS san áit a raibh sé, ina dath féin.
 Faigheann an IS nua an comhrá grúpa roimhe seo, an méid de is féidir léi a ghlacadh. Má tá an comhrá rófhada, insíonn líne duit nach bhfuair sí ach an chuid is déanaí. Fanann an comhrá ar fad ar do ghléas i gcónaí. Insítear don IS nua ainmneacha na gcomhad a chuir tú leis roimhe seo, ach ní insítear cad atá iontu. Chun ceann a sheoladh, tapáil an cnaipe móide, ansin Foinsí. Le IS íoctha, féadfaidh seoladh an chomhrá roimhe seo cur le do chostas.
 
 # D’fhoireann IS
@@ -107,12 +107,12 @@ Ní comhlacht IS é CollabRater agus ní íocann sé as seirbhísí IS. Is idir 
 ## Cuir aon IS leis
 An bhfuil IS ar iarraidh? Má tá seoladh d’aipeanna ag a comhlacht a oibríonn mar sheoladh OpenAI, is féidir leat í a chur leis anseo. Taispeánann suíomh an chomhlachta an seoladh agus tugann sé an eochair duit.
 Scríobh ainm na IS agus a seoladh agus lean ar aghaidh. Ansin greamaigh d’eochair agus tapáil Triail agus sábháil.
-## Roghnaigh an phríomh-IS
-Freagraíonn an phríomh-IS thar ceann an ghrúpa, mar sin faigheann tú freagra soiléir amháin in ionad trí cinn. Tapáil Déan príomh-IS di in aice le haon IS chun í a athrú. Gan a bheith cinnte cé acu? Faoi Mol príomh-IS le haghaidh, roghnaigh an cineál jab, agus roghnaíonn CollabRater ceann atá go maith chuige.
+## Tá gach IS cothrom
+Níl aon IS i gceannas ar an mbord. Freagraíonn gach ceann tú agus deir sé cá n-easaontaíonn sé leis na cinn eile. Déanann tusa comparáid, cuireann tú ceist arís agus socraíonn tú. Faoi gach freagra tá a fhoinsí, nó nóta nach bhfuil aon cheann ann. Tapáil Cuir le chéile in aon fhreagra amháin le téacs amháin a dhéanamh as na freagraí go léir.
 ## Tabhair jab do gach IS
 Oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, ansin Treoracha. Scríobh jab gearr ansin, mar shampla “seiceáil na huimhreacha” nó “scríobh do thosaitheoirí”. Níl sé riachtanach, agus is féidir leat é a athrú am ar bith.
 ## Lig do na IS é a phlé
-Socraíonn na babhtaí breise idir na IS cé chomh fada is a phléann na IS an scéal sula bhfaigheann tú an freagra. Le 0, freagraíonn an phríomh-IS láithreach. Le 1, 2 nó 3, malartaíonn siad smaointe ar dtús. Tógann níos mó babhtaí níos faide, úsáideann siad níos mó teachtaireachtaí, agus cosnaíonn siad níos mó ar d’eochair féin.
+Socraíonn na babhtaí breise idir na IS cé chomh fada is a phléann na IS an scéal sula bhfaigheann tú an freagra. Le 0, freagraíonn gach IS uair amháin. Le 1, 2 nó 3, malartaíonn siad smaointe ar dtús. Tógann níos mó babhtaí níos faide, úsáideann siad níos mó teachtaireachtaí, agus cosnaíonn siad níos mó ar d’eochair féin.
 
 # D’eochracha féin
 ## Cad is eochair ann
@@ -181,8 +181,7 @@ Nuair a bhíonn níos mó ná IS amháin tar éis freagra a thabhairt, tapáil a
 Tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Seiceáil na ráitis. Scrúdaítear na freagraí le haghaidh fíricí amhrasacha. Déanann an Faireoir é seo leis féin fad is atá sé ar siúl. Is rabhaidh iad a chuid marcanna, ní cruthúnas, agus úsáideann gach seiceáil teachtaireachtaí breise. Seiceáil aon rud tábhachtach tú féin.
 ## Cad is an Faireoir ann
 Cuardaíonn an Faireoir ráitis amhrasacha sna freagraí is déanaí ó na hIS. Léiríonn sé suas le trí cinn: ráitis gan tacaíocht, ráitis a bhfuil cuma éiginnte orthu, agus pointí nach n-aontaíonn na IS fúthu.
-Ní IS bhreise é, agus ní thógann sé suíochán. Is dara post é do cheann de na IS ag do bhord. Tugann an aip é don chéad IS nach í an Phríomh-IS í, ionas gur ceann eile a dhéanann an tseiceáil.
-Sampla: is é ChatGPT an Phríomh-IS, tá Claude ina dhiaidh agus Gemini sa tríú háit. Freagraíonn Claude thú mar is gnách, agus ansin déanann sé post an Fhaireora freisin.
+Ní IS bhreise é agus ní ghlacann sé suíochán. Déanann ceann de na IS-anna ag do bhord é mar dhara jab.
 Mura bhfuil ach IS amháin ag an mbord, seiceálann sí a freagraí féin. Is fearr an tseiceáil le dhá cheann ar a laghad.
 ## Conas an Faireoir a úsáid
 1. Tapáil an cnaipe rialtán in aice le Plean comhroinnte. Tá lasc an Fhaireora ansin, agus sna Socruithe freisin. Tá sé ar siúl ón tús.
@@ -264,7 +263,7 @@ Coinnigh an aip oscailte. Is féidir le guthán aip sa chúlra a chur ar sos. M�
 ## Stop foireann
 Tapáil an cnaipe cearnach in aice leis an mbosca teachtaireachta. Stopann sé na IS agus na botanna go léir. Fanann an obair chríochnaithe. Tapáil Lean leis an obair chun leanúint ar aghaidh, nó Cealaigh chun críochnú.
 ## Cad a dhéanann an scagaire
-Is féidir le dhá IS aontú faoi rud nach bhfuil fíor. Is é an scagaire an IS dheireanach ag do bhord nach í an phríomh-IS í. Ní shocraíonn sé vótaí cothroma. Cuardaíonn sé ráitis atá bréagach, cumtha nó gan bhunús, agus ceartaíonn an phríomh-IS iad sula dtéann an obair ar aghaidh.
+Is féidir le dhá IS aontú faoi rud bréagach. Is é an scagaire an IS dheireanach ag do bhord. Cuardaíonn sé ráitis atá bréagach, cumtha nó gan aon rud taobh thiar díobh. Ceartaítear iad sula dtéann an obair ar aghaidh.
 Teastaíonn dhá IS ar a laghad ag an mbord. Seans go rachaidh rud éigin amú air fós, mar sin seiceáil an rud atá tábhachtach.
 ## Cé a íocann as na botanna
 Tusa, le d’eochracha féin. Íocann tú an comhlacht IS go díreach, agus ní chuireann CollabRater aon rud leis an mbille sin riamh, ní leanann sé é agus ní fheiceann sé é. Ní ritheann bota riamh gan d’eochair.

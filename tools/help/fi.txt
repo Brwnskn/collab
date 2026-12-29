@@ -14,7 +14,7 @@ Tekoälyjen vastaukset ovat oikeita. Jos käytät maksullista avainta, tekoäly-
 CollabRater ei ota testissä vastaan maksuja, vaikka valitsisit maksullisen paketin. Sähköposteja ei lähetetä, eivätkä ilmoitukset tileistä mene minnekään.
 Älä kirjoita mitään yksityistä. Ilmaista avainta käytettäessä yhtiö voi käyttää kirjoittamaasi.
 ## Mitä kannattaa kokeilla
-1. Kysy tekoälyiltä jotain ja vaihda sitten toinen tekoäly johtamaan.
+1. Kysy tekoälyiltä jotain. Jokaisen pitäisi vastata.
 2. Lisää teksti- tai Word-tiedosto ja kysy siitä jotain.
 3. Kirjoita jotain kohdassa ”Tekstieditori” ja tallenna se Word- ja PDF-tiedostona.
 4. Anna pienelle bottitiimille työ kohdasta ”Tiimitehtävä”.
@@ -50,7 +50,7 @@ Asenna CollabRater sinne, valitse Minulla on jo tili ja kirjoita sama sähköpos
 1. Napauta Valitse tekoälysi, sitten tekoälyä, ja lataa sen avain. Sen jälkeen se istuu pöydässäsi.
 2. Kirjoita viestikenttään, mitä haluat.
 3. Napauta Lähetä.
-Johtava tekoäly vastaa ryhmän puolesta. Tukeva tekoäly puuttuu asiaan, kun sillä on lisättävää tai se on eri mieltä.
+Mikään tekoäly ei johda pöytää. Jokainen vastaa, ja sinä päätät.
 
 # Pyöreä pöytä
 ## Mikä Pyöreä pöytä on
@@ -76,9 +76,9 @@ Ohjeet: kerro tekoälylle, mikä sen tehtävä on tässä keskustelussa.
 Lisää: tee botti, joka työskentelee tämän tekoälyn takana.
 Poista: poista botti. Sen valmiiksi tekemä työ säilyy.
 Yksityinen: juttele vain tämän tekoälyn kanssa.
-Niiden alla ovat tekoälyn botit sekä Tee johtavaksi, Vaihda ja Väri.
+Niiden alla ovat tekoälyn botit sekä Vaihda ja Väri.
 ## Mitä tapahtuu, kun vaihdat tekoälyn?
-Avaa valikko, napauta tekoälyn nimeä, napauta Vaihda ja valitse toinen tekoäly. Uusi ottaa paikan, tehtävän ja johtovuoron. Sinun ei tarvitse aloittaa alusta. Keskustelu näyttää, kuka lähti ja kuka tuli, ja kaikki vanhan tekoälyn kirjoittama pysyy paikallaan omassa värissään.
+Avaa valikko, napauta tekoälyn nimeä, napauta Vaihda ja valitse toinen tekoäly. Uusi tekoäly ottaa paikan ja tehtävän. Sinun ei tarvitse aloittaa alusta. Keskustelu näyttää, kuka lähti ja kuka tuli, ja kaikki vanhan tekoälyn kirjoittama pysyy paikallaan omassa värissään.
 Uusi tekoäly saa aiemman ryhmäkeskustelun niin suurelta osin kuin se pystyy ottamaan vastaan. Jos keskustelu on liian pitkä, yksi rivi kertoo, että se sai vain viimeisimmän osan. Koko keskustelu pysyy aina laitteellasi. Uusi tekoäly saa tietää aiemmin lisäämiesi tiedostojen nimet mutta ei niiden sisältöä. Lähetä tiedosto napauttamalla pluspainiketta ja sitten Lähteet. Maksullisella tekoälyllä aiemman keskustelun lähettäminen voi lisätä kustannuksiasi.
 
 # Tekoälytiimisi
@@ -107,12 +107,12 @@ CollabRater ei ole tekoäly-yritys eikä maksa tekoälypalveluista. Mahdolliset 
 ## Lisää mikä tahansa tekoäly
 Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
 Kirjoita tekoälyn nimi ja osoite ja jatka. Liitä sitten avaimesi ja napauta Testaa ja tallenna.
-## Valitse johtava tekoäly
-Johtava tekoäly vastaa ryhmän puolesta, joten saat yhden selkeän vastauksen kolmen sijaan. Vaihda johtavaa napauttamalla Tee johtavaksi minkä tahansa tekoälyn vieressä. Etkö tiedä, minkä valitsisit? Valitse tehtävän laji kohdassa Ehdota johtavaa tekoälyä tehtävään, niin CollabRater valitsee sellaisen, joka on siinä hyvä.
+## Kaikki tekoälyt ovat tasavertaisia
+Mikään tekoäly ei johda pöytää. Jokainen vastaa sinulle ja kertoo, missä on eri mieltä muiden kanssa. Sinä vertaat, kysyt lisää ja päätät. Jokaisen vastauksen alla ovat sen lähteet tai huomautus, ettei niitä ole. Napauta Yhdistä yhdeksi vastaukseksi, niin kaikista vastauksista tulee yksi teksti.
 ## Anna jokaiselle tekoälylle tehtävä
 Avaa valikko, napauta tekoälyn nimeä Pyöreän pöydän alla ja sitten Ohjeet. Kirjoita siihen lyhyt tehtävä, esimerkiksi ”tarkista luvut” tai ”kirjoita aloittelijoille”. Se ei ole pakollinen, ja voit muuttaa sitä milloin tahansa.
 ## Anna tekoälyjen keskustella asiasta
-Lisäkierrokset tekoälyjen kesken määräävät, kuinka kauan tekoälyt keskustelevat ennen kuin saat vastauksen. Arvolla 0 johtava tekoäly vastaa heti. Arvolla 1, 2 tai 3 ne vaihtavat ensin ajatuksia. Useampi kierros kestää pidempään, käyttää enemmän viestejä ja maksaa enemmän omalla avaimella.
+Lisäkierrokset tekoälyjen kesken määräävät, kuinka kauan tekoälyt keskustelevat ennen kuin saat vastauksen. Kun valitset 0, jokainen tekoäly vastaa kerran. Arvolla 1, 2 tai 3 ne vaihtavat ensin ajatuksia. Useampi kierros kestää pidempään, käyttää enemmän viestejä ja maksaa enemmän omalla avaimella.
 
 # Omat avaimesi
 ## Mikä avain on
@@ -182,8 +182,7 @@ Kun useampi kuin yksi tekoäly on vastannut, napauta säätöpainiketta kohdan Y
 Napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Tarkista väitteet. Vastauksista etsitään epäilyttäviä tietoja. Vahtikoira tekee tämän itsestään, kun se on päällä. Sen merkinnät ovat varoituksia, eivät todisteita, ja jokainen tarkistus käyttää ylimääräisiä viestejä. Tarkista kaikki tärkeä itse.
 ## Mikä Vahtikoira on
 Vahtikoira etsii epäilyttäviä väitteitä tekoälyjen uusimmista vastauksista. Se nostaa esiin enintään kolme: väitteitä ilman perusteita, epävarmoilta kuulostavia väitteitä ja kohtia, joista tekoälyt ovat eri mieltä.
-Se ei ole ylimääräinen tekoäly eikä vie paikkaa. Se on toinen tehtävä yhdelle pöytäsi tekoälyistä. Sovellus antaa sen ensimmäiselle tekoälylle, joka ei ole Johtava tekoäly, joten tarkistajana on joku muu kuin johtaja.
-Esimerkki: ChatGPT on Johtava tekoäly, Claude on seuraava ja Gemini kolmas. Claude vastaa sinulle tavalliseen tapaan ja hoitaa sitten myös Vahtikoiran tehtävän.
+Se ei ole ylimääräinen tekoäly eikä vie paikkaa. Yksi pöytäsi tekoälyistä tekee sen toisena tehtävänään.
 Jos pöydässä on vain yksi tekoäly, se tarkistaa omat vastauksensa. Tarkistus on parempi, kun niitä on vähintään kaksi.
 ## Näin käytät Vahtikoiraa
 1. Napauta säätöpainiketta Yhteisen suunnitelman vieressä. Vahtikoiran kytkin on siellä ja myös Asetuksissa. Se on alusta asti päällä.
@@ -265,7 +264,7 @@ Pidä sovellus auki. Puhelin voi keskeyttää taustalla olevan sovelluksen. Jos 
 ## Pysäytä tiimi
 Napauta viestikentän vieressä olevaa neliöpainiketta. Se pysäyttää tekoälyt ja kaikki botit. Valmis työ säilyy. Jatka napauttamalla Jatka työtä tai lopeta napauttamalla Peruuta.
 ## Mitä suodatin tekee
-Kaksi tekoälyä voi olla samaa mieltä jostakin, mikä ei pidä paikkaansa. Suodatin on pöytäsi viimeinen tekoäly, joka ei ole johtava. Se ei ratkaise tasatilanteita. Se etsii väitteitä, jotka ovat vääriä, keksittyjä tai vailla perusteita, ja johtava tekoäly korjaa ne ennen kuin työ etenee.
+Kaksi tekoälyä voi olla samaa mieltä väärästä asiasta. Suodatin on pöytäsi viimeinen tekoäly. Se etsii väitteitä, jotka ovat vääriä, keksittyjä tai joiden takana ei ole mitään. Ne korjataan ennen kuin työ jatkuu.
 Pöydässä pitää olla vähintään kaksi tekoälyä. Jotain voi silti jäädä huomaamatta, joten tarkista tärkeät asiat.
 ## Kuka maksaa boteista
 Sinä, omilla avaimillasi. Maksat suoraan tekoäly-yritykselle, eikä CollabRater koskaan lisää laskuun mitään, seuraa sitä tai näe sitä. Botti ei koskaan toimi ilman avaintasi.

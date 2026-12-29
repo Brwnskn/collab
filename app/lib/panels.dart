@@ -72,21 +72,6 @@ class AiPicker extends StatelessWidget {
               subtitle: Text(t.paidListNote, style: soft(context)),
               children: [for (final a in w.ownKey) _row(context, t, c, a)],
             ),
-            // One under the other, so the longest words fit on the smallest phone.
-            Gap(space: 0, [
-              Text(t.suggestFor),
-              DropdownButton<Good>(
-                isExpanded: true,
-                hint: Text(t.chooseTask, maxLines: 1, overflow: TextOverflow.ellipsis),
-                items: [for (final g in Good.values) DropdownMenuItem(value: g, child: Text(goodWord(t, g)))],
-                onChanged: (g) {
-                  if (g == null) return;
-                  final ai = w.suggestLead(c, g);
-                  w.setLead(c, ai);
-                  tell(context, t.suggested(aiById(ai).name));
-                },
-              ),
-            ]),
             if (field) _Field(w),
           ]);
         },
@@ -110,15 +95,11 @@ class AiPicker extends StatelessWidget {
         ]),
         subtitle: Text('${a.maker} · ${strengths(t, a)}'),
         // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
-        secondary: usable && !chosen
+        secondary: usable
             ? null
             : ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 112),
-                child: !usable
-                    ? TextButton(onPressed: () => showKeys(context, w, only: a.id), child: Text(t.addKey, textAlign: TextAlign.center))
-                    : c.lead == a.id
-                        ? Text(t.lead, textAlign: TextAlign.center, style: TextStyle(color: Theme.of(context).colorScheme.primary, fontWeight: FontWeight.bold))
-                        : TextButton(onPressed: () => w.setLead(c, a.id), child: Text(t.makeLead, textAlign: TextAlign.center)),
+                child: TextButton(onPressed: () => showKeys(context, w, only: a.id), child: Text(t.addKey, textAlign: TextAlign.center)),
               ),
       ),
     );
@@ -598,6 +579,8 @@ class _UpgradeState extends State<_Upgrade> {
       builder: (context, _) {
         // The store's own price, once it is known.
         final price = _pay?.price ?? priceWords(context, widget.w.cents);
+        // Nothing to buy yet.
+        if (!widget.w.selling) return Gap([Text(t.payFor), Note(t.freeNow, key: const Key('freeNow'), icon: Icons.favorite_outline), Text(t.providerNotice)]);
         return Gap([
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
@@ -1011,7 +994,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
         listenable: w,
         builder: (context, _) {
           final t = T.of(context);
-          final lead = w.current!.lead;
+          final first = w.current!.seats.first.ai;
           return Gap([
             Text(t.testToolsBody),
             if (talkTimes.words != null) Text(t.talkTimes(_seconds(talkTimes.words), _seconds(talkTimes.answer), _seconds(talkTimes.sound)), key: const Key('talkTimes')),
@@ -1040,10 +1023,18 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
                 child: Text(t.testReset)),
             OutlinedButton(
                 onPressed: () {
-                  PracticeAi.usedUp.add(lead);
-                  tell(context, t.testRanOut(aiById(lead).name));
+                  PracticeAi.usedUp.add(first);
+                  tell(context, t.testRanOut(aiById(first).name));
                 },
                 child: Text(t.testAiLimit)),
+            if (!w.selling)
+              OutlinedButton(
+                  key: const Key('testSell'),
+                  onPressed: () {
+                    Navigator.pop(context);
+                    w.startSelling();
+                  },
+                  child: Text(t.testSell)),
             DropdownButtonFormField<String>(
               decoration: InputDecoration(labelText: t.testRegion),
               initialValue: w.region,

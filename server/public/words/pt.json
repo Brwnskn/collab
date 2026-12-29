@@ -73,7 +73,7 @@
 "paidShort": "Plano pago: sem limite de tempo",
 "paidWith": "Pago através de: {store}",
 "payFailed": "O pagamento não foi concluído. Tenta de novo daqui a pouco.",
-"payFor": "O CollabRater dá às tuas IA um espaço comum para trabalharem juntas. Veem as respostas umas das outras, uma IA principal fala pelo grupo, e as alterações que aprovas vão para um plano comum.",
+"payFor": "O CollabRater dá às tuas IA um único espaço para trabalharem juntas. Veem as respostas umas das outras, cada uma fala por si, e as alterações que aprovas entram num plano comum.",
 "payWaiting": "O pagamento ainda está a ser confirmado. O plano pago abre assim que chegar.",
 "planPaid": "Plano: pago. Sem limite de tempo, sem o máximo de 20 mensagens por dia, sem anúncios.",
 "plansTitle": "Planos",

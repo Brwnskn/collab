@@ -14,7 +14,7 @@ Odpovědi AI jsou skutečné. Pokud použiješ placený klíč, může ti ta spo
 CollabRater v testu nepřijímá žádné platby, ani když zvolíš placený tarif. Neposílají se žádné e-maily a nahlášení účtů nikam nejdou.
 Nepiš nic soukromého. S klíčem zdarma může společnost použít to, co píšeš.
 ## Co vyzkoušet
-1. Zeptej se AI na něco a pak nastav jako hlavní jinou AI.
+1. Na něco se AI zeptej. Každá by měla odpovědět.
 2. Přidej textový soubor nebo soubor Word a zeptej se na něj.
 3. Otevři „Textový editor“, něco napiš a ulož to jako Word a jako PDF.
 4. Dej malému týmu botů práci přes „Týmový úkol“.
@@ -50,7 +50,7 @@ Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj t
 1. Klepni na Vyber si AI, pak na některou AI, a načti její klíč. Potom sedí u tvého stolu.
 2. Do pole zprávy napiš, co chceš.
 3. Klepni na Odeslat.
-Hlavní AI odpovídá za skupinu. Podpůrná AI se ozve, když má co dodat nebo nesouhlasí.
+Žádná AI stůl nevede. Každá odpoví a rozhoduješ ty.
 
 # Kulatý stůl
 ## Co je Kulatý stůl
@@ -76,9 +76,9 @@ Pokyny: řekni AI, jaký má v tomto chatu úkol.
 Přidat: vytvoř bota, který pracuje za touto AI.
 Smazat: odeber bota. Práce, kterou dokončil, zůstává.
 Soukromě: mluv jen s touto AI.
-Pod nimi jsou boti této AI a také Nastavit jako hlavní, Vyměnit a Barva.
+Pod nimi jsou boti této AI a Vyměnit a Barva.
 ## Co se stane, když AI vyměníš?
-Otevři nabídku, klepni na jméno AI, klepni na Vyměnit a vyber jinou AI. Nová převezme místo, úkol i vedení. Nemusíš začínat znovu. V rozhovoru je vidět, kdo odešel a kdo přišel, a všechno, co stará AI napsala, zůstane na svém místě ve své barvě.
+Otevři nabídku, klepni na jméno AI, klepni na Vyměnit a vyber jinou AI. Nová AI převezme místo a úkol. Nemusíš začínat znovu. V rozhovoru je vidět, kdo odešel a kdo přišel, a všechno, co stará AI napsala, zůstane na svém místě ve své barvě.
 Nová AI dostane dřívější skupinový rozhovor, kolik toho pobere. Pokud je příliš dlouhý, jeden řádek ti řekne, že dostala jen nejnovější část. Celý rozhovor vždy zůstává na tvém zařízení. Nová AI se dozví názvy souborů, které byly přidány dřív, ale ne jejich obsah. Chceš-li některý poslat, klepni na tlačítko plus a pak na Zdroje. U placené AI může odeslání dřívějšího rozhovoru zvýšit tvoje náklady.
 
 # Tvůj tým AI
@@ -107,12 +107,12 @@ CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné 
 ## Přidat jakoukoli AI
 Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje jako adresa OpenAI, můžeš ji přidat tady. Adresu i klíč najdeš na webu firmy.
 Napiš název AI a její adresu a pokračuj. Pak vlož svůj klíč a klepni na Vyzkoušet a uložit.
-## Výběr hlavní AI
-Hlavní AI odpovídá za skupinu, takže dostaneš jednu jasnou odpověď místo tří. Změníš ji klepnutím na Nastavit jako hlavní u kterékoli AI. Nevíš, kterou vybrat? V části Navrhnout hlavní AI pro vyber druh úkolu a CollabRater zvolí takovou, která je v tom dobrá.
+## Všechny AI jsou si rovny
+Žádná AI stůl nevede. Každá ti odpoví a řekne, v čem s ostatními nesouhlasí. Ty porovnáváš, ptáš se a rozhoduješ. Pod každou odpovědí jsou její zdroje, nebo poznámka, že žádné nemá. Klepnutím na Spojit do jedné odpovědi uděláš ze všech odpovědí jeden text.
 ## Dej každé AI úkol
 Otevři nabídku, klepni na jméno AI pod Kulatým stolem a pak na Pokyny. Napiš tam krátký úkol, třeba „kontroluj čísla“ nebo „piš pro začátečníky“. Není to nutné a kdykoli to můžeš změnit.
 ## Nech AI, ať to proberou
-Další kola mezi AI určují, jak dlouho AI diskutují, než dostaneš odpověď. Při 0 odpoví hlavní AI hned. Při 1, 2 nebo 3 si nejdřív vymění názory. Víc kol trvá déle, spotřebuje víc zpráv a s vlastním klíčem stojí víc.
+Další kola mezi AI určují, jak dlouho AI diskutují, než dostaneš odpověď. S 0 odpoví každá AI jednou. Při 1, 2 nebo 3 si nejdřív vymění názory. Víc kol trvá déle, spotřebuje víc zpráv a s vlastním klíčem stojí víc.
 
 # Tvoje vlastní klíče
 ## Co je klíč
@@ -182,8 +182,7 @@ Když odpověděla víc než jedna AI, klepni na tlačítko s posuvníky vedle S
 Klepni na tlačítko s posuvníky vedle Společný plán a pak na Ověřit tvrzení. V odpovědích se vyhledají pochybné údaje. Hlídač to dělá sám, dokud je zapnutý. Jeho upozornění jsou varování, ne důkaz, a každá kontrola spotřebuje zprávy navíc. Všechno důležité si ověř.
 ## Co je Hlídač
 Hlídač hledá v posledních odpovědích AI pochybná tvrzení. Upozorní nejvýš na tři: tvrzení bez opory, tvrzení, která znějí nejistě, a body, na kterých se AI neshodnou.
-Není to další AI a nezabírá místo. Je to druhý úkol pro jednu z AI u tvého stolu. Aplikace ho dá první AI, která není Hlavní AI, takže kontroluje někdo jiný než ta hlavní.
-Příklad: ChatGPT je Hlavní AI, Claude je další a Gemini třetí. Claude ti odpoví jako obvykle a potom udělá i práci Hlídače.
+Není to další AI a nezabírá místo. Dělá to jedna z AI u tvého stolu jako druhý úkol.
 Je-li u stolu jen jedna AI, kontroluje vlastní odpovědi. S aspoň dvěma je kontrola lepší.
 ## Jak používat Hlídače
 1. Klepni na tlačítko s posuvníky vedle Společného plánu. Je tam přepínač Hlídače a najdeš ho i v Nastavení. Od začátku je zapnutý.
@@ -265,7 +264,7 @@ Nech aplikaci otevřenou. Telefon může aplikaci na pozadí pozastavit. Pokud s
 ## Zastavení týmu
 Klepni na čtvercové tlačítko vedle pole zprávy. Zastaví AI i všechny boty. Dokončená práce zůstává. Klepnutím na Pokračovat v práci jedeš dál, klepnutím na Zrušit to ukončíš.
 ## Co dělá filtr
-Dvě AI se mohou shodnout na něčem nepravdivém. Filtr je poslední AI u tvého stolu, která není hlavní. Nerozhoduje nerozhodné výsledky. Hledá tvrzení, která jsou nepravdivá, vymyšlená nebo ničím nepodložená, a hlavní AI je opraví, než práce postoupí dál.
+Dvě AI se mohou shodnout na něčem nepravdivém. Filtr je poslední AI u tvého stolu. Hledá tvrzení, která jsou nepravdivá, vymyšlená nebo za nimi nic není. Opraví se dřív, než práce pokračuje.
 Potřebuje u stolu aspoň dvě AI. Přesto může něco přehlédnout, proto si ověř, na čem záleží.
 ## Kdo platí boty
 Ty, na svých vlastních klíčích. Platíš přímo firmě, která AI provozuje, a CollabRater k tomuto účtu nikdy nic nepřidává, nesleduje ho ani ho nevidí. Bot nikdy neběží bez tvého klíče.

@@ -14,7 +14,7 @@ Răspunsurile IA-urilor sunt reale. Dacă folosești o cheie cu plată, acea com
 CollabRater nu încasează nicio plată în test, chiar dacă alegi planul plătit. Nu se trimit e-mailuri, iar raportările de conturi nu ajung nicăieri.
 Nu scrie nimic privat. Cu o cheie gratuită, compania poate folosi ce scrii.
 ## Ce să încerci
-1. Întreabă ceva IA-urile, apoi alege alt IA principal.
+1. Întreabă IA-urile ceva. Fiecare ar trebui să răspundă.
 2. Adaugă un fișier text sau Word și pune o întrebare despre el.
 3. Scrie ceva în „Editor de text” și salvează-l ca Word și ca PDF.
 4. Dă-i o sarcină unei echipe mici de boți cu „Sarcină de echipă”.
@@ -50,7 +50,7 @@ Instalează CollabRater acolo, alege Am deja un cont și scrie aceeași adresă 
 1. Apasă pe Alege-ți IA-urile, apoi pe un IA, și încarcă-i cheia. După aceea stă la masa ta.
 2. Scrie ce vrei în caseta de mesaj.
 3. Apasă pe Trimite.
-IA-ul principal răspunde pentru grup. Un IA de sprijin intervine când are ceva de adăugat sau nu este de acord.
+Nicio IA nu conduce masa. Fiecare răspunde, iar tu decizi.
 
 # Masa rotundă
 ## Ce este Masa rotundă
@@ -76,9 +76,9 @@ Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
 Adaugă: creează un bot care lucrează în spatele acestui IA.
 Șterge: elimină un bot. Munca pe care a terminat-o rămâne.
 Privat: vorbește doar cu acest IA.
-Sub ele sunt boții IA-ului, precum și Fă-l principal, Înlocuiește și Culoare.
+Sub ele sunt boții IA-ului, apoi Înlocuiește și Culoare.
 ## Ce se întâmplă când înlocuiești un IA?
-Deschide meniul, apasă pe numele IA-ului, apasă pe Înlocuiește și alege alt IA. Cel nou preia locul, sarcina și conducerea. Nu trebuie să o iei de la capăt. Conversația arată cine a plecat și cine a venit, iar tot ce a scris vechiul IA rămâne unde era, în culoarea lui.
+Deschide meniul, apasă pe numele IA-ului, apasă pe Înlocuiește și alege alt IA. Noua IA preia locul și sarcina. Nu trebuie să o iei de la capăt. Conversația arată cine a plecat și cine a venit, iar tot ce a scris vechiul IA rămâne unde era, în culoarea lui.
 Noul IA primește conversația anterioară a grupului, atât cât poate cuprinde. Dacă este prea lungă, un rând îți spune că a primit doar partea cea mai recentă. Întreaga conversație rămâne mereu pe dispozitivul tău. Noul IA află numele fișierelor adăugate de tine mai devreme, dar nu și conținutul lor. Ca să trimiți unul, apasă pe butonul plus, apoi pe Surse. Cu un IA plătit, trimiterea conversației anterioare îți poate mări costul.
 
 # Echipa ta de IA
@@ -107,12 +107,12 @@ CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventua
 ## Adaugă orice IA
 Lipsește un IA? Dacă firma lui are o adresă pentru aplicații care funcționează ca aceea a OpenAI, îl poți adăuga aici. Site-ul firmei arată adresa și îți dă cheia.
 Scrie numele IA-ului și adresa lui și continuă. Apoi lipește-ți cheia și apasă pe Testează și salvează.
-## Alege IA-ul principal
-IA-ul principal răspunde pentru grup, așa că primești un singur răspuns clar în loc de trei. Apasă pe Fă-l principal lângă oricare IA ca să-l schimbi. Nu știi pe care să-l alegi? La Sugerează un IA principal pentru, alege tipul de sarcină, iar CollabRater alege unul care se pricepe la asta.
+## Toate IA-urile sunt egale
+Nicio IA nu conduce masa. Fiecare îți răspunde și spune unde nu este de acord cu celelalte. Tu compari, întrebi din nou și decizi. Sub fiecare răspuns sunt sursele lui sau o notă că nu are. Atinge Combină într-un singur răspuns ca să faci un singur text din toate răspunsurile.
 ## Dă-i fiecărui IA o sarcină
 Deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apoi pe Instrucțiuni. Scrie acolo o sarcină scurtă, de exemplu „verifică cifrele” sau „scrie pentru începători”. Nu este obligatoriu și o poți schimba oricând.
 ## Lasă IA-urile să discute
-Rundele suplimentare între IA-uri stabilesc cât discută IA-urile înainte să primești răspunsul. Cu 0, IA-ul principal răspunde imediat. Cu 1, 2 sau 3, fac mai întâi schimb de păreri. Mai multe runde durează mai mult, folosesc mai multe mesaje și costă mai mult cu propria ta cheie.
+Rundele suplimentare între IA-uri stabilesc cât discută IA-urile înainte să primești răspunsul. Cu 0, fiecare IA răspunde o dată. Cu 1, 2 sau 3, fac mai întâi schimb de păreri. Mai multe runde durează mai mult, folosesc mai multe mesaje și costă mai mult cu propria ta cheie.
 
 # Propriile tale chei
 ## Ce este o cheie
@@ -182,8 +182,7 @@ Când au răspuns mai multe IA-uri, apasă pe butonul cu reglaje de lângă Plan
 Apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Verifică afirmațiile. Răspunsurile sunt cercetate pentru informații îndoielnice. Paznicul face asta singur cât timp este activat. Semnalările lui sunt avertismente, nu dovezi, iar fiecare verificare folosește mesaje în plus. Verifică tu orice lucru important.
 ## Ce este Paznicul
 Paznicul caută afirmații îndoielnice în ultimele răspunsuri ale IA-urilor. Semnalează cel mult trei: afirmații fără susținere, afirmații care sună nesigur și puncte asupra cărora IA-urile nu sunt de acord.
-Nu este un IA în plus și nu ocupă un loc. Este o a doua sarcină pentru unul dintre IA-urile de la masa ta. Aplicația o dă primului IA care nu este IA principal, ca să verifice altcineva decât cel principal.
-Exemplu: ChatGPT este IA principal, Claude este următorul, iar Gemini al treilea. Claude îți răspunde ca de obicei, apoi face și treaba Paznicului.
+Nu este o IA în plus și nu ocupă un loc. Una dintre IA-urile de la masa ta o face ca a doua sarcină.
 Dacă la masă este un singur IA, acesta își verifică propriile răspunsuri. Verificarea este mai bună cu cel puțin două.
 ## Cum folosești Paznicul
 1. Apasă pe butonul cu reglaje de lângă Plan comun. Acolo este comutatorul Paznicului, la fel și în Setări. Este activat de la început.
@@ -265,7 +264,7 @@ Un manager verifică munca fiecărui bot și trimite înapoi munca slabă. Tu ho
 ## Oprește o echipă
 Apasă pe butonul pătrat de lângă caseta de mesaj. Oprește IA-urile și toți boții. Munca terminată rămâne. Apasă pe Continuă munca ca să mergi mai departe sau pe Anulează ca să închei.
 ## Ce face filtrul
-Două IA-uri pot fi de acord asupra unui lucru fals. Filtrul este ultimul IA de la masa ta care nu este cel principal. Nu hotărăște la egalitate. Caută afirmații false, inventate sau fără nimic care să le susțină, iar IA-ul principal le corectează înainte ca munca să meargă mai departe.
+Două IA-uri pot fi de acord asupra unui lucru fals. Filtrul este ultima IA de la masa ta. Caută afirmații false, inventate sau fără nimic în spate. Ele sunt corectate înainte ca munca să meargă mai departe.
 Are nevoie de cel puțin două IA-uri la masă. Îi poate scăpa totuși ceva, așa că verifică ce contează.
 ## Cine plătește pentru boți
 Tu, cu propriile tale chei. Plătești direct companiei de IA, iar CollabRater nu adaugă niciodată nimic la acea factură, nu o urmărește și nu o vede. Un bot nu funcționează niciodată fără o cheie de-a ta.

@@ -84,7 +84,6 @@
 84|Seiceáil na ráitis
 85|Ag seiceáil…
 86|Roghnaigh do chuid IS
-87|Roghnaigh tasc
 88|Dún
 89|Athbhreithniú cóid
 90|Cuir le chéile in aon fhreagra amháin
@@ -152,7 +151,6 @@
 152|Eochracha
 153|Folaigh eascainí
 154|Mór
-155|Príomh-IS
 156|{messages} as 20 teachtaireacht fágtha inniu / {hours} u {minutes} nóim fágtha an tseachtain seo
 157|Geal
 158|Éist
@@ -164,7 +162,6 @@
 164|Íseal
 165|Taispeáin téacs a d’fhéadfadh a bheith cosúil le scríbhneoireacht meaisín
 166|Is moladh é seo, agus is minic a bhíonn na seiceálacha seo mícheart.
-167|Déan príomh-IS di
 168|An freagra is faide, i gcomharthaí
 169|Meánach
 170|D’úsáid tú 20 teachtaireacht an lae inniu leis na IS teoranta saor in aisce. Teorainn CollabRater féin í seo, agus athshocraítear í ag meán oíche. Is féidir leat leanúint ar aghaidh le d’eochair féin.
@@ -189,8 +186,8 @@
 189|Plean íoctha: gan teorainn ama
 190|Úsáid 8 gcarachtar ar a laghad.
 191|Greamaigh d’eochair
-192|Tugann CollabRater spás comhroinnte amháin do do chuid IS chun oibriú le chéile. Feiceann siad freagraí a chéile, labhraíonn príomh-IS thar ceann an ghrúpa, agus téann na hathruithe a cheadaíonn tú isteach i bplean comhroinnte amháin.
-193|Roghnaigh suas le trí cinn, in aon mheascán. Is féidir le haon cheann acu a bheith ina phríomh-IS, a fhreagraíonn thar ceann an ghrúpa.
+192|Tugann CollabRater áit roinnte amháin do do IS-anna le hoibriú le chéile. Feiceann siad freagraí a chéile, labhraíonn gach ceann ar a shon féin, agus téann na hathruithe a cheadaíonn tú isteach i bplean roinnte amháin.
+193|Roghnaigh do chuid IS, i meascán ar bith. Tá siad uile cothrom, agus freagraíonn gach ceann tú.
 194|Roghnaigh plean chun a fheiceáil cad a d’íocfá inniu.
 195|Cuir leis an bplean
 196|Plean amháin don chomhrá seo. Is féidir leis na IS athruithe a mholadh, agus ní théann aon rud air go dtí go gceadaíonn tú é.
@@ -236,7 +233,7 @@
 236|Tugtha ar ais: {count}
 237|Athbhreithnigh an cód seo
 238|Babhtaí breise idir na IS
-239|0 · Freagraíonn an phríomh-IS
+239|0 · Freagraíonn gach IS uair amháin
 240|Fógraí
 241|Úsáid d’eochracha IS féin
 242|IS teoranta saor in aisce
@@ -269,13 +266,11 @@
 269|Níor seoladh é seo. Ní féidir CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Má tá scéal á scríobh agat, is féidir leat an radharc a iarraidh gan treoracha fíora.
 270|Níor seoladh é seo, mar sáraíonn sé ár riail in aghaidh an fhuatha. Fág an chuid sin amach. Má leanann sé seo, féadfar do chuntas a chur ar fionraí. Is féidir leat scríobh chugainn má cheapann tú gur botún é.
 271|Níl íocaíocht oscailte fós. Níor gearradh aon táille ort.
-272|Mol príomh-IS le haghaidh:
-273|Is í {name} an phríomh-IS anois. Is féidir leat í a athrú.
 274|Shroich {old} a theorainn, mar sin ghlac {next} leis. Téann an comhrá seo chuig {next} anois.
 275|Sealadach
 276|Comhrá sealadach
 277|Ní shábháiltear an comhrá seo. Imíonn sé nuair a dhúnann tú an aip.
-278|Cuir an phríomh-IS thar a theorainn
+278|Lig don chéad IS a teorainn a bhaint amach
 279|Triail agus sábháil
 280|Ídigh uaireanta na seachtaine seo
 281|Ídigh teachtaireachtaí an lae inniu
@@ -366,7 +361,7 @@
 366|1. Tapáil an cnaipe thíos. Osclaíonn leathanach eochracha {company}.\n2. Sínigh isteach ansin nó cruthaigh cuntas.\n3. Cuir cárta nó airgead leis faoi Billing. Gan é sin ní fhreagraíonn an IS.\n4. Cruthaigh eochair API nua. Má iarrtar ainm, scríobh CollabRater.\n5. Cóipeáil an eochair láithreach, mar b’fhéidir nach bhfeicfidh tú ach uair amháin í.\n6. Tar ar ais anseo, greamaigh í agus tapáil Triail agus sábháil.
 367|Le leanúint ar aghaidh, nasc IS amháin ar a laghad.
 368|Cuir d’fhoireann le chéile
-369|Freagraíonn an phríomh-IS thar ceann an ghrúpa. Más mian leat, tabhair jab do gach ceann.
+369|Freagraíonn gach IS tú. Tabhair jab do gach ceann más mian leat.
 370|Bain triail as
 371|Seol fíorcheist agus féach ar do chuid IS ag freagairt.
 372|Cad iad trí bhealach shaora chun mo chéad chustaiméirí a fháil?
@@ -459,7 +454,7 @@
 459|{n} soicind
 460|{n} nóiméad
 461|Athraigh amach
-462|Glacann an IS nua an áit, an jab agus an cheannaireacht. Fanann gach rud a scríobh an tseancheann.
+462|Glacann an IS nua an áit agus an jab. Fanann gach rud a scríobh an seancheann.
 463|Níl aon IS eile réidh. Cuir eochair le haghaidh ceann acu leis ar dtús.
 464|Fuair {ai} an chuid is déanaí den chomhrá seo, ní hé ar fad.
 465|Príobháideach le {ai}
@@ -641,6 +636,11 @@
 660|Ní féidir le CollabRater an ceamara ná an micreafón a úsáid. Ceadaigh iad i socruithe do ghléis. Is féidir leat na daoine eile a fheiceáil agus a chloisteáil fós.
 661|Tá ár bhfreastalaí de dhíth ar fhísghlaonna in CollabRater, agus níl sé ar siúl fós. Go dtí sin, úsáid Google Meet, Microsoft Teams nó Zoom.
 662|Ionas gur féidir le daoine eile thú a fheiceáil i bhfísghlao. Ní choinníonn CollabRater aon phictiúr de.
+663|Níl foinse ann. Tagann sé seo ó chuimhne na IS, mar sin seiceáil é.
+664|Saor in aisce do chách faoi láthair. Ní íocann aon duine.
+665|Tá plean íoctha ag CollabRater anois
+666|Cosnaíonn an plean íoctha {price} sa mhí. Ní íocann tú ach amháin má roghnaíonn tú é. Fanann an plean saor in aisce, le 10 n-uaire sa tseachtain.
+667|Cuir íocaíocht ar siúl leis an teachtaireacht a fheiceáil
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

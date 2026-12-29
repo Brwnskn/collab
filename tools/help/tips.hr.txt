@@ -1,5 +1,5 @@
 Odaberi do tri AI za jedan razgovor, u bilo kojoj kombinaciji.
-Glavna AI odgovara za skupinu. Možeš je promijeniti kad god želiš.
+Nijedan AI ne vodi stol. Svaki odgovara, a ti odlučuješ.
 Svakoj AI daj vlastiti zadatak ispod Okruglog stola.
 Ništa ne ulazi u zajednički plan dok ti ne odobriš.
 Pitaj samo jednu AI: dodirni njezin okvir iznad razgovora.
@@ -74,7 +74,7 @@ Postavi ograničenje potrošnje na stranici svake AI tvrtke.
 Velike datoteke stoje više s vlastitim ključem.
 Dodatni krugovi daju AI priliku da najprije rasprave.
 Više dodatnih krugova traje dulje i stoji više s vlastitim ključem.
-Ne znaš tko bi trebao voditi? Neka CollabRater predloži glavnu AI.
+Nema izvora ispod odgovora? Pitaj AI odakle mu to prije nego što se na to osloniš.
 Besplatni sati kreću ispočetka u ponedjeljak.
 Besplatne poruke kreću ispočetka u ponoć.
 Aktivno se vrijeme pauzira kad se 10 minuta ništa ne događa.

@@ -111,7 +111,6 @@
   "checkClaims": "Check the claims",
   "checking": "Checking…",
   "chooseAis": "Choose your AIs",
-  "chooseTask": "Choose a task",
   "close": "Close",
   "codeReview": "Code review",
   "combine": "Combine into one answer",
@@ -218,7 +217,6 @@
   "keysTitle": "Your keys",
   "languageBlock": "Hide swearing",
   "large": "Large",
-  "lead": "Lead AI",
   "leftNow": "{messages} of 20 messages left today / {hours} h {minutes} min left this week",
   "@leftNow": {
     "placeholders": {
@@ -243,7 +241,6 @@
   "low": "Low",
   "machineHints": "Point out text that may read as machine-written",
   "machineNote": "This is a suggestion, and these checks are often wrong.",
-  "makeLead": "Make lead",
   "maxReply": "Longest reply, in tokens",
   "medium": "Medium",
   "messagesUsed": "You’ve used today’s 20 messages on the limited free AIs. This is CollabRater’s own limit, and it resets at midnight. You can keep going with your own key.",
@@ -274,8 +271,8 @@
   "paidShort": "Paid plan: no time limit",
   "passwordShort": "Use at least 8 characters.",
   "pasteKey": "Paste your key",
-  "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.",
-  "pickBody": "Pick up to three, in any mix. Any of them can be the lead AI, which answers for the group.",
+  "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.",
+  "pickBody": "Pick your AIs, in any mix. All are equal, and each one answers you.",
   "pickPlan": "Pick a plan to see what you would pay today.",
   "planAdd": "Add to the plan",
   "planBody": "One plan for this chat. The AIs can suggest changes, and nothing goes on it until you approve it.",
@@ -397,7 +394,7 @@
   },
   "reviewCode": "Review this code",
   "rounds": "AI-to-AI follow-up rounds",
-  "rounds0": "0 · The lead AI answers",
+  "rounds0": "0 · Each AI answers once",
   "rowAds": "Ads",
   "rowKeys": "Use your own AI keys",
   "rowMessages": "Limited free AIs",
@@ -435,15 +432,6 @@
   "stoppedHarm": "This wasn’t sent. CollabRater can’t be used to threaten, plan or cause harm to anyone. If you’re writing a story, you can ask for the scene without real-world instructions.",
   "stoppedHate": "This wasn’t sent, because it breaks our rule against hate. Please leave that part out. If this keeps happening, your account can be suspended. You can write to us if you think this is a mistake.",
   "storeNotConnected": "Payment isn’t open yet. You have not been charged.",
-  "suggestFor": "Suggest a lead AI for:",
-  "suggested": "{name} is now the lead AI. You can change it.",
-  "@suggested": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
   "switched": "{old} reached its limit, so {next} took over. This chat now goes to {next}.",
   "@switched": {
     "placeholders": {
@@ -458,7 +446,7 @@
   "temporary": "Temporary",
   "temporaryChat": "Temporary chat",
   "temporaryNote": "This chat is not saved. It is gone when you close the app.",
-  "testAiLimit": "Make the lead AI hit its limit",
+  "testAiLimit": "Make the first AI hit its limit",
   "testAndSave": "Test and save",
   "testHours": "Use up this week’s hours",
   "testMessages": "Use up today’s messages",
@@ -628,7 +616,7 @@
   },
   "needKeyFirst": "Connect at least one AI to go on.",
   "setupTeam": "Set up your team",
-  "setupTeamBody": "The lead AI answers for the group. Give each one a job if you like.",
+  "setupTeamBody": "Each AI answers you. Give each one a job if you like.",
   "setupTry": "Try it",
   "setupTryBody": "Send a real question and watch your AIs answer.",
   "tryQuestion": "What are three cheap ways to get my first customers?",
@@ -798,7 +786,7 @@
     }
   },
   "replace": "Replace",
-  "replaceNote": "The new AI takes over the place, the job and the lead. Everything the old one wrote stays.",
+  "replaceNote": "The new AI takes over the place and the job. Everything the old one wrote stays.",
   "replaceNone": "No other AI is ready. Add a key for one first.",
   "partial": "{ai} received the latest part of this conversation, not all of it.",
   "@partial": {
@@ -1149,5 +1137,17 @@
   "callNoWay": "The devices can’t reach each other. Try another internet connection.",
   "callNoDevice": "CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.",
   "callNotYet": "Video calls in CollabRater need our server, and it isn’t running yet. Until then, use Google Meet, Microsoft Teams or Zoom.",
-  "callAsk": "So the others in a video call can see you. CollabRater keeps no pictures of it."
+  "callAsk": "So the others in a video call can see you. CollabRater keeps no pictures of it.",
+  "noSource": "No source. This comes from the AI’s memory, so check it.",
+  "freeNow": "Free for everyone right now. Nobody pays.",
+  "sellTitle": "CollabRater now has a paid plan",
+  "sellNote": "The paid plan costs {price} a month. You only pay if you choose it. The free plan stays, with 10 hours a week.",
+  "@sellNote": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "testSell": "Turn payment on, to see the message"
 }

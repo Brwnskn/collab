@@ -1,5 +1,5 @@
 Vienam pokalbiui pasirink iki trijų DI, bet kokį derinį.
-Pagrindinis DI atsako už grupę. Gali jį bet kada pakeisti.
+Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
 Po Apskrituoju stalu kiekvienam DI duok atskirą užduotį.
 Niekas nepatenka į bendrą planą, kol to nepatvirtini.
 Klausk tik vieno DI: paliesk jo langelį virš pokalbio.
@@ -74,7 +74,7 @@ Kiekvienos DI įmonės svetainėje nustatyk išlaidų ribą.
 Dideli failai su tavo paties raktu kainuoja daugiau.
 Papildomi ratai leidžia DI pirmiausia pasitarti.
 Daugiau papildomų ratų trunka ilgiau ir su savo raktu kainuoja daugiau.
-Nežinai, kuriam vadovauti? Leisk CollabRater pasiūlyti pagrindinį DI.
+Po atsakymu nėra šaltinio? Prieš juo pasikliaudamas, paklausk DI, iš kur tai žino.
 Nemokamos valandos prasideda iš naujo pirmadienį.
 Nemokamos žinutės prasideda iš naujo vidurnaktį.
 Aktyvus laikas sustoja, kai 10 minučių nieko nevyksta.

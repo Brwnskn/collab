@@ -1,5 +1,5 @@
 Choisis jusqu’à trois IA pour une discussion, comme tu veux.
-L’IA principale répond pour le groupe. Tu peux en changer à tout moment.
+Aucune IA ne dirige la table. Chacune répond, et tu décides.
 Donne à chaque IA son propre rôle sous la Table ronde.
 Rien n’entre dans le plan commun sans ton accord.
 Pour interroger une seule IA, touche sa case au-dessus de la conversation.
@@ -74,7 +74,7 @@ Fixe une limite de dépenses sur le site de chaque entreprise d’IA.
 Les gros fichiers coûtent plus avec ta propre clé.
 Les tours supplémentaires laissent les IA en discuter d’abord.
 Plus de tours prennent plus de temps et coûtent plus avec ta propre clé.
-Tu ne sais pas qui doit diriger ? Laisse CollabRater proposer une IA principale.
+Pas de source sous une réponse ? Demande à l’IA d’où elle tient cela avant de t’y fier.
 Les heures gratuites reviennent le lundi.
 Les messages gratuits reviennent à minuit.
 Le temps actif se met en pause après 10 minutes sans activité.

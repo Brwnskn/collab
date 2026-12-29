@@ -73,7 +73,7 @@
 "paidShort": "Platený program: bez časového limitu",
 "paidWith": "Zaplatené cez: {store}",
 "payFailed": "Platba neprešla. Skús to o chvíľu znova.",
-"payFor": "CollabRater dáva tvojim AI jeden spoločný priestor na spoluprácu. Navzájom vidia svoje odpovede, hlavná AI hovorí za skupinu a zmeny, ktoré schváliš, idú do jedného spoločného plánu.",
+"payFor": "CollabRater dáva tvojim AI jeden spoločný priestor na prácu. Vidia odpovede ostatných, každá hovorí sama za seba a zmeny, ktoré schváliš, idú do jedného spoločného plánu.",
 "payWaiting": "Platba sa ešte potvrdzuje. Platený plán sa otvorí hneď, ako príde.",
 "planPaid": "Program: platený. Bez časového limitu, bez limitu 20 správ denne, bez reklám.",
 "plansTitle": "Programy",

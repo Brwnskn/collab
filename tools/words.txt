@@ -26,7 +26,6 @@ chatOptions|Chat options|Chat-Optionen
 checkClaims|Check the claims|Aussagen prüfen
 checking|Checking…|Wird geprüft …
 chooseAis|Choose your AIs|Wähle deine KIs
-chooseTask|Choose a task|Aufgabe wählen
 close|Close|Schließen
 codeReview|Code review|Code-Prüfung
 combine|Combine into one answer|Zu einer Antwort zusammenfassen
@@ -92,7 +91,6 @@ keysBody|A key lets CollabRater use your own account with an AI company. It stay
 keysTitle|Your keys|Deine Schlüssel
 languageBlock|Hide swearing|Schimpfwörter ausblenden
 large|Large|Groß
-lead|Lead AI|Leitende KI
 leftNow|{messages} of 20 messages left today / {hours} h {minutes} min left this week|Heute noch {messages} von 20 Nachrichten / Diese Woche noch {hours} Std. {minutes} Min.
 light|Light|Hell
 listen|Listen|Anhören
@@ -104,7 +102,6 @@ look|Look|Aussehen
 low|Low|Niedrig
 machineHints|Point out text that may read as machine-written|Auf Text hinweisen, der maschinell wirken kann
 machineNote|This is a suggestion, and these checks are often wrong.|Das ist nur ein Vorschlag, und solche Prüfungen liegen oft falsch.
-makeLead|Make lead|Zur Leitung machen
 maxReply|Longest reply, in tokens|Längste Antwort, in Token
 medium|Medium|Mittel
 messagesUsed|You’ve used today’s 20 messages on the limited free AIs. This is CollabRater’s own limit, and it resets at midnight. You can keep going with your own key.|Du hast die 20 Nachrichten für heute mit den begrenzten kostenlosen KIs verbraucht. Das ist die eigene Grenze von CollabRater und endet um Mitternacht. Mit eigenem Schlüssel kannst du weitermachen.
@@ -128,8 +125,8 @@ paidListNote|You pay the AI company directly.|Du bezahlst das KI-Unternehmen dir
 paidShort|Paid plan: no time limit|Bezahlter Tarif: kein Zeitlimit
 passwordShort|Use at least 8 characters.|Nimm mindestens 8 Zeichen.
 pasteKey|Paste your key|Schlüssel einfügen
-payFor|CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.|CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, eine leitende KI spricht für die Gruppe, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.
-pickBody|Pick up to three, in any mix. Any of them can be the lead AI, which answers for the group.|Wähle bis zu drei, in beliebiger Mischung. Jede kann die leitende KI sein, die für die Gruppe antwortet.
+payFor|CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.|CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, jede spricht für sich selbst, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.
+pickBody|Pick your AIs, in any mix. All are equal, and each one answers you.|Wähle deine KIs, in beliebiger Mischung. Alle sind gleich, und jede antwortet dir.
 pickPlan|Pick a plan to see what you would pay today.|Wähle einen Tarif, um zu sehen, was du heute zahlen würdest.
 planAdd|Add to the plan|Zum Plan hinzufügen
 planBody|One plan for this chat. The AIs can suggest changes, and nothing goes on it until you approve it.|Ein Plan für diesen Chat. Die KIs können Änderungen vorschlagen, und nichts kommt hinein, bis du es genehmigst.
@@ -174,7 +171,7 @@ restoreNote|Enter the backup’s password. Nothing on this device is removed.|Gi
 restored|Brought back: {count}|Wiederhergestellt: {count}
 reviewCode|Review this code|Diesen Code prüfen
 rounds|AI-to-AI follow-up rounds|Weitere Runden zwischen den KIs
-rounds0|0 · The lead AI answers|0 · Die leitende KI antwortet
+rounds0|0 · Each AI answers once|0 · Jede KI antwortet einmal
 rowAds|Ads|Werbung
 rowKeys|Use your own AI keys|Eigene KI-Schlüssel nutzen
 rowMessages|Limited free AIs|Begrenzte kostenlose KIs
@@ -205,13 +202,11 @@ stopVoices|Stop voices|Stimmen stoppen
 stoppedHarm|This wasn’t sent. CollabRater can’t be used to threaten, plan or cause harm to anyone. If you’re writing a story, you can ask for the scene without real-world instructions.|Das wurde nicht gesendet. CollabRater darf nicht genutzt werden, um jemandem zu drohen, Schaden zu planen oder zuzufügen. Wenn du eine Geschichte schreibst, kannst du die Szene ohne echte Anleitungen anfordern.
 stoppedHate|This wasn’t sent, because it breaks our rule against hate. Please leave that part out. If this keeps happening, your account can be suspended. You can write to us if you think this is a mistake.|Das wurde nicht gesendet, weil es gegen unsere Regel gegen Hass verstößt. Bitte lass diesen Teil weg. Wenn das öfter vorkommt, kann dein Konto gesperrt werden. Schreib uns, wenn du das für einen Fehler hältst.
 storeNotConnected|Payment isn’t open yet. You have not been charged.|Die Zahlung ist noch nicht verfügbar. Dir wurde nichts berechnet.
-suggestFor|Suggest a lead AI for:|Leitende KI vorschlagen für:
-suggested|{name} is now the lead AI. You can change it.|{name} ist jetzt die leitende KI. Du kannst das ändern.
 switched|{old} reached its limit, so {next} took over. This chat now goes to {next}.|{old} hat die Grenze erreicht, daher hat {next} übernommen. Dieser Chat geht jetzt an {next}.
 temporary|Temporary|Temporär
 temporaryChat|Temporary chat|Temporärer Chat
 temporaryNote|This chat is not saved. It is gone when you close the app.|Dieser Chat wird nicht gespeichert. Er ist weg, wenn du die App schließt.
-testAiLimit|Make the lead AI hit its limit|Leitende KI an ihre Grenze bringen
+testAiLimit|Make the first AI hit its limit|Die erste KI an ihre Grenze bringen
 testAndSave|Test and save|Testen und speichern
 testHours|Use up this week’s hours|Stunden dieser Woche verbrauchen
 testMessages|Use up today’s messages|Nachrichten von heute verbrauchen
@@ -301,7 +296,7 @@ stepsFree|1. Tap the button below. It opens the {company} key page.\n2. Sign in 
 stepsPaid|1. Tap the button below. It opens the {company} key page.\n2. Sign in there, or make an account.\n3. Add a card or credit under Billing. Without it, the AI won’t answer.\n4. Make a new API key. If it asks for a name, type CollabRater.\n5. Copy the key right away, because you may see it only once.\n6. Come back here, paste it and tap Test and save.|1. Tippe auf den Knopf unten. Er öffnet die Schlüssel-Seite von {company}.\n2. Melde dich dort an oder erstelle ein Konto.\n3. Füge unter Billing eine Karte oder Guthaben hinzu. Sonst antwortet die KI nicht.\n4. Erstelle einen neuen API-Schlüssel. Wenn nach einem Namen gefragt wird, schreib CollabRater.\n5. Kopiere den Schlüssel sofort, denn vielleicht siehst du ihn nur einmal.\n6. Komm hierher zurück, füge ihn ein und tippe auf Testen und speichern.
 needKeyFirst|Connect at least one AI to go on.|Verbinde mindestens eine KI, um weiterzumachen.
 setupTeam|Set up your team|Stell dein Team zusammen
-setupTeamBody|The lead AI answers for the group. Give each one a job if you like.|Die leitende KI antwortet für die Gruppe. Gib jeder eine Aufgabe, wenn du möchtest.
+setupTeamBody|Each AI answers you. Give each one a job if you like.|Jede KI antwortet dir. Gib jeder eine Aufgabe, wenn du möchtest.
 setupTry|Try it|Probier es aus
 setupTryBody|Send a real question and watch your AIs answer.|Schick eine echte Frage und sieh deinen KIs beim Antworten zu.
 tryQuestion|What are three cheap ways to get my first customers?|Wie bekomme ich günstig meine ersten Kunden? Nenne drei Wege.
@@ -394,7 +389,7 @@ closeAfterNote|You are asked first. A window you opened yourself stays open unti
 seconds|{n} seconds|{n} Sekunden
 minutes|{n} minutes|{n} Minuten
 replace|Replace|Austauschen
-replaceNote|The new AI takes over the place, the job and the lead. Everything the old one wrote stays.|Die neue KI übernimmt den Platz, die Aufgabe und die Leitung. Alles, was die alte geschrieben hat, bleibt.
+replaceNote|The new AI takes over the place and the job. Everything the old one wrote stays.|Die neue KI übernimmt den Platz und die Aufgabe. Alles, was die alte geschrieben hat, bleibt.
 replaceNone|No other AI is ready. Add a key for one first.|Keine andere KI ist bereit. Füge zuerst einen Schlüssel hinzu.
 partial|{ai} received the latest part of this conversation, not all of it.|{ai} hat den neuesten Teil dieses Gesprächs erhalten, nicht alles.
 privateWith|Private with {ai}|Privat mit {ai}
@@ -588,3 +583,8 @@ callNoWay|The devices can’t reach each other. Try another internet connection.
 callNoDevice|CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.|CollabRater kann Kamera oder Mikrofon nicht benutzen. Erlaube sie in den Einstellungen deines Geräts. Die anderen kannst du trotzdem sehen und hören.
 callNotYet|Video calls in CollabRater need our server, and it isn’t running yet. Until then, use Google Meet, Microsoft Teams or Zoom.|Videoanrufe in CollabRater brauchen unseren Server, und der läuft noch nicht. Nutze bis dahin Google Meet, Microsoft Teams oder Zoom.
 callAsk|So the others in a video call can see you. CollabRater keeps no pictures of it.|Damit die anderen dich im Videoanruf sehen können. CollabRater behält keine Bilder davon.
+noSource|No source. This comes from the AI’s memory, so check it.|Keine Quelle. Das kommt aus dem Gedächtnis der KI, also prüf es nach.
+freeNow|Free for everyone right now. Nobody pays.|Im Moment für alle kostenlos. Niemand bezahlt.
+sellTitle|CollabRater now has a paid plan|CollabRater hat jetzt einen bezahlten Plan
+sellNote|The paid plan costs {price} a month. You only pay if you choose it. The free plan stays, with 10 hours a week.|Der bezahlte Plan kostet {price} im Monat. Du bezahlst nur, wenn du ihn wählst. Der kostenlose Plan bleibt, mit 10 Stunden pro Woche.
+testSell|Turn payment on, to see the message|Bezahlung einschalten, um die Nachricht zu sehen

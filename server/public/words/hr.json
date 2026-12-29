@@ -73,7 +73,7 @@
 "paidShort": "Plaćeni paket: bez vremenskog ograničenja",
 "paidWith": "Plaćeno putem: {store}",
 "payFailed": "Plaćanje nije prošlo. Pokušaj ponovno za koji trenutak.",
-"payFor": "CollabRater tvojim AI daje jedan zajednički prostor za rad. Vide odgovore jedne druge, glavna AI govori u ime skupine, a promjene koje odobriš idu u jedan zajednički plan.",
+"payFor": "CollabRater tvojim AI-jevima daje jedno zajedničko mjesto za rad. Vide odgovore jedni drugih, svaki govori u svoje ime, a promjene koje odobriš idu u jedan zajednički plan.",
 "payWaiting": "Plaćanje se još potvrđuje. Plaćeni plan otvara se čim stigne.",
 "planPaid": "Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa.",
 "plansTitle": "Paketi",

@@ -1,5 +1,5 @@
 Elige hasta tres IA para un chat, en cualquier combinación.
-La IA principal responde por el grupo. Puedes cambiarla cuando quieras.
+Ninguna IA dirige la mesa. Cada una responde, y tú decides.
 Da a cada IA su propia tarea debajo de Mesa redonda.
 Nada entra en el plan común hasta que tú lo apruebas.
 Pregunta a una sola IA: toca su recuadro encima de la conversación.
@@ -74,7 +74,7 @@ Fija un límite de gasto en el sitio web de cada empresa de IA.
 Los archivos grandes cuestan más con tu propia clave.
 Las rondas adicionales dejan que las IA lo hablen antes.
 Más rondas adicionales tardan más y cuestan más con tu propia clave.
-¿No sabes quién debe dirigir? Deja que CollabRater sugiera una IA principal.
+¿No hay fuente debajo de una respuesta? Pregúntale a la IA de dónde lo saca antes de fiarte.
 Las horas gratis empiezan de nuevo el lunes.
 Los mensajes gratis empiezan de nuevo a medianoche.
 El tiempo activo se pausa cuando no pasa nada durante 10 minutos.

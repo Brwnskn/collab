@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 import 'models.dart';
 
 /// What the app is asking an AI to do. The practice AIs answer by this.
-enum Ask { answer, support, combine, watchdog, codeReview, improve, safety, dispatch, work, check, report, filter }
+enum Ask { answer, combine, watchdog, codeReview, improve, safety, dispatch, work, check, report, filter }
 
 enum Good { general, writing, coding, math, research, languages, law, medicine }
 
@@ -994,10 +994,6 @@ class PracticeAi extends Ai {
       Ask.answer => wantsCode
           ? 'Practice answer. Here is a small sample to test the code tools:\n\n```python\ndef average(numbers):\n    return sum(numbers) / len(numbers)\n```\n\nIt has one planted bug, so try the review button.'
           : 'Practice answer about "$short".\n\n1. Decide what finished looks like.\n2. Do the smallest useful piece first.\n3. Check it with someone who will use it.\n\n[[ADD]]Decide what finished looks like[[/ADD]]\n[[ADD]]Do the smallest useful piece first, about \$300[[/ADD]]',
-      // One supporting AI agrees and the other does not, so both can be seen.
-      Ask.support => const {'gemini-flash', 'eurollm', 'sea-lion'}.contains(id)
-          ? 'Practice disagreement: step 3 should come first. Checking early costs less than fixing later.'
-          : 'AGREE',
       Ask.combine =>
         'Practice combined answer: decide what finished looks like, check it with a real user early, then build the smallest useful piece.\n\nThey agreed on starting small.\n\nThey disagreed on when to check it with a user.',
       Ask.watchdog => 'Check this: the \$300 figure is a guess with no source. Look up a current price before relying on it.',

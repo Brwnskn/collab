@@ -14,7 +14,7 @@ De antwoorden van de AI’s zijn echt. Als je een betaalde sleutel gebruikt, kan
 CollabRater neemt in de test geen betaling aan, ook niet als je het betaalde abonnement kiest. Er worden geen e-mails verstuurd en meldingen over accounts komen nergens aan.
 Typ niets wat privé is. Met een gratis sleutel mag het bedrijf misschien gebruiken wat je typt.
 ## Wat je kunt proberen
-1. Vraag de AI’s iets en maak daarna een andere AI de leider.
+1. Vraag de AI’s iets. Elk zou moeten antwoorden.
 2. Voeg een tekst- of Word-bestand toe en stel er een vraag over.
 3. Schrijf iets in de ‘Teksteditor’ en sla het op als Word en als PDF.
 4. Geef een klein team bots een taak met ‘Teamtaak’.
@@ -50,7 +50,7 @@ Installeer CollabRater daar, kies Ik heb al een account en vul hetzelfde e-maila
 1. Tik op Kies je AI’s, dan op een AI, en laad de sleutel. Daarna zit die AI aan je tafel.
 2. Typ wat je wilt in het berichtvak.
 3. Tik op Versturen.
-De hoofd-AI antwoordt namens de groep. Een ondersteunende AI meldt zich als die iets toe te voegen heeft of het er niet mee eens is.
+Geen enkele AI leidt de tafel. Elk antwoordt, en jij beslist.
 
 # De Ronde tafel
 ## Wat de Ronde tafel is
@@ -76,9 +76,9 @@ Instructies: vertel de AI wat de taak in deze chat is.
 Toevoegen: maak een bot die achter deze AI werkt.
 Verwijderen: haal een bot weg. Het werk dat de bot heeft afgemaakt, blijft.
 Privé: praat alleen met deze AI.
-Daaronder staan de bots van de AI, en Hoofd-AI maken, Vervangen en Kleur.
+Daaronder staan de bots van de AI, en Vervangen en Kleur.
 ## Wat gebeurt er als je een AI vervangt?
-Open het menu, tik op de naam van de AI, tik op Vervangen en kies een andere AI. De nieuwe neemt de plek, de taak en de leiding over. Je hoeft niet opnieuw te beginnen. In het gesprek zie je wie er wegging en wie erbij kwam, en alles wat de oude AI schreef, blijft staan waar het stond, in de eigen kleur.
+Open het menu, tik op de naam van de AI, tik op Vervangen en kies een andere AI. De nieuwe AI neemt de plaats en de taak over. Je hoeft niet opnieuw te beginnen. In het gesprek zie je wie er wegging en wie erbij kwam, en alles wat de oude AI schreef, blijft staan waar het stond, in de eigen kleur.
 De nieuwe AI krijgt het eerdere groepsgesprek, zoveel als er past. Is het gesprek te lang, dan staat er een regel die zegt dat de AI alleen het nieuwste deel heeft gekregen. Het hele gesprek blijft altijd op je apparaat. De nieuwe AI krijgt wel de namen te horen van bestanden die je eerder hebt toegevoegd, maar niet wat erin staat. Wil je er een sturen, tik dan op de plusknop en daarna op Bronnen. Bij een betaalde AI kan het versturen van het eerdere gesprek je kosten verhogen.
 
 # Je AI-team
@@ -107,12 +107,12 @@ CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele koste
 ## Een andere AI toevoegen
 Ontbreekt er een AI? Als het bedrijf een adres voor apps heeft dat werkt zoals dat van OpenAI, kun je hem hier toevoegen. Op de website van het bedrijf vind je het adres en de sleutel.
 Typ de naam en het adres van de AI en ga verder. Plak dan je sleutel en tik op Testen en opslaan.
-## De hoofd-AI kiezen
-De hoofd-AI antwoordt namens de groep, zodat je één duidelijk antwoord krijgt in plaats van drie. Tik naast een AI op Hoofd-AI maken om de hoofd-AI te wijzigen. Weet je niet welke je moet kiezen? Kies onder Een hoofd-AI voorstellen voor het soort taak, en CollabRater kiest er een die daar goed in is.
+## Alle AI’s zijn gelijk
+Geen enkele AI leidt de tafel. Elk geeft je antwoord en zegt waar hij het niet met de anderen eens is. Jij vergelijkt, vraagt door en beslist. Onder elk antwoord staan de bronnen, of een melding dat er geen is. Tik op Samenvoegen tot één antwoord om van alle antwoorden één tekst te maken.
 ## Elke AI een taak geven
 Open het menu, tik op de naam van de AI onder Ronde tafel en daarna op Instructies. Schrijf daar een korte taak, zoals “controleer de cijfers” of “schrijf voor beginners”. Het hoeft niet, en je kunt het altijd veranderen.
 ## De AI’s laten overleggen
-De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat jij het antwoord krijgt. Bij 0 antwoordt de hoofd-AI meteen. Bij 1, 2 of 3 wisselen ze eerst van gedachten. Meer rondes duren langer, gebruiken meer berichten en kosten meer met je eigen sleutel.
+De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat jij het antwoord krijgt. Met 0 antwoordt elke AI één keer. Bij 1, 2 of 3 wisselen ze eerst van gedachten. Meer rondes duren langer, gebruiken meer berichten en kosten meer met je eigen sleutel.
 
 # Je eigen sleutels
 ## Wat een sleutel is
@@ -182,8 +182,7 @@ Als meer dan één AI heeft geantwoord, tik dan op de knop met de schuifjes naas
 Tik op de knop met de schuifjes naast Gedeeld plan en dan op Beweringen controleren. De antwoorden worden nagekeken op twijfelachtige feiten. De Waakhond doet dit vanzelf zolang die aan staat. De meldingen zijn waarschuwingen, geen bewijs, en elke controle gebruikt extra berichten. Controleer zelf alles wat belangrijk is.
 ## Wat de Waakhond is
 De Waakhond zoekt naar twijfelachtige beweringen in de nieuwste antwoorden van de AI’s. Die wijst er hoogstens drie aan: beweringen zonder onderbouwing, beweringen die onzeker klinken en punten waarover de AI’s het oneens zijn.
-Het is geen extra AI en neemt geen plaats in. Het is een tweede taak voor een van de AI’s aan je tafel. De app geeft die aan de eerste AI die niet de Hoofd-AI is, zodat een ander dan de Hoofd-AI controleert.
-Voorbeeld: ChatGPT is de Hoofd-AI, Claude is de volgende en Gemini de derde. Claude antwoordt je zoals altijd en doet daarna ook het werk van de Waakhond.
+Het is geen extra AI en het neemt geen plaats in. Een van de AI’s aan je tafel doet het als tweede taak.
 Zit er maar één AI aan tafel, dan controleert die de eigen antwoorden. Met minstens twee is de controle beter.
 ## Zo gebruik je de Waakhond
 1. Tik op de knop met de schuifjes naast Gedeeld plan. Daar zit de schakelaar van de Waakhond, en ook in Instellingen. Die staat vanaf het begin aan.
@@ -265,7 +264,7 @@ Houd de app open. Een telefoon kan een app op de achtergrond pauzeren. Gebeurt d
 ## Een team stoppen
 Tik op de vierkante knop naast het berichtvak. Die stopt de AI’s en alle bots. Het werk dat klaar was, blijft. Tik op Doorgaan om verder te gaan of op Annuleren om te stoppen.
 ## Wat het filter doet
-Twee AI’s kunnen het eens zijn over iets wat niet klopt. Het filter is de laatste AI aan je tafel die niet de hoofd-AI is. Het hakt geen knopen door bij gelijke stand. Het zoekt naar beweringen die onjuist zijn, verzonnen zijn of nergens op steunen, en de hoofd-AI verbetert die voordat het werk verdergaat.
+Twee AI’s kunnen het eens zijn over iets dat niet klopt. Het filter is de laatste AI aan je tafel. Het zoekt uitspraken die onwaar of verzonnen zijn of waar niets achter zit. Die worden verbeterd voordat het werk verdergaat.
 Er zijn minstens twee AI’s aan tafel nodig. Het filter kan toch iets missen, dus controleer wat belangrijk is.
 ## Wie de bots betaalt
 Dat ben jij, met je eigen sleutels. Je betaalt het AI-bedrijf rechtstreeks, en CollabRater doet nooit iets boven op die rekening, houdt die niet bij en ziet die niet. Een bot werkt nooit zonder een sleutel van jou.

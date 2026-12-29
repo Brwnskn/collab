@@ -14,7 +14,7 @@ AI’ernes svar er ægte. Hvis du bruger en betalt nøgle, kan AI-firmaet opkræ
 CollabRater tager ingen betaling i testen, heller ikke hvis du vælger det betalte abonnement. Der sendes ingen e-mails, og anmeldelser af konti bliver ikke sendt nogen steder hen.
 Skriv ikke noget privat. Med en gratis nøgle må firmaet måske bruge det, du skriver.
 ## Hvad du skal prøve
-1. Spørg AI’erne om noget, og gør så en anden AI til den ledende.
+1. Spørg AI’erne om noget. Hver bør svare.
 2. Tilføj en tekst- eller Word-fil, og spørg om den.
 3. Skriv noget i “Teksteditor”, og gem det som Word og som PDF.
 4. Giv et lille hold bots en opgave med “Holdopgave”.
@@ -50,7 +50,7 @@ Installer CollabRater dér, vælg Jeg har allerede en konto, og skriv den samme 
 1. Tryk på Vælg dine AI’er, så på en AI, og indlæs dens nøgle. Så sidder den ved dit bord.
 2. Skriv det, du vil, i beskedfeltet.
 3. Tryk på Send.
-Den ledende AI svarer for gruppen. En støttende AI siger til, når den har noget at tilføje eller er uenig.
+Ingen AI leder bordet. Hver svarer, og du beslutter.
 
 # Det runde bord
 ## Hvad Det runde bord er
@@ -76,9 +76,9 @@ Instruktioner: fortæl AI’en, hvad dens opgave er i denne chat.
 Tilføj: lav en bot, der arbejder bag denne AI.
 Slet: fjern en bot. Det arbejde, den har gjort færdigt, bliver.
 Privat: tal alene med denne AI.
-Under dem er AI’ens botter samt Gør til ledende, Udskift og Farve.
+Under dem er AI’ens bots samt Udskift og Farve.
 ## Hvad sker der, når du udskifter en AI?
-Åbn menuen, tryk på AI’ens navn, tryk på Udskift, og vælg en anden AI. Den nye overtager pladsen, opgaven og ledelsen. Du behøver ikke begynde forfra. Samtalen viser, hvem der gik, og hvem der kom, og alt, hvad den gamle AI skrev, bliver, hvor det var, i dens egen farve.
+Åbn menuen, tryk på AI’ens navn, tryk på Udskift, og vælg en anden AI. Den nye AI overtager pladsen og opgaven. Du behøver ikke begynde forfra. Samtalen viser, hvem der gik, og hvem der kom, og alt, hvad den gamle AI skrev, bliver, hvor det var, i dens egen farve.
 Den nye AI får den tidligere gruppesamtale, så meget den kan rumme. Er samtalen for lang, står der en linje om, at den kun fik den nyeste del. Hele samtalen bliver altid på din enhed. Den nye AI får navnene på de filer, du tilføjede tidligere, men ikke deres indhold. Vil du sende en, så tryk på plusknappen og derefter på Kilder. Med en betalt AI kan det øge din udgift at sende den tidligere samtale.
 
 # Dit AI-hold
@@ -107,12 +107,12 @@ CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udg
 ## Tilføj en hvilken som helst AI
 Mangler der en AI? Hvis firmaet har en adresse til apps, der virker som OpenAI’s, kan du tilføje den her. Firmaets hjemmeside viser adressen og giver dig nøglen.
 Skriv AI’ens navn og adresse, og gå videre. Indsæt så din nøgle, og tryk på Test og gem.
-## Vælg den ledende AI
-Den ledende AI svarer for gruppen, så du får ét klart svar i stedet for tre. Tryk på Gør til ledende ved siden af en AI for at skifte. Er du i tvivl om, hvilken du skal vælge? Under Foreslå en ledende AI til vælger du opgavetypen, og CollabRater finder en, der er god til det.
+## Alle AI’er er lige
+Ingen AI leder bordet. Hver svarer dig og siger, hvor den er uenig med de andre. Du sammenligner, spørger igen og beslutter. Under hvert svar står kilderne, eller at der ingen er. Tryk på Saml til ét svar for at lave én tekst af alle svarene.
 ## Giv hver AI en opgave
 Åbn menuen, tryk på AI’ens navn under Det runde bord og derefter på Instruktioner. Skriv en kort opgave dér, for eksempel “tjek tallene” eller “skriv til begyndere”. Det er valgfrit, og du kan ændre det når som helst.
 ## Lad AI’erne tale det igennem
-Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, før du får svaret. Med 0 svarer den ledende AI med det samme. Med 1, 2 eller 3 taler de frem og tilbage først. Flere runder tager længere tid, bruger flere beskeder og koster mere med din egen nøgle.
+Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, før du får svaret. Med 0 svarer hver AI én gang. Med 1, 2 eller 3 taler de frem og tilbage først. Flere runder tager længere tid, bruger flere beskeder og koster mere med din egen nøgle.
 
 # Dine egne nøgler
 ## Hvad en nøgle er
@@ -182,8 +182,7 @@ Når mere end én AI har svaret, så tryk på knappen med skydere ved siden af F
 Tryk på knappen med skydere ved siden af Fælles plan og derefter på Tjek påstandene. Svarene bliver gennemgået for tvivlsomme oplysninger. Vagthunden gør det af sig selv, så længe den er slået til. Dens markeringer er advarsler, ikke beviser, og hvert tjek bruger ekstra beskeder. Tjek selv alt, der er vigtigt.
 ## Hvad Vagthunden er
 Vagthunden leder efter tvivlsomme påstande i AI’ernes seneste svar. Den peger på op til tre: påstande uden belæg, påstande, der lyder usikre, og punkter, hvor AI’erne er uenige.
-Den er ikke en ekstra AI og tager ingen plads. Den er en ekstra opgave for en af AI’erne ved dit bord. Appen giver den til den første AI, der ikke er Ledende AI, så det er en anden end lederen, der tjekker.
-Eksempel: ChatGPT er Ledende AI, Claude er den næste, og Gemini er nummer tre. Claude svarer dig som normalt og udfører derefter også Vagthundens opgave.
+Det er ikke en ekstra AI, og den tager ingen plads. En af AI’erne ved dit bord gør det som sin anden opgave.
 Er der kun én AI ved bordet, tjekker den sine egne svar. Tjekket er bedre med mindst to.
 ## Sådan bruger du Vagthunden
 1. Tryk på knappen med skydere ved siden af Fælles plan. Der er Vagthundens kontakt, og den findes også i Indstillinger. Den er slået til fra starten.
@@ -265,7 +264,7 @@ Hold appen åben. En telefon kan sætte en app i baggrunden på pause. Sker det,
 ## Stop et hold
 Tryk på den firkantede knap ved siden af beskedfeltet. Den stopper AI’erne og alle botter. Det arbejde, der blev færdigt, bliver. Tryk på Fortsæt arbejdet for at gå videre eller på Annuller for at slutte.
 ## Hvad filteret gør
-To AI’er kan være enige om noget, der er falsk. Filteret er den sidste AI ved dit bord, som ikke er den ledende. Det afgør ikke stemmelighed. Det leder efter udsagn, der er falske, opdigtede eller uden noget bag sig, og den ledende AI retter dem, før arbejdet går videre.
+To AI’er kan være enige om noget forkert. Filteret er den sidste AI ved dit bord. Det leder efter udsagn, der er forkerte, opdigtede eller uden noget bag. De bliver rettet, før arbejdet går videre.
 Det kræver mindst to AI’er ved bordet. Det kan stadig overse noget, så tjek det, der er vigtigt.
 ## Hvem betaler for botterne
 Det gør du, på dine egne nøgler. Du betaler AI-firmaet direkte, og CollabRater lægger aldrig noget oven i den regning, holder ikke øje med den og ser den ikke. En bot kører aldrig uden en nøgle fra dig.

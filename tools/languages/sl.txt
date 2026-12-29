@@ -84,7 +84,6 @@
 84|Preveri trditve
 85|Preverjanje…
 86|Izberi svoje UI
-87|Izberi nalogo
 88|Zapri
 89|Pregled kode
 90|Združi v en odgovor
@@ -152,7 +151,6 @@
 152|Ključi
 153|Skrij kletvice
 154|Veliko
-155|Glavna UI
 156|Danes je ostalo {messages} od 20 sporočil / Ta teden {hours} h {minutes} min
 157|Svetlo
 158|Poslušaj
@@ -164,7 +162,6 @@
 164|Nizka
 165|Opozori na besedilo, ki lahko deluje strojno napisano
 166|To je predlog in takšna preverjanja se pogosto motijo.
-167|Nastavi za glavno
 168|Najdaljši odgovor, v žetonih
 169|Srednje
 170|Porabil si današnjih 20 sporočil z omejenimi brezplačnimi UI. To je CollabRaterjeva lastna omejitev in se ponastavi opolnoči. S svojim ključem lahko nadaljuješ.
@@ -189,8 +186,8 @@
 189|Plačljiv paket: brez časovne omejitve
 190|Uporabi vsaj 8 znakov.
 191|Prilepi svoj ključ
-192|CollabRater tvojim UI da skupen prostor za delo. Vidijo odgovore druga druge, glavna UI govori v imenu skupine, spremembe, ki jih odobriš, pa gredo v en skupen načrt.
-193|Izberi do tri v poljubni kombinaciji. Vsaka je lahko glavna UI, ki odgovarja v imenu skupine.
+192|CollabRater da tvojim UI en skupen prostor za sodelovanje. Vidijo odgovore drug drugega, vsaka govori v svojem imenu, spremembe, ki jih odobriš, pa gredo v en skupen načrt.
+193|Izberi svoje UI v poljubni kombinaciji. Vse so enake in vsaka ti odgovori.
 194|Izberi paket in videl boš, koliko bi plačal danes.
 195|Dodaj v načrt
 196|En načrt za ta klepet. UI lahko predlagajo spremembe, vanj pa ne gre nič, dokler tega ne odobriš.
@@ -236,7 +233,7 @@
 236|Obnovljeno: {count}
 237|Preglej to kodo
 238|Dodatni krogi med UI
-239|0 · Odgovori glavna UI
+239|0 · Vsaka UI odgovori enkrat
 240|Oglasi
 241|Uporaba svojih ključev UI
 242|Omejene brezplačne UI
@@ -269,13 +266,11 @@
 269|To ni bilo poslano. CollabRaterja ni dovoljeno uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Če pišeš zgodbo, lahko prosiš za prizor brez pravih navodil.
 270|To ni bilo poslano, ker krši naše pravilo proti sovraštvu. Ta del izpusti. Če se bo to ponavljalo, je lahko račun začasno ustavljen. Piši nam, če misliš, da je to napaka.
 271|Plačevanje še ni na voljo. Nič ti ni bilo zaračunano.
-272|Predlagaj glavno UI za:
-273|{name} je zdaj glavna UI. To lahko spremeniš.
 274|{old} je dosegla omejitev, zato nadaljuje {next}. Ta klepet gre zdaj k {next}.
 275|Začasno
 276|Začasni klepet
 277|Ta klepet se ne shrani. Ko zapreš aplikacijo, izgine.
-278|Porabi omejitev glavne UI
+278|Naj prva UI doseže svojo omejitev
 279|Preizkusi in shrani
 280|Porabi ure tega tedna
 281|Porabi današnja sporočila
@@ -366,7 +361,7 @@
 366|1. Tapni spodnji gumb. Odpre se stran s ključi podjetja {company}.\n2. Tam se prijavi ali ustvari račun.\n3. V razdelku Billing dodaj kartico ali denar. Brez tega UI ne odgovori.\n4. Ustvari nov ključ API. Če zahteva ime, vpiši CollabRater.\n5. Ključ takoj kopiraj, ker ga boš morda videl(a) samo enkrat.\n6. Vrni se sem, ga prilepi in tapni Preizkusi in shrani.
 367|Za nadaljevanje poveži vsaj eno UI.
 368|Sestavi svojo ekipo
-369|Glavna UI odgovarja za skupino. Če želiš, daj vsaki nalogo.
+369|Vsaka UI ti odgovori. Če želiš, daj vsaki nalogo.
 370|Preizkusi
 371|Pošlji pravo vprašanje in opazuj, kako tvoje UI odgovarjajo.
 372|Kateri so trije poceni načini, da dobim prve stranke?
@@ -459,7 +454,7 @@
 459|{n} sekund
 460|{n} minut
 461|Zamenjaj
-462|Nova UI prevzame mesto, nalogo in vodenje. Vse, kar je napisala stara, ostane.
+462|Nova UI prevzame mesto in nalogo. Vse, kar je napisala stara, ostane.
 463|Nobena druga UI ni pripravljena. Najprej kateri dodaj ključ.
 464|{ai} ima najnovejši del tega pogovora, ne celega.
 465|Zasebno z {ai}
@@ -641,6 +636,11 @@
 660|CollabRater ne more uporabljati kamere ali mikrofona. Dovoli ju v nastavitvah svoje naprave. Druge lahko vseeno vidiš in slišiš.
 661|Videoklici v CollabRaterju potrebujejo naš strežnik, ta pa še ne deluje. Do takrat uporabi Google Meet, Microsoft Teams ali Zoom.
 662|Da te drugi vidijo v videoklicu. CollabRater ne hrani njegovih slik.
+663|Ni vira. To je iz spomina UI, zato preveri.
+664|Trenutno brezplačno za vse. Nihče ne plača.
+665|CollabRater ima zdaj plačljiv paket
+666|Plačljiv paket stane {price} na mesec. Plačaš le, če ga izbereš. Brezplačni paket ostane, z 10 urami na teden.
+667|Vklopi plačevanje, da vidiš sporočilo
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

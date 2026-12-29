@@ -73,7 +73,7 @@
 "paidShort": "Płatny plan: bez limitu czasu",
 "paidWith": "Zapłacono przez: {store}",
 "payFailed": "Płatność się nie powiodła. Spróbuj ponownie za chwilę.",
-"payFor": "CollabRater daje twoim AI jedną wspólną przestrzeń do pracy. Widzą nawzajem swoje odpowiedzi, główna AI mówi w imieniu grupy, a zatwierdzone przez ciebie zmiany trafiają do jednego wspólnego planu.",
+"payFor": "CollabRater daje twoim AI jedno wspólne miejsce do pracy. Widzą nawzajem swoje odpowiedzi, każda mówi za siebie, a zmiany, które zatwierdzisz, trafiają do jednego wspólnego planu.",
 "payWaiting": "Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.",
 "planPaid": "Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie, bez reklam.",
 "plansTitle": "Plany",

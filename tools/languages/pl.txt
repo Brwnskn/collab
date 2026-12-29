@@ -84,7 +84,6 @@
 84|Sprawdź twierdzenia
 85|Sprawdzanie…
 86|Wybierz swoje AI
-87|Wybierz zadanie
 88|Zamknij
 89|Przegląd kodu
 90|Połącz w jedną odpowiedź
@@ -152,7 +151,6 @@
 152|Klucze
 153|Ukryj wulgaryzmy
 154|Duży
-155|Główna AI
 156|Zostało dziś wiadomości: {messages} z 20 / W tym tygodniu {hours} godz. {minutes} min
 157|Jasny
 158|Posłuchaj
@@ -164,7 +162,6 @@
 164|Niska
 165|Wskaż tekst, który może wyglądać na napisany przez maszynę
 166|To tylko sugestia, a takie sprawdzenia często się mylą.
-167|Ustaw jako główną
 168|Najdłuższa odpowiedź, w tokenach
 169|Średnia
 170|Wykorzystano dzisiejsze 20 wiadomości z ograniczonymi darmowymi AI. To limit samego CollabRatera i odnawia się o północy. Możesz kontynuować z własnym kluczem.
@@ -189,8 +186,8 @@
 189|Płatny plan: bez limitu czasu
 190|Użyj co najmniej 8 znaków.
 191|Wklej klucz
-192|CollabRater daje twoim AI jedną wspólną przestrzeń do pracy. Widzą nawzajem swoje odpowiedzi, główna AI mówi w imieniu grupy, a zatwierdzone przez ciebie zmiany trafiają do jednego wspólnego planu.
-193|Wybierz do trzech, w dowolnym połączeniu. Każda może być główną AI, która odpowiada za grupę.
+192|CollabRater daje twoim AI jedno wspólne miejsce do pracy. Widzą nawzajem swoje odpowiedzi, każda mówi za siebie, a zmiany, które zatwierdzisz, trafiają do jednego wspólnego planu.
+193|Wybierz swoje AI w dowolnym zestawie. Wszystkie są równe i każda ci odpowiada.
 194|Wybierz plan, aby zobaczyć, ile zapłacisz dziś.
 195|Dodaj do planu
 196|Jeden plan dla tego czatu. AI mogą proponować zmiany, ale nic do niego nie trafi bez twojej zgody.
@@ -236,7 +233,7 @@
 236|Przywrócono: {count}
 237|Sprawdź ten kod
 238|Dodatkowe rundy między AI
-239|0 · Odpowiada główna AI
+239|0 · Każda AI odpowiada raz
 240|Reklamy
 241|Używaj własnych kluczy AI
 242|Ograniczone darmowe AI
@@ -269,13 +266,11 @@
 269|Tego nie wysłano. CollabRatera nie wolno używać do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Jeśli piszesz opowiadanie, możesz poprosić o scenę bez prawdziwych instrukcji.
 270|Tego nie wysłano, bo łamie naszą zasadę przeciw nienawiści. Usuń tę część. Jeśli będzie się to powtarzać, konto może zostać zawieszone. Napisz do nas, jeśli uważasz, że to pomyłka.
 271|Płatności nie są jeszcze dostępne. Nic nie pobrano.
-272|Zaproponuj główną AI do:
-273|{name} jest teraz główną AI. Możesz to zmienić.
 274|Limit {old} został osiągnięty, więc zastępuje ją {next}. Ten czat trafia teraz do {next}.
 275|Tymczasowy
 276|Czat tymczasowy
 277|Ten czat nie jest zapisywany. Zniknie po zamknięciu aplikacji.
-278|Doprowadź główną AI do limitu
+278|Niech pierwsza AI osiągnie swój limit
 279|Sprawdź i zapisz
 280|Wykorzystaj godziny z tego tygodnia
 281|Wykorzystaj dzisiejsze wiadomości
@@ -366,7 +361,7 @@
 366|1. Dotknij przycisku poniżej. Otworzy się strona kluczy {company}.\n2. Zaloguj się tam lub załóż konto.\n3. Dodaj kartę lub środki w sekcji Billing. Bez tego AI nie odpowie.\n4. Utwórz nowy klucz API. Jeśli potrzebna jest nazwa, wpisz CollabRater.\n5. Od razu skopiuj klucz, bo możesz go zobaczyć tylko raz.\n6. Wróć tutaj, wklej go i dotknij Sprawdź i zapisz.
 367|Aby kontynuować, połącz co najmniej jedną AI.
 368|Zbierz swój zespół
-369|Główna AI odpowiada w imieniu grupy. Jeśli chcesz, daj każdej zadanie.
+369|Każda AI ci odpowiada. Jeśli chcesz, daj każdej zadanie.
 370|Wypróbuj
 371|Wyślij prawdziwe pytanie i zobacz, jak odpowiadają twoje AI.
 372|Jakie są trzy tanie sposoby na zdobycie pierwszych klientów?
@@ -459,7 +454,7 @@
 459|{n} sekund
 460|{n} minut
 461|Zamień
-462|Nowa AI przejmuje miejsce, zadanie i prowadzenie. Wszystko, co napisała poprzednia, zostaje.
+462|Nowa AI przejmuje miejsce i zadanie. Wszystko, co napisała stara, zostaje.
 463|Żadna inna AI nie jest gotowa. Najpierw dodaj klucz do którejś z nich.
 464|{ai} ma najnowszą część tej rozmowy, a nie całą.
 465|Prywatnie z {ai}
@@ -641,6 +636,11 @@
 660|CollabRater nie może użyć kamery lub mikrofonu. Zezwól na nie w ustawieniach swojego urządzenia. Pozostałych i tak możesz widzieć i słyszeć.
 661|Rozmowy wideo w CollabRaterze potrzebują naszego serwera, a on jeszcze nie działa. Do tego czasu używaj Google Meet, Microsoft Teams lub Zoom.
 662|Żeby inni widzieli cię podczas rozmowy wideo. CollabRater nie zachowuje z niej obrazu.
+663|Brak źródła. To pochodzi z pamięci AI, więc sprawdź to.
+664|Teraz za darmo dla wszystkich. Nikt nie płaci.
+665|CollabRater ma teraz płatny plan
+666|Płatny plan kosztuje {price} miesięcznie. Płacisz tylko, jeśli go wybierzesz. Darmowy plan zostaje, z 10 godzinami tygodniowo.
+667|Włącz płatności, żeby zobaczyć wiadomość
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

@@ -84,7 +84,6 @@
 84|Iċċekkja l-istqarrijiet
 85|Qed niċċekkja…
 86|Agħżel l-IA tiegħek
-87|Agħżel xogħol
 88|Agħlaq
 89|Reviżjoni tal-kodiċi
 90|Għaqqad f’risposta waħda
@@ -152,7 +151,6 @@
 152|Ċwievet
 153|Aħbi l-kliem baxx
 154|Kbir
-155|IA ewlenija
 156|Fadal {messages} minn 20 messaġġ illum / {hours} s {minutes} min din il-ġimgħa
 157|Ċar
 158|Isma’
@@ -164,7 +162,6 @@
 164|Baxxa
 165|Urini test li jista’ jidher miktub minn magna
 166|Dan huwa suġġeriment, u dawn il-kontrolli spiss jiżbaljaw.
-167|Agħmilha ewlenija
 168|L-itwal risposta, f’tokens
 169|Medja
 170|Użajt l-20 messaġġ tal-lum bl-IA limitati b’xejn. Dan huwa l-limitu ta’ CollabRater stess, u jerġa’ jibda f’nofsillejl. Tista’ tkompli biċ-ċavetta tiegħek.
@@ -189,8 +186,8 @@
 189|Pjan imħallas: mingħajr limitu ta’ ħin
 190|Uża mill-inqas 8 karattri.
 191|Waħħal iċ-ċavetta tiegħek
-192|CollabRater jagħti lill-IA tiegħek spazju komuni biex jaħdmu flimkien. Jaraw ir-risposti ta’ xulxin, IA ewlenija titkellem għall-grupp, u l-bidliet li tapprova jmorru fi pjan komuni wieħed.
-193|Agħżel sa tlieta, f’kull taħlita. Kull waħda tista’ tkun l-IA ewlenija, li tirrispondi għall-grupp.
+192|CollabRater jagħti lill-AIs tiegħek post wieħed komuni fejn jaħdmu flimkien. Jaraw ir-risposti ta’ xulxin, kull wieħed jitkellem għalih innifsu, u l-bidliet li tapprova jidħlu fi pjan komuni wieħed.
+193|Agħżel l-AIs tiegħek, fi kwalunkwe taħlita. Kollha huma ndaqs, u kull wieħed jirrispondik.
 194|Agħżel pjan biex tara kemm tħallas illum.
 195|Żid mal-pjan
 196|Pjan wieħed għal din iċ-chat. L-IA jistgħu jissuġġerixxu bidliet, u xejn ma jidħol fih qabel tapprovah int.
@@ -236,7 +233,7 @@
 236|Inġiebu lura: {count}
 237|Irrevedi dan il-kodiċi
 238|Rawnds żejda bejn l-IA
-239|0 · Tirrispondi l-IA ewlenija
+239|0 · Kull AI jirrispondi darba
 240|Reklami
 241|Uża ċ-ċwievet tal-IA tiegħek
 242|IA limitati b’xejn
@@ -269,13 +266,11 @@
 269|Dan ma ntbagħatx. CollabRater ma jistax jintuża biex thedded, tippjana jew tagħmel ħsara lil xi ħadd. Jekk qed tikteb storja, tista’ titlob ix-xena mingħajr istruzzjonijiet veri.
 270|Dan ma ntbagħatx, għax jikser ir-regola tagħna kontra l-mibegħda. Ħalli barra dik il-parti. Jekk jibqa’ jiġri, il-kont tiegħek jista’ jiġi sospiż. Tista’ tiktbilna jekk taħseb li dan żball.
 271|Il-ħlas għadu mhux miftuħ. Ma ttieħdet l-ebda flus.
-272|Issuġġerixxi IA ewlenija għal:
-273|{name} issa hija l-IA ewlenija. Tista’ tibdilha.
 274|{old} laħqet il-limitu, għalhekk kompliet {next}. Din iċ-chat issa tmur għand {next}.
 275|Temporanja
 276|Chat temporanja
 277|Din iċ-chat ma tinżammx. Tisparixxi meta tagħlaq l-app.
-278|Ġiegħel lill-IA ewlenija tilħaq il-limitu
+278|Ħalli l-ewwel AI jilħaq il-limitu tiegħu
 279|Ipprova u żomm
 280|Uża s-sigħat ta’ din il-ġimgħa
 281|Uża l-messaġġi tal-lum
@@ -366,7 +361,7 @@
 366|1. Agħfas il-buttuna ta’ hawn taħt. Tinfetaħ il-paġna taċ-ċwievet ta’ {company}.\n2. Idħol hemm jew oħloq kont.\n3. Żid karta jew flus taħt Billing. Mingħajr dan l-IA ma tirrispondix.\n4. Oħloq ċavetta API ġdida. Jekk titlob isem, ikteb CollabRater.\n5. Ikkopja ċ-ċavetta minnufih, għax tista’ taraha darba biss.\n6. Erġa’ lura hawn, waħħalha u agħfas Ipprova u żomm.
 367|Biex tkompli, qabbad mill-inqas IA waħda.
 368|Ibni t-tim tiegħek
-369|L-IA ewlenija tirrispondi għall-grupp. Jekk trid, agħti xogħol lil kull waħda.
+369|Kull AI jirrispondik. Agħti xogħol lil kull wieħed jekk trid.
 370|Ipprovah
 371|Ibgħat mistoqsija vera u ara l-IA tiegħek jirrispondu.
 372|X’inhuma tliet modi rħas biex inġib l-ewwel klijenti tiegħi?
@@ -459,7 +454,7 @@
 459|{n} sekondi
 460|{n} minuti
 461|Ibdel
-462|L-IA l-ġdida tieħu l-post, ix-xogħol u t-tmexxija. Dak kollu li kitbet il-qadima jibqa’.
+462|L-AI l-ġdid jieħu l-post u x-xogħol. Dak kollu li kiteb il-qadim jibqa’.
 463|L-ebda IA oħra mhi lesta. L-ewwel żid ċavetta għal waħda minnhom.
 464|{ai} ħadet l-aktar parti riċenti ta’ din il-konversazzjoni, mhux kollha.
 465|Privat ma’ {ai}
@@ -641,6 +636,11 @@
 660|CollabRater ma jistax juża l-kamera jew il-mikrofonu. Ippermettihom fis-settings tal-apparat tiegħek. Xorta tista’ tara u tisma’ lill-oħrajn.
 661|Is-sejħiet bil-vidjow f’CollabRater jeħtieġu s-server tagħna, u dan għadu mhux jaħdem. Sa dak iż-żmien uża Google Meet, Microsoft Teams jew Zoom.
 662|Biex l-oħrajn ikunu jistgħu jarawk f’sejħa bil-vidjow. CollabRater ma jżommx stampi minnha.
+663|Ebda sors. Dan ġej mill-memorja tal-AI, għalhekk iċċekkjah.
+664|B’xejn għal kulħadd bħalissa. Ħadd ma jħallas.
+665|CollabRater issa għandu pjan bi ħlas
+666|Il-pjan bi ħlas jiswa {price} fix-xahar. Tħallas biss jekk tagħżlu. Il-pjan b’xejn jibqa’, b’10 sigħat fil-ġimgħa.
+667|Ixgħel il-ħlas biex tara l-messaġġ
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

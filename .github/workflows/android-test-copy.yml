@@ -50,9 +50,8 @@ jobs:
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: ../tools/make_android.sh
-      # TESTER_KEY only checks codes. The half that makes them is on Carl's private page, never here.
       - run: ../tools/get_voice.sh
-      - run: flutter build apk --release --target-platform android-arm,android-arm64 --dart-define=PRACTICE=true --dart-define=TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
+      - run: flutter build apk --release --target-platform android-arm,android-arm64 --dart-define=PRACTICE=true
       - name: Make room for the pretend phones
         working-directory: .
         run: |

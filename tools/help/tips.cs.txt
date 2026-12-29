@@ -1,5 +1,5 @@
 Vyber si pro jeden chat až tři AI, v libovolné kombinaci.
-Hlavní AI odpovídá za skupinu. Kdykoli ji můžeš změnit.
+Žádná AI stůl nevede. Každá odpoví a rozhoduješ ty.
 Dej každé AI pod Kulatým stolem vlastní úkol.
 Do společného plánu se nic nedostane, dokud to neschválíš.
 Zeptej se jen jedné AI: klepni na její rámeček nad rozhovorem.
@@ -74,7 +74,7 @@ Nastav si limit útraty na webu každé firmy s AI.
 Velké soubory stojí s vlastním klíčem víc.
 Další kola umožní AI, aby to nejdřív probraly.
 Víc dalších kol trvá déle a s vlastním klíčem stojí víc.
-Nevíš, kdo má vést? Nech CollabRater navrhnout hlavní AI.
+Pod odpovědí není zdroj? Než se na ni spolehneš, zeptej se AI, odkud to má.
 Hodiny zdarma začínají znovu v pondělí.
 Zprávy zdarma začínají znovu o půlnoci.
 Aktivní čas se zastaví, když se 10 minut nic neděje.

@@ -271,6 +271,7 @@ export function createApp({
 
   // Website and Linux: opens Stripe's own payment page.
   async function checkout(request) {
+    if (!config.selling) throw new Refusal(409, 'not_selling');
     const pay = needStripe();
     const me = await signedIn(request);
     // Nobody pays twice, whichever store they paid through first.
@@ -342,6 +343,7 @@ export function createApp({
 
   // Before the store's own payment window opens: who is buying, and that they don't already pay somewhere.
   async function storeStart(request) {
+    if (!config.selling) throw new Refusal(409, 'not_selling');
     const me = await signedIn(request);
     const { store } = await readBody(request);
     if (!Object.hasOwn(stores, store ?? '')) throw new Refusal(503, 'store_not_connected');
@@ -474,11 +476,14 @@ export function createApp({
        RETURNING *`, accountId, today, week, now, 10 * MINUTE);
   }
 
+  // Whether the free limits don't count for this person: they pay, or nothing is sold yet.
+  const unlimited = async (accountId) => !config.selling || Boolean(await paidRow(accountId));
+
   async function active(request) {
     const me = await signedIn(request);
     const { offset } = await readBody(request);
     await limit(`active:${me.account_id}`, 240, HOUR);
-    if (await paidRow(me.account_id)) return usageOf(me.account_id, offset);
+    if (await unlimited(me.account_id)) return usageOf(me.account_id, offset);
     return viewOf(await beat(me.account_id, offset));
   }
 
@@ -506,7 +511,7 @@ export function createApp({
     const body = await readBody(request, 400_000);
     const text = cleanText(body.text, 90_000);
     await limit(`turn:${me.account_id}`, 40, 10 * MINUTE);
-    const paid = await paidRow(me.account_id);
+    const paid = await unlimited(me.account_id);
     const row = await beat(me.account_id, body.offset);
     const over = paid ? null
       : row.ms >= config.freeSecondsPerWeek * 1000 ? 'hours'
@@ -561,7 +566,7 @@ export function createApp({
     const text = cleanText(body.text, 200_000);
     if (!aisIn(regionOf(place(request).country)).includes(body.ai)) throw new Refusal(503, 'not_open');
     await useTurn(me, body.turn);
-    const most = await paidRow(me.account_id) ? 8000 : 4000;
+    const most = await unlimited(me.account_id) ? 8000 : 4000;
     const maxTokens = Number.isInteger(body.maxTokens) ? Math.min(most, Math.max(16, body.maxTokens)) : 2000;
     const creativity = typeof body.creativity === 'number' ? Math.min(1, Math.max(0, body.creativity)) : undefined;
     let parts;
@@ -783,7 +788,7 @@ export function createApp({
       const me = await signedIn(request);
       const country = place(request).country ?? 'US';
       return {
-        email: me.email, ...planOf(await paidRow(me.account_id)), country, region: regionOf(country),
+        email: me.email, selling: config.selling, ...planOf(await paidRow(me.account_id)), country, region: regionOf(country),
         price: priceFor(config, country), usage: await usageOf(me.account_id, new URL(request.url).searchParams.get('offset')),
       };
     },

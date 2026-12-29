@@ -58,6 +58,7 @@ class Message {
     List<Source>? sources,
     List<Proposal>? proposals,
     List<Attachment>? files,
+    this.bare = false,
     String? id,
   })  : id = id ?? newId(),
         time = time ?? DateTime.now(),
@@ -76,8 +77,12 @@ class Message {
         sources: _list(j['sources'], Source.fromJson),
         proposals: _list(j['proposals'], Proposal.fromJson),
         files: _list(j['files'], Attachment.fromJson),
+        bare: j['bare'] ?? false,
       );
   final String id;
+
+  /// An answer from the AI's memory, with no source. The screen says so.
+  bool bare;
 
   /// 'user', an AI's id, or one of: watchdog, combined, review, notice, dispatcher, filter.
   final String who;
@@ -106,6 +111,7 @@ class Message {
         'time': time.millisecondsSinceEpoch,
         'sources': [for (final s in sources) s.toJson()],
         'proposals': [for (final p in proposals) p.toJson()],
+        if (bare) 'bare': true,
         'files': [for (final f in files) f.toJson()],
       };
 }
@@ -270,8 +276,8 @@ class Chat {
       );
   final String id;
   String title;
-  /// The lead AI first, then the others in their own order.
-  List<Seat> get leadFirst => [for (final s in seats) if (s.ai == lead) s, for (final s in seats) if (s.ai != lead) s];
+  /// In the order they sit: the one across from the user first. No one leads.
+  List<Seat> get inOrder => [for (final s in seats) if (s.ai == lead) s, for (final s in seats) if (s.ai != lead) s];
   List<Seat> seats;
   String lead;
   List<Message> messages;

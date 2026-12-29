@@ -14,7 +14,7 @@ Les réponses des IA sont réelles. Si tu utilises une clé payante, l’entrepr
 CollabRater ne prend aucun paiement pendant le test, même si tu choisis la formule payante. Aucun e-mail n’est envoyé, et les signalements de comptes ne vont nulle part.
 N’écris rien de privé. Avec une clé gratuite, l’entreprise peut utiliser ce que tu écris.
 ## Ce qu’il faut essayer
-1. Pose une question aux IA, puis choisis une autre IA principale.
+1. Pose une question aux IA. Chacune devrait répondre.
 2. Ajoute un fichier texte ou Word et pose une question dessus.
 3. Écris quelque chose dans « Éditeur de texte », puis enregistre-le en Word et en PDF.
 4. Donne une tâche à une petite équipe de bots avec « Travail d’équipe ».
@@ -50,7 +50,7 @@ Installes-y CollabRater, choisis J’ai déjà un compte et entre la même adres
 1. Touche Choisis tes IA, puis une IA, et ajoute sa clé. Elle prend alors place à ta table.
 2. Écris ce que tu veux dans la zone de message.
 3. Touche Envoyer.
-L’IA principale répond pour le groupe. Une autre IA intervient quand elle a quelque chose à ajouter ou n’est pas d’accord.
+Aucune IA ne dirige la table. Chacune répond, et tu décides.
 
 # La Table ronde
 ## Comprendre la Table ronde
@@ -76,9 +76,9 @@ Consignes : dis à l’IA quel est son rôle dans cette discussion.
 Ajouter : crée un bot qui travaille derrière cette IA.
 Supprimer : retire un bot. Le travail qu’il a terminé reste.
 Privé : parle seul avec cette IA.
-En dessous se trouvent les bots de l’IA, puis Choisir comme principale, Remplacer et Couleur.
+En dessous se trouvent les bots de l’IA, puis Remplacer et Couleur.
 ## Que se passe-t-il quand tu remplaces une IA ?
-Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre. La nouvelle prend la place, la tâche et la direction. Tu n’as pas à recommencer. La conversation montre qui est parti et qui est arrivé, et tout ce que l’ancienne IA a écrit reste à sa place, dans sa couleur.
+Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre. La nouvelle IA prend la place et la tâche. Tu n’as pas à recommencer. La conversation montre qui est parti et qui est arrivé, et tout ce que l’ancienne IA a écrit reste à sa place, dans sa couleur.
 La nouvelle IA reçoit la conversation de groupe précédente, autant qu’elle peut en prendre. Si elle est trop longue, une ligne t’indique qu’elle n’a reçu que la partie la plus récente. La conversation entière reste toujours sur ton appareil. La nouvelle IA connaît le nom des fichiers ajoutés avant, mais pas leur contenu. Pour en envoyer un, touche le bouton plus, puis Sources. Avec une IA payante, envoyer la conversation précédente peut augmenter le coût.
 # Ton équipe d’IA
 ## Les IA ne sont pas toutes pareilles
@@ -106,12 +106,12 @@ CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA
 ## Ajouter n’importe quelle IA
 Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
 Écris le nom de l’IA et son adresse, puis continue. Colle ensuite ta clé et touche Tester et enregistrer.
-## Choisir l’IA principale
-L’IA principale répond pour le groupe : tu reçois une réponse claire au lieu de trois. Pour la changer, touche Choisir comme principale à côté d’une IA. Tu hésites ? Sous Proposer une IA principale pour, choisis le type de travail, et CollabRater en choisit une qui y est douée.
+## Toutes les IA sont égales
+Aucune IA ne dirige la table. Chacune te répond et dit où elle n’est pas d’accord avec les autres. Tu compares, tu redemandes et tu décides. Sous chaque réponse se trouvent ses sources, ou une note disant qu’il n’y en a pas. Touche Réunir en une seule réponse pour faire un seul texte de toutes les réponses.
 ## Donner un rôle à chaque IA
 Ouvre le menu, touche le nom de l’IA sous la Table ronde, puis Consignes. Écris-y une courte tâche, comme « vérifie les chiffres » ou « écris pour des débutants ». C’est facultatif, et tu peux la changer à tout moment.
 ## Laisser les IA en discuter
-Les tours supplémentaires entre les IA décident combien de temps elles discutent avant que tu reçoives la réponse. Avec 0, l’IA principale répond tout de suite. Avec 1, 2 ou 3, elles échangent d’abord. Plus de tours prennent plus de temps, utilisent plus de messages et coûtent plus avec ta propre clé.
+Les tours supplémentaires entre les IA décident combien de temps elles discutent avant que tu reçoives la réponse. Avec 0, chaque IA répond une fois. Avec 1, 2 ou 3, elles échangent d’abord. Plus de tours prennent plus de temps, utilisent plus de messages et coûtent plus avec ta propre clé.
 
 # Tes propres clés
 ## Ce qu’est une clé
@@ -181,8 +181,7 @@ Quand plusieurs IA ont répondu, touche le bouton des réglages de discussion à
 Touche le bouton des réglages de discussion à côté de Plan commun, puis Vérifier les affirmations. Les faits douteux sont recherchés dans les réponses. Le Vigile le fait tout seul tant qu’il est activé. Ses signalements sont des avertissements, pas des preuves, et chaque contrôle utilise des messages en plus. Vérifie toi-même tout ce qui est important.
 ## Ce qu’est le Vigile
 Le Vigile cherche les affirmations douteuses dans les dernières réponses des IA. Il en signale trois au plus : celles qui ne s’appuient sur rien, celles qui semblent incertaines et les points sur lesquels les IA ne sont pas d’accord.
-Ce n’est pas une IA de plus et il ne prend pas de place. C’est une deuxième tâche pour l’une des IA de ta table. L’application la confie à la première IA qui n’est pas l’IA principale, pour qu’une autre fasse le contrôle.
-Exemple : ChatGPT est l’IA principale, Claude vient ensuite et Gemini en troisième. Claude te répond comme d’habitude, puis fait aussi le travail du Vigile.
+Ce n’est pas une IA de plus et il ne prend pas de place. L’une des IA de ta table le fait comme deuxième tâche.
 S’il n’y a qu’une IA à la table, elle contrôle ses propres réponses. Le contrôle est meilleur avec au moins deux.
 ## Comment utiliser le Vigile
 1. Touche le bouton des réglages de discussion à côté de Plan commun. L’interrupteur du Vigile s’y trouve, ainsi que dans Réglages. Il est activé dès le départ.
@@ -264,7 +263,7 @@ Garde l’application ouverte. Un téléphone peut mettre en pause une applicati
 ## Arrêter une équipe
 Touche le bouton carré à côté de la zone de message. Il arrête les IA et tous les bots. Le travail terminé reste. Touche Continuer pour reprendre, ou Annuler pour y mettre fin.
 ## Ce que fait le filtre
-Deux IA peuvent être d’accord sur quelque chose de faux. Le filtre est la dernière IA de ta table qui n’est pas la principale. Il ne départage pas les avis. Il cherche les affirmations fausses, inventées ou sans fondement, et l’IA principale les corrige avant que le travail aille plus loin.
+Deux IA peuvent être d’accord sur quelque chose de faux. Le filtre est la dernière IA de ta table. Il cherche les affirmations fausses, inventées ou sans rien derrière. Elles sont corrigées avant que le travail continue.
 Il faut au moins deux IA à la table. Il peut quand même manquer quelque chose, alors vérifie ce qui compte.
 ## Qui paie pour les bots
 Toi, avec tes propres clés. Tu paies l’entreprise d’IA directement, et CollabRater n’ajoute rien à cette facture, ne la suit pas et ne la voit pas. Un bot ne fonctionne jamais sans une clé à toi.

@@ -14,7 +14,7 @@ TI-de vastused on päris. Kui kasutad tasulist võtit, võib see TI-ettevõte si
 CollabRater ei võta testis vastu ühtegi makset, isegi kui valid tasulise paketi. E-kirju ei saadeta ja teated kontode kohta ei jõua kuhugi.
 Ära kirjuta midagi privaatset. Tasuta võtme puhul võib ettevõte sinu kirjutatut kasutada.
 ## Mida proovida
-1. Küsi TI-delt midagi ja pane siis mõni teine TI juhtima.
+1. Küsi tehisintellektidelt midagi. Igaüks peaks vastama.
 2. Lisa teksti- või Wordi fail ja küsi selle kohta.
 3. Kirjuta midagi, kasutades „Tekstiredaktor“, ning salvesta see Wordi ja PDF-ina.
 4. Anna väikesele robotite meeskonnale töö nupuga „Meeskonnaülesanne“.
@@ -50,7 +50,7 @@ Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadre
 1. Puuduta Vali oma TI-d, siis üht TI-d, ja lae selle võti. Seejärel istub see sinu laua taga.
 2. Kirjuta sõnumiväljale, mida soovid.
 3. Puuduta Saada.
-Juhtiv TI vastab rühma eest. Toetav TI võtab sõna, kui tal on midagi lisada või kui ta ei nõustu.
+Ükski tehisintellekt ei juhi lauda. Igaüks vastab ja sina otsustad.
 
 # Ümarlaud
 ## Mis on Ümarlaud
@@ -76,9 +76,9 @@ Juhised: ütle TI-le, mis on tema ülesanne selles vestluses.
 Lisa: loo bot, mis töötab selle TI taga.
 Kustuta: eemalda bot. Tema valmis töö jääb alles.
 Privaatne: räägi ainult selle TI-ga.
-Nende all on TI botid ning Tee juhtivaks, Asenda ja Värv.
+Nende all on tehisintellekti botid ning Asenda ja Värv.
 ## Mis juhtub, kui asendad TI?
-Ava menüü, puuduta TI nime, puuduta Asenda ja vali teine TI. Uus võtab üle koha, ülesande ja juhtimise. Sa ei pea otsast alustama. Vestlus näitab, kes lahkus ja kes tuli, ning kõik, mida vana TI kirjutas, jääb oma kohale ja oma värvi.
+Ava menüü, puuduta TI nime, puuduta Asenda ja vali teine TI. Uus tehisintellekt võtab üle koha ja ülesande. Sa ei pea otsast alustama. Vestlus näitab, kes lahkus ja kes tuli, ning kõik, mida vana TI kirjutas, jääb oma kohale ja oma värvi.
 Uus TI saab senise rühmavestluse nii suures ulatuses, kui ta suudab vastu võtta. Kui vestlus on liiga pikk, ütleb üks rida sulle, et ta sai ainult viimase osa. Kogu vestlus jääb alati sinu seadmesse. Uus TI saab teada varem lisatud failide nimed, kuid mitte nende sisu. Faili saatmiseks puuduta plussnuppu ja seejärel Allikad. Tasulise TI puhul võib senise vestluse saatmine sinu kulu suurendada.
 
 # Sinu TI-meeskond
@@ -107,12 +107,12 @@ CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on
 ## Lisa ükskõik milline TI
 Kas mõni TI puudub? Kui selle ettevõttel on rakenduste jaoks aadress, mis töötab nagu OpenAI oma, saad selle siia lisada. Aadressi ja võtme leiad ettevõtte veebisaidilt.
 Kirjuta TI nimi ja aadress ning mine edasi. Seejärel kleebi oma võti ja puuduta Proovi ja salvesta.
-## Vali juhtiv TI
-Juhtiv TI vastab rühma eest, nii et saad kolme vastuse asemel ühe selge. Puuduta ükskõik millise TI kõrval Tee juhtivaks, et teda vahetada. Ei tea, millist valida? Vali kohas Soovita juhtivat TI-d selleks ülesande liik ja CollabRater valib sellise, kes on selles hea.
+## Kõik tehisintellektid on võrdsed
+Ükski tehisintellekt ei juhi lauda. Igaüks vastab sulle ja ütleb, milles ta teistega ei nõustu. Sina võrdled, küsid juurde ja otsustad. Iga vastuse all on selle allikad või märge, et neid ei ole. Puuduta Ühenda üheks vastuseks, et teha kõigist vastustest üks tekst.
 ## Anna igale TI-le ülesanne
 Ava menüü, puuduta Ümarlaua all TI nime ja seejärel Juhised. Kirjuta sinna lühike ülesanne, näiteks „kontrolli arve” või „kirjuta algajatele”. See ei ole kohustuslik ja saad seda igal ajal muuta.
 ## Lase TI-del asja arutada
-Lisaringid TI-de vahel määravad, kui kaua TI-d arutavad, enne kui saad vastuse. Kui valid 0, vastab juhtiv TI kohe. Kui valid 1, 2 või 3, vahetavad nad enne mõtteid. Rohkem ringe võtab kauem aega, kasutab rohkem sõnumeid ja maksab oma võtmega rohkem.
+Lisaringid TI-de vahel määravad, kui kaua TI-d arutavad, enne kui saad vastuse. 0 korral vastab iga tehisintellekt korra. Kui valid 1, 2 või 3, vahetavad nad enne mõtteid. Rohkem ringe võtab kauem aega, kasutab rohkem sõnumeid ja maksab oma võtmega rohkem.
 
 # Sinu enda võtmed
 ## Mis on võti
@@ -182,8 +182,7 @@ Kui vastanud on rohkem kui üks TI, puuduta liuguritega nuppu, mille kõrval on 
 Puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kontrolli väiteid. Vastustest otsitakse kahtlasi andmeid. Valvur teeb seda ise, kuni ta on sisse lülitatud. Tema märgistused on hoiatused, mitte tõendid, ja iga kontroll kasutab lisasõnumeid. Kontrolli kõik oluline ise üle.
 ## Mis on Valvur
 Valvur otsib TI-de viimastest vastustest kahtlasi väiteid. Ta toob välja kuni kolm: väited ilma toeta, ebakindlalt kõlavad väited ja kohad, kus TI-d ei ole ühel meelel.
-See ei ole lisa-TI ega võta kohta. See on teine ülesanne ühele sinu laua TI-dest. Rakendus annab selle esimesele TI-le, mis ei ole Juhtiv TI, nii et kontrollib keegi teine, mitte juht.
-Näide: ChatGPT on Juhtiv TI, Claude on järgmine ja Gemini kolmas. Claude vastab sulle nagu tavaliselt ja teeb seejärel ära ka Valvuri töö.
+See ei ole lisatehisintellekt ega võta kohta. Üks sinu laua tehisintellektidest teeb seda teise ülesandena.
 Kui lauas on ainult üks TI, kontrollib see omaenda vastuseid. Vähemalt kahega on kontroll parem.
 ## Kuidas Valvurit kasutada
 1. Puuduta Ühise plaani kõrval liuguritega nuppu. Seal on Valvuri lüliti ja see on ka Seadetes. Valvur on algusest peale sisse lülitatud.
@@ -265,7 +264,7 @@ Hoia rakendus avatuna. Telefon võib taustal oleva rakenduse peatada. Kui see ju
 ## Peata meeskond
 Puuduta sõnumivälja kõrval ruudukujulist nuppu. See peatab TI-d ja kõik botid. Valmis töö jääb alles. Jätkamiseks puuduta Jätka tööd, lõpetamiseks Loobu.
 ## Mida teeb filter
-Kaks TI-d võivad olla ühel meelel milleski, mis ei ole tõsi. Filter on sinu laua viimane TI, mis ei ole juhtiv. Ta ei lahenda viike. Ta otsib väiteid, mis on valed, välja mõeldud või põhjendamata, ja juhtiv TI parandab need enne, kui töö edasi läheb.
+Kaks tehisintellekti võivad nõustuda milleski, mis on vale. Filter on viimane tehisintellekt sinu lauas. See otsib väiteid, mis on valed, välja mõeldud või millel pole midagi taga. Need parandatakse enne, kui töö edasi läheb.
 Laua taga peab olema vähemalt kaks TI-d. Midagi võib siiski märkamata jääda, nii et kontrolli olulist ise.
 ## Kes maksab bottide eest
 Sina, oma võtmetega. Maksad otse TI-ettevõttele ning CollabRater ei lisa sellele arvele kunagi midagi, ei jälgi seda ega näe seda. Bot ei tööta kunagi ilma sinu võtmeta.

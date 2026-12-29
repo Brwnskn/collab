@@ -84,7 +84,6 @@
 84|Tjek påstandene
 85|Tjekker…
 86|Vælg dine AI’er
-87|Vælg en opgave
 88|Luk
 89|Kodegennemgang
 90|Saml til ét svar
@@ -152,7 +151,6 @@
 152|Nøgler
 153|Skjul bandeord
 154|Stor
-155|Ledende AI
 156|{messages} af 20 beskeder tilbage i dag / {hours} t {minutes} min tilbage i denne uge
 157|Lyst
 158|Lyt
@@ -164,7 +162,6 @@
 164|Lav
 165|Peg på tekst, der kan virke maskinskrevet
 166|Det er et forslag, og den slags tjek tager ofte fejl.
-167|Gør til ledende
 168|Længste svar, i tokens
 169|Mellem
 170|Du har brugt dagens 20 beskeder med de begrænsede gratis AI’er. Det er CollabRaters egen grænse, og den nulstilles ved midnat. Du kan fortsætte med din egen nøgle.
@@ -189,8 +186,8 @@
 189|Betalt abonnement: ingen tidsgrænse
 190|Brug mindst 8 tegn.
 191|Indsæt din nøgle
-192|CollabRater giver dine AI’er ét fælles rum at arbejde i. De ser hinandens svar, en ledende AI taler for gruppen, og de ændringer, du godkender, kommer i én fælles plan.
-193|Vælg op til tre, i enhver blanding. Enhver af dem kan være den ledende AI, som svarer for gruppen.
+192|CollabRater giver dine AI’er ét fælles sted at arbejde sammen. De ser hinandens svar, hver taler for sig selv, og de ændringer, du godkender, kommer i én fælles plan.
+193|Vælg dine AI’er, som du vil. Alle er lige, og hver svarer dig.
 194|Vælg et abonnement for at se, hvad du ville betale i dag.
 195|Føj til planen
 196|Én plan for denne chat. AI’erne kan foreslå ændringer, og intet kommer med, før du godkender det.
@@ -236,7 +233,7 @@
 236|Hentet tilbage: {count}
 237|Gennemgå koden
 238|Ekstra runder mellem AI’erne
-239|0 · Den ledende AI svarer
+239|0 · Hver AI svarer én gang
 240|Annoncer
 241|Brug dine egne AI-nøgler
 242|Begrænsede gratis AI’er
@@ -269,13 +266,11 @@
 269|Det blev ikke sendt. CollabRater må ikke bruges til at true nogen eller til at planlægge eller forvolde skade. Hvis du skriver en historie, kan du bede om scenen uden rigtige instruktioner.
 270|Det blev ikke sendt, fordi det bryder vores regel mod had. Udelad den del. Hvis det bliver ved, kan kontoen blive suspenderet. Skriv til os, hvis du mener, det er en fejl.
 271|Betaling er ikke åben endnu. Der er ikke opkrævet noget.
-272|Foreslå en ledende AI til:
-273|{name} er nu den ledende AI. Du kan ændre det.
 274|{old} nåede sin grænse, så {next} tog over. Chatten går nu til {next}.
 275|Midlertidig
 276|Midlertidig chat
 277|Chatten gemmes ikke. Den er væk, når du lukker appen.
-278|Lad den ledende AI ramme sin grænse
+278|Lad den første AI ramme sin grænse
 279|Test og gem
 280|Brug ugens timer op
 281|Brug dagens beskeder op
@@ -366,7 +361,7 @@
 366|1. Tryk på knappen nedenfor. Nøglesiden hos {company} åbner.\n2. Log ind dér, eller opret en konto.\n3. Tilføj et kort eller penge under Billing. Ellers svarer AI’en ikke.\n4. Lav en ny API-nøgle. Hvis der skal være et navn, så skriv CollabRater.\n5. Kopier nøglen med det samme, for måske ser du den kun én gang.\n6. Kom tilbage hertil, sæt den ind, og tryk på Test og gem.
 367|Forbind mindst én AI for at fortsætte.
 368|Sæt dit hold
-369|Den ledende AI svarer for gruppen. Giv hver af dem en opgave, hvis du vil.
+369|Hver AI svarer dig. Giv hver en opgave, hvis du vil.
 370|Prøv det
 371|Send et rigtigt spørgsmål, og se dine AI’er svare.
 372|Hvad er tre billige måder at få mine første kunder på?
@@ -459,7 +454,7 @@
 459|{n} sekunder
 460|{n} minutter
 461|Udskift
-462|Den nye AI overtager pladsen, opgaven og ledelsen. Alt, hvad den gamle skrev, bliver.
+462|Den nye AI overtager pladsen og opgaven. Alt, hvad den gamle skrev, bliver.
 463|Ingen anden AI er klar. Tilføj først en nøgle til en af dem.
 464|{ai} fik den nyeste del af samtalen, ikke det hele.
 465|Privat med {ai}
@@ -641,6 +636,11 @@
 660|CollabRater kan ikke bruge kameraet eller mikrofonen. Tillad dem i enhedens indstillinger. Du kan stadig se og høre de andre.
 661|Videoopkald i CollabRater kræver vores server, og den kører ikke endnu. Brug Google Meet, Microsoft Teams eller Zoom indtil da.
 662|Så de andre i et videoopkald kan se dig. CollabRater gemmer ingen billeder af det.
+663|Ingen kilde. Det her er fra AI’ens hukommelse, så tjek det.
+664|Gratis for alle lige nu. Ingen betaler.
+665|CollabRater har nu en betalt plan
+666|Den betalte plan koster {price} om måneden. Du betaler kun, hvis du vælger den. Den gratis plan bliver, med 10 timer om ugen.
+667|Slå betaling til for at se beskeden
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

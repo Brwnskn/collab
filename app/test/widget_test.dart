@@ -158,7 +158,7 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
     world.w
       ..seatKeyed()
       ..finishSetup();
-    world.w.setLead(world.w.current!, 'chatgpt');
+    world.w.current!.lead = 'chatgpt';
   }
   if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
@@ -349,7 +349,7 @@ void main() {
       expect({...tipWords['en']!}.length, 100);
       expect(helpWords['en']!.last.title, 'Questions and answers');
       expect(searchHelp(helpWords['en']!, 'backup').map((t) => t.title), contains('Make a backup'));
-      expect(searchHelp(helpWords['en']!, ' LEAD ai ').first.title, 'Choose the lead AI');
+      expect(searchHelp(helpWords['en']!, ' ais are EQUAL ').first.title, 'All AIs are equal');
       expect(searchHelp(helpWords['en']!, 'zebra'), isEmpty);
     });
 
@@ -412,8 +412,11 @@ void main() {
       final c = world.w.current!;
       expect(c.seats.length, 3);
       await say(tester, world, 'Plan a bike shop sale');
-      expect(c.messages.map((m) => m.who), ['user', 'gpt-oss', 'gemini-flash', 'watchdog'],
-          reason: 'the lead AI answers, one supporting AI disagrees, and the one that agrees stays quiet');
+      expect(c.messages.map((m) => m.who), ['user', for (final s in c.inOrder) s.ai, 'watchdog'],
+          reason: 'all are equal, so each one answers, and nobody sums it up');
+      expect(find.textContaining('Lead'), findsNothing);
+      expect(c.messages.where((m) => m.bare).length, 3);
+      expect(find.text('No source. This comes from the AI’s memory, so check it.'), findsWidgets);
       expect(c.plan, isEmpty);
       expect(find.textContaining('[['), findsNothing);
       await tap(tester, find.text('Approve').first);
@@ -515,16 +518,16 @@ void main() {
       await close(tester, world);
     });
 
-    test('one AI alone, a new lead, extra rounds, and at most three', () async {
+    test('one AI alone, extra rounds where nobody has the last word, and at most three', () async {
       final w = await workspace();
       w.settings.watchdog = false;
       final c = w.current!;
       await w.send('hello', to: 'mistral-small');
       expect(c.messages.map((m) => m.who), ['user', 'mistral-small']);
-      w.setLead(c, 'gemini-flash');
+      c.lead = 'gemini-flash';
       w.settings.rounds = 1;
       await w.send('again');
-      expect(c.messages.skip(2).map((m) => m.who), ['user', 'gemini-flash', 'gpt-oss', 'mistral-small', 'gemini-flash']);
+      expect(c.messages.skip(2).map((m) => m.who), ['user', for (var i = 0; i < 2; i++) ...['gemini-flash', 'gpt-oss', 'mistral-small']]);
       w.toggleAi(c, 'gemini-flash');
       expect(c.lead, 'gpt-oss');
       w.toggleAi(c, 'claude');
@@ -551,6 +554,25 @@ void main() {
       await sending.timeout(const Duration(seconds: 2));
       expect(slow.busy, isFalse);
       expect(slow.current!.messages.length, lessThan(3));
+    });
+
+    testWidgets('free for everyone until payment starts, and then a message comes once', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w..selling = false;
+      w.changed();
+      await tester.pumpAndSettle();
+      expect(w.paid, isTrue, reason: 'everything is open');
+      expect(find.text('Free for everyone right now. Nobody pays.'), findsWidgets);
+      w.startSelling();
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('sellNews')), findsOneWidget);
+      expect(find.textContaining('2.50'), findsWidgets);
+      await tap(tester, find.byKey(const Key('sellNewsOk')));
+      expect(w.paid, isFalse);
+      w.changed();
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('sellNews')), findsNothing);
+      await close(tester, world);
     });
 
     test('no AI takes over by itself, also on the paid plan', () async {

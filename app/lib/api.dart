@@ -32,9 +32,12 @@ class SignInResult {
 }
 
 class Account {
-  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 250, this.usage});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 250, this.usage, this.selling = true});
   final String email;
   final bool paid;
+
+  /// False as long as Carl gives everything away for testing.
+  final bool selling;
   final String country;
   final String region;
 
@@ -158,6 +161,7 @@ class HttpApi extends Api {
     return Account(
       data['email'] as String,
       paid: data['plan'] == 'paid',
+      selling: data['selling'] as bool? ?? true,
       country: data['country'] as String? ?? 'US',
       region: data['region'] as String? ?? 'us',
       cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 250,

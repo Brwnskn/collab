@@ -14,7 +14,7 @@ It-tweġibiet tal-IA huma veri. Jekk tuża ċavetta bi ħlas, dik il-kumpanija t
 CollabRater ma jieħu l-ebda ħlas fil-prova, anke jekk tagħżel il-pjan bi ħlas. Ma jintbagħtux emails, u r-rapporti dwar kontijiet ma jmorru mkien.
 Tiktibx affarijiet privati. B’ċavetta b’xejn, il-kumpanija tista’ tuża dak li tikteb.
 ## X’għandek tipprova
-1. Staqsi xi ħaġa lill-IA, imbagħad agħżel IA oħra bħala dik ewlenija.
+1. Staqsi xi ħaġa lill-AIs. Kull wieħed għandu jirrispondi.
 2. Żid fajl tat-test jew Word u staqsi dwaru.
 3. Iftaħ “Editur tat-test”, ikteb xi ħaġa u żommha bħala Word u bħala PDF.
 4. Agħti xogħol lil tim żgħir ta’ bots b’“Xogħol għat-tim”.
@@ -50,7 +50,7 @@ Installa CollabRater hemm, agħżel Diġà għandi kont, u daħħal l-istess ema
 1. Agħfas Agħżel l-IA tiegħek, imbagħad IA, u daħħal iċ-ċavetta tagħha. Wara tkun bilqiegħda mal-mejda tiegħek.
 2. Ikteb x’tixtieq fil-kaxxa tal-messaġġ.
 3. Agħfas Ibgħat.
-L-IA ewlenija tirrispondi għall-grupp. IA ta’ sostenn titkellem meta jkollha xi żżid jew meta ma taqbilx.
+L-ebda AI ma jmexxi l-mejda. Kull wieħed jirrispondi, u tiddeċiedi int.
 
 # Il-Mejda tonda
 ## X’inhi l-Mejda tonda
@@ -76,9 +76,9 @@ Istruzzjonijiet: għid lill-IA x’inhu xogħolha f’din iċ-chat.
 Żid: oħloq bot li jaħdem wara din l-IA.
 Ħassar: neħħi bot. Ix-xogħol li lesta jibqa’.
 Privat: tkellem ma’ din l-IA waħedha.
-Taħthom hemm il-bots tal-IA, u Agħmilha ewlenija, Ibdel u Kulur.
+Taħthom hemm il-bots tal-AI, u Ibdel u Kulur.
 ## X’jiġri meta tibdel IA?
-Iftaħ il-menu, agħfas fuq isem l-IA, agħfas Ibdel u agħżel IA oħra. Il-ġdida tieħu l-post, ix-xogħol u t-tmexxija. M’għandekx għalfejn terġa’ tibda mill-bidu. Il-konversazzjoni turi min telaq u min ingħaqad, u dak kollu li kitbet l-IA l-qadima jibqa’ fejn kien, bil-kulur tiegħu.
+Iftaħ il-menu, agħfas fuq isem l-IA, agħfas Ibdel u agħżel IA oħra. L-AI l-ġdid jieħu l-post u x-xogħol. M’għandekx għalfejn terġa’ tibda mill-bidu. Il-konversazzjoni turi min telaq u min ingħaqad, u dak kollu li kitbet l-IA l-qadima jibqa’ fejn kien, bil-kulur tiegħu.
 L-IA l-ġdida tirċievi l-konversazzjoni tal-grupp ta’ qabel, kemm tista’ tieħu minnha. Jekk il-konversazzjoni tkun twila wisq, linja tgħidlek li rċeviet biss l-aħħar parti. Il-konversazzjoni kollha dejjem tibqa’ fuq l-apparat tiegħek. L-IA l-ġdida tkun taf l-ismijiet tal-fajls li żidt qabel, iżda mhux x’fihom. Biex tibgħat wieħed, agħfas il-buttuna plus, imbagħad Sorsi. B’IA mħallsa, li tibgħat il-konversazzjoni ta’ qabel jista’ jżid l-ispiża tiegħek.
 
 # It-tim tal-IA tiegħek
@@ -107,12 +107,12 @@ CollabRater mhix kumpanija tal-IA u ma tħallasx għas-servizzi tal-IA. Kull ħl
 ## Żid kwalunkwe IA
 Hemm xi IA nieqsa? Jekk il-kumpanija tagħha għandha indirizz għall-apps li jaħdem bħal dak ta’ OpenAI, tista’ żżidha hawn. Is-sit tal-kumpanija juri l-indirizz u jagħtik iċ-ċavetta.
 Ikteb l-isem tal-IA u l-indirizz tagħha u kompli. Imbagħad waħħal iċ-ċavetta tiegħek u agħfas Ipprova u żomm.
-## Agħżel l-IA ewlenija
-L-IA ewlenija tirrispondi għall-grupp, u b’hekk tieħu risposta ċara waħda minflok tlieta. Agħfas Agħmilha ewlenija ħdejn kwalunkwe IA biex tibdilha. Ma tafx liema? Taħt Issuġġerixxi IA ewlenija għal, agħżel it-tip ta’ xogħol, u CollabRater jagħżel waħda li hi tajba fih.
+## L-AIs kollha huma ndaqs
+L-ebda AI ma jmexxi l-mejda. Kull wieħed jirrispondik u jgħid fejn ma jaqbilx mal-oħrajn. Int tqabbel, terġa’ tistaqsi u tiddeċiedi. Taħt kull risposta hemm is-sorsi tagħha, jew nota li m’għandhiex. Agħfas Għaqqad f’risposta waħda biex tagħmel test wieħed mir-risposti kollha.
 ## Agħti xogħol lil kull IA
 Iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, imbagħad Istruzzjonijiet. Ikteb xogħol qasir hemm, bħal “iċċekkja n-numri” jew “ikteb għal min għadu jibda”. Mhuwiex obbligatorju, u tista’ tibdlu meta trid.
 ## Ħalli lill-IA jiddiskutu
-Ir-rawnds żejda bejn l-IA jiddeċiedu kemm idumu jiddiskutu l-IA qabel ma tieħu r-risposta. B’0, l-IA ewlenija tirrispondi mill-ewwel. B’1, 2 jew 3, l-ewwel jaqsmu l-ħsibijiet bejniethom. Aktar rawnds idumu aktar, jużaw aktar messaġġi, u jiswew aktar biċ-ċavetta tiegħek.
+Ir-rawnds żejda bejn l-IA jiddeċiedu kemm idumu jiddiskutu l-IA qabel ma tieħu r-risposta. B’0, kull AI jirrispondi darba. B’1, 2 jew 3, l-ewwel jaqsmu l-ħsibijiet bejniethom. Aktar rawnds idumu aktar, jużaw aktar messaġġi, u jiswew aktar biċ-ċavetta tiegħek.
 
 # Iċ-ċwievet tiegħek stess
 ## X’inhi ċavetta
@@ -181,8 +181,7 @@ Meta tkun wieġbet aktar minn IA waħda, agħfas il-buttuna tal-kontrolli ħdejn
 Agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni, imbagħad Iċċekkja l-istqarrijiet. Ir-risposti jiġu mfittxija għal fatti dubjużi. L-Għassies jagħmel dan waħdu sakemm ikun mixgħul. Il-marki tiegħu huma twissijiet, mhux provi, u kull verifika tuża messaġġi żejda. Iċċekkja int stess dak kollu li hu importanti.
 ## X’inhu l-Għassies
 L-Għassies ifittex stqarrijiet dubjużi fl-aħħar risposti tal-IA. Juri sa tlieta: stqarrijiet bla bażi, stqarrijiet li jinstemgħu inċerti, u punti li l-IA ma jaqblux dwarhom.
-Mhuwiex IA żejda u ma jiħux post. Huwa xogħol ieħor għal waħda mill-IA fuq il-mejda tiegħek. L-app tagħtih lill-ewwel IA li mhix l-IA ewlenija, biex tiċċekkja oħra u mhux dik ewlenija.
-Eżempju: ChatGPT hija l-IA ewlenija, Claude hija li jmiss u Gemini t-tielet. Claude tirrispondik bħas-soltu, u mbagħad tagħmel ukoll xogħol l-Għassies.
+Mhuwiex AI żejjed u ma jiħux post. Wieħed mill-AIs fuq il-mejda tiegħek jagħmlu bħala t-tieni xogħol.
 Jekk ikun hemm IA waħda biss fuq il-mejda, tiċċekkja r-risposti tagħha stess. Il-verifika tkun aħjar b’mill-inqas tnejn.
 ## Kif tuża l-Għassies
 1. Agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni. L-iswiċċ tal-Għassies qiegħed hemm, u anke f’Settings. Ikun mixgħul mill-bidu.
@@ -264,7 +263,7 @@ Min imexxi jiċċekkja x-xogħol ta’ kull bot u jibgħat lura xogħol dgħajje
 ## Waqqaf tim
 Agħfas il-buttuna kwadra ħdejn il-kaxxa tal-messaġġ. Twaqqaf l-IA u l-bots kollha. Ix-xogħol lest jibqa’. Agħfas Kompli x-xogħol biex tkompli, jew Ikkanċella biex tispiċċa.
 ## X’jagħmel il-filtru
-Żewġ IA jistgħu jaqblu fuq xi ħaġa li mhix vera. Il-filtru huwa l-aħħar IA fuq il-mejda tiegħek li mhijiex l-ewlenija. Ma jiddeċidix meta l-voti jkunu indaqs. Ifittex stqarrijiet li huma foloz, ivvintati jew mingħajr prova, u l-IA ewlenija tikkoreġihom qabel ix-xogħol jimxi ’l quddiem.
+Żewġ AIs jistgħu jaqblu fuq xi ħaġa falza. Il-filtru huwa l-aħħar AI fuq il-mejda tiegħek. Ifittex stqarrijiet li huma foloz, ivvintati jew li m’hemm xejn warajhom. Jiġu kkoreġuti qabel ma jkompli x-xogħol.
 Trid mill-inqas żewġ IA fuq il-mejda. Xorta jista’ jaħrablu xi ħaġa, għalhekk iċċekkja dak li hu importanti.
 ## Min iħallas għall-bots
 Int, biċ-ċwievet tiegħek stess. Tħallas lill-kumpanija tal-IA direttament, u CollabRater qatt ma jżid xejn ma’ dak il-kont, ma jsegwih u ma jarah. Bot qatt ma jaħdem mingħajr iċ-ċavetta tiegħek.

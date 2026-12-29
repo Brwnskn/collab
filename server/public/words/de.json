@@ -73,7 +73,7 @@
 "paidShort": "Bezahlter Tarif: kein Zeitlimit",
 "paidWith": "Bezahlt über: {store}",
 "payFailed": "Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.",
-"payFor": "CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, eine leitende KI spricht für die Gruppe, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.",
+"payFor": "CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, jede spricht für sich selbst, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.",
 "payWaiting": "Deine Zahlung wird noch bestätigt. Der bezahlte Tarif öffnet sich, sobald sie da ist.",
 "planPaid": "Tarif: Bezahlt. Kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag, keine Werbung.",
 "plansTitle": "Tarife",

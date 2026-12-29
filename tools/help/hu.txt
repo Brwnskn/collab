@@ -14,7 +14,7 @@ Az MI-k válaszai valódiak. Ha fizetős kulcsot használsz, az adott MI-cég p�
 A CollabRater a tesztben nem fogad el fizetést, akkor sem, ha a fizetős csomagot választod. E-mail nem megy ki, és a fiókokról szóló bejelentések sehová sem érkeznek meg.
 Ne írj be semmi személyeset. Ingyenes kulcs esetén a cég felhasználhatja, amit beírsz.
 ## Mit próbálj ki
-1. Kérdezz valamit az MI-ktől, majd válassz másik vezető MI-t.
+1. Kérdezz valamit az MI-ktől. Mindegyiknek válaszolnia kell.
 2. Adj hozzá egy szöveges vagy Word-fájlt, és kérdezz róla.
 3. Nyisd meg ezt: „Szövegszerkesztő”, írj valamit, és mentsd el Wordként és PDF-ként.
 4. Adj munkát egy kis botcsapatnak itt: „Csapatfeladat”.
@@ -50,7 +50,7 @@ Telepítsd ott a CollabRatert, válaszd a Már van fiókom lehetőséget, és í
 1. Koppints a Válaszd ki az MI-idet gombra, majd egy MI-re, és töltsd be a kulcsát. Ezután ott ül az asztalodnál.
 2. Írd be az üzenetmezőbe, mit szeretnél.
 3. Koppints a Küldés gombra.
-A vezető MI válaszol a csoport nevében. A támogató MI akkor szólal meg, ha van mit hozzátennie, vagy nem ért egyet.
+Egyik MI sem vezeti az asztalt. Mindegyik válaszol, és te döntesz.
 
 # A Kerekasztal
 ## Mi a Kerekasztal
@@ -76,9 +76,9 @@ Utasítások: mondd el az MI-nek, mi a feladata ebben a csevegésben.
 Hozzáadás: készíts botot, amely e mögött az MI mögött dolgozik.
 Törlés: távolíts el egy botot. A befejezett munkája megmarad.
 Privát: beszélgess csak ezzel az MI-vel.
-Alattuk vannak az MI botjai, valamint a Legyen ez a vezető, a Csere és a Szín.
+Alattuk vannak az MI botjai, valamint a(z) Csere és a(z) Szín.
 ## Mi történik, ha lecserélsz egy MI-t?
-Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válassz másik MI-t. Az új átveszi a helyet, a feladatot és a vezetést. Nem kell elölről kezdened. A beszélgetés mutatja, ki ment el és ki érkezett, és minden, amit a régi MI írt, a helyén marad, a saját színében.
+Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válassz másik MI-t. Az új MI átveszi a helyet és a feladatot. Nem kell elölről kezdened. A beszélgetés mutatja, ki ment el és ki érkezett, és minden, amit a régi MI írt, a helyén marad, a saját színében.
 Az új MI megkapja a korábbi csoportos beszélgetést, amennyit be tud fogadni belőle. Ha a beszélgetés túl hosszú, egy sor jelzi, hogy csak a legutóbbi részt kapta meg. A teljes beszélgetés mindig az eszközödön marad. Az új MI megtudja a korábban hozzáadott fájlok nevét, de azt nem, hogy mi van bennük. Fájl küldéséhez koppints a plusz gombra, majd a Források pontra. Fizetős MI esetén a korábbi beszélgetés elküldése növelheti a költségedet.
 
 # Az MI-csapatod
@@ -107,12 +107,12 @@ A CollabRater nem MI-cég, és nem fizet az MI-szolgáltatásokért. Az esetlege
 ## Bármilyen MI hozzáadása
 Hiányzik egy MI? Ha a cégének van olyan címe alkalmazásokhoz, amely úgy működik, mint az OpenAI-é, itt hozzáadhatod. A címet és a kulcsot a cég webhelyén találod.
 Írd be az MI nevét és címét, és menj tovább. Aztán illeszd be a kulcsodat, és koppints a Kipróbálás és mentés gombra.
-## Válaszd ki a vezető MI-t
-A vezető MI válaszol a csoport nevében, így három helyett egy világos választ kapsz. Bármelyik MI mellett koppints a Legyen ez a vezető gombra, ha váltanál. Nem tudod, melyiket válaszd? A Vezető MI javaslata ehhez résznél válaszd ki a feladat fajtáját, és a CollabRater olyat választ, amelyik jó benne.
+## Minden MI egyenlő
+Egyik MI sem vezeti az asztalt. Mindegyik válaszol neked, és megmondja, miben nem ért egyet a többiekkel. Te összehasonlítasz, visszakérdezel és döntesz. Minden válasz alatt ott vannak a forrásai, vagy egy megjegyzés, hogy nincsenek. Koppints a(z) Egyesítés egy válaszba gombra, hogy az összes válaszból egy szöveg legyen.
 ## Adj minden MI-nek feladatot
 Nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, majd az Utasítások gombra. Írj oda egy rövid feladatot, például „ellenőrizd a számokat” vagy „írj kezdőknek”. Nem kötelező, és bármikor módosíthatod.
 ## Hagyd, hogy az MI-k megbeszéljék
-A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg az MI-k a kérdést, mielőtt választ kapsz. 0 esetén a vezető MI azonnal válaszol. 1, 2 vagy 3 esetén előbb véleményt cserélnek. Több kör tovább tart, több üzenetet használ, és saját kulccsal többe kerül.
+A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg az MI-k a kérdést, mielőtt választ kapsz. 0 esetén mindegyik MI egyszer válaszol. 1, 2 vagy 3 esetén előbb véleményt cserélnek. Több kör tovább tart, több üzenetet használ, és saját kulccsal többe kerül.
 
 # A saját kulcsaid
 ## Mi az a kulcs
@@ -182,8 +182,7 @@ Ha egynél több MI válaszolt, koppints a Közös terv melletti csúszkás gomb
 Koppints a Közös terv melletti csúszkás gombra, majd erre: Állítások ellenőrzése. A rendszer kétes adatokat keres a válaszokban. Az Őrszem ezt magától megteszi, amíg be van kapcsolva. A jelzései figyelmeztetések, nem bizonyítékok, és minden ellenőrzés további üzeneteket használ. Ami fontos, azt ellenőrizd magad is.
 ## Mi az Őrszem
 Az Őrszem kétes állításokat keres az MI-k legutóbbi válaszaiban. Legfeljebb hármat jelez: alátámasztás nélküli állításokat, bizonytalannak hangzó állításokat és olyan pontokat, amelyekben az MI-k nem értenek egyet.
-Nem külön MI, és nem foglal helyet. Második feladat az asztalodnál ülő egyik MI számára. Az alkalmazás az első olyan MI-nek adja, amelyik nem a Vezető MI, így nem a vezető végzi az ellenőrzést.
-Példa: a ChatGPT a Vezető MI, a Claude a következő, a Gemini a harmadik. A Claude a szokásos módon válaszol neked, majd elvégzi az Őrszem feladatát is.
+Nem egy további MI, és nem foglal helyet. Az asztalod egyik MI-je végzi második feladatként.
 Ha csak egy MI ül az asztalnál, a saját válaszait ellenőrzi. Legalább kettővel jobb az ellenőrzés.
 ## Az Őrszem használata
 1. Koppints a Közös terv melletti csúszkás gombra. Ott van az Őrszem kapcsolója, és a Beállításokban is megtalálod. Kezdettől fogva be van kapcsolva.
@@ -265,7 +264,7 @@ Tartsd nyitva az alkalmazást. A telefon szüneteltetheti a háttérben lévő a
 ## Csapat leállítása
 Koppints az üzenetmező melletti négyzet alakú gombra. Leállítja az MI-ket és minden botot. A kész munka megmarad. A Munka folytatása gombbal mehetsz tovább, a Mégse gombbal fejezheted be.
 ## Mit csinál a szűrő
-Két MI egyetérthet valamiben, ami nem igaz. A szűrő az asztalod utolsó olyan MI-je, amelyik nem vezető. Nem dönt döntetlen esetén. Olyan állításokat keres, amelyek hamisak, kitaláltak vagy alátámasztás nélküliek, és a vezető MI kijavítja őket, mielőtt a munka továbbhalad.
+Két MI valami hamisban is egyetérthet. A szűrő az asztalod utolsó MI-je. Olyan állításokat keres, amelyek hamisak, kitaláltak, vagy nincs mögöttük semmi. Ezeket kijavítják, mielőtt a munka folytatódik.
 Legalább két MI kell az asztalhoz. Így is elkerülheti valami a figyelmét, ezért a fontos dolgokat ellenőrizd.
 ## Ki fizet a botokért
 Te, a saját kulcsaiddal. Közvetlenül az MI-cégnek fizetsz, a CollabRater pedig soha nem tesz hozzá semmit ehhez a számlához, nem követi és nem látja. Bot soha nem dolgozik a kulcsod nélkül.

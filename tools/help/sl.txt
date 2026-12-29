@@ -14,7 +14,7 @@ Odgovori UI so resnični. Če uporabiš plačljiv ključ, ti lahko to podjetje z
 CollabRater v preizkusu ne sprejme nobenega plačila, tudi če izbereš plačljivi paket. E-pošta se ne pošilja, prijave računov pa ne gredo nikamor.
 Ne piši ničesar zasebnega. Pri brezplačnem ključu lahko podjetje uporabi to, kar napišeš.
 ## Kaj preizkusiti
-1. Vprašaj UI nekaj, nato za glavni UI izberi drugega.
+1. Vprašaj UI kaj. Vsaka bi morala odgovoriti.
 2. Dodaj besedilno datoteko ali datoteko Word in vprašaj o njej.
 3. Odpri »Urejevalnik besedila«, nekaj napiši in shrani kot Word in kot PDF.
 4. Daj majhni skupini botov delo z gumbom »Skupinska naloga«.
@@ -50,7 +50,7 @@ Tam namesti CollabRater, izberi Račun že imam in vpiši isti e-naslov. Tvoj pa
 1. Tapni Izberi svoje UI, nato eno od UI, in naloži njen ključ. Potem sedi za tvojo mizo.
 2. V polje za sporočilo vpiši, kaj želiš.
 3. Tapni Pošlji.
-Glavna UI odgovarja v imenu skupine. Podporna UI se oglasi, kadar ima kaj dodati ali se ne strinja.
+Nobena UI ne vodi mize. Vsaka odgovori, odločaš pa ti.
 
 # Okrogla miza
 ## Kaj je Okrogla miza
@@ -76,9 +76,9 @@ Navodila: povej UI, kakšno nalogo ima v tem klepetu.
 Dodaj: ustvari bota, ki dela za to UI.
 Izbriši: odstrani bota. Delo, ki ga je končal, ostane.
 Zasebno: pogovarjaj se samo s to UI.
-Pod njimi so boti te UI ter Nastavi za glavno, Zamenjaj in Barva.
+Pod njimi so boti te UI ter Zamenjaj in Barva.
 ## Kaj se zgodi, ko zamenjaš UI?
-Odpri meni, tapni ime UI, tapni Zamenjaj in izberi drugo UI. Nova prevzame mesto, nalogo in vodenje. Ni ti treba začeti znova. Pogovor pokaže, kdo je odšel in kdo prišel, vse, kar je napisala stara UI, pa ostane tam, kjer je bilo, v njeni barvi.
+Odpri meni, tapni ime UI, tapni Zamenjaj in izberi drugo UI. Nova UI prevzame mesto in nalogo. Ni ti treba začeti znova. Pogovor pokaže, kdo je odšel in kdo prišel, vse, kar je napisala stara UI, pa ostane tam, kjer je bilo, v njeni barvi.
 Nova UI dobi prejšnji skupinski pogovor, kolikor ga lahko sprejme. Če je pogovor predolg, ti vrstica pove, da je dobila samo zadnji del. Celoten pogovor vedno ostane v tvoji napravi. Nova UI izve imena datotek, ki so bile dodane prej, ne pa tudi, kaj je v njih. Če želiš katero poslati, tapni gumb plus in nato Viri. Pri plačljivi UI lahko pošiljanje prejšnjega pogovora poveča tvoj strošek.
 
 # Tvoja ekipa UI
@@ -107,12 +107,12 @@ CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so 
 ## Dodaj katero koli UI
 Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
 Vpiši ime UI in njen naslov ter nadaljuj. Nato prilepi svoj ključ in tapni Preizkusi in shrani.
-## Izberi glavno UI
-Glavna UI odgovarja v imenu skupine, zato namesto treh dobiš en jasen odgovor. Ob kateri koli UI tapni Nastavi za glavno, da jo zamenjaš. Ne veš, katero bi? Pod Predlagaj glavno UI za izberi vrsto naloge in CollabRater izbere tako, ki je v tem dobra.
+## Vse UI so enake
+Nobena UI ne vodi mize. Vsaka ti odgovori in pove, kje se z drugimi ne strinja. Ti primerjaš, vprašaš naprej in se odločiš. Pod vsakim odgovorom so njegovi viri ali opomba, da jih ni. Tapni Združi v en odgovor, da iz vseh odgovorov nastane eno besedilo.
 ## Vsaki UI daj nalogo
 Odpri meni, pod Okroglo mizo tapni ime UI in nato Navodila. Tja napiši kratko nalogo, na primer »preverjaj številke« ali »piši za začetnike«. Ni obvezno, spremeniš pa jo lahko kadar koli.
 ## Naj se UI pogovorijo med sabo
-Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovor. Pri 0 glavna UI odgovori takoj. Pri 1, 2 ali 3 si najprej izmenjajo mnenja. Več krogov traja dlje, porabi več sporočil in s tvojim lastnim ključem stane več.
+Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovor. Pri 0 vsaka UI odgovori enkrat. Pri 1, 2 ali 3 si najprej izmenjajo mnenja. Več krogov traja dlje, porabi več sporočil in s tvojim lastnim ključem stane več.
 
 # Tvoji lastni ključi
 ## Kaj je ključ
@@ -182,8 +182,7 @@ Ko je odgovorila več kot ena UI, tapni gumb z drsniki ob Skupni načrt in nato 
 Tapni gumb z drsniki ob Skupni načrt in nato Preveri trditve. V odgovorih se poiščejo dvomljivi podatki. Čuvaj to počne sam, dokler je vklopljen. Njegove oznake so opozorila, ne dokazi, in vsako preverjanje porabi dodatna sporočila. Vse pomembno preveri tudi ti.
 ## Kaj je Čuvaj
 Čuvaj v najnovejših odgovorih UI išče dvomljive trditve. Opozori na največ tri: trditve brez podlage, trditve, ki zvenijo negotovo, in točke, o katerih se UI ne strinjajo.
-Ni dodatni UI in ne zasede mesta. Je druga naloga za enega od UI za tvojo mizo. Aplikacija jo da prvemu UI, ki ni Glavna UI, zato preverja nekdo drug.
-Primer: ChatGPT je Glavna UI, Claude je naslednji in Gemini tretji. Claude ti odgovori kot običajno, nato pa opravi še delo Čuvaja.
+To ni dodatna UI in ne zasede mesta. Ena od UI za tvojo mizo to počne kot drugo nalogo.
 Če je za mizo samo en UI, preverja lastne odgovore. Z vsaj dvema je preverjanje boljše.
 ## Kako uporabljati Čuvaja
 1. Tapni gumb z drsniki ob Skupnem načrtu. Tam je stikalo za Čuvaja, najdeš ga tudi v Nastavitvah. Vklopljen je od začetka.
@@ -265,7 +264,7 @@ Aplikacija naj ostane odprta. Telefon lahko aplikacijo v ozadju začasno ustavi.
 ## Ustavi ekipo
 Tapni kvadratni gumb ob polju za sporočilo. Ustavi UI in vse bote. Končano delo ostane. Tapni Nadaljuj delo, da greš naprej, ali Prekliči, da končaš.
 ## Kaj počne filter
-Dve UI se lahko strinjata o nečem, kar ni res. Filter je zadnja UI za tvojo mizo, ki ni glavna. Ne odloča ob neodločenem izidu. Išče trditve, ki so napačne, izmišljene ali brez podlage, glavna UI pa jih popravi, preden gre delo naprej.
+Dve UI se lahko strinjata o nečem napačnem. Filter je zadnja UI za tvojo mizo. Išče trditve, ki so napačne, izmišljene ali za katerimi ni ničesar. Popravijo se, preden gre delo naprej.
 Za mizo morata biti vsaj dve UI. Kaj lahko vseeno spregleda, zato preveri, kar je pomembno.
 ## Kdo plača bote
 Ti, s svojimi lastnimi ključi. Plačaš neposredno podjetju za UI, CollabRater pa k temu računu nikoli ničesar ne doda, ga ne spremlja in ga ne vidi. Bot nikoli ne dela brez tvojega ključa.

@@ -84,7 +84,6 @@
 84|Verifică afirmațiile
 85|Se verifică…
 86|Alege-ți IA-urile
-87|Alege o sarcină
 88|Închide
 89|Verificarea codului
 90|Combină într-un singur răspuns
@@ -152,7 +151,6 @@
 152|Chei
 153|Ascunde înjurăturile
 154|Mare
-155|IA principal
 156|Au rămas {messages} din 20 de mesaje astăzi / {hours} h {minutes} min săptămâna aceasta
 157|Luminos
 158|Ascultă
@@ -164,7 +162,6 @@
 164|Scăzută
 165|Semnalează textul care poate părea scris de o mașină
 166|Este doar o sugestie, iar aceste verificări greșesc des.
-167|Fă-l principal
 168|Cel mai lung răspuns, în tokenuri
 169|Mediu
 170|Ai folosit cele 20 de mesaje de astăzi cu IA-urile gratuite limitate. Este limita CollabRater și se reia la miezul nopții. Poți continua cu propria ta cheie.
@@ -189,8 +186,8 @@
 189|Abonament plătit: fără limită de timp
 190|Folosește cel puțin 8 caractere.
 191|Lipește cheia
-192|CollabRater le oferă IA-urilor tale un spațiu comun în care să lucreze împreună. Își văd răspunsurile, un IA principal vorbește în numele grupului, iar modificările aprobate de tine intră într-un plan comun.
-193|Alege până la trei, în orice combinație. Oricare poate fi IA-ul principal, care răspunde pentru grup.
+192|CollabRater le oferă IA-urilor tale un singur loc comun în care să lucreze împreună. Își văd răspunsurile, fiecare vorbește în numele său, iar schimbările pe care le aprobi intră într-un plan comun.
+193|Alege-ți IA-urile, în orice combinație. Toate sunt egale și fiecare îți răspunde.
 194|Alege un abonament ca să vezi cât ai plăti astăzi.
 195|Adaugă în plan
 196|Un plan pentru această conversație. IA-urile pot propune modificări, dar nimic nu intră în el până nu aprobi.
@@ -236,7 +233,7 @@
 236|Recuperate: {count}
 237|Verifică acest cod
 238|Runde suplimentare între IA-uri
-239|0 · Răspunde IA-ul principal
+239|0 · Fiecare IA răspunde o dată
 240|Reclame
 241|Folosește propriile tale chei de IA
 242|IA-uri gratuite limitate
@@ -269,13 +266,11 @@
 269|Acest mesaj nu a fost trimis. CollabRater nu poate fi folosit pentru a amenința, a plănui sau a face rău cuiva. Dacă scrii o poveste, poți cere scena fără instrucțiuni reale.
 270|Acest mesaj nu a fost trimis, fiindcă încalcă regula noastră împotriva urii. Renunță la partea aceea. Dacă se repetă, contul tău poate fi suspendat. Ne poți scrie dacă crezi că este o greșeală.
 271|Plata nu este încă disponibilă. Nu ai fost taxat.
-272|Sugerează un IA principal pentru:
-273|{name} este acum IA-ul principal. Poți schimba.
 274|{old} și-a atins limita, așa că a preluat {next}. Această conversație merge acum la {next}.
 275|Temporară
 276|Conversație temporară
 277|Această conversație nu se salvează. Dispare când închizi aplicația.
-278|Fă IA-ul principal să-și atingă limita
+278|Fă prima IA să își atingă limita
 279|Testează și salvează
 280|Consumă orele din această săptămână
 281|Consumă mesajele de astăzi
@@ -366,7 +361,7 @@
 366|1. Apasă pe butonul de mai jos. Se deschide pagina de chei {company}.\n2. Autentifică-te acolo sau creează un cont.\n3. Adaugă un card sau bani la Billing. Fără asta, IA-ul nu răspunde.\n4. Creează o cheie API nouă. Dacă cere un nume, scrie CollabRater.\n5. Copiază cheia imediat, fiindcă s-ar putea să o vezi o singură dată.\n6. Întoarce-te aici, lipește-o și apasă pe Testează și salvează.
 367|Conectează cel puțin un IA ca să continui.
 368|Alcătuiește-ți echipa
-369|IA-ul principal răspunde pentru grup. Dacă vrei, dă-i fiecăruia o sarcină.
+369|Fiecare IA îți răspunde. Dă-i fiecăreia o sarcină, dacă vrei.
 370|Încearcă
 371|Trimite o întrebare adevărată și urmărește cum răspund IA-urile tale.
 372|Care sunt trei moduri ieftine de a-mi găsi primii clienți?
@@ -459,7 +454,7 @@
 459|{n} secunde
 460|{n} minute
 461|Înlocuiește
-462|Noul IA preia locul, sarcina și conducerea. Tot ce a scris cel vechi rămâne.
+462|Noua IA preia locul și sarcina. Tot ce a scris cea veche rămâne.
 463|Niciun alt IA nu este pregătit. Adaugă mai întâi o cheie pentru una dintre ele.
 464|{ai} a primit partea cea mai recentă a conversației, nu pe toată.
 465|Privat cu {ai}
@@ -641,6 +636,11 @@
 660|CollabRater nu poate folosi camera sau microfonul. Permite-le în setările dispozitivului tău. Pe ceilalți îi poți vedea și auzi oricum.
 661|Apelurile video din CollabRater au nevoie de serverul nostru, care nu funcționează încă. Până atunci, folosește Google Meet, Microsoft Teams sau Zoom.
 662|Pentru ca ceilalți să te vadă într-un apel video. CollabRater nu păstrează imagini din el.
+663|Fără sursă. Vine din memoria IA-ului, așa că verifică.
+664|Gratuit pentru toți acum. Nimeni nu plătește.
+665|CollabRater are acum un plan plătit
+666|Planul plătit costă {price} pe lună. Plătești doar dacă îl alegi. Planul gratuit rămâne, cu 10 ore pe săptămână.
+667|Pornește plata ca să vezi mesajul
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

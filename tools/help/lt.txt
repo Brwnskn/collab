@@ -14,7 +14,7 @@ DI atsakymai yra tikri. Jei naudosi mokamą raktą, ta DI įmonė gali tave apmo
 „CollabRater“ bandymo metu neima jokių mokėjimų, net jei pasirinksi mokamą planą. El. laiškai nesiunčiami, o pranešimai apie paskyras niekur nepatenka.
 Nerašyk nieko privataus. Jei raktas nemokamas, įmonė gali naudoti tai, ką rašai.
 ## Ką išbandyti
-1. Paklausk DI ko nors, o tada pagrindiniu padaryk kitą DI.
+1. Paklausk DI ko nors. Kiekvienas turėtų atsakyti.
 2. Pridėk teksto arba „Word“ failą ir paklausk apie jį.
 3. Atidaryk „Teksto rengyklė“, ką nors parašyk ir išsaugok kaip „Word“ ir kaip PDF.
 4. Duok darbą nedidelei botų komandai per „Komandos užduotis“.
@@ -50,7 +50,7 @@ Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmon
 1. Paliesk Pasirink savo DI, tada kurį nors DI, ir įkelk jo raktą. Po to jis sėdi prie tavo stalo.
 2. Žinutės lauke parašyk, ko nori.
 3. Paliesk Siųsti.
-Pagrindinis DI atsako už grupę. Pagalbinis DI įsiterpia, kai turi ką pridurti arba nesutinka.
+Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
 
 # Apskritasis stalas
 ## Kas yra Apskritasis stalas
@@ -76,9 +76,9 @@ Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
 Pridėti: sukurk botą, kuris dirba už šio DI.
 Ištrinti: pašalink botą. Jo baigtas darbas lieka.
 Privačiai: kalbėkis tik su šiuo DI.
-Po jais yra DI botai, taip pat Paskirti pagrindiniu, Pakeisti ir Spalva.
+Po jais yra DI botai, taip pat „Pakeisti“ ir „Spalva“.
 ## Kas nutinka, kai pakeiti DI?
-Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujasis perima vietą, užduotį ir vadovavimą. Nereikia pradėti iš naujo. Pokalbis rodo, kas išėjo ir kas atėjo, o viskas, ką parašė senasis DI, lieka savo vietoje ir savo spalvos.
+Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujasis DI perima vietą ir užduotį. Nereikia pradėti iš naujo. Pokalbis rodo, kas išėjo ir kas atėjo, o viskas, ką parašė senasis DI, lieka savo vietoje ir savo spalvos.
 Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalbis per ilgas, viena eilutė tau pasako, kad jis gavo tik naujausią dalį. Visas pokalbis visada lieka tavo įrenginyje. Naujasis DI sužino anksčiau pridėtų failų pavadinimus, bet ne jų turinį. Kad kurį nors nusiųstum, paliesk pliuso mygtuką, tada Šaltiniai. Naudojant mokamą DI, ankstesnio pokalbio siuntimas gali padidinti tavo išlaidas.
 
 # Tavo DI komanda
@@ -107,12 +107,12 @@ CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra t
 ## Pridėti bet kurį DI
 Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
 Įrašyk DI pavadinimą ir adresą ir tęsk. Tada įklijuok savo raktą ir paliesk Išbandyti ir išsaugoti.
-## Pasirink pagrindinį DI
-Pagrindinis DI atsako už grupę, todėl vietoj trijų gauni vieną aiškų atsakymą. Šalia bet kurio DI paliesk Paskirti pagrindiniu, kad jį pakeistum. Nežinai, kurį rinktis? Ties Pasiūlyti pagrindinį DI pasirink užduoties rūšį, ir CollabRater parinks tą, kuriam ji gerai sekasi.
+## Visi DI lygūs
+Nė vienas DI nevadovauja stalui. Kiekvienas tau atsako ir pasako, kur nesutinka su kitais. Tu lygini, klausi toliau ir sprendi. Po kiekvienu atsakymu yra jo šaltiniai arba pastaba, kad jų nėra. Bakstelėk „Sujungti į vieną atsakymą“, kad iš visų atsakymų gautum vieną tekstą.
 ## Duok kiekvienam DI užduotį
 Atidaryk meniu, po Apskrituoju stalu paliesk DI vardą, tada Nurodymai. Įrašyk ten trumpą užduotį, pavyzdžiui, „tikrink skaičius“ arba „rašyk pradedantiesiems“. Tai neprivaloma, ir gali ją bet kada pakeisti.
 ## Leisk DI pasitarti
-Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakymą. Esant 0, pagrindinis DI atsako iškart. Esant 1, 2 ar 3, jie pirmiausia apsikeičia mintimis. Daugiau ratų trunka ilgiau, sunaudoja daugiau žinučių ir su savo raktu kainuoja daugiau.
+Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakymą. Kai 0, kiekvienas DI atsako vieną kartą. Esant 1, 2 ar 3, jie pirmiausia apsikeičia mintimis. Daugiau ratų trunka ilgiau, sunaudoja daugiau žinučių ir su savo raktu kainuoja daugiau.
 
 # Tavo paties raktai
 ## Kas yra raktas
@@ -182,8 +182,7 @@ Kai atsako daugiau nei vienas DI, paliesk slankiklių mygtuką šalia Bendras pl
 Paliesk slankiklių mygtuką šalia Bendras planas, tada Patikrinti teiginius. Atsakymuose bus ieškoma abejotinų faktų. Sargas tai daro pats, kol yra įjungtas. Jo žymės yra perspėjimai, o ne įrodymai, ir kiekvienas tikrinimas sunaudoja papildomų žinučių. Viską, kas svarbu, pasitikrink ir tu.
 ## Kas yra Sargas
 Sargas ieško abejotinų teiginių naujausiuose DI atsakymuose. Jis nurodo ne daugiau kaip tris: teiginius be pagrindo, neužtikrintai skambančius teiginius ir dalykus, dėl kurių DI nesutaria.
-Tai nėra papildomas DI ir jis neužima vietos. Tai antras darbas vienam iš prie tavo stalo esančių DI. Programėlė jį skiria pirmam DI, kuris nėra Pagrindinis DI, todėl tikrina ne pagrindinis, o kitas.
-Pavyzdys: ChatGPT yra Pagrindinis DI, Claude yra kitas, o Gemini trečias. Claude tau atsako kaip įprasta, o tada atlieka ir Sargo darbą.
+Tai nėra papildomas DI ir jis neužima vietos. Vienas iš tavo stalo DI tai daro kaip antrą užduotį.
 Jei prie stalo yra tik vienas DI, jis tikrina savo paties atsakymus. Tikrinimas geresnis, kai jų yra bent du.
 ## Kaip naudotis Sargu
 1. Paliesk slankiklių mygtuką šalia Bendro plano. Ten yra Sargo jungiklis, jis yra ir Nustatymuose. Sargas įjungtas nuo pat pradžių.
@@ -265,7 +264,7 @@ Laikyk programėlę atidarytą. Telefonas gali pristabdyti fone esančią progra
 ## Sustabdyk komandą
 Paliesk kvadratinį mygtuką šalia žinutės lauko. Jis sustabdo DI ir visus botus. Baigtas darbas lieka. Paliesk Tęsti darbą, kad tęstum, arba Atšaukti, kad baigtum.
 ## Ką daro filtras
-Du DI gali sutarti dėl ko nors, kas netiesa. Filtras yra paskutinis prie tavo stalo DI, kuris nėra pagrindinis. Jis nesprendžia lygiųjų. Jis ieško teiginių, kurie klaidingi, išgalvoti ar nepagrįsti, o pagrindinis DI juos ištaiso prieš darbui einant toliau.
+Du DI gali sutarti dėl neteisingo dalyko. Filtras yra paskutinis DI prie tavo stalo. Jis ieško teiginių, kurie klaidingi, išgalvoti arba niekuo nepagrįsti. Jie ištaisomi prieš tęsiant darbą.
 Prie stalo turi būti bent du DI. Kas nors vis tiek gali praslysti, todėl tikrink tai, kas svarbu.
 ## Kas moka už botus
 Tu, savo raktais. Moki tiesiai DI įmonei, o CollabRater prie tos sąskaitos niekada nieko neprideda, jos neseka ir nemato. Botas niekada nedirba be tavo rakto.

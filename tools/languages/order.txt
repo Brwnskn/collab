@@ -660,3 +660,8 @@ callNoWay
 callNoDevice
 callNotYet
 callAsk
+noSource
+freeNow
+sellTitle
+sellNote
+testSell

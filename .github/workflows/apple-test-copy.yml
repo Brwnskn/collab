@@ -17,7 +17,6 @@ concurrency:
 env:
   FLUTTER_VERSION: stable
   # Only checks codes. The half that makes them is on Carl's private page, never here.
-  LOCK: TESTER_KEY=S/2hzsBtYrHsskb/NU4zJ3uPgXlJzv5E/RMM2cYB9PM=
 
 jobs:
   check:
@@ -61,7 +60,7 @@ jobs:
           ../tools/system_check.sh phone "$PHONE" /tmp/pictures/iphone
       - name: Build the Mac test copy and open it
         run: |
-          flutter build macos --release --dart-define=PRACTICE=true --dart-define=$LOCK
+          flutter build macos --release --dart-define=PRACTICE=true
           app=build/macos/Build/Products/Release/CollabRater.app
           codesign --verify --deep --strict "$app"
           # Start like a new person's Mac. What the test above kept belongs to another copy, and the Mac would ask about it.
@@ -74,7 +73,7 @@ jobs:
           python3 ../tools/show_pictures.py /tmp/pictures/opened
           ditto -c -k --keepParent "$app" /tmp/CollabRater-Mac-test-copy.zip
       # Not signed, so it can't go on a phone yet. It proves the real iPhone version builds.
-      - run: flutter build ios --release --no-codesign --dart-define=PRACTICE=true --dart-define=$LOCK
+      - run: flutter build ios --release --no-codesign --dart-define=PRACTICE=true
       - uses: actions/upload-artifact@v4
         with:
           name: CollabRater-Mac-test-copy

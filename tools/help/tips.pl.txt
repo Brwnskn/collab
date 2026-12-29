@@ -1,5 +1,5 @@
 Wybierz do trzech AI do jednego czatu, w dowolnym połączeniu.
-Główna AI odpowiada w imieniu grupy. Możesz ją zmienić w każdej chwili.
+Żadna AI nie kieruje stołem. Każda odpowiada, a ty decydujesz.
 Daj każdej AI własne zadanie pod Okrągły stół.
 Nic nie trafia do wspólnego planu, dopóki tego nie zatwierdzisz.
 Zapytaj tylko jedną AI: dotknij jej ramki nad rozmową.
@@ -74,7 +74,7 @@ Ustaw limit wydatków na stronie każdej firmy AI.
 Duże pliki kosztują więcej z własnym kluczem.
 Dodatkowe rundy pozwalają AI najpierw wszystko omówić.
 Więcej dodatkowych rund trwa dłużej i kosztuje więcej z własnym kluczem.
-Nie wiesz, kto ma prowadzić? Niech CollabRater zaproponuje główną AI.
+Nie ma źródła pod odpowiedzią? Zanim na niej polegasz, zapytaj AI, skąd to wie.
 Darmowe godziny zaczynają się od nowa w poniedziałek.
 Darmowe wiadomości zaczynają się od nowa o północy.
 Aktywny czas zatrzymuje się, gdy przez 10 minut nic się nie dzieje.

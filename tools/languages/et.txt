@@ -84,7 +84,6 @@
 84|Kontrolli väiteid
 85|Kontrollin…
 86|Vali oma TI-d
-87|Vali ülesanne
 88|Sulge
 89|Koodi ülevaatus
 90|Ühenda üheks vastuseks
@@ -152,7 +151,6 @@
 152|Võtmed
 153|Peida vandesõnad
 154|Suur
-155|Juhtiv TI
 156|Täna on alles {messages} sõnumit 20-st / Sel nädalal {hours} h {minutes} min
 157|Hele
 158|Kuula
@@ -164,7 +162,6 @@
 164|Madal
 165|Osuta tekstile, mis võib tunduda masina kirjutatud
 166|See on soovitus ja sellised kontrollid eksivad sageli.
-167|Tee juhtivaks
 168|Pikim vastus, tokenites
 169|Keskmine
 170|Oled tänased 20 sõnumit piiratud tasuta TI-dega ära kasutanud. See on CollabRateri enda piir ja algab südaööl uuesti. Oma võtmega saad jätkata.
@@ -189,8 +186,8 @@
 189|Tasuline pakett: ajapiirangut pole
 190|Kasuta vähemalt 8 märki.
 191|Kleebi oma võti
-192|CollabRater annab su TI-dele ühise ruumi koos töötamiseks. Need näevad üksteise vastuseid, juhtiv TI räägib rühma eest ja sinu kinnitatud muudatused lähevad ühisesse plaani.
-193|Vali kuni kolm, ükskõik millises koosluses. Igaüks võib olla juhtiv TI, kes vastab rühma eest.
+192|CollabRater annab sinu tehisintellektidele ühise koha koos töötamiseks. Nad näevad üksteise vastuseid, igaüks räägib enda eest ja sinu heakskiidetud muudatused lähevad ühte ühisesse plaani.
+193|Vali oma tehisintellektid, mis tahes koosluses. Kõik on võrdsed ja igaüks vastab sulle.
 194|Vali pakett, et näha, kui palju täna maksaksid.
 195|Lisa plaani
 196|Üks plaan selle vestluse jaoks. TI-d võivad muudatusi soovitada, aga ilma sinu kinnituseta ei lähe sinna midagi.
@@ -236,7 +233,7 @@
 236|Toodi tagasi: {count}
 237|Vaata see kood üle
 238|Lisaringid TI-de vahel
-239|0 · Vastab juhtiv TI
+239|0 · Iga tehisintellekt vastab korra
 240|Reklaamid
 241|Kasuta oma TI-võtmeid
 242|Piiratud tasuta TI-d
@@ -269,13 +266,11 @@
 269|Seda ei saadetud. CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kui kirjutad lugu, võid paluda stseeni ilma päris juhisteta.
 270|Seda ei saadetud, sest see rikub meie vihavastast reeglit. Jäta see osa välja. Kui see kordub, võidakse su konto peatada. Kirjuta meile, kui arvad, et see on viga.
 271|Maksmine pole veel avatud. Sinult pole raha võetud.
-272|Soovita juhtivat TI-d selleks:
-273|{name} on nüüd juhtiv TI. Saad seda muuta.
 274|{old} jõudis piirini, seega võttis töö üle {next}. See vestlus läheb nüüd TI-le {next}.
 275|Ajutine
 276|Ajutine vestlus
 277|Seda vestlust ei salvestata. See kaob, kui rakenduse sulged.
-278|Vii juhtiv TI piirini
+278|Lase esimesel tehisintellektil oma piirini jõuda
 279|Proovi ja salvesta
 280|Kasuta selle nädala tunnid ära
 281|Kasuta tänased sõnumid ära
@@ -366,7 +361,7 @@
 366|1. Puuduta allolevat nuppu. Avaneb ettevõtte {company} võtmete leht.\n2. Logi seal sisse või loo konto.\n3. Lisa jaotises Billing kaart või raha. Ilma selleta TI ei vasta.\n4. Loo uus API-võti. Kui küsitakse nime, kirjuta CollabRater.\n5. Kopeeri võti kohe, sest võid seda näha ainult üks kord.\n6. Tule siia tagasi, kleebi see ja puuduta Proovi ja salvesta.
 367|Jätkamiseks ühenda vähemalt üks TI.
 368|Pane oma meeskond kokku
-369|Juhtiv TI vastab rühma eest. Kui soovid, anna igaühele ülesanne.
+369|Iga tehisintellekt vastab sulle. Soovi korral anna igaühele ülesanne.
 370|Proovi järele
 371|Saada päris küsimus ja vaata, kuidas sinu TI-d vastavad.
 372|Millised on kolm odavat viisi esimeste klientide leidmiseks?
@@ -459,7 +454,7 @@
 459|{n} sekundit
 460|{n} minutit
 461|Asenda
-462|Uus TI võtab üle koha, ülesande ja juhtimise. Kõik, mida vana kirjutas, jääb alles.
+462|Uus tehisintellekt võtab üle koha ja ülesande. Kõik, mida vana kirjutas, jääb alles.
 463|Ükski teine TI pole valmis. Lisa enne mõnele neist võti.
 464|{ai} sai vestluse uusima osa, mitte kogu vestlust.
 465|Privaatselt: {ai}
@@ -641,6 +636,11 @@
 660|CollabRater ei saa kaamerat või mikrofoni kasutada. Luba need oma seadme seadetes. Teisi näed ja kuuled ikkagi.
 661|CollabRateri videokõned vajavad meie serverit ja see veel ei tööta. Kasuta seni Google Meeti, Microsoft Teamsi või Zoomi.
 662|Et teised sind videokõnes näeksid. CollabRater ei säilita sellest pilte.
+663|Allikat ei ole. See on tehisintellekti mälust, seega kontrolli üle.
+664|Praegu kõigile tasuta. Keegi ei maksa.
+665|CollabRateril on nüüd tasuline pakett
+666|Tasuline pakett maksab {price} kuus. Maksad ainult siis, kui selle valid. Tasuta pakett jääb, 10 tundi nädalas.
+667|Lülita maksmine sisse, et sõnumit näha
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

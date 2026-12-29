@@ -1,5 +1,5 @@
 Välj upp till tre AI:er till en chatt, i vilken blandning som helst.
-Den ledande AI:n svarar för gruppen. Du kan byta den när som helst.
+Ingen AI leder bordet. Var och en svarar, och du bestämmer.
 Ge varje AI en egen uppgift under Runda bordet.
 Inget hamnar i den gemensamma planen förrän du godkänner det.
 Fråga bara en AI: tryck på dess ruta ovanför samtalet.
@@ -74,7 +74,7 @@ Sätt en utgiftsgräns på varje AI-företags webbplats.
 Stora filer kostar mer med din egen nyckel.
 Extra rundor låter AI:erna diskutera först.
 Fler extra rundor tar längre tid och kostar mer med din egen nyckel.
-Osäker på vem som ska leda? Låt CollabRater föreslå en ledande AI.
+Ingen källa under ett svar? Fråga AI:n var den har det ifrån innan du litar på det.
 De kostnadsfria timmarna börjar om på måndag.
 De kostnadsfria meddelandena börjar om vid midnatt.
 Den aktiva tiden pausas när inget händer på 10 minuter.
