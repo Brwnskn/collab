@@ -21,7 +21,7 @@ Nerašyk nieko privataus. Jei raktas nemokamas, įmonė gali naudoti tai, ką ra
 5. Pasidaryk atsarginę kopiją, o tada ją atkurk.
 6. Pasuk telefoną horizontaliai, išbandyk tamsų režimą ir didesnį tekstą.
 7. Perskaityk meniu, pagalbą ir sąlygas savo kalba. Užsirašyk kiekvieną žodį, kuris neteisingas, keistas ar vis dar angliškas.
-Pokalbis su DI balsu, garso maišytuvas ir garso bei vaizdo rengyklės kol kas veikia tik „Android“.
+Pokalbis su DI balsu veikia visur, išskyrus „Linux“. Garso maišytuvas ir garso bei vaizdo rengyklės kol kas veikia tik „Android“.
 ## Kaip pranešti apie problemą
 Parašyk Carlui tuo pačiu būdu, kuriuo gavai šią kopiją, apie kiekvieną problemą atskirai. Pati programėlė nieko nepraneša. Parašyk jam:
 1. Ką darei ir kas įvyko.
@@ -325,7 +325,7 @@ Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo
 4. „Zoom“ nukopijuok kvietimo nuorodą ir nusiųsk ją kitiems.
 Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Joje yra zoom.us. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
 ## Kalbėkis su savo DI balsu
-Tai veikia „Android“ telefonuose ir planšetėse.
+Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. „Linux“ neveikia.
 1. Paliesk mikrofoną ir pasirink Kalbėtis.
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.

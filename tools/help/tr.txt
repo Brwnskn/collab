@@ -21,7 +21,7 @@ CollabRater, ücretli planı seçsen bile testte ödeme almaz. E-posta gönderil
 5. Yedek al, sonra geri yükle.
 6. Telefonunu yan çevir, koyu görünümü ve daha büyük yazıyı dene.
 7. Menüleri, yardımı ve koşulları kendi dilinde oku. Yanlış, tuhaf veya hâlâ İngilizce olan her sözcüğü not et.
-Yapay zekâlarla sesli konuşma, mikser ve ses ile video düzenleyicileri şimdilik yalnızca Android’de çalışır.
+Yapay zekâlarla sesli konuşma Linux dışında her yerde çalışır. Mikser ve ses ile video düzenleyicileri şimdilik yalnızca Android’de çalışır.
 ## Sorun nasıl bildirilir
 Bu kopyayı nasıl aldıysan aynı yoldan Carl’a yaz, her sorun için ayrı bir mesaj gönder. Uygulama kendiliğinden hiçbir şey bildirmez. Ona şunları söyle:
 1. Ne yaptığını ve ne olduğunu.
@@ -325,7 +325,7 @@ Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçin
 4. Zoom’da davet bağlantısını kopyala ve diğerlerine gönder.
 Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçinde zoom.us bulunur. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
 ## Yapay zekâlarınla sesli konuş
-Bu, Android telefonlarda ve tabletlerde çalışır.
+Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışmaz.
 1. Mikrofona dokun ve Konuşma’yı seç.
 2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.

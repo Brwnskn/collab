@@ -21,7 +21,7 @@ Neraksti neko privātu. Ja atslēga ir bez maksas, uzņēmums var izmantot to, k
 5. Izveido rezerves kopiju un tad to atjauno.
 6. Pagriez tālruni uz sāniem un izmēģini tumšo režīmu un lielāku tekstu.
 7. Izlasi izvēlnes, palīdzību un noteikumus savā valodā. Pieraksti katru vārdu, kas ir nepareizs, dīvains vai joprojām angliski.
-Saruna ar MI balsī, mikseris un skaņas un video redaktori pagaidām darbojas tikai Android ierīcēs.
+Saruna ar MI balsī darbojas visur, izņemot Linux. Mikseris un skaņas un video redaktori pagaidām darbojas tikai Android ierīcēs.
 ## Kā ziņot par problēmu
 Raksti Karlam tādā pašā veidā, kā saņēmi šo kopiju, par katru problēmu atsevišķi. Lietotne pati neko neziņo. Pasaki viņam:
 1. Ko tu darīji un kas notika.
@@ -325,7 +325,7 @@ Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir teams
 4. Zoom lietotnē nokopē ielūguma saiti un nosūti to pārējiem.
 Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir zoom.us. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
 ## Runā skaļi ar saviem MI
-Tas darbojas Android tālruņos un planšetēs.
+Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarbojas.
 1. Pieskaries mikrofonam un izvēlies Runāt.
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.

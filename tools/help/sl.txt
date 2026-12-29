@@ -21,7 +21,7 @@ Ne piši ničesar zasebnega. Pri brezplačnem ključu lahko podjetje uporabi to,
 5. Naredi varnostno kopijo in jo nato obnovi.
 6. Obrni telefon ležeče ter preizkusi temni način in večje besedilo.
 7. Preberi menije, pomoč in pogoje v svojem jeziku. Zapiši vsako besedo, ki je napačna, čudna ali še vedno v angleščini.
-Glasovni pogovor z UI, mešalnik ter urejevalnika zvoka in videa za zdaj delujejo samo v Androidu.
+Glasovni pogovor z UI deluje povsod razen v Linuxu. Mešalnik ter urejevalnika zvoka in videa za zdaj delujejo samo v Androidu.
 ## Kako sporočiti težavo
 Pošlji Carlu sporočilo po isti poti, po kateri je prišla ta kopija, za vsako težavo posebej. Aplikacija sama ne sporoča ničesar. Povej mu:
 1. Kakšni so bili tvoji koraki in kaj se je zgodilo.
@@ -325,7 +325,7 @@ CollabRater nima lastnih videoklicev. Njegovi gumbi odprejo Google Meet, Microso
 4. V Zoomu kopiraj povezavo vabila in jo pošlji drugim.
 Če se želiš pridružiti klicu nekoga drugega, kopiraj povezavo iz vabila. Vsebuje zoom.us. Prilepi jo v CollabRater in tapni Pridruži se klicu.
 ## Na glas se pogovarjaj s svojimi UI
-To deluje v telefonih in tablicah Android.
+To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Linuxu ne deluje.
 1. Tapni mikrofon in izberi Pogovor.
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.

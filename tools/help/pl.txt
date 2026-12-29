@@ -21,7 +21,7 @@ Nie wpisuj niczego prywatnego. Przy darmowym kluczu firma może korzystać z teg
 5. Zrób kopię zapasową, a potem ją przywróć.
 6. Obróć telefon poziomo, wypróbuj tryb ciemny i większy tekst.
 7. Przeczytaj menu, pomoc i warunki w swoim języku. Zapisz każde słowo, które jest błędne, dziwne albo nadal po angielsku.
-Rozmowa głosowa z AI, mikser oraz edytory dźwięku i wideo działają na razie tylko na Androidzie.
+Rozmowa głosowa z AI działa wszędzie oprócz Linuxa. Mikser oraz edytory dźwięku i wideo działają na razie tylko na Androidzie.
 ## Jak zgłosić problem
 Wyślij Carlowi wiadomość tą samą drogą, którą przyszła do ciebie ta kopia, osobną o każdym problemie. Aplikacja sama niczego nie zgłasza. Napisz mu:
 1. Jakie były twoje kroki i co się stało.
@@ -325,7 +325,7 @@ Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera teams.m
 4. W Zoom skopiuj link z zaproszeniem i wyślij go innym.
 Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera zoom.us. Wklej go w CollabRater i dotknij Dołącz do rozmowy.
 ## Rozmawianie z AI na głos
-Działa to na telefonach i tabletach z Androidem.
+To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Linuxie.
 1. Dotknij mikrofonu i wybierz Rozmowa głosowa.
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.

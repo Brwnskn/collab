@@ -21,7 +21,7 @@ Não escrevas nada privado. Com uma chave grátis, a empresa pode usar o que esc
 5. Faz uma cópia de segurança e depois restaura-a.
 6. Vira o telemóvel de lado e experimenta o modo escuro e o texto maior.
 7. Lê os menus, a ajuda e os termos na tua língua. Anota cada palavra errada, estranha ou ainda em inglês.
-A conversa por voz com as IA, a mesa de mistura e os editores de som e de vídeo só funcionam no Android, por agora.
+A conversa por voz com as IA funciona em todo o lado menos no Linux. A mesa de mistura e os editores de som e de vídeo só funcionam no Android, por agora.
 ## Como comunicar um problema
 Envia uma mensagem ao Carl da mesma forma que recebeste esta cópia, uma por cada problema. A aplicação não comunica nada sozinha. Diz-lhe:
 1. O que fizeste e o que aconteceu.
@@ -325,7 +325,7 @@ Para entrares na chamada de outra pessoa, copia a ligação do convite. Contém 
 4. No Zoom, copia a ligação do convite e envia-a aos outros.
 Para entrares na chamada de outra pessoa, copia a ligação do convite. Contém zoom.us. Cola-a no CollabRater e toca em Entrar na chamada.
 ## Falar com as tuas IA
-Isto funciona em telemóveis e tablets Android.
+Isto funciona no Android, iPhone, iPad, Mac e Windows. Não funciona no Linux.
 1. Toca no microfone e escolhe Conversar.
 2. Diz o que queres. Quando paras de falar, é enviado.
 3. As IA respondem em voz alta, cada uma com a sua própria voz. Depois é outra vez a tua vez.

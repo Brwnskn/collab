@@ -21,7 +21,7 @@ Nu scrie nimic privat. Cu o cheie gratuită, compania poate folosi ce scrii.
 5. Fă o copie de rezervă, apoi restaureaz-o.
 6. Întoarce telefonul pe lat și încearcă modul întunecat și textul mai mare.
 7. Citește meniurile, ajutorul și termenii în limba ta. Notează fiecare cuvânt greșit, ciudat sau rămas în engleză.
-Conversația vocală cu IA-urile, mixerul și editoarele de sunet și video merg deocamdată numai pe Android.
+Conversația vocală cu IA-urile merge peste tot, în afară de Linux. Mixerul și editoarele de sunet și video merg deocamdată numai pe Android.
 ## Cum raportezi o problemă
 Trimite-i lui Carl un mesaj pe aceeași cale pe care ai primit această copie, câte unul pentru fiecare problemă. Aplicația nu raportează nimic singură. Spune-i:
 1. Ce ai făcut și ce s-a întâmplat.
@@ -325,7 +325,7 @@ Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține teams
 4. În Zoom, copiază linkul de invitație și trimite-l celorlalți.
 Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține zoom.us. Lipește-l în CollabRater și apasă pe Intră în apel.
 ## Vorbește cu IA-urile tale
-Funcționează pe telefoane și tablete Android.
+Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
 1. Apasă pe microfon și alege Vorbește.
 2. Spune ce vrei. Când te oprești din vorbit, se trimite.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.

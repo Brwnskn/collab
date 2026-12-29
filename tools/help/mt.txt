@@ -21,7 +21,7 @@ Tiktibx affarijiet privati. B’ċavetta b’xejn, il-kumpanija tista’ tuża d
 5. Agħmel kopja ta’ riżerva, imbagħad ġibha lura.
 6. Dawwar it-telefon fuq in-naħa, u pprova d-dehra skura u test akbar.
 7. Aqra l-menus, l-għajnuna u t-termini bil-lingwa tiegħek. Ikteb kull kelma li hi ħażina, stramba jew għadha bl-Ingliż.
-It-taħdit bil-vuċi mal-IA, il-mixer u l-edituri tal-ħoss u tal-vidjo għalissa jaħdmu fuq Android biss.
+It-taħdit bil-vuċi mal-IA jaħdem kullimkien ħlief fuq Linux. Il-mixer u l-edituri tal-ħoss u tal-vidjo għalissa jaħdmu fuq Android biss.
 ## Kif tirrapporta problema
 Ibgħat messaġġ lil Carl bl-istess mod kif irċivejt din il-kopja, wieħed għal kull problema. L-app ma tirrapporta xejn waħedha. Għidlu:
 1. X’għamilt u x’ġara.
@@ -325,7 +325,7 @@ Biex tingħaqad ma’ sejħa ta’ ħaddieħor, ikkopja l-link mill-istedina. Fi
 4. F’Zoom, ikkopja l-link tal-istedina u ibgħatu lill-oħrajn.
 Biex tingħaqad ma’ sejħa ta’ ħaddieħor, ikkopja l-link mill-istedina. Fih zoom.us. Waħħlu f’CollabRater u agħfas Ingħaqad mas-sejħa.
 ## Tkellem bil-vuċi mal-IA tiegħek
-Dan jaħdem fuq telefowns u tablets Android.
+Dan jaħdem fuq Android, iPhone, iPad, Mac u Windows. Ma jaħdimx fuq Linux.
 1. Agħfas il-mikrofonu u agħżel Tkellem.
 2. Għid x’tixtieq. Meta tieqaf titkellem, jintbagħat.
 3. L-IA jirrispondu bil-vuċi, kull waħda b’leħinha. Imbagħad jerġa’ jmiss lilek.

@@ -21,7 +21,7 @@ Ne írj be semmi személyeset. Ingyenes kulcs esetén a cég felhasználhatja, a
 5. Készíts biztonsági mentést, majd állítsd vissza.
 6. Fordítsd oldalra a telefont, és próbáld ki a sötét módot és a nagyobb betűket.
 7. Olvasd el a menüket, a súgót és a feltételeket a nyelveden. Írj fel minden szót, amely hibás, furcsa vagy még angolul van.
-A hangos beszélgetés az MI-kkel, a keverő, valamint a hang- és videószerkesztő egyelőre csak Androidon működik.
+A hangos beszélgetés az MI-kkel mindenhol működik, kivéve Linuxon. A keverő, valamint a hang- és videószerkesztő egyelőre csak Androidon működik.
 ## Hogyan jelents egy hibát
 Írj Carlnak ugyanott, ahol ezt a példányt kaptad, minden hibáról külön üzenetet. Az alkalmazás magától semmit sem jelent. Írd meg neki:
 1. Mit csináltál, és mi történt.
@@ -325,7 +325,7 @@ Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkoz
 4. A Zoomban másold ki a meghívó hivatkozását, és küldd el a többieknek.
 Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Ez szerepel benne: zoom.us. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
 ## Beszélj hangosan az MI-iddel
-Ez androidos telefonokon és táblagépeken működik.
+Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
 1. Koppints a mikrofonra, és válaszd a Beszélgetés hangban lehetőséget.
 2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.

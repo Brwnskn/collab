@@ -21,7 +21,7 @@ Skriv inget privat. Med en gratisnyckel kan företaget använda det du skriver.
 5. Gör en säkerhetskopia och återställ den sedan.
 6. Vrid telefonen på sidan och prova mörkt läge och större text.
 7. Läs menyerna, hjälpen och villkoren på ditt språk. Anteckna varje ord som är fel, konstigt eller fortfarande på engelska.
-Röstsamtal med AI:erna, mixern och ljud- och videoredigeringen fungerar tills vidare bara på Android.
+Röstsamtal med AI:erna fungerar överallt utom på Linux. Mixern och ljud- och videoredigeringen fungerar tills vidare bara på Android.
 ## Så rapporterar du ett problem
 Skicka ett meddelande till Carl på samma sätt som du fick den här kopian, ett för varje problem. Appen rapporterar inget själv. Berätta för honom:
 1. Vad du gjorde och vad som hände.
@@ -325,7 +325,7 @@ Vill du gå med i någon annans samtal kopierar du länken från inbjudan. Den i
 4. Kopiera inbjudningslänken i Zoom och skicka den till de andra.
 Vill du gå med i någon annans samtal kopierar du länken från inbjudan. Den innehåller zoom.us. Klistra in den i CollabRater och tryck på Anslut till samtalet.
 ## Prata med dina AI:er
-Det här fungerar på Android-telefoner och Android-surfplattor.
+Det fungerar på Android, iPhone, iPad, Mac och Windows. Det fungerar inte på Linux.
 1. Tryck på mikrofonen och välj Prata.
 2. Säg det du vill. När du slutar prata skickas det.
 3. AI:erna svarar högt, var och en med sin egen röst. Sedan är det din tur igen.

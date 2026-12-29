@@ -21,7 +21,7 @@ Typ niets wat privé is. Met een gratis sleutel mag het bedrijf misschien gebrui
 5. Maak een back-up en zet die daarna terug.
 6. Houd je telefoon dwars, en probeer de donkere modus en grotere tekst.
 7. Lees de menu’s, de hulp en de voorwaarden in jouw taal. Noteer elk woord dat fout, vreemd of nog Engels is.
-Praten met de AI’s, de mixer en de geluids- en video-editor werken voorlopig alleen op Android.
+Praten met de AI’s werkt overal behalve op Linux. De mixer en de geluids- en video-editor werken voorlopig alleen op Android.
 ## Zo meld je een probleem
 Stuur Carl een bericht op dezelfde manier als je deze versie hebt gekregen, één bericht per probleem. De app meldt zelf niets. Vertel hem:
 1. Wat je deed en wat er gebeurde.
@@ -325,7 +325,7 @@ Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uit
 4. Kopieer in Zoom de uitnodigingslink en stuur die naar de anderen.
 Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Daar staat zoom.us in. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
 ## Met je AI’s praten
-Dit werkt op Android-telefoons en -tablets.
+Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
 1. Tik op de microfoon en kies Praten.
 2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
