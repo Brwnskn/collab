@@ -35,13 +35,14 @@ jobs:
         run: |
           # A relay, a tone to listen to in place of a microphone, and our own server.
           sudo systemctl stop coturn; sleep 1
-          turnserver -n -a -u test:test -r test -L 127.0.0.1 -E 127.0.0.1 --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
+          ME=$(hostname -I | cut -d' ' -f1)
+          turnserver -n -a -v -u test:test -r test -L $ME -E $ME --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
           pulseaudio --start --exit-idle-time=-1
           pactl load-module module-null-sink sink_name=out
           pactl load-module module-null-sink sink_name=tone
           pactl load-module module-sine sink=tone frequency=440
           pactl set-default-sink out; pactl set-default-source tone.monitor
-          TEST_RELAY='turn:127.0.0.1:3478?transport=udp' node --no-warnings ../server/tools/call-server.js > /tmp/call.json &
+          TEST_RELAY="turn:$ME:3478?transport=udp" node --no-warnings ../server/tools/call-server.js > /tmp/call.json &
           sleep 4; test -s /tmp/call.json
           flutter create --platforms=linux --project-name calls . >/dev/null
           rm -f test/widget_test.dart lib/main.dart
