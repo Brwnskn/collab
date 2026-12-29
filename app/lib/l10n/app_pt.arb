@@ -624,5 +624,6 @@
   "canSearch": "Pode pesquisar na web",
   "webWho": "O tempo, as notícias e os preços precisam de uma IA que saiba pesquisar: GPT-OSS e Compound (ambas grátis), ChatGPT, Claude, Perplexity ou Gemini com uma chave paga. Com uma chave paga, uma pesquisa pode custar mais.",
   "howTo": "1. Escolhe as tuas IA.\n2. Escreve a tua pergunta, ou toca em Conversar e diz.\n3. As IA respondem aqui. O trabalho terminado aparece à direita, ou atrás do botão da caixa num telemóvel.",
-  "speakNoticeKey": "A Mistral também transforma as respostas em voz, com a tua chave."
+  "speakNoticeKey": "A Mistral também transforma as respostas em voz, com a tua chave.",
+  "voiceKey": "Para te ouvir, o CollabRater precisa de uma chave do GPT-OSS. É grátis."
 }

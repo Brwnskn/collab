@@ -624,5 +624,6 @@
   "canSearch": "Kan söka på webben",
   "webWho": "Väder, nyheter och priser kräver en AI som kan söka: GPT-OSS och Compound (båda gratis), ChatGPT, Claude, Perplexity eller Gemini med en betald nyckel. Med en betald nyckel kan en sökning kosta extra.",
   "howTo": "1. Välj dina AI:er.\n2. Skriv din fråga, eller tryck på Prata och säg den.\n3. AI:erna svarar här. Färdigt arbete visas till höger, eller bakom knappen med lådan på en telefon.",
-  "speakNoticeKey": "Mistral gör också om svaren till tal med din nyckel."
+  "speakNoticeKey": "Mistral gör också om svaren till tal med din nyckel.",
+  "voiceKey": "För att höra dig behöver CollabRater en nyckel till GPT-OSS. Den är gratis."
 }

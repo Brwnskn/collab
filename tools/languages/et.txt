@@ -622,6 +622,7 @@
 641|Ilma, uudiste ja hindade jaoks on vaja TI-d, mis oskab otsida: GPT-OSS ja Compound (mõlemad tasuta), ChatGPT, Claude, Perplexity või tasulise võtmega Gemini. Tasulise võtmega võib otsing lisaraha maksta.
 642|1. Vali oma TI-d.\n2. Kirjuta küsimus või puuduta Räägi ja ütle see.\n3. TI-d vastavad siin. Valmis töö on paremal, telefonis kastiga nupu taga.
 643|Mistral muudab sinu võtmega ka vastused kõneks.
+644|Et sind kuulda, vajab CollabRater GPT-OSS-i võtit. See on tasuta.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

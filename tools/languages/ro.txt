@@ -622,6 +622,7 @@
 641|Vremea, știrile și prețurile au nevoie de un IA care poate căuta: GPT-OSS și Compound (ambele gratuite), ChatGPT, Claude, Perplexity sau Gemini cu o cheie plătită. Cu o cheie plătită, o căutare poate costa în plus.
 642|1. Alege-ți IA-urile.\n2. Scrie întrebarea sau apasă pe Vorbește și spune-o.\n3. IA-urile răspund aici. Lucrările terminate apar în dreapta sau, pe telefon, în spatele butonului cu cutia.
 643|Mistral transformă și răspunsurile în vorbire, cu cheia ta.
+644|Ca să te audă, CollabRater are nevoie de o cheie pentru GPT-OSS. Este gratuită.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

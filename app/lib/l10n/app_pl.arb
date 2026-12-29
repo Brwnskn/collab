@@ -624,5 +624,6 @@
   "canSearch": "Umie szukać w sieci",
   "webWho": "Pogoda, wiadomości i ceny wymagają AI, która umie szukać: GPT-OSS i Compound (obie darmowe), ChatGPT, Claude, Perplexity albo Gemini z płatnym kluczem. Z płatnym kluczem wyszukiwanie może kosztować dodatkowo.",
   "howTo": "1. Wybierz swoje AI.\n2. Napisz pytanie albo dotknij Rozmowa głosowa i je powiedz.\n3. AI odpowiadają tutaj. Gotowa praca jest po prawej, a na telefonie pod przyciskiem z pudełkiem.",
-  "speakNoticeKey": "Mistral zamienia też odpowiedzi na mowę, z twoim kluczem."
+  "speakNoticeKey": "Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.",
+  "voiceKey": "Aby cię słyszeć, CollabRater potrzebuje klucza do GPT-OSS. Jest darmowy."
 }

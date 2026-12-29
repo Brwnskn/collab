@@ -622,6 +622,7 @@
 641|Az időjáráshoz, a hírekhez és az árakhoz olyan MI kell, amely tud keresni: GPT-OSS és Compound (mindkettő ingyenes), ChatGPT, Claude, Perplexity vagy Gemini fizetős kulccsal. Fizetős kulccsal a keresés külön pénzbe kerülhet.
 642|1. Válaszd ki az MI-idet.\n2. Írd le a kérdésed, vagy koppints a Beszélgetés hangban gombra, és mondd ki.\n3. Az MI-k itt válaszolnak. A kész munka jobb oldalon látszik, telefonon a dobozos gomb mögött.
 643|A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.
+644|Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

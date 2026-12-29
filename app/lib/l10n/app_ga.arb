@@ -624,5 +624,6 @@
   "canSearch": "Is féidir léi an gréasán a chuardach",
   "webWho": "Teastaíonn IS atá in ann cuardach le haghaidh aimsire, nuachta agus praghsanna: GPT-OSS agus Compound (saor in aisce araon), ChatGPT, Claude, Perplexity, nó Gemini le heochair íoctha. Le heochair íoctha, d’fhéadfadh costas breise a bheith ar chuardach.",
   "howTo": "1. Roghnaigh do chuid IS.\n2. Scríobh do cheist, nó tapáil Caint agus abair í.\n3. Freagraíonn na IS anseo. Tá obair chríochnaithe ar dheis, nó taobh thiar den chnaipe leis an mbosca ar ghuthán.",
-  "speakNoticeKey": "Déanann Mistral caint de na freagraí freisin, le d’eochair."
+  "speakNoticeKey": "Déanann Mistral caint de na freagraí freisin, le d’eochair.",
+  "voiceKey": "Chun tú a chloisteáil, teastaíonn eochair GPT-OSS ó CollabRater. Tá sí saor in aisce."
 }

@@ -44,8 +44,8 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | --- | --- | --- |
 | F34 | The home page did not look like the approved picture | WRITTEN. Real pictures taken from the app (Pictures check). |
 | F35 | No list of AIs to add, no way to add any AI | WRITTEN. Pull-out field, 42 AIs, 13 with a free key, and "Add any AI". Keys not tried for real. |
-| F36 | Google's window opens when the user talks (Android) | WRITTEN. Ear.kt. Compiles. Not tried on a real tablet. |
-| F37 | Talk hidden behind the microphone | WRITTEN. Own button. |
+| F36 | Google listens when the user talks (Android) | FAILED until Carl has talked to it. Google's listener is out of the Android code. Only the user's GPT-OSS, Mistral or ChatGPT key can hear. |
+| F37 | Talk hidden behind the microphone | FAILED until Carl has used it. Own button. |
 | F38 | Web search brings back nothing | WRITTEN. Google's free key has no search and the app never said so. GPT-OSS and Compound search on a free key. Not tried with a real key. |
 | F39 | Free limits used up at once, so no answers | WRITTEN. Fewer hidden requests, and they go to the key with the most room. |
 | F40 | When the lead AI fails, nobody answers | WRITTEN. The next AI at the table answers. |

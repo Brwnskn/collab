@@ -622,6 +622,7 @@
 641|Vejr, nyheder og priser kræver en AI, der kan søge: GPT-OSS og Compound (begge gratis), ChatGPT, Claude, Perplexity eller Gemini med en betalt nøgle. Med en betalt nøgle kan en søgning koste ekstra.
 642|1. Vælg dine AI’er.\n2. Skriv dit spørgsmål, eller tryk på Tal sammen, og sig det.\n3. AI’erne svarer her. Færdigt arbejde står til højre, eller bag knappen med kassen på en telefon.
 643|Mistral laver også svarene om til tale med din nøgle.
+644|For at høre dig skal CollabRater bruge en nøgle til GPT-OSS. Den er gratis.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

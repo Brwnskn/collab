@@ -624,5 +624,6 @@
   "canSearch": "Puede buscar en la web",
   "webWho": "El tiempo, las noticias y los precios necesitan una IA que pueda buscar: GPT-OSS y Compound (las dos gratis), ChatGPT, Claude, Perplexity o Gemini con una clave de pago. Con una clave de pago, una búsqueda puede costar más.",
   "howTo": "1. Elige tus IA.\n2. Escribe tu pregunta, o toca Hablar y dila.\n3. Las IA responden aquí. El trabajo terminado aparece a la derecha, o detrás del botón de la caja en un teléfono.",
-  "speakNoticeKey": "Mistral también convierte las respuestas en voz, con tu clave."
+  "speakNoticeKey": "Mistral también convierte las respuestas en voz, con tu clave.",
+  "voiceKey": "Para oírte, CollabRater necesita una clave de GPT-OSS. Es gratis."
 }

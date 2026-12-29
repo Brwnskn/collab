@@ -624,5 +624,6 @@
   "canSearch": "Poate căuta pe web",
   "webWho": "Vremea, știrile și prețurile au nevoie de un IA care poate căuta: GPT-OSS și Compound (ambele gratuite), ChatGPT, Claude, Perplexity sau Gemini cu o cheie plătită. Cu o cheie plătită, o căutare poate costa în plus.",
   "howTo": "1. Alege-ți IA-urile.\n2. Scrie întrebarea sau apasă pe Vorbește și spune-o.\n3. IA-urile răspund aici. Lucrările terminate apar în dreapta sau, pe telefon, în spatele butonului cu cutia.",
-  "speakNoticeKey": "Mistral transformă și răspunsurile în vorbire, cu cheia ta."
+  "speakNoticeKey": "Mistral transformă și răspunsurile în vorbire, cu cheia ta.",
+  "voiceKey": "Ca să te audă, CollabRater are nevoie de o cheie pentru GPT-OSS. Este gratuită."
 }

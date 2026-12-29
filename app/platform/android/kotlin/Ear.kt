@@ -3,16 +3,10 @@ package com.bsquared.collabrater
 import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Activity
-import android.content.Intent
 import android.content.pm.PackageManager
 import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.MediaRecorder
-import android.os.Build
-import android.os.Bundle
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
@@ -23,7 +17,7 @@ import kotlin.math.sqrt
 /**
  * CollabRater's own ear. It never opens anyone else's window.
  * "hear" records one thing the user says and gives the sound to the app, which turns it into words with the user's own AI key.
- * "listen" is for users without such a key: the device turns the voice into words, without a window, and alone where it can.
+ * The device's own speech recognition, which on most Android devices is Google's, is not used at all.
  * Nothing is ever written to the device.
  */
 class Ear(private val activity: Activity) {
@@ -35,14 +29,11 @@ class Ear(private val activity: Activity) {
 
     private var waiting: MethodChannel.Result? = null
     private var then: (() -> Unit)? = null
-    private var recognizer: SpeechRecognizer? = null
 
     /** Which listening this is, so one that was stopped can't answer later. */
     @Volatile private var turn = 0
 
     fun hear(result: MethodChannel.Result) = start(result) { record(turn) }
-
-    fun listen(language: String?, result: MethodChannel.Result) = start(result) { recognize(language) }
 
     private fun start(result: MethodChannel.Result, job: () -> Unit) {
         stop()
@@ -61,8 +52,6 @@ class Ear(private val activity: Activity) {
     fun stop() {
         turn++
         then = null
-        recognizer?.destroy()
-        recognizer = null
         finish()
     }
 
@@ -149,37 +138,4 @@ class Ear(private val activity: Activity) {
         put("RIFF".toByteArray()).putInt(36 + sound.size).put("WAVEfmt ".toByteArray()).putInt(16).putShort(1).putShort(1)
         putInt(RATE).putInt(RATE * 2).putShort(2).putShort(16).put("data".toByteArray()).putInt(sound.size).put(sound)
     }.array()
-
-    private fun recognize(language: String?) {
-        val alone = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && SpeechRecognizer.isOnDeviceRecognitionAvailable(activity)
-        if (!alone && !SpeechRecognizer.isRecognitionAvailable(activity)) return finish(problem = "none")
-        val mine = turn
-        val helper = if (alone && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) SpeechRecognizer.createOnDeviceSpeechRecognizer(activity)
-            else SpeechRecognizer.createSpeechRecognizer(activity)
-        recognizer = helper
-        fun done(words: String?, problem: String? = null) {
-            if (mine != turn) return
-            recognizer = null
-            helper.destroy()
-            finish(words, problem)
-        }
-        helper.setRecognitionListener(object : RecognitionListener {
-            override fun onResults(results: Bundle?) = done(results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)?.firstOrNull()?.ifBlank { null })
-            override fun onError(error: Int) = when (error) {
-                SpeechRecognizer.ERROR_NO_MATCH, SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> done(null)
-                else -> done(null, "not_ready")
-            }
-            override fun onReadyForSpeech(params: Bundle?) {}
-            override fun onBeginningOfSpeech() {}
-            override fun onRmsChanged(rms: Float) {}
-            override fun onBufferReceived(buffer: ByteArray?) {}
-            override fun onEndOfSpeech() {}
-            override fun onPartialResults(partial: Bundle?) {}
-            override fun onEvent(type: Int, params: Bundle?) {}
-        })
-        helper.startListening(Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE, language)
-        })
-    }
 }

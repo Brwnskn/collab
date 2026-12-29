@@ -624,5 +624,6 @@
   "canSearch": "Tista’ tfittex fuq il-web",
   "webWho": "It-temp, l-aħbarijiet u l-prezzijiet jeħtieġu IA li taf tfittex: GPT-OSS u Compound (it-tnejn b’xejn), ChatGPT, Claude, Perplexity, jew Gemini b’ċavetta bi ħlas. B’ċavetta bi ħlas, tiftixa tista’ tiswa aktar.",
   "howTo": "1. Agħżel l-IA tiegħek.\n2. Ikteb il-mistoqsija, jew agħfas Tkellem u għidha.\n3. L-IA jirrispondu hawn. Ix-xogħol lest jidher fuq il-lemin, jew wara l-buttuna tal-kaxxa fuq it-telefown.",
-  "speakNoticeKey": "Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek."
+  "speakNoticeKey": "Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek.",
+  "voiceKey": "Biex jismagħek, CollabRater jeħtieġ ċavetta għal GPT-OSS. Hija b’xejn."
 }

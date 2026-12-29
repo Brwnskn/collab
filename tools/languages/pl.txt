@@ -622,6 +622,7 @@
 641|Pogoda, wiadomości i ceny wymagają AI, która umie szukać: GPT-OSS i Compound (obie darmowe), ChatGPT, Claude, Perplexity albo Gemini z płatnym kluczem. Z płatnym kluczem wyszukiwanie może kosztować dodatkowo.
 642|1. Wybierz swoje AI.\n2. Napisz pytanie albo dotknij Rozmowa głosowa i je powiedz.\n3. AI odpowiadają tutaj. Gotowa praca jest po prawej, a na telefonie pod przyciskiem z pudełkiem.
 643|Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
+644|Aby cię słyszeć, CollabRater potrzebuje klucza do GPT-OSS. Jest darmowy.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

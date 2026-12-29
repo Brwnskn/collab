@@ -622,6 +622,7 @@
 641|Teastaíonn IS atá in ann cuardach le haghaidh aimsire, nuachta agus praghsanna: GPT-OSS agus Compound (saor in aisce araon), ChatGPT, Claude, Perplexity, nó Gemini le heochair íoctha. Le heochair íoctha, d’fhéadfadh costas breise a bheith ar chuardach.
 642|1. Roghnaigh do chuid IS.\n2. Scríobh do cheist, nó tapáil Caint agus abair í.\n3. Freagraíonn na IS anseo. Tá obair chríochnaithe ar dheis, nó taobh thiar den chnaipe leis an mbosca ar ghuthán.
 643|Déanann Mistral caint de na freagraí freisin, le d’eochair.
+644|Chun tú a chloisteáil, teastaíonn eochair GPT-OSS ó CollabRater. Tá sí saor in aisce.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

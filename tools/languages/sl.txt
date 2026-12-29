@@ -622,6 +622,7 @@
 641|Za vreme, novice in cene potrebuješ UI, ki zna iskati: GPT-OSS in Compound (obe brezplačni), ChatGPT, Claude, Perplexity ali Gemini s plačljivim ključem. S plačljivim ključem lahko iskanje stane dodatno.
 642|1. Izberi svoje UI.\n2. Napiši vprašanje ali tapni Pogovor in ga povej.\n3. UI odgovarjajo tukaj. Končano delo je na desni, na telefonu pa za gumbom s škatlo.
 643|Mistral s tvojim ključem v govor spremeni tudi odgovore.
+644|Da te CollabRater sliši, potrebuje ključ za GPT-OSS. Je brezplačen.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

@@ -622,6 +622,7 @@
 641|Sää, uutiset ja hinnat vaativat tekoälyn, joka osaa hakea: GPT-OSS ja Compound (molemmat ilmaisia), ChatGPT, Claude, Perplexity tai Gemini maksullisella avaimella. Maksullisella avaimella haku voi maksaa lisää.
 642|1. Valitse tekoälysi.\n2. Kirjoita kysymyksesi tai napauta Puhu ja sano se.\n3. Tekoälyt vastaavat tässä. Valmiit työt näkyvät oikealla tai puhelimessa laatikkopainikkeen takana.
 643|Mistral muuttaa myös vastaukset puheeksi avaimellasi.
+644|Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

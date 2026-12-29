@@ -624,5 +624,6 @@
   "canSearch": "Zna iskati po spletu",
   "webWho": "Za vreme, novice in cene potrebuješ UI, ki zna iskati: GPT-OSS in Compound (obe brezplačni), ChatGPT, Claude, Perplexity ali Gemini s plačljivim ključem. S plačljivim ključem lahko iskanje stane dodatno.",
   "howTo": "1. Izberi svoje UI.\n2. Napiši vprašanje ali tapni Pogovor in ga povej.\n3. UI odgovarjajo tukaj. Končano delo je na desni, na telefonu pa za gumbom s škatlo.",
-  "speakNoticeKey": "Mistral s tvojim ključem v govor spremeni tudi odgovore."
+  "speakNoticeKey": "Mistral s tvojim ključem v govor spremeni tudi odgovore.",
+  "voiceKey": "Da te CollabRater sliši, potrebuje ključ za GPT-OSS. Je brezplačen."
 }

@@ -333,11 +333,12 @@ class _MainScreenState extends State<MainScreen> {
   /// The answers are read one after another, each as soon as it is there. The next AI writes while the first one speaks.
   Future<void> _saying = Future.value();
 
-  /// Listens to one thing, without any window of Google's. On Android the user's own AI key turns the sound into words;
-  /// without such a key, and on other devices, the device does it by itself.
+  /// Listens to one thing, without any window of Google's. On Android the user's own AI key turns the sound into words,
+  /// and nothing else can: Google's listener is not in the app. Other devices use their own.
   Future<String?> _hear(String language) async {
     final code = language.split('-').first;
-    if (!Platform.isAndroid || w.hearing(code) == null) return listenHere(language);
+    if (!Platform.isAndroid) return listenHere(language);
+    if (w.hearing(code) == null) return null;
     final sound = await hearHere();
     if (sound == null) return null;
     try {
@@ -351,6 +352,10 @@ class _MainScreenState extends State<MainScreen> {
   /// Said once, before the first time.
   Future<bool> _voiceNotice() async {
     final t = T.of(context);
+    if (Platform.isAndroid && w.hearing(Localizations.localeOf(context).languageCode) == null) {
+      if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);
+      return false;
+    }
     if (w.settings.voiceNoticeSeen) return true;
     final ear = Platform.isAndroid ? w.hearing(Localizations.localeOf(context).languageCode) : null;
     if (!await confirm(context, ear != null ? '${t.voiceNoticeKey(keyCompany(aiById(ear)))}${w.voiceFor(Localizations.localeOf(context).languageCode) == null ? '' : ' ${t.speakNoticeKey}'}' : Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return false;

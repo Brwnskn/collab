@@ -853,7 +853,8 @@ Future<String> soundToWords(String ai, String key, Uint8List wav, String languag
   try {
     final request = http.MultipartRequest('POST', Uri.parse(url))
       ..headers['authorization'] = 'Bearer $key'
-      ..fields.addAll({'model': model, 'language': language})
+      // Irish is not among the languages it knows by name, so there it listens for itself.
+      ..fields.addAll({'model': model, if (language != 'ga') 'language': language})
       ..files.add(http.MultipartFile.fromBytes('file', wav, filename: 'talk.wav'));
     final http.StreamedResponse answer;
     final String body;

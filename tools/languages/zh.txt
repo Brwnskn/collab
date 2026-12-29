@@ -618,6 +618,7 @@
 641|天气、新闻和价格需要能搜索的 AI：GPT-OSS 和 Compound（都免费）、ChatGPT、Claude、Perplexity，或使用付费密钥的 Gemini。使用付费密钥时，搜索可能另外收费。
 642|1. 选择你的 AI。\n2. 写下问题，或点“对话”说出来。\n3. AI 会在这里回答。完成的工作显示在右侧，在手机上则在盒子按钮里。
 643|Mistral 还会用你的密钥把回答转成语音。
+644|CollabRater 需要 GPT-OSS 的密钥才能听到你说话。它是免费的。
 1001|你的 CollabRater 验证码
 1002|你的 CollabRater 验证码是 {code}\n\n{minutes} 分钟内有效。请勿告诉任何人。\n\n如果你没有请求此验证码，请忽略这封邮件。
 1003|登录 CollabRater

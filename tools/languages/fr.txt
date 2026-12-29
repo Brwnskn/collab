@@ -394,6 +394,7 @@
 641|La météo, les nouvelles et les prix demandent une IA qui sait chercher : GPT-OSS et Compound (gratuites toutes les deux), ChatGPT, Claude, Perplexity, ou Gemini avec une clé payante. Avec une clé payante, une recherche peut coûter un supplément.
 642|1. Choisis tes IA.\n2. Écris ta question, ou touche Conversation vocale et pose-la.\n3. Les IA répondent ici. Le travail terminé s’affiche à droite, ou derrière le bouton en forme de boîte sur un téléphone.
 643|Mistral transforme aussi les réponses en parole, avec ta clé.
+644|Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater
