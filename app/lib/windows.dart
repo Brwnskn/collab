@@ -129,7 +129,7 @@ class AiWindows extends StatelessWidget {
     final waiting = c.messages.where((m) => m.who == seat.ai).expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final doing = switch (newest) {
       _ when working && (newest == null || newest != live) => t.isThinking(ai.name),
-      final m? when m.text.isNotEmpty => plainWords(shown(m.text)),
+      final m? when m.text.isNotEmpty => lines == 1 ? firstWords(plainWords(shown(m.text))) : plainWords(shown(m.text)),
       final m? => problemWords(t, m.problem!, m.name),
       null => t.goodFor(ai.good.take(3).map((g) => goodWord(t, g)).join(', ')),
     };
@@ -140,6 +140,7 @@ class AiWindows extends StatelessWidget {
       strong: working || open == seat.ai,
       speaking: speaking == seat.ai,
       thin: thin,
+      room: seating == Seating.table ? 12 : null,
       expanded: open == seat.ai,
       onTap: () => onTap(seat.ai),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -183,7 +184,7 @@ class AiWindows extends StatelessWidget {
       onTap: onYou,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          CircleAvatar(radius: lines == 1 ? 12 : 16, backgroundColor: color, child: Icon(Icons.person, size: lines == 1 ? 16 : 20, color: Colors.white)),
+          SeatMark(t.you, color, size: lines == 1 ? 24 : 32),
           const SizedBox(width: 8),
           Expanded(child: Text(t.you, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: 15))),
         ]),
@@ -198,6 +199,12 @@ class AiWindows extends StatelessWidget {
 
 /// An AI's words on one line, without the marks used for headings, lists and bold.
 String plainWords(String text) => text.replaceAll(RegExp(r'[*#`>]+'), '').replaceAll(RegExp(r'\s+'), ' ').trim();
+
+/// The first thing an AI says, for a box with one line. "The flyer is ready. It's on the right." becomes "The flyer is ready".
+String firstWords(String text) {
+  final end = RegExp(r'[.!?:]\s|[。！？]').firstMatch(text);
+  return end == null || end.start < 8 ? text : text.substring(0, text[end.start] == '?' ? end.start + 1 : end.start);
+}
 
 /// An AI's first letter in its own color.
 class SeatMark extends StatelessWidget {
@@ -240,8 +247,9 @@ class AiFace extends StatelessWidget {
 }
 
 class _Frame extends StatelessWidget {
-  const _Frame({super.key, required this.fill, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false, this.speaking = false});
+  const _Frame({super.key, this.room, required this.fill, required this.strong, required this.onTap, required this.child, this.expanded, this.thin = false, this.speaking = false});
   final bool thin;
+  final double? room;
 
   /// The box grows while its owner speaks. It is only drawn larger, so nothing around it moves.
   final bool speaking;
@@ -274,7 +282,7 @@ class _Frame extends StatelessWidget {
           child: InkWell(
             borderRadius: BorderRadius.circular(18),
             onTap: onTap,
-            child: Padding(padding: EdgeInsets.all(thin ? 8 : 12), child: child),
+            child: Padding(padding: EdgeInsets.all(room ?? (thin ? 8 : 12)), child: child),
           ),
         ),
       ),

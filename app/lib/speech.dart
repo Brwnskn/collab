@@ -126,6 +126,7 @@ class Speech {
   }
 
   Future<void> begin() async {
+    if (_tts != null) return;
     try {
       final tts = Platform.isLinux ? LinuxVoice() : FlutterTts();
       final found = await tts.getVoices as List?;

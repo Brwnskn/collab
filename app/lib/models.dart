@@ -270,6 +270,8 @@ class Chat {
       );
   final String id;
   String title;
+  /// The lead AI first, then the others in their own order.
+  List<Seat> get leadFirst => [for (final s in seats) if (s.ai == lead) s, for (final s in seats) if (s.ai != lead) s];
   List<Seat> seats;
   String lead;
   List<Message> messages;
@@ -310,7 +312,7 @@ class Chat {
 }
 
 class Doc {
-  Doc({required this.title, required this.content, this.project, this.chat, DateTime? made, String? id})
+  Doc({required this.title, required this.content, this.project, this.chat, this.by = '', DateTime? made, String? id})
       : id = id ?? newId(),
         made = made ?? DateTime.now();
   factory Doc.fromJson(Json j) => Doc(
@@ -319,6 +321,7 @@ class Doc {
       content: j['content'],
       project: j['project'],
       chat: j['chat'],
+      by: j['by'] ?? '',
       made: DateTime.fromMillisecondsSinceEpoch(j['made'] ?? 0));
   final String id;
   String title;
@@ -327,8 +330,11 @@ class Doc {
 
   /// The chat that made it. Finished work has one, and the user's own documents have none.
   final String? chat;
+
+  /// The AI that wrote it, or nothing when that is not known.
+  final String by;
   final DateTime made;
-  Json toJson() => {'id': id, 'title': title, 'content': content, 'project': project, 'chat': chat, 'made': made.millisecondsSinceEpoch};
+  Json toJson() => {'id': id, 'title': title, 'content': content, 'project': project, 'chat': chat, 'by': by, 'made': made.millisecondsSinceEpoch};
 }
 
 class Project {

@@ -416,19 +416,20 @@ extension TeamWork on Workspace {
               '$goal\n\nThe work:\n$piece\n\nThe problems:\n${problems.join('\n\n')}');
           if (await _breaksRules(crew, lead, piece)) throw const AiProblem('removed');
         }
-        final doc = _keepWork(c, run.create, piece);
+        final doc = _keepWork(c, run.create, piece, lead);
         run.step = 'ready';
         _say(c, 'ready', doc.id);
         onWork?.call(c, doc);
       });
 
-  Doc _keepWork(Chat c, String name, String text) {
+  Doc _keepWork(Chat c, String name, String text, [String by = '']) {
     final first = name.trim().split('\n').first;
     final doc = Doc(
       title: first.length > 60 ? '${first.substring(0, 60)}…' : first,
       content: [{'insert': '${text.trim()}\n'}],
       project: c.project,
       chat: c.id,
+      by: by,
     );
     docs.insert(0, doc);
     return doc;

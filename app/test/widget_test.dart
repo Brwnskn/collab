@@ -137,7 +137,7 @@ Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Va
   return w;
 }
 
-Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false, bool talk = false, bool keys = false}) async {
+Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false, bool talk = false, bool keys = false, FlutterTts? voice}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
@@ -148,7 +148,7 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
     await world.store.write('practiceSignedIn', 'carl@example.com');
     await world.store.write('token', 'practice');
   }
-  await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()..talkForTests = talk));
+  await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech(voice)..talkForTests = talk));
   await world.w.open();
   if (keys) {
     for (final ai in ['chatgpt', 'claude', 'gemini']) {
@@ -1909,7 +1909,11 @@ void main() {
     });
     for (final size in const [Size(1440, 900), Size(1280, 752), Size(800, 1232), Size(411, 890)]) {
       testWidgets('home ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
-        final world = await open(tester, size: size, signIn: true, talk: true, keys: true);
+        // The wide ones are computers, the others are Android devices.
+        if (size.width == 1440) debugDefaultTargetPlatformOverride = TargetPlatform.windows;
+        final world = await open(tester, size: size, signIn: true, talk: true, keys: true, voice: _FakeVoice());
+        world.w.current!.seats = [Seat('chatgpt'), Seat('claude'), Seat('gemini')];
+        world.w.changed();
         final w = world.w, c = world.w.current!;
         final shot = find.byType(MaterialApp).first;
         // The faces are files, so they need real time to load.
@@ -1931,8 +1935,8 @@ void main() {
         add('chatgpt', 'Start with one clear offer: 20% off tune-ups all day. Claude can write the flyer while Gemini checks local prices.');
         add('claude', "The flyer is ready. It's in Finished work on the right.");
         add('gemini', "I'd check one thing first: is 20% off enough to bring people in?");
-        for (final title in ['Sale flyer', 'Sale plan']) {
-          w.docs.add(Doc(title: title, content: const [{'insert': 'Words\n'}], chat: c.id, made: DateTime(2026, 12, 25, 19, 40)));
+        for (final (title, by) in [('Sale flyer', 'claude'), ('Sale plan', 'chatgpt')]) {
+          w.docs.add(Doc(title: title, content: const [{'insert': 'Words\n'}], chat: c.id, by: by, made: DateTime(2026, 12, 25, 19, 40)));
         }
         w.changed();
         await tester.pumpAndSettle();
@@ -1946,6 +1950,7 @@ void main() {
           await expectLater(shot, matchesGoldenFile('pictures/field-list.png'));
         }
         await close(tester, world);
+        debugDefaultTargetPlatformOverride = null;
       });
     }
   });
@@ -2462,6 +2467,8 @@ void main() {
       final world = await open(tester, signIn: true);
       await say(tester, world, 'First chat');
       final first = world.w.current!;
+      expect(find.byKey(const Key('askAgain-0')), findsNothing, reason: 'only the words, as on the approved home page');
+      await tap(tester, find.byKey(const Key('mine-0')));
       expect(find.byKey(const Key('askAgain-0')), findsOneWidget);
       world.w.newChat();
       await tester.pumpAndSettle();

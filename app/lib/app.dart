@@ -200,12 +200,6 @@ class _Shell extends StatelessWidget {
       ),
       body: SafeArea(
         child: Column(children: [
-          // With large letters on a small phone, the note scrolls and leaves room for the rest.
-          if (session.practice)
-            ConstrainedBox(
-              constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * .4),
-              child: SingleChildScrollView(child: _Banner(keys ? t.testCopyKeys : t.testCopy)),
-            ),
           Expanded(
             child: Center(
               child: SingleChildScrollView(
@@ -519,19 +513,6 @@ class _Quote extends StatelessWidget {
           if (icon != null) ...[Icon(icon), const SizedBox(width: 10)],
           Expanded(child: SelectableText(text)),
         ]),
-      );
-}
-
-class _Banner extends StatelessWidget {
-  const _Banner(this.text);
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Container(
-        width: double.infinity,
-        color: const Color(0xFFFFF4D9),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-        child: Text(text, textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFF3B3018))),
       );
 }
 

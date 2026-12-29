@@ -4,6 +4,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import 'ai.dart';
 import 'export.dart';
 import 'models.dart';
 import 'ui.dart';
@@ -61,17 +62,19 @@ class WorkList extends StatelessWidget {
         ]),
         if (work.isEmpty) Text(t.noWork),
         for (final d in work)
-          ListTile(
+          _Boxed(ListTile(
             key: Key('work-${d.id}'),
-            contentPadding: EdgeInsets.zero,
+            dense: true,
+            contentPadding: const EdgeInsetsDirectional.only(start: 12),
+            horizontalTitleGap: 10,
             leading: const Icon(Icons.description_outlined),
-            title: Text(d.title.isEmpty ? t.untitled : d.title, maxLines: 2, overflow: TextOverflow.ellipsis),
-            subtitle: Text(whenWords(context, d.made)),
+            title: Text(d.title.isEmpty ? t.untitled : d.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15)),
+            subtitle: Text([if (d.by.isNotEmpty) aiById(d.by).name, whenWords(context, d.made)].join(' · ')),
             onTap: () => onOpen(d),
             trailing: PopupMenuButton<String>(
               key: Key('download-${d.id}'),
               tooltip: t.download,
-              icon: const Icon(Icons.download),
+              icon: const Icon(Icons.vertical_align_bottom),
               onSelected: (v) async {
                 switch (v) {
                   case 'email':
@@ -95,10 +98,11 @@ class WorkList extends StatelessWidget {
                 PopupMenuItem(value: 'delete', child: Text(t.delete)),
               ],
             ),
-          ),
+          )),
         if (overEightInches(context) && work.length <= roomForSources) ...[
-          const Divider(height: 32),
+          const SizedBox(height: 16),
           heading(context, t.sources),
+          const SizedBox(height: 8),
           SourceList(w, onFile: onFile),
         ],
       ]),
@@ -117,25 +121,49 @@ class SourceList extends StatelessWidget {
     final t = T.of(context);
     final files = sourceFiles(w);
     final remember = w.settings.instructions.trim();
+    Widget row(IconData icon, String title, String words, VoidCallback? go, {String? key}) => _Boxed(ListTile(
+          key: key == null ? null : Key(key),
+          dense: true,
+          contentPadding: const EdgeInsets.symmetric(horizontal: 12),
+          horizontalTitleGap: 10,
+          leading: Icon(icon),
+          title: Text(title, style: const TextStyle(fontSize: 15)),
+          subtitle: Text(words, maxLines: 2, overflow: TextOverflow.ellipsis),
+          onTap: go,
+        ));
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      if (files.isEmpty && remember.isEmpty) Text(t.noSources, style: soft(context)),
-      for (final f in files)
-        ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: Icon(f.mime.startsWith('image/') ? Icons.image_outlined : Icons.attach_file),
-          title: Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
-          onTap: () => showSource(context, f, onFile),
-        ),
-      if (remember.isNotEmpty)
-        ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: const Icon(Icons.psychology_outlined),
-          title: Text(t.memory),
-          subtitle: Text(remember, maxLines: 2, overflow: TextOverflow.ellipsis),
-          onTap: () => showPanel(context, t.memory, (_) => SelectableText(remember)),
-        ),
+      row(Icons.folder_outlined, t.files, files.isEmpty ? t.noSources : files.map((f) => f.name).join(', '), files.isEmpty
+          ? null
+          : () => showPanel(context, t.files, width: 480, (panel) => Column(children: [
+                for (final f in files)
+                  ListTile(
+                    leading: Icon(f.mime.startsWith('image/') ? Icons.image_outlined : Icons.attach_file),
+                    title: Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    onTap: () => showSource(panel, f, (f) {
+                      Navigator.pop(panel);
+                      onFile(f);
+                    }),
+                  ),
+              ])), key: 'sourceFiles'),
+      if (remember.isNotEmpty) row(Icons.person_outline, t.memory, remember, () => showPanel(context, t.memory, (_) => SelectableText(remember))),
     ]);
   }
+}
+
+/// A row with a thin line around it, as on the approved home page.
+class _Boxed extends StatelessWidget {
+  const _Boxed(this.child);
+  final Widget child;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 8),
+        child: Material(
+          color: Theme.of(context).colorScheme.surface,
+          clipBehavior: Clip.antiAlias,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: BorderSide(color: Theme.of(context).colorScheme.outlineVariant)),
+          child: child,
+        ),
+      );
 }
 
 Future<void> showSources(BuildContext context, Workspace w, ValueChanged<Attachment> onFile) => showPanel(
