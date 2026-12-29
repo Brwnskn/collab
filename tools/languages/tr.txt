@@ -583,6 +583,7 @@
 595|Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.
 596|Bu yapay zekâların renkleri birbirine benziyor. Onları ayırt edebilmek için birine başka bir renk seç.
 597|Bu renk yalnızca şimdilik geçerli. Bu sohbetten çıktığında yapay zekâ kendi rengine döner.
+609|Gizliliğine saygı duyuyoruz, bu yüzden sohbetlerini de yedeklerini de saklamıyoruz. Bu cihazı kaybedersen ve kendi yedeğin yoksa sohbetlerin kaybolur.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

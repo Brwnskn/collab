@@ -589,5 +589,6 @@
   "gallery": "Galeria",
   "galleryEmpty": "Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.",
   "copyPictures": "Tylko obrazy i diagramy, jako pliki",
-  "pictureCopied": "Obraz został skopiowany. Możesz go teraz wkleić."
+  "pictureCopied": "Obraz został skopiowany. Możesz go teraz wkleić.",
+  "noBackups": "Szanujemy twoją prywatność, dlatego nie przechowujemy twoich czatów ani kopii zapasowych. Jeśli stracisz to urządzenie i nie masz własnej kopii, stracisz też czaty."
 }

@@ -589,5 +589,6 @@
   "gallery": "Galeri",
   "galleryEmpty": "Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.",
   "copyPictures": "Yalnızca resimler ve diyagramlar, dosya olarak",
-  "pictureCopied": "Resim kopyalandı. Şimdi yapıştırabilirsin."
+  "pictureCopied": "Resim kopyalandı. Şimdi yapıştırabilirsin.",
+  "noBackups": "Gizliliğine saygı duyuyoruz, bu yüzden sohbetlerini de yedeklerini de saklamıyoruz. Bu cihazı kaybedersen ve kendi yedeğin yoksa sohbetlerin kaybolur."
 }

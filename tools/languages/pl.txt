@@ -587,6 +587,7 @@
 595|W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.
 596|Te AI mają podobne kolory. Wybierz inny kolor dla jednego z nich, żeby łatwo je odróżnić.
 597|Ten kolor jest tylko na teraz. Po wyjściu z tego czatu AI wróci do swojego koloru.
+609|Szanujemy twoją prywatność, dlatego nie przechowujemy twoich czatów ani kopii zapasowych. Jeśli stracisz to urządzenie i nie masz własnej kopii, stracisz też czaty.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

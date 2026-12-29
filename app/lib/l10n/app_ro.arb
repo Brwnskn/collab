@@ -589,5 +589,6 @@
   "gallery": "Galerie",
   "galleryEmpty": "Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.",
   "copyPictures": "Doar imaginile și diagramele, ca fișiere",
-  "pictureCopied": "Imaginea a fost copiată. O poți lipi acum."
+  "pictureCopied": "Imaginea a fost copiată. O poți lipi acum.",
+  "noBackups": "Îți respectăm confidențialitatea, așa că nu păstrăm nici conversațiile, nici copiile tale de rezervă. Dacă pierzi acest dispozitiv și nu ai propria copie, conversațiile tale se pierd."
 }

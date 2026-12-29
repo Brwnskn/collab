@@ -589,5 +589,6 @@
   "gallery": "Galerija",
   "galleryEmpty": "Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.",
   "copyPictures": "Tikai attēli un diagrammas, kā faili",
-  "pictureCopied": "Attēls ir nokopēts. Tagad vari to ielīmēt."
+  "pictureCopied": "Attēls ir nokopēts. Tagad vari to ielīmēt.",
+  "noBackups": "Mēs cienām tavu privātumu, tāpēc neglabājam ne tavus čatus, ne dublējumus. Ja pazaudēsi šo ierīci un tev nebūs sava dublējuma, čati būs zuduši."
 }

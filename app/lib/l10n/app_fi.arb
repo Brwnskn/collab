@@ -589,5 +589,6 @@
   "gallery": "Galleria",
   "galleryEmpty": "Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.",
   "copyPictures": "Vain kuvat ja kaaviot tiedostoina",
-  "pictureCopied": "Kuva on kopioitu. Voit nyt liittää sen."
+  "pictureCopied": "Kuva on kopioitu. Voit nyt liittää sen.",
+  "noBackups": "Kunnioitamme yksityisyyttäsi, joten emme säilytä keskustelujasi emmekä varmuuskopioitasi. Jos kadotat tämän laitteen eikä sinulla ole omaa varmuuskopiota, keskustelusi katoavat."
 }

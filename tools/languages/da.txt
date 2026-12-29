@@ -587,6 +587,7 @@
 595|Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 596|Disse AI’er har farver, der ligner hinanden. Vælg en anden farve til en af dem, så du kan kende forskel.
 597|Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen.
+609|Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

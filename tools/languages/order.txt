@@ -606,3 +606,4 @@ gallery
 galleryEmpty
 copyPictures
 pictureCopied
+noBackups

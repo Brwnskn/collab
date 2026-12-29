@@ -524,6 +524,8 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               pick(t.textSize, s.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) => s.textSize = v),
               heading(context, t.privacy),
               Text(t.privacyBody),
+              const SizedBox(height: 8),
+              Text(t.noBackups),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () => makeBackup(context, w), child: Text(t.backUp)),
                 OutlinedButton(key: const Key('cloudBackup'), onPressed: () => makeBackup(context, w, note: '${t.cloudNote}\n\n${t.backupNote}'), child: Text(t.cloudBackup)),
@@ -558,7 +560,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
 
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
-  final password = await askText(context, t.backUp, secret: true, note: note ?? t.backupNote);
+  final password = await askText(context, t.backUp, secret: true, note: '${t.noBackups}\n\n${note ?? t.backupNote}');
   if (password == null || password.length < 8) {
     if (password != null && context.mounted) tell(context, t.passwordShort);
     return;

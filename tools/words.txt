@@ -534,3 +534,4 @@ gallery|Gallery|Galerie
 galleryEmpty|There are no pictures yet. Pictures you add and pictures the AIs make will show here.|Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.
 copyPictures|Only the pictures and diagrams, as files|Nur die Bilder und Diagramme, als Dateien
 pictureCopied|The picture is copied. You can paste it now.|Das Bild ist kopiert. Du kannst es jetzt einfügen.
+noBackups|We respect your privacy, so we do not store your chats or your backups. If you lose this device and have no backup of your own, your chats are gone.|Wir respektieren deine Privatsphäre, deshalb speichern wir weder deine Chats noch deine Sicherungen. Wenn du dieses Gerät verlierst und keine eigene Sicherung hast, sind deine Chats weg.

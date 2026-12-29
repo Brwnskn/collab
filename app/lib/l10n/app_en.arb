@@ -1037,5 +1037,6 @@
   "gallery": "Gallery",
   "galleryEmpty": "There are no pictures yet. Pictures you add and pictures the AIs make will show here.",
   "copyPictures": "Only the pictures and diagrams, as files",
-  "pictureCopied": "The picture is copied. You can paste it now."
+  "pictureCopied": "The picture is copied. You can paste it now.",
+  "noBackups": "We respect your privacy, so we do not store your chats or your backups. If you lose this device and have no backup of your own, your chats are gone."
 }

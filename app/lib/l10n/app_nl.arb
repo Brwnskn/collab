@@ -589,5 +589,6 @@
   "gallery": "Galerij",
   "galleryEmpty": "Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.",
   "copyPictures": "Alleen de afbeeldingen en diagrammen, als bestanden",
-  "pictureCopied": "De afbeelding is gekopieerd. Je kunt die nu plakken."
+  "pictureCopied": "De afbeelding is gekopieerd. Je kunt die nu plakken.",
+  "noBackups": "We respecteren je privacy, daarom bewaren we je chats en je back-ups niet. Als je dit apparaat kwijtraakt en zelf geen back-up hebt, ben je je chats kwijt."
 }

@@ -589,5 +589,6 @@
   "gallery": "Galerie",
   "galleryEmpty": "Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.",
   "copyPictures": "Seulement les images et les schémas, en fichiers",
-  "pictureCopied": "L’image est copiée. Tu peux la coller maintenant."
+  "pictureCopied": "L’image est copiée. Tu peux la coller maintenant.",
+  "noBackups": "Nous respectons ta vie privée, c’est pourquoi nous ne conservons ni tes discussions ni tes sauvegardes. Si tu perds cet appareil et que tu n’as pas ta propre sauvegarde, tes discussions sont perdues."
 }

@@ -589,5 +589,6 @@
   "gallery": "Galerija",
   "galleryEmpty": "Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.",
   "copyPictures": "Samo slike i dijagrami, kao datoteke",
-  "pictureCopied": "Slika je kopirana. Sada je možeš zalijepiti."
+  "pictureCopied": "Slika je kopirana. Sada je možeš zalijepiti.",
+  "noBackups": "Poštujemo tvoju privatnost, zato ne spremamo ni tvoje razgovore ni tvoje sigurnosne kopije. Ako izgubiš ovaj uređaj, a nemaš vlastitu kopiju, razgovori su izgubljeni."
 }

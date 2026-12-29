@@ -589,5 +589,6 @@
   "gallery": "Galleri",
   "galleryEmpty": "Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.",
   "copyPictures": "Kun billeder og diagrammer, som filer",
-  "pictureCopied": "Billedet er kopieret. Du kan sætte det ind nu."
+  "pictureCopied": "Billedet er kopieret. Du kan sætte det ind nu.",
+  "noBackups": "Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk."
 }

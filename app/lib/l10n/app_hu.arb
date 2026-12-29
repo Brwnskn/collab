@@ -589,5 +589,6 @@
   "gallery": "Galéria",
   "galleryEmpty": "Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.",
   "copyPictures": "Csak a képek és az ábrák, fájlként",
-  "pictureCopied": "A kép másolva. Most már beillesztheted."
+  "pictureCopied": "A kép másolva. Most már beillesztheted.",
+  "noBackups": "Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek."
 }

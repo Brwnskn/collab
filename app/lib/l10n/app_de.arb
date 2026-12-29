@@ -589,5 +589,6 @@
   "gallery": "Galerie",
   "galleryEmpty": "Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.",
   "copyPictures": "Nur die Bilder und Diagramme, als Dateien",
-  "pictureCopied": "Das Bild ist kopiert. Du kannst es jetzt einfügen."
+  "pictureCopied": "Das Bild ist kopiert. Du kannst es jetzt einfügen.",
+  "noBackups": "Wir respektieren deine Privatsphäre, deshalb speichern wir weder deine Chats noch deine Sicherungen. Wenn du dieses Gerät verlierst und keine eigene Sicherung hast, sind deine Chats weg."
 }

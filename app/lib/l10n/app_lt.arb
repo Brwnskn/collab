@@ -589,5 +589,6 @@
   "gallery": "Galerija",
   "galleryEmpty": "Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.",
   "copyPictures": "Tik paveikslėliai ir schemos, kaip failai",
-  "pictureCopied": "Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti."
+  "pictureCopied": "Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti.",
+  "noBackups": "Gerbiame tavo privatumą, todėl nesaugome nei tavo pokalbių, nei atsarginių kopijų. Jei prarasi šį įrenginį ir neturėsi savo kopijos, pokalbiai dings."
 }

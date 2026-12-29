@@ -589,5 +589,6 @@
   "gallery": "Galeria",
   "galleryEmpty": "Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.",
   "copyPictures": "Só as imagens e os diagramas, como ficheiros",
-  "pictureCopied": "A imagem foi copiada. Já a podes colar."
+  "pictureCopied": "A imagem foi copiada. Já a podes colar.",
+  "noBackups": "Respeitamos a tua privacidade, por isso não guardamos os teus chats nem as tuas cópias de segurança. Se perderes este dispositivo e não tiveres a tua própria cópia, os teus chats perdem-se."
 }

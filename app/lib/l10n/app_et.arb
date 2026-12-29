@@ -589,5 +589,6 @@
   "gallery": "Galerii",
   "galleryEmpty": "Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.",
   "copyPictures": "Ainult pildid ja joonised, failidena",
-  "pictureCopied": "Pilt on kopeeritud. Nüüd saad selle kleepida."
+  "pictureCopied": "Pilt on kopeeritud. Nüüd saad selle kleepida.",
+  "noBackups": "Me austame sinu privaatsust, seepärast ei hoia me sinu vestlusi ega varukoopiaid. Kui kaotad selle seadme ja sul ei ole oma varukoopiat, on vestlused kadunud."
 }

@@ -589,5 +589,6 @@
   "gallery": "Gailearaí",
   "galleryEmpty": "Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.",
   "copyPictures": "Na pictiúir agus na léaráidí amháin, mar chomhaid",
-  "pictureCopied": "Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois."
+  "pictureCopied": "Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.",
+  "noBackups": "Tá meas againn ar do phríobháideachas, mar sin ní stórálaimid do chomhráite ná do chúltacaí. Má chailleann tú an gléas seo agus mura bhfuil do chúltaca féin agat, beidh do chomhráite caillte."
 }

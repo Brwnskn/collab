@@ -589,5 +589,6 @@
   "gallery": "Galéria",
   "galleryEmpty": "Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.",
   "copyPictures": "Iba obrázky a diagramy, ako súbory",
-  "pictureCopied": "Obrázok je skopírovaný. Teraz ho môžeš vložiť."
+  "pictureCopied": "Obrázok je skopírovaný. Teraz ho môžeš vložiť.",
+  "noBackups": "Rešpektujeme tvoje súkromie, preto neukladáme tvoje čety ani zálohy. Ak o toto zariadenie prídeš a nemáš vlastnú zálohu, prídeš aj o čety."
 }

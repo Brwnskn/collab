@@ -589,5 +589,6 @@
   "gallery": "Galerija",
   "galleryEmpty": "Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.",
   "copyPictures": "Samo slike in diagrami, kot datoteke",
-  "pictureCopied": "Slika je kopirana. Zdaj jo lahko prilepiš."
+  "pictureCopied": "Slika je kopirana. Zdaj jo lahko prilepiš.",
+  "noBackups": "Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni."
 }

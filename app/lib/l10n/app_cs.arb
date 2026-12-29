@@ -589,5 +589,6 @@
   "gallery": "Galerie",
   "galleryEmpty": "Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.",
   "copyPictures": "Jen obrázky a diagramy, jako soubory",
-  "pictureCopied": "Obrázek je zkopírovaný. Teď ho můžeš vložit."
+  "pictureCopied": "Obrázek je zkopírovaný. Teď ho můžeš vložit.",
+  "noBackups": "Respektujeme tvoje soukromí, proto neukládáme tvoje chaty ani zálohy. Pokud o toto zařízení přijdeš a nemáš vlastní zálohu, přijdeš i o chaty."
 }
