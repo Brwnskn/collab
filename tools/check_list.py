@@ -1,0 +1,31 @@
+"""Carl's one list, checked against the code. Every build prints it first, so nothing can be left out without being seen.
+A line counts as IN only when the code has it (tools/check_fixes.py) or an automatic test carries its number, written as LIST-23.
+Nobody can tick a line by hand here. With --all it fails while anything is missing. IN means the code is there, not that Carl has seen it work."""
+import csv, pathlib, re, sys
+sys.argv, args = [sys.argv[0], '.', '.'], sys.argv[1:]
+root = pathlib.Path(__file__).resolve().parent.parent
+source = (root / 'tools/check_fixes.py').read_text().split('old, new = ')[0]
+space = {}
+exec(compile(source, 'check_fixes.py', 'exec'), space)
+CODE = {name: f for name, f in space['CHECKS']}
+# Lines whose code was written before this list was tied to the tests.
+KNOWN = {
+    1: ['Three sections on a tablet held sideways', 'The yellow test bar is gone'], 2: ['Google no longer listens on Android', 'The app has its own ear and voice'],
+    3: ['Talk has its own button'], 5: ['The app has its own ear and voice'], 6: ['Search rule for every AI with a key', 'Free AIs that can search'],
+    7: ['When one AI fails, the others still answer'], 8: ['A pull-out list of AIs'], 9: ['Add any AI'], 11: ['"I already have an account" works'],
+    12: ['The Round Table shows on tablets'], 13: ['No practice answers in a finished app', 'The pretend ad is gone'],
+    57: ['No Lead AI: no label and no button', 'Each AI answers you'], 58: ['A button to question one AI', 'A button to accept the answer that counts'],
+    59: ['Every AI shows its sources, or says it has none'], 60: ['No tester code in any build'], 61: ['Free for everyone until you start selling'],
+    62: ['A message about the price on the day you start selling'],
+}
+tests = ''.join(p.read_text(errors='ignore') for d in ('app/test', 'app/integration_test', 'server/test', 'calls/test') for p in (root / d).rglob('*') if p.suffix in ('.dart', '.js'))
+tagged = {int(n) for n in re.findall(r'LIST-(\d+)\b', tests)}
+missing, waiting = [], []
+for r in csv.DictReader(open(root / 'records/TODO.csv')):
+    no = int(r['no'])
+    here = no in tagged or (no in KNOWN and all(CODE[k](root) for k in KNOWN[no]))
+    print(f"{'IN     ' if here else 'NOT IN ' if r['group'].startswith('Not built') else 'LOOK   '} {no:3}  {r['what']}")
+    if not here:
+        (missing if r['group'].startswith('Not built') else waiting).append(no)
+print(f'\n{len(missing)} NOT IN. {len(waiting)} more need Carl, somebody else or a check on a device.')
+sys.exit(1 if missing and '--all' in args else 0)
