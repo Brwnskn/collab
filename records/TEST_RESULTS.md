@@ -37,3 +37,12 @@ A test that was not run is not a pass. Newest first.
 - Android and Windows code compiles with the video engine in it.
 - NOT tested: a phone or tablet, a real camera, two homes. The test copy has no server, so its call window says that calls don't work yet.
 - Before the server is switched on: the privacy text still says no call goes through B². It has to name the relay and the server's part, in 33 languages.
+
+## No lead AI, sources, no tester code, free until selling, Dec 29, 2026
+
+- Server 73 of 73. App tests and voice tests: see the App checks run of this version.
+- Every AI answers the user. Nobody sums it up by itself. Each answer is safety-checked, so there are more calls per message than before.
+- Under an answer are its links, or the sentence that it has no source.
+- The test copy has no lock any more. Whoever has the file can open it. Carl decided that.
+- SELLING = "no" on the server gives everyone everything. Taking it out starts the free limits and shows everyone the message once.
+- NOT tested: real keys, a phone or tablet.

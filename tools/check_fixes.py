@@ -40,6 +40,12 @@ CHECKS = [
     ('Permission for the camera on Apple', has('tools/make_apple.py', r'NSCameraUsageDescription')),
     ('The words of the call in all 33 languages', lambda r: sum('"callHangUp"' in p.read_text() for p in (r / 'app/lib/l10n').glob('app_*.arb')) == 33),
     ("The server's part of the call", has('server/src/calls.js', r'class Room')),
+    ('No Lead AI: no label and no button', lambda r: not re.search(r't\.lead\b|t\.makeLead|setLead', ''.join((r / f'app/lib/{f}.dart').read_text() for f in ('screen', 'windows', 'panels', 'workspace')))),
+    ('Each AI answers you', has('app/lib/workspace.dart', r'All AIs at this table are equal')),
+    ('Every AI shows its sources, or says it has none', has('app/lib/screen.dart', r'm\.bare\) Text\(t\.noSource')),
+    ('No tester code in any build', lambda r: 'TESTER_KEY=' not in (r / 'codemagic.yaml').read_text()),
+    ('Free for everyone until you start selling', has('server/wrangler.toml', r'SELLING = "no"')),
+    ('A message about the price on the day you start selling', has('app/lib/screen.dart', r"Key\('sellNews'\)")),
     ('Only you can mark a line as done', has('tools/check_done.py', r'.')),
 ]
 old, new = Path(sys.argv[1]), Path(sys.argv[2])

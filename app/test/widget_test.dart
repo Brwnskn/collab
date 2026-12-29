@@ -853,7 +853,7 @@ void main() {
               '/v1/check' => json({'remove': remove}),
               '/v1/active' => json(usage),
               _ => sse([
-                  {'text': sent['system'].toString().contains('supporting AI. The lead') ? 'AGREE' : reply},
+                  {'text': reply},
                   if (!cut) {'done': true, 'inTokens': 3, 'outTokens': 2},
                 ]),
             };
@@ -869,8 +869,8 @@ void main() {
     test('a message is checked first, then answered, and the server keeps the count', () async {
       final (w, seen) = await online();
       expect(await w.send('hello'), isTrue);
-      expect(seen, ['/v1/turn', '/v1/chat gpt-oss', '/v1/chat gemini-flash', '/v1/chat mistral-small', '/v1/check']);
-      expect(w.current!.messages.map((m) => m.text), ['hello', 'Hello there']);
+      expect(seen, ['/v1/turn', '/v1/chat gpt-oss', '/v1/chat gemini-flash', '/v1/chat mistral-small', '/v1/check', '/v1/check', '/v1/check'], reason: 'every answer is checked');
+      expect(w.current!.messages.map((m) => m.text), ['hello', 'Hello there', 'Hello there', 'Hello there']);
       expect(w.usage.messages, 7);
       seen.clear();
       await w.combine();
@@ -994,15 +994,12 @@ void main() {
       expect(await again(), TesterStep.ended);
     });
 
-    test('a code from the real code page works with the key in the build', () async {
-      final key = RegExp(r'TESTER_KEY=(\S+)').firstMatch(File('../.github/workflows/android-test-copy.yml').readAsStringSync())![1]!;
-      expect(File('../.github/workflows/linux-test-copy.yml').readAsStringSync(), contains('LOCK: TESTER_KEY=$key\n'));
-      expect(File('../.github/workflows/windows-test-copy.yml').readAsStringSync(), contains('build windows --release --dart-define=PRACTICE=true --dart-define=TESTER_KEY=$key\n'));
-      final lock = TesterLock(MemoryStore(), publicKey: key, deviceId: () async => phone, clock: () => DateTime(2026, 12, 25));
-      await lock.begin();
-      addTearDown(lock.dispose);
-      expect(lock.number, 'QXGT-8NSD');
-      expect(await lock.enter('20270108.OQ3GuKAf2JTowGo-lgC2dz6WXQ0Js_0Z5t2MUvAYZY9B-6Eu7JjqjKMorc6sXOcXI2mAb0nX3SnvbuKkqG19AA'), isTrue);
+    test('no copy is built with a tester code any more', () {
+      final builds = [File('../codemagic.yaml'), for (final f in Directory('../.github/workflows').listSync()) if (f.path.endsWith('.yml')) File(f.path)];
+      for (final f in builds) {
+        expect(f.readAsStringSync(), isNot(contains('TESTER_KEY')), reason: f.path);
+      }
+      expect(testerKey, isEmpty);
     });
 
     testWidgets('the opening screen shows first, then the lock, then the app', (tester) async {
