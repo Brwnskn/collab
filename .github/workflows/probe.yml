@@ -21,18 +21,13 @@ jobs:
               print('MODEL', m['id'], '|', m['name'], '|', p.get('prompt'), p.get('completion'), '|', m.get('expiration_date'), '|', (m.get('description') or '').replace('\n', ' ')[:90])
           P
           try() { echo "TRY $1 $(curl -s -o out.txt -w '%{http_code}' -m 20 -H 'authorization: Bearer made-up' -H 'content-type: application/json' ${2:+-d "$2"} "$1") $(head -c 160 out.txt | tr '\n' ' ')"; }
-          B='{"model":"x","messages":[{"role":"user","content":"hi"}]}'
-          try https://api.ai21.com/studio/v1/models
+          curl -s -m 20 https://api.publicai.co/v1/models | python3 -c "import json,sys; [print('PUBLIC', m['id'], m.get('owned_by')) for m in json.load(sys.stdin)['data']]"
+          curl -s -m 20 https://integrate.api.nvidia.com/v1/models | python3 -c "import json,sys; print('NVIDIA', ' '.join(m['id'] for m in json.load(sys.stdin)['data']))"
+          curl -s -m 20 https://api.inceptionlabs.ai/v1/models | python3 -c "import json,sys; print('INCEPTION', ' '.join(m['id'] for m in json.load(sys.stdin)['data']))"
+          B='{"model":"swiss-ai/apertus-8b-instruct","messages":[{"role":"user","content":"hi"}]}'
+          try https://api.publicai.co/v1/chat/completions "$B"
+          try https://api.arcee.ai/api/v1/chat/completions "$B"
+          try https://inference.poolside.ai/v1/chat/completions "$B"
+          try https://api.inceptionlabs.ai/v1/chat/completions "$B"
           try https://api.ai21.com/studio/v1/chat/completions "$B"
-          try https://api.mistral.ai/v1/models
-          try https://api.z.ai/api/paas/v4/chat/completions "$B"
-          try https://api.z.ai/api/paas/v4/models
-          try https://api.inceptionlabs.ai/v1/models
-          try https://api.poolside.ai/v1/models
-          try https://inference.poolside.ai/v1/models
-          try https://integrate.api.nvidia.com/v1/models
-          try https://api.publicai.co/v1/models
-          try https://api.reka.ai/v1/models
-          try https://api.arcee.ai/api/v1/models
-          try https://api.writer.com/v1/models
-          try https://api.cloudflare.com/client/v4/accounts/0123456789abcdef0123456789abcdef/ai/v1/chat/completions "$B"
+          for u in https://platform.publicai.co https://chat.publicai.co https://studio.ai21.com/account/api-key https://platform.inceptionlabs.ai https://platform.poolside.ai https://platform.arcee.ai; do try $u; done
