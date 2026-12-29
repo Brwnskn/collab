@@ -1031,11 +1031,12 @@ class Workspace extends ChangeNotifier {
   }
 
   /// True, with the reason in [blockedBy], when the free plan is used up. Someone in crisis is never cut off.
-  bool _overLimit(Chat c) {
+  /// A team job starts with [message] false: it is work that goes on, not a new message.
+  bool _overLimit(Chat c, {bool message = true}) {
     if (paid || c.crisis) return false;
     if (usage.secondsLeft <= 0) {
       blockedBy = 'hours';
-    } else if (usage.messagesLeft <= 0) {
+    } else if (message && usage.messagesLeft <= 0) {
       blockedBy = 'messages';
     }
     if (blockedBy == null) return false;
