@@ -46,6 +46,10 @@ CHECKS = [
     ('No tester code in any build', lambda r: 'TESTER_KEY=' not in (r / 'codemagic.yaml').read_text()),
     ('Free for everyone until you start selling', has('server/wrangler.toml', r'SELLING = "no"')),
     ('A message about the price on the day you start selling', has('app/lib/screen.dart', r"Key\('sellNews'\)")),
+    ('A button to question one AI', has('app/lib/screen.dart', r"askBack-")),
+    ('A button to accept the answer that counts', has('app/lib/screen.dart', r"accept-")),
+    ('The same suggestion is asked only once', has('app/lib/workspace.dart', r'_fresh\(c, proposals\)')),
+    ('Grok and MiniMax are understood when they refuse a key', has('app/lib/ai.dart', r'2049')),
     ('Only you can mark a line as done', has('tools/check_done.py', r'.')),
 ]
 old, new = Path(sys.argv[1]), Path(sys.argv[2])

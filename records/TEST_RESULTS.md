@@ -51,6 +51,6 @@ A test that was not run is not a pass. Newest first.
 
 - Started, signed up, asked, questioned one AI, accepted an answer, plan, settings, plans, Help, AI list, colors, a bot, a private talk, a team job, the mixer, the editor, a crisis message, saving a PDF. 5 of 5 parts pass. 29 pictures looked at in small size.
 - The answers in this run are practice answers, because no real key is in the test.
-- A made-up key went to every company behind the AIs. The seven main ones and the 35 in the list were reached. 32 of the 35 said the key is wrong; Grok and MiniMax said it in their own way (fixed); Typhoon said its limit was reached.
+- A made-up key went to every company behind the AIs. The seven main ones and the 35 in the list were reached. In the first run 32 of the 35 said the key is wrong, Grok and MiniMax said it in their own way, and Typhoon was at its limit. After the fix all 35 are understood.
 - Found by this and fixed: the same suggestion came up once for each AI; Llama could start with a model that only watches; Grok's and MiniMax's refusals were not understood.
 - NOT tested: a phone or tablet, a real key, a real microphone.
