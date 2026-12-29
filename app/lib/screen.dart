@@ -63,6 +63,14 @@ class _MainScreenState extends State<MainScreen> {
   final _files = <Attachment>[];
   String? _to;
 
+  /// The AI whose answer the user is questioning. The next message goes to it alone.
+  String? _asked;
+
+  void _askBack(String ai) {
+    setState(() => _asked = ai);
+    _messageFocus.requestFocus();
+  }
+
   /// The AI whose own conversation is open. Null shows the whole group.
   String? _window;
 
@@ -318,6 +326,7 @@ class _MainScreenState extends State<MainScreen> {
       _private = null;
       _drafts.clear();
       _to = null;
+      _asked = null;
       _stick = true;
       _far = false;
     }
@@ -366,7 +375,8 @@ class _MainScreenState extends State<MainScreen> {
     final chat = w.current!;
     final alone = _private;
     final said = alone == null ? chat.messages : (chat.privates[alone] ?? const <Message>[]);
-    final to = chat.seats.any((s) => s.ai == _to) ? _to : null;
+    final one = _asked ?? _to;
+    final to = chat.seats.any((s) => s.ai == one) ? one : null;
     _stick = true;
     final sending = alone == null ? w.send(words, to: to, files: files, way: way) : w.sendPrivate(alone, words, files: files, way: way == 'picture' ? '' : way);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
@@ -376,6 +386,7 @@ class _MainScreenState extends State<MainScreen> {
     setState(() {
       _files.clear();
       _way = '';
+      _asked = null;
     });
     final sent = await sending;
     if (!mounted || sent) return;
@@ -1606,6 +1617,12 @@ class _MainScreenState extends State<MainScreen> {
                 for (final p in m.proposals) ProposalCard(w, c, p),
                 if (done && m.text.isNotEmpty)
                   _under(context, color, [
+                    if (!alone && m.problem == null && c.seats.any((s) => s.ai == m.who)) ...[
+                      TextButton(key: Key('askBack-${m.who}'), onPressed: w.busy ? null : () => _askBack(m.who), child: Text(t.askBack(m.name))),
+                      m.accepted
+                          ? TextButton.icon(key: Key('accept-${m.who}'), onPressed: () => w.accept(c, m), icon: const Icon(Icons.check_circle, size: 18), label: Text(t.acceptedIt))
+                          : TextButton(key: Key('accept-${m.who}'), onPressed: () => w.accept(c, m), child: Text(t.acceptIt)),
+                    ],
                     if (speech.works) TextButton(onPressed: () => _read([m]), child: Text(t.listen)),
                     TextButton(onPressed: () => _toEditor(m.text), child: Text(t.toEditor)),
                     CopyButton(m.text),
@@ -1715,7 +1732,15 @@ class _MainScreenState extends State<MainScreen> {
                 // Enter sends. Shift and Enter starts a new line.
                 const SingleActivator(LogicalKeyboardKey.enter): _send,
               },
-              child: TextField(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                if (_asked != null && _private == null)
+                  InputChip(
+                    key: const Key('asked'),
+                    label: Text(t.askBack(aiById(_asked!).name)),
+                    deleteButtonTooltipMessage: t.close,
+                    onDeleted: () => setState(() => _asked = null),
+                  ),
+                TextField(
                 key: const Key('message'),
                 controller: _message,
                 focusNode: _messageFocus,
@@ -1731,7 +1756,7 @@ class _MainScreenState extends State<MainScreen> {
                   border: InputBorder.none,
                   contentPadding: EdgeInsets.symmetric(horizontal: 4, vertical: tight ? 10 : 14),
                 ),
-              ),
+              )]),
             ),
           ),
           // Linux has no voice typing of its own to open.

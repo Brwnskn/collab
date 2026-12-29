@@ -109,6 +109,7 @@ Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toi
 Kirjoita tekoälyn nimi ja osoite ja jatka. Liitä sitten avaimesi ja napauta Testaa ja tallenna.
 ## Kaikki tekoälyt ovat tasavertaisia
 Mikään tekoäly ei johda pöytää. Jokainen vastaa sinulle ja kertoo, missä on eri mieltä muiden kanssa. Sinä vertaat, kysyt lisää ja päätät. Jokaisen vastauksen alla ovat sen lähteet tai huomautus, ettei niitä ole. Napauta Yhdistä yhdeksi vastaukseksi, niin kaikista vastauksista tulee yksi teksti.
+Vastauksen alla voit kysyä siltä tekoälyltä uudelleen tai napauttaa Hyväksy tämä vastaus, kun se on haluamasi. Tekoälyt jatkavat sitten sen pohjalta.
 ## Anna jokaiselle tekoälylle tehtävä
 Avaa valikko, napauta tekoälyn nimeä Pyöreän pöydän alla ja sitten Ohjeet. Kirjoita siihen lyhyt tehtävä, esimerkiksi ”tarkista luvut” tai ”kirjoita aloittelijoille”. Se ei ole pakollinen, ja voit muuttaa sitä milloin tahansa.
 ## Anna tekoälyjen keskustella asiasta

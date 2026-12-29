@@ -109,6 +109,7 @@ Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje j
 Napiš název AI a její adresu a pokračuj. Pak vlož svůj klíč a klepni na Vyzkoušet a uložit.
 ## Všechny AI jsou si rovny
 Žádná AI stůl nevede. Každá ti odpoví a řekne, v čem s ostatními nesouhlasí. Ty porovnáváš, ptáš se a rozhoduješ. Pod každou odpovědí jsou její zdroje, nebo poznámka, že žádné nemá. Klepnutím na Spojit do jedné odpovědi uděláš ze všech odpovědí jeden text.
+Pod odpovědí se můžeš té AI zeptat znovu, nebo klepnout na Přijmout tuto odpověď, když je to ta, kterou chceš. AI na ní pak staví.
 ## Dej každé AI úkol
 Otevři nabídku, klepni na jméno AI pod Kulatým stolem a pak na Pokyny. Napiš tam krátký úkol, třeba „kontroluj čísla“ nebo „piš pro začátečníky“. Není to nutné a kdykoli to můžeš změnit.
 ## Nech AI, ať to proberou

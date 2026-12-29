@@ -109,6 +109,7 @@ Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adr
 Upiši naziv AI i njezinu adresu pa nastavi. Zatim zalijepi svoj ključ i dodirni Isprobaj i spremi.
 ## Svi su AI-jevi jednaki
 Nijedan AI ne vodi stol. Svaki ti odgovara i kaže u čemu se ne slaže s ostalima. Ti uspoređuješ, pitaš dalje i odlučuješ. Ispod svakog odgovora su njegovi izvori ili napomena da ih nema. Dodirni Spoji u jedan odgovor da od svih odgovora dobiješ jedan tekst.
+Ispod odgovora možeš ponovno pitati taj AI ili dodirnuti Prihvati ovaj odgovor kad je to onaj koji želiš. AI-jevi zatim grade na njemu.
 ## Svakoj AI daj zadatak
 Otvori izbornik, dodirni ime AI ispod Okruglog stola, a zatim Upute. Ondje upiši kratak zadatak, na primjer „provjeravaj brojke” ili „piši za početnike”. Nije obavezno, a možeš ga promijeniti kad god želiš.
 ## Pusti AI da rasprave

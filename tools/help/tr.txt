@@ -109,6 +109,7 @@ Eksik bir yapay zekâ mı var? Şirketinin uygulamalar için OpenAI’ninki gibi
 Yapay zekânın adını ve adresini yaz ve devam et. Sonra anahtarını yapıştır ve Test et ve kaydet düğmesine dokun.
 ## Tüm yapay zekâlar eşittir
 Masayı hiçbir yapay zekâ yönetmez. Her biri sana yanıt verir ve diğerleriyle nerede aynı fikirde olmadığını söyler. Sen karşılaştırır, yeniden sorar ve karar verirsin. Her yanıtın altında kaynakları ya da kaynağı olmadığını söyleyen bir not vardır. Tüm yanıtlardan tek bir metin yapmak için Tek yanıtta birleştir düğmesine dokun.
+Bir yanıtın altında o yapay zekâya yeniden sorabilir ya da istediğin yanıt buysa Bu yanıtı kabul et düğmesine dokunabilirsin. Yapay zekâlar bundan sonra ona dayanır.
 ## Her yapay zekâya bir iş ver
 Menüyü aç, Yuvarlak Masa’nın altında yapay zekânın adına, sonra Talimatlar’a dokun. Oraya “sayıları kontrol et” veya “yeni başlayanlar için yaz” gibi kısa bir iş yaz. Zorunlu değildir ve istediğin zaman değiştirebilirsin.
 ## Yapay zekâlar aralarında konuşsun

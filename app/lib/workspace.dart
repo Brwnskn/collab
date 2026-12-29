@@ -618,6 +618,23 @@ class Workspace extends ChangeNotifier {
     }
   }
 
+  /// The user decides which answer counts. For each question that is one, and a second tap takes it back.
+  void accept(Chat c, Message m) {
+    final at = c.messages.indexOf(m), yes = !m.accepted;
+    var from = at, to = at;
+    while (from > 0 && c.messages[from].who != 'user') {
+      from--;
+    }
+    while (to < c.messages.length && c.messages[to].who != 'user') {
+      to++;
+    }
+    for (final o in c.messages.sublist(from, to)) {
+      o.accepted = false;
+    }
+    m.accepted = yes;
+    changed(now: true);
+  }
+
   // --- Limits ---
 
   /// Counts free time only while the user is active, and pauses after 10 quiet minutes.
@@ -712,7 +729,7 @@ class Workspace extends ChangeNotifier {
   static String _line(Message m) => switch (m.who) {
         'notice' || 'dispatcher' => '',
         _ when m.text.isEmpty && m.files.isEmpty => '',
-        _ => '${m.who == 'user' ? 'User' : m.name}: ${m.text}${m.files.isEmpty ? '' : ' (files: ${m.files.map((f) => f.name).join(', ')})'}',
+        _ => '${m.who == 'user' ? 'User' : m.name}: ${m.text}${m.files.isEmpty ? '' : ' (files: ${m.files.map((f) => f.name).join(', ')})'}${m.accepted ? '\n(The user has accepted this answer of ${m.name}. Build on it.)' : ''}',
       };
 
   /// The last few messages, for a safety check.

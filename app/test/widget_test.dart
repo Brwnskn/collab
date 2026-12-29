@@ -556,6 +556,40 @@ void main() {
       expect(slow.current!.messages.length, lessThan(3));
     });
 
+    for (final size in const [Size(320, 640), Size(1400, 950)]) {
+      testWidgets('the user questions one AI and accepts one answer at ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        final w = world.w..settings.watchdog = false;
+        final c = w.current!;
+        await say(tester, world, 'Plan a bike shop sale');
+        final ai = c.messages.last.who;
+        Future<void> press(String key) async {
+          final b = find.byKey(Key(key)).last;
+          await tester.ensureVisible(b);
+          await tester.pumpAndSettle();
+          await tester.tap(b);
+          await tester.pumpAndSettle();
+        }
+
+        await press('askBack-$ai');
+        expect(find.byKey(const Key('asked')), findsOneWidget);
+        await say(tester, world, 'Where do you have that from?');
+        expect(c.messages.sublist(c.messages.length - 2).map((m) => m.who), ['user', ai], reason: 'only that AI answers');
+        expect(find.byKey(const Key('asked')), findsNothing, reason: 'the next message goes to everyone again');
+        await press('accept-$ai');
+        expect(c.messages.last.accepted, isTrue);
+        expect(find.text('You accepted this answer'), findsOneWidget);
+        await say(tester, world, 'Go on');
+        final three = c.messages.sublist(c.messages.length - 3);
+        w.accept(c, three[0]);
+        w.accept(c, three[1]);
+        expect(three.map((m) => m.accepted), [false, true, false], reason: 'one answer counts for each question');
+        expect(c.messages.where((m) => m.accepted).length, 2);
+        expect(tester.takeException(), isNull);
+        await close(tester, world);
+      });
+    }
+
     testWidgets('free for everyone until payment starts, and then a message comes once', (tester) async {
       final world = await open(tester, signIn: true);
       final w = world.w..selling = false;

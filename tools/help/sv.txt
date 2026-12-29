@@ -109,6 +109,7 @@ Saknas en AI? Om företaget har en adress för appar som fungerar som OpenAI:s k
 Skriv AI:ns namn och adress och gå vidare. Klistra sedan in din nyckel och tryck på Testa och spara.
 ## Alla AI:er är lika
 Ingen AI leder bordet. Var och en svarar dig och säger var den inte håller med de andra. Du jämför, frågar igen och bestämmer. Under varje svar finns dess källor, eller en notis om att det saknas. Tryck på Slå ihop till ett svar för att göra en text av alla svar.
+Under ett svar kan du fråga den AI:n igen, eller trycka på Godta det här svaret när det är det du vill ha. AI:erna bygger sedan vidare på det.
 ## Ge varje AI en uppgift
 Öppna menyn, tryck på AI:ns namn under Runda bordet och sedan på Instruktioner. Skriv en kort uppgift där, till exempel ”kontrollera siffrorna” eller ”skriv för nybörjare”. Det är frivilligt, och du kan ändra det när som helst.
 ## Låt AI:erna diskutera

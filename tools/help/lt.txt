@@ -109,6 +109,7 @@ Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veik
 Įrašyk DI pavadinimą ir adresą ir tęsk. Tada įklijuok savo raktą ir paliesk Išbandyti ir išsaugoti.
 ## Visi DI lygūs
 Nė vienas DI nevadovauja stalui. Kiekvienas tau atsako ir pasako, kur nesutinka su kitais. Tu lygini, klausi toliau ir sprendi. Po kiekvienu atsakymu yra jo šaltiniai arba pastaba, kad jų nėra. Bakstelėk „Sujungti į vieną atsakymą“, kad iš visų atsakymų gautum vieną tekstą.
+Po atsakymu gali to DI paklausti dar kartą arba bakstelėti „Priimti šį atsakymą“, kai jis tau tinka. Tada DI remiasi juo.
 ## Duok kiekvienam DI užduotį
 Atidaryk meniu, po Apskrituoju stalu paliesk DI vardą, tada Nurodymai. Įrašyk ten trumpą užduotį, pavyzdžiui, „tikrink skaičius“ arba „rašyk pradedantiesiems“. Tai neprivaloma, ir gali ją bet kada pakeisti.
 ## Leisk DI pasitarti

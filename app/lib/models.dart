@@ -59,6 +59,7 @@ class Message {
     List<Proposal>? proposals,
     List<Attachment>? files,
     this.bare = false,
+    this.accepted = false,
     String? id,
   })  : id = id ?? newId(),
         time = time ?? DateTime.now(),
@@ -78,11 +79,15 @@ class Message {
         proposals: _list(j['proposals'], Proposal.fromJson),
         files: _list(j['files'], Attachment.fromJson),
         bare: j['bare'] ?? false,
+        accepted: j['accepted'] ?? false,
       );
   final String id;
 
   /// An answer from the AI's memory, with no source. The screen says so.
   bool bare;
+
+  /// The user chose this answer. The AIs are told, and build on it.
+  bool accepted;
 
   /// 'user', an AI's id, or one of: watchdog, combined, review, notice, dispatcher, filter.
   final String who;
@@ -112,6 +117,7 @@ class Message {
         'sources': [for (final s in sources) s.toJson()],
         'proposals': [for (final p in proposals) p.toJson()],
         if (bare) 'bare': true,
+        if (accepted) 'accepted': true,
         'files': [for (final f in files) f.toJson()],
       };
 }
