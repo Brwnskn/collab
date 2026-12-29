@@ -376,7 +376,8 @@ Iċ-chats, il-konversazzjonijiet privati, il-bots, id-dokumenti u ċ-ċwievet ti
 1. Iftaħ is-Settings u sib Privatezza u data.
 2. Agħfas Agħmel kopja u agħżel password ta’ 8 karattri jew aktar.
 3. Żomm il-fajl f’post sigur, ’il bogħod minn dan l-apparat.
-Password mitlufa ta’ kopja ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja. Il-konversazzjonijiet privati, il-bots u x-xogħol lest qegħdin fiha.
+Password mitlufa ta’ kopja ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja. Il-konversazzjonijiet privati, il-bots u x-xogħol lest qegħdin fiha. L-app tfakkrek darba kuljum jekk ikun hemm xi ħaġa ġdida x’tikkopja.
+Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
 ## Kopja fil-cloud tiegħek stess
 Kopja li qiegħda biss fuq it-telefown tintilef mat-telefown. Iftaħ is-Settings, sib Privatezza u data u agħfas Kopja fil-cloud tiegħi. CollabRater l-ewwel isakkar il-fajl bil-password tiegħek. Imbagħad it-telefown jistaqsi fejn għandu jpoġġih. Agħżel Google Drive, OneDrive jew app oħra tal-ħażna fuq it-telefown tiegħek.
 Il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. B² ma żżomm l-ebda kopja u ma tistax tiftaħ il-fajl. Biex iġġibha lura, agħfas Ġib lura u agħżel il-fajl mill-istess post.

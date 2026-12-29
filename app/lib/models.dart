@@ -378,6 +378,11 @@ class Settings {
     ..voiceNoticeSeen = j['voiceNoticeSeen'] ?? false
     ..editorFont = j['editorFont'] ?? ''
     ..setUp = j['setUp'] ?? false
+    ..backupDay = j['backupDay'] ?? ''
+    ..backupSize = j['backupSize'] ?? 0
+    ..autoBackup = j['autoBackup'] ?? true
+    ..autoName = j['autoName'] ?? ''
+    ..autoSize = j['autoSize'] ?? 0
     ..place = j['place'] ?? '';
   int rounds = 0;
   String length = 'medium';
@@ -427,6 +432,15 @@ class Settings {
   /// True once the setup is done and an AI has really answered.
   bool setUp = false;
 
+  /// The day the app last spoke about backups or made one, and how much there was in the last one.
+  String backupDay = '';
+  int backupSize = 0;
+
+  /// Backups the app makes by itself, once it has a password: the name of its one file, and how much there was in it.
+  bool autoBackup = true;
+  String autoName = '';
+  int autoSize = 0;
+
   /// Where the user says they live: us, eu, sea or other. It decides which free keys are offered.
   String place = '';
 
@@ -465,6 +479,11 @@ class Settings {
         'voiceNoticeSeen': voiceNoticeSeen,
         'editorFont': editorFont,
         'setUp': setUp,
+        'backupDay': backupDay,
+        'backupSize': backupSize,
+        'autoBackup': autoBackup,
+        'autoName': autoName,
+        'autoSize': autoSize,
         'place': place,
       };
 }

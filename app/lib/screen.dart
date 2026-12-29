@@ -167,9 +167,18 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void initState() {
     super.initState();
-    _life = AppLifecycleListener(onHide: () {
-      if (w.ready) unawaited(w.save());
-    });
+    _life = AppLifecycleListener(
+      onInactive: () => _left = DateTime.now(),
+      onResume: () {
+        // Coming back from the camera or a file window is not a new visit.
+        if (_left != null && DateTime.now().difference(_left!) > const Duration(minutes: 5)) _remind();
+      },
+      onHide: () {
+        if (w.ready) unawaited(w.save());
+        unawaited(_conversationOver());
+      },
+    );
+    WidgetsBinding.instance.addPostFrameCallback((_) => _remind());
     w.addListener(_follow);
     _follow();
     // Finished work opens by itself, unless the user has something else on the board.
@@ -185,6 +194,21 @@ class _MainScreenState extends State<MainScreen> {
 
   /// Phones may close an app in the background at any moment, so save as soon as it leaves the screen.
   late final AppLifecycleListener _life;
+  DateTime? _left;
+
+  /// A conversation ends when the user goes to another one or leaves the app.
+  Future<void> _conversationOver() async {
+    if (await w.backUpItself(replaceBackup) || !mounted) return;
+    final t = T.of(context);
+    tell(context, '${t.autoBackup}: ${t.saveFailed}');
+  }
+
+  /// The daily word about backups. It never comes in between: not while talking, writing, waiting or in a crisis.
+  void _remind() {
+    if (!mounted || _talking || w.busy || _message.text.isNotEmpty || (w.current?.crisis ?? false)) return;
+    if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    if (w.remindOfBackup()) unawaited(askForBackup(context, w));
+  }
 
   @override
   void dispose() {
@@ -205,6 +229,7 @@ class _MainScreenState extends State<MainScreen> {
   /// Keeps up with new words, unless the user has scrolled up to read.
   void _follow() {
     if (_open != w.current) {
+      if (_open != null) unawaited(_conversationOver());
       _open = w.current;
       _window = null;
       _tableOpen = false;

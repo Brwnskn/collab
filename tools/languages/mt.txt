@@ -588,6 +588,9 @@
 596|Dawn l-IA għandhom kuluri li jixxiebhu. Agħżel kulur ieħor għal waħda minnhom, biex tkun tista’ tagħrafhom.
 597|Dan il-kulur hu għal issa biss. Meta toħroġ minn din iċ-chat, l-IA terġa’ tieħu l-kulur tagħha.
 609|Nirrispettaw il-privatezza tiegħek, għalhekk ma naħżnu la ċ-chats tiegħek u lanqas il-kopji tiegħek. Jekk titlef dan l-apparat u ma jkollokx kopja tiegħek, iċ-chats tiegħek jintilfu.
+610|Illum għadek m’għamiltx kopja. Trid tagħmilha issa? Kull kopja hija fajl ġdid, għalhekk ħassar il-qodma meta jkollok bżonn l-ispazju.
+611|Kopja awtomatika wara kull konversazzjoni
+612|Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

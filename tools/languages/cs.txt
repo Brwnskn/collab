@@ -588,6 +588,9 @@
 596|Tyto AI mají podobné barvy. Vyber pro jednu z nich jinou barvu, ať se dají snadno rozeznat.
 597|Tato barva platí jen teď. Až z tohoto chatu odejdeš, AI dostane zpět svou vlastní barvu.
 609|Respektujeme tvoje soukromí, proto neukládáme tvoje chaty ani zálohy. Pokud o toto zařízení přijdeš a nemáš vlastní zálohu, přijdeš i o chaty.
+610|Dnes ještě nemáš zálohu. Chceš ji vytvořit teď? Každá záloha je nový soubor, takže když potřebuješ místo, smaž staré.
+611|Automatická záloha po každém rozhovoru
+612|Po každém rozhovoru aplikace sama vytvoří zálohu a zamkne ji heslem k záloze. Je to jeden soubor v tomto zařízení, v Downloads/CollabRater/Backups, a každý nový nahradí předchozí. Když není dost místa, zůstane předchozí. Když o zařízení přijdeš, přijdeš i o tento soubor, proto měj kopii i jinde.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

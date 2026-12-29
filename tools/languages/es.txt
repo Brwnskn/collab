@@ -592,6 +592,9 @@
 596|Estas IA tienen colores parecidos. Elige otro color para una de ellas y así podrás distinguirlas.
 597|Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color.
 609|Respetamos tu privacidad, por eso no guardamos tus chats ni tus copias de seguridad. Si pierdes este dispositivo y no tienes tu propia copia, tus chats se pierden.
+610|Hoy no has hecho una copia de seguridad. ¿Quieres hacerla ahora? Cada copia es un archivo nuevo, así que borra las antiguas cuando necesites espacio.
+611|Copia de seguridad automática después de cada conversación
+612|Después de cada conversación, la aplicación hace sola una copia y la protege con la contraseña de la copia. Es un solo archivo en este dispositivo, en Downloads/CollabRater/Backups, y cada copia nueva reemplaza a la anterior. Si no hay espacio suficiente, se queda la anterior. Si pierdes el dispositivo, también pierdes este archivo, así que guarda una copia en otro lugar.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

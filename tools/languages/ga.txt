@@ -588,6 +588,9 @@
 596|Tá dathanna cosúla ag na IS seo. Roghnaigh dath eile do cheann acu, chun gur féidir leat iad a aithint óna chéile.
 597|Níl an dath seo ann ach anois. Nuair a fhágann tú an comhrá seo, filleann an IS ar a dath féin.
 609|Tá meas againn ar do phríobháideachas, mar sin ní stórálaimid do chomhráite ná do chúltacaí. Má chailleann tú an gléas seo agus mura bhfuil do chúltaca féin agat, beidh do chomhráite caillte.
+610|Ní dhearna tú cúltaca inniu. An bhfuil fonn ort é a dhéanamh anois? Is comhad nua gach cúltaca, mar sin scrios na seanchinn nuair a bhíonn spás uait.
+611|Cúltaca uathoibríoch tar éis gach comhrá
+612|Tar éis gach comhrá déanann an aip cúltaca uaithi féin agus cuireann sí faoi ghlas é le pasfhocal an chúltaca. Comhad amháin atá ann ar an ngléas seo, in Downloads/CollabRater/Backups, agus tagann gach ceann nua in áit an chinn roimhe. Mura bhfuil dóthain spáis ann, fanann an ceann roimhe. Má chailleann tú an gléas, cailltear an comhad seo freisin, mar sin coinnigh cóip in áit eile.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

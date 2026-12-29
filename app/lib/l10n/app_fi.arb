@@ -590,5 +590,8 @@
   "galleryEmpty": "Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.",
   "copyPictures": "Vain kuvat ja kaaviot tiedostoina",
   "pictureCopied": "Kuva on kopioitu. Voit nyt liittää sen.",
-  "noBackups": "Kunnioitamme yksityisyyttäsi, joten emme säilytä keskustelujasi emmekä varmuuskopioitasi. Jos kadotat tämän laitteen eikä sinulla ole omaa varmuuskopiota, keskustelusi katoavat."
+  "noBackups": "Kunnioitamme yksityisyyttäsi, joten emme säilytä keskustelujasi emmekä varmuuskopioitasi. Jos kadotat tämän laitteen eikä sinulla ole omaa varmuuskopiota, keskustelusi katoavat.",
+  "backupToday": "Et ole tehnyt varmuuskopiota tänään. Haluatko tehdä sen nyt? Jokainen varmuuskopio on uusi tiedosto, joten poista vanhat, kun tarvitset tilaa.",
+  "autoBackup": "Automaattinen varmuuskopio jokaisen keskustelun jälkeen",
+  "autoNote": "Jokaisen keskustelun jälkeen sovellus tekee itse varmuuskopion ja lukitsee sen varmuuskopion salasanalla. Se on yksi tiedosto tällä laitteella, kansiossa Downloads/CollabRater/Backups, ja jokainen uusi korvaa edellisen. Jos tilaa ei ole tarpeeksi, edellinen jää. Jos kadotat laitteen, myös tämä tiedosto katoaa, joten pidä kopio muuallakin."
 }

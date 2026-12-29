@@ -588,6 +588,9 @@
 596|Disse AI’er har farver, der ligner hinanden. Vælg en anden farve til en af dem, så du kan kende forskel.
 597|Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen.
 609|Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk.
+610|Du har ikke lavet en sikkerhedskopi i dag. Vil du gøre det nu? Hver kopi er en ny fil, så slet de gamle, når du mangler plads.
+611|Automatisk sikkerhedskopi efter hver samtale
+612|Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

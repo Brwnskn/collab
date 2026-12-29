@@ -62,16 +62,29 @@ class MainActivity : FlutterActivity() {
                         val folder = call.argument<String>("folder")!!
                         val content = call.argument<ByteArray>("bytes")
                         val from = call.argument<String>("path")
+                        val replace = call.argument<Boolean>("replace") ?: false
                         val type = MimeTypeMap.getSingleton().getMimeTypeFromExtension(name.substringAfterLast('.', "").lowercase())
                         work(result) {
+                            val files = MediaStore.Downloads.EXTERNAL_CONTENT_URI
+                            val old = mutableListOf<android.net.Uri>()
+                            if (replace) {
+                                // Leaves the phone some room of its own.
+                                val room = android.os.StatFs(android.os.Environment.getExternalStorageDirectory().path).availableBytes
+                                if (room < (content?.size ?: 0).toLong() + 100_000_000L) throw java.io.IOException("no room")
+                                contentResolver.query(files, arrayOf(MediaStore.MediaColumns._ID),
+                                    "${MediaStore.MediaColumns.DISPLAY_NAME} = ? AND ${MediaStore.MediaColumns.RELATIVE_PATH} = ?",
+                                    arrayOf(name, "Download/CollabRater/$folder/"), null)?.use { found ->
+                                    while (found.moveToNext()) old.add(android.content.ContentUris.withAppendedId(files, found.getLong(0)))
+                                }
+                            }
                             val about = ContentValues().apply {
-                                put(MediaStore.MediaColumns.DISPLAY_NAME, name)
+                                put(MediaStore.MediaColumns.DISPLAY_NAME, if (replace) "new $name" else name)
                                 put(MediaStore.MediaColumns.MIME_TYPE, type ?: "application/octet-stream")
                                 put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/CollabRater/$folder")
                                 put(MediaStore.MediaColumns.IS_PENDING, 1)
                             }
                             // Android itself adds a number when the name is taken.
-                            val place = contentResolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, about)!!
+                            val place = contentResolver.insert(files, about)!!
                             try {
                                 contentResolver.openOutputStream(place)!!.use { to ->
                                     if (from != null) File(from).inputStream().use { it.copyTo(to) } else to.write(content!!)
@@ -81,6 +94,10 @@ class MainActivity : FlutterActivity() {
                                 // Half a file is worse than none.
                                 contentResolver.delete(place, null, null)
                                 throw problem
+                            }
+                            if (replace) {
+                                old.forEach { contentResolver.delete(it, null, null) }
+                                contentResolver.update(place, ContentValues().apply { put(MediaStore.MediaColumns.DISPLAY_NAME, name) }, null, null)
                             }
                             true
                         }

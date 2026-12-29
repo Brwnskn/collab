@@ -376,7 +376,8 @@ Twoje czaty, rozmowy prywatne, boty, dokumenty i klucze zostają na tym urządze
 1. Otwórz Ustawienia i znajdź Prywatność i dane.
 2. Dotknij Utwórz kopię zapasową i wybierz hasło mające co najmniej 8 znaków.
 3. Zapisz plik w bezpiecznym miejscu, z dala od tego urządzenia.
-Zgubionego hasła do kopii nie da się odzyskać. Twoich kluczy AI nie ma w kopii. Rozmowy prywatne, boty i gotowe prace są w niej.
+Zgubionego hasła do kopii nie da się odzyskać. Twoich kluczy AI nie ma w kopii. Rozmowy prywatne, boty i gotowe prace są w niej. Aplikacja przypomina o tym raz dziennie, jeśli jest coś nowego do skopiowania.
+Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej.
 ## Kopia we własnej chmurze
 Kopia, która jest tylko na telefonie, przepada razem z telefonem. Otwórz Ustawienia, znajdź Prywatność i dane i dotknij Kopia w mojej chmurze. CollabRater najpierw blokuje plik twoim hasłem. Potem telefon pyta, gdzie go umieścić. Wybierz Google Drive, OneDrive lub inną aplikację do przechowywania, którą masz w telefonie.
 Przechowywaniem zajmuje się ta firma, według własnych warunków i cen. B² nie ma kopii i nie może otworzyć pliku. Aby go odzyskać, dotknij Przywróć i wybierz plik w tym samym miejscu.

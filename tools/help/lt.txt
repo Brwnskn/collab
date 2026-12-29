@@ -376,7 +376,8 @@ Tavo pokalbiai, privatūs pokalbiai, botai, dokumentai ir raktai lieka užrakint
 1. Atidaryk Nustatymai ir susirask Privatumas ir duomenys.
 2. Paliesk Daryti kopiją ir pasirink 8 ar daugiau ženklų slaptažodį.
 3. Išsaugok failą saugioje vietoje, atskirai nuo šio įrenginio.
-Pamesto atsarginės kopijos slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra. Privatūs pokalbiai, botai ir baigti darbai joje yra.
+Pamesto atsarginės kopijos slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra. Privatūs pokalbiai, botai ir baigti darbai joje yra. Programa primena kartą per dieną, jei yra ką naujo kopijuoti.
+Po kiekvieno pokalbio programa pati padaro atsarginę kopiją ir užrakina ją kopijos slaptažodžiu. Tai vienas failas šiame įrenginyje, aplanke Downloads/CollabRater/Backups, ir kiekvienas naujas pakeičia ankstesnį. Jei neužtenka vietos, lieka ankstesnis. Jei prarasi įrenginį, dings ir šis failas, todėl laikyk kopiją ir kitur.
 ## Atsarginė kopija tavo paties debesyje
 Kopija, esanti tik telefone, prarandama kartu su telefonu. Atidaryk Nustatymai, susirask Privatumas ir duomenys ir paliesk Atsarginė kopija mano debesyje. CollabRater pirmiausia užrakina failą tavo slaptažodžiu. Tada telefonas klausia, kur jį padėti. Pasirink „Google Drive“, „OneDrive“ arba kitą telefone esančią saugyklos programėlę.
 Saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. B² kopijos nesaugo ir failo atidaryti negali. Kad ją susigrąžintum, paliesk Atkurti ir pasirink failą toje pačioje vietoje.

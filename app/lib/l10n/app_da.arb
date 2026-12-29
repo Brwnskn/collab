@@ -590,5 +590,8 @@
   "galleryEmpty": "Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.",
   "copyPictures": "Kun billeder og diagrammer, som filer",
   "pictureCopied": "Billedet er kopieret. Du kan sætte det ind nu.",
-  "noBackups": "Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk."
+  "noBackups": "Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk.",
+  "backupToday": "Du har ikke lavet en sikkerhedskopi i dag. Vil du gøre det nu? Hver kopi er en ny fil, så slet de gamle, når du mangler plads.",
+  "autoBackup": "Automatisk sikkerhedskopi efter hver samtale",
+  "autoNote": "Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted."
 }

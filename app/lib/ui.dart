@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -205,6 +206,26 @@ Future<bool> saveFile(String name, Uint8List bytes, {bool made = false, bool ask
   final place = await getSaveLocation(suggestedName: safe.isEmpty ? 'CollabRater' : safe);
   if (place == null) return false;
   await XFile.fromData(bytes).saveTo(place.path);
+  return true;
+}
+
+/// Puts the app's own backup in place of the last one. False where the device has no such folder for apps.
+/// If there is no room, this fails and the last one stays.
+Future<bool> replaceBackup(String name, String text) async {
+  final bytes = utf8.encode(text);
+  if (Platform.isAndroid) return saveInFolder(name, folderFor(name), bytes: bytes, replace: true);
+  if (onPhone) return false;
+  final downloads = await getDownloadsDirectory();
+  if (downloads == null) return false;
+  final place = await Directory('${downloads.path}/CollabRater/${folderFor(name)}').create(recursive: true);
+  final fresh = File('${place.path}/$name.new');
+  try {
+    await fresh.writeAsBytes(bytes, flush: true);
+    await fresh.rename('${place.path}/$name');
+  } catch (_) {
+    if (await fresh.exists()) await fresh.delete();
+    rethrow;
+  }
   return true;
 }
 

@@ -590,5 +590,8 @@
   "galleryEmpty": "Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.",
   "copyPictures": "L-istampi u d-dijagrammi biss, bħala fajls",
   "pictureCopied": "L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.",
-  "noBackups": "Nirrispettaw il-privatezza tiegħek, għalhekk ma naħżnu la ċ-chats tiegħek u lanqas il-kopji tiegħek. Jekk titlef dan l-apparat u ma jkollokx kopja tiegħek, iċ-chats tiegħek jintilfu."
+  "noBackups": "Nirrispettaw il-privatezza tiegħek, għalhekk ma naħżnu la ċ-chats tiegħek u lanqas il-kopji tiegħek. Jekk titlef dan l-apparat u ma jkollokx kopja tiegħek, iċ-chats tiegħek jintilfu.",
+  "backupToday": "Illum għadek m’għamiltx kopja. Trid tagħmilha issa? Kull kopja hija fajl ġdid, għalhekk ħassar il-qodma meta jkollok bżonn l-ispazju.",
+  "autoBackup": "Kopja awtomatika wara kull konversazzjoni",
+  "autoNote": "Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor."
 }

@@ -588,6 +588,9 @@
 596|Ti UI imajo podobne barve. Za enega izberi drugo barvo, da jih bo lahko ločiti.
 597|Ta barva velja samo zdaj. Ko zapustiš ta klepet, UI dobi nazaj svojo barvo.
 609|Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni.
+610|Danes še ni varnostne kopije. Jo želiš narediti zdaj? Vsaka kopija je nova datoteka, zato izbriši stare, ko potrebuješ prostor.
+611|Samodejna varnostna kopija po vsakem pogovoru
+612|Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

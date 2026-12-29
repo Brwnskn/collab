@@ -588,6 +588,9 @@
 596|Ezeknek az MI-knek hasonló a színük. Válassz másik színt az egyiknek, hogy meg tudd különböztetni őket.
 597|Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét.
 609|Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek.
+610|Ma még nem készítettél biztonsági mentést. Elkészíted most? Minden mentés új fájl, ezért töröld a régieket, ha helyre van szükséged.
+611|Automatikus biztonsági mentés minden beszélgetés után
+612|Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

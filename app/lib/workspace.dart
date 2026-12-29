@@ -62,6 +62,9 @@ class Workspace extends ChangeNotifier {
   Map<String, List<String>> keyModels = {};
   String? _lockedKeys;
 
+  /// Locks the backups the app makes by itself. It stays in this device's locked file and is never in a backup.
+  String? _backupPassword;
+
   bool paid = false;
   String region = 'us';
   String country = 'US';
@@ -149,6 +152,7 @@ class Workspace extends ChangeNotifier {
     vocabulary = ((d['vocabulary'] as List?) ?? []).cast<String>();
     _keys = ((d['keys'] as Map?) ?? {}).cast<String, String>();
     _lockedKeys = d['lockedKeys'] as String?;
+    _backupPassword = d['backupPassword'] as String?;
     keyModels = {
       for (final e in ((d['keyModels'] as Map?) ?? {}).entries) e.key as String: (e.value as List).cast<String>(),
     };
@@ -186,6 +190,7 @@ class Workspace extends ChangeNotifier {
         'usage': usage.toJson(),
         'keys': _lockedKeys == null ? _keys : const <String, String>{},
         'lockedKeys': _lockedKeys,
+        'backupPassword': _backupPassword,
         'keyModels': keyModels,
         'paid': paid,
       });
@@ -1204,6 +1209,79 @@ class Workspace extends ChangeNotifier {
 
   Future<String> backup(String password) => Vault.lockWithPassword(_content(), password);
 
+  /// How much there is to lose. It only has to be different when there is something new.
+  int get _amount =>
+      [
+        for (final c in chats)
+          if (!c.temporary) ...[c.messages.length, for (final m in c.privates.values) m.length],
+        for (final d in docs) d.content.length,
+        for (final p in projects) p.files.length + 1,
+        bots.length,
+        vocabulary.length,
+      ].fold(0, (a, b) => a + b);
+
+  String get _today => _clock().toIso8601String().substring(0, 10);
+
+  /// True once a day, if there is something new since the last backup. Never on the first day.
+  bool remindOfBackup() {
+    if (!ready || settings.backupDay == _today) return false;
+    final first = settings.backupDay.isEmpty;
+    final due = !first && _amount > 0 && _amount != settings.backupSize;
+    if (first || due) {
+      settings.backupDay = _today;
+      changed();
+    }
+    return due;
+  }
+
+  /// Remembers that the user saved a backup. From then on the app makes its own with the same password.
+  void backedUp(String password) {
+    settings.backupDay = _today;
+    settings.backupSize = _amount;
+    if (settings.autoBackup) {
+      _backupPassword = password;
+      settings.autoSize = 0;
+      // The time in the name keeps a freshly installed app from replacing an older app's backup.
+      if (settings.autoName.isEmpty) {
+        settings.autoName = 'CollabRater automatic ${_clock().toIso8601String().substring(0, 16).replaceAll('T', ' ').replaceAll(':', '-')}.collabrater';
+      }
+    }
+    changed(now: true);
+  }
+
+  bool get backsUpItself => settings.autoBackup && _backupPassword != null;
+
+  void stopBackingUp() {
+    settings.autoBackup = false;
+    _backupPassword = null;
+    changed(now: true);
+  }
+
+  bool _backingUp = false;
+
+  /// At the end of a conversation: makes a backup and hands it to [keep], which returns false where the device can't do this.
+  /// Returns false if it could not be saved, for example when the device is full. The last one is still there then.
+  Future<bool> backUpItself(Future<bool> Function(String name, String text) keep) async {
+    final amount = _amount;
+    final password = _backupPassword;
+    if (!ready || !backsUpItself || password == null || _backingUp || amount == 0 || amount == settings.autoSize) return true;
+    _backingUp = true;
+    try {
+      if (!await keep(settings.autoName, await backup(password))) {
+        stopBackingUp();
+        return true;
+      }
+      if (_gone || !backsUpItself) return true;
+      settings.autoSize = amount;
+      changed();
+      return true;
+    } catch (_) {
+      return false;
+    } finally {
+      _backingUp = false;
+    }
+  }
+
   /// Adds what is in the backup and removes nothing. Returns how many things came back.
   Future<int> restoreBackup(String text, String password) async {
     final d = ((await Vault.openWithPassword(text, password)) as Map).cast<String, dynamic>();
@@ -1237,6 +1315,7 @@ class Workspace extends ChangeNotifier {
     vocabulary = [];
     _keys = {};
     _lockedKeys = null;
+    _backupPassword = null;
     keyModels = {};
     settings = Settings();
     newChat(notify: false);

@@ -376,7 +376,8 @@ Dina chattar, privata samtal, botar, dokument och nycklar ligger låsta på den 
 1. Öppna Inställningar och leta upp Integritet och data.
 2. Tryck på Säkerhetskopiera och välj ett lösenord med minst 8 tecken.
 3. Spara filen på ett säkert ställe, inte på den här enheten.
-Ett förlorat lösenord till en säkerhetskopia går inte att få tillbaka. Dina AI-nycklar finns inte i säkerhetskopian. Det gör privata samtal, botar och färdigt arbete.
+Ett förlorat lösenord till en säkerhetskopia går inte att få tillbaka. Dina AI-nycklar finns inte i säkerhetskopian. Det gör privata samtal, botar och färdigt arbete. Appen påminner dig en gång om dagen om det finns något nytt att kopiera.
+Efter varje samtal gör appen själv en säkerhetskopia och låser den med lösenordet för kopian. Det är en enda fil på den här enheten, i Downloads/CollabRater/Backups, och varje ny ersätter den förra. Om det inte finns tillräckligt med plats blir den förra kvar. Blir du av med enheten försvinner filen också, så ha en kopia någon annanstans.
 ## Säkerhetskopiera till din egen molnlagring
 En säkerhetskopia som bara finns på telefonen försvinner med telefonen. Öppna Inställningar, leta upp Integritet och data och tryck på Säkerhetskopia i mitt moln. CollabRater låser först filen med ditt lösenord. Sedan frågar telefonen var den ska läggas. Välj Google Drive, OneDrive eller en annan lagringsapp som du har på telefonen.
 Det företaget sköter lagringen, enligt sina egna villkor och priser. B² har ingen kopia och kan inte öppna filen. Vill du hämta tillbaka den trycker du på Återställ och väljer filen på samma ställe.

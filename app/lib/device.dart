@@ -93,5 +93,6 @@ Future<bool> saveMedia(String name, String path) async {
 }
 
 /// Puts a file in the CollabRater folder in Android's Downloads. False before Android 10, which has no such way.
-Future<bool> saveInFolder(String name, String folder, {Uint8List? bytes, String? path}) async =>
-    await _device.invokeMethod<bool>('saveInFolder', {'name': name, 'folder': folder, 'bytes': bytes, 'path': path}) ?? false;
+/// With [replace], the app's older file of that name goes away once the new one is safely there.
+Future<bool> saveInFolder(String name, String folder, {Uint8List? bytes, String? path, bool replace = false}) async =>
+    await _device.invokeMethod<bool>('saveInFolder', {'name': name, 'folder': folder, 'bytes': bytes, 'path': path, 'replace': replace}) ?? false;

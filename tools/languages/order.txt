@@ -607,3 +607,6 @@ galleryEmpty
 copyPictures
 pictureCopied
 noBackups
+backupToday
+autoBackup
+autoNote

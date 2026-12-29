@@ -590,5 +590,8 @@
   "galleryEmpty": "Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.",
   "copyPictures": "Nur die Bilder und Diagramme, als Dateien",
   "pictureCopied": "Das Bild ist kopiert. Du kannst es jetzt einfügen.",
-  "noBackups": "Wir respektieren deine Privatsphäre, deshalb speichern wir weder deine Chats noch deine Sicherungen. Wenn du dieses Gerät verlierst und keine eigene Sicherung hast, sind deine Chats weg."
+  "noBackups": "Wir respektieren deine Privatsphäre, deshalb speichern wir weder deine Chats noch deine Sicherungen. Wenn du dieses Gerät verlierst und keine eigene Sicherung hast, sind deine Chats weg.",
+  "backupToday": "Du hast heute noch keine Sicherung gemacht. Möchtest du das jetzt tun? Jede Sicherung ist eine neue Datei, also lösche die alten, wenn du Platz brauchst.",
+  "autoBackup": "Automatische Sicherung nach jedem Gespräch",
+  "autoNote": "Nach jedem Gespräch macht die App selbst eine Sicherung und sperrt sie mit dem Sicherungspasswort. Es ist eine einzige Datei auf diesem Gerät, in Downloads/CollabRater/Backups, und jede neue ersetzt die vorige. Reicht der Platz nicht, bleibt die vorige. Verlierst du das Gerät, ist auch diese Datei weg, also bewahre eine Kopie an einem anderen Ort auf."
 }

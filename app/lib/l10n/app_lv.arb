@@ -590,5 +590,8 @@
   "galleryEmpty": "Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.",
   "copyPictures": "Tikai attēli un diagrammas, kā faili",
   "pictureCopied": "Attēls ir nokopēts. Tagad vari to ielīmēt.",
-  "noBackups": "Mēs cienām tavu privātumu, tāpēc neglabājam ne tavus čatus, ne dublējumus. Ja pazaudēsi šo ierīci un tev nebūs sava dublējuma, čati būs zuduši."
+  "noBackups": "Mēs cienām tavu privātumu, tāpēc neglabājam ne tavus čatus, ne dublējumus. Ja pazaudēsi šo ierīci un tev nebūs sava dublējuma, čati būs zuduši.",
+  "backupToday": "Šodien vēl nav rezerves kopijas. Vai vēlies to izveidot tagad? Katra kopija ir jauns fails, tāpēc izdzēs vecās, kad vajag vietu.",
+  "autoBackup": "Automātiska rezerves kopija pēc katras sarunas",
+  "autoNote": "Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur."
 }

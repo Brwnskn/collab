@@ -376,7 +376,8 @@ Je chats, privégesprekken, bots, documenten en sleutels blijven vergrendeld op 
 1. Open Instellingen en zoek Privacy en gegevens.
 2. Tik op Back-up maken en kies een wachtwoord van 8 of meer tekens.
 3. Bewaar het bestand op een veilige plek, niet op dit apparaat.
-Een verloren back-upwachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up. Privégesprekken, bots en voltooid werk wel.
+Een verloren back-upwachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up. Privégesprekken, bots en voltooid werk wel. De app herinnert je er één keer per dag aan als er iets nieuws is om te bewaren.
+Na elk gesprek maakt de app zelf een back-up en vergrendelt die met het back-upwachtwoord. Het is één bestand op dit apparaat, in Downloads/CollabRater/Backups, en elke nieuwe vervangt de vorige. Is er niet genoeg ruimte, dan blijft de vorige staan. Raak je het apparaat kwijt, dan ben je dit bestand ook kwijt, dus bewaar ergens anders ook een kopie.
 ## Een back-up in je eigen cloudopslag
 Een back-up die alleen op je telefoon staat, raak je samen met je telefoon kwijt. Open Instellingen, zoek Privacy en gegevens en tik op Back-up in mijn cloud. CollabRater vergrendelt het bestand eerst met je wachtwoord. Daarna vraagt je telefoon waar het moet komen. Kies Google Drive, OneDrive of een andere opslagapp op je telefoon.
 Dat bedrijf verzorgt de opslag, onder zijn eigen voorwaarden en prijzen. B² bewaart geen kopie en kan het bestand niet openen. Wil je het terughalen, tik dan op Terugzetten en kies het bestand op dezelfde plek.

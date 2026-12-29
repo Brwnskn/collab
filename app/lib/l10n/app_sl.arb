@@ -590,5 +590,8 @@
   "galleryEmpty": "Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.",
   "copyPictures": "Samo slike in diagrami, kot datoteke",
   "pictureCopied": "Slika je kopirana. Zdaj jo lahko prilepiš.",
-  "noBackups": "Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni."
+  "noBackups": "Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni.",
+  "backupToday": "Danes še ni varnostne kopije. Jo želiš narediti zdaj? Vsaka kopija je nova datoteka, zato izbriši stare, ko potrebuješ prostor.",
+  "autoBackup": "Samodejna varnostna kopija po vsakem pogovoru",
+  "autoNote": "Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje."
 }

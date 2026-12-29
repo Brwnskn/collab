@@ -590,5 +590,8 @@
   "galleryEmpty": "Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.",
   "copyPictures": "Só as imagens e os diagramas, como ficheiros",
   "pictureCopied": "A imagem foi copiada. Já a podes colar.",
-  "noBackups": "Respeitamos a tua privacidade, por isso não guardamos os teus chats nem as tuas cópias de segurança. Se perderes este dispositivo e não tiveres a tua própria cópia, os teus chats perdem-se."
+  "noBackups": "Respeitamos a tua privacidade, por isso não guardamos os teus chats nem as tuas cópias de segurança. Se perderes este dispositivo e não tiveres a tua própria cópia, os teus chats perdem-se.",
+  "backupToday": "Hoje ainda não fizeste uma cópia de segurança. Queres fazê-la agora? Cada cópia é um ficheiro novo, por isso apaga as antigas quando precisares de espaço.",
+  "autoBackup": "Cópia de segurança automática depois de cada conversa",
+  "autoNote": "Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar."
 }

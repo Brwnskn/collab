@@ -376,7 +376,8 @@ Tvoje čety, súkromné rozhovory, boti, dokumenty a kľúče zostávajú na tom
 1. Otvor Nastavenia a nájdi Súkromie a údaje.
 2. Ťukni na Zálohovať a zvoľ heslo s 8 alebo viac znakmi.
 3. Ulož súbor na bezpečné miesto, mimo tohto zariadenia.
-Stratené heslo k zálohe sa nedá obnoviť. Tvoje kľúče k AI v zálohe nie sú. Súkromné rozhovory, boti a hotové práce v nej sú.
+Stratené heslo k zálohe sa nedá obnoviť. Tvoje kľúče k AI v zálohe nie sú. Súkromné rozhovory, boti a hotové práce v nej sú. Aplikácia ti raz denne pripomenie zálohu, ak je čo nové zálohovať.
+Po každom rozhovore aplikácia sama vytvorí zálohu a zamkne ju heslom k zálohe. Je to jeden súbor v tomto zariadení, v Downloads/CollabRater/Backups, a každý nový nahradí predchádzajúci. Keď nie je dosť miesta, zostane predchádzajúci. Ak o zariadenie prídeš, prídeš aj o tento súbor, preto maj kópiu aj inde.
 ## Záloha do vlastného cloudu
 Záloha, ktorá je iba v telefóne, sa stratí spolu s ním. Otvor Nastavenia, nájdi Súkromie a údaje a ťukni na Záloha do môjho cloudu. CollabRater súbor najprv zamkne tvojím heslom. Potom sa telefón opýta, kam ho dať. Zvoľ Google Drive, OneDrive alebo inú aplikáciu úložiska, ktorú máš v telefóne.
 Úložisko prevádzkuje tá firma podľa svojich vlastných podmienok a cien. B² si kópiu nenecháva a súbor otvoriť nemôže. Ak ho chceš vrátiť, ťukni na Obnoviť a vyber súbor na tom istom mieste.

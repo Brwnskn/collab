@@ -590,5 +590,8 @@
   "galleryEmpty": "Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.",
   "copyPictures": "Csak a képek és az ábrák, fájlként",
   "pictureCopied": "A kép másolva. Most már beillesztheted.",
-  "noBackups": "Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek."
+  "noBackups": "Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek.",
+  "backupToday": "Ma még nem készítettél biztonsági mentést. Elkészíted most? Minden mentés új fájl, ezért töröld a régieket, ha helyre van szükséged.",
+  "autoBackup": "Automatikus biztonsági mentés minden beszélgetés után",
+  "autoNote": "Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is."
 }

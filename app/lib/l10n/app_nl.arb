@@ -590,5 +590,8 @@
   "galleryEmpty": "Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.",
   "copyPictures": "Alleen de afbeeldingen en diagrammen, als bestanden",
   "pictureCopied": "De afbeelding is gekopieerd. Je kunt die nu plakken.",
-  "noBackups": "We respecteren je privacy, daarom bewaren we je chats en je back-ups niet. Als je dit apparaat kwijtraakt en zelf geen back-up hebt, ben je je chats kwijt."
+  "noBackups": "We respecteren je privacy, daarom bewaren we je chats en je back-ups niet. Als je dit apparaat kwijtraakt en zelf geen back-up hebt, ben je je chats kwijt.",
+  "backupToday": "Je hebt vandaag nog geen back-up gemaakt. Wil je dat nu doen? Elke back-up is een nieuw bestand, dus verwijder de oude als je ruimte nodig hebt.",
+  "autoBackup": "Automatische back-up na elk gesprek",
+  "autoNote": "Na elk gesprek maakt de app zelf een back-up en vergrendelt die met het back-upwachtwoord. Het is één bestand op dit apparaat, in Downloads/CollabRater/Backups, en elke nieuwe vervangt de vorige. Is er niet genoeg ruimte, dan blijft de vorige staan. Raak je het apparaat kwijt, dan ben je dit bestand ook kwijt, dus bewaar ergens anders ook een kopie."
 }

@@ -376,7 +376,8 @@ Le tue chat, le conversazioni private, i bot, i documenti e le chiavi restano su
 1. Apri Impostazioni e cerca Privacy e dati.
 2. Tocca Fai un backup e scegli una password di almeno 8 caratteri.
 3. Salva il file in un posto sicuro, lontano da questo dispositivo.
-Una password di backup persa non si può recuperare. Le tue chiavi di IA non sono nel backup. Le conversazioni private, i bot e i lavori finiti sì.
+Una password di backup persa non si può recuperare. Le tue chiavi di IA non sono nel backup. Le conversazioni private, i bot e i lavori finiti sì. L’app te lo ricorda una volta al giorno, se c’è qualcosa di nuovo da salvare.
+Dopo ogni conversazione l’app fa da sola un backup e lo blocca con la password del backup. È un solo file su questo dispositivo, in Downloads/CollabRater/Backups, e ogni nuovo backup sostituisce il precedente. Se non c’è abbastanza spazio, resta il precedente. Se perdi il dispositivo, perdi anche questo file, quindi tieni una copia altrove.
 ## Backup nel tuo spazio cloud
 Un backup che si trova solo sul tuo telefono va perso insieme al telefono. Apri Impostazioni, cerca Privacy e dati e tocca Copia di sicurezza nel mio cloud. CollabRater blocca prima il file con la tua password. Poi il telefono chiede dove metterlo. Scegli Google Drive, OneDrive o un’altra app di archiviazione che hai sul telefono.
 Quell’azienda gestisce l’archiviazione, secondo le proprie condizioni e i propri prezzi. B² non ne conserva una copia e non può aprire il file. Per recuperarlo, tocca Ripristina e scegli il file nello stesso posto.

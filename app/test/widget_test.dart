@@ -1224,6 +1224,52 @@ void main() {
       expect(folder.listSync().where((f) => f.path.contains('unreadable')).length, 1);
     });
 
+    test('the app speaks about backups once a day, only when there is something new', () async {
+      var now = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => now);
+      expect(w.remindOfBackup(), isFalse, reason: 'nobody is asked on the first day');
+      await w.send('hello', to: 'gpt-oss');
+      expect(w.remindOfBackup(), isFalse);
+      now = DateTime(2026, 12, 26, 9);
+      expect(w.remindOfBackup(), isTrue);
+      expect(w.remindOfBackup(), isFalse, reason: 'once a day');
+      w.backedUp('correct horse');
+      now = DateTime(2026, 12, 27, 9);
+      expect(w.remindOfBackup(), isFalse, reason: 'nothing is new');
+      await w.send('more', to: 'gpt-oss');
+      expect(w.remindOfBackup(), isTrue);
+    });
+
+    test('after the first backup, the app makes its own at the end of a conversation', () async {
+      final w = await workspace();
+      final kept = <String, String>{};
+      Future<bool> keep(String name, String text) async {
+        kept[name] = text;
+        return true;
+      }
+
+      await w.send('hello', to: 'gpt-oss');
+      await w.backUpItself(keep);
+      expect(kept, isEmpty, reason: 'there is no password yet');
+      w.backedUp('correct horse');
+      expect(w.backsUpItself, isTrue);
+      expect(await w.backUpItself(keep), isTrue);
+      expect(kept.length, 1);
+      final other = await workspace();
+      expect(await other.restoreBackup(kept.values.single, 'correct horse'), greaterThan(0));
+      expect(jsonEncode(await Vault.openWithPassword(kept.values.single, 'correct horse')), isNot(contains('correct horse')));
+      final before = kept.values.single;
+      await w.backUpItself(keep);
+      expect(kept.values.single, before, reason: 'nothing is new');
+      await w.send('more', to: 'gpt-oss');
+      expect(await w.backUpItself((_, _) async => throw const FileSystemException('full')), isFalse);
+      expect(await w.backUpItself(keep), isTrue);
+      expect(kept.length, 1, reason: 'one file, replaced each time');
+      expect(kept.values.single, isNot(before));
+      w.stopBackingUp();
+      expect(w.backsUpItself, isFalse);
+    });
+
     test('a backup restores elsewhere, holds no keys, and needs its password', () async {
       final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
       await w.addKey('claude', 'secret-key-value');

@@ -590,5 +590,8 @@
   "galleryEmpty": "Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.",
   "copyPictures": "Seulement les images et les schémas, en fichiers",
   "pictureCopied": "L’image est copiée. Tu peux la coller maintenant.",
-  "noBackups": "Nous respectons ta vie privée, c’est pourquoi nous ne conservons ni tes discussions ni tes sauvegardes. Si tu perds cet appareil et que tu n’as pas ta propre sauvegarde, tes discussions sont perdues."
+  "noBackups": "Nous respectons ta vie privée, c’est pourquoi nous ne conservons ni tes discussions ni tes sauvegardes. Si tu perds cet appareil et que tu n’as pas ta propre sauvegarde, tes discussions sont perdues.",
+  "backupToday": "Tu n’as pas fait de sauvegarde aujourd’hui. Veux-tu la faire maintenant ? Chaque sauvegarde est un nouveau fichier, alors supprime les anciennes quand tu as besoin de place.",
+  "autoBackup": "Sauvegarde automatique après chaque conversation",
+  "autoNote": "Après chaque conversation, l’application fait elle-même une sauvegarde et la verrouille avec le mot de passe de sauvegarde. C’est un seul fichier sur cet appareil, dans Downloads/CollabRater/Backups, et chaque nouvelle sauvegarde remplace la précédente. S’il n’y a pas assez de place, la précédente reste. Si tu perds l’appareil, tu perds aussi ce fichier, alors garde une copie ailleurs."
 }

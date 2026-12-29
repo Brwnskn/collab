@@ -588,6 +588,9 @@
 596|Nendel TI-del on sarnased värvid. Vali ühele neist teine värv, et saaksid neil vahet teha.
 597|See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi.
 609|Me austame sinu privaatsust, seepärast ei hoia me sinu vestlusi ega varukoopiaid. Kui kaotad selle seadme ja sul ei ole oma varukoopiat, on vestlused kadunud.
+610|Sa ei ole täna varukoopiat teinud. Kas teed selle nüüd? Iga varukoopia on uus fail, seega kustuta vanad, kui vajad ruumi.
+611|Automaatne varukoopia pärast iga vestlust
+612|Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

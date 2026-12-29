@@ -34,3 +34,5 @@
 | D21 | The picture library is called Gallery. It is under More in the menu, and pictures can be copied from it. |
 
 - **Dec 28, 2026, Carl:** We respect the privacy of our users and do not store their chats or backups. The app says so in Settings and every time someone makes a backup, in all 33 languages. Not built: CollabRater's own voice ("the voice of the table is the user") and showing chats inside the AI companies' own apps.
+- **Dec 28, 2026, Carl:** The app backs up by itself at the end of every conversation, when there is room. One locked file in Downloads/CollabRater/Backups, replaced each time; it starts once the user has chosen a backup password. Android 10 or newer and computers; not Android 9.
+- **Dec 28, 2026, Carl:** The app reminds people about backups daily (not every 7 days), only when something is new. Once automatic backups are on, the reminder is about a copy in the user's own cloud storage, because the automatic one is lost with the device.

@@ -590,5 +590,8 @@
   "galleryEmpty": "Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.",
   "copyPictures": "Yalnızca resimler ve diyagramlar, dosya olarak",
   "pictureCopied": "Resim kopyalandı. Şimdi yapıştırabilirsin.",
-  "noBackups": "Gizliliğine saygı duyuyoruz, bu yüzden sohbetlerini de yedeklerini de saklamıyoruz. Bu cihazı kaybedersen ve kendi yedeğin yoksa sohbetlerin kaybolur."
+  "noBackups": "Gizliliğine saygı duyuyoruz, bu yüzden sohbetlerini de yedeklerini de saklamıyoruz. Bu cihazı kaybedersen ve kendi yedeğin yoksa sohbetlerin kaybolur.",
+  "backupToday": "Bugün yedek almadın. Şimdi almak ister misin? Her yedek yeni bir dosyadır, bu yüzden yer gerektiğinde eskileri sil.",
+  "autoBackup": "Her konuşmadan sonra otomatik yedek",
+  "autoNote": "Her konuşmadan sonra uygulama kendiliğinden bir yedek alır ve onu yedek parolasıyla kilitler. Bu, bu cihazda Downloads/CollabRater/Backups içindeki tek bir dosyadır ve her yeni yedek öncekinin yerini alır. Yeterli yer yoksa önceki kalır. Cihazı kaybedersen bu dosya da kaybolur, bu yüzden başka bir yerde de bir kopya tut."
 }

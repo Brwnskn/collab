@@ -376,7 +376,8 @@ Sinu vestlused, privaatsed vestlused, botid, dokumendid ja võtmed jäävad sell
 1. Ava Seaded ja otsi üles Privaatsus ja andmed.
 2. Puuduta Varunda ja vali vähemalt 8 märgiga parool.
 3. Salvesta fail turvalisse kohta, sellest seadmest eemale.
-Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on.
+Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on. Rakendus tuletab seda kord päevas meelde, kui on midagi uut varundada.
+Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
 ## Varukoopia sinu enda pilves
 Koopia, mis on ainult telefonis, kaob koos telefoniga. Ava Seaded, otsi üles Privaatsus ja andmed ning puuduta Varukoopia minu pilve. CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see panna. Vali Google Drive, OneDrive või muu salvestusrakendus oma telefonis.
 Salvestusruumi haldab see ettevõte oma tingimuste ja hindadega. B² ei hoia koopiat ega saa faili avada. Tagasisaamiseks puuduta Taasta ja vali fail samast kohast.

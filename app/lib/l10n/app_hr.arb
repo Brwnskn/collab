@@ -590,5 +590,8 @@
   "galleryEmpty": "Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.",
   "copyPictures": "Samo slike i dijagrami, kao datoteke",
   "pictureCopied": "Slika je kopirana. Sada je možeš zalijepiti.",
-  "noBackups": "Poštujemo tvoju privatnost, zato ne spremamo ni tvoje razgovore ni tvoje sigurnosne kopije. Ako izgubiš ovaj uređaj, a nemaš vlastitu kopiju, razgovori su izgubljeni."
+  "noBackups": "Poštujemo tvoju privatnost, zato ne spremamo ni tvoje razgovore ni tvoje sigurnosne kopije. Ako izgubiš ovaj uređaj, a nemaš vlastitu kopiju, razgovori su izgubljeni.",
+  "backupToday": "Danas još nema sigurnosne kopije. Želiš li je napraviti sada? Svaka kopija je nova datoteka, pa izbriši stare kad ti treba mjesta.",
+  "autoBackup": "Automatska sigurnosna kopija nakon svakog razgovora",
+  "autoNote": "Nakon svakog razgovora aplikacija sama napravi sigurnosnu kopiju i zaključa je lozinkom za kopiju. To je jedna datoteka na ovom uređaju, u Downloads/CollabRater/Backups, i svaka nova zamjenjuje prethodnu. Ako nema dovoljno mjesta, ostaje prethodna. Ako izgubiš uređaj, gubiš i tu datoteku, zato čuvaj kopiju i negdje drugdje."
 }

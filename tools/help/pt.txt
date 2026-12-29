@@ -376,7 +376,8 @@ Os teus chats, conversas privadas, bots, documentos e chaves ficam neste disposi
 1. Abre as Definições e procura Privacidade e dados.
 2. Toca em Fazer cópia de segurança e escolhe uma palavra-passe com 8 ou mais caracteres.
 3. Guarda o ficheiro num lugar seguro, longe deste dispositivo.
-Uma palavra-passe perdida da cópia não pode ser recuperada. As tuas chaves de IA não estão na cópia. As conversas privadas, os bots e os trabalhos terminados estão.
+Uma palavra-passe perdida da cópia não pode ser recuperada. As tuas chaves de IA não estão na cópia. As conversas privadas, os bots e os trabalhos terminados estão. A aplicação lembra-te uma vez por dia, se houver algo novo para copiar.
+Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.
 ## Cópia de segurança no teu próprio armazenamento na nuvem
 Uma cópia que está só no teu telemóvel perde-se com o telemóvel. Abre as Definições, procura Privacidade e dados e toca em Cópia de segurança na minha nuvem. O CollabRater bloqueia primeiro o ficheiro com a tua palavra-passe. Depois o teu telemóvel pergunta onde o pôr. Escolhe o Google Drive, o OneDrive ou outra app de armazenamento que tenhas no telemóvel.
 Essa empresa gere o armazenamento, segundo os seus próprios termos e preços. A B² não guarda uma cópia e não consegue abrir o ficheiro. Para o recuperares, toca em Restaurar e escolhe o ficheiro no mesmo lugar.

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
 
@@ -526,6 +527,14 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               Text(t.privacyBody),
               const SizedBox(height: 8),
               Text(t.noBackups),
+              toggle(t.autoBackup, w.backsUpItself, (v) {
+                if (!v) return w.stopBackingUp();
+                s.autoBackup = true;
+                // It needs a password first, so the user makes the first one.
+                unawaited(makeBackup(context, w).then((_) {
+                  if (context.mounted) set(() {});
+                }));
+              }),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () => makeBackup(context, w), child: Text(t.backUp)),
                 OutlinedButton(key: const Key('cloudBackup'), onPressed: () => makeBackup(context, w, note: '${t.cloudNote}\n\n${t.backupNote}'), child: Text(t.cloudBackup)),
@@ -560,14 +569,41 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
 
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
-  final password = await askText(context, t.backUp, secret: true, note: '${t.noBackups}\n\n${note ?? t.backupNote}');
+  final password = await askText(context, t.backUp, secret: true, note: [t.noBackups, note ?? t.backupNote, if (w.settings.autoBackup) t.autoNote].join('\n\n'));
   if (password == null || password.length < 8) {
     if (password != null && context.mounted) tell(context, t.passwordShort);
     return;
   }
   final text = await w.backup(password);
   final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text), ask: note != null);
+  if (done) {
+    w.backedUp(password);
+    unawaited(w.backUpItself(replaceBackup));
+  }
   if (done && context.mounted) tell(context, savedWords(t));
+}
+
+/// Once a day: asks the user to make a backup, because nobody else has one.
+Future<void> askForBackup(BuildContext context, Workspace w) async {
+  final t = T.of(context);
+  // When the app already keeps one on this device, what is missing is a copy somewhere else.
+  final itself = w.backsUpItself;
+  final pick = await showDialog<String>(
+    context: context,
+    builder: (context) => AlertDialog(
+      key: const Key('backupToday'),
+      scrollable: true,
+      title: Text(itself ? t.cloudBackup : t.backUp),
+      content: Text('${t.noBackups}\n\n${itself ? t.cloudNote : t.backupToday}'),
+      actions: [
+        TextButton(key: const Key('backupLater'), onPressed: () => Navigator.pop(context), child: Text(t.close)),
+        TextButton(onPressed: () => Navigator.pop(context, 'cloud'), child: Text(t.cloudBackup)),
+        if (!itself) FilledButton(onPressed: () => Navigator.pop(context, 'device'), child: Text(t.backUp)),
+      ],
+    ),
+  );
+  if (pick == null || !context.mounted) return;
+  await makeBackup(context, w, note: pick == 'cloud' ? '${t.cloudNote}\n\n${t.backupNote}' : null);
 }
 
 Future<void> bringBack(BuildContext context, Workspace w) async {

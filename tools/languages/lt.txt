@@ -588,6 +588,9 @@
 596|Šių DI spalvos panašios. Pasirink vienam iš jų kitą spalvą, kad galėtum juos atskirti.
 597|Ši spalva galioja tik dabar. Kai išeisi iš šio pokalbio, DI vėl bus savo spalvos.
 609|Gerbiame tavo privatumą, todėl nesaugome nei tavo pokalbių, nei atsarginių kopijų. Jei prarasi šį įrenginį ir neturėsi savo kopijos, pokalbiai dings.
+610|Šiandien atsarginės kopijos dar nėra. Ar nori ją padaryti dabar? Kiekviena kopija yra naujas failas, todėl ištrink senas, kai reikia vietos.
+611|Automatinė atsarginė kopija po kiekvieno pokalbio
+612|Po kiekvieno pokalbio programa pati padaro atsarginę kopiją ir užrakina ją kopijos slaptažodžiu. Tai vienas failas šiame įrenginyje, aplanke Downloads/CollabRater/Backups, ir kiekvienas naujas pakeičia ankstesnį. Jei neužtenka vietos, lieka ankstesnis. Jei prarasi įrenginį, dings ir šis failas, todėl laikyk kopiją ir kitur.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

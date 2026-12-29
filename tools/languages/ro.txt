@@ -588,6 +588,9 @@
 596|Aceste IA-uri au culori asemănătoare. Alege altă culoare pentru unul dintre ele, ca să le poți deosebi.
 597|Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui.
 609|Îți respectăm confidențialitatea, așa că nu păstrăm nici conversațiile, nici copiile tale de rezervă. Dacă pierzi acest dispozitiv și nu ai propria copie, conversațiile tale se pierd.
+610|Azi nu ai făcut o copie de rezervă. Vrei să o faci acum? Fiecare copie este un fișier nou, așa că șterge-le pe cele vechi când ai nevoie de spațiu.
+611|Copie de rezervă automată după fiecare discuție
+612|După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater
