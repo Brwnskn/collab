@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:collabrater/device.dart';
 import 'package:collabrater/export.dart';
