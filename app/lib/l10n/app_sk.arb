@@ -643,5 +643,8 @@
   "freeNow": "Teraz je to pre všetkých zadarmo. Nikto neplatí.",
   "sellTitle": "CollabRater má odteraz platený plán",
   "sellNote": "Platený plán stojí {price} mesačne. Platíš, len ak si ho vyberieš. Bezplatný plán zostáva, s 10 hodinami týždenne.",
-  "testSell": "Zapnúť platenie a ukázať správu"
+  "testSell": "Zapnúť platenie a ukázať správu",
+  "askBack": "Opýtať sa znova: {ai}",
+  "acceptIt": "Prijať túto odpoveď",
+  "acceptedIt": "Túto odpoveď máš prijatú"
 }

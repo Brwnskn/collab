@@ -643,5 +643,8 @@
   "freeNow": "Šobrīd visiem bez maksas. Neviens nemaksā.",
   "sellTitle": "CollabRater tagad ir maksas plāns",
   "sellNote": "Maksas plāns maksā {price} mēnesī. Tu maksā tikai tad, ja to izvēlies. Bezmaksas plāns paliek, 10 stundas nedēļā.",
-  "testSell": "Ieslēdz maksāšanu, lai redzētu ziņu"
+  "testSell": "Ieslēdz maksāšanu, lai redzētu ziņu",
+  "askBack": "Pajautā vēlreiz: {ai}",
+  "acceptIt": "Pieņemt šo atbildi",
+  "acceptedIt": "Tu pieņēmi šo atbildi"
 }

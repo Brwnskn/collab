@@ -643,5 +643,8 @@
   "freeNow": "Nu gratis voor iedereen. Niemand betaalt.",
   "sellTitle": "CollabRater heeft nu een betaald plan",
   "sellNote": "Het betaalde plan kost {price} per maand. Je betaalt alleen als je het kiest. Het gratis plan blijft, met 10 uur per week.",
-  "testSell": "Zet betalen aan om het bericht te zien"
+  "testSell": "Zet betalen aan om het bericht te zien",
+  "askBack": "{ai} verder vragen",
+  "acceptIt": "Dit antwoord aannemen",
+  "acceptedIt": "Je hebt dit antwoord aangenomen"
 }

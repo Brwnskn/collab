@@ -643,5 +643,8 @@
   "freeNow": "Grátis para todos neste momento. Ninguém paga.",
   "sellTitle": "O CollabRater tem agora um plano pago",
   "sellNote": "O plano pago custa {price} por mês. Só pagas se o escolheres. O plano gratuito mantém-se, com 10 horas por semana.",
-  "testSell": "Ligar o pagamento para ver a mensagem"
+  "testSell": "Ligar o pagamento para ver a mensagem",
+  "askBack": "Questionar {ai}",
+  "acceptIt": "Aceitar esta resposta",
+  "acceptedIt": "Aceitaste esta resposta"
 }

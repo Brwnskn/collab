@@ -641,6 +641,9 @@
 665|CollabRater sada ima plaćeni plan
 666|Plaćeni plan stoji {price} mjesečno. Plaćaš samo ako ga odabereš. Besplatni plan ostaje, s 10 sati tjedno.
 667|Uključi plaćanje da vidiš poruku
+668|Pitaj ponovno: {ai}
+669|Prihvati ovaj odgovor
+670|Ovaj je odgovor prihvaćen
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

@@ -641,6 +641,9 @@
 665|CollabRater tagad ir maksas plāns
 666|Maksas plāns maksā {price} mēnesī. Tu maksā tikai tad, ja to izvēlies. Bezmaksas plāns paliek, 10 stundas nedēļā.
 667|Ieslēdz maksāšanu, lai redzētu ziņu
+668|Pajautā vēlreiz: {ai}
+669|Pieņemt šo atbildi
+670|Tu pieņēmi šo atbildi
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

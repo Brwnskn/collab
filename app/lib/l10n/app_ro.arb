@@ -643,5 +643,8 @@
   "freeNow": "Gratuit pentru toți acum. Nimeni nu plătește.",
   "sellTitle": "CollabRater are acum un plan plătit",
   "sellNote": "Planul plătit costă {price} pe lună. Plătești doar dacă îl alegi. Planul gratuit rămâne, cu 10 ore pe săptămână.",
-  "testSell": "Pornește plata ca să vezi mesajul"
+  "testSell": "Pornește plata ca să vezi mesajul",
+  "askBack": "Întreabă din nou: {ai}",
+  "acceptIt": "Acceptă acest răspuns",
+  "acceptedIt": "Ai acceptat acest răspuns"
 }

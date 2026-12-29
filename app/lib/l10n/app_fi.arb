@@ -643,5 +643,8 @@
   "freeNow": "Nyt ilmainen kaikille. Kukaan ei maksa.",
   "sellTitle": "CollabRaterissa on nyt maksullinen tilaus",
   "sellNote": "Maksullinen tilaus maksaa {price} kuukaudessa. Maksat vain, jos valitset sen. Ilmainen vaihtoehto säilyy, 10 tuntia viikossa.",
-  "testSell": "Laita maksaminen päälle, niin näet viestin"
+  "testSell": "Laita maksaminen päälle, niin näet viestin",
+  "askBack": "Kysy uudelleen: {ai}",
+  "acceptIt": "Hyväksy tämä vastaus",
+  "acceptedIt": "Hyväksyit tämän vastauksen"
 }

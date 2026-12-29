@@ -645,6 +645,9 @@
 665|CollabRater heeft nu een betaald plan
 666|Het betaalde plan kost {price} per maand. Je betaalt alleen als je het kiest. Het gratis plan blijft, met 10 uur per week.
 667|Zet betalen aan om het bericht te zien
+668|{ai} verder vragen
+669|Dit antwoord aannemen
+670|Je hebt dit antwoord aangenomen
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

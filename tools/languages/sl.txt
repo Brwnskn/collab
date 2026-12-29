@@ -641,6 +641,9 @@
 665|CollabRater ima zdaj plačljiv paket
 666|Plačljiv paket stane {price} na mesec. Plačaš le, če ga izbereš. Brezplačni paket ostane, z 10 urami na teden.
 667|Vklopi plačevanje, da vidiš sporočilo
+668|Vprašaj znova: {ai}
+669|Sprejmi ta odgovor
+670|Ta odgovor je sprejet
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

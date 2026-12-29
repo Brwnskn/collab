@@ -643,5 +643,8 @@
   "freeNow": "Saor in aisce do chách faoi láthair. Ní íocann aon duine.",
   "sellTitle": "Tá plean íoctha ag CollabRater anois",
   "sellNote": "Cosnaíonn an plean íoctha {price} sa mhí. Ní íocann tú ach amháin má roghnaíonn tú é. Fanann an plean saor in aisce, le 10 n-uaire sa tseachtain.",
-  "testSell": "Cuir íocaíocht ar siúl leis an teachtaireacht a fheiceáil"
+  "testSell": "Cuir íocaíocht ar siúl leis an teachtaireacht a fheiceáil",
+  "askBack": "Ceistigh {ai} arís",
+  "acceptIt": "Glac leis an bhfreagra seo",
+  "acceptedIt": "Ghlac tú leis an bhfreagra seo"
 }

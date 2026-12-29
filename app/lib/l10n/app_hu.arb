@@ -643,5 +643,8 @@
   "freeNow": "Most mindenkinek ingyenes. Senki sem fizet.",
   "sellTitle": "A CollabRaternek már van fizetős csomagja",
   "sellNote": "A fizetős csomag ára {price} havonta. Csak akkor fizetsz, ha ezt választod. Az ingyenes csomag megmarad, heti 10 órával.",
-  "testSell": "Fizetés bekapcsolása az üzenet megnézéséhez"
+  "testSell": "Fizetés bekapcsolása az üzenet megnézéséhez",
+  "askBack": "Kérdezd újra: {ai}",
+  "acceptIt": "Válasz elfogadása",
+  "acceptedIt": "Elfogadtad ezt a választ"
 }

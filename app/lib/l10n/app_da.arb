@@ -643,5 +643,8 @@
   "freeNow": "Gratis for alle lige nu. Ingen betaler.",
   "sellTitle": "CollabRater har nu en betalt plan",
   "sellNote": "Den betalte plan koster {price} om måneden. Du betaler kun, hvis du vælger den. Den gratis plan bliver, med 10 timer om ugen.",
-  "testSell": "Slå betaling til for at se beskeden"
+  "testSell": "Slå betaling til for at se beskeden",
+  "askBack": "Spørg {ai} igen",
+  "acceptIt": "Godtag dette svar",
+  "acceptedIt": "Du har godtaget dette svar"
 }

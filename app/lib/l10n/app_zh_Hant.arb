@@ -643,5 +643,8 @@
   "freeNow": "目前對所有人免費。沒有人需要付費。",
   "sellTitle": "CollabRater 現在有付費方案了",
   "sellNote": "付費方案每月 {price}。只有選擇它才需要付費。免費方案繼續保留，每週 10 小時。",
-  "testSell": "開啟付費以查看訊息"
+  "testSell": "開啟付費以查看訊息",
+  "askBack": "追問 {ai}",
+  "acceptIt": "採納這個回答",
+  "acceptedIt": "你採納了這個回答"
 }

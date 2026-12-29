@@ -645,6 +645,9 @@
 665|CollabRater ya tiene un plan de pago
 666|El plan de pago cuesta {price} al mes. Solo pagas si lo eliges. El plan gratuito sigue, con 10 horas a la semana.
 667|Activar el pago para ver el mensaje
+668|Preguntar otra vez a {ai}
+669|Aceptar esta respuesta
+670|Aceptaste esta respuesta
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

@@ -643,5 +643,8 @@
   "freeNow": "B’xejn għal kulħadd bħalissa. Ħadd ma jħallas.",
   "sellTitle": "CollabRater issa għandu pjan bi ħlas",
   "sellNote": "Il-pjan bi ħlas jiswa {price} fix-xahar. Tħallas biss jekk tagħżlu. Il-pjan b’xejn jibqa’, b’10 sigħat fil-ġimgħa.",
-  "testSell": "Ixgħel il-ħlas biex tara l-messaġġ"
+  "testSell": "Ixgħel il-ħlas biex tara l-messaġġ",
+  "askBack": "Erġa’ staqsi lil {ai}",
+  "acceptIt": "Aċċetta din ir-risposta",
+  "acceptedIt": "Aċċettajt din ir-risposta"
 }

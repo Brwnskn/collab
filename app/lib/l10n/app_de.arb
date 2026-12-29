@@ -643,5 +643,8 @@
   "freeNow": "Im Moment für alle kostenlos. Niemand bezahlt.",
   "sellTitle": "CollabRater hat jetzt einen bezahlten Plan",
   "sellNote": "Der bezahlte Plan kostet {price} im Monat. Du bezahlst nur, wenn du ihn wählst. Der kostenlose Plan bleibt, mit 10 Stunden pro Woche.",
-  "testSell": "Bezahlung einschalten, um die Nachricht zu sehen"
+  "testSell": "Bezahlung einschalten, um die Nachricht zu sehen",
+  "askBack": "{ai} nachfragen",
+  "acceptIt": "Diese Antwort annehmen",
+  "acceptedIt": "Du hast diese Antwort angenommen"
 }

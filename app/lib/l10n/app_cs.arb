@@ -643,5 +643,8 @@
   "freeNow": "Teď je to pro všechny zdarma. Nikdo neplatí.",
   "sellTitle": "CollabRater má nově placený tarif",
   "sellNote": "Placený tarif stojí {price} měsíčně. Platíš, jen když si ho vybereš. Bezplatný tarif zůstává, s 10 hodinami týdně.",
-  "testSell": "Zapnout placení a ukázat zprávu"
+  "testSell": "Zapnout placení a ukázat zprávu",
+  "askBack": "Zeptat se znovu: {ai}",
+  "acceptIt": "Přijmout tuto odpověď",
+  "acceptedIt": "Tuto odpověď máš přijatou"
 }

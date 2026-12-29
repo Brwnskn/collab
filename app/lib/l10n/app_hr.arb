@@ -643,5 +643,8 @@
   "freeNow": "Trenutačno besplatno za sve. Nitko ne plaća.",
   "sellTitle": "CollabRater sada ima plaćeni plan",
   "sellNote": "Plaćeni plan stoji {price} mjesečno. Plaćaš samo ako ga odabereš. Besplatni plan ostaje, s 10 sati tjedno.",
-  "testSell": "Uključi plaćanje da vidiš poruku"
+  "testSell": "Uključi plaćanje da vidiš poruku",
+  "askBack": "Pitaj ponovno: {ai}",
+  "acceptIt": "Prihvati ovaj odgovor",
+  "acceptedIt": "Ovaj je odgovor prihvaćen"
 }

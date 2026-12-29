@@ -641,6 +641,9 @@
 665|CollabRaterissa on nyt maksullinen tilaus
 666|Maksullinen tilaus maksaa {price} kuukaudessa. Maksat vain, jos valitset sen. Ilmainen vaihtoehto säilyy, 10 tuntia viikossa.
 667|Laita maksaminen päälle, niin näet viestin
+668|Kysy uudelleen: {ai}
+669|Hyväksy tämä vastaus
+670|Hyväksyit tämän vastauksen
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

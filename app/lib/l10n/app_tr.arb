@@ -643,5 +643,8 @@
   "freeNow": "Şu anda herkes için ücretsiz. Kimse ödemiyor.",
   "sellTitle": "CollabRater’ın artık ücretli bir planı var",
   "sellNote": "Ücretli plan ayda {price}. Yalnızca seçersen ödersin. Ücretsiz plan haftada 10 saatle devam ediyor.",
-  "testSell": "Mesajı görmek için ödemeyi aç"
+  "testSell": "Mesajı görmek için ödemeyi aç",
+  "askBack": "Yeniden sor: {ai}",
+  "acceptIt": "Bu yanıtı kabul et",
+  "acceptedIt": "Bu yanıtı kabul ettin"
 }

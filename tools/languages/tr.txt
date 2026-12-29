@@ -637,6 +637,9 @@
 665|CollabRater’ın artık ücretli bir planı var
 666|Ücretli plan ayda {price}. Yalnızca seçersen ödersin. Ücretsiz plan haftada 10 saatle devam ediyor.
 667|Mesajı görmek için ödemeyi aç
+668|Yeniden sor: {ai}
+669|Bu yanıtı kabul et
+670|Bu yanıtı kabul ettin
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

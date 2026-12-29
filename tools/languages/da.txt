@@ -641,6 +641,9 @@
 665|CollabRater har nu en betalt plan
 666|Den betalte plan koster {price} om måneden. Du betaler kun, hvis du vælger den. Den gratis plan bliver, med 10 timer om ugen.
 667|Slå betaling til for at se beskeden
+668|Spørg {ai} igen
+669|Godtag dette svar
+670|Du har godtaget dette svar
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

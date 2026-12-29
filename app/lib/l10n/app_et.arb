@@ -643,5 +643,8 @@
   "freeNow": "Praegu kõigile tasuta. Keegi ei maksa.",
   "sellTitle": "CollabRateril on nüüd tasuline pakett",
   "sellNote": "Tasuline pakett maksab {price} kuus. Maksad ainult siis, kui selle valid. Tasuta pakett jääb, 10 tundi nädalas.",
-  "testSell": "Lülita maksmine sisse, et sõnumit näha"
+  "testSell": "Lülita maksmine sisse, et sõnumit näha",
+  "askBack": "Küsi uuesti: {ai}",
+  "acceptIt": "Võta see vastus vastu",
+  "acceptedIt": "Võtsid selle vastuse vastu"
 }

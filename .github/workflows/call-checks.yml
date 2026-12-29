@@ -56,5 +56,17 @@ jobs:
           xvfb-run -a -s "-screen 0 1280x960x24" flutter test integration_test/own_call_test.dart -d linux --dart-define=CALL_FILE=/tmp/call.json
           convert /tmp/call.png -quality 80 /tmp/call.jpg
           echo PICTURE; base64 -w 0 /tmp/call.jpg; echo
+      # The whole app, started and used like a person would, and a made-up key sent to every real AI company: each has to answer that the key is wrong.
+      - name: Use the whole app
+        if: always()
+        working-directory: app
+        run: |
+          sudo apt-get install -yq gnome-keyring python3-pil speech-dispatcher >/dev/null
+          cat > /tmp/with.sh <<'X'
+          set -e
+          echo -n test | gnome-keyring-daemon --unlock --components=secrets > /dev/null
+          ../tools/system_check.sh linux linux /tmp/pictures/linux
+          X
+          LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
       - if: failure()
         run: tail -40 /tmp/relay.log; pactl list short sources

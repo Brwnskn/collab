@@ -643,5 +643,8 @@
   "freeNow": "Dabar nemokama visiems. Niekas nemoka.",
   "sellTitle": "CollabRater jau turi mokamą planą",
   "sellNote": "Mokamas planas kainuoja {price} per mėnesį. Moki tik jei jį pasirenki. Nemokamas planas lieka, 10 valandų per savaitę.",
-  "testSell": "Įjungti mokėjimą, kad pamatytum pranešimą"
+  "testSell": "Įjungti mokėjimą, kad pamatytum pranešimą",
+  "askBack": "Klausk dar kartą: {ai}",
+  "acceptIt": "Priimti šį atsakymą",
+  "acceptedIt": "Šį atsakymą priėmei"
 }

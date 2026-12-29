@@ -641,6 +641,9 @@
 665|CollabRater jau turi mokamą planą
 666|Mokamas planas kainuoja {price} per mėnesį. Moki tik jei jį pasirenki. Nemokamas planas lieka, 10 valandų per savaitę.
 667|Įjungti mokėjimą, kad pamatytum pranešimą
+668|Klausk dar kartą: {ai}
+669|Priimti šį atsakymą
+670|Šį atsakymą priėmei
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

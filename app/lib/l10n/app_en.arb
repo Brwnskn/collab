@@ -1149,5 +1149,15 @@
       }
     }
   },
-  "testSell": "Turn payment on, to see the message"
+  "testSell": "Turn payment on, to see the message",
+  "askBack": "Question {ai}",
+  "@askBack": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptIt": "Accept this answer",
+  "acceptedIt": "You accepted this answer"
 }

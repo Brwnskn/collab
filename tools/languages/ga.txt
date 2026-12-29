@@ -641,6 +641,9 @@
 665|Tá plean íoctha ag CollabRater anois
 666|Cosnaíonn an plean íoctha {price} sa mhí. Ní íocann tú ach amháin má roghnaíonn tú é. Fanann an plean saor in aisce, le 10 n-uaire sa tseachtain.
 667|Cuir íocaíocht ar siúl leis an teachtaireacht a fheiceáil
+668|Ceistigh {ai} arís
+669|Glac leis an bhfreagra seo
+670|Ghlac tú leis an bhfreagra seo
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

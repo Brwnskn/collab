@@ -641,6 +641,9 @@
 665|CollabRater har nu en betald plan
 666|Den betalda planen kostar {price} i månaden. Du betalar bara om du väljer den. Gratisplanen finns kvar, med 10 timmar i veckan.
 667|Slå på betalning för att se meddelandet
+668|Fråga {ai} igen
+669|Godta det här svaret
+670|Du har godtagit det här svaret
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

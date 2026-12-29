@@ -641,6 +641,9 @@
 665|CollabRateril on nüüd tasuline pakett
 666|Tasuline pakett maksab {price} kuus. Maksad ainult siis, kui selle valid. Tasuta pakett jääb, 10 tundi nädalas.
 667|Lülita maksmine sisse, et sõnumit näha
+668|Küsi uuesti: {ai}
+669|Võta see vastus vastu
+670|Võtsid selle vastuse vastu
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

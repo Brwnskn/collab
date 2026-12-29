@@ -665,3 +665,6 @@ freeNow
 sellTitle
 sellNote
 testSell
+askBack
+acceptIt
+acceptedIt

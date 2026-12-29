@@ -643,5 +643,8 @@
   "freeNow": "Gratuit pour tout le monde en ce moment. Personne ne paie.",
   "sellTitle": "CollabRater a maintenant une formule payante",
   "sellNote": "La formule payante coûte {price} par mois. Tu ne paies que si tu la choisis. La formule gratuite reste, avec 10 heures par semaine.",
-  "testSell": "Activer le paiement pour voir le message"
+  "testSell": "Activer le paiement pour voir le message",
+  "askBack": "Questionner {ai}",
+  "acceptIt": "Accepter cette réponse",
+  "acceptedIt": "Tu as accepté cette réponse"
 }

@@ -413,6 +413,9 @@
 665|CollabRater a maintenant une formule payante
 666|La formule payante coûte {price} par mois. Tu ne paies que si tu la choisis. La formule gratuite reste, avec 10 heures par semaine.
 667|Activer le paiement pour voir le message
+668|Questionner {ai}
+669|Accepter cette réponse
+670|Tu as accepté cette réponse
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

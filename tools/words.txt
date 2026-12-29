@@ -588,3 +588,6 @@ freeNow|Free for everyone right now. Nobody pays.|Im Moment für alle kostenlos.
 sellTitle|CollabRater now has a paid plan|CollabRater hat jetzt einen bezahlten Plan
 sellNote|The paid plan costs {price} a month. You only pay if you choose it. The free plan stays, with 10 hours a week.|Der bezahlte Plan kostet {price} im Monat. Du bezahlst nur, wenn du ihn wählst. Der kostenlose Plan bleibt, mit 10 Stunden pro Woche.
 testSell|Turn payment on, to see the message|Bezahlung einschalten, um die Nachricht zu sehen
+askBack|Question {ai}|{ai} nachfragen
+acceptIt|Accept this answer|Diese Antwort annehmen
+acceptedIt|You accepted this answer|Du hast diese Antwort angenommen

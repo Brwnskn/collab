@@ -641,6 +641,9 @@
 665|A CollabRaternek már van fizetős csomagja
 666|A fizetős csomag ára {price} havonta. Csak akkor fizetsz, ha ezt választod. Az ingyenes csomag megmarad, heti 10 órával.
 667|Fizetés bekapcsolása az üzenet megnézéséhez
+668|Kérdezd újra: {ai}
+669|Válasz elfogadása
+670|Elfogadtad ezt a választ
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

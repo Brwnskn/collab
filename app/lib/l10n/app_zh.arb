@@ -643,5 +643,8 @@
   "freeNow": "目前对所有人免费。没有人需要付费。",
   "sellTitle": "CollabRater 现在有付费方案了",
   "sellNote": "付费方案每月 {price}。只有选择它才需要付费。免费方案继续保留，每周 10 小时。",
-  "testSell": "开启付费以查看消息"
+  "testSell": "开启付费以查看消息",
+  "askBack": "追问 {ai}",
+  "acceptIt": "采纳这个回答",
+  "acceptedIt": "你采纳了这个回答"
 }

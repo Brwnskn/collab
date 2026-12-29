@@ -641,6 +641,9 @@
 665|CollabRater má odteraz platený plán
 666|Platený plán stojí {price} mesačne. Platíš, len ak si ho vyberieš. Bezplatný plán zostáva, s 10 hodinami týždenne.
 667|Zapnúť platenie a ukázať správu
+668|Opýtať sa znova: {ai}
+669|Prijať túto odpoveď
+670|Túto odpoveď máš prijatú
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

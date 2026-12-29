@@ -643,5 +643,8 @@
   "freeNow": "Trenutno brezplačno za vse. Nihče ne plača.",
   "sellTitle": "CollabRater ima zdaj plačljiv paket",
   "sellNote": "Plačljiv paket stane {price} na mesec. Plačaš le, če ga izbereš. Brezplačni paket ostane, z 10 urami na teden.",
-  "testSell": "Vklopi plačevanje, da vidiš sporočilo"
+  "testSell": "Vklopi plačevanje, da vidiš sporočilo",
+  "askBack": "Vprašaj znova: {ai}",
+  "acceptIt": "Sprejmi ta odgovor",
+  "acceptedIt": "Ta odgovor je sprejet"
 }
