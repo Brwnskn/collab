@@ -766,7 +766,7 @@ class Workspace extends ChangeNotifier {
 
   /// Who can look things up right now, so nobody guesses at the weather or the news.
   String _searchRule(Chat c, String ai) {
-    if (practice && !needsKeys) return '';
+    if (!hasKey(ai)) return '';
     final on = c.web || _way == 'research';
     if (on && canSearch(ai) && hasKey(ai)) {
       return 'You can search the web. For weather, news, prices, opening hours, sports and anything else that changes, search first and answer with what you find. '

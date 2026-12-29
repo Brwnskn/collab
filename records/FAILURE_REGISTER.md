@@ -36,3 +36,24 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F31 | Test copy: "I already have an account" leads nowhere after a new install | FIXED, IN THE NEXT BUILD | Found by Carl on his tablet, Dec 29, 2026. Every email now gets a practice code on the screen. app/lib/api.dart, with a test. |
 | F32 | The blue looks different from before | OPEN, NEEDS CARL | Seen by Carl while installing, Dec 29, 2026. Icon or screens? |
 | F33 | Tablets did not show the approved table | FIXED, IN THE NEXT BUILD | Found by Carl on his tablet, Dec 29, 2026. Only screens at least 1080 wide showed it, so never a tablet held upright. Now from 640 wide and 640 high. app/lib/screen.dart, tested at four tablet sizes in four languages. |
+
+## Found by Carl on his tablet, Dec 29, 2026 (copy e3b60d8)
+"Written" means the code is there. It is not fixed until the tests pass and Carl has seen it work.
+
+| ID | What | Status |
+| --- | --- | --- |
+| F34 | The home page did not look like the approved picture | WRITTEN. Real pictures taken from the app (Pictures check). |
+| F35 | No list of AIs to add, no way to add any AI | WRITTEN. Pull-out field, 42 AIs, 13 with a free key, and "Add any AI". Keys not tried for real. |
+| F36 | Google's window opens when the user talks (Android) | WRITTEN. Ear.kt. Compiles. Not tried on a real tablet. |
+| F37 | Talk hidden behind the microphone | WRITTEN. Own button. |
+| F38 | Web search brings back nothing | WRITTEN. Google's free key has no search and the app never said so. GPT-OSS and Compound search on a free key. Not tried with a real key. |
+| F39 | Free limits used up at once, so no answers | WRITTEN. Fewer hidden requests, and they go to the key with the most room. |
+| F40 | When the lead AI fails, nobody answers | WRITTEN. The next AI at the table answers. |
+| F41 | Too much waiting in a talk | WRITTEN, NOT MEASURED. |
+| F42 | An AI without credit only shows it at the table | WRITTEN. |
+| F43 | A pretend ad on the home page | WRITTEN. Taken out until there is an ad company. |
+| F44 | Hard to understand at first | PARTLY WRITTEN. |
+| F45 | New words are only in English and German | OPEN. 24 phrases, 31 languages. |
+| F46 | Sign-up feels long | OPEN. |
+| F47 | New AIs have no faces | OPEN. |
+| F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
