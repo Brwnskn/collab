@@ -1968,9 +1968,6 @@ void main() {
         expect(world.w.current!.privates['mistral-small'], hasLength(2));
         expect(world.w.current!.privates['mistral-small']!.last.proposals, isEmpty, reason: 'the whole table can read the plan');
         expect(world.w.current!.messages, isEmpty);
-        final usual = FlutterError.onError; // LOOK
-        FlutterError.onError = (d) { debugPrint('LOOK ${d.toString()}', wrapWidth: 400); usual?.call(d); }; // LOOK
-        addTearDown(() => FlutterError.onError = usual); // LOOK
         for (final language in ['de', 'el', 'fi', 'ar', 'en']) {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();

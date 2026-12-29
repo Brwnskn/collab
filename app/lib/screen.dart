@@ -1075,6 +1075,8 @@ class _MainScreenState extends State<MainScreen> {
     final ink = onColor(fill);
     final name = aiById(ai).name;
     final tight = left < 420;
+    // On a short phone the buttons scroll with the conversation. In some languages they need three rows.
+    final pinned = left >= 560;
     final said = c.privates[ai] ?? const <Message>[];
     return Column(key: const Key('privateScreen'), children: [
       Material(
@@ -1086,9 +1088,9 @@ class _MainScreenState extends State<MainScreen> {
               Icon(Icons.lock, color: ink, size: 20),
               const SizedBox(width: 8),
               Expanded(child: Text(t.privateWith(name), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: 17))),
-              if (tight) IconButton(tooltip: t.closePrivate, icon: Icon(Icons.lock_open, color: ink), onPressed: w.busy ? null : () => _openPrivate(null)),
+              if (!pinned) IconButton(tooltip: t.closePrivate, icon: Icon(Icons.lock_open, color: ink), onPressed: w.busy ? null : () => _openPrivate(null)),
             ]),
-            if (!tight) AiButtons(w, ai, private: true, ink: ink, onPrivate: () => _openPrivate(null)),
+            if (pinned) AiButtons(w, ai, private: true, ink: ink, onPrivate: () => _openPrivate(null)),
           ]),
         ),
       ),
@@ -1102,6 +1104,7 @@ class _MainScreenState extends State<MainScreen> {
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 820),
                 child: Gap(space: 14, [
+                  if (!pinned) AiButtons(w, ai, private: true, onPrivate: () => _openPrivate(null)),
                   Note(t.privateNote(name), icon: Icons.lock_outline),
                   Card.outlined(margin: EdgeInsets.zero, child: Padding(padding: const EdgeInsets.all(8), child: BotList(w, ai, open: true, giveJobs: true))),
                   for (final m in said) _bubble(context, t, c, m, alone: true),
