@@ -1,4 +1,4 @@
-# To complete: 63
+# To complete: 47
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 - [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
@@ -10,24 +10,15 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 18. Speaking without Google in the other 24 languages
 - [ ] 19. A shorter sign-up
 - [ ] 20. Easy to understand the first time
-- [ ] 21. Faces for the 35 new AIs
 - [ ] 22. 100 or more AIs in the list
 - [ ] 23. Scheduled items
 - [ ] 24. Personal finances
 - [ ] 25. GIFs
 - [ ] 26. The number of messages left is true
-- [ ] 27. Another person on the same device can’t see your chats
-- [ ] 28. As many AIs as a paying user wants
-- [ ] 29. One color for the icon and the website
 - [ ] 30. Which blue looked different to you
-- [ ] 31. The website links to the terms and privacy pages
-- [ ] 32. The safety notice tells the truth about who reads messages
 - [ ] 33. Someone who is blocked or waiting can delete their account
 - [ ] 34. Nobody can get around the safety check
 - [ ] 35. The 50-cent charge to unblock an account
-- [ ] 36. The AIs remember files from earlier in the chat
-- [ ] 37. Very long chats stay fast
-- [ ] 38. Every build uses the same parts
 - [ ] 39. Mixer, sound editor and video editor on Windows, Apple and Linux
 - [ ] 40. Cause and proof written down for every failure
 - [ ] 41. A fluent person reads each of the 33 languages (needs Carl, somebody else or a device)
@@ -37,22 +28,15 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 45. Finished copies for Windows, iPhone, iPad, Mac and Linux (needs Carl, somebody else or a device)
 - [ ] 46. ChatGPT checks this list against today’s code (needs Carl, somebody else or a device)
 - [ ] 47. The 109 failures ChatGPT found (needs Carl, somebody else or a device)
-- [ ] 48. Color blocks that run from yellow to blue
 - [ ] 49. Affiliate links, and the users are told
 - [ ] 50. Ads on the free plan, in approved categories
-- [ ] 51. Your legal cover stays on everything that is downloaded
 - [ ] 52. Kindle (Amazon Fire) tablets
 - [ ] 53. Tested on old and new phones with Google’s test phones
 - [ ] 54. AIs from the Middle East, Africa and South America
 - [ ] 55. Video calls inside the app, up to 4 people. The engine is written and tested in calls/. Still missing: the button, the call screen, camera and microphone permission, and the words in 33 languages
 - [ ] 56. Video calls with more than 4 people
-- [ ] 63. One free list and one paid list. Each is sorted by region and no AI is on both
-- [ ] 64. The United States is filled in on both lists, not just the big three
 - [ ] 65. Free AIs from every region that has one
-- [ ] 66. Mistral moves to the paid list. The company ended its free keys
-- [ ] 67. Compound comes off the list. Groq shut it down on September 21
 - [ ] 68. The conversation is in color, on the tablet too
-- [ ] 69. A conversation you copy or download keeps the colors of the AIs
 - [ ] 70. Gmail inside the app. Today only a link opens
 - [ ] 71. Live captions that tell the people in the room apart
 - [ ] 72. The table on a TV while you talk on the phone

@@ -1,4 +1,4 @@
-# Completed: 17
+# Completed: 33
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 Completed means that the code has it and the check found it. Whether it works on your tablet stands beside it.
@@ -14,9 +14,25 @@ Completed means that the code has it and the check found it. Whether it works on
 - [x] 11. “I already have an account” works (not yet tried on the tablet)
 - [x] 12. The table shows on a tablet, upright and sideways (not yet tried on the tablet)
 - [x] 13. No pretend ad, no practice answers (not yet tried on the tablet)
+- [x] 21. Faces for the 35 new AIs (not yet tried on the tablet)
+- [x] 27. Another person on the same device can’t see your chats (not yet tried on the tablet)
+- [x] 28. As many AIs as a paying user wants (not yet tried on the tablet)
+- [x] 29. One color for the icon and the website (not yet tried on the tablet)
+- [x] 31. The website links to the terms and privacy pages (not yet tried on the tablet)
+- [x] 32. The safety notice tells the truth about who reads messages (not yet tried on the tablet)
+- [x] 36. The AIs remember files from earlier in the chat (not yet tried on the tablet)
+- [x] 37. Very long chats stay fast (not yet tried on the tablet)
+- [x] 38. Every build uses the same parts (not yet tried on the tablet)
+- [x] 48. Color blocks that run from yellow to blue (not yet tried on the tablet)
+- [x] 51. Your legal cover stays on everything that is downloaded (not yet tried on the tablet)
 - [x] 57. No lead AI. All AIs at the table are equal and each one answers (not yet tried on the tablet)
 - [x] 58. You are the one who brings the answers together, questions them and decides (not yet tried on the tablet)
 - [x] 59. Every AI shows its sources (not yet tried on the tablet)
 - [x] 60. No tester code. Download and go (not yet tried on the tablet)
 - [x] 61. Free for everyone until you start selling (not yet tried on the tablet)
 - [x] 62. When you turn payment on, a message says that $2.50 a month starts (not yet tried on the tablet)
+- [x] 63. One free list and one paid list. Each is sorted by region and no AI is on both (not yet tried on the tablet)
+- [x] 64. The United States is filled in on both lists, not just the big three (not yet tried on the tablet)
+- [x] 66. Mistral moves to the paid list. The company ended its free keys (not yet tried on the tablet)
+- [x] 67. Compound comes off the list. Groq shut it down on September 21 (not yet tried on the tablet)
+- [x] 69. A conversation you copy or download keeps the colors of the AIs (not yet tried on the tablet)

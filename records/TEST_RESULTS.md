@@ -54,3 +54,10 @@ A test that was not run is not a pass. Newest first.
 - A made-up key went to every company behind the AIs. The seven main ones and the 35 in the list were reached. In the first run 32 of the 35 said the key is wrong, Grok and MiniMax said it in their own way, and Typhoon was at its limit. After the fix all 35 are understood.
 - Found by this and fixed: the same suggestion came up once for each AI; Llama could start with a model that only watches; Grok's and MiniMax's refusals were not understood.
 - NOT tested: a phone or tablet, a real key, a real microphone.
+
+## Carl's list, first round, Dec 29, 2026, 14:16
+
+- App tests 166 of 166 on Linux, voice tests 5 of 5, server 76 of 76.
+- 16 lines are now in: 21, 27, 28, 29, 31, 32, 36, 37, 38, 48, 51, 63, 64, 66, 67, 69. Each has an automatic test with its number, or a check in tools/check_fixes.py.
+- The AI list was compared with OpenRouter's live list on a GitHub machine. The addresses of Inception, Arcee, Poolside, Public AI and AI21 answered. None was tried with a real key.
+- NOT tested: a tablet, a phone, a real key, a real microphone.
