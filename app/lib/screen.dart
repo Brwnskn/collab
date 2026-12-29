@@ -1179,7 +1179,8 @@ class _MainScreenState extends State<MainScreen> {
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: AiWindows(w, open: window, room: left, shown: _shown, left: _left24(t), onTap: _tapWindow, onYou: _messageFocus.requestFocus, speaking: speech.speaking.value,
-              seating: roomy && left >= 640 ? Seating.table : Seating.row),
+              // Tablets have room for the table too, upright and sideways, not only computers.
+              seating: width >= 640 && left >= 640 ? Seating.table : Seating.row),
         ),
       if (window != null) _windowTop(context, t, c, window, room: left >= 560),
       Expanded(

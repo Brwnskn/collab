@@ -249,10 +249,9 @@ class PracticeApi extends Api {
     _creating = birth != null;
     _codeFor = address;
     _tries = 0;
-    // Like the real thing, an unknown email gets no code, only an email saying so.
-    _code = _creating || _accounts.contains(address)
-        ? Random.secure().nextInt(1000000).toString().padLeft(6, '0')
-        : null;
+    // The real server answers an unknown email with an email that says so. No emails are sent here, and after a new install
+    // every email is unknown, so everyone gets a code.
+    _code = Random.secure().nextInt(1000000).toString().padLeft(6, '0');
   }
 
   @override

@@ -1679,6 +1679,28 @@ void main() {
     });
   });
 
+  group('tablets', () {
+    for (final size in const [Size(800, 1216), Size(1280, 736), Size(1000, 760), Size(720, 1100)]) {
+      testWidgets('a tablet shows the Round Table with the user in the middle, ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        for (final language in ['en', 'de', 'el', 'ar']) {
+          world.session.setLanguage(language);
+          await tester.pumpAndSettle();
+          expect(find.byKey(const Key('table')), findsOneWidget, reason: language);
+          expect(tester.takeException(), isNull, reason: language);
+        }
+        await close(tester, world);
+      });
+    }
+
+    test('after a new install, someone who already has an account still gets a practice code', () async {
+      final api = PracticeApi(MemoryStore());
+      await api.sendCode('device', 'back@example.com', 'en');
+      expect(api.practiceCode, isNotNull);
+      expect((await api.verify('back@example.com', api.practiceCode!, 'Tablet')).status, 'active');
+    });
+  });
+
   group('every screen fits', () {
     testWidgets('sign-in screens on a small phone, in every language, light and dark', (tester) async {
       tester.platformDispatcher.textScaleFactorTestValue = 1.6;
