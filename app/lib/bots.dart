@@ -20,7 +20,7 @@ import 'workspace.dart';
 /// Whose bill the work goes on.
 String paidBy(T t, Workspace w, String ai) => switch (ai) {
       'ollama' => t.paysNobody,
-      _ when w.freeKey.any((a) => a.id == ai) || !w.hasKey(ai) => t.paysFree(aiById(ai).name),
+      _ when w.isFree(aiById(ai)) || !w.hasKey(ai) => t.paysFree(aiById(ai).name),
       _ => t.paysKey(keyCompany(aiById(ai))),
     };
 
@@ -211,7 +211,7 @@ class _AddBotState extends State<_AddBot> {
   /// What the test of the key found, or null while it runs.
   String? _found;
   Workspace get w => widget.w;
-  List<AiInfo> get _able => [for (final a in allAis) if (w.canRunBots(a.id)) a];
+  List<AiInfo> get _able => w.botAis;
 
   @override
   void initState() {
@@ -394,8 +394,8 @@ Future<void> showReplace(BuildContext context, Workspace w, String old) => showP
       (context) {
         final t = T.of(context);
         final c = w.current!;
-        bool free(AiInfo a) => !a.own || a.id == 'ollama' || w.freeKey.any((f) => f.id == a.id);
-        final ready = [for (final a in allAis) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
+        bool free(AiInfo a) => !a.own || a.id == 'ollama' || w.isFree(a);
+        final ready = [for (final a in allAis.followedBy(w.joined)) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
         // Free ones come first.
         final others = [...ready.where(free), ...ready.where((a) => !free(a))];
         return Gap(space: 4, [

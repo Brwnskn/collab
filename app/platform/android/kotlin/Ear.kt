@@ -33,10 +33,18 @@ class Ear(private val activity: Activity) {
     /** Which listening this is, so one that was stopped can't answer later. */
     @Volatile private var turn = 0
 
+    /** The user tapped again: that was all. What was said until now still counts. */
+    @Volatile private var enough = false
+
     fun hear(result: MethodChannel.Result) = start(result) { record(turn) }
+
+    fun enough() {
+        enough = true
+    }
 
     private fun start(result: MethodChannel.Result, job: () -> Unit) {
         stop()
+        enough = false
         waiting = result
         if (activity.checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) return job()
         then = job
@@ -86,7 +94,7 @@ class Ear(private val activity: Activity) {
             try {
                 microphone.startRecording()
                 val part = ShortArray(FRAME)
-                while (mine == turn) {
+                while (mine == turn && !enough) {
                     val got = microphone.read(part, 0, FRAME)
                     if (got <= 0) {
                         problem = "no_microphone"

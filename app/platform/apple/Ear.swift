@@ -16,6 +16,9 @@ final class Ear {
     switch call.method {
     case "listen":
       listen((call.arguments as? [String: Any])?["language"] as? String ?? "en-US", result)
+    case "finishListening":
+      finish()
+      result(nil)
     case "stopListening":
       words = ""
       finish()

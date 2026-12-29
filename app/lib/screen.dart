@@ -415,7 +415,8 @@ class _MainScreenState extends State<MainScreen> {
 
   Future<void> _mic() async {
     final t = T.of(context);
-    if (speech.speaking.value == 'user') return stopListening();
+    // A second tap means: I have finished. What was said still counts.
+    if (speech.speaking.value == 'user') return finishListening();
     if (!await _voiceNotice()) return;
     // The microphone would hear the AIs.
     await speech.stop();
@@ -1713,8 +1714,8 @@ class _MainScreenState extends State<MainScreen> {
         initialValue: w.canRunBots(s.dispatcher) ? s.dispatcher : '',
         items: [
           DropdownMenuItem(value: '', child: Text(t.automatic, overflow: TextOverflow.ellipsis)),
-          for (final a in allAis)
-            if (w.canRunBots(a.id)) DropdownMenuItem(value: a.id, child: Text(a.name, overflow: TextOverflow.ellipsis)),
+          for (final a in w.botAis)
+            DropdownMenuItem(value: a.id, child: Text(a.name, overflow: TextOverflow.ellipsis)),
         ],
         onChanged: (v) {
           s.dispatcher = v!;

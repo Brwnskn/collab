@@ -117,6 +117,10 @@ class MainActivity : FlutterActivity() {
                 }
                 // The app listens by itself. No window of Google's opens. See Ear.kt.
                 "hear" -> ear.hear(result)
+                "finishListening" -> {
+                    ear.enough()
+                    result.success(null)
+                }
                 "stopListening" -> {
                     ear.stop()
                     result.success(null)

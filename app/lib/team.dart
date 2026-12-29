@@ -26,6 +26,9 @@ extension TeamWork on Workspace {
   /// Whether bots can run on this AI. The practice AIs in the tests cost nothing.
   bool canRunBots(String ai) => hasKey(ai) || (practice && !needsKeys && usable(ai));
 
+  /// Every AI that bots can run on, the ones from the field and the user's own too.
+  List<AiInfo> get botAis => [for (final a in allAis.followedBy(joined)) if (canRunBots(a.id)) a];
+
   List<Bot> botsOf(String manager) => [for (final b in bots) if (b.manager == manager) b];
 
   void addBot(Bot bot) {
@@ -55,7 +58,7 @@ extension TeamWork on Workspace {
     } on AiProblem {
       return 'none';
     }
-    return ai == 'ollama' ? 'own' : freeKey.any((a) => a.id == ai) ? 'free' : 'paid';
+    return ai == 'ollama' ? 'own' : isFree(aiById(ai)) ? 'free' : 'paid';
   }
 
   // --- The dispatcher ---
@@ -324,7 +327,7 @@ extension TeamWork on Workspace {
 
         await Future.wait([
           for (final ai in {for (final j in open) j.ai})
-            for (var i = 0; i < (ai == 'ollama' || freeKey.any((a) => a.id == ai) ? 1 : 3); i++) hand(ai),
+            for (var i = 0; i < (ai == 'ollama' || isFree(aiById(ai)) ? 1 : 3); i++) hand(ai),
         ]);
         if (crew.stopped) throw const AiProblem('stopped');
 

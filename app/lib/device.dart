@@ -47,6 +47,15 @@ Future<void> stopListening() async {
   }
 }
 
+/// Ends the listening, and still gives back what was said until now.
+Future<void> finishListening() async {
+  try {
+    await _device.invokeMethod<void>('finishListening');
+  } catch (_) {
+    await stopListening();
+  }
+}
+
 /// The Microsoft Store, on Windows. See platform/windows/windows_help.h.
 Future<String?> microsoftStore(String what, Map<String, String> about) => _device.invokeMethod<String>(what, about);
 

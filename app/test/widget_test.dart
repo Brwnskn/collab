@@ -1795,6 +1795,8 @@ void main() {
       expect(asked.last, startsWith('POST ai.example.com/v1/chat/completions'));
       expect(w.hasKey(id), isTrue);
       expect(find.textContaining('the table is full'), findsOneWidget);
+      expect([for (final a in w.botAis) a.id], containsAll(['gpt-oss', 'nemotron', 'gemma', id]), reason: 'bots can run on them, and they can hand out the jobs');
+      expect([await w.checkKey('nemotron'), await w.checkKey(id)], ['free', 'paid']);
       expect(Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast()).ownAis.single['name'], 'House AI', reason: 'it is still there tomorrow');
       ownAis = [];
       await tester.pumpWidget(const SizedBox());
@@ -2580,6 +2582,28 @@ void main() {
       await tap(tester, find.byKey(const Key('talk')));
       expect(find.textContaining('allow the microphone'), findsOneWidget);
       expect(find.byKey(const Key('talkEnd')), findsNothing);
+      await close(tester, world);
+    });
+
+    testWidgets('a second tap on the microphone keeps what was said', (tester) async {
+      const device = MethodChannel('collabrater/device');
+      final messenger = tester.binding.defaultBinaryMessenger;
+      final hearing = Completer<String?>();
+      final asked = <String>[];
+      messenger.setMockMethodCallHandler(device, (call) async {
+        asked.add(call.method);
+        if (call.method == 'finishListening') hearing.complete('Half a sentence');
+        return call.method == 'listen' ? await hearing.future : null;
+      });
+      addTearDown(() => messenger.setMockMethodCallHandler(device, null));
+      final world = await open(tester, signIn: true, talk: true);
+      world.w.settings.voiceNoticeSeen = true;
+      await tester.tap(find.byKey(const Key('mic')));
+      await tester.pump(const Duration(milliseconds: 50));
+      await tester.tap(find.byKey(const Key('mic')));
+      await tester.pumpAndSettle();
+      expect(asked, containsAllInOrder(['listen', 'finishListening']));
+      expect(tester.widget<TextField>(find.byKey(const Key('message'))).controller!.text, 'Half a sentence');
       await close(tester, world);
     });
 

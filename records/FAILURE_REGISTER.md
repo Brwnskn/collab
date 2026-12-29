@@ -80,3 +80,11 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F63 | Scheduled items, personal finances and GIFs are missing | OPEN. |
 | F64 | Four of the records ChatGPT's plan asked for were never made: test results, changelog, release checklist, known limitations | FIXED Dec 29, 2026. They are in records/. |
 | F65 | The plan asked for steps to repeat, cause, files and test output for every failure. Most entries here have only a short proof | OPEN. |
+
+## Found while reading line by line, Dec 29, 2026
+| ID | What | Status |
+| --- | --- | --- |
+| F66 | Bots could not run on an AI added from the field (`bots.dart`) | WRITTEN, test added. |
+| F67 | An AI from the field was missing under Replace (`bots.dart`) | WRITTEN. |
+| F68 | An AI from the field could not be chosen to hand out the jobs (`screen.dart`), and a free one was called paid (`team.dart`) | WRITTEN, test added. |
+| F69 | A second tap on the microphone threw away what was said (`Ear.kt`, `Ear.swift`, `screen.dart`) | WRITTEN, test added. Needs a real microphone. |
