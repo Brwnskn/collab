@@ -30,13 +30,13 @@ const palette = [
 
 /// The color each AI starts with. No two are the same. Places count from 0, so Green 6 is the green row plus 5.
 const aiColors = {
-  'chatgpt': 85, // Green 6
+  'chatgpt': 84, // Green 5, as on the approved home page
   'claude': 24, // Orange 5
   'gemini': 115, // Blue 6
   'perplexity': 50, // Yellow 1, cream
-  'gpt-oss': 87, // Green 8
+  'gpt-oss': 82, // Green 3
   'gemini-flash': 113, // Blue 4
-  'mistral-small': 6, // Red 7
+  'mistral-small': 5, // Red 6
   'eurollm': 138, // Magenta 9
   'apertus': 17, // Coral 8
   'sea-lion': 107, // Sky 8
@@ -56,12 +56,38 @@ const aiColors = {
   'rakuten': 143, // Pink 4
   'sarvam': 38, // Brown 9
   'ollama': 64, // Olive 5
+  'nemotron': 56,
+  'gemma': 146,
+  'llama': 89,
+  'compound': 87,
+  'intellect': 117,
+  'lfm': 149,
+  'flint': 124,
+  'particle': 155,
+  'inkling': 12,
+  'reka': 133,
+  'palmyra': 35,
+  'nova': 75,
+  'phi': 98,
+  'granite': 137,
+  'glm': 118,
+  'minimax': 101,
+  'step': 128,
+  'hunyuan': 47,
+  'ling': 26,
+  'mimo': 93,
+  'solar': 39,
+  'motif': 86,
+  'midm': 156,
+  'sakana': 106,
+  'plamo': 127,
+  'typhoon': 147,
 };
 
-/// The user's own choice comes first. An AI without a color is gray.
+/// The user's own choice comes first. An AI the user added gets a bright color of its own from its name.
 int colorPlace(String ai, Map<String, int> chosen) {
   final own = chosen[ai];
-  return own != null && own >= 0 && own < palette.length ? own : aiColors[ai] ?? 156;
+  return own != null && own >= 0 && own < palette.length ? own : aiColors[ai] ?? (ai.startsWith('my-') ? ai.codeUnits.fold(0, (a, n) => (a * 31 + n) % 15) * 10 + 4 : 156);
 }
 
 Color aiColor(String ai, Map<String, int> chosen) => Color(palette[colorPlace(ai, chosen)]);
@@ -150,7 +176,7 @@ Map<String, int> tableColors(List<String> ais, Map<String, int> chosen, Map<Stri
 Color onColor(Color color) => color.computeLuminance() >= .175 ? Colors.black : Colors.white;
 
 /// The color a message was written in. It stays, even after the user picks another color for that AI.
-Color messageColor(Message m) => Color(palette[m.color ?? aiColors[m.who] ?? 156]);
+Color messageColor(Message m) => Color(palette[m.color ?? colorPlace(m.who, const {})]);
 
 /// Buttons inside a colored box use the box's word color.
 Widget inked(BuildContext context, Color ink, Widget child) {

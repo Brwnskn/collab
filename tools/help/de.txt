@@ -159,7 +159,7 @@ Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video o
 3. Schreib, was du darüber wissen möchtest, und tippe auf „Senden“.
 Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
 ## Sprechen statt tippen
-Tippe auf das Mikrofon. Wenn es fragt, wähle „Schreiben, was ich sage“. Dann sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf.
+Tippe auf das Mikrofon. Wenn es fragt, wähle „Schreiben, was ich sage“. Dann sprich. Deine Worte kommen ins Nachrichtenfeld, und nichts wird gesendet, bevor du auf „Senden“ tippst. Dein Gerät wandelt deine Stimme in Text um und nutzt dafür vielleicht Microsoft, Google oder den Hersteller des Geräts. CollabRater nimmt dich nie auf. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie.
 ## Die Antworten anhören
 Tippe unter einer Antwort auf „Anhören“ oder auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
 ## Im Web suchen
@@ -324,10 +324,10 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
 ## Mit deinen KIs sprechen
 Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
-1. Tippe auf das Mikrofon und wähle „Sprechen“.
+1. Tippe auf „Sprechen“ unter dem Nachrichtenfeld.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
-Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Deine Worte hört der Sprachdienst deines Handys.
+Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Deine Worte hört der Sprachdienst deines Geräts. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:

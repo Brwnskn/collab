@@ -15,7 +15,7 @@ Future<void> showColorPage(BuildContext context, Workspace w) => showPanel(
           final t = T.of(context);
           return Gap(space: 8, [
             Text(t.colorsNote),
-            for (final ai in allAis.followedBy(laterAis)) _box(context, t, w, ai),
+            for (final ai in everyAi) _box(context, t, w, ai),
           ]);
         },
       ),

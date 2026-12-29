@@ -544,3 +544,27 @@ payFailed|The payment did not go through. Try again in a moment.|Die Zahlung hat
 payInUse|This purchase belongs to another CollabRater account. Sign in with that account.|Dieser Kauf gehört zu einem anderen CollabRater-Konto. Melde dich mit diesem Konto an.
 payNothing|No purchase was found in this device’s store account.|Im Store-Konto dieses Geräts wurde kein Kauf gefunden.
 cannotListen|This device can’t listen right now. In its settings, allow the microphone and speech recognition for CollabRater, and check that your language is installed.|Dieses Gerät kann gerade nicht zuhören. Erlaube CollabRater in den Einstellungen des Geräts das Mikrofon und die Spracherkennung, und prüfe, ob deine Sprache installiert ist.
+talkListen|Listening. Speak now.|Ich höre zu. Sprich jetzt.
+voiceNoticeKey|CollabRater listens by itself. It sends the sound to {company} with your own key, only to turn it into words. CollabRater never keeps it.|CollabRater hört selbst zu. Der Ton geht mit deinem eigenen Schlüssel an {company}, nur um daraus Text zu machen. CollabRater behält ihn nie.
+fieldCount|{all} AIs to choose from. {free} have a free key.|{all} KIs zur Auswahl. {free} haben einen kostenlosen Schlüssel.
+fieldNote|Tap an AI, get its key, and it joins your table. CollabRater is not an AI company and does not pay for AI services. Any charges are between you and that company.|Tippe auf eine KI, hol dir ihren Schlüssel, und sie kommt an deinen Tisch. CollabRater ist kein KI-Unternehmen und bezahlt keine KI-Dienste. Kosten sind Sache zwischen dir und dem Unternehmen.
+onlyFree|Only with a free key|Nur mit kostenlosem Schlüssel
+areaAmerica|North America|Nordamerika
+areaEurope|Europe|Europa
+areaChina|China|China
+areaJapan|Japan and Korea|Japan und Korea
+areaIndia|India and Southeast Asia|Indien und Südostasien
+areaOwn|Added by you|Von dir hinzugefügt
+anyAi|Add any AI|Beliebige KI hinzufügen
+anyAiBody|Is an AI missing? If its company has an address for apps that works like OpenAI’s, you can add it here. The company’s website shows the address and gives you the key.|Fehlt eine KI? Wenn ihr Unternehmen eine Adresse für Apps hat, die wie die von OpenAI funktioniert, kannst du sie hier hinzufügen. Die Adresse und den Schlüssel bekommst du auf der Website des Unternehmens.
+aiName|Name of the AI|Name der KI
+aiAddress|Address, starting with https://|Adresse, beginnt mit https://
+haveKey|You already have a key for {company}. It opens this AI too.|Du hast schon einen Schlüssel für {company}. Er öffnet auch diese KI.
+useKey|Use my key|Meinen Schlüssel nutzen
+tableFull|{ai} is ready, but the table is full. Take one AI off, then add {ai}.|{ai} ist bereit, aber der Tisch ist voll. Nimm eine KI herunter und füge dann {ai} hinzu.
+atTable|{ai} is at your table.|{ai} sitzt an deinem Tisch.
+noteFreeKey|{company} gives a free key with a limit for each day.|{company} gibt einen kostenlosen Schlüssel mit einem Limit pro Tag.
+noteOpenRouter|One free key from OpenRouter opens many AIs. Together, the free ones answer about 50 times a day.|Ein kostenloser Schlüssel von OpenRouter öffnet viele KIs. Zusammen antworten die kostenlosen etwa 50-mal am Tag.
+canSearch|Can search the web|Kann im Web suchen
+webWho|Weather, news and prices need an AI that can search: GPT-OSS and Compound (both free), ChatGPT, Claude, Perplexity, or Gemini with a paid key. With a paid key, a search can cost extra.|Wetter, Nachrichten und Preise brauchen eine KI, die suchen kann: GPT-OSS und Compound (beide kostenlos), ChatGPT, Claude, Perplexity oder Gemini mit bezahltem Schlüssel. Mit einem bezahlten Schlüssel kann eine Suche extra kosten.
+howTo|1. Choose your AIs.\n2. Write your question, or tap Talk and say it.\n3. The AIs answer here. Finished work shows on the right, or behind the box button on a phone.|1. Wähle deine KIs.\n2. Schreib deine Frage oder tippe auf Sprechen und sag sie.\n3. Die KIs antworten hier. Fertige Arbeit steht rechts, auf dem Handy hinter dem Knopf mit der Kiste.

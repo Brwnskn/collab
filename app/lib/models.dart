@@ -351,7 +351,8 @@ class Settings {
     ..style = j['style'] ?? ''
     ..instructions = j['instructions'] ?? ''
     ..watchdog = j['watchdog'] ?? true
-    ..web = j['web'] ?? false
+    // A new name, so copies from before start with web search on too.
+    ..web = j['webOn'] ?? true
     ..languageBlock = j['languageBlock'] ?? false
     ..violence = j['violence'] ?? 'realistic'
     ..answerLanguage = j['answerLanguage'] ?? ''
@@ -383,7 +384,8 @@ class Settings {
     ..autoBackup = j['autoBackup'] ?? true
     ..autoName = j['autoName'] ?? ''
     ..autoSize = j['autoSize'] ?? 0
-    ..place = j['place'] ?? '';
+    ..place = j['place'] ?? ''
+    ..ownAis = [for (final a in (j['ownAis'] as List?) ?? const []) (a as Map).cast<String, String>()];
   int rounds = 0;
   String length = 'medium';
 
@@ -391,7 +393,10 @@ class Settings {
   String style = '';
   String instructions = '';
   bool watchdog = true;
-  bool web = false;
+  bool web = true;
+
+  /// AIs the user added by their address: id, name and address.
+  List<Map<String, String>> ownAis = [];
   bool languageBlock = false;
   String violence = 'realistic';
   String answerLanguage = '';
@@ -452,7 +457,7 @@ class Settings {
         'style': style,
         'instructions': instructions,
         'watchdog': watchdog,
-        'web': web,
+        'webOn': web,
         'languageBlock': languageBlock,
         'violence': violence,
         'answerLanguage': answerLanguage,
@@ -485,6 +490,7 @@ class Settings {
         'autoName': autoName,
         'autoSize': autoSize,
         'place': place,
+        'ownAis': ownAis,
       };
 }
 

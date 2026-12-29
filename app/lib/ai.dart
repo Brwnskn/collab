@@ -12,7 +12,7 @@ enum Ask { answer, support, combine, watchdog, codeReview, improve, safety, disp
 enum Good { general, writing, coding, math, research, languages, law, medicine }
 
 class AiInfo {
-  const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}});
+  const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}, this.from = '', this.area = ''});
   final String id;
   final String name;
   final String maker;
@@ -21,7 +21,41 @@ class AiInfo {
   /// True when the user brings their own key and pays that company.
   final bool own;
   final Set<String> regions;
+
+  /// The company in [services] whose key opens this AI. Empty for the AIs the app has always known.
+  final String from;
+
+  /// The part of the world its maker is in: america, europe, china, japan or india.
+  final String area;
 }
+
+/// A company that gives out a key and has an address for apps.
+class Service {
+  const Service(this.name, this.host, this.path, this.keyPage);
+  final String name;
+  final String host;
+  final String path;
+  final String keyPage;
+}
+
+/// Every address here was tried on Dec 29, 2026, and answered. See tools/probe.md.
+const services = {
+  'openrouter': Service('OpenRouter', 'openrouter.ai', '/api/v1', 'https://openrouter.ai/settings/keys'),
+  'groq': Service('Groq', 'api.groq.com', '/openai/v1', 'https://console.groq.com/keys'),
+  'xai': Service('xAI', 'api.x.ai', '/v1', 'https://console.x.ai'),
+  'cohere': Service('Cohere', 'api.cohere.ai', '/compatibility/v1', 'https://dashboard.cohere.com/api-keys'),
+  'deepseek': Service('DeepSeek', 'api.deepseek.com', '/v1', 'https://platform.deepseek.com/api_keys'),
+  'alibaba': Service('Alibaba Cloud', 'dashscope-intl.aliyuncs.com', '/compatible-mode/v1', 'https://modelstudio.console.alibabacloud.com'),
+  'moonshot': Service('Moonshot AI', 'api.moonshot.ai', '/v1', 'https://platform.moonshot.ai/console/api-keys'),
+  'minimax': Service('MiniMax', 'api.minimax.io', '/v1', 'https://platform.minimax.io'),
+  'stepfun': Service('StepFun', 'api.stepfun.ai', '/v1', 'https://platform.stepfun.ai'),
+  'xiaomi': Service('Xiaomi', 'api.xiaomimimo.com', '/v1', 'https://platform.xiaomimimo.com'),
+  'upstage': Service('Upstage', 'api.upstage.ai', '/v1', 'https://console.upstage.ai/api-keys'),
+  'plamo': Service('Preferred Networks', 'api.platform.preferredai.jp', '/v1', 'https://plamo.preferredai.jp/api'),
+  'sakana': Service('Sakana AI', 'api.sakana.ai', '/v1', 'https://console.sakana.ai'),
+  'sarvam': Service('Sarvam AI', 'api.sarvam.ai', '/v1', 'https://dashboard.sarvam.ai'),
+  'typhoon': Service('Typhoon', 'api.opentyphoon.ai', '/v1', 'https://playground.opentyphoon.ai/api-key'),
+};
 
 const allAis = [
   AiInfo('gpt-oss', 'GPT-OSS 20B', 'OpenAI', {Good.general, Good.coding, Good.math}),
@@ -37,29 +71,98 @@ const allAis = [
   AiInfo('ollama', 'Ollama', 'Your own computer', {Good.general, Good.coding}, own: true),
 ];
 
-/// Chatbots that have their own color but can't join the Round Table yet.
+/// AIs that wait in the field. Each joins the app when the user loads its key, and not before.
+/// Those with [AiInfo.own] false have a free key.
+const fieldAis = [
+  AiInfo('compound', 'Compound', 'Groq', {Good.research, Good.general}, from: 'groq', area: 'america'),
+  AiInfo('nemotron', 'Nemotron', 'NVIDIA', {Good.general, Good.coding, Good.math}, from: 'openrouter', area: 'america'),
+  AiInfo('gemma', 'Gemma', 'Google', {Good.general, Good.writing}, from: 'openrouter', area: 'america'),
+  AiInfo('intellect', 'INTELLECT', 'Prime Intellect', {Good.math, Good.coding}, from: 'openrouter', area: 'america'),
+  AiInfo('lfm', 'LFM', 'Liquid AI', {Good.general}, from: 'openrouter', area: 'america'),
+  AiInfo('flint', 'Flint', 'Recursive', {Good.general}, from: 'openrouter', area: 'america'),
+  AiInfo('particle', 'Particle', 'Particle AI', {Good.general}, from: 'openrouter', area: 'america'),
+  AiInfo('cohere', 'Command', 'Cohere', {Good.writing, Good.languages}, from: 'cohere', area: 'america'),
+  AiInfo('grok', 'Grok', 'xAI', {Good.general, Good.research}, own: true, from: 'xai', area: 'america'),
+  AiInfo('meta-ai', 'Muse', 'Meta', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('llama', 'Llama', 'Meta', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('nova', 'Nova', 'Amazon', {Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('phi', 'Phi', 'Microsoft', {Good.math, Good.general}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('granite', 'Granite', 'IBM', {Good.general, Good.coding}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('inkling', 'Inkling', 'Thinking Machines', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('reka', 'Reka', 'Reka AI', {Good.general, Good.research}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('palmyra', 'Palmyra', 'Writer', {Good.writing}, own: true, from: 'openrouter', area: 'america'),
+  AiInfo('glm', 'GLM', 'Z.ai', {Good.coding, Good.general}, from: 'openrouter', area: 'china'),
+  AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}, own: true, from: 'deepseek', area: 'china'),
+  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}, own: true, from: 'alibaba', area: 'china'),
+  AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}, own: true, from: 'moonshot', area: 'china'),
+  AiInfo('minimax', 'MiniMax', 'MiniMax', {Good.coding, Good.general}, own: true, from: 'minimax', area: 'china'),
+  AiInfo('step', 'Step', 'StepFun', {Good.general, Good.math}, own: true, from: 'stepfun', area: 'china'),
+  AiInfo('mimo', 'MiMo', 'Xiaomi', {Good.math, Good.coding}, own: true, from: 'xiaomi', area: 'china'),
+  AiInfo('hunyuan', 'Hunyuan', 'Tencent', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'china'),
+  AiInfo('ernie', 'Ernie', 'Baidu', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'china'),
+  AiInfo('doubao', 'Seed (Doubao)', 'ByteDance', {Good.general}, own: true, from: 'openrouter', area: 'china'),
+  AiInfo('ling', 'Ling', 'Ant Group', {Good.general}, own: true, from: 'openrouter', area: 'china'),
+  AiInfo('solar', 'Solar', 'Upstage', {Good.languages, Good.general}, own: true, from: 'upstage', area: 'japan'),
+  AiInfo('motif', 'Motif', 'Motif Technologies', {Good.languages, Good.general}, own: true, from: 'openrouter', area: 'japan'),
+  AiInfo('midm', 'Mi:dm', 'KT', {Good.languages}, own: true, from: 'openrouter', area: 'japan'),
+  AiInfo('sakana', 'Fugu', 'Sakana AI', {Good.languages, Good.research}, own: true, from: 'sakana', area: 'japan'),
+  AiInfo('plamo', 'PLaMo', 'Preferred Networks', {Good.languages}, own: true, from: 'plamo', area: 'japan'),
+  AiInfo('typhoon', 'Typhoon', 'SCB 10X', {Good.languages}, from: 'typhoon', area: 'india'),
+  AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}, own: true, from: 'sarvam', area: 'india'),
+];
+
+/// Which of a company's many models are this AI.
+const _models = {
+  'compound': r'compound', 'nemotron': r'^nvidia/nemotron.*:free$', 'gemma': r'^google/gemma.*:free$', 'intellect': r'^prime-intellect/.*:free$',
+  'lfm': r'^liquid/.*:free$', 'flint': r'recursive/flint.*:free$', 'particle': r'^particle-ai/.*:free$', 'cohere': r'^command', 'grok': r'^grok-(?!.*(image|video|imagine))',
+  'meta-ai': r'^meta/muse', 'llama': r'^meta-llama/', 'nova': r'^amazon/nova', 'phi': r'^microsoft/phi', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
+  'reka': r'^rekaai/', 'palmyra': r'^writer/', 'glm': r'z-ai/glm.*:free$', 'deepseek': r'^deepseek', 'qwen': r'^qwen(?!.*(image|audio|omni|tts|asr|mt|vl-ocr|embedding|rerank|realtime|livetranslate))',
+  'kimi': r'^(kimi|moonshot)', 'minimax': r'(?i)^minimax-m', 'step': r'^step-(?!.*(audio|tts|asr|image))', 'mimo': r'^mimo-(?!.*(tts|asr))', 'hunyuan': r'^tencent/hy\d', 'ernie': r'^baidu/ernie',
+  'doubao': r'^bytedance-seed/', 'ling': r'^inclusionai/ling-', 'solar': r'^solar(?!.*embedding)', 'motif': r'^motif-technologies/', 'midm': r'^kt/', 'sakana': r'^(fugu|sakana)',
+  'plamo': r'^plamo(?!.*embedding)', 'typhoon': r'^typhoon(?!.*(asr|tts|ocr))', 'sarvam': r'^sarvam-\d',
+};
+
+/// An AI the user added by its address. It works with any company that talks the way OpenAI's service does.
+class OwnAi {
+  const OwnAi(this.id, this.name, this.address);
+  factory OwnAi.fromJson(Map j) => OwnAi('${j['id']}', '${j['name']}', '${j['address']}');
+  final String id;
+  final String name;
+  final String address;
+  Map<String, String> toJson() => {'id': id, 'name': name, 'address': address};
+  AiInfo get info => AiInfo(id, name, Uri.parse(address).host, const {Good.general}, own: true);
+
+  /// Only locked addresses, so a key never travels in the open.
+  static String clean(String typed) {
+    var words = typed.trim().replaceAll(RegExp(r'/+$'), '');
+    if (!words.contains('://')) words = 'https://$words';
+    words = words.replaceAll(RegExp(r'/chat/completions$|/models$'), '');
+    final uri = Uri.tryParse(words);
+    if (uri == null || uri.scheme != 'https' || !uri.host.contains('.') || uri.userInfo.isNotEmpty || uri.hasQuery) throw const AiProblem('bad_address');
+    return words;
+  }
+}
+
+/// The user's own additions, from the settings.
+List<OwnAi> ownAis = [];
+
+/// Chatbots that have their own color but have no way in for apps yet.
 const laterAis = [
   AiInfo('copilot', 'Copilot', 'Microsoft', {Good.general, Good.coding}),
-  AiInfo('grok', 'Grok', 'xAI', {Good.general, Good.research}),
-  AiInfo('meta-ai', 'Meta AI', 'Meta', {Good.general}),
   AiInfo('pi', 'Pi', 'Inflection AI', {Good.general}),
-  AiInfo('cohere', 'Cohere', 'Cohere', {Good.writing, Good.languages}),
   AiInfo('lumo', 'Lumo', 'Proton', {Good.general}),
   AiInfo('alice', 'Alice', 'Yandex', {Good.general, Good.languages}),
-  AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}),
-  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}),
-  AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}),
-  AiInfo('doubao', 'Doubao', 'ByteDance', {Good.general}),
-  AiInfo('ernie', 'Ernie', 'Baidu', {Good.general, Good.languages}),
   AiInfo('hyperclova', 'HyperCLOVA X', 'Naver', {Good.languages}),
   AiInfo('rakuten', 'Rakuten AI', 'Rakuten', {Good.languages}),
-  AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}),
 ];
 
 /// Models that developers build with, not ready-made chatbots. They have no color.
 const developerModels = [('Falcon', 'Technology Innovation Institute'), ('InkubaLM', 'Lelapa AI'), ('Latam-GPT', 'CENIA')];
 
-AiInfo aiById(String id) => allAis.followedBy(laterAis).firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
+/// Every AI the app has a name and a color for.
+Iterable<AiInfo> get everyAi => allAis.followedBy(fieldAis).followedBy(laterAis);
+
+AiInfo aiById(String id) => everyAi.followedBy(ownAis.map((a) => a.info)).firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
 
 class AiRequest {
   const AiRequest({
@@ -73,8 +176,12 @@ class AiRequest {
     this.model = '',
     this.lastUserText = '',
     this.keep = false,
+    this.quick = false,
   });
   final Ask ask;
+
+  /// For spoken talk and small checks: the AI should not think long first.
+  final bool quick;
   final String system;
   final String text;
   final List<Attachment> files;
@@ -87,9 +194,13 @@ class AiRequest {
   /// Lets the AI's company keep this answer in the user's own account, where it offers that.
   final bool keep;
 
-  /// The same request without the creativity setting.
+  /// The same request without the creativity setting and without asking for speed.
   AiRequest get plain => AiRequest(
       ask: ask, system: system, text: text, files: files, web: web, maxTokens: maxTokens, model: model, lastUserText: lastUserText, keep: keep);
+
+  /// The same request without web search.
+  AiRequest get noWeb => AiRequest(
+      ask: ask, system: system, text: text, files: files, maxTokens: maxTokens, creativity: creativity, model: model, lastUserText: lastUserText, keep: keep, quick: quick);
 }
 
 class AiPart {
@@ -199,8 +310,15 @@ abstract class KeyedAi extends Ai {
       var response = await ask(r);
       if (response.statusCode != 200) {
         var why = await response.stream.bytesToString();
+        // A free key often has no web search. An answer without it beats no answer, and the AI is told it could not look.
+        if (r.web && const {400, 402, 403, 404, 413, 429}.contains(response.statusCode)) {
+          final still = AiRequest(ask: r.ask, system: '${r.system}\n\nWeb search did not work just now. If the answer needs live facts, say in one sentence that you could not look them up.', text: r.text,
+              files: r.files, maxTokens: r.maxTokens, creativity: r.creativity, model: r.model, lastUserText: r.lastUserText, keep: r.keep, quick: r.quick);
+          response = await ask(r = still);
+          if (response.statusCode != 200) why = await response.stream.bytesToString();
+        }
         // Some newer models refuse the creativity setting. The question matters more, so it goes again without it.
-        if (response.statusCode == 400 && r.creativity != null && why.contains('temperature')) {
+        if (response.statusCode == 400 && ((r.creativity != null && why.contains('temperature')) || (r.quick && why.toLowerCase().contains('think')))) {
           response = await ask(r.plain);
           if (response.statusCode != 200) why = await response.stream.bytesToString();
         }
@@ -474,6 +592,7 @@ class Gemini extends KeyedAi implements Draws {
         'generationConfig': {
           'maxOutputTokens': r.maxTokens + thinkingRoom,
           if (r.creativity != null) 'temperature': r.creativity,
+          if (r.quick && RegExp(r'gemini-[3-9]').hasMatch(r.model)) 'thinkingConfig': {'thinkingLevel': 'low'},
         },
         if (r.web) 'tools': [{'google_search': <String, dynamic>{}}],
         'contents': [
@@ -624,6 +743,8 @@ class PlainChatAi extends KeyedAi {
         if (r.creativity != null) 'temperature': r.creativity,
         // GPT-OSS thinks first. A little is enough here, and leaves more of the free limit for answers.
         if (r.model.contains('gpt-oss')) 'reasoning_effort': 'low',
+        // Groq lets GPT-OSS look things up on the web, also on the free key.
+        if (r.web && host == 'api.groq.com' && r.model.contains('gpt-oss')) 'tools': [{'type': 'browser_search'}],
         'messages': [
           {'role': 'system', 'content': r.system},
           {
@@ -652,8 +773,49 @@ class PlainChatAi extends KeyedAi {
 
   @override
   Future<List<String>> models() async {
-    final data = await get(Uri.https(host, '$path/models')) as Map;
-    return {for (final m in data['data'] as List) if (wanted((m as Map)['id'] as String)) m['id'] as String}.toList();
+    final found = await get(Uri.https(host, '$path/models'));
+    // Typhoon sends the bare list.
+    final list = found is List ? found : (found as Map)['data'] as List;
+    return {for (final m in list) if (wanted((m as Map)['id'] as String)) m['id'] as String}.toList();
+  }
+}
+
+/// Which AIs can look things up on the web with the user's key. The others are told to leave that to these.
+bool canSearch(String ai) => const {'gemini', 'chatgpt', 'claude', 'perplexity', 'gpt-oss', 'compound'}.contains(ai);
+
+/// Turns a recording into words, with a key the user already has. No other company hears it.
+/// Groq knows 99 languages and Mistral 13, so [hearingAi] looks at the language first.
+String? hearingAi(String language, bool Function(String ai) hasKey) {
+  const mistral = {'en', 'zh', 'hi', 'es', 'ar', 'fr', 'pt', 'ru', 'de', 'ja', 'ko', 'it', 'nl'};
+  if (hasKey('gpt-oss')) return 'gpt-oss';
+  if (hasKey('mistral-small') && mistral.contains(language)) return 'mistral-small';
+  return hasKey('chatgpt') ? 'chatgpt' : null;
+}
+
+Future<String> soundToWords(String ai, String key, Uint8List wav, String language, ClientMaker makeClient) async {
+  final (url, model) = switch (ai) {
+    'gpt-oss' => ('https://api.groq.com/openai/v1/audio/transcriptions', 'whisper-large-v3-turbo'),
+    'mistral-small' => ('https://api.mistral.ai/v1/audio/transcriptions', 'voxtral-mini-latest'),
+    _ => ('https://api.openai.com/v1/audio/transcriptions', 'gpt-4o-mini-transcribe'),
+  };
+  final client = makeClient();
+  try {
+    final request = http.MultipartRequest('POST', Uri.parse(url))
+      ..headers['authorization'] = 'Bearer $key'
+      ..fields.addAll({'model': model, 'language': language})
+      ..files.add(http.MultipartFile.fromBytes('file', wav, filename: 'talk.wav'));
+    final http.StreamedResponse answer;
+    final String body;
+    try {
+      answer = await client.send(request).timeout(const Duration(seconds: 20));
+      body = utf8.decode(await answer.stream.toBytes().timeout(const Duration(seconds: 20)));
+    } catch (_) {
+      throw const AiProblem('offline');
+    }
+    if (answer.statusCode != 200) throw KeyedAi.problemFor(answer.statusCode, body, retryAfter: answer.headers['retry-after']);
+    return '${(jsonDecode(body) as Map)['text'] ?? ''}'.trim();
+  } finally {
+    client.close();
   }
 }
 
@@ -693,8 +855,18 @@ KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
       'claude' => Anthropic(key, makeClient),
       'gemini' => Gemini(key, makeClient),
       'ollama' => OwnComputerAi(ownComputer(key), makeClient),
-      _ => Perplexity(key, makeClient),
+      'perplexity' => Perplexity(key, makeClient),
+      _ => _fromField(id, key, makeClient),
     };
+
+KeyedAi _fromField(String id, String key, ClientMaker makeClient) {
+  if (services[aiById(id).from] case final s?) return PlainChatAi(key, makeClient, s.host, s.path, RegExp(_models[id]!).hasMatch);
+  final own = ownAis.where((a) => a.id == id).firstOrNull;
+  if (own == null) throw const AiProblem('not_open');
+  final at = Uri.parse(own.address);
+  // Sound, pictures and search models can't chat.
+  return PlainChatAi(key, makeClient, at.authority, at.path, (m) => !RegExp('embed|whisper|tts|image|rerank|moderation|guard').hasMatch(m));
+}
 
 /// Where each company hands out keys.
 const keyPages = {
@@ -713,7 +885,13 @@ const keyPages = {
 const affiliates = <String>{};
 
 /// The company that gives out the key. It is not always the one that made the AI.
-String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', 'ollama' => 'Ollama', _ => a.maker };
+String keyCompany(AiInfo a) => switch (a.id) { 'gpt-oss' => 'Groq', 'ollama' => 'Ollama', _ => services[a.from]?.name ?? a.maker };
+
+/// The page where this AI's key is made. Null for one the user added by its address.
+String? keyPage(AiInfo a) => keyPages[a.id] ?? services[a.from]?.keyPage;
+
+/// AIs that open with the same key.
+String keyFamily(String ai) => ai == 'gpt-oss' ? 'groq' : aiById(ai).from.isEmpty ? ai : aiById(ai).from;
 
 /// AIs whose company gives a free key, by place. Google allows its free key for an app's users only outside
 /// Europe, the UK and Switzerland, so there Gemini is listed with the paid ones.
@@ -733,7 +911,10 @@ String startingModel(String ai, List<String> models) {
     'mistral-small' => const ['mistral-small-latest', 'mistral-small'],
     'sea-lion' => const ['SEA-LION'],
     'ollama' => const ['gpt-oss'],
-    _ => const ['sonar'],
+    'perplexity' => const ['sonar'],
+    'compound' => const ['mini'],
+    // The smaller ones answer sooner and cost less.
+    _ => const ['flash', 'lite', 'mini', 'small', 'turbo'],
   }) {
     for (final m in models) {
       if (m.contains(word)) return m;

@@ -168,7 +168,7 @@ Tap the plus button beside the message box. Choose Camera, Photos, Video or File
 3. Type what you want to know about it and tap Send.
 Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
-Tap the microphone. If it asks, choose Type what I say. Then talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you.
+Tap the microphone. If it asks, choose Type what I say. Then talk. Your words go into the message box, and nothing is sent until you tap Send. Your device turns your voice into text, and it may use Microsoft, Google or the device’s maker to do that. CollabRater never records you. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound.
 ## Hear the answers
 Tap Listen under an answer, or Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
 ## Search the web
@@ -340,10 +340,10 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
 ## Talk with your AIs
 This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
-1. Tap the microphone and choose Talk.
+1. Tap Talk, below the message box.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
-To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. Your words are heard by your phone's own voice service.
+To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. Your words are heard by your device's own voice service. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:

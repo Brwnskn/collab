@@ -85,8 +85,9 @@ class AiWindows extends StatelessWidget {
 
   /// The user sits in the middle, the lead AI across from them, and the supporting AIs on either side.
   Widget _table(BuildContext context, Chat c) {
-    final low = room < 800;
-    final lines = room < 900 ? 1 : 2;
+    // As on the approved home page: a small letter, the name, the line, and one line of words.
+    const low = true;
+    const lines = 1;
     final lead = c.seats.firstWhere((s) => s.ai == c.lead, orElse: () => c.seats.first);
     final sides = [for (final s in c.seats) if (s != lead) _ai(context, c, s, low, lines)];
     const gap = SizedBox(width: 14, height: 12);
@@ -96,7 +97,7 @@ class AiWindows extends StatelessWidget {
         key: const Key('table'),
         constraints: const BoxConstraints(maxWidth: 940),
         padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
-        decoration: BoxDecoration(color: colors.surfaceContainerHighest, borderRadius: BorderRadius.circular(48), border: Border.all(color: colors.outlineVariant)),
+        decoration: BoxDecoration(color: colors.brightness == Brightness.light ? const Color(0xFFE7E2DE) : colors.surfaceContainerHighest, borderRadius: BorderRadius.circular(46), border: Border.all(color: colors.outlineVariant)),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
           Row(children: [const Spacer(), gap, Expanded(child: _ai(context, c, lead, low, lines)), gap, const Spacer()]),
           gap,
@@ -147,7 +148,7 @@ class AiWindows extends StatelessWidget {
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(ai.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin ? 13 : 15)),
+              Text('${ai.name}${seating == Seating.table && seat.ai == c.lead ? ' · ${t.lead}' : ''}', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin && seating != Seating.table ? 13 : 15)),
               if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w600)),
             ]),
           ),
@@ -164,7 +165,7 @@ class AiWindows extends StatelessWidget {
         ),
         if (lines > 0) ...[
           SizedBox(height: thin ? 5 : 8),
-          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: thin ? 12 : 13, height: 1.35)),
+          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: thin && seating != Seating.table ? 12 : 13, height: 1.35)),
         ],
       ]),
     );
@@ -182,14 +183,14 @@ class AiWindows extends StatelessWidget {
       onTap: onYou,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          CircleAvatar(radius: 16, backgroundColor: color, child: Icon(Icons.person, size: 20, color: Colors.white)),
+          CircleAvatar(radius: lines == 1 ? 12 : 16, backgroundColor: color, child: Icon(Icons.person, size: lines == 1 ? 16 : 20, color: Colors.white)),
           const SizedBox(width: 8),
           Expanded(child: Text(t.you, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: 15))),
         ]),
         const SizedBox(height: 8),
         SizedBox(height: 3, child: ColoredBox(color: color.withValues(alpha: .28))),
         const SizedBox(height: 8),
-        Text(left, maxLines: lines, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontSize: 13, height: 1.35)),
+        Text(lines == 1 ? left.split('\n').last : left, maxLines: lines, overflow: TextOverflow.ellipsis, style: const TextStyle(color: color, fontSize: 13, height: 1.35)),
       ]),
     );
   }

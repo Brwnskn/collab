@@ -1,5 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Only while the user talks. Android asks the user first. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <!-- allowBackup is off, so chats and keys are never copied to Google's backup. The app has its own locked backup. -->
     <application
         android:label="CollabRater"
@@ -44,7 +47,7 @@
             <action android:name="android.intent.action.TTS_SERVICE"/>
         </intent>
         <intent>
-            <action android:name="android.speech.action.RECOGNIZE_SPEECH"/>
+            <action android:name="android.speech.RecognitionService"/>
         </intent>
         <intent>
             <action android:name="android.intent.action.VIEW"/>

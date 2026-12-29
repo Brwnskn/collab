@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
+import 'dart:math' show min;
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
@@ -26,8 +27,11 @@ import 'workspace.dart';
 // --- Choosing AIs ---
 
 class AiPicker extends StatelessWidget {
-  const AiPicker(this.w, {super.key, this.showPaid = false});
+  const AiPicker(this.w, {super.key, this.showPaid = false, this.field = false});
   final Workspace w;
+
+  /// Shows the field too, with every AI that can still join.
+  final bool field;
 
   /// Opens the list of paid AIs right away.
   final bool showPaid;
@@ -39,20 +43,26 @@ class AiPicker extends StatelessWidget {
           final t = T.of(context);
           final c = w.current!;
           return Gap([
-            Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
-            Text(t.aisDifferBody),
+            if (!field) ...[
+              Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
+              Text(t.aisDifferBody),
+            ],
             Text(t.aisCare, style: soft(context)),
             Text(t.pickBody),
+            for (final a in w.joined) _row(context, t, c, a),
             if (w.needsKeys) ...[
-              heading(context, t.freeKeys),
-              for (final a in w.freeKey) _row(context, t, c, a),
+              if (!field) heading(context, t.freeKeys),
+              for (final a in w.freeKey)
+                if (!field || w.hasKey(a.id)) _row(context, t, c, a),
             ] else ...[
               heading(context, t.freeList),
               Text(t.freeListNote, style: soft(context)),
             ],
             if (w.builtIn.any((a) => a.id == 'gemini-flash')) Text(t.geminiNote, style: soft(context)),
             for (final a in w.builtIn) _row(context, t, c, a),
-            ExpansionTile(
+            if (w.needsKeys && field)
+              for (final a in w.ownKey) if (w.hasKey(a.id)) _row(context, t, c, a) else const SizedBox()
+            else ExpansionTile(
               key: const PageStorageKey('paidList'),
               tilePadding: EdgeInsets.zero,
               shape: const Border(),
@@ -76,6 +86,7 @@ class AiPicker extends StatelessWidget {
                 },
               ),
             ]),
+            if (field) _Field(w),
           ]);
         },
       );
@@ -113,14 +124,175 @@ class AiPicker extends StatelessWidget {
   }
 }
 
-Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = false}) =>
-    showPanel(context, T.of(context).chooseAis, (_) => AiPicker(w, showPaid: showPaid));
+/// The field with every AI. It is pulled out from the side, and the table stays in view beside it.
+Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = false}) => showGeneralDialog<void>(
+      context: context,
+      barrierDismissible: true,
+      barrierLabel: T.of(context).close,
+      barrierColor: Colors.black38,
+      transitionDuration: const Duration(milliseconds: 220),
+      transitionBuilder: (context, move, _, child) => SlideTransition(
+        position: Tween(begin: Offset(Directionality.of(context) == TextDirection.rtl ? -1 : 1, 0), end: Offset.zero).animate(CurvedAnimation(parent: move, curve: Curves.easeOut)),
+        child: child,
+      ),
+      pageBuilder: (context, _, __) => Align(
+        alignment: AlignmentDirectional.centerEnd,
+        child: Material(
+          key: const Key('field'),
+          color: Theme.of(context).colorScheme.surface,
+          child: SafeArea(
+            child: SizedBox(
+              width: min(460, MediaQuery.sizeOf(context).width * .94),
+              child: Column(children: [
+                Padding(
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 12, 8, 6),
+                  child: Row(children: [
+                    Expanded(child: heading(context, T.of(context).chooseAis)),
+                    IconButton(tooltip: T.of(context).close, icon: const Icon(Icons.close), onPressed: () => Navigator.pop(context)),
+                  ]),
+                ),
+                Expanded(child: SingleChildScrollView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 24), child: AiPicker(w, showPaid: showPaid, field: true))),
+              ]),
+            ),
+          ),
+        ),
+      ),
+    );
+
+/// The AIs that wait outside the app. Tapping one leads to its key, and with the key it joins the table.
+class _Field extends StatefulWidget {
+  const _Field(this.w);
+  final Workspace w;
+  @override
+  State<_Field> createState() => _FieldState();
+}
+
+class _FieldState extends State<_Field> {
+  bool _onlyFree = false;
+  Workspace get w => widget.w;
+
+  static String _areaOf(AiInfo a) => a.id.startsWith('my-')
+      ? 'own'
+      : a.area.isNotEmpty
+          ? a.area
+          : const {'mistral-small': 'europe', 'sea-lion': 'india'}[a.id] ?? 'america';
+
+  Future<void> _any() async {
+    final t = T.of(context);
+    final id = await showPanel<String>(context, t.anyAi, (_) => _AnyAi(w), width: 480);
+    if (id != null && mounted) await _join(aiById(id));
+  }
+
+  Future<void> _join(AiInfo a) async {
+    await showKeys(context, w, only: a.id);
+    if (!mounted) return;
+    // One without a key goes away again, so the field holds no dead ends.
+    if (a.id.startsWith('my-') && !w.hasKey(a.id)) w.forgetOwnAi(a.id);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    final all = w.inField;
+    final shown = [for (final a in all) if (!_onlyFree || w.isFree(a)) a];
+    final areas = {'own': t.areaOwn, 'america': t.areaAmerica, 'europe': t.areaEurope, 'china': t.areaChina, 'japan': t.areaJapan, 'india': t.areaIndia};
+    return Gap(space: 8, [
+      const Divider(height: 24),
+      Text(t.fieldCount('${all.length + w.joined.length}', '${[...all, ...w.joined].where(w.isFree).length}'), style: const TextStyle(fontWeight: FontWeight.bold)),
+      Text(t.fieldNote, style: soft(context)),
+      OutlinedButton.icon(key: const Key('anyAi'), onPressed: _any, icon: const Icon(Icons.add), label: Text(t.anyAi, textAlign: TextAlign.center)),
+      SwitchListTile(key: const Key('onlyFree'), contentPadding: EdgeInsets.zero, dense: true, title: Text(t.onlyFree), value: _onlyFree, onChanged: (v) => setState(() => _onlyFree = v)),
+      for (final area in areas.entries)
+        if (shown.any((a) => _areaOf(a) == area.key)) ...[
+          Padding(padding: const EdgeInsets.only(top: 8), child: heading(context, area.value)),
+          for (final a in shown) if (_areaOf(a) == area.key) _tile(t, a),
+        ],
+      if (!_onlyFree) ...[
+        Padding(padding: const EdgeInsets.only(top: 8), child: heading(context, t.notYet)),
+        Text(laterAis.map((a) => '${a.name} (${a.maker})').join(', '), style: soft(context)),
+      ],
+    ]);
+  }
+
+  Widget _tile(T t, AiInfo a) {
+    final fill = aiColor(a.id, w.settings.colors);
+    final ink = onColor(fill);
+    return Material(
+      color: fill,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: BorderSide(color: Theme.of(context).colorScheme.outlineVariant)),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        key: Key('join-${a.id}'),
+        onTap: () => _join(a),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+          child: Row(children: [
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(a.name == a.maker ? a.name : '${a.name} · ${a.maker}', style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                Text(t.goodFor(a.good.map((g) => goodWord(t, g)).join(', ')), style: TextStyle(color: ink, fontSize: 13)),
+                if (canSearch(a.id) && a.id != 'gemini') Text(t.canSearch, style: TextStyle(color: ink, fontSize: 13)),
+              ]),
+            ),
+            const SizedBox(width: 8),
+            if (w.isFree(a)) Padding(padding: const EdgeInsetsDirectional.only(end: 6), child: Text(t.free, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: 13))),
+            Icon(Icons.add_circle_outline, color: ink, semanticLabel: t.getKey),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// The name and the address of an AI that is not in the field. Its key comes in the next step.
+class _AnyAi extends StatefulWidget {
+  const _AnyAi(this.w);
+  final Workspace w;
+  @override
+  State<_AnyAi> createState() => _AnyAiState();
+}
+
+class _AnyAiState extends State<_AnyAi> {
+  final _name = TextEditingController(), _address = TextEditingController();
+  String _problem = '';
+
+  @override
+  void dispose() {
+    _name.dispose();
+    _address.dispose();
+    super.dispose();
+  }
+
+  void _next() {
+    try {
+      Navigator.pop(context, widget.w.ownAi(_name.text, _address.text));
+    } on AiProblem catch (e) {
+      setState(() => _problem = problemWords(T.of(context), e.name, _name.text));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return Gap([
+      Text(t.anyAiBody),
+      TextField(key: const Key('anyName'), controller: _name, decoration: InputDecoration(labelText: t.aiName)),
+      TextField(key: const Key('anyAddress'), controller: _address, autocorrect: false, keyboardType: TextInputType.url, decoration: InputDecoration(labelText: t.aiAddress), onSubmitted: (_) => _next()),
+      if (_problem.isNotEmpty) Semantics(liveRegion: true, child: Text(_problem)),
+      FilledButton(key: const Key('anyNext'), onPressed: _next, child: Text(t.next)),
+    ]);
+  }
+}
 
 // --- Keys ---
 
 /// What to know before getting this company's key.
 String keyNote(T t, AiInfo a, {required bool free}) => a.id == 'ollama'
     ? t.noteOllama
+    : a.from == 'openrouter'
+    ? (free ? t.noteOpenRouter : t.notePaid(keyCompany(a)))
+    : free && a.from.isNotEmpty
+    ? t.noteFreeKey(keyCompany(a))
     : !free
     ? t.notePaid(keyCompany(a))
     : switch (a.id) {
@@ -159,7 +331,8 @@ class _Keys extends StatefulWidget {
 }
 
 class _KeysState extends State<_Keys> {
-  final _fields = {for (final a in allAis) a.id: TextEditingController()};
+  late final _all = [...widget.w.freeKey, ...widget.w.ownKey, ...widget.w.joined, if (widget.only case final id? when aiById(id).from.isNotEmpty || id.startsWith('my-')) if (!widget.w.hasKey(id)) aiById(id)];
+  late final _fields = {for (final a in _all) a.id: TextEditingController()};
   final _status = <String, String>{};
   String? _testing;
   Workspace get w => widget.w;
@@ -172,14 +345,14 @@ class _KeysState extends State<_Keys> {
     super.dispose();
   }
 
-  Future<void> _add(AiInfo a) async {
+  Future<void> _add(AiInfo a, {String? key}) async {
     final t = T.of(context);
     setState(() => _testing = a.id);
     String result;
     try {
-      await w.addKey(a.id, _fields[a.id]!.text);
+      await w.addKey(a.id, key ?? _fields[a.id]!.text, trial: true);
       _fields[a.id]!.clear();
-      result = t.keyWorks;
+      result = '${t.keyWorks} ${w.mustSetUp ? '' : w.seat(a.id) ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
     } on AiProblem catch (e) {
       result = problemWords(t, e.name, a.name);
     }
@@ -198,7 +371,7 @@ class _KeysState extends State<_Keys> {
           final t = T.of(context);
           return Gap([
             Text(t.keysBody),
-            for (final a in [...w.freeKey, ...w.ownKey])
+            for (final a in _all)
               if (widget.only == null || widget.only == a.id)
                 Card.outlined(
                   child: Padding(
@@ -222,12 +395,16 @@ class _KeysState extends State<_Keys> {
                         ),
                         OutlinedButton(onPressed: () => w.removeKey(a.id), child: Text(t.removeKey)),
                       ] else ...[
-                        Text(keyNote(t, a, free: w.freeKey.contains(a))),
-                        Text(a.id == 'ollama' ? t.stepsOllama : w.freeKey.contains(a) ? t.stepsFree(keyCompany(a)) : t.stepsPaid(keyCompany(a))),
-                        Align(
+                        if (!a.id.startsWith('my-')) Text(keyNote(t, a, free: w.isFree(a))),
+                        if (w.familyKey(a.id) case final mine?) ...[
+                          Text(t.haveKey(keyCompany(a))),
+                          FilledButton(key: Key('useKey-${a.id}'), onPressed: _testing == null ? () => _add(a, key: mine) : null, child: Text(_testing == a.id ? t.testing : t.useKey)),
+                        ],
+                        if (!a.id.startsWith('my-')) Text(a.id == 'ollama' ? t.stepsOllama : w.isFree(a) ? t.stepsFree(keyCompany(a)) : t.stepsPaid(keyCompany(a))),
+                        if (keyPage(a) case final page?) Align(
                           alignment: AlignmentDirectional.centerStart,
                           child: TextButton.icon(
-                            onPressed: () => openLink(keyPages[a.id]!),
+                            onPressed: () => openLink(page),
                             icon: const Icon(Icons.open_in_new, size: 18),
                             label: Text(a.id == 'ollama' ? 'ollama.com' : t.openKeyPage(keyCompany(a))),
                           ),
@@ -253,7 +430,7 @@ class _KeysState extends State<_Keys> {
                     ]),
                   ),
                 ),
-            if ([...w.freeKey, ...w.ownKey].any((a) => w.hasKey(a.id)))
+            if (_all.any((a) => w.hasKey(a.id)))
               OutlinedButton(
                 onPressed: () async {
                   if (w.keysHavePassword) {

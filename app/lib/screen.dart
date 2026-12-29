@@ -112,6 +112,9 @@ class _MainScreenState extends State<MainScreen> {
     if (byApp) _closer = Timer.periodic(const Duration(seconds: 1), (_) => _countQuiet());
   }
 
+  /// On a wide screen the finished work and the sources sit on the right, as on the approved home page, until the user closes them.
+  bool _workShut = false;
+
   void _closeBoard() {
     _closer?.cancel();
     if (_board != null) setState(() => _board = null);
@@ -178,9 +181,8 @@ class _MainScreenState extends State<MainScreen> {
       },
       onHide: () {
         if (w.ready) unawaited(w.save());
-        // The phone's own voice window hides the app too. That is not the end of the conversation.
-        // Elsewhere nothing goes on listening while the app is out of sight.
-        if (_talking && !Platform.isAndroid) _endTalk();
+        // Nothing goes on listening while the app is out of sight.
+        if (_talking) _endTalk();
         if (!_talking) unawaited(_conversationOver());
       },
     );
@@ -193,8 +195,12 @@ class _MainScreenState extends State<MainScreen> {
     };
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
-      // While talking, the answers are read together once they are all in.
-      if (w.settings.readAloud && !_talking) _read([m]);
+      if (_talking) {
+        final talk = _talks;
+        _saying = _saying.then((_) => _talking && talk == _talks ? _read([m]) : null);
+      } else if (w.settings.readAloud) {
+        _read([m]);
+      }
     };
   }
 
@@ -305,6 +311,35 @@ class _MainScreenState extends State<MainScreen> {
   bool _talking = false;
   int _talks = 0;
 
+  /// The answers are read one after another, each as soon as it is there. The next AI writes while the first one speaks.
+  Future<void> _saying = Future.value();
+
+  /// Listens to one thing, without any window of Google's. On Android the user's own AI key turns the sound into words;
+  /// without such a key, and on other devices, the device does it by itself.
+  Future<String?> _hear(String language) async {
+    final code = language.split('-').first;
+    if (!Platform.isAndroid || w.hearing(code) == null) return listenHere(language);
+    final sound = await hearHere();
+    if (sound == null) return null;
+    try {
+      return await w.wordsOf(sound, code);
+    } on AiProblem catch (e) {
+      if (mounted) tell(context, problemWords(T.of(context), e.name, aiById(w.hearing(code) ?? '').name));
+      return null;
+    }
+  }
+
+  /// Said once, before the first time.
+  Future<bool> _voiceNotice() async {
+    final t = T.of(context);
+    if (w.settings.voiceNoticeSeen) return true;
+    final ear = Platform.isAndroid ? w.hearing(Localizations.localeOf(context).languageCode) : null;
+    if (!await confirm(context, ear != null ? t.voiceNoticeKey(keyCompany(aiById(ear))) : Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return false;
+    w.settings.voiceNoticeSeen = true;
+    w.changed();
+    return true;
+  }
+
   void _endTalk() {
     if (!_talking) return;
     setState(() => _talking = false);
@@ -315,18 +350,14 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _talk() async {
     final t = T.of(context);
     if (_talking) return _endTalk();
-    if (w.busy) return;
-    if (!w.settings.voiceNoticeSeen) {
-      if (!await confirm(context, t.voiceNoticePhone, t.next) || !mounted) return;
-      w.settings.voiceNoticeSeen = true;
-      w.changed();
-    }
+    if (w.busy || !await _voiceNotice() || !mounted) return;
     final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
     final alone = _private;
     // A talk that was ended may still be finishing. Only the newest one goes on.
     final mine = ++_talks;
     setState(() => _talking = true);
+    w.spoken = true;
     await speech.stop();
     try {
       await converse<Message>(
@@ -335,7 +366,7 @@ class _MainScreenState extends State<MainScreen> {
         listen: () async {
           speech.speaking.value = 'user';
           try {
-            return await listenHere(language);
+            return await _hear(language);
           } finally {
             speech.speaking.value = null;
           }
@@ -343,26 +374,25 @@ class _MainScreenState extends State<MainScreen> {
         ask: (words) async {
           List<Message> said() => alone == null ? chat.messages : (chat.privates[alone] ?? const []);
           final before = said().length;
+          _saying = Future.value();
           _message.text = words;
           await _send();
           return [for (final m in said().skip(before)) if (m.isAi && m.text.isNotEmpty) m];
         },
-        read: _read,
+        read: (_) => _saying,
       );
     } on PlatformException catch (e) {
       if (mounted && mine == _talks) tell(context, e.code == 'none' ? t.useKeyboardMic : t.cannotListen);
     } finally {
+      if (mine == _talks) w.spoken = false;
       if (mounted && mine == _talks) setState(() => _talking = false);
     }
   }
 
   Future<void> _mic() async {
     final t = T.of(context);
-    if (!w.settings.voiceNoticeSeen) {
-      if (!await confirm(context, Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return;
-      w.settings.voiceNoticeSeen = true;
-      w.changed();
-    }
+    if (speech.speaking.value == 'user') return stopListening();
+    if (!await _voiceNotice()) return;
     // The microphone would hear the AIs.
     await speech.stop();
     // Windows has a typing window of its own, which writes straight into the box.
@@ -374,7 +404,7 @@ class _MainScreenState extends State<MainScreen> {
         speech.speaking.value = 'user';
         final String? words;
         try {
-          words = await listenHere(language);
+          words = await _hear(language);
         } finally {
           speech.speaking.value = null;
         }
@@ -605,6 +635,8 @@ class _MainScreenState extends State<MainScreen> {
               _wide = wide;
               final board = _board != null;
               final boardWidth = ((box.maxWidth - 281) * .46).clamp(380.0, 760.0);
+              _side = box.maxWidth >= 1240;
+              final work = _side && !board && !_workShut && _private == null;
               return PopScope(
                 // The phone's own Back button closes the open screen before it leaves the app.
                 canPop: !((board && !wide) || _private != null || (one && (_tableOpen || _window != null))),
@@ -645,7 +677,7 @@ class _MainScreenState extends State<MainScreen> {
                               width: double.infinity,
                               child: Text('${w.needsKeys ? t.testCopyKeys : t.testCopy} ${t.openTestTools}', textAlign: TextAlign.center,
                                   // A small phone keeps its room for the chat.
-                                  maxLines: left < 600 ? 1 : null, overflow: left < 600 ? TextOverflow.ellipsis : null, style: const TextStyle(color: Color(0xFF3B3018), fontSize: 13)),
+                                  maxLines: left < 1000 ? 1 : null, overflow: left < 1000 ? TextOverflow.ellipsis : null, style: const TextStyle(color: Color(0xFF3B3018), fontSize: 13)),
                             ),
                           ),
                         ),
@@ -663,8 +695,12 @@ class _MainScreenState extends State<MainScreen> {
                                 ? _tableScreen(context, t, box.biggest)
                                 : _private != null
                                     ? _privateScreen(context, t, _private!, left)
-                                    : _middle(context, t, wide, left, one, wide ? box.maxWidth - 281 - (board ? boardWidth + 1 : 0) : box.maxWidth),
+                                    : _middle(context, t, wide, left, one, wide ? box.maxWidth - 281 - (board ? boardWidth + 1 : work ? 301 : 0) : box.maxWidth),
                           ),
+                        if (work) ...[
+                          const VerticalDivider(width: 1),
+                          SizedBox(width: 300, child: WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: () => setState(() => _workShut = true), onFile: _use)),
+                        ],
                         if (board && wide) ...[const VerticalDivider(width: 1), SizedBox(width: boardWidth, child: _boardView(t))],
                         if (board && !wide) Expanded(child: _boardView(t)),
                       ]),
@@ -717,11 +753,17 @@ class _MainScreenState extends State<MainScreen> {
         ],
       );
 
+  /// True when there is room for the finished work beside the table.
+  bool _side = false;
+
   Widget _workButton(T t) => IconButton(
         key: const Key('work'),
         tooltip: t.finishedWork,
         icon: Badge(isLabelVisible: w.finished.isNotEmpty, label: Text('${w.finished.length}'), child: const Icon(Icons.inventory_2_outlined)),
-        onPressed: () => _board?.kind == 'work' ? _closeBoard() : _openBoard('work'),
+        onPressed: () {
+          if (_side && _board == null) return setState(() => _workShut = !_workShut);
+          _board?.kind == 'work' ? _closeBoard() : _openBoard('work');
+        },
       );
 
   /// A small face for each AI at the table, on its own color. Tapping one opens that AI's conversation.
@@ -785,9 +827,12 @@ class _MainScreenState extends State<MainScreen> {
     }
 
     // Windows open over the main screen, because the sliding menu is gone by then.
+    // Close together on a computer, as on the approved home page. Fingers get more room.
+    final near = drawer || onPhone ? VisualDensity.standard : const VisualDensity(vertical: -3);
     Widget item(IconData icon, String words, VoidCallback? go, {String? key, double indent = 0}) => ListTile(
           key: key == null ? null : Key(key),
           dense: true,
+          visualDensity: near,
           contentPadding: EdgeInsetsDirectional.only(start: 14 + indent, end: 14),
           horizontalTitleGap: 12,
           leading: Icon(icon, size: 22),
@@ -803,6 +848,7 @@ class _MainScreenState extends State<MainScreen> {
     Widget fold(String key, IconData icon, Widget title, bool open, VoidCallback flip) => ListTile(
           key: Key(key),
           dense: true,
+          visualDensity: near,
           contentPadding: const EdgeInsets.symmetric(horizontal: 14),
           horizontalTitleGap: 12,
           leading: Icon(icon, size: 22),
@@ -823,7 +869,7 @@ class _MainScreenState extends State<MainScreen> {
             item(Icons.add, t.newChat, w.busy ? null : w.newChat, key: 'newChat'),
             item(Icons.visibility_off_outlined, t.temporaryChat, w.busy ? null : () => w.newChat(temporary: true)),
             item(Icons.folder_outlined, t.projects, () => showProjects(home, w, openDoc: _openEditor)),
-            item(Icons.inventory_2_outlined, t.finishedWork, () => _openBoard('work'), key: 'workMenu'),
+            item(Icons.inventory_2_outlined, t.finishedWork, () => _side && _board == null ? setState(() => _workShut = false) : _openBoard('work'), key: 'workMenu'),
             fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15)), _extras, () => _extras = !_extras),
             if (_extras)
               for (final (icon, words, kind) in [
@@ -844,6 +890,7 @@ class _MainScreenState extends State<MainScreen> {
               item(Icons.code, t.devTools, () => showDeveloperTools(home), key: 'devTools', indent: 14),
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
               item(Icons.settings_outlined, t.settings, () => showSettings(home, w, widget.session, speech, onAccount: widget.onAccount), key: 'settings', indent: 14),
+              item(Icons.workspace_premium_outlined, t.viewPlans, () => showUpgrade(home, w), key: 'plans', indent: 14),
               item(Icons.help_outline, t.help, () => showHelp(home), key: 'help', indent: 14),
             ],
             const Divider(height: 12),
@@ -914,10 +961,6 @@ class _MainScreenState extends State<MainScreen> {
             ),
         ]),
       ),
-      Padding(
-        padding: const EdgeInsets.all(14),
-        child: OutlinedButton(onPressed: () => showUpgrade(context, w), child: Text(t.viewPlans)),
-      ),
     ]);
   }
 
@@ -927,7 +970,7 @@ class _MainScreenState extends State<MainScreen> {
   /// The user is the host and cannot be removed.
   Widget _person(BuildContext context, T t) => Container(
         key: const Key('host'),
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
         decoration: _box(context, Colors.white),
         child: Text('${t.you} · ${t.host}', style: const TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
       );
@@ -949,12 +992,10 @@ class _MainScreenState extends State<MainScreen> {
               key: Key('seat-${seat.ai}'),
               onTap: () => setState(() => open ? _unfolded.remove(seat.ai) : _unfolded.add(seat.ai)),
               child: Padding(
-                padding: const EdgeInsets.fromLTRB(12, 12, 4, 12),
+                padding: const EdgeInsets.fromLTRB(12, 10, 4, 10),
                 child: Row(children: [
-                  Icon(open ? Icons.expand_less : Icons.expand_more, color: ink, size: 20),
-                  const SizedBox(width: 6),
                   Expanded(
-                    child: Text('$name${seat.ai == c.lead ? ' · ${t.lead}' : ''}', style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                    child: Text('$name${seat.ai == c.lead ? ' · ${t.lead}' : ''}', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
                   ),
                 ]),
               ),
@@ -1142,9 +1183,7 @@ class _MainScreenState extends State<MainScreen> {
     final seat = c.seats.indexWhere((s) => s.ai == _window);
     final window = seat < 0 ? null : _window;
     bool here(Message m) => window == null || m.who == window || m.who == 'user';
-    final ad = !tight && !w.paid && !c.crisis && w.blockedBy == null;
     final waiting = c.messages.expand((m) => m.proposals).where((p) => p.status == 'pending').length;
-    final talked = c.messages.where((m) => m.isAi && m.text.isNotEmpty).toList();
     return Column(children: [
       if (!tight) Padding(
         padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
@@ -1155,19 +1194,11 @@ class _MainScreenState extends State<MainScreen> {
           ),
           IconButton(key: const Key('options'), tooltip: t.discussion, icon: const Icon(Icons.tune), onPressed: _options),
           const SizedBox(width: 4),
-          if (width < 480) IconButton(
+          IconButton(
             key: const Key('plan'),
             tooltip: t.sharedPlan,
             icon: Badge(isLabelVisible: waiting > 0, label: Text('$waiting'), child: const Icon(Icons.checklist)),
             onPressed: () => showPlan(context, w),
-          ) else Badge(
-            isLabelVisible: waiting > 0,
-            label: Text('$waiting'),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 190),
-              child: OutlinedButton(
-                  key: const Key('plan'), onPressed: () => showPlan(context, w), child: Text(t.sharedPlan, textAlign: TextAlign.center)),
-            ),
           ),
           _workButton(t),
           if (roomy) ...[const SizedBox(width: 12), _faces()],
@@ -1217,7 +1248,8 @@ class _MainScreenState extends State<MainScreen> {
                       Text(t.whatShouldTheyWorkOn, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
                       if (one && onPhone && MediaQuery.orientationOf(context) == Orientation.landscape) Note(t.holdUpright, icon: Icons.stay_current_portrait),
                       if (!w.paid) Note('${_left24(t)}\n${t.freeTip}', icon: Icons.schedule),
-                      Card.outlined(child: Padding(padding: const EdgeInsets.all(16), child: AiPicker(w))),
+                      Text(t.howTo, style: const TextStyle(fontSize: 16, height: 1.6)),
+                      Align(alignment: AlignmentDirectional.centerStart, child: OutlinedButton.icon(key: const Key('openField'), icon: const Icon(Icons.groups_outlined), onPressed: w.busy ? null : () => showPicker(this.context, w), label: Text(t.chooseAis))),
                     ],
                     for (final m in c.messages.where(here)) _bubble(context, t, c, m),
                     if (w.live case final m? when w.alone == null && m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
@@ -1226,18 +1258,6 @@ class _MainScreenState extends State<MainScreen> {
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     // With a phone's keyboard open there is no room below, so the help line moves into the chat.
                     if (c.crisis && tight) CrisisCard(w.country),
-                    // While the team's list waits for a yes, its buttons stay in view.
-                    if (!w.busy && window == null && talked.isNotEmpty && (c.team == null || c.team!.step == 'ready'))
-                      Wrap(spacing: 8, runSpacing: 8, children: [
-                        if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1)
-                          OutlinedButton(onPressed: w.combine, child: Text(t.combine)),
-                        OutlinedButton(onPressed: w.checkClaims, child: Text(t.checkClaims)),
-                        if (speech.works) ...[
-                          OutlinedButton(onPressed: () => _read(talked), child: Text(t.hearAll)),
-                          OutlinedButton(onPressed: speech.stop, child: Text(t.stopVoices)),
-                        ],
-                      ]),
-                    if (ad && small) _ad(context, t),
                   ]),
                 ),
               ),
@@ -1257,8 +1277,8 @@ class _MainScreenState extends State<MainScreen> {
         ),
       ),
       if (c.crisis && !tight) Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4), child: CrisisCard(w.country)),
-      if (ad && !small) _ad(context, t),
-      Material(color: Theme.of(context).colorScheme.surface, child: SafeArea(top: false, child: Padding(padding: EdgeInsets.all(tight ? 6 : 12), child: _composer(context, t, c, tight)))),
+      // The same ground as the conversation, as on the approved home page.
+      SafeArea(top: false, child: Padding(padding: tight ? const EdgeInsets.all(6) : const EdgeInsets.fromLTRB(16, 4, 16, 12), child: _composer(context, t, c, tight))),
     ]);
   }
 
@@ -1365,6 +1385,7 @@ class _MainScreenState extends State<MainScreen> {
     final fill = Color(palette[w.placeOfMessage(m)]);
     final color = own ? onColor(fill) : colors.primary;
     return Container(
+      margin: MediaQuery.sizeOf(context).width >= 640 ? const EdgeInsetsDirectional.only(end: 72) : null,
       decoration: BoxDecoration(
         color: own ? fill : const {'watchdog', 'filter'}.contains(m.who) ? warmColor(context) : colors.surface,
         borderRadius: BorderRadius.circular(20),
@@ -1475,21 +1496,6 @@ class _MainScreenState extends State<MainScreen> {
     };
   }
 
-  Widget _ad(BuildContext context, T t) => Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-        child: Container(
-          key: const Key('ad'),
-          padding: const EdgeInsetsDirectional.only(start: 12),
-          decoration: BoxDecoration(color: Theme.of(context).colorScheme.surface, borderRadius: BorderRadius.circular(10)),
-          child: Wrap(crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [
-            Text(t.ad, style: const TextStyle(fontWeight: FontWeight.bold)),
-            Text(t.sampleAd),
-            TextButton(onPressed: () => tell(context, t.adReported), child: Text(t.reportAd)),
-            TextButton(onPressed: () => showUpgrade(context, w), child: Text(t.removeAds)),
-          ]),
-        ),
-      );
-
   PopupMenuItem<String> _plusItem(String value, IconData icon, String words, {bool on = false}) => PopupMenuItem(
         key: Key('plus-$value'),
         value: value,
@@ -1500,6 +1506,8 @@ class _MainScreenState extends State<MainScreen> {
     c.web = !c.web;
     w.changed();
   }
+
+  static final _pill = FilledButton.styleFrom(minimumSize: const Size(48, 40), padding: const EdgeInsets.symmetric(horizontal: 14));
 
   Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         if (_files.isNotEmpty || _way.isNotEmpty)
@@ -1577,24 +1585,9 @@ class _MainScreenState extends State<MainScreen> {
             ),
           ),
           // Linux has no voice typing of its own to open.
-          if (speech.canTalk)
-            PopupMenuButton<String>(
-              key: const Key('mic'),
-              tooltip: t.speak,
-              iconColor: Colors.black,
-              icon: const Icon(Icons.mic_none),
-              onSelected: (v) => v == 'talk' ? _talk() : _mic(),
-              itemBuilder: (_) => [
-                PopupMenuItem(key: const Key('typeWhatISay'), value: 'type', child: Row(children: [const Icon(Icons.keyboard_voice_outlined), const SizedBox(width: 12), Flexible(child: Text(t.typeWhatISay))])),
-                PopupMenuItem(
-                    key: const Key('talk'),
-                    value: 'talk',
-                    enabled: !w.busy && !_talking,
-                    child: Row(children: [const Icon(Icons.record_voice_over_outlined), const SizedBox(width: 12), Flexible(child: Text(t.talk))])),
-              ],
-            )
-          else if (!Platform.isLinux)
-            IconButton(tooltip: t.speak, color: Colors.black, icon: const Icon(Icons.mic_none), onPressed: _mic),
+          // One tap, and what the user says is written in the box.
+          if (speech.canTalk || !Platform.isLinux)
+            IconButton(key: const Key('mic'), tooltip: t.typeWhatISay, color: Colors.black, icon: Icon(!_talking && speech.speaking.value == 'user' ? Icons.mic : Icons.mic_none), onPressed: _talking ? null : _mic),
           if (w.busy || w.teamGoing)
             IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: () {
               _endTalk();
@@ -1611,7 +1604,12 @@ class _MainScreenState extends State<MainScreen> {
           // Messages go to everyone. Tapping an AI's window talks to that one alone.
           if (_private != null) Text(t.privateWith(aiById(_private!).name), style: soft(context)),
           // Only there while a talk is going on, so it can always be ended.
-          if (_talking) ActionChip(key: const Key('talkEnd'), avatar: const Icon(Icons.call_end, size: 18), label: Text(t.talkEnd), onPressed: _endTalk),
+          if (_talking) ...[
+            FilledButton.icon(key: const Key('talkEnd'), style: _pill, icon: const Icon(Icons.call_end, size: 18), label: Text(t.talkEnd), onPressed: _endTalk),
+            if (speech.speaking.value == 'user') Semantics(liveRegion: true, child: Text(t.talkListen, style: const TextStyle(fontWeight: FontWeight.bold))),
+          ] else if (speech.canTalk && !tight)
+            // Its own button: one tap, and the table listens and answers aloud.
+            FilledButton.icon(key: const Key('talk'), style: _pill, icon: const Icon(Icons.record_voice_over_outlined, size: 18), label: Text(t.talk), onPressed: w.busy ? null : _talk),
           // With the keyboard open or the phone sideways, this is under the conversation controls.
           if (!tight) _leftBox(context, t),
           // On a short screen the team job is in the menu, so the chat keeps its room.
@@ -1648,7 +1646,22 @@ class _MainScreenState extends State<MainScreen> {
   Widget _controls(BuildContext context, T t) {
     final c = w.current!;
     final s = w.settings;
+    final talked = c.messages.where((m) => m.isAi && m.text.isNotEmpty).toList();
+    void go(VoidCallback job) {
+      Navigator.of(context).maybePop();
+      job();
+    }
+
     return Gap([
+      if (!w.busy && talked.isNotEmpty && (c.team == null || c.team!.step == 'ready'))
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          if (talked.where((m) => aiById(m.who).maker.isNotEmpty).length > 1) OutlinedButton(onPressed: () => go(w.combine), child: Text(t.combine)),
+          OutlinedButton(onPressed: () => go(w.checkClaims), child: Text(t.checkClaims)),
+          if (speech.works) ...[
+            OutlinedButton(onPressed: () => go(() => _read(talked)), child: Text(t.hearAll)),
+            OutlinedButton(onPressed: speech.stop, child: Text(t.stopVoices)),
+          ],
+        ]),
       DropdownButtonFormField<int>(
         isExpanded: true,
         decoration: InputDecoration(labelText: t.rounds),
@@ -1662,7 +1675,7 @@ class _MainScreenState extends State<MainScreen> {
       SwitchListTile(
         contentPadding: EdgeInsets.zero,
         title: Text(t.webSearch),
-        subtitle: Text(t.webSearchNote),
+        subtitle: Text(t.webWho),
         value: c.web,
         onChanged: (v) {
           c.web = v;

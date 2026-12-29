@@ -28,14 +28,18 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
   return await _device.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
 }
 
-/// Listens until the user has finished one thing, with the device's own speech recognition. On Android that is its own window.
+/// Records one thing the user says, on Android, and returns the sound as a wav file, or null if nothing was said. No window opens.
+/// It is never written to the device. Throws a [PlatformException] when the microphone is not allowed or not there.
+Future<Uint8List?> hearHere() => _device.invokeMethod<Uint8List>('hear');
+
+/// Listens until the user has finished one thing, with the device's own speech recognition. No window opens.
 /// Returns the words, or null if nothing was said. Throws a [PlatformException] when the device can't listen:
-/// 'none' where Android has no such window, such as on some Fire tablets, and anything else when listening is not allowed or not ready.
+/// 'none' where Android has nothing for that, such as on some Fire tablets, and anything else when listening is not allowed or not ready.
 Future<String?> listenHere(String language) => _device.invokeMethod<String>('listen', {'language': language});
 
-/// Lets go of the microphone at once. Android's own window closes by itself.
+/// Lets go of the microphone at once.
 Future<void> stopListening() async {
-  if (!const {TargetPlatform.iOS, TargetPlatform.macOS, TargetPlatform.windows}.contains(defaultTargetPlatform)) return;
+  if (!const {TargetPlatform.android, TargetPlatform.iOS, TargetPlatform.macOS, TargetPlatform.windows}.contains(defaultTargetPlatform)) return;
   try {
     await _device.invokeMethod<void>('stopListening');
   } catch (_) {

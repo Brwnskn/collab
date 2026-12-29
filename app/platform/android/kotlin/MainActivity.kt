@@ -16,7 +16,6 @@ import android.os.Build
 import android.provider.MediaStore
 import android.provider.OpenableColumns
 import android.provider.Settings
-import android.speech.RecognizerIntent
 import android.webkit.MimeTypeMap
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -29,8 +28,8 @@ import kotlin.concurrent.thread
 /** The few things the app needs from Android itself. */
 class MainActivity : FlutterActivity() {
     private val saveCode = 7101
-    private val listenCode = 7102
     private val openCode = 7103
+    private val ear = Ear(this)
     private var saveFrom: String? = null
     private var player: MediaPlayer? = null
     private var waiting: MethodChannel.Result? = null
@@ -104,11 +103,13 @@ class MainActivity : FlutterActivity() {
                         }
                     }
                 }
-                // Android's own voice window. The app never hears or records the voice, it only gets the words.
-                "listen" -> ask(result, listenCode, Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-                    putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-                    putExtra(RecognizerIntent.EXTRA_LANGUAGE, call.argument<String>("language"))
-                })
+                // The app listens by itself. No window of Google's opens. See Ear.kt.
+                "hear" -> ear.hear(result)
+                "listen" -> ear.listen(call.argument<String>("language"), result)
+                "stopListening" -> {
+                    ear.stop()
+                    result.success(null)
+                }
                 // Android's own window for choosing a sound or a video. The app gets a copy of that one file.
                 "openMedia" -> ask(result, openCode, Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
                     addCategory(Intent.CATEGORY_OPENABLE)
@@ -286,7 +287,13 @@ class MainActivity : FlutterActivity() {
         muxer.release()
     }
 
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == Ear.PERMISSION) ear.answered(grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED)
+    }
+
     override fun onDestroy() {
+        ear.stop()
         player?.release()
         player = null
         super.onDestroy()
@@ -341,8 +348,6 @@ class MainActivity : FlutterActivity() {
                     mapOf("path" to copy.path, "name" to name)
                 }
             }
-            listenCode -> finish(value = data?.takeIf { resultCode == Activity.RESULT_OK }
-                ?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull())
             else -> super.onActivityResult(requestCode, resultCode, data)
         }
     }

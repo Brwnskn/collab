@@ -622,14 +622,15 @@ void main() {
 
     testWidgets('the plans page picks nothing for you, and paying removes ads', (tester) async {
       final world = await open(tester, signIn: true);
-      expect(find.byKey(const Key('ad')), findsOneWidget);
-      await tap(tester, find.text('Remove ads'));
+      expect(find.byKey(const Key('ad')), findsNothing, reason: 'there is no ad company yet, so nothing pretends to be an ad');
+      await menu(tester);
+      await tap(tester, find.byKey(const Key('plans')));
       expect(tester.widget<FilledButton>(find.byKey(const Key('pay'))).onPressed, isNull);
       expect(find.textContaining('not the AI models'), findsOneWidget);
       expect(find.textContaining('unlimited plan with an AI company'), findsOneWidget);
       await tap(tester, find.text('\$2.50 a month').last);
       await tap(tester, find.byKey(const Key('pay')));
-      expect(find.byKey(const Key('ad')), findsNothing);
+      expect(world.w.paid, isTrue);
       await close(tester, world);
     });
   });
@@ -1703,6 +1704,132 @@ void main() {
     });
   });
 
+  group('the field with every AI', () {
+    // Each company's own address answers, the way it did when it was tried for real.
+    http.Client company(List<String> asked, {int chat = 200, String only = ''}) => MockClient.streaming((r, b) async {
+          final sent = await b.bytesToString();
+          asked.add('${r.method} ${r.url.host}${r.url.path} ${r.method == 'POST' && sent.startsWith('{') ? (jsonDecode(sent) as Map)['model'] ?? '' : ''}'.trim());
+          if (r.method == 'GET') {
+            return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'groq/compound-mini', 'house-1']) {'id': m}]}))), 200);
+          }
+          if (chat != 200 && (only.isEmpty || sent.contains(only))) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"no"}}')), chat);
+          return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
+        });
+
+    testWidgets('an AI joins the table with its key, and one key opens the others of that company', (tester) async {
+      final asked = <String>[];
+      tester.view.physicalSize = const Size(1280, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, makeClient: () => company(asked), practicePause: Duration.zero);
+      await w.open();
+      w.settings
+        ..paymentNoticeSeen = true
+        ..setUp = true;
+      await w.addKey('gpt-oss', 'groq-key');
+      w.current!.seats = [Seat('gpt-oss')];
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Builder(builder: (context) => Scaffold(body: TextButton(onPressed: () => showPicker(context, w), child: const Text('field')))),
+      ));
+      await tap(tester, find.text('field'));
+      expect(find.byKey(const Key('field')), findsOneWidget);
+      expect(find.byKey(const Key('join-deepseek')), findsOneWidget);
+      await tap(tester, find.byKey(const Key('onlyFree')));
+      expect(find.byKey(const Key('join-deepseek')), findsNothing);
+      await tap(tester, find.byKey(const Key('join-nemotron')));
+      await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
+      await tap(tester, find.byKey(const Key('test-nemotron')));
+      await tester.pumpAndSettle();
+      expect(asked, contains('POST openrouter.ai/api/v1/chat/completions nvidia/nemotron-3-ultra-550b-a55b:free'), reason: 'a key only counts when the AI really answers');
+      expect(w.keyModels['nemotron'], ['nvidia/nemotron-3-ultra-550b-a55b:free'], reason: 'the free ones only');
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron']);
+      await tester.tap(find.byTooltip('Close').last);
+      await tester.pumpAndSettle();
+      await tap(tester, find.byKey(const Key('join-gemma')));
+      await tap(tester, find.byKey(const Key('useKey-gemma')));
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron', 'gemma']);
+      await tester.tap(find.byTooltip('Close').last);
+      await tester.pumpAndSettle();
+      // Any other AI, by its address. The table is full now, and the app says so.
+      await tap(tester, find.byKey(const Key('anyAi')));
+      await tester.enterText(find.byKey(const Key('anyName')), 'House AI');
+      await tester.enterText(find.byKey(const Key('anyAddress')), 'http://ai.example.com/v1');
+      await tap(tester, find.byKey(const Key('anyNext')));
+      expect(find.byKey(const Key('anyNext')), findsOneWidget, reason: 'an open address could leak the key');
+      await tester.enterText(find.byKey(const Key('anyAddress')), 'ai.example.com/v1/');
+      await tap(tester, find.byKey(const Key('anyNext')));
+      final id = ownAis.single.id;
+      await tester.enterText(find.byKey(Key('key-$id')), 'house-key');
+      await tap(tester, find.byKey(Key('test-$id')));
+      expect(asked.last, startsWith('POST ai.example.com/v1/chat/completions'));
+      expect(w.hasKey(id), isTrue);
+      expect(find.textContaining('the table is full'), findsOneWidget);
+      expect(Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast()).ownAis.single['name'], 'House AI', reason: 'it is still there tomorrow');
+      ownAis = [];
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      w.dispose();
+    });
+
+    test('an AI without credit says so when its key is added, not at the table', () async {
+      final w = await workspace(client: () => company([], chat: 402));
+      await expectLater(w.addKey('nemotron', 'k', trial: true), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'no_credit')));
+      expect(w.hasKey('nemotron'), isFalse);
+    });
+
+    test('live facts: the search tool goes with the question, and a key without search still gets an answer', () async {
+      final bodies = <Map>[];
+      var refuse = false;
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            final sent = await b.bytesToString();
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"openai/gpt-oss-20b"}]}')), 200);
+            bodies.add(jsonDecode(sent) as Map);
+            if (refuse && sent.contains('browser_search')) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"quota"}}')), 429);
+            return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Cloudy, 46 degrees'}}]}]);
+          }));
+      await w.addKey('gpt-oss', 'k');
+      w.settings.watchdog = false;
+      final c = w.current!..seats = [Seat('gpt-oss')];
+      expect(c.web, isTrue, reason: 'web search is on from the start');
+      await w.send('What is the weather tomorrow in Murfreesboro?');
+      expect(c.messages.last.text, 'Cloudy, 46 degrees');
+      expect(jsonEncode(bodies), allOf(contains('browser_search'), contains('search first')));
+      refuse = true;
+      await w.send('And the day after?');
+      expect(c.messages.last.text, 'Cloudy, 46 degrees');
+      expect(jsonEncode(bodies.last), isNot(contains('browser_search')));
+    });
+
+    test('when the lead can not answer, the next AI at the table does', () async {
+      final w = await workspace(client: () => company([], chat: 429, only: '"model":"groq/compound-mini"'));
+      await w.addKey('gpt-oss', 'k');
+      await w.addKey('compound', 'k');
+      w.settings.watchdog = false;
+      final c = w.current!
+        ..seats = [Seat('compound'), Seat('gpt-oss')]
+        ..lead = 'compound';
+      await w.send('Hi');
+      expect([for (final m in c.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('compound', 'limit', ''), ('gpt-oss', null, 'Hello')]);
+    });
+
+    test('the voice goes to a key the user has, and never in a language that company does not know', () async {
+      expect(hearingAi('mt', (a) => a == 'mistral-small'), isNull);
+      expect(hearingAi('en', (a) => a == 'mistral-small'), 'mistral-small');
+      expect(hearingAi('mt', (a) => a == 'gpt-oss'), 'gpt-oss');
+      String? to, sent;
+      final words = await soundToWords('mistral-small', 'k', Uint8List.fromList([1, 2]), 'en', () => MockClient((r) async {
+            to = '${r.url}';
+            sent = r.body;
+            return http.Response('{"text":" What is the weather? "}', 200);
+          }));
+      expect(words, 'What is the weather?');
+      expect(to, 'https://api.mistral.ai/v1/audio/transcriptions');
+      expect(sent, allOf(contains('voxtral-mini-latest'), contains('talk.wav')));
+    });
+  });
+
   // Real pictures of the app, to hold beside the approved design. Only made when asked for.
   group('pictures', skip: Platform.environment['PICTURES'] == null, () {
     setUpAll(() async {
@@ -1714,7 +1841,7 @@ void main() {
         await loader.load();
       }
 
-      await font('Next', ['assets/fonts/atkinson-regular.ttf', 'assets/fonts/atkinson-medium.ttf', 'assets/fonts/atkinson-bold.ttf']);
+      await font('Atkinson Hyperlegible Next', ['assets/fonts/atkinson-regular.ttf', 'assets/fonts/atkinson-medium.ttf', 'assets/fonts/atkinson-bold.ttf']);
       await font('MaterialIcons', ['${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf']);
     });
     for (final size in const [Size(1440, 900), Size(1280, 752), Size(1000, 700), Size(800, 1232), Size(411, 890)]) {
@@ -1817,7 +1944,7 @@ void main() {
 
   test('every AI has its own color, and words can be read on all 160', () {
     expect(palette.toSet(), hasLength(160));
-    final all = [...allAis, ...laterAis];
+    final all = everyAi.toList();
     expect(aiColors.keys.toSet(), all.map((a) => a.id).toSet());
     expect(aiColors.values.toSet(), hasLength(all.length));
     for (final a in allAis) {
@@ -1828,7 +1955,7 @@ void main() {
       expect(a > b ? a / b : b / a, greaterThanOrEqualTo(4.5), reason: c.toRadixString(16));
     }
     // The user's choice wins, may copy another AI's color, and is kept.
-    final kept = Settings.fromJson((Settings()..colors = {'claude': 85}).toJson());
+    final kept = Settings.fromJson((Settings()..colors = {'claude': 84}).toJson());
     expect(aiColor('claude', kept.colors), aiColor('chatgpt', const {}));
     expect(aiColor('claude', const {'claude': 999}), aiColor('claude', const {}));
   });
@@ -1840,13 +1967,13 @@ void main() {
     expect(at(['chatgpt', 'claude', 'gemini']), {'chatgpt': own('chatgpt'), 'claude': own('claude'), 'gemini': own('gemini')});
     // Two greens: the lighter one goes lighter and the darker one darker, whoever sits first.
     for (final ais in [['chatgpt', 'gpt-oss', 'claude'], ['gpt-oss', 'claude', 'chatgpt']]) {
-      expect(at(ais), {'chatgpt': 82, 'gpt-oss': 88, 'claude': own('claude')});
+      expect(at(ais), {'gpt-oss': 82, 'chatgpt': 88, 'claude': own('claude')});
     }
     // The same color twice still ends up as two.
     expect(at(['chatgpt', 'claude'], {'claude': 85}).values.toSet(), hasLength(2));
     expect(alikeGroups(at(['chatgpt', 'claude', 'gemini'])), isEmpty);
     // Every table of three, wherever they sit, has colors that can be told apart. So does a full paid table.
-    final ids = [...allAis, ...laterAis].map((a) => a.id).toList();
+    final ids = everyAi.map((a) => a.id).toList();
     void apart(List<String> ais) {
       final places = at(ais);
       for (final a in ais) {
@@ -2357,7 +2484,6 @@ void main() {
       addTearDown(() => messenger.setMockMethodCallHandler(device, null));
       final world = await open(tester, signIn: true, talk: true);
       world.w.settings.voiceNoticeSeen = true;
-      await tap(tester, find.byKey(const Key('mic')));
       await tap(tester, find.byKey(const Key('talk')));
       expect(find.textContaining('allow the microphone'), findsOneWidget);
       expect(find.byKey(const Key('talkEnd')), findsNothing);
@@ -2374,8 +2500,7 @@ void main() {
         final world = await open(tester, size: size, signIn: true, talk: true);
         world.w.settings.watchdog = false;
         world.w.settings.voiceNoticeSeen = true;
-        expect(find.text('Talk'), findsNothing, reason: 'Talk is behind the microphone');
-        await tap(tester, find.byKey(const Key('mic')));
+        expect(find.text('Talk').hitTestable(), findsOneWidget, reason: 'Talk is one tap, not behind the microphone');
         await tester.tap(find.byKey(const Key('talk')));
         for (var i = 0; i < 1000 && (i < 3 || heard.isNotEmpty || world.w.busy); i++) {
           await tester.pump(const Duration(milliseconds: 5));
