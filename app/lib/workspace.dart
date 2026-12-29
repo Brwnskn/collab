@@ -828,6 +828,17 @@ class Workspace extends ChangeNotifier {
 
   static final _mark = RegExp(r'\[\[(ADD|CHANGE|REMOVE)(?:\s+(\d+))?\]\]([\s\S]*?)\[\[/\1\]\]');
 
+  /// Several AIs often suggest the same thing. The user is asked once, and not again for what is already on the plan.
+  static List<Proposal> _fresh(Chat c, List<Proposal> from) {
+    String key(String s) => s.toLowerCase().replaceAll(RegExp(r'[\s.!]+'), ' ').trim();
+    String mark(Proposal p) => '${p.kind} ${p.item} ${key(p.text)}';
+    final known = {
+      for (final m in c.messages) for (final p in m.proposals) if (p.status == 'pending') mark(p),
+      for (final p in c.plan) 'add 0 ${key(p)}',
+    };
+    return [for (final p in from) if (known.add(mark(p))) p];
+  }
+
   static (String, List<Proposal>) readProposals(String text, String by) {
     final found = [
       for (final m in _mark.allMatches(text))
@@ -1261,7 +1272,7 @@ class Workspace extends ChangeNotifier {
       message
         ..text = words
         // Private words never go on the plan, because the whole table can read that.
-        ..proposals = into == null ? proposals : []
+        ..proposals = into == null ? _fresh(c, proposals) : []
         ..sources = reply.sources
         // With a file, the answer comes from there and not from the AI's memory.
         ..bare = reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty;

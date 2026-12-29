@@ -114,6 +114,13 @@ Future<void> firstUse(WidgetTester tester) async {
   await waitFor(tester, find.byKey(const Key('send')));
   await press(tester, find.text('Approve'));
   await picture(tester, '2-chat');
+  // The user questions one AI, and only that one answers. Then the user accepts it.
+  await press(tester, find.byKey(const Key('askBack-mistral-small')));
+  await say(tester, 'Where do you have that from?');
+  await waitFor(tester, find.byKey(const Key('send')));
+  await press(tester, find.byKey(const Key('accept-mistral-small')).last);
+  await waitFor(tester, find.text('You accepted this answer'));
+  await picture(tester, '2-accepted');
   final window = find.byWidgetPredicate((w) => w.key is ValueKey<String> && (w.key! as ValueKey<String>).value.startsWith('window-'));
   // A small screen has a screen of its own for the AI windows.
   if (find.byKey(const Key('openTable')).evaluate().isNotEmpty) {
@@ -134,7 +141,9 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.byKey(const Key('settings')));
   await picture(tester, '4-settings');
   await closePanel(tester);
-  await press(tester, find.text('Remove ads'));
+  await menu(tester);
+  await press(tester, find.byKey(const Key('plans')));
+  await waitFor(tester, find.byKey(const Key('freeNow')));
   await picture(tester, '5-plans');
   await closePanel(tester);
   await menu(tester);

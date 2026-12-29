@@ -77,6 +77,8 @@ void main() {
     await tester.pumpWidget(CollabRaterApp(session: session, workspace: w, speech: Speech()));
     await w.open();
     await session.begin();
+    await press(tester, find.byKey(const Key('agreeBox')));
+    await press(tester, find.byKey(const Key('agreeTerms')));
     await waitFor(tester, find.byKey(const Key('setupNext')));
     await picture(tester, '8-setup-1');
     await press(tester, find.byKey(const Key('setupNext')));

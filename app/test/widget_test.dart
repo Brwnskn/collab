@@ -416,6 +416,7 @@ void main() {
           reason: 'all are equal, so each one answers, and nobody sums it up');
       expect(find.textContaining('Lead'), findsNothing);
       expect(c.messages.where((m) => m.bare).length, 3);
+      expect([for (final m in c.messages) ...m.proposals].length, 2, reason: 'three AIs suggest the same two things, and the user is asked once');
       expect(find.text('No source. This comes from the AI’s memory, so check it.'), findsWidgets);
       expect(c.plan, isEmpty);
       expect(find.textContaining('[['), findsNothing);

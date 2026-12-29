@@ -61,6 +61,7 @@ jobs:
         if: always()
         working-directory: app
         run: |
+          rm -rf linux && python3 ../tools/make_linux.py project
           sudo apt-get install -yq gnome-keyring python3-pil speech-dispatcher >/dev/null
           cat > /tmp/with.sh <<'X'
           set -e
