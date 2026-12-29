@@ -47,7 +47,7 @@ Katrs MI uzņēmums, ko izmanto, saņem to, ko sūti tā MI, un ievēro savus pr
 ## Drošība
 Ziņās tiek meklēti draudi, kaitējums bērniem, briesmas dzīvībai un pazīmes, ka lietotājs ir jaunāks par 18 gadiem. Nopietnu briesmu gadījumā var tikt saglabāts ieraksts par briesmu veidu, cilvēks to var izskatīt, un iestādēm var tikt ziņots tur, kur likums to prasa vai atļauj.
 ## Balss
-Ja runā, nevis raksti, tava ierīce pārvērš balsi tekstā. Tam tā var izmantot Google, Microsoft vai ierīces ražotāju. Mēs tavu balsi nekad neierakstām.
+Ja runā, nevis raksti, tava ierīce pārvērš balsi tekstā. Tam tā var izmantot Google, Microsoft vai ierīces ražotāju. Mēs tavu balsi nekad neierakstām. Android ierīcē, ja tev ir GPT-OSS, Mistral vai ChatGPT atslēga, CollabRater klausās pats, un tas uzņēmums pārvērš skaņu tekstā. Mēs skaņu nekad neglabājam. Mistral ar tavu atslēgu arī atbildes pārvērš runā.
 ## Videozvani
 Videozvans notiek tevis izvēlētajā pakalpojumā, piemēram, Google Meet, Microsoft Teams vai Zoom. Šis uzņēmums saņem zvanu un ievēro savus privātuma noteikumus. Zvans nekad neiet caur B².
 ## Mākoņkrātuve

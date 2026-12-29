@@ -792,6 +792,57 @@ String? hearingAi(String language, bool Function(String ai) hasKey) {
   return hasKey('chatgpt') ? 'chatgpt' : null;
 }
 
+/// The languages in which an answer can be spoken without the device's own voice, which on most Android devices is Google's.
+bool speaksItself(String language, bool Function(String ai) hasKey) =>
+    hasKey('mistral-small') && const {'en', 'fr', 'de', 'es', 'nl', 'pt', 'it', 'hi', 'ar'}.contains(language);
+
+/// Speaks with the user's own Mistral key. Each AI at the table keeps its own voice.
+class OwnVoice {
+  OwnVoice(this.key, this.makeClient);
+  final String key;
+  final ClientMaker makeClient;
+  final _voices = <String, List<String>>{};
+  String _model = '';
+
+  Future<dynamic> _ask(String path, [Object? body]) async {
+    final client = makeClient();
+    try {
+      final headers = {'authorization': 'Bearer $key', 'content-type': 'application/json'};
+      final uri = Uri.parse('https://api.mistral.ai/v1/$path');
+      final r = await (body == null ? client.get(uri, headers: headers) : client.post(uri, headers: headers, body: jsonEncode(body))).timeout(const Duration(seconds: 15));
+      if (r.statusCode != 200) throw KeyedAi.problemFor(r.statusCode, r.body);
+      return jsonDecode(utf8.decode(r.bodyBytes));
+    } finally {
+      client.close();
+    }
+  }
+
+  /// Null when it did not work. The answer is on the screen, and the device can still read it.
+  Future<Uint8List?> say(String text, String language, int who) async {
+    try {
+      if (_voices[language] == null) {
+        final all = ((await _ask('audio/voices?limit=100') as Map)['items'] as List).cast<Map>();
+        final fit = [for (final v in all) if (((v['languages'] as List?) ?? const []).any((l) => '$l'.toLowerCase().startsWith(language))) v];
+        // One calm voice for each speaker comes before the cheerful and sad kinds of the same one.
+        String name(Map v) => '${v['slug'] ?? v['name']}';
+        fit.sort((a, b) => (name(a).contains('neutral') ? 0 : 1).compareTo(name(b).contains('neutral') ? 0 : 1));
+        if (fit.isEmpty) return null;
+        _voices[language] = [for (final v in fit) '${v['id']}'];
+      }
+      if (_model.isEmpty) {
+        final names = [for (final m in (await _ask('models') as Map)['data'] as List) '${(m as Map)['id']}'].where((m) => m.contains('tts') && !m.contains('realtime')).toList()..sort();
+        if (names.isEmpty) return null;
+        _model = names.firstWhere((m) => m.endsWith('latest'), orElse: () => names.last);
+      }
+      final voices = _voices[language]!;
+      final found = await _ask('audio/speech', {'model': _model, 'input': text, 'voice_id': voices[who % voices.length], 'response_format': 'mp3'}) as Map;
+      return base64Decode(found['audio_data'] as String);
+    } catch (_) {
+      return null;
+    }
+  }
+}
+
 Future<String> soundToWords(String ai, String key, Uint8List wav, String language, ClientMaker makeClient) async {
   final (url, model) = switch (ai) {
     'gpt-oss' => ('https://api.groq.com/openai/v1/audio/transcriptions', 'whisper-large-v3-turbo'),

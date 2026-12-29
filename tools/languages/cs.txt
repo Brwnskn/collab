@@ -597,6 +597,31 @@
 616|Tento nákup patří k jinému účtu CollabRater. Přihlas se tím účtem.
 617|V účtu obchodu na tomto zařízení se žádný nákup nenašel.
 618|Toto zařízení teď nemůže poslouchat. V jeho nastavení povol aplikaci CollabRater mikrofon a rozpoznávání řeči a zkontroluj, že máš nainstalovaný svůj jazyk.
+619|Poslouchám. Teď mluv.
+620|CollabRater poslouchá sám. Zvuk posílá s tvým vlastním klíčem do {company}, jen aby se změnil na text. CollabRater ho nikdy neukládá.
+621|Na výběr je {all} AI. Klíč zdarma má {free}.
+622|Klepni na AI, získej její klíč a připojí se k tvému stolu. CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné poplatky jsou mezi tebou a tou firmou.
+623|Jen s klíčem zdarma
+624|Severní Amerika
+625|Evropa
+626|Čína
+627|Japonsko a Korea
+628|Indie a jihovýchodní Asie
+629|Přidané tebou
+630|Přidat jakoukoli AI
+631|Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje jako adresa OpenAI, můžeš ji přidat tady. Adresu i klíč najdeš na webu firmy.
+632|Název AI
+633|Adresa, začíná https://
+634|Klíč pro {company} už máš. Otevře i tuto AI.
+635|Použít můj klíč
+636|{ai}: připraveno, ale stůl je plný. Odeber jednu AI a pak přidej {ai}.
+637|{ai} sedí u tvého stolu.
+638|{company} dává klíč zdarma s denním limitem.
+639|Jeden bezplatný klíč OpenRouter otevře mnoho AI. Ty bezplatné dohromady odpoví asi 50krát denně.
+640|Umí hledat na webu
+641|Počasí, zprávy a ceny potřebují AI, která umí hledat: GPT-OSS a Compound (obě zdarma), ChatGPT, Claude, Perplexity nebo Gemini s placeným klíčem. S placeným klíčem může hledání stát něco navíc.
+642|1. Vyber si AI.\n2. Napiš otázku, nebo klepni na Rozhovor a řekni ji.\n3. AI odpovídají tady. Hotová práce je vpravo, na telefonu za tlačítkem s krabicí.
+643|Mistral s tvým klíčem mění na řeč i odpovědi.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

@@ -160,7 +160,7 @@ Tapni gumb plus ob polju za sporočilo. Izberi Kamera, Fotografije, Videoposnete
 3. Vpiši, kaj te o njem zanima, in tapni Pošlji.
 Videoposnetek si lahko ogleda samo Gemini s tvojim lastnim ključem. Vsaka druga UI ti pove, da datoteke ne more prebrati. Videoposnetek gre naravnost iz tvoje naprave podjetju za UI, nikoli prek nas.
 ## Govori, namesto da tipkaš
-Tapni mikrofon. Če vpraša, izberi Zapiši, kar povem. Nato govori. Tvoje besede gredo v polje za sporočilo in nič se ne pošlje, dokler ne tapneš Pošlji. Tvoja naprava spremeni glas v besedilo in za to lahko uporabi Microsoft, Google ali proizvajalca naprave. CollabRater te nikoli ne snema.
+Tapni mikrofon. Če vpraša, izberi Zapiši, kar povem. Nato govori. Tvoje besede gredo v polje za sporočilo in nič se ne pošlje, dokler ne tapneš Pošlji. Tvoja naprava spremeni glas v besedilo in za to lahko uporabi Microsoft, Google ali proizvajalca naprave. CollabRater te nikoli ne snema. V Androidu CollabRater posluša sam, če imaš ključ za GPT-OSS, Mistral ali ChatGPT, tisto podjetje pa zvok spremeni v besedilo. Zvoka nikoli ne shranimo.
 ## Poslušaj odgovore
 Pod odgovorom tapni Poslušaj ali pa Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
 ## Išči po spletu
@@ -326,10 +326,10 @@ CollabRater nima lastnih videoklicev. Njegovi gumbi odprejo Google Meet, Microso
 Če se želiš pridružiti klicu nekoga drugega, kopiraj povezavo iz vabila. Vsebuje zoom.us. Prilepi jo v CollabRater in tapni Pridruži se klicu.
 ## Na glas se pogovarjaj s svojimi UI
 To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Linuxu ne deluje.
-1. Tapni mikrofon in izberi Pogovor.
+1. Tapni Pogovor pod poljem za sporočilo.
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
-Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. Tvoje besede posluša glasovna storitev tvojega telefona.
+Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. Tvoje besede posluša glasovna storitev tvojega telefona. V Androidu CollabRater posluša sam, če imaš ključ za GPT-OSS, Mistral ali ChatGPT, tisto podjetje pa zvok spremeni v besedilo. Zvoka nikoli ne shranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.
 Če želiš, da tvoje UI preberejo Googlov dokument, Googlovo preglednico ali datoteko na GitHubu:

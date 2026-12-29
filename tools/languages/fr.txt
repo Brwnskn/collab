@@ -369,6 +369,31 @@
 616|Cet achat appartient à un autre compte CollabRater. Connecte-toi avec ce compte.
 617|Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil.
 618|Cet appareil ne peut pas écouter pour le moment. Dans ses réglages, autorise le micro et la reconnaissance vocale pour CollabRater, et vérifie que ta langue est installée.
+619|J’écoute. Parle maintenant.
+620|CollabRater écoute lui-même. Il envoie le son à {company} avec ta propre clé, uniquement pour le transformer en texte. CollabRater ne le garde jamais.
+621|{all} IA au choix. {free} ont une clé gratuite.
+622|Touche une IA, obtiens sa clé, et elle rejoint ta table. CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
+623|Seulement avec une clé gratuite
+624|Amérique du Nord
+625|Europe
+626|Chine
+627|Japon et Corée
+628|Inde et Asie du Sud-Est
+629|Ajoutées par toi
+630|Ajouter n’importe quelle IA
+631|Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
+632|Nom de l’IA
+633|Adresse, commençant par https://
+634|Tu as déjà une clé pour {company}. Elle ouvre aussi cette IA.
+635|Utiliser ma clé
+636|{ai} est prête, mais la table est pleine. Retire une IA, puis ajoute {ai}.
+637|{ai} est à ta table.
+638|{company} donne une clé gratuite avec une limite par jour.
+639|Une seule clé gratuite d’OpenRouter ouvre beaucoup d’IA. Ensemble, les gratuites répondent environ 50 fois par jour.
+640|Peut chercher sur le web
+641|La météo, les nouvelles et les prix demandent une IA qui sait chercher : GPT-OSS et Compound (gratuites toutes les deux), ChatGPT, Claude, Perplexity, ou Gemini avec une clé payante. Avec une clé payante, une recherche peut coûter un supplément.
+642|1. Choisis tes IA.\n2. Écris ta question, ou touche Conversation vocale et pose-la.\n3. Les IA répondent ici. Le travail terminé s’affiche à droite, ou derrière le bouton en forme de boîte sur un téléphone.
+643|Mistral transforme aussi les réponses en parole, avec ta clé.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

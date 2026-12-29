@@ -160,7 +160,7 @@ Puuduta sõnumivälja kõrval plussnuppu. Vali Kaamera, Fotod, Video või Failid
 3. Kirjuta, mida soovid selle kohta teada, ja puuduta Saada.
 Videot saab vaadata ainult Gemini sinu enda võtmega. Iga teine TI ütleb sulle, et ta ei saa faili lugeda. Video läheb otse sinu seadmest TI-ettevõttele, mitte kunagi meie kaudu.
 ## Räägi kirjutamise asemel
-Puuduta mikrofoni. Kui see küsib, vali Kirjuta üles, mida räägin. Seejärel räägi. Sinu sõnad ilmuvad sõnumiväljale ja midagi ei saadeta enne, kui puudutad Saada. Sinu seade muudab hääle tekstiks ja võib selleks kasutada Microsofti, Google'it või seadme tootjat. CollabRater ei salvesta sind kunagi.
+Puuduta mikrofoni. Kui see küsib, vali Kirjuta üles, mida räägin. Seejärel räägi. Sinu sõnad ilmuvad sõnumiväljale ja midagi ei saadeta enne, kui puudutad Saada. Sinu seade muudab hääle tekstiks ja võib selleks kasutada Microsofti, Google'it või seadme tootjat. CollabRater ei salvesta sind kunagi. Kui sul on Androidis GPT-OSS-i, Mistrali või ChatGPT võti, kuulab CollabRater ise ja see ettevõte muudab heli tekstiks. Me ei salvesta heli kunagi.
 ## Kuula vastuseid
 Puuduta vastuse all Kuula või puuduta Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
 ## Otsi veebist
@@ -326,10 +326,10 @@ Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on teams.microsof
 Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on zoom.us. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
 ## Räägi oma TI-dega valjusti
 See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei tööta.
-1. Puuduta mikrofoni ja vali Räägi.
+1. Puuduta Räägi sõnumivälja all.
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
-Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Sinu sõnu kuulab sinu telefoni häälteenus.
+Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Sinu sõnu kuulab sinu telefoni häälteenus. Kui sul on Androidis GPT-OSS-i, Mistrali või ChatGPT võti, kuulab CollabRater ise ja see ettevõte muudab heli tekstiks. Me ei salvesta heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
 Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:

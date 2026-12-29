@@ -597,6 +597,31 @@
 616|Tento nákup patrí inému účtu CollabRater. Prihlás sa tým účtom.
 617|V účte obchodu na tomto zariadení sa nenašiel žiadny nákup.
 618|Toto zariadenie teraz nemôže počúvať. V jeho nastaveniach povoľ aplikácii CollabRater mikrofón a rozpoznávanie reči a skontroluj, či je nainštalovaný tvoj jazyk.
+619|Počúvam. Teraz hovor.
+620|CollabRater počúva sám. Zvuk posiela s tvojím vlastným kľúčom do {company}, len aby sa zmenil na text. CollabRater ho nikdy neukladá.
+621|Na výber je {all} AI. Bezplatný kľúč má {free}.
+622|Ťukni na AI, získaj jej kľúč a pridá sa k tvojmu stolu. CollabRater nie je firma vyrábajúca AI a za služby AI neplatí. Prípadné poplatky sú medzi tebou a tou firmou.
+623|Len s bezplatným kľúčom
+624|Severná Amerika
+625|Európa
+626|Čína
+627|Japonsko a Kórea
+628|India a juhovýchodná Ázia
+629|Pridané tebou
+630|Pridať akúkoľvek AI
+631|Chýba niektorá AI? Ak má jej firma adresu pre aplikácie, ktorá funguje ako adresa OpenAI, môžeš ju pridať tu. Adresu aj kľúč nájdeš na webe firmy.
+632|Názov AI
+633|Adresa, začína https://
+634|Kľúč pre {company} už máš. Otvorí aj túto AI.
+635|Použiť môj kľúč
+636|{ai}: pripravené, ale stôl je plný. Odober jednu AI a potom pridaj {ai}.
+637|{ai} sedí pri tvojom stole.
+638|{company} dáva bezplatný kľúč s denným limitom.
+639|Jeden bezplatný kľúč OpenRouter otvorí veľa AI. Tie bezplatné spolu odpovedia asi 50-krát denne.
+640|Vie hľadať na webe
+641|Počasie, správy a ceny potrebujú AI, ktorá vie hľadať: GPT-OSS a Compound (obe zadarmo), ChatGPT, Claude, Perplexity alebo Gemini s plateným kľúčom. S plateným kľúčom môže hľadanie stáť niečo navyše.
+642|1. Vyber si AI.\n2. Napíš otázku, alebo ťukni na Rozhovor a povedz ju.\n3. AI odpovedajú tu. Hotová práca je vpravo, na telefóne za tlačidlom so škatuľou.
+643|Mistral s tvojím kľúčom mení na reč aj odpovede.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

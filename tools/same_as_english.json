@@ -9,7 +9,8 @@
   "bots",
   "botName",
   "filter",
-  "videoFile"
+  "videoFile",
+  "areaChina"
  ],
  "el": [
   "email"
@@ -22,7 +23,8 @@
   "minutes",
   "volume",
   "photos",
-  "emailWords"
+  "emailWords",
+  "areaEurope"
  ],
  "tr": [
   "model",
@@ -35,7 +37,8 @@
   "normal",
   "color",
   "bots",
-  "styleFormal"
+  "styleFormal",
+  "areaChina"
  ],
  "it": [
   "email",
@@ -51,7 +54,8 @@
   "normal",
   "bots",
   "volume",
-  "styleFormal"
+  "styleFormal",
+  "areaChina"
  ],
  "nl": [
   "code",
@@ -65,7 +69,8 @@
   "filter",
   "volume",
   "camera",
-  "videoFile"
+  "videoFile",
+  "areaChina"
  ],
  "pl": [
   "model",
@@ -113,7 +118,8 @@
   "normal",
   "mixer",
   "screenFont",
-  "styleFormal"
+  "styleFormal",
+  "areaChina"
  ],
  "hr": [
   "model",

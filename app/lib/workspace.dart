@@ -274,6 +274,15 @@ class Workspace extends ChangeNotifier {
     return soundly(() => soundToWords(ai, _keys[ai]!, sound, language, _makeClient));
   }
 
+  OwnVoice? _voice;
+
+  /// Speaks an answer with the user's Mistral key, or null when only the device can.
+  OwnVoice? voiceFor(String language) {
+    if (!speaksItself(language, hasKey)) return null;
+    final key = _keys['mistral-small']!;
+    return _voice?.key == key ? _voice : _voice = OwnVoice(key, _makeClient);
+  }
+
   /// True while the user and the AIs talk aloud. Answers are then short and come sooner.
   bool spoken = false;
   bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;

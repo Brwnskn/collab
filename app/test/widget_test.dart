@@ -1286,9 +1286,10 @@ void main() {
       await tester.ensureVisible(find.byKey(const Key('tryIt')));
       await tester.tap(find.byKey(const Key('tryIt')));
       // Closing a finished web answer needs the real clock, which a screen test stops.
-      for (var i = 0; i < 400 && (i < 3 || w.busy); i++) {
+      // Mistral gets one question a second, so this takes a moment.
+      for (var i = 0; i < 1500 && (i < 3 || w.busy); i++) {
         await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 2)));
-        await tester.pump(const Duration(milliseconds: 5));
+        await tester.pump(const Duration(milliseconds: 20));
       }
       await tester.pumpAndSettle();
       final said = 'busy ${w.busy}, stopped by ${w.blockedBy}: ${[for (final m in w.current!.messages) '${m.who}/${m.problem}/${m.text}']}';
@@ -1840,6 +1841,38 @@ void main() {
         ..lead = 'compound';
       await w.send('Hi');
       expect([for (final m in c.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('compound', 'limit', ''), ('gpt-oss', null, 'Hello')]);
+    });
+
+    test('answers are spoken in CollabRater\'s own voice, and the device reads on only where that stops', () async {
+      expect(speaksItself('en', (a) => a == 'mistral-small'), isTrue);
+      expect(speaksItself('pl', (a) => a == 'mistral-small'), isFalse);
+      final asked = <String>[];
+      final voice = OwnVoice('k', () => MockClient((r) async {
+            asked.add('${r.url.path} ${r.body}');
+            return http.Response(
+                switch (r.url.path) {
+                  '/v1/audio/voices' => '{"items":[{"id":"sad","slug":"gb_jane_sad","languages":["en"]},{"id":"jane","slug":"gb_jane_neutral","languages":["en"]},{"id":"marie","slug":"fr_marie_neutral","languages":["fr"]},{"id":"oliver","slug":"gb_oliver_neutral","languages":["en"]}]}',
+                  '/v1/models' => '{"data":[{"id":"mistral-small-latest"},{"id":"voxtral-mini-tts-latest"}]}',
+                  _ => '{"audio_data":"${base64Encode([1, 2, 3])}"}',
+                },
+                200);
+          }));
+      expect(await voice.say('Hello', 'en', 0), [1, 2, 3]);
+      expect(await voice.say('Hello', 'en', 1), [1, 2, 3]);
+      final spoken = [for (final a in asked) if (a.startsWith('/v1/audio/speech')) jsonDecode(a.substring(17)) as Map];
+      expect(spoken.map((s) => s['voice_id']), ['jane', 'oliver'], reason: 'every AI has its own');
+      expect(spoken.first['model'], 'voxtral-mini-tts-latest');
+      expect(await OwnVoice('k', () => MockClient((r) async => http.Response('no', 429))).say('Hello', 'en', 0), isNull);
+      final device = _FakeVoice(), played = <int>[];
+      final speech = Speech(device);
+      speech.own = (make: (text, who) async => text.startsWith('Third') ? null : Uint8List.fromList([who]), play: (sound, speed) async { played.add(sound.single); return true; }, stop: () async {});
+      final long = '${'First. ' * 30}\n${'Second. ' * 25}\n${'Third. ' * 30}';
+      await speech.read([(ai: 'b', text: 'Short.')], team: ['a', 'b'], chosen: const {}, speed: 1);
+      expect(played, [1]);
+      expect(device.said, isEmpty, reason: 'the device has nothing to say');
+      await speech.read([(ai: 'a', text: long)], team: ['a', 'b'], chosen: const {}, speed: 1);
+      expect(device.said, isNotEmpty);
+      expect(device.said.first, startsWith('Third'));
     });
 
     test('the voice goes to a key the user has, and never in a language that company does not know', () async {

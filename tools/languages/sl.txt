@@ -597,6 +597,31 @@
 616|Ta nakup pripada drugemu računu CollabRater. Prijavi se s tem računom.
 617|V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa.
 618|Ta naprava trenutno ne more poslušati. V njenih nastavitvah dovoli aplikaciji CollabRater mikrofon in prepoznavanje govora ter preveri, ali je tvoj jezik nameščen.
+619|Poslušam. Zdaj govori.
+620|CollabRater posluša sam. Zvok s tvojim ključem pošlje podjetju {company}, samo da ga spremeni v besedilo. CollabRater ga nikoli ne shrani.
+621|Na izbiro je {all} UI. Brezplačen ključ jih ima {free}.
+622|Tapni UI, pridobi njen ključ in pridruži se tvoji mizi. CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so med tabo in tistim podjetjem.
+623|Samo z brezplačnim ključem
+624|Severna Amerika
+625|Evropa
+626|Kitajska
+627|Japonska in Koreja
+628|Indija in jugovzhodna Azija
+629|Dodane s tvoje strani
+630|Dodaj katero koli UI
+631|Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
+632|Ime UI
+633|Naslov, začne se s https://
+634|Ključ za {company} že imaš. Odpre tudi to UI.
+635|Uporabi moj ključ
+636|{ai}: pripravljeno, vendar je miza polna. Odstrani eno UI in nato dodaj {ai}.
+637|{ai} sedi za tvojo mizo.
+638|{company} da brezplačen ključ z dnevno omejitvijo.
+639|En brezplačen ključ OpenRouter odpre veliko UI. Brezplačne skupaj odgovorijo približno 50-krat na dan.
+640|Zna iskati po spletu
+641|Za vreme, novice in cene potrebuješ UI, ki zna iskati: GPT-OSS in Compound (obe brezplačni), ChatGPT, Claude, Perplexity ali Gemini s plačljivim ključem. S plačljivim ključem lahko iskanje stane dodatno.
+642|1. Izberi svoje UI.\n2. Napiši vprašanje ali tapni Pogovor in ga povej.\n3. UI odgovarjajo tukaj. Končano delo je na desni, na telefonu pa za gumbom s škatlo.
+643|Mistral s tvojim ključem v govor spremeni tudi odgovore.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

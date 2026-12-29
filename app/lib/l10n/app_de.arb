@@ -623,5 +623,6 @@
   "noteOpenRouter": "Ein kostenloser Schlüssel von OpenRouter öffnet viele KIs. Zusammen antworten die kostenlosen etwa 50-mal am Tag.",
   "canSearch": "Kann im Web suchen",
   "webWho": "Wetter, Nachrichten und Preise brauchen eine KI, die suchen kann: GPT-OSS und Compound (beide kostenlos), ChatGPT, Claude, Perplexity oder Gemini mit bezahltem Schlüssel. Mit einem bezahlten Schlüssel kann eine Suche extra kosten.",
-  "howTo": "1. Wähle deine KIs.\n2. Schreib deine Frage oder tippe auf Sprechen und sag sie.\n3. Die KIs antworten hier. Fertige Arbeit steht rechts, auf dem Handy hinter dem Knopf mit der Kiste."
+  "howTo": "1. Wähle deine KIs.\n2. Schreib deine Frage oder tippe auf Sprechen und sag sie.\n3. Die KIs antworten hier. Fertige Arbeit steht rechts, auf dem Handy hinter dem Knopf mit der Kiste.",
+  "speakNoticeKey": "Mistral macht mit deinem Schlüssel auch aus den Antworten gesprochene Worte."
 }

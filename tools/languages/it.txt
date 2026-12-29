@@ -601,6 +601,31 @@
 616|Questo acquisto appartiene a un altro account CollabRater. Accedi con quell’account.
 617|Nessun acquisto trovato nell’account dello store di questo dispositivo.
 618|Questo dispositivo ora non può ascoltare. Nelle sue impostazioni consenti a CollabRater il microfono e il riconoscimento vocale, e controlla che la tua lingua sia installata.
+619|Ti ascolto. Parla ora.
+620|CollabRater ascolta da solo. Invia il suono a {company} con la tua chiave, solo per trasformarlo in testo. CollabRater non lo conserva mai.
+621|{all} IA tra cui scegliere. {free} hanno una chiave gratuita.
+622|Tocca un’IA, ottieni la sua chiave e si unirà alla tua tavola. CollabRater non è un’azienda di IA e non paga i servizi di IA. Eventuali costi restano tra te e quell’azienda.
+623|Solo con chiave gratuita
+624|Nord America
+625|Europa
+626|Cina
+627|Giappone e Corea
+628|India e Sud-est asiatico
+629|Aggiunte da te
+630|Aggiungi qualsiasi IA
+631|Manca un’IA? Se la sua azienda ha un indirizzo per app che funziona come quello di OpenAI, puoi aggiungerla qui. Il sito dell’azienda mostra l’indirizzo e ti dà la chiave.
+632|Nome dell’IA
+633|Indirizzo, inizia con https://
+634|Hai già una chiave di {company}. Apre anche questa IA.
+635|Usa la mia chiave
+636|{ai} è pronta, ma la tavola è piena. Togli un’IA, poi aggiungi {ai}.
+637|{ai} è alla tua tavola.
+638|{company} dà una chiave gratuita con un limite al giorno.
+639|Una sola chiave gratuita di OpenRouter apre molte IA. Insieme, quelle gratuite rispondono circa 50 volte al giorno.
+640|Può cercare sul web
+641|Meteo, notizie e prezzi richiedono un’IA che sappia cercare: GPT-OSS e Compound (entrambe gratuite), ChatGPT, Claude, Perplexity o Gemini con una chiave a pagamento. Con una chiave a pagamento, una ricerca può costare di più.
+642|1. Scegli le tue IA.\n2. Scrivi la tua domanda, oppure tocca Parla e dilla.\n3. Le IA rispondono qui. Il lavoro finito appare a destra, o dietro il pulsante con la scatola sul telefono.
+643|Mistral trasforma anche le risposte in voce, con la tua chiave.
 1001|Il tuo codice CollabRater
 1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
 1003|Accesso a CollabRater

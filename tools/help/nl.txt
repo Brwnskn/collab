@@ -160,7 +160,7 @@ Tik op de plusknop naast het berichtvak. Kies Camera, Foto’s, Video of Bestand
 3. Typ wat je erover wilt weten en tik op Versturen.
 Alleen Gemini met je eigen sleutel kan een video bekijken. Elke andere AI vertelt je dat die het bestand niet kan lezen. De video gaat rechtstreeks van je apparaat naar het AI-bedrijf, nooit via ons.
 ## Praten in plaats van typen
-Tik op de microfoon. Als erom wordt gevraagd, kies je Typ wat ik zeg. Praat dan. Je woorden komen in het berichtvak en er wordt niets verstuurd totdat je op Versturen tikt. Je apparaat zet je stem om in tekst en kan daarvoor Microsoft, Google of de maker van het apparaat gebruiken. CollabRater neemt je nooit op.
+Tik op de microfoon. Als erom wordt gevraagd, kies je Typ wat ik zeg. Praat dan. Je woorden komen in het berichtvak en er wordt niets verstuurd totdat je op Versturen tikt. Je apparaat zet je stem om in tekst en kan daarvoor Microsoft, Google of de maker van het apparaat gebruiken. CollabRater neemt je nooit op. Op Android luistert CollabRater zelf als je een sleutel hebt voor GPT-OSS, Mistral of ChatGPT, en dat bedrijf zet het geluid om in tekst. Wij bewaren het geluid nooit.
 ## De antwoorden horen
 Tik onder een antwoord op Luisteren, of op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
 ## Op internet zoeken
@@ -326,10 +326,10 @@ Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uit
 Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Daar staat zoom.us in. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
 ## Met je AI’s praten
 Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
-1. Tik op de microfoon en kies Praten.
+1. Tik op Praten, onder het berichtvak.
 2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
-Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Je woorden worden gehoord door de spraakdienst van je eigen telefoon.
+Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Je woorden worden gehoord door de spraakdienst van je eigen telefoon. Op Android luistert CollabRater zelf als je een sleutel hebt voor GPT-OSS, Mistral of ChatGPT, en dat bedrijf zet het geluid om in tekst. Wij bewaren het geluid nooit.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
 Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:

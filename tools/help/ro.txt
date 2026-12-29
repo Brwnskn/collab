@@ -160,7 +160,7 @@ Apasă pe butonul plus de lângă caseta de mesaj. Alege Cameră, Fotografii, Vi
 3. Scrie ce vrei să afli despre el și apasă pe Trimite.
 Doar Gemini cu propria ta cheie poate urmări un videoclip. Orice alt IA îți spune că nu poate citi fișierul. Videoclipul merge direct de pe dispozitivul tău la compania de IA, niciodată prin noi.
 ## Vorbește în loc să scrii
-Apasă pe microfon. Dacă întreabă, alege Scrie ce spun. Apoi vorbește. Cuvintele tale intră în caseta de mesaj și nu se trimite nimic până nu apeși pe Trimite. Dispozitivul îți transformă vocea în text și poate folosi pentru asta Microsoft, Google sau producătorul dispozitivului. CollabRater nu te înregistrează niciodată.
+Apasă pe microfon. Dacă întreabă, alege Scrie ce spun. Apoi vorbește. Cuvintele tale intră în caseta de mesaj și nu se trimite nimic până nu apeși pe Trimite. Dispozitivul îți transformă vocea în text și poate folosi pentru asta Microsoft, Google sau producătorul dispozitivului. CollabRater nu te înregistrează niciodată. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul.
 ## Ascultă răspunsurile
 Apasă pe Ascultă sub un răspuns sau pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
 ## Caută pe web
@@ -326,10 +326,10 @@ Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține teams
 Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține zoom.us. Lipește-l în CollabRater și apasă pe Intră în apel.
 ## Vorbește cu IA-urile tale
 Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
-1. Apasă pe microfon și alege Vorbește.
+1. Apasă pe Vorbește, sub caseta de mesaj.
 2. Spune ce vrei. Când te oprești din vorbit, se trimite.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
-Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Cuvintele tale sunt ascultate de serviciul de voce al telefonului tău.
+Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Cuvintele tale sunt ascultate de serviciul de voce al telefonului tău. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul.
 ## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
 Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.
 Ca IA-urile tale să citească un document Google, o foaie de calcul Google sau un fișier de pe GitHub:

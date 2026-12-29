@@ -47,7 +47,7 @@ Minden MI-cég, amelyet használsz, megkapja, amit az MI-jének küldesz, és a 
 ## Biztonság
 Az üzenetekben fenyegetést, gyermekek bántalmazását, életveszélyt és arra utaló jeleket keresünk, hogy a felhasználó 18 év alatti. Súlyos veszély esetén megőrizhető egy bejegyzés a veszély fajtájáról, ember átnézheti, és a hatóságok értesíthetők ott, ahol a törvény ezt előírja vagy megengedi.
 ## Hang
-Ha gépelés helyett beszélsz, az eszközöd alakítja szöveggé a hangodat. Ehhez a Google-t, a Microsoftot vagy az eszköz gyártóját veheti igénybe. Mi soha nem vesszük fel a hangodat.
+Ha gépelés helyett beszélsz, az eszközöd alakítja szöveggé a hangodat. Ehhez a Google-t, a Microsoftot vagy az eszköz gyártóját veheti igénybe. Mi soha nem vesszük fel a hangodat. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg. A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.
 ## Videóhívások
 A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n.
 ## Felhőtárhely

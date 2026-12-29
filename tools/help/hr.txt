@@ -160,7 +160,7 @@ Dodirni gumb plus pokraj polja za poruku. Odaberi Kamera, Fotografije, Videozapi
 3. Upiši što o njemu želiš znati i dodirni Pošalji.
 Videozapis može gledati samo Gemini s tvojim vlastitim ključem. Svaka druga AI kaže ti da ne može pročitati datoteku. Videozapis ide izravno s tvojeg uređaja AI tvrtki, nikad preko nas.
 ## Govori umjesto da pišeš
-Dodirni mikrofon. Ako pita, odaberi Zapiši što govorim. Zatim govori. Tvoje riječi ulaze u polje za poruku i ništa se ne šalje dok ne dodirneš Pošalji. Tvoj uređaj pretvara glas u tekst i za to može koristiti Microsoft, Google ili proizvođača uređaja. CollabRater te nikad ne snima.
+Dodirni mikrofon. Ako pita, odaberi Zapiši što govorim. Zatim govori. Tvoje riječi ulaze u polje za poruku i ništa se ne šalje dok ne dodirneš Pošalji. Tvoj uređaj pretvara glas u tekst i za to može koristiti Microsoft, Google ili proizvođača uređaja. CollabRater te nikad ne snima. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo.
 ## Poslušaj odgovore
 Dodirni Poslušaj ispod odgovora ili Poslušaj cijeli razgovor. Svaka AI ima svoj glas ako ih tvoj uređaj ima dovoljno. Glasove i brzinu čitanja možeš odabrati u Postavkama. Dodirni Zaustavi glasove da prestanu.
 ## Pretraži web
@@ -326,10 +326,10 @@ Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži teams.m
 Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži zoom.us. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
 ## Razgovaraj naglas sa svojim AI
 Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
-1. Dodirni mikrofon i odaberi Razgovaraj.
+1. Dodirni Razgovaraj ispod polja za poruku.
 2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
-Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Tvoje riječi sluša glasovna usluga tvojeg telefona.
+Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Tvoje riječi sluša glasovna usluga tvojeg telefona. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.
 Da tvoje AI pročitaju Google dokument, Google tablicu ili datoteku na GitHubu:

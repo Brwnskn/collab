@@ -47,7 +47,7 @@ Hvert AI-firma, du bruger, modtager det, du sender til dets AI, og følger sin e
 ## Sikkerhed
 Beskeder bliver tjekket for trusler, skade på børn, livsfare og tegn på, at brugeren er under 18 år. Når der er alvorlig fare, kan en oplysning om typen af fare blive gemt, et menneske kan gennemgå den, og myndighederne kan få besked, hvor loven kræver eller tillader det.
 ## Stemme
-Hvis du taler i stedet for at skrive, laver din enhed din stemme om til tekst. Den kan bruge Google, Microsoft eller enhedens producent til det. Vi optager aldrig din stemme.
+Hvis du taler i stedet for at skrive, laver din enhed din stemme om til tekst. Den kan bruge Google, Microsoft eller enhedens producent til det. Vi optager aldrig din stemme. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden. Mistral laver også svarene om til tale med din nøgle.
 ## Videoopkald
 Et videoopkald foregår i den tjeneste, du vælger, for eksempel Google Meet, Microsoft Teams eller Zoom. Det firma modtager opkaldet og følger sin egen privatlivspolitik. Opkaldet går aldrig gennem B².
 ## Lagring i skyen

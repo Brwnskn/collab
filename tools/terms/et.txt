@@ -47,7 +47,7 @@ Iga TI-ettevõte, mida kasutad, saab selle, mida tema TI-le saadad, ja järgib o
 ## Turvalisus
 Sõnumeid kontrollitakse ähvarduste, laste kahjustamise, eluohu ja märkide suhtes, et kasutaja on alla 18-aastane. Tõsise ohu korral võidakse säilitada märge ohu liigi kohta, inimene võib selle läbi vaadata ja ametiasutusi võidakse teavitada seal, kus seadus seda nõuab või lubab.
 ## Hääl
-Kui räägid kirjutamise asemel, muudab sinu seade hääle tekstiks. See võib selleks kasutada Google'it, Microsofti või seadme tootjat. Meie ei salvesta sinu häält kunagi.
+Kui räägid kirjutamise asemel, muudab sinu seade hääle tekstiks. See võib selleks kasutada Google'it, Microsofti või seadme tootjat. Meie ei salvesta sinu häält kunagi. Kui sul on Androidis GPT-OSS-i, Mistrali või ChatGPT võti, kuulab CollabRater ise ja see ettevõte muudab heli tekstiks. Me ei salvesta heli kunagi. Mistral muudab sinu võtmega ka vastused kõneks.
 ## Videokõned
 Videokõne toimub sinu valitud teenuses, näiteks Google Meetis, Microsoft Teamsis või Zoomis. See ettevõte saab kõne ja järgib oma privaatsusreegleid. Kõne ei lähe kunagi läbi B².
 ## Pilvesalvestus

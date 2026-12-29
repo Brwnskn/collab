@@ -160,7 +160,7 @@ Dotknij przycisku plus obok pola wiadomości. Wybierz Aparat, Zdjęcia, Wideo lu
 3. Napisz, czego chcesz się o nim dowiedzieć, i dotknij Wyślij.
 Tylko Gemini na twoim własnym kluczu może obejrzeć film. Każda inna AI powie ci, że nie może odczytać pliku. Film idzie prosto z twojego urządzenia do firmy AI, nigdy przez nas.
 ## Mów zamiast pisać
-Dotknij mikrofonu. Jeśli zapyta, wybierz Zapisz to, co mówię. Potem mów. Twoje słowa trafiają do pola wiadomości i nic nie jest wysyłane, dopóki nie dotkniesz Wyślij. Twoje urządzenie zamienia głos na tekst i może do tego używać usług Microsoftu, Google lub producenta urządzenia. CollabRater nigdy cię nie nagrywa.
+Dotknij mikrofonu. Jeśli zapyta, wybierz Zapisz to, co mówię. Potem mów. Twoje słowa trafiają do pola wiadomości i nic nie jest wysyłane, dopóki nie dotkniesz Wyślij. Twoje urządzenie zamienia głos na tekst i może do tego używać usług Microsoftu, Google lub producenta urządzenia. CollabRater nigdy cię nie nagrywa. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku.
 ## Słuchanie odpowiedzi
 Dotknij Posłuchaj pod odpowiedzią albo Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
 ## Wyszukiwanie w sieci
@@ -326,10 +326,10 @@ Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera teams.m
 Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera zoom.us. Wklej go w CollabRater i dotknij Dołącz do rozmowy.
 ## Rozmawianie z AI na głos
 To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Linuxie.
-1. Dotknij mikrofonu i wybierz Rozmowa głosowa.
+1. Dotknij Rozmowa głosowa pod polem wiadomości.
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
-Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Twoich słów słucha usługa głosowa twojego telefonu.
+Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Twoich słów słucha usługa głosowa twojego telefonu. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
 Aby twoje AI przeczytały Dokument Google, Arkusz Google lub plik na GitHubie:

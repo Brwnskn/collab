@@ -47,7 +47,7 @@ Jedes KI-Unternehmen, das du nutzt, erhält, was du seiner KI schickst, und folg
 ## Sicherheit
 Nachrichten werden auf Drohungen, Schaden für Kinder, Lebensgefahr und Anzeichen dafür geprüft, dass jemand unter 18 ist. Bei einer ernsten Gefahr kann die Art der Gefahr festgehalten und von einem Menschen geprüft werden, und die Behörden können informiert werden, wo das Gesetz es verlangt oder erlaubt.
 ## Stimme
-Wenn du sprichst statt zu tippen, wandelt dein Gerät deine Stimme in Text um. Dafür nutzt es vielleicht Google, Microsoft oder den Hersteller des Geräts. Wir nehmen deine Stimme nie auf.
+Wenn du sprichst statt zu tippen, wandelt dein Gerät deine Stimme in Text um. Dafür nutzt es vielleicht Google, Microsoft oder den Hersteller des Geräts. Wir nehmen deine Stimme nie auf. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie. Mistral macht mit deinem Schlüssel auch aus den Antworten gesprochene Worte.
 ## Videoanrufe
 Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B².
 ## Cloud-Speicher

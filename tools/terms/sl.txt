@@ -47,7 +47,7 @@ Vsako podjetje za UI, ki ga uporabljaš, prejme, kar pošlješ njegovi UI, in up
 ## Varnost
 V sporočilih se preverjajo grožnje, škodovanje otrokom, življenjska nevarnost in znaki, da je uporabnik mlajši od 18 let. Ob resni nevarnosti se lahko shrani zapis o vrsti nevarnosti, lahko ga pregleda človek, pristojni organi pa so lahko obveščeni tam, kjer zakon to zahteva ali dovoljuje.
 ## Glas
-Če govoriš, namesto da tipkaš, tvoja naprava spremeni glas v besedilo. Za to lahko uporabi Google, Microsoft ali proizvajalca naprave. Mi tvojega glasu nikoli ne snemamo.
+Če govoriš, namesto da tipkaš, tvoja naprava spremeni glas v besedilo. Za to lahko uporabi Google, Microsoft ali proizvajalca naprave. Mi tvojega glasu nikoli ne snemamo. V Androidu CollabRater posluša sam, če imaš ključ za GPT-OSS, Mistral ali ChatGPT, tisto podjetje pa zvok spremeni v besedilo. Zvoka nikoli ne shranimo. Mistral s tvojim ključem v govor spremeni tudi odgovore.
 ## Videoklici
 Videoklic poteka v storitvi, ki jo izbereš, kot so Google Meet, Microsoft Teams ali Zoom. Tisto podjetje prejme klic in upošteva svoja pravila o zasebnosti. Klic nikoli ne gre prek B².
 ## Shramba v oblaku

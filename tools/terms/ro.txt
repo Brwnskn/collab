@@ -47,7 +47,7 @@ Fiecare companie de IA folosită de tine primește ce îi trimiți IA-ului ei ș
 ## Siguranță
 Mesajele sunt verificate pentru amenințări, vătămarea copiilor, pericol de moarte și semne că utilizatorul are sub 18 ani. Când există un pericol grav, se poate păstra o notă despre felul pericolului, o persoană o poate analiza, iar autoritățile pot fi anunțate acolo unde legea o cere sau o permite.
 ## Voce
-Dacă vorbești în loc să scrii, dispozitivul îți transformă vocea în text. Poate folosi pentru asta Google, Microsoft sau producătorul dispozitivului. Noi nu îți înregistrăm niciodată vocea.
+Dacă vorbești în loc să scrii, dispozitivul îți transformă vocea în text. Poate folosi pentru asta Google, Microsoft sau producătorul dispozitivului. Noi nu îți înregistrăm niciodată vocea. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul. Mistral transformă și răspunsurile în vorbire, cu cheia ta.
 ## Apeluri video
 Un apel video are loc în serviciul ales de tine, cum ar fi Google Meet, Microsoft Teams sau Zoom. Acea companie primește apelul și își urmează propria politică de confidențialitate. Apelul nu trece niciodată prin B².
 ## Stocare în cloud

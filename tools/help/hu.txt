@@ -160,7 +160,7 @@ Koppints az üzenetmező melletti plusz gombra. Válaszd a Kamera, a Fotók, a V
 3. Írd be, mit szeretnél tudni róla, és koppints a Küldés gombra.
 Videót csak a Gemini tud megnézni, a saját kulcsoddal. Minden más MI jelzi, hogy nem tudja elolvasni a fájlt. A videó közvetlenül az eszközödről megy az MI-céghez, soha nem rajtunk keresztül.
 ## Gépelés helyett beszélj
-Koppints a mikrofonra. Ha kérdezi, válaszd az Írd le, amit mondok lehetőséget. Aztán beszélj. A szavaid az üzenetmezőbe kerülnek, és semmi sem megy el, amíg a Küldés gombra nem koppintasz. Az eszközöd alakítja szöveggé a hangodat, és ehhez a Microsoftot, a Google-t vagy az eszköz gyártóját veheti igénybe. A CollabRater soha nem vesz fel téged.
+Koppints a mikrofonra. Ha kérdezi, válaszd az Írd le, amit mondok lehetőséget. Aztán beszélj. A szavaid az üzenetmezőbe kerülnek, és semmi sem megy el, amíg a Küldés gombra nem koppintasz. Az eszközöd alakítja szöveggé a hangodat, és ehhez a Microsoftot, a Google-t vagy az eszköz gyártóját veheti igénybe. A CollabRater soha nem vesz fel téged. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg.
 ## Hallgasd meg a válaszokat
 Koppints egy válasz alatt a Meghallgatás gombra, vagy A teljes csevegés meghallgatása pontra. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
 ## Keresés a weben
@@ -326,10 +326,10 @@ Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkoz
 Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Ez szerepel benne: zoom.us. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
 ## Beszélj hangosan az MI-iddel
 Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
-1. Koppints a mikrofonra, és válaszd a Beszélgetés hangban lehetőséget.
+1. Koppints a Beszélgetés hangban gombra az üzenetmező alatt.
 2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
-A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. A szavaidat a telefonod beszédszolgáltatása hallgatja.
+A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. A szavaidat a telefonod beszédszolgáltatása hallgatja. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg.
 ## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
 Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.
 Ha azt szeretnéd, hogy az MI-id elolvassanak egy Google-dokumentumot, egy Google-táblázatot vagy egy GitHub-fájlt:

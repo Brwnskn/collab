@@ -601,6 +601,31 @@
 616|Deze aankoop hoort bij een ander CollabRater-account. Log in met dat account.
 617|Er is geen aankoop gevonden in het winkelaccount van dit apparaat.
 618|Dit apparaat kan nu niet luisteren. Sta in de instellingen de microfoon en spraakherkenning toe voor CollabRater, en kijk of je taal is geïnstalleerd.
+619|Ik luister. Praat nu.
+620|CollabRater luistert zelf. Het stuurt het geluid met je eigen sleutel naar {company}, alleen om er tekst van te maken. CollabRater bewaart het nooit.
+621|{all} AI’s om uit te kiezen. {free} hebben een gratis sleutel.
+622|Tik op een AI, haal de sleutel op en hij komt aan je tafel. CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele kosten zijn tussen jou en dat bedrijf.
+623|Alleen met een gratis sleutel
+624|Noord-Amerika
+625|Europa
+626|China
+627|Japan en Korea
+628|India en Zuidoost-Azië
+629|Door jou toegevoegd
+630|Een andere AI toevoegen
+631|Ontbreekt er een AI? Als het bedrijf een adres voor apps heeft dat werkt zoals dat van OpenAI, kun je hem hier toevoegen. Op de website van het bedrijf vind je het adres en de sleutel.
+632|Naam van de AI
+633|Adres, begint met https://
+634|Je hebt al een sleutel van {company}. Die opent deze AI ook.
+635|Mijn sleutel gebruiken
+636|{ai} is klaar, maar de tafel is vol. Haal een AI weg en voeg {ai} dan toe.
+637|{ai} zit aan je tafel.
+638|{company} geeft een gratis sleutel met een limiet per dag.
+639|Eén gratis sleutel van OpenRouter opent veel AI’s. Samen antwoorden de gratis AI’s ongeveer 50 keer per dag.
+640|Kan op internet zoeken
+641|Voor het weer, nieuws en prijzen heb je een AI nodig die kan zoeken: GPT-OSS en Compound (allebei gratis), ChatGPT, Claude, Perplexity of Gemini met een betaalde sleutel. Met een betaalde sleutel kan zoeken extra kosten.
+642|1. Kies je AI’s.\n2. Schrijf je vraag, of tik op Praten en zeg hem.\n3. De AI’s antwoorden hier. Afgerond werk staat rechts, of op een telefoon achter de knop met de doos.
+643|Mistral zet ook de antwoorden om in spraak, met jouw sleutel.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

@@ -160,7 +160,7 @@ Tvoje správy dostáva každá AI pri stole. Ak sa chceš opýtať iba jednej, �
 3. Napíš, čo o ňom chceš vedieť, a ťukni na Odoslať.
 Video dokáže pozrieť iba Gemini na tvojom vlastnom kľúči. Každá iná AI ti povie, že súbor nedokáže prečítať. Video ide priamo z tvojho zariadenia k firme, ktorá AI prevádzkuje, nikdy cez nás.
 ## Hovorenie namiesto písania
-Ťukni na mikrofón. Ak sa opýta, zvoľ Zapísať, čo hovorím. Potom hovor. Tvoje slová sa objavia v poli správy a nič sa neodošle, kým neťukneš na Odoslať. Tvoje zariadenie mení hlas na text a môže na to využiť Microsoft, Google alebo výrobcu zariadenia. CollabRater ťa nikdy nenahráva.
+Ťukni na mikrofón. Ak sa opýta, zvoľ Zapísať, čo hovorím. Potom hovor. Tvoje slová sa objavia v poli správy a nič sa neodošle, kým neťukneš na Odoslať. Tvoje zariadenie mení hlas na text a môže na to využiť Microsoft, Google alebo výrobcu zariadenia. CollabRater ťa nikdy nenahráva. Na Androide, ak máš kľúč pre GPT-OSS, Mistral alebo ChatGPT, CollabRater počúva sám a tá firma mení zvuk na text. Zvuk nikdy neukladáme.
 ## Počúvanie odpovedí
 Ťukni pod odpoveďou na Vypočuť alebo na Vypočuť celý čet. Každá AI má vlastný hlas, ak ich má tvoje zariadenie dosť. Hlasy a rýchlosť čítania si vyberieš v Nastaveniach. Ťuknutím na Zastaviť hlasy čítanie ukončíš.
 ## Hľadanie na webe
@@ -326,10 +326,10 @@ Ak sa chceš pripojiť k hovoru niekoho iného, skopíruj odkaz z pozvánky. Obs
 Ak sa chceš pripojiť k hovoru niekoho iného, skopíruj odkaz z pozvánky. Obsahuje zoom.us. Vlož ho do CollabRatera a ťukni na Pripojiť sa k hovoru.
 ## Hovorený rozhovor s AI
 Funguje to na Androide, iPhone, iPade, Macu a vo Windows. Na Linuxe nie.
-1. Ťukni na mikrofón a zvoľ Rozhovor.
+1. Ťukni na Rozhovor pod poľom správy.
 2. Povedz, čo chceš. Keď prestaneš hovoriť, odošle sa to.
 3. AI odpovedajú nahlas, každá vlastným hlasom. Potom si zase na rade ty.
-Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. Tvoje slová počúva hlasová služba tvojho telefónu.
+Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. Tvoje slová počúva hlasová služba tvojho telefónu. Na Androide, ak máš kľúč pre GPT-OSS, Mistral alebo ChatGPT, CollabRater počúva sám a tá firma mení zvuk na text. Zvuk nikdy neukladáme.
 ## Prepojenie s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubom
 Ťukni na plus vedľa poľa správy a potom na Pripojenia. Nájdeš ich aj v ponuke pod Nástrojmi. Ťukni na jedno a potom na Otvoriť. Otvorí sa v tvojom vlastnom účte. CollabRater sa doň nikdy neprihlasuje.
 Aby si tvoje AI mohli prečítať Dokument Google, Tabuľku Google alebo súbor na GitHube:

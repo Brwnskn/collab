@@ -597,6 +597,31 @@
 616|Dan ix-xiri huwa ta’ kont CollabRater ieħor. Idħol b’dak il-kont.
 617|Ma nstab l-ebda xiri fil-kont tal-ħanut ta’ dan l-apparat.
 618|Dan l-apparat ma jistax jisma’ bħalissa. Fis-settings tiegħu, ħalli lil CollabRater juża l-mikrofonu u l-għarfien tat-taħdit, u ara li l-lingwa tiegħek hija installata.
+619|Qed nisma’. Tkellem issa.
+620|CollabRater jisma’ waħdu. Jibgħat il-ħoss lil {company} biċ-ċavetta tiegħek stess, biss biex jinbidel f’test. CollabRater qatt ma jżommu.
+621|{all} IA x’tagħżel minnhom. {free} għandhom ċavetta b’xejn.
+622|Agħfas IA, ikseb iċ-ċavetta tagħha, u tingħaqad mal-mejda tiegħek. CollabRater mhix kumpanija tal-IA u ma tħallasx għas-servizzi tal-IA. Kull ħlas huwa bejnek u bejn dik il-kumpanija.
+623|B’ċavetta b’xejn biss
+624|L-Amerika ta’ Fuq
+625|L-Ewropa
+626|Iċ-Ċina
+627|Il-Ġappun u l-Korea
+628|L-Indja u x-Xlokk tal-Asja
+629|Miżjuda minnek
+630|Żid kwalunkwe IA
+631|Hemm xi IA nieqsa? Jekk il-kumpanija tagħha għandha indirizz għall-apps li jaħdem bħal dak ta’ OpenAI, tista’ żżidha hawn. Is-sit tal-kumpanija juri l-indirizz u jagħtik iċ-ċavetta.
+632|Isem l-IA
+633|Indirizz, jibda b’https://
+634|Diġà għandek ċavetta ta’ {company}. Tiftaħ din l-IA wkoll.
+635|Uża ċ-ċavetta tiegħi
+636|{ai} lesta, iżda l-mejda mimlija. Neħħi IA waħda, imbagħad żid {ai}.
+637|{ai} qiegħda mal-mejda tiegħek.
+638|{company} tagħti ċavetta b’xejn b’limitu għal kull jum.
+639|Ċavetta waħda b’xejn ta’ OpenRouter tiftaħ ħafna IA. Flimkien, dawk b’xejn jirrispondu madwar 50 darba kuljum.
+640|Tista’ tfittex fuq il-web
+641|It-temp, l-aħbarijiet u l-prezzijiet jeħtieġu IA li taf tfittex: GPT-OSS u Compound (it-tnejn b’xejn), ChatGPT, Claude, Perplexity, jew Gemini b’ċavetta bi ħlas. B’ċavetta bi ħlas, tiftixa tista’ tiswa aktar.
+642|1. Agħżel l-IA tiegħek.\n2. Ikteb il-mistoqsija, jew agħfas Tkellem u għidha.\n3. L-IA jirrispondu hawn. Ix-xogħol lest jidher fuq il-lemin, jew wara l-buttuna tal-kaxxa fuq it-telefown.
+643|Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

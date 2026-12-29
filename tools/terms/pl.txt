@@ -47,7 +47,7 @@ Każda firma AI, z której korzystasz, dostaje to, co wysyłasz do jej AI, i sto
 ## Bezpieczeństwo
 Wiadomości są sprawdzane pod kątem gróźb, krzywdy dzieci, zagrożenia życia i oznak, że użytkownik ma mniej niż 18 lat. Gdy zagrożenie jest poważne, może zostać zachowany zapis o jego rodzaju, może go sprawdzić człowiek, a władze mogą zostać powiadomione tam, gdzie prawo tego wymaga lub na to pozwala.
 ## Głos
-Jeśli mówisz zamiast pisać, twoje urządzenie zamienia głos na tekst. Może do tego używać usług Google, Microsoftu lub producenta urządzenia. My nigdy nie nagrywamy twojego głosu.
+Jeśli mówisz zamiast pisać, twoje urządzenie zamienia głos na tekst. Może do tego używać usług Google, Microsoftu lub producenta urządzenia. My nigdy nie nagrywamy twojego głosu. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku. Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
 ## Rozmowy wideo
 Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B².
 ## Przechowywanie w chmurze

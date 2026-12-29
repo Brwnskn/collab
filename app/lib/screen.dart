@@ -276,7 +276,19 @@ class _MainScreenState extends State<MainScreen> {
 
   String _shown(String text) => w.settings.languageBlock ? hideSwearing(text) : text;
 
-  Future<void> _read(List<Message> messages) => speech.read(
+  /// On Android, answers are spoken with the user's Mistral key where it knows the language, so Google's voice stays out of it.
+  void _ownVoice() {
+    final language = Localizations.localeOf(context).languageCode;
+    final voice = Platform.isAndroid ? w.voiceFor(language) : null;
+    speech.own = voice == null ? null : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
+  }
+
+  Future<void> _read(List<Message> messages) {
+    _ownVoice();
+    return _readNow(messages);
+  }
+
+  Future<void> _readNow(List<Message> messages) => speech.read(
         [for (final m in messages) if (m.isAi && m.text.isNotEmpty) (ai: m.who, text: _shown(m.text))],
         team: [for (final s in w.current!.seats) s.ai],
         chosen: w.settings.voices,
@@ -341,7 +353,7 @@ class _MainScreenState extends State<MainScreen> {
     final t = T.of(context);
     if (w.settings.voiceNoticeSeen) return true;
     final ear = Platform.isAndroid ? w.hearing(Localizations.localeOf(context).languageCode) : null;
-    if (!await confirm(context, ear != null ? t.voiceNoticeKey(keyCompany(aiById(ear))) : Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return false;
+    if (!await confirm(context, ear != null ? '${t.voiceNoticeKey(keyCompany(aiById(ear)))}${w.voiceFor(Localizations.localeOf(context).languageCode) == null ? '' : ' ${t.speakNoticeKey}'}' : Platform.isWindows ? t.voiceNotice : t.voiceNoticePhone, t.next)) return false;
     w.settings.voiceNoticeSeen = true;
     w.changed();
     return true;

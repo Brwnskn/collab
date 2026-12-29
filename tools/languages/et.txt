@@ -597,6 +597,31 @@
 616|See ost kuulub teisele CollabRateri kontole. Logi sisse selle kontoga.
 617|Selle seadme poekontolt ei leitud ühtegi ostu.
 618|See seade ei saa praegu kuulata. Luba seadme seadetes CollabRaterile mikrofon ja kõnetuvastus ning kontrolli, et sinu keel on paigaldatud.
+619|Kuulan. Räägi nüüd.
+620|CollabRater kuulab ise. See saadab heli sinu enda võtmega ettevõttele {company} ainult selleks, et see tekstiks muuta. CollabRater ei salvesta seda kunagi.
+621|Valida on {all} TI vahel. Tasuta võti on neist {free}-l.
+622|Puuduta TI-d, hangi selle võti ja see liitub sinu lauaga. CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on sinu ja selle ettevõtte vahel.
+623|Ainult tasuta võtmega
+624|Põhja-Ameerika
+625|Euroopa
+626|Hiina
+627|Jaapan ja Korea
+628|India ja Kagu-Aasia
+629|Sinu lisatud
+630|Lisa ükskõik milline TI
+631|Kas mõni TI puudub? Kui selle ettevõttel on rakenduste jaoks aadress, mis töötab nagu OpenAI oma, saad selle siia lisada. Aadressi ja võtme leiad ettevõtte veebisaidilt.
+632|TI nimi
+633|Aadress, algab https://
+634|Sul on juba võti: {company}. See avab ka selle TI.
+635|Kasuta minu võtit
+636|{ai} on valmis, aga laud on täis. Eemalda üks TI ja lisa siis {ai}.
+637|{ai} on sinu lauas.
+638|{company} annab tasuta võtme, millel on päevalimiit.
+639|Üks tasuta OpenRouteri võti avab palju TI-sid. Tasuta TI-d vastavad kokku umbes 50 korda päevas.
+640|Oskab veebist otsida
+641|Ilma, uudiste ja hindade jaoks on vaja TI-d, mis oskab otsida: GPT-OSS ja Compound (mõlemad tasuta), ChatGPT, Claude, Perplexity või tasulise võtmega Gemini. Tasulise võtmega võib otsing lisaraha maksta.
+642|1. Vali oma TI-d.\n2. Kirjuta küsimus või puuduta Räägi ja ütle see.\n3. TI-d vastavad siin. Valmis töö on paremal, telefonis kastiga nupu taga.
+643|Mistral muudab sinu võtmega ka vastused kõneks.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

@@ -47,7 +47,7 @@ Kull kumpanija tal-IA li tuża tirċievi dak li tibgħat lill-IA tagħha u ssegw
 ## Sigurtà
 Il-messaġġi jiġu ċċekkjati għal theddid, ħsara lit-tfal, periklu għall-ħajja u sinjali li l-utent għandu inqas minn 18-il sena. Meta jkun hemm periklu serju, jista’ jinżamm rekord tat-tip ta’ periklu, persuna tista’ tarah, u l-awtoritajiet jistgħu jiġu infurmati fejn il-liġi titlob jew tippermetti dan.
 ## Vuċi
-Jekk titkellem minflok tikteb, l-apparat tiegħek jibdel leħnek f’test. Għal dan jista’ juża lil Google, Microsoft jew il-manifattur tal-apparat. Aħna qatt ma nirrekordjaw leħnek.
+Jekk titkellem minflok tikteb, l-apparat tiegħek jibdel leħnek f’test. Għal dan jista’ juża lil Google, Microsoft jew il-manifattur tal-apparat. Aħna qatt ma nirrekordjaw leħnek. Fuq Android, jekk għandek ċavetta għal GPT-OSS, Mistral jew ChatGPT, CollabRater jisma’ waħdu, u dik il-kumpanija tibdel il-ħoss f’test. Aħna qatt ma nżommu l-ħoss. Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek.
 ## Sejħiet bil-vidjow
 Sejħa bil-vidjow issir fis-servizz li tagħżel, bħal Google Meet, Microsoft Teams jew Zoom. Dik il-kumpanija tirċievi s-sejħa u ssegwi r-regoli tagħha dwar il-privatezza. Is-sejħa qatt ma tgħaddi minn B².
 ## Ħażna fil-cloud

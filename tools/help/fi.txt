@@ -160,7 +160,7 @@ Napauta viestikentän vieressä olevaa pluspainiketta. Valitse Kamera, Kuvat, Vi
 3. Kirjoita, mitä haluat tietää siitä, ja napauta Lähetä.
 Vain Gemini omalla avaimellasi voi katsoa videon. Muut tekoälyt kertovat, etteivät ne pysty lukemaan tiedostoa. Video menee suoraan laitteeltasi tekoäly-yritykselle, ei koskaan meidän kauttamme.
 ## Puhu kirjoittamisen sijaan
-Napauta mikrofonia. Jos se kysyy, valitse Kirjoita puheeni. Puhu sitten. Sanasi tulevat viestikenttään, eikä mitään lähetetä ennen kuin napautat Lähetä. Laitteesi muuttaa puheen tekstiksi ja voi käyttää siihen Microsoftia, Googlea tai laitteen valmistajaa. CollabRater ei koskaan tallenna puhettasi.
+Napauta mikrofonia. Jos se kysyy, valitse Kirjoita puheeni. Puhu sitten. Sanasi tulevat viestikenttään, eikä mitään lähetetä ennen kuin napautat Lähetä. Laitteesi muuttaa puheen tekstiksi ja voi käyttää siihen Microsoftia, Googlea tai laitteen valmistajaa. CollabRater ei koskaan tallenna puhettasi. Jos sinulla on Androidissa GPT-OSS-, Mistral- tai ChatGPT-avain, CollabRater kuuntelee itse, ja kyseinen yritys muuttaa äänen tekstiksi. Emme koskaan säilytä ääntä.
 ## Kuuntele vastaukset
 Napauta vastauksen alla Kuuntele tai napauta Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
 ## Hae verkosta
@@ -326,10 +326,10 @@ Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on te
 Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on zoom.us. Liitä se CollabRateriin ja napauta Liity puheluun.
 ## Puhu ääneen tekoälyillesi
 Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxissa se ei toimi.
-1. Napauta mikrofonia ja valitse Puhu.
+1. Napauta Puhu viestikentän alla.
 2. Sano, mitä haluat. Kun lopetat puhumisen, se lähetetään.
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
-Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Puhelimesi puhepalvelu kuuntelee sanasi.
+Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Puhelimesi puhepalvelu kuuntelee sanasi. Jos sinulla on Androidissa GPT-OSS-, Mistral- tai ChatGPT-avain, CollabRater kuuntelee itse, ja kyseinen yritys muuttaa äänen tekstiksi. Emme koskaan säilytä ääntä.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.
 Näin annat tekoälyjesi lukea Google-asiakirjan, Google-laskentataulukon tai GitHub-tiedoston:

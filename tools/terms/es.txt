@@ -47,7 +47,7 @@ Cada empresa de IA que usas recibe lo que envías a su IA y sigue su propia pol�
 ## Seguridad
 Los mensajes se comprueban en busca de amenazas, daño a menores, peligro para la vida y señales de que el usuario es menor de 18 años. Cuando hay un peligro grave, puede guardarse un registro del tipo de peligro, puede revisarlo una persona y puede avisarse a las autoridades cuando la ley lo exija o lo permita.
 ## Voz
-Si hablas en lugar de escribir, tu dispositivo convierte tu voz en texto. Para ello puede usar Google, Microsoft o al fabricante del dispositivo. Nosotros nunca grabamos tu voz.
+Si hablas en lugar de escribir, tu dispositivo convierte tu voz en texto. Para ello puede usar Google, Microsoft o al fabricante del dispositivo. Nosotros nunca grabamos tu voz. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido. Mistral también convierte las respuestas en voz, con tu clave.
 ## Videollamadas
 Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B².
 ## Almacenamiento en la nube

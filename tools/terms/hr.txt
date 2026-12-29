@@ -47,7 +47,7 @@ Svaka AI tvrtka koju koristiš prima ono što šalješ njezinoj AI i slijedi vla
 ## Sigurnost
 U porukama se provjeravaju prijetnje, nanošenje štete djeci, opasnost po život i znakovi da je korisnik mlađi od 18 godina. Kad postoji ozbiljna opasnost, može se sačuvati zapis o vrsti opasnosti, može ga pregledati čovjek, a nadležna tijela mogu biti obaviještena ondje gdje to zakon zahtijeva ili dopušta.
 ## Glas
-Ako govoriš umjesto da pišeš, tvoj uređaj pretvara glas u tekst. Za to može koristiti Google, Microsoft ili proizvođača uređaja. Mi tvoj glas nikad ne snimamo.
+Ako govoriš umjesto da pišeš, tvoj uređaj pretvara glas u tekst. Za to može koristiti Google, Microsoft ili proizvođača uređaja. Mi tvoj glas nikad ne snimamo. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo. Mistral s tvojim ključem i odgovore pretvara u govor.
 ## Videopozivi
 Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B².
 ## Pohrana u oblaku

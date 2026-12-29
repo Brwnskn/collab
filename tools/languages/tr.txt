@@ -593,6 +593,31 @@
 616|Bu satın alım başka bir CollabRater hesabına ait. O hesapla oturum aç.
 617|Bu cihazın mağaza hesabında satın alım bulunamadı.
 618|Bu cihaz şu anda dinleyemiyor. Cihazın ayarlarında CollabRater için mikrofona ve konuşma tanımaya izin ver ve dilinin yüklü olduğunu kontrol et.
+619|Dinliyorum. Şimdi konuş.
+620|CollabRater kendisi dinler. Sesi senin anahtarınla {company} şirketine yalnızca metne çevrilmesi için gönderir. CollabRater sesi asla saklamaz.
+621|Seçebileceğin {all} yapay zekâ var. {free} tanesinin ücretsiz anahtarı var.
+622|Bir yapay zekâya dokun, anahtarını al, masana katılsın. CollabRater bir yapay zekâ şirketi değildir ve yapay zekâ hizmetleri için ödeme yapmaz. Olası ücretler seninle o şirket arasındadır.
+623|Yalnızca ücretsiz anahtarlılar
+624|Kuzey Amerika
+625|Avrupa
+626|Çin
+627|Japonya ve Kore
+628|Hindistan ve Güneydoğu Asya
+629|Senin eklediklerin
+630|Herhangi bir yapay zekâ ekle
+631|Eksik bir yapay zekâ mı var? Şirketinin uygulamalar için OpenAI’ninki gibi çalışan bir adresi varsa buraya ekleyebilirsin. Adresi ve anahtarı şirketin web sitesinde bulursun.
+632|Yapay zekânın adı
+633|Adres, https:// ile başlar
+634|{company} için zaten bir anahtarın var. Bu yapay zekâyı da açar.
+635|Anahtarımı kullan
+636|{ai} hazır ama masa dolu. Bir yapay zekâyı çıkar, sonra {ai} ekle.
+637|{ai} masanda oturuyor.
+638|{company}, günlük sınırı olan ücretsiz bir anahtar verir.
+639|OpenRouter’ın tek bir ücretsiz anahtarı birçok yapay zekâyı açar. Ücretsiz olanlar birlikte günde yaklaşık 50 kez yanıt verir.
+640|Web’de arama yapabilir
+641|Hava durumu, haberler ve fiyatlar için arama yapabilen bir yapay zekâ gerekir: GPT-OSS ve Compound (ikisi de ücretsiz), ChatGPT, Claude, Perplexity veya ücretli anahtarla Gemini. Ücretli anahtarla arama ek ücrete yol açabilir.
+642|1. Yapay zekâlarını seç.\n2. Sorunu yaz veya Konuşma’ya dokunup söyle.\n3. Yapay zekâlar burada yanıt verir. Biten işler sağda, telefonda ise kutulu düğmenin arkasındadır.
+643|Mistral, senin anahtarınla yanıtları da sese çevirir.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

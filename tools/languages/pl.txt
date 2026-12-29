@@ -597,6 +597,31 @@
 616|Ten zakup należy do innego konta CollabRater. Zaloguj się na tamto konto.
 617|Na koncie sklepu na tym urządzeniu nie znaleziono żadnego zakupu.
 618|To urządzenie nie może teraz słuchać. W jego ustawieniach zezwól CollabRater na mikrofon i rozpoznawanie mowy oraz sprawdź, czy twój język jest zainstalowany.
+619|Słucham. Mów teraz.
+620|CollabRater słucha sam. Wysyła dźwięk do {company} z twoim własnym kluczem, tylko po to, by zamienić go na tekst. CollabRater nigdy go nie zachowuje.
+621|Liczba AI do wyboru: {all}. Z darmowym kluczem: {free}.
+622|Dotknij AI, zdobądź jej klucz, a dołączy do twojego stołu. CollabRater nie jest firmą AI i nie płaci za usługi AI. Ewentualne opłaty są między tobą a tą firmą.
+623|Tylko z darmowym kluczem
+624|Ameryka Północna
+625|Europa
+626|Chiny
+627|Japonia i Korea
+628|Indie i Azja Południowo-Wschodnia
+629|Dodane przez ciebie
+630|Dodaj dowolną AI
+631|Brakuje jakiejś AI? Jeśli jej firma ma adres dla aplikacji, który działa jak adres OpenAI, możesz ją tu dodać. Adres i klucz znajdziesz na stronie firmy.
+632|Nazwa AI
+633|Adres, zaczyna się od https://
+634|Masz już klucz do {company}. Otwiera on też tę AI.
+635|Użyj mojego klucza
+636|{ai}: gotowe, ale stół jest pełny. Zdejmij jedną AI, a potem dodaj {ai}.
+637|{ai} siedzi przy twoim stole.
+638|{company} daje darmowy klucz z limitem na każdy dzień.
+639|Jeden darmowy klucz OpenRouter otwiera wiele AI. Darmowe odpowiadają łącznie około 50 razy dziennie.
+640|Umie szukać w sieci
+641|Pogoda, wiadomości i ceny wymagają AI, która umie szukać: GPT-OSS i Compound (obie darmowe), ChatGPT, Claude, Perplexity albo Gemini z płatnym kluczem. Z płatnym kluczem wyszukiwanie może kosztować dodatkowo.
+642|1. Wybierz swoje AI.\n2. Napisz pytanie albo dotknij Rozmowa głosowa i je powiedz.\n3. AI odpowiadają tutaj. Gotowa praca jest po prawej, a na telefonie pod przyciskiem z pudełkiem.
+643|Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

@@ -597,6 +597,31 @@
 616|Tämä ostos kuuluu toiselle CollabRater-tilille. Kirjaudu sisään sillä tilillä.
 617|Tämän laitteen kauppatililtä ei löytynyt ostoksia.
 618|Tämä laite ei voi kuunnella juuri nyt. Salli laitteen asetuksissa CollabRaterille mikrofoni ja puheentunnistus, ja tarkista, että kielesi on asennettu.
+619|Kuuntelen. Puhu nyt.
+620|CollabRater kuuntelee itse. Se lähettää äänen omalla avaimellasi yritykselle {company} vain tekstiksi muutettavaksi. CollabRater ei koskaan säilytä sitä.
+621|{all} tekoälyä valittavana. {free} saa ilmaisen avaimen.
+622|Napauta tekoälyä, hanki sen avain, ja se liittyy pöytääsi. CollabRater ei ole tekoäly-yritys eikä maksa tekoälypalveluista. Mahdolliset maksut ovat sinun ja sen yrityksen välisiä.
+623|Vain ilmaisella avaimella
+624|Pohjois-Amerikka
+625|Eurooppa
+626|Kiina
+627|Japani ja Korea
+628|Intia ja Kaakkois-Aasia
+629|Itse lisäämäsi
+630|Lisää mikä tahansa tekoäly
+631|Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
+632|Tekoälyn nimi
+633|Osoite, alkaa https://
+634|Sinulla on jo avain: {company}. Se avaa myös tämän tekoälyn.
+635|Käytä avaintani
+636|{ai} on valmis, mutta pöytä on täynnä. Poista yksi tekoäly ja lisää sitten {ai}.
+637|{ai} on pöydässäsi.
+638|{company} antaa ilmaisen avaimen, jolla on päiväraja.
+639|Yksi ilmainen OpenRouter-avain avaa monta tekoälyä. Ilmaiset vastaavat yhteensä noin 50 kertaa päivässä.
+640|Voi hakea verkosta
+641|Sää, uutiset ja hinnat vaativat tekoälyn, joka osaa hakea: GPT-OSS ja Compound (molemmat ilmaisia), ChatGPT, Claude, Perplexity tai Gemini maksullisella avaimella. Maksullisella avaimella haku voi maksaa lisää.
+642|1. Valitse tekoälysi.\n2. Kirjoita kysymyksesi tai napauta Puhu ja sano se.\n3. Tekoälyt vastaavat tässä. Valmiit työt näkyvät oikealla tai puhelimessa laatikkopainikkeen takana.
+643|Mistral muuttaa myös vastaukset puheeksi avaimellasi.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

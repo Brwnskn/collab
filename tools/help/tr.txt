@@ -160,7 +160,7 @@ Mesaj kutusunun yanındaki artı düğmesine dokun. Kamera, Fotoğraflar, Video 
 3. Hakkında ne bilmek istediğini yaz ve Gönder’e dokun.
 Bir videoyu yalnızca kendi anahtarınla çalışan Gemini izleyebilir. Diğer yapay zekâlar sana dosyayı okuyamadıklarını söyler. Video doğrudan cihazından yapay zekâ şirketine gider, asla bizim üzerimizden geçmez.
 ## Yazmak yerine konuş
-Mikrofona dokun. Sorarsa Söylediklerimi yaz’ı seç. Sonra konuş. Sözlerin mesaj kutusuna girer ve sen Gönder’e dokunana kadar hiçbir şey gönderilmez. Cihazın sesini metne çevirir ve bunun için Microsoft’u, Google’ı veya cihazın üreticisini kullanabilir. CollabRater seni asla kaydetmez.
+Mikrofona dokun. Sorarsa Söylediklerimi yaz’ı seç. Sonra konuş. Sözlerin mesaj kutusuna girer ve sen Gönder’e dokunana kadar hiçbir şey gönderilmez. Cihazın sesini metne çevirir ve bunun için Microsoft’u, Google’ı veya cihazın üreticisini kullanabilir. CollabRater seni asla kaydetmez. Android’de GPT-OSS, Mistral veya ChatGPT anahtarın varsa CollabRater kendisi dinler ve o şirket sesi metne çevirir. Sesi asla saklamayız.
 ## Yanıtları dinle
 Bir yanıtın altındaki Dinle’ye veya Tüm sohbeti dinle’ye dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
 ## Web’de ara
@@ -326,10 +326,10 @@ Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçin
 Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçinde zoom.us bulunur. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
 ## Yapay zekâlarınla sesli konuş
 Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışmaz.
-1. Mikrofona dokun ve Konuşma’yı seç.
+1. Mesaj kutusunun altındaki Konuşma’ya dokun.
 2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
-Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Sözlerini telefonunun konuşma hizmeti dinler.
+Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Sözlerini telefonunun konuşma hizmeti dinler. Android’de GPT-OSS, Mistral veya ChatGPT anahtarın varsa CollabRater kendisi dinler ve o şirket sesi metne çevirir. Sesi asla saklamayız.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.
 Yapay zekâlarının bir Google belgesini, Google tablosunu veya GitHub’daki bir dosyayı okuması için:

@@ -601,6 +601,31 @@
 616|Esta compra pertence a outra conta CollabRater. Inicia sessão com essa conta.
 617|Não foi encontrada nenhuma compra na conta da loja deste dispositivo.
 618|Este dispositivo não consegue ouvir agora. Nas definições dele, permite ao CollabRater o microfone e o reconhecimento de voz, e verifica se o teu idioma está instalado.
+619|Estou a ouvir. Fala agora.
+620|O CollabRater ouve por si próprio. Envia o som à {company} com a tua própria chave, só para o transformar em texto. O CollabRater nunca o guarda.
+621|{all} IA à escolha. {free} têm chave grátis.
+622|Toca numa IA, obtém a chave dela e ela junta-se à tua mesa. O CollabRater não é uma empresa de IA e não paga serviços de IA. Quaisquer custos são entre ti e essa empresa.
+623|Só com chave grátis
+624|América do Norte
+625|Europa
+626|China
+627|Japão e Coreia
+628|Índia e Sudeste Asiático
+629|Adicionadas por ti
+630|Adicionar qualquer IA
+631|Falta uma IA? Se a empresa dela tiver um endereço para aplicações que funcione como o da OpenAI, podes adicioná-la aqui. O site da empresa mostra o endereço e dá-te a chave.
+632|Nome da IA
+633|Endereço, começa por https://
+634|Já tens uma chave da {company}. Também abre esta IA.
+635|Usar a minha chave
+636|{ai} está pronta, mas a mesa está cheia. Retira uma IA e depois adiciona {ai}.
+637|{ai} está na tua mesa.
+638|{company} dá uma chave grátis com um limite por dia.
+639|Uma só chave grátis do OpenRouter abre muitas IA. Juntas, as gratuitas respondem cerca de 50 vezes por dia.
+640|Pode pesquisar na web
+641|O tempo, as notícias e os preços precisam de uma IA que saiba pesquisar: GPT-OSS e Compound (ambas grátis), ChatGPT, Claude, Perplexity ou Gemini com uma chave paga. Com uma chave paga, uma pesquisa pode custar mais.
+642|1. Escolhe as tuas IA.\n2. Escreve a tua pergunta, ou toca em Conversar e diz.\n3. As IA respondem aqui. O trabalho terminado aparece à direita, ou atrás do botão da caixa num telemóvel.
+643|A Mistral também transforma as respostas em voz, com a tua chave.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

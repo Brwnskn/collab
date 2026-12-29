@@ -160,7 +160,7 @@ Tapáil an cnaipe móide in aice leis an mbosca teachtaireachta. Roghnaigh Ceama
 3. Scríobh an rud ba mhaith leat a fháil amach faoi agus tapáil Seol.
 Ní féidir ach le Gemini ar d’eochair féin féachaint ar fhíseán. Insíonn aon IS eile duit nach féidir léi an comhad a léamh. Téann an físeán díreach ó do ghléas chuig an gcomhlacht IS, ní trínne riamh.
 ## Labhair in ionad scríobh
-Tapáil an micreafón. Má chuireann sé ceist, roghnaigh Scríobh a ndeirim. Ansin labhair. Téann d’fhocail isteach sa bhosca teachtaireachta, agus ní sheoltar aon rud go dtí go dtapálann tú Seol. Déanann do ghléas téacs de do ghuth, agus féadfaidh sé Microsoft, Google nó déantóir an ghléis a úsáid chuige sin. Ní thaifeadann CollabRater riamh thú.
+Tapáil an micreafón. Má chuireann sé ceist, roghnaigh Scríobh a ndeirim. Ansin labhair. Téann d’fhocail isteach sa bhosca teachtaireachta, agus ní sheoltar aon rud go dtí go dtapálann tú Seol. Déanann do ghléas téacs de do ghuth, agus féadfaidh sé Microsoft, Google nó déantóir an ghléis a úsáid chuige sin. Ní thaifeadann CollabRater riamh thú. Ar Android, má tá eochair agat do GPT-OSS, Mistral nó ChatGPT, éisteann CollabRater é féin, agus déanann an comhlacht sin téacs den fhuaim. Ní choinnímid an fhuaim riamh.
 ## Éist leis na freagraí
 Tapáil Éist faoi fhreagra, nó Éist leis an gcomhrá ar fad. Tá a guth féin ag gach IS nuair a bhíonn dóthain guthanna ar do ghléas. Is féidir leat na guthanna agus an luas léitheoireachta a roghnú in Socruithe. Tapáil Stop na guthanna chun stopadh.
 ## Cuardaigh an gréasán
@@ -326,10 +326,10 @@ Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá
 Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá zoom.us ann. Greamaigh in CollabRater é agus tapáil Glac páirt sa ghlao.
 ## Labhair os ard le do chuid IS
 Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé ar Linux.
-1. Tapáil an micreafón agus roghnaigh Caint.
+1. Tapáil Caint, faoin mbosca teachtaireachta.
 2. Abair an rud atá uait. Nuair a stopann tú de bheith ag caint, seoltar é.
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
-Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Éisteann seirbhís cainte do ghutháin le d’fhocail.
+Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Éisteann seirbhís cainte do ghutháin le d’fhocail. Ar Android, má tá eochair agat do GPT-OSS, Mistral nó ChatGPT, éisteann CollabRater é féin, agus déanann an comhlacht sin téacs den fhuaim. Ní choinnímid an fhuaim riamh.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.
 Chun ligean do do chuid IS cáipéis Google, scarbhileog Google nó comhad ar GitHub a léamh:

@@ -47,7 +47,7 @@ Every AI company you use receives what you send to its AI and follows its own pr
 ## Safety
 Messages are checked for threats, harm to children, danger to life and signs that the user is under 18. When there is a serious danger, a record of the kind of danger may be kept, a person may review it, and the authorities may be told where the law requires or allows it.
 ## Voice
-If you speak instead of typing, your device turns your voice into text. It may use Google, Microsoft or the device’s maker to do that. We never record your voice.
+If you speak instead of typing, your device turns your voice into text. It may use Google, Microsoft or the device’s maker to do that. We never record your voice. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound. Mistral also turns the answers into speech, with your key.
 ## Video calls
 A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B².
 ## Cloud storage

@@ -47,7 +47,7 @@ Chaque entreprise d’IA que tu utilises reçoit ce que tu envoies à son IA et 
 ## Sécurité
 Les messages sont contrôlés pour repérer les menaces, les violences envers les enfants, les dangers de mort et les signes que l’utilisateur a moins de 18 ans. En cas de danger grave, une trace du type de danger peut être conservée, une personne peut l’examiner, et les autorités peuvent être prévenues lorsque la loi l’exige ou le permet.
 ## Voix
-Si tu parles au lieu d’écrire, ton appareil transforme ta voix en texte. Il peut passer par Google, Microsoft ou le fabricant de l’appareil. Nous n’enregistrons jamais ta voix.
+Si tu parles au lieu d’écrire, ton appareil transforme ta voix en texte. Il peut passer par Google, Microsoft ou le fabricant de l’appareil. Nous n’enregistrons jamais ta voix. Sur Android, si tu as une clé pour GPT-OSS, Mistral ou ChatGPT, CollabRater écoute lui-même, et cette entreprise transforme le son en texte. Nous ne gardons jamais le son. Mistral transforme aussi les réponses en parole, avec ta clé.
 ## Appels vidéo
 Un appel vidéo se passe dans le service que tu choisis, comme Google Meet, Microsoft Teams ou Zoom. Cette entreprise reçoit l’appel et suit sa propre politique de confidentialité. L’appel ne passe jamais par B².
 ## Stockage cloud

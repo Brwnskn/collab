@@ -597,6 +597,31 @@
 616|Ova kupnja pripada drugom CollabRater računu. Prijavi se tim računom.
 617|Na računu trgovine na ovom uređaju nije pronađena nijedna kupnja.
 618|Ovaj uređaj sada ne može slušati. U njegovim postavkama dopusti CollabRateru mikrofon i prepoznavanje govora te provjeri je li tvoj jezik instaliran.
+619|Slušam. Sada govori.
+620|CollabRater sluša sam. Zvuk s tvojim ključem šalje tvrtki {company}, samo da ga pretvori u tekst. CollabRater ga nikad ne čuva.
+621|AI-ja za odabir: {all}. S besplatnim ključem: {free}.
+622|Dodirni AI, nabavi njegov ključ i pridružit će se tvom stolu. CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su između tebe i te tvrtke.
+623|Samo s besplatnim ključem
+624|Sjeverna Amerika
+625|Europa
+626|Kina
+627|Japan i Koreja
+628|Indija i jugoistočna Azija
+629|Dodano s tvoje strane
+630|Dodaj bilo koji AI
+631|Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
+632|Naziv AI-ja
+633|Adresa, počinje s https://
+634|Već imaš ključ za {company}. Otvara i ovaj AI.
+635|Upotrijebi moj ključ
+636|{ai} je spreman, ali stol je pun. Ukloni jedan AI, a zatim dodaj {ai}.
+637|{ai} sjedi za tvojim stolom.
+638|{company} daje besplatan ključ s dnevnim ograničenjem.
+639|Jedan besplatan ključ OpenRouter otvara mnogo AI-ja. Besplatni zajedno odgovaraju oko 50 puta na dan.
+640|Može pretraživati web
+641|Za vrijeme, vijesti i cijene treba AI koji zna pretraživati: GPT-OSS i Compound (oba besplatna), ChatGPT, Claude, Perplexity ili Gemini s plaćenim ključem. S plaćenim ključem pretraživanje može stajati dodatno.
+642|1. Odaberi svoje AI.\n2. Napiši pitanje ili dodirni Razgovaraj i izgovori ga.\n3. AI odgovaraju ovdje. Gotov rad je desno, a na telefonu iza gumba s kutijom.
+643|Mistral s tvojim ključem i odgovore pretvara u govor.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

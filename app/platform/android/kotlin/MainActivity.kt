@@ -6,6 +6,7 @@ import android.content.ContentValues
 import android.content.Intent
 import android.graphics.Bitmap
 import android.media.MediaCodec
+import android.media.MediaDataSource
 import android.media.MediaExtractor
 import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
@@ -32,6 +33,17 @@ class MainActivity : FlutterActivity() {
     private val ear = Ear(this)
     private var saveFrom: String? = null
     private var player: MediaPlayer? = null
+    private var speaking: MethodChannel.Result? = null
+
+    /** Ends what is playing. Whoever waits for a spoken answer hears whether it was said to the end. */
+    private fun hush(done: Boolean = false) {
+        val result = speaking
+        speaking = null
+        player?.release()
+        player = null
+        result?.success(done)
+    }
+
     private var waiting: MethodChannel.Result? = null
     private var bytes: ByteArray? = null
 
@@ -129,7 +141,7 @@ class MainActivity : FlutterActivity() {
                     true
                 }
                 "play" -> try {
-                    player?.release()
+                    hush()
                     player = MediaPlayer().apply {
                         setDataSource(call.argument<String>("path"))
                         prepare()
@@ -139,9 +151,34 @@ class MainActivity : FlutterActivity() {
                 } catch (_: Exception) {
                     result.success(false)
                 }
+                // An answer in CollabRater's own voice. It says when the last word has been spoken.
+                "speakSound" -> {
+                    hush()
+                    val sound = call.argument<ByteArray>("bytes")!!
+                    speaking = result
+                    try {
+                        player = MediaPlayer().apply {
+                            setDataSource(object : MediaDataSource() {
+                                override fun getSize() = sound.size.toLong()
+                                override fun readAt(at: Long, to: ByteArray, offset: Int, size: Int): Int {
+                                    if (at >= sound.size) return -1
+                                    val n = minOf(size, sound.size - at.toInt())
+                                    System.arraycopy(sound, at.toInt(), to, offset, n)
+                                    return n
+                                }
+                                override fun close() {}
+                            })
+                            setOnPreparedListener { it.playbackParams = it.playbackParams.setSpeed(call.argument<Double>("speed")!!.toFloat()) }
+                            setOnCompletionListener { hush(true) }
+                            setOnErrorListener { _, _, _ -> hush(); true }
+                            prepareAsync()
+                        }
+                    } catch (_: Exception) {
+                        hush()
+                    }
+                }
                 "stopPlaying" -> {
-                    player?.release()
-                    player = null
+                    hush()
                     result.success(null)
                 }
                 "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
@@ -294,8 +331,7 @@ class MainActivity : FlutterActivity() {
 
     override fun onDestroy() {
         ear.stop()
-        player?.release()
-        player = null
+        hush()
         super.onDestroy()
     }
 

@@ -160,7 +160,7 @@ Toca el botón más junto al cuadro de mensaje. Elige Cámara, Fotos, Vídeo o A
 3. Escribe lo que quieres saber sobre él y toca Enviar.
 Solo Gemini con tu propia clave puede ver un vídeo. Cualquier otra IA te dice que no puede leer el archivo. El vídeo va directamente de tu dispositivo a la empresa de IA, nunca a través de nosotros.
 ## Hablar en lugar de escribir
-Toca el micrófono. Si pregunta, elige Escribir lo que digo. Luego habla. Tus palabras aparecen en el cuadro de mensaje y no se envía nada hasta que tocas Enviar. Tu dispositivo convierte tu voz en texto, y para ello puede usar Microsoft, Google o al fabricante del dispositivo. CollabRater nunca te graba.
+Toca el micrófono. Si pregunta, elige Escribir lo que digo. Luego habla. Tus palabras aparecen en el cuadro de mensaje y no se envía nada hasta que tocas Enviar. Tu dispositivo convierte tu voz en texto, y para ello puede usar Microsoft, Google o al fabricante del dispositivo. CollabRater nunca te graba. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido.
 ## Escuchar las respuestas
 Toca Escuchar debajo de una respuesta, o Escuchar todo el chat. Cada IA tiene su propia voz si tu dispositivo tiene suficientes voces. Puedes elegir las voces y la velocidad de lectura en Ajustes. Toca Detener las voces para parar.
 ## Buscar en la web
@@ -326,10 +326,10 @@ Para unirte a la llamada de otra persona, copia el enlace de la invitación. Con
 Para unirte a la llamada de otra persona, copia el enlace de la invitación. Contiene zoom.us. Pégalo en CollabRater y toca Unirse a la llamada.
 ## Hablar con tus IA
 Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
-1. Toca el micrófono y elige Hablar.
+1. Toca Hablar, debajo del cuadro de mensaje.
 2. Di lo que quieras. Cuando dejas de hablar, se envía.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.
-Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. Quien escucha tus palabras es el servicio de voz de tu propio teléfono.
+Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. Quien escucha tus palabras es el servicio de voz de tu propio teléfono. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido.
 ## Conectar Google Drive, Google Docs, Google Calendar, OneDrive y GitHub
 Toca el más junto al cuadro de mensaje y luego Conexiones. También están en el menú, en Herramientas. Toca una y luego Abrir. Se abre en tu propia cuenta. CollabRater nunca inicia sesión en ella.
 Para que tus IA lean un documento de Google Docs, una hoja de Google o un archivo de GitHub:

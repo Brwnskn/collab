@@ -47,7 +47,7 @@ Kullandığın her yapay zekâ şirketi, yapay zekâsına gönderdiklerini alır
 ## Güvenlik
 Mesajlar; tehditler, çocuklara zarar, hayati tehlike ve kullanıcının 18 yaşından küçük olduğuna dair işaretler için kontrol edilir. Ciddi bir tehlike olduğunda tehlikenin türüne ilişkin bir kayıt tutulabilir, bir insan bunu inceleyebilir ve yasanın gerektirdiği veya izin verdiği yerlerde yetkililere bilgi verilebilir.
 ## Ses
-Yazmak yerine konuşursan cihazın sesini metne çevirir. Bunun için Google’ı, Microsoft’u veya cihazın üreticisini kullanabilir. Biz sesini asla kaydetmeyiz.
+Yazmak yerine konuşursan cihazın sesini metne çevirir. Bunun için Google’ı, Microsoft’u veya cihazın üreticisini kullanabilir. Biz sesini asla kaydetmeyiz. Android’de GPT-OSS, Mistral veya ChatGPT anahtarın varsa CollabRater kendisi dinler ve o şirket sesi metne çevirir. Sesi asla saklamayız. Mistral, senin anahtarınla yanıtları da sese çevirir.
 ## Görüntülü aramalar
 Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez.
 ## Bulut depolama

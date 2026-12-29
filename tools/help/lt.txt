@@ -160,7 +160,7 @@ Paliesk pliuso mygtuką šalia žinutės lauko. Pasirink Kamera, Nuotraukos, Vai
 3. Parašyk, ką nori apie jį sužinoti, ir paliesk Siųsti.
 Vaizdo įrašą gali žiūrėti tik „Gemini“ su tavo paties raktu. Bet kuris kitas DI pasako, kad negali perskaityti failo. Vaizdo įrašas keliauja tiesiai iš tavo įrenginio DI įmonei, niekada ne per mus.
 ## Kalbėk vietoj rašymo
-Paliesk mikrofoną. Jei klausia, pasirink Užrašyti, ką sakau. Tada kalbėk. Tavo žodžiai atsiranda žinutės lauke ir niekas nesiunčiama, kol nepalieti Siųsti. Tavo įrenginys paverčia balsą tekstu ir tam gali naudoti „Microsoft“, „Google“ arba įrenginio gamintoją. CollabRater niekada tavęs neįrašinėja.
+Paliesk mikrofoną. Jei klausia, pasirink Užrašyti, ką sakau. Tada kalbėk. Tavo žodžiai atsiranda žinutės lauke ir niekas nesiunčiama, kol nepalieti Siųsti. Tavo įrenginys paverčia balsą tekstu ir tam gali naudoti „Microsoft“, „Google“ arba įrenginio gamintoją. CollabRater niekada tavęs neįrašinėja. „Android“ įrenginyje, jei turi GPT-OSS, Mistral arba ChatGPT raktą, CollabRater klausosi pats, o ta įmonė paverčia garsą tekstu. Garso niekada nesaugome.
 ## Klausykis atsakymų
 Po atsakymu paliesk Klausyti arba Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
 ## Ieškok internete
@@ -326,10 +326,10 @@ Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo
 Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Joje yra zoom.us. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
 ## Kalbėkis su savo DI balsu
 Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. „Linux“ neveikia.
-1. Paliesk mikrofoną ir pasirink Kalbėtis.
+1. Paliesk Kalbėtis po žinutės lauku.
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
-Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. Tavo žodžių klausosi tavo telefono kalbos paslauga.
+Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. Tavo žodžių klausosi tavo telefono kalbos paslauga. „Android“ įrenginyje, jei turi GPT-OSS, Mistral arba ChatGPT raktą, CollabRater klausosi pats, o ta įmonė paverčia garsą tekstu. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
 Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:

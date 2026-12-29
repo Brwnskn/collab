@@ -597,6 +597,31 @@
 616|Dette køb hører til en anden CollabRater-konto. Log ind med den konto.
 617|Der blev ikke fundet noget køb på enhedens butikskonto.
 618|Enheden kan ikke lytte lige nu. Giv CollabRater adgang til mikrofonen og talegenkendelse i enhedens indstillinger, og tjek, at dit sprog er installeret.
+619|Jeg lytter. Tal nu.
+620|CollabRater lytter selv. Den sender lyden til {company} med din egen nøgle, kun for at lave den om til tekst. CollabRater gemmer den aldrig.
+621|{all} AI’er at vælge imellem. {free} har en gratis nøgle.
+622|Tryk på en AI, hent dens nøgle, og så kommer den til dit bord. CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udgifter er mellem dig og det firma.
+623|Kun med en gratis nøgle
+624|Nordamerika
+625|Europa
+626|Kina
+627|Japan og Korea
+628|Indien og Sydøstasien
+629|Tilføjet af dig
+630|Tilføj en hvilken som helst AI
+631|Mangler der en AI? Hvis firmaet har en adresse til apps, der virker som OpenAI’s, kan du tilføje den her. Firmaets hjemmeside viser adressen og giver dig nøglen.
+632|AI’ens navn
+633|Adresse, begynder med https://
+634|Du har allerede en nøgle til {company}. Den åbner også denne AI.
+635|Brug min nøgle
+636|{ai} er klar, men bordet er fuldt. Tag en AI af, og tilføj så {ai}.
+637|{ai} sidder ved dit bord.
+638|{company} giver en gratis nøgle med en grænse pr. dag.
+639|Én gratis nøgle fra OpenRouter åbner mange AI’er. Tilsammen svarer de gratis omkring 50 gange om dagen.
+640|Kan søge på nettet
+641|Vejr, nyheder og priser kræver en AI, der kan søge: GPT-OSS og Compound (begge gratis), ChatGPT, Claude, Perplexity eller Gemini med en betalt nøgle. Med en betalt nøgle kan en søgning koste ekstra.
+642|1. Vælg dine AI’er.\n2. Skriv dit spørgsmål, eller tryk på Tal sammen, og sig det.\n3. AI’erne svarer her. Færdigt arbejde står til højre, eller bag knappen med kassen på en telefon.
+643|Mistral laver også svarene om til tale med din nøgle.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

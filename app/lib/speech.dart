@@ -3,7 +3,7 @@ import 'dart:io';
 import 'dart:math' show max;
 import 'dart:ui';
 
-import 'package:flutter/foundation.dart' show ValueNotifier;
+import 'package:flutter/foundation.dart' show Uint8List, ValueNotifier;
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'linux.dart';
@@ -99,9 +99,12 @@ class Speech {
   bool _stopped = false;
   int _reading = 0;
 
+  /// CollabRater's own voice, where there is one: it makes the sound for some words and for the AI at that place, and plays it.
+  ({Future<Uint8List?> Function(String text, int who) make, Future<bool> Function(Uint8List sound, double speed) play, Future<void> Function() stop})? own;
+
   /// Who is speaking right now: an AI's id, 'user' while the microphone listens, or null.
   final speaking = ValueNotifier<String?>(null);
-  bool get works => _tts != null;
+  bool get works => _tts != null || own != null;
 
   /// These four can say when the user has finished. Linux has no speech recognition of its own.
   bool get canTalk => talkForTests || (!Platform.isLinux && works);
@@ -148,7 +151,7 @@ class Speech {
   /// Gives each AI its own voice. With too few voices, pitch keeps them apart.
   Future<void> read(List<({String ai, String text})> lines, {required List<String> team, required Map<String, String> chosen, required double speed}) async {
     final tts = _tts;
-    if (tts == null) return;
+    if (tts == null && own == null) return;
     await stop();
     _stopped = false;
     final mine = ++_reading;
@@ -157,6 +160,9 @@ class Speech {
       if (_stopped || mine != _reading) return;
       // Every AI at the table gets the next voice, as far as the device has them.
       final at = max(0, team.indexOf(line.ai));
+      // A voice the user picked in Settings is one of the device's, so that one is used.
+      final from = chosen[line.ai] == null ? await _readOwn(line.ai, line.text, at, speed, mine) : 0;
+      if (from < 0 || tts == null) continue;
       final name = chosen[line.ai];
       final voice = _voices.where((v) => v['name'] == name).firstOrNull ?? (_voices.isEmpty ? null : _voices[at % _voices.length]);
       if (voice != null) {
@@ -168,7 +174,7 @@ class Speech {
       final shared = _voices.length < team.length && name == null;
       await tts.setPitch(shared ? const [1.0, 1.35, 0.7, 1.2, 0.85][at % 5] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
-      for (final part in spokenParts(line.text)) {
+      for (final part in from == 0 ? spokenParts(line.text) : spokenParts(line.text, most: _short).skip(from)) {
         if (_stopped || mine != _reading) return;
         speaking.value = line.ai;
         // A voice that never says it is done must not hold up the rest, or a talk. Slow voices say about 5 letters a second.
@@ -182,8 +188,32 @@ class Speech {
     }
   }
 
+  /// Short pieces, so the first words come soon.
+  static const _short = 220;
+
+  /// Reads with CollabRater's own voice. The next piece is made while this one plays.
+  /// Returns -1 when all of it was read, or how many pieces were, so the device's voice can read the rest.
+  Future<int> _readOwn(String ai, String text, int at, double speed, int mine) async {
+    final voice = own;
+    if (voice == null) return 0;
+    final parts = spokenParts(text, most: _short);
+    Future<Uint8List?>? next;
+    for (var i = 0; i < parts.length; i++) {
+      final sound = await (next ?? voice.make(parts[i], at));
+      if (_stopped || mine != _reading) return -1;
+      if (sound == null) return i;
+      next = i + 1 < parts.length ? voice.make(parts[i + 1], at) : null;
+      speaking.value = ai;
+      if (!await voice.play(sound, speed)) return _stopped || mine != _reading ? -1 : i;
+    }
+    return -1;
+  }
+
   Future<void> stop() async {
     _stopped = true;
+    try {
+      await own?.stop();
+    } catch (_) {}
     if (speaking.value != 'user') speaking.value = null;
     try {
       await _tts?.stop();

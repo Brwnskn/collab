@@ -597,6 +597,31 @@
 616|Šis pirkimas priklauso kitai „CollabRater“ paskyrai. Prisijunk ta paskyra.
 617|Šio įrenginio parduotuvės paskyroje pirkimų nerasta.
 618|Šis įrenginys dabar negali klausytis. Jo nustatymuose leisk „CollabRater“ naudoti mikrofoną ir kalbos atpažinimą ir patikrink, ar įdiegta tavo kalba.
+619|Klausausi. Dabar kalbėk.
+620|CollabRater klausosi pats. Garsą su tavo raktu jis siunčia įmonei {company} tik tam, kad paverstų jį tekstu. CollabRater jo niekada nesaugo.
+621|DI pasirinkimui: {all}. Su nemokamu raktu: {free}.
+622|Paliesk DI, gauk jo raktą, ir jis prisijungs prie tavo stalo. CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra tarp tavęs ir tos įmonės.
+623|Tik su nemokamu raktu
+624|Šiaurės Amerika
+625|Europa
+626|Kinija
+627|Japonija ir Korėja
+628|Indija ir Pietryčių Azija
+629|Tavo pridėti
+630|Pridėti bet kurį DI
+631|Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
+632|DI pavadinimas
+633|Adresas, prasideda https://
+634|Jau turi {company} raktą. Jis atidaro ir šį DI.
+635|Naudoti mano raktą
+636|{ai} paruoštas, bet stalas pilnas. Pašalink vieną DI, tada pridėk {ai}.
+637|{ai} sėdi prie tavo stalo.
+638|{company} duoda nemokamą raktą su dienos riba.
+639|Vienas nemokamas „OpenRouter“ raktas atidaro daug DI. Nemokami kartu atsako apie 50 kartų per dieną.
+640|Gali ieškoti internete
+641|Orams, naujienoms ir kainoms reikia DI, kuris moka ieškoti: GPT-OSS ir Compound (abu nemokami), ChatGPT, Claude, Perplexity arba Gemini su mokamu raktu. Su mokamu raktu paieška gali kainuoti papildomai.
+642|1. Pasirink savo DI.\n2. Parašyk klausimą arba paliesk Kalbėtis ir jį pasakyk.\n3. DI atsako čia. Baigtas darbas matomas dešinėje, o telefone – už mygtuko su dėže.
+643|„Mistral“ su tavo raktu ir atsakymus paverčia kalba.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

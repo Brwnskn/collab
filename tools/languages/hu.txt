@@ -597,6 +597,31 @@
 616|Ez a vásárlás egy másik CollabRater-fiókhoz tartozik. Jelentkezz be azzal a fiókkal.
 617|Az eszköz áruházi fiókjában nem található vásárlás.
 618|Ez az eszköz most nem tud figyelni. A beállításaiban engedélyezd a CollabRaternek a mikrofont és a beszédfelismerést, és ellenőrizd, hogy a nyelved telepítve van-e.
+619|Figyelek. Most beszélj.
+620|A CollabRater maga hallgat. A hangot a saját kulcsoddal küldi a(z) {company} céghez, csak azért, hogy szöveg legyen belőle. A CollabRater soha nem őrzi meg.
+621|{all} MI közül választhatsz. Ebből {free} ingyenes kulccsal működik.
+622|Koppints egy MI-re, szerezd meg a kulcsát, és az asztalodhoz ül. A CollabRater nem MI-cég, és nem fizet az MI-szolgáltatásokért. Az esetleges díjak rád és arra a cégre tartoznak.
+623|Csak ingyenes kulccsal
+624|Észak-Amerika
+625|Európa
+626|Kína
+627|Japán és Korea
+628|India és Délkelet-Ázsia
+629|Általad hozzáadva
+630|Bármilyen MI hozzáadása
+631|Hiányzik egy MI? Ha a cégének van olyan címe alkalmazásokhoz, amely úgy működik, mint az OpenAI-é, itt hozzáadhatod. A címet és a kulcsot a cég webhelyén találod.
+632|Az MI neve
+633|Cím, így kezdődik: https://
+634|Már van kulcsod ehhez: {company}. Ezt az MI-t is megnyitja.
+635|A kulcsom használata
+636|{ai} készen áll, de az asztal tele van. Vegyél le egy MI-t, majd add hozzá: {ai}.
+637|{ai} az asztalodnál ül.
+638|{company} ingyenes kulcsot ad, napi korláttal.
+639|Az OpenRouter egyetlen ingyenes kulcsa sok MI-t nyit meg. Az ingyenesek együtt naponta körülbelül 50-szer válaszolnak.
+640|Tud keresni a weben
+641|Az időjáráshoz, a hírekhez és az árakhoz olyan MI kell, amely tud keresni: GPT-OSS és Compound (mindkettő ingyenes), ChatGPT, Claude, Perplexity vagy Gemini fizetős kulccsal. Fizetős kulccsal a keresés külön pénzbe kerülhet.
+642|1. Válaszd ki az MI-idet.\n2. Írd le a kérdésed, vagy koppints a Beszélgetés hangban gombra, és mondd ki.\n3. Az MI-k itt válaszolnak. A kész munka jobb oldalon látszik, telefonon a dobozos gomb mögött.
+643|A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

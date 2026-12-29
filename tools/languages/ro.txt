@@ -597,6 +597,31 @@
 616|Această achiziție aparține altui cont CollabRater. Conectează-te cu acel cont.
 617|Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv.
 618|Acest dispozitiv nu poate asculta acum. În setările lui, permite pentru CollabRater microfonul și recunoașterea vocală și verifică dacă limba ta este instalată.
+619|Te ascult. Vorbește acum.
+620|CollabRater ascultă singur. Trimite sunetul la {company} cu propria ta cheie, doar ca să îl transforme în text. CollabRater nu îl păstrează niciodată.
+621|{all} IA-uri din care poți alege. {free} au cheie gratuită.
+622|Apasă pe un IA, ia-i cheia și se alătură mesei tale. CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventualele costuri sunt între tine și acea companie.
+623|Doar cu cheie gratuită
+624|America de Nord
+625|Europa
+626|China
+627|Japonia și Coreea
+628|India și Asia de Sud-Est
+629|Adăugate de tine
+630|Adaugă orice IA
+631|Lipsește un IA? Dacă firma lui are o adresă pentru aplicații care funcționează ca aceea a OpenAI, îl poți adăuga aici. Site-ul firmei arată adresa și îți dă cheia.
+632|Numele IA-ului
+633|Adresa, începe cu https://
+634|Ai deja o cheie pentru {company}. Ea deschide și acest IA.
+635|Folosește cheia mea
+636|{ai} este gata, dar masa este plină. Scoate un IA, apoi adaugă {ai}.
+637|{ai} este la masa ta.
+638|{company} oferă o cheie gratuită cu o limită pe zi.
+639|O singură cheie gratuită de la OpenRouter deschide multe IA-uri. Împreună, cele gratuite răspund de circa 50 de ori pe zi.
+640|Poate căuta pe web
+641|Vremea, știrile și prețurile au nevoie de un IA care poate căuta: GPT-OSS și Compound (ambele gratuite), ChatGPT, Claude, Perplexity sau Gemini cu o cheie plătită. Cu o cheie plătită, o căutare poate costa în plus.
+642|1. Alege-ți IA-urile.\n2. Scrie întrebarea sau apasă pe Vorbește și spune-o.\n3. IA-urile răspund aici. Lucrările terminate apar în dreapta sau, pe telefon, în spatele butonului cu cutia.
+643|Mistral transformă și răspunsurile în vorbire, cu cheia ta.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

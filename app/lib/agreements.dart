@@ -6,7 +6,7 @@ import 'ui.dart';
 import 'workspace.dart';
 
 /// Changes whenever the words below change. Everyone is then asked once more.
-const agreementVersion = 'draft-2026-12-28-2';
+const agreementVersion = 'draft-2026-12-29';
 
 /// The terms and the privacy statement in the app's language, or in English.
 (List<(String, String)>, List<(String, String)>) _own(BuildContext context) =>

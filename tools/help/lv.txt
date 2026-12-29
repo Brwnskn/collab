@@ -160,7 +160,7 @@ Pieskaries pluszīmes pogai blakus ziņas laukam. Izvēlies Kamera, Fotoattēli,
 3. Ieraksti, ko vēlies par to uzzināt, un pieskaries Sūtīt.
 Video var skatīties tikai Gemini ar tavu paša atslēgu. Jebkurš cits MI tev pasaka, ka nevar nolasīt failu. Video iet tieši no tavas ierīces uz MI uzņēmumu, nekad caur mums.
 ## Runā, nevis raksti
-Pieskaries mikrofonam. Ja tas jautā, izvēlies Pierakstīt, ko saku. Tad runā. Tavi vārdi nonāk ziņas laukā, un nekas netiek nosūtīts, līdz pieskaries Sūtīt. Tava ierīce pārvērš balsi tekstā un tam var izmantot Microsoft, Google vai ierīces ražotāju. CollabRater tevi nekad neieraksta.
+Pieskaries mikrofonam. Ja tas jautā, izvēlies Pierakstīt, ko saku. Tad runā. Tavi vārdi nonāk ziņas laukā, un nekas netiek nosūtīts, līdz pieskaries Sūtīt. Tava ierīce pārvērš balsi tekstā un tam var izmantot Microsoft, Google vai ierīces ražotāju. CollabRater tevi nekad neieraksta. Android ierīcē, ja tev ir GPT-OSS, Mistral vai ChatGPT atslēga, CollabRater klausās pats, un tas uzņēmums pārvērš skaņu tekstā. Mēs skaņu nekad neglabājam.
 ## Klausies atbildes
 Zem atbildes pieskaries Klausīties vai arī Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
 ## Meklē tīmeklī
@@ -326,10 +326,10 @@ Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir teams
 Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir zoom.us. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
 ## Runā skaļi ar saviem MI
 Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarbojas.
-1. Pieskaries mikrofonam un izvēlies Runāt.
+1. Pieskaries Runāt zem ziņas lauka.
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
-Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Tavus vārdus klausās tava tālruņa runas pakalpojums.
+Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Tavus vārdus klausās tava tālruņa runas pakalpojums. Android ierīcē, ja tev ir GPT-OSS, Mistral vai ChatGPT atslēga, CollabRater klausās pats, un tas uzņēmums pārvērš skaņu tekstā. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
 Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:

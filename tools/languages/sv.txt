@@ -597,6 +597,31 @@
 616|Köpet hör till ett annat CollabRater-konto. Logga in med det kontot.
 617|Inget köp hittades i enhetens butikskonto.
 618|Enheten kan inte lyssna just nu. Tillåt mikrofonen och taligenkänning för CollabRater i enhetens inställningar, och kontrollera att ditt språk är installerat.
+619|Jag lyssnar. Prata nu.
+620|CollabRater lyssnar själv. Ljudet skickas till {company} med din egen nyckel, bara för att göras om till text. CollabRater sparar det aldrig.
+621|{all} AI:er att välja mellan. {free} har en gratisnyckel.
+622|Tryck på en AI, hämta dess nyckel, så kommer den till ditt bord. CollabRater är inget AI-företag och betalar inte för AI-tjänster. Eventuella kostnader är mellan dig och det företaget.
+623|Bara med gratisnyckel
+624|Nordamerika
+625|Europa
+626|Kina
+627|Japan och Korea
+628|Indien och Sydostasien
+629|Tillagda av dig
+630|Lägg till valfri AI
+631|Saknas en AI? Om företaget har en adress för appar som fungerar som OpenAI:s kan du lägga till den här. Företagets webbplats visar adressen och ger dig nyckeln.
+632|AI:ns namn
+633|Adress, börjar med https://
+634|Du har redan en nyckel till {company}. Den öppnar den här AI:n också.
+635|Använd min nyckel
+636|{ai} är klar, men bordet är fullt. Ta bort en AI och lägg sedan till {ai}.
+637|{ai} sitter vid ditt bord.
+638|{company} ger en gratisnyckel med en gräns per dag.
+639|En gratisnyckel från OpenRouter öppnar många AI:er. Tillsammans svarar de gratis AI:erna ungefär 50 gånger om dagen.
+640|Kan söka på webben
+641|Väder, nyheter och priser kräver en AI som kan söka: GPT-OSS och Compound (båda gratis), ChatGPT, Claude, Perplexity eller Gemini med en betald nyckel. Med en betald nyckel kan en sökning kosta extra.
+642|1. Välj dina AI:er.\n2. Skriv din fråga, eller tryck på Prata och säg den.\n3. AI:erna svarar här. Färdigt arbete visas till höger, eller bakom knappen med lådan på en telefon.
+643|Mistral gör också om svaren till tal med din nyckel.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

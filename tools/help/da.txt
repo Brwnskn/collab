@@ -160,7 +160,7 @@ Tryk på plusknappen ved siden af beskedfeltet. Vælg Kamera, Billeder, Video el
 3. Skriv, hvad du vil vide om den, og tryk på Send.
 Kun Gemini på din egen nøgle kan se en video. Alle andre AI’er siger, at de ikke kan læse filen. Videoen går direkte fra din enhed til AI-firmaet, aldrig gennem os.
 ## Tal i stedet for at skrive
-Tryk på mikrofonen. Hvis den spørger, så vælg Skriv, hvad jeg siger. Tal så. Dine ord kommer ind i beskedfeltet, og intet bliver sendt, før du trykker på Send. Din enhed laver din stemme om til tekst og kan bruge Microsoft, Google eller enhedens producent til det. CollabRater optager dig aldrig.
+Tryk på mikrofonen. Hvis den spørger, så vælg Skriv, hvad jeg siger. Tal så. Dine ord kommer ind i beskedfeltet, og intet bliver sendt, før du trykker på Send. Din enhed laver din stemme om til tekst og kan bruge Microsoft, Google eller enhedens producent til det. CollabRater optager dig aldrig. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden.
 ## Hør svarene
 Tryk på Lyt under et svar eller på Hør hele chatten. Hver AI har sin egen stemme, når din enhed har nok stemmer. Du kan vælge stemmerne og læsehastigheden i Indstillinger. Tryk på Stop stemmerne for at stoppe.
 ## Søg på nettet
@@ -326,10 +326,10 @@ Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeh
 Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeholder zoom.us. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
 ## Tal med dine AI’er
 Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
-1. Tryk på mikrofonen, og vælg Tal sammen.
+1. Tryk på Tal sammen under beskedfeltet.
 2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
-Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. Dine ord høres af din egen telefons stemmetjeneste.
+Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. Dine ord høres af din egen telefons stemmetjeneste. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden.
 ## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
 Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.
 Sådan lader du dine AI’er læse et Google-dokument, et Google-regneark eller en fil på GitHub:

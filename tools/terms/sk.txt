@@ -47,7 +47,7 @@ Každá firma, ktorej AI používaš, dostane to, čo jej AI pošleš, a riadi s
 ## Bezpečnosť
 V správach sa kontrolujú vyhrážky, ubližovanie deťom, ohrozenie života a známky, že používateľ má menej ako 18 rokov. Pri vážnom nebezpečenstve môže byť uchovaný záznam o druhu nebezpečenstva, môže ho posúdiť človek a môžu byť informované úrady, ak to zákon vyžaduje alebo dovoľuje.
 ## Hlas
-Ak hovoríš namiesto písania, tvoje zariadenie prevedie hlas na text. Môže na to využiť Google, Microsoft alebo výrobcu zariadenia. My tvoj hlas nikdy nenahrávame.
+Ak hovoríš namiesto písania, tvoje zariadenie prevedie hlas na text. Môže na to využiť Google, Microsoft alebo výrobcu zariadenia. My tvoj hlas nikdy nenahrávame. Na Androide, ak máš kľúč pre GPT-OSS, Mistral alebo ChatGPT, CollabRater počúva sám a tá firma mení zvuk na text. Zvuk nikdy neukladáme. Mistral s tvojím kľúčom mení na reč aj odpovede.
 ## Videohovory
 Videohovor prebieha v službe, ktorú si vyberieš, napríklad Google Meet, Microsoft Teams alebo Zoom. Hovor prijíma tá firma a riadi sa vlastnými zásadami ochrany súkromia. Hovor nikdy nejde cez B².
 ## Cloudové úložisko
