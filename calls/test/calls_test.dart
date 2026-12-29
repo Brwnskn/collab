@@ -156,6 +156,33 @@ void main() {
     expect(call.links.people, isEmpty);
   });
 
+  test('a new connection from someone I know replaces the old one, a mended one does not', () async {
+    await join();
+    await welcome([]);
+    Future<void> offer(String sdp) async {
+      desk.say({'kind': 'sdp', 'type': 'offer', 'sdp': sdp, 'from': 'd', 'to': 'me'});
+      await settle();
+    }
+
+    await offer('v=0\no=- 111 2 IN');
+    await offer('v=0\no=- 111 3 IN');
+    expect(pcs.length, 1);
+    await offer('v=0\no=- 222 2 IN');
+    expect(pcs.length, 2);
+    expect(pcs.first.log.last, 'closed');
+    expect(call.links.people, ['d']);
+  });
+
+  test('every address of the relay is used, one by one', () async {
+    await join();
+    await welcome(['b'], [
+      {'urls': ['stun:a', 'stun:b']},
+      {'urls': ['turn:c', 'turns:d'], 'username': 'u', 'credential': 'p'},
+    ]);
+    expect([for (final s in pcs.single.settings['iceServers'] as List) s['urls']], ['stun:a', 'stun:b', 'turn:c', 'turns:d']);
+    expect((pcs.single.settings['iceServers'] as List).last['credential'], 'p');
+  });
+
   test('two failures in a row go to the relay, but not when it worked in between', () async {
     await join();
     await welcome();
@@ -168,11 +195,17 @@ void main() {
     await settle();
     expect(call.handler.currentMode, TransportMode.p2pMesh);
     expect(pc.settings.containsKey('iceTransportPolicy'), isFalse);
+    expect(pc.log.where((l) => l == 'again').length, 2);
+    var left = 0;
+    call.links.left.listen((_) => left++);
     pc.onConnectionState!(failedState);
     await settle();
     expect(call.handler.currentMode, TransportMode.turnRelay);
-    expect(pc.settings['iceTransportPolicy'], 'relay');
-    expect(pc.log.where((l) => l == 'again').length, 3);
+    expect(pc.log.last, 'closed');
+    expect(pcs.length, 2);
+    expect(pcs.last.settings['iceTransportPolicy'], 'relay');
+    expect(desk.got.last['type'], 'offer');
+    expect(left, 0);
   });
 
   test('it stops trying in the end and says so', () async {
@@ -183,7 +216,7 @@ void main() {
       if (e is SignalingErrorEvent) errors.add(e.error);
     });
     for (var i = 0; i < 7; i++) {
-      pcs.single.onConnectionState!(failedState);
+      pcs.last.onConnectionState!(failedState);
       await settle();
     }
     expect(errors.single, isA<NoWayThrough>());
@@ -195,7 +228,7 @@ void main() {
       {'urls': ['stun:x']},
     ]);
     await call.handler.transitionMode(TransportMode.turnRelay, reason: 'test');
-    expect(pcs.single.settings.containsKey('iceTransportPolicy'), isFalse);
+    expect(pcs.last.settings.containsKey('iceTransportPolicy'), isFalse);
   });
 
   test('another person cannot change the path, and what is not built is refused', () async {

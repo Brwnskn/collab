@@ -14,6 +14,7 @@ class _Link {
   final RTCPeerConnection pc;
   final bool iCalled;
   bool described = false, failed = false, gone = false;
+  String? theirs;
   final early = <RTCIceCandidate>[];
 }
 
@@ -47,7 +48,7 @@ class Links implements SdpIceNegotiator {
   Stream<String> get left => _left.stream;
   Stream<(String, RTCPeerConnectionState)> get states => _states.stream;
   Iterable<String> get people => _links.keys;
-  bool get canRelay => _iceServers.any((s) => [s['urls'] ?? s['url']].expand((u) => u is List ? u : [u]).any((u) => '$u'.startsWith('turn')));
+  bool get canRelay => _iceServers.any((s) => '${s['urls']}'.startsWith('turn'));
 
   /// Which path the connection really takes: 'relay', or something else for straight.
   Future<String?> pathTo(String id) async {
@@ -107,14 +108,18 @@ class Links implements SdpIceNegotiator {
     return link;
   }
 
-  Future<void> _drop(String id) async {
+  /// With [comesBack] the person stays in the call and only the connection is made new.
+  Future<void> _drop(String id, {bool comesBack = false}) async {
     final link = _links.remove(id);
     if (link == null) return;
     link.gone = true;
     await link.pc.close();
     await link.pc.dispose();
-    if (!_left.isClosed) _left.add(id);
+    if (!comesBack && !_left.isClosed) _left.add(id);
   }
+
+  /// Every connection carries its own number in its description.
+  static String? _numberOf(String sdp) => RegExp(r'^o=\S+ (\S+)', multiLine: true).firstMatch(sdp)?[1];
 
   Future<void> _describe(_Link link, RTCSessionDescription d) async {
     // Sent first, because the finder starts sending addresses the moment it is set here.
@@ -125,6 +130,7 @@ class Links implements SdpIceNegotiator {
   Future<void> _heard(_Link link, SessionDescription d) async {
     await link.pc.setRemoteDescription(RTCSessionDescription(d.sdp, d.type.name));
     link.described = true;
+    link.theirs = _numberOf(d.sdp);
     for (final c in link.early) {
       await link.pc.addCandidate(c);
     }
@@ -134,7 +140,12 @@ class Links implements SdpIceNegotiator {
   @override
   Future<void> welcome(List<String> peerIds, List<Map<String, dynamic>> iceServers) => _inOrder(() async {
     if (_closed) return;
-    _iceServers = iceServers;
+    // One address each, because on Windows and Linux the engine keeps only the last of a list.
+    _iceServers = [
+      for (final s in iceServers)
+        for (final u in [s['urls'] ?? s['url']].expand((u) => u is List ? u : [u]))
+          {...s, 'urls': u}..remove('url'),
+    ];
     // After a broken line everyone has a new number, so the old connections end here.
     for (final id in _links.keys.toList()) {
       await _drop(id);
@@ -152,7 +163,10 @@ class Links implements SdpIceNegotiator {
     final known = _links[id];
     // I called this person, so an offer from them would be talking across each other.
     if (known != null && known.iCalled) return;
-    final link = known ?? await _link(id, iCalled: false);
+    // The caller made a new connection, for example over the relay, so the old one ends here.
+    final again = known != null && known.theirs != _numberOf(offer.sdp);
+    if (again) await _drop(id, comesBack: true);
+    final link = known != null && !again ? known : await _link(id, iCalled: false);
     await _heard(link, offer);
     await _describe(link, await link.pc.createAnswer());
   });
@@ -178,10 +192,16 @@ class Links implements SdpIceNegotiator {
     final change = forceRelay != _relayOnly;
     _relayOnly = forceRelay;
     for (final link in _links.values.toList()) {
-      if (change) await link.pc.setConfiguration(_settings);
-      if (!link.iCalled || !(link.failed || change)) continue;
-      await link.pc.restartIce();
-      await _describe(link, await link.pc.createOffer());
+      if (!link.iCalled) continue;
+      if (change) {
+        // A new connection, because on Windows and Linux the engine can't change the path of one that stands.
+        await _drop(link.id, comesBack: true);
+        final next = await _link(link.id, iCalled: true);
+        await _describe(next, await next.pc.createOffer());
+      } else if (link.failed) {
+        await link.pc.restartIce();
+        await _describe(link, await link.pc.createOffer());
+      }
     }
   });
 

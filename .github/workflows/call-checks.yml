@@ -36,7 +36,7 @@ jobs:
           # A relay, a tone to listen to in place of a microphone, and our own server.
           sudo systemctl stop coturn; sleep 1
           ME=$(hostname -I | cut -d' ' -f1)
-          turnserver -n -a -v -u test:test -r test -L $ME -E $ME --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
+          turnserver -n -a -u test:test -r test -L $ME -E $ME --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
           pulseaudio --start --exit-idle-time=-1
           pactl load-module module-null-sink sink_name=out
           pactl load-module module-null-sink sink_name=tone
