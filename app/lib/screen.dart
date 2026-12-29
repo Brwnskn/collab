@@ -343,16 +343,16 @@ class _MainScreenState extends State<MainScreen> {
   /// A very long chat stays fast, because only its newest messages are drawn. The older ones come as the user scrolls up.
   static const _step = 60;
   int _most = _step;
-  bool _more = false;
+  bool _hasOlder = false;
 
   List<Message> _recent(List<Message> all) {
-    _more = all.length > _most;
-    return _more ? all.sublist(all.length - _most) : all;
+    _hasOlder = all.length > _most;
+    return _hasOlder ? all.sublist(all.length - _most) : all;
   }
 
   void _showOlder(ScrollMetrics now) {
-    if (!_more) return;
-    _more = false;
+    if (!_hasOlder) return;
+    _hasOlder = false;
     final below = now.maxScrollExtent - now.pixels;
     setState(() => _most += _step);
     WidgetsBinding.instance.addPostFrameCallback((_) {

@@ -249,7 +249,7 @@ test('until Carl starts selling everything is free and nothing can be bought', a
   assert.equal((await later.call('GET', '/v1/me', null, (await later.join('a@example.com')).token)).selling, true);
 });
 
-test('someone who waits can delete the account, and a blocked one cannot (LIST-33 half)', async () => {
+test('someone who waits can delete the account, and a blocked one cannot', async () => {
   const w = setup({ NEW_ACCOUNTS_PER_DAY: '1' });
   await w.join('a@example.com', 'device-aaaaaaaaaaaa');
   const { ticket } = await w.join('b@example.com', 'device-bbbbbbbbbbbb');
