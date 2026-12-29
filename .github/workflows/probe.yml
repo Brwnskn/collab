@@ -1,4 +1,4 @@
-name: Addresses
+name: Probe
 on:
   push:
     branches: [probe]
@@ -7,65 +7,32 @@ permissions:
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
+      # Only reads public lists. No key, nothing is changed.
       - run: |
-          cat > p.py <<'P'
-          import json, urllib.request, urllib.error, concurrent.futures as f
-          B='''groq https://api.groq.com/openai/v1
-          xai https://api.x.ai/v1
-          cerebras https://api.cerebras.ai/v1
-          nvidia https://integrate.api.nvidia.com/v1
-          openrouter https://openrouter.ai/api/v1
-          cohere https://api.cohere.ai/compatibility/v1
-          deepseek https://api.deepseek.com/v1
-          qwen https://dashscope-intl.aliyuncs.com/compatible-mode/v1
-          moonshot https://api.moonshot.ai/v1
-          zai https://api.z.ai/api/paas/v4
-          minimax https://api.minimax.io/v1
-          upstage https://api.upstage.ai/v1
-          sarvam https://api.sarvam.ai/v1
-          reka https://api.reka.ai/v1
-          writer https://api.writer.com/v1
-          inflection https://api.inflection.ai/v1
-          plamo https://api.platform.preferredai.jp/v1
-          typhoon https://api.opentyphoon.ai/v1
-          sakana https://api.sakana.ai/v1
-          lumo https://lumo.proton.me/api/ai/v1
-          sambanova https://api.sambanova.ai/v1
-          hf https://router.huggingface.co/v1
-          stepfun https://api.stepfun.ai/v1
-          yandex https://ai.api.cloud.yandex.net/v1
-          hunyuan https://api.hunyuan.cloud.tencent.com/v1
-          tokenhub https://tokenhub-intl.tencentcloudmaas.com/v1
-          ernie https://qianfan.baidubce.com/v2
-          doubao https://ark.ap-southeast.bytepluses.com/api/v3
-          liquid https://api.liquid.ai/v1
-          tinker https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1
-          ai21 https://api.ai21.com/studio/v1
-          mimo https://api.xiaomimimo.com/v1
-          prime https://api.pinference.ai/api/v1
-          sealion https://api.sea-lion.ai/v1
-          kt https://api.friendli.ai/serverless/v1'''
-          def go(u,data=None):
-              q=urllib.request.Request(u,data=data and json.dumps(data).encode(),headers={'authorization':'Bearer not-a-real-key','content-type':'application/json','user-agent':'CollabRater address check'})
-              try:
-                  r=urllib.request.urlopen(q,timeout=20); return r.status,r.read(3000000).decode('utf8','replace')
-              except urllib.error.HTTPError as e: return e.code,e.read(400).decode('utf8','replace')
-              except Exception as e: return 'ERR',repr(e)[:120]
-          def one(l):
-              n,u=l.split(); a=go(u+'/models'); b=go(u+'/chat/completions',{'model':'x','messages':[{'role':'user','content':'hi'}],'max_tokens':1})
-              return n,u,a,b
-          keep={}
-          with f.ThreadPoolExecutor(12) as x:
-              for n,u,a,b in x.map(one,B.strip().splitlines()):
-                  keep[n]=a; print('ADDR',n,u,'| models',a[0],a[1][:110].replace('\n',' '),'| chat',b[0],b[1][:110].replace('\n',' '))
-          m=json.loads(keep['openrouter'][1])['data']; v={}
-          for x in m: v.setdefault(x['id'].split('/')[0],[]).append(x['id'].split('/')[1])
-          for k in sorted(v): print('OR',k,len(v[k]),' '.join(v[k][-6:]))
-          print('FREE',' '.join(x['id'] for x in m if x['id'].endswith(':free')))
-          try:
-              for x in sorted(json.loads(keep['nvidia'][1])['data'],key=lambda x:x['id']): print('NV',x['id'])
-          except Exception as e: print('NV',e)
+          curl -fsS https://openrouter.ai/api/v1/models > m.json
+          python3 - <<'P'
+          import json
+          for m in sorted(json.load(open('m.json'))['data'], key=lambda m: m['id']):
+              a = m.get('architecture') or {}
+              if 'text' not in (a.get('output_modalities') or ['text']): continue
+              p = m.get('pricing') or {}
+              print('MODEL', m['id'], '|', m['name'], '|', p.get('prompt'), p.get('completion'), '|', m.get('expiration_date'), '|', (m.get('description') or '').replace('\n', ' ')[:90])
           P
-          sed -i 's/^          //' p.py; python3 p.py
+          try() { echo "TRY $1 $(curl -s -o out.txt -w '%{http_code}' -m 20 -H 'authorization: Bearer made-up' -H 'content-type: application/json' ${2:+-d "$2"} "$1") $(head -c 160 out.txt | tr '\n' ' ')"; }
+          B='{"model":"x","messages":[{"role":"user","content":"hi"}]}'
+          try https://api.ai21.com/studio/v1/models
+          try https://api.ai21.com/studio/v1/chat/completions "$B"
+          try https://api.mistral.ai/v1/models
+          try https://api.z.ai/api/paas/v4/chat/completions "$B"
+          try https://api.z.ai/api/paas/v4/models
+          try https://api.inceptionlabs.ai/v1/models
+          try https://api.poolside.ai/v1/models
+          try https://inference.poolside.ai/v1/models
+          try https://integrate.api.nvidia.com/v1/models
+          try https://api.publicai.co/v1/models
+          try https://api.reka.ai/v1/models
+          try https://api.arcee.ai/api/v1/models
+          try https://api.writer.com/v1/models
+          try https://api.cloudflare.com/client/v4/accounts/0123456789abcdef0123456789abcdef/ai/v1/chat/completions "$B"
