@@ -1,6 +1,6 @@
 # CollabRater
 
-Private code for CollabRater, a B² product. The plan lives in the CollabRater staged build plan and developer specification.
+Code for CollabRater, a B² product. Read `records/HANDOVER.md` first: what is done, what is open, and which files are made by scripts. The plan lives in the CollabRater staged build plan and developer specification.
 
 ## What is built
 
@@ -12,7 +12,7 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 `app/lib/agreements.dart` holds the terms and the privacy statement. Change `agreementVersion` whenever the words change, and everyone is asked again.
 
-`tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 23 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged.
+`tools/words.txt` holds most of the app's words in English and German. `tools/languages/` holds the 31 other languages, one file each, and the server's emails. After a change, run `python3 tools/make_words.py`, then `python3 tools/make_languages.py`. It names every word that is missing or damaged. Then run `python3 tools/make_web.py`, which gives the website the same words.
 
 `app/lib/colors.dart` holds the 160 colors and the one each AI starts with. The user can change an AI's color by tapping the palette in its box under the Round Table. Every message keeps the color it was written in.
 
@@ -20,7 +20,7 @@ Private code for CollabRater, a B² product. The plan lives in the CollabRater s
 
 On a small screen, one screen shows at a time: the chat, the Round Table or one AI's conversation. On a big screen, the AI windows sit around the user like people at a table. `app/lib/windows.dart` holds both.
 
-The help menu, the questions and answers and the 100 loading tips are in `tools/help/`, in English for now. Lines starting with `! ` describe pictures still to be drawn. After a change, run `python3 tools/make_help.py`.
+The help menu, the questions and answers and the 100 loading tips are in `tools/help/`, in all 33 languages. Lines starting with `! ` describe pictures still to be drawn. After a change, run `python3 tools/make_help.py`.
 
 | Step | What it does |
 | --- | --- |
@@ -55,7 +55,8 @@ Open `/owner` on the website and sign in with an email listed in `OWNER_EMAILS`.
 | Where people pay | State |
 | --- | --- |
 | Website and Linux | Built for Stripe and tested with a pretend Stripe. **Switched off** until the owner's Stripe account is ready |
-| Google Play, Apple, Microsoft, Amazon, Samsung | The shared part is built: one purchase per account, no paying twice. Each store's own check is not built, because it needs that store's developer account and product |
+| Google Play, Apple, Microsoft | Written and tested with pretend stores: buying, restoring, renewal, cancelling, refunds. **Switched off** until each store's settings are in `server/wrangler.toml`. Never tried with a real purchase |
+| Amazon, Samsung | Not built |
 
 Stripe turns on only when `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_ID` and `SITE_URL` are all set. Use Stripe's test keys first. Until then, the website says payment isn't open yet.
 
@@ -104,7 +105,7 @@ GitHub builds these from "Apple test copy" under Actions. A Mac minute uses ten 
 - **Mac:** download `CollabRater-Mac-test-copy`, open the zip, and open CollabRater. It is not signed by a paid Apple account, so the Mac blocks it the first time. Go to System Settings, Privacy & Security, and choose Open Anyway. It has the same tester lock. Opening a newer test copy may bring up the Mac's own question about the keychain.
 - **iPhone and iPad:** the app builds and is tested on a pretend iPhone, but nobody can install it until there is a paid Apple Developer account to sign it. Deleting the app there gives the device a new tester number.
 
-`tools/make_apple.py` makes both projects fresh each time from `app/platform/apple/`. Voice typing uses the keyboard's own microphone. Apple's payment is not built.
+`tools/make_apple.py` makes both projects fresh each time from `app/platform/apple/`. Speaking to the AIs uses Apple's own speech recognition. Apple's payment is written and not yet tried with a real purchase.
 
 ## Try the Linux test copy
 
@@ -134,8 +135,8 @@ The free Cloudflare plan gives 10,000 "neurons" a day for all users together. By
 ## Not built yet
 
 - Taking the 50-cent unblock charge. The rest of unblocking is built and tested with a pretend card
-- Store purchase checks, which need each store's developer account
+- Real purchases in Google Play, Apple and Microsoft. The code is written, the developer accounts are missing
 - Stripe for the website and Linux: built, switched off, and left for last
 - A real ad service. The app shows a sample ad
 - EuroLLM and Apertus, which need a company that hosts them. They are only for Europe, which isn't open yet
-- The website and the private dashboard are in English only
+- The owner's private dashboard is in English only, on purpose. The website is in all 33 languages
