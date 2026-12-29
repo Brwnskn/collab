@@ -310,8 +310,15 @@ Na liście są edytor tekstu, mikser, edytor dźwięku, edytor wideo oraz przyci
 Mikser ma 3, 5, 7, 11, 17 lub 19 kanałów. Otwórz dźwięk w kanale, a potem ustaw głośność, położenie w lewo lub w prawo i moment rozpoczęcia. Dotknij Odtwórz, aby posłuchać, i Zapisz jako WAV, aby zachować. Działa na telefonach i tabletach z Androidem.
 ## Przycinanie dźwięku lub filmu
 W edytorze dźwięku możesz przyciąć oba końce dźwięku, zmienić głośność oraz dodać łagodne wejście i wyjście. W edytorze wideo możesz przyciąć oba końce filmu i usunąć dźwięk. Cięcie może zacząć się chwilę wcześniej, niż wybierzesz, bo film może się zaczynać tylko od pełnego obrazu. Twoje własne pliki nigdy się nie zmieniają. Oba działają na telefonach i tabletach z Androidem.
+## Wideorozmowa: CollabRater
+Do 4 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfrowane. CollabRater nie widzi ani nie słyszy rozmowy i niczego z niej nie zachowuje.
+1. Otwórz menu i dotknij Narzędzia.
+2. Dotknij Wideorozmowa, a potem Rozpocznij nową rozmowę wideo.
+3. Dotknij Kopiuj i wyślij zaproszenie pozostałym.
+4. Pozostali wklejają je w tym samym miejscu i dotykają Dołącz do rozmowy.
+5. Gdy zamkniesz okno, rozmowa się kończy.
 ## Rozmowy wideo: jak działają
-CollabRater nie ma własnych rozmów wideo. Jego przyciski otwierają Google Meet, Microsoft Teams lub Zoom. Używasz tam własnego konta, a rozmowę prowadzi ta firma, według własnych warunków i cen.
+Te przyciski otwierają Google Meet, Microsoft Teams lub Zoom. Używasz tam własnego konta, a rozmowę prowadzi ta firma, według własnych warunków i cen.
 1. Otwórz menu i dotknij Narzędzia.
 2. Dotknij Google Meet, Microsoft Teams lub Zoom. Otworzy się na tablicy.
 3. Dotknij Rozpocznij nową rozmowę wideo albo wklej link z zaproszenia i dotknij Dołącz do rozmowy.

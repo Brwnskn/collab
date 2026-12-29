@@ -628,5 +628,20 @@
   "voiceKey": "Biex jismagħek, CollabRater jeħtieġ ċavetta għal GPT-OSS. Hija b’xejn.",
   "hearInside": "CollabRater ibiddel leħnek fi kliem fuq dan l-apparat. Il-ħoss qatt ma joħroġ minnu.",
   "speakInside": "Ir-risposti jinqraw fuq dan l-apparat minn leħen magħmul minn kompjuter.",
-  "talkTimes": "L-aħħar taħdita, f’sekondi wara li waqaft titkellem. Kliemek: {words}. L-ewwel risposta: {answer}. L-ewwel ħoss: {sound}."
+  "talkTimes": "L-aħħar taħdita, f’sekondi wara li waqaft titkellem. Kliemek: {words}. L-ewwel risposta: {answer}. L-ewwel ħoss: {sound}.",
+  "ownCall": "Sejħa bil-vidjow",
+  "ownCallNote": "Sa 4 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha.",
+  "callInvite": "Ibgħat din l-istedina lill-oħrajn. Tiswa għal 12-il siegħa.",
+  "callPaste": "Waħħal l-istedina li rċevejt",
+  "callHangUp": "Aqta’ s-sejħa",
+  "callMic": "Mikrofonu",
+  "callFlip": "Kamera oħra",
+  "callWaiting": "Għad m’hemm ħadd ieħor hawn.",
+  "callConnecting": "Qed jaqbad…",
+  "callFull": "Din is-sejħa hija mimlija. Ma jistgħux jidħlu aktar minn 4 persuni.",
+  "callOver": "Din l-istedina m’għadhiex tiswa. Itlob waħda ġdida.",
+  "callNoWay": "L-apparati ma jistgħux jilħqu lil xulxin. Ipprova konnessjoni oħra tal-internet.",
+  "callNoDevice": "CollabRater ma jistax juża l-kamera jew il-mikrofonu. Ippermettihom fis-settings tal-apparat tiegħek. Xorta tista’ tara u tisma’ lill-oħrajn.",
+  "callNotYet": "Is-sejħiet bil-vidjow f’CollabRater jeħtieġu s-server tagħna, u dan għadu mhux jaħdem. Sa dak iż-żmien uża Google Meet, Microsoft Teams jew Zoom.",
+  "callAsk": "Biex l-oħrajn ikunu jistgħu jarawk f’sejħa bil-vidjow. CollabRater ma jżommx stampi minnha."
 }

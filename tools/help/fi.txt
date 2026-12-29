@@ -310,8 +310,15 @@ Luettelossa ovat tekstieditori, mikseri, äänieditori, videoeditori ja painikke
 Mikserissä on 3, 5, 7, 11, 17 tai 19 kanavaa. Avaa ääni kanavalle ja säädä sitten, kuinka kova se on, kuinka vasemmalla tai oikealla se on ja milloin se alkaa. Kuuntele napauttamalla Toista ja säilytä se napauttamalla Tallenna WAV-tiedostona. Se toimii Android-puhelimissa ja -tableteissa.
 ## Leikkaa ääntä tai videota
 Äänieditorissa voit leikata äänen molempia päitä, muuttaa sen voimakkuutta ja lisätä häivytyksen alkuun ja loppuun. Videoeditorissa voit leikata videon molempia päitä ja poistaa sen äänen. Leikkaus voi alkaa hetkeä valittua aikaisemmin, koska video voi alkaa vain kokonaisesta kuvasta. Omia tiedostojasi ei koskaan muuteta. Molemmat toimivat Android-puhelimissa ja -tableteissa.
+## Videopuhelu: CollabRater
+Enintään 4 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään.
+1. Avaa valikko ja napauta Työkalut.
+2. Napauta Videopuhelu ja sitten Aloita uusi puhelu.
+3. Napauta Kopioi ja lähetä kutsu muille.
+4. Muut liittävät sen samaan paikkaan ja napauttavat Liity puheluun.
+5. Jos suljet ikkunan, puhelu päättyy.
 ## Videopuhelut: näin ne toimivat
-CollabRaterilla ei ole omia videopuheluita. Sen painikkeet avaavat Google Meetin, Microsoft Teamsin tai Zoomin. Käytät siellä omaa tiliäsi, ja puhelun hoitaa kyseinen yritys omilla ehdoillaan ja hinnoillaan.
+Nämä painikkeet avaavat Google Meetin, Microsoft Teamsin tai Zoomin. Käytät siellä omaa tiliäsi, ja puhelun hoitaa kyseinen yritys omilla ehdoillaan ja hinnoillaan.
 1. Avaa valikko ja napauta Työkalut.
 2. Napauta Google Meet, Microsoft Teams tai Zoom. Se avautuu taululle.
 3. Napauta Aloita uusi puhelu tai liitä kutsussa oleva linkki ja napauta Liity puheluun.

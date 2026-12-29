@@ -628,5 +628,20 @@
   "voiceKey": "Om je te horen heeft CollabRater een sleutel voor GPT-OSS nodig. Die is gratis.",
   "hearInside": "CollabRater maakt op dit apparaat van je stem woorden. Het geluid gaat er nooit vanaf.",
   "speakInside": "De antwoorden worden op dit apparaat voorgelezen door een computerstem.",
-  "talkTimes": "Laatste gesprek, in seconden nadat je ophield met praten. Je woorden: {words}. Eerste antwoord: {answer}. Eerste geluid: {sound}."
+  "talkTimes": "Laatste gesprek, in seconden nadat je ophield met praten. Je woorden: {words}. Eerste antwoord: {answer}. Eerste geluid: {sound}.",
+  "ownCall": "Videogesprek",
+  "ownCallNote": "Tot 4 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van.",
+  "callInvite": "Stuur deze uitnodiging naar de anderen. Ze werkt 12 uur.",
+  "callPaste": "Plak de uitnodiging die je kreeg",
+  "callHangUp": "Ophangen",
+  "callMic": "Microfoon",
+  "callFlip": "Andere camera",
+  "callWaiting": "Er is nog niemand anders.",
+  "callConnecting": "Verbinden…",
+  "callFull": "Dit gesprek is vol. Er kunnen niet meer dan 4 mensen meedoen.",
+  "callOver": "Deze uitnodiging werkt niet meer. Vraag om een nieuwe.",
+  "callNoWay": "De apparaten kunnen elkaar niet bereiken. Probeer een andere internetverbinding.",
+  "callNoDevice": "CollabRater kan de camera of de microfoon niet gebruiken. Sta ze toe in de instellingen van je apparaat. Je kunt de anderen toch zien en horen.",
+  "callNotYet": "Videogesprekken in CollabRater hebben onze server nodig, en die draait nog niet. Gebruik tot die tijd Google Meet, Microsoft Teams of Zoom.",
+  "callAsk": "Zodat de anderen je in een videogesprek kunnen zien. CollabRater bewaart er geen beelden van."
 }

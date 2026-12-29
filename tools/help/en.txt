@@ -324,8 +324,15 @@ The mixer has 3, 5, 7, 11, 17 or 19 channels. Open a sound in a channel, then se
 ## Cut a sound or a video
 In the audio editor you can cut both ends of a sound, change how loud it is, and fade it in and out. In the video editor you can cut both ends of a video and drop its sound. A cut can begin a moment earlier than you chose, because a video can only start on a whole picture. Your own files are never changed. Both work on Android phones and tablets.
 
+## Video call: CollabRater
+Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.
+1. Open the menu and tap Attachments.
+2. Tap Video call, then Start a new call.
+3. Tap Copy and send the invitation to the others.
+4. The others paste it in the same place and tap Join the call.
+5. If you close the window, the call ends.
 ## Video calls: how they work
-CollabRater has no video calls of its own. Its buttons open Google Meet, Microsoft Teams or Zoom. You use your own account there, and that company runs the call under its own terms and prices.
+These buttons open Google Meet, Microsoft Teams or Zoom. You use your own account there, and that company runs the call under its own terms and prices.
 1. Open the menu and tap Attachments.
 2. Tap Google Meet, Microsoft Teams or Zoom. It opens on the board.
 3. Tap Start a new call, or paste an invitation link and tap Join the call.

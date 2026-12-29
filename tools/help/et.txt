@@ -310,8 +310,15 @@ Loendis on tekstiredaktor, mikser, heliredaktor, videoredaktor ning nupud Google
 Mikseril on 3, 5, 7, 11, 17 või 19 kanalit. Ava kanalil heli ja määra siis, kui vali see on, kui vasakul või paremal see on ja millal see algab. Kuulamiseks puuduta Esita ja alleshoidmiseks Salvesta WAV-failina. See töötab Androidi telefonides ja tahvelarvutites.
 ## Lõika heli või videot
 Heliredaktoris saad lõigata heli mõlemat otsa, muuta selle valjust ning lisada sujuva alguse ja lõpu. Videoredaktoris saad lõigata video mõlemat otsa ja eemaldada selle heli. Lõige võib alata hetk varem, kui valisid, sest video saab alata ainult täispildist. Sinu enda faile ei muudeta kunagi. Mõlemad töötavad Androidi telefonides ja tahvelarvutites.
+## Videokõne: CollabRater
+Kuni 4 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi.
+1. Ava menüü ja puuduta Tööriistad.
+2. Puuduta Videokõne ja siis Alusta uut kõnet.
+3. Puuduta Kopeeri ja saada kutse teistele.
+4. Teised kleebivad selle samasse kohta ja puudutavad Liitu kõnega.
+5. Kui sulged akna, siis kõne lõpeb.
 ## Videokõned: kuidas need toimivad
-CollabRateril ei ole oma videokõnesid. Selle nupud avavad Google Meeti, Microsoft Teamsi või Zoomi. Kasutad seal oma kontot ja kõnet korraldab see ettevõte oma tingimuste ja hindadega.
+Need nupud avavad Google Meeti, Microsoft Teamsi või Zoomi. Kasutad seal oma kontot ja kõnet korraldab see ettevõte oma tingimuste ja hindadega.
 1. Ava menüü ja puuduta Tööriistad.
 2. Puuduta Google Meet, Microsoft Teams või Zoom. See avaneb tahvlil.
 3. Puuduta Alusta uut kõnet või kleebi kutses olev link ja puuduta Liitu kõnega.

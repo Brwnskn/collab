@@ -573,3 +573,18 @@ voiceKey|To hear you, CollabRater needs a key for GPT-OSS. It is free.|Damit Col
 hearInside|CollabRater turns your voice into words on this device. The sound never leaves it.|CollabRater macht auf diesem Gerät aus deiner Stimme Worte. Der Ton verlässt es nie.
 speakInside|The answers are spoken on this device, by a voice made by a computer.|Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
 talkTimes|Last talk, in seconds after you stopped speaking. Your words: {words}. First answer: {answer}. First sound: {sound}.|Letztes Gespräch, in Sekunden nach deinem letzten Wort. Deine Worte: {words}. Erste Antwort: {answer}. Erster Ton: {sound}.
+ownCall|Video call|Videoanruf
+ownCallNote|Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.|Bis zu 4 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon.
+callInvite|Send this invitation to the others. It works for 12 hours.|Schick diese Einladung den anderen. Sie gilt 12 Stunden.
+callPaste|Paste the invitation you got|Erhaltene Einladung einfügen
+callHangUp|Hang up|Auflegen
+callMic|Microphone|Mikrofon
+callFlip|Other camera|Andere Kamera
+callWaiting|Nobody else is here yet.|Noch ist niemand sonst da.
+callConnecting|Connecting…|Verbindung wird aufgebaut …
+callFull|This call is full. No more than 4 people can join.|Dieser Anruf ist voll. Mehr als 4 Personen können nicht teilnehmen.
+callOver|This invitation doesn’t work any more. Ask for a new one.|Diese Einladung gilt nicht mehr. Bitte um eine neue.
+callNoWay|The devices can’t reach each other. Try another internet connection.|Die Geräte erreichen einander nicht. Versuch eine andere Internetverbindung.
+callNoDevice|CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.|CollabRater kann Kamera oder Mikrofon nicht benutzen. Erlaube sie in den Einstellungen deines Geräts. Die anderen kannst du trotzdem sehen und hören.
+callNotYet|Video calls in CollabRater need our server, and it isn’t running yet. Until then, use Google Meet, Microsoft Teams or Zoom.|Videoanrufe in CollabRater brauchen unseren Server, und der läuft noch nicht. Nutze bis dahin Google Meet, Microsoft Teams oder Zoom.
+callAsk|So the others in a video call can see you. CollabRater keeps no pictures of it.|Damit die anderen dich im Videoanruf sehen können. CollabRater behält keine Bilder davon.

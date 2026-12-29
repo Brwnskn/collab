@@ -310,8 +310,15 @@ Na seznamu so urejevalnik besedila, mešalna miza, urejevalnik zvoka, urejevalni
 Mešalna miza ima 3, 5, 7, 11, 17 ali 19 kanalov. Na kanalu odpri zvok, nato nastavi, kako glasen je, koliko levo ali desno je in kdaj se začne. Tapni Predvajaj, da ga slišiš, in Shrani kot WAV, da ga obdržiš. Deluje v telefonih in tablicah Android.
 ## Skrajšaj zvok ali videoposnetek
 V urejevalniku zvoka lahko odrežeš oba konca zvoka, spremeniš glasnost ter dodaš postopno naraščanje in pojemanje. V urejevalniku videa lahko odrežeš oba konca videoposnetka in odstraniš njegov zvok. Rez se lahko začne trenutek prej, kot je izbrano, ker se videoposnetek lahko začne samo pri celi sliki. Tvoje lastne datoteke se nikoli ne spremenijo. Oba delujeta v telefonih in tablicah Android.
+## Videoklic: CollabRater
+Do 4 osebe se vidijo in slišijo. Slika in zvok sta na poti šifrirana. CollabRater klica ne more videti ali slišati in od njega ničesar ne hrani.
+1. Odpri meni in tapni Orodja.
+2. Tapni Videoklic in nato Začni nov klic.
+3. Tapni Kopiraj in pošlji vabilo drugim.
+4. Drugi ga prilepijo na isto mesto in tapnejo Pridruži se klicu.
+5. Če zapreš okno, se klic konča.
 ## Videoklici: kako delujejo
-CollabRater nima lastnih videoklicev. Njegovi gumbi odprejo Google Meet, Microsoft Teams ali Zoom. Tam uporabljaš svoj račun, klic pa vodi tisto podjetje po svojih pogojih in cenah.
+Ti gumbi odprejo Google Meet, Microsoft Teams ali Zoom. Tam uporabljaš svoj račun, klic pa vodi tisto podjetje po svojih pogojih in cenah.
 1. Odpri meni in tapni Orodja.
 2. Tapni Google Meet, Microsoft Teams ali Zoom. Odpre se na plošči.
 3. Tapni Začni nov klic ali prilepi povezavo iz vabila in tapni Pridruži se klicu.

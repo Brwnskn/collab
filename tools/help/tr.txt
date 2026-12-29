@@ -310,8 +310,15 @@ Listede yazı düzenleyici, ses karıştırıcı, ses düzenleyici, video düzen
 Ses karıştırıcının 3, 5, 7, 11, 17 veya 19 kanalı vardır. Bir kanalda ses aç, sonra ne kadar yüksek olacağını, ne kadar solda veya sağda duracağını ve ne zaman başlayacağını ayarla. Duymak için Çal’a, saklamak için WAV olarak kaydet’e dokun. Android telefonlarda ve tabletlerde çalışır.
 ## Ses veya video kes
 Ses düzenleyicide bir sesin iki ucunu da kesebilir, yüksekliğini değiştirebilir, yavaşça açılıp kısılmasını sağlayabilirsin. Video düzenleyicide bir videonun iki ucunu da kesebilir ve sesini kaldırabilirsin. Video yalnızca tam bir karede başlayabildiği için kesim, seçtiğin yerden bir an önce başlayabilir. Kendi dosyaların asla değiştirilmez. İkisi de Android telefonlarda ve tabletlerde çalışır.
+## Görüntülü arama: CollabRater
+En fazla 4 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz.
+1. Menüyü aç ve Ek araçlar’a dokun.
+2. Görüntülü arama düğmesine, sonra Yeni arama başlat düğmesine dokun.
+3. Kopyala düğmesine dokun ve daveti diğerlerine gönder.
+4. Diğerleri onu aynı yere yapıştırıp Aramaya katıl düğmesine dokunur.
+5. Pencereyi kapatırsan arama biter.
 ## Görüntülü aramalar: nasıl çalışır
-CollabRater’ın kendi görüntülü araması yoktur. Düğmeleri Google Meet, Microsoft Teams veya Zoom’u açar. Orada kendi hesabını kullanırsın ve aramayı kendi koşulları ve fiyatlarıyla o şirket yürütür.
+Bu düğmeler Google Meet, Microsoft Teams veya Zoom’u açar. Orada kendi hesabını kullanırsın ve aramayı kendi koşulları ve fiyatlarıyla o şirket yürütür.
 1. Menüyü aç ve Ek araçlar’a dokun.
 2. Google Meet, Microsoft Teams veya Zoom’a dokun. Panoda açılır.
 3. Yeni arama başlat’a dokun veya davetteki bağlantıyı yapıştırıp Aramaya katıl’a dokun.

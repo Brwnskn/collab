@@ -628,5 +628,20 @@
   "voiceKey": "Damit CollabRater dich hören kann, braucht es einen Schlüssel für GPT-OSS. Er ist kostenlos.",
   "hearInside": "CollabRater macht auf diesem Gerät aus deiner Stimme Worte. Der Ton verlässt es nie.",
   "speakInside": "Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.",
-  "talkTimes": "Letztes Gespräch, in Sekunden nach deinem letzten Wort. Deine Worte: {words}. Erste Antwort: {answer}. Erster Ton: {sound}."
+  "talkTimes": "Letztes Gespräch, in Sekunden nach deinem letzten Wort. Deine Worte: {words}. Erste Antwort: {answer}. Erster Ton: {sound}.",
+  "ownCall": "Videoanruf",
+  "ownCallNote": "Bis zu 4 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon.",
+  "callInvite": "Schick diese Einladung den anderen. Sie gilt 12 Stunden.",
+  "callPaste": "Erhaltene Einladung einfügen",
+  "callHangUp": "Auflegen",
+  "callMic": "Mikrofon",
+  "callFlip": "Andere Kamera",
+  "callWaiting": "Noch ist niemand sonst da.",
+  "callConnecting": "Verbindung wird aufgebaut …",
+  "callFull": "Dieser Anruf ist voll. Mehr als 4 Personen können nicht teilnehmen.",
+  "callOver": "Diese Einladung gilt nicht mehr. Bitte um eine neue.",
+  "callNoWay": "Die Geräte erreichen einander nicht. Versuch eine andere Internetverbindung.",
+  "callNoDevice": "CollabRater kann Kamera oder Mikrofon nicht benutzen. Erlaube sie in den Einstellungen deines Geräts. Die anderen kannst du trotzdem sehen und hören.",
+  "callNotYet": "Videoanrufe in CollabRater brauchen unseren Server, und der läuft noch nicht. Nutze bis dahin Google Meet, Microsoft Teams oder Zoom.",
+  "callAsk": "Damit die anderen dich im Videoanruf sehen können. CollabRater behält keine Bilder davon."
 }

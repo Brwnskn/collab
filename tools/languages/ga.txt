@@ -626,6 +626,21 @@
 645|Déanann CollabRater focail de do ghuth ar an ngléas seo. Ní fhágann an fhuaim an gléas riamh.
 646|Léitear na freagraí os ard ar an ngléas seo le guth a rinne ríomhaire.
 647|An chaint dheireanach, i soicindí tar éis duit stopadh ag labhairt. Do chuid focal: {words}. An chéad fhreagra: {answer}. An chéad fhuaim: {sound}.
+648|Físghlao
+649|Feiceann agus cloiseann suas le 4 dhuine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de.
+650|Seol an cuireadh seo chuig na daoine eile. Oibríonn sé ar feadh 12 uair an chloig.
+651|Greamaigh an cuireadh a fuair tú
+652|Croch suas
+653|Micreafón
+654|Ceamara eile
+655|Níl aon duine eile anseo fós.
+656|Ag nascadh…
+657|Tá an glao seo lán. Ní féidir le níos mó ná 4 dhuine páirt a ghlacadh.
+658|Ní oibríonn an cuireadh seo a thuilleadh. Iarr ceann nua.
+659|Ní féidir leis na gléasanna teacht ar a chéile. Bain triail as nasc idirlín eile.
+660|Ní féidir le CollabRater an ceamara ná an micreafón a úsáid. Ceadaigh iad i socruithe do ghléis. Is féidir leat na daoine eile a fheiceáil agus a chloisteáil fós.
+661|Tá ár bhfreastalaí de dhíth ar fhísghlaonna in CollabRater, agus níl sé ar siúl fós. Go dtí sin, úsáid Google Meet, Microsoft Teams nó Zoom.
+662|Ionas gur féidir le daoine eile thú a fheiceáil i bhfísghlao. Ní choinníonn CollabRater aon phictiúr de.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

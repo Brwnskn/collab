@@ -310,8 +310,15 @@ V seznamu jsou textový editor, mixážní pult, editor zvuku, editor videa a tl
 Mixážní pult má 3, 5, 7, 11, 17 nebo 19 kanálů. Otevři v kanálu zvuk a nastav, jak je hlasitý, jak moc je vlevo nebo vpravo a kdy začíná. Klepnutím na Přehrát ho uslyšíš a klepnutím na Uložit jako WAV si ho necháš. Funguje na telefonech a tabletech s Androidem.
 ## Zkrácení zvuku nebo videa
 V editoru zvuku můžeš oříznout oba konce zvuku, změnit hlasitost a přidat postupný náběh a doznění. V editoru videa můžeš oříznout oba konce videa a odstranit zvuk. Střih může začínat o chvilku dřív, než sis zvolil(a), protože video může začít jen celým obrázkem. Tvoje vlastní soubory se nikdy nemění. Obojí funguje na telefonech a tabletech s Androidem.
+## Videohovor: CollabRater
+Až 4 lidé se navzájem vidí a slyší. Obraz a zvuk jsou cestou zašifrované. CollabRater hovor nevidí ani neslyší a nic z něj neuchovává.
+1. Otevři nabídku a klepni na Nástroje.
+2. Klepni na Videohovor a pak na Zahájit nový hovor.
+3. Klepni na Kopírovat a pošli pozvánku ostatním.
+4. Ostatní ji vloží na stejné místo a klepnou na Připojit se k hovoru.
+5. Když okno zavřeš, hovor skončí.
 ## Videohovory: jak fungují
-CollabRater nemá vlastní videohovory. Jeho tlačítka otevírají Google Meet, Microsoft Teams nebo Zoom. Používáš tam svůj vlastní účet a hovor zajišťuje daná firma podle svých podmínek a cen.
+Tato tlačítka otevírají Google Meet, Microsoft Teams nebo Zoom. Používáš tam svůj vlastní účet a hovor zajišťuje daná firma podle svých podmínek a cen.
 1. Otevři nabídku a klepni na Nástroje.
 2. Klepni na Google Meet, Microsoft Teams nebo Zoom. Otevře se na tabuli.
 3. Klepni na Zahájit nový hovor, nebo vlož odkaz z pozvánky a klepni na Připojit se k hovoru.

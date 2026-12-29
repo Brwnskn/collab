@@ -309,8 +309,15 @@ Ar an liosta tá an t-eagarthóir téacs, an meascthóir, an t-eagarthóir fuaim
 Tá 3, 5, 7, 11, 17 nó 19 gcainéal ag an meascthóir. Oscail fuaim ar chainéal, ansin socraigh cé chomh hard is atá sí, cé chomh fada ar chlé nó ar dheis is atá sí, agus cathain a thosaíonn sí. Tapáil Seinn chun í a chloisteáil, agus Sábháil mar WAV chun í a choinneáil. Oibríonn sé ar ghutháin agus ar tháibléid Android.
 ## Gearr fuaim nó físeán
 San eagarthóir fuaime is féidir leat dhá cheann fuaime a ghearradh, a hairde a athrú, agus í a ardú agus a ísliú de réir a chéile. San eagarthóir físe is féidir leat dhá cheann físeáin a ghearradh agus a fhuaim a bhaint. Is féidir le gearradh tosú nóiméidín níos luaithe ná mar a roghnaigh tú, mar ní féidir le físeán tosú ach ag pictiúr iomlán. Ní athraítear do chomhaid féin riamh. Oibríonn an dá cheann ar ghutháin agus ar tháibléid Android.
+## Físghlao: CollabRater
+Feiceann agus cloiseann suas le 4 dhuine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de.
+1. Oscail an roghchlár agus tapáil Uirlisí.
+2. Tapáil Físghlao, ansin Tosaigh glao nua.
+3. Tapáil Cóipeáil agus seol an cuireadh chuig na daoine eile.
+4. Greamaíonn na daoine eile é san áit chéanna agus tapálann siad Glac páirt sa ghlao.
+5. Má dhúnann tú an fhuinneog, críochnaíonn an glao.
 ## Físghlaonna: conas a oibríonn siad
-Níl a chuid físghlaonna féin ag CollabRater. Osclaíonn a chnaipí Google Meet, Microsoft Teams nó Zoom. Úsáideann tú do chuntas féin ansin, agus is é an comhlacht sin a ritheann an glao, faoina théarmaí agus a phraghsanna féin.
+Osclaíonn na cnaipí seo Google Meet, Microsoft Teams nó Zoom. Úsáideann tú do chuntas féin ansin, agus is é an comhlacht sin a ritheann an glao, faoina théarmaí agus a phraghsanna féin.
 1. Oscail an roghchlár agus tapáil Uirlisí.
 2. Tapáil Google Meet, Microsoft Teams nó Zoom. Osclaíonn sé ar an gclár.
 3. Tapáil Tosaigh glao nua, nó greamaigh an nasc ó chuireadh agus tapáil Glac páirt sa ghlao.

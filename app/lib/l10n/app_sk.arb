@@ -628,5 +628,20 @@
   "voiceKey": "Aby ťa CollabRater počul, potrebuje kľúč pre GPT-OSS. Je bezplatný.",
   "hearInside": "CollabRater premieňa tvoj hlas na slová v tomto zariadení. Zvuk ho nikdy neopustí.",
   "speakInside": "Odpovede číta v tomto zariadení hlas vytvorený počítačom.",
-  "talkTimes": "Posledný rozhovor, v sekundách po tvojom poslednom slove. Tvoje slová: {words}. Prvá odpoveď: {answer}. Prvý zvuk: {sound}."
+  "talkTimes": "Posledný rozhovor, v sekundách po tvojom poslednom slove. Tvoje slová: {words}. Prvá odpoveď: {answer}. Prvý zvuk: {sound}.",
+  "ownCall": "Videohovor",
+  "ownCallNote": "Až 4 ľudia sa navzájom vidia a počujú. Obraz a zvuk sú cestou zašifrované. CollabRater hovor nevidí ani nepočuje a nič z neho neuchováva.",
+  "callInvite": "Pošli túto pozvánku ostatným. Platí 12 hodín.",
+  "callPaste": "Vlož pozvánku, ktorú máš",
+  "callHangUp": "Zložiť",
+  "callMic": "Mikrofón",
+  "callFlip": "Druhá kamera",
+  "callWaiting": "Zatiaľ tu nikto ďalší nie je.",
+  "callConnecting": "Pripájanie…",
+  "callFull": "Tento hovor je plný. Pripojiť sa môžu najviac 4 ľudia.",
+  "callOver": "Táto pozvánka už neplatí. Požiadaj o novú.",
+  "callNoWay": "Zariadenia sa k sebe nevedia dostať. Skús iné pripojenie na internet.",
+  "callNoDevice": "CollabRater nemôže použiť kameru alebo mikrofón. Povoľ ich v nastaveniach svojho zariadenia. Ostatných aj tak uvidíš a budeš počuť.",
+  "callNotYet": "Videohovory v CollabRateri potrebujú náš server a ten ešte nebeží. Dovtedy použi Google Meet, Microsoft Teams alebo Zoom.",
+  "callAsk": "Aby ťa ostatní vo videohovore videli. CollabRater z neho neuchováva žiadny obraz."
 }

@@ -626,6 +626,21 @@
 645|A CollabRater ezen az eszközön alakítja szavakká a hangodat. A hang soha nem hagyja el.
 646|A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
 647|Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}.
+648|Videóhívás
+649|Legfeljebb 4 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle.
+650|Küldd el ezt a meghívót a többieknek. 12 óráig érvényes.
+651|Illeszd be a kapott meghívót
+652|Hívás befejezése
+653|Mikrofon
+654|Másik kamera
+655|Még nincs itt más.
+656|Kapcsolódás…
+657|Ez a hívás megtelt. Legfeljebb 4 ember vehet részt benne.
+658|Ez a meghívó már nem érvényes. Kérj egy újat.
+659|Az eszközök nem érik el egymást. Próbálj másik internetkapcsolatot.
+660|A CollabRater nem tudja használni a kamerát vagy a mikrofont. Engedélyezd őket az eszközöd beállításaiban. A többieket így is látod és hallod.
+661|A CollabRater videóhívásaihoz a mi szerverünk kell, és az még nem működik. Addig használd a Google Meetet, a Microsoft Teamst vagy a Zoomot.
+662|Hogy a többiek lássanak a videóhívásban. A CollabRater nem őriz meg róla képet.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

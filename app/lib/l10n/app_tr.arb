@@ -628,5 +628,20 @@
   "voiceKey": "CollabRater’ın seni duyması için bir GPT-OSS anahtarı gerekir. Ücretsizdir.",
   "hearInside": "CollabRater sesini bu cihazda yazıya çevirir. Ses cihazdan hiç çıkmaz.",
   "speakInside": "Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.",
-  "talkTimes": "Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}."
+  "talkTimes": "Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}.",
+  "ownCall": "Görüntülü arama",
+  "ownCallNote": "En fazla 4 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz.",
+  "callInvite": "Bu daveti diğerlerine gönder. 12 saat geçerlidir.",
+  "callPaste": "Aldığın daveti yapıştır",
+  "callHangUp": "Aramayı bitir",
+  "callMic": "Mikrofon",
+  "callFlip": "Diğer kamera",
+  "callWaiting": "Burada henüz başka kimse yok.",
+  "callConnecting": "Bağlanıyor…",
+  "callFull": "Bu arama dolu. En fazla 4 kişi katılabilir.",
+  "callOver": "Bu davet artık geçerli değil. Yenisini iste.",
+  "callNoWay": "Cihazlar birbirine ulaşamıyor. Başka bir internet bağlantısı dene.",
+  "callNoDevice": "CollabRater kamerayı veya mikrofonu kullanamıyor. Cihazının ayarlarından izin ver. Diğerlerini yine de görüp duyabilirsin.",
+  "callNotYet": "CollabRater’daki görüntülü aramalar için sunucumuz gerekir ve o henüz çalışmıyor. O zamana kadar Google Meet, Microsoft Teams veya Zoom kullan.",
+  "callAsk": "Görüntülü aramada diğerleri seni görebilsin diye. CollabRater bundan hiçbir görüntü saklamaz."
 }

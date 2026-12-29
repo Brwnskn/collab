@@ -622,6 +622,21 @@
 645|CollabRater sesini bu cihazda yazıya çevirir. Ses cihazdan hiç çıkmaz.
 646|Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
 647|Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}.
+648|Görüntülü arama
+649|En fazla 4 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz.
+650|Bu daveti diğerlerine gönder. 12 saat geçerlidir.
+651|Aldığın daveti yapıştır
+652|Aramayı bitir
+653|Mikrofon
+654|Diğer kamera
+655|Burada henüz başka kimse yok.
+656|Bağlanıyor…
+657|Bu arama dolu. En fazla 4 kişi katılabilir.
+658|Bu davet artık geçerli değil. Yenisini iste.
+659|Cihazlar birbirine ulaşamıyor. Başka bir internet bağlantısı dene.
+660|CollabRater kamerayı veya mikrofonu kullanamıyor. Cihazının ayarlarından izin ver. Diğerlerini yine de görüp duyabilirsin.
+661|CollabRater’daki görüntülü aramalar için sunucumuz gerekir ve o henüz çalışmıyor. O zamana kadar Google Meet, Microsoft Teams veya Zoom kullan.
+662|Görüntülü aramada diğerleri seni görebilsin diye. CollabRater bundan hiçbir görüntü saklamaz.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

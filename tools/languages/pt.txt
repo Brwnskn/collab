@@ -630,6 +630,21 @@
 645|O CollabRater transforma a tua voz em palavras neste dispositivo. O som nunca sai dele.
 646|As respostas são lidas neste dispositivo por uma voz criada por computador.
 647|Última conversa, em segundos depois de parares de falar. As tuas palavras: {words}. Primeira resposta: {answer}. Primeiro som: {sound}.
+648|Videochamada
+649|Até 4 pessoas veem-se e ouvem-se. A imagem e o som vão encriptados pelo caminho. O CollabRater não consegue ver nem ouvir a chamada e não guarda nada dela.
+650|Envia este convite aos outros. É válido durante 12 horas.
+651|Cola o convite que recebeste
+652|Desligar
+653|Microfone
+654|Outra câmara
+655|Ainda não está aqui mais ninguém.
+656|A ligar…
+657|Esta chamada está cheia. Não podem entrar mais de 4 pessoas.
+658|Este convite já não é válido. Pede um novo.
+659|Os dispositivos não conseguem ligar-se um ao outro. Experimenta outra ligação à Internet.
+660|O CollabRater não consegue usar a câmara ou o microfone. Permite-os nas definições do teu dispositivo. Mesmo assim, podes ver e ouvir os outros.
+661|As videochamadas no CollabRater precisam do nosso servidor, que ainda não está a funcionar. Até lá, usa o Google Meet, o Microsoft Teams ou o Zoom.
+662|Para que os outros te vejam numa videochamada. O CollabRater não guarda imagens dela.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

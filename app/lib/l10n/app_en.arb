@@ -1134,5 +1134,20 @@
         "type": "String"
       }
     }
-  }
+  },
+  "ownCall": "Video call",
+  "ownCallNote": "Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.",
+  "callInvite": "Send this invitation to the others. It works for 12 hours.",
+  "callPaste": "Paste the invitation you got",
+  "callHangUp": "Hang up",
+  "callMic": "Microphone",
+  "callFlip": "Other camera",
+  "callWaiting": "Nobody else is here yet.",
+  "callConnecting": "Connecting…",
+  "callFull": "This call is full. No more than 4 people can join.",
+  "callOver": "This invitation doesn’t work any more. Ask for a new one.",
+  "callNoWay": "The devices can’t reach each other. Try another internet connection.",
+  "callNoDevice": "CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.",
+  "callNotYet": "Video calls in CollabRater need our server, and it isn’t running yet. Until then, use Google Meet, Microsoft Teams or Zoom.",
+  "callAsk": "So the others in a video call can see you. CollabRater keeps no pictures of it."
 }

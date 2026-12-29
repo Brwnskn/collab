@@ -310,8 +310,15 @@ På listen er teksteditoren, mixerpulten, lydeditoren, videoeditoren og knappern
 Mixerpulten har 3, 5, 7, 11, 17 eller 19 kanaler. Åbn en lyd i en kanal, og indstil, hvor høj den er, hvor langt til venstre eller højre, og hvornår den starter. Tryk på Afspil for at høre den og på Gem som WAV for at beholde den. Den virker på Android-telefoner og Android-tablets.
 ## Klip en lyd eller en video
 I lydeditoren kan du klippe begge ender af en lyd, ændre lydstyrken og lade den tone ind og ud. I videoeditoren kan du klippe begge ender af en video og fjerne lyden. Et klip kan begynde et øjeblik tidligere, end du valgte, fordi en video kun kan starte på et helt billede. Dine egne filer bliver aldrig ændret. Begge virker på Android-telefoner og Android-tablets.
+## Videoopkald: CollabRater
+Op til 4 personer ser og hører hinanden. Billede og lyd er krypteret undervejs. CollabRater kan ikke se eller høre opkaldet og gemmer intet af det.
+1. Åbn menuen, og tryk på Værktøjer.
+2. Tryk på Videoopkald og så på Start et nyt opkald.
+3. Tryk på Kopiér, og send invitationen til de andre.
+4. De andre indsætter den samme sted og trykker på Deltag i opkaldet.
+5. Hvis du lukker vinduet, slutter opkaldet.
 ## Videoopkald: sådan virker de
-CollabRater har ikke sine egne videoopkald. Knapperne åbner Google Meet, Microsoft Teams eller Zoom. Du bruger din egen konto dér, og det firma står for opkaldet efter sine egne vilkår og priser.
+Disse knapper åbner Google Meet, Microsoft Teams eller Zoom. Du bruger din egen konto dér, og det firma står for opkaldet efter sine egne vilkår og priser.
 1. Åbn menuen, og tryk på Værktøjer.
 2. Tryk på Google Meet, Microsoft Teams eller Zoom. Det åbner på tavlen.
 3. Tryk på Start et nyt opkald, eller sæt et invitationslink ind, og tryk på Deltag i opkaldet.

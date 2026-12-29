@@ -626,6 +626,21 @@
 645|CollabRater premieňa tvoj hlas na slová v tomto zariadení. Zvuk ho nikdy neopustí.
 646|Odpovede číta v tomto zariadení hlas vytvorený počítačom.
 647|Posledný rozhovor, v sekundách po tvojom poslednom slove. Tvoje slová: {words}. Prvá odpoveď: {answer}. Prvý zvuk: {sound}.
+648|Videohovor
+649|Až 4 ľudia sa navzájom vidia a počujú. Obraz a zvuk sú cestou zašifrované. CollabRater hovor nevidí ani nepočuje a nič z neho neuchováva.
+650|Pošli túto pozvánku ostatným. Platí 12 hodín.
+651|Vlož pozvánku, ktorú máš
+652|Zložiť
+653|Mikrofón
+654|Druhá kamera
+655|Zatiaľ tu nikto ďalší nie je.
+656|Pripájanie…
+657|Tento hovor je plný. Pripojiť sa môžu najviac 4 ľudia.
+658|Táto pozvánka už neplatí. Požiadaj o novú.
+659|Zariadenia sa k sebe nevedia dostať. Skús iné pripojenie na internet.
+660|CollabRater nemôže použiť kameru alebo mikrofón. Povoľ ich v nastaveniach svojho zariadenia. Ostatných aj tak uvidíš a budeš počuť.
+661|Videohovory v CollabRateri potrebujú náš server a ten ešte nebeží. Dovtedy použi Google Meet, Microsoft Teams alebo Zoom.
+662|Aby ťa ostatní vo videohovore videli. CollabRater z neho neuchováva žiadny obraz.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

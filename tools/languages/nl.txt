@@ -630,6 +630,21 @@
 645|CollabRater maakt op dit apparaat van je stem woorden. Het geluid gaat er nooit vanaf.
 646|De antwoorden worden op dit apparaat voorgelezen door een computerstem.
 647|Laatste gesprek, in seconden nadat je ophield met praten. Je woorden: {words}. Eerste antwoord: {answer}. Eerste geluid: {sound}.
+648|Videogesprek
+649|Tot 4 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van.
+650|Stuur deze uitnodiging naar de anderen. Ze werkt 12 uur.
+651|Plak de uitnodiging die je kreeg
+652|Ophangen
+653|Microfoon
+654|Andere camera
+655|Er is nog niemand anders.
+656|Verbinden…
+657|Dit gesprek is vol. Er kunnen niet meer dan 4 mensen meedoen.
+658|Deze uitnodiging werkt niet meer. Vraag om een nieuwe.
+659|De apparaten kunnen elkaar niet bereiken. Probeer een andere internetverbinding.
+660|CollabRater kan de camera of de microfoon niet gebruiken. Sta ze toe in de instellingen van je apparaat. Je kunt de anderen toch zien en horen.
+661|Videogesprekken in CollabRater hebben onze server nodig, en die draait nog niet. Gebruik tot die tijd Google Meet, Microsoft Teams of Zoom.
+662|Zodat de anderen je in een videogesprek kunnen zien. CollabRater bewaart er geen beelden van.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

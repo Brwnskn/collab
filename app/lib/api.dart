@@ -84,6 +84,12 @@ abstract class Api {
   /// The payment page on the website, for Windows and Linux.
   Future<String> checkout(String token) async => throw ApiError('payment_not_connected');
 
+  /// Where video calls are introduced. Null as long as there is no server.
+  Uri? get callServer => null;
+
+  /// An invitation to a new video call.
+  Future<String> newCall(String token) async => throw ApiError('server_error');
+
   /// The code to show on screen. Always null outside the practice version.
   String? get practiceCode => null;
 }
@@ -116,6 +122,12 @@ class HttpApi extends Api {
     if (response.statusCode == 200) return data;
     throw ApiError(data['error'] as String? ?? 'server_error', retryAfter: (data['retryAfter'] as num?)?.toInt() ?? 60);
   }
+
+  @override
+  Uri? get callServer => server;
+
+  @override
+  Future<String> newCall(String token) async => (await _call('POST', '/v1/calls', body: {}, token: token))['call'] as String;
 
   @override
   Future<String> start() async => (await _call('GET', '/v1/start'))['noticeVersion'] as String;

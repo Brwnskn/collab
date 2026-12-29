@@ -628,5 +628,20 @@
   "voiceKey": "Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite.",
   "hearInside": "CollabRater transforme ta voix en mots sur cet appareil. Le son n’en sort jamais.",
   "speakInside": "Les réponses sont lues sur cet appareil par une voix créée par ordinateur.",
-  "talkTimes": "Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}."
+  "talkTimes": "Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}.",
+  "ownCall": "Appel vidéo",
+  "ownCallNote": "Jusqu’à 4 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien.",
+  "callInvite": "Envoie cette invitation aux autres. Elle est valable 12 heures.",
+  "callPaste": "Colle l’invitation reçue",
+  "callHangUp": "Raccrocher",
+  "callMic": "Micro",
+  "callFlip": "Autre caméra",
+  "callWaiting": "Il n’y a encore personne d’autre.",
+  "callConnecting": "Connexion…",
+  "callFull": "Cet appel est complet. Pas plus de 4 personnes peuvent participer.",
+  "callOver": "Cette invitation n’est plus valable. Demandes-en une nouvelle.",
+  "callNoWay": "Les appareils n’arrivent pas à se joindre. Essaie une autre connexion Internet.",
+  "callNoDevice": "CollabRater ne peut pas utiliser la caméra ou le micro. Autorise-les dans les réglages de ton appareil. Tu peux quand même voir et entendre les autres.",
+  "callNotYet": "Les appels vidéo dans CollabRater ont besoin de notre serveur, qui ne fonctionne pas encore. En attendant, utilise Google Meet, Microsoft Teams ou Zoom.",
+  "callAsk": "Pour que les autres te voient pendant un appel vidéo. CollabRater n’en garde aucune image."
 }

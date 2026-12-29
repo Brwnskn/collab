@@ -628,5 +628,20 @@
   "voiceKey": "Lai tevi dzirdētu, CollabRater vajag GPT-OSS atslēgu. Tā ir bez maksas.",
   "hearInside": "CollabRater pārvērš tavu balsi vārdos šajā ierīcē. Skaņa to nekad neatstāj.",
   "speakInside": "Atbildes šajā ierīcē nolasa datora radīta balss.",
-  "talkTimes": "Pēdējā saruna, sekundēs pēc tam, kad beidzi runāt. Tavi vārdi: {words}. Pirmā atbilde: {answer}. Pirmā skaņa: {sound}."
+  "talkTimes": "Pēdējā saruna, sekundēs pēc tam, kad beidzi runāt. Tavi vārdi: {words}. Pirmā atbilde: {answer}. Pirmā skaņa: {sound}.",
+  "ownCall": "Videozvans",
+  "ownCallNote": "Līdz 4 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā.",
+  "callInvite": "Nosūti šo ielūgumu pārējiem. Tas der 12 stundas.",
+  "callPaste": "Ielīmē saņemto ielūgumu",
+  "callHangUp": "Beigt zvanu",
+  "callMic": "Mikrofons",
+  "callFlip": "Otra kamera",
+  "callWaiting": "Šeit vēl neviena cita nav.",
+  "callConnecting": "Savienojas…",
+  "callFull": "Šis zvans ir pilns. Var pievienoties ne vairāk kā 4 cilvēki.",
+  "callOver": "Šis ielūgums vairs neder. Palūdz jaunu.",
+  "callNoWay": "Ierīces nevar sasniegt viena otru. Pamēģini citu interneta savienojumu.",
+  "callNoDevice": "CollabRater nevar izmantot kameru vai mikrofonu. Atļauj tos savas ierīces iestatījumos. Pārējos tu tāpat vari redzēt un dzirdēt.",
+  "callNotYet": "CollabRater videozvaniem vajag mūsu serveri, un tas vēl nedarbojas. Līdz tam izmanto Google Meet, Microsoft Teams vai Zoom.",
+  "callAsk": "Lai pārējie tevi redzētu videozvanā. CollabRater nesaglabā no tā attēlus."
 }

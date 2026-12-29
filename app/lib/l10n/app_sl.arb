@@ -628,5 +628,20 @@
   "voiceKey": "Da te CollabRater sliši, potrebuje ključ za GPT-OSS. Je brezplačen.",
   "hearInside": "CollabRater spremeni tvoj glas v besede v tej napravi. Zvok je nikoli ne zapusti.",
   "speakInside": "Odgovore v tej napravi bere glas, ki ga je ustvaril računalnik.",
-  "talkTimes": "Zadnji pogovor, v sekundah po tem, ko nehaš govoriti. Tvoje besede: {words}. Prvi odgovor: {answer}. Prvi zvok: {sound}."
+  "talkTimes": "Zadnji pogovor, v sekundah po tem, ko nehaš govoriti. Tvoje besede: {words}. Prvi odgovor: {answer}. Prvi zvok: {sound}.",
+  "ownCall": "Videoklic",
+  "ownCallNote": "Do 4 osebe se vidijo in slišijo. Slika in zvok sta na poti šifrirana. CollabRater klica ne more videti ali slišati in od njega ničesar ne hrani.",
+  "callInvite": "Pošlji to vabilo drugim. Velja 12 ur.",
+  "callPaste": "Prilepi prejeto vabilo",
+  "callHangUp": "Prekini klic",
+  "callMic": "Mikrofon",
+  "callFlip": "Druga kamera",
+  "callWaiting": "Nikogar drugega še ni.",
+  "callConnecting": "Povezovanje…",
+  "callFull": "Ta klic je poln. Pridružijo se lahko največ 4 osebe.",
+  "callOver": "To vabilo ne velja več. Prosi za novo.",
+  "callNoWay": "Napravi se ne moreta povezati. Poskusi z drugo internetno povezavo.",
+  "callNoDevice": "CollabRater ne more uporabljati kamere ali mikrofona. Dovoli ju v nastavitvah svoje naprave. Druge lahko vseeno vidiš in slišiš.",
+  "callNotYet": "Videoklici v CollabRaterju potrebujejo naš strežnik, ta pa še ne deluje. Do takrat uporabi Google Meet, Microsoft Teams ali Zoom.",
+  "callAsk": "Da te drugi vidijo v videoklicu. CollabRater ne hrani njegovih slik."
 }

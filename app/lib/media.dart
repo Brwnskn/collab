@@ -2,8 +2,10 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'package:calls/calls.dart';
 import 'package:flutter/foundation.dart' show compute;
 import 'package:flutter/material.dart';
+import 'package:flutter_webrtc/flutter_webrtc.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'device.dart';
@@ -320,7 +322,7 @@ class _VideoToolState extends State<VideoTool> with _Sounds {
   }
 }
 
-/// Video calls run in another company's service, never through B².
+/// Video calls in another company's service, which never go through B².
 typedef CallService = ({String id, String name, String start, List<String> hosts});
 const callServices = <CallService>[
   (id: 'meet', name: 'Google Meet', start: 'https://meet.google.com/new', hosts: ['meet.google.com']),
@@ -376,6 +378,190 @@ class _CallToolState extends State<CallTool> {
       OutlinedButton(key: const Key('joinCall'), onPressed: _join, child: Text(t.callJoin)),
     ]);
   }
+}
+
+/// Shows someone's picture. The tests put something else here, because they have no video engine.
+typedef ShowPicture = Widget Function(MediaStream stream, {required bool own});
+
+/// CollabRater's own video call: start or join, everyone's picture, and the buttons for microphone, camera and hanging up.
+class OwnCallTool extends StatefulWidget {
+  const OwnCallTool(this.call, {super.key, required this.onClose, this.show = _Picture.new});
+  final OwnCall call;
+  final VoidCallback onClose;
+  final ShowPicture show;
+  @override
+  State<OwnCallTool> createState() => _OwnCallToolState();
+}
+
+class _OwnCallToolState extends State<OwnCallTool> {
+  final _invitation = TextEditingController();
+  @override
+  void dispose() {
+    _invitation.dispose();
+    super.dispose();
+  }
+
+  String? _words(T t, CallTrouble? trouble) => switch (trouble) {
+        null => null,
+        CallTrouble.full => t.callFull,
+        CallTrouble.over => t.callOver,
+        CallTrouble.noWay => t.callNoWay,
+        CallTrouble.signedOut || CallTrouble.server => t.errOther,
+      };
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: widget.call,
+        builder: (context, _) {
+          final t = T.of(context), c = widget.call, trouble = _words(t, c.trouble);
+          return _Tool(title: t.ownCall, onClose: widget.onClose, everywhere: true, children: [
+            if (trouble != null) Note(trouble, icon: Icons.error_outline),
+            if (c.stage != CallStage.inside) ..._door(t, c) else ..._room(context, t, c),
+          ]);
+        },
+      );
+
+  List<Widget> _door(T t, OwnCall c) {
+    final ready = c.possible && c.stage == CallStage.out;
+    return [
+      Text(t.ownCallNote),
+      if (!c.possible) Note(t.callNotYet, icon: Icons.info_outline),
+      if (c.stage == CallStage.starting) ...[const LinearProgressIndicator(), Text(t.callConnecting)],
+      FilledButton.icon(key: const Key('ownStart'), onPressed: ready ? c.start : null, icon: const Icon(Icons.video_call), label: Text(t.callStart)),
+      TextField(
+        key: const Key('ownInvitation'),
+        controller: _invitation,
+        enabled: ready,
+        decoration: InputDecoration(labelText: t.callPaste),
+        textDirection: TextDirection.ltr,
+        autocorrect: false,
+      ),
+      OutlinedButton(key: const Key('ownJoin'), onPressed: ready ? () => c.join(_invitation.text) : null, child: Text(t.callJoin)),
+    ];
+  }
+
+  List<Widget> _room(BuildContext context, T t, OwnCall c) {
+    final colors = Theme.of(context).colorScheme;
+    final others = c.others;
+    Widget tile(MediaStream? stream, {bool own = false}) {
+      final seen = stream != null && stream.getVideoTracks().isNotEmpty && (!own || c.camera);
+      return AspectRatio(
+        aspectRatio: 4 / 3,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(16),
+          child: ColoredBox(
+            color: colors.surfaceContainerHighest,
+            child: Stack(fit: StackFit.expand, children: [
+              // Also without a picture, because the sound comes out of the same place.
+              if (stream != null && (seen || !own)) widget.show(stream, own: own),
+              if (!seen) Icon(Icons.person, size: 56, color: colors.onSurfaceVariant),
+              if (own)
+                Align(
+                  alignment: AlignmentDirectional.bottomStart,
+                  child: Container(
+                    margin: const EdgeInsets.all(8),
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                    decoration: BoxDecoration(color: Colors.black87, borderRadius: BorderRadius.circular(12)),
+                    child: Text(t.you, style: const TextStyle(color: Colors.white)),
+                  ),
+                ),
+            ]),
+          ),
+        ),
+      );
+    }
+
+    Widget button(String key, IconData icon, String words, bool on, VoidCallback? tap) => IconButton.filledTonal(
+          key: Key(key),
+          tooltip: words,
+          isSelected: on,
+          iconSize: 28,
+          onPressed: tap,
+          icon: Icon(icon),
+        );
+    return [
+      if (!c.connected) Text(t.callConnecting) else if (others.isEmpty) Text(t.callWaiting),
+      if (c.devicesRefused) Note(t.callNoDevice, icon: Icons.videocam_off_outlined),
+      LayoutBuilder(builder: (context, room) {
+        final all = [
+          for (final o in others.entries) KeyedSubtree(key: ValueKey(o.key), child: tile(o.value)),
+          KeyedSubtree(key: const ValueKey('own'), child: tile(c.mine, own: true)),
+        ];
+        final width = room.maxWidth >= 480 && all.length > 1 ? (room.maxWidth - 12) / 2 : room.maxWidth;
+        return Wrap(spacing: 12, runSpacing: 12, children: [for (final a in all) SizedBox(key: a.key, width: width, child: a)]);
+      }),
+      Wrap(spacing: 12, runSpacing: 12, alignment: WrapAlignment.center, children: [
+        button('callMic', c.microphone && c.hasMicrophone ? Icons.mic : Icons.mic_off, t.callMic, c.microphone && c.hasMicrophone, c.hasMicrophone ? () => c.setMicrophone(!c.microphone) : null),
+        button('callCamera', c.camera && c.hasCamera ? Icons.videocam : Icons.videocam_off, t.camera, c.camera && c.hasCamera, c.hasCamera ? () => c.setCamera(!c.camera) : null),
+        if (onPhone && c.hasCamera) button('callFlip', Icons.cameraswitch_outlined, t.callFlip, false, c.otherCamera),
+        FilledButton.icon(
+          key: const Key('callHangUp'),
+          style: FilledButton.styleFrom(backgroundColor: colors.error, foregroundColor: colors.onError),
+          onPressed: c.hangUp,
+          icon: const Icon(Icons.call_end),
+          label: Text(t.callHangUp),
+        ),
+      ]),
+      const Divider(),
+      Text(t.callInvite),
+      SelectableText(c.invitation, key: const Key('callInvitation'), textDirection: TextDirection.ltr, style: Theme.of(context).textTheme.bodySmall),
+      OutlinedButton.icon(
+        key: const Key('callCopy'),
+        onPressed: () async {
+          await copyText(c.invitation);
+          if (context.mounted) tell(context, t.copied);
+        },
+        icon: const Icon(Icons.copy),
+        label: Text(t.copy),
+      ),
+    ];
+  }
+}
+
+/// The real picture and sound of one person.
+class _Picture extends StatefulWidget {
+  const _Picture(this.stream, {required this.own});
+  final MediaStream stream;
+  final bool own;
+  @override
+  State<_Picture> createState() => _PictureState();
+}
+
+class _PictureState extends State<_Picture> {
+  final _screen = RTCVideoRenderer();
+  bool _ready = false, _gone = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _screen.initialize().then((_) {
+      if (_gone) return _screen.dispose();
+      _screen.srcObject = widget.stream;
+      setState(() => _ready = true);
+    });
+  }
+
+  @override
+  void didUpdateWidget(_Picture old) {
+    super.didUpdateWidget(old);
+    if (_ready) _screen.srcObject = widget.stream;
+  }
+
+  @override
+  void dispose() {
+    _gone = true;
+    if (_ready) {
+      _screen.srcObject = null;
+      _screen.dispose();
+    }
+    super.dispose();
+  }
+
+  // My own picture is turned like a mirror. The others see it the right way round.
+  @override
+  Widget build(BuildContext context) => _ready
+      ? RTCVideoView(_screen, mirror: widget.own, objectFit: RTCVideoViewObjectFit.RTCVideoViewObjectFitContain)
+      : const SizedBox.expand();
 }
 
 /// Where an email can be written: the device's own email app, or a website.

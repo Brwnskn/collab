@@ -310,8 +310,15 @@ Sarakstā ir teksta redaktors, mikseris, skaņas redaktors, video redaktors un p
 Mikserim ir 3, 5, 7, 11, 17 vai 19 kanāli. Kanālā atver skaņu un tad iestati, cik skaļa tā ir, cik tālu pa kreisi vai pa labi tā ir un kad tā sākas. Pieskaries Atskaņot, lai to dzirdētu, un Saglabāt kā WAV, lai to paturētu. Tas darbojas Android tālruņos un planšetēs.
 ## Apgriez skaņu vai video
 Skaņas redaktorā vari apgriezt abus skaņas galus, mainīt tās skaļumu un pievienot pakāpenisku sākumu un beigas. Video redaktorā vari apgriezt abus video galus un noņemt tā skaņu. Griezums var sākties mirkli agrāk nekā izvēlēts, jo video var sākties tikai ar pilnu kadru. Tavi paša faili nekad netiek mainīti. Abi darbojas Android tālruņos un planšetēs.
+## Videozvans: CollabRater
+Līdz 4 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā.
+1. Atver izvēlni un pieskaries Rīki.
+2. Pieskaries Videozvans, tad Sākt jaunu zvanu.
+3. Pieskaries Kopēt un nosūti ielūgumu pārējiem.
+4. Pārējie to ielīmē tajā pašā vietā un pieskaras Pievienoties zvanam.
+5. Ja aizver logu, zvans beidzas.
 ## Videozvani: kā tie darbojas
-CollabRater nav savu videozvanu. Tā pogas atver Google Meet, Microsoft Teams vai Zoom. Tur izmanto savu kontu, un zvanu nodrošina šis uzņēmums pēc saviem noteikumiem un cenām.
+Šīs pogas atver Google Meet, Microsoft Teams vai Zoom. Tur izmanto savu kontu, un zvanu nodrošina šis uzņēmums pēc saviem noteikumiem un cenām.
 1. Atver izvēlni un pieskaries Rīki.
 2. Pieskaries Google Meet, Microsoft Teams vai Zoom. Tas atveras uz tāfeles.
 3. Pieskaries Sākt jaunu zvanu vai ielīmē saiti no ielūguma un pieskaries Pievienoties zvanam.

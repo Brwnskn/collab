@@ -310,8 +310,15 @@ En la lista están el editor de textos, la mesa de mezclas, el editor de audio, 
 La mesa de mezclas tiene 3, 5, 7, 11, 17 o 19 canales. Abre un sonido en un canal y ajusta el volumen, cuánto va a la izquierda o a la derecha y cuándo empieza. Toca Reproducir para oírlo y Guardar como WAV para conservarlo. Funciona en teléfonos y tabletas Android.
 ## Recortar un sonido o un vídeo
 En el editor de audio puedes recortar los dos extremos de un sonido, cambiar su volumen y hacer que entre y salga poco a poco. En el editor de vídeo puedes recortar los dos extremos de un vídeo y quitarle el sonido. Un corte puede empezar un instante antes de lo que elegiste, porque un vídeo solo puede empezar en una imagen completa. Tus propios archivos nunca cambian. Los dos funcionan en teléfonos y tabletas Android.
+## Videollamada: CollabRater
+Hasta 4 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella.
+1. Abre el menú y toca Herramientas.
+2. Toca Videollamada y después Iniciar una llamada nueva.
+3. Toca Copiar y envía la invitación a los demás.
+4. Los demás la pegan en el mismo lugar y tocan Unirse a la llamada.
+5. Si cierras la ventana, la llamada termina.
 ## Videollamadas: cómo funcionan
-CollabRater no tiene videollamadas propias. Sus botones abren Google Meet, Microsoft Teams o Zoom. Allí usas tu propia cuenta, y esa empresa gestiona la llamada con sus propias condiciones y precios.
+Estos botones abren Google Meet, Microsoft Teams o Zoom. Allí usas tu propia cuenta, y esa empresa gestiona la llamada con sus propias condiciones y precios.
 1. Abre el menú y toca Herramientas.
 2. Toca Google Meet, Microsoft Teams o Zoom. Se abre en el tablero.
 3. Toca Iniciar una llamada nueva, o pega un enlace de invitación y toca Unirse a la llamada.

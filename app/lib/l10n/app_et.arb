@@ -628,5 +628,20 @@
   "voiceKey": "Et sind kuulda, vajab CollabRater GPT-OSS-i võtit. See on tasuta.",
   "hearInside": "CollabRater muudab sinu hääle sõnadeks selles seadmes. Heli ei lahku siit kunagi.",
   "speakInside": "Vastused loeb selles seadmes ette arvutihääl.",
-  "talkTimes": "Viimane jutuajamine, sekundites pärast seda, kui lõpetasid rääkimise. Sinu sõnad: {words}. Esimene vastus: {answer}. Esimene heli: {sound}."
+  "talkTimes": "Viimane jutuajamine, sekundites pärast seda, kui lõpetasid rääkimise. Sinu sõnad: {words}. Esimene vastus: {answer}. Esimene heli: {sound}.",
+  "ownCall": "Videokõne",
+  "ownCallNote": "Kuni 4 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi.",
+  "callInvite": "Saada see kutse teistele. See kehtib 12 tundi.",
+  "callPaste": "Kleebi saadud kutse",
+  "callHangUp": "Lõpeta kõne",
+  "callMic": "Mikrofon",
+  "callFlip": "Teine kaamera",
+  "callWaiting": "Kedagi teist siin veel ei ole.",
+  "callConnecting": "Ühendamine…",
+  "callFull": "See kõne on täis. Liituda saab kuni 4 inimest.",
+  "callOver": "See kutse enam ei kehti. Palu uus.",
+  "callNoWay": "Seadmed ei saa omavahel ühendust. Proovi teist internetiühendust.",
+  "callNoDevice": "CollabRater ei saa kaamerat või mikrofoni kasutada. Luba need oma seadme seadetes. Teisi näed ja kuuled ikkagi.",
+  "callNotYet": "CollabRateri videokõned vajavad meie serverit ja see veel ei tööta. Kasuta seni Google Meeti, Microsoft Teamsi või Zoomi.",
+  "callAsk": "Et teised sind videokõnes näeksid. CollabRater ei säilita sellest pilte."
 }

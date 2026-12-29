@@ -628,5 +628,20 @@
   "voiceKey": "Kad tave girdėtų, CollabRater reikia GPT-OSS rakto. Jis nemokamas.",
   "hearInside": "CollabRater paverčia tavo balsą žodžiais šiame įrenginyje. Garsas niekada jo nepalieka.",
   "speakInside": "Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.",
-  "talkTimes": "Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}."
+  "talkTimes": "Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}.",
+  "ownCall": "Vaizdo skambutis",
+  "ownCallNote": "Iki 4 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo.",
+  "callInvite": "Nusiųsk šį kvietimą kitiems. Jis galioja 12 valandų.",
+  "callPaste": "Įklijuok gautą kvietimą",
+  "callHangUp": "Baigti skambutį",
+  "callMic": "Mikrofonas",
+  "callFlip": "Kita kamera",
+  "callWaiting": "Čia dar nieko kito nėra.",
+  "callConnecting": "Jungiamasi…",
+  "callFull": "Šis skambutis pilnas. Gali prisijungti ne daugiau kaip 4 žmonės.",
+  "callOver": "Šis kvietimas nebegalioja. Paprašyk naujo.",
+  "callNoWay": "Įrenginiai negali susisiekti. Pabandyk kitą interneto ryšį.",
+  "callNoDevice": "CollabRater negali naudoti kameros arba mikrofono. Leisk juos savo įrenginio nustatymuose. Kitus vis tiek gali matyti ir girdėti.",
+  "callNotYet": "CollabRater vaizdo skambučiams reikia mūsų serverio, o jis dar neveikia. Iki tol naudok „Google Meet“, „Microsoft Teams“ arba „Zoom“.",
+  "callAsk": "Kad kiti matytų tave vaizdo skambutyje. CollabRater nesaugo jokių jo vaizdų."
 }

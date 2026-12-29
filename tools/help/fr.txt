@@ -309,8 +309,15 @@ La liste contient l’éditeur de texte, la table de mixage, l’éditeur audio,
 La table de mixage a 3, 5, 7, 11, 17 ou 19 canaux. Ouvre un son dans un canal, puis règle son volume, sa position à gauche ou à droite, et son début. Touche Lire pour l’écouter, et Enregistrer en WAV pour le garder. Elle fonctionne sur les téléphones et tablettes Android.
 ## Couper un son ou une vidéo
 Dans l’éditeur audio, tu peux couper les deux bouts d’un son, changer son volume et ajouter un fondu au début et à la fin. Dans l’éditeur vidéo, tu peux couper les deux bouts d’une vidéo et enlever le son. Une coupe peut commencer un instant plus tôt que prévu, car une vidéo ne peut démarrer que sur une image entière. Tes propres fichiers ne changent jamais. Les deux fonctionnent sur les téléphones et tablettes Android.
+## Appel vidéo: CollabRater
+Jusqu’à 4 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien.
+1. Ouvre le menu et touche Outils joints.
+2. Touche Appel vidéo, puis Lancer un nouvel appel.
+3. Touche Copier et envoie l’invitation aux autres.
+4. Les autres la collent au même endroit et touchent Rejoindre l’appel.
+5. Si tu fermes la fenêtre, l’appel se termine.
 ## Appels vidéo : comment ça marche
-CollabRater n’a pas ses propres appels vidéo. Ses boutons ouvrent Google Meet, Microsoft Teams ou Zoom. Tu y utilises ton propre compte, et cette entreprise gère l’appel selon ses conditions et ses prix.
+Ces boutons ouvrent Google Meet, Microsoft Teams ou Zoom. Tu y utilises ton propre compte, et cette entreprise gère l’appel selon ses conditions et ses prix.
 1. Ouvre le menu et touche Outils joints.
 2. Touche Google Meet, Microsoft Teams ou Zoom. Il s’ouvre sur le tableau.
 3. Touche Lancer un nouvel appel, ou colle un lien d’invitation et touche Rejoindre l’appel.

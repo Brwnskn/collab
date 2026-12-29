@@ -94,7 +94,21 @@ class _MainScreenState extends State<MainScreen> {
   // --- The board on the right ---
 
   /// What is on the board: the finished work, a document, or one of the attachments.
-  ({String kind, Doc? doc, String? insert, bool list})? _board;
+  ({String kind, Doc? doc, String? insert, bool list})? _onBoard;
+  ({String kind, Doc? doc, String? insert, bool list})? get _board => _onBoard;
+
+  /// A call ends when its window goes, however it goes. So a camera is never on where the user can't see it.
+  set _board(({String kind, Doc? doc, String? insert, bool list})? b) {
+    if (_onBoard?.kind == 'call' && b?.kind != 'call') unawaited(_call.hangUp());
+    _onBoard = b;
+  }
+
+  late final _call = OwnCall(
+    server: () => widget.session.api.callServer,
+    token: () => widget.session.token,
+    invite: () => widget.session.api.newCall(widget.session.token!),
+    keepAwake: keepAwake,
+  );
   bool _wide = true;
 
   /// Only a window the app opened closes by itself.
@@ -247,6 +261,7 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void dispose() {
     _life.dispose();
+    _call.dispose();
     if (_talking) unawaited(stopListening());
     _closer?.cancel();
     w.onWork = null;
@@ -586,6 +601,7 @@ class _MainScreenState extends State<MainScreen> {
         for (final (id, icon, name) in [
           ('email', Icons.mail_outline, T.of(context).email),
           for (final s in connections) (s.id, s.icon, s.name),
+          ('call', Icons.video_call_outlined, T.of(context).ownCall),
           for (final s in callServices) (s.id, Icons.video_call_outlined, s.name),
         ])
           SimpleDialogOption(key: Key('connect-$id'), onPressed: () => Navigator.pop(context, id), child: Row(children: [Icon(icon), const SizedBox(width: 12), Flexible(child: Text(name))])),
@@ -635,6 +651,7 @@ class _MainScreenState extends State<MainScreen> {
       'mixer' => MixerTool(onClose: _closeBoard),
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
+      'call' => OwnCallTool(_call, onClose: _closeBoard),
       'email' => EmailTool(key: ValueKey('email-${b.doc?.id}'), onClose: _closeBoard, subject: b.doc?.title ?? '', words: b.doc == null ? '' : docWords(b.doc!).trim()),
       final kind when connections.any((s) => s.id == kind) => ConnectionTool(connections.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard, onFile: _use),
       final kind when callServices.any((s) => s.id == kind) => CallTool(callServices.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard),
@@ -936,6 +953,7 @@ class _MainScreenState extends State<MainScreen> {
                 (Icons.movie_outlined, t.videoEditor, 'video'),
                 (Icons.mail_outline, t.email, 'email'),
                 for (final s in connections) (s.icon, s.name, s.id),
+                (Icons.video_call_outlined, t.ownCall, 'call'),
                 for (final s in callServices) (Icons.video_call_outlined, s.name, s.id),
               ])
                 item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),

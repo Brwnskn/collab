@@ -626,6 +626,21 @@
 645|CollabRater muuttaa puheesi sanoiksi tässä laitteessa. Ääni ei koskaan poistu siitä.
 646|Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
 647|Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}.
+648|Videopuhelu
+649|Enintään 4 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään.
+650|Lähetä tämä kutsu muille. Se on voimassa 12 tuntia.
+651|Liitä saamasi kutsu
+652|Lopeta puhelu
+653|Mikrofoni
+654|Toinen kamera
+655|Täällä ei ole vielä muita.
+656|Yhdistetään…
+657|Puhelu on täynnä. Mukaan mahtuu enintään 4 ihmistä.
+658|Tämä kutsu ei ole enää voimassa. Pyydä uusi.
+659|Laitteet eivät saa yhteyttä toisiinsa. Kokeile toista internetyhteyttä.
+660|CollabRater ei voi käyttää kameraa tai mikrofonia. Salli ne laitteesi asetuksissa. Näet ja kuulet muut silti.
+661|CollabRaterin videopuhelut tarvitsevat palvelimemme, eikä se ole vielä käynnissä. Käytä siihen asti Google Meetiä, Microsoft Teamsia tai Zoomia.
+662|Jotta muut näkevät sinut videopuhelussa. CollabRater ei säilytä siitä kuvia.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

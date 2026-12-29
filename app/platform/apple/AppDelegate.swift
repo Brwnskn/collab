@@ -29,6 +29,9 @@ final class DeviceHelp: NSObject, UIDocumentPickerDelegate {
     channel?.setMethodCallHandler { [weak self] call, result in
       if Ear.one.handle(call, result) { return }
       switch call.method {
+      case "awake":
+        UIApplication.shared.isIdleTimerDisabled = (call.arguments as? [String: Any])?["on"] as? Bool ?? false
+        result(nil)
       case "id": result(UIDevice.current.identifierForVendor?.uuidString)
       case "save": self?.save(call.arguments, result)
       default: result(FlutterMethodNotImplemented)

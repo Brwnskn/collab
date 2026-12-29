@@ -626,6 +626,21 @@
 645|CollabRater paverčia tavo balsą žodžiais šiame įrenginyje. Garsas niekada jo nepalieka.
 646|Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
 647|Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}.
+648|Vaizdo skambutis
+649|Iki 4 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo.
+650|Nusiųsk šį kvietimą kitiems. Jis galioja 12 valandų.
+651|Įklijuok gautą kvietimą
+652|Baigti skambutį
+653|Mikrofonas
+654|Kita kamera
+655|Čia dar nieko kito nėra.
+656|Jungiamasi…
+657|Šis skambutis pilnas. Gali prisijungti ne daugiau kaip 4 žmonės.
+658|Šis kvietimas nebegalioja. Paprašyk naujo.
+659|Įrenginiai negali susisiekti. Pabandyk kitą interneto ryšį.
+660|CollabRater negali naudoti kameros arba mikrofono. Leisk juos savo įrenginio nustatymuose. Kitus vis tiek gali matyti ir girdėti.
+661|CollabRater vaizdo skambučiams reikia mūsų serverio, o jis dar neveikia. Iki tol naudok „Google Meet“, „Microsoft Teams“ arba „Zoom“.
+662|Kad kiti matytų tave vaizdo skambutyje. CollabRater nesaugo jokių jo vaizdų.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

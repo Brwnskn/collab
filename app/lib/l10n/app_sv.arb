@@ -628,5 +628,20 @@
   "voiceKey": "För att höra dig behöver CollabRater en nyckel till GPT-OSS. Den är gratis.",
   "hearInside": "CollabRater gör om din röst till ord på den här enheten. Ljudet lämnar den aldrig.",
   "speakInside": "Svaren läses upp på den här enheten av en datorskapad röst.",
-  "talkTimes": "Senaste samtalet, i sekunder efter att du slutade tala. Dina ord: {words}. Första svaret: {answer}. Första ljudet: {sound}."
+  "talkTimes": "Senaste samtalet, i sekunder efter att du slutade tala. Dina ord: {words}. Första svaret: {answer}. Första ljudet: {sound}.",
+  "ownCall": "Videosamtal",
+  "ownCallNote": "Upp till 4 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det.",
+  "callInvite": "Skicka den här inbjudan till de andra. Den gäller i 12 timmar.",
+  "callPaste": "Klistra in inbjudan du fick",
+  "callHangUp": "Lägg på",
+  "callMic": "Mikrofon",
+  "callFlip": "Annan kamera",
+  "callWaiting": "Ingen annan är här än.",
+  "callConnecting": "Ansluter…",
+  "callFull": "Samtalet är fullt. Högst 4 personer kan vara med.",
+  "callOver": "Inbjudan gäller inte längre. Be om en ny.",
+  "callNoWay": "Enheterna når inte varandra. Prova en annan internetanslutning.",
+  "callNoDevice": "CollabRater kan inte använda kameran eller mikrofonen. Tillåt dem i enhetens inställningar. Du kan ändå se och höra de andra.",
+  "callNotYet": "Videosamtal i CollabRater behöver vår server, och den är inte igång än. Använd Google Meet, Microsoft Teams eller Zoom tills dess.",
+  "callAsk": "Så att de andra kan se dig i ett videosamtal. CollabRater sparar inga bilder av det."
 }

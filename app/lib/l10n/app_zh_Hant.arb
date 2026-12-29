@@ -628,5 +628,20 @@
   "voiceKey": "CollabRater 需要 GPT-OSS 的金鑰才能聽到你說話。它是免費的。",
   "hearInside": "CollabRater 就在這台裝置上把你的聲音轉成文字。聲音從不離開裝置。",
   "speakInside": "回答由這台裝置用電腦合成的聲音朗讀。",
-  "talkTimes": "上次對話（你說完後的秒數）。你的話：{words}。第一個回答：{answer}。第一個聲音：{sound}。"
+  "talkTimes": "上次對話（你說完後的秒數）。你的話：{words}。第一個回答：{answer}。第一個聲音：{sound}。",
+  "ownCall": "視訊通話",
+  "ownCallNote": "最多 4 人可以互相看見和聽見。畫面和聲音在途中是加密的。CollabRater 看不到也聽不到通話，也不保存任何內容。",
+  "callInvite": "把這份邀請傳給其他人。有效期為 12 小時。",
+  "callPaste": "貼上你收到的邀請",
+  "callHangUp": "掛斷",
+  "callMic": "麥克風",
+  "callFlip": "另一個鏡頭",
+  "callWaiting": "這裡還沒有其他人。",
+  "callConnecting": "正在連線…",
+  "callFull": "這個通話已滿。最多只能有 4 人加入。",
+  "callOver": "這份邀請已失效。請索取新的邀請。",
+  "callNoWay": "裝置之間無法連線。請換一個網路試試。",
+  "callNoDevice": "CollabRater 無法使用相機或麥克風。請在裝置設定中允許。你仍然可以看見和聽見其他人。",
+  "callNotYet": "CollabRater 的視訊通話需要我們的伺服器，而它還沒有運作。在此之前，請使用 Google Meet、Microsoft Teams 或 Zoom。",
+  "callAsk": "讓其他人在視訊通話中看到你。CollabRater 不保存任何畫面。"
 }

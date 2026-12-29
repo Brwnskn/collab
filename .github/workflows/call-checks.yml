@@ -15,7 +15,7 @@ concurrency:
 jobs:
   call:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: calls
@@ -26,7 +26,7 @@ jobs:
           node-version: 24
       - run: git clone --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
-      - run: sudo apt-get update -q && sudo apt-get install -yq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libpulse-dev libasound2-dev xvfb pulseaudio coturn >/dev/null
+      - run: sudo apt-get update -q && sudo apt-get install -yq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libpulse-dev libasound2-dev xvfb pulseaudio coturn imagemagick libsecret-1-dev >/dev/null
       - run: flutter pub get && flutter analyze --no-fatal-infos
       - run: flutter test --reporter expanded test
       - run: npm ci --no-audit --no-fund
@@ -47,5 +47,14 @@ jobs:
           flutter create --platforms=linux --project-name calls . >/dev/null
           rm -f test/widget_test.dart lib/main.dart
           xvfb-run -a -s "-screen 0 1280x720x24" flutter test integration_test/call_test.dart -d linux --dart-define=CALL_FILE=/tmp/call.json
+      # The same through the app's own window and buttons. No app is put together or kept.
+      - name: Real call in the app's window
+        working-directory: app
+        run: |
+          flutter create --platforms=linux --project-name collabrater . >/dev/null
+          flutter pub get >/dev/null && flutter gen-l10n
+          xvfb-run -a -s "-screen 0 1280x960x24" flutter test integration_test/own_call_test.dart -d linux --dart-define=CALL_FILE=/tmp/call.json
+          convert /tmp/call.png -quality 80 /tmp/call.jpg
+          echo PICTURE; base64 -w 0 /tmp/call.jpg; echo
       - if: failure()
         run: tail -40 /tmp/relay.log; pactl list short sources

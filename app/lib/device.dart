@@ -125,3 +125,6 @@ Future<bool> saveMedia(String name, String path) async {
 /// With [replace], the app's older file of that name goes away once the new one is safely there.
 Future<bool> saveInFolder(String name, String folder, {Uint8List? bytes, String? path, bool replace = false}) async =>
     await _device.invokeMethod<bool>('saveInFolder', {'name': name, 'folder': folder, 'bytes': bytes, 'path': path, 'replace': replace}) ?? false;
+
+/// Keeps the screen on during a video call.
+Future<void> keepAwake(bool on) => _device.invokeMethod('awake', {'on': on});

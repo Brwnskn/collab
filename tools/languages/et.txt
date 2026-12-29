@@ -626,6 +626,21 @@
 645|CollabRater muudab sinu hääle sõnadeks selles seadmes. Heli ei lahku siit kunagi.
 646|Vastused loeb selles seadmes ette arvutihääl.
 647|Viimane jutuajamine, sekundites pärast seda, kui lõpetasid rääkimise. Sinu sõnad: {words}. Esimene vastus: {answer}. Esimene heli: {sound}.
+648|Videokõne
+649|Kuni 4 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi.
+650|Saada see kutse teistele. See kehtib 12 tundi.
+651|Kleebi saadud kutse
+652|Lõpeta kõne
+653|Mikrofon
+654|Teine kaamera
+655|Kedagi teist siin veel ei ole.
+656|Ühendamine…
+657|See kõne on täis. Liituda saab kuni 4 inimest.
+658|See kutse enam ei kehti. Palu uus.
+659|Seadmed ei saa omavahel ühendust. Proovi teist internetiühendust.
+660|CollabRater ei saa kaamerat või mikrofoni kasutada. Luba need oma seadme seadetes. Teisi näed ja kuuled ikkagi.
+661|CollabRateri videokõned vajavad meie serverit ja see veel ei tööta. Kasuta seni Google Meeti, Microsoft Teamsi või Zoomi.
+662|Et teised sind videokõnes näeksid. CollabRater ei säilita sellest pilte.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

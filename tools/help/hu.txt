@@ -310,8 +310,15 @@ A listán a szövegszerkesztő, a keverőpult, a hangszerkesztő, a videószerke
 A keverőpult 3, 5, 7, 11, 17 vagy 19 csatornás. Nyiss meg egy hangot egy csatornán, majd állítsd be, milyen hangos, mennyire van balra vagy jobbra, és mikor kezdődik. A Lejátszás gombbal meghallgatod, a Mentés WAV-ként gombbal megtartod. Androidos telefonokon és táblagépeken működik.
 ## Hang vagy videó vágása
 A hangszerkesztőben levághatod a hang mindkét végét, módosíthatod a hangerejét, és hozzáadhatsz fel- és lekeverést. A videószerkesztőben levághatod a videó mindkét végét, és eltávolíthatod a hangját. A vágás egy pillanattal a választott pont előtt kezdődhet, mert egy videó csak teljes képkockánál kezdődhet. A saját fájljaid soha nem változnak meg. Mindkettő androidos telefonokon és táblagépeken működik.
+## Videóhívás: CollabRater
+Legfeljebb 4 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle.
+1. Nyisd meg a menüt, és koppints az Eszközök pontra.
+2. Koppints a(z) Videóhívás, majd a(z) Új hívás indítása gombra.
+3. Koppints a(z) Másolás gombra, és küldd el a meghívót a többieknek.
+4. A többiek ugyanide illesztik be, és a(z) Csatlakozás a híváshoz gombra koppintanak.
+5. Ha bezárod az ablakot, a hívás véget ér.
 ## Videóhívások: hogyan működnek
-A CollabRaternek nincsenek saját videóhívásai. A gombjai a Google Meetet, a Microsoft Teamst vagy a Zoomot nyitják meg. Ott a saját fiókodat használod, és a hívást az adott cég működteti, a saját feltételei és árai szerint.
+Ezek a gombok a Google Meetet, a Microsoft Teamst vagy a Zoomot nyitják meg. Ott a saját fiókodat használod, és a hívást az adott cég működteti, a saját feltételei és árai szerint.
 1. Nyisd meg a menüt, és koppints az Eszközök pontra.
 2. Koppints a Google Meet, a Microsoft Teams vagy a Zoom névre. A táblán nyílik meg.
 3. Koppints az Új hívás indítása gombra, vagy illeszd be a meghívóból a hivatkozást, és koppints a Csatlakozás a híváshoz gombra.

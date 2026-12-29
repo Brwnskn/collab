@@ -626,6 +626,21 @@
 645|CollabRater gör om din röst till ord på den här enheten. Ljudet lämnar den aldrig.
 646|Svaren läses upp på den här enheten av en datorskapad röst.
 647|Senaste samtalet, i sekunder efter att du slutade tala. Dina ord: {words}. Första svaret: {answer}. Första ljudet: {sound}.
+648|Videosamtal
+649|Upp till 4 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det.
+650|Skicka den här inbjudan till de andra. Den gäller i 12 timmar.
+651|Klistra in inbjudan du fick
+652|Lägg på
+653|Mikrofon
+654|Annan kamera
+655|Ingen annan är här än.
+656|Ansluter…
+657|Samtalet är fullt. Högst 4 personer kan vara med.
+658|Inbjudan gäller inte längre. Be om en ny.
+659|Enheterna når inte varandra. Prova en annan internetanslutning.
+660|CollabRater kan inte använda kameran eller mikrofonen. Tillåt dem i enhetens inställningar. Du kan ändå se och höra de andra.
+661|Videosamtal i CollabRater behöver vår server, och den är inte igång än. Använd Google Meet, Microsoft Teams eller Zoom tills dess.
+662|Så att de andra kan se dig i ett videosamtal. CollabRater sparar inga bilder av det.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

@@ -184,6 +184,12 @@ class MainActivity : FlutterActivity() {
                     hush()
                     result.success(null)
                 }
+                // A phone that falls asleep would drop the video call.
+                "awake" -> {
+                    val screen = android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
+                    if (call.argument<Boolean>("on") == true) window.addFlags(screen) else window.clearFlags(screen)
+                    result.success(null)
+                }
                 "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
                 "sound" -> {
                     try {

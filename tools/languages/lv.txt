@@ -626,6 +626,21 @@
 645|CollabRater pārvērš tavu balsi vārdos šajā ierīcē. Skaņa to nekad neatstāj.
 646|Atbildes šajā ierīcē nolasa datora radīta balss.
 647|Pēdējā saruna, sekundēs pēc tam, kad beidzi runāt. Tavi vārdi: {words}. Pirmā atbilde: {answer}. Pirmā skaņa: {sound}.
+648|Videozvans
+649|Līdz 4 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā.
+650|Nosūti šo ielūgumu pārējiem. Tas der 12 stundas.
+651|Ielīmē saņemto ielūgumu
+652|Beigt zvanu
+653|Mikrofons
+654|Otra kamera
+655|Šeit vēl neviena cita nav.
+656|Savienojas…
+657|Šis zvans ir pilns. Var pievienoties ne vairāk kā 4 cilvēki.
+658|Šis ielūgums vairs neder. Palūdz jaunu.
+659|Ierīces nevar sasniegt viena otru. Pamēģini citu interneta savienojumu.
+660|CollabRater nevar izmantot kameru vai mikrofonu. Atļauj tos savas ierīces iestatījumos. Pārējos tu tāpat vari redzēt un dzirdēt.
+661|CollabRater videozvaniem vajag mūsu serveri, un tas vēl nedarbojas. Līdz tam izmanto Google Meet, Microsoft Teams vai Zoom.
+662|Lai pārējie tevi redzētu videozvanā. CollabRater nesaglabā no tā attēlus.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

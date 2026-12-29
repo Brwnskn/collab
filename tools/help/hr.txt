@@ -310,8 +310,15 @@ Na popisu su uređivač teksta, mikser, uređivač zvuka, uređivač videa i gum
 Mikser ima 3, 5, 7, 11, 17 ili 19 kanala. Na kanalu otvori zvuk, a zatim postavi koliko je glasan, koliko je lijevo ili desno i kada počinje. Dodirni Reproduciraj da ga čuješ i Spremi kao WAV da ga zadržiš. Radi na Android telefonima i tabletima.
 ## Skrati zvuk ili videozapis
 U uređivaču zvuka možeš odrezati oba kraja zvuka, promijeniti glasnoću te dodati postupno pojačavanje i stišavanje. U uređivaču videa možeš odrezati oba kraja videozapisa i ukloniti mu zvuk. Rez može početi trenutak ranije nego što je odabrano jer videozapis može početi samo na cijeloj slici. Tvoje se vlastite datoteke nikad ne mijenjaju. Oba rade na Android telefonima i tabletima.
+## Videopoziv: CollabRater
+Do 4 osobe vide se i čuju. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega.
+1. Otvori izbornik i dodirni Alati.
+2. Dodirni Videopoziv, zatim Započni novi poziv.
+3. Dodirni Kopiraj i pošalji pozivnicu ostalima.
+4. Ostali je zalijepe na isto mjesto i dodirnu Pridruži se pozivu.
+5. Ako zatvoriš prozor, poziv završava.
 ## Videopozivi: kako rade
-CollabRater nema vlastite videopozive. Njegovi gumbi otvaraju Google Meet, Microsoft Teams ili Zoom. Ondje koristiš vlastiti račun, a poziv vodi ta tvrtka, po svojim uvjetima i cijenama.
+Ovi gumbi otvaraju Google Meet, Microsoft Teams ili Zoom. Ondje koristiš vlastiti račun, a poziv vodi ta tvrtka, po svojim uvjetima i cijenama.
 1. Otvori izbornik i dodirni Alati.
 2. Dodirni Google Meet, Microsoft Teams ili Zoom. Otvara se na ploči.
 3. Dodirni Započni novi poziv ili zalijepi poveznicu iz pozivnice i dodirni Pridruži se pozivu.

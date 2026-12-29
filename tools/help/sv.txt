@@ -310,8 +310,15 @@ I listan finns textredigeraren, mixerbordet, ljudredigeraren, videoredigeraren o
 Mixerbordet har 3, 5, 7, 11, 17 eller 19 kanaler. Öppna ett ljud i en kanal och ställ in hur högt det är, hur långt åt vänster eller höger och när det börjar. Tryck på Spela upp för att höra det och på Spara som WAV för att behålla det. Det fungerar på Android-telefoner och Android-surfplattor.
 ## Klipp ett ljud eller en video
 I ljudredigeraren kan du klippa bort båda ändarna av ett ljud, ändra volymen och tona in och ut det. I videoredigeraren kan du klippa bort båda ändarna av en video och ta bort ljudet. Ett klipp kan börja ett ögonblick tidigare än du valde, eftersom en video bara kan börja på en hel bild. Dina egna filer ändras aldrig. Båda fungerar på Android-telefoner och Android-surfplattor.
+## Videosamtal: CollabRater
+Upp till 4 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det.
+1. Öppna menyn och tryck på Verktyg.
+2. Tryck på Videosamtal och sedan på Starta ett nytt samtal.
+3. Tryck på Kopiera och skicka inbjudan till de andra.
+4. De andra klistrar in den på samma ställe och trycker på Anslut till samtalet.
+5. Om du stänger fönstret avslutas samtalet.
 ## Videosamtal: så fungerar de
-CollabRater har inga egna videosamtal. Knapparna öppnar Google Meet, Microsoft Teams eller Zoom. Där använder du ditt eget konto, och det företaget sköter samtalet enligt sina egna villkor och priser.
+De här knapparna öppnar Google Meet, Microsoft Teams eller Zoom. Där använder du ditt eget konto, och det företaget sköter samtalet enligt sina egna villkor och priser.
 1. Öppna menyn och tryck på Verktyg.
 2. Tryck på Google Meet, Microsoft Teams eller Zoom. Det öppnas på tavlan.
 3. Tryck på Starta ett nytt samtal, eller klistra in en inbjudningslänk och tryck på Anslut till samtalet.

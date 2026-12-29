@@ -628,5 +628,20 @@
   "voiceKey": "Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes.",
   "hearInside": "A CollabRater ezen az eszközön alakítja szavakká a hangodat. A hang soha nem hagyja el.",
   "speakInside": "A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.",
-  "talkTimes": "Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}."
+  "talkTimes": "Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}.",
+  "ownCall": "Videóhívás",
+  "ownCallNote": "Legfeljebb 4 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle.",
+  "callInvite": "Küldd el ezt a meghívót a többieknek. 12 óráig érvényes.",
+  "callPaste": "Illeszd be a kapott meghívót",
+  "callHangUp": "Hívás befejezése",
+  "callMic": "Mikrofon",
+  "callFlip": "Másik kamera",
+  "callWaiting": "Még nincs itt más.",
+  "callConnecting": "Kapcsolódás…",
+  "callFull": "Ez a hívás megtelt. Legfeljebb 4 ember vehet részt benne.",
+  "callOver": "Ez a meghívó már nem érvényes. Kérj egy újat.",
+  "callNoWay": "Az eszközök nem érik el egymást. Próbálj másik internetkapcsolatot.",
+  "callNoDevice": "A CollabRater nem tudja használni a kamerát vagy a mikrofont. Engedélyezd őket az eszközöd beállításaiban. A többieket így is látod és hallod.",
+  "callNotYet": "A CollabRater videóhívásaihoz a mi szerverünk kell, és az még nem működik. Addig használd a Google Meetet, a Microsoft Teamst vagy a Zoomot.",
+  "callAsk": "Hogy a többiek lássanak a videóhívásban. A CollabRater nem őriz meg róla képet."
 }

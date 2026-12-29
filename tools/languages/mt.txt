@@ -626,6 +626,21 @@
 645|CollabRater ibiddel leħnek fi kliem fuq dan l-apparat. Il-ħoss qatt ma joħroġ minnu.
 646|Ir-risposti jinqraw fuq dan l-apparat minn leħen magħmul minn kompjuter.
 647|L-aħħar taħdita, f’sekondi wara li waqaft titkellem. Kliemek: {words}. L-ewwel risposta: {answer}. L-ewwel ħoss: {sound}.
+648|Sejħa bil-vidjow
+649|Sa 4 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha.
+650|Ibgħat din l-istedina lill-oħrajn. Tiswa għal 12-il siegħa.
+651|Waħħal l-istedina li rċevejt
+652|Aqta’ s-sejħa
+653|Mikrofonu
+654|Kamera oħra
+655|Għad m’hemm ħadd ieħor hawn.
+656|Qed jaqbad…
+657|Din is-sejħa hija mimlija. Ma jistgħux jidħlu aktar minn 4 persuni.
+658|Din l-istedina m’għadhiex tiswa. Itlob waħda ġdida.
+659|L-apparati ma jistgħux jilħqu lil xulxin. Ipprova konnessjoni oħra tal-internet.
+660|CollabRater ma jistax juża l-kamera jew il-mikrofonu. Ippermettihom fis-settings tal-apparat tiegħek. Xorta tista’ tara u tisma’ lill-oħrajn.
+661|Is-sejħiet bil-vidjow f’CollabRater jeħtieġu s-server tagħna, u dan għadu mhux jaħdem. Sa dak iż-żmien uża Google Meet, Microsoft Teams jew Zoom.
+662|Biex l-oħrajn ikunu jistgħu jarawk f’sejħa bil-vidjow. CollabRater ma jżommx stampi minnha.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

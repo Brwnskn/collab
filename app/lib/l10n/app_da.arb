@@ -628,5 +628,20 @@
   "voiceKey": "For at høre dig skal CollabRater bruge en nøgle til GPT-OSS. Den er gratis.",
   "hearInside": "CollabRater laver din stemme om til ord på denne enhed. Lyden forlader den aldrig.",
   "speakInside": "Svarene bliver læst op på denne enhed af en computerskabt stemme.",
-  "talkTimes": "Seneste samtale, i sekunder efter at du holdt op med at tale. Dine ord: {words}. Første svar: {answer}. Første lyd: {sound}."
+  "talkTimes": "Seneste samtale, i sekunder efter at du holdt op med at tale. Dine ord: {words}. Første svar: {answer}. Første lyd: {sound}.",
+  "ownCall": "Videoopkald",
+  "ownCallNote": "Op til 4 personer ser og hører hinanden. Billede og lyd er krypteret undervejs. CollabRater kan ikke se eller høre opkaldet og gemmer intet af det.",
+  "callInvite": "Send denne invitation til de andre. Den gælder i 12 timer.",
+  "callPaste": "Indsæt den invitation, du har fået",
+  "callHangUp": "Læg på",
+  "callMic": "Mikrofon",
+  "callFlip": "Andet kamera",
+  "callWaiting": "Der er ikke andre her endnu.",
+  "callConnecting": "Forbinder…",
+  "callFull": "Opkaldet er fuldt. Højst 4 personer kan være med.",
+  "callOver": "Invitationen virker ikke længere. Bed om en ny.",
+  "callNoWay": "Enhederne kan ikke nå hinanden. Prøv en anden internetforbindelse.",
+  "callNoDevice": "CollabRater kan ikke bruge kameraet eller mikrofonen. Tillad dem i enhedens indstillinger. Du kan stadig se og høre de andre.",
+  "callNotYet": "Videoopkald i CollabRater kræver vores server, og den kører ikke endnu. Brug Google Meet, Microsoft Teams eller Zoom indtil da.",
+  "callAsk": "Så de andre i et videoopkald kan se dig. CollabRater gemmer ingen billeder af det."
 }

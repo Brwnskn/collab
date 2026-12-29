@@ -630,6 +630,21 @@
 645|CollabRater convierte tu voz en palabras en este dispositivo. El sonido nunca sale de él.
 646|Las respuestas se leen en este dispositivo con una voz creada por ordenador.
 647|Última conversación, en segundos desde que dejaste de hablar. Tus palabras: {words}. Primera respuesta: {answer}. Primer sonido: {sound}.
+648|Videollamada
+649|Hasta 4 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella.
+650|Envía esta invitación a los demás. Vale durante 12 horas.
+651|Pega la invitación que recibiste
+652|Colgar
+653|Micrófono
+654|Otra cámara
+655|Todavía no hay nadie más.
+656|Conectando…
+657|Esta llamada está llena. No pueden entrar más de 4 personas.
+658|Esta invitación ya no vale. Pide una nueva.
+659|Los dispositivos no logran conectarse entre sí. Prueba con otra conexión a internet.
+660|CollabRater no puede usar la cámara o el micrófono. Permítelos en los ajustes de tu dispositivo. Aun así puedes ver y oír a los demás.
+661|Las videollamadas en CollabRater necesitan nuestro servidor, que todavía no está en marcha. Hasta entonces, usa Google Meet, Microsoft Teams o Zoom.
+662|Para que los demás te vean en una videollamada. CollabRater no guarda imágenes de ella.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

@@ -628,5 +628,20 @@
   "voiceKey": "Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen.",
   "hearInside": "CollabRater muuttaa puheesi sanoiksi tässä laitteessa. Ääni ei koskaan poistu siitä.",
   "speakInside": "Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.",
-  "talkTimes": "Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}."
+  "talkTimes": "Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}.",
+  "ownCall": "Videopuhelu",
+  "ownCallNote": "Enintään 4 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään.",
+  "callInvite": "Lähetä tämä kutsu muille. Se on voimassa 12 tuntia.",
+  "callPaste": "Liitä saamasi kutsu",
+  "callHangUp": "Lopeta puhelu",
+  "callMic": "Mikrofoni",
+  "callFlip": "Toinen kamera",
+  "callWaiting": "Täällä ei ole vielä muita.",
+  "callConnecting": "Yhdistetään…",
+  "callFull": "Puhelu on täynnä. Mukaan mahtuu enintään 4 ihmistä.",
+  "callOver": "Tämä kutsu ei ole enää voimassa. Pyydä uusi.",
+  "callNoWay": "Laitteet eivät saa yhteyttä toisiinsa. Kokeile toista internetyhteyttä.",
+  "callNoDevice": "CollabRater ei voi käyttää kameraa tai mikrofonia. Salli ne laitteesi asetuksissa. Näet ja kuulet muut silti.",
+  "callNotYet": "CollabRaterin videopuhelut tarvitsevat palvelimemme, eikä se ole vielä käynnissä. Käytä siihen asti Google Meetiä, Microsoft Teamsia tai Zoomia.",
+  "callAsk": "Jotta muut näkevät sinut videopuhelussa. CollabRater ei säilytä siitä kuvia."
 }

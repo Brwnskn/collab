@@ -41,6 +41,7 @@ def change(file, **values):
 # Apple shows these when the user first taps the microphone. Apple refuses an app that listens without them.
 asks = {
     'NSMicrophoneUsageDescription': 'So you can speak to your AIs. CollabRater never keeps your voice.',
+    'NSCameraUsageDescription': json.loads(pathlib.Path('lib/l10n/app_en.arb').read_text())['callAsk'],
     'NSSpeechRecognitionUsageDescription': 'Turns what you say into words for your AIs. CollabRater never keeps your voice.',
 }
 change('ios/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages, **asks)
@@ -48,16 +49,17 @@ change('macos/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLoc
 # The same questions in every language.
 for code, line in own_words.items():
     microphone, speech = line.split('|')[:2]
+    camera = json.loads(pathlib.Path(f'lib/l10n/app_{code}.arb').read_text(encoding='utf-8'))['callAsk']
     for system in ('ios', 'macos'):
         folder = pathlib.Path(system, 'Runner', APPLE.get(code, code) + '.lproj')
         folder.mkdir(exist_ok=True)
         (folder / 'InfoPlist.strings').write_text(''.join(f'{k} = {json.dumps(v, ensure_ascii=False)};\n' for k, v in (
-            ('NSMicrophoneUsageDescription', microphone), ('NSSpeechRecognitionUsageDescription', speech))), encoding='utf-8')
+            ('NSCameraUsageDescription', camera), ('NSMicrophoneUsageDescription', microphone), ('NSSpeechRecognitionUsageDescription', speech))), encoding='utf-8')
 subprocess.run(['ruby', '../tools/apple_languages.rb', *languages], check=True)
 # The Mac app may reach the internet, and only the files the user picks.
 for kind in ('DebugProfile', 'Release'):
     change(f'macos/Runner/{kind}.entitlements', **{
-        'com.apple.security.network.client': True, 'com.apple.security.device.audio-input': True, 'com.apple.security.files.user-selected.read-write': True})
+        'com.apple.security.network.client': True, 'com.apple.security.device.audio-input': True, 'com.apple.security.device.camera': True, 'com.apple.security.files.user-selected.read-write': True})
 
 for system in ('ios', 'macos'):
     icons = pathlib.Path(system) / 'Runner/Assets.xcassets/AppIcon.appiconset'

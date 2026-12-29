@@ -310,8 +310,15 @@ Instrumentele se pun pe tablă când ai nevoie de ele. Deschide meniul și apas�
 Mixerul are 3, 5, 7, 11, 17 sau 19 canale. Deschide un sunet pe un canal, apoi setează cât de tare se aude, cât de mult în stânga sau în dreapta și când începe. Apasă pe Redă ca să-l auzi și pe Salvează ca WAV ca să-l păstrezi. Funcționează pe telefoane și tablete Android.
 ## Taie un sunet sau un videoclip
 În editorul audio poți tăia ambele capete ale unui sunet, îi poți schimba volumul și îl poți face să intre și să iasă treptat. În editorul video poți tăia ambele capete ale unui videoclip și îi poți elimina sunetul. O tăietură poate începe cu o clipă mai devreme decât ai ales, pentru că un videoclip poate începe doar la o imagine întreagă. Fișierele tale nu se schimbă niciodată. Ambele funcționează pe telefoane și tablete Android.
+## Apel video: CollabRater
+Până la 4 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe drum. CollabRater nu poate vedea sau auzi apelul și nu păstrează nimic din el.
+1. Deschide meniul și apasă pe Instrumente.
+2. Atinge Apel video, apoi Începe un apel nou.
+3. Atinge Copiază și trimite invitația celorlalți.
+4. Ceilalți o lipesc în același loc și ating Intră în apel.
+5. Dacă închizi fereastra, apelul se termină.
 ## Apeluri video: cum funcționează
-CollabRater nu are apeluri video proprii. Butoanele lui deschid Google Meet, Microsoft Teams sau Zoom. Acolo folosești contul tău, iar acea companie se ocupă de apel după propriii termeni și propriile prețuri.
+Aceste butoane deschid Google Meet, Microsoft Teams sau Zoom. Acolo folosești contul tău, iar acea companie se ocupă de apel după propriii termeni și propriile prețuri.
 1. Deschide meniul și apasă pe Instrumente.
 2. Apasă pe Google Meet, Microsoft Teams sau Zoom. Se deschide pe tablă.
 3. Apasă pe Începe un apel nou sau lipește un link de invitație și apasă pe Intră în apel.

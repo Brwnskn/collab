@@ -308,8 +308,15 @@ In der Liste stehen der Schreibeditor, das Mischpult, der Audio-Editor, der Vide
 Das Mischpult hat 3, 5, 7, 11, 17 oder 19 Kanäle. Öffne in einem Kanal einen Ton und stell ein, wie laut er ist, wie weit links oder rechts er klingt und wann er beginnt. Mit „Abspielen“ hörst du ihn, mit „Als WAV speichern“ behältst du ihn. Es funktioniert auf Android-Handys und -Tablets.
 ## Einen Ton oder ein Video schneiden
 Im Audio-Editor kannst du beide Enden eines Tons abschneiden, die Lautstärke ändern und ihn ein- und ausblenden. Im Video-Editor kannst du beide Enden eines Videos abschneiden und den Ton weglassen. Ein Schnitt kann etwas früher beginnen als gewählt, weil ein Video nur an einem ganzen Bild anfangen kann. Deine eigenen Dateien werden nie verändert. Beide funktionieren auf Android-Handys und -Tablets.
+## Videoanruf: CollabRater
+Bis zu 4 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon.
+1. Öffne das Menü und tippe auf „Zusätze“.
+2. Tippe auf „Videoanruf“, dann auf „Neuen Anruf starten“.
+3. Tippe auf „Kopieren“ und schick die Einladung den anderen.
+4. Die anderen fügen sie an derselben Stelle ein und tippen auf „Am Anruf teilnehmen“.
+5. Wenn du das Fenster schließt, endet der Anruf.
 ## Videoanrufe: So funktionieren sie
-CollabRater hat keine eigenen Videoanrufe. Seine Tasten öffnen Google Meet, Microsoft Teams oder Zoom. Dort nutzt du dein eigenes Konto, und das jeweilige Unternehmen führt den Anruf zu seinen Bedingungen und Preisen aus.
+Diese Tasten öffnen Google Meet, Microsoft Teams oder Zoom. Dort nutzt du dein eigenes Konto, und das jeweilige Unternehmen führt den Anruf zu seinen Bedingungen und Preisen aus.
 1. Öffne das Menü und tippe auf „Zusätze“.
 2. Tippe auf Google Meet, Microsoft Teams oder Zoom. Es öffnet sich auf der Tafel.
 3. Tippe auf „Neuen Anruf starten“, oder füge einen Einladungslink ein und tippe auf „Am Anruf teilnehmen“.

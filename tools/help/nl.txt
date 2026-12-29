@@ -310,8 +310,15 @@ In de lijst staan de teksteditor, het mengpaneel, de geluidseditor, de video-edi
 Het mengpaneel heeft 3, 5, 7, 11, 17 of 19 kanalen. Open een geluid in een kanaal en stel in hoe hard het is, hoe ver links of rechts, en wanneer het begint. Tik op Afspelen om het te horen en op Opslaan als WAV om het te bewaren. Het werkt op Android-telefoons en -tablets.
 ## Een geluid of video knippen
 In de geluidseditor kun je beide uiteinden van een geluid afknippen, het volume veranderen en het geluid laten in- en uitfaden. In de video-editor kun je beide uiteinden van een video afknippen en het geluid weglaten. Een knip kan een moment eerder beginnen dan je koos, omdat een video alleen op een heel beeld kan beginnen. Je eigen bestanden worden nooit gewijzigd. Beide werken op Android-telefoons en -tablets.
+## Videogesprek: CollabRater
+Tot 4 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van.
+1. Open het menu en tik op Hulpmiddelen.
+2. Tik op Videogesprek en dan op Nieuw gesprek starten.
+3. Tik op Kopiëren en stuur de uitnodiging naar de anderen.
+4. De anderen plakken ze op dezelfde plek en tikken op Deelnemen aan het gesprek.
+5. Als je het venster sluit, stopt het gesprek.
 ## Videogesprekken: hoe het werkt
-CollabRater heeft zelf geen videogesprekken. De knoppen openen Google Meet, Microsoft Teams of Zoom. Je gebruikt daar je eigen account, en dat bedrijf verzorgt het gesprek onder zijn eigen voorwaarden en prijzen.
+Deze knoppen openen Google Meet, Microsoft Teams of Zoom. Je gebruikt daar je eigen account, en dat bedrijf verzorgt het gesprek onder zijn eigen voorwaarden en prijzen.
 1. Open het menu en tik op Hulpmiddelen.
 2. Tik op Google Meet, Microsoft Teams of Zoom. Het opent op het bord.
 3. Tik op Nieuw gesprek starten, of plak een uitnodigingslink en tik op Deelnemen aan het gesprek.

@@ -626,6 +626,21 @@
 645|CollabRater pretvara tvoj glas u riječi na ovom uređaju. Zvuk ga nikad ne napušta.
 646|Odgovore na ovom uređaju čita glas koji je stvorilo računalo.
 647|Zadnji razgovor, u sekundama nakon što prestaneš govoriti. Tvoje riječi: {words}. Prvi odgovor: {answer}. Prvi zvuk: {sound}.
+648|Videopoziv
+649|Do 4 osobe vide se i čuju. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega.
+650|Pošalji ovu pozivnicu ostalima. Vrijedi 12 sati.
+651|Zalijepi pozivnicu koju imaš
+652|Prekini vezu
+653|Mikrofon
+654|Druga kamera
+655|Još nema nikoga drugog.
+656|Povezivanje…
+657|Ovaj je poziv pun. Ne mogu se pridružiti više od 4 osobe.
+658|Ova pozivnica više ne vrijedi. Zatraži novu.
+659|Uređaji se ne mogu povezati. Pokušaj s drugom internetskom vezom.
+660|CollabRater ne može koristiti kameru ili mikrofon. Dopusti ih u postavkama svojeg uređaja. Ostale i dalje možeš vidjeti i čuti.
+661|Videopozivi u CollabRateru trebaju naš poslužitelj, a on još ne radi. Do tada koristi Google Meet, Microsoft Teams ili Zoom.
+662|Da te ostali vide u videopozivu. CollabRater ne čuva slike iz njega.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

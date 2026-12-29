@@ -310,8 +310,15 @@ Sąraše yra teksto rengyklė, mikšeris, garso rengyklė, vaizdo rengyklė ir �
 Mikšeris turi 3, 5, 7, 11, 17 arba 19 kanalų. Kanale atidaryk garsą, tada nustatyk, koks jis garsus, kiek kairėje ar dešinėje jis yra ir kada prasideda. Paliesk Paleisti, kad išgirstum, ir Išsaugoti kaip WAV, kad pasiliktum. Jis veikia „Android“ telefonuose ir planšetėse.
 ## Apkarpyk garsą arba vaizdo įrašą
 Garso rengyklėje gali apkarpyti abu garso galus, pakeisti jo garsumą ir pridėti laipsnišką pradžią bei pabaigą. Vaizdo rengyklėje gali apkarpyti abu vaizdo įrašo galus ir pašalinti jo garsą. Kirpimas gali prasidėti akimirka anksčiau, nei pasirinkai, nes vaizdo įrašas gali prasidėti tik nuo viso kadro. Tavo paties failai niekada nekeičiami. Abi veikia „Android“ telefonuose ir planšetėse.
+## Vaizdo skambutis: CollabRater
+Iki 4 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo.
+1. Atidaryk meniu ir paliesk Įrankiai.
+2. Bakstelėk „Vaizdo skambutis“, tada „Pradėti naują skambutį“.
+3. Bakstelėk „Kopijuoti“ ir nusiųsk kvietimą kitiems.
+4. Kiti įklijuoja jį toje pačioje vietoje ir bakstelėja „Prisijungti prie skambučio“.
+5. Uždarius langą skambutis baigiasi.
 ## Vaizdo skambučiai: kaip jie veikia
-CollabRater neturi savo vaizdo skambučių. Jos mygtukai atidaro „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ten naudoji savo paskyrą, o skambutį teikia ta įmonė pagal savo sąlygas ir kainas.
+Šie mygtukai atidaro „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ten naudoji savo paskyrą, o skambutį teikia ta įmonė pagal savo sąlygas ir kainas.
 1. Atidaryk meniu ir paliesk Įrankiai.
 2. Paliesk Google Meet, Microsoft Teams arba Zoom. Tai atsidaro lentoje.
 3. Paliesk Pradėti naują skambutį arba įklijuok nuorodą iš kvietimo ir paliesk Prisijungti prie skambučio.

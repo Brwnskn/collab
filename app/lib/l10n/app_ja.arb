@@ -628,5 +628,20 @@
   "voiceKey": "あなたの声を聞くには、CollabRaterにGPT-OSSのキーが必要です。無料です。",
   "hearInside": "CollabRaterは、この機器の中であなたの声を文字にします。音声が外に出ることはありません。",
   "speakInside": "回答は、この機器の中で、コンピューターが作った声で読み上げられます。",
-  "talkTimes": "前回の会話（話し終えてからの秒数）。あなたの言葉：{words}。最初の回答：{answer}。最初の音声：{sound}。"
+  "talkTimes": "前回の会話（話し終えてからの秒数）。あなたの言葉：{words}。最初の回答：{answer}。最初の音声：{sound}。",
+  "ownCall": "ビデオ通話",
+  "ownCallNote": "4人まで、お互いの顔を見て話せます。映像と音声は途中で暗号化されています。CollabRaterは通話を見ることも聞くこともできず、何も保存しません。",
+  "callInvite": "この招待をほかの人に送ってください。12時間使えます。",
+  "callPaste": "受け取った招待を貼り付け",
+  "callHangUp": "通話を切る",
+  "callMic": "マイク",
+  "callFlip": "別のカメラ",
+  "callWaiting": "まだほかの人はいません。",
+  "callConnecting": "接続中…",
+  "callFull": "この通話は満員です。参加できるのは4人までです。",
+  "callOver": "この招待はもう使えません。新しい招待を頼んでください。",
+  "callNoWay": "端末どうしがつながりません。別のインターネット接続を試してください。",
+  "callNoDevice": "CollabRaterがカメラまたはマイクを使えません。端末の設定で許可してください。それでもほかの人の映像と音声は届きます。",
+  "callNotYet": "CollabRaterのビデオ通話には当社のサーバーが必要ですが、まだ動いていません。それまではGoogle Meet、Microsoft Teams、またはZoomを使ってください。",
+  "callAsk": "ビデオ通話でほかの人にあなたの姿を見せるためです。CollabRaterは映像を保存しません。"
 }

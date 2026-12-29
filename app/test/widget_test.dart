@@ -2428,7 +2428,7 @@ void main() {
       final world = await open(tester, signIn: true);
       await tap(tester, find.byKey(const Key('attachments')));
       expect(find.text('Business'), findsNothing);
-      for (final kind in ['mixer', 'audio', 'video', 'email', 'drive', 'docs', 'calendar', 'onedrive', 'github', 'meet', 'teams', 'zoom']) {
+      for (final kind in ['mixer', 'audio', 'video', 'email', 'call', 'drive', 'docs', 'calendar', 'onedrive', 'github', 'meet', 'teams', 'zoom']) {
         await tap(tester, find.byKey(Key('tool-$kind')));
         expect(find.byKey(const Key('closeTool')), findsOneWidget);
         await tap(tester, find.byKey(const Key('closeTool')));

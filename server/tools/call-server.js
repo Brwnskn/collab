@@ -19,7 +19,12 @@ for (const i of [1, 2, 3]) {
   await post('/v1/code', { email, deviceId: `device-aaaaaaaaaaa${i}`, signup: { birthYear: 1965, birthMonth: 5, acceptedNotice: 'draft-1' } });
   tokens.push((await post('/v1/verify', { email, code: /\d{6}/.exec(mail.at(-1).text)[0], deviceName: 'test' })).token);
 }
-const server = createServer((_, res) => res.writeHead(404).end());
+const server = createServer(async (req, res) => {
+  let body = '';
+  for await (const part of req) body += part;
+  const reply = await app.handle(new Request(`http://x${req.url}`, { method: req.method, headers: req.headers, body: req.method === 'GET' ? undefined : body }));
+  res.writeHead(reply.status, Object.fromEntries(reply.headers)).end(await reply.text());
+});
 await callsOn(server, app);
 server.listen(Number(process.env.PORT ?? 8788), '127.0.0.1', async () => {
   console.log(JSON.stringify({ server: `http://127.0.0.1:${server.address().port}`, tokens, call: (await post('/v1/calls', {}, tokens[0])).call }));

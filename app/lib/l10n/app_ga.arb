@@ -628,5 +628,20 @@
   "voiceKey": "Chun tú a chloisteáil, teastaíonn eochair GPT-OSS ó CollabRater. Tá sí saor in aisce.",
   "hearInside": "Déanann CollabRater focail de do ghuth ar an ngléas seo. Ní fhágann an fhuaim an gléas riamh.",
   "speakInside": "Léitear na freagraí os ard ar an ngléas seo le guth a rinne ríomhaire.",
-  "talkTimes": "An chaint dheireanach, i soicindí tar éis duit stopadh ag labhairt. Do chuid focal: {words}. An chéad fhreagra: {answer}. An chéad fhuaim: {sound}."
+  "talkTimes": "An chaint dheireanach, i soicindí tar éis duit stopadh ag labhairt. Do chuid focal: {words}. An chéad fhreagra: {answer}. An chéad fhuaim: {sound}.",
+  "ownCall": "Físghlao",
+  "ownCallNote": "Feiceann agus cloiseann suas le 4 dhuine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de.",
+  "callInvite": "Seol an cuireadh seo chuig na daoine eile. Oibríonn sé ar feadh 12 uair an chloig.",
+  "callPaste": "Greamaigh an cuireadh a fuair tú",
+  "callHangUp": "Croch suas",
+  "callMic": "Micreafón",
+  "callFlip": "Ceamara eile",
+  "callWaiting": "Níl aon duine eile anseo fós.",
+  "callConnecting": "Ag nascadh…",
+  "callFull": "Tá an glao seo lán. Ní féidir le níos mó ná 4 dhuine páirt a ghlacadh.",
+  "callOver": "Ní oibríonn an cuireadh seo a thuilleadh. Iarr ceann nua.",
+  "callNoWay": "Ní féidir leis na gléasanna teacht ar a chéile. Bain triail as nasc idirlín eile.",
+  "callNoDevice": "Ní féidir le CollabRater an ceamara ná an micreafón a úsáid. Ceadaigh iad i socruithe do ghléis. Is féidir leat na daoine eile a fheiceáil agus a chloisteáil fós.",
+  "callNotYet": "Tá ár bhfreastalaí de dhíth ar fhísghlaonna in CollabRater, agus níl sé ar siúl fós. Go dtí sin, úsáid Google Meet, Microsoft Teams nó Zoom.",
+  "callAsk": "Ionas gur féidir le daoine eile thú a fheiceáil i bhfísghlao. Ní choinníonn CollabRater aon phictiúr de."
 }
