@@ -37,7 +37,7 @@ class FakePc implements RTCPeerConnection {
   Future<void> dispose() async {}
   @override
   Future<RTCRtpTransceiver> addTransceiver({MediaStreamTrack? track, RTCRtpMediaType? kind, RTCRtpTransceiverInit? init}) async {
-    log.add('ready for ${kind!.name.substring(20).toLowerCase()}');
+    log.add('ready for ${kind == RTCRtpMediaType.RTCRtpMediaTypeAudio ? 'audio' : 'video'}');
     return _NoTransceiver();
   }
 
