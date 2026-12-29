@@ -17,7 +17,7 @@
 17|Mjesec
 18|Godina
 19|Prije nego počneš
-20|CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, poruke može pregledati osoba i možemo ih prijaviti policiji ili drugom tijelu. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.
+20|CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, bilježimo samo koje je vrste, nikad tvoje riječi. Tu bilješku može pregledati osoba i možemo obavijestiti policiju ili drugo tijelo. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.
 21|CollabRater je pružatelj usluge, a ne AI tvrtka. Ne naplaćujemo AI modele, a svaka AI tvrtka određuje vlastita ograničenja.
 22|Slažem se
 23|Koja je tvoja e-pošta?
@@ -663,3 +663,4 @@
 606|Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.
 607|Samo slike i dijagrami, kao datoteke
 608|Slika je kopirana. Sada je možeš zalijepiti.
+671|Bliski istok

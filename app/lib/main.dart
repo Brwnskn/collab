@@ -58,6 +58,10 @@ Future<void> main() async {
       unawaited(workspace.pay?.catchUp());
     });
   }
+  // Another person on the same device never sees the chats of the one before.
+  session.addListener(() {
+    if (session.account?.email case final who?) unawaited(workspace.openFor(who));
+  });
   final speech = Speech();
   final lock = testerKey.isEmpty ? null : TesterLock(store);
   runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: openingTime, lock: lock));

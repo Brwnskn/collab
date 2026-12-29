@@ -19,7 +19,7 @@
   "month": "Mēnesis",
   "year": "Gads",
   "noticeTitle": "Pirms sāc",
-  "safetyNotice": "CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, ziņas var izskatīt cilvēks, un mēs varam ziņot par tām policijai vai citai iestādei. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.",
+  "safetyNotice": "CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, mēs pierakstām tikai tā veidu, nekad tavus vārdus. Šo piezīmi var apskatīt cilvēks, un mēs varam informēt policiju vai citu iestādi. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.",
   "providerNotice": "CollabRater ir pakalpojuma sniedzējs, nevis MI uzņēmums. Mēs neprasām maksu par MI modeļiem, un katrs MI uzņēmums nosaka savus ierobežojumus.",
   "agree": "Piekrītu",
   "emailTitle": "Kāda ir tava e-pasta adrese?",
@@ -646,5 +646,6 @@
   "testSell": "Ieslēdz maksāšanu, lai redzētu ziņu",
   "askBack": "Pajautā vēlreiz: {ai}",
   "acceptIt": "Pieņemt šo atbildi",
-  "acceptedIt": "Tu pieņēmi šo atbildi"
+  "acceptedIt": "Tu pieņēmi šo atbildi",
+  "areaMideast": "Tuvie Austrumi"
 }

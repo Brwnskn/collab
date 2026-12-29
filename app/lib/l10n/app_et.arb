@@ -19,7 +19,7 @@
   "month": "Kuu",
   "year": "Aasta",
   "noticeTitle": "Enne alustamist",
-  "safetyNotice": "CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, võib inimene sõnumid üle vaadata ja me võime neist teatada politseile või muule asutusele. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.",
+  "safetyNotice": "CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, märgime üles ainult selle liigi, mitte kunagi sinu sõnu. Inimene võib seda märget vaadata ja me võime teavitada politseid või muud asutust. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.",
   "providerNotice": "CollabRater on teenusepakkuja, mitte TI-ettevõte. Me ei võta TI-mudelite eest raha ja iga TI-ettevõte seab oma piirangud.",
   "agree": "Nõustun",
   "emailTitle": "Mis on sinu e-posti aadress?",
@@ -646,5 +646,6 @@
   "testSell": "Lülita maksmine sisse, et sõnumit näha",
   "askBack": "Küsi uuesti: {ai}",
   "acceptIt": "Võta see vastus vastu",
-  "acceptedIt": "Võtsid selle vastuse vastu"
+  "acceptedIt": "Võtsid selle vastuse vastu",
+  "areaMideast": "Lähis-Ida"
 }

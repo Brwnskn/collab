@@ -19,7 +19,7 @@
   "month": "Mjesec",
   "year": "Godina",
   "noticeTitle": "Prije nego počneš",
-  "safetyNotice": "CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, poruke može pregledati osoba i možemo ih prijaviti policiji ili drugom tijelu. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.",
+  "safetyNotice": "CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, bilježimo samo koje je vrste, nikad tvoje riječi. Tu bilješku može pregledati osoba i možemo obavijestiti policiju ili drugo tijelo. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.",
   "providerNotice": "CollabRater je pružatelj usluge, a ne AI tvrtka. Ne naplaćujemo AI modele, a svaka AI tvrtka određuje vlastita ograničenja.",
   "agree": "Slažem se",
   "emailTitle": "Koja je tvoja e-pošta?",
@@ -646,5 +646,6 @@
   "testSell": "Uključi plaćanje da vidiš poruku",
   "askBack": "Pitaj ponovno: {ai}",
   "acceptIt": "Prihvati ovaj odgovor",
-  "acceptedIt": "Ovaj je odgovor prihvaćen"
+  "acceptedIt": "Ovaj je odgovor prihvaćen",
+  "areaMideast": "Bliski istok"
 }

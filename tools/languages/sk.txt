@@ -17,7 +17,7 @@
 17|Mesiac
 18|Rok
 19|Skôr než začneš
-20|CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Čety kontrolujeme kvôli bezpečnosti. Ak uvidíme vážne riziko, správy môže posúdiť človek a môžeme ich oznámiť polícii alebo inému úradu. CollabRater nie je tiesňová služba a nesleduje každý čet. Ak si v nebezpečenstve ty alebo niekto iný, zavolaj na miestnu tiesňovú linku.
+20|CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Čety kontrolujeme kvôli bezpečnosti. Ak uvidíme vážne riziko, zaznamenáme len jeho druh, nikdy tvoje slová. Tento záznam môže posúdiť človek a môžeme to oznámiť polícii alebo inému úradu. CollabRater nie je tiesňová služba a nesleduje každý čet. Ak si v nebezpečenstve ty alebo niekto iný, zavolaj na miestnu tiesňovú linku.
 21|CollabRater je poskytovateľ služby, nie firma vyvíjajúca AI. Za modely AI si nič neúčtujeme a každá firma s AI si určuje vlastné limity.
 22|Súhlasím
 23|Aký máš e-mail?
@@ -663,3 +663,4 @@
 606|Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.
 607|Iba obrázky a diagramy, ako súbory
 608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.
+671|Blízky východ

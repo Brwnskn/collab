@@ -19,7 +19,7 @@
   "month": "Kuukausi",
   "year": "Vuosi",
   "noticeTitle": "Ennen kuin aloitat",
-  "safetyNotice": "CollabRateria ei saa käyttää kenenkään uhkaamiseen eikä vahingon suunnitteluun tai aiheuttamiseen. Tarkistamme keskusteluja turvallisuuden vuoksi. Jos näemme vakavan riskin, ihminen voi lukea viestit, ja voimme ilmoittaa niistä poliisille tai muulle viranomaiselle. CollabRater ei ole hätäpalvelu eikä valvo jokaista keskustelua. Jos sinä tai joku muu on vaarassa, soita paikalliseen hätänumeroon.",
+  "safetyNotice": "CollabRateria ei saa käyttää kenenkään uhkaamiseen eikä vahingon suunnitteluun tai aiheuttamiseen. Tarkistamme keskusteluja turvallisuuden vuoksi. Jos näemme vakavan riskin, kirjaamme vain sen, millainen se on, emme koskaan sanojasi. Ihminen voi katsoa merkinnän, ja voimme ilmoittaa asiasta poliisille tai muulle viranomaiselle. CollabRater ei ole hätäpalvelu eikä valvo jokaista keskustelua. Jos sinä tai joku muu on vaarassa, soita paikalliseen hätänumeroon.",
   "providerNotice": "CollabRater on palveluntarjoaja, ei tekoäly-yritys. Emme veloita tekoälymalleista, ja jokainen tekoäly-yritys asettaa omat rajansa.",
   "agree": "Hyväksyn",
   "emailTitle": "Mikä on sähköpostiosoitteesi?",
@@ -646,5 +646,6 @@
   "testSell": "Laita maksaminen päälle, niin näet viestin",
   "askBack": "Kysy uudelleen: {ai}",
   "acceptIt": "Hyväksy tämä vastaus",
-  "acceptedIt": "Hyväksyit tämän vastauksen"
+  "acceptedIt": "Hyväksyit tämän vastauksen",
+  "areaMideast": "Lähi-itä"
 }

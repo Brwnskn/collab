@@ -50,6 +50,7 @@ CHECKS = [
     ('A button to accept the answer that counts', has('app/lib/screen.dart', r"accept-")),
     ('The same suggestion is asked only once', has('app/lib/workspace.dart', r'_fresh\(c, proposals\)')),
     ('Grok and MiniMax are understood when they refuse a key', has('app/lib/ai.dart', r'2049')),
+    ('Every build uses the same parts', lambda r: (r / 'app/pubspec.lock').exists() and 'flutter: 3.50.4' in (r / 'codemagic.yaml').read_text() and not any('-b stable' in p.read_text() for p in (r / '.github/workflows').glob('*.yml'))),
     ('Only you can mark a line as done', has('tools/check_done.py', r'.')),
 ]
 old, new = Path(sys.argv[1]), Path(sys.argv[2])

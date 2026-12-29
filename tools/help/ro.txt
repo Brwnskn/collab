@@ -69,7 +69,7 @@ Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Ap
 Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
 Când două IA-uri de la masă seamănă, aplicația face unul mai deschis și unul mai închis. Dacă sunt trei sau mai multe, îți cere să alegi altă culoare pentru unul dintre ele. Când ieși din conversație, fiecare IA revine la culoarea lui.
 ## Adaugă sau elimină un IA
-Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are opt.
+Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are câte vrei.
 ## Cele patru butoane de sub numele unui IA
 Deschide meniul și apasă pe numele unui IA sub Masa rotundă. Apar patru butoane. Le vezi și când deschizi caseta unui IA.
 Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
@@ -94,14 +94,14 @@ SEA-LION v4: limbi, uz general. Exemplu: scrierea în thailandeză, indoneziană
 Acestea sunt puncte forte generale, nu promisiuni. Orice IA poate greși, așa că verifică ce contează.
 În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
 ## IA-uri cu cheie gratuită
-Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. În Statele Unite poți obține chei gratuite pentru Gemini, GPT-OSS 20B și Mistral Small. În Europa, Regatul Unit și Elveția sunt GPT-OSS 20B și Mistral Small. În Asia de Sud-Est există și SEA-LION. Lista din Alege-ți IA-urile mai are zece. Fiecare este marcat cu Gratuit.
+Fiecare IA are nevoie de o cheie, iar unele companii o dau gratuit. „Alege-ți IA-urile” le arată pe toate în lista gratuită, pe regiuni. În Europa, Regatul Unit și Elveția, Google nu dă o cheie gratuită pentru asta, așa că acolo Gemini este în lista cu plată.
 Cheile gratuite au limite stabilite de companie. Când una se epuizează, așteaptă sau folosește alt IA.
-Google și Mistral pot folosi ce scrii cu o cheie gratuită ca să-și îmbunătățească IA-urile. Nu le trimite nimic privat.
+Google poate folosi ce scrii cu o cheie gratuită ca să-și îmbunătățească IA-urile. Nu-i trimite nimic privat.
 ## IA-uri plătite
 ChatGPT, Claude și Perplexity îți cer bani pentru ce folosești cu cheia ta. În Europa, Regatul Unit și Elveția face asta și Gemini. Plătești direct acelei companii. CollabRater nu adaugă nimic la acea factură. Și majoritatea celorlalte IA-uri din listă costă bani.
 ## Alege-ți IA-urile
 Apasă pe Alege-ți IA-urile sub Masa rotundă. Din lateral intră o listă. Sus, bifează IA-urile pe care le vrei la masă.
-Sub ele sunt toate celelalte IA-uri. Apasă pe o regiune ca să vezi doar IA-urile de acolo. Activează Doar cu cheie gratuită ca să le vezi doar pe cele gratuite.
+Sub ele sunt toate celelalte IA-uri. Apasă pe o regiune ca să vezi doar IA-urile de acolo. Cele gratuite sunt sus, iar cele cu plată jos.
 Apasă pe un IA, ia-i cheia, lipește-o și apasă pe Testează și salvează. Dacă masa e plină, elimină mai întâi alt IA.
 CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventualele costuri sunt între tine și acea companie.
 ## Adaugă orice IA
@@ -127,7 +127,7 @@ CollabRater testează cheia înainte să o salveze.
 ## De unde iei fiecare cheie
 Gemini: aistudio.google.com/apikey. Gratuit în afara Europei, Regatului Unit și Elveției.
 GPT-OSS 20B: console.groq.com/keys. Gratuit. Compania este Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratuit, dar îți cere numărul de telefon.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratuit, cu autentificare Google.
 ChatGPT: platform.openai.com/api-keys. Plătești companiei OpenAI.
 Claude: platform.claude.com/settings/keys. Plătești companiei Anthropic.
@@ -383,7 +383,7 @@ Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai 
 ## Cum se socotește timpul activ
 Timpul curge cât conversezi, o singură dată pentru toate. O oră cu treizeci de boți este tot o oră. Se oprește când nu s-a întâmplat nimic timp de 10 minute. Citirea conversațiilor și planurilor vechi este mereu posibilă, chiar și când orele s-au terminat.
 ## Ce îți oferă abonamentul plătit
-Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi, nici reclame și are loc pentru opt IA-uri la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
+Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi, nici reclame și are loc pentru oricâte IA-uri vrei la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
 ## Renunță la abonament
 Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
 

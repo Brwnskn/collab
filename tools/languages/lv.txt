@@ -17,7 +17,7 @@
 17|Mēnesis
 18|Gads
 19|Pirms sāc
-20|CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, ziņas var izskatīt cilvēks, un mēs varam ziņot par tām policijai vai citai iestādei. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.
+20|CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, mēs pierakstām tikai tā veidu, nekad tavus vārdus. Šo piezīmi var apskatīt cilvēks, un mēs varam informēt policiju vai citu iestādi. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.
 21|CollabRater ir pakalpojuma sniedzējs, nevis MI uzņēmums. Mēs neprasām maksu par MI modeļiem, un katrs MI uzņēmums nosaka savus ierobežojumus.
 22|Piekrītu
 23|Kāda ir tava e-pasta adrese?
@@ -663,3 +663,4 @@
 606|Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.
 607|Tikai attēli un diagrammas, kā faili
 608|Attēls ir nokopēts. Tagad vari to ielīmēt.
+671|Tuvie Austrumi

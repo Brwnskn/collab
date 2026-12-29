@@ -69,7 +69,7 @@ Malé obličeje nahoře mají stejné barvy. Jsou nakreslené, nejsou to skuteč
 Chceš-li změnit barvu AI, otevři nabídku, klepni na jméno AI pod Kulatým stolem, klepni na Barva a vyber jednu ze 160. Chceš-li vidět barvu každého chatbota, otevři nabídku, klepni na Více a pak na Barvy chatbotů. Zprávy, které už napsala, si nechají barvu, kterou měly.
 Když si jsou dvě AI u stolu podobné, aplikace jednu zesvětlí a druhou ztmaví. U tří a více tě požádá, ať pro jednu z nich vybereš jinou barvu. Když z chatu odejdeš, každá AI dostane zpět svou vlastní barvu.
 ## Přidání nebo odebrání AI
-Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. AI bez klíče potřebuje nejdřív svůj klíč. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif osm.
+Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. AI bez klíče potřebuje nejdřív svůj klíč. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif tolik, kolik chceš.
 ## Čtyři tlačítka pod jménem AI
 Otevři nabídku a klepni na jméno AI pod Kulatým stolem. Rozbalí se čtyři tlačítka. Uvidíš je i po otevření rámečku AI.
 Pokyny: řekni AI, jaký má v tomto chatu úkol.
@@ -94,14 +94,14 @@ SEA-LION v4: jazyky, obecné použití. Příklad: psát thajsky, indonésky neb
 Jsou to obecné silné stránky, ne sliby. Každá AI se může mýlit, proto ověřuj, na čem záleží.
 V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.
 ## AI s klíčem zdarma
-Každá AI potřebuje klíč a některé firmy ho dávají zdarma. Ve Spojených státech můžeš získat klíče zdarma pro Gemini, GPT-OSS 20B a Mistral Small. V Evropě, Spojeném království a Švýcarsku jsou to GPT-OSS 20B a Mistral Small. V jihovýchodní Asii je k dispozici i SEA-LION. V seznamu Vyber si AI je jich dalších deset. Každá má označení Zdarma.
+Každá AI potřebuje klíč a některé firmy ho dávají zdarma. „Vyber si AI“ je ukáže všechny v bezplatném seznamu podle oblastí. V Evropě, Spojeném království a Švýcarsku k tomu Google klíč zdarma nedává, proto je tam Gemini v placeném seznamu.
 Klíče zdarma mají limity, které určuje firma. Když se některý vyčerpá, počkej nebo použij jinou AI.
-Google a Mistral mohou to, co píšeš s klíčem zdarma, použít ke zlepšení svých AI. Neposílej jim nic soukromého.
+Google může to, co píšeš s klíčem zdarma, použít ke zlepšení svých AI. Neposílej mu nic soukromého.
 ## Placené AI
 ChatGPT, Claude a Perplexity ti účtují, co s jejich klíčem využiješ. V Evropě, Spojeném království a Švýcarsku to dělá i Gemini. Platíš přímo té firmě. CollabRater k tomuto účtu nic nepřidává. Většina ostatních AI v seznamu také stojí peníze.
 ## Vyber si AI
 Klepni pod Kulatým stolem na Vyber si AI. Z boku se vysune seznam. Nahoře zaškrtni AI, které chceš mít u stolu.
-Pod nimi jsou všechny ostatní AI. Klepni na oblast a uvidíš jen AI odtamtud. Zapni Jen s klíčem zdarma a uvidíš jen ty zdarma.
+Pod nimi jsou všechny ostatní AI. Klepni na oblast a uvidíš jen AI odtamtud. Bezplatné jsou nahoře a placené dole.
 Klepni na AI, získej její klíč, vlož ho a klepni na Vyzkoušet a uložit. Je-li stůl plný, nejdřív odeber jinou AI.
 CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné poplatky jsou mezi tebou a tou firmou.
 ## Přidat jakoukoli AI
@@ -127,7 +127,7 @@ CollabRater klíč vyzkouší, než ho uloží.
 ## Kde získáš jednotlivé klíče
 Gemini: aistudio.google.com/apikey. Zdarma mimo Evropu, Spojené království a Švýcarsko.
 GPT-OSS 20B: console.groq.com/keys. Zdarma. Firma se jmenuje Groq.
-Mistral Small: console.mistral.ai/api-keys. Zdarma, ale chce tvoje telefonní číslo.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Zdarma, s přihlášením přes Google.
 ChatGPT: platform.openai.com/api-keys. Platíš firmě OpenAI.
 Claude: platform.claude.com/settings/keys. Platíš firmě Anthropic.
@@ -383,7 +383,7 @@ Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně
 ## Jak se počítá aktivní čas
 Čas se počítá, když chatuješ, jednou za všechno. Hodina se třiceti boty je pořád jedna hodina. Zastaví se, když se 10 minut nic neděje. Číst staré chaty a plány můžeš vždy, i když hodiny došly.
 ## Co ti dává placený tarif
-Placený tarif nemá časový limit, denní strop 20 zpráv ani reklamy a u stolu má místo pro osm AI místo tří. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
+Placený tarif nemá časový limit, denní strop 20 zpráv ani reklamy a u stolu má místo pro tolik AI, kolik chceš, místo tří. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
 ## Zrušení
 Zruš tarif v obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce. Smazání účtu CollabRater platby v obchodě nezastaví, proto to nejdřív zruš tam.
 

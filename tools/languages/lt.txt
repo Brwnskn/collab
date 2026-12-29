@@ -17,7 +17,7 @@
 17|Mėnuo
 18|Metai
 19|Prieš pradedant
-20|CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, žinutes gali peržiūrėti žmogus, ir galime apie jas pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.
+20|CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, užsirašysime tik jo rūšį, niekada tavo žodžių. Šį įrašą gali peržiūrėti žmogus, ir galime apie tai pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.
 21|CollabRater yra paslaugos teikėjas, o ne DI įmonė. Už DI modelius mokesčio neimame, o kiekviena DI įmonė nustato savo ribas.
 22|Sutinku
 23|Koks tavo el. paštas?
@@ -663,3 +663,4 @@
 606|Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.
 607|Tik paveikslėliai ir schemos, kaip failai
 608|Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti.
+671|Artimieji Rytai

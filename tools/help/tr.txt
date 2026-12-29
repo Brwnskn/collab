@@ -69,7 +69,7 @@ Her yapay zekânın kendi rengi vardır. Kutusunun ve mesajlarının arkasında 
 Bir yapay zekânın rengini değiştirmek için menüyü aç, Yuvarlak Masa’nın altında adına dokun, Renk’e dokun ve 160 renkten birini seç. Her sohbet botunun rengini görmek için menüyü aç, Diğer’e, sonra Sohbet botu renkleri’ne dokun. Daha önce yazdığı mesajlar eski renginde kalır.
 Masadaki iki yapay zekâ birbirine benziyorsa uygulama birini daha açık, diğerini daha koyu yapar. Üç veya daha fazlaysa birine başka bir renk seçmeni ister. Sohbetten çıktığında her yapay zekâ kendi rengine döner.
 ## Yapay zekâ ekle veya çıkar
-Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Ücretsiz planda yapay zekâlar için üç, ücretli planda sekiz yer vardır.
+Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Ücretsiz planda yapay zekâlar için üç, ücretli planda istediğin kadar yer vardır.
 ## Yapay zekânın adının altındaki dört düğme
 Menüyü aç ve Yuvarlak Masa’nın altında bir yapay zekânın adına dokun. Dört düğme açılır. Yapay zekânın kutusunu açtığında da bunları görürsün.
 Talimatlar: yapay zekâya bu sohbetteki işinin ne olduğunu söyle.
@@ -94,14 +94,14 @@ SEA-LION v4: diller, genel kullanım. Örnek: Tayca, Endonezce veya Vietnamca ya
 Bunlar genel güçlü yanlardır, söz değildir. Her yapay zekâ yanılabilir, bu yüzden önemli olanı kontrol et.
 Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.
 ## Ücretsiz anahtarlı yapay zekâlar
-Her yapay zekânın bir anahtara ihtiyacı vardır ve bazı şirketler bunu ücretsiz verir. Amerika Birleşik Devletleri’nde Gemini, GPT-OSS 20B ve Mistral Small için ücretsiz anahtar alabilirsin. Avrupa’da, Birleşik Krallık’ta ve İsviçre’de bunlar GPT-OSS 20B ve Mistral Small’dur. Güneydoğu Asya’da SEA-LION da vardır. Yapay zekâlarını seç listesinde on tane daha var. Her birinde Ücretsiz yazar.
+Her yapay zekânın bir anahtara ihtiyacı vardır ve bazı şirketler bunu ücretsiz verir. “Yapay zekâlarını seç” hepsini ücretsiz listede bölgeye göre gösterir. Google Avrupa’da, Birleşik Krallık’ta ve İsviçre’de bunun için ücretsiz anahtar vermez, bu yüzden Gemini orada ücretli listededir.
 Ücretsiz anahtarların, şirketin belirlediği sınırları vardır. Biri tükendiğinde bekle veya başka bir yapay zekâ kullan.
-Google ve Mistral, ücretsiz anahtarla yazdıklarını kendi yapay zekâlarını geliştirmek için kullanabilir. Onlara özel hiçbir şey gönderme.
+Google, ücretsiz anahtarla yazdıklarını kendi yapay zekâlarını geliştirmek için kullanabilir. Ona özel hiçbir şey gönderme.
 ## Ücretli yapay zekâlar
 ChatGPT, Claude ve Perplexity, anahtarında kullandığın kadar senden ücret alır. Avrupa’da, Birleşik Krallık’ta ve İsviçre’de Gemini de alır. O şirkete doğrudan ödersin. CollabRater bu faturaya hiçbir şey eklemez. Listedeki diğer yapay zekâların çoğu da ücretlidir.
 ## Yapay zekâlarını seç
 Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun. Yandan bir liste açılır. En üstte, masada istediğin yapay zekâları işaretle.
-Onların altında diğer bütün yapay zekâlar var. Yalnızca oradan gelenleri görmek için bir bölgeye dokun. Yalnızca ücretsizleri görmek için Yalnızca ücretsiz anahtarlılar seçeneğini aç.
+Onların altında diğer bütün yapay zekâlar var. Yalnızca oradan gelenleri görmek için bir bölgeye dokun. Ücretsizler üstte, ücretliler alttadır.
 Bir yapay zekâya dokun, anahtarını al, yapıştır ve Test et ve kaydet düğmesine dokun. Masa doluysa önce başka bir yapay zekâyı çıkar.
 CollabRater bir yapay zekâ şirketi değildir ve yapay zekâ hizmetleri için ödeme yapmaz. Olası ücretler seninle o şirket arasındadır.
 ## Herhangi bir yapay zekâ ekle
@@ -127,7 +127,7 @@ CollabRater anahtarı kaydetmeden önce test eder.
 ## Her anahtar nereden alınır
 Gemini: aistudio.google.com/apikey. Avrupa, Birleşik Krallık ve İsviçre dışında ücretsiz.
 GPT-OSS 20B: console.groq.com/keys. Ücretsiz. Şirketin adı Groq.
-Mistral Small: console.mistral.ai/api-keys. Ücretsiz ama telefon numaranı ister.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Ücretsiz, Google ile giriş yaparak.
 ChatGPT: platform.openai.com/api-keys. OpenAI’a ödersin.
 Claude: platform.claude.com/settings/keys. Anthropic’e ödersin.
@@ -383,7 +383,7 @@ Mesaj kutusunun altındaki kutu, beş veya daha az mesaj kaldığında ve bir sa
 ## Etkin süre nasıl sayılır
 Süre, sen sohbet ederken herkes için bir kez sayılır. Otuz botla geçen bir saat yine bir saattir. 10 dakika boyunca hiçbir şey olmadığında duraklar. Saatlerin bitmiş olsa bile eski sohbetleri ve planları her zaman okuyabilirsin.
 ## Ücretli plan sana ne verir
-Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur, reklam yoktur ve masada üç yerine sekiz yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
+Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur, reklam yoktur ve masada üç yerine istediğin kadar yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
 ## İptal et
 Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
 

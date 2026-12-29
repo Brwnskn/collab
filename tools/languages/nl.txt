@@ -17,7 +17,7 @@
 17|Maand
 18|Jaar
 19|Voordat je begint
-20|Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, kan een persoon de berichten bekijken, en we kunnen ze melden bij de politie of een andere instantie. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.
+20|Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, noteren we alleen wat voor risico het is, nooit je woorden. Een persoon kan die notitie bekijken, en we kunnen de politie of een andere instantie inlichten. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.
 21|CollabRater is een dienstverlener, geen AI-bedrijf. We rekenen niets voor de AI-modellen, en elk AI-bedrijf bepaalt zijn eigen limieten.
 22|Ik ga akkoord
 23|Wat is je e-mailadres?
@@ -667,3 +667,4 @@
 606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
 607|Alleen de afbeeldingen en diagrammen, als bestanden
 608|De afbeelding is gekopieerd. Je kunt die nu plakken.
+671|Midden-Oosten

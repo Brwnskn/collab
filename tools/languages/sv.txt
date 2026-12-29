@@ -17,7 +17,7 @@
 17|Månad
 18|År
 19|Innan du börjar
-20|Du får inte använda CollabRater för att hota någon eller för att planera eller orsaka skada. Vi kontrollerar chattar av säkerhetsskäl. Om vi ser en allvarlig risk kan en person granska meddelandena, och vi kan anmäla dem till polisen eller en annan myndighet. CollabRater är ingen larmtjänst och övervakar inte alla chattar. Om du eller någon annan är i fara, ring det lokala nödnumret.
+20|Du får inte använda CollabRater för att hota någon eller för att planera eller orsaka skada. Vi kontrollerar chattar av säkerhetsskäl. Om vi ser en allvarlig risk antecknar vi bara vilken sorts risk det är, aldrig dina ord. En person kan titta på anteckningen, och vi kan underrätta polisen eller en annan myndighet. CollabRater är ingen larmtjänst och övervakar inte alla chattar. Om du eller någon annan är i fara, ring det lokala nödnumret.
 21|CollabRater är en tjänsteleverantör, inte ett AI-företag. Vi tar inte betalt för AI-modellerna, och varje AI-företag sätter sina egna gränser.
 22|Jag godkänner
 23|Vad har du för e-postadress?
@@ -663,3 +663,4 @@
 606|Det finns inga bilder än. Bilder du lägger till och bilder som AI:erna gör visas här.
 607|Bara bilder och diagram, som filer
 608|Bilden är kopierad. Du kan klistra in den nu.
+671|Mellanöstern

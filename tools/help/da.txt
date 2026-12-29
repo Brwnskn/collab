@@ -69,7 +69,7 @@ De små ansigter øverst har de samme farver. De er tegnede, ikke rigtige mennes
 Vil du ændre en AI’s farve, så åbn menuen, tryk på AI’ens navn under Det runde bord, tryk på Farve, og vælg en af de 160. Vil du se hver chatbots farve, så åbn menuen, tryk på Mere og derefter på Chatbotfarver. Beskeder, den allerede har skrevet, beholder den farve, de havde.
 Når to AI’er ved bordet ligner hinanden, gør appen den ene lysere og den anden mørkere. Er der tre eller flere, beder den dig vælge en anden farve til en af dem. Når du forlader chatten, får hver AI sin egen farve igen.
 ## Tilføj eller fjern en AI
-Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. En AI uden nøgle skal først have sin nøgle. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har otte.
+Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. En AI uden nøgle skal først have sin nøgle. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. Det gratis abonnement har tre pladser til AI’er, og det betalte har så mange, du vil.
 ## De fire knapper under en AI’s navn
 Åbn menuen, og tryk på en AI’s navn under Det runde bord. Så kommer der fire knapper frem. Du ser dem også, når du åbner en AI’s boks.
 Instruktioner: fortæl AI’en, hvad dens opgave er i denne chat.
@@ -94,14 +94,14 @@ SEA-LION v4: sprog, almindelig brug. Eksempel: skrive på thai, indonesisk eller
 Det er generelle styrker, ikke løfter. Enhver AI kan tage fejl, så tjek det, der betyder noget.
 Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 ## AI’er med en gratis nøgle
-Hver AI skal bruge en nøgle, og nogle firmaer giver en gratis. I USA kan du få gratis nøgler til Gemini, GPT-OSS 20B og Mistral Small. I Europa, Storbritannien og Schweiz er det GPT-OSS 20B og Mistral Small. I Sydøstasien er der også SEA-LION. Listen under Vælg dine AI’er har ti til. Hver af dem er mærket Gratis.
+Hver AI skal have en nøgle, og nogle firmaer giver en gratis. „Vælg dine AI’er“ viser dem alle på den gratis liste, efter område. Google giver ingen gratis nøgle til dette i Europa, Storbritannien og Schweiz, så dér står Gemini på betalingslisten.
 Gratis nøgler har grænser, som firmaet sætter. Når en er brugt op, så vent, eller brug en anden AI.
-Google og Mistral kan bruge det, du skriver med en gratis nøgle, til at forbedre deres AI’er. Send dem ikke noget privat.
+Google kan bruge det, du skriver med en gratis nøgle, til at forbedre sine AI’er. Send ikke noget privat til Google.
 ## Betalte AI’er
 ChatGPT, Claude og Perplexity tager betaling for det, du bruger på din nøgle. Det gør Gemini også i Europa, Storbritannien og Schweiz. Du betaler det firma direkte. CollabRater lægger ikke noget oven i den regning. De fleste andre AI’er på listen koster også penge.
 ## Vælg dine AI’er
 Tryk på Vælg dine AI’er under Det runde bord. En liste glider ind fra siden. Sæt øverst kryds ved de AI’er, du vil have ved bordet.
-Under dem er alle de andre AI’er. Tryk på et område for kun at se AI’erne derfra. Slå Kun med en gratis nøgle til for kun at se de gratis.
+Under dem er alle de andre AI’er. Tryk på et område for kun at se AI’erne derfra. De gratis står øverst, og betalings-AI’erne står nederst.
 Tryk på en AI, hent dens nøgle, indsæt den, og tryk på Test og gem. Er bordet fuldt, så fjern først en anden AI.
 CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udgifter er mellem dig og det firma.
 ## Tilføj en hvilken som helst AI
@@ -127,7 +127,7 @@ CollabRater tester nøglen, før den gemmes.
 ## Hvor du får hver nøgle
 Gemini: aistudio.google.com/apikey. Gratis uden for Europa, Storbritannien og Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Firmaet hedder Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratis, men de beder om dit telefonnummer.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratis, med Google-login.
 ChatGPT: platform.openai.com/api-keys. Du betaler OpenAI.
 Claude: platform.claude.com/settings/keys. Du betaler Anthropic.
@@ -383,7 +383,7 @@ Boksen under beskedfeltet advarer dig, når der er fem beskeder eller færre til
 ## Sådan tælles aktiv tid
 Tiden tæller, mens du chatter, én gang for det hele. En time med tredive botter er stadig én time. Den holder pause, når der ikke er sket noget i 10 minutter. Du kan altid læse gamle chats og planer, også når timerne er brugt op.
 ## Hvad det betalte abonnement giver dig
-Det betalte abonnement har ingen tidsgrænse, intet dagligt loft på 20 beskeder, ingen annoncer og plads til otte AI’er ved bordet i stedet for tre. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
+Det betalte abonnement har ingen tidsgrænse, intet dagligt loft på 20 beskeder, ingen annoncer og plads til så mange AI’er ved bordet, du vil, i stedet for tre. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
 ## Opsig
 Opsig i den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter. Butikkens betalinger stopper ikke, fordi du sletter din CollabRater-konto, så opsig dér først.
 

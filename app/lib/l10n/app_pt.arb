@@ -19,7 +19,7 @@
   "month": "Mês",
   "year": "Ano",
   "noticeTitle": "Antes de começares",
-  "safetyNotice": "Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, uma pessoa pode rever as mensagens, e podemos comunicá-las à polícia ou a outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.",
+  "safetyNotice": "Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, anotamos apenas de que tipo é, nunca as tuas palavras. Uma pessoa pode ver essa nota, e podemos avisar a polícia ou outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.",
   "providerNotice": "O CollabRater é um prestador de serviços, não uma empresa de IA. Não cobramos pelos modelos de IA, e cada empresa de IA define os seus próprios limites.",
   "agree": "Aceito",
   "emailTitle": "Qual é o teu e-mail?",
@@ -646,5 +646,6 @@
   "testSell": "Ligar o pagamento para ver a mensagem",
   "askBack": "Questionar {ai}",
   "acceptIt": "Aceitar esta resposta",
-  "acceptedIt": "Aceitaste esta resposta"
+  "acceptedIt": "Aceitaste esta resposta",
+  "areaMideast": "Médio Oriente"
 }

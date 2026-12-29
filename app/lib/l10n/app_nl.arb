@@ -19,7 +19,7 @@
   "month": "Maand",
   "year": "Jaar",
   "noticeTitle": "Voordat je begint",
-  "safetyNotice": "Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, kan een persoon de berichten bekijken, en we kunnen ze melden bij de politie of een andere instantie. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.",
+  "safetyNotice": "Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, noteren we alleen wat voor risico het is, nooit je woorden. Een persoon kan die notitie bekijken, en we kunnen de politie of een andere instantie inlichten. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.",
   "providerNotice": "CollabRater is een dienstverlener, geen AI-bedrijf. We rekenen niets voor de AI-modellen, en elk AI-bedrijf bepaalt zijn eigen limieten.",
   "agree": "Ik ga akkoord",
   "emailTitle": "Wat is je e-mailadres?",
@@ -646,5 +646,6 @@
   "testSell": "Zet betalen aan om het bericht te zien",
   "askBack": "{ai} verder vragen",
   "acceptIt": "Dit antwoord aannemen",
-  "acceptedIt": "Je hebt dit antwoord aangenomen"
+  "acceptedIt": "Je hebt dit antwoord aangenomen",
+  "areaMideast": "Midden-Oosten"
 }

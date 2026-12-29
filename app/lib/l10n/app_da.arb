@@ -19,7 +19,7 @@
   "month": "Måned",
   "year": "År",
   "noticeTitle": "Før du begynder",
-  "safetyNotice": "Du må ikke bruge CollabRater til at true nogen eller til at planlægge eller forvolde skade. Vi tjekker chats af hensyn til sikkerheden. Hvis vi ser en alvorlig risiko, kan et menneske gennemgå beskederne, og vi kan melde dem til politiet eller en anden myndighed. CollabRater er ikke en alarmtjeneste og overvåger ikke alle chats. Hvis du eller en anden er i fare, så ring til det lokale alarmnummer.",
+  "safetyNotice": "Du må ikke bruge CollabRater til at true nogen eller til at planlægge eller forvolde skade. Vi tjekker chats af hensyn til sikkerheden. Hvis vi ser en alvorlig risiko, noterer vi kun, hvilken slags det er, aldrig dine ord. Et menneske kan se på notatet, og vi kan underrette politiet eller en anden myndighed. CollabRater er ikke en alarmtjeneste og overvåger ikke alle chats. Hvis du eller en anden er i fare, så ring til det lokale alarmnummer.",
   "providerNotice": "CollabRater er en tjenesteudbyder, ikke et AI-firma. Vi tager ikke betaling for AI-modellerne, og hvert AI-firma sætter sine egne grænser.",
   "agree": "Jeg accepterer",
   "emailTitle": "Hvad er din e-mail?",
@@ -646,5 +646,6 @@
   "testSell": "Slå betaling til for at se beskeden",
   "askBack": "Spørg {ai} igen",
   "acceptIt": "Godtag dette svar",
-  "acceptedIt": "Du har godtaget dette svar"
+  "acceptedIt": "Du har godtaget dette svar",
+  "areaMideast": "Mellemøsten"
 }

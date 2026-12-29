@@ -69,7 +69,7 @@ De kleine gezichten bovenaan hebben dezelfde kleuren. Het zijn tekeningen, geen 
 Wil je de kleur van een AI veranderen, open dan het menu, tik op de naam van de AI onder Ronde tafel, tik op Kleur en kies een van de 160. Wil je de kleur van elke chatbot zien, open dan het menu en tik op Meer en daarna op Chatbotkleuren. Berichten die de AI al heeft geschreven, houden de kleur die ze hadden.
 Als twee AI’s aan tafel op elkaar lijken, maakt de app de ene lichter en de andere donkerder. Bij drie of meer vraagt de app je om voor een ervan een andere kleur te kiezen. Als je de chat verlaat, krijgt elke AI de eigen kleur terug.
 ## Een AI toevoegen of weghalen
-Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er acht.
+Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er zoveel als je wilt.
 ## De vier knoppen onder de naam van een AI
 Open het menu en tik op de naam van een AI onder Ronde tafel. Er verschijnen vier knoppen. Je ziet ze ook als je het vak van een AI opent.
 Instructies: vertel de AI wat de taak in deze chat is.
@@ -94,14 +94,14 @@ SEA-LION v4: talen, algemeen gebruik. Voorbeeld: schrijven in het Thais, Indones
 Dit zijn algemene sterke punten, geen beloftes. Elke AI kan het mis hebben, dus controleer wat belangrijk is.
 Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.
 ## AI’s met een gratis sleutel
-Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. In de Verenigde Staten kun je gratis sleutels krijgen voor Gemini, GPT-OSS 20B en Mistral Small. In Europa, het Verenigd Koninkrijk en Zwitserland zijn dat GPT-OSS 20B en Mistral Small. In Zuidoost-Azië is er ook SEA-LION. In de lijst onder Kies je AI’s staan er nog tien. Bij elk staat Gratis.
+Elke AI heeft een sleutel nodig, en sommige bedrijven geven die gratis. “Kies je AI’s” toont ze allemaal in de gratis lijst, per regio. Google geeft hiervoor geen gratis sleutel in Europa, het VK en Zwitserland, dus daar staat Gemini in de betaalde lijst.
 Gratis sleutels hebben limieten die het bedrijf bepaalt. Is er een op, wacht dan of gebruik een andere AI.
-Google en Mistral mogen wat je met een gratis sleutel typt gebruiken om hun AI’s te verbeteren. Stuur ze niets wat privé is.
+Google mag wat je met een gratis sleutel typt gebruiken om zijn AI’s te verbeteren. Stuur Google niets wat privé is.
 ## Betaalde AI’s
 ChatGPT, Claude en Perplexity rekenen kosten voor wat je met je sleutel gebruikt. In Europa, het Verenigd Koninkrijk en Zwitserland doet Gemini dat ook. Je betaalt dat bedrijf rechtstreeks. CollabRater doet niets boven op die rekening. De meeste andere AI’s in de lijst kosten ook geld.
 ## Kies je AI’s
 Tik op Kies je AI’s onder Ronde tafel. Vanaf de zijkant schuift een lijst binnen. Vink bovenaan de AI’s aan die je aan tafel wilt.
-Daaronder staan alle andere AI’s. Tik op een regio om alleen de AI’s daarvandaan te zien. Zet Alleen met een gratis sleutel aan om alleen de gratis AI’s te zien.
+Daaronder staan alle andere AI’s. Tik op een regio om alleen de AI’s daarvandaan te zien. De gratis AI’s staan bovenaan en de betaalde eronder.
 Tik op een AI, haal de sleutel op, plak die en tik op Testen en opslaan. Is de tafel vol, haal dan eerst een andere AI weg.
 CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele kosten zijn tussen jou en dat bedrijf.
 ## Een andere AI toevoegen
@@ -127,7 +127,7 @@ CollabRater test de sleutel voordat die wordt opgeslagen.
 ## Waar je elke sleutel krijgt
 Gemini: aistudio.google.com/apikey. Gratis buiten Europa, het Verenigd Koninkrijk en Zwitserland.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Het bedrijf is Groq.
-Mistral Small: console.mistral.ai/api-keys. Gratis, maar er wordt om je telefoonnummer gevraagd.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Gratis, met inloggen via Google.
 ChatGPT: platform.openai.com/api-keys. Je betaalt OpenAI.
 Claude: platform.claude.com/settings/keys. Je betaalt Anthropic.
@@ -383,7 +383,7 @@ Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder o
 ## Hoe actieve tijd wordt geteld
 De tijd telt terwijl je chat, één keer voor alles. Een uur met dertig bots is nog steeds één uur. De tijd pauzeert als er 10 minuten niets is gebeurd. Oude chats en plannen lezen kan altijd, ook als de uren op zijn.
 ## Wat je krijgt met het betaalde abonnement
-Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten, geen advertenties en plaats voor acht AI’s aan tafel in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
+Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten, geen advertenties en plaats voor zoveel AI’s aan tafel als je wilt in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
 ## Opzeggen
 Zeg op in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand. Als je je CollabRater-account verwijdert, stoppen de betalingen van de winkel niet, dus zeg eerst daar op.
 

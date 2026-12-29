@@ -158,10 +158,14 @@ class _SetupPageState extends State<SetupPage> {
         Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
         Text(t.aisDifferBody),
         Text(t.aisCare, style: soft(context)),
-        heading(context, t.freeKeys),
-        for (final a in w.freeKey) _key(t, a, free: true),
-        heading(context, t.paidKeys),
-        for (final a in w.ownKey) _key(t, a, free: false),
+        // The same two lists as under Choose your AIs, by region.
+        for (final free in [true, false]) ...[
+          heading(context, free ? t.freeKeys : t.paidKeys),
+          for (final MapEntry(key: area, value: ais) in w.byRegion(free: free, all: true).entries) ...[
+            AreaBand(area, ais.length),
+            for (final a in ais) _key(t, a, free: free),
+          ],
+        ],
         if (!w.hasAnyKey) Text(t.needKeyFirst, style: soft(context)),
       ];
 

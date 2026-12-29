@@ -17,7 +17,7 @@
 17|Mesec
 18|Leto
 19|Preden začneš
-20|CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Klepete preverjamo zaradi varnosti. Če opazimo resno tveganje, lahko sporočila pregleda človek in jih lahko prijavimo policiji ali drugemu organu. CollabRater ni služba za nujno pomoč in ne spremlja vsakega klepeta. Če si ti ali kdo drug v nevarnosti, pokliči lokalno številko za klic v sili.
+20|CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Klepete preverjamo zaradi varnosti. Če opazimo resno tveganje, zabeležimo samo, kakšne vrste je, nikoli tvojih besed. To zabeležko lahko pregleda človek in lahko obvestimo policijo ali drug organ. CollabRater ni služba za nujno pomoč in ne spremlja vsakega klepeta. Če si ti ali kdo drug v nevarnosti, pokliči lokalno številko za klic v sili.
 21|CollabRater je ponudnik storitve, ne podjetje za UI. Modelov UI ne zaračunavamo, vsako podjetje za UI pa določa svoje omejitve.
 22|Strinjam se
 23|Kateri je tvoj e-naslov?
@@ -663,3 +663,4 @@
 606|Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.
 607|Samo slike in diagrami, kot datoteke
 608|Slika je kopirana. Zdaj jo lahko prilepiš.
+671|Bližnji vzhod

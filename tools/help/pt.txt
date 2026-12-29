@@ -69,7 +69,7 @@ As caras pequenas no topo têm as mesmas cores. São desenhos, não pessoas reai
 Para mudares a cor de uma IA, abre o menu, toca no nome da IA por baixo de Mesa redonda, toca em Cor e escolhe uma das 160. Para veres a cor de cada chatbot, abre o menu, toca em Mais e depois em Cores dos chatbots. As mensagens que ela já escreveu mantêm a cor que tinham.
 Quando duas IA à mesa são parecidas, a aplicação torna uma mais clara e outra mais escura. Com três ou mais, pede-te que escolhas outra cor para uma delas. Quando sais da conversa, cada IA volta à sua própria cor.
 ## Adicionar ou remover uma IA
-Para adicionares uma, toca em Escolhe as tuas IA por baixo de Mesa redonda e assinala-a. Uma IA sem chave precisa primeiro da chave dela. Para removeres uma, toca no X da caixa dela. Fica sempre uma IA. Espera primeiro que as IA acabem de responder. O plano grátis tem três lugares para IA e o plano pago tem oito.
+Para adicionares uma, toca em Escolhe as tuas IA por baixo de Mesa redonda e assinala-a. Uma IA sem chave precisa primeiro da chave dela. Para removeres uma, toca no X da caixa dela. Fica sempre uma IA. Espera primeiro que as IA acabem de responder. O plano grátis tem três lugares para IA e o plano pago tem quantos quiseres.
 ## Os quatro botões por baixo do nome de uma IA
 Abre o menu e toca no nome de uma IA por baixo de Mesa redonda. Aparecem quatro botões. Também os vês quando abres a caixa de uma IA.
 Instruções: diz à IA qual é a tarefa dela neste chat.
@@ -94,14 +94,14 @@ SEA-LION v4: línguas, uso geral. Exemplo: escrever em tailandês, indonésio ou
 São pontos fortes gerais, não promessas. Qualquer IA pode errar, por isso confirma o que é importante.
 Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico.
 ## IA com chave grátis
-Cada IA precisa de uma chave, e algumas empresas dão-na de graça. Nos Estados Unidos podes obter chaves grátis para Gemini, GPT-OSS 20B e Mistral Small. Na Europa, no Reino Unido e na Suíça são GPT-OSS 20B e Mistral Small. No Sudeste Asiático há também o SEA-LION. A lista em Escolhe as tuas IA tem mais dez. Cada uma tem a palavra Grátis.
+Cada IA precisa de uma chave, e algumas empresas dão-na de graça. «Escolhe as tuas IA» mostra-as todas na lista grátis, por região. Na Europa, no Reino Unido e na Suíça, a Google não dá uma chave grátis para isto, por isso aí o Gemini está na lista paga.
 As chaves grátis têm limites definidos pela empresa. Quando uma se esgotar, espera ou usa outra IA.
-A Google e a Mistral podem usar o que escreves com uma chave grátis para melhorar as suas IA. Não lhes envies nada privado.
+A Google pode usar o que escreves com uma chave grátis para melhorar as suas IA. Não lhe envies nada privado.
 ## IA pagas
 O ChatGPT, o Claude e o Perplexity cobram-te pelo que usas com a tua chave. Na Europa, no Reino Unido e na Suíça, o Gemini também. Pagas diretamente a essa empresa. O CollabRater não acrescenta nada a essa conta. A maioria das outras IA da lista também custa dinheiro.
 ## Escolhe as tuas IA
 Toca em Escolhe as tuas IA por baixo de Mesa redonda. Uma lista entra pelo lado. Em cima, assinala as IA que queres à mesa.
-Por baixo estão todas as outras IA. Toca numa região para veres só as IA de lá. Liga Só com chave grátis para veres só as gratuitas.
+Por baixo estão todas as outras IA. Toca numa região para veres só as IA de lá. As gratuitas estão em cima e as pagas em baixo.
 Toca numa IA, obtém a chave dela, cola-a e toca em Testar e guardar. Se a mesa estiver cheia, remove primeiro outra IA.
 O CollabRater não é uma empresa de IA e não paga serviços de IA. Quaisquer custos são entre ti e essa empresa.
 ## Adicionar qualquer IA
@@ -127,7 +127,7 @@ O CollabRater testa a chave antes de a guardar.
 ## Onde obter cada chave
 Gemini: aistudio.google.com/apikey. Grátis fora da Europa, do Reino Unido e da Suíça.
 GPT-OSS 20B: console.groq.com/keys. Grátis. A empresa é a Groq.
-Mistral Small: console.mistral.ai/api-keys. Grátis, mas pede o teu número de telefone.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Grátis, com início de sessão da Google.
 ChatGPT: platform.openai.com/api-keys. Pagas à OpenAI.
 Claude: platform.claude.com/settings/keys. Pagas à Anthropic.
@@ -383,7 +383,7 @@ A caixa por baixo da caixa de mensagem avisa-te quando restam cinco mensagens ou
 ## Como se conta o tempo ativo
 O tempo conta enquanto conversas, uma só vez para tudo. Uma hora com trinta bots continua a ser uma hora. Fica em pausa quando não acontece nada durante 10 minutos. Ler chats e planos antigos está sempre disponível, mesmo quando as horas acabaram.
 ## O que te dá o plano pago
-O plano pago não tem limite de tempo, não tem o limite diário de 20 mensagens, não tem anúncios e tem lugar para oito IA na mesa em vez de três. Abre as Definições e depois Planos para veres o preço. A loja mostra o total exato antes de pagares. O preço cobre o serviço do CollabRater, não os modelos de IA. As empresas de IA continuam a definir os seus próprios limites e custos.
+O plano pago não tem limite de tempo, não tem o limite diário de 20 mensagens, não tem anúncios e tem lugar para quantas IA quiseres na mesa em vez de três. Abre as Definições e depois Planos para veres o preço. A loja mostra o total exato antes de pagares. O preço cobre o serviço do CollabRater, não os modelos de IA. As empresas de IA continuam a definir os seus próprios limites e custos.
 ## Cancelar
 Cancela na loja através da qual pagaste. Ficas com o plano pago até ao fim do mês. Eliminar a tua conta do CollabRater não para os pagamentos da loja, por isso cancela primeiro lá.
 

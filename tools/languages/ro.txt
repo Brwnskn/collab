@@ -17,7 +17,7 @@
 17|Luna
 18|Anul
 19|Înainte să începi
-20|Nu ai voie să folosești CollabRater pentru a amenința, a plănui sau a face rău cuiva. Verificăm conversațiile din motive de siguranță. Dacă vedem un risc grav, o persoană poate citi mesajele și le putem raporta poliției sau altei autorități. CollabRater nu este un serviciu de urgență și nu urmărește fiecare conversație. Dacă tu sau altcineva sunteți în pericol, sună la numărul local de urgență.
+20|Nu ai voie să folosești CollabRater pentru a amenința, a plănui sau a face rău cuiva. Verificăm conversațiile din motive de siguranță. Dacă vedem un risc grav, notăm doar ce fel de risc este, niciodată cuvintele tale. O persoană poate vedea nota, iar noi putem anunța poliția sau altă autoritate. CollabRater nu este un serviciu de urgență și nu urmărește fiecare conversație. Dacă tu sau altcineva sunteți în pericol, sună la numărul local de urgență.
 21|CollabRater este un furnizor de servicii, nu o companie de IA. Nu taxăm modelele de IA, iar fiecare companie de IA își stabilește propriile limite.
 22|Sunt de acord
 23|Care este adresa ta de e-mail?
@@ -663,3 +663,4 @@
 606|Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.
 607|Doar imaginile și diagramele, ca fișiere
 608|Imaginea a fost copiată. O poți lipi acum.
+671|Orientul Mijlociu

@@ -6,7 +6,7 @@ import json, pathlib, re, sys
 ONLY_HERE = ['appleMicrophone', 'appleSpeech', 'renewsOn', 'endsOn', 'paidWith', 'manage', 'signInAgain', 'unblocked', 'leftPay']
 arb = pathlib.Path('app/lib/l10n')
 site = pathlib.Path('server/public')
-page = (site / 'index.html').read_text() + (site / 'keys.html').read_text()
+page = ''.join((site / f'{n}.html').read_text() for n in ('index', 'keys', 'legal'))
 used = set(re.findall(r'data-t(?:-help)?="(\w+)"', page)) | set(re.findall(r"\bT\('(\w+)'", (site / 'site.js').read_text())) | set(re.findall(r": '@(\w+)'", (site / 'site.js').read_text()))
 HELP = {'helpWhat': 'What a key is', 'helpAdd': 'Add a key', 'helpWhere': 'Where to get each key', 'helpWhose': 'Who is responsible for your keys'}
 
@@ -47,12 +47,23 @@ for code in codes:
     for key in ONLY_HERE:
         if not mine.get(key, '').strip() or marks(mine[key]) != marks(own['en'][key]):
             bad.append(f'{code}: {key}')
+    texts = []
+    for line in pathlib.Path(f'tools/terms/{code}.txt').read_text().splitlines():
+        line = line.strip()
+        if line.startswith('## '):
+            texts[-1].append([line[3:]])
+        elif line.startswith('# '):
+            texts.append([])
+        elif line:
+            texts[-1][-1].append(line)
+    address = re.search(r"businessAddress = '([^']+)'", pathlib.Path('app/lib/agreements.dart').read_text())[1].split('\\n')
+    (site / f'words/legal_{code}.json').write_text(json.dumps({'terms': texts[0], 'privacy': texts[1], 'address': address}, ensure_ascii=False) + '\n')
     (site / f'words/{code}.json').write_text(json.dumps(out, ensure_ascii=False, indent=0) + '\n')
 (site / 'words/languages.json').write_text(json.dumps(picker, ensure_ascii=False, indent=0) + '\n')
 if set(picker) != set(codes):
     bad.append('the list of languages does not match')
 # Nothing on the pages may be in English only.
-for name in ('index.html', 'keys.html'):
+for name in ('index.html', 'keys.html', 'legal.html'):
     text = re.sub(r'(?s)<title>.*?</title>|<!--.*?-->', '', (site / name).read_text())
     for tag, words in re.findall(r'<([^<>]+)>([^<>]*[A-Za-z]{2}[^<>]*)<', text):
         if words.strip() != 'CollabRater':

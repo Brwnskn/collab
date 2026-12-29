@@ -19,7 +19,7 @@
   "month": "Mesiac",
   "year": "Rok",
   "noticeTitle": "Skôr než začneš",
-  "safetyNotice": "CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Čety kontrolujeme kvôli bezpečnosti. Ak uvidíme vážne riziko, správy môže posúdiť človek a môžeme ich oznámiť polícii alebo inému úradu. CollabRater nie je tiesňová služba a nesleduje každý čet. Ak si v nebezpečenstve ty alebo niekto iný, zavolaj na miestnu tiesňovú linku.",
+  "safetyNotice": "CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Čety kontrolujeme kvôli bezpečnosti. Ak uvidíme vážne riziko, zaznamenáme len jeho druh, nikdy tvoje slová. Tento záznam môže posúdiť človek a môžeme to oznámiť polícii alebo inému úradu. CollabRater nie je tiesňová služba a nesleduje každý čet. Ak si v nebezpečenstve ty alebo niekto iný, zavolaj na miestnu tiesňovú linku.",
   "providerNotice": "CollabRater je poskytovateľ služby, nie firma vyvíjajúca AI. Za modely AI si nič neúčtujeme a každá firma s AI si určuje vlastné limity.",
   "agree": "Súhlasím",
   "emailTitle": "Aký máš e-mail?",
@@ -646,5 +646,6 @@
   "testSell": "Zapnúť platenie a ukázať správu",
   "askBack": "Opýtať sa znova: {ai}",
   "acceptIt": "Prijať túto odpoveď",
-  "acceptedIt": "Túto odpoveď máš prijatú"
+  "acceptedIt": "Túto odpoveď máš prijatú",
+  "areaMideast": "Blízky východ"
 }

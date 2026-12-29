@@ -129,19 +129,19 @@ test('a country opens with one setting', async () => {
 test('signals that disagree or are missing go to review, with no session', async () => {
   const w = setup();
   await w.ask('a@example.com', { storeCountry: 'CA' });
-  assert.deepEqual(await w.verify('a@example.com'), { status: 'review' });
+  assert.equal((await w.verify('a@example.com')).status, 'review');
   w.where = { network: 'n1' };
-  assert.deepEqual(await w.join('b@example.com'), { status: 'review' });
+  assert.equal((await w.join('b@example.com')).status, 'review');
 });
 
 test('daily limit of 2: the third person waits and gets in the next day', async () => {
   const w = setup({ NEW_ACCOUNTS_PER_DAY: '2' });
   assert.equal((await w.join('a@example.com')).status, 'active');
   assert.equal((await w.join('b@example.com')).status, 'active');
-  assert.deepEqual(await w.join('c@example.com'), { status: 'waiting' });
+  assert.equal((await w.join('c@example.com')).status, 'waiting');
   assert.equal((await w.app.tidy()).admitted, 0);
   w.now += DAY;
-  assert.deepEqual(await w.join('d@example.com'), { status: 'waiting' }, 'newcomers do not jump the line');
+  assert.equal((await w.join('d@example.com')).status, 'waiting', 'newcomers do not jump the line');
   w.failEmail = true;
   assert.equal((await w.app.tidy()).admitted, 0);
   w.failEmail = false; w.now += DAY;
@@ -247,4 +247,38 @@ test('until Carl starts selling everything is free and nothing can be bought', a
   }
   const later = setup();
   assert.equal((await later.call('GET', '/v1/me', null, (await later.join('a@example.com')).token)).selling, true);
+});
+
+test('someone who waits can delete the account, and a blocked one cannot (LIST-33 half)', async () => {
+  const w = setup({ NEW_ACCOUNTS_PER_DAY: '1' });
+  await w.join('a@example.com', 'device-aaaaaaaaaaaa');
+  const { ticket } = await w.join('b@example.com', 'device-bbbbbbbbbbbb');
+  assert.equal((await w.call('POST', '/v1/leave', { ticket: 'wrong' })).error, 'confirm_email');
+  assert.equal((await w.call('POST', '/v1/leave', { ticket })).done, true);
+  assert.equal(w.db.raw.prepare("SELECT count(*) AS n FROM accounts WHERE email = 'b@example.com'").get().n, 0);
+  assert.equal((await w.call('POST', '/v1/leave', { ticket })).error, 'confirm_email', 'only once');
+  w.db.raw.prepare("UPDATE accounts SET status = 'blocked' WHERE email = 'a@example.com'").run();
+  w.now += 2 * 60_000;
+  await w.askSignIn('a@example.com');
+  const blocked = await w.verify('a@example.com');
+  assert.equal((await w.call('POST', '/v1/leave', { ticket: blocked.ticket })).error, 'confirm_email');
+});
+
+test('LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const at = (name) => readFile(new URL(`../public/${name}`, import.meta.url), 'utf8');
+  assert.ok((await at('site.css')).includes('#3b2a9e') && !(await at('site.css')).includes('#176b5e'));
+  for (const part of ['terms', 'privacy', 'notice']) assert.ok((await at('index.html')).includes(`/legal.html#${part}`));
+  for (const code of Object.keys(JSON.parse(await at('words/languages.json')))) {
+    const legal = JSON.parse(await at(`words/legal_${code}.json`));
+    assert.ok(legal.terms.length === 17 && legal.privacy.length === 10 && legal.address.length > 2, code);
+  }
+});
+
+test('LIST-32 the safety notice says that no words are kept', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const at = async (code) => JSON.parse(await readFile(new URL(`../public/words/${code}.json`, import.meta.url), 'utf8')).safetyNotice;
+  assert.match(await at('en'), /never your words/);
+  assert.doesNotMatch(await at('en'), /review the messages/);
+  assert.match(await at('de'), /niemals deine Worte/);
 });

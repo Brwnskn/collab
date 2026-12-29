@@ -29,7 +29,7 @@ jobs:
       - name: Carl's whole list, checked against the code
         run: python3 tools/check_list.py
         working-directory: .
-      - run: git clone --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      - run: git clone --depth 1 -b 3.50.4 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter --version && flutter pub get && flutter gen-l10n
       - run: python3 tools/check_languages.py && python3 tools/check_help_buttons.py && python3 tools/make_web.py && git diff --exit-code server/public

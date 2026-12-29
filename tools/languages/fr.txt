@@ -17,7 +17,7 @@
 17|Mois
 18|Année
 19|Avant de commencer
-20|Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, une personne peut examiner les messages, et nous pouvons les signaler à la police ou à une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.
+20|Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, nous notons seulement de quel type il est, jamais tes mots. Une personne peut consulter cette note, et nous pouvons prévenir la police ou une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.
 21|CollabRater est un prestataire de services, pas une entreprise d’IA. Nous ne facturons pas les modèles d’IA, et chaque entreprise d’IA fixe ses propres limites.
 22|J’accepte
 23|Quelle est ton adresse e-mail ?
@@ -681,3 +681,4 @@
 606|Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.
 607|Seulement les images et les schémas, en fichiers
 608|L’image est copiée. Tu peux la coller maintenant.
+671|Moyen-Orient

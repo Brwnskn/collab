@@ -17,7 +17,7 @@
 17|Mês
 18|Ano
 19|Antes de começares
-20|Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, uma pessoa pode rever as mensagens, e podemos comunicá-las à polícia ou a outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.
+20|Não podes usar o CollabRater para ameaçar, planear ou causar mal a ninguém. Verificamos os chats por segurança. Se virmos um risco grave, anotamos apenas de que tipo é, nunca as tuas palavras. Uma pessoa pode ver essa nota, e podemos avisar a polícia ou outra autoridade. O CollabRater não é um serviço de emergência e não vigia todos os chats. Se tu ou outra pessoa estiverem em perigo, liga para o número de emergência local.
 21|O CollabRater é um prestador de serviços, não uma empresa de IA. Não cobramos pelos modelos de IA, e cada empresa de IA define os seus próprios limites.
 22|Aceito
 23|Qual é o teu e-mail?
@@ -667,3 +667,4 @@
 606|Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.
 607|Só as imagens e os diagramas, como ficheiros
 608|A imagem foi copiada. Já a podes colar.
+671|Médio Oriente

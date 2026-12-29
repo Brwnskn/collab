@@ -69,7 +69,7 @@ Mazajām sejām augšpusē ir tās pašas krāsas. Tās ir zīmētas, nevis īst
 Lai mainītu MI krāsu, atver izvēlni, pieskaries MI vārdam zem Apaļā galda, pieskaries Krāsa un izvēlies vienu no 160. Lai redzētu visu tērzēšanas robotu krāsas, atver izvēlni, pieskaries Vairāk un tad Tērzēšanas robotu krāsas. Ziņas, ko tas jau uzrakstījis, saglabā iepriekšējo krāsu.
 Ja divi MI pie galda ir līdzīgi, lietotne vienu padara gaišāku un otru tumšāku. Ja to ir trīs vai vairāk, tā lūdz vienam izvēlēties citu krāsu. Kad izej no sarunas, katrs MI atgūst savu krāsu.
 ## Pievieno vai noņem MI
-Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā astoņas.
+Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā tik, cik vēlies.
 ## Četras pogas zem MI vārda
 Atver izvēlni un zem Apaļā galda pieskaries kāda MI vārdam. Atveras četras pogas. Tās redzi arī, atverot MI lodziņu.
 Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
@@ -94,14 +94,14 @@ SEA-LION v4: valodām, vispārējai lietošanai. Piemērs: rakstīt taju, indon�
 Tās ir vispārīgas stiprās puses, nevis solījumi. Jebkurš MI var kļūdīties, tāpēc pārbaudi svarīgo.
 Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.
 ## MI ar bezmaksas atslēgu
-Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. Amerikas Savienotajās Valstīs vari saņemt bezmaksas atslēgas Gemini, GPT-OSS 20B un Mistral Small. Eiropā, Apvienotajā Karalistē un Šveicē tie ir GPT-OSS 20B un Mistral Small. Dienvidaustrumāzijā ir arī SEA-LION. Sarakstā Izvēlies savus MI ir vēl desmit. Katram ir atzīme Bezmaksas.
+Katram MI vajag atslēgu, un daži uzņēmumi to dod bez maksas. “Izvēlies savus MI” tos visus rāda bezmaksas sarakstā pa reģioniem. Eiropā, Apvienotajā Karalistē un Šveicē Google tam nedod bezmaksas atslēgu, tāpēc tur Gemini ir maksas sarakstā.
 Bezmaksas atslēgām ir ierobežojumi, ko nosaka uzņēmums. Kad viena ir izsmelta, pagaidi vai izmanto citu MI.
-Google un Mistral var izmantot ar bezmaksas atslēgu rakstīto savu MI uzlabošanai. Nesūti tiem neko privātu.
+Google var izmantot ar bezmaksas atslēgu rakstīto savu MI uzlabošanai. Nesūti tam neko privātu.
 ## Maksas MI
 ChatGPT, Claude un Perplexity prasa maksu par to, ko izmanto ar savu atslēgu. Eiropā, Apvienotajā Karalistē un Šveicē to dara arī Gemini. Tu maksā tieši šim uzņēmumam. CollabRater šim rēķinam neko nepievieno. Arī lielākā daļa citu MI sarakstā maksā naudu.
 ## Izvēlies savus MI
 Zem Apaļā galda pieskaries Izvēlies savus MI. No sāna iebīdās saraksts. Augšpusē atzīmē MI, kurus gribi pie galda.
-Zem tiem ir visi pārējie MI. Pieskaries reģionam, lai redzētu tikai MI no turienes. Ieslēdz Tikai ar bezmaksas atslēgu, lai redzētu tikai bezmaksas MI.
+Zem tiem ir visi pārējie MI. Pieskaries reģionam, lai redzētu tikai MI no turienes. Bezmaksas ir augšā, bet maksas apakšā.
 Pieskaries MI, iegūsti tā atslēgu, ielīmē to un pieskaries Izmēģināt un saglabāt. Ja galds ir pilns, vispirms noņem citu MI.
 CollabRater nav MI uzņēmums un nemaksā par MI pakalpojumiem. Iespējamie maksājumi ir starp tevi un to uzņēmumu.
 ## Pievienot jebkuru MI
@@ -127,7 +127,7 @@ CollabRater izmēģina atslēgu, pirms to saglabā.
 ## Kur dabūt katru atslēgu
 Gemini: aistudio.google.com/apikey. Bez maksas ārpus Eiropas, Apvienotās Karalistes un Šveices.
 GPT-OSS 20B: console.groq.com/keys. Bez maksas. Uzņēmums ir Groq.
-Mistral Small: console.mistral.ai/api-keys. Bez maksas, bet prasa tavu tālruņa numuru.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Bez maksas, piesakoties ar Google.
 ChatGPT: platform.openai.com/api-keys. Tu maksā uzņēmumam OpenAI.
 Claude: platform.claude.com/settings/keys. Tu maksā uzņēmumam Anthropic.
@@ -383,7 +383,7 @@ Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un 
 ## Kā skaita aktīvo laiku
 Laiks tiek skaitīts, kamēr čato, vienreiz par visiem kopā. Stunda ar trīsdesmit botiem joprojām ir viena stunda. Tas apstājas, kad 10 minūtes nekas nenotiek. Vecos čatus un plānus vienmēr vari lasīt, arī tad, kad stundas ir izlietotas.
 ## Ko dod maksas plāns
-Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, nav reklāmu, un pie galda ir vieta astoņiem MI, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
+Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, nav reklāmu, un pie galda ir vieta tik daudziem MI, cik vēlies, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 

@@ -329,6 +329,7 @@ class _MainScreenState extends State<MainScreen> {
       _asked = null;
       _stick = true;
       _far = false;
+      _most = _step;
     }
     if (w.current?.messages.isEmpty ?? true) {
       if (_private == null) return;
@@ -338,6 +339,30 @@ class _MainScreenState extends State<MainScreen> {
       if (_scroll.hasClients) _scroll.jumpTo(_scroll.position.maxScrollExtent);
     });
   }
+
+  /// A very long chat stays fast, because only its newest messages are drawn. The older ones come as the user scrolls up.
+  static const _step = 60;
+  int _most = _step;
+  bool _more = false;
+
+  List<Message> _recent(List<Message> all) {
+    _more = all.length > _most;
+    return _more ? all.sublist(all.length - _most) : all;
+  }
+
+  void _showOlder(ScrollMetrics now) {
+    if (!_more) return;
+    _more = false;
+    final below = now.maxScrollExtent - now.pixels;
+    setState(() => _most += _step);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      // The words the user was reading stay where they were.
+      if (_scroll.hasClients) _scroll.jumpTo(max(0, _scroll.position.maxScrollExtent - below));
+    });
+  }
+
+  /// Each AI keeps its color in a chat that is copied or downloaded. The user stays black on white.
+  int? _fillOf(Message m) => aiColors.containsKey(m.who) || m.who.startsWith('my-') ? palette[w.placeOfMessage(m)] & 0xFFFFFF : null;
 
   String _shown(String text) => w.settings.languageBlock ? hideSwearing(text) : text;
 
@@ -1018,7 +1043,7 @@ class _MainScreenState extends State<MainScreen> {
                 ),
             ],
             const Divider(height: 12),
-            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length} / ${w.seatLimit}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),
+            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length}${w.paid ? '' : ' / ${w.seatLimit}'}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),
             if (_table)
               Padding(
                 padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),
@@ -1172,8 +1197,8 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _copyChat(Chat c) async {
     final t = T.of(context);
     final title = c.title.isEmpty ? 'CollabRater' : c.title;
-    final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m));
-    final all = zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled);
+    final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf);
+    final all = zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled, cover: legalCover(context));
     final pictures = zipPictures(c.messages, untitled: t.untitled);
     Widget choice(BuildContext context, String id, String words) =>
         SimpleDialogOption(key: Key('copy-$id'), onPressed: () => Navigator.pop(context, id), child: Text(words));
@@ -1225,7 +1250,7 @@ class _MainScreenState extends State<MainScreen> {
               await _toProject(c);
             case 'word' || 'pdf':
               await exportBlocks(context, c.title.isEmpty ? 'CollabRater' : c.title,
-                  blocksFromMessages(c.title, c.messages, t.you, (m) => _title(t, m)), pdf: v == 'pdf');
+                  blocksFromMessages(c.title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf), pdf: v == 'pdf');
             case 'copy':
               await _copyChat(c);
             case 'delete':
@@ -1354,6 +1379,7 @@ class _MainScreenState extends State<MainScreen> {
             onNotification: (n) {
               if (n.metrics.axis != Axis.vertical || n.depth != 0) return false;
               if ((n.scrollDelta ?? 0) < 0) _stick = false;
+              if (n.metrics.pixels < 300 && (n.scrollDelta ?? 0) < 0) _showOlder(n.metrics);
               final far = n.metrics.maxScrollExtent - n.metrics.pixels > 400;
               if (far != _far) setState(() => _far = far);
               return false;
@@ -1387,7 +1413,7 @@ class _MainScreenState extends State<MainScreen> {
                       Text(t.howTo, style: const TextStyle(fontSize: 16, height: 1.6)),
                       Align(alignment: AlignmentDirectional.centerStart, child: OutlinedButton.icon(key: const Key('openField'), icon: const Icon(Icons.groups_outlined), onPressed: w.busy ? null : () => showPicker(this.context, w), label: Text(t.chooseAis))),
                     ],
-                    for (final m in c.messages.where(here)) _bubble(context, t, c, m),
+                    for (final m in _recent(c.messages.where(here).toList())) _bubble(context, t, c, m),
                     if (w.live case final m? when w.alone == null && m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
                     if (w.busy && w.alone == null) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (window == null && c.team != null && !c.team!.asking && c.team!.step != 'ready') TeamCard(w, c),

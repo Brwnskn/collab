@@ -29,7 +29,7 @@ import 'package:collabrater/pay.dart';
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
-import 'package:collabrater/ui.dart' show T, folderFor, freeName;
+import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
@@ -1291,8 +1291,8 @@ void main() {
       await w.open();
       addTearDown(w.dispose);
       w.setPlace('eu');
-      expect(w.freeKey.map((a) => a.id), ['gpt-oss', 'mistral-small']);
-      expect(w.ownKey.map((a) => a.id), contains('gemini'));
+      expect(w.freeKey.map((a) => a.id), ['gpt-oss']);
+      expect(w.ownKey.map((a) => a.id), containsAll(['gemini', 'mistral-small', 'apertus']), reason: 'LIST-66: Mistral has no free key any more');
       w.setPlace('us');
       expect(w.freeKey.map((a) => a.id), contains('gemini'));
       expect(w.ownKey.map((a) => a.id), isNot(contains('gemini')));
@@ -1800,13 +1800,133 @@ void main() {
     });
   });
 
+  group('Carl\'s list, built on Dec 29, 2026', () {
+    test('LIST-63 LIST-64 LIST-67 one free and one paid list by region, and no AI is on both', () async {
+      final w = Workspace(Vault(null, MemoryStore()), needsKeys: true);
+      await w.open();
+      addTearDown(w.dispose);
+      for (final place in ['us', 'eu', 'sea', 'other']) {
+        w.setPlace(place);
+        final free = [for (final l in w.byRegion(free: true).values) for (final a in l) a.id];
+        final paid = [for (final l in w.byRegion(free: false).values) for (final a in l) a.id];
+        expect({...free, ...paid}, hasLength(free.length + paid.length), reason: '$place: an AI is there twice');
+        final names = [for (final id in [...free, ...paid]) aiById(id).name];
+        expect(names.toSet(), hasLength(names.length), reason: '$place: a name is there twice');
+        expect([...free, ...paid], isNot(contains('compound')));
+      }
+      w.setPlace('us');
+      expect(w.byRegion(free: true)['america']!.length, greaterThanOrEqualTo(9));
+      expect(w.byRegion(free: false)['america']!.length, greaterThanOrEqualTo(20));
+    });
+
+    test('LIST-48 the regions run from yellow to blue', () {
+      double hue(String area) => HSVColor.fromColor(Color(palette[areaColors[area]!])).hue;
+      final hues = [for (final area in areaColors.keys) if (area != 'own') hue(area)];
+      expect(hues, [...hues]..sort());
+      expect(hues.first, inInclusiveRange(45, 65));
+      expect(hues.last, inInclusiveRange(205, 230));
+    });
+
+    test('LIST-21 every AI has a face', () {
+      for (final a in everyAi) {
+        expect(File('assets/faces/${a.id}.png').existsSync(), isTrue, reason: a.id);
+      }
+    });
+
+    test('LIST-28 a paying user puts as many AIs at the table as he wishes', () async {
+      final w = await workspace();
+      w.paid = true;
+      expect(w.seatLimit, greaterThan(100));
+      w.paid = false;
+      expect(w.seatLimit, 3);
+    });
+
+    test('LIST-36 the AIs still know a file from earlier in the chat', () async {
+      final sent = <String>[];
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"claude-haiku-5-5"}]}')), 200);
+            final words = await b.bytesToString();
+            sent.add(words);
+            final text = words.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello';
+            return http.StreamedResponse(Stream.value(utf8.encode('data: ${jsonEncode({'type': 'content_block_delta', 'delta': {'type': 'text_delta', 'text': text}})}\n\n')), 200);
+          }));
+      await w.addKey('claude', 'k');
+      w.settings.watchdog = false;
+      w.current!.seats = [Seat('claude')];
+      w.current!.lead = 'claude';
+      await w.send('Read this', files: [readFile('plan.txt', Uint8List.fromList(utf8.encode('The door is green.')))]);
+      sent.clear();
+      await w.send('What color is the door?');
+      expect(sent.where((s) => s.contains('The door is green.')), isNotEmpty);
+      final big = [Message(who: 'user', name: '', files: [for (var i = 0; i < 9; i++) readFile('$i.txt', Uint8List.fromList(utf8.encode('a')))]), Message(who: 'user', name: '', text: 'x')];
+      expect(w.earlierFiles(big, big.last, 'claude'), hasLength(5), reason: 'not without end');
+    });
+
+    test('LIST-27 another person on the same device never sees the chats', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore();
+      final file = File('${folder.path}/w');
+      final w = await workspace(vault: Vault(file, store));
+      await w.send('my secret garden');
+      await w.openFor('carl@example.com');
+      expect(w.search('secret garden'), hasLength(1), reason: 'the first one keeps what was there');
+      await w.save();
+      final other = w.openFor('someone@example.com');
+      expect(w.ready, isFalse, reason: 'not even for a moment');
+      await other;
+      expect(w.ready, isTrue);
+      expect(w.search('secret garden'), isEmpty);
+      await w.send('the second person');
+      await w.save();
+      await w.openFor('Carl@example.com');
+      expect(w.search('secret garden'), hasLength(1));
+      expect(w.search('second person'), isEmpty);
+      // The same after the app was closed.
+      final again = await workspace(vault: Vault(file, store));
+      await again.openFor('someone@example.com');
+      expect(again.search('second person'), hasLength(1));
+      expect(again.search('secret garden'), isEmpty);
+    });
+
+    testWidgets('LIST-37 a very long chat draws only its newest messages', (tester) async {
+      final world = await open(tester, signIn: true);
+      final c = world.w.current!;
+      for (var i = 0; i < 300; i++) {
+        c.messages.add(Message(who: i.isEven ? 'user' : 'gpt-oss', name: 'GPT-OSS', text: 'number $i end'));
+      }
+      world.w.changed();
+      await tester.pumpAndSettle();
+      expect(find.textContaining('number 299 end', findRichText: true), findsWidgets);
+      expect(find.textContaining('number 200 end', findRichText: true), findsNothing);
+      await close(tester, world);
+    });
+
+    testWidgets('LIST-51 LIST-69 a download has the cover, and a chat keeps the colors', (tester) async {
+      late List<Block> cover;
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Builder(builder: (context) {
+          cover = legalCover(context);
+          return const SizedBox();
+        }),
+      ));
+      expect(blocksToText(cover), allOf(contains('You are responsible for what you create'), contains('B² and CollabRater are not responsible')));
+      final blocks = blocksFromMessages('Shop', [Message(who: 'claude', name: 'Claude', text: 'Hello')], 'You', (m) => m.name, fillOf: (_) => 0xF97D14);
+      final word = utf8.decode(ZipDecoder().decodeBytes(toWord([...blocks, ...cover])).findFile('word/document.xml')!.content);
+      expect(word, contains('F97D14'));
+      expect(utf8.decode((await tester.runAsync(() => toPdf(blocks)))!.sublist(0, 5)), '%PDF-');
+    });
+  });
+
   group('the field with every AI', () {
     // Each company's own address answers, the way it did when it was tried for real.
     http.Client company(List<String> asked, {int chat = 200, String only = ''}) => MockClient.streaming((r, b) async {
           final sent = await b.bytesToString();
           asked.add('${r.method} ${r.url.host}${r.url.path} ${r.method == 'POST' && sent.startsWith('{') ? (jsonDecode(sent) as Map)['model'] ?? '' : ''}'.trim());
           if (r.method == 'GET') {
-            return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'groq/compound-mini', 'house-1']) {'id': m}]}))), 200);
+            return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'qwen/qwen3.8-27b', 'house-1']) {'id': m}]}))), 200);
           }
           if (chat != 200 && (only.isEmpty || sent.contains(only))) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"no"}}')), chat);
           return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
@@ -1832,8 +1952,10 @@ void main() {
       await tap(tester, find.text('field'));
       expect(find.byKey(const Key('field')), findsOneWidget);
       expect(find.byKey(const Key('join-deepseek')), findsOneWidget);
-      await tap(tester, find.byKey(const Key('onlyFree')));
-      expect(find.byKey(const Key('join-deepseek')), findsNothing);
+      final free = tester.getTopLeft(find.byKey(const Key('freeAis'))).dy, paid = tester.getTopLeft(find.byKey(const Key('paidAis'))).dy;
+      expect(tester.getTopLeft(find.byKey(const Key('join-nemotron'))).dy, inExclusiveRange(free, paid));
+      expect(tester.getTopLeft(find.byKey(const Key('join-deepseek'))).dy, greaterThan(paid));
+      expect(find.byKey(const Key('join-gpt-oss')), findsNothing, reason: 'it is at the table already, so it is not on a list too');
       await tap(tester, find.byKey(const Key('join-nemotron')));
       await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
       await tap(tester, find.byKey(const Key('test-nemotron')));
@@ -1903,15 +2025,15 @@ void main() {
     });
 
     test('when the lead can not answer, the next AI at the table does', () async {
-      final w = await workspace(client: () => company([], chat: 429, only: '"model":"groq/compound-mini"'));
+      final w = await workspace(client: () => company([], chat: 429, only: '"model":"qwen/qwen3.8-27b"'));
       await w.addKey('gpt-oss', 'k');
-      await w.addKey('compound', 'k');
+      await w.addKey('qwen', 'k');
       w.settings.watchdog = false;
       final c = w.current!
-        ..seats = [Seat('compound'), Seat('gpt-oss')]
-        ..lead = 'compound';
+        ..seats = [Seat('qwen'), Seat('gpt-oss')]
+        ..lead = 'qwen';
       await w.send('Hi');
-      expect([for (final m in c.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('compound', 'limit', ''), ('gpt-oss', null, 'Hello')]);
+      expect([for (final m in c.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('qwen', 'limit', ''), ('gpt-oss', null, 'Hello')]);
     });
 
     test('answers are spoken in CollabRater\'s own voice, and the device reads on only where that stops', () async {

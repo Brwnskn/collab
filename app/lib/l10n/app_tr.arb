@@ -19,7 +19,7 @@
   "month": "Ay",
   "year": "Yıl",
   "noticeTitle": "Başlamadan önce",
-  "safetyNotice": "CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek mesajları bir kişi inceleyebilir ve polise ya da başka bir makama bildirebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.",
+  "safetyNotice": "CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek yalnızca ne tür bir tehlike olduğunu not ederiz, sözlerini asla. Bu nota bir kişi bakabilir ve polise ya da başka bir makama haber verebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.",
   "providerNotice": "CollabRater bir hizmet sağlayıcıdır, yapay zekâ şirketi değildir. Yapay zekâ modelleri için ücret almayız ve her şirket kendi sınırlarını belirler.",
   "agree": "Kabul ediyorum",
   "emailTitle": "E-posta adresin nedir?",
@@ -646,5 +646,6 @@
   "testSell": "Mesajı görmek için ödemeyi aç",
   "askBack": "Yeniden sor: {ai}",
   "acceptIt": "Bu yanıtı kabul et",
-  "acceptedIt": "Bu yanıtı kabul ettin"
+  "acceptedIt": "Bu yanıtı kabul ettin",
+  "areaMideast": "Orta Doğu"
 }

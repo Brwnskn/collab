@@ -19,7 +19,7 @@
   "month": "Mois",
   "year": "Année",
   "noticeTitle": "Avant de commencer",
-  "safetyNotice": "Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, une personne peut examiner les messages, et nous pouvons les signaler à la police ou à une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.",
+  "safetyNotice": "Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, nous notons seulement de quel type il est, jamais tes mots. Une personne peut consulter cette note, et nous pouvons prévenir la police ou une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.",
   "providerNotice": "CollabRater est un prestataire de services, pas une entreprise d’IA. Nous ne facturons pas les modèles d’IA, et chaque entreprise d’IA fixe ses propres limites.",
   "agree": "J’accepte",
   "emailTitle": "Quelle est ton adresse e-mail ?",
@@ -646,5 +646,6 @@
   "testSell": "Activer le paiement pour voir le message",
   "askBack": "Questionner {ai}",
   "acceptIt": "Accepter cette réponse",
-  "acceptedIt": "Tu as accepté cette réponse"
+  "acceptedIt": "Tu as accepté cette réponse",
+  "areaMideast": "Moyen-Orient"
 }

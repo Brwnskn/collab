@@ -17,7 +17,7 @@
 17|Kuu
 18|Aasta
 19|Enne alustamist
-20|CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, võib inimene sõnumid üle vaadata ja me võime neist teatada politseile või muule asutusele. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.
+20|CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, märgime üles ainult selle liigi, mitte kunagi sinu sõnu. Inimene võib seda märget vaadata ja me võime teavitada politseid või muud asutust. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.
 21|CollabRater on teenusepakkuja, mitte TI-ettevõte. Me ei võta TI-mudelite eest raha ja iga TI-ettevõte seab oma piirangud.
 22|Nõustun
 23|Mis on sinu e-posti aadress?
@@ -663,3 +663,4 @@
 606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
 607|Ainult pildid ja joonised, failidena
 608|Pilt on kopeeritud. Nüüd saad selle kleepida.
+671|Lähis-Ida

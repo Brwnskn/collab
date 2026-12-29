@@ -245,8 +245,8 @@ class _Shell extends StatelessWidget {
           ]),
         s.Step.email => _EmailPage(session),
         s.Step.code => _CodePage(session),
-        s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back)]),
-        s.Step.review => _Page(t.reviewTitle, body: t.reviewBody, session: session, children: [_other(t.back, session.back)]),
+        s.Step.waiting => _Page(t.waitingTitle, body: t.waitingBody, session: session, children: [_other(t.back, session.back), if (session.canLeave) _LeaveButton(session)]),
+        s.Step.review => _Page(t.reviewTitle, body: t.reviewBody, session: session, children: [_other(t.back, session.back), if (session.canLeave) _LeaveButton(session)]),
         s.Step.blocked => _Page(t.blockedTitle, body: session.emailConfirmed ? t.unblockNext : t.blockedBody, session: session, children: [_main(t.unblock, session.unblock)]),
         s.Step.account => const SizedBox.shrink(),
         s.Step.deleted => _Page(t.deletedTitle,
@@ -441,6 +441,33 @@ class _CodePageState extends State<_CodePage> {
       FilledButton(onPressed: widget.session.busy ? null : _submit, child: Text(t.signIn)),
       OutlinedButton(onPressed: widget.session.changeEmail, child: Text(t.otherEmail, textAlign: TextAlign.center)),
     ]);
+  }
+}
+
+/// Deletes a sign-up that is still waiting, after one question.
+class _LeaveButton extends StatelessWidget {
+  const _LeaveButton(this.session);
+  final s.Session session;
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    return TextButton(
+      key: const Key('leave'),
+      style: TextButton.styleFrom(foregroundColor: Theme.of(context).colorScheme.error),
+      onPressed: session.busy
+          ? null
+          : () async {
+              final sure = await showDialog<bool>(
+                context: context,
+                builder: (context) => AlertDialog(content: Text(t.deleteQuestion), actions: [
+                  TextButton(onPressed: () => Navigator.pop(context, false), child: Text(t.cancel)),
+                  TextButton(key: const Key('confirmLeave'), onPressed: () => Navigator.pop(context, true), child: Text(t.deleteAccount)),
+                ]),
+              );
+              if (sure ?? false) await session.leave();
+            },
+      child: Text(t.deleteAccount),
+    );
   }
 }
 

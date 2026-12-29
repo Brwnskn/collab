@@ -17,7 +17,7 @@
 17|Ay
 18|Yıl
 19|Başlamadan önce
-20|CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek mesajları bir kişi inceleyebilir ve polise ya da başka bir makama bildirebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.
+20|CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek yalnızca ne tür bir tehlike olduğunu not ederiz, sözlerini asla. Bu nota bir kişi bakabilir ve polise ya da başka bir makama haber verebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.
 21|CollabRater bir hizmet sağlayıcıdır, yapay zekâ şirketi değildir. Yapay zekâ modelleri için ücret almayız ve her şirket kendi sınırlarını belirler.
 22|Kabul ediyorum
 23|E-posta adresin nedir?
@@ -659,3 +659,4 @@
 606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
 607|Yalnızca resimler ve diyagramlar, dosya olarak
 608|Resim kopyalandı. Şimdi yapıştırabilirsin.
+671|Orta Doğu

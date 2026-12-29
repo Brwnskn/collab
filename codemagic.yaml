@@ -7,7 +7,7 @@ workflows:
     max_build_duration: 75
     working_directory: app
     environment:
-      flutter: stable
+      flutter: 3.50.4
       java: 17
     scripts:
       # Carl's whole list against the code, before anything is built. The result comes with the copy.

@@ -73,7 +73,7 @@ The small faces at the top have the same colors. They are drawn, not real people
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has eight.
+To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has as many as you want.
 ## The four buttons under an AI's name
 Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
 Instructions: tell the AI what its job is in this chat.
@@ -97,15 +97,15 @@ SEA-LION v4: languages, general use. Example: write in Thai, Indonesian or Vietn
 These are general strengths, not promises. Any AI can be wrong, so check what matters.
 For law or medicine, treat an answer as a starting point and ask a lawyer or a doctor.
 ## AIs with a free key
-Every AI needs a key, and some companies give one for free. In the United States you can get free keys for Gemini, GPT-OSS 20B and Mistral Small. In Europe, the UK and Switzerland they are GPT-OSS 20B and Mistral Small. In Southeast Asia there is SEA-LION too. The list under Choose your AIs has ten more. Each one is marked Free.
+Every AI needs a key, and some companies give one for free. Choose your AIs shows them all in the free list, by region. Google gives no free key for this in Europe, the UK and Switzerland, so Gemini is in the paid list there.
 Free keys have limits that the company sets. When one runs out, wait or use another AI.
-Google and Mistral may use what you type on a free key to improve their AIs. Don’t send them anything private.
+Google may use what you type on a free key to improve its AIs. Don’t send it anything private.
 ## Paid AIs
 ChatGPT, Claude and Perplexity charge you for what you use on your key. In Europe, the UK and Switzerland, Gemini does too. You pay that company directly. CollabRater does not add anything to that bill. Most of the other AIs in the list cost money too.
 ! Free and paid AIs: One column with two groups. On top, "AIs with a free key". Below, "AIs whose company charges you". Every name has a key beside it.
 ## Choose your AIs
 Tap Choose your AIs under the Round Table. A list slides in from the side. At the top, tick the AIs you want at the table.
-Below them are all the other AIs. Tap a region to see only the AIs from there. Turn on Only with a free key to see only the free ones.
+Below them are all the other AIs. Tap a region to see only the AIs from there. The free ones are on top, and the paid ones are below.
 Tap an AI, get its key, paste it and tap Test and save. If the table is full, remove another AI first.
 CollabRater is not an AI company and does not pay for AI services. Any charges are between you and that company.
 ## Add any AI
@@ -132,7 +132,7 @@ CollabRater tests the key before it saves it.
 ## Where to get each key
 Gemini: aistudio.google.com/apikey. Free outside Europe, the UK and Switzerland.
 GPT-OSS 20B: console.groq.com/keys. Free. The company is Groq.
-Mistral Small: console.mistral.ai/api-keys. Free, but it asks for your phone number.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Free, with a Google sign-in.
 ChatGPT: platform.openai.com/api-keys. You pay OpenAI.
 Claude: platform.claude.com/settings/keys. You pay Anthropic.
@@ -398,7 +398,7 @@ The box under the message box warns you when five messages or fewer are left, an
 ## How active time is counted
 Time counts while you chat, once for everything. An hour with thirty bots is still one hour. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you
-The paid plan has no time limit, no 20-message daily cap, no ads, and room for eight AIs at the table instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
+The paid plan has no time limit, no 20-message daily cap, no ads, and room for as many AIs at the table as you want instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock, a message bubble and an ad sign in each. The paid column shows them with "no limit", "no daily cap" and "no ads".
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.

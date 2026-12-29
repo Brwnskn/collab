@@ -69,7 +69,7 @@ Tá na dathanna céanna ar na haghaidheanna beaga ag an mbarr. Líníochtaí at�
 Chun dath IS a athrú, oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, tapáil Dath agus roghnaigh ceann de 160. Chun dath gach comhrábhota a fheiceáil, oscail an roghchlár, tapáil Tuilleadh, ansin Dathanna na gcomhrábhotanna. Coinníonn teachtaireachtaí a scríobh sí cheana an dath a bhí orthu.
 Nuair a bhíonn dhá IS ag an mbord cosúil lena chéile, déanann an aip ceann acu níos gile agus an ceann eile níos dorcha. Má tá trí cinn nó níos mó ann, iarrann sí ort dath eile a roghnú do cheann acu. Nuair a fhágann tú an comhrá, filleann gach IS ar a dath féin.
 ## Cuir IS leis nó bain amach í
-Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Tá trí áit do IS sa phlean saor in aisce, agus ocht n-áit sa phlean íoctha.
+Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Tá trí áit do IS sa phlean saor in aisce, agus an oiread áiteanna agus is mian leat sa phlean íoctha.
 ## Na ceithre chnaipe faoi ainm IS
 Oscail an roghchlár agus tapáil ainm IS faoin mBord cruinn. Osclaíonn ceithre chnaipe. Feiceann tú iad freisin nuair a osclaíonn tú bosca IS.
 Treoracha: inis don IS cad é a jab sa chomhrá seo.
@@ -94,14 +94,14 @@ SEA-LION v4: teangacha, úsáid ghinearálta. Sampla: scríobh sa Téalainnis, s
 Láidreachtaí ginearálta iad seo, ní gealltanais. Is féidir le haon IS a bheith mícheart, mar sin seiceáil a bhfuil tábhachtach.
 I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.
 ## IS a bhfuil eochair saor in aisce acu
-Teastaíonn eochair ó gach IS, agus tugann roinnt comhlachtaí ceann saor in aisce. I Stáit Aontaithe Mheiriceá is féidir leat eochracha saor in aisce a fháil do Gemini, GPT-OSS 20B agus Mistral Small. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis is iad GPT-OSS 20B agus Mistral Small atá ann. In Oirdheisceart na hÁise tá SEA-LION ann freisin. Tá deich gcinn eile sa liosta faoi Roghnaigh do chuid IS. Tá Saor in aisce marcáilte ar gach ceann.
+Teastaíonn eochair ó gach IS, agus tugann roinnt cuideachtaí ceann saor in aisce. Taispeánann “Roghnaigh do chuid IS” iad go léir sa liosta saor in aisce, de réir réigiúin. Ní thugann Google eochair saor in aisce chuige seo san Eoraip, sa Ríocht Aontaithe ná san Eilvéis, mar sin tá Gemini sa liosta íoctha ansin.
 Tá teorainneacha ag eochracha saor in aisce, agus is é an comhlacht a shocraíonn iad. Nuair a ritheann ceann amach, fan nó úsáid IS eile.
-Féadfaidh Google agus Mistral an méid a scríobhann tú ar eochair saor in aisce a úsáid chun a gcuid IS a fheabhsú. Ná seol aon rud príobháideach chucu.
+Féadfaidh Google an méid a scríobhann tú ar eochair saor in aisce a úsáid chun a chuid IS a fheabhsú. Ná seol aon rud príobháideach chuige.
 ## IS íoctha
 Gearrann ChatGPT, Claude agus Perplexity táille ort as an méid a úsáideann tú ar d’eochair. San Eoraip, sa Ríocht Aontaithe agus san Eilvéis, déanann Gemini amhlaidh freisin. Íocann tú an comhlacht sin go díreach. Ní chuireann CollabRater aon rud leis an mbille sin. Cosnaíonn formhór na IS eile sa liosta airgead freisin.
 ## Roghnaigh do chuid IS
 Tapáil Roghnaigh do chuid IS faoin mBord cruinn. Sleamhnaíonn liosta isteach ón taobh. Ag an mbarr, cuir tic leis na IS atá uait ag an mbord.
-Fúthu sin tá na IS eile go léir. Tapáil réigiún chun na IS as an áit sin amháin a fheiceáil. Cas air Le heochair saor in aisce amháin chun na cinn saor in aisce amháin a fheiceáil.
+Fúthu sin tá na IS eile go léir. Tapáil réigiún chun na IS as an áit sin amháin a fheiceáil. Tá na cinn saor in aisce ar barr agus na cinn íoctha thíos.
 Tapáil IS, faigh a heochair, greamaigh í agus tapáil Triail agus sábháil. Má tá an bord lán, bain IS eile ar dtús.
 Ní comhlacht IS é CollabRater agus ní íocann sé as seirbhísí IS. Is idir tusa agus an comhlacht sin aon táillí.
 ## Cuir aon IS leis
@@ -127,7 +127,7 @@ Triaileann CollabRater an eochair sula sábhálann sé í.
 ## Cá bhfaighidh tú gach eochair
 Gemini: aistudio.google.com/apikey. Saor in aisce lasmuigh den Eoraip, den Ríocht Aontaithe agus den Eilvéis.
 GPT-OSS 20B: console.groq.com/keys. Saor in aisce. Is é Groq an comhlacht.
-Mistral Small: console.mistral.ai/api-keys. Saor in aisce, ach iarrann sé d’uimhir ghutháin.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Saor in aisce, le síniú isteach Google.
 ChatGPT: platform.openai.com/api-keys. Íocann tú OpenAI.
 Claude: platform.claude.com/settings/keys. Íocann tú Anthropic.
@@ -382,7 +382,7 @@ Tugann an bosca faoin mbosca teachtaireachta rabhadh duit nuair atá cúig theac
 ## Conas a áirítear am gníomhach
 Áirítear am fad is atá tú ag comhrá, uair amháin do chách. Uair an chloig le tríocha bota, is uair an chloig amháin fós í. Cuirtear ar sos é nuair nach dtarlaíonn aon rud ar feadh 10 nóiméad. Is féidir leat seanchomhráite agus seanphleananna a léamh i gcónaí, fiú nuair atá na huaireanta caite.
 ## Cad a thugann an plean íoctha duit
-Níl teorainn ama ar an bplean íoctha, níl uasmhéid 20 teachtaireacht sa lá air, níl fógraí air, agus tá áit d’ocht IS ag an mbord in ionad trí cinn. Oscail Socruithe, ansin Pleananna, chun an praghas a fheiceáil. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú. Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Socraíonn na comhlachtaí IS a dteorainneacha agus a dtáillí féin i gcónaí.
+Níl teorainn ama ar an bplean íoctha, níl uasmhéid 20 teachtaireacht sa lá air, níl fógraí air, agus tá áit don oiread IS agus is mian leat ag an mbord in ionad trí cinn. Oscail Socruithe, ansin Pleananna, chun an praghas a fheiceáil. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú. Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Socraíonn na comhlachtaí IS a dteorainneacha agus a dtáillí féin i gcónaí.
 ## Cealaigh
 Cealaigh sa siopa ina n-íocann tú. Is leat an plean íoctha go deireadh na míosa. Ní stopann scriosadh do chuntais CollabRater íocaíochtaí an tsiopa, mar sin cealaigh ansin ar dtús.
 

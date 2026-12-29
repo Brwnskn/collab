@@ -209,7 +209,8 @@ export function createApp({
     }
     // Signing in by code is the email half of unblocking. The ticket lets them pay the 50 cents next.
     if (account.status === 'blocked') return { status: 'blocked', ticket: await openTicket(account.id) };
-    if (account.status !== 'active') return { status: account.status };
+    // Someone who waits, or whose sign-up is being looked at, can take it back. The ticket shows that the email is theirs.
+    if (account.status !== 'active') return { status: account.status, ticket: await openTicket(account.id, 'leave') };
     await seen(account.id);
     return { status: 'active', token: await openSession(account.id, deviceName) };
   }
@@ -657,10 +658,22 @@ export function createApp({
     return { received: true };
   }
 
-  async function openTicket(accountId) {
+  async function openTicket(accountId, what = 'unblock') {
     const token = randomToken();
-    await all('INSERT INTO turns (id, account_id, calls, expires_at) VALUES (?, ?, ?, ?)', `unblock:${await sha256(token)}`, accountId, 0, clock() + HOUR);
+    await all('INSERT INTO turns (id, account_id, calls, expires_at) VALUES (?, ?, ?, ?)', `${what}:${await sha256(token)}`, accountId, 0, clock() + HOUR);
     return token;
+  }
+
+  // Deletes an account that has not been opened yet. A blocked one stays, or blocking would mean nothing.
+  async function leave(request) {
+    const { ticket } = await readBody(request);
+    await limit(`leave:${place(request).network}`, 60, HOUR);
+    const row = typeof ticket === 'string' && await one(
+      "SELECT a.id, a.email FROM turns t JOIN accounts a ON a.id = t.account_id WHERE t.id = ? AND t.expires_at > ? AND a.status IN ('waiting', 'review')",
+      `leave:${await sha256(ticket)}`, clock());
+    if (!row) throw new Refusal(401, 'confirm_email');
+    await erase(row.id, row.email);
+    return { done: true };
   }
 
   // The email was confirmed by the code. Now the 50-cent card charge, checked with the payment company.
@@ -808,6 +821,7 @@ export function createApp({
       return { done: true };
     },
     'DELETE /v1/account': deleteAccount,
+    'POST /v1/leave': leave,
     'POST /v1/billing/checkout': checkout,
     'POST /v1/billing/manage': manage,
     'POST /v1/billing/stripe-news': stripeNews,

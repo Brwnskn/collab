@@ -19,7 +19,7 @@
   "month": "月",
   "year": "年",
   "noticeTitle": "開始之前",
-  "safetyNotice": "不得使用 CollabRater 威脅他人、策劃或造成傷害。我們會對聊天進行安全檢查。如發現嚴重危險，可能由工作人員檢視訊息，並可能向警方或其他機構報告。CollabRater 不是緊急服務，也不會監看每一個聊天。如果你或他人有危險，請撥打當地的緊急電話。",
+  "safetyNotice": "不得使用 CollabRater 威脅他人、策劃或造成傷害。我們會對聊天進行安全檢查。如發現嚴重危險，我們只記錄危險的類型，絕不記錄你的話。可能由工作人員檢視該記錄，並可能告知警方或其他機構。CollabRater 不是緊急服務，也不會監看每一個聊天。如果你或他人有危險，請撥打當地的緊急電話。",
   "providerNotice": "CollabRater 是服務提供商，不是 AI 公司。我們不收取 AI 模型的費用，各 AI 公司自行設定限制。",
   "agree": "我同意",
   "emailTitle": "你的電子郵件是什麼？",
@@ -646,5 +646,6 @@
   "testSell": "開啟付費以查看訊息",
   "askBack": "追問 {ai}",
   "acceptIt": "採納這個回答",
-  "acceptedIt": "你採納了這個回答"
+  "acceptedIt": "你採納了這個回答",
+  "areaMideast": "中東"
 }

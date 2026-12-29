@@ -16,7 +16,7 @@ KNOWN = {
     12: ['The Round Table shows on tablets'], 13: ['No practice answers in a finished app', 'The pretend ad is gone'],
     57: ['No Lead AI: no label and no button', 'Each AI answers you'], 58: ['A button to question one AI', 'A button to accept the answer that counts'],
     59: ['Every AI shows its sources, or says it has none'], 60: ['No tester code in any build'], 61: ['Free for everyone until you start selling'],
-    62: ['A message about the price on the day you start selling'],
+    62: ['A message about the price on the day you start selling'], 38: ['Every build uses the same parts'],
 }
 tests = ''.join(p.read_text(errors='ignore') for d in ('app/test', 'app/integration_test', 'server/test', 'calls/test') for p in (root / d).rglob('*') if p.suffix in ('.dart', '.js'))
 tagged = {int(n) for n in re.findall(r'LIST-(\d+)\b', tests)}

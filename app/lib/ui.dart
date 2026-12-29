@@ -12,6 +12,8 @@ import 'ai.dart';
 import 'device.dart';
 import 'export.dart';
 import 'l10n/app_localizations.dart';
+import 'terms_words.dart';
+import 'languages.dart';
 
 
 typedef T = AppLocalizations;
@@ -229,8 +231,19 @@ Future<bool> replaceBackup(String name, String text) async {
   return true;
 }
 
-Future<void> exportBlocks(BuildContext context, String title, List<Block> blocks, {required bool pdf}) async {
+/// Carl, Dec 27, 2026: every download keeps his cover. The words are the app's own terms, about AI answers and about what a user creates.
+List<Block> legalCover(BuildContext context) {
+  final terms = (termsWords[languageOf(context)] ?? termsWords['en']!).$1;
+  return [
+    const Block([Run('')]),
+    const Block([Run('CollabRater Team™', bold: true, size: 8)]),
+    for (final part in const [8, 9]) Block([Run('${terms[part].$1}: ', bold: true, size: 8), Run(terms[part].$2.replaceAll('\n', ' '), size: 8)]),
+  ];
+}
+
+Future<void> exportBlocks(BuildContext context, String title, List<Block> words, {required bool pdf}) async {
   final t = T.of(context);
+  final blocks = [...words, ...legalCover(context)];
   try {
     final done = await saveFile('$title.${pdf ? 'pdf' : 'docx'}', pdf ? await toPdf(blocks) : toWord(blocks));
     if (done && context.mounted) tell(context, savedWords(t));

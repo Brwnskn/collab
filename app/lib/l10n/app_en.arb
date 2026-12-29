@@ -26,7 +26,7 @@
   "month": "Month",
   "year": "Year",
   "noticeTitle": "Before you start",
-  "safetyNotice": "You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, a person may review the messages, and we may report them to the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.",
+  "safetyNotice": "You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, we note only what kind it is, never your words. A person may look at that note, and we may tell the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.",
   "providerNotice": "CollabRater is a service provider, not an AI company. We do not charge for the AI models, and each AI company sets its own limits.",
   "agree": "I agree",
   "emailTitle": "What’s your email?",
@@ -1159,5 +1159,6 @@
     }
   },
   "acceptIt": "Accept this answer",
-  "acceptedIt": "You accepted this answer"
+  "acceptedIt": "You accepted this answer",
+  "areaMideast": "Middle East"
 }

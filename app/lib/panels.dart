@@ -50,28 +50,25 @@ class AiPicker extends StatelessWidget {
             ],
             Text(t.aisCare, style: soft(context)),
             Text(t.pickBody),
-            for (final a in w.joined) _row(context, t, c, a),
             if (w.needsKeys) ...[
-              if (!field) heading(context, t.freeKeys),
-              for (final a in w.freeKey)
-                if (!field || w.hasKey(a.id)) _row(context, t, c, a),
+              // The AIs that are ready. All others are on the two lists below, so none is there twice.
+              for (final a in [...w.freeKey, ...w.ownKey, ...w.joined]) if (w.hasKey(a.id)) _row(context, t, c, a),
             ] else ...[
+              for (final a in w.joined) _row(context, t, c, a),
               heading(context, t.freeList),
               Text(t.freeListNote, style: soft(context)),
+              if (w.builtIn.any((a) => a.id == 'gemini-flash')) Text(t.geminiNote, style: soft(context)),
+              for (final a in w.builtIn) _row(context, t, c, a),
+              ExpansionTile(
+                key: const PageStorageKey('paidList'),
+                tilePadding: EdgeInsets.zero,
+                shape: const Border(),
+                initiallyExpanded: showPaid || c.seats.any((s) => aiById(s.ai).own),
+                title: heading(context, t.paidList),
+                subtitle: Text(t.paidListNote, style: soft(context)),
+                children: [for (final a in w.ownKey) _row(context, t, c, a)],
+              ),
             ],
-            if (w.builtIn.any((a) => a.id == 'gemini-flash')) Text(t.geminiNote, style: soft(context)),
-            for (final a in w.builtIn) _row(context, t, c, a),
-            if (w.needsKeys && field)
-              for (final a in w.ownKey) if (w.hasKey(a.id)) _row(context, t, c, a) else const SizedBox()
-            else ExpansionTile(
-              key: const PageStorageKey('paidList'),
-              tilePadding: EdgeInsets.zero,
-              shape: const Border(),
-              initiallyExpanded: showPaid || c.seats.any((s) => aiById(s.ai).own),
-              title: heading(context, w.needsKeys ? t.paidKeys : t.paidList),
-              subtitle: Text(t.paidListNote, style: soft(context)),
-              children: [for (final a in w.ownKey) _row(context, t, c, a)],
-            ),
             if (field) _Field(w),
           ]);
         },
@@ -141,6 +138,36 @@ Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = fals
       ),
     );
 
+String areaWord(T t, String area) => switch (area) {
+      'america' => t.areaAmerica,
+      'europe' => t.areaEurope,
+      'mideast' => t.areaMideast,
+      'india' => t.areaIndia,
+      'china' => t.areaChina,
+      'japan' => t.areaJapan,
+      _ => t.areaOwn,
+    };
+
+/// The color block above a region's AIs. The blocks run from yellow to blue.
+class AreaBand extends StatelessWidget {
+  const AreaBand(this.area, this.count, {super.key});
+  final String area;
+  final int count;
+  @override
+  Widget build(BuildContext context) {
+    final fill = Color(palette[areaColors[area]!]);
+    return Semantics(
+      header: true,
+      child: Container(
+        margin: const EdgeInsets.only(top: 6),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        decoration: BoxDecoration(color: fill, borderRadius: BorderRadius.circular(10)),
+        child: Text('${areaWord(T.of(context), area)} · $count', style: TextStyle(color: onColor(fill), fontWeight: FontWeight.bold)),
+      ),
+    );
+  }
+}
+
 /// The AIs that wait outside the app. Tapping one leads to its key, and with the key it joins the table.
 class _Field extends StatefulWidget {
   const _Field(this.w);
@@ -150,17 +177,9 @@ class _Field extends StatefulWidget {
 }
 
 class _FieldState extends State<_Field> {
-  bool _onlyFree = false;
-
   /// The region whose list is showing, or nothing for all of them.
   String _area = '';
   Workspace get w => widget.w;
-
-  static String _areaOf(AiInfo a) => a.id.startsWith('my-')
-      ? 'own'
-      : a.area.isNotEmpty
-          ? a.area
-          : const {'mistral-small': 'europe', 'sea-lion': 'india'}[a.id] ?? 'america';
 
   Future<void> _any() async {
     final t = T.of(context);
@@ -179,32 +198,29 @@ class _FieldState extends State<_Field> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     final all = w.inField;
-    final shown = [for (final a in all) if (!_onlyFree || w.isFree(a)) a];
-    final areas = {'own': t.areaOwn, 'america': t.areaAmerica, 'europe': t.areaEurope, 'china': t.areaChina, 'japan': t.areaJapan, 'india': t.areaIndia};
+    final areas = [for (final area in areaColors.keys) if (all.any((a) => areaOf(a) == area)) area];
     return Gap(space: 8, [
       const Divider(height: 24),
       Text(t.fieldCount('${all.length + w.joined.length}', '${[...all, ...w.joined].where(w.isFree).length}'), style: const TextStyle(fontWeight: FontWeight.bold)),
       Text(t.fieldNote, style: soft(context)),
       OutlinedButton.icon(key: const Key('anyAi'), onPressed: _any, icon: const Icon(Icons.add), label: Text(t.anyAi, textAlign: TextAlign.center)),
-      SwitchListTile(key: const Key('onlyFree'), contentPadding: EdgeInsets.zero, dense: true, title: Text(t.onlyFree), value: _onlyFree, onChanged: (v) => setState(() => _onlyFree = v)),
       Wrap(spacing: 6, runSpacing: 4, children: [
-        for (final area in areas.entries)
-          if (all.any((a) => _areaOf(a) == area.key))
-            ChoiceChip(
-              key: Key('area-${area.key}'),
-              label: Text('${area.value} · ${shown.where((a) => _areaOf(a) == area.key).length}'),
-              selected: _area == area.key,
-              onSelected: (on) => setState(() => _area = on ? area.key : ''),
-            ),
+        for (final area in areas)
+          ChoiceChip(
+            key: Key('area-$area'),
+            label: Text('${areaWord(t, area)} · ${all.where((a) => areaOf(a) == area).length}'),
+            selected: _area == area,
+            onSelected: (on) => setState(() => _area = on ? area : ''),
+          ),
       ]),
-      for (final area in areas.entries)
-        if ((_area.isEmpty || _area == area.key) && shown.any((a) => _areaOf(a) == area.key)) ...[
-          Padding(padding: const EdgeInsets.only(top: 8), child: heading(context, area.value)),
-          for (final a in shown) if (_areaOf(a) == area.key) _tile(t, a),
-        ],
-      if (!_onlyFree) ...[
-        Padding(padding: const EdgeInsets.only(top: 8), child: heading(context, t.notYet)),
-        Text(laterAis.map((a) => '${a.name} (${a.maker})').join(', '), style: soft(context)),
+      // Carl, Dec 29, 2026: one free list and one paid list, each by region, and no AI on both.
+      for (final free in [true, false]) ...[
+        Padding(key: Key(free ? 'freeAis' : 'paidAis'), padding: const EdgeInsets.only(top: 12), child: heading(context, free ? t.freeKeys : t.paidKeys)),
+        for (final MapEntry(key: area, value: ais) in w.byRegion(free: free).entries)
+          if (_area.isEmpty || _area == area) ...[
+            AreaBand(area, ais.length),
+            for (final a in ais) _tile(t, a),
+          ],
       ],
     ]);
   }
@@ -585,7 +601,7 @@ class _UpgradeState extends State<_Upgrade> {
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
-          row(t.rowSeats, '3', '8'),
+          row(t.rowSeats, '3', '∞'),
           row(t.rowKeys, t.yes, t.yes),
           row(t.rowTime, t.freeHours, t.noTimeLimit),
           row(t.rowMessages, t.freeMessages, t.noMessageCap),

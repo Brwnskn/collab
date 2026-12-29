@@ -69,7 +69,7 @@ Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziw
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
 Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
-Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny osiem.
+Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny tyle, ile chcesz.
 ## Cztery przyciski pod nazwą AI
 Otwórz menu i dotknij nazwy AI pod Okrągły stół. Rozwiną się cztery przyciski. Zobaczysz je też po otwarciu ramki AI.
 Instrukcje: powiedz AI, jakie ma zadanie w tym czacie.
@@ -94,14 +94,14 @@ SEA-LION v4: języki, ogólne zastosowania. Przykład: pisanie po tajsku, indone
 To ogólne mocne strony, a nie obietnice. Każde AI może się mylić, więc sprawdzaj to, co ważne.
 W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.
 ## AI z darmowym kluczem
-Każda AI potrzebuje klucza, a niektóre firmy dają go za darmo. W Stanach Zjednoczonych można dostać darmowe klucze do Gemini, GPT-OSS 20B i Mistral Small. W Europie, Wielkiej Brytanii i Szwajcarii są to GPT-OSS 20B i Mistral Small. W Azji Południowo-Wschodniej jest też SEA-LION. Na liście Wybierz swoje AI jest jeszcze dziesięć. Każda ma oznaczenie Darmowy.
+Każda AI potrzebuje klucza, a niektóre firmy dają go za darmo. „Wybierz swoje AI” pokazuje je wszystkie na darmowej liście, według regionów. W Europie, Wielkiej Brytanii i Szwajcarii Google nie daje do tego darmowego klucza, więc tam Gemini jest na liście płatnej.
 Darmowe klucze mają limity ustalane przez firmę. Gdy jeden się wyczerpie, poczekaj albo użyj innej AI.
-Google i Mistral mogą używać tego, co wpisujesz przy darmowym kluczu, do ulepszania swoich AI. Nie wysyłaj im niczego prywatnego.
+Google może używać tego, co wpisujesz przy darmowym kluczu, do ulepszania swoich AI. Nie wysyłaj mu niczego prywatnego.
 ## Płatne AI
 ChatGPT, Claude i Perplexity pobierają opłaty za to, czego używasz na swoim kluczu. W Europie, Wielkiej Brytanii i Szwajcarii robi to także Gemini. Płacisz bezpośrednio tej firmie. CollabRater nic do tego rachunku nie dolicza. Większość pozostałych AI z listy też kosztuje.
 ## Wybierz swoje AI
 Dotknij Wybierz swoje AI pod Okrągły stół. Z boku wysunie się lista. U góry zaznacz AI, które chcesz mieć przy stole.
-Pod nimi są wszystkie pozostałe AI. Dotknij regionu, aby zobaczyć tylko AI stamtąd. Włącz Tylko z darmowym kluczem, aby zobaczyć tylko darmowe.
+Pod nimi są wszystkie pozostałe AI. Dotknij regionu, aby zobaczyć tylko AI stamtąd. Darmowe są u góry, a płatne poniżej.
 Dotknij AI, zdobądź jej klucz, wklej go i dotknij Sprawdź i zapisz. Jeśli stół jest pełny, najpierw usuń inną AI.
 CollabRater nie jest firmą AI i nie płaci za usługi AI. Ewentualne opłaty są między tobą a tą firmą.
 ## Dodaj dowolną AI
@@ -127,7 +127,7 @@ CollabRater sprawdza klucz, zanim go zapisze.
 ## Skąd wziąć każdy klucz
 Gemini: aistudio.google.com/apikey. Za darmo poza Europą, Wielką Brytanią i Szwajcarią.
 GPT-OSS 20B: console.groq.com/keys. Za darmo. Ta firma to Groq.
-Mistral Small: console.mistral.ai/api-keys. Za darmo, ale prosi o numer telefonu.
+Mistral Small: console.mistral.ai/api-keys.
 SEA-LION: playground.sea-lion.ai. Za darmo, z logowaniem przez Google.
 ChatGPT: platform.openai.com/api-keys. Płacisz firmie OpenAI.
 Claude: platform.claude.com/settings/keys. Płacisz firmie Anthropic.
@@ -383,7 +383,7 @@ Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mn
 ## Jak liczony jest aktywny czas
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan
-Płatny plan nie ma limitu czasu, dziennego limitu 20 wiadomości ani reklam, a przy stole jest miejsce dla ośmiu AI zamiast trzech. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
+Płatny plan nie ma limitu czasu, dziennego limitu 20 wiadomości ani reklam, a przy stole jest miejsce dla tylu AI, ile chcesz, zamiast trzech. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 

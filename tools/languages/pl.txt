@@ -17,7 +17,7 @@
 17|Miesiąc
 18|Rok
 19|Zanim zaczniesz
-20|Nie wolno używać CollabRatera do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Sprawdzamy czaty ze względów bezpieczeństwa. Jeśli zobaczymy poważne zagrożenie, człowiek może przejrzeć wiadomości, a my możemy zgłosić je policji lub innemu organowi. CollabRater nie jest służbą ratunkową i nie obserwuje każdego czatu. Jeśli ty lub ktoś inny jest w niebezpieczeństwie, zadzwoń pod lokalny numer alarmowy.
+20|Nie wolno używać CollabRatera do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Sprawdzamy czaty ze względów bezpieczeństwa. Jeśli zobaczymy poważne zagrożenie, zapisujemy tylko jego rodzaj, nigdy twoje słowa. Człowiek może przejrzeć tę notatkę, a my możemy powiadomić policję lub inny organ. CollabRater nie jest służbą ratunkową i nie obserwuje każdego czatu. Jeśli ty lub ktoś inny jest w niebezpieczeństwie, zadzwoń pod lokalny numer alarmowy.
 21|CollabRater jest dostawcą usługi, a nie firmą AI. Nie pobieramy opłat za modele AI, a każda firma AI ustala własne limity.
 22|Zgadzam się
 23|Jaki jest twój e-mail?
@@ -663,3 +663,4 @@
 606|Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.
 607|Tylko obrazy i diagramy, jako pliki
 608|Obraz został skopiowany. Możesz go teraz wkleić.
+671|Bliski Wschód

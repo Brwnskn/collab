@@ -19,7 +19,7 @@
   "month": "Monat",
   "year": "Jahr",
   "noticeTitle": "Bevor es losgeht",
-  "safetyNotice": "Du darfst CollabRater nicht nutzen, um jemandem zu drohen, Schaden zu planen oder zuzufügen. Wir prüfen Chats aus Sicherheitsgründen. Bei einem ernsten Risiko kann eine Person die Nachrichten prüfen, und wir können sie der Polizei oder einer anderen Behörde melden. CollabRater ist kein Notdienst und überwacht nicht jeden Chat. Wenn du oder jemand anderes in Gefahr ist, ruf die örtliche Notrufnummer an.",
+  "safetyNotice": "Du darfst CollabRater nicht nutzen, um jemandem zu drohen, Schaden zu planen oder zuzufügen. Wir prüfen Chats aus Sicherheitsgründen. Wenn wir ein ernstes Risiko sehen, halten wir nur fest, welcher Art es ist, niemals deine Worte. Eine Person kann sich diesen Vermerk ansehen, und wir können die Polizei oder eine andere Behörde informieren. CollabRater ist kein Notdienst und überwacht nicht jeden Chat. Wenn du oder jemand anderes in Gefahr ist, ruf die örtliche Notrufnummer an.",
   "providerNotice": "CollabRater ist ein Dienstanbieter, kein KI-Unternehmen. Wir berechnen nichts für die KI-Modelle, und jedes KI-Unternehmen legt eigene Grenzen fest.",
   "agree": "Ich stimme zu",
   "emailTitle": "Wie lautet deine E-Mail-Adresse?",
@@ -646,5 +646,6 @@
   "testSell": "Bezahlung einschalten, um die Nachricht zu sehen",
   "askBack": "{ai} nachfragen",
   "acceptIt": "Diese Antwort annehmen",
-  "acceptedIt": "Du hast diese Antwort angenommen"
+  "acceptedIt": "Du hast diese Antwort angenommen",
+  "areaMideast": "Naher Osten"
 }

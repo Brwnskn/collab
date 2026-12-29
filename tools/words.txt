@@ -591,3 +591,4 @@ testSell|Turn payment on, to see the message|Bezahlung einschalten, um die Nachr
 askBack|Question {ai}|{ai} nachfragen
 acceptIt|Accept this answer|Diese Antwort annehmen
 acceptedIt|You accepted this answer|Du hast diese Antwort angenommen
+areaMideast|Middle East|Naher Osten

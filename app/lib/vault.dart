@@ -10,10 +10,43 @@ import 'store.dart';
 /// Keeps chats, documents and settings in one locked file on this device.
 /// The key to it stays in the system's own protected storage.
 class Vault {
-  Vault(this._file, this._store);
-  final File? _file; // null in tests: nothing is written
+  Vault(this._first, this._store) : _file = _first;
+  final File? _first; // null in tests: nothing is written
+  File? _file;
   final Store _store;
   static final _cipher = AesGcm.with256bits();
+
+  /// Whose chats the first file holds. Only a fingerprint of the email is kept.
+  Future<String?> owner() => _store.read('vaultOwner');
+  static String _mark(String who) {
+    // Two rounds of FNV, enough to tell the people on one device apart.
+    var a = 0x811c9dc5, b = 0x01000193;
+    for (final c in who.codeUnits) {
+      a = ((a ^ c) * 0x01000193) & 0xffffffff;
+      b = ((b + c) * 0x85ebca6b) & 0xffffffff;
+    }
+    return a.toRadixString(16).padLeft(8, '0') + b.toRadixString(16).padLeft(8, '0');
+  }
+
+  /// True when the open file is this person's. [before] is the owner's fingerprint, an email from an older copy, or nothing.
+  bool isFor(String who, {required String before}) {
+    final mark = _mark(who);
+    final first = before.isEmpty || before == mark || before.toLowerCase() == who;
+    return _file?.path == _first?.path ? first : _file!.path.endsWith('-$mark');
+  }
+
+  /// Remembers the first person on this device.
+  Future<void> own(String who) async {
+    if (_file?.path == _first?.path && await owner() == null) await _store.write('vaultOwner', _mark(who));
+  }
+
+  /// Opens the other person's file. The one that was open stays as it is.
+  Future<void> moveTo(String who) async {
+    await _saving.catchError((_) {});
+    final first = _first;
+    if (first == null) return;
+    _file = await owner() == _mark(who) ? first : File('${first.path}-${_mark(who)}');
+  }
   Future<void> _saving = Future.value();
 
   static List<int> _bytes(int n) {
