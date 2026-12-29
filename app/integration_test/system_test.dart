@@ -95,7 +95,7 @@ void main() {
     for (final ai in [...keyPages.keys.where((a) => a != 'ollama')]) {
       final said = await tester.runAsync(() async {
         try {
-          await w.addKey(ai, 'not-a-real-key');
+          await w.addKey(ai, 'not-a-real-key', trial: true);
           return 'accepted';
         } on AiProblem catch (e) {
           return e.name;
