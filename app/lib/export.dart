@@ -208,14 +208,15 @@ Future<pw.ThemeData> _phoneFonts() async {
 
 /// The computer's own fonts, so letters beyond English come out right.
 Future<pw.ThemeData?> _computerFonts() async {
-  if (Platform.isLinux) {
+  if (!Platform.isWindows) {
     try {
       return await _phoneFonts();
     } catch (_) {
-      return null; // Only in tests, which run without these fonts.
+      // The fonts are added when an app is made, so the tests run without them. In a real app they must be there.
+      if (Platform.environment.containsKey('FLUTTER_TEST')) return null;
+      rethrow;
     }
   }
-  if (!Platform.isWindows) return _phoneFonts();
   Future<pw.Font?> font(String name) async {
     final file = File('${Platform.environment['SystemRoot'] ?? r'C:\Windows'}\\Fonts\\$name');
     return await file.exists() ? pw.Font.ttf((await file.readAsBytes()).buffer.asByteData()) : null;
