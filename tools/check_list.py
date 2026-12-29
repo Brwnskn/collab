@@ -20,12 +20,24 @@ KNOWN = {
 }
 tests = ''.join(p.read_text(errors='ignore') for d in ('app/test', 'app/integration_test', 'server/test', 'calls/test') for p in (root / d).rglob('*') if p.suffix in ('.dart', '.js'))
 tagged = {int(n) for n in re.findall(r'LIST-(\d+)\b', tests)}
-missing, waiting = [], []
+missing, waiting, complete = [], [], []
+rows = []
 for r in csv.DictReader(open(root / 'records/TODO.csv')):
     no = int(r['no'])
     here = no in tagged or (no in KNOWN and all(CODE[k](root) for k in KNOWN[no]))
     print(f"{'IN     ' if here else 'NOT IN ' if r['group'].startswith('Not built') else 'LOOK   '} {no:3}  {r['what']}")
-    if not here:
+    rows.append((no, r['what'], here, r['carl_saw_it'].strip()))
+    if here:
+        complete.append(no)
+    else:
         (missing if r['group'].startswith('Not built') else waiting).append(no)
+if '--write' in args:
+    # Two lists for Carl, always written from the check above and never by hand.
+    note = 'Written by tools/check_list.py from the code itself. Do not change it by hand.\n\n'
+    left = [x for x in rows if not x[2]]
+    done = [x for x in rows if x[2]]
+    (root / 'records/TO_COMPLETE.md').write_text(f'# To complete: {len(left)}\n' + note + ''.join(f'- [ ] {no}. {what}{" (needs Carl, somebody else or a device)" if no in waiting else ""}\n' for no, what, _, _ in left))
+    (root / 'records/COMPLETED.md').write_text(f'# Completed: {len(done)}\n' + note + 'Completed means that the code has it and the check found it. Whether it works on your tablet stands beside it.\n\n'
+        + ''.join(f'- [x] {no}. {what} ({"Carl saw it work: " + saw if saw else "not yet tried on the tablet"})\n' for no, what, _, saw in done))
 print(f'\n{len(missing)} NOT IN. {len(waiting)} more need Carl, somebody else or a check on a device.')
 sys.exit(1 if missing and '--all' in args else 0)
