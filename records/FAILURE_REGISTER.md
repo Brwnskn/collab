@@ -61,3 +61,22 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
 
 Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server tests, the Android and Windows code compile. The Mac run is waiting for a machine. F35 to F42 and F49 still need a try with real keys, a real microphone and Carl's eyes.
+
+## Left over from the Dec 28 audit, which were only in the handover list until now
+| ID | What | Status |
+| --- | --- | --- |
+| F51 | The app says "20 messages left", but messages on the user's own key are not counted | OPEN. Needs Carl's choice. |
+| F52 | Someone else who signs in on the same device can see the chats kept on it | OPEN. |
+| F53 | A paid table stops at 8 AIs. Carl said as many as they wish | OPEN. |
+| F54 | The iPhone, iPad and Mac icon and the website are still in the old green | OPEN. |
+| F55 | The website has no links to the terms and privacy pages | OPEN. |
+| F56 | The safety notice says a person may review messages. Nobody can, because they are not kept | OPEN. |
+| F57 | Someone blocked or waiting can't delete their own account | OPEN. |
+| F58 | A changed copy of the app could skip the safety check | OPEN. |
+| F59 | The 50-cent charge that unblocks an account is not connected | OPEN. |
+| F60 | Files from earlier messages are not sent again to the AIs later | OPEN. |
+| F61 | Very long chats redraw completely and may get slow | OPEN. |
+| F62 | The versions of the building parts are not pinned, so two builds can differ | OPEN. |
+| F63 | Scheduled items, personal finances and GIFs are missing | OPEN. |
+| F64 | Four of the records ChatGPT's plan asked for were never made: test results, changelog, release checklist, known limitations | FIXED Dec 29, 2026. They are in records/. |
+| F65 | The plan asked for steps to repeat, cause, files and test output for every failure. Most entries here have only a short proof | OPEN. |
