@@ -106,7 +106,8 @@ class Vault {
   /// Throws if the password is wrong or the file was damaged.
   static Future<dynamic> openWithPassword(String text, String password) => Isolate.run(() async {
         final j = jsonDecode(text) as Map;
-        if (j['app'] != 'CollabRater') throw const FormatException('not a CollabRater file');
+        // A newer app may lock its backups in another way. Guessing could bring back rubbish.
+        if (j['app'] != 'CollabRater' || j['v'] != 1) throw const FormatException('not a CollabRater file');
         final key = await _fromPassword(password, base64Decode(j['salt'] as String));
         return jsonDecode(utf8.decode(await _open(base64Decode(j['data'] as String), key)));
       });

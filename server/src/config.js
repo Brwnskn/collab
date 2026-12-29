@@ -46,6 +46,8 @@ export function loadConfig(env) {
     callsPerTurn: 32,
     // The stores put this in the address they send their messages to.
     storeNewsKey: env.STORE_NEWS_KEY ?? '',
+    // How many purchases are looked at again each hour. Those about to run out come first.
+    storeChecks: Number(env.STORE_CHECKS) || 8,
     normalPrice: 250,
     // India $1.50, South America $1. Countries not listed pay $2.50.
     prices: prices(env.COUNTRY_PRICES

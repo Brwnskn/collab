@@ -72,8 +72,9 @@ class MainActivity : FlutterActivity() {
                                 val room = android.os.StatFs(android.os.Environment.getExternalStorageDirectory().path).availableBytes
                                 if (room < (content?.size ?: 0).toLong() + 100_000_000L) throw java.io.IOException("no room")
                                 contentResolver.query(files, arrayOf(MediaStore.MediaColumns._ID),
-                                    "${MediaStore.MediaColumns.DISPLAY_NAME} = ? AND ${MediaStore.MediaColumns.RELATIVE_PATH} = ?",
-                                    arrayOf(name, "Download/CollabRater/$folder/"), null)?.use { found ->
+                                    // "new" is one that was cut off before it got its name.
+                                    "${MediaStore.MediaColumns.DISPLAY_NAME} IN (?, ?) AND ${MediaStore.MediaColumns.RELATIVE_PATH} = ?",
+                                    arrayOf(name, "new $name", "Download/CollabRater/$folder/"), null)?.use { found ->
                                     while (found.moveToNext()) old.add(android.content.ContentUris.withAppendedId(files, found.getLong(0)))
                                 }
                             }

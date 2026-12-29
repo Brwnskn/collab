@@ -1252,12 +1252,18 @@ class Workspace extends ChangeNotifier {
   int get _amount =>
       [
         for (final c in chats)
-          if (!c.temporary) ...[c.messages.length, for (final m in c.privates.values) m.length],
-        for (final d in docs) d.content.length,
-        for (final p in projects) p.files.length + 1,
-        bots.length,
-        vocabulary.length,
-      ].fold(0, (a, b) => a + b);
+          if (!c.temporary) ...[c.title, ...c.plan, for (final m in [...c.messages, for (final p in c.privates.values) ...p]) '${m.id}${m.text.length}'],
+        for (final d in docs) '${d.title}${jsonEncode(d.content)}',
+        for (final p in projects) '${p.name}${p.files.length}',
+        for (final b in bots) jsonEncode(b.toJson()),
+        ...vocabulary,
+      ].fold(0, (a, words) {
+        // Not only how much: one chat deleted and another begun is something new too.
+        for (final n in words.codeUnits) {
+          a = (a * 31 + n) & 0x3fffffff;
+        }
+        return a == 0 ? 1 : a;
+      });
 
   String get _today => _clock().toIso8601String().substring(0, 10);
 
@@ -1324,24 +1330,76 @@ class Workspace extends ChangeNotifier {
   /// Adds what is in the backup and removes nothing. Returns how many things came back.
   Future<int> restoreBackup(String text, String password) async {
     final d = ((await Vault.openWithPassword(text, password)) as Map).cast<String, dynamic>();
+    // Everything is read first, so a damaged part can't leave half a backup behind.
+    final newChats = _all(d['chats'], Chat.fromJson), newProjects = _all(d['projects'], Project.fromJson);
+    final newDocs = _all(d['docs'], Doc.fromJson), newBots = _all(d['bots'], Bot.fromJson);
+    final newWords = ((d['vocabulary'] as List?) ?? []).cast<String>().toList();
     var added = 0;
-    void merge<T>(List<T> into, List<T> from, String Function(T) id) {
+    // [both] brings in what the same thing has more of in the backup, for example a chat that went on on the other device.
+    void merge<T>(List<T> into, List<T> from, String Function(T) id, bool Function(T here, T there) both) {
       for (final x in from) {
-        if (into.any((y) => id(y) == id(x))) continue;
-        into.add(x);
-        added++;
+        final here = into.where((y) => id(y) == id(x)).firstOrNull;
+        if (here == null) {
+          into.add(x);
+          added++;
+        } else if (both(here, x)) {
+          added++;
+        }
       }
     }
 
-    merge(chats, _all(d['chats'], Chat.fromJson), (c) => c.id);
-    merge(projects, _all(d['projects'], Project.fromJson), (p) => p.id);
-    merge(docs, _all(d['docs'], Doc.fromJson), (x) => x.id);
-    merge(bots, _all(d['bots'], Bot.fromJson), (b) => b.id);
-    for (final v in ((d['vocabulary'] as List?) ?? []).cast<String>()) {
+    merge(chats, newChats, (c) => c.id, (here, there) {
+      final longer = there.messages.length > here.messages.length;
+      var more = false;
+      for (final ai in there.privates.keys) {
+        final (words, grew) = _together(here.privates[ai] ?? const [], there.privates[ai]!);
+        if (grew) here.privates[ai] = words;
+        more |= grew;
+      }
+      final (words, grew) = _together(here.messages, there.messages);
+      if (grew) here.messages = words;
+      for (final point in there.plan) {
+        // The plan of the longer chat is the newer one. Points only it has are added.
+        if (longer && !here.plan.contains(point)) here.plan.add(point);
+      }
+      here.crisis |= there.crisis;
+      return more || grew;
+    });
+    merge(projects, newProjects, (p) => p.id, (here, there) {
+      final missing = [for (final f in there.files) if (!here.files.any((g) => g.name == f.name && g.bytes.length == f.bytes.length && g.text == f.text)) f];
+      here.files.addAll(missing);
+      return missing.isNotEmpty;
+    });
+    // A document that was changed on both devices is kept twice. Bringing the same backup back again adds no third one.
+    merge(docs, [
+      for (final x in newDocs)
+        if (docs.where((y) => y.id == x.id).firstOrNull case final here? when jsonEncode(here.content) != jsonEncode(x.content))
+          Doc(id: '${x.id}~${_sum(jsonEncode(x.content))}', title: '${x.title} (2)', content: x.content, project: x.project, chat: x.chat, made: x.made)
+        else
+          x,
+    ], (x) => x.id, (_, _) => false);
+    merge(bots, newBots, (b) => b.id, (_, _) => false);
+    for (final v in newWords) {
       if (!vocabulary.contains(v)) vocabulary.add(v);
     }
     changed(now: true);
     return added;
+  }
+
+  static int _sum(String words) => words.codeUnits.fold(7, (a, n) => (a * 31 + n) & 0x3fffffff);
+
+  /// The messages of one chat from two devices, each once and in the order they were written.
+  static (List<Message>, bool) _together(List<Message> here, List<Message> there) {
+    final known = {for (final m in here) m.id};
+    final missing = [for (final m in there) if (!known.contains(m.id)) m];
+    if (missing.isEmpty) return (here, false);
+    final ids = {for (final m in there) m.id};
+    // It only went on over there, or was begun over there.
+    if (here.every((m) => ids.contains(m.id))) return ([...there], true);
+    final all = [...here, ...missing];
+    final place = {for (final (i, m) in all.indexed) m.id: i};
+    all.sort((a, b) => a.time.compareTo(b.time) != 0 ? a.time.compareTo(b.time) : place[a.id]!.compareTo(place[b.id]!));
+    return (all, true);
   }
 
   /// Clears this device when the account is deleted.

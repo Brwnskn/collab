@@ -216,7 +216,12 @@ abstract class KeyedAi extends Ai {
           final data = line.substring(5).trim();
           if (data.isEmpty || data == '[DONE]') continue;
           final event = jsonDecode(data);
-          if (event is Map) yield* Stream.fromIterable(read(event.cast<String, dynamic>()));
+          // One by one. A damaged part inside a "yield*" would get past the catches below.
+          if (event is Map) {
+            for (final part in read(event.cast<String, dynamic>())) {
+              yield part;
+            }
+          }
         }
       } on AiProblem {
         rethrow;

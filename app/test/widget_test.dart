@@ -37,6 +37,7 @@ import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_tts/flutter_tts.dart' show FlutterTts;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
@@ -67,7 +68,10 @@ class _FakeShop implements Shop {
   }
 
   @override
-  Future<void> restore(String owner) async {}
+  Future<void> restore() async {}
+  @override
+  Future<void> catchUp() async => caughtUp = true;
+  bool caughtUp = false;
 }
 
 class _PayApi extends PracticeApi {
@@ -77,9 +81,36 @@ class _PayApi extends PracticeApi {
   @override
   Future<String> storeStart(String token, String store) async => refuse == null ? 'owner-1' : throw ApiError(refuse!);
   @override
-  Future<void> storeBuy(String token, String store, String proof) async => refuse == null ? proofs.add(proof) : throw ApiError(refuse!);
+  Future<bool> storeBuy(String token, String store, String proof) async {
+    if (refuse != null) throw ApiError(refuse!);
+    proofs.add(proof);
+    return !old;
+  }
+
+  bool old = false;
   @override
   Future<String> checkout(String token) async => 'https://pay.test/';
+}
+
+class _FakeVoice extends FlutterTts {
+  final said = <String>[];
+  Future<void> Function()? onSpeak;
+  @override
+  Future<dynamic> speak(String text, {bool focus = false}) async {
+    said.add(text);
+    await onSpeak?.call();
+  }
+
+  @override
+  Future<dynamic> stop() async {}
+  @override
+  Future<dynamic> setLanguage(String language) async {}
+  @override
+  Future<dynamic> setVoice(Map<String, String> voice) async {}
+  @override
+  Future<dynamic> setPitch(double pitch) async {}
+  @override
+  Future<dynamic> setSpeechRate(double rate) async {}
 }
 
 class World {
@@ -1270,6 +1301,26 @@ void main() {
       await pumpEventQueue();
       expect((opened, told, pay.news), (1, 1, PayNews.paid));
       expect(api.proofs, ['p']);
+      // A purchase that has run out is no plan.
+      api.old = true;
+      shop.talk.add(const Sale('bought', proof: 'old'));
+      await pumpEventQueue();
+      expect(pay.news, PayNews.nothing);
+    });
+
+    test('a purchase from last time comes in quietly, and trouble with it shows nothing', () async {
+      final shop = _FakeShop(), api = _PayApi()..refuse = 'purchase_in_use';
+      final pay = Pay(api, () => 'token', shop: shop, onPaid: () async {});
+      addTearDown(pay.dispose);
+      await pay.catchUp();
+      expect(shop.caughtUp, isTrue);
+      shop.talk.add(const Sale('bought', proof: 'p'));
+      await pumpEventQueue();
+      expect(pay.news, PayNews.none);
+      api.refuse = null;
+      shop.talk.add(const Sale('bought', proof: 'p'));
+      await pumpEventQueue();
+      expect(pay.news, PayNews.paid);
     });
 
     test('refusals, stopping, restoring nothing, and the website for computers', () async {
@@ -1434,6 +1485,86 @@ void main() {
       expect(await w.unlockKeys('no'), isFalse);
       expect(await w.unlockKeys('lock'), isTrue);
     }, timeout: const Timeout(Duration(minutes: 2)));
+  });
+
+  group('moving between two devices', () {
+    test('a chat that went on elsewhere brings its new messages, and nothing comes twice', () async {
+      final phone = await workspace(), tablet = await workspace();
+      await phone.send('first question', to: 'gpt-oss');
+      const word = 'correct horse';
+      expect(await tablet.restoreBackup(await phone.backup(word), word), greaterThan(0));
+      final there = tablet.chats.firstWhere((c) => c.id == phone.current!.id);
+      expect(there.messages.map((m) => m.id), phone.current!.messages.map((m) => m.id));
+      // The tablet goes on, and so does the phone.
+      tablet.current = there;
+      await tablet.send('second question', to: 'gpt-oss');
+      expect(await phone.restoreBackup(await tablet.backup(word), word), greaterThan(0));
+      expect(phone.current!.messages.map((m) => m.text), contains('second question'));
+      await phone.send('from the phone', to: 'gpt-oss');
+      await tablet.send('from the tablet', to: 'gpt-oss');
+      final back = await tablet.backup(word);
+      expect(await phone.restoreBackup(back, word), 1);
+      final said = [for (final m in phone.current!.messages) if (m.who == 'user') m.text];
+      expect(said, unorderedEquals(['first question', 'second question', 'from the phone', 'from the tablet']));
+      expect(said.take(2), ['first question', 'second question']);
+      expect(await phone.restoreBackup(back, word), 0);
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
+    test('a document changed on both devices is kept twice, once', () async {
+      final a = await workspace(), b = await workspace();
+      const word = 'correct horse';
+      a.docs.add(Doc(id: 'd', title: 'Letter', content: [{'insert': 'one\n'}]));
+      b.docs.add(Doc(id: 'd', title: 'Letter', content: [{'insert': 'two\n'}]));
+      final file = await a.backup(word);
+      await b.restoreBackup(file, word);
+      await b.restoreBackup(file, word);
+      expect(b.docs.map((d) => d.title), ['Letter', 'Letter (2)']);
+      expect(b.docs.first.content, [{'insert': 'two\n'}]);
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
+    test('a damaged part brings back nothing at all, and a newer kind of backup is refused', () async {
+      final w = await workspace();
+      const word = 'correct horse';
+      final before = w.chats.length;
+      final half = await Vault.lockWithPassword({'chats': [Chat(title: 'Good', seats: [], lead: '').toJson()], 'docs': [42]}, word);
+      await expectLater(w.restoreBackup(half, word), throwsA(anything));
+      expect(w.chats, hasLength(before));
+      final newer = jsonDecode(await w.backup(word)) as Map;
+      newer['v'] = 2;
+      await expectLater(w.restoreBackup(jsonEncode(newer), word), throwsA(anything));
+    }, timeout: const Timeout(Duration(minutes: 3)));
+  });
+
+  group('the speaker', () {
+    test('answers are read the way they should sound, in pieces a phone accepts', () {
+      expect(spokenParts('# Plan\n**Buy** two [bikes](https://a.test/x) and *sell* one_two.\n```\ncode\n```\n- done'), ['Plan\nBuy two bikes and sell one_two.\n \ndone']);
+      expect(spokenParts('| A | B |\n|---|---|\n| 1 | 2 |').single, isNot(contains('|')));
+      expect(spokenParts('```\nonly code\n```'), isEmpty);
+      final long = spokenParts('This is one sentence of an answer. ' * 400);
+      expect(long.length, greaterThan(10));
+      expect(long.every((p) => p.length <= 800), isTrue);
+      expect(long.join(' ').split('sentence').length, 401, reason: 'nothing is left out');
+      final emoji = spokenParts('😀a' * 2000);
+      expect(emoji.join().runes.length, 4000, reason: 'no letter is cut in half');
+    });
+
+    test('a long answer is read to the end, Stop ends it, and a broken voice loses nothing', () async {
+      final voice = _FakeVoice();
+      final speech = Speech(voice)..use(const Locale('de'));
+      Future<void> read() => speech.read([(ai: 'claude', text: 'Ein Satz. ' * 300), (ai: 'chatgpt', text: 'Ende.')], team: ['claude', 'chatgpt'], chosen: {}, speed: 1);
+      await read();
+      expect(voice.said.last, 'Ende.');
+      expect(voice.said.length, greaterThan(3));
+      expect(speech.speaking.value, isNull);
+      voice
+        ..said.clear()
+        ..onSpeak = speech.stop;
+      await read();
+      expect(voice.said, hasLength(1));
+      voice.onSpeak = () => throw PlatformException(code: 'broken');
+      await read();
+      expect(speech.speaking.value, isNull);
+    });
   });
 
   group('writing and files', () {
@@ -1645,7 +1776,6 @@ void main() {
     expect(w.placeOf('claude'), 84);
     w.current = chat;
     expect(w.placeOf('claude'), isNot(24), reason: 'leaving the chat ended it');
-    w.dispose();
   });
 
   test('old messages keep their color, and the chat says who left and joined', () async {
@@ -1841,7 +1971,8 @@ void main() {
         for (final language in ['de', 'el', 'fi', 'ar', 'en']) {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();
-          expect(tester.takeException(), isNull, reason: language);
+          final wrong = tester.takeException();
+          expect(wrong, isNull, reason: '$language ${wrong is FlutterError ? wrong.toStringDeep() : ''}');
         }
         await tester.binding.handlePopRoute();
         await tester.pumpAndSettle();
@@ -2073,6 +2204,8 @@ void main() {
       expect(find.byKey(const Key('gallerySave-0')), findsOneWidget);
       await tap(tester, find.byTooltip('Close').last);
       await menu(tester, more: false);
+      // More takes the room of the chats below it, so it is closed first.
+      await tap(tester, find.byKey(const Key('more')));
       await tap(tester, find.byTooltip('Chat options').first);
       await tap(tester, find.byKey(const Key('copyChat')));
       for (final id in ['words', 'pictures', 'all']) {

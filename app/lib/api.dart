@@ -77,8 +77,8 @@ abstract class Api {
   /// Before the app store's payment window opens. Returns the number that ties the purchase to this account.
   Future<String> storeStart(String token, String store) async => throw ApiError('store_not_connected');
 
-  /// Hands the store's proof to our server, which asks the store itself.
-  Future<void> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
+  /// Hands the store's proof to our server, which asks the store itself. True when the paid plan is open now.
+  Future<bool> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
 
   /// The payment page on the website, for Windows and Linux.
   Future<String> checkout(String token) async => throw ApiError('payment_not_connected');
@@ -185,8 +185,8 @@ class HttpApi extends Api {
       (await _call('POST', '/v1/billing/store-start', body: {'store': store}, token: token))['owner'] as String;
 
   @override
-  Future<void> storeBuy(String token, String store, String proof) =>
-      _call('POST', '/v1/billing/store', body: {'store': store, 'proof': proof}, token: token);
+  Future<bool> storeBuy(String token, String store, String proof) async =>
+      (await _call('POST', '/v1/billing/store', body: {'store': store, 'proof': proof}, token: token))['plan'] == 'paid';
 
   @override
   Future<String> checkout(String token) async => (await _call('POST', '/v1/billing/checkout', body: const {}, token: token))['url'] as String;

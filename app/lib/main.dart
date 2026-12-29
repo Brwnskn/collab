@@ -44,6 +44,12 @@ Future<void> main() async {
     session.addListener(() => workspace.applyAccount(session.account));
     workspace.pay = Pay(session.api, () => session.token,
         shop: DeviceShop.here ? DeviceShop() : null, openPage: openLink, onPaid: () => session.refresh(always: true));
+    var caughtUp = false;
+    session.addListener(() {
+      if (caughtUp || session.step != Step.account || (session.account?.paid ?? true)) return;
+      caughtUp = true;
+      unawaited(workspace.pay?.catchUp());
+    });
   }
   final speech = Speech();
   final lock = testerKey.isEmpty ? null : TesterLock(store);

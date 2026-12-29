@@ -395,7 +395,6 @@ class _UpgradeState extends State<_Upgrade> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final price = _pay?.price ?? priceWords(context, widget.w.cents);
     TableRow row(String a, String b, String c, {bool head = false}) => TableRow(
           decoration: BoxDecoration(border: Border(bottom: BorderSide(color: Theme.of(context).colorScheme.outlineVariant))),
           children: [
@@ -405,7 +404,10 @@ class _UpgradeState extends State<_Upgrade> {
         );
     return ListenableBuilder(
       listenable: Listenable.merge([widget.w, _pay]),
-      builder: (context, _) => Gap([
+      builder: (context, _) {
+        // The store's own price, once it is known.
+        final price = _pay?.price ?? priceWords(context, widget.w.cents);
+        return Gap([
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
@@ -453,7 +455,8 @@ class _UpgradeState extends State<_Upgrade> {
           OutlinedButton(key: const Key('restorePlan'), onPressed: pay.news == PayNews.busy ? null : pay.restore, child: Text(t.payRestore)),
         ],
         Text(t.cancelNote, style: soft(context)),
-      ]),
+      ]);
+      },
     );
   }
 }

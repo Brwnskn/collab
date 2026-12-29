@@ -178,7 +178,8 @@ class _MainScreenState extends State<MainScreen> {
       },
       onHide: () {
         if (w.ready) unawaited(w.save());
-        unawaited(_conversationOver());
+        // The phone's own voice window hides the app too. That is not the end of the conversation.
+        if (!_talking) unawaited(_conversationOver());
       },
     );
     WidgetsBinding.instance.addPostFrameCallback((_) => _remind());
@@ -358,6 +359,8 @@ class _MainScreenState extends State<MainScreen> {
       w.settings.voiceNoticeSeen = true;
       w.changed();
     }
+    // The microphone would hear the AIs.
+    await speech.stop();
     if (Platform.isAndroid) {
       if (!mounted) return;
       final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);

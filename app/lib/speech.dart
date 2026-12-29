@@ -35,6 +35,43 @@ String speechTag(Locale app, Locale device) {
   return app.languageCode == device.languageCode ? device.toLanguageTag() : app.toLanguageTag();
 }
 
+/// An answer the way it should sound, in pieces a voice can take. Marks for bold, lists, tables and code are not read out,
+/// and a link is read by its name. Android refuses anything over 4,000 letters at once, and then says nothing at all.
+List<String> spokenParts(String text, {int most = 800}) {
+  final plain = text
+      .replaceAll(RegExp(r'```[\s\S]*?(```|$)'), ' ')
+      .replaceAllMapped(RegExp(r'!?\[([^\]]*)\]\([^)]*\)'), (m) => m[1]!)
+      .replaceAll(RegExp(r'https?://\S+'), ' ')
+      .replaceAll(RegExp(r'^\s*\|?[\s:|-]*-{3}[\s:|-]*$', multiLine: true), '')
+      .replaceAll(RegExp(r'^\s*(#{1,6}|>|[-*+])\s+', multiLine: true), '')
+      .replaceAll(RegExp(r'\*\*|__|`|(?<!\w)[*_](?=\S)|(?<=\S)[*_](?!\w)'), '')
+      .replaceAll('|', ', ')
+      .replaceAll(RegExp(r'[ \t]+'), ' ');
+  final parts = <String>[];
+  var now = '';
+  void put(String s) {
+    if (now.isNotEmpty && now.length + s.length > most) {
+      parts.add(now.trim());
+      now = '';
+    }
+    now += s;
+  }
+
+  for (final m in RegExp(r'[^.!?。！？।\n]*(?:[.!?。！？।\n]+\s*|$)').allMatches(plain)) {
+    var s = m[0]!;
+    while (s.length > most) {
+      // Never between the two halves of one letter, and at a space where there is one.
+      var cut = s.lastIndexOf(' ', most);
+      if (cut <= 0) cut = (s.codeUnitAt(most - 1) & 0xFC00) == 0xD800 ? most - 1 : most;
+      put(s.substring(0, cut));
+      s = s.substring(cut);
+    }
+    put(s);
+  }
+  parts.add(now.trim());
+  return [for (final p in parts) if (RegExp(r'[\p{L}\p{N}]', unicode: true).hasMatch(p)) p];
+}
+
 /// A spoken conversation: listen, send, read the answers aloud, and listen again.
 /// It ends when the user says nothing, when nothing comes back to read, or when [going] turns false.
 Future<void> converse<M>({
@@ -54,6 +91,7 @@ Future<void> converse<M>({
 
 /// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
+  Speech([this._tts]);
   FlutterTts? _tts;
   /// Every voice on the device, and the ones that fit the app's language.
   List<Map<String, String>> _all = [];
@@ -99,6 +137,8 @@ class Speech {
       ];
       use(_locale ?? PlatformDispatcher.instance.locale);
       await tts.awaitSpeakCompletion(true);
+      // Otherwise an iPhone with its silent switch on reads without a sound.
+      if (Platform.isIOS) await tts.setIosAudioCategory(IosTextToSpeechAudioCategory.playback, const []);
       _tts = tts;
     } catch (_) {
       _tts = null; // No speech on this computer. Everything else still works.
@@ -119,13 +159,24 @@ class Speech {
       final at = max(0, team.indexOf(line.ai));
       final name = chosen[line.ai];
       final voice = _voices.where((v) => v['name'] == name).firstOrNull ?? (_voices.isEmpty ? null : _voices[at % _voices.length]);
-      if (voice != null) await tts.setVoice({'name': voice['name']!, 'locale': voice['locale']!});
+      if (voice != null) {
+        await tts.setVoice({'name': voice['name']!, 'locale': voice['locale']!});
+      } else if (_locale != null && !Platform.isLinux) {
+        // The list has no voice for this language, but the device may still be able to speak it.
+        await tts.setLanguage(speechTag(_locale!, PlatformDispatcher.instance.locale));
+      }
       final shared = _voices.length < team.length && name == null;
       await tts.setPitch(shared ? const [1.0, 1.35, 0.7, 1.2, 0.85][at % 5] : 1.0);
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
-      speaking.value = line.ai;
-      await tts.speak(line.text.replaceAll(RegExp(r'```[\s\S]*?```'), ' '));
+      for (final part in spokenParts(line.text)) {
+        if (_stopped || mine != _reading) return;
+        speaking.value = line.ai;
+        // A voice that never says it is done must not hold up the rest, or a talk. Slow voices say about 5 letters a second.
+        await tts.speak(part).timeout(Duration(seconds: 20 + (part.length / 5 / speed.clamp(0.25, 2.0)).ceil()), onTimeout: () => tts.stop());
+      }
     }
+    } catch (_) {
+      // A voice that fails is no reason to lose the answer, which is on the screen.
     } finally {
       if (mine == _reading && speaking.value != 'user') speaking.value = null;
     }

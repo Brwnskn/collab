@@ -33,7 +33,10 @@ abstract class Shop {
 
   /// Opens the store's own payment window. [owner] ties the purchase to this account.
   Future<bool> buy(String owner);
-  Future<void> restore(String owner);
+  Future<void> restore();
+
+  /// Names purchases again that never reached our server, without asking the user anything.
+  Future<void> catchUp();
 }
 
 /// Google Play, and Apple's App Store.
@@ -50,7 +53,10 @@ class DeviceShop implements Shop {
         PurchaseStatus.pending => const Sale('waiting'),
         PurchaseStatus.canceled => const Sale('stopped'),
         PurchaseStatus.error => Sale('failed', done: () => _finish(p)),
-        PurchaseStatus.purchased || PurchaseStatus.restored => Sale('bought', proof: p.verificationData.serverVerificationData, done: () => _finish(p)),
+        PurchaseStatus.purchased || PurchaseStatus.restored => Sale('bought',
+            // Apple's server wants the purchase's number, Google's the long proof.
+            proof: Platform.isAndroid ? p.verificationData.serverVerificationData : p.purchaseID ?? '',
+            done: () => _finish(p)),
       });
 
   Future<void> _finish(PurchaseDetails p) async {
@@ -72,7 +78,13 @@ class DeviceShop implements Shop {
   }
 
   @override
-  Future<void> restore(String owner) => _shop.restorePurchases(applicationUserName: owner);
+  Future<void> restore() => _shop.restorePurchases();
+
+  // Apple names unfinished purchases by itself, and asking there would open its password window.
+  @override
+  Future<void> catchUp() async {
+    if (Platform.isAndroid && await _shop.isAvailable()) await _shop.restorePurchases();
+  }
 }
 
 /// Buying the paid plan. Phones and Macs use their own app store. Windows and Linux open the payment page on the website.
@@ -94,12 +106,24 @@ class Pay extends ChangeNotifier {
   StreamSubscription<Sale>? _heard;
   PayNews news = PayNews.none;
 
+  /// False until the user taps something here, so old purchases never bring up words by themselves.
+  bool _asked = false;
+
   /// The store's own price. Null until it is known.
   String? price;
 
   void _tell(PayNews n) {
     news = n;
     if (!_gone) notifyListeners();
+  }
+
+  /// At the start: brings in a purchase that was paid but never reached our server, for example because the phone went off.
+  Future<void> catchUp() async {
+    try {
+      await shop?.catchUp();
+    } catch (_) {
+      // No store on this device.
+    }
   }
 
   bool _gone = false;
@@ -129,6 +153,7 @@ class Pay extends ChangeNotifier {
   Future<void> buy() async {
     final who = token();
     if (who == null || news == PayNews.busy) return;
+    _asked = true;
     _tell(PayNews.busy);
     try {
       final s = shop;
@@ -149,9 +174,10 @@ class Pay extends ChangeNotifier {
   Future<void> restore() async {
     final who = token(), s = shop;
     if (who == null || news == PayNews.busy) return;
+    _asked = true;
     _tell(PayNews.busy);
     try {
-      if (s != null) await s.restore('');
+      if (s != null) await s.restore();
       // The store says nothing at all when there is nothing.
       if (s != null) await Future<void>.delayed(patience);
       if (news == PayNews.busy) {
@@ -166,6 +192,7 @@ class Pay extends ChangeNotifier {
   }
 
   Future<void> _sale(Sale sale) async {
+    final quiet = !_asked;
     switch (sale.state) {
       case 'waiting':
         return _tell(PayNews.waiting);
@@ -178,11 +205,17 @@ class Pay extends ChangeNotifier {
     final who = token();
     // Nobody is signed in yet. The store names the purchase again at the next start.
     if (who == null) return;
+    final bool open;
     try {
-      await api.storeBuy(who, shop!.store, sale.proof);
+      open = await api.storeBuy(who, shop!.store, sale.proof);
     } on ApiError catch (e) {
-      // It was paid for but could not be checked now. Left open, so the store names it again and nothing is lost.
-      return _tell(e.name == 'purchase_in_use' ? PayNews.inUse : PayNews.waiting);
+      if (quiet) return;
+      // When it was paid for but could not be checked now, it is left open. The store names it again, so nothing is lost.
+      return _tell(switch (e.name) {
+        'purchase_in_use' => PayNews.inUse,
+        'purchase_not_valid' => PayNews.failed,
+        _ => PayNews.waiting,
+      });
     }
     try {
       await sale.done?.call();
@@ -190,6 +223,7 @@ class Pay extends ChangeNotifier {
     } catch (_) {
       // The server has it. The next start shows it too.
     }
-    _tell(PayNews.paid);
+    // An old purchase that has run out opens nothing.
+    if (open || !quiet) _tell(open ? PayNews.paid : PayNews.nothing);
   }
 }

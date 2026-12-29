@@ -28,6 +28,7 @@ function setup({ allowTests = false } = {}) {
     if (url.endsWith(':acknowledge')) { w.google[TOKEN].acknowledgementState = 'ACKNOWLEDGEMENT_STATE_ACKNOWLEDGED'; return new Response(null, { status: 204 }); }
     if (url.includes('androidpublisher')) { const p = w.google[decodeURIComponent(url.split('/tokens/')[1])]; return p ? Response.json(p) : new Response('', { status: 404 }); }
     if (url.includes('storekit')) { const p = w.apple[url.split('/').at(-1)]; return p ? Response.json(p) : new Response('', { status: 404 }); }
+    if (url.endsWith('/keys/renew')) return Response.json({ key: w.renewed ?? JSON.parse(body).key });
     return Response.json({ items: w.microsoft[JSON.parse(body).b2bKey] ?? [] });
   };
   const stores = {
@@ -49,7 +50,7 @@ function setup({ allowTests = false } = {}) {
     await w.call('POST', '/v1/code', { email, deviceId: `device-${email.replace(/\W/g, '-')}-xxxxx`, signup: { birthYear: 1980, birthMonth: 1, acceptedNotice: 'draft-1' } });
     const { token } = await w.call('POST', '/v1/verify', { email, code: /\d{6}/.exec(w.mail.at(-1).text)[0] });
     const { id } = w.db.raw.prepare('SELECT id FROM accounts WHERE email = ?').get(email);
-    return { token, id, owner: await ownerNumber(SECRET, id) };
+    return { token, id, owner: await ownerNumber(SECRET, email) };
   };
   w.buy = (who, store, proof) => w.call('POST', '/v1/billing/store', { store, proof }, who.token);
   w.plan = async (who) => (await w.call('GET', '/v1/me', null, who.token));
@@ -204,7 +205,7 @@ test('Microsoft: the ticket, the purchase, and renewals and refunds found by loo
   assert.equal((await w.plan(a)).plan, 'free');
 });
 
-test('subscribing again replaces the old purchase, and a purchase the store forgot ends', async () => {
+test('subscribing again replaces the old purchase, and one the store forgot runs out by itself', async () => {
   const w = setup();
   const a = await w.join('a@example.com');
   w.google[TOKEN] = w.googleSale(a.owner);
@@ -216,7 +217,45 @@ test('subscribing again replaces the old purchase, and a purchase the store forg
   delete w.google[next];
   w.now += 2 * DAY;
   await w.app.recheck();
+  assert.equal((await w.plan(a)).plan, 'paid', 'an unclear answer takes nothing away');
+  w.now += 29 * DAY;
+  await w.app.recheck();
   assert.equal((await w.plan(a)).plan, 'free');
+});
+
+test('Microsoft’s key is renewed long before it runs out, and the new one is used from then on', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  const owner = 'http://schemas.microsoft.com/marketplace/2015/08/claims/key/userId';
+  const old = note({ [owner]: a.owner, exp: (w.now + 90 * DAY) / 1000 });
+  w.microsoft[old] = [w.microsoftSale({ expirationTime: new Date(w.now + 365 * DAY).toISOString() })];
+  await w.buy(a, 'microsoft', old);
+  const proof = () => w.db.raw.prepare('SELECT proof FROM subscriptions').get().proof;
+  assert.equal(proof(), old, 'still new');
+  w.now += 20 * DAY;
+  w.renewed = note({ [owner]: a.owner, exp: (w.now + 90 * DAY) / 1000 });
+  w.microsoft[w.renewed] = w.microsoft[old];
+  await w.app.recheck();
+  assert.equal(proof(), w.renewed);
+});
+
+test('Apple: a number somebody guessed, with no owner on it, opens nothing', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  w.apple['100'] = w.appleSale(undefined);
+  assert.equal((await w.buy(a, 'apple', '100')).error, 'purchase_not_valid');
+});
+
+test('someone who deletes the account and joins again gets back what they paid for', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.buy(a, 'google', TOKEN);
+  assert.deepEqual((await w.call('DELETE', '/v1/account', null, a.token)).cancelInStore, ['google']);
+  w.now += DAY;
+  const again = await w.join('a@example.com');
+  assert.notEqual(again.id, a.id);
+  assert.equal((await w.buy(again, 'google', TOKEN)).plan, 'paid');
 });
 
 test('a store is off until every setting is there', () => {

@@ -32,8 +32,9 @@ async function signed(kind, pem, head, body) {
 }
 
 // The number a store gets in place of the account's own. It looks like the kind Apple asks for, and tells nobody who it is.
-export async function ownerNumber(secret, accountId) {
-  const h = await hmac(secret, `store-owner:${accountId}`);
+// It comes from the email address, so someone who deletes the account and joins again can still bring back what they paid for.
+export async function ownerNumber(secret, email) {
+  const h = await hmac(secret, `store-owner:${email}`);
   return `${h.slice(0, 8)}-${h.slice(8, 12)}-4${h.slice(13, 16)}-a${h.slice(17, 20)}-${h.slice(20, 32)}`;
 }
 
@@ -142,6 +143,8 @@ export function createApple({
       const { sale, next, status } = found;
       // A family member's copy is not a purchase of its own.
       if (sale.inAppOwnershipType && sale.inAppOwnershipType !== 'PURCHASED') return null;
+      // Apple's numbers can be guessed, so a purchase without an owner counts for nobody.
+      if (owner && !sale.appAccountToken) return null;
       sameOwner(sale.appAccountToken, owner);
       const until = Math.max(sale.expiresDate ?? 0, status === 4 ? next?.gracePeriodExpiresDate ?? 0 : 0);
       // 1 active, 2 expired, 3 asking for payment again, 4 a few days' grace, 5 given back
@@ -172,19 +175,30 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
   });
   const service = signIn('https://onestore.microsoft.com');
   const ticket = signIn('https://onestore.microsoft.com/b2b/keys/create/purchase');
+  // A key lasts 90 days, or 30 for newer apps, and only a key that still works can be renewed. So it is renewed early.
+  async function fresh(proof, key) {
+    if (!key.exp || key.exp * 1000 - clock() > 76 * 86_400_000) return proof;
+    try {
+      const got = await call('https://purchase.mp.microsoft.com/v6.0/b2b/keys/renew', {
+        method: 'POST', missing: [], headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ serviceTicket: await service(), key: proof }),
+      });
+      return typeof got.key === 'string' && got.key ? got.key : proof;
+    } catch { return proof; } // The old one still works. It is tried again at the next look.
+  }
   const OWNER = 'http://schemas.microsoft.com/marketplace/2015/08/claims/key/userId';
   return {
     // The app trades this for a key that says who bought. It can do nothing else.
     ticket,
     async look({ proof, owner }) {
       const key = readSigned(proof);
-      if (!key || proof.length > 8000) return null;
+      if (typeof proof !== 'string' || proof.length > 8000 || !key) return null;
       // Microsoft refuses a key that was changed, so after its answer the name inside it can be trusted.
       const items = [];
       let more;
       do {
         const answer = await call('https://purchase.mp.microsoft.com/v8.0/b2b/recurrences/query', {
-          method: 'POST', missing: [400, 404], headers: { authorization: `Bearer ${await service()}`, 'content-type': 'application/json' },
+          method: 'POST', missing: [404], headers: { authorization: `Bearer ${await service()}`, 'content-type': 'application/json' },
           body: JSON.stringify({ b2bKey: proof, ...(more && { continuationToken: more }) }),
         });
         if (!answer) return null;
@@ -200,7 +214,7 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
       const until = Math.max(Date.parse(best.expirationTime) || 0, grace);
       const open = ['Active', 'InDunning', 'None'].includes(best.recurrenceState) && until > clock();
       return {
-        externalId: best.id, proof,
+        externalId: best.id, proof: await fresh(proof, key),
         status: open ? 'active' : 'ended',
         renews: open && best.autoRenew === true,
         paidUntil: open ? until : Math.min(until, clock()),
