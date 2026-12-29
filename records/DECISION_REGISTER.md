@@ -39,3 +39,7 @@
 - **Dec 28, 2026, Carl:** ChatGPT audits line by line and gives files, lines and corrections. Claude makes the fixes and does all GitHub and Flutter testing. ChatGPT confirms. One shared failure list. Nothing is marked fixed without proof.
 - **Dec 28, 2026, Carl:** No app is built until everything is complete and he says go. Tests are allowed.
 - **Dec 28, 2026, Carl:** Everything is in all 33 languages, the website and the devices' own questions too.
+- **Dec 29, 2026, Carl:** No practice answers, ever. A finished app can't give any (app/lib/main.dart). Accounts, emails and payment must become real too.
+- **Dec 29, 2026, Carl:** Nothing is called done without a picture of the real app next to the approved design, and until he has seen it himself.
+- **Dec 29, 2026, Carl:** The app listens by itself, without Google's window, and Talk has its own button. This replaces his decision of Dec 28 that CollabRater needs no voice of its own.
+- **Dec 29, 2026, Carl:** The AIs wait in a field the user pulls out, and join when their key is loaded. Any AI can be added without a new build.

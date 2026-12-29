@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
@@ -21,8 +22,8 @@ import 'workspace.dart';
 
 // Set when the app is built. A test copy uses PRACTICE and talks to nothing.
 const _practice = bool.fromEnvironment('PRACTICE');
-// Every AI runs on the user's own key. The tests on pretend phones turn this off, because they have no key.
-const _needsKeys = bool.fromEnvironment('KEYS', defaultValue: true);
+// Carl, Dec 29, 2026: no practice answers. A finished app can't give any, whatever it was built with. Only the automatic tests can turn this off, because they have no key.
+const _needsKeys = kReleaseMode || bool.fromEnvironment('KEYS', defaultValue: true);
 const _server = String.fromEnvironment('SERVER_URL');
 
 Future<void> main() async {
