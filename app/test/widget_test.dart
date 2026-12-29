@@ -24,6 +24,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
+import 'package:collabrater/panels.dart' show showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
