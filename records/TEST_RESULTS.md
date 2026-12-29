@@ -23,3 +23,9 @@ A test that was not run is not a pass. Newest first.
 - Real call on a GitHub test computer (Linux), with the real engine and our real server: three people, two of them sending. Everyone got moving picture and sound, first straight, then over a relay in the same call. One hung up and the others noticed. The picture was the computer's screen and the sound a test tone, all on one computer.
 - Found by this test and gone around: on Windows and Linux the engine ignores a change of path and keeps only the last relay address of a list.
 - NOT tested: phones, tablets, Windows, Apple, a real camera or microphone, two different networks, Cloudflare itself.
+
+## Check of the fixes, Dec 29, 2026
+
+- 21 fixes looked for in two versions with tools/check_fixes.py: in Carl's installed copy (e3b60d8) 0 of 21, in 6fea132 21 of 21.
+- App tests 149 of 149 and voice tests 5 of 5 on 6fea132 (Linux).
+- This shows the code is there. It does not show that it works on Carl's tablet.
