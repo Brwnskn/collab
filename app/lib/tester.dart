@@ -12,6 +12,9 @@ import 'store.dart';
 /// Set only when a copy for testers is built. Empty means there is no lock.
 const testerKey = String.fromEnvironment('TESTER_KEY');
 
+/// When this copy was made, and from which code. Carl had an old copy open and nobody could see that it was old.
+const madeOn = String.fromEnvironment('MADE_ON');
+
 enum TesterStep { loading, locked, ended, open }
 
 /// Ties a test copy to one phone or computer, until a set day. The owner makes a code for that phone's number.

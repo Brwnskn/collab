@@ -26,6 +26,7 @@ import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
+import 'tester.dart';
 import 'ui.dart';
 import 'voice.dart';
 import 'windows.dart';
@@ -949,6 +950,11 @@ class _MainScreenState extends State<MainScreen> {
               item(Icons.workspace_premium_outlined, t.viewPlans, () => showUpgrade(home, w), key: 'plans', indent: 14),
               item(Icons.help_outline, t.help, () => showHelp(home), key: 'help', indent: 14),
               if (w.practice) item(Icons.science_outlined, t.testTools, () => showTestTools(home, w), key: 'testTools', indent: 14),
+              if (madeOn.isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(28, 4, 14, 8),
+                  child: Text(madeOn, key: const Key('madeOn'), textDirection: TextDirection.ltr, style: Theme.of(context).textTheme.bodySmall),
+                ),
             ],
             const Divider(height: 12),
             fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length} / ${w.seatLimit}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),

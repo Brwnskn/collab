@@ -357,6 +357,7 @@ void main() {
       testWidgets('every topic opens and fits at ${size.width.toInt()} wide', (tester) async {
         final world = await open(tester, size: size, signIn: true);
         await menu(tester);
+        expect(find.byKey(const Key('madeOn')), madeOn.isEmpty ? findsNothing : findsOneWidget, reason: 'an old copy must not look like a new one');
         await tap(tester, find.byKey(const Key('help')));
         for (final s in helpWords['en']!) {
           await tap(tester, find.text(s.title).last);

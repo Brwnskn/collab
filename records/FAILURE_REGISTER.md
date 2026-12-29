@@ -99,3 +99,8 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F77 | The license of the voice (Open RAIL-M) says its limits must be in our terms | NOT DONE. Needed before the app is sold. |
 
 App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.
+
+| ID | What | Status |
+| --- | --- | --- |
+| F78 | Carl was told things were done, and his app did not have them | CAUSE FOUND: his copy was made from e3b60d8 (Dec 29, 00:59). Every fix came after that, and no app was made since. "Done" was said about the code, not about his app. |
+| F79 | Nobody could see which code a copy was made from. The file always had the same name and the same version number | WRITTEN: day, time and code are in the file's name and in the app under More. Runs in the next build. |

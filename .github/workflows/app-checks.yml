@@ -37,7 +37,7 @@ jobs:
         run: flutter analyze --no-fatal-infos
       - id: test
         continue-on-error: true
-        run: flutter test --reporter expanded
+        run: flutter test --reporter expanded --dart-define=MADE_ON=today
       # The real engine speaks sentences and hears them again. No pretend parts.
       - id: voice
         if: matrix.os == 'ubuntu-latest'
