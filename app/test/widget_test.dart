@@ -32,6 +32,7 @@ import 'package:collabrater/ui.dart' show T, folderFor, freeName;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
+import 'package:collabrater/windows.dart' show AiWindows;
 import 'package:collabrater/workspace.dart';
 import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/material.dart';
@@ -1686,7 +1687,8 @@ void main() {
         for (final language in ['en', 'de', 'el', 'ar']) {
           world.session.setLanguage(language);
           await tester.pumpAndSettle();
-          expect(find.byKey(const Key('table')), findsOneWidget, reason: language);
+          // The menu has a line with the same name.
+          expect(find.descendant(of: find.byType(AiWindows), matching: find.byKey(const Key('table'))), findsOneWidget, reason: language);
           expect(tester.takeException(), isNull, reason: language);
         }
         await close(tester, world);
