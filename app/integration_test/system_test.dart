@@ -105,6 +105,29 @@ void main() {
       print('$ai says: $said');
       if (ai != 'sea-lion') expect(said, 'bad_key', reason: ai);
     }
+    // The same for every company behind the pull-out list. What each one said is kept, so a dead address can't hide.
+    final heard = <String, String>{};
+    await tester.runAsync(() async {
+      for (final a in fieldAis) {
+        try {
+          await w.addKey(a.id, 'not-a-real-key', trial: true).timeout(const Duration(seconds: 40));
+          heard[a.id] = 'accepted';
+        } on AiProblem catch (e) {
+          heard[a.id] = e.name;
+        } catch (e) {
+          heard[a.id] = e.runtimeType.toString();
+        }
+        // OpenRouter shows its models to everyone, so there it can also be seen whether this AI is still offered.
+        if (a.from == 'openrouter') {
+          try {
+            heard[a.id] = '${heard[a.id]}, offers ${(await keyedAi(a.id, 'not-a-real-key', http.Client.new).models()).take(2).join(' ')}';
+          } catch (e) {
+            heard[a.id] = '${heard[a.id]}, NOTHING OFFERED';
+          }
+        }
+      }
+    });
+    File('/tmp/heard.json').writeAsStringSync(jsonEncode(heard));
     await tester.pumpWidget(const SizedBox());
     w.dispose();
   });

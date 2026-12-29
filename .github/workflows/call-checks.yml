@@ -69,5 +69,6 @@ jobs:
           ../tools/system_check.sh linux linux /tmp/pictures/linux
           X
           LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
+          echo "HEARD $(cat /tmp/heard.json)"
       - if: failure()
         run: tail -40 /tmp/relay.log; pactl list short sources
