@@ -208,7 +208,6 @@ class PracticeApi extends Api {
   Set<String> _accounts = {};
   String? _code;
   String? _codeFor;
-  bool _creating = false;
   bool _refused = false;
   int _tries = 0;
   String? _signedIn;
@@ -246,7 +245,6 @@ class PracticeApi extends Api {
     await _load();
     if (birth != null) await checkAge(deviceId, birth);
     if (!RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(address)) throw ApiError('bad_email');
-    _creating = birth != null;
     _codeFor = address;
     _tries = 0;
     // The real server answers an unknown email with an email that says so. No emails are sent here, and after a new install
