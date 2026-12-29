@@ -36,6 +36,7 @@ import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations
 import 'package:collabrater/windows.dart' show AiWindows;
 import 'package:collabrater/workspace.dart';
 import 'package:cryptography/cryptography.dart' show Ed25519;
+import 'package:flutter/foundation.dart' show debugDefaultTargetPlatformOverride;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
