@@ -4,7 +4,6 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 
-import 'line.dart';
 import 'links.dart';
 import 'signaling.dart';
 
@@ -84,7 +83,7 @@ class OwnCall extends ChangeNotifier {
       final ticket = words == null ? await invite() : invitationIn(words)!;
       if (turn != _turn) return;
       final own = await openDevices();
-      if (turn != _turn) return _shut(own);
+      if (turn != _turn) return await _shut(own);
       mine = own;
       devicesRefused = own == null || own.getAudioTracks().isEmpty || own.getVideoTracks().isEmpty;
       invitation = ticket;
