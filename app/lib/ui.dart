@@ -101,6 +101,7 @@ Future<String?> askText(BuildContext context, String title,
   return showDialog<String>(
     context: context,
     builder: (context) => AlertDialog(
+      scrollable: true,
       title: Text(title),
       content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         if (note != null) Padding(padding: const EdgeInsets.only(bottom: 12), child: Text(note)),
