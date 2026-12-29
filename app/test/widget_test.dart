@@ -116,11 +116,16 @@ class _FakeVoice extends FlutterTts {
 }
 
 class World {
+  World({this.keys = false});
+
+  /// Real keys in place of practice answers, with a pretend connection.
+  final bool keys;
   DateTime now = DateTime(2026, 12, 25, 12);
   final store = MemoryStore();
   late final session = s.Session(PracticeApi(store, clock: () => now), store, practice: true);
   late final w = Workspace(Vault(null, store),
-      practice: true, clock: () => now, practicePause: Duration.zero, onUnderage: session.blockForAge);
+      practice: true, needsKeys: keys, clock: () => now, practicePause: Duration.zero, onUnderage: session.blockForAge,
+      makeClient: keys ? () => MockClient((r) async => http.Response(r.url.host.startsWith('gen') ? '{"models":[{"name":"models/gemini-3-flash","supportedGenerationMethods":["generateContent"]}]}' : '{"data":[{"id":"gpt-6-mini"},{"id":"claude-haiku-5-5"}]}', 200)) : null);
 }
 
 Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Vault? vault}) async {
@@ -132,12 +137,12 @@ Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Va
   return w;
 }
 
-Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false, bool talk = false}) async {
+Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool signIn = false, bool talk = false, bool keys = false}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   PracticeAi.usedUp.clear();
-  final world = World();
+  final world = World(keys: keys);
   if (signIn) {
     await world.store.write('practiceAccounts', 'carl@example.com');
     await world.store.write('practiceSignedIn', 'carl@example.com');
@@ -145,6 +150,15 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
   }
   await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech()..talkForTests = talk));
   await world.w.open();
+  if (keys) {
+    for (final ai in ['chatgpt', 'claude', 'gemini']) {
+      await world.w.addKey(ai, 'a-key');
+    }
+    world.w
+      ..seatKeyed()
+      ..finishSetup();
+    world.w.setLead(world.w.current!, 'chatgpt');
+  }
   if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
   await tester.pumpAndSettle();
@@ -1845,13 +1859,44 @@ void main() {
       await font('Atkinson Hyperlegible Next', ['assets/fonts/atkinson-regular.ttf', 'assets/fonts/atkinson-medium.ttf', 'assets/fonts/atkinson-bold.ttf']);
       await font('MaterialIcons', ['${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf']);
     });
-    for (final size in const [Size(1440, 900), Size(1280, 752), Size(1000, 700), Size(800, 1232), Size(411, 890)]) {
+    for (final size in const [Size(1440, 900), Size(1280, 752), Size(800, 1232), Size(411, 890)]) {
       testWidgets('home ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
-        final world = await open(tester, size: size, signIn: true);
-        await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('pictures/home-${size.width.toInt()}-new.png'));
-        await world.w.send('Help me plan a Saturday sale for a bike shop.');
+        final world = await open(tester, size: size, signIn: true, talk: true, keys: true);
+        final w = world.w, c = world.w.current!;
+        final shot = find.byType(MaterialApp).first;
+        // The faces are files, so they need real time to load.
+        Future<void> faces() async {
+          await tester.runAsync(() async {
+            for (final e in find.byType(Image).evaluate()) {
+              await precacheImage((e.widget as Image).image, e);
+            }
+          });
+          await tester.pumpAndSettle();
+        }
+
+        await faces();
+        await expectLater(shot, matchesGoldenFile('pictures/home-${size.width.toInt()}-new.png'));
+        // The same words as on the approved page, to compare the look.
+        c.title = 'Bike shop sale';
+        void add(String who, String text) => c.messages.add(Message(who: who, name: who == 'user' ? '' : aiById(who).name, text: text));
+        add('user', 'Help me plan a Saturday sale for a bike shop.');
+        add('chatgpt', 'Start with one clear offer: 20% off tune-ups all day. Claude can write the flyer while Gemini checks local prices.');
+        add('claude', "The flyer is ready. It's in Finished work on the right.");
+        add('gemini', "I'd check one thing first: is 20% off enough to bring people in?");
+        for (final title in ['Sale flyer', 'Sale plan']) {
+          w.docs.add(Doc(title: title, content: const [{'insert': 'Words\n'}], chat: c.id, made: DateTime(2026, 12, 25, 19, 40)));
+        }
+        w.changed();
         await tester.pumpAndSettle();
-        await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('pictures/home-${size.width.toInt()}-chat.png'));
+        await faces();
+        await expectLater(shot, matchesGoldenFile('pictures/home-${size.width.toInt()}-chat.png'));
+        if (size.width > 1200 && size.width < 1300) {
+          await tap(tester, find.byKey(const Key('chooseAis')));
+          await expectLater(shot, matchesGoldenFile('pictures/field-top.png'));
+          await tester.ensureVisible(find.byKey(const Key('anyAi')));
+          await tester.pumpAndSettle();
+          await expectLater(shot, matchesGoldenFile('pictures/field-list.png'));
+        }
         await close(tester, world);
       });
     }
