@@ -359,6 +359,16 @@ abstract class KeyedAi extends Ai {
   static AiProblem problemFor(int status, String body, {String? retryAfter}) {
     final lower = body.toLowerCase();
     if (lower.contains('api key not valid') || lower.contains('api_key_invalid')) return const AiProblem('bad_key');
+    // xAI says it with 400, and MiniMax with 200 and a number of its own.
+    if (RegExp(r'(incorrect|invalid)[ _]api[ _]key').hasMatch(lower)) return const AiProblem('bad_key');
+    switch (int.tryParse(RegExp(r'"status_code":\s*(\d+)').firstMatch(lower)?[1] ?? '')) {
+      case 1004 || 2049 || 2057:
+        return const AiProblem('bad_key');
+      case 1008:
+        return const AiProblem('no_credit');
+      case 1002 || 2056:
+        return const AiProblem('limit');
+    }
     if (status == 401 || status == 403) return const AiProblem('bad_key');
     if (status == 402 || lower.contains('insufficient_quota') || lower.contains('credit balance')) {
       return const AiProblem('no_credit');
@@ -377,6 +387,9 @@ abstract class KeyedAi extends Ai {
     return AiProblem('failed', passing: const {500, 502, 503, 504}.contains(status));
   }
 
+  /// MiniMax answers "fine" and puts the refusal inside.
+  static bool _refused(Object? data) => data is Map && data['base_resp'] is Map && ((data['base_resp'] as Map)['status_code'] ?? 0) != 0;
+
   /// Checks the key and returns the models it can use, or throws AiProblem.
   Future<List<String>> models();
 
@@ -390,7 +403,9 @@ abstract class KeyedAi extends Ai {
         throw const AiProblem('offline');
       }
       if (response.statusCode != 200) throw problemFor(response.statusCode, response.body);
-      return jsonDecode(utf8.decode(response.bodyBytes));
+      final data = jsonDecode(utf8.decode(response.bodyBytes));
+      if (_refused(data)) throw problemFor(200, response.body);
+      return data;
     } finally {
       client.close();
     }
@@ -763,6 +778,7 @@ class PlainChatAi extends KeyedAi {
   @override
   Iterable<AiPart> read(Map<String, dynamic> e) sync* {
     if (e['error'] != null) throw KeyedAi.problemFor(500, jsonEncode(e));
+    if (KeyedAi._refused(e)) throw KeyedAi.problemFor(200, jsonEncode(e));
     for (final c in (e['choices'] as List?) ?? const []) {
       final text = ((c as Map)['delta'] as Map?)?['content'];
       if (text is String && text.isNotEmpty) yield AiPart(text: text);
@@ -912,7 +928,10 @@ KeyedAi keyedAi(String id, String key, ClientMaker makeClient) => switch (id) {
     };
 
 KeyedAi _fromField(String id, String key, ClientMaker makeClient) {
-  if (services[aiById(id).from] case final s?) return PlainChatAi(key, makeClient, s.host, s.path, RegExp(_models[id]!).hasMatch);
+  if (services[aiById(id).from] case final s?) {
+    // The makers also offer models that only watch, search or sort. Those can't chat.
+    return PlainChatAi(key, makeClient, s.host, s.path, (m) => RegExp(_models[id]!).hasMatch(m) && !RegExp('guard|embed|rerank|moderation').hasMatch(m));
+  }
   final own = ownAis.where((a) => a.id == id).firstOrNull;
   if (own == null) throw const AiProblem('not_open');
   final at = Uri.parse(own.address);

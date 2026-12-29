@@ -610,6 +610,19 @@ void main() {
       await close(tester, world);
     });
 
+    test('every company is understood when it refuses a key, and no watching model is taken for a chat', () async {
+      String said(int status, String body) => KeyedAi.problemFor(status, body).name;
+      expect(said(400, '{"code":"Client specified an invalid argument","error":"Incorrect API key provided: no***ey."}'), 'bad_key');
+      expect(said(200, '{"base_resp":{"status_code":2049,"status_msg":"invalid api key"}}'), 'bad_key');
+      expect(said(200, '{"base_resp":{"status_code":1008,"status_msg":"insufficient balance"}}'), 'no_credit');
+      expect(said(400, '{"error":"temperature is not supported"}'), 'failed');
+      http.Client answers(Object o) => MockClient((_) async => http.Response(jsonEncode(o), 200));
+      final llama = await keyedAi('llama', 'k', () => answers({'data': [{'id': 'meta-llama/llama-guard-4-12b'}, {'id': 'meta-llama/llama-4-maverick'}]})).models();
+      expect(llama, ['meta-llama/llama-4-maverick']);
+      await expectLater(keyedAi('minimax', 'k', () => answers({'base_resp': {'status_code': 2049, 'status_msg': 'invalid api key'}})).models(),
+          throwsA(isA<AiProblem>().having((p) => p.name, 'name', 'bad_key')));
+    });
+
     test('no AI takes over by itself, also on the paid plan', () async {
       final w = await workspace();
       w.paid = true;
