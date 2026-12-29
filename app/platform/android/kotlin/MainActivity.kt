@@ -233,8 +233,40 @@ class MainActivity : FlutterActivity() {
     private fun track(source: MediaExtractor, kind: String): Int =
         (0 until source.trackCount).firstOrNull { source.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith(kind) == true } ?: -1
 
-    /** Turns any sound the phone knows into plain 16-bit samples in a file. Returns the rate and the number of channels. */
+    /**
+     * Turns any sound the phone knows into plain 16-bit samples in a file. Returns the rate and the number of channels.
+     * Old Androids sometimes stop early without a word, so the length is compared, and what is short is read again.
+     */
     private fun decode(path: String, out: String): Map<String, Int> {
+        val length = MediaExtractor().let { source ->
+            try {
+                source.setDataSource(path)
+                val at = track(source, "audio/")
+                if (at >= 0 && source.getTrackFormat(at).containsKey(MediaFormat.KEY_DURATION)) source.getTrackFormat(at).getLong(MediaFormat.KEY_DURATION) / 1e6 else 0.0
+            } finally {
+                source.release()
+            }
+        }
+        val best = File("$out.best")
+        var found = emptyMap<String, Int>()
+        var most = -1.0
+        for (time in 1..4) {
+            val how = decodeOnce(path, out)
+            val seconds = File(out).length() / (2.0 * how.getValue("rate") * how.getValue("channels"))
+            if (seconds > most) {
+                most = seconds
+                found = how
+                File(out).copyTo(best, overwrite = true)
+            }
+            if (seconds >= length - maxOf(0.15, length * 0.02)) break
+            android.util.Log.w("CollabRater", "Sound: $seconds of $length seconds, time $time")
+        }
+        best.copyTo(File(out), overwrite = true)
+        best.delete()
+        return found
+    }
+
+    private fun decodeOnce(path: String, out: String): Map<String, Int> {
         val source = MediaExtractor()
         source.setDataSource(path)
         val at = track(source, "audio/")
