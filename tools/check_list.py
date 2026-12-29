@@ -39,5 +39,6 @@ if '--write' in args:
     (root / 'records/TO_COMPLETE.md').write_text(f'# To complete: {len(left)}\n' + note + ''.join(f'- [ ] {no}. {what}{" (needs Carl, somebody else or a device)" if no in waiting else ""}\n' for no, what, _, _ in left))
     (root / 'records/COMPLETED.md').write_text(f'# Completed: {len(done)}\n' + note + 'Completed means that the code has it and the check found it. Whether it works on your tablet stands beside it.\n\n'
         + ''.join(f'- [x] {no}. {what} ({"Carl saw it work: " + saw if saw else "not yet tried on the tablet"})\n' for no, what, _, saw in done))
-print(f'\n{len(missing)} NOT IN. {len(waiting)} more need Carl, somebody else or a check on a device.')
+print(f'\n{100 * len(complete) // (len(complete) + len(missing))}% IN: {len(complete)} of {len(complete) + len(missing)}.')
+print(f'{len(missing)} NOT IN. {len(waiting)} more need Carl, somebody else or a check on a device.')
 sys.exit(1 if missing and '--all' in args else 0)

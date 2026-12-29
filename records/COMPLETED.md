@@ -1,4 +1,4 @@
-# Completed: 33
+# Completed: 36
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 Completed means that the code has it and the check found it. Whether it works on your tablet stands beside it.
@@ -15,6 +15,9 @@ Completed means that the code has it and the check found it. Whether it works on
 - [x] 12. The table shows on a tablet, upright and sideways (not yet tried on the tablet)
 - [x] 13. No pretend ad, no practice answers (not yet tried on the tablet)
 - [x] 21. Faces for the 35 new AIs (not yet tried on the tablet)
+- [x] 23. Scheduled items (not yet tried on the tablet)
+- [x] 24. Personal finances (not yet tried on the tablet)
+- [x] 26. The number of messages left is true (not yet tried on the tablet)
 - [x] 27. Another person on the same device can’t see your chats (not yet tried on the tablet)
 - [x] 28. As many AIs as a paying user wants (not yet tried on the tablet)
 - [x] 29. One color for the icon and the website (not yet tried on the tablet)

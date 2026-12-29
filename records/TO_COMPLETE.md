@@ -1,4 +1,4 @@
-# To complete: 47
+# To complete: 44
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 - [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
@@ -11,10 +11,7 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 19. A shorter sign-up
 - [ ] 20. Easy to understand the first time
 - [ ] 22. 100 or more AIs in the list
-- [ ] 23. Scheduled items
-- [ ] 24. Personal finances
 - [ ] 25. GIFs
-- [ ] 26. The number of messages left is true
 - [ ] 30. Which blue looked different to you
 - [ ] 33. Someone who is blocked or waiting can delete their account
 - [ ] 34. Nobody can get around the safety check

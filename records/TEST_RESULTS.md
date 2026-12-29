@@ -61,3 +61,10 @@ A test that was not run is not a pass. Newest first.
 - 16 lines are now in: 21, 27, 28, 29, 31, 32, 36, 37, 38, 48, 51, 63, 64, 66, 67, 69. Each has an automatic test with its number, or a check in tools/check_fixes.py.
 - The AI list was compared with OpenRouter's live list on a GitHub machine. The addresses of Inception, Arcee, Poolside, Public AI and AI21 answered. None was tried with a real key.
 - NOT tested: a tablet, a phone, a real key, a real microphone.
+
+## Second round, Dec 29, 2026, 14:29
+
+- App tests 168 of 168 on Linux, voice tests 5 of 5, on a80b660. Lines 23, 24 and 26 are in.
+- The first try did not compile and was not counted.
+- The picture of the AI list shows both lists by region.
+- NOT tested: a tablet, a phone, a real key.
