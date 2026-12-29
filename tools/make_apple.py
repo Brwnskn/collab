@@ -25,7 +25,10 @@ assert changed == 1
 path.write_text(text)
 
 # Tells Apple's settings which languages the app speaks.
-languages = sorted(p.stem.removeprefix('app_') for p in pathlib.Path('lib/l10n').glob('app_*.arb'))
+# Apple has its own names for the two kinds of Chinese.
+APPLE = {'zh': 'zh-Hans', 'zh_Hant': 'zh-Hant'}
+own_words = dict(line.split('|', 1) for line in pathlib.Path('../tools/web_words.txt').read_text().strip().splitlines())
+languages = sorted(APPLE.get(c, c) for c in own_words)
 
 
 def change(file, **values):
@@ -42,6 +45,15 @@ asks = {
 }
 change('ios/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages, **asks)
 change('macos/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages, **asks)
+# The same questions in every language.
+for code, line in own_words.items():
+    microphone, speech = line.split('|')[:2]
+    for system in ('ios', 'macos'):
+        folder = pathlib.Path(system, 'Runner', APPLE.get(code, code) + '.lproj')
+        folder.mkdir(exist_ok=True)
+        (folder / 'InfoPlist.strings').write_text(''.join(f'{k} = {json.dumps(v, ensure_ascii=False)};\n' for k, v in (
+            ('NSMicrophoneUsageDescription', microphone), ('NSSpeechRecognitionUsageDescription', speech))), encoding='utf-8')
+subprocess.run(['ruby', '../tools/apple_languages.rb', *languages], check=True)
 # The Mac app may reach the internet, and only the files the user picks.
 for kind in ('DebugProfile', 'Release'):
     change(f'macos/Runner/{kind}.entitlements', **{

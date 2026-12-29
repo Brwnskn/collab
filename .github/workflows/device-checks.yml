@@ -48,6 +48,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: git clone -q --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
+      - run: ruby -e 'require "xcodeproj"' || sudo gem install xcodeproj --no-document
       - run: flutter precache --ios --macos > /dev/null && python3 ../tools/make_apple.py
       - run: |
           engine=$RUNNER_TEMP/flutter/bin/cache/artifacts/engine
@@ -62,3 +63,9 @@ jobs:
           swiftc -typecheck -parse-as-library -swift-version 5 -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)" -target arm64-apple-ios15.0-simulator -F "$ios" ios/Runner/AppDelegate.swift /tmp/stub/ios.swift
           plutil -p ios/Runner/Info.plist | grep -i usage
           plutil -p macos/Runner/Release.entitlements
+          for system in ios macos; do
+            plutil -lint -s $system/Runner/*.lproj/InfoPlist.strings
+            echo "$system: $(ls -d $system/Runner/*.lproj/InfoPlist.strings | wc -l) permission questions"
+            xcodebuild -list -project $system/Runner.xcodeproj | head -12
+          done
+          plutil -p ios/Runner/pl.lproj/InfoPlist.strings

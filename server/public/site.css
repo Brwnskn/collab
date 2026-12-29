@@ -17,11 +17,13 @@ button.danger{color:var(--bad)}button:disabled{opacity:.55;cursor:default}
 blockquote{margin:0 0 14px;padding:16px;background:var(--bg);border-radius:11px}
 #message{background:var(--warn);border:1px solid var(--line);border-radius:11px;padding:12px 16px}
 #digits{font-size:26px;letter-spacing:.25em}
-table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}th,td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
 hr{border:0;border-top:1px solid var(--line);margin:24px 0 12px}
 .owner main{max-width:980px}.owner section{margin-bottom:18px}.owner h2{margin-top:0}
 .red{border:2px solid var(--bad)}.red h2{color:var(--bad)}.red.quiet{border:1px solid var(--line)}.red.quiet h2{color:inherit}
 .item{border-top:1px solid var(--line);padding:12px 0 4px}.item p{margin:0 0 6px;overflow-wrap:anywhere}
 .bar{display:flex;flex-wrap:wrap;gap:8px}.bar button{width:auto;margin:0 0 8px;min-height:44px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0}dt{color:var(--soft)}dd{margin:0;font-weight:600}
-a{color:var(--go);font-weight:600}ol{padding-left:22px;margin:0 0 14px}li{margin-bottom:6px}h3{font-size:17px;margin:0 0 4px}
+a{color:var(--go);font-weight:600}ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}h3{font-size:17px;margin:0 0 4px}
+.pick{margin-inline-start:auto;font-size:16px;font-weight:400}.pick select{width:auto;max-width:44vw;min-height:44px}
+.away{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

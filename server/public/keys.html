@@ -3,38 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to get your AI keys: CollabRater</title>
+<title>CollabRater</title>
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b></header>
+<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b><label class="pick"><span data-t="language" class="away"></span><select id="language"></select></label></header>
+<!-- Every word here comes from tools/make_web.py, in all languages. Give a new one a data-t, never plain English. -->
 <main>
 <section>
-<h1>How to get your AI keys</h1>
-<p><b>CollabRater can’t run without a key.</b> A key is a long password that connects CollabRater to an AI. You make it once on the company’s website, copy it and paste it into the app.</p>
-<p>You need at least one. With two or three, your AIs can work together.</p>
-<h2>What to do</h2>
-<ol>
-<li>Pick an AI below and open its key page.</li>
-<li>Sign in there, or make an account.</li>
-<li>If that company charges you, add a card or credit under Billing.</li>
-<li>Make a new API key. If it asks for a name, type CollabRater.</li>
-<li>Copy the key right away, because you may see it only once.</li>
-<li>In CollabRater, tap Get key beside that AI, paste the key and tap Test and save.</li>
-</ol>
-<h2>Free keys</h2>
-<div class="item"><h3>Gemini</h3><p>Free, with no card, outside Europe, the UK and Switzerland. Google may use what you type to improve its products, and people there may read it.</p><p><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Open the Google key page</a></p></div>
-<div class="item"><h3>GPT-OSS 20B</h3><p>Free, with no card. OpenAI made this AI, and Groq runs it.</p><p><a href="https://console.groq.com/keys" target="_blank" rel="noopener">Open the Groq key page</a></p></div>
-<div class="item"><h3>Mistral Small</h3><p>Free, with no card, but it asks for your phone number. Mistral may use what you type to improve its AIs unless you turn that off.</p><p><a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Open the Mistral key page</a></p></div>
-<div class="item"><h3>SEA-LION</h3><p>Free, with a Google sign-in. Good at the languages of Southeast Asia.</p><p><a href="https://playground.sea-lion.ai" target="_blank" rel="noopener">Open the AI Singapore key page</a></p></div>
-<h2>Keys you pay for</h2>
-<div class="item"><h3>ChatGPT</h3><p>You pay OpenAI for what you use. A ChatGPT subscription does not include a key.</p><p><a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">Open the OpenAI key page</a></p></div>
-<div class="item"><h3>Claude</h3><p>You pay Anthropic for what you use. A Claude subscription does not include a key.</p><p><a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener">Open the Anthropic key page</a></p></div>
-<div class="item"><h3>Perplexity</h3><p>You pay Perplexity for what you use.</p><p><a href="https://www.perplexity.ai/account/api/keys" target="_blank" rel="noopener">Open the Perplexity key page</a></p></div>
-<h2>Your keys are yours</h2>
-<p>CollabRater doesn’t give out keys and isn’t responsible for them, for how they are used or for what they cost. Follow the rules of the company that gave you the key, and never share it.</p>
-<p><a href="/">Back to CollabRater</a></p>
+  <h1 data-t="setupKeys"></h1>
+  <div data-t-help="helpWhat"></div>
+  <div data-t-help="helpWhere"></div>
+  <div data-t-help="helpAdd"></div>
+  <div data-t-help="helpWhose"></div>
+  <hr>
+  <p><a href="/">CollabRater</a></p>
 </section>
 </main>
+<script src="/words.js"></script>
 </body>
 </html>

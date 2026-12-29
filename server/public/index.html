@@ -3,106 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CollabRater account</title>
+<title>CollabRater</title>
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b></header>
+<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><b>CollabRater</b><label class="pick"><span data-t="language" class="away"></span><select id="language"></select></label></header>
+<!-- Every word here comes from tools/make_web.py, in all languages. Give a new one a data-t, never plain English. -->
 <main>
 <p id="message" role="alert" hidden></p>
 
-<section id="closed" hidden><h1>CollabRater isn’t available in your country yet.</h1></section>
+<section id="closed" hidden><h1 data-t="closedTitle"></h1></section>
 
 <section id="welcome" hidden>
-  <h1>Your AIs, working together</h1>
-  <blockquote><b>You need an AI key to use CollabRater.</b> Every AI runs on your own key, which you get from the company that runs it. Some companies give one for free. Others charge you for what you use. <a href="/keys.html">How to get your keys</a></blockquote>
-  <p>Create an account here, then use it on every device.</p>
-  <button class="main" data-go="age">Create account</button>
-  <button data-go="email">I already have an account</button>
+  <h1 data-t="welcomeTitle"></h1>
+  <blockquote><span data-t="keyNeeded"></span> <a href="/keys.html" data-t="setupKeys"></a></blockquote>
+  <p data-t="welcomeBody"></p>
+  <button class="main" data-go="age" data-t="create"></button>
+  <button data-go="email" data-t="haveAccount"></button>
 </section>
 
 <section id="age" hidden>
-  <h1>When were you born?</h1>
-  <p>CollabRater is for adults 18 and over. Your birth date is not saved.</p>
+  <h1 data-t="ageTitle"></h1>
+  <p data-t="ageBody"></p>
   <form id="ageForm">
-    <label for="month">Month</label>
+    <label for="month" data-t="month"></label>
     <select id="month" required></select>
-    <label for="year">Year</label>
+    <label for="year" data-t="year"></label>
     <input id="year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required>
-    <button class="main">Continue</button>
+    <button class="main" data-t="next"></button>
   </form>
 </section>
 
 <section id="notice" hidden>
-  <h1>Before you start</h1>
-  <blockquote>You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, a person may review the messages, and we may report them to the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.</blockquote>
-  <p>CollabRater is a service provider, not an AI company. We do not charge for the AI models, and each AI company sets its own limits.</p>
-  <button class="main" id="agree">I agree</button>
+  <h1 data-t="noticeTitle"></h1>
+  <blockquote data-t="safetyNotice"></blockquote>
+  <p data-t="providerNotice"></p>
+  <button class="main" id="agree" data-t="agree"></button>
 </section>
 
 <section id="email" hidden>
-  <h1>What’s your email?</h1>
-  <p>We’ll send you a 6-digit code. There is no password.</p>
+  <h1 data-t="emailTitle"></h1>
+  <p data-t="emailBody"></p>
   <form id="emailForm">
-    <label for="address">Email</label>
-    <input id="address" type="email" autocomplete="email" maxlength="254" required>
-    <button class="main">Send my code</button>
+    <label for="address" data-t="email"></label>
+    <input id="address" type="email" autocomplete="email" maxlength="254" dir="ltr" required>
+    <button class="main" data-t="sendCode"></button>
   </form>
 </section>
 
 <section id="code" hidden>
-  <h1>Check your email</h1>
-  <p>Enter the code we sent to <b id="sentTo"></b>. It works for 10 minutes.</p>
+  <h1 data-t="codeTitle"></h1>
+  <p id="sentTo"></p>
   <form id="codeForm">
-    <label for="digits">Code</label>
-    <input id="digits" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required>
-    <button class="main">Sign in</button>
+    <label for="digits" data-t="code"></label>
+    <input id="digits" inputmode="numeric" autocomplete="one-time-code" maxlength="7" dir="ltr" required>
+    <button class="main" data-t="signIn"></button>
   </form>
-  <button data-go="email">Use another email or send a new code</button>
+  <button data-go="email" data-t="otherEmail"></button>
 </section>
 
-<section id="waiting" hidden><h1>You’re on the list</h1><p>We let in a set number of new people each day. We’ll email you when it’s your turn.</p></section>
-<section id="review" hidden><h1>We need to check your sign-up</h1><p>Some details about your country didn’t match. A person will review it.</p></section>
+<section id="waiting" hidden><h1 data-t="waitingTitle"></h1><p data-t="waitingBody"></p></section>
+<section id="review" hidden><h1 data-t="reviewTitle"></h1><p data-t="reviewBody"></p></section>
 
 <section id="account" hidden>
-  <h1>Your account</h1>
+  <h1 data-t="accountTitle"></h1>
   <p id="who"></p>
   <div id="free">
-    <h2>What the <span class="price">$2.50</span> pays for</h2>
-    <p>CollabRater gives your AIs one shared space to work together. They see each other’s answers, a lead AI speaks for the group, and the changes you approve go into one shared plan.</p>
+    <h2 data-t="plansTitle"></h2>
+    <p data-t="payFor"></p>
     <table>
-      <tr><td></td><th scope="col">Free</th><th scope="col"><span class="price">$2.50</span> a month</th></tr>
-      <tr><th scope="row">Time</th><td>10 hours a week</td><td>No time limit</td></tr>
-      <tr><th scope="row">Messages</th><td>20 a day</td><td>No limit</td></tr>
-      <tr><th scope="row">AIs at the table</th><td>3</td><td>Up to 8</td></tr>
-      <tr><th scope="row">AIs</th><td>On your own keys</td><td>On your own keys</td></tr>
-      <tr><th scope="row">Ads</th><td>Yes</td><td>None</td></tr>
+      <tr><td></td><th scope="col" data-t="free"></th><th scope="col" id="priceMonth"></th></tr>
+      <tr><th scope="row" data-t="rowSeats"></th><td>3</td><td>8</td></tr>
+      <tr><th scope="row" data-t="rowKeys"></th><td data-t="yes"></td><td data-t="yes"></td></tr>
+      <tr><th scope="row" data-t="rowTime"></th><td data-t="freeHours"></td><td data-t="noTimeLimit"></td></tr>
+      <tr><th scope="row" data-t="rowMessages"></th><td data-t="freeMessages"></td><td data-t="noMessageCap"></td></tr>
+      <tr><th scope="row" data-t="rowAds"></th><td data-t="yes"></td><td data-t="none"></td></tr>
     </table>
-    <p>CollabRater is a service provider, not an AI company. The price covers the CollabRater service, not the AI models. Limits and charges set by the AI companies still apply.</p>
-    <p>Even if you have an unlimited plan with an AI company, that company can still limit, delay or block messages. If your messages or replies do not go through because of the AI company’s service, CollabRater is not responsible.</p>
-    <p><span class="price">$2.50</span> a month plus any tax. It renews every month until you cancel. You’ll see the full total before you pay.</p>
-    <button class="main" id="pay">Continue to payment</button>
+    <p data-t="providerNotice"></p>
+    <p data-t="priceCovers"></p>
+    <p data-t="unlimitedNotice"></p>
+    <p id="dueToday"></p>
+    <button class="main" id="pay" data-t="next"></button>
   </div>
   <div id="paid" hidden>
-    <h2>You’re on the paid plan</h2>
+    <h2 data-t="paidShort"></h2>
     <p id="until"></p>
-    <button id="manage">Cancel, change card or see receipts</button>
+    <p id="cancelNote" data-t="cancelNote"></p>
+    <button id="manage" data-t="manage"></button>
   </div>
   <hr>
-  <button id="out">Sign out</button>
-  <button id="everywhere">Sign out everywhere</button>
-  <button id="remove" class="danger">Delete my account</button>
+  <button id="out" data-t="signOut"></button>
+  <button id="everywhere" data-t="signOutAll"></button>
+  <button id="remove" class="danger" data-t="deleteAccount"></button>
 </section>
 
 <section id="blocked" hidden>
-  <h1>This account is blocked</h1>
-  <p id="blockedWhy">CollabRater is for adults 18 and over, and this account may belong to someone younger. You’ve confirmed your email. If you are an adult, pay a one-time 50-cent card charge to unblock it.</p>
-  <p>If you are in danger, call your local emergency number.</p>
-  <button class="main" id="unblock">Unblock my account</button>
+  <h1 data-t="blockedTitle"></h1>
+  <p id="blockedWhy" data-t="unblockNext"></p>
+  <p data-t="emergencyOther"></p>
+  <button class="main" id="unblock" data-t="unblock"></button>
 </section>
 
-<section id="gone" hidden><h1>Your account is deleted</h1><p id="goneMore"></p></section>
+<section id="gone" hidden><h1 data-t="deletedTitle"></h1><p id="goneMore"></p></section>
 </main>
+<script src="/words.js"></script>
 <script src="/site.js"></script>
 </body>
 </html>

@@ -26,10 +26,12 @@ const app = createApp({
 });
 
 const pages = { '/': ['index.html', 'text/html'], '/site.js': ['site.js', 'text/javascript'], '/site.css': ['site.css', 'text/css'],
+  '/words.js': ['words.js', 'text/javascript'], '/keys.html': ['keys.html', 'text/html'],
   '/owner': ['owner.html', 'text/html'], '/owner.js': ['owner.js', 'text/javascript'] };
 
 createServer(async (req, res) => {
-  const page = pages[req.url.split('?')[0]];
+  const path = req.url.split('?')[0];
+  const page = pages[path] ?? (/^\/words\/\w+\.json$/.test(path) ? [path.slice(1), 'application/json'] : null);
   if (page && req.method === 'GET') {
     res.writeHead(200, { 'content-type': `${page[1]}; charset=utf-8` }).end(await readFile(new URL(`../public/${page[0]}`, import.meta.url)));
     return;

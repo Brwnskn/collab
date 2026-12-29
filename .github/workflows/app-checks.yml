@@ -24,7 +24,7 @@ jobs:
       - run: git clone --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter --version && flutter pub get && flutter gen-l10n
-      - run: python3 tools/check_languages.py
+      - run: python3 tools/check_languages.py && python3 tools/make_web.py && git diff --exit-code server/public
         working-directory: .
       # Both always run, so one round shows every mistake.
       - id: read
