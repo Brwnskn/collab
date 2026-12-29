@@ -6,6 +6,7 @@ import { subscriptionIn } from './stripe.js';
 import { WrongOwner, ownerNumber } from './stores.js';
 import { AiProblem, builtIn, houseRules, judge, regionOf } from './relay.js';
 import { priceFor } from './config.js';
+import { finder, invite, roomOf } from './calls.js';
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -54,7 +55,7 @@ function cleanDevice(value) {
 // ais holds the built-in AIs that are set up. backups is missing until its storage is connected.
 // cardCheck takes the 50-cent charge that unblocks an account: { start({ id, email }) => url, paid(id) => true or false }.
 export function createApp({
-  db, config, sendEmail, place, stripe = null, stores = {}, ais = {}, backups = null, cardCheck = null, clock = Date.now,
+  db, config, sendEmail, place, stripe = null, stores = {}, ais = {}, backups = null, cardCheck = null, clock = Date.now, iceServers = finder(),
 }) {
   const all = async (sql, ...args) => (await db.prepare(sql).bind(...args).all()).results;
   const one = async (sql, ...args) => (await all(sql, ...args))[0];
@@ -750,7 +751,28 @@ export function createApp({
     return { done: true };
   }
 
+  // Makes a call that others can join with its invitation.
+  async function newCall(request) {
+    const me = await signedIn(request);
+    await limit(`calls:${me.account_id}`, 30, HOUR);
+    return invite(config.secret, clock());
+  }
+
+  // Opens the door of a call, or says why not. The connection itself is made outside, because each server does that its own way.
+  async function joinCall(request) {
+    try {
+      const me = await signedIn(request);
+      await limit(`joins:${me.account_id}`, 120, HOUR);
+      const room = await roomOf(config.secret, request.headers.get('x-call'), clock());
+      return room ? { room, iceServers: await iceServers() } : { problem: json(404, { error: 'call_over' }) };
+    } catch (e) {
+      if (e instanceof Refusal) return { problem: json(e.status, { error: e.name, ...e.extra }) };
+      throw e;
+    }
+  }
+
   const routes = {
+    'POST /v1/calls': newCall,
     'GET /v1/health': async () => ({ status: 'working' }),
     'GET /v1/start': start,
     'POST /v1/age': age,
@@ -877,5 +899,5 @@ export function createApp({
     return { deleted, warned };
   }
 
-  return { handle, tidy, unused, recheck, backUp: () => (backups ? backups.run() : null) };
+  return { handle, joinCall, tidy, unused, recheck, backUp: () => (backups ? backups.run() : null) };
 }

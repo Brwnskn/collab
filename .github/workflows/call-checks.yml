@@ -1,0 +1,49 @@
+name: Call checks
+
+# Tries real video calls between three people on a test computer. It makes no app and publishes nothing.
+on:
+  push:
+    branches: [call-checks]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: call-checks
+  cancel-in-progress: true
+
+jobs:
+  call:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: calls
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: git clone --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: sudo apt-get update -q && sudo apt-get install -yq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libpulse-dev libasound2-dev xvfb pulseaudio coturn >/dev/null
+      - run: flutter pub get && flutter analyze --no-fatal-infos
+      - run: flutter test --reporter expanded test
+      - run: npm ci --no-audit --no-fund
+        working-directory: server
+      - name: Real calls
+        run: |
+          # A relay, a tone to listen to in place of a microphone, and our own server.
+          turnserver -n -a -u test:test -r test -L 127.0.0.1 -E 127.0.0.1 --allow-loopback-peers --no-tls --no-dtls --no-cli --log-file stdout > /tmp/relay.log 2>&1 &
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=out
+          pactl load-module module-null-sink sink_name=tone
+          pactl load-module module-sine sink=tone frequency=440
+          pactl set-default-sink out; pactl set-default-source tone.monitor
+          TEST_RELAY='turn:127.0.0.1:3478?transport=udp' node --no-warnings ../server/tools/call-server.js > /tmp/call.json &
+          sleep 4; test -s /tmp/call.json
+          flutter create --platforms=linux --project-name calls . >/dev/null
+          rm -f test/widget_test.dart lib/main.dart
+          xvfb-run -a -s "-screen 0 1280x720x24" flutter test integration_test/call_test.dart -d linux --dart-define=CALL_FILE=/tmp/call.json
+      - if: failure()
+        run: tail -40 /tmp/relay.log; pactl list short sources

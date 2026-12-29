@@ -1,0 +1,23 @@
+name: calls
+description: Video calls between people, from device to device. Kept apart from the app until a call works from start to finish.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # The open video engine, MIT license. It covers Android, iPhone, iPad, Mac, Windows and Linux.
+  flutter_webrtc: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
