@@ -19,10 +19,12 @@ else
 fi
 
 app=com.bsquared.collabrater.test
-adb install -r build/app/outputs/flutter-apk/app-release.apk
+adb uninstall $app || true
+copy=${COPY:-/tmp/pretend.apk}
+adb install -r "$copy"
 adb logcat -c
 adb shell am start -W -n $app/com.bsquared.collabrater.MainActivity
-# The opening page comes first, even with the tester lock.
+# The opening page comes first.
 sleep 1
 adb exec-out screencap -p > "$pictures/9-first.png"
 sleep 19
@@ -30,4 +32,4 @@ adb exec-out screencap -p > "$pictures/9-opened.png"
 adb shell pidof $app || { adb logcat -d | tail -150; echo "The app closed by itself"; exit 1; }
 ! adb logcat -d | grep -A25 "FATAL EXCEPTION" || exit 1
 # Installing over an older copy must work, or testers would lose their chats.
-adb install -r build/app/outputs/flutter-apk/app-release.apk
+adb install -r "$copy"

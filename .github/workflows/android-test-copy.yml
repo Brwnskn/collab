@@ -1,6 +1,6 @@
 name: Android test copy
 
-# GitHub time costs Carl money. This starts only when Claude pushes to this one branch, after Carl says so.
+# Free while the repository is public. Still it starts only when Claude pushes to this one branch, after Carl says so.
 on:
   push:
     branches: [build-android]
@@ -51,7 +51,18 @@ jobs:
         working-directory: .
       - run: ../tools/make_android.sh
       - run: ../tools/get_voice.sh
-      - run: flutter build apk --release --target-platform android-arm,android-arm64 --dart-define=PRACTICE=true
+      # Two copies of the same code: one for real devices, and one that a pretend phone can run.
+      - name: Build
+        run: |
+          MADE=$(TZ=America/Chicago date '+%Y-%m-%d %H:%M')
+          CODE=${GITHUB_SHA::7}
+          flutter build apk --release --target-platform android-x64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true
+          cp build/app/outputs/flutter-apk/app-release.apk /tmp/pretend.apk
+          flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true
+          mkdir -p /tmp/finished
+          cp build/app/outputs/flutter-apk/app-release.apk "/tmp/finished/CollabRater-Android-$(echo "$MADE" | tr ' ' '-' | tr -d ':')-$CODE.apk"
+          ls -lh /tmp/finished /tmp/pretend.apk
+          unzip -l /tmp/finished/*.apk | grep -E "assets/voice|libsherpa|libjingle" | head -20
       - name: Make room for the pretend phones
         working-directory: .
         run: |
@@ -71,6 +82,8 @@ jobs:
           arch: x86_64
           profile: Nexus S
           disable-animations: true
+          disk-size: 6G
+          ram-size: 4096M
           working-directory: app
           script: ../tools/android_check.sh /tmp/pictures/old
       - uses: reactivecircus/android-emulator-runner@v2
@@ -81,40 +94,16 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
+          disk-size: 6G
+          ram-size: 4096M
           working-directory: app
           script: ../tools/android_check.sh /tmp/pictures/new
-      # Only reached when every test above has passed.
-      - run: cp build/app/outputs/flutter-apk/app-release.apk /tmp/CollabRater-Android-test-copy.apk
-      - uses: actions/upload-artifact@v4
-        with:
-          name: CollabRater-Android-test-copy
-          path: /tmp/CollabRater-Android-test-copy.apk
-          if-no-files-found: error
-          retention-days: 30
-      # Also put on a branch of its own, holding only this file, so Claude can fetch it and hand it to Carl in the chat.
+      # Only reached when every test above has passed. GitHub takes no file over 100 MB, so it goes in pieces, on a branch of its own.
       - name: Leave the finished copy where Claude can fetch it
         run: |
           cd "$(mktemp -d)"
           git init -q -b android-download
-          cp /tmp/CollabRater-Android-test-copy.apk .
-          git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Android test copy of ${GITHUB_SHA::7}"
+          sha256sum /tmp/finished/*.apk | sed 's|/tmp/finished/||' > SUM.txt
+          split -b 45m /tmp/finished/*.apk piece-
+          git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Android copy of ${GITHUB_SHA::7}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-download
-      # For Google's real phones: the app without the tester lock, and the test that uses it. If this fails, Carl still has his copy.
-      - name: Files for Google's real phones
-        continue-on-error: true
-        timeout-minutes: 15
-        # The app in these has no tester lock and the repository is public, so they are never put on a branch.
-        run: ../tools/phone_test_files.sh
-      - uses: actions/upload-artifact@v4
-        continue-on-error: true
-        with:
-          name: phone-test-files
-          path: app/build/phones
-          retention-days: 3
-      - name: Pictures of the app
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: android-pictures
-          path: /tmp/pictures
-          retention-days: 7

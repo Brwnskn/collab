@@ -9,6 +9,7 @@ import 'package:collabrater/store.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/ui.dart';
 import 'package:collabrater/vault.dart';
+import 'package:collabrater/voice.dart';
 import 'package:collabrater/workspace.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -99,4 +100,37 @@ void main() {
     await finishedSound();
     expect(await rootBundle.loadString('platform/android/fonts/LICENSES.txt'), contains('OPEN FONT LICENSE'));
   });
+
+  testWidgets('the ear and the voice inside the app really work on Android', (tester) async {
+    await tester.runAsync(() async {
+      final v = InsideVoice();
+      expect(await v.here.timeout(const Duration(minutes: 3)), isTrue, reason: 'this copy has the parts in it');
+      String plain(String s) => s.toLowerCase().replaceAll(RegExp(r"[^a-z' ]"), '').trim();
+      final clock = Stopwatch();
+      for (final (who, said) in const ['Help me plan a Saturday sale for a bike shop.', 'How many miles is it from Nashville to Atlanta?'].indexed) {
+        clock
+          ..reset()
+          ..start();
+        final wav = await v.say(said, 'en', who).timeout(const Duration(minutes: 3));
+        final spoke = clock.elapsedMilliseconds;
+        expect(wav, isNotNull);
+        // The way Ear.kt hands over what the microphone heard: 16,000 numbers a second.
+        final rate = ByteData.sublistView(wav!).getUint32(24, Endian.little), from = soundOf(wav), n = from.length * 16000 ~/ rate;
+        clock.reset();
+        final heard = await v.words(wavOf(Float32List.fromList([for (var i = 0; i < n; i++) from[i * rate ~/ 16000]]), 16000)).timeout(const Duration(minutes: 3));
+        // ignore: avoid_print
+        print('EAR AND VOICE: spoke in $spoke ms, heard in ${clock.elapsedMilliseconds} ms: $heard');
+        expect(plain(heard!), plain(said));
+        expect(await playMedia(await _kept(wav)), isTrue);
+        await stopPlaying();
+      }
+      v.close();
+    });
+  }, timeout: const Timeout(Duration(minutes: 10)));
+}
+
+Future<String> _kept(Uint8List wav) async {
+  final file = File('${(await getTemporaryDirectory()).path}/said.wav');
+  await file.writeAsBytes(wav);
+  return file.path;
 }
