@@ -311,7 +311,7 @@ abstract class KeyedAi extends Ai {
       if (response.statusCode != 200) {
         var why = await response.stream.bytesToString();
         // A free key often has no web search. An answer without it beats no answer, and the AI is told it could not look.
-        if (r.web && const {400, 402, 403, 404, 413, 429}.contains(response.statusCode)) {
+        if (r.web && const {400, 403, 404, 413, 429}.contains(response.statusCode)) {
           final still = AiRequest(ask: r.ask, system: '${r.system}\n\nWeb search did not work just now. If the answer needs live facts, say in one sentence that you could not look them up.', text: r.text,
               files: r.files, maxTokens: r.maxTokens, creativity: r.creativity, model: r.model, lastUserText: r.lastUserText, keep: r.keep, quick: r.quick);
           response = await ask(r = still);

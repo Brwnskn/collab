@@ -102,6 +102,13 @@ class _MainScreenState extends State<MainScreen> {
 
   void _openBoard(String kind, {Doc? doc, String? insert, bool byApp = false, bool list = false}) {
     _closer?.cancel();
+    // With room beside the table, the list has a place of its own there.
+    if (kind == 'work' && _side && _private == null) {
+      return setState(() {
+        _board = null;
+        _workShut = false;
+      });
+    }
     setState(() {
       _board = (kind: kind, doc: doc, insert: insert, list: list);
       _tableOpen = false;

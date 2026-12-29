@@ -194,6 +194,15 @@ Future<void> say(WidgetTester tester, World world, String text) async {
   await tester.pumpAndSettle();
 }
 
+/// A web answer needs the real clock to end, which a screen test stops.
+Future<void> online(WidgetTester tester) async {
+  for (var i = 0; i < 12; i++) {
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 15)));
+    await tester.pump(const Duration(milliseconds: 20));
+  }
+  await tester.pumpAndSettle();
+}
+
 Future<void> enterBirth(WidgetTester tester, String year) async {
   await tap(tester, find.byKey(const Key('month')));
   await tester.tap(find.text('May').last);
@@ -495,7 +504,7 @@ void main() {
       expect(at('window-$left').dx, lessThan(you.dx));
       expect(at('window-$right').dx, greaterThan(you.dx));
       for (final seat in c.seats) {
-        expect(at('face-${seat.ai}').dx, greaterThan(1200), reason: 'upper right corner');
+        expect(at('face-${seat.ai}').dx, greaterThan(900), reason: 'upper right, beside the finished work');
         expect(at('face-${seat.ai}').dy, lessThan(100));
       }
       await tester.tap(find.byKey(Key('face-$left')));
@@ -1147,6 +1156,7 @@ void main() {
           tries++;
           return answer();
         });
+        w.current!.web = false; // With web search on, one more try goes without it.
         await w.send('Hello');
         expect(w.current!.messages.last.problem, problem);
         expect(tries, 1, reason: problem);
@@ -1262,6 +1272,7 @@ void main() {
         expect(find.textContaining('Copy the key right away'), findsOneWidget);
         await tester.enterText(find.byKey(Key('key-$ai')), 'key-$ai');
         await tap(tester, find.byKey(Key('test-$ai')));
+        await online(tester);
         expect(w.hasKey(ai), isTrue);
         await tester.tap(find.byTooltip('Close').last);
         await tester.pumpAndSettle();
@@ -1756,7 +1767,7 @@ void main() {
       await tap(tester, find.byKey(const Key('join-nemotron')));
       await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
       await tap(tester, find.byKey(const Key('test-nemotron')));
-      await tester.pumpAndSettle();
+      await online(tester);
       expect(asked, contains('POST openrouter.ai/api/v1/chat/completions nvidia/nemotron-3-ultra-550b-a55b:free'), reason: 'a key only counts when the AI really answers');
       expect(w.keyModels['nemotron'], ['nvidia/nemotron-3-ultra-550b-a55b:free'], reason: 'the free ones only');
       expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron']);
@@ -1764,6 +1775,7 @@ void main() {
       await tester.pumpAndSettle();
       await tap(tester, find.byKey(const Key('join-gemma')));
       await tap(tester, find.byKey(const Key('useKey-gemma')));
+      await online(tester);
       expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron', 'gemma']);
       await tester.tap(find.byTooltip('Close').last);
       await tester.pumpAndSettle();
@@ -1778,6 +1790,7 @@ void main() {
       final id = ownAis.single.id;
       await tester.enterText(find.byKey(Key('key-$id')), 'house-key');
       await tap(tester, find.byKey(Key('test-$id')));
+      await online(tester);
       expect(asked.last, startsWith('POST ai.example.com/v1/chat/completions'));
       expect(w.hasKey(id), isTrue);
       expect(find.textContaining('the table is full'), findsOneWidget);
@@ -2289,7 +2302,8 @@ void main() {
         expect(find.byKey(const Key('editor')), findsNothing);
         await tester.pumpAndSettle();
         // It is still in the list, and a window the user opens stays open.
-        await tap(tester, find.byKey(const Key('work')));
+        // On a wide screen the list is already there, beside the table.
+        if (size.width < 1240) await tap(tester, find.byKey(const Key('work')));
         expect(find.text('Plan a bike shop sale'), findsWidgets);
         await tap(tester, find.byKey(Key('work-${w.finished.first.id}')));
         await wait(40);
@@ -2586,8 +2600,9 @@ void main() {
         await say(tester, world, 'Compare bike locks');
         expect(find.byKey(const Key('way')), findsNothing, reason: 'a tool is for one message');
         expect(w.current!.messages.where((m) => m.isAi), isNotEmpty);
+        expect(w.current!.web, isTrue, reason: 'on from the start');
         await plus('web');
-        expect(w.current!.web, isTrue);
+        expect(w.current!.web, isFalse);
         await plus('style');
         await tap(tester, find.byKey(const Key('style-friendly')));
         expect(w.settings.style, 'friendly');
