@@ -88,3 +88,9 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F67 | An AI from the field was missing under Replace (`bots.dart`) | WRITTEN. |
 | F68 | An AI from the field could not be chosen to hand out the jobs (`screen.dart`), and a free one was called paid (`team.dart`) | WRITTEN, test added. |
 | F69 | A second tap on the microphone threw away what was said (`Ear.kt`, `Ear.swift`, `screen.dart`) | WRITTEN, test added. Needs a real microphone. |
+| F70 | The yellow test bar made the app look unfinished | Removed. Test tools are under More. Pictures made. |
+| F71 | The home page differed from the approved picture: order of the AIs, buttons under messages, boxes on the right, badge, search box | WRITTEN, compared picture beside picture. Needs Carl's yes. |
+| F72 | Tablets held sideways did not get the three sections. They started at 1240 wide, now at 900 | WRITTEN, tested at 960 and 1024 wide. |
+| F73 | The AI list had no way to see one region alone | WRITTEN, tested. No AI from the Middle East, Africa or South America. |
+
+App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.
