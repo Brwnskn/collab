@@ -596,6 +596,7 @@
 615|A fizetés nem sikerült. Próbáld újra kicsit később.
 616|Ez a vásárlás egy másik CollabRater-fiókhoz tartozik. Jelentkezz be azzal a fiókkal.
 617|Az eszköz áruházi fiókjában nem található vásárlás.
+618|Ez az eszköz most nem tud figyelni. A beállításaiban engedélyezd a CollabRaternek a mikrofont és a beszédfelismerést, és ellenőrizd, hogy a nyelved telepítve van-e.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

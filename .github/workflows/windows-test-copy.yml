@@ -53,11 +53,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /c/flutter && echo "C:\\flutter\\bin" >> "$GITHUB_PATH"
         working-directory: .
-      - run: flutter create --platforms=windows --project-name collabrater .
-      - run: |
-          sed -i 's/window.Create(L"collabrater"/window.Create(L"CollabRater"/' windows/runner/main.cpp
-          grep -q 'L"CollabRater"' windows/runner/main.cpp
-          cp assets/app_icon.ico windows/runner/resources/app_icon.ico
+      - run: python ../tools/make_windows.py
       # The real app, on real Windows, used the way a person would. The second one checks it remembers.
       - run: |
           mkdir -p /c/pictures

@@ -592,6 +592,7 @@
 615|Ödeme tamamlanmadı. Biraz sonra yeniden dene.
 616|Bu satın alım başka bir CollabRater hesabına ait. O hesapla oturum aç.
 617|Bu cihazın mağaza hesabında satın alım bulunamadı.
+618|Bu cihaz şu anda dinleyemiyor. Cihazın ayarlarında CollabRater için mikrofona ve konuşma tanımaya izin ver ve dilinin yüklü olduğunu kontrol et.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

@@ -598,5 +598,6 @@
   "payWaiting": "De betaling wordt nog bevestigd. Het betaalde abonnement gaat open zodra die binnen is.",
   "payFailed": "De betaling is niet gelukt. Probeer het zo nog eens.",
   "payInUse": "Deze aankoop hoort bij een ander CollabRater-account. Log in met dat account.",
-  "payNothing": "Er is geen aankoop gevonden in het winkelaccount van dit apparaat."
+  "payNothing": "Er is geen aankoop gevonden in het winkelaccount van dit apparaat.",
+  "cannotListen": "Dit apparaat kan nu niet luisteren. Sta in de instellingen de microfoon en spraakherkenning toe voor CollabRater, en kijk of je taal is geïnstalleerd."
 }

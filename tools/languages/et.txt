@@ -596,6 +596,7 @@
 615|Makse ei läinud läbi. Proovi varsti uuesti.
 616|See ost kuulub teisele CollabRateri kontole. Logi sisse selle kontoga.
 617|Selle seadme poekontolt ei leitud ühtegi ostu.
+618|See seade ei saa praegu kuulata. Luba seadme seadetes CollabRaterile mikrofon ja kõnetuvastus ning kontrolli, et sinu keel on paigaldatud.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

@@ -543,3 +543,4 @@ payWaiting|Your payment is still being confirmed. The paid plan opens as soon as
 payFailed|The payment did not go through. Try again in a moment.|Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.
 payInUse|This purchase belongs to another CollabRater account. Sign in with that account.|Dieser Kauf gehört zu einem anderen CollabRater-Konto. Melde dich mit diesem Konto an.
 payNothing|No purchase was found in this device’s store account.|Im Store-Konto dieses Geräts wurde kein Kauf gefunden.
+cannotListen|This device can’t listen right now. In its settings, allow the microphone and speech recognition for CollabRater, and check that your language is installed.|Dieses Gerät kann gerade nicht zuhören. Erlaube CollabRater in den Einstellungen des Geräts das Mikrofon und die Spracherkennung, und prüfe, ob deine Sprache installiert ist.

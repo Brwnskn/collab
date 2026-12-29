@@ -103,8 +103,8 @@ class Speech {
   final speaking = ValueNotifier<String?>(null);
   bool get works => _tts != null;
 
-  /// Android's own voice window says when the user has finished. The other systems don't yet.
-  bool get canTalk => talkForTests || (Platform.isAndroid && works);
+  /// These four can say when the user has finished. Linux has no speech recognition of its own.
+  bool get canTalk => talkForTests || (!Platform.isLinux && works);
   bool talkForTests = false;
   List<String> get voiceNames => [for (final v in _voices) v['name']!];
 

@@ -598,5 +598,6 @@
   "payWaiting": "Mokėjimas dar tvirtinamas. Mokamas planas atsidarys, kai tik jis bus gautas.",
   "payFailed": "Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.",
   "payInUse": "Šis pirkimas priklauso kitai „CollabRater“ paskyrai. Prisijunk ta paskyra.",
-  "payNothing": "Šio įrenginio parduotuvės paskyroje pirkimų nerasta."
+  "payNothing": "Šio įrenginio parduotuvės paskyroje pirkimų nerasta.",
+  "cannotListen": "Šis įrenginys dabar negali klausytis. Jo nustatymuose leisk „CollabRater“ naudoti mikrofoną ir kalbos atpažinimą ir patikrink, ar įdiegta tavo kalba."
 }

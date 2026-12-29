@@ -598,5 +598,6 @@
   "payWaiting": "Tá an íocaíocht á deimhniú fós. Osclaítear an plean íoctha a luaithe a thagann sí.",
   "payFailed": "Níor éirigh leis an íocaíocht. Bain triail eile as i gceann tamaill.",
   "payInUse": "Baineann an ceannachán seo le cuntas CollabRater eile. Sínigh isteach leis an gcuntas sin.",
-  "payNothing": "Níor aimsíodh aon cheannachán i gcuntas siopa an ghléis seo."
+  "payNothing": "Níor aimsíodh aon cheannachán i gcuntas siopa an ghléis seo.",
+  "cannotListen": "Ní féidir leis an ngléas seo éisteacht faoi láthair. Ina shocruithe, ceadaigh an micreafón agus aithint cainte do CollabRater, agus cinntigh go bhfuil do theanga suiteáilte."
 }

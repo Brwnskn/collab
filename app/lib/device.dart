@@ -28,9 +28,23 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
   return await _device.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
 }
 
-/// Android's own voice window. Returns the words, or null if nothing was said.
-/// Throws a [PlatformException] on a device that has no such window, such as some Fire tablets.
-Future<String?> listenOnAndroid(String language) => _device.invokeMethod<String>('listen', {'language': language});
+/// Listens until the user has finished one thing, with the device's own speech recognition. On Android that is its own window.
+/// Returns the words, or null if nothing was said. Throws a [PlatformException] when the device can't listen:
+/// 'none' where Android has no such window, such as on some Fire tablets, and anything else when listening is not allowed or not ready.
+Future<String?> listenHere(String language) => _device.invokeMethod<String>('listen', {'language': language});
+
+/// Lets go of the microphone at once. Android's own window closes by itself.
+Future<void> stopListening() async {
+  if (!const {TargetPlatform.iOS, TargetPlatform.macOS, TargetPlatform.windows}.contains(defaultTargetPlatform)) return;
+  try {
+    await _device.invokeMethod<void>('stopListening');
+  } catch (_) {
+    // It was not listening.
+  }
+}
+
+/// The Microsoft Store, on Windows. See platform/windows/windows_help.h.
+Future<String?> microsoftStore(String what, Map<String, String> about) => _device.invokeMethod<String>(what, about);
 
 /// A number that belongs to this one device. On phones the system gives it to this app; on a
 /// computer it is the computer's own. It is different on every other device. It stays the same after installing

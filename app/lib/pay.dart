@@ -2,9 +2,11 @@ import 'dart:async';
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart' show MissingPluginException, PlatformException;
 import 'package:in_app_purchase/in_app_purchase.dart';
 
 import 'api.dart';
+import 'device.dart' show microsoftStore;
 
 /// The plan's name in the app stores. Every store has to use this one.
 const planProduct = String.fromEnvironment('STORE_PRODUCT', defaultValue: 'collabrater_monthly');
@@ -24,7 +26,7 @@ class Sale {
 
 /// The device's own app store.
 abstract class Shop {
-  /// google or apple, as our server calls them.
+  /// google, apple or microsoft, as our server calls them.
   String get store;
   Stream<Sale> get sales;
 
@@ -32,12 +34,16 @@ abstract class Shop {
   Future<String?> price();
 
   /// Opens the store's own payment window. [owner] ties the purchase to this account.
-  Future<bool> buy(String owner);
-  Future<void> restore();
+  Future<bool> buy(String owner, {String ticket = ''});
+
+  /// Names what was bought before, if anything.
+  Future<void> restore({Future<({String owner, String ticket})> Function()? start});
 
   /// Names purchases again that never reached our server, without asking the user anything.
-  Future<void> catchUp();
+  Future<void> catchUp({Future<({String owner, String ticket})> Function()? start});
 }
+
+typedef Start = Future<({String owner, String ticket})> Function();
 
 /// Google Play, and Apple's App Store.
 class DeviceShop implements Shop {
@@ -72,22 +78,91 @@ class DeviceShop implements Shop {
   }
 
   @override
-  Future<bool> buy(String owner) async {
+  Future<bool> buy(String owner, {String ticket = ''}) async {
     if (_plan == null && await price() == null) return false;
     return _shop.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: _plan!, applicationUserName: owner));
   }
 
   @override
-  Future<void> restore() => _shop.restorePurchases();
+  Future<void> restore({Start? start}) => _shop.restorePurchases();
 
   // Apple names unfinished purchases by itself, and asking there would open its password window.
   @override
-  Future<void> catchUp() async {
+  Future<void> catchUp({Start? start}) async {
     if (Platform.isAndroid && await _shop.isAvailable()) await _shop.restorePurchases();
   }
 }
 
-/// Buying the paid plan. Phones and Macs use their own app store. Windows and Linux open the payment page on the website.
+/// The Microsoft Store, for a copy of the app that came from there.
+class MicrosoftShop implements Shop {
+  MicrosoftShop([this.product = const String.fromEnvironment('MICROSOFT_PRODUCT')]);
+
+  /// The plan's own ID in the Microsoft Store. Empty until B² has one.
+  final String product;
+  final _talk = StreamController<Sale>.broadcast();
+
+  @override
+  String get store => 'microsoft';
+  @override
+  Stream<Sale> get sales => _talk.stream;
+
+  @override
+  Future<String?> price() async {
+    if (product.isEmpty) return null;
+    try {
+      final price = await microsoftStore('storePrice', {'product': product});
+      return price == null || price.isEmpty ? null : price;
+    } on PlatformException {
+      return null; // This copy did not come from the Store.
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
+  @override
+  Future<bool> buy(String owner, {String ticket = ''}) async {
+    final String? how;
+    try {
+      how = await microsoftStore('storeBuy', {'product': product});
+    } on PlatformException {
+      _talk.add(const Sale('failed'));
+      return true;
+    }
+    how == 'bought' ? await _prove(owner, ticket) : _talk.add(Sale(how == 'stopped' ? 'stopped' : 'failed'));
+    return true;
+  }
+
+  /// Lets Windows make the key that says who bought. If that fails now, the money is not lost: the next start tries again.
+  Future<void> _prove(String owner, String ticket) async {
+    try {
+      final key = await microsoftStore('storeKey', {'ticket': ticket, 'owner': owner});
+      _talk.add(key == null ? const Sale('waiting') : Sale('bought', proof: key));
+    } on PlatformException {
+      _talk.add(const Sale('waiting'));
+    }
+  }
+
+  @override
+  Future<void> restore({Start? start}) async {
+    if (product.isEmpty || start == null) return;
+    try {
+      // Only someone who has the plan needs a key. Nothing about anybody else goes to our server.
+      if (await microsoftStore('storeOwns', {'product': product}) != 'yes') return;
+    } on PlatformException {
+      return;
+    } on MissingPluginException {
+      return;
+    }
+    final who = await start();
+    await _prove(who.owner, who.ticket);
+  }
+
+  @override
+  Future<void> catchUp({Start? start}) => restore(start: start);
+}
+
+/// Buying the paid plan. Phones and Macs use their own app store, and so does a Windows copy from the Microsoft Store.
+/// Other Windows copies and Linux open the payment page on the website.
 /// The plan opens only when our server says so, after it has asked the store.
 class Pay extends ChangeNotifier {
   Pay(this.api, this.token, {required this.onPaid, this.shop, this.openPage, this.patience = const Duration(seconds: 8)}) {
@@ -99,6 +174,8 @@ class Pay extends ChangeNotifier {
   /// Fetches the account again, so the paid plan opens at once.
   final Future<void> Function() onPaid;
   final Shop? shop;
+
+  /// Only where a payment page outside the store is allowed.
   final void Function(String url)? openPage;
 
   /// How long to wait for the store to name old purchases.
@@ -120,7 +197,8 @@ class Pay extends ChangeNotifier {
   /// At the start: brings in a purchase that was paid but never reached our server, for example because the phone went off.
   Future<void> catchUp() async {
     try {
-      await shop?.catchUp();
+      final who = token();
+      if (who != null) await shop?.catchUp(start: () => api.storeStart(who, shop!.store));
     } catch (_) {
       // No store on this device.
     }
@@ -157,12 +235,14 @@ class Pay extends ChangeNotifier {
     _tell(PayNews.busy);
     try {
       final s = shop;
-      if (s == null) {
-        openPage?.call(await api.checkout(who));
+      final page = openPage;
+      if (page != null && (s == null || (price ??= await s.price()) == null)) {
+        page(await api.checkout(who));
         return _tell(PayNews.waiting);
       }
-      final owner = await api.storeStart(who, s.store);
-      if (!await s.buy(owner)) _tell(PayNews.notOpen);
+      if (s == null) return _tell(PayNews.notOpen);
+      final start = await api.storeStart(who, s.store);
+      if (!await s.buy(start.owner, ticket: start.ticket)) _tell(PayNews.notOpen);
     } on ApiError catch (e) {
       _tell(_why(e));
     } catch (_) {
@@ -177,7 +257,7 @@ class Pay extends ChangeNotifier {
     _asked = true;
     _tell(PayNews.busy);
     try {
-      if (s != null) await s.restore();
+      if (s != null) await s.restore(start: () => api.storeStart(who, s.store));
       // The store says nothing at all when there is nothing.
       if (s != null) await Future<void>.delayed(patience);
       if (news == PayNews.busy) {

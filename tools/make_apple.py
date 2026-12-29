@@ -6,8 +6,10 @@ import open_fonts
 
 own = pathlib.Path('platform/apple')
 subprocess.run(['flutter', 'create', '--platforms=ios,macos', '--org', 'com.bsquared', '--project-name', 'collabrater', '.'], check=True)
-shutil.copy(own / 'AppDelegate.swift', 'ios/Runner/AppDelegate.swift')
-shutil.copy(own / 'MainFlutterWindow.swift', 'macos/Runner/MainFlutterWindow.swift')
+# Listening is the same on both, so it is written once and put behind each.
+ear = (own / 'Ear.swift').read_text()
+for name, place in (('AppDelegate.swift', 'ios/Runner'), ('MainFlutterWindow.swift', 'macos/Runner')):
+    pathlib.Path(place, name).write_text('import AVFoundation\nimport Speech\n' + (own / name).read_text() + ear)
 
 name = 'com.bsquared.collabrater' + ('' if os.environ.get('STORE_BUILD') else '.test')
 for file in ('ios/Runner.xcodeproj/project.pbxproj', 'macos/Runner/Configs/AppInfo.xcconfig'):
@@ -33,12 +35,17 @@ def change(file, **values):
     path.write_bytes(plistlib.dumps(data))
 
 
-change('ios/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages)
-change('macos/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages)
+# Apple shows these when the user first taps the microphone. Apple refuses an app that listens without them.
+asks = {
+    'NSMicrophoneUsageDescription': 'So you can speak to your AIs. CollabRater never keeps your voice.',
+    'NSSpeechRecognitionUsageDescription': 'Turns what you say into words for your AIs. CollabRater never keeps your voice.',
+}
+change('ios/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages, **asks)
+change('macos/Runner/Info.plist', CFBundleDisplayName='CollabRater', CFBundleLocalizations=languages, **asks)
 # The Mac app may reach the internet, and only the files the user picks.
 for kind in ('DebugProfile', 'Release'):
     change(f'macos/Runner/{kind}.entitlements', **{
-        'com.apple.security.network.client': True, 'com.apple.security.files.user-selected.read-write': True})
+        'com.apple.security.network.client': True, 'com.apple.security.device.audio-input': True, 'com.apple.security.files.user-selected.read-write': True})
 
 for system in ('ios', 'macos'):
     icons = pathlib.Path(system) / 'Runner/Assets.xcassets/AppIcon.appiconset'

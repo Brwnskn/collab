@@ -598,5 +598,6 @@
   "payWaiting": "Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.",
   "payFailed": "Le paiement n’a pas abouti. Réessaie dans un moment.",
   "payInUse": "Cet achat appartient à un autre compte CollabRater. Connecte-toi avec ce compte.",
-  "payNothing": "Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil."
+  "payNothing": "Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil.",
+  "cannotListen": "Cet appareil ne peut pas écouter pour le moment. Dans ses réglages, autorise le micro et la reconnaissance vocale pour CollabRater, et vérifie que ta langue est installée."
 }

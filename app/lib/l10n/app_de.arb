@@ -598,5 +598,6 @@
   "payWaiting": "Deine Zahlung wird noch bestätigt. Der bezahlte Tarif öffnet sich, sobald sie da ist.",
   "payFailed": "Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.",
   "payInUse": "Dieser Kauf gehört zu einem anderen CollabRater-Konto. Melde dich mit diesem Konto an.",
-  "payNothing": "Im Store-Konto dieses Geräts wurde kein Kauf gefunden."
+  "payNothing": "Im Store-Konto dieses Geräts wurde kein Kauf gefunden.",
+  "cannotListen": "Dieses Gerät kann gerade nicht zuhören. Erlaube CollabRater in den Einstellungen des Geräts das Mikrofon und die Spracherkennung, und prüfe, ob deine Sprache installiert ist."
 }

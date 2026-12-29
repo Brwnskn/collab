@@ -596,6 +596,7 @@
 615|Plata nu a reușit. Încearcă din nou peste puțin timp.
 616|Această achiziție aparține altui cont CollabRater. Conectează-te cu acel cont.
 617|Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv.
+618|Acest dispozitiv nu poate asculta acum. În setările lui, permite pentru CollabRater microfonul și recunoașterea vocală și verifică dacă limba ta este instalată.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

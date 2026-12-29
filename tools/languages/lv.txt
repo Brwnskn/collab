@@ -596,6 +596,7 @@
 615|Maksājums neizdevās. Mēģini vēlreiz pēc brīža.
 616|Šis pirkums pieder citam CollabRater kontam. Pieraksties ar to kontu.
 617|Šīs ierīces veikala kontā neviens pirkums netika atrasts.
+618|Šī ierīce pašlaik nevar klausīties. Tās iestatījumos atļauj CollabRater izmantot mikrofonu un runas atpazīšanu un pārbaudi, vai tava valoda ir instalēta.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

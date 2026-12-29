@@ -598,5 +598,6 @@
   "payWaiting": "Il-ħlas għadu qed jiġi kkonfermat. Il-pjan imħallas jinfetaħ hekk kif jasal.",
   "payFailed": "Il-ħlas ma għaddiex. Erġa’ pprova ftit ieħor.",
   "payInUse": "Dan ix-xiri huwa ta’ kont CollabRater ieħor. Idħol b’dak il-kont.",
-  "payNothing": "Ma nstab l-ebda xiri fil-kont tal-ħanut ta’ dan l-apparat."
+  "payNothing": "Ma nstab l-ebda xiri fil-kont tal-ħanut ta’ dan l-apparat.",
+  "cannotListen": "Dan l-apparat ma jistax jisma’ bħalissa. Fis-settings tiegħu, ħalli lil CollabRater juża l-mikrofonu u l-għarfien tat-taħdit, u ara li l-lingwa tiegħek hija installata."
 }

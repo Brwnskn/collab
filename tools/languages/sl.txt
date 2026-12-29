@@ -596,6 +596,7 @@
 615|Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.
 616|Ta nakup pripada drugemu računu CollabRater. Prijavi se s tem računom.
 617|V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa.
+618|Ta naprava trenutno ne more poslušati. V njenih nastavitvah dovoli aplikaciji CollabRater mikrofon in prepoznavanje govora ter preveri, ali je tvoj jezik nameščen.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

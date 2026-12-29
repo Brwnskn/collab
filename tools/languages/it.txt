@@ -600,6 +600,7 @@
 615|Il pagamento non è andato a buon fine. Riprova tra poco.
 616|Questo acquisto appartiene a un altro account CollabRater. Accedi con quell’account.
 617|Nessun acquisto trovato nell’account dello store di questo dispositivo.
+618|Questo dispositivo ora non può ascoltare. Nelle sue impostazioni consenti a CollabRater il microfono e il riconoscimento vocale, e controlla che la tua lingua sia installata.
 1001|Il tuo codice CollabRater
 1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
 1003|Accesso a CollabRater

@@ -600,6 +600,7 @@
 615|O pagamento não foi concluído. Tenta de novo daqui a pouco.
 616|Esta compra pertence a outra conta CollabRater. Inicia sessão com essa conta.
 617|Não foi encontrada nenhuma compra na conta da loja deste dispositivo.
+618|Este dispositivo não consegue ouvir agora. Nas definições dele, permite ao CollabRater o microfone e o reconhecimento de voz, e verifica se o teu idioma está instalado.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

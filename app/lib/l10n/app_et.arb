@@ -598,5 +598,6 @@
   "payWaiting": "Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.",
   "payFailed": "Makse ei läinud läbi. Proovi varsti uuesti.",
   "payInUse": "See ost kuulub teisele CollabRateri kontole. Logi sisse selle kontoga.",
-  "payNothing": "Selle seadme poekontolt ei leitud ühtegi ostu."
+  "payNothing": "Selle seadme poekontolt ei leitud ühtegi ostu.",
+  "cannotListen": "See seade ei saa praegu kuulata. Luba seadme seadetes CollabRaterile mikrofon ja kõnetuvastus ning kontrolli, et sinu keel on paigaldatud."
 }

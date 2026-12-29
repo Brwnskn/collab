@@ -74,8 +74,9 @@ abstract class Api {
   /// Checks the 50-cent card charge. Returns the payment page to open, or null once the account is unblocked.
   Future<String?> unblock(String? ticket);
 
-  /// Before the app store's payment window opens. Returns the number that ties the purchase to this account.
-  Future<String> storeStart(String token, String store) async => throw ApiError('store_not_connected');
+  /// Before the app store's payment window opens. Returns the number that ties the purchase to this account, and for
+  /// Microsoft also a ticket, with which Windows makes the proof of purchase.
+  Future<({String owner, String ticket})> storeStart(String token, String store) async => throw ApiError('store_not_connected');
 
   /// Hands the store's proof to our server, which asks the store itself. True when the paid plan is open now.
   Future<bool> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
@@ -181,8 +182,10 @@ class HttpApi extends Api {
   Future<void> blockForAge(String token) => _call('POST', '/v1/block-for-age', body: const {}, token: token);
 
   @override
-  Future<String> storeStart(String token, String store) async =>
-      (await _call('POST', '/v1/billing/store-start', body: {'store': store}, token: token))['owner'] as String;
+  Future<({String owner, String ticket})> storeStart(String token, String store) async {
+    final j = await _call('POST', '/v1/billing/store-start', body: {'store': store}, token: token);
+    return (owner: j['owner'] as String, ticket: j['ticket'] as String? ?? '');
+  }
 
   @override
   Future<bool> storeBuy(String token, String store, String proof) async =>

@@ -596,6 +596,7 @@
 615|Płatność się nie powiodła. Spróbuj ponownie za chwilę.
 616|Ten zakup należy do innego konta CollabRater. Zaloguj się na tamto konto.
 617|Na koncie sklepu na tym urządzeniu nie znaleziono żadnego zakupu.
+618|To urządzenie nie może teraz słuchać. W jego ustawieniach zezwól CollabRater na mikrofon i rozpoznawanie mowy oraz sprawdź, czy twój język jest zainstalowany.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

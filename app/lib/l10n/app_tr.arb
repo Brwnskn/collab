@@ -598,5 +598,6 @@
   "payWaiting": "Ödeme hâlâ onaylanıyor. Ulaşır ulaşmaz ücretli plan açılır.",
   "payFailed": "Ödeme tamamlanmadı. Biraz sonra yeniden dene.",
   "payInUse": "Bu satın alım başka bir CollabRater hesabına ait. O hesapla oturum aç.",
-  "payNothing": "Bu cihazın mağaza hesabında satın alım bulunamadı."
+  "payNothing": "Bu cihazın mağaza hesabında satın alım bulunamadı.",
+  "cannotListen": "Bu cihaz şu anda dinleyemiyor. Cihazın ayarlarında CollabRater için mikrofona ve konuşma tanımaya izin ver ve dilinin yüklü olduğunu kontrol et."
 }

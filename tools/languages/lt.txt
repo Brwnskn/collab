@@ -596,6 +596,7 @@
 615|Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.
 616|Šis pirkimas priklauso kitai „CollabRater“ paskyrai. Prisijunk ta paskyra.
 617|Šio įrenginio parduotuvės paskyroje pirkimų nerasta.
+618|Šis įrenginys dabar negali klausytis. Jo nustatymuose leisk „CollabRater“ naudoti mikrofoną ir kalbos atpažinimą ir patikrink, ar įdiegta tavo kalba.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

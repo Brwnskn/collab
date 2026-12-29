@@ -598,5 +598,6 @@
   "payWaiting": "Plačilo se še potrjuje. Plačljivi paket se odpre takoj, ko prispe.",
   "payFailed": "Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.",
   "payInUse": "Ta nakup pripada drugemu računu CollabRater. Prijavi se s tem računom.",
-  "payNothing": "V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa."
+  "payNothing": "V računu trgovine v tej napravi ni bilo najdenega nobenega nakupa.",
+  "cannotListen": "Ta naprava trenutno ne more poslušati. V njenih nastavitvah dovoli aplikaciji CollabRater mikrofon in prepoznavanje govora ter preveri, ali je tvoj jezik nameščen."
 }

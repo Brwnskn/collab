@@ -598,5 +598,6 @@
   "payWaiting": "Betalningen håller fortfarande på att bekräftas. Den betalda planen öppnas så snart den har kommit.",
   "payFailed": "Betalningen gick inte igenom. Försök igen om en stund.",
   "payInUse": "Köpet hör till ett annat CollabRater-konto. Logga in med det kontot.",
-  "payNothing": "Inget köp hittades i enhetens butikskonto."
+  "payNothing": "Inget köp hittades i enhetens butikskonto.",
+  "cannotListen": "Enheten kan inte lyssna just nu. Tillåt mikrofonen och taligenkänning för CollabRater i enhetens inställningar, och kontrollera att ditt språk är installerat."
 }

@@ -27,6 +27,7 @@ final class DeviceHelp: NSObject, UIDocumentPickerDelegate {
   func begin(_ messenger: FlutterBinaryMessenger) {
     channel = FlutterMethodChannel(name: "collabrater/device", binaryMessenger: messenger)
     channel?.setMethodCallHandler { [weak self] call, result in
+      if Ear.one.handle(call, result) { return }
       switch call.method {
       case "id": result(UIDevice.current.identifierForVendor?.uuidString)
       case "save": self?.save(call.arguments, result)

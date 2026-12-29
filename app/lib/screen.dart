@@ -179,6 +179,8 @@ class _MainScreenState extends State<MainScreen> {
       onHide: () {
         if (w.ready) unawaited(w.save());
         // The phone's own voice window hides the app too. That is not the end of the conversation.
+        // Elsewhere nothing goes on listening while the app is out of sight.
+        if (_talking && !Platform.isAndroid) _endTalk();
         if (!_talking) unawaited(_conversationOver());
       },
     );
@@ -223,6 +225,7 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void dispose() {
     _life.dispose();
+    if (_talking) unawaited(stopListening());
     _closer?.cancel();
     w.onWork = null;
     w.removeListener(_follow);
@@ -306,6 +309,7 @@ class _MainScreenState extends State<MainScreen> {
     if (!_talking) return;
     setState(() => _talking = false);
     speech.stop();
+    unawaited(stopListening());
   }
 
   Future<void> _talk() async {
@@ -331,7 +335,7 @@ class _MainScreenState extends State<MainScreen> {
         listen: () async {
           speech.speaking.value = 'user';
           try {
-            return await listenOnAndroid(language);
+            return await listenHere(language);
           } finally {
             speech.speaking.value = null;
           }
@@ -345,8 +349,8 @@ class _MainScreenState extends State<MainScreen> {
         },
         read: _read,
       );
-    } on PlatformException {
-      if (mounted) tell(context, t.useKeyboardMic);
+    } on PlatformException catch (e) {
+      if (mounted && mine == _talks) tell(context, e.code == 'none' ? t.useKeyboardMic : t.cannotListen);
     } finally {
       if (mounted && mine == _talks) setState(() => _talking = false);
     }
@@ -361,7 +365,8 @@ class _MainScreenState extends State<MainScreen> {
     }
     // The microphone would hear the AIs.
     await speech.stop();
-    if (Platform.isAndroid) {
+    // Windows has a typing window of its own, which writes straight into the box.
+    if (!Platform.isWindows && !Platform.isLinux) {
       if (!mounted) return;
       final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
       try {
@@ -369,7 +374,7 @@ class _MainScreenState extends State<MainScreen> {
         speech.speaking.value = 'user';
         final String? words;
         try {
-          words = await listenOnAndroid(language);
+          words = await listenHere(language);
         } finally {
           speech.speaking.value = null;
         }
@@ -378,8 +383,13 @@ class _MainScreenState extends State<MainScreen> {
         _message.text = '${_message.text}$gap$words';
         _message.selection = TextSelection.collapsed(offset: _message.text.length);
         return;
-      } on PlatformException {
-        // This device has no voice window. The keyboard may have its own microphone.
+      } on PlatformException catch (e) {
+        if (!onPhone) {
+          if (mounted) tell(context, t.cannotListen);
+          return;
+        }
+        // This device has no voice window, or may not listen. The keyboard may have its own microphone.
+        if (e.code == 'not_allowed' && mounted) return tell(context, t.cannotListen);
       }
     }
     _messageFocus.requestFocus();

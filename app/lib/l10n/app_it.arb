@@ -598,5 +598,6 @@
   "payWaiting": "Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.",
   "payFailed": "Il pagamento non è andato a buon fine. Riprova tra poco.",
   "payInUse": "Questo acquisto appartiene a un altro account CollabRater. Accedi con quell’account.",
-  "payNothing": "Nessun acquisto trovato nell’account dello store di questo dispositivo."
+  "payNothing": "Nessun acquisto trovato nell’account dello store di questo dispositivo.",
+  "cannotListen": "Questo dispositivo ora non può ascoltare. Nelle sue impostazioni consenti a CollabRater il microfono e il riconoscimento vocale, e controlla che la tua lingua sia installata."
 }

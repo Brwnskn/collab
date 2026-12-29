@@ -596,6 +596,7 @@
 615|Níor éirigh leis an íocaíocht. Bain triail eile as i gceann tamaill.
 616|Baineann an ceannachán seo le cuntas CollabRater eile. Sínigh isteach leis an gcuntas sin.
 617|Níor aimsíodh aon cheannachán i gcuntas siopa an ghléis seo.
+618|Ní féidir leis an ngléas seo éisteacht faoi láthair. Ina shocruithe, ceadaigh an micreafón agus aithint cainte do CollabRater, agus cinntigh go bhfuil do theanga suiteáilte.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

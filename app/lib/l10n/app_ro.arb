@@ -598,5 +598,6 @@
   "payWaiting": "Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.",
   "payFailed": "Plata nu a reușit. Încearcă din nou peste puțin timp.",
   "payInUse": "Această achiziție aparține altui cont CollabRater. Conectează-te cu acel cont.",
-  "payNothing": "Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv."
+  "payNothing": "Nu s-a găsit nicio achiziție în contul magazinului de pe acest dispozitiv.",
+  "cannotListen": "Acest dispozitiv nu poate asculta acum. În setările lui, permite pentru CollabRater microfonul și recunoașterea vocală și verifică dacă limba ta este instalată."
 }

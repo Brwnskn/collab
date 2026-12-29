@@ -598,5 +598,6 @@
   "payWaiting": "Maksua vahvistetaan vielä. Maksullinen paketti avautuu heti, kun maksu on perillä.",
   "payFailed": "Maksu ei mennyt läpi. Yritä hetken päästä uudelleen.",
   "payInUse": "Tämä ostos kuuluu toiselle CollabRater-tilille. Kirjaudu sisään sillä tilillä.",
-  "payNothing": "Tämän laitteen kauppatililtä ei löytynyt ostoksia."
+  "payNothing": "Tämän laitteen kauppatililtä ei löytynyt ostoksia.",
+  "cannotListen": "Tämä laite ei voi kuunnella juuri nyt. Salli laitteen asetuksissa CollabRaterille mikrofoni ja puheentunnistus, ja tarkista, että kielesi on asennettu."
 }

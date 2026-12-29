@@ -1,0 +1,64 @@
+name: Device checks
+
+# Reads the parts written for Windows, iPhone and Mac with the real tools of each. It makes no app and publishes nothing.
+on:
+  push:
+    branches: [device-checks]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: device-checks
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          git clone -q --depth 1 -b stable https://github.com/flutter/flutter.git /c/flutter
+          echo "C:\\flutter\\bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - shell: bash
+        run: flutter precache --windows > /dev/null && python ../tools/make_windows.py
+      - shell: cmd
+        run: |
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+          mkdir out
+          set F=C:\flutter\bin\cache\artifacts\engine\windows-x64
+          cl /nologo /std:c++20 /EHsc /W4 /WX /DNOMINMAX /DUNICODE /D_UNICODE /Fo:out\ /Fe:out\try.exe platform\windows\windows_help.cpp platform\windows\try_windows_help.cpp windowsapp.lib || exit 1
+          cl /nologo /c /std:c++20 /EHsc /W4 /DNOMINMAX /DUNICODE /D_UNICODE /I %F% /I %F%\cpp_client_wrapper\include /Fo:out\ windows\runner\device_windows.cpp || exit 1
+          cl /nologo /c /std:c++17 /EHsc /W4 /DNOMINMAX /DUNICODE /D_UNICODE /I %F% /I %F%\cpp_client_wrapper\include /I windows /I windows\runner /Fo:out\ windows\runner\flutter_window.cpp || exit 1
+          out\try.exe
+
+  apple:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 -b stable https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        working-directory: .
+      - run: flutter precache --ios --macos > /dev/null && python3 ../tools/make_apple.py
+      - run: |
+          engine=$RUNNER_TEMP/flutter/bin/cache/artifacts/engine
+          mkdir -p /tmp/stub
+          echo 'import FlutterMacOS
+          func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {}' > /tmp/stub/mac.swift
+          echo 'import Flutter
+          class GeneratedPluginRegistrant { static func register(with r: FlutterPluginRegistry) {} }' > /tmp/stub/ios.swift
+          mac=$(dirname "$(find "$engine/darwin-x64" -name FlutterMacOS.framework | head -1)")
+          ios=$(dirname "$(find "$engine/ios" -path '*simulator*' -name Flutter.framework | head -1)")
+          swiftc -typecheck -swift-version 5 -target arm64-apple-macos12.0 -F "$mac" macos/Runner/MainFlutterWindow.swift /tmp/stub/mac.swift
+          swiftc -typecheck -parse-as-library -swift-version 5 -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)" -target arm64-apple-ios15.0-simulator -F "$ios" ios/Runner/AppDelegate.swift /tmp/stub/ios.swift
+          plutil -p ios/Runner/Info.plist | grep -i usage
+          plutil -p macos/Runner/Release.entitlements

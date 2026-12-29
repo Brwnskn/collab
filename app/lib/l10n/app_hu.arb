@@ -598,5 +598,6 @@
   "payWaiting": "A fizetés megerősítése még tart. A fizetős csomag megnyílik, amint megérkezik.",
   "payFailed": "A fizetés nem sikerült. Próbáld újra kicsit később.",
   "payInUse": "Ez a vásárlás egy másik CollabRater-fiókhoz tartozik. Jelentkezz be azzal a fiókkal.",
-  "payNothing": "Az eszköz áruházi fiókjában nem található vásárlás."
+  "payNothing": "Az eszköz áruházi fiókjában nem található vásárlás.",
+  "cannotListen": "Ez az eszköz most nem tud figyelni. A beállításaiban engedélyezd a CollabRaternek a mikrofont és a beszédfelismerést, és ellenőrizd, hogy a nyelved telepítve van-e."
 }

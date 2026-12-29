@@ -598,5 +598,6 @@
   "payWaiting": "Platba sa ešte potvrdzuje. Platený plán sa otvorí hneď, ako príde.",
   "payFailed": "Platba neprešla. Skús to o chvíľu znova.",
   "payInUse": "Tento nákup patrí inému účtu CollabRater. Prihlás sa tým účtom.",
-  "payNothing": "V účte obchodu na tomto zariadení sa nenašiel žiadny nákup."
+  "payNothing": "V účte obchodu na tomto zariadení sa nenašiel žiadny nákup.",
+  "cannotListen": "Toto zariadenie teraz nemôže počúvať. V jeho nastaveniach povoľ aplikácii CollabRater mikrofón a rozpoznávanie reči a skontroluj, či je nainštalovaný tvoj jazyk."
 }

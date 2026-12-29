@@ -45,7 +45,9 @@ Future<void> main() async {
     workspace.relay = Relay(Uri.parse(_server), () => session.token, http.Client.new);
     session.addListener(() => workspace.applyAccount(session.account));
     workspace.pay = Pay(session.api, () => session.token,
-        shop: DeviceShop.here ? DeviceShop() : null, openPage: openLink, onPaid: () => session.refresh(always: true));
+        shop: DeviceShop.here ? DeviceShop() : Platform.isWindows ? MicrosoftShop() : null,
+        // Google and Apple allow no payment page of our own.
+        openPage: DeviceShop.here ? null : openLink, onPaid: () => session.refresh(always: true));
     var caughtUp = false;
     session.addListener(() {
       if (caughtUp || session.step != session_steps.Step.account || (session.account?.paid ?? true)) return;

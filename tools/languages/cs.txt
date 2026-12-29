@@ -596,6 +596,7 @@
 615|Platba neprošla. Zkus to za chvíli znovu.
 616|Tento nákup patří k jinému účtu CollabRater. Přihlas se tím účtem.
 617|V účtu obchodu na tomto zařízení se žádný nákup nenašel.
+618|Toto zařízení teď nemůže poslouchat. V jeho nastavení povol aplikaci CollabRater mikrofon a rozpoznávání řeči a zkontroluj, že máš nainstalovaný svůj jazyk.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

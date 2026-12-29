@@ -596,6 +596,7 @@
 615|Betalningen gick inte igenom. Försök igen om en stund.
 616|Köpet hör till ett annat CollabRater-konto. Logga in med det kontot.
 617|Inget köp hittades i enhetens butikskonto.
+618|Enheten kan inte lyssna just nu. Tillåt mikrofonen och taligenkänning för CollabRater i enhetens inställningar, och kontrollera att ditt språk är installerat.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

@@ -16,6 +16,7 @@ class MainFlutterWindow: NSWindow {
     RegisterGeneratedPlugins(registry: flutterViewController)
     channel = FlutterMethodChannel(name: "collabrater/device", binaryMessenger: flutterViewController.engine.binaryMessenger)
     channel?.setMethodCallHandler { call, result in
+      if Ear.one.handle(call, result) { return }
       call.method == "id" ? result(MainFlutterWindow.number()) : result(FlutterMethodNotImplemented)
     }
 

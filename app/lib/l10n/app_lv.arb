@@ -598,5 +598,6 @@
   "payWaiting": "Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.",
   "payFailed": "Maksājums neizdevās. Mēģini vēlreiz pēc brīža.",
   "payInUse": "Šis pirkums pieder citam CollabRater kontam. Pieraksties ar to kontu.",
-  "payNothing": "Šīs ierīces veikala kontā neviens pirkums netika atrasts."
+  "payNothing": "Šīs ierīces veikala kontā neviens pirkums netika atrasts.",
+  "cannotListen": "Šī ierīce pašlaik nevar klausīties. Tās iestatījumos atļauj CollabRater izmantot mikrofonu un runas atpazīšanu un pārbaudi, vai tava valoda ir instalēta."
 }

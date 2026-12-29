@@ -62,15 +62,15 @@ class _FakeShop implements Shop {
   @override
   Future<String?> price() async => open ? r'$2.50' : null;
   @override
-  Future<bool> buy(String owner) async {
+  Future<bool> buy(String owner, {String ticket = ''}) async {
     this.owner = owner;
     return open;
   }
 
   @override
-  Future<void> restore() async {}
+  Future<void> restore({Start? start}) async {}
   @override
-  Future<void> catchUp() async => caughtUp = true;
+  Future<void> catchUp({Start? start}) async => caughtUp = true;
   bool caughtUp = false;
 }
 
@@ -79,7 +79,7 @@ class _PayApi extends PracticeApi {
   String? refuse;
   final proofs = <String>[];
   @override
-  Future<String> storeStart(String token, String store) async => refuse == null ? 'owner-1' : throw ApiError(refuse!);
+  Future<({String owner, String ticket})> storeStart(String token, String store) async => refuse == null ? (owner: 'owner-1', ticket: 'ticket-1') : throw ApiError(refuse!);
   @override
   Future<bool> storeBuy(String token, String store, String proof) async {
     if (refuse != null) throw ApiError(refuse!);
@@ -1323,6 +1323,60 @@ void main() {
       expect(pay.news, PayNews.paid);
     });
 
+    testWidgets('Windows: Microsoft\'s own payment window for a Store copy, and the website for any other', (tester) async {
+      const device = MethodChannel('collabrater/device');
+      final asked = <String>[];
+      String? price = r'$2.50', bought = 'bought', key = 'a-key', owns;
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(device, (call) async {
+        asked.add(call.method);
+        if (call.method == 'storeKey') expect(call.arguments, {'ticket': 'ticket-1', 'owner': 'owner-1'});
+        return switch (call.method) { 'storePrice' => price ?? (throw PlatformException(code: '0x803F6107')), 'storeBuy' => bought, 'storeKey' => key, 'storeOwns' => owns, _ => null };
+      });
+      addTearDown(() => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(device, null));
+      final api = _PayApi(), pages = <String>[];
+      Pay make([String product = '9NBLGGH4R315']) {
+        final pay = Pay(api, () => 'token', shop: MicrosoftShop(product), openPage: pages.add, onPaid: () async {}, patience: Duration.zero);
+        addTearDown(pay.dispose);
+        return pay;
+      }
+
+      var pay = make();
+      await pay.buy();
+      await tester.pump();
+      expect((pay.news, api.proofs.single), (PayNews.paid, 'a-key'));
+      expect(pages, isEmpty);
+      // The user closed Microsoft's window.
+      bought = 'stopped';
+      pay = make();
+      await pay.buy();
+      await tester.pump();
+      expect(pay.news, PayNews.stopped);
+      // Paid, but Windows gave no key just now: it waits, and the next start brings it in.
+      (bought, key) = ('bought', null);
+      pay = make();
+      await pay.buy();
+      await tester.pump();
+      expect(pay.news, PayNews.waiting);
+      (key, owns) = ('later-key', 'yes');
+      pay = make();
+      await pay.catchUp();
+      await tester.pump();
+      expect((pay.news, api.proofs.last), (PayNews.paid, 'later-key'));
+      // Someone without the plan: no key is made, so nothing about them is sent.
+      owns = null;
+      asked.clear();
+      await make().catchUp();
+      expect(asked, ['storeOwns']);
+      // Not a Store copy, or no plan in the Store yet.
+      price = null;
+      for (final p in [make(), make('')]) {
+        await p.buy();
+        expect(p.news, PayNews.waiting);
+      }
+      expect(pages, hasLength(2));
+      await tester.pump(const Duration(seconds: 1));
+    });
+
     test('refusals, stopping, restoring nothing, and the website for computers', () async {
       final shop = _FakeShop(), api = _PayApi();
       final pay = Pay(api, () => 'token', shop: shop, onPaid: () async {}, patience: Duration.zero);
@@ -2245,6 +2299,20 @@ void main() {
         await close(tester, world);
       });
     }
+
+    testWidgets('when the microphone is not allowed, Talk ends and says why', (tester) async {
+      const device = MethodChannel('collabrater/device');
+      final messenger = tester.binding.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(device, (call) async => call.method == 'listen' ? throw PlatformException(code: 'not_allowed') : null);
+      addTearDown(() => messenger.setMockMethodCallHandler(device, null));
+      final world = await open(tester, signIn: true, talk: true);
+      world.w.settings.voiceNoticeSeen = true;
+      await tap(tester, find.byKey(const Key('mic')));
+      await tap(tester, find.byKey(const Key('talk')));
+      expect(find.textContaining('allow the microphone'), findsOneWidget);
+      expect(find.byKey(const Key('talkEnd')), findsNothing);
+      await close(tester, world);
+    });
 
     for (final size in const [Size(320, 533), Size(360, 640), Size(411, 890)]) {
       testWidgets('Talk sends what is heard and listens again, at ${size.width.toInt()} wide', (tester) async {
