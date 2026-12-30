@@ -98,3 +98,6 @@ Source: supplied ZIP, separate local repair copy; no current GitHub revision ver
 ## Dec 30, 2026: the package above joined with the `regions` branch
 Run here: `tools/test_preflight_repairs.py` (7 checks), the server's own 79 tests, the real server started and stopped twice by `tools/check_live_server.sh` with a stand-in for the app.
 NOT RUN: every Dart test, new and old, the check of the real AI companies, any build, any device. Flutter can't be installed here.
+
+## Dec 30, 2026, 03:18: App checks on GitHub, FAILED
+Linux 192 passed, 2 failed, 7 skipped. Mac 191 passed, 2 failed, 8 skipped. Real voice 4 passed, 1 failed. All of it in `records/APP_CHECKS_2026-12-30.md`.
