@@ -5,3 +5,4 @@ node_modules/
 .wrangler/
 app/assets/voice/*
 !app/assets/voice/README.txt
+__pycache__/
