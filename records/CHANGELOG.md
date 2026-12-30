@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 29, 2026, evening. Branch regions
+- Help: 20 settings, buttons and titles that it never named are explained, in 33 languages. A program now checks 24 more names against the app.
 - Menu on the left: one folder at a time. The AIs come first; an open folder takes their place, and they are back when it is closed or left alone (30 seconds, or what Settings says for closing windows). NOT run yet.
 - Round Table: with more than three AIs they sit all around the user, up to 14 on a wide screen. The letters there and in the list on the left get a little smaller with each AI, at most a fifth. Up to three, nothing changed. NOT run yet.
 - Voices for Bengali, Irish, Maltese and Chinese (both ways of writing) are in the code, and the build fetches them. Together about 415 MB. NOT run in the app yet. One speaker for each. Bengali, Irish and Maltese leave out figures, so in a talk the AIs write numbers as words. A speaker of each language still has to listen.

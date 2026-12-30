@@ -429,6 +429,28 @@ Konto może zostać zablokowane, jeśli wygląda na to, że należy do osoby pon
 W Ustawieniach są język, jasny lub ciemny wygląd, czcionka, rozmiar tekstu, długość odpowiedzi i język, w którym odpowiadają AI. Stałe instrukcje trafiają do każdego czatu, więc wpisz tam wszystko, co inaczej trzeba by powtarzać.
 ## Ustawienia zaawansowane
 Kreatywność sprawia, że odpowiedzi są ostrożniejsze lub bardziej zaskakujące. Najdłuższa odpowiedź określa, ile AI może napisać za jednym razem. Większość osób może zostawić oba ustawienia bez zmian.
+## Pozostałe ustawienia, po kolei
+Rozmiar tekstu czatu: powiększa lub zmniejsza słowa w twoich czatach.
+Czcionka dokumentów: czcionka, od której zaczyna się każdy nowy dokument.
+Twoje słowa, których edytor nie rusza: słowa, których edytor nigdy nie oznacza jako błąd.
+Automatycznie czytaj odpowiedzi na głos: każda odpowiedź jest czytana na głos, gdy tylko się pojawi.
+Szybkość czytania: jak szybko mówią głosy.
+Odtwórz dźwięk, gdy odpowiedź jest gotowa: słyszysz krótki dźwięk, gdy odpowiedź jest gotowa.
+Ukryj wulgaryzmy: przekleństwa są ukrywane na ekranie.
+Wyszukiwanie w sieci włączone w nowych czatach: nowe czaty zaczynają się z włączonym lub wyłączonym wyszukiwaniem w sieci.
+Skróty: Ctrl+N nowy czat, Ctrl+F szukaj, Enter wyślij, Shift+Enter nowy wiersz, Esc zatrzymaj.
+Informacja prawna: kto prowadzi CollabRater i pod jakim adresem.
+## Inne przyciski i tytuły
+Przypnij na górze: czat zostaje na górze listy.
+Do najnowszej wiadomości: przechodzi na koniec czatu.
+Narzędzia dla programistów: modele AI dla osób tworzących oprogramowanie.
+Umie szukać w sieci: ta AI może szukać w internecie.
+Co pamiętają AI: twoje stałe polecenia z ustawień, które każda AI dostaje w każdym czacie.
+Zapisz jako tekst: zapisuje dokument jako same słowa, bez czcionek i kolorów.
+Wycisz: wycisza jeden kanał miksera.
+Finanse osobiste: zapisuj, co wpływa i co wypływa, i zobacz, ile zostało w tym miesiącu.
+Wyloguj się wszędzie: wylogowuje cię na wszystkich urządzeniach, na przykład gdy jedno zgubisz.
+Przywróć zakupy: przywraca plan, za który już zapłacono w sklepie.
 
 # Rozwiązywanie problemów
 ## Aplikacja działa wolno lub długo się otwiera

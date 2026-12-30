@@ -429,6 +429,28 @@ Bir hesap, 18 yaşından küçük birine ait görünüyorsa engellenebilir. 18 y
 Ayarlar’da dil, açık veya koyu görünüm, yazı tipi, metin boyutu, yanıt uzunluğu ve yapay zekâların yanıt verdiği dil bulunur. Kalıcı talimatlar her sohbete girer, bu yüzden yoksa sürekli tekrarlayacağın her şeyi oraya yaz.
 ## Gelişmiş ayarlar
 Yaratıcılık, yanıtları daha temkinli veya daha şaşırtıcı yapar. En uzun yanıt, bir yapay zekânın bir kerede ne kadar yazabileceğini belirler. Çoğu kişi ikisini de olduğu gibi bırakabilir.
+## Diğer ayarlar, tek tek
+Sohbet yazı boyutu: sohbetlerindeki sözcükleri büyütür ya da küçültür.
+Belge yazı tipi: her yeni belgenin başladığı yazı tipi.
+Düzenleyicinin dokunmadığı sözcüklerin: düzenleyicinin asla hata saymadığı sözcükler.
+Yanıtları kendiliğinden sesli oku: her yanıt gelir gelmez sesli okunur.
+Okuma hızı: seslerin ne kadar hızlı konuştuğu.
+Yanıt bitince ses çal: yanıt hazır olunca kısa bir ses duyarsın.
+Küfürleri gizle: küfürler ekranda gizlenir.
+Yeni sohbetlerde web araması açık: yeni sohbetler web araması açık ya da kapalı başlar.
+Kısayollar: Ctrl+N yeni sohbet, Ctrl+F ara, Enter gönder, Shift+Enter yeni satır, Esc durdur.
+Yasal bildirim: CollabRater’ı kimin işlettiği ve adresi.
+## Diğer düğmeler ve başlıklar
+En üste sabitle: sohbet listenin en üstünde kalır.
+En yeni mesaja git: sohbetin sonuna gider.
+Geliştirici araçları: yazılım geliştirenler için yapay zekâ modelleri.
+Web’de arama yapabilir: bu yapay zekâ internette arama yapabilir.
+Yapay zekâların hatırladıkları: ayarlardaki kalıcı talimatların; her yapay zekâ bunları her sohbette alır.
+Metin olarak kaydet: belgeyi yazı tipi ve renk olmadan, yalnızca sözcük olarak kaydeder.
+Sessiz: mikserin bir kanalını susturur.
+Kişisel finans: gireni ve çıkanı yaz, bu ay ne kaldığını gör.
+Her yerden çıkış yap: tüm cihazlarında oturumunu kapatır, örneğin birini kaybedersen.
+Satın alımları geri yükle: mağazada zaten ödediğin planı geri getirir.
 
 # Sorun giderme
 ## Uygulama yavaş veya açılması uzun sürüyor

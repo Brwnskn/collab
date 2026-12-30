@@ -429,6 +429,28 @@ Un cont poate fi blocat dacă pare să aparțină cuiva sub 18 ani. Dacă ești 
 În Setări găsești limba, aspectul luminos sau întunecat, fontul, mărimea textului, cât de lungi sunt răspunsurile și limba în care răspund IA-urile. Instrucțiunile permanente ajung în fiecare conversație, așa că scrie acolo tot ce altfel ai repeta.
 ## Setări avansate
 Creativitatea face răspunsurile mai prudente sau mai surprinzătoare. Cel mai lung răspuns stabilește cât poate scrie un IA o dată. Cei mai mulți le pot lăsa pe ambele așa cum sunt.
+## Celelalte setări, una câte una
+Mărimea textului conversației: mărește sau micșorează cuvintele din conversațiile tale.
+Fontul documentelor: fontul cu care începe fiecare document nou.
+Cuvintele tale, pe care editorul nu le atinge: cuvinte pe care editorul nu le marchează niciodată ca greșeală.
+Citește automat răspunsurile cu voce tare: fiecare răspuns e citit cu voce tare imediat ce sosește.
+Viteza de citire: cât de repede vorbesc vocile.
+Redă un sunet când un răspuns este gata: auzi un sunet scurt când un răspuns e gata.
+Ascunde înjurăturile: înjurăturile sunt ascunse pe ecran.
+Căutare web activă în conversațiile noi: conversațiile noi încep cu căutarea pe web pornită sau oprită.
+Scurtături: Ctrl+N conversație nouă, Ctrl+F căutare, Enter trimite, Shift+Enter rând nou, Esc oprește.
+Informații juridice: cine administrează CollabRater, cu adresa.
+## Alte butoane și titluri
+Fixează sus: conversația rămâne în capul listei tale.
+Mergi la cel mai nou mesaj: sare la sfârșitul conversației.
+Instrumente pentru dezvoltatori: modele IA pentru cei care creează software.
+Poate căuta pe web: acest IA poate căuta pe internet.
+Ce țin minte IA-urile: instrucțiunile tale permanente din setări, pe care fiecare IA le primește în fiecare conversație.
+Salvează ca text: salvează un document doar ca text, fără fonturi și culori.
+Fără sunet: oprește sunetul unui canal al mixerului.
+Finanțe personale: notează ce intră și ce iese și vezi ce rămâne luna aceasta.
+Deconectează-te peste tot: te deconectează de pe toate dispozitivele, de exemplu dacă pierzi unul.
+Restaurează achizițiile: readuce un plan pe care l-ai plătit deja în magazin.
 
 # Rezolvă problemele
 ## Aplicația este lentă sau se deschide greu

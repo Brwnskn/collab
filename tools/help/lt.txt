@@ -429,6 +429,28 @@ Paskyra gali būti užblokuota, jei atrodo, kad ji priklauso jaunesniam nei 18 m
 Nustatymuose yra kalba, šviesi arba tamsi išvaizda, šriftas, teksto dydis, atsakymų ilgis ir kalba, kuria atsako DI. Nuolatiniai nurodymai patenka į kiekvieną pokalbį, todėl įrašyk ten viską, ką kitaip nuolat kartotum.
 ## Išplėstiniai nustatymai
 Kūrybiškumas daro atsakymus atsargesnius arba netikėtesnius. Ilgiausias atsakymas nustato, kiek DI gali parašyti vienu kartu. Dauguma žmonių abu gali palikti, kaip yra.
+## Kiti nustatymai po vieną
+Pokalbio teksto dydis: padidina arba sumažina žodžius tavo pokalbiuose.
+Dokumentų šriftas: šriftas, kuriuo prasideda kiekvienas naujas dokumentas.
+Tavo žodžiai, kurių rengyklė neliečia: žodžiai, kurių redaktorius niekada nežymi kaip klaidos.
+Automatiškai skaityti atsakymus balsu: kiekvienas atsakymas perskaitomas garsiai vos atėjęs.
+Skaitymo greitis: kaip greitai kalba balsai.
+Paleisti garsą, kai atsakymas baigtas: išgirsti trumpą garsą, kai atsakymas paruoštas.
+Slėpti keiksmažodžius: keiksmažodžiai ekrane paslepiami.
+Paieška internete įjungta naujuose pokalbiuose: nauji pokalbiai prasideda su įjungta arba išjungta žiniatinklio paieška.
+Spartieji klavišai: Ctrl+N naujas pokalbis, Ctrl+F ieškoti, Enter siųsti, Shift+Enter nauja eilutė, Esc stabdyti.
+Teisinė informacija: kas valdo CollabRater ir kokiu adresu.
+## Kiti mygtukai ir pavadinimai
+Prisegti viršuje: pokalbis lieka sąrašo viršuje.
+Į naujausią žinutę: peršoka į pokalbio pabaigą.
+Kūrėjų įrankiai: DI modeliai programinės įrangos kūrėjams.
+Gali ieškoti internete: šis DI gali ieškoti internete.
+Ką DI prisimena: tavo nuolatiniai nurodymai iš nustatymų, kuriuos kiekvienas DI gauna kiekviename pokalbyje.
+Išsaugoti kaip tekstą: įrašo dokumentą tik kaip žodžius, be šriftų ir spalvų.
+Nutildyti: nutildo vieną maišytuvo kanalą.
+Asmeniniai finansai: užsirašyk, kas ateina ir kas išeina, ir matyk, kas šį mėnesį liko.
+Atsijungti visur: atjungia tave visuose įrenginiuose, pavyzdžiui, jei vieną pametei.
+Atkurti pirkimus: grąžina planą, už kurį jau sumokėjai parduotuvėje.
 
 # Problemų sprendimas
 ## Programėlė lėta arba ilgai atsidaro

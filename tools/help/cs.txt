@@ -429,6 +429,28 @@ Pokud si myslíš, že účet patří někomu mladšímu 18 let, otevři Nastave
 V Nastavení je jazyk, světlý nebo tmavý vzhled, písmo, velikost textu, délka odpovědí a jazyk, ve kterém AI odpovídají. Trvalé pokyny jdou do každého chatu, takže tam napiš všechno, co bys jinak opakoval(a).
 ## Pokročilé nastavení
 Kreativita dělá odpovědi opatrnější nebo překvapivější. Nejdelší odpověď určuje, kolik může AI napsat najednou. Většina lidí může obojí nechat být.
+## Ostatní nastavení jedno po druhém
+Velikost textu chatu: zvětší nebo zmenší slova v tvých chatech.
+Písmo dokumentů: písmo, kterým začíná každý nový dokument.
+Tvoje slova, kterých si editor nevšímá: slova, která editor nikdy neoznačí jako chybu.
+Automaticky číst odpovědi nahlas: každá odpověď se přečte nahlas, jakmile dorazí.
+Rychlost čtení: jak rychle hlasy mluví.
+Přehrát zvuk, když je odpověď hotová: uslyšíš krátký zvuk, když je odpověď hotová.
+Skrýt nadávky: nadávky se na obrazovce skryjí.
+Hledání na webu zapnuté v nových chatech: nové chaty začínají se zapnutým, nebo vypnutým hledáním na webu.
+Zkratky: Ctrl+N nový chat, Ctrl+F hledat, Enter odeslat, Shift+Enter nový řádek, Esc zastavit.
+Právní informace: kdo CollabRater provozuje a na jaké adrese.
+## Další tlačítka a názvy
+Připnout nahoru: chat zůstane nahoře v seznamu.
+Na nejnovější zprávu: skočí na konec chatu.
+Nástroje pro vývojáře: modely AI pro lidi, kteří tvoří software.
+Umí hledat na webu: tato AI umí hledat na internetu.
+Co si AI pamatují: tvé stálé pokyny z nastavení, které dostane každá AI v každém chatu.
+Uložit jako text: uloží dokument jen jako slova, bez písem a barev.
+Ztlumit: ztlumí jeden kanál mixu.
+Osobní finance: zapisuj, co přichází a co odchází, a uvidíš, co ti tento měsíc zbývá.
+Odhlásit se všude: odhlásí tě na všech zařízeních, třeba když jedno ztratíš.
+Obnovit nákupy: vrátí plán, který už máš v obchodě zaplacený.
 
 # Řešení potíží
 ## Aplikace je pomalá nebo se dlouho otevírá

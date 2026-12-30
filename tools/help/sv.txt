@@ -429,6 +429,28 @@ Ett konto kan blockeras om det verkar tillhöra någon under 18 år. Är du vuxe
 I Inställningar finns språket, ljust eller mörkt utseende, typsnittet, textstorleken, hur långa svaren är och språket AI:erna svarar på. Fasta instruktioner går till alla chattar, så skriv där allt du annars skulle upprepa.
 ## Avancerade inställningar
 Kreativitet gör svaren mer försiktiga eller mer överraskande. Längsta svar bestämmer hur mycket en AI får skriva på en gång. De flesta kan låta båda vara.
+## De andra inställningarna, en i taget
+Textstorlek i chatten: gör orden i dina chattar större eller mindre.
+Typsnitt för dokument: typsnittet som varje nytt dokument börjar med.
+Dina ord, som redigeraren låter vara: ord som redigeraren aldrig markerar som fel.
+Läs upp svar automatiskt: varje svar läses upp så fort det kommer.
+Läshastighet: hur snabbt rösterna talar.
+Spela ett ljud när ett svar är klart: du hör ett kort ljud när ett svar är klart.
+Dölj svordomar: svordomar döljs på skärmen.
+Webbsökning på i nya chattar: nya chattar börjar med webbsökning på eller av.
+Kortkommandon: Ctrl+N ny chatt, Ctrl+F sök, Enter skicka, Skift+Enter ny rad, Esc stoppa.
+Juridisk information: vem som driver CollabRater, med adress.
+## Andra knappar och rubriker
+Fäst högst upp: chatten stannar överst i din lista.
+Gå till det senaste meddelandet: hoppar till slutet av chatten.
+Utvecklarverktyg: AI-modeller för dem som bygger program.
+Kan söka på webben: den här AI:n kan söka på internet.
+Vad AI:erna kommer ihåg: dina fasta instruktioner från inställningarna, som varje AI får i varje chatt.
+Spara som text: sparar ett dokument som bara ord, utan typsnitt och färger.
+Tysta: tystar en kanal i mixern.
+Privatekonomi: skriv upp vad som kommer in och går ut, och se vad som är kvar den här månaden.
+Logga ut överallt: loggar ut dig på alla dina enheter, till exempel om du tappat bort en.
+Återställ köp: tar tillbaka en plan som du redan har betalat i butiken.
 
 # Lös problem
 ## Appen är långsam eller tar lång tid att öppna

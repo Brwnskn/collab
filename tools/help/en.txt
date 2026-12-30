@@ -447,6 +447,28 @@ Settings has the language, light or dark, the font, the text size, how long answ
 ! Settings at a glance: The Settings page with five labels: account and plans, chat, voice, look, and privacy.
 ## Advanced settings
 Creativity makes answers more careful or more surprising. Longest reply sets how much an AI may write at once. Most people can leave both alone.
+## The other settings, one by one
+Chat text size: makes the words in your chats bigger or smaller.
+Font for documents: the font every new document starts with.
+Your words, which the editor leaves alone: words the editor never marks as a mistake.
+Read replies aloud by themselves: each answer is spoken as soon as it is there.
+Reading speed: how fast the voices talk.
+Play a sound when a reply finishes: you hear a short sound when an answer is ready.
+Hide swearing: swear words are hidden on the screen.
+Web search on in new chats: new chats start with web search on or off.
+Shortcuts: Ctrl+N new chat, Ctrl+F search, Enter send, Shift+Enter new line, Esc stop.
+Legal notice: who runs CollabRater, and the address.
+## Other buttons and titles
+Pin to the top: the chat stays at the top of your list.
+Go to the newest message: jumps to the end of the chat.
+Developer tools: AI models for people who build software.
+Can search the web: this AI can look things up on the internet.
+What the AIs remember: your standing instructions from Settings, which every AI gets in every chat.
+Save as text: saves a document as plain words, without fonts and colors.
+Mute: turns one channel of the mixer silent.
+Personal finances: write down what comes in and what goes out, and see what is left this month.
+Sign out everywhere: signs you out on all your devices, for example after losing one.
+Restore purchases: brings back a plan you already paid for in the store.
 
 # Fixing problems
 ## The app is slow or takes long to open

@@ -429,6 +429,28 @@ En konto kan blive spærret, hvis den ser ud til at tilhøre en person under 18 
 I Indstillinger er sproget, lyst eller mørkt udseende, skrifttypen, tekststørrelsen, hvor lange svarene er, og det sprog, AI’erne svarer på. Faste instruktioner går til alle chats, så skriv dér alt det, du ellers ville gentage.
 ## Avancerede indstillinger
 Kreativitet gør svarene mere forsigtige eller mere overraskende. Længste svar bestemmer, hvor meget en AI må skrive på én gang. De fleste kan lade begge dele være.
+## De andre indstillinger, én for én
+Tekststørrelse i chatten: gør ordene i dine chats større eller mindre.
+Skrifttype til dokumenter: den skrifttype, hvert nyt dokument begynder med.
+Dine ord, som editoren lader være: ord, som editoren aldrig markerer som fejl.
+Læs svar op automatisk: hvert svar læses højt, så snart det er der.
+Oplæsningshastighed: hvor hurtigt stemmerne taler.
+Afspil en lyd, når et svar er færdigt: du hører en kort lyd, når et svar er klar.
+Skjul bandeord: bandeord skjules på skærmen.
+Websøgning slået til i nye chats: nye chats begynder med websøgning til eller fra.
+Genveje: Ctrl+N ny chat, Ctrl+F søg, Enter send, Shift+Enter ny linje, Esc stop.
+Juridiske oplysninger: hvem der driver CollabRater, og adressen.
+## Andre knapper og titler
+Fastgør øverst: chatten bliver øverst på din liste.
+Gå til den nyeste besked: springer til slutningen af chatten.
+Udviklerværktøjer: AI-modeller til folk, der bygger software.
+Kan søge på nettet: denne AI kan slå ting op på internettet.
+Hvad AI’erne husker: dine faste instruktioner fra indstillingerne, som hver AI får i hver chat.
+Gem som tekst: gemmer et dokument som ren tekst uden skrifttyper og farver.
+Slå lyd fra: gør én kanal i mixeren tavs.
+Privatøkonomi: skriv ned, hvad der kommer ind og går ud, og se, hvad der er tilbage denne måned.
+Log ud overalt: logger dig ud på alle dine enheder, for eksempel hvis du har mistet en.
+Gendan køb: henter en plan tilbage, som du allerede har betalt i butikken.
 
 # Løs problemer
 ## Appen er langsom eller længe om at åbne

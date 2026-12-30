@@ -428,6 +428,28 @@ Kont jista’ jiġi mblukkat jekk jidher li huwa ta’ xi ħadd taħt it-18-il s
 Fis-Settings hemm il-lingwa, dehra ċara jew skura, it-tipa, id-daqs tat-test, it-tul tar-risposti u l-lingwa li jirrispondu biha l-IA. L-istruzzjonijiet permanenti jidħlu f’kull chat, għalhekk ikteb hemm dak kollu li inkella toqgħod tirrepeti.
 ## Settings avvanzati
 Il-kreattività tagħmel ir-risposti aktar kawti jew aktar sorprendenti. L-itwal risposta tiddeċiedi kemm tista’ tikteb IA f’daqqa. Il-biċċa l-kbira tan-nies jistgħu jħallu t-tnejn kif inhuma.
+## Is-settings l-oħra, waħda waħda
+Daqs tat-test taċ-chat: ikabbar jew iċekken il-kliem fiċ-chats tiegħek.
+Font għad-dokumenti: it-tipa li biha jibda kull dokument ġdid.
+Kliemek, li l-editur ma jmissx: kliem li l-editur qatt ma jimmarka bħala żball.
+Aqra r-risposti b’leħen għoli waħedhom: kull risposta tinqara b’leħen għoli hekk kif tasal.
+Veloċità tal-qari: kemm jitkellmu malajr l-ilħna.
+Daqq ħoss meta tispiċċa risposta: tisma’ ħoss qasir meta risposta tkun lesta.
+Aħbi l-kliem baxx: id-dagħa jinħeba fuq l-iskrin.
+Tiftix fuq il-web mixgħul f’chats ġodda: chats ġodda jibdew bit-tiftix fil-web mixgħul jew mitfi.
+Shortcuts: Ctrl+N chat ġdida, Ctrl+F fittex, Enter ibgħat, Shift+Enter linja ġdida, Esc waqqaf.
+Avviż legali: min imexxi CollabRater, bl-indirizz.
+## Buttuni u titli oħra
+Waħħal fuq nett: iċ-chat tibqa’ fuq nett fil-lista tiegħek.
+Mur għall-aktar messaġġ riċenti: jaqbeż għat-tmiem taċ-chat.
+Għodod għall-iżviluppaturi: mudelli tal-IA għal min jibni s-softwer.
+Tista’ tfittex fuq il-web: din l-IA tista’ tfittex fuq l-internet.
+X’jiftakru l-IA: l-istruzzjonijiet permanenti tiegħek mis-settings, li kull IA tirċievi f’kull chat.
+Żomm bħala test: jżomm dokument bħala kliem biss, mingħajr tipi u kuluri.
+Skiet: isikket kanal wieħed tal-mixer.
+Finanzi personali: ikteb x’jidħol u x’joħroġ, u ara x’jibqa’ dan ix-xahar.
+Oħroġ minn kullimkien: joħorġok mill-kont fuq l-apparati kollha, pereżempju jekk titlef wieħed.
+Irkupra x-xirjiet: iġib lura pjan li diġà ħallast għalih fil-ħanut.
 
 # Soluzzjoni tal-problemi
 ## L-app hija bil-mod jew iddum biex tinfetaħ

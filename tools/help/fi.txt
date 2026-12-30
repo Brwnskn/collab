@@ -429,6 +429,28 @@ Tili voidaan estää, jos se näyttää kuuluvan alle 18-vuotiaalle. Jos olet v�
 Asetuksissa ovat kieli, vaalea tai tumma ulkoasu, fontti, tekstin koko, vastausten pituus ja kieli, jolla tekoälyt vastaavat. Pysyvät ohjeet menevät jokaiseen keskusteluun, joten kirjoita niihin kaikki, mitä muuten toistaisit.
 ## Lisäasetukset
 Luovuus tekee vastauksista varovaisempia tai yllättävämpiä. Pisin vastaus määrää, kuinka paljon tekoäly voi kirjoittaa kerralla. Useimmat voivat jättää molemmat ennalleen.
+## Muut asetukset yksi kerrallaan
+Keskustelun tekstikoko: suurentaa tai pienentää keskustelujesi sanoja.
+Asiakirjojen fontti: fontti, jolla jokainen uusi asiakirja alkaa.
+Omat sanasi, joihin editori ei koske: sanat, joita editori ei koskaan merkitse virheeksi.
+Lue vastaukset ääneen automaattisesti: jokainen vastaus luetaan ääneen heti kun se saapuu.
+Lukunopeus: kuinka nopeasti äänet puhuvat.
+Toista ääni, kun vastaus on valmis: kuulet lyhyen äänen, kun vastaus on valmis.
+Piilota kirosanat: kirosanat piilotetaan näytöllä.
+Verkkohaku päällä uusissa keskusteluissa: uudet keskustelut alkavat verkkohaku päällä tai pois.
+Pikanäppäimet: Ctrl+N uusi keskustelu, Ctrl+F haku, Enter lähetä, Vaihto+Enter uusi rivi, Esc pysäytä.
+Oikeudelliset tiedot: kuka CollabRateria ylläpitää ja mistä osoitteesta.
+## Muut painikkeet ja otsikot
+Kiinnitä ylös: keskustelu pysyy luettelosi yläosassa.
+Siirry uusimpaan viestiin: siirtyy keskustelun loppuun.
+Kehittäjän työkalut: tekoälymalleja ohjelmistojen tekijöille.
+Voi hakea verkosta: tämä tekoäly voi hakea tietoa internetistä.
+Mitä tekoälyt muistavat: pysyvät ohjeesi asetuksista; jokainen tekoäly saa ne jokaisessa keskustelussa.
+Tallenna tekstinä: tallentaa asiakirjan pelkkinä sanoina ilman fontteja ja värejä.
+Mykistä: mykistää yhden mikserin kanavan.
+Omat raha-asiat: kirjaa, mitä tulee ja mitä menee, ja näe, mitä tässä kuussa on jäljellä.
+Kirjaudu ulos kaikkialta: kirjaa sinut ulos kaikilta laitteiltasi, esimerkiksi jos yksi katoaa.
+Palauta ostokset: palauttaa tilauksen, jonka olet jo maksanut kaupassa.
 
 # Ongelmien ratkaiseminen
 ## Sovellus on hidas tai avautuu hitaasti

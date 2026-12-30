@@ -429,6 +429,28 @@ Kontu var bloķēt, ja šķiet, ka tas pieder kādam, kas jaunāks par 18 gadiem
 Iestatījumos ir valoda, gaišs vai tumšs izskats, fonts, teksta lielums, atbilžu garums un valoda, kurā atbild MI. Pastāvīgie norādījumi nonāk katrā čatā, tāpēc ieraksti tur visu, ko citādi nemitīgi atkārtotu.
 ## Papildu iestatījumi
 Radošums padara atbildes piesardzīgākas vai pārsteidzošākas. Garākā atbilde nosaka, cik daudz MI var uzrakstīt vienā reizē. Lielākā daļa cilvēku abus var atstāt, kā ir.
+## Pārējie iestatījumi pa vienam
+Čata teksta lielums: palielina vai samazina vārdus tavās sarunās.
+Dokumentu fonts: fonts, ar ko sākas katrs jauns dokuments.
+Tavi vārdi, ko redaktors neaiztiek: vārdi, ko redaktors nekad neatzīmē kā kļūdu.
+Automātiski lasīt atbildes balsī: katra atbilde tiek nolasīta skaļi, tiklīdz tā ir klāt.
+Lasīšanas ātrums: cik ātri runā balsis.
+Atskaņot skaņu, kad atbilde gatava: tu dzirdi īsu skaņu, kad atbilde ir gatava.
+Slēpt lamuvārdus: lamuvārdi ekrānā tiek paslēpti.
+Meklēšana tīmeklī ieslēgta jaunos čatos: jaunas sarunas sākas ar ieslēgtu vai izslēgtu meklēšanu tīmeklī.
+Saīsnes: Ctrl+N jauns čats, Ctrl+F meklēt, Enter sūtīt, Shift+Enter jauna rinda, Esc apturēt.
+Juridiskā informācija: kas uztur CollabRater un kāda ir adrese.
+## Citas pogas un virsraksti
+Piespraust augšā: saruna paliek saraksta augšā.
+Uz jaunāko ziņu: pāriet uz sarunas beigām.
+Izstrādātāju rīki: MI modeļi programmatūras veidotājiem.
+Var meklēt tīmeklī: šis MI var meklēt internetā.
+Ko MI atceras: tavi pastāvīgie norādījumi no iestatījumiem, ko katrs MI saņem katrā sarunā.
+Saglabāt kā tekstu: saglabā dokumentu tikai kā vārdus, bez fontiem un krāsām.
+Izslēgt skaņu: apklusina vienu miksera kanālu.
+Personīgās finanses: pieraksti, kas ienāk un kas iziet, un redzi, kas šomēnes palicis.
+Izrakstīties visur: izraksta tevi visās ierīcēs, piemēram, ja vienu esi pazaudējis.
+Atjaunot pirkumus: atgriež plānu, par ko veikalā jau esi samaksājis.
 
 # Problēmu risināšana
 ## Lietotne ir lēna vai ilgi atveras

@@ -429,6 +429,28 @@ Račun je lahko blokiran, če se zdi, da pripada osebi, mlajši od 18 let. Če i
 V Nastavitvah so jezik, svetel ali temen videz, pisava, velikost besedila, dolžina odgovorov in jezik, v katerem UI odgovarjajo. Stalna navodila gredo v vsak klepet, zato tja napiši vse, kar sicer ves čas ponavljaš.
 ## Napredne nastavitve
 Ustvarjalnost naredi odgovore previdnejše ali bolj presenetljive. Najdaljši odgovor določa, koliko lahko UI napiše naenkrat. Večina ljudi lahko oboje pusti, kot je.
+## Druge nastavitve, ena za drugo
+Velikost besedila klepeta: poveča ali pomanjša besede v tvojih klepetih.
+Pisava za dokumente: pisava, s katero se začne vsak nov dokument.
+Tvoje besede, ki jih urejevalnik pusti pri miru: besede, ki jih urejevalnik nikoli ne označi kot napako.
+Samodejno beri odgovore na glas: vsak odgovor se prebere na glas, takoj ko pride.
+Hitrost branja: kako hitro govorijo glasovi.
+Predvajaj zvok, ko je odgovor končan: zaslišiš kratek zvok, ko je odgovor pripravljen.
+Skrij kletvice: kletvice so na zaslonu skrite.
+Iskanje po spletu vklopljeno v novih klepetih: novi klepeti se začnejo z vklopljenim ali izklopljenim iskanjem po spletu.
+Bližnjice: Ctrl+N nov klepet, Ctrl+F išči, Enter pošlji, Shift+Enter nova vrstica, Esc ustavi.
+Pravne informacije: kdo upravlja CollabRater in na katerem naslovu.
+## Drugi gumbi in naslovi
+Pripni na vrh: klepet ostane na vrhu seznama.
+Na najnovejše sporočilo: skoči na konec klepeta.
+Orodja za razvijalce: modeli UI za ljudi, ki izdelujejo programsko opremo.
+Zna iskati po spletu: ta UI lahko išče po internetu.
+Kaj si UI zapomnijo: tvoja stalna navodila iz nastavitev, ki jih vsaka UI dobi v vsakem klepetu.
+Shrani kot besedilo: shrani dokument samo kot besede, brez pisav in barv.
+Utišaj: utiša en kanal mešalnika.
+Osebne finance: zapisuj, kaj pride in kaj gre, in poglej, kaj ti ta mesec ostane.
+Odjava povsod: odjavi te na vseh napravah, na primer če eno izgubiš.
+Obnovi nakupe: vrne paket, ki si ga v trgovini že plačal.
 
 # Odpravljanje težav
 ## Aplikacija je počasna ali se dolgo odpira

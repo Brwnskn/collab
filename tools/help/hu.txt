@@ -429,6 +429,28 @@ Egy fiók letiltható, ha úgy tűnik, hogy 18 év alattihoz tartozik. Ha 18 év
 A Beállításokban van a nyelv, a világos vagy sötét megjelenés, a betűtípus, a szövegméret, a válaszok hossza és az a nyelv, amelyen az MI-k válaszolnak. Az állandó utasítások minden csevegésbe bekerülnek, ezért írj oda mindent, amit különben folyton ismételnél.
 ## Speciális beállítások
 A kreativitás óvatosabbá vagy meglepőbbé teszi a válaszokat. A leghosszabb válasz azt szabja meg, mennyit írhat egy MI egyszerre. A legtöbben mindkettőt hagyhatják úgy, ahogy van.
+## A többi beállítás, egyenként
+A csevegés betűmérete: nagyobbra vagy kisebbre veszi a csevegéseid szavait.
+Dokumentumok betűtípusa: a betűtípus, amellyel minden új dokumentum kezdődik.
+A te szavaid, amelyeket a szerkesztő békén hagy: szavak, amelyeket a szerkesztő sosem jelöl hibának.
+Válaszok automatikus felolvasása: minden választ felolvas, amint megérkezik.
+Felolvasás sebessége: milyen gyorsan beszélnek a hangok.
+Hang lejátszása, amikor elkészül egy válasz: rövid hangot hallasz, amikor kész a válasz.
+Káromkodás elrejtése: a káromkodást elrejti a képernyőn.
+Webes keresés bekapcsolva az új csevegésekben: az új csevegések be- vagy kikapcsolt webes kereséssel indulnak.
+Gyorsbillentyűk: Ctrl+N új csevegés, Ctrl+F keresés, Enter küldés, Shift+Enter új sor, Esc leállítás.
+Jogi információk: ki működteti a CollabRatert, és mi a címe.
+## További gombok és címek
+Rögzítés felül: a csevegés a lista tetején marad.
+Ugrás a legújabb üzenethez: a csevegés végére ugrik.
+Fejlesztői eszközök: MI-modellek szoftverkészítőknek.
+Tud keresni a weben: ez az MI tud keresni az interneten.
+Mire emlékeznek az MI-k: az állandó utasításaid a beállításokból, amelyeket minden MI minden csevegésben megkap.
+Mentés szövegként: a dokumentumot csak szavakként menti, betűtípusok és színek nélkül.
+Némítás: elnémítja a keverő egyik csatornáját.
+Személyes pénzügyek: írd fel, mi jön be és mi megy ki, és nézd meg, mennyi marad ebben a hónapban.
+Kijelentkezés mindenhol: minden eszközödön kijelentkeztet, például ha egyet elveszítettél.
+Vásárlások visszaállítása: visszahozza a csomagot, amelyet az áruházban már kifizettél.
 
 # Hibaelhárítás
 ## Az alkalmazás lassú, vagy sokáig nyílik meg

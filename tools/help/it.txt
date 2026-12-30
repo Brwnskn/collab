@@ -429,6 +429,28 @@ Un account può essere bloccato se sembra appartenere a una persona con meno di 
 Nelle Impostazioni trovi la lingua, il tema chiaro o scuro, il carattere, la dimensione del testo, la lunghezza delle risposte e la lingua in cui rispondono le IA. Le istruzioni fisse vanno in ogni chat, quindi scrivi lì tutto ciò che altrimenti ripeteresti.
 ## Impostazioni avanzate
 La creatività rende le risposte più prudenti o più sorprendenti. La risposta più lunga stabilisce quanto può scrivere un’IA in una volta. La maggior parte delle persone può lasciarle entrambe così come sono.
+## Le altre impostazioni, una per una
+Dimensione del testo della chat: ingrandisce o rimpicciolisce le parole delle tue chat.
+Carattere per i documenti: il carattere con cui inizia ogni nuovo documento.
+Le tue parole, che l’editor non tocca: parole che l’editor non segna mai come errore.
+Leggi le risposte ad alta voce in automatico: ogni risposta viene letta ad alta voce appena arriva.
+Velocità di lettura: quanto veloci parlano le voci.
+Riproduci un suono quando una risposta è pronta: senti un breve suono quando una risposta è pronta.
+Nascondi le parolacce: le parolacce vengono nascoste sullo schermo.
+Ricerca web attiva nelle nuove chat: le nuove chat iniziano con la ricerca web attiva o no.
+Scorciatoie: Ctrl+N nuova chat, Ctrl+F cerca, Invio invia, Maiusc+Invio nuova riga, Esc ferma.
+Note legali: chi gestisce CollabRater, con l’indirizzo.
+## Altri pulsanti e titoli
+Fissa in alto: la chat resta in cima alla tua lista.
+Vai al messaggio più recente: va alla fine della chat.
+Strumenti per sviluppatori: modelli di IA per chi crea software.
+Può cercare sul web: questa IA può cercare su internet.
+Che cosa ricordano le IA: le tue istruzioni fisse delle impostazioni, che ogni IA riceve in ogni chat.
+Salva come testo: salva un documento come sole parole, senza caratteri e colori.
+Silenzia: toglie l’audio a un canale del mixer.
+Finanze personali: scrivi cosa entra e cosa esce, e vedi cosa resta questo mese.
+Esci ovunque: ti disconnette su tutti i dispositivi, per esempio se ne perdi uno.
+Ripristina acquisti: ripristina un piano che hai già pagato nello store.
 
 # Risolvere i problemi
 ## L’app è lenta o ci mette molto ad aprirsi

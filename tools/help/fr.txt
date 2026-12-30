@@ -428,6 +428,28 @@ Un compte peut être bloqué s’il semble appartenir à une personne de moins d
 Les réglages contiennent la langue, le mode clair ou sombre, la police, la taille du texte, la longueur des réponses et la langue dans laquelle les IA répondent. Les consignes permanentes vont dans chaque discussion : écris-y ce que tu répéterais sinon.
 ## Réglages avancés
 Créativité rend les réponses plus prudentes ou plus surprenantes. Réponse la plus longue fixe combien une IA peut écrire d’un coup. La plupart des gens peuvent laisser les deux tels quels.
+## Les autres réglages, un par un
+Taille du texte des discussions : agrandit ou réduit les mots de tes discussions.
+Police des documents : la police avec laquelle commence chaque nouveau document.
+Tes mots, que l’éditeur laisse tranquilles : des mots que l’éditeur ne signale jamais comme faute.
+Lire les réponses à voix haute automatiquement : chaque réponse est lue à voix haute dès qu’elle arrive.
+Vitesse de lecture : la vitesse à laquelle parlent les voix.
+Jouer un son quand une réponse est terminée : tu entends un petit son quand une réponse est prête.
+Masquer les gros mots : les gros mots sont cachés à l’écran.
+Recherche web activée dans les nouvelles discussions : les nouvelles discussions commencent avec ou sans recherche web.
+Raccourcis : Ctrl+N nouvelle discussion, Ctrl+F rechercher, Entrée envoyer, Maj+Entrée nouvelle ligne, Échap arrêter.
+Mentions légales : qui gère CollabRater, avec l’adresse.
+## Autres boutons et titres
+Épingler en haut : la discussion reste en haut de ta liste.
+Aller au message le plus récent : va à la fin de la discussion.
+Outils pour développeurs : des modèles d’IA pour ceux qui créent des logiciels.
+Peut chercher sur le web : cette IA peut chercher sur internet.
+Ce que les IA retiennent : tes consignes permanentes des réglages, que chaque IA reçoit dans chaque discussion.
+Enregistrer en texte : enregistre un document en simples mots, sans polices ni couleurs.
+Muet : coupe le son d’un canal de la table de mixage.
+Finances personnelles : note ce qui entre et ce qui sort, et vois ce qu’il reste ce mois-ci.
+Se déconnecter partout : te déconnecte sur tous tes appareils, par exemple si tu en perds un.
+Restaurer les achats : rétablit une formule que tu as déjà payée dans la boutique.
 
 # Résoudre un problème
 ## L’application est lente ou longue à s’ouvrir

@@ -427,6 +427,28 @@ Ein Konto kann gesperrt werden, wenn es jemandem unter 18 zu gehören scheint. W
 In den Einstellungen findest du die Sprache, die helle oder dunkle Ansicht, die Schriftart, die Textgröße, die Länge der Antworten und die Sprache, in der die KIs antworten. Dauerhafte Anweisungen gehen an jeden Chat. Schreib dort hin, was du sonst immer wiederholst.
 ## Erweiterte Einstellungen
 „Kreativität“ macht Antworten vorsichtiger oder überraschender. „Längste Antwort“ legt fest, wie viel eine KI auf einmal schreiben darf. Die meisten können beides lassen, wie es ist.
+## Die übrigen Einstellungen, eine nach der anderen
+Textgröße im Chat: macht die Wörter in deinen Chats größer oder kleiner.
+Schriftart für Dokumente: die Schrift, mit der jedes neue Dokument beginnt.
+Deine Wörter, die der Editor in Ruhe lässt: Wörter, die der Editor nie als Fehler markiert.
+Antworten automatisch vorlesen: jede Antwort wird vorgelesen, sobald sie da ist.
+Lesegeschwindigkeit: wie schnell die Stimmen sprechen.
+Ton abspielen, wenn eine Antwort fertig ist: du hörst einen kurzen Ton, wenn eine Antwort fertig ist.
+Schimpfwörter ausblenden: Schimpfwörter werden auf dem Bildschirm verborgen.
+Websuche in neuen Chats an: neue Chats beginnen mit oder ohne Websuche.
+Tastenkürzel: Strg+N neuer Chat, Strg+F Suche, Eingabe senden, Umschalt+Eingabe neue Zeile, Esc stoppen.
+Impressum: wer CollabRater betreibt, mit Adresse.
+## Weitere Knöpfe und Titel
+Oben anheften: der Chat bleibt oben in deiner Liste.
+Zur neuesten Nachricht: springt ans Ende des Chats.
+Entwicklerwerkzeuge: KI-Modelle für Leute, die Software bauen.
+Kann im Web suchen: diese KI kann im Internet nachsehen.
+Was sich die KIs merken: deine festen Anweisungen aus den Einstellungen, die jede KI in jedem Chat bekommt.
+Als Text speichern: speichert ein Dokument als reine Wörter, ohne Schriften und Farben.
+Stumm: schaltet einen Kanal des Mischpults stumm.
+Persönliche Finanzen: schreib auf, was hereinkommt und was hinausgeht, und sieh, was diesen Monat übrig ist.
+Überall abmelden: meldet dich auf allen Geräten ab, zum Beispiel wenn du eines verloren hast.
+Käufe wiederherstellen: holt einen Plan zurück, den du im Store schon bezahlt hast.
 
 # Probleme lösen
 ## Die App ist langsam oder braucht lange zum Öffnen

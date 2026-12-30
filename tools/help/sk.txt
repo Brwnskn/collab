@@ -429,6 +429,28 @@ Ak si myslíš, že účet patrí niekomu mladšiemu ako 18 rokov, otvor Nastave
 V Nastaveniach je jazyk, svetlý alebo tmavý vzhľad, písmo, veľkosť textu, dĺžka odpovedí a jazyk, v ktorom AI odpovedajú. Trvalé pokyny idú do každého četu, takže tam napíš všetko, čo by si inak opakoval(a).
 ## Pokročilé nastavenia
 Kreativita robí odpovede opatrnejšie alebo prekvapivejšie. Najdlhšia odpoveď určuje, koľko môže AI napísať naraz. Väčšina ľudí môže oboje nechať tak.
+## Ostatné nastavenia jedno po druhom
+Veľkosť textu četu: zväčší alebo zmenší slová v tvojich četoch.
+Písmo dokumentov: písmo, ktorým sa začína každý nový dokument.
+Tvoje slová, ktoré si editor nevšíma: slová, ktoré editor nikdy neoznačí ako chybu.
+Automaticky čítať odpovede nahlas: každá odpoveď sa prečíta nahlas, len čo príde.
+Rýchlosť čítania: ako rýchlo hovoria hlasy.
+Prehrať zvuk, keď je odpoveď hotová: počuješ krátky zvuk, keď je odpoveď hotová.
+Skryť nadávky: nadávky sa na obrazovke skryjú.
+Hľadanie na webe zapnuté v nových četoch: nové čety sa začínajú so zapnutým alebo vypnutým hľadaním na webe.
+Skratky: Ctrl+N nový čet, Ctrl+F hľadať, Enter odoslať, Shift+Enter nový riadok, Esc zastaviť.
+Právne informácie: kto prevádzkuje CollabRater a na akej adrese.
+## Ďalšie tlačidlá a názvy
+Pripnúť hore: čet zostane navrchu zoznamu.
+Na najnovšiu správu: skočí na koniec četu.
+Nástroje pre vývojárov: modely AI pre ľudí, ktorí tvoria softvér.
+Vie hľadať na webe: táto AI vie hľadať na internete.
+Čo si AI pamätajú: tvoje stále pokyny z nastavení, ktoré dostane každá AI v každom čete.
+Uložiť ako text: uloží dokument len ako slová, bez písem a farieb.
+Stlmiť: stlmí jeden kanál mixéra.
+Osobné financie: zapisuj, čo prichádza a čo odchádza, a uvidíš, čo ti tento mesiac zostáva.
+Odhlásiť sa všade: odhlási ťa na všetkých zariadeniach, napríklad ak jedno stratíš.
+Obnoviť nákupy: vráti plán, ktorý si už v obchode zaplatil.
 
 # Riešenie problémov
 ## Aplikácia je pomalá alebo sa dlho otvára

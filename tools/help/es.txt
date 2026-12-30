@@ -429,6 +429,28 @@ Una cuenta puede bloquearse si parece ser de alguien menor de 18 años. Si eres 
 En Ajustes están el idioma, el modo claro u oscuro, el tipo de letra, el tamaño del texto, la longitud de las respuestas y el idioma en que responden las IA. Las instrucciones fijas van a todos los chats, así que escribe ahí lo que repetirías cada vez.
 ## Ajustes avanzados
 La creatividad hace que las respuestas sean más prudentes o más sorprendentes. La respuesta más larga fija cuánto puede escribir una IA de una vez. La mayoría de la gente puede dejar las dos como están.
+## Los demás ajustes, uno por uno
+Tamaño del texto del chat: hace más grandes o más pequeñas las palabras de tus chats.
+Fuente para los documentos: la letra con la que empieza cada documento nuevo.
+Tus palabras, que el editor no toca: palabras que el editor nunca marca como error.
+Leer las respuestas en voz alta automáticamente: cada respuesta se lee en voz alta en cuanto llega.
+Velocidad de lectura: la rapidez con que hablan las voces.
+Reproducir un sonido cuando termine una respuesta: oyes un sonido corto cuando una respuesta está lista.
+Ocultar palabrotas: las palabrotas se ocultan en la pantalla.
+Búsqueda web activada en los chats nuevos: los chats nuevos empiezan con la búsqueda web activada o no.
+Atajos: Ctrl+N chat nuevo, Ctrl+F buscar, Intro enviar, Mayús+Intro línea nueva, Esc detener.
+Aviso legal: quién lleva CollabRater y su dirección.
+## Otros botones y títulos
+Fijar arriba: el chat se queda arriba en tu lista.
+Ir al mensaje más reciente: salta al final del chat.
+Herramientas para desarrolladores: modelos de IA para quienes crean software.
+Puede buscar en la web: esta IA puede buscar en internet.
+Lo que recuerdan las IA: tus instrucciones fijas de los ajustes, que cada IA recibe en todos los chats.
+Guardar como texto: guarda un documento solo como palabras, sin letras especiales ni colores.
+Silenciar: silencia un canal del mezclador.
+Finanzas personales: anota lo que entra y lo que sale, y mira lo que queda este mes.
+Cerrar sesión en todas partes: cierra tu sesión en todos tus dispositivos, por ejemplo si pierdes uno.
+Restaurar compras: recupera un plan que ya pagaste en la tienda.
 
 # Solucionar problemas
 ## La app va lenta o tarda en abrirse

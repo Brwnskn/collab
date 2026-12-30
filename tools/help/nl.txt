@@ -429,6 +429,28 @@ Een account kan worden geblokkeerd als het van iemand onder de 18 lijkt te zijn.
 In Instellingen vind je de taal, licht of donker, het lettertype, de tekstgrootte, hoe lang antwoorden zijn en de taal waarin de AI’s antwoorden. Vaste instructies gaan naar elke chat, dus schrijf daar alles wat je anders zou herhalen.
 ## Geavanceerde instellingen
 Creativiteit maakt antwoorden voorzichtiger of verrassender. Langste antwoord bepaalt hoeveel een AI in één keer mag schrijven. De meeste mensen kunnen beide laten zoals ze zijn.
+## De andere instellingen, één voor één
+Tekstgrootte in chats: maakt de woorden in je chats groter of kleiner.
+Lettertype voor documenten: het lettertype waarmee elk nieuw document begint.
+Jouw woorden, waar de editor van afblijft: woorden die de editor nooit als fout aanmerkt.
+Antwoorden automatisch voorlezen: elk antwoord wordt voorgelezen zodra het er is.
+Voorleessnelheid: hoe snel de stemmen praten.
+Geluid afspelen als een antwoord klaar is: je hoort een kort geluid als een antwoord klaar is.
+Scheldwoorden verbergen: scheldwoorden worden op het scherm verborgen.
+Zoeken op internet aan in nieuwe chats: nieuwe chats beginnen met zoeken op het web aan of uit.
+Sneltoetsen: Ctrl+N nieuwe chat, Ctrl+F zoeken, Enter versturen, Shift+Enter nieuwe regel, Esc stoppen.
+Juridische kennisgeving: wie CollabRater beheert, met het adres.
+## Andere knoppen en titels
+Bovenaan vastzetten: de chat blijft boven aan je lijst.
+Naar het nieuwste bericht: springt naar het einde van de chat.
+Hulpmiddelen voor ontwikkelaars: AI-modellen voor mensen die software bouwen.
+Kan op internet zoeken: deze AI kan dingen opzoeken op internet.
+Wat de AI’s onthouden: je vaste instructies uit de instellingen, die elke AI in elke chat krijgt.
+Opslaan als tekst: bewaart een document als gewone woorden, zonder lettertypen en kleuren.
+Dempen: zet één kanaal van de mixer stil.
+Persoonlijke financiën: schrijf op wat erin komt en eruit gaat, en zie wat er deze maand over is.
+Overal uitloggen: meldt je af op al je apparaten, bijvoorbeeld als je er een kwijt bent.
+Aankopen herstellen: haalt een abonnement terug dat je in de winkel al hebt betaald.
 
 # Problemen oplossen
 ## De app is traag of opent langzaam

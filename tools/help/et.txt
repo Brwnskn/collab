@@ -429,6 +429,28 @@ Konto võidakse blokeerida, kui näib, et see kuulub alla 18-aastasele. Kui oled
 Seadetes on keel, hele või tume välimus, kirjatüüp, teksti suurus, vastuste pikkus ja keel, milles TI-d vastavad. Püsijuhised lähevad igasse vestlusse, nii et kirjuta sinna kõik, mida muidu pidevalt kordaksid.
 ## Täpsemad seaded
 Loovus muudab vastused ettevaatlikumaks või üllatavamaks. Pikim vastus määrab, kui palju võib TI korraga kirjutada. Enamik inimesi võib mõlemad muutmata jätta.
+## Ülejäänud seaded ükshaaval
+Vestluse teksti suurus: teeb sinu vestluste sõnad suuremaks või väiksemaks.
+Dokumentide font: kiri, millega algab iga uus dokument.
+Sinu sõnad, mida redaktor ei puutu: sõnad, mida redaktor kunagi veaks ei pea.
+Loe vastused ise ette: iga vastus loetakse ette kohe, kui see saabub.
+Lugemise kiirus: kui kiiresti hääled räägivad.
+Mängi heli, kui vastus on valmis: kuuled lühikest heli, kui vastus on valmis.
+Peida vandesõnad: vandesõnad peidetakse ekraanil.
+Veebiotsing uutes vestlustes sees: uued vestlused algavad sisse või välja lülitatud veebiotsinguga.
+Kiirklahvid: Ctrl+N uus vestlus, Ctrl+F otsing, Enter saada, Shift+Enter uus rida, Esc peata.
+Juriidiline teave: kes CollabRaterit haldab ja mis aadressil.
+## Muud nupud ja pealkirjad
+Kinnita üles: vestlus jääb sinu loendi algusse.
+Mine uusima sõnumi juurde: hüppab vestluse lõppu.
+Arendaja tööriistad: TI mudelid tarkvara loojatele.
+Oskab veebist otsida: see TI oskab internetist otsida.
+Mida TI-d mäletavad: sinu püsijuhised seadetest, mille iga TI saab igas vestluses.
+Salvesta tekstina: salvestab dokumendi ainult sõnadena, ilma kirjade ja värvideta.
+Vaigista: vaigistab ühe mikseri kanali.
+Isiklik raha: kirjuta üles, mis tuleb sisse ja mis läheb välja, ning vaata, mis sel kuul alles on.
+Logi kõikjalt välja: logib sind välja kõigis seadmetes, näiteks kui oled ühe kaotanud.
+Taasta ostud: toob tagasi paketi, mille eest oled poes juba maksnud.
 
 # Probleemide lahendamine
 ## Rakendus on aeglane või avaneb kaua

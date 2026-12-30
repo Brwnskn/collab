@@ -429,6 +429,28 @@ Uma conta pode ser bloqueada se parecer pertencer a alguém com menos de 18 anos
 Nas Definições estão o idioma, o modo claro ou escuro, o tipo de letra, o tamanho do texto, o comprimento das respostas e o idioma em que as IA respondem. As instruções fixas vão para todos os chats, por isso escreve lá tudo o que de outra forma repetirias.
 ## Definições avançadas
 A criatividade torna as respostas mais cuidadosas ou mais surpreendentes. A resposta mais longa define quanto uma IA pode escrever de uma vez. A maioria das pessoas pode deixar ambas como estão.
+## As outras definições, uma a uma
+Tamanho do texto do chat: aumenta ou diminui as palavras das tuas conversas.
+Tipo de letra dos documentos: o tipo de letra com que começa cada documento novo.
+As tuas palavras, em que o editor não mexe: palavras que o editor nunca marca como erro.
+Ler as respostas em voz alta automaticamente: cada resposta é lida em voz alta assim que chega.
+Velocidade de leitura: a velocidade a que as vozes falam.
+Tocar um som quando uma resposta terminar: ouves um som curto quando uma resposta está pronta.
+Esconder palavrões: os palavrões ficam escondidos no ecrã.
+Pesquisa na web ligada em novos chats: as conversas novas começam com a pesquisa na web ligada ou desligada.
+Atalhos: Ctrl+N novo chat, Ctrl+F procurar, Enter enviar, Shift+Enter nova linha, Esc parar.
+Aviso legal: quem gere o CollabRater, com a morada.
+## Outros botões e títulos
+Fixar no topo: a conversa fica no topo da tua lista.
+Ir para a mensagem mais recente: salta para o fim da conversa.
+Ferramentas para programadores: modelos de IA para quem cria software.
+Pode pesquisar na web: esta IA pode pesquisar na internet.
+O que as IA recordam: as tuas instruções permanentes das definições, que cada IA recebe em todas as conversas.
+Guardar como texto: guarda um documento só como palavras, sem tipos de letra nem cores.
+Silenciar: silencia um canal da mesa de mistura.
+Finanças pessoais: anota o que entra e o que sai, e vê o que resta este mês.
+Terminar sessão em todo o lado: termina a tua sessão em todos os dispositivos, por exemplo se perderes um.
+Restaurar compras: recupera um plano que já pagaste na loja.
 
 # Resolver problemas
 ## A app está lenta ou demora a abrir

@@ -429,6 +429,28 @@ Račun može biti blokiran ako se čini da pripada osobi mlađoj od 18 godina. A
 U Postavkama su jezik, svijetli ili tamni izgled, font, veličina teksta, duljina odgovora i jezik na kojem AI odgovaraju. Stalne upute idu u svaki razgovor, pa ondje napiši sve što inače stalno ponavljaš.
 ## Napredne postavke
 Kreativnost čini odgovore opreznijima ili neočekivanijima. Najdulji odgovor određuje koliko AI smije napisati odjednom. Većina ljudi oboje može ostaviti kako jest.
+## Ostale postavke, jedna po jedna
+Veličina teksta razgovora: povećava ili smanjuje riječi u tvojim razgovorima.
+Font za dokumente: font kojim počinje svaki novi dokument.
+Tvoje riječi koje uređivač ne dira: riječi koje uređivač nikad ne označava kao pogrešku.
+Automatski čitaj odgovore naglas: svaki se odgovor čita naglas čim stigne.
+Brzina čitanja: koliko brzo glasovi govore.
+Pusti zvuk kad je odgovor gotov: čuješ kratak zvuk kad je odgovor gotov.
+Sakrij psovke: psovke se skrivaju na zaslonu.
+Pretraživanje weba uključeno u novim razgovorima: novi razgovori počinju s uključenim ili isključenim pretraživanjem weba.
+Prečaci: Ctrl+N novi razgovor, Ctrl+F traži, Enter pošalji, Shift+Enter novi redak, Esc zaustavi.
+Pravne informacije: tko vodi CollabRater i na kojoj adresi.
+## Ostali gumbi i nazivi
+Prikvači na vrh: razgovor ostaje na vrhu popisa.
+Na najnoviju poruku: skače na kraj razgovora.
+Alati za programere: AI modeli za ljude koji izrađuju softver.
+Može pretraživati web: ovaj AI može pretraživati internet.
+Što AI pamte: tvoje stalne upute iz postavki, koje svaki AI dobiva u svakom razgovoru.
+Spremi kao tekst: sprema dokument samo kao riječi, bez fontova i boja.
+Utišaj: utišava jedan kanal miksera.
+Osobne financije: zapisuj što dolazi i što odlazi i vidi što ti je ostalo ovaj mjesec.
+Odjavi se svugdje: odjavljuje te na svim uređajima, na primjer ako jedan izgubiš.
+Vrati kupnje: vraća paket koji si već platio u trgovini.
 
 # Rješavanje problema
 ## Aplikacija je spora ili se dugo otvara
