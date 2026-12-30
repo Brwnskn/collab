@@ -65,6 +65,8 @@ void main() {
   // Each of these stands alone, so one that fails hides none of the others.
   group('the real voice', skip: parts == null ? 'needs the big parts, see tools/get_voice.sh' : false, () {
     late final InsideVoice v;
+    // Loading a voice takes a while. A group can't have this, only each test.
+    const patience = Timeout(Duration(minutes: 3));
     setUpAll(() {
       final engine = _engine();
       expect(engine, isNotNull);
@@ -88,19 +90,19 @@ void main() {
         // ignore: avoid_print
         print('spoke in $spoke ms, heard in ${clock.elapsedMilliseconds} ms: $heard');
         expect(plain(heard!), plain(said));
-      });
+      }, timeout: patience);
     }
 
     test('silence is no word', () async {
       expect(await v.words(wavOf(Float32List(16000), 16000)), isEmpty);
-    });
+    }, timeout: patience);
 
     // Every language it promises makes a sound, and an unknown sign breaks nothing.
     for (final language in speaksInside) {
       test('speaks $language', () async {
         final wav = await v.say('CollabRater 2027. ☺', language, 3);
         expect(wav?.length ?? 0, greaterThan(20000));
-      });
+      }, timeout: patience);
     }
 
     // The languages with a voice of their own.
@@ -116,11 +118,11 @@ void main() {
         final wav = await v.say(said, language, 2);
         expect(v.speaks(language), isTrue);
         expect(wav?.length ?? 0, greaterThan(60000));
-      });
+      }, timeout: patience);
     }
 
     test('two at the table do not sound the same', () async {
       expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
-    });
-  }, timeout: const Timeout(Duration(minutes: 3)));
+    }, timeout: patience);
+  });
 }

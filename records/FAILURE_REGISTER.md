@@ -134,11 +134,12 @@ WRITTEN means the code is there. The next check decides.
 
 | ID | What | Cause | Status |
 | --- | --- | --- | --- |
-| F95 | Menu folders, 360 wide: the AIs were not there after the quiet time | The test moved ten pixels, which counts as a tap. It opened Settings and closed the menu. The first report guessed at the app; that was wrong. | WRITTEN: a real scroll in `widget_test.dart`. |
-| F96 | After scrolling far down in a folder, the AIs could come back out of view | The menu kept its place. Found while looking into F95, by reading the code. | WRITTEN: `_touchFolder` in `screen.dart` goes back up, with a test. The design is unchanged. |
-| F97 | Copying a chat: "Chat options" not found | The test tapped More again after its helper had closed it | WRITTEN: the extra tap is gone. The test now presses all three choices and looks inside the copied words and both files (`saveForTests` in `ui.dart`). |
+| F95 | Menu folders, 360 wide: the AIs were not there after the quiet time | The test moved ten pixels, which counts as a tap. It opened Settings and closed the menu. The first report guessed at the app; that was wrong. | PASSED on Linux, run 52730152724. |
+| F96 | After scrolling far down in a folder, the AIs could come back out of view | The menu kept its place. Found while looking into F95, by reading the code. | PASSED on Linux, run 52730152724: `_touchFolder` in `screen.dart` goes back up. The design is unchanged. Not seen on a phone. |
+| F97 | Copying a chat: "Chat options" not found | The test tapped More again after its helper had closed it | PASSED on Linux, run 52730152724: the extra tap is gone, all three choices are pressed, and the test looks inside the copied words and both files (`saveForTests` in `ui.dart`). Saving on a real device was not tried. |
 | F98 | "to Atlanta" was heard as "at Lanta" | The voice sounds a little different each time, and the small ear (Moonshine tiny) sometimes gets a little word wrong. Measured below. | OPEN. The test still wants every word and can fail by chance, about 3 times in 100 for this sentence. A better ear is the likely cure. |
-| F99 | One wrong word hid the tests of all languages | One long test | WRITTEN: every sentence, all 28 languages and the five extra voices each have a test of their own. |
+| F99 | One wrong word hid the tests of all languages | One long test | WRITTEN: every sentence, all 28 languages and the five extra voices each have a test of their own. Never ran, see F100. |
+| F100 | No voice test ran in run 52730152724 | Claude's mistake: a time limit given to `group`, which takes none. The file did not compile, and the compiler stopped while `repairs_test.dart` was loading; its four tests ran afterwards and passed. | WRITTEN: every test has its own limit. Not run. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

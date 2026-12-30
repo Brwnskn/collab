@@ -101,3 +101,6 @@ NOT RUN: every Dart test, new and old, the check of the real AI companies, any b
 
 ## Dec 30, 2026, 03:18: App checks on GitHub, FAILED
 Linux 192 passed, 2 failed, 7 skipped. Mac 191 passed, 2 failed, 8 skipped. Real voice 4 passed, 1 failed. All of it in `records/APP_CHECKS_2026-12-30.md`.
+
+## Dec 30, 2026, 04:23: App checks on GitHub, second run, FAILED on Linux
+190 passed, 6 skipped, and two test files did not load, one because of a mistake in the voice test. The menu and copying pass now. Details in `records/APP_CHECKS_2026-12-30_2.md`.
