@@ -28,4 +28,11 @@ cp "$work/$voice/vocoder.int8.onnx" "$to/voice-vocoder.onnx"
 cp "$work/$voice/tts.json" "$to/voice-tts.json"
 cp "$work/$voice/unicode_indexer.bin" "$to/voice-letters.bin"
 cp "$work/$voice/voice.bin" "$to/voice-styles.bin"
+# The second ear understands 25 more languages, and makes the app about 350 MB larger. So it comes only when it is asked for.
+if [ "${WORLD_EAR:-0}" = 1 ]; then
+  world=sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12
+  fetch $world asr-models cdcd0559c7c73efed54209a926e321afc914d046c5fdbf3665f00dc78180e5ed
+  cp "$work/$world/model.int8.onnx" "$to/world-ear.onnx"
+  cp "$work/$world/tokens.txt" "$to/world-tokens.txt"
+fi
 du -sh "$to"

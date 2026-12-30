@@ -53,6 +53,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /c/flutter && echo "C:\\flutter\\bin" >> "$GITHUB_PATH"
         working-directory: .
+      - run: bash ../tools/get_voice.sh
       - run: python ../tools/make_windows.py
       # The real app, on real Windows, used the way a person would. The second one checks it remembers.
       - run: |

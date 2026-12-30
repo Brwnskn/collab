@@ -206,11 +206,10 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void initState() {
     super.initState();
-    if (Platform.isAndroid) {
-      unawaited(insideVoice.here.then((here) {
-        if (mounted) _inside = here;
-      }));
-    }
+    // Only a copy that was built with the voice in it has one. Then no other company speaks, on any system.
+    unawaited(insideVoice.here.then((here) {
+      if (mounted && here) setState(() => _inside = true);
+    }));
     _life = AppLifecycleListener(
       onInactive: () => _away = DateTime.now(),
       onResume: () {
@@ -383,7 +382,7 @@ class _MainScreenState extends State<MainScreen> {
             : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
   }
 
-  /// True when this copy of the app has its own ear and voice in it. For now that is on Android.
+  /// True when this copy of the app has its own ear and voice in it. The ear is used on Android only.
   bool _inside = false;
 
   Future<void> _read(List<Message> messages) {
@@ -494,7 +493,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<String?> _hear(String language, {bool over = false}) async {
     final code = language.split('-').first;
     if (!Platform.isAndroid) return listenHere(language);
-    final alone = _inside && hearsInside.contains(code);
+    final alone = _inside && insideVoice.hears(code);
     if (!alone && w.hearing(code) == null) return null;
     if (_inside) insideVoice.wake(code, voice: _talking);
     final sound = await hearHere(over: over);
@@ -502,15 +501,14 @@ class _MainScreenState extends State<MainScreen> {
     // Ear.kt waits for 0.9 quiet seconds before it hands over the sound.
     talkTimes.stopped(const Duration(milliseconds: 900));
     if (alone) {
-      final words = await insideVoice.words(sound);
+      final words = await insideVoice.words(sound, language: code);
       if (words != null) {
         talkTimes.gotWords();
         return words;
       }
-      if (w.hearing(code) == null) {
-        if (mounted) tell(context, T.of(context).cannotListen);
-        return null;
-      }
+      // The user was told that the sound stays on the device. So it never goes to a company instead, even with a key.
+      if (mounted) tell(context, T.of(context).cannotListen);
+      return null;
     }
     try {
       final words = await w.wordsOf(sound, code);
@@ -526,7 +524,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<bool> _voiceNotice() async {
     final t = T.of(context);
     final code = Localizations.localeOf(context).languageCode;
-    final hears = _inside && hearsInside.contains(code), speaks = _inside && speaksInside.contains(code);
+    final hears = Platform.isAndroid && _inside && insideVoice.hears(code), speaks = _inside && speaksInside.contains(code);
     final ear = Platform.isAndroid && !hears ? w.hearing(code) : null;
     if (Platform.isAndroid && !hears && ear == null) {
       if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);
@@ -763,6 +761,42 @@ class _MainScreenState extends State<MainScreen> {
 
   void _use(Attachment file) => setState(() => _files.add(file));
 
+  Future<void> _boardChats() async {
+    if (w.busy || _private != null) return;
+    final current = w.current;
+    final picked = await showPanel<Chat>(context, T.of(context).recentChats, (panel) {
+      final t = T.of(panel);
+      return Column(mainAxisSize: MainAxisSize.min, children: [
+        for (final chat in w.chats.where((c) => !c.temporary))
+          ListTile(
+            key: Key('boardChat-${chat.id}'),
+            selected: chat == current,
+            title: Text(chat.title.isEmpty ? t.newChat : _shown(chat.title)),
+            onTap: () => Navigator.pop(panel, chat),
+          ),
+      ]);
+    });
+    if (!mounted || picked == null || w.busy || picked == current || w.current != current) return;
+    // Words that are not sent yet are never lost without a question, and never land in another chat.
+    if (_message.text.isNotEmpty || _files.isNotEmpty) {
+      final t = T.of(context);
+      if (!await confirm(context, '${t.delete}: ${t.yourMessage}?', t.delete)) return;
+      if (!mounted || w.busy || w.current != current) return;
+    }
+    _endTalk();
+    _message.clear();
+    _files.clear();
+    _way = '';
+    _closeBoard();
+    w.select(picked);
+  }
+
+  Future<void> _gif() async {
+    final chat = w.current, alone = _private;
+    final gif = await showGifPicker(context, w, privateAi: alone);
+    if (gif != null && mounted && !w.busy && chat == w.current && alone == _private) _use(gif);
+  }
+
   Future<void> _attach() async {
     final t = T.of(context);
     final project = w.projects.where((p) => p.id == w.current!.project).firstOrNull;
@@ -798,7 +832,7 @@ class _MainScreenState extends State<MainScreen> {
   Widget _boardView(T t) {
     final b = _board!;
     final view = switch (b.kind) {
-      'work' => WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: _closeBoard, onFile: _use),
+      'work' => WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: _closeBoard, onFile: _use, onChats: _boardChats, onPictures: () => showGallery(context, w, includePrivate: false), onAdditions: () => showPlan(context, w)),
       'mixer' => MixerTool(onClose: _closeBoard),
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
@@ -922,7 +956,7 @@ class _MainScreenState extends State<MainScreen> {
                           ),
                         if (work) ...[
                           const VerticalDivider(width: 1),
-                          SizedBox(width: rightWidth, child: WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: () => setState(() => _workShut = true), onFile: _use)),
+                          SizedBox(width: rightWidth, child: WorkList(w, onOpen: (d) => _openBoard('editor', doc: d, list: true), onEmail: (d) => _openBoard('email', doc: d), onClose: () => setState(() => _workShut = true), onFile: _use, onChats: _boardChats, onPictures: () => showGallery(context, w, includePrivate: false), onAdditions: () => showPlan(context, w))),
                         ],
                         if (board && wide) ...[const VerticalDivider(width: 1), SizedBox(width: boardWidth, child: _boardView(t))],
                         if (board && !wide) Expanded(child: _boardView(t)),
@@ -1810,6 +1844,7 @@ class _MainScreenState extends State<MainScreen> {
             onSelected: (v) => switch (v) {
               'camera' => _picture(ImageSource.camera),
               'photos' => _picture(ImageSource.gallery),
+              'gif' => _gif(),
               'film' => _film(),
               'sources' => showSources(context, w, _use),
               'connect' => _connect(),
@@ -1824,6 +1859,7 @@ class _MainScreenState extends State<MainScreen> {
               // A computer has no camera window of its own to open.
               if (onPhone) _plusItem('camera', Icons.photo_camera_outlined, t.camera),
               _plusItem('photos', Icons.photo_library_outlined, t.photos),
+              _plusItem('gif', Icons.gif, 'GIF'),
               _plusItem('film', Icons.video_library_outlined, t.videoFile),
               _plusItem('files', Icons.attach_file, t.files),
               _plusItem('sources', Icons.folder_open, t.sources),

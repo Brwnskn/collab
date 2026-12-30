@@ -14,6 +14,12 @@ const speaksInside = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi'
 /// The languages the ear inside the app understands. English first; the others follow when they are tested.
 const hearsInside = {'en'};
 
+/// The languages the second ear understands: Omnilingual from Meta, Apache 2.0. It is only in copies built with WORLD_EAR=1, because it is large.
+/// Only those that wrote at least 90 of 100 letters right in our try are here. Estonian (80) and Hindi (wrong letters) failed it,
+/// and Bengali, Irish, Maltese and Chinese could not be tried yet. See records/TEST_RESULTS.md.
+const worldHears = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'es', 'fi', 'fr', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk'};
+const worldParts = ['world-ear.onnx', 'world-tokens.txt'];
+
 /// The parts of the ear and of the voice. tools/get_voice.sh puts them into assets/voice before a build.
 const earParts = ['ear-encoder.ort', 'ear-decoder.ort', 'ear-tokens.txt'];
 const voiceParts = ['voice-duration.onnx', 'voice-text.onnx', 'voice-estimator.onnx', 'voice-vocoder.onnx', 'voice-tts.json', 'voice-letters.bin', 'voice-styles.bin'];
@@ -62,9 +68,16 @@ class InsideVoice {
   /// True when this copy of the app has the ear and the voice in it.
   Future<bool> get here async => await (_place ??= _unpack()) != null;
 
+  /// True when the second ear is in this copy.
+  bool _world = false;
+  bool hears(String language) => hearsInside.contains(language) || (_world && worldHears.contains(language));
+
   /// The engine reads files, so the parts are copied out of the app once.
   Future<String?> _unpack() async {
-    if (folder != null) return folder;
+    if (folder != null) {
+      _world = worldParts.every((p) => File('$folder/$p').existsSync());
+      return folder;
+    }
     try {
       final inside = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().toSet();
       const all = [...earParts, ...voiceParts];
@@ -78,6 +91,17 @@ class InsideVoice {
           await File('${to.path}/$p').writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
         }
         await done.writeAsString('1');
+      }
+      if (worldParts.every((p) => inside.contains('assets/voice/$p'))) {
+        final ready = File('${to.path}/done-world');
+        if (!await ready.exists()) {
+          for (final p in worldParts) {
+            final data = await rootBundle.load('assets/voice/$p');
+            await File('${to.path}/$p').writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
+          }
+          await ready.writeAsString('1');
+        }
+        _world = true;
       }
       return to.path;
     } catch (_) {
@@ -137,12 +161,12 @@ class InsideVoice {
 
   /// Wakes the ear and the voice while the user is still speaking, so nobody waits for them later.
   void wake(String language, {required bool voice}) {
-    if (hearsInside.contains(language)) unawaited(_ask(['wake ear']));
+    if (hears(language)) unawaited(_ask(['wake ear', language]));
     if (voice && speaksInside.contains(language)) unawaited(_ask(['wake voice']));
   }
 
   /// The words in a recording from the app's own microphone, or null when the ear failed.
-  Future<String?> words(Uint8List wav) async => await _ask(['hear', wav]) as String?;
+  Future<String?> words(Uint8List wav, {String language = 'en'}) async => await _ask(['hear', wav, language]) as String?;
 
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
   Future<Uint8List?> say(String text, String language, int who) async => await _ask(['say', text, language, who]) as Uint8List?;
@@ -195,7 +219,25 @@ void _work((SendPort, String, String?) from) {
   final threads = (Platform.numberOfProcessors / 2).floor().clamp(1, 4);
   sherpa.OfflineRecognizer? ear;
   sherpa.OfflineTts? voice;
-  sherpa.OfflineRecognizer theEar() => ear ??= sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
+  bool? forEnglish;
+  // Only one ear at a time, so a small phone keeps its memory.
+  sherpa.OfflineRecognizer theEar(String language) {
+    final english = hearsInside.contains(language);
+    if (ear != null && forEnglish == english) return ear!;
+    ear?.free();
+    ear = null;
+    forEnglish = english;
+    if (!english) {
+      return ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
+        model: sherpa.OfflineModelConfig(
+          omnilingual: sherpa.OfflineOmnilingualAsrCtcModelConfig(model: '$place/world-ear.onnx'),
+          tokens: '$place/world-tokens.txt',
+          numThreads: threads,
+          debug: false,
+        ),
+      ));
+    }
+    return ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
         model: sherpa.OfflineModelConfig(
           moonshine: sherpa.OfflineMoonshineModelConfig(encoder: '$place/ear-encoder.ort', mergedDecoder: '$place/ear-decoder.ort'),
           tokens: '$place/ear-tokens.txt',
@@ -203,6 +245,7 @@ void _work((SendPort, String, String?) from) {
           debug: false,
         ),
       ));
+  }
   sherpa.OfflineTts theVoice() => voice ??= sherpa.OfflineTts(sherpa.OfflineTtsConfig(
         model: sherpa.OfflineTtsModelConfig(
           supertonic: sherpa.OfflineTtsSupertonicModelConfig(
@@ -226,18 +269,25 @@ void _work((SendPort, String, String?) from) {
     try {
       switch (job[1]) {
         case 'wake ear':
-          theEar();
+          theEar(job[2] as String);
         case 'wake voice':
           theVoice();
         case 'hear':
-          final stream = theEar().createStream();
-          try {
-            stream.acceptWaveform(samples: soundOf(job[2] as Uint8List), sampleRate: 16000);
-            theEar().decode(stream);
-            done = theEar().getResult(stream).text.trim();
-          } finally {
-            stream.free();
+          final it = theEar(job[3] as String), sound = soundOf(job[2] as Uint8List);
+          // The second ear takes 40 seconds at most, so a long speech goes in pieces.
+          final most = hearsInside.contains(job[3]) ? sound.length : 16000 * 35;
+          final words = <String>[];
+          for (var from = 0; from < sound.length; from += most) {
+            final stream = it.createStream();
+            try {
+              stream.acceptWaveform(samples: Float32List.sublistView(sound, from, min(sound.length, from + most)), sampleRate: 16000);
+              it.decode(stream);
+              words.add(it.getResult(stream).text.trim());
+            } finally {
+              stream.free();
+            }
           }
+          done = words.join(' ').trim();
         case 'say':
           final tts = theVoice();
           final made = tts.generateWithConfig(

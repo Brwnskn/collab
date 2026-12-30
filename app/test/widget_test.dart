@@ -2640,14 +2640,17 @@ void main() {
         expect(find.byKey(const Key('editor')), findsOneWidget);
         await tap(tester, find.byKey(const Key('backToWork')));
         expect(find.byKey(const Key('workList')), findsOneWidget);
-        // Sources show only over 8 inches, and only up to five pieces of work.
-        final sources = size.width > 1000 ? findsOneWidget : findsNothing;
+        // The button is always there. The list of sources itself shows only over 8 inches, and only up to five pieces of work.
+        final sources = size.width > 1000 ? findsNWidgets(2) : findsOneWidget;
         expect(find.descendant(of: find.byKey(const Key('workList')), matching: find.text('Sources')), sources);
+        for (final id in ['boardSources', 'boardChats', 'boardPictures', 'boardAdditions']) {
+          expect(find.byKey(Key(id)), findsOneWidget);
+        }
         for (var i = 0; i < 5; i++) {
           w.keepAnswer(w.current!, 'More $i');
         }
         await tester.pumpAndSettle();
-        expect(find.descendant(of: find.byKey(const Key('workList')), matching: find.text('Sources')), findsNothing);
+        expect(find.descendant(of: find.byKey(const Key('workList')), matching: find.text('Sources')), findsOneWidget);
         await tap(tester, find.byKey(const Key('closeWork')));
         await close(tester, world);
       });

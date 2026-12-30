@@ -27,22 +27,21 @@ String whenWords(BuildContext context, DateTime time) {
 /// A document's words without its formatting.
 String docWords(Doc d) => [for (final op in d.content) if ((op as Map)['insert'] is String) op['insert'] as String].join();
 
-/// Files the user added to this chat or its project.
+/// Files the user added to this chat or its project. What belongs to a private talk is not in here.
 List<Attachment> sourceFiles(Workspace w) {
   final c = w.current!;
   return [
     for (final m in c.messages) ...m.files,
-    for (final said in c.privates.values) for (final m in said) ...m.files,
     ...?w.projects.where((p) => p.id == c.project).firstOrNull?.files,
   ];
 }
 
 /// The finished work, newest first. It stays here when its window closes.
 class WorkList extends StatelessWidget {
-  const WorkList(this.w, {super.key, required this.onOpen, required this.onEmail, required this.onClose, required this.onFile});
+  const WorkList(this.w, {super.key, required this.onOpen, required this.onEmail, required this.onClose, required this.onFile, required this.onChats, required this.onPictures, required this.onAdditions});
   final Workspace w;
   final ValueChanged<Doc> onOpen, onEmail;
-  final VoidCallback onClose;
+  final VoidCallback onClose, onChats, onPictures, onAdditions;
   final ValueChanged<Attachment> onFile;
 
   /// With more than this many pieces of work, the sources move to the plus button.
@@ -60,6 +59,14 @@ class WorkList extends StatelessWidget {
           Expanded(child: heading(context, t.finishedWork)),
           IconButton(key: const Key('closeWork'), tooltip: t.close, icon: const Icon(Icons.close), onPressed: onClose),
         ]),
+        // Each part of the board is one tap away, on every screen and with any number of works.
+        Wrap(spacing: 4, runSpacing: 2, children: [
+          _section('boardSources', Icons.folder_open, t.sources, () => showSources(context, w, onFile)),
+          _section('boardChats', Icons.chat_bubble_outline, t.recentChats, w.busy ? null : onChats),
+          _section('boardPictures', Icons.photo_library_outlined, t.gallery, onPictures),
+          _section('boardAdditions', Icons.checklist, t.sharedPlan, onAdditions),
+        ]),
+        const Divider(),
         if (work.isEmpty) Text(t.noWork),
         for (final d in work)
           _Boxed(ListTile(
@@ -108,6 +115,9 @@ class WorkList extends StatelessWidget {
       ]),
     );
   }
+
+  Widget _section(String id, IconData icon, String label, VoidCallback? action) =>
+      TextButton.icon(key: Key(id), onPressed: action, icon: Icon(icon, size: 18), label: Text(label));
 }
 
 /// Files, and what the AIs are told to remember.

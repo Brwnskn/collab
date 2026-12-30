@@ -14,7 +14,13 @@ final class Ear {
 
   func handle(_ call: FlutterMethodCall, _ result: @escaping FlutterResult) -> Bool {
     switch call.method {
+    case "speakSound":
+      LocalVoice.one.play(call.arguments, result)
+    case "stopPlaying":
+      LocalVoice.one.stop()
+      result(nil)
     case "listen":
+      LocalVoice.one.stop()
       listen((call.arguments as? [String: Any])?["language"] as? String ?? "en-US", result)
     case "finishListening":
       finish()
@@ -112,5 +118,58 @@ final class Ear {
     } else {
       result?(words.isEmpty ? nil : words)
     }
+  }
+}
+
+
+/// Plays the app's own synthesized PCM, in memory on iOS and macOS.
+final class LocalVoice: NSObject, AVAudioPlayerDelegate {
+  static let one = LocalVoice()
+  private var player: AVAudioPlayer?
+  private var waiting: FlutterResult?
+
+  func play(_ arguments: Any?, _ result: @escaping FlutterResult) {
+    stop()
+    guard let all = arguments as? [String: Any],
+          let wave = all["bytes"] as? FlutterStandardTypedData else {
+      result(false)
+      return
+    }
+    do {
+      #if os(iOS)
+      try AVAudioSession.sharedInstance().setCategory(.playback)
+      try AVAudioSession.sharedInstance().setActive(true)
+      #endif
+      let audio = try AVAudioPlayer(data: wave.data)
+      audio.enableRate = true
+      audio.rate = Float(max(0.5, min(2, all["speed"] as? Double ?? 1)))
+      audio.delegate = self
+      player = audio
+      waiting = result
+      if !audio.play() { finish(false) }
+    } catch {
+      result(false)
+    }
+  }
+
+  func stop() {
+    player?.stop()
+    finish(false)
+  }
+
+  private func finish(_ played: Bool) {
+    player?.delegate = nil
+    player = nil
+    let answer = waiting
+    waiting = nil
+    answer?(played)
+  }
+
+  func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+    if self.player === player { finish(flag) }
+  }
+
+  func audioPlayerDecodeErrorDidOccur(_ player: AVAudioPlayer, error: Error?) {
+    if self.player === player { finish(false) }
   }
 }

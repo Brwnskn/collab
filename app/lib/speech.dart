@@ -168,9 +168,12 @@ class Speech {
   Future<void> read(List<({String ai, String text})> lines, {required List<String> team, required Map<String, String> chosen, required double speed}) async {
     final tts = _tts;
     if (tts == null && own == null) return;
-    await stop();
-    _stopped = false;
     final mine = ++_reading;
+    _stopped = true;
+    await _stopPlayback();
+    // Stop may have been pressed while the sound was still ending.
+    if (mine != _reading) return;
+    _stopped = false;
     try {
     for (final line in lines) {
       if (_stopped || mine != _reading) return;
@@ -241,7 +244,13 @@ class Speech {
   }
 
   Future<void> stop() async {
+    _reading++;
     _stopped = true;
+    onQuiet?.call();
+    await _stopPlayback();
+  }
+
+  Future<void> _stopPlayback() async {
     try {
       await own?.stop();
     } catch (_) {}

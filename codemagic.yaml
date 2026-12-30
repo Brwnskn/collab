@@ -41,9 +41,23 @@ workflows:
           # The day, the time and the code are in the file's name and in the app under More, so an old copy can't be taken for a new one.
           MADE=$(TZ=America/Chicago date '+%Y-%m-%d %H:%M')
           CODE=$(git rev-parse --short=7 HEAD)
-          flutter build apk --release --target-platform android-arm,android-arm64 --build-number="${PROJECT_BUILD_NUMBER:-1}" "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true 2>&1 | tee build/logs/build.txt
+          # Default remains a diagnostic practice build. Only intentionally opt
+          # in to an owner-approved isolated server, never deploy from this job.
+          mode=practice
+          defines=(--dart-define=PRACTICE=true)
+          if [ "${STAGING_BUILD:-false}" = true ]; then
+            origin=$(python3 ../tools/staging_url.py "${SERVER_URL:-}") || exit 1
+            # Do not make a staging artifact if checks failed. The earlier
+            # diagnostic steps intentionally continue on errors.
+            (cd .. && python3 tools/check_languages.py) || exit 1
+            flutter analyze --no-fatal-infos || exit 1
+            flutter test || exit 1
+            mode=staging
+            defines=(--dart-define=PRACTICE=false "--dart-define=SERVER_URL=$origin")
+          fi
+          flutter build apk --release --target-platform android-arm,android-arm64 --build-number="${PROJECT_BUILD_NUMBER:-1}" "--dart-define=MADE_ON=$MADE · $CODE · $mode" "${defines[@]}" 2>&1 | tee build/logs/build.txt
           mkdir -p build/copy
-          cp build/app/outputs/flutter-apk/app-release.apk "build/copy/CollabRater-Android-$(echo "$MADE" | tr " " "-" | tr -d ":")-$CODE.apk"
+          cp build/app/outputs/flutter-apk/app-release.apk "build/copy/CollabRater-Android-$mode-$(echo "$MADE" | tr " " "-" | tr -d ":")-$CODE.apk"
       - name: Files for Google's real phones
         ignore_failure: true
         script: |

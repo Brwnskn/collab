@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'linux.dart';
+import 'desktop_voice.dart';
 import 'ui.dart' show folderFor, savedPlace;
 import 'windows_id.dart';
 
@@ -111,9 +112,20 @@ Future<Uint8List?> videoFrame(String path, int ms) => _device.invokeMethod<Uint8
 Future<void> cutVideo(String path, String out, int from, int to, {required bool sound}) =>
     _device.invokeMethod<void>('cut', {'path': path, 'out': out, 'from': from, 'to': to, 'sound': sound});
 Future<bool> playMedia(String path) async => await _device.invokeMethod<bool>('play', {'path': path}) ?? false;
-/// Plays a spoken answer on Android, and is done when the last word is. False when it was cut off or could not be played.
-Future<bool> speakSound(Uint8List bytes, double speed) async => await _device.invokeMethod<bool>('speakSound', {'bytes': bytes, 'speed': speed}) ?? false;
-Future<void> stopPlaying() => _device.invokeMethod<void>('stopPlaying');
+/// Plays a locally synthesized answer and returns when it finishes.
+final _desktopVoice = DesktopVoicePlayer();
+Future<bool> speakSound(Uint8List bytes, double speed) async {
+  if (Platform.isWindows || Platform.isLinux) return _desktopVoice.play(bytes, speed);
+  try {
+    return await _device.invokeMethod<bool>('speakSound', {'bytes': bytes, 'speed': speed}) ?? false;
+  } catch (_) {
+    return false;
+  }
+}
+Future<void> stopPlaying() async {
+  if (Platform.isWindows || Platform.isLinux) return _desktopVoice.stop();
+  try { await _device.invokeMethod<void>('stopPlaying'); } catch (_) {}
+}
 Future<bool> saveMedia(String name, String path) async {
   final folder = folderFor(name);
   final clean = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();

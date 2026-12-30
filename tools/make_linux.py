@@ -62,7 +62,7 @@ Version: {version}+{os.environ.get('GITHUB_RUN_NUMBER', '0')}
 Architecture: amd64
 Maintainer: B² <noreply@collabrater.com>
 Depends: libc6 (>= 2.35), libstdc++6, libgtk-3-0t64 | libgtk-3-0, libsecret-1-0, libegl1, libgles2, libgl1
-Recommends: speech-dispatcher, gnome-keyring | kwalletmanager
+Recommends: alsa-utils, speech-dispatcher, gnome-keyring | kwalletmanager
 Section: utils
 Priority: optional
 Description: CollabRater, where your AIs work together

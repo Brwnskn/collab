@@ -201,10 +201,12 @@ class _FieldState extends State<_Field> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     final all = w.inField;
+    // Every AI once, also those that already have a key.
+    final list = {for (final free in [true, false]) for (final group in w.byRegion(free: free, all: true).values) for (final a in group) a.id: a}.values;
     final areas = [for (final area in AiRegion.values) if (all.any((a) => areaOf(a) == area)) area];
     return Gap(space: 8, [
       const Divider(height: 24),
-      Text(t.fieldCount('${all.length + w.joined.length}', '${[...all, ...w.joined].where(w.isFree).length}'), style: const TextStyle(fontWeight: FontWeight.bold)),
+      Text(t.fieldCount('${list.length}', '${list.where(w.isFree).length}'), style: const TextStyle(fontWeight: FontWeight.bold)),
       Text(t.fieldNote, style: soft(context)),
       OutlinedButton.icon(key: const Key('anyAi'), onPressed: _any, icon: const Icon(Icons.add), label: Text(t.anyAi, textAlign: TextAlign.center)),
       Wrap(spacing: 6, runSpacing: 4, children: [

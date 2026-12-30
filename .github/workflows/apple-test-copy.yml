@@ -45,6 +45,7 @@ jobs:
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: ruby -e 'require "xcodeproj"' || sudo gem install xcodeproj --no-document
+      - run: bash ../tools/get_voice.sh
       - run: python3 ../tools/make_apple.py
       - name: Start a pretend iPhone
         run: |
