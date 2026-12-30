@@ -184,7 +184,8 @@ Future<void> tap(WidgetTester tester, Finder finder) async {
 /// Opens the menu on the left, where a small screen hides it, and More inside it.
 Future<void> menu(WidgetTester tester, {bool more = true}) async {
   if (find.byKey(const Key('more')).evaluate().isEmpty) await tap(tester, find.byTooltip('Your chats'));
-  if (more && find.byKey(const Key('settings')).evaluate().isEmpty) await tap(tester, find.byKey(const Key('more')));
+  // One folder at a time: More takes the AIs' place, and closing it brings them back.
+  if (more == find.byKey(const Key('settings')).evaluate().isEmpty) await tap(tester, find.byKey(const Key('more')));
 }
 
 Future<void> say(WidgetTester tester, World world, String text) async {
@@ -1776,6 +1777,40 @@ void main() {
       await w.reviewCode(code);
       expect(w.current!.messages.reversed.take(3).map((m) => m.who), ['review', 'watchdog', 'combined']);
     });
+  });
+
+  group('folders in the menu', () {
+    for (final size in const [Size(360, 740), Size(1400, 950)]) {
+      testWidgets('one is open at a time, and the AIs come back, ${size.width.toInt()} wide', (tester) async {
+        final world = await open(tester, size: size, signIn: true);
+        await menu(tester, more: false);
+        final ai = find.byKey(Key('seat-${world.w.current!.seats.first.ai}'));
+        final more = find.byKey(const Key('settings')), tools = find.byKey(const Key('tool-mixer'));
+        void shows({bool ais = false, bool inMore = false, bool inTools = false}) {
+          expect(ai, ais ? findsOneWidget : findsNothing);
+          expect(more, inMore ? findsOneWidget : findsNothing);
+          expect(tools, inTools ? findsOneWidget : findsNothing);
+        }
+
+        shows(ais: true);
+        await tap(tester, find.byKey(const Key('more')));
+        shows(inMore: true);
+        await tap(tester, find.byKey(const Key('attachments')));
+        shows(inTools: true);
+        await tap(tester, find.byKey(const Key('attachments')));
+        shows(ais: true);
+        // Left alone, the folder closes. A touch in the menu starts the wait again.
+        await tap(tester, find.byKey(const Key('more')));
+        await tester.pump(const Duration(seconds: 20));
+        await tester.drag(more, const Offset(0, -10));
+        await tester.pump(const Duration(seconds: 20));
+        shows(inMore: true);
+        await tester.pump(const Duration(seconds: 11));
+        shows(ais: true);
+        expect(tester.takeException(), isNull);
+        await close(tester, world);
+      });
+    }
   });
 
   group('more than three at the table', () {

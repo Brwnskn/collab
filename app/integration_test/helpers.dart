@@ -81,7 +81,7 @@ Future<void> picture(WidgetTester tester, String name) async {
 Future<void> menu(WidgetTester tester, {bool more = true}) async {
   if (find.byKey(const Key('more')).evaluate().isEmpty) await press(tester, find.byTooltip('Your chats'));
   await waitFor(tester, find.byKey(const Key('more')));
-  if (more && find.byKey(const Key('settings')).evaluate().isEmpty) await press(tester, find.byKey(const Key('more')));
+  if (more == find.byKey(const Key('settings')).evaluate().isEmpty) await press(tester, find.byKey(const Key('more')));
 }
 
 /// Signs up, chats, approves a change, and looks at every main window.

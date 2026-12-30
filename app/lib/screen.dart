@@ -278,6 +278,7 @@ class _MainScreenState extends State<MainScreen> {
     _quietTurns();
     unawaited(_turns.dispose());
     _closer?.cancel();
+    _backToAis?.cancel();
     w.onWork = null;
     w.removeListener(_follow);
     w.onFinished = null;
@@ -1071,9 +1072,29 @@ class _MainScreenState extends State<MainScreen> {
 
   /// True while the user looks for a chat.
   bool _finding = false;
-  bool _more = false;
-  bool _table = true;
-  bool _extras = false;
+
+  /// Carl's folders, Dec 29, 2026: closed they show only their titles, and one at a time is open. The AIs come first.
+  /// A folder takes their place, and when it is closed or left alone for a while, the AIs are back.
+  String _folder = 'table';
+  Timer? _backToAis;
+
+  void _openFolder(String key) {
+    setState(() => _folder = _folder != key
+        ? key
+        : key == 'table'
+            ? ''
+            : 'table');
+    _touchFolder();
+  }
+
+  /// The user is busy in the menu, so the wait starts again. It is as long as the one for the windows the app opens.
+  void _touchFolder() {
+    _backToAis?.cancel();
+    if (_folder == 'table') return;
+    _backToAis = Timer(Duration(seconds: w.settings.closeAfter), () {
+      if (mounted) setState(() => _folder = 'table');
+    });
+  }
 
   /// The AIs whose buttons are showing.
   final _unfolded = <String>{};
@@ -1104,7 +1125,7 @@ class _MainScreenState extends State<MainScreen> {
                   go();
                 },
         );
-    Widget fold(String key, IconData icon, Widget title, bool open, VoidCallback flip) => ListTile(
+    Widget fold(String key, IconData icon, Widget title) => ListTile(
           key: Key(key),
           dense: true,
           visualDensity: near,
@@ -1112,12 +1133,12 @@ class _MainScreenState extends State<MainScreen> {
           horizontalTitleGap: 12,
           leading: Icon(icon, size: 22),
           title: title,
-          trailing: Icon(open ? Icons.expand_less : Icons.expand_more),
-          onTap: () => setState(flip),
+          trailing: Icon(_folder == key ? Icons.expand_less : Icons.expand_more),
+          onTap: () => _openFolder(key),
         );
     final home = this.context;
 
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+    return Listener(onPointerDown: (_) => _touchFolder(), onPointerMove: (_) => _touchFolder(), onPointerSignal: (_) => _touchFolder(), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Expanded(
         child: ListView(children: [
           Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -1129,8 +1150,8 @@ class _MainScreenState extends State<MainScreen> {
             item(Icons.visibility_off_outlined, t.temporaryChat, w.busy ? null : () => w.newChat(temporary: true)),
             item(Icons.folder_outlined, t.projects, () => showProjects(home, w, openDoc: _openEditor)),
             item(Icons.inventory_2_outlined, t.finishedWork, () => _side && _board == null ? setState(() => _workShut = false) : _openBoard('work'), key: 'workMenu'),
-            fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15)), _extras, () => _extras = !_extras),
-            if (_extras)
+            fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15))),
+            if (_folder == 'attachments')
               for (final (icon, words, kind) in [
                 (Icons.edit_outlined, t.writingEditor, 'editor'),
                 (Icons.tune, t.mixer, 'mixer'),
@@ -1142,8 +1163,8 @@ class _MainScreenState extends State<MainScreen> {
                 for (final s in callServices) (Icons.video_call_outlined, s.name, s.id),
               ])
                 item(icon, words, () => _openBoard(kind), key: 'tool-$kind', indent: 14),
-            fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15)), _more, () => _more = !_more),
-            if (_more) ...[
+            fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15))),
+            if (_folder == 'more') ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
               item(Icons.photo_library_outlined, t.gallery, () => showGallery(home, w), key: 'gallery', indent: 14),
               item(Icons.palette_outlined, t.colorsTitle, () => showColorPage(home, w), key: 'colorPage', indent: 14),
@@ -1162,8 +1183,8 @@ class _MainScreenState extends State<MainScreen> {
                 ),
             ],
             const Divider(height: 12),
-            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length}${w.paid ? '' : ' / ${w.seatLimit}'}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)), _table, () => _table = !_table),
-            if (_table)
+            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length}${w.paid ? '' : ' / ${w.seatLimit}'}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold))),
+            if (_folder == 'table')
               Padding(
                 padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),
                 child: Gap(space: 8, [
@@ -1240,7 +1261,7 @@ class _MainScreenState extends State<MainScreen> {
             ),
         ]),
       ),
-    ]);
+    ]));
   }
 
   BoxDecoration _box(BuildContext context, Color fill) =>
