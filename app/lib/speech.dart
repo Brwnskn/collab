@@ -75,17 +75,19 @@ List<String> spokenParts(String text, {int most = 800}) {
 
 /// A spoken conversation: listen, send, read the answers aloud, and listen again.
 /// It ends when the user says nothing, when nothing comes back to read, or when [going] turns false.
+/// With [cutIn] true the user spoke before the answers were there, so the talk goes on without them.
 Future<void> converse<M>({
   required bool Function() going,
   required Future<String?> Function() listen,
   required Future<List<M>> Function(String words) ask,
   required Future<void> Function(List<M> answers) read,
+  bool Function()? cutIn,
 }) async {
   while (going()) {
     final words = (await listen())?.trim() ?? '';
     if (words.isEmpty || !going()) return;
     final answers = await ask(words);
-    if (answers.isEmpty || !going()) return;
+    if (!going() || (answers.isEmpty && !(cutIn?.call() ?? false))) return;
     await read(answers);
   }
 }
@@ -105,6 +107,18 @@ class Speech {
 
   /// Who is speaking right now: an AI's id, 'user' while the microphone listens, or null.
   final speaking = ValueNotifier<String?>(null);
+
+  /// For the talk: an AI starts to speak, some words were played to their end, and the voice is quiet again.
+  void Function(String ai)? onStart;
+  void Function(String words)? onPlayed;
+  void Function()? onQuiet;
+
+  void _says(String ai) {
+    if (speaking.value == ai) return;
+    speaking.value = ai;
+    onStart?.call(ai);
+  }
+
   bool get works => _tts != null || own != null;
 
   /// These four can say when the user has finished. Linux has no speech recognition of its own.
@@ -178,15 +192,19 @@ class Speech {
       await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
       for (final part in from == 0 ? spokenParts(line.text) : pieces(line.text).skip(from)) {
         if (_stopped || mine != _reading) return;
-        speaking.value = line.ai;
+        _says(line.ai);
         // A voice that never says it is done must not hold up the rest, or a talk. Slow voices say about 5 letters a second.
         await tts.speak(part).timeout(Duration(seconds: 20 + (part.length / 5 / speed.clamp(0.25, 2.0)).ceil()), onTimeout: () => tts.stop());
+        if (!_stopped && mine == _reading) onPlayed?.call(part);
       }
     }
     } catch (_) {
       // A voice that fails is no reason to lose the answer, which is on the screen.
     } finally {
-      if (mine == _reading && speaking.value != 'user') speaking.value = null;
+      if (mine == _reading) {
+        if (speaking.value != 'user') speaking.value = null;
+        onQuiet?.call();
+      }
     }
   }
 
@@ -214,9 +232,10 @@ class Speech {
       if (_stopped || mine != _reading) return -1;
       if (sound == null) return i;
       next = i + 1 < parts.length ? voice.make(parts[i + 1], at) : null;
-      speaking.value = ai;
+      _says(ai);
       talkTimes.gotSound();
       if (!await voice.play(sound, speed)) return _stopped || mine != _reading ? -1 : i;
+      onPlayed?.call(parts[i]);
     }
     return -1;
   }

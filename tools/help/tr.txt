@@ -351,6 +351,7 @@ Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışm
 1. Mesaj kutusunun altındaki Konuşma’ya dokun.
 2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
+Android’de araya da girebilirsin: konuşmaya başla, yapay zekâ susup dinler. Bunun için mikrofon, konuşmayı bitirene kadar açık kalır. Her cihazda bir yapay zekâ konuşurken mikrofona dokunabilirsin. Susar ve sıra sana gelir.
 Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O şirket sesi yazıya çevirir. GPT-OSS anahtarı ücretsizdir. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.

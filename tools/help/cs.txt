@@ -351,6 +351,7 @@ Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
 1. Klepni na Rozhovor pod polem zprávy.
 2. Řekni, co chceš. Když přestaneš mluvit, odešle se to.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.
+Na Androidu můžeš AI i skočit do řeči: prostě začni mluvit a AI přestane a poslouchá. Mikrofon proto zůstává zapnutý, dokud rozhovor neukončíš. Na každém zařízení můžeš klepnout na mikrofon, když AI mluví. Přestane a jsi na řadě ty.
 Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Propojení s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubem
 Klepni na plus vedle pole zprávy a pak na Připojení. Najdeš je i v nabídce pod Nástroji. Klepni na jedno a pak na Otevřít. Otevře se ve tvém vlastním účtu. CollabRater se do něj nikdy nepřihlašuje.

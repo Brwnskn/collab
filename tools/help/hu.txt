@@ -351,6 +351,7 @@ Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
 1. Koppints a Beszélgetés hangban gombra az üzenetmező alatt.
 2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
+Androidon közbe is vághatsz: csak kezdj el beszélni, és az MI elhallgat és figyel. Ehhez a mikrofon bekapcsolva marad, amíg be nem fejezed a beszélgetést. Minden eszközön megérintheted a mikrofont, miközben egy MI beszél. Elhallgat, és te jössz.
 A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
 Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.

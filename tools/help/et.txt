@@ -351,6 +351,7 @@ See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei 
 1. Puuduta Räägi sõnumivälja all.
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
+Androidis saad ka vahele rääkida: hakka lihtsalt rääkima ning tehisaru jääb vait ja kuulab. Selleks jääb mikrofon sisse, kuni vestluse lõpetad. Igas seadmes saad puudutada mikrofoni, kui tehisaru räägib. See jääb vait ja on sinu kord.
 Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.

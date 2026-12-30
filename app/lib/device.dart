@@ -30,7 +30,15 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
 
 /// Records one thing the user says, on Android, and returns the sound as a wav file, or null if nothing was said. No window opens.
 /// It is never written to the device. Throws a [PlatformException] when the microphone is not allowed or not there.
-Future<Uint8List?> hearHere() => _device.invokeMethod<Uint8List>('hear');
+/// With [over] it listens while an AI speaks, and [whenCutIn] is told the moment the user does too.
+/// It gives null at once on a device without an echo filter.
+Future<Uint8List?> hearHere({bool over = false}) => _device.invokeMethod<Uint8List>('hear', {'over': over});
+
+void whenCutIn(void Function()? told) => _device.setMethodCallHandler(told == null
+    ? null
+    : (call) async {
+        if (call.method == 'cutIn') told();
+      });
 
 /// Listens until the user has finished one thing, with the device's own speech recognition. No window opens.
 /// Returns the words, or null if nothing was said. Throws a [PlatformException] when the device can't listen:

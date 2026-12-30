@@ -351,6 +351,7 @@ Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. 
 1. Paliesk Kalbėtis po žinutės lauku.
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
+„Android“ įrenginyje gali ir įsiterpti: tiesiog pradėk kalbėti, ir DI nutils bei klausysis. Todėl mikrofonas lieka įjungtas, kol baigsi pokalbį. Kiekviename įrenginyje gali paliesti mikrofoną, kol DI kalba. Jis nutils, ir bus tavo eilė.
 Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.

@@ -7,6 +7,7 @@ import android.content.pm.PackageManager
 import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.MediaRecorder
+import android.media.audiofx.AcousticEchoCanceler
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
@@ -20,7 +21,7 @@ import kotlin.math.sqrt
  * The device's own speech recognition, which on most Android devices is Google's, is not used at all.
  * Nothing is ever written to the device.
  */
-class Ear(private val activity: Activity) {
+class Ear(private val activity: Activity, private val onCutIn: () -> Unit = {}) {
     companion object {
         const val PERMISSION = 7104
         private const val RATE = 16000
@@ -36,7 +37,12 @@ class Ear(private val activity: Activity) {
     /** The user tapped again: that was all. What was said until now still counts. */
     @Volatile private var enough = false
 
-    fun hear(result: MethodChannel.Result) = start(result) { record(turn) }
+    /** With [over] an AI is speaking at the same time, and the user may cut in. It says so the moment the user does. */
+    fun hear(result: MethodChannel.Result, over: Boolean = false) {
+        // Without the device's echo filter the app would hear its own AIs and stop them. There, everyone waits for their turn as before.
+        if (over && !AcousticEchoCanceler.isAvailable()) return result.success(null)
+        start(result) { record(turn, over) }
+    }
 
     fun enough() {
         enough = true
@@ -69,18 +75,25 @@ class Ear(private val activity: Activity) {
         if (problem == null) result?.success(value) else result?.error(problem, null, null)
     }
 
-    /** Waits up to 8 seconds for the first word, and ends after 0.9 seconds of quiet. */
+    /** Waits up to 8 seconds for the first word, or with [over] as long as the AI speaks, and ends after 0.9 seconds of quiet. */
     @SuppressLint("MissingPermission")
-    private fun record(mine: Int) {
+    private fun record(mine: Int, over: Boolean) {
         val room = maxOf(AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT), FRAME * 2 * 10)
         val microphone = try {
-            AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION, RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, room)
+            AudioRecord(if (over) MediaRecorder.AudioSource.VOICE_COMMUNICATION else MediaRecorder.AudioSource.VOICE_RECOGNITION, RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, room)
         } catch (_: Exception) {
             return finish(problem = "no_microphone")
         }
         if (microphone.state != AudioRecord.STATE_INITIALIZED) {
             microphone.release()
             return finish(problem = "no_microphone")
+        }
+        // Takes the AI's voice out of what the microphone hears.
+        val filter = if (over) try { AcousticEchoCanceler.create(microphone.audioSessionId)?.apply { enabled = true } } catch (_: Exception) { null } else null
+        if (over && filter?.enabled != true) {
+            filter?.release()
+            microphone.release()
+            return finish()
         }
         thread {
             val sound = ByteArrayOutputStream()
@@ -110,15 +123,17 @@ class Ear(private val activity: Activity) {
                     frames++
                     // How loud the room is by itself. It follows a noisier room slowly and a quieter one at once.
                     floor = if (frames == 1 || level < floor) level else floor + (level - floor) * 0.004
-                    val voice = level > maxOf(250.0, floor * 2.6)
+                    // A rest of the AI's voice gets past the filter, so cutting in takes a clear voice for a quarter of a second.
+                    val voice = if (over && !speaking) level > maxOf(700.0, floor * 4) else level > maxOf(250.0, floor * 2.6)
                     if (!speaking) {
                         before.addLast(bytes.array())
-                        if (before.size > 20) before.removeFirst()
+                        if (before.size > (if (over) 35 else 20)) before.removeFirst()
                         loud = if (voice) loud + 1 else maxOf(0, loud - 1)
-                        if (loud >= 5) {
+                        if (loud >= (if (over) 13 else 5)) {
                             speaking = true
+                            if (over) activity.runOnUiThread { if (mine == turn) onCutIn() }
                             before.forEach(sound::write)
-                        } else if (frames > 400) {
+                        } else if (!over && frames > 400) {
                             break
                         }
                     } else {
@@ -135,6 +150,7 @@ class Ear(private val activity: Activity) {
                 } catch (_: Exception) {
                     // It never started.
                 }
+                filter?.release()
                 microphone.release()
             }
             val words = if (speaking) wav(sound.toByteArray()) else null

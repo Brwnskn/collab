@@ -14,6 +14,7 @@ import 'color_page.dart';
 import 'colors.dart';
 import 'connections.dart';
 import 'device.dart';
+import 'duplex.dart';
 import 'editor.dart';
 import 'export.dart';
 import 'gallery.dart';
@@ -235,9 +236,11 @@ class _MainScreenState extends State<MainScreen> {
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
       if (_talking) {
+        // The user already speaks again, so this answer is only written.
+        if (_cut) return;
         talkTimes.gotAnswer();
-        final talk = _talks;
-        _saying = _saying.then((_) => _talking && talk == _talks ? _read([m]) : null);
+        final talk = _talks, turn = _turns.state.turnEpoch;
+        _saying = _saying.then((_) => _talking && !_cut && talk == _talks && turn == _turns.state.turnEpoch ? _read([m]) : null);
       } else if (w.settings.readAloud) {
         _read([m]);
       }
@@ -273,6 +276,8 @@ class _MainScreenState extends State<MainScreen> {
     _life.dispose();
     _call.dispose();
     if (_talking) unawaited(stopListening());
+    _quietTurns();
+    unawaited(_turns.dispose());
     _closer?.cancel();
     w.onWork = null;
     w.removeListener(_follow);
@@ -433,15 +438,66 @@ class _MainScreenState extends State<MainScreen> {
   /// The answers are read one after another, each as soon as it is there. The next AI writes while the first one speaks.
   Future<void> _saying = Future.value();
 
+  /// Who has the word in a talk.
+  late final _turns = DuplexVoiceCoordinator(
+    stopAiTts: speech.stop,
+    // The AIs' own tiles follow [Speech.speaking] already.
+    onSpeakerChanged: (who, on) {
+      if (who == 'user') speech.speaking.value = on ? 'user' : null;
+    },
+  );
+
+  /// The listening that goes on while an AI speaks, and whether the user has cut in.
+  Future<String?>? _over;
+  bool _cut = false;
+
+  /// From here on the user can cut in. On Android only: there the app has a microphone of its own.
+  void _watchTurns(String language) {
+    speech.onStart = (ai) {
+      _turns.onAiSpeechStarted(aiAgentPeerId: ai);
+      if (Platform.isAndroid && _talking && !_cut) _over ??= _hear(language, over: true).catchError((Object _) => null);
+    };
+    speech.onPlayed = _turns.recordPlayedAiText;
+    speech.onQuiet = _turns.onAiSpeechFinished;
+    if (Platform.isAndroid) whenCutIn(_cutIn);
+  }
+
+  void _quietTurns() {
+    speech.onStart = null;
+    speech.onPlayed = null;
+    speech.onQuiet = null;
+    if (Platform.isAndroid) whenCutIn(null);
+    _turns.onAiSpeechFinished();
+    _over = null;
+    _cut = false;
+  }
+
+  /// The user has the right to cut in, on every device: by voice where the app can hear it, and with a tap on the microphone everywhere.
+  bool get _canTapIn => _talking && !_cut && speech.speaking.value != 'user' && (w.busy || speech.speaking.value != null);
+
+  void _cutIn({bool tapped = false}) {
+    if (!mounted || !_talking || _cut || (!tapped && _over == null)) return;
+    _cut = true;
+    // After a tap the listening starts afresh, as soon as the voice is quiet.
+    if (tapped && _over != null) unawaited(stopListening());
+    final now = _turns.state;
+    if (now.aiSpeaking) w.cutOff = (ai: now.aiAgentPeerId!, heard: now.lastSpokenPrefix);
+    // Ear.kt has waited for a quarter of a second of clear voice by now.
+    unawaited(_turns.onHumanVoiceActivity(humanPeerId: 'user', isActive: true, speechDuration: DuplexVoiceCoordinator.backchannel));
+    // Also between two voices, when the next one is only being made.
+    unawaited(speech.stop());
+    if (w.busy) w.stopAnswers();
+  }
+
   /// Listens to one thing, without any window of Google's. On Android the user's own AI key turns the sound into words,
   /// and nothing else can: Google's listener is not in the app. Other devices use their own.
-  Future<String?> _hear(String language) async {
+  Future<String?> _hear(String language, {bool over = false}) async {
     final code = language.split('-').first;
     if (!Platform.isAndroid) return listenHere(language);
     final alone = _inside && hearsInside.contains(code);
     if (!alone && w.hearing(code) == null) return null;
     if (_inside) insideVoice.wake(code, voice: _talking);
-    final sound = await hearHere();
+    final sound = await hearHere(over: over);
     if (sound == null) return null;
     // Ear.kt waits for 0.9 quiet seconds before it hands over the sound.
     talkTimes.stopped(const Duration(milliseconds: 900));
@@ -490,6 +546,7 @@ class _MainScreenState extends State<MainScreen> {
   void _endTalk() {
     if (!_talking) return;
     setState(() => _talking = false);
+    _quietTurns();
     speech.stop();
     unawaited(stopListening());
   }
@@ -505,12 +562,28 @@ class _MainScreenState extends State<MainScreen> {
     final mine = ++_talks;
     setState(() => _talking = true);
     w.spoken = true;
+    w.cutOff = null;
     await speech.stop();
+    _watchTurns(language);
     try {
       await converse<Message>(
         // Help comes first in a crisis, and a voice never talks over it.
         going: () => mounted && _talking && mine == _talks && w.current == chat && _private == alone && !chat.crisis,
+        cutIn: () => _cut,
         listen: () async {
+          final over = _over;
+          _over = null;
+          if (_cut) {
+            final words = await over;
+            _cut = false;
+            await _turns.onHumanVoiceActivity(humanPeerId: 'user', isActive: false);
+            // A cough or a door is no reason to end the talk. Then it simply is the user's turn.
+            if (words != null && words.trim().isNotEmpty) return words;
+            w.cutOff = null;
+          } else if (over != null) {
+            await stopListening();
+          }
+          if (!_talking || mine != _talks) return null;
           speech.speaking.value = 'user';
           try {
             return await _hear(language);
@@ -523,7 +596,12 @@ class _MainScreenState extends State<MainScreen> {
           final before = said().length;
           _saying = Future.value();
           _message.text = words;
-          await _send();
+          try {
+            await _send();
+          } finally {
+            // Cutting in on this answer has already set the next one.
+            if (!_cut) w.cutOff = null;
+          }
           return [for (final m in said().skip(before)) if (m.isAi && m.text.isNotEmpty) m];
         },
         read: (_) => _saying,
@@ -531,7 +609,11 @@ class _MainScreenState extends State<MainScreen> {
     } on PlatformException catch (e) {
       if (mounted && mine == _talks) tell(context, e.code == 'none' ? t.useKeyboardMic : t.cannotListen);
     } finally {
-      if (mine == _talks) w.spoken = false;
+      if (mine == _talks) {
+        w.spoken = false;
+        w.cutOff = null;
+        _quietTurns();
+      }
       if (mounted && mine == _talks) setState(() => _talking = false);
     }
   }
@@ -1791,7 +1873,7 @@ class _MainScreenState extends State<MainScreen> {
           // Linux has no voice typing of its own to open.
           // One tap, and what the user says is written in the box.
           if (speech.canTalk || !Platform.isLinux)
-            IconButton(key: const Key('mic'), tooltip: t.typeWhatISay, color: Colors.black, icon: Icon(!_talking && speech.speaking.value == 'user' ? Icons.mic : Icons.mic_none), onPressed: _talking ? null : _mic),
+            IconButton(key: const Key('mic'), tooltip: t.typeWhatISay, color: Colors.black, icon: Icon(!_talking && speech.speaking.value == 'user' ? Icons.mic : Icons.mic_none), onPressed: _canTapIn ? () => _cutIn(tapped: true) : _talking ? null : _mic),
           if (w.busy || w.teamGoing)
             IconButton.filled(key: const Key('stop'), tooltip: t.stop, constraints: const BoxConstraints(minWidth: 48, minHeight: 48), icon: const Icon(Icons.stop), onPressed: () {
               _endTalk();

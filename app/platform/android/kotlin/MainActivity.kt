@@ -30,7 +30,8 @@ import kotlin.concurrent.thread
 class MainActivity : FlutterActivity() {
     private val saveCode = 7101
     private val openCode = 7103
-    private val ear = Ear(this)
+    private var device: MethodChannel? = null
+    private val ear = Ear(this) { device?.invokeMethod("cutIn", null) }
     private var saveFrom: String? = null
     private var player: MediaPlayer? = null
     private var speaking: MethodChannel.Result? = null
@@ -49,7 +50,8 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "collabrater/device").setMethodCallHandler { call, result ->
+        device = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "collabrater/device")
+        device?.setMethodCallHandler { call, result ->
             when (call.method) {
                 // Android's own window, where the user picks the place. The app needs no access to other files.
                 "save" -> {
@@ -116,7 +118,7 @@ class MainActivity : FlutterActivity() {
                     }
                 }
                 // The app listens by itself. No window of Google's opens. See Ear.kt.
-                "hear" -> ear.hear(result)
+                "hear" -> ear.hear(result, call.argument<Boolean>("over") ?: false)
                 "finishListening" -> {
                     ear.enough()
                     result.success(null)

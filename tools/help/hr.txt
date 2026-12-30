@@ -351,6 +351,7 @@ Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
 1. Dodirni Razgovaraj ispod polja za poruku.
 2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
+Na Androidu možeš i upasti u riječ: samo počni govoriti, a AI stane i sluša. Zato mikrofon ostaje uključen dok ne završiš razgovor. Na svakom uređaju možeš dodirnuti mikrofon dok AI govori. On stane i ti si na redu.
 Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu CollabRater sluša sam, s tvojim vlastitim ključem (GPT-OSS, ChatGPT). Ta tvrtka pretvara zvuk u riječi. Ključ za GPT-OSS je besplatan. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.

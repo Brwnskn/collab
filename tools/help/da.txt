@@ -351,6 +351,7 @@ Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
 1. Tryk på Tal sammen under beskedfeltet.
 2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
+På Android kan du også afbryde: Begynd bare at tale, så stopper AI'en og lytter. Derfor er mikrofonen tændt, indtil du afslutter samtalen. På alle enheder kan du trykke på mikrofonen, mens en AI taler. Den stopper, og så er det din tur.
 Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android lytter CollabRater selv med din egen nøgle (GPT-OSS, ChatGPT). Den virksomhed laver lyden om til ord. Nøglen til GPT-OSS er gratis. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
 ## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
 Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.

@@ -351,6 +351,7 @@ Isto funciona no Android, iPhone, iPad, Mac e Windows. Não funciona no Linux.
 1. Toca em Conversar, por baixo da caixa de mensagem.
 2. Diz o que queres. Quando paras de falar, é enviado.
 3. As IA respondem em voz alta, cada uma com a sua própria voz. Depois é outra vez a tua vez.
+No Android também podes interromper: começa a falar, e a IA para e ouve. Para isso, o microfone fica ligado até terminares a conversa. Em qualquer dispositivo podes tocar no microfone enquanto uma IA fala. Ela para, e é a tua vez.
 Para acabares, toca em Terminar a conversa, ou não digas nada quando for a tua vez. Cada palavra também fica escrita no chat. No Android, o CollabRater ouve sozinho, com a tua própria chave (GPT-OSS, Mistral, ChatGPT). Essa empresa transforma o som em palavras. A chave do GPT-OSS é gratuita. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
 ## Ligar o Google Drive, o Google Docs, o Google Calendar, o OneDrive e o GitHub
 Toca no mais ao lado da caixa de mensagem e depois em Ligações. Também estão no menu, em Ferramentas. Toca numa e depois em Abrir. Abre-se na tua própria conta. O CollabRater nunca inicia sessão nela.

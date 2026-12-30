@@ -3,6 +3,7 @@ The full list is the git history of the branch next-build.
 
 ## Dec 29, 2026, evening. Branch regions
 - Calls: Carl's seven world regions. The server sees which continent someone is on and hands out that region's relays, with Cloudflare's behind them. Tested on the server. No region has a relay of its own yet, so all use Cloudflare's. Carl's example.org addresses belong to nobody and are refused. His sfuEndpoint is left out until calls with more than 4 people are built.
+- Talk: the user can cut in while an AI speaks, from Carl's turn-taking (app/lib/duplex.dart). The AI stops, the user's words are the next message, and the AIs are told how much of the answer was heard. By voice on Android devices with an echo filter, and with a tap on the microphone on every device that has Talk. NOT tried on a device yet.
 - AI list: regions are a fixed list, and South America, Africa and Oceania are new, in 33 languages. Not yet tried in Flutter or on a device.
 - Sabiá from Brazil (Maritaca AI) is in the paid list. Its address is from the company's papers and has not been tried yet.
 - Africa and Oceania have no AI in the list yet, so they do not show.

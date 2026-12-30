@@ -351,6 +351,7 @@ To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Li
 1. Tapni Pogovor pod poljem za sporočilo.
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
+V Androidu lahko tudi prekineš: preprosto začni govoriti in UI utihne ter posluša. Zato mikrofon ostane vklopljen, dokler pogovora ne končaš. Na vsaki napravi se lahko dotakneš mikrofona, medtem ko UI govori. Utihne in na vrsti si ti.
 Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.

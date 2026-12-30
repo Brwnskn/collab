@@ -351,6 +351,7 @@ Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarboj
 1. Pieskaries Runāt zem ziņas lauka.
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
+Android ierīcē vari arī pārtraukt: vienkārši sāc runāt, un MI apklust un klausās. Tāpēc mikrofons paliek ieslēgts, līdz tu beidz sarunu. Jebkurā ierīcē vari pieskarties mikrofonam, kamēr MI runā. Tas apklust, un ir tava kārta.
 Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.

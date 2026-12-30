@@ -351,6 +351,7 @@ To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Lin
 1. Dotknij Rozmowa głosowa pod polem wiadomości.
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
+Na Androidzie możesz też przerwać: po prostu zacznij mówić, a AI przestanie i posłucha. Dlatego mikrofon jest włączony, dopóki nie zakończysz rozmowy. Na każdym urządzeniu możesz dotknąć mikrofonu, gdy AI mówi. Przestanie i będzie twoja kolej.
 Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
