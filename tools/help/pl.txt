@@ -56,6 +56,8 @@ Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój
 ## Czym jest Okrągły stół
 Okrągły stół to ty i do trzech AI w jednej rozmowie. Ty jesteś gospodarzem, więc zawsze masz swoje miejsce i decydujesz, kto jeszcze przy nim siedzi.
 Otwórz menu po lewej, aby zobaczyć, kto jest przy stole. Dotknij Okrągły stół, aby otworzyć lub zamknąć listę. Liczba obok pokazuje, ile z trzech miejsc dla AI jest zajętych.
+Widać tam tylko nazwy folderów, na przykład Narzędzia i Więcej. Otwarty jest jeden naraz, w miejscu twoich AI. Zamknij go albo zostaw na chwilę, a twoje AI wrócą.
+Gdy AI jest więcej niż trzy, na dużym ekranie siedzą dookoła ciebie, a litery są trochę mniejsze.
 Na komputerze lub tablecie trzymanym poziomo menu jest po lewej, czat pośrodku, a ukończona praca po prawej.
 ## Małe ekrany
 Na małym telefonie albo gdy telefon jest trzymany poziomo, widać jeden ekran naraz. Otwarcie jednego zamyka poprzedni.
@@ -168,6 +170,7 @@ Dotknij swojej wiadomości, aby zobaczyć Kopiuj i Zmień i zapytaj ponownie.
 Twoje wiadomości trafiają do każdej AI przy stole. Aby zapytać tylko jedną, dotknij jej ramki nad rozmową. Wtedy odpowiada tylko ta AI. Dotknij ramki jeszcze raz, aby wrócić do wszystkich. To nie jest prywatne: inne AI nadal mogą czytać, co tam piszesz. Aby rozmawiać tylko z jedną AI, użyj Prywatnie.
 ## Dodawanie pliku
 Dotknij przycisku plus obok pola wiadomości. Wybierz Aparat, Zdjęcia, Wideo lub Pliki. Plik może mieć do 10 MB, a film do 14 MB. Źródła w tym samym menu pokazują każdy plik dodany do tego czatu, więc możesz użyć go ponownie. CollabRater czyta tekst, kod, Word, Excel, PDF i obrazy. Darmowe AI czytają tekst, kod, Word i Excel. Obrazy wymagają płatnej AI na własnym kluczu, tak samo pliki PDF. Perplexity czyta obrazy, ale nie pliki PDF.
+GIF w tym samym menu znajduje ruchome obrazki, których już używasz, albo jeden z twojego urządzenia.
 ## Dołączanie filmu
 1. Dotknij przycisku plus obok pola wiadomości i wybierz Wideo.
 2. Wybierz film ze swojego urządzenia. Może mieć do 14 MB. Jeśli jest większy, najpierw przytnij go w edytorze wideo.
@@ -307,6 +310,7 @@ Jeśli nic nie zrobisz, zamknie się. Twoja praca zawsze zostaje zachowana i nic
 Dotykanie, przewijanie lub pisanie zaczyna 30 sekund od nowa. Okno otwarte przez ciebie nigdy nie zamyka się samo. Aby zmienić czas, otwórz Ustawienia i znajdź Zarządzanie oknami. Możesz wybrać od 10 sekund do 30 minut.
 ## Źródła
 Źródła to dodane przez ciebie pliki i to, co AI mają zapamiętać na twoją prośbę. Na ekranach większych niż 8 cali są wymienione pod gotowymi pracami. Gdy gotowych prac jest więcej niż pięć, ustępują im miejsca. Na każdym urządzeniu wszystkie są pod przyciskiem plus.
+Nad gotowymi pracami cztery przyciski otwierają: Źródła, Ostatnie czaty, Galeria i Wspólny plan.
 ## Narzędzia
 Narzędzia kładziesz na tablicy, gdy ich potrzebujesz. Otwórz menu i dotknij Narzędzia. Dotknij jednego, aby umieścić je na tablicy, i dotknij jego X, aby je zdjąć.
 Na liście są edytor tekstu, mikser, edytor dźwięku, edytor wideo oraz przyciski do rozmów wideo przez Google Meet, Microsoft Teams i Zoom.

@@ -56,6 +56,8 @@ L-ebda AI ma jmexxi l-mejda. Kull wieħed jirrispondi, u tiddeċiedi int.
 ## X’inhi l-Mejda tonda
 Il-Mejda tonda hija int u sa tliet IA f’konversazzjoni waħda. Int l-ospitant, għalhekk dejjem għandek postok u int tiddeċiedi min aktar joqgħod hemm.
 Iftaħ il-menu fuq ix-xellug biex tara min qiegħed fuq il-mejda. Agħfas Mejda tonda biex tiftaħ jew tagħlaq il-lista. In-numru ħdejha juri kemm mit-tliet postijiet tal-IA huma meħuda.
+Hemmhekk jidhru biss l-ismijiet tal-folders, bħal Għodod u Aktar. Tinfetaħ waħda kull darba, minflok l-IA tiegħek. Agħlaqha jew ħalliha għal ftit, u l-IA tiegħek jerġgħu lura.
+B’aktar minn tliet IA, fuq skrin kbir joqogħdu madwarek kollok, u l-ittri jiċkienu ftit.
 Fuq kompjuter, jew tablet miżmum mimdud, il-menu qiegħed fuq ix-xellug, iċ-chat fin-nofs u x-xogħol lest tiegħek fuq il-lemin.
 ## Skrins żgħar
 Fuq telefown żgħir, jew bit-telefown mimdud, tidher skrin waħda kull darba. Meta tiftaħ waħda, tingħalaq dik ta’ qabilha.
@@ -168,6 +170,7 @@ Agħfas fuq messaġġ tiegħek biex tara Ikkopja u Ibdel u erġa’ staqsi.
 Il-messaġġi tiegħek imorru għand kull IA fuq il-mejda. Biex tistaqsi lil waħda biss, agħfas fuq il-kaxxa tagħha fuq il-konversazzjoni. Imbagħad tirrispondi biss dik l-IA. Erġa’ agħfas fuq il-kaxxa biex terġa’ tkellem lil kulħadd. Dan mhuwiex privat: l-IA l-oħra xorta jistgħu jaqraw dak li tikteb hemm. Biex titkellem ma’ IA waħda waħedha, uża Privat.
 ## Żid fajl
 Agħfas il-buttuna plus ħdejn il-kaxxa tal-messaġġ. Agħżel Kamera, Ritratti, Vidjow jew Fajls. Fajl jista’ jkun sa 10 MB, u vidjow sa 14 MB. Sorsi, fl-istess menu, juri kull fajl li żidt ma’ din iċ-chat, biex tkun tista’ terġa’ tużah. CollabRater jaqra test, kodiċi, Word, Excel, PDF u stampi. L-IA b’xejn jaqraw test, kodiċi, Word u Excel. L-istampi jeħtieġu IA mħallsa biċ-ċavetta tiegħek stess, u l-PDFs ukoll. Perplexity taqra stampi iżda mhux PDFs.
+GIF, fl-istess menu, isib stampi jiċċaqilqu li diġà użajt, jew waħda fuq l-apparat tiegħek.
 ## Ehmeż vidjow
 1. Agħfas il-buttuna plus ħdejn il-kaxxa tal-messaġġ u agħżel Vidjow.
 2. Agħżel vidjow mill-apparat tiegħek. Jista’ jkun sa 14 MB. Jekk tiegħek ikun akbar, l-ewwel qassru fl-editur tal-vidjow.
@@ -306,6 +309,7 @@ Jekk ma tagħmel xejn, tingħalaq. Xogħlok dejjem jinżamm, u xejn ma jieqaf ja
 Jekk tmiss, tiskrollja jew tikteb, it-30 sekonda jerġgħu jibdew. Tieqa li tiftaħ int qatt ma tingħalaq waħedha. Biex tibdel il-ħin, iftaħ is-Settings u sib Ġestjoni tat-twieqi. Tista’ tagħżel minn 10 sekondi sa 30 minuta.
 ## Sorsi
 Is-sorsi huma l-fajls li żżid u l-affarijiet li tgħid lill-IA jiftakru. Fuq skrins akbar minn 8 pulzieri huma elenkati taħt ix-xogħol lest tiegħek. Meta jkollok aktar minn ħames xogħlijiet lesti, jitwarrbu. Fuq kull apparat, il-buttuna plus fiha kollha.
+Fuq ix-xogħol lest, erba’ buttuni jiftħu Sorsi, Chats riċenti, Gallerija u Pjan komuni.
 ## Għodod
 L-għodod huma affarijiet li tpoġġi fuq il-bord meta jkollok bżonnhom. Iftaħ il-menu u agħfas Għodod. Agħfas fuq wieħed biex tpoġġih fuq il-bord, u l-X tiegħu biex twarrbu.
 Il-lista fiha l-editur tat-test, il-mikser, l-editur tal-ħoss, l-editur tal-vidjow, u buttuni għal sejħiet bil-vidjow b’Google Meet, Microsoft Teams u Zoom.

@@ -56,6 +56,8 @@ Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadre
 ## Mis on Ümarlaud
 Ümarlaud oled sina ja kuni kolm TI-d ühes vestluses. Sina oled võõrustaja, nii et sul on alati koht ja sina otsustad, kes veel laua taga istub.
 Ava vasakul olev menüü, et näha, kes on laua taga. Puuduta Ümarlaud, et loendit avada või sulgeda. Selle kõrval olev arv näitab, mitu kolmest TI kohast on võetud.
+Seal on näha ainult kaustade nimed, näiteks Tööriistad ja Veel. Korraga on lahti üks, sinu TI-de asemel. Sulge see või jäta mõneks ajaks rahule ja sinu TI-d on tagasi.
+Kui TI-sid on üle kolme, istuvad nad suurel ekraanil sinu ümber ja kiri läheb veidi väiksemaks.
 Arvutis või külili hoitavas tahvlis on menüü vasakul, vestlus keskel ja sinu valmis töö paremal.
 ## Väikesed ekraanid
 Väikeses telefonis või külili hoitud telefonis on korraga näha üks vaade. Kui avad ühe, sulgub eelmine.
@@ -168,6 +170,7 @@ Puuduta oma sõnumit, et näha Kopeeri ja Muuda ja küsi uuesti.
 Sinu sõnumid lähevad igale laua taga olevale TI-le. Et küsida ainult ühelt, puuduta tema kasti vestluse kohal. Siis vastab ainult see TI. Puuduta kasti uuesti, et pöörduda taas kõigi poole. See ei ole privaatne: teised TI-d saavad ikka lugeda, mida sa sinna kirjutad. Et rääkida ainult ühe TI-ga, kasuta nuppu Privaatne.
 ## Lisa fail
 Puuduta sõnumivälja kõrval plussnuppu. Vali Kaamera, Fotod, Video või Failid. Fail võib olla kuni 10 MB ja video kuni 14 MB. Samas menüüs olev Allikad näitab kõiki sellesse vestlusse lisatud faile, nii et saad neid uuesti kasutada. CollabRater loeb teksti, koodi, Wordi, Exceli ja PDF-i faile ning pilte. Tasuta TI-d loevad teksti, koodi, Wordi ja Excelit. Piltide jaoks on vaja tasulist TI-d sinu enda võtmega ja sama kehtib PDF-ide kohta. Perplexity loeb pilte, kuid mitte PDF-e.
+GIF samas menüüs leiab liikuvad pildid, mida oled juba kasutanud, või mõne sinu seadmest.
 ## Lisa video
 1. Puuduta sõnumivälja kõrval plussnuppu ja vali Video.
 2. Vali video oma seadmest. See võib olla kuni 14 MB. Kui sinu video on suurem, lõika seda enne videoredaktoris.
@@ -307,6 +310,7 @@ Kui sa ei tee midagi, siis see sulgub. Sinu töö on alati salvestatud ja miski 
 Puudutamine, kerimine või kirjutamine alustab 30 sekundit otsast. Aken, mille avad ise, ei sulgu kunagi iseenesest. Aja muutmiseks ava Seaded ja otsi üles Akende haldus. Valida saad 10 sekundist 30 minutini.
 ## Allikad
 Allikad on failid, mida lisad, ja asjad, mida palud TI-del meeles pidada. Suurematel kui 8-tollistel ekraanidel on need loetletud sinu valmis tööde all. Kui valmis töid on üle viie, tõmbuvad allikad eest ära. Igas seadmes on need kõik plussnupu all.
+Valmis tööde kohal avavad neli nuppu Allikad, Hiljutised vestlused, Galerii ja Ühine plaan.
 ## Tööriistad
 Tööriistad on asjad, mille paned tahvlile, kui neid vajad. Ava menüü ja puuduta Tööriistad. Puuduta mõnda, et see tahvlile panna, ja selle X-i, et see ära panna.
 Loendis on tekstiredaktor, mikser, heliredaktor, videoredaktor ning nupud Google Meeti, Microsoft Teamsi ja Zoomi videokõnedeks.

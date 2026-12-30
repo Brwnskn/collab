@@ -56,6 +56,8 @@ Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj t
 ## Co je Kulatý stůl
 Kulatý stůl jsi ty a až tři AI v jednom rozhovoru. Ty jsi hostitel, takže máš vždy své místo a rozhoduješ, kdo další tam sedí.
 Otevři nabídku vlevo a uvidíš, kdo je u stolu. Klepnutím na Kulatý stůl seznam otevřeš nebo zavřeš. Číslo vedle ukazuje, kolik ze tří míst pro AI je obsazených.
+Jsou tam vidět jen názvy složek, například Nástroje a Více. Otevřená je vždy jen jedna, na místě tvých AI. Zavři ji nebo ji chvíli nech být a tvoje AI jsou zpět.
+Když je AI víc než tři, sedí na velké obrazovce všude kolem tebe a písmo se trochu zmenší.
 Na počítači nebo tabletu drženém na šířku je nabídka vlevo, chat uprostřed a hotová práce vpravo.
 ## Malé obrazovky
 Na malém telefonu, nebo když ho držíš na šířku, se ukazuje vždy jen jedna obrazovka. Otevřením další se předchozí zavře.
@@ -168,6 +170,7 @@ Klepni na svou zprávu a uvidíš Kopírovat a Upravit a zeptat se znovu.
 Tvoje zprávy dostává každá AI u stolu. Chceš-li se zeptat jen jedné, klepni na její rámeček nad rozhovorem. Pak odpoví jen ona. Dalším klepnutím na rámeček se vrátíš ke všem. Tohle není soukromé: ostatní AI si pořád mohou přečíst, co tam píšeš. Chceš-li mluvit jen s jednou AI, použij Soukromě.
 ## Přidání souboru
 Klepni na tlačítko plus vedle pole zprávy. Vyber Fotoaparát, Fotky, Video nebo Soubory. Soubor může mít až 10 MB a video až 14 MB. Zdroje ve stejné nabídce ukazují každý soubor přidaný do tohoto chatu, takže ho můžeš použít znovu. CollabRater čte text, kód, Word, Excel, PDF a obrázky. AI zdarma čtou text, kód, Word a Excel. Obrázky potřebují placenou AI na tvém vlastním klíči a PDF také. Perplexity čte obrázky, ale ne PDF.
+GIF ve stejné nabídce najde pohyblivé obrázky, které už jsi použil, nebo některý ve tvém zařízení.
 ## Připojení videa
 1. Klepni na tlačítko plus vedle pole zprávy a zvol Video.
 2. Vyber video ze svého zařízení. Může mít až 14 MB. Je-li větší, nejdřív ho zkrať v editoru videa.
@@ -307,6 +310,7 @@ Když neuděláš nic, zavře se. Tvoje práce se vždy uchová a nic nepřestan
 Dotyk, posouvání nebo psaní spustí 30 sekund znovu. Okno, které otevřeš ty, se nikdy nezavře samo. Chceš-li čas změnit, otevři Nastavení a najdi Správa oken. Můžeš vybrat od 10 sekund do 30 minut.
 ## Zdroje
 Zdroje jsou soubory, které přidáš, a to, co si mají AI podle tebe pamatovat. Na obrazovkách větších než 8 palců jsou uvedené pod hotovými pracemi. Když je hotových prací víc než pět, ustoupí stranou. Na každém zařízení je všechny najdeš pod tlačítkem plus.
+Nad hotovou prací otevírají čtyři tlačítka Zdroje, Nedávné chaty, Galerie a Společný plán.
 ## Nástroje
 Nástroje si dáváš na tabuli, když je potřebuješ. Otevři nabídku a klepni na Nástroje. Klepnutím nástroj přeneseš na tabuli a klepnutím na jeho X ho odebereš.
 V seznamu jsou textový editor, mixážní pult, editor zvuku, editor videa a tlačítka pro videohovory přes Google Meet, Microsoft Teams a Zoom.

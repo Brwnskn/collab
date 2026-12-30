@@ -56,6 +56,8 @@ Egyik MI sem vezeti az asztalt. Mindegyik válaszol, és te döntesz.
 ## Mi a Kerekasztal
 A Kerekasztal te és legfeljebb három MI egyetlen beszélgetésben. Te vagy a házigazda, ezért mindig van helyed, és te döntöd el, ki ül még az asztalhoz.
 Nyisd meg a bal oldali menüt, és látod, ki van az asztalnál. A lista megnyitásához vagy bezárásához koppints a Kerekasztal szóra. A mellette lévő szám azt mutatja, hogy a három MI-helyből mennyi foglalt.
+Ott csak a mappák neve látszik, például Eszközök és Több. Egyszerre egy van nyitva, az MI-k helyén. Zárd be, vagy hagyd békén egy ideig, és visszajönnek az MI-k.
+Háromnál több MI esetén nagy képernyőn körülötted ülnek, és a betűk kicsit kisebbek lesznek.
 Számítógépen vagy fektetve tartott táblagépen a menü balra, a csevegés középen, a kész munkád pedig jobbra van.
 ## Kis képernyők
 Kis telefonon vagy elfordított telefonon egyszerre egy képernyő látszik. Ha megnyitsz egyet, az előző bezárul.
@@ -168,6 +170,7 @@ Koppints egy saját üzenetedre, és megjelenik ez a kettő: Másolás és Módo
 Az üzeneteid az asztalnál ülő összes MI-hez eljutnak. Ha csak egyet kérdeznél, koppints a dobozára a beszélgetés felett. Ekkor csak az az MI válaszol. Koppints újra a dobozra, ha megint mindenkihez szólnál. Ez nem privát: a többi MI továbbra is elolvashatja, amit oda írsz. Ha csak egy MI-vel beszélnél, használd a Privát gombot.
 ## Fájl hozzáadása
 Koppints az üzenetmező melletti plusz gombra. Válaszd a Kamera, a Fotók, a Videó vagy a Fájlok lehetőséget. Egy fájl legfeljebb 10 MB, egy videó legfeljebb 14 MB lehet. Ugyanebben a menüben a Források felsorolja az összes fájlt, amelyet ehhez a csevegéshez adtál, így újra használhatod őket. A CollabRater szöveget, kódot, Wordöt, Excelt, PDF-et és képeket olvas. Az ingyenes MI-k szöveget, kódot, Wordöt és Excelt olvasnak. A képekhez fizetős MI kell a saját kulcsoddal, és a PDF-ekhez is. A Perplexity képeket olvas, PDF-et nem.
+A GIF ugyanebben a menüben megtalálja a már használt mozgóképeket, vagy egyet az eszközödön.
 ## Videó csatolása
 1. Koppints az üzenetmező melletti plusz gombra, és válaszd a Videó lehetőséget.
 2. Válassz egy videót az eszközödről. Legfeljebb 14 MB lehet. Ha a tiéd nagyobb, előbb vágd meg a videószerkesztőben.
@@ -307,6 +310,7 @@ Ha nem teszel semmit, bezárul. A munkád mindig el van mentve, és semmi sem ha
 Érintés, görgetés vagy gépelés újraindítja a 30 másodpercet. Az az ablak, amelyet te nyitsz meg, soha nem zárul be magától. Az idő módosításához nyisd meg a Beállításokat, és keresd meg az Ablakok kezelése részt. 10 másodperctől 30 percig választhatsz.
 ## Források
 A források az általad hozzáadott fájlok és azok a dolgok, amelyeket az MI-kkel megjegyeztetsz. 8 hüvelyknél nagyobb képernyőn a kész munkáid alatt vannak felsorolva. Ha ötnél több kész munkád van, félrehúzódnak. A plusz gombban minden eszközön mind megtalálható.
+A kész munkák fölött négy gomb nyitja meg ezeket: Források, Legutóbbi csevegések, Galéria és Közös terv.
 ## Eszközök
 Az eszközöket akkor teszed a táblára, amikor szükséged van rájuk. Nyisd meg a menüt, és koppints az Eszközök pontra. Koppints az egyikre, hogy a táblára kerüljön, és az X-ére, ha eltennéd.
 A listán a szövegszerkesztő, a keverőpult, a hangszerkesztő, a videószerkesztő, valamint a Google Meet, a Microsoft Teams és a Zoom videóhívásgombjai szerepelnek.

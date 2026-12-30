@@ -56,6 +56,8 @@ Nijedan AI ne vodi stol. Svaki odgovara, a ti odlučuješ.
 ## Što je Okrugli stol
 Okrugli stol čine ti i do tri AI u jednom razgovoru. Ti si domaćin pa uvijek imaš mjesto i odlučuješ tko još sjedi za stolom.
 Otvori izbornik lijevo da vidiš tko je za stolom. Dodirni Okrugli stol da otvoriš ili zatvoriš popis. Broj pokraj njega pokazuje koliko je od tri mjesta za AI zauzeto.
+Ondje se vide samo nazivi mapa, na primjer Alati i Više. Otvorena je uvijek samo jedna, na mjestu tvojih AI. Zatvori je ili je pusti neko vrijeme i tvoji su AI opet tu.
+Kad je AI više od tri, na velikom zaslonu sjede svuda oko tebe, a slova su malo manja.
 Na računalu ili tabletu okrenutom vodoravno izbornik je lijevo, razgovor u sredini, a tvoj završeni rad desno.
 ## Mali zasloni
 Na malom telefonu ili kad je telefon položen, vidi se jedan po jedan zaslon. Kad otvoriš jedan, prethodni se zatvara.
@@ -168,6 +170,7 @@ Dodirni svoju poruku da vidiš Kopiraj i Promijeni i pitaj ponovno.
 Tvoje poruke idu svakoj AI za stolom. Da pitaš samo jednu, dodirni njezin okvir iznad razgovora. Tada odgovara samo ta AI. Ponovno dodirni okvir da se vratiš na sve. Ovo nije privatno: ostale AI i dalje mogu čitati što ondje pišeš. Da razgovaraš samo s jednom AI, upotrijebi Privatno.
 ## Dodaj datoteku
 Dodirni gumb plus pokraj polja za poruku. Odaberi Kamera, Fotografije, Videozapis ili Datoteke. Datoteka može imati do 10 MB, a videozapis do 14 MB. Izvori, u istom izborniku, prikazuju svaku datoteku dodanu u ovaj razgovor, pa je možeš upotrijebiti ponovno. CollabRater čita tekst, kod, Word, Excel, PDF i slike. Besplatne AI čitaju tekst, kod, Word i Excel. Slike trebaju plaćenu AI s tvojim vlastitim ključem, a isto vrijedi i za PDF-ove. Perplexity čita slike, ali ne i PDF-ove.
+GIF u istom izborniku pronalazi pokretne slike koje si već koristio ili neku na tvom uređaju.
 ## Priloži videozapis
 1. Dodirni gumb plus pokraj polja za poruku i odaberi Videozapis.
 2. Odaberi videozapis sa svojeg uređaja. Može imati do 14 MB. Ako je tvoj veći, najprije ga skrati u uređivaču videa.
@@ -307,6 +310,7 @@ Ako ništa ne učiniš, zatvara se. Tvoj rad uvijek ostaje sačuvan i ništa ne 
 Dodirivanje, pomicanje ili pisanje ponovno pokreće 30 sekundi. Prozor koji ti otvoriš nikad se ne zatvara sam. Da promijeniš vrijeme, otvori Postavke i potraži Upravljanje prozorima. Možeš odabrati od 10 sekundi do 30 minuta.
 ## Izvori
 Izvori su datoteke koje dodaš i ono što kažeš AI da zapamte. Na zaslonima većima od 8 inča navedeni su ispod tvojih gotovih radova. Kad je gotovih radova više od pet, sklone se u stranu. Na svakom uređaju gumb plus ima ih sve.
+Iznad gotovih radova četiri gumba otvaraju Izvori, Nedavni razgovori, Galerija i Zajednički plan.
 ## Alati
 Alate stavljaš na ploču kad ti trebaju. Otvori izbornik i dodirni Alati. Dodirni jedan da ga staviš na ploču, a njegov X da ga makneš.
 Na popisu su uređivač teksta, mikser, uređivač zvuka, uređivač videa i gumbi za videopozive uslugama Google Meet, Microsoft Teams i Zoom.

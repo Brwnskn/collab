@@ -56,6 +56,8 @@ Neviens MI nevada galdu. Katrs atbild, un tu izlem.
 ## Kas ir Apaļais galds
 Apaļais galds ir tu un līdz trim MI vienā sarunā. Namatēvs esi tu, tāpēc tev vienmēr ir vieta un tu izlem, kas vēl sēž pie galda.
 Atver izvēlni kreisajā pusē, lai redzētu, kas ir pie galda. Pieskaries Apaļais galds, lai atvērtu vai aizvērtu sarakstu. Skaitlis tam blakus rāda, cik no trim MI vietām ir aizņemtas.
+Tur redzami tikai mapju nosaukumi, piemēram, Rīki un Vairāk. Vienlaikus atvērta ir viena, tavu MI vietā. Aizver to vai kādu laiku neaiztiec, un tavi MI atgriežas.
+Ja MI ir vairāk nekā trīs, lielā ekrānā tie sēž tev visapkārt, un burti kļūst mazliet mazāki.
 Datorā vai horizontāli turētā planšetē izvēlne ir pa kreisi, čats vidū un tavs pabeigtais darbs pa labi.
 ## Mazi ekrāni
 Mazā tālrunī vai tālrunī, kas pagriezts sāniski, vienlaikus redzams viens skats. Atverot vienu, iepriekšējais aizveras.
@@ -168,6 +170,7 @@ Pieskaries savai ziņai, lai redzētu Kopēt un Mainīt un jautāt vēlreiz.
 Tavas ziņas nonāk pie katra MI pie galda. Lai jautātu tikai vienam, pieskaries tā lodziņam virs sarunas. Tad atbild tikai šis MI. Pieskaries lodziņam vēlreiz, lai atkal uzrunātu visus. Tas nav privāti: citi MI joprojām var izlasīt, ko tur raksti. Lai runātu tikai ar vienu MI, izmanto Privāti.
 ## Pievieno failu
 Pieskaries pluszīmes pogai blakus ziņas laukam. Izvēlies Kamera, Fotoattēli, Video vai Faili. Fails var būt līdz 10 MB, bet video līdz 14 MB. Tajā pašā izvēlnē Avoti rāda katru šim čatam pievienoto failu, tāpēc vari to izmantot atkārtoti. CollabRater lasa tekstu, kodu, Word, Excel, PDF un attēlus. Bezmaksas MI lasa tekstu, kodu, Word un Excel. Attēliem vajag maksas MI ar tavu paša atslēgu, tāpat arī PDF. Perplexity lasa attēlus, bet ne PDF.
+GIF tajā pašā izvēlnē atrod kustīgos attēlus, ko jau esi lietojis, vai kādu tavā ierīcē.
 ## Pievieno video
 1. Pieskaries pluszīmes pogai blakus ziņas laukam un izvēlies Video.
 2. Izvēlies video no savas ierīces. Tas var būt līdz 14 MB. Ja tavējais ir lielāks, vispirms apgriez to video redaktorā.
@@ -307,6 +310,7 @@ Ja neko nedari, tas aizveras. Tavs darbs vienmēr ir saglabāts, un nekas nepār
 Pieskāriens, ritināšana vai rakstīšana 30 sekundes sāk no jauna. Logs, ko atver tu, nekad neaizveras pats. Lai mainītu laiku, atver Iestatījumi un atrodi Logu pārvaldība. Vari izvēlēties no 10 sekundēm līdz 30 minūtēm.
 ## Avoti
 Avoti ir faili, ko pievieno, un lietas, ko lūdz MI atcerēties. Ekrānos, kas lielāki par 8 collām, tie ir uzskaitīti zem taviem pabeigtajiem darbiem. Kad pabeigto darbu ir vairāk nekā pieci, avoti tiek paslēpti. Jebkurā ierīcē tie visi ir pluszīmes pogā.
+Virs pabeigtajiem darbiem četras pogas atver: Avoti, Nesenās sarunas, Galerija un Kopīgais plāns.
 ## Rīki
 Rīkus novieto uz tāfeles, kad tie vajadzīgi. Atver izvēlni un pieskaries Rīki. Pieskaries kādam, lai to novietotu uz tāfeles, un tā X, lai to noliktu.
 Sarakstā ir teksta redaktors, mikseris, skaņas redaktors, video redaktors un pogas Google Meet, Microsoft Teams un Zoom videozvaniem.

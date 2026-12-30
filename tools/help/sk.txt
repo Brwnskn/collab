@@ -56,6 +56,8 @@ Nainštaluj tam CollabRater, zvoľ Účet už mám a zadaj ten istý e-mail. Tvo
 ## Čo je Okrúhly stôl
 Okrúhly stôl si ty a najviac tri AI v jednom rozhovore. Ty si hostiteľ, takže máš vždy svoje miesto a rozhoduješ, kto ďalší tam sedí.
 Otvor ponuku vľavo a uvidíš, kto je pri stole. Ťuknutím na Okrúhly stôl zoznam otvoríš alebo zavrieš. Číslo vedľa ukazuje, koľko z troch miest pre AI je obsadených.
+Vidno tam len názvy priečinkov, napríklad Nástroje a Viac. Otvorený je vždy len jeden, na mieste tvojich AI. Zavri ho alebo ho chvíľu nechaj tak a tvoje AI sú späť.
+Keď je AI viac ako tri, na veľkej obrazovke sedia všade okolo teba a písmo sa trochu zmenší.
 V počítači alebo na tablete držanom na šírku je ponuka vľavo, čet v strede a hotová práca vpravo.
 ## Malé obrazovky
 Na malom telefóne, alebo keď ho držíš na šírku, sa ukazuje vždy iba jedna obrazovka. Otvorením ďalšej sa predošlá zavrie.
@@ -168,6 +170,7 @@ Píš do poľa správy a ťukni na Odoslať. Na počítači Enter odosiela a Shi
 Tvoje správy dostáva každá AI pri stole. Ak sa chceš opýtať iba jednej, ťukni na jej rámček nad rozhovorom. Potom odpovie iba ona. Ďalším ťuknutím na rámček sa vrátiš ku všetkým. Toto nie je súkromné: ostatné AI si stále môžu prečítať, čo tam píšeš. Ak chceš hovoriť iba s jednou AI, použi Súkromne.
 ## Pridanie súboru
 Ťukni na tlačidlo plus vedľa poľa správy. Vyber Fotoaparát, Fotky, Video alebo Súbory. Súbor môže mať najviac 10 MB a video najviac 14 MB. Zdroje v tej istej ponuke ukazujú každý súbor pridaný do tohto četu, takže ho môžeš použiť znova. CollabRater číta text, kód, Word, Excel, PDF a obrázky. Bezplatné AI čítajú text, kód, Word a Excel. Obrázky potrebujú platenú AI na tvojom vlastnom kľúči a PDF tiež. Perplexity číta obrázky, ale nie PDF.
+GIF v tej istej ponuke nájde pohyblivé obrázky, ktoré si už použil, alebo niektorý v tvojom zariadení.
 ## Pripojenie videa
 1. Ťukni na tlačidlo plus vedľa poľa správy a zvoľ Video.
 2. Vyber video zo svojho zariadenia. Môže mať najviac 14 MB. Ak je väčšie, najprv ho skráť v editore videa.
@@ -307,6 +310,7 @@ Keď neurobíš nič, zavrie sa. Tvoja práca sa vždy uchová a nič neprestane
 Dotyk, posúvanie alebo písanie spustí 30 sekúnd odznova. Okno, ktoré otvoríš ty, sa nikdy nezavrie samo. Ak chceš čas zmeniť, otvor Nastavenia a nájdi Správa okien. Môžeš vybrať od 10 sekúnd do 30 minút.
 ## Zdroje
 Zdroje sú súbory, ktoré pridáš, a to, čo si majú AI podľa teba pamätať. Na obrazovkách väčších ako 8 palcov sú uvedené pod hotovými prácami. Keď je hotových prác viac ako päť, ustúpia nabok. Na každom zariadení ich všetky nájdeš pod tlačidlom plus.
+Nad hotovou prácou otvárajú štyri tlačidlá Zdroje, Nedávne čety, Galéria a Spoločný plán.
 ## Nástroje
 Nástroje si dávaš na tabuľu, keď ich potrebuješ. Otvor ponuku a ťukni na Nástroje. Ťuknutím nástroj prenesieš na tabuľu a ťuknutím na jeho X ho odstrániš.
 V zozname sú textový editor, mixážny pult, editor zvuku, editor videa a tlačidlá na videohovory cez Google Meet, Microsoft Teams a Zoom.

@@ -56,6 +56,8 @@ Keine KI leitet den Tisch. Jede antwortet, und du entscheidest.
 ## Den Runden Tisch verstehen
 Am Runden Tisch sitzt du mit bis zu drei KIs in einem Gespräch. Du bist Gastgeber. Du hast deshalb immer einen Platz und entscheidest, wer sonst noch dort sitzt.
 Öffne links das Menü, um zu sehen, wer am Tisch sitzt. Tippe auf „Runder Tisch“, um die Liste zu öffnen oder zu schließen. Die Zahl daneben zeigt, wie viele der drei KI-Plätze belegt sind.
+Dort stehen nur die Namen der Ordner, etwa Zusätze und Mehr. Es ist immer nur einer offen, an der Stelle deiner KIs. Schließt du ihn oder lässt ihn eine Weile in Ruhe, sind deine KIs wieder da.
+Bei mehr als drei KIs sitzen sie auf einem großen Bildschirm rund um dich, und die Schrift wird etwas kleiner.
 Am Computer oder auf einem quer gehaltenen Tablet ist links das Menü, in der Mitte der Chat und rechts deine fertige Arbeit.
 ## Kleine Bildschirme
 Auf einem kleinen Handy, oder wenn du das Handy quer hältst, siehst du immer nur einen Bildschirm. Öffnest du einen, schließt sich der vorige.
@@ -167,6 +169,7 @@ Tippe auf eine eigene Nachricht, dann siehst du „Kopieren“ und „Ändern un
 Deine Nachrichten gehen an alle KIs am Tisch. Um nur eine zu fragen, tippe über dem Gespräch auf ihr Feld. Dann antwortet nur sie. Tippe noch einmal darauf, um wieder alle zu fragen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
 ## Eine Datei hinzufügen
 Tippe auf die Plustaste neben dem Nachrichtenfeld. Wähle Kamera, Fotos, Video oder Dateien. Eine Datei darf bis 10 MB groß sein, ein Video bis 14 MB. „Quellen“ im selben Menü zeigt alle Dateien, die du zu diesem Chat hinzugefügt hast. So kannst du eine noch einmal verwenden. CollabRater liest Text, Code, Word, Excel, PDF und Bilder. Die kostenlosen KIs lesen Text, Code, Word und Excel. Bilder und PDFs brauchen eine bezahlte KI über deinen eigenen Schlüssel. Perplexity liest Bilder, aber keine PDFs.
+GIF, im selben Menü, findet bewegte Bilder, die du schon benutzt hast, oder eines auf deinem Gerät.
 ## Ein Video anhängen
 1. Tippe auf die Plustaste neben dem Nachrichtenfeld und wähle „Video“.
 2. Such ein Video auf deinem Gerät aus. Es darf bis 14 MB groß sein. Ist deines größer, schneide es vorher im Video-Editor.
@@ -305,6 +308,7 @@ Wenn du nichts tust, schließt es sich. Deine Arbeit bleibt immer erhalten, und 
 Berühren, Scrollen oder Schreiben startet die 30 Sekunden neu. Ein Fenster, das du selbst geöffnet hast, schließt sich nie von selbst. Die Zeit änderst du in den Einstellungen unter „Fensterverwaltung“, von 10 Sekunden bis 30 Minuten.
 ## Quellen
 Quellen sind die Dateien, die du hinzugefügt hast, und was sich die KIs merken sollen. Auf Bildschirmen über 8 Zoll stehen sie unter deiner fertigen Arbeit. Bei mehr als fünf fertigen Arbeiten machen sie Platz. Auf jedem Gerät findest du alle über die Plustaste.
+Über der fertigen Arbeit öffnen vier Knöpfe Quellen, Letzte Chats, Galerie und Gemeinsamer Plan.
 ## Zusätze
 Zusätze sind Werkzeuge, die du bei Bedarf auf die Tafel holst. Öffne das Menü und tippe auf „Zusätze“. Tippe auf eines, um es auf die Tafel zu holen, und auf sein X, um es wieder wegzunehmen.
 In der Liste stehen der Schreibeditor, das Mischpult, der Audio-Editor, der Video-Editor und die Tasten für Videoanrufe mit Google Meet, Microsoft Teams und Zoom.

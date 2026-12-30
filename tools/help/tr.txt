@@ -56,6 +56,8 @@ Masayı hiçbir yapay zekâ yönetmez. Her biri yanıt verir, kararı sen verirs
 ## Yuvarlak Masa nedir
 Yuvarlak Masa, tek bir konuşmada sen ve en fazla üç yapay zekâdır. Ev sahibi sensin, bu yüzden her zaman bir yerin vardır ve orada başka kimin oturacağına sen karar verirsin.
 Masada kimin olduğunu görmek için soldaki menüyü aç. Listeyi açmak veya kapatmak için Yuvarlak Masa’ya dokun. Yanındaki sayı, üç yapay zekâ yerinden kaçının dolu olduğunu gösterir.
+Orada yalnızca Ek araçlar ve Diğer gibi klasör adları görünür. Aynı anda yalnızca biri, yapay zekâlarının yerinde açılır. Kapatırsan ya da bir süre dokunmazsan yapay zekâların geri gelir.
+Üçten fazla yapay zekâ varsa büyük ekranda çevrende otururlar ve harfler biraz küçülür.
 Bilgisayarda veya yan tutulan bir tablette menü solda, sohbet ortada, bitmiş işin sağdadır.
 ## Küçük ekranlar
 Küçük bir telefonda veya telefon yan tutulduğunda her seferinde tek bir ekran görünür. Birini açınca önceki kapanır.
@@ -168,6 +170,7 @@ Kopyala ve Değiştir ve tekrar sor düğmelerini görmek için kendi mesajına 
 Mesajların masadaki her yapay zekâya gider. Yalnızca birine sormak için konuşmanın üstündeki kutusuna dokun. O zaman yalnızca o yapay zekâ yanıt verir. Herkese dönmek için kutuya yeniden dokun. Bu özel değildir: diğer yapay zekâlar oraya yazdıklarını yine de okuyabilir. Tek bir yapay zekâyla yalnız konuşmak için Özel’i kullan.
 ## Dosya ekle
 Mesaj kutusunun yanındaki artı düğmesine dokun. Kamera, Fotoğraflar, Video veya Dosyalar’ı seç. Bir dosya en fazla 10 MB, bir video en fazla 14 MB olabilir. Aynı menüdeki Kaynaklar, bu sohbete eklediğin her dosyayı listeler, böylece birini yeniden kullanabilirsin. CollabRater metin, kod, Word, Excel, PDF ve resim okur. Ücretsiz yapay zekâlar metin, kod, Word ve Excel okur. Resimler için kendi anahtarınla çalışan ücretli bir yapay zekâ gerekir, PDF’ler için de öyle. Perplexity resimleri okur ama PDF’leri okumaz.
+Aynı menüdeki GIF, daha önce kullandığın hareketli resimleri ya da cihazındaki birini bulur.
 ## Video ekle
 1. Mesaj kutusunun yanındaki artı düğmesine dokun ve Video’yu seç.
 2. Cihazından bir video seç. En fazla 14 MB olabilir. Seninki daha büyükse önce video düzenleyicide kes.
@@ -307,6 +310,7 @@ Hiçbir şey yapmazsan kapanır. İşin her zaman kaydedilir ve hiçbir şey ça
 Dokunmak, kaydırmak veya yazmak 30 saniyeyi yeniden başlatır. Senin açtığın bir pencere asla kendiliğinden kapanmaz. Süreyi değiştirmek için Ayarlar’ı aç ve Pencere yönetimi’ni bul. 10 saniye ile 30 dakika arasında seçebilirsin.
 ## Kaynaklar
 Kaynaklar, eklediğin dosyalar ve yapay zekâlara hatırlamalarını söylediğin şeylerdir. 8 inçten büyük ekranlarda bitmiş işlerinin altında listelenirler. Beşten fazla bitmiş işin olduğunda kenara çekilirler. Her cihazda hepsi artı düğmesindedir.
+Bitmiş işlerin üstünde dört düğme şunları açar: Kaynaklar, Son sohbetler, Galeri ve Ortak plan.
 ## Ek araçlar
 Ek araçlar, ihtiyaç duyduğunda panoya koyduğun şeylerdir. Menüyü aç ve Ek araçlar’a dokun. Birini panoya koymak için ona, kaldırmak için X’ine dokun.
 Listede yazı düzenleyici, ses karıştırıcı, ses düzenleyici, video düzenleyici ve Google Meet, Microsoft Teams ile Zoom görüntülü aramaları için düğmeler vardır.

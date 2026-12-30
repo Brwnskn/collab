@@ -56,6 +56,8 @@ Nessuna IA guida il tavolo. Ognuna risponde, e decidi tu.
 ## Che cos’è la Tavola rotonda
 La Tavola rotonda siete tu e fino a tre IA in un’unica conversazione. Sei tu a condurre, quindi hai sempre un posto e decidi chi altro si siede.
 Apri il menu a sinistra per vedere chi è al tavolo. Tocca Tavola rotonda per aprire o chiudere l’elenco. Il numero accanto mostra quanti dei tre posti per le IA sono occupati.
+Lì si vedono solo i nomi delle cartelle, come Strumenti e Altro. Se ne apre una alla volta, al posto delle tue IA. Chiudila o lasciala stare per un po’, e le tue IA tornano.
+Con più di tre IA, su uno schermo grande si siedono tutte intorno a te e le lettere diventano un po’ più piccole.
 Su un computer, o su un tablet tenuto in orizzontale, il menu è a sinistra, la chat al centro e il lavoro finito a destra.
 ## Schermi piccoli
 Su un telefono piccolo, o con il telefono in orizzontale, si vede una schermata alla volta. Quando ne apri una, si chiude quella di prima.
@@ -168,6 +170,7 @@ Tocca un tuo messaggio per vedere Copia e Modifica e chiedi di nuovo.
 I tuoi messaggi vanno a tutte le IA al tavolo. Per chiedere a una sola, tocca il suo riquadro sopra la conversazione. Allora risponde solo quell’IA. Tocca di nuovo il riquadro per tornare a parlare con tutte. Questo non è privato: le altre IA possono comunque leggere quello che scrivi lì. Per parlare da solo con un’IA, usa Privata.
 ## Aggiungere un file
 Tocca il pulsante più accanto alla casella del messaggio. Scegli Fotocamera, Foto, Video o File. Un file può arrivare a 10 MB e un video a 14 MB. Fonti, nello stesso menu, elenca tutti i file che hai aggiunto a questa chat, così puoi riusarne uno. CollabRater legge testo, codice, Word, Excel, PDF e immagini. Le IA gratuite leggono testo, codice, Word ed Excel. Le immagini richiedono un’IA a pagamento con la tua chiave, e anche i PDF. Perplexity legge le immagini ma non i PDF.
+GIF, nello stesso menu, trova le immagini animate che hai già usato o una sul tuo dispositivo.
 ## Allegare un video
 1. Tocca il pulsante più accanto alla casella del messaggio e scegli Video.
 2. Scegli un video dal tuo dispositivo. Può arrivare a 14 MB. Se il tuo è più grande, taglialo prima nell’editor video.
@@ -307,6 +310,7 @@ Se non fai nulla, si chiude. Il tuo lavoro viene sempre conservato e niente smet
 Toccare, scorrere o scrivere fa ripartire i 30 secondi. Una finestra che hai aperto tu non si chiude mai da sola. Per cambiare il tempo, apri Impostazioni e cerca Gestione delle finestre. Puoi scegliere da 10 secondi a 30 minuti.
 ## Fonti
 Le fonti sono i file che hai aggiunto e quello che hai detto alle IA di ricordare. Sugli schermi più grandi di 8 pollici sono elencate sotto i tuoi lavori finiti. Con più di cinque lavori finiti, si spostano per fare spazio. Su ogni dispositivo, il pulsante più le contiene tutte.
+Sopra i lavori finiti, quattro pulsanti aprono Fonti, Chat recenti, Galleria e Piano comune.
 ## Strumenti
 Gli strumenti si mettono sulla lavagna quando servono. Apri il menu e tocca Strumenti. Toccane uno per portarlo sulla lavagna e tocca la sua X per toglierlo.
 Nell’elenco ci sono l’editor di testo, il mixer, l’editor audio, l’editor video e i pulsanti per le videochiamate con Google Meet, Microsoft Teams e Zoom.

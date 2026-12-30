@@ -56,6 +56,8 @@ Ninguna IA dirige la mesa. Cada una responde, y tú decides.
 ## Qué es la Mesa redonda
 La Mesa redonda sois tú y hasta tres IA en una misma conversación. Tú diriges la mesa, así que siempre tienes un sitio y decides quién más se sienta.
 Abre el menú de la izquierda para ver quién está en la mesa. Toca Mesa redonda para abrir o cerrar la lista. El número de al lado muestra cuántos de los tres sitios para IA están ocupados.
+Allí solo se ven los nombres de las carpetas, como Herramientas y Más. Se abre una cada vez, en el lugar de tus IA. Ciérrala o déjala un rato, y tus IA vuelven.
+Con más de tres IA, en una pantalla grande se sientan a tu alrededor y las letras se hacen un poco más pequeñas.
 En un ordenador, o en una tableta en horizontal, el menú está a la izquierda, el chat en el centro y tu trabajo terminado a la derecha.
 ## Pantallas pequeñas
 En un teléfono pequeño, o con el teléfono en horizontal, se muestra una pantalla cada vez. Al abrir una, se cierra la anterior.
@@ -168,6 +170,7 @@ Toca un mensaje tuyo para ver Copiar y Cambiar y volver a preguntar.
 Tus mensajes van a todas las IA de la mesa. Para preguntar solo a una, toca su recuadro encima de la conversación. Entonces solo responde esa IA. Toca el recuadro otra vez para volver a hablar con todas. Esto no es privado: las demás IA pueden leer lo que escribes ahí. Para hablar a solas con una IA, usa Privado.
 ## Añadir un archivo
 Toca el botón más junto al cuadro de mensaje. Elige Cámara, Fotos, Vídeo o Archivos. Un archivo puede tener hasta 10 MB y un vídeo hasta 14 MB. Fuentes, en el mismo menú, muestra todos los archivos que añadiste a este chat, para que puedas volver a usar uno. CollabRater lee texto, código, Word, Excel, PDF e imágenes. Las IA gratis leen texto, código, Word y Excel. Las imágenes necesitan una IA de pago con tu propia clave, y los PDF también. Perplexity lee imágenes, pero no PDF.
+GIF, en el mismo menú, encuentra imágenes en movimiento que ya has usado o una de tu dispositivo.
 ## Adjuntar un vídeo
 1. Toca el botón más junto al cuadro de mensaje y elige Vídeo.
 2. Elige un vídeo de tu dispositivo. Puede tener hasta 14 MB. Si el tuyo es más grande, recórtalo antes en el editor de vídeo.
@@ -307,6 +310,7 @@ Si no haces nada, se cierra. Tu trabajo siempre se conserva y nada deja de funci
 Tocar, desplazarte o escribir reinicia los 30 segundos. Una ventana que abriste tú nunca se cierra sola. Para cambiar el tiempo, abre Ajustes y busca Gestión de ventanas. Puedes elegir entre 10 segundos y 30 minutos.
 ## Fuentes
 Las fuentes son los archivos que añadiste y lo que pediste a las IA que recordaran. En pantallas de más de 8 pulgadas aparecen debajo de tus trabajos terminados. Con más de cinco trabajos terminados, se apartan para dejar sitio. En todos los dispositivos, el botón más las tiene todas.
+Encima de los trabajos terminados, cuatro botones abren Fuentes, Chats recientes, Galería y Plan común.
 ## Herramientas
 Las herramientas se ponen en el tablero cuando las necesitas. Abre el menú y toca Herramientas. Toca una para llevarla al tablero y toca su X para quitarla.
 En la lista están el editor de textos, la mesa de mezclas, el editor de audio, el editor de vídeo y los botones para videollamadas con Google Meet, Microsoft Teams y Zoom.

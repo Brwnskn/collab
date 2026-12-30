@@ -56,6 +56,8 @@ Níl aon IS i gceannas ar an mbord. Freagraíonn gach ceann, agus socraíonn tus
 ## Cad é an Bord cruinn
 Is é an Bord cruinn tusa agus suas le trí IS in aon chomhrá amháin. Is tusa an t-óstach, mar sin bíonn áit agat i gcónaí agus is tusa a shocraíonn cé eile a shuíonn ann.
 Oscail an roghchlár ar chlé le feiceáil cé atá ag an mbord. Tapáil Bord cruinn chun an liosta a oscailt nó a dhúnadh. Taispeánann an uimhir in aice leis cé mhéad de na trí áit IS atá tógtha.
+Ní fheictear ann ach ainmneacha na bhfillteán, mar shampla Uirlisí agus Tuilleadh. Bíonn ceann amháin oscailte ag an am, in áit do chuid IS. Dún é, nó fág é ar feadh tamaill, agus tagann do chuid IS ar ais.
+Má tá níos mó ná trí IS ann, suíonn siad timpeall ort ar scáileán mór, agus éiríonn na litreacha beagán níos lú.
 Ar ríomhaire, nó ar tháibléad ar a thaobh, tá an roghchlár ar chlé, an comhrá sa lár agus d’obair chríochnaithe ar dheis.
 ## Scáileáin bheaga
 Ar ghuthán beag, nó agus an guthán ar a thaobh, taispeántar scáileán amháin san am. Nuair a osclaíonn tú ceann, dúntar an ceann roimhe.
@@ -168,6 +170,7 @@ Tapáil teachtaireacht de do chuid féin chun Cóipeáil agus Athraigh agus fiaf
 Téann do theachtaireachtaí chuig gach IS ag an mbord. Chun ceist a chur ar cheann amháin, tapáil a bosca os cionn an chomhrá. Ansin ní fhreagraíonn ach an IS sin. Tapáil an bosca arís chun filleadh ar gach duine. Níl sé seo príobháideach: is féidir leis na IS eile an méid a scríobhann tú ansin a léamh fós. Chun labhairt le IS amháin ina haonar, úsáid Príobháideach.
 ## Cuir comhad leis
 Tapáil an cnaipe móide in aice leis an mbosca teachtaireachta. Roghnaigh Ceamara, Grianghraif, Físeán nó Comhaid. Is féidir le comhad a bheith suas le 10 MB, agus físeán suas le 14 MB. Liostaíonn Foinsí, sa roghchlár céanna, gach comhad a chuir tú leis an gcomhrá seo, ionas gur féidir leat ceann a úsáid arís. Léann CollabRater téacs, cód, Word, Excel, PDF agus pictiúir. Léann na IS saor in aisce téacs, cód, Word agus Excel. Teastaíonn IS íoctha ar d’eochair féin do phictiúir, agus do PDFanna freisin. Léann Perplexity pictiúir ach ní léann sé PDFanna.
+Aimsíonn GIF, sa roghchlár céanna, pictiúir bheo a d’úsáid tú cheana, nó ceann ar do ghléas.
 ## Ceangail físeán
 1. Tapáil an cnaipe móide in aice leis an mbosca teachtaireachta agus roghnaigh Físeán.
 2. Roghnaigh físeán ó do ghléas. Is féidir leis a bheith suas le 14 MB. Má tá do cheannsa níos mó, gearr é san eagarthóir físe ar dtús.
@@ -306,6 +309,7 @@ Mura ndéanann tú aon rud, dúnann sí. Bíonn do chuid oibre sábháilte i gc�
 Má thapálann tú, má scrollaíonn tú nó má scríobhann tú, tosaíonn na 30 soicind arís. Ní dhúnann fuinneog a osclaíonn tú féin léi féin riamh. Chun an t-am a athrú, oscail Socruithe agus aimsigh Bainistiú fuinneog. Is féidir leat 10 soicind go 30 nóiméad a roghnú.
 ## Foinsí
 Is iad na foinsí na comhaid a chuireann tú leis agus na rudaí a deir tú leis na IS cuimhneamh orthu. Ar scáileáin níos mó ná 8 n-orlach liostaítear iad faoi do chuid oibre críochnaithe. Nuair a bhíonn níos mó ná cúig phíosa oibre críochnaithe agat, bogann siad as an mbealach. Ar aon ghléas, tá siad go léir sa chnaipe móide.
+Os cionn na hoibre críochnaithe, osclaíonn ceithre chnaipe Foinsí, Comhráite le déanaí, Gailearaí agus Plean comhroinnte.
 ## Uirlisí
 Is rudaí iad uirlisí a chuireann tú ar an gclár nuair a theastaíonn siad uait. Oscail an roghchlár agus tapáil Uirlisí. Tapáil ceann chun í a chur ar an gclár, agus a X chun í a chur ar leataobh.
 Ar an liosta tá an t-eagarthóir téacs, an meascthóir, an t-eagarthóir fuaime, an t-eagarthóir físe, agus cnaipí d’fhísghlaonna Google Meet, Microsoft Teams agus Zoom.

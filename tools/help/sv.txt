@@ -56,6 +56,8 @@ Ingen AI leder bordet. Var och en svarar, och du bestämmer.
 ## Vad Runda bordet är
 Runda bordet är du och upp till tre AI:er i ett och samma samtal. Du är värd, så du har alltid en plats och bestämmer vilka fler som sitter där.
 Öppna menyn till vänster för att se vilka som sitter vid bordet. Tryck på Runda bordet för att öppna eller stänga listan. Siffran bredvid visar hur många av de tre AI-platserna som är upptagna.
+Där syns bara mapparnas namn, till exempel Verktyg och Mer. En är öppen åt gången, på dina AI:ers plats. Stäng den eller låt den vara en stund, så är dina AI:er tillbaka.
+Med fler än tre AI:er sitter de runt omkring dig på en stor skärm, och bokstäverna blir lite mindre.
 På en dator, eller en surfplatta som hålls på tvären, är menyn till vänster, chatten i mitten och ditt färdiga arbete till höger.
 ## Små skärmar
 På en liten telefon, eller när telefonen hålls på tvären, visas en skärm i taget. När du öppnar en stängs den förra.
@@ -168,6 +170,7 @@ Tryck på ett av dina egna meddelanden för att se Kopiera och Ändra och fråga
 Dina meddelanden går till alla AI:er vid bordet. Vill du fråga bara en trycker du på dess ruta ovanför samtalet. Då svarar bara den AI:n. Tryck på rutan igen för att gå tillbaka till alla. Det här är inte privat: de andra AI:erna kan fortfarande läsa det du skriver där. Vill du prata med en AI ensam använder du Privat.
 ## Lägg till en fil
 Tryck på plusknappen bredvid meddelanderutan. Välj Kamera, Foton, Video eller Filer. En fil får vara upp till 10 MB och en video upp till 14 MB. Källor, i samma meny, visar alla filer du har lagt till i den här chatten, så att du kan använda en igen. CollabRater läser text, kod, Word, Excel, PDF och bilder. Gratis-AI:erna läser text, kod, Word och Excel. Bilder kräver en betald AI med din egen nyckel, och det gör PDF-filer också. Perplexity läser bilder men inte PDF-filer.
+GIF, i samma meny, hittar rörliga bilder som du har använt förut, eller en på din enhet.
 ## Bifoga en video
 1. Tryck på plusknappen bredvid meddelanderutan och välj Video.
 2. Välj en video från din enhet. Den får vara upp till 14 MB. Är din större klipper du den först i videoredigeraren.
@@ -307,6 +310,7 @@ Om du inte gör något stängs det. Ditt arbete sparas alltid, och inget slutar 
 Om du trycker, rullar eller skriver börjar de 30 sekunderna om. Ett fönster som du har öppnat själv stängs aldrig av sig självt. Vill du ändra tiden öppnar du Inställningar och letar upp Fönsterhantering. Du kan välja från 10 sekunder till 30 minuter.
 ## Källor
 Källor är filerna du har lagt till och det du har bett AI:erna komma ihåg. På skärmar större än 8 tum står de under ditt färdiga arbete. Med fler än fem färdiga arbeten flyttar de undan. På alla enheter finns samtliga i plusknappen.
+Ovanför det färdiga arbetet öppnar fyra knappar Källor, Senaste chattar, Galleri och Gemensam plan.
 ## Verktyg
 Verktyg är sådant du lägger på tavlan när du behöver det. Öppna menyn och tryck på Verktyg. Tryck på ett för att lägga det på tavlan och på dess X för att ta bort det.
 I listan finns textredigeraren, mixerbordet, ljudredigeraren, videoredigeraren och knapparna för videosamtal med Google Meet, Microsoft Teams och Zoom.

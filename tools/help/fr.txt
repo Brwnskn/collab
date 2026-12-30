@@ -56,6 +56,8 @@ Aucune IA ne dirige la table. Chacune répond, et tu décides.
 ## Comprendre la Table ronde
 La Table ronde, c’est toi et jusqu’à trois IA dans une même conversation. Tu es l’hôte : tu as toujours ta place et tu décides qui d’autre s’assoit.
 Ouvre le menu à gauche pour voir qui est à la table. Touche Table ronde pour ouvrir ou fermer la liste. Le nombre à côté montre combien des trois places d’IA sont prises.
+On n’y voit que les noms des dossiers, comme Outils joints et Plus. Un seul est ouvert à la fois, à la place de tes IA. Ferme-le ou laisse-le un moment, et tes IA reviennent.
+Avec plus de trois IA, elles s’assoient tout autour de toi sur un grand écran, et les lettres deviennent un peu plus petites.
 Sur un ordinateur ou une tablette tenue à l’horizontale, le menu est à gauche, la discussion au milieu et ton travail terminé à droite.
 ## Petits écrans
 Sur un petit téléphone, ou avec le téléphone à l’horizontale, un seul écran s’affiche à la fois. En ouvrir un ferme le précédent.
@@ -167,6 +169,7 @@ Touche un de tes messages pour voir Copier et Modifier et redemander.
 Tes messages vont à toutes les IA de la table. Pour en interroger une seule, touche sa case au-dessus de la conversation. Elle seule répond alors. Touche la case de nouveau pour revenir à toutes. Ce n’est pas privé : les autres IA peuvent quand même lire ce que tu y écris. Pour parler seul avec une IA, utilise Privé.
 ## Ajouter un fichier
 Touche le bouton plus à côté de la zone de message. Choisis Appareil photo, Photos, Vidéo ou Fichiers. Un fichier peut faire jusqu’à 10 Mo, une vidéo jusqu’à 14 Mo. Dans le même menu, Sources liste tous les fichiers ajoutés à cette discussion, pour les réutiliser. CollabRater lit le texte, le code, Word, Excel, les PDF et les images. Les IA gratuites lisent le texte, le code, Word et Excel. Les images et les PDF demandent une IA payante avec ta propre clé. Perplexity lit les images, mais pas les PDF.
+GIF, dans le même menu, trouve les images animées que tu as déjà utilisées, ou une sur ton appareil.
 ## Joindre une vidéo
 1. Touche le bouton plus à côté de la zone de message et choisis Vidéo.
 2. Choisis une vidéo sur ton appareil. Elle peut faire jusqu’à 14 Mo. Si elle est plus grande, coupe-la d’abord dans l’éditeur vidéo.
@@ -306,6 +309,7 @@ Si tu ne fais rien, elle se ferme. Ton travail est toujours conservé, et rien n
 Toucher, faire défiler ou écrire relance les 30 secondes. Une fenêtre que tu as ouverte toi-même ne se ferme jamais toute seule. Pour changer la durée, ouvre Réglages et cherche Gestion des fenêtres. Tu peux choisir de 10 secondes à 30 minutes.
 ## Sources
 Les sources sont les fichiers et les photos que tu as ajoutés et ce que tu as demandé aux IA de retenir. Sur les écrans de plus de 8 pouces, elles sont listées sous tes travaux terminés. Au-delà de cinq travaux terminés, elles laissent la place. Sur chaque appareil, le bouton plus les contient toutes.
+Au-dessus des travaux terminés, quatre boutons ouvrent Sources, Discussions récentes, Galerie et Plan commun.
 ## Outils joints
 Ce sont des outils que tu mets sur le tableau quand tu en as besoin. Ouvre le menu et touche Outils joints. Touche un outil pour le mettre sur le tableau, et son X pour l’enlever.
 La liste contient l’éditeur de texte, la table de mixage, l’éditeur audio, l’éditeur vidéo et les boutons d’appel vidéo Google Meet, Microsoft Teams et Zoom.

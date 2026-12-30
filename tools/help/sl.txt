@@ -56,6 +56,8 @@ Nobena UI ne vodi mize. Vsaka odgovori, odločaš pa ti.
 ## Kaj je Okrogla miza
 Okrogla miza si ti z do tremi UI v enem pogovoru. Ti gostiš, zato imaš vedno svoje mesto in odločaš, kdo še sedi za mizo.
 Odpri meni na levi, da vidiš, kdo je za mizo. Tapni Okrogla miza, da odpreš ali zapreš seznam. Številka ob njej pokaže, koliko od treh mest za UI je zasedenih.
+Tam so vidna samo imena map, na primer Orodja in Več. Odprta je vedno le ena, na mestu tvojih UI. Zapri jo ali jo nekaj časa pusti pri miru in tvoje UI so spet tu.
+Če je UI več kot tri, na velikem zaslonu sedijo okoli tebe, črke pa so malo manjše.
 V računalniku ali na vodoravno obrnjeni tablici je meni na levi, klepet na sredini in tvoje končano delo na desni.
 ## Majhni zasloni
 Na majhnem telefonu ali kadar je telefon obrnjen ležeče, je naenkrat viden en zaslon. Ko odpreš enega, se prejšnji zapre.
@@ -168,6 +170,7 @@ Tapni svoje sporočilo, da vidiš Kopiraj in Spremeni in vprašaj znova.
 Tvoja sporočila gredo vsaki UI za mizo. Če želiš vprašati samo eno, tapni njen okvir nad pogovorom. Potem odgovarja samo ta UI. Znova tapni okvir, da se vrneš k vsem. To ni zasebno: druge UI lahko še vedno preberejo, kar tam napišeš. Če se želiš pogovarjati samo z eno UI, uporabi Zasebno.
 ## Dodaj datoteko
 Tapni gumb plus ob polju za sporočilo. Izberi Kamera, Fotografije, Videoposnetek ali Datoteke. Datoteka ima lahko do 10 MB, videoposnetek pa do 14 MB. Viri v istem meniju prikažejo vsako datoteko, dodano v ta klepet, zato jo lahko uporabiš znova. CollabRater bere besedilo, kodo, Word, Excel, PDF in slike. Brezplačne UI berejo besedilo, kodo, Word in Excel. Slike potrebujejo plačljivo UI s tvojim lastnim ključem, prav tako PDF-ji. Perplexity bere slike, PDF-jev pa ne.
+GIF v istem meniju najde gibljive slike, ki si jih že uporabil, ali eno v tvoji napravi.
 ## Priloži videoposnetek
 1. Tapni gumb plus ob polju za sporočilo in izberi Videoposnetek.
 2. Izberi videoposnetek iz svoje naprave. Ima lahko do 14 MB. Če je tvoj večji, ga najprej skrajšaj v urejevalniku videa.
@@ -307,6 +310,7 @@ Zapri: zapre se takoj.
 Dotik, drsenje ali tipkanje 30 sekund začne znova. Okno, ki ga odpreš ti, se nikoli ne zapre samo. Če želiš spremeniti čas, odpri Nastavitve in poišči Upravljanje oken. Izbereš lahko od 10 sekund do 30 minut.
 ## Viri
 Viri so datoteke, ki jih dodaš, in stvari, ki jih UI naročiš, naj si jih zapomnijo. Na zaslonih, večjih od 8 palcev, so navedeni pod tvojim končanim delom. Ko je končanih del več kot pet, se umaknejo. V vsaki napravi so vsi v gumbu plus.
+Nad končanim delom štirje gumbi odprejo Viri, Nedavni klepeti, Galerija in Skupni načrt.
 ## Orodja
 Orodja postaviš na ploščo, ko jih potrebuješ. Odpri meni in tapni Orodja. Tapni katero, da ga postaviš na ploščo, in njegov X, da ga pospraviš.
 Na seznamu so urejevalnik besedila, mešalna miza, urejevalnik zvoka, urejevalnik videa in gumbi za videoklice v Google Meet, Microsoft Teams in Zoom.

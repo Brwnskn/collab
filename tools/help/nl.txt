@@ -56,6 +56,8 @@ Geen enkele AI leidt de tafel. Elk antwoordt, en jij beslist.
 ## Wat de Ronde tafel is
 De Ronde tafel, dat zijn jij en maximaal drie AI’s in één gesprek. Jij bent de gastheer of gastvrouw, dus je hebt altijd een plek en je bepaalt wie er nog meer aan tafel zit.
 Open het menu links om te zien wie er aan tafel zit. Tik op Ronde tafel om de lijst te openen of te sluiten. Het getal ernaast laat zien hoeveel van de drie AI-plekken bezet zijn.
+Daar staan alleen de namen van de mappen, zoals Hulpmiddelen en Meer. Er is er één tegelijk open, op de plek van je AI’s. Sluit die of laat hem even met rust, en je AI’s zijn terug.
+Met meer dan drie AI’s zitten ze op een groot scherm rondom je en worden de letters iets kleiner.
 Op een computer, of een tablet die je dwars houdt, staat het menu links, de chat in het midden en je afgeronde werk rechts.
 ## Kleine schermen
 Op een kleine telefoon, of als je de telefoon dwars houdt, zie je één scherm tegelijk. Als je er een opent, sluit het vorige.
@@ -168,6 +170,7 @@ Tik op een bericht van jezelf om Kopiëren en Aanpassen en opnieuw vragen te zie
 Je berichten gaan naar elke AI aan tafel. Wil je er maar één iets vragen, tik dan op het vak van die AI boven het gesprek. Dan antwoordt alleen die AI. Tik nog eens op het vak om weer met iedereen te praten. Dit is niet privé: de andere AI’s kunnen nog steeds lezen wat je daar schrijft. Wil je met één AI alleen praten, gebruik dan Privé.
 ## Een bestand toevoegen
 Tik op de plusknop naast het berichtvak. Kies Camera, Foto’s, Video of Bestanden. Een bestand mag maximaal 10 MB zijn en een video maximaal 14 MB. Bronnen, in hetzelfde menu, toont elk bestand dat je aan deze chat hebt toegevoegd, zodat je er een opnieuw kunt gebruiken. CollabRater leest tekst, code, Word, Excel, PDF en afbeeldingen. De gratis AI’s lezen tekst, code, Word en Excel. Voor afbeeldingen is een betaalde AI met je eigen sleutel nodig, en voor PDF’s ook. Perplexity leest afbeeldingen, maar geen PDF’s.
+GIF, in hetzelfde menu, vindt bewegende plaatjes die je al gebruikt hebt, of een op je apparaat.
 ## Een video bijvoegen
 1. Tik op de plusknop naast het berichtvak en kies Video.
 2. Kies een video van je apparaat. Die mag maximaal 14 MB zijn. Is jouw video groter, knip die dan eerst in de video-editor.
@@ -307,6 +310,7 @@ Doe je niets, dan sluit het. Je werk wordt altijd bewaard, en er stopt niets.
 Als je tikt, scrolt of schrijft, beginnen de 30 seconden opnieuw. Een venster dat je zelf hebt geopend, sluit nooit vanzelf. Wil je de tijd veranderen, open dan Instellingen en zoek Vensterbeheer. Je kunt kiezen van 10 seconden tot 30 minuten.
 ## Bronnen
 Bronnen zijn de bestanden die je hebt toegevoegd en wat de AI’s van jou moesten onthouden. Op schermen groter dan 8 inch staan ze onder je voltooide werk. Bij meer dan vijf voltooide werken gaan ze opzij. Op elk apparaat heeft de plusknop ze allemaal.
+Boven het voltooide werk openen vier knoppen Bronnen, Recente chats, Galerij en Gedeeld plan.
 ## Hulpmiddelen
 Hulpmiddelen zet je op het bord wanneer je ze nodig hebt. Open het menu en tik op Hulpmiddelen. Tik op een hulpmiddel om het op het bord te zetten en op de X om het weg te halen.
 In de lijst staan de teksteditor, het mengpaneel, de geluidseditor, de video-editor en de knoppen voor videogesprekken met Google Meet, Microsoft Teams en Zoom.

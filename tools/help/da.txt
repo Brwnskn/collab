@@ -56,6 +56,8 @@ Ingen AI leder bordet. Hver svarer, og du beslutter.
 ## Hvad Det runde bord er
 Det runde bord er dig og op til tre AI’er i én samtale. Du er vært, så du har altid en plads, og du bestemmer, hvem der ellers sidder der.
 Åbn menuen til venstre for at se, hvem der er ved bordet. Tryk på Det runde bord for at åbne eller lukke listen. Tallet ved siden af viser, hvor mange af de tre AI-pladser der er optaget.
+Der vises kun navnene på mapperne, for eksempel Værktøjer og Mere. Kun én er åben ad gangen, på dine AI’ers plads. Luk den, eller lad den være lidt, så er dine AI’er tilbage.
+Med flere end tre AI’er sidder de hele vejen rundt om dig på en stor skærm, og bogstaverne bliver lidt mindre.
 På en computer eller en tablet, der holdes på tværs, er menuen til venstre, chatten i midten og dit færdige arbejde til højre.
 ## Små skærme
 På en lille telefon, eller når telefonen holdes på tværs, vises én skærm ad gangen. Når du åbner en, lukker den forrige.
@@ -168,6 +170,7 @@ Tryk på en af dine egne beskeder for at se Kopiér og Ret og spørg igen.
 Dine beskeder går til alle AI’er ved bordet. Vil du kun spørge én, så tryk på dens boks over samtalen. Så er det kun den AI, der svarer. Tryk på boksen igen for at vende tilbage til alle. Det her er ikke privat: de andre AI’er kan stadig læse, hvad du skriver dér. Vil du tale alene med én AI, så brug Privat.
 ## Tilføj en fil
 Tryk på plusknappen ved siden af beskedfeltet. Vælg Kamera, Billeder, Video eller Filer. En fil må fylde op til 10 MB og en video op til 14 MB. Kilder i samme menu viser alle de filer, du har føjet til denne chat, så du kan bruge en igen. CollabRater læser tekst, kode, Word, Excel, PDF og billeder. De gratis AI’er læser tekst, kode, Word og Excel. Billeder kræver en betalt AI på din egen nøgle, og det gør PDF-filer også. Perplexity læser billeder, men ikke PDF-filer.
+GIF, i samme menu, finder levende billeder, du har brugt før, eller et på din enhed.
 ## Vedhæft en video
 1. Tryk på plusknappen ved siden af beskedfeltet, og vælg Video.
 2. Vælg en video fra din enhed. Den må fylde op til 14 MB. Er din større, så klip den først i videoeditoren.
@@ -307,6 +310,7 @@ Gør du ingenting, lukker det. Dit arbejde bliver altid gemt, og intet holder op
 Når du trykker, ruller eller skriver, begynder de 30 sekunder forfra. Et vindue, du selv har åbnet, lukker aldrig af sig selv. Vil du ændre tiden, så åbn Indstillinger, og find Styring af vinduer. Du kan vælge fra 10 sekunder til 30 minutter.
 ## Kilder
 Kilder er de filer, du har tilføjet, og det, du har bedt AI’erne huske. På skærme større end 8 tommer står de under dit færdige arbejde. Med mere end fem færdige arbejder flytter de sig af vejen. På alle enheder har plusknappen dem alle sammen.
+Over det færdige arbejde åbner fire knapper Kilder, Seneste chats, Galleri og Fælles plan.
 ## Værktøjer
 Værktøjer er noget, du lægger på tavlen, når du har brug for det. Åbn menuen, og tryk på Værktøjer. Tryk på et for at få det op på tavlen, og tryk på dets X for at fjerne det.
 På listen er teksteditoren, mixerpulten, lydeditoren, videoeditoren og knapperne til videoopkald med Google Meet, Microsoft Teams og Zoom.

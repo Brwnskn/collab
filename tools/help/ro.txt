@@ -56,6 +56,8 @@ Nicio IA nu conduce masa. Fiecare răspunde, iar tu decizi.
 ## Ce este Masa rotundă
 Masa rotundă înseamnă tu și până la trei IA-uri într-o singură conversație. Tu ești gazda, așa că ai mereu un loc și hotărăști cine mai stă acolo.
 Deschide meniul din stânga ca să vezi cine este la masă. Apasă pe Masa rotundă ca să deschizi sau să închizi lista. Numărul de lângă arată câte dintre cele trei locuri pentru IA-uri sunt ocupate.
+Acolo se văd doar numele dosarelor, de exemplu Instrumente și Mai mult. E deschis câte unul, în locul IA-urilor tale. Închide-l sau lasă-l o vreme, iar IA-urile tale revin.
+Cu mai mult de trei IA-uri, pe un ecran mare ele stau de jur împrejurul tău, iar literele devin puțin mai mici.
 Pe un computer sau pe o tabletă ținută orizontal, meniul este în stânga, conversația la mijloc, iar munca ta terminată în dreapta.
 ## Ecrane mici
 Pe un telefon mic sau cu telefonul ținut pe lat, se vede câte un ecran pe rând. Când deschizi unul, se închide cel dinainte.
@@ -168,6 +170,7 @@ Apasă pe un mesaj de-al tău ca să vezi Copiază și Modifică și întreabă 
 Mesajele tale ajung la toate IA-urile de la masă. Ca să întrebi doar unul, apasă pe caseta lui de deasupra conversației. Atunci răspunde doar acel IA. Apasă din nou pe casetă ca să revii la toată lumea. Asta nu este privat: celelalte IA-uri pot citi în continuare ce scrii acolo. Ca să vorbești doar cu un IA, folosește Privat.
 ## Adaugă un fișier
 Apasă pe butonul plus de lângă caseta de mesaj. Alege Cameră, Fotografii, Videoclip sau Fișiere. Un fișier poate avea până la 10 MB, iar un videoclip până la 14 MB. Surse, în același meniu, arată toate fișierele adăugate la această conversație, ca să poți folosi din nou unul. CollabRater citește text, cod, Word, Excel, PDF și imagini. IA-urile gratuite citesc text, cod, Word și Excel. Imaginile au nevoie de un IA plătit cu propria ta cheie, la fel și fișierele PDF. Perplexity citește imagini, dar nu și PDF-uri.
+GIF, în același meniu, găsește imagini animate pe care le-ai folosit deja sau una de pe dispozitivul tău.
 ## Atașează un videoclip
 1. Apasă pe butonul plus de lângă caseta de mesaj și alege Videoclip.
 2. Alege un videoclip de pe dispozitivul tău. Poate avea până la 14 MB. Dacă al tău este mai mare, taie-l mai întâi în editorul video.
@@ -307,6 +310,7 @@ Dacă nu faci nimic, se închide. Munca ta se păstrează mereu și nimic nu în
 Dacă atingi, derulezi sau scrii, cele 30 de secunde o iau de la capăt. O fereastră deschisă de tine nu se închide niciodată singură. Ca să schimbi durata, deschide Setări și caută Gestionarea ferestrelor. Poți alege între 10 secunde și 30 de minute.
 ## Surse
 Sursele sunt fișierele adăugate de tine și ce le-ai spus IA-urilor să țină minte. Pe ecranele mai mari de 8 inchi apar sub lucrările tale finalizate. Când ai mai mult de cinci lucrări finalizate, se dau la o parte. Pe orice dispozitiv, butonul plus le are pe toate.
+Deasupra lucrărilor finalizate, patru butoane deschid Surse, Conversații recente, Galerie și Plan comun.
 ## Instrumente
 Instrumentele se pun pe tablă când ai nevoie de ele. Deschide meniul și apasă pe Instrumente. Apasă pe unul ca să-l aduci pe tablă și pe X-ul lui ca să-l iei de acolo.
 În listă sunt editorul de text, mixerul, editorul audio, editorul video și butoanele pentru apeluri video cu Google Meet, Microsoft Teams și Zoom.

@@ -56,6 +56,8 @@ Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
 ## Kas yra Apskritasis stalas
 Apskritasis stalas yra tu ir iki trijų DI viename pokalbyje. Šeimininkas esi tu, todėl visada turi vietą ir sprendi, kas dar sėdi prie stalo.
 Atidaryk meniu kairėje, kad pamatytum, kas yra prie stalo. Paliesk Apskritasis stalas, kad atidarytum arba uždarytum sąrašą. Šalia esantis skaičius rodo, kiek iš trijų DI vietų užimta.
+Ten matyti tik aplankų pavadinimai, pavyzdžiui, Įrankiai ir Daugiau. Vienu metu atidarytas vienas, tavo DI vietoje. Uždaryk jį arba kurį laiką neliesk, ir tavo DI sugrįš.
+Kai DI yra daugiau nei trys, dideliame ekrane jie sėdi aplink tave, o raidės šiek tiek sumažėja.
 Kompiuteryje arba gulsčiai laikomoje planšetėje meniu yra kairėje, pokalbis viduryje, o tavo užbaigtas darbas dešinėje.
 ## Maži ekranai
 Mažame arba šonu pasuktame telefone vienu metu matomas vienas langas. Atidarius vieną, ankstesnis užsidaro.
@@ -168,6 +170,7 @@ Paliesk savo žinutę, kad pamatytum Kopijuoti ir Pakeisti ir klausti dar kartą
 Tavo žinutės pasiekia kiekvieną DI prie stalo. Kad klaustum tik vieno, paliesk jo langelį virš pokalbio. Tada atsako tik tas DI. Paliesk langelį dar kartą, kad vėl kreiptumeisi į visus. Tai nėra privatu: kiti DI vis tiek gali skaityti, ką ten rašai. Kad kalbėtum tik su vienu DI, naudok Privačiai.
 ## Pridėk failą
 Paliesk pliuso mygtuką šalia žinutės lauko. Pasirink Kamera, Nuotraukos, Vaizdo įrašas arba Failai. Failas gali būti iki 10 MB, o vaizdo įrašas iki 14 MB. Tame pačiame meniu Šaltiniai rodo kiekvieną prie šio pokalbio pridėtą failą, todėl gali jį panaudoti dar kartą. CollabRater skaito tekstą, kodą, „Word“, „Excel“, PDF ir paveikslėlius. Nemokami DI skaito tekstą, kodą, „Word“ ir „Excel“. Paveikslėliams reikia mokamo DI su tavo paties raktu, taip pat ir PDF failams. „Perplexity“ skaito paveikslėlius, bet ne PDF.
+GIF tame pačiame meniu randa judančius paveikslėlius, kuriuos jau naudojai, arba esantį tavo įrenginyje.
 ## Prisek vaizdo įrašą
 1. Paliesk pliuso mygtuką šalia žinutės lauko ir pasirink Vaizdo įrašas.
 2. Pasirink vaizdo įrašą iš savo įrenginio. Jis gali būti iki 14 MB. Jei tavasis didesnis, pirmiausia jį apkarpyk vaizdo rengyklėje.
@@ -307,6 +310,7 @@ Jei nieko nedarai, jis užsidaro. Tavo darbas visada išsaugotas, ir niekas nenu
 Palietimas, slinkimas ar rašymas 30 sekundžių pradeda iš naujo. Langas, kurį atidarai tu, niekada neužsidaro pats. Kad pakeistum laiką, atidaryk Nustatymai ir susirask Langų valdymas. Gali rinktis nuo 10 sekundžių iki 30 minučių.
 ## Šaltiniai
 Šaltiniai yra tavo pridėti failai ir tai, ką DI turi įsiminti. Didesniuose nei 8 colių ekranuose jie išvardyti po tavo baigtais darbais. Kai baigtų darbų daugiau nei penki, šaltiniai pasitraukia. Bet kuriame įrenginyje visi jie yra pliuso mygtuke.
+Virš baigtų darbų keturi mygtukai atidaro: Šaltiniai, Naujausi pokalbiai, Galerija ir Bendras planas.
 ## Įrankiai
 Įrankiai yra tai, ką padedi lentoje, kai prireikia. Atidaryk meniu ir paliesk Įrankiai. Paliesk kurį nors, kad padėtum jį lentoje, ir jo X, kad nuimtum.
 Sąraše yra teksto rengyklė, mikšeris, garso rengyklė, vaizdo rengyklė ir „Google Meet“, „Microsoft Teams“ bei „Zoom“ vaizdo skambučių mygtukai.

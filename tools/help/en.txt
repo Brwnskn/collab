@@ -60,6 +60,8 @@ No AI leads at the table. Each one answers, and you decide.
 ## Understand the Round Table
 The Round Table is you and up to three AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
 Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many of the three AI places are taken.
+Only the names of the folders show there, such as Attachments and More. One is open at a time, in place of your AIs. Close it, or leave it alone for a while, and your AIs come back.
+With more than three AIs, they sit all around you on a large screen, and the letters get a little smaller.
 On a computer, or a tablet held sideways, the menu is on the left, the chat in the middle and your finished work on the right.
 ## Small screens
 On a small phone, or with the phone sideways, one screen shows at a time. Opening one closes the one before it.
@@ -174,6 +176,7 @@ Tap a message of your own to see Copy and Change and ask again.
 Your messages go to every AI at the table. To ask just one, tap its box above the conversation. Then only that AI answers. Tap the box again to go back to everyone. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
 ## Add a file
 Tap the plus button beside the message box. Choose Camera, Photos, Video or Files. A file can be up to 10 MB, and a video up to 14 MB. Sources, in the same menu, lists every file you added to this chat, so you can use one again. CollabRater reads text, code, Word, Excel, PDF and pictures. The free AIs read text, code, Word and Excel. Pictures need a paid AI on your own key, and so do PDFs. Perplexity reads pictures but not PDFs.
+GIF, in the same menu, finds moving pictures you used before, or one on your device.
 ! What each AI can read: A small table with file icons across the top and "Free AIs" and "Paid AIs" down the side, with check marks.
 ## Attach a video
 1. Tap the plus button beside the message box and choose Video.
@@ -319,6 +322,7 @@ If you do nothing, it closes. Your work is always kept, and nothing stops workin
 Touching, scrolling or writing starts the 30 seconds again. A window you opened yourself never closes by itself. To change the time, open Settings and find Window management. You can choose from 10 seconds to 30 minutes.
 ## Sources
 Sources are the files you added and what you told the AIs to remember. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
+At the top of the finished work, four buttons open Sources, Recent chats, Gallery and Shared plan.
 ## Attachments
 Attachments are tools you put on the board when you need them. Open the menu and tap Attachments. Tap one to bring it onto the board, and tap its X to take it off.
 The list has the writing editor, the mixer, the audio editor, the video editor, and the buttons for video calls with Google Meet, Microsoft Teams and Zoom.

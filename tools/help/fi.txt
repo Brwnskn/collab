@@ -56,6 +56,8 @@ Mikään tekoäly ei johda pöytää. Jokainen vastaa, ja sinä päätät.
 ## Mikä Pyöreä pöytä on
 Pyöreä pöytä tarkoittaa sinua ja enintään kolmea tekoälyä samassa keskustelussa. Sinä olet isäntä, joten sinulla on aina paikka ja sinä päätät, kuka muu pöydässä istuu.
 Avaa vasemmalla oleva valikko, niin näet, ketkä ovat pöydässä. Avaa tai sulje luettelo napauttamalla Pyöreä pöytä. Sen vieressä oleva luku kertoo, montako kolmesta tekoälypaikasta on varattu.
+Siellä näkyvät vain kansioiden nimet, kuten Työkalut ja Lisää. Yksi on auki kerrallaan, tekoälyjesi paikalla. Sulje se tai jätä se hetkeksi rauhaan, niin tekoälysi palaavat.
+Jos tekoälyjä on yli kolme, ne istuvat isolla näytöllä ympärilläsi ja teksti pienenee hieman.
 Tietokoneella tai vaakasuorassa pidetyllä tabletilla valikko on vasemmalla, keskustelu keskellä ja valmis työsi oikealla.
 ## Pienet näytöt
 Pienellä puhelimella tai puhelin sivuttain näkyy yksi näkymä kerrallaan. Kun avaat yhden, edellinen sulkeutuu.
@@ -168,6 +170,7 @@ Napauta omaa viestiäsi, niin näet Kopioi ja Muuta ja kysy uudelleen.
 Viestisi menevät jokaiselle pöydän tekoälylle. Jos haluat kysyä vain yhdeltä, napauta sen ruutua keskustelun yläpuolella. Silloin vain se vastaa. Napauta ruutua uudelleen, niin puhut taas kaikille. Tämä ei ole yksityistä: muut tekoälyt voivat edelleen lukea, mitä siihen kirjoitat. Jos haluat jutella vain yhden tekoälyn kanssa, käytä painiketta Yksityinen.
 ## Lisää tiedosto
 Napauta viestikentän vieressä olevaa pluspainiketta. Valitse Kamera, Kuvat, Video tai Tiedostot. Tiedosto voi olla enintään 10 Mt ja video enintään 14 Mt. Saman valikon Lähteet näyttää jokaisen tähän keskusteluun lisäämäsi tiedoston, joten voit käyttää sitä uudelleen. CollabRater lukee tekstiä, koodia, Wordia, Exceliä, PDF:ää ja kuvia. Ilmaiset tekoälyt lukevat tekstiä, koodia, Wordia ja Exceliä. Kuviin tarvitaan maksullinen tekoäly omalla avaimellasi, samoin PDF-tiedostoihin. Perplexity lukee kuvia mutta ei PDF-tiedostoja.
+GIF samassa valikossa löytää liikkuvat kuvat, joita olet jo käyttänyt, tai kuvan laitteeltasi.
 ## Liitä video
 1. Napauta viestikentän vieressä olevaa pluspainiketta ja valitse Video.
 2. Valitse video laitteeltasi. Se voi olla enintään 14 Mt. Jos videosi on suurempi, leikkaa sitä ensin videoeditorissa.
@@ -307,6 +310,7 @@ Jos et tee mitään, se sulkeutuu. Työsi on aina tallessa, eikä mikään lakka
 Kosketus, vieritys tai kirjoittaminen aloittaa 30 sekuntia alusta. Itse avaamasi ikkuna ei koskaan sulkeudu itsestään. Muuta aikaa avaamalla Asetukset ja etsimällä Ikkunoiden hallinta. Voit valita 10 sekunnista 30 minuuttiin.
 ## Lähteet
 Lähteet ovat tiedostoja, joita lisäät, ja asioita, jotka käsket tekoälyjen muistaa. Yli 8 tuuman näytöillä ne on lueteltu valmiiden töidesi alla. Kun valmiita töitä on yli viisi, lähteet väistyvät. Kaikilla laitteilla ne kaikki löytyvät pluspainikkeesta.
+Valmiiden töiden yläpuolella neljä painiketta avaa: Lähteet, Viimeisimmät keskustelut, Galleria ja Yhteinen suunnitelma.
 ## Työkalut
 Työkalut ovat asioita, joita laitat taululle, kun tarvitset niitä. Avaa valikko ja napauta Työkalut. Laita työkalu taululle napauttamalla sitä ja pois napauttamalla sen X:ää.
 Luettelossa ovat tekstieditori, mikseri, äänieditori, videoeditori ja painikkeet videopuheluihin Google Meetissä, Microsoft Teamsissa ja Zoomissa.
