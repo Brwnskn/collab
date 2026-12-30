@@ -1,4 +1,4 @@
-# To complete: 44
+# To complete: 49
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 - [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
@@ -45,3 +45,8 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 78. Recording a call
 - [ ] 79. The music maker and the video maker, as one add-on for $2.50
 - [ ] 80. The board on the right also holds the conversations, the pictures and illustrations, and the additions, beside finished work and sources
+- [ ] 82. Cut in while an AI is speaking, by voice or with a tap
+- [ ] 83. The app understands speech in all 33 languages by itself, without a key
+- [ ] 84. No keys at all
+- [ ] 85. The Round Table with more than 3 AIs
+- [ ] 86. The sports and equity terminal
