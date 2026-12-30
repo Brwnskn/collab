@@ -79,3 +79,21 @@ class MemoryStore extends Store {
   Future<void> write(String key, String? value) async =>
       value == null ? _values.remove(key) : _values[key] = value;
 }
+
+/// Keeps an automatic test's values apart from a person's, deleting included.
+class NamespacedStore extends Store {
+  NamespacedStore(this._delegate, this.namespace);
+  final Store _delegate;
+  final String namespace;
+
+  String _key(String key) => '$namespace:$key';
+
+  @override
+  Future<String?> read(String key) => _delegate.read(_key(key));
+
+  @override
+  Future<String?> readSure(String key) => _delegate.readSure(_key(key));
+
+  @override
+  Future<void> write(String key, String? value) => _delegate.write(_key(key), value);
+}

@@ -28,7 +28,7 @@ jobs:
         working-directory: .
       - run: flutter pub get && flutter gen-l10n
       # Notices about features Flutter will move later do not stop the build. Errors and warnings do.
-      - run: python3 tools/check_languages.py
+      - run: python3 tools/check_languages.py && python3 tools/test_preflight_repairs.py
         working-directory: .
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
@@ -36,10 +36,7 @@ jobs:
         with:
           node-version: 22
       # The app and the server together.
-      - run: |
-          (cd ../server && node src/local.js > /tmp/server.log 2>&1 &)
-          sleep 3
-          SERVER_LOG=/tmp/server.log flutter test test_server/live_test.dart || { cat /tmp/server.log; exit 1; }
+      - run: bash ../tools/check_live_server.sh
 
   windows:
     needs: check
@@ -58,14 +55,20 @@ jobs:
       # The real app, on real Windows, used the way a person would. The second one checks it remembers.
       - run: |
           mkdir -p /c/pictures
-          flutter test integration_test/first_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=false
-          flutter test integration_test/second_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=false
+          for keys in false true; do flutter test integration_test/storage_mode_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=$keys; done
+          test_ai=(--dart-define=PRACTICE=true --dart-define=KEYS=true --dart-define=TEST_FAKE_AI=true "--dart-define=CI_TEST_RUN=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT")
+          flutter test integration_test/first_use_test.dart -d windows "${test_ai[@]}"
+          flutter test integration_test/second_use_test.dart -d windows "${test_ai[@]}"
       - run: rm -rf "$APPDATA"/com.example/collabrater
       - run: flutter build windows --release --dart-define=PRACTICE=true
       - name: Add the Microsoft files the app needs to start
         run: |
           out=build/windows/x64/runner/Release
           cp /c/Windows/System32/{msvcp140,vcruntime140,vcruntime140_1}.dll "$out/"
+          for f in collabrater.exe flutter_windows.dll msvcp140.dll vcruntime140.dll vcruntime140_1.dll; do
+            test -s "$out/$f" || { echo "::error::Missing $f"; exit 1; }
+          done
+          test -d "$out/data/flutter_assets"
           ls "$out"
       - name: Open the app and take a picture
         shell: pwsh

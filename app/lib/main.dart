@@ -1,10 +1,8 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
-import 'package:path_provider/path_provider.dart';
 
 import 'api.dart';
 import 'app.dart';
@@ -14,17 +12,16 @@ import 'relay.dart';
 import 'session.dart' as session_steps show Step;
 import 'session.dart' hide Step;
 import 'speech.dart';
-import 'store.dart';
+import 'storage_policy.dart';
 import 'tester.dart';
 import 'ui.dart' show openLink;
-import 'vault.dart';
 import 'voice_licenses.dart';
 import 'workspace.dart';
 
 // Set when the app is built. A test copy uses PRACTICE and talks to nothing.
-const _practice = bool.fromEnvironment('PRACTICE');
+const _practice = kPracticeMode;
 // Carl, Dec 29, 2026: no practice answers. A finished app can't give any, whatever it was built with. Only the automatic tests can turn this off, because they have no key.
-const _needsKeys = kReleaseMode || bool.fromEnvironment('KEYS', defaultValue: true);
+const _needsKeys = kRequiresAiKeys;
 const _server = String.fromEnvironment('SERVER_URL');
 
 Future<void> main() async {
@@ -33,12 +30,13 @@ Future<void> main() async {
   if (!_practice && !_server.startsWith('https://')) {
     throw StateError('Build with PRACTICE=true, or with SERVER_URL set to an https address.');
   }
-  final store = SecureStore();
+  final storage = await AppStorage.open(persistent: kPersistentStorage, practice: _practice,
+      fixtureId: kInternalFakeAi ? kInternalFixtureId : null);
+  final store = storage.store;
   final session = Session(_practice ? PracticeApi(store) : HttpApi(Uri.parse(_server)), store,
       practice: _practice, openPage: openLink);
-  final folder = await getApplicationSupportDirectory();
   final workspace = Workspace(
-    Vault(File('${folder.path}${Platform.pathSeparator}workspace.collabrater'), store),
+    storage.vault,
     practice: _practice,
     needsKeys: _needsKeys,
     recovery: const Duration(seconds: 60),

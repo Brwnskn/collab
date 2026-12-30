@@ -82,3 +82,7 @@ A test that was not run is not a pass. Newest first.
 - Whisper base (OpenAI, MIT, 151 MB): weak in Lithuanian, Latvian, Estonian, Greek, Slovak and Croatian. Hindi fails.
 - Whisper small (OpenAI, MIT, 357 MB): 90% or better in 27, Hindi fails. 1 to 2.4 seconds, so too slow.
 - NOT tested: Bengali, Irish, Maltese and Chinese, because the app has no voice for them. Also not: a person speaking, noise, a phone or tablet. No model is in the app yet.
+
+## Dec 30, 2026: ChatGPT's second package joined with the `regions` branch
+Details in `records/CHATGPT_REPAIR.md`. Run here: `tools/test_preflight_repairs.py` (7 checks), the server's own tests, the real server started and stopped twice by `tools/check_live_server.sh` with a stand-in for the app.
+NOT RUN: every Dart test, new and old, any build, any device. Flutter can't be installed here.

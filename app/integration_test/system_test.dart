@@ -9,6 +9,7 @@ import 'package:collabrater/device.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/speech.dart';
+import 'package:collabrater/storage_policy.dart';
 import 'package:collabrater/store.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/ui.dart';
@@ -19,7 +20,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:integration_test/integration_test.dart';
-import 'package:path_provider/path_provider.dart';
 
 import 'helpers.dart';
 
@@ -31,9 +31,11 @@ void main() {
     await firstUse(tester);
 
     // What was written is really on the device, locked, and opens again.
-    final file = File('${(await getApplicationSupportDirectory()).path}/workspace.collabrater');
+    final storage = await AppStorage.open(persistent: true, practice: true,
+        fixtureId: const String.fromEnvironment('CI_TEST_RUN'));
+    final file = storage.file!;
     expect(utf8.decode(await file.readAsBytes(), allowMalformed: true), isNot(contains('bike shop')));
-    final again = Workspace(Vault(file, SecureStore()), practice: true);
+    final again = Workspace(storage.vault, practice: true);
     await again.open();
     expect(again.damaged, isFalse);
     expect(again.chats.first.messages.first.text, 'Plan a sale for a bike shop');

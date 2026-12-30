@@ -30,7 +30,7 @@ jobs:
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter pub get && flutter gen-l10n
-      - run: python3 tools/check_languages.py
+      - run: python3 tools/check_languages.py && python3 tools/test_preflight_repairs.py
         working-directory: .
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
@@ -64,8 +64,13 @@ jobs:
           flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true
           mkdir -p /tmp/finished
           cp build/app/outputs/flutter-apk/app-release.apk "/tmp/finished/CollabRater-Android-$(echo "$MADE" | tr ' ' '-' | tr -d ':')-$CODE.apk"
+          aapt=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -type f -name aapt | sort -V | tail -n 1)
+          for apk in /tmp/pretend.apk /tmp/finished/*.apk; do
+            "$aapt" dump badging "$apk" > /tmp/badging.txt
+            grep -F "package: name='com.bsquared.collabrater.test'" /tmp/badging.txt
+          done
           ls -lh /tmp/finished /tmp/pretend.apk
-          unzip -l /tmp/finished/*.apk | grep -E "assets/voice|libsherpa|libjingle" | head -20
+          unzip -l /tmp/finished/*.apk | awk '/assets\/voice|libsherpa|libjingle/ {if (++n <= 20) print} END {if (!n) exit 1}'
       - name: Make room for the pretend phones
         working-directory: .
         run: |

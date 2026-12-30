@@ -4,7 +4,7 @@
 set -euo pipefail
 # Where to push. Without it, the two files stay in build/phones.
 to=${1:-}
-defines=$(for d in PRACTICE=true KEYS=false PICTURES=none; do printf '%s' "$d" | base64 | tr -d '\n'; echo; done | paste -sd, -)
+defines=$(for d in PRACTICE=true KEYS=true TEST_FAKE_AI=true "CI_TEST_RUN=${GITHUB_RUN_ID:-phones}" PICTURES=none; do printf '%s' "$d" | base64 | tr -d '\n'; echo; done | paste -sd, -)
 test=$PWD/integration_test/phones_test.dart
 # Puts the test helper back in; a finished copy leaves it out.
 flutter build apk --debug --config-only --target "$test"
