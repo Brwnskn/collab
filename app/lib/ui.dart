@@ -179,12 +179,17 @@ File freeName(Directory folder, String name) {
   return file;
 }
 
+/// Only for tests: takes the file instead of the device, so a test can look inside it.
+@visibleForTesting
+Future<bool> Function(String name, Uint8List bytes)? saveForTests;
+
 /// Saves into the CollabRater folder in the device's own Downloads. Nothing goes to B².
 /// With [ask], or where the device doesn't allow that folder, the user picks the place.
 Future<bool> saveFile(String name, Uint8List bytes, {bool made = false, bool ask = false}) async {
   final safe = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
   final folder = folderFor(safe, made: made);
   savedPlace = '';
+  if (saveForTests case final save?) return save(safe, bytes);
   if (!ask && safe.isNotEmpty) {
     try {
       if (Platform.isAndroid) {

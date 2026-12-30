@@ -128,3 +128,27 @@ IDs continue the supplied archive (last ID F80); reconcile against any newer rep
 | F94 | Old practice work used unscoped storage | OPEN, CARL'S DECISION: the data stays where it is and still opens. Moving it needs a step that brings it along. |
 
 No production readiness, remote commit, push, build, paid service or user test is claimed.
+
+## Found by the app check of Dec 30, 2026, 03:18 (run 52719720193)
+WRITTEN means the code is there. The next check decides.
+
+| ID | What | Cause | Status |
+| --- | --- | --- | --- |
+| F95 | Menu folders, 360 wide: the AIs were not there after the quiet time | The test moved ten pixels, which counts as a tap. It opened Settings and closed the menu. The first report guessed at the app; that was wrong. | WRITTEN: a real scroll in `widget_test.dart`. |
+| F96 | After scrolling far down in a folder, the AIs could come back out of view | The menu kept its place. Found while looking into F95, by reading the code. | WRITTEN: `_touchFolder` in `screen.dart` goes back up, with a test. The design is unchanged. |
+| F97 | Copying a chat: "Chat options" not found | The test tapped More again after its helper had closed it | WRITTEN: the extra tap is gone. The test now presses all three choices and looks inside the copied words and both files (`saveForTests` in `ui.dart`). |
+| F98 | "to Atlanta" was heard as "at Lanta" | The voice sounds a little different each time, and the small ear (Moonshine tiny) sometimes gets a little word wrong. Measured below. | OPEN. The test still wants every word and can fail by chance, about 3 times in 100 for this sentence. A better ear is the likely cure. |
+| F99 | One wrong word hid the tests of all languages | One long test | WRITTEN: every sentence, all 28 languages and the five extra voices each have a test of their own. |
+
+F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
+
+| Steps | Speed | Wrong |
+| --- | --- | --- |
+| 5 (the app's) | 1.05 (the app's) | 5 of 145 |
+| 6 | 1.05 | 4 of 145 |
+| 7 | 1.05 | 5 of 145 |
+| 8 | 1.05 | 2 of 295 |
+| 5 | 1.0 | 4 of 200 |
+| 5 | 0.95 | 1 of 150 |
+
+20 other sentences, each in ten voices: 5 steps 10 of 200 wrong, 8 steps 10 of 200 wrong, 5 steps at normal speed 8 of 200 wrong. So the voice's setting was not changed. "in Tennessee" was the hardest. Real people into a real microphone were not tested.

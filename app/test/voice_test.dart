@@ -62,47 +62,65 @@ void main() {
   });
 
   final parts = Platform.environment['VOICE'];
-  test('the real voice speaks and the real ear hears the same words', () async {
-    final engine = _engine();
-    expect(engine, isNotNull);
-    final v = InsideVoice(folder: parts, library: engine);
-    addTearDown(v.close);
+  // Each of these stands alone, so one that fails hides none of the others.
+  group('the real voice', skip: parts == null ? 'needs the big parts, see tools/get_voice.sh' : false, () {
+    late final InsideVoice v;
+    setUpAll(() {
+      final engine = _engine();
+      expect(engine, isNotNull);
+      v = InsideVoice(folder: parts, library: engine)..wake('en', voice: true);
+    });
+    tearDownAll(() => v.close());
     String plain(String s) => s.toLowerCase().replaceAll(RegExp(r"[^a-z' ]"), '').trim();
-    final clock = Stopwatch()..start();
-    v.wake('en', voice: true);
+
     for (final (who, said) in const [
       'What will the weather be like in Nashville tomorrow afternoon?',
       'Help me plan a Saturday sale for a bike shop.',
       'How many miles is it from Nashville to Atlanta?',
     ].indexed) {
-      clock.reset();
-      final wav = await v.say(said, 'en', who);
-      final spoke = clock.elapsedMilliseconds;
-      expect(wav, isNotNull);
-      clock.reset();
-      final heard = await v.words(_asRecorded(wav!));
-      // ignore: avoid_print
-      print('spoke in $spoke ms, heard in ${clock.elapsedMilliseconds} ms: $heard');
-      expect(plain(heard!), plain(said));
+      test('the ear hears every word: $said', () async {
+        final clock = Stopwatch()..start();
+        final wav = await v.say(said, 'en', who);
+        final spoke = clock.elapsedMilliseconds;
+        expect(wav, isNotNull);
+        clock.reset();
+        final heard = await v.words(_asRecorded(wav!));
+        // ignore: avoid_print
+        print('spoke in $spoke ms, heard in ${clock.elapsedMilliseconds} ms: $heard');
+        expect(plain(heard!), plain(said));
+      });
     }
-    expect(await v.words(wavOf(Float32List(16000), 16000)), isEmpty, reason: 'silence is no word');
+
+    test('silence is no word', () async {
+      expect(await v.words(wavOf(Float32List(16000), 16000)), isEmpty);
+    });
+
     // Every language it promises makes a sound, and an unknown sign breaks nothing.
     for (final language in speaksInside) {
-      final wav = await v.say('CollabRater 2027. ☺', language, 3);
-      expect(wav?.length ?? 0, greaterThan(20000), reason: language);
+      test('speaks $language', () async {
+        final wav = await v.say('CollabRater 2027. ☺', language, 3);
+        expect(wav?.length ?? 0, greaterThan(20000));
+      });
     }
+
     // The languages with a voice of their own.
-    for (final (language, said) in const [
-      ('bn', 'আগামীকাল আবহাওয়া কেমন থাকবে? আমি বাগানে কাজ করতে চাই।'),
-      ('ga', 'Conas a bheidh an aimsir amárach? Ba mhaith liom obair sa ghairdín.'),
-      ('mt', 'Kif se jkun it-temp għada? Irrid naħdem fil-ġnien.'),
-      ('zh', '明天天气怎么样？我想在花园里工作。'),
-      ('zh', '明天天氣怎麼樣？我想在花園裡工作。'),
+    for (final (name, language, said) in const [
+      ('Bengali', 'bn', 'আগামীকাল আবহাওয়া কেমন থাকবে? আমি বাগানে কাজ করতে চাই।'),
+      ('Irish', 'ga', 'Conas a bheidh an aimsir amárach? Ba mhaith liom obair sa ghairdín.'),
+      ('Maltese', 'mt', 'Kif se jkun it-temp għada? Irrid naħdem fil-ġnien.'),
+      ('Simplified Chinese', 'zh', '明天天气怎么样？我想在花园里工作。'),
+      ('Traditional Chinese', 'zh', '明天天氣怎麼樣？我想在花園裡工作。'),
     ]) {
-      expect(v.speaks(language), isTrue, reason: language);
-      expect((await v.say(said, language, 2))?.length ?? 0, greaterThan(60000), reason: said);
+      test('speaks $name', () async {
+        // The first question also finds out which voices are in this copy.
+        final wav = await v.say(said, language, 2);
+        expect(v.speaks(language), isTrue);
+        expect(wav?.length ?? 0, greaterThan(60000));
+      });
     }
-    // Two at the table do not sound the same.
-    expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
-  }, skip: parts == null ? 'needs the big parts, see tools/get_voice.sh' : false, timeout: const Timeout(Duration(minutes: 5)));
+
+    test('two at the table do not sound the same', () async {
+      expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
+    });
+  }, timeout: const Timeout(Duration(minutes: 3)));
 }

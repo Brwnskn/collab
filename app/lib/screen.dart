@@ -288,6 +288,7 @@ class _MainScreenState extends State<MainScreen> {
     _searchFocus.dispose();
     _messageFocus.dispose();
     _scroll.dispose();
+    _menuScroll.dispose();
     super.dispose();
   }
 
@@ -1077,6 +1078,7 @@ class _MainScreenState extends State<MainScreen> {
   /// A folder takes their place, and when it is closed or left alone for a while, the AIs are back.
   String _folder = 'table';
   Timer? _backToAis;
+  final _menuScroll = ScrollController();
 
   void _openFolder(String key) {
     setState(() => _folder = _folder != key
@@ -1092,7 +1094,12 @@ class _MainScreenState extends State<MainScreen> {
     _backToAis?.cancel();
     if (_folder == 'table') return;
     _backToAis = Timer(Duration(seconds: w.settings.closeAfter), () {
-      if (mounted) setState(() => _folder = 'table');
+      if (!mounted) return;
+      // Someone who had scrolled down in a long folder would not see that the AIs are back, so the menu goes back up too.
+      for (final p in _menuScroll.positions) {
+        p.jumpTo(p.minScrollExtent);
+      }
+      setState(() => _folder = 'table');
     });
   }
 
@@ -1140,7 +1147,7 @@ class _MainScreenState extends State<MainScreen> {
 
     return Listener(onPointerDown: (_) => _touchFolder(), onPointerMove: (_) => _touchFolder(), onPointerSignal: (_) => _touchFolder(), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Expanded(
-        child: ListView(children: [
+        child: ListView(controller: _menuScroll, children: [
           Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(4, 8, 14, 0),
