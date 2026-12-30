@@ -10,43 +10,58 @@ permissions:
 
 concurrency:
   group: android-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   FLUTTER_VERSION: 3.50.4
 
 jobs:
   check:
+    # Fail closed: set this repository variable to the exact owner-approved commit SHA.
+    if: github.sha == vars.APPROVED_ANDROID_SHA
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
       run:
         working-directory: app
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Carl's whole list, checked against the code
         run: python3 tools/check_list.py
         working-directory: .
       - run: git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter pub get && flutter gen-l10n
-      - run: python3 tools/check_languages.py && python3 tools/test_preflight_repairs.py
+      - run: python3 tools/check_languages.py
+        working-directory: .
+      - run: python3 tools/test_preflight_repairs.py
         working-directory: .
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Controlled app/server integration with cleanup
+        run: bash ../tools/check_live_server.sh
+      - name: Upload failed controlled server log
+        if: failure()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: CollabRater-Android-server-log
+          path: ${{ runner.temp }}/collabrater-server.log
+          if-no-files-found: warn
+          retention-days: 14
 
   android:
     needs: check
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 60
     defaults:
       run:
         working-directory: app
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78 # v6.2.0
         with:
           distribution: temurin
           java-version: 17
@@ -59,15 +74,18 @@ jobs:
         run: |
           MADE=$(TZ=America/Chicago date '+%Y-%m-%d %H:%M')
           CODE=${GITHUB_SHA::7}
-          flutter build apk --release --target-platform android-x64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true
+          flutter build apk --release --target-platform android-x64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true
           cp build/app/outputs/flutter-apk/app-release.apk /tmp/pretend.apk
-          flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true
+          flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true
           mkdir -p /tmp/finished
           cp build/app/outputs/flutter-apk/app-release.apk "/tmp/finished/CollabRater-Android-$(echo "$MADE" | tr ' ' '-' | tr -d ':')-$CODE.apk"
-          aapt=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -type f -name aapt | sort -V | tail -n 1)
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK not found}}"
+          aapt=$(find "$sdk/build-tools" -type f -name aapt | sort -V | tail -n 1)
+          test -x "$aapt"
           for apk in /tmp/pretend.apk /tmp/finished/*.apk; do
-            "$aapt" dump badging "$apk" > /tmp/badging.txt
-            grep -F "package: name='com.bsquared.collabrater.test'" /tmp/badging.txt
+            test -s "$apk"
+            "$aapt" dump badging "$apk" > /tmp/package-badging.txt
+            grep -F "package: name='com.bsquared.collabrater.test'" /tmp/package-badging.txt
           done
           ls -lh /tmp/finished /tmp/pretend.apk
           unzip -l /tmp/finished/*.apk | awk '/assets\/voice|libsherpa|libjingle/ {if (++n <= 20) print} END {if (!n) exit 1}'
@@ -84,7 +102,7 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       # A small, old phone and a new one.
-      - uses: reactivecircus/android-emulator-runner@v2
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 28
           arch: x86_64
@@ -94,7 +112,7 @@ jobs:
           ram-size: 4096M
           working-directory: app
           script: ../tools/android_check.sh /tmp/pictures/old
-      - uses: reactivecircus/android-emulator-runner@v2
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         if: ${{ !cancelled() }}
         with:
           api-level: 35
@@ -106,12 +124,31 @@ jobs:
           ram-size: 4096M
           working-directory: app
           script: ../tools/android_check.sh /tmp/pictures/new
-      # Only reached when every test above has passed. GitHub takes no file over 100 MB, so it goes in pieces, on a branch of its own.
-      - name: Leave the finished copy where Claude can fetch it
+      # Distribution candidate is uploaded only after all controlled checks pass.
+      - name: Verify Android release candidate and checksum
         run: |
-          cd "$(mktemp -d)"
-          git init -q -b android-download
-          sha256sum /tmp/finished/*.apk | sed 's|/tmp/finished/||' > SUM.txt
-          split -b 45m /tmp/finished/*.apk piece-
-          git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Android copy of ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-download
+          set -euo pipefail
+          cd /tmp/finished
+          shopt -s nullglob
+          apks=(*.apk)
+          test "${#apks[@]}" -eq 1
+          test -s "${apks[0]}"
+          sha256sum "${apks[0]}" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - name: Upload Android test copy
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: CollabRater-Android-test-copy
+          path: |
+            /tmp/finished/*.apk
+            /tmp/finished/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload internal Android screenshots
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: CollabRater-Android-screenshots
+          path: /tmp/pictures/**/*.png
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
 
 import 'package:collabrater/ai.dart';
 import 'package:collabrater/api.dart';
@@ -9,8 +8,8 @@ import 'package:collabrater/device.dart';
 import 'package:collabrater/export.dart';
 import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/speech.dart';
-import 'package:collabrater/storage_policy.dart';
 import 'package:collabrater/store.dart';
+import 'package:collabrater/storage_policy.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/ui.dart';
 import 'package:collabrater/vault.dart';
@@ -19,6 +18,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:integration_test/integration_test.dart';
 
 import 'helpers.dart';
@@ -55,9 +55,10 @@ void main() {
     expect(await phoneId(), id);
     expect(await TesterLock.numberFor(id), matches(RegExp(r'^[2-9A-Z]{4}-[2-9A-Z]{4}$')));
     // The lock keeps its code here. Without this, a tester would need a new code every time.
-    await SecureStore().write('systemTest', 'kept');
-    expect(await SecureStore().read('systemTest'), 'kept');
-    await SecureStore().write('systemTest', null);
+    final isolated = NamespacedStore(SecureStore(), kTestNamespace);
+    await isolated.write('systemTest', 'kept');
+    expect(await isolated.read('systemTest'), 'kept');
+    await isolated.write('systemTest', null);
   });
 
   testWidgets('voices never break the app', (tester) async {
@@ -69,13 +70,14 @@ void main() {
     expect(await rootBundle.loadString('platform/android/fonts/LICENSES.txt'), contains('OPEN FONT LICENSE'));
   });
 
-  testWidgets('the setup shows every step, and the real AI companies answer', (tester) async {
+  testWidgets('the setup shows every step, and simulated providers reject invalid keys', (tester) async {
     final store = MemoryStore();
     await store.write('practiceAccounts', 'test@example.com');
     await store.write('practiceSignedIn', 'test@example.com');
     await store.write('token', 'practice');
     final session = s.Session(PracticeApi(store), store, practice: true);
-    final w = Workspace(Vault(null, store), practice: true, needsKeys: true);
+    final w = Workspace(Vault(null, store), practice: true, needsKeys: true,
+      makeClient: () => MockClient((_) async => http.Response('invalid API key', 401)));
     await tester.pumpWidget(CollabRaterApp(session: session, workspace: w, speech: Speech()));
     await w.open();
     await session.begin();
@@ -93,8 +95,8 @@ void main() {
     await picture(tester, '8-setup-4');
     await press(tester, find.byKey(const Key('yes')));
     await picture(tester, '8-setup-5');
-    // A made-up key goes to each real company. The right answer is that company saying the key is wrong.
-    for (final ai in [...keyPages.keys.where((a) => a != 'ollama')]) {
+    // No real provider traffic in this controlled test.
+    for (final ai in ['gemini', 'groq']) {
       final said = await tester.runAsync(() async {
         try {
           await w.addKey(ai, 'not-a-real-key', trial: true);
@@ -103,33 +105,9 @@ void main() {
           return e.name;
         }
       });
-      // ignore: avoid_print
-      print('$ai says: $said');
-      if (ai != 'sea-lion') expect(said, 'bad_key', reason: ai);
+      expect(said, 'bad_key', reason: ai);
+      expect(w.hasKey(ai), isFalse);
     }
-    // The same for every company behind the pull-out list. What each one said is kept, so a dead address can't hide.
-    final heard = <String, String>{};
-    await tester.runAsync(() async {
-      for (final a in fieldAis) {
-        try {
-          await w.addKey(a.id, 'not-a-real-key', trial: true).timeout(const Duration(seconds: 40));
-          heard[a.id] = 'accepted';
-        } on AiProblem catch (e) {
-          heard[a.id] = e.name;
-        } catch (e) {
-          heard[a.id] = e.runtimeType.toString();
-        }
-        // OpenRouter shows its models to everyone, so there it can also be seen whether this AI is still offered.
-        if (a.from == 'openrouter') {
-          try {
-            heard[a.id] = '${heard[a.id]}, offers ${(await keyedAi(a.id, 'not-a-real-key', http.Client.new).models()).take(2).join(' ')}';
-          } catch (e) {
-            heard[a.id] = '${heard[a.id]}, NOTHING OFFERED';
-          }
-        }
-      }
-    });
-    File('/tmp/heard.json').writeAsStringSync(jsonEncode(heard));
     await tester.pumpWidget(const SizedBox());
     w.dispose();
   });

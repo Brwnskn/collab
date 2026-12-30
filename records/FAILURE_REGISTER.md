@@ -105,3 +105,26 @@ App tests, Dec 29, 2026, 03:28: 145 of 145 pass on Linux.
 | F78 | Carl was told things were done, and his app did not have them | CAUSE FOUND: his copy was made from e3b60d8 (Dec 29, 00:59). Every fix came after that, and no app was made since. "Done" was said about the code, not about his app. |
 | F79 | Nobody could see which code a copy was made from. The file always had the same name and the same version number | WRITTEN: day, time and code are in the file's name and in the app under More. Runs in the next build. |
 | F80 | On Android 9 the first second of a video's sound was missing in the mixer and the sound editor | FIXED Dec 29, 2026. The system reports 45,158 samples of silence where there are about 2,000. Found on a pretend phone with Android 9. |
+
+## 2026-12-30 — internal pre-push repair candidate (ChatGPT)
+
+IDs continue the supplied archive (last ID F80); reconcile against any newer repository before merging. WRITTEN is not the same as verified on Windows or Android.
+
+| ID | Defect | Candidate status |
+| --- | --- | --- |
+| F81 | Floating and obsolete action references | WRITTEN: all 12 workflows use full verified release SHAs; YAML parsed; actual runner compatibility pending. |
+| F82 | Background server had no cleanup or readiness check | LOCALLY VERIFIED: seven regression checks include success/failure process cleanup; actual Node readiness/port-close tested with simulated app success and failure. Live Flutter test pending. |
+| F83 | KEYS=false used persistent storage | WRITTEN: debug practice only, memory store and null-file vault; Dart unit and device integration tests added, not run. |
+| F84 | Practice and production vault keys and paths shared a namespace | PARTLY: automatic tests have a place of their own. A test copy's own data was not moved, because an update would have hidden every chat and key in it. Carl decides (F94). |
+| F85 | Reset could touch production path or erase persistence evidence | WRITTEN: per-run fixture namespace, Windows persistence pair shares one ID; removed broad APPDATA deletion; device tests pending. |
+| F86 | ICU malformed brace false pass | LOCALLY VERIFIED: simple-placeholder grammar rejects malformed or unsupported braces and detects duplicate occurrences. |
+| F87 | Language checker not strict, depended on current working directory | LOCALLY VERIFIED: absolute repo-root resolution and missing/incomplete/invalid data blocks normal gate; release fluency gate remains intact. |
+| F88 | Generated Android package ID not validated | WRITTEN: verify exact APK package ID via aapt after both builds, verify emulator installed ID; Android build pending. |
+| F89 | Android artifacts delivered via force-push; incomplete artifact validation | WRITTEN: checked APK and checksum, required artifact upload, Windows executable/runtime DLL checks; owner approval required for distribution route change and build verification. |
+| F90 | Screenshot evidence not separate artifacts | WRITTEN: diagnostic uploads on both platforms, warn if absent; real runner capture pending. |
+| F91 | Triage trigger mismatch and privileged auto-fix push | WRITTEN: actual workflow names, read-only permissions, exact failed SHA, separated log/manifest/parity, local patch artifact; disabled until owner enables. |
+| F92 | Push-only branches did not enforce Carl's approval | WRITTEN: exact approved SHA variables, unset means skipped check and downstream build. Repository configuration and GitHub execution not verified. |
+| F93 | Existing controlled system test called real AI providers | WRITTEN: mocked answers in the system test. The real companies are asked in a check of their own, app/test_live/companies_test.dart, run by Call checks. Not run. |
+| F94 | Old practice work used unscoped storage | OPEN, CARL'S DECISION: the data stays where it is and still opens. Moving it needs a step that brings it along. |
+
+No production readiness, remote commit, push, build, paid service or user test is claimed.

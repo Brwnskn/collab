@@ -1,0 +1,167 @@
+name: CI Triage (Draft Only)
+
+# Draft evidence and a patch for Carl/Claude to review.
+# No commits, pushes, PR creation, deployment or app builds.
+on:
+  workflow_run:
+    workflows: ["Windows test copy", "Android test copy"]
+    types: [completed]
+    branches: [build-windows, build-android]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: triage-${{ github.event.workflow_run.id }}-${{ github.event.workflow_run.run_attempt }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    if: >-
+      vars.ENABLE_CI_TRIAGE == 'true' &&
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      ((github.event.workflow_run.name == 'Windows test copy' &&
+        github.event.workflow_run.head_branch == 'build-windows') ||
+       (github.event.workflow_run.name == 'Android test copy' &&
+        github.event.workflow_run.head_branch == 'build-android'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Resolve triage artifact name
+        id: triage_name
+        if: always()
+        shell: bash
+        env:
+          SOURCE_RUN_ID: ${{ github.event.workflow_run.id }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+          CURRENT_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          run_id="${SOURCE_RUN_ID:-$CURRENT_RUN_ID}"
+          if [[ ! "$run_id" =~ ^[0-9]+$ ]]; then
+            echo "::error::Invalid workflow run ID."
+            exit 1
+          fi
+          printf 'name=CollabRater-triage-%s-%s-%s\n' "$run_id" "$CURRENT_RUN_ID" "$CURRENT_ATTEMPT" >> "$GITHUB_OUTPUT"
+
+      - name: Pull failed logs and original artifact manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          SOURCE_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          SOURCE_REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/triage
+
+          if ! gh run view "$RUN_ID" --repo "$SOURCE_REPOSITORY" --attempt "$SOURCE_ATTEMPT" --log-failed > /tmp/triage/failed.raw; then
+            tail -n 200 /tmp/triage/failed.raw > /tmp/triage/failed.log
+            rm /tmp/triage/failed.raw
+            echo "::error::Could not retrieve the complete failed log."
+            exit 1
+          fi
+          tail -n 200 /tmp/triage/failed.raw > /tmp/triage/failed.log
+          rm /tmp/triage/failed.raw
+
+          # Do not duplicate or extract untrusted artifact archives.
+          # The manifest preserves names, IDs and download metadata.
+          if ! gh api --paginate "repos/$SOURCE_REPOSITORY/actions/runs/$RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | {id, name, expired, archive_download_url, size_in_bytes}' > /tmp/triage/artifact-manifest.jsonl; then
+            rm -f /tmp/triage/artifact-manifest.jsonl
+            echo "::warning::Could not retrieve the original artifact manifest."
+          fi
+
+      - name: Verify triage diagnostic files
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -s /tmp/triage/failed.log ]; then
+            echo "::error::Triage failure log is missing or empty."
+            exit 1
+          fi
+          if [ ! -s /tmp/triage/artifact-manifest.jsonl ]; then
+            echo "::warning::No original artifact manifest available."
+          fi
+
+      - name: Check out the exact failed commit without stored credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Prepare deterministic mechanical patch (no app or vault edits)
+        shell: bash
+        env:
+          SOURCE_BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          set -euo pipefail
+          case "$SOURCE_BRANCH" in
+            build-windows) target=.github/workflows/windows-test-copy.yml ;;
+            build-android) target=.github/workflows/android-test-copy.yml ;;
+            *) echo "::error::Unexpected build branch."; exit 1 ;;
+          esac
+          export TARGET="$target"
+
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          p = Path(os.environ["TARGET"])
+          if p.is_symlink() or not p.is_file() or p.resolve().parent != Path(".github/workflows").resolve():
+              raise SystemExit("Expected regular workflow file not found")
+          old = p.read_bytes()
+          new = old.replace(
+              b'export PATH="/c/flutter\\bin:$PATH"',
+              b'export PATH="/c/flutter/bin:$PATH"',
+          )
+          if new != old:
+              p.write_bytes(new)
+          PY
+
+          git diff --no-ext-diff --no-textconv -- "$target" > /tmp/triage/mechanical.patch
+          if [ -s /tmp/triage/mechanical.patch ]; then
+            git diff --check -- "$target"
+            echo "A candidate patch is available for human review."
+          else
+            rm -f /tmp/triage/mechanical.patch
+            echo "No matching mechanical defect was found; no patch generated."
+          fi
+
+      - name: Write separate parity notes
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/triage
+          {
+            echo "## Parity Snapshot"
+            echo "Failed commit: ${{ github.event.workflow_run.head_sha }}"
+            if [ -d .github/workflows ] && [ -d app ]; then
+              echo "- ANDROID_PKG refs:"
+              grep -rn -- "com.bsquared.collabrater.test" app/ .github/workflows/ || echo "  (none)"
+              echo "- dart-define parity:"
+              grep -rnE -- "--dart-define=(PRACTICE|KEYS)=" .github/workflows/ || echo "  (none)"
+              echo "- Windows DLL references:"
+              grep -rnE "msvcp140\.dll|vcruntime140\.dll|vcruntime140_1\.dll" .github/workflows/ || echo "  (none)"
+            else
+              echo "Source unavailable; parity inspection not performed."
+            fi
+          } > /tmp/triage/parity-notes.md
+
+      - name: Upload triage evidence and candidate patch
+        if: always() && steps.triage_name.outcome == 'success'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: ${{ steps.triage_name.outputs.name }}
+          path: |
+            /tmp/triage/failed.log
+            /tmp/triage/artifact-manifest.jsonl
+            /tmp/triage/parity-notes.md
+            /tmp/triage/mechanical.patch
+          if-no-files-found: warn
+          retention-days: 14

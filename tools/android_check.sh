@@ -7,19 +7,23 @@ python3 ../tools/android_check.py "$pictures" &
 helper=$!
 cleanup() {
   local rc=$?
-  [ "$rc" -eq 0 ] || adb logcat -d | tail -n 120 || true
+  if [ "$rc" -ne 0 ]; then
+    adb logcat -d | tail -n 120 || true
+  fi
+  adb shell am force-stop "$app" 2>/dev/null || true
   kill "$helper" 2>/dev/null || true
   wait "$helper" 2>/dev/null || true
-  python3 ../tools/show_pictures.py "$pictures" || true
-  exit "$rc"
+  return "$rc"
 }
 trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
 adb shell settings put secure show_ime_with_hard_keyboard 0
 
-for keys in false true; do
-  flutter test integration_test/storage_mode_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=$keys
-done
-flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=true --dart-define=TEST_FAKE_AI=true "--dart-define=CI_TEST_RUN=${GITHUB_RUN_ID:-local}-${GITHUB_RUN_ATTEMPT:-0}-$$" --dart-define=PICTURES=http://10.0.2.2:9999 || { adb logcat -d -s CollabRater:V | tail -20; exit 1; }
+flutter test integration_test/storage_mode_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=false
+flutter test integration_test/storage_mode_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=true
+fixture="${GITHUB_RUN_ID:-local}-${GITHUB_RUN_ATTEMPT:-0}-$$"
+flutter test integration_test/android_test.dart -d emulator-5554 --dart-define=PRACTICE=true --dart-define=KEYS=true --dart-define=TEST_FAKE_AI=true "--dart-define=CI_TEST_RUN=$fixture" --dart-define=PICTURES=http://10.0.2.2:9999 || { adb logcat -d -s CollabRater:V | tail -20; exit 1; }
 adb logcat -d -s CollabRater:V | tail -20
 # Old Android has no Documents folder, and says so with an error.
 pkill -f 'GradleDaemon|KotlinCompileDaemon' || true
@@ -31,9 +35,12 @@ else
   adb shell 'ls -l /sdcard/Download /sdcard/Documents 2>/dev/null || true' | grep -i "test plan.*pdf"
 fi
 
-adb uninstall $app || true
+if adb shell pm path "$app" | grep -q "^package:"; then
+  adb uninstall "$app"
+fi
 copy=${COPY:-/tmp/pretend.apk}
 adb install -r "$copy"
+adb shell pm path "$app" | grep -q "^package:"
 adb logcat -c
 adb shell am start -W -n $app/com.bsquared.collabrater.MainActivity
 # The opening page comes first.

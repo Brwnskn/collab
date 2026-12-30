@@ -83,6 +83,18 @@ A test that was not run is not a pass. Newest first.
 - Whisper small (OpenAI, MIT, 357 MB): 90% or better in 27, Hindi fails. 1 to 2.4 seconds, so too slow.
 - NOT tested: Bengali, Irish, Maltese and Chinese, because the app has no voice for them. Also not: a person speaking, noise, a phone or tablet. No model is in the app yet.
 
-## Dec 30, 2026: ChatGPT's second package joined with the `regions` branch
-Details in `records/CHATGPT_REPAIR.md`. Run here: `tools/test_preflight_repairs.py` (7 checks), the server's own tests, the real server started and stopped twice by `tools/check_live_server.sh` with a stand-in for the app.
-NOT RUN: every Dart test, new and old, any build, any device. Flutter can't be installed here.
+## Internal repairs — 2026-12-30
+
+Source: supplied ZIP, separate local repair copy; no current GitHub revision verified.
+
+- Python regression suite: 7/7 passed (baseline catalog, missing key, malformed brace, wrong placeholder, duplicated placeholder, simulated app success/failure server cleanup).
+- Actual Node v24.24.0 server, simulated Flutter command: 2/2 local smoke cases; root HTTP response received, port 8787 closed on both exits, statuses 0 and 7 preserved. WebSocket dependency not installed; no call or Flutter test claimed.
+- 12 YAML workflows parsed; all action references are full 40-character pins; changed POSIX shell blocks passed syntax parsing. PowerShell execution, GitHub expression execution, SDK/Flutter compilation and actual artifact generation not verified.
+- Dart unit, compiled-key-mode integration, Windows/Android UI suites: WRITTEN/updated, NOT RUN. Flutter and Dart unavailable locally.
+- Original locale checker reported 33/33 written; fluent review 0/33, strict production-language gate remains red. Written coverage is not translation-quality proof.
+- Real user testing, live provider usage, real payments and account tests were not performed.
+- Keep this report within engineering. Do not provide internal outcomes or expected behavior to independent beta testers.
+
+## Dec 30, 2026: the package above joined with the `regions` branch
+Run here: `tools/test_preflight_repairs.py` (7 checks), the server's own 79 tests, the real server started and stopped twice by `tools/check_live_server.sh` with a stand-in for the app.
+NOT RUN: every Dart test, new and old, the check of the real AI companies, any build, any device. Flutter can't be installed here.

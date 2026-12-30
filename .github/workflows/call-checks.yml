@@ -20,8 +20,8 @@ jobs:
       run:
         working-directory: calls
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - run: git clone --depth 1 -b 3.50.4 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
@@ -56,7 +56,7 @@ jobs:
           xvfb-run -a -s "-screen 0 1280x960x24" flutter test integration_test/own_call_test.dart -d linux --dart-define=CALL_FILE=/tmp/call.json
           convert /tmp/call.png -quality 80 /tmp/call.jpg
           echo PICTURE; base64 -w 0 /tmp/call.jpg; echo
-      # The whole app, started and used like a person would, and a made-up key sent to every real AI company: each has to answer that the key is wrong.
+      # The whole app, started and used like a person would. No real AI company is asked here.
       - name: Use the whole app
         if: always()
         working-directory: app
@@ -69,6 +69,16 @@ jobs:
           ../tools/system_check.sh linux linux /tmp/pictures/linux
           X
           LANG=en_US.UTF-8 dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' bash /tmp/with.sh
-          echo "HEARD $(cat /tmp/heard.json)"
+      # Free: a made-up key goes to every real AI company, and each has to answer that the key is wrong.
+      # On its own, so a company that is down for a moment can't fail the app's tests. Its result shows in the log.
+      - name: Ask every real AI company
+        if: always()
+        continue-on-error: true
+        working-directory: app
+        run: |
+          flutter test --reporter expanded test_live/companies_test.dart
+      - name: What every company said
+        if: always()
+        run: echo "HEARD $(cat /tmp/heard.json)" || true
       - if: failure()
         run: tail -40 /tmp/relay.log; pactl list short sources

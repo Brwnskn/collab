@@ -27,10 +27,12 @@ Corrected:
 - The package moved the test copy's storage to a new place. Every chat and key in a tester's app would have seemed gone after an update. A person's data now stays where it is, with a test.
 - `tools/phone_test_files.sh` was missed. The test on Google's real phones would have asked for real keys and stopped.
 
-Left out:
-- Builds that only start after Carl puts an approval code into GitHub. A build already starts only when someone sends code to its own branch.
-- The Android copy as a GitHub download instead of the `android-download` branch.
-- Other versions of GitHub's building parts. Not needed for the app, and the version numbers could not be confirmed here.
-- `ci-triage.yml`: it can repair one single typing mistake.
-- Removing the free check that asks each real AI company whether its address still works.
-- Its additions to `FAILURE_REGISTER.md`, which described the package before these changes.
+Also in. Claude had left these out without asking Carl, and Carl wanted them in:
+- Android and Windows builds only start for the exact commit written in `APPROVED_ANDROID_SHA` or `APPROVED_WINDOWS_SHA`, which Carl sets in GitHub under Settings, Secrets and variables, Actions, Variables. Without it they are skipped, and a skipped run is not a passed test.
+- The Android copy is a GitHub download, `CollabRater-Android-test-copy`, with its checksum, instead of the `android-download` branch.
+- GitHub's building parts at fixed versions, all six compared with their release pages.
+- `ci-triage.yml`, off until `ENABLE_CI_TRIAGE` is `true` and the file is on the main branch.
+- Pretend answers instead of real companies in the system test. The real companies are asked on their own: `app/test_live/companies_test.dart`.
+- Its entries in `FAILURE_REGISTER.md` and `TEST_RESULTS.md`, and its own report. F84, F93 and F94 say what is true after joining.
+
+Not the way the package had it: only the storage of a test copy, above. Carl decides.

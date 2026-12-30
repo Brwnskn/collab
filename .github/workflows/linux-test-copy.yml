@@ -25,7 +25,7 @@ jobs:
       run:
         working-directory: app
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: |
           sudo apt-get update -q
           sudo apt-get install -yq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libsecret-1-dev \
@@ -57,7 +57,7 @@ jobs:
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
       - run: flutter build linux --release --dart-define=PRACTICE=true
       - run: python3 ../tools/make_linux.py pack
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: linux-before-install-check
           path: app/build/CollabRater-Linux-test-copy.deb
@@ -70,8 +70,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: linux-before-install-check
       - name: Install it, open it from its menu entry, and take a picture
@@ -92,7 +92,7 @@ jobs:
           xvfb-run -a -s '-screen 0 1400x900x24' bash -e /tmp/open.sh
           python3 tools/show_pictures.py /tmp/pictures/opened
           sudo apt-get remove -yq collabrater-test > /dev/null && ! test -e /opt/collabrater-test
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: CollabRater-Linux-test-copy
           path: CollabRater-Linux-test-copy.deb
