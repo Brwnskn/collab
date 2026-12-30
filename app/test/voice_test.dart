@@ -91,6 +91,17 @@ void main() {
       final wav = await v.say('CollabRater 2027. ☺', language, 3);
       expect(wav?.length ?? 0, greaterThan(20000), reason: language);
     }
+    // The languages with a voice of their own.
+    for (final (language, said) in const [
+      ('bn', 'আগামীকাল আবহাওয়া কেমন থাকবে? আমি বাগানে কাজ করতে চাই।'),
+      ('ga', 'Conas a bheidh an aimsir amárach? Ba mhaith liom obair sa ghairdín.'),
+      ('mt', 'Kif se jkun it-temp għada? Irrid naħdem fil-ġnien.'),
+      ('zh', '明天天气怎么样？我想在花园里工作。'),
+      ('zh', '明天天氣怎麼樣？我想在花園裡工作。'),
+    ]) {
+      expect(v.speaks(language), isTrue, reason: language);
+      expect((await v.say(said, language, 2))?.length ?? 0, greaterThan(60000), reason: said);
+    }
     // Two at the table do not sound the same.
     expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
   }, skip: parts == null ? 'needs the big parts, see tools/get_voice.sh' : false, timeout: const Timeout(Duration(minutes: 5)));

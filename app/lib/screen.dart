@@ -375,7 +375,7 @@ class _MainScreenState extends State<MainScreen> {
   void _ownVoice() {
     final language = Localizations.localeOf(context).languageCode;
     final voice = Platform.isAndroid ? w.voiceFor(language) : null;
-    speech.own = _inside && speaksInside.contains(language)
+    speech.own = _inside && insideVoice.speaks(language)
         ? (make: (text, who) => insideVoice.say(text, language, who), play: speakSound, stop: stopPlaying)
         : voice == null
             ? null
@@ -524,7 +524,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<bool> _voiceNotice() async {
     final t = T.of(context);
     final code = Localizations.localeOf(context).languageCode;
-    final hears = Platform.isAndroid && _inside && insideVoice.hears(code), speaks = _inside && speaksInside.contains(code);
+    final hears = Platform.isAndroid && _inside && insideVoice.hears(code), speaks = _inside && insideVoice.speaks(code);
     final ear = Platform.isAndroid && !hears ? w.hearing(code) : null;
     if (Platform.isAndroid && !hears && ear == null) {
       if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);

@@ -11,6 +11,15 @@ import 'package:sherpa_onnx/sherpa_onnx.dart' as sherpa;
 /// The languages the voice inside the app speaks.
 const speaksInside = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hi', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk'};
 
+/// Languages with a voice of their own, because the first voice does not know them. Chinese is one voice for both ways of writing.
+/// Bengali, Irish and Maltese: Coqui. Chinese: MeloTTS. Their licenses are in voice_licenses.dart. Each has one speaker, so every AI sounds the same there.
+const extraVoices = {
+  'bn': ['voice-bn.onnx', 'voice-bn-tokens.txt'],
+  'ga': ['voice-ga.onnx', 'voice-ga-tokens.txt'],
+  'mt': ['voice-mt.onnx', 'voice-mt-tokens.txt'],
+  'zh': ['voice-zh.onnx', 'voice-zh-tokens.txt', 'voice-zh-words.txt', 'voice-zh-numbers.fst', 'voice-zh-dates.fst'],
+};
+
 /// The languages the ear inside the app understands. English first; the others follow when they are tested.
 const hearsInside = {'en'};
 
@@ -72,10 +81,37 @@ class InsideVoice {
   bool _world = false;
   bool hears(String language) => hearsInside.contains(language) || (_world && worldHears.contains(language));
 
+  /// The extra voices that are in this copy.
+  final _extra = <String>{};
+  bool speaks(String language) => speaksInside.contains(language) || _extra.contains(language);
+
+  /// An extra voice is only copied out when its language is used, so the others take no more room on the device.
+  final _brought = <String, Future<bool>>{};
+  Future<bool> _bring(String language) => _brought[language] ??= () async {
+        final parts = extraVoices[language];
+        if (parts == null || folder != null) return true;
+        try {
+          final to = await (_place ??= _unpack());
+          final done = File('$to/done-$language');
+          if (to == null) return false;
+          if (await done.exists()) return true;
+          for (final p in parts) {
+            final data = await rootBundle.load('assets/voice/$p');
+            await File('$to/$p').writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
+          }
+          await done.writeAsString('1');
+          return true;
+        } catch (_) {
+          _brought.remove(language)?.ignore(); // Perhaps the device was full. Next time it tries again.
+          return false;
+        }
+      }();
+
   /// The engine reads files, so the parts are copied out of the app once.
   Future<String?> _unpack() async {
     if (folder != null) {
       _world = worldParts.every((p) => File('$folder/$p').existsSync());
+      _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => File('$folder/$p').existsSync())) v.key]);
       return folder;
     }
     try {
@@ -92,6 +128,7 @@ class InsideVoice {
         }
         await done.writeAsString('1');
       }
+      _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => inside.contains('assets/voice/$p'))) v.key]);
       if (worldParts.every((p) => inside.contains('assets/voice/$p'))) {
         final ready = File('${to.path}/done-world');
         if (!await ready.exists()) {
@@ -162,14 +199,16 @@ class InsideVoice {
   /// Wakes the ear and the voice while the user is still speaking, so nobody waits for them later.
   void wake(String language, {required bool voice}) {
     if (hears(language)) unawaited(_ask(['wake ear', language]));
-    if (voice && speaksInside.contains(language)) unawaited(_ask(['wake voice']));
+    if (voice && speaks(language)) {
+      unawaited(_bring(language).then((here) => here ? _ask(['wake voice', language]) : null));
+    }
   }
 
   /// The words in a recording from the app's own microphone, or null when the ear failed.
   Future<String?> words(Uint8List wav, {String language = 'en'}) async => await _ask(['hear', wav, language]) as String?;
 
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
-  Future<Uint8List?> say(String text, String language, int who) async => await _ask(['say', text, language, who]) as Uint8List?;
+  Future<Uint8List?> say(String text, String language, int who) async => await _bring(language) ? await _ask(['say', text, language, who]) as Uint8List? : null;
 
   void close() => _end();
 }
@@ -181,6 +220,16 @@ final insideVoice = InsideVoice();
 Float32List soundOf(Uint8List wav) {
   final data = ByteData.sublistView(wav);
   return Float32List.fromList([for (var i = 44; i + 1 < wav.length; i += 2) data.getInt16(i, Endian.little) / 32768]);
+}
+
+/// One of the extra voices is very quiet. This makes them all as loud as the first one.
+Float32List asLoud(Float32List sound) {
+  var top = 0.0;
+  for (final x in sound) {
+    if (x.abs() > top) top = x.abs();
+  }
+  if (top < .01) return sound;
+  return Float32List.fromList([for (final x in sound) x * .8 / top]);
 }
 
 Uint8List wavOf(Float32List sound, int rate) {
@@ -246,7 +295,29 @@ void _work((SendPort, String, String?) from) {
         ),
       ));
   }
-  sherpa.OfflineTts theVoice() => voice ??= sherpa.OfflineTts(sherpa.OfflineTtsConfig(
+  String? spoken;
+  // Only one voice at a time as well.
+  sherpa.OfflineTts theVoice(String language) {
+    final own = extraVoices.containsKey(language) ? language : '';
+    if (voice != null && spoken == own) return voice!;
+    voice?.free();
+    voice = null;
+    spoken = own;
+    if (own.isNotEmpty) {
+      return voice = sherpa.OfflineTts(sherpa.OfflineTtsConfig(
+        model: sherpa.OfflineTtsModelConfig(
+          vits: sherpa.OfflineTtsVitsModelConfig(
+            model: '$place/voice-$own.onnx',
+            tokens: '$place/voice-$own-tokens.txt',
+            lexicon: own == 'zh' ? '$place/voice-zh-words.txt' : '',
+          ),
+          numThreads: threads,
+          debug: false,
+        ),
+        ruleFsts: own == 'zh' ? '$place/voice-zh-dates.fst,$place/voice-zh-numbers.fst' : '',
+      ));
+    }
+    return voice = sherpa.OfflineTts(sherpa.OfflineTtsConfig(
         model: sherpa.OfflineTtsModelConfig(
           supertonic: sherpa.OfflineTtsSupertonicModelConfig(
             durationPredictor: '$place/voice-duration.onnx',
@@ -261,6 +332,7 @@ void _work((SendPort, String, String?) from) {
           debug: false,
         ),
       ));
+  }
   final jobs = ReceivePort();
   back.send(jobs.sendPort);
   jobs.listen((m) {
@@ -271,7 +343,7 @@ void _work((SendPort, String, String?) from) {
         case 'wake ear':
           theEar(job[2] as String);
         case 'wake voice':
-          theVoice();
+          theVoice(job[2] as String);
         case 'hear':
           final it = theEar(job[3] as String), sound = soundOf(job[2] as Uint8List);
           // The second ear takes 40 seconds at most, so a long speech goes in pieces.
@@ -289,12 +361,16 @@ void _work((SendPort, String, String?) from) {
           }
           done = words.join(' ').trim();
         case 'say':
-          final tts = theVoice();
+          final language = job[3] as String, tts = theVoice(language);
+          final one = extraVoices.containsKey(language);
           final made = tts.generateWithConfig(
-            text: job[2] as String,
-            config: sherpa.OfflineTtsGenerationConfig(sid: (job[4] as int) % min(10, tts.numSpeakers), numSteps: 5, speed: 1.05, extra: {'lang': job[3] as String}),
+            // The extra voices know the straight apostrophe only.
+            text: one ? (job[2] as String).replaceAll('\u2019', "'") : job[2] as String,
+            config: one
+                ? const sherpa.OfflineTtsGenerationConfig(sid: 0, speed: 1)
+                : sherpa.OfflineTtsGenerationConfig(sid: (job[4] as int) % min(10, tts.numSpeakers), numSteps: 5, speed: 1.05, extra: {'lang': language}),
           );
-          if (made.samples.isNotEmpty) done = wavOf(made.samples, made.sampleRate);
+          if (made.samples.isNotEmpty) done = wavOf(one ? asLoud(made.samples) : made.samples, made.sampleRate);
       }
     } catch (_) {
       done = null;

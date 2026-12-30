@@ -28,6 +28,24 @@ cp "$work/$voice/vocoder.int8.onnx" "$to/voice-vocoder.onnx"
 cp "$work/$voice/tts.json" "$to/voice-tts.json"
 cp "$work/$voice/unicode_indexer.bin" "$to/voice-letters.bin"
 cp "$work/$voice/voice.bin" "$to/voice-styles.bin"
+# Voices for the languages the first one does not speak. EXTRA_VOICES=0 leaves them out, which makes the app about 400 MB smaller.
+if [ "${EXTRA_VOICES:-1}" = 1 ]; then
+  bn=vits-coqui-bn-custom_female
+  ga=vits-coqui-ga-cv
+  mt=vits-coqui-mt-cv
+  zh=vits-melo-tts-zh_en
+  fetch $bn tts-models a03292d7da03650e892bb1989b40dc2c62574c0d6c34c8bef185fbb3151417a1
+  fetch $ga tts-models 947a130bb347d8ffd775514642f8c8948d96411ab6e7aa1a4a41c3147c2b6253
+  fetch $mt tts-models c7090a9200828bbb6644ecfda75f3182b819ad667a7f6c8082b2bd72de115b1f
+  fetch $zh tts-models 826530766943389dad1512371db97997f51676922039268178105d79b5db8217
+  for l in bn ga mt zh; do
+    cp "$work/${!l}/model.onnx" "$to/voice-$l.onnx"
+    cp "$work/${!l}/tokens.txt" "$to/voice-$l-tokens.txt"
+  done
+  cp "$work/$zh/lexicon.txt" "$to/voice-zh-words.txt"
+  cp "$work/$zh/number.fst" "$to/voice-zh-numbers.fst"
+  cp "$work/$zh/date.fst" "$to/voice-zh-dates.fst"
+fi
 # The second ear understands 25 more languages, and makes the app about 350 MB larger. So it comes only when it is asked for.
 if [ "${WORLD_EAR:-0}" = 1 ]; then
   world=sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12

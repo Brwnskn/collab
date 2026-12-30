@@ -18,6 +18,7 @@ import 'store.dart';
 import 'tester.dart';
 import 'ui.dart' show openLink;
 import 'vault.dart';
+import 'voice_licenses.dart';
 import 'workspace.dart';
 
 // Set when the app is built. A test copy uses PRACTICE and talks to nothing.
@@ -28,6 +29,7 @@ const _server = String.fromEnvironment('SERVER_URL');
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  tellVoiceLicenses();
   if (!_practice && !_server.startsWith('https://')) {
     throw StateError('Build with PRACTICE=true, or with SERVER_URL set to an https address.');
   }
