@@ -1,3 +1,5 @@
+import 'dart:math' show max;
+
 import 'package:flutter/material.dart';
 
 import 'ai.dart';
@@ -16,6 +18,18 @@ enum Seating {
 
   /// On a screen of their own. For screens too small to show them beside the conversation.
   screen,
+}
+
+/// Letters get a little smaller with every AI after the third, but never by more than a fifth, and never under 11.
+double seatFont(double size, int ais) => max(11, size * (1 - .04 * (ais - 3).clamp(0, 5)));
+
+/// Who sits where: across from the user, on the two sides, and on the user's own side. Up to three it is the approved home page.
+/// Nothing when a row would need more than [most] places.
+({List<T> across, List<T> sides, List<T> near})? tableSeats<T>(List<T> all, int most) {
+  if (all.length <= 3) return (across: all.take(1).toList(), sides: all.skip(1).toList(), near: const []);
+  final rest = all.sublist(3), extra = (rest.length / 2).floor();
+  final across = [all.first, ...rest.take(extra)], near = rest.sublist(extra);
+  return across.length > most || near.length > most ? null : (across: across, sides: all.sublist(1, 3), near: near);
 }
 
 /// A window for each AI, and one for the user. Each shows who it is, its job, what it is doing and its newest words.
@@ -45,7 +59,12 @@ class AiWindows extends StatelessWidget {
     final c = w.current!;
     return LayoutBuilder(builder: (context, box) {
       if (seating == Seating.screen) return _screen(context, c, box.maxWidth);
-      if (seating == Seating.table && open == null && c.seats.length <= 3) return _table(context, c, box.maxWidth < 620);
+      if (seating == Seating.table && open == null) {
+        // The third row needs a little more height, and every box needs room for a name.
+        final order = [...c.seats.where((s) => s.ai == c.lead), ...c.seats.where((s) => s.ai != c.lead)];
+        final seats = c.seats.length <= 3 || room >= 600 ? tableSeats(order, ((box.maxWidth.clamp(0, 940) - 36) / 134).floor()) : null;
+        if (seats != null) return _table(context, c, box.maxWidth < 620, seats);
+      }
       // A phone gets one row, so the conversation keeps its room.
       final thin = open != null || room < 660 || box.maxWidth < 620;
       final lines = thin ? (open == null && room >= 660 ? 1 : 0) : room >= 800 ? 4 : 2;
@@ -83,14 +102,21 @@ class AiWindows extends StatelessWidget {
     );
   }
 
-  /// The user sits in the middle, the first AI across from them, and the others on either side. All are equal.
-  Widget _table(BuildContext context, Chat c, bool narrow) {
+  /// The user sits in the middle, and the AIs all around. All are equal.
+  Widget _table(BuildContext context, Chat c, bool narrow, ({List<Seat> across, List<Seat> sides, List<Seat> near}) seats) {
     // As on the approved home page: a small letter, the name, the line, and one line of words.
     const low = true;
     const lines = 1;
-    final lead = c.seats.firstWhere((s) => s.ai == c.lead, orElse: () => c.seats.first);
-    final sides = [for (final s in c.seats) if (s != lead) _ai(context, c, s, low, lines)];
+    final sides = [for (final s in seats.sides) _ai(context, c, s, low, lines)];
     const gap = SizedBox(width: 14, height: 12);
+    // One or two sit in the middle of their side. More of them share its whole length.
+    Widget line(List<Seat> ais) => IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            if (ais.length < 3) ...[const Spacer(), gap],
+            for (final (n, s) in ais.indexed) ...[if (n > 0) gap, Expanded(flex: ais.length == 2 || (ais.length == 1 && narrow) ? 2 : 1, child: _ai(context, c, s, low, lines))],
+            if (ais.length < 3) ...[gap, const Spacer()],
+          ]),
+        );
     final colors = Theme.of(context).colorScheme;
     return Center(
       child: Container(
@@ -99,7 +125,7 @@ class AiWindows extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
         decoration: BoxDecoration(color: colors.brightness == Brightness.light ? const Color(0xFFE7E2DE) : colors.surfaceContainerHighest, borderRadius: BorderRadius.circular(46), border: Border.all(color: colors.outlineVariant)),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          Row(children: [const Spacer(), gap, Expanded(flex: narrow ? 2 : 1, child: _ai(context, c, lead, low, lines)), gap, const Spacer()]),
+          line(seats.across),
           gap,
           IntrinsicHeight(
             child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -110,6 +136,7 @@ class AiWindows extends StatelessWidget {
               Expanded(child: sides.length > 1 ? sides[1] : const SizedBox()),
             ]),
           ),
+          if (seats.near.isNotEmpty) ...[gap, line(seats.near)],
         ]),
       ),
     );
@@ -134,6 +161,7 @@ class AiWindows extends StatelessWidget {
       null => t.goodFor(ai.good.take(3).map((g) => goodWord(t, g)).join(', ')),
     };
     final role = seat.job.trim();
+    double font(double size) => seatFont(size, c.seats.length);
     return _Frame(
       key: Key('window-${seat.ai}'),
       fill: fill,
@@ -145,12 +173,12 @@ class AiWindows extends StatelessWidget {
       onTap: () => onTap(seat.ai),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          SeatMark(ai.name, color, size: thin ? 24 : 32),
+          SeatMark(ai.name, color, size: font(thin ? 24 : 32)),
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('${ai.name}', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: thin && seating != Seating.table ? 13 : 15)),
-              if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w600)),
+              Text('${ai.name}', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: font(thin && seating != Seating.table ? 13 : 15))),
+              if (!thin && role.isNotEmpty) Text(role, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: font(12), fontWeight: FontWeight.w600)),
             ]),
           ),
           if (waiting > 0) Badge(label: Text('$waiting'), backgroundColor: color, textColor: fill),
@@ -166,7 +194,7 @@ class AiWindows extends StatelessWidget {
         ),
         if (lines > 0) ...[
           SizedBox(height: thin ? 5 : 8),
-          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: thin && seating != Seating.table ? 12 : 13, height: 1.35)),
+          Text(doing, maxLines: lines, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: font(thin && seating != Seating.table ? 12 : 13), height: 1.35)),
         ],
       ]),
     );

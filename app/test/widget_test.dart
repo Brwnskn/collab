@@ -34,7 +34,7 @@ import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
-import 'package:collabrater/windows.dart' show AiWindows;
+import 'package:collabrater/windows.dart' show AiWindows, seatFont, tableSeats;
 import 'package:collabrater/workspace.dart';
 import 'package:cryptography/cryptography.dart' show Ed25519;
 import 'package:flutter/foundation.dart' show debugDefaultTargetPlatformOverride;
@@ -1776,6 +1776,47 @@ void main() {
       await w.reviewCode(code);
       expect(w.current!.messages.reversed.take(3).map((m) => m.who), ['review', 'watchdog', 'combined']);
     });
+  });
+
+  group('more than three at the table', () {
+    test('everyone has one seat, the letters shrink a little, and never too much', () {
+      expect(tableSeats(['a', 'b', 'c'], 3)!.near, isEmpty);
+      for (var n = 1; n <= 14; n++) {
+        final all = [for (var i = 0; i < n; i++) '$i'], at = tableSeats(all, 6)!;
+        expect([...at.across, ...at.sides, ...at.near]..sort(), [...all]..sort());
+        expect((at.across.length - at.near.length).abs(), lessThanOrEqualTo(1));
+      }
+      expect(tableSeats([for (var i = 0; i < 30; i++) i], 6), isNull);
+      expect([for (final n in [1, 3, 4, 5, 8, 40]) seatFont(15, n).toStringAsFixed(1)], ['15.0', '15.0', '14.4', '13.8', '12.0', '12.0']);
+      expect(seatFont(13, 40), 11);
+    });
+
+    for (final size in const [Size(1400, 950), Size(1920, 1080), Size(800, 1216)]) {
+      for (final many in const [4, 5, 8]) {
+        testWidgets('$many AIs sit around the user, ${size.width.toInt()} by ${size.height.toInt()}', (tester) async {
+          final world = await open(tester, size: size, signIn: true);
+          final w = world.w;
+          w.current!.seats = [for (final a in everyAi.take(many)) Seat(a.id)];
+          for (final language in ['en', 'de', 'el', 'ar']) {
+            world.session.setLanguage(language);
+            w.changed();
+            await tester.pumpAndSettle();
+            expect(tester.takeException(), isNull, reason: language);
+          }
+          final table = find.descendant(of: find.byType(AiWindows), matching: find.byKey(const Key('table')));
+          expect(table, findsOneWidget);
+          final you = tester.getCenter(find.byKey(const Key('window-you')));
+          final at = [for (final s in w.current!.seats) tester.getCenter(find.byKey(Key('window-${s.ai}')))];
+          expect(at, hasLength(many));
+          expect(at.where((p) => p.dy < you.dy - 20), isNotEmpty, reason: 'across');
+          expect(at.where((p) => p.dy > you.dy + 20), isNotEmpty, reason: 'on the near side');
+          expect(at.where((p) => p.dx < you.dx - 20), isNotEmpty);
+          expect(at.where((p) => p.dx > you.dx + 20), isNotEmpty);
+          expect(you.dx, closeTo(tester.getCenter(table).dx, 2), reason: 'the user is in the middle');
+          await close(tester, world);
+        });
+      }
+    }
   });
 
   group('tablets', () {

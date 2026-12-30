@@ -1271,10 +1271,10 @@ class _MainScreenState extends State<MainScreen> {
               key: Key('seat-${seat.ai}'),
               onTap: () => setState(() => open ? _unfolded.remove(seat.ai) : _unfolded.add(seat.ai)),
               child: Padding(
-                padding: const EdgeInsets.fromLTRB(12, 10, 4, 10),
+                padding: EdgeInsets.fromLTRB(12, c.seats.length > 3 ? 6 : 10, 4, c.seats.length > 3 ? 6 : 10),
                 child: Row(children: [
                   Expanded(
-                    child: Text('$name', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                    child: Text('$name', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: seatFont(14, c.seats.length))),
                   ),
                 ]),
               ),
