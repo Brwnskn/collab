@@ -30,7 +30,7 @@ import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
-import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover;
+import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover, saveForTests;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
@@ -1802,11 +1802,20 @@ void main() {
         // Left alone, the folder closes. A touch in the menu starts the wait again.
         await tap(tester, find.byKey(const Key('more')));
         await tester.pump(const Duration(seconds: 20));
-        await tester.drag(more, const Offset(0, -10));
+        // A real scroll. Ten pixels were too few for that and counted as a tap, which opened Settings and closed the menu.
+        await tester.drag(more, const Offset(0, -60));
         await tester.pump(const Duration(seconds: 20));
         shows(inMore: true);
         await tester.pump(const Duration(seconds: 11));
+        await tester.pumpAndSettle();
         shows(ais: true);
+        // Someone at the end of the longest folder sees the AIs come back too.
+        await tap(tester, find.byKey(const Key('attachments')));
+        await tester.ensureVisible(find.byKey(const Key('more')));
+        await tester.pump(const Duration(seconds: 31));
+        await tester.pumpAndSettle();
+        shows(ais: true);
+        expect(ai.hitTestable(), findsOneWidget, reason: 'back, and in view');
         expect(tester.takeException(), isNull);
         await close(tester, world);
       });
@@ -2906,15 +2915,56 @@ void main() {
       expect(find.byKey(const Key('gallerySave-0')), findsOneWidget);
       await tap(tester, find.byTooltip('Close').last);
       await menu(tester, more: false);
-      // More takes the room of the chats below it, so it is closed first.
-      await tap(tester, find.byKey(const Key('more')));
-      await tap(tester, find.byTooltip('Chat options').first);
-      await tap(tester, find.byKey(const Key('copyChat')));
-      for (final id in ['words', 'pictures', 'all']) {
-        expect(find.byKey(Key('copy-$id')), findsOneWidget);
+      // The device is played by the test: it takes the words and the files, and the test looks inside.
+      final saved = <String, Uint8List>{};
+      String? copied;
+      final messenger = tester.binding.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
+        if (call.method == 'Clipboard.setData') copied = (call.arguments as Map)['text'] as String;
+        return null;
+      });
+      saveForTests = (name, bytes) async {
+        saved[name] = bytes;
+        return true;
+      };
+      addTearDown(() {
+        saveForTests = null;
+        messenger.setMockMethodCallHandler(SystemChannels.platform, null);
+      });
+      Future<void> choose(Finder what) async {
+        await tap(tester, find.byTooltip('Chat options').first);
+        await tap(tester, find.byKey(const Key('copyChat')));
+        for (final id in ['words', 'pictures', 'all']) {
+          expect(find.byKey(Key('copy-$id')), findsOneWidget);
+        }
+        expect(find.textContaining('takes up about'), findsOneWidget);
+        await tap(tester, what);
       }
-      expect(find.textContaining('takes up about'), findsOneWidget);
-      await tap(tester, find.text('Cancel'));
+
+      // The message at the bottom leaves again before the next try.
+      Future<void> messageGone() async {
+        await tester.pump(const Duration(seconds: 6));
+        await tester.pumpAndSettle();
+      }
+
+      List<String> inside() => [for (final f in ZipDecoder().decodeBytes(saved.values.single).files) f.name];
+      await choose(find.byKey(const Key('copy-words')));
+      expect(copied, contains('Look at my shop'));
+      expect(find.textContaining('words and sources are copied'), findsOneWidget);
+      expect(saved, isEmpty);
+      await messageGone();
+      await choose(find.byKey(const Key('copy-pictures')));
+      expect(saved.keys.single, endsWith('.zip'));
+      expect(inside(), ['shop.png']);
+      saved.clear();
+      await messageGone();
+      await choose(find.byKey(const Key('copy-all')));
+      expect(inside(), containsAll([endsWith('.docx'), endsWith('.txt'), 'Files/shop.png']));
+      saved.clear();
+      copied = null;
+      await messageGone();
+      await choose(find.text('Cancel'));
+      expect((saved.length, copied), (0, null));
       await close(tester, world);
     });
 
