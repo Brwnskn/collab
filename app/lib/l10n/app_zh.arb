@@ -661,5 +661,8 @@
   "finIn": "收入",
   "finOut": "支出",
   "finLeft": "本月剩余",
-  "finNote": "只有你能看到这些。它保留在这台设备上，任何 AI 都不会读取。"
+  "finNote": "只有你能看到这些。它保留在这台设备上，任何 AI 都不会读取。",
+  "areaSouthAmerica": "南美",
+  "areaAfrica": "非洲",
+  "areaOceania": "大洋洲"
 }

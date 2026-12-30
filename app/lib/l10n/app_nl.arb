@@ -661,5 +661,8 @@
   "finIn": "Inkomsten",
   "finOut": "Uitgave",
   "finLeft": "Over deze maand",
-  "finNote": "Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het."
+  "finNote": "Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.",
+  "areaSouthAmerica": "Zuid-Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceanië"
 }

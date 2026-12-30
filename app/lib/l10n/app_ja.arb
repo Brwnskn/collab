@@ -661,5 +661,8 @@
   "finIn": "収入",
   "finOut": "支出",
   "finLeft": "今月の残り",
-  "finNote": "これを見られるのはあなただけです。この端末に残り、どのAIも読みません。"
+  "finNote": "これを見られるのはあなただけです。この端末に残り、どのAIも読みません。",
+  "areaSouthAmerica": "南アメリカ",
+  "areaAfrica": "アフリカ",
+  "areaOceania": "オセアニア"
 }

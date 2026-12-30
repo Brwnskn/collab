@@ -661,5 +661,8 @@
   "finIn": "Rentrée",
   "finOut": "Dépense",
   "finLeft": "Reste ce mois-ci",
-  "finNote": "Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit."
+  "finNote": "Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.",
+  "areaSouthAmerica": "Amérique du Sud",
+  "areaAfrica": "Afrique",
+  "areaOceania": "Océanie"
 }

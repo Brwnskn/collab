@@ -26,6 +26,7 @@ function build(env) {
     place: (request) => ({
       country: request.cf?.country,
       region: request.cf?.regionCode,
+      continent: request.cf?.continent,
       network: request.headers.get('cf-connecting-ip') ?? 'unknown',
     }),
   });

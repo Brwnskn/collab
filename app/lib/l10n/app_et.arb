@@ -661,5 +661,8 @@
   "finIn": "Tulu",
   "finOut": "Kulu",
   "finLeft": "Sel kuul alles",
-  "finNote": "Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda."
+  "finNote": "Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.",
+  "areaSouthAmerica": "Lõuna-Ameerika",
+  "areaAfrica": "Aafrika",
+  "areaOceania": "Okeaania"
 }

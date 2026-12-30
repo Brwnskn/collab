@@ -661,5 +661,8 @@
   "finIn": "Airgead isteach",
   "finOut": "Airgead amach",
   "finLeft": "Fágtha an mhí seo",
-  "finNote": "Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é."
+  "finNote": "Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é.",
+  "areaSouthAmerica": "Meiriceá Theas",
+  "areaAfrica": "An Afraic",
+  "areaOceania": "An Aigéine"
 }

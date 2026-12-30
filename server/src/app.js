@@ -49,7 +49,7 @@ function cleanDevice(value) {
   return value;
 }
 
-// place(request) returns { country, region, network } and must come from a source the user cannot fake.
+// place(request) returns { country, region, continent, network } and must come from a source the user cannot fake.
 // stripe is missing until the Stripe account is connected.
 // stores holds the app stores that are set up. See stores.js: each one asks the store itself what was bought.
 // ais holds the built-in AIs that are set up. backups is missing until its storage is connected.
@@ -782,7 +782,7 @@ export function createApp({
       const me = await signedIn(request);
       await limit(`joins:${me.account_id}`, 120, HOUR);
       const room = await roomOf(config.secret, request.headers.get('x-call'), clock());
-      return room ? { room, iceServers: await iceServers() } : { problem: json(404, { error: 'call_over' }) };
+      return room ? { room, iceServers: await iceServers(place(request).continent) } : { problem: json(404, { error: 'call_over' }) };
     } catch (e) {
       if (e instanceof Refusal) return { problem: json(e.status, { error: e.name, ...e.extra }) };
       throw e;

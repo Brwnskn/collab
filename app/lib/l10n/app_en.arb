@@ -1174,5 +1174,8 @@
   "finIn": "Money in",
   "finOut": "Money out",
   "finLeft": "Left this month",
-  "finNote": "Only you see this. It stays on this device and no AI reads it."
+  "finNote": "Only you see this. It stays on this device and no AI reads it.",
+  "areaSouthAmerica": "South America",
+  "areaAfrica": "Africa",
+  "areaOceania": "Oceania"
 }

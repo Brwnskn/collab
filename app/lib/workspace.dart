@@ -306,10 +306,10 @@ class Workspace extends ChangeNotifier {
         for (final a in ownAis) if (!hasKey(a.id)) a.info,
       ];
   /// One list of the AIs that can still join: the free ones, or the paid ones. Sorted by region, and no AI is on both.
-  Map<String, List<AiInfo>> byRegion({required bool free, bool all = false}) {
+  Map<AiRegion, List<AiInfo>> byRegion({required bool free, bool all = false}) {
     final from = {for (final a in [...inField, if (all) ...freeKey, if (all) ...ownKey, if (all) ...joined]) a.id: a}.values;
     return {
-      for (final area in areaColors.keys)
+      for (final area in AiRegion.values)
         if (from.any((a) => areaOf(a) == area && isFree(a) == free)) area: [for (final a in from) if (areaOf(a) == area && isFree(a) == free) a],
     };
   }

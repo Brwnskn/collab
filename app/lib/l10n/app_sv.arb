@@ -661,5 +661,8 @@
   "finIn": "Inkomst",
   "finOut": "Utgift",
   "finLeft": "Kvar den här månaden",
-  "finNote": "Bara du ser det här. Det stannar på den här enheten och ingen AI läser det."
+  "finNote": "Bara du ser det här. Det stannar på den här enheten och ingen AI läser det.",
+  "areaSouthAmerica": "Sydamerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceanien"
 }

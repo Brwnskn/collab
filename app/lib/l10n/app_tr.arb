@@ -661,5 +661,8 @@
   "finIn": "Gelir",
   "finOut": "Gider",
   "finLeft": "Bu ay kalan",
-  "finNote": "Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz."
+  "finNote": "Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.",
+  "areaSouthAmerica": "Güney Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Okyanusya"
 }

@@ -1,6 +1,7 @@
 // Video calls between people. The server only introduces them to each other: it passes on who is there and how to reach them.
 // Picture and sound go straight from device to device, locked, and never through here. Nothing about a call is stored or logged.
 import { hmac, randomToken, sameText } from './crypto.js';
+import { regionRelays, relaysFor } from './regions.js';
 
 // Everyone sends to everyone, so with more than four a phone would run out of breath.
 export const MOST = 4;
@@ -20,9 +21,11 @@ export async function roomOf(secret, call, now = Date.now()) {
 
 // The addresses that help two devices find each other. Without the relay's settings there is only the free finder,
 // and people behind a strict office wall may not get through. The key stays here; a device only gets a password that runs out.
-export function finder({ TURN_KEY_ID: id, TURN_KEY: key } = {}, ask = fetch) {
+// The region's own relays come first, and Cloudflare's stay behind them, so a call still gets through when a relay is down.
+export function finder({ TURN_KEY_ID: id, TURN_KEY: key, REGION_RELAYS: relays, RELAY_SECRET: secret } = {}, ask = fetch) {
+  const regions = regionRelays(relays);
   const free = [{ urls: ['stun:stun.cloudflare.com:3478'] }];
-  return async () => {
+  const cloudflare = async () => {
     if (!id || !key) return free;
     try {
       const r = await ask(`https://rtc.live.cloudflare.com/v1/turn/keys/${id}/credentials/generate-ice-servers`, {
@@ -36,6 +39,7 @@ export function finder({ TURN_KEY_ID: id, TURN_KEY: key } = {}, ask = fetch) {
       return list.length ? list : free;
     } catch { return free; }
   };
+  return async (continent) => [...await relaysFor(continent, regions, secret, HOURS * 3600), ...await cloudflare()];
 }
 
 // One call. It knows nothing about the network: each person is { send(text), close(code) }.

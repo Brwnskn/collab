@@ -138,24 +138,27 @@ Future<void> showPicker(BuildContext context, Workspace w, {bool showPaid = fals
       ),
     );
 
-String areaWord(T t, String area) => switch (area) {
-      'america' => t.areaAmerica,
-      'europe' => t.areaEurope,
-      'mideast' => t.areaMideast,
-      'india' => t.areaIndia,
-      'china' => t.areaChina,
-      'japan' => t.areaJapan,
-      _ => t.areaOwn,
+String areaWord(T t, AiRegion area) => switch (area) {
+      AiRegion.own => t.areaOwn,
+      AiRegion.northAmerica => t.areaAmerica,
+      AiRegion.southAmerica => t.areaSouthAmerica,
+      AiRegion.europe => t.areaEurope,
+      AiRegion.middleEast => t.areaMideast,
+      AiRegion.africa => t.areaAfrica,
+      AiRegion.indiaAndSoutheastAsia => t.areaIndia,
+      AiRegion.china => t.areaChina,
+      AiRegion.oceania => t.areaOceania,
+      AiRegion.japanAndKorea => t.areaJapan,
     };
 
 /// The color block above a region's AIs. The blocks run from yellow to blue.
 class AreaBand extends StatelessWidget {
   const AreaBand(this.area, this.count, {super.key});
-  final String area;
+  final AiRegion area;
   final int count;
   @override
   Widget build(BuildContext context) {
-    final fill = Color(palette[areaColors[area]!]);
+    final fill = Color(palette[area.color]);
     return Semantics(
       header: true,
       child: Container(
@@ -178,7 +181,7 @@ class _Field extends StatefulWidget {
 
 class _FieldState extends State<_Field> {
   /// The region whose list is showing, or nothing for all of them.
-  String _area = '';
+  AiRegion? _area;
   Workspace get w => widget.w;
 
   Future<void> _any() async {
@@ -198,7 +201,7 @@ class _FieldState extends State<_Field> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     final all = w.inField;
-    final areas = [for (final area in areaColors.keys) if (all.any((a) => areaOf(a) == area)) area];
+    final areas = [for (final area in AiRegion.values) if (all.any((a) => areaOf(a) == area)) area];
     return Gap(space: 8, [
       const Divider(height: 24),
       Text(t.fieldCount('${all.length + w.joined.length}', '${[...all, ...w.joined].where(w.isFree).length}'), style: const TextStyle(fontWeight: FontWeight.bold)),
@@ -207,17 +210,17 @@ class _FieldState extends State<_Field> {
       Wrap(spacing: 6, runSpacing: 4, children: [
         for (final area in areas)
           ChoiceChip(
-            key: Key('area-$area'),
+            key: Key('area-${area.name}'),
             label: Text('${areaWord(t, area)} · ${all.where((a) => areaOf(a) == area).length}'),
             selected: _area == area,
-            onSelected: (on) => setState(() => _area = on ? area : ''),
+            onSelected: (on) => setState(() => _area = on ? area : null),
           ),
       ]),
       // Carl, Dec 29, 2026: one free list and one paid list, each by region, and no AI on both.
       for (final free in [true, false]) ...[
         Padding(key: Key(free ? 'freeAis' : 'paidAis'), padding: const EdgeInsets.only(top: 12), child: heading(context, free ? t.freeKeys : t.paidKeys)),
         for (final MapEntry(key: area, value: ais) in w.byRegion(free: free).entries)
-          if (_area.isEmpty || _area == area) ...[
+          if (_area == null || _area == area) ...[
             AreaBand(area, ais.length),
             for (final a in ais) _tile(t, a),
           ],

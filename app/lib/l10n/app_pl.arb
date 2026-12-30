@@ -661,5 +661,8 @@
   "finIn": "Wpływ",
   "finOut": "Wydatek",
   "finLeft": "Zostało w tym miesiącu",
-  "finNote": "Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta."
+  "finNote": "Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.",
+  "areaSouthAmerica": "Ameryka Południowa",
+  "areaAfrica": "Afryka",
+  "areaOceania": "Oceania"
 }

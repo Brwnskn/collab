@@ -661,5 +661,8 @@
   "finIn": "Pajamos",
   "finOut": "Išlaidos",
   "finLeft": "Liko šį mėnesį",
-  "finNote": "Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito."
+  "finNote": "Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.",
+  "areaSouthAmerica": "Pietų Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Okeanija"
 }

@@ -23,7 +23,7 @@ const app = createApp({
   cardCheck: { start: async () => `http://localhost:${port}/`, paid: async () => true },
   config: loadConfig({ CODE_SECRET: randomToken(), OWNER_EMAILS: 'owner@example.com', SITE_URL: `http://localhost:${port}`, ...process.env }),
   sendEmail: async ({ to, subject, text }) => console.log(`\n--- Test email to ${to}: ${subject}\n${text}\n---`),
-  place: () => ({ country: process.env.TEST_COUNTRY ?? 'US', region: process.env.TEST_REGION, network: 'local' }),
+  place: () => ({ country: process.env.TEST_COUNTRY ?? 'US', region: process.env.TEST_REGION, continent: process.env.TEST_CONTINENT, network: 'local' }),
 });
 
 const pages = { '/': ['index.html', 'text/html'], '/site.js': ['site.js', 'text/javascript'], '/site.css': ['site.css', 'text/css'],

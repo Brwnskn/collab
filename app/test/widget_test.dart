@@ -1816,13 +1816,26 @@ void main() {
         expect([...free, ...paid], isNot(contains('compound')));
       }
       w.setPlace('us');
-      expect(w.byRegion(free: true)['america']!.length, greaterThanOrEqualTo(9));
-      expect(w.byRegion(free: false)['america']!.length, greaterThanOrEqualTo(20));
+      expect(w.byRegion(free: true)[AiRegion.northAmerica]!.length, greaterThanOrEqualTo(9));
+      expect(w.byRegion(free: false)[AiRegion.northAmerica]!.length, greaterThanOrEqualTo(20));
+    });
+
+    test('South America has its own AI, and a region without one does not show', () async {
+      final w = Workspace(Vault(null, MemoryStore()), needsKeys: true);
+      await w.open();
+      addTearDown(w.dispose);
+      final paid = w.byRegion(free: false);
+      expect([for (final a in paid[AiRegion.southAmerica]!) a.id], ['sabia']);
+      expect(keyPage(aiById('sabia')), 'https://plataforma.maritaca.ai');
+      for (final empty in [AiRegion.africa, AiRegion.oceania]) {
+        expect({...paid.keys, ...w.byRegion(free: true).keys}, isNot(contains(empty)));
+      }
     });
 
     test('LIST-48 the regions run from yellow to blue', () {
-      double hue(String area) => HSVColor.fromColor(Color(palette[areaColors[area]!])).hue;
-      final hues = [for (final area in areaColors.keys) if (area != 'own') hue(area)];
+      double hue(AiRegion area) => HSVColor.fromColor(Color(palette[area.color])).hue;
+      final hues = [for (final area in AiRegion.values) if (area != AiRegion.own) hue(area)];
+      expect({for (final area in AiRegion.values) area.color}, hasLength(AiRegion.values.length), reason: 'no two regions share a color');
       expect(hues, [...hues]..sort());
       expect(hues.first, inInclusiveRange(45, 65));
       expect(hues.last, inInclusiveRange(205, 230));

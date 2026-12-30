@@ -661,5 +661,8 @@
   "finIn": "Prihodek",
   "finOut": "Odhodek",
   "finLeft": "Ostane ta mesec",
-  "finNote": "To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere."
+  "finNote": "To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.",
+  "areaSouthAmerica": "Južna Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceanija"
 }

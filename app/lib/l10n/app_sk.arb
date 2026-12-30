@@ -661,5 +661,8 @@
   "finIn": "Príjem",
   "finOut": "Výdavok",
   "finLeft": "Zostáva tento mesiac",
-  "finNote": "Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta."
+  "finNote": "Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.",
+  "areaSouthAmerica": "Južná Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceánia"
 }

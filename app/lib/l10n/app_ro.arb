@@ -661,5 +661,8 @@
   "finIn": "Venit",
   "finOut": "Cheltuială",
   "finLeft": "Rămas luna aceasta",
-  "finNote": "Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește."
+  "finNote": "Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.",
+  "areaSouthAmerica": "America de Sud",
+  "areaAfrica": "Africa",
+  "areaOceania": "Oceania"
 }

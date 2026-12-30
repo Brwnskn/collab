@@ -661,5 +661,8 @@
   "finIn": "Entrata",
   "finOut": "Uscita",
   "finLeft": "Rimane questo mese",
-  "finNote": "Lo vedi solo tu. Resta su questo dispositivo e nessuna IA lo legge."
+  "finNote": "Lo vedi solo tu. Resta su questo dispositivo e nessuna IA lo legge.",
+  "areaSouthAmerica": "Sud America",
+  "areaAfrica": "Africa",
+  "areaOceania": "Oceania"
 }

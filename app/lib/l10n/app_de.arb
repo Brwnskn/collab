@@ -661,5 +661,8 @@
   "finIn": "Einnahme",
   "finOut": "Ausgabe",
   "finLeft": "Übrig in diesem Monat",
-  "finNote": "Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es."
+  "finNote": "Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.",
+  "areaSouthAmerica": "Südamerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Ozeanien"
 }

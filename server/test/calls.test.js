@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { once } from 'node:events';
+import { createHmac } from 'node:crypto';
 import WebSocket from 'ws';
 import { createApp } from '../src/app.js';
 import { loadConfig } from '../src/config.js';
@@ -9,6 +10,7 @@ import { openDatabase } from '../src/sqlite.js';
 import { Room, finder, invite, roomOf } from '../src/calls.js';
 import { callsOn } from '../src/local-calls.js';
 import { CallRoom } from '../src/worker.js';
+import { WORLD_REGIONS, regionRelays } from '../src/regions.js';
 
 const secret = 's'.repeat(32);
 
@@ -67,6 +69,35 @@ test('the relay password comes from Cloudflare, and calls go on without it', asy
   assert.deepEqual(await finder({})(), free);
   assert.deepEqual(await finder({ TURN_KEY_ID: 'id', TURN_KEY: 'key' }, async () => new Response('no', { status: 500 }))(), free);
   assert.deepEqual(await finder({ TURN_KEY_ID: 'id', TURN_KEY: 'key' }, async () => { throw new Error('down'); })(), free);
+});
+
+test('each of the seven regions can have its own relays, with Cloudflare behind them', async () => {
+  const cloudflare = { urls: ['stun:stun.cloudflare.com:3478'] };
+  const none = finder({});
+  for (const continent of [...Object.keys(WORLD_REGIONS), undefined, 'T1']) assert.deepEqual(await none(continent), [cloudflare]);
+
+  const all = Object.fromEntries(Object.entries(WORLD_REGIONS).map(([code, region]) => [region, { stunUrls: [`stun:${code.toLowerCase()}.relay.test:3478`], turnUrls: [`turn:${code.toLowerCase()}.relay.test:3478`] }]));
+  const env = { REGION_RELAYS: JSON.stringify(all), RELAY_SECRET: 'shared' };
+  const find = finder(env);
+  for (const code of Object.keys(WORLD_REGIONS)) {
+    const [stun, turn, last] = await find(code);
+    assert.deepEqual(stun.urls, [`stun:${code.toLowerCase()}.relay.test:3478`]);
+    assert.deepEqual(turn.urls, [`turn:${code.toLowerCase()}.relay.test:3478`]);
+    assert.ok(Math.abs(Number(turn.username) - Date.now() / 1000 - 12 * 3600) < 5, 'the password runs out after 12 hours');
+    assert.equal(turn.credential, createHmac('sha1', 'shared').update(turn.username).digest('base64'), 'as coturn works it out');
+    assert.deepEqual(last, cloudflare);
+  }
+  assert.deepEqual(await find(undefined), [cloudflare]);
+  // Without the secret the relay would refuse everyone, so it is left out.
+  assert.equal((await finder({ REGION_RELAYS: env.REGION_RELAYS })('EU')).length, 2);
+  // Antarctica as Carl set it: never picked by itself.
+  assert.deepEqual(await finder({ REGION_RELAYS: JSON.stringify({ antarctica: { ...all.antarctica, allowAutoSelection: false } }), RELAY_SECRET: 'shared' })('AN'), [cloudflare]);
+});
+
+test('made-up relay addresses and unknown regions are refused at the start', () => {
+  for (const bad of [{ africa: { stunUrls: ['stun:af-stun.example.org:3478'] } }, { europe: { turnUrls: ['turn:eu-turn.example.org:3478'] } },
+    { europe: { turnUrls: ['https://relay.test'] } }, { atlantis: {} }]) assert.throws(() => regionRelays(JSON.stringify(bad)), /REGION_RELAYS/);
+  assert.deepEqual(regionRelays(''), {});
 });
 
 test('a room on Cloudflare finds everyone again after it slept', () => {

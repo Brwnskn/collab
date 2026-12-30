@@ -11,8 +11,28 @@ enum Ask { answer, combine, watchdog, codeReview, improve, safety, dispatch, wor
 
 enum Good { general, writing, coding, math, research, languages, law, medicine }
 
+/// Where an AI comes from, in the order of the lists. A region without an AI does not show.
+/// The seven regions for calls are something else. They are in server/src/regions.js.
+/// [color] is the place in the palette. The blocks run from yellow to blue.
+enum AiRegion {
+  /// Not a place: the AIs the user added.
+  own(152),
+  northAmerica(53),
+  southAmerica(63),
+  europe(73),
+  middleEast(83),
+  africa(86),
+  indiaAndSoutheastAsia(94),
+  china(104),
+  oceania(107),
+  japanAndKorea(114);
+
+  const AiRegion(this.color);
+  final int color;
+}
+
 class AiInfo {
-  const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}, this.from = '', this.area = ''});
+  const AiInfo(this.id, this.name, this.maker, this.good, {this.own = false, this.regions = const {'us', 'eu', 'sea', 'other'}, this.from = '', this.area});
   final String id;
   final String name;
   final String maker;
@@ -25,8 +45,8 @@ class AiInfo {
   /// The company in [services] whose key opens this AI. Empty for the AIs the app has always known.
   final String from;
 
-  /// The part of the world its maker is in: america, europe, mideast, china, japan or india.
-  final String area;
+  /// The part of the world its maker is in.
+  final AiRegion? area;
 }
 
 /// A company that gives out a key and has an address for apps.
@@ -49,6 +69,8 @@ const services = {
   'arcee': Service('Arcee AI', 'api.arcee.ai', '/api/v1', 'https://platform.arcee.ai'),
   'poolside': Service('Poolside', 'inference.poolside.ai', '/v1', 'https://platform.poolside.ai'),
   'publicai': Service('Public AI', 'api.publicai.co', '/v1', 'https://platform.publicai.co'),
+  // From the company's own papers, not yet tried from here.
+  'maritaca': Service('Maritaca AI', 'chat.maritaca.ai', '/api', 'https://plataforma.maritaca.ai'),
   'ai21': Service('AI21 Labs', 'api.ai21.com', '/studio/v1', 'https://studio.ai21.com/account/api-key'),
   'moonshot': Service('Moonshot AI', 'api.moonshot.ai', '/v1', 'https://platform.moonshot.ai/console/api-keys'),
   'minimax': Service('MiniMax', 'api.minimax.io', '/v1', 'https://platform.minimax.io'),
@@ -78,70 +100,71 @@ const allAis = [
 /// AIs that wait in the field. Each joins the app when the user loads its key, and not before.
 /// Those with [AiInfo.own] false have a free key.
 const fieldAis = [
-  AiInfo('nemotron', 'Nemotron', 'NVIDIA', {Good.general, Good.coding, Good.math}, from: 'openrouter', area: 'america'),
-  AiInfo('gemma', 'Gemma', 'Google', {Good.general, Good.writing}, from: 'openrouter', area: 'america'),
-  AiInfo('intellect', 'INTELLECT', 'Prime Intellect', {Good.math, Good.coding}, from: 'openrouter', area: 'america'),
-  AiInfo('lfm', 'LFM', 'Liquid AI', {Good.general}, from: 'openrouter', area: 'america'),
-  AiInfo('flint', 'Flint', 'Recursive', {Good.general}, from: 'openrouter', area: 'america'),
-  AiInfo('particle', 'Particle', 'Particle AI', {Good.general}, from: 'openrouter', area: 'america'),
-  AiInfo('cohere', 'Command', 'Cohere', {Good.writing, Good.languages}, from: 'cohere', area: 'america'),
-  AiInfo('grok', 'Grok', 'xAI', {Good.general, Good.research}, own: true, from: 'xai', area: 'america'),
-  AiInfo('meta-ai', 'Muse', 'Meta', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('llama', 'Llama', 'Meta', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('nova', 'Nova', 'Amazon', {Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('ergo', 'Ergo', 'Amazon', {Good.coding, Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('beam', 'Beam', 'Reflection', {Good.coding, Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('savant', 'SubQ Savant', 'Subquadratic', {Good.general, Good.research}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('glimpse', 'Glimpse', 'Elorian', {Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('bonsai', 'Bonsai', 'PrismML', {Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('ripple', 'Ripple', 'Ricursive', {Good.general}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('mercury', 'Mercury', 'Inception', {Good.general, Good.coding}, own: true, from: 'inception', area: 'america'),
-  AiInfo('trinity', 'Trinity', 'Arcee AI', {Good.general}, own: true, from: 'arcee', area: 'america'),
-  AiInfo('laguna', 'Laguna', 'Poolside', {Good.coding}, own: true, from: 'poolside', area: 'america'),
-  AiInfo('bielik', 'Bielik', 'SpeakLeash', {Good.languages}, own: true, from: 'publicai', area: 'europe'),
-  AiInfo('jamba', 'Jamba', 'AI21 Labs', {Good.general, Good.writing}, own: true, from: 'ai21', area: 'mideast'),
-  AiInfo('granite', 'Granite', 'IBM', {Good.general, Good.coding}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('inkling', 'Inkling', 'Thinking Machines', {Good.general, Good.writing}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('reka', 'Reka', 'Reka AI', {Good.general, Good.research}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('palmyra', 'Palmyra', 'Writer', {Good.writing}, own: true, from: 'openrouter', area: 'america'),
-  AiInfo('glm', 'GLM', 'Z.ai', {Good.coding, Good.general}, from: 'openrouter', area: 'china'),
-  AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}, own: true, from: 'deepseek', area: 'china'),
-  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}, from: 'groq', area: 'china'),
-  AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}, own: true, from: 'moonshot', area: 'china'),
-  AiInfo('minimax', 'MiniMax', 'MiniMax', {Good.coding, Good.general}, own: true, from: 'minimax', area: 'china'),
-  AiInfo('step', 'Step', 'StepFun', {Good.general, Good.math}, own: true, from: 'stepfun', area: 'china'),
-  AiInfo('mimo', 'MiMo', 'Xiaomi', {Good.math, Good.coding}, own: true, from: 'xiaomi', area: 'china'),
-  AiInfo('hunyuan', 'Hunyuan', 'Tencent', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'china'),
-  AiInfo('ernie', 'Ernie', 'Baidu', {Good.general, Good.languages}, own: true, from: 'openrouter', area: 'china'),
-  AiInfo('doubao', 'Seed (Doubao)', 'ByteDance', {Good.general}, own: true, from: 'openrouter', area: 'china'),
-  AiInfo('ling', 'Ling', 'Ant Group', {Good.general}, own: true, from: 'openrouter', area: 'china'),
-  AiInfo('solar', 'Solar', 'Upstage', {Good.languages, Good.general}, own: true, from: 'upstage', area: 'japan'),
-  AiInfo('motif', 'Motif', 'Motif Technologies', {Good.languages, Good.general}, own: true, from: 'openrouter', area: 'japan'),
-  AiInfo('midm', 'Mi:dm', 'KT', {Good.languages}, own: true, from: 'openrouter', area: 'japan'),
-  AiInfo('sakana', 'Fugu', 'Sakana AI', {Good.languages, Good.research}, own: true, from: 'sakana', area: 'japan'),
-  AiInfo('plamo', 'PLaMo', 'Preferred Networks', {Good.languages}, own: true, from: 'plamo', area: 'japan'),
-  AiInfo('typhoon', 'Typhoon', 'SCB 10X', {Good.languages}, from: 'typhoon', area: 'india'),
-  AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}, own: true, from: 'sarvam', area: 'india'),
+  AiInfo('nemotron', 'Nemotron', 'NVIDIA', {Good.general, Good.coding, Good.math}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('gemma', 'Gemma', 'Google', {Good.general, Good.writing}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('intellect', 'INTELLECT', 'Prime Intellect', {Good.math, Good.coding}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('lfm', 'LFM', 'Liquid AI', {Good.general}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('flint', 'Flint', 'Recursive', {Good.general}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('particle', 'Particle', 'Particle AI', {Good.general}, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('cohere', 'Command', 'Cohere', {Good.writing, Good.languages}, from: 'cohere', area: AiRegion.northAmerica),
+  AiInfo('grok', 'Grok', 'xAI', {Good.general, Good.research}, own: true, from: 'xai', area: AiRegion.northAmerica),
+  AiInfo('meta-ai', 'Muse', 'Meta', {Good.general, Good.writing}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('llama', 'Llama', 'Meta', {Good.general, Good.languages}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('nova', 'Nova', 'Amazon', {Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('ergo', 'Ergo', 'Amazon', {Good.coding, Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('beam', 'Beam', 'Reflection', {Good.coding, Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('savant', 'SubQ Savant', 'Subquadratic', {Good.general, Good.research}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('glimpse', 'Glimpse', 'Elorian', {Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('bonsai', 'Bonsai', 'PrismML', {Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('ripple', 'Ripple', 'Ricursive', {Good.general}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('mercury', 'Mercury', 'Inception', {Good.general, Good.coding}, own: true, from: 'inception', area: AiRegion.northAmerica),
+  AiInfo('trinity', 'Trinity', 'Arcee AI', {Good.general}, own: true, from: 'arcee', area: AiRegion.northAmerica),
+  AiInfo('laguna', 'Laguna', 'Poolside', {Good.coding}, own: true, from: 'poolside', area: AiRegion.northAmerica),
+  AiInfo('bielik', 'Bielik', 'SpeakLeash', {Good.languages}, own: true, from: 'publicai', area: AiRegion.europe),
+  AiInfo('jamba', 'Jamba', 'AI21 Labs', {Good.general, Good.writing}, own: true, from: 'ai21', area: AiRegion.middleEast),
+  AiInfo('sabia', 'Sabiá', 'Maritaca AI', {Good.languages, Good.general}, own: true, from: 'maritaca', area: AiRegion.southAmerica),
+  AiInfo('granite', 'Granite', 'IBM', {Good.general, Good.coding}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('inkling', 'Inkling', 'Thinking Machines', {Good.general, Good.writing}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('reka', 'Reka', 'Reka AI', {Good.general, Good.research}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('palmyra', 'Palmyra', 'Writer', {Good.writing}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
+  AiInfo('glm', 'GLM', 'Z.ai', {Good.coding, Good.general}, from: 'openrouter', area: AiRegion.china),
+  AiInfo('deepseek', 'DeepSeek', 'DeepSeek', {Good.math, Good.coding}, own: true, from: 'deepseek', area: AiRegion.china),
+  AiInfo('qwen', 'Qwen', 'Alibaba', {Good.coding, Good.languages}, from: 'groq', area: AiRegion.china),
+  AiInfo('kimi', 'Kimi', 'Moonshot AI', {Good.coding, Good.research}, own: true, from: 'moonshot', area: AiRegion.china),
+  AiInfo('minimax', 'MiniMax', 'MiniMax', {Good.coding, Good.general}, own: true, from: 'minimax', area: AiRegion.china),
+  AiInfo('step', 'Step', 'StepFun', {Good.general, Good.math}, own: true, from: 'stepfun', area: AiRegion.china),
+  AiInfo('mimo', 'MiMo', 'Xiaomi', {Good.math, Good.coding}, own: true, from: 'xiaomi', area: AiRegion.china),
+  AiInfo('hunyuan', 'Hunyuan', 'Tencent', {Good.general, Good.languages}, own: true, from: 'openrouter', area: AiRegion.china),
+  AiInfo('ernie', 'Ernie', 'Baidu', {Good.general, Good.languages}, own: true, from: 'openrouter', area: AiRegion.china),
+  AiInfo('doubao', 'Seed (Doubao)', 'ByteDance', {Good.general}, own: true, from: 'openrouter', area: AiRegion.china),
+  AiInfo('ling', 'Ling', 'Ant Group', {Good.general}, own: true, from: 'openrouter', area: AiRegion.china),
+  AiInfo('solar', 'Solar', 'Upstage', {Good.languages, Good.general}, own: true, from: 'upstage', area: AiRegion.japanAndKorea),
+  AiInfo('motif', 'Motif', 'Motif Technologies', {Good.languages, Good.general}, own: true, from: 'openrouter', area: AiRegion.japanAndKorea),
+  AiInfo('midm', 'Mi:dm', 'KT', {Good.languages}, own: true, from: 'openrouter', area: AiRegion.japanAndKorea),
+  AiInfo('sakana', 'Fugu', 'Sakana AI', {Good.languages, Good.research}, own: true, from: 'sakana', area: AiRegion.japanAndKorea),
+  AiInfo('plamo', 'PLaMo', 'Preferred Networks', {Good.languages}, own: true, from: 'plamo', area: AiRegion.japanAndKorea),
+  AiInfo('typhoon', 'Typhoon', 'SCB 10X', {Good.languages}, from: 'typhoon', area: AiRegion.indiaAndSoutheastAsia),
+  AiInfo('sarvam', 'Sarvam', 'Sarvam AI', {Good.languages}, own: true, from: 'sarvam', area: AiRegion.indiaAndSoutheastAsia),
 ];
 
 /// AIs the server could once offer for free, but whose companies charge for a key. Mistral ended its free keys in November 2026.
 const paidKeyOnly = {'mistral-small', 'apertus'};
 
-/// The parts of the world, in the order of the lists. Each has its own color block, from yellow to blue.
-const areaColors = {'own': 152, 'america': 53, 'europe': 73, 'mideast': 83, 'india': 94, 'china': 104, 'japan': 114};
-
-String areaOf(AiInfo a) => a.id.startsWith('my-')
-    ? 'own'
-    : a.area.isNotEmpty
-        ? a.area
-        : const {'mistral-small': 'europe', 'eurollm': 'europe', 'apertus': 'europe', 'sea-lion': 'india'}[a.id] ?? 'america';
+AiRegion areaOf(AiInfo a) => a.id.startsWith('my-')
+    ? AiRegion.own
+    : a.area ??
+        switch (a.id) {
+          'mistral-small' || 'eurollm' || 'apertus' => AiRegion.europe,
+          'sea-lion' => AiRegion.indiaAndSoutheastAsia,
+          _ => AiRegion.northAmerica,
+        };
 
 /// Which of a company's many models are this AI.
 const _models = {
   'nemotron': r'^nvidia/nemotron.*:free$', 'gemma': r'^google/gemma.*:free$', 'intellect': r'^prime-intellect/.*:free$',
   'lfm': r'^liquid/.*:free$', 'flint': r'recursive/flint.*:free$', 'particle': r'^particle-ai/.*:free$', 'cohere': r'^command', 'grok': r'^grok-(?!.*(image|video|imagine))',
   'meta-ai': r'^meta/muse', 'llama': r'^meta-llama/', 'nova': r'^amazon/nova', 'ergo': r'^amazon/ergo-[\d.]+$', 'beam': r'^reflection/beam', 'savant': r'^subquadratic/', 'glimpse': r'^elorian/', 'bonsai': r'^prism-ml/', 'ripple': r'^ricursiveai/',
-  'mercury': r'^mercury-\d', 'trinity': r'trinity', 'laguna': r'laguna', 'bielik': r'(?i)bielik', 'jamba': r'^jamba', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
+  'mercury': r'^mercury-\d', 'trinity': r'trinity', 'laguna': r'laguna', 'bielik': r'(?i)bielik', 'jamba': r'^jamba', 'sabia': r'^(sabia|s\d)', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
   'reka': r'^rekaai/', 'palmyra': r'^writer/', 'glm': r'z-ai/glm.*:free$', 'deepseek': r'^deepseek', 'qwen': r'^qwen/',
   'kimi': r'^(kimi|moonshot)', 'minimax': r'(?i)^minimax-m', 'step': r'^step-(?!.*(audio|tts|asr|image))', 'mimo': r'^mimo-(?!.*(tts|asr))', 'hunyuan': r'^tencent/hy\d', 'ernie': r'^baidu/ernie',
   'doubao': r'^bytedance-seed/', 'ling': r'^inclusionai/ling-', 'solar': r'^solar(?!.*embedding)', 'motif': r'^motif-technologies/', 'midm': r'^kt/', 'sakana': r'^(fugu|sakana)',

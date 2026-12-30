@@ -661,5 +661,8 @@
   "finIn": "Bevétel",
   "finOut": "Kiadás",
   "finLeft": "Ebben a hónapban maradt",
-  "finNote": "Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa."
+  "finNote": "Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.",
+  "areaSouthAmerica": "Dél-Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Óceánia"
 }

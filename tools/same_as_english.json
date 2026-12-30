@@ -46,7 +46,9 @@
   "editor",
   "mixer",
   "volume",
-  "videoFile"
+  "videoFile",
+  "areaAfrica",
+  "areaOceania"
  ],
  "pt": [
   "chat",
@@ -74,7 +76,8 @@
  ],
  "pl": [
   "model",
-  "stop"
+  "stop",
+  "areaOceania"
  ],
  "cs": [
   "chat",
@@ -119,7 +122,9 @@
   "mixer",
   "screenFont",
   "styleFormal",
-  "areaChina"
+  "areaChina",
+  "areaAfrica",
+  "areaOceania"
  ],
  "hr": [
   "model",

@@ -661,5 +661,8 @@
   "finIn": "Dħul",
   "finOut": "Infiq",
   "finLeft": "Fadal dan ix-xahar",
-  "finNote": "Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah."
+  "finNote": "Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.",
+  "areaSouthAmerica": "L-Amerika t’Isfel",
+  "areaAfrica": "L-Afrika",
+  "areaOceania": "L-Oċeanja"
 }

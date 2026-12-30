@@ -661,5 +661,8 @@
   "finIn": "Ieņēmumi",
   "finOut": "Izdevumi",
   "finLeft": "Atlicis šomēnes",
-  "finNote": "To redzi tikai tu. Tas paliek šajā ierīcē, un neviens MI to nelasa."
+  "finNote": "To redzi tikai tu. Tas paliek šajā ierīcē, un neviens MI to nelasa.",
+  "areaSouthAmerica": "Dienvidamerika",
+  "areaAfrica": "Āfrika",
+  "areaOceania": "Okeānija"
 }

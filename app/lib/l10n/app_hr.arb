@@ -661,5 +661,8 @@
   "finIn": "Prihod",
   "finOut": "Trošak",
   "finLeft": "Preostalo ovaj mjesec",
-  "finNote": "Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita."
+  "finNote": "Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.",
+  "areaSouthAmerica": "Južna Amerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceanija"
 }

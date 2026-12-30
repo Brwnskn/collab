@@ -606,3 +606,6 @@ finIn|Money in|Einnahme
 finOut|Money out|Ausgabe
 finLeft|Left this month|Übrig in diesem Monat
 finNote|Only you see this. It stays on this device and no AI reads it.|Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.
+areaSouthAmerica|South America|Südamerika
+areaAfrica|Africa|Afrika
+areaOceania|Oceania|Ozeanien

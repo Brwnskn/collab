@@ -91,6 +91,7 @@ const aiColors = {
   'laguna': 45,
   'bielik': 111,
   'jamba': 87,
+  'sabia': 28,
 };
 
 /// The user's own choice comes first. An AI the user added gets a bright color of its own from its name.

@@ -661,5 +661,8 @@
   "finIn": "Indtægt",
   "finOut": "Udgift",
   "finLeft": "Tilbage i denne måned",
-  "finNote": "Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det."
+  "finNote": "Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det.",
+  "areaSouthAmerica": "Sydamerika",
+  "areaAfrica": "Afrika",
+  "areaOceania": "Oceanien"
 }
