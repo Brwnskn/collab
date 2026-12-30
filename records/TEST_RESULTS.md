@@ -73,3 +73,12 @@ A test that was not run is not a pass. Newest first.
 - The first try did not compile and was not counted.
 - The picture of the AI list shows both lists by region.
 - NOT tested: a tablet, a phone, a real key.
+
+## Speech models tried, Dec 29, 2026, 20:36
+
+- The app's own voice said two sentences in each of its 28 languages. Four models wrote down what they heard, on a computer with 2 cores. Numbers are the share of letters that were right.
+- Omnilingual 300M (Meta, Apache-2.0, 348 MB, one model for all): 90% or better in 26 of 28, Estonian 80%. Hindi was heard but written in Urdu letters, which counts as 0. About 0.7 seconds. It writes no capitals or punctuation.
+- Parakeet v3 (NVIDIA, CC-BY-4.0, about 640 MB): 90% or better in all 24 European Union, Russian and Ukrainian ones tried. It does not know Turkish, Arabic, Hindi or Japanese. About 0.4 seconds.
+- Whisper base (OpenAI, MIT, 151 MB): weak in Lithuanian, Latvian, Estonian, Greek, Slovak and Croatian. Hindi fails.
+- Whisper small (OpenAI, MIT, 357 MB): 90% or better in 27, Hindi fails. 1 to 2.4 seconds, so too slow.
+- NOT tested: Bengali, Irish, Maltese and Chinese, because the app has no voice for them. Also not: a person speaking, noise, a phone or tablet. No model is in the app yet.
