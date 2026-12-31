@@ -189,4 +189,38 @@ void main() {
     expect(other.projects.single.files, hasLength(1));
     expect(await other.restoreBackup(backup, ''), 0);
   });
+
+  test('a new project restores each distinct attachment once without losing changed contents', () async {
+    final source = Workspace(Vault(null, MemoryStore()), practice: true);
+    final destination = Workspace(Vault(null, MemoryStore()), practice: true);
+    for (final w in [source, destination]) {
+      await w.open();
+      addTearDown(w.dispose);
+    }
+
+    Attachment file(int middle) => Attachment(
+          name: 'photo.bin',
+          mime: 'application/octet-stream',
+          bytes: Uint8List.fromList([1, middle, 3]),
+        );
+    source.projects.add(Project(
+      id: 'new-project',
+      name: 'Project',
+      files: [file(2), file(2), file(9), file(9)],
+    ));
+    expect(destination.projects, isEmpty);
+    final backup = await source.backup(null);
+
+    expect(await destination.restoreBackup(backup, ''), greaterThan(0));
+    final project = destination.projects.single;
+    expect(project.id, 'new-project');
+    expect(project.name, 'Project');
+    expect([for (final f in project.files) f.bytes.toList()], [
+      [1, 2, 3],
+      [1, 9, 3],
+    ]);
+    expect(await destination.restoreBackup(backup, ''), 0);
+    expect(project.files, hasLength(2));
+    expect(source.projects.single.files, hasLength(4));
+  });
 }

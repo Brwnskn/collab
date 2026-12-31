@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- DRAFT: ChatGPT's repair of draft 5a778b6: a project that is new on the device also gets the same file only once, and the test that signs up at a real server follows the shorter sign-up. NOT run in the app yet.
 - DRAFT, branch draft-4-signup: a shorter sign-up. Language, email and age, safety notice, code, terms, one key, first question: 7 pages in place of 12. The email is asked once. No text about age, safety, terms or keys was taken out. Theme, text size and jobs for the team are no longer asked at the start; they are in Settings and under Instructions at each AI. The paid AIs open with a tap. NOT run in the app yet.
 - DRAFT: files in a backup are compared by what is in them (SHA-256), written by ChatGPT. Claude's corrections: an empty backup never replaces the last one, a project file with the same name and size but other content comes back, and accepted answers, jobs and teams count as something new, also before the first message. The same file twice in a backup comes back once (both found by ChatGPT). NOT run in the app yet.
 - DRAFT, after ChatGPT's third check: the keys from Microsoft belong to one account in one workspace, not to the whole app, and a new key is saved after every step. NOT run in the app yet.

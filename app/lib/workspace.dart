@@ -1940,6 +1940,15 @@ class Workspace extends ChangeNotifier {
       here.crisis |= there.crisis;
       return more || grew;
     });
+    // Normalize the incoming projects before merging: a project that is not on
+    // this device is added directly by merge(), so its files need this check too.
+    for (final project in newProjects) {
+      final seen = <String>{};
+      project.files = [
+        for (final f in project.files)
+          if (seen.add(jsonEncode(_fileMark(f)))) f,
+      ];
+    }
     merge(projects, newProjects, (p) => p.id, (here, there) {
       // By what is in them. A changed file comes back beside the one that is here, and nothing is replaced.
       final known = {for (final g in here.files) jsonEncode(_fileMark(g))};

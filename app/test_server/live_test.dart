@@ -23,9 +23,11 @@ void main() {
     await w.open();
     addTearDown(w.dispose);
     await session.begin();
-    await session.submitBirth(const Birth(1965, 5));
-    session.acceptNotice();
-    await session.sendCode(email, 'es');
+    await session.createAccount(const Birth(1965, 5), email);
+    expect(session.error?.name, isNull);
+    expect(session.step, s.Step.notice);
+    await session.acceptNotice('es');
+    expect(session.step, s.Step.code);
     expect(session.error?.name, isNull);
     await Future<void>.delayed(const Duration(milliseconds: 300));
     final codes = RegExp(r'\b\d{6}\b').allMatches(await log.readAsString());
