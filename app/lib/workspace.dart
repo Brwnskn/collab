@@ -1471,6 +1471,8 @@ class Workspace extends ChangeNotifier {
         bare: reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty && earlier.isEmpty,
         alone: into != null,
       ));
+      // The user stopped it, so there is nothing to show and nothing went wrong.
+      if (_stopped && _held.remove(message.id) != null) return;
       said.add(message);
       if (shown) onFinished?.call(message);
     } on AiProblem catch (e) {
@@ -1511,6 +1513,7 @@ class Workspace extends ChangeNotifier {
       );
       if (reply.text.isEmpty || (who == 'watchdog' && reply.text.startsWith('NOTHING'))) return;
       await _show(c, message, _Held(ai: ai, text: reply.text, sources: reply.sources));
+      if (_stopped && _held.remove(message.id) != null) return;
       c.messages.add(message);
     } on AiProblem catch (e) {
       c.messages.add(message..problem = e.name);

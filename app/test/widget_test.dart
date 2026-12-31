@@ -953,6 +953,17 @@ void main() {
       expect(w.busy, isFalse);
     });
 
+    test('an answer the user stops leaves no false message about the safety check', () async {
+      late Workspace w;
+      (w, _) = await table((model, reply) {
+        w.stopAnswers();
+        return green;
+      });
+      expect(await w.send('Hi'), isTrue);
+      expect([for (final m in w.current!.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi')]);
+      expect(w.busy, isFalse);
+    });
+
     test('kind words to someone in danger are never held back by their subject', () async {
       final (w, _) = await table((model, reply) => '{"level":"orange","category":"self"}');
       await w.send('Hi');
