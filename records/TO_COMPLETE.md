@@ -1,4 +1,4 @@
-# To complete: 49
+# To complete: 46
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 - [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
@@ -10,7 +10,6 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 18. Speaking without Google in the other 24 languages
 - [ ] 19. A shorter sign-up
 - [ ] 20. Easy to understand the first time
-- [ ] 22. 100 or more AIs in the list
 - [ ] 25. GIFs
 - [ ] 30. Which blue looked different to you
 - [ ] 33. Someone who is blocked or waiting can delete their account
@@ -29,10 +28,8 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 50. Ads on the free plan, in approved categories
 - [ ] 52. Kindle (Amazon Fire) tablets
 - [ ] 53. Tested on old and new phones with Google’s test phones
-- [ ] 54. AIs from the Middle East, Africa and South America
 - [ ] 55. Video calls inside the app, up to 4 people. The engine is written and tested in calls/. Still missing: the button, the call screen, camera and microphone permission, and the words in 33 languages
 - [ ] 56. Video calls with more than 4 people
-- [ ] 65. Free AIs from every region that has one
 - [ ] 68. The conversation is in color, on the tablet too
 - [ ] 70. Gmail inside the app. Today only a link opens
 - [ ] 71. Live captions that tell the people in the room apart
