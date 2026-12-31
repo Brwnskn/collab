@@ -2360,7 +2360,7 @@ void main() {
       expect(utf8.decode((await tester.runAsync(() => toPdf(blocks)))!.sublist(0, 5)), '%PDF-');
     });
 
-    testWidgets('LIST-70 the inbox says why it cannot be read, and keeps no password that does not work', (tester) async {
+    testWidgets('the inbox says why it cannot be read, and keeps no password that does not work', (tester) async {
       final kept = <MailAccount?>[], asked = <String>[];
       await tester.pumpWidget(MaterialApp(
         localizationsDelegates: T.localizationsDelegates,
