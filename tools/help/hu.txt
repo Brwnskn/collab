@@ -179,7 +179,7 @@ A GIF ugyanebben a menüben megtalálja a már használt mozgóképeket, vagy eg
 Videót csak a Gemini tud megnézni, a saját kulcsoddal. Minden más MI jelzi, hogy nem tudja elolvasni a fájlt. A videó közvetlenül az eszközödről megy az MI-céghez, soha nem rajtunk keresztül.
 ## Gépelés helyett beszélj
 Koppints az üzenetmezőben a mikrofonra, és beszélj. Amikor abbahagyod, a szavaid ott vannak a mezőben. Semmi nem megy el, amíg meg nem koppintod a Küldés gombot. Ha előbb végeznél, koppints újra a mikrofonra.
-Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
+Androidon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Hallgasd meg a válaszokat
 Koppints egy válasz alatt a Meghallgatás gombra. Ha mindent hallani szeretnél, koppints a Közös terv melletti csúszkás gombra, majd erre: A teljes csevegés meghallgatása. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
 Android: A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
@@ -358,7 +358,7 @@ Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
 Androidon közbe is vághatsz: csak kezdj el beszélni, és az MI elhallgat és figyel. Ehhez a mikrofon bekapcsolva marad, amíg be nem fejezed a beszélgetést. Minden eszközön megérintheted a mikrofont, miközben egy MI beszél. Elhallgat, és te jössz.
 Ha egyik MI sem tud válaszolni, az egyik megmondja, miért, aztán újra te jössz.
-A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon a CollabRater maga hallgat, a saját kulcsoddal (GPT-OSS, ChatGPT). Az a cég alakítja szavakká a hangot. A GPT-OSS kulcsa ingyenes. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
+A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
 Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.
 Ha azt szeretnéd, hogy az MI-id elolvassanak egy Google-dokumentumot, egy Google-táblázatot vagy egy GitHub-fájlt:
@@ -469,7 +469,7 @@ Ellenőrizd, hogy helyesen írtad-e be az e-mail-címedet, aztán nézd meg a le
 ## Nem fogadja el a kulcsomat
 Másold ki újra a teljes kulcsot, szóközök nélkül. Ellenőrizd, hogy van-e pénz a fiókodon az adott cégnél. Ha így sem megy, hozz létre új kulcsot a cég kulcsoldalán.
 ## Nem működik a mikrofon
-Nézd meg az eszköz beállításaiban, hogy a CollabRater használhatja-e a mikrofont. Androidon kulcs is kell (GPT-OSS, ChatGPT). Telefonon a billentyűzet mikrofonja is működik.
+Nézd meg az eszköz beállításaiban, hogy a CollabRater használhatja-e a mikrofont. Telefonon a billentyűzet mikrofonja is működik.
 ## Nincs hang
 Hangosítsd fel a média hangerejét. Ha az eszközön nincsenek hangok, adj hozzá egyet a szövegfelolvasási beállításaiban.
 ## Eltűntek a csevegéseim

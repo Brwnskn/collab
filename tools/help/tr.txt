@@ -179,7 +179,7 @@ Aynı menüdeki GIF, daha önce kullandığın hareketli resimleri ya da cihazı
 Bir videoyu yalnızca kendi anahtarınla çalışan Gemini izleyebilir. Diğer yapay zekâlar sana dosyayı okuyamadıklarını söyler. Video doğrudan cihazından yapay zekâ şirketine gider, asla bizim üzerimizden geçmez.
 ## Yazmak yerine konuş
 Mesaj kutusundaki mikrofona dokun ve konuş. Durduğunda sözlerin kutuda olur. Gönder düğmesine dokunana kadar hiçbir şey gönderilmez. Daha erken bitirmek için mikrofona yeniden dokun.
-Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O şirket sesi yazıya çevirir. GPT-OSS anahtarı ücretsizdir. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
+Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Yanıtları dinle
 Bir yanıtın altındaki Dinle düğmesine dokun. Hepsini duymak için Ortak plan yanındaki denetim düğmesine, sonra Tüm sohbeti dinle düğmesine dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
 Android: Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
@@ -358,7 +358,7 @@ Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışm
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
 Android’de araya da girebilirsin: konuşmaya başla, yapay zekâ susup dinler. Bunun için mikrofon, konuşmayı bitirene kadar açık kalır. Her cihazda bir yapay zekâ konuşurken mikrofona dokunabilirsin. Susar ve sıra sana gelir.
 Hiçbir yapay zekâ yanıt veremezse biri nedenini söyler, sonra sıra yine sana gelir.
-Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O şirket sesi yazıya çevirir. GPT-OSS anahtarı ücretsizdir. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
+Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.
 Yapay zekâlarının bir Google belgesini, Google tablosunu veya GitHub’daki bir dosyayı okuması için:
@@ -469,7 +469,7 @@ E-postanın doğru yazıldığını kontrol et, sonra spam klasörüne bak. Yeni
 ## Anahtarım kabul edilmiyor
 Anahtarın tamamını, boşluk olmadan yeniden kopyala. O şirketteki hesabında para olduğunu kontrol et. Yine olmazsa şirketin anahtar sayfasında yeni bir anahtar oluştur.
 ## Mikrofon çalışmıyor
-Cihazının ayarlarında CollabRater’ın mikrofonu kullanabildiğini kontrol et. Android’de bir anahtar da gerekir (GPT-OSS, ChatGPT). Telefonda klavyedeki mikrofon da çalışır.
+Cihazının ayarlarında CollabRater’ın mikrofonu kullanabildiğini kontrol et. Telefonda klavyedeki mikrofon da çalışır.
 ## Ses yok
 Medya sesini aç. Cihazda hiç ses yoksa metin okuma ayarlarından bir tane ekle.
 ## Sohbetlerim kayboldu

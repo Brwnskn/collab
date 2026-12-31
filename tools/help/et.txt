@@ -179,7 +179,7 @@ GIF samas menüüs leiab liikuvad pildid, mida oled juba kasutanud, või mõne s
 Videot saab vaadata ainult Gemini sinu enda võtmega. Iga teine TI ütleb sulle, et ta ei saa faili lugeda. Video läheb otse sinu seadmest TI-ettevõttele, mitte kunagi meie kaudu.
 ## Räägi kirjutamise asemel
 Puuduta sõnumikastis mikrofoni ja räägi. Kui lõpetad, on su sõnad kastis. Midagi ei saadeta enne, kui puudutad Saada. Varem lõpetamiseks puuduta uuesti mikrofoni.
-Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
+Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Kuula vastuseid
 Puuduta vastuse all Kuula. Kõige kuulamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
 Android: Vastused loeb selles seadmes ette arvutihääl.
@@ -358,7 +358,7 @@ See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei 
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
 Androidis saad ka vahele rääkida: hakka lihtsalt rääkima ning tehisaru jääb vait ja kuulab. Selleks jääb mikrofon sisse, kuni vestluse lõpetad. Igas seadmes saad puudutada mikrofoni, kui tehisaru räägib. See jääb vait ja on sinu kord.
 Kui ükski TI ei saa vastata, ütleb üks neist, miks, ja siis on jälle sinu kord.
-Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
+Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
 Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:
@@ -469,7 +469,7 @@ Kontrolli, kas sinu e-posti aadress on õigesti kirjutatud, ja vaata siis rämps
 ## Minu võtit ei võeta vastu
 Kopeeri kogu võti uuesti, ilma tühikuteta. Kontrolli, kas sinu kontol selles ettevõttes on raha. Kui see ikka ei toimi, loo ettevõtte võtmete lehel uus võti.
 ## Mikrofon ei tööta
-Kontrolli seadme seadetest, kas CollabRater tohib mikrofoni kasutada. Androidis vajad ka võtit (GPT-OSS, ChatGPT). Telefonis töötab ka klaviatuuri mikrofon.
+Kontrolli seadme seadetest, kas CollabRater tohib mikrofoni kasutada. Telefonis töötab ka klaviatuuri mikrofon.
 ## Heli ei ole
 Keera meediumi helitugevus valjemaks. Kui seadmes pole ühtegi häält, lisa see seadme kõnesünteesi seadetes.
 ## Minu vestlused on kadunud

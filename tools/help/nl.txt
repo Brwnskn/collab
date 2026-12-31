@@ -179,7 +179,7 @@ GIF, in hetzelfde menu, vindt bewegende plaatjes die je al gebruikt hebt, of een
 Alleen Gemini met je eigen sleutel kan een video bekijken. Elke andere AI vertelt je dat die het bestand niet kan lezen. De video gaat rechtstreeks van je apparaat naar het AI-bedrijf, nooit via ons.
 ## Praten in plaats van typen
 Tik op de microfoon in het berichtvak en praat. Als je stopt, staan je woorden in het vak. Er wordt niets verzonden tot je op Versturen tikt. Wil je eerder klaar zijn, tik dan nog eens op de microfoon.
-Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
+Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## De antwoorden horen
 Tik op Luisteren onder een antwoord. Wil je alles horen, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
 Android: De antwoorden worden op dit apparaat voorgelezen door een computerstem.
@@ -358,7 +358,7 @@ Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
 Op Android kun je ook onderbreken: begin gewoon te praten, en de AI stopt en luistert. Daarvoor blijft de microfoon aan tot je het gesprek beëindigt. Op elk apparaat kun je op de microfoon tikken terwijl een AI praat. Die stopt, en dan ben jij aan de beurt.
 Kan geen enkele AI antwoorden, dan zegt een van hen waarom, en daarna ben jij weer aan de beurt.
-Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
+Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
 Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:
@@ -469,7 +469,7 @@ Controleer of je e-mailadres goed is gespeld en kijk dan in je map met spam. Wac
 ## Mijn sleutel wordt niet geaccepteerd
 Kopieer de hele sleutel opnieuw, zonder spaties. Controleer of je account bij dat bedrijf tegoed heeft. Lukt het nog steeds niet, maak dan een nieuwe sleutel op hun sleutelpagina.
 ## De microfoon werkt niet
-Kijk in de instellingen van je apparaat of CollabRater de microfoon mag gebruiken. Op Android heb je ook een sleutel nodig (GPT-OSS, Mistral, ChatGPT). Op een telefoon werkt de microfoon op het toetsenbord ook.
+Kijk in de instellingen van je apparaat of CollabRater de microfoon mag gebruiken. Op een telefoon werkt de microfoon op het toetsenbord ook.
 ## Er is geen geluid
 Zet het mediavolume hoger. Heeft het apparaat geen stemmen, voeg er dan een toe in de instellingen voor tekst-naar-spraak.
 ## Mijn chats zijn weg

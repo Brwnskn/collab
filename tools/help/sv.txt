@@ -179,7 +179,7 @@ GIF, i samma meny, hittar rörliga bilder som du har använt förut, eller en p�
 Bara Gemini med din egen nyckel kan titta på en video. Alla andra AI:er säger att de inte kan läsa filen. Videon går direkt från din enhet till AI-företaget, aldrig genom oss.
 ## Prata i stället för att skriva
 Tryck på mikrofonen i meddelanderutan och tala. När du slutar står dina ord i rutan. Inget skickas förrän du trycker på Skicka. Vill du sluta tidigare trycker du på mikrofonen igen.
-På Android lyssnar CollabRater själv, med din egen nyckel (GPT-OSS, ChatGPT). Det företaget gör om ljudet till ord. Nyckeln till GPT-OSS är kostnadsfri. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
+På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Lyssna på svaren
 Tryck på Lyssna under ett svar. Vill du höra allt trycker du på knappen med reglage bredvid Gemensam plan och sedan på Lyssna på hela chatten. Varje AI har sin egen röst när din enhet har tillräckligt många. Du väljer rösterna och läshastigheten i Inställningar. Tryck på Stoppa rösterna för att sluta.
 Android: Svaren läses upp på den här enheten av en datorskapad röst.
@@ -358,7 +358,7 @@ Det fungerar på Android, iPhone, iPad, Mac och Windows. Det fungerar inte på L
 3. AI:erna svarar högt, var och en med sin egen röst. Sedan är det din tur igen.
 På Android kan du också avbryta: börja bara prata, så slutar AI:n och lyssnar. Därför är mikrofonen på tills du avslutar samtalet. På alla enheter kan du trycka på mikrofonen medan en AI talar. Den slutar, och det är din tur.
 Om ingen AI kan svara säger en av dem varför, och sedan är det din tur igen.
-Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, med din egen nyckel (GPT-OSS, ChatGPT). Det företaget gör om ljudet till ord. Nyckeln till GPT-OSS är kostnadsfri. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
+Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Anslut Google Drive, Google Docs, Google Calendar, OneDrive och GitHub
 Tryck på plusset bredvid meddelanderutan och sedan på Anslutningar. De finns också i menyn under Verktyg. Tryck på en och sedan på Öppna. Den öppnas i ditt eget konto. CollabRater loggar aldrig in där.
 Så låter du dina AI:er läsa ett Google-dokument, ett Google-kalkylark eller en fil på GitHub:
@@ -469,7 +469,7 @@ Kontrollera att din e-postadress är rätt stavad och titta sedan i skräppostma
 ## Min nyckel godtas inte
 Kopiera hela nyckeln igen, utan mellanslag. Kontrollera att ditt konto hos företaget har pengar kvar. Om det ändå inte går skapar du en ny nyckel på deras nyckelsida.
 ## Mikrofonen fungerar inte
-Kontrollera i enhetens inställningar att CollabRater får använda mikrofonen. På Android behöver du också en nyckel (GPT-OSS, ChatGPT). På en telefon fungerar mikrofonen på tangentbordet också.
+Kontrollera i enhetens inställningar att CollabRater får använda mikrofonen. På en telefon fungerar mikrofonen på tangentbordet också.
 ## Det hörs inget ljud
 Höj medievolymen. Om enheten saknar röster lägger du till en i inställningarna för text till tal.
 ## Mina chattar är borta

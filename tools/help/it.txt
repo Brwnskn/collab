@@ -179,7 +179,7 @@ GIF, nello stesso menu, trova le immagini animate che hai già usato o una sul t
 Solo Gemini con la tua chiave può guardare un video. Qualsiasi altra IA ti dice che non può leggere il file. Il video va direttamente dal tuo dispositivo all’azienda di IA, mai attraverso di noi.
 ## Parlare invece di scrivere
 Tocca il microfono nella casella del messaggio e parla. Quando smetti, le tue parole sono nella casella. Non viene inviato nulla finché non tocchi Invia. Per finire prima, tocca di nuovo il microfono.
-Su Android, CollabRater ascolta da solo, con la tua chiave (GPT-OSS, Mistral, ChatGPT). Quell’azienda trasforma il suono in parole. La chiave per GPT-OSS è gratuita. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
+Su Android, CollabRater ascolta da solo, sul tuo dispositivo, in tutte le 33 lingue. Per farlo non serve né una chiave né internet, e il suono non lascia mai il dispositivo. Sbaglia di più in irlandese e in maltese. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
 ## Ascoltare le risposte
 Tocca Ascolta sotto una risposta. Per ascoltare tutto, tocca il pulsante dei controlli accanto a Piano comune, poi Ascolta tutta la chat. Ogni IA ha la sua voce se il tuo dispositivo ha abbastanza voci. Puoi scegliere le voci e la velocità di lettura nelle Impostazioni. Tocca Ferma le voci per interrompere.
 Android: Le risposte vengono lette su questo dispositivo da una voce creata dal computer.
@@ -358,7 +358,7 @@ Funziona su Android, iPhone, iPad, Mac e Windows. Non funziona su Linux.
 3. Le IA rispondono a voce, ognuna con la propria. Poi tocca di nuovo a te.
 Su Android puoi anche interrompere: inizia a parlare e l’IA si ferma e ascolta. Per questo il microfono resta acceso finché non termini la conversazione. Su ogni dispositivo puoi toccare il microfono mentre un’IA parla. Si ferma, e tocca a te.
 Se nessuna IA può rispondere, una di loro dice perché, poi tocca di nuovo a te.
-Per finire, tocca Termina la conversazione, oppure non dire nulla quando è il tuo turno. Ogni parola viene anche scritta nella chat. Su Android, CollabRater ascolta da solo, con la tua chiave (GPT-OSS, Mistral, ChatGPT). Quell’azienda trasforma il suono in parole. La chiave per GPT-OSS è gratuita. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
+Per finire, tocca Termina la conversazione, oppure non dire nulla quando è il tuo turno. Ogni parola viene anche scritta nella chat. Su Android, CollabRater ascolta da solo, sul tuo dispositivo, in tutte le 33 lingue. Per farlo non serve né una chiave né internet, e il suono non lascia mai il dispositivo. Sbaglia di più in irlandese e in maltese. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
 ## Collegare Google Drive, Google Docs, Google Calendar, OneDrive e GitHub
 Tocca il più accanto alla casella del messaggio, poi Collegamenti. Si trovano anche nel menu, sotto Strumenti. Toccane uno, poi Apri. Si apre nel tuo account. CollabRater non vi accede mai.
 Per far leggere alle tue IA un documento Google, un foglio Google o un file su GitHub:
@@ -469,7 +469,7 @@ Controlla di aver scritto bene la tua email, poi guarda nella cartella dello spa
 ## La mia chiave non viene accettata
 Copia di nuovo l’intera chiave, senza spazi. Controlla che il tuo account presso quell’azienda abbia credito. Se ancora non funziona, crea una nuova chiave sulla loro pagina delle chiavi.
 ## Il microfono non funziona
-Controlla nelle impostazioni del dispositivo che CollabRater possa usare il microfono. Su Android ti serve anche una chiave (GPT-OSS, Mistral, ChatGPT). Su un telefono funziona anche il microfono della tastiera.
+Controlla nelle impostazioni del dispositivo che CollabRater possa usare il microfono. Su un telefono funziona anche il microfono della tastiera.
 ## Non si sente nulla
 Alza il volume dei contenuti multimediali. Se il dispositivo non ha voci, aggiungine una nelle impostazioni di sintesi vocale.
 ## Le mie chat sono sparite

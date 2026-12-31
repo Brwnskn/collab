@@ -179,7 +179,7 @@ GIF samassa valikossa löytää liikkuvat kuvat, joita olet jo käyttänyt, tai 
 Vain Gemini omalla avaimellasi voi katsoa videon. Muut tekoälyt kertovat, etteivät ne pysty lukemaan tiedostoa. Video menee suoraan laitteeltasi tekoäly-yritykselle, ei koskaan meidän kauttamme.
 ## Puhu kirjoittamisen sijaan
 Napauta viestikentän mikrofonia ja puhu. Kun lopetat, sanasi ovat kentässä. Mitään ei lähetetä, ennen kuin napautat Lähetä. Jos haluat lopettaa aiemmin, napauta mikrofonia uudelleen.
-Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
+Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Kuuntele vastaukset
 Napauta Kuuntele vastauksen alla. Jos haluat kuulla kaiken, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
 Android: Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
@@ -358,7 +358,7 @@ Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxiss
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
 Androidissa voit myös keskeyttää: ala vain puhua, niin tekoäly lopettaa ja kuuntelee. Siksi mikrofoni pysyy päällä, kunnes lopetat keskustelun. Joka laitteella voit napauttaa mikrofonia tekoälyn puhuessa. Se lopettaa, ja on sinun vuorosi.
 Jos mikään tekoäly ei voi vastata, yksi niistä kertoo syyn, ja sitten on taas sinun vuorosi.
-Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
+Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.
 Näin annat tekoälyjesi lukea Google-asiakirjan, Google-laskentataulukon tai GitHub-tiedoston:
@@ -469,7 +469,7 @@ Tarkista, että sähköpostiosoitteesi on kirjoitettu oikein, ja katso sitten ro
 ## Avaintani ei hyväksytä
 Kopioi koko avain uudelleen ilman välilyöntejä. Tarkista, että tililläsi kyseisessä yrityksessä on rahaa. Jos avain ei vieläkään toimi, luo uusi yrityksen avainsivulla.
 ## Mikrofoni ei toimi
-Tarkista laitteen asetuksista, että CollabRater saa käyttää mikrofonia. Androidissa tarvitset myös avaimen (GPT-OSS, ChatGPT). Puhelimessa myös näppäimistön mikrofoni toimii.
+Tarkista laitteen asetuksista, että CollabRater saa käyttää mikrofonia. Puhelimessa myös näppäimistön mikrofoni toimii.
 ## Ääntä ei kuulu
 Lisää median äänenvoimakkuutta. Jos laitteessa ei ole ääniä, lisää sellainen laitteen puhesynteesin asetuksissa.
 ## Keskusteluni ovat kadonneet

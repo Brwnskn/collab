@@ -179,7 +179,7 @@ GIF, no mesmo menu, encontra imagens animadas que já usaste ou uma no teu dispo
 Só o Gemini com a tua própria chave consegue ver um vídeo. Qualquer outra IA diz-te que não consegue ler o ficheiro. O vídeo vai diretamente do teu dispositivo para a empresa de IA, nunca através de nós.
 ## Falar em vez de escrever
 Toca no microfone na caixa de mensagem e fala. Quando paras, as tuas palavras estão na caixa. Nada é enviado até tocares em Enviar. Para acabares mais cedo, toca outra vez no microfone.
-No Android, o CollabRater ouve sozinho, com a tua própria chave (GPT-OSS, Mistral, ChatGPT). Essa empresa transforma o som em palavras. A chave do GPT-OSS é gratuita. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
+No Android, o CollabRater ouve sozinho, no teu dispositivo, em todas as 33 línguas. Para isso não precisa de chave nem de internet, e o som nunca sai do dispositivo. É em irlandês e em maltês que se engana mais. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
 ## Ouvir as respostas
 Toca em Ouvir por baixo de uma resposta. Para ouvires tudo, toca no botão dos controlos ao lado de Plano comum e depois em Ouvir o chat todo. Cada IA tem a sua própria voz quando o teu dispositivo tem vozes suficientes. Podes escolher as vozes e a velocidade de leitura nas Definições. Toca em Parar as vozes para parar.
 Android: As respostas são lidas neste dispositivo por uma voz criada por computador.
@@ -358,7 +358,7 @@ Isto funciona no Android, iPhone, iPad, Mac e Windows. Não funciona no Linux.
 3. As IA respondem em voz alta, cada uma com a sua própria voz. Depois é outra vez a tua vez.
 No Android também podes interromper: começa a falar, e a IA para e ouve. Para isso, o microfone fica ligado até terminares a conversa. Em qualquer dispositivo podes tocar no microfone enquanto uma IA fala. Ela para, e é a tua vez.
 Se nenhuma IA puder responder, uma delas diz porquê e depois é outra vez a tua vez.
-Para acabares, toca em Terminar a conversa, ou não digas nada quando for a tua vez. Cada palavra também fica escrita no chat. No Android, o CollabRater ouve sozinho, com a tua própria chave (GPT-OSS, Mistral, ChatGPT). Essa empresa transforma o som em palavras. A chave do GPT-OSS é gratuita. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
+Para acabares, toca em Terminar a conversa, ou não digas nada quando for a tua vez. Cada palavra também fica escrita no chat. No Android, o CollabRater ouve sozinho, no teu dispositivo, em todas as 33 línguas. Para isso não precisa de chave nem de internet, e o som nunca sai do dispositivo. É em irlandês e em maltês que se engana mais. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
 ## Ligar o Google Drive, o Google Docs, o Google Calendar, o OneDrive e o GitHub
 Toca no mais ao lado da caixa de mensagem e depois em Ligações. Também estão no menu, em Ferramentas. Toca numa e depois em Abrir. Abre-se na tua própria conta. O CollabRater nunca inicia sessão nela.
 Para deixares as tuas IA ler um documento do Google Docs, uma folha do Google ou um ficheiro no GitHub:
@@ -469,7 +469,7 @@ Verifica se escreveste bem o teu e-mail e depois procura na pasta de spam. Esper
 ## A minha chave não é aceite
 Copia outra vez a chave inteira, sem espaços. Verifica se a tua conta nessa empresa tem crédito. Se continuar a falhar, cria uma chave nova na página de chaves da empresa.
 ## O microfone não funciona
-Verifica nas definições do teu dispositivo se o CollabRater pode usar o microfone. No Android também precisas de uma chave (GPT-OSS, Mistral, ChatGPT). Num telemóvel, o microfone do teclado também funciona.
+Verifica nas definições do teu dispositivo se o CollabRater pode usar o microfone. Num telemóvel, o microfone do teclado também funciona.
 ## Não há som
 Aumenta o volume multimédia. Se o dispositivo não tiver vozes, adiciona uma nas definições de conversão de texto em voz.
 ## Os meus chats desapareceram

@@ -179,7 +179,7 @@ GIF w tym samym menu znajduje ruchome obrazki, których już używasz, albo jede
 Tylko Gemini na twoim własnym kluczu może obejrzeć film. Każda inna AI powie ci, że nie może odczytać pliku. Film idzie prosto z twojego urządzenia do firmy AI, nigdy przez nas.
 ## Mów zamiast pisać
 Dotknij mikrofonu w polu wiadomości i mów. Gdy skończysz, twoje słowa będą w polu. Nic nie zostanie wysłane, dopóki nie dotkniesz Wyślij. Aby skończyć wcześniej, dotknij mikrofonu jeszcze raz.
-Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
+Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Słuchanie odpowiedzi
 Dotknij Posłuchaj pod odpowiedzią. Aby usłyszeć wszystko, dotknij przycisku z suwakami obok Wspólny plan, a potem Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
 Android: Odpowiedzi czyta na tym urządzeniu głos stworzony przez komputer.
@@ -358,7 +358,7 @@ To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Lin
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
 Na Androidzie możesz też przerwać: po prostu zacznij mówić, a AI przestanie i posłucha. Dlatego mikrofon jest włączony, dopóki nie zakończysz rozmowy. Na każdym urządzeniu możesz dotknąć mikrofonu, gdy AI mówi. Przestanie i będzie twoja kolej.
 Jeśli żadna AI nie może odpowiedzieć, jedna z nich mówi dlaczego, a potem znów twoja kolej.
-Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
+Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
 Aby twoje AI przeczytały Dokument Google, Arkusz Google lub plik na GitHubie:
@@ -469,7 +469,7 @@ Sprawdź, czy twój e-mail jest dobrze wpisany, a potem zajrzyj do folderu ze sp
 ## Mój klucz nie jest przyjmowany
 Skopiuj cały klucz jeszcze raz, bez spacji. Sprawdź, czy na twoim koncie w tej firmie są środki. Jeśli nadal się nie uda, utwórz nowy klucz na jej stronie kluczy.
 ## Mikrofon nie działa
-Sprawdź w ustawieniach urządzenia, czy CollabRater może używać mikrofonu. Na Androidzie potrzebujesz też klucza (GPT-OSS, ChatGPT). W telefonie działa też mikrofon na klawiaturze.
+Sprawdź w ustawieniach urządzenia, czy CollabRater może używać mikrofonu. W telefonie działa też mikrofon na klawiaturze.
 ## Nie ma dźwięku
 Zwiększ głośność multimediów. Jeśli urządzenie nie ma głosów, dodaj jeden w ustawieniach zamiany tekstu na mowę.
 ## Moje czaty zniknęły

@@ -46,11 +46,16 @@ if [ "${EXTRA_VOICES:-1}" = 1 ]; then
   cp "$work/$zh/number.fst" "$to/voice-zh-numbers.fst"
   cp "$work/$zh/date.fst" "$to/voice-zh-dates.fst"
 fi
-# The second ear understands 25 more languages, and makes the app about 350 MB larger. So it comes only when it is asked for.
-if [ "${WORLD_EAR:-0}" = 1 ]; then
+# The ears for the 32 other languages: a second one for 31 of them, and one for Bengali. WORLD_EAR=0 leaves them out, which makes the app about 455 MB smaller.
+if [ "${WORLD_EAR:-1}" = 1 ]; then
   world=sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12
+  bengali=sherpa-onnx-streaming-zipformer-bn-vosk-2026-02-09
   fetch $world asr-models cdcd0559c7c73efed54209a926e321afc914d046c5fdbf3665f00dc78180e5ed
+  fetch $bengali asr-models 1bc89d81ee33ba7ddef8454736aeeb55e3cc1593274272485c6da342202b4b18
   cp "$work/$world/model.int8.onnx" "$to/world-ear.onnx"
   cp "$work/$world/tokens.txt" "$to/world-tokens.txt"
+  for p in letters-normal.bin letters-hindi.bin traditional.txt; do cp "$here/tools/world/$p" "$to/world-$p"; done
+  for p in encoder decoder joiner; do cp "$work/$bengali/$p.onnx" "$to/bengali-ear-$p.onnx"; done
+  cp "$work/$bengali/tokens.txt" "$to/bengali-ear-tokens.txt"
 fi
 du -sh "$to"

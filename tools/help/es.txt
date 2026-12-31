@@ -179,7 +179,7 @@ GIF, en el mismo menú, encuentra imágenes en movimiento que ya has usado o una
 Solo Gemini con tu propia clave puede ver un vídeo. Cualquier otra IA te dice que no puede leer el archivo. El vídeo va directamente de tu dispositivo a la empresa de IA, nunca a través de nosotros.
 ## Hablar en lugar de escribir
 Toca el micrófono del cuadro de mensaje y habla. Cuando paras, tus palabras están en el cuadro. No se envía nada hasta que tocas Enviar. Para terminar antes, toca otra vez el micrófono.
-En Android, CollabRater escucha por sí mismo, con tu propia clave (GPT-OSS, Mistral, ChatGPT). Esa empresa convierte el sonido en palabras. La clave de GPT-OSS es gratis. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
+En Android, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Escuchar las respuestas
 Toca Escuchar debajo de una respuesta. Para oírlo todo, toca el botón de controles junto a Plan común y luego Escuchar todo el chat. Cada IA tiene su propia voz si tu dispositivo tiene suficientes voces. Puedes elegir las voces y la velocidad de lectura en Ajustes. Toca Detener las voces para parar.
 Android: Las respuestas se leen en este dispositivo con una voz creada por ordenador.
@@ -358,7 +358,7 @@ Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.
 En Android también puedes interrumpir: empieza a hablar y la IA se calla y escucha. Para eso, el micrófono sigue encendido hasta que termines la charla. En cualquier dispositivo puedes tocar el micrófono mientras habla una IA. Se calla y es tu turno.
 Si ninguna IA puede responder, una de ellas dice por qué y luego vuelve a ser tu turno.
-Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android, CollabRater escucha por sí mismo, con tu propia clave (GPT-OSS, Mistral, ChatGPT). Esa empresa convierte el sonido en palabras. La clave de GPT-OSS es gratis. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
+Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Conectar Google Drive, Google Docs, Google Calendar, OneDrive y GitHub
 Toca el más junto al cuadro de mensaje y luego Conexiones. También están en el menú, en Herramientas. Toca una y luego Abrir. Se abre en tu propia cuenta. CollabRater nunca inicia sesión en ella.
 Para que tus IA lean un documento de Google Docs, una hoja de Google o un archivo de GitHub:
@@ -469,7 +469,7 @@ Comprueba que tu correo esté bien escrito y luego mira en la carpeta de correo 
 ## No se acepta mi clave
 Copia otra vez la clave entera, sin espacios. Comprueba que tu cuenta en esa empresa tenga saldo. Si sigue fallando, crea una clave nueva en su página de claves.
 ## El micrófono no funciona
-Comprueba en los ajustes de tu dispositivo que CollabRater puede usar el micrófono. En Android también necesitas una clave (GPT-OSS, Mistral, ChatGPT). En un teléfono también funciona el micrófono del teclado.
+Comprueba en los ajustes de tu dispositivo que CollabRater puede usar el micrófono. En un teléfono también funciona el micrófono del teclado.
 ## No hay sonido
 Sube el volumen multimedia. Si el dispositivo no tiene voces, añade una en sus ajustes de texto a voz.
 ## Mis chats han desaparecido

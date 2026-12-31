@@ -104,3 +104,14 @@ Linux 192 passed, 2 failed, 7 skipped. Mac 191 passed, 2 failed, 8 skipped. Real
 
 ## Dec 30, 2026, 04:23: App checks on GitHub, second run, FAILED on Linux
 190 passed, 6 skipped, and two test files did not load, one because of a mistake in the voice test. The menu and copying pass now. Details in `records/APP_CHECKS_2026-12-30_2.md`.
+
+## Speech without a key in all 33 languages, Dec 31, 2026
+Run outside the app with the exact files that tools/get_voice.sh fetches, the same steps as voice.dart, and sound at 16,000 numbers a second like the microphone's. A computer voice spoke, not a person. The number is how many of 100 letters were right.
+One sentence each unless a number of sentences is given:
+- fr es it nl pl cs sk sl hr ru ro hu da tr 100; uk 98; lv lt 97; bg fi 96; sv 95
+- de 96 (3), ar 97 (3), bn 96 (3), ja 93 (3), el 93 (3), pt 92 (2), hi 91 (14), et 90 (3), zh 89 (3), zh-TW 88 (3), mt 82 (3), ga 64 (3)
+- Time: 0.2 to 0.8 seconds for a sentence on this computer. A phone is slower and was not measured.
+- Hindi, 28 tries with two voices: 92 letters of 100, but 23 of 100 words had a mistake. Common Voice or real people were not tried.
+- Irish: the same ear three times as large reached 75, so size alone does not solve it. Published tests (BlasBench, 2026) also find Irish weak in every open model.
+- Tried and not taken: Omnilingual 1B (1 GB; hi 36, bn 0, ga 75, mt 95), Parakeet v3 for Maltese (91, 640 MB).
+- NOT tested: the Dart code, a device, a person speaking, noise, dialects.

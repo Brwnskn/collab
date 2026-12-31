@@ -179,7 +179,7 @@ GIF tajā pašā izvēlnē atrod kustīgos attēlus, ko jau esi lietojis, vai k�
 Video var skatīties tikai Gemini ar tavu paša atslēgu. Jebkurš cits MI tev pasaka, ka nevar nolasīt failu. Video iet tieši no tavas ierīces uz MI uzņēmumu, nekad caur mums.
 ## Runā, nevis raksti
 Pieskaries mikrofonam ziņas laukā un runā. Kad beigsi, tavi vārdi būs laukā. Nekas netiek nosūtīts, kamēr nepieskaries Sūtīt. Lai beigtu agrāk, vēlreiz pieskaries mikrofonam.
-Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
+Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Klausies atbildes
 Pieskaries Klausīties zem atbildes. Lai dzirdētu visu, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
 Android: Atbildes šajā ierīcē nolasa datora radīta balss.
@@ -358,7 +358,7 @@ Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarboj
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
 Android ierīcē vari arī pārtraukt: vienkārši sāc runāt, un MI apklust un klausās. Tāpēc mikrofons paliek ieslēgts, līdz tu beidz sarunu. Jebkurā ierīcē vari pieskarties mikrofonam, kamēr MI runā. Tas apklust, un ir tava kārta.
 Ja neviens MI nevar atbildēt, viens no tiem pasaka, kāpēc, un tad atkal ir tava kārta.
-Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
+Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
 Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:
@@ -469,7 +469,7 @@ Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu m
 ## Mana atslēga netiek pieņemta
 Nokopē visu atslēgu vēlreiz, bez atstarpēm. Pārbaudi, vai tavā kontā šajā uzņēmumā ir nauda. Ja tas joprojām neizdodas, uzņēmuma atslēgu lapā izveido jaunu atslēgu.
 ## Mikrofons nedarbojas
-Ierīces iestatījumos pārbaudi, vai CollabRater drīkst izmantot mikrofonu. Android ierīcē vajag arī atslēgu (GPT-OSS, ChatGPT). Tālrunī darbojas arī tastatūras mikrofons.
+Ierīces iestatījumos pārbaudi, vai CollabRater drīkst izmantot mikrofonu. Tālrunī darbojas arī tastatūras mikrofons.
 ## Nav skaņas
 Palielini multivides skaļumu. Ja ierīcē nav balsu, pievieno kādu tās teksta pārvēršanas runā iestatījumos.
 ## Mani čati ir pazuduši

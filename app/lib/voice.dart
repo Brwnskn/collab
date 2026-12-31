@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 import 'dart:isolate';
-import 'dart:math' show min;
+import 'dart:math' show max, min;
 import 'dart:typed_data';
 
 import 'package:flutter/services.dart';
@@ -20,14 +20,82 @@ const extraVoices = {
   'zh': ['voice-zh.onnx', 'voice-zh-tokens.txt', 'voice-zh-words.txt', 'voice-zh-numbers.fst', 'voice-zh-dates.fst'],
 };
 
-/// The languages the ear inside the app understands. English first; the others follow when they are tested.
+/// The languages the first ear understands. It is the smallest and the quickest.
 const hearsInside = {'en'};
 
-/// The languages the second ear understands: Omnilingual from Meta, Apache 2.0. It is only in copies built with WORLD_EAR=1, because it is large.
-/// Only those that wrote at least 90 of 100 letters right in our try are here. Estonian (80) and Hindi (wrong letters) failed it,
-/// and Bengali, Irish, Maltese and Chinese could not be tried yet. See records/TEST_RESULTS.md.
-const worldHears = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'es', 'fi', 'fr', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk'};
-const worldParts = ['world-ear.onnx', 'world-tokens.txt'];
+/// The languages the second ear understands: Omnilingual from Meta, Apache 2.0, changed for Hindi (see [setLetters]).
+/// How well it did in our try is in records/TEST_RESULTS.md. It is weakest in Irish and Maltese.
+const worldHears = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'es', 'et', 'fi', 'fr', 'ga', 'hi', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'mt', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk', 'zh'};
+const worldParts = ['world-ear.onnx', 'world-tokens.txt', 'world-letters-normal.bin', 'world-letters-hindi.bin', 'world-traditional.txt'];
+
+/// Bengali has an ear of its own, because the second one writes it in Hindi letters: Vosk by Alpha Cephei, Apache 2.0.
+const bengaliParts = ['bengali-ear-encoder.onnx', 'bengali-ear-decoder.onnx', 'bengali-ear-joiner.onnx', 'bengali-ear-tokens.txt'];
+
+/// Where the second ear keeps how likely each sign is, in the very file that tools/get_voice.sh fetches.
+const lettersAt = 18926565;
+
+/// Lets the second ear write Hindi in Hindi letters only, or puts it back as Meta made it. It hears Hindi well, but writes it in Urdu letters by itself.
+/// It touches nothing when the file is not the one we know.
+void setLetters(String place, {required bool hindi, int at = lettersAt}) {
+  final normal = File('$place/world-letters-normal.bin').readAsBytesSync(), own = File('$place/world-letters-hindi.bin').readAsBytesSync();
+  final file = File('$place/world-ear.onnx').openSync(mode: FileMode.append);
+  bool same(Uint8List a, Uint8List b) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] != b[i]) return false;
+    }
+    return true;
+  }
+
+  try {
+    if (normal.length != own.length || file.lengthSync() < at + normal.length) throw StateError('another ear');
+    file.setPositionSync(at);
+    final now = file.readSync(normal.length), wanted = hindi ? own : normal;
+    if (same(now, wanted)) return;
+    // The app may have been closed half way through. Then each number is still one of the two.
+    for (var i = 0; i < now.length; i++) {
+      if (now[i] != normal[i] && now[i] != own[i]) throw StateError('another ear');
+    }
+    file
+      ..setPositionSync(at)
+      ..writeFromSync(wanted)
+      ..flushSync();
+  } finally {
+    file.closeSync();
+  }
+}
+
+/// The second ear sometimes puts a space inside a Hindi word, before a sign that can't stand alone, or writes a whole vowel for such a sign.
+String tidyHindi(String words) => words
+    .replaceAll(RegExp(r'\s+(?=[\u0900-\u0903\u093a-\u094f])'), '')
+    .replaceAllMapped(RegExp(r'([\u0915-\u0939])\u0910'), (m) => '${m[1]}\u0948');
+
+/// True when Chinese is written the traditional way in this place.
+bool writesTraditional(String tag) {
+  final parts = tag.replaceAll('_', '-').split('-');
+  return parts.first == 'zh' && !parts.contains('Hans') && parts.any(const {'Hant', 'TW', 'HK', 'MO'}.contains);
+}
+
+/// Simplified Chinese in traditional signs. The longest word in [list] comes first, because one sign can have several.
+String toTraditional(String words, Map<String, String> list, int longest) {
+  final out = StringBuffer();
+  for (var i = 0; i < words.length;) {
+    var size = min(longest, words.length - i);
+    while (size > 1 && !list.containsKey(words.substring(i, i + size))) {
+      size--;
+    }
+    final piece = words.substring(i, i + size);
+    out.write(list[piece] ?? piece);
+    i += size;
+  }
+  return '$out';
+}
+
+/// The words in tools/world/traditional.txt.
+Map<String, String> traditionalWords(String text) => {
+      for (final line in text.split('\n'))
+        if (line.contains('\t')) line.substring(0, line.indexOf('\t')): line.substring(line.indexOf('\t') + 1).trim(),
+    };
 
 /// The parts of the ear and of the voice. tools/get_voice.sh puts them into assets/voice before a build.
 const earParts = ['ear-encoder.ort', 'ear-decoder.ort', 'ear-tokens.txt'];
@@ -91,23 +159,24 @@ class InsideVoice {
   /// True when this copy of the app has the ear and the voice in it.
   Future<bool> get here async => await (_place ??= _unpack()) != null;
 
-  /// True when the second ear is in this copy.
-  bool _world = false;
-  bool hears(String language) => hearsInside.contains(language) || (_world && worldHears.contains(language));
+  /// The larger ears that are in this copy.
+  final _ears = <String>{};
+  static const _earParts = {'world': worldParts, 'bengali': bengaliParts};
+  static String? _earFor(String language) => language == 'bn' ? 'bengali' : worldHears.contains(language) ? 'world' : null;
+  bool hears(String language) => hearsInside.contains(language) || _ears.contains(_earFor(language));
 
   /// The extra voices that are in this copy.
   final _extra = <String>{};
   bool speaks(String language) => speaksInside.contains(language) || _extra.contains(language);
 
-  /// An extra voice is only copied out when its language is used, so the others take no more room on the device.
+  /// A larger ear or an extra voice is only copied out when its language is used, so the others take no more room on the device.
   final _brought = <String, Future<bool>>{};
-  Future<bool> _bring(String language) => _brought[language] ??= () async {
-        final parts = extraVoices[language];
+  Future<bool> _bring(String name, List<String>? parts) => _brought[name] ??= () async {
         if (parts == null || folder != null) return true;
         try {
           final to = await (_place ??= _unpack());
-          final done = File('$to/done-$language');
-          if (to == null) return false;
+          final done = File('$to/done-$name');
+          if (to == null) return _forget(name);
           if (await done.exists()) return true;
           for (final p in parts) {
             final data = await rootBundle.load('assets/voice/$p');
@@ -116,15 +185,24 @@ class InsideVoice {
           await done.writeAsString('1');
           return true;
         } catch (_) {
-          _brought.remove(language)?.ignore(); // Perhaps the device was full. Next time it tries again.
-          return false;
+          return _forget(name); // Perhaps the device was full. Next time it tries again.
         }
       }();
+  bool _forget(String name) {
+    _brought.remove(name)?.ignore();
+    return false;
+  }
+
+  Future<bool> _bringVoice(String language) => _bring(language, extraVoices[language]);
+  Future<bool> _bringEar(String language) {
+    final ear = hearsInside.contains(language) ? null : _earFor(language);
+    return _bring('ear-$ear', _earParts[ear]);
+  }
 
   /// The engine reads files, so the parts are copied out of the app once.
   Future<String?> _unpack() async {
     if (folder != null) {
-      _world = worldParts.every((p) => File('$folder/$p').existsSync());
+      _ears.addAll([for (final e in _earParts.entries) if (e.value.every((p) => File('$folder/$p').existsSync())) e.key]);
       _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => File('$folder/$p').existsSync())) v.key]);
       return folder;
     }
@@ -143,17 +221,7 @@ class InsideVoice {
         await done.writeAsString('1');
       }
       _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => inside.contains('assets/voice/$p'))) v.key]);
-      if (worldParts.every((p) => inside.contains('assets/voice/$p'))) {
-        final ready = File('${to.path}/done-world');
-        if (!await ready.exists()) {
-          for (final p in worldParts) {
-            final data = await rootBundle.load('assets/voice/$p');
-            await File('${to.path}/$p').writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
-          }
-          await ready.writeAsString('1');
-        }
-        _world = true;
-      }
+      _ears.addAll([for (final e in _earParts.entries) if (e.value.every((p) => inside.contains('assets/voice/$p'))) e.key]);
       return to.path;
     } catch (_) {
       _place = null; // Perhaps the device was full. Next time it tries again.
@@ -212,19 +280,23 @@ class InsideVoice {
 
   /// Wakes the ear and the voice while the user is still speaking, so nobody waits for them later.
   void wake(String language, {required bool voice}) {
-    if (hears(language)) unawaited(_ask(['wake ear', language]));
+    if (hears(language)) unawaited(_bringEar(language).then((here) => here ? _ask(['wake ear', language]) : null));
     if (voice && speaks(language)) {
-      unawaited(_bring(language).then((here) => here ? _ask(['wake voice', language]) : null));
+      unawaited(_bringVoice(language).then((here) => here ? _ask(['wake voice', language]) : null));
     }
   }
 
-  /// The words in a recording from the app's own microphone, or null when the ear failed.
-  Future<String?> words(Uint8List wav, {String language = 'en'}) async => await _ask(['hear', wav, language]) as String?;
+  /// The words in a recording from the app's own microphone, or null when the ear failed. The [language] may name a place too, such as zh-TW.
+  Future<String?> words(Uint8List wav, {String language = 'en'}) async {
+    final code = language.split(RegExp('[-_]')).first;
+    if (!await here || !hears(code) || !await _bringEar(code)) return null;
+    return await _ask(['hear', wav, code, writesTraditional(language)]) as String?;
+  }
 
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
   /// With [speed] it speaks faster or slower by itself, so the voice stays as high as it is.
   Future<Uint8List?> say(String text, String language, int who, {double speed = 1}) async =>
-      await _bring(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
+      await _bringVoice(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
 
   void close() => _end();
 }
@@ -284,33 +356,73 @@ void _work((SendPort, String, String?) from) {
   final threads = (Platform.numberOfProcessors / 2).floor().clamp(1, 4);
   sherpa.OfflineRecognizer? ear;
   sherpa.OfflineTts? voice;
-  bool? forEnglish;
+  sherpa.OnlineRecognizer? bengali;
+  String? listens;
+  Map<String, String>? traditional;
+  var longest = 1;
   // Only one ear at a time, so a small phone keeps its memory.
-  sherpa.OfflineRecognizer theEar(String language) {
-    final english = hearsInside.contains(language);
-    if (ear != null && forEnglish == english) return ear!;
+  void wakeEar(String language) {
+    final wanted = hearsInside.contains(language) ? 'english' : language == 'bn' || language == 'hi' ? language : 'world';
+    if (listens == wanted) return;
+    listens = null;
     ear?.free();
     ear = null;
-    forEnglish = english;
-    if (!english) {
-      return ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
-        model: sherpa.OfflineModelConfig(
-          omnilingual: sherpa.OfflineOmnilingualAsrCtcModelConfig(model: '$place/world-ear.onnx'),
-          tokens: '$place/world-tokens.txt',
-          numThreads: threads,
-          debug: false,
-        ),
-      ));
+    bengali?.free();
+    bengali = null;
+    switch (wanted) {
+      case 'english':
+        ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
+          model: sherpa.OfflineModelConfig(
+            moonshine: sherpa.OfflineMoonshineModelConfig(encoder: '$place/ear-encoder.ort', mergedDecoder: '$place/ear-decoder.ort'),
+            tokens: '$place/ear-tokens.txt',
+            numThreads: threads,
+            debug: false,
+          ),
+        ));
+      case 'bn':
+        bengali = sherpa.OnlineRecognizer(sherpa.OnlineRecognizerConfig(
+          model: sherpa.OnlineModelConfig(
+            transducer: sherpa.OnlineTransducerModelConfig(
+              encoder: '$place/bengali-ear-encoder.onnx',
+              decoder: '$place/bengali-ear-decoder.onnx',
+              joiner: '$place/bengali-ear-joiner.onnx',
+            ),
+            tokens: '$place/bengali-ear-tokens.txt',
+            numThreads: threads,
+            debug: false,
+          ),
+        ));
+      default:
+        setLetters(place, hindi: wanted == 'hi');
+        ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
+          model: sherpa.OfflineModelConfig(
+            omnilingual: sherpa.OfflineOmnilingualAsrCtcModelConfig(model: '$place/world-ear.onnx'),
+            tokens: '$place/world-tokens.txt',
+            numThreads: threads,
+            debug: false,
+          ),
+        ));
     }
-    return ear = sherpa.OfflineRecognizer(sherpa.OfflineRecognizerConfig(
-        model: sherpa.OfflineModelConfig(
-          moonshine: sherpa.OfflineMoonshineModelConfig(encoder: '$place/ear-encoder.ort', mergedDecoder: '$place/ear-decoder.ort'),
-          tokens: '$place/ear-tokens.txt',
-          numThreads: threads,
-          debug: false,
-        ),
-      ));
+    listens = wanted;
   }
+
+  /// The Bengali ear hears bit by bit. A little silence at the end makes it finish the last word.
+  String inBengali(Float32List sound) {
+    final it = bengali!, stream = it.createStream();
+    try {
+      stream
+        ..acceptWaveform(samples: sound, sampleRate: 16000)
+        ..acceptWaveform(samples: Float32List(12800), sampleRate: 16000)
+        ..inputFinished();
+      while (it.isReady(stream)) {
+        it.decode(stream);
+      }
+      return it.getResult(stream).text.trim();
+    } finally {
+      stream.free();
+    }
+  }
+
   String? spoken;
   // Only one voice at a time as well.
   sherpa.OfflineTts theVoice(String language) {
@@ -357,11 +469,17 @@ void _work((SendPort, String, String?) from) {
     try {
       switch (job[1]) {
         case 'wake ear':
-          theEar(job[2] as String);
+          wakeEar(job[2] as String);
         case 'wake voice':
           theVoice(job[2] as String);
         case 'hear':
-          final it = theEar(job[3] as String), sound = soundOf(job[2] as Uint8List);
+          final sound = soundOf(job[2] as Uint8List);
+          wakeEar(job[3] as String);
+          if (job[3] == 'bn') {
+            done = inBengali(sound);
+            break;
+          }
+          final it = ear!;
           // The second ear takes 40 seconds at most, so a long speech goes in pieces.
           final most = hearsInside.contains(job[3]) ? sound.length : 16000 * 35;
           final words = <String>[];
@@ -375,7 +493,14 @@ void _work((SendPort, String, String?) from) {
               stream.free();
             }
           }
-          done = words.join(' ').trim();
+          var said = words.join(' ').trim();
+          if (job[3] == 'hi') said = tidyHindi(said);
+          if (job[4] as bool) {
+            final list = traditional ??= traditionalWords(File('$place/world-traditional.txt').readAsStringSync());
+            if (longest == 1) longest = list.keys.fold(1, (most, w) => max(most, w.length));
+            said = toTraditional(said, list, longest);
+          }
+          done = said;
         case 'say':
           final language = job[3] as String, speed = job[5] as double, tts = theVoice(language);
           final one = extraVoices.containsKey(language);

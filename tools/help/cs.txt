@@ -179,7 +179,7 @@ GIF ve stejné nabídce najde pohyblivé obrázky, které už jsi použil, nebo 
 Video dokáže zhlédnout jen Gemini na tvém vlastním klíči. Každá jiná AI ti řekne, že soubor nedokáže přečíst. Video jde přímo z tvého zařízení k firmě, která AI provozuje, nikdy přes nás.
 ## Mluvení místo psaní
 Klepni na mikrofon v poli pro zprávu a mluv. Až skončíš, budou tvoje slova v poli. Nic se neodešle, dokud neklepneš na Odeslat. Chceš-li skončit dřív, klepni na mikrofon znovu.
-Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
+Na Androidu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Poslech odpovědí
 Klepni na Poslechnout pod odpovědí. Chceš-li slyšet všechno, klepni na tlačítko s posuvníky vedle Společný plán a pak na Poslechnout celý chat. Každá AI má vlastní hlas, pokud jich má tvoje zařízení dost. Hlasy a rychlost čtení si vybereš v Nastavení. Klepnutím na Zastavit hlasy čtení ukončíš.
 Android: Odpovědi se čtou v tomto zařízení hlasem vytvořeným počítačem.
@@ -358,7 +358,7 @@ Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.
 Na Androidu můžeš AI i skočit do řeči: prostě začni mluvit a AI přestane a poslouchá. Mikrofon proto zůstává zapnutý, dokud rozhovor neukončíš. Na každém zařízení můžeš klepnout na mikrofon, když AI mluví. Přestane a jsi na řadě ty.
 Když žádná AI nemůže odpovědět, jedna z nich řekne proč a pak jsi zase na řadě ty.
-Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
+Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Propojení s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubem
 Klepni na plus vedle pole zprávy a pak na Připojení. Najdeš je i v nabídce pod Nástroji. Klepni na jedno a pak na Otevřít. Otevře se ve tvém vlastním účtu. CollabRater se do něj nikdy nepřihlašuje.
 Aby si tvoje AI mohly přečíst Dokument Google, Tabulku Google nebo soubor na GitHubu:
@@ -469,7 +469,7 @@ Zkontroluj, jestli je tvůj e-mail napsaný správně, a pak se podívej do slo�
 ## Můj klíč není přijat
 Zkopíruj znovu celý klíč, bez mezer. Zkontroluj, jestli má tvůj účet u té firmy kredit. Pokud to pořád nejde, vytvoř nový klíč na její stránce klíčů.
 ## Mikrofon nefunguje
-Zkontroluj v nastavení zařízení, že CollabRater smí používat mikrofon. Na Androidu potřebuješ také klíč (GPT-OSS, ChatGPT). Na telefonu funguje i mikrofon na klávesnici.
+Zkontroluj v nastavení zařízení, že CollabRater smí používat mikrofon. Na telefonu funguje i mikrofon na klávesnici.
 ## Není slyšet zvuk
 Zesil hlasitost médií. Pokud zařízení nemá žádné hlasy, přidej nějaký v nastavení převodu textu na řeč.
 ## Moje chaty zmizely

@@ -178,7 +178,7 @@ GIF, dans le même menu, trouve les images animées que tu as déjà utilisées,
 Seul Gemini, avec ta propre clé, peut regarder une vidéo. Toute autre IA te dit qu’elle ne peut pas lire le fichier. La vidéo va directement de ton appareil à l’entreprise d’IA, jamais par nous.
 ## Parler au lieu d’écrire
 Touche le micro dans la zone de message et parle. Quand tu t’arrêtes, tes mots sont dans la zone. Rien n’est envoyé tant que tu ne touches pas Envoyer. Pour finir plus tôt, touche encore le micro.
-Sur Android, CollabRater écoute lui-même, avec ta propre clé (GPT-OSS, Mistral, ChatGPT). Cette entreprise transforme le son en mots. La clé GPT-OSS est gratuite. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
+Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Écouter les réponses
 Touche Écouter sous une réponse. Pour tout écouter, touche le bouton des réglages de discussion à côté de Plan commun, puis Écouter toute la discussion. Chaque IA a sa propre voix si ton appareil en a assez. Tu choisis les voix et la vitesse de lecture dans Réglages. Touche Arrêter les voix pour arrêter.
 Android: Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
@@ -357,7 +357,7 @@ Cela marche sur Android, iPhone, iPad, Mac et Windows. Cela ne marche pas sur Li
 3. Les IA répondent à voix haute, chacune avec sa propre voix. Puis c’est de nouveau à toi.
 Sur Android, tu peux aussi couper la parole : commence simplement à parler, et l’IA s’arrête et écoute. Pour cela, le micro reste allumé jusqu’à la fin de la conversation. Sur tous les appareils, tu peux toucher le micro pendant qu’une IA parle. Elle s’arrête, et c’est ton tour.
 Si aucune IA ne peut répondre, l’une d’elles dit pourquoi, puis c’est de nouveau à toi.
-Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, avec ta propre clé (GPT-OSS, Mistral, ChatGPT). Cette entreprise transforme le son en mots. La clé GPT-OSS est gratuite. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
+Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Connecter Google Drive, Google Docs, Google Agenda, OneDrive et GitHub
 Touche le plus à côté de la zone de message, puis Connexions. Elles sont aussi dans le menu, sous Outils joints. Touche un service, puis Ouvrir. Il s’ouvre dans ton propre compte. CollabRater ne s’y connecte jamais.
 Pour que tes IA lisent un Google Doc, un Google Sheet ou un fichier sur GitHub :
@@ -468,7 +468,7 @@ Vérifie l’orthographe de ton adresse, puis regarde dans les courriers indési
 ## Ma clé n’est pas acceptée
 Copie de nouveau la clé entière, sans espaces. Vérifie que ton compte dans cette entreprise a du crédit. Si cela échoue encore, crée une nouvelle clé sur sa page des clés.
 ## Le micro ne fonctionne pas
-Vérifie dans les réglages de ton appareil que CollabRater peut utiliser le micro. Sur Android, il te faut aussi une clé (GPT-OSS, Mistral, ChatGPT). Sur un téléphone, le micro du clavier fonctionne aussi.
+Vérifie dans les réglages de ton appareil que CollabRater peut utiliser le micro. Sur un téléphone, le micro du clavier fonctionne aussi.
 ## Il n’y a pas de son
 Monte le volume du multimédia. Si l’appareil n’a pas de voix, ajoutes-en une dans ses réglages de synthèse vocale.
 ## Mes discussions ont disparu

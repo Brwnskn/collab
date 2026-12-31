@@ -142,6 +142,52 @@ void main() {
       }, timeout: patience);
     }
 
+    // Every other language is understood without a key too. The app uses this ear on Android only, so item 83 is not done yet. The number is how many of 100 letters have to be right.
+    // It is a little under what we measured, and low for Irish, where the ear is weak.
+    for (final (tag, said, least) in const [
+      ('de', 'Wie wird das Wetter morgen? Ich möchte im Garten arbeiten.', 80),
+      ('fr', 'Quel temps fera-t-il demain ? Je veux travailler dans le jardin.', 80),
+      ('es', '¿Qué tiempo hará mañana? Quiero trabajar en el jardín.', 80),
+      ('it', 'Che tempo farà domani? Voglio lavorare in giardino.', 80),
+      ('pt', 'Como vai estar o tempo amanhã? Quero trabalhar no jardim.', 80),
+      ('nl', 'Wat voor weer wordt het morgen? Ik wil in de tuin werken.', 80),
+      ('pl', 'Jaka będzie jutro pogoda? Chcę pracować w ogrodzie.', 80),
+      ('cs', 'Jaké bude zítra počasí? Chci pracovat na zahradě.', 80),
+      ('sk', 'Aké bude zajtra počasie? Chcem pracovať v záhrade.', 80),
+      ('sl', 'Kakšno bo jutri vreme? Rad bi delal na vrtu.', 80),
+      ('hr', 'Kakvo će biti vrijeme sutra? Želim raditi u vrtu.', 80),
+      ('bg', 'Какво ще бъде времето утре? Искам да работя в градината.', 80),
+      ('ru', 'Какая завтра будет погода? Я хочу поработать в саду.', 80),
+      ('uk', 'Яка завтра буде погода? Я хочу попрацювати в саду.', 80),
+      ('ro', 'Cum va fi vremea mâine? Vreau să lucrez în grădină.', 80),
+      ('hu', 'Milyen idő lesz holnap? A kertben szeretnék dolgozni.', 80),
+      ('fi', 'Millainen sää on huomenna? Haluan työskennellä puutarhassa.', 80),
+      ('et', 'Milline ilm on homme? Ma tahan aias töötada.', 70),
+      ('lv', 'Kāds rīt būs laiks? Es gribu strādāt dārzā.', 80),
+      ('lt', 'Koks rytoj bus oras? Noriu dirbti sode.', 80),
+      ('da', 'Hvordan bliver vejret i morgen? Jeg vil arbejde i haven.', 80),
+      ('sv', 'Hur blir vädret i morgon? Jag vill arbeta i trädgården.', 80),
+      ('el', 'Τι καιρό θα κάνει αύριο; Θέλω να δουλέψω στον κήπο.', 80),
+      ('tr', 'Yarın hava nasıl olacak? Bahçede çalışmak istiyorum.', 80),
+      ('ar', 'كيف سيكون الطقس غدا؟ أريد أن أعمل في الحديقة.', 80),
+      ('hi', 'कल मौसम कैसा रहेगा? मैं बगीचे में काम करना चाहता हूँ।', 80),
+      ('ja', '明日の天気はどうですか。庭で仕事をしたいです。', 80),
+      ('bn', 'আগামীকাল আবহাওয়া কেমন থাকবে? আমি বাগানে কাজ করতে চাই।', 85),
+      ('ga', 'Conas a bheidh an aimsir amárach? Ba mhaith liom obair sa ghairdín.', 45),
+      ('mt', 'Kif se jkun it-temp għada? Irrid naħdem fil-ġnien.', 75),
+      ('zh', '明天天气怎么样？我想在花园里工作。', 80),
+      ('zh-TW', '明天天氣怎麼樣？我想在花園裡工作。', 80),
+    ]) {
+      test('understands $tag without a key', () async {
+        final code = tag.split('-').first;
+        final wav = await v.say(said, code, 1);
+        final heard = await v.words(_asRecorded(wav!), language: tag);
+        // ignore: avoid_print
+        print('$tag ${_right(said, heard ?? '')} of 100: $heard');
+        expect(_right(said, heard ?? ''), greaterThanOrEqualTo(least));
+      }, timeout: patience);
+    }
+
     test('faster and slower change how long it speaks', () async {
       const said = 'Help me plan a Saturday sale for a bike shop.';
       final slow = await v.say(said, 'en', 1, speed: .75), fast = await v.say(said, 'en', 1, speed: 1.3);
@@ -152,4 +198,19 @@ void main() {
       expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
     }, timeout: patience);
   });
+}
+
+/// How many of 100 letters are right. Signs between words and capitals don't count.
+int _right(String said, String heard) {
+  List<int> letters(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{M}\p{N}]', unicode: true), '').runes.toList();
+  final a = letters(said), b = letters(heard);
+  var row = List.generate(b.length + 1, (i) => i);
+  for (var i = 1; i <= a.length; i++) {
+    final next = [i];
+    for (var j = 1; j <= b.length; j++) {
+      next.add([row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1)].reduce((x, y) => x < y ? x : y));
+    }
+    row = next;
+  }
+  return a.isEmpty ? 0 : (100 * (1 - row.last / a.length)).round().clamp(0, 100);
 }

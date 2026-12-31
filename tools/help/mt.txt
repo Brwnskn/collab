@@ -179,7 +179,7 @@ GIF, fl-istess menu, isib stampi jiċċaqilqu li diġà użajt, jew waħda fuq l
 Gemini biss, biċ-ċavetta tiegħek stess, tista’ tara vidjow. Kull IA oħra tgħidlek li ma tistax taqra l-fajl. Il-vidjow imur dritt mill-apparat tiegħek għand il-kumpanija tal-IA, qatt minn għandna.
 ## Tkellem minflok tikteb
 Agħfas il-mikrofonu fil-kaxxa tal-messaġġ u tkellem. Meta tieqaf, kliemek ikun fil-kaxxa. Ma jintbagħat xejn sakemm tagħfas Ibgħat. Biex tispiċċa qabel, erġa’ agħfas il-mikrofonu.
-Fuq Android, CollabRater jisma’ waħdu, biċ-ċavetta tiegħek stess (GPT-OSS, ChatGPT). Dik il-kumpanija tbiddel il-ħoss fi kliem. Iċ-ċavetta għal GPT-OSS hija b’xejn. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
+Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
 ## Isma’ r-risposti
 Agħfas Isma’ taħt risposta. Biex tisma’ kollox, agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni, imbagħad Isma’ ċ-chat kollha. Kull IA għandha leħinha meta l-apparat tiegħek ikollu biżżejjed vuċijiet. Tista’ tagħżel il-vuċijiet u l-ħeffa tal-qari fis-Settings. Agħfas Waqqaf il-vuċijiet biex jieqfu.
 ## Fittex fuq il-web
@@ -357,7 +357,7 @@ Dan jaħdem fuq Android, iPhone, iPad, Mac u Windows. Ma jaħdimx fuq Linux.
 3. L-IA jirrispondu bil-vuċi, kull waħda b’leħinha. Imbagħad jerġa’ jmiss lilek.
 Fuq Android tista’ wkoll tinterrompi: ibda tkellem, u l-IA tieqaf u tisma’. Għalhekk il-mikrofonu jibqa’ mixgħul sakemm ittemm it-taħdita. Fuq kull apparat tista’ tagħfas il-mikrofonu waqt li IA tkun qed titkellem. Tieqaf, u jmiss lilek.
 Jekk l-ebda AI ma tista’ tirrispondi, waħda minnhom tgħid għaliex, u mbagħad jerġa’ jmiss lilek.
-Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android, CollabRater jisma’ waħdu, biċ-ċavetta tiegħek stess (GPT-OSS, ChatGPT). Dik il-kumpanija tbiddel il-ħoss fi kliem. Iċ-ċavetta għal GPT-OSS hija b’xejn. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
+Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
 ## Qabbad Google Drive, Google Docs, Google Calendar, OneDrive u GitHub
 Agħfas il-plus ħdejn il-kaxxa tal-messaġġ, imbagħad Konnessjonijiet. Qegħdin ukoll fil-menu, taħt Għodod. Agħfas fuq wieħed, imbagħad Iftaħ. Jinfetaħ fil-kont tiegħek stess. CollabRater qatt ma jidħol fih.
 Biex tħalli lill-IA tiegħek jaqraw dokument ta’ Google, spreadsheet ta’ Google jew fajl fuq GitHub:
@@ -468,7 +468,7 @@ Iċċekkja li l-email tiegħek hija miktuba sew, imbagħad ħares fil-folder tal
 ## Iċ-ċavetta tiegħi mhix aċċettata
 Erġa’ kkopja ċ-ċavetta kollha, mingħajr spazji. Iċċekkja li fil-kont tiegħek ma’ dik il-kumpanija hemm il-flus. Jekk xorta ma tirnexxix, oħloq ċavetta ġdida fuq il-paġna taċ-ċwievet tagħha.
 ## Il-mikrofonu ma jaħdimx
-Iċċekkja fis-settings tal-apparat li CollabRater jista’ juża l-mikrofonu. Fuq Android teħtieġ ukoll ċavetta (GPT-OSS, ChatGPT). Fuq telefown jaħdem ukoll il-mikrofonu tat-tastiera.
+Iċċekkja fis-settings tal-apparat li CollabRater jista’ juża l-mikrofonu. Fuq telefown jaħdem ukoll il-mikrofonu tat-tastiera.
 ## M’hemmx ħoss
 Għolli l-volum tal-midja. Jekk apparat m’għandux vuċijiet, żid waħda fis-settings tiegħu għall-qari tat-test bil-vuċi.
 ## Iċ-chats tiegħi sparixxew

@@ -178,7 +178,7 @@ GIF, im selben Menü, findet bewegte Bilder, die du schon benutzt hast, oder ein
 Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
 ## Sprechen statt tippen
 Tippe auf das Mikrofon im Nachrichtenfeld und sprich. Wenn du aufhörst, stehen deine Worte im Feld. Nichts wird gesendet, bis du auf „Senden“ tippst. Willst du früher fertig sein, tippe noch einmal auf das Mikrofon.
-Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
+Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Die Antworten anhören
 Tippe unter einer Antwort auf „Anhören“. Um alles zu hören, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
 Android: Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
@@ -356,7 +356,7 @@ Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
 Auf Android kannst du auch dazwischenreden: Sprich einfach los, und die KI hört auf und hört dir zu. Dafür bleibt das Mikrofon an, bis du das Gespräch beendest. Auf jedem Gerät kannst du auf das Mikrofon tippen, während eine KI spricht. Sie hört auf, und du bist dran.
 Kann keine KI antworten, sagt eine von ihnen, warum, und dann bist du wieder dran.
-Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
+Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:
@@ -467,7 +467,7 @@ Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und sieh dann im Spam-O
 ## Mein Schlüssel wird nicht angenommen
 Kopiere den ganzen Schlüssel noch einmal, ohne Leerzeichen. Prüfe, ob dein Konto bei diesem Unternehmen Guthaben hat. Klappt es immer noch nicht, erstelle auf der Schlüsselseite einen neuen.
 ## Das Mikrofon funktioniert nicht
-Prüfe in den Einstellungen deines Geräts, ob CollabRater das Mikrofon benutzen darf. Auf Android brauchst du außerdem einen Schlüssel (GPT-OSS, Mistral, ChatGPT). Auf dem Handy geht auch das Mikrofon auf der Tastatur.
+Prüfe in den Einstellungen deines Geräts, ob CollabRater das Mikrofon benutzen darf. Auf dem Handy geht auch das Mikrofon auf der Tastatur.
 ## Es kommt kein Ton
 Stell die Medienlautstärke höher. Hat das Gerät keine Stimmen, füge in den Einstellungen für die Sprachausgabe eine hinzu.
 ## Meine Chats sind weg

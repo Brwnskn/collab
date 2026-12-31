@@ -1,6 +1,11 @@
 # Changes
 The full list is the git history of the branch next-build.
 
+## Dec 31, 2026. Branch regions
+- On Android the app understands speech in all 33 languages without a key. NOT run in the app yet. Two more ears are in every copy (about 460 MB), and each is only copied out on the device when its language is used. WORLD_EAR=0 leaves them out.
+- Hindi is written in Hindi letters: tools/make_world.py. Bengali has an ear of its own. Traditional Chinese comes from OpenCC's word lists.
+- Help says so in 33 languages.
+
 ## Dec 30, 2026, late evening. Branch regions
 - Safety: every written answer is checked before it is seen, heard or read by the next AI. If one AI can't check, the next one does. If nobody can, the answer stays hidden, with Check again. NOT run yet.
 - Six mistakes from the line-by-line check of Dec 31, F106 to F111 in the failure register. The five in the app are NOT run yet.

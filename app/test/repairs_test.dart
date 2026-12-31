@@ -12,6 +12,7 @@ import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/voice.dart';
 import 'package:collabrater/workspace.dart';
+import 'package:collabrater/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Attachment gif(String name) => Attachment(
@@ -30,7 +31,51 @@ void main() {
     }
     final withIt = InsideVoice(folder: folder.path);
     await withIt.here;
-    expect([for (final l in ['en', 'de', 'et', 'hi', 'ga', 'zh']) withIt.hears(l)], [true, true, false, false, false, false]);
+    expect([for (final l in ['en', 'de', 'et', 'hi', 'ga', 'zh', 'bn', 'ko']) withIt.hears(l)], [true, true, true, true, true, true, false, false]);
+    for (final p in bengaliParts) {
+      File('${folder.path}/$p').writeAsStringSync('1');
+    }
+    final all = InsideVoice(folder: folder.path);
+    await all.here;
+    // Every language the app is in. A new one without an ear must not slip through.
+    expect([for (final l in AppLocalizations.supportedLocales) if (!all.hears(l.languageCode)) '$l'], isEmpty);
+  });
+
+  test('the second ear is set to Hindi and back, and an unknown ear is left alone', () async {
+    final folder = await Directory.systemTemp.createTemp();
+    addTearDown(() => folder.delete(recursive: true));
+    File file(String name) => File('${folder.path}/$name');
+    file('world-letters-normal.bin').writeAsBytesSync([1, 2, 3, 4]);
+    file('world-letters-hindi.bin').writeAsBytesSync([1, 9, 3, 8]);
+    final ear = file('world-ear.onnx')..writeAsBytesSync([7, 7, 1, 2, 3, 4, 7]);
+    setLetters(folder.path, hindi: true, at: 2);
+    expect(ear.readAsBytesSync(), [7, 7, 1, 9, 3, 8, 7]);
+    setLetters(folder.path, hindi: false, at: 2);
+    expect(ear.readAsBytesSync(), [7, 7, 1, 2, 3, 4, 7]);
+    // The app was closed half way through.
+    ear.writeAsBytesSync([7, 7, 1, 9, 3, 4, 7]);
+    setLetters(folder.path, hindi: false, at: 2);
+    expect(ear.readAsBytesSync(), [7, 7, 1, 2, 3, 4, 7]);
+    ear.writeAsBytesSync([7, 7, 1, 5, 3, 4, 7]);
+    expect(() => setLetters(folder.path, hindi: true, at: 2), throwsStateError);
+    expect(ear.readAsBytesSync(), [7, 7, 1, 5, 3, 4, 7]);
+    expect(() => setLetters(folder.path, hindi: true, at: 5), throwsStateError);
+  });
+
+  test('Hindi signs join their word, and Chinese is written the way of the place', () {
+    expect(tidyHindi('\u092e \u0947\u0930\u0940 \u092e\u0926\u0926'), '\u092e\u0947\u0930\u0940 \u092e\u0926\u0926');
+    expect(tidyHindi('\u0915\u0910\u0938\u093e'), '\u0915\u0948\u0938\u093e');
+    expect(tidyHindi('\u0917\u090f'), '\u0917\u090f', reason: 'a real word');
+    expect([for (final t in ['zh-TW', 'zh_Hant', 'zh-Hant-HK', 'zh-MO', 'zh-CN', 'zh', 'zh-Hans-HK', 'en-HK']) writesTraditional(t)],
+        [true, true, true, true, false, false, false, false]);
+    final list = traditionalWords(File('../tools/world/traditional.txt').readAsStringSync());
+    var longest = 1;
+    for (final w in list.keys) {
+      if (w.length > longest) longest = w.length;
+    }
+    expect(toTraditional('今天晚上我要去市场买菜。', list, longest), '今天晚上我要去市場買菜。');
+    // One simplified sign, two traditional ones.
+    expect(toTraditional('理发 发现', list, longest), '理髮 發現');
   });
 
   test('common board and public GIF search never include private attachments', () async {

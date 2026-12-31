@@ -179,7 +179,7 @@ Aimsíonn GIF, sa roghchlár céanna, pictiúir bheo a d’úsáid tú cheana, n
 Ní féidir ach le Gemini ar d’eochair féin féachaint ar fhíseán. Insíonn aon IS eile duit nach féidir léi an comhad a léamh. Téann an físeán díreach ó do ghléas chuig an gcomhlacht IS, ní trínne riamh.
 ## Labhair in ionad scríobh
 Tapáil an micreafón sa bhosca teachtaireachta agus labhair. Nuair a stopann tú, bíonn do chuid focal sa bhosca. Ní sheoltar aon rud go dtí go dtapálann tú Seol. Chun críochnú níos luaithe, tapáil an micreafón arís.
-Ar Android, éisteann CollabRater leis féin, le d’eochair féin (GPT-OSS, ChatGPT). Déanann an chuideachta sin focail den fhuaim. Tá eochair GPT-OSS saor in aisce. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
+Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Éist leis na freagraí
 Tapáil Éist faoi fhreagra. Chun gach rud a chloisteáil, tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Éist leis an gcomhrá ar fad. Tá a guth féin ag gach IS nuair a bhíonn dóthain guthanna ar do ghléas. Is féidir leat na guthanna agus an luas léitheoireachta a roghnú in Socruithe. Tapáil Stop na guthanna chun stopadh.
 ## Cuardaigh an gréasán
@@ -357,7 +357,7 @@ Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé 
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
 Ar Android is féidir leat briseadh isteach freisin: tosaigh ag caint, agus stopann an IS agus éisteann sí. Chuige sin fanann an micreafón ar siúl go dtí go gcuireann tú deireadh leis an gcomhrá. Ar gach gléas is féidir leat an micreafón a thapáil agus IS ag caint. Stopann sí, agus is é do shealsa é.
 Mura féidir le haon IS freagra a thabhairt, deir ceann acu cén fáth, agus ansin is é do shealsa arís é.
-Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, le d’eochair féin (GPT-OSS, ChatGPT). Déanann an chuideachta sin focail den fhuaim. Tá eochair GPT-OSS saor in aisce. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
+Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.
 Chun ligean do do chuid IS cáipéis Google, scarbhileog Google nó comhad ar GitHub a léamh:
@@ -468,7 +468,7 @@ Seiceáil go bhfuil do ríomhphost litrithe i gceart, ansin féach san fhillteá
 ## Ní ghlactar le m’eochair
 Cóipeáil an eochair iomlán arís, gan aon spásanna. Seiceáil go bhfuil airgead i do chuntas leis an gcomhlacht sin. Má theipeann air fós, déan eochair nua ar a leathanach eochracha.
 ## Ní oibríonn an micreafón
-Seiceáil i socruithe do ghléis go bhfuil cead ag CollabRater an micreafón a úsáid. Ar Android teastaíonn eochair uait freisin (GPT-OSS, ChatGPT). Ar ghuthán, oibríonn an micreafón ar an méarchlár freisin.
+Seiceáil i socruithe do ghléis go bhfuil cead ag CollabRater an micreafón a úsáid. Ar ghuthán, oibríonn an micreafón ar an méarchlár freisin.
 ## Níl aon fhuaim ann
 Ardaigh fuaim na meán. Mura bhfuil aon ghuthanna ar ghléas, cuir ceann leis ina shocruithe téacs go caint.
 ## Tá mo chomhráite imithe

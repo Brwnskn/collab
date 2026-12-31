@@ -179,7 +179,7 @@ GIF v istem meniju najde gibljive slike, ki si jih že uporabil, ali eno v tvoji
 Videoposnetek si lahko ogleda samo Gemini s tvojim lastnim ključem. Vsaka druga UI ti pove, da datoteke ne more prebrati. Videoposnetek gre naravnost iz tvoje naprave podjetju za UI, nikoli prek nas.
 ## Govori, namesto da tipkaš
 Tapni mikrofon v polju za sporočilo in govori. Ko nehaš, so tvoje besede v polju. Nič se ne pošlje, dokler ne tapneš Pošlji. Če želiš končati prej, znova tapni mikrofon.
-V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
+V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poslušaj odgovore
 Tapni Poslušaj pod odgovorom. Če želiš slišati vse, tapni gumb z drsniki ob Skupni načrt in nato Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
 Android: Odgovore v tej napravi bere glas, ki ga je ustvaril računalnik.
@@ -358,7 +358,7 @@ To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Li
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
 V Androidu lahko tudi prekineš: preprosto začni govoriti in UI utihne ter posluša. Zato mikrofon ostane vklopljen, dokler pogovora ne končaš. Na vsaki napravi se lahko dotakneš mikrofona, medtem ko UI govori. Utihne in na vrsti si ti.
 Če nobena UI ne more odgovoriti, ena od njih pove, zakaj, nato si spet na vrsti ti.
-Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
+Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.
 Če želiš, da tvoje UI preberejo Googlov dokument, Googlovo preglednico ali datoteko na GitHubu:
@@ -469,7 +469,7 @@ Preveri, ali je tvoj e-naslov pravilno napisan, nato poglej v mapo z neželeno p
 ## Moj ključ ni sprejet
 Znova kopiraj cel ključ, brez presledkov. Preveri, ali je na tvojem računu pri tistem podjetju kaj denarja. Če še vedno ne deluje, ustvari nov ključ na njihovi strani s ključi.
 ## Mikrofon ne deluje
-V nastavitvah naprave preveri, ali sme CollabRater uporabljati mikrofon. V Androidu potrebuješ tudi ključ (GPT-OSS, ChatGPT). V telefonu deluje tudi mikrofon na tipkovnici.
+V nastavitvah naprave preveri, ali sme CollabRater uporabljati mikrofon. V telefonu deluje tudi mikrofon na tipkovnici.
 ## Ni zvoka
 Povečaj glasnost predstavnosti. Če naprava nima glasov, dodaj katerega v njenih nastavitvah za pretvorbo besedila v govor.
 ## Moji klepeti so izginili

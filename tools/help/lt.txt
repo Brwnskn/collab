@@ -179,7 +179,7 @@ GIF tame pačiame meniu randa judančius paveikslėlius, kuriuos jau naudojai, a
 Vaizdo įrašą gali žiūrėti tik „Gemini“ su tavo paties raktu. Bet kuris kitas DI pasako, kad negali perskaityti failo. Vaizdo įrašas keliauja tiesiai iš tavo įrenginio DI įmonei, niekada ne per mus.
 ## Kalbėk vietoj rašymo
 Paliesk mikrofoną žinutės lauke ir kalbėk. Kai baigsi, tavo žodžiai bus lauke. Niekas nesiunčiama, kol nepaliesi Siųsti. Kad baigtum anksčiau, dar kartą paliesk mikrofoną.
-„Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
+„Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Klausykis atsakymų
 Paliesk Klausyti po atsakymu. Kad išgirstum viską, paliesk slankiklių mygtuką šalia Bendras planas, tada Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
 Android: Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
@@ -358,7 +358,7 @@ Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. 
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
 „Android“ įrenginyje gali ir įsiterpti: tiesiog pradėk kalbėti, ir DI nutils bei klausysis. Todėl mikrofonas lieka įjungtas, kol baigsi pokalbį. Kiekviename įrenginyje gali paliesti mikrofoną, kol DI kalba. Jis nutils, ir bus tavo eilė.
 Jei nė vienas DI negali atsakyti, vienas jų pasako kodėl, ir tada vėl tavo eilė.
-Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
+Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
 Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:
@@ -469,7 +469,7 @@ Patikrink, ar tavo el. paštas parašytas teisingai, tada pažiūrėk į šlamš
 ## Mano raktas nepriimamas
 Iš naujo nukopijuok visą raktą, be tarpų. Patikrink, ar tavo paskyroje toje įmonėje yra pinigų. Jei vis tiek nepavyksta, įmonės raktų puslapyje sukurk naują raktą.
 ## Mikrofonas neveikia
-Įrenginio nustatymuose patikrink, ar CollabRater gali naudoti mikrofoną. „Android“ įrenginyje reikia ir rakto (GPT-OSS, ChatGPT). Telefone veikia ir klaviatūros mikrofonas.
+Įrenginio nustatymuose patikrink, ar CollabRater gali naudoti mikrofoną. Telefone veikia ir klaviatūros mikrofonas.
 ## Nėra garso
 Pagarsink medijos garsą. Jei įrenginyje nėra balsų, pridėk vieną jo teksto skaitymo balsu nustatymuose.
 ## Dingo mano pokalbiai

@@ -514,7 +514,7 @@ class _MainScreenState extends State<MainScreen> {
     // Ear.kt waits for 0.9 quiet seconds before it hands over the sound.
     talkTimes.stopped(const Duration(milliseconds: 900));
     if (alone) {
-      final words = await insideVoice.words(sound, language: code);
+      final words = await insideVoice.words(sound, language: language);
       if (words != null) {
         talkTimes.gotWords();
         return words;
