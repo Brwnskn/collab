@@ -31,7 +31,7 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 55. Video calls inside the app, up to 4 people. The engine is written and tested in calls/. Still missing: the button, the call screen, camera and microphone permission, and the words in 33 languages
 - [ ] 56. Video calls with more than 4 people
 - [ ] 68. The conversation is in color, on the tablet too
-- [ ] 70. Read your email inside the app
+- [ ] 70. Read your email inside the app, any email and not only Gmail. Today the app only opens a window to write one
 - [ ] 71. Live captions that tell the people in the room apart
 - [ ] 72. The table on a TV while you talk on the phone
 - [ ] 73. Phone calls from the app, with the caller’s number or name, and Google Voice
