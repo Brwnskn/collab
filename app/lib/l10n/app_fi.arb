@@ -687,5 +687,6 @@
   "mailReply": "Vastaa",
   "mailCheck": "Tarkista uudelleen",
   "mailStop": "Katkaise tämän sähköpostin yhteys",
-  "mailOlder": "Näytä vanhemmat sähköpostit"
+  "mailOlder": "Näytä vanhemmat sähköpostit",
+  "mailCut": "Tämä sähköposti on liian suuri sovellukselle. Sen loppu puuttuu täältä."
 }

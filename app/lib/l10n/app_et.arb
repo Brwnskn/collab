@@ -687,5 +687,6 @@
   "mailReply": "Vasta",
   "mailCheck": "Kontrolli uuesti",
   "mailStop": "Katkesta selle e-posti ühendus",
-  "mailOlder": "Näita vanemaid e-kirju"
+  "mailOlder": "Näita vanemaid e-kirju",
+  "mailCut": "See e-kiri on rakenduse jaoks liiga suur. Selle lõpp on siit puudu."
 }

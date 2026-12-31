@@ -687,5 +687,6 @@
   "mailReply": "Válasz",
   "mailCheck": "Ellenőrzés újra",
   "mailStop": "E-mail leválasztása",
-  "mailOlder": "Régebbi e-mailek megjelenítése"
+  "mailOlder": "Régebbi e-mailek megjelenítése",
+  "mailCut": "Ez az e-mail túl nagy az alkalmazásnak. A vége itt hiányzik."
 }

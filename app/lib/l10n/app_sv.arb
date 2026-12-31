@@ -687,5 +687,6 @@
   "mailReply": "Svara",
   "mailCheck": "Kontrollera igen",
   "mailStop": "Koppla från den här e-posten",
-  "mailOlder": "Visa äldre e-post"
+  "mailOlder": "Visa äldre e-post",
+  "mailCut": "Det här mejlet är för stort för appen. Slutet saknas här."
 }

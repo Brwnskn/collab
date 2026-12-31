@@ -732,7 +732,7 @@ class _InboxToolState extends State<InboxTool> {
   void _file(Letter l, int which) => unawaited(_do(() async {
         final words = _words!;
         // The email was larger than the app takes, so its last file is not whole.
-        if (words.cut && which == words.files.length - 1) return tell(context, T.of(context).fileTooBig);
+        if (words.cut && which == words.files.length - 1) return tell(context, T.of(context).mailCut);
         final (:name, :bytes) = words.files[which];
         Attachment? file;
         try {
@@ -788,6 +788,7 @@ class _InboxToolState extends State<InboxTool> {
         Text(l.from, style: const TextStyle(fontWeight: FontWeight.w600)),
         if (_words case final words?) ...[
           SelectableText(words.text, style: const TextStyle(height: 1.5)),
+          if (words.cut && !_busy) Note(t.mailCut),
           for (final (i, f) in words.files.indexed)
             ListTile(
               key: Key('mailFile-$i'),

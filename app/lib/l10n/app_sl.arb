@@ -687,5 +687,6 @@
   "mailReply": "Odgovori",
   "mailCheck": "Preveri znova",
   "mailStop": "Odklopi to e-pošto",
-  "mailOlder": "Pokaži starejšo e-pošto"
+  "mailOlder": "Pokaži starejšo e-pošto",
+  "mailCut": "Ta e-pošta je prevelika za aplikacijo. Njen konec tukaj manjka."
 }

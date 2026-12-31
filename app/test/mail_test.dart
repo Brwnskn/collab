@@ -53,6 +53,8 @@ void main() {
     expect(letters.map((l) => (l.uid, l.seen)), [(900, false), (899, true)]);
     expect(letters.first.from, 'Jürgen <j@example.de>');
     expect(letters.first.replyTo, 'j@example.de');
+    expect(const Letter(uid: 1, from: 'A <a@x.org>', subject: '', answerTo: 'Team <team@x.org>').replyTo, 'team@x.org');
+    expect(asked, contains(contains('REPLY-TO')));
     expect(letters.first.subject, 'Grüße aus Köln');
     expect(letters.first.date, DateTime.utc(2026, 12, 31, 20));
     expect((await readLetter(me, 900, line: line)).text, 'Hello, 你好');

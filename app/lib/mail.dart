@@ -23,17 +23,20 @@ class MailProblem implements Exception {
 }
 
 class Letter {
-  const Letter({required this.uid, this.place = 0, required this.from, required this.subject, this.date, this.seen = true});
+  const Letter({required this.uid, this.place = 0, required this.from, required this.subject, this.date, this.seen = true, this.answerTo = ''});
   final int uid;
 
   /// Where it stands in the inbox. The oldest email is 1.
   final int place;
   final String from, subject;
+
+  /// Where the sender wants the answers, if it is another address.
+  final String answerTo;
   final DateTime? date;
   final bool seen;
 
   /// Only the address, for an answer.
-  String get replyTo => RegExp(r'<([^<>\s]+@[^<>\s]+)>').firstMatch(from)?[1] ?? from.trim();
+  String get replyTo => RegExp(r'<([^<>\s]+@[^<>\s]+)>').firstMatch(answerTo.isEmpty ? from : answerTo)?[1] ?? (answerTo.isEmpty ? from : answerTo).trim();
 }
 
 /// A file that came with an email.
@@ -69,7 +72,7 @@ Future<List<Letter>> readInbox(MailAccount a, {MailLine line = _secure, int most
       if (last < 1) return const <Letter>[];
       final first = last > most ? last - most + 1 : 1;
       final letters = <Letter>[];
-      for (final (words, block) in await m.ask('FETCH $first:$last (UID FLAGS BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)])')) {
+      for (final (words, block) in await m.ask('FETCH $first:$last (UID FLAGS BODY.PEEK[HEADER.FIELDS (FROM REPLY-TO SUBJECT DATE)])')) {
         final uid = RegExp(r'\bUID (\d+)').firstMatch(words)?[1];
         if (uid == null || block == null) continue;
         final head = _headers(latin1.decode(block));
@@ -77,6 +80,7 @@ Future<List<Letter>> readInbox(MailAccount a, {MailLine line = _secure, int most
           uid: int.parse(uid),
           place: int.parse(RegExp(r'^\* (\d+)').firstMatch(words)?[1] ?? '0'),
           from: headerWords(head['from'] ?? ''),
+          answerTo: headerWords(head['reply-to'] ?? ''),
           subject: headerWords(head['subject'] ?? ''),
           date: mailDate(head['date'] ?? ''),
           seen: words.contains(r'\Seen'),

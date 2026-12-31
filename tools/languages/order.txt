@@ -709,3 +709,4 @@ mailReply
 mailCheck
 mailStop
 mailOlder
+mailCut

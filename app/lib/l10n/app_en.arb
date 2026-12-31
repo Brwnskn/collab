@@ -1237,5 +1237,6 @@
   "mailReply": "Reply",
   "mailCheck": "Check again",
   "mailStop": "Disconnect this email",
-  "mailOlder": "Show older emails"
+  "mailOlder": "Show older emails",
+  "mailCut": "This email is too large for the app. The end of it is missing here."
 }

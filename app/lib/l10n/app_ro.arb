@@ -687,5 +687,6 @@
   "mailReply": "Răspunde",
   "mailCheck": "Verifică din nou",
   "mailStop": "Deconectează acest e-mail",
-  "mailOlder": "Arată e-mailurile mai vechi"
+  "mailOlder": "Arată e-mailurile mai vechi",
+  "mailCut": "Acest e-mail este prea mare pentru aplicație. Sfârșitul lui lipsește aici."
 }

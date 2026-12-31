@@ -1928,6 +1928,36 @@ void main() {
       expect(w.backsUpItself, isFalse, reason: 'now it needs a password first');
     }, timeout: const Timeout(Duration(minutes: 3)));
 
+    test('a backup brings back what is scheduled and the finances, and both count as something new', () async {
+      final noon = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => noon);
+      await w.send('hello', to: 'gpt-oss');
+      w.backedUp('correct horse');
+      final kept = <String>[];
+      Future<bool> keep(String _, String text) async {
+        kept.add(text);
+        return true;
+      }
+
+      await w.backUpItself(keep);
+      expect(kept, hasLength(1));
+      w.money = [...w.money, Entry(id: 'rent', cents: -90000, what: 'Rent', on: noon)];
+      await w.backUpItself(keep);
+      expect(kept, hasLength(2), reason: 'an entry in the finances is something new');
+      w.scheduled = [
+        Scheduled(id: 'over', text: 'once, and over tomorrow', at: DateTime(2026, 12, 25, 18)),
+        Scheduled(id: 'later', text: 'once', at: DateTime(2026, 12, 30, 9)),
+        Scheduled(id: 'daily', text: 'every day', at: DateTime(2026, 12, 25, 18), every: 'day'),
+      ];
+      await w.backUpItself(keep);
+      expect(kept, hasLength(3), reason: 'so is a plan');
+      final other = await workspace(clock: () => DateTime(2026, 12, 26, 12));
+      await other.restoreBackup(kept.last, 'correct horse');
+      expect(other.money.single.cents, -90000);
+      expect([for (final x in other.scheduled) (x.id, x.at)], [('daily', DateTime(2026, 12, 26, 18)), ('later', DateTime(2026, 12, 30, 9))]);
+      expect(await other.restoreBackup(kept.last, 'correct horse'), 0, reason: 'nothing comes twice');
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
     test('a backup from before still opens', () async {
       // Made by the app before backups were packed.
       final salt = List.filled(16, 7), nonce = List.filled(12, 3);

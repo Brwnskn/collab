@@ -687,5 +687,6 @@
   "mailReply": "Répondre",
   "mailCheck": "Vérifier à nouveau",
   "mailStop": "Déconnecter cet e-mail",
-  "mailOlder": "Afficher les e-mails plus anciens"
+  "mailOlder": "Afficher les e-mails plus anciens",
+  "mailCut": "Cet e-mail est trop volumineux pour l’application. La fin manque ici."
 }

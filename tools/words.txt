@@ -632,3 +632,4 @@ mailReply|Reply|Antworten
 mailCheck|Check again|Erneut abrufen
 mailStop|Disconnect this email|Diese E-Mail trennen
 mailOlder|Show older emails|Ältere E-Mails zeigen
+mailCut|This email is too large for the app. The end of it is missing here.|Diese E-Mail ist zu groß für die App. Das Ende fehlt hier.

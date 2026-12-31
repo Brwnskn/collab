@@ -687,5 +687,6 @@
   "mailReply": "Freagair",
   "mailCheck": "Seiceáil arís",
   "mailStop": "Dícheangail an ríomhphost seo",
-  "mailOlder": "Taispeáin ríomhphoist níos sine"
+  "mailOlder": "Taispeáin ríomhphoist níos sine",
+  "mailCut": "Tá an ríomhphost seo rómhór don aip. Tá a dheireadh ar iarraidh anseo."
 }

@@ -687,5 +687,6 @@
   "mailReply": "Antworten",
   "mailCheck": "Erneut abrufen",
   "mailStop": "Diese E-Mail trennen",
-  "mailOlder": "Ältere E-Mails zeigen"
+  "mailOlder": "Ältere E-Mails zeigen",
+  "mailCut": "Diese E-Mail ist zu groß für die App. Das Ende fehlt hier."
 }

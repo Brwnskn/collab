@@ -687,5 +687,6 @@
   "mailReply": "Irrispondi",
   "mailCheck": "Erġa’ ċċekkja",
   "mailStop": "Aqta’ din l-email",
-  "mailOlder": "Uri emails eqdem"
+  "mailOlder": "Uri emails eqdem",
+  "mailCut": "Din l-email hija kbira wisq għall-app. It-tmiem tagħha hu nieqes hawn."
 }

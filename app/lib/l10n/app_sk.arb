@@ -687,5 +687,6 @@
   "mailReply": "Odpovedať",
   "mailCheck": "Skontrolovať znova",
   "mailStop": "Odpojiť tento e-mail",
-  "mailOlder": "Zobraziť staršie e-maily"
+  "mailOlder": "Zobraziť staršie e-maily",
+  "mailCut": "Tento e-mail je pre aplikáciu príliš veľký. Jeho koniec tu chýba."
 }

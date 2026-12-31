@@ -1782,15 +1782,22 @@ class Workspace extends ChangeNotifier {
   /// Without a password anyone who has the file can read it.
   Future<String> backup(String? password) => Vault.lockWithPassword(_content(), password);
 
+  static String _fileMark(Attachment f) => '${f.name} ${f.bytes.length} ${f.text?.length}';
+
   /// How much there is to lose. It only has to be different when there is something new.
   int get _amount =>
       [
         for (final c in chats)
-          if (!c.temporary) ...[c.title, ...c.plan, for (final m in [...c.messages, for (final p in c.privates.values) ...p]) '${m.id}${m.text.length}'],
+          if (!c.temporary && (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty)) ...[
+            c.title, '${c.project} ${c.pinned}', ...c.plan,
+            for (final m in [...c.messages, for (final p in c.privates.values) ...p]) ...[m.id, m.text, for (final f in m.files) _fileMark(f)],
+          ],
         for (final d in docs) '${d.title}${jsonEncode(d.content)}',
-        for (final p in projects) '${p.name}${p.files.length}',
+        for (final p in projects) ...[p.name, for (final f in p.files) _fileMark(f)],
         for (final b in bots) jsonEncode(b.toJson()),
         ...vocabulary,
+        for (final x in scheduled) jsonEncode(x.toJson()),
+        for (final x in money) jsonEncode(x.toJson()),
       ].fold(0, (a, words) {
         // Not only how much: one chat deleted and another begun is something new too.
         for (final n in words.codeUnits) {
@@ -1877,6 +1884,7 @@ class Workspace extends ChangeNotifier {
     final newChats = _all(d['chats'], Chat.fromJson), newProjects = _all(d['projects'], Project.fromJson);
     final newDocs = _all(d['docs'], Doc.fromJson), newBots = _all(d['bots'], Bot.fromJson);
     final newWords = ((d['vocabulary'] as List?) ?? []).cast<String>().toList();
+    final newPlans = _all(d['scheduled'], Scheduled.fromJson), newMoney = _all(d['money'], Entry.fromJson);
     var added = 0;
     // [both] brings in what the same thing has more of in the backup, for example a chat that went on on the other device.
     void merge<T>(List<T> into, List<T> from, String Function(T) id, bool Function(T here, T there) both) {
@@ -1922,6 +1930,14 @@ class Workspace extends ChangeNotifier {
           x,
     ], (x) => x.id, (_, _) => false);
     merge(bots, newBots, (b) => b.id, (_, _) => false);
+    // What was planned for once and is over does not start again. What repeats goes on at its next time.
+    final now = _clock();
+    merge(scheduled, [
+      for (final x in newPlans)
+        if (x.at.isAfter(now)) x else if (x.after(now) case final next?) x..at = next,
+    ], (x) => x.id, (_, _) => false);
+    scheduled.sort((a, b) => a.at.compareTo(b.at));
+    merge(money, newMoney, (x) => x.id, (_, _) => false);
     for (final v in newWords) {
       if (!vocabulary.contains(v)) vocabulary.add(v);
     }

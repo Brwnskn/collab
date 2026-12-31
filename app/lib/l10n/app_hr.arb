@@ -687,5 +687,6 @@
   "mailReply": "Odgovori",
   "mailCheck": "Provjeri ponovno",
   "mailStop": "Odspoji ovu e-poštu",
-  "mailOlder": "Prikaži starije e-poruke"
+  "mailOlder": "Prikaži starije e-poruke",
+  "mailCut": "Ova e-poruka prevelika je za aplikaciju. Njezin kraj ovdje nedostaje."
 }

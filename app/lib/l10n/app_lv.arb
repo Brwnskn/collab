@@ -687,5 +687,6 @@
   "mailReply": "Atbildēt",
   "mailCheck": "Pārbaudīt vēlreiz",
   "mailStop": "Atvienot šo e-pastu",
-  "mailOlder": "Rādīt vecākus e-pastus"
+  "mailOlder": "Rādīt vecākus e-pastus",
+  "mailCut": "Šis e-pasts lietotnei ir par lielu. Tā beigu šeit trūkst."
 }

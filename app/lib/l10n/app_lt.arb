@@ -687,5 +687,6 @@
   "mailReply": "Atsakyti",
   "mailCheck": "Tikrinti dar kartą",
   "mailStop": "Atjungti šį el. paštą",
-  "mailOlder": "Rodyti senesnius laiškus"
+  "mailOlder": "Rodyti senesnius laiškus",
+  "mailCut": "Šis laiškas programai per didelis. Jo pabaigos čia trūksta."
 }

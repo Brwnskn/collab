@@ -687,5 +687,6 @@
   "mailReply": "Yanıtla",
   "mailCheck": "Yeniden kontrol et",
   "mailStop": "Bu e-postanın bağlantısını kes",
-  "mailOlder": "Daha eski e-postaları göster"
+  "mailOlder": "Daha eski e-postaları göster",
+  "mailCut": "Bu e-posta uygulama için çok büyük. Sonu burada eksik."
 }

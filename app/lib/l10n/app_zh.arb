@@ -687,5 +687,6 @@
   "mailReply": "回复",
   "mailCheck": "再次检查",
   "mailStop": "断开此邮箱",
-  "mailOlder": "显示更早的邮件"
+  "mailOlder": "显示更早的邮件",
+  "mailCut": "这封邮件对应用来说太大。它的结尾在这里缺失。"
 }

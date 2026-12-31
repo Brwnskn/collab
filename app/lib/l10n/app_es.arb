@@ -687,5 +687,6 @@
   "mailReply": "Responder",
   "mailCheck": "Comprobar de nuevo",
   "mailStop": "Desconectar este correo",
-  "mailOlder": "Mostrar correos más antiguos"
+  "mailOlder": "Mostrar correos más antiguos",
+  "mailCut": "Este correo es demasiado grande para la app. Aquí falta el final."
 }

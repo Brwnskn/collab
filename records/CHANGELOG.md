@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- DRAFT, after ChatGPT's second check: a backup now brings back what is scheduled and the finances (they were saved, and never came back; this mistake is also in regions at 6b7207f), changes in them count as something new, and an answer goes to the Reply-To address. NOT run in the app yet.
 - DRAFT, after ChatGPT's check: files in an email open or are saved, older emails can be fetched, older Japanese, Chinese, Korean, Hebrew and Thai letters are read, and a backup to a cloud always has a password. Still missing: Outlook and Hotmail. NOT run in the app yet.
 - DRAFT, branch draft-8-saving: read your own inbox in the app, of any company with IMAP and an app password. Outlook and Hotmail are missing. An AI sees an email only when the user adds it. Help and the privacy statement say so in 33 languages. NOT run in the app yet.
 - On Android the app understands speech in all 33 languages without a key. NOT run in the app yet. Two more ears are in every copy (about 460 MB), and each is only copied out on the device when its language is used. WORLD_EAR=0 leaves them out.
