@@ -524,7 +524,7 @@
 536|Videoclipul are peste 14 MB. Alege unul mai scurt sau taie-l mai întâi în editorul video.
 537|Informații juridice
 538|CollabRater este administrat de B².
-540|De aici începi un e-mail în contul tău. Îl verifici și îl trimiți de acolo. CollabRater nu îți vede niciodată căsuța poștală.
+540|De aici începi un e-mail în contul tău. Îl verifici și îl trimiți de acolo.
 541|Către
 542|Subiect
 543|Mesaj
@@ -691,3 +691,15 @@
 696|CollabRater nu deschide site-uri pentru adulți.
 697|Blochează copiile de rezervă cu parolă
 698|Fără parolă, oricine are fișierul îl poate citi.
+699|Citește e-mailurile mele
+700|Parolă de aplicație
+701|Server de e-mail
+702|Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului.
+703|Outlook și Hotmail nu pot fi citite încă aici, pentru că Microsoft cere propria autentificare.
+704|Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.
+705|Adresa sau parola de aplicație nu a fost acceptată.
+706|E-mailul tău nu poate fi accesat. Verifică conexiunea la internet și serverul de e-mail.
+707|Nu există e-mailuri aici.
+708|Răspunde
+709|Verifică din nou
+710|Deconectează acest e-mail

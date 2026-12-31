@@ -371,7 +371,10 @@ Ní léann na IS ach na focail sa chomhad sin. Ní féidir leo breathnú trí do
 3. Tapáil M’aip ríomhphoist, Gmail nó Outlook. Osclaíonn ríomhphost nua ansin agus d’fhocail ann.
 4. Seiceáil é agus seol as sin é.
 Chun obair chríochnaithe a sheoladh le ríomhphost, tapáil an tsaighead íoslódála in aice léi, ansin Seol le ríomhphost. San eagarthóir tá sé sa roghchlár trí phonc. Cóipeáiltear obair fhada, mar sin greamaigh sa ríomhphost í. Chun í a sheoladh mar chomhad Word nó PDF, sábháil an comhad ar dtús, ansin ceangail leis an ríomhphost é.
-Ní shíníonn CollabRater isteach i do ríomhphost riamh agus ní fheiceann sé do bhosca poist riamh. Ní féidir leis na IS ríomhphost a léamh ná a sheoladh.
+## Léigh mo ríomhphost
+Oscail an roghchlár, tapáil Uirlisí, ansin Ríomhphost → Léigh mo ríomhphost.
+Cuir isteach do sheoladh ríomhphoist agus pasfhocal aipe, ní do ghnáthphasfhocal. Ligeann Gmail, Yahoo agus iCloud duit ceann a dhéanamh i socruithe slándála do chuntais. Ní féidir Outlook ná Hotmail a léamh anseo fós, mar éilíonn Microsoft a shíniú isteach féin.
+Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist.
 
 # Ag obair le cód
 ## Iarr cód

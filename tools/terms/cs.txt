@@ -50,6 +50,8 @@ Ve zprávách se kontrolují výhrůžky, ubližování dětem, ohrožení živo
 Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu to dělá sám CollabRater ve tvém zařízení a zvuk ho nikdy neopustí. Na jiných zařízeních to dělá služba výrobce, například Microsoft nebo Apple, a může zvuk poslat této firmě. Když CollabRater čte odpovědi vlastním hlasem, zvuk vzniká ve tvém zařízení. Tvůj hlas nikdy nenahráváme ani neuchováváme.
 ## Videohovory
 Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B².
+## Číst moje e-maily
+Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění.
 ## Cloudové úložiště
 Pokud uložíš zálohu do cloudové služby, úložiště provozuje ta firma podle svých vlastních podmínek a cen. Soubor se zamkne tvým heslem dřív, než opustí aplikaci.
 ## Tvoje možnosti

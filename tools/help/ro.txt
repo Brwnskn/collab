@@ -372,7 +372,10 @@ IA-urile citesc doar cuvintele din acel fișier. Nu pot căuta în contul tău �
 3. Apasă pe Aplicația mea de e-mail, Gmail sau Outlook. Acolo se deschide un e-mail nou cu textul tău.
 4. Verifică-l și trimite-l de acolo.
 Ca să trimiți prin e-mail o lucrare finalizată, apasă pe săgeata de descărcare de lângă ea, apoi pe Trimite prin e-mail. În editor, este în meniul cu trei puncte. O lucrare lungă se copiază, așa că lipește-o în e-mail. Ca să o trimiți ca fișier Word sau PDF, salvează mai întâi fișierul și atașează-l la e-mail.
-CollabRater nu se autentifică niciodată în e-mailul tău și nu îți vede niciodată căsuța poștală. IA-urile nu pot citi sau trimite e-mailuri.
+## Citește e-mailurile mele
+Deschide meniul, apasă pe Instrumente, apoi pe E-mail → Citește e-mailurile mele.
+Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului. Outlook și Hotmail nu pot fi citite încă aici, pentru că Microsoft cere propria autentificare.
+Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.
 
 # Lucrul cu codul
 ## Cere cod

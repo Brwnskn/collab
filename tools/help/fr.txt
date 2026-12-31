@@ -371,7 +371,10 @@ Les IA lisent uniquement les mots de ce fichier. Elles ne peuvent pas parcourir 
 3. Touche Mon appli de messagerie, Gmail ou Outlook. Un nouvel e-mail s’y ouvre avec ton texte.
 4. Vérifie-le et envoie-le là-bas.
 Pour envoyer un travail terminé, touche la flèche de téléchargement à côté, puis Envoyer par e-mail. Dans l’éditeur, c’est dans le menu à trois points. Un long texte est copié, alors colle-le dans l’e-mail. Pour l’envoyer en fichier Word ou PDF, enregistre d’abord le fichier, puis joins-le à ton e-mail.
-CollabRater ne se connecte jamais à ta messagerie et ne voit jamais ta boîte de réception. Les IA ne peuvent ni lire ni envoyer d’e-mails.
+## Lire mes e-mails
+Ouvre le menu, touche Outils joints, puis E-mail → Lire mes e-mails.
+Saisis ton adresse e-mail et un mot de passe d’application, pas ton mot de passe habituel. Gmail, Yahoo et iCloud te permettent d’en créer un dans les réglages de sécurité de ton compte. Outlook et Hotmail ne peuvent pas encore être lus ici, car Microsoft exige sa propre connexion.
+Ton appareil parle directement à ton fournisseur d’e-mail, et B² n’en voit rien. Le mot de passe reste verrouillé sur cet appareil et n’est dans aucune sauvegarde. Les IA ne voient un e-mail que si tu l’ajoutes à un message. Lire ici ne change rien dans ta boîte.
 
 # Travailler avec du code
 ## Demander du code

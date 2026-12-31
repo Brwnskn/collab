@@ -372,7 +372,10 @@ MI lasa tikai šī faila vārdus. Tie nevar pārlūkot tavu kontu vai kaut ko ta
 3. Pieskaries Mana e-pasta lietotne, Gmail vai Outlook. Tur atveras jauns e-pasts ar taviem vārdiem.
 4. Pārskati to un nosūti no turienes.
 Lai pabeigtu darbu nosūtītu pa e-pastu, pieskaries lejupielādes bultiņai tam blakus un tad Sūtīt pa e-pastu. Redaktorā tas ir trīs punktu izvēlnē. Garš darbs tiek nokopēts, tāpēc ielīmē to e-pastā. Lai to nosūtītu kā Word vai PDF failu, vispirms saglabā failu un tad pievieno to e-pastam.
-CollabRater nekad nepiesakās tavā e-pastā un nekad neredz tavu pastkasti. MI nevar lasīt vai sūtīt e-pastus.
+## Lasīt manu e-pastu
+Atver izvēlni, pieskaries Rīki un tad E-pasts → Lasīt manu e-pastu.
+Ievadi savu e-pasta adresi un lietotnes paroli, nevis parasto paroli. Gmail, Yahoo un iCloud ļauj to izveidot konta drošības iestatījumos. Outlook un Hotmail šeit vēl nevar lasīt, jo Microsoft prasa savu pierakstīšanos.
+Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē.
 
 # Darbs ar kodu
 ## Lūdz kodu

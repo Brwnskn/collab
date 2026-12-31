@@ -50,6 +50,8 @@ Mesajlar; tehditler, çocuklara zarar, hayati tehlike ve kullanıcının 18 yaş
 Yazmak yerine konuşursan sesin metne dönüştürülür. Android’de bunu CollabRater cihazında kendisi yapar ve ses cihazından asla çıkmaz. Diğer cihazlarda bunu Microsoft veya Apple gibi üreticinin hizmeti yapar ve sesi o şirkete gönderebilir. CollabRater yanıtları kendi sesiyle okuduğunda ses cihazında oluşturulur. Sesini asla kaydetmeyiz ve saklamayız.
 ## Görüntülü aramalar
 Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez.
+## E-postalarımı oku
+Cihazın doğrudan e-posta şirketinle konuşur ve B² bunun hiçbirini görmez. Parola bu cihazda kilitli kalır ve yedekte yer almaz. Yapay zekâlar bir e-postayı yalnızca sen onu bir mesaja eklediğinde görür. Burada okumak posta kutunda hiçbir şeyi değiştirmez.
 ## Bulut depolama
 Yedeği bir bulut hizmetine kaydedersen depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. Dosya, uygulamadan çıkmadan önce parolanla kilitlenir.
 ## Seçeneklerin

@@ -50,6 +50,8 @@ Wiadomości są sprawdzane pod kątem gróźb, krzywdy dzieci, zagrożenia życi
 Jeśli mówisz zamiast pisać, twój głos jest zamieniany na tekst. Na Androidzie robi to sam CollabRater na twoim urządzeniu, a dźwięk nigdy go nie opuszcza. Na innych urządzeniach robi to usługa producenta, na przykład Microsoft lub Apple, i może wysłać dźwięk do tej firmy. Gdy CollabRater czyta odpowiedzi własnym głosem, dźwięk powstaje na twoim urządzeniu. Nigdy nie nagrywamy ani nie przechowujemy twojego głosu.
 ## Rozmowy wideo
 Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B².
+## Czytaj moje e-maile
+Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce.
 ## Przechowywanie w chmurze
 Jeśli zapiszesz kopię zapasową w usłudze chmurowej, przechowywaniem zajmuje się tamta firma według własnych warunków i cen. Plik jest blokowany twoim hasłem, zanim opuści aplikację.
 ## Twoje możliwości

@@ -372,7 +372,10 @@ Az MI-k csak az adott fájl szavait olvassák. Nem tudnak böngészni a fiókodb
 3. Koppints a Saját levelezőalkalmazás, a Gmail vagy az Outlook gombra. Ott megnyílik egy új e-mail a szavaiddal.
 4. Nézd át, és onnan küldd el.
 Kész munka e-mailben küldéséhez koppints a mellette lévő letöltési nyílra, majd a Küldés e-mailben pontra. A szerkesztőben ez a három pontos menüben van. A hosszú munka a vágólapra kerül, ezért illeszd be az e-mailbe. Ha Word- vagy PDF-fájlként küldenéd, előbb mentsd el a fájlt, aztán csatold az e-mailhez.
-A CollabRater soha nem jelentkezik be az e-mail-fiókodba, és soha nem látja a leveleidet. Az MI-k nem tudnak e-mailt olvasni vagy küldeni.
+## E-mailjeim olvasása
+Nyisd meg a menüt, koppints az Eszközök, majd az E-mail pontra → E-mailjeim olvasása.
+Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni. Az Outlook és a Hotmail itt még nem olvasható, mert a Microsoft saját bejelentkezést kér.
+Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban.
 
 # Munka kóddal
 ## Kérj kódot

@@ -516,7 +516,7 @@
   "videoTooBig": "Toto video má přes 14 MB. Vyber kratší, nebo ho nejdřív zkrať v editoru videa.",
   "legalNotice": "Právní informace",
   "legalOperator": "CollabRater provozuje B².",
-  "emailNote": "Tady začíná e-mail ve tvém vlastním účtu. Tam ho zkontroluješ a odešleš. CollabRater tvoji schránku nikdy nevidí.",
+  "emailNote": "Tady začíná e-mail ve tvém vlastním účtu. Tam ho zkontroluješ a odešleš.",
   "emailTo": "Komu",
   "emailSubject": "Předmět",
   "emailWords": "Zpráva",
@@ -674,5 +674,17 @@
   "askVoice": "Hlas pro jazyk {language} má {all} MB. Stáhnout teď?",
   "siteBlocked": "CollabRater neotevírá stránky pro dospělé.",
   "lockBackups": "Zamykat zálohy heslem",
-  "backupOpen": "Bez hesla si soubor může přečíst každý, kdo ho má."
+  "backupOpen": "Bez hesla si soubor může přečíst každý, kdo ho má.",
+  "mailRead": "Číst moje e-maily",
+  "mailPassword": "Heslo pro aplikaci",
+  "mailServer": "Poštovní server",
+  "mailNote": "Zadej svou e-mailovou adresu a heslo pro aplikaci, ne své běžné heslo. V Gmailu, Yahoo a iCloudu si ho vytvoříš v nastavení zabezpečení účtu.",
+  "mailMicrosoft": "Outlook a Hotmail tu zatím číst nejde, protože Microsoft vyžaduje vlastní přihlášení.",
+  "mailPrivate": "Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění.",
+  "mailRefused": "Adresa nebo heslo pro aplikaci nebyly přijaty.",
+  "mailOffline": "K tvému e-mailu se nelze připojit. Zkontroluj internet a poštovní server.",
+  "mailEmpty": "Nejsou tu žádné e-maily.",
+  "mailReply": "Odpovědět",
+  "mailCheck": "Zkontrolovat znovu",
+  "mailStop": "Odpojit tento e-mail"
 }

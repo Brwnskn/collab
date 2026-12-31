@@ -516,7 +516,7 @@
   "videoTooBig": "Ta videoposnetek ima več kot 14 MB. Izberi krajšega ali ga najprej skrajšaj v urejevalniku videa.",
   "legalNotice": "Pravne informacije",
   "legalOperator": "CollabRater upravlja B².",
-  "emailNote": "Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ. CollabRater nikoli ne vidi tvojega poštnega predala.",
+  "emailNote": "Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ.",
   "emailTo": "Za",
   "emailSubject": "Zadeva",
   "emailWords": "Sporočilo",
@@ -674,5 +674,17 @@
   "askVoice": "Glas za {language} ima {all} MB. Ga prenesem zdaj?",
   "siteBlocked": "CollabRater ne odpira strani za odrasle.",
   "lockBackups": "Zakleni varnostne kopije z geslom",
-  "backupOpen": "Brez gesla lahko datoteko prebere vsak, ki jo ima."
+  "backupOpen": "Brez gesla lahko datoteko prebere vsak, ki jo ima.",
+  "mailRead": "Beri mojo e-pošto",
+  "mailPassword": "Geslo za aplikacijo",
+  "mailServer": "Poštni strežnik",
+  "mailNote": "Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa.",
+  "mailMicrosoft": "Outlooka in Hotmaila tukaj še ni mogoče brati, ker Microsoft zahteva lastno prijavo.",
+  "mailPrivate": "Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar.",
+  "mailRefused": "Naslov ali geslo za aplikacijo ni bilo sprejeto.",
+  "mailOffline": "Tvoja e-pošta ni dosegljiva. Preveri internetno povezavo in poštni strežnik.",
+  "mailEmpty": "Tukaj ni e-pošte.",
+  "mailReply": "Odgovori",
+  "mailCheck": "Preveri znova",
+  "mailStop": "Odklopi to e-pošto"
 }

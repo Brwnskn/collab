@@ -50,6 +50,8 @@ Mesajele sunt verificate pentru amenințări, vătămarea copiilor, pericol de m
 Dacă vorbești în loc să scrii, vocea ta este transformată în text. Pe Android, CollabRater face asta singur pe dispozitivul tău, iar sunetul nu îl părăsește niciodată. Pe alte dispozitive o face serviciul producătorului, cum ar fi Microsoft sau Apple, și poate trimite sunetul acelei companii. Când CollabRater citește răspunsuri cu vocea lui, sunetul este creat pe dispozitivul tău. Nu îți înregistrăm și nu îți păstrăm niciodată vocea.
 ## Apeluri video
 Un apel video are loc în serviciul ales de tine, cum ar fi Google Meet, Microsoft Teams sau Zoom. Acea companie primește apelul și își urmează propria politică de confidențialitate. Apelul nu trece niciodată prin B².
+## Citește e-mailurile mele
+Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.
 ## Stocare în cloud
 Dacă salvezi o copie de rezervă într-un serviciu cloud, acea companie se ocupă de stocare după propriii termeni și propriile prețuri. Fișierul este blocat cu parola ta înainte să părăsească aplicația.
 ## Opțiunile tale

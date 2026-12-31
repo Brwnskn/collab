@@ -696,3 +696,15 @@ askVoice
 siteBlocked
 lockBackups
 backupOpen
+mailRead
+mailPassword
+mailServer
+mailNote
+mailMicrosoft
+mailPrivate
+mailRefused
+mailOffline
+mailEmpty
+mailReply
+mailCheck
+mailStop

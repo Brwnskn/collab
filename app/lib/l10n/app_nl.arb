@@ -516,7 +516,7 @@
   "videoTooBig": "Deze video is groter dan 14 MB. Kies een kortere, of knip hem eerst in de video-editor.",
   "legalNotice": "Juridische kennisgeving",
   "legalOperator": "CollabRater wordt beheerd door B².",
-  "emailNote": "Dit begint een e-mail in je eigen account. Daar controleer en verstuur je hem. CollabRater ziet je inbox nooit.",
+  "emailNote": "Dit begint een e-mail in je eigen account. Daar controleer en verstuur je hem.",
   "emailTo": "Aan",
   "emailSubject": "Onderwerp",
   "emailWords": "Bericht",
@@ -674,5 +674,17 @@
   "askVoice": "De stem voor {language} is {all} MB. Nu downloaden?",
   "siteBlocked": "CollabRater opent geen sites voor volwassenen.",
   "lockBackups": "Back-ups met een wachtwoord vergrendelen",
-  "backupOpen": "Zonder wachtwoord kan iedereen die het bestand heeft het lezen."
+  "backupOpen": "Zonder wachtwoord kan iedereen die het bestand heeft het lezen.",
+  "mailRead": "Mijn e-mail lezen",
+  "mailPassword": "App-wachtwoord",
+  "mailServer": "Mailserver",
+  "mailNote": "Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmail, Yahoo en iCloud maak je er een in de beveiligingsinstellingen van je account.",
+  "mailMicrosoft": "Outlook en Hotmail kun je hier nog niet lezen, omdat Microsoft een eigen aanmelding wil.",
+  "mailPrivate": "Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox.",
+  "mailRefused": "Het adres of het app-wachtwoord is niet geaccepteerd.",
+  "mailOffline": "Je e-mail is niet bereikbaar. Controleer je internetverbinding en de mailserver.",
+  "mailEmpty": "Er is hier geen e-mail.",
+  "mailReply": "Beantwoorden",
+  "mailCheck": "Opnieuw controleren",
+  "mailStop": "Deze e-mail loskoppelen"
 }

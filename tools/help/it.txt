@@ -372,7 +372,10 @@ Le IA leggono solo le parole di quel file. Non possono guardare nel tuo account 
 3. Tocca La mia app di posta, Gmail o Outlook. Lì si apre una nuova email con le tue parole.
 4. Controllala e inviala da lì.
 Per inviare per email un lavoro finito, tocca la freccia di download accanto e poi Invia per email. Nell’editor si trova nel menu con i tre puntini. Un lavoro lungo viene copiato, quindi incollalo nell’email. Per inviarlo come file Word o PDF, salva prima il file e allegalo alla tua email.
-CollabRater non accede mai alla tua posta e non vede mai i messaggi in arrivo. Le IA non possono leggere né inviare email.
+## Leggi le mie email
+Apri il menu, tocca Strumenti e poi Email → Leggi le mie email.
+Inserisci il tuo indirizzo email e una password per le app, non la tua password normale. Gmail, Yahoo e iCloud ti permettono di crearne una nelle impostazioni di sicurezza dell’account. Outlook e Hotmail non si possono ancora leggere qui, perché Microsoft richiede il proprio accesso.
+Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella.
 
 # Lavorare con il codice
 ## Chiedere del codice

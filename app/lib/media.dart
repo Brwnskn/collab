@@ -1,3 +1,5 @@
+import 'dart:async' show unawaited;
+import 'dart:convert' show utf8;
 import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
@@ -9,6 +11,8 @@ import 'package:flutter_webrtc/flutter_webrtc.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'device.dart';
+import 'mail.dart';
+import 'models.dart' show Attachment;
 import 'sound.dart';
 import 'ui.dart';
 
@@ -583,17 +587,17 @@ String mailLink(MailPlace place, {String to = '', String subject = '', String wo
 /// Longer addresses than this are cut off or refused, so the words are copied instead.
 bool mailFits(MailPlace place, String link) => link.length <= (place != MailPlace.app ? 6000 : onPhone ? 50000 : 1800);
 
-/// Starts an email in the user's own account. CollabRater never signs in to it and never sees the inbox.
+/// Starts an email in the user's own account. Nothing is sent from here.
 class EmailTool extends StatefulWidget {
-  const EmailTool({super.key, required this.onClose, this.subject = '', this.words = ''});
-  final VoidCallback onClose;
-  final String subject, words;
+  const EmailTool({super.key, required this.onClose, required this.onRead, this.to = '', this.subject = '', this.words = ''});
+  final VoidCallback onClose, onRead;
+  final String to, subject, words;
   @override
   State<EmailTool> createState() => _EmailToolState();
 }
 
 class _EmailToolState extends State<EmailTool> {
-  final _to = TextEditingController();
+  late final _to = TextEditingController(text: widget.to);
   late final _subject = TextEditingController(text: widget.subject);
   late final _words = TextEditingController(text: widget.words);
   @override
@@ -619,6 +623,7 @@ class _EmailToolState extends State<EmailTool> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     return _Tool(title: t.email, onClose: widget.onClose, everywhere: true, children: [
+      FilledButton.tonalIcon(key: const Key('readMail'), onPressed: widget.onRead, icon: const Icon(Icons.inbox_outlined), label: Text(t.mailRead)),
       Text(t.emailNote),
       TextField(
         key: const Key('emailTo'),
@@ -633,6 +638,160 @@ class _EmailToolState extends State<EmailTool> {
       Text(t.emailWith),
       for (final (place, name) in [(MailPlace.app, t.emailApp), (MailPlace.gmail, 'Gmail'), (MailPlace.outlook, 'Outlook')])
         OutlinedButton.icon(key: Key('mail-${place.name}'), onPressed: () => _write(place), icon: const Icon(Icons.mail_outline), label: Text(name)),
+    ]);
+  }
+}
+
+/// The user's own inbox, to read. An AI sees an email only when the user adds it to a message.
+class InboxTool extends StatefulWidget {
+  const InboxTool({super.key, required this.account, required this.onAccount, required this.onUse, required this.onReply, required this.onClose, this.line});
+  final MailAccount? account;
+  final ValueChanged<MailAccount?> onAccount;
+  final ValueChanged<Attachment> onUse;
+  final void Function(String to, String subject) onReply;
+  final VoidCallback onClose;
+
+  /// Only for tests.
+  final MailLine? line;
+  @override
+  State<InboxTool> createState() => _InboxToolState();
+}
+
+class _InboxToolState extends State<InboxTool> {
+  late MailAccount? _account = widget.account;
+  final _address = TextEditingController(), _password = TextEditingController(), _server = TextEditingController();
+  List<Letter>? _letters;
+  Letter? _open;
+  ({String text, List<String> files})? _words;
+  String? _problem;
+  bool _busy = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (_account != null) unawaited(_read(_account!));
+  }
+
+  @override
+  void dispose() {
+    for (final c in [_address, _password, _server]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  Future<void> _do(Future<void> Function() work) async {
+    if (_busy) return;
+    setState(() {
+      _busy = true;
+      _problem = null;
+    });
+    String? problem;
+    try {
+      await work();
+    } on MailProblem catch (e) {
+      problem = e.name;
+    }
+    if (mounted) {
+      setState(() {
+        _busy = false;
+        _problem = problem;
+      });
+    }
+  }
+
+  Future<void> _read(MailAccount a) => _do(() async {
+        final letters = widget.line == null ? await readInbox(a) : await readInbox(a, line: widget.line!);
+        if (!mounted) return;
+        _letters = letters;
+        // Only a password that works is kept.
+        if (_account == null) widget.onAccount(_account = a);
+        _password.clear();
+      });
+
+  void _connect() {
+    final address = _address.text.trim();
+    if (!RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(address) || _password.text.isEmpty) return;
+    if (microsoftMail(address)) return setState(() => _problem = 'microsoft');
+    final server = _server.text.trim();
+    unawaited(_read(MailAccount(address, _password.text, server.isEmpty ? mailServer(address) : server)));
+  }
+
+  void _show(Letter l) {
+    setState(() {
+      _open = l;
+      _words = null;
+    });
+    unawaited(_do(() async {
+      final words = widget.line == null ? await readLetter(_account!, l.uid) : await readLetter(_account!, l.uid, line: widget.line!);
+      if (mounted && _open == l) _words = words;
+    }));
+  }
+
+  void _use(Letter l, String words) {
+    final text = 'From: ${l.from}\nSubject: ${l.subject}\nDate: ${l.date?.toLocal() ?? ''}\n\n$words';
+    final name = l.subject.replaceAll(RegExp(r'[^\p{L}\p{N} ]', unicode: true), ' ').replaceAll(RegExp(' +'), ' ').trim();
+    widget.onUse(Attachment(name: '${name.isEmpty ? 'Email' : String.fromCharCodes(name.runes.take(40)).trim()}.txt', mime: 'text/plain', bytes: utf8.encode(text), text: text));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), l = _open, letters = _letters;
+    final trouble = switch (_problem) {
+      null => null,
+      'microsoft' => t.mailMicrosoft,
+      'login' => t.mailRefused,
+      _ => t.mailOffline,
+    };
+    return _Tool(title: l == null ? t.mailRead : l.subject, onClose: l == null ? widget.onClose : () => setState(() => _open = null), everywhere: true, children: [
+      if (_busy) const LinearProgressIndicator(),
+      if (trouble != null) Note(trouble),
+      if (l != null) ...[
+        Text(l.from, style: const TextStyle(fontWeight: FontWeight.w600)),
+        if (_words case final words?) ...[
+          SelectableText(words.text, style: const TextStyle(height: 1.5)),
+          for (final f in words.files) Text('📎 $f'),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            FilledButton(key: const Key('mailUse'), onPressed: () => _use(l, words.text), child: Text(t.useFile)),
+            OutlinedButton(key: const Key('mailReply'), onPressed: () => widget.onReply(l.replyTo, l.subject), child: Text(t.mailReply)),
+          ]),
+        ] else if (!_busy)
+          TextButton(onPressed: () => _show(l), child: Text(t.tryAgain)),
+      ] else if (_account == null) ...[
+        Text('${t.mailNote} ${t.mailMicrosoft}'),
+        TextField(key: const Key('mailAddress'), controller: _address, decoration: InputDecoration(labelText: t.email), keyboardType: TextInputType.emailAddress, textDirection: TextDirection.ltr, autocorrect: false),
+        TextField(key: const Key('mailPassword'), controller: _password, decoration: InputDecoration(labelText: t.mailPassword), obscureText: true, textDirection: TextDirection.ltr),
+        TextField(key: const Key('mailServer'), controller: _server, decoration: InputDecoration(labelText: t.mailServer, helperText: t.automatic), textDirection: TextDirection.ltr, autocorrect: false),
+        FilledButton(key: const Key('mailConnect'), onPressed: _busy ? null : _connect, child: Text(t.mailRead)),
+        Text(t.mailPrivate, style: soft(context)),
+      ] else ...[
+        if (letters != null && letters.isEmpty) Text(t.mailEmpty),
+        for (final x in letters ?? const <Letter>[])
+          ListTile(
+            key: Key('letter-${x.uid}'),
+            contentPadding: EdgeInsets.zero,
+            title: Text(x.subject, maxLines: 1, overflow: TextOverflow.ellipsis, style: x.seen ? null : const TextStyle(fontWeight: FontWeight.w700)),
+            subtitle: Text(x.from, maxLines: 1, overflow: TextOverflow.ellipsis),
+            trailing: x.date == null ? null : Text(MaterialLocalizations.of(context).formatShortMonthDay(x.date!.toLocal())),
+            onTap: _busy ? null : () => _show(x),
+          ),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          OutlinedButton(key: const Key('mailAgain'), onPressed: _busy ? null : () => _read(_account!), child: Text(t.mailCheck)),
+          TextButton(
+            key: const Key('mailStop'),
+            onPressed: _busy
+                ? null
+                : () {
+                    widget.onAccount(null);
+                    setState(() {
+                      _account = null;
+                      _letters = null;
+                    });
+                  },
+            child: Text(t.mailStop),
+          ),
+        ]),
+      ],
     ]);
   }
 }

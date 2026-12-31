@@ -524,7 +524,7 @@
 536|Ez a videó nagyobb 14 MB-nál. Válassz rövidebbet, vagy előbb vágd meg a videószerkesztőben.
 537|Jogi információk
 538|A CollabRatert a B² működteti.
-540|Itt egy e-mailt kezdesz a saját fiókodban. Ott ellenőrzöd és küldöd el. A CollabRater soha nem látja a postafiókodat.
+540|Itt egy e-mailt kezdesz a saját fiókodban. Ott ellenőrzöd és küldöd el.
 541|Címzett
 542|Tárgy
 543|Üzenet
@@ -691,3 +691,15 @@
 696|A CollabRater nem nyit meg felnőttoldalakat.
 697|Biztonsági mentések zárolása jelszóval
 698|Jelszó nélkül bárki elolvashatja a fájlt, akinél ott van.
+699|E-mailjeim olvasása
+700|Alkalmazásjelszó
+701|Levelezőszerver
+702|Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni.
+703|Az Outlook és a Hotmail itt még nem olvasható, mert a Microsoft saját bejelentkezést kér.
+704|Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban.
+705|A cím vagy az alkalmazásjelszó nem volt elfogadható.
+706|Az e-mailjeid nem érhetők el. Ellenőrizd az internetkapcsolatot és a levelezőszervert.
+707|Itt nincs e-mail.
+708|Válasz
+709|Ellenőrzés újra
+710|E-mail leválasztása

@@ -372,7 +372,10 @@ TI-d loevad ainult selle faili sõnu. Nad ei saa sinu kontot sirvida ega seal mi
 3. Puuduta Minu e-posti rakendus, Gmail või Outlook. Seal avaneb uus e-kiri sinu sõnadega.
 4. Vaata see üle ja saada sealt ära.
 Valmis töö saatmiseks e-postiga puuduta selle kõrval allalaadimisnoolt ja seejärel Saada e-postiga. Redaktoris on see kolme punkti menüüs. Pikk töö kopeeritakse, nii et kleebi see e-kirja. Et saata seda Wordi või PDF-failina, salvesta kõigepealt fail ja lisa see siis e-kirja manusena.
-CollabRater ei logi kunagi sinu e-posti sisse ega näe kunagi sinu kirju. TI-d ei saa e-kirju lugeda ega saata.
+## Loe minu e-kirju
+Ava menüü, puuduta Tööriistad ja seejärel E-post → Loe minu e-kirju.
+Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes. Outlooki ja Hotmaili ei saa siin veel lugeda, sest Microsoft nõuab oma sisselogimist.
+Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi.
 
 # Töö koodiga
 ## Küsi koodi

@@ -524,7 +524,7 @@
 536|Ta videoposnetek ima več kot 14 MB. Izberi krajšega ali ga najprej skrajšaj v urejevalniku videa.
 537|Pravne informacije
 538|CollabRater upravlja B².
-540|Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ. CollabRater nikoli ne vidi tvojega poštnega predala.
+540|Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ.
 541|Za
 542|Zadeva
 543|Sporočilo
@@ -691,3 +691,15 @@
 696|CollabRater ne odpira strani za odrasle.
 697|Zakleni varnostne kopije z geslom
 698|Brez gesla lahko datoteko prebere vsak, ki jo ima.
+699|Beri mojo e-pošto
+700|Geslo za aplikacijo
+701|Poštni strežnik
+702|Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa.
+703|Outlooka in Hotmaila tukaj še ni mogoče brati, ker Microsoft zahteva lastno prijavo.
+704|Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar.
+705|Naslov ali geslo za aplikacijo ni bilo sprejeto.
+706|Tvoja e-pošta ni dosegljiva. Preveri internetno povezavo in poštni strežnik.
+707|Tukaj ni e-pošte.
+708|Odgovori
+709|Preveri znova
+710|Odklopi to e-pošto

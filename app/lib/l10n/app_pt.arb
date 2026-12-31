@@ -516,7 +516,7 @@
   "videoTooBig": "Este vídeo tem mais de 14 MB. Escolhe um mais curto ou corta-o primeiro no editor de vídeo.",
   "legalNotice": "Aviso legal",
   "legalOperator": "O CollabRater é gerido pela B².",
-  "emailNote": "Isto começa um e-mail na tua própria conta. Verificas e envias a partir daí. O CollabRater nunca vê a tua caixa de entrada.",
+  "emailNote": "Isto começa um e-mail na tua própria conta. Verificas e envias a partir daí.",
   "emailTo": "Para",
   "emailSubject": "Assunto",
   "emailWords": "Mensagem",
@@ -674,5 +674,17 @@
   "askVoice": "A voz para {language} tem {all} MB. Transferir agora?",
   "siteBlocked": "O CollabRater não abre sites para adultos.",
   "lockBackups": "Bloquear cópias de segurança com palavra-passe",
-  "backupOpen": "Sem palavra-passe, qualquer pessoa que tenha o ficheiro pode lê-lo."
+  "backupOpen": "Sem palavra-passe, qualquer pessoa que tenha o ficheiro pode lê-lo.",
+  "mailRead": "Ler o meu email",
+  "mailPassword": "Palavra-passe de aplicação",
+  "mailServer": "Servidor de email",
+  "mailNote": "Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta.",
+  "mailMicrosoft": "O Outlook e o Hotmail ainda não podem ser lidos aqui, porque a Microsoft exige o seu próprio início de sessão.",
+  "mailPrivate": "O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.",
+  "mailRefused": "O endereço ou a palavra-passe de aplicação não foi aceite.",
+  "mailOffline": "Não é possível aceder ao teu email. Verifica a ligação à internet e o servidor de email.",
+  "mailEmpty": "Não há emails aqui.",
+  "mailReply": "Responder",
+  "mailCheck": "Verificar de novo",
+  "mailStop": "Desligar este email"
 }

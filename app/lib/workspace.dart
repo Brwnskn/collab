@@ -8,6 +8,7 @@ import 'package:http/http.dart' as http;
 import 'ai.dart';
 import 'api.dart';
 import 'colors.dart';
+import 'mail.dart' show MailAccount;
 import 'models.dart';
 import 'pay.dart';
 import 'relay.dart';
@@ -67,6 +68,14 @@ class Workspace extends ChangeNotifier {
 
   /// Locks the backups the app makes by itself. It stays in this device's locked file and is never in a backup.
   String? _backupPassword;
+
+  /// The inbox the user reads here. Its password stays in this device's locked file and is never in a backup.
+  MailAccount? _mail;
+  MailAccount? get mail => _mail;
+  set mail(MailAccount? account) {
+    _mail = account;
+    changed(now: true);
+  }
 
   bool get paid => _paid || !selling;
   set paid(bool v) => _paid = v;
@@ -234,6 +243,7 @@ class Workspace extends ChangeNotifier {
     _keys.removeWhere((ai, key) => ai == 'qwen' && !key.startsWith('gsk_'));
     _lockedKeys = d['lockedKeys'] as String?;
     _backupPassword = d['backupPassword'] as String?;
+    _mail = d['mail'] == null ? null : MailAccount.fromJson((d['mail'] as Map).cast());
     keyModels = {
       for (final e in ((d['keyModels'] as Map?) ?? {}).entries) e.key as String: (e.value as List).cast<String>(),
     };
@@ -288,6 +298,7 @@ class Workspace extends ChangeNotifier {
         'keys': _lockedKeys == null ? _keys : const <String, String>{},
         'lockedKeys': _lockedKeys,
         'backupPassword': _backupPassword,
+        'mail': _mail?.toJson(),
         'keyModels': keyModels,
         'paid': _paid,
         'selling': selling,
@@ -1952,6 +1963,7 @@ class Workspace extends ChangeNotifier {
     _keys = {};
     _lockedKeys = null;
     _backupPassword = null;
+    _mail = null;
     keyModels = {};
     settings = Settings();
     ownAis = [];

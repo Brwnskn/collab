@@ -372,7 +372,10 @@ UI berejo samo besede iz te datoteke. Po tvojem računu ne morejo brskati niti v
 3. Tapni Moja aplikacija za e-pošto, Gmail ali Outlook. Tam se odpre novo e-sporočilo s tvojimi besedami.
 4. Preglej ga in ga pošlji od tam.
 Če želiš po e-pošti poslati končano delo, tapni puščico za prenos ob njem in nato Pošlji po e-pošti. V urejevalniku je to v meniju s tremi pikami. Dolgo delo se kopira, zato ga prilepi v e-sporočilo. Če ga želiš poslati kot datoteko Word ali PDF, najprej shrani datoteko in jo nato priloži e-sporočilu.
-CollabRater se nikoli ne prijavi v tvojo e-pošto in nikoli ne vidi tvojega nabiralnika. UI ne morejo brati ali pošiljati e-pošte.
+## Beri mojo e-pošto
+Odpri meni, tapni Orodja in nato E-pošta → Beri mojo e-pošto.
+Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa. Outlooka in Hotmaila tukaj še ni mogoče brati, ker Microsoft zahteva lastno prijavo.
+Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar.
 
 # Delo s kodo
 ## Prosi za kodo

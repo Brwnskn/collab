@@ -372,7 +372,10 @@ AI:erna läser bara orden i den filen. De kan inte leta i ditt konto eller ändr
 3. Tryck på Min e-postapp, Gmail eller Outlook. Där öppnas ett nytt e-postmeddelande med dina ord.
 4. Kontrollera det och skicka det där.
 Vill du mejla färdigt arbete trycker du på nedladdningspilen bredvid och sedan på Skicka med e-post. I redigeraren finns det i menyn med tre prickar. Långt arbete kopieras, så klistra in det i e-posten. Vill du skicka det som Word- eller PDF-fil sparar du filen först och bifogar den i din e-post.
-CollabRater loggar aldrig in i din e-post och ser aldrig din inkorg. AI:erna kan inte läsa eller skicka e-post.
+## Läs min e-post
+Öppna menyn, tryck på Verktyg och sedan på E-post → Läs min e-post.
+Skriv din e-postadress och ett applösenord, inte ditt vanliga lösenord. Gmail, Yahoo och iCloud låter dig skapa ett i kontots säkerhetsinställningar. Outlook och Hotmail kan inte läsas här än, eftersom Microsoft kräver sin egen inloggning.
+Din enhet pratar direkt med ditt e-postföretag, och B² ser inget av det. Lösenordet stannar låst på den här enheten och finns inte i någon säkerhetskopia. AI:erna ser ett mejl bara när du lägger till det i ett meddelande. Att läsa här ändrar inget i din brevlåda.
 
 # Arbeta med kod
 ## Be om kod

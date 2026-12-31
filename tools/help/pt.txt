@@ -372,7 +372,10 @@ As IA leem apenas as palavras desse ficheiro. Não podem ver a tua conta nem mud
 3. Toca em A minha app de e-mail, Gmail ou Outlook. Abre-se lá um e-mail novo com as tuas palavras.
 4. Verifica-o e envia-o a partir de lá.
 Para enviares por e-mail um trabalho terminado, toca na seta de transferência ao lado e depois em Enviar por e-mail. No editor está no menu dos três pontos. Um trabalho longo é copiado, por isso cola-o no e-mail. Para o enviares como ficheiro Word ou PDF, guarda primeiro o ficheiro e anexa-o no teu e-mail.
-O CollabRater nunca inicia sessão no teu e-mail e nunca vê a tua caixa de entrada. As IA não podem ler nem enviar e-mails.
+## Ler o meu email
+Abre o menu, toca em Ferramentas e depois em E-mail → Ler o meu email.
+Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta. O Outlook e o Hotmail ainda não podem ser lidos aqui, porque a Microsoft exige o seu próprio início de sessão.
+O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.
 
 # Trabalhar com código
 ## Pedir código

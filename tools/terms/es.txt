@@ -50,6 +50,8 @@ Los mensajes se comprueban en busca de amenazas, daño a menores, peligro para l
 Si hablas en lugar de escribir, tu voz se convierte en texto. En Android lo hace el propio CollabRater en tu dispositivo, y el sonido nunca sale de él. En otros dispositivos lo hace el servicio del fabricante, como Microsoft o Apple, y puede enviar el sonido a esa empresa. Cuando CollabRater lee respuestas con su propia voz, el sonido se crea en tu dispositivo. Nunca grabamos ni guardamos tu voz.
 ## Videollamadas
 Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B².
+## Leer mi correo
+Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón.
 ## Almacenamiento en la nube
 Si guardas una copia de seguridad en un servicio en la nube, esa empresa gestiona el almacenamiento con sus propias condiciones y precios. El archivo se bloquea con tu contraseña antes de salir de la app.
 ## Tus opciones

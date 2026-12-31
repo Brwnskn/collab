@@ -516,7 +516,7 @@
   "videoTooBig": "Dieses Video ist größer als 14 MB. Wähle ein kürzeres oder schneide es vorher im Video-Editor.",
   "legalNotice": "Impressum",
   "legalOperator": "CollabRater wird von B² betrieben.",
-  "emailNote": "Das beginnt eine E-Mail in deinem eigenen Konto. Du prüfst und sendest sie dort. CollabRater sieht dein Postfach nie.",
+  "emailNote": "Das beginnt eine E-Mail in deinem eigenen Konto. Du prüfst und sendest sie dort.",
   "emailTo": "An",
   "emailSubject": "Betreff",
   "emailWords": "Nachricht",
@@ -674,5 +674,17 @@
   "askVoice": "Die Stimme für {language} ist {all} MB groß. Jetzt herunterladen?",
   "siteBlocked": "CollabRater öffnet keine Seiten nur für Erwachsene.",
   "lockBackups": "Sicherungen mit einem Passwort sperren",
-  "backupOpen": "Ohne Passwort kann jeder die Datei lesen, der sie hat."
+  "backupOpen": "Ohne Passwort kann jeder die Datei lesen, der sie hat.",
+  "mailRead": "Meine E-Mails lesen",
+  "mailPassword": "App-Passwort",
+  "mailServer": "Mailserver",
+  "mailNote": "Gib deine E-Mail-Adresse und ein App-Passwort ein, nicht dein normales Passwort. Bei Gmail, Yahoo und iCloud erstellst du eines in den Sicherheitseinstellungen deines Kontos.",
+  "mailMicrosoft": "Outlook und Hotmail lassen sich hier noch nicht lesen, weil Microsoft eine eigene Anmeldung verlangt.",
+  "mailPrivate": "Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach.",
+  "mailRefused": "Die Adresse oder das App-Passwort wurde nicht angenommen.",
+  "mailOffline": "Deine E-Mails sind nicht erreichbar. Prüfe deine Internetverbindung und den Mailserver.",
+  "mailEmpty": "Hier sind keine E-Mails.",
+  "mailReply": "Antworten",
+  "mailCheck": "Erneut abrufen",
+  "mailStop": "Diese E-Mail trennen"
 }

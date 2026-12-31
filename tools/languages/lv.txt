@@ -524,7 +524,7 @@
 536|Šis video ir lielāks par 14 MB. Izvēlies īsāku vai vispirms apgriez to video redaktorā.
 537|Juridiskā informācija
 538|CollabRater uztur B².
-540|Šeit tu sāc e-pastu savā kontā. Tur tu to pārbaudi un nosūti. CollabRater nekad neredz tavu pastkasti.
+540|Šeit tu sāc e-pastu savā kontā. Tur tu to pārbaudi un nosūti.
 541|Kam
 542|Temats
 543|Ziņa
@@ -691,3 +691,15 @@
 696|CollabRater neatver pieaugušo vietnes.
 697|Slēgt dublējumus ar paroli
 698|Bez paroles failu var izlasīt ikviens, kam tas ir.
+699|Lasīt manu e-pastu
+700|Lietotnes parole
+701|Pasta serveris
+702|Ievadi savu e-pasta adresi un lietotnes paroli, nevis parasto paroli. Gmail, Yahoo un iCloud ļauj to izveidot konta drošības iestatījumos.
+703|Outlook un Hotmail šeit vēl nevar lasīt, jo Microsoft prasa savu pierakstīšanos.
+704|Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē.
+705|Adrese vai lietotnes parole netika pieņemta.
+706|Tavu e-pastu nevar sasniegt. Pārbaudi interneta savienojumu un pasta serveri.
+707|Šeit nav e-pastu.
+708|Atbildēt
+709|Pārbaudīt vēlreiz
+710|Atvienot šo e-pastu

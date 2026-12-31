@@ -516,7 +516,7 @@
   "videoTooBig": "See video on üle 14 MB. Vali lühem või lõika seda enne videoredaktoris.",
   "legalNotice": "Juriidiline teave",
   "legalOperator": "CollabRaterit haldab B².",
-  "emailNote": "Siit algab e-kiri sinu enda kontol. Kontrollid ja saadad selle seal. CollabRater ei näe kunagi sinu postkasti.",
+  "emailNote": "Siit algab e-kiri sinu enda kontol. Kontrollid ja saadad selle seal.",
   "emailTo": "Saaja",
   "emailSubject": "Teema",
   "emailWords": "Sõnum",
@@ -674,5 +674,17 @@
   "askVoice": "Hääl, {language}, on {all} MB. Kas laadida kohe alla?",
   "siteBlocked": "CollabRater ei ava täiskasvanute saite.",
   "lockBackups": "Lukusta varukoopiad parooliga",
-  "backupOpen": "Ilma paroolita saab faili lugeda igaüks, kelle käes see on."
+  "backupOpen": "Ilma paroolita saab faili lugeda igaüks, kelle käes see on.",
+  "mailRead": "Loe minu e-kirju",
+  "mailPassword": "Rakenduse parool",
+  "mailServer": "Meiliserver",
+  "mailNote": "Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes.",
+  "mailMicrosoft": "Outlooki ja Hotmaili ei saa siin veel lugeda, sest Microsoft nõuab oma sisselogimist.",
+  "mailPrivate": "Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi.",
+  "mailRefused": "Aadressi või rakenduse parooli ei võetud vastu.",
+  "mailOffline": "Sinu e-postiga ei saa ühendust. Kontrolli internetiühendust ja meiliserverit.",
+  "mailEmpty": "Siin pole e-kirju.",
+  "mailReply": "Vasta",
+  "mailCheck": "Kontrolli uuesti",
+  "mailStop": "Katkesta selle e-posti ühendus"
 }

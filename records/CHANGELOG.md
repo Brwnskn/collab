@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- DRAFT, branch draft-8-saving: read your own inbox in the app, of any company with IMAP and an app password. Outlook and Hotmail are missing. An AI sees an email only when the user adds it. Help and the privacy statement say so in 33 languages. NOT run in the app yet.
 - On Android the app understands speech in all 33 languages without a key. NOT run in the app yet. Two more ears are in every copy (about 460 MB), and each is only copied out on the device when its language is used. WORLD_EAR=0 leaves them out.
 - Hindi is written in Hindi letters: tools/make_world.py. Bengali has an ear of its own. Traditional Chinese comes from OpenCC's word lists.
 - Help says so in 33 languages.

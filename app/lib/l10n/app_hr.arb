@@ -516,7 +516,7 @@
   "videoTooBig": "Ovaj videozapis ima više od 14 MB. Odaberi kraći ili ga najprije skrati u uređivaču videa.",
   "legalNotice": "Pravne informacije",
   "legalOperator": "CollabRater vodi B².",
-  "emailNote": "Ovdje počinje e-poruka na tvojem računu. Ondje je provjeriš i pošalješ. CollabRater nikad ne vidi tvoj sandučić.",
+  "emailNote": "Ovdje počinje e-poruka na tvojem računu. Ondje je provjeriš i pošalješ.",
   "emailTo": "Prima",
   "emailSubject": "Predmet",
   "emailWords": "Poruka",
@@ -674,5 +674,17 @@
   "askVoice": "Glas za {language} ima {all} MB. Preuzeti sada?",
   "siteBlocked": "CollabRater ne otvara stranice za odrasle.",
   "lockBackups": "Zaključaj sigurnosne kopije lozinkom",
-  "backupOpen": "Bez lozinke datoteku može pročitati svatko tko je ima."
+  "backupOpen": "Bez lozinke datoteku može pročitati svatko tko je ima.",
+  "mailRead": "Čitaj moju e-poštu",
+  "mailPassword": "Lozinka za aplikaciju",
+  "mailServer": "Poslužitelj e-pošte",
+  "mailNote": "Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa.",
+  "mailMicrosoft": "Outlook i Hotmail ovdje se još ne mogu čitati jer Microsoft traži vlastitu prijavu.",
+  "mailPrivate": "Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.",
+  "mailRefused": "Adresa ili lozinka za aplikaciju nije prihvaćena.",
+  "mailOffline": "Tvoja e-pošta nije dostupna. Provjeri internetsku vezu i poslužitelj e-pošte.",
+  "mailEmpty": "Ovdje nema e-pošte.",
+  "mailReply": "Odgovori",
+  "mailCheck": "Provjeri ponovno",
+  "mailStop": "Odspoji ovu e-poštu"
 }

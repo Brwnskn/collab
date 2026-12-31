@@ -524,7 +524,7 @@
 536|Toto video má přes 14 MB. Vyber kratší, nebo ho nejdřív zkrať v editoru videa.
 537|Právní informace
 538|CollabRater provozuje B².
-540|Tady začíná e-mail ve tvém vlastním účtu. Tam ho zkontroluješ a odešleš. CollabRater tvoji schránku nikdy nevidí.
+540|Tady začíná e-mail ve tvém vlastním účtu. Tam ho zkontroluješ a odešleš.
 541|Komu
 542|Předmět
 543|Zpráva
@@ -691,3 +691,15 @@
 696|CollabRater neotevírá stránky pro dospělé.
 697|Zamykat zálohy heslem
 698|Bez hesla si soubor může přečíst každý, kdo ho má.
+699|Číst moje e-maily
+700|Heslo pro aplikaci
+701|Poštovní server
+702|Zadej svou e-mailovou adresu a heslo pro aplikaci, ne své běžné heslo. V Gmailu, Yahoo a iCloudu si ho vytvoříš v nastavení zabezpečení účtu.
+703|Outlook a Hotmail tu zatím číst nejde, protože Microsoft vyžaduje vlastní přihlášení.
+704|Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění.
+705|Adresa nebo heslo pro aplikaci nebyly přijaty.
+706|K tvému e-mailu se nelze připojit. Zkontroluj internet a poštovní server.
+707|Nejsou tu žádné e-maily.
+708|Odpovědět
+709|Zkontrolovat znovu
+710|Odpojit tento e-mail

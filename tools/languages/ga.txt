@@ -524,7 +524,7 @@
 536|Tá an físeán seo níos mó ná 14 MB. Roghnaigh ceann níos giorra, nó gearr san eagarthóir físe ar dtús é.
 537|Fógra dlíthiúil
 538|B² a ritheann CollabRater.
-540|Tosaíonn sé seo ríomhphost i do chuntas féin. Seiceálann tú agus seolann tú ansin é. Ní fheiceann CollabRater do bhosca isteach riamh.
+540|Tosaíonn sé seo ríomhphost i do chuntas féin. Seiceálann tú agus seolann tú ansin é.
 541|Chuig
 542|Ábhar
 543|Teachtaireacht
@@ -691,3 +691,15 @@
 696|Ní osclaíonn CollabRater suíomhanna do dhaoine fásta.
 697|Cuir glas ar chúltacaí le pasfhocal
 698|Gan pasfhocal, is féidir le duine ar bith a bhfuil an comhad aige é a léamh.
+699|Léigh mo ríomhphost
+700|Pasfhocal aipe
+701|Freastalaí ríomhphoist
+702|Cuir isteach do sheoladh ríomhphoist agus pasfhocal aipe, ní do ghnáthphasfhocal. Ligeann Gmail, Yahoo agus iCloud duit ceann a dhéanamh i socruithe slándála do chuntais.
+703|Ní féidir Outlook ná Hotmail a léamh anseo fós, mar éilíonn Microsoft a shíniú isteach féin.
+704|Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist.
+705|Níor glacadh leis an seoladh ná leis an bpasfhocal aipe.
+706|Ní féidir teacht ar do ríomhphost. Seiceáil do nasc idirlín agus an freastalaí ríomhphoist.
+707|Níl aon ríomhphost anseo.
+708|Freagair
+709|Seiceáil arís
+710|Dícheangail an ríomhphost seo

@@ -516,7 +516,7 @@
   "videoTooBig": "Tá an físeán seo níos mó ná 14 MB. Roghnaigh ceann níos giorra, nó gearr san eagarthóir físe ar dtús é.",
   "legalNotice": "Fógra dlíthiúil",
   "legalOperator": "B² a ritheann CollabRater.",
-  "emailNote": "Tosaíonn sé seo ríomhphost i do chuntas féin. Seiceálann tú agus seolann tú ansin é. Ní fheiceann CollabRater do bhosca isteach riamh.",
+  "emailNote": "Tosaíonn sé seo ríomhphost i do chuntas féin. Seiceálann tú agus seolann tú ansin é.",
   "emailTo": "Chuig",
   "emailSubject": "Ábhar",
   "emailWords": "Teachtaireacht",
@@ -674,5 +674,17 @@
   "askVoice": "Tá {all} MB sa ghuth do {language}. Íoslódáil anois?",
   "siteBlocked": "Ní osclaíonn CollabRater suíomhanna do dhaoine fásta.",
   "lockBackups": "Cuir glas ar chúltacaí le pasfhocal",
-  "backupOpen": "Gan pasfhocal, is féidir le duine ar bith a bhfuil an comhad aige é a léamh."
+  "backupOpen": "Gan pasfhocal, is féidir le duine ar bith a bhfuil an comhad aige é a léamh.",
+  "mailRead": "Léigh mo ríomhphost",
+  "mailPassword": "Pasfhocal aipe",
+  "mailServer": "Freastalaí ríomhphoist",
+  "mailNote": "Cuir isteach do sheoladh ríomhphoist agus pasfhocal aipe, ní do ghnáthphasfhocal. Ligeann Gmail, Yahoo agus iCloud duit ceann a dhéanamh i socruithe slándála do chuntais.",
+  "mailMicrosoft": "Ní féidir Outlook ná Hotmail a léamh anseo fós, mar éilíonn Microsoft a shíniú isteach féin.",
+  "mailPrivate": "Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist.",
+  "mailRefused": "Níor glacadh leis an seoladh ná leis an bpasfhocal aipe.",
+  "mailOffline": "Ní féidir teacht ar do ríomhphost. Seiceáil do nasc idirlín agus an freastalaí ríomhphoist.",
+  "mailEmpty": "Níl aon ríomhphost anseo.",
+  "mailReply": "Freagair",
+  "mailCheck": "Seiceáil arís",
+  "mailStop": "Dícheangail an ríomhphost seo"
 }

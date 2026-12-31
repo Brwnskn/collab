@@ -50,6 +50,8 @@ Messages are checked for threats, harm to children, danger to life and signs tha
 If you speak instead of typing, your voice is turned into text. On Android, CollabRater does this by itself on your device, and the sound never leaves it. On other devices, the service of the device’s maker does it, such as Microsoft or Apple, and it may send the sound to that company. When CollabRater reads answers aloud with its own voice, the sound is made on your device. We never record or keep your voice.
 ## Video calls
 A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B².
+## Read my email
+Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox.
 ## Cloud storage
 If you save a backup to a cloud service, that company runs the storage under its own terms and prices. The file is locked with your password before it leaves the app.
 ## Your choices

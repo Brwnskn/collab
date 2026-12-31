@@ -372,7 +372,10 @@ AI čitaju samo riječi iz te datoteke. Ne mogu pregledavati tvoj račun ni išt
 3. Dodirni Moja aplikacija za e-poštu, Gmail ili Outlook. Ondje se otvara nova e-poruka s tvojim riječima.
 4. Provjeri je i pošalji odande.
 Da gotov rad pošalješ e-poštom, dodirni strelicu za preuzimanje pokraj njega, a zatim Pošalji e-poštom. U uređivaču je to u izborniku s tri točke. Dugačak se rad kopira, pa ga zalijepi u e-poruku. Da ga pošalješ kao datoteku Word ili PDF, najprije spremi datoteku pa je priloži e-poruci.
-CollabRater se nikad ne prijavljuje u tvoju e-poštu i nikad ne vidi tvoj sandučić. AI ne mogu čitati ni slati e-poštu.
+## Čitaj moju e-poštu
+Otvori izbornik, dodirni Alati, a zatim E-pošta → Čitaj moju e-poštu.
+Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa. Outlook i Hotmail ovdje se još ne mogu čitati jer Microsoft traži vlastitu prijavu.
+Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.
 
 # Rad s kodom
 ## Zatraži kod

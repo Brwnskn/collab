@@ -524,7 +524,7 @@
 536|See video on üle 14 MB. Vali lühem või lõika seda enne videoredaktoris.
 537|Juriidiline teave
 538|CollabRaterit haldab B².
-540|Siit algab e-kiri sinu enda kontol. Kontrollid ja saadad selle seal. CollabRater ei näe kunagi sinu postkasti.
+540|Siit algab e-kiri sinu enda kontol. Kontrollid ja saadad selle seal.
 541|Saaja
 542|Teema
 543|Sõnum
@@ -691,3 +691,15 @@
 696|CollabRater ei ava täiskasvanute saite.
 697|Lukusta varukoopiad parooliga
 698|Ilma paroolita saab faili lugeda igaüks, kelle käes see on.
+699|Loe minu e-kirju
+700|Rakenduse parool
+701|Meiliserver
+702|Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes.
+703|Outlooki ja Hotmaili ei saa siin veel lugeda, sest Microsoft nõuab oma sisselogimist.
+704|Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi.
+705|Aadressi või rakenduse parooli ei võetud vastu.
+706|Sinu e-postiga ei saa ühendust. Kontrolli internetiühendust ja meiliserverit.
+707|Siin pole e-kirju.
+708|Vasta
+709|Kontrolli uuesti
+710|Katkesta selle e-posti ühendus

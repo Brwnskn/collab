@@ -516,7 +516,7 @@
   "videoTooBig": "Ten film ma ponad 14 MB. Wybierz krótszy albo najpierw przytnij go w edytorze wideo.",
   "legalNotice": "Informacja prawna",
   "legalOperator": "CollabRater jest prowadzony przez B².",
-  "emailNote": "Tu zaczyna się e-mail na twoim własnym koncie. Tam go sprawdzasz i wysyłasz. CollabRater nigdy nie widzi twojej skrzynki.",
+  "emailNote": "Tu zaczyna się e-mail na twoim własnym koncie. Tam go sprawdzasz i wysyłasz.",
   "emailTo": "Do",
   "emailSubject": "Temat",
   "emailWords": "Wiadomość",
@@ -674,5 +674,17 @@
   "askVoice": "Głos dla języka {language} zajmuje {all} MB. Pobrać teraz?",
   "siteBlocked": "CollabRater nie otwiera stron dla dorosłych.",
   "lockBackups": "Blokuj kopie zapasowe hasłem",
-  "backupOpen": "Bez hasła plik może przeczytać każdy, kto go ma."
+  "backupOpen": "Bez hasła plik może przeczytać każdy, kto go ma.",
+  "mailRead": "Czytaj moje e-maile",
+  "mailPassword": "Hasło aplikacji",
+  "mailServer": "Serwer poczty",
+  "mailNote": "Wpisz swój adres e-mail i hasło aplikacji, a nie zwykłe hasło. Gmail, Yahoo i iCloud pozwalają utworzyć je w ustawieniach zabezpieczeń konta.",
+  "mailMicrosoft": "Outlooka i Hotmaila nie można tu jeszcze czytać, bo Microsoft wymaga własnego logowania.",
+  "mailPrivate": "Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce.",
+  "mailRefused": "Adres lub hasło aplikacji nie zostały przyjęte.",
+  "mailOffline": "Nie można połączyć się z twoją pocztą. Sprawdź połączenie z internetem i serwer poczty.",
+  "mailEmpty": "Nie ma tu e-maili.",
+  "mailReply": "Odpowiedz",
+  "mailCheck": "Sprawdź ponownie",
+  "mailStop": "Odłącz ten e-mail"
 }

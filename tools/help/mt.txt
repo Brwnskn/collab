@@ -371,7 +371,10 @@ L-IA jaqraw biss il-kliem ta’ dak il-fajl. Ma jistgħux jaraw x’hemm fil-kon
 3. Agħfas L-app tal-email tiegħi, Gmail jew Outlook. Tinfetaħ email ġdida hemm bi kliemek fiha.
 4. Iċċekkjaha u ibgħatha minn hemm.
 Biex tibgħat xogħol lest bl-email, agħfas il-vleġġa tat-tniżżil ħdejh, imbagħad Ibgħat bl-email. Fl-editur dan jinsab fil-menu bit-tliet tikek. Xogħol twil jiġi kkopjat, għalhekk waħħlu fl-email. Biex tibagħtu bħala fajl Word jew PDF, l-ewwel żomm il-fajl, imbagħad ehmżu mal-email.
-CollabRater qatt ma jidħol fl-email tiegħek u qatt ma jara l-kaxxa tal-posta tiegħek. L-IA ma jistgħux jaqraw jew jibagħtu email.
+## Aqra l-emails tiegħi
+Iftaħ il-menu, agħfas Għodod, imbagħad Email → Aqra l-emails tiegħi.
+Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password normali tiegħek. Gmail, Yahoo u iCloud iħalluk toħloq waħda fis-settings tas-sigurtà tal-kont tiegħek. Outlook u Hotmail għadhom ma jistgħux jinqraw hawn, għax Microsoft trid is-sign-in tagħha stess.
+L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek.
 
 # Xogħol bil-kodiċi
 ## Itlob kodiċi

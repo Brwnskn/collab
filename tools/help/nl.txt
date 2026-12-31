@@ -372,7 +372,10 @@ De AI’s lezen alleen de woorden in dat bestand. Ze kunnen niet in je account r
 3. Tik op Mijn e-mailapp, Gmail of Outlook. Daar opent een nieuwe e-mail met jouw woorden erin.
 4. Controleer de e-mail en verstuur die daar.
 Wil je voltooid werk mailen, tik dan op de downloadpijl ernaast en daarna op Per e-mail versturen. In de editor staat dit in het menu met de drie puntjes. Lang werk wordt gekopieerd, dus plak het in de e-mail. Wil je het als Word- of PDF-bestand sturen, sla het bestand dan eerst op en voeg het toe aan je e-mail.
-CollabRater logt nooit in op je e-mail en ziet nooit je inbox. De AI’s kunnen geen e-mail lezen of versturen.
+## Mijn e-mail lezen
+Open het menu, tik op Hulpmiddelen en daarna op E-mail → Mijn e-mail lezen.
+Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmail, Yahoo en iCloud maak je er een in de beveiligingsinstellingen van je account. Outlook en Hotmail kun je hier nog niet lezen, omdat Microsoft een eigen aanmelding wil.
+Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox.
 
 # Werken met code
 ## Om code vragen

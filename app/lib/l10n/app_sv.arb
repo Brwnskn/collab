@@ -516,7 +516,7 @@
   "videoTooBig": "Videon är större än 14 MB. Välj en kortare, eller klipp den först i videoredigeraren.",
   "legalNotice": "Juridisk information",
   "legalOperator": "CollabRater drivs av B².",
-  "emailNote": "Det här påbörjar ett e-postmeddelande i ditt eget konto. Du kontrollerar och skickar det där. CollabRater ser aldrig din inkorg.",
+  "emailNote": "Det här påbörjar ett e-postmeddelande i ditt eget konto. Du kontrollerar och skickar det där.",
   "emailTo": "Till",
   "emailSubject": "Ämne",
   "emailWords": "Meddelande",
@@ -674,5 +674,17 @@
   "askVoice": "Rösten för {language} är {all} MB. Hämta den nu?",
   "siteBlocked": "CollabRater öppnar inte webbplatser för vuxna.",
   "lockBackups": "Lås säkerhetskopior med lösenord",
-  "backupOpen": "Utan lösenord kan alla som har filen läsa den."
+  "backupOpen": "Utan lösenord kan alla som har filen läsa den.",
+  "mailRead": "Läs min e-post",
+  "mailPassword": "Applösenord",
+  "mailServer": "E-postserver",
+  "mailNote": "Skriv din e-postadress och ett applösenord, inte ditt vanliga lösenord. Gmail, Yahoo och iCloud låter dig skapa ett i kontots säkerhetsinställningar.",
+  "mailMicrosoft": "Outlook och Hotmail kan inte läsas här än, eftersom Microsoft kräver sin egen inloggning.",
+  "mailPrivate": "Din enhet pratar direkt med ditt e-postföretag, och B² ser inget av det. Lösenordet stannar låst på den här enheten och finns inte i någon säkerhetskopia. AI:erna ser ett mejl bara när du lägger till det i ett meddelande. Att läsa här ändrar inget i din brevlåda.",
+  "mailRefused": "Adressen eller applösenordet godkändes inte.",
+  "mailOffline": "Din e-post går inte att nå. Kontrollera internetanslutningen och e-postservern.",
+  "mailEmpty": "Det finns ingen e-post här.",
+  "mailReply": "Svara",
+  "mailCheck": "Kontrollera igen",
+  "mailStop": "Koppla från den här e-posten"
 }

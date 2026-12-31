@@ -516,7 +516,7 @@
   "videoTooBig": "Tämä video on yli 14 Mt. Valitse lyhyempi tai leikkaa sitä ensin videoeditorissa.",
   "legalNotice": "Oikeudelliset tiedot",
   "legalOperator": "CollabRateria ylläpitää B².",
-  "emailNote": "Tämä aloittaa sähköpostin omalla tililläsi. Tarkistat ja lähetät sen siellä. CollabRater ei koskaan näe postilaatikkoasi.",
+  "emailNote": "Tämä aloittaa sähköpostin omalla tililläsi. Tarkistat ja lähetät sen siellä.",
   "emailTo": "Vastaanottaja",
   "emailSubject": "Aihe",
   "emailWords": "Viesti",
@@ -674,5 +674,17 @@
   "askVoice": "Ääni, {language}, on {all} Mt. Ladataanko se nyt?",
   "siteBlocked": "CollabRater ei avaa aikuisviihdesivustoja.",
   "lockBackups": "Lukitse varmuuskopiot salasanalla",
-  "backupOpen": "Ilman salasanaa kuka tahansa, jolla on tiedosto, voi lukea sen."
+  "backupOpen": "Ilman salasanaa kuka tahansa, jolla on tiedosto, voi lukea sen.",
+  "mailRead": "Lue sähköpostini",
+  "mailPassword": "Sovellussalasana",
+  "mailServer": "Sähköpostipalvelin",
+  "mailNote": "Anna sähköpostiosoitteesi ja sovellussalasana, ei tavallista salasanaasi. Gmailissa, Yahoossa ja iCloudissa voit luoda sen tilisi suojausasetuksissa.",
+  "mailMicrosoft": "Outlookia ja Hotmailia ei voi vielä lukea täällä, koska Microsoft vaatii oman kirjautumisensa.",
+  "mailPrivate": "Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi.",
+  "mailRefused": "Osoitetta tai sovellussalasanaa ei hyväksytty.",
+  "mailOffline": "Sähköpostiisi ei saada yhteyttä. Tarkista internetyhteys ja sähköpostipalvelin.",
+  "mailEmpty": "Täällä ei ole sähköposteja.",
+  "mailReply": "Vastaa",
+  "mailCheck": "Tarkista uudelleen",
+  "mailStop": "Katkaise tämän sähköpostin yhteys"
 }

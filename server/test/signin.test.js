@@ -275,7 +275,7 @@ test('LIST-29 LIST-31 the website is indigo and links to the terms and the priva
   for (const part of ['terms', 'privacy', 'notice']) assert.ok((await at('index.html')).includes(`/legal.html#${part}`));
   for (const code of Object.keys(JSON.parse(await at('words/languages.json')))) {
     const legal = JSON.parse(await at(`words/legal_${code}.json`));
-    assert.ok(legal.terms.length === 17 && legal.privacy.length === 10 && legal.address.length > 2, code);
+    assert.ok(legal.terms.length === 17 && legal.privacy.length === 11 && legal.address.length > 2, code);
   }
 });
 

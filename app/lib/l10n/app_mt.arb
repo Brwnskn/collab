@@ -516,7 +516,7 @@
   "videoTooBig": "Dan il-vidjow huwa akbar minn 14 MB. Agħżel wieħed iqsar, jew l-ewwel aqtgħu fl-editur tal-vidjow.",
   "legalNotice": "Avviż legali",
   "legalOperator": "CollabRater jitmexxa minn B².",
-  "emailNote": "Hawn tibda email fil-kont tiegħek stess. Tiċċekkjaha u tibgħatha minn hemm. CollabRater qatt ma jara l-inbox tiegħek.",
+  "emailNote": "Hawn tibda email fil-kont tiegħek stess. Tiċċekkjaha u tibgħatha minn hemm.",
   "emailTo": "Lil",
   "emailSubject": "Suġġett",
   "emailWords": "Messaġġ",
@@ -674,5 +674,17 @@
   "askVoice": "Il-vuċi għal {language} hija {all} MB. Tniżżilha issa?",
   "siteBlocked": "CollabRater ma jiftaħx siti għall-adulti.",
   "lockBackups": "Illokkja l-backups b’password",
-  "backupOpen": "Mingħajr password, kull min għandu l-fajl jista’ jaqrah."
+  "backupOpen": "Mingħajr password, kull min għandu l-fajl jista’ jaqrah.",
+  "mailRead": "Aqra l-emails tiegħi",
+  "mailPassword": "Password tal-app",
+  "mailServer": "Server tal-posta",
+  "mailNote": "Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password normali tiegħek. Gmail, Yahoo u iCloud iħalluk toħloq waħda fis-settings tas-sigurtà tal-kont tiegħek.",
+  "mailMicrosoft": "Outlook u Hotmail għadhom ma jistgħux jinqraw hawn, għax Microsoft trid is-sign-in tagħha stess.",
+  "mailPrivate": "L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek.",
+  "mailRefused": "L-indirizz jew il-password tal-app ma ġewx aċċettati.",
+  "mailOffline": "L-email tiegħek ma tistax tintlaħaq. Iċċekkja l-konnessjoni tal-internet u s-server tal-posta.",
+  "mailEmpty": "M’hawnx emails hawn.",
+  "mailReply": "Irrispondi",
+  "mailCheck": "Erġa’ ċċekkja",
+  "mailStop": "Aqta’ din l-email"
 }

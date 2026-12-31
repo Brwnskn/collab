@@ -516,7 +516,7 @@
   "videoTooBig": "此影片超過 14 MB。請選擇更短的，或先在影片編輯器中剪短。",
   "legalNotice": "法律宣告",
   "legalOperator": "CollabRater 由 B² 營運。",
-  "emailNote": "這會在你自己的帳戶中開始寫郵件，由你在那裡檢查並傳送。CollabRater 從不檢視你的收件箱。",
+  "emailNote": "這會在你自己的帳戶中開始寫郵件，由你在那裡檢查並傳送。",
   "emailTo": "收件人",
   "emailSubject": "主題",
   "emailWords": "內容",
@@ -674,5 +674,17 @@
   "askVoice": "{language}的語音有 {all} MB。現在下載嗎？",
   "siteBlocked": "CollabRater 不會開啟成人網站。",
   "lockBackups": "用密碼鎖定備份",
-  "backupOpen": "沒有密碼時，任何拿到檔案的人都能讀取它。"
+  "backupOpen": "沒有密碼時，任何拿到檔案的人都能讀取它。",
+  "mailRead": "閱讀我的郵件",
+  "mailPassword": "應用程式專用密碼",
+  "mailServer": "郵件伺服器",
+  "mailNote": "輸入你的電子郵件地址和應用程式專用密碼，而不是平時的密碼。Gmail、Yahoo 和 iCloud 可以在帳戶的安全性設定中建立它。",
+  "mailMicrosoft": "Outlook 和 Hotmail 目前還不能在這裡閱讀，因為 Microsoft 要求使用自己的登入方式。",
+  "mailPrivate": "你的裝置直接與你的郵件公司通訊，B² 什麼都看不到。密碼鎖定保存在此裝置上，不在備份中。只有當你把郵件加入訊息時，AI 才能看到它。在這裡閱讀不會改變你信箱中的任何內容。",
+  "mailRefused": "電子郵件地址或應用程式專用密碼未被接受。",
+  "mailOffline": "無法連線到你的信箱。請檢查網路連線和郵件伺服器。",
+  "mailEmpty": "這裡沒有郵件。",
+  "mailReply": "回覆",
+  "mailCheck": "再次檢查",
+  "mailStop": "中斷此信箱的連線"
 }

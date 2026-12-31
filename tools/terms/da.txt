@@ -50,6 +50,8 @@ Beskeder bliver tjekket for trusler, skade på børn, livsfare og tegn på, at b
 Hvis du taler i stedet for at skrive, bliver din stemme lavet om til tekst. På Android gør CollabRater det selv på din enhed, og lyden forlader den aldrig. På andre enheder gør producentens tjeneste det, for eksempel Microsoft eller Apple, og den sender måske lyden til det firma. Når CollabRater læser svar op med sin egen stemme, bliver lyden lavet på din enhed. Vi optager eller gemmer aldrig din stemme.
 ## Videoopkald
 Et videoopkald foregår i den tjeneste, du vælger, for eksempel Google Meet, Microsoft Teams eller Zoom. Det firma modtager opkaldet og følger sin egen privatlivspolitik. Opkaldet går aldrig gennem B².
+## Læs mine e-mails
+Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse.
 ## Lagring i skyen
 Hvis du gemmer en sikkerhedskopi i en skytjeneste, står det firma for lagringen efter sine egne vilkår og priser. Filen bliver låst med din adgangskode, før den forlader appen.
 ## Dine valg

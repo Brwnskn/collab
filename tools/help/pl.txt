@@ -372,7 +372,10 @@ AI czytają tylko słowa z tego pliku. Nie mogą przeglądać twojego konta ani 
 3. Dotknij Moja aplikacja pocztowa, Gmail lub Outlook. Otworzy się tam nowy e-mail z twoimi słowami.
 4. Sprawdź go i wyślij stamtąd.
 Aby wysłać gotową pracę e-mailem, dotknij strzałki pobierania obok niej, a potem Wyślij e-mailem. W edytorze jest to w menu z trzema kropkami. Długa praca jest kopiowana, więc wklej ją do e-maila. Aby wysłać ją jako plik Word lub PDF, najpierw zapisz plik, a potem dołącz go do e-maila.
-CollabRater nigdy nie loguje się do twojej poczty i nigdy nie widzi twojej skrzynki. AI nie mogą czytać ani wysyłać e-maili.
+## Czytaj moje e-maile
+Otwórz menu, dotknij Narzędzia, a potem E-mail → Czytaj moje e-maile.
+Wpisz swój adres e-mail i hasło aplikacji, a nie zwykłe hasło. Gmail, Yahoo i iCloud pozwalają utworzyć je w ustawieniach zabezpieczeń konta. Outlooka i Hotmaila nie można tu jeszcze czytać, bo Microsoft wymaga własnego logowania.
+Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce.
 
 # Praca z kodem
 ## Prośba o kod

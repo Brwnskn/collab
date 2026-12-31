@@ -524,7 +524,7 @@
 536|Ten film ma ponad 14 MB. Wybierz krótszy albo najpierw przytnij go w edytorze wideo.
 537|Informacja prawna
 538|CollabRater jest prowadzony przez B².
-540|Tu zaczyna się e-mail na twoim własnym koncie. Tam go sprawdzasz i wysyłasz. CollabRater nigdy nie widzi twojej skrzynki.
+540|Tu zaczyna się e-mail na twoim własnym koncie. Tam go sprawdzasz i wysyłasz.
 541|Do
 542|Temat
 543|Wiadomość
@@ -691,3 +691,15 @@
 696|CollabRater nie otwiera stron dla dorosłych.
 697|Blokuj kopie zapasowe hasłem
 698|Bez hasła plik może przeczytać każdy, kto go ma.
+699|Czytaj moje e-maile
+700|Hasło aplikacji
+701|Serwer poczty
+702|Wpisz swój adres e-mail i hasło aplikacji, a nie zwykłe hasło. Gmail, Yahoo i iCloud pozwalają utworzyć je w ustawieniach zabezpieczeń konta.
+703|Outlooka i Hotmaila nie można tu jeszcze czytać, bo Microsoft wymaga własnego logowania.
+704|Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce.
+705|Adres lub hasło aplikacji nie zostały przyjęte.
+706|Nie można połączyć się z twoją pocztą. Sprawdź połączenie z internetem i serwer poczty.
+707|Nie ma tu e-maili.
+708|Odpowiedz
+709|Sprawdź ponownie
+710|Odłącz ten e-mail

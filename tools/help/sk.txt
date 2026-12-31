@@ -372,7 +372,10 @@ AI čítajú iba slová v tom súbore. Nemôžu prezerať tvoj účet ani v ňom
 3. Ťukni na Moja e-mailová aplikácia, Gmail alebo Outlook. Tam sa otvorí nový e-mail s tvojimi slovami.
 4. Skontroluj ho a odošli odtiaľ.
 Ak chceš poslať hotovú prácu e-mailom, ťukni na šípku sťahovania vedľa nej a potom na Poslať e-mailom. V editore je to v ponuke s tromi bodkami. Dlhá práca sa skopíruje, takže ju do e-mailu vlož. Ak ju chceš poslať ako súbor Word alebo PDF, najprv súbor ulož a potom ho prilož k e-mailu.
-CollabRater sa do tvojho e-mailu nikdy neprihlasuje a nikdy nevidí tvoju schránku. AI nemôžu e-maily čítať ani posielať.
+## Čítať moje e-maily
+Otvor ponuku, ťukni na Nástroje a potom na E-mail → Čítať moje e-maily.
+Zadaj svoju e-mailovú adresu a heslo pre aplikáciu, nie svoje bežné heslo. V Gmaile, Yahoo a iCloude si ho vytvoríš v nastaveniach zabezpečenia účtu. Outlook a Hotmail sa tu zatiaľ nedajú čítať, pretože Microsoft vyžaduje vlastné prihlásenie.
+Tvoje zariadenie hovorí priamo s tvojou e-mailovou spoločnosťou a B² z toho nič nevidí. Heslo zostáva zamknuté v tomto zariadení a nie je v zálohe. AI vidia e-mail, len keď ho pridáš k správe. Čítanie tu v tvojej schránke nič nezmení.
 
 # Práca s kódom
 ## Žiadosť o kód

@@ -524,7 +524,7 @@
 536|Videoen er over 14 MB. Vælg en kortere, eller klip den først i videoeditoren.
 537|Juridiske oplysninger
 538|CollabRater drives af B².
-540|Det her begynder en e-mail på din egen konto. Du tjekker og sender den dér. CollabRater ser aldrig din indbakke.
+540|Det her begynder en e-mail på din egen konto. Du tjekker og sender den dér.
 541|Til
 542|Emne
 543|Besked
@@ -691,3 +691,15 @@
 696|CollabRater åbner ikke sider for voksne.
 697|Lås sikkerhedskopier med en adgangskode
 698|Uden adgangskode kan alle, der har filen, læse den.
+699|Læs mine e-mails
+700|App-adgangskode
+701|Mailserver
+702|Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. Gmail, Yahoo og iCloud lader dig lave en i kontoens sikkerhedsindstillinger.
+703|Outlook og Hotmail kan ikke læses her endnu, fordi Microsoft kræver sit eget login.
+704|Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse.
+705|Adressen eller app-adgangskoden blev ikke godkendt.
+706|Din e-mail kan ikke nås. Tjek din internetforbindelse og mailserveren.
+707|Der er ingen e-mails her.
+708|Svar
+709|Tjek igen
+710|Afbryd denne e-mail

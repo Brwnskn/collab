@@ -16,6 +16,7 @@ import 'package:collabrater/connections.dart';
 import 'package:collabrater/media.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
+import 'package:collabrater/mail.dart' show MailAccount;
 import 'package:collabrater/languages.dart';
 import 'package:collabrater/linux.dart';
 import 'package:collabrater/relay.dart';
@@ -37,7 +38,7 @@ import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:collabrater/windows.dart' show AiWindows, seatFont, tableSeats;
 import 'package:collabrater/workspace.dart';
-import 'package:cryptography/cryptography.dart' show Ed25519;
+import 'package:cryptography/cryptography.dart' show AesGcm, Ed25519, Hmac, Pbkdf2;
 import 'package:flutter/foundation.dart' show debugDefaultTargetPlatformOverride;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -1851,9 +1852,11 @@ void main() {
       final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
       await w.addKey('claude', 'secret-key-value');
       await w.send('hello', to: 'gpt-oss');
+      w.mail = const MailAccount('me@example.com', 'secret-mail-password', 'imap.example.com');
       final file = await w.backup('correct horse');
       final opened = jsonEncode(await Vault.openWithPassword(file, 'correct horse'));
       expect(opened, isNot(contains('secret-key-value')));
+      expect(opened, isNot(contains('secret-mail-password')));
       final other = await workspace();
       expect(await other.restoreBackup(file, 'correct horse'), greaterThan(0));
       expect(other.search('hello').length, 1);
@@ -2355,6 +2358,43 @@ void main() {
       final word = utf8.decode(ZipDecoder().decodeBytes(toWord([...blocks, ...cover])).findFile('word/document.xml')!.content);
       expect(word, contains('F97D14'));
       expect(utf8.decode((await tester.runAsync(() => toPdf(blocks)))!.sublist(0, 5)), '%PDF-');
+    });
+
+    testWidgets('LIST-70 the inbox says why it cannot be read, and keeps no password that does not work', (tester) async {
+      final kept = <MailAccount?>[], asked = <String>[];
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Scaffold(
+          body: InboxTool(
+            account: null,
+            onAccount: kept.add,
+            onUse: (_) {},
+            onReply: (_, _) {},
+            onClose: () {},
+            line: (server) async {
+              asked.add(server);
+              throw const SocketException('no internet');
+            },
+          ),
+        ),
+      ));
+      final t = T.of(tester.element(find.byType(InboxTool)));
+      Future<void> connect(String address) async {
+        await tester.enterText(find.byKey(const Key('mailAddress')), address);
+        await tester.enterText(find.byKey(const Key('mailPassword')), 'abcdefghijklmnop');
+        await tester.ensureVisible(find.byKey(const Key('mailConnect')));
+        await tester.tap(find.byKey(const Key('mailConnect')));
+        await tester.pumpAndSettle();
+      }
+
+      await connect('me@hotmail.com');
+      expect(find.text(t.mailMicrosoft), findsOneWidget);
+      expect(asked, isEmpty);
+      await connect('me@example.com');
+      expect(asked, ['imap.example.com']);
+      expect(find.text(t.mailOffline), findsOneWidget);
+      expect(kept, isEmpty);
     });
   });
 

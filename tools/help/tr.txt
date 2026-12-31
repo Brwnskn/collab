@@ -372,7 +372,10 @@ Yapay zekâlar yalnızca o dosyadaki kelimeleri okur. Hesabında gezinemez ve or
 3. E-posta uygulamam’a, Gmail’e veya Outlook’a dokun. Orada, içinde senin kelimelerin olan yeni bir e-posta açılır.
 4. Gözden geçir ve oradan gönder.
 Bitmiş bir işi e-postayla göndermek için yanındaki indirme okuna, sonra E-postayla gönder’e dokun. Düzenleyicide bu, üç nokta menüsündedir. Uzun işler kopyalanır, e-postaya yapıştırman gerekir. Word veya PDF dosyası olarak göndermek için önce dosyayı kaydet, sonra e-postaya ekle.
-CollabRater e-postana asla giriş yapmaz ve posta kutunu asla görmez. Yapay zekâlar e-posta okuyamaz veya gönderemez.
+## E-postalarımı oku
+Menüyü aç, Ek araçlar’a, sonra E-posta’ya dokun → E-postalarımı oku.
+E-posta adresini ve normal parolanı değil, bir uygulama parolasını gir. Gmail, Yahoo ve iCloud’da bunu hesabının güvenlik ayarlarında oluşturabilirsin. Outlook ve Hotmail burada henüz okunamıyor, çünkü Microsoft kendi oturum açma yöntemini istiyor.
+Cihazın doğrudan e-posta şirketinle konuşur ve B² bunun hiçbirini görmez. Parola bu cihazda kilitli kalır ve yedekte yer almaz. Yapay zekâlar bir e-postayı yalnızca sen onu bir mesaja eklediğinde görür. Burada okumak posta kutunda hiçbir şeyi değiştirmez.
 
 # Kodla çalışmak
 ## Kod iste

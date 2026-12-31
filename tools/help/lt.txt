@@ -372,7 +372,10 @@ DI skaito tik to failo žodžius. Jie negali naršyti tavo paskyros ar joje ko n
 3. Paliesk Mano el. pašto programėlė, Gmail arba Outlook. Ten atsidaro naujas laiškas su tavo žodžiais.
 4. Peržiūrėk jį ir išsiųsk iš ten.
 Kad baigtą darbą išsiųstum el. paštu, paliesk šalia esančią atsisiuntimo rodyklę, tada Siųsti el. paštu. Rengyklėje tai yra trijų taškų meniu. Ilgas darbas nukopijuojamas, todėl įklijuok jį į laišką. Kad išsiųstum kaip „Word“ ar PDF failą, pirmiausia išsaugok failą, tada pridėk jį prie laiško.
-CollabRater niekada neprisijungia prie tavo el. pašto ir niekada nemato tavo pašto dėžutės. DI negali skaityti ar siųsti el. laiškų.
+## Skaityti mano el. paštą
+Atidaryk meniu, paliesk Įrankiai, tada El. paštas → Skaityti mano el. paštą.
+Įvesk savo el. pašto adresą ir programos slaptažodį, ne įprastą slaptažodį. „Gmail“, „Yahoo“ ir „iCloud“ leidžia jį sukurti paskyros saugos nustatymuose. „Outlook“ ir „Hotmail“ čia dar negalima skaityti, nes „Microsoft“ reikalauja savo prisijungimo.
+Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje.
 
 # Darbas su kodu
 ## Paprašyk kodo

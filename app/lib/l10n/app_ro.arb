@@ -516,7 +516,7 @@
   "videoTooBig": "Videoclipul are peste 14 MB. Alege unul mai scurt sau taie-l mai întâi în editorul video.",
   "legalNotice": "Informații juridice",
   "legalOperator": "CollabRater este administrat de B².",
-  "emailNote": "De aici începi un e-mail în contul tău. Îl verifici și îl trimiți de acolo. CollabRater nu îți vede niciodată căsuța poștală.",
+  "emailNote": "De aici începi un e-mail în contul tău. Îl verifici și îl trimiți de acolo.",
   "emailTo": "Către",
   "emailSubject": "Subiect",
   "emailWords": "Mesaj",
@@ -674,5 +674,17 @@
   "askVoice": "Vocea pentru {language} are {all} MB. O descarci acum?",
   "siteBlocked": "CollabRater nu deschide site-uri pentru adulți.",
   "lockBackups": "Blochează copiile de rezervă cu parolă",
-  "backupOpen": "Fără parolă, oricine are fișierul îl poate citi."
+  "backupOpen": "Fără parolă, oricine are fișierul îl poate citi.",
+  "mailRead": "Citește e-mailurile mele",
+  "mailPassword": "Parolă de aplicație",
+  "mailServer": "Server de e-mail",
+  "mailNote": "Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului.",
+  "mailMicrosoft": "Outlook și Hotmail nu pot fi citite încă aici, pentru că Microsoft cere propria autentificare.",
+  "mailPrivate": "Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.",
+  "mailRefused": "Adresa sau parola de aplicație nu a fost acceptată.",
+  "mailOffline": "E-mailul tău nu poate fi accesat. Verifică conexiunea la internet și serverul de e-mail.",
+  "mailEmpty": "Nu există e-mailuri aici.",
+  "mailReply": "Răspunde",
+  "mailCheck": "Verifică din nou",
+  "mailStop": "Deconectează acest e-mail"
 }

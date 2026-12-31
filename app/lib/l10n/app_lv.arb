@@ -516,7 +516,7 @@
   "videoTooBig": "Šis video ir lielāks par 14 MB. Izvēlies īsāku vai vispirms apgriez to video redaktorā.",
   "legalNotice": "Juridiskā informācija",
   "legalOperator": "CollabRater uztur B².",
-  "emailNote": "Šeit tu sāc e-pastu savā kontā. Tur tu to pārbaudi un nosūti. CollabRater nekad neredz tavu pastkasti.",
+  "emailNote": "Šeit tu sāc e-pastu savā kontā. Tur tu to pārbaudi un nosūti.",
   "emailTo": "Kam",
   "emailSubject": "Temats",
   "emailWords": "Ziņa",
@@ -674,5 +674,17 @@
   "askVoice": "Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?",
   "siteBlocked": "CollabRater neatver pieaugušo vietnes.",
   "lockBackups": "Slēgt dublējumus ar paroli",
-  "backupOpen": "Bez paroles failu var izlasīt ikviens, kam tas ir."
+  "backupOpen": "Bez paroles failu var izlasīt ikviens, kam tas ir.",
+  "mailRead": "Lasīt manu e-pastu",
+  "mailPassword": "Lietotnes parole",
+  "mailServer": "Pasta serveris",
+  "mailNote": "Ievadi savu e-pasta adresi un lietotnes paroli, nevis parasto paroli. Gmail, Yahoo un iCloud ļauj to izveidot konta drošības iestatījumos.",
+  "mailMicrosoft": "Outlook un Hotmail šeit vēl nevar lasīt, jo Microsoft prasa savu pierakstīšanos.",
+  "mailPrivate": "Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē.",
+  "mailRefused": "Adrese vai lietotnes parole netika pieņemta.",
+  "mailOffline": "Tavu e-pastu nevar sasniegt. Pārbaudi interneta savienojumu un pasta serveri.",
+  "mailEmpty": "Šeit nav e-pastu.",
+  "mailReply": "Atbildēt",
+  "mailCheck": "Pārbaudīt vēlreiz",
+  "mailStop": "Atvienot šo e-pastu"
 }
