@@ -687,3 +687,4 @@
 692|Nóiméad amháin.
 693|Guth á íoslódáil, {language}: {got} as {all} MB.
 694|Níorbh fhéidir an guth a íoslódáil: {language}.
+695|Tá {all} MB sa ghuth do {language}. Íoslódáil anois?

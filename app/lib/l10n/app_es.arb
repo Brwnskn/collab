@@ -670,5 +670,6 @@
   "problemGone": "No se encuentra {ai}. Elige otra IA.",
   "talkFillers": "Mmm.;Un momento.",
   "gettingVoice": "Descargando la voz para {language}: {got} de {all} MB.",
-  "voiceFailed": "No se pudo descargar la voz para {language}."
+  "voiceFailed": "No se pudo descargar la voz para {language}.",
+  "askVoice": "La voz para {language} ocupa {all} MB. ¿Descargarla ahora?"
 }

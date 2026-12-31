@@ -1,3 +1,5 @@
+import 'dart:async' show unawaited;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' show DateFormat;
@@ -15,6 +17,7 @@ import 'setup.dart';
 import 'speech.dart';
 import 'tester.dart';
 import 'ui.dart' show showPanel;
+import 'voice.dart' show insideVoice;
 import 'workspace.dart';
 
 /// Inside the app the brand is black, so nobody takes it for one of the AIs. Indigo is only for the icon and the opening screen.
@@ -214,7 +217,9 @@ class _Shell extends StatelessWidget {
                     ),
                     child: Padding(
                       padding: const EdgeInsets.all(24),
-                      child: KeyedSubtree(key: ValueKey(session.step), child: _screen(context, t)),
+                      child: session.askLanguage && session.step != s.Step.loading
+                          ? _LanguagePage(session)
+                          : KeyedSubtree(key: ValueKey(session.step), child: _screen(context, t)),
                     ),
                   ),
                 ),
@@ -276,6 +281,46 @@ String _words(AppLocalizations t, ApiError e) => switch (e.name) {
     };
 
 /// A title, an optional sentence, any problem, then the rest of the screen.
+/// The very first page. The language is the device's own, or English where the app does not have that one, and the user can pick another
+/// before any voice is downloaded. How large a voice is, is said first.
+class _LanguagePage extends StatelessWidget {
+  const _LanguagePage(this.session);
+  final s.Session session;
+
+  void _on(String language) {
+    unawaited(insideVoice.get(language));
+    session.languageChosen();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    final code = languageOf(context), language = Localizations.localeOf(context).languageCode;
+    return FutureBuilder(
+      key: ValueKey(code),
+      future: insideVoice.toFetch(language),
+      builder: (context, size) {
+        final mb = size.data ?? 0;
+        return _Page(t.language, session: session, showError: false, children: [
+          DropdownButtonFormField<String>(
+            key: const Key('firstLanguage'),
+            isExpanded: true,
+            initialValue: code,
+            items: [for (final l in appLanguages.entries) DropdownMenuItem(value: l.key, child: Text(l.value))],
+            onChanged: (v) => session.setLanguage(v),
+          ),
+          if (mb > 0) ...[
+            Text(t.askVoice(appLanguages[code]!, '$mb')),
+            FilledButton(key: const Key('firstDownload'), onPressed: () => _on(language), child: Text(t.download)),
+            OutlinedButton(key: const Key('firstNext'), onPressed: session.languageChosen, child: Text(t.next)),
+          ] else
+            FilledButton(key: const Key('firstNext'), onPressed: size.connectionState == ConnectionState.done ? () => _on(language) : null, child: Text(t.next)),
+        ]);
+      },
+    );
+  }
+}
+
 class _Page extends StatelessWidget {
   const _Page(this.title, {required this.session, this.body, this.children = const [], this.showError = true});
   final String title;

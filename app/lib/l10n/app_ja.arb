@@ -670,5 +670,6 @@
   "problemGone": "{ai} は見つからなくなりました。別のAIを選んでください。",
   "talkFillers": "うーん。;少々お待ちください。",
   "gettingVoice": "{language}の音声をダウンロード中：{all} MB中 {got} MB。",
-  "voiceFailed": "{language}の音声をダウンロードできませんでした。"
+  "voiceFailed": "{language}の音声をダウンロードできませんでした。",
+  "askVoice": "{language}の音声は{all} MBです。今ダウンロードしますか？"
 }

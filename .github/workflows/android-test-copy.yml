@@ -69,6 +69,11 @@ jobs:
         working-directory: .
       - run: ../tools/make_android.sh
       - run: ../tools/get_voice.sh
+      # Once Carl's address for the voice packs is set, this copy fetches the other languages from there and gets smaller.
+      - if: vars.PACKS_FROM != ''
+        run: ../tools/make_packs.sh
+        env:
+          PACKS_FROM: ${{ vars.PACKS_FROM }}
       # Two copies of the same code: one for real devices, and one that a pretend phone can run.
       - name: Build
         run: |

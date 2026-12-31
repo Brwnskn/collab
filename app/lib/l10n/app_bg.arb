@@ -670,5 +670,6 @@
   "problemGone": "{ai} вече не може да бъде намерен. Избери друг ИИ.",
   "talkFillers": "Хм.;Един момент.",
   "gettingVoice": "Изтегля се гласът за {language}: {got} от {all} МБ.",
-  "voiceFailed": "Гласът за {language} не можа да се изтегли."
+  "voiceFailed": "Гласът за {language} не можа да се изтегли.",
+  "askVoice": "Гласът за {language} е {all} MB. Да се изтегли ли сега?"
 }

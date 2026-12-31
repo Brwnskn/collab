@@ -687,3 +687,4 @@
 692|Hm.;Egy pillanat.
 693|Hang letöltése, {language}: {got} / {all} MB.
 694|A hangot nem sikerült letölteni: {language}.
+695|A hang ({language}) mérete {all} MB. Letöltöd most?

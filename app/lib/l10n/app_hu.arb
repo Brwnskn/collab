@@ -670,5 +670,6 @@
   "problemGone": "{ai} már nem található. Válassz másik MI-t.",
   "talkFillers": "Hm.;Egy pillanat.",
   "gettingVoice": "Hang letöltése, {language}: {got} / {all} MB.",
-  "voiceFailed": "A hangot nem sikerült letölteni: {language}."
+  "voiceFailed": "A hangot nem sikerült letölteni: {language}.",
+  "askVoice": "A hang ({language}) mérete {all} MB. Letöltöd most?"
 }

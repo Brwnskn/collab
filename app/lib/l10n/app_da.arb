@@ -670,5 +670,6 @@
   "problemGone": "{ai} kan ikke findes mere. Vælg en anden AI.",
   "talkFillers": "Hm.;Et øjeblik.",
   "gettingVoice": "Henter stemmen til {language}: {got} af {all} MB.",
-  "voiceFailed": "Stemmen til {language} kunne ikke hentes."
+  "voiceFailed": "Stemmen til {language} kunne ikke hentes.",
+  "askVoice": "Stemmen til {language} fylder {all} MB. Vil du hente den nu?"
 }

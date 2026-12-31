@@ -6,3 +6,4 @@ node_modules/
 app/assets/voice/*
 !app/assets/voice/README.txt
 __pycache__/
+voice-packs/

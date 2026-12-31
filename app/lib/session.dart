@@ -11,13 +11,17 @@ enum Step { loading, unreachable, closed, welcome, age, notice, email, code, wai
 
 /// Where the user is in signing in, and what the app knows about them.
 class Session extends ChangeNotifier {
-  Session(this.api, this.store, {this.practice = false, this.openPage});
+  Session(this.api, this.store, {this.practice = false, this.openPage, this.languageFirst = false});
   final Api api;
   final Store store;
   final bool practice;
 
   /// Opens a web page, such as the payment page.
   final void Function(String url)? openPage;
+
+  /// The app itself asks a new person for the language before anything else.
+  final bool languageFirst;
+  bool askLanguage = false;
 
   Step step = Step.loading;
   ApiError? error;
@@ -50,6 +54,7 @@ class Session extends ChangeNotifier {
     font = await store.read('font') ?? '';
     final language = await store.read('language');
     locale = language == null ? null : localeFor(language);
+    askLanguage = languageFirst && language == null && await store.read('token') == null && await store.read('languageAsked') == null;
     _deviceId = await store.read('device') ?? '';
     if (_deviceId.isEmpty) {
       final random = Random.secure();
@@ -292,6 +297,12 @@ class Session extends ChangeNotifier {
     font = name;
     notifyListeners();
     store.write('font', name);
+  }
+
+  void languageChosen() {
+    askLanguage = false;
+    notifyListeners();
+    store.write('languageAsked', '1');
   }
 
   void setLanguage(String? code) {

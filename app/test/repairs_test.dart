@@ -8,6 +8,7 @@ import 'package:collabrater/board.dart';
 import 'package:collabrater/device.dart';
 import 'package:collabrater/gallery.dart';
 import 'package:collabrater/models.dart';
+import 'package:collabrater/packs.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
@@ -15,7 +16,10 @@ import 'package:collabrater/voice.dart';
 import 'package:collabrater/workspace.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
 import 'package:flutter/services.dart';
+import 'package:cryptography/cryptography.dart' show Sha256;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 
 Attachment gif(String name) => Attachment(
     name: name, mime: 'image/gif', bytes: base64Decode('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'));
@@ -80,6 +84,56 @@ void main() {
     expect((await packState('ear_world'))!.place, '/packs/ear_world');
     answer = {'failed': true};
     expect(await packState('ear_world'), isNull);
+  });
+
+  group('packs the app fetches itself', () {
+    late Directory folder;
+    late String list;
+    const first = [1, 2, 3, 4], second = [5, 6];
+    Future<String> print(List<int> bytes) async =>
+        [for (final b in (await Sha256().hash(bytes)).bytes) b.toRadixString(16).padLeft(2, '0')].join();
+    setUp(() async {
+      folder = await Directory.systemTemp.createTemp();
+      list = 'from https://voices.test/2\nvoice_ga/voice-ga.onnx.aaa 4 ${await print(first)}\nvoice_ga/voice-ga.onnx.aab 2 ${await print(second)}\n';
+    });
+    tearDown(() => folder.delete(recursive: true));
+    WebPacks packs(MockClientHandler answer) => WebPacks.read(list, client: () => MockClient(answer), wait: Duration.zero)!;
+    http.Response good(http.Request r) => http.Response.bytes(r.url.path.endsWith('.aaa') ? first : second, 200);
+    File file() => File('${folder.path}/voice-ga.onnx');
+
+    test('a list from Google Play is none of these', () => expect(WebPacks.read('ear_world\nvoice_ga\n'), isNull));
+
+    test('the pieces are put together in order, from the right address', () async {
+      final asked = <String>[], told = <(int, int)>[];
+      final p = packs((r) async {
+        asked.add('${r.url}');
+        return good(r);
+      });
+      expect((p.names, p.sizeOf('voice_ga'), p.begun('voice_ga', folder.path)), ({'voice_ga'}, 6, false));
+      expect(await p.fetch('voice_ga', folder.path, (got, all) => told.add((got, all))), isTrue);
+      expect(file().readAsBytesSync(), [...first, ...second]);
+      expect(asked, ['https://voices.test/2/voice_ga/voice-ga.onnx.aaa', 'https://voices.test/2/voice_ga/voice-ga.onnx.aab']);
+      expect(told.last, (6, 6));
+    });
+
+    test('after a broken download it goes on from there, and a half piece is taken off', () async {
+      expect(await packs((r) async => r.url.path.endsWith('.aaa') ? good(r) : http.Response('', 503)).fetch('voice_ga', folder.path, (_, __) {}), isFalse);
+      file().writeAsBytesSync([9], mode: FileMode.append);
+      final asked = <String>[];
+      final again = packs((r) async {
+        asked.add(r.url.pathSegments.last);
+        return good(r);
+      });
+      expect(again.begun('voice_ga', folder.path), isTrue);
+      expect(await again.fetch('voice_ga', folder.path, (_, __) {}), isTrue);
+      expect(asked, ['voice-ga.onnx.aab']);
+      expect(file().readAsBytesSync(), [...first, ...second]);
+    });
+
+    test('a file that somebody swapped is refused', () async {
+      expect(await packs((r) async => http.Response.bytes([4, 3, 2, 1], 200)).fetch('voice_ga', folder.path, (_, __) {}), isFalse);
+      expect(file().existsSync(), isFalse);
+    });
   });
 
   test('a copy with all voices inside never waits for a pack', () async {

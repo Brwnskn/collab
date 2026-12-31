@@ -670,5 +670,6 @@
   "problemGone": "{ai} अब नहीं मिल रहा। कृपया दूसरा AI चुनें।",
   "talkFillers": "हम्म।;एक पल।",
   "gettingVoice": "{language} की आवाज़ डाउनलोड हो रही है: {all} में से {got} MB।",
-  "voiceFailed": "{language} की आवाज़ डाउनलोड नहीं हो सकी।"
+  "voiceFailed": "{language} की आवाज़ डाउनलोड नहीं हो सकी।",
+  "askVoice": "{language} की आवाज़ {all} MB की है। अभी डाउनलोड करें?"
 }

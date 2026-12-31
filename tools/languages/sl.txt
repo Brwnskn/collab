@@ -687,3 +687,4 @@
 692|Hm.;Trenutek.
 693|Prenaša se glas za jezik {language}: {got} od {all} MB.
 694|Glasu za jezik {language} ni bilo mogoče prenesti.
+695|Glas za {language} ima {all} MB. Ga prenesem zdaj?

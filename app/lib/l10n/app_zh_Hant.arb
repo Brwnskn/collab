@@ -670,5 +670,6 @@
   "problemGone": "已找不到 {ai}。請選擇其他 AI。",
   "talkFillers": "請稍等。",
   "gettingVoice": "正在下載{language}語音：{got} / {all} MB。",
-  "voiceFailed": "無法下載{language}語音。"
+  "voiceFailed": "無法下載{language}語音。",
+  "askVoice": "{language}的語音有 {all} MB。現在下載嗎？"
 }

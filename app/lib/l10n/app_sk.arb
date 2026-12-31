@@ -670,5 +670,6 @@
   "problemGone": "{ai} už nemožno nájsť. Vyber inú AI.",
   "talkFillers": "Hm.;Moment.",
   "gettingVoice": "Sťahuje sa hlas pre jazyk {language}: {got} z {all} MB.",
-  "voiceFailed": "Hlas pre jazyk {language} sa nepodarilo stiahnuť."
+  "voiceFailed": "Hlas pre jazyk {language} sa nepodarilo stiahnuť.",
+  "askVoice": "Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?"
 }

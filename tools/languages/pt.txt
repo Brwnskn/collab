@@ -691,3 +691,4 @@
 692|Hum.;Um momento.
 693|A transferir a voz para {language}: {got} de {all} MB.
 694|Não foi possível transferir a voz para {language}.
+695|A voz para {language} tem {all} MB. Transferir agora?

@@ -670,5 +670,6 @@
   "problemGone": "{ai} nu mai poate fi găsit. Alege alt IA.",
   "talkFillers": "Hm.;Un moment.",
   "gettingVoice": "Se descarcă vocea pentru {language}: {got} din {all} MB.",
-  "voiceFailed": "Vocea pentru {language} nu a putut fi descărcată."
+  "voiceFailed": "Vocea pentru {language} nu a putut fi descărcată.",
+  "askVoice": "Vocea pentru {language} are {all} MB. O descarci acum?"
 }

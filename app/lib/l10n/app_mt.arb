@@ -670,5 +670,6 @@
   "problemGone": "{ai} ma tistax tinstab aktar. Agħżel IA oħra.",
   "talkFillers": "Mument wieħed.",
   "gettingVoice": "Qed titniżżel il-vuċi, {language}: {got} minn {all} MB.",
-  "voiceFailed": "Il-vuċi ma setgħetx titniżżel: {language}."
+  "voiceFailed": "Il-vuċi ma setgħetx titniżżel: {language}.",
+  "askVoice": "Il-vuċi għal {language} hija {all} MB. Tniżżilha issa?"
 }

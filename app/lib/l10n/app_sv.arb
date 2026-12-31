@@ -670,5 +670,6 @@
   "problemGone": "{ai} går inte att hitta längre. Välj en annan AI.",
   "talkFillers": "Hm.;Ett ögonblick.",
   "gettingVoice": "Hämtar rösten för {language}: {got} av {all} MB.",
-  "voiceFailed": "Rösten för {language} gick inte att hämta."
+  "voiceFailed": "Rösten för {language} gick inte att hämta.",
+  "askVoice": "Rösten för {language} är {all} MB. Hämta den nu?"
 }

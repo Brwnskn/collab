@@ -670,5 +670,6 @@
   "problemGone": "{ai} ei ole enää löydettävissä. Valitse toinen tekoäly.",
   "talkFillers": "Hm.;Hetkinen.",
   "gettingVoice": "Ladataan ääntä, {language}: {got} / {all} Mt.",
-  "voiceFailed": "Ääntä ei voitu ladata: {language}."
+  "voiceFailed": "Ääntä ei voitu ladata: {language}.",
+  "askVoice": "Ääni, {language}, on {all} Mt. Ladataanko se nyt?"
 }

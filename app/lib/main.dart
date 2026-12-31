@@ -34,7 +34,7 @@ Future<void> main() async {
       fixtureId: kInternalFakeAi ? kInternalFixtureId : null);
   final store = storage.store;
   final session = Session(_practice ? PracticeApi(store) : HttpApi(Uri.parse(_server)), store,
-      practice: _practice, openPage: openLink);
+      practice: _practice, openPage: openLink, languageFirst: true);
   final workspace = Workspace(
     storage.vault,
     practice: _practice,

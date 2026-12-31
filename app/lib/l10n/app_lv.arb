@@ -670,5 +670,6 @@
   "problemGone": "{ai} vairs nav atrodams. Izvēlies citu MI.",
   "talkFillers": "Hm.;Vienu mirkli.",
   "gettingVoice": "Tiek lejupielādēta balss, {language}: {got} no {all} MB.",
-  "voiceFailed": "Balsi neizdevās lejupielādēt: {language}."
+  "voiceFailed": "Balsi neizdevās lejupielādēt: {language}.",
+  "askVoice": "Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?"
 }

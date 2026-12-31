@@ -670,5 +670,6 @@
   "problemGone": "{ai} більше не знайти. Виберіть інший ШІ.",
   "talkFillers": "Гм.;Хвилинку.",
   "gettingVoice": "Завантажується голос, {language}: {got} з {all} МБ.",
-  "voiceFailed": "Не вдалося завантажити голос, {language}."
+  "voiceFailed": "Не вдалося завантажити голос, {language}.",
+  "askVoice": "Голос для мови {language} займає {all} МБ. Завантажити зараз?"
 }

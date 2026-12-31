@@ -670,5 +670,6 @@
   "problemGone": "{ai} ni več mogoče najti. Izberi drugo UI.",
   "talkFillers": "Hm.;Trenutek.",
   "gettingVoice": "Prenaša se glas za jezik {language}: {got} od {all} MB.",
-  "voiceFailed": "Glasu za jezik {language} ni bilo mogoče prenesti."
+  "voiceFailed": "Glasu za jezik {language} ni bilo mogoče prenesti.",
+  "askVoice": "Glas za {language} ima {all} MB. Ga prenesem zdaj?"
 }

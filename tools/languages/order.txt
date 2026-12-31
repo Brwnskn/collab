@@ -692,3 +692,4 @@ problemGone
 talkFillers
 gettingVoice
 voiceFailed
+askVoice

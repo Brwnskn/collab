@@ -687,3 +687,4 @@
 692|Hm.;Vienu mirkli.
 693|Tiek lejupielādēta balss, {language}: {got} no {all} MB.
 694|Balsi neizdevās lejupielādēt: {language}.
+695|Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?

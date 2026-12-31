@@ -670,5 +670,6 @@
   "problemGone": "لم يعد من الممكن العثور على {ai}. اختر مساعدًا آخر.",
   "talkFillers": "همم.;لحظة واحدة.",
   "gettingVoice": "جارٍ تنزيل صوت {language}: {got} من {all} ميغابايت.",
-  "voiceFailed": "تعذّر تنزيل صوت {language}."
+  "voiceFailed": "تعذّر تنزيل صوت {language}.",
+  "askVoice": "حجم صوت {language} هو {all} ميغابايت. هل تريد تنزيله الآن؟"
 }

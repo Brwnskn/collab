@@ -217,7 +217,7 @@ class _MainScreenState extends State<MainScreen> {
     unawaited(insideVoice.here.then((here) {
       if (!mounted || !here) return;
       setState(() => _inside = true);
-      _getVoice();
+      unawaited(_getVoice());
     }));
     _life = AppLifecycleListener(
       onInactive: () => _away = DateTime.now(),
@@ -272,18 +272,42 @@ class _MainScreenState extends State<MainScreen> {
   void didChangeDependencies() {
     super.didChangeDependencies();
     speech.use(Localizations.localeOf(context));
-    // Also when the user picks another language.
-    if (_inside) _getVoice();
+    // Also when the user picks another language. Then its voice can come too.
+    final language = Localizations.localeOf(context).languageCode, before = _voiceOf;
+    _voiceOf = language;
+    if (_inside && language != before) WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_getVoice(ask: before.isNotEmpty)));
   }
 
-  void _getVoice() => unawaited(insideVoice.get(Localizations.localeOf(context).languageCode));
+  String _voiceOf = '';
+  final _saidNo = <String>{};
 
-  /// True, with a note, when the voice for this language is still on its way from Google Play.
-  bool _voiceComing() {
-    if (!_inside || insideVoice.ready(Localizations.localeOf(context).languageCode)) return false;
-    _getVoice();
-    tell(context, _gettingWords(T.of(context), insideVoice.getting.value));
-    return true;
+  /// Google Play brings a voice by itself. Everywhere else the app fetches it, and only after the user has said yes to its size.
+  Future<void> _getVoice({bool ask = false}) async {
+    if (!mounted || !(insideVoice.getting.value?.failed ?? true)) return;
+    final language = Localizations.localeOf(context).languageCode;
+    final mb = await insideVoice.toFetch(language);
+    if (mb > 0 && !await insideVoice.begun(language)) {
+      if (!ask || !mounted) return;
+      final t = T.of(context);
+      if (!await confirm(context, t.askVoice(appLanguages[codeOf(Localizations.localeOf(context))] ?? '', '$mb'), t.download)) {
+        _saidNo.add(language);
+        return;
+      }
+    }
+    unawaited(insideVoice.get(language));
+  }
+
+  /// True, with a note, while the ear for this language still has to come. Without the voice, the device's own reads.
+  Future<bool> _voiceComing() async {
+    final language = Localizations.localeOf(context).languageCode;
+    if (!_inside || insideVoice.ready(language)) return false;
+    final deaf = !insideVoice.canHear(language);
+    if (insideVoice.getting.value case final now? when !now.failed) {
+      if (deaf) tell(context, _gettingWords(T.of(context), now));
+    } else if (deaf || !_saidNo.contains(language)) {
+      await _getVoice(ask: true);
+    }
+    return deaf;
   }
 
   String _gettingWords(T t, ({int got, int all, bool failed})? now) {
@@ -292,7 +316,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   Widget _getting(T t, ({int got, int all, bool failed}) now) => Note(_gettingWords(t, now),
-      key: const Key('gettingVoice'), icon: Icons.download, action: now.failed ? TextButton(onPressed: _getVoice, child: Text(t.tryAgain)) : null);
+      key: const Key('gettingVoice'), icon: Icons.download, action: now.failed ? TextButton(onPressed: () => unawaited(_getVoice(ask: true)), child: Text(t.tryAgain)) : null);
 
   /// Phones may close an app in the background at any moment, so save as soon as it leaves the screen.
   late final AppLifecycleListener _life;
@@ -653,7 +677,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _talk() async {
     final t = T.of(context);
     if (_talking) return _endTalk();
-    if (_voiceComing() || w.busy || !await _voiceNotice() || !mounted) return;
+    if (w.busy || await _voiceComing() || !mounted || !await _voiceNotice() || !mounted) return;
     final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
     final alone = _private;
@@ -732,7 +756,7 @@ class _MainScreenState extends State<MainScreen> {
     final t = T.of(context);
     // A second tap means: I have finished. What was said still counts.
     if (speech.speaking.value == 'user') return finishListening();
-    if (_voiceComing() || !await _voiceNotice()) return;
+    if (await _voiceComing() || !mounted || !await _voiceNotice()) return;
     // The microphone would hear the AIs.
     await speech.stop();
     // Windows has a typing window of its own, which writes straight into the box.

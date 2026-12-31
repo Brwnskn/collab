@@ -3559,6 +3559,37 @@ void main() {
     }
   });
 
+  testWidgets('a new person picks the language first, and is asked only once', (tester) async {
+    addTearDown(tester.platformDispatcher.clearLocalesTestValue);
+    tester.platformDispatcher.localesTestValue = [const Locale('de', 'DE')];
+    final store = MemoryStore();
+    final german = await AppLocalizations.delegate.load(const Locale('de')), greek = await AppLocalizations.delegate.load(const Locale('el'));
+    Future<s.Session> start() async {
+      final session = s.Session(PracticeApi(store), store, practice: true, languageFirst: true);
+      final w = Workspace(Vault(null, store), practice: true, practicePause: Duration.zero);
+      addTearDown(w.dispose);
+      await tester.pumpWidget(CollabRaterApp(key: UniqueKey(), session: session, workspace: w, speech: Speech()));
+      await w.open();
+      await session.begin();
+      await tester.pumpAndSettle();
+      return session;
+    }
+
+    await start();
+    expect(find.text(german.welcomeTitle), findsNothing);
+    expect(find.text('Deutsch'), findsOneWidget, reason: 'the language of the device comes first');
+    await tester.tap(find.byKey(const Key('firstLanguage')));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Ελληνικά').last);
+    await tester.tap(find.text('Ελληνικά').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('firstNext')));
+    await tester.pumpAndSettle();
+    expect(find.text(greek.welcomeTitle), findsOneWidget);
+    await start();
+    expect(find.text(greek.welcomeTitle), findsOneWidget, reason: 'the next time it does not ask again');
+  });
+
   group('Linux', () {
     test('without password storage, keys stay in a file only this user can open', () async {
       final folder = await Directory.systemTemp.createTemp();

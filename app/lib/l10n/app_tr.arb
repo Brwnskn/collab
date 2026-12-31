@@ -670,5 +670,6 @@
   "problemGone": "{ai} artık bulunamıyor. Lütfen başka bir yapay zekâ seç.",
   "talkFillers": "Hmm.;Bir dakika.",
   "gettingVoice": "Ses indiriliyor, {language}: {got} / {all} MB.",
-  "voiceFailed": "Ses indirilemedi: {language}."
+  "voiceFailed": "Ses indirilemedi: {language}.",
+  "askVoice": "{language} sesi {all} MB. Şimdi indirilsin mi?"
 }

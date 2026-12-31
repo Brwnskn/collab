@@ -670,5 +670,6 @@
   "problemGone": "Ní féidir {ai} a aimsiú a thuilleadh. Roghnaigh IS eile.",
   "talkFillers": "Nóiméad amháin.",
   "gettingVoice": "Guth á íoslódáil, {language}: {got} as {all} MB.",
-  "voiceFailed": "Níorbh fhéidir an guth a íoslódáil: {language}."
+  "voiceFailed": "Níorbh fhéidir an guth a íoslódáil: {language}.",
+  "askVoice": "Tá {all} MB sa ghuth do {language}. Íoslódáil anois?"
 }

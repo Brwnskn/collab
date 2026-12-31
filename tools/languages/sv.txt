@@ -687,3 +687,4 @@
 692|Hm.;Ett ögonblick.
 693|Hämtar rösten för {language}: {got} av {all} MB.
 694|Rösten för {language} gick inte att hämta.
+695|Rösten för {language} är {all} MB. Hämta den nu?

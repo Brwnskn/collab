@@ -687,3 +687,4 @@
 692|Hm.;Okamžik.
 693|Stahuje se hlas pro jazyk {language}: {got} z {all} MB.
 694|Hlas pro jazyk {language} se nepodařilo stáhnout.
+695|Hlas pro jazyk {language} má {all} MB. Stáhnout teď?

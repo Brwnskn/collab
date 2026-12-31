@@ -670,5 +670,6 @@
   "problemGone": "{ai}: δεν βρίσκεται πια. Διάλεξε άλλη ΤΝ.",
   "talkFillers": "Χμ.;Μια στιγμή.",
   "gettingVoice": "Λήψη φωνής, {language}: {got} από {all} MB.",
-  "voiceFailed": "Δεν ήταν δυνατή η λήψη της φωνής: {language}."
+  "voiceFailed": "Δεν ήταν δυνατή η λήψη της φωνής: {language}.",
+  "askVoice": "Η φωνή για {language} είναι {all} MB. Λήψη τώρα;"
 }

@@ -88,6 +88,8 @@ Future<void> menu(WidgetTester tester, {bool more = true}) async {
 Future<void> firstUse(WidgetTester tester) async {
   await app.main();
   await tester.pump(const Duration(milliseconds: 1500));
+  await picture(tester, '0-language');
+  await press(tester, find.byKey(const Key('firstNext')));
   await picture(tester, '0-first');
   await press(tester, find.text('Create account'));
   await press(tester, find.byKey(const Key('month')));

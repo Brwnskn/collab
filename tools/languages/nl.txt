@@ -691,3 +691,4 @@
 692|Hm.;Een moment.
 693|De stem voor {language} wordt opgehaald: {got} van {all} MB.
 694|De stem voor {language} kon niet worden opgehaald.
+695|De stem voor {language} is {all} MB. Nu downloaden?

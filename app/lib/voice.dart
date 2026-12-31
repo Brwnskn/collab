@@ -10,6 +10,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as sherpa;
 
 import 'device.dart' show dropPack, packState;
+import 'packs.dart';
 
 /// The languages the voice inside the app speaks.
 const speaksInside = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hi', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk'};
@@ -159,7 +160,7 @@ class InsideVoice {
   int _next = 0;
   Timer? _rest;
 
-  /// True when this copy of the app has the ear and the voice in it.
+  /// True when this copy of the app has a voice in it, and on Android the ear too.
   Future<bool> get here async => await (_place ??= _unpack()) != null;
 
   /// The larger ears that are in this copy.
@@ -181,7 +182,14 @@ class InsideVoice {
           final done = File('$to/done-$name');
           if (to == null) return _forget(name);
           if (await done.exists()) return true;
-          final pack = _packOf(name), from = _packs.contains(pack) ? await _fetch(pack) : null;
+          final pack = _packOf(name);
+          if (_web case final web? when _packs.contains(pack)) {
+            if (!await _fromWeb(web, pack, to)) return _forget(name);
+            await done.writeAsString('1');
+            _have.add(name);
+            return true;
+          }
+          final from = _packs.contains(pack) ? await _fetch(pack) : null;
           if (from == null && _packs.contains(pack)) return _forget(name);
           for (final p in parts) {
             if (from != null) {
@@ -204,8 +212,10 @@ class InsideVoice {
     return false;
   }
 
-  /// A copy from Google Play has only English and the shared voice in it. tools/make_packs.sh makes a pack of each other part,
-  /// and this one piece of code fetches any of them. Every other copy has all parts inside, and no packs.
+  /// A store's copy has only the English ear and the shared voice in it. tools/make_packs.sh makes a pack of each other part.
+  /// Google Play brings its own packs, and in every other store the app fetches them itself: [_web].
+  /// A copy that was built without packs has all parts inside.
+  WebPacks? _web;
   final _packs = <String>{}, _have = <String>{};
   static String _packOf(String name) => name.startsWith('ear-') ? name.replaceFirst('-', '_') : 'voice_$name';
 
@@ -225,16 +235,53 @@ class InsideVoice {
     }
   }
 
-  /// What this language needs besides what is in every copy.
+  Future<bool> _fromWeb(WebPacks web, String pack, String to) async {
+    void tell(int got, int all, {bool failed = false}) => getting.value = (got: _mb(got), all: _mb(all), failed: failed);
+    tell(0, web.sizeOf(pack));
+    var here = false;
+    try {
+      here = await web.fetch(pack, to, tell);
+    } on FileSystemException {
+      // Perhaps the device was full.
+    }
+    if (here) {
+      getting.value = null;
+    } else {
+      tell(0, web.sizeOf(pack), failed: true);
+    }
+    return here;
+  }
+
+  static int _mb(int bytes) => (bytes / 1000000).round();
+
+  /// What this language needs besides what is in every copy. The ear is used on Android only, so no other device fetches one.
   List<String> _needs(String language) => [
-        if (!hearsInside.contains(language) && _earFor(language) != null) 'ear-${_earFor(language)}',
+        if (Platform.isAndroid && !hearsInside.contains(language) && _earFor(language) != null) 'ear-${_earFor(language)}',
         if (extraVoices.containsKey(language)) language,
       ];
 
-  /// False while a voice or an ear for this language still has to come from Google Play.
-  bool ready(String language) => _needs(language).every((n) => !_packs.contains(_packOf(n)) || _have.contains(n));
+  Iterable<String> _missing(String language) => _needs(language).where((n) => _packs.contains(_packOf(n)) && !_have.contains(n));
 
-  /// Fetches them, one after the other. The app calls this by itself for the language it is in.
+  /// False while a voice or an ear for this language still has to come.
+  bool ready(String language) => _missing(language).isEmpty;
+
+  /// False while the ear is missing. Without the voice, the device's own reads.
+  bool canHear(String language) => !_missing(language).any((n) => n.startsWith('ear-'));
+
+  /// How many MB the app has to fetch itself for this language, so it can ask first. 0 when there is nothing to ask:
+  /// it is all here, or Google Play brings it.
+  Future<int> toFetch(String language) async {
+    final web = await here ? _web : null;
+    return web == null ? 0 : _mb([for (final n in _missing(language)) web.sizeOf(_packOf(n))].fold(0, (a, b) => a + b));
+  }
+
+  /// True when the user said yes before, and the app was closed in the middle.
+  Future<bool> begun(String language) async {
+    final web = _web, to = await (_place ??= _unpack());
+    return web != null && to != null && _missing(language).any((n) => web.begun(_packOf(n), to));
+  }
+
+  /// Fetches them, one after the other. Where the app fetches them itself, the user has said yes first.
   Future<void> get(String language) async {
     if (!await here || ready(language)) return;
     if (await _bringEar(language)) await _bringVoice(language);
@@ -255,7 +302,8 @@ class InsideVoice {
     }
     try {
       final inside = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().toSet();
-      const all = [...earParts, ...voiceParts];
+      // Only Android uses the ear, so the other copies come without it.
+      final all = [if (Platform.isAndroid) ...earParts, ...voiceParts];
       if (!all.every((p) => inside.contains('assets/voice/$p'))) return null;
       final home = (await getApplicationSupportDirectory()).path;
       // The number goes up when a part changes. Otherwise a device that has the app would keep the old ear.
@@ -273,7 +321,9 @@ class InsideVoice {
       _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => inside.contains('assets/voice/$p'))) v.key]);
       _ears.addAll([for (final e in _earParts.entries) if (e.value.every((p) => inside.contains('assets/voice/$p'))) e.key]);
       if (inside.contains('assets/voice/packs.txt')) {
-        _packs.addAll((await rootBundle.loadString('assets/voice/packs.txt')).split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty));
+        final list = await rootBundle.loadString('assets/voice/packs.txt');
+        _web = WebPacks.read(list);
+        _packs.addAll(_web?.names ?? list.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty));
         _ears.addAll(_earParts.keys.where((e) => _packs.contains('ear_$e')));
         _extra.addAll(extraVoices.keys.where((v) => _packs.contains('voice_$v')));
         _have.addAll([for (final n in [for (final e in _earParts.keys) 'ear-$e', ...extraVoices.keys]) if (File('${to.path}/done-$n').existsSync()) n]);
@@ -336,6 +386,8 @@ class InsideVoice {
 
   /// Wakes the ear and the voice while the user is still speaking, so nobody waits for them later.
   void wake(String language, {required bool voice}) {
+    // It never starts a download by itself.
+    if (!ready(language)) return;
     if (hears(language)) unawaited(_bringEar(language).then((here) => here ? _ask(['wake ear', language]) : null));
     if (voice && speaks(language)) {
       unawaited(_bringVoice(language).then((here) => here ? _ask(['wake voice', language]) : null));

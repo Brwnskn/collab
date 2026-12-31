@@ -1210,5 +1210,16 @@
         "type": "String"
       }
     }
+  },
+  "askVoice": "The voice for {language} is {all} MB. Download it now?",
+  "@askVoice": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "all": {
+        "type": "String"
+      }
+    }
   }
 }

@@ -670,5 +670,6 @@
   "problemGone": "{ai} больше не найти. Выберите другой ИИ.",
   "talkFillers": "Хм.;Одну минуту.",
   "gettingVoice": "Загружается голос, {language}: {got} из {all} МБ.",
-  "voiceFailed": "Не удалось загрузить голос, {language}."
+  "voiceFailed": "Не удалось загрузить голос, {language}.",
+  "askVoice": "Голос для языка {language} занимает {all} МБ. Загрузить сейчас?"
 }

@@ -687,3 +687,4 @@
 692|Hm.;Un moment.
 693|Se descarcă vocea pentru {language}: {got} din {all} MB.
 694|Vocea pentru {language} nu a putut fi descărcată.
+695|Vocea pentru {language} are {all} MB. O descarci acum?
