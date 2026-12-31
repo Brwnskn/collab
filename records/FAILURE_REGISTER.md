@@ -151,6 +151,11 @@ WRITTEN means the code is there. The next check decides.
 | F109 | "The others carry on" also showed where there were no others | One sentence for every case | WRITTEN: the sentence is gone, in 33 languages. |
 | F110 | On Windows, Linux and Mac another reading speed could make the voice higher or lower | The Windows and Linux player played the sound itself faster | WRITTEN: the voice itself speaks faster or slower. Measured here: 180 to 195 Hz at every speed. Not heard on a computer. |
 | F111 | After one message with the most rounds only three tools fit | Each answer now takes a check as well | PASSED here: 40 instead of 32. |
+| F112 | A010: Compound was off the list, but the app and Help still named it, and an AI told people to add it | Only the list was changed when Groq shut it down | WRITTEN: gone from the instructions, the words and Help in 33 languages. Language checks passed. Old records and the test that keeps it off the list stay. |
+| F113 | A009: the first sound was timed when the player was asked, not when it began | The time was taken one step too early | WRITTEN with a test, not run in the app. |
+| F114 | A009: a spoken answer should start within 3 seconds | 0.9 seconds of quiet, then the answer, its safety check (new since F101) and the voice, one after the other | OPEN. |
+| F115 | A008: without a key the app only understands spoken English. Talk is off on Linux | The second ear covers 26 of 33 languages and is left out because of its size | OPEN, item 83. |
+| F116 | A007: only the United States may use the server | `ALLOWED_COUNTRIES` in `wrangler.toml` | CARL'S DECISION. His order on Dec 28: America first, then Mexico and Canada. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

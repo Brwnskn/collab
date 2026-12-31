@@ -55,6 +55,27 @@ void main() {
     expect(t.sound! >= t.answer!, isTrue);
   });
 
+  test('the first sound counts from when it is heard, not from when the player is asked', () async {
+    expect(lengthOf(wavOf(Float32List(16000), 16000)), const Duration(seconds: 1));
+    expect(lengthOf(Uint8List(100)), isNull, reason: 'a sound in another form');
+    final t = TalkTimes()
+      ..stopped()
+      ..gotWords()
+      ..gotAnswer()
+      ..askedToPlay();
+    // The player needs 200 ms to begin, and then plays for 100 ms.
+    await Future<void>.delayed(const Duration(milliseconds: 300));
+    t.gotSound(const Duration(milliseconds: 100));
+    expect(t.sound!.inMilliseconds, inInclusiveRange(190, 290));
+    // A length that can't be right never puts it before the player was asked.
+    final odd = TalkTimes()
+      ..stopped()
+      ..gotWords()
+      ..askedToPlay()
+      ..gotSound(const Duration(hours: 1));
+    expect(odd.sound!.isNegative, isFalse);
+  });
+
   test('a copy without the parts says so and does not wait for ever', () async {
     final v = InsideVoice(folder: '/nowhere', library: '/nowhere');
     expect(await v.words(wavOf(Float32List(16000), 16000)).timeout(const Duration(seconds: 20)), isNull);

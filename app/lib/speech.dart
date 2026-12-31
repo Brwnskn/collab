@@ -7,7 +7,8 @@ import 'package:flutter/foundation.dart' show Uint8List, ValueNotifier;
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'linux.dart';
-import 'voice.dart' show talkTimes;
+import 'device.dart' show onPhone;
+import 'voice.dart' show lengthOf, talkTimes;
 
 /// Picks the voices worth offering on Android and Linux, which list hundreds in every language.
 /// Only the user's language, and only voices that work without sending the words away.
@@ -236,8 +237,10 @@ class Speech {
       if (sound == null) return i;
       next = i + 1 < parts.length ? voice.make(parts[i + 1], at) : null;
       _says(ai);
-      talkTimes.gotSound();
+      talkTimes.askedToPlay();
       if (!await voice.play(sound, speed)) return _stopped || mine != _reading ? -1 : i;
+      // Only a phone's player changes the speed. On a computer the sound was already made that way.
+      if (!_stopped && mine == _reading) talkTimes.gotSound((lengthOf(sound) ?? Duration.zero) * (onPhone ? 1 / speed : 1));
       onPlayed?.call(parts[i]);
     }
     return -1;

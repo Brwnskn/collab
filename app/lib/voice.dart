@@ -41,7 +41,7 @@ class TalkTimes {
   /// The user stopped speaking [ago].
   void stopped([Duration ago = Duration.zero]) {
     _early = ago;
-    words = answer = sound = null;
+    words = answer = sound = _asked = null;
     _since
       ..reset()
       ..start();
@@ -51,11 +51,25 @@ class TalkTimes {
   Duration get _now => _since.elapsed + _early;
   void gotWords() => words ??= _since.isRunning ? _now : null;
   void gotAnswer() => answer ??= words == null ? null : _now;
-  void gotSound() {
+
+  /// The player was asked to play the first sentence. It needs a moment before anything can be heard.
+  void askedToPlay() => _asked ??= words == null ? null : _now;
+  Duration? _asked;
+
+  /// The first sentence was heard to its end, and it is [long]. So this is when it really began.
+  void gotSound([Duration long = Duration.zero]) {
     if (words == null || sound != null) return;
-    sound = _now;
+    final began = _now - long, asked = _asked;
+    sound = asked != null && began < asked ? asked : began;
     _since.stop();
   }
+}
+
+/// How long a sound of our own plays. Null for a sound in another form, which does not say it so simply.
+Duration? lengthOf(Uint8List wav) {
+  if (wav.length < 44 || String.fromCharCodes(wav.take(4)) != 'RIFF') return null;
+  final each = ByteData.sublistView(wav).getUint32(28, Endian.little);
+  return each == 0 ? null : Duration(milliseconds: (wav.length - 44) * 1000 ~/ each);
 }
 
 final talkTimes = TalkTimes();

@@ -4,6 +4,7 @@ The full list is the git history of the branch next-build.
 ## Dec 30, 2026, late evening. Branch regions
 - Safety: every written answer is checked before it is seen, heard or read by the next AI. If one AI can't check, the next one does. If nobody can, the answer stays hidden, with Check again. NOT run yet.
 - Six mistakes from the line-by-line check of Dec 31, F106 to F111 in the failure register. The five in the app are NOT run yet.
+- Compound is gone everywhere. The voice timer counts from when the sound is heard.
 - Server: once it sells, the real server does not start without its real address and an owner's email.
 - Android: a store version needs Carl's private key and never takes the public test key.
 
