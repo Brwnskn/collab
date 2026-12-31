@@ -165,6 +165,7 @@ Ní choinníonn CollabRater cuntas ar an méid a ghearrann na comhlachtaí IS or
 # Ag comhrá
 ## Seol teachtaireacht
 Scríobh sa bhosca teachtaireachta agus tapáil Seol. Ar ríomhaire, seolann Enter agus tosaíonn Shift+Enter líne nua. Fad is atá na IS ag obair, éiríonn Seol ina Stop.
+Má stopann tú iad, ní thaispeántar freagra nár críochnaíodh.
 Tapáil teachtaireacht de do chuid féin chun Cóipeáil agus Athraigh agus fiafraigh arís a fheiceáil.
 ## Cuir ceist ar IS amháin
 Téann do theachtaireachtaí chuig gach IS ag an mbord. Chun ceist a chur ar cheann amháin, tapáil a bosca os cionn an chomhrá. Ansin ní fhreagraíonn ach an IS sin. Tapáil an bosca arís chun filleadh ar gach duine. Níl sé seo príobháideach: is féidir leis na IS eile an méid a scríobhann tú ansin a léamh fós. Chun labhairt le IS amháin ina haonar, úsáid Príobháideach.
@@ -355,6 +356,7 @@ Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé 
 2. Abair an rud atá uait. Nuair a stopann tú de bheith ag caint, seoltar é.
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
 Ar Android is féidir leat briseadh isteach freisin: tosaigh ag caint, agus stopann an IS agus éisteann sí. Chuige sin fanann an micreafón ar siúl go dtí go gcuireann tú deireadh leis an gcomhrá. Ar gach gléas is féidir leat an micreafón a thapáil agus IS ag caint. Stopann sí, agus is é do shealsa é.
+Mura féidir le haon IS freagra a thabhairt, deir ceann acu cén fáth, agus ansin is é do shealsa arís é.
 Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, le d’eochair féin (GPT-OSS, ChatGPT). Déanann an chuideachta sin focail den fhuaim. Tá eochair GPT-OSS saor in aisce. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.

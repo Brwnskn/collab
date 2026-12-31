@@ -30,7 +30,6 @@ import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
-import 'package:collabrater/l10n/app_localizations.dart' show lookupAppLocalizations;
 import 'package:collabrater/screen.dart' show whyNoAnswer;
 import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover, saveForTests;
 import 'package:collabrater/store.dart';

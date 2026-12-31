@@ -145,6 +145,12 @@ WRITTEN means the code is there. The next check decides.
 | F103 | A002: the real server could sell without its address or an owner to warn | Nothing looked at these settings | PASSED here: `config.js`, only on the real server and only while selling. Left-over template words are refused. The version that was sent failed 44 of the server's tests. |
 | F104 | A003: a store version would have been signed with the public test key | Flutter signs with the test key unless told otherwise | PASSED in Gradle with a stand-in for Android's own parts, five situations. No real store version was built. |
 | F105 | A004: the list check could divide by zero | An empty list | PASSED here. The rule for what counts is unchanged. |
+| F106 | Stop, or cutting in, showed "The safety check could not be done" | Claude's mistake in F101: a stopped check counted as a failed one | WRITTEN with a test, not run in the app. |
+| F107 | A check that did not work could hold up every answer for a minute | The last AI kept trying as long as for an answer | WRITTEN with a test, not run: it tries for 15 seconds, 30 at most, and only for the first answer. |
+| F108 | A talk ended without a word when nobody could answer | `converse` ends when there is nothing to read | WRITTEN with a test of the words, not run: an AI says why, and the talk goes on. |
+| F109 | "The others carry on" also showed where there were no others | One sentence for every case | WRITTEN: the sentence is gone, in 33 languages. |
+| F110 | On Windows, Linux and Mac another reading speed could make the voice higher or lower | The Windows and Linux player played the sound itself faster | WRITTEN: the voice itself speaks faster or slower. Measured here: 180 to 195 Hz at every speed. Not heard on a computer. |
+| F111 | After one message with the most rounds only three tools fit | Each answer now takes a check as well | PASSED here: 40 instead of 32. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

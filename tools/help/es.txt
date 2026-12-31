@@ -165,6 +165,7 @@ CollabRater no lleva la cuenta de lo que te cobran las empresas de IA, porque su
 # Chatear
 ## Enviar un mensaje
 Escribe en el cuadro de mensaje y toca Enviar. En un ordenador, Intro envía y Mayús+Intro empieza una línea nueva. Mientras las IA trabajan, Enviar se convierte en Detener.
+Si las paras, una respuesta sin terminar no se muestra.
 Toca un mensaje tuyo para ver Copiar y Cambiar y volver a preguntar.
 ## Preguntar a una sola IA
 Tus mensajes van a todas las IA de la mesa. Para preguntar solo a una, toca su recuadro encima de la conversación. Entonces solo responde esa IA. Toca el recuadro otra vez para volver a hablar con todas. Esto no es privado: las demás IA pueden leer lo que escribes ahí. Para hablar a solas con una IA, usa Privado.
@@ -356,6 +357,7 @@ Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
 2. Di lo que quieras. Cuando dejas de hablar, se envía.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.
 En Android también puedes interrumpir: empieza a hablar y la IA se calla y escucha. Para eso, el micrófono sigue encendido hasta que termines la charla. En cualquier dispositivo puedes tocar el micrófono mientras habla una IA. Se calla y es tu turno.
+Si ninguna IA puede responder, una de ellas dice por qué y luego vuelve a ser tu turno.
 Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android, CollabRater escucha por sí mismo, con tu propia clave (GPT-OSS, Mistral, ChatGPT). Esa empresa convierte el sonido en palabras. La clave de GPT-OSS es gratis. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Conectar Google Drive, Google Docs, Google Calendar, OneDrive y GitHub
 Toca el más junto al cuadro de mensaje y luego Conexiones. También están en el menú, en Herramientas. Toca una y luego Abrir. Se abre en tu propia cuenta. CollabRater nunca inicia sesión en ella.

@@ -165,6 +165,7 @@ CollabRater, yapay zekâ şirketlerinin senden ne kadar aldığını izlemez, ç
 # Sohbet etmek
 ## Mesaj gönder
 Mesaj kutusuna yaz ve Gönder’e dokun. Bilgisayarda Enter gönderir, Shift+Enter yeni satır başlatır. Yapay zekâlar çalışırken Gönder’in yerini Durdur alır.
+Onları durdurursan yarım kalan yanıt gösterilmez.
 Kopyala ve Değiştir ve tekrar sor düğmelerini görmek için kendi mesajına dokun.
 ## Yalnızca bir yapay zekâya sor
 Mesajların masadaki her yapay zekâya gider. Yalnızca birine sormak için konuşmanın üstündeki kutusuna dokun. O zaman yalnızca o yapay zekâ yanıt verir. Herkese dönmek için kutuya yeniden dokun. Bu özel değildir: diğer yapay zekâlar oraya yazdıklarını yine de okuyabilir. Tek bir yapay zekâyla yalnız konuşmak için Özel’i kullan.
@@ -356,6 +357,7 @@ Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışm
 2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
 Android’de araya da girebilirsin: konuşmaya başla, yapay zekâ susup dinler. Bunun için mikrofon, konuşmayı bitirene kadar açık kalır. Her cihazda bir yapay zekâ konuşurken mikrofona dokunabilirsin. Susar ve sıra sana gelir.
+Hiçbir yapay zekâ yanıt veremezse biri nedenini söyler, sonra sıra yine sana gelir.
 Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O şirket sesi yazıya çevirir. GPT-OSS anahtarı ücretsizdir. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.

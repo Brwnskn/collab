@@ -164,6 +164,7 @@ CollabRater ne suit pas ce que les entreprises d’IA te facturent, car leurs pr
 # Discuter
 ## Envoyer un message
 Écris dans la zone de message et touche Envoyer. Sur un ordinateur, Entrée envoie et Maj+Entrée commence une nouvelle ligne. Pendant que les IA travaillent, Envoyer devient Arrêter.
+Si tu les arrêtes, une réponse inachevée ne s’affiche pas.
 Touche un de tes messages pour voir Copier et Modifier et redemander.
 ## Interroger une seule IA
 Tes messages vont à toutes les IA de la table. Pour en interroger une seule, touche sa case au-dessus de la conversation. Elle seule répond alors. Touche la case de nouveau pour revenir à toutes. Ce n’est pas privé : les autres IA peuvent quand même lire ce que tu y écris. Pour parler seul avec une IA, utilise Privé.
@@ -355,6 +356,7 @@ Cela marche sur Android, iPhone, iPad, Mac et Windows. Cela ne marche pas sur Li
 2. Dis ce que tu veux. Quand tu arrêtes de parler, c’est envoyé.
 3. Les IA répondent à voix haute, chacune avec sa propre voix. Puis c’est de nouveau à toi.
 Sur Android, tu peux aussi couper la parole : commence simplement à parler, et l’IA s’arrête et écoute. Pour cela, le micro reste allumé jusqu’à la fin de la conversation. Sur tous les appareils, tu peux toucher le micro pendant qu’une IA parle. Elle s’arrête, et c’est ton tour.
+Si aucune IA ne peut répondre, l’une d’elles dit pourquoi, puis c’est de nouveau à toi.
 Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, avec ta propre clé (GPT-OSS, Mistral, ChatGPT). Cette entreprise transforme le son en mots. La clé GPT-OSS est gratuite. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Connecter Google Drive, Google Docs, Google Agenda, OneDrive et GitHub
 Touche le plus à côté de la zone de message, puis Connexions. Elles sont aussi dans le menu, sous Outils joints. Touche un service, puis Ouvrir. Il s’ouvre dans ton propre compte. CollabRater ne s’y connecte jamais.

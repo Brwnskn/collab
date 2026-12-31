@@ -165,6 +165,7 @@ CollabRater nu ține evidența sumelor cerute de companiile de IA, pentru că pr
 # Conversații
 ## Trimite un mesaj
 Scrie în caseta de mesaj și apasă pe Trimite. Pe un computer, Enter trimite, iar Shift+Enter începe un rând nou. Cât timp lucrează IA-urile, Trimite devine Oprește.
+Dacă le oprești, un răspuns neterminat nu se afișează.
 Apasă pe un mesaj de-al tău ca să vezi Copiază și Modifică și întreabă din nou.
 ## Întreabă un singur IA
 Mesajele tale ajung la toate IA-urile de la masă. Ca să întrebi doar unul, apasă pe caseta lui de deasupra conversației. Atunci răspunde doar acel IA. Apasă din nou pe casetă ca să revii la toată lumea. Asta nu este privat: celelalte IA-uri pot citi în continuare ce scrii acolo. Ca să vorbești doar cu un IA, folosește Privat.
@@ -356,6 +357,7 @@ Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
 2. Spune ce vrei. Când te oprești din vorbit, se trimite.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
 Pe Android poți și să întrerupi: începe pur și simplu să vorbești, iar IA se oprește și ascultă. Pentru asta, microfonul rămâne pornit până închei discuția. Pe orice dispozitiv poți atinge microfonul în timp ce o IA vorbește. Se oprește și e rândul tău.
+Dacă nicio IA nu poate răspunde, una dintre ele spune de ce, apoi este din nou rândul tău.
 Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android, CollabRater ascultă singur, cu propria ta cheie (GPT-OSS, ChatGPT). Acea companie transformă sunetul în cuvinte. Cheia pentru GPT-OSS este gratuită. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
 ## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
 Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.

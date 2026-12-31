@@ -165,6 +165,7 @@ CollabRater nesleduje, kolik ti firmy s AI účtují, protože jejich ceny se mo
 # Chatování
 ## Odeslání zprávy
 Piš do pole zprávy a klepni na Odeslat. Na počítači Enter odesílá a Shift+Enter začne nový řádek. Když AI pracují, změní se Odeslat na Stop.
+Když je zastavíš, nedokončená odpověď se nezobrazí.
 Klepni na svou zprávu a uvidíš Kopírovat a Upravit a zeptat se znovu.
 ## Otázka jen pro jednu AI
 Tvoje zprávy dostává každá AI u stolu. Chceš-li se zeptat jen jedné, klepni na její rámeček nad rozhovorem. Pak odpoví jen ona. Dalším klepnutím na rámeček se vrátíš ke všem. Tohle není soukromé: ostatní AI si pořád mohou přečíst, co tam píšeš. Chceš-li mluvit jen s jednou AI, použij Soukromě.
@@ -356,6 +357,7 @@ Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
 2. Řekni, co chceš. Když přestaneš mluvit, odešle se to.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.
 Na Androidu můžeš AI i skočit do řeči: prostě začni mluvit a AI přestane a poslouchá. Mikrofon proto zůstává zapnutý, dokud rozhovor neukončíš. Na každém zařízení můžeš klepnout na mikrofon, když AI mluví. Přestane a jsi na řadě ty.
+Když žádná AI nemůže odpovědět, jedna z nich řekne proč a pak jsi zase na řadě ty.
 Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, s tvým vlastním klíčem (GPT-OSS, ChatGPT). Tato firma převede zvuk na slova. Klíč pro GPT-OSS je zdarma. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Propojení s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubem
 Klepni na plus vedle pole zprávy a pak na Připojení. Najdeš je i v nabídce pod Nástroji. Klepni na jedno a pak na Otevřít. Otevře se ve tvém vlastním účtu. CollabRater se do něj nikdy nepřihlašuje.

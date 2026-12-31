@@ -165,6 +165,7 @@ CollabRater ei seuraa, mitä tekoäly-yritykset veloittavat sinulta, koska niide
 # Keskusteleminen
 ## Lähetä viesti
 Kirjoita viestikenttään ja napauta Lähetä. Tietokoneella Enter lähettää ja Shift+Enter aloittaa uuden rivin. Kun tekoälyt työskentelevät, Lähetä-painikkeen tilalla on Pysäytä.
+Jos pysäytät ne, keskeneräistä vastausta ei näytetä.
 Napauta omaa viestiäsi, niin näet Kopioi ja Muuta ja kysy uudelleen.
 ## Kysy vain yhdeltä tekoälyltä
 Viestisi menevät jokaiselle pöydän tekoälylle. Jos haluat kysyä vain yhdeltä, napauta sen ruutua keskustelun yläpuolella. Silloin vain se vastaa. Napauta ruutua uudelleen, niin puhut taas kaikille. Tämä ei ole yksityistä: muut tekoälyt voivat edelleen lukea, mitä siihen kirjoitat. Jos haluat jutella vain yhden tekoälyn kanssa, käytä painiketta Yksityinen.
@@ -356,6 +357,7 @@ Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxiss
 2. Sano, mitä haluat. Kun lopetat puhumisen, se lähetetään.
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
 Androidissa voit myös keskeyttää: ala vain puhua, niin tekoäly lopettaa ja kuuntelee. Siksi mikrofoni pysyy päällä, kunnes lopetat keskustelun. Joka laitteella voit napauttaa mikrofonia tekoälyn puhuessa. Se lopettaa, ja on sinun vuorosi.
+Jos mikään tekoäly ei voi vastata, yksi niistä kertoo syyn, ja sitten on taas sinun vuorosi.
 Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). Kyseinen yritys muuttaa äänen sanoiksi. GPT-OSS-avain on ilmainen. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.

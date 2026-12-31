@@ -165,6 +165,7 @@ CollabRater nesleduje, koľko ti firmy s AI účtujú, lebo ich ceny sa môžu k
 # Četovanie
 ## Odoslanie správy
 Píš do poľa správy a ťukni na Odoslať. Na počítači Enter odosiela a Shift+Enter začne nový riadok. Keď AI pracujú, zmení sa Odoslať na Stop.
+Ak ich zastavíš, nedokončená odpoveď sa nezobrazí.
 Ťukni na svoju správu a uvidíš Kopírovať a Upraviť a opýtať sa znova.
 ## Otázka iba pre jednu AI
 Tvoje správy dostáva každá AI pri stole. Ak sa chceš opýtať iba jednej, ťukni na jej rámček nad rozhovorom. Potom odpovie iba ona. Ďalším ťuknutím na rámček sa vrátiš ku všetkým. Toto nie je súkromné: ostatné AI si stále môžu prečítať, čo tam píšeš. Ak chceš hovoriť iba s jednou AI, použi Súkromne.
@@ -356,6 +357,7 @@ Funguje to na Androide, iPhone, iPade, Macu a vo Windows. Na Linuxe nie.
 2. Povedz, čo chceš. Keď prestaneš hovoriť, odošle sa to.
 3. AI odpovedajú nahlas, každá vlastným hlasom. Potom si zase na rade ty.
 V Androide môžeš AI aj skočiť do reči: jednoducho začni hovoriť a AI prestane a počúva. Mikrofón preto zostáva zapnutý, kým rozhovor neukončíš. Na každom zariadení môžeš ťuknúť na mikrofón, keď AI hovorí. Prestane a si na rade ty.
+Ak žiadna AI nemôže odpovedať, jedna z nich povie prečo a potom si zase na rade ty.
 Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. V Androide počúva CollabRater sám, s tvojím vlastným kľúčom (GPT-OSS, ChatGPT). Táto firma premení zvuk na slová. Kľúč pre GPT-OSS je bezplatný. V iných zariadeniach to robí hlasová služba Windows alebo Apple. Zvuk nikdy neuchovávame.
 ## Prepojenie s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubom
 Ťukni na plus vedľa poľa správy a potom na Pripojenia. Nájdeš ich aj v ponuke pod Nástrojmi. Ťukni na jedno a potom na Otvoriť. Otvorí sa v tvojom vlastnom účte. CollabRater sa doň nikdy neprihlasuje.

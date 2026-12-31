@@ -164,6 +164,7 @@ CollabRater erfasst nicht, was die KI-Unternehmen dir berechnen, weil sich ihre 
 # Chatten
 ## Eine Nachricht senden
 Schreib ins Nachrichtenfeld und tippe auf „Senden“. Am Computer sendet die Eingabetaste, und Umschalt+Eingabe beginnt eine neue Zeile. Während die KIs arbeiten, wird aus „Senden“ die Taste „Stopp“.
+Wenn du sie stoppst, erscheint eine unfertige Antwort nicht.
 Tippe auf eine eigene Nachricht, dann siehst du „Kopieren“ und „Ändern und neu fragen“.
 ## Nur eine KI fragen
 Deine Nachrichten gehen an alle KIs am Tisch. Um nur eine zu fragen, tippe über dem Gespräch auf ihr Feld. Dann antwortet nur sie. Tippe noch einmal darauf, um wieder alle zu fragen. Das ist nicht privat: Die anderen KIs können weiter lesen, was du dort schreibst. Um allein mit einer KI zu sprechen, nutze „Privat“.
@@ -354,6 +355,7 @@ Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
 Auf Android kannst du auch dazwischenreden: Sprich einfach los, und die KI hört auf und hört dir zu. Dafür bleibt das Mikrofon an, bis du das Gespräch beendest. Auf jedem Gerät kannst du auf das Mikrofon tippen, während eine KI spricht. Sie hört auf, und du bist dran.
+Kann keine KI antworten, sagt eine von ihnen, warum, und dann bist du wieder dran.
 Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS, Mistral, ChatGPT). Dieses Unternehmen macht aus dem Ton Worte. Der Schlüssel für GPT-OSS ist kostenlos. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.

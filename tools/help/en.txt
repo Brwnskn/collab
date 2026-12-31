@@ -171,6 +171,7 @@ CollabRater does not track what the AI companies charge you, because their price
 # Chatting
 ## Send a message
 Type in the message box and tap Send. On a computer, Enter sends and Shift+Enter starts a new line. While the AIs work, Send turns into Stop.
+If you stop them, an answer that was not finished does not show.
 Tap a message of your own to see Copy and Change and ask again.
 ## Ask just one AI
 Your messages go to every AI at the table. To ask just one, tap its box above the conversation. Then only that AI answers. Tap the box again to go back to everyone. This is not private: the other AIs can still read what you write there. To talk with one AI alone, use Private.
@@ -369,6 +370,7 @@ This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
 On Android you can also cut in: just start to speak, and the AI stops and listens. For that, the microphone stays on until you end the talk. On every device you can tap the microphone while an AI speaks. It stops, and it is your turn.
+If no AI can answer, one of them says why, and then it is your turn again.
 To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, on your device. It needs no key and no internet for that, and the sound never leaves the device. If the app is in another language than English, it needs your own key (GPT-OSS, Mistral, ChatGPT), and that company turns the sound into words. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.

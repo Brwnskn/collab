@@ -165,6 +165,7 @@ CollabRater houdt niet bij wat de AI-bedrijven je in rekening brengen, omdat hun
 # Chatten
 ## Een bericht versturen
 Typ in het berichtvak en tik op Versturen. Op een computer verstuurt Enter het bericht en begint Shift+Enter een nieuwe regel. Terwijl de AI’s werken, verandert Versturen in Stop.
+Als je ze stopt, wordt een onaf antwoord niet getoond.
 Tik op een bericht van jezelf om Kopiëren en Aanpassen en opnieuw vragen te zien.
 ## Maar één AI iets vragen
 Je berichten gaan naar elke AI aan tafel. Wil je er maar één iets vragen, tik dan op het vak van die AI boven het gesprek. Dan antwoordt alleen die AI. Tik nog eens op het vak om weer met iedereen te praten. Dit is niet privé: de andere AI’s kunnen nog steeds lezen wat je daar schrijft. Wil je met één AI alleen praten, gebruik dan Privé.
@@ -356,6 +357,7 @@ Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
 2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
 Op Android kun je ook onderbreken: begin gewoon te praten, en de AI stopt en luistert. Daarvoor blijft de microfoon aan tot je het gesprek beëindigt. Op elk apparaat kun je op de microfoon tikken terwijl een AI praat. Die stopt, en dan ben jij aan de beurt.
+Kan geen enkele AI antwoorden, dan zegt een van hen waarom, en daarna ben jij weer aan de beurt.
 Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, ChatGPT). Dat bedrijf maakt van het geluid woorden. De sleutel voor GPT-OSS is gratis. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.

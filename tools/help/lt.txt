@@ -165,6 +165,7 @@ CollabRater neseka, kiek iš tavęs ima DI įmonės, nes jų kainos gali bet kad
 # Pokalbiai
 ## Išsiųsk žinutę
 Rašyk žinutės lauke ir paliesk Siųsti. Kompiuteryje „Enter“ siunčia, o „Shift+Enter“ pradeda naują eilutę. Kol DI dirba, vietoj Siųsti rodoma Stabdyti.
+Jei juos sustabdai, nebaigtas atsakymas nerodomas.
 Paliesk savo žinutę, kad pamatytum Kopijuoti ir Pakeisti ir klausti dar kartą.
 ## Klausk tik vieno DI
 Tavo žinutės pasiekia kiekvieną DI prie stalo. Kad klaustum tik vieno, paliesk jo langelį virš pokalbio. Tada atsako tik tas DI. Paliesk langelį dar kartą, kad vėl kreiptumeisi į visus. Tai nėra privatu: kiti DI vis tiek gali skaityti, ką ten rašai. Kad kalbėtum tik su vienu DI, naudok Privačiai.
@@ -356,6 +357,7 @@ Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. 
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
 „Android“ įrenginyje gali ir įsiterpti: tiesiog pradėk kalbėti, ir DI nutils bei klausysis. Todėl mikrofonas lieka įjungtas, kol baigsi pokalbį. Kiekviename įrenginyje gali paliesti mikrofoną, kol DI kalba. Jis nutils, ir bus tavo eilė.
+Jei nė vienas DI negali atsakyti, vienas jų pasako kodėl, ir tada vėl tavo eilė.
 Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, su tavo paties raktu (GPT-OSS, ChatGPT). Ta įmonė paverčia garsą žodžiais. GPT-OSS raktas nemokamas. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.

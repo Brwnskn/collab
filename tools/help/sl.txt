@@ -165,6 +165,7 @@ CollabRater ne spremlja, koliko ti zaračunajo podjetja za UI, ker se njihove ce
 # Klepet
 ## Pošlji sporočilo
 Piši v polje za sporočilo in tapni Pošlji. Na računalniku Enter pošlje, Shift+Enter pa začne novo vrstico. Medtem ko UI delajo, se Pošlji spremeni v Ustavi.
+Če jih ustaviš, se nedokončan odgovor ne prikaže.
 Tapni svoje sporočilo, da vidiš Kopiraj in Spremeni in vprašaj znova.
 ## Vprašaj samo eno UI
 Tvoja sporočila gredo vsaki UI za mizo. Če želiš vprašati samo eno, tapni njen okvir nad pogovorom. Potem odgovarja samo ta UI. Znova tapni okvir, da se vrneš k vsem. To ni zasebno: druge UI lahko še vedno preberejo, kar tam napišeš. Če se želiš pogovarjati samo z eno UI, uporabi Zasebno.
@@ -356,6 +357,7 @@ To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Li
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
 V Androidu lahko tudi prekineš: preprosto začni govoriti in UI utihne ter posluša. Zato mikrofon ostane vklopljen, dokler pogovora ne končaš. Na vsaki napravi se lahko dotakneš mikrofona, medtem ko UI govori. Utihne in na vrsti si ti.
+Če nobena UI ne more odgovoriti, ena od njih pove, zakaj, nato si spet na vrsti ti.
 Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT). To podjetje spremeni zvok v besede. Ključ za GPT-OSS je brezplačen. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.

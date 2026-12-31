@@ -165,6 +165,7 @@ CollabRater neseko tam, cik no tevis iekasē MI uzņēmumi, jo to cenas var main
 # Čatošana
 ## Nosūti ziņu
 Raksti ziņas laukā un pieskaries Sūtīt. Datorā Enter nosūta, bet Shift+Enter sāk jaunu rindu. Kamēr MI strādā, pogas Sūtīt vietā ir Apturēt.
+Ja tu tos apturi, nepabeigta atbilde netiek rādīta.
 Pieskaries savai ziņai, lai redzētu Kopēt un Mainīt un jautāt vēlreiz.
 ## Jautā tikai vienam MI
 Tavas ziņas nonāk pie katra MI pie galda. Lai jautātu tikai vienam, pieskaries tā lodziņam virs sarunas. Tad atbild tikai šis MI. Pieskaries lodziņam vēlreiz, lai atkal uzrunātu visus. Tas nav privāti: citi MI joprojām var izlasīt, ko tur raksti. Lai runātu tikai ar vienu MI, izmanto Privāti.
@@ -356,6 +357,7 @@ Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarboj
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
 Android ierīcē vari arī pārtraukt: vienkārši sāc runāt, un MI apklust un klausās. Tāpēc mikrofons paliek ieslēgts, līdz tu beidz sarunu. Jebkurā ierīcē vari pieskarties mikrofonam, kamēr MI runā. Tas apklust, un ir tava kārta.
+Ja neviens MI nevar atbildēt, viens no tiem pasaka, kāpēc, un tad atkal ir tava kārta.
 Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, ChatGPT). Šis uzņēmums pārvērš skaņu vārdos. GPT-OSS atslēga ir bez maksas. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.

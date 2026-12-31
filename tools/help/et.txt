@@ -165,6 +165,7 @@ CollabRater ei jälgi, kui palju TI-ettevõtted sinult võtavad, sest nende hinn
 # Vestlemine
 ## Saada sõnum
 Kirjuta sõnumiväljale ja puuduta Saada. Arvutis saadab Enter sõnumi ja Shift+Enter alustab uut rida. Kui TI-d töötavad, on nupu Saada asemel Peata.
+Kui sa need peatad, siis pooleli jäänud vastust ei näidata.
 Puuduta oma sõnumit, et näha Kopeeri ja Muuda ja küsi uuesti.
 ## Küsi ainult ühelt TI-lt
 Sinu sõnumid lähevad igale laua taga olevale TI-le. Et küsida ainult ühelt, puuduta tema kasti vestluse kohal. Siis vastab ainult see TI. Puuduta kasti uuesti, et pöörduda taas kõigi poole. See ei ole privaatne: teised TI-d saavad ikka lugeda, mida sa sinna kirjutad. Et rääkida ainult ühe TI-ga, kasuta nuppu Privaatne.
@@ -356,6 +357,7 @@ See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei 
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
 Androidis saad ka vahele rääkida: hakka lihtsalt rääkima ning tehisaru jääb vait ja kuulab. Selleks jääb mikrofon sisse, kuni vestluse lõpetad. Igas seadmes saad puudutada mikrofoni, kui tehisaru räägib. See jääb vait ja on sinu kord.
+Kui ükski TI ei saa vastata, ütleb üks neist, miks, ja siis on jälle sinu kord.
 Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu enda võtmega (GPT-OSS, ChatGPT). See ettevõte muudab heli sõnadeks. GPT-OSS-i võti on tasuta. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.

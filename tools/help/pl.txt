@@ -165,6 +165,7 @@ CollabRater nie śledzi, ile pobierają od ciebie firmy AI, bo ich ceny mogą si
 # Czatowanie
 ## Wysyłanie wiadomości
 Pisz w polu wiadomości i dotknij Wyślij. Na komputerze Enter wysyła, a Shift+Enter zaczyna nową linię. Gdy AI pracują, Wyślij zmienia się w Stop.
+Jeśli je zatrzymasz, niedokończona odpowiedź się nie pojawi.
 Dotknij swojej wiadomości, aby zobaczyć Kopiuj i Zmień i zapytaj ponownie.
 ## Pytanie tylko do jednej AI
 Twoje wiadomości trafiają do każdej AI przy stole. Aby zapytać tylko jedną, dotknij jej ramki nad rozmową. Wtedy odpowiada tylko ta AI. Dotknij ramki jeszcze raz, aby wrócić do wszystkich. To nie jest prywatne: inne AI nadal mogą czytać, co tam piszesz. Aby rozmawiać tylko z jedną AI, użyj Prywatnie.
@@ -356,6 +357,7 @@ To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Lin
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
 Na Androidzie możesz też przerwać: po prostu zacznij mówić, a AI przestanie i posłucha. Dlatego mikrofon jest włączony, dopóki nie zakończysz rozmowy. Na każdym urządzeniu możesz dotknąć mikrofonu, gdy AI mówi. Przestanie i będzie twoja kolej.
+Jeśli żadna AI nie może odpowiedzieć, jedna z nich mówi dlaczego, a potem znów twoja kolej.
 Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim własnym kluczu (GPT-OSS, ChatGPT). Ta firma zamienia dźwięk na słowa. Klucz do GPT-OSS jest darmowy. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.

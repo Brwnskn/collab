@@ -165,6 +165,7 @@ CollabRater följer inte vad AI-företagen tar betalt av dig, eftersom deras pri
 # Chatta
 ## Skicka ett meddelande
 Skriv i meddelanderutan och tryck på Skicka. På en dator skickar Enter, och Skift+Enter börjar en ny rad. Medan AI:erna arbetar blir Skicka till Stopp.
+Om du stoppar dem visas inte ett svar som inte blev klart.
 Tryck på ett av dina egna meddelanden för att se Kopiera och Ändra och fråga igen.
 ## Fråga bara en AI
 Dina meddelanden går till alla AI:er vid bordet. Vill du fråga bara en trycker du på dess ruta ovanför samtalet. Då svarar bara den AI:n. Tryck på rutan igen för att gå tillbaka till alla. Det här är inte privat: de andra AI:erna kan fortfarande läsa det du skriver där. Vill du prata med en AI ensam använder du Privat.
@@ -356,6 +357,7 @@ Det fungerar på Android, iPhone, iPad, Mac och Windows. Det fungerar inte på L
 2. Säg det du vill. När du slutar prata skickas det.
 3. AI:erna svarar högt, var och en med sin egen röst. Sedan är det din tur igen.
 På Android kan du också avbryta: börja bara prata, så slutar AI:n och lyssnar. Därför är mikrofonen på tills du avslutar samtalet. På alla enheter kan du trycka på mikrofonen medan en AI talar. Den slutar, och det är din tur.
+Om ingen AI kan svara säger en av dem varför, och sedan är det din tur igen.
 Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, med din egen nyckel (GPT-OSS, ChatGPT). Det företaget gör om ljudet till ord. Nyckeln till GPT-OSS är kostnadsfri. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Anslut Google Drive, Google Docs, Google Calendar, OneDrive och GitHub
 Tryck på plusset bredvid meddelanderutan och sedan på Anslutningar. De finns också i menyn under Verktyg. Tryck på en och sedan på Öppna. Den öppnas i ditt eget konto. CollabRater loggar aldrig in där.
