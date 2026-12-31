@@ -1,4 +1,4 @@
-# To complete: 46
+# To complete: 47
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 - [ ] 4. No long wait in a talk (needs Carl, somebody else or a device)
@@ -47,3 +47,4 @@ Written by tools/check_list.py from the code itself. Do not change it by hand.
 - [ ] 84. No keys at all
 - [ ] 85. The Round Table with more than 3 AIs
 - [ ] 86. The sports and equity terminal
+- [ ] 87. The app saves everything by itself on the device, packed smaller without a letter changed, and the user decides about a password
