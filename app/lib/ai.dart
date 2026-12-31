@@ -1034,7 +1034,6 @@ String startingModel(String ai, List<String> models) {
     'sea-lion' => const ['SEA-LION'],
     'ollama' => const ['gpt-oss'],
     'perplexity' => const ['sonar'],
-    'compound' => const ['mini'],
     // The smaller ones answer sooner and cost less.
     _ => const ['flash', 'lite', 'mini', 'small', 'turbo'],
   }) {

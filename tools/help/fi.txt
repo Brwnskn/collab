@@ -184,7 +184,7 @@ Androidissa CollabRater kuuntelee itse, omalla avaimellasi (GPT-OSS, ChatGPT). K
 Napauta Kuuntele vastauksen alla. Jos haluat kuulla kaiken, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
 Android: Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
 ## Hae verkosta
-Verkkohaku on alusta asti päällä. Se toimii avaimellasi, kun käytössä on ChatGPT, Claude, Gemini, Perplexity, GPT-OSS tai Compound, ja se voi maksaa lisää. Ilmainen Gemini-avain ei voi hakea. Poista haku käytöstä säätöpainikkeella kohdan Yhteinen suunnitelma vieressä. Lähteet on lueteltu vastauksen alla, ja voit avata niistä jokaisen napauttamalla.
+Verkkohaku on alusta asti päällä. Se toimii avaimellasi, kun käytössä on ChatGPT, Claude, Gemini, Perplexity tai GPT-OSS, ja se voi maksaa lisää. Ilmainen Gemini-avain ei voi hakea. Poista haku käytöstä säätöpainikkeella kohdan Yhteinen suunnitelma vieressä. Lähteet on lueteltu vastauksen alla, ja voit avata niistä jokaisen napauttamalla.
 ## Saat yhden yhdistetyn vastauksen
 Kun useampi kuin yksi tekoäly on vastannut, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Yhdistä yhdeksi vastaukseksi. Saat yhden vastauksen, joka on koottu niistä kaikista.
 ## Tarkista väitteet

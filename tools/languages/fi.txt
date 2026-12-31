@@ -614,7 +614,7 @@
 638|{company} antaa ilmaisen avaimen, jolla on päiväraja.
 639|Yksi ilmainen OpenRouter-avain avaa monta tekoälyä. Ilmaiset vastaavat yhteensä noin 50 kertaa päivässä.
 640|Voi hakea verkosta
-641|Sää, uutiset ja hinnat vaativat tekoälyn, joka osaa hakea: GPT-OSS ja Compound (molemmat ilmaisia), ChatGPT, Claude, Perplexity tai Gemini maksullisella avaimella. Maksullisella avaimella haku voi maksaa lisää.
+641|Sää, uutiset ja hinnat vaativat tekoälyn, joka osaa hakea: GPT-OSS (ilmainen), ChatGPT, Claude, Perplexity tai Gemini maksullisella avaimella. Maksullisella avaimella haku voi maksaa lisää.
 642|1. Valitse tekoälysi.\n2. Kirjoita kysymyksesi tai napauta Puhu ja sano se.\n3. Tekoälyt vastaavat tässä. Valmiit työt näkyvät oikealla tai puhelimessa laatikkopainikkeen takana.
 643|Mistral muuttaa myös vastaukset puheeksi avaimellasi.
 644|Kuullakseen sinua CollabRater tarvitsee GPT-OSS-avaimen. Se on ilmainen.

@@ -934,7 +934,7 @@ class Workspace extends ChangeNotifier {
     }
     final other = [for (final s in c.seats) if (on && s.ai != ai && canSearch(s.ai) && hasKey(s.ai)) _nameOf(s.ai)].firstOrNull;
     return other == null
-        ? 'Nobody at this table can search the web right now. If the question needs live facts, say so in one sentence and tell the user that an AI that can search, such as GPT-OSS or Compound, both free, can be added under "Choose your AIs". Never guess live facts and do not offer unrelated help.'
+        ? 'Nobody at this table can search the web right now. If the question needs live facts, say so in one sentence and tell the user that an AI that can search, such as GPT-OSS, which is free, can be added under "Choose your AIs". Never guess live facts and do not offer unrelated help.'
         : 'You cannot search the web, but $other can. If the question needs live facts, say in one short sentence that $other will look it up, and nothing more. Never guess live facts.';
   }
 

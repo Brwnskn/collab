@@ -617,7 +617,7 @@
   "noteFreeKey": "{company}は、1日の上限がある無料のキーを配布しています。",
   "noteOpenRouter": "OpenRouterの無料キー1つで多くのAIが使えます。無料のAIは合わせて1日に約50回答えます。",
   "canSearch": "ウェブを検索できます",
-  "webWho": "天気、ニュース、価格には、検索できるAIが必要です。GPT-OSSとCompound（どちらも無料）、ChatGPT、Claude、Perplexity、または有料キーのGeminiです。有料キーでは検索に追加料金がかかることがあります。",
+  "webWho": "天気、ニュース、価格には、検索できるAIが必要です。GPT-OSS（無料）、ChatGPT、Claude、Perplexity、または有料キーのGeminiです。有料キーでは検索に追加料金がかかることがあります。",
   "howTo": "1. AIを選びます。\n2. 質問を書くか、「会話」をタップして話します。\n3. AIがここで答えます。できあがったものは右側に、電話では箱のボタンの中に表示されます。",
   "speakNoticeKey": "Mistralはあなたのキーで回答も音声に変えます。",
   "voiceKey": "あなたの声を聞くには、CollabRaterにGPT-OSSのキーが必要です。無料です。",

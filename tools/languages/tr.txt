@@ -610,7 +610,7 @@
 638|{company}, günlük sınırı olan ücretsiz bir anahtar verir.
 639|OpenRouter’ın tek bir ücretsiz anahtarı birçok yapay zekâyı açar. Ücretsiz olanlar birlikte günde yaklaşık 50 kez yanıt verir.
 640|Web’de arama yapabilir
-641|Hava durumu, haberler ve fiyatlar için arama yapabilen bir yapay zekâ gerekir: GPT-OSS ve Compound (ikisi de ücretsiz), ChatGPT, Claude, Perplexity veya ücretli anahtarla Gemini. Ücretli anahtarla arama ek ücrete yol açabilir.
+641|Hava durumu, haberler ve fiyatlar için arama yapabilen bir yapay zekâ gerekir: GPT-OSS (ücretsiz), ChatGPT, Claude, Perplexity veya ücretli anahtarla Gemini. Ücretli anahtarla arama ek ücrete yol açabilir.
 642|1. Yapay zekâlarını seç.\n2. Sorunu yaz veya Konuşma’ya dokunup söyle.\n3. Yapay zekâlar burada yanıt verir. Biten işler sağda, telefonda ise kutulu düğmenin arkasındadır.
 643|Mistral, senin anahtarınla yanıtları da sese çevirir.
 644|CollabRater’ın seni duyması için bir GPT-OSS anahtarı gerekir. Ücretsizdir.

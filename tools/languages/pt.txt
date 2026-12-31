@@ -618,7 +618,7 @@
 638|{company} dá uma chave grátis com um limite por dia.
 639|Uma só chave grátis do OpenRouter abre muitas IA. Juntas, as gratuitas respondem cerca de 50 vezes por dia.
 640|Pode pesquisar na web
-641|O tempo, as notícias e os preços precisam de uma IA que saiba pesquisar: GPT-OSS e Compound (ambas grátis), ChatGPT, Claude, Perplexity ou Gemini com uma chave paga. Com uma chave paga, uma pesquisa pode custar mais.
+641|O tempo, as notícias e os preços precisam de uma IA que saiba pesquisar: GPT-OSS (grátis), ChatGPT, Claude, Perplexity ou Gemini com uma chave paga. Com uma chave paga, uma pesquisa pode custar mais.
 642|1. Escolhe as tuas IA.\n2. Escreve a tua pergunta, ou toca em Conversar e diz.\n3. As IA respondem aqui. O trabalho terminado aparece à direita, ou atrás do botão da caixa num telemóvel.
 643|A Mistral também transforma as respostas em voz, com a tua chave.
 644|Para te ouvir, o CollabRater precisa de uma chave do GPT-OSS. É grátis.

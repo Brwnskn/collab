@@ -184,7 +184,7 @@ Android ierīcē CollabRater klausās pats, ar tavu paša atslēgu (GPT-OSS, Cha
 Pieskaries Klausīties zem atbildes. Lai dzirdētu visu, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
 Android: Atbildes šajā ierīcē nolasa datora radīta balss.
 ## Meklē tīmeklī
-Meklēšana tīmeklī ir ieslēgta no paša sākuma. Tā darbojas ar tavu ChatGPT, Claude, Gemini, Perplexity, GPT-OSS vai Compound atslēgu un var maksāt papildus. Ar bezmaksas Gemini atslēgu meklēt nevar. To izslēdz ar slīdņu pogu blakus Kopīgais plāns. Avoti ir uzskaitīti zem atbildes, un katru vari atvērt ar pieskārienu.
+Meklēšana tīmeklī ir ieslēgta no paša sākuma. Tā darbojas ar tavu ChatGPT, Claude, Gemini, Perplexity vai GPT-OSS atslēgu un var maksāt papildus. Ar bezmaksas Gemini atslēgu meklēt nevar. To izslēdz ar slīdņu pogu blakus Kopīgais plāns. Avoti ir uzskaitīti zem atbildes, un katru vari atvērt ar pieskārienu.
 ## Saņem vienu apvienotu atbildi
 Kad ir atbildējis vairāk nekā viens MI, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Apvienot vienā atbildē. Saņem vienu atbildi, kas veidota no visām.
 ## Pārbaudi apgalvojumus

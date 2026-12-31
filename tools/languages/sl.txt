@@ -614,7 +614,7 @@
 638|{company} da brezplačen ključ z dnevno omejitvijo.
 639|En brezplačen ključ OpenRouter odpre veliko UI. Brezplačne skupaj odgovorijo približno 50-krat na dan.
 640|Zna iskati po spletu
-641|Za vreme, novice in cene potrebuješ UI, ki zna iskati: GPT-OSS in Compound (obe brezplačni), ChatGPT, Claude, Perplexity ali Gemini s plačljivim ključem. S plačljivim ključem lahko iskanje stane dodatno.
+641|Za vreme, novice in cene potrebuješ UI, ki zna iskati: GPT-OSS (brezplačen), ChatGPT, Claude, Perplexity ali Gemini s plačljivim ključem. S plačljivim ključem lahko iskanje stane dodatno.
 642|1. Izberi svoje UI.\n2. Napiši vprašanje ali tapni Pogovor in ga povej.\n3. UI odgovarjajo tukaj. Končano delo je na desni, na telefonu pa za gumbom s škatlo.
 643|Mistral s tvojim ključem v govor spremeni tudi odgovore.
 644|Da te CollabRater sliši, potrebuje ključ za GPT-OSS. Je brezplačen.

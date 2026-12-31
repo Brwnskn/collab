@@ -191,7 +191,7 @@ On Android, CollabRater listens by itself, on your device. It needs no key and n
 Tap Listen under an answer. To hear everything, tap the controls button beside Shared plan, then Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
 Android: The answers are spoken on this device, by a voice made by a computer.
 ## Search the web
-Web search is on from the start. It works with your key for ChatGPT, Claude, Gemini, Perplexity, GPT-OSS or Compound, and it can cost extra. A free Gemini key can’t search. To turn it off, tap the controls button beside Shared plan. The sources are listed under the answer, and you can tap each one to open it.
+Web search is on from the start. It works with your key for ChatGPT, Claude, Gemini, Perplexity or GPT-OSS, and it can cost extra. A free Gemini key can’t search. To turn it off, tap the controls button beside Shared plan. The sources are listed under the answer, and you can tap each one to open it.
 ## Get one combined answer
 When more than one AI has answered, tap the controls button beside Shared plan, then Combine into one answer. You get a single answer made from all of them.
 ! Combining answers: Three speech bubbles in three colors flowing into one larger bubble.

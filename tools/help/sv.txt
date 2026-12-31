@@ -184,7 +184,7 @@ På Android lyssnar CollabRater själv, med din egen nyckel (GPT-OSS, ChatGPT). 
 Tryck på Lyssna under ett svar. Vill du höra allt trycker du på knappen med reglage bredvid Gemensam plan och sedan på Lyssna på hela chatten. Varje AI har sin egen röst när din enhet har tillräckligt många. Du väljer rösterna och läshastigheten i Inställningar. Tryck på Stoppa rösterna för att sluta.
 Android: Svaren läses upp på den här enheten av en datorskapad röst.
 ## Sök på webben
-Webbsökning är på från början. Den fungerar med din nyckel till ChatGPT, Claude, Gemini, Perplexity, GPT-OSS eller Compound och kan kosta extra. En kostnadsfri Gemini-nyckel kan inte söka. Stäng av den med knappen med reglage bredvid Gemensam plan. Källorna står under svaret, och du kan trycka på var och en för att öppna den.
+Webbsökning är på från början. Den fungerar med din nyckel till ChatGPT, Claude, Gemini, Perplexity eller GPT-OSS och kan kosta extra. En kostnadsfri Gemini-nyckel kan inte söka. Stäng av den med knappen med reglage bredvid Gemensam plan. Källorna står under svaret, och du kan trycka på var och en för att öppna den.
 ## Få ett samlat svar
 När mer än en AI har svarat trycker du på knappen med reglage bredvid Gemensam plan och sedan på Slå ihop till ett svar. Då får du ett enda svar som bygger på allas.
 ## Kontrollera påståendena

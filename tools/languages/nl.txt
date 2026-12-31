@@ -618,7 +618,7 @@
 638|{company} geeft een gratis sleutel met een limiet per dag.
 639|Eén gratis sleutel van OpenRouter opent veel AI’s. Samen antwoorden de gratis AI’s ongeveer 50 keer per dag.
 640|Kan op internet zoeken
-641|Voor het weer, nieuws en prijzen heb je een AI nodig die kan zoeken: GPT-OSS en Compound (allebei gratis), ChatGPT, Claude, Perplexity of Gemini met een betaalde sleutel. Met een betaalde sleutel kan zoeken extra kosten.
+641|Voor het weer, nieuws en prijzen heb je een AI nodig die kan zoeken: GPT-OSS (gratis), ChatGPT, Claude, Perplexity of Gemini met een betaalde sleutel. Met een betaalde sleutel kan zoeken extra kosten.
 642|1. Kies je AI’s.\n2. Schrijf je vraag, of tik op Praten en zeg hem.\n3. De AI’s antwoorden hier. Afgerond werk staat rechts, of op een telefoon achter de knop met de doos.
 643|Mistral zet ook de antwoorden om in spraak, met jouw sleutel.
 644|Om je te horen heeft CollabRater een sleutel voor GPT-OSS nodig. Die is gratis.

@@ -184,7 +184,7 @@ V Androidu CollabRater posluša sam, s tvojim lastnim ključem (GPT-OSS, ChatGPT
 Tapni Poslušaj pod odgovorom. Če želiš slišati vse, tapni gumb z drsniki ob Skupni načrt in nato Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
 Android: Odgovore v tej napravi bere glas, ki ga je ustvaril računalnik.
 ## Išči po spletu
-Iskanje po spletu je vklopljeno od začetka. Deluje s tvojim ključem za ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ali Compound in lahko stane več. Z brezplačnim ključem Gemini iskanje ni mogoče. Izklopiš ga z gumbom z drsniki ob Skupni načrt. Viri so navedeni pod odgovorom in vsakega lahko s tapom odpreš.
+Iskanje po spletu je vklopljeno od začetka. Deluje s tvojim ključem za ChatGPT, Claude, Gemini, Perplexity ali GPT-OSS in lahko stane več. Z brezplačnim ključem Gemini iskanje ni mogoče. Izklopiš ga z gumbom z drsniki ob Skupni načrt. Viri so navedeni pod odgovorom in vsakega lahko s tapom odpreš.
 ## Dobi en združen odgovor
 Ko je odgovorila več kot ena UI, tapni gumb z drsniki ob Skupni načrt in nato Združi v en odgovor. Dobiš en sam odgovor, sestavljen iz vseh.
 ## Preveri trditve

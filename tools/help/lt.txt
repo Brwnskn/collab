@@ -184,7 +184,7 @@ Paliesk mikrofoną žinutės lauke ir kalbėk. Kai baigsi, tavo žodžiai bus la
 Paliesk Klausyti po atsakymu. Kad išgirstum viską, paliesk slankiklių mygtuką šalia Bendras planas, tada Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
 Android: Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
 ## Ieškok internete
-Paieška internete įjungta nuo pradžių. Ji veikia su tavo ChatGPT, Claude, Gemini, Perplexity, GPT-OSS arba Compound raktu ir gali kainuoti papildomai. Su nemokamu Gemini raktu ieškoti negalima. Ją išjungsi slankiklių mygtuku šalia Bendras planas. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
+Paieška internete įjungta nuo pradžių. Ji veikia su tavo ChatGPT, Claude, Gemini, Perplexity arba GPT-OSS raktu ir gali kainuoti papildomai. Su nemokamu Gemini raktu ieškoti negalima. Ją išjungsi slankiklių mygtuku šalia Bendras planas. Šaltiniai išvardyti po atsakymu, ir kiekvienas atsidaro palietus.
 ## Gauk vieną bendrą atsakymą
 Kai atsako daugiau nei vienas DI, paliesk slankiklių mygtuką šalia Bendras planas, tada Sujungti į vieną atsakymą. Gauni vieną atsakymą, sudarytą iš visų.
 ## Patikrink teiginius

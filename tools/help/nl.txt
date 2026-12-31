@@ -184,7 +184,7 @@ Op Android luistert CollabRater zelf, met je eigen sleutel (GPT-OSS, Mistral, Ch
 Tik op Luisteren onder een antwoord. Wil je alles horen, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
 Android: De antwoorden worden op dit apparaat voorgelezen door een computerstem.
 ## Op internet zoeken
-Zoeken op internet staat vanaf het begin aan. Het werkt met je sleutel voor ChatGPT, Claude, Gemini, Perplexity, GPT-OSS of Compound en kan extra kosten. Met een gratis Gemini-sleutel kan het niet. Uitzetten doe je met de knop met de schuifjes naast Gedeeld plan. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
+Zoeken op internet staat vanaf het begin aan. Het werkt met je sleutel voor ChatGPT, Claude, Gemini, Perplexity of GPT-OSS en kan extra kosten. Met een gratis Gemini-sleutel kan het niet. Uitzetten doe je met de knop met de schuifjes naast Gedeeld plan. De bronnen staan onder het antwoord, en je kunt op elke bron tikken om die te openen.
 ## Eén gecombineerd antwoord krijgen
 Als meer dan één AI heeft geantwoord, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op Samenvoegen tot één antwoord. Je krijgt dan één antwoord dat van alle antwoorden samen is gemaakt.
 ## De beweringen controleren

@@ -183,7 +183,7 @@ Auf Android hört CollabRater selbst zu, mit deinem eigenen Schlüssel (GPT-OSS,
 Tippe unter einer Antwort auf „Anhören“. Um alles zu hören, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
 Android: Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
 ## Im Web suchen
-Die Websuche ist von Anfang an eingeschaltet. Sie funktioniert mit deinem Schlüssel für ChatGPT, Claude, Gemini, Perplexity, GPT-OSS oder Compound und kann extra kosten. Mit einem kostenlosen Gemini-Schlüssel geht sie nicht. Zum Ausschalten tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
+Die Websuche ist von Anfang an eingeschaltet. Sie funktioniert mit deinem Schlüssel für ChatGPT, Claude, Gemini, Perplexity oder GPT-OSS und kann extra kosten. Mit einem kostenlosen Gemini-Schlüssel geht sie nicht. Zum Ausschalten tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“. Die Quellen stehen unter der Antwort, und du kannst jede antippen und öffnen.
 ## Eine gemeinsame Antwort bekommen
 Wenn mehr als eine KI geantwortet hat, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Zu einer Antwort zusammenfassen“. Du bekommst eine einzige Antwort aus allen.
 ## Die Aussagen prüfen

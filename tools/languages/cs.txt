@@ -614,7 +614,7 @@
 638|{company} dává klíč zdarma s denním limitem.
 639|Jeden bezplatný klíč OpenRouter otevře mnoho AI. Ty bezplatné dohromady odpoví asi 50krát denně.
 640|Umí hledat na webu
-641|Počasí, zprávy a ceny potřebují AI, která umí hledat: GPT-OSS a Compound (obě zdarma), ChatGPT, Claude, Perplexity nebo Gemini s placeným klíčem. S placeným klíčem může hledání stát něco navíc.
+641|Počasí, zprávy a ceny potřebují AI, která umí hledat: GPT-OSS (zdarma), ChatGPT, Claude, Perplexity nebo Gemini s placeným klíčem. S placeným klíčem může hledání stát něco navíc.
 642|1. Vyber si AI.\n2. Napiš otázku, nebo klepni na Rozhovor a řekni ji.\n3. AI odpovídají tady. Hotová práce je vpravo, na telefonu za tlačítkem s krabicí.
 643|Mistral s tvým klíčem mění na řeč i odpovědi.
 644|Aby tě CollabRater slyšel, potřebuje klíč pro GPT-OSS. Je zdarma.

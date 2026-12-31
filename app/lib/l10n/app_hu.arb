@@ -617,7 +617,7 @@
   "noteFreeKey": "{company} ingyenes kulcsot ad, napi korláttal.",
   "noteOpenRouter": "Az OpenRouter egyetlen ingyenes kulcsa sok MI-t nyit meg. Az ingyenesek együtt naponta körülbelül 50-szer válaszolnak.",
   "canSearch": "Tud keresni a weben",
-  "webWho": "Az időjáráshoz, a hírekhez és az árakhoz olyan MI kell, amely tud keresni: GPT-OSS és Compound (mindkettő ingyenes), ChatGPT, Claude, Perplexity vagy Gemini fizetős kulccsal. Fizetős kulccsal a keresés külön pénzbe kerülhet.",
+  "webWho": "Az időjáráshoz, a hírekhez és az árakhoz olyan MI kell, amely tud keresni: GPT-OSS (ingyenes), ChatGPT, Claude, Perplexity vagy Gemini fizetős kulccsal. Fizetős kulccsal a keresés külön pénzbe kerülhet.",
   "howTo": "1. Válaszd ki az MI-idet.\n2. Írd le a kérdésed, vagy koppints a Beszélgetés hangban gombra, és mondd ki.\n3. Az MI-k itt válaszolnak. A kész munka jobb oldalon látszik, telefonon a dobozos gomb mögött.",
   "speakNoticeKey": "A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.",
   "voiceKey": "Ahhoz, hogy halljon téged, a CollabRaternek GPT-OSS-kulcs kell. Ingyenes.",

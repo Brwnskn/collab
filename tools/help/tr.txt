@@ -184,7 +184,7 @@ Android’de CollabRater kendi anahtarınla kendisi dinler (GPT-OSS, ChatGPT). O
 Bir yanıtın altındaki Dinle düğmesine dokun. Hepsini duymak için Ortak plan yanındaki denetim düğmesine, sonra Tüm sohbeti dinle düğmesine dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
 Android: Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
 ## Web’de ara
-Web araması baştan açıktır. ChatGPT, Claude, Gemini, Perplexity, GPT-OSS veya Compound anahtarınla çalışır ve ek ücreti olabilir. Ücretsiz Gemini anahtarı arama yapamaz. Kapatmak için Ortak plan yanındaki denetim düğmesine dokun. Kaynaklar yanıtın altında listelenir, her birini dokunarak açabilirsin.
+Web araması baştan açıktır. ChatGPT, Claude, Gemini, Perplexity veya GPT-OSS anahtarınla çalışır ve ek ücreti olabilir. Ücretsiz Gemini anahtarı arama yapamaz. Kapatmak için Ortak plan yanındaki denetim düğmesine dokun. Kaynaklar yanıtın altında listelenir, her birini dokunarak açabilirsin.
 ## Tek bir birleşik yanıt al
 Birden fazla yapay zekâ yanıt verdiğinde Ortak plan yanındaki denetim düğmesine, sonra Tek yanıtta birleştir düğmesine dokun. Hepsinden oluşan tek bir yanıt alırsın.
 ## İddiaları kontrol et

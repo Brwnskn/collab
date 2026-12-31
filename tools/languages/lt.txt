@@ -614,7 +614,7 @@
 638|{company} duoda nemokamą raktą su dienos riba.
 639|Vienas nemokamas „OpenRouter“ raktas atidaro daug DI. Nemokami kartu atsako apie 50 kartų per dieną.
 640|Gali ieškoti internete
-641|Orams, naujienoms ir kainoms reikia DI, kuris moka ieškoti: GPT-OSS ir Compound (abu nemokami), ChatGPT, Claude, Perplexity arba Gemini su mokamu raktu. Su mokamu raktu paieška gali kainuoti papildomai.
+641|Orams, naujienoms ir kainoms reikia DI, kuris moka ieškoti: GPT-OSS (nemokamas), ChatGPT, Claude, Perplexity arba Gemini su mokamu raktu. Su mokamu raktu paieška gali kainuoti papildomai.
 642|1. Pasirink savo DI.\n2. Parašyk klausimą arba paliesk Kalbėtis ir jį pasakyk.\n3. DI atsako čia. Baigtas darbas matomas dešinėje, o telefone – už mygtuko su dėže.
 643|„Mistral“ su tavo raktu ir atsakymus paverčia kalba.
 644|Kad tave girdėtų, CollabRater reikia GPT-OSS rakto. Jis nemokamas.

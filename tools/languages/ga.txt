@@ -614,7 +614,7 @@
 638|Tugann {company} eochair saor in aisce le teorainn in aghaidh an lae.
 639|Osclaíonn eochair amháin saor in aisce ó OpenRouter go leor IS. Le chéile, freagraíonn na cinn saor in aisce thart ar 50 uair sa lá.
 640|Is féidir léi an gréasán a chuardach
-641|Teastaíonn IS atá in ann cuardach le haghaidh aimsire, nuachta agus praghsanna: GPT-OSS agus Compound (saor in aisce araon), ChatGPT, Claude, Perplexity, nó Gemini le heochair íoctha. Le heochair íoctha, d’fhéadfadh costas breise a bheith ar chuardach.
+641|Teastaíonn IS atá in ann cuardach le haghaidh aimsire, nuachta agus praghsanna: GPT-OSS (saor in aisce), ChatGPT, Claude, Perplexity, nó Gemini le heochair íoctha. Le heochair íoctha, d’fhéadfadh costas breise a bheith ar chuardach.
 642|1. Roghnaigh do chuid IS.\n2. Scríobh do cheist, nó tapáil Caint agus abair í.\n3. Freagraíonn na IS anseo. Tá obair chríochnaithe ar dheis, nó taobh thiar den chnaipe leis an mbosca ar ghuthán.
 643|Déanann Mistral caint de na freagraí freisin, le d’eochair.
 644|Chun tú a chloisteáil, teastaíonn eochair GPT-OSS ó CollabRater. Tá sí saor in aisce.

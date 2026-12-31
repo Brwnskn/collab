@@ -184,7 +184,7 @@ Pe Android, CollabRater ascultă singur, cu propria ta cheie (GPT-OSS, ChatGPT).
 Apasă pe Ascultă sub un răspuns. Ca să auzi totul, apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
 Android: Răspunsurile sunt citite pe acest dispozitiv de o voce creată de calculator.
 ## Caută pe web
-Căutarea web este activată de la început. Funcționează cu cheia ta pentru ChatGPT, Claude, Gemini, Perplexity, GPT-OSS sau Compound și poate costa în plus. O cheie Gemini gratuită nu poate căuta. O dezactivezi cu butonul cu reglaje de lângă Plan comun. Sursele apar sub răspuns și poți apăsa pe fiecare ca să o deschizi.
+Căutarea web este activată de la început. Funcționează cu cheia ta pentru ChatGPT, Claude, Gemini, Perplexity sau GPT-OSS și poate costa în plus. O cheie Gemini gratuită nu poate căuta. O dezactivezi cu butonul cu reglaje de lângă Plan comun. Sursele apar sub răspuns și poți apăsa pe fiecare ca să o deschizi.
 ## Obține un singur răspuns combinat
 Când au răspuns mai multe IA-uri, apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Combină într-un singur răspuns. Primești un singur răspuns alcătuit din toate.
 ## Verifică afirmațiile

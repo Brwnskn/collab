@@ -614,7 +614,7 @@
 638|{company} daje darmowy klucz z limitem na każdy dzień.
 639|Jeden darmowy klucz OpenRouter otwiera wiele AI. Darmowe odpowiadają łącznie około 50 razy dziennie.
 640|Umie szukać w sieci
-641|Pogoda, wiadomości i ceny wymagają AI, która umie szukać: GPT-OSS i Compound (obie darmowe), ChatGPT, Claude, Perplexity albo Gemini z płatnym kluczem. Z płatnym kluczem wyszukiwanie może kosztować dodatkowo.
+641|Pogoda, wiadomości i ceny wymagają AI, która umie szukać: GPT-OSS (darmowa), ChatGPT, Claude, Perplexity albo Gemini z płatnym kluczem. Z płatnym kluczem wyszukiwanie może kosztować dodatkowo.
 642|1. Wybierz swoje AI.\n2. Napisz pytanie albo dotknij Rozmowa głosowa i je powiedz.\n3. AI odpowiadają tutaj. Gotowa praca jest po prawej, a na telefonie pod przyciskiem z pudełkiem.
 643|Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
 644|Aby cię słyszeć, CollabRater potrzebuje klucza do GPT-OSS. Jest darmowy.

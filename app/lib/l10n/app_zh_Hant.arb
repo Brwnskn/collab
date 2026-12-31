@@ -617,7 +617,7 @@
   "noteFreeKey": "{company} 提供免費金鑰，每天有上限。",
   "noteOpenRouter": "一個 OpenRouter 免費金鑰可以開啟許多 AI。所有免費 AI 合計每天大約回答 50 次。",
   "canSearch": "可以搜尋網頁",
-  "webWho": "天氣、新聞和價格需要能搜尋的 AI：GPT-OSS 和 Compound（都免費）、ChatGPT、Claude、Perplexity，或使用付費金鑰的 Gemini。使用付費金鑰時，搜尋可能另外收費。",
+  "webWho": "天氣、新聞和價格需要能搜尋的 AI：GPT-OSS（免費）、ChatGPT、Claude、Perplexity，或使用付費金鑰的 Gemini。使用付費金鑰時，搜尋可能另外收費。",
   "howTo": "1. 選擇你的 AI。\n2. 寫下問題，或點「對話」說出來。\n3. AI 會在這裡回答。完成的工作顯示在右側，在手機上則在盒子按鈕裡。",
   "speakNoticeKey": "Mistral 還會用你的金鑰把回答轉成語音。",
   "voiceKey": "CollabRater 需要 GPT-OSS 的金鑰才能聽到你說話。它是免費的。",

@@ -184,7 +184,7 @@ V Androide počúva CollabRater sám, s tvojím vlastným kľúčom (GPT-OSS, Ch
 Ťukni na Vypočuť pod odpoveďou. Ak chceš počuť všetko, ťukni na tlačidlo s posuvníkmi vedľa Spoločný plán a potom na Vypočuť celý čet. Každá AI má vlastný hlas, ak ich má tvoje zariadenie dosť. Hlasy a rýchlosť čítania si vyberieš v Nastaveniach. Ťuknutím na Zastaviť hlasy čítanie ukončíš.
 Android: Odpovede číta v tomto zariadení hlas vytvorený počítačom.
 ## Hľadanie na webe
-Hľadanie na webe je zapnuté od začiatku. Funguje s tvojím kľúčom pre ChatGPT, Claude, Gemini, Perplexity, GPT-OSS alebo Compound a môže stáť niečo navyše. S bezplatným kľúčom Gemini sa hľadať nedá. Vypneš ho tlačidlom s posuvníkmi vedľa Spoločný plán. Zdroje sú uvedené pod odpoveďou a každý môžeš ťuknutím otvoriť.
+Hľadanie na webe je zapnuté od začiatku. Funguje s tvojím kľúčom pre ChatGPT, Claude, Gemini, Perplexity alebo GPT-OSS a môže stáť niečo navyše. S bezplatným kľúčom Gemini sa hľadať nedá. Vypneš ho tlačidlom s posuvníkmi vedľa Spoločný plán. Zdroje sú uvedené pod odpoveďou a každý môžeš ťuknutím otvoriť.
 ## Jedna spojená odpoveď
 Keď odpovedala viac ako jedna AI, ťukni na tlačidlo s posuvníkmi vedľa Spoločný plán a potom na Spojiť do jednej odpovede. Dostaneš jedinú odpoveď zostavenú zo všetkých.
 ## Overenie tvrdení

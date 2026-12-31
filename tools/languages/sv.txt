@@ -614,7 +614,7 @@
 638|{company} ger en gratisnyckel med en gräns per dag.
 639|En gratisnyckel från OpenRouter öppnar många AI:er. Tillsammans svarar de gratis AI:erna ungefär 50 gånger om dagen.
 640|Kan söka på webben
-641|Väder, nyheter och priser kräver en AI som kan söka: GPT-OSS och Compound (båda gratis), ChatGPT, Claude, Perplexity eller Gemini med en betald nyckel. Med en betald nyckel kan en sökning kosta extra.
+641|Väder, nyheter och priser kräver en AI som kan söka: GPT-OSS (gratis), ChatGPT, Claude, Perplexity eller Gemini med en betald nyckel. Med en betald nyckel kan en sökning kosta extra.
 642|1. Välj dina AI:er.\n2. Skriv din fråga, eller tryck på Prata och säg den.\n3. AI:erna svarar här. Färdigt arbete visas till höger, eller bakom knappen med lådan på en telefon.
 643|Mistral gör också om svaren till tal med din nyckel.
 644|För att höra dig behöver CollabRater en nyckel till GPT-OSS. Den är gratis.

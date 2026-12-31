@@ -183,7 +183,7 @@ Sur Android, CollabRater écoute lui-même, avec ta propre clé (GPT-OSS, Mistra
 Touche Écouter sous une réponse. Pour tout écouter, touche le bouton des réglages de discussion à côté de Plan commun, puis Écouter toute la discussion. Chaque IA a sa propre voix si ton appareil en a assez. Tu choisis les voix et la vitesse de lecture dans Réglages. Touche Arrêter les voix pour arrêter.
 Android: Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
 ## Chercher sur le web
-La recherche web est activée dès le départ. Elle fonctionne avec ta clé pour ChatGPT, Claude, Gemini, Perplexity, GPT-OSS ou Compound, et peut coûter un supplément. Une clé Gemini gratuite ne peut pas chercher. Pour la désactiver, touche le bouton des réglages de discussion à côté de Plan commun. Les sources sont listées sous la réponse, et tu peux ouvrir chacune d’elles.
+La recherche web est activée dès le départ. Elle fonctionne avec ta clé pour ChatGPT, Claude, Gemini, Perplexity ou GPT-OSS, et peut coûter un supplément. Une clé Gemini gratuite ne peut pas chercher. Pour la désactiver, touche le bouton des réglages de discussion à côté de Plan commun. Les sources sont listées sous la réponse, et tu peux ouvrir chacune d’elles.
 ## Obtenir une seule réponse réunie
 Quand plusieurs IA ont répondu, touche le bouton des réglages de discussion à côté de Plan commun, puis Réunir en une seule réponse. Tu obtiens une seule réponse faite à partir de toutes.
 ## Vérifier les affirmations

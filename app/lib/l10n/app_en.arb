@@ -1103,7 +1103,7 @@
   },
   "noteOpenRouter": "One free key from OpenRouter opens many AIs. Together, the free ones answer about 50 times a day.",
   "canSearch": "Can search the web",
-  "webWho": "Weather, news and prices need an AI that can search: GPT-OSS and Compound (both free), ChatGPT, Claude, Perplexity, or Gemini with a paid key. With a paid key, a search can cost extra.",
+  "webWho": "Weather, news and prices need an AI that can search: GPT-OSS (free), ChatGPT, Claude, Perplexity, or Gemini with a paid key. With a paid key, a search can cost extra.",
   "howTo": "1. Choose your AIs.\n2. Write your question, or tap Talk and say it.\n3. The AIs answer here. Finished work shows on the right, or behind the box button on a phone.",
   "speakNoticeKey": "Mistral also turns the answers into speech, with your key.",
   "voiceKey": "To hear you, CollabRater needs a key for GPT-OSS. It is free.",

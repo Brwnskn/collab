@@ -184,7 +184,7 @@ Su Android, CollabRater ascolta da solo, con la tua chiave (GPT-OSS, Mistral, Ch
 Tocca Ascolta sotto una risposta. Per ascoltare tutto, tocca il pulsante dei controlli accanto a Piano comune, poi Ascolta tutta la chat. Ogni IA ha la sua voce se il tuo dispositivo ha abbastanza voci. Puoi scegliere le voci e la velocità di lettura nelle Impostazioni. Tocca Ferma le voci per interrompere.
 Android: Le risposte vengono lette su questo dispositivo da una voce creata dal computer.
 ## Cercare sul web
-La ricerca web è attiva fin dall’inizio. Funziona con la tua chiave per ChatGPT, Claude, Gemini, Perplexity, GPT-OSS o Compound e può avere un costo in più. Una chiave Gemini gratuita non può cercare. Per disattivarla, tocca il pulsante dei controlli accanto a Piano comune. Le fonti sono elencate sotto la risposta, e puoi toccarle per aprirle.
+La ricerca web è attiva fin dall’inizio. Funziona con la tua chiave per ChatGPT, Claude, Gemini, Perplexity o GPT-OSS e può avere un costo in più. Una chiave Gemini gratuita non può cercare. Per disattivarla, tocca il pulsante dei controlli accanto a Piano comune. Le fonti sono elencate sotto la risposta, e puoi toccarle per aprirle.
 ## Ottenere un’unica risposta
 Quando ha risposto più di un’IA, tocca il pulsante dei controlli accanto a Piano comune, poi Unisci in una sola risposta. Ricevi un’unica risposta fatta con tutte.
 ## Controllare le affermazioni

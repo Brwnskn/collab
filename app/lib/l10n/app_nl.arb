@@ -617,7 +617,7 @@
   "noteFreeKey": "{company} geeft een gratis sleutel met een limiet per dag.",
   "noteOpenRouter": "Eén gratis sleutel van OpenRouter opent veel AI’s. Samen antwoorden de gratis AI’s ongeveer 50 keer per dag.",
   "canSearch": "Kan op internet zoeken",
-  "webWho": "Voor het weer, nieuws en prijzen heb je een AI nodig die kan zoeken: GPT-OSS en Compound (allebei gratis), ChatGPT, Claude, Perplexity of Gemini met een betaalde sleutel. Met een betaalde sleutel kan zoeken extra kosten.",
+  "webWho": "Voor het weer, nieuws en prijzen heb je een AI nodig die kan zoeken: GPT-OSS (gratis), ChatGPT, Claude, Perplexity of Gemini met een betaalde sleutel. Met een betaalde sleutel kan zoeken extra kosten.",
   "howTo": "1. Kies je AI’s.\n2. Schrijf je vraag, of tik op Praten en zeg hem.\n3. De AI’s antwoorden hier. Afgerond werk staat rechts, of op een telefoon achter de knop met de doos.",
   "speakNoticeKey": "Mistral zet ook de antwoorden om in spraak, met jouw sleutel.",
   "voiceKey": "Om je te horen heeft CollabRater een sleutel voor GPT-OSS nodig. Die is gratis.",

@@ -614,7 +614,7 @@
 638|{company} tagħti ċavetta b’xejn b’limitu għal kull jum.
 639|Ċavetta waħda b’xejn ta’ OpenRouter tiftaħ ħafna IA. Flimkien, dawk b’xejn jirrispondu madwar 50 darba kuljum.
 640|Tista’ tfittex fuq il-web
-641|It-temp, l-aħbarijiet u l-prezzijiet jeħtieġu IA li taf tfittex: GPT-OSS u Compound (it-tnejn b’xejn), ChatGPT, Claude, Perplexity, jew Gemini b’ċavetta bi ħlas. B’ċavetta bi ħlas, tiftixa tista’ tiswa aktar.
+641|It-temp, l-aħbarijiet u l-prezzijiet jeħtieġu IA li taf tfittex: GPT-OSS (b’xejn), ChatGPT, Claude, Perplexity, jew Gemini b’ċavetta bi ħlas. B’ċavetta bi ħlas, tiftixa tista’ tiswa aktar.
 642|1. Agħżel l-IA tiegħek.\n2. Ikteb il-mistoqsija, jew agħfas Tkellem u għidha.\n3. L-IA jirrispondu hawn. Ix-xogħol lest jidher fuq il-lemin, jew wara l-buttuna tal-kaxxa fuq it-telefown.
 643|Mistral tibdel ukoll ir-risposti f’diskors, biċ-ċavetta tiegħek.
 644|Biex jismagħek, CollabRater jeħtieġ ċavetta għal GPT-OSS. Hija b’xejn.
