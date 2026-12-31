@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Et øjeblik.",
   "gettingVoice": "Henter stemmen til {language}: {got} af {all} MB.",
   "voiceFailed": "Stemmen til {language} kunne ikke hentes.",
-  "askVoice": "Stemmen til {language} fylder {all} MB. Vil du hente den nu?"
+  "askVoice": "Stemmen til {language} fylder {all} MB. Vil du hente den nu?",
+  "siteBlocked": "CollabRater åbner ikke sider for voksne."
 }

@@ -41,7 +41,7 @@ Sinu vestlused, privaatsed vestlused, botid, dokumendid, projektid ja TI-võtmed
 ## Mida hoiame meie
 Võime hoida seda, mida on teenuse toimimiseks vaja: sinu e-posti aadress, keel, registreerumise päev, see, et oled täiskasvanu, nende seadmete nimed, kus sinu kontole on sisse logitud, kui palju tasuta paketist on kasutatud, ainult arvudena, sinu pakett ja selle maksetunnus ning see, milline nende tingimuste versioon on vastu võetud ja millal. Kui maksad, hoiab sinu kaardi numbrit makseettevõte. Meie ei näe ega salvesta seda kunagi.
 ## Mis sinu sõnumitega juhtub
-Sinu enda võtmetega lähevad sõnumid otse sinu seadmest nendele TI-ettevõtetele. Üks neist teeb turvakontrolli. Privaatne vestlus läheb ainult sellele ühele TI-le. Kui vestluses on sisseehitatud tasuta TI, läheb sõnum läbi meie teenuse ja seda ei salvestata.
+Sinu enda võtmetega lähevad sõnumid otse sinu seadmest nendele TI-ettevõtetele. Üks neist teeb turvakontrolli. Privaatne vestlus läheb ainult sellele ühele TI-le. Kui vestluses on sisseehitatud tasuta TI, läheb sõnum läbi meie teenuse ja seda ei salvestata. Enne vastuse all oleva veebilingi avamist küsib CollabRater Cloudflare’ilt, kas see on täiskasvanute sait. Cloudflare saab saidi nime ja sinu internetiaadressi, mitte midagi muud.
 ## TI-ettevõtted
 Iga TI-ettevõte, mida kasutad, saab selle, mida tema TI-le saadad, ja järgib oma privaatsusreegleid. Mõni kasutab tasuta võtmetega saadetud sõnumeid oma toodete täiustamiseks. Ära saada midagi, mida soovid saladuses hoida.
 ## Turvalisus

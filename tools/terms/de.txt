@@ -41,7 +41,7 @@ Deine Chats, privaten Gespräche, Bots, Dokumente, Projekte und KI-Schlüssel we
 ## Was wir aufbewahren
 Wir können aufbewahren, was für den Betrieb nötig ist: deine E-Mail-Adresse, Sprache, das Datum der Registrierung, dass du erwachsen bist, die Namen deiner angemeldeten Geräte, wie viel du vom kostenlosen Tarif genutzt hast (nur als Zahlen), deinen Tarif und seine Zahlungsnummer sowie welcher Fassung dieser Bedingungen du wann zugestimmt hast. Wenn du bezahlst, bewahrt das Zahlungsunternehmen deine Kartennummer auf. Wir sehen und speichern sie nie.
 ## Was mit deinen Nachrichten passiert
-Mit deinen eigenen Schlüsseln gehen deine Nachrichten direkt von deinem Gerät an die KI-Unternehmen. Eines davon macht die Sicherheitsprüfung. Ein privates Gespräch geht nur an diese eine KI. Ist eine eingebaute kostenlose KI im Chat, läuft die Nachricht durch unseren Dienst und wird nicht gespeichert.
+Mit deinen eigenen Schlüsseln gehen deine Nachrichten direkt von deinem Gerät an die KI-Unternehmen. Eines davon macht die Sicherheitsprüfung. Ein privates Gespräch geht nur an diese eine KI. Ist eine eingebaute kostenlose KI im Chat, läuft die Nachricht durch unseren Dienst und wird nicht gespeichert. Bevor sich ein Weblink unter einer Antwort öffnet, fragt CollabRater bei Cloudflare, ob es eine Pornoseite ist. Cloudflare bekommt den Namen der Seite und deine Internetadresse, sonst nichts.
 ## Die KI-Unternehmen
 Jedes KI-Unternehmen, das du nutzt, erhält, was du seiner KI schickst, und folgt seiner eigenen Datenschutzerklärung. Manche verwenden Nachrichten von kostenlosen Schlüsseln, um ihre Produkte zu verbessern. Schick nichts, was geheim bleiben soll.
 ## Sicherheit

@@ -684,3 +684,4 @@
 693|正在下載{language}語音：{got} / {all} MB。
 694|無法下載{language}語音。
 695|{language}的語音有 {all} MB。現在下載嗎？
+696|CollabRater 不會開啟成人網站。

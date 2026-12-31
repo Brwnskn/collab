@@ -692,3 +692,4 @@
 693|Scarico la voce per {language}: {got} di {all} MB.
 694|Non è stato possibile scaricare la voce per {language}.
 695|La voce per {language} è di {all} MB. Scaricarla ora?
+696|CollabRater non apre siti per adulti.

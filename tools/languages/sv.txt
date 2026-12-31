@@ -688,3 +688,4 @@
 693|Hämtar rösten för {language}: {got} av {all} MB.
 694|Rösten för {language} gick inte att hämta.
 695|Rösten för {language} är {all} MB. Hämta den nu?
+696|CollabRater öppnar inte webbplatser för vuxna.

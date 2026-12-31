@@ -671,5 +671,6 @@
   "talkFillers": "हम्म।;एक पल।",
   "gettingVoice": "{language} की आवाज़ डाउनलोड हो रही है: {all} में से {got} MB।",
   "voiceFailed": "{language} की आवाज़ डाउनलोड नहीं हो सकी।",
-  "askVoice": "{language} की आवाज़ {all} MB की है। अभी डाउनलोड करें?"
+  "askVoice": "{language} की आवाज़ {all} MB की है। अभी डाउनलोड करें?",
+  "siteBlocked": "CollabRater वयस्क साइटें नहीं खोलता।"
 }

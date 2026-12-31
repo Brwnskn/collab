@@ -1923,7 +1923,7 @@ class _MainScreenState extends State<MainScreen> {
                   Align(
                     alignment: AlignmentDirectional.centerStart,
                     child: inked(context, color, TextButton.icon(
-                      onPressed: () => openLink(s.url),
+                      onPressed: () => openSite(context, s.url),
                       icon: const Icon(Icons.link, size: 18),
                       label: Text(s.title, maxLines: 1, overflow: TextOverflow.ellipsis),
                     )),

@@ -41,7 +41,7 @@ Iċ-chats, il-konversazzjonijiet privati, il-bots, id-dokumenti, il-proġetti u 
 ## X’inżommu aħna
 Nistgħu nżommu dak li hu meħtieġ biex is-servizz jaħdem: l-indirizz tal-email tiegħek, il-lingwa tiegħek, il-jum li rreġistrajt, li int adult, l-ismijiet tal-apparat li l-kont tiegħek huwa miftuħ fuqu, kemm intuża mill-pjan b’xejn, bħala numri biss, il-pjan tiegħek u l-identifikatur tal-ħlas tiegħu, u liema verżjoni ta’ dawn it-termini ġiet aċċettata u meta. Jekk tħallas, in-numru tal-karta tiegħek iżommu l-kumpanija tal-ħlasijiet. Aħna qatt ma narawh u qatt ma nżommuh.
 ## X’jiġri mill-messaġġi tiegħek
-Biċ-ċwievet tiegħek stess, il-messaġġi tiegħek imorru dritt mill-apparat tiegħek għand dawk il-kumpaniji tal-IA. Waħda minnhom tagħmel il-verifika tas-sigurtà. Konversazzjoni privata tmur biss għand dik l-IA waħda. Jekk fiċ-chat hemm IA inkorporata b’xejn, il-messaġġ jgħaddi mis-servizz tagħna u ma jinżammx.
+Biċ-ċwievet tiegħek stess, il-messaġġi tiegħek imorru dritt mill-apparat tiegħek għand dawk il-kumpaniji tal-IA. Waħda minnhom tagħmel il-verifika tas-sigurtà. Konversazzjoni privata tmur biss għand dik l-IA waħda. Jekk fiċ-chat hemm IA inkorporata b’xejn, il-messaġġ jgħaddi mis-servizz tagħna u ma jinżammx. Qabel ma jinfetaħ link tal-web taħt risposta, CollabRater jistaqsi lil Cloudflare jekk huwiex sit għall-adulti. Cloudflare tirċievi l-isem tas-sit u l-indirizz tal-internet tiegħek, xejn aktar.
 ## Il-kumpaniji tal-IA
 Kull kumpanija tal-IA li tuża tirċievi dak li tibgħat lill-IA tagħha u ssegwi r-regoli tagħha dwar il-privatezza. Xi wħud jużaw messaġġi b’ċwievet b’xejn biex itejbu l-prodotti tagħhom. M’għandek tibgħat xejn li trid iżżomm sigriet.
 ## Sigurtà

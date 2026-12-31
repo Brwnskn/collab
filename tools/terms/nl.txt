@@ -41,7 +41,7 @@ Je chats, privégesprekken, bots, documenten, projecten en AI-sleutels worden ve
 ## Wat wij bewaren
 We kunnen bewaren wat nodig is om de dienst te laten werken: je e-mailadres, taal, aanmelddatum, dat je volwassen bent, de namen van de apparaten waarop je bent ingelogd, hoeveel je van het gratis abonnement hebt gebruikt, alleen in cijfers, je abonnement en het betalingskenmerk daarvan, en met welke versie van deze voorwaarden je akkoord ging en wanneer. Betaal je, dan bewaart het betaalbedrijf je kaartnummer. Wij zien het nooit en slaan het nooit op.
 ## Wat er met je berichten gebeurt
-Met je eigen sleutels gaan je berichten rechtstreeks van je apparaat naar die AI-bedrijven. Een daarvan doet de veiligheidscontrole. Een privégesprek gaat alleen naar die ene AI. Zit er een ingebouwde gratis AI in de chat, dan gaat het bericht via onze dienst en wordt het niet opgeslagen.
+Met je eigen sleutels gaan je berichten rechtstreeks van je apparaat naar die AI-bedrijven. Een daarvan doet de veiligheidscontrole. Een privégesprek gaat alleen naar die ene AI. Zit er een ingebouwde gratis AI in de chat, dan gaat het bericht via onze dienst en wordt het niet opgeslagen. Voordat een weblink onder een antwoord opent, vraagt CollabRater aan Cloudflare of het een pornosite is. Cloudflare krijgt de naam van de site en je internetadres, verder niets.
 ## De AI-bedrijven
 Elk AI-bedrijf dat je gebruikt, krijgt wat je naar zijn AI stuurt en volgt zijn eigen privacybeleid. Sommige gebruiken berichten met gratis sleutels om hun producten te verbeteren. Stuur niets wat je geheim wilt houden.
 ## Veiligheid

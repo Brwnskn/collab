@@ -41,7 +41,7 @@ Tes discussions, tes conversations privées, tes bots, tes documents, tes projet
 ## Ce que nous conservons
 Nous pouvons conserver ce qui est nécessaire au service : ton adresse e-mail, ta langue, ta date d’inscription, le fait que tu es adulte, le nom de tes appareils connectés, la part du forfait gratuit que tu as utilisée, uniquement en chiffres, ton forfait et sa référence de paiement, ainsi que la version de ces conditions que tu as acceptée et la date. Si tu paies, l’entreprise de paiement garde ton numéro de carte. Nous ne le voyons et ne le stockons jamais.
 ## Ce que deviennent tes messages
-Avec tes propres clés, tes messages vont directement de ton appareil à ces entreprises d’IA. L’une d’elles fait le contrôle de sécurité. Une conversation privée va uniquement à cette seule IA. Si une IA gratuite intégrée est dans la discussion, le message passe par notre service et n’est pas stocké.
+Avec tes propres clés, tes messages vont directement de ton appareil à ces entreprises d’IA. L’une d’elles fait le contrôle de sécurité. Une conversation privée va uniquement à cette seule IA. Si une IA gratuite intégrée est dans la discussion, le message passe par notre service et n’est pas stocké. Avant d’ouvrir un lien web sous une réponse, CollabRater demande à Cloudflare s’il s’agit d’un site pour adultes. Cloudflare reçoit le nom du site et ton adresse internet, rien d’autre.
 ## Les entreprises d’IA
 Chaque entreprise d’IA que tu utilises reçoit ce que tu envoies à son IA et suit sa propre politique de confidentialité. Certaines utilisent les messages envoyés avec des clés gratuites pour améliorer leurs produits. N’envoie rien que tu veux garder secret.
 ## Sécurité

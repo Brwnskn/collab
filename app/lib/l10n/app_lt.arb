@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Minutėlę.",
   "gettingVoice": "Atsisiunčiamas balsas, {language}: {got} iš {all} MB.",
   "voiceFailed": "Balso atsisiųsti nepavyko: {language}.",
-  "askVoice": "Balsas, {language}, užima {all} MB. Atsisiųsti dabar?"
+  "askVoice": "Balsas, {language}, užima {all} MB. Atsisiųsti dabar?",
+  "siteBlocked": "CollabRater neatidaro suaugusiųjų svetainių."
 }

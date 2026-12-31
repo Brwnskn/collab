@@ -671,5 +671,6 @@
   "talkFillers": "Mument wieħed.",
   "gettingVoice": "Qed titniżżel il-vuċi, {language}: {got} minn {all} MB.",
   "voiceFailed": "Il-vuċi ma setgħetx titniżżel: {language}.",
-  "askVoice": "Il-vuċi għal {language} hija {all} MB. Tniżżilha issa?"
+  "askVoice": "Il-vuċi għal {language} hija {all} MB. Tniżżilha issa?",
+  "siteBlocked": "CollabRater ma jiftaħx siti għall-adulti."
 }

@@ -671,5 +671,6 @@
   "talkFillers": "Hum.;Un instant.",
   "gettingVoice": "Téléchargement de la voix pour {language} : {got} sur {all} Mo.",
   "voiceFailed": "La voix pour {language} n’a pas pu être téléchargée.",
-  "askVoice": "La voix pour {language} pèse {all} Mo. La télécharger maintenant ?"
+  "askVoice": "La voix pour {language} pèse {all} Mo. La télécharger maintenant ?",
+  "siteBlocked": "CollabRater n’ouvre pas les sites pour adultes."
 }

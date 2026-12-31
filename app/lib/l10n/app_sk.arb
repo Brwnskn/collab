@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Moment.",
   "gettingVoice": "Sťahuje sa hlas pre jazyk {language}: {got} z {all} MB.",
   "voiceFailed": "Hlas pre jazyk {language} sa nepodarilo stiahnuť.",
-  "askVoice": "Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?"
+  "askVoice": "Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?",
+  "siteBlocked": "CollabRater neotvára stránky pre dospelých."
 }

@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Ett ögonblick.",
   "gettingVoice": "Hämtar rösten för {language}: {got} av {all} MB.",
   "voiceFailed": "Rösten för {language} gick inte att hämta.",
-  "askVoice": "Rösten för {language} är {all} MB. Hämta den nu?"
+  "askVoice": "Rösten för {language} är {all} MB. Hämta den nu?",
+  "siteBlocked": "CollabRater öppnar inte webbplatser för vuxna."
 }

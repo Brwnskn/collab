@@ -688,3 +688,4 @@
 693|Henter stemmen til {language}: {got} af {all} MB.
 694|Stemmen til {language} kunne ikke hentes.
 695|Stemmen til {language} fylder {all} MB. Vil du hente den nu?
+696|CollabRater åbner ikke sider for voksne.

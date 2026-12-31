@@ -11,6 +11,7 @@ import 'package:collabrater/models.dart';
 import 'package:collabrater/packs.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/store.dart';
+import 'package:collabrater/ui.dart' show adultSite;
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/voice.dart';
 import 'package:collabrater/workspace.dart';
@@ -84,6 +85,20 @@ void main() {
     expect((await packState('ear_world'))!.place, '/packs/ear_world');
     answer = {'failed': true};
     expect(await packState('ear_world'), isNull);
+  });
+
+  test('no way to an adult site, and any other link opens, also when nobody answers', () async {
+    Future<bool> ask(Future<http.Response> Function(http.Request) answer) => adultSite('example.test', client: () => MockClient(answer));
+    late Uri asked;
+    expect(await ask((r) async {
+      asked = r.url;
+      return http.Response('{"Status":0,"Answer":[{"name":"example.test","type":1,"TTL":60,"data":"0.0.0.0"}]}', 200);
+    }), isTrue);
+    expect((asked.host, asked.queryParameters['name']), ('family.cloudflare-dns.com', 'example.test'));
+    expect(await ask((r) async => http.Response('{"Status":0,"Answer":[{"name":"example.test","type":1,"TTL":60,"data":"93.184.215.14"}]}', 200)), isFalse);
+    expect(await ask((r) async => http.Response('{"Status":3}', 200)), isFalse);
+    expect(await ask((r) async => http.Response('', 500)), isFalse);
+    expect(await ask((r) async => throw http.ClientException('no connection')), isFalse);
   });
 
   group('packs the app fetches itself', () {

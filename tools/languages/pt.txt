@@ -692,3 +692,4 @@
 693|A transferir a voz para {language}: {got} de {all} MB.
 694|Não foi possível transferir a voz para {language}.
 695|A voz para {language} tem {all} MB. Transferir agora?
+696|O CollabRater não abre sites para adultos.

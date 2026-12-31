@@ -671,5 +671,6 @@
   "talkFillers": "Χμ.;Μια στιγμή.",
   "gettingVoice": "Λήψη φωνής, {language}: {got} από {all} MB.",
   "voiceFailed": "Δεν ήταν δυνατή η λήψη της φωνής: {language}.",
-  "askVoice": "Η φωνή για {language} είναι {all} MB. Λήψη τώρα;"
+  "askVoice": "Η φωνή για {language} είναι {all} MB. Λήψη τώρα;",
+  "siteBlocked": "Το CollabRater δεν ανοίγει ιστότοπους για ενηλίκους."
 }

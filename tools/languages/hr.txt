@@ -688,3 +688,4 @@
 693|Preuzima se glas za jezik {language}: {got} od {all} MB.
 694|Glas za jezik {language} nije se mogao preuzeti.
 695|Glas za {language} ima {all} MB. Preuzeti sada?
+696|CollabRater ne otvara stranice za odrasle.

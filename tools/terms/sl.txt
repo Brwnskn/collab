@@ -41,7 +41,7 @@ Tvoji klepeti, zasebni pogovori, boti, dokumenti, projekti in ključi UI so zakl
 ## Kaj hranimo mi
 Hranimo lahko to, kar je potrebno za delovanje storitve: tvoj e-naslov, jezik, datum registracije, to, da si odrasla oseba, imena naprav, v katerih je tvoj račun prijavljen, koliko brezplačnega paketa je porabljenega, samo kot številke, tvoj paket in njegovo plačilno oznako ter to, katera različica teh pogojev je bila sprejeta in kdaj. Če plačaš, številko tvoje kartice hrani podjetje za plačila. Mi je nikoli ne vidimo in ne shranimo.
 ## Kaj se zgodi s tvojimi sporočili
-S tvojimi lastnimi ključi gredo sporočila naravnost iz tvoje naprave tistim podjetjem za UI. Ena od njih opravi varnostno preverjanje. Zasebni pogovor gre samo tej eni UI. Če je v klepetu vgrajena brezplačna UI, gre sporočilo prek naše storitve in se ne shrani.
+S tvojimi lastnimi ključi gredo sporočila naravnost iz tvoje naprave tistim podjetjem za UI. Ena od njih opravi varnostno preverjanje. Zasebni pogovor gre samo tej eni UI. Če je v klepetu vgrajena brezplačna UI, gre sporočilo prek naše storitve in se ne shrani. Preden se odpre spletna povezava pod odgovorom, CollabRater vpraša Cloudflare, ali gre za stran za odrasle. Cloudflare dobi ime strani in tvoj internetni naslov, nič drugega.
 ## Podjetja za UI
 Vsako podjetje za UI, ki ga uporabljaš, prejme, kar pošlješ njegovi UI, in upošteva svoja pravila o zasebnosti. Nekatera uporabijo sporočila z brezplačnimi ključi za izboljšanje svojih izdelkov. Ne pošiljaj ničesar, kar želiš ohraniti v tajnosti.
 ## Varnost

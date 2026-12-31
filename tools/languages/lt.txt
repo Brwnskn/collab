@@ -688,3 +688,4 @@
 693|Atsisiunčiamas balsas, {language}: {got} iš {all} MB.
 694|Balso atsisiųsti nepavyko: {language}.
 695|Balsas, {language}, užima {all} MB. Atsisiųsti dabar?
+696|CollabRater neatidaro suaugusiųjų svetainių.

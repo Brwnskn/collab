@@ -706,3 +706,4 @@
 693|Téléchargement de la voix pour {language} : {got} sur {all} Mo.
 694|La voix pour {language} n’a pas pu être téléchargée.
 695|La voix pour {language} pèse {all} Mo. La télécharger maintenant ?
+696|CollabRater n’ouvre pas les sites pour adultes.

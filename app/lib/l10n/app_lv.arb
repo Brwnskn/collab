@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Vienu mirkli.",
   "gettingVoice": "Tiek lejupielādēta balss, {language}: {got} no {all} MB.",
   "voiceFailed": "Balsi neizdevās lejupielādēt: {language}.",
-  "askVoice": "Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?"
+  "askVoice": "Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?",
+  "siteBlocked": "CollabRater neatver pieaugušo vietnes."
 }

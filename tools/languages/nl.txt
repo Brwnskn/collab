@@ -692,3 +692,4 @@
 693|De stem voor {language} wordt opgehaald: {got} van {all} MB.
 694|De stem voor {language} kon niet worden opgehaald.
 695|De stem voor {language} is {all} MB. Nu downloaden?
+696|CollabRater opent geen sites voor volwassenen.

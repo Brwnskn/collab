@@ -671,5 +671,6 @@
   "talkFillers": "Hum.;Um momento.",
   "gettingVoice": "A transferir a voz para {language}: {got} de {all} MB.",
   "voiceFailed": "Não foi possível transferir a voz para {language}.",
-  "askVoice": "A voz para {language} tem {all} MB. Transferir agora?"
+  "askVoice": "A voz para {language} tem {all} MB. Transferir agora?",
+  "siteBlocked": "O CollabRater não abre sites para adultos."
 }

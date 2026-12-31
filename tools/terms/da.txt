@@ -41,7 +41,7 @@ Dine chats, private samtaler, botter, dokumenter, projekter og AI-nøgler gemmes
 ## Hvad vi gemmer
 Vi kan gemme det, der skal til for at drive tjenesten: din e-mailadresse, dit sprog, datoen for oprettelsen, at du er voksen, navnene på de enheder, hvor du er logget ind, hvor meget af det gratis abonnement du har brugt, kun som tal, dit abonnement og dets betalingsreference, og hvilken version af disse vilkår du accepterede og hvornår. Hvis du betaler, gemmer betalingsfirmaet dit kortnummer. Vi ser eller gemmer det aldrig.
 ## Hvad der sker med dine beskeder
-Med dine egne nøgler går dine beskeder direkte fra din enhed til de AI-firmaer. Et af dem foretager sikkerhedstjekket. En privat samtale går kun til den ene AI. Hvis der er en indbygget gratis AI i chatten, går beskeden gennem vores tjeneste og bliver ikke gemt.
+Med dine egne nøgler går dine beskeder direkte fra din enhed til de AI-firmaer. Et af dem foretager sikkerhedstjekket. En privat samtale går kun til den ene AI. Hvis der er en indbygget gratis AI i chatten, går beskeden gennem vores tjeneste og bliver ikke gemt. Før et weblink under et svar åbner, spørger CollabRater Cloudflare, om det er en pornoside. Cloudflare får sidens navn og din internetadresse, intet andet.
 ## AI-firmaerne
 Hvert AI-firma, du bruger, modtager det, du sender til dets AI, og følger sin egen privatlivspolitik. Nogle bruger beskeder på gratis nøgler til at forbedre deres produkter. Send ikke noget, du vil holde hemmeligt.
 ## Sikkerhed

@@ -41,7 +41,7 @@ Le tue chat, le conversazioni private, i bot, i documenti, i progetti e le chiav
 ## Che cosa conserviamo
 Possiamo conservare ciò che serve a far funzionare il servizio: il tuo indirizzo email, la lingua, la data di registrazione, il fatto che sei maggiorenne, i nomi dei dispositivi da cui hai effettuato l’accesso, quanto del piano gratuito hai usato, solo in numeri, il tuo piano e il suo riferimento di pagamento, e quale versione di queste condizioni hai accettato e quando. Se paghi, la società di pagamento conserva il numero della tua carta. Noi non lo vediamo e non lo salviamo mai.
 ## Che cosa succede ai tuoi messaggi
-Con le tue chiavi, i tuoi messaggi vanno direttamente dal tuo dispositivo a quelle aziende di IA. Una di loro esegue il controllo di sicurezza. Una conversazione privata va solo a quell’unica IA. Se nella chat c’è un’IA gratuita integrata, il messaggio passa dal nostro servizio e non viene salvato.
+Con le tue chiavi, i tuoi messaggi vanno direttamente dal tuo dispositivo a quelle aziende di IA. Una di loro esegue il controllo di sicurezza. Una conversazione privata va solo a quell’unica IA. Se nella chat c’è un’IA gratuita integrata, il messaggio passa dal nostro servizio e non viene salvato. Prima di aprire un link web sotto una risposta, CollabRater chiede a Cloudflare se è un sito per adulti. Cloudflare riceve il nome del sito e il tuo indirizzo internet, nient’altro.
 ## Le aziende di IA
 Ogni azienda di IA che usi riceve quello che invii alla sua IA e segue la propria informativa sulla privacy. Alcune usano i messaggi inviati con chiavi gratuite per migliorare i loro prodotti. Non inviare niente che vuoi tenere segreto.
 ## Sicurezza

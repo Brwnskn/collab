@@ -41,7 +41,7 @@ Conversațiile, discuțiile private, boții, documentele, proiectele și cheile 
 ## Ce păstrăm noi
 Putem păstra ce este necesar pentru funcționarea serviciului: adresa ta de e-mail, limba, data înscrierii, faptul că ești adult, numele dispozitivelor pe care ești conectat, cât ai folosit din abonamentul gratuit, doar sub formă de numere, abonamentul tău și referința lui de plată, precum și ce versiune a acestor termeni ai acceptat și când. Dacă plătești, numărul cardului tău este păstrat de compania de plăți. Noi nu îl vedem și nu îl stocăm niciodată.
 ## Ce se întâmplă cu mesajele tale
-Cu propriile tale chei, mesajele merg direct de pe dispozitivul tău la acele companii de IA. Una dintre ele face verificarea de siguranță. O discuție privată ajunge doar la acel singur IA. Dacă în conversație este un IA gratuit integrat, mesajul trece prin serviciul nostru și nu este stocat.
+Cu propriile tale chei, mesajele merg direct de pe dispozitivul tău la acele companii de IA. Una dintre ele face verificarea de siguranță. O discuție privată ajunge doar la acel singur IA. Dacă în conversație este un IA gratuit integrat, mesajul trece prin serviciul nostru și nu este stocat. Înainte să se deschidă un link web de sub un răspuns, CollabRater întreabă Cloudflare dacă este un site pentru adulți. Cloudflare primește numele site-ului și adresa ta de internet, nimic altceva.
 ## Companiile de IA
 Fiecare companie de IA folosită de tine primește ce îi trimiți IA-ului ei și își urmează propria politică de confidențialitate. Unele folosesc mesajele trimise cu chei gratuite ca să-și îmbunătățească produsele. Nu trimite nimic din ce vrei să rămână secret.
 ## Siguranță

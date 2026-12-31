@@ -41,7 +41,7 @@ Os teus chats, conversas privadas, bots, documentos, projetos e chaves de IA sã
 ## O que guardamos
 Podemos guardar o que é necessário para prestar o serviço: o teu endereço de e-mail, o idioma, a data de registo, que és adulto, os nomes dos dispositivos onde iniciaste sessão, quanto usaste do plano grátis, apenas em números, o teu plano e a respetiva referência de pagamento, e que versão destes termos aceitaste e quando. Se pagares, a empresa de pagamentos guarda o número do teu cartão. Nós nunca o vemos nem o guardamos.
 ## O que acontece às tuas mensagens
-Com as tuas próprias chaves, as tuas mensagens vão diretamente do teu dispositivo para essas empresas de IA. Uma delas faz a verificação de segurança. Uma conversa privada vai apenas para essa única IA. Se houver no chat uma IA grátis integrada, a mensagem passa pelo nosso serviço e não é guardada.
+Com as tuas próprias chaves, as tuas mensagens vão diretamente do teu dispositivo para essas empresas de IA. Uma delas faz a verificação de segurança. Uma conversa privada vai apenas para essa única IA. Se houver no chat uma IA grátis integrada, a mensagem passa pelo nosso serviço e não é guardada. Antes de abrir uma ligação web por baixo de uma resposta, o CollabRater pergunta à Cloudflare se é um site para adultos. A Cloudflare recebe o nome do site e o teu endereço de internet, mais nada.
 ## As empresas de IA
 Cada empresa de IA que usas recebe o que envias à IA dela e segue a sua própria política de privacidade. Algumas usam mensagens de chaves grátis para melhorar os seus produtos. Não envies nada que queiras manter em segredo.
 ## Segurança

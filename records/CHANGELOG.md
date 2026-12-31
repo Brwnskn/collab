@@ -9,6 +9,8 @@ The full list is the git history of the branch next-build.
 - Russia and Belarus are open, as Carl decided. Cuba, Iran, North Korea, Crimea, Donetsk and Luhansk stay closed. Server tests passed.
 - Talk is made faster: a shorter wait at the end of the user's words, the first AI begins during the safety check, the first sentence is spoken while the rest is written, and a short "Hmm" fills the gap. NOT run in the app yet, and the time is not measured.
 - In such a talk with the user's own key, the first AI gets the words while they are being checked. Nothing it writes is shown or spoken before they pass. Only the first AI, not all of them, because that would use up the limits faster. Carl decided on Dec 31 to keep it so. Help says so and why.
+- Links under an answer do not open adult sites. Cloudflare's free family service is asked first. Help has words for parents, and the privacy statement says so. NOT run in the app yet.
+- The privacy statement: we report child abuse material, and the part about voice is true again.
 - Small copies for every other store: the app fetches the packs itself (app/lib/packs.dart), after asking and saying the size. Set PACKS_FROM to make them. NOT run in the app yet.
 - The first page asks for the language, starting with the one of the device. NOT run in the app yet.
 - Windows, Apple and Linux come without the ears they never used.

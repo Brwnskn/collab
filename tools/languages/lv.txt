@@ -688,3 +688,4 @@
 693|Tiek lejupielādēta balss, {language}: {got} no {all} MB.
 694|Balsi neizdevās lejupielādēt: {language}.
 695|Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?
+696|CollabRater neatver pieaugušo vietnes.

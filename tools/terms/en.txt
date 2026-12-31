@@ -41,7 +41,7 @@ Your chats, private conversations, bots, documents, projects and AI keys are sto
 ## What we keep
 We may keep what is needed to run the service: your email address, language, sign-up date, that you are an adult, the names of your signed-in devices, how much of the free plan you used as numbers only, your plan and its payment reference, and which version of these terms you agreed to and when. If you pay, the payment company keeps your card number. We never see or store it.
 ## What happens to your messages
-With your own keys, your messages go straight from your device to those AI companies. One of them does the safety check. A private conversation goes only to that one AI. If a built-in free AI is in the chat, the message passes through our service and is not stored.
+With your own keys, your messages go straight from your device to those AI companies. One of them does the safety check. A private conversation goes only to that one AI. If a built-in free AI is in the chat, the message passes through our service and is not stored. Before a web link under an answer opens, CollabRater asks Cloudflare whether it is an adult site. Cloudflare gets the site’s name and your internet address, nothing else.
 ## The AI companies
 Every AI company you use receives what you send to its AI and follows its own privacy policy. Some use messages on free keys to improve their products. Do not send anything you want to keep secret.
 ## Safety

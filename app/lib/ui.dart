@@ -6,6 +6,7 @@ import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'package:path_provider/path_provider.dart' show getDownloadsDirectory;
+import 'package:http/http.dart' as http;
 import 'package:url_launcher/url_launcher.dart';
 
 import 'ai.dart';
@@ -136,6 +137,34 @@ Future<bool> confirm(BuildContext context, String question, String yes) async =>
       ),
     ) ??
     false;
+
+/// Asks Cloudflare's free family service about a site's name. It answers 0.0.0.0 for adult sites. No answer means that nobody knows, and the link opens.
+/// (Carl, Dec 31, 2026: no way to porn sites from the app. What people make themselves is theirs.)
+Future<bool> adultSite(String host, {http.Client Function() client = http.Client.new}) async {
+  final asking = client();
+  try {
+    final answer = await asking.get(Uri.https('family.cloudflare-dns.com', '/dns-query', {'name': host, 'type': 'A'}),
+        headers: const {'accept': 'application/dns-json'}).timeout(const Duration(seconds: 4));
+    if (answer.statusCode != 200) return false;
+    final found = (jsonDecode(answer.body) as Map)['Answer'];
+    return found is List && found.any((a) => a is Map && a['data'] == '0.0.0.0');
+  } catch (_) {
+    return false;
+  } finally {
+    asking.close();
+  }
+}
+
+/// Opens a link that an AI gave. Links of our own use [openLink].
+Future<void> openSite(BuildContext context, String url) async {
+  final host = Uri.tryParse(url)?.host ?? '';
+  if (host.isEmpty) return;
+  if (await adultSite(host)) {
+    if (context.mounted) tell(context, T.of(context).siteBlocked);
+    return;
+  }
+  await openLink(url);
+}
 
 /// Only opens web addresses, never files or other programs.
 Future<void> openLink(String url) async {

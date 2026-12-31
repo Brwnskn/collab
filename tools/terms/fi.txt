@@ -41,7 +41,7 @@ Keskustelusi, yksityiset keskustelusi, bottisi, asiakirjasi, projektisi ja teko�
 ## Mitä me säilytämme
 Voimme säilyttää sen, mitä palvelun toiminta edellyttää: sähköpostiosoitteesi, kielesi, rekisteröitymispäiväsi, tiedon siitä, että olet aikuinen, niiden laitteiden nimet, joilla tilillesi on kirjauduttu, sen, kuinka paljon ilmaista tilausta on käytetty, pelkkinä lukuina, tilauksesi ja sen maksutunnuksen sekä sen, mikä näiden ehtojen versio on hyväksytty ja milloin. Jos maksat, korttisi numeron säilyttää maksuyritys. Me emme koskaan näe tai tallenna sitä.
 ## Mitä viesteillesi tapahtuu
-Omilla avaimillasi viestisi menevät suoraan laitteeltasi kyseisille tekoäly-yrityksille. Yksi niistä tekee turvallisuustarkistuksen. Yksityinen keskustelu menee vain sille yhdelle tekoälylle. Jos keskustelussa on sisäänrakennettu ilmainen tekoäly, viesti kulkee palvelumme kautta eikä sitä tallenneta.
+Omilla avaimillasi viestisi menevät suoraan laitteeltasi kyseisille tekoäly-yrityksille. Yksi niistä tekee turvallisuustarkistuksen. Yksityinen keskustelu menee vain sille yhdelle tekoälylle. Jos keskustelussa on sisäänrakennettu ilmainen tekoäly, viesti kulkee palvelumme kautta eikä sitä tallenneta. Ennen kuin vastauksen alla oleva verkkolinkki avataan, CollabRater kysyy Cloudflarelta, onko se aikuisviihdesivusto. Cloudflare saa sivuston nimen ja internetosoitteesi, ei muuta.
 ## Tekoäly-yritykset
 Jokainen käyttämäsi tekoäly-yritys saa sen, mitä lähetät sen tekoälylle, ja noudattaa omia tietosuojasääntöjään. Jotkin käyttävät ilmaisilla avaimilla lähetettyjä viestejä tuotteidensa parantamiseen. Älä lähetä mitään, minkä haluat pitää salassa.
 ## Turvallisuus

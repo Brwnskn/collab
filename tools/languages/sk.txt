@@ -688,3 +688,4 @@
 693|Sťahuje sa hlas pre jazyk {language}: {got} z {all} MB.
 694|Hlas pre jazyk {language} sa nepodarilo stiahnuť.
 695|Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?
+696|CollabRater neotvára stránky pre dospelých.

@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Einen Moment.",
   "gettingVoice": "Die Stimme für {language} wird geladen: {got} von {all} MB.",
   "voiceFailed": "Die Stimme für {language} konnte nicht geladen werden.",
-  "askVoice": "Die Stimme für {language} ist {all} MB groß. Jetzt herunterladen?"
+  "askVoice": "Die Stimme für {language} ist {all} MB groß. Jetzt herunterladen?",
+  "siteBlocked": "CollabRater öffnet keine Seiten nur für Erwachsene."
 }

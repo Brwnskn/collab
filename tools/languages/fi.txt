@@ -688,3 +688,4 @@
 693|Ladataan ääntä, {language}: {got} / {all} Mt.
 694|Ääntä ei voitu ladata: {language}.
 695|Ääni, {language}, on {all} Mt. Ladataanko se nyt?
+696|CollabRater ei avaa aikuisviihdesivustoja.

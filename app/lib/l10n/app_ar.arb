@@ -671,5 +671,6 @@
   "talkFillers": "همم.;لحظة واحدة.",
   "gettingVoice": "جارٍ تنزيل صوت {language}: {got} من {all} ميغابايت.",
   "voiceFailed": "تعذّر تنزيل صوت {language}.",
-  "askVoice": "حجم صوت {language} هو {all} ميغابايت. هل تريد تنزيله الآن؟"
+  "askVoice": "حجم صوت {language} هو {all} ميغابايت. هل تريد تنزيله الآن؟",
+  "siteBlocked": "لا يفتح CollabRater مواقع البالغين."
 }

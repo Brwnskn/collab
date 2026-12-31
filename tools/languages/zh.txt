@@ -684,3 +684,4 @@
 693|正在下载{language}语音：{got} / {all} MB。
 694|无法下载{language}语音。
 695|{language}的语音有 {all} MB。现在下载吗？
+696|CollabRater 不打开成人网站。

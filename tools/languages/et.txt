@@ -688,3 +688,4 @@
 693|Laaditakse häält, {language}: {got} / {all} MB.
 694|Häält ei saanud alla laadida: {language}.
 695|Hääl, {language}, on {all} MB. Kas laadida kohe alla?
+696|CollabRater ei ava täiskasvanute saite.

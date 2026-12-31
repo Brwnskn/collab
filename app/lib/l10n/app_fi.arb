@@ -671,5 +671,6 @@
   "talkFillers": "Hm.;Hetkinen.",
   "gettingVoice": "Ladataan ääntä, {language}: {got} / {all} Mt.",
   "voiceFailed": "Ääntä ei voitu ladata: {language}.",
-  "askVoice": "Ääni, {language}, on {all} Mt. Ladataanko se nyt?"
+  "askVoice": "Ääni, {language}, on {all} Mt. Ladataanko se nyt?",
+  "siteBlocked": "CollabRater ei avaa aikuisviihdesivustoja."
 }

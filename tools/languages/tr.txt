@@ -684,3 +684,4 @@
 693|Ses indiriliyor, {language}: {got} / {all} MB.
 694|Ses indirilemedi: {language}.
 695|{language} sesi {all} MB. Şimdi indirilsin mi?
+696|CollabRater yetişkin sitelerini açmaz.

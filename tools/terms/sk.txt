@@ -41,7 +41,7 @@ Tvoje čety, súkromné rozhovory, boti, dokumenty, projekty a kľúče k AI sú
 ## Čo uchovávame my
 Môžeme uchovávať to, čo je potrebné na prevádzku služby: tvoju e-mailovú adresu, jazyk, dátum registrácie, to, že si dospelý alebo dospelá, názvy zariadení, na ktorých sa prihlasuješ, koľko z bezplatného programu si využil(a), iba ako čísla, tvoj program a jeho platobný údaj na dohľadanie, a ktorú verziu týchto podmienok si prijal(a) a kedy. Ak platíš, číslo tvojej karty uchováva platobná spoločnosť. My ho nikdy nevidíme ani neukladáme.
 ## Čo sa deje s tvojimi správami
-S vlastnými kľúčmi idú tvoje správy priamo z tvojho zariadenia k daným firmám s AI. Jedna z nich urobí bezpečnostnú kontrolu. Súkromný rozhovor ide iba k tej jednej AI. Ak je v čete vstavaná bezplatná AI, správa prechádza našou službou a neukladá sa.
+S vlastnými kľúčmi idú tvoje správy priamo z tvojho zariadenia k daným firmám s AI. Jedna z nich urobí bezpečnostnú kontrolu. Súkromný rozhovor ide iba k tej jednej AI. Ak je v čete vstavaná bezplatná AI, správa prechádza našou službou a neukladá sa. Skôr než sa otvorí webový odkaz pod odpoveďou, CollabRater sa opýta Cloudflare, či ide o stránku pre dospelých. Cloudflare dostane názov stránky a tvoju internetovú adresu, nič iné.
 ## Firmy, ktoré AI prevádzkujú
 Každá firma, ktorej AI používaš, dostane to, čo jej AI pošleš, a riadi sa vlastnými zásadami ochrany súkromia. Niektoré používajú správy s bezplatnými kľúčmi na zlepšenie svojich produktov. Neposielaj nič, čo má zostať tajné.
 ## Bezpečnosť

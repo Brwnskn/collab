@@ -671,5 +671,6 @@
   "talkFillers": "Mmm.;Un momento.",
   "gettingVoice": "Scarico la voce per {language}: {got} di {all} MB.",
   "voiceFailed": "Non è stato possibile scaricare la voce per {language}.",
-  "askVoice": "La voce per {language} è di {all} MB. Scaricarla ora?"
+  "askVoice": "La voce per {language} è di {all} MB. Scaricarla ora?",
+  "siteBlocked": "CollabRater non apre siti per adulti."
 }

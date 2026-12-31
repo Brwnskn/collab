@@ -671,5 +671,6 @@
   "talkFillers": "Хм.;Един момент.",
   "gettingVoice": "Изтегля се гласът за {language}: {got} от {all} МБ.",
   "voiceFailed": "Гласът за {language} не можа да се изтегли.",
-  "askVoice": "Гласът за {language} е {all} MB. Да се изтегли ли сега?"
+  "askVoice": "Гласът за {language} е {all} MB. Да се изтегли ли сега?",
+  "siteBlocked": "CollabRater не отваря сайтове за възрастни."
 }

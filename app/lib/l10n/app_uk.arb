@@ -671,5 +671,6 @@
   "talkFillers": "Гм.;Хвилинку.",
   "gettingVoice": "Завантажується голос, {language}: {got} з {all} МБ.",
   "voiceFailed": "Не вдалося завантажити голос, {language}.",
-  "askVoice": "Голос для мови {language} займає {all} МБ. Завантажити зараз?"
+  "askVoice": "Голос для мови {language} займає {all} МБ. Завантажити зараз?",
+  "siteBlocked": "CollabRater не відкриває сайти для дорослих."
 }

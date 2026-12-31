@@ -41,7 +41,7 @@ Tvoje chaty, soukromé rozhovory, boti, dokumenty, projekty a klíče k AI jsou 
 ## Co uchováváme my
 Můžeme uchovávat to, co je potřeba k provozu služby: tvoji e-mailovou adresu, jazyk, datum registrace, to, že jsi dospělý nebo dospělá, názvy zařízení, na kterých se přihlašuješ, kolik z tarifu zdarma jsi využil(a), jen jako čísla, tvůj tarif a jeho platební údaj pro dohledání, a kterou verzi těchto podmínek jsi přijal(a) a kdy. Pokud platíš, číslo tvé karty uchovává platební společnost. My ho nikdy nevidíme ani neukládáme.
 ## Co se děje s tvými zprávami
-S vlastními klíči jdou tvoje zprávy přímo z tvého zařízení k daným firmám s AI. Jedna z nich provede bezpečnostní kontrolu. Soukromý rozhovor jde jen k té jedné AI. Pokud je v chatu vestavěná AI zdarma, zpráva prochází naší službou a neukládá se.
+S vlastními klíči jdou tvoje zprávy přímo z tvého zařízení k daným firmám s AI. Jedna z nich provede bezpečnostní kontrolu. Soukromý rozhovor jde jen k té jedné AI. Pokud je v chatu vestavěná AI zdarma, zpráva prochází naší službou a neukládá se. Než se otevře webový odkaz pod odpovědí, CollabRater se zeptá Cloudflare, jestli jde o stránku pro dospělé. Cloudflare dostane název stránky a tvou internetovou adresu, nic jiného.
 ## Firmy, které AI provozují
 Každá firma, jejíž AI používáš, dostane to, co její AI pošleš, a řídí se vlastními zásadami ochrany soukromí. Některé používají zprávy s klíči zdarma ke zlepšení svých produktů. Neposílej nic, co má zůstat tajné.
 ## Bezpečnost

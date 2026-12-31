@@ -41,7 +41,7 @@ Tavi čati, privātās sarunas, boti, dokumenti, projekti un MI atslēgas tiek g
 ## Ko glabājam mēs
 Mēs varam glabāt to, kas vajadzīgs pakalpojuma darbībai: tavu e-pasta adresi, valodu, reģistrācijas dienu, to, ka esi pieaugušais, to ierīču nosaukumus, kurās tavs konts ir pieteicies, cik no bezmaksas plāna ir izmantots, tikai skaitļos, tavu plānu un tā maksājuma identifikatoru, kā arī to, kura šo noteikumu versija ir pieņemta un kad. Ja maksā, tavas kartes numuru glabā maksājumu uzņēmums. Mēs to nekad neredzam un neglabājam.
 ## Kas notiek ar tavām ziņām
-Ar tavām paša atslēgām ziņas iet tieši no tavas ierīces uz šiem MI uzņēmumiem. Viens no tiem veic drošības pārbaudi. Privāta saruna nonāk tikai pie šī viena MI. Ja čatā ir iebūvēts bezmaksas MI, ziņa iet caur mūsu pakalpojumu un netiek saglabāta.
+Ar tavām paša atslēgām ziņas iet tieši no tavas ierīces uz šiem MI uzņēmumiem. Viens no tiem veic drošības pārbaudi. Privāta saruna nonāk tikai pie šī viena MI. Ja čatā ir iebūvēts bezmaksas MI, ziņa iet caur mūsu pakalpojumu un netiek saglabāta. Pirms tiek atvērta tīmekļa saite zem atbildes, CollabRater jautā Cloudflare, vai tā ir pieaugušo vietne. Cloudflare saņem vietnes nosaukumu un tavu interneta adresi, neko citu.
 ## MI uzņēmumi
 Katrs MI uzņēmums, ko izmanto, saņem to, ko sūti tā MI, un ievēro savus privātuma noteikumus. Daži izmanto ziņas ar bezmaksas atslēgām savu produktu uzlabošanai. Nesūti neko, ko vēlies paturēt noslēpumā.
 ## Drošība
