@@ -140,4 +140,53 @@ void main() {
     await w.backUpItself(keep);
     expect(kept, 3);
   });
+
+  test('a job and another AI at the table count before the first message, and an untouched new chat does not', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true);
+    await w.open();
+    addTearDown(w.dispose);
+    w.projects.add(Project(name: 'Project', files: []));
+    w.lockBackups(false);
+    w.backedUp(null);
+    final kept = <String>[];
+    Future<bool> keep(String _, String backup) async {
+      kept.add(backup);
+      return true;
+    }
+
+    Future<void> expectBackup(int count, String why) async {
+      await w.backUpItself(keep);
+      expect(kept, hasLength(count), reason: why);
+    }
+
+    await expectBackup(1, 'the first one');
+    expect(w.current!.messages, isEmpty);
+    w.newChat(project: w.projects.single.id);
+    await expectBackup(1, 'nobody touched the new chat');
+    w.current!.seats.first.job = 'Checks the numbers';
+    await expectBackup(2, 'a job');
+    w.settings.team = [...w.settings.team.reversed];
+    await expectBackup(3, 'other AIs at the table');
+
+    // A job alone is worth a backup, and it comes back.
+    w.projects.clear();
+    await expectBackup(4, 'only the job is left');
+    final data = await Vault.openWithPassword(kept.last, '') as Map;
+    expect(jsonEncode(data['chats']), contains('Checks the numbers'));
+  });
+
+  test('the same file twice in a backup comes back once', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true), other = Workspace(Vault(null, MemoryStore()), practice: true);
+    for (final x in [w, other]) {
+      await x.open();
+      addTearDown(x.dispose);
+    }
+    Attachment file() => Attachment(name: 'photo.bin', mime: 'application/octet-stream', bytes: Uint8List.fromList([1, 2, 3]));
+    w.projects.add(Project(id: 'p', name: 'Project', files: [file(), file()]));
+    other.projects.add(Project(id: 'p', name: 'Project', files: []));
+    final backup = await w.backup(null);
+    await other.restoreBackup(backup, '');
+    expect(other.projects.single.files, hasLength(1));
+    expect(await other.restoreBackup(backup, ''), 0);
+  });
 }

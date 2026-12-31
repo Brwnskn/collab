@@ -1796,9 +1796,15 @@ class Workspace extends ChangeNotifier {
   static List<Object?> _messageMark(Message m) =>
       [m.id, m.text, m.problem, m.accepted, [for (final p in m.proposals) p.toJson()], [for (final f in m.files) _fileMark(f)]];
 
+  /// True when the user put something into this chat. A job or a team counts before the first message too.
+  static bool _holds(Chat c) =>
+      !c.temporary &&
+      (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty || c.pinned ||
+          c.quick.isNotEmpty || c.team != null || c.seats.any((s) => s.job.trim().isNotEmpty));
+
   /// Nothing is left that a backup could hold. The last backup stays then, because it may be all the user still has.
   bool get _nothingToSave =>
-      chats.every((c) => c.temporary || (c.messages.isEmpty && c.privates.isEmpty && c.plan.isEmpty && c.title.isEmpty)) &&
+      !chats.any(_holds) &&
       docs.every((d) => chats.any((c) => c.temporary && c.id == d.chat)) &&
       projects.isEmpty && bots.isEmpty && vocabulary.isEmpty && scheduled.isEmpty && money.isEmpty;
 
@@ -1807,12 +1813,14 @@ class Workspace extends ChangeNotifier {
   /// cannot be hidden by concatenating their markers.
   String get _backupFingerprint => sha256.convert(utf8.encode(jsonEncode([
         for (final c in chats)
-          if (!c.temporary && (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty))
+          if (_holds(c))
             [c.id, c.title, c.project, c.pinned, c.plan,
               [for (final m in c.messages) _messageMark(m)],
               {for (final p in c.privates.entries) p.key: [for (final m in p.value) _messageMark(m)]},
               [for (final s in c.seats) [s.ai, s.job]], [for (final q in c.quick) q.toJson()], c.team?.toJson(),
             ],
+        // The AIs the user last chose for the table. A new chat that nobody touched changes nothing here.
+        settings.team,
         [for (final d in docs) [d.id, d.title, d.content, d.project]],
         [for (final p in projects) [p.id, p.name, [for (final f in p.files) _fileMark(f)]]],
         [for (final b in bots) b.toJson()],
@@ -1935,7 +1943,8 @@ class Workspace extends ChangeNotifier {
     merge(projects, newProjects, (p) => p.id, (here, there) {
       // By what is in them. A changed file comes back beside the one that is here, and nothing is replaced.
       final known = {for (final g in here.files) jsonEncode(_fileMark(g))};
-      final missing = [for (final f in there.files) if (!known.contains(jsonEncode(_fileMark(f)))) f];
+      // Each one is noted as it comes, so the same file twice in the backup comes back once.
+      final missing = [for (final f in there.files) if (known.add(jsonEncode(_fileMark(f)))) f];
       here.files.addAll(missing);
       return missing.isNotEmpty;
     });
