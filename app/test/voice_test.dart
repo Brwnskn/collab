@@ -121,6 +121,12 @@ void main() {
       }, timeout: patience);
     }
 
+    test('faster and slower change how long it speaks', () async {
+      const said = 'Help me plan a Saturday sale for a bike shop.';
+      final slow = await v.say(said, 'en', 1, speed: .75), fast = await v.say(said, 'en', 1, speed: 1.3);
+      expect(slow!.length, greaterThan(fast!.length * 1.4));
+    }, timeout: patience);
+
     test('two at the table do not sound the same', () async {
       expect(await v.say('Hello there.', 'en', 0), isNot(await v.say('Hello there.', 'en', 5)));
     }, timeout: patience);

@@ -384,7 +384,12 @@ class _MainScreenState extends State<MainScreen> {
     final language = Localizations.localeOf(context).languageCode;
     final voice = Platform.isAndroid ? w.voiceFor(language) : null;
     speech.own = _inside && insideVoice.speaks(language)
-        ? (make: (text, who) => insideVoice.say(text, language, who), play: speakSound, stop: stopPlaying)
+        ? (
+            // A computer's player can only turn the sound itself faster, which makes the voice higher. So the voice does it there.
+            make: (text, who) => insideVoice.say(text, language, who, speed: onPhone ? 1 : w.settings.speechSpeed),
+            play: (sound, speed) => speakSound(sound, onPhone ? speed : 1),
+            stop: stopPlaying,
+          )
         : voice == null
             ? null
             : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);

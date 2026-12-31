@@ -115,7 +115,7 @@ Future<bool> playMedia(String path) async => await _device.invokeMethod<bool>('p
 /// Plays a locally synthesized answer and returns when it finishes.
 final _desktopVoice = DesktopVoicePlayer();
 Future<bool> speakSound(Uint8List bytes, double speed) async {
-  if (Platform.isWindows || Platform.isLinux) return _desktopVoice.play(bytes, speed);
+  if (Platform.isWindows || Platform.isLinux) return _desktopVoice.play(bytes);
   try {
     return await _device.invokeMethod<bool>('speakSound', {'bytes': bytes, 'speed': speed}) ?? false;
   } catch (_) {

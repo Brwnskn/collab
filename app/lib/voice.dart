@@ -208,7 +208,9 @@ class InsideVoice {
   Future<String?> words(Uint8List wav, {String language = 'en'}) async => await _ask(['hear', wav, language]) as String?;
 
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
-  Future<Uint8List?> say(String text, String language, int who) async => await _bring(language) ? await _ask(['say', text, language, who]) as Uint8List? : null;
+  /// With [speed] it speaks faster or slower by itself, so the voice stays as high as it is.
+  Future<Uint8List?> say(String text, String language, int who, {double speed = 1}) async =>
+      await _bring(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
 
   void close() => _end();
 }
@@ -361,14 +363,14 @@ void _work((SendPort, String, String?) from) {
           }
           done = words.join(' ').trim();
         case 'say':
-          final language = job[3] as String, tts = theVoice(language);
+          final language = job[3] as String, speed = job[5] as double, tts = theVoice(language);
           final one = extraVoices.containsKey(language);
           final made = tts.generateWithConfig(
             // The extra voices know the straight apostrophe only.
             text: one ? (job[2] as String).replaceAll('\u2019', "'") : job[2] as String,
             config: one
-                ? const sherpa.OfflineTtsGenerationConfig(sid: 0, speed: 1)
-                : sherpa.OfflineTtsGenerationConfig(sid: (job[4] as int) % min(10, tts.numSpeakers), numSteps: 5, speed: 1.05, extra: {'lang': language}),
+                ? sherpa.OfflineTtsGenerationConfig(sid: 0, speed: speed)
+                : sherpa.OfflineTtsGenerationConfig(sid: (job[4] as int) % min(10, tts.numSpeakers), numSteps: 5, speed: 1.05 * speed, extra: {'lang': language}),
           );
           if (made.samples.isNotEmpty) done = wavOf(one ? asLoud(made.samples) : made.samples, made.sampleRate);
       }
