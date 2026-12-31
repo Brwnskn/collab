@@ -9,7 +9,6 @@ export function checkCountry(config, place, storeCountry) {
   if (known && config.blockedCountries.includes(country)) return 'blocked';
   if (region && config.blockedRegions.includes(region)) return 'blocked';
   if (!known) return 'review';
-  if (!config.allowedCountries.includes(country)) return 'blocked';
   if (store && store !== country) return 'review';
   return 'ok';
 }

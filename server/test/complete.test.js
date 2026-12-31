@@ -71,7 +71,7 @@ test('no sign-in, no turn, someone else’s turn and a used-up turn are all refu
 });
 
 test('Google’s free AI is only offered in the US', async () => {
-  const w = setup({ settings: { ALLOWED_COUNTRIES: 'US,DE' } });
+  const w = setup();
   const me = await w.join('a@example.com');
   assert.match(await w.chat(me, (await w.turn(me)).turn, { ai: 'gemini-flash' }), /done/);
   w.where = { country: 'DE', network: 'n' };

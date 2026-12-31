@@ -155,7 +155,7 @@ WRITTEN means the code is there. The next check decides.
 | F113 | A009: the first sound was timed when the player was asked, not when it began | The time was taken one step too early | WRITTEN with a test, not run in the app. |
 | F114 | A009: a spoken answer should start within 3 seconds | 0.9 seconds of quiet, then the answer, its safety check (new since F101) and the voice, one after the other | OPEN. |
 | F115 | A008: without a key the app only understands spoken English. Talk is off on Linux | The second ear covers 26 of 33 languages and is left out because of its size | OPEN, item 83. |
-| F116 | A007: only the United States may use the server | `ALLOWED_COUNTRIES` in `wrangler.toml` | CARL'S DECISION. His order on Dec 28: America first, then Mexico and Canada. |
+| F116 | A007: only the United States could use the server | `ALLOWED_COUNTRIES` in `wrangler.toml` | PASSED here: Carl had the list taken out on Dec 31, so every country is open. The closed places (BLOCKED_COUNTRIES, BLOCKED_REGIONS) are unchanged. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

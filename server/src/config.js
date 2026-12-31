@@ -43,8 +43,7 @@ export function loadConfig(env, { live = false } = {}) {
   }
   return {
     secret: env.CODE_SECRET,
-    // Turning a country on means adding it here. The blocked list always wins.
-    allowedCountries: list(env.ALLOWED_COUNTRIES, 'US'),
+    // Carl, Dec 31, 2026: every country is open, without a list of allowed ones. Only the places below are closed.
     // DRAFT for testing. A lawyer sets the final list before launch.
     blockedCountries: list(env.BLOCKED_COUNTRIES, 'CU,IR,KP,RU,BY'),
     blockedRegions: list(env.BLOCKED_REGIONS, 'UA-43,UA-14,UA-09'),

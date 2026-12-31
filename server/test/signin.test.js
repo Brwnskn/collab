@@ -103,8 +103,8 @@ test('repeated requests are slowed down', async () => {
 });
 
 test('blocked places cannot sign up, and are asked for nothing', async () => {
-  const w = setup({ ALLOWED_COUNTRIES: 'US,UA,RU' });
-  for (const where of [{ country: 'RU' }, { country: 'UA', region: '43' }, { country: 'FR' }]) {
+  const w = setup();
+  for (const where of [{ country: 'RU' }, { country: 'UA', region: '43' }]) {
     w.where = { ...where, network: 'n2' };
     assert.equal((await w.call('GET', '/v1/start')).error, 'country_unavailable');
     assert.equal((await w.ask('a@example.com')).error, 'country_unavailable');
@@ -120,10 +120,12 @@ test('language never decides: a Russian speaker in the US signs up', async () =>
   assert.equal((await w.verify('a@example.com')).status, 'active');
 });
 
-test('a country opens with one setting', async () => {
-  const w = setup({ ALLOWED_COUNTRIES: 'US,DE' });
-  w.where = { country: 'DE', network: 'n1' };
-  assert.equal((await w.join('a@example.com')).status, 'active');
+test('every other country is open, without a list', async () => {
+  const w = setup();
+  for (const [i, country] of ['US', 'DE', 'MX', 'CA', 'IN', 'BR', 'FR'].entries()) {
+    w.where = { country, network: `n${i}` };
+    assert.equal((await w.join(`${country}@example.com`)).status, 'active', country);
+  }
 });
 
 test('signals that disagree or are missing go to review, with no session', async () => {

@@ -41,7 +41,6 @@ new_sqlite_classes = ["CallRoom"]
 SELLING = "no"
 # For people behind a strict wall, a relay passes the locked picture and sound on. Without these two, calls work without a relay.
 # TURN_KEY_ID, and the secret TURN_KEY. Both come from Cloudflare, under Realtime, TURN.
-ALLOWED_COUNTRIES = "US"
 NEW_ACCOUNTS_PER_DAY = "200"
 EMAILS_PER_DAY = "95"
 # Your email, so you can open the private dashboard at /owner. Add a backup person after a comma.
