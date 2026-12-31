@@ -12,7 +12,7 @@ import 'ui.dart';
 import 'workspace.dart';
 
 /// The first thing a new user does: a key for one AI, then a real question. Nobody reaches the chat before an AI has really answered.
-/// The look of the app and the team are in Settings and under Choose your AIs. The app takes over what it knows already.
+/// The look of the app is in Settings, and the job of an AI is under its Instructions. The app takes over what it knows already.
 class SetupPage extends StatefulWidget {
   const SetupPage({super.key, required this.session, required this.w, required this.logo});
   final Session session;
