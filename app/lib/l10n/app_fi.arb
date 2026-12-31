@@ -664,5 +664,7 @@
   "finNote": "Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.",
   "areaSouthAmerica": "Etelä-Amerikka",
   "areaAfrica": "Afrikka",
-  "areaOceania": "Oseania"
+  "areaOceania": "Oseania",
+  "problemUnchecked": "Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu. Muut jatkavat.",
+  "checkAgain": "Tarkista uudelleen"
 }

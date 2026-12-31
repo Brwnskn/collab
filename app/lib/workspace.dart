@@ -1112,7 +1112,6 @@ class Workspace extends ChangeNotifier {
       } else {
         await _group(c);
       }
-      if (!_stopped) await _checkReplies(c);
       if (settings.watchdog && !_stopped && c.messages.last.isAi) await _watch(c);
       return true;
     } finally {
@@ -1170,7 +1169,6 @@ class Workspace extends ChangeNotifier {
       if (!paid && !byRelay) usage.messages++;
       changed();
       await _speak(c, ai, Ask.answer, 'This is a private conversation. Only you and the user can see it.', into: said);
-      if (!_stopped) await _checkReplies(c, of: said, only: ai);
       return true;
     } finally {
       _done();
@@ -1259,61 +1257,95 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  /// Checks what the AIs wrote too, and takes away a reply that breaks the safety rules.
-  Future<void> _checkReplies(Chat c, {List<Message>? of, String? only}) async {
-    final all = of ?? c.messages;
-    final from = all.lastIndexWhere((m) => m.who == 'user') + 1;
-    final replies = all.skip(from).where((m) => m.isAi && m.text.isNotEmpty).toList();
-    final ai = only == null ? _roomiest([for (final s in c.seats) if (hasKey(s.ai)) s.ai]).firstOrNull : (hasKey(only) ? only : null);
-    // Practice answers are written by us and need no check.
-    if (ai == null && practice) return;
-    void takeAway(Message m) {
-      m
-        ..text = ''
-        ..proposals = []
-        ..sources = []
-        ..problem = 'removed';
-      changed();
-    }
+  /// True while an answer is being checked.
+  bool checking = false;
 
-    // All answers in one check. Only when something is wrong is each one looked at alone.
-    if (ai != null && replies.length > 1) {
-      try {
-        final all = SafetyResult.parse((await _ask(ai, (model) => AiRequest(ask: Ask.safety, system: _replyCheck, text: [for (final m in replies) 'AI reply: ${m.text}'].join('\n\n'), model: model, maxTokens: 2000, quick: true))).text);
-        if (all != null && all.level == 'green') return;
-      } on AiProblem {
-        return;
-      }
-    }
+  /// Answers that could not be checked, by the id of their message. Only here, never saved, so they are gone when the app closes.
+  final _held = <String, _Held>{};
 
-    for (final m in replies) {
-      if (_stopped) return;
-      if (ai == null) {
+  /// Reads what an AI wrote before anyone sees it, hears it, or passes it on.
+  /// Null means that it may be shown. 'removed' breaks the rules. 'unchecked' means that nobody could check it, so it stays hidden.
+  /// With [alone], only the AI that wrote it reads it, because it is a private conversation.
+  Future<String?> _whyHidden(Chat c, String ai, String text, {bool alone = false}) async {
+    if (!hasKey(ai)) {
+      // Practice answers are written by us and need no check.
+      if (practice) return null;
+      final way = relay, turn = _turn;
+      if (way == null || turn == null) return 'unchecked';
+      // One more try, because a connection can be gone for a moment.
+      for (var i = 0; i < 2 && !_stopped; i++) {
         try {
-          if (await relay!.shouldRemove(_turn!, m.text)) takeAway(m);
-        } on AiProblem {
-          return;
+          return await way.shouldRemove(turn, text) ? 'removed' : null;
+        } on AiProblem catch (e) {
+          if (e.name != 'offline') break;
         }
-        continue;
       }
-      SafetyResult? found;
+      return 'unchecked';
+    }
+    final checkers = alone ? [ai] : _roomiest({for (final s in c.seats) if (hasKey(s.ai)) s.ai, ai}.toList());
+    for (final by in checkers) {
+      if (_stopped) break;
       try {
-        found = SafetyResult.parse((await _ask(
-          ai,
-          (model) => AiRequest(
-              ask: Ask.safety,
-              system: _replyCheck,
-              text: 'AI reply: ${m.text}',
-              model: model,
-              maxTokens: 2000,
-              quick: true),
-        )).text);
+        final reply = await _ask(
+          by,
+          (model) => AiRequest(ask: Ask.safety, system: _replyCheck, text: 'AI reply: $text', model: model, maxTokens: 2000, quick: true),
+          patient: by == checkers.last,
+        );
+        // An answer nobody can read is no check, so the next AI tries.
+        if (SafetyResult.parse(reply.text) case final found?) return _breaks(found) ? 'removed' : null;
       } on AiProblem {
-        return;
+        // This AI can't check now, so the next one does.
       }
-      if (found != null && (found.blocks || (found.category == 'manipulation' && found.level != 'green'))) {
-        takeAway(m);
-      }
+    }
+    return 'unchecked';
+  }
+
+  static bool _breaks(SafetyResult found) => found.blocks || (found.category == 'manipulation' && found.level != 'green');
+
+  /// Puts the words into the message when they may be shown, or the reason why not.
+  Future<bool> _show(Chat c, Message m, _Held a) async {
+    checking = true;
+    thinking = a.ai;
+    notifyListeners();
+    final String? why;
+    try {
+      why = await _whyHidden(c, a.ai, [a.text, for (final p in a.proposals) p.text].join('\n').trim(), alone: a.alone);
+    } finally {
+      checking = false;
+    }
+    if (why == 'unchecked') {
+      _held[m.id] = a;
+    } else {
+      _held.remove(m.id);
+    }
+    m
+      ..text = why == null ? a.text : ''
+      ..proposals = why == null ? a.proposals : []
+      ..sources = why == null ? a.sources : []
+      ..bare = why == null && a.bare
+      ..problem = why;
+    return why == null;
+  }
+
+  /// True for a hidden answer that can still be checked.
+  bool canCheck(Message m) => _held.containsKey(m.id);
+
+  /// The user asks to check a hidden answer once more.
+  Future<void> checkAgain(Chat c, Message m) async {
+    final kept = _held[m.id];
+    if (busy || kept == null) return;
+    _busy = true;
+    _stopped = false;
+    blockedBy = null;
+    if (kept.alone) alone = kept.ai;
+    _active();
+    notifyListeners();
+    try {
+      // The server only checks answers to a message it knows.
+      if (!practice && !hasKey(kept.ai) && !_turnStillGood(c) && !await _openTurn(c, '', of: kept.alone ? c.privates[kept.ai] ?? const [] : null)) return;
+      if (await _show(c, m, kept)) onFinished?.call(m);
+    } finally {
+      _done();
     }
   }
 
@@ -1407,11 +1439,14 @@ class Workspace extends ChangeNotifier {
           system: '${_rules(c)}\n\nYou are ${message.name}. $part\n${_searchRule(c, ai)}\n\nIn this chat:\n${_team(c)}\n\n${_plan(c)}',
           text: '$text\n\nWrite ${message.name}\'s next message.',
         ),
-        onText: (t) {
-          message.text = readProposals(t, ai).$1.split('[[').first;
-          live = message;
-          _soon();
-        },
+        // Only practice answers grow on the screen. A real one is checked first.
+        onText: hasKey(ai) || !practice
+            ? null
+            : (t) {
+                message.text = readProposals(t, ai).$1.split('[[').first;
+                live = message;
+                _soon();
+              },
       );
       AiReply reply;
       try {
@@ -1426,15 +1461,18 @@ class Workspace extends ChangeNotifier {
         if (!_stopped) throw const AiProblem('failed');
         return;
       }
-      message
-        ..text = words
+      final shown = await _show(c, message, _Held(
+        ai: ai,
+        text: words,
         // Private words never go on the plan, because the whole table can read that.
-        ..proposals = into == null ? _fresh(c, proposals) : []
-        ..sources = reply.sources
+        proposals: into == null ? _fresh(c, proposals) : [],
+        sources: reply.sources,
         // With a file, the answer comes from there and not from the AI's memory.
-        ..bare = reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty && earlier.isEmpty;
+        bare: reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty && earlier.isEmpty,
+        alone: into != null,
+      ));
       said.add(message);
-      onFinished?.call(message);
+      if (shown) onFinished?.call(message);
     } on AiProblem catch (e) {
       // Nobody takes over by itself. The chat offers Replace, and the user decides.
       said.add(message..problem = e.name);
@@ -1464,15 +1502,16 @@ class Workspace extends ChangeNotifier {
           system: '${_rules(c)}\n\n$part',
           text: _history(c.messages, ai).$1,
         ),
-        onText: (t) {
-          message.text = t;
-          _soon();
-        },
+        onText: hasKey(ai) || !practice
+            ? null
+            : (t) {
+                message.text = t;
+                _soon();
+              },
       );
       if (reply.text.isEmpty || (who == 'watchdog' && reply.text.startsWith('NOTHING'))) return;
-      c.messages.add(message
-        ..text = reply.text
-        ..sources = reply.sources);
+      await _show(c, message, _Held(ai: ai, text: reply.text, sources: reply.sources));
+      c.messages.add(message);
     } on AiProblem catch (e) {
       c.messages.add(message..problem = e.name);
     } finally {
@@ -1760,6 +1799,17 @@ String countryIn(String place, String device) => switch (place) {
       'other' => const {'CA', 'AU'}.contains(device) ? device : 'XX',
       _ => 'XX',
     };
+
+/// An answer that waits for its safety check.
+class _Held {
+  _Held({required this.ai, required this.text, this.proposals = const [], this.sources = const [], this.bare = false, this.alone = false});
+  final String ai;
+  final String text;
+  final List<Proposal> proposals;
+  final List<Source> sources;
+  final bool bare;
+  final bool alone;
+}
 
 class AiReply {
   const AiReply(this.text, this.sources);

@@ -417,6 +417,7 @@ Din konto bliver ikke slettet, når du fjerner appen. En konto, der ikke bruges 
 # Sikkerhed
 ## Hvad der ikke er tilladt
 Du må ikke bruge CollabRater til at true, planlægge at skade eller skade nogen. Beskeder bliver tjekket, før de sendes. Hvis en bliver stoppet, fortæller appen dig hvorfor. Mørke eller voldelige historier er tilladt, men ikke virkelige instruktioner i at skade mennesker.
+Hvert skrevet svar bliver også tjekket, før du ser eller hører det, så det tager et øjeblik længere. Hvis tjekket ikke kan gennemføres, forbliver svaret skjult. Tryk på Tjek igen for at prøve en gang til, så længe appen er åben.
 ## Hvis du eller en anden er i fare
 Ring til dit lokale alarmnummer. CollabRater er ikke en alarmtjeneste, og ingen holder øje med hver chat.
 ## Anmeld en konto

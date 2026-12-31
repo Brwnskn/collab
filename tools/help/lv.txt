@@ -417,6 +417,7 @@ Noņemot lietotni, tavs konts netiek dzēsts. Kontu, kuru nelieto 6 mēnešus, d
 # Drošība
 ## Kas nav atļauts
 CollabRater nedrīkst izmantot, lai draudētu vai lai plānotu vai nodarītu kādam ļaunumu. Ziņas tiek pārbaudītas pirms nosūtīšanas. Ja kāda tiek apturēta, lietotne pasaka, kāpēc. Drūmi vai vardarbīgi stāsti ir atļauti, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav.
+Arī katra rakstītā atbilde tiek pārbaudīta, pirms tu to redzi vai dzirdi, tāpēc tas aizņem mirkli ilgāk. Ja pārbaudi nevar veikt, atbilde paliek paslēpta. Pieskaries Pārbaudīt vēlreiz, lai mēģinātu vēl, kamēr lietotne ir atvērta.
 ## Ja tu vai kāds cits ir briesmās
 Zvani uz vietējo ārkārtas palīdzības numuru. CollabRater nav ārkārtas dienests, un neviens neuzrauga katru čatu.
 ## Ziņo par kontu

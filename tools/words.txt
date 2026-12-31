@@ -609,3 +609,5 @@ finNote|Only you see this. It stays on this device and no AI reads it.|Nur du si
 areaSouthAmerica|South America|Südamerika
 areaAfrica|Africa|Afrika
 areaOceania|Oceania|Ozeanien
+problemUnchecked|The safety check could not be done, so this answer is hidden. The others carry on.|Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen. Die anderen machen weiter.
+checkAgain|Check again|Noch einmal prüfen

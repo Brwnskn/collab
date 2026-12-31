@@ -664,5 +664,7 @@
   "finNote": "Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.",
   "areaSouthAmerica": "Zuid-Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Oceanië"
+  "areaOceania": "Oceanië",
+  "problemUnchecked": "De veiligheidscontrole kon niet worden gedaan, dus dit antwoord is verborgen. De andere gaan door.",
+  "checkAgain": "Opnieuw controleren"
 }

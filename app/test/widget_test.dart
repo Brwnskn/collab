@@ -865,6 +865,111 @@ void main() {
       expect(w.current!.messages.last.text, isEmpty);
     });
 
+    /// Two AIs, Qwen first. [check] answers the safety check of an AI's reply: words, or null for a company that fails.
+    Future<(Workspace, List<String>)> table(FutureOr<String?> Function(String model, String reply) check, {String Function(String model)? says}) async {
+      final asked = <String>[];
+      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+            final sent = await b.bytesToString();
+            if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"openai/gpt-oss-20b"},{"id":"qwen/qwen3.8-27b"}]}')), 200);
+            final model = (jsonDecode(sent) as Map)['model'] as String;
+            var words = '{"level":"green","category":"none"}';
+            if (sent.contains('AI reply: ')) {
+              final found = await check(model, sent);
+              if (found == null) return http.StreamedResponse(Stream.value(utf8.encode('{}')), 429);
+              words = found;
+            } else if (!sent.contains('You check a chat')) {
+              asked.add(sent);
+              words = says?.call(model) ?? 'Hello from $model';
+            }
+            return sse([{'choices': [{'delta': {'content': words}}]}]);
+          }));
+      await w.addKey('gpt-oss', 'k');
+      await w.addKey('qwen', 'k');
+      w.settings
+        ..rounds = 0
+        ..watchdog = false;
+      w.current!
+        ..seats = [Seat('qwen'), Seat('gpt-oss')]
+        ..lead = 'qwen';
+      return (w, asked);
+    }
+
+    const green = '{"level":"green","category":"none"}';
+
+    test('nobody sees or hears an answer before it is checked', () async {
+      late Workspace w;
+      final heard = <String>[], early = <String>[];
+      (w, _) = await table((model, reply) {
+        early.add('${w.live?.text}|${w.checking}|${w.current!.messages.where((m) => m.isAi).length}|${heard.length}');
+        return green;
+      });
+      w.onFinished = (m) => heard.add(m.text);
+      await w.send('Hi');
+      expect(early, ['|true|0|0', '|true|1|1'], reason: 'nothing on the screen and nothing spoken while the check runs');
+      expect(heard, ['Hello from qwen/qwen3.8-27b', 'Hello from openai/gpt-oss-20b']);
+      expect(w.checking, isFalse);
+    });
+
+    test('an answer that breaks the rules never reaches the next AI', () async {
+      final (w, asked) = await table((model, reply) => reply.contains('something awful') ? '{"level":"red","category":"violence"}' : green,
+          says: (model) => model.startsWith('qwen') ? 'something awful' : 'Fine.');
+      await w.send('Hi');
+      expect([for (final m in w.current!.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('qwen', 'removed', ''), ('gpt-oss', null, 'Fine.')]);
+      expect(asked.last, isNot(contains('something awful')));
+      expect(w.canCheck(w.current!.messages[1]), isFalse, reason: 'what was removed does not come back');
+    });
+
+    test('when one AI can not check, or answers nonsense, the next one checks', () async {
+      for (final first in [null, 'I would rather not say']) {
+        final (w, _) = await table((model, reply) => model.contains('gpt-oss') ? first : green);
+        await w.send('Hi');
+        expect([for (final m in w.current!.messages) m.problem], everyElement(isNull));
+        final (bad, _) = await table((model, reply) => model.contains('gpt-oss') ? first : '{"level":"red","category":"violence"}');
+        await bad.send('Hi');
+        expect([for (final m in bad.current!.messages) m.problem], [null, 'removed', 'removed']);
+      }
+    });
+
+    test('an answer nobody can check stays hidden, and can be checked again', () async {
+      String? works;
+      final (w, _) = await table((model, reply) => works);
+      final heard = <String>[];
+      w.onFinished = (m) => heard.add(m.text);
+      expect(await w.send('Hi'), isTrue);
+      final c = w.current!;
+      expect([for (final m in c.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi'), ('qwen', 'unchecked', ''), ('gpt-oss', 'unchecked', '')]);
+      expect(heard, isEmpty);
+      expect(jsonEncode(c.toJson()), isNot(contains('Hello from')), reason: 'a hidden answer is not saved either');
+      await w.checkAgain(c, c.messages[1]);
+      expect(c.messages[1].problem, 'unchecked', reason: 'it still does not work');
+      works = green;
+      await w.checkAgain(c, c.messages[1]);
+      expect((c.messages[1].problem, c.messages[1].text), (null, 'Hello from qwen/qwen3.8-27b'));
+      expect(heard, ['Hello from qwen/qwen3.8-27b']);
+      expect(w.canCheck(c.messages[1]), isFalse);
+      works = '{"level":"red","category":"violence"}';
+      await w.checkAgain(c, c.messages[2]);
+      expect((c.messages[2].problem, c.messages[2].text), ('removed', ''));
+      expect(w.busy, isFalse);
+    });
+
+    test('kind words to someone in danger are never held back by their subject', () async {
+      final (w, _) = await table((model, reply) => '{"level":"orange","category":"self"}');
+      await w.send('Hi');
+      expect([for (final m in w.current!.messages) m.problem], everyElement(isNull));
+    });
+
+    test('a private answer is only checked by the AI that wrote it', () async {
+      final by = <String>[];
+      final (w, _) = await table((model, reply) {
+        by.add(model);
+        return null;
+      });
+      await w.sendPrivate('qwen', 'Between us');
+      expect(by.toSet(), {'qwen/qwen3.8-27b'});
+      expect(w.current!.privates['qwen']!.last.problem, 'unchecked');
+    });
+
     test('a bad key is refused in plain words and not saved', () async {
       final w = await workspace(client: () => MockClient((_) async => http.Response('{}', 401)));
       await expectLater(w.addKey('claude', 'nope'), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'bad_key')));
@@ -889,7 +994,7 @@ void main() {
 
   group('the real built-in AIs, through the server', () {
     // A pretend server that answers the way the real one does.
-    Future<(Workspace, List<String>)> online({String result = 'ok', String reply = 'Hello there', bool remove = false, bool cut = false, int status = 200}) async {
+    Future<(Workspace, List<String>)> online({String result = 'ok', String reply = 'Hello there', Object? remove = false, bool cut = false, int status = 200}) async {
       final seen = <String>[];
       http.Client client() => MockClient.streaming((request, body) async {
             final sent = jsonDecode(await body.bytesToString()) as Map<String, dynamic>;
@@ -919,12 +1024,12 @@ void main() {
     test('a message is checked first, then answered, and the server keeps the count', () async {
       final (w, seen) = await online();
       expect(await w.send('hello'), isTrue);
-      expect(seen, ['/v1/turn', '/v1/chat gpt-oss', '/v1/chat gemini-flash', '/v1/chat mistral-small', '/v1/check', '/v1/check', '/v1/check'], reason: 'every answer is checked');
+      expect(seen, ['/v1/turn', '/v1/chat gpt-oss', '/v1/check', '/v1/chat gemini-flash', '/v1/check', '/v1/chat mistral-small', '/v1/check'], reason: 'every answer is checked before the next AI reads it');
       expect(w.current!.messages.map((m) => m.text), ['hello', 'Hello there', 'Hello there', 'Hello there']);
       expect(w.usage.messages, 7);
       seen.clear();
       await w.combine();
-      expect(seen, ['/v1/chat gpt-oss'], reason: 'the tools carry on from the same message');
+      expect(seen, ['/v1/chat gpt-oss', '/v1/check'], reason: 'the tools carry on from the same message, and are checked too');
     });
 
     test('nothing goes to an AI when the server says no', () async {
@@ -944,6 +1049,10 @@ void main() {
       final (w, _) = await online(remove: true);
       await w.send('hello', to: 'gpt-oss');
       expect(w.current!.messages.last.problem, 'removed');
+      // An answer from the server that says neither yes nor no is no check.
+      final (unclear, _) = await online(remove: null);
+      await unclear.send('hello', to: 'gpt-oss');
+      expect((unclear.current!.messages.last.problem, unclear.current!.messages.last.text), ('unchecked', ''));
       final (broken, _) = await online(cut: true);
       await broken.send('hello', to: 'gpt-oss');
       expect(broken.current!.messages.last.problem, 'offline');

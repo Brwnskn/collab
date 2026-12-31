@@ -664,5 +664,7 @@
   "finNote": "To redzi tikai tu. Tas paliek šajā ierīcē, un neviens MI to nelasa.",
   "areaSouthAmerica": "Dienvidamerika",
   "areaAfrica": "Āfrika",
-  "areaOceania": "Okeānija"
+  "areaOceania": "Okeānija",
+  "problemUnchecked": "Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta. Pārējie turpina.",
+  "checkAgain": "Pārbaudīt vēlreiz"
 }

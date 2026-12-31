@@ -140,6 +140,7 @@ WRITTEN means the code is there. The next check decides.
 | F98 | "to Atlanta" was heard as "at Lanta" | The voice sounds a little different each time, and the small ear (Moonshine tiny) sometimes gets a little word wrong. Measured below. | OPEN. The test still wants every word and can fail by chance, about 3 times in 100 for this sentence. A better ear is the likely cure. |
 | F99 | One wrong word hid the tests of all languages | One long test | WRITTEN: every sentence, all 28 languages and the five extra voices each have a test of their own. Never ran, see F100. |
 | F100 | No voice test ran in run 52730152724 | Claude's mistake: a time limit given to `group`, which takes none. The file did not compile, and the compiler stopped while `repairs_test.dart` was loading; its four tests ran afterwards and passed. | WRITTEN: every test has its own limit. Not run. |
+| F101 | A005: answers showed, were spoken and went to the next AI before they were checked. When the check failed or could not be read, the answer stayed | One check after all the AIs had finished, by one AI only, and every failure counted as good | WRITTEN, not run in the app: `_whyHidden`, `_show`, `checkAgain` in `workspace.dart`, `_workHidden` in `team.dart`, `shouldRemove` in `relay.dart`. Seven new tests, two changed. Help and words in 33 languages. Not covered: pictures an AI draws, the team's list of jobs, and writing suggestions. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

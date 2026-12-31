@@ -417,6 +417,7 @@ Rakenduse eemaldamine ei kustuta sinu kontot. Konto, mida ei kasutata 6 kuud, ku
 # Turvalisus
 ## Mis ei ole lubatud
 CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kellelegi kahju kavandamiseks või tekitamiseks. Sõnumeid kontrollitakse enne saatmist. Kui mõni peatatakse, ütleb rakendus sulle, miks. Sünged või vägivaldsed lood on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole.
+Ka iga kirjutatud vastust kontrollitakse, enne kui sa seda näed või kuuled, seega võtab see hetke kauem. Kui kontrolli ei saa teha, jääb vastus peidetuks. Puuduta Kontrolli uuesti, et veel kord proovida, kuni rakendus on avatud.
 ## Kui sina või keegi teine on ohus
 Helista kohalikul hädaabinumbril. CollabRater ei ole hädaabiteenus ja keegi ei jälgi iga vestlust.
 ## Teata kontost

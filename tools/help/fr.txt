@@ -416,6 +416,7 @@ Retirer l’application ne supprime pas ton compte. Un compte qui n’est pas ut
 # Sécurité
 ## Ce qui est interdit
 Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, ni pour préparer ou causer du mal. Les messages sont contrôlés avant de partir. Si l’un est arrêté, l’application te dit pourquoi. Les histoires sombres ou violentes sont permises, mais pas de vraies instructions pour blesser des gens.
+Chaque réponse écrite est contrôlée elle aussi, avant que tu la voies ou l’entendes, elle prend donc un instant de plus. Si le contrôle ne peut pas se faire, la réponse reste masquée. Touche Contrôler à nouveau pour réessayer, tant que l’application reste ouverte.
 ## Si toi ou quelqu’un d’autre êtes en danger
 Appelle le numéro d’urgence local. CollabRater n’est pas un service d’urgence, et personne ne surveille toutes les discussions.
 ## Signaler un compte

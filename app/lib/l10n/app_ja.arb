@@ -664,5 +664,7 @@
   "finNote": "これを見られるのはあなただけです。この端末に残り、どのAIも読みません。",
   "areaSouthAmerica": "南アメリカ",
   "areaAfrica": "アフリカ",
-  "areaOceania": "オセアニア"
+  "areaOceania": "オセアニア",
+  "problemUnchecked": "安全確認ができなかったため、この回答は隠してあります。ほかのAIは続けます。",
+  "checkAgain": "もう一度確認"
 }

@@ -664,5 +664,7 @@
   "finNote": "Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é.",
   "areaSouthAmerica": "Meiriceá Theas",
   "areaAfrica": "An Afraic",
-  "areaOceania": "An Aigéine"
+  "areaOceania": "An Aigéine",
+  "problemUnchecked": "Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach. Leanann na cinn eile ar aghaidh.",
+  "checkAgain": "Seiceáil arís"
 }

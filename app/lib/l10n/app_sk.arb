@@ -664,5 +664,7 @@
   "finNote": "Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.",
   "areaSouthAmerica": "Južná Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Oceánia"
+  "areaOceania": "Oceánia",
+  "problemUnchecked": "Bezpečnostnú kontrolu sa nepodarilo vykonať, preto je táto odpoveď skrytá. Ostatné pokračujú.",
+  "checkAgain": "Skontrolovať znova"
 }

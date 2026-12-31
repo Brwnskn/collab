@@ -664,5 +664,7 @@
   "finNote": "Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.",
   "areaSouthAmerica": "Dél-Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Óceánia"
+  "areaOceania": "Óceánia",
+  "problemUnchecked": "A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad. A többiek folytatják.",
+  "checkAgain": "Ellenőrzés újra"
 }

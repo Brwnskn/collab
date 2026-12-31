@@ -664,5 +664,7 @@
   "finNote": "Bara du ser det här. Det stannar på den här enheten och ingen AI läser det.",
   "areaSouthAmerica": "Sydamerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Oceanien"
+  "areaOceania": "Oceanien",
+  "problemUnchecked": "Säkerhetskontrollen kunde inte göras, så svaret är dolt. De andra fortsätter.",
+  "checkAgain": "Kontrollera igen"
 }

@@ -1,6 +1,9 @@
 # Changes
 The full list is the git history of the branch next-build.
 
+## Dec 30, 2026, late evening. Branch regions
+- Safety: every written answer is checked before it is seen, heard or read by the next AI. If one AI can't check, the next one does. If nobody can, the answer stays hidden, with Check again. NOT run yet.
+
 ## Dec 29, 2026, evening. Branch regions
 - Help: 20 settings, buttons and titles that it never named are explained, in 33 languages. A program now checks 24 more names against the app.
 - Menu on the left: one folder at a time. The AIs come first; an open folder takes their place, and they are back when it is closed or left alone (30 seconds, or what Settings says for closing windows). NOT run yet.

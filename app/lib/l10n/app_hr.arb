@@ -664,5 +664,7 @@
   "finNote": "Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.",
   "areaSouthAmerica": "Južna Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Oceanija"
+  "areaOceania": "Oceanija",
+  "problemUnchecked": "Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven. Ostale nastavljaju.",
+  "checkAgain": "Provjeri ponovno"
 }

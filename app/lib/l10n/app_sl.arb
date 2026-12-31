@@ -664,5 +664,7 @@
   "finNote": "To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.",
   "areaSouthAmerica": "Južna Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Oceanija"
+  "areaOceania": "Oceanija",
+  "problemUnchecked": "Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit. Druge nadaljujejo.",
+  "checkAgain": "Preveri znova"
 }

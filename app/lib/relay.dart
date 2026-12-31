@@ -77,8 +77,12 @@ class Relay {
   /// Says the user is still here, and returns how much free time is used.
   Future<Json> active() => _call('/v1/active', {'offset': offset});
 
+  /// Whether an answer breaks the rules. An answer from the server without a clear yes or no is no check.
   Future<bool> shouldRemove(String turn, String text) async =>
-      (await _call('/v1/check', {'turn': turn, 'text': text}))['remove'] == true;
+      switch ((await _call('/v1/check', {'turn': turn, 'text': text}))['remove']) {
+        final bool remove => remove,
+        _ => throw const AiProblem('failed'),
+      };
 
   Ai ai(String id, String turn, ClientMaker makeClient) => _RelayAi(this, id, turn, makeClient);
 }

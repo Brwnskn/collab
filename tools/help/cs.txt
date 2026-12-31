@@ -417,6 +417,7 @@ Odebráním aplikace se tvůj účet nesmaže. Účet, který se 6 měsíců nep
 # Bezpečnost
 ## Co není dovoleno
 CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy komukoli. Zprávy se před odesláním kontrolují. Pokud se některá zastaví, aplikace ti řekne proč. Temné nebo násilné příběhy jsou dovolené, skutečné návody, jak ublížit lidem, ne.
+Kontroluje se i každá psaná odpověď, dřív než ji uvidíš nebo uslyšíš, takže trvá o chvilku déle. Když kontrolu nelze provést, odpověď zůstane skrytá. Dokud je aplikace otevřená, můžeš to zkusit znovu: klepni na Zkontrolovat znovu.
 ## Když jsi v nebezpečí ty nebo někdo jiný
 Zavolej na místní číslo tísňového volání. CollabRater není tísňová služba a nikdo nesleduje každý chat.
 ## Nahlášení účtu

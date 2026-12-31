@@ -155,7 +155,7 @@ class AiWindows extends StatelessWidget {
         : c.messages.where((m) => m.who == seat.ai && (m.text.isNotEmpty || m.problem != null)).lastOrNull;
     final waiting = c.messages.where((m) => m.who == seat.ai).expand((m) => m.proposals).where((p) => p.status == 'pending').length;
     final doing = switch (newest) {
-      _ when working && (newest == null || newest != live) => t.isThinking(ai.name),
+      _ when working && (newest == null || newest != live) => w.checking && w.thinking == seat.ai ? t.checking : t.isThinking(ai.name),
       final m? when m.text.isNotEmpty => lines == 1 ? firstWords(plainWords(shown(m.text))) : plainWords(shown(m.text)),
       final m? => problemWords(t, m.problem!, m.name),
       null => t.goodFor(ai.good.take(3).map((g) => goodWord(t, g)).join(', ')),

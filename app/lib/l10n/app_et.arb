@@ -664,5 +664,7 @@
   "finNote": "Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.",
   "areaSouthAmerica": "Lõuna-Ameerika",
   "areaAfrica": "Aafrika",
-  "areaOceania": "Okeaania"
+  "areaOceania": "Okeaania",
+  "problemUnchecked": "Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud. Teised jätkavad.",
+  "checkAgain": "Kontrolli uuesti"
 }

@@ -664,5 +664,7 @@
   "finNote": "Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.",
   "areaSouthAmerica": "Südamerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Ozeanien"
+  "areaOceania": "Ozeanien",
+  "problemUnchecked": "Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen. Die anderen machen weiter.",
+  "checkAgain": "Noch einmal prüfen"
 }

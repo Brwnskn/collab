@@ -664,5 +664,7 @@
   "finNote": "Só tu vês isto. Fica neste dispositivo e nenhuma IA o lê.",
   "areaSouthAmerica": "América do Sul",
   "areaAfrica": "África",
-  "areaOceania": "Oceânia"
+  "areaOceania": "Oceânia",
+  "problemUnchecked": "Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta. As outras continuam.",
+  "checkAgain": "Verificar de novo"
 }

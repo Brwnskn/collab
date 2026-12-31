@@ -664,5 +664,7 @@
   "finNote": "Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.",
   "areaSouthAmerica": "Amérique du Sud",
   "areaAfrica": "Afrique",
-  "areaOceania": "Océanie"
+  "areaOceania": "Océanie",
+  "problemUnchecked": "Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée. Les autres continuent.",
+  "checkAgain": "Contrôler à nouveau"
 }

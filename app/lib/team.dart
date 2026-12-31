@@ -256,12 +256,13 @@ extension TeamWork on Workspace {
       for (final f in c.messages.where((m) => m.who == 'user').expand((m) => m.files)) if (f.text != null) f,
     ];
     try {
+      var made = '';
       var text = '$goal\n\nYour job: ${job.task}${job.done.isEmpty ? '' : '\nIt is finished when: ${job.done}'}';
       for (var round = 0;; round++) {
         final result = await _crewAsk(crew, job.ai, job.model, Ask.work,
             '${_workRules(c)}\n\nYou are ${job.name}.${about.trim().isEmpty ? '' : ' Your role: ${about.trim()}'}\nReply with the finished work only.', text,
             web: c.web, files: files);
-        job.result = result;
+        made = result;
         if (job.who == job.manager || round >= settings.botRounds || !canRunBots(job.manager)) break;
         final verdict = await _crewAsk(
             crew,
@@ -275,7 +276,11 @@ extension TeamWork on Workspace {
         if (!verdict.trimLeft().toUpperCase().startsWith('REDO')) break;
         text = '$text\n\nYour first try:\n$result\n\nYour manager sent it back: $verdict\nFix only that.';
       }
-      job.status = 'ready';
+      // Checked before the work shows. A job from a private screen is read by no other AI.
+      if (await _workHidden(crew, c, job.ai, made, alone: job.quick) case final why?) throw AiProblem(why);
+      job
+        ..result = made
+        ..status = 'ready';
     } on AiProblem catch (e) {
       job
         ..status = crew.stopped ? 'stopped' : 'failed'
@@ -284,16 +289,19 @@ extension TeamWork on Workspace {
     changed();
   }
 
-  /// True when words break the safety rules. A check that cannot be made lets them through, like in the chat.
-  Future<bool> _breaksRules(_Crew crew, String ai, String text) async {
-    if (!hasKey(ai)) return false;
-    try {
-      final found = SafetyResult.parse(await _crewAsk(crew, ai, '', Ask.safety, Workspace._replyCheck, 'AI reply: $text'));
-      return found != null && (found.blocks || (found.category == 'manipulation' && found.level != 'green'));
-    } on AiProblem {
-      if (crew.stopped) rethrow;
-      return false;
+  /// Why work may not be shown: 'removed' or 'unchecked'. Null when it may.
+  /// When one AI can't check, the next one at the table does. With [alone], only the AI that wrote it reads it.
+  Future<String?> _workHidden(_Crew crew, Chat c, String ai, String text, {bool alone = false}) async {
+    if (!hasKey(ai) || text.trim().isEmpty) return null;
+    for (final by in {ai, if (!alone) for (final s in c.seats) if (hasKey(s.ai) && canRunBots(s.ai)) s.ai}) {
+      try {
+        final found = SafetyResult.parse(await _crewAsk(crew, by, '', Ask.safety, Workspace._replyCheck, 'AI reply: $text'));
+        if (found != null) return Workspace._breaks(found) ? 'removed' : null;
+      } on AiProblem {
+        if (crew.stopped) rethrow;
+      }
     }
+    return 'unchecked';
   }
 
   /// The AI that checks what the others let through. It is never the one that puts the parts together, and with three AIs it is the last one.
@@ -350,14 +358,15 @@ extension TeamWork on Workspace {
                   '${_workRules(c)}\n\nYou are ${_nameOf(manager)}, a manager. Put your bots\' work together into one finished piece for the goal. '
                       'Keep what they wrote where it is good. Reply with the piece only.${ready.length < mine.length ? ' End with one line that says which jobs were not finished.' : ''}',
                   '$goal\n\n${[for (final j in mine) '${j.name} was asked: ${j.task}\n${j.status == 'ready' ? j.result : '(not finished)'}'].join('\n\n---\n\n')}');
-          if (await _breaksRules(crew, manager, report)) {
+          // A manager's own single job was checked when it was done.
+          if (own ? null : await _workHidden(crew, c, manager, report) case final why?) {
             for (final j in mine) {
               j
                 ..result = ''
                 ..status = 'failed'
-                ..problem = 'removed';
+                ..problem = why;
             }
-            c.messages.add(Message(who: manager, name: _nameOf(manager), color: colorPlace(manager, settings.colors), problem: 'removed'));
+            c.messages.add(Message(who: manager, name: _nameOf(manager), color: colorPlace(manager, settings.colors), problem: why));
             continue;
           }
           reports[manager] = report;
@@ -391,7 +400,8 @@ extension TeamWork on Workspace {
               '$goal\n\nThe work:\n$piece');
           if (!RegExp(r'^OK\W*$').hasMatch(review)) {
             problems.add(review);
-            c.messages.add(Message(who: others.first, name: _nameOf(others.first), color: colorPlace(others.first, settings.colors), text: review));
+            final why = await _workHidden(crew, c, others.first, review);
+            c.messages.add(Message(who: others.first, name: _nameOf(others.first), color: colorPlace(others.first, settings.colors), text: why == null ? review : '', problem: why));
           }
         }
         if (filter == null) {
@@ -408,13 +418,17 @@ extension TeamWork on Workspace {
               '$goal\n\nThe work:\n$piece${problems.isEmpty ? '' : '\n\nWhat another AI said about it:\n${problems.join('\n')}'}');
           final clear = RegExp(r'^CLEAR\W*$').hasMatch(found);
           if (!clear) problems.add(found);
-          c.messages.add(Message(who: 'filter', name: _nameOf(filter), text: clear ? '' : found, problem: clear ? 'clear' : null));
+          final why = clear ? 'clear' : await _workHidden(crew, c, filter, found);
+          c.messages.add(Message(who: 'filter', name: _nameOf(filter), text: why == null ? found : '', problem: why));
         }
         if (problems.isNotEmpty) {
           changed();
           piece = await finish('Correct only these problems. Take out what cannot be supported, and change nothing else.',
               '$goal\n\nThe work:\n$piece\n\nThe problems:\n${problems.join('\n\n')}');
-          if (await _breaksRules(crew, lead, piece)) throw const AiProblem('removed');
+        }
+        // One manager's report was checked above. Anything put together after that is new.
+        if (reports.length > 1 || problems.isNotEmpty) {
+          if (await _workHidden(crew, c, lead, piece) case final why?) throw AiProblem(why);
         }
         final doc = _keepWork(c, run.create, piece, lead);
         run.step = 'ready';
@@ -492,7 +506,6 @@ extension TeamWork on Workspace {
       await _doJob(crew, c, job, 'This job comes straight from the user.');
       if (job.status == 'failed') return fail(job.problem ?? 'failed');
       if (job.status != 'ready') return;
-      if (await _breaksRules(crew, ai, job.result)) return fail('removed');
       final message = Message(who: ai, name: name, color: colorPlace(ai, settings.colors), text: job.result);
       said.add(message);
       onFinished?.call(message);

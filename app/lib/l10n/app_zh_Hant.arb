@@ -664,5 +664,7 @@
   "finNote": "只有你看得到這些。它留在這台裝置上，任何 AI 都不會讀取。",
   "areaSouthAmerica": "南美",
   "areaAfrica": "非洲",
-  "areaOceania": "大洋洲"
+  "areaOceania": "大洋洲",
+  "problemUnchecked": "安全檢查未能完成，因此這個回答已被隱藏。其他 AI 會繼續。",
+  "checkAgain": "重新檢查"
 }

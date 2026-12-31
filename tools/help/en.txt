@@ -434,6 +434,7 @@ Removing the app does not delete your account. An account that isn’t used for 
 # Safety
 ## What is not allowed
 You may not use CollabRater to threaten, plan or cause harm to anyone. Messages are checked before they go out. If one is stopped, the app tells you why. Dark or violent stories are allowed, but not real-world instructions for hurting people.
+Every written answer is checked too, before you see or hear it, so it takes a moment longer. If the check cannot be done, the answer stays hidden. Tap Check again to try once more, as long as the app stays open.
 ## If you or someone else is in danger
 Call your local emergency number. CollabRater is not an emergency service, and nobody watches every chat.
 ## Report an account

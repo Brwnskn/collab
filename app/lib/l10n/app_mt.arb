@@ -664,5 +664,7 @@
   "finNote": "Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.",
   "areaSouthAmerica": "L-Amerika t’Isfel",
   "areaAfrica": "L-Afrika",
-  "areaOceania": "L-Oċeanja"
+  "areaOceania": "L-Oċeanja",
+  "problemUnchecked": "Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija. L-oħrajn ikomplu.",
+  "checkAgain": "Erġa’ ċċekkja"
 }

@@ -664,5 +664,7 @@
   "finNote": "Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.",
   "areaSouthAmerica": "Pietų Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Okeanija"
+  "areaOceania": "Okeanija",
+  "problemUnchecked": "Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas. Kiti tęsia.",
+  "checkAgain": "Tikrinti dar kartą"
 }

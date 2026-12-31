@@ -417,6 +417,7 @@ Odinstalowanie aplikacji nie usuwa twojego konta. Konto nieużywane przez 6 mies
 # Bezpieczeństwo
 ## Co jest niedozwolone
 Nie wolno używać CollabRater do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Wiadomości są sprawdzane przed wysłaniem. Jeśli któraś zostanie zatrzymana, aplikacja powie ci dlaczego. Mroczne lub brutalne opowiadania są dozwolone, ale prawdziwe instrukcje krzywdzenia ludzi nie.
+Każda pisemna odpowiedź też jest sprawdzana, zanim ją zobaczysz lub usłyszysz, więc trwa to chwilę dłużej. Jeśli nie da się jej sprawdzić, odpowiedź pozostaje ukryta. Dotknij Sprawdź ponownie, aby spróbować jeszcze raz, dopóki aplikacja jest otwarta.
 ## Jeśli ty lub ktoś inny jest w niebezpieczeństwie
 Zadzwoń pod lokalny numer alarmowy. CollabRater nie jest służbą ratunkową i nikt nie obserwuje każdego czatu.
 ## Zgłaszanie konta

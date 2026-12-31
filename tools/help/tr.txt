@@ -417,6 +417,7 @@ Uygulamayı kaldırmak hesabını silmez. 6 ay boyunca kullanılmayan bir hesap 
 # Güvenlik
 ## Neye izin verilmez
 CollabRater’ı tehdit etmek veya herhangi birine zarar vermeyi planlamak ya da zarar vermek için kullanamazsın. Mesajlar gönderilmeden önce kontrol edilir. Biri durdurulursa uygulama nedenini söyler. Karanlık veya şiddet içeren hikâyelere izin vardır, insanlara zarar vermeye yönelik gerçek talimatlara yoktur.
+Her yazılı yanıt da sen onu görmeden veya duymadan önce kontrol edilir, bu yüzden biraz daha uzun sürer. Kontrol yapılamazsa yanıt gizli kalır. Uygulama açık olduğu sürece bir kez daha denemek için Yeniden kontrol et’e dokun.
 ## Sen veya başkası tehlikedeyse
 Bulunduğun yerdeki acil durum numarasını ara. CollabRater bir acil durum hizmeti değildir ve hiç kimse her sohbeti izlemez.
 ## Hesap bildir

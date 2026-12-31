@@ -417,6 +417,7 @@ Uklanjanjem aplikacije tvoj se račun ne briše. Račun koji se ne koristi 6 mje
 # Sigurnost
 ## Što nije dopušteno
 CollabRater ne smiješ koristiti za prijetnje, ni za planiranje ili nanošenje štete ikome. Poruke se provjeravaju prije slanja. Ako se neka zaustavi, aplikacija ti kaže zašto. Mračne ili nasilne priče dopuštene su, ali stvarne upute za ozljeđivanje ljudi nisu.
+I svaki se pisani odgovor provjerava prije nego što ga vidiš ili čuješ pa traje trenutak dulje. Ako se provjera ne može provesti, odgovor ostaje skriven. Dodirni Provjeri ponovno za još jedan pokušaj, dok je aplikacija otvorena.
 ## Ako si u opasnosti ti ili netko drugi
 Nazovi lokalni broj za hitne slučajeve. CollabRater nije hitna služba i nitko ne nadzire svaki razgovor.
 ## Prijavi račun

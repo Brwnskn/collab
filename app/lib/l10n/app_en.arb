@@ -1177,5 +1177,7 @@
   "finNote": "Only you see this. It stays on this device and no AI reads it.",
   "areaSouthAmerica": "South America",
   "areaAfrica": "Africa",
-  "areaOceania": "Oceania"
+  "areaOceania": "Oceania",
+  "problemUnchecked": "The safety check could not be done, so this answer is hidden. The others carry on.",
+  "checkAgain": "Check again"
 }

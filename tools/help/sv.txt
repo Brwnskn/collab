@@ -417,6 +417,7 @@ Ditt konto raderas inte när du tar bort appen. Ett konto som inte används på 
 # Säkerhet
 ## Vad som inte är tillåtet
 Du får inte använda CollabRater för att hota, eller för att planera eller orsaka skada mot någon. Meddelanden kontrolleras innan de skickas. Om ett stoppas talar appen om varför. Mörka eller våldsamma berättelser är tillåtna, men inte verkliga instruktioner för att skada människor.
+Varje skrivet svar kontrolleras också innan du ser eller hör det, så det tar en liten stund längre. Om kontrollen inte kan göras förblir svaret dolt. Tryck på Kontrollera igen för att försöka en gång till, så länge appen är öppen.
 ## Om du eller någon annan är i fara
 Ring ditt lokala nödnummer. CollabRater är ingen larmtjänst, och ingen bevakar varje chatt.
 ## Anmäl ett konto

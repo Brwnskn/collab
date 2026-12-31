@@ -417,6 +417,7 @@ Pašalinus programėlę, tavo paskyra neištrinama. Paskyra, kuri nenaudojama 6 
 # Saugumas
 ## Kas neleidžiama
 CollabRater negalima naudoti grasinti, planuoti ar daryti žalą bet kam. Žinutės tikrinamos prieš išsiunčiant. Jei kuri sustabdoma, programėlė pasako kodėl. Niūrios ar smurtinės istorijos leidžiamos, bet tikri nurodymai, kaip sužaloti žmones, ne.
+Kiekvienas rašytinis atsakymas taip pat tikrinamas prieš tau jį pamatant ar išgirstant, todėl užtrunka akimirką ilgiau. Jei patikrinti nepavyksta, atsakymas lieka paslėptas. Paliesk Tikrinti dar kartą, kad pabandytum vėl, kol programėlė atidaryta.
 ## Jei tau ar kam nors kitam gresia pavojus
 Skambink vietos pagalbos numeriu. CollabRater nėra pagalbos tarnyba, ir niekas nestebi kiekvieno pokalbio.
 ## Pranešk apie paskyrą

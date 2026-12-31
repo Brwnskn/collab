@@ -1466,7 +1466,7 @@ class _MainScreenState extends State<MainScreen> {
                   Card.outlined(margin: EdgeInsets.zero, child: Padding(padding: const EdgeInsets.all(8), child: BotList(w, ai, open: true, giveJobs: true))),
                   for (final m in said) _bubble(context, t, c, m, alone: true),
                   if (w.live case final m? when w.alone == ai && m.text.isNotEmpty) _bubble(context, t, c, m, done: false, alone: true),
-                  if (w.busy) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
+                  if (w.busy) _Thinking(w.thinking == null || w.checking ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                   if (w.blockedBy case final why?) _blocked(context, t, why),
                   if (c.crisis) CrisisCard(w.country),
                 ]),
@@ -1562,7 +1562,7 @@ class _MainScreenState extends State<MainScreen> {
                     ],
                     for (final m in _recent(c.messages.where(here).toList())) _bubble(context, t, c, m),
                     if (w.live case final m? when w.alone == null && m.text.isNotEmpty && here(m)) _bubble(context, t, c, m, done: false),
-                    if (w.busy && w.alone == null) _Thinking(w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
+                    if (w.busy && w.alone == null) _Thinking(w.thinking == null || w.checking ? t.checking : t.isThinking(aiById(w.thinking!).name), w.cents),
                     if (window == null && c.team != null && !c.team!.asking && c.team!.step != 'ready') TeamCard(w, c),
                     if (w.blockedBy case final why?) _blocked(context, t, why),
                     // With a phone's keyboard open there is no room below, so the help line moves into the chat.
@@ -1744,6 +1744,12 @@ class _MainScreenState extends State<MainScreen> {
                 const SizedBox(height: 4),
                 if (m.problem case final p?) ...[
                   Text(p == 'clear' ? t.filterClear : problemWords(t, p, m.name), style: own ? TextStyle(color: color) : null),
+                  // Nobody could check this answer, so it is hidden until someone can.
+                  if (w.canCheck(m))
+                    Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: inked(context, color, TextButton(key: const Key('checkAgain'), onPressed: w.busy ? null : () => w.checkAgain(c, m), child: Text(t.checkAgain))),
+                    ),
                   // Another AI takes over only when the user says so.
                   if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open'}.contains(p))
                     Align(

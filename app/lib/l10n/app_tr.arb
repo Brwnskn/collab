@@ -664,5 +664,7 @@
   "finNote": "Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.",
   "areaSouthAmerica": "Güney Amerika",
   "areaAfrica": "Afrika",
-  "areaOceania": "Okyanusya"
+  "areaOceania": "Okyanusya",
+  "problemUnchecked": "Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi. Diğerleri devam ediyor.",
+  "checkAgain": "Yeniden kontrol et"
 }

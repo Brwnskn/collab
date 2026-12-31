@@ -291,6 +291,7 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'declined' => t.problemDeclined(ai),
       'picture_verify' => t.pictureVerify(ai),
       'removed' => t.problemRemoved,
+      'unchecked' => t.problemUnchecked,
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),
       'offline' => t.problemOffline(ai),
