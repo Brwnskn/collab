@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:ui' show PlatformDispatcher;
 
+import 'package:crypto/crypto.dart' show sha256;
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
@@ -1782,29 +1783,43 @@ class Workspace extends ChangeNotifier {
   /// Without a password anyone who has the file can read it.
   Future<String> backup(String? password) => Vault.lockWithPassword(_content(), password);
 
-  static String _fileMark(Attachment f) => '${f.name} ${f.bytes.length} ${f.text?.length}';
+  /// Match the attachment data actually written by Attachment.toJson().
+  /// Hash bytes directly, without making a large base64 copy for this check.
+  static List<Object?> _fileMark(Attachment f) => [
+        f.name,
+        f.mime,
+        f.made,
+        if (f.text case final text?) ...['text', sha256.convert(utf8.encode(text)).toString()]
+        else ...['bytes', sha256.convert(f.bytes).toString()],
+      ];
 
-  /// How much there is to lose. It only has to be different when there is something new.
-  int get _amount =>
-      [
+  static List<Object?> _messageMark(Message m) =>
+      [m.id, m.text, m.problem, m.accepted, [for (final p in m.proposals) p.toJson()], [for (final f in m.files) _fileMark(f)]];
+
+  /// Nothing is left that a backup could hold. The last backup stays then, because it may be all the user still has.
+  bool get _nothingToSave =>
+      chats.every((c) => c.temporary || (c.messages.isEmpty && c.privates.isEmpty && c.plan.isEmpty && c.title.isEmpty)) &&
+      docs.every((d) => chats.any((c) => c.temporary && c.id == d.chat)) &&
+      projects.isEmpty && bots.isEmpty && vocabulary.isEmpty && scheduled.isEmpty && money.isEmpty;
+
+  /// A full SHA-256 fingerprint, rather than a truncated numeric size mark.
+  /// JSON preserves field boundaries, so changes in separate attachments
+  /// cannot be hidden by concatenating their markers.
+  String get _backupFingerprint => sha256.convert(utf8.encode(jsonEncode([
         for (final c in chats)
-          if (!c.temporary && (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty)) ...[
-            c.title, '${c.project} ${c.pinned}', ...c.plan,
-            for (final m in [...c.messages, for (final p in c.privates.values) ...p]) ...[m.id, m.text, for (final f in m.files) _fileMark(f)],
-          ],
-        for (final d in docs) '${d.title}${jsonEncode(d.content)}',
-        for (final p in projects) ...[p.name, for (final f in p.files) _fileMark(f)],
-        for (final b in bots) jsonEncode(b.toJson()),
-        ...vocabulary,
-        for (final x in scheduled) jsonEncode(x.toJson()),
-        for (final x in money) jsonEncode(x.toJson()),
-      ].fold(0, (a, words) {
-        // Not only how much: one chat deleted and another begun is something new too.
-        for (final n in words.codeUnits) {
-          a = (a * 31 + n) & 0x3fffffff;
-        }
-        return a == 0 ? 1 : a;
-      });
+          if (!c.temporary && (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty))
+            [c.id, c.title, c.project, c.pinned, c.plan,
+              [for (final m in c.messages) _messageMark(m)],
+              {for (final p in c.privates.entries) p.key: [for (final m in p.value) _messageMark(m)]},
+              [for (final s in c.seats) [s.ai, s.job]], [for (final q in c.quick) q.toJson()], c.team?.toJson(),
+            ],
+        [for (final d in docs) [d.id, d.title, d.content, d.project]],
+        [for (final p in projects) [p.id, p.name, [for (final f in p.files) _fileMark(f)]]],
+        [for (final b in bots) b.toJson()],
+        vocabulary,
+        [for (final x in scheduled) x.toJson()],
+        [for (final x in money) x.toJson()],
+      ]))).toString();
 
   String get _today => _clock().toIso8601String().substring(0, 10);
 
@@ -1812,7 +1827,7 @@ class Workspace extends ChangeNotifier {
   bool remindOfBackup() {
     if (!ready || settings.backupDay == _today) return false;
     final first = settings.backupDay.isEmpty;
-    final due = !first && _amount > 0 && _amount != settings.backupSize;
+    final due = !first && !_nothingToSave && _backupFingerprint != settings.backupFingerprint;
     if (first || due) {
       settings.backupDay = _today;
       changed();
@@ -1823,11 +1838,11 @@ class Workspace extends ChangeNotifier {
   /// Remembers that the user saved a backup. From then on the app makes its own with the same password.
   void backedUp(String? password) {
     settings.backupDay = _today;
-    settings.backupSize = _amount;
+    settings.backupFingerprint = _backupFingerprint;
     if (settings.autoBackup) {
       // A password for the cloud only is not used for the backups on this device.
       _backupPassword = settings.lockBackups ? password : null;
-      settings.autoSize = 0;
+      settings.autoFingerprint = '';
       // The time in the name keeps a freshly installed app from replacing an older app's backup.
       if (settings.autoName.isEmpty) {
         settings.autoName = 'CollabRater automatic ${_clock().toIso8601String().substring(0, 16).replaceAll('T', ' ').replaceAll(':', '-')}.collabrater';
@@ -1841,7 +1856,7 @@ class Workspace extends ChangeNotifier {
   /// With or without a password, from the next backup on.
   void lockBackups(bool lock) {
     settings.lockBackups = lock;
-    settings.autoSize = 0;
+    settings.autoFingerprint = '';
     if (!lock) _backupPassword = null;
     changed(now: true);
   }
@@ -1857,9 +1872,10 @@ class Workspace extends ChangeNotifier {
   /// At the end of a conversation: makes a backup and hands it to [keep], which returns false where the device can't do this.
   /// Returns false if it could not be saved, for example when the device is full. The last one is still there then.
   Future<bool> backUpItself(Future<bool> Function(String name, String text) keep) async {
-    final amount = _amount;
+    if (!ready || !backsUpItself || _backingUp || _nothingToSave) return true;
+    final fingerprint = _backupFingerprint;
+    if (fingerprint == settings.autoFingerprint) return true;
     final password = _backupPassword;
-    if (!ready || !backsUpItself || _backingUp || amount == 0 || amount == settings.autoSize) return true;
     _backingUp = true;
     try {
       if (!await keep(settings.autoName, await backup(password))) {
@@ -1867,7 +1883,7 @@ class Workspace extends ChangeNotifier {
         return true;
       }
       if (_gone || !backsUpItself) return true;
-      settings.autoSize = amount;
+      settings.autoFingerprint = fingerprint;
       changed();
       return true;
     } catch (_) {
@@ -1917,7 +1933,9 @@ class Workspace extends ChangeNotifier {
       return more || grew;
     });
     merge(projects, newProjects, (p) => p.id, (here, there) {
-      final missing = [for (final f in there.files) if (!here.files.any((g) => g.name == f.name && g.bytes.length == f.bytes.length && g.text == f.text)) f];
+      // By what is in them. A changed file comes back beside the one that is here, and nothing is replaced.
+      final known = {for (final g in here.files) jsonEncode(_fileMark(g))};
+      final missing = [for (final f in there.files) if (!known.contains(jsonEncode(_fileMark(f)))) f];
       here.files.addAll(missing);
       return missing.isNotEmpty;
     });

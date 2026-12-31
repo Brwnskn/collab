@@ -433,11 +433,12 @@ class Settings {
     ..editorFont = j['editorFont'] ?? ''
     ..setUp = j['setUp'] ?? false
     ..backupDay = j['backupDay'] ?? ''
-    ..backupSize = j['backupSize'] ?? 0
+    // The older numeric marks cannot prove that the saved contents match.
+    ..backupFingerprint = j['backupFingerprint'] as String? ?? ''
     ..autoBackup = j['autoBackup'] ?? true
     ..lockBackups = j['lockBackups'] ?? true
     ..autoName = j['autoName'] ?? ''
-    ..autoSize = j['autoSize'] ?? 0
+    ..autoFingerprint = j['autoFingerprint'] as String? ?? ''
     ..place = j['place'] ?? ''
     ..ownAis = [for (final a in (j['ownAis'] as List?) ?? const []) (a as Map).cast<String, String>()];
   int rounds = 0;
@@ -494,17 +495,17 @@ class Settings {
   /// True once the setup is done and an AI has really answered.
   bool setUp = false;
 
-  /// The day the app last spoke about backups or made one, and how much there was in the last one.
+  /// The last backup day and the fingerprint of the saved content.
   String backupDay = '';
-  int backupSize = 0;
+  String backupFingerprint = '';
 
-  /// Backups the app makes by itself, once it has a password: the name of its one file, and how much there was in it.
+  /// Automatic backups: the file name and the last successfully saved fingerprint.
   bool autoBackup = true;
 
   /// The user decides whether a backup needs a password.
   bool lockBackups = true;
   String autoName = '';
-  int autoSize = 0;
+  String autoFingerprint = '';
 
   /// Where the user says they live: us, eu, sea or other. It decides which free keys are offered.
   String place = '';
@@ -546,11 +547,11 @@ class Settings {
         'editorFont': editorFont,
         'setUp': setUp,
         'backupDay': backupDay,
-        'backupSize': backupSize,
+        'backupFingerprint': backupFingerprint,
         'autoBackup': autoBackup,
         'lockBackups': lockBackups,
         'autoName': autoName,
-        'autoSize': autoSize,
+        'autoFingerprint': autoFingerprint,
         'place': place,
         'ownAis': ownAis,
       };
