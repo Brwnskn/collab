@@ -689,3 +689,5 @@
 694|Ääntä ei voitu ladata: {language}.
 695|Ääni, {language}, on {all} Mt. Ladataanko se nyt?
 696|CollabRater ei avaa aikuisviihdesivustoja.
+697|Lukitse varmuuskopiot salasanalla
+698|Ilman salasanaa kuka tahansa, jolla on tiedosto, voi lukea sen.

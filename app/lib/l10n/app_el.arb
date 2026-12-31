@@ -672,5 +672,7 @@
   "gettingVoice": "Λήψη φωνής, {language}: {got} από {all} MB.",
   "voiceFailed": "Δεν ήταν δυνατή η λήψη της φωνής: {language}.",
   "askVoice": "Η φωνή για {language} είναι {all} MB. Λήψη τώρα;",
-  "siteBlocked": "Το CollabRater δεν ανοίγει ιστότοπους για ενηλίκους."
+  "siteBlocked": "Το CollabRater δεν ανοίγει ιστότοπους για ενηλίκους.",
+  "lockBackups": "Κλείδωμα αντιγράφων ασφαλείας με κωδικό",
+  "backupOpen": "Χωρίς κωδικό, όποιος έχει το αρχείο μπορεί να το διαβάσει."
 }

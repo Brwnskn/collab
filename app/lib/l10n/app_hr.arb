@@ -672,5 +672,7 @@
   "gettingVoice": "Preuzima se glas za jezik {language}: {got} od {all} MB.",
   "voiceFailed": "Glas za jezik {language} nije se mogao preuzeti.",
   "askVoice": "Glas za {language} ima {all} MB. Preuzeti sada?",
-  "siteBlocked": "CollabRater ne otvara stranice za odrasle."
+  "siteBlocked": "CollabRater ne otvara stranice za odrasle.",
+  "lockBackups": "Zaključaj sigurnosne kopije lozinkom",
+  "backupOpen": "Bez lozinke datoteku može pročitati svatko tko je ima."
 }

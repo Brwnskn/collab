@@ -1222,5 +1222,7 @@
       }
     }
   },
-  "siteBlocked": "CollabRater does not open adult sites."
+  "siteBlocked": "CollabRater does not open adult sites.",
+  "lockBackups": "Lock backups with a password",
+  "backupOpen": "Without a password, anyone who has the file can read it."
 }

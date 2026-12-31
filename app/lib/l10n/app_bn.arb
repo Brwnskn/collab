@@ -672,5 +672,7 @@
   "gettingVoice": "{language}-এর কণ্ঠ ডাউনলোড হচ্ছে: {all}-এর মধ্যে {got} MB।",
   "voiceFailed": "{language}-এর কণ্ঠ ডাউনলোড করা যায়নি।",
   "askVoice": "{language} ভাষার কণ্ঠের আকার {all} MB। এখন ডাউনলোড করবেন?",
-  "siteBlocked": "CollabRater প্রাপ্তবয়স্কদের সাইট খোলে না।"
+  "siteBlocked": "CollabRater প্রাপ্তবয়স্কদের সাইট খোলে না।",
+  "lockBackups": "পাসওয়ার্ড দিয়ে ব্যাকআপ লক করুন",
+  "backupOpen": "পাসওয়ার্ড না থাকলে যার কাছে ফাইল আছে সে-ই তা পড়তে পারে।"
 }

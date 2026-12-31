@@ -672,5 +672,7 @@
   "gettingVoice": "De stem voor {language} wordt opgehaald: {got} van {all} MB.",
   "voiceFailed": "De stem voor {language} kon niet worden opgehaald.",
   "askVoice": "De stem voor {language} is {all} MB. Nu downloaden?",
-  "siteBlocked": "CollabRater opent geen sites voor volwassenen."
+  "siteBlocked": "CollabRater opent geen sites voor volwassenen.",
+  "lockBackups": "Back-ups met een wachtwoord vergrendelen",
+  "backupOpen": "Zonder wachtwoord kan iedereen die het bestand heeft het lezen."
 }

@@ -672,5 +672,7 @@
   "gettingVoice": "Laaditakse häält, {language}: {got} / {all} MB.",
   "voiceFailed": "Häält ei saanud alla laadida: {language}.",
   "askVoice": "Hääl, {language}, on {all} MB. Kas laadida kohe alla?",
-  "siteBlocked": "CollabRater ei ava täiskasvanute saite."
+  "siteBlocked": "CollabRater ei ava täiskasvanute saite.",
+  "lockBackups": "Lukusta varukoopiad parooliga",
+  "backupOpen": "Ilma paroolita saab faili lugeda igaüks, kelle käes see on."
 }

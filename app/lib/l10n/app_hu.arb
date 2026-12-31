@@ -672,5 +672,7 @@
   "gettingVoice": "Hang letöltése, {language}: {got} / {all} MB.",
   "voiceFailed": "A hangot nem sikerült letölteni: {language}.",
   "askVoice": "A hang ({language}) mérete {all} MB. Letöltöd most?",
-  "siteBlocked": "A CollabRater nem nyit meg felnőttoldalakat."
+  "siteBlocked": "A CollabRater nem nyit meg felnőttoldalakat.",
+  "lockBackups": "Biztonsági mentések zárolása jelszóval",
+  "backupOpen": "Jelszó nélkül bárki elolvashatja a fájlt, akinél ott van."
 }

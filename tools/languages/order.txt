@@ -694,3 +694,5 @@ gettingVoice
 voiceFailed
 askVoice
 siteBlocked
+lockBackups
+backupOpen

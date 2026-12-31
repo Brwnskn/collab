@@ -407,6 +407,7 @@ Dine chats, private samtaler, botter, dokumenter og nøgler ligger låst på den
 3. Gem filen et sikkert sted, væk fra denne enhed.
 En mistet adgangskode til en sikkerhedskopi kan ikke genskabes. Dine AI-nøgler er ikke med i sikkerhedskopien. Det er private samtaler, botter og færdigt arbejde. Appen minder dig om det én gang om dagen, hvis der er noget nyt at sikkerhedskopiere.
 Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted.
+Du bestemmer, om en sikkerhedskopi skal have en adgangskode: slå Lås sikkerhedskopier med en adgangskode til eller fra i Indstillinger. Uden den kan alle, der har filen, læse den. Appen pakker selv det, den gemmer, mindre, som en ZIP-fil, og intet i det ændres.
 ## Sikkerhedskopi i din egen sky
 En sikkerhedskopi, der kun ligger på din telefon, forsvinder sammen med telefonen. Åbn Indstillinger, find Privatliv og data, og tryk på Sikkerhedskopi i min sky. CollabRater låser først filen med din adgangskode. Så spørger telefonen, hvor den skal lægges. Vælg Google Drive, OneDrive eller en anden lagringsapp, som du har på telefonen.
 Det firma står for lagringen efter sine egne vilkår og priser. B² gemmer ingen kopi og kan ikke åbne filen. Vil du hente den tilbage, så tryk på Gendan, og vælg filen samme sted.

@@ -689,3 +689,5 @@
 694|Hlas pro jazyk {language} se nepodařilo stáhnout.
 695|Hlas pro jazyk {language} má {all} MB. Stáhnout teď?
 696|CollabRater neotevírá stránky pro dospělé.
+697|Zamykat zálohy heslem
+698|Bez hesla si soubor může přečíst každý, kdo ho má.

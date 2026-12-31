@@ -689,3 +689,5 @@
 694|Nie udało się pobrać głosu dla języka {language}.
 695|Głos dla języka {language} zajmuje {all} MB. Pobrać teraz?
 696|CollabRater nie otwiera stron dla dorosłych.
+697|Blokuj kopie zapasowe hasłem
+698|Bez hasła plik może przeczytać każdy, kto go ma.

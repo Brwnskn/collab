@@ -672,5 +672,7 @@
   "gettingVoice": "Téléchargement de la voix pour {language} : {got} sur {all} Mo.",
   "voiceFailed": "La voix pour {language} n’a pas pu être téléchargée.",
   "askVoice": "La voix pour {language} pèse {all} Mo. La télécharger maintenant ?",
-  "siteBlocked": "CollabRater n’ouvre pas les sites pour adultes."
+  "siteBlocked": "CollabRater n’ouvre pas les sites pour adultes.",
+  "lockBackups": "Verrouiller les sauvegardes par mot de passe",
+  "backupOpen": "Sans mot de passe, toute personne qui a le fichier peut le lire."
 }

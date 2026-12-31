@@ -1901,6 +1901,39 @@ void main() {
       expect(b.docs.first.content, [{'insert': 'two\n'}]);
     }, timeout: const Timeout(Duration(minutes: 3)));
 
+    test('a backup is packed smaller without a letter changed, and the user decides about the password', () async {
+      final words = {'chats': [], 'text': List.filled(5000, 'Grüße, 你好, שלום \n').join()};
+      for (final password in ['correct horse', null]) {
+        final file = await Vault.lockWithPassword(words, password);
+        expect(Vault.hasLock(file), password != null);
+        expect(file.length, lessThan(jsonEncode(words).length ~/ 10));
+        expect(await Vault.openWithPassword(file, password ?? ''), words);
+      }
+      final w = await workspace(), other = await workspace();
+      await w.send('hello', to: 'gpt-oss');
+      w.lockBackups(false);
+      expect(w.backsUpItself, isFalse, reason: 'the user makes the first one');
+      w.backedUp(null);
+      final kept = <String>[];
+      await w.backUpItself((_, text) async {
+        kept.add(text);
+        return true;
+      });
+      expect(Vault.hasLock(kept.single), isFalse);
+      expect(await other.restoreBackup(kept.single, ''), greaterThan(0));
+      w.lockBackups(true);
+      expect(w.backsUpItself, isFalse, reason: 'now it needs a password first');
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
+    test('a backup from before still opens', () async {
+      // Made by the app before backups were packed.
+      final salt = List.filled(16, 7), nonce = List.filled(12, 3);
+      final key = await Pbkdf2(macAlgorithm: Hmac.sha256(), iterations: 210000, bits: 256).deriveKeyFromPassword(password: 'correct horse', nonce: salt);
+      final box = await AesGcm.with256bits().encrypt(utf8.encode('{"chats":[],"docs":[]}'), secretKey: key, nonce: nonce);
+      final old = jsonEncode({'app': 'CollabRater', 'v': 1, 'salt': base64Encode(salt), 'data': base64Encode(box.concatenation())});
+      expect(await Vault.openWithPassword(old, 'correct horse'), {'chats': [], 'docs': []});
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
     test('a damaged part brings back nothing at all, and a newer kind of backup is refused', () async {
       final w = await workspace();
       const word = 'correct horse';
@@ -1909,7 +1942,7 @@ void main() {
       await expectLater(w.restoreBackup(half, word), throwsA(anything));
       expect(w.chats, hasLength(before));
       final newer = jsonDecode(await w.backup(word)) as Map;
-      newer['v'] = 2;
+      newer['v'] = 3;
       await expectLater(w.restoreBackup(jsonEncode(newer), word), throwsA(anything));
     }, timeout: const Timeout(Duration(minutes: 3)));
   });

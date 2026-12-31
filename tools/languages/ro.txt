@@ -689,3 +689,5 @@
 694|Vocea pentru {language} nu a putut fi descărcată.
 695|Vocea pentru {language} are {all} MB. O descarci acum?
 696|CollabRater nu deschide site-uri pentru adulți.
+697|Blochează copiile de rezervă cu parolă
+698|Fără parolă, oricine are fișierul îl poate citi.

@@ -672,5 +672,7 @@
   "gettingVoice": "Ses indiriliyor, {language}: {got} / {all} MB.",
   "voiceFailed": "Ses indirilemedi: {language}.",
   "askVoice": "{language} sesi {all} MB. Şimdi indirilsin mi?",
-  "siteBlocked": "CollabRater yetişkin sitelerini açmaz."
+  "siteBlocked": "CollabRater yetişkin sitelerini açmaz.",
+  "lockBackups": "Yedekleri parolayla kilitle",
+  "backupOpen": "Parola olmadan dosyaya sahip olan herkes onu okuyabilir."
 }

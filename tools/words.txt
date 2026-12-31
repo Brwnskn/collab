@@ -617,3 +617,5 @@ gettingVoice|Getting the voice for {language}: {got} of {all} MB.|Die Stimme fü
 voiceFailed|The voice for {language} could not be downloaded.|Die Stimme für {language} konnte nicht geladen werden.
 askVoice|The voice for {language} is {all} MB. Download it now?|Die Stimme für {language} ist {all} MB groß. Jetzt herunterladen?
 siteBlocked|CollabRater does not open adult sites.|CollabRater öffnet keine Seiten nur für Erwachsene.
+lockBackups|Lock backups with a password|Sicherungen mit einem Passwort sperren
+backupOpen|Without a password, anyone who has the file can read it.|Ohne Passwort kann jeder die Datei lesen, der sie hat.

@@ -672,5 +672,7 @@
   "gettingVoice": "Henter stemmen til {language}: {got} af {all} MB.",
   "voiceFailed": "Stemmen til {language} kunne ikke hentes.",
   "askVoice": "Stemmen til {language} fylder {all} MB. Vil du hente den nu?",
-  "siteBlocked": "CollabRater åbner ikke sider for voksne."
+  "siteBlocked": "CollabRater åbner ikke sider for voksne.",
+  "lockBackups": "Lås sikkerhedskopier med en adgangskode",
+  "backupOpen": "Uden adgangskode kan alle, der har filen, læse den."
 }

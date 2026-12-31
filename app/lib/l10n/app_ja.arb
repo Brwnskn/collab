@@ -672,5 +672,7 @@
   "gettingVoice": "{language}の音声をダウンロード中：{all} MB中 {got} MB。",
   "voiceFailed": "{language}の音声をダウンロードできませんでした。",
   "askVoice": "{language}の音声は{all} MBです。今ダウンロードしますか？",
-  "siteBlocked": "CollabRaterはアダルトサイトを開きません。"
+  "siteBlocked": "CollabRaterはアダルトサイトを開きません。",
+  "lockBackups": "バックアップをパスワードでロックする",
+  "backupOpen": "パスワードがないと、ファイルを持っている人は誰でも読むことができます。"
 }

@@ -685,3 +685,5 @@
 694|Ses indirilemedi: {language}.
 695|{language} sesi {all} MB. Şimdi indirilsin mi?
 696|CollabRater yetişkin sitelerini açmaz.
+697|Yedekleri parolayla kilitle
+698|Parola olmadan dosyaya sahip olan herkes onu okuyabilir.

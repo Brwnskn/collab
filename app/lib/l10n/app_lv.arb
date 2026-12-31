@@ -672,5 +672,7 @@
   "gettingVoice": "Tiek lejupielādēta balss, {language}: {got} no {all} MB.",
   "voiceFailed": "Balsi neizdevās lejupielādēt: {language}.",
   "askVoice": "Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?",
-  "siteBlocked": "CollabRater neatver pieaugušo vietnes."
+  "siteBlocked": "CollabRater neatver pieaugušo vietnes.",
+  "lockBackups": "Slēgt dublējumus ar paroli",
+  "backupOpen": "Bez paroles failu var izlasīt ikviens, kam tas ir."
 }

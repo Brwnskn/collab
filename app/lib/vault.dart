@@ -102,9 +102,9 @@ class Vault {
   }
 
   // On their own, so nothing but these values travels along.
-  static Future<List<int>> _lockAway(String text, List<int> key) => Isolate.run(() => _lock(utf8.encode(text), SecretKey(key)));
+  static Future<List<int>> _lockAway(String text, List<int> key) => Isolate.run(() => _lock(_small(text, level: 1), SecretKey(key)));
   static Future<Map<String, dynamic>> _openAway(List<int> locked, List<int> key) =>
-      Isolate.run(() async => (jsonDecode(utf8.decode(await _open(locked, SecretKey(key)))) as Map).cast<String, dynamic>());
+      Isolate.run(() async => (jsonDecode(_whole(await _open(locked, SecretKey(key)))) as Map).cast<String, dynamic>());
 
   /// Moves an unreadable file aside instead of deleting it.
   Future<void> setAside() async {
@@ -121,27 +121,44 @@ class Vault {
         secretKey: key,
       );
 
+  /// Packs words smaller, the way a ZIP does. Not a letter changes. (Carl, Dec 31, 2026: the app does this by itself.)
+  static List<int> _small(String text, {int level = 6}) => GZipCodec(level: level).encode(utf8.encode(text));
+
+  /// The words again, exactly as they were. Files from before were not packed.
+  static String _whole(List<int> bytes) => utf8.decode(bytes.length > 1 && bytes[0] == 0x1f && bytes[1] == 0x8b ? gzip.decode(bytes) : bytes);
+
   static const _rounds = 210000;
   static Future<SecretKey> _fromPassword(String password, List<int> salt) =>
       Pbkdf2(macAlgorithm: Hmac.sha256(), iterations: _rounds, bits: 256)
           .deriveKeyFromPassword(password: password, nonce: salt);
 
-  /// Locks data with a password. Used for backups and for locked AI keys.
-  static Future<String> lockWithPassword(Object data, String password) {
+  /// Locks data with a password. Used for backups and for locked AI keys. A backup has no lock when the user wants none.
+  static Future<String> lockWithPassword(Object data, String? password) {
     final text = jsonEncode(data);
     return Isolate.run(() async {
+      final small = _small(text);
+      if (password == null) return jsonEncode({'app': 'CollabRater', 'v': 2, 'data': base64Encode(small)});
       final salt = _bytes(16);
-      final locked = await _lock(utf8.encode(text), await _fromPassword(password, salt));
-      return jsonEncode({'app': 'CollabRater', 'v': 1, 'salt': base64Encode(salt), 'data': base64Encode(locked)});
+      final locked = await _lock(small, await _fromPassword(password, salt));
+      return jsonEncode({'app': 'CollabRater', 'v': 2, 'salt': base64Encode(salt), 'data': base64Encode(locked)});
     });
+  }
+
+  /// False for a backup that the user made without a password.
+  static bool hasLock(String text) {
+    try {
+      return (jsonDecode(text) as Map).containsKey('salt');
+    } catch (_) {
+      return true;
+    }
   }
 
   /// Throws if the password is wrong or the file was damaged.
   static Future<dynamic> openWithPassword(String text, String password) => Isolate.run(() async {
         final j = jsonDecode(text) as Map;
         // A newer app may lock its backups in another way. Guessing could bring back rubbish.
-        if (j['app'] != 'CollabRater' || j['v'] != 1) throw const FormatException('not a CollabRater file');
-        final key = await _fromPassword(password, base64Decode(j['salt'] as String));
-        return jsonDecode(utf8.decode(await _open(base64Decode(j['data'] as String), key)));
+        if (j['app'] != 'CollabRater' || !const {1, 2}.contains(j['v'])) throw const FormatException('not a CollabRater file');
+        final data = base64Decode(j['data'] as String), salt = j['salt'] as String?;
+        return jsonDecode(_whole(salt == null ? data : await _open(data, await _fromPassword(password, base64Decode(salt)))));
       });
 }

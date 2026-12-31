@@ -672,5 +672,7 @@
   "gettingVoice": "Завантажується голос, {language}: {got} з {all} МБ.",
   "voiceFailed": "Не вдалося завантажити голос, {language}.",
   "askVoice": "Голос для мови {language} займає {all} МБ. Завантажити зараз?",
-  "siteBlocked": "CollabRater не відкриває сайти для дорослих."
+  "siteBlocked": "CollabRater не відкриває сайти для дорослих.",
+  "lockBackups": "Захищати резервні копії паролем",
+  "backupOpen": "Без пароля файл може прочитати кожен, у кого він є."
 }

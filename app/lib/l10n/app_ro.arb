@@ -672,5 +672,7 @@
   "gettingVoice": "Se descarcă vocea pentru {language}: {got} din {all} MB.",
   "voiceFailed": "Vocea pentru {language} nu a putut fi descărcată.",
   "askVoice": "Vocea pentru {language} are {all} MB. O descarci acum?",
-  "siteBlocked": "CollabRater nu deschide site-uri pentru adulți."
+  "siteBlocked": "CollabRater nu deschide site-uri pentru adulți.",
+  "lockBackups": "Blochează copiile de rezervă cu parolă",
+  "backupOpen": "Fără parolă, oricine are fișierul îl poate citi."
 }

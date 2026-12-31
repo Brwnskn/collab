@@ -693,3 +693,5 @@
 694|Non è stato possibile scaricare la voce per {language}.
 695|La voce per {language} è di {all} MB. Scaricarla ora?
 696|CollabRater non apre siti per adulti.
+697|Blocca i backup con una password
+698|Senza password, chiunque abbia il file può leggerlo.

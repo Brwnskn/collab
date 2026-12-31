@@ -672,5 +672,7 @@
   "gettingVoice": "Atsisiunčiamas balsas, {language}: {got} iš {all} MB.",
   "voiceFailed": "Balso atsisiųsti nepavyko: {language}.",
   "askVoice": "Balsas, {language}, užima {all} MB. Atsisiųsti dabar?",
-  "siteBlocked": "CollabRater neatidaro suaugusiųjų svetainių."
+  "siteBlocked": "CollabRater neatidaro suaugusiųjų svetainių.",
+  "lockBackups": "Užrakinti atsargines kopijas slaptažodžiu",
+  "backupOpen": "Be slaptažodžio failą gali perskaityti kiekvienas, kas jį turi."
 }

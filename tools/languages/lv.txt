@@ -689,3 +689,5 @@
 694|Balsi neizdevās lejupielādēt: {language}.
 695|Balss, {language}, aizņem {all} MB. Lejupielādēt tagad?
 696|CollabRater neatver pieaugušo vietnes.
+697|Slēgt dublējumus ar paroli
+698|Bez paroles failu var izlasīt ikviens, kam tas ir.

@@ -689,3 +689,5 @@
 694|Glas za jezik {language} nije se mogao preuzeti.
 695|Glas za {language} ima {all} MB. Preuzeti sada?
 696|CollabRater ne otvara stranice za odrasle.
+697|Zaključaj sigurnosne kopije lozinkom
+698|Bez lozinke datoteku može pročitati svatko tko je ima.

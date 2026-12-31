@@ -689,3 +689,5 @@
 694|Häält ei saanud alla laadida: {language}.
 695|Hääl, {language}, on {all} MB. Kas laadida kohe alla?
 696|CollabRater ei ava täiskasvanute saite.
+697|Lukusta varukoopiad parooliga
+698|Ilma paroolita saab faili lugeda igaüks, kelle käes see on.

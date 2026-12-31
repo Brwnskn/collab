@@ -693,3 +693,5 @@
 694|Não foi possível transferir a voz para {language}.
 695|A voz para {language} tem {all} MB. Transferir agora?
 696|O CollabRater não abre sites para adultos.
+697|Bloquear cópias de segurança com palavra-passe
+698|Sem palavra-passe, qualquer pessoa que tenha o ficheiro pode lê-lo.

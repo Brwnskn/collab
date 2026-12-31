@@ -1768,7 +1768,8 @@ class Workspace extends ChangeNotifier {
 
   // --- Backup. Keys are never included. ---
 
-  Future<String> backup(String password) => Vault.lockWithPassword(_content(), password);
+  /// Without a password anyone who has the file can read it.
+  Future<String> backup(String? password) => Vault.lockWithPassword(_content(), password);
 
   /// How much there is to lose. It only has to be different when there is something new.
   int get _amount =>
@@ -1802,7 +1803,7 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Remembers that the user saved a backup. From then on the app makes its own with the same password.
-  void backedUp(String password) {
+  void backedUp(String? password) {
     settings.backupDay = _today;
     settings.backupSize = _amount;
     if (settings.autoBackup) {
@@ -1816,7 +1817,15 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 
-  bool get backsUpItself => settings.autoBackup && _backupPassword != null;
+  bool get backsUpItself => settings.autoBackup && (settings.lockBackups ? _backupPassword != null : settings.autoName.isNotEmpty);
+
+  /// With or without a password, from the next backup on.
+  void lockBackups(bool lock) {
+    settings.lockBackups = lock;
+    settings.autoSize = 0;
+    if (!lock) _backupPassword = null;
+    changed(now: true);
+  }
 
   void stopBackingUp() {
     settings.autoBackup = false;
@@ -1831,7 +1840,7 @@ class Workspace extends ChangeNotifier {
   Future<bool> backUpItself(Future<bool> Function(String name, String text) keep) async {
     final amount = _amount;
     final password = _backupPassword;
-    if (!ready || !backsUpItself || password == null || _backingUp || amount == 0 || amount == settings.autoSize) return true;
+    if (!ready || !backsUpItself || _backingUp || amount == 0 || amount == settings.autoSize) return true;
     _backingUp = true;
     try {
       if (!await keep(settings.autoName, await backup(password))) {

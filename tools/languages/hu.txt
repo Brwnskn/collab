@@ -689,3 +689,5 @@
 694|A hangot nem sikerült letölteni: {language}.
 695|A hang ({language}) mérete {all} MB. Letöltöd most?
 696|A CollabRater nem nyit meg felnőttoldalakat.
+697|Biztonsági mentések zárolása jelszóval
+698|Jelszó nélkül bárki elolvashatja a fájlt, akinél ott van.

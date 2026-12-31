@@ -672,5 +672,7 @@
   "gettingVoice": "Pobieranie głosu dla języka {language}: {got} z {all} MB.",
   "voiceFailed": "Nie udało się pobrać głosu dla języka {language}.",
   "askVoice": "Głos dla języka {language} zajmuje {all} MB. Pobrać teraz?",
-  "siteBlocked": "CollabRater nie otwiera stron dla dorosłych."
+  "siteBlocked": "CollabRater nie otwiera stron dla dorosłych.",
+  "lockBackups": "Blokuj kopie zapasowe hasłem",
+  "backupOpen": "Bez hasła plik może przeczytać każdy, kto go ma."
 }

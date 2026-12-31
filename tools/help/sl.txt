@@ -407,6 +407,7 @@ Tvoji klepeti, zasebni pogovori, boti, dokumenti in ključi ostanejo zaklenjeni 
 3. Datoteko shrani na varno mesto, stran od te naprave.
 Izgubljenega gesla varnostne kopije ni mogoče obnoviti. Tvojih ključev UI ni v kopiji. Zasebni pogovori, boti in končano delo so. Aplikacija te enkrat na dan opomni, če je kaj novega za kopiranje.
 Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.
+Ti odločaš, ali varnostna kopija potrebuje geslo: v Nastavitvah vklopi ali izklopi Zakleni varnostne kopije z geslom. Brez njega lahko datoteko prebere vsak, ki jo ima. Aplikacija sama stisne, kar shrani, kot datoteko ZIP, in nič v njej se ne spremeni.
 ## Varnostna kopija v tvojem lastnem oblaku
 Kopija, ki je samo v telefonu, se izgubi skupaj s telefonom. Odpri Nastavitve, poišči Zasebnost in podatki in tapni Varnostna kopija v mojem oblaku. CollabRater najprej zaklene datoteko s tvojim geslom. Nato telefon vpraša, kam naj jo shrani. Izberi Google Drive, OneDrive ali drugo aplikacijo za shranjevanje, ki jo imaš v telefonu.
 Shrambo vodi tisto podjetje po svojih pogojih in cenah. B² ne hrani kopije in datoteke ne more odpreti. Če jo želiš vrniti, tapni Obnovi in izberi datoteko na istem mestu.

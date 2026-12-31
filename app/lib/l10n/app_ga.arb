@@ -672,5 +672,7 @@
   "gettingVoice": "Guth á íoslódáil, {language}: {got} as {all} MB.",
   "voiceFailed": "Níorbh fhéidir an guth a íoslódáil: {language}.",
   "askVoice": "Tá {all} MB sa ghuth do {language}. Íoslódáil anois?",
-  "siteBlocked": "Ní osclaíonn CollabRater suíomhanna do dhaoine fásta."
+  "siteBlocked": "Ní osclaíonn CollabRater suíomhanna do dhaoine fásta.",
+  "lockBackups": "Cuir glas ar chúltacaí le pasfhocal",
+  "backupOpen": "Gan pasfhocal, is féidir le duine ar bith a bhfuil an comhad aige é a léamh."
 }

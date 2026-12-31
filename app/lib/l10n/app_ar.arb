@@ -672,5 +672,7 @@
   "gettingVoice": "جارٍ تنزيل صوت {language}: {got} من {all} ميغابايت.",
   "voiceFailed": "تعذّر تنزيل صوت {language}.",
   "askVoice": "حجم صوت {language} هو {all} ميغابايت. هل تريد تنزيله الآن؟",
-  "siteBlocked": "لا يفتح CollabRater مواقع البالغين."
+  "siteBlocked": "لا يفتح CollabRater مواقع البالغين.",
+  "lockBackups": "قفل النسخ الاحتياطية بكلمة مرور",
+  "backupOpen": "من دون كلمة مرور، يمكن لأي شخص لديه الملف قراءته."
 }

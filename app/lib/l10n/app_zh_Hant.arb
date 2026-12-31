@@ -672,5 +672,7 @@
   "gettingVoice": "正在下載{language}語音：{got} / {all} MB。",
   "voiceFailed": "無法下載{language}語音。",
   "askVoice": "{language}的語音有 {all} MB。現在下載嗎？",
-  "siteBlocked": "CollabRater 不會開啟成人網站。"
+  "siteBlocked": "CollabRater 不會開啟成人網站。",
+  "lockBackups": "用密碼鎖定備份",
+  "backupOpen": "沒有密碼時，任何拿到檔案的人都能讀取它。"
 }

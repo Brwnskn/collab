@@ -672,5 +672,7 @@
   "gettingVoice": "正在下载{language}语音：{got} / {all} MB。",
   "voiceFailed": "无法下载{language}语音。",
   "askVoice": "{language}的语音有 {all} MB。现在下载吗？",
-  "siteBlocked": "CollabRater 不打开成人网站。"
+  "siteBlocked": "CollabRater 不打开成人网站。",
+  "lockBackups": "用密码锁定备份",
+  "backupOpen": "没有密码时，任何拿到文件的人都能读取它。"
 }

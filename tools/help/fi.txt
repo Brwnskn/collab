@@ -407,6 +407,7 @@ Keskustelusi, yksityiset keskustelusi, bottisi, asiakirjasi ja avaimesi pysyvät
 3. Tallenna tiedosto turvalliseen paikkaan, erilleen tästä laitteesta.
 Varmuuskopion kadonnutta salasanaa ei voi palauttaa. Tekoälyavaimesi eivät ole kopiossa. Yksityiset keskustelut, botit ja valmiit työt ovat. Sovellus muistuttaa kerran päivässä, jos on jotain uutta varmuuskopioitavaa.
 Jokaisen keskustelun jälkeen sovellus tekee itse varmuuskopion ja lukitsee sen varmuuskopion salasanalla. Se on yksi tiedosto tällä laitteella, kansiossa Downloads/CollabRater/Backups, ja jokainen uusi korvaa edellisen. Jos tilaa ei ole tarpeeksi, edellinen jää. Jos kadotat laitteen, myös tämä tiedosto katoaa, joten pidä kopio muuallakin.
+Sinä päätät, tarvitseeko varmuuskopio salasanan: ota Lukitse varmuuskopiot salasanalla käyttöön tai pois käytöstä asetuksissa. Ilman sitä kuka tahansa, jolla on tiedosto, voi lukea sen. Sovellus pakkaa tallentamansa itse pienemmäksi kuin ZIP-tiedoston, eikä mikään sisällössä muutu.
 ## Varmuuskopio omaan pilveesi
 Vain puhelimessa oleva kopio katoaa puhelimen mukana. Avaa Asetukset, etsi Yksityisyys ja tiedot ja napauta Varmuuskopio omaan pilveeni. CollabRater lukitsee tiedoston ensin salasanallasi. Sitten puhelin kysyy, minne se laitetaan. Valitse Google Drive, OneDrive tai muu puhelimessasi oleva tallennussovellus.
 Tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. B² ei säilytä kopiota eikä voi avata tiedostoa. Palauta se napauttamalla Palauta ja valitsemalla tiedosto samasta paikasta.

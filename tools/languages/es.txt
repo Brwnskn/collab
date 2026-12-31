@@ -693,3 +693,5 @@
 694|No se pudo descargar la voz para {language}.
 695|La voz para {language} ocupa {all} MB. ¿Descargarla ahora?
 696|CollabRater no abre sitios para adultos.
+697|Bloquear las copias con contraseña
+698|Sin contraseña, cualquiera que tenga el archivo puede leerlo.

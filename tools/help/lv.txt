@@ -407,6 +407,7 @@ Tavi čati, privātās sarunas, boti, dokumenti un atslēgas paliek aizslēgti �
 3. Saglabā failu drošā vietā, prom no šīs ierīces.
 Pazaudētu rezerves kopijas paroli nevar atgūt. Tavu MI atslēgu kopijā nav. Privātās sarunas, boti un pabeigtie darbi tajā ir. Lietotne atgādina reizi dienā, ja ir kaut kas jauns, ko kopēt.
 Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur.
+Tu izlem, vai dublējumam vajag paroli: Iestatījumos ieslēdz vai izslēdz Slēgt dublējumus ar paroli. Bez tās failu var izlasīt ikviens, kam tas ir. Lietotne pati saspiež to, ko saglabā, kā ZIP failu, un nekas tajā nemainās.
 ## Rezerves kopija tavā paša mākonī
 Kopija, kas ir tikai tālrunī, pazūd kopā ar tālruni. Atver Iestatījumi, atrodi Privātums un dati un pieskaries Rezerves kopija manā mākonī. CollabRater vispirms aizslēdz failu ar tavu paroli. Tad tālrunis jautā, kur to likt. Izvēlies Google Drive, OneDrive vai citu krātuves lietotni savā tālrunī.
 Krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. B² neglabā kopiju un nevar atvērt failu. Lai to atgūtu, pieskaries Atjaunot un izvēlies failu tajā pašā vietā.

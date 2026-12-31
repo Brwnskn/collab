@@ -435,6 +435,7 @@ class Settings {
     ..backupDay = j['backupDay'] ?? ''
     ..backupSize = j['backupSize'] ?? 0
     ..autoBackup = j['autoBackup'] ?? true
+    ..lockBackups = j['lockBackups'] ?? true
     ..autoName = j['autoName'] ?? ''
     ..autoSize = j['autoSize'] ?? 0
     ..place = j['place'] ?? ''
@@ -499,6 +500,9 @@ class Settings {
 
   /// Backups the app makes by itself, once it has a password: the name of its one file, and how much there was in it.
   bool autoBackup = true;
+
+  /// The user decides whether a backup needs a password.
+  bool lockBackups = true;
   String autoName = '';
   int autoSize = 0;
 
@@ -544,6 +548,7 @@ class Settings {
         'backupDay': backupDay,
         'backupSize': backupSize,
         'autoBackup': autoBackup,
+        'lockBackups': lockBackups,
         'autoName': autoName,
         'autoSize': autoSize,
         'place': place,

@@ -672,5 +672,7 @@
   "gettingVoice": "Die Stimme für {language} wird geladen: {got} von {all} MB.",
   "voiceFailed": "Die Stimme für {language} konnte nicht geladen werden.",
   "askVoice": "Die Stimme für {language} ist {all} MB groß. Jetzt herunterladen?",
-  "siteBlocked": "CollabRater öffnet keine Seiten nur für Erwachsene."
+  "siteBlocked": "CollabRater öffnet keine Seiten nur für Erwachsene.",
+  "lockBackups": "Sicherungen mit einem Passwort sperren",
+  "backupOpen": "Ohne Passwort kann jeder die Datei lesen, der sie hat."
 }

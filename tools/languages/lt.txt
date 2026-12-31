@@ -689,3 +689,5 @@
 694|Balso atsisiųsti nepavyko: {language}.
 695|Balsas, {language}, užima {all} MB. Atsisiųsti dabar?
 696|CollabRater neatidaro suaugusiųjų svetainių.
+697|Užrakinti atsargines kopijas slaptažodžiu
+698|Be slaptažodžio failą gali perskaityti kiekvienas, kas jį turi.

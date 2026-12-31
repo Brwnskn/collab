@@ -672,5 +672,7 @@
   "gettingVoice": "Sťahuje sa hlas pre jazyk {language}: {got} z {all} MB.",
   "voiceFailed": "Hlas pre jazyk {language} sa nepodarilo stiahnuť.",
   "askVoice": "Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?",
-  "siteBlocked": "CollabRater neotvára stránky pre dospelých."
+  "siteBlocked": "CollabRater neotvára stránky pre dospelých.",
+  "lockBackups": "Zamykať zálohy heslom",
+  "backupOpen": "Bez hesla si súbor môže prečítať každý, kto ho má."
 }

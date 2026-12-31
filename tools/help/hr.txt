@@ -407,6 +407,7 @@ Tvoji razgovori, privatni razgovori, botovi, dokumenti i ključevi ostaju zaklju
 3. Spremi datoteku na sigurno mjesto, dalje od ovog uređaja.
 Izgubljena lozinka sigurnosne kopije ne može se vratiti. Tvoji AI ključevi nisu u kopiji. Privatni razgovori, botovi i gotovi radovi jesu. Aplikacija te jednom dnevno podsjeti ako ima nešto novo za kopiranje.
 Nakon svakog razgovora aplikacija sama napravi sigurnosnu kopiju i zaključa je lozinkom za kopiju. To je jedna datoteka na ovom uređaju, u Downloads/CollabRater/Backups, i svaka nova zamjenjuje prethodnu. Ako nema dovoljno mjesta, ostaje prethodna. Ako izgubiš uređaj, gubiš i tu datoteku, zato čuvaj kopiju i negdje drugdje.
+Ti odlučuješ treba li sigurnosna kopija lozinku: u Postavkama uključi ili isključi Zaključaj sigurnosne kopije lozinkom. Bez nje datoteku može pročitati svatko tko je ima. Aplikacija sama smanjuje ono što sprema, poput ZIP datoteke, i ništa se u tome ne mijenja.
 ## Sigurnosna kopija u vlastitom oblaku
 Kopija koja je samo na telefonu gubi se zajedno s telefonom. Otvori Postavke, potraži Privatnost i podaci i dodirni Sigurnosna kopija u mojem oblaku. CollabRater najprije zaključa datoteku tvojom lozinkom. Zatim telefon pita kamo da je stavi. Odaberi Google Drive, OneDrive ili drugu aplikaciju za pohranu koju imaš na telefonu.
 Pohranu vodi ta tvrtka, po svojim uvjetima i cijenama. B² ne čuva kopiju i ne može otvoriti datoteku. Da je vratiš, dodirni Vrati i odaberi datoteku na istom mjestu.
