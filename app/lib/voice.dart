@@ -4,9 +4,12 @@ import 'dart:isolate';
 import 'dart:math' show max, min;
 import 'dart:typed_data';
 
+import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as sherpa;
+
+import 'device.dart' show dropPack, packState;
 
 /// The languages the voice inside the app speaks.
 const speaksInside = {'ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hi', 'hr', 'hu', 'it', 'ja', 'lt', 'lv', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sv', 'tr', 'uk'};
@@ -178,11 +181,19 @@ class InsideVoice {
           final done = File('$to/done-$name');
           if (to == null) return _forget(name);
           if (await done.exists()) return true;
+          final pack = _packOf(name), from = _packs.contains(pack) ? await _fetch(pack) : null;
+          if (from == null && _packs.contains(pack)) return _forget(name);
           for (final p in parts) {
+            if (from != null) {
+              await File('$from/$p').copy('$to/$p');
+              continue;
+            }
             final data = await rootBundle.load('assets/voice/$p');
             await File('$to/$p').writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
           }
           await done.writeAsString('1');
+          _have.add(name);
+          if (from != null) await dropPack(pack);
           return true;
         } catch (_) {
           return _forget(name); // Perhaps the device was full. Next time it tries again.
@@ -191,6 +202,42 @@ class InsideVoice {
   bool _forget(String name) {
     _brought.remove(name)?.ignore();
     return false;
+  }
+
+  /// A copy from Google Play has only English and the shared voice in it. tools/make_packs.sh makes a pack of each other part,
+  /// and this one piece of code fetches any of them. Every other copy has all parts inside, and no packs.
+  final _packs = <String>{}, _have = <String>{};
+  static String _packOf(String name) => name.startsWith('ear-') ? name.replaceFirst('-', '_') : 'voice_$name';
+
+  /// How far the download is, in MB, for the screen. [failed] means that it stopped, and the user can try again.
+  final getting = ValueNotifier<({int got, int all, bool failed})?>(null);
+
+  Future<String?> _fetch(String pack) async {
+    while (true) {
+      final now = await packState(pack);
+      if (now?.place != null) {
+        getting.value = null;
+        return now!.place;
+      }
+      getting.value = (got: now?.got ?? 0, all: now?.all ?? 0, failed: now == null);
+      if (now == null) return null;
+      await Future<void>.delayed(const Duration(seconds: 1));
+    }
+  }
+
+  /// What this language needs besides what is in every copy.
+  List<String> _needs(String language) => [
+        if (!hearsInside.contains(language) && _earFor(language) != null) 'ear-${_earFor(language)}',
+        if (extraVoices.containsKey(language)) language,
+      ];
+
+  /// False while a voice or an ear for this language still has to come from Google Play.
+  bool ready(String language) => _needs(language).every((n) => !_packs.contains(_packOf(n)) || _have.contains(n));
+
+  /// Fetches them, one after the other. The app calls this by itself for the language it is in.
+  Future<void> get(String language) async {
+    if (!await here || ready(language)) return;
+    if (await _bringEar(language)) await _bringVoice(language);
   }
 
   Future<bool> _bringVoice(String language) => _bring(language, extraVoices[language]);
@@ -225,6 +272,12 @@ class InsideVoice {
       }
       _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => inside.contains('assets/voice/$p'))) v.key]);
       _ears.addAll([for (final e in _earParts.entries) if (e.value.every((p) => inside.contains('assets/voice/$p'))) e.key]);
+      if (inside.contains('assets/voice/packs.txt')) {
+        _packs.addAll((await rootBundle.loadString('assets/voice/packs.txt')).split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty));
+        _ears.addAll(_earParts.keys.where((e) => _packs.contains('ear_$e')));
+        _extra.addAll(extraVoices.keys.where((v) => _packs.contains('voice_$v')));
+        _have.addAll([for (final n in [for (final e in _earParts.keys) 'ear-$e', ...extraVoices.keys]) if (File('${to.path}/done-$n').existsSync()) n]);
+      }
       return to.path;
     } catch (_) {
       _place = null; // Perhaps the device was full. Next time it tries again.
@@ -292,14 +345,15 @@ class InsideVoice {
   /// The words in a recording from the app's own microphone, or null when the ear failed. The [language] may name a place too, such as zh-TW.
   Future<String?> words(Uint8List wav, {String language = 'en'}) async {
     final code = language.split(RegExp('[-_]')).first;
-    if (!await here || !hears(code) || !await _bringEar(code)) return null;
+    if (!await here || !hears(code) || !ready(code) || !await _bringEar(code)) return null;
     return await _ask(['hear', wav, code, writesTraditional(language)]) as String?;
   }
 
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
   /// With [speed] it speaks faster or slower by itself, so the voice stays as high as it is.
   Future<Uint8List?> say(String text, String language, int who, {double speed = 1}) async =>
-      await _bringVoice(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
+      // While the voice is still being downloaded, the device's own reads.
+      ready(language) && await _bringVoice(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
 
   void close() => _end();
 }

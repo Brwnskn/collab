@@ -689,3 +689,5 @@
 690|Controlla di nuovo
 691|{ai} non si trova più. Scegli un’altra IA.
 692|Mmm.;Un momento.
+693|Scarico la voce per {language}: {got} di {all} MB.
+694|Non è stato possibile scaricare la voce per {language}.

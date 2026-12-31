@@ -668,5 +668,7 @@
   "problemUnchecked": "Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu.",
   "checkAgain": "Tarkista uudelleen",
   "problemGone": "{ai} ei ole enää löydettävissä. Valitse toinen tekoäly.",
-  "talkFillers": "Hm.;Hetkinen."
+  "talkFillers": "Hm.;Hetkinen.",
+  "gettingVoice": "Ladataan ääntä, {language}: {got} / {all} Mt.",
+  "voiceFailed": "Ääntä ei voitu ladata: {language}."
 }

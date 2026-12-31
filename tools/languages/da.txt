@@ -685,3 +685,5 @@
 690|Tjek igen
 691|{ai} kan ikke findes mere. Vælg en anden AI.
 692|Hm.;Et øjeblik.
+693|Henter stemmen til {language}: {got} af {all} MB.
+694|Stemmen til {language} kunne ikke hentes.

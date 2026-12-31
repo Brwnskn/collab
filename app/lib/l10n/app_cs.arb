@@ -668,5 +668,7 @@
   "problemUnchecked": "Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá.",
   "checkAgain": "Zkontrolovat znovu",
   "problemGone": "{ai} už nelze najít. Vyber jinou AI.",
-  "talkFillers": "Hm.;Okamžik."
+  "talkFillers": "Hm.;Okamžik.",
+  "gettingVoice": "Stahuje se hlas pro jazyk {language}: {got} z {all} MB.",
+  "voiceFailed": "Hlas pro jazyk {language} se nepodařilo stáhnout."
 }

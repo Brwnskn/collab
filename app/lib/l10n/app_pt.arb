@@ -668,5 +668,7 @@
   "problemUnchecked": "Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta.",
   "checkAgain": "Verificar de novo",
   "problemGone": "Não é possível encontrar {ai}. Escolhe outra IA.",
-  "talkFillers": "Hum.;Um momento."
+  "talkFillers": "Hum.;Um momento.",
+  "gettingVoice": "A transferir a voz para {language}: {got} de {all} MB.",
+  "voiceFailed": "Não foi possível transferir a voz para {language}."
 }

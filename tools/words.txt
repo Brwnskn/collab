@@ -613,3 +613,5 @@ problemUnchecked|The safety check could not be done, so this answer is hidden.|D
 checkAgain|Check again|Noch einmal prüfen
 problemGone|{ai} cannot be found. Please choose another.|{ai} ist nicht mehr zu finden. Bitte wähle eine andere KI.
 talkFillers|Hmm.;One moment.|Hm.;Einen Moment.
+gettingVoice|Getting the voice for {language}: {got} of {all} MB.|Die Stimme für {language} wird geladen: {got} von {all} MB.
+voiceFailed|The voice for {language} could not be downloaded.|Die Stimme für {language} konnte nicht geladen werden.

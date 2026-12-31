@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Makes the Android project. Run it from the app folder. It is made fresh for every build, so nothing in app/android is kept.
+# For Google Play, run get_voice.sh and make_packs.sh after this, and then "flutter build appbundle".
 # STORE_BUILD=1 leaves out ".test", so the store version and a test copy can sit side by side on one phone.
 # A store version is signed with Carl's own private key, from four settings that are never in this repository:
 # ANDROID_RELEASE_STORE_FILE (the whole path), ANDROID_RELEASE_STORE_PASSWORD, ANDROID_RELEASE_KEY_ALIAS, ANDROID_RELEASE_KEY_PASSWORD.
@@ -8,7 +9,7 @@ own=platform/android
 flutter create --platforms=android --org com.bsquared --project-name collabrater .
 main=android/app/src/main
 cp "$own/AndroidManifest.xml" "$main/AndroidManifest.xml"
-find "$main/kotlin" -name MainActivity.kt -execdir cp "$PWD/$own/kotlin/MainActivity.kt" "$PWD/$own/kotlin/Ear.kt" . \;
+find "$main/kotlin" -name MainActivity.kt -execdir cp "$PWD/$own/kotlin/MainActivity.kt" "$PWD/$own/kotlin/Ear.kt" "$PWD/$own/kotlin/Packs.kt" . \;
 cp -r "$own/res/." "$main/res/"
 mkdir -p android/app/src/androidTest/java/com/bsquared/collabrater
 cp "$own/MainActivityTest.java" android/app/src/androidTest/java/com/bsquared/collabrater/
@@ -52,6 +53,9 @@ android {
     // The app's own checks and the tests on two phones still run. Try taking this out after a newer Android build tool.
     lint { checkReleaseBuilds = false }
 }
+
+// Brings the voices from Google Play, see Packs.kt. A copy with all voices inside never uses it.
+dependencies { implementation("com.google.android.play:asset-delivery:2.3.0") }
 
 // Lets Google's Test Lab press the buttons on its real phones. None of this goes into the app itself.
 dependencies {

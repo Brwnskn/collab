@@ -668,5 +668,7 @@
   "problemUnchecked": "Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach.",
   "checkAgain": "Seiceáil arís",
   "problemGone": "Ní féidir {ai} a aimsiú a thuilleadh. Roghnaigh IS eile.",
-  "talkFillers": "Nóiméad amháin."
+  "talkFillers": "Nóiméad amháin.",
+  "gettingVoice": "Guth á íoslódáil, {language}: {got} as {all} MB.",
+  "voiceFailed": "Níorbh fhéidir an guth a íoslódáil: {language}."
 }

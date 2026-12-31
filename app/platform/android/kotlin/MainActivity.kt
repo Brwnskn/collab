@@ -32,6 +32,7 @@ class MainActivity : FlutterActivity() {
     private val openCode = 7103
     private var device: MethodChannel? = null
     private val ear = Ear(this) { device?.invokeMethod("cutIn", null) }
+    private val packs = Packs(this)
     private var saveFrom: String? = null
     private var player: MediaPlayer? = null
     private var speaking: MethodChannel.Result? = null
@@ -116,6 +117,12 @@ class MainActivity : FlutterActivity() {
                             true
                         }
                     }
+                }
+                // Voices that Google Play keeps for us. See Packs.kt.
+                "pack" -> packs.state(call.argument<String>("name")!!, result)
+                "dropPack" -> {
+                    packs.drop(call.argument<String>("name")!!)
+                    result.success(null)
                 }
                 // The app listens by itself. No window of Google's opens. See Ear.kt.
                 "hear" -> ear.hear(result, call.argument<Boolean>("over") ?: false, call.argument<Boolean>("talk") ?: false)

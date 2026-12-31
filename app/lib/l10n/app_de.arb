@@ -668,5 +668,7 @@
   "problemUnchecked": "Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen.",
   "checkAgain": "Noch einmal prüfen",
   "problemGone": "{ai} ist nicht mehr zu finden. Bitte wähle eine andere KI.",
-  "talkFillers": "Hm.;Einen Moment."
+  "talkFillers": "Hm.;Einen Moment.",
+  "gettingVoice": "Die Stimme für {language} wird geladen: {got} von {all} MB.",
+  "voiceFailed": "Die Stimme für {language} konnte nicht geladen werden."
 }

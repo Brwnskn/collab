@@ -668,5 +668,7 @@
   "problemUnchecked": "No se ha podido hacer la comprobación de seguridad, así que esta respuesta está oculta.",
   "checkAgain": "Comprobar de nuevo",
   "problemGone": "No se encuentra {ai}. Elige otra IA.",
-  "talkFillers": "Mmm.;Un momento."
+  "talkFillers": "Mmm.;Un momento.",
+  "gettingVoice": "Descargando la voz para {language}: {got} de {all} MB.",
+  "voiceFailed": "No se pudo descargar la voz para {language}."
 }

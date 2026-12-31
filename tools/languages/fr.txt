@@ -703,3 +703,5 @@
 690|Contrôler à nouveau
 691|{ai} est introuvable. Choisis une autre IA.
 692|Hum.;Un instant.
+693|Téléchargement de la voix pour {language} : {got} sur {all} Mo.
+694|La voix pour {language} n’a pas pu être téléchargée.

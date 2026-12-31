@@ -685,3 +685,5 @@
 690|Ellenőrzés újra
 691|{ai} már nem található. Válassz másik MI-t.
 692|Hm.;Egy pillanat.
+693|Hang letöltése, {language}: {got} / {all} MB.
+694|A hangot nem sikerült letölteni: {language}.

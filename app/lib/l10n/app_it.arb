@@ -668,5 +668,7 @@
   "problemUnchecked": "Non è stato possibile fare il controllo di sicurezza, quindi questa risposta è nascosta.",
   "checkAgain": "Controlla di nuovo",
   "problemGone": "{ai} non si trova più. Scegli un’altra IA.",
-  "talkFillers": "Mmm.;Un momento."
+  "talkFillers": "Mmm.;Un momento.",
+  "gettingVoice": "Scarico la voce per {language}: {got} di {all} MB.",
+  "voiceFailed": "Non è stato possibile scaricare la voce per {language}."
 }

@@ -685,3 +685,5 @@
 690|Preveri znova
 691|{ai} ni več mogoče najti. Izberi drugo UI.
 692|Hm.;Trenutek.
+693|Prenaša se glas za jezik {language}: {got} od {all} MB.
+694|Glasu za jezik {language} ni bilo mogoče prenesti.

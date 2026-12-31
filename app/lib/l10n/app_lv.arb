@@ -668,5 +668,7 @@
   "problemUnchecked": "Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta.",
   "checkAgain": "Pārbaudīt vēlreiz",
   "problemGone": "{ai} vairs nav atrodams. Izvēlies citu MI.",
-  "talkFillers": "Hm.;Vienu mirkli."
+  "talkFillers": "Hm.;Vienu mirkli.",
+  "gettingVoice": "Tiek lejupielādēta balss, {language}: {got} no {all} MB.",
+  "voiceFailed": "Balsi neizdevās lejupielādēt: {language}."
 }

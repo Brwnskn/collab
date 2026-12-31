@@ -685,3 +685,5 @@
 690|Kontrolli uuesti
 691|{ai} pole enam leitav. Vali teine TI.
 692|Hm.;Üks hetk.
+693|Laaditakse häält, {language}: {got} / {all} MB.
+694|Häält ei saanud alla laadida: {language}.

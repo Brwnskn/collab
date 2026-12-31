@@ -668,5 +668,7 @@
   "problemUnchecked": "Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija.",
   "checkAgain": "Erġa’ ċċekkja",
   "problemGone": "{ai} ma tistax tinstab aktar. Agħżel IA oħra.",
-  "talkFillers": "Mument wieħed."
+  "talkFillers": "Mument wieħed.",
+  "gettingVoice": "Qed titniżżel il-vuċi, {language}: {got} minn {all} MB.",
+  "voiceFailed": "Il-vuċi ma setgħetx titniżżel: {language}."
 }

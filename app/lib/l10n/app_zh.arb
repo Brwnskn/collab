@@ -668,5 +668,7 @@
   "problemUnchecked": "安全检查未能完成，因此这个回答已被隐藏。",
   "checkAgain": "重新检查",
   "problemGone": "已找不到 {ai}。请选择其他 AI。",
-  "talkFillers": "请稍等。"
+  "talkFillers": "请稍等。",
+  "gettingVoice": "正在下载{language}语音：{got} / {all} MB。",
+  "voiceFailed": "无法下载{language}语音。"
 }

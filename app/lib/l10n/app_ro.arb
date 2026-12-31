@@ -668,5 +668,7 @@
   "problemUnchecked": "Verificarea de siguranță nu s-a putut face, așa că acest răspuns este ascuns.",
   "checkAgain": "Verifică din nou",
   "problemGone": "{ai} nu mai poate fi găsit. Alege alt IA.",
-  "talkFillers": "Hm.;Un moment."
+  "talkFillers": "Hm.;Un moment.",
+  "gettingVoice": "Se descarcă vocea pentru {language}: {got} din {all} MB.",
+  "voiceFailed": "Vocea pentru {language} nu a putut fi descărcată."
 }

@@ -689,3 +689,5 @@
 690|Comprobar de nuevo
 691|No se encuentra {ai}. Elige otra IA.
 692|Mmm.;Un momento.
+693|Descargando la voz para {language}: {got} de {all} MB.
+694|No se pudo descargar la voz para {language}.

@@ -685,3 +685,5 @@
 690|Tarkista uudelleen
 691|{ai} ei ole enää löydettävissä. Valitse toinen tekoäly.
 692|Hm.;Hetkinen.
+693|Ladataan ääntä, {language}: {got} / {all} Mt.
+694|Ääntä ei voitu ladata: {language}.

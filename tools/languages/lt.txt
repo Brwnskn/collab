@@ -685,3 +685,5 @@
 690|Tikrinti dar kartą
 691|{ai} neberandamas. Pasirink kitą DI.
 692|Hm.;Minutėlę.
+693|Atsisiunčiamas balsas, {language}: {got} iš {all} MB.
+694|Balso atsisiųsti nepavyko: {language}.

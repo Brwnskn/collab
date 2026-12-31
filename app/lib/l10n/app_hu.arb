@@ -668,5 +668,7 @@
   "problemUnchecked": "A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad.",
   "checkAgain": "Ellenőrzés újra",
   "problemGone": "{ai} már nem található. Válassz másik MI-t.",
-  "talkFillers": "Hm.;Egy pillanat."
+  "talkFillers": "Hm.;Egy pillanat.",
+  "gettingVoice": "Hang letöltése, {language}: {got} / {all} MB.",
+  "voiceFailed": "A hangot nem sikerült letölteni: {language}."
 }

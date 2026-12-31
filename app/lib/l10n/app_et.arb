@@ -668,5 +668,7 @@
   "problemUnchecked": "Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud.",
   "checkAgain": "Kontrolli uuesti",
   "problemGone": "{ai} pole enam leitav. Vali teine TI.",
-  "talkFillers": "Hm.;Üks hetk."
+  "talkFillers": "Hm.;Üks hetk.",
+  "gettingVoice": "Laaditakse häält, {language}: {got} / {all} MB.",
+  "voiceFailed": "Häält ei saanud alla laadida: {language}."
 }

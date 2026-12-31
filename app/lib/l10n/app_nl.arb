@@ -668,5 +668,7 @@
   "problemUnchecked": "De veiligheidscontrole kon niet worden gedaan, dus dit antwoord is verborgen.",
   "checkAgain": "Opnieuw controleren",
   "problemGone": "{ai} is niet meer te vinden. Kies een andere AI.",
-  "talkFillers": "Hm.;Een moment."
+  "talkFillers": "Hm.;Een moment.",
+  "gettingVoice": "De stem voor {language} wordt opgehaald: {got} van {all} MB.",
+  "voiceFailed": "De stem voor {language} kon niet worden opgehaald."
 }

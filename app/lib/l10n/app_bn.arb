@@ -668,5 +668,7 @@
   "problemUnchecked": "নিরাপত্তা যাচাই করা যায়নি, তাই এই উত্তরটি লুকানো আছে।",
   "checkAgain": "আবার যাচাই করুন",
   "problemGone": "{ai} আর পাওয়া যাচ্ছে না। অন্য একটি AI বেছে নিন।",
-  "talkFillers": "এক মুহূর্ত।"
+  "talkFillers": "এক মুহূর্ত।",
+  "gettingVoice": "{language}-এর কণ্ঠ ডাউনলোড হচ্ছে: {all}-এর মধ্যে {got} MB।",
+  "voiceFailed": "{language}-এর কণ্ঠ ডাউনলোড করা যায়নি।"
 }

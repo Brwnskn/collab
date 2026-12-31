@@ -689,3 +689,5 @@
 690|Verificar de novo
 691|Não é possível encontrar {ai}. Escolhe outra IA.
 692|Hum.;Um momento.
+693|A transferir a voz para {language}: {got} de {all} MB.
+694|Não foi possível transferir a voz para {language}.

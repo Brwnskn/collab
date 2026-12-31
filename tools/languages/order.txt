@@ -690,3 +690,5 @@ problemUnchecked
 checkAgain
 problemGone
 talkFillers
+gettingVoice
+voiceFailed

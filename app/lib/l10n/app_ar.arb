@@ -668,5 +668,7 @@
   "problemUnchecked": "تعذّر إجراء فحص السلامة، لذلك أُخفيت هذه الإجابة.",
   "checkAgain": "افحص مرة أخرى",
   "problemGone": "لم يعد من الممكن العثور على {ai}. اختر مساعدًا آخر.",
-  "talkFillers": "همم.;لحظة واحدة."
+  "talkFillers": "همم.;لحظة واحدة.",
+  "gettingVoice": "جارٍ تنزيل صوت {language}: {got} من {all} ميغابايت.",
+  "voiceFailed": "تعذّر تنزيل صوت {language}."
 }

@@ -685,3 +685,5 @@
 690|Sprawdź ponownie
 691|Nie można znaleźć {ai}. Wybierz inną AI.
 692|Hm.;Chwileczkę.
+693|Pobieranie głosu dla języka {language}: {got} z {all} MB.
+694|Nie udało się pobrać głosu dla języka {language}.

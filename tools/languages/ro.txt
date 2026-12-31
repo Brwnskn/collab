@@ -685,3 +685,5 @@
 690|Verifică din nou
 691|{ai} nu mai poate fi găsit. Alege alt IA.
 692|Hm.;Un moment.
+693|Se descarcă vocea pentru {language}: {got} din {all} MB.
+694|Vocea pentru {language} nu a putut fi descărcată.

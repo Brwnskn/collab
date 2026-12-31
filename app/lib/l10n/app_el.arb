@@ -668,5 +668,7 @@
   "problemUnchecked": "Ο έλεγχος ασφάλειας δεν μπόρεσε να γίνει, γι’ αυτό η απάντηση είναι κρυμμένη.",
   "checkAgain": "Έλεγξε ξανά",
   "problemGone": "{ai}: δεν βρίσκεται πια. Διάλεξε άλλη ΤΝ.",
-  "talkFillers": "Χμ.;Μια στιγμή."
+  "talkFillers": "Χμ.;Μια στιγμή.",
+  "gettingVoice": "Λήψη φωνής, {language}: {got} από {all} MB.",
+  "voiceFailed": "Δεν ήταν δυνατή η λήψη της φωνής: {language}."
 }

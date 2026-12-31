@@ -668,5 +668,7 @@
   "problemUnchecked": "Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas.",
   "checkAgain": "Tikrinti dar kartą",
   "problemGone": "{ai} neberandamas. Pasirink kitą DI.",
-  "talkFillers": "Hm.;Minutėlę."
+  "talkFillers": "Hm.;Minutėlę.",
+  "gettingVoice": "Atsisiunčiamas balsas, {language}: {got} iš {all} MB.",
+  "voiceFailed": "Balso atsisiųsti nepavyko: {language}."
 }

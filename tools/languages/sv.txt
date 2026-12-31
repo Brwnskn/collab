@@ -685,3 +685,5 @@
 690|Kontrollera igen
 691|{ai} går inte att hitta längre. Välj en annan AI.
 692|Hm.;Ett ögonblick.
+693|Hämtar rösten för {language}: {got} av {all} MB.
+694|Rösten för {language} gick inte att hämta.

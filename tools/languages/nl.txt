@@ -689,3 +689,5 @@
 690|Opnieuw controleren
 691|{ai} is niet meer te vinden. Kies een andere AI.
 692|Hm.;Een moment.
+693|De stem voor {language} wordt opgehaald: {got} van {all} MB.
+694|De stem voor {language} kon niet worden opgehaald.

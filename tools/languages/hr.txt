@@ -685,3 +685,5 @@
 690|Provjeri ponovno
 691|{ai} se više ne može pronaći. Odaberi drugu AI.
 692|Hm.;Trenutak.
+693|Preuzima se glas za jezik {language}: {got} od {all} MB.
+694|Glas za jezik {language} nije se mogao preuzeti.

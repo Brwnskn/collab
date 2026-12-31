@@ -668,5 +668,7 @@
   "problemUnchecked": "安全確認ができなかったため、この回答は隠してあります。",
   "checkAgain": "もう一度確認",
   "problemGone": "{ai} は見つからなくなりました。別のAIを選んでください。",
-  "talkFillers": "うーん。;少々お待ちください。"
+  "talkFillers": "うーん。;少々お待ちください。",
+  "gettingVoice": "{language}の音声をダウンロード中：{all} MB中 {got} MB。",
+  "voiceFailed": "{language}の音声をダウンロードできませんでした。"
 }

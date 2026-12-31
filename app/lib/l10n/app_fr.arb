@@ -668,5 +668,7 @@
   "problemUnchecked": "Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée.",
   "checkAgain": "Contrôler à nouveau",
   "problemGone": "{ai} est introuvable. Choisis une autre IA.",
-  "talkFillers": "Hum.;Un instant."
+  "talkFillers": "Hum.;Un instant.",
+  "gettingVoice": "Téléchargement de la voix pour {language} : {got} sur {all} Mo.",
+  "voiceFailed": "La voix pour {language} n’a pas pu être téléchargée."
 }

@@ -9,6 +9,7 @@ The full list is the git history of the branch next-build.
 - Russia and Belarus are open, as Carl decided. Cuba, Iran, North Korea, Crimea, Donetsk and Luhansk stay closed. Server tests passed.
 - Talk is made faster: a shorter wait at the end of the user's words, the first AI begins during the safety check, the first sentence is spoken while the rest is written, and a short "Hmm" fills the gap. NOT run in the app yet, and the time is not measured.
 - In such a talk with the user's own key, the first AI gets the words while they are being checked. Nothing it writes is shown or spoken before they pass. Only the first AI, not all of them, because that would use up the limits faster. Carl decided on Dec 31 to keep it so. Help says so and why.
+- Voice packs for Google Play: six packs for all 33 languages, made by one loop (tools/make_packs.sh) and fetched by one piece of code (Packs.kt, voice.dart). Only a Google Play version uses them; every other copy keeps all voices inside. The packing was tried with the real files. Google's part was never built.
 - An AI that its company no longer offers says that it cannot be found and asks for another. NOT run in the app yet.
 
 ## Dec 30, 2026, late evening. Branch regions

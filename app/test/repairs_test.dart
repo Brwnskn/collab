@@ -5,6 +5,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:collabrater/board.dart';
+import 'package:collabrater/device.dart';
 import 'package:collabrater/gallery.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/speech.dart';
@@ -13,6 +14,7 @@ import 'package:collabrater/vault.dart';
 import 'package:collabrater/voice.dart';
 import 'package:collabrater/workspace.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Attachment gif(String name) => Attachment(
@@ -60,6 +62,32 @@ void main() {
     expect(() => setLetters(folder.path, hindi: true, at: 2), throwsStateError);
     expect(ear.readAsBytesSync(), [7, 7, 1, 5, 3, 4, 7]);
     expect(() => setLetters(folder.path, hindi: true, at: 5), throwsStateError);
+  });
+
+  test('a pack from Google Play: where it is, how far it is, and that it can not be had', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    const device = MethodChannel('collabrater/device');
+    final messenger = TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    addTearDown(() => messenger.setMockMethodCallHandler(device, null));
+    Object? answer;
+    messenger.setMockMethodCallHandler(device, (call) async {
+      expect((call.method, call.arguments), ('pack', {'name': 'ear_world'}));
+      return answer;
+    });
+    answer = {'got': 91000000, 'all': 365000000};
+    expect(await packState('ear_world'), (place: null, got: 91, all: 365));
+    answer = {'place': '/packs/ear_world'};
+    expect((await packState('ear_world'))!.place, '/packs/ear_world');
+    answer = {'failed': true};
+    expect(await packState('ear_world'), isNull);
+  });
+
+  test('a copy with all voices inside never waits for a pack', () async {
+    final folder = await Directory.systemTemp.createTemp();
+    addTearDown(() => folder.delete(recursive: true));
+    final v = InsideVoice(folder: folder.path);
+    await v.here;
+    expect([for (final l in ['en', 'de', 'hi', 'bn', 'zh']) v.ready(l)], everyElement(isTrue));
   });
 
   test('Hindi signs join their word, and Chinese is written the way of the place', () {

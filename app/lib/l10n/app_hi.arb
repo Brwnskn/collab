@@ -668,5 +668,7 @@
   "problemUnchecked": "सुरक्षा जाँच नहीं हो सकी, इसलिए यह जवाब छिपा है।",
   "checkAgain": "फिर से जाँचें",
   "problemGone": "{ai} अब नहीं मिल रहा। कृपया दूसरा AI चुनें।",
-  "talkFillers": "हम्म।;एक पल।"
+  "talkFillers": "हम्म।;एक पल।",
+  "gettingVoice": "{language} की आवाज़ डाउनलोड हो रही है: {all} में से {got} MB।",
+  "voiceFailed": "{language} की आवाज़ डाउनलोड नहीं हो सकी।"
 }

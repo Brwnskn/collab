@@ -668,5 +668,7 @@
   "problemUnchecked": "Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit.",
   "checkAgain": "Preveri znova",
   "problemGone": "{ai} ni več mogoče najti. Izberi drugo UI.",
-  "talkFillers": "Hm.;Trenutek."
+  "talkFillers": "Hm.;Trenutek.",
+  "gettingVoice": "Prenaša se glas za jezik {language}: {got} od {all} MB.",
+  "voiceFailed": "Glasu za jezik {language} ni bilo mogoče prenesti."
 }

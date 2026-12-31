@@ -1188,5 +1188,27 @@
       }
     }
   },
-  "talkFillers": "Hmm.;One moment."
+  "talkFillers": "Hmm.;One moment.",
+  "gettingVoice": "Getting the voice for {language}: {got} of {all} MB.",
+  "@gettingVoice": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "got": {
+        "type": "String"
+      },
+      "all": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceFailed": "The voice for {language} could not be downloaded.",
+  "@voiceFailed": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  }
 }

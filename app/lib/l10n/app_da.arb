@@ -668,5 +668,7 @@
   "problemUnchecked": "Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult.",
   "checkAgain": "Tjek igen",
   "problemGone": "{ai} kan ikke findes mere. Vælg en anden AI.",
-  "talkFillers": "Hm.;Et øjeblik."
+  "talkFillers": "Hm.;Et øjeblik.",
+  "gettingVoice": "Henter stemmen til {language}: {got} af {all} MB.",
+  "voiceFailed": "Stemmen til {language} kunne ikke hentes."
 }

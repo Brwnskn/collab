@@ -35,6 +35,26 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
 /// It gives null at once on a device without an echo filter.
 Future<Uint8List?> hearHere({bool over = false, bool talk = false}) => _device.invokeMethod<Uint8List>('hear', {'over': over, 'talk': talk});
 
+/// A voice or an ear that Google Play keeps for us: its folder when it is here, or how many MB of it are. Null when it can't be had.
+Future<({String? place, int got, int all})?> packState(String name) async {
+  try {
+    final now = await _device.invokeMapMethod<String, Object?>('pack', {'name': name});
+    if (now == null || now['failed'] == true) return null;
+    int mb(String key) => ((now[key] as int? ?? 0) / 1000000).round();
+    return (place: now['place'] as String?, got: mb('got'), all: mb('all'));
+  } catch (_) {
+    return null;
+  }
+}
+
+Future<void> dropPack(String name) async {
+  try {
+    await _device.invokeMethod<void>('dropPack', {'name': name});
+  } catch (_) {
+    // Then it only takes more room.
+  }
+}
+
 void whenCutIn(void Function()? told) => _device.setMethodCallHandler(told == null
     ? null
     : (call) async {

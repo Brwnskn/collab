@@ -668,5 +668,7 @@
   "problemUnchecked": "Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven.",
   "checkAgain": "Provjeri ponovno",
   "problemGone": "{ai} se više ne može pronaći. Odaberi drugu AI.",
-  "talkFillers": "Hm.;Trenutak."
+  "talkFillers": "Hm.;Trenutak.",
+  "gettingVoice": "Preuzima se glas za jezik {language}: {got} od {all} MB.",
+  "voiceFailed": "Glas za jezik {language} nije se mogao preuzeti."
 }

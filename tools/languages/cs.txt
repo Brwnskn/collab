@@ -685,3 +685,5 @@
 690|Zkontrolovat znovu
 691|{ai} už nelze najít. Vyber jinou AI.
 692|Hm.;Okamžik.
+693|Stahuje se hlas pro jazyk {language}: {got} z {all} MB.
+694|Hlas pro jazyk {language} se nepodařilo stáhnout.
