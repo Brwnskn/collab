@@ -236,6 +236,24 @@ test('someone held for review is let in with an email, or turned away and erased
   assert.equal((await w.signIn('a@example.com')).status, 'active');
 });
 
+test('the real server does not sell without its own address and an owner', async () => {
+  const good = { CODE_SECRET: 'x'.repeat(32), SITE_URL: 'https://collabrater.app', OWNER_EMAILS: 'Boss@collabrater.app, second@collabrater.app' };
+  const live = (change) => loadConfig({ ...good, ...change }, { live: true });
+  assert.deepEqual(live({}).ownerEmails, ['boss@collabrater.app', 'second@collabrater.app']);
+  for (const SITE_URL of [undefined, '', 'http://collabrater.app', 'https://collabrater.app/', 'https://REPLACE_WITH_DEPLOYED_ORIGIN', 'https://YOUR-SITE.dev', 'https://example.com', 'collabrater.app']) {
+    assert.throws(() => live({ SITE_URL }), /SITE_URL/, `${SITE_URL}`);
+  }
+  for (const OWNER_EMAILS of [undefined, '', 'REPLACE_WITH_OWNER_EMAIL', 'boss@example.com', 'boss@collabrater.app, nobody']) {
+    assert.throws(() => live({ OWNER_EMAILS }), /OWNER_EMAILS/, `${OWNER_EMAILS}`);
+  }
+  // Free for everyone, a test on somebody's own computer, and the tests here need neither.
+  assert.equal(live({ SELLING: 'no', SITE_URL: '', OWNER_EMAILS: '' }).selling, false);
+  assert.equal(loadConfig({ CODE_SECRET: good.CODE_SECRET }).selling, true);
+  // And the real server really asks for it.
+  const { default: worker } = await import('../src/worker.js');
+  await assert.rejects(worker.fetch(new Request('https://collabrater.app/v1/price'), { CODE_SECRET: good.CODE_SECRET, RESEND_API_KEY: 'k', EMAIL_FROM: 'a@collabrater.app' }), /SITE_URL/);
+});
+
 test('prices follow the country', async () => {
   const config = loadConfig({ CODE_SECRET: 'x'.repeat(32) });
   assert.deepEqual(['US', 'IN', 'BR', 'DE', undefined].map((c) => priceFor(config, c).cents), [250, 150, 100, 250, 250]);

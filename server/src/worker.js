@@ -21,7 +21,7 @@ function build(env) {
     ais: aisFrom(env),
     backups: env.BACKUPS && env.BACKUP_KEY ? createBackups({ db: env.DB, box: env.BACKUPS, secret: env.BACKUP_KEY }) : null,
     iceServers: finder(env),
-    config: loadConfig(env),
+    config: loadConfig(env, { live: true }),
     sendEmail: resendSender(env.RESEND_API_KEY, env.EMAIL_FROM),
     place: (request) => ({
       country: request.cf?.country,

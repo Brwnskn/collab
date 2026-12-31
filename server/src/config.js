@@ -22,9 +22,24 @@ function prices(value) {
 // What the plan costs each month where the person is, before tax. Each store must be set to the same prices.
 export const priceFor = (config, country) => ({ cents: config.prices[country] ?? config.normalPrice, currency: 'USD' });
 
-export function loadConfig(env) {
+// A text left over from a template is not an address.
+const leftover = /REPLACE|FILL_IN|YOUR-SITE|example\.(com|org|net)$/i;
+const isSite = (text) => {
+  try { const at = new URL(text); return at.protocol === 'https:' && at.origin === text && at.hostname.includes('.') && !leftover.test(text); } catch { return false; }
+};
+const isEmail = (text) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text) && !leftover.test(text);
+
+// [live] is true only on the real server. Once it sells, it does not start without its own address and an owner to warn.
+export function loadConfig(env, { live = false } = {}) {
   if (!env.CODE_SECRET || env.CODE_SECRET.length < 32) {
     throw new Error('CODE_SECRET must be set to at least 32 random characters.');
+  }
+  const selling = env.SELLING !== 'no';
+  const ownerEmails = (env.OWNER_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean);
+  const siteUrl = (env.SITE_URL ?? '').trim();
+  if (live && selling) {
+    if (!isSite(siteUrl)) throw new Error('SITE_URL must be the real https address of the website, with nothing after it.');
+    if (!ownerEmails.length || !ownerEmails.every(isEmail)) throw new Error('OWNER_EMAILS must hold a real email address.');
   }
   return {
     secret: env.CODE_SECRET,
@@ -38,10 +53,10 @@ export function loadConfig(env) {
     emailsPerDay: int(env.EMAILS_PER_DAY, 95),
     alertEmailsPerDay: 5,
     // Who may open the private dashboard. These accounts can never be blocked.
-    ownerEmails: (env.OWNER_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
-    siteUrl: env.SITE_URL ?? '',
+    ownerEmails,
+    siteUrl,
     // Until Carl starts selling, everyone has everything for free. SELLING="no" in wrangler.toml says so.
-    selling: env.SELLING !== 'no',
+    selling,
     freeMessagesPerDay: int(env.FREE_MESSAGES_PER_DAY, 20),
     freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 10) * 3600,
     // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.
