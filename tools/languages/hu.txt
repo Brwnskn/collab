@@ -312,7 +312,7 @@
 317|Mindegyikről te döntesz.
 318|Csevegéseid
 319|Üzeneted
-320|Ezt a választ eltávolítottuk, mert sérti a biztonsági szabályainkat. A többiek folytatják.
+320|Ezt a választ eltávolítottuk, mert sérti a biztonsági szabályainkat.
 321|A Gemini Flash azért ingyenes, mert a Google a termékei fejlesztésére használhatja az üzeneteidet, és ott emberek is elolvashatják. Ne küldj neki semmi személyeset.
 322|Alkossunk valamit együtt
 323|A CollabRater indul… {seconds} s
@@ -681,5 +681,5 @@
 686|Dél-Amerika
 687|Afrika
 688|Óceánia
-689|A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad. A többiek folytatják.
+689|A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad.
 690|Ellenőrzés újra

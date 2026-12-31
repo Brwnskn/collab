@@ -304,7 +304,7 @@
   "youDecide": "Igaühe üle otsustad sina.",
   "yourChats": "Sinu vestlused",
   "yourMessage": "Sinu sõnum",
-  "problemRemoved": "See vastus eemaldati, sest see rikub meie turvareegleid. Teised jätkavad.",
+  "problemRemoved": "See vastus eemaldati, sest see rikub meie turvareegleid.",
   "geminiNote": "Gemini Flash on tasuta, sest Google võib kasutada su sõnumeid oma toodete parandamiseks ja sealsed inimesed võivad neid lugeda. Ära saada midagi isiklikku.",
   "openingLine": "Loome koos midagi",
   "openingTime": "CollabRater käivitub… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Lõuna-Ameerika",
   "areaAfrica": "Aafrika",
   "areaOceania": "Okeaania",
-  "problemUnchecked": "Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud. Teised jätkavad.",
+  "problemUnchecked": "Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud.",
   "checkAgain": "Kontrolli uuesti"
 }

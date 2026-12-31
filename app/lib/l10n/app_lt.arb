@@ -304,7 +304,7 @@
   "youDecide": "Dėl kiekvieno sprendi tu.",
   "yourChats": "Tavo pokalbiai",
   "yourMessage": "Tavo žinutė",
-  "problemRemoved": "Šis atsakymas pašalintas, nes pažeidžia mūsų saugumo taisykles. Kiti tęsia.",
+  "problemRemoved": "Šis atsakymas pašalintas, nes pažeidžia mūsų saugumo taisykles.",
   "geminiNote": "Gemini Flash nemokamas, nes „Google“ gali naudoti tavo žinutes savo produktams tobulinti, o ten jas gali skaityti žmonės. Nesiųsk nieko asmeniško.",
   "openingLine": "Sukurkime ką nors kartu",
   "openingTime": "Paleidžiamas CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Pietų Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Okeanija",
-  "problemUnchecked": "Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas. Kiti tęsia.",
+  "problemUnchecked": "Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas.",
   "checkAgain": "Tikrinti dar kartą"
 }

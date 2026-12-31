@@ -304,7 +304,7 @@
   "youDecide": "Ty decydujesz o każdej z nich.",
   "yourChats": "Twoje czaty",
   "yourMessage": "Twoja wiadomość",
-  "problemRemoved": "Tę odpowiedź usunięto, bo łamie nasze zasady bezpieczeństwa. Pozostałe pracują dalej.",
+  "problemRemoved": "Tę odpowiedź usunięto, bo łamie nasze zasady bezpieczeństwa.",
   "geminiNote": "Gemini Flash jest darmowy, bo Google może używać twoich wiadomości do ulepszania swoich produktów, a ludzie mogą je tam czytać. Nie wysyłaj niczego prywatnego.",
   "openingLine": "Stwórzmy coś razem",
   "openingTime": "Uruchamianie CollabRatera… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Ameryka Południowa",
   "areaAfrica": "Afryka",
   "areaOceania": "Oceania",
-  "problemUnchecked": "Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta. Pozostałe pracują dalej.",
+  "problemUnchecked": "Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta.",
   "checkAgain": "Sprawdź ponownie"
 }

@@ -304,7 +304,7 @@
   "youDecide": "Du bestemmer for hvert enkelt.",
   "yourChats": "Dine chats",
   "yourMessage": "Din besked",
-  "problemRemoved": "Svaret blev fjernet, fordi det bryder vores sikkerhedsregler. De andre fortsætter.",
+  "problemRemoved": "Svaret blev fjernet, fordi det bryder vores sikkerhedsregler.",
   "geminiNote": "Gemini Flash er gratis, fordi Google må bruge dine beskeder til at forbedre sine produkter, og folk dér kan læse dem. Send ikke noget privat.",
   "openingLine": "Lad os skabe noget sammen",
   "openingTime": "Starter CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Sydamerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanien",
-  "problemUnchecked": "Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult. De andre fortsætter.",
+  "problemUnchecked": "Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult.",
   "checkAgain": "Tjek igen"
 }

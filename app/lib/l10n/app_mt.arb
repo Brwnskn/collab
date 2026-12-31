@@ -304,7 +304,7 @@
   "youDecide": "Int tiddeċiedi fuq kull waħda.",
   "yourChats": "Iċ-chats tiegħek",
   "yourMessage": "Il-messaġġ tiegħek",
-  "problemRemoved": "Din ir-risposta tneħħiet għax tikser ir-regoli tas-sigurtà tagħna. L-oħrajn ikomplu.",
+  "problemRemoved": "Din ir-risposta tneħħiet għax tikser ir-regoli tas-sigurtà tagħna.",
   "geminiNote": "Gemini Flash huwa b’xejn għax Google jista’ juża l-messaġġi tiegħek biex itejjeb il-prodotti tiegħu, u n-nies hemmhekk jistgħu jaqrawhom. Tibgħatlu xejn privat.",
   "openingLine": "Ejja noħolqu xi ħaġa flimkien",
   "openingTime": "CollabRater qed jibda… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "L-Amerika t’Isfel",
   "areaAfrica": "L-Afrika",
   "areaOceania": "L-Oċeanja",
-  "problemUnchecked": "Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija. L-oħrajn ikomplu.",
+  "problemUnchecked": "Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija.",
   "checkAgain": "Erġa’ ċċekkja"
 }

@@ -304,7 +304,7 @@
   "youDecide": "Ti odlučuješ o svakoj.",
   "yourChats": "Tvoji razgovori",
   "yourMessage": "Tvoja poruka",
-  "problemRemoved": "Ovaj je odgovor uklonjen jer krši naša sigurnosna pravila. Ostale nastavljaju.",
+  "problemRemoved": "Ovaj je odgovor uklonjen jer krši naša sigurnosna pravila.",
   "geminiNote": "Gemini Flash je besplatan jer Google može koristiti tvoje poruke za poboljšanje svojih proizvoda, a ljudi ih ondje mogu čitati. Ne šalji ništa privatno.",
   "openingLine": "Stvorimo nešto zajedno",
   "openingTime": "Pokretanje CollabRatera… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Južna Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanija",
-  "problemUnchecked": "Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven. Ostale nastavljaju.",
+  "problemUnchecked": "Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven.",
   "checkAgain": "Provjeri ponovno"
 }

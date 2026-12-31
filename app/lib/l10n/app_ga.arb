@@ -304,7 +304,7 @@
   "youDecide": "Is tusa a shocraíonn gach ceann.",
   "yourChats": "Do chomhráite",
   "yourMessage": "Do theachtaireacht",
-  "problemRemoved": "Baineadh an freagra seo mar go sáraíonn sé ár rialacha sábháilteachta. Leanann na cinn eile ar aghaidh.",
+  "problemRemoved": "Baineadh an freagra seo mar go sáraíonn sé ár rialacha sábháilteachta.",
   "geminiNote": "Tá Gemini Flash saor in aisce mar go bhféadfadh Google do theachtaireachtaí a úsáid chun a tháirgí a fheabhsú, agus d’fhéadfadh daoine ansin iad a léamh. Ná seol aon rud príobháideach chuige.",
   "openingLine": "Cruthaímis rud éigin le chéile",
   "openingTime": "CollabRater ag tosú… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Meiriceá Theas",
   "areaAfrica": "An Afraic",
   "areaOceania": "An Aigéine",
-  "problemUnchecked": "Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach. Leanann na cinn eile ar aghaidh.",
+  "problemUnchecked": "Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach.",
   "checkAgain": "Seiceáil arís"
 }

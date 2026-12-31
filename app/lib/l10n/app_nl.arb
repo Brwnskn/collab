@@ -304,7 +304,7 @@
   "youDecide": "Jij beslist over elk voorstel.",
   "yourChats": "Je chats",
   "yourMessage": "Je bericht",
-  "problemRemoved": "Dit antwoord is verwijderd omdat het onze veiligheidsregels overtreedt. De andere gaan door.",
+  "problemRemoved": "Dit antwoord is verwijderd omdat het onze veiligheidsregels overtreedt.",
   "geminiNote": "Gemini Flash is gratis omdat Google je berichten mag gebruiken om zijn producten te verbeteren, en mensen daar kunnen ze lezen. Stuur niets privé.",
   "openingLine": "Laten we samen iets maken",
   "openingTime": "CollabRater start… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Zuid-Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanië",
-  "problemUnchecked": "De veiligheidscontrole kon niet worden gedaan, dus dit antwoord is verborgen. De andere gaan door.",
+  "problemUnchecked": "De veiligheidscontrole kon niet worden gedaan, dus dit antwoord is verborgen.",
   "checkAgain": "Opnieuw controleren"
 }

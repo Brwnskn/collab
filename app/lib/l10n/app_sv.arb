@@ -304,7 +304,7 @@
   "youDecide": "Du bestämmer om vart och ett.",
   "yourChats": "Dina chattar",
   "yourMessage": "Ditt meddelande",
-  "problemRemoved": "Svaret togs bort eftersom det bryter mot våra säkerhetsregler. De andra fortsätter.",
+  "problemRemoved": "Svaret togs bort eftersom det bryter mot våra säkerhetsregler.",
   "geminiNote": "Gemini Flash är gratis eftersom Google får använda dina meddelanden för att förbättra sina produkter, och personer där kan läsa dem. Skicka inget privat.",
   "openingLine": "Låt oss skapa något tillsammans",
   "openingTime": "Startar CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Sydamerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanien",
-  "problemUnchecked": "Säkerhetskontrollen kunde inte göras, så svaret är dolt. De andra fortsätter.",
+  "problemUnchecked": "Säkerhetskontrollen kunde inte göras, så svaret är dolt.",
   "checkAgain": "Kontrollera igen"
 }

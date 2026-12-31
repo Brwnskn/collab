@@ -304,7 +304,7 @@
   "youDecide": "Tu decizi pentru fiecare.",
   "yourChats": "Conversațiile tale",
   "yourMessage": "Mesajul tău",
-  "problemRemoved": "Acest răspuns a fost eliminat fiindcă încalcă regulile noastre de siguranță. Celelalte continuă.",
+  "problemRemoved": "Acest răspuns a fost eliminat fiindcă încalcă regulile noastre de siguranță.",
   "geminiNote": "Gemini Flash este gratuit pentru că Google poate folosi mesajele tale ca să-și îmbunătățească produsele, iar oamenii de acolo le pot citi. Nu trimite nimic personal.",
   "openingLine": "Hai să creăm ceva împreună",
   "openingTime": "Pornește CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "America de Sud",
   "areaAfrica": "Africa",
   "areaOceania": "Oceania",
-  "problemUnchecked": "Verificarea de siguranță nu s-a putut face, așa că acest răspuns este ascuns. Celelalte continuă.",
+  "problemUnchecked": "Verificarea de siguranță nu s-a putut face, așa că acest răspuns este ascuns.",
   "checkAgain": "Verifică din nou"
 }

@@ -312,7 +312,7 @@
 317|Igaühe üle otsustad sina.
 318|Sinu vestlused
 319|Sinu sõnum
-320|See vastus eemaldati, sest see rikub meie turvareegleid. Teised jätkavad.
+320|See vastus eemaldati, sest see rikub meie turvareegleid.
 321|Gemini Flash on tasuta, sest Google võib kasutada su sõnumeid oma toodete parandamiseks ja sealsed inimesed võivad neid lugeda. Ära saada midagi isiklikku.
 322|Loome koos midagi
 323|CollabRater käivitub… {seconds} s
@@ -681,5 +681,5 @@
 686|Lõuna-Ameerika
 687|Aafrika
 688|Okeaania
-689|Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud. Teised jätkavad.
+689|Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud.
 690|Kontrolli uuesti

@@ -501,7 +501,7 @@
   "youDecide": "You decide on each one.",
   "yourChats": "Your chats",
   "yourMessage": "Your message",
-  "problemRemoved": "This reply was removed because it breaks our safety rules. The others carry on.",
+  "problemRemoved": "This reply was removed because it breaks our safety rules.",
   "geminiNote": "Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.",
   "openingLine": "Let’s create something together",
   "openingTime": "Starting CollabRater… {seconds} s",
@@ -1178,6 +1178,6 @@
   "areaSouthAmerica": "South America",
   "areaAfrica": "Africa",
   "areaOceania": "Oceania",
-  "problemUnchecked": "The safety check could not be done, so this answer is hidden. The others carry on.",
+  "problemUnchecked": "The safety check could not be done, so this answer is hidden.",
   "checkAgain": "Check again"
 }

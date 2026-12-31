@@ -312,7 +312,7 @@
 317|Ty decydujesz o każdej z nich.
 318|Twoje czaty
 319|Twoja wiadomość
-320|Tę odpowiedź usunięto, bo łamie nasze zasady bezpieczeństwa. Pozostałe pracują dalej.
+320|Tę odpowiedź usunięto, bo łamie nasze zasady bezpieczeństwa.
 321|Gemini Flash jest darmowy, bo Google może używać twoich wiadomości do ulepszania swoich produktów, a ludzie mogą je tam czytać. Nie wysyłaj niczego prywatnego.
 322|Stwórzmy coś razem
 323|Uruchamianie CollabRatera… {seconds} s
@@ -681,5 +681,5 @@
 686|Ameryka Południowa
 687|Afryka
 688|Oceania
-689|Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta. Pozostałe pracują dalej.
+689|Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta.
 690|Sprawdź ponownie

@@ -312,7 +312,7 @@
 317|Par katru izlem tu.
 318|Tavi čati
 319|Tava ziņa
-320|Šī atbilde noņemta, jo pārkāpj mūsu drošības noteikumus. Pārējie turpina.
+320|Šī atbilde noņemta, jo pārkāpj mūsu drošības noteikumus.
 321|Gemini Flash ir bez maksas, jo Google var izmantot tavas ziņas savu produktu uzlabošanai, un tur tās var lasīt cilvēki. Nesūti neko privātu.
 322|Radīsim kaut ko kopā
 323|CollabRater startē… {seconds} s
@@ -681,5 +681,5 @@
 686|Dienvidamerika
 687|Āfrika
 688|Okeānija
-689|Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta. Pārējie turpina.
+689|Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta.
 690|Pārbaudīt vēlreiz

@@ -312,7 +312,7 @@
 317|Int tiddeċiedi fuq kull waħda.
 318|Iċ-chats tiegħek
 319|Il-messaġġ tiegħek
-320|Din ir-risposta tneħħiet għax tikser ir-regoli tas-sigurtà tagħna. L-oħrajn ikomplu.
+320|Din ir-risposta tneħħiet għax tikser ir-regoli tas-sigurtà tagħna.
 321|Gemini Flash huwa b’xejn għax Google jista’ juża l-messaġġi tiegħek biex itejjeb il-prodotti tiegħu, u n-nies hemmhekk jistgħu jaqrawhom. Tibgħatlu xejn privat.
 322|Ejja noħolqu xi ħaġa flimkien
 323|CollabRater qed jibda… {seconds} s
@@ -681,5 +681,5 @@
 686|L-Amerika t’Isfel
 687|L-Afrika
 688|L-Oċeanja
-689|Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija. L-oħrajn ikomplu.
+689|Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija.
 690|Erġa’ ċċekkja

@@ -304,7 +304,7 @@
   "youDecide": "O každé rozhoduješ ty.",
   "yourChats": "Tvoje chaty",
   "yourMessage": "Tvoje zpráva",
-  "problemRemoved": "Tuto odpověď jsme odstranili, protože porušuje naše bezpečnostní pravidla. Ostatní pokračují.",
+  "problemRemoved": "Tuto odpověď jsme odstranili, protože porušuje naše bezpečnostní pravidla.",
   "geminiNote": "Gemini Flash je zdarma, protože Google může tvoje zprávy použít ke zlepšení svých produktů a lidé tam je mohou číst. Neposílej jí nic soukromého.",
   "openingLine": "Pojďme spolu něco vytvořit",
   "openingTime": "Spouští se CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Jižní Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Oceánie",
-  "problemUnchecked": "Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá. Ostatní pokračují.",
+  "problemUnchecked": "Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá.",
   "checkAgain": "Zkontrolovat znovu"
 }

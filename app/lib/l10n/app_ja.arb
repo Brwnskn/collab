@@ -304,7 +304,7 @@
   "youDecide": "一つずつ、あなたが決めます。",
   "yourChats": "あなたのチャット",
   "yourMessage": "メッセージ",
-  "problemRemoved": "この回答は安全ルールに反するため削除しました。ほかのAIは続けます。",
+  "problemRemoved": "この回答は安全ルールに反するため削除しました。",
   "geminiNote": "Gemini Flashが無料なのは、Googleが製品改善のためにメッセージを使うことがあり、担当者が読むこともあるためです。個人的な内容は送らないでください。",
   "openingLine": "いっしょに何か作りましょう",
   "openingTime": "CollabRaterを起動中… {seconds}秒",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "南アメリカ",
   "areaAfrica": "アフリカ",
   "areaOceania": "オセアニア",
-  "problemUnchecked": "安全確認ができなかったため、この回答は隠してあります。ほかのAIは続けます。",
+  "problemUnchecked": "安全確認ができなかったため、この回答は隠してあります。",
   "checkAgain": "もう一度確認"
 }

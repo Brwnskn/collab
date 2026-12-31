@@ -312,7 +312,7 @@
 317|Du bestemmer for hvert enkelt.
 318|Dine chats
 319|Din besked
-320|Svaret blev fjernet, fordi det bryder vores sikkerhedsregler. De andre fortsætter.
+320|Svaret blev fjernet, fordi det bryder vores sikkerhedsregler.
 321|Gemini Flash er gratis, fordi Google må bruge dine beskeder til at forbedre sine produkter, og folk dér kan læse dem. Send ikke noget privat.
 322|Lad os skabe noget sammen
 323|Starter CollabRater… {seconds} s
@@ -681,5 +681,5 @@
 686|Sydamerika
 687|Afrika
 688|Oceanien
-689|Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult. De andre fortsætter.
+689|Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult.
 690|Tjek igen

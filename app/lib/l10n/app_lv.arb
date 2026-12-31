@@ -304,7 +304,7 @@
   "youDecide": "Par katru izlem tu.",
   "yourChats": "Tavi čati",
   "yourMessage": "Tava ziņa",
-  "problemRemoved": "Šī atbilde noņemta, jo pārkāpj mūsu drošības noteikumus. Pārējie turpina.",
+  "problemRemoved": "Šī atbilde noņemta, jo pārkāpj mūsu drošības noteikumus.",
   "geminiNote": "Gemini Flash ir bez maksas, jo Google var izmantot tavas ziņas savu produktu uzlabošanai, un tur tās var lasīt cilvēki. Nesūti neko privātu.",
   "openingLine": "Radīsim kaut ko kopā",
   "openingTime": "CollabRater startē… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Dienvidamerika",
   "areaAfrica": "Āfrika",
   "areaOceania": "Okeānija",
-  "problemUnchecked": "Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta. Pārējie turpina.",
+  "problemUnchecked": "Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta.",
   "checkAgain": "Pārbaudīt vēlreiz"
 }

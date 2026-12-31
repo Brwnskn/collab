@@ -304,7 +304,7 @@
   "youDecide": "Mindegyikről te döntesz.",
   "yourChats": "Csevegéseid",
   "yourMessage": "Üzeneted",
-  "problemRemoved": "Ezt a választ eltávolítottuk, mert sérti a biztonsági szabályainkat. A többiek folytatják.",
+  "problemRemoved": "Ezt a választ eltávolítottuk, mert sérti a biztonsági szabályainkat.",
   "geminiNote": "A Gemini Flash azért ingyenes, mert a Google a termékei fejlesztésére használhatja az üzeneteidet, és ott emberek is elolvashatják. Ne küldj neki semmi személyeset.",
   "openingLine": "Alkossunk valamit együtt",
   "openingTime": "A CollabRater indul… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Dél-Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Óceánia",
-  "problemUnchecked": "A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad. A többiek folytatják.",
+  "problemUnchecked": "A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad.",
   "checkAgain": "Ellenőrzés újra"
 }

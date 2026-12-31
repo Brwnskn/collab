@@ -304,7 +304,7 @@
 317|Her birine sen karar verirsin.
 318|Sohbetlerin
 319|Mesajın
-320|Bu yanıt güvenlik kurallarımızı ihlal ettiği için kaldırıldı. Diğerleri devam ediyor.
+320|Bu yanıt güvenlik kurallarımızı ihlal ettiği için kaldırıldı.
 321|Gemini Flash ücretsizdir çünkü Google ürünlerini geliştirmek için mesajlarını kullanabilir ve oradaki kişiler okuyabilir. Özel hiçbir şey gönderme.
 322|Hadi birlikte bir şey yaratalım
 323|CollabRater başlıyor… {seconds} sn
@@ -677,5 +677,5 @@
 686|Güney Amerika
 687|Afrika
 688|Okyanusya
-689|Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi. Diğerleri devam ediyor.
+689|Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi.
 690|Yeniden kontrol et

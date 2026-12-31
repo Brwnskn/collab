@@ -312,7 +312,7 @@
 317|Sinä päätät jokaisesta.
 318|Keskustelusi
 319|Viestisi
-320|Tämä vastaus poistettiin, koska se rikkoo turvallisuussääntöjämme. Muut jatkavat.
+320|Tämä vastaus poistettiin, koska se rikkoo turvallisuussääntöjämme.
 321|Gemini Flash on ilmainen, koska Google voi käyttää viestejäsi tuotteidensa parantamiseen ja siellä ihmiset voivat lukea niitä. Älä lähetä mitään yksityistä.
 322|Luodaan jotain yhdessä
 323|CollabRater käynnistyy… {seconds} s
@@ -681,5 +681,5 @@
 686|Etelä-Amerikka
 687|Afrikka
 688|Oseania
-689|Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu. Muut jatkavat.
+689|Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu.
 690|Tarkista uudelleen

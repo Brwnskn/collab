@@ -304,7 +304,7 @@
   "youDecide": "Decidi tu caso per caso.",
   "yourChats": "Le tue chat",
   "yourMessage": "Il tuo messaggio",
-  "problemRemoved": "Questa risposta è stata tolta perché viola le nostre regole di sicurezza. Le altre continuano.",
+  "problemRemoved": "Questa risposta è stata tolta perché viola le nostre regole di sicurezza.",
   "geminiNote": "Gemini Flash è gratis perché Google può usare i tuoi messaggi per migliorare i suoi prodotti, e lì qualcuno può leggerli. Non inviare nulla di privato.",
   "openingLine": "Creiamo qualcosa insieme",
   "openingTime": "Avvio di CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Sud America",
   "areaAfrica": "Africa",
   "areaOceania": "Oceania",
-  "problemUnchecked": "Non è stato possibile fare il controllo di sicurezza, quindi questa risposta è nascosta. Le altre continuano.",
+  "problemUnchecked": "Non è stato possibile fare il controllo di sicurezza, quindi questa risposta è nascosta.",
   "checkAgain": "Controlla di nuovo"
 }

@@ -304,7 +304,7 @@
   "youDecide": "每一项都由你决定。",
   "yourChats": "你的聊天",
   "yourMessage": "你的消息",
-  "problemRemoved": "此回答违反我们的安全规则，已被移除。其他 AI 会继续。",
+  "problemRemoved": "此回答违反我们的安全规则，已被移除。",
   "geminiNote": "Gemini Flash 免费，是因为 Google 可能使用你的消息来改进产品，其员工也可能阅读。请不要发送任何私密内容。",
   "openingLine": "一起来创作吧",
   "openingTime": "正在启动 CollabRater… {seconds} 秒",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "南美",
   "areaAfrica": "非洲",
   "areaOceania": "大洋洲",
-  "problemUnchecked": "安全检查未能完成，因此这个回答已被隐藏。其他 AI 会继续。",
+  "problemUnchecked": "安全检查未能完成，因此这个回答已被隐藏。",
   "checkAgain": "重新检查"
 }

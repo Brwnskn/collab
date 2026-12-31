@@ -312,7 +312,7 @@
 317|Dėl kiekvieno sprendi tu.
 318|Tavo pokalbiai
 319|Tavo žinutė
-320|Šis atsakymas pašalintas, nes pažeidžia mūsų saugumo taisykles. Kiti tęsia.
+320|Šis atsakymas pašalintas, nes pažeidžia mūsų saugumo taisykles.
 321|Gemini Flash nemokamas, nes „Google“ gali naudoti tavo žinutes savo produktams tobulinti, o ten jas gali skaityti žmonės. Nesiųsk nieko asmeniško.
 322|Sukurkime ką nors kartu
 323|Paleidžiamas CollabRater… {seconds} s
@@ -681,5 +681,5 @@
 686|Pietų Amerika
 687|Afrika
 688|Okeanija
-689|Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas. Kiti tęsia.
+689|Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas.
 690|Tikrinti dar kartą

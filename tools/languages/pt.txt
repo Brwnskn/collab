@@ -312,7 +312,7 @@
 317|Tu decides cada uma.
 318|Os teus chats
 319|A tua mensagem
-320|Esta resposta foi retirada porque viola as nossas regras de segurança. As outras continuam.
+320|Esta resposta foi retirada porque viola as nossas regras de segurança.
 321|O Gemini Flash é grátis porque a Google pode usar as tuas mensagens para melhorar os seus produtos, e há pessoas lá que as podem ler. Não envies nada privado.
 322|Vamos criar algo juntos
 323|A iniciar o CollabRater… {seconds} s
@@ -685,5 +685,5 @@
 686|América do Sul
 687|África
 688|Oceânia
-689|Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta. As outras continuam.
+689|Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta.
 690|Verificar de novo

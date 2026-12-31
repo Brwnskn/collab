@@ -304,7 +304,7 @@
   "youDecide": "Du entscheidest über jeden Vorschlag.",
   "yourChats": "Deine Chats",
   "yourMessage": "Deine Nachricht",
-  "problemRemoved": "Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt. Die anderen machen weiter.",
+  "problemRemoved": "Diese Antwort wurde entfernt, weil sie gegen unsere Sicherheitsregeln verstößt.",
   "geminiNote": "Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.",
   "openingLine": "Lass uns gemeinsam etwas erschaffen",
   "openingTime": "CollabRater startet … {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Südamerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Ozeanien",
-  "problemUnchecked": "Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen. Die anderen machen weiter.",
+  "problemUnchecked": "Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen.",
   "checkAgain": "Noch einmal prüfen"
 }

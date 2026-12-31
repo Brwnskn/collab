@@ -312,7 +312,7 @@
 317|O každé rozhoduješ ty.
 318|Tvoje chaty
 319|Tvoje zpráva
-320|Tuto odpověď jsme odstranili, protože porušuje naše bezpečnostní pravidla. Ostatní pokračují.
+320|Tuto odpověď jsme odstranili, protože porušuje naše bezpečnostní pravidla.
 321|Gemini Flash je zdarma, protože Google může tvoje zprávy použít ke zlepšení svých produktů a lidé tam je mohou číst. Neposílej jí nic soukromého.
 322|Pojďme spolu něco vytvořit
 323|Spouští se CollabRater… {seconds} s
@@ -681,5 +681,5 @@
 686|Jižní Amerika
 687|Afrika
 688|Oceánie
-689|Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá. Ostatní pokračují.
+689|Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá.
 690|Zkontrolovat znovu

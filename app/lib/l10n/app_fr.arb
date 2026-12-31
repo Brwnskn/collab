@@ -304,7 +304,7 @@
   "youDecide": "Tu décides pour chacune.",
   "yourChats": "Tes discussions",
   "yourMessage": "Ton message",
-  "problemRemoved": "Cette réponse a été retirée, car elle enfreint nos règles de sécurité. Les autres continuent.",
+  "problemRemoved": "Cette réponse a été retirée, car elle enfreint nos règles de sécurité.",
   "geminiNote": "Gemini Flash est gratuit parce que Google peut utiliser tes messages pour améliorer ses produits, et des personnes peuvent les y lire. Ne lui envoie rien de privé.",
   "openingLine": "Créons quelque chose ensemble",
   "openingTime": "Démarrage de CollabRater… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Amérique du Sud",
   "areaAfrica": "Afrique",
   "areaOceania": "Océanie",
-  "problemUnchecked": "Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée. Les autres continuent.",
+  "problemUnchecked": "Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée.",
   "checkAgain": "Contrôler à nouveau"
 }

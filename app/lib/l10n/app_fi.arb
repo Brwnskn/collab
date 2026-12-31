@@ -304,7 +304,7 @@
   "youDecide": "Sinä päätät jokaisesta.",
   "yourChats": "Keskustelusi",
   "yourMessage": "Viestisi",
-  "problemRemoved": "Tämä vastaus poistettiin, koska se rikkoo turvallisuussääntöjämme. Muut jatkavat.",
+  "problemRemoved": "Tämä vastaus poistettiin, koska se rikkoo turvallisuussääntöjämme.",
   "geminiNote": "Gemini Flash on ilmainen, koska Google voi käyttää viestejäsi tuotteidensa parantamiseen ja siellä ihmiset voivat lukea niitä. Älä lähetä mitään yksityistä.",
   "openingLine": "Luodaan jotain yhdessä",
   "openingTime": "CollabRater käynnistyy… {seconds} s",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Etelä-Amerikka",
   "areaAfrica": "Afrikka",
   "areaOceania": "Oseania",
-  "problemUnchecked": "Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu. Muut jatkavat.",
+  "problemUnchecked": "Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu.",
   "checkAgain": "Tarkista uudelleen"
 }

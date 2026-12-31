@@ -312,7 +312,7 @@
 317|O vsakem odločaš ti.
 318|Tvoji klepeti
 319|Tvoje sporočilo
-320|Ta odgovor je odstranjen, ker krši naša varnostna pravila. Druge nadaljujejo.
+320|Ta odgovor je odstranjen, ker krši naša varnostna pravila.
 321|Gemini Flash je brezplačen, ker lahko Google tvoja sporočila uporabi za izboljšanje svojih izdelkov in jih tam lahko berejo ljudje. Ne pošiljaj ničesar zasebnega.
 322|Ustvarimo nekaj skupaj
 323|Zagon CollabRaterja… {seconds} s
@@ -681,5 +681,5 @@
 686|Južna Amerika
 687|Afrika
 688|Oceanija
-689|Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit. Druge nadaljujejo.
+689|Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit.
 690|Preveri znova

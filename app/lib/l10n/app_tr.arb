@@ -304,7 +304,7 @@
   "youDecide": "Her birine sen karar verirsin.",
   "yourChats": "Sohbetlerin",
   "yourMessage": "Mesajın",
-  "problemRemoved": "Bu yanıt güvenlik kurallarımızı ihlal ettiği için kaldırıldı. Diğerleri devam ediyor.",
+  "problemRemoved": "Bu yanıt güvenlik kurallarımızı ihlal ettiği için kaldırıldı.",
   "geminiNote": "Gemini Flash ücretsizdir çünkü Google ürünlerini geliştirmek için mesajlarını kullanabilir ve oradaki kişiler okuyabilir. Özel hiçbir şey gönderme.",
   "openingLine": "Hadi birlikte bir şey yaratalım",
   "openingTime": "CollabRater başlıyor… {seconds} sn",
@@ -665,6 +665,6 @@
   "areaSouthAmerica": "Güney Amerika",
   "areaAfrica": "Afrika",
   "areaOceania": "Okyanusya",
-  "problemUnchecked": "Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi. Diğerleri devam ediyor.",
+  "problemUnchecked": "Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi.",
   "checkAgain": "Yeniden kontrol et"
 }
