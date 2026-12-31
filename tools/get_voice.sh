@@ -14,9 +14,9 @@ fetch() { # name, folder, fingerprint
   [ "${sum%% *}" = "$3" ] || { echo "$1 is not the file it should be"; exit 1; }
   tar xjf "$work/$1.tar.bz2" -C "$work"
 }
-ear=sherpa-onnx-moonshine-tiny-en-quantized-2026-02-27
+ear=sherpa-onnx-moonshine-base-en-quantized-2026-02-27
 voice=sherpa-onnx-supertonic-3-tts-int8-2026-05-11
-fetch $ear asr-models 9ec31b342d8fa3240c3b81b8f82e1cf7e3ac467c93ca5a999b741d5887164f8d
+fetch $ear asr-models 43232c1d13013d37317163baec3135bd771a186a4356f28c889bab453bb0e891
 fetch $voice tts-models 82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427
 cp "$work/$ear/encoder_model.ort" "$to/ear-encoder.ort"
 cp "$work/$ear/decoder_model_merged.ort" "$to/ear-decoder.ort"

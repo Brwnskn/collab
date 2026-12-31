@@ -115,3 +115,16 @@ One sentence each unless a number of sentences is given:
 - Irish: the same ear three times as large reached 75, so size alone does not solve it. Published tests (BlasBench, 2026) also find Irish weak in every open model.
 - Tried and not taken: Omnilingual 1B (1 GB; hi 36, bn 0, ga 75, mt 95), Parakeet v3 for Maltese (91, 640 MB).
 - NOT tested: the Dart code, a device, a person speaking, noise, dialects.
+
+## A better English ear (F98), Dec 31, 2026
+Outside the app, with the app's own voice speaking. A sentence counts as wrong when one word is.
+| Sentences | Tiny, until now | Base, now in |
+| --- | --- | --- |
+| 95 in quiet | 1 | 0 |
+| 150 times "Atlanta", quiet | 2 | 2, the same swallowed word "is" |
+| 95 with noise, 10 dB | 5 | 2 |
+| 150 times "Atlanta", noise 10 dB | 6 | 2 |
+| 95 with loud noise, 5 dB | 16 | 10 |
+| 150 times "Atlanta", loud noise 5 dB | 24, "to Atlanta" itself 4 | 9, "to Atlanta" itself 2 |
+Time for a sentence: 0.04 s before, 0.08 s now, on this computer. A phone was not measured.
+Also tried on 76 sentences, quiet and 10 dB: Parakeet 110M (2 and 2 or 3), Canary 180M (5 and 4), Whisper base (0 and 2, but 0.3 s), Parakeet 0.6B v2 (1 and 2, 0.3 s, 660 MB). NOT tested: a person, a real microphone, accents.

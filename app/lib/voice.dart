@@ -20,7 +20,7 @@ const extraVoices = {
   'zh': ['voice-zh.onnx', 'voice-zh-tokens.txt', 'voice-zh-words.txt', 'voice-zh-numbers.fst', 'voice-zh-dates.fst'],
 };
 
-/// The languages the first ear understands. It is the smallest and the quickest.
+/// The languages the first ear understands: Moonshine base. The tiny one made about twice as many mistakes in noise.
 const hearsInside = {'en'};
 
 /// The languages the second ear understands: Omnilingual from Meta, Apache 2.0, changed for Hindi (see [setLetters]).
@@ -210,7 +210,10 @@ class InsideVoice {
       final inside = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().toSet();
       const all = [...earParts, ...voiceParts];
       if (!all.every((p) => inside.contains('assets/voice/$p'))) return null;
-      final to = Directory('${(await getApplicationSupportDirectory()).path}/voice-1');
+      final home = (await getApplicationSupportDirectory()).path;
+      // The number goes up when a part changes. Otherwise a device that has the app would keep the old ear.
+      final to = Directory('$home/voice-2'), old = Directory('$home/voice-1');
+      if (await old.exists()) await old.delete(recursive: true);
       final done = File('${to.path}/done');
       if (!await done.exists()) {
         await to.create(recursive: true);
