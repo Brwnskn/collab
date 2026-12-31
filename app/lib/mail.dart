@@ -11,13 +11,20 @@ import 'mail_microsoft.dart';
 /// Reads the user's own inbox, of any company that offers IMAP. (Carl, Dec 31, 2026: any email, not only Gmail.)
 /// The device talks straight to that company. Nothing passes B², and nothing in the mailbox is changed, not even what counts as read.
 class MailAccount {
-  const MailAccount(this.address, this.password, this.server, {this.microsoft = false});
-  factory MailAccount.fromJson(Map<String, dynamic> j) => MailAccount(j['address'], j['password'], j['server'], microsoft: j['microsoft'] == true);
+  const MailAccount(this.address, this._password, this.server) : keys = null;
 
-  /// With Microsoft, [password] is not a password. It is the key that Microsoft gave the app when the user signed in there.
-  final String address, password, server;
-  final bool microsoft;
-  Map<String, dynamic> toJson() => {'address': address, 'password': password, 'server': server, if (microsoft) 'microsoft': true};
+  /// Outlook and Hotmail have no password here, only keys.
+  const MailAccount.microsoft(this.address, MicrosoftKeys this.keys)
+      : _password = '',
+        server = microsoftServer;
+  factory MailAccount.fromJson(Map<String, dynamic> j) =>
+      j['microsoft'] == true ? MailAccount.microsoft(j['address'], MicrosoftKeys(j['password'])) : MailAccount(j['address'], j['password'], j['server']);
+  final String address, server, _password;
+
+  /// They belong to this account alone, so another workspace never meets them, and they go when the account goes.
+  final MicrosoftKeys? keys;
+  String get password => keys?.long ?? _password;
+  Map<String, dynamic> toJson() => {'address': address, 'password': password, 'server': server, if (keys != null) 'microsoft': true};
 }
 
 /// 'login' when the company refuses the address or the password, 'offline' when it can't be reached.
@@ -114,7 +121,7 @@ Future<MailWords> readLetter(MailAccount a, int uid, {MailLine line = _secure, b
 Future<MailWords> _apart(Uint8List mail, bool cut) => Isolate.run(() => mailWords(mail, cut: cut));
 
 Future<R> _with<R>(MailAccount a, MailLine line, Future<R> Function(_Imap) work) async {
-  final key = a.microsoft ? await microsoftKey(a) : null;
+  final key = a.keys == null ? null : await microsoftKey(a.keys!);
   Socket? socket;
   try {
     socket = await line(a.server);
@@ -125,7 +132,9 @@ Future<R> _with<R>(MailAccount a, MailLine line, Future<R> Function(_Imap) work)
       await m.signIn(a.address.trim(), a.password);
     }
     return await work(m);
-  } on MailProblem {
+  } on MailProblem catch (e) {
+    // The next try begins with a new key.
+    if (e.name == 'microsoft-off') a.keys?.short = '';
     rethrow;
   } on Exception {
     throw const MailProblem('offline');

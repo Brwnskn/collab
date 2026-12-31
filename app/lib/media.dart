@@ -647,9 +647,12 @@ class _EmailToolState extends State<EmailTool> {
 
 /// The user's own inbox, to read. An AI sees an email only when the user adds it to a message.
 class InboxTool extends StatefulWidget {
-  const InboxTool({super.key, required this.account, required this.onAccount, required this.onUse, required this.onReply, required this.onClose, this.line, this.app = microsoftApp});
+  const InboxTool({super.key, required this.account, required this.onAccount, required this.onRenewed, required this.onUse, required this.onReply, required this.onClose, this.line, this.app = microsoftApp});
   final MailAccount? account;
   final ValueChanged<MailAccount?> onAccount;
+
+  /// The same account has a new key from Microsoft, which has to be saved.
+  final ValueChanged<MailAccount> onRenewed;
   final ValueChanged<Attachment> onUse;
   final void Function(String to, String subject) onReply;
   final VoidCallback onClose;
@@ -691,6 +694,7 @@ class _InboxToolState extends State<InboxTool> {
 
   Future<void> _do(Future<void> Function() work) async {
     if (_busy) return;
+    final onRenewed = widget.onRenewed;
     setState(() {
       _busy = true;
       _problem = null;
@@ -700,6 +704,11 @@ class _InboxToolState extends State<InboxTool> {
       await work();
     } on MailProblem catch (e) {
       problem = e.name;
+    }
+    // After every piece of work, also when it failed or the page was closed meanwhile.
+    if (_account case final a? when a.keys?.renewed ?? false) {
+      a.keys!.renewed = false;
+      onRenewed(a);
     }
     if (mounted) {
       setState(() {
@@ -714,8 +723,7 @@ class _InboxToolState extends State<InboxTool> {
         if (!mounted) return;
         _letters = letters;
         // Only a password that works is kept.
-        final now = microsoftRenewed(a);
-        if (_account != now) widget.onAccount(_account = now);
+        if (_account != a) widget.onAccount(_account = a);
         _password.clear();
       });
 
@@ -872,7 +880,6 @@ class _InboxToolState extends State<InboxTool> {
               key: const Key('microsoftAgain'),
               onPressed: () {
                 _address.text = _account!.address;
-                forgetMicrosoft(_account!.address);
                 _microsoft();
               },
               child: Text(t.mailWithMicrosoft),
@@ -883,7 +890,6 @@ class _InboxToolState extends State<InboxTool> {
             onPressed: _busy
                 ? null
                 : () {
-                    forgetMicrosoft(_account!.address);
                     widget.onAccount(null);
                     setState(() {
                       _account = null;

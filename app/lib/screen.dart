@@ -988,6 +988,10 @@ class _MainScreenState extends State<MainScreen> {
       'inbox' => InboxTool(
           account: w.mail,
           onAccount: (a) => w.mail = a,
+          onRenewed: (a) {
+            // Not after the user disconnected it or deleted the account.
+            if (identical(w.mail, a)) w.mail = a;
+          },
           onUse: _use,
           onReply: (to, subject) {
             _answering = (to: to, subject: RegExp(r'^re:', caseSensitive: false).hasMatch(subject) ? subject : 'Re: $subject');

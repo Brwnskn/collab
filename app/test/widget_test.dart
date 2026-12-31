@@ -2399,6 +2399,7 @@ void main() {
           body: InboxTool(
             account: null,
             onAccount: kept.add,
+            onRenewed: (_) {},
             onUse: (_) {},
             onReply: (_, _) {},
             onClose: () {},

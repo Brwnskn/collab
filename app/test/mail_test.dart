@@ -4,6 +4,9 @@ import 'dart:io';
 
 import 'package:collabrater/mail.dart';
 import 'package:collabrater/mail_microsoft.dart';
+import 'package:collabrater/media.dart' show InboxTool;
+import 'package:collabrater/ui.dart' show T;
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -108,21 +111,51 @@ void main() {
     final code = await askMicrosoft(app: 'app-number', client: microsoft);
     expect((code.code, code.page), ('ABCD-EFGH', 'https://www.microsoft.com/link'));
     final me = (await waitForMicrosoft('me@outlook.com', code, stopped: () => false, app: 'app-number', client: microsoft))!;
-    expect((me.password, me.server, me.microsoft), ('long-1', 'outlook.office365.com', true));
-    expect(MailAccount.fromJson(me.toJson()).microsoft, isTrue);
+    expect((me.password, me.server, me.keys!.renewed), ('long-1', 'outlook.office365.com', false));
     expect(await readInbox(me, line: line), hasLength(2));
     expect(asked.where((l) => l.contains('PLAIN')), isEmpty);
 
     // After a new start the long key brings the next one, and the newest long key is kept.
-    forgetMicrosoft('me@outlook.com');
-    expect(await microsoftKey(me, app: 'app-number', client: microsoft), 'short-2');
+    final again = MailAccount.fromJson((jsonDecode(jsonEncode(me.toJson())) as Map).cast());
+    expect(again.keys!.good, isFalse, reason: 'the short key is never saved');
+    expect(await microsoftKey(again.keys!, app: 'app-number', client: microsoft), 'short-2');
     expect(sent.last['refresh_token'], 'long-1');
-    expect(microsoftRenewed(me).password, 'long-2');
-    expect(await microsoftKey(me, app: 'app-number', client: microsoft), 'short-2', reason: 'it is still good, so Microsoft is not asked');
+    expect((again.password, again.keys!.renewed), ('long-2', true));
+    expect(again.toJson()['password'], 'long-2');
+    expect(await microsoftKey(again.keys!, app: 'app-number', client: microsoft), 'short-2', reason: 'it is still good, so Microsoft is not asked');
+    // The same address in another workspace has keys of its own.
+    expect((me.password, me.keys!.short), ('long-1', 'short-1'));
     // The test company only knows the first key, like a mailbox where IMAP is off.
-    await expectLater(readInbox(me, line: line), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-off')));
-    forgetMicrosoft('me@outlook.com');
-    await expectLater(microsoftKey(me, app: 'app-number', client: microsoft), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-again')));
+    await expectLater(readInbox(again, line: line), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-off')));
+    expect(again.keys!.good, isFalse, reason: 'the next try begins with a new key');
+    await expectLater(microsoftKey(again.keys!, app: 'app-number', client: microsoft), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-again')));
+  });
+
+  testWidgets('Outlook: a new key is saved once after any piece of work, also when that work fails', (tester) async {
+    final keys = MicrosoftKeys('old')..take({'access_token': 'short', 'refresh_token': 'new', 'expires_in': 3599});
+    final me = MailAccount.microsoft('me@outlook.com', keys);
+    final saved = <String>[], other = <MailAccount?>[];
+    await tester.pumpWidget(MaterialApp(
+      localizationsDelegates: T.localizationsDelegates,
+      supportedLocales: T.supportedLocales,
+      home: Scaffold(
+        body: InboxTool(
+          account: me,
+          onAccount: other.add,
+          onRenewed: (a) => saved.add(a.password),
+          onUse: (_) {},
+          onReply: (_, _) {},
+          onClose: () {},
+          line: (_) async => throw const SocketException('no internet'),
+        ),
+      ),
+    ));
+    await tester.pumpAndSettle();
+    expect(saved, ['new']);
+    await tester.tap(find.byKey(const Key('mailAgain')));
+    await tester.pumpAndSettle();
+    expect(saved, ['new'], reason: 'nothing is new the second time');
+    expect(other, isEmpty);
   });
 
   test('Outlook: closing the page or saying no ends the wait', () async {

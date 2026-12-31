@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- DRAFT, after ChatGPT's third check: the keys from Microsoft belong to one account in one workspace, not to the whole app, and a new key is saved after every step. NOT run in the app yet.
 - DRAFT: Outlook, Hotmail and work email from Microsoft. The user signs in on Microsoft's own page with a short code (app/lib/mail_microsoft.dart). It needs the number that B² gets when it registers with Microsoft; without it the button is not there. Carl decided Dec 31 that email reading goes in with Outlook and Hotmail. NOT run in the app yet, and not tried with Microsoft.
 - DRAFT, after ChatGPT's second check: a backup now brings back what is scheduled and the finances (they were saved, and never came back; this mistake is also in regions at 6b7207f), changes in them count as something new, and an answer goes to the Reply-To address. NOT run in the app yet.
 - DRAFT, after ChatGPT's check: files in an email open or are saved, older emails can be fetched, older Japanese, Chinese, Korean, Hebrew and Thai letters are read, and a backup to a cloud always has a password. Still missing: Outlook and Hotmail. NOT run in the app yet.

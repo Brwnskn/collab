@@ -19,15 +19,32 @@ class MicrosoftCode {
   final Duration every, lasts;
 }
 
-/// A key for about an hour, and the long one that brings the next key.
-class _Key {
-  const _Key(this.short, this.long, this.until);
-  final String short, long;
-  final DateTime until;
-}
+/// What one account may use: a key for about an hour, and the long one that brings the next key.
+class MicrosoftKeys {
+  MicrosoftKeys(this.long, {this.short = '', this.until});
+  String long;
 
-/// The keys of now, by address. They are only in memory.
-final _keys = <String, _Key>{};
+  /// Only in memory.
+  String short;
+  DateTime? until;
+
+  /// The long key is a new one and has to be saved.
+  bool renewed = false;
+
+  bool get good => short.isNotEmpty && until != null && DateTime.now().isBefore(until!);
+
+  /// Takes the keys of an answer. False if there are none in it.
+  bool take(Map<String, dynamic> answer) {
+    final next = answer['access_token'], later = answer['refresh_token'] ?? long;
+    if (next is! String || later is! String || later.isEmpty) return false;
+    renewed |= long.isNotEmpty && later != long;
+    short = next;
+    long = later;
+    // A minute early, so that no key ends on the way.
+    until = DateTime.now().add(Duration(seconds: (int.tryParse('${answer['expires_in']}') ?? 3600) - 60));
+    return true;
+  }
+}
 
 Future<Map<String, dynamic>> _ask(String what, Map<String, String> words, http.Client client) async {
   final http.Response answer;
@@ -50,15 +67,6 @@ Future<T> _with<T>(http.Client? client, Future<T> Function(http.Client) work) as
   } finally {
     if (client == null) own.close();
   }
-}
-
-/// Keeps the keys of an answer. Null if there are none in it.
-_Key? _keep(String address, Map<String, dynamic> answer, {String long = ''}) {
-  final short = answer['access_token'], next = answer['refresh_token'] ?? long;
-  if (short is! String || next is! String || next.isEmpty) return null;
-  final seconds = int.tryParse('${answer['expires_in']}') ?? 3600;
-  // A minute early, so that no key ends on the way.
-  return _keys[address.toLowerCase()] = _Key(short, next, DateTime.now().add(Duration(seconds: seconds - 60)));
 }
 
 /// The first step: a code for the user.
@@ -91,7 +99,8 @@ Future<MailAccount?> waitForMicrosoft(String address, MicrosoftCode code, {requi
           continue;
         }
         if (stopped()) return null;
-        if (_keep(address, a) case final key?) return MailAccount(address, key.long, microsoftServer, microsoft: true);
+        final keys = MicrosoftKeys('');
+        if (keys.take(a)) return MailAccount.microsoft(address, keys);
         if (a['error'] == 'slow_down') {
           every += const Duration(seconds: 5);
         } else if (a['error'] != 'authorization_pending') {
@@ -102,22 +111,12 @@ Future<MailAccount?> waitForMicrosoft(String address, MicrosoftCode code, {requi
     });
 
 /// The key for the mail server. The long key brings a new one when the last has ended.
-Future<String> microsoftKey(MailAccount a, {String app = microsoftApp, http.Client? client}) async {
-  final here = _keys[a.address.toLowerCase()];
-  if (here != null && DateTime.now().isBefore(here.until)) return here.short;
+Future<String> microsoftKey(MicrosoftKeys keys, {String app = microsoftApp, http.Client? client}) async {
+  if (keys.good) return keys.short;
   return _with(client, (c) async {
-    final long = here?.long ?? a.password;
-    final answer = await _ask('token', {'grant_type': 'refresh_token', 'client_id': app, 'refresh_token': long, 'scope': _wanted}, c);
-    if (_keep(a.address, answer, long: long) case final key?) return key.short;
+    final answer = await _ask('token', {'grant_type': 'refresh_token', 'client_id': app, 'refresh_token': keys.long, 'scope': _wanted}, c);
+    if (keys.take(answer)) return keys.short;
     // Microsoft wants the user to sign in again, for example after a new password.
     throw MailProblem(const {'invalid_grant', 'interaction_required', 'consent_required'}.contains(answer['error']) ? 'microsoft-again' : 'offline');
   });
 }
-
-/// The account with its newest long key, or the same account when nothing changed.
-MailAccount microsoftRenewed(MailAccount a) {
-  final long = _keys[a.address.toLowerCase()]?.long;
-  return !a.microsoft || long == null || long == a.password ? a : MailAccount(a.address, long, a.server, microsoft: true);
-}
-
-void forgetMicrosoft(String address) => _keys.remove(address.toLowerCase());
