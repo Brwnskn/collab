@@ -524,7 +524,7 @@
 536|Tämä video on yli 14 Mt. Valitse lyhyempi tai leikkaa sitä ensin videoeditorissa.
 537|Oikeudelliset tiedot
 538|CollabRateria ylläpitää B².
-540|Tämä aloittaa sähköpostin omalla tililläsi. Tarkistat ja lähetät sen siellä. CollabRater ei koskaan näe postilaatikkoasi.
+540|Tämä aloittaa sähköpostin omalla tililläsi. Tarkistat ja lähetät sen siellä.
 541|Vastaanottaja
 542|Aihe
 543|Viesti
@@ -689,3 +689,27 @@
 694|Ääntä ei voitu ladata: {language}.
 695|Ääni, {language}, on {all} Mt. Ladataanko se nyt?
 696|CollabRater ei avaa aikuisviihdesivustoja.
+697|Lukitse varmuuskopiot salasanalla
+698|Ilman salasanaa kuka tahansa, jolla on tiedosto, voi lukea sen.
+699|Lue sähköpostini
+700|Sovellussalasana
+701|Sähköpostipalvelin
+702|Anna sähköpostiosoitteesi ja sovellussalasana, ei tavallista salasanaasi. Gmailissa, Yahoossa ja iCloudissa voit luoda sen tilisi suojausasetuksissa.
+703|Outlookia ja Hotmailia ei voi vielä lukea täällä, koska Microsoft vaatii oman kirjautumisensa.
+704|Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi.
+705|Osoitetta tai sovellussalasanaa ei hyväksytty.
+706|Sähköpostiisi ei saada yhteyttä. Tarkista internetyhteys ja sähköpostipalvelin.
+707|Täällä ei ole sähköposteja.
+708|Vastaa
+709|Tarkista uudelleen
+710|Katkaise tämän sähköpostin yhteys
+711|Näytä vanhemmat sähköpostit
+712|Tämä sähköposti on liian suuri sovellukselle. Sen loppu puuttuu täältä.
+713|Kirjaudu Microsoftilla
+714|Outlookia, Hotmailia ja Microsoftin työsähköpostia varten anna osoitteesi ja napauta Kirjaudu Microsoftilla. Et tarvitse siihen sovellussalasanaa.
+715|Kopioi tämä koodi ja avaa Microsoftin sivu. Liitä koodi sinne ja kirjaudu sisään. Palaa sitten tänne.
+716|Avaa Microsoftin sivu
+717|Eikö Microsoft avaa postilaatikkoasi? Avaa outlook.comissa Asetukset, Sähköposti, Edelleenlähetys ja IMAP ja ota IMAP käyttöön. Yritä sitten uudelleen.
+718|Microsoft ei kirjannut sinua sisään. Kirjaudu siellä uudelleen.
+719|Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
+720|Yksi ilmainen avain riittää alkuun. Valitse tekoäly, seuraa vaiheita ja kysy sitten ensimmäinen kysymyksesi.

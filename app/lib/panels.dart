@@ -23,6 +23,7 @@ import 'speech.dart';
 import 'ui.dart';
 import 'voice.dart' show talkTimes;
 import 'windows.dart';
+import 'vault.dart' show Vault;
 import 'workspace.dart';
 
 // --- Choosing AIs ---
@@ -764,6 +765,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                   if (context.mounted) set(() {});
                 }));
               }),
+              toggle(t.lockBackups, s.lockBackups, w.lockBackups, note: t.backupOpen),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () => makeBackup(context, w), child: Text(t.backUp)),
                 OutlinedButton(key: const Key('cloudBackup'), onPressed: () => makeBackup(context, w, note: '${t.cloudNote}\n\n${t.backupNote}'), child: Text(t.cloudBackup)),
@@ -798,9 +800,15 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
 
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
-  final password = await askText(context, t.backUp, secret: true, note: [t.noBackups, note ?? t.backupNote, if (w.settings.autoBackup) t.autoNote].join('\n\n'));
-  if (password == null || password.length < 8) {
-    if (password != null && context.mounted) tell(context, t.passwordShort);
+  String? password;
+  // A backup that goes to a cloud always has a password. On the device the user decides.
+  if (w.settings.lockBackups || note != null) {
+    password = await askText(context, t.backUp, secret: true, note: [t.noBackups, note ?? t.backupNote, if (w.settings.autoBackup && w.settings.lockBackups) t.autoNote].join('\n\n'));
+    if (password == null || password.length < 8) {
+      if (password != null && context.mounted) tell(context, t.passwordShort);
+      return;
+    }
+  } else if (!await confirm(context, '${t.noBackups}\n\n${t.backupOpen}', t.backUp)) {
     return;
   }
   final text = await w.backup(password);
@@ -841,10 +849,12 @@ Future<void> bringBack(BuildContext context, Workspace w) async {
       // Android does not know this kind of file, so there every file can be picked.
       acceptedTypeGroups: onPhone ? const [] : const [XTypeGroup(label: 'CollabRater', extensions: ['collabrater'])]);
   if (file == null || !context.mounted) return;
-  final password = await askText(context, t.restore, secret: true, note: t.restoreNote, button: t.restore);
-  if (password == null) return;
   try {
-    final n = await w.restoreBackup(await file.readAsString(), password);
+    final text = await file.readAsString();
+    if (!context.mounted) return;
+    final password = Vault.hasLock(text) ? await askText(context, t.restore, secret: true, note: t.restoreNote, button: t.restore) : '';
+    if (password == null) return;
+    final n = await w.restoreBackup(text, password);
     if (context.mounted) tell(context, t.restored('$n'));
   } catch (_) {
     if (context.mounted) tell(context, t.restoreFailed);

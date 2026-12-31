@@ -85,12 +85,8 @@ void main() {
     await press(tester, find.byKey(const Key('agreeTerms')));
     await waitFor(tester, find.byKey(const Key('setupNext')));
     await picture(tester, '8-setup-1');
-    await press(tester, find.byKey(const Key('setupNext')));
-    await picture(tester, '8-setup-2');
     w.setPlace('us');
     await tester.pump(const Duration(milliseconds: 300));
-    await press(tester, find.byKey(const Key('setupNext')));
-    await picture(tester, '8-setup-3');
     await press(tester, find.byKey(const Key('get-gemini')));
     await picture(tester, '8-setup-4');
     await press(tester, find.byKey(const Key('yes')));

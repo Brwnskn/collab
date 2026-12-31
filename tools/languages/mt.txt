@@ -524,7 +524,7 @@
 536|Dan il-vidjow huwa akbar minn 14 MB. Agħżel wieħed iqsar, jew l-ewwel aqtgħu fl-editur tal-vidjow.
 537|Avviż legali
 538|CollabRater jitmexxa minn B².
-540|Hawn tibda email fil-kont tiegħek stess. Tiċċekkjaha u tibgħatha minn hemm. CollabRater qatt ma jara l-inbox tiegħek.
+540|Hawn tibda email fil-kont tiegħek stess. Tiċċekkjaha u tibgħatha minn hemm.
 541|Lil
 542|Suġġett
 543|Messaġġ
@@ -689,3 +689,27 @@
 694|Il-vuċi ma setgħetx titniżżel: {language}.
 695|Il-vuċi għal {language} hija {all} MB. Tniżżilha issa?
 696|CollabRater ma jiftaħx siti għall-adulti.
+697|Illokkja l-backups b’password
+698|Mingħajr password, kull min għandu l-fajl jista’ jaqrah.
+699|Aqra l-emails tiegħi
+700|Password tal-app
+701|Server tal-posta
+702|Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password normali tiegħek. Gmail, Yahoo u iCloud iħalluk toħloq waħda fis-settings tas-sigurtà tal-kont tiegħek.
+703|Outlook u Hotmail għadhom ma jistgħux jinqraw hawn, għax Microsoft trid is-sign-in tagħha stess.
+704|L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek.
+705|L-indirizz jew il-password tal-app ma ġewx aċċettati.
+706|L-email tiegħek ma tistax tintlaħaq. Iċċekkja l-konnessjoni tal-internet u s-server tal-posta.
+707|M’hawnx emails hawn.
+708|Irrispondi
+709|Erġa’ ċċekkja
+710|Aqta’ din l-email
+711|Uri emails eqdem
+712|Din l-email hija kbira wisq għall-app. It-tmiem tagħha hu nieqes hawn.
+713|Idħol b’Microsoft
+714|Għal Outlook, Hotmail u l-email tax-xogħol minn Microsoft, daħħal l-indirizz tiegħek u taptap fuq Idħol b’Microsoft. M’għandekx bżonn password tal-app għal dan.
+715|Ikkopja dan il-kodiċi u iftaħ il-paġna ta’ Microsoft. Waħħal il-kodiċi hemm u idħol. Imbagħad erġa’ lura hawn.
+716|Iftaħ il-paġna ta’ Microsoft
+717|Microsoft mhix tiftaħ il-kaxxa tal-posta tiegħek? Fuq outlook.com, iftaħ Settings, Mail, Forwarding u IMAP, u ixgħel IMAP. Imbagħad erġa’ pprova.
+718|Microsoft ma daħħlitekx. Jekk jogħġbok erġa’ idħol hemm.
+719|B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.
+720|Ċavetta waħda b’xejn hija biżżejjed biex tibda. Agħżel IA, segwi l-passi, imbagħad staqsi l-ewwel mistoqsija tiegħek.

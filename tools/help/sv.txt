@@ -37,12 +37,12 @@ Alla rättningar kommer samtidigt, efter testveckan.
 3. Öppna CollabRater. Startsidan visas medan appen laddas, sedan kan du logga in.
 CollabRater fungerar på Windows och på Android 9 eller senare.
 ## Skapa ditt konto
-1. Välj Skapa konto.
-2. Välj månaden och året då du föddes, markera rutan som säger att du är 18 år eller äldre och tryck på Fortsätt. Ditt födelsedatum sparas inte.
+1. Skriv din e-postadress. Vi skickar dig en kod med 6 siffror.
+2. Välj månaden och året då du föddes, markera rutan som säger att du är 18 år eller äldre och tryck på Skapa konto. Ditt födelsedatum sparas inte.
 3. Läs säkerhetsinformationen och godkänn den.
-4. Skriv din e-postadress. Vi skickar dig en kod med 6 siffror.
-5. Skriv koden. Den gäller i 10 minuter.
-6. Läs användarvillkoren och integritetsförklaringen, markera rutan och tryck på Godkänn och fortsätt. Vill du läsa dem igen senare öppnar du Inställningar och letar upp Säkerhet.
+4. Skriv koden. Den gäller i 10 minuter.
+5. Läs användarvillkoren och integritetsförklaringen, markera rutan och tryck på Godkänn och fortsätt. Vill du läsa dem igen senare öppnar du Inställningar och letar upp Säkerhet.
+6. En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.
 Du behöver inte komma ihåg något lösenord. Dagar med mycket tryck kan nya personer få vänta på sin tur. Vi mejlar dig när det är din.
 ## Logga in på en annan enhet
 Installera CollabRater där, välj Jag har redan ett konto och skriv samma e-postadress. Ditt abonnemang följer med dig. Dina chattar och dokument gör det inte, för de stannar på enheten där du skapade dem. Vill du flytta dem använder du Säkerhetskopiera på den gamla enheten och Återställ på den nya.
@@ -372,7 +372,12 @@ AI:erna läser bara orden i den filen. De kan inte leta i ditt konto eller ändr
 3. Tryck på Min e-postapp, Gmail eller Outlook. Där öppnas ett nytt e-postmeddelande med dina ord.
 4. Kontrollera det och skicka det där.
 Vill du mejla färdigt arbete trycker du på nedladdningspilen bredvid och sedan på Skicka med e-post. I redigeraren finns det i menyn med tre prickar. Långt arbete kopieras, så klistra in det i e-posten. Vill du skicka det som Word- eller PDF-fil sparar du filen först och bifogar den i din e-post.
-CollabRater loggar aldrig in i din e-post och ser aldrig din inkorg. AI:erna kan inte läsa eller skicka e-post.
+## Läs min e-post
+Öppna menyn, tryck på Verktyg och sedan på E-post → Läs min e-post.
+Skriv din e-postadress och ett applösenord, inte ditt vanliga lösenord. Gmail, Yahoo och iCloud låter dig skapa ett i kontots säkerhetsinställningar. För Outlook, Hotmail och jobbmejl från Microsoft skriver du din adress och trycker på Logga in med Microsoft. Du behöver inget applösenord för det.
+Öppnar Microsoft inte din inkorg? På outlook.com öppnar du Inställningar, E-post, Vidarebefordran och IMAP och slår på IMAP. Försök sedan igen.
+Tryck på en fil i ett mejl för att öppna den. Därifrån kan du lägga till den i ditt meddelande eller spara den. En fil som appen inte kan visa sparas på din enhet.
+Din enhet pratar direkt med ditt e-postföretag, och B² ser inget av det. Lösenordet stannar låst på den här enheten och finns inte i någon säkerhetskopia. AI:erna ser ett mejl bara när du lägger till det i ett meddelande. Att läsa här ändrar inget i din brevlåda. Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.
 
 # Arbeta med kod
 ## Be om kod
@@ -407,6 +412,7 @@ Dina chattar, privata samtal, botar, dokument och nycklar ligger låsta på den 
 3. Spara filen på ett säkert ställe, inte på den här enheten.
 Ett förlorat lösenord till en säkerhetskopia går inte att få tillbaka. Dina AI-nycklar finns inte i säkerhetskopian. Det gör privata samtal, botar och färdigt arbete. Appen påminner dig en gång om dagen om det finns något nytt att kopiera.
 Efter varje samtal gör appen själv en säkerhetskopia och låser den med lösenordet för kopian. Det är en enda fil på den här enheten, i Downloads/CollabRater/Backups, och varje ny ersätter den förra. Om det inte finns tillräckligt med plats blir den förra kvar. Blir du av med enheten försvinner filen också, så ha en kopia någon annanstans.
+Du bestämmer om en säkerhetskopia behöver ett lösenord: slå på eller av Lås säkerhetskopior med lösenord i Inställningar. Utan det kan alla som har filen läsa den. Appen packar själv ihop det den sparar, som en ZIP-fil, och inget i det ändras. En säkerhetskopia till ditt moln har alltid ett lösenord.
 ## Säkerhetskopiera till din egen molnlagring
 En säkerhetskopia som bara finns på telefonen försvinner med telefonen. Öppna Inställningar, leta upp Integritet och data och tryck på Säkerhetskopia i mitt moln. CollabRater låser först filen med ditt lösenord. Sedan frågar telefonen var den ska läggas. Välj Google Drive, OneDrive eller en annan lagringsapp som du har på telefonen.
 Det företaget sköter lagringen, enligt sina egna villkor och priser. B² har ingen kopia och kan inte öppna filen. Vill du hämta tillbaka den trycker du på Återställ och väljer filen på samma ställe.

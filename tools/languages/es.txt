@@ -528,7 +528,7 @@
 536|Este vídeo supera los 14 MB. Elige uno más corto o córtalo antes en el editor de vídeo.
 537|Aviso legal
 538|CollabRater está gestionado por B².
-540|Esto empieza un correo en tu propia cuenta. Lo revisas y lo envías allí. CollabRater nunca ve tu bandeja de entrada.
+540|Esto empieza un correo en tu propia cuenta. Lo revisas y lo envías allí.
 541|Para
 542|Asunto
 543|Mensaje
@@ -693,3 +693,27 @@
 694|No se pudo descargar la voz para {language}.
 695|La voz para {language} ocupa {all} MB. ¿Descargarla ahora?
 696|CollabRater no abre sitios para adultos.
+697|Bloquear las copias con contraseña
+698|Sin contraseña, cualquiera que tenga el archivo puede leerlo.
+699|Leer mi correo
+700|Contraseña de aplicación
+701|Servidor de correo
+702|Escribe tu dirección de correo y una contraseña de aplicación, no tu contraseña normal. Gmail, Yahoo e iCloud te dejan crear una en los ajustes de seguridad de tu cuenta.
+703|Outlook y Hotmail aún no se pueden leer aquí, porque Microsoft exige su propio inicio de sesión.
+704|Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón.
+705|No se aceptó la dirección o la contraseña de aplicación.
+706|No se puede acceder a tu correo. Comprueba tu conexión a internet y el servidor de correo.
+707|No hay correos aquí.
+708|Responder
+709|Comprobar de nuevo
+710|Desconectar este correo
+711|Mostrar correos más antiguos
+712|Este correo es demasiado grande para la app. Aquí falta el final.
+713|Iniciar sesión con Microsoft
+714|Para Outlook, Hotmail y el correo de trabajo de Microsoft, escribe tu dirección y toca Iniciar sesión con Microsoft. Para eso no necesitas contraseña de aplicación.
+715|Copia este código y abre la página de Microsoft. Pega allí el código e inicia sesión. Después vuelve aquí.
+716|Abrir la página de Microsoft
+717|¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.
+718|Microsoft no inició tu sesión. Vuelve a iniciar sesión allí.
+719|Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
+720|Una clave gratis basta para empezar. Elige una IA, sigue los pasos y haz tu primera pregunta.

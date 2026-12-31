@@ -37,12 +37,12 @@ Vsi popravki pridejo skupaj po tednu preizkusa.
 3. Odpri CollabRater. Med nalaganjem vidiš začetno stran, nato se lahko prijaviš.
 CollabRater deluje v sistemu Windows in v Androidu 9 ali novejšem.
 ## Ustvari svoj račun
-1. Izberi Ustvari račun.
-2. Izberi mesec in leto rojstva, označi polje, ki pravi, da imaš 18 let ali več, in tapni Nadaljuj. Tvoj datum rojstva se ne shrani.
+1. Vpiši svoj e-naslov. Pošljemo ti 6-mestno kodo.
+2. Izberi mesec in leto rojstva, označi polje, ki pravi, da imaš 18 let ali več, in tapni Ustvari račun. Tvoj datum rojstva se ne shrani.
 3. Preberi varnostno obvestilo in se z njim strinjaj.
-4. Vpiši svoj e-naslov. Pošljemo ti 6-mestno kodo.
-5. Vpiši kodo. Velja 10 minut.
-6. Preberi pogoje uporabe in izjavo o zasebnosti, označi polje in tapni Strinjam se in nadaljuj. Če ju želiš pozneje znova prebrati, odpri Nastavitve in poišči Varnost.
+4. Vpiši kodo. Velja 10 minut.
+5. Preberi pogoje uporabe in izjavo o zasebnosti, označi polje in tapni Strinjam se in nadaljuj. Če ju želiš pozneje znova prebrati, odpri Nastavitve in poišči Varnost.
+6. Za začetek zadostuje en brezplačen ključ. Izberi UI, sledi korakom in nato postavi svoje prvo vprašanje.
 Gesla si ni treba zapomniti. Ob dneh z veliko prijavami bodo novi uporabniki morda čakali na vrsto. Ko prideš na vrsto, ti pišemo po e-pošti.
 ## Prijava v drugi napravi
 Tam namesti CollabRater, izberi Račun že imam in vpiši isti e-naslov. Tvoj paket gre s tabo. Tvoji klepeti in dokumenti ne gredo, ker ostanejo v napravi, v kateri so nastali. Če jih želiš prenesti, v stari napravi uporabi Varnostno kopiraj, v novi pa Obnovi.
@@ -372,7 +372,12 @@ UI berejo samo besede iz te datoteke. Po tvojem računu ne morejo brskati niti v
 3. Tapni Moja aplikacija za e-pošto, Gmail ali Outlook. Tam se odpre novo e-sporočilo s tvojimi besedami.
 4. Preglej ga in ga pošlji od tam.
 Če želiš po e-pošti poslati končano delo, tapni puščico za prenos ob njem in nato Pošlji po e-pošti. V urejevalniku je to v meniju s tremi pikami. Dolgo delo se kopira, zato ga prilepi v e-sporočilo. Če ga želiš poslati kot datoteko Word ali PDF, najprej shrani datoteko in jo nato priloži e-sporočilu.
-CollabRater se nikoli ne prijavi v tvojo e-pošto in nikoli ne vidi tvojega nabiralnika. UI ne morejo brati ali pošiljati e-pošte.
+## Beri mojo e-pošto
+Odpri meni, tapni Orodja in nato E-pošta → Beri mojo e-pošto.
+Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa. Za Outlook, Hotmail in službeno e-pošto Microsofta vnesi svoj naslov in tapni Prijava z Microsoftom. Gesla za aplikacijo za to ne potrebuješ.
+Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.
+Tapni datoteko v e-pošti, da jo odpreš. Od tam jo lahko dodaš svojemu sporočilu ali shraniš. Datoteka, ki je aplikacija ne more prikazati, se shrani v tvojo napravo.
+Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar. Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
 
 # Delo s kodo
 ## Prosi za kodo
@@ -407,6 +412,7 @@ Tvoji klepeti, zasebni pogovori, boti, dokumenti in ključi ostanejo zaklenjeni 
 3. Datoteko shrani na varno mesto, stran od te naprave.
 Izgubljenega gesla varnostne kopije ni mogoče obnoviti. Tvojih ključev UI ni v kopiji. Zasebni pogovori, boti in končano delo so. Aplikacija te enkrat na dan opomni, če je kaj novega za kopiranje.
 Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.
+Ti odločaš, ali varnostna kopija potrebuje geslo: v Nastavitvah vklopi ali izklopi Zakleni varnostne kopije z geslom. Brez njega lahko datoteko prebere vsak, ki jo ima. Aplikacija sama stisne, kar shrani, kot datoteko ZIP, in nič v njej se ne spremeni. Varnostna kopija v tvojem oblaku ima vedno geslo.
 ## Varnostna kopija v tvojem lastnem oblaku
 Kopija, ki je samo v telefonu, se izgubi skupaj s telefonom. Odpri Nastavitve, poišči Zasebnost in podatki in tapni Varnostna kopija v mojem oblaku. CollabRater najprej zaklene datoteko s tvojim geslom. Nato telefon vpraša, kam naj jo shrani. Izberi Google Drive, OneDrive ali drugo aplikacijo za shranjevanje, ki jo imaš v telefonu.
 Shrambo vodi tisto podjetje po svojih pogojih in cenah. B² ne hrani kopije in datoteke ne more odpreti. Če jo želiš vrniti, tapni Obnovi in izberi datoteko na istem mestu.

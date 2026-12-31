@@ -50,6 +50,8 @@ Az üzenetekben fenyegetést, gyermekek bántalmazását, életveszélyt és arr
 Ha gépelés helyett beszélsz, a hangod szöveggé alakul. Androidon ezt maga a CollabRater végzi az eszközödön, és a hang soha nem hagyja el azt. Más eszközökön a gyártó szolgáltatása végzi, például a Microsofté vagy az Apple-é, és elküldheti a hangot annak a cégnek. Amikor a CollabRater a saját hangján olvas fel válaszokat, a hang az eszközödön készül. Soha nem vesszük fel és nem őrizzük meg a hangodat.
 ## Videóhívások
 A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n.
+## E-mailjeim olvasása
+Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban. A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
 ## Felhőtárhely
 Ha felhőszolgáltatásba mentesz biztonsági másolatot, a tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A fájlt a jelszavaddal zároljuk, mielőtt elhagyja az alkalmazást.
 ## A lehetőségeid

@@ -37,12 +37,12 @@ Alle rettelser kommer samlet efter testugen.
 3. Åbn CollabRater. Startsiden vises, mens appen indlæses, og så kan du logge ind.
 CollabRater virker på Windows og på Android 9 eller nyere.
 ## Opret din konto
-1. Vælg Opret konto.
-2. Vælg den måned og det år, du er født, sæt kryds i feltet om, at du er 18 år eller ældre, og tryk på Fortsæt. Din fødselsdato gemmes ikke.
+1. Skriv din e-mail. Vi sender dig en kode på 6 cifre.
+2. Vælg den måned og det år, du er født, sæt kryds i feltet om, at du er 18 år eller ældre, og tryk på Opret konto. Din fødselsdato gemmes ikke.
 3. Læs sikkerhedsoplysningerne, og accepter dem.
-4. Skriv din e-mail. Vi sender dig en kode på 6 cifre.
-5. Skriv koden. Den virker i 10 minutter.
-6. Læs vilkårene for brug og privatlivserklæringen, sæt kryds i feltet, og tryk på Accepter og fortsæt. Vil du læse dem igen senere, så åbn Indstillinger, og find Sikkerhed.
+4. Skriv koden. Den virker i 10 minutter.
+5. Læs vilkårene for brug og privatlivserklæringen, sæt kryds i feltet, og tryk på Accepter og fortsæt. Vil du læse dem igen senere, så åbn Indstillinger, og find Sikkerhed.
+6. Én gratis nøgle er nok til at begynde. Vælg en AI, følg trinnene, og stil så dit første spørgsmål.
 Der er ingen adgangskode at huske. På travle dage kan nye brugere komme til at vente på deres tur, og vi sender dig en e-mail, når det er din.
 ## Log ind på en anden enhed
 Installer CollabRater dér, vælg Jeg har allerede en konto, og skriv den samme e-mail. Dit abonnement følger med dig. Det gør dine chats og dokumenter ikke, for de bliver på den enhed, hvor du lavede dem. Vil du flytte dem, så brug Sikkerhedskopiér på den gamle enhed og Gendan på den nye.
@@ -372,7 +372,12 @@ AI’erne læser kun ordene i den fil. De kan ikke se din konto igennem eller æ
 3. Tryk på Min e-mailapp, Gmail eller Outlook. Dér åbner en ny e-mail med dine ord i.
 4. Tjek den, og send den dér.
 Vil du sende færdigt arbejde med e-mail, så tryk på downloadpilen ved siden af det og derefter på Send med e-mail. I editoren er det i menuen med de tre prikker. Langt arbejde bliver kopieret, så sæt det ind i e-mailen. Vil du sende det som en Word- eller PDF-fil, så gem filen først, og vedhæft den i din e-mail.
-CollabRater logger aldrig ind på din e-mail og ser aldrig din indbakke. AI’erne kan ikke læse eller sende e-mail.
+## Læs mine e-mails
+Åbn menuen, tryk på Værktøjer og derefter på E-mail → Læs mine e-mails.
+Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. Gmail, Yahoo og iCloud lader dig lave en i kontoens sikkerhedsindstillinger. Til Outlook, Hotmail og arbejdsmail fra Microsoft skal du indtaste din adresse og trykke på Log ind med Microsoft. Du behøver ingen app-adgangskode til det.
+Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.
+Tryk på en fil i en e-mail for at åbne den. Derfra kan du føje den til din besked eller gemme den. En fil, som appen ikke kan vise, gemmes på din enhed.
+Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse. Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.
 
 # Arbejd med kode
 ## Bed om kode
@@ -407,6 +412,7 @@ Dine chats, private samtaler, botter, dokumenter og nøgler ligger låst på den
 3. Gem filen et sikkert sted, væk fra denne enhed.
 En mistet adgangskode til en sikkerhedskopi kan ikke genskabes. Dine AI-nøgler er ikke med i sikkerhedskopien. Det er private samtaler, botter og færdigt arbejde. Appen minder dig om det én gang om dagen, hvis der er noget nyt at sikkerhedskopiere.
 Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted.
+Du bestemmer, om en sikkerhedskopi skal have en adgangskode: slå Lås sikkerhedskopier med en adgangskode til eller fra i Indstillinger. Uden den kan alle, der har filen, læse den. Appen pakker selv det, den gemmer, mindre, som en ZIP-fil, og intet i det ændres. En sikkerhedskopi til din sky har altid en adgangskode.
 ## Sikkerhedskopi i din egen sky
 En sikkerhedskopi, der kun ligger på din telefon, forsvinder sammen med telefonen. Åbn Indstillinger, find Privatliv og data, og tryk på Sikkerhedskopi i min sky. CollabRater låser først filen med din adgangskode. Så spørger telefonen, hvor den skal lægges. Vælg Google Drive, OneDrive eller en anden lagringsapp, som du har på telefonen.
 Det firma står for lagringen efter sine egne vilkår og priser. B² gemmer ingen kopi og kan ikke åbne filen. Vil du hente den tilbage, så tryk på Gendan, og vælg filen samme sted.

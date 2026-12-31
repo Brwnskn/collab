@@ -633,7 +633,7 @@
 536|Cette vidéo dépasse 14 Mo. Choisis-en une plus courte, ou coupe-la d’abord dans l’éditeur vidéo.
 537|Mentions légales
 538|CollabRater est exploité par B².
-540|Ceci commence un e-mail dans ton propre compte. Tu le vérifies et tu l’envoies là-bas. CollabRater ne voit jamais ta boîte de réception.
+540|Ceci commence un e-mail dans ton propre compte. Tu le vérifies et tu l’envoies là-bas.
 541|À
 542|Objet
 543|Message
@@ -707,3 +707,27 @@
 694|La voix pour {language} n’a pas pu être téléchargée.
 695|La voix pour {language} pèse {all} Mo. La télécharger maintenant ?
 696|CollabRater n’ouvre pas les sites pour adultes.
+697|Verrouiller les sauvegardes par mot de passe
+698|Sans mot de passe, toute personne qui a le fichier peut le lire.
+699|Lire mes e-mails
+700|Mot de passe d’application
+701|Serveur de messagerie
+702|Saisis ton adresse e-mail et un mot de passe d’application, pas ton mot de passe habituel. Gmail, Yahoo et iCloud te permettent d’en créer un dans les réglages de sécurité de ton compte.
+703|Outlook et Hotmail ne peuvent pas encore être lus ici, car Microsoft exige sa propre connexion.
+704|Ton appareil parle directement à ton fournisseur d’e-mail, et B² n’en voit rien. Le mot de passe reste verrouillé sur cet appareil et n’est dans aucune sauvegarde. Les IA ne voient un e-mail que si tu l’ajoutes à un message. Lire ici ne change rien dans ta boîte.
+705|L’adresse ou le mot de passe d’application n’a pas été accepté.
+706|Impossible d’accéder à tes e-mails. Vérifie ta connexion internet et le serveur de messagerie.
+707|Il n’y a pas d’e-mail ici.
+708|Répondre
+709|Vérifier à nouveau
+710|Déconnecter cet e-mail
+711|Afficher les e-mails plus anciens
+712|Cet e-mail est trop volumineux pour l’application. La fin manque ici.
+713|Se connecter avec Microsoft
+714|Pour Outlook, Hotmail et la messagerie professionnelle de Microsoft, saisis ton adresse et touche Se connecter avec Microsoft. Aucun mot de passe d’application n’est nécessaire.
+715|Copie ce code et ouvre la page de Microsoft. Colles-y le code et connecte-toi. Reviens ensuite ici.
+716|Ouvrir la page de Microsoft
+717|Microsoft n’ouvre pas ta boîte ? Sur outlook.com, ouvre Paramètres, Courrier, Transfert et IMAP, puis active IMAP. Réessaie ensuite.
+718|Microsoft ne t’a pas connecté. Connecte-toi là-bas à nouveau.
+719|Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.
+720|Une clé gratuite suffit pour commencer. Choisis une IA, suis les étapes, puis pose ta première question.

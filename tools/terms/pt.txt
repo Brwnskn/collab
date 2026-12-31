@@ -50,6 +50,8 @@ As mensagens são verificadas à procura de ameaças, danos a crianças, perigo 
 Se falares em vez de escreveres, a tua voz é transformada em texto. No Android, é o próprio CollabRater que o faz no teu dispositivo, e o som nunca sai dele. Noutros dispositivos, é o serviço do fabricante que o faz, como a Microsoft ou a Apple, e pode enviar o som para essa empresa. Quando o CollabRater lê respostas com a sua própria voz, o som é criado no teu dispositivo. Nunca gravamos nem guardamos a tua voz.
 ## Videochamadas
 Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B².
+## Ler o meu email
+O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio. Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
 ## Armazenamento na nuvem
 Se guardares uma cópia de segurança num serviço na nuvem, essa empresa gere o armazenamento segundo os seus próprios termos e preços. O ficheiro é bloqueado com a tua palavra-passe antes de sair da app.
 ## As tuas escolhas

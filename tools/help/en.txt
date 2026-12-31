@@ -38,12 +38,12 @@ Fixes come all together after the test week.
 CollabRater runs on Windows and on Android 9 or newer.
 ! Install in three steps: Three small screens side by side. First, a store page with the CollabRater logo and an Install button circled. Second, a progress ring. Third, the CollabRater opening page with its loading bar.
 ## Create your account
-1. Choose Create account.
-2. Choose the month and year you were born, tick the box that says you are 18 or older, and tap Continue. Your birth date is not saved.
+1. Enter your email. We send you a 6-digit code.
+2. Choose the month and year you were born, tick the box that says you are 18 or older, and tap Create account. Your birth date is not saved.
 3. Read the safety notice and agree to it.
-4. Enter your email. We send you a 6-digit code.
-5. Enter the code. It works for 10 minutes.
-6. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
+4. Enter the code. It works for 10 minutes.
+5. Read the terms of use and the privacy statement, tick the box and tap Agree and continue. To read them again later, open Settings and find Safety.
+6. One free key is enough to start. Pick an AI, follow the steps, then ask your first question.
 There is no password to remember. On busy days new people may wait their turn, and we email you when it’s yours.
 ! Signing up: An envelope opening to show a 6-digit code, with an arrow to a phone where the code is being typed in.
 ## Sign in on another device
@@ -385,7 +385,12 @@ The AIs read the words in that file only. They can't look through your account o
 3. Tap My email app, Gmail or Outlook. A new email opens there with your words in it.
 4. Check it and send it there.
 To email finished work, tap the download arrow beside it, then Send by email. In the editor it is in the three-dot menu. Long work is copied, so paste it into the email. To send it as a Word or PDF file, save the file first and attach it in your email.
-CollabRater never signs in to your email and never sees your inbox. The AIs can't read or send email.
+## Read my email
+Open the menu, tap Attachments, then Email → Read my email.
+Enter your email address and an app password, not your normal password. Gmail, Yahoo and iCloud let you make one in the security settings of your account. For Outlook, Hotmail and work email from Microsoft, enter your address and tap Sign in with Microsoft. You need no app password for that.
+Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.
+Tap a file in an email to open it. From there you can add it to your message or save it. A kind of file the app cannot show is saved on your device.
+Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox. With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.
 
 # Working with code
 ## Ask for code
@@ -424,6 +429,7 @@ Your chats, private conversations, bots, documents and keys stay on this device,
 3. Save the file somewhere safe, away from this device.
 A lost backup password cannot be recovered. Your AI keys are not in the backup. Private conversations, bots and finished work are. The app reminds you once a day if there is something new to back up.
 After every conversation, the app makes a backup by itself and locks it with the backup password. It is one file on this device, in Downloads/CollabRater/Backups, and each new one replaces the last. If there is not enough room, the last one stays. If you lose the device, you lose this file too, so keep a copy somewhere else.
+You decide whether a backup needs a password: turn Lock backups with a password on or off in Settings. Without one, anyone who has the file can read it. The app packs what it saves smaller by itself, like a ZIP file, and nothing in it changes. A backup to your cloud always has a password.
 ## Back up to your own cloud storage
 A backup that is only on your phone is lost with your phone. Open Settings, find Privacy and data, and tap Back up to my cloud. CollabRater locks the file with your password first. Then your phone asks where to put it. Choose Google Drive, OneDrive or another storage app that is on your phone.
 That company runs the storage, under its own terms and prices. B² does not keep a copy and cannot open the file. To bring it back, tap Restore and choose the file in the same place.

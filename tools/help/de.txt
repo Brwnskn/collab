@@ -37,12 +37,12 @@ Alle Korrekturen kommen gemeinsam nach der Testwoche.
 3. Öffne CollabRater. Während es lädt, siehst du die Startseite, danach kannst du dich anmelden.
 CollabRater läuft auf Windows und ab Android 9.
 ## Dein Konto erstellen
-1. Wähle „Konto erstellen“.
-2. Wähle Monat und Jahr deiner Geburt, setze den Haken bei „Ich bin 18 Jahre oder älter“ und tippe auf „Weiter“. Dein Geburtsdatum wird nicht gespeichert.
+1. Gib deine E-Mail-Adresse ein. Wir schicken dir einen sechsstelligen Code.
+2. Wähle Monat und Jahr deiner Geburt, setze den Haken bei „Ich bin 18 Jahre oder älter“ und tippe auf „Konto erstellen“. Dein Geburtsdatum wird nicht gespeichert.
 3. Lies den Sicherheitshinweis und stimme zu.
-4. Gib deine E-Mail-Adresse ein. Wir schicken dir einen sechsstelligen Code.
-5. Gib den Code ein. Er gilt 10 Minuten.
-6. Lies die Nutzungsbedingungen und die Datenschutzerklärung, setze den Haken und tippe auf „Zustimmen und weiter“. Später findest du beide in den Einstellungen unter „Sicherheit“.
+4. Gib den Code ein. Er gilt 10 Minuten.
+5. Lies die Nutzungsbedingungen und die Datenschutzerklärung, setze den Haken und tippe auf „Zustimmen und weiter“. Später findest du beide in den Einstellungen unter „Sicherheit“.
+6. Ein kostenloser Schlüssel reicht für den Anfang. Wähle eine KI, folge den Schritten und stelle dann deine erste Frage.
 Du musst dir kein Passwort merken. An vollen Tagen müssen neue Leute vielleicht warten. Wir schreiben dir eine E-Mail, wenn du an der Reihe bist.
 ## Auf einem anderen Gerät anmelden
 Installiere CollabRater dort, wähle „Ich habe schon ein Konto“ und gib dieselbe E-Mail-Adresse ein. Dein Tarif gilt auch dort. Deine Chats und Dokumente kommen nicht mit, denn sie bleiben auf dem Gerät, auf dem du sie erstellt hast. Um sie mitzunehmen, nutze „Sichern“ auf dem alten Gerät und „Wiederherstellen“ auf dem neuen.
@@ -370,7 +370,12 @@ Die KIs lesen nur den Text dieser Datei. Sie können dein Konto nicht durchsuche
 3. Tippe auf „Meine E-Mail-App“, Gmail oder Outlook. Dort öffnet sich eine neue E-Mail mit deinem Text.
 4. Prüfe sie und sende sie dort.
 Um eine fertige Arbeit zu senden, tippe auf den Download-Pfeil daneben, dann auf „Per E-Mail senden“. Im Editor findest du es im Drei-Punkte-Menü. Lange Texte werden kopiert, füge sie dann in die E-Mail ein. Um eine Word- oder PDF-Datei zu senden, speichere sie zuerst und hänge sie in deiner E-Mail an.
-CollabRater meldet sich nie bei deiner E-Mail an und sieht dein Postfach nie. Die KIs können keine E-Mails lesen oder senden.
+## Meine E-Mails lesen
+Öffne das Menü, tippe auf „Zusätze“, dann auf „E-Mail“ → Meine E-Mails lesen.
+Gib deine E-Mail-Adresse und ein App-Passwort ein, nicht dein normales Passwort. Bei Gmail, Yahoo und iCloud erstellst du eines in den Sicherheitseinstellungen deines Kontos. Für Outlook, Hotmail und Firmen-E-Mails von Microsoft gib deine Adresse ein und tippe auf Bei Microsoft anmelden. Dafür brauchst du kein App-Passwort.
+Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.
+Tippe in einer E-Mail auf eine Datei, um sie zu öffnen. Von dort kannst du sie zu deiner Nachricht hinzufügen oder speichern. Dateien, die die App nicht zeigen kann, werden auf deinem Gerät gespeichert.
+Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach. Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
 
 # Mit Code arbeiten
 ## Um Code bitten
@@ -405,6 +410,7 @@ Deine Chats, privaten Gespräche, Bots, Dokumente und Schlüssel bleiben verschl
 3. Bewahre die Datei an einem sicheren Ort auf, nicht auf diesem Gerät.
 Ein verlorenes Sicherungspasswort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung. Private Gespräche, Bots und fertige Arbeit schon. Die App erinnert dich einmal am Tag daran, wenn es etwas Neues zu sichern gibt.
 Nach jedem Gespräch macht die App selbst eine Sicherung und sperrt sie mit dem Sicherungspasswort. Es ist eine einzige Datei auf diesem Gerät, in Downloads/CollabRater/Backups, und jede neue ersetzt die vorige. Reicht der Platz nicht, bleibt die vorige. Verlierst du das Gerät, ist auch diese Datei weg, also bewahre eine Kopie an einem anderen Ort auf.
+Du entscheidest, ob eine Sicherung ein Passwort braucht: Schalte in den Einstellungen Sicherungen mit einem Passwort sperren ein oder aus. Ohne Passwort kann jeder die Datei lesen, der sie hat. Die App packt alles, was sie speichert, von selbst kleiner, wie eine ZIP-Datei, und nichts darin ändert sich. Eine Sicherung in deine Cloud hat immer ein Passwort.
 ## In deinen eigenen Cloud-Speicher sichern
 Eine Sicherung, die nur auf deinem Handy liegt, geht mit dem Handy verloren. Öffne die Einstellungen, such „Datenschutz und Daten“ und tippe auf „In meine Cloud sichern“. CollabRater verschlüsselt die Datei zuerst mit deinem Passwort. Dann fragt dein Handy, wohin sie soll. Wähle Google Drive, OneDrive oder eine andere Speicher-App auf deinem Handy.
 Dieses Unternehmen betreibt den Speicher zu seinen eigenen Bedingungen und Preisen. B² behält keine Kopie und kann die Datei nicht öffnen. Zum Zurückholen tippe auf „Wiederherstellen“ und wähle die Datei am selben Ort.

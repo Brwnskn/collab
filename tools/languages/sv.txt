@@ -524,7 +524,7 @@
 536|Videon är större än 14 MB. Välj en kortare, eller klipp den först i videoredigeraren.
 537|Juridisk information
 538|CollabRater drivs av B².
-540|Det här påbörjar ett e-postmeddelande i ditt eget konto. Du kontrollerar och skickar det där. CollabRater ser aldrig din inkorg.
+540|Det här påbörjar ett e-postmeddelande i ditt eget konto. Du kontrollerar och skickar det där.
 541|Till
 542|Ämne
 543|Meddelande
@@ -689,3 +689,27 @@
 694|Rösten för {language} gick inte att hämta.
 695|Rösten för {language} är {all} MB. Hämta den nu?
 696|CollabRater öppnar inte webbplatser för vuxna.
+697|Lås säkerhetskopior med lösenord
+698|Utan lösenord kan alla som har filen läsa den.
+699|Läs min e-post
+700|Applösenord
+701|E-postserver
+702|Skriv din e-postadress och ett applösenord, inte ditt vanliga lösenord. Gmail, Yahoo och iCloud låter dig skapa ett i kontots säkerhetsinställningar.
+703|Outlook och Hotmail kan inte läsas här än, eftersom Microsoft kräver sin egen inloggning.
+704|Din enhet pratar direkt med ditt e-postföretag, och B² ser inget av det. Lösenordet stannar låst på den här enheten och finns inte i någon säkerhetskopia. AI:erna ser ett mejl bara när du lägger till det i ett meddelande. Att läsa här ändrar inget i din brevlåda.
+705|Adressen eller applösenordet godkändes inte.
+706|Din e-post går inte att nå. Kontrollera internetanslutningen och e-postservern.
+707|Det finns ingen e-post här.
+708|Svara
+709|Kontrollera igen
+710|Koppla från den här e-posten
+711|Visa äldre e-post
+712|Det här mejlet är för stort för appen. Slutet saknas här.
+713|Logga in med Microsoft
+714|För Outlook, Hotmail och jobbmejl från Microsoft skriver du din adress och trycker på Logga in med Microsoft. Du behöver inget applösenord för det.
+715|Kopiera den här koden och öppna Microsofts sida. Klistra in koden där och logga in. Kom sedan tillbaka hit.
+716|Öppna Microsofts sida
+717|Öppnar Microsoft inte din inkorg? På outlook.com öppnar du Inställningar, E-post, Vidarebefordran och IMAP och slår på IMAP. Försök sedan igen.
+718|Microsoft loggade inte in dig. Logga in där igen.
+719|Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.
+720|En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.

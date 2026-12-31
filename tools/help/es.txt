@@ -37,12 +37,12 @@ Las correcciones llegan todas juntas después de la semana de prueba.
 3. Abre CollabRater. La página de inicio se muestra mientras carga y después puedes iniciar sesión.
 CollabRater funciona en Windows y en Android 9 o posterior.
 ## Crear tu cuenta
-1. Elige Crear cuenta.
-2. Elige el mes y el año en que naciste, marca la casilla que dice que tienes 18 años o más y toca Continuar. Tu fecha de nacimiento no se guarda.
+1. Escribe tu correo electrónico. Te enviamos un código de 6 cifras.
+2. Elige el mes y el año en que naciste, marca la casilla que dice que tienes 18 años o más y toca Crear cuenta. Tu fecha de nacimiento no se guarda.
 3. Lee el aviso de seguridad y acéptalo.
-4. Escribe tu correo electrónico. Te enviamos un código de 6 cifras.
-5. Escribe el código. Sirve durante 10 minutos.
-6. Lee las condiciones de uso y la declaración de privacidad, marca la casilla y toca Aceptar y continuar. Para volver a leerlas más tarde, abre Ajustes y busca Seguridad.
+4. Escribe el código. Sirve durante 10 minutos.
+5. Lee las condiciones de uso y la declaración de privacidad, marca la casilla y toca Aceptar y continuar. Para volver a leerlas más tarde, abre Ajustes y busca Seguridad.
+6. Una clave gratis basta para empezar. Elige una IA, sigue los pasos y haz tu primera pregunta.
 No hay ninguna contraseña que recordar. En los días de mucha actividad, puede que las personas nuevas tengan que esperar su turno. Te avisamos por correo cuando te toque.
 ## Iniciar sesión en otro dispositivo
 Instala CollabRater allí, elige Ya tengo una cuenta y escribe el mismo correo. Tu plan va contigo. Tus chats y documentos no, porque se quedan en el dispositivo donde los creaste. Para pasarlos, usa Hacer copia de seguridad en el dispositivo antiguo y Restaurar en el nuevo.
@@ -372,7 +372,12 @@ Las IA leen solo las palabras de ese archivo. No pueden mirar en tu cuenta ni ca
 3. Toca Mi app de correo, Gmail u Outlook. Allí se abre un correo nuevo con tus palabras.
 4. Revísalo y envíalo desde allí.
 Para enviar por correo un trabajo terminado, toca la flecha de descarga de al lado y luego Enviar por correo. En el editor está en el menú de tres puntos. Un trabajo largo se copia, así que pégalo en el correo. Para enviarlo como archivo de Word o PDF, guarda primero el archivo y adjúntalo en tu correo.
-CollabRater nunca inicia sesión en tu correo ni ve tu bandeja de entrada. Las IA no pueden leer ni enviar correos.
+## Leer mi correo
+Abre el menú, toca Herramientas y luego Correo electrónico → Leer mi correo.
+Escribe tu dirección de correo y una contraseña de aplicación, no tu contraseña normal. Gmail, Yahoo e iCloud te dejan crear una en los ajustes de seguridad de tu cuenta. Para Outlook, Hotmail y el correo de trabajo de Microsoft, escribe tu dirección y toca Iniciar sesión con Microsoft. Para eso no necesitas contraseña de aplicación.
+¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.
+Toca un archivo en un correo para abrirlo. Desde ahí puedes añadirlo a tu mensaje o guardarlo. Un archivo que la app no puede mostrar se guarda en tu dispositivo.
+Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón. Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
 
 # Trabajar con código
 ## Pedir código
@@ -407,6 +412,7 @@ Tus chats, conversaciones privadas, bots, documentos y claves se quedan en este 
 3. Guarda el archivo en un lugar seguro, lejos de este dispositivo.
 Una contraseña de copia perdida no se puede recuperar. Tus claves de IA no están en la copia. Las conversaciones privadas, los bots y los trabajos terminados sí. La aplicación te lo recuerda una vez al día si hay algo nuevo que copiar.
 Después de cada conversación, la aplicación hace sola una copia y la protege con la contraseña de la copia. Es un solo archivo en este dispositivo, en Downloads/CollabRater/Backups, y cada copia nueva reemplaza a la anterior. Si no hay espacio suficiente, se queda la anterior. Si pierdes el dispositivo, también pierdes este archivo, así que guarda una copia en otro lugar.
+Tú decides si una copia de seguridad necesita contraseña: activa o desactiva Bloquear las copias con contraseña en Ajustes. Sin ella, cualquiera que tenga el archivo puede leerlo. La app comprime por sí sola lo que guarda, como un archivo ZIP, y nada de su contenido cambia. Una copia de seguridad en tu nube siempre tiene contraseña.
 ## Copia de seguridad en tu propia nube
 Una copia que solo está en tu teléfono se pierde con tu teléfono. Abre Ajustes, busca Privacidad y datos y toca Copia de seguridad en mi nube. CollabRater bloquea primero el archivo con tu contraseña. Después tu teléfono pregunta dónde ponerlo. Elige Google Drive, OneDrive u otra app de almacenamiento que tengas en el teléfono.
 Esa empresa gestiona el almacenamiento, con sus propias condiciones y precios. B² no guarda ninguna copia y no puede abrir el archivo. Para recuperarlo, toca Restaurar y elige el archivo en el mismo lugar.

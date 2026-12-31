@@ -50,6 +50,8 @@ Sõnumeid kontrollitakse ähvarduste, laste kahjustamise, eluohu ja märkide suh
 Kui räägid kirjutamise asemel, muudetakse su hääl tekstiks. Androidis teeb seda CollabRater ise sinu seadmes ja heli ei lahku sealt kunagi. Teistes seadmetes teeb seda tootja teenus, näiteks Microsoft või Apple, ja see võib heli sellele ettevõttele saata. Kui CollabRater loeb vastuseid oma häälega, luuakse heli sinu seadmes. Me ei salvesta ega säilita su häält kunagi.
 ## Videokõned
 Videokõne toimub sinu valitud teenuses, näiteks Google Meetis, Microsoft Teamsis või Zoomis. See ettevõte saab kõne ja järgib oma privaatsusreegleid. Kõne ei lähe kunagi läbi B².
+## Loe minu e-kirju
+Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi. Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.
 ## Pilvesalvestus
 Kui salvestad varukoopia pilveteenusesse, haldab salvestusruumi see ettevõte oma tingimuste ja hindadega. Fail lukustatakse sinu parooliga, enne kui see rakendusest lahkub.
 ## Sinu valikud

@@ -524,7 +524,7 @@
 536|Ovaj videozapis ima više od 14 MB. Odaberi kraći ili ga najprije skrati u uređivaču videa.
 537|Pravne informacije
 538|CollabRater vodi B².
-540|Ovdje počinje e-poruka na tvojem računu. Ondje je provjeriš i pošalješ. CollabRater nikad ne vidi tvoj sandučić.
+540|Ovdje počinje e-poruka na tvojem računu. Ondje je provjeriš i pošalješ.
 541|Prima
 542|Predmet
 543|Poruka
@@ -689,3 +689,27 @@
 694|Glas za jezik {language} nije se mogao preuzeti.
 695|Glas za {language} ima {all} MB. Preuzeti sada?
 696|CollabRater ne otvara stranice za odrasle.
+697|Zaključaj sigurnosne kopije lozinkom
+698|Bez lozinke datoteku može pročitati svatko tko je ima.
+699|Čitaj moju e-poštu
+700|Lozinka za aplikaciju
+701|Poslužitelj e-pošte
+702|Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa.
+703|Outlook i Hotmail ovdje se još ne mogu čitati jer Microsoft traži vlastitu prijavu.
+704|Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.
+705|Adresa ili lozinka za aplikaciju nije prihvaćena.
+706|Tvoja e-pošta nije dostupna. Provjeri internetsku vezu i poslužitelj e-pošte.
+707|Ovdje nema e-pošte.
+708|Odgovori
+709|Provjeri ponovno
+710|Odspoji ovu e-poštu
+711|Prikaži starije e-poruke
+712|Ova e-poruka prevelika je za aplikaciju. Njezin kraj ovdje nedostaje.
+713|Prijava putem Microsofta
+714|Za Outlook, Hotmail i poslovnu e-poštu od Microsofta upiši svoju adresu i dodirni Prijava putem Microsofta. Za to ti ne treba lozinka za aplikaciju.
+715|Kopiraj ovaj kod i otvori Microsoftovu stranicu. Zalijepi kod ondje i prijavi se. Zatim se vrati ovamo.
+716|Otvori Microsoftovu stranicu
+717|Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.
+718|Microsoft te nije prijavio. Prijavi se ondje ponovno.
+719|Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
+720|Jedan besplatan ključ dovoljan je za početak. Odaberi AI, slijedi korake i zatim postavi svoje prvo pitanje.

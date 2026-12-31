@@ -50,6 +50,8 @@ Les messages sont contrôlés pour repérer les menaces, les violences envers le
 Si tu parles au lieu d’écrire, ta voix est transformée en texte. Sur Android, CollabRater le fait lui-même sur ton appareil, et le son ne le quitte jamais. Sur les autres appareils, c’est le service du fabricant qui le fait, comme Microsoft ou Apple, et il peut envoyer le son à cette entreprise. Quand CollabRater lit des réponses avec sa propre voix, le son est créé sur ton appareil. Nous n’enregistrons et ne gardons jamais ta voix.
 ## Appels vidéo
 Un appel vidéo se passe dans le service que tu choisis, comme Google Meet, Microsoft Teams ou Zoom. Cette entreprise reçoit l’appel et suit sa propre politique de confidentialité. L’appel ne passe jamais par B².
+## Lire mes e-mails
+Ton appareil parle directement à ton fournisseur d’e-mail, et B² n’en voit rien. Le mot de passe reste verrouillé sur cet appareil et n’est dans aucune sauvegarde. Les IA ne voient un e-mail que si tu l’ajoutes à un message. Lire ici ne change rien dans ta boîte. Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.
 ## Stockage cloud
 Si tu enregistres une sauvegarde dans un service cloud, cette entreprise gère le stockage selon ses propres conditions et prix. Le fichier est verrouillé avec ton mot de passe avant de quitter l’application.
 ## Tes choix

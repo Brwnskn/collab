@@ -528,7 +528,7 @@
 536|Este vídeo tem mais de 14 MB. Escolhe um mais curto ou corta-o primeiro no editor de vídeo.
 537|Aviso legal
 538|O CollabRater é gerido pela B².
-540|Isto começa um e-mail na tua própria conta. Verificas e envias a partir daí. O CollabRater nunca vê a tua caixa de entrada.
+540|Isto começa um e-mail na tua própria conta. Verificas e envias a partir daí.
 541|Para
 542|Assunto
 543|Mensagem
@@ -693,3 +693,27 @@
 694|Não foi possível transferir a voz para {language}.
 695|A voz para {language} tem {all} MB. Transferir agora?
 696|O CollabRater não abre sites para adultos.
+697|Bloquear cópias de segurança com palavra-passe
+698|Sem palavra-passe, qualquer pessoa que tenha o ficheiro pode lê-lo.
+699|Ler o meu email
+700|Palavra-passe de aplicação
+701|Servidor de email
+702|Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta.
+703|O Outlook e o Hotmail ainda não podem ser lidos aqui, porque a Microsoft exige o seu próprio início de sessão.
+704|O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.
+705|O endereço ou a palavra-passe de aplicação não foi aceite.
+706|Não é possível aceder ao teu email. Verifica a ligação à internet e o servidor de email.
+707|Não há emails aqui.
+708|Responder
+709|Verificar de novo
+710|Desligar este email
+711|Mostrar emails mais antigos
+712|Este email é demasiado grande para a app. Falta aqui o fim.
+713|Iniciar sessão com a Microsoft
+714|Para o Outlook, o Hotmail e o email de trabalho da Microsoft, escreve o teu endereço e toca em Iniciar sessão com a Microsoft. Para isso não precisas de palavra-passe de aplicação.
+715|Copia este código e abre a página da Microsoft. Cola lá o código e inicia sessão. Depois volta aqui.
+716|Abrir a página da Microsoft
+717|A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.
+718|A Microsoft não iniciou a tua sessão. Inicia sessão lá outra vez.
+719|Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
+720|Uma chave grátis chega para começar. Escolhe uma IA, segue os passos e depois faz a tua primeira pergunta.

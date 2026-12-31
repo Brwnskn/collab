@@ -135,6 +135,9 @@ class _MainScreenState extends State<MainScreen> {
   bool _closing = false;
   Timer? _closer;
 
+  /// The email that the user answers.
+  ({String to, String subject})? _answering;
+
   void _openBoard(String kind, {Doc? doc, String? insert, bool byApp = false, bool list = false}) {
     _closer?.cancel();
     // With room beside the table, the list has a place of its own there.
@@ -158,6 +161,7 @@ class _MainScreenState extends State<MainScreen> {
   bool _workShut = false;
 
   void _closeBoard() {
+    _answering = null;
     _closer?.cancel();
     if (_board != null) setState(() => _board = null);
   }
@@ -973,7 +977,28 @@ class _MainScreenState extends State<MainScreen> {
       'audio' => SoundTool(onClose: _closeBoard),
       'video' => VideoTool(onClose: _closeBoard),
       'call' => OwnCallTool(_call, onClose: _closeBoard),
-      'email' => EmailTool(key: ValueKey('email-${b.doc?.id}'), onClose: _closeBoard, subject: b.doc?.title ?? '', words: b.doc == null ? '' : docWords(b.doc!).trim()),
+      'email' => EmailTool(
+          key: ValueKey('email-${b.doc?.id}-${_answering?.to}-${_answering?.subject}'),
+          onClose: _closeBoard,
+          onRead: () => _openBoard('inbox'),
+          to: b.doc == null ? _answering?.to ?? '' : '',
+          subject: b.doc?.title ?? _answering?.subject ?? '',
+          words: b.doc == null ? '' : docWords(b.doc!).trim(),
+        ),
+      'inbox' => InboxTool(
+          account: w.mail,
+          onAccount: (a) => w.mail = a,
+          onRenewed: (a) {
+            // Not after the user disconnected it or deleted the account.
+            if (identical(w.mail, a)) w.mail = a;
+          },
+          onUse: _use,
+          onReply: (to, subject) {
+            _answering = (to: to, subject: RegExp(r'^re:', caseSensitive: false).hasMatch(subject) ? subject : 'Re: $subject');
+            _openBoard('email');
+          },
+          onClose: _closeBoard,
+        ),
       final kind when connections.any((s) => s.id == kind) => ConnectionTool(connections.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard, onFile: _use),
       final kind when callServices.any((s) => s.id == kind) => CallTool(callServices.firstWhere((s) => s.id == kind), key: ValueKey(kind), onClose: _closeBoard),
       _ => EditorScreen(

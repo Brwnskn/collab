@@ -1,3 +1,5 @@
+import 'dart:async' show unawaited;
+import 'dart:convert' show utf8;
 import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
@@ -8,7 +10,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'board.dart' show showSource;
 import 'device.dart';
+import 'files.dart';
+import 'mail.dart';
+import 'mail_microsoft.dart';
+import 'models.dart' show Attachment;
 import 'sound.dart';
 import 'ui.dart';
 
@@ -583,17 +590,17 @@ String mailLink(MailPlace place, {String to = '', String subject = '', String wo
 /// Longer addresses than this are cut off or refused, so the words are copied instead.
 bool mailFits(MailPlace place, String link) => link.length <= (place != MailPlace.app ? 6000 : onPhone ? 50000 : 1800);
 
-/// Starts an email in the user's own account. CollabRater never signs in to it and never sees the inbox.
+/// Starts an email in the user's own account. Nothing is sent from here.
 class EmailTool extends StatefulWidget {
-  const EmailTool({super.key, required this.onClose, this.subject = '', this.words = ''});
-  final VoidCallback onClose;
-  final String subject, words;
+  const EmailTool({super.key, required this.onClose, required this.onRead, this.to = '', this.subject = '', this.words = ''});
+  final VoidCallback onClose, onRead;
+  final String to, subject, words;
   @override
   State<EmailTool> createState() => _EmailToolState();
 }
 
 class _EmailToolState extends State<EmailTool> {
-  final _to = TextEditingController();
+  late final _to = TextEditingController(text: widget.to);
   late final _subject = TextEditingController(text: widget.subject);
   late final _words = TextEditingController(text: widget.words);
   @override
@@ -619,6 +626,7 @@ class _EmailToolState extends State<EmailTool> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     return _Tool(title: t.email, onClose: widget.onClose, everywhere: true, children: [
+      FilledButton.tonalIcon(key: const Key('readMail'), onPressed: widget.onRead, icon: const Icon(Icons.inbox_outlined), label: Text(t.mailRead)),
       Text(t.emailNote),
       TextField(
         key: const Key('emailTo'),
@@ -633,6 +641,265 @@ class _EmailToolState extends State<EmailTool> {
       Text(t.emailWith),
       for (final (place, name) in [(MailPlace.app, t.emailApp), (MailPlace.gmail, 'Gmail'), (MailPlace.outlook, 'Outlook')])
         OutlinedButton.icon(key: Key('mail-${place.name}'), onPressed: () => _write(place), icon: const Icon(Icons.mail_outline), label: Text(name)),
+    ]);
+  }
+}
+
+/// The user's own inbox, to read. An AI sees an email only when the user adds it to a message.
+class InboxTool extends StatefulWidget {
+  const InboxTool({super.key, required this.account, required this.onAccount, required this.onRenewed, required this.onUse, required this.onReply, required this.onClose, this.line, this.app = microsoftApp});
+  final MailAccount? account;
+  final ValueChanged<MailAccount?> onAccount;
+
+  /// The same account has a new key from Microsoft, which has to be saved.
+  final ValueChanged<MailAccount> onRenewed;
+  final ValueChanged<Attachment> onUse;
+  final void Function(String to, String subject) onReply;
+  final VoidCallback onClose;
+
+  /// Only for tests.
+  final MailLine? line;
+
+  /// CollabRater's number at Microsoft. Empty in a copy that was made without it.
+  final String app;
+  @override
+  State<InboxTool> createState() => _InboxToolState();
+}
+
+class _InboxToolState extends State<InboxTool> {
+  late MailAccount? _account = widget.account;
+  final _address = TextEditingController(), _password = TextEditingController(), _server = TextEditingController();
+  List<Letter>? _letters;
+  Letter? _open;
+  MailWords? _words;
+  String? _problem;
+  bool _busy = false;
+
+  /// The code for Microsoft's page, while the app waits for the user to sign in there.
+  MicrosoftCode? _code;
+
+  @override
+  void initState() {
+    super.initState();
+    if (_account != null) unawaited(_read(_account!));
+  }
+
+  @override
+  void dispose() {
+    for (final c in [_address, _password, _server]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  Future<void> _do(Future<void> Function() work) async {
+    if (_busy) return;
+    final onRenewed = widget.onRenewed;
+    setState(() {
+      _busy = true;
+      _problem = null;
+    });
+    String? problem;
+    try {
+      await work();
+    } on MailProblem catch (e) {
+      problem = e.name;
+    }
+    // After every piece of work, also when it failed or the page was closed meanwhile.
+    if (_account case final a? when a.keys?.renewed ?? false) {
+      a.keys!.renewed = false;
+      onRenewed(a);
+    }
+    if (mounted) {
+      setState(() {
+        _busy = false;
+        _problem = problem;
+      });
+    }
+  }
+
+  Future<void> _read(MailAccount a) => _do(() async {
+        final letters = widget.line == null ? await readInbox(a) : await readInbox(a, line: widget.line!);
+        if (!mounted) return;
+        _letters = letters;
+        // Only a password that works is kept.
+        if (_account != a) widget.onAccount(_account = a);
+        _password.clear();
+      });
+
+  bool _isAddress(String words) => RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(words);
+
+  /// Signs in on Microsoft's own page, for Outlook, Hotmail and companies that have their email there.
+  void _microsoft() {
+    final address = _address.text.trim();
+    if (!_isAddress(address)) return setState(() => _problem = 'login');
+    MailAccount? account;
+    unawaited(_do(() async {
+      final code = await askMicrosoft(app: widget.app);
+      if (!mounted) return;
+      setState(() => _code = code);
+      try {
+        account = await waitForMicrosoft(address, code, app: widget.app, stopped: () => !mounted || _code != code);
+      } finally {
+        if (_code == code) _code = null;
+      }
+    }).then((_) {
+      if (mounted && account != null) unawaited(_read(account!));
+    }));
+  }
+
+  void _connect() {
+    final address = _address.text.trim();
+    if (!_isAddress(address)) return setState(() => _problem = 'login');
+    if (microsoftMail(address)) return widget.app.isEmpty ? setState(() => _problem = 'microsoft') : _microsoft();
+    if (_password.text.isEmpty) return setState(() => _problem = 'login');
+    final server = _server.text.trim();
+    unawaited(_read(MailAccount(address, _password.text, server.isEmpty ? mailServer(address) : server)));
+  }
+
+  /// The next older emails, under the ones that are here.
+  void _older() => unawaited(_do(() async {
+        final here = _letters!;
+        final before = here.map((l) => l.place).reduce(min);
+        final more = widget.line == null ? await readInbox(_account!, before: before) : await readInbox(_account!, before: before, line: widget.line!);
+        final known = {for (final l in here) l.uid};
+        _letters = [...here, ...more.where((l) => !known.contains(l.uid))];
+      }));
+
+  /// Shows a file where the app can, and otherwise saves it on the device.
+  void _file(Letter l, int which) => unawaited(_do(() async {
+        final words = _words!;
+        // The email was larger than the app takes, so its last file is not whole.
+        if (words.cut && which == words.files.length - 1) return tell(context, T.of(context).mailCut);
+        final (:name, :bytes) = words.files[which];
+        Attachment? file;
+        try {
+          file = readFile(name, bytes);
+        } on FileProblem {
+          file = null;
+        }
+        if (!mounted) return;
+        final t = T.of(context);
+        if (file != null) {
+          unawaited(showSource(context, file, widget.onUse));
+        } else {
+          final done = await saveFile(name, bytes);
+          if (done && mounted) tell(context, savedWords(t));
+        }
+      }));
+
+  void _show(Letter l) {
+    setState(() {
+      _open = l;
+      _words = null;
+    });
+    unawaited(_do(() async {
+      final words = widget.line == null ? await readLetter(_account!, l.uid) : await readLetter(_account!, l.uid, line: widget.line!);
+      if (!mounted || _open != l) return;
+      setState(() => _words = words);
+      if (!words.cut) return;
+      // The words are on the screen. Now the large files come.
+      final whole = widget.line == null ? await readLetter(_account!, l.uid, whole: true) : await readLetter(_account!, l.uid, whole: true, line: widget.line!);
+      if (mounted && _open == l) _words = whole;
+    }));
+  }
+
+  void _use(Letter l, String words) {
+    final text = 'From: ${l.from}\nSubject: ${l.subject}\nDate: ${l.date?.toLocal() ?? ''}\n\n$words';
+    final name = l.subject.replaceAll(RegExp(r'[^\p{L}\p{N} ]', unicode: true), ' ').replaceAll(RegExp(' +'), ' ').trim();
+    widget.onUse(Attachment(name: '${name.isEmpty ? 'Email' : String.fromCharCodes(name.runes.take(40)).trim()}.txt', mime: 'text/plain', bytes: utf8.encode(text), text: text));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), l = _open, letters = _letters;
+    final trouble = switch (_problem) {
+      null => null,
+      'microsoft' => t.mailMicrosoft,
+      'login' => t.mailRefused,
+      'microsoft-off' => t.mailImapOff,
+      'microsoft-again' || 'microsoft-no' => t.mailMicrosoftNo,
+      _ => t.mailOffline,
+    };
+    return _Tool(title: l == null ? t.mailRead : l.subject, onClose: l == null ? widget.onClose : () => setState(() => _open = null), everywhere: true, children: [
+      if (_busy) const LinearProgressIndicator(),
+      if (trouble != null) Note(trouble),
+      if (l != null) ...[
+        Text(l.from, style: const TextStyle(fontWeight: FontWeight.w600)),
+        if (_words case final words?) ...[
+          SelectableText(words.text, style: const TextStyle(height: 1.5)),
+          if (words.cut && !_busy) Note(t.mailCut),
+          for (final (i, f) in words.files.indexed)
+            ListTile(
+              key: Key('mailFile-$i'),
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.attach_file),
+              title: Text(f.name, maxLines: 2, overflow: TextOverflow.ellipsis),
+              trailing: TextButton(onPressed: _busy ? null : () => _file(l, i), child: Text(t.open)),
+              onTap: _busy ? null : () => _file(l, i),
+            ),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            FilledButton(key: const Key('mailUse'), onPressed: () => _use(l, words.text), child: Text(t.useFile)),
+            OutlinedButton(key: const Key('mailReply'), onPressed: () => widget.onReply(l.replyTo, l.subject), child: Text(t.mailReply)),
+          ]),
+        ] else if (!_busy)
+          TextButton(onPressed: () => _show(l), child: Text(t.tryAgain)),
+      ] else if (_code case final code?) ...[
+        Text(t.mailCode),
+        Center(child: SelectableText(code.code, key: const Key('microsoftCode'), textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w700, letterSpacing: 3))),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          CopyButton(code.code),
+          FilledButton(key: const Key('microsoftPage'), onPressed: () => openLink(code.page), child: Text(t.mailCodeOpen)),
+          TextButton(key: const Key('microsoftStop'), onPressed: () => setState(() => _code = null), child: Text(t.close)),
+        ]),
+        Text(t.mailMicrosoftPrivate, style: soft(context)),
+      ] else if (_account == null) ...[
+        Text(widget.app.isEmpty ? '${t.mailNote} ${t.mailMicrosoft}' : '${t.mailNote} ${t.mailMicrosoftHow}'),
+        TextField(key: const Key('mailAddress'), controller: _address, decoration: InputDecoration(labelText: t.email), keyboardType: TextInputType.emailAddress, textDirection: TextDirection.ltr, autocorrect: false),
+        TextField(key: const Key('mailPassword'), controller: _password, decoration: InputDecoration(labelText: t.mailPassword), obscureText: true, textDirection: TextDirection.ltr),
+        TextField(key: const Key('mailServer'), controller: _server, decoration: InputDecoration(labelText: t.mailServer, helperText: t.automatic), textDirection: TextDirection.ltr, autocorrect: false),
+        FilledButton(key: const Key('mailConnect'), onPressed: _busy ? null : _connect, child: Text(t.mailRead)),
+        if (widget.app.isNotEmpty) OutlinedButton(key: const Key('mailMicrosoft'), onPressed: _busy ? null : _microsoft, child: Text(t.mailWithMicrosoft)),
+        Text(widget.app.isEmpty ? t.mailPrivate : '${t.mailPrivate} ${t.mailMicrosoftPrivate}', style: soft(context)),
+      ] else ...[
+        if (letters != null && letters.isEmpty) Text(t.mailEmpty),
+        for (final x in letters ?? const <Letter>[])
+          ListTile(
+            key: Key('letter-${x.uid}'),
+            contentPadding: EdgeInsets.zero,
+            title: Text(x.subject, maxLines: 1, overflow: TextOverflow.ellipsis, style: x.seen ? null : const TextStyle(fontWeight: FontWeight.w700)),
+            subtitle: Text(x.from, maxLines: 1, overflow: TextOverflow.ellipsis),
+            trailing: x.date == null ? null : Text(MaterialLocalizations.of(context).formatShortMonthDay(x.date!.toLocal())),
+            onTap: _busy ? null : () => _show(x),
+          ),
+        if (letters != null && letters.isNotEmpty && letters.every((x) => x.place > 1))
+          TextButton(key: const Key('mailOlder'), onPressed: _busy ? null : _older, child: Text(t.mailOlder)),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          if (_problem == 'microsoft-again' && widget.app.isNotEmpty)
+            FilledButton(
+              key: const Key('microsoftAgain'),
+              onPressed: () {
+                _address.text = _account!.address;
+                _microsoft();
+              },
+              child: Text(t.mailWithMicrosoft),
+            ),
+          OutlinedButton(key: const Key('mailAgain'), onPressed: _busy ? null : () => _read(_account!), child: Text(t.mailCheck)),
+          TextButton(
+            key: const Key('mailStop'),
+            onPressed: _busy
+                ? null
+                : () {
+                    widget.onAccount(null);
+                    setState(() {
+                      _account = null;
+                      _letters = null;
+                    });
+                  },
+            child: Text(t.mailStop),
+          ),
+        ]),
+      ],
     ]);
   }
 }

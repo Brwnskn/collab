@@ -5,3 +5,4 @@
 - Talk does not work on Linux.
 - The mixer and the sound and video editors work on Android only.
 - Everything marked OPEN in FAILURE_REGISTER.md.
+- Outlook and Hotmail cannot be read until B² has its number from Microsoft (app/lib/mail_microsoft.dart, the last quotes in microsoftApp). Help already explains the sign-in with Microsoft.

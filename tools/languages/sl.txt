@@ -524,7 +524,7 @@
 536|Ta videoposnetek ima več kot 14 MB. Izberi krajšega ali ga najprej skrajšaj v urejevalniku videa.
 537|Pravne informacije
 538|CollabRater upravlja B².
-540|Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ. CollabRater nikoli ne vidi tvojega poštnega predala.
+540|Tu začneš e-pošto v svojem računu. Tam jo preveriš in pošlješ.
 541|Za
 542|Zadeva
 543|Sporočilo
@@ -689,3 +689,27 @@
 694|Glasu za jezik {language} ni bilo mogoče prenesti.
 695|Glas za {language} ima {all} MB. Ga prenesem zdaj?
 696|CollabRater ne odpira strani za odrasle.
+697|Zakleni varnostne kopije z geslom
+698|Brez gesla lahko datoteko prebere vsak, ki jo ima.
+699|Beri mojo e-pošto
+700|Geslo za aplikacijo
+701|Poštni strežnik
+702|Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa.
+703|Outlooka in Hotmaila tukaj še ni mogoče brati, ker Microsoft zahteva lastno prijavo.
+704|Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar.
+705|Naslov ali geslo za aplikacijo ni bilo sprejeto.
+706|Tvoja e-pošta ni dosegljiva. Preveri internetno povezavo in poštni strežnik.
+707|Tukaj ni e-pošte.
+708|Odgovori
+709|Preveri znova
+710|Odklopi to e-pošto
+711|Pokaži starejšo e-pošto
+712|Ta e-pošta je prevelika za aplikacijo. Njen konec tukaj manjka.
+713|Prijava z Microsoftom
+714|Za Outlook, Hotmail in službeno e-pošto Microsofta vnesi svoj naslov in tapni Prijava z Microsoftom. Gesla za aplikacijo za to ne potrebuješ.
+715|Kopiraj to kodo in odpri Microsoftovo stran. Tam prilepi kodo in se prijavi. Nato se vrni sem.
+716|Odpri Microsoftovo stran
+717|Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.
+718|Microsoft te ni prijavil. Prosimo, prijavi se tam znova.
+719|Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
+720|Za začetek zadostuje en brezplačen ključ. Izberi UI, sledi korakom in nato postavi svoje prvo vprašanje.

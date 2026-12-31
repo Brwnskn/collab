@@ -2,6 +2,14 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- ChatGPT's repair of draft 5a778b6: a project that is new on the device also gets the same file only once, and the test that signs up at a real server follows the shorter sign-up. NOT run in the app yet.
+- a shorter sign-up. Language, email and age, safety notice, code, terms, one key, first question: 7 pages in place of 12. The email is asked once. No text about age, safety, terms or keys was taken out. Theme, text size and jobs for the team are no longer asked at the start; they are in Settings and under Instructions at each AI. The paid AIs open with a tap. NOT run in the app yet.
+- files in a backup are compared by what is in them (SHA-256), written by ChatGPT. Claude's corrections: an empty backup never replaces the last one, a project file with the same name and size but other content comes back, and accepted answers, jobs and teams count as something new, also before the first message. The same file twice in a backup comes back once (both found by ChatGPT). NOT run in the app yet.
+- After ChatGPT's third check: the keys from Microsoft belong to one account in one workspace, not to the whole app, and a new key is saved after every step. NOT run in the app yet.
+- Outlook, Hotmail and work email from Microsoft. The user signs in on Microsoft's own page with a short code (app/lib/mail_microsoft.dart). It needs the number that B² gets when it registers with Microsoft; without it the button is not there. Carl decided Dec 31 that email reading goes in with Outlook and Hotmail. NOT run in the app yet, and not tried with Microsoft.
+- After ChatGPT's second check: a backup now brings back what is scheduled and the finances (they were saved, and never came back; this mistake is also in regions at 6b7207f), changes in them count as something new, and an answer goes to the Reply-To address. NOT run in the app yet.
+- After ChatGPT's check: files in an email open or are saved, older emails can be fetched, older Japanese, Chinese, Korean, Hebrew and Thai letters are read, and a backup to a cloud always has a password. Still missing: Outlook and Hotmail. NOT run in the app yet.
+- read your own inbox in the app, of any company with IMAP and an app password. Outlook and Hotmail are missing. An AI sees an email only when the user adds it. Help and the privacy statement say so in 33 languages. NOT run in the app yet.
 - On Android the app understands speech in all 33 languages without a key. NOT run in the app yet. Two more ears are in every copy (about 460 MB), and each is only copied out on the device when its language is used. WORLD_EAR=0 leaves them out.
 - Hindi is written in Hindi letters: tools/make_world.py. Bengali has an ear of its own. Traditional Chinese comes from OpenCC's word lists.
 - Help says so in 33 languages.
@@ -9,6 +17,7 @@ The full list is the git history of the branch next-build.
 - Russia and Belarus are open, as Carl decided. Cuba, Iran, North Korea, Crimea, Donetsk and Luhansk stay closed. Server tests passed.
 - Talk is made faster: a shorter wait at the end of the user's words, the first AI begins during the safety check, the first sentence is spoken while the rest is written, and a short "Hmm" fills the gap. NOT run in the app yet, and the time is not measured.
 - In such a talk with the user's own key, the first AI gets the words while they are being checked. Nothing it writes is shown or spoken before they pass. Only the first AI, not all of them, because that would use up the limits faster. Carl decided on Dec 31 to keep it so. Help says so and why.
+- What the app saves is packed smaller by itself, and not a letter changes. The user decides whether a backup needs a password. Older files still open. NOT run in the app yet.
 - Links under an answer do not open adult sites. Cloudflare's free family service is asked first. Help has words for parents, and the privacy statement says so. NOT run in the app yet.
 - The privacy statement: we report child abuse material, and the part about voice is true again.
 - Small copies for every other store: the app fetches the packs itself (app/lib/packs.dart), after asking and saying the size. Set PACKS_FROM to make them. NOT run in the app yet.

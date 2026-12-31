@@ -37,12 +37,12 @@ Visi pataisymai pasirodys kartu, po bandymo savaitės.
 3. Atidaryk CollabRater. Kol kraunasi, matai pradžios puslapį, o tada gali prisijungti.
 CollabRater veikia „Windows“ ir „Android“ 9 arba naujesnėje versijoje.
 ## Susikurk paskyrą
-1. Pasirink Sukurti paskyrą.
-2. Pasirink savo gimimo mėnesį ir metus, pažymėk langelį, kuriame sakoma, kad tau 18 metų ar daugiau, ir paliesk Tęsti. Tavo gimimo data neišsaugoma.
+1. Įvesk savo el. paštą. Atsiųsime tau 6 skaitmenų kodą.
+2. Pasirink savo gimimo mėnesį ir metus, pažymėk langelį, kuriame sakoma, kad tau 18 metų ar daugiau, ir paliesk Sukurti paskyrą. Tavo gimimo data neišsaugoma.
 3. Perskaityk saugumo pranešimą ir su juo sutik.
-4. Įvesk savo el. paštą. Atsiųsime tau 6 skaitmenų kodą.
-5. Įvesk kodą. Jis galioja 10 minučių.
-6. Perskaityk naudojimo sąlygas ir privatumo pareiškimą, pažymėk langelį ir paliesk Sutinku ir tęsiu. Jei vėliau norėsi juos perskaityti dar kartą, atidaryk Nustatymai ir susirask Saugumas.
+4. Įvesk kodą. Jis galioja 10 minučių.
+5. Perskaityk naudojimo sąlygas ir privatumo pareiškimą, pažymėk langelį ir paliesk Sutinku ir tęsiu. Jei vėliau norėsi juos perskaityti dar kartą, atidaryk Nustatymai ir susirask Saugumas.
+6. Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą.
 Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmonėms gali tekti palaukti savo eilės. Kai ateis tavo eilė, parašysime tau el. paštu.
 ## Prisijunk kitame įrenginyje
 Įdiek ten CollabRater, pasirink Jau turiu paskyrą ir įvesk tą patį el. paštą. Tavo planas keliauja su tavimi. Pokalbiai ir dokumentai nekeliauja, nes lieka įrenginyje, kuriame buvo sukurti. Kad juos perkeltum, senajame įrenginyje naudok Daryti kopiją, o naujajame Atkurti.
@@ -372,7 +372,12 @@ DI skaito tik to failo žodžius. Jie negali naršyti tavo paskyros ar joje ko n
 3. Paliesk Mano el. pašto programėlė, Gmail arba Outlook. Ten atsidaro naujas laiškas su tavo žodžiais.
 4. Peržiūrėk jį ir išsiųsk iš ten.
 Kad baigtą darbą išsiųstum el. paštu, paliesk šalia esančią atsisiuntimo rodyklę, tada Siųsti el. paštu. Rengyklėje tai yra trijų taškų meniu. Ilgas darbas nukopijuojamas, todėl įklijuok jį į laišką. Kad išsiųstum kaip „Word“ ar PDF failą, pirmiausia išsaugok failą, tada pridėk jį prie laiško.
-CollabRater niekada neprisijungia prie tavo el. pašto ir niekada nemato tavo pašto dėžutės. DI negali skaityti ar siųsti el. laiškų.
+## Skaityti mano el. paštą
+Atidaryk meniu, paliesk Įrankiai, tada El. paštas → Skaityti mano el. paštą.
+Įvesk savo el. pašto adresą ir programos slaptažodį, ne įprastą slaptažodį. „Gmail“, „Yahoo“ ir „iCloud“ leidžia jį sukurti paskyros saugos nustatymuose. „Outlook“, „Hotmail“ ir „Microsoft“ darbo paštui įvesk savo adresą ir bakstelėk Prisijungti per „Microsoft“. Programos slaptažodžio tam nereikia.
+„Microsoft“ neatidaro tavo pašto dėžutės? Svetainėje outlook.com atidaryk Nustatymai, Paštas, Persiuntimas ir IMAP ir įjunk IMAP. Tada bandyk dar kartą.
+Bakstelėk failą laiške, kad jį atidarytum. Iš ten gali pridėti jį prie savo žinutės arba išsaugoti. Failas, kurio programa negali parodyti, išsaugomas tavo įrenginyje.
+Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje. Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
 
 # Darbas su kodu
 ## Paprašyk kodo
@@ -407,6 +412,7 @@ Tavo pokalbiai, privatūs pokalbiai, botai, dokumentai ir raktai lieka užrakint
 3. Išsaugok failą saugioje vietoje, atskirai nuo šio įrenginio.
 Pamesto atsarginės kopijos slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra. Privatūs pokalbiai, botai ir baigti darbai joje yra. Programa primena kartą per dieną, jei yra ką naujo kopijuoti.
 Po kiekvieno pokalbio programa pati padaro atsarginę kopiją ir užrakina ją kopijos slaptažodžiu. Tai vienas failas šiame įrenginyje, aplanke Downloads/CollabRater/Backups, ir kiekvienas naujas pakeičia ankstesnį. Jei neužtenka vietos, lieka ankstesnis. Jei prarasi įrenginį, dings ir šis failas, todėl laikyk kopiją ir kitur.
+Tu nusprendi, ar atsarginei kopijai reikia slaptažodžio: Nustatymuose įjunk arba išjunk „Užrakinti atsargines kopijas slaptažodžiu“. Be jo failą gali perskaityti kiekvienas, kas jį turi. Programa pati suglaudina tai, ką įrašo, kaip ZIP failą, ir niekas jame nesikeičia. Atsarginė kopija tavo debesyje visada turi slaptažodį.
 ## Atsarginė kopija tavo paties debesyje
 Kopija, esanti tik telefone, prarandama kartu su telefonu. Atidaryk Nustatymai, susirask Privatumas ir duomenys ir paliesk Atsarginė kopija mano debesyje. CollabRater pirmiausia užrakina failą tavo slaptažodžiu. Tada telefonas klausia, kur jį padėti. Pasirink „Google Drive“, „OneDrive“ arba kitą telefone esančią saugyklos programėlę.
 Saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. B² kopijos nesaugo ir failo atidaryti negali. Kad ją susigrąžintum, paliesk Atkurti ir pasirink failą toje pačioje vietoje.

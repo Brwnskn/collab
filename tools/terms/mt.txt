@@ -50,6 +50,8 @@ Il-messaġġi jiġu ċċekkjati għal theddid, ħsara lit-tfal, periklu għall-�
 Jekk titkellem minflok tikteb, il-vuċi tiegħek tinbidel f’test. Fuq Android jagħmel dan CollabRater stess fuq l-apparat tiegħek, u l-ħoss qatt ma joħroġ minnu. Fuq apparat ieħor jagħmlu s-servizz tal-manifattur, bħal Microsoft jew Apple, u jista’ jibgħat il-ħoss lil dik il-kumpanija. Meta CollabRater jaqra r-risposti bil-vuċi tiegħu stess, il-ħoss isir fuq l-apparat tiegħek. Qatt ma nirrekordjaw jew inżommu l-vuċi tiegħek.
 ## Sejħiet bil-vidjow
 Sejħa bil-vidjow issir fis-servizz li tagħżel, bħal Google Meet, Microsoft Teams jew Zoom. Dik il-kumpanija tirċievi s-sejħa u ssegwi r-regoli tagħha dwar il-privatezza. Is-sejħa qatt ma tgħaddi minn B².
+## Aqra l-emails tiegħi
+L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek. B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.
 ## Ħażna fil-cloud
 Jekk iżżomm kopja f’servizz tal-cloud, il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. Il-fajl jissakkar bil-password tiegħek qabel joħroġ mill-app.
 ## L-għażliet tiegħek

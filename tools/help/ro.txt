@@ -37,12 +37,12 @@ Corecturile vin toate odată, după săptămâna de test.
 3. Deschide CollabRater. Pagina de început apare cât timp se încarcă, apoi te poți conecta.
 CollabRater funcționează pe Windows și pe Android 9 sau mai nou.
 ## Creează-ți contul
-1. Alege Creează cont.
-2. Alege luna și anul în care te-ai născut, bifează caseta care spune că ai 18 ani sau mai mult și apasă pe Continuă. Data nașterii tale nu este salvată.
+1. Scrie-ți adresa de e-mail. Îți trimitem un cod de 6 cifre.
+2. Alege luna și anul în care te-ai născut, bifează caseta care spune că ai 18 ani sau mai mult și apasă pe Creează cont. Data nașterii tale nu este salvată.
 3. Citește informațiile de siguranță și acceptă-le.
-4. Scrie-ți adresa de e-mail. Îți trimitem un cod de 6 cifre.
-5. Scrie codul. Este valabil 10 minute.
-6. Citește termenii de utilizare și declarația de confidențialitate, bifează caseta și apasă pe Accept și continui. Ca să le recitești mai târziu, deschide Setări și caută Siguranță.
+4. Scrie codul. Este valabil 10 minute.
+5. Citește termenii de utilizare și declarația de confidențialitate, bifează caseta și apasă pe Accept și continui. Ca să le recitești mai târziu, deschide Setări și caută Siguranță.
+6. O cheie gratuită ajunge pentru început. Alege o IA, urmează pașii, apoi pune prima ta întrebare.
 Nu ai nicio parolă de ținut minte. În zilele aglomerate, persoanele noi s-ar putea să-și aștepte rândul. Îți trimitem un e-mail când vine al tău.
 ## Conectează-te pe alt dispozitiv
 Instalează CollabRater acolo, alege Am deja un cont și scrie aceeași adresă de e-mail. Abonamentul vine cu tine. Conversațiile și documentele nu, pentru că rămân pe dispozitivul pe care le-ai creat. Ca să le muți, folosește Fă o copie de rezervă pe dispozitivul vechi și Restaurează pe cel nou.
@@ -372,7 +372,12 @@ IA-urile citesc doar cuvintele din acel fișier. Nu pot căuta în contul tău �
 3. Apasă pe Aplicația mea de e-mail, Gmail sau Outlook. Acolo se deschide un e-mail nou cu textul tău.
 4. Verifică-l și trimite-l de acolo.
 Ca să trimiți prin e-mail o lucrare finalizată, apasă pe săgeata de descărcare de lângă ea, apoi pe Trimite prin e-mail. În editor, este în meniul cu trei puncte. O lucrare lungă se copiază, așa că lipește-o în e-mail. Ca să o trimiți ca fișier Word sau PDF, salvează mai întâi fișierul și atașează-l la e-mail.
-CollabRater nu se autentifică niciodată în e-mailul tău și nu îți vede niciodată căsuța poștală. IA-urile nu pot citi sau trimite e-mailuri.
+## Citește e-mailurile mele
+Deschide meniul, apasă pe Instrumente, apoi pe E-mail → Citește e-mailurile mele.
+Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului. Pentru Outlook, Hotmail și e-mailul de serviciu de la Microsoft, introdu adresa ta și atinge Conectare cu Microsoft. Nu ai nevoie de o parolă de aplicație.
+Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.
+Atinge un fișier dintr-un e-mail ca să-l deschizi. De acolo îl poți adăuga la mesajul tău sau îl poți salva. Un fișier pe care aplicația nu îl poate arăta se salvează pe dispozitivul tău.
+Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta. Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.
 
 # Lucrul cu codul
 ## Cere cod
@@ -407,6 +412,7 @@ Conversațiile, discuțiile private, boții, documentele și cheile tale rămân
 3. Salvează fișierul într-un loc sigur, departe de acest dispozitiv.
 O parolă de copie pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie. Discuțiile private, boții și lucrările finalizate sunt. Aplicația îți amintește o dată pe zi, dacă există ceva nou de copiat.
 După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.
+Tu decizi dacă o copie de rezervă are nevoie de parolă: pornește sau oprește Blochează copiile de rezervă cu parolă în Setări. Fără ea, oricine are fișierul îl poate citi. Aplicația micșorează singură ce salvează, ca un fișier ZIP, și nimic din conținut nu se schimbă. O copie de rezervă în cloudul tău are întotdeauna o parolă.
 ## Copie de rezervă în propriul tău cloud
 O copie care se află doar pe telefon se pierde odată cu telefonul. Deschide Setări, caută Confidențialitate și date și apasă pe Copie de rezervă în cloudul meu. CollabRater blochează mai întâi fișierul cu parola ta. Apoi telefonul întreabă unde să-l pună. Alege Google Drive, OneDrive sau altă aplicație de stocare pe care o ai pe telefon.
 Acea companie se ocupă de stocare, după propriii termeni și propriile prețuri. B² nu păstrează nicio copie și nu poate deschide fișierul. Ca să-l aduci înapoi, apasă pe Restaurează și alege fișierul din același loc.

@@ -37,12 +37,12 @@ Svi ispravci stižu zajedno nakon tjedna testiranja.
 3. Otvori CollabRater. Dok se učitava, vidiš početnu stranicu, a zatim se možeš prijaviti.
 CollabRater radi na Windowsima i na Androidu 9 ili novijem.
 ## Izradi svoj račun
-1. Odaberi Izradi račun.
-2. Odaberi mjesec i godinu rođenja, označi okvir koji kaže da imaš 18 ili više godina i dodirni Nastavi. Tvoj datum rođenja se ne sprema.
+1. Upiši svoju e-poštu. Šaljemo ti kod od 6 znamenki.
+2. Odaberi mjesec i godinu rođenja, označi okvir koji kaže da imaš 18 ili više godina i dodirni Izradi račun. Tvoj datum rođenja se ne sprema.
 3. Pročitaj sigurnosnu obavijest i prihvati je.
-4. Upiši svoju e-poštu. Šaljemo ti kod od 6 znamenki.
-5. Upiši kod. Vrijedi 10 minuta.
-6. Pročitaj uvjete korištenja i izjavu o privatnosti, označi okvir i dodirni Prihvaćam i nastavljam. Ako ih poslije želiš ponovno pročitati, otvori Postavke i potraži Sigurnost.
+4. Upiši kod. Vrijedi 10 minuta.
+5. Pročitaj uvjete korištenja i izjavu o privatnosti, označi okvir i dodirni Prihvaćam i nastavljam. Ako ih poslije želiš ponovno pročitati, otvori Postavke i potraži Sigurnost.
+6. Jedan besplatan ključ dovoljan je za početak. Odaberi AI, slijedi korake i zatim postavi svoje prvo pitanje.
 Ne moraš pamtiti nikakvu lozinku. U danima velike gužve novi korisnici možda će čekati svoj red. Kad dođe tvoj, javit ćemo ti e-poštom.
 ## Prijava na drugom uređaju
 Ondje instaliraj CollabRater, odaberi Već imam račun i upiši istu e-poštu. Tvoj paket ide s tobom. Tvoji razgovori i dokumenti ne idu jer ostaju na uređaju na kojem su nastali. Da ih prebaciš, upotrijebi Napravi sigurnosnu kopiju na starom uređaju i Vrati na novom.
@@ -372,7 +372,12 @@ AI čitaju samo riječi iz te datoteke. Ne mogu pregledavati tvoj račun ni išt
 3. Dodirni Moja aplikacija za e-poštu, Gmail ili Outlook. Ondje se otvara nova e-poruka s tvojim riječima.
 4. Provjeri je i pošalji odande.
 Da gotov rad pošalješ e-poštom, dodirni strelicu za preuzimanje pokraj njega, a zatim Pošalji e-poštom. U uređivaču je to u izborniku s tri točke. Dugačak se rad kopira, pa ga zalijepi u e-poruku. Da ga pošalješ kao datoteku Word ili PDF, najprije spremi datoteku pa je priloži e-poruci.
-CollabRater se nikad ne prijavljuje u tvoju e-poštu i nikad ne vidi tvoj sandučić. AI ne mogu čitati ni slati e-poštu.
+## Čitaj moju e-poštu
+Otvori izbornik, dodirni Alati, a zatim E-pošta → Čitaj moju e-poštu.
+Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa. Za Outlook, Hotmail i poslovnu e-poštu od Microsofta upiši svoju adresu i dodirni Prijava putem Microsofta. Za to ti ne treba lozinka za aplikaciju.
+Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.
+Dodirni datoteku u e-poruci da je otvoriš. Odatle je možeš dodati svojoj poruci ili spremiti. Datoteka koju aplikacija ne može prikazati sprema se na tvoj uređaj.
+Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću. Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
 
 # Rad s kodom
 ## Zatraži kod
@@ -407,6 +412,7 @@ Tvoji razgovori, privatni razgovori, botovi, dokumenti i ključevi ostaju zaklju
 3. Spremi datoteku na sigurno mjesto, dalje od ovog uređaja.
 Izgubljena lozinka sigurnosne kopije ne može se vratiti. Tvoji AI ključevi nisu u kopiji. Privatni razgovori, botovi i gotovi radovi jesu. Aplikacija te jednom dnevno podsjeti ako ima nešto novo za kopiranje.
 Nakon svakog razgovora aplikacija sama napravi sigurnosnu kopiju i zaključa je lozinkom za kopiju. To je jedna datoteka na ovom uređaju, u Downloads/CollabRater/Backups, i svaka nova zamjenjuje prethodnu. Ako nema dovoljno mjesta, ostaje prethodna. Ako izgubiš uređaj, gubiš i tu datoteku, zato čuvaj kopiju i negdje drugdje.
+Ti odlučuješ treba li sigurnosna kopija lozinku: u Postavkama uključi ili isključi Zaključaj sigurnosne kopije lozinkom. Bez nje datoteku može pročitati svatko tko je ima. Aplikacija sama smanjuje ono što sprema, poput ZIP datoteke, i ništa se u tome ne mijenja. Sigurnosna kopija u tvoj oblak uvijek ima lozinku.
 ## Sigurnosna kopija u vlastitom oblaku
 Kopija koja je samo na telefonu gubi se zajedno s telefonom. Otvori Postavke, potraži Privatnost i podaci i dodirni Sigurnosna kopija u mojem oblaku. CollabRater najprije zaključa datoteku tvojom lozinkom. Zatim telefon pita kamo da je stavi. Odaberi Google Drive, OneDrive ili drugu aplikaciju za pohranu koju imaš na telefonu.
 Pohranu vodi ta tvrtka, po svojim uvjetima i cijenama. B² ne čuva kopiju i ne može otvoriti datoteku. Da je vratiš, dodirni Vrati i odaberi datoteku na istom mjestu.

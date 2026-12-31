@@ -37,12 +37,12 @@ Minden javítás egyszerre jön, a teszthét után.
 3. Nyisd meg a CollabRatert. Betöltés közben a nyitóoldalt látod, utána bejelentkezhetsz.
 A CollabRater Windowson és Android 9-es vagy újabb rendszeren működik.
 ## Hozd létre a fiókodat
-1. Válaszd a Fiók létrehozása lehetőséget.
-2. Válaszd ki a születésed hónapját és évét, jelöld be a négyzetet, amely szerint 18 éves vagy idősebb vagy, majd koppints a Tovább gombra. A születési dátumodat nem mentjük el.
+1. Írd be az e-mail-címedet. Küldünk neked egy 6 számjegyű kódot.
+2. Válaszd ki a születésed hónapját és évét, jelöld be a négyzetet, amely szerint 18 éves vagy idősebb vagy, majd koppints a Fiók létrehozása gombra. A születési dátumodat nem mentjük el.
 3. Olvasd el a biztonsági tájékoztatót, és fogadd el.
-4. Írd be az e-mail-címedet. Küldünk neked egy 6 számjegyű kódot.
-5. Írd be a kódot. 10 percig érvényes.
-6. Olvasd el a felhasználási feltételeket és az adatvédelmi nyilatkozatot, jelöld be a négyzetet, és koppints az Elfogadom és folytatom gombra. Ha később újra el szeretnéd olvasni őket, nyisd meg a Beállításokat, és keresd meg a Biztonság részt.
+4. Írd be a kódot. 10 percig érvényes.
+5. Olvasd el a felhasználási feltételeket és az adatvédelmi nyilatkozatot, jelöld be a négyzetet, és koppints az Elfogadom és folytatom gombra. Ha később újra el szeretnéd olvasni őket, nyisd meg a Beállításokat, és keresd meg a Biztonság részt.
+6. Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed.
 Nincs jelszó, amelyet meg kellene jegyezned. Forgalmas napokon az új felhasználóknak előfordulhat, hogy várniuk kell a sorukra. Amikor te következel, e-mailt küldünk.
 ## Bejelentkezés másik eszközön
 Telepítsd ott a CollabRatert, válaszd a Már van fiókom lehetőséget, és írd be ugyanazt az e-mail-címet. A csomagod veled megy. A csevegéseid és a dokumentumaid nem, mert azon az eszközön maradnak, amelyen készültek. Az áthelyezésükhöz használd a régi eszközön a Biztonsági mentés, az újon a Visszaállítás gombot.
@@ -372,7 +372,12 @@ Az MI-k csak az adott fájl szavait olvassák. Nem tudnak böngészni a fiókodb
 3. Koppints a Saját levelezőalkalmazás, a Gmail vagy az Outlook gombra. Ott megnyílik egy új e-mail a szavaiddal.
 4. Nézd át, és onnan küldd el.
 Kész munka e-mailben küldéséhez koppints a mellette lévő letöltési nyílra, majd a Küldés e-mailben pontra. A szerkesztőben ez a három pontos menüben van. A hosszú munka a vágólapra kerül, ezért illeszd be az e-mailbe. Ha Word- vagy PDF-fájlként küldenéd, előbb mentsd el a fájlt, aztán csatold az e-mailhez.
-A CollabRater soha nem jelentkezik be az e-mail-fiókodba, és soha nem látja a leveleidet. Az MI-k nem tudnak e-mailt olvasni vagy küldeni.
+## E-mailjeim olvasása
+Nyisd meg a menüt, koppints az Eszközök, majd az E-mail pontra → E-mailjeim olvasása.
+Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni. Outlook, Hotmail és a Microsoft céges e-mailje esetén add meg a címedet, és koppints a Bejelentkezés Microsofttal gombra. Ehhez nem kell alkalmazásjelszó.
+A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.
+Koppints egy fájlra az e-mailben a megnyitásához. Onnan hozzáadhatod az üzenetedhez, vagy mentheted. Amit az alkalmazás nem tud megmutatni, azt az eszközödre menti.
+Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban. A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
 
 # Munka kóddal
 ## Kérj kódot
@@ -407,6 +412,7 @@ A csevegéseid, privát beszélgetéseid, botjaid, dokumentumaid és kulcsaid z�
 3. Mentsd a fájlt biztonságos helyre, ettől az eszköztől távol.
 A mentés elveszett jelszava nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben. A privát beszélgetések, a botok és a kész munkák benne vannak. Az alkalmazás naponta egyszer emlékeztet, ha van új mentenivaló.
 Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is.
+Te döntöd el, kell-e jelszó a biztonsági mentéshez: a Beállításokban kapcsold be vagy ki a Biztonsági mentések zárolása jelszóval lehetőséget. Nélküle bárki elolvashatja a fájlt, akinél ott van. Az alkalmazás magától kisebbre csomagolja, amit ment, mint egy ZIP-fájlt, és semmi sem változik benne. A felhődbe készített biztonsági mentésnek mindig van jelszava.
 ## Biztonsági mentés a saját felhődbe
 Az a másolat, amely csak a telefonon van, a telefonnal együtt elvész. Nyisd meg a Beállításokat, keresd meg az Adatvédelem és adatok részt, és koppints a Biztonsági mentés a felhőmbe gombra. A CollabRater előbb zárolja a fájlt a jelszavaddal. Aztán a telefon megkérdezi, hová tegye. Válaszd a Google Drive-ot, a OneDrive-ot vagy a telefonodon lévő más tárolóalkalmazást.
 A tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A B² nem őriz másolatot, és nem tudja megnyitni a fájlt. A visszahozásához koppints a Visszaállítás gombra, és válaszd ki a fájlt ugyanarról a helyről.

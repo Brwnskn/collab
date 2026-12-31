@@ -50,6 +50,8 @@ Viesteistä tarkistetaan uhkaukset, lapsiin kohdistuva vahinko, hengenvaara ja m
 Jos puhut kirjoittamisen sijaan, äänesi muutetaan tekstiksi. Androidissa CollabRater tekee sen itse laitteellasi, eikä ääni koskaan poistu siitä. Muilla laitteilla sen tekee valmistajan palvelu, kuten Microsoft tai Apple, ja se voi lähettää äänen kyseiselle yritykselle. Kun CollabRater lukee vastauksia omalla äänellään, ääni luodaan laitteellasi. Emme koskaan nauhoita tai säilytä ääntäsi.
 ## Videopuhelut
 Videopuhelu käydään valitsemassasi palvelussa, kuten Google Meetissä, Microsoft Teamsissa tai Zoomissa. Kyseinen yritys saa puhelun ja noudattaa omia tietosuojasääntöjään. Puhelu ei koskaan kulje B²:n kautta.
+## Lue sähköpostini
+Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi. Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
 ## Pilvitallennus
 Jos tallennat varmuuskopion pilvipalveluun, tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. Tiedosto lukitaan salasanallasi ennen kuin se lähtee sovelluksesta.
 ## Valintasi

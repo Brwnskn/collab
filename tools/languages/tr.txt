@@ -520,7 +520,7 @@
 536|Bu video 14 MB’den büyük. Daha kısa birini seç ya da önce video düzenleyicide kes.
 537|Yasal bildirim
 538|CollabRater, B² tarafından işletilir.
-540|Bu, kendi hesabında bir e-posta başlatır. Orada kontrol edip gönderirsin. CollabRater gelen kutunu asla görmez.
+540|Bu, kendi hesabında bir e-posta başlatır. Orada kontrol edip gönderirsin.
 541|Kime
 542|Konu
 543|Mesaj
@@ -685,3 +685,27 @@
 694|Ses indirilemedi: {language}.
 695|{language} sesi {all} MB. Şimdi indirilsin mi?
 696|CollabRater yetişkin sitelerini açmaz.
+697|Yedekleri parolayla kilitle
+698|Parola olmadan dosyaya sahip olan herkes onu okuyabilir.
+699|E-postalarımı oku
+700|Uygulama parolası
+701|Posta sunucusu
+702|E-posta adresini ve normal parolanı değil, bir uygulama parolasını gir. Gmail, Yahoo ve iCloud’da bunu hesabının güvenlik ayarlarında oluşturabilirsin.
+703|Outlook ve Hotmail burada henüz okunamıyor, çünkü Microsoft kendi oturum açma yöntemini istiyor.
+704|Cihazın doğrudan e-posta şirketinle konuşur ve B² bunun hiçbirini görmez. Parola bu cihazda kilitli kalır ve yedekte yer almaz. Yapay zekâlar bir e-postayı yalnızca sen onu bir mesaja eklediğinde görür. Burada okumak posta kutunda hiçbir şeyi değiştirmez.
+705|Adres veya uygulama parolası kabul edilmedi.
+706|E-postana ulaşılamıyor. İnternet bağlantını ve posta sunucusunu kontrol et.
+707|Burada e-posta yok.
+708|Yanıtla
+709|Yeniden kontrol et
+710|Bu e-postanın bağlantısını kes
+711|Daha eski e-postaları göster
+712|Bu e-posta uygulama için çok büyük. Sonu burada eksik.
+713|Microsoft ile oturum aç
+714|Outlook, Hotmail ve Microsoft iş e-postası için adresini gir ve Microsoft ile oturum aç’a dokun. Bunun için uygulama parolası gerekmez.
+715|Bu kodu kopyala ve Microsoft’un sayfasını aç. Kodu oraya yapıştır ve oturum aç. Sonra buraya dön.
+716|Microsoft’un sayfasını aç
+717|Microsoft gelen kutunu açmıyor mu? outlook.com’da Ayarlar, Posta, İletme ve IMAP’i aç ve IMAP’i etkinleştir. Sonra yeniden dene.
+718|Microsoft oturumunu açmadı. Lütfen orada yeniden oturum aç.
+719|Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.
+720|Başlamak için bir ücretsiz anahtar yeter. Bir yapay zekâ seç, adımları izle, sonra ilk sorunu sor.

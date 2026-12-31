@@ -528,7 +528,7 @@
 536|Questo video supera i 14 MB. Scegline uno più corto, oppure taglialo prima nell’editor video.
 537|Note legali
 538|CollabRater è gestito da B².
-540|Questo inizia un’email nel tuo account. La controlli e la invii da lì. CollabRater non vede mai la tua posta.
+540|Questo inizia un’email nel tuo account. La controlli e la invii da lì.
 541|A
 542|Oggetto
 543|Messaggio
@@ -693,3 +693,27 @@
 694|Non è stato possibile scaricare la voce per {language}.
 695|La voce per {language} è di {all} MB. Scaricarla ora?
 696|CollabRater non apre siti per adulti.
+697|Blocca i backup con una password
+698|Senza password, chiunque abbia il file può leggerlo.
+699|Leggi le mie email
+700|Password per le app
+701|Server di posta
+702|Inserisci il tuo indirizzo email e una password per le app, non la tua password normale. Gmail, Yahoo e iCloud ti permettono di crearne una nelle impostazioni di sicurezza dell’account.
+703|Outlook e Hotmail non si possono ancora leggere qui, perché Microsoft richiede il proprio accesso.
+704|Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella.
+705|L’indirizzo o la password per le app non è stata accettata.
+706|Impossibile raggiungere la tua posta. Controlla la connessione internet e il server di posta.
+707|Qui non ci sono email.
+708|Rispondi
+709|Controlla di nuovo
+710|Scollega questa email
+711|Mostra le email più vecchie
+712|Questa email è troppo grande per l’app. Qui manca la fine.
+713|Accedi con Microsoft
+714|Per Outlook, Hotmail e la posta di lavoro di Microsoft, inserisci il tuo indirizzo e tocca Accedi con Microsoft. Non ti serve una password per le app.
+715|Copia questo codice e apri la pagina di Microsoft. Incolla lì il codice e accedi. Poi torna qui.
+716|Apri la pagina di Microsoft
+717|Microsoft non apre la tua casella? Su outlook.com apri Impostazioni, Posta, Inoltro e IMAP e attiva IMAP. Poi riprova.
+718|Microsoft non ti ha fatto accedere. Accedi di nuovo lì.
+719|Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.
+720|Una chiave gratuita basta per iniziare. Scegli un’IA, segui i passaggi e poi fai la tua prima domanda.

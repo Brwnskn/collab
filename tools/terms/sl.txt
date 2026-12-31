@@ -50,6 +50,8 @@ V sporočilih se preverjajo grožnje, škodovanje otrokom, življenjska nevarnos
 Če govoriš, namesto da tipkaš, se tvoj glas pretvori v besedilo. V Androidu to naredi CollabRater sam v tvoji napravi in zvok je nikoli ne zapusti. V drugih napravah to naredi storitev proizvajalca, na primer Microsofta ali Appla, in lahko zvok pošlje temu podjetju. Ko CollabRater bere odgovore s svojim glasom, zvok nastane v tvoji napravi. Tvojega glasu nikoli ne snemamo in ne hranimo.
 ## Videoklici
 Videoklic poteka v storitvi, ki jo izbereš, kot so Google Meet, Microsoft Teams ali Zoom. Tisto podjetje prejme klic in upošteva svoja pravila o zasebnosti. Klic nikoli ne gre prek B².
+## Beri mojo e-pošto
+Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar. Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
 ## Shramba v oblaku
 Če varnostno kopijo shraniš v storitev v oblaku, shrambo vodi tisto podjetje po svojih pogojih in cenah. Datoteka se zaklene s tvojim geslom, preden zapusti aplikacijo.
 ## Tvoje možnosti

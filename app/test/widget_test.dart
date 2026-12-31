@@ -16,6 +16,7 @@ import 'package:collabrater/connections.dart';
 import 'package:collabrater/media.dart';
 import 'package:collabrater/models.dart';
 import 'package:collabrater/l10n/app_localizations.dart';
+import 'package:collabrater/mail.dart' show MailAccount;
 import 'package:collabrater/languages.dart';
 import 'package:collabrater/linux.dart';
 import 'package:collabrater/relay.dart';
@@ -37,7 +38,7 @@ import 'package:collabrater/vault.dart';
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:collabrater/windows.dart' show AiWindows, seatFont, tableSeats;
 import 'package:collabrater/workspace.dart';
-import 'package:cryptography/cryptography.dart' show Ed25519;
+import 'package:cryptography/cryptography.dart' show AesGcm, Ed25519, Hmac, Pbkdf2;
 import 'package:flutter/foundation.dart' show debugDefaultTargetPlatformOverride;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -207,13 +208,15 @@ Future<void> online(WidgetTester tester) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> enterBirth(WidgetTester tester, String year) async {
+Future<void> enterStart(WidgetTester tester, String year, {String email = 'carl@example.com'}) async {
+  await tester.enterText(find.byKey(const Key('email')), email);
   await tap(tester, find.byKey(const Key('month')));
   await tester.tap(find.text('May').last);
   await tester.pumpAndSettle();
   await tester.enterText(find.byKey(const Key('year')), year);
+  expect(tester.widget<FilledButton>(find.byKey(const Key('create'))).onPressed, isNull, reason: 'the box for adults is not ticked yet');
   await tap(tester, find.byKey(const Key('adult')));
-  await tap(tester, find.text('Continue'));
+  await tap(tester, find.byKey(const Key('create')));
 }
 
 http.StreamedResponse sse(List<Object> events) => http.StreamedResponse(
@@ -223,20 +226,22 @@ void main() {
   group('signing in', () {
     testWidgets('an adult signs up, reaches the chat, signs out and back in, and deletes the account', (tester) async {
       final world = await open(tester);
-      await tap(tester, find.text('Create account'));
-      await enterBirth(tester, '1965');
+      await enterStart(tester, '1965', email: 'no address');
+      expect(find.textContaining('may not use CollabRater to threaten'), findsNothing, reason: 'the address is wrong');
+      await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+      await tap(tester, find.byKey(const Key('create')));
       expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
       expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
       await tap(tester, find.text('I agree'));
-      expect(find.byKey(const Key('email')), findsOneWidget, reason: 'no card is asked for');
+      expect(find.byKey(const Key('code')), findsOneWidget, reason: 'no card is asked for, and the email only once');
       for (final again in [false, true]) {
         if (again) {
           await world.session.signOut();
           await tester.pumpAndSettle();
           await tap(tester, find.text('I already have an account'));
+          await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+          await tap(tester, find.text('Send my code'));
         }
-        await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
-        await tap(tester, find.text('Send my code'));
         await tester.enterText(find.byKey(const Key('code')), world.session.api.practiceCode!);
         await tap(tester, find.text('Sign in'));
         if (!again) {
@@ -266,11 +271,10 @@ void main() {
 
     testWidgets('someone under 18 is refused and cannot change the date', (tester) async {
       final world = await open(tester);
-      await tap(tester, find.text('Create account'));
-      await enterBirth(tester, '2012');
+      await enterStart(tester, '2012');
       expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
       await tester.enterText(find.byKey(const Key('year')), '1980');
-      await tap(tester, find.text('Continue'));
+      await tap(tester, find.byKey(const Key('create')));
       expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
       await close(tester, world);
     });
@@ -1548,17 +1552,13 @@ void main() {
         }
       }
 
-      expect(find.textContaining('can’t run without a key'), findsOneWidget);
-      await everyLanguage('lesson');
-      await tap(tester, find.byKey(const Key('setupNext')));
-      expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull);
-      await everyLanguage('look');
-      await tap(tester, find.byKey(const Key('place')));
-      await tester.tap(find.text('United States').last);
-      await tester.pumpAndSettle();
-      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(find.text('Step 1 of 2'), findsOneWidget);
+      expect(find.textContaining('One free key is enough to start'), findsOneWidget);
+      expect(w.settings.place, 'us', reason: 'the app takes over what it knows');
       expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull, reason: 'no key, no going on');
       await everyLanguage('keys');
+      expect(find.byKey(const Key('get-mistral-small')), findsNothing, reason: 'the paid ones open with a tap');
+      await tap(tester, find.byKey(const Key('paidList')));
       for (final ai in ['gemini', 'gpt-oss', 'mistral-small']) {
         await tap(tester, find.byKey(Key('get-$ai')));
         if (ai == 'gemini') {
@@ -1575,8 +1575,6 @@ void main() {
       }
       await tap(tester, find.byKey(const Key('setupNext')));
       expect(w.current!.seats.map((s) => s.ai), ['gemini', 'gpt-oss', 'mistral-small']);
-      await everyLanguage('team');
-      await tap(tester, find.byKey(const Key('setupNext')));
       expect(find.byKey(const Key('setupDone')), findsNothing, reason: 'nobody goes on before an AI has answered');
       await everyLanguage('try');
       await tester.ensureVisible(find.byKey(const Key('tryIt')));
@@ -1851,9 +1849,11 @@ void main() {
       final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
       await w.addKey('claude', 'secret-key-value');
       await w.send('hello', to: 'gpt-oss');
+      w.mail = const MailAccount('me@example.com', 'secret-mail-password', 'imap.example.com');
       final file = await w.backup('correct horse');
       final opened = jsonEncode(await Vault.openWithPassword(file, 'correct horse'));
       expect(opened, isNot(contains('secret-key-value')));
+      expect(opened, isNot(contains('secret-mail-password')));
       final other = await workspace();
       expect(await other.restoreBackup(file, 'correct horse'), greaterThan(0));
       expect(other.search('hello').length, 1);
@@ -1901,6 +1901,69 @@ void main() {
       expect(b.docs.first.content, [{'insert': 'two\n'}]);
     }, timeout: const Timeout(Duration(minutes: 3)));
 
+    test('a backup is packed smaller without a letter changed, and the user decides about the password', () async {
+      final words = {'chats': [], 'text': List.filled(5000, 'Grüße, 你好, שלום \n').join()};
+      for (final password in ['correct horse', null]) {
+        final file = await Vault.lockWithPassword(words, password);
+        expect(Vault.hasLock(file), password != null);
+        expect(file.length, lessThan(jsonEncode(words).length ~/ 10));
+        expect(await Vault.openWithPassword(file, password ?? ''), words);
+      }
+      final w = await workspace(), other = await workspace();
+      await w.send('hello', to: 'gpt-oss');
+      w.lockBackups(false);
+      expect(w.backsUpItself, isFalse, reason: 'the user makes the first one');
+      w.backedUp('for the cloud');
+      final kept = <String>[];
+      await w.backUpItself((_, text) async {
+        kept.add(text);
+        return true;
+      });
+      expect(Vault.hasLock(kept.single), isFalse);
+      expect(await other.restoreBackup(kept.single, ''), greaterThan(0));
+      w.lockBackups(true);
+      expect(w.backsUpItself, isFalse, reason: 'now it needs a password first');
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
+    test('a backup brings back what is scheduled and the finances, and both count as something new', () async {
+      final noon = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => noon);
+      await w.send('hello', to: 'gpt-oss');
+      w.backedUp('correct horse');
+      final kept = <String>[];
+      Future<bool> keep(String _, String text) async {
+        kept.add(text);
+        return true;
+      }
+
+      await w.backUpItself(keep);
+      expect(kept, hasLength(1));
+      w.money = [...w.money, Entry(id: 'rent', cents: -90000, what: 'Rent', on: noon)];
+      await w.backUpItself(keep);
+      expect(kept, hasLength(2), reason: 'an entry in the finances is something new');
+      w.scheduled = [
+        Scheduled(id: 'over', text: 'once, and over tomorrow', at: DateTime(2026, 12, 25, 18)),
+        Scheduled(id: 'later', text: 'once', at: DateTime(2026, 12, 30, 9)),
+        Scheduled(id: 'daily', text: 'every day', at: DateTime(2026, 12, 25, 18), every: 'day'),
+      ];
+      await w.backUpItself(keep);
+      expect(kept, hasLength(3), reason: 'so is a plan');
+      final other = await workspace(clock: () => DateTime(2026, 12, 26, 12));
+      await other.restoreBackup(kept.last, 'correct horse');
+      expect(other.money.single.cents, -90000);
+      expect([for (final x in other.scheduled) (x.id, x.at)], [('daily', DateTime(2026, 12, 26, 18)), ('later', DateTime(2026, 12, 30, 9))]);
+      expect(await other.restoreBackup(kept.last, 'correct horse'), 0, reason: 'nothing comes twice');
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
+    test('a backup from before still opens', () async {
+      // Made by the app before backups were packed.
+      final salt = List.filled(16, 7), nonce = List.filled(12, 3);
+      final key = await Pbkdf2(macAlgorithm: Hmac.sha256(), iterations: 210000, bits: 256).deriveKeyFromPassword(password: 'correct horse', nonce: salt);
+      final box = await AesGcm.with256bits().encrypt(utf8.encode('{"chats":[],"docs":[]}'), secretKey: key, nonce: nonce);
+      final old = jsonEncode({'app': 'CollabRater', 'v': 1, 'salt': base64Encode(salt), 'data': base64Encode(box.concatenation())});
+      expect(await Vault.openWithPassword(old, 'correct horse'), {'chats': [], 'docs': []});
+    }, timeout: const Timeout(Duration(minutes: 3)));
+
     test('a damaged part brings back nothing at all, and a newer kind of backup is refused', () async {
       final w = await workspace();
       const word = 'correct horse';
@@ -1909,7 +1972,7 @@ void main() {
       await expectLater(w.restoreBackup(half, word), throwsA(anything));
       expect(w.chats, hasLength(before));
       final newer = jsonDecode(await w.backup(word)) as Map;
-      newer['v'] = 2;
+      newer['v'] = 3;
       await expectLater(w.restoreBackup(jsonEncode(newer), word), throwsA(anything));
     }, timeout: const Timeout(Duration(minutes: 3)));
   });
@@ -2322,6 +2385,44 @@ void main() {
       final word = utf8.decode(ZipDecoder().decodeBytes(toWord([...blocks, ...cover])).findFile('word/document.xml')!.content);
       expect(word, contains('F97D14'));
       expect(utf8.decode((await tester.runAsync(() => toPdf(blocks)))!.sublist(0, 5)), '%PDF-');
+    });
+
+    testWidgets('the inbox says why it cannot be read, and keeps no password that does not work', (tester) async {
+      final kept = <MailAccount?>[], asked = <String>[];
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Scaffold(
+          body: InboxTool(
+            account: null,
+            onAccount: kept.add,
+            onRenewed: (_) {},
+            onUse: (_) {},
+            onReply: (_, _) {},
+            onClose: () {},
+            line: (server) async {
+              asked.add(server);
+              throw const SocketException('no internet');
+            },
+          ),
+        ),
+      ));
+      final t = T.of(tester.element(find.byType(InboxTool)));
+      Future<void> connect(String address) async {
+        await tester.enterText(find.byKey(const Key('mailAddress')), address);
+        await tester.enterText(find.byKey(const Key('mailPassword')), 'abcdefghijklmnop');
+        await tester.ensureVisible(find.byKey(const Key('mailConnect')));
+        await tester.tap(find.byKey(const Key('mailConnect')));
+        await tester.pumpAndSettle();
+      }
+
+      await connect('me@hotmail.com');
+      expect(find.text(t.mailMicrosoft), findsOneWidget);
+      expect(asked, isEmpty);
+      await connect('me@example.com');
+      expect(asked, ['imap.example.com']);
+      expect(find.text(t.mailOffline), findsOneWidget);
+      expect(kept, isEmpty);
     });
   });
 

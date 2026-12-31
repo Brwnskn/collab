@@ -50,6 +50,8 @@ Berichten worden gecontroleerd op bedreigingen, schade aan kinderen, levensgevaa
 Als je praat in plaats van typt, wordt je stem omgezet in tekst. Op Android doet CollabRater dat zelf op je apparaat, en het geluid verlaat het nooit. Op andere apparaten doet de dienst van de fabrikant dat, zoals Microsoft of Apple, en die kan het geluid naar dat bedrijf sturen. Als CollabRater antwoorden voorleest met zijn eigen stem, wordt het geluid op je apparaat gemaakt. We nemen je stem nooit op en bewaren die nooit.
 ## Videogesprekken
 Een videogesprek loopt via de dienst die je kiest, zoals Google Meet, Microsoft Teams of Zoom. Dat bedrijf ontvangt het gesprek en volgt zijn eigen privacybeleid. Het gesprek gaat nooit via B².
+## Mijn e-mail lezen
+Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox. Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.
 ## Cloudopslag
 Sla je een back-up op bij een clouddienst, dan verzorgt dat bedrijf de opslag onder zijn eigen voorwaarden en prijzen. Het bestand wordt met je wachtwoord vergrendeld voordat het de app verlaat.
 ## Jouw keuzes

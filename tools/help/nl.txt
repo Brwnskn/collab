@@ -37,12 +37,12 @@ Alle verbeteringen komen tegelijk, na de testweek.
 3. Open CollabRater. Je ziet de openingspagina terwijl de app laadt, daarna kun je inloggen.
 CollabRater werkt op Windows en op Android 9 of nieuwer.
 ## Je account maken
-1. Kies Account maken.
-2. Kies de maand en het jaar waarin je bent geboren, vink het vakje aan dat zegt dat je 18 jaar of ouder bent en tik op Doorgaan. Je geboortedatum wordt niet opgeslagen.
+1. Vul je e-mailadres in. We sturen je een code van 6 cijfers.
+2. Kies de maand en het jaar waarin je bent geboren, vink het vakje aan dat zegt dat je 18 jaar of ouder bent en tik op Account maken. Je geboortedatum wordt niet opgeslagen.
 3. Lees de veiligheidsmelding en ga ermee akkoord.
-4. Vul je e-mailadres in. We sturen je een code van 6 cijfers.
-5. Vul de code in. Die werkt 10 minuten.
-6. Lees de gebruiksvoorwaarden en de privacyverklaring, vink het vakje aan en tik op Akkoord en doorgaan. Wil je ze later nog eens lezen, open dan Instellingen en zoek Veiligheid.
+4. Vul de code in. Die werkt 10 minuten.
+5. Lees de gebruiksvoorwaarden en de privacyverklaring, vink het vakje aan en tik op Akkoord en doorgaan. Wil je ze later nog eens lezen, open dan Instellingen en zoek Veiligheid.
+6. Eén gratis sleutel is genoeg om te beginnen. Kies een AI, volg de stappen en stel dan je eerste vraag.
 Je hoeft geen wachtwoord te onthouden. Op drukke dagen moeten nieuwe mensen soms op hun beurt wachten. We mailen je als jij aan de beurt bent.
 ## Inloggen op een ander apparaat
 Installeer CollabRater daar, kies Ik heb al een account en vul hetzelfde e-mailadres in. Je abonnement gaat met je mee. Je chats en documenten niet, want die blijven op het apparaat waarop je ze hebt gemaakt. Wil je ze overzetten, gebruik dan Back-up maken op het oude apparaat en Terugzetten op het nieuwe.
@@ -372,7 +372,12 @@ De AI’s lezen alleen de woorden in dat bestand. Ze kunnen niet in je account r
 3. Tik op Mijn e-mailapp, Gmail of Outlook. Daar opent een nieuwe e-mail met jouw woorden erin.
 4. Controleer de e-mail en verstuur die daar.
 Wil je voltooid werk mailen, tik dan op de downloadpijl ernaast en daarna op Per e-mail versturen. In de editor staat dit in het menu met de drie puntjes. Lang werk wordt gekopieerd, dus plak het in de e-mail. Wil je het als Word- of PDF-bestand sturen, sla het bestand dan eerst op en voeg het toe aan je e-mail.
-CollabRater logt nooit in op je e-mail en ziet nooit je inbox. De AI’s kunnen geen e-mail lezen of versturen.
+## Mijn e-mail lezen
+Open het menu, tik op Hulpmiddelen en daarna op E-mail → Mijn e-mail lezen.
+Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmail, Yahoo en iCloud maak je er een in de beveiligingsinstellingen van je account. Voor Outlook, Hotmail en werkmail van Microsoft vul je je adres in en tik je op Aanmelden bij Microsoft. Daar heb je geen app-wachtwoord voor nodig.
+Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.
+Tik op een bestand in een e-mail om het te openen. Daar kun je het aan je bericht toevoegen of opslaan. Een bestand dat de app niet kan tonen, wordt op je apparaat opgeslagen.
+Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox. Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.
 
 # Werken met code
 ## Om code vragen
@@ -407,6 +412,7 @@ Je chats, privégesprekken, bots, documenten en sleutels blijven vergrendeld op 
 3. Bewaar het bestand op een veilige plek, niet op dit apparaat.
 Een verloren back-upwachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up. Privégesprekken, bots en voltooid werk wel. De app herinnert je er één keer per dag aan als er iets nieuws is om te bewaren.
 Na elk gesprek maakt de app zelf een back-up en vergrendelt die met het back-upwachtwoord. Het is één bestand op dit apparaat, in Downloads/CollabRater/Backups, en elke nieuwe vervangt de vorige. Is er niet genoeg ruimte, dan blijft de vorige staan. Raak je het apparaat kwijt, dan ben je dit bestand ook kwijt, dus bewaar ergens anders ook een kopie.
+Jij beslist of een back-up een wachtwoord nodig heeft: zet Back-ups met een wachtwoord vergrendelen aan of uit bij Instellingen. Zonder wachtwoord kan iedereen die het bestand heeft het lezen. De app pakt wat ze bewaart zelf kleiner in, zoals een ZIP-bestand, en er verandert niets in. Een back-up naar je cloud heeft altijd een wachtwoord.
 ## Een back-up in je eigen cloudopslag
 Een back-up die alleen op je telefoon staat, raak je samen met je telefoon kwijt. Open Instellingen, zoek Privacy en gegevens en tik op Back-up in mijn cloud. CollabRater vergrendelt het bestand eerst met je wachtwoord. Daarna vraagt je telefoon waar het moet komen. Kies Google Drive, OneDrive of een andere opslagapp op je telefoon.
 Dat bedrijf verzorgt de opslag, onder zijn eigen voorwaarden en prijzen. B² bewaart geen kopie en kan het bestand niet openen. Wil je het terughalen, tik dan op Terugzetten en kies het bestand op dezelfde plek.

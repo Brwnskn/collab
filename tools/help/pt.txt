@@ -37,12 +37,12 @@ As correções chegam todas juntas depois da semana de teste.
 3. Abre o CollabRater. A página de abertura aparece enquanto carrega, e depois podes iniciar sessão.
 O CollabRater funciona no Windows e no Android 9 ou mais recente.
 ## Criar a tua conta
-1. Escolhe Criar conta.
-2. Escolhe o mês e o ano em que nasceste, assinala a caixa que diz que tens 18 anos ou mais e toca em Continuar. A tua data de nascimento não é guardada.
+1. Escreve o teu e-mail. Enviamos-te um código de 6 algarismos.
+2. Escolhe o mês e o ano em que nasceste, assinala a caixa que diz que tens 18 anos ou mais e toca em Criar conta. A tua data de nascimento não é guardada.
 3. Lê o aviso de segurança e aceita-o.
-4. Escreve o teu e-mail. Enviamos-te um código de 6 algarismos.
-5. Escreve o código. Funciona durante 10 minutos.
-6. Lê os termos de utilização e a declaração de privacidade, assinala a caixa e toca em Aceitar e continuar. Para os leres de novo mais tarde, abre as Definições e procura Segurança.
+4. Escreve o código. Funciona durante 10 minutos.
+5. Lê os termos de utilização e a declaração de privacidade, assinala a caixa e toca em Aceitar e continuar. Para os leres de novo mais tarde, abre as Definições e procura Segurança.
+6. Uma chave grátis chega para começar. Escolhe uma IA, segue os passos e depois faz a tua primeira pergunta.
 Não há nenhuma palavra-passe para decorar. Em dias de muito movimento, as pessoas novas podem ter de esperar pela sua vez. Enviamos-te um e-mail quando chegar a tua.
 ## Iniciar sessão noutro dispositivo
 Instala lá o CollabRater, escolhe Já tenho conta e escreve o mesmo e-mail. O teu plano vai contigo. Os teus chats e documentos não, porque ficam no dispositivo onde os criaste. Para os mudares, usa Fazer cópia de segurança no dispositivo antigo e Restaurar no novo.
@@ -372,7 +372,12 @@ As IA leem apenas as palavras desse ficheiro. Não podem ver a tua conta nem mud
 3. Toca em A minha app de e-mail, Gmail ou Outlook. Abre-se lá um e-mail novo com as tuas palavras.
 4. Verifica-o e envia-o a partir de lá.
 Para enviares por e-mail um trabalho terminado, toca na seta de transferência ao lado e depois em Enviar por e-mail. No editor está no menu dos três pontos. Um trabalho longo é copiado, por isso cola-o no e-mail. Para o enviares como ficheiro Word ou PDF, guarda primeiro o ficheiro e anexa-o no teu e-mail.
-O CollabRater nunca inicia sessão no teu e-mail e nunca vê a tua caixa de entrada. As IA não podem ler nem enviar e-mails.
+## Ler o meu email
+Abre o menu, toca em Ferramentas e depois em E-mail → Ler o meu email.
+Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta. Para o Outlook, o Hotmail e o email de trabalho da Microsoft, escreve o teu endereço e toca em Iniciar sessão com a Microsoft. Para isso não precisas de palavra-passe de aplicação.
+A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.
+Toca num ficheiro de um email para o abrir. A partir daí podes adicioná-lo à tua mensagem ou guardá-lo. Um ficheiro que a app não consegue mostrar é guardado no teu dispositivo.
+O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio. Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
 
 # Trabalhar com código
 ## Pedir código
@@ -407,6 +412,7 @@ Os teus chats, conversas privadas, bots, documentos e chaves ficam neste disposi
 3. Guarda o ficheiro num lugar seguro, longe deste dispositivo.
 Uma palavra-passe perdida da cópia não pode ser recuperada. As tuas chaves de IA não estão na cópia. As conversas privadas, os bots e os trabalhos terminados estão. A aplicação lembra-te uma vez por dia, se houver algo novo para copiar.
 Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.
+Tu decides se uma cópia de segurança precisa de palavra-passe: liga ou desliga Bloquear cópias de segurança com palavra-passe nas Definições. Sem ela, qualquer pessoa que tenha o ficheiro pode lê-lo. A app comprime sozinha o que guarda, como um ficheiro ZIP, e nada lá dentro muda. Uma cópia de segurança na tua nuvem tem sempre palavra-passe.
 ## Cópia de segurança no teu próprio armazenamento na nuvem
 Uma cópia que está só no teu telemóvel perde-se com o telemóvel. Abre as Definições, procura Privacidade e dados e toca em Cópia de segurança na minha nuvem. O CollabRater bloqueia primeiro o ficheiro com a tua palavra-passe. Depois o teu telemóvel pergunta onde o pôr. Escolhe o Google Drive, o OneDrive ou outra app de armazenamento que tenhas no telemóvel.
 Essa empresa gere o armazenamento, segundo os seus próprios termos e preços. A B² não guarda uma cópia e não consegue abrir o ficheiro. Para o recuperares, toca em Restaurar e escolhe o ficheiro no mesmo lugar.

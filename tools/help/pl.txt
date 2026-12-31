@@ -37,12 +37,12 @@ Wszystkie poprawki pojawią się razem po tygodniu testów.
 3. Otwórz CollabRater. Podczas ładowania widać stronę startową, a potem możesz się zalogować.
 CollabRater działa w systemie Windows oraz na Androidzie 9 i nowszym.
 ## Zakładanie konta
-1. Wybierz Utwórz konto.
-2. Wybierz miesiąc i rok urodzenia, zaznacz pole mówiące, że masz co najmniej 18 lat, i dotknij Dalej. Twoja data urodzenia nie jest zapisywana.
+1. Wpisz swój e-mail. Wyślemy ci 6-cyfrowy kod.
+2. Wybierz miesiąc i rok urodzenia, zaznacz pole mówiące, że masz co najmniej 18 lat, i dotknij Utwórz konto. Twoja data urodzenia nie jest zapisywana.
 3. Przeczytaj informację o bezpieczeństwie i ją zaakceptuj.
-4. Wpisz swój e-mail. Wyślemy ci 6-cyfrowy kod.
-5. Wpisz kod. Działa przez 10 minut.
-6. Przeczytaj warunki korzystania i oświadczenie o prywatności, zaznacz pole i dotknij Zgadzam się i kontynuuję. Aby przeczytać je później jeszcze raz, otwórz Ustawienia i znajdź Bezpieczeństwo.
+4. Wpisz kod. Działa przez 10 minut.
+5. Przeczytaj warunki korzystania i oświadczenie o prywatności, zaznacz pole i dotknij Zgadzam się i kontynuuję. Aby przeczytać je później jeszcze raz, otwórz Ustawienia i znajdź Bezpieczeństwo.
+6. Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.
 Nie musisz pamiętać żadnego hasła. W dni dużego ruchu nowe osoby mogą czekać na swoją kolej. Gdy przyjdzie twoja, wyślemy ci e-mail.
 ## Logowanie na innym urządzeniu
 Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój plan przechodzi razem z tobą. Twoje czaty i dokumenty nie, bo zostają na urządzeniu, na którym powstały. Aby je przenieść, użyj Utwórz kopię zapasową na starym urządzeniu i Przywróć na nowym.
@@ -372,7 +372,12 @@ AI czytają tylko słowa z tego pliku. Nie mogą przeglądać twojego konta ani 
 3. Dotknij Moja aplikacja pocztowa, Gmail lub Outlook. Otworzy się tam nowy e-mail z twoimi słowami.
 4. Sprawdź go i wyślij stamtąd.
 Aby wysłać gotową pracę e-mailem, dotknij strzałki pobierania obok niej, a potem Wyślij e-mailem. W edytorze jest to w menu z trzema kropkami. Długa praca jest kopiowana, więc wklej ją do e-maila. Aby wysłać ją jako plik Word lub PDF, najpierw zapisz plik, a potem dołącz go do e-maila.
-CollabRater nigdy nie loguje się do twojej poczty i nigdy nie widzi twojej skrzynki. AI nie mogą czytać ani wysyłać e-maili.
+## Czytaj moje e-maile
+Otwórz menu, dotknij Narzędzia, a potem E-mail → Czytaj moje e-maile.
+Wpisz swój adres e-mail i hasło aplikacji, a nie zwykłe hasło. Gmail, Yahoo i iCloud pozwalają utworzyć je w ustawieniach zabezpieczeń konta. W przypadku Outlooka, Hotmaila i poczty służbowej Microsoftu wpisz swój adres i dotknij Zaloguj się przez Microsoft. Hasło aplikacji nie jest do tego potrzebne.
+Microsoft nie otwiera twojej skrzynki? Na outlook.com otwórz Ustawienia, Poczta, Przesyłanie dalej i IMAP, a potem włącz IMAP. Następnie spróbuj ponownie.
+Dotknij pliku w e-mailu, aby go otworzyć. Stamtąd możesz dodać go do swojej wiadomości albo zapisać. Plik, którego aplikacja nie może pokazać, zostaje zapisany na twoim urządzeniu.
+Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce. W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.
 
 # Praca z kodem
 ## Prośba o kod
@@ -407,6 +412,7 @@ Twoje czaty, rozmowy prywatne, boty, dokumenty i klucze zostają na tym urządze
 3. Zapisz plik w bezpiecznym miejscu, z dala od tego urządzenia.
 Zgubionego hasła do kopii nie da się odzyskać. Twoich kluczy AI nie ma w kopii. Rozmowy prywatne, boty i gotowe prace są w niej. Aplikacja przypomina o tym raz dziennie, jeśli jest coś nowego do skopiowania.
 Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej.
+Ty decydujesz, czy kopia zapasowa potrzebuje hasła: włącz lub wyłącz Blokuj kopie zapasowe hasłem w Ustawieniach. Bez hasła plik może przeczytać każdy, kto go ma. Aplikacja sama zmniejsza to, co zapisuje, jak plik ZIP, i nic się w tym nie zmienia. Kopia zapasowa w twojej chmurze zawsze ma hasło.
 ## Kopia we własnej chmurze
 Kopia, która jest tylko na telefonie, przepada razem z telefonem. Otwórz Ustawienia, znajdź Prywatność i dane i dotknij Kopia w mojej chmurze. CollabRater najpierw blokuje plik twoim hasłem. Potem telefon pyta, gdzie go umieścić. Wybierz Google Drive, OneDrive lub inną aplikację do przechowywania, którą masz w telefonie.
 Przechowywaniem zajmuje się ta firma, według własnych warunków i cen. B² nie ma kopii i nie może otworzyć pliku. Aby go odzyskać, dotknij Przywróć i wybierz plik w tym samym miejscu.

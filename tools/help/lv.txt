@@ -37,12 +37,12 @@ Visi labojumi būs vienlaikus pēc izmēģinājuma nedēļas.
 3. Atver CollabRater. Ielādes laikā redzi sākuma lapu, pēc tam vari pieteikties.
 CollabRater darbojas Windows sistēmā un Android 9 vai jaunākā versijā.
 ## Izveido savu kontu
-1. Izvēlies Izveidot kontu.
-2. Izvēlies savu dzimšanas mēnesi un gadu, atzīmē rūtiņu, kas saka, ka tev ir 18 gadu vai vairāk, un pieskaries Turpināt. Tavs dzimšanas datums netiek saglabāts.
+1. Ievadi savu e-pastu. Mēs nosūtām tev 6 ciparu kodu.
+2. Izvēlies savu dzimšanas mēnesi un gadu, atzīmē rūtiņu, kas saka, ka tev ir 18 gadu vai vairāk, un pieskaries Izveidot kontu. Tavs dzimšanas datums netiek saglabāts.
 3. Izlasi drošības paziņojumu un piekrīti tam.
-4. Ievadi savu e-pastu. Mēs nosūtām tev 6 ciparu kodu.
-5. Ievadi kodu. Tas derīgs 10 minūtes.
-6. Izlasi lietošanas noteikumus un privātuma paziņojumu, atzīmē rūtiņu un pieskaries Piekrītu un turpinu. Lai vēlāk tos izlasītu vēlreiz, atver Iestatījumi un atrodi Drošība.
+4. Ievadi kodu. Tas derīgs 10 minūtes.
+5. Izlasi lietošanas noteikumus un privātuma paziņojumu, atzīmē rūtiņu un pieskaries Piekrītu un turpinu. Lai vēlāk tos izlasītu vēlreiz, atver Iestatījumi un atrodi Drošība.
+6. Sākumam pietiek ar vienu bezmaksas atslēgu. Izvēlies MI, izpildi soļus un tad uzdod savu pirmo jautājumu.
 Nav nevienas paroles, kas jāatceras. Noslogotās dienās jauniem lietotājiem, iespējams, jāgaida sava kārta. Kad pienāk tava, mēs tev rakstām e-pastā.
 ## Piesakies citā ierīcē
 Instalē tur CollabRater, izvēlies Man jau ir konts un ievadi to pašu e-pastu. Tavs plāns nāk līdzi. Tavi čati un dokumenti nenāk, jo tie paliek ierīcē, kurā tapuši. Lai tos pārvietotu, vecajā ierīcē izmanto Dublēt un jaunajā Atjaunot.
@@ -372,7 +372,12 @@ MI lasa tikai šī faila vārdus. Tie nevar pārlūkot tavu kontu vai kaut ko ta
 3. Pieskaries Mana e-pasta lietotne, Gmail vai Outlook. Tur atveras jauns e-pasts ar taviem vārdiem.
 4. Pārskati to un nosūti no turienes.
 Lai pabeigtu darbu nosūtītu pa e-pastu, pieskaries lejupielādes bultiņai tam blakus un tad Sūtīt pa e-pastu. Redaktorā tas ir trīs punktu izvēlnē. Garš darbs tiek nokopēts, tāpēc ielīmē to e-pastā. Lai to nosūtītu kā Word vai PDF failu, vispirms saglabā failu un tad pievieno to e-pastam.
-CollabRater nekad nepiesakās tavā e-pastā un nekad neredz tavu pastkasti. MI nevar lasīt vai sūtīt e-pastus.
+## Lasīt manu e-pastu
+Atver izvēlni, pieskaries Rīki un tad E-pasts → Lasīt manu e-pastu.
+Ievadi savu e-pasta adresi un lietotnes paroli, nevis parasto paroli. Gmail, Yahoo un iCloud ļauj to izveidot konta drošības iestatījumos. Outlook, Hotmail un Microsoft darba e-pastam ievadi savu adresi un pieskaries Pierakstīties ar Microsoft. Lietotnes parole tam nav vajadzīga.
+Vai Microsoft neatver tavu pastkasti? Vietnē outlook.com atver Iestatījumi, Pasts, Pārsūtīšana un IMAP un ieslēdz IMAP. Tad mēģini vēlreiz.
+Pieskaries failam e-pastā, lai to atvērtu. No turienes vari to pievienot savai ziņai vai saglabāt. Fails, ko lietotne nevar parādīt, tiek saglabāts tavā ierīcē.
+Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē. Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli.
 
 # Darbs ar kodu
 ## Lūdz kodu
@@ -407,6 +412,7 @@ Tavi čati, privātās sarunas, boti, dokumenti un atslēgas paliek aizslēgti �
 3. Saglabā failu drošā vietā, prom no šīs ierīces.
 Pazaudētu rezerves kopijas paroli nevar atgūt. Tavu MI atslēgu kopijā nav. Privātās sarunas, boti un pabeigtie darbi tajā ir. Lietotne atgādina reizi dienā, ja ir kaut kas jauns, ko kopēt.
 Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur.
+Tu izlem, vai dublējumam vajag paroli: Iestatījumos ieslēdz vai izslēdz Slēgt dublējumus ar paroli. Bez tās failu var izlasīt ikviens, kam tas ir. Lietotne pati saspiež to, ko saglabā, kā ZIP failu, un nekas tajā nemainās. Dublējumam tavā mākonī vienmēr ir parole.
 ## Rezerves kopija tavā paša mākonī
 Kopija, kas ir tikai tālrunī, pazūd kopā ar tālruni. Atver Iestatījumi, atrodi Privātums un dati un pieskaries Rezerves kopija manā mākonī. CollabRater vispirms aizslēdz failu ar tavu paroli. Tad tālrunis jautā, kur to likt. Izvēlies Google Drive, OneDrive vai citu krātuves lietotni savā tālrunī.
 Krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. B² neglabā kopiju un nevar atvērt failu. Lai to atgūtu, pieskaries Atjaunot un izvēlies failu tajā pašā vietā.

@@ -524,7 +524,7 @@
 536|Ez a videó nagyobb 14 MB-nál. Válassz rövidebbet, vagy előbb vágd meg a videószerkesztőben.
 537|Jogi információk
 538|A CollabRatert a B² működteti.
-540|Itt egy e-mailt kezdesz a saját fiókodban. Ott ellenőrzöd és küldöd el. A CollabRater soha nem látja a postafiókodat.
+540|Itt egy e-mailt kezdesz a saját fiókodban. Ott ellenőrzöd és küldöd el.
 541|Címzett
 542|Tárgy
 543|Üzenet
@@ -689,3 +689,27 @@
 694|A hangot nem sikerült letölteni: {language}.
 695|A hang ({language}) mérete {all} MB. Letöltöd most?
 696|A CollabRater nem nyit meg felnőttoldalakat.
+697|Biztonsági mentések zárolása jelszóval
+698|Jelszó nélkül bárki elolvashatja a fájlt, akinél ott van.
+699|E-mailjeim olvasása
+700|Alkalmazásjelszó
+701|Levelezőszerver
+702|Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni.
+703|Az Outlook és a Hotmail itt még nem olvasható, mert a Microsoft saját bejelentkezést kér.
+704|Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban.
+705|A cím vagy az alkalmazásjelszó nem volt elfogadható.
+706|Az e-mailjeid nem érhetők el. Ellenőrizd az internetkapcsolatot és a levelezőszervert.
+707|Itt nincs e-mail.
+708|Válasz
+709|Ellenőrzés újra
+710|E-mail leválasztása
+711|Régebbi e-mailek megjelenítése
+712|Ez az e-mail túl nagy az alkalmazásnak. A vége itt hiányzik.
+713|Bejelentkezés Microsofttal
+714|Outlook, Hotmail és a Microsoft céges e-mailje esetén add meg a címedet, és koppints a Bejelentkezés Microsofttal gombra. Ehhez nem kell alkalmazásjelszó.
+715|Másold ki ezt a kódot, és nyisd meg a Microsoft oldalát. Illeszd be ott a kódot, és jelentkezz be. Aztán gyere vissza ide.
+716|A Microsoft oldalának megnyitása
+717|A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.
+718|A Microsoft nem jelentkeztetett be. Kérjük, jelentkezz be ott újra.
+719|A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
+720|Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed.

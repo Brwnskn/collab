@@ -37,12 +37,12 @@ Kõik parandused tulevad korraga pärast testinädalat.
 3. Ava CollabRater. Laadimise ajal näed avalehte, seejärel saad sisse logida.
 CollabRater töötab Windowsis ning Androidi versioonis 9 või uuemas.
 ## Loo oma konto
-1. Vali Loo konto.
-2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Jätka. Sinu sünnikuupäeva ei salvestata.
+1. Sisesta oma e-posti aadress. Saadame sulle 6-kohalise koodi.
+2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Loo konto. Sinu sünnikuupäeva ei salvestata.
 3. Loe turvateade läbi ja nõustu sellega.
-4. Sisesta oma e-posti aadress. Saadame sulle 6-kohalise koodi.
-5. Sisesta kood. See kehtib 10 minutit.
-6. Loe läbi kasutustingimused ja privaatsusteade, märgi ruut ja puuduta Nõustu ja jätka. Kui soovid neid hiljem uuesti lugeda, ava Seaded ja otsi üles Turvalisus.
+4. Sisesta kood. See kehtib 10 minutit.
+5. Loe läbi kasutustingimused ja privaatsusteade, märgi ruut ja puuduta Nõustu ja jätka. Kui soovid neid hiljem uuesti lugeda, ava Seaded ja otsi üles Turvalisus.
+6. Alustamiseks piisab ühest tasuta võtmest. Vali TI, järgi samme ja esita siis oma esimene küsimus.
 Meelde pole vaja jätta ühtegi parooli. Kiiretel päevadel võivad uued kasutajad oodata oma järjekorda. Kui sinu kord kätte jõuab, saadame sulle e-kirja.
 ## Logi sisse teises seadmes
 Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadress. Sinu pakett tuleb kaasa. Sinu vestlused ja dokumendid ei tule, sest need jäävad seadmesse, kus need loodi. Nende üleviimiseks kasuta vanas seadmes nuppu Varunda ja uues nuppu Taasta.
@@ -372,7 +372,12 @@ TI-d loevad ainult selle faili sõnu. Nad ei saa sinu kontot sirvida ega seal mi
 3. Puuduta Minu e-posti rakendus, Gmail või Outlook. Seal avaneb uus e-kiri sinu sõnadega.
 4. Vaata see üle ja saada sealt ära.
 Valmis töö saatmiseks e-postiga puuduta selle kõrval allalaadimisnoolt ja seejärel Saada e-postiga. Redaktoris on see kolme punkti menüüs. Pikk töö kopeeritakse, nii et kleebi see e-kirja. Et saata seda Wordi või PDF-failina, salvesta kõigepealt fail ja lisa see siis e-kirja manusena.
-CollabRater ei logi kunagi sinu e-posti sisse ega näe kunagi sinu kirju. TI-d ei saa e-kirju lugeda ega saata.
+## Loe minu e-kirju
+Ava menüü, puuduta Tööriistad ja seejärel E-post → Loe minu e-kirju.
+Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes. Outlooki, Hotmaili ja Microsofti töömeili jaoks sisesta oma aadress ja puuduta Logi sisse Microsoftiga. Rakenduse parooli selleks vaja ei ole.
+Kas Microsoft ei ava sinu postkasti? Ava outlook.com-is Sätted, Meil, Edasisaatmine ja IMAP ning lülita IMAP sisse. Siis proovi uuesti.
+Puuduta e-kirjas olevat faili, et see avada. Sealt saad selle oma sõnumile lisada või salvestada. Fail, mida rakendus näidata ei saa, salvestatakse sinu seadmesse.
+Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi. Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.
 
 # Töö koodiga
 ## Küsi koodi
@@ -407,6 +412,7 @@ Sinu vestlused, privaatsed vestlused, botid, dokumendid ja võtmed jäävad sell
 3. Salvesta fail turvalisse kohta, sellest seadmest eemale.
 Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on. Rakendus tuletab seda kord päevas meelde, kui on midagi uut varundada.
 Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
+Sina otsustad, kas varukoopia vajab parooli: lülita seadetes Lukusta varukoopiad parooliga sisse või välja. Ilma selleta saab faili lugeda igaüks, kelle käes see on. Rakendus pakib salvestatu ise väiksemaks nagu ZIP-faili ja midagi selles ei muutu. Sinu pilve tehtud varukoopial on alati parool.
 ## Varukoopia sinu enda pilves
 Koopia, mis on ainult telefonis, kaob koos telefoniga. Ava Seaded, otsi üles Privaatsus ja andmed ning puuduta Varukoopia minu pilve. CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see panna. Vali Google Drive, OneDrive või muu salvestusrakendus oma telefonis.
 Salvestusruumi haldab see ettevõte oma tingimuste ja hindadega. B² ei hoia koopiat ega saa faili avada. Tagasisaamiseks puuduta Taasta ja vali fail samast kohast.

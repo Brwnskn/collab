@@ -37,12 +37,12 @@ It-tiswijiet kollha jiġu f’daqqa wara l-ġimgħa tal-prova.
 3. Iftaħ CollabRater. Tara l-paġna tal-bidu waqt li qed jitgħabba, u mbagħad tista’ tidħol.
 CollabRater jaħdem fuq Windows u fuq Android 9 jew aktar ġdid.
 ## Oħloq il-kont tiegħek
-1. Agħżel Oħloq kont.
-2. Agħżel ix-xahar u s-sena li twelidt fihom, immarka l-kaxxa li tgħid li għandek 18-il sena jew aktar, u agħfas Kompli. Id-data tat-twelid tiegħek ma tinżammx.
+1. Ikteb l-email tiegħek. Nibagħtulek kodiċi ta’ 6 ċifri.
+2. Agħżel ix-xahar u s-sena li twelidt fihom, immarka l-kaxxa li tgħid li għandek 18-il sena jew aktar, u agħfas Oħloq kont. Id-data tat-twelid tiegħek ma tinżammx.
 3. Aqra l-avviż dwar is-sigurtà u aqbel miegħu.
-4. Ikteb l-email tiegħek. Nibagħtulek kodiċi ta’ 6 ċifri.
-5. Daħħal il-kodiċi. Jibqa’ tajjeb għal 10 minuti.
-6. Aqra t-termini tal-użu u l-istqarrija dwar il-privatezza, immarka l-kaxxa u agħfas Naqbel u nkompli. Biex terġa’ taqrahom aktar tard, iftaħ is-Settings u sib Sigurtà.
+4. Daħħal il-kodiċi. Jibqa’ tajjeb għal 10 minuti.
+5. Aqra t-termini tal-użu u l-istqarrija dwar il-privatezza, immarka l-kaxxa u agħfas Naqbel u nkompli. Biex terġa’ taqrahom aktar tard, iftaħ is-Settings u sib Sigurtà.
+6. Ċavetta waħda b’xejn hija biżżejjed biex tibda. Agħżel IA, segwi l-passi, imbagħad staqsi l-ewwel mistoqsija tiegħek.
 M’hemm l-ebda password x’tiftakar. Fi ġranet impenjattivi, nies ġodda jistgħu jkollhom jistennew imisshom. Meta jmiss lilek, nibagħtulek email.
 ## Idħol minn apparat ieħor
 Installa CollabRater hemm, agħżel Diġà għandi kont, u daħħal l-istess email. Il-pjan tiegħek jiġi miegħek. Iċ-chats u d-dokumenti tiegħek ma jiġux, għax jibqgħu fuq l-apparat li saru fuqu. Biex tmexxihom, uża Agħmel kopja fuq l-apparat il-qadim u Ġib lura fuq il-ġdid.
@@ -371,7 +371,12 @@ L-IA jaqraw biss il-kliem ta’ dak il-fajl. Ma jistgħux jaraw x’hemm fil-kon
 3. Agħfas L-app tal-email tiegħi, Gmail jew Outlook. Tinfetaħ email ġdida hemm bi kliemek fiha.
 4. Iċċekkjaha u ibgħatha minn hemm.
 Biex tibgħat xogħol lest bl-email, agħfas il-vleġġa tat-tniżżil ħdejh, imbagħad Ibgħat bl-email. Fl-editur dan jinsab fil-menu bit-tliet tikek. Xogħol twil jiġi kkopjat, għalhekk waħħlu fl-email. Biex tibagħtu bħala fajl Word jew PDF, l-ewwel żomm il-fajl, imbagħad ehmżu mal-email.
-CollabRater qatt ma jidħol fl-email tiegħek u qatt ma jara l-kaxxa tal-posta tiegħek. L-IA ma jistgħux jaqraw jew jibagħtu email.
+## Aqra l-emails tiegħi
+Iftaħ il-menu, agħfas Għodod, imbagħad Email → Aqra l-emails tiegħi.
+Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password normali tiegħek. Gmail, Yahoo u iCloud iħalluk toħloq waħda fis-settings tas-sigurtà tal-kont tiegħek. Għal Outlook, Hotmail u l-email tax-xogħol minn Microsoft, daħħal l-indirizz tiegħek u taptap fuq Idħol b’Microsoft. M’għandekx bżonn password tal-app għal dan.
+Microsoft mhix tiftaħ il-kaxxa tal-posta tiegħek? Fuq outlook.com, iftaħ Settings, Mail, Forwarding u IMAP, u ixgħel IMAP. Imbagħad erġa’ pprova.
+Taptap fuq fajl f’email biex tiftħu. Minn hemm tista’ żżidu mal-messaġġ tiegħek jew issalvah. Fajl li l-app ma tistax turi jiġi ssalvat fuq l-apparat tiegħek.
+L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek. B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.
 
 # Xogħol bil-kodiċi
 ## Itlob kodiċi
@@ -406,6 +411,7 @@ Iċ-chats, il-konversazzjonijiet privati, il-bots, id-dokumenti u ċ-ċwievet ti
 3. Żomm il-fajl f’post sigur, ’il bogħod minn dan l-apparat.
 Password mitlufa ta’ kopja ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja. Il-konversazzjonijiet privati, il-bots u x-xogħol lest qegħdin fiha. L-app tfakkrek darba kuljum jekk ikun hemm xi ħaġa ġdida x’tikkopja.
 Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
+Int tiddeċiedi jekk backup għandux bżonn password: ixgħel jew itfi Illokkja l-backups b’password fis-Settings. Mingħajrha, kull min għandu l-fajl jista’ jaqrah. L-app tikkompressa waħedha dak li ssalva, bħal fajl ZIP, u xejn ġo fih ma jinbidel. Backup fil-cloud tiegħek dejjem ikollu password.
 ## Kopja fil-cloud tiegħek stess
 Kopja li qiegħda biss fuq it-telefown tintilef mat-telefown. Iftaħ is-Settings, sib Privatezza u data u agħfas Kopja fil-cloud tiegħi. CollabRater l-ewwel isakkar il-fajl bil-password tiegħek. Imbagħad it-telefown jistaqsi fejn għandu jpoġġih. Agħżel Google Drive, OneDrive jew app oħra tal-ħażna fuq it-telefown tiegħek.
 Il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. B² ma żżomm l-ebda kopja u ma tistax tiftaħ il-fajl. Biex iġġibha lura, agħfas Ġib lura u agħżel il-fajl mill-istess post.

@@ -524,7 +524,7 @@
 536|Šis vaizdo įrašas didesnis nei 14 MB. Pasirink trumpesnį arba pirmiausia apkirpk jį vaizdo rengyklėje.
 537|Teisinė informacija
 538|CollabRater valdo B².
-540|Čia pradedi el. laišką savo paskyroje. Ten jį patikrini ir išsiunti. CollabRater niekada nemato tavo pašto dėžutės.
+540|Čia pradedi el. laišką savo paskyroje. Ten jį patikrini ir išsiunti.
 541|Kam
 542|Tema
 543|Žinutė
@@ -689,3 +689,27 @@
 694|Balso atsisiųsti nepavyko: {language}.
 695|Balsas, {language}, užima {all} MB. Atsisiųsti dabar?
 696|CollabRater neatidaro suaugusiųjų svetainių.
+697|Užrakinti atsargines kopijas slaptažodžiu
+698|Be slaptažodžio failą gali perskaityti kiekvienas, kas jį turi.
+699|Skaityti mano el. paštą
+700|Programos slaptažodis
+701|Pašto serveris
+702|Įvesk savo el. pašto adresą ir programos slaptažodį, ne įprastą slaptažodį. „Gmail“, „Yahoo“ ir „iCloud“ leidžia jį sukurti paskyros saugos nustatymuose.
+703|„Outlook“ ir „Hotmail“ čia dar negalima skaityti, nes „Microsoft“ reikalauja savo prisijungimo.
+704|Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje.
+705|Adresas arba programos slaptažodis nepriimtas.
+706|Tavo el. paštas nepasiekiamas. Patikrink interneto ryšį ir pašto serverį.
+707|Čia nėra laiškų.
+708|Atsakyti
+709|Tikrinti dar kartą
+710|Atjungti šį el. paštą
+711|Rodyti senesnius laiškus
+712|Šis laiškas programai per didelis. Jo pabaigos čia trūksta.
+713|Prisijungti per „Microsoft“
+714|„Outlook“, „Hotmail“ ir „Microsoft“ darbo paštui įvesk savo adresą ir bakstelėk Prisijungti per „Microsoft“. Programos slaptažodžio tam nereikia.
+715|Nukopijuok šį kodą ir atidaryk „Microsoft“ puslapį. Įklijuok kodą ten ir prisijunk. Tada grįžk čia.
+716|Atidaryti „Microsoft“ puslapį
+717|„Microsoft“ neatidaro tavo pašto dėžutės? Svetainėje outlook.com atidaryk Nustatymai, Paštas, Persiuntimas ir IMAP ir įjunk IMAP. Tada bandyk dar kartą.
+718|„Microsoft“ tavęs neprijungė. Prisijunk ten dar kartą.
+719|Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
+720|Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą.

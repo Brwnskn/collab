@@ -22,7 +22,7 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F17 | Who accepted which terms, kept on the server | FIXED ON THE SERVER | Table agreements, POST /v1/agree, deleted with the account; server test passes. The app side is written and runs in the next build. |
 | F18 | Plus menu | TEST PASSED, AUTOMATED | Every tool opened at three sizes. Pictures tested with a pretend company only. |
 | F19 | Store payments | OPEN: CODE WRITTEN, REAL VERIFICATION NEEDS EXTERNAL ACCOUNTS | Google Play, Apple and Microsoft on the server (server/src/stores.js) and in the app (app/lib/pay.dart, app/platform/windows/windows_help.cpp). Covers buying, restoring, renewal, cancelling, refunds, expiry, one purchase for one account, waiting payments. Tested with pretend stores. The Windows part also compiles and answers on a real Windows without a Store account. A Windows copy that is not from the Store uses the website's payment page. Never tried with a real store. |
-| F20 | Backup moved to another device | CORRECTED, INDEPENDENT REVIEW REQUIRED | Four faults fixed: a chat that went on elsewhere brought nothing new; a document changed on both devices was dropped; a damaged backup could come back by half; the automatic backup could miss a new chat. Automated tests pass between two pretend devices. Not tried on two real devices. |
+| F20 | Backup moved to another device | CORRECTED, INDEPENDENT REVIEW REQUIRED | Four faults fixed: a chat that went on elsewhere brought nothing new; a document changed on both devices was dropped; a damaged backup could come back by half; the automatic backup could miss a new chat. Automated tests pass between two pretend devices. Not tried on two real devices. Dec 31, 2026, found by ChatGPT: scheduled items and finances were saved in the backup but never came back, and a change in them was not noticed. Corrected Dec 31, 2026, tests written and not run. |
 | F21 | Microphone and voices | CORRECTED, INDEPENDENT REVIEW REQUIRED | Two-way Talk now written for Windows, iPhone, iPad and Mac as well as Android. Linux has no speech recognition of its own, so it can't. Also fixed: Android stays silent on answers over 4,000 letters; stars, links and tables were read out; the microphone could hear the AIs; a voice that hung blocked everything; no voice was picked for some languages; an iPhone on silent. Tested with a pretend voice and microphone only. Real ones not tried. Apple's own permission questions are in all 33 languages. |
 | F22 | Handing over a conversation | TEST PASSED, AUTOMATED | Sending earlier files on request is not tested. |
 | F23 | Terms and privacy in every language | FIXED, NOT READ | Written in all 33. Also needs legal review. |
@@ -56,7 +56,7 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F45 | New words are only in English and German | FIXED, NOT READ BY FLUENT READERS. 33 of 33 in full. |
 | F49 | Answers are spoken by Google's voice on most Android devices | WRITTEN. The user's Mistral key speaks, in 9 languages. The device's voice does the other 24, and speaks without a Mistral key. Not tried for real. |
 | F50 | CollabRater has no voice engine that needs no other company | OPEN. |
-| F46 | Sign-up feels long | OPEN. |
+| F46 | Sign-up feels long | CODE WRITTEN, NOT RUN IN THE APP, Dec 31, 2026. 12 pages before the first chat became 7. Tests written, not run in the app yet. |
 | F47 | New AIs have no faces | OPEN. |
 | F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
 

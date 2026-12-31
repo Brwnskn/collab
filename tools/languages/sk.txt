@@ -524,7 +524,7 @@
 536|Toto video má viac ako 14 MB. Vyber kratšie, alebo ho najprv skráť v editore videa.
 537|Právne informácie
 538|CollabRater prevádzkuje B².
-540|Tu sa začína e-mail v tvojom vlastnom účte. Tam ho skontroluješ a odošleš. CollabRater tvoju schránku nikdy nevidí.
+540|Tu sa začína e-mail v tvojom vlastnom účte. Tam ho skontroluješ a odošleš.
 541|Komu
 542|Predmet
 543|Správa
@@ -689,3 +689,27 @@
 694|Hlas pre jazyk {language} sa nepodarilo stiahnuť.
 695|Hlas pre jazyk {language} má {all} MB. Stiahnuť teraz?
 696|CollabRater neotvára stránky pre dospelých.
+697|Zamykať zálohy heslom
+698|Bez hesla si súbor môže prečítať každý, kto ho má.
+699|Čítať moje e-maily
+700|Heslo pre aplikáciu
+701|Poštový server
+702|Zadaj svoju e-mailovú adresu a heslo pre aplikáciu, nie svoje bežné heslo. V Gmaile, Yahoo a iCloude si ho vytvoríš v nastaveniach zabezpečenia účtu.
+703|Outlook a Hotmail sa tu zatiaľ nedajú čítať, pretože Microsoft vyžaduje vlastné prihlásenie.
+704|Tvoje zariadenie hovorí priamo s tvojou e-mailovou spoločnosťou a B² z toho nič nevidí. Heslo zostáva zamknuté v tomto zariadení a nie je v zálohe. AI vidia e-mail, len keď ho pridáš k správe. Čítanie tu v tvojej schránke nič nezmení.
+705|Adresa alebo heslo pre aplikáciu neboli prijaté.
+706|K tvojmu e-mailu sa nedá pripojiť. Skontroluj internet a poštový server.
+707|Nie sú tu žiadne e-maily.
+708|Odpovedať
+709|Skontrolovať znova
+710|Odpojiť tento e-mail
+711|Zobraziť staršie e-maily
+712|Tento e-mail je pre aplikáciu príliš veľký. Jeho koniec tu chýba.
+713|Prihlásiť sa cez Microsoft
+714|Pre Outlook, Hotmail a pracovný e-mail od Microsoftu zadaj svoju adresu a ťukni na Prihlásiť sa cez Microsoft. Heslo pre aplikáciu na to nepotrebuješ.
+715|Skopíruj tento kód a otvor stránku Microsoftu. Vlož tam kód a prihlás sa. Potom sa vráť sem.
+716|Otvoriť stránku Microsoftu
+717|Microsoft neotvára tvoju schránku? Na outlook.com otvor Nastavenia, Pošta, Preposielanie a IMAP a zapni IMAP. Potom to skús znova.
+718|Microsoft ťa neprihlásil. Prihlás sa tam, prosím, znova.
+719|Pri Microsofte sa prihlasuješ na jeho vlastnej stránke a CollabRater tvoje heslo nikdy nevidí.
+720|Na začiatok stačí jeden kľúč zadarmo. Vyber si AI, postupuj podľa krokov a potom polož svoju prvú otázku.

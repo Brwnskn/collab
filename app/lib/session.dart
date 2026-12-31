@@ -7,7 +7,7 @@ import 'api.dart';
 import 'languages.dart';
 import 'store.dart';
 
-enum Step { loading, unreachable, closed, welcome, age, notice, email, code, waiting, review, blocked, account, deleted }
+enum Step { loading, unreachable, closed, welcome, notice, email, code, waiting, review, blocked, account, deleted }
 
 /// Where the user is in signing in, and what the app knows about them.
 class Session extends ChangeNotifier {
@@ -175,8 +175,6 @@ class Session extends ChangeNotifier {
     }
   }
 
-  void createAccount() => _go(Step.age);
-
   void useExistingAccount() {
     _birth = null;
     _go(Step.email);
@@ -189,14 +187,26 @@ class Session extends ChangeNotifier {
     _go(Step.welcome);
   }
 
-  Future<void> submitBirth(Birth birth) => _run(() async {
+  /// The first page: the birth date and the email together. The age comes first, so no address of a minor is ever sent.
+  Future<void> createAccount(Birth birth, String address) => _run(() async {
+        email = address.trim();
         await api.checkAge(_deviceId, birth);
+        if (!RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(email)) throw ApiError('bad_email');
         _birth = birth;
         _go(Step.notice);
       });
 
-  /// Nobody needs a card to sign up. Only the paid plan, and unblocking an account, cost money.
-  void acceptNotice() => _go(Step.email);
+  /// Agreeing sends the code. Nobody needs a card to sign up. Only the paid plan, and unblocking an account, cost money.
+  Future<void> acceptNotice(String language) => _run(() async {
+        try {
+          await api.sendCode(_deviceId, email, language, birth: _birth, notice: _notice);
+        } on ApiError catch (e) {
+          // The user corrects the address there, and the age and the notice stay as they are.
+          if (e.name == 'bad_email') step = Step.email;
+          rethrow;
+        }
+        _go(Step.code);
+      });
 
   Future<void> sendCode(String address, String language) => _run(() async {
         email = address.trim();
