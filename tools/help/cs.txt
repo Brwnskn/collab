@@ -375,6 +375,7 @@ Chceš-li poslat hotovou práci e-mailem, klepni na šipku stahování vedle ní
 ## Číst moje e-maily
 Otevři nabídku, klepni na Nástroje a pak na E-mail → Číst moje e-maily.
 Zadej svou e-mailovou adresu a heslo pro aplikaci, ne své běžné heslo. V Gmailu, Yahoo a iCloudu si ho vytvoříš v nastavení zabezpečení účtu. Outlook a Hotmail tu zatím číst nejde, protože Microsoft vyžaduje vlastní přihlášení.
+Klepni na soubor v e-mailu a otevře se. Odtud ho můžeš přidat ke své zprávě nebo uložit. Soubor, který aplikace neumí zobrazit, se uloží do tvého zařízení.
 Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění.
 
 # Práce s kódem
@@ -410,7 +411,7 @@ Tvoje chaty, soukromé rozhovory, boti, dokumenty a klíče zůstávají na tomt
 3. Ulož soubor na bezpečné místo, mimo toto zařízení.
 Ztracené heslo k záloze nejde obnovit. Tvoje klíče k AI v záloze nejsou. Soukromé rozhovory, boti a hotové práce v ní jsou. Aplikace ti jednou denně připomene zálohu, pokud je co nového zálohovat.
 Po každém rozhovoru aplikace sama vytvoří zálohu a zamkne ji heslem k záloze. Je to jeden soubor v tomto zařízení, v Downloads/CollabRater/Backups, a každý nový nahradí předchozí. Když není dost místa, zůstane předchozí. Když o zařízení přijdeš, přijdeš i o tento soubor, proto měj kopii i jinde.
-Ty rozhoduješ, jestli záloha potřebuje heslo: v Nastavení zapni nebo vypni Zamykat zálohy heslem. Bez hesla si soubor může přečíst každý, kdo ho má. Aplikace to, co ukládá, sama zmenší, jako soubor ZIP, a nic se v tom nezmění.
+Ty rozhoduješ, jestli záloha potřebuje heslo: v Nastavení zapni nebo vypni Zamykat zálohy heslem. Bez hesla si soubor může přečíst každý, kdo ho má. Aplikace to, co ukládá, sama zmenší, jako soubor ZIP, a nic se v tom nezmění. Záloha do tvého cloudu má vždy heslo.
 ## Záloha do vlastního cloudu
 Záloha, která je jen v telefonu, se ztratí spolu s ním. Otevři Nastavení, najdi Soukromí a data a klepni na Záloha do mého cloudu. CollabRater soubor nejdřív zamkne tvým heslem. Pak se telefon zeptá, kam ho dát. Zvol Google Drive, OneDrive nebo jinou aplikaci úložiště, kterou máš v telefonu.
 Úložiště provozuje ta firma podle svých vlastních podmínek a cen. B² si kopii nenechává a soubor otevřít nemůže. Chceš-li ho vrátit, klepni na Obnovit a vyber soubor na stejném místě.

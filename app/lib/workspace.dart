@@ -1818,7 +1818,8 @@ class Workspace extends ChangeNotifier {
     settings.backupDay = _today;
     settings.backupSize = _amount;
     if (settings.autoBackup) {
-      _backupPassword = password;
+      // A password for the cloud only is not used for the backups on this device.
+      _backupPassword = settings.lockBackups ? password : null;
       settings.autoSize = 0;
       // The time in the name keeps a freshly installed app from replacing an older app's backup.
       if (settings.autoName.isEmpty) {

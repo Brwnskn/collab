@@ -686,5 +686,6 @@
   "mailEmpty": "Ovdje nema e-pošte.",
   "mailReply": "Odgovori",
   "mailCheck": "Provjeri ponovno",
-  "mailStop": "Odspoji ovu e-poštu"
+  "mailStop": "Odspoji ovu e-poštu",
+  "mailOlder": "Prikaži starije e-poruke"
 }

@@ -374,6 +374,7 @@ Chun obair chríochnaithe a sheoladh le ríomhphost, tapáil an tsaighead íosl�
 ## Léigh mo ríomhphost
 Oscail an roghchlár, tapáil Uirlisí, ansin Ríomhphost → Léigh mo ríomhphost.
 Cuir isteach do sheoladh ríomhphoist agus pasfhocal aipe, ní do ghnáthphasfhocal. Ligeann Gmail, Yahoo agus iCloud duit ceann a dhéanamh i socruithe slándála do chuntais. Ní féidir Outlook ná Hotmail a léamh anseo fós, mar éilíonn Microsoft a shíniú isteach féin.
+Tapáil comhad i ríomhphost chun é a oscailt. As sin is féidir leat é a chur le do theachtaireacht nó é a shábháil. Sábháiltear ar do ghléas comhad nach féidir leis an aip a thaispeáint.
 Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist.
 
 # Ag obair le cód
@@ -409,7 +410,7 @@ Fanann do chomhráite, do chomhráite príobháideacha, do bhotanna, do cháipé
 3. Sábháil an comhad in áit shábháilte, amach ón ngléas seo.
 Ní féidir pasfhocal cúltaca caillte a fháil ar ais. Níl d’eochracha IS sa chúltaca. Tá comhráite príobháideacha, botanna agus obair chríochnaithe ann. Cuireann an aip i gcuimhne duit é uair sa lá má tá aon rud nua le cúltacú.
 Tar éis gach comhrá déanann an aip cúltaca uaithi féin agus cuireann sí faoi ghlas é le pasfhocal an chúltaca. Comhad amháin atá ann ar an ngléas seo, in Downloads/CollabRater/Backups, agus tagann gach ceann nua in áit an chinn roimhe. Mura bhfuil dóthain spáis ann, fanann an ceann roimhe. Má chailleann tú an gléas, cailltear an comhad seo freisin, mar sin coinnigh cóip in áit eile.
-Is tusa a shocraíonn an bhfuil pasfhocal de dhíth ar chúltaca: cas Cuir glas ar chúltacaí le pasfhocal air nó as sna Socruithe. Gan é, is féidir le duine ar bith a bhfuil an comhad aige é a léamh. Comhbhrúnn an aip féin a sábhálann sí, cosúil le comhad ZIP, agus ní athraíonn aon rud ann.
+Is tusa a shocraíonn an bhfuil pasfhocal de dhíth ar chúltaca: cas Cuir glas ar chúltacaí le pasfhocal air nó as sna Socruithe. Gan é, is féidir le duine ar bith a bhfuil an comhad aige é a léamh. Comhbhrúnn an aip féin a sábhálann sí, cosúil le comhad ZIP, agus ní athraíonn aon rud ann. Bíonn pasfhocal i gcónaí ar chúltaca chuig do scamall.
 ## Cúltaca i do néal féin
 Cailltear cúltaca nach bhfuil ach ar an nguthán in éineacht leis an nguthán. Oscail Socruithe, aimsigh Príobháideachas agus sonraí agus tapáil Cúltaca i mo néal. Cuireann CollabRater an comhad faoi ghlas ar dtús le do phasfhocal. Ansin fiafraíonn an guthán cá gcuirfear é. Roghnaigh Google Drive, OneDrive nó aip stórála eile ar do ghuthán.
 Is é an comhlacht sin a ritheann an stóras, faoina théarmaí agus a phraghsanna féin. Ní choinníonn B² aon chóip agus ní féidir leis an comhad a oscailt. Chun é a thabhairt ar ais, tapáil Tabhair ar ais agus roghnaigh an comhad ón áit chéanna.

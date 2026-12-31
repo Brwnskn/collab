@@ -686,5 +686,6 @@
   "mailEmpty": "这里没有邮件。",
   "mailReply": "回复",
   "mailCheck": "再次检查",
-  "mailStop": "断开此邮箱"
+  "mailStop": "断开此邮箱",
+  "mailOlder": "显示更早的邮件"
 }

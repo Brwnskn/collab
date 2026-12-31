@@ -1236,5 +1236,6 @@
   "mailEmpty": "There is no email here.",
   "mailReply": "Reply",
   "mailCheck": "Check again",
-  "mailStop": "Disconnect this email"
+  "mailStop": "Disconnect this email",
+  "mailOlder": "Show older emails"
 }

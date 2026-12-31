@@ -686,5 +686,6 @@
   "mailEmpty": "Δεν υπάρχουν email εδώ.",
   "mailReply": "Απάντηση",
   "mailCheck": "Έλεγχος ξανά",
-  "mailStop": "Αποσύνδεση αυτού του email"
+  "mailStop": "Αποσύνδεση αυτού του email",
+  "mailOlder": "Εμφάνιση παλαιότερων email"
 }

@@ -686,5 +686,6 @@
   "mailEmpty": "Čia nėra laiškų.",
   "mailReply": "Atsakyti",
   "mailCheck": "Tikrinti dar kartą",
-  "mailStop": "Atjungti šį el. paštą"
+  "mailStop": "Atjungti šį el. paštą",
+  "mailOlder": "Rodyti senesnius laiškus"
 }

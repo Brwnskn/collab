@@ -686,5 +686,6 @@
   "mailEmpty": "Níl aon ríomhphost anseo.",
   "mailReply": "Freagair",
   "mailCheck": "Seiceáil arís",
-  "mailStop": "Dícheangail an ríomhphost seo"
+  "mailStop": "Dícheangail an ríomhphost seo",
+  "mailOlder": "Taispeáin ríomhphoist níos sine"
 }

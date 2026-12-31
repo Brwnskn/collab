@@ -686,5 +686,6 @@
   "mailEmpty": "لا يوجد بريد هنا.",
   "mailReply": "رد",
   "mailCheck": "تحقق مجددًا",
-  "mailStop": "فصل هذا البريد"
+  "mailStop": "فصل هذا البريد",
+  "mailOlder": "عرض الرسائل الأقدم"
 }

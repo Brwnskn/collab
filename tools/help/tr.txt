@@ -375,6 +375,7 @@ Bitmiş bir işi e-postayla göndermek için yanındaki indirme okuna, sonra E-p
 ## E-postalarımı oku
 Menüyü aç, Ek araçlar’a, sonra E-posta’ya dokun → E-postalarımı oku.
 E-posta adresini ve normal parolanı değil, bir uygulama parolasını gir. Gmail, Yahoo ve iCloud’da bunu hesabının güvenlik ayarlarında oluşturabilirsin. Outlook ve Hotmail burada henüz okunamıyor, çünkü Microsoft kendi oturum açma yöntemini istiyor.
+Bir e-postadaki dosyayı açmak için ona dokun. Oradan mesajına ekleyebilir veya kaydedebilirsin. Uygulamanın gösteremediği dosya cihazına kaydedilir.
 Cihazın doğrudan e-posta şirketinle konuşur ve B² bunun hiçbirini görmez. Parola bu cihazda kilitli kalır ve yedekte yer almaz. Yapay zekâlar bir e-postayı yalnızca sen onu bir mesaja eklediğinde görür. Burada okumak posta kutunda hiçbir şeyi değiştirmez.
 
 # Kodla çalışmak
@@ -410,7 +411,7 @@ Sohbetlerin, özel konuşmaların, botların, belgelerin ve anahtarların bu cih
 3. Dosyayı bu cihazdan uzakta, güvenli bir yere kaydet.
 Kaybolan yedek parolası kurtarılamaz. Yapay zekâ anahtarların yedekte yoktur. Özel konuşmalar, botlar ve bitmiş işler vardır. Yedeklenecek yeni bir şey varsa uygulama bunu günde bir kez hatırlatır.
 Her konuşmadan sonra uygulama kendiliğinden bir yedek alır ve onu yedek parolasıyla kilitler. Bu, bu cihazda Downloads/CollabRater/Backups içindeki tek bir dosyadır ve her yeni yedek öncekinin yerini alır. Yeterli yer yoksa önceki kalır. Cihazı kaybedersen bu dosya da kaybolur, bu yüzden başka bir yerde de bir kopya tut.
-Bir yedeğin parolaya ihtiyacı olup olmadığına sen karar verirsin: Ayarlar’da Yedekleri parolayla kilitle seçeneğini aç veya kapat. Parola olmadan dosyaya sahip olan herkes onu okuyabilir. Uygulama kaydettiklerini ZIP dosyası gibi kendisi küçültür ve içindeki hiçbir şey değişmez.
+Bir yedeğin parolaya ihtiyacı olup olmadığına sen karar verirsin: Ayarlar’da Yedekleri parolayla kilitle seçeneğini aç veya kapat. Parola olmadan dosyaya sahip olan herkes onu okuyabilir. Uygulama kaydettiklerini ZIP dosyası gibi kendisi küçültür ve içindeki hiçbir şey değişmez. Bulutuna alınan yedeğin her zaman bir parolası vardır.
 ## Kendi bulutuna yedekle
 Yalnızca telefonda duran bir yedek, telefonla birlikte kaybolur. Ayarlar’ı aç, Gizlilik ve veriler’i bul ve Bulutuma yedekle’ye dokun. CollabRater önce dosyayı parolanla kilitler. Sonra telefon nereye koyacağını sorar. Google Drive’ı, OneDrive’ı veya telefonundaki başka bir depolama uygulamasını seç.
 Depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. B² kopya tutmaz ve dosyayı açamaz. Geri getirmek için Geri yükle’ye dokun ve dosyayı aynı yerden seç.

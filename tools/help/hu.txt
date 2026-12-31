@@ -375,6 +375,7 @@ Kész munka e-mailben küldéséhez koppints a mellette lévő letöltési nyíl
 ## E-mailjeim olvasása
 Nyisd meg a menüt, koppints az Eszközök, majd az E-mail pontra → E-mailjeim olvasása.
 Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni. Az Outlook és a Hotmail itt még nem olvasható, mert a Microsoft saját bejelentkezést kér.
+Koppints egy fájlra az e-mailben a megnyitásához. Onnan hozzáadhatod az üzenetedhez, vagy mentheted. Amit az alkalmazás nem tud megmutatni, azt az eszközödre menti.
 Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban.
 
 # Munka kóddal
@@ -410,7 +411,7 @@ A csevegéseid, privát beszélgetéseid, botjaid, dokumentumaid és kulcsaid z�
 3. Mentsd a fájlt biztonságos helyre, ettől az eszköztől távol.
 A mentés elveszett jelszava nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben. A privát beszélgetések, a botok és a kész munkák benne vannak. Az alkalmazás naponta egyszer emlékeztet, ha van új mentenivaló.
 Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is.
-Te döntöd el, kell-e jelszó a biztonsági mentéshez: a Beállításokban kapcsold be vagy ki a Biztonsági mentések zárolása jelszóval lehetőséget. Nélküle bárki elolvashatja a fájlt, akinél ott van. Az alkalmazás magától kisebbre csomagolja, amit ment, mint egy ZIP-fájlt, és semmi sem változik benne.
+Te döntöd el, kell-e jelszó a biztonsági mentéshez: a Beállításokban kapcsold be vagy ki a Biztonsági mentések zárolása jelszóval lehetőséget. Nélküle bárki elolvashatja a fájlt, akinél ott van. Az alkalmazás magától kisebbre csomagolja, amit ment, mint egy ZIP-fájlt, és semmi sem változik benne. A felhődbe készített biztonsági mentésnek mindig van jelszava.
 ## Biztonsági mentés a saját felhődbe
 Az a másolat, amely csak a telefonon van, a telefonnal együtt elvész. Nyisd meg a Beállításokat, keresd meg az Adatvédelem és adatok részt, és koppints a Biztonsági mentés a felhőmbe gombra. A CollabRater előbb zárolja a fájlt a jelszavaddal. Aztán a telefon megkérdezi, hová tegye. Válaszd a Google Drive-ot, a OneDrive-ot vagy a telefonodon lévő más tárolóalkalmazást.
 A tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A B² nem őriz másolatot, és nem tudja megnyitni a fájlt. A visszahozásához koppints a Visszaállítás gombra, és válaszd ki a fájlt ugyanarról a helyről.

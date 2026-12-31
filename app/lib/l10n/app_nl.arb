@@ -686,5 +686,6 @@
   "mailEmpty": "Er is hier geen e-mail.",
   "mailReply": "Beantwoorden",
   "mailCheck": "Opnieuw controleren",
-  "mailStop": "Deze e-mail loskoppelen"
+  "mailStop": "Deze e-mail loskoppelen",
+  "mailOlder": "Oudere e-mails tonen"
 }

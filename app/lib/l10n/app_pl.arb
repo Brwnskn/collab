@@ -686,5 +686,6 @@
   "mailEmpty": "Nie ma tu e-maili.",
   "mailReply": "Odpowiedz",
   "mailCheck": "Sprawdź ponownie",
-  "mailStop": "Odłącz ten e-mail"
+  "mailStop": "Odłącz ten e-mail",
+  "mailOlder": "Pokaż starsze e-maile"
 }

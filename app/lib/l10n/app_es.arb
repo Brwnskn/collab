@@ -686,5 +686,6 @@
   "mailEmpty": "No hay correos aquí.",
   "mailReply": "Responder",
   "mailCheck": "Comprobar de nuevo",
-  "mailStop": "Desconectar este correo"
+  "mailStop": "Desconectar este correo",
+  "mailOlder": "Mostrar correos más antiguos"
 }

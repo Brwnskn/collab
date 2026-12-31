@@ -375,6 +375,7 @@ Para enviares por e-mail um trabalho terminado, toca na seta de transferência a
 ## Ler o meu email
 Abre o menu, toca em Ferramentas e depois em E-mail → Ler o meu email.
 Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta. O Outlook e o Hotmail ainda não podem ser lidos aqui, porque a Microsoft exige o seu próprio início de sessão.
+Toca num ficheiro de um email para o abrir. A partir daí podes adicioná-lo à tua mensagem ou guardá-lo. Um ficheiro que a app não consegue mostrar é guardado no teu dispositivo.
 O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.
 
 # Trabalhar com código
@@ -410,7 +411,7 @@ Os teus chats, conversas privadas, bots, documentos e chaves ficam neste disposi
 3. Guarda o ficheiro num lugar seguro, longe deste dispositivo.
 Uma palavra-passe perdida da cópia não pode ser recuperada. As tuas chaves de IA não estão na cópia. As conversas privadas, os bots e os trabalhos terminados estão. A aplicação lembra-te uma vez por dia, se houver algo novo para copiar.
 Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.
-Tu decides se uma cópia de segurança precisa de palavra-passe: liga ou desliga Bloquear cópias de segurança com palavra-passe nas Definições. Sem ela, qualquer pessoa que tenha o ficheiro pode lê-lo. A app comprime sozinha o que guarda, como um ficheiro ZIP, e nada lá dentro muda.
+Tu decides se uma cópia de segurança precisa de palavra-passe: liga ou desliga Bloquear cópias de segurança com palavra-passe nas Definições. Sem ela, qualquer pessoa que tenha o ficheiro pode lê-lo. A app comprime sozinha o que guarda, como um ficheiro ZIP, e nada lá dentro muda. Uma cópia de segurança na tua nuvem tem sempre palavra-passe.
 ## Cópia de segurança no teu próprio armazenamento na nuvem
 Uma cópia que está só no teu telemóvel perde-se com o telemóvel. Abre as Definições, procura Privacidade e dados e toca em Cópia de segurança na minha nuvem. O CollabRater bloqueia primeiro o ficheiro com a tua palavra-passe. Depois o teu telemóvel pergunta onde o pôr. Escolhe o Google Drive, o OneDrive ou outra app de armazenamento que tenhas no telemóvel.
 Essa empresa gere o armazenamento, segundo os seus próprios termos e preços. A B² não guarda uma cópia e não consegue abrir o ficheiro. Para o recuperares, toca em Restaurar e escolhe o ficheiro no mesmo lugar.

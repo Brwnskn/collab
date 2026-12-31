@@ -686,5 +686,6 @@
   "mailEmpty": "Nie sú tu žiadne e-maily.",
   "mailReply": "Odpovedať",
   "mailCheck": "Skontrolovať znova",
-  "mailStop": "Odpojiť tento e-mail"
+  "mailStop": "Odpojiť tento e-mail",
+  "mailOlder": "Zobraziť staršie e-maily"
 }

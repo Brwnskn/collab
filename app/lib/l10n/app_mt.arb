@@ -686,5 +686,6 @@
   "mailEmpty": "M’hawnx emails hawn.",
   "mailReply": "Irrispondi",
   "mailCheck": "Erġa’ ċċekkja",
-  "mailStop": "Aqta’ din l-email"
+  "mailStop": "Aqta’ din l-email",
+  "mailOlder": "Uri emails eqdem"
 }

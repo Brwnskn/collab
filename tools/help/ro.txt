@@ -375,6 +375,7 @@ Ca să trimiți prin e-mail o lucrare finalizată, apasă pe săgeata de descăr
 ## Citește e-mailurile mele
 Deschide meniul, apasă pe Instrumente, apoi pe E-mail → Citește e-mailurile mele.
 Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului. Outlook și Hotmail nu pot fi citite încă aici, pentru că Microsoft cere propria autentificare.
+Atinge un fișier dintr-un e-mail ca să-l deschizi. De acolo îl poți adăuga la mesajul tău sau îl poți salva. Un fișier pe care aplicația nu îl poate arăta se salvează pe dispozitivul tău.
 Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.
 
 # Lucrul cu codul
@@ -410,7 +411,7 @@ Conversațiile, discuțiile private, boții, documentele și cheile tale rămân
 3. Salvează fișierul într-un loc sigur, departe de acest dispozitiv.
 O parolă de copie pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie. Discuțiile private, boții și lucrările finalizate sunt. Aplicația îți amintește o dată pe zi, dacă există ceva nou de copiat.
 După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.
-Tu decizi dacă o copie de rezervă are nevoie de parolă: pornește sau oprește Blochează copiile de rezervă cu parolă în Setări. Fără ea, oricine are fișierul îl poate citi. Aplicația micșorează singură ce salvează, ca un fișier ZIP, și nimic din conținut nu se schimbă.
+Tu decizi dacă o copie de rezervă are nevoie de parolă: pornește sau oprește Blochează copiile de rezervă cu parolă în Setări. Fără ea, oricine are fișierul îl poate citi. Aplicația micșorează singură ce salvează, ca un fișier ZIP, și nimic din conținut nu se schimbă. O copie de rezervă în cloudul tău are întotdeauna o parolă.
 ## Copie de rezervă în propriul tău cloud
 O copie care se află doar pe telefon se pierde odată cu telefonul. Deschide Setări, caută Confidențialitate și date și apasă pe Copie de rezervă în cloudul meu. CollabRater blochează mai întâi fișierul cu parola ta. Apoi telefonul întreabă unde să-l pună. Alege Google Drive, OneDrive sau altă aplicație de stocare pe care o ai pe telefon.
 Acea companie se ocupă de stocare, după propriii termeni și propriile prețuri. B² nu păstrează nicio copie și nu poate deschide fișierul. Ca să-l aduci înapoi, apasă pe Restaurează și alege fișierul din același loc.

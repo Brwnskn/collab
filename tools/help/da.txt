@@ -375,6 +375,7 @@ Vil du sende færdigt arbejde med e-mail, så tryk på downloadpilen ved siden a
 ## Læs mine e-mails
 Åbn menuen, tryk på Værktøjer og derefter på E-mail → Læs mine e-mails.
 Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. Gmail, Yahoo og iCloud lader dig lave en i kontoens sikkerhedsindstillinger. Outlook og Hotmail kan ikke læses her endnu, fordi Microsoft kræver sit eget login.
+Tryk på en fil i en e-mail for at åbne den. Derfra kan du føje den til din besked eller gemme den. En fil, som appen ikke kan vise, gemmes på din enhed.
 Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse.
 
 # Arbejd med kode
@@ -410,7 +411,7 @@ Dine chats, private samtaler, botter, dokumenter og nøgler ligger låst på den
 3. Gem filen et sikkert sted, væk fra denne enhed.
 En mistet adgangskode til en sikkerhedskopi kan ikke genskabes. Dine AI-nøgler er ikke med i sikkerhedskopien. Det er private samtaler, botter og færdigt arbejde. Appen minder dig om det én gang om dagen, hvis der er noget nyt at sikkerhedskopiere.
 Efter hver samtale laver appen selv en sikkerhedskopi og låser den med adgangskoden til kopien. Det er én fil på denne enhed, i Downloads/CollabRater/Backups, og hver ny erstatter den forrige. Er der ikke plads nok, bliver den forrige liggende. Mister du enheden, mister du også filen, så hav en kopi et andet sted.
-Du bestemmer, om en sikkerhedskopi skal have en adgangskode: slå Lås sikkerhedskopier med en adgangskode til eller fra i Indstillinger. Uden den kan alle, der har filen, læse den. Appen pakker selv det, den gemmer, mindre, som en ZIP-fil, og intet i det ændres.
+Du bestemmer, om en sikkerhedskopi skal have en adgangskode: slå Lås sikkerhedskopier med en adgangskode til eller fra i Indstillinger. Uden den kan alle, der har filen, læse den. Appen pakker selv det, den gemmer, mindre, som en ZIP-fil, og intet i det ændres. En sikkerhedskopi til din sky har altid en adgangskode.
 ## Sikkerhedskopi i din egen sky
 En sikkerhedskopi, der kun ligger på din telefon, forsvinder sammen med telefonen. Åbn Indstillinger, find Privatliv og data, og tryk på Sikkerhedskopi i min sky. CollabRater låser først filen med din adgangskode. Så spørger telefonen, hvor den skal lægges. Vælg Google Drive, OneDrive eller en anden lagringsapp, som du har på telefonen.
 Det firma står for lagringen efter sine egne vilkår og priser. B² gemmer ingen kopi og kan ikke åbne filen. Vil du hente den tilbage, så tryk på Gendan, og vælg filen samme sted.

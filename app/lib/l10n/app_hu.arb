@@ -686,5 +686,6 @@
   "mailEmpty": "Itt nincs e-mail.",
   "mailReply": "Válasz",
   "mailCheck": "Ellenőrzés újra",
-  "mailStop": "E-mail leválasztása"
+  "mailStop": "E-mail leválasztása",
+  "mailOlder": "Régebbi e-mailek megjelenítése"
 }

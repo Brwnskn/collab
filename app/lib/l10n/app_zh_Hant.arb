@@ -686,5 +686,6 @@
   "mailEmpty": "這裡沒有郵件。",
   "mailReply": "回覆",
   "mailCheck": "再次檢查",
-  "mailStop": "中斷此信箱的連線"
+  "mailStop": "中斷此信箱的連線",
+  "mailOlder": "顯示較早的郵件"
 }

@@ -686,5 +686,6 @@
   "mailEmpty": "Täällä ei ole sähköposteja.",
   "mailReply": "Vastaa",
   "mailCheck": "Tarkista uudelleen",
-  "mailStop": "Katkaise tämän sähköpostin yhteys"
+  "mailStop": "Katkaise tämän sähköpostin yhteys",
+  "mailOlder": "Näytä vanhemmat sähköpostit"
 }

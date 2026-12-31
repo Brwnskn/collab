@@ -56,6 +56,13 @@ void main() {
     expect(letters.first.subject, 'Grüße aus Köln');
     expect(letters.first.date, DateTime.utc(2026, 12, 31, 20));
     expect((await readLetter(me, 900, line: line)).text, 'Hello, 你好');
+    // The next older ones are asked by their place.
+    await readInbox(me, line: line, before: 39);
+    expect(asked, contains(contains(' FETCH 9:38 ')));
+    asked.clear();
+    await readInbox(me, line: line, before: 1);
+    expect(asked, isNot(contains(contains('FETCH'))));
+    await readLetter(me, 900, line: line);
     // EXAMINE and PEEK leave everything as it was. Nothing else may be asked.
     expect(asked.where((l) => l.contains('SELECT') || l.contains('STORE') || l.contains('DELETE')), isEmpty);
     expect(asked.where((l) => l.contains('FETCH')), everyElement(contains('PEEK')));
@@ -64,7 +71,7 @@ void main() {
   });
 
   test('plain words come before a web page, and files are named', () {
-    final (:text, :files) = mailWords(letter([
+    final (:text, :files, cut: _) = mailWords(letter([
       'Content-Type: multipart/mixed; boundary="A"', '',
       '--A', 'Content-Type: multipart/alternative; boundary=B', '',
       '--B', 'Content-Type: text/plain; charset=utf-8', 'Content-Transfer-Encoding: quoted-printable', '', 'Price: 5=E2=82=AC, one long =', 'line', '--B',
@@ -72,7 +79,8 @@ void main() {
       '--A', 'Content-Type: application/pdf; name="bill.pdf"', 'Content-Disposition: attachment; filename="bill.pdf"', 'Content-Transfer-Encoding: base64', '', 'AAAA', '--A--', '',
     ]));
     expect(text, 'Price: 5€, one long line');
-    expect(files, ['bill.pdf']);
+    expect(files.single.name, 'bill.pdf');
+    expect(files.single.bytes, [0, 0, 0]);
   });
 
   test('a web page becomes words, also in an older alphabet', () {
@@ -86,6 +94,42 @@ void main() {
     expect(headerWords('=?utf-8?B?ww==?= =?utf-8?B?vA==?='), 'ü');
     expect(headerWords('=?utf-8?B?*?= rest'), endsWith('rest'));
     expect(headerWords('Plain'), 'Plain');
+  });
+
+  test('older Japanese, Chinese, Korean, Hebrew and Thai emails', () {
+    for (final (alphabet, words, bytes) in [
+      ('shift_jis', '日本語のメール ﾃｽﾄ ①', [147, 250, 150, 123, 140, 234, 130, 204, 131, 129, 129, 91, 131, 139, 32, 195, 189, 196, 32, 135, 64]),
+      ('euc-jp', '日本語のメール、確認', [198, 252, 203, 220, 184, 236, 164, 206, 165, 225, 161, 188, 165, 235, 161, 162, 179, 206, 199, 167]),
+      ('iso-2022-jp', '件名 ABC 日本語 test', [27, 36, 66, 55, 111, 76, 62, 27, 40, 66, 32, 65, 66, 67, 32, 27, 36, 66, 70, 124, 75, 92, 56, 108, 27, 40, 66, 32, 116, 101, 115, 116]),
+      ('gb2312', '你好，中文邮件', [196, 227, 186, 195, 163, 172, 214, 208, 206, 196, 211, 202, 188, 254]),
+      ('gb18030', '繁體與简体', [183, 177, 243, 119, 197, 99, 188, 242, 204, 229]),
+      ('big5', '中文郵件，您好 100%', [164, 164, 164, 229, 182, 108, 165, 243, 161, 65, 177, 122, 166, 110, 32, 49, 48, 48, 37]),
+      ('euc-kr', '안녕하세요 메일', [190, 200, 179, 231, 199, 207, 188, 188, 191, 228, 32, 184, 222, 192, 207]),
+      ('ks_c_5601-1987', '똠방각하 뷁', [140, 99, 185, 230, 176, 162, 199, 207, 32, 148, 238]),
+      ('windows-1255', 'שלום', [249, 236, 229, 237]),
+      ('tis-620', 'สวัสดี', [202, 199, 209, 202, 180, 213]),
+    ]) {
+      expect(mailWords([...latin1.encode('Content-Type: text/plain; charset="$alphabet"\r\n\r\n'), ...bytes]).text, words, reason: alphabet);
+      expect(headerWords('=?$alphabet?B?${base64Encode(bytes)}?='), words, reason: alphabet);
+    }
+  });
+
+  test('files keep their name and every byte, also a long name in pieces', () {
+    final bytes = List.generate(256, (i) => i);
+    final (:text, :files, :cut) = mailWords(letter([
+      'Content-Type: multipart/mixed; boundary=A', '',
+      '--A', 'Content-Type: text/plain', '', 'See the files.',
+      '--A', 'Content-Type: application/pdf', "Content-Disposition: attachment; filename*=UTF-8''Gr%C3%BC%C3%9Fe%20=1.pdf", 'Content-Transfer-Encoding: base64', '', base64Encode(bytes),
+      '--A', 'Content-Type: image/png', "Content-Disposition: attachment; filename*0*=utf-8''a%20long; filename*1=\" name\"; filename*2=.png", 'Content-Transfer-Encoding: base64', '', base64Encode(bytes),
+      '--A', 'Content-Type: text/csv; name="../../x.csv"', 'Content-Disposition: attachment', '', 'a,b',
+      '--A--', '',
+    ]));
+    expect(text, 'See the files.');
+    expect([for (final f in files) f.name], ['Grüße =1.pdf', 'a long name.png', 'x.csv']);
+    expect(files[0].bytes, bytes);
+    expect(files[1].bytes, bytes);
+    expect(utf8.decode(files[2].bytes), 'a,b');
+    expect(cut, isFalse);
   });
 
   test('knows where each company keeps the inbox', () {

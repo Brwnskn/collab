@@ -1916,7 +1916,7 @@ void main() {
       await w.send('hello', to: 'gpt-oss');
       w.lockBackups(false);
       expect(w.backsUpItself, isFalse, reason: 'the user makes the first one');
-      w.backedUp(null);
+      w.backedUp('for the cloud');
       final kept = <String>[];
       await w.backUpItself((_, text) async {
         kept.add(text);

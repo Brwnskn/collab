@@ -686,5 +686,6 @@
   "mailEmpty": "Der er ingen e-mails her.",
   "mailReply": "Svar",
   "mailCheck": "Tjek igen",
-  "mailStop": "Afbryd denne e-mail"
+  "mailStop": "Afbryd denne e-mail",
+  "mailOlder": "Vis ældre e-mails"
 }

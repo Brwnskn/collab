@@ -686,5 +686,6 @@
   "mailEmpty": "Qui non ci sono email.",
   "mailReply": "Rispondi",
   "mailCheck": "Controlla di nuovo",
-  "mailStop": "Scollega questa email"
+  "mailStop": "Scollega questa email",
+  "mailOlder": "Mostra le email più vecchie"
 }

@@ -686,5 +686,6 @@
   "mailEmpty": "ここにはメールがありません。",
   "mailReply": "返信",
   "mailCheck": "もう一度確認",
-  "mailStop": "このメールの接続を解除"
+  "mailStop": "このメールの接続を解除",
+  "mailOlder": "古いメールを表示"
 }

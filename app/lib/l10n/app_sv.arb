@@ -686,5 +686,6 @@
   "mailEmpty": "Det finns ingen e-post här.",
   "mailReply": "Svara",
   "mailCheck": "Kontrollera igen",
-  "mailStop": "Koppla från den här e-posten"
+  "mailStop": "Koppla från den här e-posten",
+  "mailOlder": "Visa äldre e-post"
 }

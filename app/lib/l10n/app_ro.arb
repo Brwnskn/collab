@@ -686,5 +686,6 @@
   "mailEmpty": "Nu există e-mailuri aici.",
   "mailReply": "Răspunde",
   "mailCheck": "Verifică din nou",
-  "mailStop": "Deconectează acest e-mail"
+  "mailStop": "Deconectează acest e-mail",
+  "mailOlder": "Arată e-mailurile mai vechi"
 }

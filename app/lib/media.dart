@@ -10,7 +10,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'board.dart' show showSource;
 import 'device.dart';
+import 'files.dart';
 import 'mail.dart';
 import 'models.dart' show Attachment;
 import 'sound.dart';
@@ -662,7 +664,7 @@ class _InboxToolState extends State<InboxTool> {
   final _address = TextEditingController(), _password = TextEditingController(), _server = TextEditingController();
   List<Letter>? _letters;
   Letter? _open;
-  ({String text, List<String> files})? _words;
+  MailWords? _words;
   String? _problem;
   bool _busy = false;
 
@@ -717,6 +719,37 @@ class _InboxToolState extends State<InboxTool> {
     unawaited(_read(MailAccount(address, _password.text, server.isEmpty ? mailServer(address) : server)));
   }
 
+  /// The next older emails, under the ones that are here.
+  void _older() => unawaited(_do(() async {
+        final here = _letters!;
+        final before = here.map((l) => l.place).reduce(min);
+        final more = widget.line == null ? await readInbox(_account!, before: before) : await readInbox(_account!, before: before, line: widget.line!);
+        final known = {for (final l in here) l.uid};
+        _letters = [...here, ...more.where((l) => !known.contains(l.uid))];
+      }));
+
+  /// Shows a file where the app can, and otherwise saves it on the device.
+  void _file(Letter l, int which) => unawaited(_do(() async {
+        final words = _words!;
+        // The email was larger than the app takes, so its last file is not whole.
+        if (words.cut && which == words.files.length - 1) return tell(context, T.of(context).fileTooBig);
+        final (:name, :bytes) = words.files[which];
+        Attachment? file;
+        try {
+          file = readFile(name, bytes);
+        } on FileProblem {
+          file = null;
+        }
+        if (!mounted) return;
+        final t = T.of(context);
+        if (file != null) {
+          unawaited(showSource(context, file, widget.onUse));
+        } else {
+          final done = await saveFile(name, bytes);
+          if (done && mounted) tell(context, savedWords(t));
+        }
+      }));
+
   void _show(Letter l) {
     setState(() {
       _open = l;
@@ -724,7 +757,12 @@ class _InboxToolState extends State<InboxTool> {
     });
     unawaited(_do(() async {
       final words = widget.line == null ? await readLetter(_account!, l.uid) : await readLetter(_account!, l.uid, line: widget.line!);
-      if (mounted && _open == l) _words = words;
+      if (!mounted || _open != l) return;
+      setState(() => _words = words);
+      if (!words.cut) return;
+      // The words are on the screen. Now the large files come.
+      final whole = widget.line == null ? await readLetter(_account!, l.uid, whole: true) : await readLetter(_account!, l.uid, whole: true, line: widget.line!);
+      if (mounted && _open == l) _words = whole;
     }));
   }
 
@@ -750,7 +788,15 @@ class _InboxToolState extends State<InboxTool> {
         Text(l.from, style: const TextStyle(fontWeight: FontWeight.w600)),
         if (_words case final words?) ...[
           SelectableText(words.text, style: const TextStyle(height: 1.5)),
-          for (final f in words.files) Text('📎 $f'),
+          for (final (i, f) in words.files.indexed)
+            ListTile(
+              key: Key('mailFile-$i'),
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.attach_file),
+              title: Text(f.name, maxLines: 2, overflow: TextOverflow.ellipsis),
+              trailing: TextButton(onPressed: _busy ? null : () => _file(l, i), child: Text(t.open)),
+              onTap: _busy ? null : () => _file(l, i),
+            ),
           Wrap(spacing: 8, runSpacing: 8, children: [
             FilledButton(key: const Key('mailUse'), onPressed: () => _use(l, words.text), child: Text(t.useFile)),
             OutlinedButton(key: const Key('mailReply'), onPressed: () => widget.onReply(l.replyTo, l.subject), child: Text(t.mailReply)),
@@ -775,6 +821,8 @@ class _InboxToolState extends State<InboxTool> {
             trailing: x.date == null ? null : Text(MaterialLocalizations.of(context).formatShortMonthDay(x.date!.toLocal())),
             onTap: _busy ? null : () => _show(x),
           ),
+        if (letters != null && letters.isNotEmpty && letters.every((x) => x.place > 1))
+          TextButton(key: const Key('mailOlder'), onPressed: _busy ? null : _older, child: Text(t.mailOlder)),
         Wrap(spacing: 8, runSpacing: 8, children: [
           OutlinedButton(key: const Key('mailAgain'), onPressed: _busy ? null : () => _read(_account!), child: Text(t.mailCheck)),
           TextButton(

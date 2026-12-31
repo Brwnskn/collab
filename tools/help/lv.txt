@@ -375,6 +375,7 @@ Lai pabeigtu darbu nosūtītu pa e-pastu, pieskaries lejupielādes bultiņai tam
 ## Lasīt manu e-pastu
 Atver izvēlni, pieskaries Rīki un tad E-pasts → Lasīt manu e-pastu.
 Ievadi savu e-pasta adresi un lietotnes paroli, nevis parasto paroli. Gmail, Yahoo un iCloud ļauj to izveidot konta drošības iestatījumos. Outlook un Hotmail šeit vēl nevar lasīt, jo Microsoft prasa savu pierakstīšanos.
+Pieskaries failam e-pastā, lai to atvērtu. No turienes vari to pievienot savai ziņai vai saglabāt. Fails, ko lietotne nevar parādīt, tiek saglabāts tavā ierīcē.
 Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē.
 
 # Darbs ar kodu
@@ -410,7 +411,7 @@ Tavi čati, privātās sarunas, boti, dokumenti un atslēgas paliek aizslēgti �
 3. Saglabā failu drošā vietā, prom no šīs ierīces.
 Pazaudētu rezerves kopijas paroli nevar atgūt. Tavu MI atslēgu kopijā nav. Privātās sarunas, boti un pabeigtie darbi tajā ir. Lietotne atgādina reizi dienā, ja ir kaut kas jauns, ko kopēt.
 Pēc katras sarunas lietotne pati izveido rezerves kopiju un aizslēdz to ar kopijas paroli. Tas ir viens fails šajā ierīcē, mapē Downloads/CollabRater/Backups, un katrs jaunais aizstāj iepriekšējo. Ja nepietiek vietas, paliek iepriekšējais. Ja pazaudēsi ierīci, zudīs arī šis fails, tāpēc glabā kopiju arī citur.
-Tu izlem, vai dublējumam vajag paroli: Iestatījumos ieslēdz vai izslēdz Slēgt dublējumus ar paroli. Bez tās failu var izlasīt ikviens, kam tas ir. Lietotne pati saspiež to, ko saglabā, kā ZIP failu, un nekas tajā nemainās.
+Tu izlem, vai dublējumam vajag paroli: Iestatījumos ieslēdz vai izslēdz Slēgt dublējumus ar paroli. Bez tās failu var izlasīt ikviens, kam tas ir. Lietotne pati saspiež to, ko saglabā, kā ZIP failu, un nekas tajā nemainās. Dublējumam tavā mākonī vienmēr ir parole.
 ## Rezerves kopija tavā paša mākonī
 Kopija, kas ir tikai tālrunī, pazūd kopā ar tālruni. Atver Iestatījumi, atrodi Privātums un dati un pieskaries Rezerves kopija manā mākonī. CollabRater vispirms aizslēdz failu ar tavu paroli. Tad tālrunis jautā, kur to likt. Izvēlies Google Drive, OneDrive vai citu krātuves lietotni savā tālrunī.
 Krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. B² neglabā kopiju un nevar atvērt failu. Lai to atgūtu, pieskaries Atjaunot un izvēlies failu tajā pašā vietā.

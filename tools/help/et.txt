@@ -375,6 +375,7 @@ Valmis töö saatmiseks e-postiga puuduta selle kõrval allalaadimisnoolt ja see
 ## Loe minu e-kirju
 Ava menüü, puuduta Tööriistad ja seejärel E-post → Loe minu e-kirju.
 Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes. Outlooki ja Hotmaili ei saa siin veel lugeda, sest Microsoft nõuab oma sisselogimist.
+Puuduta e-kirjas olevat faili, et see avada. Sealt saad selle oma sõnumile lisada või salvestada. Fail, mida rakendus näidata ei saa, salvestatakse sinu seadmesse.
 Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi.
 
 # Töö koodiga
@@ -410,7 +411,7 @@ Sinu vestlused, privaatsed vestlused, botid, dokumendid ja võtmed jäävad sell
 3. Salvesta fail turvalisse kohta, sellest seadmest eemale.
 Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on. Rakendus tuletab seda kord päevas meelde, kui on midagi uut varundada.
 Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
-Sina otsustad, kas varukoopia vajab parooli: lülita seadetes Lukusta varukoopiad parooliga sisse või välja. Ilma selleta saab faili lugeda igaüks, kelle käes see on. Rakendus pakib salvestatu ise väiksemaks nagu ZIP-faili ja midagi selles ei muutu.
+Sina otsustad, kas varukoopia vajab parooli: lülita seadetes Lukusta varukoopiad parooliga sisse või välja. Ilma selleta saab faili lugeda igaüks, kelle käes see on. Rakendus pakib salvestatu ise väiksemaks nagu ZIP-faili ja midagi selles ei muutu. Sinu pilve tehtud varukoopial on alati parool.
 ## Varukoopia sinu enda pilves
 Koopia, mis on ainult telefonis, kaob koos telefoniga. Ava Seaded, otsi üles Privaatsus ja andmed ning puuduta Varukoopia minu pilve. CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see panna. Vali Google Drive, OneDrive või muu salvestusrakendus oma telefonis.
 Salvestusruumi haldab see ettevõte oma tingimuste ja hindadega. B² ei hoia koopiat ega saa faili avada. Tagasisaamiseks puuduta Taasta ja vali fail samast kohast.

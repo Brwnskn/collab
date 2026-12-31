@@ -374,6 +374,7 @@ Biex tibgħat xogħol lest bl-email, agħfas il-vleġġa tat-tniżżil ħdejh, i
 ## Aqra l-emails tiegħi
 Iftaħ il-menu, agħfas Għodod, imbagħad Email → Aqra l-emails tiegħi.
 Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password normali tiegħek. Gmail, Yahoo u iCloud iħalluk toħloq waħda fis-settings tas-sigurtà tal-kont tiegħek. Outlook u Hotmail għadhom ma jistgħux jinqraw hawn, għax Microsoft trid is-sign-in tagħha stess.
+Taptap fuq fajl f’email biex tiftħu. Minn hemm tista’ żżidu mal-messaġġ tiegħek jew issalvah. Fajl li l-app ma tistax turi jiġi ssalvat fuq l-apparat tiegħek.
 L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek.
 
 # Xogħol bil-kodiċi
@@ -409,7 +410,7 @@ Iċ-chats, il-konversazzjonijiet privati, il-bots, id-dokumenti u ċ-ċwievet ti
 3. Żomm il-fajl f’post sigur, ’il bogħod minn dan l-apparat.
 Password mitlufa ta’ kopja ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja. Il-konversazzjonijiet privati, il-bots u x-xogħol lest qegħdin fiha. L-app tfakkrek darba kuljum jekk ikun hemm xi ħaġa ġdida x’tikkopja.
 Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
-Int tiddeċiedi jekk backup għandux bżonn password: ixgħel jew itfi Illokkja l-backups b’password fis-Settings. Mingħajrha, kull min għandu l-fajl jista’ jaqrah. L-app tikkompressa waħedha dak li ssalva, bħal fajl ZIP, u xejn ġo fih ma jinbidel.
+Int tiddeċiedi jekk backup għandux bżonn password: ixgħel jew itfi Illokkja l-backups b’password fis-Settings. Mingħajrha, kull min għandu l-fajl jista’ jaqrah. L-app tikkompressa waħedha dak li ssalva, bħal fajl ZIP, u xejn ġo fih ma jinbidel. Backup fil-cloud tiegħek dejjem ikollu password.
 ## Kopja fil-cloud tiegħek stess
 Kopja li qiegħda biss fuq it-telefown tintilef mat-telefown. Iftaħ is-Settings, sib Privatezza u data u agħfas Kopja fil-cloud tiegħi. CollabRater l-ewwel isakkar il-fajl bil-password tiegħek. Imbagħad it-telefown jistaqsi fejn għandu jpoġġih. Agħżel Google Drive, OneDrive jew app oħra tal-ħażna fuq it-telefown tiegħek.
 Il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. B² ma żżomm l-ebda kopja u ma tistax tiftaħ il-fajl. Biex iġġibha lura, agħfas Ġib lura u agħżel il-fajl mill-istess post.

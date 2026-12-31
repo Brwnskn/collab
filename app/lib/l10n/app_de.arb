@@ -686,5 +686,6 @@
   "mailEmpty": "Hier sind keine E-Mails.",
   "mailReply": "Antworten",
   "mailCheck": "Erneut abrufen",
-  "mailStop": "Diese E-Mail trennen"
+  "mailStop": "Diese E-Mail trennen",
+  "mailOlder": "Ältere E-Mails zeigen"
 }

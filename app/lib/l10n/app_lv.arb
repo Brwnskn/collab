@@ -686,5 +686,6 @@
   "mailEmpty": "Šeit nav e-pastu.",
   "mailReply": "Atbildēt",
   "mailCheck": "Pārbaudīt vēlreiz",
-  "mailStop": "Atvienot šo e-pastu"
+  "mailStop": "Atvienot šo e-pastu",
+  "mailOlder": "Rādīt vecākus e-pastus"
 }

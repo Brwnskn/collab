@@ -801,8 +801,9 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
   String? password;
-  if (w.settings.lockBackups) {
-    password = await askText(context, t.backUp, secret: true, note: [t.noBackups, note ?? t.backupNote, if (w.settings.autoBackup) t.autoNote].join('\n\n'));
+  // A backup that goes to a cloud always has a password. On the device the user decides.
+  if (w.settings.lockBackups || note != null) {
+    password = await askText(context, t.backUp, secret: true, note: [t.noBackups, note ?? t.backupNote, if (w.settings.autoBackup && w.settings.lockBackups) t.autoNote].join('\n\n'));
     if (password == null || password.length < 8) {
       if (password != null && context.mounted) tell(context, t.passwordShort);
       return;

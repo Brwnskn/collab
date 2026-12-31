@@ -686,5 +686,6 @@
   "mailEmpty": "Siin pole e-kirju.",
   "mailReply": "Vasta",
   "mailCheck": "Kontrolli uuesti",
-  "mailStop": "Katkesta selle e-posti ühendus"
+  "mailStop": "Katkesta selle e-posti ühendus",
+  "mailOlder": "Näita vanemaid e-kirju"
 }

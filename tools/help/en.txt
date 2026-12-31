@@ -388,6 +388,7 @@ To email finished work, tap the download arrow beside it, then Send by email. In
 ## Read my email
 Open the menu, tap Attachments, then Email → Read my email.
 Enter your email address and an app password, not your normal password. Gmail, Yahoo and iCloud let you make one in the security settings of your account. Outlook and Hotmail can’t be read here yet, because Microsoft wants its own sign-in.
+Tap a file in an email to open it. From there you can add it to your message or save it. A kind of file the app cannot show is saved on your device.
 Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox.
 
 # Working with code
@@ -427,7 +428,7 @@ Your chats, private conversations, bots, documents and keys stay on this device,
 3. Save the file somewhere safe, away from this device.
 A lost backup password cannot be recovered. Your AI keys are not in the backup. Private conversations, bots and finished work are. The app reminds you once a day if there is something new to back up.
 After every conversation, the app makes a backup by itself and locks it with the backup password. It is one file on this device, in Downloads/CollabRater/Backups, and each new one replaces the last. If there is not enough room, the last one stays. If you lose the device, you lose this file too, so keep a copy somewhere else.
-You decide whether a backup needs a password: turn Lock backups with a password on or off in Settings. Without one, anyone who has the file can read it. The app packs what it saves smaller by itself, like a ZIP file, and nothing in it changes.
+You decide whether a backup needs a password: turn Lock backups with a password on or off in Settings. Without one, anyone who has the file can read it. The app packs what it saves smaller by itself, like a ZIP file, and nothing in it changes. A backup to your cloud always has a password.
 ## Back up to your own cloud storage
 A backup that is only on your phone is lost with your phone. Open Settings, find Privacy and data, and tap Back up to my cloud. CollabRater locks the file with your password first. Then your phone asks where to put it. Choose Google Drive, OneDrive or another storage app that is on your phone.
 That company runs the storage, under its own terms and prices. B² does not keep a copy and cannot open the file. To bring it back, tap Restore and choose the file in the same place.

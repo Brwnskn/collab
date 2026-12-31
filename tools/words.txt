@@ -631,3 +631,4 @@ mailEmpty|There is no email here.|Hier sind keine E-Mails.
 mailReply|Reply|Antworten
 mailCheck|Check again|Erneut abrufen
 mailStop|Disconnect this email|Diese E-Mail trennen
+mailOlder|Show older emails|Ältere E-Mails zeigen

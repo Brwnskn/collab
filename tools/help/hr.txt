@@ -375,6 +375,7 @@ Da gotov rad pošalješ e-poštom, dodirni strelicu za preuzimanje pokraj njega,
 ## Čitaj moju e-poštu
 Otvori izbornik, dodirni Alati, a zatim E-pošta → Čitaj moju e-poštu.
 Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa. Outlook i Hotmail ovdje se još ne mogu čitati jer Microsoft traži vlastitu prijavu.
+Dodirni datoteku u e-poruci da je otvoriš. Odatle je možeš dodati svojoj poruci ili spremiti. Datoteka koju aplikacija ne može prikazati sprema se na tvoj uređaj.
 Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.
 
 # Rad s kodom
@@ -410,7 +411,7 @@ Tvoji razgovori, privatni razgovori, botovi, dokumenti i ključevi ostaju zaklju
 3. Spremi datoteku na sigurno mjesto, dalje od ovog uređaja.
 Izgubljena lozinka sigurnosne kopije ne može se vratiti. Tvoji AI ključevi nisu u kopiji. Privatni razgovori, botovi i gotovi radovi jesu. Aplikacija te jednom dnevno podsjeti ako ima nešto novo za kopiranje.
 Nakon svakog razgovora aplikacija sama napravi sigurnosnu kopiju i zaključa je lozinkom za kopiju. To je jedna datoteka na ovom uređaju, u Downloads/CollabRater/Backups, i svaka nova zamjenjuje prethodnu. Ako nema dovoljno mjesta, ostaje prethodna. Ako izgubiš uređaj, gubiš i tu datoteku, zato čuvaj kopiju i negdje drugdje.
-Ti odlučuješ treba li sigurnosna kopija lozinku: u Postavkama uključi ili isključi Zaključaj sigurnosne kopije lozinkom. Bez nje datoteku može pročitati svatko tko je ima. Aplikacija sama smanjuje ono što sprema, poput ZIP datoteke, i ništa se u tome ne mijenja.
+Ti odlučuješ treba li sigurnosna kopija lozinku: u Postavkama uključi ili isključi Zaključaj sigurnosne kopije lozinkom. Bez nje datoteku može pročitati svatko tko je ima. Aplikacija sama smanjuje ono što sprema, poput ZIP datoteke, i ništa se u tome ne mijenja. Sigurnosna kopija u tvoj oblak uvijek ima lozinku.
 ## Sigurnosna kopija u vlastitom oblaku
 Kopija koja je samo na telefonu gubi se zajedno s telefonom. Otvori Postavke, potraži Privatnost i podaci i dodirni Sigurnosna kopija u mojem oblaku. CollabRater najprije zaključa datoteku tvojom lozinkom. Zatim telefon pita kamo da je stavi. Odaberi Google Drive, OneDrive ili drugu aplikaciju za pohranu koju imaš na telefonu.
 Pohranu vodi ta tvrtka, po svojim uvjetima i cijenama. B² ne čuva kopiju i ne može otvoriti datoteku. Da je vratiš, dodirni Vrati i odaberi datoteku na istom mjestu.
