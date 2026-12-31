@@ -30,6 +30,8 @@ import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/tester.dart';
+import 'package:collabrater/l10n/app_localizations.dart' show lookupAppLocalizations;
+import 'package:collabrater/screen.dart' show whyNoAnswer;
 import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover, saveForTests;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
@@ -982,6 +984,14 @@ void main() {
       final (w, _) = await table((model, reply) => '{"level":"orange","category":"self"}');
       await w.send('Hi');
       expect([for (final m in w.current!.messages) m.problem], everyElement(isNull));
+    });
+
+    test('in a talk nobody ends without a word: an AI says why there is no answer', () {
+      final t = lookupAppLocalizations(const Locale('en'));
+      final said = [Message(who: 'user', name: '', text: 'Hi'), Message(who: 'qwen', name: 'Qwen', problem: 'limit'), Message(who: 'gpt-oss', name: 'GPT-OSS', problem: 'unchecked'), Message(who: 'watchdog', name: 'Qwen', problem: 'failed')];
+      final why = whyNoAnswer(t, said)!;
+      expect((why.who, why.text, why.problem), ('gpt-oss', t.problemUnchecked, null));
+      expect(whyNoAnswer(t, [Message(who: 'user', name: '', text: 'Hi'), Message(who: 'notice', name: 'Qwen', problem: 'partial')]), isNull);
     });
 
     test('a private answer is only checked by the AI that wrote it', () async {

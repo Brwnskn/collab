@@ -37,6 +37,12 @@ import 'workspace.dart';
 
 /// The main screen: chats on the left, the conversation in the middle, the AI team on the right.
 /// On a narrow screen the side panels slide in, and flags and limits slide down from the top.
+/// What an AI says in a talk when nobody could answer. Null when there is nothing to say.
+Message? whyNoAnswer(T t, Iterable<Message> said) {
+  final m = said.where((m) => m.isAi && m.text.isEmpty && m.problem != null && !const {'watchdog', 'combined', 'review', 'filter'}.contains(m.who)).lastOrNull;
+  return m == null ? null : Message(who: m.who, name: m.name, text: problemWords(t, m.problem!, m.name));
+}
+
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key, required this.session, required this.workspace, required this.speech, required this.onAccount, required this.logo});
   final Session session;
@@ -602,7 +608,13 @@ class _MainScreenState extends State<MainScreen> {
             // Cutting in on this answer has already set the next one.
             if (!_cut) w.cutOff = null;
           }
-          return [for (final m in said().skip(before)) if (m.isAi && m.text.isNotEmpty) m];
+          final answers = [for (final m in said().skip(before)) if (m.isAi && m.text.isNotEmpty) m];
+          if (answers.isNotEmpty || _cut || !mounted || !_talking || chat.crisis) return answers;
+          // Nobody could answer. An AI says why, so a talk never ends without a word, and then it is the user's turn again.
+          final why = whyNoAnswer(T.of(context), said().skip(before));
+          if (why == null) return answers;
+          _saying = _read([why]);
+          return [why];
         },
         read: (_) => _saying,
       );
