@@ -260,7 +260,7 @@ class AiPart {
   final int? outTokens;
 }
 
-/// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, stopped, failed
+/// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, gone, stopped, failed
 class AiProblem implements Exception {
   const AiProblem(this.name, {this.wait, bool? passing}) : _passing = passing;
   final String name;
@@ -432,8 +432,21 @@ abstract class KeyedAi extends Ai {
     // Free keys have a size limit per minute. That is a limit, not a file nobody can read, and waiting does not help.
     if (status == 413 && (lower.contains('per minute') || lower.contains('rate_limit'))) return const AiProblem('limit', passing: false);
     if (status == 413) return const AiProblem('cannot_read');
+    if (_isGone(status, lower)) return const AiProblem('gone');
     // The company's own computers are in trouble for a moment.
     return AiProblem('failed', passing: const {500, 502, 503, 504}.contains(status));
+  }
+
+  /// True when the company says that it has no such AI, or no longer. A page that is missing for another reason is not enough.
+  static bool _isGone(int status, String lower) {
+    if (!const {400, 404, 410}.contains(status)) return false;
+    // OpenRouter says this about the user's own privacy settings, or about web search. The AI itself is still there.
+    if (lower.contains('data policy') || lower.contains('privacy') || lower.contains('endpoints found that support')) return false;
+    if (lower.contains('model_not_found') || lower.contains('model_decommissioned') || lower.contains('no endpoints found') || lower.contains('is not a valid model')) return true;
+    // "The model `x` does not exist", "models/x is not found for API version", "model: x" with not_found_error.
+    // The model has to come first, so "file not found" or "tool not found for this model" is something else.
+    return (lower.contains('not_found_error') && lower.contains('model:')) ||
+        RegExp(r'models?\b[^{}]{0,120}?(not found|does not exist|no longer (available|supported)|has been (decommissioned|deprecated|retired|removed|shut down)|was (decommissioned|retired|removed))').hasMatch(lower);
   }
 
   /// MiniMax answers "fine" and puts the refusal inside.

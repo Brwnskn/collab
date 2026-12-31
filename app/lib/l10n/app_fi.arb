@@ -234,7 +234,7 @@
   "rowMessages": "Rajoitetut ilmaiset tekoälyt",
   "rowTime": "Aktiivinen keskusteluaika",
   "safety": "Turvallisuus",
-  "safetyFailed": "Turvatarkistus jäi kesken, joten mitään ei lähetetty. Yritä uudelleen.",
+  "safetyFailed": "Turvatarkistus jäi kesken, joten vastausta ei ole. Yritä uudelleen.",
   "sameAsWrite": "Sama, jolla kirjoitan",
   "sampleAd": "Esimerkkimainos · lähin pyöräliikkeesi",
   "save": "Tallenna",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Yksikään tekoäly ei ole vielä vastannut. Lue yllä oleva viesti, palaa takaisin ja tarkista avain tai yritä minuutin päästä uudelleen.",
   "startUsing": "Aloita CollabRaterin käyttö",
   "keyLimit": "Tekoälysi ovat toistaiseksi saavuttaneet yrityksensä rajan. Odota minuutti ja yritä uudelleen tai lisää avain toiselle tekoälylle.",
-  "keyFailed": "Avaimesi ei toiminut, joten mitään ei lähetetty. Tarkista se kohdassa Avaimet.",
+  "keyFailed": "Avaimesi ei toiminut, joten vastausta ei ole. Tarkista se kohdassa Avaimet.",
   "freeTip": "Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta.",
   "color": "Väri",
   "more": "Lisää",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrikka",
   "areaOceania": "Oseania",
   "problemUnchecked": "Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu.",
-  "checkAgain": "Tarkista uudelleen"
+  "checkAgain": "Tarkista uudelleen",
+  "problemGone": "{ai} ei ole enää löydettävissä. Valitse toinen tekoäly.",
+  "talkFillers": "Hm.;Hetkinen."
 }

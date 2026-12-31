@@ -240,7 +240,7 @@
 243|Fino a tre IA in una chat
 244|Tempo di chat attivo
 245|Sicurezza
-246|Il controllo di sicurezza non è stato completato, quindi non è stato inviato nulla. Riprova.
+246|Il controllo di sicurezza non è stato completato, quindi non c’è risposta. Riprova.
 247|Quella in cui scrivo
 248|Annuncio di esempio · il tuo negozio di bici
 249|Salva
@@ -369,7 +369,7 @@
 374|Nessuna IA ha ancora risposto. Leggi il messaggio sopra, torna indietro e controlla la chiave, oppure riprova tra un minuto.
 375|Inizia a usare CollabRater
 376|Per ora le tue IA hanno raggiunto il limite della loro azienda. Aspetta un minuto e riprova, oppure aggiungi una chiave per un’altra IA.
-377|La tua chiave non ha funzionato, quindi non è stato inviato nulla. Controllala in Chiavi.
+377|La tua chiave non ha funzionato, quindi non c’è risposta. Controllala in Chiavi.
 378|Hai 10 ore gratuite ogni settimana. Usale tutte insieme o circa 1 ora e 26 minuti al giorno. Quando finiscono, la chat si ferma fino a lunedì, a meno che tu non abbia il piano a pagamento.
 379|Colore
 380|Altro
@@ -687,3 +687,5 @@
 688|Oceania
 689|Non è stato possibile fare il controllo di sicurezza, quindi questa risposta è nascosta.
 690|Controlla di nuovo
+691|{ai} non si trova più. Scegli un’altra IA.
+692|Mmm.;Un momento.

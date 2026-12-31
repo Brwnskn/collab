@@ -240,7 +240,7 @@
 243|Suas le trí IS in aon chomhrá amháin
 244|Am comhrá gníomhach
 245|Sábháilteacht
-246|Níor críochnaíodh an tseiceáil sábháilteachta, mar sin níor seoladh aon rud. Bain triail eile as.
+246|Níor críochnaíodh an tseiceáil sábháilteachta, mar sin níl aon fhreagra ann. Bain triail eile as.
 247|An ceann a scríobhaim inti
 248|Fógra samplach · do shiopa rothar áitiúil
 249|Sábháil
@@ -369,7 +369,7 @@
 374|Níor fhreagair aon IS fós. Léigh an teachtaireacht thuas, téigh siar agus seiceáil d’eochair, nó bain triail eile as i gceann nóiméid.
 375|Tosaigh ag úsáid CollabRater
 376|Tá teorainn a gcomhlachta sroichte ag do chuid IS faoi láthair. Fan nóiméad agus bain triail eile as, nó cuir eochair le haghaidh IS eile leis.
-377|Níor oibrigh d’eochair, mar sin níor seoladh aon rud. Seiceáil í faoi Eochracha.
+377|Níor oibrigh d’eochair, mar sin níl aon fhreagra ann. Seiceáil í faoi Eochracha.
 378|Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat.
 379|Dath
 380|Tuilleadh
@@ -683,3 +683,5 @@
 688|An Aigéine
 689|Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach.
 690|Seiceáil arís
+691|Ní féidir {ai} a aimsiú a thuilleadh. Roghnaigh IS eile.
+692|Nóiméad amháin.

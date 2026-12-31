@@ -38,10 +38,10 @@ class Ear(private val activity: Activity, private val onCutIn: () -> Unit = {}) 
     @Volatile private var enough = false
 
     /** With [over] an AI is speaking at the same time, and the user may cut in. It says so the moment the user does. */
-    fun hear(result: MethodChannel.Result, over: Boolean = false) {
+    fun hear(result: MethodChannel.Result, over: Boolean = false, talk: Boolean = false) {
         // Without the device's echo filter the app would hear its own AIs and stop them. There, everyone waits for their turn as before.
         if (over && !AcousticEchoCanceler.isAvailable()) return result.success(null)
-        start(result) { record(turn, over) }
+        start(result) { record(turn, over, talk) }
     }
 
     fun enough() {
@@ -75,9 +75,9 @@ class Ear(private val activity: Activity, private val onCutIn: () -> Unit = {}) 
         if (problem == null) result?.success(value) else result?.error(problem, null, null)
     }
 
-    /** Waits up to 8 seconds for the first word, or with [over] as long as the AI speaks, and ends after 0.9 seconds of quiet. */
+    /** Waits up to 8 seconds for the first word, or with [over] as long as the AI speaks, and ends after 0.9 seconds of quiet. In a [talk] half a second is enough. */
     @SuppressLint("MissingPermission")
-    private fun record(mine: Int, over: Boolean) {
+    private fun record(mine: Int, over: Boolean, talk: Boolean) {
         val room = maxOf(AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT), FRAME * 2 * 10)
         val microphone = try {
             AudioRecord(if (over) MediaRecorder.AudioSource.VOICE_COMMUNICATION else MediaRecorder.AudioSource.VOICE_RECOGNITION, RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, room)
@@ -139,7 +139,7 @@ class Ear(private val activity: Activity, private val onCutIn: () -> Unit = {}) 
                     } else {
                         sound.write(bytes.array())
                         quiet = if (voice) 0 else quiet + 1
-                        if (quiet >= 45 || sound.size() > RATE * 2 * 90) break
+                        if (quiet >= (if (talk) 25 else 45) || sound.size() > RATE * 2 * 90) break
                     }
                 }
             } catch (_: Exception) {

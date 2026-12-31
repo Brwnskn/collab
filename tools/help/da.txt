@@ -358,7 +358,7 @@ Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
 På Android kan du også afbryde: Begynd bare at tale, så stopper AI'en og lytter. Derfor er mikrofonen tændt, indtil du afslutter samtalen. På alle enheder kan du trykke på mikrofonen, mens en AI taler. Den stopper, og så er det din tur.
 Hvis ingen AI kan svare, siger en af dem hvorfor, og så er det din tur igen.
-Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
+Efter en kort pause er det AI’ernes tur. Et “Hm” eller “Et øjeblik” betyder, at de har hørt dig, og at svaret er på vej. Ville du sige mere, så tryk på mikrofonen. Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
 ## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
 Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.
 Sådan lader du dine AI’er læse et Google-dokument, et Google-regneark eller en fil på GitHub:
@@ -418,7 +418,7 @@ Din konto bliver ikke slettet, når du fjerner appen. En konto, der ikke bruges 
 
 # Sikkerhed
 ## Hvad der ikke er tilladt
-Du må ikke bruge CollabRater til at true, planlægge at skade eller skade nogen. Beskeder bliver tjekket, før de sendes. Hvis en bliver stoppet, fortæller appen dig hvorfor. Mørke eller voldelige historier er tilladt, men ikke virkelige instruktioner i at skade mennesker.
+Du må ikke bruge CollabRater til at true, planlægge at skade eller skade nogen. Beskeder bliver tjekket, før de sendes. Hvis en bliver stoppet, fortæller appen dig hvorfor. Mørke eller voldelige historier er tilladt, men ikke virkelige instruktioner i at skade mennesker. I en talt samtale med din egen nøgle får den første AI dine ord, allerede mens de bliver tjekket.
 Hvert skrevet svar bliver også tjekket, før du ser eller hører det, så det tager et øjeblik længere. Hvis tjekket ikke kan gennemføres, forbliver svaret skjult. Tryk på Tjek igen for at prøve en gang til, så længe appen er åben.
 ## Hvis du eller en anden er i fare
 Ring til dit lokale alarmnummer. CollabRater er ikke en alarmtjeneste, og ingen holder øje med hver chat.
@@ -463,7 +463,7 @@ Gendan køb: henter en plan tilbage, som du allerede har betalt i butikken.
 4. Installer de nyeste opdateringer.
 Et hukommelseskort giver mere plads til filer, men ikke mere arbejdshukommelse.
 ## En AI svarer ikke
-Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle.
+Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle. Står der, at en AI ikke kan findes mere, tilbyder firmaet den ikke længere. Vælg så en anden.
 ## E-mailen med koden kommer ikke
 Tjek, om din e-mail er stavet rigtigt, og se så i din spammappe. Vent et minut, før du beder om en ny kode. Kun den nyeste kode virker.
 ## Min nøgle bliver ikke godtaget

@@ -358,7 +358,7 @@ Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışm
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
 Android’de araya da girebilirsin: konuşmaya başla, yapay zekâ susup dinler. Bunun için mikrofon, konuşmayı bitirene kadar açık kalır. Her cihazda bir yapay zekâ konuşurken mikrofona dokunabilirsin. Susar ve sıra sana gelir.
 Hiçbir yapay zekâ yanıt veremezse biri nedenini söyler, sonra sıra yine sana gelir.
-Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
+Kısa bir duraklamadan sonra sıra yapay zekâlardadır. “Hmm” veya “Bir dakika”, seni duydukları ve yanıtın yolda olduğu anlamına gelir. Daha fazlasını söylemek istediysen mikrofona dokun. Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.
 Yapay zekâlarının bir Google belgesini, Google tablosunu veya GitHub’daki bir dosyayı okuması için:
@@ -418,7 +418,7 @@ Uygulamayı kaldırmak hesabını silmez. 6 ay boyunca kullanılmayan bir hesap 
 
 # Güvenlik
 ## Neye izin verilmez
-CollabRater’ı tehdit etmek veya herhangi birine zarar vermeyi planlamak ya da zarar vermek için kullanamazsın. Mesajlar gönderilmeden önce kontrol edilir. Biri durdurulursa uygulama nedenini söyler. Karanlık veya şiddet içeren hikâyelere izin vardır, insanlara zarar vermeye yönelik gerçek talimatlara yoktur.
+CollabRater’ı tehdit etmek veya herhangi birine zarar vermeyi planlamak ya da zarar vermek için kullanamazsın. Mesajlar gönderilmeden önce kontrol edilir. Biri durdurulursa uygulama nedenini söyler. Karanlık veya şiddet içeren hikâyelere izin vardır, insanlara zarar vermeye yönelik gerçek talimatlara yoktur. Kendi anahtarınla yaptığın sesli bir konuşmada ilk yapay zekâ sözlerini daha kontrol edilirken alır.
 Her yazılı yanıt da sen onu görmeden veya duymadan önce kontrol edilir, bu yüzden biraz daha uzun sürer. Kontrol yapılamazsa yanıt gizli kalır. Uygulama açık olduğu sürece bir kez daha denemek için Yeniden kontrol et’e dokun.
 ## Sen veya başkası tehlikedeyse
 Bulunduğun yerdeki acil durum numarasını ara. CollabRater bir acil durum hizmeti değildir ve hiç kimse her sohbeti izlemez.
@@ -463,7 +463,7 @@ Satın alımları geri yükle: mağazada zaten ödediğin planı geri getirir.
 4. En son güncellemeleri yükle.
 Bellek kartı dosyalar için daha fazla yer sağlar ama çalışma belleği eklemez.
 ## Bir yapay zekâ yanıt vermiyor
-Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin.
+Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin. Bir yapay zekânın artık bulunamadığını söylüyorsa, şirketi onu artık sunmuyordur. O zaman başka birini seç.
 ## Kodlu e-posta gelmiyor
 E-postanın doğru yazıldığını kontrol et, sonra spam klasörüne bak. Yeni bir kod istemeden önce bir dakika bekle. Yalnızca en yeni kod çalışır.
 ## Anahtarım kabul edilmiyor

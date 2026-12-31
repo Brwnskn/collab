@@ -358,7 +358,7 @@ Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxiss
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
 Androidissa voit myös keskeyttää: ala vain puhua, niin tekoäly lopettaa ja kuuntelee. Siksi mikrofoni pysyy päällä, kunnes lopetat keskustelun. Joka laitteella voit napauttaa mikrofonia tekoälyn puhuessa. Se lopettaa, ja on sinun vuorosi.
 Jos mikään tekoäly ei voi vastata, yksi niistä kertoo syyn, ja sitten on taas sinun vuorosi.
-Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
+Lyhyen tauon jälkeen on tekoälyjen vuoro. ”Hm” tai ”Hetkinen” tarkoittaa, että ne kuulivat sinut ja vastaus on tulossa. Jos halusit sanoa vielä jotain, napauta mikrofonia. Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.
 Näin annat tekoälyjesi lukea Google-asiakirjan, Google-laskentataulukon tai GitHub-tiedoston:
@@ -418,7 +418,7 @@ Sovelluksen poistaminen ei poista tiliäsi. Tili, jota ei käytetä 6 kuukauteen
 
 # Turvallisuus
 ## Mikä ei ole sallittua
-Et saa käyttää CollabRateria uhkailuun etkä vahingon suunnitteluun tai aiheuttamiseen kenellekään. Viestit tarkistetaan ennen lähettämistä. Jos viesti pysäytetään, sovellus kertoo syyn. Synkät tai väkivaltaiset tarinat ovat sallittuja, mutta todelliset ohjeet ihmisten satuttamiseen eivät ole.
+Et saa käyttää CollabRateria uhkailuun etkä vahingon suunnitteluun tai aiheuttamiseen kenellekään. Viestit tarkistetaan ennen lähettämistä. Jos viesti pysäytetään, sovellus kertoo syyn. Synkät tai väkivaltaiset tarinat ovat sallittuja, mutta todelliset ohjeet ihmisten satuttamiseen eivät ole. Puhutussa keskustelussa omalla avaimellasi ensimmäinen tekoäly saa sanasi jo tarkistuksen aikana.
 Myös jokainen kirjoitettu vastaus tarkistetaan, ennen kuin näet tai kuulet sen, joten se kestää hetken pidempään. Jos tarkistusta ei voida tehdä, vastaus pysyy piilossa. Napauta Tarkista uudelleen ja yritä vielä kerran, niin kauan kuin sovellus on auki.
 ## Jos sinä tai joku muu on vaarassa
 Soita paikalliseen hätänumeroon. CollabRater ei ole hätäpalvelu, eikä kukaan seuraa jokaista keskustelua.
@@ -463,7 +463,7 @@ Palauta ostokset: palauttaa tilauksen, jonka olet jo maksanut kaupassa.
 4. Asenna uusimmat päivitykset.
 Muistikortti antaa lisää tilaa tiedostoille, mutta se ei lisää työmuistia.
 ## Tekoäly ei vastaa
-Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi.
+Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi. Jos viestissä sanotaan, ettei tekoälyä enää löydy, sen yritys ei enää tarjoa sitä. Valitse silloin toinen.
 ## Koodin sisältävä sähköposti ei tule
 Tarkista, että sähköpostiosoitteesi on kirjoitettu oikein, ja katso sitten roskapostikansiosta. Odota minuutti ennen kuin pyydät uuden koodin. Vain uusin koodi toimii.
 ## Avaintani ei hyväksytä

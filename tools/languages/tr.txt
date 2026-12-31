@@ -234,7 +234,7 @@
 242|Sınırlı ücretsiz yapay zekâlar
 244|Etkin sohbet süresi
 245|Güvenlik
-246|Güvenlik kontrolü tamamlanmadı, bu yüzden hiçbir şey gönderilmedi. Lütfen tekrar dene.
+246|Güvenlik kontrolü tamamlanmadı, bu yüzden yanıt yok. Lütfen tekrar dene.
 247|Yazdığım dille aynı
 248|Örnek reklam · yakınındaki bisikletçi
 249|Kaydet
@@ -361,7 +361,7 @@
 374|Henüz hiçbir yapay zekâ yanıt vermedi. Yukarıdaki mesajı oku, geri dönüp anahtarını kontrol et ya da bir dakika sonra tekrar dene.
 375|CollabRater’ı kullanmaya başla
 376|Yapay zekâların şimdilik şirketlerinin sınırına ulaştı. Bir dakika bekleyip tekrar dene ya da başka bir yapay zekâ için anahtar ekle.
-377|Anahtarın çalışmadı, bu yüzden hiçbir şey gönderilmedi. Anahtarların bölümünde kontrol et.
+377|Anahtarın çalışmadı, bu yüzden yanıt yok. Anahtarların bölümünde kontrol et.
 378|Her hafta 10 ücretsiz saatin var. Hepsini bir kerede ya da günde yaklaşık 1 saat 26 dakika kullan. Bitince, ücretli planın yoksa sohbet pazartesiye kadar durur.
 379|Renk
 380|Diğer
@@ -679,3 +679,5 @@
 688|Okyanusya
 689|Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi.
 690|Yeniden kontrol et
+691|{ai} artık bulunamıyor. Lütfen başka bir yapay zekâ seç.
+692|Hmm.;Bir dakika.

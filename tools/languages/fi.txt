@@ -240,7 +240,7 @@
 243|Enintään kolme tekoälyä keskustelussa
 244|Aktiivinen keskusteluaika
 245|Turvallisuus
-246|Turvatarkistus jäi kesken, joten mitään ei lähetetty. Yritä uudelleen.
+246|Turvatarkistus jäi kesken, joten vastausta ei ole. Yritä uudelleen.
 247|Sama, jolla kirjoitan
 248|Esimerkkimainos · lähin pyöräliikkeesi
 249|Tallenna
@@ -369,7 +369,7 @@
 374|Yksikään tekoäly ei ole vielä vastannut. Lue yllä oleva viesti, palaa takaisin ja tarkista avain tai yritä minuutin päästä uudelleen.
 375|Aloita CollabRaterin käyttö
 376|Tekoälysi ovat toistaiseksi saavuttaneet yrityksensä rajan. Odota minuutti ja yritä uudelleen tai lisää avain toiselle tekoälylle.
-377|Avaimesi ei toiminut, joten mitään ei lähetetty. Tarkista se kohdassa Avaimet.
+377|Avaimesi ei toiminut, joten vastausta ei ole. Tarkista se kohdassa Avaimet.
 378|Sinulla on 10 ilmaista tuntia joka viikko. Käytä ne kerralla tai noin 1 tunti ja 26 minuuttia päivässä. Kun ne loppuvat, keskustelu pysähtyy maanantaihin asti, ellei sinulla ole maksullista tilausta.
 379|Väri
 380|Lisää
@@ -683,3 +683,5 @@
 688|Oseania
 689|Turvallisuustarkistusta ei voitu tehdä, joten tämä vastaus on piilotettu.
 690|Tarkista uudelleen
+691|{ai} ei ole enää löydettävissä. Valitse toinen tekoäly.
+692|Hm.;Hetkinen.

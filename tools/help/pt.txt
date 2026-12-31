@@ -358,7 +358,7 @@ Isto funciona no Android, iPhone, iPad, Mac e Windows. Não funciona no Linux.
 3. As IA respondem em voz alta, cada uma com a sua própria voz. Depois é outra vez a tua vez.
 No Android também podes interromper: começa a falar, e a IA para e ouve. Para isso, o microfone fica ligado até terminares a conversa. Em qualquer dispositivo podes tocar no microfone enquanto uma IA fala. Ela para, e é a tua vez.
 Se nenhuma IA puder responder, uma delas diz porquê e depois é outra vez a tua vez.
-Para acabares, toca em Terminar a conversa, ou não digas nada quando for a tua vez. Cada palavra também fica escrita no chat. No Android, o CollabRater ouve sozinho, no teu dispositivo, em todas as 33 línguas. Para isso não precisa de chave nem de internet, e o som nunca sai do dispositivo. É em irlandês e em maltês que se engana mais. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
+Depois de uma pequena pausa, é a vez das IA. Um «Hum» ou «Um momento» quer dizer que te ouviram e que a resposta vem a caminho. Se querias dizer mais, toca no microfone. Para acabares, toca em Terminar a conversa, ou não digas nada quando for a tua vez. Cada palavra também fica escrita no chat. No Android, o CollabRater ouve sozinho, no teu dispositivo, em todas as 33 línguas. Para isso não precisa de chave nem de internet, e o som nunca sai do dispositivo. É em irlandês e em maltês que se engana mais. Noutros dispositivos, é o serviço de voz do Windows ou da Apple que faz isto. Nunca guardamos o som.
 ## Ligar o Google Drive, o Google Docs, o Google Calendar, o OneDrive e o GitHub
 Toca no mais ao lado da caixa de mensagem e depois em Ligações. Também estão no menu, em Ferramentas. Toca numa e depois em Abrir. Abre-se na tua própria conta. O CollabRater nunca inicia sessão nela.
 Para deixares as tuas IA ler um documento do Google Docs, uma folha do Google ou um ficheiro no GitHub:
@@ -418,7 +418,7 @@ Remover a app não elimina a tua conta. Uma conta que não é usada durante 6 me
 
 # Segurança
 ## O que não é permitido
-Não podes usar o CollabRater para ameaçar, planear ou causar danos a ninguém. As mensagens são verificadas antes de saírem. Se uma for travada, a app diz-te porquê. São permitidas histórias sombrias ou violentas, mas não instruções reais para magoar pessoas.
+Não podes usar o CollabRater para ameaçar, planear ou causar danos a ninguém. As mensagens são verificadas antes de saírem. Se uma for travada, a app diz-te porquê. São permitidas histórias sombrias ou violentas, mas não instruções reais para magoar pessoas. Numa conversa falada com a tua própria chave, a primeira IA já recebe as tuas palavras enquanto são verificadas.
 Cada resposta escrita também é verificada antes de a veres ou ouvires, por isso demora mais um momento. Se a verificação não for possível, a resposta fica oculta. Toca em Verificar de novo para tentar outra vez, enquanto a app estiver aberta.
 ## Se tu ou outra pessoa estiverem em perigo
 Liga para o número de emergência local. O CollabRater não é um serviço de emergência, e ninguém vigia todos os chats.
@@ -463,7 +463,7 @@ Restaurar compras: recupera um plano que já pagaste na loja.
 4. Instala as últimas atualizações.
 Um cartão de memória dá mais espaço para ficheiros, mas não acrescenta memória de trabalho.
 ## Uma IA não responde
-Lê a mensagem curta no lugar dela. Diz se a IA atingiu um limite, se não é possível contactá-la ou se não aceitou a tua chave. As outras IA continuam. Podes esperar, escolher outra IA ou usar a tua própria chave.
+Lê a mensagem curta no lugar dela. Diz se a IA atingiu um limite, se não é possível contactá-la ou se não aceitou a tua chave. As outras IA continuam. Podes esperar, escolher outra IA ou usar a tua própria chave. Se disser que não é possível encontrar uma IA, a empresa dela já não a oferece. Escolhe então outra.
 ## O e-mail com o código não chega
 Verifica se escreveste bem o teu e-mail e depois procura na pasta de spam. Espera um minuto antes de pedires um código novo. Só funciona o código mais recente.
 ## A minha chave não é aceite

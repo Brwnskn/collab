@@ -234,7 +234,7 @@
   "rowMessages": "Ograniczone darmowe AI",
   "rowTime": "Aktywny czas czatu",
   "safety": "Bezpieczeństwo",
-  "safetyFailed": "Kontrola bezpieczeństwa nie została ukończona, więc nic nie wysłano. Spróbuj ponownie.",
+  "safetyFailed": "Kontrola bezpieczeństwa nie została ukończona, więc nie ma odpowiedzi. Spróbuj ponownie.",
   "sameAsWrite": "Ten, w którym piszę",
   "sampleAd": "Przykładowa reklama · twój sklep rowerowy",
   "save": "Zapisz",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Żadna AI jeszcze nie odpowiedziała. Przeczytaj wiadomość powyżej, wróć i sprawdź klucz albo spróbuj ponownie za minutę.",
   "startUsing": "Zacznij korzystać z CollabRater",
   "keyLimit": "Twoje AI osiągnęły na razie limit swojej firmy. Poczekaj minutę i spróbuj ponownie albo dodaj klucz do innej AI.",
-  "keyFailed": "Twój klucz nie zadziałał, więc nic nie wysłano. Sprawdź go w sekcji Klucze.",
+  "keyFailed": "Twój klucz nie zadziałał, więc nie ma odpowiedzi. Sprawdź go w sekcji Klucze.",
   "freeTip": "Co tydzień masz 10 darmowych godzin. Wykorzystaj je naraz albo około 1 godziny i 26 minut dziennie. Gdy się skończą, czat zatrzyma się do poniedziałku, chyba że masz płatny plan.",
   "color": "Kolor",
   "more": "Więcej",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afryka",
   "areaOceania": "Oceania",
   "problemUnchecked": "Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta.",
-  "checkAgain": "Sprawdź ponownie"
+  "checkAgain": "Sprawdź ponownie",
+  "problemGone": "Nie można znaleźć {ai}. Wybierz inną AI.",
+  "talkFillers": "Hm.;Chwileczkę."
 }

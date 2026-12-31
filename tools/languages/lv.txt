@@ -240,7 +240,7 @@
 243|Līdz trim MI vienā čatā
 244|Aktīvais čata laiks
 245|Drošība
-246|Drošības pārbaude netika pabeigta, tāpēc nekas netika nosūtīts. Mēģini vēlreiz.
+246|Drošības pārbaude netika pabeigta, tāpēc atbildes nav. Mēģini vēlreiz.
 247|Tā pati, kurā rakstu
 248|Reklāmas paraugs · tavs vietējais velosipēdu veikals
 249|Saglabāt
@@ -369,7 +369,7 @@
 374|Vēl neviens MI nav atbildējis. Izlasi ziņojumu augstāk, dodies atpakaļ un pārbaudi atslēgu vai mēģini vēlreiz pēc minūtes.
 375|Sākt lietot CollabRater
 376|Tavi MI pagaidām ir sasnieguši sava uzņēmuma limitu. Uzgaidi minūti un mēģini vēlreiz vai pievieno atslēgu citam MI.
-377|Tava atslēga nedarbojās, tāpēc nekas netika nosūtīts. Pārbaudi to sadaļā Atslēgas.
+377|Tava atslēga nedarbojās, tāpēc atbildes nav. Pārbaudi to sadaļā Atslēgas.
 378|Katru nedēļu tev ir 10 bezmaksas stundas. Izmanto tās uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tās beidzas, čats apstājas līdz pirmdienai, ja vien tev nav maksas plāna.
 379|Krāsa
 380|Vairāk
@@ -683,3 +683,5 @@
 688|Okeānija
 689|Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta.
 690|Pārbaudīt vēlreiz
+691|{ai} vairs nav atrodams. Izvēlies citu MI.
+692|Hm.;Vienu mirkli.

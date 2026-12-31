@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io' show Platform;
 import 'dart:math' show max;
+import 'dart:typed_data' show Uint8List;
 
 import 'package:calls/calls.dart' show OwnCall;
 import 'package:flutter/material.dart';
@@ -238,14 +239,27 @@ class _MainScreenState extends State<MainScreen> {
     w.onWork = (c, doc) {
       if (mounted && c == w.current && _private == null && (_board == null || _byApp || _board!.kind == 'work')) _openBoard('editor', doc: doc, byApp: true, list: true);
     };
+    w.onPrepare = (m, words) {
+      if (!_talking || _cut || w.settings.voices[m.who] != null) return;
+      _ownVoice();
+      speech.prepare(_shown(words), _placeOf(m.who));
+    };
+    w.onFirst = (m, first) {
+      if (!_talking || _cut) return;
+      talkTimes.gotAnswer();
+      _began[m.id] = first;
+      _sayNext(m.who, first, first: true);
+    };
     w.onFinished = (m) {
       if (w.settings.doneSound) unawaited(finishedSound());
       if (_talking) {
         // The user already speaks again, so this answer is only written.
         if (_cut) return;
         talkTimes.gotAnswer();
-        final talk = _talks, turn = _turns.state.turnEpoch;
-        _saying = _saying.then((_) => _talking && !_cut && talk == _talks && turn == _turns.state.turnEpoch ? _read([m]) : null);
+        // The first sentence was already read, so only the rest is left.
+        final first = _began.remove(m.id);
+        final rest = first != null && m.text.startsWith(first) ? m.text.substring(first.length).trim() : m.text;
+        if (rest.isNotEmpty) _sayNext(m.who, rest);
       } else if (w.settings.readAloud) {
         _read([m]);
       }
@@ -288,6 +302,8 @@ class _MainScreenState extends State<MainScreen> {
     w.onWork = null;
     w.removeListener(_follow);
     w.onFinished = null;
+    w.onPrepare = null;
+    w.onFirst = null;
     for (final c in [_search, _message]) {
       c.dispose();
     }
@@ -403,8 +419,28 @@ class _MainScreenState extends State<MainScreen> {
     return _readNow(messages);
   }
 
-  Future<void> _readNow(List<Message> messages) => speech.read(
-        [for (final m in messages) if (m.isAi && m.text.isNotEmpty) (ai: m.who, text: _shown(m.text))],
+  Future<void> _readNow(List<Message> messages) => _readWords([for (final m in messages) if (m.isAi && m.text.isNotEmpty) (ai: m.who, text: _shown(m.text))]);
+
+  int _placeOf(String ai) => max(0, w.current!.seats.indexWhere((s) => s.ai == ai));
+
+  /// In a talk: answers of which the first sentence has been handed over, and that sentence once it was heard to its end.
+  final _began = <String, String>{};
+  String _heard = '';
+
+  /// In a talk, one thing is read after the other. When the user has cut in, or the talk is over, the rest is not.
+  void _sayNext(String ai, String text, {bool first = false}) {
+    final talk = _talks, turn = _turns.state.turnEpoch;
+    bool still() => _talking && !_cut && talk == _talks && turn == _turns.state.turnEpoch;
+    _saying = _saying.then((_) async {
+      if (!still()) return;
+      _ownVoice();
+      await _readWords([(ai: ai, text: _shown(text))]);
+      _heard = first && still() ? text : '';
+    });
+  }
+
+  Future<void> _readWords(List<({String ai, String text})> lines) => speech.read(
+        lines,
         team: [for (final s in w.current!.seats) s.ai],
         chosen: w.settings.voices,
         speed: w.settings.speechSpeed,
@@ -493,7 +529,7 @@ class _MainScreenState extends State<MainScreen> {
     // After a tap the listening starts afresh, as soon as the voice is quiet.
     if (tapped && _over != null) unawaited(stopListening());
     final now = _turns.state;
-    if (now.aiSpeaking) w.cutOff = (ai: now.aiAgentPeerId!, heard: now.lastSpokenPrefix);
+    if (now.aiSpeaking) w.cutOff = (ai: now.aiAgentPeerId!, heard: '$_heard ${now.lastSpokenPrefix}'.trim());
     // Ear.kt has waited for a quarter of a second of clear voice by now.
     unawaited(_turns.onHumanVoiceActivity(humanPeerId: 'user', isActive: true, speechDuration: DuplexVoiceCoordinator.backchannel));
     // Also between two voices, when the next one is only being made.
@@ -509,10 +545,10 @@ class _MainScreenState extends State<MainScreen> {
     final alone = _inside && insideVoice.hears(code);
     if (!alone && w.hearing(code) == null) return null;
     if (_inside) insideVoice.wake(code, voice: _talking);
-    final sound = await hearHere(over: over);
+    final sound = await hearHere(over: over, talk: _talking);
     if (sound == null) return null;
-    // Ear.kt waits for 0.9 quiet seconds before it hands over the sound.
-    talkTimes.stopped(const Duration(milliseconds: 900));
+    // Ear.kt waits for that much quiet before it hands over the sound.
+    talkTimes.stopped(Duration(milliseconds: _talking ? 500 : 900));
     if (alone) {
       final words = await insideVoice.words(sound, language: language);
       if (words != null) {
@@ -562,6 +598,36 @@ class _MainScreenState extends State<MainScreen> {
     unawaited(stopListening());
   }
 
+  /// "Hmm" and "One moment", in the voice of the AI that answers first. They are made when the talk starts, so one can play at once.
+  /// Never "Okay": it comes before the safety check, and some things must not be answered with that.
+  var _fillers = <Uint8List>[];
+  String _fillerOf = '';
+  int _nextFiller = 0;
+
+  Future<void> _makeFillers(T t, String? alone) async {
+    _fillers = [];
+    final talk = _talks;
+    final ai = _fillerOf = alone ?? _to ?? w.current!.inOrder.first.ai;
+    if (w.settings.voices[ai] != null) return;
+    _ownVoice();
+    final voice = speech.own;
+    if (voice == null) return;
+    try {
+      for (final words in t.talkFillers.split(';')) {
+        final sound = await voice.make(words.trim(), _placeOf(ai));
+        if (!mounted || talk != _talks || sound == null) return;
+        _fillers = [..._fillers, sound];
+      }
+    } catch (_) {
+      // Then the talk goes on without them.
+    }
+  }
+
+  void _fill() {
+    if (_fillers.isEmpty || _cut || !_talking) return;
+    unawaited(speech.fill(_fillerOf, _fillers[_nextFiller++ % _fillers.length], w.settings.speechSpeed));
+  }
+
   Future<void> _talk() async {
     final t = T.of(context);
     if (_talking) return _endTalk();
@@ -575,6 +641,9 @@ class _MainScreenState extends State<MainScreen> {
     w.spoken = true;
     w.cutOff = null;
     await speech.stop();
+    _began.clear();
+    _heard = '';
+    unawaited(_makeFillers(t, alone));
     _watchTurns(language);
     try {
       await converse<Message>(
@@ -606,6 +675,8 @@ class _MainScreenState extends State<MainScreen> {
           List<Message> said() => alone == null ? chat.messages : (chat.privates[alone] ?? const []);
           final before = said().length;
           _saying = Future.value();
+          _heard = '';
+          _fill();
           _message.text = words;
           try {
             await _send();
@@ -1768,7 +1839,7 @@ class _MainScreenState extends State<MainScreen> {
                       child: inked(context, color, TextButton(key: const Key('checkAgain'), onPressed: w.busy ? null : () => w.checkAgain(c, m), child: Text(t.checkAgain))),
                     ),
                   // Another AI takes over only when the user says so.
-                  if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open'}.contains(p))
+                  if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open', 'gone'}.contains(p))
                     Align(
                       alignment: AlignmentDirectional.centerStart,
                       child: inked(context, color, TextButton(key: Key('offerReplace-${m.who}'), onPressed: w.busy ? null : () => showReplace(this.context, w, m.who), child: Text(t.replace))),
@@ -1850,6 +1921,7 @@ class _MainScreenState extends State<MainScreen> {
           icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
       'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
+      'gone' => Note(t.problemGone(aiById(w.goneAi).name), icon: Icons.search_off, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),
       'limit' || 'not_open' => Note(
           why == 'limit' ? t.builtInUsedUp : t.builtInNotOpen,
           icon: Icons.schedule,

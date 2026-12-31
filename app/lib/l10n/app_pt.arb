@@ -234,7 +234,7 @@
   "rowMessages": "IA grátis limitadas",
   "rowTime": "Tempo de chat ativo",
   "safety": "Segurança",
-  "safetyFailed": "A verificação de segurança não terminou, por isso nada foi enviado. Tenta de novo.",
+  "safetyFailed": "A verificação de segurança não terminou, por isso não há resposta. Tenta de novo.",
   "sameAsWrite": "O mesmo em que escrevo",
   "sampleAd": "Anúncio de exemplo · a tua loja de bicicletas",
   "save": "Guardar",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Ainda nenhuma IA respondeu. Lê a mensagem acima, volta atrás e verifica a chave, ou tenta de novo daqui a um minuto.",
   "startUsing": "Começar a usar o CollabRater",
   "keyLimit": "As tuas IA atingiram por agora o limite da sua empresa. Espera um minuto e tenta de novo, ou adiciona uma chave para outra IA.",
-  "keyFailed": "A tua chave não funcionou, por isso nada foi enviado. Verifica-a em Chaves.",
+  "keyFailed": "A tua chave não funcionou, por isso não há resposta. Verifica-a em Chaves.",
   "freeTip": "Tens 10 horas grátis por semana. Usa-as de uma só vez ou cerca de 1 hora e 26 minutos por dia. Quando acabarem, o chat para até segunda-feira, a menos que tenhas o plano pago.",
   "color": "Cor",
   "more": "Mais",
@@ -666,5 +666,7 @@
   "areaAfrica": "África",
   "areaOceania": "Oceânia",
   "problemUnchecked": "Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta.",
-  "checkAgain": "Verificar de novo"
+  "checkAgain": "Verificar de novo",
+  "problemGone": "Não é possível encontrar {ai}. Escolhe outra IA.",
+  "talkFillers": "Hum.;Um momento."
 }

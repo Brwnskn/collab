@@ -358,7 +358,7 @@ Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. 
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
 „Android“ įrenginyje gali ir įsiterpti: tiesiog pradėk kalbėti, ir DI nutils bei klausysis. Todėl mikrofonas lieka įjungtas, kol baigsi pokalbį. Kiekviename įrenginyje gali paliesti mikrofoną, kol DI kalba. Jis nutils, ir bus tavo eilė.
 Jei nė vienas DI negali atsakyti, vienas jų pasako kodėl, ir tada vėl tavo eilė.
-Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
+Po trumpos pauzės eilė DI. „Hm“ arba „Minutėlę“ reiškia, kad jie tave išgirdo ir atsakymas jau pakeliui. Jei norėjai pasakyti daugiau, paliesk mikrofoną. Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
 Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:
@@ -418,7 +418,7 @@ Pašalinus programėlę, tavo paskyra neištrinama. Paskyra, kuri nenaudojama 6 
 
 # Saugumas
 ## Kas neleidžiama
-CollabRater negalima naudoti grasinti, planuoti ar daryti žalą bet kam. Žinutės tikrinamos prieš išsiunčiant. Jei kuri sustabdoma, programėlė pasako kodėl. Niūrios ar smurtinės istorijos leidžiamos, bet tikri nurodymai, kaip sužaloti žmones, ne.
+CollabRater negalima naudoti grasinti, planuoti ar daryti žalą bet kam. Žinutės tikrinamos prieš išsiunčiant. Jei kuri sustabdoma, programėlė pasako kodėl. Niūrios ar smurtinės istorijos leidžiamos, bet tikri nurodymai, kaip sužaloti žmones, ne. Kalbantis balsu su savo raktu, pirmasis DI gauna tavo žodžius dar jų tikrinimo metu.
 Kiekvienas rašytinis atsakymas taip pat tikrinamas prieš tau jį pamatant ar išgirstant, todėl užtrunka akimirką ilgiau. Jei patikrinti nepavyksta, atsakymas lieka paslėptas. Paliesk Tikrinti dar kartą, kad pabandytum vėl, kol programėlė atidaryta.
 ## Jei tau ar kam nors kitam gresia pavojus
 Skambink vietos pagalbos numeriu. CollabRater nėra pagalbos tarnyba, ir niekas nestebi kiekvieno pokalbio.
@@ -463,7 +463,7 @@ Atkurti pirkimus: grąžina planą, už kurį jau sumokėjai parduotuvėje.
 4. Įdiek naujausius naujinius.
 Atminties kortelė suteikia daugiau vietos failams, bet neprideda darbinės atminties.
 ## DI neatsako
-Perskaityk trumpą pranešimą jo vietoje. Jis pasako, ar DI pasiekė ribą, yra nepasiekiamas, ar nepriėmė tavo rakto. Kiti DI tęsia. Gali palaukti, pasirinkti kitą DI arba naudoti savo raktą.
+Perskaityk trumpą pranešimą jo vietoje. Jis pasako, ar DI pasiekė ribą, yra nepasiekiamas, ar nepriėmė tavo rakto. Kiti DI tęsia. Gali palaukti, pasirinkti kitą DI arba naudoti savo raktą. Jei parašyta, kad DI neberandamas, jo įmonė jo nebesiūlo. Tada pasirink kitą.
 ## Neateina laiškas su kodu
 Patikrink, ar tavo el. paštas parašytas teisingai, tada pažiūrėk į šlamšto aplanką. Palauk minutę ir tik tada prašyk naujo kodo. Veikia tik pats naujausias kodas.
 ## Mano raktas nepriimamas

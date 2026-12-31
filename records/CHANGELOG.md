@@ -6,6 +6,10 @@ The full list is the git history of the branch next-build.
 - Hindi is written in Hindi letters: tools/make_world.py. Bengali has an ear of its own. Traditional Chinese comes from OpenCC's word lists.
 - Help says so in 33 languages.
 - A better English ear, Moonshine base. About 97 MB more. NOT run in the app yet.
+- Russia and Belarus are open, as Carl decided. Cuba, Iran, North Korea, Crimea, Donetsk and Luhansk stay closed. Server tests passed.
+- Talk is made faster: a shorter wait at the end of the user's words, the first AI begins during the safety check, the first sentence is spoken while the rest is written, and a short "Hmm" fills the gap. NOT run in the app yet, and the time is not measured.
+- In such a talk with the user's own key, the first AI gets the words while they are being checked. Nothing it writes is shown or spoken before they pass. Help says so.
+- An AI that its company no longer offers says that it cannot be found and asks for another. NOT run in the app yet.
 
 ## Dec 30, 2026, late evening. Branch regions
 - Safety: every written answer is checked before it is seen, heard or read by the next AI. If one AI can't check, the next one does. If nobody can, the answer stays hidden, with Check again. NOT run yet.

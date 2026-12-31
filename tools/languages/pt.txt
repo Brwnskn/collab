@@ -240,7 +240,7 @@
 243|Até três IA num chat
 244|Tempo de chat ativo
 245|Segurança
-246|A verificação de segurança não terminou, por isso nada foi enviado. Tenta de novo.
+246|A verificação de segurança não terminou, por isso não há resposta. Tenta de novo.
 247|O mesmo em que escrevo
 248|Anúncio de exemplo · a tua loja de bicicletas
 249|Guardar
@@ -369,7 +369,7 @@
 374|Ainda nenhuma IA respondeu. Lê a mensagem acima, volta atrás e verifica a chave, ou tenta de novo daqui a um minuto.
 375|Começar a usar o CollabRater
 376|As tuas IA atingiram por agora o limite da sua empresa. Espera um minuto e tenta de novo, ou adiciona uma chave para outra IA.
-377|A tua chave não funcionou, por isso nada foi enviado. Verifica-a em Chaves.
+377|A tua chave não funcionou, por isso não há resposta. Verifica-a em Chaves.
 378|Tens 10 horas grátis por semana. Usa-as de uma só vez ou cerca de 1 hora e 26 minutos por dia. Quando acabarem, o chat para até segunda-feira, a menos que tenhas o plano pago.
 379|Cor
 380|Mais
@@ -687,3 +687,5 @@
 688|Oceânia
 689|Não foi possível fazer a verificação de segurança, por isso esta resposta está oculta.
 690|Verificar de novo
+691|Não é possível encontrar {ai}. Escolhe outra IA.
+692|Hum.;Um momento.

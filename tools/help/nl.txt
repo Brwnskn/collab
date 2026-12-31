@@ -358,7 +358,7 @@ Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
 Op Android kun je ook onderbreken: begin gewoon te praten, en de AI stopt en luistert. Daarvoor blijft de microfoon aan tot je het gesprek beëindigt. Op elk apparaat kun je op de microfoon tikken terwijl een AI praat. Die stopt, en dan ben jij aan de beurt.
 Kan geen enkele AI antwoorden, dan zegt een van hen waarom, en daarna ben jij weer aan de beurt.
-Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
+Na een korte pauze zijn de AI’s aan de beurt. Een ‘Hm’ of ‘Een moment’ betekent dat ze je hebben gehoord en dat het antwoord komt. Wilde je nog meer zeggen, tik dan op de microfoon. Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
 Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:
@@ -418,7 +418,7 @@ Als je de app verwijdert, wordt je account niet verwijderd. Een account dat 6 ma
 
 # Veiligheid
 ## Wat niet is toegestaan
-Je mag CollabRater niet gebruiken om iemand te bedreigen, of om schade aan wie dan ook te plannen of te veroorzaken. Berichten worden gecontroleerd voordat ze worden verstuurd. Wordt er een tegengehouden, dan vertelt de app je waarom. Duistere of gewelddadige verhalen mogen, maar echte aanwijzingen om mensen pijn te doen niet.
+Je mag CollabRater niet gebruiken om iemand te bedreigen, of om schade aan wie dan ook te plannen of te veroorzaken. Berichten worden gecontroleerd voordat ze worden verstuurd. Wordt er een tegengehouden, dan vertelt de app je waarom. Duistere of gewelddadige verhalen mogen, maar echte aanwijzingen om mensen pijn te doen niet. In een gesproken gesprek met je eigen sleutel krijgt de eerste AI je woorden al terwijl ze worden gecontroleerd.
 Ook elk geschreven antwoord wordt gecontroleerd voordat je het ziet of hoort, dus het duurt iets langer. Kan de controle niet worden gedaan, dan blijft het antwoord verborgen. Tik op Opnieuw controleren om het nog eens te proberen, zolang de app open blijft.
 ## Als jij of iemand anders in gevaar is
 Bel je plaatselijke alarmnummer. CollabRater is geen hulpdienst en niemand kijkt mee met elke chat.
@@ -463,7 +463,7 @@ Aankopen herstellen: haalt een abonnement terug dat je in de winkel al hebt beta
 4. Installeer de nieuwste updates.
 Een geheugenkaart geeft extra ruimte voor bestanden, maar geen extra werkgeheugen.
 ## Een AI antwoordt niet
-Lees het korte bericht dat op die plek staat. Daarin staat of de AI een limiet heeft bereikt, niet bereikbaar is of je sleutel niet heeft geaccepteerd. De andere AI’s gaan door. Je kunt wachten, een andere AI kiezen of je eigen sleutel gebruiken.
+Lees het korte bericht dat op die plek staat. Daarin staat of de AI een limiet heeft bereikt, niet bereikbaar is of je sleutel niet heeft geaccepteerd. De andere AI’s gaan door. Je kunt wachten, een andere AI kiezen of je eigen sleutel gebruiken. Staat er dat een AI niet meer te vinden is, dan biedt het bedrijf die niet meer aan. Kies dan een andere.
 ## De e-mail met de code komt niet aan
 Controleer of je e-mailadres goed is gespeld en kijk dan in je map met spam. Wacht een minuut voordat je een nieuwe code vraagt. Alleen de nieuwste code werkt.
 ## Mijn sleutel wordt niet geaccepteerd

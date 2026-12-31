@@ -358,7 +358,7 @@ Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
 Pe Android poți și să întrerupi: începe pur și simplu să vorbești, iar IA se oprește și ascultă. Pentru asta, microfonul rămâne pornit până închei discuția. Pe orice dispozitiv poți atinge microfonul în timp ce o IA vorbește. Se oprește și e rândul tău.
 Dacă nicio IA nu poate răspunde, una dintre ele spune de ce, apoi este din nou rândul tău.
-Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
+După o scurtă pauză, e rândul IA-urilor. „Hm” sau „Un moment” înseamnă că te-au auzit și că răspunsul vine. Dacă voiai să mai spui ceva, apasă pe microfon. Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
 ## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
 Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.
 Ca IA-urile tale să citească un document Google, o foaie de calcul Google sau un fișier de pe GitHub:
@@ -418,7 +418,7 @@ Dacă elimini aplicația, contul tău nu se șterge. Un cont care nu este folosi
 
 # Siguranță
 ## Ce nu este permis
-Nu ai voie să folosești CollabRater ca să ameninți, să plănuiești sau să faci rău cuiva. Mesajele sunt verificate înainte să plece. Dacă unul este oprit, aplicația îți spune de ce. Poveștile sumbre sau violente sunt permise, dar nu și instrucțiuni reale pentru a răni oameni.
+Nu ai voie să folosești CollabRater ca să ameninți, să plănuiești sau să faci rău cuiva. Mesajele sunt verificate înainte să plece. Dacă unul este oprit, aplicația îți spune de ce. Poveștile sumbre sau violente sunt permise, dar nu și instrucțiuni reale pentru a răni oameni. Într-o conversație vorbită cu propria cheie, primul IA primește cuvintele tale chiar în timp ce sunt verificate.
 Și fiecare răspuns scris este verificat înainte să îl vezi sau să îl auzi, așa că durează puțin mai mult. Dacă verificarea nu se poate face, răspunsul rămâne ascuns. Apasă pe Verifică din nou ca să mai încerci o dată, cât timp aplicația este deschisă.
 ## Dacă tu sau altcineva este în pericol
 Sună la numărul de urgență local. CollabRater nu este un serviciu de urgență și nimeni nu supraveghează fiecare conversație.
@@ -463,7 +463,7 @@ Restaurează achizițiile: readuce un plan pe care l-ai plătit deja în magazin
 4. Instalează cele mai noi actualizări.
 Un card de memorie adaugă loc pentru fișiere, dar nu adaugă memorie de lucru.
 ## Un IA nu răspunde
-Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie.
+Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie. Dacă scrie că un IA nu mai poate fi găsit, compania lui nu îl mai oferă. Atunci alege altul.
 ## Nu ajunge e-mailul cu codul
 Verifică dacă ți-ai scris corect adresa de e-mail, apoi uită-te în folderul de spam. Așteaptă un minut înainte să ceri un cod nou. Funcționează doar codul cel mai nou.
 ## Cheia mea nu este acceptată

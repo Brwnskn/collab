@@ -358,7 +358,7 @@ To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Li
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
 V Androidu lahko tudi prekineš: preprosto začni govoriti in UI utihne ter posluša. Zato mikrofon ostane vklopljen, dokler pogovora ne končaš. Na vsaki napravi se lahko dotakneš mikrofona, medtem ko UI govori. Utihne in na vrsti si ti.
 Če nobena UI ne more odgovoriti, ena od njih pove, zakaj, nato si spet na vrsti ti.
-Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
+Po kratkem premoru so na vrsti UI. »Hm« ali »Trenutek« pomeni, da so te slišale in da odgovor prihaja. Če želiš povedati še kaj, tapni mikrofon. Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.
 Če želiš, da tvoje UI preberejo Googlov dokument, Googlovo preglednico ali datoteko na GitHubu:
@@ -418,7 +418,7 @@ Z odstranitvijo aplikacije se tvoj račun ne izbriše. Račun, ki se ne uporablj
 
 # Varnost
 ## Kaj ni dovoljeno
-CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje oziroma povzročanje škode komur koli. Sporočila se preverijo, preden se pošljejo. Če je katero ustavljeno, ti aplikacija pove, zakaj. Temačne ali nasilne zgodbe so dovoljene, resnična navodila za poškodovanje ljudi pa ne.
+CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje oziroma povzročanje škode komur koli. Sporočila se preverijo, preden se pošljejo. Če je katero ustavljeno, ti aplikacija pove, zakaj. Temačne ali nasilne zgodbe so dovoljene, resnična navodila za poškodovanje ljudi pa ne. V govorjenem pogovoru z lastnim ključem prva UI dobi tvoje besede že med preverjanjem.
 Tudi vsak pisni odgovor se preveri, preden ga vidiš ali slišiš, zato traja trenutek dlje. Če preverjanja ni mogoče opraviti, odgovor ostane skrit. Tapni Preveri znova, da poskusiš še enkrat, dokler je aplikacija odprta.
 ## Če si v nevarnosti ti ali kdo drug
 Pokliči lokalno številko za klic v sili. CollabRater ni nujna služba in nihče ne spremlja vsakega klepeta.
@@ -463,7 +463,7 @@ Obnovi nakupe: vrne paket, ki si ga v trgovini že plačal.
 4. Namesti najnovejše posodobitve.
 Pomnilniška kartica da več prostora za datoteke, ne doda pa delovnega pomnilnika.
 ## UI ne odgovarja
-Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ.
+Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ. Če piše, da UI ni več mogoče najti, je njeno podjetje ne ponuja več. Takrat izberi drugo.
 ## E-sporočilo s kodo ne pride
 Preveri, ali je tvoj e-naslov pravilno napisan, nato poglej v mapo z neželeno pošto. Počakaj minuto, preden zahtevaš novo kodo. Deluje samo najnovejša koda.
 ## Moj ključ ni sprejet

@@ -358,7 +358,7 @@ Funziona su Android, iPhone, iPad, Mac e Windows. Non funziona su Linux.
 3. Le IA rispondono a voce, ognuna con la propria. Poi tocca di nuovo a te.
 Su Android puoi anche interrompere: inizia a parlare e l’IA si ferma e ascolta. Per questo il microfono resta acceso finché non termini la conversazione. Su ogni dispositivo puoi toccare il microfono mentre un’IA parla. Si ferma, e tocca a te.
 Se nessuna IA può rispondere, una di loro dice perché, poi tocca di nuovo a te.
-Per finire, tocca Termina la conversazione, oppure non dire nulla quando è il tuo turno. Ogni parola viene anche scritta nella chat. Su Android, CollabRater ascolta da solo, sul tuo dispositivo, in tutte le 33 lingue. Per farlo non serve né una chiave né internet, e il suono non lascia mai il dispositivo. Sbaglia di più in irlandese e in maltese. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
+Dopo una breve pausa tocca alle IA. Un «Mmm» o «Un momento» vuol dire che ti hanno sentito e che la risposta sta arrivando. Se volevi dire altro, tocca il microfono. Per finire, tocca Termina la conversazione, oppure non dire nulla quando è il tuo turno. Ogni parola viene anche scritta nella chat. Su Android, CollabRater ascolta da solo, sul tuo dispositivo, in tutte le 33 lingue. Per farlo non serve né una chiave né internet, e il suono non lascia mai il dispositivo. Sbaglia di più in irlandese e in maltese. Sugli altri dispositivi lo fa il servizio vocale di Windows o di Apple. Non conserviamo mai il suono.
 ## Collegare Google Drive, Google Docs, Google Calendar, OneDrive e GitHub
 Tocca il più accanto alla casella del messaggio, poi Collegamenti. Si trovano anche nel menu, sotto Strumenti. Toccane uno, poi Apri. Si apre nel tuo account. CollabRater non vi accede mai.
 Per far leggere alle tue IA un documento Google, un foglio Google o un file su GitHub:
@@ -418,7 +418,7 @@ Rimuovere l’app non elimina il tuo account. Un account che non viene usato per
 
 # Sicurezza
 ## Che cosa non è permesso
-Non puoi usare CollabRater per minacciare qualcuno, né per pianificare o causare danni a qualcuno. I messaggi vengono controllati prima di partire. Se uno viene fermato, l’app ti dice perché. Le storie cupe o violente sono permesse, ma non le istruzioni reali per fare del male alle persone.
+Non puoi usare CollabRater per minacciare qualcuno, né per pianificare o causare danni a qualcuno. I messaggi vengono controllati prima di partire. Se uno viene fermato, l’app ti dice perché. Le storie cupe o violente sono permesse, ma non le istruzioni reali per fare del male alle persone. In una conversazione a voce con la tua chiave, la prima IA riceve le tue parole già mentre vengono controllate.
 Anche ogni risposta scritta viene controllata prima che tu la veda o la senta, quindi ci vuole un attimo in più. Se il controllo non è possibile, la risposta resta nascosta. Tocca Controlla di nuovo per riprovare, finché l’app resta aperta.
 ## Se tu o qualcun altro siete in pericolo
 Chiama il numero di emergenza locale. CollabRater non è un servizio di emergenza e nessuno sorveglia ogni chat.
@@ -463,7 +463,7 @@ Ripristina acquisti: ripristina un piano che hai già pagato nello store.
 4. Installa gli ultimi aggiornamenti.
 Una scheda di memoria aggiunge spazio per i file, ma non aggiunge memoria di lavoro.
 ## Un’IA non risponde
-Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave.
+Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave. Se dice che un’IA non si trova più, la sua azienda non la offre più. In quel caso scegline un’altra.
 ## L’email con il codice non arriva
 Controlla di aver scritto bene la tua email, poi guarda nella cartella dello spam. Aspetta un minuto prima di chiedere un nuovo codice. Funziona solo il codice più recente.
 ## La mia chiave non viene accettata

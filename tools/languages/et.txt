@@ -240,7 +240,7 @@
 243|Kuni kolm TI-d ühes vestluses
 244|Aktiivne vestlusaeg
 245|Turvalisus
-246|Turvakontroll jäi pooleli, seega midagi ei saadetud. Proovi uuesti.
+246|Turvakontroll jäi pooleli, seega vastust ei ole. Proovi uuesti.
 247|Sama, milles kirjutan
 248|Näidisreklaam · sinu kohalik rattapood
 249|Salvesta
@@ -369,7 +369,7 @@
 374|Ükski TI pole veel vastanud. Loe ülalolevat teadet, mine tagasi ja kontrolli võtit või proovi minuti pärast uuesti.
 375|Alusta CollabRateri kasutamist
 376|Sinu TI-d on praeguseks jõudnud oma ettevõtte piirini. Oota minut ja proovi uuesti või lisa mõne teise TI võti.
-377|Sinu võti ei töötanud, seega ei saadetud midagi. Kontrolli seda jaotises Võtmed.
+377|Sinu võti ei töötanud, seega vastust ei ole. Kontrolli seda jaotises Võtmed.
 378|Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.
 379|Värv
 380|Veel
@@ -683,3 +683,5 @@
 688|Okeaania
 689|Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud.
 690|Kontrolli uuesti
+691|{ai} pole enam leitav. Vali teine TI.
+692|Hm.;Üks hetk.

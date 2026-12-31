@@ -240,7 +240,7 @@
 243|Legfeljebb három MI egy csevegésben
 244|Aktív csevegési idő
 245|Biztonság
-246|A biztonsági ellenőrzés nem fejeződött be, ezért semmit nem küldtünk el. Próbáld újra.
+246|A biztonsági ellenőrzés nem fejeződött be, ezért nincs válasz. Próbáld újra.
 247|Amelyiken írok
 248|Mintahirdetés · a helyi kerékpárboltod
 249|Mentés
@@ -369,7 +369,7 @@
 374|Még egyik MI sem válaszolt. Olvasd el a fenti üzenetet, menj vissza és ellenőrizd a kulcsot, vagy próbáld újra egy perc múlva.
 375|A CollabRater használatának megkezdése
 376|Az MI-id egyelőre elérték a cégük korlátját. Várj egy percet és próbáld újra, vagy adj hozzá kulcsot egy másik MI-hez.
-377|A kulcsod nem működött, ezért semmi sem lett elküldve. Ellenőrizd a Kulcsok résznél.
+377|A kulcsod nem működött, ezért nincs válasz. Ellenőrizd a Kulcsok résznél.
 378|Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod.
 379|Szín
 380|Több
@@ -683,3 +683,5 @@
 688|Óceánia
 689|A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad.
 690|Ellenőrzés újra
+691|{ai} már nem található. Válassz másik MI-t.
+692|Hm.;Egy pillanat.

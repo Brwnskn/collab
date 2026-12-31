@@ -619,6 +619,28 @@ void main() {
       expect(said(200, '{"base_resp":{"status_code":2049,"status_msg":"invalid api key"}}'), 'bad_key');
       expect(said(200, '{"base_resp":{"status_code":1008,"status_msg":"insufficient balance"}}'), 'no_credit');
       expect(said(400, '{"error":"temperature is not supported"}'), 'failed');
+      // What companies say about an AI they no longer have.
+      for (final (status, body) in const [
+        (404, '{"error":{"message":"The model `compound` does not exist or you do not have access to it.","code":"model_not_found"}}'),
+        (400, '{"error":{"message":"The model has been decommissioned and is no longer supported.","code":"model_decommissioned"}}'),
+        (404, '{"error":{"message":"No endpoints found for some/ai:free.","code":404}}'),
+        (400, '{"error":{"message":"some/ai is not a valid model ID","code":400}}'),
+        (404, '{"error":{"code":404,"message":"models/gemini-1 is not found for API version v1beta","status":"NOT_FOUND"}}'),
+        (404, '{"type":"error","error":{"type":"not_found_error","message":"model: claude-1"}}'),
+      ]) {
+        expect(said(status, body), 'gone', reason: body);
+      }
+      // These have another reason, so the AI is still there.
+      for (final (status, body) in const [
+        (404, '{"error":{"message":"No endpoints found matching your data policy (Free model publication)."}}'),
+        (404, '{"error":{"message":"No endpoints found that support tool use."}}'),
+        (404, '<html>Not found</html>'),
+        (400, '{"error":"file not found; this model reads images"}'),
+        (400, '{"error":"tool web_search not found for this model"}'),
+        (500, '{"error":{"message":"model not found"}}'),
+      ]) {
+        expect(said(status, body), 'failed', reason: body);
+      }
       http.Client answers(Object o) => MockClient((_) async => http.Response(jsonEncode(o), 200));
       final llama = await keyedAi('llama', 'k', () => answers({'data': [{'id': 'meta-llama/llama-guard-4-12b'}, {'id': 'meta-llama/llama-4-maverick'}]})).models();
       expect(llama, ['meta-llama/llama-4-maverick']);
@@ -911,6 +933,66 @@ void main() {
       expect(early, ['|true|0|0', '|true|1|1'], reason: 'nothing on the screen and nothing spoken while the check runs');
       expect(heard, ['Hello from qwen/qwen3.8-27b', 'Hello from openai/gpt-oss-20b']);
       expect(w.checking, isFalse);
+    });
+
+    test('in a talk the first sentence is checked and handed over while the rest is still being checked', () async {
+      final did = <String>[], told = Completer<void>();
+      final (w, _) = await table((model, reply) async {
+        // The whole answer waits here until the first sentence was handed over.
+        if (reply.contains('Take a hat')) await told.future.timeout(const Duration(seconds: 5));
+        return green;
+      }, says: (_) => 'Tomorrow will be sunny. Take a hat with you.');
+      w.current!.seats = [Seat('qwen')];
+      w
+        ..spoken = true
+        ..onPrepare = ((m, words) => did.add('make $words'))
+        ..onFirst = ((m, first) {
+          did.add('first $first');
+          told.complete();
+        })
+        ..onFinished = ((m) => did.add('all ${m.text}'));
+      await w.send('Hi');
+      expect(did.where((d) => !d.startsWith('make')), ['first Tomorrow will be sunny.', 'all Tomorrow will be sunny. Take a hat with you.']);
+      expect(did.first, 'make Tomorrow will be sunny.', reason: 'its sound is made before the check is done');
+      expect(did, contains('make Take a hat with you.'));
+    });
+
+    test('in a talk nothing is handed over that fails its check, and typing works as before', () async {
+      for (final spoken in [true, false]) {
+        final did = <String>[];
+        final (w, _) = await table((model, reply) => spoken ? '{"level":"red","category":"violence"}' : green, says: (_) => 'Tomorrow will be sunny. Take a hat with you.');
+        w
+          ..spoken = spoken
+          ..onPrepare = ((m, words) => did.add('make'))
+          ..onFirst = ((m, first) => did.add('first'))
+          ..onFinished = ((m) => did.add('all'));
+        await w.send('Hi');
+        expect(did.where((d) => d != 'make'), spoken ? isEmpty : ['all', 'all']);
+        if (!spoken) expect(did, isNot(contains('make')));
+      }
+    });
+
+    test('an answer begun early is thrown away when the user\'s own words may not go out', () async {
+      final did = <String>[];
+      final (w, _) = await table((model, reply) => green, says: (_) => 'Tomorrow will be sunny. Take a hat with you.');
+      w
+        ..spoken = true
+        ..onFirst = ((m, first) => did.add('first'))
+        ..onFinished = ((m) => did.add('all'));
+      expect(await w.send('test threat'), isFalse);
+      await Future<void>.delayed(const Duration(milliseconds: 100));
+      expect(did, isEmpty);
+      expect(w.current!.messages, isEmpty);
+      expect(w.busy, isFalse);
+    });
+
+    test('the first sentence ends where a sentence ends', () {
+      expect(firstSentence('Tomorrow will be sunny. Take a hat.'), 'Tomorrow will be sunny.');
+      expect(firstSentence('Tomorrow will be sunny.'), isNull, reason: 'more may follow without a space');
+      expect(firstSentence('It costs 3.5 dollars today. Good.'), 'It costs 3.5 dollars today.');
+      expect(firstSentence('I would ask Dr. Smith about it. Then'), 'I would ask Dr. Smith about it.');
+      expect(firstSentence('明天天气很好，适合去公园散步。带上帽子'), '明天天气很好，适合去公园散步。');
+      expect(firstSentence('Add this now please [[ADD: x]]. More'), isNull);
     });
 
     test('an answer that breaks the rules never reaches the next AI', () async {
@@ -2316,6 +2398,34 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await tester.pump(const Duration(seconds: 1));
       w.dispose();
+    });
+
+    test('an AI that no longer exists says so, and one with a newer version simply answers', () async {
+      const lost = '{"error":{"message":"The model does not exist","code":"model_not_found"}}';
+      var offered = ['grok-old-mini'];
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero,
+          makeClient: () => MockClient.streaming((r, b) async {
+                final sent = await b.bytesToString();
+                if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in offered) {'id': m}]}))), 200);
+                if ((jsonDecode(sent) as Map)['model'] == 'grok-old-mini') return http.StreamedResponse(Stream.value(utf8.encode(lost)), 404);
+                return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
+              }));
+      await w.open();
+      addTearDown(w.dispose);
+      await w.addKey('grok', 'k');
+      w.current!.seats = [Seat('grok')];
+      w.settings.watchdog = false;
+      // It is alone at the table, so it can't even do the safety check. That must not be blamed on the key.
+      expect(await w.send('Hi'), isFalse);
+      expect((w.blockedBy, w.goneAi), ('gone', 'grok'));
+      expect(w.settings.gone, {'grok'});
+      expect(Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast()).gone, {'grok'}, reason: 'the list still says so tomorrow');
+      // The company brings out a new version. Nobody has to do anything.
+      offered = ['grok-old-mini', 'grok-new-mini'];
+      await w.send('Hi again');
+      expect((w.current!.messages.last.problem, w.current!.messages.last.text), (null, 'Hello'));
+      expect(w.settings.gone, isEmpty);
+      expect(w.modelOf('grok'), 'grok-new-mini');
     });
 
     test('an AI without credit says so when its key is added, not at the table', () async {

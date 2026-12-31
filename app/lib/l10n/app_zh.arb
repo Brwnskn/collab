@@ -234,7 +234,7 @@
   "rowMessages": "有限额的免费 AI",
   "rowTime": "实际聊天时间",
   "safety": "安全",
-  "safetyFailed": "安全检查没有完成，因此没有发送。请重试。",
+  "safetyFailed": "安全检查没有完成，因此没有回答。请重试。",
   "sameAsWrite": "与我写的语言相同",
   "sampleAd": "示例广告 · 你附近的自行车店",
   "save": "保存",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "还没有 AI 回答。请阅读上面的消息，返回检查密钥，或一分钟后重试。",
   "startUsing": "开始使用 CollabRater",
   "keyLimit": "你的 AI 暂时达到了其公司的上限。请等一分钟再试，或为其他 AI 添加密钥。",
-  "keyFailed": "你的密钥无效，因此没有发送。请在“你的密钥”中检查。",
+  "keyFailed": "你的密钥无效，因此没有回答。请在“你的密钥”中检查。",
   "freeTip": "你每周有 10 个免费小时。可以一次用完，或每天用大约 1 小时 26 分钟。用完后，聊天会暂停到星期一，除非你使用付费方案。",
   "color": "颜色",
   "more": "更多",
@@ -666,5 +666,7 @@
   "areaAfrica": "非洲",
   "areaOceania": "大洋洲",
   "problemUnchecked": "安全检查未能完成，因此这个回答已被隐藏。",
-  "checkAgain": "重新检查"
+  "checkAgain": "重新检查",
+  "problemGone": "已找不到 {ai}。请选择其他 AI。",
+  "talkFillers": "请稍等。"
 }

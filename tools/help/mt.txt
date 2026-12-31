@@ -357,7 +357,7 @@ Dan jaħdem fuq Android, iPhone, iPad, Mac u Windows. Ma jaħdimx fuq Linux.
 3. L-IA jirrispondu bil-vuċi, kull waħda b’leħinha. Imbagħad jerġa’ jmiss lilek.
 Fuq Android tista’ wkoll tinterrompi: ibda tkellem, u l-IA tieqaf u tisma’. Għalhekk il-mikrofonu jibqa’ mixgħul sakemm ittemm it-taħdita. Fuq kull apparat tista’ tagħfas il-mikrofonu waqt li IA tkun qed titkellem. Tieqaf, u jmiss lilek.
 Jekk l-ebda AI ma tista’ tirrispondi, waħda minnhom tgħid għaliex, u mbagħad jerġa’ jmiss lilek.
-Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
+Wara waqfa qasira jmiss lill-IA. “Mument wieħed” ifisser li semgħuk u li r-risposta ġejja. Jekk ridt tgħid iktar, agħfas il-mikrofonu. Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
 ## Qabbad Google Drive, Google Docs, Google Calendar, OneDrive u GitHub
 Agħfas il-plus ħdejn il-kaxxa tal-messaġġ, imbagħad Konnessjonijiet. Qegħdin ukoll fil-menu, taħt Għodod. Agħfas fuq wieħed, imbagħad Iftaħ. Jinfetaħ fil-kont tiegħek stess. CollabRater qatt ma jidħol fih.
 Biex tħalli lill-IA tiegħek jaqraw dokument ta’ Google, spreadsheet ta’ Google jew fajl fuq GitHub:
@@ -417,7 +417,7 @@ It-tneħħija tal-app ma tħassarx il-kont tiegħek. Kont li ma jintużax għal 
 
 # Sigurtà
 ## X’mhux permess
-Ma tistax tuża CollabRater biex thedded, jew biex tippjana jew tagħmel ħsara lil xi ħadd. Il-messaġġi jiġu ċċekkjati qabel jintbagħtu. Jekk wieħed jitwaqqaf, l-app tgħidlek għaliex. Stejjer skuri jew vjolenti huma permessi, iżda istruzzjonijiet veri biex tweġġa’ n-nies mhumiex.
+Ma tistax tuża CollabRater biex thedded, jew biex tippjana jew tagħmel ħsara lil xi ħadd. Il-messaġġi jiġu ċċekkjati qabel jintbagħtu. Jekk wieħed jitwaqqaf, l-app tgħidlek għaliex. Stejjer skuri jew vjolenti huma permessi, iżda istruzzjonijiet veri biex tweġġa’ n-nies mhumiex. F’konversazzjoni bil-vuċi biċ-ċavetta tiegħek, l-ewwel IA tirċievi kliemek diġà waqt li jkun qed jiġi ċċekkjat.
 Kull risposta miktuba tiġi ċċekkjata wkoll qabel taraha jew tismagħha, għalhekk tieħu ftit aktar ħin. Jekk iċ-ċekk ma jistax isir, ir-risposta tibqa’ moħbija. Agħfas Erġa’ ċċekkja biex terġa’ tipprova, sakemm l-app tibqa’ miftuħa.
 ## Jekk int jew ħaddieħor tinsabu fil-periklu
 Ċempel in-numru lokali tal-emerġenza. CollabRater mhuwiex servizz ta’ emerġenza u ħadd ma josserva kull chat.
@@ -462,7 +462,7 @@ Irkupra x-xirjiet: iġib lura pjan li diġà ħallast għalih fil-ħanut.
 4. Installa l-aħħar aġġornamenti.
 Karta tal-memorja tagħti aktar spazju għall-fajls, iżda ma żżidx il-memorja tax-xogħol.
 ## IA mhijiex tirrispondi
-Aqra l-messaġġ qasir f’postha. Jgħid jekk l-IA laħqitx il-limitu tagħha, jekk ma tistax tintlaħaq, jew jekk ma aċċettatx iċ-ċavetta tiegħek. L-IA l-oħra jkomplu. Tista’ tistenna, tagħżel IA oħra jew tuża ċ-ċavetta tiegħek.
+Aqra l-messaġġ qasir f’postha. Jgħid jekk l-IA laħqitx il-limitu tagħha, jekk ma tistax tintlaħaq, jew jekk ma aċċettatx iċ-ċavetta tiegħek. L-IA l-oħra jkomplu. Tista’ tistenna, tagħżel IA oħra jew tuża ċ-ċavetta tiegħek. Jekk jgħid li IA ma tistax tinstab aktar, il-kumpanija tagħha m’għadhiex toffriha. F’dak il-każ agħżel oħra.
 ## L-email bil-kodiċi ma tasalx
 Iċċekkja li l-email tiegħek hija miktuba sew, imbagħad ħares fil-folder tal-ispam. Stenna minuta qabel titlob kodiċi ġdid. Jaħdem biss l-aktar kodiċi ġdid.
 ## Iċ-ċavetta tiegħi mhix aċċettata

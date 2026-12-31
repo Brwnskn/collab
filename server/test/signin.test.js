@@ -104,13 +104,15 @@ test('repeated requests are slowed down', async () => {
 
 test('blocked places cannot sign up, and are asked for nothing', async () => {
   const w = setup();
-  for (const where of [{ country: 'RU' }, { country: 'UA', region: '43' }]) {
+  for (const where of [{ country: 'IR' }, { country: 'UA', region: '43' }]) {
     w.where = { ...where, network: 'n2' };
     assert.equal((await w.call('GET', '/v1/start')).error, 'country_unavailable');
     assert.equal((await w.ask('a@example.com')).error, 'country_unavailable');
   }
-  w.where = { country: 'UA', region: '30', network: 'n2' };
-  assert.equal((await w.ask('a@example.com')).sent, true);
+  for (const [i, where] of [{ country: 'UA', region: '30' }, { country: 'RU' }, { country: 'BY' }, { country: 'DE' }].entries()) {
+    w.where = { ...where, network: 'n2' };
+    assert.equal((await w.ask(`open${i}@example.com`)).sent, true, where.country);
+  }
 });
 
 test('language never decides: a Russian speaker in the US signs up', async () => {

@@ -234,7 +234,7 @@
   "rowMessages": "Ograničene besplatne AI",
   "rowTime": "Aktivno vrijeme razgovora",
   "safety": "Sigurnost",
-  "safetyFailed": "Sigurnosna provjera nije završila, pa ništa nije poslano. Pokušaj ponovno.",
+  "safetyFailed": "Sigurnosna provjera nije završila, pa nema odgovora. Pokušaj ponovno.",
   "sameAsWrite": "Isti na kojem pišem",
   "sampleAd": "Primjer oglasa · tvoja lokalna trgovina biciklima",
   "save": "Spremi",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Još nijedna AI nije odgovorila. Pročitaj poruku iznad, vrati se i provjeri ključ ili pokušaj ponovno za minutu.",
   "startUsing": "Počni koristiti CollabRater",
   "keyLimit": "Tvoje su AI zasad dosegnule ograničenje svoje tvrtke. Pričekaj minutu i pokušaj ponovno ili dodaj ključ za drugu AI.",
-  "keyFailed": "Tvoj ključ nije radio pa ništa nije poslano. Provjeri ga pod Ključevi.",
+  "keyFailed": "Tvoj ključ nije radio pa nema odgovora. Provjeri ga pod Ključevi.",
   "freeTip": "Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket.",
   "color": "Boja",
   "more": "Više",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanija",
   "problemUnchecked": "Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven.",
-  "checkAgain": "Provjeri ponovno"
+  "checkAgain": "Provjeri ponovno",
+  "problemGone": "{ai} se više ne može pronaći. Odaberi drugu AI.",
+  "talkFillers": "Hm.;Trenutak."
 }

@@ -177,7 +177,7 @@ rowKeys|Use your own AI keys|Eigene KI-Schlüssel nutzen
 rowMessages|Limited free AIs|Begrenzte kostenlose KIs
 rowTime|Active chat time|Aktive Chatzeit
 safety|Safety|Sicherheit
-safetyFailed|The safety check didn’t finish, so nothing was sent. Please try again.|Die Sicherheitsprüfung wurde nicht abgeschlossen, daher wurde nichts gesendet. Bitte versuch es erneut.
+safetyFailed|The safety check didn’t finish, so there is no answer. Please try again.|Die Sicherheitsprüfung wurde nicht abgeschlossen, daher gibt es keine Antwort. Bitte versuch es erneut.
 sameAsWrite|Same as I write|Wie ich schreibe
 sampleAd|Sample ad · your local bike shop|Beispielanzeige · dein Fahrradladen
 save|Save|Speichern
@@ -304,7 +304,7 @@ setupWorks|It works. You’re ready.|Es funktioniert. Du kannst loslegen.
 setupNoAnswer|No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.|Noch hat keine KI geantwortet. Lies die Meldung oben, geh zurück und prüfe deinen Schlüssel oder versuch es in einer Minute noch einmal.
 startUsing|Start using CollabRater|CollabRater benutzen
 keyLimit|Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.|Deine KIs haben vorerst das Limit ihres Unternehmens erreicht. Warte eine Minute und versuch es noch einmal, oder füge einen Schlüssel für eine andere KI hinzu.
-keyFailed|Your key didn’t work, so nothing was sent. Check it under Keys and costs.|Dein Schlüssel hat nicht funktioniert, deshalb wurde nichts gesendet. Prüfe ihn unter den Schlüsseln und Kosten.
+keyFailed|Your key didn’t work, so there is no answer. Check it under Keys and costs.|Dein Schlüssel hat nicht funktioniert, deshalb gibt es keine Antwort. Prüfe ihn unter den Schlüsseln und Kosten.
 freeTip|You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.|Du hast jede Woche 10 kostenlose Stunden. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Wenn sie aufgebraucht sind, stoppt der Chat bis Montag, außer du hast den bezahlten Tarif.
 color|Color|Farbe
 more|More|Mehr
@@ -611,3 +611,5 @@ areaAfrica|Africa|Afrika
 areaOceania|Oceania|Ozeanien
 problemUnchecked|The safety check could not be done, so this answer is hidden.|Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen.
 checkAgain|Check again|Noch einmal prüfen
+problemGone|{ai} cannot be found. Please choose another.|{ai} ist nicht mehr zu finden. Bitte wähle eine andere KI.
+talkFillers|Hmm.;One moment.|Hm.;Einen Moment.

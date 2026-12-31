@@ -234,7 +234,7 @@
   "rowMessages": "Begrænsede gratis AI’er",
   "rowTime": "Aktiv chattid",
   "safety": "Sikkerhed",
-  "safetyFailed": "Sikkerhedstjekket blev ikke færdigt, så intet blev sendt. Prøv igen.",
+  "safetyFailed": "Sikkerhedstjekket blev ikke færdigt, så der er intet svar. Prøv igen.",
   "sameAsWrite": "Samme som jeg skriver på",
   "sampleAd": "Eksempel på annonce · din lokale cykelhandler",
   "save": "Gem",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Ingen AI har svaret endnu. Læs beskeden ovenfor, gå tilbage og tjek din nøgle, eller prøv igen om et minut.",
   "startUsing": "Begynd at bruge CollabRater",
   "keyLimit": "Dine AI’er har nået deres firmas grænse for nu. Vent et minut, og prøv igen, eller tilføj en nøgle til en anden AI.",
-  "keyFailed": "Din nøgle virkede ikke, så intet blev sendt. Tjek den under Nøgler.",
+  "keyFailed": "Din nøgle virkede ikke, så der er intet svar. Tjek den under Nøgler.",
   "freeTip": "Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement.",
   "color": "Farve",
   "more": "Mere",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanien",
   "problemUnchecked": "Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult.",
-  "checkAgain": "Tjek igen"
+  "checkAgain": "Tjek igen",
+  "problemGone": "{ai} kan ikke findes mere. Vælg en anden AI.",
+  "talkFillers": "Hm.;Et øjeblik."
 }

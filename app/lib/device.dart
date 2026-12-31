@@ -33,7 +33,7 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
 /// It is never written to the device. Throws a [PlatformException] when the microphone is not allowed or not there.
 /// With [over] it listens while an AI speaks, and [whenCutIn] is told the moment the user does too.
 /// It gives null at once on a device without an echo filter.
-Future<Uint8List?> hearHere({bool over = false}) => _device.invokeMethod<Uint8List>('hear', {'over': over});
+Future<Uint8List?> hearHere({bool over = false, bool talk = false}) => _device.invokeMethod<Uint8List>('hear', {'over': over, 'talk': talk});
 
 void whenCutIn(void Function()? told) => _device.setMethodCallHandler(told == null
     ? null

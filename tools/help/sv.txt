@@ -358,7 +358,7 @@ Det fungerar på Android, iPhone, iPad, Mac och Windows. Det fungerar inte på L
 3. AI:erna svarar högt, var och en med sin egen röst. Sedan är det din tur igen.
 På Android kan du också avbryta: börja bara prata, så slutar AI:n och lyssnar. Därför är mikrofonen på tills du avslutar samtalet. På alla enheter kan du trycka på mikrofonen medan en AI talar. Den slutar, och det är din tur.
 Om ingen AI kan svara säger en av dem varför, och sedan är det din tur igen.
-Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
+Efter en kort paus är det AI:ernas tur. Ett ”Hm” eller ”Ett ögonblick” betyder att de har hört dig och att svaret är på väg. Ville du säga mer trycker du på mikrofonen. Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Anslut Google Drive, Google Docs, Google Calendar, OneDrive och GitHub
 Tryck på plusset bredvid meddelanderutan och sedan på Anslutningar. De finns också i menyn under Verktyg. Tryck på en och sedan på Öppna. Den öppnas i ditt eget konto. CollabRater loggar aldrig in där.
 Så låter du dina AI:er läsa ett Google-dokument, ett Google-kalkylark eller en fil på GitHub:
@@ -418,7 +418,7 @@ Ditt konto raderas inte när du tar bort appen. Ett konto som inte används på 
 
 # Säkerhet
 ## Vad som inte är tillåtet
-Du får inte använda CollabRater för att hota, eller för att planera eller orsaka skada mot någon. Meddelanden kontrolleras innan de skickas. Om ett stoppas talar appen om varför. Mörka eller våldsamma berättelser är tillåtna, men inte verkliga instruktioner för att skada människor.
+Du får inte använda CollabRater för att hota, eller för att planera eller orsaka skada mot någon. Meddelanden kontrolleras innan de skickas. Om ett stoppas talar appen om varför. Mörka eller våldsamma berättelser är tillåtna, men inte verkliga instruktioner för att skada människor. I ett talat samtal med din egen nyckel får den första AI:n dina ord redan medan de kontrolleras.
 Varje skrivet svar kontrolleras också innan du ser eller hör det, så det tar en liten stund längre. Om kontrollen inte kan göras förblir svaret dolt. Tryck på Kontrollera igen för att försöka en gång till, så länge appen är öppen.
 ## Om du eller någon annan är i fara
 Ring ditt lokala nödnummer. CollabRater är ingen larmtjänst, och ingen bevakar varje chatt.
@@ -463,7 +463,7 @@ Logga ut överallt: loggar ut dig på alla dina enheter, till exempel om du tapp
 4. Installera de senaste uppdateringarna.
 Ett minneskort ger mer plats för filer, men ger inget extra arbetsminne.
 ## En AI svarar inte
-Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel.
+Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel. Står det att en AI inte går att hitta längre erbjuder företaget den inte mer. Välj då en annan.
 ## E-posten med koden kommer inte
 Kontrollera att din e-postadress är rätt stavad och titta sedan i skräppostmappen. Vänta en minut innan du ber om en ny kod. Bara den senaste koden fungerar.
 ## Min nyckel godtas inte

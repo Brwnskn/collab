@@ -240,7 +240,7 @@
 243|Do tri UI v enem klepetu
 244|Aktivni čas klepeta
 245|Varnost
-246|Varnostno preverjanje se ni končalo, zato ni bilo nič poslano. Poskusi znova.
+246|Varnostno preverjanje se ni končalo, zato ni odgovora. Poskusi znova.
 247|Enak, kot pišem
 248|Vzorčni oglas · tvoja lokalna trgovina s kolesi
 249|Shrani
@@ -369,7 +369,7 @@
 374|Nobena UI še ni odgovorila. Preberi zgornje sporočilo, se vrni in preveri ključ ali poskusi znova čez minuto.
 375|Začni uporabljati CollabRater
 376|Tvoje UI so za zdaj dosegle omejitev svojega podjetja. Počakaj minuto in poskusi znova ali dodaj ključ za drugo UI.
-377|Tvoj ključ ni deloval, zato ni bilo nič poslano. Preveri ga v razdelku Ključi.
+377|Tvoj ključ ni deloval, zato ni odgovora. Preveri ga v razdelku Ključi.
 378|Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket.
 379|Barva
 380|Več
@@ -683,3 +683,5 @@
 688|Oceanija
 689|Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit.
 690|Preveri znova
+691|{ai} ni več mogoče najti. Izberi drugo UI.
+692|Hm.;Trenutek.

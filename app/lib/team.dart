@@ -224,6 +224,11 @@ extension TeamWork on Workspace {
         return words.toString().trim();
       } on AiProblem catch (e) {
         if (crew.stopped) throw const AiProblem('stopped');
+        if (e.name == 'gone' && hasKey(ai)) {
+          // Often only this version is gone and the company has a newer one.
+          if (model.isEmpty && attempt < 2 && await _findNewer(ai, modelOf(ai))) continue;
+          _isGone(ai, true);
+        }
         // Bots on one free key share its limit, so they wait their turn.
         if (e.name != 'limit' || attempt >= 11 || practicePause == Duration.zero) rethrow;
         for (var s = 0; s < 15 && !crew.stopped; s++) {

@@ -371,7 +371,7 @@ This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
 On Android you can also cut in: just start to speak, and the AI stops and listens. For that, the microphone stays on until you end the talk. On every device you can tap the microphone while an AI speaks. It stops, and it is your turn.
 If no AI can answer, one of them says why, and then it is your turn again.
-To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
+After a short pause, it is the AIs’ turn. A “Hmm” or “One moment” means that they have heard you and the answer is coming. If you wanted to say more, tap the microphone. To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:
@@ -435,7 +435,7 @@ Removing the app does not delete your account. An account that isn’t used for 
 
 # Safety
 ## What is not allowed
-You may not use CollabRater to threaten, plan or cause harm to anyone. Messages are checked before they go out. If one is stopped, the app tells you why. Dark or violent stories are allowed, but not real-world instructions for hurting people.
+You may not use CollabRater to threaten, plan or cause harm to anyone. Messages are checked before they go out. If one is stopped, the app tells you why. Dark or violent stories are allowed, but not real-world instructions for hurting people. In a spoken conversation with your own key, the first AI already gets your words while they are being checked.
 Every written answer is checked too, before you see or hear it, so it takes a moment longer. If the check cannot be done, the answer stays hidden. Tap Check again to try once more, as long as the app stays open.
 ## If you or someone else is in danger
 Call your local emergency number. CollabRater is not an emergency service, and nobody watches every chat.
@@ -481,7 +481,7 @@ Restore purchases: brings back a plan you already paid for in the store.
 4. Install the latest updates.
 A memory card adds room for files, but it does not add working memory.
 ## An AI doesn’t answer
-Read the short message in its place. It says whether the AI has reached a limit, can’t be reached or didn’t accept your key. The other AIs carry on. You can wait, choose another AI or use your own key.
+Read the short message in its place. It says whether the AI has reached a limit, can’t be reached or didn’t accept your key. The other AIs carry on. You can wait, choose another AI or use your own key. If it says that an AI cannot be found, its company no longer offers it. Then please choose another.
 ## The code email doesn’t arrive
 Check the spelling of your email, then look in your spam folder. Wait a minute before you ask for a new code. Only the newest code works.
 ## My key is not accepted

@@ -240,7 +240,7 @@
 243|Do tri AI u jednom razgovoru
 244|Aktivno vrijeme razgovora
 245|Sigurnost
-246|Sigurnosna provjera nije završila, pa ništa nije poslano. Pokušaj ponovno.
+246|Sigurnosna provjera nije završila, pa nema odgovora. Pokušaj ponovno.
 247|Isti na kojem pišem
 248|Primjer oglasa · tvoja lokalna trgovina biciklima
 249|Spremi
@@ -369,7 +369,7 @@
 374|Još nijedna AI nije odgovorila. Pročitaj poruku iznad, vrati se i provjeri ključ ili pokušaj ponovno za minutu.
 375|Počni koristiti CollabRater
 376|Tvoje su AI zasad dosegnule ograničenje svoje tvrtke. Pričekaj minutu i pokušaj ponovno ili dodaj ključ za drugu AI.
-377|Tvoj ključ nije radio pa ništa nije poslano. Provjeri ga pod Ključevi.
+377|Tvoj ključ nije radio pa nema odgovora. Provjeri ga pod Ključevi.
 378|Svaki tjedan imaš 10 besplatnih sati. Iskoristi ih odjednom ili oko 1 sat i 26 minuta dnevno. Kad se potroše, razgovor staje do ponedjeljka, osim ako imaš plaćeni paket.
 379|Boja
 380|Više
@@ -683,3 +683,5 @@
 688|Oceanija
 689|Sigurnosna provjera nije se mogla provesti pa je ovaj odgovor skriven.
 690|Provjeri ponovno
+691|{ai} se više ne može pronaći. Odaberi drugu AI.
+692|Hm.;Trenutak.

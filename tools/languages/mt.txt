@@ -240,7 +240,7 @@
 243|Sa tliet IA f’chat waħda
 244|Ħin attiv taċ-chat
 245|Sigurtà
-246|Il-kontroll tas-sigurtà ma spiċċax, għalhekk ma ntbagħat xejn. Erġa’ pprova.
+246|Il-kontroll tas-sigurtà ma spiċċax, għalhekk m’hemmx risposta. Erġa’ pprova.
 247|L-istess li nikteb biha
 248|Reklam ta’ eżempju · il-ħanut tar-roti tal-lokal
 249|Żomm
@@ -369,7 +369,7 @@
 374|Għadha ma rrispondiet l-ebda IA. Aqra l-messaġġ ta’ hawn fuq, mur lura u ċċekkja ċ-ċavetta, jew erġa’ pprova wara minuta.
 375|Ibda uża CollabRater
 376|L-IA tiegħek laħqu l-limitu tal-kumpanija tagħhom għalissa. Stenna minuta u erġa’ pprova, jew żid ċavetta għal IA oħra.
-377|Iċ-ċavetta tiegħek ma ħadmitx, għalhekk ma ntbagħat xejn. Iċċekkjaha taħt Ċwievet.
+377|Iċ-ċavetta tiegħek ma ħadmitx, għalhekk m’hemmx risposta. Iċċekkjaha taħt Ċwievet.
 378|Għandek 10 sigħat b’xejn kull ġimgħa. Użahom kollha f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċaw, iċ-chat tieqaf sat-Tnejn, sakemm ma jkollokx il-pjan bi ħlas.
 379|Kulur
 380|Aktar
@@ -683,3 +683,5 @@
 688|L-Oċeanja
 689|Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija.
 690|Erġa’ ċċekkja
+691|{ai} ma tistax tinstab aktar. Agħżel IA oħra.
+692|Mument wieħed.

@@ -234,7 +234,7 @@
   "rowMessages": "Omejene brezplačne UI",
   "rowTime": "Aktivni čas klepeta",
   "safety": "Varnost",
-  "safetyFailed": "Varnostno preverjanje se ni končalo, zato ni bilo nič poslano. Poskusi znova.",
+  "safetyFailed": "Varnostno preverjanje se ni končalo, zato ni odgovora. Poskusi znova.",
   "sameAsWrite": "Enak, kot pišem",
   "sampleAd": "Vzorčni oglas · tvoja lokalna trgovina s kolesi",
   "save": "Shrani",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Nobena UI še ni odgovorila. Preberi zgornje sporočilo, se vrni in preveri ključ ali poskusi znova čez minuto.",
   "startUsing": "Začni uporabljati CollabRater",
   "keyLimit": "Tvoje UI so za zdaj dosegle omejitev svojega podjetja. Počakaj minuto in poskusi znova ali dodaj ključ za drugo UI.",
-  "keyFailed": "Tvoj ključ ni deloval, zato ni bilo nič poslano. Preveri ga v razdelku Ključi.",
+  "keyFailed": "Tvoj ključ ni deloval, zato ni odgovora. Preveri ga v razdelku Ključi.",
   "freeTip": "Vsak teden imaš 10 brezplačnih ur. Porabi jih naenkrat ali približno 1 uro in 26 minut na dan. Ko jih zmanjka, se klepet ustavi do ponedeljka, razen če imaš plačljivi paket.",
   "color": "Barva",
   "more": "Več",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanija",
   "problemUnchecked": "Varnostnega preverjanja ni bilo mogoče opraviti, zato je ta odgovor skrit.",
-  "checkAgain": "Preveri znova"
+  "checkAgain": "Preveri znova",
+  "problemGone": "{ai} ni več mogoče najti. Izberi drugo UI.",
+  "talkFillers": "Hm.;Trenutek."
 }

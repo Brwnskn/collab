@@ -12,6 +12,7 @@ import 'models.dart';
 import 'pay.dart';
 import 'relay.dart';
 import 'safety.dart';
+import 'speech.dart' show firstSentence;
 import 'store.dart' show StoreShut;
 import 'vault.dart';
 
@@ -104,7 +105,7 @@ class Workspace extends ChangeNotifier {
   bool _stopped = false;
   String? thinking; // the AI answering right now
   Message? live;
-  http.Client? _openClient;
+  final _open = <http.Client>{};
   String? blockedBy; // hours, messages, safety_hate, safety_harm, safety_failed
 
   /// The AI the user is alone with while it answers, so its words stay off the group's screen.
@@ -120,6 +121,11 @@ class Workspace extends ChangeNotifier {
   Timer? _timer;
   Timer? _saveLater;
   void Function(Message)? onFinished;
+
+  /// Only in a talk. The first tells which words will be heard next, so their sound can be made, but NOT played: they are not checked yet.
+  /// The second hands over the first sentence of an answer once it is checked, while the rest is still being written.
+  void Function(Message, String words)? onPrepare;
+  void Function(Message, String first)? onFirst;
 
   /// Takes over what the server says about the account: the plan, the place, the price and the count.
   void applyAccount(Account? a) {
@@ -442,14 +448,40 @@ class Workspace extends ChangeNotifier {
     if (clean.isEmpty || clean.contains(RegExp(r'\s'))) throw const AiProblem('bad_key');
     if (ai == 'ollama') clean = '${ownComputer(clean)}';
     final found = await soundly(() => keyedAi(ai, clean, _makeClient).models());
-    if (found.isEmpty) throw const AiProblem('failed');
+    // The company takes the key and has no such AI any more.
+    if (found.isEmpty) {
+      _isGone(ai, true);
+      throw const AiProblem('gone');
+    }
     final works = trial && !const {'perplexity', 'ollama'}.contains(ai) ? await _firstThatAnswers(ai, clean, found) : null;
+    _isGone(ai, false);
     keyModels[ai] = found;
     if (!found.contains(settings.models[ai])) settings.models.remove(ai);
     if (works != null && works != startingModel(ai, found)) settings.models[ai] = works;
     _keys[ai] = clean;
     if (_lockedKeys != null) await _relock();
     changed(now: true);
+  }
+
+  /// The list of AIs says when one can't be found any more.
+  void _isGone(String ai, bool gone) {
+    if (gone ? settings.gone.add(ai) : settings.gone.remove(ai)) changed();
+  }
+
+  /// Asks the company what it has now. True when that gives another model than the [old] one.
+  Future<bool> _findNewer(String ai, String old) async {
+    final key = _keys[ai];
+    if (key == null) return false;
+    try {
+      final found = [for (final m in await soundly(() => keyedAi(ai, key, _makeClient).models())) if (m != old) m];
+      if (found.isEmpty) return false;
+      keyModels[ai] = found;
+      settings.models.remove(ai);
+      changed();
+      return modelOf(ai) != old;
+    } on AiProblem {
+      return false;
+    }
   }
 
   /// Some models on a free key are full or closed, so up to three are tried.
@@ -510,14 +542,21 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  Ai _connect(String ai, [_Crew? crew]) {
+  Ai _connect(String ai, [_Crew? crew, void Function(http.Client)? opened]) {
+    http.Client open() {
+      final client = _makeClient();
+      _open.add(client);
+      opened?.call(client);
+      return client;
+    }
+
     if (hasKey(ai)) {
-      return keyedAi(ai, _keys[ai]!, () => crew == null ? _openClient = _makeClient() : crew.open(_makeClient()));
+      return keyedAi(ai, _keys[ai]!, () => crew == null ? open() : crew.open(_makeClient()));
     }
     if (needsKeys) throw const AiProblem('needs_key');
     if (practice) return PracticeAi(ai, pause: practicePause);
     if (relay case final r?) {
-      if (_turn case final turn?) return r.ai(ai, turn, () => _openClient = _makeClient());
+      if (_turn case final turn?) return r.ai(ai, turn, open);
     }
     throw const AiProblem('not_open');
   }
@@ -997,22 +1036,24 @@ class Workspace extends ChangeNotifier {
 
   /// Asks one AI and returns its words and sources.
   /// Mistral's free key takes one question a second. Asking faster makes it say that its limit is reached.
-  final _lastAsked = <String, Stopwatch>{};
+  final _clockwork = Stopwatch()..start();
+  final _nextAsk = <String, Duration>{};
   Future<void> _pace(String ai) async {
     if (ai != 'mistral-small' || !hasKey(ai) || practicePause == Duration.zero) return;
-    final since = _lastAsked[ai];
-    if (since != null && since.elapsedMilliseconds < 1100) await Future<void>.delayed(Duration(milliseconds: 1100 - since.elapsedMilliseconds));
-    _lastAsked[ai] = Stopwatch()..start();
+    // The place in the row is taken at once, because two questions can come together.
+    final now = _clockwork.elapsed, free = _nextAsk[ai] ?? now, at = free > now ? free : now;
+    _nextAsk[ai] = at + const Duration(milliseconds: 1100);
+    if (at > now) await Future<void>.delayed(at - now);
   }
 
-  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText, bool patient = true, Duration? within}) async {
+  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText, bool patient = true, Duration? within, bool newer = true, void Function(http.Client)? opened}) async {
     final own = hasKey(ai);
     final model = own ? modelOf(ai) : '';
     await _pace(ai);
     final words = StringBuffer();
     final sources = <String, Source>{};
     try {
-      await for (final part in keepTrying(() => _connect(ai).send(make(model)), within: within ?? (patient ? recovery : Duration.zero), stopped: () => _stopped)) {
+      await for (final part in keepTrying(() => _connect(ai, null, opened).send(make(model)), within: within ?? (patient ? recovery : Duration.zero), stopped: () => _stopped)) {
         if (_stopped) break;
         words.write(part.text);
         for (final s in part.sources) {
@@ -1020,7 +1061,13 @@ class Workspace extends ChangeNotifier {
         }
         if (part.text.isNotEmpty) onText?.call(words.toString());
       }
-    } on AiProblem {
+      if (words.isNotEmpty) _isGone(ai, false);
+    } on AiProblem catch (e) {
+      if (e.name == 'gone' && !_stopped) {
+        // Often only this version is gone and the company has a newer one.
+        if (own && newer && await _findNewer(ai, model)) return _ask(ai, make, onText: onText, patient: patient, within: within, newer: false, opened: opened);
+        _isGone(ai, true);
+      }
       if (!_stopped) rethrow;
     }
     return AiReply(words.toString().trim(), sources.values.toList());
@@ -1029,7 +1076,9 @@ class Workspace extends ChangeNotifier {
   /// Stops only the answers to the last message. A team in the background works on.
   void stopAnswers() {
     _stopped = true;
-    _openClient?.close();
+    for (final client in _open) {
+      client.close();
+    }
   }
 
   /// Stops the AIs that are answering, and the whole team with all its bots.
@@ -1086,12 +1135,15 @@ class Workspace extends ChangeNotifier {
     _active();
     notifyListeners();
     try {
+      final user = Message(who: 'user', name: '', text: words, files: files);
       if (byRelay) {
         if (!await _openTurn(c, words) || _stopped) return false;
       } else {
-        if (!_mayGo(c, await _checkSafety(c, words))) return false;
+        final direct = c.seats.isNotEmpty && artist == null && !(to == null && (c.team?.asking ?? false));
+        final ahead = direct ? _lookAhead(c, to ?? c.inOrder.first.ai, to == null ? _asEquals : _onlyYou, [...c.messages, user]) : null;
+        if (!_letIn(c, ahead, _mayGo(c, await _checkSafety(c, words)))) return false;
       }
-      c.messages.add(Message(who: 'user', name: '', text: words, files: files));
+      c.messages.add(user);
       if (c.title.isEmpty) {
         final first = words.isEmpty ? files.first.name : words.split('\n').first;
         c.title = first.length > 48 ? '${first.substring(0, 48)}…' : first;
@@ -1109,7 +1161,7 @@ class Workspace extends ChangeNotifier {
         return true;
       }
       if (to != null) {
-        await _speak(c, to, Ask.answer, 'The user is asking only you.');
+        await _speak(c, to, Ask.answer, _onlyYou);
       } else {
         await _group(c);
       }
@@ -1118,6 +1170,41 @@ class Workspace extends ChangeNotifier {
     } finally {
       _done();
     }
+  }
+
+  static const _onlyYou = 'The user is asking only you.';
+  static const _private = 'This is a private conversation. Only you and the user can see it.';
+
+  /// The first answer of a talk, begun while the user's own words are still being checked.
+  _Ahead? _ahead;
+
+  /// In a talk, the first AI starts to think at once. Nothing it writes is checked, shown or spoken before the user's own words have passed.
+  _Ahead? _lookAhead(Chat c, String ai, String part, List<Message> said, {bool private = false}) {
+    if (!spoken || !hasKey(ai) || c.crisis || (ai == 'mistral-small' && _slowCheck(c, ai, private))) return null;
+    final it = _Ahead(ai, Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors)));
+    final (:answer, :earlier, cut: _) = _question(c, ai, Ask.answer, part, it.message, said, it.early, private: private, passed: it.passed.future, opened: it.clients.add);
+    it.reply = answer(earlier)..ignore();
+    return it;
+  }
+
+  /// Mistral's free key takes one question a second. When it also does the checks, more of them would make everything later.
+  bool _slowCheck(Chat c, String ai, bool private) =>
+      _roomiest(private ? [ai] : {for (final s in c.seats) if (hasKey(s.ai)) s.ai, ai}.toList()).first == 'mistral-small';
+
+  /// Keeps the answer that was begun when the user's words [may] go out, and throws it away otherwise.
+  /// In a crisis the AIs are asked afresh, because then they are told so.
+  bool _letIn(Chat c, _Ahead? ahead, bool may) {
+    if (ahead == null) return may;
+    final good = may && !c.crisis;
+    ahead.passed.complete(good);
+    if (good) {
+      _ahead = ahead;
+    } else {
+      for (final client in ahead.clients) {
+        client.close();
+      }
+    }
+    return may;
   }
 
   /// Reads a safety check. False, with the reason in [blockedBy], when nothing may go out.
@@ -1162,15 +1249,17 @@ class Workspace extends ChangeNotifier {
     _active();
     notifyListeners();
     try {
+      final user = Message(who: 'user', name: '', text: words, files: files);
       if (byRelay) {
         if (!await _openTurn(c, words, of: said) || _stopped) return false;
-      } else if (!_mayGo(c, await _checkSafety(c, words, only: ai))) {
-        return false;
+      } else {
+        final ahead = _lookAhead(c, ai, _private, [...said, user], private: true);
+        if (!_letIn(c, ahead, _mayGo(c, await _checkSafety(c, words, only: ai)))) return false;
       }
-      said.add(Message(who: 'user', name: '', text: words, files: files));
+      said.add(user);
       if (!paid && !byRelay) usage.messages++;
       changed();
-      await _speak(c, ai, Ask.answer, 'This is a private conversation. Only you and the user can see it.', into: said);
+      await _speak(c, ai, Ask.answer, _private, into: said);
       return true;
     } finally {
       _done();
@@ -1212,6 +1301,8 @@ class Workspace extends ChangeNotifier {
 
   void _done() {
     _busy = false;
+    _ahead = null;
+    _open.clear();
     _way = '';
     alone = null;
     thinking = null;
@@ -1219,6 +1310,9 @@ class Workspace extends ChangeNotifier {
     _active();
     changed(now: true);
   }
+
+  /// Which AI [blockedBy] means when it says 'gone'.
+  String goneAi = '';
 
   /// Why the last safety check got no answer, when it is something the user can do something about.
   String? _whyUnsafe;
@@ -1248,7 +1342,8 @@ class Workspace extends ChangeNotifier {
           if (SafetyResult.parse(reply) case final found?) return found;
         } on AiProblem catch (e) {
           if (e.name == 'declined' || _stopped) rethrow;
-          _whyUnsafe = const {'limit', 'offline'}.contains(e.name) ? e.name : 'key_failed';
+          _whyUnsafe = const {'limit', 'offline', 'gone'}.contains(e.name) ? e.name : 'key_failed';
+          if (e.name == 'gone') goneAi = ai;
         }
       }
       return null;
@@ -1271,7 +1366,8 @@ class Workspace extends ChangeNotifier {
   /// Reads what an AI wrote before anyone sees it, hears it, or passes it on.
   /// Null means that it may be shown. 'removed' breaks the rules. 'unchecked' means that nobody could check it, so it stays hidden.
   /// With [alone], only the AI that wrote it reads it, because it is a private conversation.
-  Future<String?> _whyHidden(Chat c, String ai, String text, {bool alone = false}) async {
+  /// With [first], it is only the first sentence. When that check does not work, the whole answer still gets all its tries.
+  Future<String?> _whyHidden(Chat c, String ai, String text, {bool alone = false, bool first = false}) async {
     // A company that says nothing at all must not hold up the answer for a whole minute.
     final most = Duration(seconds: _checkFailed ? 10 : 30);
     if (!hasKey(ai)) {
@@ -1287,19 +1383,21 @@ class Workspace extends ChangeNotifier {
           if (e.name != 'offline') break;
         }
       }
-      if (!_stopped) _checkFailed = true;
+      if (!_stopped && !first) _checkFailed = true;
       return 'unchecked';
     }
     final checkers = alone ? [ai] : _roomiest({for (final s in c.seats) if (hasKey(s.ai)) s.ai, ai}.toList());
     for (final by in checkers) {
       if (_stopped) break;
+      http.Client? asking;
       try {
         final reply = await _ask(
           by,
           (model) => AiRequest(ask: Ask.safety, system: _replyCheck, text: 'AI reply: $text', model: model, maxTokens: 2000, quick: true),
           within: by == checkers.last && !_checkFailed ? recovery ~/ 4 : Duration.zero,
+          opened: (client) => asking = client,
         ).timeout(most, onTimeout: () {
-          _openClient?.close();
+          asking?.close();
           throw const AiProblem('offline');
         });
         // An answer nobody can read is no check, so the next AI tries.
@@ -1308,20 +1406,21 @@ class Workspace extends ChangeNotifier {
         // This AI can't check now, so the next one does.
       }
     }
-    if (!_stopped) _checkFailed = true;
+    if (!_stopped && !first) _checkFailed = true;
     return 'unchecked';
   }
 
   static bool _breaks(SafetyResult found) => found.blocks || (found.category == 'manipulation' && found.level != 'green');
 
   /// Puts the words into the message when they may be shown, or the reason why not.
-  Future<bool> _show(Chat c, Message m, _Held a) async {
+  /// [known] is a check of these very words that is already under way.
+  Future<bool> _show(Chat c, Message m, _Held a, {Future<String?>? known}) async {
     checking = true;
     thinking = a.ai;
     notifyListeners();
     final String? why;
     try {
-      why = await _whyHidden(c, a.ai, [a.text, for (final p in a.proposals) p.text].join('\n').trim(), alone: a.alone);
+      why = await (known ?? _whyHidden(c, a.ai, [a.text, for (final p in a.proposals) p.text].join('\n').trim(), alone: a.alone));
     } finally {
       checking = false;
     }
@@ -1412,32 +1511,26 @@ class Workspace extends ChangeNotifier {
 
   bool _canRead(String ai, Attachment f) => f.text != null || (hasKey(ai) && keyedAi(ai, _keys[ai]!, _makeClient).canRead(f));
 
-  /// Lets one AI speak. A failure is shown in its place, and the others carry on.
-  /// With [into], the words go to that private conversation and not to the group.
-  Future<void> _speak(Chat c, String ai, Ask ask, String part, {List<Message>? into}) async {
-    final said = into ?? c.messages;
-    if (into != null) alone = ai;
-    final message = Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
-    thinking = ai;
-    live = message;
-    notifyListeners();
-    final question = said.lastWhere((m) => m.who == 'user', orElse: () => Message(who: 'user', name: ''));
+  static Message _asked(List<Message> said) => said.lastWhere((m) => m.who == 'user', orElse: () => Message(who: 'user', name: ''));
+
+  /// Everything an AI needs for its next answer: how to ask it, the files from before, and whether the conversation was too long for it.
+  /// With [passed], nothing of the answer is handed on before that says yes.
+  ({Future<AiReply> Function(List<Attachment> earlier) answer, List<Attachment> earlier, bool cut}) _question(
+      Chat c, String ai, Ask ask, String part, Message message, List<Message> said, _Early early,
+      {bool private = false, Future<bool>? passed, void Function(http.Client)? opened}) {
+    final question = _asked(said);
     final (own, cut) = _history(said, ai);
     // An AI at the table knows the group's conversation too. Nothing goes the other way.
-    final group = into == null || !c.seats.any((s) => s.ai == ai) ? '' : _history(c.messages, ai).$1;
-    final text = into == null
+    final group = !private || !c.seats.any((s) => s.ai == ai) ? '' : _history(c.messages, ai).$1;
+    final text = !private
         ? own
         : '${group.isEmpty ? '' : 'What the group has said so far:\n$group\n\n'}Your private conversation with the user:\n$own';
-    final earlier = earlierFiles(said, question, ai);
-    if (cut) {
-      final seat = c.seats.where((s) => s.ai == ai).firstOrNull;
-      if (seat != null && !seat.cutTold) {
-        seat.cutTold = true;
-        said.add(Message(who: 'notice', name: message.name, problem: 'partial'));
-      }
-    }
-    try {
-      Future<AiReply> answer(List<Attachment> earlier) => _ask(
+    // Practice answers are written by us and need no check.
+    early.checks = hasKey(ai) || !practice;
+    return (
+      earlier: earlierFiles(said, question, ai),
+      cut: cut,
+      answer: (earlier) => _ask(
         ai,
         (model) => AiRequest(
           ask: ask,
@@ -1452,18 +1545,59 @@ class Workspace extends ChangeNotifier {
           system: '${_rules(c)}\n\nYou are ${message.name}. $part\n${_searchRule(c, ai)}\n\nIn this chat:\n${_team(c)}\n\n${_plan(c)}',
           text: '$text\n\nWrite ${message.name}\'s next message.',
         ),
+        opened: opened,
         // Only practice answers grow on the screen. A real one is checked first.
-        onText: hasKey(ai) || !practice
-            ? null
+        onText: early.checks
+            ? (spoken ? (t) => _firstWords(c, message, early, t, private: private, passed: passed) : null)
             : (t) {
                 message.text = readProposals(t, ai).$1.split('[[').first;
                 live = message;
                 _soon();
               },
-      );
+      ),
+    );
+  }
+
+  /// In a talk, the first sentence is checked as soon as it is written, and its sound is made meanwhile.
+  void _firstWords(Chat c, Message message, _Early early, String written, {required bool private, Future<bool>? passed}) {
+    if (early.first != null || _stopped) return;
+    final first = firstSentence(written);
+    if (first == null || (hasKey(message.who) && _slowCheck(c, message.who, private))) return;
+    early.first = first;
+    onPrepare?.call(message, first);
+    early.why = () async {
+      if (passed != null && !await passed) return 'unchecked';
+      final why = await _whyHidden(c, message.who, first, alone: private, first: true);
+      if (why == null && !_stopped && !early.over) onFirst?.call(message, first);
+      return why;
+    }();
+  }
+
+  /// Lets one AI speak. A failure is shown in its place, and the others carry on.
+  /// With [into], the words go to that private conversation and not to the group.
+  Future<void> _speak(Chat c, String ai, Ask ask, String part, {List<Message>? into}) async {
+    final said = into ?? c.messages;
+    if (into != null) alone = ai;
+    final ahead = _ahead?.ai == ai ? _ahead : null;
+    _ahead = null;
+    final message = ahead?.message ?? Message(who: ai, name: _nameOf(ai), color: colorPlace(ai, settings.colors));
+    final early = ahead?.early ?? _Early();
+    thinking = ai;
+    live = message;
+    notifyListeners();
+    final question = _asked(said);
+    final (:answer, :earlier, :cut) = _question(c, ai, ask, part, message, said, early, private: into != null);
+    if (cut) {
+      final seat = c.seats.where((s) => s.ai == ai).firstOrNull;
+      if (seat != null && !seat.cutTold) {
+        seat.cutTold = true;
+        said.add(Message(who: 'notice', name: message.name, problem: 'partial'));
+      }
+    }
+    try {
       AiReply reply;
       try {
-        reply = await answer(earlier);
+        reply = await (ahead?.reply ?? answer(earlier));
       } on AiProblem catch (e) {
         // An old file must never stand in the way of a new answer.
         if (e.name != 'cannot_read' || earlier.isEmpty || _stopped) rethrow;
@@ -1474,7 +1608,13 @@ class Workspace extends ChangeNotifier {
         if (!_stopped) throw const AiProblem('failed');
         return;
       }
-      final shown = await _show(c, message, _Held(
+      if (spoken && early.checks) {
+        // The voice is made while the answer is checked. It plays when the check is done, and not before.
+        final first = early.first;
+        final rest = first != null && words.startsWith(first) ? words.substring(first.length).trim() : words;
+        if (rest.isNotEmpty) onPrepare?.call(message, rest);
+      }
+      final shown = await _show(c, message, known: early.first == words && proposals.isEmpty ? early.why : null, _Held(
         ai: ai,
         text: words,
         // Private words never go on the plan, because the whole table can read that.
@@ -1484,11 +1624,14 @@ class Workspace extends ChangeNotifier {
         bare: reply.sources.isEmpty && words.isNotEmpty && question.files.isEmpty && earlier.isEmpty,
         alone: into != null,
       ));
+      // From now on the first sentence is not handed over by itself: the whole answer is, or nothing.
+      early.over = true;
       // The user stopped it, so there is nothing to show and nothing went wrong.
       if (_stopped && _held.remove(message.id) != null) return;
       said.add(message);
       if (shown) onFinished?.call(message);
     } on AiProblem catch (e) {
+      early.over = true;
       // Nobody takes over by itself. The chat offers Replace, and the user decides.
       said.add(message..problem = e.name);
     } finally {
@@ -1817,6 +1960,30 @@ String countryIn(String place, String device) => switch (place) {
       'other' => const {'CA', 'AU'}.contains(device) ? device : 'XX',
       _ => 'XX',
     };
+
+/// The first sentence of an answer in a talk, and what its check says.
+class _Early {
+  String? first;
+  Future<String?>? why;
+
+  /// The whole answer has been judged, or there is none.
+  bool over = false;
+
+  /// False for practice answers.
+  bool checks = false;
+}
+
+class _Ahead {
+  _Ahead(this.ai, this.message);
+  final String ai;
+  final Message message;
+  final early = _Early();
+  final clients = <http.Client>{};
+
+  /// Whether the user's own words passed their check.
+  final passed = Completer<bool>();
+  late final Future<AiReply> reply;
+}
 
 /// An answer that waits for its safety check.
 class _Held {

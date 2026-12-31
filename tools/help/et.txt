@@ -358,7 +358,7 @@ See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei 
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
 Androidis saad ka vahele rääkida: hakka lihtsalt rääkima ning tehisaru jääb vait ja kuulab. Selleks jääb mikrofon sisse, kuni vestluse lõpetad. Igas seadmes saad puudutada mikrofoni, kui tehisaru räägib. See jääb vait ja on sinu kord.
 Kui ükski TI ei saa vastata, ütleb üks neist, miks, ja siis on jälle sinu kord.
-Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
+Pärast lühikest pausi on TI-de kord. „Hm“ või „Üks hetk“ tähendab, et nad kuulsid sind ja vastus on tulemas. Kui tahtsid veel midagi öelda, puuduta mikrofoni. Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
 Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:
@@ -418,7 +418,7 @@ Rakenduse eemaldamine ei kustuta sinu kontot. Konto, mida ei kasutata 6 kuud, ku
 
 # Turvalisus
 ## Mis ei ole lubatud
-CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kellelegi kahju kavandamiseks või tekitamiseks. Sõnumeid kontrollitakse enne saatmist. Kui mõni peatatakse, ütleb rakendus sulle, miks. Sünged või vägivaldsed lood on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole.
+CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kellelegi kahju kavandamiseks või tekitamiseks. Sõnumeid kontrollitakse enne saatmist. Kui mõni peatatakse, ütleb rakendus sulle, miks. Sünged või vägivaldsed lood on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole. Suulises vestluses oma võtmega saab esimene TI sinu sõnad juba kontrolli ajal.
 Ka iga kirjutatud vastust kontrollitakse, enne kui sa seda näed või kuuled, seega võtab see hetke kauem. Kui kontrolli ei saa teha, jääb vastus peidetuks. Puuduta Kontrolli uuesti, et veel kord proovida, kuni rakendus on avatud.
 ## Kui sina või keegi teine on ohus
 Helista kohalikul hädaabinumbril. CollabRater ei ole hädaabiteenus ja keegi ei jälgi iga vestlust.
@@ -463,7 +463,7 @@ Taasta ostud: toob tagasi paketi, mille eest oled poes juba maksnud.
 4. Paigalda uusimad uuendused.
 Mälukaart annab failidele rohkem ruumi, kuid ei lisa töömälu.
 ## TI ei vasta
-Loe tema kohal olevat lühikest teadet. See ütleb, kas TI on jõudnud oma piirini, ei ole kättesaadav või ei võtnud sinu võtit vastu. Teised TI-d jätkavad. Võid oodata, valida teise TI või kasutada oma võtit.
+Loe tema kohal olevat lühikest teadet. See ütleb, kas TI on jõudnud oma piirini, ei ole kättesaadav või ei võtnud sinu võtit vastu. Teised TI-d jätkavad. Võid oodata, valida teise TI või kasutada oma võtit. Kui seal on kirjas, et TI pole enam leitav, ei paku selle ettevõte seda enam. Vali siis teine.
 ## Koodiga e-kiri ei tule
 Kontrolli, kas sinu e-posti aadress on õigesti kirjutatud, ja vaata siis rämpsposti kausta. Oota minut, enne kui uut koodi küsid. Töötab ainult kõige uuem kood.
 ## Minu võtit ei võeta vastu

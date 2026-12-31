@@ -93,6 +93,21 @@ Future<void> converse<M>({
   }
 }
 
+/// The first whole sentence of an answer that is still being written, or null while there is none.
+/// It is always the beginning of the answer, so the rest can follow it.
+String? firstSentence(String written) {
+  final text = written.trimLeft();
+  if (text.contains('```') || text.contains('|')) return null;
+  for (final m in RegExp(r'[.!?\u061f]["”»’)]*\s|[。！？।]["”」』)]*').allMatches(text)) {
+    if (m.start < 12) continue; // "Sure. "
+    // "I would ask Dr. Smith": a point after a short word with a capital is no end. A name there only means one sentence more.
+    if (m[0]!.startsWith('.') && RegExp(r'(^|[\s(])(\p{Lu}\p{L}{0,3}|\p{L}\.\s?\p{L}|bzw|ca|vs|etc|no|nr)$', unicode: true).hasMatch(text.substring(0, m.start))) continue;
+    final first = text.substring(0, m.end).trim();
+    return first.contains('[[') || first.length > 220 ? null : first;
+  }
+  return null;
+}
+
 /// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
   Speech([this._tts]);
@@ -105,6 +120,32 @@ class Speech {
 
   /// CollabRater's own voice, where there is one: it makes the sound for some words and for the AI at that place, and plays it.
   ({Future<Uint8List?> Function(String text, int who) make, Future<bool> Function(Uint8List sound, double speed) play, Future<void> Function() stop})? own;
+
+  /// Sound that is made before it may be played, by its words and its voice.
+  final _ready = <(String, int), Future<Uint8List?>>{};
+
+  /// Makes the beginning of these words now, so it can start at once when they may be heard. It plays nothing.
+  void prepare(String text, int at) {
+    final voice = own, part = pieces(text).firstOrNull;
+    if (voice == null || part == null) return;
+    _ready.putIfAbsent((part, at), () => voice.make(part, at)..ignore());
+  }
+
+  /// A short "Hmm" while the answer is on its way. What is read next waits for its end.
+  Future<void>? _filling;
+  Future<void> fill(String ai, Uint8List sound, double speed) {
+    final voice = own, mine = _reading;
+    if (voice == null) return Future.value();
+    return _filling = () async {
+      _says(ai);
+      try {
+        await voice.play(sound, speed).timeout(const Duration(seconds: 3), onTimeout: () => false);
+      } catch (_) {
+        // The answer matters, not this.
+      }
+      if (mine == _reading && speaking.value == ai) speaking.value = null;
+    }();
+  }
 
   /// Who is speaking right now: an AI's id, 'user' while the microphone listens, or null.
   final speaking = ValueNotifier<String?>(null);
@@ -170,6 +211,12 @@ class Speech {
     final tts = _tts;
     if (tts == null && own == null) return;
     final mine = ++_reading;
+    final filling = _filling;
+    _filling = null;
+    if (filling != null) {
+      await filling;
+      if (mine != _reading) return;
+    }
     _stopped = true;
     await _stopPlayback();
     // Stop may have been pressed while the sound was still ending.
@@ -230,12 +277,13 @@ class Speech {
     final voice = own;
     if (voice == null) return 0;
     final parts = pieces(text);
+    Future<Uint8List?> make(String part) => _ready.remove((part, at)) ?? voice.make(part, at);
     Future<Uint8List?>? next;
     for (var i = 0; i < parts.length; i++) {
-      final sound = await (next ?? voice.make(parts[i], at));
+      final sound = await (next ?? make(parts[i]));
       if (_stopped || mine != _reading) return -1;
       if (sound == null) return i;
-      next = i + 1 < parts.length ? voice.make(parts[i + 1], at) : null;
+      next = i + 1 < parts.length ? make(parts[i + 1]) : null;
       _says(ai);
       talkTimes.askedToPlay();
       if (!await voice.play(sound, speed)) return _stopped || mine != _reading ? -1 : i;
@@ -249,6 +297,7 @@ class Speech {
   Future<void> stop() async {
     _reading++;
     _stopped = true;
+    _ready.clear();
     onQuiet?.call();
     await _stopPlayback();
   }

@@ -240,7 +240,7 @@
 243|Až tři AI v jednom chatu
 244|Aktivní čas chatu
 245|Bezpečnost
-246|Bezpečnostní kontrola nedoběhla, takže se nic neodeslalo. Zkus to znovu.
+246|Bezpečnostní kontrola nedoběhla, takže není žádná odpověď. Zkus to znovu.
 247|Stejný, jakým píšu
 248|Ukázková reklama · tvůj místní obchod s koly
 249|Uložit
@@ -369,7 +369,7 @@
 374|Zatím žádná AI neodpověděla. Přečti si zprávu výše, vrať se a zkontroluj klíč, nebo to zkus znovu za minutu.
 375|Začít používat CollabRater
 376|Tvoje AI zatím dosáhly limitu své firmy. Počkej minutu a zkus to znovu, nebo přidej klíč k jiné AI.
-377|Tvůj klíč nefungoval, takže se nic neodeslalo. Zkontroluj ho v části Klíče.
+377|Tvůj klíč nefungoval, takže není žádná odpověď. Zkontroluj ho v části Klíče.
 378|Každý týden máš 10 hodin zdarma. Využij je najednou, nebo asi 1 hodinu a 26 minut denně. Až dojdou, chat se zastaví do pondělí, pokud nemáš placený tarif.
 379|Barva
 380|Více
@@ -683,3 +683,5 @@
 688|Oceánie
 689|Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá.
 690|Zkontrolovat znovu
+691|{ai} už nelze najít. Vyber jinou AI.
+692|Hm.;Okamžik.

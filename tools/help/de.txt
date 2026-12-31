@@ -356,7 +356,7 @@ Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
 Auf Android kannst du auch dazwischenreden: Sprich einfach los, und die KI hört auf und hört dir zu. Dafür bleibt das Mikrofon an, bis du das Gespräch beendest. Auf jedem Gerät kannst du auf das Mikrofon tippen, während eine KI spricht. Sie hört auf, und du bist dran.
 Kann keine KI antworten, sagt eine von ihnen, warum, und dann bist du wieder dran.
-Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
+Nach einer kurzen Pause sind die KIs dran. Ein „Hm“ oder „Einen Moment“ heißt: Sie haben dich gehört, und die Antwort kommt. Wolltest du noch mehr sagen, tippe auf das Mikrofon. Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:
@@ -416,7 +416,7 @@ Wenn du die App entfernst, wird dein Konto nicht gelöscht. Ein Konto, das 6 Mon
 
 # Sicherheit
 ## Was nicht erlaubt ist
-Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nachrichten werden geprüft, bevor sie rausgehen. Wird eine gestoppt, sagt dir die App, warum. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht.
+Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nachrichten werden geprüft, bevor sie rausgehen. Wird eine gestoppt, sagt dir die App, warum. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht. In einem gesprochenen Gespräch mit deinem eigenen Schlüssel bekommt die erste KI deine Worte schon, während sie geprüft werden.
 Auch jede geschriebene Antwort wird geprüft, bevor du sie siehst oder hörst. Darum dauert sie einen Moment länger. Ist die Prüfung nicht möglich, bleibt die Antwort verborgen. Tippe auf „Noch einmal prüfen“, um es erneut zu versuchen, solange die App offen bleibt.
 ## Wenn du oder jemand anderes in Gefahr ist
 Ruf die Notrufnummer an deinem Ort an. CollabRater ist kein Notdienst, und niemand liest jeden Chat mit.
@@ -461,7 +461,7 @@ Käufe wiederherstellen: holt einen Plan zurück, den du im Store schon bezahlt 
 4. Installiere die neuesten Updates.
 Eine Speicherkarte bringt Platz für Dateien, aber keinen Arbeitsspeicher.
 ## Eine KI antwortet nicht
-Lies die kurze Meldung an ihrer Stelle. Dort steht, ob die KI ein Limit erreicht hat, nicht erreichbar ist oder deinen Schlüssel nicht angenommen hat. Die anderen KIs machen weiter. Du kannst warten, eine andere KI wählen oder deinen eigenen Schlüssel nutzen.
+Lies die kurze Meldung an ihrer Stelle. Dort steht, ob die KI ein Limit erreicht hat, nicht erreichbar ist oder deinen Schlüssel nicht angenommen hat. Die anderen KIs machen weiter. Du kannst warten, eine andere KI wählen oder deinen eigenen Schlüssel nutzen. Steht dort, dass eine KI nicht mehr zu finden ist, bietet ihr Unternehmen sie nicht mehr an. Wähle dann bitte eine andere.
 ## Die E-Mail mit dem Code kommt nicht an
 Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und sieh dann im Spam-Ordner nach. Warte eine Minute, bevor du einen neuen Code anforderst. Nur der neueste Code funktioniert.
 ## Mein Schlüssel wird nicht angenommen

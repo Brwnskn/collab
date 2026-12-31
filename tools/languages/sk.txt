@@ -240,7 +240,7 @@
 243|Až tri AI v jednom čete
 244|Aktívny čas četu
 245|Bezpečnosť
-246|Bezpečnostná kontrola sa nedokončila, takže sa nič neodoslalo. Skús to znova.
+246|Bezpečnostná kontrola sa nedokončila, takže nie je žiadna odpoveď. Skús to znova.
 247|Rovnaký, akým píšem
 248|Ukážková reklama · tvoj miestny obchod s bicyklami
 249|Uložiť
@@ -369,7 +369,7 @@
 374|Zatiaľ žiadna AI neodpovedala. Prečítaj si správu vyššie, vráť sa a skontroluj kľúč, alebo to skús znova o minútu.
 375|Začať používať CollabRater
 376|Tvoje AI zatiaľ dosiahli limit svojej firmy. Počkaj minútu a skús to znova, alebo pridaj kľúč k inej AI.
-377|Tvoj kľúč nefungoval, preto sa nič neodoslalo. Skontroluj ho v časti Kľúče.
+377|Tvoj kľúč nefungoval, takže nie je žiadna odpoveď. Skontroluj ho v časti Kľúče.
 378|Každý týždeň máš 10 hodín zadarmo. Využi ich naraz alebo asi 1 hodinu a 26 minút denne. Keď sa minú, čet sa zastaví do pondelka, pokiaľ nemáš platený program.
 379|Farba
 380|Viac
@@ -683,3 +683,5 @@
 688|Oceánia
 689|Bezpečnostnú kontrolu sa nepodarilo vykonať, preto je táto odpoveď skrytá.
 690|Skontrolovať znova
+691|{ai} už nemožno nájsť. Vyber inú AI.
+692|Hm.;Moment.

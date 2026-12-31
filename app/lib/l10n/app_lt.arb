@@ -234,7 +234,7 @@
   "rowMessages": "Riboti nemokami DI",
   "rowTime": "Aktyvus pokalbių laikas",
   "safety": "Saugumas",
-  "safetyFailed": "Saugumo patikra nebaigta, todėl niekas neišsiųsta. Bandyk dar kartą.",
+  "safetyFailed": "Saugumo patikra nebaigta, todėl atsakymo nėra. Bandyk dar kartą.",
   "sameAsWrite": "Ta pati, kuria rašau",
   "sampleAd": "Reklamos pavyzdys · tavo vietos dviračių parduotuvė",
   "save": "Išsaugoti",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Dar nė vienas DI neatsakė. Perskaityk pranešimą viršuje, grįžk ir patikrink raktą arba po minutės bandyk dar kartą.",
   "startUsing": "Pradėti naudoti CollabRater",
   "keyLimit": "Tavo DI kol kas pasiekė savo įmonės ribą. Palauk minutę ir bandyk dar kartą arba pridėk kito DI raktą.",
-  "keyFailed": "Tavo raktas neveikė, todėl niekas nebuvo išsiųsta. Patikrink jį skiltyje Raktai.",
+  "keyFailed": "Tavo raktas neveikė, todėl atsakymo nėra. Patikrink jį skiltyje Raktai.",
   "freeTip": "Kiekvieną savaitę turi 10 nemokamų valandų. Išnaudok jas iš karto arba maždaug po 1 valandą 26 minutes per dieną. Kai jos baigsis, pokalbis sustos iki pirmadienio, nebent turi mokamą planą.",
   "color": "Spalva",
   "more": "Daugiau",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Okeanija",
   "problemUnchecked": "Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas.",
-  "checkAgain": "Tikrinti dar kartą"
+  "checkAgain": "Tikrinti dar kartą",
+  "problemGone": "{ai} neberandamas. Pasirink kitą DI.",
+  "talkFillers": "Hm.;Minutėlę."
 }

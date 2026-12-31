@@ -240,7 +240,7 @@
 243|Upp till tre AI:er i en chatt
 244|Aktiv chattid
 245|Säkerhet
-246|Säkerhetskontrollen blev inte klar, så inget skickades. Försök igen.
+246|Säkerhetskontrollen blev inte klar, så det finns inget svar. Försök igen.
 247|Samma som jag skriver på
 248|Exempelannons · din lokala cykelaffär
 249|Spara
@@ -369,7 +369,7 @@
 374|Ingen AI har svarat än. Läs meddelandet ovan, gå tillbaka och kontrollera nyckeln, eller försök igen om en minut.
 375|Börja använda CollabRater
 376|Dina AI:er har för tillfället nått sitt företags gräns. Vänta en minut och försök igen, eller lägg till en nyckel för en annan AI.
-377|Din nyckel fungerade inte, så inget skickades. Kontrollera den under Nycklar.
+377|Din nyckel fungerade inte, så det finns inget svar. Kontrollera den under Nycklar.
 378|Du har 10 gratis timmar varje vecka. Använd dem på en gång eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag, om du inte har det betalda abonnemanget.
 379|Färg
 380|Mer
@@ -683,3 +683,5 @@
 688|Oceanien
 689|Säkerhetskontrollen kunde inte göras, så svaret är dolt.
 690|Kontrollera igen
+691|{ai} går inte att hitta längre. Välj en annan AI.
+692|Hm.;Ett ögonblick.

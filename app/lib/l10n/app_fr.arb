@@ -234,7 +234,7 @@
   "rowMessages": "IA gratuites limitées",
   "rowTime": "Temps de discussion actif",
   "safety": "Sécurité",
-  "safetyFailed": "La vérification de sécurité ne s’est pas terminée, rien n’a donc été envoyé. Réessaie.",
+  "safetyFailed": "La vérification de sécurité ne s’est pas terminée, il n’y a donc pas de réponse. Réessaie.",
   "sameAsWrite": "La langue dans laquelle j’écris",
   "sampleAd": "Exemple de publicité · ton magasin de vélos du quartier",
   "save": "Enregistrer",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Aucune IA n’a encore répondu. Lis le message ci-dessus, reviens vérifier ta clé, ou réessaie dans une minute.",
   "startUsing": "Commencer à utiliser CollabRater",
   "keyLimit": "Tes IA ont atteint la limite de leur entreprise pour le moment. Attends une minute et réessaie, ou ajoute une clé pour une autre IA.",
-  "keyFailed": "Ta clé n’a pas fonctionné, donc rien n’a été envoyé. Vérifie-la dans Clés.",
+  "keyFailed": "Ta clé n’a pas fonctionné, il n’y a donc pas de réponse. Vérifie-la dans Clés.",
   "freeTip": "Tu as 10 heures gratuites chaque semaine. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi, sauf avec le forfait payant.",
   "color": "Couleur",
   "more": "Plus",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrique",
   "areaOceania": "Océanie",
   "problemUnchecked": "Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée.",
-  "checkAgain": "Contrôler à nouveau"
+  "checkAgain": "Contrôler à nouveau",
+  "problemGone": "{ai} est introuvable. Choisis une autre IA.",
+  "talkFillers": "Hum.;Un instant."
 }

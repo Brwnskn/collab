@@ -400,7 +400,7 @@
   "rowMessages": "Limited free AIs",
   "rowTime": "Active chat time",
   "safety": "Safety",
-  "safetyFailed": "The safety check didn’t finish, so nothing was sent. Please try again.",
+  "safetyFailed": "The safety check didn’t finish, so there is no answer. Please try again.",
   "sameAsWrite": "Same as I write",
   "sampleAd": "Sample ad · your local bike shop",
   "save": "Save",
@@ -624,7 +624,7 @@
   "setupNoAnswer": "No AI has answered yet. Read the message above, go back and check your key, or try again in a minute.",
   "startUsing": "Start using CollabRater",
   "keyLimit": "Your AIs have reached their company’s limit for now. Wait a minute and try again, or add a key for another AI.",
-  "keyFailed": "Your key didn’t work, so nothing was sent. Check it under Keys and costs.",
+  "keyFailed": "Your key didn’t work, so there is no answer. Check it under Keys and costs.",
   "freeTip": "You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.",
   "color": "Color",
   "more": "More",
@@ -1179,5 +1179,14 @@
   "areaAfrica": "Africa",
   "areaOceania": "Oceania",
   "problemUnchecked": "The safety check could not be done, so this answer is hidden.",
-  "checkAgain": "Check again"
+  "checkAgain": "Check again",
+  "problemGone": "{ai} cannot be found. Please choose another.",
+  "@problemGone": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  },
+  "talkFillers": "Hmm.;One moment."
 }

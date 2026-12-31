@@ -240,7 +240,7 @@
 243|Jusqu’à trois IA dans une discussion
 244|Temps de discussion actif
 245|Sécurité
-246|La vérification de sécurité ne s’est pas terminée, rien n’a donc été envoyé. Réessaie.
+246|La vérification de sécurité ne s’est pas terminée, il n’y a donc pas de réponse. Réessaie.
 247|La langue dans laquelle j’écris
 248|Exemple de publicité · ton magasin de vélos du quartier
 249|Enregistrer
@@ -474,7 +474,7 @@
 374|Aucune IA n’a encore répondu. Lis le message ci-dessus, reviens vérifier ta clé, ou réessaie dans une minute.
 375|Commencer à utiliser CollabRater
 376|Tes IA ont atteint la limite de leur entreprise pour le moment. Attends une minute et réessaie, ou ajoute une clé pour une autre IA.
-377|Ta clé n’a pas fonctionné, donc rien n’a été envoyé. Vérifie-la dans Clés.
+377|Ta clé n’a pas fonctionné, il n’y a donc pas de réponse. Vérifie-la dans Clés.
 378|Tu as 10 heures gratuites chaque semaine. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi, sauf avec le forfait payant.
 379|Couleur
 380|Plus
@@ -701,3 +701,5 @@
 688|Océanie
 689|Le contrôle de sécurité n’a pas pu se faire, donc cette réponse est masquée.
 690|Contrôler à nouveau
+691|{ai} est introuvable. Choisis une autre IA.
+692|Hum.;Un instant.

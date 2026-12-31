@@ -234,7 +234,7 @@
   "rowMessages": "IS teoranta saor in aisce",
   "rowTime": "Am comhrá gníomhach",
   "safety": "Sábháilteacht",
-  "safetyFailed": "Níor críochnaíodh an tseiceáil sábháilteachta, mar sin níor seoladh aon rud. Bain triail eile as.",
+  "safetyFailed": "Níor críochnaíodh an tseiceáil sábháilteachta, mar sin níl aon fhreagra ann. Bain triail eile as.",
   "sameAsWrite": "An ceann a scríobhaim inti",
   "sampleAd": "Fógra samplach · do shiopa rothar áitiúil",
   "save": "Sábháil",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Níor fhreagair aon IS fós. Léigh an teachtaireacht thuas, téigh siar agus seiceáil d’eochair, nó bain triail eile as i gceann nóiméid.",
   "startUsing": "Tosaigh ag úsáid CollabRater",
   "keyLimit": "Tá teorainn a gcomhlachta sroichte ag do chuid IS faoi láthair. Fan nóiméad agus bain triail eile as, nó cuir eochair le haghaidh IS eile leis.",
-  "keyFailed": "Níor oibrigh d’eochair, mar sin níor seoladh aon rud. Seiceáil í faoi Eochracha.",
+  "keyFailed": "Níor oibrigh d’eochair, mar sin níl aon fhreagra ann. Seiceáil í faoi Eochracha.",
   "freeTip": "Tá 10 n-uaire saor in aisce agat gach seachtain. Úsáid iad go léir in éineacht, nó thart ar 1 uair agus 26 nóiméad sa lá. Nuair a bheidh siad caite, stopfaidh an comhrá go dtí an Luan, mura bhfuil an plean íoctha agat.",
   "color": "Dath",
   "more": "Tuilleadh",
@@ -666,5 +666,7 @@
   "areaAfrica": "An Afraic",
   "areaOceania": "An Aigéine",
   "problemUnchecked": "Níorbh fhéidir an tseiceáil sábháilteachta a dhéanamh, mar sin tá an freagra seo i bhfolach.",
-  "checkAgain": "Seiceáil arís"
+  "checkAgain": "Seiceáil arís",
+  "problemGone": "Ní féidir {ai} a aimsiú a thuilleadh. Roghnaigh IS eile.",
+  "talkFillers": "Nóiméad amháin."
 }

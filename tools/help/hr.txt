@@ -358,7 +358,7 @@ Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
 Na Androidu možeš i upasti u riječ: samo počni govoriti, a AI stane i sluša. Zato mikrofon ostaje uključen dok ne završiš razgovor. Na svakom uređaju možeš dodirnuti mikrofon dok AI govori. On stane i ti si na redu.
 Ako nijedan AI ne može odgovoriti, jedan od njih kaže zašto i onda si opet ti na redu.
-Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
+Nakon kratke stanke na redu su AI. „Hm“ ili „Trenutak“ znači da su te čule i da odgovor stiže. Ako želiš reći još nešto, dodirni mikrofon. Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.
 Da tvoje AI pročitaju Google dokument, Google tablicu ili datoteku na GitHubu:
@@ -418,7 +418,7 @@ Uklanjanjem aplikacije tvoj se račun ne briše. Račun koji se ne koristi 6 mje
 
 # Sigurnost
 ## Što nije dopušteno
-CollabRater ne smiješ koristiti za prijetnje, ni za planiranje ili nanošenje štete ikome. Poruke se provjeravaju prije slanja. Ako se neka zaustavi, aplikacija ti kaže zašto. Mračne ili nasilne priče dopuštene su, ali stvarne upute za ozljeđivanje ljudi nisu.
+CollabRater ne smiješ koristiti za prijetnje, ni za planiranje ili nanošenje štete ikome. Poruke se provjeravaju prije slanja. Ako se neka zaustavi, aplikacija ti kaže zašto. Mračne ili nasilne priče dopuštene su, ali stvarne upute za ozljeđivanje ljudi nisu. U govornom razgovoru s vlastitim ključem prvi AI dobiva tvoje riječi već dok se provjeravaju.
 I svaki se pisani odgovor provjerava prije nego što ga vidiš ili čuješ pa traje trenutak dulje. Ako se provjera ne može provesti, odgovor ostaje skriven. Dodirni Provjeri ponovno za još jedan pokušaj, dok je aplikacija otvorena.
 ## Ako si u opasnosti ti ili netko drugi
 Nazovi lokalni broj za hitne slučajeve. CollabRater nije hitna služba i nitko ne nadzire svaki razgovor.
@@ -463,7 +463,7 @@ Vrati kupnje: vraća paket koji si već platio u trgovini.
 4. Instaliraj najnovija ažuriranja.
 Memorijska kartica daje više mjesta za datoteke, ali ne dodaje radnu memoriju.
 ## AI ne odgovara
-Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ.
+Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ. Ako piše da se AI više ne može pronaći, njezina je tvrtka više ne nudi. Tada odaberi drugu.
 ## E-poruka s kodom ne stiže
 Provjeri je li tvoja e-pošta točno napisana, a zatim pogledaj u mapu s neželjenom poštom. Pričekaj minutu prije nego što zatražiš novi kod. Radi samo najnoviji kod.
 ## Moj ključ nije prihvaćen

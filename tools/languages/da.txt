@@ -240,7 +240,7 @@
 243|Op til tre AI’er i én chat
 244|Aktiv chattid
 245|Sikkerhed
-246|Sikkerhedstjekket blev ikke færdigt, så intet blev sendt. Prøv igen.
+246|Sikkerhedstjekket blev ikke færdigt, så der er intet svar. Prøv igen.
 247|Samme som jeg skriver på
 248|Eksempel på annonce · din lokale cykelhandler
 249|Gem
@@ -369,7 +369,7 @@
 374|Ingen AI har svaret endnu. Læs beskeden ovenfor, gå tilbage og tjek din nøgle, eller prøv igen om et minut.
 375|Begynd at bruge CollabRater
 376|Dine AI’er har nået deres firmas grænse for nu. Vent et minut, og prøv igen, eller tilføj en nøgle til en anden AI.
-377|Din nøgle virkede ikke, så intet blev sendt. Tjek den under Nøgler.
+377|Din nøgle virkede ikke, så der er intet svar. Tjek den under Nøgler.
 378|Du har 10 gratis timer hver uge. Brug dem på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt, stopper chatten indtil mandag, medmindre du har det betalte abonnement.
 379|Farve
 380|Mere
@@ -683,3 +683,5 @@
 688|Oceanien
 689|Sikkerhedstjekket kunne ikke gennemføres, så dette svar er skjult.
 690|Tjek igen
+691|{ai} kan ikke findes mere. Vælg en anden AI.
+692|Hm.;Et øjeblik.

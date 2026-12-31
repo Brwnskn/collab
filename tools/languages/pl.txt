@@ -240,7 +240,7 @@
 243|Do trzech AI w jednym czacie
 244|Aktywny czas czatu
 245|Bezpieczeństwo
-246|Kontrola bezpieczeństwa nie została ukończona, więc nic nie wysłano. Spróbuj ponownie.
+246|Kontrola bezpieczeństwa nie została ukończona, więc nie ma odpowiedzi. Spróbuj ponownie.
 247|Ten, w którym piszę
 248|Przykładowa reklama · twój sklep rowerowy
 249|Zapisz
@@ -369,7 +369,7 @@
 374|Żadna AI jeszcze nie odpowiedziała. Przeczytaj wiadomość powyżej, wróć i sprawdź klucz albo spróbuj ponownie za minutę.
 375|Zacznij korzystać z CollabRater
 376|Twoje AI osiągnęły na razie limit swojej firmy. Poczekaj minutę i spróbuj ponownie albo dodaj klucz do innej AI.
-377|Twój klucz nie zadziałał, więc nic nie wysłano. Sprawdź go w sekcji Klucze.
+377|Twój klucz nie zadziałał, więc nie ma odpowiedzi. Sprawdź go w sekcji Klucze.
 378|Co tydzień masz 10 darmowych godzin. Wykorzystaj je naraz albo około 1 godziny i 26 minut dziennie. Gdy się skończą, czat zatrzyma się do poniedziałku, chyba że masz płatny plan.
 379|Kolor
 380|Więcej
@@ -683,3 +683,5 @@
 688|Oceania
 689|Nie udało się przeprowadzić kontroli bezpieczeństwa, dlatego ta odpowiedź jest ukryta.
 690|Sprawdź ponownie
+691|Nie można znaleźć {ai}. Wybierz inną AI.
+692|Hm.;Chwileczkę.

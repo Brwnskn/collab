@@ -241,6 +241,7 @@ class _SetupPageState extends State<SetupPage> {
                   'limit' => t.keyLimit,
                   'offline' => t.errOffline,
                   'key_failed' => t.keyFailed,
+                  'gone' => t.problemGone(aiById(w.goneAi).name),
                   'safety_failed' => t.safetyFailed,
                   'safety_harm' || 'safety_hate' => t.stoppedHarm,
                   _ => t.setupNoAnswer,

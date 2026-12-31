@@ -234,7 +234,7 @@
   "rowMessages": "Ierobežotie bezmaksas MI",
   "rowTime": "Aktīvais čata laiks",
   "safety": "Drošība",
-  "safetyFailed": "Drošības pārbaude netika pabeigta, tāpēc nekas netika nosūtīts. Mēģini vēlreiz.",
+  "safetyFailed": "Drošības pārbaude netika pabeigta, tāpēc atbildes nav. Mēģini vēlreiz.",
   "sameAsWrite": "Tā pati, kurā rakstu",
   "sampleAd": "Reklāmas paraugs · tavs vietējais velosipēdu veikals",
   "save": "Saglabāt",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Vēl neviens MI nav atbildējis. Izlasi ziņojumu augstāk, dodies atpakaļ un pārbaudi atslēgu vai mēģini vēlreiz pēc minūtes.",
   "startUsing": "Sākt lietot CollabRater",
   "keyLimit": "Tavi MI pagaidām ir sasnieguši sava uzņēmuma limitu. Uzgaidi minūti un mēģini vēlreiz vai pievieno atslēgu citam MI.",
-  "keyFailed": "Tava atslēga nedarbojās, tāpēc nekas netika nosūtīts. Pārbaudi to sadaļā Atslēgas.",
+  "keyFailed": "Tava atslēga nedarbojās, tāpēc atbildes nav. Pārbaudi to sadaļā Atslēgas.",
   "freeTip": "Katru nedēļu tev ir 10 bezmaksas stundas. Izmanto tās uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tās beidzas, čats apstājas līdz pirmdienai, ja vien tev nav maksas plāna.",
   "color": "Krāsa",
   "more": "Vairāk",
@@ -666,5 +666,7 @@
   "areaAfrica": "Āfrika",
   "areaOceania": "Okeānija",
   "problemUnchecked": "Drošības pārbaudi nevarēja veikt, tāpēc šī atbilde ir paslēpta.",
-  "checkAgain": "Pārbaudīt vēlreiz"
+  "checkAgain": "Pārbaudīt vēlreiz",
+  "problemGone": "{ai} vairs nav atrodams. Izvēlies citu MI.",
+  "talkFillers": "Hm.;Vienu mirkli."
 }

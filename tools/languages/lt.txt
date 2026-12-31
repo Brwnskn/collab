@@ -240,7 +240,7 @@
 243|Iki trijų DI viename pokalbyje
 244|Aktyvus pokalbių laikas
 245|Saugumas
-246|Saugumo patikra nebaigta, todėl niekas neišsiųsta. Bandyk dar kartą.
+246|Saugumo patikra nebaigta, todėl atsakymo nėra. Bandyk dar kartą.
 247|Ta pati, kuria rašau
 248|Reklamos pavyzdys · tavo vietos dviračių parduotuvė
 249|Išsaugoti
@@ -369,7 +369,7 @@
 374|Dar nė vienas DI neatsakė. Perskaityk pranešimą viršuje, grįžk ir patikrink raktą arba po minutės bandyk dar kartą.
 375|Pradėti naudoti CollabRater
 376|Tavo DI kol kas pasiekė savo įmonės ribą. Palauk minutę ir bandyk dar kartą arba pridėk kito DI raktą.
-377|Tavo raktas neveikė, todėl niekas nebuvo išsiųsta. Patikrink jį skiltyje Raktai.
+377|Tavo raktas neveikė, todėl atsakymo nėra. Patikrink jį skiltyje Raktai.
 378|Kiekvieną savaitę turi 10 nemokamų valandų. Išnaudok jas iš karto arba maždaug po 1 valandą 26 minutes per dieną. Kai jos baigsis, pokalbis sustos iki pirmadienio, nebent turi mokamą planą.
 379|Spalva
 380|Daugiau
@@ -683,3 +683,5 @@
 688|Okeanija
 689|Saugumo patikros atlikti nepavyko, todėl šis atsakymas paslėptas.
 690|Tikrinti dar kartą
+691|{ai} neberandamas. Pasirink kitą DI.
+692|Hm.;Minutėlę.

@@ -234,7 +234,7 @@
   "rowMessages": "Obmedzené AI zadarmo",
   "rowTime": "Aktívny čas četu",
   "safety": "Bezpečnosť",
-  "safetyFailed": "Bezpečnostná kontrola sa nedokončila, takže sa nič neodoslalo. Skús to znova.",
+  "safetyFailed": "Bezpečnostná kontrola sa nedokončila, takže nie je žiadna odpoveď. Skús to znova.",
   "sameAsWrite": "Rovnaký, akým píšem",
   "sampleAd": "Ukážková reklama · tvoj miestny obchod s bicyklami",
   "save": "Uložiť",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Zatiaľ žiadna AI neodpovedala. Prečítaj si správu vyššie, vráť sa a skontroluj kľúč, alebo to skús znova o minútu.",
   "startUsing": "Začať používať CollabRater",
   "keyLimit": "Tvoje AI zatiaľ dosiahli limit svojej firmy. Počkaj minútu a skús to znova, alebo pridaj kľúč k inej AI.",
-  "keyFailed": "Tvoj kľúč nefungoval, preto sa nič neodoslalo. Skontroluj ho v časti Kľúče.",
+  "keyFailed": "Tvoj kľúč nefungoval, takže nie je žiadna odpoveď. Skontroluj ho v časti Kľúče.",
   "freeTip": "Každý týždeň máš 10 hodín zadarmo. Využi ich naraz alebo asi 1 hodinu a 26 minút denne. Keď sa minú, čet sa zastaví do pondelka, pokiaľ nemáš platený program.",
   "color": "Farba",
   "more": "Viac",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceánia",
   "problemUnchecked": "Bezpečnostnú kontrolu sa nepodarilo vykonať, preto je táto odpoveď skrytá.",
-  "checkAgain": "Skontrolovať znova"
+  "checkAgain": "Skontrolovať znova",
+  "problemGone": "{ai} už nemožno nájsť. Vyber inú AI.",
+  "talkFillers": "Hm.;Moment."
 }

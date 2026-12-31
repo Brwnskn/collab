@@ -358,7 +358,7 @@ Funguje to na Androide, iPhone, iPade, Macu a vo Windows. Na Linuxe nie.
 3. AI odpovedajú nahlas, každá vlastným hlasom. Potom si zase na rade ty.
 V Androide môžeš AI aj skočiť do reči: jednoducho začni hovoriť a AI prestane a počúva. Mikrofón preto zostáva zapnutý, kým rozhovor neukončíš. Na každom zariadení môžeš ťuknúť na mikrofón, keď AI hovorí. Prestane a si na rade ty.
 Ak žiadna AI nemôže odpovedať, jedna z nich povie prečo a potom si zase na rade ty.
-Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. V Androide počúva CollabRater sám, v tvojom zariadení, vo všetkých 33 jazykoch. Nepotrebuje na to kľúč ani internet a zvuk zariadenie nikdy neopustí. Najviac chýb robí v írčine a maltčine. V iných zariadeniach to robí hlasová služba Windows alebo Apple. Zvuk nikdy neuchovávame.
+Po krátkej prestávke sú na rade AI. „Hm“ alebo „Moment“ znamená, že ťa počuli a odpoveď je na ceste. Ak chceš povedať viac, ťukni na mikrofón. Skončíš ťuknutím na Ukončiť rozhovor, alebo keď budeš na rade a nič nepovieš. Každé slovo je aj napísané v čete. V Androide počúva CollabRater sám, v tvojom zariadení, vo všetkých 33 jazykoch. Nepotrebuje na to kľúč ani internet a zvuk zariadenie nikdy neopustí. Najviac chýb robí v írčine a maltčine. V iných zariadeniach to robí hlasová služba Windows alebo Apple. Zvuk nikdy neuchovávame.
 ## Prepojenie s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubom
 Ťukni na plus vedľa poľa správy a potom na Pripojenia. Nájdeš ich aj v ponuke pod Nástrojmi. Ťukni na jedno a potom na Otvoriť. Otvorí sa v tvojom vlastnom účte. CollabRater sa doň nikdy neprihlasuje.
 Aby si tvoje AI mohli prečítať Dokument Google, Tabuľku Google alebo súbor na GitHube:
@@ -418,7 +418,7 @@ Odstránením aplikácie sa tvoj účet nevymaže. Účet, ktorý sa 6 mesiacov 
 
 # Bezpečnosť
 ## Čo nie je dovolené
-CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Správy sa pred odoslaním kontrolujú. Ak sa niektorá zastaví, aplikácia ti povie prečo. Temné alebo násilné príbehy sú dovolené, skutočné návody, ako ublížiť ľuďom, nie.
+CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy komukoľvek. Správy sa pred odoslaním kontrolujú. Ak sa niektorá zastaví, aplikácia ti povie prečo. Temné alebo násilné príbehy sú dovolené, skutočné návody, ako ublížiť ľuďom, nie. Pri hovorenom rozhovore s vlastným kľúčom dostane prvá AI tvoje slová už počas kontroly.
 Kontroluje sa aj každá písaná odpoveď, skôr než ju uvidíš alebo začuješ, takže trvá o chvíľu dlhšie. Ak sa kontrola nedá vykonať, odpoveď zostane skrytá. Kým je aplikácia otvorená, môžeš to skúsiť znova: ťukni na Skontrolovať znova.
 ## Keď si v nebezpečenstve ty alebo niekto iný
 Zavolaj na miestne číslo tiesňového volania. CollabRater nie je tiesňová služba a nikto nesleduje každý čet.
@@ -463,7 +463,7 @@ Obnoviť nákupy: vráti plán, ktorý si už v obchode zaplatil.
 4. Nainštaluj najnovšie aktualizácie.
 Pamäťová karta pridá miesto pre súbory, ale nepridá pracovnú pamäť.
 ## AI neodpovedá
-Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč.
+Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč. Ak správa hovorí, že AI už nemožno nájsť, jej firma ju už neponúka. Vtedy vyber inú.
 ## E-mail s kódom neprišiel
 Skontroluj, či je tvoj e-mail napísaný správne, a potom sa pozri do priečinka so spamom. Skôr než požiadaš o nový kód, počkaj minútu. Funguje iba najnovší kód.
 ## Môj kľúč nie je prijatý

@@ -234,7 +234,7 @@
   "rowMessages": "IA-uri gratuite limitate",
   "rowTime": "Timp activ de conversație",
   "safety": "Siguranță",
-  "safetyFailed": "Verificarea de siguranță nu s-a terminat, deci nu s-a trimis nimic. Încearcă din nou.",
+  "safetyFailed": "Verificarea de siguranță nu s-a terminat, deci nu există răspuns. Încearcă din nou.",
   "sameAsWrite": "Aceeași în care scriu",
   "sampleAd": "Exemplu de reclamă · magazinul tău local de biciclete",
   "save": "Salvează",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Niciun IA nu a răspuns încă. Citește mesajul de mai sus, întoarce-te și verifică cheia sau încearcă din nou peste un minut.",
   "startUsing": "Începe să folosești CollabRater",
   "keyLimit": "IA-urile tale au atins deocamdată limita companiei lor. Așteaptă un minut și încearcă din nou sau adaugă o cheie pentru alt IA.",
-  "keyFailed": "Cheia ta nu a funcționat, așa că nu s-a trimis nimic. Verific-o la Chei.",
+  "keyFailed": "Cheia ta nu a funcționat, deci nu există răspuns. Verific-o la Chei.",
   "freeTip": "Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit.",
   "color": "Culoare",
   "more": "Mai mult",
@@ -666,5 +666,7 @@
   "areaAfrica": "Africa",
   "areaOceania": "Oceania",
   "problemUnchecked": "Verificarea de siguranță nu s-a putut face, așa că acest răspuns este ascuns.",
-  "checkAgain": "Verifică din nou"
+  "checkAgain": "Verifică din nou",
+  "problemGone": "{ai} nu mai poate fi găsit. Alege alt IA.",
+  "talkFillers": "Hm.;Un moment."
 }

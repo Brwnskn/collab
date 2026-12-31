@@ -234,7 +234,7 @@
   "rowMessages": "Sınırlı ücretsiz yapay zekâlar",
   "rowTime": "Etkin sohbet süresi",
   "safety": "Güvenlik",
-  "safetyFailed": "Güvenlik kontrolü tamamlanmadı, bu yüzden hiçbir şey gönderilmedi. Lütfen tekrar dene.",
+  "safetyFailed": "Güvenlik kontrolü tamamlanmadı, bu yüzden yanıt yok. Lütfen tekrar dene.",
   "sameAsWrite": "Yazdığım dille aynı",
   "sampleAd": "Örnek reklam · yakınındaki bisikletçi",
   "save": "Kaydet",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Henüz hiçbir yapay zekâ yanıt vermedi. Yukarıdaki mesajı oku, geri dönüp anahtarını kontrol et ya da bir dakika sonra tekrar dene.",
   "startUsing": "CollabRater’ı kullanmaya başla",
   "keyLimit": "Yapay zekâların şimdilik şirketlerinin sınırına ulaştı. Bir dakika bekleyip tekrar dene ya da başka bir yapay zekâ için anahtar ekle.",
-  "keyFailed": "Anahtarın çalışmadı, bu yüzden hiçbir şey gönderilmedi. Anahtarların bölümünde kontrol et.",
+  "keyFailed": "Anahtarın çalışmadı, bu yüzden yanıt yok. Anahtarların bölümünde kontrol et.",
   "freeTip": "Her hafta 10 ücretsiz saatin var. Hepsini bir kerede ya da günde yaklaşık 1 saat 26 dakika kullan. Bitince, ücretli planın yoksa sohbet pazartesiye kadar durur.",
   "color": "Renk",
   "more": "Diğer",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Okyanusya",
   "problemUnchecked": "Güvenlik kontrolü yapılamadı, bu yüzden bu yanıt gizlendi.",
-  "checkAgain": "Yeniden kontrol et"
+  "checkAgain": "Yeniden kontrol et",
+  "problemGone": "{ai} artık bulunamıyor. Lütfen başka bir yapay zekâ seç.",
+  "talkFillers": "Hmm.;Bir dakika."
 }

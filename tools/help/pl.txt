@@ -358,7 +358,7 @@ To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Lin
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
 Na Androidzie możesz też przerwać: po prostu zacznij mówić, a AI przestanie i posłucha. Dlatego mikrofon jest włączony, dopóki nie zakończysz rozmowy. Na każdym urządzeniu możesz dotknąć mikrofonu, gdy AI mówi. Przestanie i będzie twoja kolej.
 Jeśli żadna AI nie może odpowiedzieć, jedna z nich mówi dlaczego, a potem znów twoja kolej.
-Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
+Po krótkiej przerwie kolej na AI. „Hm” albo „Chwileczkę” znaczy, że cię usłyszały i odpowiedź jest w drodze. Jeśli chcesz powiedzieć coś jeszcze, dotknij mikrofonu. Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
 Aby twoje AI przeczytały Dokument Google, Arkusz Google lub plik na GitHubie:
@@ -418,7 +418,7 @@ Odinstalowanie aplikacji nie usuwa twojego konta. Konto nieużywane przez 6 mies
 
 # Bezpieczeństwo
 ## Co jest niedozwolone
-Nie wolno używać CollabRater do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Wiadomości są sprawdzane przed wysłaniem. Jeśli któraś zostanie zatrzymana, aplikacja powie ci dlaczego. Mroczne lub brutalne opowiadania są dozwolone, ale prawdziwe instrukcje krzywdzenia ludzi nie.
+Nie wolno używać CollabRater do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Wiadomości są sprawdzane przed wysłaniem. Jeśli któraś zostanie zatrzymana, aplikacja powie ci dlaczego. Mroczne lub brutalne opowiadania są dozwolone, ale prawdziwe instrukcje krzywdzenia ludzi nie. W rozmowie głosowej z własnym kluczem pierwsza AI dostaje twoje słowa już w trakcie ich sprawdzania.
 Każda pisemna odpowiedź też jest sprawdzana, zanim ją zobaczysz lub usłyszysz, więc trwa to chwilę dłużej. Jeśli nie da się jej sprawdzić, odpowiedź pozostaje ukryta. Dotknij Sprawdź ponownie, aby spróbować jeszcze raz, dopóki aplikacja jest otwarta.
 ## Jeśli ty lub ktoś inny jest w niebezpieczeństwie
 Zadzwoń pod lokalny numer alarmowy. CollabRater nie jest służbą ratunkową i nikt nie obserwuje każdego czatu.
@@ -463,7 +463,7 @@ Przywróć zakupy: przywraca plan, za który już zapłacono w sklepie.
 4. Zainstaluj najnowsze aktualizacje.
 Karta pamięci daje więcej miejsca na pliki, ale nie zwiększa pamięci roboczej.
 ## AI nie odpowiada
-Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza.
+Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza. Jeśli komunikat mówi, że nie można znaleźć AI, jej firma już jej nie oferuje. Wybierz wtedy inną.
 ## E-mail z kodem nie przychodzi
 Sprawdź, czy twój e-mail jest dobrze wpisany, a potem zajrzyj do folderu ze spamem. Poczekaj minutę, zanim poprosisz o nowy kod. Działa tylko najnowszy kod.
 ## Mój klucz nie jest przyjmowany

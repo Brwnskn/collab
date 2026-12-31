@@ -240,7 +240,7 @@
 243|Până la trei IA-uri într-o conversație
 244|Timp activ de conversație
 245|Siguranță
-246|Verificarea de siguranță nu s-a terminat, deci nu s-a trimis nimic. Încearcă din nou.
+246|Verificarea de siguranță nu s-a terminat, deci nu există răspuns. Încearcă din nou.
 247|Aceeași în care scriu
 248|Exemplu de reclamă · magazinul tău local de biciclete
 249|Salvează
@@ -369,7 +369,7 @@
 374|Niciun IA nu a răspuns încă. Citește mesajul de mai sus, întoarce-te și verifică cheia sau încearcă din nou peste un minut.
 375|Începe să folosești CollabRater
 376|IA-urile tale au atins deocamdată limita companiei lor. Așteaptă un minut și încearcă din nou sau adaugă o cheie pentru alt IA.
-377|Cheia ta nu a funcționat, așa că nu s-a trimis nimic. Verific-o la Chei.
+377|Cheia ta nu a funcționat, deci nu există răspuns. Verific-o la Chei.
 378|Ai 10 ore gratuite în fiecare săptămână. Folosește-le pe toate odată sau cam 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni, dacă nu ai abonamentul plătit.
 379|Culoare
 380|Mai mult
@@ -683,3 +683,5 @@
 688|Oceania
 689|Verificarea de siguranță nu s-a putut face, așa că acest răspuns este ascuns.
 690|Verifică din nou
+691|{ai} nu mai poate fi găsit. Alege alt IA.
+692|Hm.;Un moment.

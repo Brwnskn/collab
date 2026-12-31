@@ -234,7 +234,7 @@
   "rowMessages": "Omezené AI zdarma",
   "rowTime": "Aktivní čas chatu",
   "safety": "Bezpečnost",
-  "safetyFailed": "Bezpečnostní kontrola nedoběhla, takže se nic neodeslalo. Zkus to znovu.",
+  "safetyFailed": "Bezpečnostní kontrola nedoběhla, takže není žádná odpověď. Zkus to znovu.",
   "sameAsWrite": "Stejný, jakým píšu",
   "sampleAd": "Ukázková reklama · tvůj místní obchod s koly",
   "save": "Uložit",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Zatím žádná AI neodpověděla. Přečti si zprávu výše, vrať se a zkontroluj klíč, nebo to zkus znovu za minutu.",
   "startUsing": "Začít používat CollabRater",
   "keyLimit": "Tvoje AI zatím dosáhly limitu své firmy. Počkej minutu a zkus to znovu, nebo přidej klíč k jiné AI.",
-  "keyFailed": "Tvůj klíč nefungoval, takže se nic neodeslalo. Zkontroluj ho v části Klíče.",
+  "keyFailed": "Tvůj klíč nefungoval, takže není žádná odpověď. Zkontroluj ho v části Klíče.",
   "freeTip": "Každý týden máš 10 hodin zdarma. Využij je najednou, nebo asi 1 hodinu a 26 minut denně. Až dojdou, chat se zastaví do pondělí, pokud nemáš placený tarif.",
   "color": "Barva",
   "more": "Více",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceánie",
   "problemUnchecked": "Bezpečnostní kontrolu se nepodařilo provést, proto je tato odpověď skrytá.",
-  "checkAgain": "Zkontrolovat znovu"
+  "checkAgain": "Zkontrolovat znovu",
+  "problemGone": "{ai} už nelze najít. Vyber jinou AI.",
+  "talkFillers": "Hm.;Okamžik."
 }

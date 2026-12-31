@@ -357,7 +357,7 @@ Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé 
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
 Ar Android is féidir leat briseadh isteach freisin: tosaigh ag caint, agus stopann an IS agus éisteann sí. Chuige sin fanann an micreafón ar siúl go dtí go gcuireann tú deireadh leis an gcomhrá. Ar gach gléas is féidir leat an micreafón a thapáil agus IS ag caint. Stopann sí, agus is é do shealsa é.
 Mura féidir le haon IS freagra a thabhairt, deir ceann acu cén fáth, agus ansin is é do shealsa arís é.
-Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
+Tar éis sos gearr, is é seal na IS é. Ciallaíonn “Nóiméad amháin” gur chuala siad thú agus go bhfuil an freagra ag teacht. Más mian leat níos mó a rá, tapáil an micreafón. Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.
 Chun ligean do do chuid IS cáipéis Google, scarbhileog Google nó comhad ar GitHub a léamh:
@@ -417,7 +417,7 @@ Ní scriostar do chuntas nuair a bhaineann tú an aip. Scriostar cuntas nach n-�
 
 # Sábháilteacht
 ## Cad nach bhfuil ceadaithe
-Ní féidir leat CollabRater a úsáid chun bagairt, ná chun dochar a phleanáil nó a dhéanamh d’aon duine. Seiceáiltear teachtaireachtaí sula seoltar iad. Má stoptar ceann, insíonn an aip duit cén fáth. Ceadaítear scéalta dorcha nó foréigneacha, ach ní cheadaítear fíorthreoracha chun daoine a ghortú.
+Ní féidir leat CollabRater a úsáid chun bagairt, ná chun dochar a phleanáil nó a dhéanamh d’aon duine. Seiceáiltear teachtaireachtaí sula seoltar iad. Má stoptar ceann, insíonn an aip duit cén fáth. Ceadaítear scéalta dorcha nó foréigneacha, ach ní cheadaítear fíorthreoracha chun daoine a ghortú. I gcomhrá labhartha le d’eochair féin, faigheann an chéad IS do chuid focal cheana féin agus iad á seiceáil.
 Seiceáiltear gach freagra scríofa freisin sula bhfeiceann nó sula gcloiseann tú é, mar sin tógann sé nóiméad beag níos faide. Mura féidir an tseiceáil a dhéanamh, fanann an freagra i bhfolach. Tapáil Seiceáil arís chun triail eile a bhaint as, fad is atá an aip oscailte.
 ## Má tá tusa nó duine eile i mbaol
 Glaoigh ar an uimhir éigeandála áitiúil. Ní seirbhís éigeandála é CollabRater agus níl aon duine ag faire ar gach comhrá.
@@ -462,7 +462,7 @@ Athchóirigh ceannacháin: tugann sé ar ais plean ar íoc tú as cheana sa siop
 4. Suiteáil na nuashonruithe is déanaí.
 Tugann cárta cuimhne níos mó spáis do chomhaid, ach ní chuireann sé le cuimhne oibre.
 ## Níl IS ag freagairt
-Léigh an teachtaireacht ghearr ina háit. Deir sí ar bhain an IS a teorainn amach, nach féidir teagmháil léi, nó nár ghlac sí le d’eochair. Leanann na IS eile ar aghaidh. Is féidir leat fanacht, IS eile a roghnú nó d’eochair féin a úsáid.
+Léigh an teachtaireacht ghearr ina háit. Deir sí ar bhain an IS a teorainn amach, nach féidir teagmháil léi, nó nár ghlac sí le d’eochair. Leanann na IS eile ar aghaidh. Is féidir leat fanacht, IS eile a roghnú nó d’eochair féin a úsáid. Má deir sí nach féidir IS a aimsiú a thuilleadh, ní chuireann a comhlacht ar fáil níos mó í. Roghnaigh ceann eile ansin.
 ## Ní thagann an ríomhphost leis an gcód
 Seiceáil go bhfuil do ríomhphost litrithe i gceart, ansin féach san fhillteán turscair. Fan nóiméad sula n-iarrann tú cód nua. Ní oibríonn ach an cód is nuaí.
 ## Ní ghlactar le m’eochair

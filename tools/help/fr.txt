@@ -357,7 +357,7 @@ Cela marche sur Android, iPhone, iPad, Mac et Windows. Cela ne marche pas sur Li
 3. Les IA répondent à voix haute, chacune avec sa propre voix. Puis c’est de nouveau à toi.
 Sur Android, tu peux aussi couper la parole : commence simplement à parler, et l’IA s’arrête et écoute. Pour cela, le micro reste allumé jusqu’à la fin de la conversation. Sur tous les appareils, tu peux toucher le micro pendant qu’une IA parle. Elle s’arrête, et c’est ton tour.
 Si aucune IA ne peut répondre, l’une d’elles dit pourquoi, puis c’est de nouveau à toi.
-Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
+Après une courte pause, c’est au tour des IA. Un « Hum » ou « Un instant » veut dire qu’elles t’ont entendu et que la réponse arrive. Si tu voulais en dire plus, touche le micro. Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Connecter Google Drive, Google Docs, Google Agenda, OneDrive et GitHub
 Touche le plus à côté de la zone de message, puis Connexions. Elles sont aussi dans le menu, sous Outils joints. Touche un service, puis Ouvrir. Il s’ouvre dans ton propre compte. CollabRater ne s’y connecte jamais.
 Pour que tes IA lisent un Google Doc, un Google Sheet ou un fichier sur GitHub :
@@ -417,7 +417,7 @@ Retirer l’application ne supprime pas ton compte. Un compte qui n’est pas ut
 
 # Sécurité
 ## Ce qui est interdit
-Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, ni pour préparer ou causer du mal. Les messages sont contrôlés avant de partir. Si l’un est arrêté, l’application te dit pourquoi. Les histoires sombres ou violentes sont permises, mais pas de vraies instructions pour blesser des gens.
+Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, ni pour préparer ou causer du mal. Les messages sont contrôlés avant de partir. Si l’un est arrêté, l’application te dit pourquoi. Les histoires sombres ou violentes sont permises, mais pas de vraies instructions pour blesser des gens. Dans une conversation parlée avec ta propre clé, la première IA reçoit déjà tes mots pendant leur contrôle.
 Chaque réponse écrite est contrôlée elle aussi, avant que tu la voies ou l’entendes, elle prend donc un instant de plus. Si le contrôle ne peut pas se faire, la réponse reste masquée. Touche Contrôler à nouveau pour réessayer, tant que l’application reste ouverte.
 ## Si toi ou quelqu’un d’autre êtes en danger
 Appelle le numéro d’urgence local. CollabRater n’est pas un service d’urgence, et personne ne surveille toutes les discussions.
@@ -462,7 +462,7 @@ Restaurer les achats : rétablit une formule que tu as déjà payée dans la bou
 4. Installe les dernières mises à jour.
 Une carte mémoire ajoute de la place pour les fichiers, mais pas de mémoire vive.
 ## Une IA ne répond pas
-Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé.
+Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé. Si le message dit qu’une IA est introuvable, son entreprise ne la propose plus. Choisis-en alors une autre.
 ## L’e-mail avec le code n’arrive pas
 Vérifie l’orthographe de ton adresse, puis regarde dans les courriers indésirables. Attends une minute avant de demander un nouveau code. Seul le code le plus récent fonctionne.
 ## Ma clé n’est pas acceptée

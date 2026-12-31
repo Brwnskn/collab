@@ -240,7 +240,7 @@
 243|Tot drie AI’s in één chat
 244|Actieve chattijd
 245|Veiligheid
-246|De veiligheidscontrole is niet afgerond, dus er is niets verstuurd. Probeer het opnieuw.
+246|De veiligheidscontrole is niet afgerond, dus er is geen antwoord. Probeer het opnieuw.
 247|Zelfde als ik schrijf
 248|Voorbeeldadvertentie · je fietsenwinkel in de buurt
 249|Opslaan
@@ -369,7 +369,7 @@
 374|Er heeft nog geen AI geantwoord. Lees het bericht hierboven, ga terug en controleer je sleutel, of probeer het over een minuut opnieuw.
 375|Begin met CollabRater
 376|Je AI’s hebben voorlopig de limiet van hun bedrijf bereikt. Wacht een minuut en probeer het opnieuw, of voeg een sleutel toe voor een andere AI.
-377|Je sleutel werkte niet, dus er is niets verstuurd. Controleer hem onder Sleutels.
+377|Je sleutel werkte niet, dus er is geen antwoord. Controleer hem onder Sleutels.
 378|Je hebt elke week 10 gratis uren. Gebruik ze in één keer, of ongeveer 1 uur en 26 minuten per dag. Als ze op zijn, stopt de chat tot maandag, tenzij je het betaalde abonnement hebt.
 379|Kleur
 380|Meer
@@ -687,3 +687,5 @@
 688|Oceanië
 689|De veiligheidscontrole kon niet worden gedaan, dus dit antwoord is verborgen.
 690|Opnieuw controleren
+691|{ai} is niet meer te vinden. Kies een andere AI.
+692|Hm.;Een moment.

@@ -294,6 +294,7 @@ String problemWords(T t, String name, String ai) => switch (name) {
       'unchecked' => t.problemUnchecked,
       'cannot_read' => t.problemFile(ai),
       'no_credit' => t.problemCredit(ai),
+      'gone' => t.problemGone(ai),
       'offline' => t.problemOffline(ai),
       'hours' => '${t.noTime} ${t.freeUsedUp}',
       'messages' => '${t.noMessages} ${t.freeUsedUp}',

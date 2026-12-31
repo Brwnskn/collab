@@ -234,7 +234,7 @@
   "rowMessages": "Begrenzte kostenlose KIs",
   "rowTime": "Aktive Chatzeit",
   "safety": "Sicherheit",
-  "safetyFailed": "Die Sicherheitsprüfung wurde nicht abgeschlossen, daher wurde nichts gesendet. Bitte versuch es erneut.",
+  "safetyFailed": "Die Sicherheitsprüfung wurde nicht abgeschlossen, daher gibt es keine Antwort. Bitte versuch es erneut.",
   "sameAsWrite": "Wie ich schreibe",
   "sampleAd": "Beispielanzeige · dein Fahrradladen",
   "save": "Speichern",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Noch hat keine KI geantwortet. Lies die Meldung oben, geh zurück und prüfe deinen Schlüssel oder versuch es in einer Minute noch einmal.",
   "startUsing": "CollabRater benutzen",
   "keyLimit": "Deine KIs haben vorerst das Limit ihres Unternehmens erreicht. Warte eine Minute und versuch es noch einmal, oder füge einen Schlüssel für eine andere KI hinzu.",
-  "keyFailed": "Dein Schlüssel hat nicht funktioniert, deshalb wurde nichts gesendet. Prüfe ihn unter den Schlüsseln und Kosten.",
+  "keyFailed": "Dein Schlüssel hat nicht funktioniert, deshalb gibt es keine Antwort. Prüfe ihn unter den Schlüsseln und Kosten.",
   "freeTip": "Du hast jede Woche 10 kostenlose Stunden. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Wenn sie aufgebraucht sind, stoppt der Chat bis Montag, außer du hast den bezahlten Tarif.",
   "color": "Farbe",
   "more": "Mehr",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Ozeanien",
   "problemUnchecked": "Die Sicherheitsprüfung war nicht möglich, darum ist diese Antwort verborgen.",
-  "checkAgain": "Noch einmal prüfen"
+  "checkAgain": "Noch einmal prüfen",
+  "problemGone": "{ai} ist nicht mehr zu finden. Bitte wähle eine andere KI.",
+  "talkFillers": "Hm.;Einen Moment."
 }

@@ -234,7 +234,7 @@
   "rowMessages": "IA limitati b’xejn",
   "rowTime": "Ħin attiv taċ-chat",
   "safety": "Sigurtà",
-  "safetyFailed": "Il-kontroll tas-sigurtà ma spiċċax, għalhekk ma ntbagħat xejn. Erġa’ pprova.",
+  "safetyFailed": "Il-kontroll tas-sigurtà ma spiċċax, għalhekk m’hemmx risposta. Erġa’ pprova.",
   "sameAsWrite": "L-istess li nikteb biha",
   "sampleAd": "Reklam ta’ eżempju · il-ħanut tar-roti tal-lokal",
   "save": "Żomm",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Għadha ma rrispondiet l-ebda IA. Aqra l-messaġġ ta’ hawn fuq, mur lura u ċċekkja ċ-ċavetta, jew erġa’ pprova wara minuta.",
   "startUsing": "Ibda uża CollabRater",
   "keyLimit": "L-IA tiegħek laħqu l-limitu tal-kumpanija tagħhom għalissa. Stenna minuta u erġa’ pprova, jew żid ċavetta għal IA oħra.",
-  "keyFailed": "Iċ-ċavetta tiegħek ma ħadmitx, għalhekk ma ntbagħat xejn. Iċċekkjaha taħt Ċwievet.",
+  "keyFailed": "Iċ-ċavetta tiegħek ma ħadmitx, għalhekk m’hemmx risposta. Iċċekkjaha taħt Ċwievet.",
   "freeTip": "Għandek 10 sigħat b’xejn kull ġimgħa. Użahom kollha f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċaw, iċ-chat tieqaf sat-Tnejn, sakemm ma jkollokx il-pjan bi ħlas.",
   "color": "Kulur",
   "more": "Aktar",
@@ -666,5 +666,7 @@
   "areaAfrica": "L-Afrika",
   "areaOceania": "L-Oċeanja",
   "problemUnchecked": "Iċ-ċekk tas-sigurtà ma setax isir, għalhekk din ir-risposta hija moħbija.",
-  "checkAgain": "Erġa’ ċċekkja"
+  "checkAgain": "Erġa’ ċċekkja",
+  "problemGone": "{ai} ma tistax tinstab aktar. Agħżel IA oħra.",
+  "talkFillers": "Mument wieħed."
 }

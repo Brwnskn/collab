@@ -234,7 +234,7 @@
   "rowMessages": "Korlátozott ingyenes MI-k",
   "rowTime": "Aktív csevegési idő",
   "safety": "Biztonság",
-  "safetyFailed": "A biztonsági ellenőrzés nem fejeződött be, ezért semmit nem küldtünk el. Próbáld újra.",
+  "safetyFailed": "A biztonsági ellenőrzés nem fejeződött be, ezért nincs válasz. Próbáld újra.",
   "sameAsWrite": "Amelyiken írok",
   "sampleAd": "Mintahirdetés · a helyi kerékpárboltod",
   "save": "Mentés",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Még egyik MI sem válaszolt. Olvasd el a fenti üzenetet, menj vissza és ellenőrizd a kulcsot, vagy próbáld újra egy perc múlva.",
   "startUsing": "A CollabRater használatának megkezdése",
   "keyLimit": "Az MI-id egyelőre elérték a cégük korlátját. Várj egy percet és próbáld újra, vagy adj hozzá kulcsot egy másik MI-hez.",
-  "keyFailed": "A kulcsod nem működött, ezért semmi sem lett elküldve. Ellenőrizd a Kulcsok résznél.",
+  "keyFailed": "A kulcsod nem működött, ezért nincs válasz. Ellenőrizd a Kulcsok résznél.",
   "freeTip": "Minden héten 10 ingyenes órád van. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Ha elfogynak, a csevegés hétfőig leáll, hacsak nincs fizetős csomagod.",
   "color": "Szín",
   "more": "Több",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Óceánia",
   "problemUnchecked": "A biztonsági ellenőrzést nem lehetett elvégezni, ezért ez a válasz rejtve marad.",
-  "checkAgain": "Ellenőrzés újra"
+  "checkAgain": "Ellenőrzés újra",
+  "problemGone": "{ai} már nem található. Válassz másik MI-t.",
+  "talkFillers": "Hm.;Egy pillanat."
 }

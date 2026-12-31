@@ -234,7 +234,7 @@
   "rowMessages": "Begränsade gratis-AI:er",
   "rowTime": "Aktiv chattid",
   "safety": "Säkerhet",
-  "safetyFailed": "Säkerhetskontrollen blev inte klar, så inget skickades. Försök igen.",
+  "safetyFailed": "Säkerhetskontrollen blev inte klar, så det finns inget svar. Försök igen.",
   "sameAsWrite": "Samma som jag skriver på",
   "sampleAd": "Exempelannons · din lokala cykelaffär",
   "save": "Spara",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Ingen AI har svarat än. Läs meddelandet ovan, gå tillbaka och kontrollera nyckeln, eller försök igen om en minut.",
   "startUsing": "Börja använda CollabRater",
   "keyLimit": "Dina AI:er har för tillfället nått sitt företags gräns. Vänta en minut och försök igen, eller lägg till en nyckel för en annan AI.",
-  "keyFailed": "Din nyckel fungerade inte, så inget skickades. Kontrollera den under Nycklar.",
+  "keyFailed": "Din nyckel fungerade inte, så det finns inget svar. Kontrollera den under Nycklar.",
   "freeTip": "Du har 10 gratis timmar varje vecka. Använd dem på en gång eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag, om du inte har det betalda abonnemanget.",
   "color": "Färg",
   "more": "Mer",
@@ -666,5 +666,7 @@
   "areaAfrica": "Afrika",
   "areaOceania": "Oceanien",
   "problemUnchecked": "Säkerhetskontrollen kunde inte göras, så svaret är dolt.",
-  "checkAgain": "Kontrollera igen"
+  "checkAgain": "Kontrollera igen",
+  "problemGone": "{ai} går inte att hitta längre. Välj en annan AI.",
+  "talkFillers": "Hm.;Ett ögonblick."
 }

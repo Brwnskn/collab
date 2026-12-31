@@ -358,7 +358,7 @@ Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarboj
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
 Android ierīcē vari arī pārtraukt: vienkārši sāc runāt, un MI apklust un klausās. Tāpēc mikrofons paliek ieslēgts, līdz tu beidz sarunu. Jebkurā ierīcē vari pieskarties mikrofonam, kamēr MI runā. Tas apklust, un ir tava kārta.
 Ja neviens MI nevar atbildēt, viens no tiem pasaka, kāpēc, un tad atkal ir tava kārta.
-Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
+Pēc īsas pauzes ir MI kārta. “Hm” vai “Vienu mirkli” nozīmē, ka tie tevi dzirdēja un atbilde nāk. Ja gribēji teikt vēl kaut ko, pieskaries mikrofonam. Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
 Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:
@@ -418,7 +418,7 @@ Noņemot lietotni, tavs konts netiek dzēsts. Kontu, kuru nelieto 6 mēnešus, d
 
 # Drošība
 ## Kas nav atļauts
-CollabRater nedrīkst izmantot, lai draudētu vai lai plānotu vai nodarītu kādam ļaunumu. Ziņas tiek pārbaudītas pirms nosūtīšanas. Ja kāda tiek apturēta, lietotne pasaka, kāpēc. Drūmi vai vardarbīgi stāsti ir atļauti, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav.
+CollabRater nedrīkst izmantot, lai draudētu vai lai plānotu vai nodarītu kādam ļaunumu. Ziņas tiek pārbaudītas pirms nosūtīšanas. Ja kāda tiek apturēta, lietotne pasaka, kāpēc. Drūmi vai vardarbīgi stāsti ir atļauti, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav. Balss sarunā ar savu atslēgu pirmais MI saņem tavus vārdus jau pārbaudes laikā.
 Arī katra rakstītā atbilde tiek pārbaudīta, pirms tu to redzi vai dzirdi, tāpēc tas aizņem mirkli ilgāk. Ja pārbaudi nevar veikt, atbilde paliek paslēpta. Pieskaries Pārbaudīt vēlreiz, lai mēģinātu vēl, kamēr lietotne ir atvērta.
 ## Ja tu vai kāds cits ir briesmās
 Zvani uz vietējo ārkārtas palīdzības numuru. CollabRater nav ārkārtas dienests, un neviens neuzrauga katru čatu.
@@ -463,7 +463,7 @@ Atjaunot pirkumus: atgriež plānu, par ko veikalā jau esi samaksājis.
 4. Instalē jaunākos atjauninājumus.
 Atmiņas karte dod vairāk vietas failiem, bet nepalielina darba atmiņu.
 ## MI neatbild
-Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu.
+Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu. Ja tur rakstīts, ka MI vairs nav atrodams, tā uzņēmums to vairs nepiedāvā. Tad izvēlies citu.
 ## Neatnāk e-pasts ar kodu
 Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu mapē. Pagaidi minūti, pirms prasi jaunu kodu. Darbojas tikai pats jaunākais kods.
 ## Mana atslēga netiek pieņemta

@@ -234,7 +234,7 @@
   "rowMessages": "Piiratud tasuta TI-d",
   "rowTime": "Aktiivne vestlusaeg",
   "safety": "Turvalisus",
-  "safetyFailed": "Turvakontroll jäi pooleli, seega midagi ei saadetud. Proovi uuesti.",
+  "safetyFailed": "Turvakontroll jäi pooleli, seega vastust ei ole. Proovi uuesti.",
   "sameAsWrite": "Sama, milles kirjutan",
   "sampleAd": "Näidisreklaam · sinu kohalik rattapood",
   "save": "Salvesta",
@@ -361,7 +361,7 @@
   "setupNoAnswer": "Ükski TI pole veel vastanud. Loe ülalolevat teadet, mine tagasi ja kontrolli võtit või proovi minuti pärast uuesti.",
   "startUsing": "Alusta CollabRateri kasutamist",
   "keyLimit": "Sinu TI-d on praeguseks jõudnud oma ettevõtte piirini. Oota minut ja proovi uuesti või lisa mõne teise TI võti.",
-  "keyFailed": "Sinu võti ei töötanud, seega ei saadetud midagi. Kontrolli seda jaotises Võtmed.",
+  "keyFailed": "Sinu võti ei töötanud, seega vastust ei ole. Kontrolli seda jaotises Võtmed.",
   "freeTip": "Sul on igal nädalal 10 tasuta tundi. Kasuta need ära korraga või umbes 1 tund ja 26 minutit päevas. Kui need otsa saavad, peatub vestlus esmaspäevani, kui sul pole tasulist paketti.",
   "color": "Värv",
   "more": "Veel",
@@ -666,5 +666,7 @@
   "areaAfrica": "Aafrika",
   "areaOceania": "Okeaania",
   "problemUnchecked": "Turvakontrolli ei saanud teha, seetõttu on see vastus peidetud.",
-  "checkAgain": "Kontrolli uuesti"
+  "checkAgain": "Kontrolli uuesti",
+  "problemGone": "{ai} pole enam leitav. Vali teine TI.",
+  "talkFillers": "Hm.;Üks hetk."
 }
