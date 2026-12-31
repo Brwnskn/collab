@@ -63,7 +63,7 @@ test('no sign-in, no turn, someone else’s turn and a used-up turn are all refu
   assert.match(await w.chat(me, undefined), /turn_over/);
   const { turn } = await w.turn(me);
   assert.match(await w.chat(other, turn), /turn_over/);
-  for (let i = 0; i < 32; i++) assert.match(await w.chat(me, turn), /done/);
+  for (let i = 0; i < 40; i++) assert.match(await w.chat(me, turn), /done/);
   assert.match(await w.chat(me, turn), /turn_over/);
   const late = await w.turn(me);
   w.now += 21 * MIN;

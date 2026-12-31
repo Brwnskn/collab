@@ -59,8 +59,8 @@ export function loadConfig(env, { live = false } = {}) {
     selling,
     freeMessagesPerDay: int(env.FREE_MESSAGES_PER_DAY, 20),
     freeSecondsPerWeek: int(env.FREE_HOURS_PER_WEEK, 10) * 3600,
-    // Three AIs, three extra rounds, the watchdog and the safety checks all fit in this.
-    callsPerTurn: 32,
+    // Three AIs, three extra rounds, the watchdog and a check of each of them take 26. The rest is for tools, two for each.
+    callsPerTurn: 40,
     // The stores put this in the address they send their messages to.
     storeNewsKey: env.STORE_NEWS_KEY ?? '',
     // How many purchases are looked at again each hour. Those about to run out come first.
