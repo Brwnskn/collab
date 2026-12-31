@@ -1793,6 +1793,15 @@ class Workspace extends ChangeNotifier {
         else ...['bytes', sha256.convert(f.bytes).toString()],
       ];
 
+  static List<Object?> _messageMark(Message m) =>
+      [m.id, m.text, m.problem, m.accepted, [for (final p in m.proposals) p.toJson()], [for (final f in m.files) _fileMark(f)]];
+
+  /// Nothing is left that a backup could hold. The last backup stays then, because it may be all the user still has.
+  bool get _nothingToSave =>
+      chats.every((c) => c.temporary || (c.messages.isEmpty && c.privates.isEmpty && c.plan.isEmpty && c.title.isEmpty)) &&
+      docs.every((d) => chats.any((c) => c.temporary && c.id == d.chat)) &&
+      projects.isEmpty && bots.isEmpty && vocabulary.isEmpty && scheduled.isEmpty && money.isEmpty;
+
   /// A full SHA-256 fingerprint, rather than a truncated numeric size mark.
   /// JSON preserves field boundaries, so changes in separate attachments
   /// cannot be hidden by concatenating their markers.
@@ -1800,11 +1809,11 @@ class Workspace extends ChangeNotifier {
         for (final c in chats)
           if (!c.temporary && (c.messages.isNotEmpty || c.privates.isNotEmpty || c.plan.isNotEmpty || c.title.isNotEmpty))
             [c.id, c.title, c.project, c.pinned, c.plan,
-              [for (final m in c.messages) [m.id, m.text, [for (final f in m.files) _fileMark(f)]]],
-              {for (final p in c.privates.entries)
-                p.key: [for (final m in p.value) [m.id, m.text, [for (final f in m.files) _fileMark(f)]]]},
+              [for (final m in c.messages) _messageMark(m)],
+              {for (final p in c.privates.entries) p.key: [for (final m in p.value) _messageMark(m)]},
+              [for (final s in c.seats) [s.ai, s.job]], [for (final q in c.quick) q.toJson()], c.team?.toJson(),
             ],
-        [for (final d in docs) [d.id, d.title, d.content]],
+        [for (final d in docs) [d.id, d.title, d.content, d.project]],
         [for (final p in projects) [p.id, p.name, [for (final f in p.files) _fileMark(f)]]],
         [for (final b in bots) b.toJson()],
         vocabulary,
@@ -1818,7 +1827,7 @@ class Workspace extends ChangeNotifier {
   bool remindOfBackup() {
     if (!ready || settings.backupDay == _today) return false;
     final first = settings.backupDay.isEmpty;
-    final due = !first && _backupFingerprint != settings.backupFingerprint;
+    final due = !first && !_nothingToSave && _backupFingerprint != settings.backupFingerprint;
     if (first || due) {
       settings.backupDay = _today;
       changed();
@@ -1863,7 +1872,7 @@ class Workspace extends ChangeNotifier {
   /// At the end of a conversation: makes a backup and hands it to [keep], which returns false where the device can't do this.
   /// Returns false if it could not be saved, for example when the device is full. The last one is still there then.
   Future<bool> backUpItself(Future<bool> Function(String name, String text) keep) async {
-    if (!ready || !backsUpItself || _backingUp) return true;
+    if (!ready || !backsUpItself || _backingUp || _nothingToSave) return true;
     final fingerprint = _backupFingerprint;
     if (fingerprint == settings.autoFingerprint) return true;
     final password = _backupPassword;
@@ -1924,7 +1933,9 @@ class Workspace extends ChangeNotifier {
       return more || grew;
     });
     merge(projects, newProjects, (p) => p.id, (here, there) {
-      final missing = [for (final f in there.files) if (!here.files.any((g) => g.name == f.name && g.bytes.length == f.bytes.length && g.text == f.text)) f];
+      // By what is in them. A changed file comes back beside the one that is here, and nothing is replaced.
+      final known = {for (final g in here.files) jsonEncode(_fileMark(g))};
+      final missing = [for (final f in there.files) if (!known.contains(jsonEncode(_fileMark(f)))) f];
       here.files.addAll(missing);
       return missing.isNotEmpty;
     });

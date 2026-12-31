@@ -78,4 +78,66 @@ void main() {
     final saved = Settings.fromJson(w.settings.toJson());
     expect(saved.backupFingerprint, w.settings.backupFingerprint);
   });
+
+  test('a project file with the same name and size but other content comes back, and nothing comes twice', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true), other = Workspace(Vault(null, MemoryStore()), practice: true);
+    for (final x in [w, other]) {
+      await x.open();
+      addTearDown(x.dispose);
+    }
+    Attachment file(List<int> bytes) => Attachment(name: 'photo.bin', mime: 'application/octet-stream', bytes: Uint8List.fromList(bytes));
+    Attachment note() => Attachment(name: 'note.txt', mime: 'text/plain', bytes: Uint8List.fromList(utf8.encode('ABC')), text: 'ABC');
+    w.projects.add(Project(id: 'p', name: 'Project', files: [file([1, 2, 3]), note()]));
+    other.projects.add(Project(id: 'p', name: 'Project', files: [file([1, 9, 3]), note()]));
+    final backup = await w.backup(null);
+    expect(await other.restoreBackup(backup, ''), greaterThan(0));
+    expect([for (final f in other.projects.single.files) (f.name, f.text ?? f.bytes.join(' '))], [('photo.bin', '1 9 3'), ('note.txt', 'ABC'), ('photo.bin', '1 2 3')]);
+    expect(await other.restoreBackup(backup, ''), 0);
+  });
+
+  test('when everything was deleted, the last automatic backup stays', () async {
+    var now = DateTime(2026, 12, 31, 12);
+    final w = Workspace(Vault(null, MemoryStore()), practice: true, clock: () => now);
+    await w.open();
+    addTearDown(w.dispose);
+    final kept = <String>[];
+    Future<bool> keep(String _, String backup) async {
+      kept.add(backup);
+      return true;
+    }
+
+    w.projects.add(Project(name: 'Project', files: []));
+    w.lockBackups(false);
+    w.backedUp(null);
+    await w.backUpItself(keep);
+    expect(kept, hasLength(1));
+    w.projects.clear();
+    await w.backUpItself(keep);
+    expect(kept, hasLength(1), reason: 'an empty backup must not replace a full one');
+    now = now.add(const Duration(days: 1));
+    expect(w.remindOfBackup(), isFalse);
+  });
+
+  test('accepting an answer and giving an AI a job are something new too', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true);
+    await w.open();
+    addTearDown(w.dispose);
+    final answer = Message(who: 'gpt-oss', name: 'GPT-OSS', text: 'Yes');
+    w.current!.messages.add(answer);
+    w.lockBackups(false);
+    w.backedUp(null);
+    var kept = 0;
+    Future<bool> keep(String _, String __) async {
+      kept++;
+      return true;
+    }
+
+    await w.backUpItself(keep);
+    answer.accepted = true;
+    await w.backUpItself(keep);
+    expect(kept, 2);
+    w.current!.seats.first.job = 'Checks the numbers';
+    await w.backUpItself(keep);
+    expect(kept, 3);
+  });
 }
