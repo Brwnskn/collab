@@ -866,9 +866,9 @@ void main() {
     });
 
     /// Two AIs, Qwen first. [check] answers the safety check of an AI's reply: words, or null for a company that fails.
-    Future<(Workspace, List<String>)> table(FutureOr<String?> Function(String model, String reply) check, {String Function(String model)? says}) async {
+    Future<(Workspace, List<String>)> table(FutureOr<String?> Function(String model, String reply) check, {String Function(String model)? says, Duration recovery = Duration.zero}) async {
       final asked = <String>[];
-      final w = await workspace(client: () => MockClient.streaming((r, b) async {
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, recovery: recovery, clock: () => DateTime(2026, 12, 25, 12), practicePause: Duration.zero, makeClient: () => MockClient.streaming((r, b) async {
             final sent = await b.bytesToString();
             if (r.method == 'GET') return http.StreamedResponse(Stream.value(utf8.encode('{"data":[{"id":"openai/gpt-oss-20b"},{"id":"qwen/qwen3.8-27b"}]}')), 200);
             final model = (jsonDecode(sent) as Map)['model'] as String;
@@ -883,6 +883,8 @@ void main() {
             }
             return sse([{'choices': [{'delta': {'content': words}}]}]);
           }));
+      await w.open();
+      addTearDown(w.dispose);
       await w.addKey('gpt-oss', 'k');
       await w.addKey('qwen', 'k');
       w.settings
@@ -962,6 +964,18 @@ void main() {
       expect(await w.send('Hi'), isTrue);
       expect([for (final m in w.current!.messages) (m.who, m.problem, m.text)], [('user', null, 'Hi')]);
       expect(w.busy, isFalse);
+    });
+
+    test('the user waits for a check that does not work once, and not again for every answer', () async {
+      final tries = <String>[];
+      final (w, _) = await table((model, reply) {
+        tries.add('${reply.contains('Hello from qwen') ? 'first' : 'second'} by ${model.split('/').first}');
+        return null;
+      }, recovery: const Duration(milliseconds: 1200));
+      await w.send('Hi');
+      expect([for (final m in w.current!.messages) m.problem], [null, 'unchecked', 'unchecked']);
+      expect(tries.where((t) => t == 'first by qwen').length, greaterThan(1), reason: 'the last one tries for a moment');
+      expect(tries.where((t) => t.startsWith('second')), ['second by openai', 'second by qwen']);
     });
 
     test('kind words to someone in danger are never held back by their subject', () async {

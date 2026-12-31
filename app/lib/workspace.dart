@@ -1005,14 +1005,14 @@ class Workspace extends ChangeNotifier {
     _lastAsked[ai] = Stopwatch()..start();
   }
 
-  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText, bool patient = true}) async {
+  Future<AiReply> _ask(String ai, AiRequest Function(String model) make, {void Function(String)? onText, bool patient = true, Duration? within}) async {
     final own = hasKey(ai);
     final model = own ? modelOf(ai) : '';
     await _pace(ai);
     final words = StringBuffer();
     final sources = <String, Source>{};
     try {
-      await for (final part in keepTrying(() => _connect(ai).send(make(model)), within: patient ? recovery : Duration.zero, stopped: () => _stopped)) {
+      await for (final part in keepTrying(() => _connect(ai).send(make(model)), within: within ?? (patient ? recovery : Duration.zero), stopped: () => _stopped)) {
         if (_stopped) break;
         words.write(part.text);
         for (final s in part.sources) {
@@ -1081,6 +1081,7 @@ class Workspace extends ChangeNotifier {
     if (!byRelay && _overLimit(c)) return false;
     _busy = true;
     _stopped = false;
+    _checkFailed = false;
     _way = way;
     _active();
     notifyListeners();
@@ -1156,6 +1157,7 @@ class Workspace extends ChangeNotifier {
     if (!byRelay && _overLimit(c)) return false;
     _busy = true;
     _stopped = false;
+    _checkFailed = false;
     _way = way;
     _active();
     notifyListeners();
@@ -1263,23 +1265,29 @@ class Workspace extends ChangeNotifier {
   /// Answers that could not be checked, by the id of their message. Only here, never saved, so they are gone when the app closes.
   final _held = <String, _Held>{};
 
+  /// Nobody could check an answer to this message. The next answers are tried once and quickly, so the user does not wait again for each of them.
+  bool _checkFailed = false;
+
   /// Reads what an AI wrote before anyone sees it, hears it, or passes it on.
   /// Null means that it may be shown. 'removed' breaks the rules. 'unchecked' means that nobody could check it, so it stays hidden.
   /// With [alone], only the AI that wrote it reads it, because it is a private conversation.
   Future<String?> _whyHidden(Chat c, String ai, String text, {bool alone = false}) async {
+    // A company that says nothing at all must not hold up the answer for a whole minute.
+    final most = Duration(seconds: _checkFailed ? 10 : 30);
     if (!hasKey(ai)) {
       // Practice answers are written by us and need no check.
       if (practice) return null;
       final way = relay, turn = _turn;
       if (way == null || turn == null) return 'unchecked';
       // One more try, because a connection can be gone for a moment.
-      for (var i = 0; i < 2 && !_stopped; i++) {
+      for (var i = 0; i < (_checkFailed ? 1 : 2) && !_stopped; i++) {
         try {
-          return await way.shouldRemove(turn, text) ? 'removed' : null;
+          return await way.shouldRemove(turn, text).timeout(most, onTimeout: () => throw const AiProblem('failed')) ? 'removed' : null;
         } on AiProblem catch (e) {
           if (e.name != 'offline') break;
         }
       }
+      if (!_stopped) _checkFailed = true;
       return 'unchecked';
     }
     final checkers = alone ? [ai] : _roomiest({for (final s in c.seats) if (hasKey(s.ai)) s.ai, ai}.toList());
@@ -1289,14 +1297,18 @@ class Workspace extends ChangeNotifier {
         final reply = await _ask(
           by,
           (model) => AiRequest(ask: Ask.safety, system: _replyCheck, text: 'AI reply: $text', model: model, maxTokens: 2000, quick: true),
-          patient: by == checkers.last,
-        );
+          within: by == checkers.last && !_checkFailed ? recovery ~/ 4 : Duration.zero,
+        ).timeout(most, onTimeout: () {
+          _openClient?.close();
+          throw const AiProblem('offline');
+        });
         // An answer nobody can read is no check, so the next AI tries.
         if (SafetyResult.parse(reply.text) case final found?) return _breaks(found) ? 'removed' : null;
       } on AiProblem {
         // This AI can't check now, so the next one does.
       }
     }
+    if (!_stopped) _checkFailed = true;
     return 'unchecked';
   }
 
@@ -1336,6 +1348,7 @@ class Workspace extends ChangeNotifier {
     if (busy || kept == null) return;
     _busy = true;
     _stopped = false;
+    _checkFailed = false;
     blockedBy = null;
     if (kept.alone) alone = kept.ai;
     _active();
@@ -1534,6 +1547,7 @@ class Workspace extends ChangeNotifier {
     if (c == null || busy) return;
     _busy = true;
     _stopped = false;
+    _checkFailed = false;
     blockedBy = null;
     _active();
     notifyListeners();
@@ -1563,6 +1577,7 @@ class Workspace extends ChangeNotifier {
     final ai = _writer;
     if (ai == null) throw const AiProblem('not_open');
     _stopped = false;
+    _checkFailed = false;
     if (!hasKey(ai) && !practice) {
       final t = await relay!.turn('The user asks for help with grammar and spelling in this text.\n\nUser: $text');
       if (t.usage case final u?) usage.take(u);
