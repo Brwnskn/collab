@@ -2,7 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
-- DRAFT: files in a backup are compared by what is in them (SHA-256), written by ChatGPT. Claude's corrections: an empty backup never replaces the last one, a project file with the same name and size but other content comes back, and accepted answers, jobs and teams count as something new. NOT run in the app yet.
+- DRAFT: files in a backup are compared by what is in them (SHA-256), written by ChatGPT. Claude's corrections: an empty backup never replaces the last one, a project file with the same name and size but other content comes back, and accepted answers, jobs and teams count as something new, also before the first message. The same file twice in a backup comes back once (both found by ChatGPT). NOT run in the app yet.
 - DRAFT, after ChatGPT's third check: the keys from Microsoft belong to one account in one workspace, not to the whole app, and a new key is saved after every step. NOT run in the app yet.
 - DRAFT: Outlook, Hotmail and work email from Microsoft. The user signs in on Microsoft's own page with a short code (app/lib/mail_microsoft.dart). It needs the number that B² gets when it registers with Microsoft; without it the button is not there. Carl decided Dec 31 that email reading goes in with Outlook and Hotmail. NOT run in the app yet, and not tried with Microsoft.
 - DRAFT, after ChatGPT's second check: a backup now brings back what is scheduled and the finances (they were saved, and never came back; this mistake is also in regions at 6b7207f), changes in them count as something new, and an answer goes to the Reply-To address. NOT run in the app yet.
