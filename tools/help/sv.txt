@@ -37,12 +37,12 @@ Alla rättningar kommer samtidigt, efter testveckan.
 3. Öppna CollabRater. Startsidan visas medan appen laddas, sedan kan du logga in.
 CollabRater fungerar på Windows och på Android 9 eller senare.
 ## Skapa ditt konto
-1. Välj Skapa konto.
-2. Välj månaden och året då du föddes, markera rutan som säger att du är 18 år eller äldre och tryck på Fortsätt. Ditt födelsedatum sparas inte.
+1. Skriv din e-postadress. Vi skickar dig en kod med 6 siffror.
+2. Välj månaden och året då du föddes, markera rutan som säger att du är 18 år eller äldre och tryck på Skapa konto. Ditt födelsedatum sparas inte.
 3. Läs säkerhetsinformationen och godkänn den.
-4. Skriv din e-postadress. Vi skickar dig en kod med 6 siffror.
-5. Skriv koden. Den gäller i 10 minuter.
-6. Läs användarvillkoren och integritetsförklaringen, markera rutan och tryck på Godkänn och fortsätt. Vill du läsa dem igen senare öppnar du Inställningar och letar upp Säkerhet.
+4. Skriv koden. Den gäller i 10 minuter.
+5. Läs användarvillkoren och integritetsförklaringen, markera rutan och tryck på Godkänn och fortsätt. Vill du läsa dem igen senare öppnar du Inställningar och letar upp Säkerhet.
+6. En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.
 Du behöver inte komma ihåg något lösenord. Dagar med mycket tryck kan nya personer få vänta på sin tur. Vi mejlar dig när det är din.
 ## Logga in på en annan enhet
 Installera CollabRater där, välj Jag har redan ett konto och skriv samma e-postadress. Ditt abonnemang följer med dig. Dina chattar och dokument gör det inte, för de stannar på enheten där du skapade dem. Vill du flytta dem använder du Säkerhetskopiera på den gamla enheten och Återställ på den nya.

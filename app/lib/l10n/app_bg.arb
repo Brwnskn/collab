@@ -695,5 +695,6 @@
   "mailCodeOpen": "Отвори страницата на Microsoft",
   "mailImapOff": "Microsoft не отваря пощата ти? В outlook.com отвори Настройки, Поща, Препращане и IMAP и включи IMAP. После опитай отново.",
   "mailMicrosoftNo": "Microsoft не те вписа. Моля, влез там отново.",
-  "mailMicrosoftPrivate": "При Microsoft влизаш на собствената страница на Microsoft и CollabRater никога не вижда паролата ти."
+  "mailMicrosoftPrivate": "При Microsoft влизаш на собствената страница на Microsoft и CollabRater никога не вижда паролата ти.",
+  "setupOne": "Един безплатен ключ стига за начало. Избери ИИ, следвай стъпките и после задай първия си въпрос."
 }

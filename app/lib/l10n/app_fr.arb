@@ -695,5 +695,6 @@
   "mailCodeOpen": "Ouvrir la page de Microsoft",
   "mailImapOff": "Microsoft n’ouvre pas ta boîte ? Sur outlook.com, ouvre Paramètres, Courrier, Transfert et IMAP, puis active IMAP. Réessaie ensuite.",
   "mailMicrosoftNo": "Microsoft ne t’a pas connecté. Connecte-toi là-bas à nouveau.",
-  "mailMicrosoftPrivate": "Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe."
+  "mailMicrosoftPrivate": "Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.",
+  "setupOne": "Une clé gratuite suffit pour commencer. Choisis une IA, suis les étapes, puis pose ta première question."
 }

@@ -56,7 +56,7 @@ Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 | F45 | New words are only in English and German | FIXED, NOT READ BY FLUENT READERS. 33 of 33 in full. |
 | F49 | Answers are spoken by Google's voice on most Android devices | WRITTEN. The user's Mistral key speaks, in 9 languages. The device's voice does the other 24, and speaks without a Mistral key. Not tried for real. |
 | F50 | CollabRater has no voice engine that needs no other company | OPEN. |
-| F46 | Sign-up feels long | OPEN. |
+| F46 | Sign-up feels long | WRITTEN AS A DRAFT, branch draft-4-signup, Dec 31, 2026. 12 pages before the first chat became 7. Tests written, not run in the app yet. |
 | F47 | New AIs have no faces | OPEN. |
 | F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
 

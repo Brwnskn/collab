@@ -37,12 +37,12 @@ Kaikki korjaukset tulevat kerralla testiviikon jälkeen.
 3. Avaa CollabRater. Aloitussivu näkyy latauksen ajan, ja sen jälkeen voit kirjautua sisään.
 CollabRater toimii Windowsissa ja Android 9:ssä tai uudemmassa.
 ## Luo tili
-1. Valitse Luo tili.
-2. Valitse syntymäkuukautesi ja -vuotesi, rastita ruutu, jossa sanotaan, että olet vähintään 18-vuotias, ja napauta Jatka. Syntymäaikaasi ei tallenneta.
+1. Kirjoita sähköpostiosoitteesi. Lähetämme sinulle 6-numeroisen koodin.
+2. Valitse syntymäkuukautesi ja -vuotesi, rastita ruutu, jossa sanotaan, että olet vähintään 18-vuotias, ja napauta Luo tili. Syntymäaikaasi ei tallenneta.
 3. Lue turvallisuusilmoitus ja hyväksy se.
-4. Kirjoita sähköpostiosoitteesi. Lähetämme sinulle 6-numeroisen koodin.
-5. Kirjoita koodi. Se on voimassa 10 minuuttia.
-6. Lue käyttöehdot ja tietosuojaseloste, rastita ruutu ja napauta Hyväksy ja jatka. Jos haluat lukea ne myöhemmin uudelleen, avaa Asetukset ja etsi Turvallisuus.
+4. Kirjoita koodi. Se on voimassa 10 minuuttia.
+5. Lue käyttöehdot ja tietosuojaseloste, rastita ruutu ja napauta Hyväksy ja jatka. Jos haluat lukea ne myöhemmin uudelleen, avaa Asetukset ja etsi Turvallisuus.
+6. Yksi ilmainen avain riittää alkuun. Valitse tekoäly, seuraa vaiheita ja kysy sitten ensimmäinen kysymyksesi.
 Muistettavaa salasanaa ei ole. Vilkkaina päivinä uudet käyttäjät voivat joutua odottamaan vuoroaan. Lähetämme sinulle sähköpostia, kun on sinun vuorosi.
 ## Kirjaudu toisella laitteella
 Asenna CollabRater sinne, valitse Minulla on jo tili ja kirjoita sama sähköpostiosoite. Tilauksesi tulee mukana. Keskustelusi ja asiakirjasi eivät tule, koska ne pysyvät laitteella, jolla ne on tehty. Siirrä ne valitsemalla vanhalla laitteella Varmuuskopioi ja uudella Palauta.

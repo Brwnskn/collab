@@ -37,12 +37,12 @@ Všechny opravy přijdou najednou po testovacím týdnu.
 3. Otevři CollabRater. Během načítání se ukáže úvodní stránka a pak se můžeš přihlásit.
 CollabRater funguje ve Windows a na Androidu 9 nebo novějším.
 ## Vytvoření účtu
-1. Zvol Vytvořit účet.
-2. Vyber měsíc a rok svého narození, zaškrtni políčko, že je ti 18 nebo víc let, a klepni na Pokračovat. Datum narození se neukládá.
+1. Napiš svůj e-mail. Pošleme ti šestimístný kód.
+2. Vyber měsíc a rok svého narození, zaškrtni políčko, že je ti 18 nebo víc let, a klepni na Vytvořit účet. Datum narození se neukládá.
 3. Přečti si bezpečnostní upozornění a odsouhlas ho.
-4. Napiš svůj e-mail. Pošleme ti šestimístný kód.
-5. Zadej kód. Platí 10 minut.
-6. Přečti si podmínky používání a prohlášení o ochraně soukromí, zaškrtni políčko a klepni na Souhlasím a pokračovat. Když si je budeš chtít později přečíst znovu, otevři Nastavení a najdi Bezpečnost.
+4. Zadej kód. Platí 10 minut.
+5. Přečti si podmínky používání a prohlášení o ochraně soukromí, zaškrtni políčko a klepni na Souhlasím a pokračovat. Když si je budeš chtít později přečíst znovu, otevři Nastavení a najdi Bezpečnost.
+6. Na začátek stačí jeden klíč zdarma. Vyber AI, postupuj podle kroků a pak polož svou první otázku.
 Žádné heslo si pamatovat nemusíš. V rušných dnech mohou noví lidé čekat, až na ně přijde řada. Až přijde na tebe, pošleme ti e-mail.
 ## Přihlášení na jiném zařízení
 Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj tarif jde s tebou. Tvoje chaty a dokumenty ne, protože zůstávají na zařízení, kde vznikly. Chceš-li je přenést, použij Zálohovat na starém zařízení a Obnovit na novém.

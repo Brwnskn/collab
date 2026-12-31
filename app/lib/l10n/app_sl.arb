@@ -695,5 +695,6 @@
   "mailCodeOpen": "Odpri Microsoftovo stran",
   "mailImapOff": "Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.",
   "mailMicrosoftNo": "Microsoft te ni prijavil. Prosimo, prijavi se tam znova.",
-  "mailMicrosoftPrivate": "Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla."
+  "mailMicrosoftPrivate": "Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.",
+  "setupOne": "Za začetek zadostuje en brezplačen ključ. Izberi UI, sledi korakom in nato postavi svoje prvo vprašanje."
 }

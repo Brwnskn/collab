@@ -695,5 +695,6 @@
   "mailCodeOpen": "Åbn Microsofts side",
   "mailImapOff": "Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.",
   "mailMicrosoftNo": "Microsoft loggede dig ikke ind. Log ind der igen.",
-  "mailMicrosoftPrivate": "Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode."
+  "mailMicrosoftPrivate": "Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.",
+  "setupOne": "Én gratis nøgle er nok til at begynde. Vælg en AI, følg trinnene, og stil så dit første spørgsmål."
 }

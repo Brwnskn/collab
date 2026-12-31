@@ -1,3 +1,5 @@
+import 'dart:ui' show PlatformDispatcher;
+
 import 'package:flutter/material.dart';
 
 import 'ai.dart';
@@ -9,8 +11,8 @@ import 'session.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
-/// The first thing a new user does: a short lesson on keys, then the settings, the keys, the team and a real
-/// question. Nobody reaches the chat before an AI has really answered.
+/// The first thing a new user does: a key for one AI, then a real question. Nobody reaches the chat before an AI has really answered.
+/// The look of the app and the team are in Settings and under Choose your AIs. The app takes over what it knows already.
 class SetupPage extends StatefulWidget {
   const SetupPage({super.key, required this.session, required this.w, required this.logo});
   final Session session;
@@ -21,7 +23,7 @@ class SetupPage extends StatefulWidget {
 }
 
 class _SetupPageState extends State<SetupPage> {
-  static const _steps = 5;
+  static const _steps = 2;
   int _at = 0;
   final _question = TextEditingController();
   final _scroll = ScrollController();
@@ -33,6 +35,14 @@ class _SetupPageState extends State<SetupPage> {
     super.initState();
     // The trial needs an empty chat, so old answers never count as a working key.
     if (w.current!.messages.isNotEmpty) w.newChat(notify: false);
+    // The server knows the region from the sign-in, and the user can change it. A practice copy has no server, so there the device
+    // is only believed when it says the United States. Otherwise the user chooses.
+    final known = !w.practice ? w.region : PlatformDispatcher.instance.locale.countryCode == 'US' ? 'us' : '';
+    if (w.settings.place.isEmpty && const {'us', 'eu', 'sea', 'other'}.contains(known)) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && w.settings.place.isEmpty) w.setPlace(known);
+      });
+    }
   }
 
   @override
@@ -44,7 +54,7 @@ class _SetupPageState extends State<SetupPage> {
 
   void _go(int to) {
     if (w.busy) return;
-    if (to == 3) w.seatKeyed();
+    if (to == 1) w.seatKeyed();
     setState(() => _at = to);
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
@@ -101,15 +111,15 @@ class _SetupPageState extends State<SetupPage> {
                         Semantics(
                           header: true,
                           child: Text(
-                            [t.setupLesson, t.setupLook, t.setupKeys, t.setupTeam, t.setupTry][_at],
+                            [t.setupLesson, t.setupTry][_at],
                             style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold),
                           ),
                         ),
-                        ...switch (_at) { 0 => _lesson(t), 1 => _look(t), 2 => _keys(t), 3 => _team(t), _ => _tryIt(t) },
-                        if (_at < 4)
+                        ...switch (_at) { 0 => _keys(t), _ => _tryIt(t) },
+                        if (_at < 1)
                           FilledButton(
                             key: const Key('setupNext'),
-                            onPressed: (_at == 1 && w.settings.place.isEmpty) || (_at == 2 && !w.hasAnyKey) ? null : () => _go(_at + 1),
+                            onPressed: w.settings.place.isEmpty || !w.hasAnyKey ? null : () => _go(_at + 1),
                             child: Text(t.next),
                           ),
                         if (_at > 0) OutlinedButton(onPressed: w.busy ? null : () => _go(_at - 1), child: Text(t.back)),
@@ -123,26 +133,6 @@ class _SetupPageState extends State<SetupPage> {
         },
       );
 
-  List<Widget> _lesson(T t) => [
-        Text(t.keyNeeded),
-        Text(t.keyWhat),
-        Note(t.keyDuty, icon: Icons.key),
-      ];
-
-  List<Widget> _look(T t) => [
-        _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
-            {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,
-            key: const Key('place'), note: t.setupPlaceNote),
-        _pick(t.language, widget.session.locale == null ? '' : codeOf(widget.session.locale!), {'': t.sameAsDevice, ...appLanguages},
-            (v) => widget.session.setLanguage(v.isEmpty ? null : v)),
-        _pick(t.lightDark, widget.session.theme,
-            {ThemeMode.system: t.sameAsDevice, ThemeMode.light: t.light, ThemeMode.dark: t.dark}, widget.session.setTheme),
-        _pick(t.textSize, w.settings.textSize, {1.0: t.normal, 1.2: t.large, 1.45: t.veryLarge}, (v) {
-          w.settings.textSize = v;
-          w.changed();
-        }),
-      ];
-
   Widget _pick<V>(String label, V? value, Map<V, String> options, ValueChanged<V> on, {Key? key, String? note}) =>
       DropdownButtonFormField<V>(
         key: key,
@@ -154,19 +144,31 @@ class _SetupPageState extends State<SetupPage> {
       );
 
   List<Widget> _keys(T t) => [
-        Text(t.setupKeysBody),
+        Text(t.keyWhat),
+        Note(t.setupOne, icon: Icons.key),
+        _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
+            {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,
+            key: ValueKey('place-${w.settings.place}'), note: t.setupPlaceNote),
         Text(t.aisDiffer, style: const TextStyle(fontWeight: FontWeight.bold)),
-        Text(t.aisDifferBody),
-        Text(t.aisCare, style: soft(context)),
-        // The same two lists as under Choose your AIs, by region.
-        for (final free in [true, false]) ...[
-          heading(context, free ? t.freeKeys : t.paidKeys),
-          for (final MapEntry(key: area, value: ais) in w.byRegion(free: free, all: true).entries) ...[
-            AreaBand(area, ais.length),
-            for (final a in ais) _key(t, a, free: free),
-          ],
-        ],
+        Text('${t.aisDifferBody} ${t.aisCare}'),
+        // The same two lists as under Choose your AIs, by region. The paid ones open with a tap, because nobody needs them to begin.
+        heading(context, t.freeKeys),
+        ..._list(t, free: true),
+        ExpansionTile(
+          key: const Key('paidList'),
+          tilePadding: EdgeInsets.zero,
+          title: Text(t.paidKeys, style: const TextStyle(fontWeight: FontWeight.bold)),
+          children: _list(t, free: false),
+        ),
+        Text(t.keyDuty, style: soft(context)),
         if (!w.hasAnyKey) Text(t.needKeyFirst, style: soft(context)),
+      ];
+
+  List<Widget> _list(T t, {required bool free}) => [
+        for (final MapEntry(key: area, value: ais) in w.byRegion(free: free, all: true).entries) ...[
+          AreaBand(area, ais.length),
+          for (final a in ais) _key(t, a, free: free),
+        ],
       ];
 
   Widget _key(T t, AiInfo a, {required bool free}) {
@@ -191,24 +193,6 @@ class _SetupPageState extends State<SetupPage> {
         ]),
       ),
     );
-  }
-
-  List<Widget> _team(T t) {
-    final c = w.current!;
-    return [
-      Text(t.setupTeamBody),
-      AiPicker(w),
-      for (final s in c.seats)
-        TextFormField(
-          key: ValueKey('setup-job-${s.ai}'),
-          initialValue: s.job,
-          decoration: InputDecoration(labelText: '${aiById(s.ai).name}: ${t.worksOn}'),
-          onChanged: (v) {
-            s.job = v;
-            w.changed();
-          },
-        ),
-    ];
   }
 
   List<Widget> _tryIt(T t) {

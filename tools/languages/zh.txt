@@ -708,3 +708,4 @@
 717|Microsoft 没有打开你的收件箱？请在 outlook.com 打开设置、邮件、转发和 IMAP，并开启 IMAP。然后重试。
 718|Microsoft 未能让你登录。请在那里重新登录。
 719|使用 Microsoft 时，你在 Microsoft 自己的页面上登录，CollabRater 永远看不到你的密码。
+720|一个免费密钥就足够开始使用。选择一个 AI，按步骤操作，然后提出你的第一个问题。

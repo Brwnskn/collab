@@ -695,5 +695,6 @@
   "mailCodeOpen": "فتح صفحة Microsoft",
   "mailImapOff": "ألا تفتح Microsoft صندوق بريدك؟ في outlook.com افتح الإعدادات ثم البريد ثم إعادة التوجيه وIMAP، وشغّل IMAP. ثم حاول مجددًا.",
   "mailMicrosoftNo": "لم تسجّل Microsoft دخولك. يرجى تسجيل الدخول هناك مرة أخرى.",
-  "mailMicrosoftPrivate": "مع Microsoft تسجّل الدخول في صفحة Microsoft نفسها، ولا يرى CollabRater كلمة مرورك أبدًا."
+  "mailMicrosoftPrivate": "مع Microsoft تسجّل الدخول في صفحة Microsoft نفسها، ولا يرى CollabRater كلمة مرورك أبدًا.",
+  "setupOne": "يكفي مفتاح مجاني واحد للبدء. اختر ذكاءً اصطناعيًا، واتبع الخطوات، ثم اطرح سؤالك الأول."
 }

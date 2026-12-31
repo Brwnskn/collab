@@ -695,5 +695,6 @@
   "mailCodeOpen": "A Microsoft oldalának megnyitása",
   "mailImapOff": "A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.",
   "mailMicrosoftNo": "A Microsoft nem jelentkeztetett be. Kérjük, jelentkezz be ott újra.",
-  "mailMicrosoftPrivate": "A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat."
+  "mailMicrosoftPrivate": "A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.",
+  "setupOne": "Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed."
 }

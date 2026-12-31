@@ -695,5 +695,6 @@
   "mailCodeOpen": "Oscail leathanach Microsoft",
   "mailImapOff": "Nach n-osclaíonn Microsoft do bhosca isteach? Ar outlook.com, oscail Socruithe, Ríomhphost, Cur ar aghaidh agus IMAP, agus cuir IMAP ar siúl. Ansin bain triail eile as.",
   "mailMicrosoftNo": "Níor shínigh Microsoft isteach thú. Sínigh isteach ansin arís, le do thoil.",
-  "mailMicrosoftPrivate": "Le Microsoft, síníonn tú isteach ar leathanach Microsoft féin, agus ní fheiceann CollabRater do phasfhocal riamh."
+  "mailMicrosoftPrivate": "Le Microsoft, síníonn tú isteach ar leathanach Microsoft féin, agus ní fheiceann CollabRater do phasfhocal riamh.",
+  "setupOne": "Is leor eochair amháin saor in aisce le tosú. Roghnaigh IS, lean na céimeanna, agus cuir do chéad cheist ansin."
 }

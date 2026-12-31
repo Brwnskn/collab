@@ -208,13 +208,15 @@ Future<void> online(WidgetTester tester) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> enterBirth(WidgetTester tester, String year) async {
+Future<void> enterStart(WidgetTester tester, String year, {String email = 'carl@example.com'}) async {
+  await tester.enterText(find.byKey(const Key('email')), email);
   await tap(tester, find.byKey(const Key('month')));
   await tester.tap(find.text('May').last);
   await tester.pumpAndSettle();
   await tester.enterText(find.byKey(const Key('year')), year);
+  expect(tester.widget<FilledButton>(find.byKey(const Key('create'))).onPressed, isNull, reason: 'the box for adults is not ticked yet');
   await tap(tester, find.byKey(const Key('adult')));
-  await tap(tester, find.text('Continue'));
+  await tap(tester, find.byKey(const Key('create')));
 }
 
 http.StreamedResponse sse(List<Object> events) => http.StreamedResponse(
@@ -224,20 +226,22 @@ void main() {
   group('signing in', () {
     testWidgets('an adult signs up, reaches the chat, signs out and back in, and deletes the account', (tester) async {
       final world = await open(tester);
-      await tap(tester, find.text('Create account'));
-      await enterBirth(tester, '1965');
+      await enterStart(tester, '1965', email: 'no address');
+      expect(find.textContaining('may not use CollabRater to threaten'), findsNothing, reason: 'the address is wrong');
+      await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+      await tap(tester, find.byKey(const Key('create')));
       expect(find.textContaining('may not use CollabRater to threaten'), findsOneWidget);
       expect(find.textContaining('a service provider, not an AI company'), findsOneWidget);
       await tap(tester, find.text('I agree'));
-      expect(find.byKey(const Key('email')), findsOneWidget, reason: 'no card is asked for');
+      expect(find.byKey(const Key('code')), findsOneWidget, reason: 'no card is asked for, and the email only once');
       for (final again in [false, true]) {
         if (again) {
           await world.session.signOut();
           await tester.pumpAndSettle();
           await tap(tester, find.text('I already have an account'));
+          await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+          await tap(tester, find.text('Send my code'));
         }
-        await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
-        await tap(tester, find.text('Send my code'));
         await tester.enterText(find.byKey(const Key('code')), world.session.api.practiceCode!);
         await tap(tester, find.text('Sign in'));
         if (!again) {
@@ -267,11 +271,10 @@ void main() {
 
     testWidgets('someone under 18 is refused and cannot change the date', (tester) async {
       final world = await open(tester);
-      await tap(tester, find.text('Create account'));
-      await enterBirth(tester, '2012');
+      await enterStart(tester, '2012');
       expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
       await tester.enterText(find.byKey(const Key('year')), '1980');
-      await tap(tester, find.text('Continue'));
+      await tap(tester, find.byKey(const Key('create')));
       expect(find.textContaining('for adults 18 and over. You can’t'), findsOneWidget);
       await close(tester, world);
     });
@@ -1549,17 +1552,13 @@ void main() {
         }
       }
 
-      expect(find.textContaining('can’t run without a key'), findsOneWidget);
-      await everyLanguage('lesson');
-      await tap(tester, find.byKey(const Key('setupNext')));
-      expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull);
-      await everyLanguage('look');
-      await tap(tester, find.byKey(const Key('place')));
-      await tester.tap(find.text('United States').last);
-      await tester.pumpAndSettle();
-      await tap(tester, find.byKey(const Key('setupNext')));
+      expect(find.text('Step 1 of 2'), findsOneWidget);
+      expect(find.textContaining('One free key is enough to start'), findsOneWidget);
+      expect(w.settings.place, 'us', reason: 'the app takes over what it knows');
       expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull, reason: 'no key, no going on');
       await everyLanguage('keys');
+      expect(find.byKey(const Key('get-mistral-small')), findsNothing, reason: 'the paid ones open with a tap');
+      await tap(tester, find.byKey(const Key('paidList')));
       for (final ai in ['gemini', 'gpt-oss', 'mistral-small']) {
         await tap(tester, find.byKey(Key('get-$ai')));
         if (ai == 'gemini') {
@@ -1576,8 +1575,6 @@ void main() {
       }
       await tap(tester, find.byKey(const Key('setupNext')));
       expect(w.current!.seats.map((s) => s.ai), ['gemini', 'gpt-oss', 'mistral-small']);
-      await everyLanguage('team');
-      await tap(tester, find.byKey(const Key('setupNext')));
       expect(find.byKey(const Key('setupDone')), findsNothing, reason: 'nobody goes on before an AI has answered');
       await everyLanguage('try');
       await tester.ensureVisible(find.byKey(const Key('tryIt')));

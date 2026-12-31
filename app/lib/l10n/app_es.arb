@@ -695,5 +695,6 @@
   "mailCodeOpen": "Abrir la página de Microsoft",
   "mailImapOff": "¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.",
   "mailMicrosoftNo": "Microsoft no inició tu sesión. Vuelve a iniciar sesión allí.",
-  "mailMicrosoftPrivate": "Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña."
+  "mailMicrosoftPrivate": "Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.",
+  "setupOne": "Una clave gratis basta para empezar. Elige una IA, sigue los pasos y haz tu primera pregunta."
 }

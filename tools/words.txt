@@ -640,3 +640,4 @@ mailCodeOpen|Open Microsoft’s page|Seite von Microsoft öffnen
 mailImapOff|Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.|Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.
 mailMicrosoftNo|Microsoft did not sign you in. Please sign in there again.|Microsoft hat dich nicht angemeldet. Bitte melde dich dort noch einmal an.
 mailMicrosoftPrivate|With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.|Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
+setupOne|One free key is enough to start. Pick an AI, follow the steps, then ask your first question.|Ein kostenloser Schlüssel reicht für den Anfang. Wähle eine KI, folge den Schritten und stelle dann deine erste Frage.

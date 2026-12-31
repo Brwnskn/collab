@@ -695,5 +695,6 @@
   "mailCodeOpen": "Deschide pagina Microsoft",
   "mailImapOff": "Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.",
   "mailMicrosoftNo": "Microsoft nu te-a conectat. Conectează-te acolo din nou.",
-  "mailMicrosoftPrivate": "Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola."
+  "mailMicrosoftPrivate": "Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.",
+  "setupOne": "O cheie gratuită ajunge pentru început. Alege o IA, urmează pașii, apoi pune prima ta întrebare."
 }

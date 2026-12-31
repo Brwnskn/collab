@@ -695,5 +695,6 @@
   "mailCodeOpen": "Ava Microsofti leht",
   "mailImapOff": "Kas Microsoft ei ava sinu postkasti? Ava outlook.com-is Sätted, Meil, Edasisaatmine ja IMAP ning lülita IMAP sisse. Siis proovi uuesti.",
   "mailMicrosoftNo": "Microsoft ei loginud sind sisse. Palun logi seal uuesti sisse.",
-  "mailMicrosoftPrivate": "Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi."
+  "mailMicrosoftPrivate": "Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.",
+  "setupOne": "Alustamiseks piisab ühest tasuta võtmest. Vali TI, järgi samme ja esita siis oma esimene küsimus."
 }

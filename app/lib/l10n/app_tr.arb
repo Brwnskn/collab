@@ -695,5 +695,6 @@
   "mailCodeOpen": "Microsoft’un sayfasını aç",
   "mailImapOff": "Microsoft gelen kutunu açmıyor mu? outlook.com’da Ayarlar, Posta, İletme ve IMAP’i aç ve IMAP’i etkinleştir. Sonra yeniden dene.",
   "mailMicrosoftNo": "Microsoft oturumunu açmadı. Lütfen orada yeniden oturum aç.",
-  "mailMicrosoftPrivate": "Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez."
+  "mailMicrosoftPrivate": "Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.",
+  "setupOne": "Başlamak için bir ücretsiz anahtar yeter. Bir yapay zekâ seç, adımları izle, sonra ilk sorunu sor."
 }

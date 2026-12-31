@@ -695,5 +695,6 @@
   "mailCodeOpen": "Otvori Microsoftovu stranicu",
   "mailImapOff": "Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.",
   "mailMicrosoftNo": "Microsoft te nije prijavio. Prijavi se ondje ponovno.",
-  "mailMicrosoftPrivate": "Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku."
+  "mailMicrosoftPrivate": "Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.",
+  "setupOne": "Jedan besplatan ključ dovoljan je za početak. Odaberi AI, slijedi korake i zatim postavi svoje prvo pitanje."
 }

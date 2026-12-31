@@ -37,12 +37,12 @@ Wszystkie poprawki pojawią się razem po tygodniu testów.
 3. Otwórz CollabRater. Podczas ładowania widać stronę startową, a potem możesz się zalogować.
 CollabRater działa w systemie Windows oraz na Androidzie 9 i nowszym.
 ## Zakładanie konta
-1. Wybierz Utwórz konto.
-2. Wybierz miesiąc i rok urodzenia, zaznacz pole mówiące, że masz co najmniej 18 lat, i dotknij Dalej. Twoja data urodzenia nie jest zapisywana.
+1. Wpisz swój e-mail. Wyślemy ci 6-cyfrowy kod.
+2. Wybierz miesiąc i rok urodzenia, zaznacz pole mówiące, że masz co najmniej 18 lat, i dotknij Utwórz konto. Twoja data urodzenia nie jest zapisywana.
 3. Przeczytaj informację o bezpieczeństwie i ją zaakceptuj.
-4. Wpisz swój e-mail. Wyślemy ci 6-cyfrowy kod.
-5. Wpisz kod. Działa przez 10 minut.
-6. Przeczytaj warunki korzystania i oświadczenie o prywatności, zaznacz pole i dotknij Zgadzam się i kontynuuję. Aby przeczytać je później jeszcze raz, otwórz Ustawienia i znajdź Bezpieczeństwo.
+4. Wpisz kod. Działa przez 10 minut.
+5. Przeczytaj warunki korzystania i oświadczenie o prywatności, zaznacz pole i dotknij Zgadzam się i kontynuuję. Aby przeczytać je później jeszcze raz, otwórz Ustawienia i znajdź Bezpieczeństwo.
+6. Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.
 Nie musisz pamiętać żadnego hasła. W dni dużego ruchu nowe osoby mogą czekać na swoją kolej. Gdy przyjdzie twoja, wyślemy ci e-mail.
 ## Logowanie na innym urządzeniu
 Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój plan przechodzi razem z tobą. Twoje czaty i dokumenty nie, bo zostają na urządzeniu, na którym powstały. Aby je przenieść, użyj Utwórz kopię zapasową na starym urządzeniu i Przywróć na nowym.

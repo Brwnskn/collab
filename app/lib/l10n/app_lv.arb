@@ -695,5 +695,6 @@
   "mailCodeOpen": "Atvērt Microsoft lapu",
   "mailImapOff": "Vai Microsoft neatver tavu pastkasti? Vietnē outlook.com atver Iestatījumi, Pasts, Pārsūtīšana un IMAP un ieslēdz IMAP. Tad mēģini vēlreiz.",
   "mailMicrosoftNo": "Microsoft tevi nepierakstīja. Lūdzu, pieraksties tur vēlreiz.",
-  "mailMicrosoftPrivate": "Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli."
+  "mailMicrosoftPrivate": "Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli.",
+  "setupOne": "Sākumam pietiek ar vienu bezmaksas atslēgu. Izvēlies MI, izpildi soļus un tad uzdod savu pirmo jautājumu."
 }

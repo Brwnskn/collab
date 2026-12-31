@@ -37,12 +37,12 @@ Kõik parandused tulevad korraga pärast testinädalat.
 3. Ava CollabRater. Laadimise ajal näed avalehte, seejärel saad sisse logida.
 CollabRater töötab Windowsis ning Androidi versioonis 9 või uuemas.
 ## Loo oma konto
-1. Vali Loo konto.
-2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Jätka. Sinu sünnikuupäeva ei salvestata.
+1. Sisesta oma e-posti aadress. Saadame sulle 6-kohalise koodi.
+2. Vali oma sünnikuu ja -aasta, märgi ruut, mis ütleb, et oled 18-aastane või vanem, ja puuduta Loo konto. Sinu sünnikuupäeva ei salvestata.
 3. Loe turvateade läbi ja nõustu sellega.
-4. Sisesta oma e-posti aadress. Saadame sulle 6-kohalise koodi.
-5. Sisesta kood. See kehtib 10 minutit.
-6. Loe läbi kasutustingimused ja privaatsusteade, märgi ruut ja puuduta Nõustu ja jätka. Kui soovid neid hiljem uuesti lugeda, ava Seaded ja otsi üles Turvalisus.
+4. Sisesta kood. See kehtib 10 minutit.
+5. Loe läbi kasutustingimused ja privaatsusteade, märgi ruut ja puuduta Nõustu ja jätka. Kui soovid neid hiljem uuesti lugeda, ava Seaded ja otsi üles Turvalisus.
+6. Alustamiseks piisab ühest tasuta võtmest. Vali TI, järgi samme ja esita siis oma esimene küsimus.
 Meelde pole vaja jätta ühtegi parooli. Kiiretel päevadel võivad uued kasutajad oodata oma järjekorda. Kui sinu kord kätte jõuab, saadame sulle e-kirja.
 ## Logi sisse teises seadmes
 Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadress. Sinu pakett tuleb kaasa. Sinu vestlused ja dokumendid ei tule, sest need jäävad seadmesse, kus need loodi. Nende üleviimiseks kasuta vanas seadmes nuppu Varunda ja uues nuppu Taasta.

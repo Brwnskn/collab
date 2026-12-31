@@ -695,5 +695,6 @@
   "mailCodeOpen": "Seite von Microsoft öffnen",
   "mailImapOff": "Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.",
   "mailMicrosoftNo": "Microsoft hat dich nicht angemeldet. Bitte melde dich dort noch einmal an.",
-  "mailMicrosoftPrivate": "Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie."
+  "mailMicrosoftPrivate": "Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.",
+  "setupOne": "Ein kostenloser Schlüssel reicht für den Anfang. Wähle eine KI, folge den Schritten und stelle dann deine erste Frage."
 }

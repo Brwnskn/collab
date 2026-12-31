@@ -236,16 +236,11 @@ class _Shell extends StatelessWidget {
         s.Step.unreachable =>
           _Page('CollabRater', session: session, children: [_main(t.tryAgain, session.begin)]),
         s.Step.closed => _Page(t.closedTitle, session: session, showError: false),
-        s.Step.welcome => _Page(t.welcomeTitle, body: t.welcomeBody, session: session, children: [
-            if (keys) _Quote(t.keyNeeded, icon: Icons.key),
-            _main(t.create, session.createAccount),
-            _other(t.haveAccount, session.useExistingAccount),
-          ]),
-        s.Step.age => _AgePage(session),
+        s.Step.welcome => _StartPage(session, keys: keys),
         s.Step.notice => _Page(t.noticeTitle, session: session, children: [
             _Quote(t.safetyNotice),
             Text(t.providerNotice),
-            _main(t.agree, session.acceptNotice),
+            _main(t.agree, () => session.acceptNotice(languageOf(context))),
             _other(t.back, session.back),
           ]),
         s.Step.email => _EmailPage(session),
@@ -353,31 +348,52 @@ class _Page extends StatelessWidget {
   }
 }
 
-class _AgePage extends StatefulWidget {
-  const _AgePage(this.session);
+/// The start for a new person: email and age on one page. Whoever has an account goes on from here too.
+class _StartPage extends StatefulWidget {
+  const _StartPage(this.session, {required this.keys});
   final s.Session session;
+  final bool keys;
   @override
-  State<_AgePage> createState() => _AgePageState();
+  State<_StartPage> createState() => _StartPageState();
 }
 
-class _AgePageState extends State<_AgePage> {
+class _StartPageState extends State<_StartPage> {
+  late final _email = TextEditingController(text: widget.session.email);
   final _year = TextEditingController();
   int? _month;
   bool _adult = false;
 
   @override
   void dispose() {
+    _email.dispose();
     _year.dispose();
     super.dispose();
   }
 
-  void _submit() => widget.session.submitBirth(Birth(int.tryParse(_year.text) ?? 0, _month ?? 0));
+  void _submit() => widget.session.createAccount(Birth(int.tryParse(_year.text) ?? 0, _month ?? 0), _email.text);
 
   @override
   Widget build(BuildContext context) {
     final t = AppLocalizations.of(context);
     final months = DateFormat.MMMM(dateLanguage(context));
-    return _Page(t.ageTitle, body: t.ageBody, session: widget.session, children: [
+    return _Page(t.welcomeTitle, body: t.welcomeBody, session: widget.session, children: [
+      OutlinedButton(
+        key: const Key('haveAccount'),
+        onPressed: widget.session.busy ? null : widget.session.useExistingAccount,
+        child: Text(t.haveAccount, textAlign: TextAlign.center),
+      ),
+      const Divider(),
+      TextField(
+        key: const Key('email'),
+        controller: _email,
+        decoration: InputDecoration(labelText: t.email, helperText: t.emailBody, helperMaxLines: 3),
+        keyboardType: TextInputType.emailAddress,
+        textDirection: TextDirection.ltr,
+        textInputAction: TextInputAction.next,
+        autocorrect: false,
+      ),
+      Text(t.ageTitle, style: const TextStyle(fontWeight: FontWeight.bold)),
+      Text(t.ageBody),
       DropdownButtonFormField<int>(
         key: const Key('month'),
         isExpanded: true,
@@ -404,8 +420,8 @@ class _AgePageState extends State<_AgePage> {
         onChanged: (v) => setState(() => _adult = v!),
         title: Text(t.adultBox),
       ),
-      FilledButton(onPressed: widget.session.busy || !_adult ? null : _submit, child: Text(t.next)),
-      OutlinedButton(onPressed: widget.session.back, child: Text(t.back)),
+      if (widget.keys) _Quote(t.keyNeeded, icon: Icons.key),
+      FilledButton(key: const Key('create'), onPressed: widget.session.busy || !_adult ? null : _submit, child: Text(t.create)),
     ]);
   }
 }
