@@ -705,3 +705,10 @@
 710|Deconectează acest e-mail
 711|Arată e-mailurile mai vechi
 712|Acest e-mail este prea mare pentru aplicație. Sfârșitul lui lipsește aici.
+713|Conectare cu Microsoft
+714|Pentru Outlook, Hotmail și e-mailul de serviciu de la Microsoft, introdu adresa ta și atinge Conectare cu Microsoft. Nu ai nevoie de o parolă de aplicație.
+715|Copiază acest cod și deschide pagina Microsoft. Lipește codul acolo și conectează-te. Apoi revino aici.
+716|Deschide pagina Microsoft
+717|Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.
+718|Microsoft nu te-a conectat. Conectează-te acolo din nou.
+719|Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.

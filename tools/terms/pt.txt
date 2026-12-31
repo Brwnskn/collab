@@ -51,7 +51,7 @@ Se falares em vez de escreveres, a tua voz é transformada em texto. No Android,
 ## Videochamadas
 Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B².
 ## Ler o meu email
-O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.
+O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio. Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
 ## Armazenamento na nuvem
 Se guardares uma cópia de segurança num serviço na nuvem, essa empresa gere o armazenamento segundo os seus próprios termos e preços. O ficheiro é bloqueado com a tua palavra-passe antes de sair da app.
 ## As tuas escolhas

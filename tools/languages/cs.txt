@@ -705,3 +705,10 @@
 710|Odpojit tento e-mail
 711|Zobrazit starší e-maily
 712|Tento e-mail je pro aplikaci příliš velký. Jeho konec tu chybí.
+713|Přihlásit se u Microsoftu
+714|Pro Outlook, Hotmail a pracovní e-mail od Microsoftu zadej svou adresu a klepni na Přihlásit se u Microsoftu. Heslo pro aplikaci k tomu nepotřebuješ.
+715|Zkopíruj tento kód a otevři stránku Microsoftu. Vlož tam kód a přihlas se. Pak se vrať sem.
+716|Otevřít stránku Microsoftu
+717|Microsoft neotevírá tvou schránku? Na outlook.com otevři Nastavení, Pošta, Přeposílání a IMAP a zapni IMAP. Pak to zkus znovu.
+718|Microsoft tě nepřihlásil. Přihlas se tam prosím znovu.
+719|U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.

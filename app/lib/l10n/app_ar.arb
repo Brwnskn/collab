@@ -688,5 +688,12 @@
   "mailCheck": "تحقق مجددًا",
   "mailStop": "فصل هذا البريد",
   "mailOlder": "عرض الرسائل الأقدم",
-  "mailCut": "هذه الرسالة كبيرة جدًا على التطبيق. نهايتها ناقصة هنا."
+  "mailCut": "هذه الرسالة كبيرة جدًا على التطبيق. نهايتها ناقصة هنا.",
+  "mailWithMicrosoft": "تسجيل الدخول عبر Microsoft",
+  "mailMicrosoftHow": "لبريد Outlook وHotmail وبريد العمل من Microsoft، أدخل عنوانك واضغط على تسجيل الدخول عبر Microsoft. لا تحتاج إلى كلمة مرور تطبيق.",
+  "mailCode": "انسخ هذا الرمز وافتح صفحة Microsoft. الصق الرمز هناك وسجّل الدخول. ثم عد إلى هنا.",
+  "mailCodeOpen": "فتح صفحة Microsoft",
+  "mailImapOff": "ألا تفتح Microsoft صندوق بريدك؟ في outlook.com افتح الإعدادات ثم البريد ثم إعادة التوجيه وIMAP، وشغّل IMAP. ثم حاول مجددًا.",
+  "mailMicrosoftNo": "لم تسجّل Microsoft دخولك. يرجى تسجيل الدخول هناك مرة أخرى.",
+  "mailMicrosoftPrivate": "مع Microsoft تسجّل الدخول في صفحة Microsoft نفسها، ولا يرى CollabRater كلمة مرورك أبدًا."
 }

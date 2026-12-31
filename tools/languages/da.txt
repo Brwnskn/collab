@@ -705,3 +705,10 @@
 710|Afbryd denne e-mail
 711|Vis ældre e-mails
 712|Denne e-mail er for stor til appen. Slutningen mangler her.
+713|Log ind med Microsoft
+714|Til Outlook, Hotmail og arbejdsmail fra Microsoft skal du indtaste din adresse og trykke på Log ind med Microsoft. Du behøver ingen app-adgangskode til det.
+715|Kopiér denne kode, og åbn Microsofts side. Indsæt koden der, og log ind. Kom så tilbage hertil.
+716|Åbn Microsofts side
+717|Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.
+718|Microsoft loggede dig ikke ind. Log ind der igen.
+719|Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.

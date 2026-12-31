@@ -374,9 +374,10 @@ Tekoälyt lukevat vain kyseisen tiedoston sanat. Ne eivät voi selata tiliäsi t
 Lähetä valmis työ sähköpostilla napauttamalla sen vieressä olevaa latausnuolta ja sitten Lähetä sähköpostilla. Editorissa se on kolmen pisteen valikossa. Pitkä työ kopioidaan, joten liitä se sähköpostiin. Jos haluat lähettää sen Word- tai PDF-tiedostona, tallenna tiedosto ensin ja lisää se sitten sähköpostin liitteeksi.
 ## Lue sähköpostini
 Avaa valikko, napauta Työkalut ja sitten Sähköposti → Lue sähköpostini.
-Anna sähköpostiosoitteesi ja sovellussalasana, ei tavallista salasanaasi. Gmailissa, Yahoossa ja iCloudissa voit luoda sen tilisi suojausasetuksissa. Outlookia ja Hotmailia ei voi vielä lukea täällä, koska Microsoft vaatii oman kirjautumisensa.
+Anna sähköpostiosoitteesi ja sovellussalasana, ei tavallista salasanaasi. Gmailissa, Yahoossa ja iCloudissa voit luoda sen tilisi suojausasetuksissa. Outlookia, Hotmailia ja Microsoftin työsähköpostia varten anna osoitteesi ja napauta Kirjaudu Microsoftilla. Et tarvitse siihen sovellussalasanaa.
+Eikö Microsoft avaa postilaatikkoasi? Avaa outlook.comissa Asetukset, Sähköposti, Edelleenlähetys ja IMAP ja ota IMAP käyttöön. Yritä sitten uudelleen.
 Avaa sähköpostin tiedosto napauttamalla sitä. Siitä voit lisätä sen viestiisi tai tallentaa sen. Tiedosto, jota sovellus ei voi näyttää, tallennetaan laitteellesi.
-Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi.
+Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi. Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
 
 # Koodin kanssa työskentely
 ## Pyydä koodia

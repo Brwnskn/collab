@@ -701,3 +701,10 @@
 710|断开此邮箱
 711|显示更早的邮件
 712|这封邮件对应用来说太大。它的结尾在这里缺失。
+713|使用 Microsoft 登录
+714|对于 Outlook、Hotmail 和 Microsoft 的工作邮箱，请输入你的地址并点按“使用 Microsoft 登录”。这不需要应用专用密码。
+715|复制此代码并打开 Microsoft 的页面。在那里粘贴代码并登录。然后回到这里。
+716|打开 Microsoft 的页面
+717|Microsoft 没有打开你的收件箱？请在 outlook.com 打开设置、邮件、转发和 IMAP，并开启 IMAP。然后重试。
+718|Microsoft 未能让你登录。请在那里重新登录。
+719|使用 Microsoft 时，你在 Microsoft 自己的页面上登录，CollabRater 永远看不到你的密码。

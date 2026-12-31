@@ -374,9 +374,10 @@ Az MI-k csak az adott fájl szavait olvassák. Nem tudnak böngészni a fiókodb
 Kész munka e-mailben küldéséhez koppints a mellette lévő letöltési nyílra, majd a Küldés e-mailben pontra. A szerkesztőben ez a három pontos menüben van. A hosszú munka a vágólapra kerül, ezért illeszd be az e-mailbe. Ha Word- vagy PDF-fájlként küldenéd, előbb mentsd el a fájlt, aztán csatold az e-mailhez.
 ## E-mailjeim olvasása
 Nyisd meg a menüt, koppints az Eszközök, majd az E-mail pontra → E-mailjeim olvasása.
-Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni. Az Outlook és a Hotmail itt még nem olvasható, mert a Microsoft saját bejelentkezést kér.
+Add meg az e-mail-címedet és egy alkalmazásjelszót, ne a szokásos jelszavadat. A Gmail, a Yahoo és az iCloud a fiókod biztonsági beállításaiban enged ilyet létrehozni. Outlook, Hotmail és a Microsoft céges e-mailje esetén add meg a címedet, és koppints a Bejelentkezés Microsofttal gombra. Ehhez nem kell alkalmazásjelszó.
+A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.
 Koppints egy fájlra az e-mailben a megnyitásához. Onnan hozzáadhatod az üzenetedhez, vagy mentheted. Amit az alkalmazás nem tud megmutatni, azt az eszközödre menti.
-Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban.
+Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban. A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
 
 # Munka kóddal
 ## Kérj kódot

@@ -688,5 +688,12 @@
   "mailCheck": "फिर से देखें",
   "mailStop": "इस ईमेल को डिस्कनेक्ट करें",
   "mailOlder": "पुराने ईमेल दिखाएँ",
-  "mailCut": "यह ईमेल ऐप के लिए बहुत बड़ा है। इसका अंत यहाँ नहीं है।"
+  "mailCut": "यह ईमेल ऐप के लिए बहुत बड़ा है। इसका अंत यहाँ नहीं है।",
+  "mailWithMicrosoft": "Microsoft से साइन इन करें",
+  "mailMicrosoftHow": "Outlook, Hotmail और Microsoft के काम वाले ईमेल के लिए अपना पता डालें और Microsoft से साइन इन करें पर टैप करें। इसके लिए ऐप पासवर्ड नहीं चाहिए।",
+  "mailCode": "यह कोड कॉपी करें और Microsoft का पेज खोलें। वहाँ कोड पेस्ट करके साइन इन करें। फिर यहाँ वापस आएँ।",
+  "mailCodeOpen": "Microsoft का पेज खोलें",
+  "mailImapOff": "क्या Microsoft आपका इनबॉक्स नहीं खोल रहा? outlook.com पर सेटिंग्स, मेल, फ़ॉरवर्डिंग और IMAP खोलें और IMAP चालू करें। फिर दोबारा कोशिश करें।",
+  "mailMicrosoftNo": "Microsoft ने आपको साइन इन नहीं किया। कृपया वहाँ फिर से साइन इन करें।",
+  "mailMicrosoftPrivate": "Microsoft के साथ आप Microsoft के अपने पेज पर साइन इन करते हैं, और CollabRater आपका पासवर्ड कभी नहीं देखता।"
 }

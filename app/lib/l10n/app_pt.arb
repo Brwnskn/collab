@@ -688,5 +688,12 @@
   "mailCheck": "Verificar de novo",
   "mailStop": "Desligar este email",
   "mailOlder": "Mostrar emails mais antigos",
-  "mailCut": "Este email é demasiado grande para a app. Falta aqui o fim."
+  "mailCut": "Este email é demasiado grande para a app. Falta aqui o fim.",
+  "mailWithMicrosoft": "Iniciar sessão com a Microsoft",
+  "mailMicrosoftHow": "Para o Outlook, o Hotmail e o email de trabalho da Microsoft, escreve o teu endereço e toca em Iniciar sessão com a Microsoft. Para isso não precisas de palavra-passe de aplicação.",
+  "mailCode": "Copia este código e abre a página da Microsoft. Cola lá o código e inicia sessão. Depois volta aqui.",
+  "mailCodeOpen": "Abrir a página da Microsoft",
+  "mailImapOff": "A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.",
+  "mailMicrosoftNo": "A Microsoft não iniciou a tua sessão. Inicia sessão lá outra vez.",
+  "mailMicrosoftPrivate": "Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe."
 }

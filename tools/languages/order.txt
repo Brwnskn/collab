@@ -710,3 +710,10 @@ mailCheck
 mailStop
 mailOlder
 mailCut
+mailWithMicrosoft
+mailMicrosoftHow
+mailCode
+mailCodeOpen
+mailImapOff
+mailMicrosoftNo
+mailMicrosoftPrivate

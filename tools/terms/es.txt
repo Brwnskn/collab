@@ -51,7 +51,7 @@ Si hablas en lugar de escribir, tu voz se convierte en texto. En Android lo hace
 ## Videollamadas
 Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B².
 ## Leer mi correo
-Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón.
+Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón. Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
 ## Almacenamiento en la nube
 Si guardas una copia de seguridad en un servicio en la nube, esa empresa gestiona el almacenamiento con sus propias condiciones y precios. El archivo se bloquea con tu contraseña antes de salir de la app.
 ## Tus opciones

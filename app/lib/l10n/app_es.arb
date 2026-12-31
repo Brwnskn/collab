@@ -688,5 +688,12 @@
   "mailCheck": "Comprobar de nuevo",
   "mailStop": "Desconectar este correo",
   "mailOlder": "Mostrar correos más antiguos",
-  "mailCut": "Este correo es demasiado grande para la app. Aquí falta el final."
+  "mailCut": "Este correo es demasiado grande para la app. Aquí falta el final.",
+  "mailWithMicrosoft": "Iniciar sesión con Microsoft",
+  "mailMicrosoftHow": "Para Outlook, Hotmail y el correo de trabajo de Microsoft, escribe tu dirección y toca Iniciar sesión con Microsoft. Para eso no necesitas contraseña de aplicación.",
+  "mailCode": "Copia este código y abre la página de Microsoft. Pega allí el código e inicia sesión. Después vuelve aquí.",
+  "mailCodeOpen": "Abrir la página de Microsoft",
+  "mailImapOff": "¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.",
+  "mailMicrosoftNo": "Microsoft no inició tu sesión. Vuelve a iniciar sesión allí.",
+  "mailMicrosoftPrivate": "Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña."
 }

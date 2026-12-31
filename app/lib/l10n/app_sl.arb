@@ -688,5 +688,12 @@
   "mailCheck": "Preveri znova",
   "mailStop": "Odklopi to e-pošto",
   "mailOlder": "Pokaži starejšo e-pošto",
-  "mailCut": "Ta e-pošta je prevelika za aplikacijo. Njen konec tukaj manjka."
+  "mailCut": "Ta e-pošta je prevelika za aplikacijo. Njen konec tukaj manjka.",
+  "mailWithMicrosoft": "Prijava z Microsoftom",
+  "mailMicrosoftHow": "Za Outlook, Hotmail in službeno e-pošto Microsofta vnesi svoj naslov in tapni Prijava z Microsoftom. Gesla za aplikacijo za to ne potrebuješ.",
+  "mailCode": "Kopiraj to kodo in odpri Microsoftovo stran. Tam prilepi kodo in se prijavi. Nato se vrni sem.",
+  "mailCodeOpen": "Odpri Microsoftovo stran",
+  "mailImapOff": "Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.",
+  "mailMicrosoftNo": "Microsoft te ni prijavil. Prosimo, prijavi se tam znova.",
+  "mailMicrosoftPrivate": "Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla."
 }

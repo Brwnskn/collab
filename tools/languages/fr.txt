@@ -723,3 +723,10 @@
 710|Déconnecter cet e-mail
 711|Afficher les e-mails plus anciens
 712|Cet e-mail est trop volumineux pour l’application. La fin manque ici.
+713|Se connecter avec Microsoft
+714|Pour Outlook, Hotmail et la messagerie professionnelle de Microsoft, saisis ton adresse et touche Se connecter avec Microsoft. Aucun mot de passe d’application n’est nécessaire.
+715|Copie ce code et ouvre la page de Microsoft. Colles-y le code et connecte-toi. Reviens ensuite ici.
+716|Ouvrir la page de Microsoft
+717|Microsoft n’ouvre pas ta boîte ? Sur outlook.com, ouvre Paramètres, Courrier, Transfert et IMAP, puis active IMAP. Réessaie ensuite.
+718|Microsoft ne t’a pas connecté. Connecte-toi là-bas à nouveau.
+719|Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.

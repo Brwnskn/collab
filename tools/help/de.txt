@@ -372,9 +372,10 @@ Die KIs lesen nur den Text dieser Datei. Sie können dein Konto nicht durchsuche
 Um eine fertige Arbeit zu senden, tippe auf den Download-Pfeil daneben, dann auf „Per E-Mail senden“. Im Editor findest du es im Drei-Punkte-Menü. Lange Texte werden kopiert, füge sie dann in die E-Mail ein. Um eine Word- oder PDF-Datei zu senden, speichere sie zuerst und hänge sie in deiner E-Mail an.
 ## Meine E-Mails lesen
 Öffne das Menü, tippe auf „Zusätze“, dann auf „E-Mail“ → Meine E-Mails lesen.
-Gib deine E-Mail-Adresse und ein App-Passwort ein, nicht dein normales Passwort. Bei Gmail, Yahoo und iCloud erstellst du eines in den Sicherheitseinstellungen deines Kontos. Outlook und Hotmail lassen sich hier noch nicht lesen, weil Microsoft eine eigene Anmeldung verlangt.
+Gib deine E-Mail-Adresse und ein App-Passwort ein, nicht dein normales Passwort. Bei Gmail, Yahoo und iCloud erstellst du eines in den Sicherheitseinstellungen deines Kontos. Für Outlook, Hotmail und Firmen-E-Mails von Microsoft gib deine Adresse ein und tippe auf Bei Microsoft anmelden. Dafür brauchst du kein App-Passwort.
+Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.
 Tippe in einer E-Mail auf eine Datei, um sie zu öffnen. Von dort kannst du sie zu deiner Nachricht hinzufügen oder speichern. Dateien, die die App nicht zeigen kann, werden auf deinem Gerät gespeichert.
-Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach.
+Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach. Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
 
 # Mit Code arbeiten
 ## Um Code bitten

@@ -387,9 +387,10 @@ The AIs read the words in that file only. They can't look through your account o
 To email finished work, tap the download arrow beside it, then Send by email. In the editor it is in the three-dot menu. Long work is copied, so paste it into the email. To send it as a Word or PDF file, save the file first and attach it in your email.
 ## Read my email
 Open the menu, tap Attachments, then Email → Read my email.
-Enter your email address and an app password, not your normal password. Gmail, Yahoo and iCloud let you make one in the security settings of your account. Outlook and Hotmail can’t be read here yet, because Microsoft wants its own sign-in.
+Enter your email address and an app password, not your normal password. Gmail, Yahoo and iCloud let you make one in the security settings of your account. For Outlook, Hotmail and work email from Microsoft, enter your address and tap Sign in with Microsoft. You need no app password for that.
+Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.
 Tap a file in an email to open it. From there you can add it to your message or save it. A kind of file the app cannot show is saved on your device.
-Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox.
+Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox. With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.
 
 # Working with code
 ## Ask for code

@@ -709,3 +709,10 @@
 710|Desligar este email
 711|Mostrar emails mais antigos
 712|Este email é demasiado grande para a app. Falta aqui o fim.
+713|Iniciar sessão com a Microsoft
+714|Para o Outlook, o Hotmail e o email de trabalho da Microsoft, escreve o teu endereço e toca em Iniciar sessão com a Microsoft. Para isso não precisas de palavra-passe de aplicação.
+715|Copia este código e abre a página da Microsoft. Cola lá o código e inicia sessão. Depois volta aqui.
+716|Abrir a página da Microsoft
+717|A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.
+718|A Microsoft não iniciou a tua sessão. Inicia sessão lá outra vez.
+719|Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.

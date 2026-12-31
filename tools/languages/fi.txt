@@ -705,3 +705,10 @@
 710|Katkaise tämän sähköpostin yhteys
 711|Näytä vanhemmat sähköpostit
 712|Tämä sähköposti on liian suuri sovellukselle. Sen loppu puuttuu täältä.
+713|Kirjaudu Microsoftilla
+714|Outlookia, Hotmailia ja Microsoftin työsähköpostia varten anna osoitteesi ja napauta Kirjaudu Microsoftilla. Et tarvitse siihen sovellussalasanaa.
+715|Kopioi tämä koodi ja avaa Microsoftin sivu. Liitä koodi sinne ja kirjaudu sisään. Palaa sitten tänne.
+716|Avaa Microsoftin sivu
+717|Eikö Microsoft avaa postilaatikkoasi? Avaa outlook.comissa Asetukset, Sähköposti, Edelleenlähetys ja IMAP ja ota IMAP käyttöön. Yritä sitten uudelleen.
+718|Microsoft ei kirjannut sinua sisään. Kirjaudu siellä uudelleen.
+719|Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.

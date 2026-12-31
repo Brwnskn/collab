@@ -374,9 +374,10 @@ Le IA leggono solo le parole di quel file. Non possono guardare nel tuo account 
 Per inviare per email un lavoro finito, tocca la freccia di download accanto e poi Invia per email. Nell’editor si trova nel menu con i tre puntini. Un lavoro lungo viene copiato, quindi incollalo nell’email. Per inviarlo come file Word o PDF, salva prima il file e allegalo alla tua email.
 ## Leggi le mie email
 Apri il menu, tocca Strumenti e poi Email → Leggi le mie email.
-Inserisci il tuo indirizzo email e una password per le app, non la tua password normale. Gmail, Yahoo e iCloud ti permettono di crearne una nelle impostazioni di sicurezza dell’account. Outlook e Hotmail non si possono ancora leggere qui, perché Microsoft richiede il proprio accesso.
+Inserisci il tuo indirizzo email e una password per le app, non la tua password normale. Gmail, Yahoo e iCloud ti permettono di crearne una nelle impostazioni di sicurezza dell’account. Per Outlook, Hotmail e la posta di lavoro di Microsoft, inserisci il tuo indirizzo e tocca Accedi con Microsoft. Non ti serve una password per le app.
+Microsoft non apre la tua casella? Su outlook.com apri Impostazioni, Posta, Inoltro e IMAP e attiva IMAP. Poi riprova.
 Tocca un file in un’email per aprirlo. Da lì puoi aggiungerlo al tuo messaggio o salvarlo. Un file che l’app non può mostrare viene salvato sul tuo dispositivo.
-Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella.
+Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella. Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.
 
 # Lavorare con il codice
 ## Chiedere del codice

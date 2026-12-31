@@ -1238,5 +1238,12 @@
   "mailCheck": "Check again",
   "mailStop": "Disconnect this email",
   "mailOlder": "Show older emails",
-  "mailCut": "This email is too large for the app. The end of it is missing here."
+  "mailCut": "This email is too large for the app. The end of it is missing here.",
+  "mailWithMicrosoft": "Sign in with Microsoft",
+  "mailMicrosoftHow": "For Outlook, Hotmail and work email from Microsoft, enter your address and tap Sign in with Microsoft. You need no app password for that.",
+  "mailCode": "Copy this code and open Microsoft’s page. Paste the code there and sign in. Then come back here.",
+  "mailCodeOpen": "Open Microsoft’s page",
+  "mailImapOff": "Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.",
+  "mailMicrosoftNo": "Microsoft did not sign you in. Please sign in there again.",
+  "mailMicrosoftPrivate": "With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password."
 }

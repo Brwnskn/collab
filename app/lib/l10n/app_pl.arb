@@ -688,5 +688,12 @@
   "mailCheck": "Sprawdź ponownie",
   "mailStop": "Odłącz ten e-mail",
   "mailOlder": "Pokaż starsze e-maile",
-  "mailCut": "Ten e-mail jest za duży dla aplikacji. Brakuje tu jego końca."
+  "mailCut": "Ten e-mail jest za duży dla aplikacji. Brakuje tu jego końca.",
+  "mailWithMicrosoft": "Zaloguj się przez Microsoft",
+  "mailMicrosoftHow": "W przypadku Outlooka, Hotmaila i poczty służbowej Microsoftu wpisz swój adres i dotknij Zaloguj się przez Microsoft. Hasło aplikacji nie jest do tego potrzebne.",
+  "mailCode": "Skopiuj ten kod i otwórz stronę Microsoftu. Wklej tam kod i zaloguj się. Potem wróć tutaj.",
+  "mailCodeOpen": "Otwórz stronę Microsoftu",
+  "mailImapOff": "Microsoft nie otwiera twojej skrzynki? Na outlook.com otwórz Ustawienia, Poczta, Przesyłanie dalej i IMAP, a potem włącz IMAP. Następnie spróbuj ponownie.",
+  "mailMicrosoftNo": "Microsoft cię nie zalogował. Zaloguj się tam ponownie.",
+  "mailMicrosoftPrivate": "W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła."
 }

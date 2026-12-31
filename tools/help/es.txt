@@ -374,9 +374,10 @@ Las IA leen solo las palabras de ese archivo. No pueden mirar en tu cuenta ni ca
 Para enviar por correo un trabajo terminado, toca la flecha de descarga de al lado y luego Enviar por correo. En el editor está en el menú de tres puntos. Un trabajo largo se copia, así que pégalo en el correo. Para enviarlo como archivo de Word o PDF, guarda primero el archivo y adjúntalo en tu correo.
 ## Leer mi correo
 Abre el menú, toca Herramientas y luego Correo electrónico → Leer mi correo.
-Escribe tu dirección de correo y una contraseña de aplicación, no tu contraseña normal. Gmail, Yahoo e iCloud te dejan crear una en los ajustes de seguridad de tu cuenta. Outlook y Hotmail aún no se pueden leer aquí, porque Microsoft exige su propio inicio de sesión.
+Escribe tu dirección de correo y una contraseña de aplicación, no tu contraseña normal. Gmail, Yahoo e iCloud te dejan crear una en los ajustes de seguridad de tu cuenta. Para Outlook, Hotmail y el correo de trabajo de Microsoft, escribe tu dirección y toca Iniciar sesión con Microsoft. Para eso no necesitas contraseña de aplicación.
+¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.
 Toca un archivo en un correo para abrirlo. Desde ahí puedes añadirlo a tu mensaje o guardarlo. Un archivo que la app no puede mostrar se guarda en tu dispositivo.
-Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón.
+Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón. Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
 
 # Trabajar con código
 ## Pedir código

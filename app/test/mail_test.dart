@@ -3,7 +3,10 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:collabrater/mail.dart';
+import 'package:collabrater/mail_microsoft.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 
 /// A small mail company on this computer. It keeps everything it was asked.
 Future<(ServerSocket, List<String>)> company({required List<int> mail}) async {
@@ -17,9 +20,16 @@ Future<(ServerSocket, List<String>)> company({required List<int> mail}) async {
       const head = 'From: =?UTF-8?B?SsO8cmdlbg==?= <j@example.de>\r\nSubject: =?iso-8859-1?Q?Gr=FC=DFe_aus?=\r\n =?iso-8859-1?Q?_K=F6ln?=\r\nDate: Thu, 31 Dec 2026 14:00:00 -0600\r\n\r\n';
       if (l.contains('AUTHENTICATE')) {
         socket.write('+ \r\n');
+      } else if (l.isEmpty) {
+        socket.write('c1 NO AUTHENTICATE failed.\r\n');
       } else if (!l.contains(' ')) {
-        final ok = utf8.decode(base64.decode(l)) == '\u0000me@example.com\u0000abcdefghijklmnop';
-        socket.write(ok ? 'c1 OK in\r\n' : 'c1 NO wrong\r\n');
+        final words = utf8.decode(base64.decode(l));
+        if (words.startsWith('user=')) {
+          // With a key that is wrong, a server first says why and waits for an empty line.
+          socket.write(words == 'user=me@outlook.com\u0001auth=Bearer short-1\u0001\u0001' ? 'c1 OK in\r\n' : '+ eyJzdGF0dXMiOiI0MDAifQ==\r\n');
+        } else {
+          socket.write(words == '\u0000me@example.com\u0000abcdefghijklmnop' ? 'c1 OK in\r\n' : 'c1 NO wrong\r\n');
+        }
       } else if (l.contains('EXAMINE')) {
         socket.write('* FLAGS (\\Seen)\r\n* 40 EXISTS\r\n$tag OK [READ-ONLY] done\r\n');
       } else if (l.contains('UID FETCH')) {
@@ -70,6 +80,56 @@ void main() {
     expect(asked.where((l) => l.contains('FETCH')), everyElement(contains('PEEK')));
     await expectLater(readInbox(const MailAccount('me@example.com', 'wrong', 'imap.example.com'), line: line), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'login')));
     await expectLater(readInbox(me, line: (_) => throw const SocketException('no')), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'offline')));
+  });
+
+  test('Outlook: the user signs in at Microsoft, and the app gets only a key', () async {
+    final (server, asked) = await company(mail: letter(['Content-Type: text/plain', '', 'Hi']));
+    Future<Socket> line(String name) {
+      expect(name, 'outlook.office365.com');
+      return Socket.connect(server.address, server.port);
+    }
+
+    final sent = <Map<String, String>>[];
+    final answers = <Object>[
+      {'user_code': 'ABCD-EFGH', 'device_code': 'device', 'verification_uri': 'https://www.microsoft.com/link', 'expires_in': 900, 'interval': 0},
+      {'error': 'authorization_pending'},
+      const SocketException('the phone is on the other page'),
+      {'access_token': 'short-1', 'refresh_token': 'long-1', 'expires_in': 3599},
+      {'access_token': 'short-2', 'refresh_token': 'long-2', 'expires_in': 3599},
+      {'error': 'invalid_grant'},
+    ];
+    final microsoft = MockClient((r) async {
+      expect(r.url.toString(), startsWith('https://login.microsoftonline.com/common/oauth2/v2.0/'));
+      sent.add(r.bodyFields);
+      final a = answers.removeAt(0);
+      if (a is Exception) throw a;
+      return http.Response(jsonEncode(a), a is Map && a.containsKey('error') ? 400 : 200);
+    });
+    final code = await askMicrosoft(app: 'app-number', client: microsoft);
+    expect((code.code, code.page), ('ABCD-EFGH', 'https://www.microsoft.com/link'));
+    final me = (await waitForMicrosoft('me@outlook.com', code, stopped: () => false, app: 'app-number', client: microsoft))!;
+    expect((me.password, me.server, me.microsoft), ('long-1', 'outlook.office365.com', true));
+    expect(MailAccount.fromJson(me.toJson()).microsoft, isTrue);
+    expect(await readInbox(me, line: line), hasLength(2));
+    expect(asked.where((l) => l.contains('PLAIN')), isEmpty);
+
+    // After a new start the long key brings the next one, and the newest long key is kept.
+    forgetMicrosoft('me@outlook.com');
+    expect(await microsoftKey(me, app: 'app-number', client: microsoft), 'short-2');
+    expect(sent.last['refresh_token'], 'long-1');
+    expect(microsoftRenewed(me).password, 'long-2');
+    expect(await microsoftKey(me, app: 'app-number', client: microsoft), 'short-2', reason: 'it is still good, so Microsoft is not asked');
+    // The test company only knows the first key, like a mailbox where IMAP is off.
+    await expectLater(readInbox(me, line: line), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-off')));
+    forgetMicrosoft('me@outlook.com');
+    await expectLater(microsoftKey(me, app: 'app-number', client: microsoft), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-again')));
+  });
+
+  test('Outlook: closing the page or saying no ends the wait', () async {
+    const code = MicrosoftCode(code: 'A', page: 'https://microsoft.com/link', device: 'd', every: Duration.zero, lasts: Duration(minutes: 1));
+    final no = MockClient((_) async => http.Response('{"error":"authorization_declined"}', 400));
+    await expectLater(waitForMicrosoft('a@outlook.com', code, stopped: () => false, client: no), throwsA(isA<MailProblem>().having((e) => e.name, 'name', 'microsoft-no')));
+    expect(await waitForMicrosoft('a@outlook.com', code, stopped: () => true, client: no), isNull);
   });
 
   test('plain words come before a web page, and files are named', () {

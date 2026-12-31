@@ -688,5 +688,12 @@
   "mailCheck": "Erġa’ ċċekkja",
   "mailStop": "Aqta’ din l-email",
   "mailOlder": "Uri emails eqdem",
-  "mailCut": "Din l-email hija kbira wisq għall-app. It-tmiem tagħha hu nieqes hawn."
+  "mailCut": "Din l-email hija kbira wisq għall-app. It-tmiem tagħha hu nieqes hawn.",
+  "mailWithMicrosoft": "Idħol b’Microsoft",
+  "mailMicrosoftHow": "Għal Outlook, Hotmail u l-email tax-xogħol minn Microsoft, daħħal l-indirizz tiegħek u taptap fuq Idħol b’Microsoft. M’għandekx bżonn password tal-app għal dan.",
+  "mailCode": "Ikkopja dan il-kodiċi u iftaħ il-paġna ta’ Microsoft. Waħħal il-kodiċi hemm u idħol. Imbagħad erġa’ lura hawn.",
+  "mailCodeOpen": "Iftaħ il-paġna ta’ Microsoft",
+  "mailImapOff": "Microsoft mhix tiftaħ il-kaxxa tal-posta tiegħek? Fuq outlook.com, iftaħ Settings, Mail, Forwarding u IMAP, u ixgħel IMAP. Imbagħad erġa’ pprova.",
+  "mailMicrosoftNo": "Microsoft ma daħħlitekx. Jekk jogħġbok erġa’ idħol hemm.",
+  "mailMicrosoftPrivate": "B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek."
 }

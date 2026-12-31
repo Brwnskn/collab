@@ -688,5 +688,12 @@
   "mailCheck": "Erneut abrufen",
   "mailStop": "Diese E-Mail trennen",
   "mailOlder": "Ältere E-Mails zeigen",
-  "mailCut": "Diese E-Mail ist zu groß für die App. Das Ende fehlt hier."
+  "mailCut": "Diese E-Mail ist zu groß für die App. Das Ende fehlt hier.",
+  "mailWithMicrosoft": "Bei Microsoft anmelden",
+  "mailMicrosoftHow": "Für Outlook, Hotmail und Firmen-E-Mails von Microsoft gib deine Adresse ein und tippe auf Bei Microsoft anmelden. Dafür brauchst du kein App-Passwort.",
+  "mailCode": "Kopiere diesen Code und öffne die Seite von Microsoft. Füge den Code dort ein und melde dich an. Komm dann hierher zurück.",
+  "mailCodeOpen": "Seite von Microsoft öffnen",
+  "mailImapOff": "Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.",
+  "mailMicrosoftNo": "Microsoft hat dich nicht angemeldet. Bitte melde dich dort noch einmal an.",
+  "mailMicrosoftPrivate": "Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie."
 }

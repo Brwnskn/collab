@@ -705,3 +705,10 @@
 710|Katkesta selle e-posti ühendus
 711|Näita vanemaid e-kirju
 712|See e-kiri on rakenduse jaoks liiga suur. Selle lõpp on siit puudu.
+713|Logi sisse Microsoftiga
+714|Outlooki, Hotmaili ja Microsofti töömeili jaoks sisesta oma aadress ja puuduta Logi sisse Microsoftiga. Rakenduse parooli selleks vaja ei ole.
+715|Kopeeri see kood ja ava Microsofti leht. Kleebi kood sinna ja logi sisse. Siis tule siia tagasi.
+716|Ava Microsofti leht
+717|Kas Microsoft ei ava sinu postkasti? Ava outlook.com-is Sätted, Meil, Edasisaatmine ja IMAP ning lülita IMAP sisse. Siis proovi uuesti.
+718|Microsoft ei loginud sind sisse. Palun logi seal uuesti sisse.
+719|Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.

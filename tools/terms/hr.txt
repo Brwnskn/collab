@@ -51,7 +51,7 @@ Ako govoriš umjesto da tipkaš, tvoj se glas pretvara u tekst. Na Androidu to r
 ## Videopozivi
 Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B².
 ## Čitaj moju e-poštu
-Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.
+Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću. Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
 ## Pohrana u oblaku
 Ako sigurnosnu kopiju spremiš u uslugu u oblaku, pohranu vodi ta tvrtka po svojim uvjetima i cijenama. Datoteka se zaključa tvojom lozinkom prije nego što napusti aplikaciju.
 ## Tvoje mogućnosti

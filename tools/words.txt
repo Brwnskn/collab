@@ -633,3 +633,10 @@ mailCheck|Check again|Erneut abrufen
 mailStop|Disconnect this email|Diese E-Mail trennen
 mailOlder|Show older emails|Ältere E-Mails zeigen
 mailCut|This email is too large for the app. The end of it is missing here.|Diese E-Mail ist zu groß für die App. Das Ende fehlt hier.
+mailWithMicrosoft|Sign in with Microsoft|Bei Microsoft anmelden
+mailMicrosoftHow|For Outlook, Hotmail and work email from Microsoft, enter your address and tap Sign in with Microsoft. You need no app password for that.|Für Outlook, Hotmail und Firmen-E-Mails von Microsoft gib deine Adresse ein und tippe auf Bei Microsoft anmelden. Dafür brauchst du kein App-Passwort.
+mailCode|Copy this code and open Microsoft’s page. Paste the code there and sign in. Then come back here.|Kopiere diesen Code und öffne die Seite von Microsoft. Füge den Code dort ein und melde dich an. Komm dann hierher zurück.
+mailCodeOpen|Open Microsoft’s page|Seite von Microsoft öffnen
+mailImapOff|Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.|Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.
+mailMicrosoftNo|Microsoft did not sign you in. Please sign in there again.|Microsoft hat dich nicht angemeldet. Bitte melde dich dort noch einmal an.
+mailMicrosoftPrivate|With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.|Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.

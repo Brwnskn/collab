@@ -688,5 +688,12 @@
   "mailCheck": "Opnieuw controleren",
   "mailStop": "Deze e-mail loskoppelen",
   "mailOlder": "Oudere e-mails tonen",
-  "mailCut": "Deze e-mail is te groot voor de app. Het einde ontbreekt hier."
+  "mailCut": "Deze e-mail is te groot voor de app. Het einde ontbreekt hier.",
+  "mailWithMicrosoft": "Aanmelden bij Microsoft",
+  "mailMicrosoftHow": "Voor Outlook, Hotmail en werkmail van Microsoft vul je je adres in en tik je op Aanmelden bij Microsoft. Daar heb je geen app-wachtwoord voor nodig.",
+  "mailCode": "Kopieer deze code en open de pagina van Microsoft. Plak de code daar en meld je aan. Kom daarna hier terug.",
+  "mailCodeOpen": "Pagina van Microsoft openen",
+  "mailImapOff": "Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.",
+  "mailMicrosoftNo": "Microsoft heeft je niet aangemeld. Meld je daar opnieuw aan.",
+  "mailMicrosoftPrivate": "Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit."
 }

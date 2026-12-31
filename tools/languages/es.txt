@@ -709,3 +709,10 @@
 710|Desconectar este correo
 711|Mostrar correos más antiguos
 712|Este correo es demasiado grande para la app. Aquí falta el final.
+713|Iniciar sesión con Microsoft
+714|Para Outlook, Hotmail y el correo de trabajo de Microsoft, escribe tu dirección y toca Iniciar sesión con Microsoft. Para eso no necesitas contraseña de aplicación.
+715|Copia este código y abre la página de Microsoft. Pega allí el código e inicia sesión. Después vuelve aquí.
+716|Abrir la página de Microsoft
+717|¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.
+718|Microsoft no inició tu sesión. Vuelve a iniciar sesión allí.
+719|Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.

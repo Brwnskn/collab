@@ -51,7 +51,7 @@ Wenn du sprichst, statt zu tippen, wird deine Stimme in Text umgewandelt. Auf An
 ## Videoanrufe
 Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B².
 ## Meine E-Mails lesen
-Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach.
+Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach. Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
 ## Cloud-Speicher
 Wenn du eine Sicherung in einer Cloud ablegst, betreibt dieses Unternehmen den Speicher zu seinen eigenen Bedingungen und Preisen. Die Datei wird mit deinem Passwort verschlüsselt, bevor sie die App verlässt.
 ## Deine Möglichkeiten

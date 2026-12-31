@@ -51,7 +51,7 @@ Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu to dě
 ## Videohovory
 Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B².
 ## Číst moje e-maily
-Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění.
+Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění. U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.
 ## Cloudové úložiště
 Pokud uložíš zálohu do cloudové služby, úložiště provozuje ta firma podle svých vlastních podmínek a cen. Soubor se zamkne tvým heslem dřív, než opustí aplikaci.
 ## Tvoje možnosti

@@ -688,5 +688,12 @@
   "mailCheck": "Skontrolovať znova",
   "mailStop": "Odpojiť tento e-mail",
   "mailOlder": "Zobraziť staršie e-maily",
-  "mailCut": "Tento e-mail je pre aplikáciu príliš veľký. Jeho koniec tu chýba."
+  "mailCut": "Tento e-mail je pre aplikáciu príliš veľký. Jeho koniec tu chýba.",
+  "mailWithMicrosoft": "Prihlásiť sa cez Microsoft",
+  "mailMicrosoftHow": "Pre Outlook, Hotmail a pracovný e-mail od Microsoftu zadaj svoju adresu a ťukni na Prihlásiť sa cez Microsoft. Heslo pre aplikáciu na to nepotrebuješ.",
+  "mailCode": "Skopíruj tento kód a otvor stránku Microsoftu. Vlož tam kód a prihlás sa. Potom sa vráť sem.",
+  "mailCodeOpen": "Otvoriť stránku Microsoftu",
+  "mailImapOff": "Microsoft neotvára tvoju schránku? Na outlook.com otvor Nastavenia, Pošta, Preposielanie a IMAP a zapni IMAP. Potom to skús znova.",
+  "mailMicrosoftNo": "Microsoft ťa neprihlásil. Prihlás sa tam, prosím, znova.",
+  "mailMicrosoftPrivate": "Pri Microsofte sa prihlasuješ na jeho vlastnej stránke a CollabRater tvoje heslo nikdy nevidí."
 }

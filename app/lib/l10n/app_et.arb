@@ -688,5 +688,12 @@
   "mailCheck": "Kontrolli uuesti",
   "mailStop": "Katkesta selle e-posti ühendus",
   "mailOlder": "Näita vanemaid e-kirju",
-  "mailCut": "See e-kiri on rakenduse jaoks liiga suur. Selle lõpp on siit puudu."
+  "mailCut": "See e-kiri on rakenduse jaoks liiga suur. Selle lõpp on siit puudu.",
+  "mailWithMicrosoft": "Logi sisse Microsoftiga",
+  "mailMicrosoftHow": "Outlooki, Hotmaili ja Microsofti töömeili jaoks sisesta oma aadress ja puuduta Logi sisse Microsoftiga. Rakenduse parooli selleks vaja ei ole.",
+  "mailCode": "Kopeeri see kood ja ava Microsofti leht. Kleebi kood sinna ja logi sisse. Siis tule siia tagasi.",
+  "mailCodeOpen": "Ava Microsofti leht",
+  "mailImapOff": "Kas Microsoft ei ava sinu postkasti? Ava outlook.com-is Sätted, Meil, Edasisaatmine ja IMAP ning lülita IMAP sisse. Siis proovi uuesti.",
+  "mailMicrosoftNo": "Microsoft ei loginud sind sisse. Palun logi seal uuesti sisse.",
+  "mailMicrosoftPrivate": "Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi."
 }

@@ -701,3 +701,10 @@
 710|Bu e-postanın bağlantısını kes
 711|Daha eski e-postaları göster
 712|Bu e-posta uygulama için çok büyük. Sonu burada eksik.
+713|Microsoft ile oturum aç
+714|Outlook, Hotmail ve Microsoft iş e-postası için adresini gir ve Microsoft ile oturum aç’a dokun. Bunun için uygulama parolası gerekmez.
+715|Bu kodu kopyala ve Microsoft’un sayfasını aç. Kodu oraya yapıştır ve oturum aç. Sonra buraya dön.
+716|Microsoft’un sayfasını aç
+717|Microsoft gelen kutunu açmıyor mu? outlook.com’da Ayarlar, Posta, İletme ve IMAP’i aç ve IMAP’i etkinleştir. Sonra yeniden dene.
+718|Microsoft oturumunu açmadı. Lütfen orada yeniden oturum aç.
+719|Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.

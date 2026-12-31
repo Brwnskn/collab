@@ -709,3 +709,10 @@
 710|Scollega questa email
 711|Mostra le email più vecchie
 712|Questa email è troppo grande per l’app. Qui manca la fine.
+713|Accedi con Microsoft
+714|Per Outlook, Hotmail e la posta di lavoro di Microsoft, inserisci il tuo indirizzo e tocca Accedi con Microsoft. Non ti serve una password per le app.
+715|Copia questo codice e apri la pagina di Microsoft. Incolla lì il codice e accedi. Poi torna qui.
+716|Apri la pagina di Microsoft
+717|Microsoft non apre la tua casella? Su outlook.com apri Impostazioni, Posta, Inoltro e IMAP e attiva IMAP. Poi riprova.
+718|Microsoft non ti ha fatto accedere. Accedi di nuovo lì.
+719|Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.

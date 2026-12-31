@@ -705,3 +705,10 @@
 710|Atvienot šo e-pastu
 711|Rādīt vecākus e-pastus
 712|Šis e-pasts lietotnei ir par lielu. Tā beigu šeit trūkst.
+713|Pierakstīties ar Microsoft
+714|Outlook, Hotmail un Microsoft darba e-pastam ievadi savu adresi un pieskaries Pierakstīties ar Microsoft. Lietotnes parole tam nav vajadzīga.
+715|Nokopē šo kodu un atver Microsoft lapu. Ielīmē kodu tur un pieraksties. Tad atgriezies šeit.
+716|Atvērt Microsoft lapu
+717|Vai Microsoft neatver tavu pastkasti? Vietnē outlook.com atver Iestatījumi, Pasts, Pārsūtīšana un IMAP un ieslēdz IMAP. Tad mēģini vēlreiz.
+718|Microsoft tevi nepierakstīja. Lūdzu, pieraksties tur vēlreiz.
+719|Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli.

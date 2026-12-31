@@ -705,3 +705,10 @@
 710|Odspoji ovu e-poštu
 711|Prikaži starije e-poruke
 712|Ova e-poruka prevelika je za aplikaciju. Njezin kraj ovdje nedostaje.
+713|Prijava putem Microsofta
+714|Za Outlook, Hotmail i poslovnu e-poštu od Microsofta upiši svoju adresu i dodirni Prijava putem Microsofta. Za to ti ne treba lozinka za aplikaciju.
+715|Kopiraj ovaj kod i otvori Microsoftovu stranicu. Zalijepi kod ondje i prijavi se. Zatim se vrati ovamo.
+716|Otvori Microsoftovu stranicu
+717|Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.
+718|Microsoft te nije prijavio. Prijavi se ondje ponovno.
+719|Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.

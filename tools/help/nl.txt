@@ -374,9 +374,10 @@ De AI’s lezen alleen de woorden in dat bestand. Ze kunnen niet in je account r
 Wil je voltooid werk mailen, tik dan op de downloadpijl ernaast en daarna op Per e-mail versturen. In de editor staat dit in het menu met de drie puntjes. Lang werk wordt gekopieerd, dus plak het in de e-mail. Wil je het als Word- of PDF-bestand sturen, sla het bestand dan eerst op en voeg het toe aan je e-mail.
 ## Mijn e-mail lezen
 Open het menu, tik op Hulpmiddelen en daarna op E-mail → Mijn e-mail lezen.
-Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmail, Yahoo en iCloud maak je er een in de beveiligingsinstellingen van je account. Outlook en Hotmail kun je hier nog niet lezen, omdat Microsoft een eigen aanmelding wil.
+Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmail, Yahoo en iCloud maak je er een in de beveiligingsinstellingen van je account. Voor Outlook, Hotmail en werkmail van Microsoft vul je je adres in en tik je op Aanmelden bij Microsoft. Daar heb je geen app-wachtwoord voor nodig.
+Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.
 Tik op een bestand in een e-mail om het te openen. Daar kun je het aan je bericht toevoegen of opslaan. Een bestand dat de app niet kan tonen, wordt op je apparaat opgeslagen.
-Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox.
+Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox. Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.
 
 # Werken met code
 ## Om code vragen

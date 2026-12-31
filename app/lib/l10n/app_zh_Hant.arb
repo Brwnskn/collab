@@ -688,5 +688,12 @@
   "mailCheck": "再次檢查",
   "mailStop": "中斷此信箱的連線",
   "mailOlder": "顯示較早的郵件",
-  "mailCut": "這封郵件對應用程式來說太大。它的結尾在這裡缺少。"
+  "mailCut": "這封郵件對應用程式來說太大。它的結尾在這裡缺少。",
+  "mailWithMicrosoft": "使用 Microsoft 登入",
+  "mailMicrosoftHow": "對於 Outlook、Hotmail 和 Microsoft 的工作信箱，請輸入你的地址並點按「使用 Microsoft 登入」。這不需要應用程式專用密碼。",
+  "mailCode": "複製此代碼並開啟 Microsoft 的頁面。在那裡貼上代碼並登入。然後回到這裡。",
+  "mailCodeOpen": "開啟 Microsoft 的頁面",
+  "mailImapOff": "Microsoft 沒有開啟你的收件匣？請在 outlook.com 開啟設定、郵件、轉寄和 IMAP，並開啟 IMAP。然後再試一次。",
+  "mailMicrosoftNo": "Microsoft 未能讓你登入。請在那裡重新登入。",
+  "mailMicrosoftPrivate": "使用 Microsoft 時，你在 Microsoft 自己的頁面上登入，CollabRater 永遠看不到你的密碼。"
 }

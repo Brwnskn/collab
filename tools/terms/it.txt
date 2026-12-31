@@ -51,7 +51,7 @@ Se parli invece di scrivere, la tua voce viene trasformata in testo. Su Android 
 ## Videochiamate
 Una videochiamata avviene nel servizio che scegli, come Google Meet, Microsoft Teams o Zoom. Quell’azienda riceve la chiamata e segue la propria informativa sulla privacy. La chiamata non passa mai da B².
 ## Leggi le mie email
-Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella.
+Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella. Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.
 ## Archiviazione cloud
 Se salvi un backup in un servizio cloud, quell’azienda gestisce l’archiviazione secondo le proprie condizioni e i propri prezzi. Il file viene bloccato con la tua password prima di lasciare l’app.
 ## Le tue scelte

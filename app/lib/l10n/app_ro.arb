@@ -688,5 +688,12 @@
   "mailCheck": "Verifică din nou",
   "mailStop": "Deconectează acest e-mail",
   "mailOlder": "Arată e-mailurile mai vechi",
-  "mailCut": "Acest e-mail este prea mare pentru aplicație. Sfârșitul lui lipsește aici."
+  "mailCut": "Acest e-mail este prea mare pentru aplicație. Sfârșitul lui lipsește aici.",
+  "mailWithMicrosoft": "Conectare cu Microsoft",
+  "mailMicrosoftHow": "Pentru Outlook, Hotmail și e-mailul de serviciu de la Microsoft, introdu adresa ta și atinge Conectare cu Microsoft. Nu ai nevoie de o parolă de aplicație.",
+  "mailCode": "Copiază acest cod și deschide pagina Microsoft. Lipește codul acolo și conectează-te. Apoi revino aici.",
+  "mailCodeOpen": "Deschide pagina Microsoft",
+  "mailImapOff": "Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.",
+  "mailMicrosoftNo": "Microsoft nu te-a conectat. Conectează-te acolo din nou.",
+  "mailMicrosoftPrivate": "Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola."
 }

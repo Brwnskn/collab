@@ -374,9 +374,10 @@ IA-urile citesc doar cuvintele din acel fișier. Nu pot căuta în contul tău �
 Ca să trimiți prin e-mail o lucrare finalizată, apasă pe săgeata de descărcare de lângă ea, apoi pe Trimite prin e-mail. În editor, este în meniul cu trei puncte. O lucrare lungă se copiază, așa că lipește-o în e-mail. Ca să o trimiți ca fișier Word sau PDF, salvează mai întâi fișierul și atașează-l la e-mail.
 ## Citește e-mailurile mele
 Deschide meniul, apasă pe Instrumente, apoi pe E-mail → Citește e-mailurile mele.
-Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului. Outlook și Hotmail nu pot fi citite încă aici, pentru că Microsoft cere propria autentificare.
+Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. Gmail, Yahoo și iCloud îți permit să creezi una în setările de securitate ale contului. Pentru Outlook, Hotmail și e-mailul de serviciu de la Microsoft, introdu adresa ta și atinge Conectare cu Microsoft. Nu ai nevoie de o parolă de aplicație.
+Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.
 Atinge un fișier dintr-un e-mail ca să-l deschizi. De acolo îl poți adăuga la mesajul tău sau îl poți salva. Un fișier pe care aplicația nu îl poate arăta se salvează pe dispozitivul tău.
-Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta.
+Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta. Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.
 
 # Lucrul cu codul
 ## Cere cod

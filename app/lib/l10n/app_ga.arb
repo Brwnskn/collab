@@ -688,5 +688,12 @@
   "mailCheck": "Seiceáil arís",
   "mailStop": "Dícheangail an ríomhphost seo",
   "mailOlder": "Taispeáin ríomhphoist níos sine",
-  "mailCut": "Tá an ríomhphost seo rómhór don aip. Tá a dheireadh ar iarraidh anseo."
+  "mailCut": "Tá an ríomhphost seo rómhór don aip. Tá a dheireadh ar iarraidh anseo.",
+  "mailWithMicrosoft": "Sínigh isteach le Microsoft",
+  "mailMicrosoftHow": "Le haghaidh Outlook, Hotmail agus ríomhphost oibre ó Microsoft, cuir isteach do sheoladh agus tapáil Sínigh isteach le Microsoft. Ní gá pasfhocal aipe chuige sin.",
+  "mailCode": "Cóipeáil an cód seo agus oscail leathanach Microsoft. Greamaigh an cód ansin agus sínigh isteach. Ansin tar ar ais anseo.",
+  "mailCodeOpen": "Oscail leathanach Microsoft",
+  "mailImapOff": "Nach n-osclaíonn Microsoft do bhosca isteach? Ar outlook.com, oscail Socruithe, Ríomhphost, Cur ar aghaidh agus IMAP, agus cuir IMAP ar siúl. Ansin bain triail eile as.",
+  "mailMicrosoftNo": "Níor shínigh Microsoft isteach thú. Sínigh isteach ansin arís, le do thoil.",
+  "mailMicrosoftPrivate": "Le Microsoft, síníonn tú isteach ar leathanach Microsoft féin, agus ní fheiceann CollabRater do phasfhocal riamh."
 }

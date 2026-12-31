@@ -688,5 +688,12 @@
   "mailCheck": "Tarkista uudelleen",
   "mailStop": "Katkaise tämän sähköpostin yhteys",
   "mailOlder": "Näytä vanhemmat sähköpostit",
-  "mailCut": "Tämä sähköposti on liian suuri sovellukselle. Sen loppu puuttuu täältä."
+  "mailCut": "Tämä sähköposti on liian suuri sovellukselle. Sen loppu puuttuu täältä.",
+  "mailWithMicrosoft": "Kirjaudu Microsoftilla",
+  "mailMicrosoftHow": "Outlookia, Hotmailia ja Microsoftin työsähköpostia varten anna osoitteesi ja napauta Kirjaudu Microsoftilla. Et tarvitse siihen sovellussalasanaa.",
+  "mailCode": "Kopioi tämä koodi ja avaa Microsoftin sivu. Liitä koodi sinne ja kirjaudu sisään. Palaa sitten tänne.",
+  "mailCodeOpen": "Avaa Microsoftin sivu",
+  "mailImapOff": "Eikö Microsoft avaa postilaatikkoasi? Avaa outlook.comissa Asetukset, Sähköposti, Edelleenlähetys ja IMAP ja ota IMAP käyttöön. Yritä sitten uudelleen.",
+  "mailMicrosoftNo": "Microsoft ei kirjannut sinua sisään. Kirjaudu siellä uudelleen.",
+  "mailMicrosoftPrivate": "Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi."
 }

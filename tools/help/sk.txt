@@ -374,9 +374,10 @@ AI čítajú iba slová v tom súbore. Nemôžu prezerať tvoj účet ani v ňom
 Ak chceš poslať hotovú prácu e-mailom, ťukni na šípku sťahovania vedľa nej a potom na Poslať e-mailom. V editore je to v ponuke s tromi bodkami. Dlhá práca sa skopíruje, takže ju do e-mailu vlož. Ak ju chceš poslať ako súbor Word alebo PDF, najprv súbor ulož a potom ho prilož k e-mailu.
 ## Čítať moje e-maily
 Otvor ponuku, ťukni na Nástroje a potom na E-mail → Čítať moje e-maily.
-Zadaj svoju e-mailovú adresu a heslo pre aplikáciu, nie svoje bežné heslo. V Gmaile, Yahoo a iCloude si ho vytvoríš v nastaveniach zabezpečenia účtu. Outlook a Hotmail sa tu zatiaľ nedajú čítať, pretože Microsoft vyžaduje vlastné prihlásenie.
+Zadaj svoju e-mailovú adresu a heslo pre aplikáciu, nie svoje bežné heslo. V Gmaile, Yahoo a iCloude si ho vytvoríš v nastaveniach zabezpečenia účtu. Pre Outlook, Hotmail a pracovný e-mail od Microsoftu zadaj svoju adresu a ťukni na Prihlásiť sa cez Microsoft. Heslo pre aplikáciu na to nepotrebuješ.
+Microsoft neotvára tvoju schránku? Na outlook.com otvor Nastavenia, Pošta, Preposielanie a IMAP a zapni IMAP. Potom to skús znova.
 Ťukni na súbor v e-maile a otvorí sa. Odtiaľ ho môžeš pridať k svojej správe alebo uložiť. Súbor, ktorý aplikácia nevie zobraziť, sa uloží do tvojho zariadenia.
-Tvoje zariadenie hovorí priamo s tvojou e-mailovou spoločnosťou a B² z toho nič nevidí. Heslo zostáva zamknuté v tomto zariadení a nie je v zálohe. AI vidia e-mail, len keď ho pridáš k správe. Čítanie tu v tvojej schránke nič nezmení.
+Tvoje zariadenie hovorí priamo s tvojou e-mailovou spoločnosťou a B² z toho nič nevidí. Heslo zostáva zamknuté v tomto zariadení a nie je v zálohe. AI vidia e-mail, len keď ho pridáš k správe. Čítanie tu v tvojej schránke nič nezmení. Pri Microsofte sa prihlasuješ na jeho vlastnej stránke a CollabRater tvoje heslo nikdy nevidí.
 
 # Práca s kódom
 ## Žiadosť o kód

@@ -709,3 +709,10 @@
 710|Deze e-mail loskoppelen
 711|Oudere e-mails tonen
 712|Deze e-mail is te groot voor de app. Het einde ontbreekt hier.
+713|Aanmelden bij Microsoft
+714|Voor Outlook, Hotmail en werkmail van Microsoft vul je je adres in en tik je op Aanmelden bij Microsoft. Daar heb je geen app-wachtwoord voor nodig.
+715|Kopieer deze code en open de pagina van Microsoft. Plak de code daar en meld je aan. Kom daarna hier terug.
+716|Pagina van Microsoft openen
+717|Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.
+718|Microsoft heeft je niet aangemeld. Meld je daar opnieuw aan.
+719|Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.

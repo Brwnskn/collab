@@ -688,5 +688,12 @@
   "mailCheck": "Pārbaudīt vēlreiz",
   "mailStop": "Atvienot šo e-pastu",
   "mailOlder": "Rādīt vecākus e-pastus",
-  "mailCut": "Šis e-pasts lietotnei ir par lielu. Tā beigu šeit trūkst."
+  "mailCut": "Šis e-pasts lietotnei ir par lielu. Tā beigu šeit trūkst.",
+  "mailWithMicrosoft": "Pierakstīties ar Microsoft",
+  "mailMicrosoftHow": "Outlook, Hotmail un Microsoft darba e-pastam ievadi savu adresi un pieskaries Pierakstīties ar Microsoft. Lietotnes parole tam nav vajadzīga.",
+  "mailCode": "Nokopē šo kodu un atver Microsoft lapu. Ielīmē kodu tur un pieraksties. Tad atgriezies šeit.",
+  "mailCodeOpen": "Atvērt Microsoft lapu",
+  "mailImapOff": "Vai Microsoft neatver tavu pastkasti? Vietnē outlook.com atver Iestatījumi, Pasts, Pārsūtīšana un IMAP un ieslēdz IMAP. Tad mēģini vēlreiz.",
+  "mailMicrosoftNo": "Microsoft tevi nepierakstīja. Lūdzu, pieraksties tur vēlreiz.",
+  "mailMicrosoftPrivate": "Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli."
 }

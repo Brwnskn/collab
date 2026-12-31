@@ -6,17 +6,23 @@ import 'dart:typed_data';
 
 import 'mail_east.dart';
 import 'mail_letters.dart';
+import 'mail_microsoft.dart';
 
 /// Reads the user's own inbox, of any company that offers IMAP. (Carl, Dec 31, 2026: any email, not only Gmail.)
 /// The device talks straight to that company. Nothing passes B², and nothing in the mailbox is changed, not even what counts as read.
 class MailAccount {
-  const MailAccount(this.address, this.password, this.server);
-  factory MailAccount.fromJson(Map<String, dynamic> j) => MailAccount(j['address'], j['password'], j['server']);
+  const MailAccount(this.address, this.password, this.server, {this.microsoft = false});
+  factory MailAccount.fromJson(Map<String, dynamic> j) => MailAccount(j['address'], j['password'], j['server'], microsoft: j['microsoft'] == true);
+
+  /// With Microsoft, [password] is not a password. It is the key that Microsoft gave the app when the user signed in there.
   final String address, password, server;
-  Map<String, dynamic> toJson() => {'address': address, 'password': password, 'server': server};
+  final bool microsoft;
+  Map<String, dynamic> toJson() => {'address': address, 'password': password, 'server': server, if (microsoft) 'microsoft': true};
 }
 
 /// 'login' when the company refuses the address or the password, 'offline' when it can't be reached.
+/// 'microsoft-off' when Microsoft lets the user in but not into the inbox, 'microsoft-again' when it wants a new sign-in, and
+/// 'microsoft-no' when nobody signed in there.
 class MailProblem implements Exception {
   const MailProblem(this.name);
   final String name;
@@ -44,6 +50,9 @@ typedef MailFile = ({String name, Uint8List bytes});
 
 /// What is in one email. [cut] when only its beginning was fetched, so a file at the end may be missing or broken.
 typedef MailWords = ({String text, List<MailFile> files, bool cut});
+
+/// Where Microsoft keeps every inbox, its own addresses and those of companies.
+const microsoftServer = 'outlook.office365.com';
 
 /// Microsoft lets no app in with a password any more, only through its own sign-in.
 bool microsoftMail(String address) => RegExp(r'@(outlook|hotmail|live|msn)\.[a-z.]+$').hasMatch(address.trim().toLowerCase());
@@ -105,11 +114,16 @@ Future<MailWords> readLetter(MailAccount a, int uid, {MailLine line = _secure, b
 Future<MailWords> _apart(Uint8List mail, bool cut) => Isolate.run(() => mailWords(mail, cut: cut));
 
 Future<R> _with<R>(MailAccount a, MailLine line, Future<R> Function(_Imap) work) async {
+  final key = a.microsoft ? await microsoftKey(a) : null;
   Socket? socket;
   try {
     socket = await line(a.server);
     final m = _Imap(socket);
-    await m.signIn(a.address.trim(), a.password);
+    if (key != null) {
+      await m.signInWithKey(a.address.trim(), key);
+    } else {
+      await m.signIn(a.address.trim(), a.password);
+    }
     return await work(m);
   } on MailProblem {
     rethrow;
@@ -187,6 +201,9 @@ class _Imap {
       if (answer.$1.startsWith('+') && then != null) {
         _socket.add(utf8.encode('$then\r\n'));
         then = null;
+      } else if (answer.$1.startsWith('+')) {
+        // The server says why it refuses, and waits for an empty line.
+        _socket.add(utf8.encode('\r\n'));
       } else {
         answers.add(answer);
       }
@@ -199,6 +216,16 @@ class _Imap {
     final groups = RegExp(r'^[a-z]{4}([ -][a-z]{4}){3}$').hasMatch(password.trim());
     final word = groups ? password.trim().replaceAll(' ', '') : password;
     await ask('AUTHENTICATE PLAIN', then: base64Encode(utf8.encode('\u0000$address\u0000$word')));
+  }
+
+  /// With the key from Microsoft. The two signs between the parts are part of its rule.
+  Future<void> signInWithKey(String address, String key) async {
+    await _line();
+    try {
+      await ask('AUTHENTICATE XOAUTH2', then: base64Encode(utf8.encode('user=$address\u0001auth=Bearer $key\u0001\u0001')));
+    } on MailProblem catch (e) {
+      throw MailProblem(e.name == 'login' ? 'microsoft-off' : e.name);
+    }
   }
 
   /// Opens the inbox only for reading. Returns how many emails are in it.

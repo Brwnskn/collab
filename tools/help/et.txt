@@ -374,9 +374,10 @@ TI-d loevad ainult selle faili sõnu. Nad ei saa sinu kontot sirvida ega seal mi
 Valmis töö saatmiseks e-postiga puuduta selle kõrval allalaadimisnoolt ja seejärel Saada e-postiga. Redaktoris on see kolme punkti menüüs. Pikk töö kopeeritakse, nii et kleebi see e-kirja. Et saata seda Wordi või PDF-failina, salvesta kõigepealt fail ja lisa see siis e-kirja manusena.
 ## Loe minu e-kirju
 Ava menüü, puuduta Tööriistad ja seejärel E-post → Loe minu e-kirju.
-Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes. Outlooki ja Hotmaili ei saa siin veel lugeda, sest Microsoft nõuab oma sisselogimist.
+Sisesta oma e-posti aadress ja rakenduse parool, mitte tavaline parool. Gmailis, Yahoos ja iCloudis saad selle luua konto turvaseadetes. Outlooki, Hotmaili ja Microsofti töömeili jaoks sisesta oma aadress ja puuduta Logi sisse Microsoftiga. Rakenduse parooli selleks vaja ei ole.
+Kas Microsoft ei ava sinu postkasti? Ava outlook.com-is Sätted, Meil, Edasisaatmine ja IMAP ning lülita IMAP sisse. Siis proovi uuesti.
 Puuduta e-kirjas olevat faili, et see avada. Sealt saad selle oma sõnumile lisada või salvestada. Fail, mida rakendus näidata ei saa, salvestatakse sinu seadmesse.
-Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi.
+Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi. Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.
 
 # Töö koodiga
 ## Küsi koodi

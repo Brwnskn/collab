@@ -688,5 +688,12 @@
   "mailCheck": "Provjeri ponovno",
   "mailStop": "Odspoji ovu e-poštu",
   "mailOlder": "Prikaži starije e-poruke",
-  "mailCut": "Ova e-poruka prevelika je za aplikaciju. Njezin kraj ovdje nedostaje."
+  "mailCut": "Ova e-poruka prevelika je za aplikaciju. Njezin kraj ovdje nedostaje.",
+  "mailWithMicrosoft": "Prijava putem Microsofta",
+  "mailMicrosoftHow": "Za Outlook, Hotmail i poslovnu e-poštu od Microsofta upiši svoju adresu i dodirni Prijava putem Microsofta. Za to ti ne treba lozinka za aplikaciju.",
+  "mailCode": "Kopiraj ovaj kod i otvori Microsoftovu stranicu. Zalijepi kod ondje i prijavi se. Zatim se vrati ovamo.",
+  "mailCodeOpen": "Otvori Microsoftovu stranicu",
+  "mailImapOff": "Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.",
+  "mailMicrosoftNo": "Microsoft te nije prijavio. Prijavi se ondje ponovno.",
+  "mailMicrosoftPrivate": "Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku."
 }

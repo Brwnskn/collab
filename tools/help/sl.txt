@@ -374,9 +374,10 @@ UI berejo samo besede iz te datoteke. Po tvojem računu ne morejo brskati niti v
 Če želiš po e-pošti poslati končano delo, tapni puščico za prenos ob njem in nato Pošlji po e-pošti. V urejevalniku je to v meniju s tremi pikami. Dolgo delo se kopira, zato ga prilepi v e-sporočilo. Če ga želiš poslati kot datoteko Word ali PDF, najprej shrani datoteko in jo nato priloži e-sporočilu.
 ## Beri mojo e-pošto
 Odpri meni, tapni Orodja in nato E-pošta → Beri mojo e-pošto.
-Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa. Outlooka in Hotmaila tukaj še ni mogoče brati, ker Microsoft zahteva lastno prijavo.
+Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail, Yahoo in iCloud ti omogočajo, da ga ustvariš v varnostnih nastavitvah računa. Za Outlook, Hotmail in službeno e-pošto Microsofta vnesi svoj naslov in tapni Prijava z Microsoftom. Gesla za aplikacijo za to ne potrebuješ.
+Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.
 Tapni datoteko v e-pošti, da jo odpreš. Od tam jo lahko dodaš svojemu sporočilu ali shraniš. Datoteka, ki je aplikacija ne more prikazati, se shrani v tvojo napravo.
-Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar.
+Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar. Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
 
 # Delo s kodo
 ## Prosi za kodo

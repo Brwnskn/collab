@@ -688,5 +688,12 @@
   "mailCheck": "Kontrollera igen",
   "mailStop": "Koppla från den här e-posten",
   "mailOlder": "Visa äldre e-post",
-  "mailCut": "Det här mejlet är för stort för appen. Slutet saknas här."
+  "mailCut": "Det här mejlet är för stort för appen. Slutet saknas här.",
+  "mailWithMicrosoft": "Logga in med Microsoft",
+  "mailMicrosoftHow": "För Outlook, Hotmail och jobbmejl från Microsoft skriver du din adress och trycker på Logga in med Microsoft. Du behöver inget applösenord för det.",
+  "mailCode": "Kopiera den här koden och öppna Microsofts sida. Klistra in koden där och logga in. Kom sedan tillbaka hit.",
+  "mailCodeOpen": "Öppna Microsofts sida",
+  "mailImapOff": "Öppnar Microsoft inte din inkorg? På outlook.com öppnar du Inställningar, E-post, Vidarebefordran och IMAP och slår på IMAP. Försök sedan igen.",
+  "mailMicrosoftNo": "Microsoft loggade inte in dig. Logga in där igen.",
+  "mailMicrosoftPrivate": "Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord."
 }

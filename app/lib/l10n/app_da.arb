@@ -688,5 +688,12 @@
   "mailCheck": "Tjek igen",
   "mailStop": "Afbryd denne e-mail",
   "mailOlder": "Vis ældre e-mails",
-  "mailCut": "Denne e-mail er for stor til appen. Slutningen mangler her."
+  "mailCut": "Denne e-mail er for stor til appen. Slutningen mangler her.",
+  "mailWithMicrosoft": "Log ind med Microsoft",
+  "mailMicrosoftHow": "Til Outlook, Hotmail og arbejdsmail fra Microsoft skal du indtaste din adresse og trykke på Log ind med Microsoft. Du behøver ingen app-adgangskode til det.",
+  "mailCode": "Kopiér denne kode, og åbn Microsofts side. Indsæt koden der, og log ind. Kom så tilbage hertil.",
+  "mailCodeOpen": "Åbn Microsofts side",
+  "mailImapOff": "Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.",
+  "mailMicrosoftNo": "Microsoft loggede dig ikke ind. Log ind der igen.",
+  "mailMicrosoftPrivate": "Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode."
 }

@@ -374,9 +374,10 @@ AI’erne læser kun ordene i den fil. De kan ikke se din konto igennem eller æ
 Vil du sende færdigt arbejde med e-mail, så tryk på downloadpilen ved siden af det og derefter på Send med e-mail. I editoren er det i menuen med de tre prikker. Langt arbejde bliver kopieret, så sæt det ind i e-mailen. Vil du sende det som en Word- eller PDF-fil, så gem filen først, og vedhæft den i din e-mail.
 ## Læs mine e-mails
 Åbn menuen, tryk på Værktøjer og derefter på E-mail → Læs mine e-mails.
-Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. Gmail, Yahoo og iCloud lader dig lave en i kontoens sikkerhedsindstillinger. Outlook og Hotmail kan ikke læses her endnu, fordi Microsoft kræver sit eget login.
+Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. Gmail, Yahoo og iCloud lader dig lave en i kontoens sikkerhedsindstillinger. Til Outlook, Hotmail og arbejdsmail fra Microsoft skal du indtaste din adresse og trykke på Log ind med Microsoft. Du behøver ingen app-adgangskode til det.
+Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.
 Tryk på en fil i en e-mail for at åbne den. Derfra kan du føje den til din besked eller gemme den. En fil, som appen ikke kan vise, gemmes på din enhed.
-Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse.
+Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse. Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.
 
 # Arbejd med kode
 ## Bed om kode

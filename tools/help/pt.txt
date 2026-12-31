@@ -374,9 +374,10 @@ As IA leem apenas as palavras desse ficheiro. Não podem ver a tua conta nem mud
 Para enviares por e-mail um trabalho terminado, toca na seta de transferência ao lado e depois em Enviar por e-mail. No editor está no menu dos três pontos. Um trabalho longo é copiado, por isso cola-o no e-mail. Para o enviares como ficheiro Word ou PDF, guarda primeiro o ficheiro e anexa-o no teu e-mail.
 ## Ler o meu email
 Abre o menu, toca em Ferramentas e depois em E-mail → Ler o meu email.
-Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta. O Outlook e o Hotmail ainda não podem ser lidos aqui, porque a Microsoft exige o seu próprio início de sessão.
+Escreve o teu endereço de email e uma palavra-passe de aplicação, não a tua palavra-passe normal. O Gmail, o Yahoo e o iCloud deixam-te criar uma nas definições de segurança da conta. Para o Outlook, o Hotmail e o email de trabalho da Microsoft, escreve o teu endereço e toca em Iniciar sessão com a Microsoft. Para isso não precisas de palavra-passe de aplicação.
+A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.
 Toca num ficheiro de um email para o abrir. A partir daí podes adicioná-lo à tua mensagem ou guardá-lo. Um ficheiro que a app não consegue mostrar é guardado no teu dispositivo.
-O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio.
+O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio. Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
 
 # Trabalhar com código
 ## Pedir código

@@ -374,9 +374,10 @@ AI čitaju samo riječi iz te datoteke. Ne mogu pregledavati tvoj račun ni išt
 Da gotov rad pošalješ e-poštom, dodirni strelicu za preuzimanje pokraj njega, a zatim Pošalji e-poštom. U uređivaču je to u izborniku s tri točke. Dugačak se rad kopira, pa ga zalijepi u e-poruku. Da ga pošalješ kao datoteku Word ili PDF, najprije spremi datoteku pa je priloži e-poruci.
 ## Čitaj moju e-poštu
 Otvori izbornik, dodirni Alati, a zatim E-pošta → Čitaj moju e-poštu.
-Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa. Outlook i Hotmail ovdje se još ne mogu čitati jer Microsoft traži vlastitu prijavu.
+Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmail, Yahoo i iCloud omogućuju ti da je izradiš u sigurnosnim postavkama računa. Za Outlook, Hotmail i poslovnu e-poštu od Microsofta upiši svoju adresu i dodirni Prijava putem Microsofta. Za to ti ne treba lozinka za aplikaciju.
+Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.
 Dodirni datoteku u e-poruci da je otvoriš. Odatle je možeš dodati svojoj poruci ili spremiti. Datoteka koju aplikacija ne može prikazati sprema se na tvoj uređaj.
-Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću.
+Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću. Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
 
 # Rad s kodom
 ## Zatraži kod

@@ -705,3 +705,10 @@
 710|E-mail leválasztása
 711|Régebbi e-mailek megjelenítése
 712|Ez az e-mail túl nagy az alkalmazásnak. A vége itt hiányzik.
+713|Bejelentkezés Microsofttal
+714|Outlook, Hotmail és a Microsoft céges e-mailje esetén add meg a címedet, és koppints a Bejelentkezés Microsofttal gombra. Ehhez nem kell alkalmazásjelszó.
+715|Másold ki ezt a kódot, és nyisd meg a Microsoft oldalát. Illeszd be ott a kódot, és jelentkezz be. Aztán gyere vissza ide.
+716|A Microsoft oldalának megnyitása
+717|A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.
+718|A Microsoft nem jelentkeztetett be. Kérjük, jelentkezz be ott újra.
+719|A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.

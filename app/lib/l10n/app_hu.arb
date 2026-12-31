@@ -688,5 +688,12 @@
   "mailCheck": "Ellenőrzés újra",
   "mailStop": "E-mail leválasztása",
   "mailOlder": "Régebbi e-mailek megjelenítése",
-  "mailCut": "Ez az e-mail túl nagy az alkalmazásnak. A vége itt hiányzik."
+  "mailCut": "Ez az e-mail túl nagy az alkalmazásnak. A vége itt hiányzik.",
+  "mailWithMicrosoft": "Bejelentkezés Microsofttal",
+  "mailMicrosoftHow": "Outlook, Hotmail és a Microsoft céges e-mailje esetén add meg a címedet, és koppints a Bejelentkezés Microsofttal gombra. Ehhez nem kell alkalmazásjelszó.",
+  "mailCode": "Másold ki ezt a kódot, és nyisd meg a Microsoft oldalát. Illeszd be ott a kódot, és jelentkezz be. Aztán gyere vissza ide.",
+  "mailCodeOpen": "A Microsoft oldalának megnyitása",
+  "mailImapOff": "A Microsoft nem nyitja meg a postafiókodat? Az outlook.com oldalon nyisd meg a Beállítások, E-mail, Továbbítás és IMAP részt, és kapcsold be az IMAP-ot. Aztán próbáld újra.",
+  "mailMicrosoftNo": "A Microsoft nem jelentkeztetett be. Kérjük, jelentkezz be ott újra.",
+  "mailMicrosoftPrivate": "A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat."
 }

@@ -688,5 +688,12 @@
   "mailCheck": "Yeniden kontrol et",
   "mailStop": "Bu e-postanın bağlantısını kes",
   "mailOlder": "Daha eski e-postaları göster",
-  "mailCut": "Bu e-posta uygulama için çok büyük. Sonu burada eksik."
+  "mailCut": "Bu e-posta uygulama için çok büyük. Sonu burada eksik.",
+  "mailWithMicrosoft": "Microsoft ile oturum aç",
+  "mailMicrosoftHow": "Outlook, Hotmail ve Microsoft iş e-postası için adresini gir ve Microsoft ile oturum aç’a dokun. Bunun için uygulama parolası gerekmez.",
+  "mailCode": "Bu kodu kopyala ve Microsoft’un sayfasını aç. Kodu oraya yapıştır ve oturum aç. Sonra buraya dön.",
+  "mailCodeOpen": "Microsoft’un sayfasını aç",
+  "mailImapOff": "Microsoft gelen kutunu açmıyor mu? outlook.com’da Ayarlar, Posta, İletme ve IMAP’i aç ve IMAP’i etkinleştir. Sonra yeniden dene.",
+  "mailMicrosoftNo": "Microsoft oturumunu açmadı. Lütfen orada yeniden oturum aç.",
+  "mailMicrosoftPrivate": "Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez."
 }

@@ -705,3 +705,10 @@
 710|Koppla från den här e-posten
 711|Visa äldre e-post
 712|Det här mejlet är för stort för appen. Slutet saknas här.
+713|Logga in med Microsoft
+714|För Outlook, Hotmail och jobbmejl från Microsoft skriver du din adress och trycker på Logga in med Microsoft. Du behöver inget applösenord för det.
+715|Kopiera den här koden och öppna Microsofts sida. Klistra in koden där och logga in. Kom sedan tillbaka hit.
+716|Öppna Microsofts sida
+717|Öppnar Microsoft inte din inkorg? På outlook.com öppnar du Inställningar, E-post, Vidarebefordran och IMAP och slår på IMAP. Försök sedan igen.
+718|Microsoft loggade inte in dig. Logga in där igen.
+719|Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.
