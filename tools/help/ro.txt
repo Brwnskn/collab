@@ -418,7 +418,7 @@ Dacă elimini aplicația, contul tău nu se șterge. Un cont care nu este folosi
 
 # Siguranță
 ## Ce nu este permis
-Nu ai voie să folosești CollabRater ca să ameninți, să plănuiești sau să faci rău cuiva. Mesajele sunt verificate înainte să plece. Dacă unul este oprit, aplicația îți spune de ce. Poveștile sumbre sau violente sunt permise, dar nu și instrucțiuni reale pentru a răni oameni. Într-o conversație vorbită cu propria cheie, primul IA primește cuvintele tale chiar în timp ce sunt verificate.
+Nu ai voie să folosești CollabRater ca să ameninți, să plănuiești sau să faci rău cuiva. Mesajele sunt verificate înainte să plece. Dacă unul este oprit, aplicația îți spune de ce. Poveștile sumbre sau violente sunt permise, dar nu și instrucțiuni reale pentru a răni oameni. Într-o conversație vorbită cu propria cheie, primul IA primește cuvintele tale chiar în timp ce sunt verificate. Doar primul, pentru că trimiterea lor din timp către toate IA-urile ți-ar consuma limitele mai repede.
 Și fiecare răspuns scris este verificat înainte să îl vezi sau să îl auzi, așa că durează puțin mai mult. Dacă verificarea nu se poate face, răspunsul rămâne ascuns. Apasă pe Verifică din nou ca să mai încerci o dată, cât timp aplicația este deschisă.
 ## Dacă tu sau altcineva este în pericol
 Sună la numărul de urgență local. CollabRater nu este un serviciu de urgență și nimeni nu supraveghează fiecare conversație.

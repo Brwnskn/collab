@@ -418,7 +418,7 @@ Remover a app não elimina a tua conta. Uma conta que não é usada durante 6 me
 
 # Segurança
 ## O que não é permitido
-Não podes usar o CollabRater para ameaçar, planear ou causar danos a ninguém. As mensagens são verificadas antes de saírem. Se uma for travada, a app diz-te porquê. São permitidas histórias sombrias ou violentas, mas não instruções reais para magoar pessoas. Numa conversa falada com a tua própria chave, a primeira IA já recebe as tuas palavras enquanto são verificadas.
+Não podes usar o CollabRater para ameaçar, planear ou causar danos a ninguém. As mensagens são verificadas antes de saírem. Se uma for travada, a app diz-te porquê. São permitidas histórias sombrias ou violentas, mas não instruções reais para magoar pessoas. Numa conversa falada com a tua própria chave, a primeira IA já recebe as tuas palavras enquanto são verificadas. Só a primeira, porque enviá-las mais cedo a todas as IA esgotaria os teus limites mais depressa.
 Cada resposta escrita também é verificada antes de a veres ou ouvires, por isso demora mais um momento. Se a verificação não for possível, a resposta fica oculta. Toca em Verificar de novo para tentar outra vez, enquanto a app estiver aberta.
 ## Se tu ou outra pessoa estiverem em perigo
 Liga para o número de emergência local. O CollabRater não é um serviço de emergência, e ninguém vigia todos os chats.

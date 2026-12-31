@@ -418,7 +418,7 @@ Sovelluksen poistaminen ei poista tiliäsi. Tili, jota ei käytetä 6 kuukauteen
 
 # Turvallisuus
 ## Mikä ei ole sallittua
-Et saa käyttää CollabRateria uhkailuun etkä vahingon suunnitteluun tai aiheuttamiseen kenellekään. Viestit tarkistetaan ennen lähettämistä. Jos viesti pysäytetään, sovellus kertoo syyn. Synkät tai väkivaltaiset tarinat ovat sallittuja, mutta todelliset ohjeet ihmisten satuttamiseen eivät ole. Puhutussa keskustelussa omalla avaimellasi ensimmäinen tekoäly saa sanasi jo tarkistuksen aikana.
+Et saa käyttää CollabRateria uhkailuun etkä vahingon suunnitteluun tai aiheuttamiseen kenellekään. Viestit tarkistetaan ennen lähettämistä. Jos viesti pysäytetään, sovellus kertoo syyn. Synkät tai väkivaltaiset tarinat ovat sallittuja, mutta todelliset ohjeet ihmisten satuttamiseen eivät ole. Puhutussa keskustelussa omalla avaimellasi ensimmäinen tekoäly saa sanasi jo tarkistuksen aikana. Vain ensimmäinen, koska lähettäminen etukäteen kaikille tekoälyille kuluttaisi rajasi nopeammin loppuun.
 Myös jokainen kirjoitettu vastaus tarkistetaan, ennen kuin näet tai kuulet sen, joten se kestää hetken pidempään. Jos tarkistusta ei voida tehdä, vastaus pysyy piilossa. Napauta Tarkista uudelleen ja yritä vielä kerran, niin kauan kuin sovellus on auki.
 ## Jos sinä tai joku muu on vaarassa
 Soita paikalliseen hätänumeroon. CollabRater ei ole hätäpalvelu, eikä kukaan seuraa jokaista keskustelua.

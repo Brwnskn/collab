@@ -418,7 +418,7 @@ Quitar la app no elimina tu cuenta. Una cuenta que no se usa durante 6 meses se 
 
 # Seguridad
 ## Qué no está permitido
-No puedes usar CollabRater para amenazar, planear ni causar daño a nadie. Los mensajes se comprueban antes de salir. Si uno se detiene, la app te dice por qué. Se permiten historias oscuras o violentas, pero no instrucciones reales para hacer daño a personas. En una conversación hablada con tu propia clave, la primera IA ya recibe tus palabras mientras se comprueban.
+No puedes usar CollabRater para amenazar, planear ni causar daño a nadie. Los mensajes se comprueban antes de salir. Si uno se detiene, la app te dice por qué. Se permiten historias oscuras o violentas, pero no instrucciones reales para hacer daño a personas. En una conversación hablada con tu propia clave, la primera IA ya recibe tus palabras mientras se comprueban. Solo la primera, porque enviarlas antes a todas las IA agotaría tus límites más rápido.
 También se comprueba cada respuesta escrita antes de que la veas o la oigas, por eso tarda un momento más. Si no se puede comprobar, la respuesta sigue oculta. Toca Comprobar de nuevo para volver a intentarlo, mientras la app siga abierta.
 ## Si tú u otra persona estáis en peligro
 Llama al número de emergencias de tu zona. CollabRater no es un servicio de emergencias y nadie vigila todos los chats.

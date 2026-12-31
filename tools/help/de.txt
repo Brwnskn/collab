@@ -416,7 +416,7 @@ Wenn du die App entfernst, wird dein Konto nicht gelöscht. Ein Konto, das 6 Mon
 
 # Sicherheit
 ## Was nicht erlaubt ist
-Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nachrichten werden geprüft, bevor sie rausgehen. Wird eine gestoppt, sagt dir die App, warum. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht. In einem gesprochenen Gespräch mit deinem eigenen Schlüssel bekommt die erste KI deine Worte schon, während sie geprüft werden.
+Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nachrichten werden geprüft, bevor sie rausgehen. Wird eine gestoppt, sagt dir die App, warum. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht. In einem gesprochenen Gespräch mit deinem eigenen Schlüssel bekommt die erste KI deine Worte schon, während sie geprüft werden. Nur die erste, denn sie früh an alle KIs zu schicken, würde deine Limits schneller aufbrauchen.
 Auch jede geschriebene Antwort wird geprüft, bevor du sie siehst oder hörst. Darum dauert sie einen Moment länger. Ist die Prüfung nicht möglich, bleibt die Antwort verborgen. Tippe auf „Noch einmal prüfen“, um es erneut zu versuchen, solange die App offen bleibt.
 ## Wenn du oder jemand anderes in Gefahr ist
 Ruf die Notrufnummer an deinem Ort an. CollabRater ist kein Notdienst, und niemand liest jeden Chat mit.

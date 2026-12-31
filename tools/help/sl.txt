@@ -418,7 +418,7 @@ Z odstranitvijo aplikacije se tvoj račun ne izbriše. Račun, ki se ne uporablj
 
 # Varnost
 ## Kaj ni dovoljeno
-CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje oziroma povzročanje škode komur koli. Sporočila se preverijo, preden se pošljejo. Če je katero ustavljeno, ti aplikacija pove, zakaj. Temačne ali nasilne zgodbe so dovoljene, resnična navodila za poškodovanje ljudi pa ne. V govorjenem pogovoru z lastnim ključem prva UI dobi tvoje besede že med preverjanjem.
+CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje oziroma povzročanje škode komur koli. Sporočila se preverijo, preden se pošljejo. Če je katero ustavljeno, ti aplikacija pove, zakaj. Temačne ali nasilne zgodbe so dovoljene, resnična navodila za poškodovanje ljudi pa ne. V govorjenem pogovoru z lastnim ključem prva UI dobi tvoje besede že med preverjanjem. Samo prva, ker bi zgodnje pošiljanje vsem UI hitreje porabilo tvoje omejitve.
 Tudi vsak pisni odgovor se preveri, preden ga vidiš ali slišiš, zato traja trenutek dlje. Če preverjanja ni mogoče opraviti, odgovor ostane skrit. Tapni Preveri znova, da poskusiš še enkrat, dokler je aplikacija odprta.
 ## Če si v nevarnosti ti ali kdo drug
 Pokliči lokalno številko za klic v sili. CollabRater ni nujna služba in nihče ne spremlja vsakega klepeta.
