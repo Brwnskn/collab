@@ -45,9 +45,9 @@ With your own keys, your messages go straight from your device to those AI compa
 ## The AI companies
 Every AI company you use receives what you send to its AI and follows its own privacy policy. Some use messages on free keys to improve their products. Do not send anything you want to keep secret.
 ## Safety
-Messages are checked for threats, harm to children, danger to life and signs that the user is under 18. When there is a serious danger, a record of the kind of danger may be kept, a person may review it, and the authorities may be told where the law requires or allows it.
+Messages are checked for threats, harm to children, danger to life and signs that the user is under 18. When there is a serious danger, a record of the kind of danger may be kept, a person may review it, and the authorities may be told where the law requires or allows it. If we learn of sexual material involving anyone under 18, we report it to the authorities. In the United States we do that through the CyberTipline of the National Center for Missing & Exploited Children.
 ## Voice
-If you speak instead of typing, your device turns your voice into text. It may use Google, Microsoft or the device’s maker to do that. We never record your voice. On Android, if you have a key for GPT-OSS, Mistral or ChatGPT, CollabRater listens by itself, and that company turns the sound into words. We never keep the sound. Mistral also turns the answers into speech, with your key.
+If you speak instead of typing, your voice is turned into text. On Android, CollabRater does this by itself on your device, and the sound never leaves it. On other devices, the service of the device’s maker does it, such as Microsoft or Apple, and it may send the sound to that company. When CollabRater reads answers aloud with its own voice, the sound is made on your device. We never record or keep your voice.
 ## Video calls
 A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B².
 ## Cloud storage

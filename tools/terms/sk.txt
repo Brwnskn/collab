@@ -45,9 +45,9 @@ S vlastnými kľúčmi idú tvoje správy priamo z tvojho zariadenia k daným fi
 ## Firmy, ktoré AI prevádzkujú
 Každá firma, ktorej AI používaš, dostane to, čo jej AI pošleš, a riadi sa vlastnými zásadami ochrany súkromia. Niektoré používajú správy s bezplatnými kľúčmi na zlepšenie svojich produktov. Neposielaj nič, čo má zostať tajné.
 ## Bezpečnosť
-V správach sa kontrolujú vyhrážky, ubližovanie deťom, ohrozenie života a známky, že používateľ má menej ako 18 rokov. Pri vážnom nebezpečenstve môže byť uchovaný záznam o druhu nebezpečenstva, môže ho posúdiť človek a môžu byť informované úrady, ak to zákon vyžaduje alebo dovoľuje.
+V správach sa kontrolujú vyhrážky, ubližovanie deťom, ohrozenie života a známky, že používateľ má menej ako 18 rokov. Pri vážnom nebezpečenstve môže byť uchovaný záznam o druhu nebezpečenstva, môže ho posúdiť človek a môžu byť informované úrady, ak to zákon vyžaduje alebo dovoľuje. Ak sa dozvieme o sexuálnom materiáli s osobami mladšími ako 18 rokov, nahlásime ho úradom. V Spojených štátoch to robíme cez CyberTipline organizácie National Center for Missing & Exploited Children.
 ## Hlas
-Ak hovoríš namiesto písania, tvoje zariadenie prevedie hlas na text. Môže na to využiť Google, Microsoft alebo výrobcu zariadenia. My tvoj hlas nikdy nenahrávame. Na Androide, ak máš kľúč pre GPT-OSS, Mistral alebo ChatGPT, CollabRater počúva sám a tá firma mení zvuk na text. Zvuk nikdy neukladáme. Mistral s tvojím kľúčom mení na reč aj odpovede.
+Ak hovoríš namiesto písania, tvoj hlas sa zmení na text. V Androide to robí sám CollabRater v tvojom zariadení a zvuk ho nikdy neopustí. V iných zariadeniach to robí služba výrobcu, napríklad Microsoft alebo Apple, a môže zvuk poslať tejto firme. Keď CollabRater číta odpovede vlastným hlasom, zvuk vzniká v tvojom zariadení. Tvoj hlas nikdy nenahrávame ani neuchovávame.
 ## Videohovory
 Videohovor prebieha v službe, ktorú si vyberieš, napríklad Google Meet, Microsoft Teams alebo Zoom. Hovor prijíma tá firma a riadi sa vlastnými zásadami ochrany súkromia. Hovor nikdy nejde cez B².
 ## Cloudové úložisko

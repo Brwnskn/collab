@@ -45,9 +45,9 @@ Cu propriile tale chei, mesajele merg direct de pe dispozitivul tău la acele co
 ## Companiile de IA
 Fiecare companie de IA folosită de tine primește ce îi trimiți IA-ului ei și își urmează propria politică de confidențialitate. Unele folosesc mesajele trimise cu chei gratuite ca să-și îmbunătățească produsele. Nu trimite nimic din ce vrei să rămână secret.
 ## Siguranță
-Mesajele sunt verificate pentru amenințări, vătămarea copiilor, pericol de moarte și semne că utilizatorul are sub 18 ani. Când există un pericol grav, se poate păstra o notă despre felul pericolului, o persoană o poate analiza, iar autoritățile pot fi anunțate acolo unde legea o cere sau o permite.
+Mesajele sunt verificate pentru amenințări, vătămarea copiilor, pericol de moarte și semne că utilizatorul are sub 18 ani. Când există un pericol grav, se poate păstra o notă despre felul pericolului, o persoană o poate analiza, iar autoritățile pot fi anunțate acolo unde legea o cere sau o permite. Dacă aflăm de materiale sexuale care implică persoane sub 18 ani, le raportăm autorităților. În Statele Unite facem asta prin CyberTipline a organizației National Center for Missing & Exploited Children.
 ## Voce
-Dacă vorbești în loc să scrii, dispozitivul îți transformă vocea în text. Poate folosi pentru asta Google, Microsoft sau producătorul dispozitivului. Noi nu îți înregistrăm niciodată vocea. Pe Android, dacă ai o cheie pentru GPT-OSS, Mistral sau ChatGPT, CollabRater ascultă singur, iar acea companie transformă sunetul în text. Nu păstrăm niciodată sunetul. Mistral transformă și răspunsurile în vorbire, cu cheia ta.
+Dacă vorbești în loc să scrii, vocea ta este transformată în text. Pe Android, CollabRater face asta singur pe dispozitivul tău, iar sunetul nu îl părăsește niciodată. Pe alte dispozitive o face serviciul producătorului, cum ar fi Microsoft sau Apple, și poate trimite sunetul acelei companii. Când CollabRater citește răspunsuri cu vocea lui, sunetul este creat pe dispozitivul tău. Nu îți înregistrăm și nu îți păstrăm niciodată vocea.
 ## Apeluri video
 Un apel video are loc în serviciul ales de tine, cum ar fi Google Meet, Microsoft Teams sau Zoom. Acea companie primește apelul și își urmează propria politică de confidențialitate. Apelul nu trece niciodată prin B².
 ## Stocare în cloud

@@ -45,9 +45,9 @@ Saját kulcsaiddal az üzeneteid közvetlenül az eszközödről mennek ezekhez 
 ## Az MI-cégek
 Minden MI-cég, amelyet használsz, megkapja, amit az MI-jének küldesz, és a saját adatvédelmi szabályait követi. Néhány cég az ingyenes kulccsal küldött üzeneteket a termékei fejlesztésére használja. Ne küldj semmit, amit titokban szeretnél tartani.
 ## Biztonság
-Az üzenetekben fenyegetést, gyermekek bántalmazását, életveszélyt és arra utaló jeleket keresünk, hogy a felhasználó 18 év alatti. Súlyos veszély esetén megőrizhető egy bejegyzés a veszély fajtájáról, ember átnézheti, és a hatóságok értesíthetők ott, ahol a törvény ezt előírja vagy megengedi.
+Az üzenetekben fenyegetést, gyermekek bántalmazását, életveszélyt és arra utaló jeleket keresünk, hogy a felhasználó 18 év alatti. Súlyos veszély esetén megőrizhető egy bejegyzés a veszély fajtájáról, ember átnézheti, és a hatóságok értesíthetők ott, ahol a törvény ezt előírja vagy megengedi. Ha 18 év alattiakat érintő szexuális tartalomról szerzünk tudomást, jelentjük a hatóságoknak. Az Egyesült Államokban ezt a National Center for Missing & Exploited Children CyberTipline szolgálatán keresztül tesszük.
 ## Hang
-Ha gépelés helyett beszélsz, az eszközöd alakítja szöveggé a hangodat. Ehhez a Google-t, a Microsoftot vagy az eszköz gyártóját veheti igénybe. Mi soha nem vesszük fel a hangodat. Androidon, ha van GPT-OSS-, Mistral- vagy ChatGPT-kulcsod, a CollabRater maga hallgat, és az a cég alakítja a hangot szöveggé. A hangot soha nem őrizzük meg. A Mistral a kulcsoddal a válaszokat is beszéddé alakítja.
+Ha gépelés helyett beszélsz, a hangod szöveggé alakul. Androidon ezt maga a CollabRater végzi az eszközödön, és a hang soha nem hagyja el azt. Más eszközökön a gyártó szolgáltatása végzi, például a Microsofté vagy az Apple-é, és elküldheti a hangot annak a cégnek. Amikor a CollabRater a saját hangján olvas fel válaszokat, a hang az eszközödön készül. Soha nem vesszük fel és nem őrizzük meg a hangodat.
 ## Videóhívások
 A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n.
 ## Felhőtárhely

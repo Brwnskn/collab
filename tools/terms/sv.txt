@@ -45,9 +45,9 @@ Med dina egna nycklar går dina meddelanden direkt från din enhet till de AI-f�
 ## AI-företagen
 Varje AI-företag du använder får det du skickar till dess AI och följer sin egen integritetspolicy. Vissa använder meddelanden med gratisnycklar för att förbättra sina produkter. Skicka inget som du vill hålla hemligt.
 ## Säkerhet
-Meddelanden kontrolleras för hot, skada mot barn, livsfara och tecken på att användaren är under 18 år. När det finns en allvarlig fara kan en uppgift om typen av fara sparas, en människa kan granska den och myndigheterna kan informeras där lagen kräver eller tillåter det.
+Meddelanden kontrolleras för hot, skada mot barn, livsfara och tecken på att användaren är under 18 år. När det finns en allvarlig fara kan en uppgift om typen av fara sparas, en människa kan granska den och myndigheterna kan informeras där lagen kräver eller tillåter det. Om vi får veta att det finns sexuellt material med någon under 18 anmäler vi det till myndigheterna. I USA gör vi det genom CyberTipline hos National Center for Missing & Exploited Children.
 ## Röst
-Om du pratar i stället för att skriva gör din enhet om rösten till text. Den kan använda Google, Microsoft eller enhetens tillverkare för det. Vi spelar aldrig in din röst. På Android lyssnar CollabRater själv om du har en nyckel till GPT-OSS, Mistral eller ChatGPT, och det företaget gör om ljudet till text. Vi sparar aldrig ljudet. Mistral gör också om svaren till tal med din nyckel.
+Om du talar i stället för att skriva görs din röst om till text. På Android gör CollabRater det självt på din enhet, och ljudet lämnar den aldrig. På andra enheter gör tillverkarens tjänst det, till exempel Microsoft eller Apple, och den kan skicka ljudet till det företaget. När CollabRater läser upp svar med sin egen röst skapas ljudet på din enhet. Vi spelar aldrig in eller sparar din röst.
 ## Videosamtal
 Ett videosamtal sker i tjänsten du väljer, till exempel Google Meet, Microsoft Teams eller Zoom. Det företaget tar emot samtalet och följer sin egen integritetspolicy. Samtalet går aldrig genom B².
 ## Molnlagring

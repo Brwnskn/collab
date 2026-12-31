@@ -45,9 +45,9 @@ Naudojant tavo paties raktus, žinutės keliauja tiesiai iš tavo įrenginio tom
 ## DI įmonės
 Kiekviena DI įmonė, kuria naudojiesi, gauna tai, ką siunti jos DI, ir laikosi savo privatumo taisyklių. Kai kurios žinutes su nemokamais raktais naudoja savo produktams tobulinti. Nesiųsk nieko, ką nori išlaikyti paslaptyje.
 ## Saugumas
-Žinutėse ieškoma grasinimų, žalos vaikams, pavojaus gyvybei ir požymių, kad naudotojui mažiau nei 18 metų. Kilus rimtam pavojui gali būti saugomas įrašas apie pavojaus rūšį, jį gali peržiūrėti žmogus, o valdžios institucijoms gali būti pranešta ten, kur to reikalauja ar tai leidžia įstatymai.
+Žinutėse ieškoma grasinimų, žalos vaikams, pavojaus gyvybei ir požymių, kad naudotojui mažiau nei 18 metų. Kilus rimtam pavojui gali būti saugomas įrašas apie pavojaus rūšį, jį gali peržiūrėti žmogus, o valdžios institucijoms gali būti pranešta ten, kur to reikalauja ar tai leidžia įstatymai. Jei sužinome apie seksualinę medžiagą, susijusią su asmenimis iki 18 metų, pranešame apie ją institucijoms. Jungtinėse Valstijose tai darome per National Center for Missing & Exploited Children tarnybą „CyberTipline“.
 ## Balsas
-Jei kalbi, o ne rašai, tavo įrenginys paverčia balsą tekstu. Tam jis gali naudoti „Google“, „Microsoft“ arba įrenginio gamintoją. Mes tavo balso niekada neįrašome. „Android“ įrenginyje, jei turi GPT-OSS, Mistral arba ChatGPT raktą, CollabRater klausosi pats, o ta įmonė paverčia garsą tekstu. Garso niekada nesaugome. „Mistral“ su tavo raktu ir atsakymus paverčia kalba.
+Jei kalbi, užuot rašęs, tavo balsas paverčiamas tekstu. „Android“ įrenginiuose tai daro pats CollabRater tavo įrenginyje, ir garsas niekada jo nepalieka. Kituose įrenginiuose tai daro gamintojo paslauga, pavyzdžiui, „Microsoft“ arba „Apple“, ir ji gali siųsti garsą tai įmonei. Kai CollabRater skaito atsakymus savo balsu, garsas sukuriamas tavo įrenginyje. Mes niekada neįrašome ir nesaugome tavo balso.
 ## Vaizdo skambučiai
 Vaizdo skambutis vyksta tavo pasirinktoje paslaugoje, pavyzdžiui, „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ta įmonė gauna skambutį ir laikosi savo privatumo taisyklių. Skambutis niekada neina per B².
 ## Debesijos saugykla

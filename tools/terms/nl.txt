@@ -45,9 +45,9 @@ Met je eigen sleutels gaan je berichten rechtstreeks van je apparaat naar die AI
 ## De AI-bedrijven
 Elk AI-bedrijf dat je gebruikt, krijgt wat je naar zijn AI stuurt en volgt zijn eigen privacybeleid. Sommige gebruiken berichten met gratis sleutels om hun producten te verbeteren. Stuur niets wat je geheim wilt houden.
 ## Veiligheid
-Berichten worden gecontroleerd op bedreigingen, schade aan kinderen, levensgevaar en tekenen dat de gebruiker onder de 18 is. Bij ernstig gevaar kan worden vastgelegd om wat voor soort gevaar het gaat, kan een mens dat bekijken en kunnen de autoriteiten worden ingelicht als de wet dat vereist of toestaat.
+Berichten worden gecontroleerd op bedreigingen, schade aan kinderen, levensgevaar en tekenen dat de gebruiker onder de 18 is. Bij ernstig gevaar kan worden vastgelegd om wat voor soort gevaar het gaat, kan een mens dat bekijken en kunnen de autoriteiten worden ingelicht als de wet dat vereist of toestaat. Als we weten van seksueel materiaal met iemand onder de 18, melden we dat bij de autoriteiten. In de Verenigde Staten doen we dat via de CyberTipline van het National Center for Missing & Exploited Children.
 ## Stem
-Als je praat in plaats van typt, zet je apparaat je stem om in tekst. Het kan daarvoor Google, Microsoft of de maker van het apparaat gebruiken. Wij nemen je stem nooit op. Op Android luistert CollabRater zelf als je een sleutel hebt voor GPT-OSS, Mistral of ChatGPT, en dat bedrijf zet het geluid om in tekst. Wij bewaren het geluid nooit. Mistral zet ook de antwoorden om in spraak, met jouw sleutel.
+Als je praat in plaats van typt, wordt je stem omgezet in tekst. Op Android doet CollabRater dat zelf op je apparaat, en het geluid verlaat het nooit. Op andere apparaten doet de dienst van de fabrikant dat, zoals Microsoft of Apple, en die kan het geluid naar dat bedrijf sturen. Als CollabRater antwoorden voorleest met zijn eigen stem, wordt het geluid op je apparaat gemaakt. We nemen je stem nooit op en bewaren die nooit.
 ## Videogesprekken
 Een videogesprek loopt via de dienst die je kiest, zoals Google Meet, Microsoft Teams of Zoom. Dat bedrijf ontvangt het gesprek en volgt zijn eigen privacybeleid. Het gesprek gaat nooit via B².
 ## Cloudopslag

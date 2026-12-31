@@ -45,9 +45,9 @@ Med dine egne nøgler går dine beskeder direkte fra din enhed til de AI-firmaer
 ## AI-firmaerne
 Hvert AI-firma, du bruger, modtager det, du sender til dets AI, og følger sin egen privatlivspolitik. Nogle bruger beskeder på gratis nøgler til at forbedre deres produkter. Send ikke noget, du vil holde hemmeligt.
 ## Sikkerhed
-Beskeder bliver tjekket for trusler, skade på børn, livsfare og tegn på, at brugeren er under 18 år. Når der er alvorlig fare, kan en oplysning om typen af fare blive gemt, et menneske kan gennemgå den, og myndighederne kan få besked, hvor loven kræver eller tillader det.
+Beskeder bliver tjekket for trusler, skade på børn, livsfare og tegn på, at brugeren er under 18 år. Når der er alvorlig fare, kan en oplysning om typen af fare blive gemt, et menneske kan gennemgå den, og myndighederne kan få besked, hvor loven kræver eller tillader det. Hvis vi får kendskab til seksuelt materiale med personer under 18, anmelder vi det til myndighederne. I USA gør vi det gennem CyberTipline hos National Center for Missing & Exploited Children.
 ## Stemme
-Hvis du taler i stedet for at skrive, laver din enhed din stemme om til tekst. Den kan bruge Google, Microsoft eller enhedens producent til det. Vi optager aldrig din stemme. På Android lytter CollabRater selv, hvis du har en nøgle til GPT-OSS, Mistral eller ChatGPT, og det firma laver lyden om til tekst. Vi gemmer aldrig lyden. Mistral laver også svarene om til tale med din nøgle.
+Hvis du taler i stedet for at skrive, bliver din stemme lavet om til tekst. På Android gør CollabRater det selv på din enhed, og lyden forlader den aldrig. På andre enheder gør producentens tjeneste det, for eksempel Microsoft eller Apple, og den sender måske lyden til det firma. Når CollabRater læser svar op med sin egen stemme, bliver lyden lavet på din enhed. Vi optager eller gemmer aldrig din stemme.
 ## Videoopkald
 Et videoopkald foregår i den tjeneste, du vælger, for eksempel Google Meet, Microsoft Teams eller Zoom. Det firma modtager opkaldet og følger sin egen privatlivspolitik. Opkaldet går aldrig gennem B².
 ## Lagring i skyen

@@ -45,9 +45,9 @@ S vlastitim ključevima tvoje poruke idu izravno s tvojeg uređaja tim AI tvrtka
 ## AI tvrtke
 Svaka AI tvrtka koju koristiš prima ono što šalješ njezinoj AI i slijedi vlastita pravila o privatnosti. Neke koriste poruke s besplatnim ključevima za poboljšanje svojih proizvoda. Ne šalji ništa što želiš zadržati u tajnosti.
 ## Sigurnost
-U porukama se provjeravaju prijetnje, nanošenje štete djeci, opasnost po život i znakovi da je korisnik mlađi od 18 godina. Kad postoji ozbiljna opasnost, može se sačuvati zapis o vrsti opasnosti, može ga pregledati čovjek, a nadležna tijela mogu biti obaviještena ondje gdje to zakon zahtijeva ili dopušta.
+U porukama se provjeravaju prijetnje, nanošenje štete djeci, opasnost po život i znakovi da je korisnik mlađi od 18 godina. Kad postoji ozbiljna opasnost, može se sačuvati zapis o vrsti opasnosti, može ga pregledati čovjek, a nadležna tijela mogu biti obaviještena ondje gdje to zakon zahtijeva ili dopušta. Ako saznamo za seksualni materijal s osobama mlađima od 18 godina, prijavljujemo ga nadležnim tijelima. U Sjedinjenim Državama to činimo putem CyberTipline organizacije National Center for Missing & Exploited Children.
 ## Glas
-Ako govoriš umjesto da pišeš, tvoj uređaj pretvara glas u tekst. Za to može koristiti Google, Microsoft ili proizvođača uređaja. Mi tvoj glas nikad ne snimamo. Na Androidu, ako imaš ključ za GPT-OSS, Mistral ili ChatGPT, CollabRater sluša sam, a ta tvrtka pretvara zvuk u tekst. Zvuk nikad ne čuvamo. Mistral s tvojim ključem i odgovore pretvara u govor.
+Ako govoriš umjesto da tipkaš, tvoj se glas pretvara u tekst. Na Androidu to radi sam CollabRater na tvom uređaju i zvuk ga nikad ne napušta. Na drugim uređajima to radi usluga proizvođača, na primjer Microsofta ili Applea, i može poslati zvuk toj tvrtki. Kad CollabRater čita odgovore vlastitim glasom, zvuk nastaje na tvom uređaju. Tvoj glas nikad ne snimamo i ne čuvamo.
 ## Videopozivi
 Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B².
 ## Pohrana u oblaku

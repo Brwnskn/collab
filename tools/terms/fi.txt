@@ -45,9 +45,9 @@ Omilla avaimillasi viestisi menevät suoraan laitteeltasi kyseisille tekoäly-yr
 ## Tekoäly-yritykset
 Jokainen käyttämäsi tekoäly-yritys saa sen, mitä lähetät sen tekoälylle, ja noudattaa omia tietosuojasääntöjään. Jotkin käyttävät ilmaisilla avaimilla lähetettyjä viestejä tuotteidensa parantamiseen. Älä lähetä mitään, minkä haluat pitää salassa.
 ## Turvallisuus
-Viesteistä tarkistetaan uhkaukset, lapsiin kohdistuva vahinko, hengenvaara ja merkit siitä, että käyttäjä on alle 18-vuotias. Vakavan vaaran yhteydessä voidaan säilyttää merkintä vaaran laadusta, ihminen voi tarkastella sitä ja viranomaisille voidaan ilmoittaa silloin, kun laki sitä edellyttää tai sen sallii.
+Viesteistä tarkistetaan uhkaukset, lapsiin kohdistuva vahinko, hengenvaara ja merkit siitä, että käyttäjä on alle 18-vuotias. Vakavan vaaran yhteydessä voidaan säilyttää merkintä vaaran laadusta, ihminen voi tarkastella sitä ja viranomaisille voidaan ilmoittaa silloin, kun laki sitä edellyttää tai sen sallii. Jos saamme tietää alle 18-vuotiaita koskevasta seksuaalisesta aineistosta, ilmoitamme siitä viranomaisille. Yhdysvalloissa teemme sen National Center for Missing & Exploited Children -järjestön CyberTiplinen kautta.
 ## Ääni
-Jos puhut kirjoittamisen sijaan, laitteesi muuttaa äänesi tekstiksi. Se voi käyttää siihen Googlea, Microsoftia tai laitteen valmistajaa. Me emme koskaan tallenna ääntäsi. Jos sinulla on Androidissa GPT-OSS-, Mistral- tai ChatGPT-avain, CollabRater kuuntelee itse, ja kyseinen yritys muuttaa äänen tekstiksi. Emme koskaan säilytä ääntä. Mistral muuttaa myös vastaukset puheeksi avaimellasi.
+Jos puhut kirjoittamisen sijaan, äänesi muutetaan tekstiksi. Androidissa CollabRater tekee sen itse laitteellasi, eikä ääni koskaan poistu siitä. Muilla laitteilla sen tekee valmistajan palvelu, kuten Microsoft tai Apple, ja se voi lähettää äänen kyseiselle yritykselle. Kun CollabRater lukee vastauksia omalla äänellään, ääni luodaan laitteellasi. Emme koskaan nauhoita tai säilytä ääntäsi.
 ## Videopuhelut
 Videopuhelu käydään valitsemassasi palvelussa, kuten Google Meetissä, Microsoft Teamsissa tai Zoomissa. Kyseinen yritys saa puhelun ja noudattaa omia tietosuojasääntöjään. Puhelu ei koskaan kulje B²:n kautta.
 ## Pilvitallennus

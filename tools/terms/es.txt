@@ -45,9 +45,9 @@ Con tus propias claves, tus mensajes van directamente de tu dispositivo a esas e
 ## Las empresas de IA
 Cada empresa de IA que usas recibe lo que envías a su IA y sigue su propia política de privacidad. Algunas usan los mensajes enviados con claves gratis para mejorar sus productos. No envíes nada que quieras mantener en secreto.
 ## Seguridad
-Los mensajes se comprueban en busca de amenazas, daño a menores, peligro para la vida y señales de que el usuario es menor de 18 años. Cuando hay un peligro grave, puede guardarse un registro del tipo de peligro, puede revisarlo una persona y puede avisarse a las autoridades cuando la ley lo exija o lo permita.
+Los mensajes se comprueban en busca de amenazas, daño a menores, peligro para la vida y señales de que el usuario es menor de 18 años. Cuando hay un peligro grave, puede guardarse un registro del tipo de peligro, puede revisarlo una persona y puede avisarse a las autoridades cuando la ley lo exija o lo permita. Si sabemos de material sexual con menores de 18 años, lo denunciamos a las autoridades. En Estados Unidos lo hacemos a través de la CyberTipline del National Center for Missing & Exploited Children.
 ## Voz
-Si hablas en lugar de escribir, tu dispositivo convierte tu voz en texto. Para ello puede usar Google, Microsoft o al fabricante del dispositivo. Nosotros nunca grabamos tu voz. En Android, si tienes una clave de GPT-OSS, Mistral o ChatGPT, CollabRater escucha por sí mismo y esa empresa convierte el sonido en texto. Nunca guardamos el sonido. Mistral también convierte las respuestas en voz, con tu clave.
+Si hablas en lugar de escribir, tu voz se convierte en texto. En Android lo hace el propio CollabRater en tu dispositivo, y el sonido nunca sale de él. En otros dispositivos lo hace el servicio del fabricante, como Microsoft o Apple, y puede enviar el sonido a esa empresa. Cuando CollabRater lee respuestas con su propia voz, el sonido se crea en tu dispositivo. Nunca grabamos ni guardamos tu voz.
 ## Videollamadas
 Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B².
 ## Almacenamiento en la nube

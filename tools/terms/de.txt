@@ -45,9 +45,9 @@ Mit deinen eigenen Schlüsseln gehen deine Nachrichten direkt von deinem Gerät 
 ## Die KI-Unternehmen
 Jedes KI-Unternehmen, das du nutzt, erhält, was du seiner KI schickst, und folgt seiner eigenen Datenschutzerklärung. Manche verwenden Nachrichten von kostenlosen Schlüsseln, um ihre Produkte zu verbessern. Schick nichts, was geheim bleiben soll.
 ## Sicherheit
-Nachrichten werden auf Drohungen, Schaden für Kinder, Lebensgefahr und Anzeichen dafür geprüft, dass jemand unter 18 ist. Bei einer ernsten Gefahr kann die Art der Gefahr festgehalten und von einem Menschen geprüft werden, und die Behörden können informiert werden, wo das Gesetz es verlangt oder erlaubt.
+Nachrichten werden auf Drohungen, Schaden für Kinder, Lebensgefahr und Anzeichen dafür geprüft, dass jemand unter 18 ist. Bei einer ernsten Gefahr kann die Art der Gefahr festgehalten und von einem Menschen geprüft werden, und die Behörden können informiert werden, wo das Gesetz es verlangt oder erlaubt. Wenn wir von sexuellem Material mit Personen unter 18 erfahren, melden wir es den Behörden. In den USA tun wir das über die CyberTipline des National Center for Missing & Exploited Children.
 ## Stimme
-Wenn du sprichst statt zu tippen, wandelt dein Gerät deine Stimme in Text um. Dafür nutzt es vielleicht Google, Microsoft oder den Hersteller des Geräts. Wir nehmen deine Stimme nie auf. Auf Android hört CollabRater selbst zu, wenn du einen Schlüssel für GPT-OSS, Mistral oder ChatGPT hast, und dieses Unternehmen macht aus dem Ton Text. Wir behalten den Ton nie. Mistral macht mit deinem Schlüssel auch aus den Antworten gesprochene Worte.
+Wenn du sprichst, statt zu tippen, wird deine Stimme in Text umgewandelt. Auf Android macht CollabRater das selbst auf deinem Gerät, und der Ton verlässt es nie. Auf anderen Geräten macht es der Dienst des Geräteherstellers, zum Beispiel Microsoft oder Apple, und er sendet den Ton vielleicht an diese Firma. Wenn CollabRater Antworten mit eigener Stimme vorliest, entsteht der Ton auf deinem Gerät. Wir nehmen deine Stimme nie auf und behalten sie nie.
 ## Videoanrufe
 Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B².
 ## Cloud-Speicher

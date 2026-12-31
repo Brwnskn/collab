@@ -45,9 +45,9 @@ Com as tuas próprias chaves, as tuas mensagens vão diretamente do teu disposit
 ## As empresas de IA
 Cada empresa de IA que usas recebe o que envias à IA dela e segue a sua própria política de privacidade. Algumas usam mensagens de chaves grátis para melhorar os seus produtos. Não envies nada que queiras manter em segredo.
 ## Segurança
-As mensagens são verificadas à procura de ameaças, danos a crianças, perigo de vida e sinais de que o utilizador tem menos de 18 anos. Quando há um perigo grave, pode ser guardado um registo do tipo de perigo, uma pessoa pode analisá-lo e as autoridades podem ser informadas onde a lei o exigir ou permitir.
+As mensagens são verificadas à procura de ameaças, danos a crianças, perigo de vida e sinais de que o utilizador tem menos de 18 anos. Quando há um perigo grave, pode ser guardado um registo do tipo de perigo, uma pessoa pode analisá-lo e as autoridades podem ser informadas onde a lei o exigir ou permitir. Se soubermos de material sexual que envolva menores de 18 anos, comunicamo-lo às autoridades. Nos Estados Unidos, fazemo-lo através da CyberTipline do National Center for Missing & Exploited Children.
 ## Voz
-Se falares em vez de escreveres, o teu dispositivo transforma a tua voz em texto. Pode usar para isso a Google, a Microsoft ou o fabricante do dispositivo. Nós nunca gravamos a tua voz. No Android, se tiveres uma chave do GPT-OSS, da Mistral ou do ChatGPT, o CollabRater ouve por si próprio e essa empresa transforma o som em texto. Nunca guardamos o som. A Mistral também transforma as respostas em voz, com a tua chave.
+Se falares em vez de escreveres, a tua voz é transformada em texto. No Android, é o próprio CollabRater que o faz no teu dispositivo, e o som nunca sai dele. Noutros dispositivos, é o serviço do fabricante que o faz, como a Microsoft ou a Apple, e pode enviar o som para essa empresa. Quando o CollabRater lê respostas com a sua própria voz, o som é criado no teu dispositivo. Nunca gravamos nem guardamos a tua voz.
 ## Videochamadas
 Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B².
 ## Armazenamento na nuvem

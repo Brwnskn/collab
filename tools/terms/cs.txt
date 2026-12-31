@@ -45,9 +45,9 @@ S vlastními klíči jdou tvoje zprávy přímo z tvého zařízení k daným fi
 ## Firmy, které AI provozují
 Každá firma, jejíž AI používáš, dostane to, co její AI pošleš, a řídí se vlastními zásadami ochrany soukromí. Některé používají zprávy s klíči zdarma ke zlepšení svých produktů. Neposílej nic, co má zůstat tajné.
 ## Bezpečnost
-Ve zprávách se kontrolují výhrůžky, ubližování dětem, ohrožení života a známky, že je uživatel mladší 18 let. Při vážném nebezpečí může být uchován záznam o druhu nebezpečí, může ho posoudit člověk a mohou být informovány úřady, pokud to zákon vyžaduje nebo dovoluje.
+Ve zprávách se kontrolují výhrůžky, ubližování dětem, ohrožení života a známky, že je uživatel mladší 18 let. Při vážném nebezpečí může být uchován záznam o druhu nebezpečí, může ho posoudit člověk a mohou být informovány úřady, pokud to zákon vyžaduje nebo dovoluje. Když se dozvíme o sexuálním materiálu s osobami mladšími 18 let, nahlásíme ho úřadům. Ve Spojených státech to děláme přes CyberTipline organizace National Center for Missing & Exploited Children.
 ## Hlas
-Pokud mluvíš místo psaní, tvoje zařízení převede hlas na text. Může k tomu využít Google, Microsoft nebo výrobce zařízení. My tvůj hlas nikdy nenahráváme. Na Androidu, pokud máš klíč pro GPT-OSS, Mistral nebo ChatGPT, CollabRater poslouchá sám a ta firma mění zvuk na text. Zvuk nikdy neukládáme. Mistral s tvým klíčem mění na řeč i odpovědi.
+Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu to dělá sám CollabRater ve tvém zařízení a zvuk ho nikdy neopustí. Na jiných zařízeních to dělá služba výrobce, například Microsoft nebo Apple, a může zvuk poslat této firmě. Když CollabRater čte odpovědi vlastním hlasem, zvuk vzniká ve tvém zařízení. Tvůj hlas nikdy nenahráváme ani neuchováváme.
 ## Videohovory
 Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B².
 ## Cloudové úložiště

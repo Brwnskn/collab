@@ -45,9 +45,9 @@ Przy własnych kluczach twoje wiadomości idą prosto z urządzenia do tych firm
 ## Firmy AI
 Każda firma AI, z której korzystasz, dostaje to, co wysyłasz do jej AI, i stosuje własną politykę prywatności. Niektóre używają wiadomości z darmowych kluczy do ulepszania swoich produktów. Nie wysyłaj niczego, co ma pozostać tajemnicą.
 ## Bezpieczeństwo
-Wiadomości są sprawdzane pod kątem gróźb, krzywdy dzieci, zagrożenia życia i oznak, że użytkownik ma mniej niż 18 lat. Gdy zagrożenie jest poważne, może zostać zachowany zapis o jego rodzaju, może go sprawdzić człowiek, a władze mogą zostać powiadomione tam, gdzie prawo tego wymaga lub na to pozwala.
+Wiadomości są sprawdzane pod kątem gróźb, krzywdy dzieci, zagrożenia życia i oznak, że użytkownik ma mniej niż 18 lat. Gdy zagrożenie jest poważne, może zostać zachowany zapis o jego rodzaju, może go sprawdzić człowiek, a władze mogą zostać powiadomione tam, gdzie prawo tego wymaga lub na to pozwala. Jeśli dowiemy się o materiałach seksualnych z udziałem osób poniżej 18 lat, zgłaszamy je władzom. W Stanach Zjednoczonych robimy to przez CyberTipline organizacji National Center for Missing & Exploited Children.
 ## Głos
-Jeśli mówisz zamiast pisać, twoje urządzenie zamienia głos na tekst. Może do tego używać usług Google, Microsoftu lub producenta urządzenia. My nigdy nie nagrywamy twojego głosu. Na Androidzie, jeśli masz klucz do GPT-OSS, Mistral lub ChatGPT, CollabRater słucha sam, a ta firma zamienia dźwięk na tekst. Nigdy nie zachowujemy dźwięku. Mistral zamienia też odpowiedzi na mowę, z twoim kluczem.
+Jeśli mówisz zamiast pisać, twój głos jest zamieniany na tekst. Na Androidzie robi to sam CollabRater na twoim urządzeniu, a dźwięk nigdy go nie opuszcza. Na innych urządzeniach robi to usługa producenta, na przykład Microsoft lub Apple, i może wysłać dźwięk do tej firmy. Gdy CollabRater czyta odpowiedzi własnym głosem, dźwięk powstaje na twoim urządzeniu. Nigdy nie nagrywamy ani nie przechowujemy twojego głosu.
 ## Rozmowy wideo
 Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B².
 ## Przechowywanie w chmurze

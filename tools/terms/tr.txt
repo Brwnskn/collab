@@ -45,9 +45,9 @@ Kendi anahtarlarınla mesajların doğrudan cihazından o yapay zekâ şirketler
 ## Yapay zekâ şirketleri
 Kullandığın her yapay zekâ şirketi, yapay zekâsına gönderdiklerini alır ve kendi gizlilik kurallarına uyar. Bazıları ücretsiz anahtarlarla gönderilen mesajları ürünlerini geliştirmek için kullanır. Gizli kalmasını istediğin hiçbir şeyi gönderme.
 ## Güvenlik
-Mesajlar; tehditler, çocuklara zarar, hayati tehlike ve kullanıcının 18 yaşından küçük olduğuna dair işaretler için kontrol edilir. Ciddi bir tehlike olduğunda tehlikenin türüne ilişkin bir kayıt tutulabilir, bir insan bunu inceleyebilir ve yasanın gerektirdiği veya izin verdiği yerlerde yetkililere bilgi verilebilir.
+Mesajlar; tehditler, çocuklara zarar, hayati tehlike ve kullanıcının 18 yaşından küçük olduğuna dair işaretler için kontrol edilir. Ciddi bir tehlike olduğunda tehlikenin türüne ilişkin bir kayıt tutulabilir, bir insan bunu inceleyebilir ve yasanın gerektirdiği veya izin verdiği yerlerde yetkililere bilgi verilebilir. 18 yaşından küçük birini içeren cinsel materyalden haberdar olursak bunu yetkililere bildiririz. Amerika Birleşik Devletleri’nde bunu National Center for Missing & Exploited Children kuruluşunun CyberTipline hattı üzerinden yaparız.
 ## Ses
-Yazmak yerine konuşursan cihazın sesini metne çevirir. Bunun için Google’ı, Microsoft’u veya cihazın üreticisini kullanabilir. Biz sesini asla kaydetmeyiz. Android’de GPT-OSS, Mistral veya ChatGPT anahtarın varsa CollabRater kendisi dinler ve o şirket sesi metne çevirir. Sesi asla saklamayız. Mistral, senin anahtarınla yanıtları da sese çevirir.
+Yazmak yerine konuşursan sesin metne dönüştürülür. Android’de bunu CollabRater cihazında kendisi yapar ve ses cihazından asla çıkmaz. Diğer cihazlarda bunu Microsoft veya Apple gibi üreticinin hizmeti yapar ve sesi o şirkete gönderebilir. CollabRater yanıtları kendi sesiyle okuduğunda ses cihazında oluşturulur. Sesini asla kaydetmeyiz ve saklamayız.
 ## Görüntülü aramalar
 Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez.
 ## Bulut depolama
