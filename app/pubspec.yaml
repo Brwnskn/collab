@@ -15,6 +15,7 @@ dependencies:
   # Our own video calls. The engine underneath is flutter_webrtc, MIT license.
   calls:
     path: ../calls
+  crypto: ^3.0.8
   cryptography: ^2.7.0
   ffi: ^2.1.0
   file_selector: ^1.0.3

@@ -1,0 +1,81 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:collabrater/models.dart';
+import 'package:collabrater/store.dart';
+import 'package:collabrater/vault.dart';
+import 'package:collabrater/workspace.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('same-length attachment edits trigger automatic backups in every chat and project', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true);
+    await w.open();
+    addTearDown(w.dispose);
+
+    Attachment binary() => Attachment(name: 'photo.bin', mime: 'application/octet-stream', bytes: Uint8List.fromList([1, 2, 3]));
+    Attachment words(String text) => Attachment(name: 'note.txt', mime: 'text/plain', bytes: Uint8List.fromList(utf8.encode(text)), text: text);
+
+    final projectFile = binary(), groupFile = binary(), privateFile = binary();
+    final project = Project(name: 'Project', files: [projectFile, words('ABC')]);
+    w.projects.add(project);
+    final chat = w.current!;
+    chat.messages.add(Message(who: 'user', name: 'User', files: [groupFile]));
+    chat.privates['claude'] = [Message(who: 'user', name: 'User', files: [privateFile])];
+    w.lockBackups(false);
+    w.backedUp(null);
+
+    final kept = <String>[];
+    Future<bool> keep(String _, String backup) async {
+      kept.add(backup);
+      return true;
+    }
+    Future<void> expectBackup(int count) async {
+      expect(await w.backUpItself(keep), isTrue);
+      expect(kept, hasLength(count));
+      expect(await w.backUpItself(keep), isTrue);
+      expect(kept, hasLength(count), reason: 'unchanged content must not be saved again');
+    }
+
+    await expectBackup(1);
+    projectFile.bytes[1] = 9;
+    await expectBackup(2);
+    groupFile.bytes[1] = 8;
+    await expectBackup(3);
+    privateFile.bytes[1] = 7;
+    await expectBackup(4);
+    project.files[1] = words('XYZ');
+    await expectBackup(5);
+
+    final data = await Vault.openWithPassword(kept.last, '') as Map;
+    final savedProject = Project.fromJson((data['projects'] as List).single as Map<String, dynamic>);
+    final savedChat = Chat.fromJson((data['chats'] as List).singleWhere((c) => c['id'] == chat.id) as Map<String, dynamic>);
+    expect(savedProject.files.first.bytes, [1, 9, 3]);
+    expect(savedProject.files.last.text, 'XYZ');
+    expect(savedChat.messages.last.files.single.bytes, [1, 8, 3]);
+    expect(savedChat.privates['claude']!.single.files.single.bytes, [1, 7, 3]);
+  });
+
+  test('a same-size edit triggers the next daily reminder and old size markers migrate safely', () async {
+    var now = DateTime(2026, 12, 31, 12);
+    final w = Workspace(Vault(null, MemoryStore()), practice: true, clock: () => now);
+    await w.open();
+    addTearDown(w.dispose);
+    final file = Attachment(name: 'data.bin', mime: 'application/octet-stream', bytes: Uint8List.fromList([1, 2]));
+    w.projects.add(Project(name: 'Project', files: [file]));
+    w.lockBackups(false);
+    w.backedUp(null);
+    now = now.add(const Duration(days: 1));
+    expect(w.remindOfBackup(), isFalse);
+    file.bytes[0] = 3;
+    expect(w.remindOfBackup(), isTrue);
+    expect(w.remindOfBackup(), isFalse);
+    final old = Settings.fromJson({'backupSize': 12345, 'autoSize': 67890});
+    expect(old.backupFingerprint, isEmpty);
+    expect(old.autoFingerprint, isEmpty);
+    final saved = Settings.fromJson(w.settings.toJson());
+    expect(saved.backupFingerprint, w.settings.backupFingerprint);
+  });
+}
