@@ -701,5 +701,6 @@
   "testNote": "Den här testkopian fungerar till och med {date}. Kontot du skapar här stannar på den här enheten. Det registrerar dig inte hos CollabRater.",
   "endedOne": "Den här testkopian fungerar inte längre. Du kan inte spara något i den längre.",
   "endedTwo": "Du kan göra om ditt arbete till filer som du kan använda, till exempel Word-filer.",
-  "endedSave": "Spara mitt arbete som filer"
+  "endedSave": "Spara mitt arbete som filer",
+  "tooSmall": "CollabRater behöver minst 3 GB minne. Den här enheten har mindre."
 }

@@ -53,8 +53,8 @@ Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
 
 # Apskritasis stalas
 ## Kas yra Apskritasis stalas
-Apskritasis stalas yra tu ir iki trijų DI viename pokalbyje. Šeimininkas esi tu, todėl visada turi vietą ir sprendi, kas dar sėdi prie stalo.
-Atidaryk meniu kairėje, kad pamatytum, kas yra prie stalo. Paliesk Apskritasis stalas, kad atidarytum arba uždarytum sąrašą. Šalia esantis skaičius rodo, kiek iš trijų DI vietų užimta.
+Apskritasis stalas yra tu ir tavo DI viename pokalbyje. Šeimininkas esi tu, todėl visada turi vietą ir sprendi, kas dar sėdi prie stalo.
+Atidaryk meniu kairėje, kad pamatytum, kas yra prie stalo. Paliesk Apskritasis stalas, kad atidarytum arba uždarytum sąrašą. Šalia esantis skaičius rodo, kiek DI yra prie stalo.
 Ten matyti tik aplankų pavadinimai, pavyzdžiui, Įrankiai ir Daugiau. Vienu metu atidarytas vienas, tavo DI vietoje. Uždaryk jį arba kurį laiką neliesk, ir tavo DI sugrįš.
 Kai DI yra daugiau nei trys, dideliame ekrane jie sėdi aplink tave, o raidės šiek tiek sumažėja.
 Kompiuteryje arba gulsčiai laikomoje planšetėje meniu yra kairėje, pokalbis viduryje, o tavo užbaigtas darbas dešinėje.
@@ -70,7 +70,7 @@ Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri ž
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
 Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
-Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. Nemokamas planas turi tris vietas DI, o mokamas tiek, kiek nori.
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. „Android“ telefone ar planšetėje yra keturios vietos DI, kad nereikėtų per ilgai laukti atsakymų. Kompiuteryje arba „Chromebook“ programėlė pažiūri į atmintį ir procesorių ir pati parenka skaičių, įprastame nešiojamajame apie aštuonis. Su 3 GB atminties yra trys vietos. Su mažiau „CollabRater“ neveikia. Tai galioja kiekvienam planui, ir nemokamam.
 ## Keturi mygtukai po DI vardu
 Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
 Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
@@ -398,7 +398,7 @@ Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir
 ## Kaip skaičiuojamas aktyvus laikas
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
-Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, o prie stalo vietoj trijų telpa tiek DI, kiek nori. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+Mokamame plane nėra nei laiko ribos, nei 20 žinučių dienos ribos. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 
@@ -494,7 +494,7 @@ Už paslaugą: bendrą erdvę, kurioje tavo DI dirba kartu. Už DI modelius ji m
 ## Jau moku už „Claude“ arba „Google AI“. Ar galiu tai naudoti čia?
 Taip, jei tavo planas apima kreditus. „Claude Max“, „Ultra“ ir „Team“ juos apima, taip pat „Google AI Pro“ ir „Ultra“. Žingsnius rasi ties Tavo paties raktai.
 ## Jau moku už „ChatGPT“. Ar galiu jį naudoti čia?
-Dar ne. „OpenAI“ leidžia patvirtintoms programėlėms naudoti „ChatGPT“ planą, bet šiandien CollabRater tarp jų nėra. Kol kas reikia rakto, o už jo naudojimą „OpenAI“ ima mokestį atskirai. Niekada neįvesk savo „ChatGPT“ slaptažodžio į CollabRater.
+Taip, su „ChatGPT Pro“ arba „Business“: šie planai apima kreditus. „ChatGPT“ atidaryk nustatymus, tada „Billing“, ir pasiimk API kreditus. Tada svetainėje platform.openai.com toje pačioje organizacijoje sukurk raktą ir įklijuok jį „CollabRater“ prie „ChatGPT“. „ChatGPT Plus“ kreditų neapima, todėl už raktą mokama atskirai. Niekada nevesk savo „ChatGPT“ slaptažodžio į „CollabRater“.
 ## Ar galite matyti mano pokalbius?
 Ne. Tavo pokalbiai saugomi tavo įrenginyje, o ne pas mus. Tavo žinutės keliauja tiesiai DI įmonėms, kurių raktai pridėti. Vienas iš tų DI pirmiausia patikrina jas dėl saugumo.
 ## Ar DI įmonės mato mano pokalbius?

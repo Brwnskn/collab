@@ -53,8 +53,8 @@ Mikään tekoäly ei johda pöytää. Jokainen vastaa, ja sinä päätät.
 
 # Pyöreä pöytä
 ## Mikä Pyöreä pöytä on
-Pyöreä pöytä tarkoittaa sinua ja enintään kolmea tekoälyä samassa keskustelussa. Sinä olet isäntä, joten sinulla on aina paikka ja sinä päätät, kuka muu pöydässä istuu.
-Avaa vasemmalla oleva valikko, niin näet, ketkä ovat pöydässä. Avaa tai sulje luettelo napauttamalla Pyöreä pöytä. Sen vieressä oleva luku kertoo, montako kolmesta tekoälypaikasta on varattu.
+Pyöreä pöytä tarkoittaa sinua ja tekoälyjäsi samassa keskustelussa. Sinä olet isäntä, joten sinulla on aina paikka ja sinä päätät, kuka muu pöydässä istuu.
+Avaa vasemmalla oleva valikko, niin näet, ketkä ovat pöydässä. Avaa tai sulje luettelo napauttamalla Pyöreä pöytä. Sen vieressä oleva luku kertoo, montako tekoälyä pöydässä on.
 Siellä näkyvät vain kansioiden nimet, kuten Työkalut ja Lisää. Yksi on auki kerrallaan, tekoälyjesi paikalla. Sulje se tai jätä se hetkeksi rauhaan, niin tekoälysi palaavat.
 Jos tekoälyjä on yli kolme, ne istuvat isolla näytöllä ympärilläsi ja teksti pienenee hieman.
 Tietokoneella tai vaakasuorassa pidetyllä tabletilla valikko on vasemmalla, keskustelu keskellä ja valmis työsi oikealla.
@@ -70,7 +70,7 @@ Ylhäällä olevilla pienillä kasvoilla on samat värit. Ne on piirretty, eivä
 Vaihda tekoälyn väri avaamalla valikko, napauttamalla tekoälyn nimeä Pyöreän pöydän alla, napauttamalla Väri ja valitsemalla yksi 160 väristä. Näet jokaisen chatbotin värin avaamalla valikon ja napauttamalla Lisää ja sitten Chatbottien värit. Tekoälyn jo kirjoittamat viestit säilyttävät entisen värinsä.
 Kun kaksi pöydän tekoälyä näyttää samalta, sovellus tekee toisesta vaaleamman ja toisesta tummemman. Jos niitä on kolme tai enemmän, se pyytää sinua valitsemaan yhdelle toisen värin. Kun poistut keskustelusta, jokainen tekoäly saa oman värinsä takaisin.
 ## Lisää tai poista tekoäly
-Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Ilmaisessa tilauksessa on kolme tekoälypaikkaa ja maksullisessa niin monta kuin haluat.
+Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Android-puhelimessa ja -tabletissa tekoälyille on neljä paikkaa, jotta et joudu odottamaan vastauksia liian kauan. Tietokoneella tai Chromebookilla sovellus katsoo muistin ja suorittimen ja valitsee määrän itse, tavallisella kannettavalla noin kahdeksan. 3 Gt:n muistilla paikkoja on kolme. Pienemmällä muistilla CollabRater ei toimi. Tämä koskee jokaista tilausta, myös ilmaista.
 ## Neljä painiketta tekoälyn nimen alla
 Avaa valikko ja napauta tekoälyn nimeä Pyöreän pöydän alla. Esiin tulee neljä painiketta. Näet ne myös, kun avaat tekoälyn ruudun.
 Ohjeet: kerro tekoälylle, mikä sen tehtävä on tässä keskustelussa.
@@ -398,7 +398,7 @@ Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai v
 ## Miten aktiivinen aika lasketaan
 Aika kuluu, kun keskustelet, kerran kaikkien osalta. Tunti kolmenkymmenen botin kanssa on silti yksi tunti. Se pysähtyy, kun 10 minuuttiin ei tapahdu mitään. Voit aina lukea vanhoja keskusteluja ja suunnitelmia, vaikka tunnit olisivat loppu.
 ## Mitä maksullinen tilaus sisältää
-Maksullisessa tilauksessa ei ole aikarajaa eikä 20 viestin päivärajaa, ja pöydässä on tilaa niin monelle tekoälylle kuin haluat kolmen sijaan. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
+Maksullisessa tilauksessa ei ole aikarajaa eikä 20 viestin päivärajaa. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 
@@ -494,7 +494,7 @@ Palvelusta: yhteisestä tilasta, jossa tekoälysi työskentelevät yhdessä. Se 
 ## Maksan jo Claudesta tai Google AI:sta. Voinko käyttää sitä täällä?
 Voit, jos tilaukseesi kuuluu saldoa. Claude Maxiin, Ultraan ja Teamiin kuuluu, samoin Google AI Prohon ja Ultraan. Katso vaiheet kohdasta Omat avaimesi.
 ## Maksan jo ChatGPT:stä. Voinko käyttää sitä täällä?
-Et vielä. OpenAI antaa hyväksyttyjen sovellusten käyttää ChatGPT-tilausta, mutta CollabRater ei tänään kuulu niihin. Toistaiseksi tarvitset avaimen, ja OpenAI veloittaa sen käytöstä erikseen. Älä koskaan kirjoita ChatGPT-salasanaasi CollabRateriin.
+Kyllä, jos sinulla on ChatGPT Pro tai Business: niihin sisältyy krediittejä. Avaa ChatGPT:ssä Asetukset, sitten Billing, ja lunasta API-krediitit. Luo sitten avain osoitteessa platform.openai.com samassa organisaatiossa ja liitä se CollabRaterissa ChatGPT:n kohdalle. ChatGPT Plus ei sisällä krediittejä, joten avaimen käyttö laskutetaan erikseen. Älä koskaan kirjoita ChatGPT-salasanaasi CollabRateriin.
 ## Näettekö keskusteluni?
 Emme. Keskustelusi tallennetaan laitteellesi, ei meille. Viestisi menevät suoraan niille tekoäly-yrityksille, joiden avaimet on lisätty. Yksi näistä tekoälyistä tarkistaa ne ensin turvallisuuden vuoksi.
 ## Näkevätkö tekoäly-yritykset keskusteluni?

@@ -701,5 +701,6 @@
   "testNote": "See testkoopia töötab kuni {date}. Siin loodud konto jääb sellesse seadmesse. See ei registreeri sind CollabRateri kasutajaks.",
   "endedOne": "See testkoopia enam ei tööta. Sellesse ei saa enam midagi salvestada.",
   "endedTwo": "Saad oma töö muuta failideks, mida saad kasutada, näiteks Wordi failideks.",
-  "endedSave": "Salvesta minu töö failidena"
+  "endedSave": "Salvesta minu töö failidena",
+  "tooSmall": "CollabRater vajab vähemalt 3 GB mälu. Selles seadmes on vähem."
 }

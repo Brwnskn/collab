@@ -701,5 +701,6 @@
   "testNote": "A tesztpéldány utolsó napja: {date} Az itt létrehozott fiók ezen az eszközön marad. Nem regisztrál téged a CollabRaterbe.",
   "endedOne": "Ez a tesztpéldány már nem működik. Már nem menthetsz benne semmit.",
   "endedTwo": "A munkádat használható fájlokká alakíthatod, például Word-fájlokká.",
-  "endedSave": "Munkám mentése fájlokként"
+  "endedSave": "Munkám mentése fájlokként",
+  "tooSmall": "A CollabRaternek legalább 3 GB memória kell. Ebben az eszközben kevesebb van."
 }

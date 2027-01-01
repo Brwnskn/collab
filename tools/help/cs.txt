@@ -53,8 +53,8 @@ Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj t
 
 # Kulatý stůl
 ## Co je Kulatý stůl
-Kulatý stůl jsi ty a až tři AI v jednom rozhovoru. Ty jsi hostitel, takže máš vždy své místo a rozhoduješ, kdo další tam sedí.
-Otevři nabídku vlevo a uvidíš, kdo je u stolu. Klepnutím na Kulatý stůl seznam otevřeš nebo zavřeš. Číslo vedle ukazuje, kolik ze tří míst pro AI je obsazených.
+Kulatý stůl jsi ty a tvoje AI v jednom rozhovoru. Ty jsi hostitel, takže máš vždy své místo a rozhoduješ, kdo další tam sedí.
+Otevři nabídku vlevo a uvidíš, kdo je u stolu. Klepnutím na Kulatý stůl seznam otevřeš nebo zavřeš. Číslo vedle ukazuje, kolik AI je u stolu.
 Jsou tam vidět jen názvy složek, například Nástroje a Více. Otevřená je vždy jen jedna, na místě tvých AI. Zavři ji nebo ji chvíli nech být a tvoje AI jsou zpět.
 Když je AI víc než tři, sedí na velké obrazovce všude kolem tebe a písmo se trochu zmenší.
 Na počítači nebo tabletu drženém na šířku je nabídka vlevo, chat uprostřed a hotová práce vpravo.
@@ -70,7 +70,7 @@ Malé obličeje nahoře mají stejné barvy. Jsou nakreslené, nejsou to skuteč
 Chceš-li změnit barvu AI, otevři nabídku, klepni na jméno AI pod Kulatým stolem, klepni na Barva a vyber jednu ze 160. Chceš-li vidět barvu každého chatbota, otevři nabídku, klepni na Více a pak na Barvy chatbotů. Zprávy, které už napsala, si nechají barvu, kterou měly.
 Když si jsou dvě AI u stolu podobné, aplikace jednu zesvětlí a druhou ztmaví. U tří a více tě požádá, ať pro jednu z nich vybereš jinou barvu. Když z chatu odejdeš, každá AI dostane zpět svou vlastní barvu.
 ## Přidání nebo odebrání AI
-Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. AI bez klíče potřebuje nejdřív svůj klíč. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Tarif zdarma má pro AI tři místa, placený tarif tolik, kolik chceš.
+Chceš-li AI přidat, klepni pod Kulatým stolem na Vyber si AI a zaškrtni ji. AI bez klíče potřebuje nejdřív svůj klíč. Chceš-li ji odebrat, klepni na X v jejím rámečku. Jedna AI vždy zůstává. Nejdřív počkej, až AI doodpovídají. Na telefonu nebo tabletu s Androidem jsou pro AI čtyři místa, abys na odpovědi nečekal moc dlouho. Na počítači nebo Chromebooku se aplikace podívá na paměť a procesor a počet zvolí sama, na běžném notebooku asi osm. S 3 GB paměti jsou místa tři. S menší pamětí CollabRater neběží. Platí to pro každý tarif, i ten zdarma.
 ## Čtyři tlačítka pod jménem AI
 Otevři nabídku a klepni na jméno AI pod Kulatým stolem. Rozbalí se čtyři tlačítka. Uvidíš je i po otevření rámečku AI.
 Pokyny: řekni AI, jaký má v tomto chatu úkol.
@@ -398,7 +398,7 @@ Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně
 ## Jak se počítá aktivní čas
 Čas se počítá, když chatuješ, jednou za všechno. Hodina se třiceti boty je pořád jedna hodina. Zastaví se, když se 10 minut nic neděje. Číst staré chaty a plány můžeš vždy, i když hodiny došly.
 ## Co ti dává placený tarif
-Placený tarif nemá časový limit ani denní strop 20 zpráv a u stolu má místo pro tolik AI, kolik chceš, místo tří. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
+Placený tarif nemá časový limit ani denní strop 20 zpráv. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
 ## Zrušení
 Zruš tarif v obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce. Smazání účtu CollabRater platby v obchodě nezastaví, proto to nejdřív zruš tam.
 
@@ -494,7 +494,7 @@ Za službu: společný prostor, kde tvoje AI spolupracují. Za modely AI neúčt
 ## Už platím za Claude nebo Google AI. Můžu to tu použít?
 Ano, pokud tvůj tarif zahrnuje kredit. Claude Max, Ultra a Team ho zahrnují a Google AI Pro a Ultra také. Postup najdeš v části Tvoje vlastní klíče.
 ## Už platím za ChatGPT. Můžu ho tu použít?
-Zatím ne. OpenAI umožňuje používat tarif ChatGPT schváleným aplikacím, ale CollabRater mezi ně dnes nepatří. Prozatím potřebuješ klíč a OpenAI jeho používání účtuje zvlášť. Nikdy do CollabRateru nepiš své heslo k ChatGPT.
+Ano, s ChatGPT Pro nebo Business: tyto tarify obsahují kredity. V ChatGPT otevři Nastavení, pak Billing, a vyžádej si API kredity. Potom si na platform.openai.com ve stejné organizaci vytvoř klíč a vlož ho v CollabRateru pod ChatGPT. ChatGPT Plus žádné kredity neobsahuje, takže se klíč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávej.
 ## Vidíte moje chaty?
 Ne. Tvoje chaty jsou uložené na tvém zařízení, ne u nás. Tvoje zprávy jdou přímo k firmám, jejichž klíče k AI jsi přidal(a). Jedna z těch AI je nejdřív zkontroluje kvůli bezpečnosti.
 ## Vidí firmy s AI moje chaty?

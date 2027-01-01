@@ -646,3 +646,4 @@ testNote|This test copy works until {date}. The account you make here stays on t
 endedOne|This test copy no longer works. You can’t save anything in it any more.|Diese Testversion funktioniert nicht mehr. Du kannst darin nichts mehr speichern.
 endedTwo|You can turn your work into files you can use, such as Word files.|Du kannst deine Arbeit in Dateien umwandeln, die du benutzen kannst, zum Beispiel in Word-Dateien.
 endedSave|Save my work as files|Meine Arbeit als Dateien speichern
+tooSmall|CollabRater needs at least 3 GB of memory. This device has less.|CollabRater braucht mindestens 3 GB Arbeitsspeicher. Dieses Gerät hat weniger.

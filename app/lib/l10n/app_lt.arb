@@ -701,5 +701,6 @@
   "testNote": "Paskutinė šios bandomosios kopijos diena: {date} Čia sukurta paskyra lieka šiame įrenginyje. Ji neužregistruoja tavęs „CollabRater“.",
   "endedOne": "Ši bandomoji kopija nebeveikia. Joje nebegali nieko išsaugoti.",
   "endedTwo": "Savo darbą gali paversti failais, kuriuos galėsi naudoti, pavyzdžiui, „Word“ failais.",
-  "endedSave": "Išsaugoti mano darbą kaip failus"
+  "endedSave": "Išsaugoti mano darbą kaip failus",
+  "tooSmall": "„CollabRater“ reikia bent 3 GB atminties. Šiame įrenginyje jos mažiau."
 }

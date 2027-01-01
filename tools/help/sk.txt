@@ -53,8 +53,8 @@ Nainštaluj tam CollabRater, zvoľ Účet už mám a zadaj ten istý e-mail. Tvo
 
 # Okrúhly stôl
 ## Čo je Okrúhly stôl
-Okrúhly stôl si ty a najviac tri AI v jednom rozhovore. Ty si hostiteľ, takže máš vždy svoje miesto a rozhoduješ, kto ďalší tam sedí.
-Otvor ponuku vľavo a uvidíš, kto je pri stole. Ťuknutím na Okrúhly stôl zoznam otvoríš alebo zavrieš. Číslo vedľa ukazuje, koľko z troch miest pre AI je obsadených.
+Okrúhly stôl si ty a tvoje AI v jednom rozhovore. Ty si hostiteľ, takže máš vždy svoje miesto a rozhoduješ, kto ďalší tam sedí.
+Otvor ponuku vľavo a uvidíš, kto je pri stole. Ťuknutím na Okrúhly stôl zoznam otvoríš alebo zavrieš. Číslo vedľa ukazuje, koľko AI je pri stole.
 Vidno tam len názvy priečinkov, napríklad Nástroje a Viac. Otvorený je vždy len jeden, na mieste tvojich AI. Zavri ho alebo ho chvíľu nechaj tak a tvoje AI sú späť.
 Keď je AI viac ako tri, na veľkej obrazovke sedia všade okolo teba a písmo sa trochu zmenší.
 V počítači alebo na tablete držanom na šírku je ponuka vľavo, čet v strede a hotová práca vpravo.
@@ -70,7 +70,7 @@ Malé tváre hore majú rovnaké farby. Sú nakreslené, nie sú to skutoční �
 Ak chceš zmeniť farbu AI, otvor ponuku, ťukni na meno AI pod Okrúhlym stolom, ťukni na Farba a vyber jednu zo 160. Ak chceš vidieť farbu každého chatbota, otvor ponuku, ťukni na Viac a potom na Farby chatbotov. Správy, ktoré už napísala, si nechajú farbu, ktorú mali.
 Keď sú si dve AI pri stole podobné, aplikácia jednu zosvetlí a druhú stmaví. Pri troch a viacerých ťa požiada, o výber inej farby pre jednu z nich. Keď z chatu odídeš, každá AI dostane späť svoju vlastnú farbu.
 ## Pridanie alebo odstránenie AI
-Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Bezplatný program má pre AI tri miesta, platený program toľko, koľko chceš.
+Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Na telefóne alebo tablete s Androidom sú pre AI štyri miesta, aby si na odpovede nečakal príliš dlho. Na počítači alebo Chromebooku sa aplikácia pozrie na pamäť a procesor a počet zvolí sama, na bežnom notebooku asi osem. S 3 GB pamäte sú miesta tri. S menšou pamäťou CollabRater nebeží. Platí to pre každý program, aj bezplatný.
 ## Štyri tlačidlá pod menom AI
 Otvor ponuku a ťukni na meno AI pod Okrúhlym stolom. Rozbalia sa štyri tlačidlá. Uvidíš ich aj po otvorení rámčeka AI.
 Pokyny: povedz AI, akú má v tomto čete úlohu.
@@ -398,7 +398,7 @@ Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo mene
 ## Ako sa počíta aktívny čas
 Čas sa počíta, keď četuješ, raz za všetko. Hodina s tridsiatimi botmi je stále jedna hodina. Zastaví sa, keď sa 10 minút nič nedeje. Čítať staré čety a plány môžeš vždy, aj keď hodiny došli.
 ## Čo ti dáva platený program
-Platený program nemá časový limit ani denný strop 20 správ a pri stole má miesto pre toľko AI, koľko chceš, namiesto troch. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
+Platený program nemá časový limit ani denný strop 20 správ. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
 ## Zrušenie
 Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
 
@@ -494,7 +494,7 @@ Za službu: spoločný priestor, kde tvoje AI spolupracujú. Za modely AI neúč
 ## Už platím za Claude alebo Google AI. Môžem to tu použiť?
 Áno, ak tvoj program zahŕňa kredit. Claude Max, Ultra a Team ho zahŕňajú a Google AI Pro a Ultra tiež. Postup nájdeš v časti Tvoje vlastné kľúče.
 ## Už platím za ChatGPT. Môžem ho tu použiť?
-Zatiaľ nie. OpenAI umožňuje používať program ChatGPT schváleným aplikáciám, ale CollabRater medzi ne dnes nepatrí. Zatiaľ potrebuješ kľúč a OpenAI jeho používanie účtuje osobitne. Nikdy do CollabRatera nepíš svoje heslo k ChatGPT.
+Áno, s ChatGPT Pro alebo Business: tieto programy obsahujú kredity. V ChatGPT otvor Nastavenia, potom Billing, a vyžiadaj si API kredity. Potom si na platform.openai.com v tej istej organizácii vytvor kľúč a vlož ho v CollabRateri pod ChatGPT. ChatGPT Plus žiadne kredity neobsahuje, takže sa kľúč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávaj.
 ## Vidíte moje čety?
 Nie. Tvoje čety sú uložené na tvojom zariadení, nie u nás. Tvoje správy idú priamo k firmám, ktorých kľúče k AI si pridal(a). Jedna z tých AI ich najprv skontroluje kvôli bezpečnosti.
 ## Vidia firmy s AI moje čety?

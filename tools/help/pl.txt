@@ -53,8 +53,8 @@ Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój
 
 # Okrągły stół
 ## Czym jest Okrągły stół
-Okrągły stół to ty i do trzech AI w jednej rozmowie. Ty jesteś gospodarzem, więc zawsze masz swoje miejsce i decydujesz, kto jeszcze przy nim siedzi.
-Otwórz menu po lewej, aby zobaczyć, kto jest przy stole. Dotknij Okrągły stół, aby otworzyć lub zamknąć listę. Liczba obok pokazuje, ile z trzech miejsc dla AI jest zajętych.
+Okrągły stół to ty i twoje AI w jednej rozmowie. Ty jesteś gospodarzem, więc zawsze masz swoje miejsce i decydujesz, kto jeszcze przy nim siedzi.
+Otwórz menu po lewej, aby zobaczyć, kto jest przy stole. Dotknij Okrągły stół, aby otworzyć lub zamknąć listę. Liczba obok pokazuje, ile AI jest przy stole.
 Widać tam tylko nazwy folderów, na przykład Narzędzia i Więcej. Otwarty jest jeden naraz, w miejscu twoich AI. Zamknij go albo zostaw na chwilę, a twoje AI wrócą.
 Gdy AI jest więcej niż trzy, na dużym ekranie siedzą dookoła ciebie, a litery są trochę mniejsze.
 Na komputerze lub tablecie trzymanym poziomo menu jest po lewej, czat pośrodku, a ukończona praca po prawej.
@@ -70,7 +70,7 @@ Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziw
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
 Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
-Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Darmowy plan ma trzy miejsca dla AI, a płatny tyle, ile chcesz.
+Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Na telefonie lub tablecie z Androidem są cztery miejsca dla AI, żeby nie czekać zbyt długo na odpowiedzi. Na komputerze lub Chromebooku aplikacja sprawdza pamięć i procesor i sama wybiera liczbę, około ośmiu na zwykłym laptopie. Przy 3 GB pamięci są trzy miejsca. Przy mniejszej CollabRater nie działa. Dotyczy to każdego planu, także darmowego.
 ## Cztery przyciski pod nazwą AI
 Otwórz menu i dotknij nazwy AI pod Okrągły stół. Rozwiną się cztery przyciski. Zobaczysz je też po otwarciu ramki AI.
 Instrukcje: powiedz AI, jakie ma zadanie w tym czacie.
@@ -398,7 +398,7 @@ Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mn
 ## Jak liczony jest aktywny czas
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan
-Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości, a przy stole jest miejsce dla tylu AI, ile chcesz, zamiast trzech. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
+Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 
@@ -494,7 +494,7 @@ Za usługę: wspólne miejsce, w którym twoje AI pracują razem. Nie pobiera op
 ## Płacę już za Claude lub Google AI. Czy mogę ich tu użyć?
 Tak, jeśli twój plan obejmuje środki. Obejmują je Claude Max, Ultra i Team, a także Google AI Pro i Ultra. Kroki znajdziesz w części Twoje własne klucze.
 ## Płacę już za ChatGPT. Czy mogę go tu użyć?
-Jeszcze nie. OpenAI pozwala zatwierdzonym aplikacjom korzystać z planu ChatGPT, ale CollabRater dziś do nich nie należy. Na razie potrzebujesz klucza, a OpenAI rozlicza jego użycie osobno. Nigdy nie wpisuj hasła do ChatGPT w CollabRater.
+Tak, z ChatGPT Pro lub Business: te plany zawierają środki. W ChatGPT otwórz Ustawienia, potem Billing, i odbierz środki na API. Następnie utwórz klucz na platform.openai.com w tej samej organizacji i wklej go w CollabRater przy ChatGPT. ChatGPT Plus nie zawiera środków, więc klucz jest płatny osobno. Nigdy nie wpisuj hasła do ChatGPT w CollabRater.
 ## Czy widzicie moje czaty?
 Nie. Twoje czaty są zapisane na twoim urządzeniu, a nie u nas. Twoje wiadomości idą prosto do firm AI, których klucze dodano. Jedna z tych AI najpierw sprawdza je pod kątem bezpieczeństwa.
 ## Czy firmy AI widzą moje czaty?

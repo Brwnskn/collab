@@ -53,8 +53,8 @@ Ingen AI leder bordet. Var och en svarar, och du bestämmer.
 
 # Runda bordet
 ## Vad Runda bordet är
-Runda bordet är du och upp till tre AI:er i ett och samma samtal. Du är värd, så du har alltid en plats och bestämmer vilka fler som sitter där.
-Öppna menyn till vänster för att se vilka som sitter vid bordet. Tryck på Runda bordet för att öppna eller stänga listan. Siffran bredvid visar hur många av de tre AI-platserna som är upptagna.
+Runda bordet är du och dina AI:er i ett och samma samtal. Du är värd, så du har alltid en plats och bestämmer vilka fler som sitter där.
+Öppna menyn till vänster för att se vilka som sitter vid bordet. Tryck på Runda bordet för att öppna eller stänga listan. Siffran bredvid visar hur många AI:er som sitter vid bordet.
 Där syns bara mapparnas namn, till exempel Verktyg och Mer. En är öppen åt gången, på dina AI:ers plats. Stäng den eller låt den vara en stund, så är dina AI:er tillbaka.
 Med fler än tre AI:er sitter de runt omkring dig på en stor skärm, och bokstäverna blir lite mindre.
 På en dator, eller en surfplatta som hålls på tvären, är menyn till vänster, chatten i mitten och ditt färdiga arbete till höger.
@@ -70,7 +70,7 @@ De små ansiktena högst upp har samma färger. De är tecknade, inte riktiga m�
 Vill du byta färg på en AI öppnar du menyn, trycker på AI:ns namn under Runda bordet, trycker på Färg och väljer en av 160. Vill du se färgen för varje chattbot öppnar du menyn, trycker på Mer och sedan på Chattbotarnas färger. Meddelanden som den redan har skrivit behåller färgen de hade.
 När två AI:er vid bordet liknar varandra gör appen den ena ljusare och den andra mörkare. Är de tre eller fler ber appen dig välja en annan färg till en av dem. När du lämnar chatten får varje AI tillbaka sin egen färg.
 ## Lägg till eller ta bort en AI
-Vill du lägga till en AI trycker du på Välj dina AI:er under Runda bordet och markerar den. En AI utan nyckel behöver först sin nyckel. Vill du ta bort en trycker du på X i dess ruta. En AI är alltid kvar. Vänta först tills AI:erna har svarat klart. Gratisabonnemanget har tre platser för AI:er och betalabonnemanget har så många du vill.
+Vill du lägga till en AI trycker du på Välj dina AI:er under Runda bordet och markerar den. En AI utan nyckel behöver först sin nyckel. Vill du ta bort en trycker du på X i dess ruta. En AI är alltid kvar. Vänta först tills AI:erna har svarat klart. På en Android-telefon eller -surfplatta finns det fyra platser för AI:er, så att du inte väntar för länge på svaren. På en dator eller Chromebook tittar appen på minnet och processorn och väljer själv antalet, ungefär åtta på en vanlig bärbar dator. Med 3 GB minne finns det tre platser. Med mindre fungerar inte CollabRater. Det gäller alla abonnemang, även det gratis.
 ## De fyra knapparna under en AI:s namn
 Öppna menyn och tryck på en AI:s namn under Runda bordet. Då visas fyra knappar. Du ser dem också när du öppnar en AI:s ruta.
 Instruktioner: berätta för AI:n vad dess uppgift är i den här chatten.
@@ -398,7 +398,7 @@ Rutan under meddelanderutan varnar dig när fem meddelanden eller färre är kva
 ## Hur aktiv tid räknas
 Tiden räknas medan du chattar, en gång för allt. En timme med trettio botar är fortfarande en timme. Den pausas när inget har hänt på 10 minuter. Du kan alltid läsa gamla chattar och planer, även när timmarna är slut.
 ## Vad betalabonnemanget ger dig
-Betalabonnemanget har ingen tidsgräns, inget dagligt tak på 20 meddelanden och plats för så många AI:er du vill vid bordet i stället för tre. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
+Betalabonnemanget har ingen tidsgräns och inget dagligt tak på 20 meddelanden. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 
@@ -494,7 +494,7 @@ För tjänsten: en gemensam plats där dina AI:er arbetar tillsammans. Den tar i
 ## Jag betalar redan för Claude eller Google AI. Kan jag använda det här?
 Ja, om krediter ingår i ditt abonnemang. Det gör de i Claude Max, Ultra och Team, och även i Google AI Pro och Ultra. Titta under Dina egna nycklar för stegen.
 ## Jag betalar redan för ChatGPT. Kan jag använda det här?
-Inte än. OpenAI låter godkända appar använda ett ChatGPT-abonnemang, men CollabRater är inte en av dem i dag. Tills vidare behöver du en nyckel, och OpenAI debiterar användningen av den separat. Skriv aldrig ditt ChatGPT-lösenord i CollabRater.
+Ja, med ChatGPT Pro eller Business: i de abonnemangen ingår krediter. Öppna inställningarna i ChatGPT, sedan Billing, och hämta API-krediterna. Skapa sedan en nyckel på platform.openai.com i samma organisation och klistra in den i CollabRater under ChatGPT. ChatGPT Plus har inga krediter, så nyckeln betalas separat. Skriv aldrig ditt ChatGPT-lösenord i CollabRater.
 ## Kan ni se mina chattar?
 Nej. Dina chattar sparas på din enhet, inte hos oss. Dina meddelanden går direkt till AI-företagen vars nycklar du har lagt till. En av de AI:erna kontrollerar dem först av säkerhetsskäl.
 ## Ser AI-företagen mina chattar?

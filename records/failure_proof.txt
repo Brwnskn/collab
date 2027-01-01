@@ -50,7 +50,7 @@ F49|Let an answer be read on Android.|The app used the voice of the device.|app/
 F50|Turn off the internet and all keys, then let the app speak.|No voice was inside the app.|app/lib/voice.dart, tools/get_voice.sh|a:speaks $language; a:the ear hears every word|A device, and the reading of all voices by people.
 F51|Send three messages on your own key and look at the number left.|Messages on own keys were not counted.|app/lib/workspace.dart|a:the box says which one is running out|Carl looks at the number.
 F52|Sign out and sign in as someone else.|All chats on a device were in one file.|app/lib/workspace.dart, app/lib/main.dart|a:LIST-27 another person on the same device never sees the chats|
-F53|Put a ninth AI at the table on the paid plan.|The number of seats was fixed at 8.|app/lib/workspace.dart|a:LIST-28 a paying user puts as many AIs at the table as he wishes|
+F53|Put a ninth AI at the table on the paid plan.|The number of seats was fixed at 8.|app/lib/workspace.dart|a:LIST-28 the device decides how many AIs fit at the table, and the plan does not|
 F54|Compare the icon on Apple devices and the website with the Android icon.|They were made before the color was changed.|server/public/site.css, tools/make_apple.py|s:LIST-29 LIST-31 the website is indigo and links to the terms|The Apple icon has to be seen on a device.
 F55|Scroll to the end of the website.|The pages were made after the website.|server/public/index.html|s:LIST-29 LIST-31 the website is indigo and links to the terms|
 F56|Read the safety notice.|The notice was written before it was decided that no words are kept.|tools/words.txt|s:LIST-32 the safety notice says that no words are kept|

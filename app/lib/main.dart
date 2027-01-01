@@ -13,6 +13,7 @@ import 'session.dart' as session_steps show Step;
 import 'session.dart' hide Step;
 import 'speech.dart';
 import 'storage_policy.dart';
+import 'table_size.dart';
 import 'tester.dart';
 import 'ui.dart' show openLink;
 import 'voice_licenses.dart';
@@ -27,6 +28,8 @@ const _server = String.fromEnvironment('SERVER_URL');
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   tellVoiceLicenses();
+  final table = await TableSize.read();
+  if (!table.canRun) return runApp(const TooSmallApp());
   if (!_practice && !_server.startsWith('https://')) {
     throw StateError('Build with PRACTICE=true, or with SERVER_URL set to an https address.');
   }
@@ -42,6 +45,7 @@ Future<void> main() async {
     recovery: const Duration(seconds: 60),
     onUnderage: session.blockForAge,
   );
+  workspace.seatLimit = table.seats;
   // The testers get everything for free, until Carl starts selling.
   if (_practice) workspace.selling = false;
   if (!_practice) {

@@ -53,8 +53,8 @@ Geen enkele AI leidt de tafel. Elk antwoordt, en jij beslist.
 
 # De Ronde tafel
 ## Wat de Ronde tafel is
-De Ronde tafel, dat zijn jij en maximaal drie AI’s in één gesprek. Jij bent de gastheer of gastvrouw, dus je hebt altijd een plek en je bepaalt wie er nog meer aan tafel zit.
-Open het menu links om te zien wie er aan tafel zit. Tik op Ronde tafel om de lijst te openen of te sluiten. Het getal ernaast laat zien hoeveel van de drie AI-plekken bezet zijn.
+De Ronde tafel, dat zijn jij en je AI’s in één gesprek. Jij bent de gastheer of gastvrouw, dus je hebt altijd een plek en je bepaalt wie er nog meer aan tafel zit.
+Open het menu links om te zien wie er aan tafel zit. Tik op Ronde tafel om de lijst te openen of te sluiten. Het getal ernaast laat zien hoeveel AI’s er aan tafel zitten.
 Daar staan alleen de namen van de mappen, zoals Hulpmiddelen en Meer. Er is er één tegelijk open, op de plek van je AI’s. Sluit die of laat hem even met rust, en je AI’s zijn terug.
 Met meer dan drie AI’s zitten ze op een groot scherm rondom je en worden de letters iets kleiner.
 Op een computer, of een tablet die je dwars houdt, staat het menu links, de chat in het midden en je afgeronde werk rechts.
@@ -70,7 +70,7 @@ De kleine gezichten bovenaan hebben dezelfde kleuren. Het zijn tekeningen, geen 
 Wil je de kleur van een AI veranderen, open dan het menu, tik op de naam van de AI onder Ronde tafel, tik op Kleur en kies een van de 160. Wil je de kleur van elke chatbot zien, open dan het menu en tik op Meer en daarna op Chatbotkleuren. Berichten die de AI al heeft geschreven, houden de kleur die ze hadden.
 Als twee AI’s aan tafel op elkaar lijken, maakt de app de ene lichter en de andere donkerder. Bij drie of meer vraagt de app je om voor een ervan een andere kleur te kiezen. Als je de chat verlaat, krijgt elke AI de eigen kleur terug.
 ## Een AI toevoegen of weghalen
-Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Het gratis abonnement heeft drie plekken voor AI’s, het betaalde abonnement heeft er zoveel als je wilt.
+Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Op een Android-telefoon of -tablet zijn er vier plekken voor AI’s, zodat je niet te lang op de antwoorden wacht. Op een computer of Chromebook kijkt de app naar het geheugen en de processor en kiest zelf het aantal, ongeveer acht op een gewone laptop. Met 3 GB geheugen zijn er drie plekken. Met minder werkt CollabRater niet. Dat geldt voor elk abonnement, ook het gratis.
 ## De vier knoppen onder de naam van een AI
 Open het menu en tik op de naam van een AI onder Ronde tafel. Er verschijnen vier knoppen. Je ziet ze ook als je het vak van een AI opent.
 Instructies: vertel de AI wat de taak in deze chat is.
@@ -398,7 +398,7 @@ Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder o
 ## Hoe actieve tijd wordt geteld
 De tijd telt terwijl je chat, één keer voor alles. Een uur met dertig bots is nog steeds één uur. De tijd pauzeert als er 10 minuten niets is gebeurd. Oude chats en plannen lezen kan altijd, ook als de uren op zijn.
 ## Wat je krijgt met het betaalde abonnement
-Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten en plaats voor zoveel AI’s aan tafel als je wilt in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
+Het betaalde abonnement heeft geen tijdslimiet en geen daglimiet van 20 berichten. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
 ## Opzeggen
 Zeg op in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand. Als je je CollabRater-account verwijdert, stoppen de betalingen van de winkel niet, dus zeg eerst daar op.
 
@@ -494,7 +494,7 @@ Voor de dienst: een gedeelde ruimte waarin je AI’s samenwerken. Er worden geen
 ## Ik betaal al voor Claude of Google AI. Kan ik dat hier gebruiken?
 Ja, als er tegoed bij je abonnement zit. Dat is zo bij Claude Max, Ultra en Team, en ook bij Google AI Pro en Ultra. Kijk onder Je eigen sleutels voor de stappen.
 ## Ik betaal al voor ChatGPT. Kan ik dat hier gebruiken?
-Nog niet. OpenAI laat goedgekeurde apps een ChatGPT-abonnement gebruiken, maar CollabRater hoort daar nu nog niet bij. Voorlopig heb je een sleutel nodig, en OpenAI brengt het gebruik daarvan apart in rekening. Typ je ChatGPT-wachtwoord nooit in CollabRater.
+Ja, met ChatGPT Pro of Business: bij die abonnementen zit tegoed. Open in ChatGPT de instellingen, dan Billing, en vraag het API-tegoed aan. Maak daarna op platform.openai.com in dezelfde organisatie een sleutel en plak die in CollabRater bij ChatGPT. Bij ChatGPT Plus zit geen tegoed, dus die sleutel betaal je apart. Typ je ChatGPT-wachtwoord nooit in CollabRater.
 ## Kunnen jullie mijn chats zien?
 Nee. Je chats staan op jouw apparaat, niet bij ons. Je berichten gaan rechtstreeks naar de AI-bedrijven waarvan je de sleutels hebt toegevoegd. Een van die AI’s controleert ze eerst op veiligheid.
 ## Zien de AI-bedrijven mijn chats?

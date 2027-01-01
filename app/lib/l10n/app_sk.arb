@@ -701,5 +701,6 @@
   "testNote": "Táto testovacia kópia funguje do {date}. Účet, ktorý tu vytvoríš, zostáva v tomto zariadení. Neregistruje ťa do CollabRateru.",
   "endedOne": "Táto testovacia kópia už nefunguje. Už v nej nemôžeš nič uložiť.",
   "endedTwo": "Svoju prácu môžeš premeniť na súbory, ktoré môžeš používať, napríklad na súbory Wordu.",
-  "endedSave": "Uložiť moju prácu ako súbory"
+  "endedSave": "Uložiť moju prácu ako súbory",
+  "tooSmall": "CollabRater potrebuje aspoň 3 GB pamäte. Toto zariadenie má menej."
 }

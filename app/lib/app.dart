@@ -635,3 +635,33 @@ class _Logo extends StatelessWidget {
         ),
       );
 }
+
+/// On a device with too little memory for three AIs. Carl, Dec 31, 2026: then the software can't be loaded.
+class TooSmallApp extends StatelessWidget {
+  const TooSmallApp({super.key});
+
+  @override
+  Widget build(BuildContext context) => MaterialApp(
+        title: 'CollabRater',
+        debugShowCheckedModeBanner: false,
+        supportedLocales: appLocales,
+        localizationsDelegates: languageDelegates,
+        home: Builder(
+          builder: (context) => Scaffold(
+            backgroundColor: const Color(0xFFF1F0F8),
+            body: SafeArea(
+              child: Center(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(24),
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    Image.asset('assets/opening.png', height: 150, semanticLabel: 'CollabRater'),
+                    const SizedBox(height: 16),
+                    Text(AppLocalizations.of(context).tooSmall, textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, color: Colors.black)),
+                  ]),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+}

@@ -701,5 +701,6 @@
   "testNote": "Zadnji dan te preizkusne kopije: {date}. Račun, ki ga ustvariš tukaj, ostane v tej napravi. Ne registrira te v CollabRater.",
   "endedOne": "Ta preizkusna kopija ne deluje več. Vanjo ne moreš več ničesar shraniti.",
   "endedTwo": "Svoje delo lahko pretvoriš v datoteke, ki jih lahko uporabljaš, na primer v Wordove datoteke.",
-  "endedSave": "Shrani moje delo kot datoteke"
+  "endedSave": "Shrani moje delo kot datoteke",
+  "tooSmall": "CollabRater potrebuje vsaj 3 GB pomnilnika. Ta naprava ga ima manj."
 }

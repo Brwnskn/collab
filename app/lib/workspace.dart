@@ -16,6 +16,7 @@ import 'relay.dart';
 import 'safety.dart';
 import 'speech.dart' show firstSentence;
 import 'store.dart' show StoreShut;
+import 'table_size.dart';
 import 'vault.dart';
 
 part 'team.dart';
@@ -400,12 +401,12 @@ class Workspace extends ChangeNotifier {
     changed();
   }
 
-  /// Puts up to three AIs that have a key into the chat.
+  /// Puts the AIs that have a key into the chat, three to begin with. The user can add as many as he wants.
   void seatKeyed() {
     final c = current!;
     final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id)) a.id];
     final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
-    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(seatLimit).toList();
+    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(_toBegin).toList();
     _fixTeam(c);
     // GPT-OSS can search the web and answers often on a free key, so it takes the first seat at a new table.
     if (c.messages.isEmpty && c.seats.any((s) => s.ai == 'gpt-oss')) c.lead = 'gpt-oss';
@@ -590,7 +591,6 @@ class Workspace extends ChangeNotifier {
   List<String> _defaultTeam() {
     final team = [for (final a in settings.team) if (usable(a) && !isGone(a)) a].take(seatLimit).toList();
     for (final a in builtIn) {
-      if (team.length >= seatLimit) break;
       if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
     }
     return team.isEmpty ? [_firstAi] : team;
@@ -661,9 +661,11 @@ class Workspace extends ChangeNotifier {
     if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
   }
 
-  /// Places at the table for AIs: three on the free plan.
-  /// Carl, Dec 28, 2026: a paying user puts as many at the table as he wishes.
-  int get seatLimit => paid ? 1000 : 3;
+  /// A new table begins with this many AIs.
+  static const _toBegin = 3;
+
+  /// How many AIs fit at the table on this device, the same on every plan. main.dart asks the device: table_size.dart.
+  int seatLimit = TableSize.usual;
 
   /// Adds or removes an AI. A chat always keeps one.
   void toggleAi(Chat c, String ai) {

@@ -53,8 +53,8 @@ Paigalda sinna CollabRater, vali Mul on juba konto ja sisesta sama e-posti aadre
 
 # Ümarlaud
 ## Mis on Ümarlaud
-Ümarlaud oled sina ja kuni kolm TI-d ühes vestluses. Sina oled võõrustaja, nii et sul on alati koht ja sina otsustad, kes veel laua taga istub.
-Ava vasakul olev menüü, et näha, kes on laua taga. Puuduta Ümarlaud, et loendit avada või sulgeda. Selle kõrval olev arv näitab, mitu kolmest TI kohast on võetud.
+Ümarlaud oled sina ja sinu TI-d ühes vestluses. Sina oled võõrustaja, nii et sul on alati koht ja sina otsustad, kes veel laua taga istub.
+Ava vasakul olev menüü, et näha, kes on laua taga. Puuduta Ümarlaud, et loendit avada või sulgeda. Selle kõrval olev arv näitab, mitu TI-d on laua taga.
 Seal on näha ainult kaustade nimed, näiteks Tööriistad ja Veel. Korraga on lahti üks, sinu TI-de asemel. Sulge see või jäta mõneks ajaks rahule ja sinu TI-d on tagasi.
 Kui TI-sid on üle kolme, istuvad nad suurel ekraanil sinu ümber ja kiri läheb veidi väiksemaks.
 Arvutis või külili hoitavas tahvlis on menüü vasakul, vestlus keskel ja sinu valmis töö paremal.
@@ -70,7 +70,7 @@ Igal TI-l on oma värv. Tema kasti ja sõnumite taust on seda värvi ning alati 
 TI värvi muutmiseks ava menüü, puuduta TI nime Ümarlaua all, puuduta Värv ja vali üks 160-st. Kõigi vestlusrobotite värvide nägemiseks ava menüü, puuduta Veel ja seejärel Vestlusrobotite värvid. Sõnumid, mille ta on juba kirjutanud, säilitavad oma endise värvi.
 Kui kaks TI-d laua ääres on sarnased, teeb rakendus ühe heledamaks ja teise tumedamaks. Kui neid on kolm või rohkem, palub see sul ühele neist teise värvi valida. Kui vestlusest lahkud, saab iga TI oma värvi tagasi.
 ## Lisa või eemalda TI
-Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Võtmeta TI vajab kõigepealt oma võtit. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Tasuta paketis on kolm kohta TI-dele, tasulises nii palju, kui soovid.
+Lisamiseks puuduta Ümarlaua all Vali oma TI-d ja märgi soovitud TI. Võtmeta TI vajab kõigepealt oma võtit. Eemaldamiseks puuduta tema kastis X-i. Üks TI jääb alati alles. Oota enne, kuni TI-d on vastamise lõpetanud. Androidi telefonis või tahvlis on TI-dele neli kohta, et sa ei peaks vastuseid liiga kaua ootama. Arvutis või Chromebookis vaatab rakendus mälu ja protsessorit ning valib arvu ise, tavalises sülearvutis umbes kaheksa. 3 GB mäluga on kolm kohta. Väiksema mäluga CollabRater ei tööta. See kehtib igas paketis, ka tasuta paketis.
 ## Neli nuppu TI nime all
 Ava menüü ja puuduta Ümarlaua all TI nime. Avaneb neli nuppu. Näed neid ka siis, kui avad TI kasti.
 Juhised: ütle TI-le, mis on tema ülesanne selles vestluses.
@@ -398,7 +398,7 @@ Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja k
 ## Kuidas aktiivset aega arvestatakse
 Aega arvestatakse vestlemise ajal, ühe korra kõigi peale. Tund kolmekümne botiga on ikkagi üks tund. See peatub, kui 10 minutit midagi ei toimu. Vanu vestlusi ja plaane saad alati lugeda, ka siis, kui tunnid on otsas.
 ## Mida annab tasuline pakett
-Tasulises paketis pole ajapiirangut ega päevast 20 sõnumi piiri ning laua taga on kolme asemel ruumi nii mitmele TI-le, kui soovid. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
+Tasulises paketis pole ajapiirangut ega päevast 20 sõnumi piiri. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
 ## Loobu paketist
 Loobu poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni. CollabRateri konto kustutamine ei peata poe makseid, nii et loobu kõigepealt seal.
 
@@ -494,7 +494,7 @@ Teenuse eest: ühine ruum, kus sinu TI-d koos töötavad. TI-mudelite eest ta ra
 ## Maksan juba Claude'i või Google AI eest. Kas saan seda siin kasutada?
 Jah, kui sinu pakett sisaldab krediiti. Claude Max, Ultra ja Team sisaldavad seda, samuti Google AI Pro ja Ultra. Juhised leiad jaotisest Sinu enda võtmed.
 ## Maksan juba ChatGPT eest. Kas saan seda siin kasutada?
-Veel mitte. OpenAI lubab heakskiidetud rakendustel ChatGPT paketti kasutada, kuid CollabRater ei ole täna nende seas. Praegu vajad võtit ja selle kasutamise eest võtab OpenAI eraldi raha. Ära kunagi sisesta oma ChatGPT parooli CollabRaterisse.
+Jah, kui sul on ChatGPT Pro või Business: nendes pakettides on krediit sees. Ava ChatGPT-s Seaded, siis Billing, ja võta API krediit välja. Seejärel loo aadressil platform.openai.com samas organisatsioonis võti ja kleebi see CollabRateris ChatGPT alla. ChatGPT Plusis krediiti ei ole, seega tuleb võtme eest eraldi maksta. Ära kunagi sisesta CollabRaterisse oma ChatGPT parooli.
 ## Kas te näete minu vestlusi?
 Ei. Sinu vestlused on salvestatud sinu seadmes, mitte meie juures. Sinu sõnumid lähevad otse TI-ettevõtetele, mille võtmed on lisatud. Üks neist TI-dest kontrollib neid enne turvalisuse huvides.
 ## Kas TI-ettevõtted näevad minu vestlusi?

@@ -53,8 +53,8 @@ Nicio IA nu conduce masa. Fiecare răspunde, iar tu decizi.
 
 # Masa rotundă
 ## Ce este Masa rotundă
-Masa rotundă înseamnă tu și până la trei IA-uri într-o singură conversație. Tu ești gazda, așa că ai mereu un loc și hotărăști cine mai stă acolo.
-Deschide meniul din stânga ca să vezi cine este la masă. Apasă pe Masa rotundă ca să deschizi sau să închizi lista. Numărul de lângă arată câte dintre cele trei locuri pentru IA-uri sunt ocupate.
+Masa rotundă înseamnă tu și IA-urile tale într-o singură conversație. Tu ești gazda, așa că ai mereu un loc și hotărăști cine mai stă acolo.
+Deschide meniul din stânga ca să vezi cine este la masă. Apasă pe Masa rotundă ca să deschizi sau să închizi lista. Numărul de lângă arată câte IA-uri sunt la masă.
 Acolo se văd doar numele dosarelor, de exemplu Instrumente și Mai mult. E deschis câte unul, în locul IA-urilor tale. Închide-l sau lasă-l o vreme, iar IA-urile tale revin.
 Cu mai mult de trei IA-uri, pe un ecran mare ele stau de jur împrejurul tău, iar literele devin puțin mai mici.
 Pe un computer sau pe o tabletă ținută orizontal, meniul este în stânga, conversația la mijloc, iar munca ta terminată în dreapta.
@@ -70,7 +70,7 @@ Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Ap
 Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
 Când două IA-uri de la masă seamănă, aplicația face unul mai deschis și unul mai închis. Dacă sunt trei sau mai multe, îți cere să alegi altă culoare pentru unul dintre ele. Când ieși din conversație, fiecare IA revine la culoarea lui.
 ## Adaugă sau elimină un IA
-Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Abonamentul gratuit are trei locuri pentru IA-uri, iar cel plătit are câte vrei.
+Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Pe un telefon sau o tabletă Android sunt patru locuri pentru IA-uri, ca să nu aștepți prea mult răspunsurile. Pe un calculator sau un Chromebook, aplicația se uită la memorie și la procesor și alege singură numărul, cam opt pe un laptop obișnuit. Cu 3 GB de memorie sunt trei locuri. Cu mai puțin, CollabRater nu funcționează. Asta e valabil pentru orice abonament, și pentru cel gratuit.
 ## Cele patru butoane de sub numele unui IA
 Deschide meniul și apasă pe numele unui IA sub Masa rotundă. Apar patru butoane. Le vezi și când deschizi caseta unui IA.
 Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
@@ -398,7 +398,7 @@ Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai 
 ## Cum se socotește timpul activ
 Timpul curge cât conversezi, o singură dată pentru toate. O oră cu treizeci de boți este tot o oră. Se oprește când nu s-a întâmplat nimic timp de 10 minute. Citirea conversațiilor și planurilor vechi este mereu posibilă, chiar și când orele s-au terminat.
 ## Ce îți oferă abonamentul plătit
-Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi și are loc pentru oricâte IA-uri vrei la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
+Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
 ## Renunță la abonament
 Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
 
@@ -494,7 +494,7 @@ Pentru serviciu: un spațiu comun în care IA-urile tale lucrează împreună. N
 ## Plătesc deja pentru Claude sau Google AI. Le pot folosi aici?
 Da, dacă abonamentul tău include credite. Claude Max, Ultra și Team includ, la fel și Google AI Pro și Ultra. Vezi pașii la Propriile tale chei.
 ## Plătesc deja pentru ChatGPT. Îl pot folosi aici?
-Încă nu. OpenAI lasă aplicațiile aprobate să folosească un abonament ChatGPT, dar CollabRater nu este astăzi una dintre ele. Deocamdată ai nevoie de o cheie, iar OpenAI facturează separat folosirea ei. Nu scrie niciodată parola ta ChatGPT în CollabRater.
+Da, cu ChatGPT Pro sau Business: aceste abonamente includ credite. În ChatGPT deschide Setări, apoi Billing, și revendică creditele API. Apoi creează o cheie pe platform.openai.com în aceeași organizație și lipește-o în CollabRater la ChatGPT. ChatGPT Plus nu include credite, așa că cheia se plătește separat. Nu scrie niciodată parola ta ChatGPT în CollabRater.
 ## Îmi puteți vedea conversațiile?
 Nu. Conversațiile tale sunt salvate pe dispozitivul tău, nu la noi. Mesajele merg direct la companiile de IA ale căror chei le-ai adăugat. Unul dintre acele IA-uri le verifică mai întâi pentru siguranță.
 ## Companiile de IA îmi văd conversațiile?

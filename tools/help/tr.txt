@@ -53,8 +53,8 @@ Masayı hiçbir yapay zekâ yönetmez. Her biri yanıt verir, kararı sen verirs
 
 # Yuvarlak Masa
 ## Yuvarlak Masa nedir
-Yuvarlak Masa, tek bir konuşmada sen ve en fazla üç yapay zekâdır. Ev sahibi sensin, bu yüzden her zaman bir yerin vardır ve orada başka kimin oturacağına sen karar verirsin.
-Masada kimin olduğunu görmek için soldaki menüyü aç. Listeyi açmak veya kapatmak için Yuvarlak Masa’ya dokun. Yanındaki sayı, üç yapay zekâ yerinden kaçının dolu olduğunu gösterir.
+Yuvarlak Masa, tek bir konuşmada sen ve yapay zekâlarındır. Ev sahibi sensin, bu yüzden her zaman bir yerin vardır ve orada başka kimin oturacağına sen karar verirsin.
+Masada kimin olduğunu görmek için soldaki menüyü aç. Listeyi açmak veya kapatmak için Yuvarlak Masa’ya dokun. Yanındaki sayı, masada kaç yapay zekâ olduğunu gösterir.
 Orada yalnızca Ek araçlar ve Diğer gibi klasör adları görünür. Aynı anda yalnızca biri, yapay zekâlarının yerinde açılır. Kapatırsan ya da bir süre dokunmazsan yapay zekâların geri gelir.
 Üçten fazla yapay zekâ varsa büyük ekranda çevrende otururlar ve harfler biraz küçülür.
 Bilgisayarda veya yan tutulan bir tablette menü solda, sohbet ortada, bitmiş işin sağdadır.
@@ -70,7 +70,7 @@ Her yapay zekânın kendi rengi vardır. Kutusunun ve mesajlarının arkasında 
 Bir yapay zekânın rengini değiştirmek için menüyü aç, Yuvarlak Masa’nın altında adına dokun, Renk’e dokun ve 160 renkten birini seç. Her sohbet botunun rengini görmek için menüyü aç, Diğer’e, sonra Sohbet botu renkleri’ne dokun. Daha önce yazdığı mesajlar eski renginde kalır.
 Masadaki iki yapay zekâ birbirine benziyorsa uygulama birini daha açık, diğerini daha koyu yapar. Üç veya daha fazlaysa birine başka bir renk seçmeni ister. Sohbetten çıktığında her yapay zekâ kendi rengine döner.
 ## Yapay zekâ ekle veya çıkar
-Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Ücretsiz planda yapay zekâlar için üç, ücretli planda istediğin kadar yer vardır.
+Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Android telefon veya tablette, yanıtları çok beklememen için yapay zekâlara dört yer vardır. Bilgisayarda veya Chromebook’ta uygulama belleğe ve işlemciye bakar ve sayıyı kendisi seçer, sıradan bir dizüstünde yaklaşık sekiz. 3 GB bellekle üç yer vardır. Daha azıyla CollabRater çalışmaz. Bu, ücretsiz plan dahil her plan için geçerlidir.
 ## Yapay zekânın adının altındaki dört düğme
 Menüyü aç ve Yuvarlak Masa’nın altında bir yapay zekânın adına dokun. Dört düğme açılır. Yapay zekânın kutusunu açtığında da bunları görürsün.
 Talimatlar: yapay zekâya bu sohbetteki işinin ne olduğunu söyle.
@@ -398,7 +398,7 @@ Mesaj kutusunun altındaki kutu, beş veya daha az mesaj kaldığında ve bir sa
 ## Etkin süre nasıl sayılır
 Süre, sen sohbet ederken herkes için bir kez sayılır. Otuz botla geçen bir saat yine bir saattir. 10 dakika boyunca hiçbir şey olmadığında duraklar. Saatlerin bitmiş olsa bile eski sohbetleri ve planları her zaman okuyabilirsin.
 ## Ücretli plan sana ne verir
-Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur ve masada üç yerine istediğin kadar yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
+Ücretli planda süre sınırı ve günlük 20 mesaj sınırı yoktur. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
 ## İptal et
 Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
 
@@ -494,7 +494,7 @@ Hizmet için: yapay zekâlarının birlikte çalıştığı ortak alan. Yapay ze
 ## Zaten Claude veya Google AI için ödeme yapıyorum. Burada kullanabilir miyim?
 Evet, planın kredi içeriyorsa. Claude Max, Ultra ve Team içerir, Google AI Pro ve Ultra da içerir. Adımlar için Kendi anahtarların bölümüne bak.
 ## Zaten ChatGPT için ödeme yapıyorum. Burada kullanabilir miyim?
-Henüz değil. OpenAI, onayladığı uygulamaların ChatGPT planını kullanmasına izin veriyor ama CollabRater bugün bunlardan biri değil. Şimdilik bir anahtara ihtiyacın var ve OpenAI onun kullanımını ayrıca ücretlendirir. ChatGPT parolanı CollabRater’a asla yazma.
+Evet, ChatGPT Pro veya Business varsa: bu planlarda kredi vardır. ChatGPT’de Ayarlar’ı, sonra Billing’i aç ve API kredilerini al. Ardından platform.openai.com adresinde aynı kuruluşta bir anahtar oluştur ve CollabRater’da ChatGPT’nin altına yapıştır. ChatGPT Plus’ta kredi yoktur, bu yüzden anahtar ayrıca ücretlendirilir. ChatGPT parolanı CollabRater’a asla yazma.
 ## Sohbetlerimi görebiliyor musunuz?
 Hayır. Sohbetlerin bizde değil, senin cihazında saklanır. Mesajların doğrudan, anahtarlarını eklediğin yapay zekâ şirketlerine gider. Bu yapay zekâlardan biri önce onları güvenlik için kontrol eder.
 ## Yapay zekâ şirketleri sohbetlerimi görür mü?

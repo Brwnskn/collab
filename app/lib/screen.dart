@@ -1354,7 +1354,7 @@ class _MainScreenState extends State<MainScreen> {
                 ),
             ],
             const Divider(height: 12),
-            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length}${w.paid ? '' : ' / ${w.seatLimit}'}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold))),
+            fold('table', Icons.person_outline, Text('${t.roundTable} · ${c.seats.length} / ${w.seatLimit}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold))),
             if (_folder == 'table')
               Padding(
                 padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),

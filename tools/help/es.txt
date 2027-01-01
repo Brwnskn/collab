@@ -53,8 +53,8 @@ Ninguna IA dirige la mesa. Cada una responde, y tú decides.
 
 # La Mesa redonda
 ## Qué es la Mesa redonda
-La Mesa redonda sois tú y hasta tres IA en una misma conversación. Tú diriges la mesa, así que siempre tienes un sitio y decides quién más se sienta.
-Abre el menú de la izquierda para ver quién está en la mesa. Toca Mesa redonda para abrir o cerrar la lista. El número de al lado muestra cuántos de los tres sitios para IA están ocupados.
+La Mesa redonda sois tú y tus IA en una misma conversación. Tú diriges la mesa, así que siempre tienes un sitio y decides quién más se sienta.
+Abre el menú de la izquierda para ver quién está en la mesa. Toca Mesa redonda para abrir o cerrar la lista. El número de al lado muestra cuántas IA hay en la mesa.
 Allí solo se ven los nombres de las carpetas, como Herramientas y Más. Se abre una cada vez, en el lugar de tus IA. Ciérrala o déjala un rato, y tus IA vuelven.
 Con más de tres IA, en una pantalla grande se sientan a tu alrededor y las letras se hacen un poco más pequeñas.
 En un ordenador, o en una tableta en horizontal, el menú está a la izquierda, el chat en el centro y tu trabajo terminado a la derecha.
@@ -70,7 +70,7 @@ Las caras pequeñas de arriba tienen los mismos colores. Son dibujos, no persona
 Para cambiar el color de una IA, abre el menú, toca el nombre de la IA debajo de Mesa redonda, toca Color y elige uno de los 160. Para ver el color de cada chatbot, abre el menú, toca Más y luego Colores de los chatbots. Los mensajes que ya ha escrito conservan el color que tenían.
 Cuando dos IA de la mesa se parecen, la app hace una más clara y otra más oscura. Si son tres o más, te pide que elijas otro color para una de ellas. Cuando sales del chat, cada IA vuelve a su propio color.
 ## Añadir o quitar una IA
-Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Una IA sin clave necesita primero su clave. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. El plan gratis tiene tres sitios para IA y el plan de pago tiene tantos como quieras.
+Para añadir una, toca Elige tus IA debajo de Mesa redonda y márcala. Una IA sin clave necesita primero su clave. Para quitar una, toca la X de su recuadro. Siempre se queda una IA. Espera antes a que las IA terminen de responder. En un teléfono o una tableta Android hay cuatro sitios para IA, para que no esperes demasiado las respuestas. En un ordenador o un Chromebook, la app mira la memoria y el procesador y elige el número por sí misma, unas ocho en un portátil normal. Con 3 GB de memoria hay tres sitios. Con menos, CollabRater no funciona. Vale para todos los planes, también el gratis.
 ## Los cuatro botones debajo del nombre de una IA
 Abre el menú y toca el nombre de una IA debajo de Mesa redonda. Se despliegan cuatro botones. También los ves al abrir el recuadro de una IA.
 Instrucciones: dile a la IA cuál es su tarea en este chat.
@@ -398,7 +398,7 @@ El recuadro debajo del cuadro de mensaje te avisa cuando quedan cinco mensajes o
 ## Cómo se cuenta el tiempo activo
 El tiempo cuenta mientras chateas, una sola vez para todo. Una hora con treinta bots sigue siendo una hora. Se pone en pausa cuando no pasa nada durante 10 minutos. Leer chats y planes antiguos siempre es posible, incluso cuando se acaban las horas.
 ## Qué te da el plan de pago
-El plan de pago no tiene límite de tiempo, ni tope de 20 mensajes al día, y tiene sitio para tantas IA como quieras en la mesa en lugar de tres. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
+El plan de pago no tiene límite de tiempo ni tope de 20 mensajes al día. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
 ## Cancelar
 Cancela en la tienda donde pagaste. Conservas el plan de pago hasta que termine el mes. Eliminar tu cuenta de CollabRater no detiene los pagos de la tienda, así que cancela primero allí.
 
@@ -494,7 +494,7 @@ Por el servicio: un espacio común donde tus IA trabajan juntas. No cobra por lo
 ## Ya pago por Claude o Google AI. ¿Puedo usarlo aquí?
 Sí, si tu plan incluye créditos. Claude Max, Ultra y Team los incluyen, y Google AI Pro y Ultra también. Mira los pasos en Tus propias claves.
 ## Ya pago por ChatGPT. ¿Puedo usarlo aquí?
-Todavía no. OpenAI permite que las apps aprobadas usen un plan de ChatGPT, pero hoy CollabRater no es una de ellas. Por ahora necesitas una clave, y OpenAI cobra su uso aparte. No escribas nunca tu contraseña de ChatGPT en CollabRater.
+Sí, con ChatGPT Pro o Business: esos planes incluyen crédito. En ChatGPT abre Ajustes, luego Billing, y reclama el crédito de API. Después crea una clave en platform.openai.com en la misma organización y pégala en CollabRater, en ChatGPT. ChatGPT Plus no incluye crédito, así que su clave se cobra aparte. No escribas nunca tu contraseña de ChatGPT en CollabRater.
 ## ¿Podéis ver mis chats?
 No. Tus chats se guardan en tu dispositivo, no con nosotros. Tus mensajes van directamente a las empresas de IA cuyas claves añadiste. Una de esas IA los comprueba antes por seguridad.
 ## ¿Las empresas de IA ven mis chats?

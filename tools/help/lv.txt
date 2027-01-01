@@ -53,8 +53,8 @@ Neviens MI nevada galdu. Katrs atbild, un tu izlem.
 
 # Apaļais galds
 ## Kas ir Apaļais galds
-Apaļais galds ir tu un līdz trim MI vienā sarunā. Namatēvs esi tu, tāpēc tev vienmēr ir vieta un tu izlem, kas vēl sēž pie galda.
-Atver izvēlni kreisajā pusē, lai redzētu, kas ir pie galda. Pieskaries Apaļais galds, lai atvērtu vai aizvērtu sarakstu. Skaitlis tam blakus rāda, cik no trim MI vietām ir aizņemtas.
+Apaļais galds ir tu un tavi MI vienā sarunā. Namatēvs esi tu, tāpēc tev vienmēr ir vieta un tu izlem, kas vēl sēž pie galda.
+Atver izvēlni kreisajā pusē, lai redzētu, kas ir pie galda. Pieskaries Apaļais galds, lai atvērtu vai aizvērtu sarakstu. Skaitlis tam blakus rāda, cik MI ir pie galda.
 Tur redzami tikai mapju nosaukumi, piemēram, Rīki un Vairāk. Vienlaikus atvērta ir viena, tavu MI vietā. Aizver to vai kādu laiku neaiztiec, un tavi MI atgriežas.
 Ja MI ir vairāk nekā trīs, lielā ekrānā tie sēž tev visapkārt, un burti kļūst mazliet mazāki.
 Datorā vai horizontāli turētā planšetē izvēlne ir pa kreisi, čats vidū un tavs pabeigtais darbs pa labi.
@@ -70,7 +70,7 @@ Mazajām sejām augšpusē ir tās pašas krāsas. Tās ir zīmētas, nevis īst
 Lai mainītu MI krāsu, atver izvēlni, pieskaries MI vārdam zem Apaļā galda, pieskaries Krāsa un izvēlies vienu no 160. Lai redzētu visu tērzēšanas robotu krāsas, atver izvēlni, pieskaries Vairāk un tad Tērzēšanas robotu krāsas. Ziņas, ko tas jau uzrakstījis, saglabā iepriekšējo krāsu.
 Ja divi MI pie galda ir līdzīgi, lietotne vienu padara gaišāku un otru tumšāku. Ja to ir trīs vai vairāk, tā lūdz vienam izvēlēties citu krāsu. Kad izej no sarunas, katrs MI atgūst savu krāsu.
 ## Pievieno vai noņem MI
-Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Bezmaksas plānā ir trīs vietas MI, maksas plānā tik, cik vēlies.
+Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Android tālrunī vai planšetē ir četras vietas MI, lai tev nebūtu pārāk ilgi jāgaida atbildes. Datorā vai Chromebook lietotne apskata atmiņu un procesoru un pati izvēlas skaitu, parastā klēpjdatorā apmēram astoņus. Ar 3 GB atmiņas ir trīs vietas. Ar mazāk CollabRater nedarbojas. Tas attiecas uz katru plānu, arī bezmaksas.
 ## Četras pogas zem MI vārda
 Atver izvēlni un zem Apaļā galda pieskaries kāda MI vārdam. Atveras četras pogas. Tās redzi arī, atverot MI lodziņu.
 Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
@@ -398,7 +398,7 @@ Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un 
 ## Kā skaita aktīvo laiku
 Laiks tiek skaitīts, kamēr čato, vienreiz par visiem kopā. Stunda ar trīsdesmit botiem joprojām ir viena stunda. Tas apstājas, kad 10 minūtes nekas nenotiek. Vecos čatus un plānus vienmēr vari lasīt, arī tad, kad stundas ir izlietotas.
 ## Ko dod maksas plāns
-Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, un pie galda ir vieta tik daudziem MI, cik vēlies, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
+Maksas plānā nav laika ierobežojuma un nav 20 ziņu dienas robežas. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 
@@ -494,7 +494,7 @@ Par pakalpojumu: kopīgo vietu, kur tavi MI strādā kopā. Par MI modeļiem tas
 ## Es jau maksāju par Claude vai Google AI. Vai varu to izmantot šeit?
 Jā, ja tavs plāns ietver kredītu. Claude Max, Ultra un Team to ietver, tāpat arī Google AI Pro un Ultra. Soļus atradīsi sadaļā Tavas paša atslēgas.
 ## Es jau maksāju par ChatGPT. Vai varu to izmantot šeit?
-Vēl ne. OpenAI ļauj apstiprinātām lietotnēm izmantot ChatGPT plānu, bet CollabRater šodien nav to vidū. Pagaidām tev vajag atslēgu, un par tās lietošanu OpenAI prasa maksu atsevišķi. Nekad neievadi savu ChatGPT paroli CollabRater lietotnē.
+Jā, ar ChatGPT Pro vai Business: šajos plānos ir iekļauti kredīti. ChatGPT atver iestatījumus, tad Billing, un saņem API kredītus. Pēc tam vietnē platform.openai.com tajā pašā organizācijā izveido atslēgu un ielīmē to CollabRater pie ChatGPT. ChatGPT Plus kredītu nav, tāpēc par atslēgu jāmaksā atsevišķi. Nekad neraksti savu ChatGPT paroli CollabRater.
 ## Vai jūs varat redzēt manus čatus?
 Nē. Tavi čati glabājas tavā ierīcē, nevis pie mums. Tavas ziņas iet tieši uz MI uzņēmumiem, kuru atslēgas ir pievienotas. Viens no šiem MI vispirms tās pārbauda drošības dēļ.
 ## Vai MI uzņēmumi redz manus čatus?

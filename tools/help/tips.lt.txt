@@ -1,4 +1,4 @@
-Vienam pokalbiui pasirink iki trijų DI, bet kokį derinį.
+„Android“ įrenginyje į vieną pokalbį įtrauk iki keturių DI. Kompiuteryje atmintis lemia, kiek jų telpa.
 Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
 Po Apskrituoju stalu kiekvienam DI duok atskirą užduotį.
 Niekas nepatenka į bendrą planą, kol to nepatvirtini.

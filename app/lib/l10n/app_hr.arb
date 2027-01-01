@@ -701,5 +701,6 @@
   "testNote": "Ova probna kopija radi do {date} Račun koji ovdje izradiš ostaje na ovom uređaju. Ne registrira te u CollabRater.",
   "endedOne": "Ova probna kopija više ne radi. U njoj više ne možeš ništa spremiti.",
   "endedTwo": "Svoj rad možeš pretvoriti u datoteke koje možeš koristiti, primjerice Word datoteke.",
-  "endedSave": "Spremi moj rad kao datoteke"
+  "endedSave": "Spremi moj rad kao datoteke",
+  "tooSmall": "CollabRater treba najmanje 3 GB memorije. Ovaj uređaj ima manje."
 }

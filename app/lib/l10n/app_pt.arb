@@ -701,5 +701,6 @@
   "testNote": "Esta cópia de teste funciona até {date}. A conta que crias aqui fica neste dispositivo. Não te regista no CollabRater.",
   "endedOne": "Esta cópia de teste já não funciona. Já não podes guardar nada nela.",
   "endedTwo": "Podes transformar o teu trabalho em ficheiros que podes usar, como ficheiros Word.",
-  "endedSave": "Guardar o meu trabalho como ficheiros"
+  "endedSave": "Guardar o meu trabalho como ficheiros",
+  "tooSmall": "O CollabRater precisa de pelo menos 3 GB de memória. Este dispositivo tem menos."
 }

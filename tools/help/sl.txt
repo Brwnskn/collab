@@ -53,8 +53,8 @@ Nobena UI ne vodi mize. Vsaka odgovori, odločaš pa ti.
 
 # Okrogla miza
 ## Kaj je Okrogla miza
-Okrogla miza si ti z do tremi UI v enem pogovoru. Ti gostiš, zato imaš vedno svoje mesto in odločaš, kdo še sedi za mizo.
-Odpri meni na levi, da vidiš, kdo je za mizo. Tapni Okrogla miza, da odpreš ali zapreš seznam. Številka ob njej pokaže, koliko od treh mest za UI je zasedenih.
+Okrogla miza si ti s svojimi UI v enem pogovoru. Ti gostiš, zato imaš vedno svoje mesto in odločaš, kdo še sedi za mizo.
+Odpri meni na levi, da vidiš, kdo je za mizo. Tapni Okrogla miza, da odpreš ali zapreš seznam. Številka ob njej pokaže, koliko UI je za mizo.
 Tam so vidna samo imena map, na primer Orodja in Več. Odprta je vedno le ena, na mestu tvojih UI. Zapri jo ali jo nekaj časa pusti pri miru in tvoje UI so spet tu.
 Če je UI več kot tri, na velikem zaslonu sedijo okoli tebe, črke pa so malo manjše.
 V računalniku ali na vodoravno obrnjeni tablici je meni na levi, klepet na sredini in tvoje končano delo na desni.
@@ -70,7 +70,7 @@ Majhni obrazi na vrhu imajo iste barve. Narisani so, niso resnični ljudje. Tapn
 Če želiš spremeniti barvo UI, odpri meni, tapni ime UI pod Okroglo mizo, tapni Barva in izberi eno od 160. Če želiš videti barvo vsakega klepetalnega robota, odpri meni, tapni Več in nato Barve klepetalnih robotov. Sporočila, ki jih je že napisala, obdržijo prejšnjo barvo.
 Ko sta si dva UI za mizo podobna, aplikacija enega posvetli in drugega potemni. Pri treh ali več te prosi, da za enega izbereš drugo barvo. Ko zapustiš klepet, vsak UI dobi nazaj svojo barvo.
 ## Dodaj ali odstrani UI
-Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Brezplačni paket ima tri mesta za UI, plačljivi pa kolikor želiš.
+Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Na telefonu ali tablici z Androidom so za UI štiri mesta, da na odgovore ne čakaš predolgo. Na računalniku ali Chromebooku aplikacija pogleda pomnilnik in procesor ter sama izbere število, na običajnem prenosniku približno osem. S 3 GB pomnilnika so tri mesta. Z manj CollabRater ne deluje. To velja za vsak paket, tudi za brezplačnega.
 ## Štirje gumbi pod imenom UI
 Odpri meni in pod Okroglo mizo tapni ime katere od UI. Odprejo se štirje gumbi. Vidiš jih tudi, ko odpreš okvir UI.
 Navodila: povej UI, kakšno nalogo ima v tem klepetu.
@@ -398,7 +398,7 @@ Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in k
 ## Kako se šteje aktivni čas
 Čas se šteje, medtem ko klepetaš, enkrat za vse. Ura s tridesetimi boti je še vedno ena ura. Ustavi se, ko se 10 minut nič ne zgodi. Stare klepete in načrte lahko vedno bereš, tudi ko so ure porabljene.
 ## Kaj dobiš s plačljivim paketom
-Plačljivi paket nima časovne omejitve, nima dnevne omejitve 20 sporočil in ima za mizo prostor za kolikor želiš UI namesto treh. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
+Plačljivi paket nima časovne omejitve in nima dnevne omejitve 20 sporočil. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
 ## Odpovej
 Odpovej v trgovini, prek katere plačuješ. Plačljivi paket obdržiš do konca meseca. Brisanje računa CollabRater ne ustavi plačil v trgovini, zato najprej odpovej tam.
 
@@ -494,7 +494,7 @@ Storitev: skupni prostor, v katerem tvoje UI delajo skupaj. Modelov UI ne zarač
 ## Že plačujem Claude ali Google AI. Ga lahko uporabim tukaj?
 Da, če tvoj paket vključuje dobroimetje. Claude Max, Ultra in Team ga vključujejo, prav tako Google AI Pro in Ultra. Korake poišči pod Tvoji lastni ključi.
 ## Že plačujem ChatGPT. Ga lahko uporabim tukaj?
-Ne še. OpenAI odobrenim aplikacijam dovoli uporabo paketa ChatGPT, vendar CollabRater danes ni med njimi. Za zdaj potrebuješ ključ, njegovo uporabo pa OpenAI zaračuna posebej. V CollabRater nikoli ne vpisuj svojega gesla za ChatGPT.
+Da, s ChatGPT Pro ali Business: ta paketa vključujeta dobroimetje. V ChatGPT odpri nastavitve, nato Billing, in prevzemi dobroimetje za API. Nato na platform.openai.com v isti organizaciji ustvari ključ in ga prilepi v CollabRater pod ChatGPT. ChatGPT Plus ne vključuje dobroimetja, zato se ključ zaračuna posebej. Gesla za ChatGPT nikoli ne vpiši v CollabRater.
 ## Ali lahko vidite moje klepete?
 Ne. Tvoji klepeti so shranjeni v tvoji napravi, ne pri nas. Tvoja sporočila gredo naravnost podjetjem za UI, katerih ključi so dodani. Ena od teh UI jih najprej varnostno preveri.
 ## Ali podjetja za UI vidijo moje klepete?

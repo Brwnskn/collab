@@ -53,8 +53,8 @@ Nijedan AI ne vodi stol. Svaki odgovara, a ti odlučuješ.
 
 # Okrugli stol
 ## Što je Okrugli stol
-Okrugli stol čine ti i do tri AI u jednom razgovoru. Ti si domaćin pa uvijek imaš mjesto i odlučuješ tko još sjedi za stolom.
-Otvori izbornik lijevo da vidiš tko je za stolom. Dodirni Okrugli stol da otvoriš ili zatvoriš popis. Broj pokraj njega pokazuje koliko je od tri mjesta za AI zauzeto.
+Okrugli stol čine ti i tvoje AI u jednom razgovoru. Ti si domaćin pa uvijek imaš mjesto i odlučuješ tko još sjedi za stolom.
+Otvori izbornik lijevo da vidiš tko je za stolom. Dodirni Okrugli stol da otvoriš ili zatvoriš popis. Broj pokraj njega pokazuje koliko je AI za stolom.
 Ondje se vide samo nazivi mapa, na primjer Alati i Više. Otvorena je uvijek samo jedna, na mjestu tvojih AI. Zatvori je ili je pusti neko vrijeme i tvoji su AI opet tu.
 Kad je AI više od tri, na velikom zaslonu sjede svuda oko tebe, a slova su malo manja.
 Na računalu ili tabletu okrenutom vodoravno izbornik je lijevo, razgovor u sredini, a tvoj završeni rad desno.
@@ -70,7 +70,7 @@ Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice
 Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
 Kad su dvije AI za stolom slične, aplikacija jednu posvijetli, a drugu potamni. Ako ih je tri ili više, zamolit će te da za jednu odabereš drugu boju. Kad napustiš razgovor, svaka se AI vraća na svoju boju.
 ## Dodaj ili ukloni AI
-Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Besplatni paket ima tri mjesta za AI, a plaćeni ih ima koliko želiš.
+Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Na Android telefonu ili tabletu četiri su mjesta za AI, da ne čekaš predugo na odgovore. Na računalu ili Chromebooku aplikacija gleda memoriju i procesor i sama bira broj, oko osam na običnom prijenosnom računalu. S 3 GB memorije tri su mjesta. S manje CollabRater ne radi. To vrijedi za svaki paket, i za besplatni.
 ## Četiri gumba ispod imena AI
 Otvori izbornik i dodirni ime neke AI ispod Okruglog stola. Otvaraju se četiri gumba. Vidiš ih i kad otvoriš okvir neke AI.
 Upute: reci AI koji joj je zadatak u ovom razgovoru.
@@ -398,7 +398,7 @@ Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i ka
 ## Kako se broji aktivno vrijeme
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom
-Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka i ima mjesta za koliko god želiš AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+Plaćeni paket nema vremensko ograničenje ni dnevnu granicu od 20 poruka. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 
@@ -494,7 +494,7 @@ Uslugu: zajednički prostor u kojem tvoje AI rade zajedno. Ne naplaćuje AI mode
 ## Već plaćam Claude ili Google AI. Mogu li to koristiti ovdje?
 Da, ako tvoj paket uključuje kredite. Claude Max, Ultra i Team ih uključuju, a i Google AI Pro i Ultra. Korake potraži pod Tvoji vlastiti ključevi.
 ## Već plaćam ChatGPT. Mogu li ga koristiti ovdje?
-Još ne. OpenAI odobrenim aplikacijama dopušta korištenje paketa ChatGPT, ali CollabRater danas nije među njima. Zasad ti treba ključ, a OpenAI njegovo korištenje naplaćuje zasebno. Nikad ne upisuj svoju lozinku za ChatGPT u CollabRater.
+Da, uz ChatGPT Pro ili Business: ti paketi uključuju kredite. U ChatGPT-u otvori Postavke, zatim Billing, i zatraži API kredite. Zatim na platform.openai.com u istoj organizaciji izradi ključ i zalijepi ga u CollabRater pod ChatGPT. ChatGPT Plus ne uključuje kredite pa se ključ naplaćuje posebno. Nikada ne upisuj svoju lozinku za ChatGPT u CollabRater.
 ## Možete li vidjeti moje razgovore?
 Ne. Tvoji su razgovori spremljeni na tvojem uređaju, a ne kod nas. Tvoje poruke idu izravno AI tvrtkama čiji su ključevi dodani. Jedna od tih AI najprije ih provjerava radi sigurnosti.
 ## Vide li AI tvrtke moje razgovore?

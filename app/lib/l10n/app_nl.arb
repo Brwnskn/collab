@@ -701,5 +701,6 @@
   "testNote": "Deze testkopie werkt tot en met {date}. Het account dat je hier maakt, blijft op dit apparaat. Je meldt je er niet mee aan bij CollabRater.",
   "endedOne": "Deze testkopie werkt niet meer. Je kunt er niets meer in opslaan.",
   "endedTwo": "Je kunt je werk omzetten in bestanden die je kunt gebruiken, zoals Word-bestanden.",
-  "endedSave": "Mijn werk opslaan als bestanden"
+  "endedSave": "Mijn werk opslaan als bestanden",
+  "tooSmall": "CollabRater heeft minstens 3 GB geheugen nodig. Dit apparaat heeft minder."
 }

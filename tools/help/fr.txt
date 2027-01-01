@@ -53,8 +53,8 @@ Aucune IA ne dirige la table. Chacune répond, et tu décides.
 
 # La Table ronde
 ## Comprendre la Table ronde
-La Table ronde, c’est toi et jusqu’à trois IA dans une même conversation. Tu es l’hôte : tu as toujours ta place et tu décides qui d’autre s’assoit.
-Ouvre le menu à gauche pour voir qui est à la table. Touche Table ronde pour ouvrir ou fermer la liste. Le nombre à côté montre combien des trois places d’IA sont prises.
+La Table ronde, c’est toi et tes IA dans une même conversation. Tu es l’hôte : tu as toujours ta place et tu décides qui d’autre s’assoit.
+Ouvre le menu à gauche pour voir qui est à la table. Touche Table ronde pour ouvrir ou fermer la liste. Le nombre à côté montre combien d’IA sont à la table.
 On n’y voit que les noms des dossiers, comme Outils joints et Plus. Un seul est ouvert à la fois, à la place de tes IA. Ferme-le ou laisse-le un moment, et tes IA reviennent.
 Avec plus de trois IA, elles s’assoient tout autour de toi sur un grand écran, et les lettres deviennent un peu plus petites.
 Sur un ordinateur ou une tablette tenue à l’horizontale, le menu est à gauche, la discussion au milieu et ton travail terminé à droite.
@@ -70,7 +70,7 @@ Les petits visages en haut ont les mêmes couleurs. Ils sont dessinés, ce ne so
 Pour changer la couleur d’une IA, ouvre le menu, touche son nom sous la Table ronde, touche Couleur et choisis-en une parmi 160. Pour voir la couleur de tous les chatbots, ouvre le menu, touche Plus, puis Couleurs des chatbots. Les messages déjà écrits gardent leur couleur.
 Quand deux IA à la table se ressemblent, l’application en rend une plus claire et une plus foncée. À partir de trois, elle te demande de choisir une autre couleur pour l’une d’elles. Quand tu quittes la discussion, chaque IA reprend sa propre couleur.
 ## Ajouter ou retirer une IA
-Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Le forfait gratuit a trois places pour les IA, le forfait payant en a autant que tu veux.
+Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Sur un téléphone ou une tablette Android, il y a quatre places pour les IA, pour que tu n’attendes pas trop les réponses. Sur un ordinateur ou un Chromebook, l’application regarde la mémoire et le processeur et choisit elle-même le nombre, environ huit sur un portable ordinaire. Avec 3 Go de mémoire, il y a trois places. Avec moins, CollabRater ne fonctionne pas. C’est vrai pour chaque forfait, même le gratuit.
 ## Les quatre boutons sous le nom d’une IA
 Ouvre le menu et touche le nom d’une IA sous la Table ronde. Quatre boutons apparaissent. Tu les vois aussi quand tu ouvres la case d’une IA.
 Consignes : dis à l’IA quel est son rôle dans cette discussion.
@@ -397,7 +397,7 @@ Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moi
 ## Comment le temps actif est compté
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant
-Le forfait payant n’a pas de limite de temps, pas de plafond de 20 messages par jour, et de la place pour autant d’IA que tu veux à la table au lieu de trois. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
+Le forfait payant n’a pas de limite de temps ni de plafond de 20 messages par jour. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 
@@ -493,7 +493,7 @@ Le service : un espace commun où tes IA travaillent ensemble. Les modèles d’
 ## Je paie déjà Claude ou Google AI. Puis-je l’utiliser ici ?
 Oui, si ton forfait comprend des crédits. C’est le cas de Claude Max, Ultra et Team, et de Google AI Pro et Ultra. Les étapes sont sous Tes propres clés.
 ## Je paie déjà ChatGPT. Puis-je l’utiliser ici ?
-Pas encore. OpenAI laisse des applications approuvées utiliser un forfait ChatGPT, mais CollabRater n’en fait pas partie aujourd’hui. Pour le moment, il te faut une clé, et OpenAI en facture l’usage à part. N’écris jamais ton mot de passe ChatGPT dans CollabRater.
+Oui, avec ChatGPT Pro ou Business : ces forfaits incluent des crédits. Dans ChatGPT, ouvre les réglages, puis Billing, et demande les crédits API. Crée ensuite une clé sur platform.openai.com dans la même organisation et colle-la dans CollabRater, sous ChatGPT. ChatGPT Plus n’inclut pas de crédits, donc sa clé est facturée à part. Ne tape jamais ton mot de passe ChatGPT dans CollabRater.
 ## Pouvez-vous voir mes discussions ?
 Non. Tes discussions sont enregistrées sur ton appareil, pas chez nous. Tes messages vont directement aux entreprises d’IA dont tu as ajouté les clés. L’une de ces IA en contrôle d’abord la sécurité.
 ## Les entreprises d’IA voient-elles mes discussions ?

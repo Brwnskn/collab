@@ -53,8 +53,8 @@ Keine KI leitet den Tisch. Jede antwortet, und du entscheidest.
 
 # Der Runde Tisch
 ## Den Runden Tisch verstehen
-Am Runden Tisch sitzt du mit bis zu drei KIs in einem Gespräch. Du bist Gastgeber. Du hast deshalb immer einen Platz und entscheidest, wer sonst noch dort sitzt.
-Öffne links das Menü, um zu sehen, wer am Tisch sitzt. Tippe auf „Runder Tisch“, um die Liste zu öffnen oder zu schließen. Die Zahl daneben zeigt, wie viele der drei KI-Plätze belegt sind.
+Am Runden Tisch sitzt du mit deinen KIs in einem Gespräch. Du bist Gastgeber. Du hast deshalb immer einen Platz und entscheidest, wer sonst noch dort sitzt.
+Öffne links das Menü, um zu sehen, wer am Tisch sitzt. Tippe auf „Runder Tisch“, um die Liste zu öffnen oder zu schließen. Die Zahl daneben zeigt, wie viele KIs am Tisch sitzen.
 Dort stehen nur die Namen der Ordner, etwa Zusätze und Mehr. Es ist immer nur einer offen, an der Stelle deiner KIs. Schließt du ihn oder lässt ihn eine Weile in Ruhe, sind deine KIs wieder da.
 Bei mehr als drei KIs sitzen sie auf einem großen Bildschirm rund um dich, und die Schrift wird etwas kleiner.
 Am Computer oder auf einem quer gehaltenen Tablet ist links das Menü, in der Mitte der Chat und rechts deine fertige Arbeit.
@@ -70,7 +70,7 @@ Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeige
 Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
 Wenn zwei KIs am Tisch ähnlich aussehen, macht die App eine heller und eine dunkler. Bei drei oder mehr bittet sie dich, für eine davon eine andere Farbe zu wählen. Wenn du den Chat verlässt, bekommt jede KI ihre eigene Farbe zurück.
 ## Eine KI hinzufügen oder entfernen
-Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Der kostenlose Tarif hat drei Plätze für KIs, der bezahlte so viele, wie du willst.
+Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Auf einem Android-Handy oder -Tablet gibt es vier Plätze für KIs, damit du nicht zu lange auf die Antworten wartest. Am Computer oder Chromebook schaut die App auf den Arbeitsspeicher und den Prozessor und wählt die Zahl selbst, auf einem normalen Laptop etwa acht. Mit 3 GB Arbeitsspeicher gibt es drei Plätze. Mit weniger läuft CollabRater nicht. Das gilt für jeden Tarif, auch den kostenlosen.
 ## Die vier Tasten unter dem Namen einer KI
 Öffne das Menü und tippe unter dem Runden Tisch auf den Namen einer KI. Vier Tasten klappen auf. Du siehst sie auch, wenn du das Feld einer KI öffnest.
 Anweisungen: Sag der KI, was ihre Aufgabe in diesem Chat ist.
@@ -396,7 +396,7 @@ Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten o
 ## Wie aktive Zeit gezählt wird
 Die Zeit zählt, während du chattest, und zwar einmal für alles. Eine Stunde mit dreißig Bots ist trotzdem eine Stunde. Sie pausiert, wenn 10 Minuten lang nichts passiert ist. Alte Chats und Pläne kannst du immer lesen, auch wenn die Stunden verbraucht sind.
 ## Was der bezahlte Tarif enthält
-Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag und statt drei so viele Plätze für KIs am Tisch, wie du willst. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
+Der bezahlte Tarif hat kein Zeitlimit und keine Grenze von 20 Nachrichten am Tag. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
 ## Kündigen
 Kündige in dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats. Wenn du dein CollabRater-Konto löschst, laufen die Zahlungen im Store weiter. Kündige also zuerst dort.
 
@@ -492,7 +492,7 @@ Für den Dienst: einen gemeinsamen Raum, in dem deine KIs zusammenarbeiten. Für
 ## Ich bezahle schon für Claude oder Google AI. Kann ich das hier nutzen?
 Ja, wenn dein Tarif Guthaben enthält. Das gilt für Claude Max, Ultra und Team sowie für Google AI Pro und Ultra. Die Schritte stehen unter „Deine eigenen Schlüssel“.
 ## Ich bezahle schon für ChatGPT. Kann ich das hier nutzen?
-Noch nicht. OpenAI erlaubt zugelassenen Apps, einen ChatGPT-Tarif zu nutzen, aber CollabRater gehört heute nicht dazu. Im Moment brauchst du einen Schlüssel, und OpenAI berechnet seine Nutzung getrennt. Gib dein ChatGPT-Passwort nie in CollabRater ein.
+Ja, mit ChatGPT Pro oder Business: Diese Tarife enthalten Guthaben. Öffne in ChatGPT die Einstellungen, dann Billing, und fordere die API-Credits an. Erstelle danach auf platform.openai.com in derselben Organisation einen Schlüssel und füge ihn in CollabRater unter ChatGPT ein. ChatGPT Plus enthält kein Guthaben, daher wird der Schlüssel dort extra berechnet. Gib dein ChatGPT-Passwort nie in CollabRater ein.
 ## Könnt ihr meine Chats sehen?
 Nein. Deine Chats sind auf deinem Gerät gespeichert, nicht bei uns. Deine Nachrichten gehen direkt an die KI-Unternehmen, deren Schlüssel du hinzugefügt hast. Eine dieser KIs prüft sie vorher auf Sicherheit.
 ## Sehen die KI-Unternehmen meine Chats?

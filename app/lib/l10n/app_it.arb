@@ -701,5 +701,6 @@
   "testNote": "L’ultimo giorno di questa copia di prova è il {date}. L’account che crei qui resta su questo dispositivo. Non ti iscrive a CollabRater.",
   "endedOne": "Questa copia di prova non funziona più. Non puoi più salvarci nulla.",
   "endedTwo": "Puoi trasformare il tuo lavoro in file che puoi usare, per esempio file di Word.",
-  "endedSave": "Salva il mio lavoro come file"
+  "endedSave": "Salva il mio lavoro come file",
+  "tooSmall": "CollabRater ha bisogno di almeno 3 GB di memoria. Questo dispositivo ne ha meno."
 }

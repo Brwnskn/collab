@@ -3,13 +3,13 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 
 142 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
-- 61 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 26 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 60 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 27 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 22 WITHOUT an automatic test.
 - 4 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files 55f1ab90c81aeaf6.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 1356c1995b7e6925, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 0a20db291a2da1e3, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -464,12 +464,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “LIST-27 another person on the same device never sees the chats” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F53: PROVEN FOR AN OLDER VERSION
+## F53: NOT PROVEN
 - **How to see it:** Put a ninth AI at the table on the paid plan.
 - **Cause:** The number of seats was fixed at 8.
 - **Files:** app/lib/workspace.dart
 - **Test results:**
-  - “LIST-28 a paying user puts as many AIs at the table as he wishes” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
+  - “LIST-28 the device decides how many AIs fit at the table, and the plan does not” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** A new run of the app’s tests.
 
 ## F54: PROVEN

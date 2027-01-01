@@ -1265,5 +1265,6 @@
   },
   "endedOne": "This test copy no longer works. You can’t save anything in it any more.",
   "endedTwo": "You can turn your work into files you can use, such as Word files.",
-  "endedSave": "Save my work as files"
+  "endedSave": "Save my work as files",
+  "tooSmall": "CollabRater needs at least 3 GB of memory. This device has less."
 }

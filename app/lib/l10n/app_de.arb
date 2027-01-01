@@ -701,5 +701,6 @@
   "testNote": "Diese Testversion funktioniert bis zum {date}. Das Konto, das du hier erstellst, bleibt auf diesem Gerät. Du meldest dich damit nicht bei CollabRater an.",
   "endedOne": "Diese Testversion funktioniert nicht mehr. Du kannst darin nichts mehr speichern.",
   "endedTwo": "Du kannst deine Arbeit in Dateien umwandeln, die du benutzen kannst, zum Beispiel in Word-Dateien.",
-  "endedSave": "Meine Arbeit als Dateien speichern"
+  "endedSave": "Meine Arbeit als Dateien speichern",
+  "tooSmall": "CollabRater braucht mindestens 3 GB Arbeitsspeicher. Dieses Gerät hat weniger."
 }

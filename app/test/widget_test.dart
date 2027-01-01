@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' show min;
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
@@ -30,6 +31,7 @@ import 'package:collabrater/pay.dart';
 import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
+import 'package:collabrater/table_size.dart';
 import 'package:collabrater/tester.dart';
 import 'package:collabrater/screen.dart' show whyNoAnswer;
 import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover, saveForTests;
@@ -2428,12 +2430,35 @@ void main() {
       }
     });
 
-    test('LIST-28 a paying user puts as many AIs at the table as he wishes', () async {
-      final w = await workspace();
-      w.paid = true;
-      expect(w.seatLimit, greaterThan(100));
-      w.paid = false;
-      expect(w.seatLimit, 3);
+    test('LIST-28 the device decides how many AIs fit at the table, and the plan does not', () async {
+      int seats(int? gb, {int processors = 8, bool android = false, bool chromebook = false}) =>
+          TableSize(gigabytes: gb, processors: processors, android: android, chromebook: chromebook).seats;
+      expect([seats(3, android: true), seats(4, android: true), seats(12, android: true)], [3, 4, 4], reason: 'never more than four on Android');
+      expect([seats(4), seats(8), seats(16)], [4, 8, 16], reason: 'a laptop goes by its memory');
+      expect(seats(16, processors: 4), 8, reason: 'and by its processor');
+      expect(seats(8, android: true, chromebook: true), 8, reason: 'a Chromebook counts as a computer');
+      expect([seats(null), seats(null, android: true)], [8, 4]);
+      bool runs(int? gb) => TableSize(gigabytes: gb, processors: 8).canRun;
+      expect([runs(2), runs(3), runs(null)], [false, true, true]);
+      expect([for (final b in [1900000000, 2900000000, 3900000000, 8250000000, 0, null]) TableSize.gigabytesOf(b)], [2, 3, 4, 8, null, null]);
+      for (final paid in [false, true]) {
+        final w = await workspace();
+        w
+          ..paid = paid
+          ..seatLimit = 4;
+        final c = w.current!;
+        for (final a in w.builtIn) {
+          if (!c.seats.any((s) => s.ai == a.id)) w.toggleAi(c, a.id);
+        }
+        expect(c.seats, hasLength(min(4, w.builtIn.length)));
+      }
+      expect((await TableSize.read()).seats, greaterThanOrEqualTo(3), reason: 'read from this computer itself');
+    });
+
+    testWidgets('a device with too little memory says so', (tester) async {
+      await tester.pumpWidget(const TooSmallApp());
+      await tester.pumpAndSettle();
+      expect(find.textContaining('at least 3 GB'), findsOneWidget);
     });
 
     test('LIST-36 the AIs still know a file from earlier in the chat', () async {
@@ -3118,13 +3143,12 @@ void main() {
       expect(online.blockedBy, 'needs_key');
     });
 
-    test('the paid plan has room for more than three AIs', () async {
+    test('the free plan has room for more than three AIs', () async {
       final w = await workspace(client: () => MockClient((_) async => http.Response('{"data":[{"id":"claude-haiku-5-5"}]}', 200)));
       await w.addKey('claude', 'k');
       final c = w.current!;
-      w.toggleAi(c, 'claude');
       expect(c.seats, hasLength(3));
-      w.paid = true;
+      expect(w.paid, isFalse);
       w.toggleAi(c, 'claude');
       expect(c.seats, hasLength(4));
     });

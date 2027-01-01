@@ -701,5 +701,6 @@
   "testNote": "Tämän testikopion viimeinen päivä: {date}. Täällä luotu tili pysyy tällä laitteella. Se ei rekisteröi sinua CollabRaterin käyttäjäksi.",
   "endedOne": "Tämä testikopio ei enää toimi. Siihen ei voi enää tallentaa mitään.",
   "endedTwo": "Voit muuttaa työsi tiedostoiksi, joita voit käyttää, esimerkiksi Word-tiedostoiksi.",
-  "endedSave": "Tallenna työni tiedostoina"
+  "endedSave": "Tallenna työni tiedostoina",
+  "tooSmall": "CollabRater tarvitsee vähintään 3 Gt muistia. Tässä laitteessa on vähemmän."
 }

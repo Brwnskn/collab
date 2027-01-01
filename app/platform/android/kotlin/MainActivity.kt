@@ -199,6 +199,13 @@ class MainActivity : FlutterActivity() {
                     if (call.argument<Boolean>("on") == true) window.addFlags(screen) else window.clearFlags(screen)
                     result.success(null)
                 }
+                // How much memory is in the device, and whether it is a Chromebook. It decides how many AIs fit at the table.
+                "memory" -> {
+                    val about = android.app.ActivityManager.MemoryInfo()
+                    (getSystemService(android.content.Context.ACTIVITY_SERVICE) as android.app.ActivityManager).getMemoryInfo(about)
+                    val chromebook = packageManager.hasSystemFeature("org.chromium.arc") || packageManager.hasSystemFeature("org.chromium.arc.device_management")
+                    result.success(mapOf("bytes" to about.totalMem, "chromebook" to chromebook))
+                }
                 "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
                 "sound" -> {
                     try {

@@ -701,5 +701,6 @@
   "testNote": "Această copie de test funcționează până la {date}. Contul pe care îl creezi aici rămâne pe acest dispozitiv. Nu te înscrie la CollabRater.",
   "endedOne": "Această copie de test nu mai funcționează. Nu mai poți salva nimic în ea.",
   "endedTwo": "Îți poți transforma munca în fișiere pe care le poți folosi, de exemplu fișiere Word.",
-  "endedSave": "Salvează munca mea ca fișiere"
+  "endedSave": "Salvează munca mea ca fișiere",
+  "tooSmall": "CollabRater are nevoie de cel puțin 3 GB de memorie. Acest dispozitiv are mai puțin."
 }

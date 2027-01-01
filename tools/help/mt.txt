@@ -53,8 +53,8 @@ L-ebda AI ma jmexxi l-mejda. Kull wieħed jirrispondi, u tiddeċiedi int.
 
 # Il-Mejda tonda
 ## X’inhi l-Mejda tonda
-Il-Mejda tonda hija int u sa tliet IA f’konversazzjoni waħda. Int l-ospitant, għalhekk dejjem għandek postok u int tiddeċiedi min aktar joqgħod hemm.
-Iftaħ il-menu fuq ix-xellug biex tara min qiegħed fuq il-mejda. Agħfas Mejda tonda biex tiftaħ jew tagħlaq il-lista. In-numru ħdejha juri kemm mit-tliet postijiet tal-IA huma meħuda.
+Il-Mejda tonda hija int u l-IA tiegħek f’konversazzjoni waħda. Int l-ospitant, għalhekk dejjem għandek postok u int tiddeċiedi min aktar joqgħod hemm.
+Iftaħ il-menu fuq ix-xellug biex tara min qiegħed fuq il-mejda. Agħfas Mejda tonda biex tiftaħ jew tagħlaq il-lista. In-numru ħdejha juri kemm hemm IA fuq il-mejda.
 Hemmhekk jidhru biss l-ismijiet tal-folders, bħal Għodod u Aktar. Tinfetaħ waħda kull darba, minflok l-IA tiegħek. Agħlaqha jew ħalliha għal ftit, u l-IA tiegħek jerġgħu lura.
 B’aktar minn tliet IA, fuq skrin kbir joqogħdu madwarek kollok, u l-ittri jiċkienu ftit.
 Fuq kompjuter, jew tablet miżmum mimdud, il-menu qiegħed fuq ix-xellug, iċ-chat fin-nofs u x-xogħol lest tiegħek fuq il-lemin.
@@ -70,7 +70,7 @@ L-uċuħ iż-żgħar fin-naħa ta’ fuq għandhom l-istess kuluri. Huma mpinġi
 Biex tibdel il-kulur ta’ IA, iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, agħfas Kulur u agħżel wieħed minn 160. Biex tara l-kulur ta’ kull chatbot, iftaħ il-menu, agħfas Aktar, imbagħad Il-kuluri taċ-chatbots. Il-messaġġi li diġà kitbet iżommu l-kulur li kellhom.
 Meta żewġ IA mal-mejda jixxiebhu, l-app tagħmel waħda iktar ċara u l-oħra iktar skura. Jekk ikunu tlieta jew aktar, titolbok tagħżel kulur ieħor għal waħda minnhom. Meta toħroġ miċ-chat, kull IA terġa’ tieħu l-kulur tagħha.
 ## Żid jew neħħi IA
-Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Il-pjan b’xejn għandu tliet postijiet għall-IA, u l-pjan imħallas għandu kemm trid.
+Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Fuq telefown jew tablet Android hemm erba’ postijiet għall-IA, biex ma ddumx tistenna wisq għar-risposti. Fuq kompjuter jew Chromebook, l-app tħares lejn il-memorja u l-proċessur u tagħżel in-numru hi stess, madwar tmienja fuq laptop normali. B’3 GB ta’ memorja hemm tliet postijiet. B’inqas, CollabRater ma jaħdimx. Dan jgħodd għal kull pjan, anke dak b’xejn.
 ## L-erba’ buttuni taħt isem IA
 Iftaħ il-menu u agħfas fuq isem IA taħt il-Mejda tonda. Jinfetħu erba’ buttuni. Tarahom ukoll meta tiftaħ il-kaxxa ta’ IA.
 Istruzzjonijiet: għid lill-IA x’inhu xogħolha f’din iċ-chat.
@@ -397,7 +397,7 @@ Il-kaxxa taħt il-kaxxa tal-messaġġ twissik meta jibqa’ ħames messaġġi je
 ## Kif jingħadd il-ħin attiv
 Il-ħin jgħodd waqt li tkun qed tiċċettja, darba għal kulħadd. Siegħa bi tletin bot xorta hija siegħa waħda. Jieqaf għal ftit meta ma jiġri xejn għal 10 minuti. Dejjem tista’ taqra ċ-chats u l-pjanijiet qodma, anke meta s-sigħat ikunu spiċċaw.
 ## X’jagħtik il-pjan imħallas
-Il-pjan imħallas m’għandux limitu ta’ ħin, m’għandux il-limitu ta’ 20 messaġġ kuljum, u għandu post għal kemm trid IA fuq il-mejda minflok tlieta. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
+Il-pjan imħallas m’għandux limitu ta’ ħin, u m’għandux il-limitu ta’ 20 messaġġ kuljum. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 
@@ -493,7 +493,7 @@ Għas-servizz: l-ispazju komuni fejn l-IA tiegħek jaħdmu flimkien. Ma jitlobx 
 ## Diġà nħallas għal Claude jew Google AI. Nista’ nużah hawn?
 Iva, jekk il-pjan tiegħek jinkludi krediti. Claude Max, Ultra u Team jinkluduhom, u hekk ukoll Google AI Pro u Ultra. Fittex Iċ-ċwievet tiegħek stess għall-passi.
 ## Diġà nħallas għal ChatGPT. Nista’ nużah hawn?
-Għadu le. OpenAI tħalli apps approvati jużaw pjan ta’ ChatGPT, iżda llum CollabRater mhuwiex waħda minnhom. Għalissa għandek bżonn ċavetta, u OpenAI titlob ħlas separat biex tużaha. Qatt m’għandek tikteb il-password tiegħek ta’ ChatGPT f’CollabRater.
+Iva, b’ChatGPT Pro jew Business: dawn il-pjanijiet jinkludu krediti. F’ChatGPT iftaħ is-Settings, imbagħad Billing, u itlob il-krediti tal-API. Imbagħad oħloq ċavetta fuq platform.openai.com fl-istess organizzazzjoni u waħħalha f’CollabRater taħt ChatGPT. ChatGPT Plus ma jinkludix krediti, għalhekk iċ-ċavetta titħallas għaliha. Qatt tikteb il-password ta’ ChatGPT f’CollabRater.
 ## Tistgħu taraw iċ-chats tiegħi?
 Le. Iċ-chats tiegħek jinżammu fuq l-apparat tiegħek, mhux għandna. Il-messaġġi tiegħek imorru dritt għand il-kumpaniji tal-IA li żidt iċ-ċwievet tagħhom. Waħda minn dawk l-IA l-ewwel tiċċekkjahom għas-sigurtà.
 ## Il-kumpaniji tal-IA jaraw iċ-chats tiegħi?

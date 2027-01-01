@@ -57,8 +57,8 @@ No AI leads at the table. Each one answers, and you decide.
 
 # The Round Table
 ## Understand the Round Table
-The Round Table is you and up to three AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
-Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many of the three AI places are taken.
+The Round Table is you and your AIs in one conversation. You are the host, so you always have a place and you decide who else sits there.
+Open the menu on the left to see who is at the table. Tap Round Table to open or close the list. The number beside it shows how many AIs are at the table.
 Only the names of the folders show there, such as Attachments and More. One is open at a time, in place of your AIs. Close it, or leave it alone for a while, and your AIs come back.
 With more than three AIs, they sit all around you on a large screen, and the letters get a little smaller.
 On a computer, or a tablet held sideways, the menu is on the left, the chat in the middle and your finished work on the right.
@@ -74,7 +74,7 @@ The small faces at the top have the same colors. They are drawn, not real people
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. The free plan has three places for AIs, and the paid plan has as many as you want.
+To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. On an Android phone or tablet there are four places for AIs, so you don’t wait too long for the answers. On a computer or a Chromebook, the app looks at the memory and the processor and chooses the number itself, about eight on an ordinary laptop. With 3 GB of memory there are three places. With less, CollabRater doesn’t run. That goes for every plan, the free one too.
 ## The four buttons under an AI's name
 Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
 Instructions: tell the AI what its job is in this chat.
@@ -413,7 +413,7 @@ The box under the message box warns you when five messages or fewer are left, an
 ## How active time is counted
 Time counts while you chat, once for everything. An hour with thirty bots is still one hour. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you
-The paid plan has no time limit, no 20-message daily cap, and room for as many AIs at the table as you want instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
+The paid plan has no time limit and no 20-message daily cap. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock and a message bubble in each. The paid column shows them with "no limit" and "no daily cap".
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
@@ -512,7 +512,7 @@ For the service: a shared space where your AIs work together. It does not charge
 ## I already pay for Claude or Google AI. Can I use that here?
 Yes, if your plan includes credits. Claude Max, Ultra and Team do, and so do Google AI Pro and Ultra. Look under Your own keys for the steps.
 ## I already pay for ChatGPT. Can I use that here?
-Not yet. OpenAI lets approved apps use a ChatGPT plan, but CollabRater is not one of them today. For now you need a key, and OpenAI bills its use separately. Never type your ChatGPT password into CollabRater.
+Yes, with ChatGPT Pro or Business: these plans include credits. In ChatGPT, open Settings, then Billing, and claim the API credits. Then make a key at platform.openai.com in the same organization and paste it in CollabRater under ChatGPT. ChatGPT Plus includes no credits, so its key is billed separately. Never type your ChatGPT password into CollabRater.
 ## Can you see my chats?
 No. Your chats are saved on your device, not with us. Your messages go straight to the AI companies whose keys you added. One of those AIs checks them for safety first.
 ## Do the AI companies see my chats?
