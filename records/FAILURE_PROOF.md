@@ -9,7 +9,7 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 83 of 83 passed, run by this program on Dec 31, 2026, server files 11d1a8b0ec01bc8c.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 971a98267eb11642, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are fed6c0515b41315e, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1316,4 +1316,5 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “after the device has slept, the internet is asked for the time before anything goes out” in `app/test/widget_test.dart`: NOT RUN YET
   - “one wrong clock on the internet never ends a copy, and two that agree do” in `app/test/widget_test.dart`: NOT RUN YET
   - “when the app comes back to the front, the time is asked for again” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a clock that is a few minutes fast does not end a copy before midnight” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** A real Android device that has slept.

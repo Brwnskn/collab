@@ -1531,12 +1531,13 @@ void main() {
       elapsed = const Duration(minutes: 11);
       await client.get(Uri.parse('https://right.test/'));
       expect((asked, heads), (3, hasLength(2)), reason: 'after ten minutes the time is asked for again');
-      // Every answer with a good time counts, so in a talk nobody waits for this again.
+      // The normal answers of the companies have a good time too, but they never put off the next check.
       elapsed = const Duration(minutes: 20);
       await client.get(Uri.parse('https://right.test/'));
-      elapsed = const Duration(minutes: 29);
+      expect((asked, heads), (4, hasLength(2)));
+      elapsed = const Duration(minutes: 22);
       await client.get(Uri.parse('https://right.test/'));
-      expect((asked, heads), (5, hasLength(2)));
+      expect((asked, heads), (5, hasLength(3)));
     });
 
     test('one wrong clock on the internet never ends a copy, and two that agree do', () async {
@@ -1569,6 +1570,53 @@ void main() {
       expect(await ask({'ai.test': day}), (2, TesterStep.open), reason: 'neither address can be reached');
       expect(await ask({one: wrong, two: wrong}), (0, TesterStep.ended));
       expect(await ask({two: wrong, 'ai.test': wrong}), (0, TesterStep.ended));
+    });
+
+    test('a clock that is a few minutes fast does not end a copy before midnight', () async {
+      final [one, two] = TesterLock.clocks;
+      final late = DateTime(2027, 3, 1, 23, 58), after = DateTime(2027, 3, 2, 0, 2);
+      var wall = late, elapsed = Duration.zero, says = <String, DateTime>{};
+      Future<(TesterLock, Future<bool> Function())> copy() async {
+        final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => wall, elapsed: () => elapsed);
+        await l.begin();
+        addTearDown(l.dispose);
+        final client = l.client(MockClient((r) async => http.Response('', 200, headers: {if (says[r.url.host] case final at?) 'date': HttpDate.format(at)})));
+        addTearDown(client.close);
+        return (l, () async {
+          try {
+            await client.get(Uri.parse('https://ai.test/'));
+            return true;
+          } on AiProblem {
+            return false;
+          }
+        });
+      }
+
+      for (final (clocks, goes, step) in [
+        ({one: after, two: late}, true, TesterStep.open),
+        ({one: late, two: after}, true, TesterStep.open),
+        ({one: after, 'ai.test': late}, true, TesterStep.open),
+        ({one: after}, false, TesterStep.open),
+        ({one: after, two: after}, false, TesterStep.ended),
+      ]) {
+        says = clocks;
+        final (l, ask) = await copy();
+        expect((await ask(), l.step), (goes, step), reason: '$clocks');
+      }
+
+      // Two hours before, the first clock is four minutes fast, and nobody has noticed. Then the app is left alone until just before midnight.
+      wall = DateTime(2027, 3, 1, 22);
+      says = {one: DateTime(2027, 3, 1, 22, 4), two: wall};
+      final (l, ask) = await copy();
+      expect(await ask(), isTrue);
+      elapsed = const Duration(hours: 1, minutes: 57);
+      wall = DateTime(2027, 3, 1, 23, 57);
+      says = {one: DateTime(2027, 3, 2, 0, 1), two: wall};
+      expect((await ask(), l.step), (true, TesterStep.open));
+      // Midnight has passed. The device's clock was turned back, and that helps nobody.
+      elapsed += const Duration(minutes: 4);
+      wall = DateTime(2027);
+      expect((await ask(), l.step), (false, TesterStep.ended));
     });
 
     testWidgets('when the app comes back to the front, the time is asked for again', (tester) async {

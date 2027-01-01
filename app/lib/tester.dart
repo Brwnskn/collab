@@ -51,6 +51,9 @@ class TesterLock extends ChangeNotifier {
   /// The time from the internet, and it goes on by itself whatever the device's clock says.
   DateTime? get _advancedReal => _real?.add(_elapsed() - _realAt!);
 
+  /// How far the time may be off. Nothing when two addresses agreed.
+  Duration _slack = Duration.zero;
+
   /// True while the internet has said the time in the last ten minutes.
   bool get _fresh => _verifiedAt != null && _elapsed() - _verifiedAt! < _refreshAfter;
 
@@ -67,8 +70,8 @@ class TesterLock extends ChangeNotifier {
   /// The first moment after the last day.
   DateTime? get _stops => lastDay == null ? null : DateTime(lastDay!.year, lastDay!.month, lastDay!.day + 1);
 
-  /// Turning the device's clock back does not win more days.
-  DateTime get _now => [_clock(), for (final t in [_seen, _advancedReal]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
+  /// Turning the device's clock back does not win more days. A time that only one address has said may be a little fast, so that much is taken off here.
+  DateTime get _now => [_clock(), for (final t in [_seen, _advancedReal?.subtract(_slack)]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
 
   /// An address that the user typed in. Its clock may be wrong, and that must not end a copy. main.dart knows them.
   bool Function(String host) ownHost = (_) => false;
@@ -99,20 +102,14 @@ class TesterLock extends ChangeNotifier {
     }
   }
 
-  /// A normal answer from an AI company. Its clock may be wrong, so it never sets the time and never ends a copy.
-  /// It only says that the time we know is still right, so nobody waits for another check in the middle of a talk.
-  void heard(String? date, {String host = ''}) {
-    final at = _read(date), known = _advancedReal;
-    if (at == null || known == null || ownHost(host) || !_near(at, known)) return;
-    _verifiedAt = _elapsed();
-  }
-
   /// The two addresses that are asked for the time. They belong to two different companies, and the app knows both already.
   static const clocks = ['family.cloudflare-dns.com', 'github.com'];
 
   /// Before the first question after the app was opened, and when nobody has said the time for ten minutes, the internet is asked for it.
   /// Nothing is sent with it: no key, no question. So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
-  /// A time near the one we expect is taken at once. Any other time only counts when a second address says the same, so one wrong clock can't end a copy.
+  /// A time near the one we expect is taken at once, but not near the end of the last day. There, and for any other time, a second address has to agree,
+  /// and the earlier of the two counts. So one wrong clock can't end a copy, not by years and not by minutes.
+  /// The normal answers of the AI companies count for nothing here. So the two addresses are really asked every ten minutes of use.
   /// The AI company's own address comes last, for places where one of the two can't be reached. Without an answer nothing goes out.
   Future<void>? _first;
   Future<void> _tellTime(Uri to, http.Client by) => _first ??= () async {
@@ -125,11 +122,14 @@ class TesterLock extends ChangeNotifier {
             if (at == null) continue;
             // Older than what we know for certain: an old answer that somebody kept.
             if (known != null && at.isBefore(known.subtract(_apart))) continue;
-            if (!_near(at, _now) && !odd.any((o) => _near(o, at))) {
+            final other = odd.where((o) => _near(o, at)).firstOrNull;
+            final plain = _near(at, known ?? _now) && at.isBefore(_stops!.subtract(_refreshAfter + _apart));
+            if (!plain && other == null) {
               odd.add(at);
               continue;
             }
-            _real = known != null && known.isAfter(at) ? known : at;
+            _real = other != null && other.isBefore(at) ? other : at;
+            _slack = other == null ? _apart : Duration.zero;
             _verifiedAt = _realAt = _elapsed();
             // It is kept, so closing the app and opening it again with the clock turned back wins nothing either.
             await _keep();
@@ -238,7 +238,7 @@ class TesterLock extends ChangeNotifier {
 /// Every time the app comes back to the front, also after the device has slept, the time has to be asked for again.
 AppLifecycleListener watchTester(TesterLock lock) => AppLifecycleListener(onResume: () => unawaited(lock.look()));
 
-/// Lets nothing out once the test has ended, and hears the time from every answer.
+/// Lets nothing out once the test has ended, and nothing before the time is known.
 class _TesterClient extends http.BaseClient {
   _TesterClient(this._lock, this._inner);
   final TesterLock _lock;
@@ -254,8 +254,6 @@ class _TesterClient extends http.BaseClient {
       if (!_lock._fresh) throw const AiProblem('offline');
     }
     final answer = await _inner.send(request);
-    // A computer in the same home may have a wrong clock.
-    if (request.url.scheme == 'https') _lock.heard(answer.headers['date'], host: request.url.host);
     if (!_lock.mayAsk) {
       _inner.close();
       throw const AiProblem('test_ended');
