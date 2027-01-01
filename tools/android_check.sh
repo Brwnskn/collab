@@ -3,6 +3,8 @@
 set -euo pipefail
 pictures=${1:?a folder for the pictures}
 app=com.bsquared.collabrater.test
+# No word to the phone may wait for ever, not even a small one.
+adb() { timeout --kill-after=30s "${LIMIT:-5m}" adb "$@"; }
 python3 ../tools/android_check.py "$pictures" &
 helper=$!
 # Dec 31, 2026: with every voice inside, the first copy for these three tests was 1.1 GB, and Android 9 never finished putting it on. It stood still for 48 minutes.
@@ -14,8 +16,8 @@ voices_back() { find "$aside" -type f -exec mv {} "$voice/" \; ; }
 try() { timeout --kill-after=30s 20m "$@"; }
 # The copy goes to the phone first and is put on from there.
 put_on() {
-  timeout --kill-after=30s 15m adb push "$1" /data/local/tmp/copy.apk
-  timeout --kill-after=30s 15m adb shell pm install -r /data/local/tmp/copy.apk | tee /tmp/put-on.txt
+  LIMIT=15m adb push "$1" /data/local/tmp/copy.apk
+  LIMIT=15m adb shell pm install -r /data/local/tmp/copy.apk | tee /tmp/put-on.txt
   grep -q '^Success' /tmp/put-on.txt
   adb shell rm /data/local/tmp/copy.apk
 }
