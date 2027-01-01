@@ -45,7 +45,7 @@ assetPack {
 }
 END
     echo "include(\":$name\")" >> android/settings.gradle.kts
-    echo "$name" >> $voice/packs.txt
+    echo "$name $(du -sm "$into" | cut -f 1)" >> $voice/packs.txt # With its size, so the app can ask before it comes.
   fi
   packs+=("$name $into")
 }

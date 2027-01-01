@@ -9,7 +9,7 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 - 4 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files fb7ba0dd6bb06d8f.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are c87a1e151844e25c, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 507efa10808a1a80, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN

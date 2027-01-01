@@ -195,6 +195,8 @@ class InsideVoice {
             _have.add(name);
             return true;
           }
+          // The user has said yes. Google Play goes on by itself when the app was closed in the middle, and nobody is asked twice.
+          if (_packs.contains(pack)) await File('$to/yes-$pack').writeAsString('1');
           final from = _packs.contains(pack) ? await _fetch(pack) : null;
           if (from == null && _packs.contains(pack)) return _forget(name);
           for (final p in parts) {
@@ -222,8 +224,17 @@ class InsideVoice {
   /// Google Play brings its own packs, and in every other store the app fetches them itself: [_web].
   /// A copy that was built without packs has all parts inside.
   WebPacks? _web;
+
+  /// How many MB each of Google Play's packs is, so the app can ask first there too. (Carl, Dec 31, 2026: nothing comes without the user's yes.)
+  final _playSize = <String, int>{};
   final _packs = <String>{}, _have = <String>{};
   static String _packOf(String name) => name.startsWith('ear-') ? name.replaceFirst('-', '_') : 'voice_$name';
+
+  /// Google Play's list: the name of each pack and how many MB it is.
+  static Map<String, int> playSizes(String list) => {
+        for (final l in list.split('\n'))
+          if (l.trim().split(' ') case [final name, final mb] when name.isNotEmpty) name: int.parse(mb),
+      };
 
   /// How far the download is, in MB, for the screen. [failed] means that it stopped, and the user can try again.
   final getting = ValueNotifier<({int got, int all, bool failed})?>(null);
@@ -274,20 +285,23 @@ class InsideVoice {
   /// False while the ear is missing. Without the voice, the device's own reads.
   bool canHear(String language) => !_missing(language).any((n) => n.startsWith('ear-'));
 
-  /// How many MB the app has to fetch itself for this language, so it can ask first. 0 when there is nothing to ask:
-  /// it is all here, or Google Play brings it.
+  /// How many MB still have to come for this language, from Google Play or from our own address, so the app can ask first.
+  /// 0 when it is all here and there is nothing to ask.
   Future<int> toFetch(String language) async {
-    final web = await here ? _web : null;
-    return web == null ? 0 : _mb([for (final n in _missing(language)) web.sizeOf(_packOf(n))].fold(0, (a, b) => a + b));
+    if (!await here) return 0;
+    final web = _web, missing = [for (final n in _missing(language)) _packOf(n)];
+    if (web == null) return [for (final p in missing) _playSize[p] ?? 1].fold<int>(0, (a, b) => a + b);
+    return _mb([for (final p in missing) web.sizeOf(p)].fold(0, (a, b) => a + b));
   }
 
   /// True when the user said yes before, and the app was closed in the middle.
   Future<bool> begun(String language) async {
     final web = _web, to = await (_place ??= _unpack());
-    return web != null && to != null && _missing(language).any((n) => web.begun(_packOf(n), to));
+    if (to == null) return false;
+    return _missing(language).any((n) => web == null ? File('$to/yes-${_packOf(n)}').existsSync() : web.begun(_packOf(n), to));
   }
 
-  /// Fetches them, one after the other. Where the app fetches them itself, the user has said yes first.
+  /// Fetches them, one after the other. The user has said yes first, in every store.
   Future<void> get(String language) async {
     if (!await here || ready(language)) return;
     if (await _bringEar(language)) await _bringVoice(language);
@@ -332,7 +346,8 @@ class InsideVoice {
       if (inside.contains('assets/voice/packs.txt')) {
         final list = await rootBundle.loadString('assets/voice/packs.txt');
         _web = WebPacks.read(list);
-        _packs.addAll(_web?.names ?? list.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty));
+        if (_web == null) _playSize.addAll(playSizes(list));
+        _packs.addAll(_web?.names ?? _playSize.keys);
         _ears.addAll(_earParts.keys.where((e) => _packs.contains('ear_$e')));
         _extra.addAll(extraVoices.keys.where((v) => _packs.contains('voice_$v')));
         _have.addAll([for (final n in [for (final e in _earParts.keys) 'ear-$e', ...extraVoices.keys]) if (File('${to.path}/done-$n').existsSync()) n]);

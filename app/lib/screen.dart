@@ -286,7 +286,7 @@ class _MainScreenState extends State<MainScreen> {
   String _voiceOf = '';
   final _saidNo = <String>{};
 
-  /// Google Play brings a voice by itself. Everywhere else the app fetches it, and only after the user has said yes to its size.
+  /// A voice comes only after the user has said yes to its size, from Google Play and from everywhere else.
   Future<void> _getVoice({bool ask = false}) async {
     if (!mounted || !(insideVoice.getting.value?.failed ?? true)) return;
     final language = Localizations.localeOf(context).languageCode;

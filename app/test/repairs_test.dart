@@ -116,7 +116,14 @@ void main() {
     http.Response good(http.Request r) => http.Response.bytes(r.url.path.endsWith('.aaa') ? first : second, 200);
     File file() => File('${folder.path}/voice-ga.onnx');
 
-    test('a list from Google Play is none of these', () => expect(WebPacks.read('ear_world\nvoice_ga\n'), isNull));
+    test('a list from Google Play is none of these, and says how large each pack is, so the app can ask first', () {
+      const list = 'ear_world 455\nvoice_ga 64\n';
+      expect(WebPacks.read(list), isNull);
+      expect(InsideVoice.playSizes(list), {'ear_world': 455, 'voice_ga': 64});
+      expect(InsideVoice.playSizes(''), isEmpty);
+      // What makes the list writes the size beside each name.
+      expect(File('../tools/make_packs.sh').readAsStringSync(), contains(r'echo "$name $(du -sm "$into" | cut -f 1)" >> $voice/packs.txt'));
+    });
 
     test('the pieces are put together in order, from the right address', () async {
       final asked = <String>[], told = <(int, int)>[];
