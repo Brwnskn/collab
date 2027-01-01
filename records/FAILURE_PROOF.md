@@ -9,7 +9,7 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 11d1a8b0ec01bc8c.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 2a6a81dd4b50786e, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are b77fbd76e389fe2e, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1335,12 +1335,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Still needed:** Several runs, and people who speak Hindi.
 
 ## F160: NOT PROVEN
-- **How to see it:** Open the menu and look at an AI under the Round Table.
+- **How to see it:** Open the menu and look at an AI under the Round Table, or in the free and paid lists.
 - **Cause:** Its name was only text.
-- **Files:** app/lib/screen.dart
+- **Files:** app/lib/screen.dart, app/lib/panels.dart, app/lib/setup.dart, app/lib/bots.dart
 - **Test results:**
   - “the key page stops the clock while it is open, and every AI at the table links to its page” in `app/test/widget_test.dart`: NOT RUN YET
   - “every AI in the lists has the address of its key page” in `app/test/widget_test.dart`: NOT RUN YET
+  - “an AI joins the table with its key, and one key opens the others of that company” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** Tap each arrow on a real device.
 
 ## F161: NOT PROVEN

@@ -28,6 +28,40 @@ import 'workspace.dart';
 
 // --- Choosing AIs ---
 
+/// Opens the page of the AI's company, where its key comes from. Carl, Jan 1, 2027: every AI is a link, at the table and in every list.
+class SiteLink extends StatelessWidget {
+  const SiteLink(this.ai, {super.key, this.ink, this.maker = false});
+  final AiInfo ai;
+  final Color? ink;
+
+  /// Shows the company's name as the link, where there is no room for an arrow beside the AI's name.
+  final bool maker;
+
+  @override
+  Widget build(BuildContext context) {
+    final page = keyPage(ai);
+    if (page == null) return maker ? Text(ai.maker) : const SizedBox.shrink();
+    final words = ai.id == 'ollama' ? 'ollama.com' : T.of(context).openKeyPage(keyCompany(ai));
+    if (!maker) {
+      return IconButton(tooltip: words, icon: Icon(Icons.open_in_new, color: ink, size: 20), onPressed: () => openLink(page));
+    }
+    return Tooltip(
+      message: words,
+      child: InkWell(
+        onTap: () => openLink(page),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            Flexible(child: Text(ai.maker, style: const TextStyle(decoration: TextDecoration.underline))),
+            const SizedBox(width: 6),
+            const Icon(Icons.open_in_new, size: 16),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
 class AiPicker extends StatelessWidget {
   const AiPicker(this.w, {super.key, this.showPaid = false, this.field = false});
   final Workspace w;
@@ -91,7 +125,10 @@ class AiPicker extends StatelessWidget {
           const SizedBox(width: 8),
           Expanded(child: Text(a.name)),
         ]),
-        subtitle: Text('${a.maker} · ${strengths(t, a)}'),
+        subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          SiteLink(a, key: Key('link-${a.id}'), maker: true),
+          Text(strengths(t, a)),
+        ]),
         // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
         secondary: usable
             ? null
@@ -253,6 +290,7 @@ class _FieldState extends State<_Field> {
             ),
             const SizedBox(width: 8),
             if (w.isFree(a)) Padding(padding: const EdgeInsetsDirectional.only(end: 6), child: Text(t.free, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: 13))),
+            SiteLink(a, key: Key('link-${a.id}'), ink: ink),
             Icon(Icons.add_circle_outline, color: ink, semanticLabel: t.getKey),
           ]),
         ),

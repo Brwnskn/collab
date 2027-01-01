@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'ai.dart';
 import 'colors.dart';
 import 'models.dart';
-import 'panels.dart' show showKeys;
+import 'panels.dart' show SiteLink, showKeys;
 import 'ui.dart';
 import 'workspace.dart';
 
@@ -411,6 +411,7 @@ Future<void> showReplace(BuildContext context, Workspace w, String old) => showP
               leading: CircleAvatar(radius: 12, backgroundColor: aiColor(a.id, w.settings.colors)),
               title: Text(a.name),
               subtitle: Text('${a.maker} · ${free(a) ? t.free : t.paidKeys}'),
+              trailing: SiteLink(a, key: Key('link-${a.id}')),
               onTap: () async {
                 if (!await confirm(context, '${aiById(old).name} → ${a.name}\n\n${t.replaceNote}', t.replace) || !context.mounted) return;
                 w.replaceAi(c, old, a.id);

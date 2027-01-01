@@ -1472,14 +1472,7 @@ class _MainScreenState extends State<MainScreen> {
               ),
             ),
           ),
-          // Carl, Jan 1, 2027: every AI at the table is a link to its company's page, where its key comes from.
-          if (keyPage(aiById(seat.ai)) case final page?)
-            IconButton(
-              key: Key('site-${seat.ai}'),
-              tooltip: seat.ai == 'ollama' ? 'ollama.com' : t.openKeyPage(keyCompany(aiById(seat.ai))),
-              icon: Icon(Icons.open_in_new, color: ink, size: 20),
-              onPressed: () => openLink(page),
-            ),
+          SiteLink(aiById(seat.ai), key: Key('site-${seat.ai}'), ink: ink),
           if (c.seats.length > 1)
             IconButton(
               key: Key('remove-${seat.ai}'),

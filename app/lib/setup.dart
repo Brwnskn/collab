@@ -176,7 +176,10 @@ class _SetupPageState extends State<SetupPage> {
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Gap(space: 6, [
-          Text(a.name, style: const TextStyle(fontWeight: FontWeight.bold)),
+          Row(children: [
+            Expanded(child: Text(a.name, style: const TextStyle(fontWeight: FontWeight.bold))),
+            SiteLink(a, key: Key('link-${a.id}')),
+          ]),
           Text(strengths(t, a)),
           Text(keyNote(t, a, free: free), style: soft(context)),
           Align(

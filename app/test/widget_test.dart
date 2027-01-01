@@ -798,7 +798,8 @@ void main() {
       final w = world.w;
       await menu(tester, more: false);
       for (final s in w.current!.seats) {
-        expect(tester.widget<IconButton>(find.byKey(Key('site-${s.ai}'))).onPressed, isNotNull);
+        final link = find.descendant(of: find.byKey(Key('site-${s.ai}')), matching: find.byType(IconButton));
+        expect(tester.widget<IconButton>(link).onPressed, isNotNull);
       }
       expect(w.gettingKey, 0);
       w.settings.paymentNoticeSeen = true;
@@ -2111,6 +2112,7 @@ void main() {
       expect(find.byKey(const Key('get-mistral-small')), findsNothing, reason: 'the paid ones open with a tap');
       await tap(tester, find.byKey(const Key('paidList')));
       for (final ai in ['gemini', 'gpt-oss', 'mistral-small']) {
+        expect(find.byKey(Key('link-$ai')), findsOneWidget, reason: 'every AI in both lists is a link');
         await tap(tester, find.byKey(Key('get-$ai')));
         if (ai == 'gemini') {
           // The page behind the window says it too.
@@ -3095,6 +3097,12 @@ void main() {
       expect(tester.getTopLeft(find.byKey(const Key('join-nemotron'))).dy, inExclusiveRange(free, paid));
       expect(tester.getTopLeft(find.byKey(const Key('join-deepseek'))).dy, greaterThan(paid));
       expect(find.byKey(const Key('join-gpt-oss')), findsNothing, reason: 'it is at the table already, so it is not on a list too');
+      // Every AI in the free list and in the paid list is a link to its company.
+      final inLists = [for (final free in [true, false]) ...w.byRegion(free: free).values.expand((l) => l)];
+      expect(inLists.length, greaterThan(30));
+      for (final a in inLists) {
+        expect(find.descendant(of: find.byKey(Key('link-${a.id}')), matching: find.byIcon(Icons.open_in_new)), findsOneWidget, reason: a.id);
+      }
       await tap(tester, find.byKey(const Key('join-nemotron')));
       await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
       await tap(tester, find.byKey(const Key('test-nemotron')));
