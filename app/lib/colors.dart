@@ -90,7 +90,6 @@ const aiColors = {
   'trinity': 144,
   'laguna': 45,
   'bielik': 111,
-  'jamba': 87,
   'sabia': 28,
 };
 

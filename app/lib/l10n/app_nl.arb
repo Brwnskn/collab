@@ -696,5 +696,6 @@
   "mailImapOff": "Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.",
   "mailMicrosoftNo": "Microsoft heeft je niet aangemeld. Meld je daar opnieuw aan.",
   "mailMicrosoftPrivate": "Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.",
-  "setupOne": "Eén gratis sleutel is genoeg om te beginnen. Kies een AI, volg de stappen en stel dan je eerste vraag."
+  "setupOne": "Eén gratis sleutel is genoeg om te beginnen. Kies een AI, volg de stappen en stel dan je eerste vraag.",
+  "problemUnclear": "{ai} gaf geen duidelijk antwoord op deze vraag. Stel de vraag met andere woorden."
 }

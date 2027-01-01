@@ -696,5 +696,6 @@
   "mailImapOff": "Microsoft nie otwiera twojej skrzynki? Na outlook.com otwórz Ustawienia, Poczta, Przesyłanie dalej i IMAP, a potem włącz IMAP. Następnie spróbuj ponownie.",
   "mailMicrosoftNo": "Microsoft cię nie zalogował. Zaloguj się tam ponownie.",
   "mailMicrosoftPrivate": "W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.",
-  "setupOne": "Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie."
+  "setupOne": "Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.",
+  "problemUnclear": "{ai} nie daje jasnej odpowiedzi na to pytanie. Zadaj je innymi słowami."
 }

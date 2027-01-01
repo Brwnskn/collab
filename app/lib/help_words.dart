@@ -149,7 +149,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "حل المشكلات", topics: [
       (title: "التطبيق بطيء أو يستغرق وقتًا طويلًا ليُفتح", text: "1. أغلق التطبيقات الأخرى التي لا تستخدمها.\n2. أعد تشغيل الجهاز.\n3. تحقق من المساحة الفارغة. يصبح الجهاز شبه الممتلئ بطيئًا.\n4. ثبّت أحدث التحديثات.\nتعطي بطاقة الذاكرة مساحة أكبر للملفات، لكنها لا تزيد ذاكرة التشغيل."),
-      (title: "مساعد لا يجيب", text: "اقرأ الرسالة القصيرة في مكانه. تخبرك هل وصل المساعد إلى حدّه، أو تعذر الوصول إليه، أو لم يقبل مفتاحك. يواصل المساعدون الآخرون. يمكنك الانتظار أو اختيار مساعد آخر أو استخدام مفتاحك الخاص. إذا قالت إنه لم يعد من الممكن العثور على مساعد، فإن شركته لم تعد تقدمه. عندها اختر مساعدًا آخر."),
+      (title: "مساعد لا يجيب", text: "اقرأ الرسالة القصيرة في مكانه. تخبرك هل وصل المساعد إلى حدّه، أو تعذر الوصول إليه، أو لم يقبل مفتاحك. يواصل المساعدون الآخرون. يمكنك الانتظار أو اختيار مساعد آخر أو استخدام مفتاحك الخاص. إذا قالت إنه لم يعد من الممكن العثور على مساعد، فإن شركته لم تعد تقدمه. عندها اختر مساعدًا آخر. ويختفي من القائمة تلقائيًا. وإذا لم يقدم مساعد إجابة واضحة، فاطرح السؤال بكلمات أخرى."),
       (title: "لا تصل رسالة الرمز", text: "تحقق من أن بريدك مكتوب بشكل صحيح، ثم انظر في مجلد الرسائل غير المرغوب فيها. انتظر دقيقة قبل طلب رمز جديد. لا يعمل إلا أحدث رمز."),
       (title: "مفتاحي غير مقبول", text: "انسخ المفتاح كاملًا من جديد بلا مسافات. تحقق من وجود مال في حسابك لدى تلك الشركة. إذا لم ينجح ذلك، فأنشئ مفتاحًا جديدًا في صفحة مفاتيحها."),
       (title: "الميكروفون لا يعمل", text: "تأكد في إعدادات جهازك من أن CollabRater يستطيع استخدام الميكروفون. على الهاتف يعمل أيضًا ميكروفون لوحة المفاتيح."),
@@ -325,7 +325,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Отстраняване на проблеми", topics: [
       (title: "Приложението е бавно или се отваря дълго", text: "1. Затвори другите приложения, които не използваш.\n2. Рестартирай устройството.\n3. Провери свободното място. Почти пълно устройство става бавно.\n4. Инсталирай последните актуализации.\nКартата с памет дава повече място за файлове, но не добавя работна памет."),
-      (title: "ИИ не отговаря", text: "Прочети краткото съобщение на неговото място. То казва дали ИИ е достигнал лимит, дали е недостъпен, или не е приел ключа ти. Другите ИИ продължават. Можеш да изчакаш, да избереш друг ИИ или да използваш собствен ключ. Ако пише, че ИИ вече не може да бъде намерен, компанията му вече не го предлага. Тогава избери друг."),
+      (title: "ИИ не отговаря", text: "Прочети краткото съобщение на неговото място. То казва дали ИИ е достигнал лимит, дали е недостъпен, или не е приел ключа ти. Другите ИИ продължават. Можеш да изчакаш, да избереш друг ИИ или да използваш собствен ключ. Ако пише, че ИИ вече не може да бъде намерен, компанията му вече не го предлага. Тогава избери друг. От списъка той изчезва сам. Ако ИИ не даде ясен отговор, задай въпроса с други думи."),
       (title: "Имейлът с кода не идва", text: "Провери дали имейлът ти е изписан правилно, после погледни в папката за спам. Изчакай минута, преди да поискаш нов код. Работи само най-новият код."),
       (title: "Ключът ми не се приема", text: "Копирай отново целия ключ, без интервали. Провери дали в акаунта ти при тази компания има пари. Ако пак не става, създай нов ключ на нейната страница с ключове."),
       (title: "Микрофонът не работи", text: "Провери в настройките на устройството дали CollabRater може да използва микрофона. На телефон работи и микрофонът на клавиатурата."),
@@ -501,7 +501,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "সমস্যার সমাধান", topics: [
       (title: "অ্যাপ ধীর বা খুলতে দেরি হয়", text: "1. যেসব অ্যাপ ব্যবহার করছেন না সেগুলো বন্ধ করুন।\n2. ডিভাইস আবার চালু করুন।\n3. খালি জায়গা দেখুন। প্রায় ভরা ডিভাইস ধীর হয়ে যায়।\n4. সবশেষ আপডেট ইনস্টল করুন।\nমেমোরি কার্ড ফাইলের জন্য বেশি জায়গা দেয়, কিন্তু কাজের মেমোরি বাড়ায় না।"),
-      (title: "কোনো AI উত্তর দিচ্ছে না", text: "তার জায়গায় থাকা ছোট বার্তাটি পড়ুন। তা জানায় AI সীমায় পৌঁছেছে, তার নাগাল পাওয়া যাচ্ছে না, নাকি সে আপনার কী গ্রহণ করেনি। অন্য AI-রা কাজ চালিয়ে যায়। অপেক্ষা করতে, অন্য AI বাছতে বা নিজের কী ব্যবহার করতে পারেন। যদি লেখা থাকে যে কোনো AI আর পাওয়া যাচ্ছে না, তাহলে তার কোম্পানি সেটি আর দেয় না। তখন অন্য একটি বেছে নিন।"),
+      (title: "কোনো AI উত্তর দিচ্ছে না", text: "তার জায়গায় থাকা ছোট বার্তাটি পড়ুন। তা জানায় AI সীমায় পৌঁছেছে, তার নাগাল পাওয়া যাচ্ছে না, নাকি সে আপনার কী গ্রহণ করেনি। অন্য AI-রা কাজ চালিয়ে যায়। অপেক্ষা করতে, অন্য AI বাছতে বা নিজের কী ব্যবহার করতে পারেন। যদি লেখা থাকে যে কোনো AI আর পাওয়া যাচ্ছে না, তাহলে তার কোম্পানি সেটি আর দেয় না। তখন অন্য একটি বেছে নিন। সেটি নিজে থেকেই তালিকা থেকে সরে যায়। কোনো AI স্পষ্ট উত্তর না দিলে প্রশ্নটি অন্যভাবে করুন।"),
       (title: "কোডের ইমেল আসছে না", text: "আপনার ইমেল ঠিক লেখা হয়েছে কি না দেখুন, তারপর স্প্যাম ফোল্ডার দেখুন। নতুন কোড চাওয়ার আগে এক মিনিট অপেক্ষা করুন। শুধু সবচেয়ে নতুন কোডটিই কাজ করে।"),
       (title: "আমার কী গ্রহণ হচ্ছে না", text: "পুরো কী আবার কপি করুন, কোনো ফাঁকা জায়গা ছাড়া। সেই কোম্পানিতে আপনার অ্যাকাউন্টে টাকা আছে কি না দেখুন। তবু না হলে তার কী-র পাতায় নতুন কী তৈরি করুন।"),
       (title: "মাইক্রোফোন কাজ করছে না", text: "আপনার ডিভাইসের সেটিংসে দেখুন CollabRater মাইক্রোফোন ব্যবহার করতে পারে কি না। ফোনে কীবোর্ডের মাইক্রোফোনও কাজ করে।"),
@@ -677,7 +677,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Řešení potíží", topics: [
       (title: "Aplikace je pomalá nebo se dlouho otevírá", text: "1. Zavři ostatní aplikace, které nepoužíváš.\n2. Restartuj zařízení.\n3. Zkontroluj volné místo. Téměř plné zařízení se zpomaluje.\n4. Nainstaluj nejnovější aktualizace.\nPaměťová karta přidá místo pro soubory, ale nepřidá pracovní paměť."),
-      (title: "AI neodpovídá", text: "Přečti si krátkou zprávu na jejím místě. Říká, jestli AI dosáhla limitu, nejde k ní připojit, nebo nepřijala tvůj klíč. Ostatní AI pokračují. Můžeš počkat, vybrat jinou AI nebo použít vlastní klíč. Když zpráva říká, že AI už nelze najít, její firma ji už nenabízí. Pak vyber jinou."),
+      (title: "AI neodpovídá", text: "Přečti si krátkou zprávu na jejím místě. Říká, jestli AI dosáhla limitu, nejde k ní připojit, nebo nepřijala tvůj klíč. Ostatní AI pokračují. Můžeš počkat, vybrat jinou AI nebo použít vlastní klíč. Když zpráva říká, že AI už nelze najít, její firma ji už nenabízí. Pak vyber jinou. Ze seznamu zmizí sama. Když AI nedá jasnou odpověď, polož otázku jinými slovy."),
       (title: "E-mail s kódem nepřišel", text: "Zkontroluj, jestli je tvůj e-mail napsaný správně, a pak se podívej do složky se spamem. Než požádáš o nový kód, počkej minutu. Funguje jen nejnovější kód."),
       (title: "Můj klíč není přijat", text: "Zkopíruj znovu celý klíč, bez mezer. Zkontroluj, jestli má tvůj účet u té firmy kredit. Pokud to pořád nejde, vytvoř nový klíč na její stránce klíčů."),
       (title: "Mikrofon nefunguje", text: "Zkontroluj v nastavení zařízení, že CollabRater smí používat mikrofon. Na telefonu funguje i mikrofon na klávesnici."),
@@ -853,7 +853,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Løs problemer", topics: [
       (title: "Appen er langsom eller længe om at åbne", text: "1. Luk andre apps, du ikke bruger.\n2. Genstart enheden.\n3. Tjek din ledige plads. En næsten fuld enhed bliver langsommere.\n4. Installer de nyeste opdateringer.\nEt hukommelseskort giver mere plads til filer, men ikke mere arbejdshukommelse."),
-      (title: "En AI svarer ikke", text: "Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle. Står der, at en AI ikke kan findes mere, tilbyder firmaet den ikke længere. Vælg så en anden."),
+      (title: "En AI svarer ikke", text: "Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle. Står der, at en AI ikke kan findes mere, tilbyder firmaet den ikke længere. Vælg så en anden. Den forsvinder selv fra listen. Giver en AI ikke et klart svar, så stil spørgsmålet med andre ord."),
       (title: "E-mailen med koden kommer ikke", text: "Tjek, om din e-mail er stavet rigtigt, og se så i din spammappe. Vent et minut, før du beder om en ny kode. Kun den nyeste kode virker."),
       (title: "Min nøgle bliver ikke godtaget", text: "Kopier hele nøglen igen uden mellemrum. Tjek, at din konto hos firmaet har penge på. Hvis det stadig ikke virker, så lav en ny nøgle på deres nøgleside."),
       (title: "Mikrofonen virker ikke", text: "Tjek i enhedens indstillinger, at CollabRater må bruge mikrofonen. På en telefon virker mikrofonen på tastaturet også."),
@@ -1029,7 +1029,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Probleme lösen", topics: [
       (title: "Die App ist langsam oder braucht lange zum Öffnen", text: "1. Schließ andere Apps, die du nicht brauchst.\n2. Starte das Gerät neu.\n3. Sieh nach, wie viel Speicher frei ist. Ein fast volles Gerät wird langsam.\n4. Installiere die neuesten Updates.\nEine Speicherkarte bringt Platz für Dateien, aber keinen Arbeitsspeicher."),
-      (title: "Eine KI antwortet nicht", text: "Lies die kurze Meldung an ihrer Stelle. Dort steht, ob die KI ein Limit erreicht hat, nicht erreichbar ist oder deinen Schlüssel nicht angenommen hat. Die anderen KIs machen weiter. Du kannst warten, eine andere KI wählen oder deinen eigenen Schlüssel nutzen. Steht dort, dass eine KI nicht mehr zu finden ist, bietet ihr Unternehmen sie nicht mehr an. Wähle dann bitte eine andere."),
+      (title: "Eine KI antwortet nicht", text: "Lies die kurze Meldung an ihrer Stelle. Dort steht, ob die KI ein Limit erreicht hat, nicht erreichbar ist oder deinen Schlüssel nicht angenommen hat. Die anderen KIs machen weiter. Du kannst warten, eine andere KI wählen oder deinen eigenen Schlüssel nutzen. Steht dort, dass eine KI nicht mehr zu finden ist, bietet ihr Unternehmen sie nicht mehr an. Wähle dann bitte eine andere. Aus der Liste verschwindet sie von selbst. Gibt eine KI keine klare Antwort, stelle die Frage mit anderen Worten."),
       (title: "Die E-Mail mit dem Code kommt nicht an", text: "Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und sieh dann im Spam-Ordner nach. Warte eine Minute, bevor du einen neuen Code anforderst. Nur der neueste Code funktioniert."),
       (title: "Mein Schlüssel wird nicht angenommen", text: "Kopiere den ganzen Schlüssel noch einmal, ohne Leerzeichen. Prüfe, ob dein Konto bei diesem Unternehmen Guthaben hat. Klappt es immer noch nicht, erstelle auf der Schlüsselseite einen neuen."),
       (title: "Das Mikrofon funktioniert nicht", text: "Prüfe in den Einstellungen deines Geräts, ob CollabRater das Mikrofon benutzen darf. Auf dem Handy geht auch das Mikrofon auf der Tastatur."),
@@ -1205,7 +1205,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Επίλυση προβλημάτων", topics: [
       (title: "Η εφαρμογή είναι αργή ή αργεί να ανοίξει", text: "1. Κλείσε άλλες εφαρμογές που δεν χρησιμοποιείς.\n2. Κάνε επανεκκίνηση της συσκευής.\n3. Έλεγξε τον ελεύθερο χώρο σου. Μια σχεδόν γεμάτη συσκευή επιβραδύνεται.\n4. Εγκατέστησε τις τελευταίες ενημερώσεις.\nΜια κάρτα μνήμης προσθέτει χώρο για αρχεία, αλλά δεν προσθέτει μνήμη εργασίας."),
-      (title: "Μια ΤΝ δεν απαντά", text: "Διάβασε το σύντομο μήνυμα στη θέση της. Λέει αν η ΤΝ έφτασε σε όριο, δεν είναι προσβάσιμη ή δεν δέχτηκε το κλειδί σου. Οι άλλες ΤΝ συνεχίζουν. Μπορείς να περιμένεις, να διαλέξεις άλλη ΤΝ ή να χρησιμοποιήσεις δικό σου κλειδί. Αν λέει ότι μια ΤΝ δεν βρίσκεται πια, η εταιρεία της δεν την προσφέρει πλέον. Τότε διάλεξε άλλη."),
+      (title: "Μια ΤΝ δεν απαντά", text: "Διάβασε το σύντομο μήνυμα στη θέση της. Λέει αν η ΤΝ έφτασε σε όριο, δεν είναι προσβάσιμη ή δεν δέχτηκε το κλειδί σου. Οι άλλες ΤΝ συνεχίζουν. Μπορείς να περιμένεις, να διαλέξεις άλλη ΤΝ ή να χρησιμοποιήσεις δικό σου κλειδί. Αν λέει ότι μια ΤΝ δεν βρίσκεται πια, η εταιρεία της δεν την προσφέρει πλέον. Τότε διάλεξε άλλη. Φεύγει μόνη της από τη λίστα. Αν μια ΤΝ δεν δώσει σαφή απάντηση, κάνε την ερώτηση με άλλα λόγια."),
       (title: "Το email με τον κωδικό δεν φτάνει", text: "Έλεγξε αν έγραψες σωστά το email σου και μετά κοίτα στον φάκελο ανεπιθύμητων. Περίμενε ένα λεπτό πριν ζητήσεις νέο κωδικό. Λειτουργεί μόνο ο πιο πρόσφατος κωδικός."),
       (title: "Το κλειδί μου δεν γίνεται δεκτό", text: "Αντέγραψε ξανά ολόκληρο το κλειδί, χωρίς κενά. Έλεγξε ότι ο λογαριασμός σου σε εκείνη την εταιρεία έχει υπόλοιπο. Αν αποτυγχάνει ακόμα, φτιάξε νέο κλειδί στη σελίδα κλειδιών της."),
       (title: "Το μικρόφωνο δεν λειτουργεί", text: "Έλεγξε στις ρυθμίσεις της συσκευής ότι το CollabRater μπορεί να χρησιμοποιεί το μικρόφωνο. Στο τηλέφωνο λειτουργεί και το μικρόφωνο του πληκτρολογίου."),
@@ -1381,7 +1381,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Fixing problems", topics: [
       (title: "The app is slow or takes long to open", text: "1. Close other apps you are not using.\n2. Restart the device.\n3. Check your free storage. A nearly full device slows down.\n4. Install the latest updates.\nA memory card adds room for files, but it does not add working memory."),
-      (title: "An AI doesn’t answer", text: "Read the short message in its place. It says whether the AI has reached a limit, can’t be reached or didn’t accept your key. The other AIs carry on. You can wait, choose another AI or use your own key. If it says that an AI cannot be found, its company no longer offers it. Then please choose another."),
+      (title: "An AI doesn’t answer", text: "Read the short message in its place. It says whether the AI has reached a limit, can’t be reached or didn’t accept your key. The other AIs carry on. You can wait, choose another AI or use your own key. If it says that an AI cannot be found, its company no longer offers it. Then please choose another. It leaves the list by itself. If an AI gives no clear answer, ask the question in other words."),
       (title: "The code email doesn’t arrive", text: "Check the spelling of your email, then look in your spam folder. Wait a minute before you ask for a new code. Only the newest code works."),
       (title: "My key is not accepted", text: "Copy the whole key again, with no spaces. Check that your account with that company has credit. If it still fails, make a new key on their key page."),
       (title: "The microphone doesn’t work", text: "Check in your device’s settings that CollabRater may use the microphone. On a phone, the microphone on the keyboard works too."),
@@ -1557,7 +1557,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Solucionar problemas", topics: [
       (title: "La app va lenta o tarda en abrirse", text: "1. Cierra otras apps que no estés usando.\n2. Reinicia el dispositivo.\n3. Comprueba el espacio libre. Un dispositivo casi lleno va más lento.\n4. Instala las últimas actualizaciones.\nUna tarjeta de memoria da más sitio para archivos, pero no añade memoria de trabajo."),
-      (title: "Una IA no responde", text: "Lee el mensaje corto que aparece en su lugar. Dice si la IA llegó a un límite, si no se puede contactar con ella o si no aceptó tu clave. Las demás IA siguen adelante. Puedes esperar, elegir otra IA o usar tu propia clave. Si dice que no se encuentra una IA, su empresa ya no la ofrece. Elige entonces otra."),
+      (title: "Una IA no responde", text: "Lee el mensaje corto que aparece en su lugar. Dice si la IA llegó a un límite, si no se puede contactar con ella o si no aceptó tu clave. Las demás IA siguen adelante. Puedes esperar, elegir otra IA o usar tu propia clave. Si dice que no se encuentra una IA, su empresa ya no la ofrece. Elige entonces otra. Desaparece sola de la lista. Si una IA no da una respuesta clara, haz la pregunta con otras palabras."),
       (title: "El correo con el código no llega", text: "Comprueba que tu correo esté bien escrito y luego mira en la carpeta de correo no deseado. Espera un minuto antes de pedir un código nuevo. Solo sirve el código más reciente."),
       (title: "No se acepta mi clave", text: "Copia otra vez la clave entera, sin espacios. Comprueba que tu cuenta en esa empresa tenga saldo. Si sigue fallando, crea una clave nueva en su página de claves."),
       (title: "El micrófono no funciona", text: "Comprueba en los ajustes de tu dispositivo que CollabRater puede usar el micrófono. En un teléfono también funciona el micrófono del teclado."),
@@ -1733,7 +1733,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Probleemide lahendamine", topics: [
       (title: "Rakendus on aeglane või avaneb kaua", text: "1. Sulge teised rakendused, mida sa ei kasuta.\n2. Taaskäivita seade.\n3. Kontrolli vaba ruumi. Peaaegu täis seade muutub aeglaseks.\n4. Paigalda uusimad uuendused.\nMälukaart annab failidele rohkem ruumi, kuid ei lisa töömälu."),
-      (title: "TI ei vasta", text: "Loe tema kohal olevat lühikest teadet. See ütleb, kas TI on jõudnud oma piirini, ei ole kättesaadav või ei võtnud sinu võtit vastu. Teised TI-d jätkavad. Võid oodata, valida teise TI või kasutada oma võtit. Kui seal on kirjas, et TI pole enam leitav, ei paku selle ettevõte seda enam. Vali siis teine."),
+      (title: "TI ei vasta", text: "Loe tema kohal olevat lühikest teadet. See ütleb, kas TI on jõudnud oma piirini, ei ole kättesaadav või ei võtnud sinu võtit vastu. Teised TI-d jätkavad. Võid oodata, valida teise TI või kasutada oma võtit. Kui seal on kirjas, et TI pole enam leitav, ei paku selle ettevõte seda enam. Vali siis teine. Loendist kaob see ise. Kui TI ei anna selget vastust, esita küsimus teiste sõnadega."),
       (title: "Koodiga e-kiri ei tule", text: "Kontrolli, kas sinu e-posti aadress on õigesti kirjutatud, ja vaata siis rämpsposti kausta. Oota minut, enne kui uut koodi küsid. Töötab ainult kõige uuem kood."),
       (title: "Minu võtit ei võeta vastu", text: "Kopeeri kogu võti uuesti, ilma tühikuteta. Kontrolli, kas sinu kontol selles ettevõttes on raha. Kui see ikka ei toimi, loo ettevõtte võtmete lehel uus võti."),
       (title: "Mikrofon ei tööta", text: "Kontrolli seadme seadetest, kas CollabRater tohib mikrofoni kasutada. Telefonis töötab ka klaviatuuri mikrofon."),
@@ -1909,7 +1909,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Ongelmien ratkaiseminen", topics: [
       (title: "Sovellus on hidas tai avautuu hitaasti", text: "1. Sulje muut sovellukset, joita et käytä.\n2. Käynnistä laite uudelleen.\n3. Tarkista vapaa tila. Lähes täysi laite hidastuu.\n4. Asenna uusimmat päivitykset.\nMuistikortti antaa lisää tilaa tiedostoille, mutta se ei lisää työmuistia."),
-      (title: "Tekoäly ei vastaa", text: "Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi. Jos viestissä sanotaan, ettei tekoälyä enää löydy, sen yritys ei enää tarjoa sitä. Valitse silloin toinen."),
+      (title: "Tekoäly ei vastaa", text: "Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi. Jos viestissä sanotaan, ettei tekoälyä enää löydy, sen yritys ei enää tarjoa sitä. Valitse silloin toinen. Se poistuu luettelosta itsestään. Jos tekoäly ei anna selvää vastausta, esitä kysymys toisin sanoin."),
       (title: "Koodin sisältävä sähköposti ei tule", text: "Tarkista, että sähköpostiosoitteesi on kirjoitettu oikein, ja katso sitten roskapostikansiosta. Odota minuutti ennen kuin pyydät uuden koodin. Vain uusin koodi toimii."),
       (title: "Avaintani ei hyväksytä", text: "Kopioi koko avain uudelleen ilman välilyöntejä. Tarkista, että tililläsi kyseisessä yrityksessä on rahaa. Jos avain ei vieläkään toimi, luo uusi yrityksen avainsivulla."),
       (title: "Mikrofoni ei toimi", text: "Tarkista laitteen asetuksista, että CollabRater saa käyttää mikrofonia. Puhelimessa myös näppäimistön mikrofoni toimii."),
@@ -2085,7 +2085,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Résoudre un problème", topics: [
       (title: "L’application est lente ou longue à s’ouvrir", text: "1. Ferme les autres applications que tu n’utilises pas.\n2. Redémarre l’appareil.\n3. Vérifie l’espace libre. Un appareil presque plein ralentit.\n4. Installe les dernières mises à jour.\nUne carte mémoire ajoute de la place pour les fichiers, mais pas de mémoire vive."),
-      (title: "Une IA ne répond pas", text: "Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé. Si le message dit qu’une IA est introuvable, son entreprise ne la propose plus. Choisis-en alors une autre."),
+      (title: "Une IA ne répond pas", text: "Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé. Si le message dit qu’une IA est introuvable, son entreprise ne la propose plus. Choisis-en alors une autre. Elle disparaît d’elle-même de la liste. Si une IA ne donne pas de réponse claire, pose la question avec d’autres mots."),
       (title: "L’e-mail avec le code n’arrive pas", text: "Vérifie l’orthographe de ton adresse, puis regarde dans les courriers indésirables. Attends une minute avant de demander un nouveau code. Seul le code le plus récent fonctionne."),
       (title: "Ma clé n’est pas acceptée", text: "Copie de nouveau la clé entière, sans espaces. Vérifie que ton compte dans cette entreprise a du crédit. Si cela échoue encore, crée une nouvelle clé sur sa page des clés."),
       (title: "Le micro ne fonctionne pas", text: "Vérifie dans les réglages de ton appareil que CollabRater peut utiliser le micro. Sur un téléphone, le micro du clavier fonctionne aussi."),
@@ -2261,7 +2261,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Fadhbanna a réiteach", topics: [
       (title: "Tá an aip mall nó tógann sí i bhfad í a oscailt", text: "1. Dún aipeanna eile nach bhfuil in úsáid agat.\n2. Atosaigh an gléas.\n3. Seiceáil an spás saor. Éiríonn gléas atá beagnach lán mall.\n4. Suiteáil na nuashonruithe is déanaí.\nTugann cárta cuimhne níos mó spáis do chomhaid, ach ní chuireann sé le cuimhne oibre."),
-      (title: "Níl IS ag freagairt", text: "Léigh an teachtaireacht ghearr ina háit. Deir sí ar bhain an IS a teorainn amach, nach féidir teagmháil léi, nó nár ghlac sí le d’eochair. Leanann na IS eile ar aghaidh. Is féidir leat fanacht, IS eile a roghnú nó d’eochair féin a úsáid. Má deir sí nach féidir IS a aimsiú a thuilleadh, ní chuireann a comhlacht ar fáil níos mó í. Roghnaigh ceann eile ansin."),
+      (title: "Níl IS ag freagairt", text: "Léigh an teachtaireacht ghearr ina háit. Deir sí ar bhain an IS a teorainn amach, nach féidir teagmháil léi, nó nár ghlac sí le d’eochair. Leanann na IS eile ar aghaidh. Is féidir leat fanacht, IS eile a roghnú nó d’eochair féin a úsáid. Má deir sí nach féidir IS a aimsiú a thuilleadh, ní chuireann a comhlacht ar fáil níos mó í. Roghnaigh ceann eile ansin. Imíonn sí den liosta léi féin. Mura dtugann IS freagra soiléir, cuir an cheist i bhfocail eile."),
       (title: "Ní thagann an ríomhphost leis an gcód", text: "Seiceáil go bhfuil do ríomhphost litrithe i gceart, ansin féach san fhillteán turscair. Fan nóiméad sula n-iarrann tú cód nua. Ní oibríonn ach an cód is nuaí."),
       (title: "Ní ghlactar le m’eochair", text: "Cóipeáil an eochair iomlán arís, gan aon spásanna. Seiceáil go bhfuil airgead i do chuntas leis an gcomhlacht sin. Má theipeann air fós, déan eochair nua ar a leathanach eochracha."),
       (title: "Ní oibríonn an micreafón", text: "Seiceáil i socruithe do ghléis go bhfuil cead ag CollabRater an micreafón a úsáid. Ar ghuthán, oibríonn an micreafón ar an méarchlár freisin."),
@@ -2437,7 +2437,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "समस्याएँ सुलझाएँ", topics: [
       (title: "ऐप धीमा है या खुलने में देर लगती है", text: "1. जो दूसरे ऐप इस्तेमाल नहीं कर रहे, उन्हें बंद करें।\n2. डिवाइस दोबारा चालू करें।\n3. खाली जगह देखें। लगभग भरा हुआ डिवाइस धीमा हो जाता है।\n4. नए अपडेट इंस्टॉल करें।\nमेमोरी कार्ड फ़ाइलों के लिए ज़्यादा जगह देता है, पर काम करने वाली मेमोरी नहीं बढ़ाता।"),
-      (title: "कोई AI जवाब नहीं दे रहा", text: "उसकी जगह दिख रहा छोटा संदेश पढ़ें। वह बताता है कि AI अपनी सीमा तक पहुँच गया, उससे संपर्क नहीं हो पा रहा, या उसने आपकी कुंजी नहीं मानी। दूसरे AI काम करते रहते हैं। आप इंतज़ार कर सकते हैं, दूसरा AI चुन सकते हैं या अपनी कुंजी इस्तेमाल कर सकते हैं। अगर लिखा हो कि कोई AI अब नहीं मिल रहा, तो उसकी कंपनी उसे अब नहीं देती। तब कृपया दूसरा चुनें।"),
+      (title: "कोई AI जवाब नहीं दे रहा", text: "उसकी जगह दिख रहा छोटा संदेश पढ़ें। वह बताता है कि AI अपनी सीमा तक पहुँच गया, उससे संपर्क नहीं हो पा रहा, या उसने आपकी कुंजी नहीं मानी। दूसरे AI काम करते रहते हैं। आप इंतज़ार कर सकते हैं, दूसरा AI चुन सकते हैं या अपनी कुंजी इस्तेमाल कर सकते हैं। अगर लिखा हो कि कोई AI अब नहीं मिल रहा, तो उसकी कंपनी उसे अब नहीं देती। तब कृपया दूसरा चुनें। वह सूची से अपने आप हट जाता है। अगर कोई AI साफ़ जवाब न दे, तो सवाल दूसरे शब्दों में पूछें।"),
       (title: "कोड वाला ईमेल नहीं आ रहा", text: "जाँचें कि आपका ईमेल सही लिखा है, फिर स्पैम फ़ोल्डर देखें। नया कोड माँगने से पहले एक मिनट रुकें। सिर्फ़ सबसे नया कोड काम करता है।"),
       (title: "मेरी कुंजी नहीं मानी जा रही", text: "पूरी कुंजी फिर से कॉपी करें, बिना खाली जगह के। जाँचें कि उस कंपनी के खाते में पैसे हैं। फिर भी न चले, तो उसके कुंजी वाले पेज पर नई कुंजी बनाएँ।"),
       (title: "माइक्रोफ़ोन काम नहीं कर रहा", text: "अपने डिवाइस की सेटिंग में देखें कि CollabRater को माइक्रोफ़ोन इस्तेमाल करने की अनुमति है। फ़ोन पर कीबोर्ड का माइक्रोफ़ोन भी काम करता है।"),
@@ -2613,7 +2613,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Rješavanje problema", topics: [
       (title: "Aplikacija je spora ili se dugo otvara", text: "1. Zatvori druge aplikacije koje ne koristiš.\n2. Ponovno pokreni uređaj.\n3. Provjeri slobodan prostor. Gotovo pun uređaj usporava.\n4. Instaliraj najnovija ažuriranja.\nMemorijska kartica daje više mjesta za datoteke, ali ne dodaje radnu memoriju."),
-      (title: "AI ne odgovara", text: "Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ. Ako piše da se AI više ne može pronaći, njezina je tvrtka više ne nudi. Tada odaberi drugu."),
+      (title: "AI ne odgovara", text: "Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ. Ako piše da se AI više ne može pronaći, njezina je tvrtka više ne nudi. Tada odaberi drugu. S popisa nestaje sama. Ako AI ne da jasan odgovor, postavi pitanje drugim riječima."),
       (title: "E-poruka s kodom ne stiže", text: "Provjeri je li tvoja e-pošta točno napisana, a zatim pogledaj u mapu s neželjenom poštom. Pričekaj minutu prije nego što zatražiš novi kod. Radi samo najnoviji kod."),
       (title: "Moj ključ nije prihvaćen", text: "Ponovno kopiraj cijeli ključ, bez razmaka. Provjeri ima li tvoj račun kod te tvrtke novca. Ako i dalje ne uspijeva, izradi novi ključ na njihovoj stranici s ključevima."),
       (title: "Mikrofon ne radi", text: "Provjeri u postavkama uređaja smije li CollabRater koristiti mikrofon. Na telefonu radi i mikrofon na tipkovnici."),
@@ -2789,7 +2789,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Hibaelhárítás", topics: [
       (title: "Az alkalmazás lassú, vagy sokáig nyílik meg", text: "1. Zárd be a többi alkalmazást, amelyet nem használsz.\n2. Indítsd újra az eszközt.\n3. Ellenőrizd a szabad helyet. A majdnem tele eszköz lelassul.\n4. Telepítsd a legújabb frissítéseket.\nA memóriakártya több helyet ad a fájloknak, de nem növeli a működéshez használt memóriát."),
-      (title: "Egy MI nem válaszol", text: "Olvasd el a helyén látható rövid üzenetet. Megmondja, hogy az MI elérte a korlátját, nem érhető el, vagy nem fogadta el a kulcsodat. A többi MI folytatja. Várhatsz, választhatsz másik MI-t, vagy használhatsz saját kulcsot. Ha azt írja, hogy egy MI már nem található, a cége már nem kínálja. Akkor válassz másikat."),
+      (title: "Egy MI nem válaszol", text: "Olvasd el a helyén látható rövid üzenetet. Megmondja, hogy az MI elérte a korlátját, nem érhető el, vagy nem fogadta el a kulcsodat. A többi MI folytatja. Várhatsz, választhatsz másik MI-t, vagy használhatsz saját kulcsot. Ha azt írja, hogy egy MI már nem található, a cége már nem kínálja. Akkor válassz másikat. A listáról magától eltűnik. Ha egy MI nem ad egyértelmű választ, tedd fel a kérdést más szavakkal."),
       (title: "Nem érkezik meg a kódot tartalmazó e-mail", text: "Ellenőrizd, hogy helyesen írtad-e be az e-mail-címedet, aztán nézd meg a levélszemét mappát. Várj egy percet, mielőtt új kódot kérsz. Csak a legújabb kód működik."),
       (title: "Nem fogadja el a kulcsomat", text: "Másold ki újra a teljes kulcsot, szóközök nélkül. Ellenőrizd, hogy van-e pénz a fiókodon az adott cégnél. Ha így sem megy, hozz létre új kulcsot a cég kulcsoldalán."),
       (title: "Nem működik a mikrofon", text: "Nézd meg az eszköz beállításaiban, hogy a CollabRater használhatja-e a mikrofont. Telefonon a billentyűzet mikrofonja is működik."),
@@ -2965,7 +2965,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Risolvere i problemi", topics: [
       (title: "L’app è lenta o ci mette molto ad aprirsi", text: "1. Chiudi le altre app che non stai usando.\n2. Riavvia il dispositivo.\n3. Controlla lo spazio libero. Un dispositivo quasi pieno rallenta.\n4. Installa gli ultimi aggiornamenti.\nUna scheda di memoria aggiunge spazio per i file, ma non aggiunge memoria di lavoro."),
-      (title: "Un’IA non risponde", text: "Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave. Se dice che un’IA non si trova più, la sua azienda non la offre più. In quel caso scegline un’altra."),
+      (title: "Un’IA non risponde", text: "Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave. Se dice che un’IA non si trova più, la sua azienda non la offre più. In quel caso scegline un’altra. Sparisce da sola dall’elenco. Se un’IA non dà una risposta chiara, fai la domanda con altre parole."),
       (title: "L’email con il codice non arriva", text: "Controlla di aver scritto bene la tua email, poi guarda nella cartella dello spam. Aspetta un minuto prima di chiedere un nuovo codice. Funziona solo il codice più recente."),
       (title: "La mia chiave non viene accettata", text: "Copia di nuovo l’intera chiave, senza spazi. Controlla che il tuo account presso quell’azienda abbia credito. Se ancora non funziona, crea una nuova chiave sulla loro pagina delle chiavi."),
       (title: "Il microfono non funziona", text: "Controlla nelle impostazioni del dispositivo che CollabRater possa usare il microfono. Su un telefono funziona anche il microfono della tastiera."),
@@ -3141,7 +3141,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "困ったときは", topics: [
       (title: "アプリが遅い、なかなか開かない", text: "1. 使っていないほかのアプリを閉じます。\n2. 端末を再起動します。\n3. 空き容量を確かめます。ほぼいっぱいの端末は遅くなります。\n4. 最新の更新を入れます。\nメモリカードを使うとファイルの置き場所は増えますが、動作用のメモリは増えません。"),
-      (title: "AIが答えない", text: "そのAIの場所に出ている短いメッセージを読んでください。上限に達したのか、つながらないのか、キーが受け付けられなかったのかがわかります。ほかのAIは続けます。待つか、別のAIを選ぶか、自分のキーを使ってください。AIが見つからなくなったと出ているときは、その会社がもう提供していません。別のAIを選んでください。"),
+      (title: "AIが答えない", text: "そのAIの場所に出ている短いメッセージを読んでください。上限に達したのか、つながらないのか、キーが受け付けられなかったのかがわかります。ほかのAIは続けます。待つか、別のAIを選ぶか、自分のキーを使ってください。AIが見つからなくなったと出ているときは、その会社がもう提供していません。別のAIを選んでください。そのAIは一覧から自動的に消えます。AIがはっきり答えないときは、別の言い方で質問してください。"),
       (title: "コードのメールが届かない", text: "メールアドレスのつづりが正しいか確かめ、迷惑メールのフォルダーを見てください。新しいコードを頼む前に1分待ちます。使えるのは最新のコードだけです。"),
       (title: "キーが受け付けられない", text: "空白を入れずに、キー全体をもう一度コピーしてください。その会社のアカウントにお金があるか確かめます。それでもだめなら、その会社のキーのページで新しいキーを作ってください。"),
       (title: "マイクが使えない", text: "機器の設定で、CollabRaterがマイクを使えるようになっているか確かめてください。電話では、キーボードのマイクも使えます。"),
@@ -3317,7 +3317,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Problemų sprendimas", topics: [
       (title: "Programėlė lėta arba ilgai atsidaro", text: "1. Uždaryk kitas programėles, kurių nenaudoji.\n2. Paleisk įrenginį iš naujo.\n3. Patikrink laisvą vietą. Beveik pilnas įrenginys sulėtėja.\n4. Įdiek naujausius naujinius.\nAtminties kortelė suteikia daugiau vietos failams, bet neprideda darbinės atminties."),
-      (title: "DI neatsako", text: "Perskaityk trumpą pranešimą jo vietoje. Jis pasako, ar DI pasiekė ribą, yra nepasiekiamas, ar nepriėmė tavo rakto. Kiti DI tęsia. Gali palaukti, pasirinkti kitą DI arba naudoti savo raktą. Jei parašyta, kad DI neberandamas, jo įmonė jo nebesiūlo. Tada pasirink kitą."),
+      (title: "DI neatsako", text: "Perskaityk trumpą pranešimą jo vietoje. Jis pasako, ar DI pasiekė ribą, yra nepasiekiamas, ar nepriėmė tavo rakto. Kiti DI tęsia. Gali palaukti, pasirinkti kitą DI arba naudoti savo raktą. Jei parašyta, kad DI neberandamas, jo įmonė jo nebesiūlo. Tada pasirink kitą. Iš sąrašo jis dingsta pats. Jei DI nepateikia aiškaus atsakymo, užduok klausimą kitais žodžiais."),
       (title: "Neateina laiškas su kodu", text: "Patikrink, ar tavo el. paštas parašytas teisingai, tada pažiūrėk į šlamšto aplanką. Palauk minutę ir tik tada prašyk naujo kodo. Veikia tik pats naujausias kodas."),
       (title: "Mano raktas nepriimamas", text: "Iš naujo nukopijuok visą raktą, be tarpų. Patikrink, ar tavo paskyroje toje įmonėje yra pinigų. Jei vis tiek nepavyksta, įmonės raktų puslapyje sukurk naują raktą."),
       (title: "Mikrofonas neveikia", text: "Įrenginio nustatymuose patikrink, ar CollabRater gali naudoti mikrofoną. Telefone veikia ir klaviatūros mikrofonas."),
@@ -3493,7 +3493,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Problēmu risināšana", topics: [
       (title: "Lietotne ir lēna vai ilgi atveras", text: "1. Aizver citas lietotnes, ko nelieto.\n2. Restartē ierīci.\n3. Pārbaudi brīvo vietu. Gandrīz pilna ierīce kļūst lēna.\n4. Instalē jaunākos atjauninājumus.\nAtmiņas karte dod vairāk vietas failiem, bet nepalielina darba atmiņu."),
-      (title: "MI neatbild", text: "Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu. Ja tur rakstīts, ka MI vairs nav atrodams, tā uzņēmums to vairs nepiedāvā. Tad izvēlies citu."),
+      (title: "MI neatbild", text: "Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu. Ja tur rakstīts, ka MI vairs nav atrodams, tā uzņēmums to vairs nepiedāvā. Tad izvēlies citu. No saraksta tas pazūd pats. Ja MI nesniedz skaidru atbildi, uzdod jautājumu citiem vārdiem."),
       (title: "Neatnāk e-pasts ar kodu", text: "Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu mapē. Pagaidi minūti, pirms prasi jaunu kodu. Darbojas tikai pats jaunākais kods."),
       (title: "Mana atslēga netiek pieņemta", text: "Nokopē visu atslēgu vēlreiz, bez atstarpēm. Pārbaudi, vai tavā kontā šajā uzņēmumā ir nauda. Ja tas joprojām neizdodas, uzņēmuma atslēgu lapā izveido jaunu atslēgu."),
       (title: "Mikrofons nedarbojas", text: "Ierīces iestatījumos pārbaudi, vai CollabRater drīkst izmantot mikrofonu. Tālrunī darbojas arī tastatūras mikrofons."),
@@ -3669,7 +3669,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Soluzzjoni tal-problemi", topics: [
       (title: "L-app hija bil-mod jew iddum biex tinfetaħ", text: "1. Agħlaq apps oħra li m’intix tuża.\n2. Erġa’ ixgħel l-apparat mill-bidu.\n3. Iċċekkja l-ispazju ħieles. Apparat kważi mimli jsir bil-mod.\n4. Installa l-aħħar aġġornamenti.\nKarta tal-memorja tagħti aktar spazju għall-fajls, iżda ma żżidx il-memorja tax-xogħol."),
-      (title: "IA mhijiex tirrispondi", text: "Aqra l-messaġġ qasir f’postha. Jgħid jekk l-IA laħqitx il-limitu tagħha, jekk ma tistax tintlaħaq, jew jekk ma aċċettatx iċ-ċavetta tiegħek. L-IA l-oħra jkomplu. Tista’ tistenna, tagħżel IA oħra jew tuża ċ-ċavetta tiegħek. Jekk jgħid li IA ma tistax tinstab aktar, il-kumpanija tagħha m’għadhiex toffriha. F’dak il-każ agħżel oħra."),
+      (title: "IA mhijiex tirrispondi", text: "Aqra l-messaġġ qasir f’postha. Jgħid jekk l-IA laħqitx il-limitu tagħha, jekk ma tistax tintlaħaq, jew jekk ma aċċettatx iċ-ċavetta tiegħek. L-IA l-oħra jkomplu. Tista’ tistenna, tagħżel IA oħra jew tuża ċ-ċavetta tiegħek. Jekk jgħid li IA ma tistax tinstab aktar, il-kumpanija tagħha m’għadhiex toffriha. F’dak il-każ agħżel oħra. Titneħħa waħedha mil-lista. Jekk IA ma tagħtix risposta ċara, staqsi l-mistoqsija bi kliem ieħor."),
       (title: "L-email bil-kodiċi ma tasalx", text: "Iċċekkja li l-email tiegħek hija miktuba sew, imbagħad ħares fil-folder tal-ispam. Stenna minuta qabel titlob kodiċi ġdid. Jaħdem biss l-aktar kodiċi ġdid."),
       (title: "Iċ-ċavetta tiegħi mhix aċċettata", text: "Erġa’ kkopja ċ-ċavetta kollha, mingħajr spazji. Iċċekkja li fil-kont tiegħek ma’ dik il-kumpanija hemm il-flus. Jekk xorta ma tirnexxix, oħloq ċavetta ġdida fuq il-paġna taċ-ċwievet tagħha."),
       (title: "Il-mikrofonu ma jaħdimx", text: "Iċċekkja fis-settings tal-apparat li CollabRater jista’ juża l-mikrofonu. Fuq telefown jaħdem ukoll il-mikrofonu tat-tastiera."),
@@ -3845,7 +3845,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Problemen oplossen", topics: [
       (title: "De app is traag of opent langzaam", text: "1. Sluit andere apps die je niet gebruikt.\n2. Start het apparaat opnieuw op.\n3. Controleer je vrije opslagruimte. Een bijna vol apparaat wordt trager.\n4. Installeer de nieuwste updates.\nEen geheugenkaart geeft extra ruimte voor bestanden, maar geen extra werkgeheugen."),
-      (title: "Een AI antwoordt niet", text: "Lees het korte bericht dat op die plek staat. Daarin staat of de AI een limiet heeft bereikt, niet bereikbaar is of je sleutel niet heeft geaccepteerd. De andere AI’s gaan door. Je kunt wachten, een andere AI kiezen of je eigen sleutel gebruiken. Staat er dat een AI niet meer te vinden is, dan biedt het bedrijf die niet meer aan. Kies dan een andere."),
+      (title: "Een AI antwoordt niet", text: "Lees het korte bericht dat op die plek staat. Daarin staat of de AI een limiet heeft bereikt, niet bereikbaar is of je sleutel niet heeft geaccepteerd. De andere AI’s gaan door. Je kunt wachten, een andere AI kiezen of je eigen sleutel gebruiken. Staat er dat een AI niet meer te vinden is, dan biedt het bedrijf die niet meer aan. Kies dan een andere. De AI verdwijnt vanzelf uit de lijst. Geeft een AI geen duidelijk antwoord, stel de vraag dan met andere woorden."),
       (title: "De e-mail met de code komt niet aan", text: "Controleer of je e-mailadres goed is gespeld en kijk dan in je map met spam. Wacht een minuut voordat je een nieuwe code vraagt. Alleen de nieuwste code werkt."),
       (title: "Mijn sleutel wordt niet geaccepteerd", text: "Kopieer de hele sleutel opnieuw, zonder spaties. Controleer of je account bij dat bedrijf tegoed heeft. Lukt het nog steeds niet, maak dan een nieuwe sleutel op hun sleutelpagina."),
       (title: "De microfoon werkt niet", text: "Kijk in de instellingen van je apparaat of CollabRater de microfoon mag gebruiken. Op een telefoon werkt de microfoon op het toetsenbord ook."),
@@ -4021,7 +4021,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Rozwiązywanie problemów", topics: [
       (title: "Aplikacja działa wolno lub długo się otwiera", text: "1. Zamknij inne aplikacje, których nie używasz.\n2. Uruchom urządzenie ponownie.\n3. Sprawdź wolne miejsce. Prawie pełne urządzenie zwalnia.\n4. Zainstaluj najnowsze aktualizacje.\nKarta pamięci daje więcej miejsca na pliki, ale nie zwiększa pamięci roboczej."),
-      (title: "AI nie odpowiada", text: "Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza. Jeśli komunikat mówi, że nie można znaleźć AI, jej firma już jej nie oferuje. Wybierz wtedy inną."),
+      (title: "AI nie odpowiada", text: "Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza. Jeśli komunikat mówi, że nie można znaleźć AI, jej firma już jej nie oferuje. Wybierz wtedy inną. Z listy znika sama. Jeśli AI nie da jasnej odpowiedzi, zadaj pytanie innymi słowami."),
       (title: "E-mail z kodem nie przychodzi", text: "Sprawdź, czy twój e-mail jest dobrze wpisany, a potem zajrzyj do folderu ze spamem. Poczekaj minutę, zanim poprosisz o nowy kod. Działa tylko najnowszy kod."),
       (title: "Mój klucz nie jest przyjmowany", text: "Skopiuj cały klucz jeszcze raz, bez spacji. Sprawdź, czy na twoim koncie w tej firmie są środki. Jeśli nadal się nie uda, utwórz nowy klucz na jej stronie kluczy."),
       (title: "Mikrofon nie działa", text: "Sprawdź w ustawieniach urządzenia, czy CollabRater może używać mikrofonu. W telefonie działa też mikrofon na klawiaturze."),
@@ -4197,7 +4197,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Resolver problemas", topics: [
       (title: "A app está lenta ou demora a abrir", text: "1. Fecha outras apps que não estejas a usar.\n2. Reinicia o dispositivo.\n3. Verifica o teu espaço livre. Um dispositivo quase cheio fica mais lento.\n4. Instala as últimas atualizações.\nUm cartão de memória dá mais espaço para ficheiros, mas não acrescenta memória de trabalho."),
-      (title: "Uma IA não responde", text: "Lê a mensagem curta no lugar dela. Diz se a IA atingiu um limite, se não é possível contactá-la ou se não aceitou a tua chave. As outras IA continuam. Podes esperar, escolher outra IA ou usar a tua própria chave. Se disser que não é possível encontrar uma IA, a empresa dela já não a oferece. Escolhe então outra."),
+      (title: "Uma IA não responde", text: "Lê a mensagem curta no lugar dela. Diz se a IA atingiu um limite, se não é possível contactá-la ou se não aceitou a tua chave. As outras IA continuam. Podes esperar, escolher outra IA ou usar a tua própria chave. Se disser que não é possível encontrar uma IA, a empresa dela já não a oferece. Escolhe então outra. Desaparece sozinha da lista. Se uma IA não der uma resposta clara, faz a pergunta por outras palavras."),
       (title: "O e-mail com o código não chega", text: "Verifica se escreveste bem o teu e-mail e depois procura na pasta de spam. Espera um minuto antes de pedires um código novo. Só funciona o código mais recente."),
       (title: "A minha chave não é aceite", text: "Copia outra vez a chave inteira, sem espaços. Verifica se a tua conta nessa empresa tem crédito. Se continuar a falhar, cria uma chave nova na página de chaves da empresa."),
       (title: "O microfone não funciona", text: "Verifica nas definições do teu dispositivo se o CollabRater pode usar o microfone. Num telemóvel, o microfone do teclado também funciona."),
@@ -4373,7 +4373,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Rezolvă problemele", topics: [
       (title: "Aplicația este lentă sau se deschide greu", text: "1. Închide celelalte aplicații pe care nu le folosești.\n2. Repornește dispozitivul.\n3. Verifică spațiul liber. Un dispozitiv aproape plin încetinește.\n4. Instalează cele mai noi actualizări.\nUn card de memorie adaugă loc pentru fișiere, dar nu adaugă memorie de lucru."),
-      (title: "Un IA nu răspunde", text: "Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie. Dacă scrie că un IA nu mai poate fi găsit, compania lui nu îl mai oferă. Atunci alege altul."),
+      (title: "Un IA nu răspunde", text: "Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie. Dacă scrie că un IA nu mai poate fi găsit, compania lui nu îl mai oferă. Atunci alege altul. Dispare singur din listă. Dacă un IA nu dă un răspuns clar, pune întrebarea cu alte cuvinte."),
       (title: "Nu ajunge e-mailul cu codul", text: "Verifică dacă ți-ai scris corect adresa de e-mail, apoi uită-te în folderul de spam. Așteaptă un minut înainte să ceri un cod nou. Funcționează doar codul cel mai nou."),
       (title: "Cheia mea nu este acceptată", text: "Copiază din nou toată cheia, fără spații. Verifică dacă ai bani în contul tău de la acea companie. Dacă tot nu merge, creează o cheie nouă pe pagina lor de chei."),
       (title: "Microfonul nu funcționează", text: "Verifică în setările dispozitivului dacă CollabRater poate folosi microfonul. Pe telefon funcționează și microfonul de pe tastatură."),
@@ -4549,7 +4549,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Решение проблем", topics: [
       (title: "Приложение медленное или долго открывается", text: "1. Закройте другие приложения, которыми не пользуетесь.\n2. Перезагрузите устройство.\n3. Проверьте свободное место. Почти заполненное устройство работает медленнее.\n4. Установите последние обновления.\nКарта памяти добавляет место для файлов, но не оперативную память."),
-      (title: "ИИ не отвечает", text: "Прочитайте короткое сообщение на его месте. Там сказано, закончился ли лимит, нет ли связи или не принят ваш ключ. Другие ИИ продолжают. Можно подождать, выбрать другой ИИ или использовать свой ключ. Если написано, что ИИ больше не найти, значит, компания его больше не предлагает. Тогда выберите другой."),
+      (title: "ИИ не отвечает", text: "Прочитайте короткое сообщение на его месте. Там сказано, закончился ли лимит, нет ли связи или не принят ваш ключ. Другие ИИ продолжают. Можно подождать, выбрать другой ИИ или использовать свой ключ. Если написано, что ИИ больше не найти, значит, компания его больше не предлагает. Тогда выберите другой. Из списка он исчезает сам. Если ИИ не дал ясного ответа, задайте вопрос другими словами."),
       (title: "Письмо с кодом не приходит", text: "Проверьте, правильно ли написан адрес, затем загляните в папку со спамом. Прежде чем просить новый код, подождите минуту. Действует только самый новый код."),
       (title: "Мой ключ не принимается", text: "Скопируйте ключ ещё раз целиком, без пробелов. Проверьте, есть ли средства на вашем счёте в той компании. Если не помогает, создайте новый ключ на её странице ключей."),
       (title: "Микрофон не работает", text: "Проверьте в настройках устройства, разрешено ли CollabRater использовать микрофон. На телефоне подойдёт и микрофон на клавиатуре."),
@@ -4725,7 +4725,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Riešenie problémov", topics: [
       (title: "Aplikácia je pomalá alebo sa dlho otvára", text: "1. Zavri ostatné aplikácie, ktoré nepoužívaš.\n2. Reštartuj zariadenie.\n3. Skontroluj voľné miesto. Takmer plné zariadenie sa spomaľuje.\n4. Nainštaluj najnovšie aktualizácie.\nPamäťová karta pridá miesto pre súbory, ale nepridá pracovnú pamäť."),
-      (title: "AI neodpovedá", text: "Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč. Ak správa hovorí, že AI už nemožno nájsť, jej firma ju už neponúka. Vtedy vyber inú."),
+      (title: "AI neodpovedá", text: "Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč. Ak správa hovorí, že AI už nemožno nájsť, jej firma ju už neponúka. Vtedy vyber inú. Zo zoznamu zmizne sama. Ak AI nedá jasnú odpoveď, polož otázku inými slovami."),
       (title: "E-mail s kódom neprišiel", text: "Skontroluj, či je tvoj e-mail napísaný správne, a potom sa pozri do priečinka so spamom. Skôr než požiadaš o nový kód, počkaj minútu. Funguje iba najnovší kód."),
       (title: "Môj kľúč nie je prijatý", text: "Skopíruj znova celý kľúč, bez medzier. Skontroluj, či má tvoj účet v tej firme kredit. Ak to stále nejde, vytvor nový kľúč na jej stránke kľúčov."),
       (title: "Mikrofón nefunguje", text: "Skontroluj v nastaveniach zariadenia, či CollabRater smie používať mikrofón. Na telefóne funguje aj mikrofón na klávesnici."),
@@ -4901,7 +4901,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Odpravljanje težav", topics: [
       (title: "Aplikacija je počasna ali se dolgo odpira", text: "1. Zapri druge aplikacije, ki jih ne uporabljaš.\n2. Znova zaženi napravo.\n3. Preveri prosti prostor. Skoraj polna naprava postane počasna.\n4. Namesti najnovejše posodobitve.\nPomnilniška kartica da več prostora za datoteke, ne doda pa delovnega pomnilnika."),
-      (title: "UI ne odgovarja", text: "Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ. Če piše, da UI ni več mogoče najti, je njeno podjetje ne ponuja več. Takrat izberi drugo."),
+      (title: "UI ne odgovarja", text: "Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ. Če piše, da UI ni več mogoče najti, je njeno podjetje ne ponuja več. Takrat izberi drugo. S seznama izgine sama. Če UI ne da jasnega odgovora, postavi vprašanje z drugimi besedami."),
       (title: "E-sporočilo s kodo ne pride", text: "Preveri, ali je tvoj e-naslov pravilno napisan, nato poglej v mapo z neželeno pošto. Počakaj minuto, preden zahtevaš novo kodo. Deluje samo najnovejša koda."),
       (title: "Moj ključ ni sprejet", text: "Znova kopiraj cel ključ, brez presledkov. Preveri, ali je na tvojem računu pri tistem podjetju kaj denarja. Če še vedno ne deluje, ustvari nov ključ na njihovi strani s ključi."),
       (title: "Mikrofon ne deluje", text: "V nastavitvah naprave preveri, ali sme CollabRater uporabljati mikrofon. V telefonu deluje tudi mikrofon na tipkovnici."),
@@ -5077,7 +5077,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Lös problem", topics: [
       (title: "Appen är långsam eller tar lång tid att öppna", text: "1. Stäng andra appar som du inte använder.\n2. Starta om enheten.\n3. Kontrollera ditt lediga utrymme. En nästan full enhet blir långsammare.\n4. Installera de senaste uppdateringarna.\nEtt minneskort ger mer plats för filer, men ger inget extra arbetsminne."),
-      (title: "En AI svarar inte", text: "Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel. Står det att en AI inte går att hitta längre erbjuder företaget den inte mer. Välj då en annan."),
+      (title: "En AI svarar inte", text: "Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel. Står det att en AI inte går att hitta längre erbjuder företaget den inte mer. Välj då en annan. Den försvinner själv från listan. Om en AI inte ger ett tydligt svar, ställ frågan med andra ord."),
       (title: "E-posten med koden kommer inte", text: "Kontrollera att din e-postadress är rätt stavad och titta sedan i skräppostmappen. Vänta en minut innan du ber om en ny kod. Bara den senaste koden fungerar."),
       (title: "Min nyckel godtas inte", text: "Kopiera hela nyckeln igen, utan mellanslag. Kontrollera att ditt konto hos företaget har pengar kvar. Om det ändå inte går skapar du en ny nyckel på deras nyckelsida."),
       (title: "Mikrofonen fungerar inte", text: "Kontrollera i enhetens inställningar att CollabRater får använda mikrofonen. På en telefon fungerar mikrofonen på tangentbordet också."),
@@ -5253,7 +5253,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Sorun giderme", topics: [
       (title: "Uygulama yavaş veya açılması uzun sürüyor", text: "1. Kullanmadığın diğer uygulamaları kapat.\n2. Cihazı yeniden başlat.\n3. Boş alanı kontrol et. Neredeyse dolu bir cihaz yavaşlar.\n4. En son güncellemeleri yükle.\nBellek kartı dosyalar için daha fazla yer sağlar ama çalışma belleği eklemez."),
-      (title: "Bir yapay zekâ yanıt vermiyor", text: "Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin. Bir yapay zekânın artık bulunamadığını söylüyorsa, şirketi onu artık sunmuyordur. O zaman başka birini seç."),
+      (title: "Bir yapay zekâ yanıt vermiyor", text: "Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin. Bir yapay zekânın artık bulunamadığını söylüyorsa, şirketi onu artık sunmuyordur. O zaman başka birini seç. Listeden kendiliğinden çıkar. Bir yapay zekâ açık bir yanıt vermezse soruyu başka sözcüklerle sor."),
       (title: "Kodlu e-posta gelmiyor", text: "E-postanın doğru yazıldığını kontrol et, sonra spam klasörüne bak. Yeni bir kod istemeden önce bir dakika bekle. Yalnızca en yeni kod çalışır."),
       (title: "Anahtarım kabul edilmiyor", text: "Anahtarın tamamını, boşluk olmadan yeniden kopyala. O şirketteki hesabında para olduğunu kontrol et. Yine olmazsa şirketin anahtar sayfasında yeni bir anahtar oluştur."),
       (title: "Mikrofon çalışmıyor", text: "Cihazının ayarlarında CollabRater’ın mikrofonu kullanabildiğini kontrol et. Telefonda klavyedeki mikrofon da çalışır."),
@@ -5429,7 +5429,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "Вирішення проблем", topics: [
       (title: "Застосунок повільний або довго відкривається", text: "1. Закрийте інші застосунки, якими не користуєтеся.\n2. Перезапустіть пристрій.\n3. Перевірте вільне місце. Майже заповнений пристрій сповільнюється.\n4. Установіть найновіші оновлення.\nКарта пам’яті дає більше місця для файлів, але не додає оперативної пам’яті."),
-      (title: "ШІ не відповідає", text: "Прочитайте коротке повідомлення на його місці. Воно каже, чи ШІ досяг ліміту, чи недоступний, чи не прийняв ваш ключ. Інші ШІ працюють далі. Можна зачекати, вибрати іншого ШІ або скористатися власним ключем. Якщо написано, що ШІ більше не знайти, його компанія більше його не пропонує. Тоді виберіть інший."),
+      (title: "ШІ не відповідає", text: "Прочитайте коротке повідомлення на його місці. Воно каже, чи ШІ досяг ліміту, чи недоступний, чи не прийняв ваш ключ. Інші ШІ працюють далі. Можна зачекати, вибрати іншого ШІ або скористатися власним ключем. Якщо написано, що ШІ більше не знайти, його компанія більше його не пропонує. Тоді виберіть інший. Зі списку він зникає сам. Якщо ШІ не дав чіткої відповіді, поставте запитання іншими словами."),
       (title: "Лист із кодом не надходить", text: "Перевірте, чи правильно написано вашу ел. пошту, потім загляньте до папки спаму. Зачекайте хвилину, перш ніж просити новий код. Діє лише найновіший код."),
       (title: "Мій ключ не приймається", text: "Скопіюйте весь ключ іще раз, без пробілів. Перевірте, чи є гроші на вашому рахунку в тій компанії. Якщо й далі не виходить, створіть новий ключ на її сторінці ключів."),
       (title: "Мікрофон не працює", text: "Перевірте в налаштуваннях пристрою, чи CollabRater може використовувати мікрофон. На телефоні працює й мікрофон на клавіатурі."),
@@ -5605,7 +5605,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "解决问题", topics: [
       (title: "应用很慢或打开很久", text: "1. 关闭你没在使用的其他应用。\n2. 重新启动设备。\n3. 检查可用空间。快满的设备会变慢。\n4. 安装最新的更新。\n存储卡可以提供更多存放文件的空间，但不会增加运行内存。"),
-      (title: "某个 AI 没有回答", text: "请阅读它位置上的简短消息。消息会说明这个 AI 是达到了限额、无法连接，还是没有接受你的密钥。其他 AI 会继续工作。你可以等待、选择另一个 AI，或使用自己的密钥。如果消息说已找不到某个 AI，表示它的公司不再提供它。请选择另一个。"),
+      (title: "某个 AI 没有回答", text: "请阅读它位置上的简短消息。消息会说明这个 AI 是达到了限额、无法连接，还是没有接受你的密钥。其他 AI 会继续工作。你可以等待、选择另一个 AI，或使用自己的密钥。如果消息说已找不到某个 AI，表示它的公司不再提供它。请选择另一个。它会自动从列表中消失。如果某个 AI 没有给出清楚的回答，请换一种说法提问。"),
       (title: "没有收到验证码邮件", text: "检查你的邮箱地址是否写对，然后查看垃圾邮件文件夹。等一分钟再请求新验证码。只有最新的验证码有效。"),
       (title: "我的密钥不被接受", text: "重新复制完整的密钥，不要带空格。检查你在那家公司的账户里是否有钱。如果仍然不行，请在它的密钥页面上创建新密钥。"),
       (title: "麦克风不能用", text: "请在设备的设置中确认 CollabRater 可以使用麦克风。在手机上，键盘上的麦克风也可以使用。"),
@@ -5781,7 +5781,7 @@ const helpWords = <String, List<Section>>{
     ]),
     (title: "解決問題", topics: [
       (title: "應用程式很慢或開啟很久", text: "1. 關閉你沒在使用的其他應用程式。\n2. 重新啟動裝置。\n3. 檢查可用空間。快滿的裝置會變慢。\n4. 安裝最新的更新。\n記憶卡可以提供更多存放檔案的空間，但不會增加執行記憶體。"),
-      (title: "某個 AI 沒有回答", text: "請閱讀它位置上的簡短訊息。訊息會說明這個 AI 是達到了限額、無法連線，還是沒有接受你的金鑰。其他 AI 會繼續工作。你可以等待、選擇另一個 AI，或使用自己的金鑰。如果訊息說已找不到某個 AI，表示它的公司不再提供它。請選擇另一個。"),
+      (title: "某個 AI 沒有回答", text: "請閱讀它位置上的簡短訊息。訊息會說明這個 AI 是達到了限額、無法連線，還是沒有接受你的金鑰。其他 AI 會繼續工作。你可以等待、選擇另一個 AI，或使用自己的金鑰。如果訊息說已找不到某個 AI，表示它的公司不再提供它。請選擇另一個。它會自動從清單中消失。如果某個 AI 沒有給出清楚的回答，請換一種說法提問。"),
       (title: "沒有收到驗證碼郵件", text: "檢查你的電子郵件地址是否寫對，然後檢視垃圾郵件資料夾。等一分鐘再請求新驗證碼。只有最新的驗證碼有效。"),
       (title: "我的金鑰不被接受", text: "重新複製完整的金鑰，不要帶空格。檢查你在那家公司的帳戶裡是否有錢。如果仍然不行，請在它的金鑰頁面上建立新金鑰。"),
       (title: "麥克風不能用", text: "請在裝置的設定中確認 CollabRater 可以使用麥克風。在手機上，鍵盤上的麥克風也可以使用。"),

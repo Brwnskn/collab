@@ -469,7 +469,7 @@ Satın alımları geri yükle: mağazada zaten ödediğin planı geri getirir.
 4. En son güncellemeleri yükle.
 Bellek kartı dosyalar için daha fazla yer sağlar ama çalışma belleği eklemez.
 ## Bir yapay zekâ yanıt vermiyor
-Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin. Bir yapay zekânın artık bulunamadığını söylüyorsa, şirketi onu artık sunmuyordur. O zaman başka birini seç.
+Onun yerinde duran kısa mesajı oku. Yapay zekânın sınırına ulaştığını, erişilemediğini veya anahtarını kabul etmediğini söyler. Diğer yapay zekâlar devam eder. Bekleyebilir, başka bir yapay zekâ seçebilir veya kendi anahtarını kullanabilirsin. Bir yapay zekânın artık bulunamadığını söylüyorsa, şirketi onu artık sunmuyordur. O zaman başka birini seç. Listeden kendiliğinden çıkar. Bir yapay zekâ açık bir yanıt vermezse soruyu başka sözcüklerle sor.
 ## Kodlu e-posta gelmiyor
 E-postanın doğru yazıldığını kontrol et, sonra spam klasörüne bak. Yeni bir kod istemeden önce bir dakika bekle. Yalnızca en yeni kod çalışır.
 ## Anahtarım kabul edilmiyor

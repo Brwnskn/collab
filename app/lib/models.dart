@@ -427,6 +427,7 @@ class Settings {
     ..colors = {for (final e in ((j['colors'] as Map?) ?? {}).entries) e.key as String: (e.value as num).toInt()}
     ..models = ((j['models'] as Map?) ?? {}).cast<String, String>()
     ..gone = ((j['gone'] as List?) ?? const []).cast<String>().toSet()
+    ..goneAt = ((j['goneAt'] as Map?) ?? {}).cast<String, String>()
     ..team = ((j['team'] as List?) ?? const ['gpt-oss', 'gemini-flash', 'mistral-small']).cast<String>()
     ..paymentNoticeSeen = j['paymentNoticeSeen'] ?? false
     ..voiceNoticeSeen = j['voiceNoticeSeen'] ?? false
@@ -492,6 +493,9 @@ class Settings {
   /// AIs that their company no longer offers. The list says so until one of them answers again.
   Set<String> gone = {};
 
+  /// When each of them was last found to be gone.
+  Map<String, String> goneAt = {};
+
   /// True once the setup is done and an AI has really answered.
   bool setUp = false;
 
@@ -541,6 +545,7 @@ class Settings {
         'colors': colors,
         'models': models,
         'gone': gone.toList(),
+        'goneAt': goneAt,
         'team': team,
         'paymentNoticeSeen': paymentNoticeSeen,
         'voiceNoticeSeen': voiceNoticeSeen,

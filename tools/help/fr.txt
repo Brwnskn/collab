@@ -468,7 +468,7 @@ Restaurer les achats : rétablit une formule que tu as déjà payée dans la bou
 4. Installe les dernières mises à jour.
 Une carte mémoire ajoute de la place pour les fichiers, mais pas de mémoire vive.
 ## Une IA ne répond pas
-Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé. Si le message dit qu’une IA est introuvable, son entreprise ne la propose plus. Choisis-en alors une autre.
+Lis le court message à sa place. Il dit si l’IA a atteint une limite, est injoignable ou n’a pas accepté ta clé. Les autres IA continuent. Tu peux attendre, choisir une autre IA ou utiliser ta propre clé. Si le message dit qu’une IA est introuvable, son entreprise ne la propose plus. Choisis-en alors une autre. Elle disparaît d’elle-même de la liste. Si une IA ne donne pas de réponse claire, pose la question avec d’autres mots.
 ## L’e-mail avec le code n’arrive pas
 Vérifie l’orthographe de ton adresse, puis regarde dans les courriers indésirables. Attends une minute avant de demander un nouveau code. Seul le code le plus récent fonctionne.
 ## Ma clé n’est pas acceptée

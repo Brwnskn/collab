@@ -696,5 +696,6 @@
   "mailImapOff": "„Microsoft“ neatidaro tavo pašto dėžutės? Svetainėje outlook.com atidaryk Nustatymai, Paštas, Persiuntimas ir IMAP ir įjunk IMAP. Tada bandyk dar kartą.",
   "mailMicrosoftNo": "„Microsoft“ tavęs neprijungė. Prisijunk ten dar kartą.",
   "mailMicrosoftPrivate": "Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.",
-  "setupOne": "Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą."
+  "setupOne": "Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą.",
+  "problemUnclear": "{ai} nepateikė aiškaus atsakymo į šį klausimą. Užduok jį kitais žodžiais."
 }

@@ -469,7 +469,7 @@ Restaurar compras: recupera un plan que ya pagaste en la tienda.
 4. Instala las últimas actualizaciones.
 Una tarjeta de memoria da más sitio para archivos, pero no añade memoria de trabajo.
 ## Una IA no responde
-Lee el mensaje corto que aparece en su lugar. Dice si la IA llegó a un límite, si no se puede contactar con ella o si no aceptó tu clave. Las demás IA siguen adelante. Puedes esperar, elegir otra IA o usar tu propia clave. Si dice que no se encuentra una IA, su empresa ya no la ofrece. Elige entonces otra.
+Lee el mensaje corto que aparece en su lugar. Dice si la IA llegó a un límite, si no se puede contactar con ella o si no aceptó tu clave. Las demás IA siguen adelante. Puedes esperar, elegir otra IA o usar tu propia clave. Si dice que no se encuentra una IA, su empresa ya no la ofrece. Elige entonces otra. Desaparece sola de la lista. Si una IA no da una respuesta clara, haz la pregunta con otras palabras.
 ## El correo con el código no llega
 Comprueba que tu correo esté bien escrito y luego mira en la carpeta de correo no deseado. Espera un minuto antes de pedir un código nuevo. Solo sirve el código más reciente.
 ## No se acepta mi clave

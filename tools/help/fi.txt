@@ -469,7 +469,7 @@ Palauta ostokset: palauttaa tilauksen, jonka olet jo maksanut kaupassa.
 4. Asenna uusimmat päivitykset.
 Muistikortti antaa lisää tilaa tiedostoille, mutta se ei lisää työmuistia.
 ## Tekoäly ei vastaa
-Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi. Jos viestissä sanotaan, ettei tekoälyä enää löydy, sen yritys ei enää tarjoa sitä. Valitse silloin toinen.
+Lue sen paikalla oleva lyhyt viesti. Se kertoo, onko tekoäly saavuttanut rajansa, eikö siihen saada yhteyttä vai eikö se hyväksynyt avaintasi. Muut tekoälyt jatkavat. Voit odottaa, valita toisen tekoälyn tai käyttää omaa avaintasi. Jos viestissä sanotaan, ettei tekoälyä enää löydy, sen yritys ei enää tarjoa sitä. Valitse silloin toinen. Se poistuu luettelosta itsestään. Jos tekoäly ei anna selvää vastausta, esitä kysymys toisin sanoin.
 ## Koodin sisältävä sähköposti ei tule
 Tarkista, että sähköpostiosoitteesi on kirjoitettu oikein, ja katso sitten roskapostikansiosta. Odota minuutti ennen kuin pyydät uuden koodin. Vain uusin koodi toimii.
 ## Avaintani ei hyväksytä

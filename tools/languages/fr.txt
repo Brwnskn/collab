@@ -731,3 +731,4 @@
 718|Microsoft ne t’a pas connecté. Connecte-toi là-bas à nouveau.
 719|Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.
 720|Une clé gratuite suffit pour commencer. Choisis une IA, suis les étapes, puis pose ta première question.
+721|{ai} n’a pas donné de réponse claire à cette question. Pose-la avec d’autres mots, s’il te plaît.

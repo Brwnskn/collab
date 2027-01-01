@@ -397,7 +397,7 @@ Future<void> showReplace(BuildContext context, Workspace w, String old) => showP
         bool free(AiInfo a) => !a.own || a.id == 'ollama' || w.isFree(a);
         final ready = [for (final a in allAis.followedBy(w.joined)) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
         // Free ones come first.
-        final here = ready.where((a) => !w.settings.gone.contains(a.id));
+        final here = ready.where((a) => !w.isGone(a.id));
         // One that can't be found any more is not offered instead.
         final others = [...here.where(free), ...here.where((a) => !free(a))];
         return Gap(space: 4, [

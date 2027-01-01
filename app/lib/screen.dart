@@ -1917,7 +1917,7 @@ class _MainScreenState extends State<MainScreen> {
                       child: inked(context, color, TextButton(key: const Key('checkAgain'), onPressed: w.busy ? null : () => w.checkAgain(c, m), child: Text(t.checkAgain))),
                     ),
                   // Another AI takes over only when the user says so.
-                  if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open', 'gone'}.contains(p))
+                  if (!alone && c.seats.any((s) => s.ai == m.who) && const {'limit', 'offline', 'failed', 'no_credit', 'bad_key', 'needs_key', 'not_open', 'gone', 'unclear'}.contains(p))
                     Align(
                       alignment: AlignmentDirectional.centerStart,
                       child: inked(context, color, TextButton(key: Key('offerReplace-${m.who}'), onPressed: w.busy ? null : () => showReplace(this.context, w, m.who), child: Text(t.replace))),

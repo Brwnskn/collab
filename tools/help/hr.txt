@@ -469,7 +469,7 @@ Vrati kupnje: vraća paket koji si već platio u trgovini.
 4. Instaliraj najnovija ažuriranja.
 Memorijska kartica daje više mjesta za datoteke, ali ne dodaje radnu memoriju.
 ## AI ne odgovara
-Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ. Ako piše da se AI više ne može pronaći, njezina je tvrtka više ne nudi. Tada odaberi drugu.
+Pročitaj kratku poruku na njezinu mjestu. Kaže je li AI dosegnula ograničenje, nije li dostupna ili nije prihvatila tvoj ključ. Ostale AI nastavljaju. Možeš pričekati, odabrati drugu AI ili upotrijebiti vlastiti ključ. Ako piše da se AI više ne može pronaći, njezina je tvrtka više ne nudi. Tada odaberi drugu. S popisa nestaje sama. Ako AI ne da jasan odgovor, postavi pitanje drugim riječima.
 ## E-poruka s kodom ne stiže
 Provjeri je li tvoja e-pošta točno napisana, a zatim pogledaj u mapu s neželjenom poštom. Pričekaj minutu prije nego što zatražiš novi kod. Radi samo najnoviji kod.
 ## Moj ključ nije prihvaćen

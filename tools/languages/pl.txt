@@ -713,3 +713,4 @@
 718|Microsoft cię nie zalogował. Zaloguj się tam ponownie.
 719|W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.
 720|Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.
+721|{ai} nie daje jasnej odpowiedzi na to pytanie. Zadaj je innymi słowami.

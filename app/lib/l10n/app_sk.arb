@@ -696,5 +696,6 @@
   "mailImapOff": "Microsoft neotvára tvoju schránku? Na outlook.com otvor Nastavenia, Pošta, Preposielanie a IMAP a zapni IMAP. Potom to skús znova.",
   "mailMicrosoftNo": "Microsoft ťa neprihlásil. Prihlás sa tam, prosím, znova.",
   "mailMicrosoftPrivate": "Pri Microsofte sa prihlasuješ na jeho vlastnej stránke a CollabRater tvoje heslo nikdy nevidí.",
-  "setupOne": "Na začiatok stačí jeden kľúč zadarmo. Vyber si AI, postupuj podľa krokov a potom polož svoju prvú otázku."
+  "setupOne": "Na začiatok stačí jeden kľúč zadarmo. Vyber si AI, postupuj podľa krokov a potom polož svoju prvú otázku.",
+  "problemUnclear": "{ai} na túto otázku nedala jasnú odpoveď. Polož ju, prosím, inými slovami."
 }

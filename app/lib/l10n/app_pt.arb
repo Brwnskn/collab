@@ -696,5 +696,6 @@
   "mailImapOff": "A Microsoft não abre a tua caixa de correio? Em outlook.com, abre Definições, Correio, Reencaminhamento e IMAP, e ativa o IMAP. Depois tenta de novo.",
   "mailMicrosoftNo": "A Microsoft não iniciou a tua sessão. Inicia sessão lá outra vez.",
   "mailMicrosoftPrivate": "Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.",
-  "setupOne": "Uma chave grátis chega para começar. Escolhe uma IA, segue os passos e depois faz a tua primeira pergunta."
+  "setupOne": "Uma chave grátis chega para começar. Escolhe uma IA, segue os passos e depois faz a tua primeira pergunta.",
+  "problemUnclear": "{ai} não deu uma resposta clara a esta pergunta. Faz a pergunta por outras palavras."
 }

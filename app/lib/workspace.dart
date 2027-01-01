@@ -319,13 +319,13 @@ class Workspace extends ChangeNotifier {
 
   /// AIs that still wait in the field.
   List<AiInfo> get inField => [
-        if (needsKeys) for (final a in [...freeKey, ...ownKey]) if (!hasKey(a.id)) a,
-        for (final a in fieldAis) if (!hasKey(a.id)) a,
+        if (needsKeys) for (final a in [...freeKey, ...ownKey]) if (!hasKey(a.id) && !isGone(a.id)) a,
+        for (final a in fieldAis) if (!hasKey(a.id) && !isGone(a.id)) a,
         for (final a in ownAis) if (!hasKey(a.id)) a.info,
       ];
   /// One list of the AIs that can still join: the free ones, or the paid ones. Sorted by region, and no AI is on both.
   Map<AiRegion, List<AiInfo>> byRegion({required bool free, bool all = false}) {
-    final from = {for (final a in [...inField, if (all) ...freeKey, if (all) ...ownKey, if (all) ...joined]) a.id: a}.values;
+    final from = {for (final a in [...inField, if (all) ...freeKey, if (all) ...ownKey, if (all) ...joined]) if (!isGone(a.id)) a.id: a}.values;
     return {
       for (final area in AiRegion.values)
         if (from.any((a) => areaOf(a) == area && isFree(a) == free)) area: [for (final a in from) if (areaOf(a) == area && isFree(a) == free) a],
@@ -475,9 +475,21 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 
-  /// The list of AIs says when one can't be found any more.
+  /// An AI that its company no longer offers leaves the list by itself, and no new chat begins with it.
   void _isGone(String ai, bool gone) {
-    if (gone ? settings.gone.add(ai) : settings.gone.remove(ai)) changed();
+    if (gone) {
+      settings.goneAt[ai] = _clock().toIso8601String();
+    } else {
+      settings.goneAt.remove(ai);
+    }
+    if ((gone ? settings.gone.add(ai) : settings.gone.remove(ai)) || gone) changed();
+  }
+
+  /// True while it stays off the list. After 30 days it may show itself again, in case the company has brought it back.
+  bool isGone(String ai) {
+    if (!settings.gone.contains(ai)) return false;
+    final since = DateTime.tryParse(settings.goneAt[ai] ?? '');
+    return since == null || _clock().difference(since) < const Duration(days: 30);
   }
 
   /// Asks the company what it has now. True when that gives another model than the [old] one.
@@ -576,7 +588,7 @@ class Workspace extends ChangeNotifier {
   // --- Chats ---
 
   List<String> _defaultTeam() {
-    final team = [for (final a in settings.team) if (usable(a)) a].take(seatLimit).toList();
+    final team = [for (final a in settings.team) if (usable(a) && !isGone(a)) a].take(seatLimit).toList();
     for (final a in builtIn) {
       if (team.length >= seatLimit) break;
       if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
@@ -1617,7 +1629,7 @@ class Workspace extends ChangeNotifier {
       }
       final (words, proposals) = readProposals(reply.text, ai);
       if (words.isEmpty && proposals.isEmpty) {
-        if (!_stopped) throw const AiProblem('failed');
+        if (!_stopped) throw const AiProblem('unclear');
         return;
       }
       if (spoken && early.checks) {

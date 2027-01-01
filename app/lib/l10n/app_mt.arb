@@ -696,5 +696,6 @@
   "mailImapOff": "Microsoft mhix tiftaħ il-kaxxa tal-posta tiegħek? Fuq outlook.com, iftaħ Settings, Mail, Forwarding u IMAP, u ixgħel IMAP. Imbagħad erġa’ pprova.",
   "mailMicrosoftNo": "Microsoft ma daħħlitekx. Jekk jogħġbok erġa’ idħol hemm.",
   "mailMicrosoftPrivate": "B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.",
-  "setupOne": "Ċavetta waħda b’xejn hija biżżejjed biex tibda. Agħżel IA, segwi l-passi, imbagħad staqsi l-ewwel mistoqsija tiegħek."
+  "setupOne": "Ċavetta waħda b’xejn hija biżżejjed biex tibda. Agħżel IA, segwi l-passi, imbagħad staqsi l-ewwel mistoqsija tiegħek.",
+  "problemUnclear": "{ai} ma tatx risposta ċara għal din il-mistoqsija. Jekk jogħġbok staqsiha bi kliem ieħor."
 }

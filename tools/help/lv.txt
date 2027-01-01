@@ -469,7 +469,7 @@ Atjaunot pirkumus: atgriež plānu, par ko veikalā jau esi samaksājis.
 4. Instalē jaunākos atjauninājumus.
 Atmiņas karte dod vairāk vietas failiem, bet nepalielina darba atmiņu.
 ## MI neatbild
-Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu. Ja tur rakstīts, ka MI vairs nav atrodams, tā uzņēmums to vairs nepiedāvā. Tad izvēlies citu.
+Izlasi īso ziņojumu tā vietā. Tas pasaka, vai MI ir sasniedzis savu robežu, nav sasniedzams vai nepieņēma tavu atslēgu. Pārējie MI turpina. Vari pagaidīt, izvēlēties citu MI vai izmantot savu atslēgu. Ja tur rakstīts, ka MI vairs nav atrodams, tā uzņēmums to vairs nepiedāvā. Tad izvēlies citu. No saraksta tas pazūd pats. Ja MI nesniedz skaidru atbildi, uzdod jautājumu citiem vārdiem.
 ## Neatnāk e-pasts ar kodu
 Pārbaudi, vai tavs e-pasts ir uzrakstīts pareizi, un tad ieskaties mēstuļu mapē. Pagaidi minūti, pirms prasi jaunu kodu. Darbojas tikai pats jaunākais kods.
 ## Mana atslēga netiek pieņemta

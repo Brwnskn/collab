@@ -469,7 +469,7 @@ Obnovi nakupe: vrne paket, ki si ga v trgovini že plačal.
 4. Namesti najnovejše posodobitve.
 Pomnilniška kartica da več prostora za datoteke, ne doda pa delovnega pomnilnika.
 ## UI ne odgovarja
-Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ. Če piše, da UI ni več mogoče najti, je njeno podjetje ne ponuja več. Takrat izberi drugo.
+Preberi kratko sporočilo na njenem mestu. Pove, ali je UI dosegla omejitev, ni dosegljiva ali ni sprejela tvojega ključa. Druge UI nadaljujejo. Lahko počakaš, izbereš drugo UI ali uporabiš svoj ključ. Če piše, da UI ni več mogoče najti, je njeno podjetje ne ponuja več. Takrat izberi drugo. S seznama izgine sama. Če UI ne da jasnega odgovora, postavi vprašanje z drugimi besedami.
 ## E-sporočilo s kodo ne pride
 Preveri, ali je tvoj e-naslov pravilno napisan, nato poglej v mapo z neželeno pošto. Počakaj minuto, preden zahtevaš novo kodo. Deluje samo najnovejša koda.
 ## Moj ključ ni sprejet

@@ -1246,5 +1246,13 @@
   "mailImapOff": "Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.",
   "mailMicrosoftNo": "Microsoft did not sign you in. Please sign in there again.",
   "mailMicrosoftPrivate": "With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.",
-  "setupOne": "One free key is enough to start. Pick an AI, follow the steps, then ask your first question."
+  "setupOne": "One free key is enough to start. Pick an AI, follow the steps, then ask your first question.",
+  "problemUnclear": "{ai} gave no clear answer to this question. Please ask it in other words.",
+  "@problemUnclear": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  }
 }

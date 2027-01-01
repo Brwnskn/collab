@@ -71,7 +71,6 @@ const services = {
   'publicai': Service('Public AI', 'api.publicai.co', '/v1', 'https://platform.publicai.co'),
   // From the company's own papers, not yet tried from here.
   'maritaca': Service('Maritaca AI', 'chat.maritaca.ai', '/api', 'https://plataforma.maritaca.ai'),
-  'ai21': Service('AI21 Labs', 'api.ai21.com', '/studio/v1', 'https://studio.ai21.com/account/api-key'),
   'moonshot': Service('Moonshot AI', 'api.moonshot.ai', '/v1', 'https://platform.moonshot.ai/console/api-keys'),
   'minimax': Service('MiniMax', 'api.minimax.io', '/v1', 'https://platform.minimax.io'),
   'stepfun': Service('StepFun', 'api.stepfun.ai', '/v1', 'https://platform.stepfun.ai'),
@@ -121,7 +120,6 @@ const fieldAis = [
   AiInfo('trinity', 'Trinity', 'Arcee AI', {Good.general}, own: true, from: 'arcee', area: AiRegion.northAmerica),
   AiInfo('laguna', 'Laguna', 'Poolside', {Good.coding}, own: true, from: 'poolside', area: AiRegion.northAmerica),
   AiInfo('bielik', 'Bielik', 'SpeakLeash', {Good.languages}, own: true, from: 'publicai', area: AiRegion.europe),
-  AiInfo('jamba', 'Jamba', 'AI21 Labs', {Good.general, Good.writing}, own: true, from: 'ai21', area: AiRegion.middleEast),
   AiInfo('sabia', 'Sabiá', 'Maritaca AI', {Good.languages, Good.general}, own: true, from: 'maritaca', area: AiRegion.southAmerica),
   AiInfo('granite', 'Granite', 'IBM', {Good.general, Good.coding}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
   AiInfo('inkling', 'Inkling', 'Thinking Machines', {Good.general, Good.writing}, own: true, from: 'openrouter', area: AiRegion.northAmerica),
@@ -164,7 +162,7 @@ const _models = {
   'nemotron': r'^nvidia/nemotron.*:free$', 'gemma': r'^google/gemma.*:free$', 'intellect': r'^prime-intellect/.*:free$',
   'lfm': r'^liquid/.*:free$', 'flint': r'recursive/flint.*:free$', 'particle': r'^particle-ai/.*:free$', 'cohere': r'^command', 'grok': r'^grok-(?!.*(image|video|imagine))',
   'meta-ai': r'^meta/muse', 'llama': r'^meta-llama/', 'nova': r'^amazon/nova', 'ergo': r'^amazon/ergo-[\d.]+$', 'beam': r'^reflection/beam', 'savant': r'^subquadratic/', 'glimpse': r'^elorian/', 'bonsai': r'^prism-ml/', 'ripple': r'^ricursiveai/',
-  'mercury': r'^mercury-\d', 'trinity': r'trinity', 'laguna': r'laguna', 'bielik': r'(?i)bielik', 'jamba': r'^jamba', 'sabia': r'^(sabia|s\d)', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
+  'mercury': r'^mercury-\d', 'trinity': r'trinity', 'laguna': r'laguna', 'bielik': r'(?i)bielik', 'sabia': r'^(sabia|s\d)', 'granite': r'^ibm-granite/', 'inkling': r'^thinkingmachines/',
   'reka': r'^rekaai/', 'palmyra': r'^writer/', 'glm': r'z-ai/glm.*:free$', 'deepseek': r'^deepseek', 'qwen': r'^qwen/',
   'kimi': r'^(kimi|moonshot)', 'minimax': r'(?i)^minimax-m', 'step': r'^step-(?!.*(audio|tts|asr|image))', 'mimo': r'^mimo-(?!.*(tts|asr))', 'hunyuan': r'^tencent/hy\d', 'ernie': r'^baidu/ernie',
   'doubao': r'^bytedance-seed/', 'ling': r'^inclusionai/ling-', 'solar': r'^solar(?!.*embedding)', 'motif': r'^motif-technologies/', 'midm': r'^kt/', 'sakana': r'^(fugu|sakana)',
@@ -260,7 +258,7 @@ class AiPart {
   final int? outTokens;
 }
 
-/// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, gone, stopped, failed
+/// names: bad_key, bad_address, needs_key, limit, declined, cannot_read, offline, no_credit, gone, unclear, stopped, failed
 class AiProblem implements Exception {
   const AiProblem(this.name, {this.wait, bool? passing}) : _passing = passing;
   final String name;
@@ -393,10 +391,10 @@ abstract class KeyedAi extends Ai {
       } on AiProblem {
         rethrow;
       } on FormatException {
-        // The answer came, but it is damaged. That is not the connection's fault.
-        throw const AiProblem('failed');
+        // The answer came, but nobody can read it. That is not the connection's fault.
+        throw const AiProblem('unclear');
       } on TypeError {
-        throw const AiProblem('failed');
+        throw const AiProblem('unclear');
       } catch (_) {
         throw const AiProblem('offline');
       }
@@ -439,7 +437,9 @@ abstract class KeyedAi extends Ai {
 
   /// True when the company says that it has no such AI, or no longer. A page that is missing for another reason is not enough.
   static bool _isGone(int status, String lower) {
-    if (!const {400, 404, 410}.contains(status)) return false;
+    // 410 means just that: it was here, and it will not come back.
+    if (status == 410) return true;
+    if (!const {400, 404}.contains(status)) return false;
     // OpenRouter says this about the user's own privacy settings, or about web search. The AI itself is still there.
     if (lower.contains('data policy') || lower.contains('privacy') || lower.contains('endpoints found that support')) return false;
     if (lower.contains('model_not_found') || lower.contains('model_decommissioned') || lower.contains('no endpoints found') || lower.contains('is not a valid model')) return true;

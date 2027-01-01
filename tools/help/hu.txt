@@ -469,7 +469,7 @@ Vásárlások visszaállítása: visszahozza a csomagot, amelyet az áruházban 
 4. Telepítsd a legújabb frissítéseket.
 A memóriakártya több helyet ad a fájloknak, de nem növeli a működéshez használt memóriát.
 ## Egy MI nem válaszol
-Olvasd el a helyén látható rövid üzenetet. Megmondja, hogy az MI elérte a korlátját, nem érhető el, vagy nem fogadta el a kulcsodat. A többi MI folytatja. Várhatsz, választhatsz másik MI-t, vagy használhatsz saját kulcsot. Ha azt írja, hogy egy MI már nem található, a cége már nem kínálja. Akkor válassz másikat.
+Olvasd el a helyén látható rövid üzenetet. Megmondja, hogy az MI elérte a korlátját, nem érhető el, vagy nem fogadta el a kulcsodat. A többi MI folytatja. Várhatsz, választhatsz másik MI-t, vagy használhatsz saját kulcsot. Ha azt írja, hogy egy MI már nem található, a cége már nem kínálja. Akkor válassz másikat. A listáról magától eltűnik. Ha egy MI nem ad egyértelmű választ, tedd fel a kérdést más szavakkal.
 ## Nem érkezik meg a kódot tartalmazó e-mail
 Ellenőrizd, hogy helyesen írtad-e be az e-mail-címedet, aztán nézd meg a levélszemét mappát. Várj egy percet, mielőtt új kódot kérsz. Csak a legújabb kód működik.
 ## Nem fogadja el a kulcsomat

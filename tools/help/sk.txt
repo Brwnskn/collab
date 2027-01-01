@@ -469,7 +469,7 @@ Obnoviť nákupy: vráti plán, ktorý si už v obchode zaplatil.
 4. Nainštaluj najnovšie aktualizácie.
 Pamäťová karta pridá miesto pre súbory, ale nepridá pracovnú pamäť.
 ## AI neodpovedá
-Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč. Ak správa hovorí, že AI už nemožno nájsť, jej firma ju už neponúka. Vtedy vyber inú.
+Prečítaj si krátku správu na jej mieste. Hovorí, či AI dosiahla limit, nedá sa k nej pripojiť, alebo neprijala tvoj kľúč. Ostatné AI pokračujú. Môžeš počkať, vybrať inú AI alebo použiť vlastný kľúč. Ak správa hovorí, že AI už nemožno nájsť, jej firma ju už neponúka. Vtedy vyber inú. Zo zoznamu zmizne sama. Ak AI nedá jasnú odpoveď, polož otázku inými slovami.
 ## E-mail s kódom neprišiel
 Skontroluj, či je tvoj e-mail napísaný správne, a potom sa pozri do priečinka so spamom. Skôr než požiadaš o nový kód, počkaj minútu. Funguje iba najnovší kód.
 ## Môj kľúč nie je prijatý

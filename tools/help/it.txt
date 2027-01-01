@@ -469,7 +469,7 @@ Ripristina acquisti: ripristina un piano che hai già pagato nello store.
 4. Installa gli ultimi aggiornamenti.
 Una scheda di memoria aggiunge spazio per i file, ma non aggiunge memoria di lavoro.
 ## Un’IA non risponde
-Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave. Se dice che un’IA non si trova più, la sua azienda non la offre più. In quel caso scegline un’altra.
+Leggi il breve messaggio al suo posto. Dice se l’IA ha raggiunto un limite, se non è raggiungibile o se non ha accettato la tua chiave. Le altre IA vanno avanti. Puoi aspettare, scegliere un’altra IA o usare la tua chiave. Se dice che un’IA non si trova più, la sua azienda non la offre più. In quel caso scegline un’altra. Sparisce da sola dall’elenco. Se un’IA non dà una risposta chiara, fai la domanda con altre parole.
 ## L’email con il codice non arriva
 Controlla di aver scritto bene la tua email, poi guarda nella cartella dello spam. Aspetta un minuto prima di chiedere un nuovo codice. Funziona solo il codice più recente.
 ## La mia chiave non viene accettata

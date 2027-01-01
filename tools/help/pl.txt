@@ -469,7 +469,7 @@ Przywróć zakupy: przywraca plan, za który już zapłacono w sklepie.
 4. Zainstaluj najnowsze aktualizacje.
 Karta pamięci daje więcej miejsca na pliki, ale nie zwiększa pamięci roboczej.
 ## AI nie odpowiada
-Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza. Jeśli komunikat mówi, że nie można znaleźć AI, jej firma już jej nie oferuje. Wybierz wtedy inną.
+Przeczytaj krótki komunikat w jej miejscu. Mówi, czy AI osiągnęła limit, czy nie można się z nią połączyć, czy nie przyjęła twojego klucza. Inne AI pracują dalej. Możesz poczekać, wybrać inną AI lub użyć własnego klucza. Jeśli komunikat mówi, że nie można znaleźć AI, jej firma już jej nie oferuje. Wybierz wtedy inną. Z listy znika sama. Jeśli AI nie da jasnej odpowiedzi, zadaj pytanie innymi słowami.
 ## E-mail z kodem nie przychodzi
 Sprawdź, czy twój e-mail jest dobrze wpisany, a potem zajrzyj do folderu ze spamem. Poczekaj minutę, zanim poprosisz o nowy kod. Działa tylko najnowszy kod.
 ## Mój klucz nie jest przyjmowany

@@ -632,6 +632,7 @@ void main() {
         (400, '{"error":{"message":"some/ai is not a valid model ID","code":400}}'),
         (404, '{"error":{"code":404,"message":"models/gemini-1 is not found for API version v1beta","status":"NOT_FOUND"}}'),
         (404, '{"type":"error","error":{"type":"not_found_error","message":"model: claude-1"}}'),
+        (410, '{"detail":"This API has been retired"}'),
       ]) {
         expect(said(status, body), 'gone', reason: body);
       }
@@ -1524,7 +1525,7 @@ void main() {
         await w.send('Hello');
         final last = w.current!.messages.last;
         expect(last.who, 'gpt-oss', reason: what);
-        expect(last.problem, 'failed', reason: what);
+        expect(last.problem, 'unclear', reason: what);
         expect(tries, 1, reason: what);
         expect(w.busy, isFalse, reason: what);
       }
@@ -1538,7 +1539,7 @@ void main() {
             Stream.fromIterable([utf8.encode('data: {"choices":[{"delta":{"content":"Half an ans"}}]}\n\n'), utf8.encode('data: {oops\n\n')]), 200);
       });
       await w.send('Hello');
-      expect(w.current!.messages.last.problem, 'failed');
+      expect(w.current!.messages.last.problem, 'unclear');
       expect(tries, 1);
     });
 
@@ -2582,6 +2583,32 @@ void main() {
       expect((w.current!.messages.last.problem, w.current!.messages.last.text), (null, 'Hello'));
       expect(w.settings.gone, isEmpty);
       expect(w.modelOf('grok'), 'grok-new-mini');
+    });
+
+    test('an AI that is gone leaves the list by itself, and no new chat begins with it', () async {
+      const lost = '{"error":{"message":"The model does not exist","code":"model_not_found"}}';
+      var now = DateTime(2027);
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero, clock: () => now,
+          makeClient: () => MockClient((r) async => r.method == 'GET' ? http.Response('{"data":[{"id":"sabiazinho-4"}]}', 200) : http.Response(lost, 404)));
+      await w.open();
+      addTearDown(w.dispose);
+      Set<String> listed() => {for (final free in [true, false]) for (final all in [true, false]) for (final l in w.byRegion(free: free, all: all).values) for (final a in l) a.id};
+      expect(listed(), contains('sabia'));
+      await w.addKey('sabia', 'k');
+      w.settings.team = ['sabia'];
+      w.current!.seats = [Seat('sabia')];
+      w.settings.watchdog = false;
+      await w.send('Hi');
+      expect(w.isGone('sabia'), isTrue);
+      expect(listed(), isNot(contains('sabia')));
+      expect(listed(), contains('grok'), reason: 'the others stay');
+      expect(w.newChat(temporary: true).seats.map((s) => s.ai), isNot(contains('sabia')));
+      final later = Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast());
+      expect((later.gone.single, later.goneAt.keys.single), ('sabia', 'sabia'), reason: 'it stays away when the app is opened again');
+      // The company may bring it back, so a month later it can be tried again.
+      now = now.add(const Duration(days: 31));
+      expect(listed(), contains('sabia'));
+      expect({for (final a in everyAi) a.id}, isNot(contains('jamba')), reason: 'its company has closed it');
     });
 
     test('an AI without credit says so when its key is added, not at the table', () async {

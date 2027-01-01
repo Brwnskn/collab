@@ -247,7 +247,6 @@ class _FieldState extends State<_Field> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(a.name == a.maker ? a.name : '${a.name} · ${a.maker}', style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
-                if (w.settings.gone.contains(a.id)) Text(t.problemGone(a.name), key: Key('gone-${a.id}'), style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
                 Text(t.goodFor(a.good.map((g) => goodWord(t, g)).join(', ')), style: TextStyle(color: ink, fontSize: 13)),
                 if (canSearch(a.id) && a.id != 'gemini') Text(t.canSearch, style: TextStyle(color: ink, fontSize: 13)),
               ]),

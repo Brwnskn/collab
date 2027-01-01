@@ -696,5 +696,6 @@
   "mailImapOff": "Microsoftが受信トレイを開きませんか？ outlook.comで、設定、メール、転送とIMAPを開き、IMAPをオンにしてください。その後、もう一度お試しください。",
   "mailMicrosoftNo": "Microsoftでサインインできませんでした。もう一度そちらでサインインしてください。",
   "mailMicrosoftPrivate": "Microsoftの場合は、Microsoft自身のページでサインインするため、CollabRaterがあなたのパスワードを見ることはありません。",
-  "setupOne": "始めるには無料のキーが一つあれば十分です。AIを選び、手順に従ってから、最初の質問をしてください。"
+  "setupOne": "始めるには無料のキーが一つあれば十分です。AIを選び、手順に従ってから、最初の質問をしてください。",
+  "problemUnclear": "{ai} はこの質問にはっきりした答えを返しませんでした。別の言い方で質問してください。"
 }

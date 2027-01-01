@@ -713,3 +713,4 @@
 718|Microsoft loggade inte in dig. Logga in där igen.
 719|Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.
 720|En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.
+721|{ai} gav inget tydligt svar på den här frågan. Ställ den med andra ord.

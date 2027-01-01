@@ -469,7 +469,7 @@ Logga ut överallt: loggar ut dig på alla dina enheter, till exempel om du tapp
 4. Installera de senaste uppdateringarna.
 Ett minneskort ger mer plats för filer, men ger inget extra arbetsminne.
 ## En AI svarar inte
-Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel. Står det att en AI inte går att hitta längre erbjuder företaget den inte mer. Välj då en annan.
+Läs det korta meddelandet på dess plats. Där står om AI:n har nått en gräns, inte går att nå eller inte godtog din nyckel. De andra AI:erna fortsätter. Du kan vänta, välja en annan AI eller använda din egen nyckel. Står det att en AI inte går att hitta längre erbjuder företaget den inte mer. Välj då en annan. Den försvinner själv från listan. Om en AI inte ger ett tydligt svar, ställ frågan med andra ord.
 ## E-posten med koden kommer inte
 Kontrollera att din e-postadress är rätt stavad och titta sedan i skräppostmappen. Vänta en minut innan du ber om en ny kod. Bara den senaste koden fungerar.
 ## Min nyckel godtas inte

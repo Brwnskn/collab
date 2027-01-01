@@ -469,7 +469,7 @@ Restaurează achizițiile: readuce un plan pe care l-ai plătit deja în magazin
 4. Instalează cele mai noi actualizări.
 Un card de memorie adaugă loc pentru fișiere, dar nu adaugă memorie de lucru.
 ## Un IA nu răspunde
-Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie. Dacă scrie că un IA nu mai poate fi găsit, compania lui nu îl mai oferă. Atunci alege altul.
+Citește mesajul scurt din locul lui. Spune dacă IA-ul a atins o limită, nu poate fi contactat sau nu ți-a acceptat cheia. Celelalte IA-uri merg mai departe. Poți aștepta, alege alt IA sau folosi propria ta cheie. Dacă scrie că un IA nu mai poate fi găsit, compania lui nu îl mai oferă. Atunci alege altul. Dispare singur din listă. Dacă un IA nu dă un răspuns clar, pune întrebarea cu alte cuvinte.
 ## Nu ajunge e-mailul cu codul
 Verifică dacă ți-ai scris corect adresa de e-mail, apoi uită-te în folderul de spam. Așteaptă un minut înainte să ceri un cod nou. Funcționează doar codul cel mai nou.
 ## Cheia mea nu este acceptată

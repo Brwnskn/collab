@@ -149,3 +149,10 @@ Runs 53063842321 (app, Linux and Mac) and 53063842293 (calls), each once, as Car
 - The whole app, used like a person would: 4 passed, 1 failed (F139).
 - Real AI companies, asked with a made-up key: all in the app's main list say that the key is wrong, as they should. Two others answer differently: Jamba's company says that the AI no longer exists, and Bielik's gives an answer the app does not understand.
 - One of the five was a mistake in the app (F135). The four others, and F139, were mistakes in the tests.
+
+## GitHub, Dec 31, 2026, version 02e9caa: PASSED
+Runs 53068214290 (app, Linux and Mac) and 53068214575 (calls), each once, as Carl approved.
+- App, Linux: 254 passed, 0 failed, 77 skipped. Mac: 252 passed, 0 failed, 79 skipped. Real voice and ear: 76 of 76.
+- Calls: 13 of 13, and both real calls. The whole app, used like a person would: 5 of 5.
+- Jamba and Bielik answered a made-up key with something the app could not read.
+- The Android build of this version (53075562944) was stopped after about 3 minutes, as Carl asked. Nothing came out of it.

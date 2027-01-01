@@ -469,7 +469,7 @@ Gendan køb: henter en plan tilbage, som du allerede har betalt i butikken.
 4. Installer de nyeste opdateringer.
 Et hukommelseskort giver mere plads til filer, men ikke mere arbejdshukommelse.
 ## En AI svarer ikke
-Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle. Står der, at en AI ikke kan findes mere, tilbyder firmaet den ikke længere. Vælg så en anden.
+Læs den korte besked på dens plads. Den siger, om AI’en har nået en grænse, ikke kan nås eller ikke godtog din nøgle. De andre AI’er fortsætter. Du kan vente, vælge en anden AI eller bruge din egen nøgle. Står der, at en AI ikke kan findes mere, tilbyder firmaet den ikke længere. Vælg så en anden. Den forsvinder selv fra listen. Giver en AI ikke et klart svar, så stil spørgsmålet med andre ord.
 ## E-mailen med koden kommer ikke
 Tjek, om din e-mail er stavet rigtigt, og se så i din spammappe. Vent et minut, før du beder om en ny kode. Kun den nyeste kode virker.
 ## Min nøgle bliver ikke godtaget

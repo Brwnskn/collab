@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- An AI that its company no longer offers leaves the list by itself. Jamba is out: AI21 closed it in August 2026. When an AI gives no clear answer, its box asks for the question in other words. Help says both, in 33 languages. NOT run yet.
 - After the GitHub run of 1407004: an empty list from a company is a broken answer and no longer means that the AI is gone. Five tests are corrected. NOT run again yet.
 - After the first GitHub run of 910ba5b: one name used twice in the app and one in a call test are changed, and a test looks for $2 in place of 50 cents. NOT run again yet.
 - All seven numbers and the $2 in one source tree. ChatGPT's repair lets 8 people into a call on a developer's own computer too. The last words about ads are gone, with a check for it. On Linux a microphone that is pulled out, or that stops giving sound (ChatGPT's repair), is told. NOT run in the app yet.

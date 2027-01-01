@@ -696,5 +696,6 @@
   "mailImapOff": "Microsoft non apre la tua casella? Su outlook.com apri Impostazioni, Posta, Inoltro e IMAP e attiva IMAP. Poi riprova.",
   "mailMicrosoftNo": "Microsoft non ti ha fatto accedere. Accedi di nuovo lì.",
   "mailMicrosoftPrivate": "Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.",
-  "setupOne": "Una chiave gratuita basta per iniziare. Scegli un’IA, segui i passaggi e poi fai la tua prima domanda."
+  "setupOne": "Una chiave gratuita basta per iniziare. Scegli un’IA, segui i passaggi e poi fai la tua prima domanda.",
+  "problemUnclear": "{ai} non ha dato una risposta chiara a questa domanda. Falla con altre parole, per favore."
 }
