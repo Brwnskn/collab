@@ -5,10 +5,9 @@ Testul este pentru adulți, de la 18 ani în sus. Copia ta este privată, așa c
 ## Instalează copia de test
 1. Pe Android 9 sau mai nou, deschide fișierul primit. Dacă Android întreabă, permite instalarea din această sursă. Pe Windows, dă clic dreapta pe fișier, alege extragerea tuturor fișierelor, deschide dosarul nou și pornește collabrater.exe.
 2. Android sau Windows te poate avertiza, pentru că o copie de test nu vine dintr-un magazin. Continuă numai dacă fișierul vine de la Carl.
-3. Deschide aplicația. Prima pagină arată un număr. Atinge „Copiază” și trimite-i numărul lui Carl.
-4. Lipește codul pe care ți-l trimite înapoi și atinge „Deschide CollabRater”. Codul merge numai pe acel dispozitiv și expiră într-o zi stabilită.
-5. Atinge „Creează cont”. În test nu se trimite niciun e-mail. Codul de 6 cifre apare pe ecran.
-6. Adaugă cel puțin o cheie, pentru că un IA nu poate răspunde fără ea. Alege unul la „IA-uri cu cheie gratuită”, iar aplicația îți arată cum s-o obții.
+3. Deschide aplicația. Prima pagină arată ultima zi în care funcționează această copie. Este la 60 de zile după crearea ei. După acea zi poți doar să îți salvezi munca ca fișiere.
+4. Atinge „Creează cont”. În test nu se trimite niciun e-mail. Codul de 6 cifre apare pe ecran. Contul pe care îl creezi aici rămâne pe acest dispozitiv. Nu te înscrie la CollabRater.
+5. Adaugă cel puțin o cheie, pentru că un IA nu poate răspunde fără ea. Alege unul la „IA-uri cu cheie gratuită”, iar aplicația îți arată cum s-o obții.
 ## Ce este real și ce este exercițiu
 Răspunsurile IA-urilor sunt reale. Dacă folosești o cheie cu plată, acea companie de IA îți poate cere bani. Pentru acest test ajunge o cheie gratuită.
 CollabRater nu încasează nicio plată în test, chiar dacă alegi planul plătit. Nu se trimit e-mailuri, iar raportările de conturi nu ajung nicăieri.

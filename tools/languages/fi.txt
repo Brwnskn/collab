@@ -714,3 +714,7 @@
 719|Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
 720|Yksi ilmainen avain riittää alkuun. Valitse tekoäly, seuraa vaiheita ja kysy sitten ensimmäinen kysymyksesi.
 721|{ai} ei antanut selvää vastausta tähän kysymykseen. Kysy se toisin sanoin.
+722|Tämän testikopion viimeinen päivä: {date}. Täällä luotu tili pysyy tällä laitteella. Se ei rekisteröi sinua CollabRaterin käyttäjäksi.
+723|Tämä testikopio ei enää toimi. Siihen ei voi enää tallentaa mitään.
+724|Voit muuttaa työsi tiedostoiksi, joita voit käyttää, esimerkiksi Word-tiedostoiksi.
+725|Tallenna työni tiedostoina

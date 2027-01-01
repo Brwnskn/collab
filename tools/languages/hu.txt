@@ -714,3 +714,7 @@
 719|A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
 720|Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed.
 721|{ai} nem adott egyértelmű választ erre a kérdésre. Kérlek, tedd fel más szavakkal.
+722|A tesztpéldány utolsó napja: {date} Az itt létrehozott fiók ezen az eszközön marad. Nem regisztrál téged a CollabRaterbe.
+723|Ez a tesztpéldány már nem működik. Már nem menthetsz benne semmit.
+724|A munkádat használható fájlokká alakíthatod, például Word-fájlokká.
+725|Munkám mentése fájlokként

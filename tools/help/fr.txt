@@ -5,10 +5,9 @@ Le test est réservé aux adultes de 18 ans ou plus. Ta copie est privée, alors
 ## Installer la copie de test
 1. Sur Android 9 ou plus récent, ouvre le fichier qu’on t’a envoyé. Si Android le demande, autorise l’installation depuis cette source. Sur Windows, fais un clic droit sur le fichier, choisis « Extraire tout », ouvre le nouveau dossier et lance collabrater.exe.
 2. Android ou Windows peut t’avertir, car une copie de test ne vient pas d’une boutique. Continue seulement si le fichier vient de Carl.
-3. Ouvre l’application. La première page affiche un numéro. Touche « Copier » et envoie le numéro à Carl.
-4. Colle le code qu’il te renvoie, puis touche « Ouvrir CollabRater ». Le code marche seulement sur cet appareil et s’arrête à une date fixée.
-5. Touche « Créer un compte ». Aucun e-mail n’est envoyé pendant le test. Le code à 6 chiffres s’affiche à l’écran.
-6. Ajoute au moins une clé, car une IA ne peut pas répondre sans clé. Choisis-en une sous « IA avec une clé gratuite », et l’application te montre comment l’obtenir.
+3. Ouvre l’application. La première page affiche le dernier jour où cette copie fonctionne, 60 jours après sa création. Après ce jour, tu peux seulement enregistrer ton travail en fichiers.
+4. Touche « Créer un compte ». Aucun e-mail n’est envoyé pendant le test. Le code à 6 chiffres s’affiche à l’écran. Le compte que tu crées ici reste sur cet appareil. Il ne t’inscrit pas à CollabRater.
+5. Ajoute au moins une clé, car une IA ne peut pas répondre sans clé. Choisis-en une sous « IA avec une clé gratuite », et l’application te montre comment l’obtenir.
 ## Ce qui est réel et ce qui est pour s’exercer
 Les réponses des IA sont réelles. Si tu utilises une clé payante, l’entreprise d’IA peut te facturer. Une clé gratuite suffit pour ce test.
 CollabRater ne prend aucun paiement pendant le test, même si tu choisis la formule payante. Aucun e-mail n’est envoyé, et les signalements de comptes ne vont nulle part.

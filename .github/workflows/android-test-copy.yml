@@ -79,9 +79,11 @@ jobs:
         run: |
           MADE=$(TZ=America/Chicago date '+%Y-%m-%d %H:%M')
           CODE=${GITHUB_SHA::7}
-          flutter build apk --release --target-platform android-x64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true
+          # Carl: a test copy works for 60 days, then it stops everywhere.
+          ENDS=$(TZ=America/Chicago date -d '+60 days' '+%Y-%m-%d')
+          flutter build apk --release --target-platform android-x64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true "--dart-define=TEST_ENDS=$ENDS"
           cp build/app/outputs/flutter-apk/app-release.apk /tmp/pretend.apk
-          flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true
+          flutter build apk --release --target-platform android-arm,android-arm64 --build-number=${{ github.run_number }} "--dart-define=MADE_ON=$MADE · $CODE" --dart-define=PRACTICE=true --dart-define=KEYS=true "--dart-define=TEST_ENDS=$ENDS"
           mkdir -p /tmp/finished
           cp build/app/outputs/flutter-apk/app-release.apk "/tmp/finished/CollabRater-Android-$(echo "$MADE" | tr ' ' '-' | tr -d ':')-$CODE.apk"
           sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK not found}}"

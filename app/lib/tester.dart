@@ -12,6 +12,9 @@ import 'store.dart';
 /// Set only when a copy for testers is built. Empty means there is no lock.
 const testerKey = String.fromEnvironment('TESTER_KEY');
 
+/// The last day a test copy works, as 2027-03-01. Carl, Dec 31, 2026: 60 days. The build sets it, and a finished app has none.
+const testEnds = String.fromEnvironment('TEST_ENDS');
+
 /// When this copy was made, and from which code. Carl had an old copy open and nobody could see that it was old.
 const madeOn = String.fromEnvironment('MADE_ON');
 
@@ -21,11 +24,15 @@ enum TesterStep { loading, locked, ended, open }
 /// The code is signed, and the app only holds the half of the key that checks it, so nobody can make
 /// a code from the app itself. Passed on to another phone, the copy shows another number and stays shut.
 class TesterLock extends ChangeNotifier {
-  TesterLock(this._store, {this.publicKey = testerKey, Future<String> Function()? deviceId, DateTime Function()? clock})
+  TesterLock(this._store, {this.publicKey = testerKey, this.ends = '', Future<String> Function()? deviceId, DateTime Function()? clock})
       : _deviceId = deviceId ?? phoneId,
         _clock = clock ?? DateTime.now;
   final Store _store;
   final String publicKey;
+
+  /// With a last day, the copy opens on any device without a code, and stops everywhere after that day.
+  final String ends;
+  bool get byDay => ends.isNotEmpty;
   final Future<String> Function() _deviceId;
   final DateTime Function() _clock;
 
@@ -42,8 +49,13 @@ class TesterLock extends ChangeNotifier {
   }
 
   Future<void> begin() async {
-    number = await numberFor(await _deviceId());
-    await _check(await _store.read('testerCode'));
+    if (byDay) {
+      lastDay = DateTime.tryParse(ends);
+      await _check(null, same: true);
+    } else {
+      number = await numberFor(await _deviceId());
+      await _check(await _store.read('testerCode'));
+    }
     _timer = Timer.periodic(const Duration(minutes: 10), (_) => unawaited(_check(null, same: true)));
   }
 
@@ -75,7 +87,7 @@ class TesterLock extends ChangeNotifier {
           ? DateTime(int.parse(code.substring(0, 4)), int.parse(code.substring(4, 6)), int.parse(code.substring(6, 8)))
           : null;
     }
-    if (lastDay == null) return _go(TesterStep.locked);
+    if (lastDay == null) return _go(byDay ? TesterStep.ended : TesterStep.locked);
     // Turning the phone's clock back does not win more days.
     var now = _clock();
     final seen = int.tryParse(await _store.read('testerSeen') ?? '') ?? 0;
@@ -99,8 +111,11 @@ class TesterLock extends ChangeNotifier {
 
 /// What a phone that is not approved shows, after the opening screen.
 class LockPage extends StatefulWidget {
-  const LockPage(this.lock, {super.key});
+  const LockPage(this.lock, {super.key, this.onSave});
   final TesterLock lock;
+
+  /// Turns the person's work into files they can use. Nothing when there is no work.
+  final Future<void> Function(BuildContext context)? onSave;
   @override
   State<LockPage> createState() => _LockPageState();
 }
@@ -108,6 +123,13 @@ class LockPage extends StatefulWidget {
 class _LockPageState extends State<LockPage> {
   final _code = TextEditingController();
   bool _wrong = false;
+  bool _saving = false;
+
+  Future<void> _save(BuildContext context) async {
+    setState(() => _saving = true);
+    await widget.onSave!(context);
+    if (mounted) setState(() => _saving = false);
+  }
 
   @override
   void dispose() {
@@ -146,31 +168,42 @@ class _LockPageState extends State<LockPage> {
                               ? t.testerEnded
                               : t.testerTitle,
                           style: style.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
-                      const SizedBox(height: 8),
-                      Text(t.testerBody),
-                      const SizedBox(height: 16),
-                      Row(children: [
-                        Expanded(child: SelectableText(lock.number, key: const Key('testerNumber'), style: style.headlineMedium?.copyWith(fontWeight: FontWeight.bold, letterSpacing: 2))),
-                        OutlinedButton(
-                            onPressed: () => Clipboard.setData(ClipboardData(text: lock.number)), child: Text(t.copy)),
-                      ]),
-                      const SizedBox(height: 16),
-                      TextField(
-                        key: const Key('testerCode'),
-                        controller: _code,
-                        minLines: 1,
-                        maxLines: 4,
-                        autocorrect: false,
-                        enableSuggestions: false,
-                        decoration: InputDecoration(
-                          border: const OutlineInputBorder(),
-                          labelText: t.testerPaste,
-                          errorText: _wrong ? t.testerWrong : null,
-                          errorMaxLines: 3,
+                      if (lock.byDay) ...[
+                        const SizedBox(height: 12),
+                        Text(t.endedOne),
+                        if (widget.onSave != null) ...[
+                          const SizedBox(height: 12),
+                          Text(t.endedTwo),
+                          const SizedBox(height: 16),
+                          Builder(builder: (context) => FilledButton(key: const Key('saveWork'), onPressed: _saving ? null : () => _save(context), child: Text(t.endedSave, textAlign: TextAlign.center))),
+                        ],
+                      ] else ...[
+                        const SizedBox(height: 8),
+                        Text(t.testerBody),
+                        const SizedBox(height: 16),
+                        Row(children: [
+                          Expanded(child: SelectableText(lock.number, key: const Key('testerNumber'), style: style.headlineMedium?.copyWith(fontWeight: FontWeight.bold, letterSpacing: 2))),
+                          OutlinedButton(
+                              onPressed: () => Clipboard.setData(ClipboardData(text: lock.number)), child: Text(t.copy)),
+                        ]),
+                        const SizedBox(height: 16),
+                        TextField(
+                          key: const Key('testerCode'),
+                          controller: _code,
+                          minLines: 1,
+                          maxLines: 4,
+                          autocorrect: false,
+                          enableSuggestions: false,
+                          decoration: InputDecoration(
+                            border: const OutlineInputBorder(),
+                            labelText: t.testerPaste,
+                            errorText: _wrong ? t.testerWrong : null,
+                            errorMaxLines: 3,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 12),
-                      FilledButton(key: const Key('testerOpen'), onPressed: _open, child: Text(t.testerOpen)),
+                        const SizedBox(height: 12),
+                        FilledButton(key: const Key('testerOpen'), onPressed: _open, child: Text(t.testerOpen)),
+                      ],
                     ]),
             ),
           ),

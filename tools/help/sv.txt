@@ -5,10 +5,9 @@ Testet är för vuxna som är 18 år eller äldre. Din kopia är privat, så ge 
 ## Installera testkopian
 1. På Android 9 eller nyare: Öppna filen du har fått. Om Android frågar, tillåt installation från den här källan. På Windows: Högerklicka på filen, välj att extrahera alla filer, öppna den nya mappen och kör collabrater.exe.
 2. Android eller Windows kan varna dig, eftersom en testkopia inte kommer från en butik. Fortsätt bara om filen kommer från Carl.
-3. Öppna appen. Den första sidan visar ett nummer. Tryck på ”Kopiera” och skicka numret till Carl.
-4. Klistra in koden som han skickar tillbaka och tryck på ”Öppna CollabRater”. Koden fungerar bara på den enheten och slutar gälla en bestämd dag.
-5. Tryck på ”Skapa konto”. Inga mejl skickas i testet. Den 6-siffriga koden visas på skärmen.
-6. Lägg till minst en nyckel, för en AI kan inte svara utan. Välj en under ”AI:er med gratisnyckel”, så visar appen hur du får nyckeln.
+3. Öppna appen. Den första sidan visar den sista dagen som den här kopian fungerar. Det är 60 dagar efter att den gjordes. Efter den dagen kan du bara spara ditt arbete som filer.
+4. Tryck på ”Skapa konto”. Inga mejl skickas i testet. Den 6-siffriga koden visas på skärmen. Kontot du skapar här stannar på den här enheten. Det registrerar dig inte hos CollabRater.
+5. Lägg till minst en nyckel, för en AI kan inte svara utan. Välj en under ”AI:er med gratisnyckel”, så visar appen hur du får nyckeln.
 ## Vad som är på riktigt och vad som är övning
 AI:ernas svar är på riktigt. Om du använder en betald nyckel kan AI-företaget ta betalt av dig. En gratisnyckel räcker för det här testet.
 CollabRater tar inte emot någon betalning i testet, även om du väljer det betalda abonnemanget. Inga mejl skickas, och anmälningar av konton skickas ingenstans.

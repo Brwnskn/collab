@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft ne t’a pas connecté. Connecte-toi là-bas à nouveau.",
   "mailMicrosoftPrivate": "Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.",
   "setupOne": "Une clé gratuite suffit pour commencer. Choisis une IA, suis les étapes, puis pose ta première question.",
-  "problemUnclear": "{ai} n’a pas donné de réponse claire à cette question. Pose-la avec d’autres mots, s’il te plaît."
+  "problemUnclear": "{ai} n’a pas donné de réponse claire à cette question. Pose-la avec d’autres mots, s’il te plaît.",
+  "testNote": "Cette copie de test fonctionne jusqu’au {date}. Le compte que tu crées ici reste sur cet appareil. Il ne t’inscrit pas à CollabRater.",
+  "endedOne": "Cette copie de test ne fonctionne plus. Tu ne peux plus rien y enregistrer.",
+  "endedTwo": "Tu peux transformer ton travail en fichiers utilisables, par exemple des fichiers Word.",
+  "endedSave": "Enregistrer mon travail en fichiers"
 }

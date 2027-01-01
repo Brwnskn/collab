@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft loggade inte in dig. Logga in där igen.",
   "mailMicrosoftPrivate": "Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.",
   "setupOne": "En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.",
-  "problemUnclear": "{ai} gav inget tydligt svar på den här frågan. Ställ den med andra ord."
+  "problemUnclear": "{ai} gav inget tydligt svar på den här frågan. Ställ den med andra ord.",
+  "testNote": "Den här testkopian fungerar till och med {date}. Kontot du skapar här stannar på den här enheten. Det registrerar dig inte hos CollabRater.",
+  "endedOne": "Den här testkopian fungerar inte längre. Du kan inte spara något i den längre.",
+  "endedTwo": "Du kan göra om ditt arbete till filer som du kan använda, till exempel Word-filer.",
+  "endedSave": "Spara mitt arbete som filer"
 }

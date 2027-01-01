@@ -58,13 +58,19 @@ Future<void> main() async {
       unawaited(workspace.pay?.catchUp());
     });
   }
+  final lock = testEnds.isNotEmpty ? TesterLock(store, ends: testEnds) : testerKey.isEmpty ? null : TesterLock(store);
+  // A test copy that has ended asks the AIs nothing more, so it can't cost the person anything.
+  void mayRun() => workspace.mayRun = session.step == session_steps.Step.account && (lock == null || lock.step == TesterStep.open);
+  lock?.addListener(() {
+    mayRun();
+    if (lock.step == TesterStep.ended) workspace.stop();
+  });
   // Another person on the same device never sees the chats of the one before.
   session.addListener(() {
-    workspace.mayRun = session.step == session_steps.Step.account;
+    mayRun();
     if (session.account?.email case final who?) unawaited(workspace.openFor(who));
   });
   final speech = Speech();
-  final lock = testerKey.isEmpty ? null : TesterLock(store);
   runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: openingTime, lock: lock));
   await Future.wait([session.begin(), workspace.open(), speech.begin(), if (lock != null) lock.begin()]);
 }

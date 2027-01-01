@@ -44,7 +44,7 @@ workflows:
           # Default remains a diagnostic practice build. Only intentionally opt
           # in to an owner-approved isolated server, never deploy from this job.
           mode=practice
-          defines=(--dart-define=PRACTICE=true)
+          defines=(--dart-define=PRACTICE=true "--dart-define=TEST_ENDS=$(python3 -c 'import datetime; print(datetime.date.today() + datetime.timedelta(days=60))')")
           if [ "${STAGING_BUILD:-false}" = true ]; then
             origin=$(python3 ../tools/staging_url.py "${SERVER_URL:-}") || exit 1
             # Do not make a staging artifact if checks failed. The earlier

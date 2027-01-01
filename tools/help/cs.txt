@@ -5,10 +5,9 @@ Test je pro dospělé od 18 let. Tvoje kopie je soukromá, proto ji nikomu nepř
 ## Instalace testovací kopie
 1. Na Androidu 9 nebo novějším otevři soubor, který ti přišel. Pokud se Android zeptá, povol instalaci z tohoto zdroje. Ve Windows klikni na soubor pravým tlačítkem, zvol extrahování všech souborů, otevři novou složku a spusť collabrater.exe.
 2. Android nebo Windows tě může varovat, protože testovací kopie není z obchodu. Pokračuj jen tehdy, když je soubor od Carla.
-3. Otevři aplikaci. První stránka ukazuje číslo. Klepni na „Kopírovat“ a pošli číslo Carlovi.
-4. Vlož kód, který ti pošle zpět, a klepni na „Otevřít CollabRater“. Kód funguje jen na tom zařízení a končí v určený den.
-5. Klepni na „Vytvořit účet“. V testu se neposílá žádný e-mail. 6místný kód se ukáže na obrazovce.
-6. Přidej alespoň jeden klíč, protože bez něj AI nemůže odpovědět. Vyber si v části „AI s klíčem zdarma“ a aplikace ti ukáže, jak ho získat.
+3. Otevři aplikaci. První stránka ukazuje poslední den, kdy tato kopie funguje. Je to 60 dní po jejím vytvoření. Po tomto dni už můžeš jen uložit svou práci jako soubory.
+4. Klepni na „Vytvořit účet“. V testu se neposílá žádný e-mail. 6místný kód se ukáže na obrazovce. Účet, který tu vytvoříš, zůstává v tomto zařízení. Neregistruje tě do CollabRateru.
+5. Přidej alespoň jeden klíč, protože bez něj AI nemůže odpovědět. Vyber si v části „AI s klíčem zdarma“ a aplikace ti ukáže, jak ho získat.
 ## Co je skutečné a co je jen nanečisto
 Odpovědi AI jsou skutečné. Pokud použiješ placený klíč, může ti ta společnost účtovat peníze. Na tento test stačí klíč zdarma.
 CollabRater v testu nepřijímá žádné platby, ani když zvolíš placený tarif. Neposílají se žádné e-maily a nahlášení účtů nikam nejdou.

@@ -5,10 +5,9 @@ Test on mõeldud täiskasvanutele, kes on vähemalt 18-aastased. Sinu koopia on 
 ## Paigalda proovikoopia
 1. Android 9 või uuem: ava sulle saadetud fail. Kui Android küsib, luba sellest allikast paigaldada. Windows: tee failil paremklõps, paki kõik failid lahti, ava uus kaust ja käivita collabrater.exe.
 2. Android või Windows võib sind hoiatada, sest proovikoopia ei tule poest. Jätka ainult siis, kui fail tuli Carlilt.
-3. Ava rakendus. Esimene leht näitab numbrit. Puuduta „Kopeeri“ ja saada number Carlile.
-4. Kleebi kood, mille ta tagasi saadab, ja puuduta „Ava CollabRater“. Kood töötab ainult selles seadmes ja aegub kindlal päeval.
-5. Puuduta „Loo konto“. Testis e-kirju ei saadeta. 6-kohaline kood on ekraanil.
-6. Lisa vähemalt üks võti, sest ilma selleta ei saa TI vastata. Vali üks jaotisest „Tasuta võtmega TI-d“ ja rakendus näitab, kuidas võti saada.
+3. Ava rakendus. Esimene leht näitab viimast päeva, mil see koopia töötab. See on 60 päeva pärast koopia tegemist. Pärast seda päeva saad ainult oma töö failidena salvestada.
+4. Puuduta „Loo konto“. Testis e-kirju ei saadeta. 6-kohaline kood on ekraanil. Siin loodud konto jääb sellesse seadmesse. See ei registreeri sind CollabRateri kasutajaks.
+5. Lisa vähemalt üks võti, sest ilma selleta ei saa TI vastata. Vali üks jaotisest „Tasuta võtmega TI-d“ ja rakendus näitab, kuidas võti saada.
 ## Mis on päris ja mis on harjutus
 TI-de vastused on päris. Kui kasutad tasulist võtit, võib see TI-ettevõte sinult raha võtta. Selle testi jaoks piisab tasuta võtmest.
 CollabRater ei võta testis vastu ühtegi makset, isegi kui valid tasulise paketi. E-kirju ei saadeta ja teated kontode kohta ei jõua kuhugi.

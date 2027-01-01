@@ -5,10 +5,9 @@ The test is for adults, 18 or older. Your copy is private, so please don’t pas
 ## Install the test copy
 1. On Android 9 or newer, open the file you were sent. If Android asks, allow installing from this source. On Windows, right-click the file, choose Extract All, open the new folder and run collabrater.exe.
 2. Android or Windows may warn you, because a test copy is not from a store. Go on only if the file came from Carl.
-3. Open the app. The first page shows a number. Tap Copy and send the number to Carl.
-4. Paste the code he sends back, then tap Open CollabRater. The code works on that device only, and ends on a set day.
-5. Tap Create account. No email is sent in the test. The 6-digit code shows on the screen.
-6. Add at least one key, because an AI can’t answer without one. Pick one under AIs with a free key, and the app shows you how to get it.
+3. Open the app. The first page shows the last day this copy works. That is 60 days after it was made. After that day you can only save your work as files.
+4. Tap Create account. No email is sent in the test. The 6-digit code shows on the screen. The account you make here stays on this device. It doesn’t sign you up for CollabRater.
+5. Add at least one key, because an AI can’t answer without one. Pick one under AIs with a free key, and the app shows you how to get it.
 ## What is real and what is practice
 The AIs’ answers are real. If you use a paid key, that AI company can charge you. A free key is enough for this test.
 CollabRater takes no payment in the test, even if you choose the paid plan. No emails are sent, and reports about accounts go nowhere.

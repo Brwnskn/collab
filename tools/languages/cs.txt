@@ -714,3 +714,7 @@
 719|U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.
 720|Na začátek stačí jeden klíč zdarma. Vyber AI, postupuj podle kroků a pak polož svou první otázku.
 721|{ai} na tuto otázku nedala jasnou odpověď. Polož ji prosím jinými slovy.
+722|Tato testovací kopie funguje do {date}. Účet, který tu vytvoříš, zůstává v tomto zařízení. Neregistruje tě do CollabRateru.
+723|Tato testovací kopie už nefunguje. Už v ní nemůžeš nic uložit.
+724|Svou práci můžeš převést na soubory, které použiješ jinde, například na soubory Wordu.
+725|Uložit mou práci jako soubory

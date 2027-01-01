@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft cię nie zalogował. Zaloguj się tam ponownie.",
   "mailMicrosoftPrivate": "W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.",
   "setupOne": "Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.",
-  "problemUnclear": "{ai} nie daje jasnej odpowiedzi na to pytanie. Zadaj je innymi słowami."
+  "problemUnclear": "{ai} nie daje jasnej odpowiedzi na to pytanie. Zadaj je innymi słowami.",
+  "testNote": "Ta kopia testowa działa do {date}. Konto utworzone tutaj zostaje na tym urządzeniu. Nie rejestruje cię w CollabRater.",
+  "endedOne": "Ta kopia testowa już nie działa. Nie możesz w niej już nic zapisać.",
+  "endedTwo": "Możesz zamienić swoją pracę na pliki, których możesz używać, na przykład pliki Word.",
+  "endedSave": "Zapisz moją pracę jako pliki"
 }

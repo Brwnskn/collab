@@ -5,10 +5,9 @@ Testi on tarkoitettu vähintään 18-vuotiaille aikuisille. Versiosi on yksityin
 ## Asenna testiversio
 1. Android 9 tai uudempi: avaa saamasi tiedosto. Jos Android kysyy, salli asentaminen tästä lähteestä. Windows: napsauta tiedostoa hiiren kakkospainikkeella, pura kaikki tiedostot, avaa uusi kansio ja käynnistä collabrater.exe.
 2. Android tai Windows voi varoittaa, koska testiversio ei tule kaupasta. Jatka vain, jos tiedosto on Carlilta.
-3. Avaa sovellus. Ensimmäisellä sivulla näkyy numero. Napauta ”Kopioi” ja lähetä numero Carlille.
-4. Liitä koodi, jonka hän lähettää takaisin, ja napauta ”Avaa CollabRater”. Koodi toimii vain sillä laitteella ja päättyy tiettynä päivänä.
-5. Napauta ”Luo tili”. Testissä ei lähetetä sähköpostia. 6-numeroinen koodi näkyy näytöllä.
-6. Lisää vähintään yksi avain, sillä tekoäly ei voi vastata ilman sitä. Valitse yksi kohdasta ”Tekoälyt, joihin saa ilmaisen avaimen”, ja sovellus näyttää, miten saat avaimen.
+3. Avaa sovellus. Ensimmäisellä sivulla näkyy viimeinen päivä, jona tämä kopio toimii. Se on 60 päivää kopion tekemisestä. Sen päivän jälkeen voit enää vain tallentaa työsi tiedostoina.
+4. Napauta ”Luo tili”. Testissä ei lähetetä sähköpostia. 6-numeroinen koodi näkyy näytöllä. Täällä luotu tili pysyy tällä laitteella. Se ei rekisteröi sinua CollabRaterin käyttäjäksi.
+5. Lisää vähintään yksi avain, sillä tekoäly ei voi vastata ilman sitä. Valitse yksi kohdasta ”Tekoälyt, joihin saa ilmaisen avaimen”, ja sovellus näyttää, miten saat avaimen.
 ## Mikä on totta ja mikä harjoitusta
 Tekoälyjen vastaukset ovat oikeita. Jos käytät maksullista avainta, tekoäly-yhtiö voi veloittaa sinua. Ilmainen avain riittää tähän testiin.
 CollabRater ei ota testissä vastaan maksuja, vaikka valitsisit maksullisen paketin. Sähköposteja ei lähetetä, eivätkä ilmoitukset tileistä mene minnekään.

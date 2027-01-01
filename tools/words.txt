@@ -642,3 +642,7 @@ mailMicrosoftNo|Microsoft did not sign you in. Please sign in there again.|Micro
 mailMicrosoftPrivate|With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.|Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
 setupOne|One free key is enough to start. Pick an AI, follow the steps, then ask your first question.|Ein kostenloser Schlüssel reicht für den Anfang. Wähle eine KI, folge den Schritten und stelle dann deine erste Frage.
 problemUnclear|{ai} gave no clear answer to this question. Please ask it in other words.|{ai} hat auf diese Frage keine klare Antwort gegeben. Bitte stelle sie mit anderen Worten.
+testNote|This test copy works until {date}. The account you make here stays on this device. It doesn’t sign you up for CollabRater.|Diese Testversion funktioniert bis zum {date}. Das Konto, das du hier erstellst, bleibt auf diesem Gerät. Du meldest dich damit nicht bei CollabRater an.
+endedOne|This test copy no longer works. You can’t save anything in it any more.|Diese Testversion funktioniert nicht mehr. Du kannst darin nichts mehr speichern.
+endedTwo|You can turn your work into files you can use, such as Word files.|Du kannst deine Arbeit in Dateien umwandeln, die du benutzen kannst, zum Beispiel in Word-Dateien.
+endedSave|Save my work as files|Meine Arbeit als Dateien speichern

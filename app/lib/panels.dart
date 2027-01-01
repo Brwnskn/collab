@@ -796,6 +796,39 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
           },
         ));
 
+/// True when there is something [saveWork] can turn into files.
+bool hasWork(Workspace w) =>
+    w.docs.isNotEmpty || w.projects.any((p) => p.files.isNotEmpty) || w.chats.any((c) => c.messages.isNotEmpty || c.privates.values.any((p) => p.isNotEmpty));
+
+/// Carl, Dec 31, 2026: when a test copy has ended, people can still turn their work into files they can use.
+Future<void> saveWork(BuildContext context, Workspace w) async {
+  final t = T.of(context);
+  final cover = legalCover(context);
+  var words = t.saveFailed;
+  try {
+    final chats = <({String title, List<Block> blocks, List<Message> messages, List<Doc> work})>[];
+    void add(String title, List<Message> said, List<Doc> work) {
+      if (said.isEmpty && work.isEmpty) return;
+      chats.add((title: title, blocks: blocksFromMessages(title, said, t.you, (m) => m.name), messages: said, work: work));
+    }
+
+    for (final c in w.chats) {
+      final title = c.title.isEmpty ? 'CollabRater' : c.title;
+      add(title, c.messages, [for (final d in w.docs) if (d.chat == c.id) d]);
+      // A private conversation has a folder of its own, with the AI's name.
+      for (final p in c.privates.entries) {
+        add('$title, ${aiById(p.key).name}', p.value, const []);
+      }
+    }
+    final bytes = zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover);
+    if (!await saveFile('CollabRater.zip', bytes)) return;
+    words = savedWords(t);
+  } catch (_) {
+    // The words above say that nothing was saved.
+  }
+  if (context.mounted) tell(context, words);
+}
+
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
   final t = T.of(context);
   String? password;

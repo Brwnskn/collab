@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- A test copy works for 60 days after it is made, on any device and without a code, and then stops everywhere, as Carl decided. Its first page shows the last day, and says that the account made there signs nobody up for CollabRater. The tester guide says so too. 33 languages. After that day a page says that the copy no longer works and that nothing can be saved in it, and one button turns the person's chats, documents, pictures and files into Word files and ordinary files in one ZIP. It asks the AIs nothing more. A finished copy for the stores has no last day. NOT run yet.
 - An AI that its company no longer offers leaves the list by itself. Jamba is out: AI21 closed it in August 2026. When an AI gives no clear answer, its box asks for the question in other words. Help says both, in 33 languages. NOT run yet.
 - After the GitHub run of 1407004: an empty list from a company is a broken answer and no longer means that the AI is gone. Five tests are corrected. NOT run again yet.
 - After the first GitHub run of 910ba5b: one name used twice in the app and one in a call test are changed, and a test looks for $2 in place of 50 cents. NOT run again yet.

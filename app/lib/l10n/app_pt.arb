@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "A Microsoft não iniciou a tua sessão. Inicia sessão lá outra vez.",
   "mailMicrosoftPrivate": "Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.",
   "setupOne": "Uma chave grátis chega para começar. Escolhe uma IA, segue os passos e depois faz a tua primeira pergunta.",
-  "problemUnclear": "{ai} não deu uma resposta clara a esta pergunta. Faz a pergunta por outras palavras."
+  "problemUnclear": "{ai} não deu uma resposta clara a esta pergunta. Faz a pergunta por outras palavras.",
+  "testNote": "Esta cópia de teste funciona até {date}. A conta que crias aqui fica neste dispositivo. Não te regista no CollabRater.",
+  "endedOne": "Esta cópia de teste já não funciona. Já não podes guardar nada nela.",
+  "endedTwo": "Podes transformar o teu trabalho em ficheiros que podes usar, como ficheiros Word.",
+  "endedSave": "Guardar o meu trabalho como ficheiros"
 }

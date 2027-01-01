@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft nu te-a conectat. Conectează-te acolo din nou.",
   "mailMicrosoftPrivate": "Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.",
   "setupOne": "O cheie gratuită ajunge pentru început. Alege o IA, urmează pașii, apoi pune prima ta întrebare.",
-  "problemUnclear": "{ai} nu a dat un răspuns clar la această întrebare. Te rog, pune-o cu alte cuvinte."
+  "problemUnclear": "{ai} nu a dat un răspuns clar la această întrebare. Te rog, pune-o cu alte cuvinte.",
+  "testNote": "Această copie de test funcționează până la {date}. Contul pe care îl creezi aici rămâne pe acest dispozitiv. Nu te înscrie la CollabRater.",
+  "endedOne": "Această copie de test nu mai funcționează. Nu mai poți salva nimic în ea.",
+  "endedTwo": "Îți poți transforma munca în fișiere pe care le poți folosi, de exemplu fișiere Word.",
+  "endedSave": "Salvează munca mea ca fișiere"
 }

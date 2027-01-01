@@ -83,7 +83,7 @@ The download only appears after every test passes, including a walk through the 
 
 In the test copy, the built-in AIs give practice answers, and no emails or payments happen. ChatGPT, Claude, Gemini and Perplexity are real once you add a key, and that company can charge you. Your work stays saved on the computer. Tap the yellow bar for test tools.
 
-The Windows copy has the same tester lock as the Android copy, described below. Its number belongs to that one computer, and changes only if Windows is installed again.
+The Windows copy stops after 60 days, like the Android copy, described below.
 
 ## Try the Android test copy
 
@@ -94,7 +94,7 @@ The Windows copy has the same tester lock as the Android copy, described below. 
 
 It needs Android 9 or newer. The download only appears after the app has been used, saved a file and been installed on two pretend phones, one old and small and one new.
 
-**The tester lock.** The test copy shows a number that belongs to that one phone, and stays shut until it gets a code for that number. Carl makes codes on his private "Tester codes" page, and each one ends on a set day. The copy can still be passed on, but it won't open anywhere else. A factory reset gives a phone a new number, so it needs a new code. The app holds only `TESTER_KEY`, which checks codes and can't make them. A build without `TESTER_KEY` has no lock, which is how the store copy must be built.
+**60 days.** A test copy needs no code. It works for 60 days after it was made, on any device, and then it stops everywhere. `TEST_ENDS` holds the last day, and the build sets it. Anyone can pass the copy on, but it ends on the same day for everybody. Turning the clock back wins nothing. Removing the app clears what it knows about the clock. A build without `TEST_ENDS` has no last day, which is how the store copy must be built. The older lock with a code for each device is still in the code and no build uses it.
 
 **How it is made.** The Android project is created fresh each time by `tools/make_android.sh`, from the parts in `app/platform/android/`. The app's permanent name is `com.bsquared.collabrater` and can never change once it is in a store; test copies add `.test`. The signing key in this repository is for test copies only. The store key must never be put in this repository or in a chat, and a copy must be kept safe. PDFs use open fonts that look like Arial, Times New Roman and the others; their licences are in the app.
 
@@ -102,14 +102,14 @@ It needs Android 9 or newer. The download only appears after the app has been us
 
 GitHub builds these from "Apple test copy" under Actions. A Mac minute uses ten of the free GitHub minutes, so it runs only for work on the `apple-app` branch, or when started by hand with Run workflow.
 
-- **Mac:** download `CollabRater-Mac-test-copy`, open the zip, and open CollabRater. It is not signed by a paid Apple account, so the Mac blocks it the first time. Go to System Settings, Privacy & Security, and choose Open Anyway. It has the same tester lock. Opening a newer test copy may bring up the Mac's own question about the keychain.
-- **iPhone and iPad:** the app builds and is tested on a pretend iPhone, but nobody can install it until there is a paid Apple Developer account to sign it. Deleting the app there gives the device a new tester number.
+- **Mac:** download `CollabRater-Mac-test-copy`, open the zip, and open CollabRater. It is not signed by a paid Apple account, so the Mac blocks it the first time. Go to System Settings, Privacy & Security, and choose Open Anyway. It stops after 60 days too. Opening a newer test copy may bring up the Mac's own question about the keychain.
+- **iPhone and iPad:** the app builds and is tested on a pretend iPhone, but nobody can install it until there is a paid Apple Developer account to sign it.
 
 `tools/make_apple.py` makes both projects fresh each time from `app/platform/apple/`. Speaking to the AIs uses Apple's own speech recognition. Apple's payment is written and not yet tried with a real purchase.
 
 ## Try the Linux test copy
 
-GitHub builds it from "Linux test copy" under Actions. Download `CollabRater-Linux-test-copy`, open the zip, then open the `.deb` file inside and choose Install. It works on Ubuntu 22.04 or newer and systems built on it, such as Linux Mint 21, and on Debian 12, with an ordinary 64-bit Intel or AMD processor. It has the same tester lock.
+GitHub builds it from "Linux test copy" under Actions. Download `CollabRater-Linux-test-copy`, open the zip, then open the `.deb` file inside and choose Install. It works on Ubuntu 22.04 or newer and systems built on it, such as Linux Mint 21, and on Debian 12, with an ordinary 64-bit Intel or AMD processor. It stops after 60 days too.
 
 - **Passwords and keys** go in the system's own password storage. If there is none, they go in a file only that user's account can open, which is weaker.
 - **Reading aloud** uses Speech Dispatcher, which most Linux desktops come with.

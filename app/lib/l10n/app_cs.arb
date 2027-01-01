@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft tě nepřihlásil. Přihlas se tam prosím znovu.",
   "mailMicrosoftPrivate": "U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.",
   "setupOne": "Na začátek stačí jeden klíč zdarma. Vyber AI, postupuj podle kroků a pak polož svou první otázku.",
-  "problemUnclear": "{ai} na tuto otázku nedala jasnou odpověď. Polož ji prosím jinými slovy."
+  "problemUnclear": "{ai} na tuto otázku nedala jasnou odpověď. Polož ji prosím jinými slovy.",
+  "testNote": "Tato testovací kopie funguje do {date}. Účet, který tu vytvoříš, zůstává v tomto zařízení. Neregistruje tě do CollabRateru.",
+  "endedOne": "Tato testovací kopie už nefunguje. Už v ní nemůžeš nic uložit.",
+  "endedTwo": "Svou práci můžeš převést na soubory, které použiješ jinde, například na soubory Wordu.",
+  "endedSave": "Uložit mou práci jako soubory"
 }

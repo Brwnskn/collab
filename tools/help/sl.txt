@@ -5,10 +5,9 @@ Preizkus je za odrasle od 18. leta naprej. Tvoja kopija je zasebna, zato je ne d
 ## Namesti preizkusno kopijo
 1. V Androidu 9 ali novejšem odpri prejeto datoteko. Če Android vpraša, dovoli namestitev iz tega vira. V sistemu Windows klikni datoteko z desnim gumbom, izberi razširitev vseh datotek, odpri novo mapo in zaženi collabrater.exe.
 2. Android ali Windows te lahko opozori, ker preizkusna kopija ni iz trgovine. Nadaljuj samo, če je datoteka od Carla.
-3. Odpri aplikacijo. Prva stran kaže številko. Tapni »Kopiraj« in pošlji številko Carlu.
-4. Prilepi kodo, ki ti jo pošlje nazaj, in tapni »Odpri CollabRater«. Koda deluje samo na tej napravi in poteče na določen dan.
-5. Tapni »Ustvari račun«. V preizkusu se e-pošta ne pošilja. 6-mestna koda se pokaže na zaslonu.
-6. Dodaj vsaj en ključ, ker UI brez njega ne more odgovoriti. Izberi enega v razdelku »UI z brezplačnim ključem« in aplikacija ti pokaže, kako do ključa.
+3. Odpri aplikacijo. Prva stran kaže zadnji dan, ko ta kopija deluje. To je 60 dni po njeni izdelavi. Po tem dnevu lahko svoje delo samo še shraniš kot datoteke.
+4. Tapni »Ustvari račun«. V preizkusu se e-pošta ne pošilja. 6-mestna koda se pokaže na zaslonu. Račun, ki ga ustvariš tukaj, ostane v tej napravi. Ne registrira te v CollabRater.
+5. Dodaj vsaj en ključ, ker UI brez njega ne more odgovoriti. Izberi enega v razdelku »UI z brezplačnim ključem« in aplikacija ti pokaže, kako do ključa.
 ## Kaj je resnično in kaj je vaja
 Odgovori UI so resnični. Če uporabiš plačljiv ključ, ti lahko to podjetje zaračuna stroške. Za ta preizkus zadošča brezplačen ključ.
 CollabRater v preizkusu ne sprejme nobenega plačila, tudi če izbereš plačljivi paket. E-pošta se ne pošilja, prijave računov pa ne gredo nikamor.

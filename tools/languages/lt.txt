@@ -714,3 +714,7 @@
 719|Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
 720|Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą.
 721|{ai} nepateikė aiškaus atsakymo į šį klausimą. Užduok jį kitais žodžiais.
+722|Paskutinė šios bandomosios kopijos diena: {date} Čia sukurta paskyra lieka šiame įrenginyje. Ji neužregistruoja tavęs „CollabRater“.
+723|Ši bandomoji kopija nebeveikia. Joje nebegali nieko išsaugoti.
+724|Savo darbą gali paversti failais, kuriuos galėsi naudoti, pavyzdžiui, „Word“ failais.
+725|Išsaugoti mano darbą kaip failus

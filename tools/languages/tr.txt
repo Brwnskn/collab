@@ -710,3 +710,7 @@
 719|Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.
 720|Başlamak için bir ücretsiz anahtar yeter. Bir yapay zekâ seç, adımları izle, sonra ilk sorunu sor.
 721|{ai} bu soruya açık bir yanıt vermedi. Lütfen başka sözcüklerle sor.
+722|Bu test kopyasının son günü: {date}. Burada açtığın hesap bu cihazda kalır. Seni CollabRater’a kaydetmez.
+723|Bu test kopyası artık çalışmıyor. İçine artık hiçbir şey kaydedemezsin.
+724|Çalışmanı kullanabileceğin dosyalara, örneğin Word dosyalarına dönüştürebilirsin.
+725|Çalışmamı dosya olarak kaydet

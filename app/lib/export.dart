@@ -45,7 +45,12 @@ String blocksToText(List<Block> blocks) => [
 /// A whole chat in one file: the words with their sources as Word and as plain text, every picture and file, and the finished work.
 Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List<Doc> work, {required String untitled, List<Block> cover = const []}) {
   final zip = _Zip(untitled);
-  final add = zip.add;
+  _addChat(zip, '', title, blocks, messages, work, untitled: untitled, cover: cover);
+  return zip.done();
+}
+
+void _addChat(_Zip zip, String folder, String title, List<Block> blocks, List<Message> messages, List<Doc> work, {required String untitled, required List<Block> cover}) {
+  void add(String inside, String name, List<int> bytes) => zip.add('$folder$inside', name, bytes);
   add('', '$title.docx', toWord([...blocks, ...cover]));
   add('', '$title.txt', utf8.encode(blocksToText([...blocks, ...cover])));
   for (final m in messages) {
@@ -60,6 +65,29 @@ Uint8List zipChat(String title, List<Block> blocks, List<Message> messages, List
   }
   for (final d in work) {
     add('Finished work/', '${d.title.isEmpty ? untitled : d.title}.docx', toWord([...blocksFromDoc(d.content), ...cover]));
+  }
+}
+
+/// Everything a person made, as files that other programs open: a folder for each chat, the documents as Word, and the files of the projects.
+Uint8List zipWork(List<({String title, List<Block> blocks, List<Message> messages, List<Doc> work})> chats, List<Doc> docs, List<Project> projects,
+    {required String untitled, List<Block> cover = const []}) {
+  final zip = _Zip(untitled);
+  for (final c in chats) {
+    _addChat(zip, zip.folder(c.title), c.title, c.blocks, c.messages, c.work, untitled: untitled, cover: cover);
+  }
+  for (final d in docs) {
+    zip.add('Documents/', '${d.title.isEmpty ? untitled : d.title}.docx', toWord([...blocksFromDoc(d.content), ...cover]));
+  }
+  for (final p in projects) {
+    if (p.files.isEmpty) continue;
+    final folder = zip.folder(p.name);
+    for (final f in p.files) {
+      if (f.bytes.isNotEmpty) {
+        zip.add(folder, f.name, f.bytes);
+      } else if (f.text case final words?) {
+        zip.add(folder, f.name.toLowerCase().endsWith('.txt') ? f.name : '${f.name}.txt', utf8.encode(words));
+      }
+    }
   }
   return zip.done();
 }
@@ -80,10 +108,24 @@ class _Zip {
   _Zip(this.untitled);
   final String untitled;
   final _zip = Archive();
-  final _taken = <String>{};
+  final _taken = <String>{'documents/'};
+  String _clean(String name) {
+    final clean = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
+    return clean.isEmpty ? untitled : clean;
+  }
+
+  /// A folder of its own, also when two chats have the same name. Windows takes no folder that ends with a full stop.
+  String folder(String name) {
+    final clean = _clean(_clean(name).replaceAll(RegExp(r'[. ]+$'), ''));
+    var path = '$clean/';
+    for (var n = 2; !_taken.add(path.toLowerCase()); n++) {
+      path = '$clean ($n)/';
+    }
+    return path;
+  }
+
   void add(String folder, String name, List<int> bytes) {
-    var clean = name.replaceAll(RegExp(r'[<>:"/\\|?*\x00-\x1F]'), ' ').trim();
-    if (clean.isEmpty) clean = untitled;
+    final clean = _clean(name);
     final dot = clean.lastIndexOf('.');
     final (start, end) = dot <= 0 ? (clean, '') : (clean.substring(0, dot), clean.substring(dot));
     var path = '$folder$clean';

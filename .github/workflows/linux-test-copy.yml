@@ -61,7 +61,7 @@ jobs:
           sudo apt-get remove -yq gnome-keyring > /dev/null
           dbus-run-session -- xvfb-run -a -s '-screen 0 1400x900x24' ../tools/system_check.sh linux linux /tmp/pictures/bare
           stat -c '%a %n' ~/.local/share/com.bsquared.collabrater.test/keys.json | grep '^600 '
-      - run: flutter build linux --release --dart-define=PRACTICE=true
+      - run: flutter build linux --release --dart-define=PRACTICE=true "--dart-define=TEST_ENDS=$(TZ=America/Chicago date -d '+60 days' '+%Y-%m-%d')"
       - run: python3 ../tools/make_linux.py pack
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:

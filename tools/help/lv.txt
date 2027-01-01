@@ -5,10 +5,9 @@ Izmēģinājums ir paredzēts pieaugušajiem no 18 gadu vecuma. Tava kopija ir p
 ## Instalē izmēģinājuma kopiju
 1. Android 9 vai jaunākā versijā atver tev atsūtīto failu. Ja Android jautā, atļauj instalēt no šī avota. Sistēmā Windows noklikšķini uz faila ar labo pogu, izvēlies izvilkt visu, atver jauno mapi un palaid collabrater.exe.
 2. Android vai Windows var tevi brīdināt, jo izmēģinājuma kopija nav no veikala. Turpini tikai tad, ja fails ir no Karla.
-3. Atver lietotni. Pirmā lapa rāda numuru. Pieskaries “Kopēt” un nosūti numuru Karlam.
-4. Ielīmē kodu, ko viņš atsūta, un pieskaries “Atvērt CollabRater”. Kods darbojas tikai tajā ierīcē un beidzas noteiktā dienā.
-5. Pieskaries “Izveidot kontu”. Izmēģinājumā e-pasti netiek sūtīti. 6 ciparu kods parādās ekrānā.
-6. Pievieno vismaz vienu atslēgu, jo bez tās MI nevar atbildēt. Izvēlies vienu sadaļā “MI ar bezmaksas atslēgu”, un lietotne parādīs, kā dabūt atslēgu.
+3. Atver lietotni. Pirmā lapa rāda pēdējo dienu, kad šī kopija darbojas. Tas ir 60 dienas pēc tās izveidošanas. Pēc šīs dienas vari tikai saglabāt savu darbu kā failus.
+4. Pieskaries “Izveidot kontu”. Izmēģinājumā e-pasti netiek sūtīti. 6 ciparu kods parādās ekrānā. Šeit izveidotais konts paliek šajā ierīcē. Tas nereģistrē tevi CollabRater.
+5. Pievieno vismaz vienu atslēgu, jo bez tās MI nevar atbildēt. Izvēlies vienu sadaļā “MI ar bezmaksas atslēgu”, un lietotne parādīs, kā dabūt atslēgu.
 ## Kas ir īsts un kas ir tikai izmēģinājums
 MI atbildes ir īstas. Ja lieto maksas atslēgu, attiecīgais MI uzņēmums var no tevis iekasēt maksu. Šim izmēģinājumam pietiek ar bezmaksas atslēgu.
 CollabRater izmēģinājumā nepieņem nekādus maksājumus, pat ja izvēlies maksas plānu. E-pasti netiek sūtīti, un ziņojumi par kontiem nekur nenonāk.

@@ -80,7 +80,7 @@ jobs:
           fixture="${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           flutter test integration_test/first_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=true --dart-define=TEST_FAKE_AI=true "--dart-define=CI_TEST_RUN=$fixture"
           flutter test integration_test/second_use_test.dart -d windows --dart-define=PRACTICE=true --dart-define=KEYS=true --dart-define=TEST_FAKE_AI=true "--dart-define=CI_TEST_RUN=$fixture"
-      - run: flutter build windows --release --dart-define=PRACTICE=true --dart-define=KEYS=true
+      - run: flutter build windows --release --dart-define=PRACTICE=true --dart-define=KEYS=true "--dart-define=TEST_ENDS=$(TZ=America/Chicago date -d '+60 days' '+%Y-%m-%d')"
       - name: Add the Microsoft files the app needs to start
         run: |
           out=build/windows/x64/runner/Release

@@ -714,3 +714,7 @@
 719|Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.
 720|Alustamiseks piisab ühest tasuta võtmest. Vali TI, järgi samme ja esita siis oma esimene küsimus.
 721|{ai} ei andnud sellele küsimusele selget vastust. Palun küsi seda teiste sõnadega.
+722|See testkoopia töötab kuni {date}. Siin loodud konto jääb sellesse seadmesse. See ei registreeri sind CollabRateri kasutajaks.
+723|See testkoopia enam ei tööta. Sellesse ei saa enam midagi salvestada.
+724|Saad oma töö muuta failideks, mida saad kasutada, näiteks Wordi failideks.
+725|Salvesta minu töö failidena

@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft ma daħħlitekx. Jekk jogħġbok erġa’ idħol hemm.",
   "mailMicrosoftPrivate": "B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.",
   "setupOne": "Ċavetta waħda b’xejn hija biżżejjed biex tibda. Agħżel IA, segwi l-passi, imbagħad staqsi l-ewwel mistoqsija tiegħek.",
-  "problemUnclear": "{ai} ma tatx risposta ċara għal din il-mistoqsija. Jekk jogħġbok staqsiha bi kliem ieħor."
+  "problemUnclear": "{ai} ma tatx risposta ċara għal din il-mistoqsija. Jekk jogħġbok staqsiha bi kliem ieħor.",
+  "testNote": "Din il-kopja tat-test taħdem sa {date}. Il-kont li toħloq hawn jibqa’ fuq dan l-apparat. Ma jirreġistrakx ma’ CollabRater.",
+  "endedOne": "Din il-kopja tat-test m’għadhiex taħdem. Ma tistax tissejvja aktar xejn fiha.",
+  "endedTwo": "Tista’ tibdel xogħlok f’fajls li tista’ tuża, bħal fajls ta’ Word.",
+  "endedSave": "Issejvja xogħli bħala fajls"
 }

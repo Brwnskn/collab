@@ -1316,6 +1316,97 @@ void main() {
       expect(testerKey, isEmpty);
     });
 
+    test('LIST-88 a test copy opens without a code, works for its 60 days, and then stops everywhere', () async {
+      var now = DateTime(2026, 12, 31, 21);
+      final store = MemoryStore();
+      Future<TesterStep> open([String ends = '2027-03-01']) async {
+        final l = TesterLock(store, ends: ends, clock: () => now);
+        await l.begin();
+        l.dispose();
+        return l.step;
+      }
+
+      expect(await open(), TesterStep.open);
+      now = DateTime(2027, 3, 1, 23);
+      expect(await open(), TesterStep.open);
+      now = DateTime(2027, 3, 2, 1);
+      expect(await open(), TesterStep.ended);
+      now = DateTime(2027, 1, 5);
+      expect(await open(), TesterStep.ended, reason: 'turning back the clock wins nothing');
+      expect(await open('not a day'), TesterStep.ended);
+
+      // Every test copy gets its last day from the build, and these tests have none.
+      for (final f in ['../codemagic.yaml', for (final n in ['android', 'windows', 'apple', 'linux']) '../.github/workflows/$n-test-copy.yml']) {
+        final builds = File(f).readAsLinesSync().where((l) => RegExp(r'^\s*(- run: )?flutter build ').hasMatch(l));
+        expect(builds, isNotEmpty, reason: f);
+        expect(builds.every((l) => l.contains('TEST_ENDS=') || l.contains(r'"${defines[@]}"')), isTrue, reason: f);
+      }
+      expect(File('../codemagic.yaml').readAsStringSync(), contains('TEST_ENDS='));
+      expect(testEnds, isEmpty);
+    });
+
+    testWidgets('a test copy says its last day, and that it signs nobody up', (tester) async {
+      tester.view.physicalSize = const Size(1400, 950);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      var now = DateTime(2026, 12, 31);
+      final lock = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => now);
+      await lock.begin();
+      final world = World();
+      await tester.pumpWidget(CollabRaterApp(session: world.session, workspace: world.w, speech: Speech(), lock: lock));
+      await world.w.open();
+      await world.session.begin();
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('testNote')), findsOneWidget);
+      expect(find.textContaining('works until March 1, 2027'), findsOneWidget);
+      expect(find.textContaining('doesn’t sign you up for CollabRater'), findsOneWidget);
+      expect(find.byKey(const Key('create')), findsOneWidget);
+
+      // The day comes while the app is open.
+      now = DateTime(2027, 3, 2, 9);
+      await tester.pump(const Duration(minutes: 11));
+      await tester.pumpAndSettle();
+      expect(find.text('This test has ended'), findsOneWidget);
+      expect(find.byKey(const Key('create')), findsNothing);
+      expect(find.byKey(const Key('testerCode')), findsNothing);
+      expect(find.textContaining('no longer works'), findsOneWidget);
+      expect(find.byKey(const Key('saveWork')), findsNothing, reason: 'nobody is signed in and there is no work');
+      await tester.pumpWidget(const SizedBox());
+      lock.dispose();
+      await tester.pump(const Duration(seconds: 1));
+    });
+
+    testWidgets('LIST-88 a test copy that has ended still turns the work into files people can use', (tester) async {
+      final world = await open(tester, signIn: true);
+      await say(tester, world, 'Look at my shop');
+      final w = world.w;
+      final c = w.current!..title = 'Shop: plan';
+      c.messages.first.files.add(Attachment(name: 'shop.png', mime: 'image/png', bytes: Uint8List.fromList([1, 2, 3])));
+      c.privates['gemini'] = [Message(who: 'user', name: 'You', text: 'Only for Gemini')];
+      w.docs.add(Doc(title: 'Letter', content: [{'insert': 'Dear Sir\n'}]));
+      final lock = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 3, 2));
+      await lock.begin();
+      var name = '';
+      var bytes = Uint8List(0);
+      saveForTests = (n, b) async {
+        name = n;
+        bytes = b;
+        return true;
+      };
+      addTearDown(() => saveForTests = null);
+      await tester.pumpWidget(CollabRaterApp(key: UniqueKey(), session: world.session, workspace: w, speech: Speech(), lock: lock));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('message')), findsNothing);
+      expect(find.textContaining('You can’t save anything in it any more'), findsOneWidget);
+      await tap(tester, find.byKey(const Key('saveWork')));
+      expect(name, 'CollabRater.zip');
+      final files = [for (final f in ZipDecoder().decodeBytes(bytes).files) f.name];
+      expect(files, containsAll(['Shop  plan/Shop  plan.docx', 'Shop  plan/Files/shop.png', 'Shop  plan, Gemini/Shop  plan, Gemini.docx', 'Documents/Letter.docx']));
+      expect(find.text('Saved'), findsOneWidget);
+      await close(tester, world);
+      lock.dispose();
+    });
+
     testWidgets('the opening screen shows first, then the lock, then the app', (tester) async {
       tester.view.physicalSize = const Size(320, 640);
       tester.view.devicePixelRatio = 1;

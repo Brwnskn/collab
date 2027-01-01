@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft oturumunu açmadı. Lütfen orada yeniden oturum aç.",
   "mailMicrosoftPrivate": "Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.",
   "setupOne": "Başlamak için bir ücretsiz anahtar yeter. Bir yapay zekâ seç, adımları izle, sonra ilk sorunu sor.",
-  "problemUnclear": "{ai} bu soruya açık bir yanıt vermedi. Lütfen başka sözcüklerle sor."
+  "problemUnclear": "{ai} bu soruya açık bir yanıt vermedi. Lütfen başka sözcüklerle sor.",
+  "testNote": "Bu test kopyasının son günü: {date}. Burada açtığın hesap bu cihazda kalır. Seni CollabRater’a kaydetmez.",
+  "endedOne": "Bu test kopyası artık çalışmıyor. İçine artık hiçbir şey kaydedemezsin.",
+  "endedTwo": "Çalışmanı kullanabileceğin dosyalara, örneğin Word dosyalarına dönüştürebilirsin.",
+  "endedSave": "Çalışmamı dosya olarak kaydet"
 }

@@ -5,10 +5,9 @@ Test 18 yaş ve üstü yetişkinler içindir. Kopyan sana özel, lütfen başkas
 ## Test kopyasını yükle
 1. Android 9 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
 2. Test kopyası bir mağazadan gelmediği için Android veya Windows seni uyarabilir. Yalnızca dosya Carl’dan geldiyse devam et.
-3. Uygulamayı aç. İlk sayfa bir numara gösterir. “Kopyala” düğmesine dokun ve numarayı Carl’a gönder.
-4. Sana gönderdiği kodu yapıştır ve “CollabRater’ı aç” düğmesine dokun. Kod yalnızca o cihazda çalışır ve belirli bir günde sona erer.
-5. “Hesap oluştur” düğmesine dokun. Testte e-posta gönderilmez. 6 haneli kod ekranda görünür.
-6. En az bir anahtar ekle, çünkü yapay zekâ anahtarsız yanıt veremez. “Ücretsiz anahtarlı yapay zekâlar” altından birini seç, uygulama anahtarı nasıl alacağını gösterir.
+3. Uygulamayı aç. İlk sayfa, bu kopyanın çalıştığı son günü gösterir. Bu, kopyanın yapılmasından 60 gün sonradır. O günden sonra yalnızca çalışmanı dosya olarak kaydedebilirsin.
+4. “Hesap oluştur” düğmesine dokun. Testte e-posta gönderilmez. 6 haneli kod ekranda görünür. Burada açtığın hesap bu cihazda kalır. Seni CollabRater’a kaydetmez.
+5. En az bir anahtar ekle, çünkü yapay zekâ anahtarsız yanıt veremez. “Ücretsiz anahtarlı yapay zekâlar” altından birini seç, uygulama anahtarı nasıl alacağını gösterir.
 ## Gerçek olan ve deneme olan
 Yapay zekâların yanıtları gerçektir. Ücretli anahtar kullanırsan o yapay zekâ şirketi senden ücret alabilir. Bu test için ücretsiz bir anahtar yeterlidir.
 CollabRater, ücretli planı seçsen bile testte ödeme almaz. E-posta gönderilmez ve hesap bildirimleri hiçbir yere gitmez.

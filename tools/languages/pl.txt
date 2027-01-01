@@ -714,3 +714,7 @@
 719|W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.
 720|Na początek wystarczy jeden darmowy klucz. Wybierz AI, wykonaj kroki, a potem zadaj swoje pierwsze pytanie.
 721|{ai} nie daje jasnej odpowiedzi na to pytanie. Zadaj je innymi słowami.
+722|Ta kopia testowa działa do {date}. Konto utworzone tutaj zostaje na tym urządzeniu. Nie rejestruje cię w CollabRater.
+723|Ta kopia testowa już nie działa. Nie możesz w niej już nic zapisać.
+724|Możesz zamienić swoją pracę na pliki, których możesz używać, na przykład pliki Word.
+725|Zapisz moją pracę jako pliki

@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft ei kirjannut sinua sisään. Kirjaudu siellä uudelleen.",
   "mailMicrosoftPrivate": "Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.",
   "setupOne": "Yksi ilmainen avain riittää alkuun. Valitse tekoäly, seuraa vaiheita ja kysy sitten ensimmäinen kysymyksesi.",
-  "problemUnclear": "{ai} ei antanut selvää vastausta tähän kysymykseen. Kysy se toisin sanoin."
+  "problemUnclear": "{ai} ei antanut selvää vastausta tähän kysymykseen. Kysy se toisin sanoin.",
+  "testNote": "Tämän testikopion viimeinen päivä: {date}. Täällä luotu tili pysyy tällä laitteella. Se ei rekisteröi sinua CollabRaterin käyttäjäksi.",
+  "endedOne": "Tämä testikopio ei enää toimi. Siihen ei voi enää tallentaa mitään.",
+  "endedTwo": "Voit muuttaa työsi tiedostoiksi, joita voit käyttää, esimerkiksi Word-tiedostoiksi.",
+  "endedSave": "Tallenna työni tiedostoina"
 }

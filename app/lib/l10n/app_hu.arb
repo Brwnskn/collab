@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "A Microsoft nem jelentkeztetett be. Kérjük, jelentkezz be ott újra.",
   "mailMicrosoftPrivate": "A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.",
   "setupOne": "Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed.",
-  "problemUnclear": "{ai} nem adott egyértelmű választ erre a kérdésre. Kérlek, tedd fel más szavakkal."
+  "problemUnclear": "{ai} nem adott egyértelmű választ erre a kérdésre. Kérlek, tedd fel más szavakkal.",
+  "testNote": "A tesztpéldány utolsó napja: {date} Az itt létrehozott fiók ezen az eszközön marad. Nem regisztrál téged a CollabRaterbe.",
+  "endedOne": "Ez a tesztpéldány már nem működik. Már nem menthetsz benne semmit.",
+  "endedTwo": "A munkádat használható fájlokká alakíthatod, például Word-fájlokká.",
+  "endedSave": "Munkám mentése fájlokként"
 }

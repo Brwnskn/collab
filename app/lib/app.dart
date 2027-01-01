@@ -11,6 +11,7 @@ import 'help.dart';
 import 'l10n/app_localizations.dart';
 import 'languages.dart';
 import 'opening.dart';
+import 'panels.dart' show hasWork, saveWork;
 import 'screen.dart';
 import 'session.dart' as s;
 import 'setup.dart';
@@ -138,7 +139,9 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                   onDone: () => setState(() => _opened = true),
                 )
               : _locked
-              ? LockPage(widget.lock!)
+              ? LockPage(widget.lock!,
+                  // Only for the person who is signed in. The work is theirs.
+                  onSave: widget.lock!.byDay && session.step == s.Step.account && hasWork(widget.workspace) ? (context) => saveWork(context, widget.workspace) : null)
               : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion, _who)
               ? AgreementPage(w: widget.workspace, who: _who, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp
@@ -158,13 +161,16 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                     );
                   },
                 )
-              : _Shell(session, keys: widget.workspace.needsKeys),
+              : _Shell(session, keys: widget.workspace.needsKeys, lastDay: (widget.lock?.byDay ?? false) ? widget.lock!.lastDay : null),
         ),
       );
 }
 
 class _Shell extends StatelessWidget {
-  const _Shell(this.session, {required this.keys});
+  const _Shell(this.session, {required this.keys, this.lastDay});
+
+  /// Only in a test copy: the last day it works.
+  final DateTime? lastDay;
   final bool keys;
   final s.Session session;
 
@@ -236,7 +242,7 @@ class _Shell extends StatelessWidget {
         s.Step.unreachable =>
           _Page('CollabRater', session: session, children: [_main(t.tryAgain, session.begin)]),
         s.Step.closed => _Page(t.closedTitle, session: session, showError: false),
-        s.Step.welcome => _StartPage(session, keys: keys),
+        s.Step.welcome => _StartPage(session, keys: keys, lastDay: lastDay),
         s.Step.notice => _Page(t.noticeTitle, session: session, children: [
             _Quote(t.safetyNotice),
             Text(t.providerNotice),
@@ -352,7 +358,8 @@ class _Page extends StatelessWidget {
 
 /// The start for a new person: email and age on one page. Whoever has an account goes on from here too.
 class _StartPage extends StatefulWidget {
-  const _StartPage(this.session, {required this.keys});
+  const _StartPage(this.session, {required this.keys, this.lastDay});
+  final DateTime? lastDay;
   final s.Session session;
   final bool keys;
   @override
@@ -379,6 +386,8 @@ class _StartPageState extends State<_StartPage> {
     final t = AppLocalizations.of(context);
     final months = DateFormat.MMMM(dateLanguage(context));
     return _Page(t.welcomeTitle, body: t.welcomeBody, session: widget.session, children: [
+      if (widget.lastDay case final day?)
+        _Quote(t.testNote(DateFormat.yMMMMd(dateLanguage(context)).format(day)), key: const Key('testNote'), icon: Icons.event),
       OutlinedButton(
         key: const Key('haveAccount'),
         onPressed: widget.session.busy ? null : widget.session.useExistingAccount,
@@ -587,7 +596,7 @@ class _AccountPage extends StatelessWidget {
 }
 
 class _Quote extends StatelessWidget {
-  const _Quote(this.text, {this.icon});
+  const _Quote(this.text, {super.key, this.icon});
   final String text;
   final IconData? icon;
 

@@ -68,7 +68,7 @@ jobs:
           ../tools/system_check.sh phone "$PHONE" /tmp/pictures/iphone
       - name: Build the Mac test copy and open it
         run: |
-          flutter build macos --release --dart-define=PRACTICE=true
+          flutter build macos --release --dart-define=PRACTICE=true "--dart-define=TEST_ENDS=$(TZ=America/Chicago date -v+60d '+%Y-%m-%d')"
           app=build/macos/Build/Products/Release/CollabRater.app
           codesign --verify --deep --strict "$app"
           # Start like a new person's Mac. What the test above kept belongs to another copy, and the Mac would ask about it.
@@ -81,7 +81,7 @@ jobs:
           python3 ../tools/show_pictures.py /tmp/pictures/opened
           ditto -c -k --keepParent "$app" /tmp/CollabRater-Mac-test-copy.zip
       # Not signed, so it can't go on a phone yet. It proves the real iPhone version builds.
-      - run: flutter build ios --release --no-codesign --dart-define=PRACTICE=true
+      - run: flutter build ios --release --no-codesign --dart-define=PRACTICE=true "--dart-define=TEST_ENDS=$(TZ=America/Chicago date -v+60d '+%Y-%m-%d')"
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: CollabRater-Mac-test-copy

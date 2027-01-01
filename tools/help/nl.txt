@@ -5,10 +5,9 @@ De test is voor volwassenen van 18 jaar of ouder. Jouw versie is privé, dus gee
 ## De testversie installeren
 1. Op Android 9 of nieuwer: open het bestand dat je hebt gekregen. Als Android erom vraagt, sta dan installeren vanaf deze bron toe. Op Windows: klik met rechts op het bestand, kies ‘Alles uitpakken’, open de nieuwe map en start collabrater.exe.
 2. Android of Windows kan je waarschuwen, omdat een testversie niet uit een winkel komt. Ga alleen verder als het bestand van Carl komt.
-3. Open de app. De eerste pagina toont een nummer. Tik op ‘Kopiëren’ en stuur het nummer naar Carl.
-4. Plak de code die hij terugstuurt en tik op ‘CollabRater openen’. De code werkt alleen op dat apparaat en stopt op een vaste dag.
-5. Tik op ‘Account maken’. In de test wordt geen e-mail verstuurd. De code van 6 cijfers staat op het scherm.
-6. Voeg minstens één sleutel toe, want zonder sleutel kan een AI niet antwoorden. Kies er een onder ‘AI’s met een gratis sleutel’, en de app laat zien hoe je de sleutel krijgt.
+3. Open de app. De eerste pagina toont de laatste dag waarop deze kopie werkt. Dat is 60 dagen nadat ze is gemaakt. Na die dag kun je alleen nog je werk opslaan als bestanden.
+4. Tik op ‘Account maken’. In de test wordt geen e-mail verstuurd. De code van 6 cijfers staat op het scherm. Het account dat je hier maakt, blijft op dit apparaat. Je meldt je er niet mee aan bij CollabRater.
+5. Voeg minstens één sleutel toe, want zonder sleutel kan een AI niet antwoorden. Kies er een onder ‘AI’s met een gratis sleutel’, en de app laat zien hoe je de sleutel krijgt.
 ## Wat echt is en wat oefening is
 De antwoorden van de AI’s zijn echt. Als je een betaalde sleutel gebruikt, kan dat AI-bedrijf je kosten rekenen. Voor deze test is een gratis sleutel genoeg.
 CollabRater neemt in de test geen betaling aan, ook niet als je het betaalde abonnement kiest. Er worden geen e-mails verstuurd en meldingen over accounts komen nergens aan.

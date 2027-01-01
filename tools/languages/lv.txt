@@ -714,3 +714,7 @@
 719|Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli.
 720|Sākumam pietiek ar vienu bezmaksas atslēgu. Izvēlies MI, izpildi soļus un tad uzdod savu pirmo jautājumu.
 721|{ai} nesniedza skaidru atbildi uz šo jautājumu. Lūdzu, uzdod to citiem vārdiem.
+722|Šīs izmēģinājuma kopijas pēdējā diena: {date}. Šeit izveidotais konts paliek šajā ierīcē. Tas nereģistrē tevi CollabRater.
+723|Šī izmēģinājuma kopija vairs nedarbojas. Tajā vairs neko nevar saglabāt.
+724|Savu darbu vari pārvērst failos, kurus vari izmantot, piemēram, Word failos.
+725|Saglabāt manu darbu kā failus

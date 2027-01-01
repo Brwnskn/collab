@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft ei loginud sind sisse. Palun logi seal uuesti sisse.",
   "mailMicrosoftPrivate": "Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.",
   "setupOne": "Alustamiseks piisab ühest tasuta võtmest. Vali TI, järgi samme ja esita siis oma esimene küsimus.",
-  "problemUnclear": "{ai} ei andnud sellele küsimusele selget vastust. Palun küsi seda teiste sõnadega."
+  "problemUnclear": "{ai} ei andnud sellele küsimusele selget vastust. Palun küsi seda teiste sõnadega.",
+  "testNote": "See testkoopia töötab kuni {date}. Siin loodud konto jääb sellesse seadmesse. See ei registreeri sind CollabRateri kasutajaks.",
+  "endedOne": "See testkoopia enam ei tööta. Sellesse ei saa enam midagi salvestada.",
+  "endedTwo": "Saad oma töö muuta failideks, mida saad kasutada, näiteks Wordi failideks.",
+  "endedSave": "Salvesta minu töö failidena"
 }

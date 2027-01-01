@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft 未能让你登录。请在那里重新登录。",
   "mailMicrosoftPrivate": "使用 Microsoft 时，你在 Microsoft 自己的页面上登录，CollabRater 永远看不到你的密码。",
   "setupOne": "一个免费密钥就足够开始使用。选择一个 AI，按步骤操作，然后提出你的第一个问题。",
-  "problemUnclear": "{ai} 没有对这个问题给出清楚的回答。请换一种说法提问。"
+  "problemUnclear": "{ai} 没有对这个问题给出清楚的回答。请换一种说法提问。",
+  "testNote": "此测试版可用至{date}。在这里创建的账户只保存在这台设备上，不会为你注册 CollabRater。",
+  "endedOne": "此测试版已停止使用。您不能再在其中保存任何内容。",
+  "endedTwo": "您可以把自己的作品转换成可以使用的文件，例如 Word 文件。",
+  "endedSave": "将我的作品保存为文件"
 }

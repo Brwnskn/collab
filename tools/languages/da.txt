@@ -714,3 +714,7 @@
 719|Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.
 720|Én gratis nøgle er nok til at begynde. Vælg en AI, følg trinnene, og stil så dit første spørgsmål.
 721|{ai} gav ikke et klart svar på dette spørgsmål. Stil det venligst med andre ord.
+722|Denne testkopi virker til og med {date}. Kontoen, du opretter her, bliver på denne enhed. Den tilmelder dig ikke CollabRater.
+723|Denne testkopi virker ikke længere. Du kan ikke gemme noget i den mere.
+724|Du kan lave dit arbejde om til filer, du kan bruge, for eksempel Word-filer.
+725|Gem mit arbejde som filer

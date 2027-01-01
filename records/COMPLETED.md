@@ -1,4 +1,4 @@
-# Completed: 37
+# Completed: 38
 Written by tools/check_list.py from the code itself. Do not change it by hand.
 
 Completed means that the code has it and the check found it. Whether it works on your tablet stands beside it.
@@ -40,3 +40,4 @@ Completed means that the code has it and the check found it. Whether it works on
 - [x] 67. Compound comes off the list. Groq shut it down on September 21 (not yet tried on the tablet)
 - [x] 69. A conversation you copy or download keeps the colors of the AIs (not yet tried on the tablet)
 - [x] 81. When one AI takes another’s place, the text stays with its AI and with the table, and the new AI knows all of it (not yet tried on the tablet)
+- [x] 88. A test copy ends after 60 days, needs no code, and people can still turn their work into files they can use (not yet tried on the tablet)

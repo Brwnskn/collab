@@ -697,5 +697,9 @@
   "mailMicrosoftNo": "Microsoft te nije prijavio. Prijavi se ondje ponovno.",
   "mailMicrosoftPrivate": "Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.",
   "setupOne": "Jedan besplatan ključ dovoljan je za početak. Odaberi AI, slijedi korake i zatim postavi svoje prvo pitanje.",
-  "problemUnclear": "{ai} nije dala jasan odgovor na ovo pitanje. Postavi ga drugim riječima."
+  "problemUnclear": "{ai} nije dala jasan odgovor na ovo pitanje. Postavi ga drugim riječima.",
+  "testNote": "Ova probna kopija radi do {date} Račun koji ovdje izradiš ostaje na ovom uređaju. Ne registrira te u CollabRater.",
+  "endedOne": "Ova probna kopija više ne radi. U njoj više ne možeš ništa spremiti.",
+  "endedTwo": "Svoj rad možeš pretvoriti u datoteke koje možeš koristiti, primjerice Word datoteke.",
+  "endedSave": "Spremi moj rad kao datoteke"
 }
