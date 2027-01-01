@@ -38,7 +38,7 @@
 "2. Susirask norimą DI ir paliesk mygtuką, kuris atidaro jo raktų puslapį.",
 "3. Ten prisijunk, sukurk naują raktą ir jį nukopijuok.",
 "4. Grįžk, įklijuok raktą ir paliesk Išbandyti ir išsaugoti.",
-"CollabRater išbando raktą prieš jį išsaugant."
+"CollabRater išbando raktą prieš jį išsaugant. Programa rodo veiksmus tavo kalba ir nuorodą į pačios įmonės vadovą, jei jis yra. Daugelis tokių vadovų yra tik anglų kalba."
 ],
 "helpWhat": [
 "Kas yra raktas",

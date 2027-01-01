@@ -128,7 +128,7 @@ CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods,
 2. Atrodi vajadzīgo MI un pieskaries pogai, kas atver tā atslēgu lapu.
 3. Piesakies tur, izveido jaunu atslēgu un nokopē to.
 4. Atgriezies, ielīmē atslēgu un pieskaries Izmēģināt un saglabāt.
-CollabRater izmēģina atslēgu, pirms to saglabā.
+CollabRater izmēģina atslēgu, pirms to saglabā. Lietotne rāda soļus tavā valodā un saiti uz uzņēmuma ceļvedi, ja tāds ir. Daudzi no šiem ceļvežiem ir tikai angļu valodā.
 ## Kur dabūt katru atslēgu
 Gemini: aistudio.google.com/apikey. Bez maksas ārpus Eiropas, Apvienotās Karalistes un Šveices.
 GPT-OSS 20B: console.groq.com/keys. Bez maksas. Uzņēmums ir Groq.

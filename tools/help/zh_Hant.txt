@@ -128,7 +128,7 @@ CollabRater 不是 AI 公司，也不支付 AI 服務的費用。任何費用都
 2. 找到你想要的 AI，點開啟其金鑰頁面的按鈕。
 3. 在那裡登入，建立一個新金鑰並複製它。
 4. 回到這裡，貼上金鑰，然後點「測試並儲存」。
-CollabRater 會先測試金鑰，再儲存。
+CollabRater 會先測試金鑰，再儲存。應用程式會用你的語言顯示步驟，如果該公司有自己的指南，還會顯示連結。很多指南只有英文版。
 ## 在哪裡取得各個金鑰
 Gemini: aistudio.google.com/apikey。在歐洲、英國和瑞士以外免費。
 GPT-OSS 20B: console.groq.com/keys。免費。公司是 Groq。

@@ -128,7 +128,7 @@ CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o c
 2. Găsește IA-ul dorit și apasă pe butonul care îi deschide pagina de chei.
 3. Autentifică-te acolo, creează o cheie nouă și copiaz-o.
 4. Întoarce-te, lipește cheia și apasă pe Testează și salvează.
-CollabRater testează cheia înainte să o salveze.
+CollabRater testează cheia înainte să o salveze. Aplicația arată pașii în limba ta și un link către ghidul companiei, dacă are unul. Multe dintre aceste ghiduri sunt doar în engleză.
 ## De unde iei fiecare cheie
 Gemini: aistudio.google.com/apikey. Gratuit în afara Europei, Regatului Unit și Elveției.
 GPT-OSS 20B: console.groq.com/keys. Gratuit. Compania este Groq.

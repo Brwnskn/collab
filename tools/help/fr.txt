@@ -127,7 +127,7 @@ CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par un
 2. Trouve l’IA voulue et touche le bouton qui ouvre sa page des clés.
 3. Connecte-toi là-bas, crée une nouvelle clé et copie-la.
 4. Reviens, colle la clé et touche Tester et enregistrer.
-CollabRater teste la clé avant de l’enregistrer.
+CollabRater teste la clé avant de l’enregistrer. L’application montre les étapes dans ta langue, et un lien vers le guide de l’entreprise s’il existe. Beaucoup de ces guides sont seulement en anglais.
 ## Où obtenir chaque clé
 Gemini : aistudio.google.com/apikey. Gratuit hors d’Europe, du Royaume-Uni et de la Suisse.
 GPT-OSS 20B : console.groq.com/keys. Gratuit. L’entreprise s’appelle Groq.

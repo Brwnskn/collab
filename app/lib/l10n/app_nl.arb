@@ -702,5 +702,6 @@
   "endedOne": "Deze testkopie werkt niet meer. Je kunt er niets meer in opslaan.",
   "endedTwo": "Je kunt je werk omzetten in bestanden die je kunt gebruiken, zoals Word-bestanden.",
   "endedSave": "Mijn werk opslaan als bestanden",
-  "tooSmall": "CollabRater heeft minstens 3 GB geheugen en een processor met minstens 2 kernen nodig. Dit apparaat heeft minder."
+  "tooSmall": "CollabRater heeft minstens 3 GB geheugen en een processor met minstens 2 kernen nodig. Dit apparaat heeft minder.",
+  "keyGuide": "Zo krijg je de sleutel: handleiding van {company}"
 }

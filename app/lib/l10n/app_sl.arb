@@ -702,5 +702,6 @@
   "endedOne": "Ta preizkusna kopija ne deluje več. Vanjo ne moreš več ničesar shraniti.",
   "endedTwo": "Svoje delo lahko pretvoriš v datoteke, ki jih lahko uporabljaš, na primer v Wordove datoteke.",
   "endedSave": "Shrani moje delo kot datoteke",
-  "tooSmall": "CollabRater potrebuje vsaj 3 GB pomnilnika in procesor z vsaj 2 jedroma. Ta naprava ima manj."
+  "tooSmall": "CollabRater potrebuje vsaj 3 GB pomnilnika in procesor z vsaj 2 jedroma. Ta naprava ima manj.",
+  "keyGuide": "Kako dobiš ključ: vodnik podjetja {company}"
 }

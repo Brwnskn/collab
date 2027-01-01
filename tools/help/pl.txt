@@ -128,7 +128,7 @@ CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łą
 2. Znajdź AI, którą chcesz, i dotknij przycisku otwierającego jej stronę kluczy.
 3. Zaloguj się tam, utwórz nowy klucz i skopiuj go.
 4. Wróć, wklej klucz i dotknij Sprawdź i zapisz.
-CollabRater sprawdza klucz, zanim go zapisze.
+CollabRater sprawdza klucz, zanim go zapisze. Aplikacja pokazuje kroki w twoim języku oraz link do poradnika firmy, jeśli go ma. Wiele z tych poradników jest tylko po angielsku.
 ## Skąd wziąć każdy klucz
 Gemini: aistudio.google.com/apikey. Za darmo poza Europą, Wielką Brytanią i Szwajcarią.
 GPT-OSS 20B: console.groq.com/keys. Za darmo. Ta firma to Groq.

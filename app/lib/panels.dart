@@ -471,6 +471,15 @@ class _KeysState extends State<_Keys> {
                             label: Text(a.id == 'ollama' ? 'ollama.com' : t.openKeyPage(keyCompany(a))),
                           ),
                         ),
+                        if (keyGuide(a, Localizations.localeOf(context).languageCode) case final guide?) Align(
+                          alignment: AlignmentDirectional.centerStart,
+                          child: TextButton.icon(
+                            key: Key('guide-${a.id}'),
+                            onPressed: () => openLink(guide),
+                            icon: const Icon(Icons.menu_book_outlined, size: 18),
+                            label: Text(t.keyGuide(keyCompany(a))),
+                          ),
+                        ),
                         // An affiliate link always says so, right beside it.
                         if (affiliates.contains(a.id)) Text(t.earnNote, style: const TextStyle(fontWeight: FontWeight.bold)),
                         TextField(

@@ -127,7 +127,7 @@ CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von
 2. Such die gewünschte KI und tippe auf die Taste, die ihre Schlüsselseite öffnet.
 3. Melde dich dort an, erstelle einen neuen Schlüssel und kopiere ihn.
 4. Komm zurück, füge den Schlüssel ein und tippe auf „Testen und speichern“.
-CollabRater testet den Schlüssel, bevor es ihn speichert.
+CollabRater testet den Schlüssel, bevor es ihn speichert. Die App zeigt dir die Schritte in deiner Sprache und einen Link zur Anleitung des Unternehmens, wenn es eine gibt. Viele dieser Anleitungen gibt es nur auf Englisch.
 ## Wo du jeden Schlüssel bekommst
 Gemini: aistudio.google.com/apikey. Kostenlos außerhalb von Europa, Großbritannien und der Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Kostenlos. Das Unternehmen heißt Groq.

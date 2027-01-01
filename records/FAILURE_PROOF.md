@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-161 failures:
+162 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
 - 77 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 28 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 29 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 11d1a8b0ec01bc8c.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are b77fbd76e389fe2e, so the app has changed since.
+Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 8c3324e041b1197c.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 92117053893f4372, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1353,3 +1353,11 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “free time starts when the first key is in, and pauses after 10 quiet minutes” in `app/test/widget_test.dart`: NOT RUN YET
   - “the key page stops the clock while it is open, and every AI at the table links to its page” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Get a key on a real device and look at the time that is left.
+
+## F162: NOT PROVEN
+- **How to see it:** Open the key page of an AI.
+- **Cause:** There was no link to the company's guide.
+- **Files:** app/lib/ai.dart, app/lib/panels.dart
+- **Test results:**
+  - “every AI in the lists has the address of its key page” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Tap each guide on a real device.

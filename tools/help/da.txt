@@ -128,7 +128,7 @@ CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-f
 2. Find den AI, du vil have, og tryk på knappen, der åbner dens nøgleside.
 3. Log ind dér, lav en ny nøgle, og kopier den.
 4. Kom tilbage, sæt nøglen ind, og tryk på Test og gem.
-CollabRater tester nøglen, før den gemmes.
+CollabRater tester nøglen, før den gemmes. Appen viser trinene på dit sprog og et link til firmaets egen vejledning, hvis der er en. Mange af de vejledninger findes kun på engelsk.
 ## Hvor du får hver nøgle
 Gemini: aistudio.google.com/apikey. Gratis uden for Europa, Storbritannien og Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Firmaet hedder Groq.

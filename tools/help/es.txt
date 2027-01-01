@@ -128,7 +128,7 @@ CollabRater no puede funcionar sin una clave. Una clave es un código largo de u
 2. Busca la IA que quieres y toca el botón que abre su página de claves.
 3. Inicia sesión allí, crea una clave nueva y cópiala.
 4. Vuelve, pega la clave y toca Probar y guardar.
-CollabRater prueba la clave antes de guardarla.
+CollabRater prueba la clave antes de guardarla. La app muestra los pasos en tu idioma y un enlace a la guía de la empresa, si la tiene. Muchas de esas guías están solo en inglés.
 ## Dónde conseguir cada clave
 Gemini: aistudio.google.com/apikey. Gratis fuera de Europa, el Reino Unido y Suiza.
 GPT-OSS 20B: console.groq.com/keys. Gratis. La empresa es Groq.

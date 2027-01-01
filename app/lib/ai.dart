@@ -1020,6 +1020,51 @@ const keyPages = {
   'ollama': 'https://ollama.com/download',
 };
 
+/// Each company's own page about getting a key. Carl, Jan 1, 2027. Found on that day. Where a company has none that was found, only the app's own steps show.
+const _guides = {
+  'chatgpt': 'https://developers.openai.com/api/docs/quickstart',
+  'claude': 'https://platform.claude.com/docs/en/get-api-key',
+  'gemini': 'https://ai.google.dev/gemini-api/docs/api-key',
+  'gemini-flash': 'https://ai.google.dev/gemini-api/docs/api-key',
+  'perplexity': 'https://docs.perplexity.ai/docs/getting-started/quickstart',
+  'gpt-oss': 'https://console.groq.com/docs/quickstart',
+  'mistral-small': 'https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key',
+  'apertus': 'https://platform.publicai.co',
+  // By service, for the AIs that come through one.
+  'openrouter': 'https://openrouter.ai/docs/api-keys',
+  'groq': 'https://console.groq.com/docs/quickstart',
+  'xai': 'https://docs.x.ai/docs/quickstart',
+  'cohere': 'https://docs.cohere.com/docs/rate-limits',
+  'deepseek': 'https://api-docs.deepseek.com/',
+  'inception': 'https://docs.inceptionlabs.ai/get-started',
+  'arcee': 'https://docs.arcee.ai/',
+  'poolside': 'https://docs.poolside.ai/api/authentication',
+  'publicai': 'https://platform.publicai.co',
+  'moonshot': 'https://platform.kimi.ai/docs/get-api-key',
+  'minimax': 'https://platform.minimax.io/docs/guides/quickstart-preparation',
+  'stepfun': 'https://platform.stepfun.ai/docs/en/quickstart/overview',
+  'xiaomi': 'https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call',
+  'upstage': 'https://console.upstage.ai/docs/getting-started/quick-start',
+  'sarvam': 'https://docs.sarvam.ai/api/getting-started/quickstart',
+};
+
+/// The guides that the company also has in another language.
+const _guidesIn = {
+  'claude': {
+    'es': 'https://platform.claude.com/docs/es/get-api-key',
+    'pt': 'https://platform.claude.com/docs/pt-BR/get-api-key',
+    'ru': 'https://platform.claude.com/docs/ru/get-api-key',
+  },
+  'mistral-small': {'fr': 'https://docs.mistral.ai/fr/getting-started/quickstarts/studio/activate-and-generate-api-key'},
+  'xiaomi': {'zh': 'https://mimo.mi.com/docs/zh-CN/quick-start/summary/first-api-call'},
+};
+
+/// The company's own guide to its key, in [language] where it has one. Null if none was found.
+String? keyGuide(AiInfo a, String language) {
+  final id = _guides.containsKey(a.id) ? a.id : a.from;
+  return _guidesIn[id]?[language] ?? _guides[id];
+}
+
 /// Companies that pay B² when someone buys through a link here. There are none yet.
 /// A company in this list gets the words "We earn money if you buy" beside its link.
 const affiliates = <String>{};

@@ -128,7 +128,7 @@ CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungia
 2. Susirask norimą DI ir paliesk mygtuką, kuris atidaro jo raktų puslapį.
 3. Ten prisijunk, sukurk naują raktą ir jį nukopijuok.
 4. Grįžk, įklijuok raktą ir paliesk Išbandyti ir išsaugoti.
-CollabRater išbando raktą prieš jį išsaugant.
+CollabRater išbando raktą prieš jį išsaugant. Programa rodo veiksmus tavo kalba ir nuorodą į pačios įmonės vadovą, jei jis yra. Daugelis tokių vadovų yra tik anglų kalba.
 ## Kur gauti kiekvieną raktą
 Gemini: aistudio.google.com/apikey. Nemokamai už Europos, Jungtinės Karalystės ir Šveicarijos ribų.
 GPT-OSS 20B: console.groq.com/keys. Nemokamai. Įmonė yra „Groq“.

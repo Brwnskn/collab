@@ -702,5 +702,6 @@
   "endedOne": "此測試版已停止使用。您不能再在其中儲存任何內容。",
   "endedTwo": "您可以把自己的作品轉換成可以使用的檔案，例如 Word 檔案。",
   "endedSave": "將我的作品儲存為檔案",
-  "tooSmall": "CollabRater 至少需要 3 GB 記憶體和 2 核處理器。這台裝置達不到要求。"
+  "tooSmall": "CollabRater 至少需要 3 GB 記憶體和 2 核處理器。這台裝置達不到要求。",
+  "keyGuide": "如何取得金鑰：{company} 的指南"
 }

@@ -702,5 +702,6 @@
   "endedOne": "Táto testovacia kópia už nefunguje. Už v nej nemôžeš nič uložiť.",
   "endedTwo": "Svoju prácu môžeš premeniť na súbory, ktoré môžeš používať, napríklad na súbory Wordu.",
   "endedSave": "Uložiť moju prácu ako súbory",
-  "tooSmall": "CollabRater potrebuje aspoň 3 GB pamäte a procesor aspoň s 2 jadrami. Toto zariadenie má menej."
+  "tooSmall": "CollabRater potrebuje aspoň 3 GB pamäte a procesor aspoň s 2 jadrami. Toto zariadenie má menej.",
+  "keyGuide": "Ako získať kľúč: návod {company}"
 }

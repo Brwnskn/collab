@@ -128,7 +128,7 @@ CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provo
 2. Najdi AI, kterou chceš, a klepni na tlačítko, které otevře její stránku klíčů.
 3. Přihlas se tam, vytvoř nový klíč a zkopíruj ho.
 4. Vrať se, vlož klíč a klepni na Vyzkoušet a uložit.
-CollabRater klíč vyzkouší, než ho uloží.
+CollabRater klíč vyzkouší, než ho uloží. Aplikace ukáže kroky ve tvém jazyce a odkaz na návod firmy, pokud nějaký má. Mnohé z těch návodů jsou jen v angličtině.
 ## Kde získáš jednotlivé klíče
 Gemini: aistudio.google.com/apikey. Zdarma mimo Evropu, Spojené království a Švýcarsko.
 GPT-OSS 20B: console.groq.com/keys. Zdarma. Firma se jmenuje Groq.

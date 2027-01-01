@@ -128,7 +128,7 @@ CollabRater ei toimi ilman avainta. Avain on tekoäly-yritykseltä saatava pitk�
 2. Etsi haluamasi tekoäly ja napauta painiketta, joka avaa sen avainsivun.
 3. Kirjaudu siellä sisään, luo uusi avain ja kopioi se.
 4. Palaa takaisin, liitä avain ja napauta Testaa ja tallenna.
-CollabRater testaa avaimen ennen kuin tallentaa sen.
+CollabRater testaa avaimen ennen kuin tallentaa sen. Sovellus näyttää vaiheet omalla kielelläsi ja linkin yrityksen omaan ohjeeseen, jos sellainen on. Monet niistä ovat vain englanniksi.
 ## Mistä mikäkin avain saadaan
 Gemini: aistudio.google.com/apikey. Ilmainen Euroopan, Ison-Britannian ja Sveitsin ulkopuolella.
 GPT-OSS 20B: console.groq.com/keys. Ilmainen. Yritys on Groq.

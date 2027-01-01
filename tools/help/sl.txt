@@ -128,7 +128,7 @@ CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, 
 2. Poišči UI, ki jo želiš, in tapni gumb, ki odpre njeno stran s ključi.
 3. Tam se prijavi, ustvari nov ključ in ga kopiraj.
 4. Vrni se, prilepi ključ in tapni Preizkusi in shrani.
-CollabRater ključ preizkusi, preden ga shrani.
+CollabRater ključ preizkusi, preden ga shrani. Aplikacija pokaže korake v tvojem jeziku in povezavo do vodnika podjetja, če ga ima. Veliko teh vodnikov je samo v angleščini.
 ## Kje dobiš posamezni ključ
 Gemini: aistudio.google.com/apikey. Brezplačno zunaj Evrope, Združenega kraljestva in Švice.
 GPT-OSS 20B: console.groq.com/keys. Brezplačno. Podjetje je Groq.

@@ -1266,5 +1266,13 @@
   "endedOne": "This test copy no longer works. You can’t save anything in it any more.",
   "endedTwo": "You can turn your work into files you can use, such as Word files.",
   "endedSave": "Save my work as files",
-  "tooSmall": "CollabRater needs at least 3 GB of memory and a processor with at least 2 cores. This device has less."
+  "tooSmall": "CollabRater needs at least 3 GB of memory and a processor with at least 2 cores. This device has less.",
+  "keyGuide": "How to get the key: {company}’s guide",
+  "@keyGuide": {
+    "placeholders": {
+      "company": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -702,5 +702,6 @@
   "endedOne": "Esta cópia de teste já não funciona. Já não podes guardar nada nela.",
   "endedTwo": "Podes transformar o teu trabalho em ficheiros que podes usar, como ficheiros Word.",
   "endedSave": "Guardar o meu trabalho como ficheiros",
-  "tooSmall": "O CollabRater precisa de pelo menos 3 GB de memória e de um processador com pelo menos 2 núcleos. Este dispositivo tem menos."
+  "tooSmall": "O CollabRater precisa de pelo menos 3 GB de memória e de um processador com pelo menos 2 núcleos. Este dispositivo tem menos.",
+  "keyGuide": "Como obter a chave: guia da {company}"
 }

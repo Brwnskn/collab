@@ -62,3 +62,9 @@
 - **Dec 31, 2026, Carl by voice:** The free plan keeps both limits, 10 hours a week and the messages, whichever comes first. Nothing about them was changed (D07: 20 messages a day).
 - **Dec 31, 2026, Carl by voice:** Bielik is out. Its company's answer was never understood.
 - **Dec 31, 2026, Carl by voice:** The table is not free. People get 10 hours a week or 20 messages a day to try it, and after that it costs $5 a month.
+- **Jan 1, 2027, Carl by voice:** Nobody sits at the table without a key of their own, so B² never pays for an answer. The finished app can't be built any other way (`kRequiresAiKeys`).
+- **Jan 1, 2027, Carl by voice:** Free time starts when the first key is in. Getting a key and putting it in never uses it up. Nothing announces when it starts. The box still shows what is left.
+- **Jan 1, 2027, Carl by voice:** Every AI is a link to its company, at the table and in every list, and each key page links to the company's own guide where there is one.
+- **Jan 1, 2027, Carl by voice:** CollabRater is sold in the stores only: Google Play, the App Store, the Microsoft Store and the Amazon Appstore. Linux is sold on B²'s own site. The website sends people to the store of their device.
+- **Jan 1, 2027, Carl by voice:** Kindle (Amazon Fire) tablets are in now. D19 said later.
+- **Jan 1, 2027, Carl by voice:** The voices are add-ons, the same way for Microsoft, Apple, Amazon and Linux.

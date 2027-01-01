@@ -702,5 +702,6 @@
   "endedOne": "Bu test kopyası artık çalışmıyor. İçine artık hiçbir şey kaydedemezsin.",
   "endedTwo": "Çalışmanı kullanabileceğin dosyalara, örneğin Word dosyalarına dönüştürebilirsin.",
   "endedSave": "Çalışmamı dosya olarak kaydet",
-  "tooSmall": "CollabRater en az 3 GB bellek ve en az 2 çekirdekli bir işlemci ister. Bu cihazda daha az var."
+  "tooSmall": "CollabRater en az 3 GB bellek ve en az 2 çekirdekli bir işlemci ister. Bu cihazda daha az var.",
+  "keyGuide": "Anahtar nasıl alınır: {company} kılavuzu"
 }

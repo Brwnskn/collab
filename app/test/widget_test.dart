@@ -814,8 +814,15 @@ void main() {
 
     test('every AI in the lists has the address of its key page', () {
       for (final a in [...allAis, ...fieldAis]) {
+        // EuroLLM only exists in the automatic tests, and nobody gives a key for it.
+        if (a.id == 'eurollm') continue;
         expect(Uri.tryParse(keyPage(a) ?? '')?.scheme, 'https', reason: a.id);
       }
+      final guides = [for (final a in fieldAis) if (keyGuide(a, 'en') case final g?) g];
+      expect(guides.length, greaterThan(35));
+      expect(guides.every((g) => Uri.parse(g).scheme == 'https'), isTrue);
+      expect(keyGuide(aiById('claude'), 'es'), contains('/es/'));
+      expect(keyGuide(aiById('claude'), 'de'), keyGuide(aiById('claude'), 'en'), reason: 'there is none in that language');
       expect(freeKeysIn('us').first, 'gemini', reason: 'the free ones come first');
     });
 

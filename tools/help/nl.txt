@@ -128,7 +128,7 @@ CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-
 2. Zoek de AI die je wilt en tik op de knop die de sleutelpagina opent.
 3. Log daar in, maak een nieuwe sleutel en kopieer die.
 4. Kom terug, plak de sleutel en tik op Testen en opslaan.
-CollabRater test de sleutel voordat die wordt opgeslagen.
+CollabRater test de sleutel voordat die wordt opgeslagen. De app toont de stappen in jouw taal, en een link naar de handleiding van het bedrijf als die er is. Veel van die handleidingen zijn alleen in het Engels.
 ## Waar je elke sleutel krijgt
 Gemini: aistudio.google.com/apikey. Gratis buiten Europa, het Verenigd Koninkrijk en Zwitserland.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Het bedrijf is Groq.
