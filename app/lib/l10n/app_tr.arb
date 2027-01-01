@@ -716,5 +716,6 @@
   "payKeys": "CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.",
   "payCloud": "CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.",
   "noCookies": "Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.",
-  "ownCloud": "Kendi bulut depolaman"
+  "ownCloud": "Kendi bulut depolaman",
+  "galleryHere": "Burada yalnızca bu cihazda kayıtlı olanlar görünür."
 }

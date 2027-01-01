@@ -716,5 +716,6 @@
   "payKeys": "CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.",
   "payCloud": "CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.",
   "noCookies": "Nepoužíváme cookies. Web si pamatuje jen tvůj jazyk a přihlášení, ve tvém vlastním prohlížeči. Neukládáme tvé chaty, fotky ani soubory. Uchováváme jen to, co potřebuje tvůj účet, například e-mailovou adresu. Když platíš, údaje o kartě má platební společnost, ne my.",
-  "ownCloud": "Tvoje vlastní cloudové úložiště"
+  "ownCloud": "Tvoje vlastní cloudové úložiště",
+  "galleryHere": "Tady se zobrazuje jen to, co je uložené v tomto zařízení."
 }

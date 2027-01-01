@@ -716,5 +716,6 @@
   "payKeys": "CollabRater ne paie pas tes clés d’accès. Tu les obtiens auprès des entreprises d’IA et tu leur paies ce que tu utilises.",
   "payCloud": "CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.",
   "noCookies": "Nous n’utilisons pas de cookies. Le site retient seulement ta langue et ta connexion, dans ton propre navigateur. Nous n’enregistrons pas tes discussions, tes photos ni tes fichiers. Nous gardons seulement ce qu’il faut pour ton compte, comme ton adresse e-mail. Si tu paies, c’est l’entreprise de paiement qui garde les données de ta carte, pas nous.",
-  "ownCloud": "Ton propre stockage cloud"
+  "ownCloud": "Ton propre stockage cloud",
+  "galleryHere": "Seul ce qui est enregistré sur cet appareil apparaît ici."
 }

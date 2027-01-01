@@ -716,5 +716,6 @@
   "payKeys": "„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.",
   "payCloud": "„CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.",
   "noCookies": "Slapukų nenaudojame. Svetainė prisimena tik tavo kalbą ir prisijungimą, tavo paties naršyklėje. Neišsaugome tavo pokalbių, nuotraukų ir failų. Laikome tik tai, ko reikia tavo paskyrai, pavyzdžiui, el. pašto adresą. Jei moki, kortelės duomenis saugo mokėjimų įmonė, o ne mes.",
-  "ownCloud": "Tavo debesies saugykla"
+  "ownCloud": "Tavo debesies saugykla",
+  "galleryHere": "Čia rodoma tik tai, kas išsaugota šiame įrenginyje."
 }

@@ -716,5 +716,6 @@
   "payKeys": "CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.",
   "payCloud": "CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.",
   "noCookies": "Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.",
-  "ownCloud": "Sinu enda pilveruum"
+  "ownCloud": "Sinu enda pilveruum",
+  "galleryHere": "Siin on näha ainult see, mis on salvestatud sellesse seadmesse."
 }

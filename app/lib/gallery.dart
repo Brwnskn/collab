@@ -120,7 +120,7 @@ class _GalleryState extends State<_Gallery> {
           // Files in a project have no date of their own.
           final kept = [for (final p in w.projects) ...p.files];
           return Gap([
-            Text(t.galleryKeeps),
+            Text('${t.galleryKeeps} ${t.galleryHere}'),
             Text(t.payCloud, style: const TextStyle(fontWeight: FontWeight.bold)),
             Wrap(spacing: 8, runSpacing: 4, children: [
               for (final (id, words, count) in [

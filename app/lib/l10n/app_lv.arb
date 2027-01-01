@@ -716,5 +716,6 @@
   "payKeys": "CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.",
   "payCloud": "CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.",
   "noCookies": "Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.",
-  "ownCloud": "Tava mākoņkrātuve"
+  "ownCloud": "Tava mākoņkrātuve",
+  "galleryHere": "Šeit redzams tikai tas, kas saglabāts šajā ierīcē."
 }

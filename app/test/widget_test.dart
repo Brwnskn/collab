@@ -4234,6 +4234,7 @@ void main() {
       await tap(tester, find.byKey(const Key('galleryPart-chats')));
       expect(find.text(c.title), findsWidgets);
       expect(find.byKey(const Key('cloud-Dropbox')), findsOneWidget);
+      expect(find.textContaining('saved on this device shows here'), findsOneWidget);
       expect(find.textContaining('does not pay for your cloud storage'), findsNWidgets(2), reason: 'at the beginning and at the end');
       c.messages.first.files.removeRange(1, 3);
       world.w.docs.removeAt(0);

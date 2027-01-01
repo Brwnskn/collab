@@ -716,5 +716,6 @@
   "payKeys": "CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.",
   "payCloud": "CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.",
   "noCookies": "No usamos cookies. El sitio web solo recuerda tu idioma y tu inicio de sesión, en tu propio navegador. No guardamos tus chats, fotos ni archivos. Solo conservamos lo que tu cuenta necesita, como tu correo electrónico. Si pagas, la empresa de pagos guarda los datos de tu tarjeta, no nosotros.",
-  "ownCloud": "Tu propio almacenamiento en la nube"
+  "ownCloud": "Tu propio almacenamiento en la nube",
+  "galleryHere": "Aquí solo aparece lo que está guardado en este dispositivo."
 }

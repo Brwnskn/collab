@@ -716,5 +716,6 @@
   "payKeys": "CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.",
   "payCloud": "CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.",
   "noCookies": "Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.",
-  "ownCloud": "Twoje miejsce w chmurze"
+  "ownCloud": "Twoje miejsce w chmurze",
+  "galleryHere": "Tutaj widać tylko to, co jest zapisane na tym urządzeniu."
 }

@@ -1287,5 +1287,6 @@
   "payKeys": "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
   "payCloud": "CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.",
   "noCookies": "We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.",
-  "ownCloud": "Your own cloud storage"
+  "ownCloud": "Your own cloud storage",
+  "galleryHere": "Only what’s saved on this device shows here."
 }

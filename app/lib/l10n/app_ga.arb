@@ -716,5 +716,6 @@
   "payKeys": "Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú.",
   "payCloud": "Ní íocann CollabRater as do stóras néil. Roghnaíonn tú féin é, agus má tá costas air, íocann tú an comhlacht sin.",
   "noCookies": "Ní úsáidimid fianáin. Ní choinníonn an suíomh ach do theanga agus do shíniú isteach, i do bhrabhsálaí féin. Ní shábhálaimid do chomhráite, do ghrianghraif ná do chomhaid. Ní choinnímid ach an méid atá de dhíth ar do chuntas, mar shampla do sheoladh ríomhphoist. Má íocann tú, is ag an gcomhlacht íocaíochta atá sonraí do chárta, ní againne.",
-  "ownCloud": "Do stóras néil féin"
+  "ownCloud": "Do stóras néil féin",
+  "galleryHere": "Ní thaispeántar anseo ach an méid atá sábháilte ar an ngléas seo."
 }

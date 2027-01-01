@@ -716,5 +716,6 @@
   "payKeys": "CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.",
   "payCloud": "CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.",
   "noCookies": "Nu folosim cookie-uri. Site-ul ține minte doar limba și autentificarea ta, în propriul tău browser. Nu salvăm conversațiile, fotografiile sau fișierele tale. Păstrăm doar ce are nevoie contul tău, de exemplu adresa de e-mail. Dacă plătești, datele cardului sunt la compania de plăți, nu la noi.",
-  "ownCloud": "Propriul tău spațiu în cloud"
+  "ownCloud": "Propriul tău spațiu în cloud",
+  "galleryHere": "Aici apare doar ce este salvat pe acest dispozitiv."
 }

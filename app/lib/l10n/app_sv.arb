@@ -716,5 +716,6 @@
   "payKeys": "CollabRater betalar inte dina åtkomstnycklar. Du får dem från AI-företagen och betalar dem för det du använder.",
   "payCloud": "CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.",
   "noCookies": "Vi använder inga cookies. Webbplatsen minns bara ditt språk och din inloggning, i din egen webbläsare. Vi sparar inte dina chattar, foton eller filer. Vi behåller bara det ditt konto behöver, till exempel din e-postadress. Om du betalar har betalföretaget dina kortuppgifter, inte vi.",
-  "ownCloud": "Din egen molnlagring"
+  "ownCloud": "Din egen molnlagring",
+  "galleryHere": "Här visas bara det som är sparat på den här enheten."
 }

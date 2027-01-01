@@ -716,5 +716,6 @@
   "payKeys": "CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.",
   "payCloud": "CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.",
   "noCookies": "Ma nużawx cookies. Is-sit jiftakar biss il-lingwa u d-dħul tiegħek, fil-browser tiegħek stess. Ma nissejvjawx iċ-chats, ir-ritratti jew il-fajls tiegħek. Inżommu biss dak li jeħtieġ il-kont tiegħek, bħall-indirizz tal-email. Jekk tħallas, id-dettalji tal-karta jżommhom il-kumpanija tal-ħlas, mhux aħna.",
-  "ownCloud": "Il-ħażna cloud tiegħek"
+  "ownCloud": "Il-ħażna cloud tiegħek",
+  "galleryHere": "Hawn jidher biss dak li hu ssejvjat fuq dan it-tagħmir."
 }

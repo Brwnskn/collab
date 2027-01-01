@@ -716,5 +716,6 @@
   "payKeys": "CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät.",
   "payCloud": "CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.",
   "noCookies": "Emme käytä evästeitä. Sivusto muistaa vain kielesi ja kirjautumisesi, omassa selaimessasi. Emme tallenna keskustelujasi, kuviasi tai tiedostojasi. Säilytämme vain sen, mitä tilisi tarvitsee, kuten sähköpostiosoitteesi. Jos maksat, korttitietosi ovat maksuyrityksellä, eivät meillä.",
-  "ownCloud": "Oma pilvitallennustilasi"
+  "ownCloud": "Oma pilvitallennustilasi",
+  "galleryHere": "Tässä näkyy vain se, mikä on tallennettu tälle laitteelle."
 }

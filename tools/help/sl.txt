@@ -219,7 +219,7 @@ Tapni tri pike ob klepetu in nato Shrani kot Word ali Shrani kot PDF.
 Kopiraj ves klepet: izberi samo besedilo in vire, samo slike ali vse. Vse se shrani kot ena datoteka ZIP med tvoje prenose, skupaj s slikami, datotekami in končanim delom. Aplikacija najprej pokaže, koliko prostora zavzame. Zasebni pogovori niso vključeni.
 ## Knjižnica
 CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
-Knjižnica sama hrani tvoje slike, dokumente in datoteke. Dokumenti in obrazci Word se prenesejo kot PDF.
+Knjižnica sama hrani tvoje slike, dokumente in datoteke. Dokumenti in obrazci Word se prenesejo kot PDF. Tu je prikazano samo to, kar je shranjeno v tej napravi.
 Odpri meni in tapni Knjižnica. Tam so slike, ki jih dodajaš, in slike, ki so jih naredili UI, iz vseh tvojih klepetov. Pod sliko tapni Kopiraj, da jo prilepiš drugam, ali Shrani, da jo shraniš med prenose. Če naprava ne more kopirati slik, aplikacija sliko shrani.
 Vse je razvrščeno po letu, mesecu in dnevu. Zgoraj izbereš fotografije, končano delo, datoteke ali klepete. Z gumbom za shranjevanje v mesecu shraniš ves mesec v eno datoteko, na primer na ločen disk.
 Knjižnica hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo. Varnostno kopijo imej v dveh napravah.

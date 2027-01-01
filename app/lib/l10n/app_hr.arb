@@ -716,5 +716,6 @@
   "payKeys": "CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.",
   "payCloud": "CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.",
   "noCookies": "Ne koristimo kolačiće. Web-stranica pamti samo tvoj jezik i prijavu, u tvom pregledniku. Ne spremamo tvoje razgovore, fotografije ni datoteke. Čuvamo samo ono što treba tvom računu, na primjer adresu e-pošte. Ako plaćaš, podatke o kartici čuva tvrtka za plaćanje, a ne mi.",
-  "ownCloud": "Tvoja pohrana u oblaku"
+  "ownCloud": "Tvoja pohrana u oblaku",
+  "galleryHere": "Ovdje se prikazuje samo ono što je spremljeno na ovom uređaju."
 }

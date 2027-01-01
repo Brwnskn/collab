@@ -219,7 +219,7 @@ Napauta keskustelun vieressä olevia kolmea pistettä ja sitten Tallenna Word-ti
 Kopioi koko keskustelu: valitse vain teksti ja lähteet, vain kuvat tai kaikki. Kaikki tallennetaan yhtenä ZIP-tiedostona latauksiisi, mukana kuvat, tiedostot ja valmiit työt. Sovellus näyttää ensin, kuinka paljon tilaa se vie. Yksityiset keskustelut eivät ole mukana.
 ## Kirjasto
 CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.
-Kirjasto säilyttää kuvasi, asiakirjasi ja tiedostosi itsestään. Asiakirjat ja Word-lomakkeet ladataan PDF-tiedostoina.
+Kirjasto säilyttää kuvasi, asiakirjasi ja tiedostosi itsestään. Asiakirjat ja Word-lomakkeet ladataan PDF-tiedostoina. Tässä näkyy vain se, mikä on tallennettu tälle laitteelle.
 Avaa valikko ja napauta Kirjasto. Siellä ovat lisäämäsi kuvat ja tekoälyjen tekemät kuvat kaikista keskusteluistasi. Napauta kuvan alla Kopioi, jos haluat liittää sen muualle, tai Tallenna, jos haluat sen latauksiisi. Jos laite ei voi kopioida kuvia, sovellus tallentaa kuvan.
 Kaikki on järjestetty vuoden, kuukauden ja päivän mukaan. Ylhäältä valitset kuvat, valmiit työt, tiedostot tai keskustelut. Kuukauden tallennuspainikkeella tallennat koko kuukauden yhteen tiedostoon, esimerkiksi erilliselle levylle.
 Kirjastoon mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle. Pidä varmuuskopio kahdella laitteella.

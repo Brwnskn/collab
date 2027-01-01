@@ -219,7 +219,7 @@ Sohbetin yanındaki üç noktaya, sonra Word olarak kaydet’e veya PDF olarak k
 Tüm sohbeti kopyala: yalnızca metni ve kaynakları, yalnızca resimleri ya da her şeyi seç. Her şey; resimler, dosyalar ve biten işlerle birlikte indirilenlerine tek bir ZIP dosyası olarak kaydedilir. Uygulama önce ne kadar yer kapladığını gösterir. Özel konuşmalar dahil değildir.
 ## Kitaplık
 CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.
-Kitaplık resimlerini, belgelerini ve dosyalarını kendiliğinden saklar. Belgeler ve Word formları PDF olarak iner.
+Kitaplık resimlerini, belgelerini ve dosyalarını kendiliğinden saklar. Belgeler ve Word formları PDF olarak iner. Burada yalnızca bu cihazda kayıtlı olanlar görünür.
 Menüyü aç ve “Kitaplık” seçeneğine dokun. Tüm sohbetlerindeki, eklediğin resimler ve yapay zekâların yaptığı resimler oradadır. Bir resmi başka yere yapıştırmak için altındaki “Kopyala” düğmesine, indirilenlerine koymak için “Kaydet” düğmesine dokun. Bir cihaz resim kopyalayamıyorsa uygulama resmi kaydeder.
 Her şey yıla, aya ve güne göre sıralıdır. Üstte fotoğrafları, biten işleri, dosyaları ya da sohbetleri seçersin. Bir ayın içindeki kaydet düğmesiyle o ayın tamamını tek bir dosyada, örneğin ayrı bir diske kaydedersin.
 Kitaplık çok şey tutar ve çabuk dolar. Çok sayıda resim cihazını yavaşlatabilir. En iyisi onları başka bir cihazda saklamaktır. İki cihazda yedek bulundur.
