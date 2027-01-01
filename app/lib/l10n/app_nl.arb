@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in.",
   "alsoElsewhere": "{n} geselecteerd. Sommige worden ook in andere chats of projecten gebruikt. ‘Alleen hier’ laat die met rust. ‘Elke kopie’ verwijdert ze overal, voorgoed.",
   "onlyHere": "Alleen hier",
-  "everyCopy": "Elke kopie"
+  "everyCopy": "Elke kopie",
+  "restoreNotSaved": "Het is terug, maar kon niet op dit apparaat worden opgeslagen. Maak ruimte en zet de back-up dan nog een keer terug."
 }

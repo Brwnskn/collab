@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila.",
   "alsoElsewhere": "Vybrané: {n}. Niektoré sa používajú aj v iných chatoch alebo projektoch. „Len tu“ ich nechá na pokoji. „Všetky kópie“ ich vymaže všade a navždy.",
   "onlyHere": "Len tu",
-  "everyCopy": "Všetky kópie"
+  "everyCopy": "Všetky kópie",
+  "restoreNotSaved": "Je to späť, ale na tomto zariadení sa to nepodarilo uložiť. Uvoľni miesto a potom zálohu obnov znova."
 }

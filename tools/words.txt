@@ -677,3 +677,4 @@ schedNoAi|{ai} was not ready, so this was not done. No other AI took its place.|
 alsoElsewhere|{n} selected. Some are also used in other chats or projects. Only here leaves those alone. Every copy deletes them everywhere, for good.|{n} ausgewählt. Manche werden auch in anderen Chats oder Projekten benutzt. „Nur hier“ lässt diese in Ruhe. „Jede Kopie“ löscht sie überall und für immer.
 onlyHere|Only here|Nur hier
 everyCopy|Every copy|Jede Kopie
+restoreNotSaved|It came back, but it could not be saved on this device. Make room, and then restore the backup again.|Es ist wieder da, ließ sich aber auf diesem Gerät nicht speichern. Schaffe Platz und stelle das Backup dann noch einmal wieder her.

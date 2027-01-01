@@ -1,3 +1,4 @@
+import 'dart:async' show unawaited;
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
@@ -20,6 +21,12 @@ class PictureOf extends StatefulWidget {
   State<PictureOf> createState() => _PictureOfState();
 }
 
+/// Flutter keeps opened pictures for a while, also when nobody sees them any more. 48 MB is enough for a few screens of small ones.
+/// It was 100 MB before, which is a lot on a small phone.
+void boundPictures() => PaintingBinding.instance.imageCache
+  ..maximumSizeBytes = 48 << 20
+  ..maximumSize = 200;
+
 /// Rings when pictures may have moved without anybody scrolling, for example because a month above them was opened.
 final picturesMoved = PicturesMoved();
 
@@ -29,6 +36,17 @@ class PicturesMoved extends ChangeNotifier {
 
 class _PictureOfState extends State<PictureOf> {
   Uint8List? _bytes;
+
+  /// The opened picture of [_bytes].
+  ImageProvider? _picture;
+  void _take(Uint8List? bytes) {
+    if (identical(bytes, _bytes)) return;
+    // ChatGPT's check, Jan 1, 2027: taking the widget away is not enough. Flutter's own store lets go of it here too.
+    final old = _picture;
+    if (old != null) unawaited(old.evict());
+    _bytes = bytes;
+    _picture = bytes == null || bytes.isEmpty ? null : ResizeImage.resizeIfNeeded(widget.cacheWidth, null, MemoryImage(bytes));
+  }
 
   /// ChatGPT's check, Jan 1, 2027: a month with hundreds of photos opened all of them at once. Where the size is known beforehand,
   /// a photo is fetched only when it is on the screen or close to it, and leaves the memory again when it is far away.
@@ -59,6 +77,7 @@ class _PictureOfState extends State<PictureOf> {
   void dispose() {
     picturesMoved.removeListener(_moved);
     _scroll?.removeListener(_soon);
+    _take(null);
     super.dispose();
   }
 
@@ -66,7 +85,7 @@ class _PictureOfState extends State<PictureOf> {
   void didUpdateWidget(PictureOf old) {
     super.didUpdateWidget(old);
     if (old.file.id == widget.file.id) return;
-    _bytes = null;
+    _take(null);
     _asked = false;
     _patient ? _soon() : _fetch();
   }
@@ -96,7 +115,7 @@ class _PictureOfState extends State<PictureOf> {
     } else {
       setState(() {
         _asked = false;
-        _bytes = null;
+        _take(null);
       });
     }
   }
@@ -114,11 +133,11 @@ class _PictureOfState extends State<PictureOf> {
   void _fetch() {
     final file = widget.file;
     _asked = true;
-    _bytes = file.here;
+    _take(file.here);
     if (_bytes != null) return;
     file.load().catchError((Object _) => Uint8List(0)).then((bytes) {
       // Nothing to show: the words for a damaged picture stand in its place.
-      if (mounted && _asked && widget.file.id == file.id) setState(() => _bytes = bytes);
+      if (mounted && _asked && widget.file.id == file.id) setState(() => _take(bytes));
     });
   }
 
@@ -126,10 +145,10 @@ class _PictureOfState extends State<PictureOf> {
   Widget build(BuildContext context) => switch (_bytes) {
         null => SizedBox(width: widget.width, height: widget.height ?? 160),
         final bytes when bytes.isEmpty => SizedBox(width: widget.width, height: widget.height, child: widget.damaged),
-        final bytes => Image.memory(bytes,
+        _ => Image(
+            image: _picture!,
             width: widget.width,
             height: widget.height,
-            cacheWidth: widget.cacheWidth,
             fit: widget.fit,
             semanticLabel: widget.file.name,
             errorBuilder: (_, _, _) => SizedBox(width: widget.width, height: widget.height, child: widget.damaged)),

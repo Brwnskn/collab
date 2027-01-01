@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats.",
   "alsoElsewhere": "{n} valda. Några används också i andra chattar eller projekt. ”Bara här” rör inte dem. ”Alla kopior” tar bort dem överallt, för alltid.",
   "onlyHere": "Bara här",
-  "everyCopy": "Alla kopior"
+  "everyCopy": "Alla kopior",
+  "restoreNotSaved": "Det är tillbaka, men kunde inte sparas på den här enheten. Gör plats och återställ sedan säkerhetskopian igen."
 }

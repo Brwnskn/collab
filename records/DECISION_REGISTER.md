@@ -80,3 +80,4 @@
 - **Jan 1, 2027, Carl by voice:** The app says that the email address is kept on file, and why. Payment goes through the app store, so B² has no card details. Each project has a line of its own in the menu.
 - **Jan 1, 2027:** Carl had the code checked by ChatGPT. All eight findings were right and are corrected (F169 to F176). Each one has a test. Nothing was sent to GitHub.
 - **Jan 1, 2027:** ChatGPT checked the corrections. All ten new findings were right and are corrected (F177 to F185), each with a test. Nothing was sent to GitHub.
+- **Jan 1, 2027:** Third check by ChatGPT. Five findings, all right, corrected as F186 to F190, each with a test. Nothing was sent to GitHub.

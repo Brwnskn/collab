@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} hazır değildi, bu yüzden bu yapılmadı. Yerine başka bir yapay zekâ geçmedi.",
   "alsoElsewhere": "{n} öğe seçildi. Bazıları başka sohbetlerde veya projelerde de kullanılıyor. “Yalnızca burada” onlara dokunmaz. “Her kopya” onları her yerden kalıcı olarak siler.",
   "onlyHere": "Yalnızca burada",
-  "everyCopy": "Her kopya"
+  "everyCopy": "Her kopya",
+  "restoreNotSaved": "Geri geldi ama bu cihaza kaydedilemedi. Yer aç ve sonra yedeği yeniden geri yükle."
 }

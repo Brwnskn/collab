@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen.",
   "alsoElsewhere": "{n} ausgewählt. Manche werden auch in anderen Chats oder Projekten benutzt. „Nur hier“ lässt diese in Ruhe. „Jede Kopie“ löscht sie überall und für immer.",
   "onlyHere": "Nur hier",
-  "everyCopy": "Jede Kopie"
+  "everyCopy": "Jede Kopie",
+  "restoreNotSaved": "Es ist wieder da, ließ sich aber auf diesem Gerät nicht speichern. Schaffe Platz und stelle das Backup dann noch einmal wieder her."
 }

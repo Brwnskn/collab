@@ -732,5 +732,6 @@
   "schedNoAi": "Ní raibh {ai} réidh, mar sin ní dhearnadh é seo. Níor ghlac aon AI eile a áit.",
   "alsoElsewhere": "{n} roghnaithe. Úsáidtear cuid acu i gcomhráite nó i dtionscadail eile freisin. Ní bhaineann “Anseo amháin” leo sin. Scriosann “Gach cóip” iad i ngach áit, go deo.",
   "onlyHere": "Anseo amháin",
-  "everyCopy": "Gach cóip"
+  "everyCopy": "Gach cóip",
+  "restoreNotSaved": "Tá sé ar ais, ach níorbh fhéidir é a shábháil ar an ngléas seo. Déan spás, agus ansin athchóirigh an cúltaca arís."
 }

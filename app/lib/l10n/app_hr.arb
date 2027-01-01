@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio.",
   "alsoElsewhere": "Odabrano: {n}. Neki se koriste i u drugim razgovorima ili projektima. „Samo ovdje” njih ne dira. „Sve kopije” briše ih svugdje i zauvijek.",
   "onlyHere": "Samo ovdje",
-  "everyCopy": "Sve kopije"
+  "everyCopy": "Sve kopije",
+  "restoreNotSaved": "Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju."
 }

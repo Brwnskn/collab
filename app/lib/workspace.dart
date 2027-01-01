@@ -28,6 +28,11 @@ class AccountChanged implements Exception {
   const AccountChanged();
 }
 
+/// What came back from a backup is here, but could not be written to the device.
+class NotSaved implements Exception {
+  const NotSaved();
+}
+
 /// A finished backup, with a mark of what is in it and for whom it was made.
 class Backup {
   const Backup._(this.text, this.mark, this.visit);
@@ -943,24 +948,53 @@ class Workspace extends ChangeNotifier {
   /// One that repeats and was cut off is due again at once.
   DateTime? get nextPlanned => scheduled.where((x) => x.on && (x.every.isNotEmpty || x.tries < 2)).map((x) => x.every.isNotEmpty && x.tries == 1 && !_starting ? _clock() : x.at).fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
 
-  /// What was done since somebody last asked. The notice on the phone is made from this.
+  /// What was done for the person who is here, since somebody last asked. The notice on the phone is made from this.
   final doneNow = <Scheduled>[];
+
+  /// The scheduled item that is being done now, until it is over.
+  Future<void> _running = Future.value();
+
+  /// Does everything that is due and writes it. ChatGPT's check, Jan 1, 2027: what is called done is exactly what the last save holds.
+  /// It waits for an item that somebody else started, and looks again when one came to an end during the save.
+  /// Nothing comes back when the person has changed meanwhile. With [last], this copy of the app writes nothing more afterwards.
+  Future<({List<Scheduled> done, bool saved})> finishDue({bool away = false, bool last = false}) async {
+    final mine = _visit, done = <Scheduled>[];
+    var saved = true;
+    for (var i = 0; i < 5 && !_cut; i++) {
+      await _running;
+      if (!await runDue(away: away) && !_starting) break;
+    }
+    do {
+      await _running;
+      if (_gone || mine != _visit) break;
+      // No wait between these two, so the save has all of them in it.
+      done.addAll(doneNow);
+      doneNow.clear();
+      saved = await save();
+    } while (saved && (_starting || doneNow.isNotEmpty));
+    if (last) saved = await settle() && saved;
+    if (_gone || mine != _visit || !mayRun) return (done: const <Scheduled>[], saved: saved);
+    return (done: [for (final x in done) if (_clock().difference(x.last!) < const Duration(minutes: 15)) x], saved: saved);
+  }
 
   /// Starts what is due. It waits while the AIs are at work or the user has just written something.
   /// With [away] nobody is there, and with [only] the user wants this one now. True when something was started.
   Future<bool> runDue({bool away = false, Scheduled? only}) async {
     final now = _clock();
-    if (_starting || _cut || !ready || !mayRun || busy || keysLocked || mustSetUp) return false;
+    if (_starting || _cut || _closed || !ready || !mayRun || busy || keysLocked || mustSetUp) return false;
     if (!away && only == null && _justActive) return false;
     if (_noRoom case final until? when only == null && now.isBefore(until)) return false;
     final due = only ?? scheduled.where((x) => x.isDue(now)).firstOrNull;
     if (due == null) return false;
     // ChatGPT's check, Jan 1, 2027: shut before the first wait, so nobody else can start the same thing meanwhile.
     _starting = true;
+    final over = Completer<void>();
+    _running = over.future;
     try {
       return await _doScheduled(due, now, away: away, byHand: only != null);
     } finally {
       _starting = false;
+      over.complete();
     }
   }
 
@@ -2170,9 +2204,10 @@ class Workspace extends ChangeNotifier {
       // A password for the cloud only is not used for the backups on this device.
       _backupPassword = settings.lockBackups ? password : null;
       settings.autoFingerprint = '';
-      // The time in the name keeps a freshly installed app from replacing an older app's backup.
-      if (settings.autoName.isEmpty) {
-        settings.autoName = 'CollabRater automatic ${_clock().toIso8601String().substring(0, 16).replaceAll('T', ' ').replaceAll(':', '-')}.collabrater';
+      // ChatGPT's check, Jan 1, 2027: the time alone is not enough. Two people can begin in the same minute, and one file would replace the other.
+      // So each person on each device has a number of their own in the name. It stays the same from then on.
+      if (!RegExp(r' [0-9a-f]{16}\.collabrater$').hasMatch(settings.autoName)) {
+        settings.autoName = 'CollabRater automatic ${_clock().toIso8601String().substring(0, 16).replaceAll('T', ' ').replaceAll(':', '-')} ${newId()}.collabrater';
       }
     }
     changed(now: true);
@@ -2230,7 +2265,8 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  /// Adds what is in the backup and removes nothing. Returns how many things came back.
+  /// Adds what is in the backup and removes nothing. Returns how many things came back, once all of it is written.
+  /// Throws [NotSaved] when they are here but the device could not keep them.
   Future<int> restoreBackup(String text, String password) async {
     final mine = _visit;
     final d = ((await Vault.openWithPassword(text, password)) as Map).cast<String, dynamic>();
@@ -2327,7 +2363,13 @@ class Workspace extends ChangeNotifier {
       if (!vocabulary.contains(v)) vocabulary.add(v);
     }
     chats.forEach(_fitTable);
-    changed(now: true);
+    notifyListeners();
+    onPlan?.call(nextPlanned);
+    // ChatGPT's check, Jan 1, 2027: nobody hears that it is back before it is really written.
+    _saveLater?.cancel();
+    final written = await save();
+    _same(mine);
+    if (!written) throw const NotSaved();
     return added;
   }
 
@@ -2374,6 +2416,18 @@ class Workspace extends ChangeNotifier {
     _paid = false;
     _voice = null;
     current = null;
+    // What was only in the memory goes too. Nothing of one person is there for the next.
+    doneNow.clear();
+    notBackedUp = const [];
+    _held.clear();
+    _colorsForNow.clear();
+    _colorsOf = null;
+    _password = null;
+    _turn = _turnChat = null;
+    _turnAt = null;
+    _lastActive = _started = _noRoom = null;
+    blockedBy = alone = _whyUnsafe = null;
+    goneAi = '';
   }
 }
 

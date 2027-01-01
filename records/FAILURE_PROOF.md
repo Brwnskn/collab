@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-185 failures:
+190 failures:
 - 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 52 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 57 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 34c0fb41fdd7135a, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 79bfb5ec70a5af9b, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1559,3 +1559,44 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “More about pass keys opens the built-in Help when the website does not answer” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Try it on a phone without internet.
+
+## F186: NOT PROVEN
+- **How to see it:** Let two accounts on one device make their first backup in the same minute.
+- **Cause:** Both had the same file.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “two people who make their first backup in the same minute never share a file” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Look at the files of two accounts on a phone.
+
+## F187: NOT PROVEN
+- **How to see it:** Restore a backup on a device that is full.
+- **Cause:** The app said that it is back.
+- **Files:** app/lib/workspace.dart, app/lib/panels.dart
+- **Test results:**
+  - “nobody hears that a backup came back before it is really saved” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Try it on a phone that is full.
+
+## F188: NOT PROVEN
+- **How to see it:** Let scheduled work end and sign in as somebody else.
+- **Cause:** The notice had the words of the first person.
+- **Files:** app/lib/workspace.dart, app/platform/android/kotlin/MainActivity.kt
+- **Test results:**
+  - “the notice names exactly what was saved, waits for what is still going on, and never crosses over to another person” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Switch accounts on a phone right after scheduled work.
+
+## F189: NOT PROVEN
+- **How to see it:** Let something scheduled end while the app is saving.
+- **Cause:** It was called done and was not in the file.
+- **Files:** app/lib/workspace.dart, app/lib/main.dart
+- **Test results:**
+  - “the notice names exactly what was saved, waits for what is still going on, and never crosses over to another person” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Compare the notice and the chat on a phone.
+
+## F190: NOT PROVEN
+- **How to see it:** Scroll through hundreds of photos.
+- **Cause:** Flutter kept them up to 100 MB.
+- **Files:** app/lib/picture.dart, app/lib/main.dart
+- **Test results:**
+  - “scrolling through many photos again and again does not fill the store of opened pictures” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a month with many photos opens only those near the screen” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Scroll through 300 photos on a small phone and look at the memory.

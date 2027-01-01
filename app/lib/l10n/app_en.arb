@@ -1345,5 +1345,6 @@
     }
   },
   "onlyHere": "Only here",
-  "everyCopy": "Every copy"
+  "everyCopy": "Every copy",
+  "restoreNotSaved": "It came back, but it could not be saved on this device. Make room, and then restore the backup again."
 }

@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} nebija gatavs, tāpēc tas netika izdarīts. Neviens cits MI nestājās vietā.",
   "alsoElsewhere": "Atlasīti {n}. Dažus izmanto arī citās sarunās vai projektos. “Tikai šeit” tos neaiztiek. “Visas kopijas” izdzēš tos visur uz visiem laikiem.",
   "onlyHere": "Tikai šeit",
-  "everyCopy": "Visas kopijas"
+  "everyCopy": "Visas kopijas",
+  "restoreNotSaved": "Tas ir atpakaļ, bet to nevarēja saglabāt šajā ierīcē. Atbrīvo vietu un tad atjauno dublējumu vēlreiz."
 }

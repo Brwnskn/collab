@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} no estaba lista, así que esto no se hizo. Ninguna otra IA ocupó su lugar.",
   "alsoElsewhere": "{n} seleccionados. Algunos se usan también en otros chats o proyectos. «Solo aquí» no toca esos. «Todas las copias» los borra en todas partes, para siempre.",
   "onlyHere": "Solo aquí",
-  "everyCopy": "Todas las copias"
+  "everyCopy": "Todas las copias",
+  "restoreNotSaved": "Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad."
 }

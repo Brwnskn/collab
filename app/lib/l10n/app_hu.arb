@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére.",
   "alsoElsewhere": "{n} kiválasztva. Némelyiket más csevegések vagy projektek is használják. A „Csak itt” azokat békén hagyja. A „Minden példány” mindenhonnan végleg törli őket.",
   "onlyHere": "Csak itt",
-  "everyCopy": "Minden példány"
+  "everyCopy": "Minden példány",
+  "restoreNotSaved": "Visszajött, de ezen az eszközön nem sikerült menteni. Csinálj helyet, majd állítsd vissza újra a biztonsági mentést."
 }

@@ -1055,6 +1055,8 @@ Future<void> bringBack(BuildContext context, Workspace w) async {
     if (password == null || w.visit != mine) return;
     final n = await w.restoreBackup(text, password);
     if (context.mounted) tell(context, t.restored('$n'));
+  } on NotSaved {
+    if (context.mounted) tell(context, t.restoreNotSaved);
   } catch (_) {
     if (context.mounted) tell(context, t.restoreFailed);
   }

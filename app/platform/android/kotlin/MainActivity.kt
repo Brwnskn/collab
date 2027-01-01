@@ -1,6 +1,7 @@
 package com.bsquared.collabrater
 
 import android.app.Activity
+import android.app.NotificationManager
 import android.content.ActivityNotFoundException
 import android.content.ContentValues
 import android.content.Intent
@@ -58,6 +59,8 @@ class MainActivity : FlutterActivity() {
     override fun onResume() {
         super.onResume()
         seen = true
+        // Whoever opens the app sees the work in it. A notice that stayed would still show its words after somebody else has signed in.
+        getSystemService(NotificationManager::class.java).cancelAll()
     }
 
     override fun onPause() {

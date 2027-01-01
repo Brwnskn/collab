@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} var ikke klar, så dette blev ikke gjort. Ingen anden AI tog dens plads.",
   "alsoElsewhere": "{n} valgt. Nogle bruges også i andre chats eller projekter. \"Kun her\" rører ikke dem. \"Alle kopier\" sletter dem overalt, for altid.",
   "onlyHere": "Kun her",
-  "everyCopy": "Alle kopier"
+  "everyCopy": "Alle kopier",
+  "restoreNotSaved": "Det er tilbage, men kunne ikke gemmes på denne enhed. Gør plads, og gendan så sikkerhedskopien igen."
 }

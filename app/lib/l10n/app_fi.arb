@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} ei ollut valmis, joten tätä ei tehty. Mikään muu tekoäly ei tullut tilalle.",
   "alsoElsewhere": "{n} valittu. Osaa käytetään myös muissa keskusteluissa tai projekteissa. ”Vain täältä” jättää ne rauhaan. ”Kaikki kopiot” poistaa ne kaikkialta lopullisesti.",
   "onlyHere": "Vain täältä",
-  "everyCopy": "Kaikki kopiot"
+  "everyCopy": "Kaikki kopiot",
+  "restoreNotSaved": "Se palautui, mutta sitä ei voitu tallentaa tälle laitteelle. Vapauta tilaa ja palauta varmuuskopio sitten uudelleen."
 }

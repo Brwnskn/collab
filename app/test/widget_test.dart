@@ -28,7 +28,7 @@ import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
 import 'package:collabrater/panels.dart' show makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
-import 'package:collabrater/picture.dart' show PictureOf;
+import 'package:collabrater/picture.dart' show PictureOf, boundPictures;
 import 'package:collabrater/planner.dart' show awayReport, centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
@@ -2576,6 +2576,59 @@ void main() {
       expect(w.remindOfBackup(), isTrue, reason: 'the last message is not backed up yet');
     });
 
+    test('two people who make their first backup in the same minute never share a file', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 12);
+      final w = await workspace(vault: Vault(file, store), clock: () => now);
+      final kept = <String, String>{};
+      Future<bool> keep(String name, String text) async {
+        kept[name] = text;
+        return true;
+      }
+
+      Future<String> begin(String who) async {
+        await w.openFor('$who@example.com');
+        w.current!.messages.add(Message(who: 'user', name: '', text: 'words of $who'));
+        w.backedUp('password of $who');
+        expect(await w.backUpItself(keep), isTrue);
+        return w.settings.autoName;
+      }
+
+      final a = await begin('a'), b = await begin('b');
+      expect(a, isNot(b));
+      expect(kept.keys, [a, b]);
+      for (final (name, who) in [(a, 'a'), (b, 'b')]) {
+        expect(jsonEncode(await Vault.openWithPassword(kept[name]!, 'password of $who')), contains('words of $who'));
+      }
+      // The name stays, also after closing the app, so each new one replaces only the person's own.
+      await w.openFor('a@example.com');
+      await w.save();
+      final again = await workspace(vault: Vault(file, store), clock: () => now);
+      await again.openFor('a@example.com');
+      expect(again.settings.autoName, a);
+      again.current!.messages.add(Message(who: 'user', name: '', text: 'more'));
+      expect(await again.backUpItself(keep), isTrue);
+      expect(kept.keys, [a, b]);
+    });
+
+    test('nobody hears that a backup came back before it is really saved', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final from = await workspace();
+      from.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [Attachment(name: 'door.png', mime: 'image/png', bytes: Uint8List.fromList([1, 2, 3]))]));
+      final text = await from.backup('correct horse');
+      final store = MemoryStore(), file = File('${folder.path}/w'), v = _FullVault(file, store), w = await workspace(vault: v);
+      v.full = true;
+      await expectLater(w.restoreBackup(text, 'correct horse'), throwsA(isA<NotSaved>()));
+      expect(w.search('my shop'), hasLength(1), reason: 'it is here, and can be saved as soon as there is room');
+      v.full = false;
+      await w.restoreBackup(text, 'correct horse');
+      // Written by the time it says so, and not a moment later.
+      final again = await workspace(vault: Vault(file, store));
+      expect(await again.search('my shop').single.messages.single.files.single.load(), [1, 2, 3]);
+    });
+
     test('a damaged or missing photo comes back from the backup, in the same chat, and is checked before it counts', () async {
       final folder = await Directory.systemTemp.createTemp();
       addTearDown(() => folder.delete(recursive: true));
@@ -3251,6 +3304,48 @@ void main() {
       expect(await w.settle(), isFalse, reason: 'the last save failed, and it says so');
     });
 
+    test('the notice names exactly what was saved, waits for what is still going on, and never crosses over to another person', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 10, 1);
+      final w = Workspace(Vault(file, store), practice: true, clock: () => now, practicePause: const Duration(milliseconds: 15));
+      addTearDown(w.dispose);
+      await w.open();
+      await w.openFor('a@example.com');
+      w.schedule(Scheduled(text: 'Started by the clock', at: DateTime(2027, 1, 1, 10), every: 'day'));
+      // The clock of the app has begun it by the time the phone asks.
+      final clock = w.runDue(away: true);
+      final report = await w.finishDue(away: true);
+      expect(await clock, isTrue);
+      expect([for (final x in report.done) x.text], ['Started by the clock'], reason: 'it waited until that was over');
+      expect(report.saved, isTrue);
+      final written = await workspace(vault: Vault(file, store), clock: () => now);
+      await written.openFor('a@example.com');
+      expect((timesAsked(written, 'Started by the clock'), written.scheduled.single.ok, written.scheduled.single.tries), (1, true, 0), reason: 'what is called done is in the file');
+      expect((await w.finishDue(away: true)).done, isEmpty, reason: 'each one is named once');
+      // Done for one person, and another one signs in before the phone asks.
+      w.schedule(Scheduled(text: 'Secret of a', at: DateTime(2027, 1, 1, 10)));
+      expect(await w.runDue(away: true), isTrue);
+      expect(w.doneNow, hasLength(1));
+      await w.openFor('b@example.com');
+      expect(w.doneNow, isEmpty);
+      expect((await w.finishDue(away: true)).done, isEmpty);
+      // The same while it is still going on.
+      await w.openFor('a@example.com');
+      w.schedule(Scheduled(text: 'Another secret of a', at: DateTime(2027, 1, 1, 10)));
+      final asking = w.finishDue(away: true);
+      while (!w.busy) {
+        await Future<void>.delayed(const Duration(milliseconds: 1));
+      }
+      await w.openFor('b@example.com');
+      expect((await asking).done, isEmpty);
+      expect(timesAsked(w, 'Another secret of a'), 0);
+      // Nobody is signed in: the words of the last person stay in the app.
+      w.doneNow.add(Scheduled(text: 'x', at: now)..last = now);
+      w.mayRun = false;
+      expect((await w.finishDue(away: true)).done, isEmpty);
+    });
+
     test('no other AI does what the chosen one was asked to do, and a prepared chat stays as it is', () async {
       final now = DateTime(2027, 1, 1, 10, 1);
       final w = await workspace(clock: () => now);
@@ -3435,6 +3530,51 @@ void main() {
       expect(asked.length, lessThan(150));
       expect(tester.takeException(), isNull);
       await close(tester, world);
+    });
+
+    testWidgets('scrolling through many photos again and again does not fill the store of opened pictures', (tester) async {
+      final cache = PaintingBinding.instance.imageCache;
+      final (bytes, count) = (cache.maximumSizeBytes, cache.maximumSize);
+      addTearDown(() => cache
+        ..clear()
+        ..maximumSizeBytes = bytes
+        ..maximumSize = count);
+      boundPictures();
+      expect((cache.maximumSizeBytes, cache.maximumSize), (48 << 20, 200));
+      cache.clear();
+      final dot = base64Decode('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
+      final photos = [
+        for (var i = 0; i < 400; i++)
+          // Each one in bytes of its own, as they come from the device.
+          Attachment(id: 'p$i', name: 'p$i.gif', mime: 'image/gif', bytes: dot)..keptBy((_, _) async => Uint8List.fromList(dot)),
+      ];
+      await tester.pumpWidget(MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: Wrap(children: [for (final f in photos) PictureOf(f, width: 200, height: 160, cacheWidth: 20, damaged: const Text('damaged'))]),
+          ),
+        ),
+      ));
+      final scroll = tester.state<ScrollableState>(find.byType(Scrollable).first).position;
+      var most = 0, shown = 0;
+      for (var round = 0; round < 3; round++) {
+        for (var at = 0.0; at <= scroll.maxScrollExtent; at += 500) {
+          scroll.jumpTo(round.isEven ? at : scroll.maxScrollExtent - at);
+          await tester.pump();
+          await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 3)));
+          await tester.pump();
+          final held = cache.currentSize + cache.pendingImageCount;
+          if (held > most) most = held;
+          if (cache.liveImageCount > shown) shown = cache.liveImageCount;
+        }
+      }
+      expect(most, greaterThan(0), reason: 'the pictures really were opened');
+      expect(most, lessThan(80), reason: 'those far away are let go, and not kept until the store is full');
+      expect(shown, lessThan(80));
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump();
+      expect(cache.currentSize + cache.pendingImageCount, 0, reason: 'nothing stays when the page is closed');
     });
 
     test('a Word form is a PDF in the file of a month too', () async {

@@ -732,5 +732,6 @@
   "schedNoAi": "{ai} nu era gata, așa că nu s-a făcut. Niciun alt AI nu i-a luat locul.",
   "alsoElsewhere": "{n} selectate. Unele sunt folosite și în alte chaturi sau proiecte. „Doar aici” nu le atinge pe acelea. „Toate copiile” le șterge peste tot, definitiv.",
   "onlyHere": "Doar aici",
-  "everyCopy": "Toate copiile"
+  "everyCopy": "Toate copiile",
+  "restoreNotSaved": "A revenit, dar nu a putut fi salvat pe acest dispozitiv. Fă loc, apoi restaurează din nou copia de rezervă."
 }
