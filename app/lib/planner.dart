@@ -57,14 +57,7 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
   void _keep() {
     final words = _what.text.trim();
     if (_old case final x? when w.scheduled.contains(x)) {
-      x
-        ..text = words
-        ..at = _at
-        ..day = _at.day
-        ..every = _every
-        ..ai = _ai
-        ..tries = 0;
-      w.schedule(x);
+      w.editScheduled(x, text: words, at: _at, every: _every, ai: _ai);
     } else {
       w.schedule(Scheduled(text: words, at: _at, every: _every, ai: _ai));
     }

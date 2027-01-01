@@ -82,3 +82,4 @@
 - **Jan 1, 2027:** ChatGPT checked the corrections. All ten new findings were right and are corrected (F177 to F185), each with a test. Nothing was sent to GitHub.
 - **Jan 1, 2027:** Third check by ChatGPT. Five findings, all right, corrected as F186 to F190, each with a test. Nothing was sent to GitHub.
 - **Jan 1, 2027, 12:07, Carl:** "start the git hub test". One run of App checks and Call checks. No build and no distribution.
+- **Jan 1, 2027:** Carl sent ChatGPT's own correction CollabRater-F189.patch. It is in, without a change (F193).

@@ -1020,45 +1020,69 @@ class Workspace extends ChangeNotifier {
         due.tries++;
       }
     }
+    // Capture the exact run before any await. The editable item belongs to the next run.
+    final run = due.copy();
+    bool unchanged() => scheduled.contains(due) &&
+        (due.text, due.ai, due.at, due.every, due.day, due.tries) ==
+        (run.text, run.ai, run.at, run.every, run.day, run.tries);
+
+    void completed({required bool ok, bool noAi = false, String? chat}) {
+      final stillSame = unchanged();
+      run
+        ..last = _clock()
+        ..ok = ok
+        ..noAi = noAi
+        ..chat = chat;
+      if (run.every.isNotEmpty) {
+        run.tries = 0;
+      } else if (!ok && !byHand) {
+        run.tries = 2;
+      }
+      // An edit or deletion made while the AI was working must not be overwritten.
+      if (stillSame) {
+        due
+          ..last = run.last
+          ..ok = run.ok
+          ..noAi = run.noAi
+          ..chat = run.chat
+          ..tries = run.tries;
+        if (run.every.isEmpty && ok && !byHand) scheduled.remove(due);
+      }
+      // Only the original request and its result belong in the notice.
+      doneNow.add(run);
+      _planNext();
+    }
+
     // Written down before anything is asked. So a fault or a closed app can't do it again and again.
     // ChatGPT's check, Jan 1, 2027: no AI is asked unless it really is written. A full device would otherwise ask and pay every few seconds.
     final written = await save();
     if (_gone || mine != _visit) return false;
     _noRoom = written ? null : _clock().add(const Duration(minutes: 5));
-    // While it was written, the user may have begun something, taken this off the list or signed out. Then it waits for its next turn.
-    if (!written || _cut || busy || !ready || !mayRun || keysLocked || mustSetUp || !scheduled.contains(due) || (!byHand && !due.on) || (!byHand && !away && _justActive)) {
+    // An edit during the initial save cancels this run; leave the edited schedule alone.
+    if (!unchanged()) return false;
+    // While it was written, the user may have begun something or signed out. Then it waits for its next turn.
+    if (!written || _cut || busy || !ready || !mayRun || keysLocked || mustSetUp || (!byHand && !due.on) || (!byHand && !away && _justActive)) {
       due
         ..at = at
         ..tries = tries;
       changed();
       return false;
     }
-    due.noAi = due.ai.isNotEmpty && (!usable(due.ai) || isGone(due.ai));
-    if (due.noAi) {
+    if (run.ai.isNotEmpty && (!usable(run.ai) || isGone(run.ai))) {
       // The user chose this AI. Another one may cost something else, and nobody said yes to it.
-      due
-        ..last = _clock()
-        ..ok = false
-        ..chat = null;
-      if (due.every.isNotEmpty) {
-        due.tries = 0;
-      } else if (!byHand) {
-        due.tries = 2;
-      }
-      doneNow.add(due.copy());
-      _planNext();
+      completed(ok: false, noAi: true);
       return true;
     }
     // A chat of its own, so a chat that the user has prepared stays as it is. From here to the question there is no wait.
     final c = newChat(fresh: true);
-    if (due.ai.isNotEmpty) {
+    if (run.ai.isNotEmpty) {
       c
-        ..seats = [Seat(due.ai)]
-        ..lead = due.ai;
+        ..seats = [Seat(run.ai)]
+        ..lead = run.ai;
     }
     var ok = false;
     try {
-      ok = await send(due.text) && c.messages.any((m) => m.isAi && m.who != 'watchdog' && m.problem == null && m.text.isNotEmpty);
+      ok = await send(run.text) && c.messages.any((m) => m.isAi && m.who != 'watchdog' && m.problem == null && m.text.isNotEmpty);
     } catch (_) {
       // It says below that it was not done.
     }
@@ -1070,20 +1094,7 @@ class Workspace extends ChangeNotifier {
       current = chats.first;
       return true;
     }
-    due
-      ..last = _clock()
-      ..ok = ok
-      ..chat = c.messages.isEmpty ? null : c.id;
-    if (due.every.isNotEmpty) {
-      due.tries = 0;
-    } else if (ok && !byHand) {
-      scheduled.remove(due);
-    } else if (!byHand) {
-      // It stays on the list, so the user sees that it was not done and can start it himself.
-      due.tries = 2;
-    }
-    doneNow.add(due.copy());
-    _planNext();
+    completed(ok: ok, chat: c.messages.isEmpty ? null : c.id);
     return true;
   }
 
@@ -1096,6 +1107,23 @@ class Workspace extends ChangeNotifier {
   /// Adds one, or keeps the changes to one that is there.
   void schedule(Scheduled x) {
     if (!scheduled.contains(x)) scheduled = [...scheduled, x];
+    _planNext();
+  }
+
+  /// Changes the next run without carrying the old instructions' completion status over.
+  void editScheduled(Scheduled x, {required String text, required DateTime at, required String every, required String ai}) {
+    if (!scheduled.contains(x)) return;
+    x
+      ..text = text
+      ..at = at
+      ..day = at.day
+      ..every = every
+      ..ai = ai
+      ..tries = 0
+      ..last = null
+      ..ok = true
+      ..noAi = false
+      ..chat = null;
     _planNext();
   }
 

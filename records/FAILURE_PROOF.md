@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-192 failures:
+193 failures:
 - 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 59 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 60 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 98139f1030efe6b9, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 0b2bbc89e87a57d6, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1620,3 +1620,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “an AI that fails offers Replace, and asks if you are sure before anyone takes over” in `app/test/widget_test.dart`: NOT RUN YET
   - “the link of an AI leads to its key, and with the key straight to the table” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** None needed beyond the tests.
+
+## F193: NOT PROVEN
+- **How to see it:** Change or delete a scheduled item while the AI is at work on it.
+- **Cause:** The end of the old run wrote over the change.
+- **Files:** app/lib/workspace.dart, app/lib/planner.dart
+- **Test results:**
+  - “F189 an edit during the first save cancels the old run without changing the new schedule” in `app/test/scheduled_f189_test.dart`: NOT RUN YET
+  - “F189 an edit during the AI request preserves original notice and saves revised task for next time” in `app/test/scheduled_f189_test.dart`: NOT RUN YET
+  - “F189 deleting an in-flight job does not revive it or change the completed notice” in `app/test/scheduled_f189_test.dart`: NOT RUN YET
+- **Still needed:** Change one on a phone while it is being done.
