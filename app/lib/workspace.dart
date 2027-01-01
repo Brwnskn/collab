@@ -395,8 +395,8 @@ class Workspace extends ChangeNotifier {
   bool get mustSetUp => needsKeys && ready && (!settings.setUp || !hasAnyKey);
   /// The AI at a table where nobody else can sit. One that its company has taken away never is.
   String get _firstAi => needsKeys
-      ? [..._keys.keys, 'gemini', for (final a in freeKey) a.id].firstWhere((a) => !isGone(a), orElse: () => 'gemini')
-      : (builtIn.where((a) => !isGone(a.id)).firstOrNull ?? builtIn.first).id;
+      ? [..._keys.keys, 'gemini', for (final a in everyAi) a.id].firstWhere((a) => !isGone(a), orElse: () => 'gemini')
+      : [for (final a in [...builtIn, ...everyAi]) a.id].firstWhere((a) => !isGone(a), orElse: () => builtIn.first.id);
 
   /// Where the user lives. The country itself is only known when the device says so.
   void setPlace(String place) {
@@ -410,7 +410,7 @@ class Workspace extends ChangeNotifier {
   void seatKeyed() {
     final c = current!;
     final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id) && !isGone(a.id)) a.id];
-    final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
+    final keep = [for (final s in c.seats) if (hasKey(s.ai) && !isGone(s.ai)) s];
     c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(min(seatLimit, max(_toBegin, keep.length))).toList();
     _fixTeam(c);
     // GPT-OSS can search the web and answers often on a free key, so it takes the first seat at a new table.

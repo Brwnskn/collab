@@ -48,6 +48,7 @@ Future<void> main() async {
     makeClient: lock?.client,
   );
   workspace.seatLimit = table.seats;
+  lock?.ownHost = (host) => workspace.ownAis.any((a) => Uri.parse(a.address).host == host);
   // The testers get everything for free, until Carl starts selling.
   if (_practice) workspace.selling = false;
   if (!_practice) {

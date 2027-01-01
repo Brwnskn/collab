@@ -161,3 +161,7 @@ Runs 53068214290 (app, Linux and Mac) and 53068214575 (calls), each once, as Car
 "a new tip comes every six seconds, only while the app is loading" and "a microphone that stalls after audio has started times out and releases the helper" are named in the older list and not in the newer one.
 - Both tests are still in the app. No test was taken out: 408 before (325 passed, 77 skipped, 5 failed, 1 unclear) and 408 after (330, 77, 0, 1).
 - Run 53068214290 ran both on the Mac, and no test failed there or on Linux. GitHub's text for Linux leaves out some names, because it writes one line for several tests that run at the same time. So these two are counted there, but not named.
+
+## The Android build of 324a57e, run 53075562944, second try, Dec 31, 2026: STOPPED, no copy
+- The check passed again, and both copies were built: 1158.6 MB and 1187.9 MB.
+- The pretend phone with Android 9 started in 19 seconds. From 8:57 PM it put the first test app on, and 48 minutes later GitHub stopped the job. No test on a phone ran.

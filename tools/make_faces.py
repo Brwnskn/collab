@@ -140,7 +140,6 @@ face('ripple', '8f5b3a', '17120f', 'bob', top='8c5a3c', lip='b05a50', female=Tru
 face('mercury', 'eec3a2', '17120f', 'curly', top='8c5a3c', beard='17120f', narrow=0.9)
 face('trinity', 'd3a077', '1c1412', 'side', top='2f3f55', lip='b05a50', female=True, narrow=0.9)
 face('laguna', 'f3cfb3', '17120f', 'side', top='5b6338', beard='17120f', narrow=0.82)
-face('bielik', 'd9a981', '1c1412', 'bun', top='46556b', lip='b05a50', female=True, narrow=0.82)
 face('sabia', 'b27c52', '2a1a12', 'long', top='3d5a4c', lip='b05a50', female=True, glasses=True)
 face('granite', 'e6bb91', 'c9a26a', 'bun', top='4a4038', lip='b05a50', female=True)
 face('inkling', 'b27c52', '17120f', 'curly', top='46556b')

@@ -2,10 +2,13 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- Bielik is out of the list, as Carl decided. NOT run yet.
+- After ChatGPT's second check: a test copy that has ended stays shut when the app is closed and opened with the clock turned back, and no fallback brings back an AI that is gone. NOT run yet.
+- The Android build stood still while the first pretend phone put the app on. The tests on the phone get a smaller app again, and the finished copy is put on in another way. Every test stays. NOT run yet.
 - Corrected after ChatGPT read the whole draft: an AI that is gone can't come back to the table, a yes to a voice counts for one language only, chats from a larger device keep to the places on this one, a test copy ends to the second and hears the real time from the internet, and somebody who is signed out can sign in and save the work. The tester guide says 60 days, and Help says who gets ChatGPT's credits, in 33 languages. The free plan's limits are as they were. NOT run yet.
-- The Android build may take 150 minutes in place of 60, because the app with every voice in it is more than three times as large. Every test stays. NOT run yet.
+- The Android build may take 150 minutes in place of 60, because the app with every voice in it is more than three times as large. That was not why it stopped: see F150. Every test stays. NOT run yet.
 - Help said that no ChatGPT plan can be used at the table. OpenAI now gives credits with ChatGPT Pro and Business, and a key in the linked organization uses them. Help says how, in 33 languages.
-- The whole table is free: the free plan has as many AIs as the paid one, for 10 hours a week, and $5 a month takes away the limit on time. The device decides how many fit: four at most on an Android phone or tablet, and by memory and processor on a computer or Chromebook, about eight on an ordinary laptop. With less than 3 GB of memory the app says that it can't run. As Carl decided. Help and the tips say so in 33 languages. NOT run yet.
+- No limit of 3 AIs on the free plan any more: it has as many AIs as the paid one, for 10 hours a week, and $5 a month takes away the limit on time. The device decides how many fit: four at most on an Android phone or tablet, and by memory and processor on a computer or Chromebook, about eight on an ordinary laptop. With less than 3 GB of memory the app says that it can't run. As Carl decided. Help and the tips say so in 33 languages. NOT run yet.
 - The paid plan costs $5 a month in place of $2.50, as Carl decided. India stays $1.50 and South America $1. Nobody is charged yet. NOT run yet.
 - The app from Google Play asks too before it downloads the voice for a language, and says how large it is, as Carl decided. Before, it came by itself there. Help says so in 33 languages. The Google Play version has never been built. NOT run yet.
 - Help says that the app follows the language of the device, and that an app from the store then fetches the voice for that language only, which saves space, as Carl asked. 33 languages.

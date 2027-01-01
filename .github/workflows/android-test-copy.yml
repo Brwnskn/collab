@@ -55,7 +55,7 @@ jobs:
   android:
     needs: check
     runs-on: ubuntu-latest
-    # With every voice inside, each of the two pretend phones takes much longer than before. No test is skipped.
+    # The finished copy has every voice inside, so putting it on takes longer than before. No test is skipped, and a step that stands still ends by itself.
     timeout-minutes: 150
     defaults:
       run:

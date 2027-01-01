@@ -55,19 +55,33 @@ class TesterLock extends ChangeNotifier {
   /// Turning the device's clock back does not win more days.
   DateTime get _now => [_clock(), for (final t in [_seen, _real]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
 
+  /// An address that the user typed in. Its clock may be wrong, and that must not end a copy. main.dart knows them.
+  bool Function(String host) ownHost = (_) => false;
+
+  /// Writes down the latest time known, so that it is still known after the app was closed.
+  Future<void> _keep() async {
+    final now = _now;
+    final there = int.tryParse(await _store.read('testerSeen') ?? '') ?? 0;
+    if (now.millisecondsSinceEpoch > there) await _store.write('testerSeen', '${now.millisecondsSinceEpoch}');
+  }
+
   /// Asked right before everything that goes to an AI. It looks at the time itself and does not wait for the next check.
   bool get mayAsk {
-    if (step == TesterStep.open && !(_stops?.isAfter(_now) ?? false)) _go(TesterStep.ended);
+    if (step == TesterStep.open && !(_stops?.isAfter(_now) ?? false)) {
+      unawaited(_keep());
+      _go(TesterStep.ended);
+    }
     return step == TesterStep.open;
   }
 
   /// Every answer from the internet says what time it is. So a copy that was removed and put back with the clock turned back still ends.
-  /// It is kept only while the app is open, so one server with a wrong clock can't end a copy for good.
-  void heard(String? date) {
-    if (date == null) return;
+  /// It is kept, so closing the app and opening it again with the clock turned back wins nothing either.
+  void heard(String? date, {String host = ''}) {
+    if (date == null || ownHost(host)) return;
     try {
       final at = HttpDate.parse(date).toLocal();
       if (_real?.isBefore(at) ?? true) _real = at;
+      unawaited(_keep());
     } catch (_) {
       // Not a date.
     }
@@ -126,9 +140,9 @@ class TesterLock extends ChangeNotifier {
           : null;
     }
     if (lastDay == null) return _go(byDay ? TesterStep.ended : TesterStep.locked);
-    final seen = DateTime.fromMillisecondsSinceEpoch(int.tryParse(await _store.read('testerSeen') ?? '') ?? 0), now = _clock();
+    final seen = DateTime.fromMillisecondsSinceEpoch(int.tryParse(await _store.read('testerSeen') ?? '') ?? 0), now = _now;
     _seen = seen.isAfter(now) ? seen : now;
-    await _store.write('testerSeen', '${_seen!.millisecondsSinceEpoch}');
+    await _keep();
     if (_gone) return;
     final left = _stops!.difference(_now);
     _go(left > Duration.zero ? TesterStep.open : TesterStep.ended);
@@ -163,7 +177,7 @@ class _TesterClient extends http.BaseClient {
     if (!_lock.mayAsk) throw const AiProblem('test_ended');
     final answer = await _inner.send(request);
     // A computer in the same home may have a wrong clock.
-    if (request.url.scheme == 'https') _lock.heard(answer.headers['date']);
+    if (request.url.scheme == 'https') _lock.heard(answer.headers['date'], host: request.url.host);
     if (!_lock.mayAsk) {
       _inner.close();
       throw const AiProblem('test_ended');

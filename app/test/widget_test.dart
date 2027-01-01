@@ -1355,8 +1355,9 @@ void main() {
             asked++;
             return http.Response('ok', 200, headers: {'date': date});
           });
+      var store = MemoryStore();
       Future<TesterLock> lock() async {
-        final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => now);
+        final l = TesterLock(store, ends: '2027-03-01', clock: () => now);
         await l.begin();
         addTearDown(l.dispose);
         return l;
@@ -1369,9 +1370,13 @@ void main() {
       // No check in between: the question itself finds out.
       await expectLater(one.client(inner()).get(ai), ended);
       expect((asked, one.step), (1, TesterStep.ended), reason: 'nothing went out');
+      // Closed, the clock turned back, and opened again: it stays shut.
+      await pumpEventQueue();
+      now = DateTime(2027, 1, 5);
+      expect((await lock()).step, TesterStep.ended);
 
       // Removed, the clock turned back, and put back on: nothing is remembered, but the first answer tells the time.
-      now = DateTime(2027, 1, 5);
+      store = MemoryStore();
       date = HttpDate.format(DateTime(2027, 4, 1));
       final two = await lock();
       expect(two.step, TesterStep.open);
@@ -1380,8 +1385,14 @@ void main() {
       await expectLater(two.client(inner()).get(ai), ended);
       expect(asked, 2, reason: 'only the one that told the time');
 
-      // A computer at home may have a wrong clock, and not every answer has a date.
-      final three = await lock();
+      // The time from the internet is kept as well.
+      await pumpEventQueue();
+      expect((await lock()).step, TesterStep.ended);
+
+      // A computer at home, or an address the user typed in, may have a wrong clock, and not every answer has a date.
+      store = MemoryStore();
+      final three = (await lock())..ownHost = (h) => h == 'mine.test';
+      await three.client(inner()).get(Uri.parse('https://mine.test/'));
       await three.client(inner()).get(Uri.parse('http://192.168.1.5/'));
       date = 'no date';
       await three.client(inner()).get(ai);
@@ -2826,12 +2837,21 @@ void main() {
       expect(w.newChat(temporary: true).seats.map((s) => s.ai), isNot(contains('sabia')));
       w.seatKeyed();
       expect(w.settings.team, isNot(contains('sabia')));
+      w.current!.seats = [Seat('sabia')];
+      w.seatKeyed();
+      expect(w.current!.seats.map((s) => s.ai), isNot(contains('sabia')), reason: 'it is not kept for having a key');
+      // Even the one that is always there to fall back on.
+      w.settings.gone.add('gemini');
+      w.settings.goneAt['gemini'] = now.toIso8601String();
+      expect(w.newChat(temporary: true).seats.map((s) => s.ai), isNot(anyOf(contains('sabia'), contains('gemini'))));
+      w.settings.gone.remove('gemini');
+      w.settings.goneAt.remove('gemini');
       final later = Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast());
       expect((later.gone.single, later.goneAt.keys.single), ('sabia', 'sabia'), reason: 'it stays away when the app is opened again');
       // The company may bring it back, so a month later it can be tried again.
       now = now.add(const Duration(days: 31));
       expect(listed(), contains('sabia'));
-      expect({for (final a in everyAi) a.id}, isNot(contains('jamba')), reason: 'its company has closed it');
+      expect({for (final a in everyAi) a.id}, isNot(anyOf(contains('jamba'), contains('bielik'))), reason: 'the company of one has closed it, and Carl took the other out');
     });
 
     test('an AI without credit says so when its key is added, not at the table', () async {
