@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-142 failures:
+149 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
-- 60 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 27 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 61 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 33 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 22 WITHOUT an automatic test.
 - 4 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files 55f1ab90c81aeaf6.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 42df833d26749067, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are f0a83386fb740720, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1188,3 +1188,60 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Files:** app/lib/ai.dart, app/test_live/companies_test.dart
 - **Test results:** none.
 - **Still needed:** OPEN: what the company really says.
+
+## F143: NOT PROVEN
+- **How to see it:** Keep only the key of an AI that is gone and begin a new chat.
+- **Cause:** Three other ways to a seat were not looked at.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “an AI that is gone leaves the list by itself, and no new chat begins with it” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F144: NOT PROVEN
+- **How to see it:** Say yes to Hindi, close the app in the middle, and change to French.
+- **Cause:** Several languages share one ear, and the note had the ear's name.
+- **Files:** app/lib/packs.dart, app/lib/voice.dart
+- **Test results:**
+  - “a yes to one language is no yes to another that shares its ear, and it ends when that language is complete” in `app/test/repairs_test.dart`: NOT RUN YET
+- **Still needed:** A store copy on a real phone.
+
+## F145: NOT PROVEN
+- **How to see it:** Bring a chat with 7 AIs back on an Android phone.
+- **Cause:** The limit was checked at one door only.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “a chat from a larger device keeps to the places on this one, when it is opened and when it comes from a backup” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F146: NOT PROVEN
+- **How to see it:** Keep the test copy open past midnight on its last day.
+- **Cause:** The questions themselves did not look at the time.
+- **Files:** app/lib/tester.dart, app/lib/main.dart
+- **Test results:**
+  - “a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A real phone past the last day.
+
+## F147: NOT PROVEN
+- **How to see it:** Remove the copy, turn the clock back, install it again and ask something.
+- **Cause:** The device's clock was the only clock.
+- **Files:** app/lib/tester.dart
+- **Test results:**
+  - “a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A real phone with its clock turned back.
+
+## F148: NOT PROVEN
+- **How to see it:** Sign out, wait for the last day, and open the test copy.
+- **Cause:** Nobody had thought of a signed-out tester.
+- **Files:** app/lib/app.dart, app/lib/tester.dart
+- **Test results:**
+  - “somebody who is signed out signs in after the end and can still save the work” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F149: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Read the first lines of the tester guide, and the answer about ChatGPT Pro.
+- **Cause:** Help was not read again in full after the decision.
+- **Files:** tools/help, app/lib/ai.dart
+- **Test results:**
+  - “every company is understood when it refuses a key, and no watching model is taken for a chat” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.

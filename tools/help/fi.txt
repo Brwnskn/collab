@@ -1,11 +1,11 @@
 # Testaajan opas
 ## Tietoa testistä
-Kiitos, että testaat CollabRateria. Käytä sovellusta viikon ajan niin kuin käyttäisit sitä muutenkin, ja kerro Carlille, mikä ei toimi ja mikä kuulostaa väärältä omalla kielelläsi. Sovellusta ei muuteta sen viikon aikana.
+Kiitos, että testaat CollabRateria. Käytä sovellusta niin kuin käyttäisit sitä muutenkin niiden 60 päivän ajan, jotka se toimii, ja kerro Carlille, mikä ei toimi ja mikä kuulostaa väärältä omalla kielelläsi. Tätä kopiota ei muuteta sinä aikana.
 Testi on tarkoitettu vähintään 18-vuotiaille aikuisille. Versiosi on yksityinen, joten älä anna sitä eteenpäin.
 ## Asenna testiversio
 1. Android 9 tai uudempi: avaa saamasi tiedosto. Jos Android kysyy, salli asentaminen tästä lähteestä. Windows: napsauta tiedostoa hiiren kakkospainikkeella, pura kaikki tiedostot, avaa uusi kansio ja käynnistä collabrater.exe.
 2. Android tai Windows voi varoittaa, koska testiversio ei tule kaupasta. Jatka vain, jos tiedosto on Carlilta.
-3. Avaa sovellus. Ensimmäisellä sivulla näkyy viimeinen päivä, jona tämä kopio toimii. Se on 60 päivää kopion tekemisestä. Sen päivän jälkeen voit enää vain tallentaa työsi tiedostoina.
+3. Avaa sovellus. Ensimmäisellä sivulla näkyy viimeinen päivä, jona tämä kopio toimii. Se on 60 päivää kopion tekemisestä. Sen päivän jälkeen voit enää vain tallentaa työsi tiedostoina. Jos olet kirjautunut ulos, kirjaudu ensin sisään.
 4. Napauta ”Luo tili”. Testissä ei lähetetä sähköpostia. 6-numeroinen koodi näkyy näytöllä. Täällä luotu tili pysyy tällä laitteella. Se ei rekisteröi sinua CollabRaterin käyttäjäksi.
 5. Lisää vähintään yksi avain, sillä tekoäly ei voi vastata ilman sitä. Valitse yksi kohdasta ”Tekoälyt, joihin saa ilmaisen avaimen”, ja sovellus näyttää, miten saat avaimen.
 ## Mikä on totta ja mikä harjoitusta
@@ -70,7 +70,7 @@ Ylhäällä olevilla pienillä kasvoilla on samat värit. Ne on piirretty, eivä
 Vaihda tekoälyn väri avaamalla valikko, napauttamalla tekoälyn nimeä Pyöreän pöydän alla, napauttamalla Väri ja valitsemalla yksi 160 väristä. Näet jokaisen chatbotin värin avaamalla valikon ja napauttamalla Lisää ja sitten Chatbottien värit. Tekoälyn jo kirjoittamat viestit säilyttävät entisen värinsä.
 Kun kaksi pöydän tekoälyä näyttää samalta, sovellus tekee toisesta vaaleamman ja toisesta tummemman. Jos niitä on kolme tai enemmän, se pyytää sinua valitsemaan yhdelle toisen värin. Kun poistut keskustelusta, jokainen tekoäly saa oman värinsä takaisin.
 ## Lisää tai poista tekoäly
-Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Android-puhelimessa ja -tabletissa tekoälyille on neljä paikkaa, jotta et joudu odottamaan vastauksia liian kauan. Tietokoneella tai Chromebookilla sovellus katsoo muistin ja suorittimen ja valitsee määrän itse, tavallisella kannettavalla noin kahdeksan. 3 Gt:n muistilla paikkoja on kolme. Pienemmällä muistilla CollabRater ei toimi. Tämä koskee jokaista tilausta, myös ilmaista.
+Lisää tekoäly napauttamalla Pyöreän pöydän alla Valitse tekoälysi ja rastittamalla se. Tekoäly, jolla ei ole avainta, tarvitsee ensin avaimensa. Poista tekoäly napauttamalla sen ruudussa olevaa X:ää. Yksi tekoäly jää aina. Odota ensin, että tekoälyt ovat vastanneet loppuun. Android-puhelimessa ja -tabletissa tekoälyille on neljä paikkaa, jotta et joudu odottamaan vastauksia liian kauan. Tietokoneella tai Chromebookilla sovellus katsoo muistin ja suorittimen ja valitsee määrän itse, tavallisella kannettavalla noin kahdeksan. 3 Gt:n muistilla paikkoja on kolme. Pienemmällä muistilla CollabRater ei toimi. Tämä koskee jokaista tilausta, myös ilmaista. Jos suuremmalta laitteelta tulevassa keskustelussa on enemmän tekoälyjä kuin tänne mahtuu, viimeiset poistuvat pöydästä. Se, mitä ne sanoivat, jää keskusteluun.
 ## Neljä painiketta tekoälyn nimen alla
 Avaa valikko ja napauta tekoälyn nimeä Pyöreän pöydän alla. Esiin tulee neljä painiketta. Näet ne myös, kun avaat tekoälyn ruudun.
 Ohjeet: kerro tekoälylle, mikä sen tehtävä on tässä keskustelussa.
@@ -494,7 +494,7 @@ Palvelusta: yhteisestä tilasta, jossa tekoälysi työskentelevät yhdessä. Se 
 ## Maksan jo Claudesta tai Google AI:sta. Voinko käyttää sitä täällä?
 Voit, jos tilaukseesi kuuluu saldoa. Claude Maxiin, Ultraan ja Teamiin kuuluu, samoin Google AI Prohon ja Ultraan. Katso vaiheet kohdasta Omat avaimesi.
 ## Maksan jo ChatGPT:stä. Voinko käyttää sitä täällä?
-Kyllä, jos sinulla on ChatGPT Pro tai Business: niihin sisältyy krediittejä. Avaa ChatGPT:ssä Asetukset, sitten Billing, ja lunasta API-krediitit. Luo sitten avain osoitteessa platform.openai.com samassa organisaatiossa ja liitä se CollabRaterissa ChatGPT:n kohdalle. ChatGPT Plus ei sisällä krediittejä, joten avaimen käyttö laskutetaan erikseen. Älä koskaan kirjoita ChatGPT-salasanaasi CollabRateriin.
+Kyllä, jos sinulla on ChatGPT Pro tai Business: niihin sisältyy krediittejä. Avaa ChatGPT:ssä Asetukset, sitten Billing, ja lunasta API-krediitit. Luo sitten avain osoitteessa platform.openai.com samassa organisaatiossa ja liitä se CollabRaterissa ChatGPT:n kohdalle. Kaikki eivät saa niitä: sinun on omistettava tilaus tai Business-työtila ja myös API-organisaatio, käytettävä molemmissa samaa sähköpostiosoitetta, ja maksullisen tilauksen on oltava vähintään seitsemän päivää vanha. Ilmaisia kokeiluja ei lasketa. ChatGPT Plus ei sisällä krediittejä, joten avaimen käyttö laskutetaan erikseen. Älä koskaan kirjoita ChatGPT-salasanaasi CollabRateriin.
 ## Näettekö keskusteluni?
 Emme. Keskustelusi tallennetaan laitteellesi, ei meille. Viestisi menevät suoraan niille tekoäly-yrityksille, joiden avaimet on lisätty. Yksi näistä tekoälyistä tarkistaa ne ensin turvallisuuden vuoksi.
 ## Näkevätkö tekoäly-yritykset keskusteluni?

@@ -1,11 +1,11 @@
 # Ceļvedis testētājiem
 ## Par šo izmēģinājumu
-Paldies, ka izmēģini CollabRater. Lieto to nedēļu tā, kā parasti to darītu, un pasaki Karlam (Carl), kas nedarbojas un kas tavā valodā skan nepareizi. Šajā nedēļā lietotne netiks mainīta.
+Paldies, ka izmēģini CollabRater. Lieto to tā, kā parasti to darītu, 60 dienas, kamēr tas darbojas, un pasaki Karlam (Carl), kas nedarbojas un kas tavā valodā skan nepareizi. Šajā laikā šī kopija netiks mainīta.
 Izmēģinājums ir paredzēts pieaugušajiem no 18 gadu vecuma. Tava kopija ir privāta, tāpēc nedod to tālāk.
 ## Instalē izmēģinājuma kopiju
 1. Android 9 vai jaunākā versijā atver tev atsūtīto failu. Ja Android jautā, atļauj instalēt no šī avota. Sistēmā Windows noklikšķini uz faila ar labo pogu, izvēlies izvilkt visu, atver jauno mapi un palaid collabrater.exe.
 2. Android vai Windows var tevi brīdināt, jo izmēģinājuma kopija nav no veikala. Turpini tikai tad, ja fails ir no Karla.
-3. Atver lietotni. Pirmā lapa rāda pēdējo dienu, kad šī kopija darbojas. Tas ir 60 dienas pēc tās izveidošanas. Pēc šīs dienas vari tikai saglabāt savu darbu kā failus.
+3. Atver lietotni. Pirmā lapa rāda pēdējo dienu, kad šī kopija darbojas. Tas ir 60 dienas pēc tās izveidošanas. Pēc šīs dienas vari tikai saglabāt savu darbu kā failus. Ja esi izrakstījies, vispirms pieraksties.
 4. Pieskaries “Izveidot kontu”. Izmēģinājumā e-pasti netiek sūtīti. 6 ciparu kods parādās ekrānā. Šeit izveidotais konts paliek šajā ierīcē. Tas nereģistrē tevi CollabRater.
 5. Pievieno vismaz vienu atslēgu, jo bez tās MI nevar atbildēt. Izvēlies vienu sadaļā “MI ar bezmaksas atslēgu”, un lietotne parādīs, kā dabūt atslēgu.
 ## Kas ir īsts un kas ir tikai izmēģinājums
@@ -70,7 +70,7 @@ Mazajām sejām augšpusē ir tās pašas krāsas. Tās ir zīmētas, nevis īst
 Lai mainītu MI krāsu, atver izvēlni, pieskaries MI vārdam zem Apaļā galda, pieskaries Krāsa un izvēlies vienu no 160. Lai redzētu visu tērzēšanas robotu krāsas, atver izvēlni, pieskaries Vairāk un tad Tērzēšanas robotu krāsas. Ziņas, ko tas jau uzrakstījis, saglabā iepriekšējo krāsu.
 Ja divi MI pie galda ir līdzīgi, lietotne vienu padara gaišāku un otru tumšāku. Ja to ir trīs vai vairāk, tā lūdz vienam izvēlēties citu krāsu. Kad izej no sarunas, katrs MI atgūst savu krāsu.
 ## Pievieno vai noņem MI
-Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Android tālrunī vai planšetē ir četras vietas MI, lai tev nebūtu pārāk ilgi jāgaida atbildes. Datorā vai Chromebook lietotne apskata atmiņu un procesoru un pati izvēlas skaitu, parastā klēpjdatorā apmēram astoņus. Ar 3 GB atmiņas ir trīs vietas. Ar mazāk CollabRater nedarbojas. Tas attiecas uz katru plānu, arī bezmaksas.
+Lai pievienotu, zem Apaļā galda pieskaries Izvēlies savus MI un atzīmē vajadzīgo. MI bez atslēgas vispirms vajag tā atslēgu. Lai noņemtu, pieskaries X tā lodziņā. Viens MI vienmēr paliek. Vispirms pagaidi, līdz MI pabeidz atbildēt. Android tālrunī vai planšetē ir četras vietas MI, lai tev nebūtu pārāk ilgi jāgaida atbildes. Datorā vai Chromebook lietotne apskata atmiņu un procesoru un pati izvēlas skaitu, parastā klēpjdatorā apmēram astoņus. Ar 3 GB atmiņas ir trīs vietas. Ar mazāk CollabRater nedarbojas. Tas attiecas uz katru plānu, arī bezmaksas. Ja sarunā no lielākas ierīces ir vairāk MI, nekā šeit ir vietas, pēdējie atstāj galdu. Viņu teiktais paliek sarunā.
 ## Četras pogas zem MI vārda
 Atver izvēlni un zem Apaļā galda pieskaries kāda MI vārdam. Atveras četras pogas. Tās redzi arī, atverot MI lodziņu.
 Norādījumi: pasaki MI, kāds ir tā uzdevums šajā čatā.
@@ -494,7 +494,7 @@ Par pakalpojumu: kopīgo vietu, kur tavi MI strādā kopā. Par MI modeļiem tas
 ## Es jau maksāju par Claude vai Google AI. Vai varu to izmantot šeit?
 Jā, ja tavs plāns ietver kredītu. Claude Max, Ultra un Team to ietver, tāpat arī Google AI Pro un Ultra. Soļus atradīsi sadaļā Tavas paša atslēgas.
 ## Es jau maksāju par ChatGPT. Vai varu to izmantot šeit?
-Jā, ar ChatGPT Pro vai Business: šajos plānos ir iekļauti kredīti. ChatGPT atver iestatījumus, tad Billing, un saņem API kredītus. Pēc tam vietnē platform.openai.com tajā pašā organizācijā izveido atslēgu un ielīmē to CollabRater pie ChatGPT. ChatGPT Plus kredītu nav, tāpēc par atslēgu jāmaksā atsevišķi. Nekad neraksti savu ChatGPT paroli CollabRater.
+Jā, ar ChatGPT Pro vai Business: šajos plānos ir iekļauti kredīti. ChatGPT atver iestatījumus, tad Billing, un saņem API kredītus. Pēc tam vietnē platform.openai.com tajā pašā organizācijā izveido atslēgu un ielīmē to CollabRater pie ChatGPT. Tos nesaņem visi: tev jābūt gan abonementa vai Business darbvietas, gan API organizācijas īpašniekam, abiem jālieto viena un tā pati e-pasta adrese, un maksas abonementam jābūt vismaz septiņas dienas vecam. Bezmaksas izmēģinājumi netiek ieskaitīti. ChatGPT Plus kredītu nav, tāpēc par atslēgu jāmaksā atsevišķi. Nekad neraksti savu ChatGPT paroli CollabRater.
 ## Vai jūs varat redzēt manus čatus?
 Nē. Tavi čati glabājas tavā ierīcē, nevis pie mums. Tavas ziņas iet tieši uz MI uzņēmumiem, kuru atslēgas ir pievienotas. Viens no šiem MI vispirms tās pārbauda drošības dēļ.
 ## Vai MI uzņēmumi redz manus čatus?

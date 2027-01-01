@@ -112,8 +112,25 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
 
   bool get _locked => widget.lock != null && widget.lock!.step != TesterStep.open;
 
+  /// A test copy has ended, and the person is signing in to save their work. Going back leads to the page that says it has ended.
+  bool _toSave = false;
+  void _signInToSave() {
+    session.useExistingAccount();
+    setState(() => _toSave = true);
+  }
+
+  Widget _lockPage() {
+    final w = widget.workspace, ended = widget.lock!.byDay && widget.lock!.step == TesterStep.ended;
+    return LockPage(widget.lock!,
+        // Only for the person who is signed in. The work is theirs, and nothing of somebody else's shows while it is being opened.
+        onSave: ended && session.step == s.Step.account && w.ready && hasWork(w) ? (context) => saveWork(context, w) : null,
+        // Without a language the app was never used, so there is nothing to save.
+        onSignIn: ended && session.step != s.Step.account && session.step != s.Step.blocked && !session.askLanguage ? _signInToSave : null);
+  }
+
   /// Closes open windows when the user signs out, the account is blocked or a tester's time is up.
   void _leave() {
+    if (session.step == s.Step.welcome || session.step == s.Step.account) _toSave = false;
     _look();
     _tell();
     if (session.step != s.Step.account || _locked) _navigator.currentState?.popUntil((r) => r.isFirst);
@@ -138,10 +155,8 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
                   ready: () => session.step != s.Step.loading && widget.workspace.ready && widget.lock?.step != TesterStep.loading,
                   onDone: () => setState(() => _opened = true),
                 )
-              : _locked
-              ? LockPage(widget.lock!,
-                  // Only for the person who is signed in. The work is theirs.
-                  onSave: widget.lock!.byDay && session.step == s.Step.account && hasWork(widget.workspace) ? (context) => saveWork(context, widget.workspace) : null)
+              : _locked && !_toSave
+              ? ListenableBuilder(listenable: widget.workspace, builder: (_, _) => _lockPage())
               : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion, _who)
               ? AgreementPage(w: widget.workspace, who: _who, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp

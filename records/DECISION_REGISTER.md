@@ -59,3 +59,4 @@
 - **Dec 31, 2026, Carl:** Saving, the shorter sign-up and email go into the real code once ChatGPT passes them. ChatGPT passed draft 3beeb58 the same day. No build was started.
 - **Dec 31, 2026, Carl by voice:** The paid plan costs $5 a month (D07 said $2.50).
 - **Dec 31, 2026, Carl by voice:** The whole table is free. The device decides how many AIs fit: four at most on Android phones and tablets, and by memory and processor on computers and Chromebooks. A device that can't seat three can't run the app. Free is 10 hours a week, and the $5 is for the use of the table beyond that. This ends the free plan's limit of 3 AIs (noted Dec 27).
+- **Dec 31, 2026, Carl by voice:** The free plan keeps both limits, 10 hours a week and the messages, whichever comes first. Nothing about them was changed (D07: 20 messages a day).

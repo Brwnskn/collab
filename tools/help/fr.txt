@@ -1,11 +1,11 @@
 # Guide du testeur
 ## À propos de ce test
-Merci de tester CollabRater. Utilise l’application pendant une semaine, comme tu le ferais normalement, et dis à Carl ce qui ne marche pas et ce qui sonne faux dans ta langue. L’application ne changera pas pendant cette semaine.
+Merci de tester CollabRater. Utilise l’application comme tu le ferais normalement pendant les 60 jours où elle fonctionne, et dis à Carl ce qui ne marche pas et ce qui sonne faux dans ta langue. Cette copie ne changera pas pendant ce temps.
 Le test est réservé aux adultes de 18 ans ou plus. Ta copie est privée, alors ne la transmets à personne.
 ## Installer la copie de test
 1. Sur Android 9 ou plus récent, ouvre le fichier qu’on t’a envoyé. Si Android le demande, autorise l’installation depuis cette source. Sur Windows, fais un clic droit sur le fichier, choisis « Extraire tout », ouvre le nouveau dossier et lance collabrater.exe.
 2. Android ou Windows peut t’avertir, car une copie de test ne vient pas d’une boutique. Continue seulement si le fichier vient de Carl.
-3. Ouvre l’application. La première page affiche le dernier jour où cette copie fonctionne, 60 jours après sa création. Après ce jour, tu peux seulement enregistrer ton travail en fichiers.
+3. Ouvre l’application. La première page affiche le dernier jour où cette copie fonctionne, 60 jours après sa création. Après ce jour, tu peux seulement enregistrer ton travail en fichiers. Si tu es déconnecté, connecte-toi d’abord.
 4. Touche « Créer un compte ». Aucun e-mail n’est envoyé pendant le test. Le code à 6 chiffres s’affiche à l’écran. Le compte que tu crées ici reste sur cet appareil. Il ne t’inscrit pas à CollabRater.
 5. Ajoute au moins une clé, car une IA ne peut pas répondre sans clé. Choisis-en une sous « IA avec une clé gratuite », et l’application te montre comment l’obtenir.
 ## Ce qui est réel et ce qui est pour s’exercer
@@ -70,7 +70,7 @@ Les petits visages en haut ont les mêmes couleurs. Ils sont dessinés, ce ne so
 Pour changer la couleur d’une IA, ouvre le menu, touche son nom sous la Table ronde, touche Couleur et choisis-en une parmi 160. Pour voir la couleur de tous les chatbots, ouvre le menu, touche Plus, puis Couleurs des chatbots. Les messages déjà écrits gardent leur couleur.
 Quand deux IA à la table se ressemblent, l’application en rend une plus claire et une plus foncée. À partir de trois, elle te demande de choisir une autre couleur pour l’une d’elles. Quand tu quittes la discussion, chaque IA reprend sa propre couleur.
 ## Ajouter ou retirer une IA
-Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Sur un téléphone ou une tablette Android, il y a quatre places pour les IA, pour que tu n’attendes pas trop les réponses. Sur un ordinateur ou un Chromebook, l’application regarde la mémoire et le processeur et choisit elle-même le nombre, environ huit sur un portable ordinaire. Avec 3 Go de mémoire, il y a trois places. Avec moins, CollabRater ne fonctionne pas. C’est vrai pour chaque forfait, même le gratuit.
+Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Sur un téléphone ou une tablette Android, il y a quatre places pour les IA, pour que tu n’attendes pas trop les réponses. Sur un ordinateur ou un Chromebook, l’application regarde la mémoire et le processeur et choisit elle-même le nombre, environ huit sur un portable ordinaire. Avec 3 Go de mémoire, il y a trois places. Avec moins, CollabRater ne fonctionne pas. C’est vrai pour chaque forfait, même le gratuit. Si une discussion venue d’un appareil plus puissant compte plus d’IA qu’il n’y a de places ici, les dernières quittent la table. Ce qu’elles ont dit reste dans la discussion.
 ## Les quatre boutons sous le nom d’une IA
 Ouvre le menu et touche le nom d’une IA sous la Table ronde. Quatre boutons apparaissent. Tu les vois aussi quand tu ouvres la case d’une IA.
 Consignes : dis à l’IA quel est son rôle dans cette discussion.
@@ -493,7 +493,7 @@ Le service : un espace commun où tes IA travaillent ensemble. Les modèles d’
 ## Je paie déjà Claude ou Google AI. Puis-je l’utiliser ici ?
 Oui, si ton forfait comprend des crédits. C’est le cas de Claude Max, Ultra et Team, et de Google AI Pro et Ultra. Les étapes sont sous Tes propres clés.
 ## Je paie déjà ChatGPT. Puis-je l’utiliser ici ?
-Oui, avec ChatGPT Pro ou Business : ces forfaits incluent des crédits. Dans ChatGPT, ouvre les réglages, puis Billing, et demande les crédits API. Crée ensuite une clé sur platform.openai.com dans la même organisation et colle-la dans CollabRater, sous ChatGPT. ChatGPT Plus n’inclut pas de crédits, donc sa clé est facturée à part. Ne tape jamais ton mot de passe ChatGPT dans CollabRater.
+Oui, avec ChatGPT Pro ou Business : ces forfaits incluent des crédits. Dans ChatGPT, ouvre les réglages, puis Billing, et demande les crédits API. Crée ensuite une clé sur platform.openai.com dans la même organisation et colle-la dans CollabRater, sous ChatGPT. Tout le monde n’y a pas droit : tu dois être propriétaire de l’abonnement ou de l’espace de travail Business et aussi de l’organisation API, utiliser la même adresse e-mail pour les deux, et avoir un abonnement payant depuis au moins sept jours. Les essais gratuits ne comptent pas. ChatGPT Plus n’inclut pas de crédits, donc sa clé est facturée à part. Ne tape jamais ton mot de passe ChatGPT dans CollabRater.
 ## Pouvez-vous voir mes discussions ?
 Non. Tes discussions sont enregistrées sur ton appareil, pas chez nous. Tes messages vont directement aux entreprises d’IA dont tu as ajouté les clés. L’une de ces IA en contrôle d’abord la sécurité.
 ## Les entreprises d’IA voient-elles mes discussions ?

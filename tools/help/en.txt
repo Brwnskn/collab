@@ -1,11 +1,11 @@
 # Tester guide
 ## About this test
-Thank you for testing CollabRater. Use it for one week, the way you normally would, and tell Carl what doesn’t work and what reads wrong in your language. The app will not change during that week.
+Thank you for testing CollabRater. Use it the way you normally would for the 60 days it works, and tell Carl what doesn’t work and what reads wrong in your language. This copy will not change during that time.
 The test is for adults, 18 or older. Your copy is private, so please don’t pass it on.
 ## Install the test copy
 1. On Android 9 or newer, open the file you were sent. If Android asks, allow installing from this source. On Windows, right-click the file, choose Extract All, open the new folder and run collabrater.exe.
 2. Android or Windows may warn you, because a test copy is not from a store. Go on only if the file came from Carl.
-3. Open the app. The first page shows the last day this copy works. That is 60 days after it was made. After that day you can only save your work as files.
+3. Open the app. The first page shows the last day this copy works. That is 60 days after it was made. After that day you can only save your work as files. If you are signed out, sign in first.
 4. Tap Create account. No email is sent in the test. The 6-digit code shows on the screen. The account you make here stays on this device. It doesn’t sign you up for CollabRater.
 5. Add at least one key, because an AI can’t answer without one. Pick one under AIs with a free key, and the app shows you how to get it.
 ## What is real and what is practice
@@ -74,7 +74,7 @@ The small faces at the top have the same colors. They are drawn, not real people
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. On an Android phone or tablet there are four places for AIs, so you don’t wait too long for the answers. On a computer or a Chromebook, the app looks at the memory and the processor and chooses the number itself, about eight on an ordinary laptop. With 3 GB of memory there are three places. With less, CollabRater doesn’t run. That goes for every plan, the free one too.
+To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. On an Android phone or tablet there are four places for AIs, so you don’t wait too long for the answers. On a computer or a Chromebook, the app looks at the memory and the processor and chooses the number itself, about eight on an ordinary laptop. With 3 GB of memory there are three places. With less, CollabRater doesn’t run. That goes for every plan, the free one too. If a chat from a bigger device has more AIs than fit here, the last ones leave the table. What they said stays in the chat.
 ## The four buttons under an AI's name
 Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
 Instructions: tell the AI what its job is in this chat.
@@ -512,7 +512,7 @@ For the service: a shared space where your AIs work together. It does not charge
 ## I already pay for Claude or Google AI. Can I use that here?
 Yes, if your plan includes credits. Claude Max, Ultra and Team do, and so do Google AI Pro and Ultra. Look under Your own keys for the steps.
 ## I already pay for ChatGPT. Can I use that here?
-Yes, with ChatGPT Pro or Business: these plans include credits. In ChatGPT, open Settings, then Billing, and claim the API credits. Then make a key at platform.openai.com in the same organization and paste it in CollabRater under ChatGPT. ChatGPT Plus includes no credits, so its key is billed separately. Never type your ChatGPT password into CollabRater.
+Yes, with ChatGPT Pro or Business: these plans include credits. In ChatGPT, open Settings, then Billing, and claim the API credits. Then make a key at platform.openai.com in the same organization and paste it in CollabRater under ChatGPT. Not everyone gets them: you must own the subscription or the Business workspace and also the API organization, use the same email address for both, and have a paid subscription that is at least seven days old. Free trials don’t count. ChatGPT Plus includes no credits, so its key is billed separately. Never type your ChatGPT password into CollabRater.
 ## Can you see my chats?
 No. Your chats are saved on your device, not with us. Your messages go straight to the AI companies whose keys you added. One of those AIs checks them for safety first.
 ## Do the AI companies see my chats?

@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- Corrected after ChatGPT read the whole draft: an AI that is gone can't come back to the table, a yes to a voice counts for one language only, chats from a larger device keep to the places on this one, a test copy ends to the second and hears the real time from the internet, and somebody who is signed out can sign in and save the work. The tester guide says 60 days, and Help says who gets ChatGPT's credits, in 33 languages. The free plan's limits are as they were. NOT run yet.
 - The Android build may take 150 minutes in place of 60, because the app with every voice in it is more than three times as large. Every test stays. NOT run yet.
 - Help said that no ChatGPT plan can be used at the table. OpenAI now gives credits with ChatGPT Pro and Business, and a key in the linked organization uses them. Help says how, in 33 languages.
 - The whole table is free: the free plan has as many AIs as the paid one, for 10 hours a week, and $5 a month takes away the limit on time. The device decides how many fit: four at most on an Android phone or tablet, and by memory and processor on a computer or Chromebook, about eight on an ordinary laptop. With less than 3 GB of memory the app says that it can't run. As Carl decided. Help and the tips say so in 33 languages. NOT run yet.

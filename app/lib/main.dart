@@ -38,18 +38,20 @@ Future<void> main() async {
   final store = storage.store;
   final session = Session(_practice ? PracticeApi(store) : HttpApi(Uri.parse(_server)), store,
       practice: _practice, openPage: openLink, languageFirst: true);
+  final lock = testEnds.isNotEmpty ? TesterLock(store, ends: testEnds) : testerKey.isEmpty ? null : TesterLock(store);
   final workspace = Workspace(
     storage.vault,
     practice: _practice,
     needsKeys: _needsKeys,
     recovery: const Duration(seconds: 60),
     onUnderage: session.blockForAge,
+    makeClient: lock?.client,
   );
   workspace.seatLimit = table.seats;
   // The testers get everything for free, until Carl starts selling.
   if (_practice) workspace.selling = false;
   if (!_practice) {
-    workspace.relay = Relay(Uri.parse(_server), () => session.token, http.Client.new);
+    workspace.relay = Relay(Uri.parse(_server), () => session.token, lock?.client ?? http.Client.new);
     session.addListener(() => workspace.applyAccount(session.account));
     workspace.pay = Pay(session.api, () => session.token,
         shop: DeviceShop.here ? DeviceShop() : Platform.isWindows ? MicrosoftShop() : null,
@@ -62,13 +64,13 @@ Future<void> main() async {
       unawaited(workspace.pay?.catchUp());
     });
   }
-  final lock = testEnds.isNotEmpty ? TesterLock(store, ends: testEnds) : testerKey.isEmpty ? null : TesterLock(store);
   // A test copy that has ended asks the AIs nothing more, so it can't cost the person anything.
   void mayRun() => workspace.mayRun = session.step == session_steps.Step.account && (lock == null || lock.step == TesterStep.open);
   lock?.addListener(() {
     mayRun();
     if (lock.step == TesterStep.ended) workspace.stop();
   });
+  if (lock != null) AppLifecycleListener(onResume: () => unawaited(lock.look()));
   // Another person on the same device never sees the chats of the one before.
   session.addListener(() {
     mayRun();

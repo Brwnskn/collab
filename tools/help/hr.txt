@@ -1,11 +1,11 @@
 # Vodič za testere
 ## O ovom testu
-Hvala što testiraš CollabRater. Koristi ga tjedan dana onako kako bi inače i reci Carlu što ne radi i što na tvom jeziku zvuči pogrešno. Aplikacija se u tom tjednu neće mijenjati.
+Hvala što testiraš CollabRater. Koristi ga onako kako bi inače tijekom 60 dana koliko radi i reci Carlu što ne radi i što na tvom jeziku zvuči pogrešno. Ova se kopija u tom vremenu neće mijenjati.
 Test je za odrasle od 18 godina naviše. Tvoja je kopija privatna, zato je ne daji drugima.
 ## Instaliraj probnu kopiju
 1. Na Androidu 9 ili novijem otvori datoteku koju ti je Carl poslao. Ako Android pita, dopusti instalaciju iz ovog izvora. U sustavu Windows klikni datoteku desnom tipkom, odaberi izdvajanje svih datoteka, otvori novu mapu i pokreni collabrater.exe.
 2. Android ili Windows može te upozoriti jer probna kopija nije iz trgovine. Nastavi samo ako je datoteka od Carla.
-3. Otvori aplikaciju. Prva stranica pokazuje posljednji dan na koji ova kopija radi. To je 60 dana nakon izrade. Nakon tog dana možeš samo spremiti svoj rad kao datoteke.
+3. Otvori aplikaciju. Prva stranica pokazuje posljednji dan na koji ova kopija radi. To je 60 dana nakon izrade. Nakon tog dana možeš samo spremiti svoj rad kao datoteke. Ako si odjavljen, prvo se prijavi.
 4. Dodirni „Izradi račun”. U testu se ne šalje e-pošta. 6-znamenkasti kod pojavi se na zaslonu. Račun koji ovdje izradiš ostaje na ovom uređaju. Ne registrira te u CollabRater.
 5. Dodaj barem jedan ključ jer AI bez njega ne može odgovoriti. Odaberi jednu pod „AI s besplatnim ključem” i aplikacija će ti pokazati kako doći do ključa.
 ## Što je stvarno, a što vježba
@@ -70,7 +70,7 @@ Mala lica na vrhu imaju iste boje. Nacrtana su, nisu stvarni ljudi. Dodirni lice
 Da promijeniš boju neke AI, otvori izbornik, dodirni ime AI ispod Okruglog stola, dodirni Boja i odaberi jednu od 160. Da vidiš boju svakog chatbota, otvori izbornik, dodirni Više, a zatim Boje chatbotova. Poruke koje je već napisala zadržavaju boju koju su imale.
 Kad su dvije AI za stolom slične, aplikacija jednu posvijetli, a drugu potamni. Ako ih je tri ili više, zamolit će te da za jednu odabereš drugu boju. Kad napustiš razgovor, svaka se AI vraća na svoju boju.
 ## Dodaj ili ukloni AI
-Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Na Android telefonu ili tabletu četiri su mjesta za AI, da ne čekaš predugo na odgovore. Na računalu ili Chromebooku aplikacija gleda memoriju i procesor i sama bira broj, oko osam na običnom prijenosnom računalu. S 3 GB memorije tri su mjesta. S manje CollabRater ne radi. To vrijedi za svaki paket, i za besplatni.
+Da neku dodaš, dodirni Odaberi svoje AI ispod Okruglog stola i označi je. AI bez ključa najprije treba svoj ključ. Da neku ukloniš, dodirni X u njezinu okviru. Jedna AI uvijek ostaje. Prvo pričekaj da AI završe s odgovaranjem. Na Android telefonu ili tabletu četiri su mjesta za AI, da ne čekaš predugo na odgovore. Na računalu ili Chromebooku aplikacija gleda memoriju i procesor i sama bira broj, oko osam na običnom prijenosnom računalu. S 3 GB memorije tri su mjesta. S manje CollabRater ne radi. To vrijedi za svaki paket, i za besplatni. Ako razgovor s većeg uređaja ima više AI-ja nego što ih ovdje stane, posljednji napuštaju stol. Ono što su rekli ostaje u razgovoru.
 ## Četiri gumba ispod imena AI
 Otvori izbornik i dodirni ime neke AI ispod Okruglog stola. Otvaraju se četiri gumba. Vidiš ih i kad otvoriš okvir neke AI.
 Upute: reci AI koji joj je zadatak u ovom razgovoru.
@@ -494,7 +494,7 @@ Uslugu: zajednički prostor u kojem tvoje AI rade zajedno. Ne naplaćuje AI mode
 ## Već plaćam Claude ili Google AI. Mogu li to koristiti ovdje?
 Da, ako tvoj paket uključuje kredite. Claude Max, Ultra i Team ih uključuju, a i Google AI Pro i Ultra. Korake potraži pod Tvoji vlastiti ključevi.
 ## Već plaćam ChatGPT. Mogu li ga koristiti ovdje?
-Da, uz ChatGPT Pro ili Business: ti paketi uključuju kredite. U ChatGPT-u otvori Postavke, zatim Billing, i zatraži API kredite. Zatim na platform.openai.com u istoj organizaciji izradi ključ i zalijepi ga u CollabRater pod ChatGPT. ChatGPT Plus ne uključuje kredite pa se ključ naplaćuje posebno. Nikada ne upisuj svoju lozinku za ChatGPT u CollabRater.
+Da, uz ChatGPT Pro ili Business: ti paketi uključuju kredite. U ChatGPT-u otvori Postavke, zatim Billing, i zatraži API kredite. Zatim na platform.openai.com u istoj organizaciji izradi ključ i zalijepi ga u CollabRater pod ChatGPT. Ne dobivaju ih svi: moraš biti vlasnik pretplate ili radnog prostora Business i vlasnik API organizacije, za oboje koristiti istu e-adresu, a plaćena pretplata mora biti stara barem sedam dana. Besplatna probna razdoblja ne računaju se. ChatGPT Plus ne uključuje kredite pa se ključ naplaćuje posebno. Nikada ne upisuj svoju lozinku za ChatGPT u CollabRater.
 ## Možete li vidjeti moje razgovore?
 Ne. Tvoji su razgovori spremljeni na tvojem uređaju, a ne kod nas. Tvoje poruke idu izravno AI tvrtkama čiji su ključevi dodani. Jedna od tih AI najprije ih provjerava radi sigurnosti.
 ## Vide li AI tvrtke moje razgovore?

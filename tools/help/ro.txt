@@ -1,11 +1,11 @@
 # Ghid pentru testeri
 ## Despre acest test
-Îți mulțumim că testezi CollabRater. Folosește-l o săptămână, așa cum ai face-o în mod normal, și spune-i lui Carl ce nu funcționează și ce sună greșit în limba ta. Aplicația nu se va schimba în acea săptămână.
+Îți mulțumim că testezi CollabRater. Folosește-l așa cum ai face-o în mod normal în cele 60 de zile cât funcționează și spune-i lui Carl ce nu funcționează și ce sună greșit în limba ta. Această copie nu se va schimba în acest timp.
 Testul este pentru adulți, de la 18 ani în sus. Copia ta este privată, așa că te rugăm să nu o dai mai departe.
 ## Instalează copia de test
 1. Pe Android 9 sau mai nou, deschide fișierul primit. Dacă Android întreabă, permite instalarea din această sursă. Pe Windows, dă clic dreapta pe fișier, alege extragerea tuturor fișierelor, deschide dosarul nou și pornește collabrater.exe.
 2. Android sau Windows te poate avertiza, pentru că o copie de test nu vine dintr-un magazin. Continuă numai dacă fișierul vine de la Carl.
-3. Deschide aplicația. Prima pagină arată ultima zi în care funcționează această copie. Este la 60 de zile după crearea ei. După acea zi poți doar să îți salvezi munca ca fișiere.
+3. Deschide aplicația. Prima pagină arată ultima zi în care funcționează această copie. Este la 60 de zile după crearea ei. După acea zi poți doar să îți salvezi munca ca fișiere. Dacă ești deconectat, conectează-te mai întâi.
 4. Atinge „Creează cont”. În test nu se trimite niciun e-mail. Codul de 6 cifre apare pe ecran. Contul pe care îl creezi aici rămâne pe acest dispozitiv. Nu te înscrie la CollabRater.
 5. Adaugă cel puțin o cheie, pentru că un IA nu poate răspunde fără ea. Alege unul la „IA-uri cu cheie gratuită”, iar aplicația îți arată cum s-o obții.
 ## Ce este real și ce este exercițiu
@@ -70,7 +70,7 @@ Fețele mici de sus au aceleași culori. Sunt desenate, nu sunt oameni reali. Ap
 Ca să schimbi culoarea unui IA, deschide meniul, apasă pe numele IA-ului sub Masa rotundă, apasă pe Culoare și alege una dintre cele 160. Ca să vezi culoarea fiecărui chatbot, deschide meniul, apasă pe Mai mult, apoi pe Culorile chatboturilor. Mesajele pe care le-a scris deja își păstrează culoarea avută.
 Când două IA-uri de la masă seamănă, aplicația face unul mai deschis și unul mai închis. Dacă sunt trei sau mai multe, îți cere să alegi altă culoare pentru unul dintre ele. Când ieși din conversație, fiecare IA revine la culoarea lui.
 ## Adaugă sau elimină un IA
-Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Pe un telefon sau o tabletă Android sunt patru locuri pentru IA-uri, ca să nu aștepți prea mult răspunsurile. Pe un calculator sau un Chromebook, aplicația se uită la memorie și la procesor și alege singură numărul, cam opt pe un laptop obișnuit. Cu 3 GB de memorie sunt trei locuri. Cu mai puțin, CollabRater nu funcționează. Asta e valabil pentru orice abonament, și pentru cel gratuit.
+Ca să adaugi unul, apasă pe Alege-ți IA-urile sub Masa rotundă și bifează-l. Un IA fără cheie are nevoie mai întâi de cheia lui. Ca să elimini unul, apasă pe X din caseta lui. Rămâne mereu cel puțin un IA. Așteaptă mai întâi ca IA-urile să termine de răspuns. Pe un telefon sau o tabletă Android sunt patru locuri pentru IA-uri, ca să nu aștepți prea mult răspunsurile. Pe un calculator sau un Chromebook, aplicația se uită la memorie și la procesor și alege singură numărul, cam opt pe un laptop obișnuit. Cu 3 GB de memorie sunt trei locuri. Cu mai puțin, CollabRater nu funcționează. Asta e valabil pentru orice abonament, și pentru cel gratuit. Dacă o conversație de pe un dispozitiv mai mare are mai multe AI-uri decât încap aici, ultimele părăsesc masa. Ce au spus rămâne în conversație.
 ## Cele patru butoane de sub numele unui IA
 Deschide meniul și apasă pe numele unui IA sub Masa rotundă. Apar patru butoane. Le vezi și când deschizi caseta unui IA.
 Instrucțiuni: spune-i IA-ului ce sarcină are în această conversație.
@@ -494,7 +494,7 @@ Pentru serviciu: un spațiu comun în care IA-urile tale lucrează împreună. N
 ## Plătesc deja pentru Claude sau Google AI. Le pot folosi aici?
 Da, dacă abonamentul tău include credite. Claude Max, Ultra și Team includ, la fel și Google AI Pro și Ultra. Vezi pașii la Propriile tale chei.
 ## Plătesc deja pentru ChatGPT. Îl pot folosi aici?
-Da, cu ChatGPT Pro sau Business: aceste abonamente includ credite. În ChatGPT deschide Setări, apoi Billing, și revendică creditele API. Apoi creează o cheie pe platform.openai.com în aceeași organizație și lipește-o în CollabRater la ChatGPT. ChatGPT Plus nu include credite, așa că cheia se plătește separat. Nu scrie niciodată parola ta ChatGPT în CollabRater.
+Da, cu ChatGPT Pro sau Business: aceste abonamente includ credite. În ChatGPT deschide Setări, apoi Billing, și revendică creditele API. Apoi creează o cheie pe platform.openai.com în aceeași organizație și lipește-o în CollabRater la ChatGPT. Nu le primește oricine: trebuie să fii proprietarul abonamentului sau al spațiului de lucru Business și al organizației API, să folosești aceeași adresă de e-mail pentru ambele și să ai un abonament plătit de cel puțin șapte zile. Perioadele de probă gratuite nu se pun la socoteală. ChatGPT Plus nu include credite, așa că cheia se plătește separat. Nu scrie niciodată parola ta ChatGPT în CollabRater.
 ## Îmi puteți vedea conversațiile?
 Nu. Conversațiile tale sunt salvate pe dispozitivul tău, nu la noi. Mesajele merg direct la companiile de IA ale căror chei le-ai adăugat. Unul dintre acele IA-uri le verifică mai întâi pentru siguranță.
 ## Companiile de IA îmi văd conversațiile?

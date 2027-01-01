@@ -1,11 +1,11 @@
 # Vejledning til testere
 ## Om denne test
-Tak, fordi du tester CollabRater. Brug appen i en uge, som du normalt ville gøre, og fortæl Carl, hvad der ikke virker, og hvad der lyder forkert på dit sprog. Appen bliver ikke ændret i den uge.
+Tak, fordi du tester CollabRater. Brug appen, som du normalt ville gøre, i de 60 dage den virker, og fortæl Carl, hvad der ikke virker, og hvad der lyder forkert på dit sprog. Denne kopi bliver ikke ændret i den tid.
 Testen er for voksne på 18 år eller derover. Din kopi er privat, så giv den ikke videre.
 ## Installer testkopien
 1. På Android 9 eller nyere: Åbn filen, du har fået. Hvis Android spørger, så tillad installation fra denne kilde. På Windows: Højreklik på filen, vælg at pakke alle filer ud, åbn den nye mappe, og kør collabrater.exe.
 2. Android eller Windows advarer dig måske, fordi en testkopi ikke kommer fra en butik. Fortsæt kun, hvis filen kommer fra Carl.
-3. Åbn appen. Den første side viser den sidste dag, denne kopi virker. Det er 60 dage efter, at den blev lavet. Efter den dag kan du kun gemme dit arbejde som filer.
+3. Åbn appen. Den første side viser den sidste dag, denne kopi virker. Det er 60 dage efter, at den blev lavet. Efter den dag kan du kun gemme dit arbejde som filer. Hvis du er logget ud, skal du først logge ind.
 4. Tryk på “Opret konto”. Der sendes ingen e-mail i testen. Den 6-cifrede kode vises på skærmen. Kontoen, du opretter her, bliver på denne enhed. Den tilmelder dig ikke CollabRater.
 5. Tilføj mindst én nøgle, for en AI kan ikke svare uden. Vælg en under “AI’er med en gratis nøgle”, så viser appen, hvordan du får nøglen.
 ## Hvad der er ægte, og hvad der er øvelse
@@ -70,7 +70,7 @@ De små ansigter øverst har de samme farver. De er tegnede, ikke rigtige mennes
 Vil du ændre en AI’s farve, så åbn menuen, tryk på AI’ens navn under Det runde bord, tryk på Farve, og vælg en af de 160. Vil du se hver chatbots farve, så åbn menuen, tryk på Mere og derefter på Chatbotfarver. Beskeder, den allerede har skrevet, beholder den farve, de havde.
 Når to AI’er ved bordet ligner hinanden, gør appen den ene lysere og den anden mørkere. Er der tre eller flere, beder den dig vælge en anden farve til en af dem. Når du forlader chatten, får hver AI sin egen farve igen.
 ## Tilføj eller fjern en AI
-Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. En AI uden nøgle skal først have sin nøgle. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. På en Android-telefon eller -tablet er der fire pladser til AI’er, så du ikke venter for længe på svarene. På en computer eller Chromebook ser appen på hukommelsen og processoren og vælger selv antallet, omkring otte på en almindelig bærbar. Med 3 GB hukommelse er der tre pladser. Med mindre kører CollabRater ikke. Det gælder alle abonnementer, også det gratis.
+Vil du tilføje en, så tryk på Vælg dine AI’er under Det runde bord, og sæt kryds ved den. En AI uden nøgle skal først have sin nøgle. Vil du fjerne en, så tryk på X i dens boks. Der er altid én AI tilbage. Vent først, til AI’erne er færdige med at svare. På en Android-telefon eller -tablet er der fire pladser til AI’er, så du ikke venter for længe på svarene. På en computer eller Chromebook ser appen på hukommelsen og processoren og vælger selv antallet, omkring otte på en almindelig bærbar. Med 3 GB hukommelse er der tre pladser. Med mindre kører CollabRater ikke. Det gælder alle abonnementer, også det gratis. Hvis en chat fra en større enhed har flere AI’er, end der er plads til her, forlader de sidste bordet. Det, de har sagt, bliver i chatten.
 ## De fire knapper under en AI’s navn
 Åbn menuen, og tryk på en AI’s navn under Det runde bord. Så kommer der fire knapper frem. Du ser dem også, når du åbner en AI’s boks.
 Instruktioner: fortæl AI’en, hvad dens opgave er i denne chat.
@@ -494,7 +494,7 @@ For tjenesten: et fælles sted, hvor dine AI’er arbejder sammen. Den tager ikk
 ## Jeg betaler allerede for Claude eller Google AI. Kan jeg bruge det her?
 Ja, hvis dit abonnement indeholder kreditter. Det gør Claude Max, Ultra og Team, og det gør Google AI Pro og Ultra også. Se trinnene under Dine egne nøgler.
 ## Jeg betaler allerede for ChatGPT. Kan jeg bruge det her?
-Ja, med ChatGPT Pro eller Business: de abonnementer indeholder kreditter. Åbn Indstillinger i ChatGPT, derefter Billing, og hent API-kreditterne. Lav så en nøgle på platform.openai.com i samme organisation, og indsæt den i CollabRater under ChatGPT. ChatGPT Plus indeholder ingen kreditter, så der betales særskilt for nøglen. Skriv aldrig din ChatGPT-adgangskode i CollabRater.
+Ja, med ChatGPT Pro eller Business: de abonnementer indeholder kreditter. Åbn Indstillinger i ChatGPT, derefter Billing, og hent API-kreditterne. Lav så en nøgle på platform.openai.com i samme organisation, og indsæt den i CollabRater under ChatGPT. Ikke alle får dem: Du skal være ejer af abonnementet eller Business-arbejdsområdet og af API-organisationen, bruge den samme e-mail til begge dele, og det betalte abonnement skal være mindst syv dage gammelt. Gratis prøveperioder tæller ikke. ChatGPT Plus indeholder ingen kreditter, så der betales særskilt for nøglen. Skriv aldrig din ChatGPT-adgangskode i CollabRater.
 ## Kan I se mine chats?
 Nej. Dine chats ligger på din enhed, ikke hos os. Dine beskeder går direkte til de AI-firmaer, hvis nøgler du har tilføjet. En af de AI’er tjekker dem først af hensyn til sikkerheden.
 ## Ser AI-firmaerne mine chats?

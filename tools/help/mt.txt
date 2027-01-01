@@ -1,11 +1,11 @@
 # Gwida għal min jipprova
 ## Dwar din il-prova
-Grazzi talli qed tipprova CollabRater. Użah għal ġimgħa kif normalment tużah, u għid lil Carl x’ma jaħdimx u x’jinstema’ ħażin bil-lingwa tiegħek. L-app mhux se tinbidel f’dik il-ġimgħa.
+Grazzi talli qed tipprova CollabRater. Użah kif normalment tużah matul is-60 jum li jaħdem, u għid lil Carl x’ma jaħdimx u x’jinstema’ ħażin bil-lingwa tiegħek. Din il-kopja mhux se tinbidel f’dak iż-żmien.
 Il-prova hi għall-adulti, ta’ 18-il sena jew aktar. Il-kopja tiegħek hi privata, mela jekk jogħġbok tgħaddihiex lil ħaddieħor.
 ## Installa l-kopja tal-prova
 1. Fuq Android 9 jew aktar ġdid, iftaħ il-fajl li bagħtulek. Jekk Android jistaqsi, ħallih jinstalla minn dan is-sors. Fuq Windows, ikklikkja bil-lemin fuq il-fajl, agħżel li toħroġ il-fajls kollha, iftaħ il-folder il-ġdid u ħaddem collabrater.exe.
 2. Android jew Windows jistgħu jwissuk, għax kopja tal-prova ma tkunx ġejja minn ħanut tal-apps. Kompli biss jekk il-fajl ġie mingħand Carl.
-3. Iftaħ l-app. L-ewwel paġna turi l-aħħar jum li fih taħdem din il-kopja. Dan huwa 60 jum wara li saret. Wara dak il-jum tista’ biss tissejvja xogħlok bħala fajls.
+3. Iftaħ l-app. L-ewwel paġna turi l-aħħar jum li fih taħdem din il-kopja. Dan huwa 60 jum wara li saret. Wara dak il-jum tista’ biss tissejvja xogħlok bħala fajls. Jekk tkun ħriġt mill-kont, l-ewwel idħol.
 4. Agħfas “Oħloq kont”. Fil-prova ma tintbagħat l-ebda email. Il-kodiċi ta’ 6 ċifri jidher fuq l-iskrin. Il-kont li toħloq hawn jibqa’ fuq dan l-apparat. Ma jirreġistrakx ma’ CollabRater.
 5. Żid mill-inqas ċavetta waħda, għax IA ma tistax tirrispondi mingħajrha. Agħżel waħda taħt “IA b’ċavetta b’xejn”, u l-app turik kif tiksibha.
 ## X’inhu veru u x’inhu prattika
@@ -70,7 +70,7 @@ L-uċuħ iż-żgħar fin-naħa ta’ fuq għandhom l-istess kuluri. Huma mpinġi
 Biex tibdel il-kulur ta’ IA, iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, agħfas Kulur u agħżel wieħed minn 160. Biex tara l-kulur ta’ kull chatbot, iftaħ il-menu, agħfas Aktar, imbagħad Il-kuluri taċ-chatbots. Il-messaġġi li diġà kitbet iżommu l-kulur li kellhom.
 Meta żewġ IA mal-mejda jixxiebhu, l-app tagħmel waħda iktar ċara u l-oħra iktar skura. Jekk ikunu tlieta jew aktar, titolbok tagħżel kulur ieħor għal waħda minnhom. Meta toħroġ miċ-chat, kull IA terġa’ tieħu l-kulur tagħha.
 ## Żid jew neħħi IA
-Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Fuq telefown jew tablet Android hemm erba’ postijiet għall-IA, biex ma ddumx tistenna wisq għar-risposti. Fuq kompjuter jew Chromebook, l-app tħares lejn il-memorja u l-proċessur u tagħżel in-numru hi stess, madwar tmienja fuq laptop normali. B’3 GB ta’ memorja hemm tliet postijiet. B’inqas, CollabRater ma jaħdimx. Dan jgħodd għal kull pjan, anke dak b’xejn.
+Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Fuq telefown jew tablet Android hemm erba’ postijiet għall-IA, biex ma ddumx tistenna wisq għar-risposti. Fuq kompjuter jew Chromebook, l-app tħares lejn il-memorja u l-proċessur u tagħżel in-numru hi stess, madwar tmienja fuq laptop normali. B’3 GB ta’ memorja hemm tliet postijiet. B’inqas, CollabRater ma jaħdimx. Dan jgħodd għal kull pjan, anke dak b’xejn. Jekk chat minn apparat akbar ikollha aktar AIs milli jesgħu hawn, l-aħħar waħdiet jitilqu mill-mejda. Dak li qalu jibqa’ fiċ-chat.
 ## L-erba’ buttuni taħt isem IA
 Iftaħ il-menu u agħfas fuq isem IA taħt il-Mejda tonda. Jinfetħu erba’ buttuni. Tarahom ukoll meta tiftaħ il-kaxxa ta’ IA.
 Istruzzjonijiet: għid lill-IA x’inhu xogħolha f’din iċ-chat.
@@ -493,7 +493,7 @@ Għas-servizz: l-ispazju komuni fejn l-IA tiegħek jaħdmu flimkien. Ma jitlobx 
 ## Diġà nħallas għal Claude jew Google AI. Nista’ nużah hawn?
 Iva, jekk il-pjan tiegħek jinkludi krediti. Claude Max, Ultra u Team jinkluduhom, u hekk ukoll Google AI Pro u Ultra. Fittex Iċ-ċwievet tiegħek stess għall-passi.
 ## Diġà nħallas għal ChatGPT. Nista’ nużah hawn?
-Iva, b’ChatGPT Pro jew Business: dawn il-pjanijiet jinkludu krediti. F’ChatGPT iftaħ is-Settings, imbagħad Billing, u itlob il-krediti tal-API. Imbagħad oħloq ċavetta fuq platform.openai.com fl-istess organizzazzjoni u waħħalha f’CollabRater taħt ChatGPT. ChatGPT Plus ma jinkludix krediti, għalhekk iċ-ċavetta titħallas għaliha. Qatt tikteb il-password ta’ ChatGPT f’CollabRater.
+Iva, b’ChatGPT Pro jew Business: dawn il-pjanijiet jinkludu krediti. F’ChatGPT iftaħ is-Settings, imbagħad Billing, u itlob il-krediti tal-API. Imbagħad oħloq ċavetta fuq platform.openai.com fl-istess organizzazzjoni u waħħalha f’CollabRater taħt ChatGPT. Mhux kulħadd jeħodhom: trid tkun is-sid tal-abbonament jew tal-ispazju tax-xogħol Business u anke tal-organizzazzjoni tal-API, tuża l-istess indirizz tal-email għat-tnejn, u jkollok abbonament imħallas li ilu għaddej mill-inqas sebat ijiem. Il-provi bla ħlas ma jgħoddux. ChatGPT Plus ma jinkludix krediti, għalhekk iċ-ċavetta titħallas għaliha. Qatt tikteb il-password ta’ ChatGPT f’CollabRater.
 ## Tistgħu taraw iċ-chats tiegħi?
 Le. Iċ-chats tiegħek jinżammu fuq l-apparat tiegħek, mhux għandna. Il-messaġġi tiegħek imorru dritt għand il-kumpaniji tal-IA li żidt iċ-ċwievet tagħhom. Waħda minn dawk l-IA l-ewwel tiċċekkjahom għas-sigurtà.
 ## Il-kumpaniji tal-IA jaraw iċ-chats tiegħi?

@@ -206,6 +206,7 @@ class Workspace extends ChangeNotifier {
       await vault.setAside();
     }
     usage.refresh(_clock());
+    chats.forEach(_fitTable);
     if (chats.isEmpty) newChat(notify: false);
     current = chats.first;
     ready = true;
@@ -392,7 +393,10 @@ class Workspace extends ChangeNotifier {
   ({String ai, String heard})? cutOff;
   bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;
   bool get mustSetUp => needsKeys && ready && (!settings.setUp || !hasAnyKey);
-  String get _firstAi => needsKeys ? (_keys.keys.firstOrNull ?? 'gemini') : builtIn.first.id;
+  /// The AI at a table where nobody else can sit. One that its company has taken away never is.
+  String get _firstAi => needsKeys
+      ? [..._keys.keys, 'gemini', for (final a in freeKey) a.id].firstWhere((a) => !isGone(a), orElse: () => 'gemini')
+      : (builtIn.where((a) => !isGone(a.id)).firstOrNull ?? builtIn.first).id;
 
   /// Where the user lives. The country itself is only known when the device says so.
   void setPlace(String place) {
@@ -405,7 +409,7 @@ class Workspace extends ChangeNotifier {
   /// Puts the AIs that have a key into the chat, three to begin with. The user can add as many as he wants.
   void seatKeyed() {
     final c = current!;
-    final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id)) a.id];
+    final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id) && !isGone(a.id)) a.id];
     final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
     c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(min(seatLimit, max(_toBegin, keep.length))).toList();
     _fixTeam(c);
@@ -593,7 +597,7 @@ class Workspace extends ChangeNotifier {
     final team = [for (final a in settings.team) if (usable(a) && !isGone(a)) a].take(seatLimit).toList();
     for (final a in builtIn) {
       if (team.length >= seatLimit) break;
-      if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
+      if (!team.contains(a.id) && !isGone(a.id) && settings.team.length > team.length) team.add(a.id);
     }
     return team.isEmpty ? [_firstAi] : team;
   }
@@ -601,6 +605,11 @@ class Workspace extends ChangeNotifier {
   Chat newChat({bool temporary = false, String? project, bool notify = true}) {
     final empty = chats.where((c) => c.messages.isEmpty && c.temporary == temporary && c.project == project).firstOrNull;
     final team = _defaultTeam();
+    // The empty chat that is still there may have been made before the AI went.
+    if (empty != null && empty.seats.any((s) => isGone(s.ai))) {
+      empty.seats = [for (final a in team) Seat(a)];
+      empty.lead = team.first;
+    }
     final chat = empty ??
         Chat(
           title: '',
@@ -659,8 +668,19 @@ class Workspace extends ChangeNotifier {
 
   void _fixTeam(Chat c) {
     c.seats.removeWhere((s) => !usable(s.ai) && !((needsKeys || aiById(s.ai).own) && keysLocked));
+    _fitTable(c);
     if (c.seats.isEmpty) c.seats.add(Seat(_firstAi));
     if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
+  }
+
+  /// A chat from a larger device may have more AIs than fit here. Those without a key leave first, then the last ones. The one that leads stays.
+  /// Everything they said stays in the chat, and the chat says who left.
+  void _fitTable(Chat c) {
+    while (c.seats.length > seatLimit) {
+      var out = c.seats.lastIndexWhere((s) => s.ai != c.lead && !usable(s.ai));
+      if (out < 0) out = c.seats.lastIndexWhere((s) => s.ai != c.lead);
+      _note(c, c.seats.removeAt(out < 0 ? c.seats.length - 1 : out).ai, 'left');
+    }
   }
 
   /// A new table begins with this many AIs.
@@ -1993,6 +2013,7 @@ class Workspace extends ChangeNotifier {
     for (final v in newWords) {
       if (!vocabulary.contains(v)) vocabulary.add(v);
     }
+    chats.forEach(_fitTable);
     changed(now: true);
     return added;
   }

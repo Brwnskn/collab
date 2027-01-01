@@ -417,7 +417,7 @@ abstract class KeyedAi extends Ai {
         return const AiProblem('limit');
     }
     if (status == 401 || status == 403) return const AiProblem('bad_key');
-    if (status == 402 || lower.contains('insufficient_quota') || lower.contains('credit balance')) {
+    if (status == 402 || lower.contains('insufficient_quota') || lower.contains('credit balance') || lower.contains('credit_balance')) {
       return const AiProblem('no_credit');
     }
     if (status == 429 || status == 529) {

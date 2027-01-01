@@ -1,11 +1,11 @@
 # Vodnik za preizkuševalce
 ## O tem preizkusu
-Hvala, da preizkušaš CollabRater. Uporabljaj ga en teden tako, kot bi ga običajno, in povej Carlu, kaj ne deluje in kaj v tvojem jeziku zveni narobe. V tem tednu se aplikacija ne bo spreminjala.
+Hvala, da preizkušaš CollabRater. Uporabljaj ga tako, kot bi ga običajno, v 60 dneh, ko deluje, in povej Carlu, kaj ne deluje in kaj v tvojem jeziku zveni narobe. Ta kopija se v tem času ne bo spreminjala.
 Preizkus je za odrasle od 18. leta naprej. Tvoja kopija je zasebna, zato je ne dajaj naprej.
 ## Namesti preizkusno kopijo
 1. V Androidu 9 ali novejšem odpri prejeto datoteko. Če Android vpraša, dovoli namestitev iz tega vira. V sistemu Windows klikni datoteko z desnim gumbom, izberi razširitev vseh datotek, odpri novo mapo in zaženi collabrater.exe.
 2. Android ali Windows te lahko opozori, ker preizkusna kopija ni iz trgovine. Nadaljuj samo, če je datoteka od Carla.
-3. Odpri aplikacijo. Prva stran kaže zadnji dan, ko ta kopija deluje. To je 60 dni po njeni izdelavi. Po tem dnevu lahko svoje delo samo še shraniš kot datoteke.
+3. Odpri aplikacijo. Prva stran kaže zadnji dan, ko ta kopija deluje. To je 60 dni po njeni izdelavi. Po tem dnevu lahko svoje delo samo še shraniš kot datoteke. Če si odjavljen, se najprej prijavi.
 4. Tapni »Ustvari račun«. V preizkusu se e-pošta ne pošilja. 6-mestna koda se pokaže na zaslonu. Račun, ki ga ustvariš tukaj, ostane v tej napravi. Ne registrira te v CollabRater.
 5. Dodaj vsaj en ključ, ker UI brez njega ne more odgovoriti. Izberi enega v razdelku »UI z brezplačnim ključem« in aplikacija ti pokaže, kako do ključa.
 ## Kaj je resnično in kaj je vaja
@@ -70,7 +70,7 @@ Majhni obrazi na vrhu imajo iste barve. Narisani so, niso resnični ljudje. Tapn
 Če želiš spremeniti barvo UI, odpri meni, tapni ime UI pod Okroglo mizo, tapni Barva in izberi eno od 160. Če želiš videti barvo vsakega klepetalnega robota, odpri meni, tapni Več in nato Barve klepetalnih robotov. Sporočila, ki jih je že napisala, obdržijo prejšnjo barvo.
 Ko sta si dva UI za mizo podobna, aplikacija enega posvetli in drugega potemni. Pri treh ali več te prosi, da za enega izbereš drugo barvo. Ko zapustiš klepet, vsak UI dobi nazaj svojo barvo.
 ## Dodaj ali odstrani UI
-Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Na telefonu ali tablici z Androidom so za UI štiri mesta, da na odgovore ne čakaš predolgo. Na računalniku ali Chromebooku aplikacija pogleda pomnilnik in procesor ter sama izbere število, na običajnem prenosniku približno osem. S 3 GB pomnilnika so tri mesta. Z manj CollabRater ne deluje. To velja za vsak paket, tudi za brezplačnega.
+Če želiš katero dodati, pod Okroglo mizo tapni Izberi svoje UI in jo označi. UI brez ključa najprej potrebuje svoj ključ. Če želiš katero odstraniti, tapni X v njenem okviru. Ena UI vedno ostane. Najprej počakaj, da UI nehajo odgovarjati. Na telefonu ali tablici z Androidom so za UI štiri mesta, da na odgovore ne čakaš predolgo. Na računalniku ali Chromebooku aplikacija pogleda pomnilnik in procesor ter sama izbere število, na običajnem prenosniku približno osem. S 3 GB pomnilnika so tri mesta. Z manj CollabRater ne deluje. To velja za vsak paket, tudi za brezplačnega. Če je v klepetu z večje naprave več UI, kot jih gre sem, zadnje zapustijo mizo. Kar so povedale, ostane v klepetu.
 ## Štirje gumbi pod imenom UI
 Odpri meni in pod Okroglo mizo tapni ime katere od UI. Odprejo se štirje gumbi. Vidiš jih tudi, ko odpreš okvir UI.
 Navodila: povej UI, kakšno nalogo ima v tem klepetu.
@@ -494,7 +494,7 @@ Storitev: skupni prostor, v katerem tvoje UI delajo skupaj. Modelov UI ne zarač
 ## Že plačujem Claude ali Google AI. Ga lahko uporabim tukaj?
 Da, če tvoj paket vključuje dobroimetje. Claude Max, Ultra in Team ga vključujejo, prav tako Google AI Pro in Ultra. Korake poišči pod Tvoji lastni ključi.
 ## Že plačujem ChatGPT. Ga lahko uporabim tukaj?
-Da, s ChatGPT Pro ali Business: ta paketa vključujeta dobroimetje. V ChatGPT odpri nastavitve, nato Billing, in prevzemi dobroimetje za API. Nato na platform.openai.com v isti organizaciji ustvari ključ in ga prilepi v CollabRater pod ChatGPT. ChatGPT Plus ne vključuje dobroimetja, zato se ključ zaračuna posebej. Gesla za ChatGPT nikoli ne vpiši v CollabRater.
+Da, s ChatGPT Pro ali Business: ta paketa vključujeta dobroimetje. V ChatGPT odpri nastavitve, nato Billing, in prevzemi dobroimetje za API. Nato na platform.openai.com v isti organizaciji ustvari ključ in ga prilepi v CollabRater pod ChatGPT. Ne dobi ga vsak: biti moraš lastnik naročnine ali delovnega prostora Business in tudi organizacije API, za oboje uporabljati isti e-poštni naslov, plačljiva naročnina pa mora biti stara vsaj sedem dni. Brezplačni preizkusi ne štejejo. ChatGPT Plus ne vključuje dobroimetja, zato se ključ zaračuna posebej. Gesla za ChatGPT nikoli ne vpiši v CollabRater.
 ## Ali lahko vidite moje klepete?
 Ne. Tvoji klepeti so shranjeni v tvoji napravi, ne pri nas. Tvoja sporočila gredo naravnost podjetjem za UI, katerih ključi so dodani. Ena od teh UI jih najprej varnostno preveri.
 ## Ali podjetja za UI vidijo moje klepete?

@@ -131,7 +131,7 @@ void main() {
         asked.add('${r.url}');
         return good(r);
       });
-      expect([p.names, p.sizeOf('voice_ga'), p.begun('voice_ga', folder.path)], [{'voice_ga'}, 6, false]);
+      expect([p.names, p.sizeOf('voice_ga')], [{'voice_ga'}, 6]);
       expect(await p.fetch('voice_ga', folder.path, (got, all) => told.add((got, all))), isTrue);
       expect(file().readAsBytesSync(), [...first, ...second]);
       expect(asked, ['https://voices.test/2/voice_ga/voice-ga.onnx.aaa', 'https://voices.test/2/voice_ga/voice-ga.onnx.aab']);
@@ -146,10 +146,20 @@ void main() {
         asked.add(r.url.pathSegments.last);
         return good(r);
       });
-      expect(again.begun('voice_ga', folder.path), isTrue);
       expect(await again.fetch('voice_ga', folder.path, (_, __) {}), isTrue);
       expect(asked, ['voice-ga.onnx.aab']);
       expect(file().readAsBytesSync(), [...first, ...second]);
+    });
+
+    test('a yes to one language is no yes to another that shares its ear, and it ends when that language is complete', () async {
+      final hindi = VoiceYes(folder.path, 'hi'), french = VoiceYes(folder.path, 'fr');
+      await hindi.say();
+      expect([hindi.said, french.said], [true, false]);
+      // The app was closed in the middle and is open again.
+      expect(VoiceYes(folder.path, 'hi').said, isTrue);
+      await hindi.forget();
+      await french.forget();
+      expect([hindi.said, french.said], [false, false]);
     });
 
     test('a file that somebody swapped is refused', () async {

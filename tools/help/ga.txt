@@ -1,11 +1,11 @@
 # Treoir do thástálaithe
 ## Faoin tástáil seo
-Go raibh maith agat as CollabRater a thástáil. Úsáid é ar feadh seachtaine mar a dhéanfá de ghnáth, agus inis do Carl cad nach n-oibríonn agus cad atá mícheart i do theanga. Ní athrófar an aip le linn na seachtaine sin.
+Go raibh maith agat as CollabRater a thástáil. Úsáid é mar a dhéanfá de ghnáth ar feadh na 60 lá a oibríonn sé, agus inis do Carl cad nach n-oibríonn agus cad atá mícheart i do theanga. Ní athrófar an chóip seo le linn an ama sin.
 Is do dhaoine fásta atá 18 mbliana d’aois nó níos sine an tástáil. Tá do chóip príobháideach, mar sin ná tabhair d’aon duine eile í.
 ## Suiteáil an chóip thástála
 1. Ar Android 9 nó níos nuaí, oscail an comhad a seoladh chugat. Má iarrann Android, ceadaigh suiteáil ón bhfoinse seo. Ar Windows, deaschliceáil ar an gcomhad, roghnaigh gach comhad a bhaint amach, oscail an fillteán nua agus rith collabrater.exe.
 2. D’fhéadfadh Android nó Windows rabhadh a thabhairt duit, mar ní ó shiopa a thagann cóip thástála. Lean ar aghaidh ach amháin má tháinig an comhad ó Carl.
-3. Oscail an aip. Taispeánann an chéad leathanach an lá deireanach a oibríonn an chóip seo. Is é sin 60 lá tar éis í a dhéanamh. Tar éis an lae sin ní féidir leat ach do chuid oibre a shábháil mar chomhaid.
+3. Oscail an aip. Taispeánann an chéad leathanach an lá deireanach a oibríonn an chóip seo. Is é sin 60 lá tar éis í a dhéanamh. Tar éis an lae sin ní féidir leat ach do chuid oibre a shábháil mar chomhaid. Má tá tú logáilte amach, logáil isteach ar dtús.
 4. Tapáil “Cruthaigh cuntas”. Ní sheoltar aon ríomhphost sa tástáil. Taispeántar an cód 6 dhigit ar an scáileán. Fanann an cuntas a chruthaíonn tú anseo ar an ngléas seo. Ní chláraíonn sé thú le CollabRater.
 5. Cuir eochair amháin ar a laghad leis, mar ní féidir le IS freagra a thabhairt gan í. Roghnaigh ceann faoi “IS a bhfuil eochair saor in aisce acu”, agus taispeánann an aip duit conas an eochair a fháil.
 ## Cad atá fíor agus cad atá ina chleachtadh
@@ -70,7 +70,7 @@ Tá na dathanna céanna ar na haghaidheanna beaga ag an mbarr. Líníochtaí at�
 Chun dath IS a athrú, oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, tapáil Dath agus roghnaigh ceann de 160. Chun dath gach comhrábhota a fheiceáil, oscail an roghchlár, tapáil Tuilleadh, ansin Dathanna na gcomhrábhotanna. Coinníonn teachtaireachtaí a scríobh sí cheana an dath a bhí orthu.
 Nuair a bhíonn dhá IS ag an mbord cosúil lena chéile, déanann an aip ceann acu níos gile agus an ceann eile níos dorcha. Má tá trí cinn nó níos mó ann, iarrann sí ort dath eile a roghnú do cheann acu. Nuair a fhágann tú an comhrá, filleann gach IS ar a dath féin.
 ## Cuir IS leis nó bain amach í
-Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Ar ghuthán nó ar tháibléad Android tá ceithre áit do IS, ionas nach mbeidh tú ag fanacht rófhada leis na freagraí. Ar ríomhaire nó Chromebook, féachann an aip ar an gcuimhne agus ar an bpróiseálaí agus roghnaíonn sí an líon í féin, timpeall a hocht ar ghnáth-ríomhaire glúine. Le 3 GB cuimhne tá trí áit ann. Le níos lú, ní ritheann CollabRater. Baineann sé sin le gach plean, fiú an plean saor in aisce.
+Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Ar ghuthán nó ar tháibléad Android tá ceithre áit do IS, ionas nach mbeidh tú ag fanacht rófhada leis na freagraí. Ar ríomhaire nó Chromebook, féachann an aip ar an gcuimhne agus ar an bpróiseálaí agus roghnaíonn sí an líon í féin, timpeall a hocht ar ghnáth-ríomhaire glúine. Le 3 GB cuimhne tá trí áit ann. Le níos lú, ní ritheann CollabRater. Baineann sé sin le gach plean, fiú an plean saor in aisce. Má tá níos mó AI i gcomhrá ó ghléas níos mó ná mar a bhfuil spás dóibh anseo, fágann na cinn dheireanacha an bord. Fanann an méid a dúirt siad sa chomhrá.
 ## Na ceithre chnaipe faoi ainm IS
 Oscail an roghchlár agus tapáil ainm IS faoin mBord cruinn. Osclaíonn ceithre chnaipe. Feiceann tú iad freisin nuair a osclaíonn tú bosca IS.
 Treoracha: inis don IS cad é a jab sa chomhrá seo.
@@ -493,7 +493,7 @@ Ar an tseirbhís: an spás comhroinnte ina n-oibríonn do chuid IS le chéile. N
 ## Íocaim as Claude nó Google AI cheana. An féidir liom é a úsáid anseo?
 Is féidir, má thagann creidmheasanna le do phlean. Tagann siad le Claude Max, Ultra agus Team, agus le Google AI Pro agus Ultra freisin. Féach D’eochracha féin le haghaidh na gcéimeanna.
 ## Íocaim as ChatGPT cheana. An féidir liom é a úsáid anseo?
-Is féidir, le ChatGPT Pro nó Business: tá creidmheasanna sna pleananna sin. In ChatGPT, oscail Socruithe, ansin Billing, agus éiligh na creidmheasanna API. Ansin déan eochair ag platform.openai.com san eagraíocht chéanna agus greamaigh í in CollabRater faoi ChatGPT. Níl aon chreidmheas in ChatGPT Plus, mar sin gearrtar táille ar leith ar an eochair. Ná clóscríobh do phasfhocal ChatGPT in CollabRater riamh.
+Is féidir, le ChatGPT Pro nó Business: tá creidmheasanna sna pleananna sin. In ChatGPT, oscail Socruithe, ansin Billing, agus éiligh na creidmheasanna API. Ansin déan eochair ag platform.openai.com san eagraíocht chéanna agus greamaigh í in CollabRater faoi ChatGPT. Ní fhaigheann gach duine iad: caithfidh tú a bheith i d’úinéir ar an síntiús nó ar an spás oibre Business agus ar an eagraíocht API freisin, an seoladh ríomhphoist céanna a úsáid don dá cheann, agus síntiús íoctha atá seacht lá d’aois ar a laghad a bheith agat. Ní áirítear trialacha saor in aisce. Níl aon chreidmheas in ChatGPT Plus, mar sin gearrtar táille ar leith ar an eochair. Ná clóscríobh do phasfhocal ChatGPT in CollabRater riamh.
 ## An féidir libh mo chomhráite a fheiceáil?
 Ní féidir. Stóráiltear do chomhráite ar do ghléas, ní againne. Téann do theachtaireachtaí díreach chuig na comhlachtaí IS ar chuir tú a n-eochracha leis. Seiceálann ceann de na IS sin iad ar dtús ar mhaithe le sábháilteacht.
 ## An bhfeiceann na comhlachtaí IS mo chomhráite?

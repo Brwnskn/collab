@@ -195,8 +195,6 @@ class InsideVoice {
             _have.add(name);
             return true;
           }
-          // The user has said yes. Google Play goes on by itself when the app was closed in the middle, and nobody is asked twice.
-          if (_packs.contains(pack)) await File('$to/yes-$pack').writeAsString('1');
           final from = _packs.contains(pack) ? await _fetch(pack) : null;
           if (from == null && _packs.contains(pack)) return _forget(name);
           for (final p in parts) {
@@ -294,17 +292,28 @@ class InsideVoice {
     return _mb([for (final p in missing) web.sizeOf(p)].fold(0, (a, b) => a + b));
   }
 
-  /// True when the user said yes before, and the app was closed in the middle.
+  /// True when the user said yes to this language before, and the app was closed in the middle.
   Future<bool> begun(String language) async {
-    final web = _web, to = await (_place ??= _unpack());
-    if (to == null) return false;
-    return _missing(language).any((n) => web == null ? File('$to/yes-${_packOf(n)}').existsSync() : web.begun(_packOf(n), to));
+    final to = await (_place ??= _unpack());
+    return to != null && VoiceYes(to, language).said;
   }
 
   /// Fetches them, one after the other. The user has said yes first, in every store.
   Future<void> get(String language) async {
-    if (!await here || ready(language)) return;
+    final to = await (_place ??= _unpack());
+    if (to == null || ready(language)) return;
+    final yes = VoiceYes(to, language);
+    try {
+      await yes.say();
+    } on FileSystemException {
+      // Perhaps the device is full. Then it asks again next time.
+    }
     if (await _bringEar(language)) await _bringVoice(language);
+    try {
+      if (ready(language)) await yes.forget();
+    } on FileSystemException {
+      // It is all here, so the note changes nothing.
+    }
   }
 
   Future<bool> _bringVoice(String language) => _bring(language, extraVoices[language]);

@@ -1,10 +1,13 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io' show HttpDate;
 
 import 'package:cryptography/cryptography.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:http/http.dart' as http;
 
+import 'ai.dart' show AiProblem;
 import 'device.dart';
 import 'l10n/app_localizations.dart';
 import 'store.dart';
@@ -40,6 +43,41 @@ class TesterLock extends ChangeNotifier {
   String number = '';
   DateTime? lastDay;
   Timer? _timer;
+  Timer? _last;
+  bool _gone = false;
+
+  /// The latest time this copy has seen on this device, and the time in an answer from the internet.
+  DateTime? _seen, _real;
+
+  /// The first moment after the last day.
+  DateTime? get _stops => lastDay == null ? null : DateTime(lastDay!.year, lastDay!.month, lastDay!.day + 1);
+
+  /// Turning the device's clock back does not win more days.
+  DateTime get _now => [_clock(), for (final t in [_seen, _real]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
+
+  /// Asked right before everything that goes to an AI. It looks at the time itself and does not wait for the next check.
+  bool get mayAsk {
+    if (step == TesterStep.open && !(_stops?.isAfter(_now) ?? false)) _go(TesterStep.ended);
+    return step == TesterStep.open;
+  }
+
+  /// Every answer from the internet says what time it is. So a copy that was removed and put back with the clock turned back still ends.
+  /// It is kept only while the app is open, so one server with a wrong clock can't end a copy for good.
+  void heard(String? date) {
+    if (date == null) return;
+    try {
+      final at = HttpDate.parse(date).toLocal();
+      if (_real?.isBefore(at) ?? true) _real = at;
+    } catch (_) {
+      // Not a date.
+    }
+  }
+
+  /// What everything that goes to an AI goes through in a test copy.
+  http.Client client([http.Client? inner]) => _TesterClient(this, inner ?? http.Client());
+
+  /// Looks again, for example when the app comes back to the front.
+  Future<void> look() => _check(null, same: true);
 
   static Future<String> numberFor(String id) async {
     const letters = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'; // none that look alike
@@ -56,7 +94,7 @@ class TesterLock extends ChangeNotifier {
       number = await numberFor(await _deviceId());
       await _check(await _store.read('testerCode'));
     }
-    _timer = Timer.periodic(const Duration(minutes: 10), (_) => unawaited(_check(null, same: true)));
+    _timer = Timer.periodic(const Duration(minutes: 10), (_) => unawaited(look()));
   }
 
   /// Returns true if the code belongs to this phone and has days left.
@@ -88,31 +126,62 @@ class TesterLock extends ChangeNotifier {
           : null;
     }
     if (lastDay == null) return _go(byDay ? TesterStep.ended : TesterStep.locked);
-    // Turning the phone's clock back does not win more days.
-    var now = _clock();
-    final seen = int.tryParse(await _store.read('testerSeen') ?? '') ?? 0;
-    if (seen > now.millisecondsSinceEpoch) now = DateTime.fromMillisecondsSinceEpoch(seen);
-    await _store.write('testerSeen', '${now.millisecondsSinceEpoch}');
-    _go(now.isBefore(DateTime(lastDay!.year, lastDay!.month, lastDay!.day + 1)) ? TesterStep.open : TesterStep.ended);
+    final seen = DateTime.fromMillisecondsSinceEpoch(int.tryParse(await _store.read('testerSeen') ?? '') ?? 0), now = _clock();
+    _seen = seen.isAfter(now) ? seen : now;
+    await _store.write('testerSeen', '${_seen!.millisecondsSinceEpoch}');
+    if (_gone) return;
+    final left = _stops!.difference(_now);
+    _go(left > Duration.zero ? TesterStep.open : TesterStep.ended);
+    // It closes when the day is over, not at the next check.
+    _last?.cancel();
+    if (left > Duration.zero && left < const Duration(minutes: 10)) _last = Timer(left, () => unawaited(look()));
   }
 
   void _go(TesterStep next) {
-    if (step == next) return;
+    if (_gone || step == next) return;
     step = next;
     notifyListeners();
   }
 
   @override
   void dispose() {
+    _gone = true;
     _timer?.cancel();
+    _last?.cancel();
     super.dispose();
   }
 }
 
+/// Lets nothing out once the test has ended, and hears the time from every answer.
+class _TesterClient extends http.BaseClient {
+  _TesterClient(this._lock, this._inner);
+  final TesterLock _lock;
+  final http.Client _inner;
+
+  @override
+  Future<http.StreamedResponse> send(http.BaseRequest request) async {
+    if (!_lock.mayAsk) throw const AiProblem('test_ended');
+    final answer = await _inner.send(request);
+    // A computer in the same home may have a wrong clock.
+    if (request.url.scheme == 'https') _lock.heard(answer.headers['date']);
+    if (!_lock.mayAsk) {
+      _inner.close();
+      throw const AiProblem('test_ended');
+    }
+    return answer;
+  }
+
+  @override
+  void close() => _inner.close();
+}
+
 /// What a phone that is not approved shows, after the opening screen.
 class LockPage extends StatefulWidget {
-  const LockPage(this.lock, {super.key, this.onSave});
+  const LockPage(this.lock, {super.key, this.onSave, this.onSignIn});
   final TesterLock lock;
+
+  /// Somebody who is signed out signs in first, because the work is theirs alone.
+  final VoidCallback? onSignIn;
 
   /// Turns the person's work into files they can use. Nothing when there is no work.
   final Future<void> Function(BuildContext context)? onSave;
@@ -171,11 +240,14 @@ class _LockPageState extends State<LockPage> {
                       if (lock.byDay) ...[
                         const SizedBox(height: 12),
                         Text(t.endedOne),
-                        if (widget.onSave != null) ...[
+                        if (widget.onSave != null || widget.onSignIn != null) ...[
                           const SizedBox(height: 12),
                           Text(t.endedTwo),
                           const SizedBox(height: 16),
-                          Builder(builder: (context) => FilledButton(key: const Key('saveWork'), onPressed: _saving ? null : () => _save(context), child: Text(t.endedSave, textAlign: TextAlign.center))),
+                          if (widget.onSave == null)
+                            FilledButton(key: const Key('signInToSave'), onPressed: widget.onSignIn, child: Text(t.signIn))
+                          else
+                            Builder(builder: (context) => FilledButton(key: const Key('saveWork'), onPressed: _saving ? null : () => _save(context), child: Text(t.endedSave, textAlign: TextAlign.center))),
                         ],
                       ] else ...[
                         const SizedBox(height: 8),

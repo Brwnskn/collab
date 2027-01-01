@@ -39,9 +39,6 @@ class WebPacks {
 
   int sizeOf(String pack) => [for (final p in _pieces[pack] ?? const <_Piece>[]) p.size].fold(0, (a, b) => a + b);
 
-  /// True when the user has already said yes to this pack and a part of it is here.
-  bool begun(String pack, String to) => (_pieces[pack] ?? const []).any((p) => File('$to/${p.file}').existsSync());
-
   /// Fetches what is still missing into the folder [to]. False when it did not work. The next time it goes on from there.
   Future<bool> fetch(String pack, String to, void Function(int got, int all) tell) async {
     final pieces = _pieces[pack] ?? const <_Piece>[], all = sizeOf(pack);
@@ -100,4 +97,18 @@ class WebPacks {
         final sum = await Sha256().hash(bytes);
         return [for (final b in sum.bytes) b.toRadixString(16).padLeft(2, '0')].join();
       });
+}
+
+/// The user's yes to a download, kept for one language and no other. Several languages share an ear, so a yes to one must never count for the next.
+/// It lasts until that language is complete, so nobody is asked twice when the app was closed in the middle.
+class VoiceYes {
+  const VoiceYes(this.folder, this.language);
+  final String folder;
+  final String language;
+  File get _file => File('$folder/yes-$language');
+  bool get said => _file.existsSync();
+  Future<void> say() => _file.writeAsString('1');
+  Future<void> forget() async {
+    if (said) await _file.delete();
+  }
 }

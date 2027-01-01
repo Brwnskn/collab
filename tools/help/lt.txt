@@ -1,11 +1,11 @@
 # Vadovas bandytojams
 ## Apie šį bandymą
-Ačiū, kad bandai „CollabRater“. Naudokis ja savaitę taip, kaip įprastai naudotumeisi, ir pasakyk Carlui, kas neveikia ir kas tavo kalba skamba neteisingai. Tą savaitę programėlė nebus keičiama.
+Ačiū, kad bandai „CollabRater“. 60 dienų, kol ji veikia, naudokis ja taip, kaip įprastai naudotumeisi, ir pasakyk Carlui, kas neveikia ir kas tavo kalba skamba neteisingai. Tuo metu ši kopija nebus keičiama.
 Bandymas skirtas suaugusiesiems nuo 18 metų. Tavo kopija yra privati, todėl niekam jos neperduok.
 ## Įdiek bandomąją kopiją
 1. „Android 9“ ar naujesnėje versijoje atidaryk tau atsiųstą failą. Jei „Android“ paklaus, leisk diegti iš šio šaltinio. Sistemoje „Windows“ spustelėk failą dešiniuoju mygtuku, pasirink išskleisti viską, atidaryk naują aplanką ir paleisk collabrater.exe.
 2. „Android“ arba „Windows“ gali tave įspėti, nes bandomoji kopija yra ne iš parduotuvės. Tęsk tik tada, jei failą atsiuntė Carlas.
-3. Atidaryk programėlę. Pirmas puslapis rodo paskutinę dieną, kai ši kopija veikia. Tai 60 dienų po jos sukūrimo. Po tos dienos galėsi tik išsaugoti savo darbą kaip failus.
+3. Atidaryk programėlę. Pirmas puslapis rodo paskutinę dieną, kai ši kopija veikia. Tai 60 dienų po jos sukūrimo. Po tos dienos galėsi tik išsaugoti savo darbą kaip failus. Jei esi atsijungęs, pirmiausia prisijunk.
 4. Paliesk „Sukurti paskyrą“. Bandymo metu el. laiškai nesiunčiami. 6 skaitmenų kodas rodomas ekrane. Čia sukurta paskyra lieka šiame įrenginyje. Ji neužregistruoja tavęs „CollabRater“.
 5. Pridėk bent vieną raktą, nes be jo DI negali atsakyti. Pasirink vieną dalyje „DI su nemokamu raktu“, ir programėlė parodys, kaip gauti raktą.
 ## Kas tikra, o kas tik bandymas
@@ -70,7 +70,7 @@ Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri ž
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
 Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
-Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. „Android“ telefone ar planšetėje yra keturios vietos DI, kad nereikėtų per ilgai laukti atsakymų. Kompiuteryje arba „Chromebook“ programėlė pažiūri į atmintį ir procesorių ir pati parenka skaičių, įprastame nešiojamajame apie aštuonis. Su 3 GB atminties yra trys vietos. Su mažiau „CollabRater“ neveikia. Tai galioja kiekvienam planui, ir nemokamam.
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. „Android“ telefone ar planšetėje yra keturios vietos DI, kad nereikėtų per ilgai laukti atsakymų. Kompiuteryje arba „Chromebook“ programėlė pažiūri į atmintį ir procesorių ir pati parenka skaičių, įprastame nešiojamajame apie aštuonis. Su 3 GB atminties yra trys vietos. Su mažiau „CollabRater“ neveikia. Tai galioja kiekvienam planui, ir nemokamam. Jei pokalbyje iš didesnio įrenginio yra daugiau DI, nei čia telpa, paskutiniai palieka stalą. Tai, ką jie pasakė, lieka pokalbyje.
 ## Keturi mygtukai po DI vardu
 Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
 Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
@@ -494,7 +494,7 @@ Už paslaugą: bendrą erdvę, kurioje tavo DI dirba kartu. Už DI modelius ji m
 ## Jau moku už „Claude“ arba „Google AI“. Ar galiu tai naudoti čia?
 Taip, jei tavo planas apima kreditus. „Claude Max“, „Ultra“ ir „Team“ juos apima, taip pat „Google AI Pro“ ir „Ultra“. Žingsnius rasi ties Tavo paties raktai.
 ## Jau moku už „ChatGPT“. Ar galiu jį naudoti čia?
-Taip, su „ChatGPT Pro“ arba „Business“: šie planai apima kreditus. „ChatGPT“ atidaryk nustatymus, tada „Billing“, ir pasiimk API kreditus. Tada svetainėje platform.openai.com toje pačioje organizacijoje sukurk raktą ir įklijuok jį „CollabRater“ prie „ChatGPT“. „ChatGPT Plus“ kreditų neapima, todėl už raktą mokama atskirai. Niekada nevesk savo „ChatGPT“ slaptažodžio į „CollabRater“.
+Taip, su „ChatGPT Pro“ arba „Business“: šie planai apima kreditus. „ChatGPT“ atidaryk nustatymus, tada „Billing“, ir pasiimk API kreditus. Tada svetainėje platform.openai.com toje pačioje organizacijoje sukurk raktą ir įklijuok jį „CollabRater“ prie „ChatGPT“. Juos gauna ne visi: turi būti ir prenumeratos arba „Business“ darbo srities, ir API organizacijos savininkas, abiem naudoti tą patį el. pašto adresą, o mokama prenumerata turi būti bent septynių dienų senumo. Nemokami bandomieji laikotarpiai neįskaitomi. „ChatGPT Plus“ kreditų neapima, todėl už raktą mokama atskirai. Niekada nevesk savo „ChatGPT“ slaptažodžio į „CollabRater“.
 ## Ar galite matyti mano pokalbius?
 Ne. Tavo pokalbiai saugomi tavo įrenginyje, o ne pas mus. Tavo žinutės keliauja tiesiai DI įmonėms, kurių raktai pridėti. Vienas iš tų DI pirmiausia patikrina jas dėl saugumo.
 ## Ar DI įmonės mato mano pokalbius?

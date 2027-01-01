@@ -1,11 +1,11 @@
 # Przewodnik dla testerów
 ## O tym teście
-Dziękujemy, że testujesz CollabRater. Używaj aplikacji przez tydzień tak, jak normalnie, i powiedz Carlowi, co nie działa i co źle brzmi w twoim języku. W tym tygodniu aplikacja nie będzie zmieniana.
+Dziękujemy, że testujesz CollabRater. Używaj aplikacji tak, jak normalnie, przez 60 dni, kiedy działa, i powiedz Carlowi, co nie działa i co źle brzmi w twoim języku. W tym czasie ta kopia nie będzie zmieniana.
 Test jest dla dorosłych, od 18 lat. Twoja kopia jest prywatna, więc nie przekazuj jej dalej.
 ## Zainstaluj kopię testową
 1. Na Androidzie 9 lub nowszym otwórz otrzymany plik. Jeśli Android zapyta, zezwól na instalację z tego źródła. W systemie Windows kliknij plik prawym przyciskiem, wybierz wyodrębnienie wszystkich plików, otwórz nowy folder i uruchom collabrater.exe.
 2. Android lub Windows może cię ostrzec, bo kopia testowa nie pochodzi ze sklepu. Idź dalej tylko wtedy, gdy plik jest od Carla.
-3. Otwórz aplikację. Pierwsza strona pokazuje ostatni dzień działania tej kopii. To 60 dni po jej utworzeniu. Po tym dniu możesz tylko zapisać swoją pracę jako pliki.
+3. Otwórz aplikację. Pierwsza strona pokazuje ostatni dzień działania tej kopii. To 60 dni po jej utworzeniu. Po tym dniu możesz tylko zapisać swoją pracę jako pliki. Jeśli jesteś wylogowany, najpierw się zaloguj.
 4. Dotknij „Utwórz konto”. W teście nie są wysyłane żadne e-maile. 6-cyfrowy kod pojawia się na ekranie. Konto utworzone tutaj zostaje na tym urządzeniu. Nie rejestruje cię w CollabRater.
 5. Dodaj co najmniej jeden klucz, bo bez niego AI nie może odpowiadać. Wybierz jedno w części „AI z darmowym kluczem”, a aplikacja pokaże, jak go zdobyć.
 ## Co jest prawdziwe, a co na próbę
@@ -70,7 +70,7 @@ Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziw
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
 Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
-Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Na telefonie lub tablecie z Androidem są cztery miejsca dla AI, żeby nie czekać zbyt długo na odpowiedzi. Na komputerze lub Chromebooku aplikacja sprawdza pamięć i procesor i sama wybiera liczbę, około ośmiu na zwykłym laptopie. Przy 3 GB pamięci są trzy miejsca. Przy mniejszej CollabRater nie działa. Dotyczy to każdego planu, także darmowego.
+Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Na telefonie lub tablecie z Androidem są cztery miejsca dla AI, żeby nie czekać zbyt długo na odpowiedzi. Na komputerze lub Chromebooku aplikacja sprawdza pamięć i procesor i sama wybiera liczbę, około ośmiu na zwykłym laptopie. Przy 3 GB pamięci są trzy miejsca. Przy mniejszej CollabRater nie działa. Dotyczy to każdego planu, także darmowego. Jeśli w czacie z większego urządzenia jest więcej AI, niż się tu mieści, ostatnie odchodzą od stołu. To, co powiedziały, zostaje w czacie.
 ## Cztery przyciski pod nazwą AI
 Otwórz menu i dotknij nazwy AI pod Okrągły stół. Rozwiną się cztery przyciski. Zobaczysz je też po otwarciu ramki AI.
 Instrukcje: powiedz AI, jakie ma zadanie w tym czacie.
@@ -494,7 +494,7 @@ Za usługę: wspólne miejsce, w którym twoje AI pracują razem. Nie pobiera op
 ## Płacę już za Claude lub Google AI. Czy mogę ich tu użyć?
 Tak, jeśli twój plan obejmuje środki. Obejmują je Claude Max, Ultra i Team, a także Google AI Pro i Ultra. Kroki znajdziesz w części Twoje własne klucze.
 ## Płacę już za ChatGPT. Czy mogę go tu użyć?
-Tak, z ChatGPT Pro lub Business: te plany zawierają środki. W ChatGPT otwórz Ustawienia, potem Billing, i odbierz środki na API. Następnie utwórz klucz na platform.openai.com w tej samej organizacji i wklej go w CollabRater przy ChatGPT. ChatGPT Plus nie zawiera środków, więc klucz jest płatny osobno. Nigdy nie wpisuj hasła do ChatGPT w CollabRater.
+Tak, z ChatGPT Pro lub Business: te plany zawierają środki. W ChatGPT otwórz Ustawienia, potem Billing, i odbierz środki na API. Następnie utwórz klucz na platform.openai.com w tej samej organizacji i wklej go w CollabRater przy ChatGPT. Nie każdy je dostaje: musisz być właścicielem subskrypcji lub obszaru roboczego Business oraz organizacji API, używać w obu tego samego adresu e-mail, a płatna subskrypcja musi trwać co najmniej siedem dni. Bezpłatne okresy próbne się nie liczą. ChatGPT Plus nie zawiera środków, więc klucz jest płatny osobno. Nigdy nie wpisuj hasła do ChatGPT w CollabRater.
 ## Czy widzicie moje czaty?
 Nie. Twoje czaty są zapisane na twoim urządzeniu, a nie u nas. Twoje wiadomości idą prosto do firm AI, których klucze dodano. Jedna z tych AI najpierw sprawdza je pod kątem bezpieczeństwa.
 ## Czy firmy AI widzą moje czaty?

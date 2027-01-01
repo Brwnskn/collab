@@ -1,11 +1,11 @@
 # Útmutató tesztelőknek
 ## Erről a tesztről
-Köszönjük, hogy teszteled a CollabRatert. Használd egy hétig úgy, ahogy egyébként is használnád, és írd meg Carlnak, mi nem működik, és mi hangzik rosszul a nyelveden. Az alkalmazás ezen a héten nem változik.
+Köszönjük, hogy teszteled a CollabRatert. Használd úgy, ahogy egyébként is használnád, a 60 nap alatt, amíg működik, és írd meg Carlnak, mi nem működik, és mi hangzik rosszul a nyelveden. Ez a példány ez idő alatt nem változik.
 A teszt 18 éves vagy idősebb felnőtteknek szól. A példányod privát, ezért kérjük, ne add tovább.
 ## A tesztpéldány telepítése
 1. Android 9 vagy újabb rendszeren nyisd meg a kapott fájlt. Ha az Android kérdezi, engedélyezd a telepítést ebből a forrásból. Windowson kattints a fájlra a jobb gombbal, válaszd az összes fájl kibontását, nyisd meg az új mappát, és indítsd el a collabrater.exe fájlt.
 2. Az Android vagy a Windows figyelmeztethet, mert a tesztpéldány nem áruházból származik. Csak akkor folytasd, ha a fájl Carltól jött.
-3. Nyisd meg az alkalmazást. Az első oldal mutatja az utolsó napot, amikor ez a példány működik. Ez a készítése után 60 nappal van. Ezután a nap után már csak a munkádat mentheted el fájlokként.
+3. Nyisd meg az alkalmazást. Az első oldal mutatja az utolsó napot, amikor ez a példány működik. Ez a készítése után 60 nappal van. Ezután a nap után már csak a munkádat mentheted el fájlokként. Ha ki vagy jelentkezve, először jelentkezz be.
 4. Koppints erre: „Fiók létrehozása”. A tesztben nem megy ki e-mail. A 6 jegyű kód a képernyőn jelenik meg. Az itt létrehozott fiók ezen az eszközön marad. Nem regisztrál téged a CollabRaterbe.
 5. Adj hozzá legalább egy kulcsot, mert enélkül egy MI sem tud válaszolni. Válassz egyet itt: „MI-k ingyenes kulccsal”, és az alkalmazás megmutatja, hogyan szerezd meg.
 ## Mi valódi, és mi gyakorlás
@@ -70,7 +70,7 @@ A felül látható kis arcok ugyanilyen színűek. Rajzok, nem valódi emberek. 
 Egy MI színének megváltoztatásához nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, koppints a Szín gombra, és válassz egyet a 160-ból. Ha minden chatbot színét látni szeretnéd, nyisd meg a menüt, koppints a Több, majd A chatbotok színei pontra. A már megírt üzenetei megtartják korábbi színüket.
 Ha két MI hasonló színű az asztalnál, az alkalmazás az egyiket világosabbá, a másikat sötétebbé teszi. Háromnál vagy többnél megkér, hogy válassz másik színt az egyiknek. Ha kilépsz a csevegésből, minden MI visszakapja a saját színét.
 ## MI hozzáadása vagy eltávolítása
-Hozzáadáshoz koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra, és jelöld be. Egy kulcs nélküli MI-nek előbb kell a kulcsa. Eltávolításhoz koppints a dobozában az X-re. Egy MI mindig marad. Előbb várd meg, amíg az MI-k befejezik a választ. Androidos telefonon vagy táblagépen négy hely van MI-knek, hogy ne kelljen túl sokat várnod a válaszokra. Számítógépen vagy Chromebookon az alkalmazás megnézi a memóriát és a processzort, és maga választja ki a számot, egy átlagos laptopon körülbelül nyolcat. 3 GB memóriával három hely van. Kevesebbel a CollabRater nem fut. Ez minden csomagra igaz, az ingyenesre is.
+Hozzáadáshoz koppints a Kerekasztal alatt a Válaszd ki az MI-idet gombra, és jelöld be. Egy kulcs nélküli MI-nek előbb kell a kulcsa. Eltávolításhoz koppints a dobozában az X-re. Egy MI mindig marad. Előbb várd meg, amíg az MI-k befejezik a választ. Androidos telefonon vagy táblagépen négy hely van MI-knek, hogy ne kelljen túl sokat várnod a válaszokra. Számítógépen vagy Chromebookon az alkalmazás megnézi a memóriát és a processzort, és maga választja ki a számot, egy átlagos laptopon körülbelül nyolcat. 3 GB memóriával három hely van. Kevesebbel a CollabRater nem fut. Ez minden csomagra igaz, az ingyenesre is. Ha egy nagyobb eszközről származó csevegésben több MI van, mint amennyi itt elfér, az utolsók elhagyják az asztalt. Amit mondtak, a csevegésben marad.
 ## A négy gomb az MI neve alatt
 Nyisd meg a menüt, és koppints egy MI nevére a Kerekasztal alatt. Négy gomb jelenik meg. Akkor is látod őket, amikor megnyitod az MI dobozát.
 Utasítások: mondd el az MI-nek, mi a feladata ebben a csevegésben.
@@ -494,7 +494,7 @@ A szolgáltatásért: a közös térért, ahol az MI-id együtt dolgoznak. Az MI
 ## Már fizetek a Claude-ért vagy a Google AI-ért. Használhatom itt?
 Igen, ha a csomagod tartalmaz keretet. A Claude Max, Ultra és Team tartalmaz, ahogy a Google AI Pro és Ultra is. A lépéseket A saját kulcsaid részben találod.
 ## Már fizetek a ChatGPT-ért. Használhatom itt?
-Igen, ChatGPT Pro vagy Business csomaggal: ezekben van kredit. A ChatGPT-ben nyisd meg a Beállításokat, majd a Billing részt, és igényeld az API-krediteket. Ezután készíts kulcsot a platform.openai.com oldalon ugyanabban a szervezetben, és illeszd be a CollabRaterben a ChatGPT alá. A ChatGPT Plus nem tartalmaz kreditet, ezért ott a kulcsot külön számlázzák. Soha ne írd be a ChatGPT-jelszavadat a CollabRaterbe.
+Igen, ChatGPT Pro vagy Business csomaggal: ezekben van kredit. A ChatGPT-ben nyisd meg a Beállításokat, majd a Billing részt, és igényeld az API-krediteket. Ezután készíts kulcsot a platform.openai.com oldalon ugyanabban a szervezetben, és illeszd be a CollabRaterben a ChatGPT alá. Nem mindenki kapja meg: a tiéd kell legyen az előfizetés vagy a Business-munkaterület és az API-szervezet is, mindkettőhöz ugyanazt az e-mail-címet kell használnod, és a fizetős előfizetésnek legalább hétnaposnak kell lennie. Az ingyenes próbaidőszak nem számít. A ChatGPT Plus nem tartalmaz kreditet, ezért ott a kulcsot külön számlázzák. Soha ne írd be a ChatGPT-jelszavadat a CollabRaterbe.
 ## Látjátok a csevegéseimet?
 Nem. A csevegéseidet a te eszközöd tárolja, nem mi. Az üzeneteid közvetlenül azokhoz az MI-cégekhez mennek, amelyek kulcsát hozzáadtad. Ezeknek az MI-knek az egyike előbb biztonsági szempontból ellenőrzi őket.
 ## Látják az MI-cégek a csevegéseimet?

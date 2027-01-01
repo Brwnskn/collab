@@ -1,11 +1,11 @@
 # Gids voor testers
 ## Over deze test
-Bedankt dat je CollabRater test. Gebruik de app een week lang zoals je dat normaal zou doen, en vertel Carl wat niet werkt en wat in jouw taal verkeerd klinkt. In die week verandert er niets aan de app.
+Bedankt dat je CollabRater test. Gebruik de app zoals je dat normaal zou doen in de 60 dagen dat hij werkt, en vertel Carl wat niet werkt en wat in jouw taal verkeerd klinkt. In die tijd verandert er niets aan deze kopie.
 De test is voor volwassenen van 18 jaar of ouder. Jouw versie is privé, dus geef die niet door.
 ## De testversie installeren
 1. Op Android 9 of nieuwer: open het bestand dat je hebt gekregen. Als Android erom vraagt, sta dan installeren vanaf deze bron toe. Op Windows: klik met rechts op het bestand, kies ‘Alles uitpakken’, open de nieuwe map en start collabrater.exe.
 2. Android of Windows kan je waarschuwen, omdat een testversie niet uit een winkel komt. Ga alleen verder als het bestand van Carl komt.
-3. Open de app. De eerste pagina toont de laatste dag waarop deze kopie werkt. Dat is 60 dagen nadat ze is gemaakt. Na die dag kun je alleen nog je werk opslaan als bestanden.
+3. Open de app. De eerste pagina toont de laatste dag waarop deze kopie werkt. Dat is 60 dagen nadat ze is gemaakt. Na die dag kun je alleen nog je werk opslaan als bestanden. Ben je uitgelogd, log dan eerst in.
 4. Tik op ‘Account maken’. In de test wordt geen e-mail verstuurd. De code van 6 cijfers staat op het scherm. Het account dat je hier maakt, blijft op dit apparaat. Je meldt je er niet mee aan bij CollabRater.
 5. Voeg minstens één sleutel toe, want zonder sleutel kan een AI niet antwoorden. Kies er een onder ‘AI’s met een gratis sleutel’, en de app laat zien hoe je de sleutel krijgt.
 ## Wat echt is en wat oefening is
@@ -70,7 +70,7 @@ De kleine gezichten bovenaan hebben dezelfde kleuren. Het zijn tekeningen, geen 
 Wil je de kleur van een AI veranderen, open dan het menu, tik op de naam van de AI onder Ronde tafel, tik op Kleur en kies een van de 160. Wil je de kleur van elke chatbot zien, open dan het menu en tik op Meer en daarna op Chatbotkleuren. Berichten die de AI al heeft geschreven, houden de kleur die ze hadden.
 Als twee AI’s aan tafel op elkaar lijken, maakt de app de ene lichter en de andere donkerder. Bij drie of meer vraagt de app je om voor een ervan een andere kleur te kiezen. Als je de chat verlaat, krijgt elke AI de eigen kleur terug.
 ## Een AI toevoegen of weghalen
-Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Op een Android-telefoon of -tablet zijn er vier plekken voor AI’s, zodat je niet te lang op de antwoorden wacht. Op een computer of Chromebook kijkt de app naar het geheugen en de processor en kiest zelf het aantal, ongeveer acht op een gewone laptop. Met 3 GB geheugen zijn er drie plekken. Met minder werkt CollabRater niet. Dat geldt voor elk abonnement, ook het gratis.
+Wil je er een toevoegen, tik dan op Kies je AI’s onder Ronde tafel en vink die AI aan. Een AI zonder sleutel heeft eerst een sleutel nodig. Wil je er een weghalen, tik dan op de X in het vak van die AI. Er blijft altijd één AI over. Wacht eerst tot de AI’s klaar zijn met antwoorden. Op een Android-telefoon of -tablet zijn er vier plekken voor AI’s, zodat je niet te lang op de antwoorden wacht. Op een computer of Chromebook kijkt de app naar het geheugen en de processor en kiest zelf het aantal, ongeveer acht op een gewone laptop. Met 3 GB geheugen zijn er drie plekken. Met minder werkt CollabRater niet. Dat geldt voor elk abonnement, ook het gratis. Zitten er in een chat van een groter apparaat meer AI’s dan hier passen, dan verlaten de laatste de tafel. Wat ze gezegd hebben, blijft in de chat staan.
 ## De vier knoppen onder de naam van een AI
 Open het menu en tik op de naam van een AI onder Ronde tafel. Er verschijnen vier knoppen. Je ziet ze ook als je het vak van een AI opent.
 Instructies: vertel de AI wat de taak in deze chat is.
@@ -494,7 +494,7 @@ Voor de dienst: een gedeelde ruimte waarin je AI’s samenwerken. Er worden geen
 ## Ik betaal al voor Claude of Google AI. Kan ik dat hier gebruiken?
 Ja, als er tegoed bij je abonnement zit. Dat is zo bij Claude Max, Ultra en Team, en ook bij Google AI Pro en Ultra. Kijk onder Je eigen sleutels voor de stappen.
 ## Ik betaal al voor ChatGPT. Kan ik dat hier gebruiken?
-Ja, met ChatGPT Pro of Business: bij die abonnementen zit tegoed. Open in ChatGPT de instellingen, dan Billing, en vraag het API-tegoed aan. Maak daarna op platform.openai.com in dezelfde organisatie een sleutel en plak die in CollabRater bij ChatGPT. Bij ChatGPT Plus zit geen tegoed, dus die sleutel betaal je apart. Typ je ChatGPT-wachtwoord nooit in CollabRater.
+Ja, met ChatGPT Pro of Business: bij die abonnementen zit tegoed. Open in ChatGPT de instellingen, dan Billing, en vraag het API-tegoed aan. Maak daarna op platform.openai.com in dezelfde organisatie een sleutel en plak die in CollabRater bij ChatGPT. Niet iedereen krijgt het: je moet eigenaar zijn van het abonnement of de Business-werkruimte en ook van de API-organisatie, voor beide hetzelfde e-mailadres gebruiken, en het betaalde abonnement moet minstens zeven dagen oud zijn. Gratis proefperioden tellen niet mee. Bij ChatGPT Plus zit geen tegoed, dus die sleutel betaal je apart. Typ je ChatGPT-wachtwoord nooit in CollabRater.
 ## Kunnen jullie mijn chats zien?
 Nee. Je chats staan op jouw apparaat, niet bij ons. Je berichten gaan rechtstreeks naar de AI-bedrijven waarvan je de sleutels hebt toegevoegd. Een van die AI’s controleert ze eerst op veiligheid.
 ## Zien de AI-bedrijven mijn chats?

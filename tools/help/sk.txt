@@ -1,11 +1,11 @@
 # Sprievodca pre testerov
 ## O tomto teste
-Ďakujeme, že testuješ CollabRater. Používaj ho týždeň tak, ako je ti to prirodzené, a povedz Carlovi, čo nefunguje a čo v tvojom jazyku znie zle. Aplikácia sa počas toho týždňa nezmení.
+Ďakujeme, že testuješ CollabRater. Používaj ho tak, ako je ti to prirodzené, počas 60 dní, keď funguje, a povedz Carlovi, čo nefunguje a čo v tvojom jazyku znie zle. Táto kópia sa počas toho času nezmení.
 Test je pre dospelých od 18 rokov. Tvoja kópia je súkromná, preto ju nikomu nedávaj.
 ## Inštalácia testovacej kópie
 1. V Androide 9 alebo novšom otvor súbor, ktorý ti prišiel. Ak sa Android spýta, povoľ inštaláciu z tohto zdroja. Vo Windows klikni na súbor pravým tlačidlom, zvoľ extrahovanie všetkých súborov, otvor nový priečinok a spusti collabrater.exe.
 2. Android alebo Windows ťa môže varovať, pretože testovacia kópia nie je z obchodu. Pokračuj len vtedy, keď je súbor od Carla.
-3. Otvor aplikáciu. Prvá stránka ukazuje posledný deň, keď táto kópia funguje. Je to 60 dní po jej vytvorení. Po tomto dni už môžeš len uložiť svoju prácu ako súbory.
+3. Otvor aplikáciu. Prvá stránka ukazuje posledný deň, keď táto kópia funguje. Je to 60 dní po jej vytvorení. Po tomto dni už môžeš len uložiť svoju prácu ako súbory. Ak si odhlásený, najprv sa prihlás.
 4. Ťukni na „Vytvoriť účet“. V teste sa neposiela žiadny e-mail. 6-miestny kód sa ukáže na obrazovke. Účet, ktorý tu vytvoríš, zostáva v tomto zariadení. Neregistruje ťa do CollabRateru.
 5. Pridaj aspoň jeden kľúč, pretože bez neho AI nemôže odpovedať. Vyber si v časti „AI s bezplatným kľúčom“ a aplikácia ti ukáže, ako ho získať.
 ## Čo je skutočné a čo je len nanečisto
@@ -70,7 +70,7 @@ Malé tváre hore majú rovnaké farby. Sú nakreslené, nie sú to skutoční �
 Ak chceš zmeniť farbu AI, otvor ponuku, ťukni na meno AI pod Okrúhlym stolom, ťukni na Farba a vyber jednu zo 160. Ak chceš vidieť farbu každého chatbota, otvor ponuku, ťukni na Viac a potom na Farby chatbotov. Správy, ktoré už napísala, si nechajú farbu, ktorú mali.
 Keď sú si dve AI pri stole podobné, aplikácia jednu zosvetlí a druhú stmaví. Pri troch a viacerých ťa požiada, o výber inej farby pre jednu z nich. Keď z chatu odídeš, každá AI dostane späť svoju vlastnú farbu.
 ## Pridanie alebo odstránenie AI
-Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Na telefóne alebo tablete s Androidom sú pre AI štyri miesta, aby si na odpovede nečakal príliš dlho. Na počítači alebo Chromebooku sa aplikácia pozrie na pamäť a procesor a počet zvolí sama, na bežnom notebooku asi osem. S 3 GB pamäte sú miesta tri. S menšou pamäťou CollabRater nebeží. Platí to pre každý program, aj bezplatný.
+Ak chceš AI pridať, ťukni pod Okrúhlym stolom na Vyber si AI a začiarkni ju. AI bez kľúča potrebuje najprv svoj kľúč. Ak ju chceš odstrániť, ťukni na X v jej rámčeku. Jedna AI vždy zostáva. Najprv počkaj, kým AI doodpovedajú. Na telefóne alebo tablete s Androidom sú pre AI štyri miesta, aby si na odpovede nečakal príliš dlho. Na počítači alebo Chromebooku sa aplikácia pozrie na pamäť a procesor a počet zvolí sama, na bežnom notebooku asi osem. S 3 GB pamäte sú miesta tri. S menšou pamäťou CollabRater nebeží. Platí to pre každý program, aj bezplatný. Ak je v čete z väčšieho zariadenia viac AI, ako sa sem zmestí, posledné odídu od stola. Čo povedali, zostane v čete.
 ## Štyri tlačidlá pod menom AI
 Otvor ponuku a ťukni na meno AI pod Okrúhlym stolom. Rozbalia sa štyri tlačidlá. Uvidíš ich aj po otvorení rámčeka AI.
 Pokyny: povedz AI, akú má v tomto čete úlohu.
@@ -494,7 +494,7 @@ Za službu: spoločný priestor, kde tvoje AI spolupracujú. Za modely AI neúč
 ## Už platím za Claude alebo Google AI. Môžem to tu použiť?
 Áno, ak tvoj program zahŕňa kredit. Claude Max, Ultra a Team ho zahŕňajú a Google AI Pro a Ultra tiež. Postup nájdeš v časti Tvoje vlastné kľúče.
 ## Už platím za ChatGPT. Môžem ho tu použiť?
-Áno, s ChatGPT Pro alebo Business: tieto programy obsahujú kredity. V ChatGPT otvor Nastavenia, potom Billing, a vyžiadaj si API kredity. Potom si na platform.openai.com v tej istej organizácii vytvor kľúč a vlož ho v CollabRateri pod ChatGPT. ChatGPT Plus žiadne kredity neobsahuje, takže sa kľúč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávaj.
+Áno, s ChatGPT Pro alebo Business: tieto programy obsahujú kredity. V ChatGPT otvor Nastavenia, potom Billing, a vyžiadaj si API kredity. Potom si na platform.openai.com v tej istej organizácii vytvor kľúč a vlož ho v CollabRateri pod ChatGPT. Nedostane ich každý: musíš byť vlastníkom predplatného alebo pracovného priestoru Business aj organizácie API, pri oboch používať rovnaký e-mail a platené predplatné musí trvať aspoň sedem dní. Bezplatné skúšobné verzie sa nepočítajú. ChatGPT Plus žiadne kredity neobsahuje, takže sa kľúč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávaj.
 ## Vidíte moje čety?
 Nie. Tvoje čety sú uložené na tvojom zariadení, nie u nás. Tvoje správy idú priamo k firmám, ktorých kľúče k AI si pridal(a). Jedna z tých AI ich najprv skontroluje kvôli bezpečnosti.
 ## Vidia firmy s AI moje čety?

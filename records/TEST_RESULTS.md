@@ -156,3 +156,8 @@ Runs 53068214290 (app, Linux and Mac) and 53068214575 (calls), each once, as Car
 - Calls: 13 of 13, and both real calls. The whole app, used like a person would: 5 of 5.
 - Jamba and Bielik answered a made-up key with something the app could not read.
 - The Android build of this version (53075562944) was stopped after about 3 minutes, as Carl asked. Nothing came out of it.
+
+## Two names missing from the list of passed tests, found by ChatGPT, Dec 31, 2026
+"a new tip comes every six seconds, only while the app is loading" and "a microphone that stalls after audio has started times out and releases the helper" are named in the older list and not in the newer one.
+- Both tests are still in the app. No test was taken out: 408 before (325 passed, 77 skipped, 5 failed, 1 unclear) and 408 after (330, 77, 0, 1).
+- Run 53068214290 ran both on the Mac, and no test failed there or on Linux. GitHub's text for Linux leaves out some names, because it writes one line for several tests that run at the same time. So these two are counted there, but not named.

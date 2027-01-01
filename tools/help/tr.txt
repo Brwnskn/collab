@@ -1,11 +1,11 @@
 # Test eden kılavuzu
 ## Bu test hakkında
-CollabRater’ı test ettiğin için teşekkürler. Bir hafta boyunca normalde kullanacağın gibi kullan; neyin çalışmadığını ve kendi dilinde neyin yanlış geldiğini Carl’a söyle. O hafta boyunca uygulama değişmeyecek.
+CollabRater’ı test ettiğin için teşekkürler. Çalıştığı 60 gün boyunca normalde kullanacağın gibi kullan; neyin çalışmadığını ve kendi dilinde neyin yanlış geldiğini Carl’a söyle. O süre boyunca bu kopya değişmeyecek.
 Test 18 yaş ve üstü yetişkinler içindir. Kopyan sana özel, lütfen başkasına verme.
 ## Test kopyasını yükle
 1. Android 9 veya daha yenisinde sana gönderilen dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver. Windows’ta dosyaya sağ tıkla, tümünü ayıklamayı seç, yeni klasörü aç ve collabrater.exe dosyasını çalıştır.
 2. Test kopyası bir mağazadan gelmediği için Android veya Windows seni uyarabilir. Yalnızca dosya Carl’dan geldiyse devam et.
-3. Uygulamayı aç. İlk sayfa, bu kopyanın çalıştığı son günü gösterir. Bu, kopyanın yapılmasından 60 gün sonradır. O günden sonra yalnızca çalışmanı dosya olarak kaydedebilirsin.
+3. Uygulamayı aç. İlk sayfa, bu kopyanın çalıştığı son günü gösterir. Bu, kopyanın yapılmasından 60 gün sonradır. O günden sonra yalnızca çalışmanı dosya olarak kaydedebilirsin. Oturumun kapalıysa önce oturum aç.
 4. “Hesap oluştur” düğmesine dokun. Testte e-posta gönderilmez. 6 haneli kod ekranda görünür. Burada açtığın hesap bu cihazda kalır. Seni CollabRater’a kaydetmez.
 5. En az bir anahtar ekle, çünkü yapay zekâ anahtarsız yanıt veremez. “Ücretsiz anahtarlı yapay zekâlar” altından birini seç, uygulama anahtarı nasıl alacağını gösterir.
 ## Gerçek olan ve deneme olan
@@ -70,7 +70,7 @@ Her yapay zekânın kendi rengi vardır. Kutusunun ve mesajlarının arkasında 
 Bir yapay zekânın rengini değiştirmek için menüyü aç, Yuvarlak Masa’nın altında adına dokun, Renk’e dokun ve 160 renkten birini seç. Her sohbet botunun rengini görmek için menüyü aç, Diğer’e, sonra Sohbet botu renkleri’ne dokun. Daha önce yazdığı mesajlar eski renginde kalır.
 Masadaki iki yapay zekâ birbirine benziyorsa uygulama birini daha açık, diğerini daha koyu yapar. Üç veya daha fazlaysa birine başka bir renk seçmeni ister. Sohbetten çıktığında her yapay zekâ kendi rengine döner.
 ## Yapay zekâ ekle veya çıkar
-Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Android telefon veya tablette, yanıtları çok beklememen için yapay zekâlara dört yer vardır. Bilgisayarda veya Chromebook’ta uygulama belleğe ve işlemciye bakar ve sayıyı kendisi seçer, sıradan bir dizüstünde yaklaşık sekiz. 3 GB bellekle üç yer vardır. Daha azıyla CollabRater çalışmaz. Bu, ücretsiz plan dahil her plan için geçerlidir.
+Eklemek için Yuvarlak Masa’nın altındaki Yapay zekâlarını seç düğmesine dokun ve istediğini işaretle. Anahtarı olmayan bir yapay zekânın önce anahtarı gerekir. Çıkarmak için kutusundaki X’e dokun. Bir yapay zekâ her zaman kalır. Önce yapay zekâların yanıtlarını bitirmesini bekle. Android telefon veya tablette, yanıtları çok beklememen için yapay zekâlara dört yer vardır. Bilgisayarda veya Chromebook’ta uygulama belleğe ve işlemciye bakar ve sayıyı kendisi seçer, sıradan bir dizüstünde yaklaşık sekiz. 3 GB bellekle üç yer vardır. Daha azıyla CollabRater çalışmaz. Bu, ücretsiz plan dahil her plan için geçerlidir. Daha büyük bir cihazdan gelen sohbette buraya sığandan fazla yapay zekâ varsa sonuncular masadan kalkar. Söyledikleri sohbette kalır.
 ## Yapay zekânın adının altındaki dört düğme
 Menüyü aç ve Yuvarlak Masa’nın altında bir yapay zekânın adına dokun. Dört düğme açılır. Yapay zekânın kutusunu açtığında da bunları görürsün.
 Talimatlar: yapay zekâya bu sohbetteki işinin ne olduğunu söyle.
@@ -494,7 +494,7 @@ Hizmet için: yapay zekâlarının birlikte çalıştığı ortak alan. Yapay ze
 ## Zaten Claude veya Google AI için ödeme yapıyorum. Burada kullanabilir miyim?
 Evet, planın kredi içeriyorsa. Claude Max, Ultra ve Team içerir, Google AI Pro ve Ultra da içerir. Adımlar için Kendi anahtarların bölümüne bak.
 ## Zaten ChatGPT için ödeme yapıyorum. Burada kullanabilir miyim?
-Evet, ChatGPT Pro veya Business varsa: bu planlarda kredi vardır. ChatGPT’de Ayarlar’ı, sonra Billing’i aç ve API kredilerini al. Ardından platform.openai.com adresinde aynı kuruluşta bir anahtar oluştur ve CollabRater’da ChatGPT’nin altına yapıştır. ChatGPT Plus’ta kredi yoktur, bu yüzden anahtar ayrıca ücretlendirilir. ChatGPT parolanı CollabRater’a asla yazma.
+Evet, ChatGPT Pro veya Business varsa: bu planlarda kredi vardır. ChatGPT’de Ayarlar’ı, sonra Billing’i aç ve API kredilerini al. Ardından platform.openai.com adresinde aynı kuruluşta bir anahtar oluştur ve CollabRater’da ChatGPT’nin altına yapıştır. Bunları herkes alamaz: hem aboneliğin veya Business çalışma alanının hem de API kuruluşunun sahibi olman, ikisinde de aynı e-posta adresini kullanman ve ücretli aboneliğinin en az yedi günlük olması gerekir. Ücretsiz denemeler sayılmaz. ChatGPT Plus’ta kredi yoktur, bu yüzden anahtar ayrıca ücretlendirilir. ChatGPT parolanı CollabRater’a asla yazma.
 ## Sohbetlerimi görebiliyor musunuz?
 Hayır. Sohbetlerin bizde değil, senin cihazında saklanır. Mesajların doğrudan, anahtarlarını eklediğin yapay zekâ şirketlerine gider. Bu yapay zekâlardan biri önce onları güvenlik için kontrol eder.
 ## Yapay zekâ şirketleri sohbetlerimi görür mü?

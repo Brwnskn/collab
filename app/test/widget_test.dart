@@ -625,6 +625,7 @@ void main() {
       expect(said(400, '{"code":"Client specified an invalid argument","error":"Incorrect API key provided: no***ey."}'), 'bad_key');
       expect(said(200, '{"base_resp":{"status_code":2049,"status_msg":"invalid api key"}}'), 'bad_key');
       expect(said(200, '{"base_resp":{"status_code":1008,"status_msg":"insufficient balance"}}'), 'no_credit');
+      expect(said(429, '{"error":{"message":"No credits remain.","code":"credit_balance_exhausted"}}'), 'no_credit', reason: 'the credits of ChatGPT Pro are used up');
       expect(said(400, '{"error":"temperature is not supported"}'), 'failed');
       // What companies say about an AI they no longer have.
       for (final (status, body) in const [
@@ -1345,6 +1346,73 @@ void main() {
       }
       expect(File('../codemagic.yaml').readAsStringSync(), contains('TEST_ENDS='));
       expect(testEnds, isEmpty);
+    });
+
+    test('a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet', () async {
+      var now = DateTime(2027, 3, 1, 23, 59, 59);
+      var date = HttpDate.format(DateTime(2027, 1, 5)), asked = 0;
+      http.Client inner() => MockClient((r) async {
+            asked++;
+            return http.Response('ok', 200, headers: {'date': date});
+          });
+      Future<TesterLock> lock() async {
+        final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => now);
+        await l.begin();
+        addTearDown(l.dispose);
+        return l;
+      }
+
+      final ai = Uri.parse('https://ai.test/'), ended = throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'test_ended'));
+      final one = await lock();
+      expect((await one.client(inner()).get(ai)).body, 'ok');
+      now = DateTime(2027, 3, 2);
+      // No check in between: the question itself finds out.
+      await expectLater(one.client(inner()).get(ai), ended);
+      expect((asked, one.step), (1, TesterStep.ended), reason: 'nothing went out');
+
+      // Removed, the clock turned back, and put back on: nothing is remembered, but the first answer tells the time.
+      now = DateTime(2027, 1, 5);
+      date = HttpDate.format(DateTime(2027, 4, 1));
+      final two = await lock();
+      expect(two.step, TesterStep.open);
+      await expectLater(two.client(inner()).get(ai), ended);
+      expect(two.step, TesterStep.ended);
+      await expectLater(two.client(inner()).get(ai), ended);
+      expect(asked, 2, reason: 'only the one that told the time');
+
+      // A computer at home may have a wrong clock, and not every answer has a date.
+      final three = await lock();
+      await three.client(inner()).get(Uri.parse('http://192.168.1.5/'));
+      date = 'no date';
+      await three.client(inner()).get(ai);
+      expect(three.step, TesterStep.open);
+    });
+
+    testWidgets('somebody who is signed out signs in after the end and can still save the work', (tester) async {
+      final world = await open(tester, signIn: true);
+      await say(tester, world, 'Look at my shop');
+      await world.session.signOut();
+      await tester.pumpAndSettle();
+      final lock = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 3, 2));
+      await lock.begin();
+      await tester.pumpWidget(CollabRaterApp(key: UniqueKey(), session: world.session, workspace: world.w, speech: Speech(), lock: lock));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('saveWork')), findsNothing, reason: 'the work is private');
+      await tap(tester, find.byKey(const Key('signInToSave')));
+      // Going back leads to the same page, never to a new account.
+      world.session.back();
+      await tester.pumpAndSettle();
+      expect(find.text('This test has ended'), findsOneWidget);
+      expect(find.byKey(const Key('create')), findsNothing);
+      await tap(tester, find.byKey(const Key('signInToSave')));
+      await tester.enterText(find.byKey(const Key('email')), 'carl@example.com');
+      await tap(tester, find.text('Send my code'));
+      await tester.enterText(find.byKey(const Key('code')), world.session.api.practiceCode!);
+      await tap(tester, find.text('Sign in'));
+      expect(find.byKey(const Key('message')), findsNothing, reason: 'the test is still over');
+      expect(find.byKey(const Key('saveWork')), findsOneWidget);
+      await close(tester, world);
+      lock.dispose();
     });
 
     testWidgets('a test copy says its last day, and that it signs nobody up', (tester) async {
@@ -2460,6 +2528,35 @@ void main() {
       expect((await TableSize.read()).seats, greaterThanOrEqualTo(3), reason: 'read from this computer itself');
     });
 
+    test('a chat from a larger device keeps to the places on this one, when it is opened and when it comes from a backup', () async {
+      final big = await workspace();
+      final c = big.current!..title = 'Big';
+      c.seats = [for (final a in everyAi.take(7)) Seat(a.id)];
+      c.lead = c.seats.last.ai;
+      c.messages.add(Message(who: c.seats[5].ai, name: 'Six', text: 'I was here'));
+      final small = await workspace();
+      small.seatLimit = 4;
+      await small.restoreBackup(await big.backup(null), '');
+      final here = small.chats.firstWhere((x) => x.title == 'Big');
+      expect(here.seats, hasLength(4));
+      expect(here.seats.map((s) => s.ai), contains(c.lead), reason: 'the one that leads stays');
+      expect(here.messages.first.text, 'I was here');
+      expect(here.messages.where((m) => m.who == 'notice' && m.problem == 'left'), hasLength(3));
+
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/work');
+      final first = await workspace(vault: Vault(file, store));
+      first.current!
+        ..seats = [for (final a in everyAi.take(7)) Seat(a.id)]
+        ..messages.add(Message(who: 'user', name: 'You', text: 'Hi'));
+      await first.save();
+      final again = Workspace(Vault(file, store), practice: true, practicePause: Duration.zero)..seatLimit = 4;
+      addTearDown(again.dispose);
+      await again.open();
+      expect(again.current!.seats, hasLength(4));
+    });
+
     testWidgets('a device with too little memory says so', (tester) async {
       await tester.pumpWidget(const TooSmallApp());
       await tester.pumpAndSettle();
@@ -2724,6 +2821,11 @@ void main() {
       expect(listed(), isNot(contains('sabia')));
       expect(listed(), contains('grok'), reason: 'the others stay');
       expect(w.newChat(temporary: true).seats.map((s) => s.ai), isNot(contains('sabia')));
+      // Not in an empty chat that was made before it went either, and not when the keys are put at the table.
+      w.current!.seats = [Seat('sabia')];
+      expect(w.newChat(temporary: true).seats.map((s) => s.ai), isNot(contains('sabia')));
+      w.seatKeyed();
+      expect(w.settings.team, isNot(contains('sabia')));
       final later = Settings.fromJson((jsonDecode(jsonEncode(w.settings.toJson())) as Map).cast());
       expect((later.gone.single, later.goneAt.keys.single), ('sabia', 'sabia'), reason: 'it stays away when the app is opened again');
       // The company may bring it back, so a month later it can be tried again.
