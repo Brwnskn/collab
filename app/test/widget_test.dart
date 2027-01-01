@@ -790,7 +790,7 @@ void main() {
       final world = await open(tester, signIn: true);
       await say(tester, world, 'test under 18');
       expect(find.text('This account is blocked'), findsOneWidget);
-      expect(find.textContaining('50-cent'), findsOneWidget);
+      expect(find.textContaining('charge of \$2'), findsOneWidget);
       await tap(tester, find.text('Unblock my account'));
       expect(find.byKey(const Key('message')), findsOneWidget);
       await close(tester, world);

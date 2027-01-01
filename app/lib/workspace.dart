@@ -182,16 +182,16 @@ class Workspace extends ChangeNotifier {
       }
       _empty();
       await vault.moveTo(who);
-      await _open();
+      await _openVault();
       final account = _account;
       _account = null;
       applyAccount(account);
     });
   }
 
-  Future<void> open() => _opening = _opening.then((_) => _open());
+  Future<void> open() => _opening = _opening.then((_) => _openVault());
 
-  Future<void> _open() async {
+  Future<void> _openVault() async {
     damaged = false;
     try {
       final data = await vault.load();

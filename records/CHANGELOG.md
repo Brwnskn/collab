@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- After the first GitHub run of 910ba5b: one name used twice in the app and one in a call test are changed, and a test looks for $2 in place of 50 cents. NOT run again yet.
 - All seven numbers and the $2 in one source tree. ChatGPT's repair lets 8 people into a call on a developer's own computer too. The last words about ads are gone, with a check for it. On Linux a microphone that is pulled out, or that stops giving sound (ChatGPT's repair), is told. NOT run in the app yet.
 - An account that a person blocked says so at once, in the app and on the website, and asks for no money. Only a person opens it again. Help says so too. 33 languages. NOT run in the app yet.
 - Unblocking an account costs $2 in place of 50 cents, as Carl decided. Changed in the app, on the website and in Help, in 33 languages. The charge itself is not connected to a card company yet.

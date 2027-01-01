@@ -133,3 +133,10 @@ Also tried on 76 sentences, quiet and 10 dB: Parakeet 110M (2 and 2 or 3), Canar
 The rules of `SpeechFinder` were copied into Python, because Dart can't run there. The app's own voice spoke 8 sentences (5 English, 1 German, 1 Spanish, 1 French), in a quiet room and with a fan, for typing and for a talk: 32 tries.
 The app's real ears then turned what was found into words. 30 of 32 were right, word for word. Two in a talk had one wrong letter each: "weter" for "Wetter", "ará" for "hará".
 8 seconds of silence ended the listening, with nothing said. NOT tried: the Dart code itself, a person's voice, a real microphone, arecord, a Linux computer.
+
+## GitHub, Dec 31, 2026, version 910ba5b: FAILED
+Runs 53062475167 (app, Linux and Mac) and 53062475593 (calls), each once, as Carl approved.
+- The app could not be put together because of one name used twice (F132). So 5 of the 9 test files did not start: widget, mail, repairs, own_call and backup_attachment.
+- What did run on Linux passed: 21 tests, among them all 8 for listening on Linux, and all 76 with the real voice and ear.
+- On the Mac 20 passed. The rest did not start for the same reason.
+- The call tests and the real video calls did not start, because of one name in the test itself (F133).

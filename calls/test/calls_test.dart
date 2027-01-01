@@ -35,15 +35,15 @@ class FakePc implements RTCPeerConnection {
   Future<void> close() async => log.add('closed');
   @override
   Future<void> dispose() async {}
-  final senders = <FakeSender>[];
+  final sent = <FakeSender>[];
   @override
   Future<RTCRtpSender> addTrack(MediaStreamTrack track, [MediaStream? stream]) async {
-    senders.add(FakeSender(track));
-    return senders.last;
+    sent.add(FakeSender(track));
+    return sent.last;
   }
 
   @override
-  Future<List<RTCRtpSender>> getSenders() async => senders;
+  Future<List<RTCRtpSender>> getSenders() async => sent;
   @override
   Future<RTCRtpTransceiver> addTransceiver({MediaStreamTrack? track, RTCRtpMediaType? kind, RTCRtpTransceiverInit? init}) async {
     log.add('ready for ${kind == RTCRtpMediaType.RTCRtpMediaTypeAudio ? 'audio' : 'video'}');
@@ -201,10 +201,10 @@ void main() {
     );
     await join();
     await welcome(['b', 'c', 'd']);
-    expect(pcs.expand((p) => p.senders).map((s) => s.changes), everyElement(0), reason: 'four people stay as they were');
+    expect(pcs.expand((p) => p.sent).map((s) => s.changes), everyElement(0), reason: 'four people stay as they were');
     Iterable<(int?, int?, double?)> pictures() => [
       for (final id in call.links.people)
-        for (final s in (call.links.connection(id)! as FakePc).senders)
+        for (final s in (call.links.connection(id)! as FakePc).sent)
           if (s.track.kind == 'video') (s.parameters.encodings!.single.maxBitrate, s.parameters.encodings!.single.maxFramerate, s.parameters.encodings!.single.scaleResolutionDownBy),
     ];
     Future<void> come(String who) async {
@@ -218,7 +218,7 @@ void main() {
     await come('g');
     await come('h');
     expect(pictures(), List.filled(7, (250000, 15, 4.0)));
-    expect(pcs.expand((p) => p.senders).where((s) => s.track.kind == 'audio').map((s) => s.changes), everyElement(0), reason: 'the sound stays as it is');
+    expect(pcs.expand((p) => p.sent).where((s) => s.track.kind == 'audio').map((s) => s.changes), everyElement(0), reason: 'the sound stays as it is');
     for (final who in ['d', 'e', 'f', 'g']) {
       desk.say({'kind': 'left', 'who': who});
     }

@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-131 failures:
+134 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
-- 46 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 48 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
 - 33 NOT PROVEN: at least one test named has not run, was skipped or failed.
-- 20 WITHOUT an automatic test.
+- 21 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files fb7ba0dd6bb06d8f.
-App tests: 190 passed, 6 skipped, 3 failed. 177 of the passed ones are named in the log, and only those count here. GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d, app files df4f5fabdb599921. The app files here are 4fc38c30e5013bca, so the app has changed since.
+App tests: 190 passed, 6 skipped, 3 failed. 177 of the passed ones are named in the log, and only those count here. GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d, app files df4f5fabdb599921. The app files here are f67561079f3cc6f8, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1100,3 +1100,26 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “a Linux computer without a microphone says so” in `app/test/linux_ear_test.dart`: NOT RUN YET
   - “a microphone that stalls after audio has started times out and releases the helper” in `app/test/linux_ear_test.dart`: NOT RUN YET
 - **Still needed:** A real microphone.
+
+## F132: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Put the app together from version 910ba5b.
+- **Cause:** A new function got a name that a list in the same class already had.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “an adult signs up, reaches the chat, signs out and back in, and deletes the account” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F133: NO AUTOMATIC TEST
+- **How to see it:** Run the call package's tests on version 910ba5b.
+- **Cause:** A list in the pretend connection had a name that the real connection uses for something else.
+- **Files:** calls/test/calls_test.dart
+- **Test results:** none.
+- **Still needed:** The call check.
+
+## F134: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Run the test of the blocked account.
+- **Cause:** The price was changed without the test.
+- **Files:** app/test/widget_test.dart
+- **Test results:**
+  - “an account that seems to be under 18 is blocked and can be unblocked” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
