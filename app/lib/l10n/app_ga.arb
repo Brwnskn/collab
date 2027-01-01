@@ -725,5 +725,9 @@
   "showAll": "Taispeáin gach rud",
   "toSection": "Bog go rannóg",
   "sectionName": "Ainm na rannóige. Fág folamh é chun an comhrá a bhaint amach.",
-  "whyEmail": "Coinnímid do sheoladh ríomhphoist. Síníonn tú isteach leis, agus nascann sé do chuntas le do phlean. Íocann tú trí do shiopa aipeanna, mar sin is ag an siopa atá sonraí do chárta, ní againne."
+  "whyEmail": "Coinnímid do sheoladh ríomhphoist. Síníonn tú isteach leis, agus nascann sé do chuntas le do phlean. Íocann tú trí do shiopa aipeanna, mar sin is ag an siopa atá sonraí do chárta, ní againne.",
+  "filesLost": "Ní féidir iad seo a léamh ar an ngléas seo: {names}.",
+  "partBackup": "Gan iad, níl an cúltaca iomlán. É a shábháil mar sin féin?",
+  "saveWithout": "Sábháil gan iad",
+  "schedNoAi": "Ní raibh {ai} réidh, mar sin ní dhearnadh é seo. Níor ghlac aon AI eile a áit."
 }

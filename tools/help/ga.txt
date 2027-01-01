@@ -113,6 +113,7 @@ Oscail an roghchlár agus tapáil Tascanna sceidealta. San fhoirm deir tú cad a
 Ar Android, oibríonn CollabRater timpeall an ama a roghnaigh tú, fiú nuair atá sé dúnta, agus cuireann sé foláireamh chugat. Ar ghléasanna eile caithfidh an aip a bheith oscailte. Má bhí sí dúnta, déanann sí an obair nuair a osclaíonn tú í. Tá an freagra i gcomhrá nua.
 Ní oibríonn gach aip mar an gcéanna. Leanann cuid acu ag obair sa chúlra, agus stopann cuid eile chomh luath agus a dhúnann tú iad. Braitheann sé ar an ngléas freisin.
 Is féidir leat é a sheiceáil i socruithe an fhóin, faoi Aipeanna agus ansin CollabRater. Ní mór gan srian a bheith ar úsáid na ceallraí, agus foláirimh a bheith ceadaithe. Caithfidh an fón a bheith ar siúl agus idirlíon a bheith aige. Má chuir tú glas ar d’eochracha le pasfhocal, fanann an obair go dtí go n-osclaíonn tú an aip.
+Mura bhfuil an AI a roghnaigh tú réidh, mar shampla toisc go bhfuil a eochair ar iarraidh, ní dhéantar an obair agus deir an aip é. Ní ghlacann aon AI eile a áit.
 ## Airgeadas pearsanta
 Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é.
 ## Cuir aon IS leis
@@ -430,6 +431,7 @@ Fanann do chomhráite, do chomhráite príobháideacha, do bhotanna, do cháipé
 Ní féidir pasfhocal cúltaca caillte a fháil ar ais. Níl d’eochracha IS sa chúltaca. Tá comhráite príobháideacha, botanna agus obair chríochnaithe ann. Cuireann an aip i gcuimhne duit é uair sa lá má tá aon rud nua le cúltacú.
 Tar éis gach comhrá déanann an aip cúltaca uaithi féin agus cuireann sí faoi ghlas é le pasfhocal an chúltaca. Comhad amháin atá ann ar an ngléas seo, in Downloads/CollabRater/Backups, agus tagann gach ceann nua in áit an chinn roimhe. Mura bhfuil dóthain spáis ann, fanann an ceann roimhe. Má chailleann tú an gléas, cailltear an comhad seo freisin, mar sin coinnigh cóip in áit eile.
 Is tusa a shocraíonn an bhfuil pasfhocal de dhíth ar chúltaca: cas Cuir glas ar chúltacaí le pasfhocal air nó as sna Socruithe. Gan é, is féidir le duine ar bith a bhfuil an comhad aige é a léamh. Comhbhrúnn an aip féin a sábhálann sí, cosúil le comhad ZIP, agus ní athraíonn aon rud ann. Bíonn pasfhocal i gcónaí ar chúltaca chuig do scamall.
+Mura féidir pictiúr nó comhad a léamh a thuilleadh, ainmníonn an aip é agus fiafraíonn sí sula sábhálann sí cúltaca gan é. Coinníonn an cúltaca uathoibríoch an ceann iomlán deireanach ansin.
 ## Cúltaca i do néal féin
 Cailltear cúltaca nach bhfuil ach ar an nguthán in éineacht leis an nguthán. Oscail Socruithe, aimsigh Príobháideachas agus sonraí agus tapáil Cúltaca i mo néal. Cuireann CollabRater an comhad faoi ghlas ar dtús le do phasfhocal. Ansin fiafraíonn an guthán cá gcuirfear é. Roghnaigh Google Drive, OneDrive nó aip stórála eile ar do ghuthán.
 Is é an comhlacht sin a ritheann an stóras, faoina théarmaí agus a phraghsanna féin. Ní choinníonn B² aon chóip agus ní féidir leis an comhad a oscailt. Chun é a thabhairt ar ais, tapáil Tabhair ar ais agus roghnaigh an comhad ón áit chéanna.

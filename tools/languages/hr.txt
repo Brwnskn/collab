@@ -742,3 +742,7 @@
 747|Premjesti u odjeljak
 748|Naziv odjeljka. Ostavi prazno da razgovor izvadiš.
 749|Čuvamo tvoju adresu e-pošte. Njome se prijavljuješ i ona povezuje tvoj račun s tvojim planom. Plaćaš preko trgovine aplikacija, pa podatke o kartici ima trgovina, a ne mi.
+750|Ne može se pročitati na ovom uređaju: {names}.
+751|Bez njih sigurnosna kopija nije potpuna. Ipak spremiti?
+752|Spremi bez njih
+753|{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio.

@@ -42,6 +42,7 @@ export function loadConfig(env, { live = false } = {}) {
     if (!ownerEmails.length || !ownerEmails.every(isEmail)) throw new Error('OWNER_EMAILS must hold a real email address.');
   }
   return {
+    live,
     secret: env.CODE_SECRET,
     // Carl, Dec 31, 2026: every country is open, without a list of allowed ones. Only the places below are closed.
     // Russia and Belarus are open too: the US sanctions there are about certain people, banks and goods, not the whole country.

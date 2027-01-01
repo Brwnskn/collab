@@ -113,6 +113,7 @@ Menüyü aç ve “Zamanlanmış işler” seçeneğine dokun. Formda ne yapıla
 Android’de CollabRater, kapalı olsa bile aşağı yukarı seçtiğin saatte çalışır ve sana bildirim gönderir. Diğer cihazlarda uygulamanın açık olması gerekir. Kapalıysa işi sen açtığında yapar. Yanıt yeni bir sohbettedir.
 Her uygulama aynı şekilde çalışmaz. Bazıları arka planda çalışmayı sürdürür, bazıları kapattığın anda durur. Bu, cihaza da bağlıdır.
 Bunu telefonunun ayarlarında, Uygulamalar ve ardından CollabRater altında kontrol edebilirsin. Pil kullanımı kısıtlı olmamalı ve bildirimlere izin verilmeli. Telefon açık ve internete bağlı olmalı. Anahtarlarını parolayla kilitlediysen iş, uygulamayı açmanı bekler.
+Seçtiğin yapay zekâ hazır değilse, örneğin anahtarı yoksa, iş yapılmaz ve uygulama bunu söyler. Yerine başka bir yapay zekâ geçmez.
 ## Kişisel finans
 Bunu yalnızca sen görürsün. Bu cihazda kalır ve hiçbir yapay zekâ okumaz.
 ## Herhangi bir yapay zekâ ekle
@@ -431,6 +432,7 @@ Sohbetlerin, özel konuşmaların, botların, belgelerin ve anahtarların bu cih
 Kaybolan yedek parolası kurtarılamaz. Yapay zekâ anahtarların yedekte yoktur. Özel konuşmalar, botlar ve bitmiş işler vardır. Yedeklenecek yeni bir şey varsa uygulama bunu günde bir kez hatırlatır.
 Her konuşmadan sonra uygulama kendiliğinden bir yedek alır ve onu yedek parolasıyla kilitler. Bu, bu cihazda Downloads/CollabRater/Backups içindeki tek bir dosyadır ve her yeni yedek öncekinin yerini alır. Yeterli yer yoksa önceki kalır. Cihazı kaybedersen bu dosya da kaybolur, bu yüzden başka bir yerde de bir kopya tut.
 Bir yedeğin parolaya ihtiyacı olup olmadığına sen karar verirsin: Ayarlar’da Yedekleri parolayla kilitle seçeneğini aç veya kapat. Parola olmadan dosyaya sahip olan herkes onu okuyabilir. Uygulama kaydettiklerini ZIP dosyası gibi kendisi küçültür ve içindeki hiçbir şey değişmez. Bulutuna alınan yedeğin her zaman bir parolası vardır.
+Bir resim ya da dosya artık okunamıyorsa uygulama adını söyler ve onsuz bir yedek kaydetmeden önce sorar. Otomatik yedek o zaman son tam yedeği saklar.
 ## Kendi bulutuna yedekle
 Yalnızca telefonda duran bir yedek, telefonla birlikte kaybolur. Ayarlar’ı aç, Gizlilik ve veriler’i bul ve Bulutuma yedekle’ye dokun. CollabRater önce dosyayı parolanla kilitler. Sonra telefon nereye koyacağını sorar. Google Drive’ı, OneDrive’ı veya telefonundaki başka bir depolama uygulamasını seç.
 Depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. B² kopya tutmaz ve dosyayı açamaz. Geri getirmek için Geri yükle’ye dokun ve dosyayı aynı yerden seç.

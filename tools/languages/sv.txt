@@ -742,3 +742,7 @@
 747|Flytta till en sektion
 748|Sektionens namn. Lämna tomt för att ta ut chatten.
 749|Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi.
+750|Går inte att läsa på den här enheten: {names}.
+751|Utan dem är säkerhetskopian inte fullständig. Spara den ändå?
+752|Spara utan dem
+753|{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats.

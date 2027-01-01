@@ -57,6 +57,8 @@ function cleanDevice(value) {
 export function createApp({
   db, config, sendEmail, place, stripe = null, stores = {}, ais = {}, backups = null, cardCheck = null, clock = Date.now, iceServers = finder(),
 }) {
+  // Carl, Jan 1, 2027: B² never pays for an answer. With an AI of its own, the real server does not even start.
+  if (config.live && Object.keys(ais).length) throw new Error('The real server has no AIs. Everybody brings a key of their own.');
   const all = async (sql, ...args) => (await db.prepare(sql).bind(...args).all()).results;
   const one = async (sql, ...args) => (await all(sql, ...args))[0];
 

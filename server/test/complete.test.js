@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createApp } from '../src/app.js';
 import { loadConfig, priceFor } from '../src/config.js';
 import { openDatabase } from '../src/sqlite.js';
-import { AiProblem, aisFrom, builtIn, cloudflareAi, pretendAi, webAi } from '../src/relay.js';
+import { AiProblem, builtIn, cloudflareAi, pretendAi, webAi } from '../src/relay.js';
 import { createBackups, readBackup, toSql } from '../src/backup.js';
 
 const MIN = 60_000;
@@ -342,11 +342,45 @@ test('real AI formats are read, including split lines, limits and refusals', asy
   await assert.rejects(cloudflareAi({ run: async () => { throw new Error('4006: daily free allocation of 10,000 neurons used'); } }, 'm').open(ask), { name: 'limit' });
   await assert.rejects(webAi({ url: '', key: '', model: '' }, async () => new Response('', { status: 429 })).open(ask), { name: 'limit' });
   await assert.rejects(collect(await cloudflareAi({ run: async () => stream('data: {"choices":[{"delta":{},"finish_reason":"content_filter"}]}\n') }, 'm').open(ask)), { name: 'declined' });
-  assert.deepEqual(Object.keys(aisFrom({})), []);
-  assert.deepEqual(Object.keys(aisFrom({ BUILT_IN_AIS: 'on', AI: {}, GEMINI_API_KEY: 'k' })), ['gpt-oss', 'mistral-small', 'sea-lion', 'gemini-flash']);
-  // No key, no seat: an AI that is connected by accident still answers nobody.
-  assert.deepEqual(Object.keys(aisFrom({ AI: {}, GEMINI_API_KEY: 'k', SEA_LION_API_KEY: 'k' })), []);
-  for (const almost of ['', 'off', 'true', 'ON', undefined]) assert.deepEqual(aisFrom({ BUILT_IN_AIS: almost, AI: {} }), {});
+});
+
+test('the real server has no AI that B² would pay for, whatever is in its settings', async () => {
+  const base = { CODE_SECRET: 'x'.repeat(32), SELLING: 'no' };
+  const asked = [];
+  const make = (config, ais) => createApp({ db: openDatabase(), config, ais, sendEmail: async () => {}, place: () => ({ country: 'US', network: 'n' }) });
+  assert.throws(() => make(loadConfig(base, { live: true }), { 'gpt-oss': pretendAi('gpt-oss') }), /no AIs/);
+  assert.ok(make(loadConfig(base, { live: true }), {}));
+  // A test on somebody's own computer still has its pretend AIs.
+  assert.ok(make(loadConfig(base), { 'gpt-oss': pretendAi('gpt-oss') }));
+  // Everything connected that there ever was, and every switch on. Somebody with a changed app signs in and asks.
+  const db = openDatabase();
+  const stream = (t) => new Response(t).body;
+  let mail = '';
+  const { default: worker } = await import('../src/worker.js');
+  const env = { ...base, DB: db, RESEND_API_KEY: 'k', EMAIL_FROM: 'a@collabrater.app', BUILT_IN_AIS: 'on', AI: { run: async (model) => { asked.push(model); return stream(''); } },
+    GEMINI_API_KEY: 'k', EUROLLM_URL: 'https://x.test', EUROLLM_KEY: 'k', EUROLLM_MODEL: 'm', APERTUS_URL: 'https://x.test', APERTUS_KEY: 'k', APERTUS_MODEL: 'm' };
+  const before = globalThis.fetch;
+  globalThis.fetch = async (url, o) => {
+    if (!String(url).includes('resend')) asked.push(String(url));
+    else mail = JSON.parse(o.body).text;
+    return new Response('{}', { status: 200 });
+  };
+  try {
+    const call = async (path, body, token) => {
+      const r = new Request(`https://collabrater.app${path}`, { method: 'POST', body: JSON.stringify(body), headers: { 'cf-connecting-ip': '1.2.3.4', ...(token && { authorization: `Bearer ${token}` }) } });
+      Object.defineProperty(r, 'cf', { value: { country: 'US' } });
+      const answer = await worker.fetch(r, env);
+      return { http: answer.status, ...(await answer.json().catch(() => ({}))) };
+    };
+    const deviceId = 'device-of-a-changed-app-xxxxx';
+    await call('/v1/code', { email: 'a@example.com', deviceId, signup: { birthYear: 1980, birthMonth: 1, acceptedNotice: 'draft-1' } });
+    const me = await call('/v1/verify', { email: 'a@example.com', code: /\d{6}/.exec(mail)[0] });
+    assert.ok(me.token, 'the sign-in works, so the refusal below is about the AIs');
+    const turn = await call('/v1/turn', { text: 'User: Hello', offset: 0 }, me.token);
+    assert.ok(turn.http >= 400, JSON.stringify(turn));
+    assert.ok((await call('/v1/chat', { turn: turn.turn ?? 'x', ai: 'gpt-oss', system: 's', text: 't', maxTokens: 10 }, me.token)).http >= 400);
+    assert.deepEqual(asked, [], 'no AI company was asked anything');
+  } finally { globalThis.fetch = before; }
 });
 
 test('a broken answer from an AI company ends as a plain refusal, and the server carries on', async () => {

@@ -215,7 +215,16 @@ Future<void> showSource(BuildContext context, Attachment f, ValueChanged<Attachm
             ),
             OutlinedButton(
               onPressed: () async {
-                if (await saveSource(f) && panel.mounted) tell(panel, savedWords(t));
+                var words = t.saveFailed;
+                try {
+                  if (!await saveSource(f)) return;
+                  words = savedWords(t);
+                } on FileLost {
+                  words = t.filesLost(f.name);
+                } catch (_) {
+                  // The words above say so.
+                }
+                if (panel.mounted) tell(panel, words);
               },
               child: Text(t.saveCopy),
             ),

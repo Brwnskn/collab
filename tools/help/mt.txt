@@ -113,6 +113,7 @@ Iftaħ il-menu u agħfas Xogħol skedat. Fil-formola tgħid x’għandu jsir, me
 Fuq Android, CollabRater jaħdem bejn wieħed u ieħor fil-ħin magħżul, anke meta jkun magħluq, u jibgħatlek avviż. Fuq tagħmir ieħor l-app trid tkun miftuħa. Jekk kienet magħluqa, tagħmel ix-xogħol meta tiftaħha. Ir-risposta tkun f’chat ġdida.
 Mhux l-apps kollha jaħdmu l-istess. Xi wħud ikomplu jaħdmu fl-isfond, u oħrajn jieqfu hekk kif tagħlaqhom. Jiddependi wkoll mit-tagħmir.
 Tista’ tiċċekkjaha fis-settings tat-telefon, taħt Apps u mbagħad CollabRater. L-użu tal-batterija ma jridx ikun ristrett, u n-notifiki jridu jkunu permessi. It-telefon irid ikun mixgħul u jkollu l-internet. Jekk illokkjajt iċ-ċwievet b’password, ix-xogħol jistenna sakemm tiftaħ l-app.
+Jekk l-AI li għażilt mhix lesta, pereżempju għax iċ-ċavetta tagħha tilfet, ix-xogħol ma jsirx u l-app tgħid dan. L-ebda AI oħra ma tieħu postha.
 ## Finanzi personali
 Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.
 ## Żid kwalunkwe IA
@@ -430,6 +431,7 @@ Iċ-chats, il-konversazzjonijiet privati, il-bots, id-dokumenti u ċ-ċwievet ti
 Password mitlufa ta’ kopja ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja. Il-konversazzjonijiet privati, il-bots u x-xogħol lest qegħdin fiha. L-app tfakkrek darba kuljum jekk ikun hemm xi ħaġa ġdida x’tikkopja.
 Wara kull konversazzjoni l-app tagħmel kopja waħedha u ssakkarha bil-password tal-kopja. Hija fajl wieħed fuq dan l-apparat, f’Downloads/CollabRater/Backups, u kull waħda ġdida tieħu post ta’ qabilha. Jekk ma jkunx hemm biżżejjed spazju, tibqa’ dik ta’ qabel. Jekk titlef l-apparat, titlef ukoll dan il-fajl, għalhekk żomm kopja x’imkien ieħor.
 Int tiddeċiedi jekk backup għandux bżonn password: ixgħel jew itfi Illokkja l-backups b’password fis-Settings. Mingħajrha, kull min għandu l-fajl jista’ jaqrah. L-app tikkompressa waħedha dak li ssalva, bħal fajl ZIP, u xejn ġo fih ma jinbidel. Backup fil-cloud tiegħek dejjem ikollu password.
+Jekk stampa jew fajl ma jkunux jistgħu jinqraw aktar, l-app issemmihom u tistaqsi qabel issalva backup mingħajrhom. Il-backup awtomatiku mbagħad iżomm l-aħħar wieħed komplut.
 ## Kopja fil-cloud tiegħek stess
 Kopja li qiegħda biss fuq it-telefown tintilef mat-telefown. Iftaħ is-Settings, sib Privatezza u data u agħfas Kopja fil-cloud tiegħi. CollabRater l-ewwel isakkar il-fajl bil-password tiegħek. Imbagħad it-telefown jistaqsi fejn għandu jpoġġih. Agħżel Google Drive, OneDrive jew app oħra tal-ħażna fuq it-telefown tiegħek.
 Il-ħażna tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha. B² ma żżomm l-ebda kopja u ma tistax tiftaħ il-fajl. Biex iġġibha lura, agħfas Ġib lura u agħżel il-fajl mill-istess post.

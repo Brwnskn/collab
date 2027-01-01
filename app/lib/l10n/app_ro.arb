@@ -725,5 +725,9 @@
   "showAll": "Arată tot",
   "toSection": "Mută într-o secțiune",
   "sectionName": "Numele secțiunii. Lasă gol ca să scoți conversația.",
-  "whyEmail": "Păstrăm adresa ta de e-mail. Cu ea te autentifici și ea leagă contul de planul tău. Plătești prin magazinul de aplicații, așa că datele cardului sunt la magazin, nu la noi."
+  "whyEmail": "Păstrăm adresa ta de e-mail. Cu ea te autentifici și ea leagă contul de planul tău. Plătești prin magazinul de aplicații, așa că datele cardului sunt la magazin, nu la noi.",
+  "filesLost": "Nu pot fi citite pe acest dispozitiv: {names}.",
+  "partBackup": "Fără ele, copia de rezervă nu este completă. O salvezi oricum?",
+  "saveWithout": "Salvează fără ele",
+  "schedNoAi": "{ai} nu era gata, așa că nu s-a făcut. Niciun alt AI nu i-a luat locul."
 }

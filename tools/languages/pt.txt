@@ -746,3 +746,7 @@
 747|Mover para uma secção
 748|Nome da secção. Deixa vazio para tirar o chat.
 749|Guardamos o teu e-mail. É com ele que entras, e liga a tua conta ao teu plano. Pagas através da tua loja de aplicações, por isso é ela que tem os dados do cartão, e não nós.
+750|Não podem ser lidos neste dispositivo: {names}.
+751|Sem eles, a cópia de segurança não está completa. Guardar mesmo assim?
+752|Guardar sem eles
+753|{ai} não estava pronta, por isso isto não foi feito. Nenhuma outra IA ocupou o lugar.

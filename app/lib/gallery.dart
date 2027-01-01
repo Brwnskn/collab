@@ -72,6 +72,8 @@ Future<void> savePicture(BuildContext context, Attachment f) async {
   final t = AppLocalizations.of(context);
   try {
     if (await saveFile(f.name, await f.load(), made: f.made) && context.mounted) tell(context, savedWords(t));
+  } on FileLost {
+    if (context.mounted) tell(context, t.filesLost(f.name));
   } catch (_) {
     if (context.mounted) tell(context, t.saveFailed);
   }
@@ -145,7 +147,18 @@ class _GalleryState extends State<_Gallery> {
           final t = AppLocalizations.of(context);
           final pictures = _filesIn(w.chats, widget.includePrivate, isPicture), files = _otherFiles(w, widget.includePrivate);
           final docs = [for (final d in galleryDocs(w)) (d.made, d)];
-          final chats = [for (final c in w.chats) if (!c.temporary && c.messages.isNotEmpty) (c.messages.last.time, c)]..sort((a, b) => b.$1.compareTo(a.$1));
+          // ChatGPT's check, Jan 1, 2027: every chat that is kept, also one with only private messages or none. Show all in the menu leads here.
+          final chats = <(DateTime, Chat)>[], unwritten = <Chat>[];
+          for (final c in w.chats) {
+            if (c.temporary) continue;
+            final times = [for (final said in [c.messages, ...c.privates.values]) if (said.isNotEmpty) said.last.time]..sort();
+            if (times.isEmpty) {
+              unwritten.add(c);
+            } else {
+              chats.add((times.last, c));
+            }
+          }
+          chats.sort((a, b) => b.$1.compareTo(a.$1));
           // Files in a project have no date of their own.
           final kept = [for (final p in w.projects) ...p.files];
           return Gap([
@@ -156,7 +169,7 @@ class _GalleryState extends State<_Gallery> {
                 ('photos', t.photos, pictures.length),
                 ('docs', t.finishedWork, docs.length),
                 ('files', t.files, files.length + kept.length),
-                ('chats', t.chat, chats.length),
+                ('chats', t.chat, chats.length + unwritten.length),
               ])
                 ChoiceChip(
                   key: Key('galleryPart-$id'),
@@ -194,7 +207,10 @@ class _GalleryState extends State<_Gallery> {
                   if (kept.isNotEmpty) heading(context, t.projects),
                   for (final f in kept) _tick(f, f.name, _file(t, f)),
                 ],
-              'chats' => _dated(t, chats, (day) => [for (final c in day) _tick(c, c.title, _chat(t, c))]),
+              'chats' => [
+                  for (final c in unwritten) _tick(c, c.title, _chat(t, c)),
+                  ..._dated(t, chats, (day) => [for (final c in day) _tick(c, c.title, _chat(t, c))]),
+                ],
               _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final f in day) _tick(f, f.name, _picture(t, f), above: true)])]),
             },
             heading(context, t.ownCloud),
@@ -250,9 +266,9 @@ class _GalleryState extends State<_Gallery> {
     final docs = [for (final d in galleryDocs(w)) if (inside(d.made)) d];
     var words = t.saveFailed;
     try {
-      final bytes = await Attachment.open(files, () => zipLibrary(files, docs, untitled: t.untitled, cover: cover));
+      final bytes = await Attachment.open(files, without: true, () => zipLibrary(files, docs, untitled: t.untitled, cover: cover));
       if (!await saveFile('CollabRater ${month.year}-${'${month.month}'.padLeft(2, '0')}.zip', bytes)) return;
-      words = savedWords(t);
+      words = '${savedWords(t)} ${lostWords(t, files)}'.trim();
     } catch (_) {
       // The words above say so.
     }
@@ -322,6 +338,8 @@ class _GalleryState extends State<_Gallery> {
     try {
       if (!await saveSource(f)) return;
       words = savedWords(t);
+    } on FileLost {
+      words = t.filesLost(f.name);
     } catch (_) {
       // The words above say so.
     }

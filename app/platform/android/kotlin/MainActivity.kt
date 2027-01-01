@@ -49,9 +49,9 @@ class MainActivity : FlutterActivity() {
     private var away: MethodChannel? = null
 
     override fun onCreate(savedInstanceState: android.os.Bundle?) {
-        // Before this app reads the chats, the copy without a screen has to be gone.
-        Away.stop()
+        // From now on no copy without a screen starts. One that is at work is asked to stop, and the app waits for it in "mayOpen".
         here = this
+        Away.release {}
         super.onCreate(savedInstanceState)
     }
 
@@ -89,6 +89,10 @@ class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         away = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, Away.CHANNEL)
+        away?.setMethodCallHandler { call, result ->
+            // The app asks this before it reads the chats.
+            if (call.method == "mayOpen") Away.release { result.success(null) } else result.notImplemented()
+        }
         device = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "collabrater/device")
         device?.setMethodCallHandler { call, result ->
             when (call.method) {

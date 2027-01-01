@@ -742,3 +742,7 @@
 747|Presunúť do sekcie
 748|Názov sekcie. Nechaj prázdne, ak chceš čet vybrať von.
 749|Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my.
+750|Na tomto zariadení sa nedá prečítať: {names}.
+751|Bez nich nie je záloha úplná. Aj tak uložiť?
+752|Uložiť bez nich
+753|{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila.

@@ -96,10 +96,12 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
               key: ValueKey('schedWho-${_old?.id}-$_ai'),
               isExpanded: true,
               decoration: InputDecoration(labelText: t.schedWho),
-              initialValue: ready.containsKey(_ai) ? _ai : '',
+              initialValue: _ai,
               items: [
                 DropdownMenuItem(value: '', child: Text(t.roundTable)),
                 for (final a in ready.entries) DropdownMenuItem(value: a.key, child: Text(a.value, overflow: TextOverflow.ellipsis)),
+                // The one that was chosen is still named while it has no key. It does not turn into the whole table.
+                if (_ai.isNotEmpty && !ready.containsKey(_ai)) DropdownMenuItem(value: _ai, child: Text(aiById(_ai).name, overflow: TextOverflow.ellipsis)),
               ],
               onChanged: (v) => setState(() => _ai = v ?? ''),
             ),
@@ -134,7 +136,7 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
             ),
           ]),
           Text('${when.format(x.at)} · ${every[x.every]} · ${x.ai.isEmpty ? t.roundTable : aiById(x.ai).name}'),
-          if (x.last case final last?) Text('${x.ok ? t.schedReady : t.schedFailed} · ${when.format(last)}', style: soft(context)),
+          if (x.last case final last?) Text('${x.ok ? t.schedReady : x.noAi ? t.schedNoAi(aiById(x.ai).name) : t.schedFailed} · ${when.format(last)}', key: Key('schedLast-${x.id}'), style: soft(context)),
           Wrap(children: [
             if (chat != null)
               TextButton(

@@ -742,3 +742,7 @@
 747|Pārvietot uz sadaļu
 748|Sadaļas nosaukums. Atstāj tukšu, lai izņemtu čatu.
 749|Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums.
+750|Šajā ierīcē nevar nolasīt: {names}.
+751|Bez tiem dublējums nav pilnīgs. Vai tomēr saglabāt?
+752|Saglabāt bez tiem
+753|{ai} nebija gatavs, tāpēc tas netika izdarīts. Neviens cits MI nestājās vietā.

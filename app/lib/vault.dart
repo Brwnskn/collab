@@ -6,7 +6,7 @@ import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
 
-import 'models.dart' show Attachment, FileBytes;
+import 'models.dart' show Attachment, FileBytes, FileLost;
 import 'store.dart';
 
 /// Keeps chats, documents and settings in one locked file on this device. Photos, videos and files are on the [Shelf] beside it.
@@ -44,11 +44,21 @@ class Vault {
 
   /// Opens the other person's file. The one that was open stays as it is.
   Future<void> moveTo(String who) async {
-    await _saving.catchError((_) {});
     final first = _first;
     if (first == null) return;
-    _file = await owner() == _mark(who) ? first : File('${first.path}-${_mark(who)}');
+    final to = await owner() == _mark(who) ? first : File('${first.path}-${_mark(who)}');
+    await settled();
+    _file = to;
   }
+
+  /// Waits until everything that was handed over is written.
+  Future<void> settled() async {
+    for (Future<void>? last; !identical(last, _saving);) {
+      last = _saving;
+      await last.catchError((_) {});
+    }
+  }
+
   Future<void> _saving = Future.value();
 
   Shelf? _shelf;
@@ -99,19 +109,19 @@ class Vault {
   /// Saves one at a time, and swaps files at the end so a crash cannot leave half a file.
   Future<void> save(Map<String, dynamic> data) {
     // Carl, Jan 1, 2027: photos and files are kept apart from the chats. So a small change never writes them all again.
+    // ChatGPT's check, Jan 1, 2027: where it goes is settled now, together with what it says. Another person can sign in while it waits.
+    final file = _file, shelf = this.shelf;
     final files = <Attachment>[];
     final text = jsonEncode(data, toEncodable: (o) {
-      if (o is! FileBytes || _file == null) return (o as dynamic).toJson();
+      if (o is! FileBytes || file == null) return (o as dynamic).toJson();
       files.add(o.file);
       return '';
     });
     return _saving = _saving.catchError((_) {}).then((_) async {
-      final file = _file;
-      if (file == null) return;
+      if (file == null || shelf == null) return;
       if (_shut) throw const StoreShut();
       await file.parent.create(recursive: true);
       final key = await _key(create: true);
-      final shelf = this.shelf!;
       // The photos and files first. If there is no room for one, the chats stay as they were, with everything still in them.
       for (final f in files) {
         await shelf.keep(f, key);
@@ -233,14 +243,24 @@ class Shelf {
     f.keptBy(read);
   }
 
-  /// The contents again, or nothing when they are gone or damaged. One lost photo never closes the chats.
+  /// The contents again. Throws [FileLost] with the reason: 'missing', 'damaged', or 'shut' when the device does not hand it out now.
+  /// ChatGPT's check, Jan 1, 2027: an empty answer looked like an empty file, and a backup went on without the photo.
   Future<Uint8List> read(String id) async {
+    final List<int> locked, key;
     try {
       final file = (await _there())[id];
-      if (file == null) return Uint8List(0);
-      return await _openBytes(await file.readAsBytes(), await _key());
+      if (file == null || !await file.exists()) throw FileLost(id, 'missing');
+      locked = await file.readAsBytes();
+      key = await _key();
+    } on FileLost {
+      rethrow;
     } catch (_) {
-      return Uint8List(0);
+      throw FileLost(id, 'shut');
+    }
+    try {
+      return await _openBytes(locked, key);
+    } catch (_) {
+      throw FileLost(id, 'damaged');
     }
   }
 

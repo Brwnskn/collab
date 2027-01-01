@@ -747,3 +747,7 @@ showAll
 toSection
 sectionName
 whyEmail
+filesLost
+partBackup
+saveWithout
+schedNoAi

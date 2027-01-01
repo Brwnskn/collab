@@ -113,6 +113,7 @@ Nyisd meg a menüt, és koppints ide: „Ütemezett feladatok”. Az űrlapon me
 Androidon a CollabRater nagyjából a megadott időben dolgozik, akkor is, ha be van zárva, és értesítést küld. Más eszközökön az alkalmazásnak nyitva kell lennie. Ha be volt zárva, akkor végzi el a munkát, amikor megnyitod. A válasz egy új csevegésben lesz.
 Nem minden alkalmazás működik egyformán. Van, amelyik a háttérben tovább dolgozik, és van, amelyik leáll, amint bezárod. Ez az eszköztől is függ.
 Ezt a telefon beállításaiban ellenőrizheted, az Alkalmazások, majd a CollabRater résznél. Az akkumulátorhasználat ne legyen korlátozva, és az értesítések legyenek engedélyezve. A telefonnak bekapcsolva kell lennie, internettel. Ha jelszóval zártad le a kulcsaidat, a munka megvárja, amíg megnyitod az alkalmazást.
+Ha a választott MI nem áll készen, például mert hiányzik a kulcsa, a munka nem készül el, és az alkalmazás szól erről. Más MI nem lép a helyére.
 ## Személyes pénzügyek
 Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.
 ## Bármilyen MI hozzáadása
@@ -431,6 +432,7 @@ A csevegéseid, privát beszélgetéseid, botjaid, dokumentumaid és kulcsaid z�
 A mentés elveszett jelszava nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben. A privát beszélgetések, a botok és a kész munkák benne vannak. Az alkalmazás naponta egyszer emlékeztet, ha van új mentenivaló.
 Minden beszélgetés után az alkalmazás magától készít egy mentést, és a mentés jelszavával zárolja. Ez egyetlen fájl ezen az eszközön, a Downloads/CollabRater/Backups mappában, és minden új mentés felváltja az előzőt. Ha nincs elég hely, az előző marad meg. Ha elveszíted az eszközt, ez a fájl is elvész, ezért tarts egy másolatot máshol is.
 Te döntöd el, kell-e jelszó a biztonsági mentéshez: a Beállításokban kapcsold be vagy ki a Biztonsági mentések zárolása jelszóval lehetőséget. Nélküle bárki elolvashatja a fájlt, akinél ott van. Az alkalmazás magától kisebbre csomagolja, amit ment, mint egy ZIP-fájlt, és semmi sem változik benne. A felhődbe készített biztonsági mentésnek mindig van jelszava.
+Ha egy kép vagy fájl már nem olvasható, az alkalmazás megnevezi, és megkérdez, mielőtt nélküle ment. Az automatikus mentés ilyenkor az utolsó teljeset tartja meg.
 ## Biztonsági mentés a saját felhődbe
 Az a másolat, amely csak a telefonon van, a telefonnal együtt elvész. Nyisd meg a Beállításokat, keresd meg az Adatvédelem és adatok részt, és koppints a Biztonsági mentés a felhőmbe gombra. A CollabRater előbb zárolja a fájlt a jelszavaddal. Aztán a telefon megkérdezi, hová tegye. Válaszd a Google Drive-ot, a OneDrive-ot vagy a telefonodon lévő más tárolóalkalmazást.
 A tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A B² nem őriz másolatot, és nem tudja megnyitni a fájlt. A visszahozásához koppints a Visszaállítás gombra, és válaszd ki a fájlt ugyanarról a helyről.

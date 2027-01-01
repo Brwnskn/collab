@@ -746,3 +746,7 @@
 747|Sposta in una sezione
 748|Nome della sezione. Lascia vuoto per togliere la chat.
 749|Conserviamo il tuo indirizzo e-mail. Ti serve per accedere e collega il tuo account al tuo piano. Paghi tramite il tuo app store, quindi i dati della carta li ha lo store e non noi.
+750|Non leggibili su questo dispositivo: {names}.
+751|Senza di essi il backup non è completo. Salvarlo lo stesso?
+752|Salva senza
+753|{ai} non era pronta, quindi non è stato fatto. Nessun’altra IA ha preso il suo posto.

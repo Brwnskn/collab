@@ -113,6 +113,7 @@ Atidaryk meniu ir paliesk Suplanuoti darbai. Formoje nurodai, ką daryti, kada, 
 „Android“ įrenginiuose „CollabRater“ dirba maždaug pasirinktu laiku, net kai programa uždaryta, ir atsiunčia pranešimą. Kituose įrenginiuose programa turi būti atidaryta. Jei ji buvo uždaryta, darbą padaro, kai ją atidarai. Atsakymas yra naujame pokalbyje.
 Ne visos programos veikia vienodai. Vienos toliau dirba fone, kitos sustoja, kai tik jas uždarai. Tai priklauso ir nuo įrenginio.
 Tai gali patikrinti telefono nustatymuose, skiltyje „Programos“, tada „CollabRater“. Akumuliatoriaus naudojimas neturi būti ribojamas, o pranešimai turi būti leidžiami. Telefonas turi būti įjungtas ir turėti internetą. Jei raktus užrakinai slaptažodžiu, darbas laukia, kol atidarysi programą.
+Jei pasirinktas DI nepasirengęs, pavyzdžiui, trūksta jo rakto, darbas neatliekamas ir programėlė tai pasako. Joks kitas DI neužima jo vietos.
 ## Asmeniniai finansai
 Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
@@ -431,6 +432,7 @@ Tavo pokalbiai, privatūs pokalbiai, botai, dokumentai ir raktai lieka užrakint
 Pamesto atsarginės kopijos slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra. Privatūs pokalbiai, botai ir baigti darbai joje yra. Programa primena kartą per dieną, jei yra ką naujo kopijuoti.
 Po kiekvieno pokalbio programa pati padaro atsarginę kopiją ir užrakina ją kopijos slaptažodžiu. Tai vienas failas šiame įrenginyje, aplanke Downloads/CollabRater/Backups, ir kiekvienas naujas pakeičia ankstesnį. Jei neužtenka vietos, lieka ankstesnis. Jei prarasi įrenginį, dings ir šis failas, todėl laikyk kopiją ir kitur.
 Tu nusprendi, ar atsarginei kopijai reikia slaptažodžio: Nustatymuose įjunk arba išjunk „Užrakinti atsargines kopijas slaptažodžiu“. Be jo failą gali perskaityti kiekvienas, kas jį turi. Programa pati suglaudina tai, ką įrašo, kaip ZIP failą, ir niekas jame nesikeičia. Atsarginė kopija tavo debesyje visada turi slaptažodį.
+Jei paveikslėlio ar failo nebegalima perskaityti, programėlė jį įvardija ir paklausia prieš išsaugodama kopiją be jo. Automatinė kopija tada palieka paskutinę pilną.
 ## Atsarginė kopija tavo paties debesyje
 Kopija, esanti tik telefone, prarandama kartu su telefonu. Atidaryk Nustatymai, susirask Privatumas ir duomenys ir paliesk Atsarginė kopija mano debesyje. CollabRater pirmiausia užrakina failą tavo slaptažodžiu. Tada telefonas klausia, kur jį padėti. Pasirink „Google Drive“, „OneDrive“ arba kitą telefone esančią saugyklos programėlę.
 Saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. B² kopijos nesaugo ir failo atidaryti negali. Kad ją susigrąžintum, paliesk Atkurti ir pasirink failą toje pačioje vietoje.

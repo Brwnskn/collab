@@ -19,7 +19,7 @@ database_name = "collabrater"
 database_id = "FILL_IN_AFTER_CREATING_THE_DATABASE"
 
 # No AIs here. Everybody brings a key of their own, so B² never pays for an answer (Carl, Jan 1, 2027).
-# The code for built-in AIs is still there, and does nothing unless BUILT_IN_AIS is "on" and an AI is connected.
+# No setting turns one on. The server does not even start with an AI connected in its code.
 
 # Holds the locked daily backups. Free, with no card.
 [[kv_namespaces]]

@@ -112,6 +112,7 @@ Planen heißt, dass die KIs etwas zu einer Zeit tun, die du auswählst, zum Beis
 Auf Android arbeitet CollabRater ungefähr zur gewählten Zeit, auch wenn die App geschlossen ist, und schickt dir eine Mitteilung. Auf anderen Geräten muss die App offen sein. War sie geschlossen, macht sie die Arbeit, sobald du sie öffnest. Die Antwort steht in einem neuen Chat.
 Nicht alle Apps arbeiten gleich. Manche laufen im Hintergrund weiter, andere hören auf, sobald du sie schließt. Es kommt auch auf das Gerät an.
 Du kannst es in den Einstellungen deines Handys prüfen, unter Apps und dann CollabRater. Der Akkuverbrauch darf nicht eingeschränkt sein, und Mitteilungen müssen erlaubt sein. Das Handy muss an sein und Internet haben. Hast du deine Schlüssel mit einem Passwort gesperrt, wartet die Arbeit, bis du die App öffnest.
+Ist die gewählte KI nicht bereit, zum Beispiel weil ihr Schlüssel fehlt, wird die Arbeit nicht gemacht, und die App sagt es. Keine andere KI springt ein.
 ## Persönliche Finanzen
 Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.
 ## Beliebige KI hinzufügen
@@ -429,6 +430,7 @@ Deine Chats, privaten Gespräche, Bots, Dokumente und Schlüssel bleiben verschl
 Ein verlorenes Sicherungspasswort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung. Private Gespräche, Bots und fertige Arbeit schon. Die App erinnert dich einmal am Tag daran, wenn es etwas Neues zu sichern gibt.
 Nach jedem Gespräch macht die App selbst eine Sicherung und sperrt sie mit dem Sicherungspasswort. Es ist eine einzige Datei auf diesem Gerät, in Downloads/CollabRater/Backups, und jede neue ersetzt die vorige. Reicht der Platz nicht, bleibt die vorige. Verlierst du das Gerät, ist auch diese Datei weg, also bewahre eine Kopie an einem anderen Ort auf.
 Du entscheidest, ob eine Sicherung ein Passwort braucht: Schalte in den Einstellungen Sicherungen mit einem Passwort sperren ein oder aus. Ohne Passwort kann jeder die Datei lesen, der sie hat. Die App packt alles, was sie speichert, von selbst kleiner, wie eine ZIP-Datei, und nichts darin ändert sich. Eine Sicherung in deine Cloud hat immer ein Passwort.
+Lässt sich ein Bild oder eine Datei nicht mehr lesen, nennt die App sie und fragt, bevor sie ein Backup ohne sie speichert. Beim automatischen Backup bleibt dann das letzte vollständige.
 ## In deinen eigenen Cloud-Speicher sichern
 Eine Sicherung, die nur auf deinem Handy liegt, geht mit dem Handy verloren. Öffne die Einstellungen, such „Datenschutz und Daten“ und tippe auf „In meine Cloud sichern“. CollabRater verschlüsselt die Datei zuerst mit deinem Passwort. Dann fragt dein Handy, wohin sie soll. Wähle Google Drive, OneDrive oder eine andere Speicher-App auf deinem Handy.
 Dieses Unternehmen betreibt den Speicher zu seinen eigenen Bedingungen und Preisen. B² behält keine Kopie und kann die Datei nicht öffnen. Zum Zurückholen tippe auf „Wiederherstellen“ und wähle die Datei am selben Ort.

@@ -725,5 +725,9 @@
   "showAll": "Mostrar todo",
   "toSection": "Mover a una sección",
   "sectionName": "Nombre de la sección. Déjalo vacío para sacar el chat.",
-  "whyEmail": "Guardamos tu correo electrónico. Con él inicias sesión, y une tu cuenta con tu plan. Pagas a través de tu tienda de aplicaciones, así que ella tiene los datos de tu tarjeta y nosotros no."
+  "whyEmail": "Guardamos tu correo electrónico. Con él inicias sesión, y une tu cuenta con tu plan. Pagas a través de tu tienda de aplicaciones, así que ella tiene los datos de tu tarjeta y nosotros no.",
+  "filesLost": "No se pueden leer en este dispositivo: {names}.",
+  "partBackup": "Sin ellos, la copia de seguridad no está completa. ¿Guardarla de todos modos?",
+  "saveWithout": "Guardar sin ellos",
+  "schedNoAi": "{ai} no estaba lista, así que esto no se hizo. Ninguna otra IA ocupó su lugar."
 }

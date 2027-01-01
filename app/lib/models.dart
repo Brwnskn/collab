@@ -41,6 +41,20 @@ class FileBytes {
   String toJson() => base64Encode(file.bytes);
 }
 
+/// A photo or a file whose contents can't be read: 'missing', 'damaged' or 'shut'. That is never the same as an empty file.
+class FileLost implements Exception {
+  const FileLost(this.id, this.why);
+  final String id, why;
+  @override
+  String toString() => 'FileLost($id, $why)';
+}
+
+/// Something needs all of these files, and these ones can't be read.
+class FilesLost implements Exception {
+  const FilesLost(this.names);
+  final List<String> names;
+}
+
 class Attachment {
   Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, String? id})
       : id = id ?? newId(),
@@ -80,20 +94,45 @@ class Attachment {
   Uint8List? get here => _here;
 
   /// The contents. Ask for them with [load], or inside [open]. Anywhere else they may not be in the memory.
-  Uint8List get bytes => _here ?? (throw StateError('$name is not in the memory'));
+  /// A lost one has none, and [lost] says so.
+  Uint8List get bytes => _here ?? (lost ? Uint8List(0) : throw StateError('$name is not in the memory'));
+
+  /// True when the contents could not be read the last time somebody needed them.
+  bool lost = false;
 
   int get size => _here?.length ?? _size;
 
   /// A fingerprint of the contents.
   String get mark => _mark ?? (_here == null ? '' : sha256.convert(bytes).toString());
 
-  Future<Uint8List> load() async => _here ?? await _read?.call(id) ?? Uint8List(0);
+  /// Throws [FileLost] when it had contents and they can't be read now.
+  Future<Uint8List> load() async {
+    if (_here case final here?) return here;
+    // The app keeps only the words of a file that it could read.
+    if (text != null || _size == 0) return Uint8List(0);
+    try {
+      final read = _read;
+      if (read == null) throw FileLost(id, 'missing');
+      final bytes = await read(id);
+      if (bytes.length != _size) throw FileLost(id, 'damaged');
+      lost = false;
+      return bytes;
+    } on FileLost {
+      lost = true;
+      rethrow;
+    }
+  }
 
   /// Keeps the contents in the memory until [letGo].
   Future<void> hold() async {
     _users++;
-    final bytes = await load();
-    _here ??= bytes;
+    try {
+      final bytes = await load();
+      _here ??= bytes;
+    } catch (_) {
+      letGo();
+      rethrow;
+    }
   }
 
   void letGo() {
@@ -112,13 +151,20 @@ class Attachment {
   }
 
   /// Does something with the contents of these files. Afterwards they leave the memory again.
-  static Future<R> open<R>(Iterable<Attachment> files, Future<R> Function() act) async {
+  /// Throws [FilesLost] when one can't be read. With [without], it goes on, and [act] has to say which are [lost].
+  static Future<R> open<R>(Iterable<Attachment> files, Future<R> Function() act, {bool without = false}) async {
     final held = <Attachment>[];
+    final gone = <String>[];
     try {
       for (final f in Set<Attachment>.identity()..addAll(files)) {
-        held.add(f);
-        await f.hold();
+        try {
+          await f.hold();
+          held.add(f);
+        } on FileLost {
+          gone.add(f.name);
+        }
       }
+      if (gone.isNotEmpty && !without) throw FilesLost(gone);
       return await act();
     } finally {
       for (final f in held) {
@@ -454,6 +500,7 @@ class Scheduled {
     ..tries = j['tries'] ?? 0
     ..last = j['last'] == null ? null : DateTime.parse(j['last'])
     ..ok = j['ok'] ?? true
+    ..noAi = j['noAi'] ?? false
     ..chat = j['chat'];
   final String id;
   String text;
@@ -479,6 +526,9 @@ class Scheduled {
   bool ok = true;
   String? chat;
 
+  /// True when it was not done because the chosen AI was not ready. Nobody takes its place.
+  bool noAi = false;
+
   Json toJson() => {
         'id': id,
         'text': text,
@@ -488,7 +538,7 @@ class Scheduled {
         if (!on) 'on': false,
         'day': day,
         if (tries > 0) 'tries': tries,
-        if (last != null) ...{'last': last!.toIso8601String(), 'ok': ok, 'chat': chat},
+        if (last != null) ...{'last': last!.toIso8601String(), 'ok': ok, if (noAi) 'noAi': true, 'chat': chat},
       };
 
   /// True when its time has come. One that was cut off is tried once more, and never again and again.

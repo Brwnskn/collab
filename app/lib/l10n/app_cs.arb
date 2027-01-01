@@ -725,5 +725,9 @@
   "showAll": "Zobrazit vše",
   "toSection": "Přesunout do sekce",
   "sectionName": "Název sekce. Nech prázdné, pokud chceš chat vyjmout.",
-  "whyEmail": "Uchováváme tvou e-mailovou adresu. Přihlašuješ se s ní a spojuje tvůj účet s tvým tarifem. Platíš přes obchod s aplikacemi, takže údaje o kartě má obchod, ne my."
+  "whyEmail": "Uchováváme tvou e-mailovou adresu. Přihlašuješ se s ní a spojuje tvůj účet s tvým tarifem. Platíš přes obchod s aplikacemi, takže údaje o kartě má obchod, ne my.",
+  "filesLost": "Na tomto zařízení nelze přečíst: {names}.",
+  "partBackup": "Bez nich není záloha úplná. Přesto uložit?",
+  "saveWithout": "Uložit bez nich",
+  "schedNoAi": "{ai} nebyla připravena, takže se to neudělalo. Žádná jiná AI ji nenahradila."
 }

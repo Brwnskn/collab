@@ -725,5 +725,9 @@
   "showAll": "Összes megjelenítése",
   "toSection": "Áthelyezés szakaszba",
   "sectionName": "A szakasz neve. Hagyd üresen, ha ki akarod venni a csevegést.",
-  "whyEmail": "Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk."
+  "whyEmail": "Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk.",
+  "filesLost": "Ezen az eszközön nem olvasható: {names}.",
+  "partBackup": "Ezek nélkül a biztonsági mentés nem teljes. Mégis mented?",
+  "saveWithout": "Mentés nélkülük",
+  "schedNoAi": "{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére."
 }

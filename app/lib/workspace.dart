@@ -159,6 +159,12 @@ class Workspace extends ChangeNotifier {
 
   /// Everyone who signs in on this device has chats of their own. The first one keeps the chats that were here already.
   String? _whose;
+
+  /// Whose chats are open. What took a while checks first that it is still the same person.
+  String? get whose => _whose;
+
+  /// True while the chats of one person go and those of another come. Nothing is saved then.
+  bool _moving = false;
   Future<void> _opening = Future.value();
 
   Future<void> openFor(String email) {
@@ -185,9 +191,14 @@ class Workspace extends ChangeNotifier {
         _saveLater!.cancel();
         await save();
       }
-      _empty();
-      await vault.moveTo(who);
-      await _openVault();
+      _moving = true;
+      try {
+        _empty();
+        await vault.moveTo(who);
+        await _openVault();
+      } finally {
+        _moving = false;
+      }
       final account = _account;
       _account = null;
       applyAccount(account);
@@ -227,6 +238,26 @@ class Workspace extends ChangeNotifier {
   }
 
   bool _gone = false;
+
+  /// True once [settle] has written the last of it.
+  bool _closed = false;
+
+  /// True when Android wants the copy without a screen to end. What it had begun is done again later.
+  bool _cut = false;
+  void cutOff() {
+    _cut = true;
+    stop();
+  }
+
+  /// Saves for the last time and waits until all of it is written. After that this copy writes nothing more.
+  Future<void> settle() async {
+    await _opening.catchError((_) {});
+    _saveLater?.cancel();
+    final last = ready ? save() : null;
+    _closed = true;
+    await last;
+    await vault.settled();
+  }
 
   @override
   void dispose() {
@@ -293,6 +324,7 @@ class Workspace extends ChangeNotifier {
   void changed({bool now = false}) {
     if (_gone) return;
     notifyListeners();
+    if (_moving || _closed) return;
     _saveLater?.cancel();
     if (now) {
       unawaited(save());
@@ -303,6 +335,7 @@ class Workspace extends ChangeNotifier {
 
   /// Saves everything. If that can't be done, the user is told, because work that is not kept looks the same on the screen.
   Future<void> save() async {
+    if (_moving || _closed) return;
     try {
       await _save();
     } catch (_) {
@@ -479,16 +512,24 @@ class Workspace extends ChangeNotifier {
   /// With [trial], the AI also has to answer one tiny question, so an empty account shows now and not at the table.
   Future<void> addKey(String ai, String key, {String? password, bool trial = false}) async {
     if (keysLocked) throw const AiProblem('bad_key');
+    // Another person may sign in while the company answers. The key is not theirs.
+    final who = _whose;
+    void same() {
+      if (_gone || who != _whose) throw const AiProblem('stopped');
+    }
+
     var clean = key.trim();
     if (clean.isEmpty || clean.contains(RegExp(r'\s'))) throw const AiProblem('bad_key');
     if (ai == 'ollama') clean = '${ownComputer(clean)}';
     final found = await soundly(() => keyedAi(ai, clean, _makeClient).models());
+    same();
     // The company takes the key and has no such AI any more.
     if (found.isEmpty) {
       _isGone(ai, true);
       throw const AiProblem('gone');
     }
     final works = trial && !const {'perplexity', 'ollama'}.contains(ai) ? await _firstThatAnswers(ai, clean, found) : null;
+    same();
     _isGone(ai, false);
     keyModels[ai] = found;
     if (!found.contains(settings.models[ai])) settings.models.remove(ai);
@@ -623,8 +664,9 @@ class Workspace extends ChangeNotifier {
     return team.isEmpty ? [_firstAi] : team;
   }
 
-  Chat newChat({bool temporary = false, String? project, bool notify = true}) {
-    final empty = chats.where((c) => c.messages.isEmpty && c.temporary == temporary && c.project == project).firstOrNull;
+  /// An empty chat that is still there is used again, unless it has to be a [fresh] one.
+  Chat newChat({bool temporary = false, String? project, bool notify = true, bool fresh = false}) {
+    final empty = fresh ? null : chats.where((c) => c.messages.isEmpty && c.temporary == temporary && c.project == project).firstOrNull;
     final team = _defaultTeam();
     // The empty chat that is still there may have been made before the AI went.
     if (empty != null && empty.seats.any((s) => isGone(s.ai))) {
@@ -845,7 +887,8 @@ class Workspace extends ChangeNotifier {
 
   /// Tells the device when it has to wake the app, or nothing when nothing is planned.
   void Function(DateTime? next)? onPlan;
-  DateTime? get nextPlanned => scheduled.where((x) => x.on && x.tries < 2).map((x) => x.at).fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
+  /// One that repeats and was cut off is due again at once.
+  DateTime? get nextPlanned => scheduled.where((x) => x.on && (x.every.isNotEmpty || x.tries < 2)).map((x) => x.every.isNotEmpty && x.tries == 1 && !_starting ? _clock() : x.at).fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
 
   /// What was done since somebody last asked. The notice on the phone is made from this.
   final doneNow = <Scheduled>[];
@@ -854,11 +897,29 @@ class Workspace extends ChangeNotifier {
   /// With [away] nobody is there, and with [only] the user wants this one now. True when something was started.
   Future<bool> runDue({bool away = false, Scheduled? only}) async {
     final now = _clock();
-    if (!ready || !mayRun || busy || keysLocked || mustSetUp) return false;
-    if (_lastActive case final last? when !away && only == null && now.difference(last) < const Duration(seconds: 30)) return false;
+    if (_starting || _cut || !ready || !mayRun || busy || keysLocked || mustSetUp) return false;
+    if (!away && only == null && _justActive) return false;
     final due = only ?? scheduled.where((x) => x.isDue(now)).firstOrNull;
     if (due == null) return false;
-    if (only == null) {
+    // ChatGPT's check, Jan 1, 2027: shut before the first wait, so nobody else can start the same thing meanwhile.
+    _starting = true;
+    try {
+      return await _doScheduled(due, now, away: away, byHand: only != null);
+    } finally {
+      _starting = false;
+    }
+  }
+
+  /// True from the moment something scheduled is chosen until it is over.
+  bool _starting = false;
+  bool get _justActive => switch (_lastActive) {
+        null => false,
+        final last => _clock().difference(last) < const Duration(seconds: 30),
+      };
+
+  Future<bool> _doScheduled(Scheduled due, DateTime now, {required bool away, required bool byHand}) async {
+    final who = _whose, at = due.at, tries = due.tries;
+    if (!byHand) {
       // Moved on and counted first, so a fault can never start the same thing again and again.
       if (due.every.isNotEmpty && !due.at.isAfter(now)) {
         due
@@ -868,30 +929,63 @@ class Workspace extends ChangeNotifier {
         due.tries++;
       }
     }
-    newChat();
-    final c = current!;
-    if (due.ai.isNotEmpty && usable(due.ai)) {
+    // Written down before anything is asked. So a fault or a closed app can't do it again and again.
+    await save();
+    if (_gone || who != _whose) return false;
+    // While it was written, the user may have begun something, taken this off the list or signed out. Then it waits for its next turn.
+    if (_cut || busy || !ready || !mayRun || keysLocked || mustSetUp || !scheduled.contains(due) || (!byHand && !due.on) || (!byHand && !away && _justActive)) {
+      due
+        ..at = at
+        ..tries = tries;
+      changed();
+      return false;
+    }
+    due.noAi = due.ai.isNotEmpty && (!usable(due.ai) || isGone(due.ai));
+    if (due.noAi) {
+      // The user chose this AI. Another one may cost something else, and nobody said yes to it.
+      due
+        ..last = _clock()
+        ..ok = false
+        ..chat = null;
+      if (due.every.isNotEmpty) {
+        due.tries = 0;
+      } else if (!byHand) {
+        due.tries = 2;
+      }
+      doneNow.add(due);
+      _plan();
+      return true;
+    }
+    // A chat of its own, so a chat that the user has prepared stays as it is. From here to the question there is no wait.
+    final c = newChat(fresh: true);
+    if (due.ai.isNotEmpty) {
       c
         ..seats = [Seat(due.ai)]
         ..lead = due.ai;
     }
-    await save();
     var ok = false;
     try {
       ok = await send(due.text) && c.messages.any((m) => m.isAi && m.who != 'watchdog' && m.problem == null && m.text.isNotEmpty);
     } catch (_) {
       // It says below that it was not done.
     }
-    if (_gone) return true;
+    if (_gone || who != _whose) return true;
+    if (_cut) {
+      // Half an answer is no answer. It keeps its try, and is done again when the app is open.
+      chats.remove(c);
+      if (chats.isEmpty) newChat(notify: false);
+      current = chats.first;
+      return true;
+    }
     due
       ..last = _clock()
       ..ok = ok
       ..chat = c.messages.isEmpty ? null : c.id;
     if (due.every.isNotEmpty) {
       due.tries = 0;
-    } else if (ok && only == null) {
+    } else if (ok && !byHand) {
       scheduled.remove(due);
-    } else if (only == null) {
+    } else if (!byHand) {
       // It stays on the list, so the user sees that it was not done and can start it himself.
       due.tries = 2;
     }
@@ -1678,7 +1772,10 @@ class Workspace extends ChangeNotifier {
     return (
       earlier: earlierFiles(said, question, ai),
       cut: cut,
-      answer: (earlier) => Attachment.open([...earlier, ...question.files], () => _ask(
+      // One lost photo from before never stops the conversation. The one that the question is about does.
+      answer: (earlier) => Attachment.open([...earlier, ...question.files], without: true, () async => question.files.any((f) => f.lost)
+          ? throw const AiProblem('cannot_read')
+          : await _ask(
         ai,
         (model) => AiRequest(
           ask: ask,
@@ -1686,7 +1783,7 @@ class Workspace extends ChangeNotifier {
           keep: !c.temporary,
           web: c.web || _way == 'research',
           quick: spoken,
-          files: [...earlier, ...question.files],
+          files: [for (final f in earlier) if (!f.lost) f, ...question.files],
           maxTokens: _way.isEmpty || settings.maxTokens > 6000 ? settings.maxTokens : 6000,
           creativity: settings.creativity,
           lastUserText: question.text,
@@ -1917,7 +2014,18 @@ class Workspace extends ChangeNotifier {
   // --- Backup. Keys are never included. ---
 
   /// Without a password anyone who has the file can read it.
-  Future<String> backup(String? password) => Attachment.open(allFiles, () => Vault.lockWithPassword(_content(), password));
+  /// Throws [FilesLost] when a photo or file can't be read, so nobody takes half a backup for a whole one.
+  /// With [without], the user has said yes to one that leaves them out. Their names are in it.
+  Future<String> backup(String? password, {bool without = false}) {
+    final files = allFiles;
+    return Attachment.open(files, without: without, () {
+      final lost = [for (final f in files) if (f.lost) f.name];
+      return Vault.lockWithPassword({..._content(), if (lost.isNotEmpty) 'lost': lost}, password);
+    });
+  }
+
+  /// The photos and files that kept the last automatic backup from being whole. The backup before it is still there.
+  List<String> notBackedUp = const [];
 
   /// Match the attachment data actually written by Attachment.toJson().
   /// Hash bytes directly, without making a large base64 copy for this check.
@@ -2021,6 +2129,7 @@ class Workspace extends ChangeNotifier {
     if (fingerprint == settings.autoFingerprint) return true;
     final password = _backupPassword;
     _backingUp = true;
+    notBackedUp = const [];
     try {
       if (!await keep(settings.autoName, await backup(password))) {
         stopBackingUp();
@@ -2030,6 +2139,9 @@ class Workspace extends ChangeNotifier {
       settings.autoFingerprint = fingerprint;
       changed();
       return true;
+    } on FilesLost catch (e) {
+      notBackedUp = e.names;
+      return false;
     } catch (_) {
       return false;
     } finally {

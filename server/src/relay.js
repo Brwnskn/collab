@@ -1,3 +1,7 @@
+// Carl, Jan 1, 2027: nobody sits at the table without a key of their own, so B² never pays for an answer.
+// The real server has no AIs, and no setting turns one on: see worker.js, and createApp refuses them there.
+// What is below runs only in the tests and on your own computer.
+
 // The built-in AIs. Messages pass through here and are never stored or logged.
 // Each AI is { open({ system, text, maxTokens, creativity }) }, which gives back pieces of the answer.
 
@@ -84,30 +88,6 @@ export const webAi = ({ url, key, model }, fetcher = (...a) => fetch(...a)) => (
     return pieces(response.body);
   },
 });
-
-// Carl, Jan 1, 2027: nobody sits at the table without a key of their own, so B² never pays for an answer.
-// The app already refuses. This makes the server refuse too, also for somebody who changed the app.
-// Only the setting BUILT_IN_AIS = "on" turns the built-in AIs on. Without it, no key and no binding does.
-export function aisFrom(env) {
-  const ais = {};
-  if (env.BUILT_IN_AIS !== 'on') return ais;
-  if (env.AI) {
-    ais['gpt-oss'] = cloudflareAi(env.AI, env.GPT_OSS_MODEL ?? '@cf/openai/gpt-oss-20b');
-    ais['mistral-small'] = cloudflareAi(env.AI, env.MISTRAL_MODEL ?? '@cf/mistralai/mistral-small-3.1-24b-instruct');
-    ais['sea-lion'] = cloudflareAi(env.AI, env.SEA_LION_MODEL ?? '@cf/aisingapore/gemma-sea-lion-v4-27b-it');
-  }
-  if (env.GEMINI_API_KEY) {
-    ais['gemini-flash'] = webAi({
-      url: 'https://generativelanguage.googleapis.com/v1beta/openai', key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL ?? 'gemini-flash-latest',
-    });
-  }
-  for (const [id, name] of [['eurollm', 'EUROLLM'], ['apertus', 'APERTUS']]) {
-    if (env[`${name}_URL`] && env[`${name}_KEY`] && env[`${name}_MODEL`]) {
-      ais[id] = webAi({ url: env[`${name}_URL`], key: env[`${name}_KEY`], model: env[`${name}_MODEL`] });
-    }
-  }
-  return ais;
-}
 
 // Stands in for a real AI on your own computer and in tests.
 export const pretendAi = (name) => ({

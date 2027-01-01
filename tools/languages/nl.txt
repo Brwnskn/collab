@@ -746,3 +746,7 @@
 747|Naar een sectie verplaatsen
 748|Naam van de sectie. Laat leeg om de chat eruit te halen.
 749|We bewaren je e-mailadres. Je meldt je ermee aan en het koppelt je account aan je abonnement. Je betaalt via je appwinkel, dus die heeft je kaartgegevens en wij niet.
+750|Niet te lezen op dit apparaat: {names}.
+751|Zonder deze is de back-up niet volledig. Toch opslaan?
+752|Zonder deze opslaan
+753|{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in.

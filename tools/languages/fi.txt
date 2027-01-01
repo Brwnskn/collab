@@ -742,3 +742,7 @@
 747|Siirrä osioon
 748|Osion nimi. Jätä tyhjäksi, jos haluat ottaa keskustelun pois.
 749|Säilytämme sähköpostiosoitteesi. Kirjaudut sillä sisään, ja se yhdistää tilisi tilaukseesi. Maksat sovelluskauppasi kautta, joten korttitietosi ovat kaupalla eivätkä meillä.
+750|Näitä ei voi lukea tällä laitteella: {names}.
+751|Ilman niitä varmuuskopio ei ole täydellinen. Tallennetaanko silti?
+752|Tallenna ilman niitä
+753|{ai} ei ollut valmis, joten tätä ei tehty. Mikään muu tekoäly ei tullut tilalle.

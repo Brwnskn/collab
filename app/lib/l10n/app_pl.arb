@@ -725,5 +725,9 @@
   "showAll": "Pokaż wszystko",
   "toSection": "Przenieś do sekcji",
   "sectionName": "Nazwa sekcji. Zostaw puste, aby wyjąć czat.",
-  "whyEmail": "Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my."
+  "whyEmail": "Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my.",
+  "filesLost": "Nie można odczytać na tym urządzeniu: {names}.",
+  "partBackup": "Bez nich kopia zapasowa nie jest pełna. Zapisać mimo to?",
+  "saveWithout": "Zapisz bez nich",
+  "schedNoAi": "{ai} nie było gotowe, więc tego nie zrobiono. Żadne inne AI nie zajęło miejsca."
 }

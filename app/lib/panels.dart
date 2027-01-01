@@ -52,8 +52,8 @@ class SiteLink extends StatelessWidget {
 Future<void> goToAi(BuildContext context, Workspace w, AiInfo a, {VoidCallback? onTable, String? replace}) async {
   if (!w.usable(a.id)) return showKeys(context, w, only: a.id, replace: replace);
   if (onTable != null) return onTable();
-  final t = T.of(context);
-  if (replace != null && (!await _sure(context, replace, a) || !context.mounted)) return;
+  final t = T.of(context), chat = w.current;
+  if (replace != null && (!await _sure(context, replace, a) || !context.mounted || !identical(w.current, chat))) return;
   if (!_sit(w, a.id, replace)) return tell(context, t.tableFull(a.name));
   tell(context, t.atTable(a.name));
   Navigator.of(context).popUntil((r) => r.isFirst);
@@ -455,17 +455,20 @@ class _KeysState extends State<_Keys> {
   Future<void> _add(AiInfo a, {String? key}) async {
     final t = T.of(context);
     setState(() => _testing = a.id);
+    // The page can be closed and another chat opened while the company answers.
+    final chat = w.current, old = widget.replace;
+    bool here() => mounted && !widget.stay && !w.mustSetUp && identical(w.current, chat) && (old == null || (chat?.seats.any((s) => s.ai == old) ?? false));
     String result;
     try {
       await w.addKey(a.id, key ?? _fields[a.id]!.text, trial: true);
       if (mounted) _fields[a.id]!.clear();
       // The key is saved by now. Whether the AI takes the other one's place is still the user's choice.
-      final old = widget.replace;
-      final yes = old == null || (mounted && await _sure(context, old, a));
-      final seated = yes && !w.mustSetUp && _sit(w, a.id, old);
-      result = '${t.keyWorks} ${w.mustSetUp || !yes ? '' : seated ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
+      // ChatGPT's check, Jan 1, 2027: a key for a bot, or one that came in after the page was closed, changes nothing at the table.
+      final yes = here() && (old == null || await _sure(context, old, a)) && here();
+      final seated = yes && _sit(w, a.id, old);
+      result = '${t.keyWorks} ${!yes ? '' : seated ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
       // With its key the AI sits at the table, so that is where the user goes.
-      if (seated && !widget.stay && mounted) {
+      if (seated && mounted) {
         tell(context, result);
         Navigator.of(context).popUntil((r) => r.isFirst);
         return;
@@ -966,10 +969,12 @@ Future<void> saveWork(BuildContext context, Workspace w) async {
         add('$title, ${aiById(p.key).name}', p.value, const []);
       }
     }
+    // Their work comes first. What can't be read is named afterwards.
+    final files = w.allFiles;
     final bytes = await Attachment.open(
-        w.allFiles, () async => zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover));
+        files, without: true, () async => zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover));
     if (!await saveFile('CollabRater.zip', bytes)) return;
-    words = savedWords(t);
+    words = '${savedWords(t)} ${lostWords(t, files)}'.trim();
   } catch (_) {
     // The words above say that nothing was saved.
   }
@@ -989,13 +994,22 @@ Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async
   } else if (!await confirm(context, '${t.noBackups}\n\n${t.backupOpen}', t.backUp)) {
     return;
   }
-  final text = await w.backup(password);
+  var lost = const <String>[];
+  String text;
+  try {
+    text = await w.backup(password);
+  } on FilesLost catch (e) {
+    lost = e.names;
+    if (!context.mounted || !await confirm(context, '${t.filesLost(lost.join(', '))}\n\n${t.partBackup}', t.saveWithout)) return;
+    text = await w.backup(password, without: true);
+  }
   final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text), ask: note != null);
-  if (done) {
+  // One that is not complete does not count as the backup, so the app goes on asking for it.
+  if (done && lost.isEmpty) {
     w.backedUp(password);
     unawaited(w.backUpItself(replaceBackup));
   }
-  if (done && context.mounted) tell(context, savedWords(t));
+  if (done && context.mounted) tell(context, lost.isEmpty ? savedWords(t) : '${savedWords(t)} ${t.filesLost(lost.join(', '))}');
 }
 
 /// Once a day: asks the user to make a backup, because nobody else has one.

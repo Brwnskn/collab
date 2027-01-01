@@ -742,3 +742,7 @@
 747|Áthelyezés szakaszba
 748|A szakasz neve. Hagyd üresen, ha ki akarod venni a csevegést.
 749|Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk.
+750|Ezen az eszközön nem olvasható: {names}.
+751|Ezek nélkül a biztonsági mentés nem teljes. Mégis mented?
+752|Mentés nélkülük
+753|{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére.

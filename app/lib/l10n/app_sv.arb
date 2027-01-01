@@ -725,5 +725,9 @@
   "showAll": "Visa alla",
   "toSection": "Flytta till en sektion",
   "sectionName": "Sektionens namn. Lämna tomt för att ta ut chatten.",
-  "whyEmail": "Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi."
+  "whyEmail": "Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi.",
+  "filesLost": "Går inte att läsa på den här enheten: {names}.",
+  "partBackup": "Utan dem är säkerhetskopian inte fullständig. Spara den ändå?",
+  "saveWithout": "Spara utan dem",
+  "schedNoAi": "{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats."
 }

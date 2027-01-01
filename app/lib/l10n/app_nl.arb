@@ -725,5 +725,9 @@
   "showAll": "Alles tonen",
   "toSection": "Naar een sectie verplaatsen",
   "sectionName": "Naam van de sectie. Laat leeg om de chat eruit te halen.",
-  "whyEmail": "We bewaren je e-mailadres. Je meldt je ermee aan en het koppelt je account aan je abonnement. Je betaalt via je appwinkel, dus die heeft je kaartgegevens en wij niet."
+  "whyEmail": "We bewaren je e-mailadres. Je meldt je ermee aan en het koppelt je account aan je abonnement. Je betaalt via je appwinkel, dus die heeft je kaartgegevens en wij niet.",
+  "filesLost": "Niet te lezen op dit apparaat: {names}.",
+  "partBackup": "Zonder deze is de back-up niet volledig. Toch opslaan?",
+  "saveWithout": "Zonder deze opslaan",
+  "schedNoAi": "{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in."
 }

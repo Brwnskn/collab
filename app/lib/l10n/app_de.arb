@@ -725,5 +725,9 @@
   "showAll": "Alle ansehen",
   "toSection": "In einen Abschnitt verschieben",
   "sectionName": "Name des Abschnitts. Leer lassen, um den Chat herauszunehmen.",
-  "whyEmail": "Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir."
+  "whyEmail": "Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir.",
+  "filesLost": "Auf diesem Gerät nicht lesbar: {names}.",
+  "partBackup": "Ohne sie ist das Backup nicht vollständig. Trotzdem speichern?",
+  "saveWithout": "Ohne sie speichern",
+  "schedNoAi": "{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen."
 }

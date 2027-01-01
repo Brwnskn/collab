@@ -725,5 +725,9 @@
   "showAll": "Mostra tutto",
   "toSection": "Sposta in una sezione",
   "sectionName": "Nome della sezione. Lascia vuoto per togliere la chat.",
-  "whyEmail": "Conserviamo il tuo indirizzo e-mail. Ti serve per accedere e collega il tuo account al tuo piano. Paghi tramite il tuo app store, quindi i dati della carta li ha lo store e non noi."
+  "whyEmail": "Conserviamo il tuo indirizzo e-mail. Ti serve per accedere e collega il tuo account al tuo piano. Paghi tramite il tuo app store, quindi i dati della carta li ha lo store e non noi.",
+  "filesLost": "Non leggibili su questo dispositivo: {names}.",
+  "partBackup": "Senza di essi il backup non è completo. Salvarlo lo stesso?",
+  "saveWithout": "Salva senza",
+  "schedNoAi": "{ai} non era pronta, quindi non è stato fatto. Nessun’altra IA ha preso il suo posto."
 }

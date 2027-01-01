@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-168 failures:
-- 30 PROVEN for exactly these files: every test named passed now.
+176 failures:
+- 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 36 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 43 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 37f5fa858e328613.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 3bfa312bb563908b, so the app has changed since.
+Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are b464f1208c4f68b5, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -17,7 +17,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Cause:** Numbered database values are not read the same way by every version of Node.
 - **Files:** server/src/sqlite.js
 - **Test results:**
-  - All 83 server tests: PASSED now, on exactly these files
+  - All 84 server tests: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
 ## F02: PROVEN
@@ -25,7 +25,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Cause:** The same cause as F01.
 - **Files:** server/src/sqlite.js
 - **Test results:**
-  - All 83 server tests: PASSED now, on exactly these files
+  - All 84 server tests: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
 ## F03: PROVEN
@@ -1417,3 +1417,71 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “several things can be picked in the Library and deleted, and the app asks first” in `app/test/widget_test.dart`: NOT RUN YET
   - “the menu shows the newest chats, and the user can put one under a heading of his own” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Delete three pictures on a phone and see that their chats are still there.
+
+## F169: NOT PROVEN
+- **How to see it:** Change something and sign in as somebody else in the same second.
+- **Cause:** The waiting save took the file of whoever was there by then.
+- **Files:** app/lib/vault.dart, app/lib/workspace.dart
+- **Test results:**
+  - “a save that waits goes to the person it belongs to, also when somebody else signs in meanwhile” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a key that one person is adding never ends up with the next person on this device” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Switch between two accounts on a real phone right after adding a photo.
+
+## F170: NOT PROVEN
+- **How to see it:** Delete one kept photo and make a backup.
+- **Cause:** The app said saved, and the photo was not in it.
+- **Files:** app/lib/models.dart, app/lib/vault.dart, app/lib/workspace.dart, app/lib/panels.dart
+- **Test results:**
+  - “a backup that misses a photo is never taken for a whole one” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the app names a photo that is missing before it makes a backup, and an AI that was not ready” in `app/test/widget_test.dart`: NOT RUN YET
+  - “photos and files are kept apart from the chats, locked, and written only once” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Look at a backup made on a real phone with 300 photos.
+
+## F171: NOT PROVEN
+- **How to see it:** Let two calls start the same item at once.
+- **Cause:** Both found it due, and both started it.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “a scheduled item starts once, also when it is called several times at once” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Open the app on a phone at the exact minute something is due.
+
+## F172: NOT PROVEN
+- **How to see it:** Choose an AI for a scheduled item, take its key away and wait.
+- **Cause:** The other AIs answered.
+- **Files:** app/lib/workspace.dart, app/lib/planner.dart
+- **Test results:**
+  - “no other AI does what the chosen one was asked to do, and a prepared chat stays as it is” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the app names a photo that is missing before it makes a backup, and an AI that was not ready” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Take a key away on a phone and read the notice.
+
+## F173: NOT PROVEN
+- **How to see it:** Tap Test and save, and close the page before the answer.
+- **Cause:** The AI sat down at the table anyway.
+- **Files:** app/lib/panels.dart, app/lib/workspace.dart
+- **Test results:**
+  - “a key that comes in after its page was closed, or for a bot, is saved and changes nothing at the table” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Add a key for a bot on a phone and look at the table.
+
+## F174: NOT PROVEN
+- **How to see it:** Have more than ten chats, and an old one with only a private conversation.
+- **Cause:** It was neither in the menu nor under Show all.
+- **Files:** app/lib/gallery.dart, app/lib/screen.dart
+- **Test results:**
+  - “the menu shows the newest chats, and the user can put one under a heading of his own” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Count the chats on a phone.
+
+## F175: PROVEN
+- **How to see it:** Set BUILT_IN_AIS to on and connect an AI.
+- **Cause:** The server answered with it.
+- **Files:** server/src/relay.js, server/src/worker.js, server/src/app.js, server/src/config.js
+- **Test results:**
+  - “the real server has no AI that B² would pay for, whatever is in its settings” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** Try it once on the real server.
+
+## F176: NOT PROVEN
+- **How to see it:** Open the app on Android while something scheduled is being done.
+- **Cause:** The other copy was ended in the middle of its work.
+- **Files:** app/platform/android/kotlin/Away.kt, app/platform/android/kotlin/MainActivity.kt, app/lib/main.dart, app/lib/workspace.dart
+- **Test results:**
+  - “the copy without a screen stops when the app opens, writes everything, and the work is done again” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Open the app on a real phone in the same minute in which something is being done, ten times.

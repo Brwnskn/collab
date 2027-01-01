@@ -742,3 +742,7 @@
 747|Flyt til en sektion
 748|Sektionens navn. Lad feltet være tomt for at tage chatten ud.
 749|Vi gemmer din e-mailadresse. Den bruger du til at logge ind, og den knytter din konto til dit abonnement. Du betaler gennem din appbutik, så den har dine kortoplysninger, og det har vi ikke.
+750|Kan ikke læses på denne enhed: {names}.
+751|Uden dem er sikkerhedskopien ikke komplet. Gem den alligevel?
+752|Gem uden dem
+753|{ai} var ikke klar, så dette blev ikke gjort. Ingen anden AI tog dens plads.

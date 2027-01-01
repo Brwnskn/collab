@@ -113,6 +113,7 @@ Otvor ponuku a ťukni na Naplánované úlohy. Vo formulári zadáš, čo sa má
 Na Androide CollabRater pracuje približne vo zvolenom čase, aj keď je zatvorený, a pošle ti oznámenie. Na iných zariadeniach musí byť aplikácia otvorená. Ak bola zatvorená, urobí prácu, keď ju otvoríš. Odpoveď je v novom čete.
 Nie všetky aplikácie fungujú rovnako. Niektoré pracujú ďalej na pozadí a iné sa zastavia, len čo ich zatvoríš. Záleží to aj od zariadenia.
 Môžeš to skontrolovať v nastaveniach telefónu, v časti Aplikácie a potom CollabRater. Využitie batérie nesmie byť obmedzené a oznámenia musia byť povolené. Telefón musí byť zapnutý a mať internet. Ak máš kľúče zamknuté heslom, práca počká, kým aplikáciu otvoríš.
+Keď vybraná AI nie je pripravená, napríklad preto, že chýba jej kľúč, práca sa neurobí a aplikácia to povie. Žiadna iná AI ju nenahradí.
 ## Osobné financie
 Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.
 ## Pridať akúkoľvek AI
@@ -431,6 +432,7 @@ Tvoje čety, súkromné rozhovory, boti, dokumenty a kľúče zostávajú na tom
 Stratené heslo k zálohe sa nedá obnoviť. Tvoje kľúče k AI v zálohe nie sú. Súkromné rozhovory, boti a hotové práce v nej sú. Aplikácia ti raz denne pripomenie zálohu, ak je čo nové zálohovať.
 Po každom rozhovore aplikácia sama vytvorí zálohu a zamkne ju heslom k zálohe. Je to jeden súbor v tomto zariadení, v Downloads/CollabRater/Backups, a každý nový nahradí predchádzajúci. Keď nie je dosť miesta, zostane predchádzajúci. Ak o zariadenie prídeš, prídeš aj o tento súbor, preto maj kópiu aj inde.
 Ty rozhoduješ, či záloha potrebuje heslo: v Nastaveniach zapni alebo vypni Zamykať zálohy heslom. Bez hesla si súbor môže prečítať každý, kto ho má. Aplikácia to, čo ukladá, sama zmenší, ako súbor ZIP, a nič sa v tom nezmení. Záloha do tvojho cloudu má vždy heslo.
+Keď sa obrázok alebo súbor už nedá prečítať, aplikácia ho pomenuje a opýta sa, kým uloží zálohu bez neho. Automatická záloha vtedy ponechá poslednú úplnú.
 ## Záloha do vlastného cloudu
 Záloha, ktorá je iba v telefóne, sa stratí spolu s ním. Otvor Nastavenia, nájdi Súkromie a údaje a ťukni na Záloha do môjho cloudu. CollabRater súbor najprv zamkne tvojím heslom. Potom sa telefón opýta, kam ho dať. Zvoľ Google Drive, OneDrive alebo inú aplikáciu úložiska, ktorú máš v telefóne.
 Úložisko prevádzkuje tá firma podľa svojich vlastných podmienok a cien. B² si kópiu nenecháva a súbor otvoriť nemôže. Ak ho chceš vrátiť, ťukni na Obnoviť a vyber súbor na tom istom mieste.

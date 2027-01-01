@@ -725,5 +725,9 @@
   "showAll": "Pokaži vse",
   "toSection": "Premakni v razdelek",
   "sectionName": "Ime razdelka. Pusti prazno, če želiš klepet vzeti ven.",
-  "whyEmail": "Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi."
+  "whyEmail": "Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi.",
+  "filesLost": "V tej napravi ni mogoče prebrati: {names}.",
+  "partBackup": "Brez njih varnostna kopija ni popolna. Jo vseeno shranim?",
+  "saveWithout": "Shrani brez njih",
+  "schedNoAi": "{ai} ni bil pripravljen, zato to ni bilo narejeno. Noben drug UI ni stopil na njegovo mesto."
 }

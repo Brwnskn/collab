@@ -113,6 +113,7 @@ Deschide meniul și apasă pe Sarcini programate. În formular spui ce este de f
 Pe Android, CollabRater lucrează cam la ora aleasă, chiar dacă este închis, și îți trimite o notificare. Pe alte dispozitive aplicația trebuie să fie deschisă. Dacă era închisă, face treaba când o deschizi. Răspunsul este într-o conversație nouă.
 Nu toate aplicațiile funcționează la fel. Unele lucrează mai departe în fundal, altele se opresc imediat ce le închizi. Depinde și de dispozitiv.
 Poți verifica în setările telefonului, la Aplicații, apoi CollabRater. Utilizarea bateriei nu trebuie să fie restricționată, iar notificările trebuie să fie permise. Telefonul trebuie să fie pornit și să aibă internet. Dacă ți-ai blocat cheile cu o parolă, treaba așteaptă până deschizi aplicația.
+Dacă AI-ul ales nu este gata, de exemplu pentru că îi lipsește cheia, lucrul nu se face și aplicația o spune. Niciun alt AI nu îi ia locul.
 ## Finanțe personale
 Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.
 ## Adaugă orice IA
@@ -431,6 +432,7 @@ Conversațiile, discuțiile private, boții, documentele și cheile tale rămân
 O parolă de copie pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie. Discuțiile private, boții și lucrările finalizate sunt. Aplicația îți amintește o dată pe zi, dacă există ceva nou de copiat.
 După fiecare discuție, aplicația face singură o copie de rezervă și o blochează cu parola copiei. Este un singur fișier pe acest dispozitiv, în Downloads/CollabRater/Backups, iar fiecare copie nouă o înlocuiește pe cea dinainte. Dacă nu este destul spațiu, rămâne cea dinainte. Dacă pierzi dispozitivul, pierzi și acest fișier, așa că păstrează o copie și în alt loc.
 Tu decizi dacă o copie de rezervă are nevoie de parolă: pornește sau oprește Blochează copiile de rezervă cu parolă în Setări. Fără ea, oricine are fișierul îl poate citi. Aplicația micșorează singură ce salvează, ca un fișier ZIP, și nimic din conținut nu se schimbă. O copie de rezervă în cloudul tău are întotdeauna o parolă.
+Dacă o imagine sau un fișier nu mai poate fi citit, aplicația îl numește și întreabă înainte să salveze o copie fără el. Copia automată o păstrează atunci pe ultima completă.
 ## Copie de rezervă în propriul tău cloud
 O copie care se află doar pe telefon se pierde odată cu telefonul. Deschide Setări, caută Confidențialitate și date și apasă pe Copie de rezervă în cloudul meu. CollabRater blochează mai întâi fișierul cu parola ta. Apoi telefonul întreabă unde să-l pună. Alege Google Drive, OneDrive sau altă aplicație de stocare pe care o ai pe telefon.
 Acea companie se ocupă de stocare, după propriii termeni și propriile prețuri. B² nu păstrează nicio copie și nu poate deschide fișierul. Ca să-l aduci înapoi, apasă pe Restaurează și alege fișierul din același loc.

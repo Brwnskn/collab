@@ -25,53 +25,87 @@ import io.flutter.plugin.common.MethodChannel
 class Away : JobService() {
     private val main = Handler(Looper.getMainLooper())
     private var engine: FlutterEngine? = null
+    private var channel: MethodChannel? = null
+
+    /** What Android wants now, and what the running copy was started for. They differ while an old copy is still writing. */
     private var job: JobParameters? = null
+    private var doing: JobParameters? = null
 
     override fun onStartJob(params: JobParameters): Boolean {
         job = params
+        // A copy from before may still be writing. Two of them may never have the same chats open.
+        release { begin(params) }
+        return true
+    }
+
+    private fun begin(params: JobParameters) {
+        // Android may have ended it while it waited.
+        if (job !== params) return
         running = this
+        doing = params
         // The app is open somewhere in the background. Two copies may never write the same chats, so that one does the work.
         val app = MainActivity.here
         if (app != null) {
-            app.due { finish(it) }
-            return true
+            app.due { if (doing === params) finish(it) }
+            return
         }
         val loader = FlutterInjector.instance().flutterLoader()
         loader.startInitialization(applicationContext)
         loader.ensureInitializationComplete(applicationContext, null)
         val made = FlutterEngine(applicationContext)
         engine = made
-        MethodChannel(made.dartExecutor.binaryMessenger, CHANNEL).setMethodCallHandler { call, result ->
+        val to = MethodChannel(made.dartExecutor.binaryMessenger, CHANNEL)
+        channel = to
+        to.setMethodCallHandler { call, result ->
             if (call.method == "done") {
                 result.success(null)
                 val said = call.arguments as? Map<*, *>
                 // Not from inside the call itself, because this ends the engine that made it.
-                main.post { finish(said) }
+                main.post { if (engine === made) finish(said) }
             } else {
                 result.notImplemented()
             }
         }
         made.dartExecutor.executeDartEntrypoint(DartExecutor.DartEntrypoint(loader.findAppBundlePath(), "whileAway"))
-        return true
     }
 
-    /** Android ends it, for example after ten minutes or when the internet is gone. It starts again later. */
+    /** Android ends it, for example after ten minutes or when the internet is gone. It starts again later. The copy may still write what it has. */
     override fun onStopJob(params: JobParameters): Boolean {
-        close()
+        job = null
+        doing = null
+        if (engine == null) {
+            if (running === this) running = null
+        } else {
+            release {}
+        }
         return true
     }
 
     private fun close() {
         engine?.destroy()
         engine = null
-        job = null
+        channel = null
+        doing = null
+        stopping = false
         if (running === this) running = null
     }
 
+    /** The work is over and everything is written. */
     private fun finish(said: Map<*, *>?) {
-        val params = job ?: return
+        val params = doing
         close()
-        jobFinished(params, false)
+        if (params != null) {
+            if (job === params) job = null
+            jobFinished(params, false)
+            report(said)
+        }
+        // Whoever waited for this copy to be gone goes on now.
+        val then = waiting.toList()
+        waiting.clear()
+        then.forEach { it() }
+    }
+
+    private fun report(said: Map<*, *>?) {
         val title = said?.get("title") as? String
         if (title != null && !MainActivity.seen) tell(title, said["text"] as? String ?: "", said["group"] as? String ?: title)
         // What could not be done now, for example because the keys are locked, is not tried over and over.
@@ -102,13 +136,25 @@ class Away : JobService() {
         private const val ID = 7107
         private var running: Away? = null
 
-        /** The user opens the app, so the copy without a screen stops at once. What it had not finished is done again. */
-        fun stop() {
-            val away = running ?: return
-            if (away.engine == null) return
-            val params = away.job
-            away.close()
-            if (params != null) away.jobFinished(params, false)
+        private var stopping = false
+        private val waiting = mutableListOf<() -> Unit>()
+
+        /** How long a copy gets to write what it has. One that hangs longer is ended, so the app can always be opened. */
+        private const val LONGEST = 10_000L
+
+        /**
+         * Goes on as soon as no copy without a screen is left. A running one is asked to stop. It says "done" when everything is written.
+         * What it had not finished is done again.
+         */
+        fun release(then: () -> Unit) {
+            val away = running
+            val engine = away?.engine
+            if (away == null || engine == null) return then()
+            waiting.add(then)
+            if (stopping) return
+            stopping = true
+            away.channel?.invokeMethod("stop", null)
+            away.main.postDelayed({ if (away.engine === engine) away.finish(null) }, LONGEST)
         }
 
         /** Asks Android to wake the app. Null when nothing is planned. */

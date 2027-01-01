@@ -725,5 +725,9 @@
   "showAll": "Rādīt visu",
   "toSection": "Pārvietot uz sadaļu",
   "sectionName": "Sadaļas nosaukums. Atstāj tukšu, lai izņemtu čatu.",
-  "whyEmail": "Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums."
+  "whyEmail": "Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums.",
+  "filesLost": "Šajā ierīcē nevar nolasīt: {names}.",
+  "partBackup": "Bez tiem dublējums nav pilnīgs. Vai tomēr saglabāt?",
+  "saveWithout": "Saglabāt bez tiem",
+  "schedNoAi": "{ai} nebija gatavs, tāpēc tas netika izdarīts. Neviens cits MI nestājās vietā."
 }

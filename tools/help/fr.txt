@@ -112,6 +112,7 @@ Ouvre le menu et touche Tâches planifiées. Dans le formulaire, tu indiques quo
 Sur Android, CollabRater travaille à peu près à l’heure choisie, même fermé, et t’envoie une notification. Sur les autres appareils, l’application doit être ouverte. Si elle était fermée, elle fait le travail quand tu l’ouvres. La réponse est dans une nouvelle discussion.
 Toutes les applications ne fonctionnent pas pareil. Certaines continuent en arrière-plan, d’autres s’arrêtent dès que tu les fermes. Cela dépend aussi de l’appareil.
 Tu peux le vérifier dans les réglages de ton téléphone, sous Applications, puis CollabRater. L’utilisation de la batterie ne doit pas être limitée et les notifications doivent être autorisées. Le téléphone doit être allumé et avoir Internet. Si tes clés sont verrouillées par un mot de passe, le travail attend que tu ouvres l’application.
+Si l’IA choisie n’est pas prête, par exemple parce que sa clé n’est plus là, le travail n’est pas fait et l’appli le dit. Aucune autre IA ne la remplace.
 ## Finances personnelles
 Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
@@ -430,6 +431,7 @@ Tes discussions, conversations privées, bots, documents et clés restent sur ce
 Un mot de passe de sauvegarde perdu ne peut pas être récupéré. Tes clés d’IA ne sont pas dans la sauvegarde. Les conversations privées, les bots et les travaux terminés y sont. L’application te le rappelle une fois par jour s’il y a du nouveau à sauvegarder.
 Après chaque conversation, l’application fait elle-même une sauvegarde et la verrouille avec le mot de passe de sauvegarde. C’est un seul fichier sur cet appareil, dans Downloads/CollabRater/Backups, et chaque nouvelle sauvegarde remplace la précédente. S’il n’y a pas assez de place, la précédente reste. Si tu perds l’appareil, tu perds aussi ce fichier, alors garde une copie ailleurs.
 Tu décides si une sauvegarde a besoin d’un mot de passe : active ou désactive Verrouiller les sauvegardes par mot de passe dans les réglages. Sans lui, toute personne qui a le fichier peut le lire. L’application compresse d’elle-même ce qu’elle enregistre, comme un fichier ZIP, et rien n’y change. Une sauvegarde vers ton cloud a toujours un mot de passe.
+Si une image ou un fichier ne peut plus être lu, l’appli le nomme et demande avant d’enregistrer une sauvegarde sans lui. La sauvegarde automatique garde alors la dernière complète.
 ## Sauvegarder dans ton propre cloud
 Une sauvegarde qui n’est que sur ton téléphone se perd avec lui. Ouvre Réglages, cherche Confidentialité et données, et touche Sauvegarder dans mon cloud. CollabRater verrouille d’abord le fichier avec ton mot de passe. Ensuite, ton téléphone demande où le mettre. Choisis Google Drive, OneDrive ou une autre application de stockage de ton téléphone.
 Cette entreprise gère le stockage, selon ses propres conditions et prix. B² ne garde pas de copie et ne peut pas ouvrir le fichier. Pour le récupérer, touche Restaurer et choisis le fichier au même endroit.

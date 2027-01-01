@@ -26,7 +26,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
-import 'package:collabrater/panels.dart' show showKeys, showPicker;
+import 'package:collabrater/panels.dart' show makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
@@ -2442,11 +2442,97 @@ void main() {
       await on('photos').single.writeAsBytes([1, 2, 3]);
       final hurt = await workspace(vault: Vault(file, store));
       expect(hurt.damaged, isFalse);
-      expect(await hurt.search('my shop').single.messages.single.files.first.load(), isEmpty);
+      final lost = hurt.search('my shop').single.messages.single.files.first;
+      await expectLater(lost.load(), throwsA(isA<FileLost>().having((e) => e.why, 'why', 'damaged')));
       // Without the chat, its photo and its form go too.
       hurt.deleteChat(hurt.search('my shop').single);
       await hurt.save();
       expect([on('photos'), on('files')], [isEmpty, isEmpty]);
+    });
+
+    test('a backup that misses a photo is never taken for a whole one', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w');
+      Attachment photo(String name) => Attachment(name: name, mime: 'image/png', bytes: Uint8List.fromList(utf8.encode('a photo called $name')));
+      final first = await workspace(vault: Vault(file, store));
+      first.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [
+        photo('door.png'),
+        photo('sign.png'),
+        Attachment(name: 'empty.bin', mime: 'application/octet-stream', bytes: Uint8List(0)),
+      ]));
+      first.backedUp('correct horse');
+      await first.save();
+      final [door, sign, empty] = first.current!.messages.single.files;
+      expect(await empty.load(), isEmpty, reason: 'a file with nothing in it is not a lost one');
+      File on(Attachment f) => File('${file.path}-photos/${f.id}');
+      final whole = await first.backup('correct horse');
+      // One is gone, and the other is damaged.
+      await on(door).delete();
+      await on(sign).writeAsBytes([1, 2, 3]);
+      final w = await workspace(vault: Vault(file, store));
+      final [a, b, _] = w.search('my shop').single.messages.single.files;
+      await expectLater(a.load(), throwsA(isA<FileLost>().having((e) => e.why, 'why', 'missing')));
+      await expectLater(b.load(), throwsA(isA<FileLost>().having((e) => e.why, 'why', 'damaged')));
+      await expectLater(w.backup('correct horse'), throwsA(isA<FilesLost>().having((e) => e.names, 'names', ['door.png', 'sign.png'])));
+      // The automatic one is not replaced by half a backup, and the app can say what is missing.
+      w.settings.autoFingerprint = '';
+      final kept = <String>[];
+      expect(await w.backUpItself((_, text) async { kept.add(text); return true; }), isFalse);
+      expect([kept, w.notBackedUp], [isEmpty, ['door.png', 'sign.png']]);
+      // The user can still say yes to one without them. Their names are in it.
+      final part = await w.backup('correct horse', without: true);
+      expect((await Vault.openWithPassword(part, 'correct horse') as Map)['lost'], ['door.png', 'sign.png']);
+      final other = await workspace();
+      await other.restoreBackup(part, 'correct horse');
+      await expectLater(other.search('my shop').single.messages.single.files.first.load(), throwsA(isA<FileLost>()), reason: 'it does not come back as an empty picture');
+      // Saving the chats does not forget that there was a photo.
+      await w.save();
+      final later = await workspace(vault: Vault(file, store));
+      expect(later.search('my shop').single.messages.single.files.first.size, greaterThan(0));
+      final good = await workspace();
+      await good.restoreBackup(whole, 'correct horse');
+      expect(utf8.decode(await good.search('my shop').single.messages.single.files.first.load()), 'a photo called door.png');
+    });
+
+    test('a save that waits goes to the person it belongs to, also when somebody else signs in meanwhile', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w');
+      final v = Vault(file, store);
+      await v.own('a@example.com');
+      Map<String, dynamic> of(String who, int n) => {'chats': ['$who $n'], 'big': 'x' * 200000};
+      final waiting = [for (var i = 0; i < 5; i++) v.save(of('a', i))];
+      final moving = v.moveTo('b@example.com');
+      // Handed over while the move is under way.
+      waiting.add(v.save(of('a', 5)));
+      await moving;
+      expect(await v.load(), isNull, reason: 'nothing of the first person is in the file of the second');
+      waiting.add(v.save(of('b', 0)));
+      final back = v.moveTo('a@example.com');
+      await Future.wait([...waiting, back]);
+      expect((await v.load())!['chats'], ['a 5']);
+      await v.moveTo('b@example.com');
+      expect((await v.load())!['chats'], ['b 0']);
+      // The same with everything around it: photos too, and a change made a moment before.
+      final w = await workspace(vault: Vault(File('${folder.path}/all'), MemoryStore()));
+      void write(String text) {
+        w.current!.messages.add(Message(who: 'user', name: '', text: text, files: [Attachment(name: '$text.png', mime: 'image/png', bytes: Uint8List.fromList(utf8.encode(text)))]));
+        w.changed();
+      }
+
+      await w.openFor('a@example.com');
+      write('only for a');
+      await w.openFor('b@example.com');
+      expect(w.search('only for a'), isEmpty);
+      write('only for b');
+      await w.openFor('a@example.com');
+      expect((w.search('only for a').length, w.search('only for b').length), (1, 0));
+      expect(utf8.decode(await w.search('only for a').single.messages.single.files.single.load()), 'only for a');
+      await w.openFor('b@example.com');
+      expect((w.search('only for a').length, w.search('only for b').length), (0, 1));
+      expect(utf8.decode(await w.search('only for b').single.messages.single.files.single.load()), 'only for b');
+      expect(w.damaged, isFalse);
     });
 
     test('photos from an older copy move out of the chats, and nothing is lost', () async {
@@ -2991,6 +3077,110 @@ void main() {
       expect([for (final n in [0, 1, 2]) (cut..tries = n).isDue(now)], [true, true, false]);
     });
 
+    int timesAsked(Workspace w, String text) => [for (final c in w.chats) ...c.messages].where((m) => m.who == 'user' && m.text == text).length;
+
+    test('a scheduled item starts once, also when it is called several times at once', () async {
+      var now = DateTime(2027, 1, 1, 9);
+      final w = await workspace(clock: () => now);
+      w.schedule(Scheduled(text: 'Every day', at: DateTime(2027, 1, 1, 10), every: 'day'));
+      now = DateTime(2027, 1, 1, 10, 1);
+      expect(await Future.wait([for (var i = 0; i < 3; i++) w.runDue(away: true)]), [true, false, false]);
+      expect((timesAsked(w, 'Every day'), w.scheduled.single.tries, w.scheduled.single.at), (1, 0, DateTime(2027, 1, 2, 10)));
+      final once = Scheduled(text: 'Just once', at: DateTime(2027, 1, 1, 10, 1));
+      w.schedule(once);
+      // By the clock and by hand in the same moment.
+      expect(await Future.wait([w.runDue(away: true), w.runDue(only: once)]), [true, false]);
+      expect((timesAsked(w, 'Just once'), w.scheduled.length), (1, 1));
+      // The user asks something while it is being written down. Then it waits, and loses no try.
+      final later = Scheduled(text: 'After the user', at: DateTime(2027, 1, 1, 10, 1));
+      w.schedule(later);
+      final due = w.runDue(away: true), mine = w.send('My own question');
+      expect(await due, isFalse);
+      await mine;
+      expect((timesAsked(w, 'After the user'), later.tries, later.at), (0, 0, DateTime(2027, 1, 1, 10, 1)));
+      expect(await w.runDue(away: true), isTrue);
+      expect(timesAsked(w, 'After the user'), 1);
+      expect(w.search('My own question').single.messages.any((m) => m.text == 'After the user'), isFalse, reason: 'it has a chat of its own');
+    });
+
+    test('no other AI does what the chosen one was asked to do, and a prepared chat stays as it is', () async {
+      final now = DateTime(2027, 1, 1, 10, 1);
+      final w = await workspace(clock: () => now);
+      expect(w.usable('claude'), isFalse);
+      final ready = w.current!;
+      final seats = ready.seats.map((s) => s.ai).toList(), chats = w.chats.length;
+      final daily = Scheduled(text: 'Only for Claude', at: DateTime(2027, 1, 1, 10), every: 'day', ai: 'claude');
+      w.schedule(daily);
+      expect(await w.runDue(away: true), isTrue);
+      expect((timesAsked(w, 'Only for Claude'), w.chats.length), (0, chats), reason: 'nobody was asked');
+      expect((daily.ok, daily.noAi, daily.chat, daily.last, daily.at), (false, true, null, now, DateTime(2027, 1, 2, 10)));
+      expect(w.doneNow.single, daily, reason: 'the notice says that it was not done');
+      expect(Scheduled.fromJson((jsonDecode(jsonEncode(daily.toJson())) as Map).cast()).noAi, isTrue);
+      final once = Scheduled(text: 'Once for Claude', at: DateTime(2027, 1, 1, 10), ai: 'claude');
+      w.schedule(once);
+      expect(await w.runDue(away: true), isTrue);
+      expect((w.scheduled.contains(once), once.isDue(now), once.noAi), (true, false, true), reason: 'it stays on the list, and is not tried over and over');
+      // One that can be done does not touch the empty chat that the user has prepared.
+      w.schedule(Scheduled(text: 'For one', at: DateTime(2027, 1, 1, 10), ai: w.builtIn.last.id));
+      expect(await w.runDue(away: true), isTrue);
+      expect([ready.messages, ready.seats.map((s) => s.ai).toList()], [isEmpty, seats]);
+      expect(timesAsked(w, 'For one'), 1);
+    });
+
+    test('the copy without a screen stops when the app opens, writes everything, and the work is done again', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 10, 1);
+      final away = Workspace(Vault(file, store), practice: true, clock: () => now, practicePause: const Duration(milliseconds: 40));
+      addTearDown(away.dispose);
+      await away.open();
+      away.schedule(Scheduled(text: 'Cut off', at: DateTime(2027, 1, 1, 10), every: 'day'));
+      final run = away.runDue(away: true);
+      while (!away.busy) {
+        await Future<void>.delayed(const Duration(milliseconds: 1));
+      }
+      away.cutOff();
+      expect(await run, isTrue);
+      expect(timesAsked(away, 'Cut off'), 0, reason: 'half an answer is no answer');
+      expect((away.scheduled.single.tries, away.scheduled.single.last, away.nextPlanned), (1, null, now));
+      expect(await away.runDue(away: true), isFalse, reason: 'it begins nothing new');
+      await away.settle();
+      final written = await file.readAsBytes();
+      // Whatever still happens in that copy, nothing of it reaches the file.
+      away.schedule(Scheduled(text: 'Too late', at: DateTime(2027, 1, 5, 10)));
+      await away.save();
+      await Future<void>.delayed(const Duration(milliseconds: 800));
+      expect(await file.readAsBytes(), written);
+      final app = await workspace(vault: Vault(file, store), clock: () => now);
+      expect(app.scheduled.single.text, 'Cut off');
+      expect(await app.runDue(away: true), isTrue);
+      expect((timesAsked(app, 'Cut off'), app.scheduled.single.tries, app.scheduled.single.ok), (1, 0, true));
+    });
+
+    testWidgets('the app names a photo that is missing before it makes a backup, and an AI that was not ready', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w;
+      w.settings.lockBackups = false;
+      // Its contents were kept on the device and are not there any more.
+      w.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [Attachment.fromJson({'id': 'x1', 'name': 'door.png', 'mime': 'image/png', 'bytes': '', 'size': 12, 'mark': 'm', 'text': null})]));
+      w.scheduled = [Scheduled(text: 'News', at: DateTime(2027, 1, 5, 10), every: 'day', ai: 'claude')..last = DateTime(2027, 1, 4, 10)..ok = false..noAi = true];
+      w.changed();
+      await tester.pumpAndSettle();
+      unawaited(makeBackup(tester.element(find.byKey(const Key('message'))), w));
+      await tester.pumpAndSettle();
+      await tap(tester, find.byKey(const Key('yes')));
+      expect(find.textContaining('door.png'), findsOneWidget);
+      expect(find.text('Save without them'), findsOneWidget);
+      await tap(tester, find.text('Cancel').last);
+      expect(find.textContaining('door.png'), findsNothing);
+      expect(w.settings.backupFingerprint, isEmpty, reason: 'nothing counts as a backup');
+      await menu(tester, more: false);
+      await tap(tester, find.byKey(const Key('scheduled')));
+      expect(find.textContaining('No other AI took its place'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
     testWidgets('the form for a scheduled item has what, when, how often and who', (tester) async {
       final world = await open(tester, signIn: true);
       await menu(tester, more: false);
@@ -3045,17 +3235,38 @@ void main() {
           ..messages.add(Message(who: 'user', name: '', text: 'words $i'));
       }
       w.chats.last.section = 'Work';
+      // Old ones without a word at the table: one with a private conversation only, and one with just a name.
+      w.chats.addAll([
+        Chat(title: 'Only private', seats: [Seat('gpt-oss')], lead: 'gpt-oss', privates: {'gpt-oss': [Message(who: 'user', name: '', text: 'between us')]}),
+        Chat(title: 'Only a name', seats: [Seat('gpt-oss')], lead: 'gpt-oss'),
+        Chat(title: 'Goes away', seats: [Seat('gpt-oss')], lead: 'gpt-oss', temporary: true),
+      ]);
       w.projects.addAll([Project(name: 'My shop'), Project(name: 'Garden')]);
       w.changed();
       await tester.pumpAndSettle();
       await menu(tester, more: false);
-      expect(find.text('Work', skipOffstage: false), findsOneWidget);
-      expect(find.byKey(const Key('allChats'), skipOffstage: false), findsOneWidget);
-      expect(Chat.fromJson((jsonDecode(jsonEncode(w.chats.last.toJson())) as Map).cast()).section, 'Work');
+      // The menu builds only what is near, so it has to be scrolled there.
+      final list = find.ancestor(of: find.byKey(const Key('newChat')), matching: find.byType(Scrollable)).first;
+      final bar = tester.widget<Scrollable>(list).controller;
+      Future<void> to(Finder what, {double by = 150}) => tester.scrollUntilVisible(what, by, scrollable: find.byWidgetPredicate((w) => w is Scrollable && w.controller == bar));
+      await to(find.text('Work'));
+      await to(find.text('Goes away'));
+      await to(find.byKey(const Key('allChats')));
+      expect(Chat.fromJson((jsonDecode(jsonEncode(w.chats.singleWhere((c) => c.section.isNotEmpty).toJson())) as Map).cast()).section, 'Work');
+      await to(find.byKey(Key('project-${w.projects.first.id}')), by: -150);
       await tap(tester, find.byKey(Key('project-${w.projects.first.id}')));
       Finder inside(String name) => find.descendant(of: find.byType(Dialog), matching: find.text(name));
       expect(inside('My shop'), findsOneWidget);
       expect(inside('Garden'), findsNothing, reason: 'only this project opens');
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      // Show all really shows all. The temporary one is not kept, so it stays in the menu.
+      await to(find.byKey(const Key('allChats')));
+      await tap(tester, find.byKey(const Key('allChats')));
+      for (final c in w.chats.where((c) => !c.temporary && c.title.isNotEmpty)) {
+        expect(find.descendant(of: find.byType(Dialog), matching: find.text(c.title), skipOffstage: false), findsOneWidget, reason: c.title);
+      }
+      expect(inside('Goes away'), findsNothing);
       expect(tester.takeException(), isNull);
       await close(tester, world);
     });
@@ -3339,8 +3550,9 @@ void main() {
 
   group('the field with every AI', () {
     // Each company's own address answers, the way it did when it was tried for real.
-    http.Client company(List<String> asked, {int chat = 200, String only = ''}) => MockClient.streaming((r, b) async {
+    http.Client company(List<String> asked, {int chat = 200, String only = '', Future<void> Function()? wait}) => MockClient.streaming((r, b) async {
           final sent = await b.bytesToString();
+          await wait?.call();
           asked.add('${r.method} ${r.url.host}${r.url.path} ${r.method == 'POST' && sent.startsWith('{') ? (jsonDecode(sent) as Map)['model'] ?? '' : ''}'.trim());
           if (r.method == 'GET') {
             return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'qwen/qwen3.8-27b', 'house-1']) {'id': m}]}))), 200);
@@ -3348,6 +3560,83 @@ void main() {
           if (chat != 200 && (only.isEmpty || sent.contains(only))) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"no"}}')), chat);
           return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
         });
+
+    testWidgets('a key that comes in after its page was closed, or for a bot, is saved and changes nothing at the table', (tester) async {
+      tester.view.physicalSize = const Size(1280, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      Completer<void>? gate;
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, makeClient: () => company([], wait: () async => await gate?.future), practicePause: Duration.zero);
+      await w.open();
+      w.settings
+        ..paymentNoticeSeen = true
+        ..setUp = true;
+      await w.addKey('gpt-oss', 'groq-key');
+      w.current!.seats = [Seat('gpt-oss')];
+      final chat = w.current!;
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: const Scaffold(body: Text('home')),
+      ));
+      Future<void> begin({bool stay = false}) async {
+        gate = Completer<void>();
+        unawaited(showKeys(tester.element(find.text('home')), w, only: 'nemotron', stay: stay));
+        await tester.pumpAndSettle();
+        await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
+        await tap(tester, find.byKey(const Key('test-nemotron')));
+        expect(w.hasKey('nemotron'), isFalse, reason: 'the company has not answered yet');
+      }
+
+      // The page is closed while the company is still thinking.
+      await begin();
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      gate!.complete();
+      await online(tester);
+      expect(w.hasKey('nemotron'), isTrue);
+      expect(chat.seats.map((s) => s.ai), ['gpt-oss']);
+      // A key for a bot.
+      w.removeKey('nemotron');
+      await begin(stay: true);
+      gate!.complete();
+      await online(tester);
+      expect(w.hasKey('nemotron'), isTrue);
+      expect(chat.seats.map((s) => s.ai), ['gpt-oss']);
+      expect(find.textContaining('the table is full'), findsNothing);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      // Another chat is open by the time the answer comes.
+      w.removeKey('nemotron');
+      await begin();
+      final other = w.newChat(fresh: true), there = [for (final s in other.seats) s.ai];
+      gate!.complete();
+      await online(tester);
+      expect(w.hasKey('nemotron'), isTrue);
+      expect([[for (final s in chat.seats) s.ai], [for (final s in other.seats) s.ai]], [['gpt-oss'], there]);
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      w.dispose();
+    });
+
+    test('a key that one person is adding never ends up with the next person on this device', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final gate = Completer<void>();
+      final w = Workspace(Vault(File('${folder.path}/w'), MemoryStore()), practice: true, needsKeys: true, makeClient: () => company([], wait: () => gate.future), practicePause: Duration.zero);
+      addTearDown(w.dispose);
+      await w.open();
+      await w.openFor('a@example.com');
+      await w.save();
+      final refused = expectLater(w.addKey('nemotron', 'key-of-a'), throwsA(isA<AiProblem>()));
+      await w.openFor('b@example.com');
+      gate.complete();
+      await refused;
+      expect(w.hasKey('nemotron'), isFalse);
+      await w.openFor('a@example.com');
+      expect(w.hasKey('nemotron'), isFalse, reason: 'it was not finished, so it has to be pasted again');
+    });
 
     testWidgets('an AI joins the table with its key, and one key opens the others of that company', (tester) async {
       final asked = <String>[];

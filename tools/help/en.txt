@@ -117,6 +117,7 @@ Open the menu and tap Scheduled items. In the form you say what to do, when, how
 On Android, CollabRater works at about the set time, even when it is closed, and sends you a notice. On other devices the app has to be open. If it was closed, it does the work when you open it. The answer is in a new chat.
 Not all apps work the same. Some keep working in the background, and some stop as soon as you close them. It also depends on the device.
 You can check it in your phone’s settings, under Apps, then CollabRater. Battery use must not be restricted, and notifications must be allowed. The phone has to be on and have internet. If you locked your keys with a password, the work waits until you open the app.
+If the AI you chose is not ready, for example because its key is gone, the work is not done and the app says so. No other AI takes its place.
 ## Personal finances
 Only you see this. It stays on this device and no AI reads it.
 ## Add any AI
@@ -448,6 +449,7 @@ Your chats, private conversations, bots, documents and keys stay on this device,
 A lost backup password cannot be recovered. Your AI keys are not in the backup. Private conversations, bots and finished work are. The app reminds you once a day if there is something new to back up.
 After every conversation, the app makes a backup by itself and locks it with the backup password. It is one file on this device, in Downloads/CollabRater/Backups, and each new one replaces the last. If there is not enough room, the last one stays. If you lose the device, you lose this file too, so keep a copy somewhere else.
 You decide whether a backup needs a password: turn Lock backups with a password on or off in Settings. Without one, anyone who has the file can read it. The app packs what it saves smaller by itself, like a ZIP file, and nothing in it changes. A backup to your cloud always has a password.
+If a picture or file can no longer be read, the app names it and asks before it saves a backup without it. The automatic backup then keeps the last complete one.
 ## Back up to your own cloud storage
 A backup that is only on your phone is lost with your phone. Open Settings, find Privacy and data, and tap Back up to my cloud. CollabRater locks the file with your password first. Then your phone asks where to put it. Choose Google Drive, OneDrive or another storage app that is on your phone.
 That company runs the storage, under its own terms and prices. B² does not keep a copy and cannot open the file. To bring it back, tap Restore and choose the file in the same place.

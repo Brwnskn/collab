@@ -113,6 +113,7 @@ Avaa valikko ja napauta Ajastetut tehtävät. Lomakkeessa kerrot, mitä tehdää
 Androidilla CollabRater työskentelee suunnilleen valittuun aikaan, vaikka sovellus olisi suljettu, ja lähettää sinulle ilmoituksen. Muilla laitteilla sovelluksen on oltava auki. Jos se oli suljettu, se tekee työn, kun avaat sen. Vastaus on uudessa keskustelussa.
 Kaikki sovellukset eivät toimi samalla tavalla. Jotkut jatkavat taustalla, ja jotkut pysähtyvät heti, kun suljet ne. Se riippuu myös laitteesta.
 Voit tarkistaa sen puhelimen asetuksista kohdasta Sovellukset ja sitten CollabRater. Akun käyttöä ei saa rajoittaa, ja ilmoitukset on sallittava. Puhelimen on oltava päällä ja yhteydessä internetiin. Jos lukitsit avaimesi salasanalla, työ odottaa, kunnes avaat sovelluksen.
+Jos valittu tekoäly ei ole valmis, esimerkiksi koska sen avain puuttuu, työtä ei tehdä ja sovellus kertoo sen. Mikään muu tekoäly ei tule tilalle.
 ## Omat raha-asiat
 Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.
 ## Lisää mikä tahansa tekoäly
@@ -431,6 +432,7 @@ Keskustelusi, yksityiset keskustelusi, bottisi, asiakirjasi ja avaimesi pysyvät
 Varmuuskopion kadonnutta salasanaa ei voi palauttaa. Tekoälyavaimesi eivät ole kopiossa. Yksityiset keskustelut, botit ja valmiit työt ovat. Sovellus muistuttaa kerran päivässä, jos on jotain uutta varmuuskopioitavaa.
 Jokaisen keskustelun jälkeen sovellus tekee itse varmuuskopion ja lukitsee sen varmuuskopion salasanalla. Se on yksi tiedosto tällä laitteella, kansiossa Downloads/CollabRater/Backups, ja jokainen uusi korvaa edellisen. Jos tilaa ei ole tarpeeksi, edellinen jää. Jos kadotat laitteen, myös tämä tiedosto katoaa, joten pidä kopio muuallakin.
 Sinä päätät, tarvitseeko varmuuskopio salasanan: ota Lukitse varmuuskopiot salasanalla käyttöön tai pois käytöstä asetuksissa. Ilman sitä kuka tahansa, jolla on tiedosto, voi lukea sen. Sovellus pakkaa tallentamansa itse pienemmäksi kuin ZIP-tiedoston, eikä mikään sisällössä muutu. Pilveesi tehdyllä varmuuskopiolla on aina salasana.
+Jos kuvaa tai tiedostoa ei enää voi lukea, sovellus nimeää sen ja kysyy ennen kuin se tallentaa varmuuskopion ilman sitä. Automaattinen varmuuskopio säilyttää silloin viimeisen täydellisen.
 ## Varmuuskopio omaan pilveesi
 Vain puhelimessa oleva kopio katoaa puhelimen mukana. Avaa Asetukset, etsi Yksityisyys ja tiedot ja napauta Varmuuskopio omaan pilveeni. CollabRater lukitsee tiedoston ensin salasanallasi. Sitten puhelin kysyy, minne se laitetaan. Valitse Google Drive, OneDrive tai muu puhelimessasi oleva tallennussovellus.
 Tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. B² ei säilytä kopiota eikä voi avata tiedostoa. Palauta se napauttamalla Palauta ja valitsemalla tiedosto samasta paikasta.

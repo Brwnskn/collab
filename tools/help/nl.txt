@@ -113,6 +113,7 @@ Open het menu en tik op Geplande taken. In het formulier geef je aan wat er moet
 Op Android werkt CollabRater ongeveer op de gekozen tijd, ook als de app dicht is, en stuurt je een melding. Op andere apparaten moet de app open zijn. Was hij dicht, dan doet hij het werk zodra je hem opent. Het antwoord staat in een nieuwe chat.
 Niet alle apps werken hetzelfde. Sommige werken op de achtergrond door, andere stoppen zodra je ze sluit. Het hangt ook van het apparaat af.
 Je kunt het controleren in de instellingen van je telefoon, onder Apps en dan CollabRater. Het batterijgebruik mag niet beperkt zijn en meldingen moeten toegestaan zijn. De telefoon moet aan staan en internet hebben. Heb je je sleutels met een wachtwoord vergrendeld, dan wacht het werk tot je de app opent.
+Is de gekozen AI niet klaar, bijvoorbeeld omdat de sleutel weg is, dan wordt het werk niet gedaan en zegt de app dat. Geen andere AI neemt de plaats in.
 ## Persoonlijke financiën
 Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.
 ## Een andere AI toevoegen
@@ -431,6 +432,7 @@ Je chats, privégesprekken, bots, documenten en sleutels blijven vergrendeld op 
 Een verloren back-upwachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up. Privégesprekken, bots en voltooid werk wel. De app herinnert je er één keer per dag aan als er iets nieuws is om te bewaren.
 Na elk gesprek maakt de app zelf een back-up en vergrendelt die met het back-upwachtwoord. Het is één bestand op dit apparaat, in Downloads/CollabRater/Backups, en elke nieuwe vervangt de vorige. Is er niet genoeg ruimte, dan blijft de vorige staan. Raak je het apparaat kwijt, dan ben je dit bestand ook kwijt, dus bewaar ergens anders ook een kopie.
 Jij beslist of een back-up een wachtwoord nodig heeft: zet Back-ups met een wachtwoord vergrendelen aan of uit bij Instellingen. Zonder wachtwoord kan iedereen die het bestand heeft het lezen. De app pakt wat ze bewaart zelf kleiner in, zoals een ZIP-bestand, en er verandert niets in. Een back-up naar je cloud heeft altijd een wachtwoord.
+Kan een foto of bestand niet meer gelezen worden, dan noemt de app het en vraagt die eerst of een back-up zonder mag. De automatische back-up bewaart dan de laatste volledige.
 ## Een back-up in je eigen cloudopslag
 Een back-up die alleen op je telefoon staat, raak je samen met je telefoon kwijt. Open Instellingen, zoek Privacy en gegevens en tik op Back-up in mijn cloud. CollabRater vergrendelt het bestand eerst met je wachtwoord. Daarna vraagt je telefoon waar het moet komen. Kies Google Drive, OneDrive of een andere opslagapp op je telefoon.
 Dat bedrijf verzorgt de opslag, onder zijn eigen voorwaarden en prijzen. B² bewaart geen kopie en kan het bestand niet openen. Wil je het terughalen, tik dan op Terugzetten en kies het bestand op dezelfde plek.

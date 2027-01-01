@@ -13,6 +13,7 @@ import 'ai.dart';
 import 'device.dart';
 import 'export.dart';
 import 'l10n/app_localizations.dart';
+import 'models.dart' show Attachment;
 import 'terms_words.dart';
 import 'languages.dart';
 
@@ -314,6 +315,12 @@ String goodWord(T t, Good g) => switch (g) {
       Good.law => t.goodLaw,
       Good.medicine => t.goodMedicine,
     };
+
+/// Names the files that could not be read, or says nothing when all of them could.
+String lostWords(T t, Iterable<Attachment> files) {
+  final names = {for (final f in files) if (f.lost) f.name};
+  return names.isEmpty ? '' : t.filesLost(names.join(', '));
+}
 
 String problemWords(T t, String name, String ai) => switch (name) {
       'bad_key' => t.problemKey(ai),

@@ -3,7 +3,6 @@ import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { resendSender } from './email.js';
 import { createStripe } from './stripe.js';
-import { aisFrom } from './relay.js';
 import { createBackups } from './backup.js';
 import { storesFrom } from './stores.js';
 import { MOST, Room, finder } from './calls.js';
@@ -18,7 +17,8 @@ function build(env) {
       priceId: env.STRIPE_PRICE_ID, siteUrl: env.SITE_URL,
     }) : null,
     stores: storesFrom(env),
-    ais: aisFrom(env),
+    // No AIs, whatever is in the settings. Everybody brings a key of their own.
+    ais: {},
     backups: env.BACKUPS && env.BACKUP_KEY ? createBackups({ db: env.DB, box: env.BACKUPS, secret: env.BACKUP_KEY }) : null,
     iceServers: finder(env),
     config: loadConfig(env, { live: true }),

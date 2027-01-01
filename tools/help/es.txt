@@ -113,6 +113,7 @@ Abre el menú y toca Tareas programadas. En el formulario dices qué hay que hac
 En Android, CollabRater trabaja más o menos a la hora elegida, aunque esté cerrado, y te envía un aviso. En otros dispositivos la aplicación tiene que estar abierta. Si estaba cerrada, hace el trabajo cuando la abres. La respuesta está en un chat nuevo.
 No todas las aplicaciones funcionan igual. Algunas siguen trabajando en segundo plano y otras se detienen en cuanto las cierras. También depende del dispositivo.
 Puedes comprobarlo en los ajustes de tu teléfono, en Aplicaciones y luego CollabRater. El uso de la batería no debe estar restringido y las notificaciones deben estar permitidas. El teléfono tiene que estar encendido y con internet. Si bloqueaste tus claves con una contraseña, el trabajo espera hasta que abras la aplicación.
+Si la IA elegida no está lista, por ejemplo porque falta su clave, el trabajo no se hace y la app lo dice. Ninguna otra IA ocupa su lugar.
 ## Finanzas personales
 Solo tú ves esto. Se queda en este dispositivo y ninguna IA lo lee.
 ## Añadir cualquier IA
@@ -431,6 +432,7 @@ Tus chats, conversaciones privadas, bots, documentos y claves se quedan en este 
 Una contraseña de copia perdida no se puede recuperar. Tus claves de IA no están en la copia. Las conversaciones privadas, los bots y los trabajos terminados sí. La aplicación te lo recuerda una vez al día si hay algo nuevo que copiar.
 Después de cada conversación, la aplicación hace sola una copia y la protege con la contraseña de la copia. Es un solo archivo en este dispositivo, en Downloads/CollabRater/Backups, y cada copia nueva reemplaza a la anterior. Si no hay espacio suficiente, se queda la anterior. Si pierdes el dispositivo, también pierdes este archivo, así que guarda una copia en otro lugar.
 Tú decides si una copia de seguridad necesita contraseña: activa o desactiva Bloquear las copias con contraseña en Ajustes. Sin ella, cualquiera que tenga el archivo puede leerlo. La app comprime por sí sola lo que guarda, como un archivo ZIP, y nada de su contenido cambia. Una copia de seguridad en tu nube siempre tiene contraseña.
+Si una imagen o un archivo ya no se puede leer, la app lo nombra y pregunta antes de guardar una copia sin él. La copia automática conserva entonces la última completa.
 ## Copia de seguridad en tu propia nube
 Una copia que solo está en tu teléfono se pierde con tu teléfono. Abre Ajustes, busca Privacidad y datos y toca Copia de seguridad en mi nube. CollabRater bloquea primero el archivo con tu contraseña. Después tu teléfono pregunta dónde ponerlo. Elige Google Drive, OneDrive u otra app de almacenamiento que tengas en el teléfono.
 Esa empresa gestiona el almacenamiento, con sus propias condiciones y precios. B² no guarda ninguna copia y no puede abrir el archivo. Para recuperarlo, toca Restaurar y elige el archivo en el mismo lugar.

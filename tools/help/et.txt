@@ -113,6 +113,7 @@ Ava menüü ja puuduta Ajastatud tööd. Vormis ütled, mida teha, millal, kui t
 Androidis töötab CollabRater umbes valitud ajal ka siis, kui rakendus on suletud, ja saadab sulle teate. Teistes seadmetes peab rakendus olema avatud. Kui see oli suletud, teeb ta töö ära siis, kui sa selle avad. Vastus on uues vestluses.
 Kõik rakendused ei tööta ühtemoodi. Mõned töötavad taustal edasi ja mõned peatuvad kohe, kui sa need sulged. See sõltub ka seadmest.
 Saad seda kontrollida telefoni seadetes jaotises Rakendused ja siis CollabRater. Aku kasutus ei tohi olla piiratud ja märguanded peavad olema lubatud. Telefon peab olema sees ja internetis. Kui lukustasid oma võtmed parooliga, ootab töö, kuni sa rakenduse avad.
+Kui valitud AI pole valmis, näiteks sest selle võti puudub, jääb töö tegemata ja rakendus ütleb seda. Ükski teine AI ei asu asemele.
 ## Isiklik raha
 Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.
 ## Lisa ükskõik milline TI
@@ -431,6 +432,7 @@ Sinu vestlused, privaatsed vestlused, botid, dokumendid ja võtmed jäävad sell
 Varukoopia kadunud parooli ei saa taastada. Sinu TI-võtmeid koopias ei ole. Privaatsed vestlused, botid ja valmis tööd on. Rakendus tuletab seda kord päevas meelde, kui on midagi uut varundada.
 Pärast iga vestlust teeb rakendus ise varukoopia ja lukustab selle varukoopia parooliga. See on üks fail selles seadmes, kaustas Downloads/CollabRater/Backups, ja iga uus asendab eelmise. Kui ruumi ei ole piisavalt, jääb eelmine alles. Kui kaotad seadme, kaob ka see fail, seega hoia koopiat ka mujal.
 Sina otsustad, kas varukoopia vajab parooli: lülita seadetes Lukusta varukoopiad parooliga sisse või välja. Ilma selleta saab faili lugeda igaüks, kelle käes see on. Rakendus pakib salvestatu ise väiksemaks nagu ZIP-faili ja midagi selles ei muutu. Sinu pilve tehtud varukoopial on alati parool.
+Kui pilti või faili ei saa enam lugeda, nimetab rakendus selle ja küsib enne, kui salvestab varukoopia ilma selleta. Automaatne varukoopia säilitab siis viimase täieliku.
 ## Varukoopia sinu enda pilves
 Koopia, mis on ainult telefonis, kaob koos telefoniga. Ava Seaded, otsi üles Privaatsus ja andmed ning puuduta Varukoopia minu pilve. CollabRater lukustab faili kõigepealt sinu parooliga. Seejärel küsib telefon, kuhu see panna. Vali Google Drive, OneDrive või muu salvestusrakendus oma telefonis.
 Salvestusruumi haldab see ettevõte oma tingimuste ja hindadega. B² ei hoia koopiat ega saa faili avada. Tagasisaamiseks puuduta Taasta ja vali fail samast kohast.

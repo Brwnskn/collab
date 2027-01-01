@@ -742,3 +742,7 @@
 747|Premakni v razdelek
 748|Ime razdelka. Pusti prazno, če želiš klepet vzeti ven.
 749|Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi.
+750|V tej napravi ni mogoče prebrati: {names}.
+751|Brez njih varnostna kopija ni popolna. Jo vseeno shranim?
+752|Shrani brez njih
+753|{ai} ni bil pripravljen, zato to ni bilo narejeno. Noben drug UI ni stopil na njegovo mesto.

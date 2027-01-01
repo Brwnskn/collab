@@ -113,6 +113,7 @@ Abre o menu e toca em Tarefas agendadas. No formulário dizes o que fazer, quand
 No Android, o CollabRater trabalha mais ou menos à hora escolhida, mesmo fechado, e envia-te um aviso. Nos outros dispositivos, a aplicação tem de estar aberta. Se estava fechada, faz o trabalho quando a abres. A resposta fica num chat novo.
 Nem todas as aplicações funcionam da mesma forma. Algumas continuam a trabalhar em segundo plano e outras param assim que as fechas. Também depende do dispositivo.
 Podes verificar nas definições do telemóvel, em Aplicações e depois CollabRater. A utilização da bateria não pode estar restringida e as notificações têm de estar permitidas. O telemóvel tem de estar ligado e ter internet. Se bloqueaste as chaves com uma palavra-passe, o trabalho espera até abrires a aplicação.
+Se a IA escolhida não estiver pronta, por exemplo porque falta a chave, o trabalho não é feito e a app diz isso. Nenhuma outra IA ocupa o lugar.
 ## Finanças pessoais
 Só tu vês isto. Fica neste dispositivo e nenhuma IA o lê.
 ## Adicionar qualquer IA
@@ -431,6 +432,7 @@ Os teus chats, conversas privadas, bots, documentos e chaves ficam neste disposi
 Uma palavra-passe perdida da cópia não pode ser recuperada. As tuas chaves de IA não estão na cópia. As conversas privadas, os bots e os trabalhos terminados estão. A aplicação lembra-te uma vez por dia, se houver algo novo para copiar.
 Depois de cada conversa, a aplicação faz sozinha uma cópia e bloqueia-a com a palavra-passe da cópia. É um único ficheiro neste dispositivo, em Downloads/CollabRater/Backups, e cada cópia nova substitui a anterior. Se não houver espaço suficiente, fica a anterior. Se perderes o dispositivo, perdes também este ficheiro, por isso guarda uma cópia noutro lugar.
 Tu decides se uma cópia de segurança precisa de palavra-passe: liga ou desliga Bloquear cópias de segurança com palavra-passe nas Definições. Sem ela, qualquer pessoa que tenha o ficheiro pode lê-lo. A app comprime sozinha o que guarda, como um ficheiro ZIP, e nada lá dentro muda. Uma cópia de segurança na tua nuvem tem sempre palavra-passe.
+Se uma imagem ou um ficheiro já não puder ser lido, a app diz qual é e pergunta antes de guardar uma cópia sem ele. A cópia automática mantém então a última completa.
 ## Cópia de segurança no teu próprio armazenamento na nuvem
 Uma cópia que está só no teu telemóvel perde-se com o telemóvel. Abre as Definições, procura Privacidade e dados e toca em Cópia de segurança na minha nuvem. O CollabRater bloqueia primeiro o ficheiro com a tua palavra-passe. Depois o teu telemóvel pergunta onde o pôr. Escolhe o Google Drive, o OneDrive ou outra app de armazenamento que tenhas no telemóvel.
 Essa empresa gere o armazenamento, segundo os seus próprios termos e preços. A B² não guarda uma cópia e não consegue abrir o ficheiro. Para o recuperares, toca em Restaurar e escolhe o ficheiro no mesmo lugar.

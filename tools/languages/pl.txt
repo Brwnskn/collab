@@ -742,3 +742,7 @@
 747|Przenieś do sekcji
 748|Nazwa sekcji. Zostaw puste, aby wyjąć czat.
 749|Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my.
+750|Nie można odczytać na tym urządzeniu: {names}.
+751|Bez nich kopia zapasowa nie jest pełna. Zapisać mimo to?
+752|Zapisz bez nich
+753|{ai} nie było gotowe, więc tego nie zrobiono. Żadne inne AI nie zajęło miejsca.

@@ -670,3 +670,7 @@ showAll|Show all|Alle ansehen
 toSection|Move to a section|In einen Abschnitt verschieben
 sectionName|Name of the section. Leave it empty to take the chat out.|Name des Abschnitts. Leer lassen, um den Chat herauszunehmen.
 whyEmail|We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not.|Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir.
+filesLost|These can’t be read on this device: {names}.|Auf diesem Gerät nicht lesbar: {names}.
+partBackup|Without them, the backup is not complete. Save it anyway?|Ohne sie ist das Backup nicht vollständig. Trotzdem speichern?
+saveWithout|Save without them|Ohne sie speichern
+schedNoAi|{ai} was not ready, so this was not done. No other AI took its place.|{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen.

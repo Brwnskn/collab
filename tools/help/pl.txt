@@ -113,6 +113,7 @@ Otwórz menu i dotknij Zaplanowane zadania. W formularzu podajesz, co zrobić, k
 Na Androidzie CollabRater pracuje mniej więcej o wybranej porze, nawet gdy jest zamknięty, i wysyła ci powiadomienie. Na innych urządzeniach aplikacja musi być otwarta. Jeśli była zamknięta, zrobi to, gdy ją otworzysz. Odpowiedź jest w nowym czacie.
 Nie wszystkie aplikacje działają tak samo. Jedne pracują dalej w tle, a inne zatrzymują się, gdy tylko je zamkniesz. Zależy to też od urządzenia.
 Możesz to sprawdzić w ustawieniach telefonu: Aplikacje, a potem CollabRater. Zużycie baterii nie może być ograniczone, a powiadomienia muszą być dozwolone. Telefon musi być włączony i mieć internet. Jeśli twoje klucze są zablokowane hasłem, praca czeka, aż otworzysz aplikację.
+Jeśli wybrane AI nie jest gotowe, na przykład brakuje jego klucza, praca nie zostaje wykonana i aplikacja o tym mówi. Żadne inne AI nie zajmuje miejsca.
 ## Finanse osobiste
 Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.
 ## Dodaj dowolną AI
@@ -431,6 +432,7 @@ Twoje czaty, rozmowy prywatne, boty, dokumenty i klucze zostają na tym urządze
 Zgubionego hasła do kopii nie da się odzyskać. Twoich kluczy AI nie ma w kopii. Rozmowy prywatne, boty i gotowe prace są w niej. Aplikacja przypomina o tym raz dziennie, jeśli jest coś nowego do skopiowania.
 Po każdej rozmowie aplikacja sama robi kopię zapasową i blokuje ją hasłem do kopii. To jeden plik na tym urządzeniu, w Downloads/CollabRater/Backups, a każda nowa kopia zastępuje poprzednią. Gdy brakuje miejsca, zostaje poprzednia. Jeśli stracisz urządzenie, stracisz też ten plik, więc trzymaj kopię także gdzie indziej.
 Ty decydujesz, czy kopia zapasowa potrzebuje hasła: włącz lub wyłącz Blokuj kopie zapasowe hasłem w Ustawieniach. Bez hasła plik może przeczytać każdy, kto go ma. Aplikacja sama zmniejsza to, co zapisuje, jak plik ZIP, i nic się w tym nie zmienia. Kopia zapasowa w twojej chmurze zawsze ma hasło.
+Jeśli zdjęcia lub pliku nie da się już odczytać, aplikacja podaje jego nazwę i pyta, zanim zapisze kopię bez niego. Automatyczna kopia zachowuje wtedy ostatnią pełną.
 ## Kopia we własnej chmurze
 Kopia, która jest tylko na telefonie, przepada razem z telefonem. Otwórz Ustawienia, znajdź Prywatność i dane i dotknij Kopia w mojej chmurze. CollabRater najpierw blokuje plik twoim hasłem. Potem telefon pyta, gdzie go umieścić. Wybierz Google Drive, OneDrive lub inną aplikację do przechowywania, którą masz w telefonie.
 Przechowywaniem zajmuje się ta firma, według własnych warunków i cen. B² nie ma kopii i nie może otworzyć pliku. Aby go odzyskać, dotknij Przywróć i wybierz plik w tym samym miejscu.

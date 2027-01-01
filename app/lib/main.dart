@@ -35,6 +35,7 @@ Future<void> main() async {
   tellVoiceLicenses();
   final table = await TableSize.read();
   if (!table.canRun) return runApp(const TooSmallApp());
+  await _mayOpen();
   final (:session, :workspace, :lock) = await _make(table.seats);
   workspace.onPlan = (next) => unawaited(wakeAt(next));
   // Android wakes the app for something scheduled while it is open in the background.
@@ -46,20 +47,47 @@ Future<void> main() async {
 
 const _away = MethodChannel('collabrater/away');
 
+/// Waits until the copy without a screen has written everything and is gone. Two copies never have the same chats open. See Away.kt.
+Future<void> _mayOpen() async {
+  if (!Platform.isAndroid) return;
+  try {
+    await _away.invokeMethod<void>('mayOpen').timeout(const Duration(seconds: 15));
+  } catch (_) {
+    // Android's side ends the other copy by itself after a while, so nobody waits here for good.
+  }
+}
+
 /// Android starts this without a screen when something scheduled is due and the app is closed. See Away.kt.
 @pragma('vm:entry-point')
 Future<void> whileAway() async {
   WidgetsFlutterBinding.ensureInitialized();
   Map<String, Object?>? said;
+  Workspace? mine;
+  var stop = false;
+  // The user opens the app. Then this copy stops asking, writes what it has and goes.
+  _away.setMethodCallHandler((call) async {
+    if (call.method == 'stop') {
+      stop = true;
+      mine?.cutOff();
+    }
+    return null;
+  });
   try {
     // Nobody looks at the table now, so the most that an Android device can have is enough.
     final (:session, :workspace, :lock) = await _make(4);
+    mine = workspace;
+    if (stop) workspace.cutOff();
     await Future.wait([session.begin(), workspace.open(), if (lock != null) lock.begin()]);
     if (session.account?.email case final who?) await workspace.openFor(who);
     said = await _doDue(session, workspace);
-    await workspace.save();
   } catch (_) {
     // Nothing is lost: it is done the next time the app is open.
+  }
+  try {
+    // Only after this may Android end this copy.
+    await mine?.settle();
+  } catch (_) {
+    // The file from before is still whole, because a new one only takes its place at the end.
   }
   await _away.invokeMethod<void>('done', said);
 }

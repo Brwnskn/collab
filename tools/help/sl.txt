@@ -113,6 +113,7 @@ Odpri meni in tapni Načrtovana opravila. V obrazcu poveš, kaj je treba naredit
 V sistemu Android CollabRater dela približno ob izbranem času, tudi ko je zaprt, in ti pošlje obvestilo. V drugih napravah mora biti aplikacija odprta. Če je bila zaprta, delo opravi, ko jo odpreš. Odgovor je v novem klepetu.
 Vse aplikacije ne delujejo enako. Nekatere delajo naprej v ozadju, druge se ustavijo takoj, ko jih zapreš. Odvisno je tudi od naprave.
 To lahko preveriš v nastavitvah telefona, pod Aplikacije in nato CollabRater. Poraba baterije ne sme biti omejena, obvestila pa morajo biti dovoljena. Telefon mora biti vklopljen in imeti internet. Če so tvoji ključi zaklenjeni z geslom, delo počaka, da odpreš aplikacijo.
+Če izbrani UI ni pripravljen, na primer ker manjka njegov ključ, se delo ne opravi in aplikacija to pove. Noben drug UI ne stopi na njegovo mesto.
 ## Osebne finance
 To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.
 ## Dodaj katero koli UI
@@ -431,6 +432,7 @@ Tvoji klepeti, zasebni pogovori, boti, dokumenti in ključi ostanejo zaklenjeni 
 Izgubljenega gesla varnostne kopije ni mogoče obnoviti. Tvojih ključev UI ni v kopiji. Zasebni pogovori, boti in končano delo so. Aplikacija te enkrat na dan opomni, če je kaj novega za kopiranje.
 Po vsakem pogovoru aplikacija sama naredi varnostno kopijo in jo zaklene z geslom za kopijo. To je ena datoteka v tej napravi, v Downloads/CollabRater/Backups, in vsaka nova zamenja prejšnjo. Če ni dovolj prostora, ostane prejšnja. Če izgubiš napravo, izgubiš tudi to datoteko, zato imej kopijo še drugje.
 Ti odločaš, ali varnostna kopija potrebuje geslo: v Nastavitvah vklopi ali izklopi Zakleni varnostne kopije z geslom. Brez njega lahko datoteko prebere vsak, ki jo ima. Aplikacija sama stisne, kar shrani, kot datoteko ZIP, in nič v njej se ne spremeni. Varnostna kopija v tvojem oblaku ima vedno geslo.
+Če slike ali datoteke ni več mogoče prebrati, jo aplikacija poimenuje in vpraša, preden shrani kopijo brez nje. Samodejna kopija takrat obdrži zadnjo popolno.
 ## Varnostna kopija v tvojem lastnem oblaku
 Kopija, ki je samo v telefonu, se izgubi skupaj s telefonom. Odpri Nastavitve, poišči Zasebnost in podatki in tapni Varnostna kopija v mojem oblaku. CollabRater najprej zaklene datoteko s tvojim geslom. Nato telefon vpraša, kam naj jo shrani. Izberi Google Drive, OneDrive ali drugo aplikacijo za shranjevanje, ki jo imaš v telefonu.
 Shrambo vodi tisto podjetje po svojih pogojih in cenah. B² ne hrani kopije in datoteke ne more odpreti. Če jo želiš vrniti, tapni Obnovi in izberi datoteko na istem mestu.

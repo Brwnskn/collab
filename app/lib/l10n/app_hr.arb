@@ -725,5 +725,9 @@
   "showAll": "Prikaži sve",
   "toSection": "Premjesti u odjeljak",
   "sectionName": "Naziv odjeljka. Ostavi prazno da razgovor izvadiš.",
-  "whyEmail": "Čuvamo tvoju adresu e-pošte. Njome se prijavljuješ i ona povezuje tvoj račun s tvojim planom. Plaćaš preko trgovine aplikacija, pa podatke o kartici ima trgovina, a ne mi."
+  "whyEmail": "Čuvamo tvoju adresu e-pošte. Njome se prijavljuješ i ona povezuje tvoj račun s tvojim planom. Plaćaš preko trgovine aplikacija, pa podatke o kartici ima trgovina, a ne mi.",
+  "filesLost": "Ne može se pročitati na ovom uređaju: {names}.",
+  "partBackup": "Bez njih sigurnosna kopija nije potpuna. Ipak spremiti?",
+  "saveWithout": "Spremi bez njih",
+  "schedNoAi": "{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio."
 }

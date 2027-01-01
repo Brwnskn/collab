@@ -725,5 +725,9 @@
   "showAll": "Rodyti viską",
   "toSection": "Perkelti į skiltį",
   "sectionName": "Skilties pavadinimas. Palik tuščią, kad pokalbį išimtum.",
-  "whyEmail": "Saugome tavo el. pašto adresą. Juo prisijungi, ir jis susieja tavo paskyrą su planu. Moki per programėlių parduotuvę, todėl kortelės duomenis turi parduotuvė, o ne mes."
+  "whyEmail": "Saugome tavo el. pašto adresą. Juo prisijungi, ir jis susieja tavo paskyrą su planu. Moki per programėlių parduotuvę, todėl kortelės duomenis turi parduotuvė, o ne mes.",
+  "filesLost": "Šiame įrenginyje negalima perskaityti: {names}.",
+  "partBackup": "Be jų atsarginė kopija nepilna. Vis tiek išsaugoti?",
+  "saveWithout": "Išsaugoti be jų",
+  "schedNoAi": "{ai} nebuvo pasirengęs, todėl tai nepadaryta. Joks kitas DI neužėmė jo vietos."
 }

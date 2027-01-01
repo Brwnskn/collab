@@ -742,3 +742,7 @@
 747|Perkelti į skiltį
 748|Skilties pavadinimas. Palik tuščią, kad pokalbį išimtum.
 749|Saugome tavo el. pašto adresą. Juo prisijungi, ir jis susieja tavo paskyrą su planu. Moki per programėlių parduotuvę, todėl kortelės duomenis turi parduotuvė, o ne mes.
+750|Šiame įrenginyje negalima perskaityti: {names}.
+751|Be jų atsarginė kopija nepilna. Vis tiek išsaugoti?
+752|Išsaugoti be jų
+753|{ai} nebuvo pasirengęs, todėl tai nepadaryta. Joks kitas DI neužėmė jo vietos.

@@ -332,7 +332,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _conversationOver() async {
     if (await w.backUpItself(replaceBackup) || !mounted) return;
     final t = T.of(context);
-    tell(context, '${t.autoBackup}: ${t.saveFailed}');
+    tell(context, '${t.autoBackup}: ${t.saveFailed} ${w.notBackedUp.isEmpty ? '' : t.filesLost(w.notBackedUp.join(', '))}'.trim());
   }
 
   /// The daily word about backups. It never comes in between: not while talking, writing, waiting or in a crisis.
@@ -910,9 +910,15 @@ class _MainScreenState extends State<MainScreen> {
     if (kind != null && mounted) _openBoard(kind);
   }
 
-  void _use(Attachment file) {
+  Future<void> _use(Attachment file) async {
     // It stays in the memory until it is sent, also when its old chat is deleted meanwhile.
-    unawaited(file.hold());
+    try {
+      await file.hold();
+    } on FileLost {
+      if (mounted) tell(context, T.of(context).filesLost(file.name));
+      return;
+    }
+    if (!mounted) return file.letGo();
     setState(() => _files.add(file));
   }
 
@@ -1452,7 +1458,7 @@ class _MainScreenState extends State<MainScreen> {
   /// The menu shows this many chats. All of them are in the Library.
   static const _newest = 10;
 
-  /// The pinned chats, the user's own sections, and then the newest ones. A search looks through all of them.
+  /// The pinned chats, the user's own sections, the newest ones, and the temporary ones, which the Library does not have. A search looks through all of them.
   List<Widget> _chats(T t, Widget Function(Chat) row) {
     final found = w.search(_search.text);
     if (_search.text.trim().isNotEmpty) return [for (final c in found) row(c)];
@@ -1466,7 +1472,7 @@ class _MainScreenState extends State<MainScreen> {
       ],
       if (sections.isNotEmpty) const Divider(height: 12),
       // The open chat always shows, also when it is an old one.
-      for (final (i, c) in rest.indexed) if (i < _newest || c == w.current) row(c),
+      for (final (i, c) in rest.indexed) if (i < _newest || c == w.current || c.temporary) row(c),
     ];
   }
 
@@ -1546,13 +1552,16 @@ class _MainScreenState extends State<MainScreen> {
     final title = c.title.isEmpty ? 'CollabRater' : c.title;
     final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf);
     final cover = legalCover(context);
+    final files = [for (final m in c.messages) ...m.files];
     final (all, pictures) = await Attachment.open(
-        [for (final m in c.messages) ...m.files],
+        files,
+        without: true,
         () async => (
               zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled, cover: cover),
               zipPictures(c.messages, untitled: t.untitled),
             ));
     if (!mounted) return;
+    final lost = lostWords(t, files);
     Widget choice(BuildContext context, String id, String words) =>
         SimpleDialogOption(key: Key('copy-$id'), onPressed: () => Navigator.pop(context, id), child: Text(words));
     final pick = await showDialog<String>(
@@ -1562,6 +1571,7 @@ class _MainScreenState extends State<MainScreen> {
         if (pictures.isNotEmpty) choice(context, 'pictures', '${t.copyPictures} (${sizeWords(pictures.length)})'),
         choice(context, 'all', t.copyAll),
         Padding(padding: const EdgeInsets.fromLTRB(24, 0, 24, 8), child: Text(t.copySpace(sizeWords(all.length)), key: const Key('copySpace'))),
+        if (lost.isNotEmpty) Padding(padding: const EdgeInsets.fromLTRB(24, 0, 24, 8), child: Text(lost, key: const Key('copyLost'))),
         SimpleDialogOption(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
       ]),
     );
@@ -1988,9 +1998,7 @@ class _MainScreenState extends State<MainScreen> {
                   inked(context, color, Wrap(children: [
                     TextButton.icon(
                       key: const Key('savePicture'),
-                      onPressed: () async {
-                        if (await saveFile(f.name, await f.load(), made: true) && context.mounted) tell(context, savedWords(t));
-                      },
+                      onPressed: () => savePicture(context, f),
                       icon: const Icon(Icons.download, size: 18),
                       label: Text(t.download),
                     ),

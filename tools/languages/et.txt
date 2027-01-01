@@ -742,3 +742,7 @@
 747|Liiguta jaotisse
 748|Jaotise nimi. Jäta tühjaks, et vestlus välja võtta.
 749|Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil.
+750|Selles seadmes ei saa lugeda: {names}.
+751|Ilma nendeta pole varukoopia täielik. Kas salvestada siiski?
+752|Salvesta ilma nendeta
+753|{ai} polnud valmis, seega jäi see tegemata. Ükski teine AI ei asunud asemele.

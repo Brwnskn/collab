@@ -38,7 +38,8 @@ class _PictureOfState extends State<PictureOf> {
     final file = widget.file;
     _bytes = file.here;
     if (_bytes != null) return;
-    file.load().then((bytes) {
+    file.load().catchError((Object _) => Uint8List(0)).then((bytes) {
+      // Nothing to show: the words for a damaged picture stand in its place.
       if (mounted && widget.file.id == file.id) setState(() => _bytes = bytes);
     });
   }

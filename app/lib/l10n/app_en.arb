@@ -1317,5 +1317,23 @@
   "showAll": "Show all",
   "toSection": "Move to a section",
   "sectionName": "Name of the section. Leave it empty to take the chat out.",
-  "whyEmail": "We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not."
+  "whyEmail": "We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not.",
+  "filesLost": "These can’t be read on this device: {names}.",
+  "@filesLost": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "partBackup": "Without them, the backup is not complete. Save it anyway?",
+  "saveWithout": "Save without them",
+  "schedNoAi": "{ai} was not ready, so this was not done. No other AI took its place.",
+  "@schedNoAi": {
+    "placeholders": {
+      "ai": {
+        "type": "String"
+      }
+    }
+  }
 }

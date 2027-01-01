@@ -742,3 +742,7 @@
 747|Mexxi għal taqsima
 748|Isem it-taqsima. Ħallih vojt biex toħroġ iċ-chat.
 749|Inżommu l-indirizz tal-email tiegħek. Bih tidħol, u jorbot il-kont mal-pjan tiegħek. Tħallas mill-ħanut tal-apps, għalhekk id-dettalji tal-karta għandu l-ħanut u mhux aħna.
+750|Ma jistgħux jinqraw fuq dan l-apparat: {names}.
+751|Mingħajrhom il-backup mhux komplut. Issalvah xorta?
+752|Issalva mingħajrhom
+753|{ai} ma kinitx lesta, għalhekk dan ma sarx. L-ebda AI oħra ma ħadet postha.

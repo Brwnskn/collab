@@ -725,5 +725,9 @@
   "showAll": "Zobraziť všetko",
   "toSection": "Presunúť do sekcie",
   "sectionName": "Názov sekcie. Nechaj prázdne, ak chceš čet vybrať von.",
-  "whyEmail": "Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my."
+  "whyEmail": "Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my.",
+  "filesLost": "Na tomto zariadení sa nedá prečítať: {names}.",
+  "partBackup": "Bez nich nie je záloha úplná. Aj tak uložiť?",
+  "saveWithout": "Uložiť bez nich",
+  "schedNoAi": "{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila."
 }

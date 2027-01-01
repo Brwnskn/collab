@@ -725,5 +725,9 @@
   "showAll": "Tümünü göster",
   "toSection": "Bölüme taşı",
   "sectionName": "Bölümün adı. Sohbeti çıkarmak için boş bırak.",
-  "whyEmail": "E-posta adresini saklıyoruz. Onunla oturum açarsın ve hesabını planına bağlar. Uygulama mağazan üzerinden ödersin, bu yüzden kart bilgilerin mağazadadır, bizde değil."
+  "whyEmail": "E-posta adresini saklıyoruz. Onunla oturum açarsın ve hesabını planına bağlar. Uygulama mağazan üzerinden ödersin, bu yüzden kart bilgilerin mağazadadır, bizde değil.",
+  "filesLost": "Bu cihazda okunamıyor: {names}.",
+  "partBackup": "Bunlar olmadan yedek tam değil. Yine de kaydedilsin mi?",
+  "saveWithout": "Bunlar olmadan kaydet",
+  "schedNoAi": "{ai} hazır değildi, bu yüzden bu yapılmadı. Yerine başka bir yapay zekâ geçmedi."
 }

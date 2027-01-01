@@ -760,3 +760,7 @@
 747|Déplacer dans une section
 748|Nom de la section. Laisse vide pour en sortir la discussion.
 749|Nous gardons ton adresse e-mail. Elle te sert à te connecter et relie ton compte à ton forfait. Tu paies par ta boutique d’applications : c’est elle qui a les données de ta carte, pas nous.
+750|Illisibles sur cet appareil : {names}.
+751|Sans eux, la sauvegarde n’est pas complète. L’enregistrer quand même ?
+752|Enregistrer sans eux
+753|{ai} n’était pas prête, donc ce n’est pas fait. Aucune autre IA ne l’a remplacée.

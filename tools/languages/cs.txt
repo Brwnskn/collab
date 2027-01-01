@@ -742,3 +742,7 @@
 747|Přesunout do sekce
 748|Název sekce. Nech prázdné, pokud chceš chat vyjmout.
 749|Uchováváme tvou e-mailovou adresu. Přihlašuješ se s ní a spojuje tvůj účet s tvým tarifem. Platíš přes obchod s aplikacemi, takže údaje o kartě má obchod, ne my.
+750|Na tomto zařízení nelze přečíst: {names}.
+751|Bez nich není záloha úplná. Přesto uložit?
+752|Uložit bez nich
+753|{ai} nebyla připravena, takže se to neudělalo. Žádná jiná AI ji nenahradila.

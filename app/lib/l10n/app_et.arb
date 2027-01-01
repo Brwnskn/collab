@@ -725,5 +725,9 @@
   "showAll": "Näita kõiki",
   "toSection": "Liiguta jaotisse",
   "sectionName": "Jaotise nimi. Jäta tühjaks, et vestlus välja võtta.",
-  "whyEmail": "Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil."
+  "whyEmail": "Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil.",
+  "filesLost": "Selles seadmes ei saa lugeda: {names}.",
+  "partBackup": "Ilma nendeta pole varukoopia täielik. Kas salvestada siiski?",
+  "saveWithout": "Salvesta ilma nendeta",
+  "schedNoAi": "{ai} polnud valmis, seega jäi see tegemata. Ükski teine AI ei asunud asemele."
 }

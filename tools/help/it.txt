@@ -113,6 +113,7 @@ Apri il menu e tocca Attività programmate. Nel modulo indichi cosa fare, quando
 Su Android CollabRater lavora più o meno all’ora scelta, anche quando è chiuso, e ti manda una notifica. Sugli altri dispositivi l’app deve essere aperta. Se era chiusa, fa il lavoro quando la apri. La risposta è in una nuova chat.
 Non tutte le app funzionano allo stesso modo. Alcune continuano a lavorare in background, altre si fermano appena le chiudi. Dipende anche dal dispositivo.
 Puoi controllarlo nelle impostazioni del telefono, in App e poi CollabRater. L’uso della batteria non deve essere limitato e le notifiche devono essere consentite. Il telefono deve essere acceso e avere Internet. Se hai bloccato le chiavi con una password, il lavoro aspetta che tu apra l’app.
+Se l’IA scelta non è pronta, per esempio perché manca la sua chiave, il lavoro non viene fatto e l’app lo dice. Nessun’altra IA prende il suo posto.
 ## Finanze personali
 Lo vedi solo tu. Resta su questo dispositivo e nessuna IA lo legge.
 ## Aggiungi qualsiasi IA
@@ -431,6 +432,7 @@ Le tue chat, le conversazioni private, i bot, i documenti e le chiavi restano su
 Una password di backup persa non si può recuperare. Le tue chiavi di IA non sono nel backup. Le conversazioni private, i bot e i lavori finiti sì. L’app te lo ricorda una volta al giorno, se c’è qualcosa di nuovo da salvare.
 Dopo ogni conversazione l’app fa da sola un backup e lo blocca con la password del backup. È un solo file su questo dispositivo, in Downloads/CollabRater/Backups, e ogni nuovo backup sostituisce il precedente. Se non c’è abbastanza spazio, resta il precedente. Se perdi il dispositivo, perdi anche questo file, quindi tieni una copia altrove.
 Decidi tu se un backup ha bisogno di una password: attiva o disattiva Blocca i backup con una password nelle Impostazioni. Senza, chiunque abbia il file può leggerlo. L’app comprime da sola ciò che salva, come un file ZIP, e nulla al suo interno cambia. Un backup sul tuo cloud ha sempre una password.
+Se un’immagine o un file non si può più leggere, l’app lo nomina e chiede prima di salvare un backup senza di esso. Il backup automatico conserva allora l’ultimo completo.
 ## Backup nel tuo spazio cloud
 Un backup che si trova solo sul tuo telefono va perso insieme al telefono. Apri Impostazioni, cerca Privacy e dati e tocca Copia di sicurezza nel mio cloud. CollabRater blocca prima il file con la tua password. Poi il telefono chiede dove metterlo. Scegli Google Drive, OneDrive o un’altra app di archiviazione che hai sul telefono.
 Quell’azienda gestisce l’archiviazione, secondo le proprie condizioni e i propri prezzi. B² non ne conserva una copia e non può aprire il file. Per recuperarlo, tocca Ripristina e scegli il file nello stesso posto.
