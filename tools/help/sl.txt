@@ -394,7 +394,7 @@ Odpri Projekti in tapni Nov projekt. Projekt vsebuje klepete, dokumente in datot
 ## Kaj dobiš z brezplačnim paketom
 Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje.
 ## Ko ti zmanjka sporočil ali časa
-Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in ko ostane ena ura ali manj. Ko se eno od tega porabi, okvir pove, katero. Sporočila se začnejo znova naslednji dan, čas pa v ponedeljek. Teh 20 sporočil se šteje samo za omejene brezplačne UI. Plačljivi paket nima nobene od teh omejitev.
+Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in ko ostane ena ura ali manj. Ko se eno od tega porabi, okvir pove, katero. Sporočila se začnejo znova naslednji dan, čas pa v ponedeljek. Šteje vsako sporočilo, ki ga pošlješ, tudi z lastnim ključem. Plačljivi paket nima nobene od teh omejitev.
 ## Kako se šteje aktivni čas
 Čas se šteje, medtem ko klepetaš, enkrat za vse. Ura s tridesetimi boti je še vedno ena ura. Ustavi se, ko se 10 minut nič ne zgodi. Stare klepete in načrte lahko vedno bereš, tudi ko so ure porabljene.
 ## Kaj dobiš s plačljivim paketom

@@ -1597,6 +1597,8 @@ void main() {
       expect(groq['key'], 'Bearer groq-key');
       expect(sent.firstWhere((s) => s['host'] == 'api.mistral.ai')['path'], '/v1/chat/completions');
       expect(w.usage.messages, greaterThan(0), reason: 'LIST-26: every message of the free plan counts');
+      // F154: Help says the same as the count does.
+      expect([for (final s in helpWords['en']!) for (final t in s.topics) t.text].join('\n'), allOf(contains('Every message you send counts, with your own key too.'), isNot(contains('count only for the limited free AIs'))));
     });
 
     test('when one free key is used up, another AI does the safety check', () async {

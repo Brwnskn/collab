@@ -394,7 +394,7 @@ Ak chceš presunúť čet, ťukni na tri bodky vedľa neho a potom na Presunúť
 ## Čo ti dáva bezplatný program
 Máš 10 hodín aktívneho času týždenne, na svojich vlastných kľúčoch. Čas sa počíta aj vtedy, keď pre teba pracuje tím botov. Môžeš ho využiť naraz alebo asi 1 hodinu a 26 minút denne. Keď dôjde, čet sa zastaví do pondelka. Zostávajúce správy a čas sú v jednom rámčeku, každé na svojom riadku. Oboje pri používaní ubúda.
 ## Keď dôjdu správy alebo čas
-Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo menej a keď zostáva hodina alebo menej. Keď sa jedno z toho vyčerpá, rámček povie ktoré. Správy sa začnú znova na ďalší deň a čas sa začne znova v pondelok. Tých 20 správ sa počíta iba pri obmedzených bezplatných AI. Platený program nemá ani jeden z týchto limitov.
+Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo menej a keď zostáva hodina alebo menej. Keď sa jedno z toho vyčerpá, rámček povie ktoré. Správy sa začnú znova na ďalší deň a čas sa začne znova v pondelok. Počíta sa každá správa, ktorú pošleš, aj s vlastným kľúčom. Platený program nemá ani jeden z týchto limitov.
 ## Ako sa počíta aktívny čas
 Čas sa počíta, keď četuješ, raz za všetko. Hodina s tridsiatimi botmi je stále jedna hodina. Zastaví sa, keď sa 10 minút nič nedeje. Čítať staré čety a plány môžeš vždy, aj keď hodiny došli.
 ## Čo ti dáva platený program

@@ -394,7 +394,7 @@ Siirrä keskustelu napauttamalla sen vieressä olevia kolmea pistettä ja sitten
 ## Mitä ilmainen tilaus sisältää
 Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana.
 ## Kun viestit tai aika loppuvat
-Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai vähemmän ja kun jäljellä on tunti tai vähemmän. Kun jompikumpi loppuu, ruutu kertoo kumpi. Viestit alkavat alusta seuraavana päivänä ja aika maanantaina. Nuo 20 viestiä lasketaan vain rajoitetuilla ilmaisilla tekoälyillä. Maksullisessa tilauksessa ei ole kumpaakaan rajaa.
+Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai vähemmän ja kun jäljellä on tunti tai vähemmän. Kun jompikumpi loppuu, ruutu kertoo kumpi. Viestit alkavat alusta seuraavana päivänä ja aika maanantaina. Jokainen lähettämäsi viesti lasketaan, myös omalla avaimella. Maksullisessa tilauksessa ei ole kumpaakaan rajaa.
 ## Miten aktiivinen aika lasketaan
 Aika kuluu, kun keskustelet, kerran kaikkien osalta. Tunti kolmenkymmenen botin kanssa on silti yksi tunti. Se pysähtyy, kun 10 minuuttiin ei tapahdu mitään. Voit aina lukea vanhoja keskusteluja ja suunnitelmia, vaikka tunnit olisivat loppu.
 ## Mitä maksullinen tilaus sisältää

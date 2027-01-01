@@ -394,7 +394,7 @@ Chceš-li přesunout chat, klepni na tři tečky vedle něj a pak na Přesunout 
 ## Co ti dává tarif zdarma
 Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá.
 ## Když dojdou zprávy nebo čas
-Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně a když zbývá hodina nebo méně. Když se jedno z toho vyčerpá, rámeček řekne které. Zprávy začnou znovu další den a čas začne znovu v pondělí. Těch 20 zpráv se počítá jen u omezených AI zdarma. Placený tarif nemá ani jeden z těchto limitů.
+Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně a když zbývá hodina nebo méně. Když se jedno z toho vyčerpá, rámeček řekne které. Zprávy začnou znovu další den a čas začne znovu v pondělí. Počítá se každá zpráva, kterou pošleš, i s vlastním klíčem. Placený tarif nemá ani jeden z těchto limitů.
 ## Jak se počítá aktivní čas
 Čas se počítá, když chatuješ, jednou za všechno. Hodina se třiceti boty je pořád jedna hodina. Zastaví se, když se 10 minut nic neděje. Číst staré chaty a plány můžeš vždy, i když hodiny došly.
 ## Co ti dává placený tarif

@@ -57,7 +57,7 @@ Cause, files and proof for each number: FAILURE_PROOF.md. Status words: FIXED (p
 | F49 | Answers are spoken by Google's voice on most Android devices | WRITTEN. The user's Mistral key speaks, in 9 languages. The device's voice does the other 24, and speaks without a Mistral key. Not tried for real. |
 | F50 | CollabRater has no voice engine that needs no other company | OPEN. |
 | F46 | Sign-up feels long | CODE WRITTEN, NOT RUN IN THE APP, Dec 31, 2026. 12 pages before the first chat became 7. Tests written, not run in the app yet. |
-| F47 | New AIs have no faces | OPEN. |
+| F47 | New AIs have no faces | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
 | F48 | Account, emails and payment in the test copy are practice | OPEN. Needs the real server, an email service and store accounts. |
 
 Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server tests, the Android and Windows code compile. The Mac run is waiting for a machine. F35 to F42 and F49 still need a try with real keys, a real microphone and Carl's eyes.
@@ -65,19 +65,19 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 ## Left over from the Dec 28 audit, which were only in the handover list until now
 | ID | What | Status |
 | --- | --- | --- |
-| F51 | The app says "20 messages left", but messages on the user's own key are not counted | OPEN. Needs Carl's choice. |
-| F52 | Someone else who signs in on the same device can see the chats kept on it | OPEN. |
+| F51 | The app says "20 messages left", but messages on the user's own key are not counted | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
+| F52 | Someone else who signs in on the same device can see the chats kept on it | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
 | F53 | A paid table stops at 8 AIs. Carl said as many as they wish | OPEN. |
-| F54 | The iPhone, iPad and Mac icon and the website are still in the old green | OPEN. |
-| F55 | The website has no links to the terms and privacy pages | OPEN. |
-| F56 | The safety notice says a person may review messages. Nobody can, because they are not kept | OPEN. |
-| F57 | Someone blocked or waiting can't delete their own account | OPEN. |
+| F54 | The iPhone, iPad and Mac icon and the website are still in the old green | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
+| F55 | The website has no links to the terms and privacy pages | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
+| F56 | The safety notice says a person may review messages. Nobody can, because they are not kept | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
+| F57 | Someone blocked or waiting can't delete their own account | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
 | F58 | A changed copy of the app could skip the safety check | OPEN. |
 | F59 | The $2 charge that unblocks an account is not connected | OPEN. Carl made it $2 on Dec 31 (it was 50 cents). During the tests a blocked tester stays blocked. |
-| F60 | Files from earlier messages are not sent again to the AIs later | OPEN. |
-| F61 | Very long chats redraw completely and may get slow | OPEN. |
+| F60 | Files from earlier messages are not sent again to the AIs later | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
+| F61 | Very long chats redraw completely and may get slow | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
 | F62 | The versions of the building parts are not pinned, so two builds can differ | OPEN. |
-| F63 | Scheduled items, personal finances and GIFs are missing | OPEN. |
+| F63 | Scheduled items, personal finances and GIFs are missing | WRITTEN, and a test passed. The line still said OPEN until Dec 31, 2026. Which version the test ran on: FAILURE_PROOF.md. |
 | F64 | Four of the records ChatGPT's plan asked for were never made: test results, changelog, release checklist, known limitations | FIXED Dec 29, 2026. They are in records/. |
 | F65 | The plan asked for steps to repeat, cause, files and test output for every failure. Most entries here have only a short proof | WRITTEN Dec 31, 2026 for all 125: records/FAILURE_PROOF.md. The first checker (Claude's mistake) wrote "run" beside a server test without looking at its result; ChatGPT showed it with a broken test. Now tools/check_proof.py runs the server tests and checks itself, and takes the app's results from the log of the last run, tied to the code that was tested. tools/test_check_proof.py breaks things on purpose: 20 of 20 noticed. ChatGPT's second check found two more: the reader of the log could count a test that never ended as passed, and native files, `pubspec.yaml` and `package-lock.json` were not in the fingerprint. Both corrected. |
 
@@ -193,6 +193,7 @@ WRITTEN means the code is there. The next check decides.
 | F151 | A device with one processor core was given three places, and the app opened there. Found by ChatGPT | The number was raised to three in place of being refused, and only the memory decided whether the app can run | WRITTEN, NOT RUN: memory and processor both decide. What can't seat three can't run the app, as Carl decided. The message and Help name both, in 33 languages. |
 | F152 | A saved key for Bielik or Jamba would have kept them at the table after they were taken out. Found by ChatGPT | They were only taken out of the list | WRITTEN, NOT RUN: their keys are dropped when the work is opened or the keys are unlocked, and they leave old chats and chats from a backup. What they said stays. |
 | F153 | The plans page in the app and on the website still said 3 AIs free and no end when paid, after Carl had ended that. Found by Claude, reading the whole draft line by line. ChatGPT had passed over it too | The numbers were written in the page itself, and nobody looked there when the limit changed | WRITTEN, NOT RUN: the app shows this device's own number for both plans, and the website no longer compares it. |
+| F154 | Help said that the 20 messages a day count only for the limited free AIs. The app counts every message, with the user's own key too | F51 changed the count and nobody changed this line of Help. Claude told Carl the same wrong thing | WRITTEN, NOT RUN: the line is right in all 33 languages. The limits and the count did not change. A test looks at the line. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

@@ -393,7 +393,7 @@ Pour déplacer une discussion, touche les trois points à côté, puis Déplacer
 ## Ce que donne le forfait gratuit
 Tu as 10 heures de temps actif par semaine, avec tes propres clés. Le temps compte aussi pendant qu’une équipe de bots travaille pour toi. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi. Les messages et le temps qui te restent s’affichent dans un même cadre, chacun sur sa ligne. Les deux diminuent quand tu les utilises.
 ## Quand les messages ou le temps sont épuisés
-Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moins, et quand il reste une heure ou moins. Quand l’un des deux est épuisé, le cadre dit lequel. Les messages reviennent le lendemain, et le temps le lundi. Les 20 messages comptent seulement pour les IA gratuites limitées. Le forfait payant n’a aucune de ces deux limites.
+Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moins, et quand il reste une heure ou moins. Quand l’un des deux est épuisé, le cadre dit lequel. Les messages reviennent le lendemain, et le temps le lundi. Chaque message que tu envoies compte, même avec ta propre clé. Le forfait payant n’a aucune de ces deux limites.
 ## Comment le temps actif est compté
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant

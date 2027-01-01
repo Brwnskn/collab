@@ -151,3 +151,4 @@ F150|Build the Android copy with every voice inside.|No Android build had been r
 F151|Open the app on a device with one processor core.|The rule was only tried with 4 and more cores.|app/lib/table_size.dart|a:LIST-28 the device decides how many AIs fit at the table, and the plan does not|
 F152|Open old work with a key for Bielik in it.|Nobody thought of keys that were already saved.|app/lib/workspace.dart, app/lib/ai.dart|a:a key and a seat of an AI that was taken out do not come back with old work|
 F153|Open Plans and look at the line about AIs at the table.|No test looked at that line.|app/lib/panels.dart, server/public/index.html|a:the plans page picks nothing for you, says nothing of ads, and paying opens the plan|
+F154|Open Help and read the part about the free limits.|Nobody read Help again after F51.|tools/help, app/test/widget_test.dart|a:free AIs answer on the user\'s own key, and nothing answers without one|

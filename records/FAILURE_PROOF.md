@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-153 failures:
+154 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
-- 62 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 63 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
 - 36 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 23 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files 4a13a1f3a0f7dbc0.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are d36d021f2ee82830, so the app has changed since.
+Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files ff24d51573413571.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 6c571844c77f9f74, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1276,4 +1276,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Files:** app/lib/panels.dart, server/public/index.html
 - **Test results:**
   - “the plans page picks nothing for you, says nothing of ads, and paying opens the plan” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F154: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Open Help and read the part about the free limits.
+- **Cause:** Nobody read Help again after F51.
+- **Files:** tools/help, app/test/widget_test.dart
+- **Test results:**
+  - “free AIs answer on the user\'s own key, and nothing answers without one” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.

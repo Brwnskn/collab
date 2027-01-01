@@ -394,7 +394,7 @@ Da premjestiš razgovor, dodirni tri točke pokraj njega, a zatim Premjesti u pr
 ## Što dobivaš besplatnim paketom
 Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš.
 ## Kad ponestane poruka ili vremena
-Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i kad preostane sat ili manje. Kad se jedno od toga potroši, okvir kaže koje. Poruke kreću ispočetka sljedeći dan, a vrijeme u ponedjeljak. Tih 20 poruka broji se samo za ograničene besplatne AI. Plaćeni paket nema nijedno od tih ograničenja.
+Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i kad preostane sat ili manje. Kad se jedno od toga potroši, okvir kaže koje. Poruke kreću ispočetka sljedeći dan, a vrijeme u ponedjeljak. Broji se svaka poruka koju pošalješ, i s vlastitim ključem. Plaćeni paket nema nijedno od tih ograničenja.
 ## Kako se broji aktivno vrijeme
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom

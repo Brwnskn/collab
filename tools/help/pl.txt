@@ -394,7 +394,7 @@ Aby przenieść czat, dotknij trzech kropek obok niego, a potem Przenieś do pro
 ## Co daje darmowy plan
 Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania.
 ## Gdy kończą się wiadomości lub czas
-Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mniej oraz gdy zostanie godzina lub mniej. Gdy jedno z nich się skończy, pole mówi, które. Wiadomości zaczynają się od nowa następnego dnia, a czas od nowa w poniedziałek. 20 wiadomości liczy się tylko dla ograniczonych darmowych AI. Płatny plan nie ma żadnego z tych limitów.
+Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mniej oraz gdy zostanie godzina lub mniej. Gdy jedno z nich się skończy, pole mówi, które. Wiadomości zaczynają się od nowa następnego dnia, a czas od nowa w poniedziałek. Liczy się każda wysłana wiadomość, także z własnym kluczem. Płatny plan nie ma żadnego z tych limitów.
 ## Jak liczony jest aktywny czas
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan

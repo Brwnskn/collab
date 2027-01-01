@@ -394,7 +394,7 @@ Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projekt
 ## Ką suteikia nemokamas planas
 Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja.
 ## Kai baigiasi žinutės arba laikas
-Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir kai lieka valanda ar mažiau. Kai vienas iš jų baigiasi, langelis pasako, kuris. Žinutės prasideda iš naujo kitą dieną, laikas pirmadienį. Tos 20 žinučių skaičiuojamos tik ribotiems nemokamiems DI. Mokamame plane nėra nė vienos iš šių ribų.
+Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir kai lieka valanda ar mažiau. Kai vienas iš jų baigiasi, langelis pasako, kuris. Žinutės prasideda iš naujo kitą dieną, laikas pirmadienį. Skaičiuojama kiekviena tavo išsiųsta žinutė, ir su savo raktu. Mokamame plane nėra nė vienos iš šių ribų.
 ## Kaip skaičiuojamas aktyvus laikas
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
