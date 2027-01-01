@@ -27,9 +27,10 @@ enum TesterStep { loading, locked, ended, open }
 /// The code is signed, and the app only holds the half of the key that checks it, so nobody can make
 /// a code from the app itself. Passed on to another phone, the copy shows another number and stays shut.
 class TesterLock extends ChangeNotifier {
-  TesterLock(this._store, {this.publicKey = testerKey, this.ends = '', Future<String> Function()? deviceId, DateTime Function()? clock})
+  TesterLock(this._store, {this.publicKey = testerKey, this.ends = '', Future<String> Function()? deviceId, DateTime Function()? clock, Duration Function()? elapsed})
       : _deviceId = deviceId ?? phoneId,
-        _clock = clock ?? DateTime.now;
+        _clock = clock ?? DateTime.now,
+        _elapsed = elapsed ?? (() { final watch = Stopwatch()..start(); return () => watch.elapsed; })();
   final Store _store;
   final String publicKey;
 
@@ -38,6 +39,20 @@ class TesterLock extends ChangeNotifier {
   bool get byDay => ends.isNotEmpty;
   final Future<String> Function() _deviceId;
   final DateTime Function() _clock;
+
+  /// How long the app has been running. Nobody can turn this one back. On Android it stands still while the device sleeps, so after that the internet is asked again.
+  final Duration Function() _elapsed;
+  Duration? _realAt, _verifiedAt;
+  static const _refreshAfter = Duration(minutes: 10);
+
+  /// The clocks of two companies may differ by this much. An older time than that is no answer.
+  static const _apart = Duration(minutes: 5);
+
+  /// The time from the internet, and it goes on by itself whatever the device's clock says.
+  DateTime? get _advancedReal => _real?.add(_elapsed() - _realAt!);
+
+  /// True while the internet has said the time in the last ten minutes.
+  bool get _fresh => _verifiedAt != null && _elapsed() - _verifiedAt! < _refreshAfter;
 
   TesterStep step = TesterStep.loading;
   String number = '';
@@ -53,7 +68,7 @@ class TesterLock extends ChangeNotifier {
   DateTime? get _stops => lastDay == null ? null : DateTime(lastDay!.year, lastDay!.month, lastDay!.day + 1);
 
   /// Turning the device's clock back does not win more days.
-  DateTime get _now => [_clock(), for (final t in [_seen, _real]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
+  DateTime get _now => [_clock(), for (final t in [_seen, _advancedReal]) if (t != null) t].reduce((a, b) => a.isAfter(b) ? a : b);
 
   /// An address that the user typed in. Its clock may be wrong, and that must not end a copy. main.dart knows them.
   bool Function(String host) ownHost = (_) => false;
@@ -80,7 +95,13 @@ class TesterLock extends ChangeNotifier {
     if (date == null || ownHost(host)) return;
     try {
       final at = HttpDate.parse(date).toLocal();
-      if (_real?.isBefore(at) ?? true) _real = at;
+      final previous = _advancedReal;
+      if (previous != null && at.isBefore(previous.subtract(_apart))) return;
+      if (previous == null || at.isAfter(previous)) {
+        _real = at;
+        _realAt = _elapsed();
+      }
+      _verifiedAt = _elapsed();
       unawaited(_keep());
     } catch (_) {
       // Not a date.
@@ -90,28 +111,40 @@ class TesterLock extends ChangeNotifier {
   /// Asked for the time when the company's own address doesn't say it, and for an AI on the user's own computer. The app asks this one about links too.
   static const _clockAt = 'family.cloudflare-dns.com';
 
-  /// Before the first question after the app was opened, the internet is asked for the time. Nothing is sent with it: no key, no question.
+  /// Before the first question after the app was opened, and when nobody has said the time for ten minutes, the internet is asked for it. Nothing is sent with it: no key, no question.
   /// So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
   Future<void>? _first;
   Future<void> _tellTime(Uri to, http.Client by) => _first ??= () async {
-        await null; // So that a failure below is never written down before this is.
-        for (final host in [if (to.scheme == 'https' && !ownHost(to.host)) to.host, _clockAt]) {
-          try {
-            final answer = await by.head(Uri(scheme: 'https', host: host, path: '/')).timeout(const Duration(seconds: 10));
-            heard(answer.headers['date'], host: host);
-          } catch (_) {
-            // This one can't be reached. Perhaps the next one can.
+        await null; // So that the end below never comes before this is written down.
+        try {
+          for (final host in [if (to.scheme == 'https' && !ownHost(to.host)) to.host, _clockAt]) {
+            if (ownHost(host)) continue;
+            try {
+              final request = http.Request('HEAD', Uri(scheme: 'https', host: host, path: '/'))
+                ..followRedirects = false;
+              final answer = await by.send(request).timeout(const Duration(seconds: 10));
+              await answer.stream.drain<void>().timeout(const Duration(seconds: 10));
+              // An address that only points to another one says its own time all the same. [_clockAt] is one of those.
+              heard(answer.headers['date'], host: host);
+            } catch (_) {
+              // This one can't be reached. Perhaps the next one can.
+            }
+            if (_fresh) break;
           }
-          if (_real != null) break;
+        } finally {
+          _first = null; // The next time it is asked anew.
         }
-        if (_real == null) _first = null; // Nobody has said the time yet, so the next question asks again.
       }();
 
   /// What everything that goes to an AI goes through in a test copy.
   http.Client client([http.Client? inner]) => _TesterClient(this, inner ?? http.Client());
 
   /// Looks again, for example when the app comes back to the front.
-  Future<void> look() => _check(null, same: true);
+  Future<void> look() {
+    // The device may have slept, and then nobody knows for how long.
+    _verifiedAt = null;
+    return _check(null, same: true);
+  }
 
   static Future<String> numberFor(String id) async {
     const letters = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'; // none that look alike
@@ -195,11 +228,11 @@ class _TesterClient extends http.BaseClient {
   @override
   Future<http.StreamedResponse> send(http.BaseRequest request) async {
     if (!_lock.mayAsk) throw const AiProblem('test_ended');
-    if (_lock._real == null) {
+    if (!_lock._fresh) {
       await _lock._tellTime(request.url, _inner);
       if (!_lock.mayAsk) throw const AiProblem('test_ended');
-      // As long as nobody has said what day it is, nothing goes out, whatever the reason.
-      if (_lock._real == null) throw const AiProblem('offline');
+      // As long as nobody says what day it is, nothing goes out, whatever the reason.
+      if (!_lock._fresh) throw const AiProblem('offline');
     }
     final answer = await _inner.send(request);
     // A computer in the same home may have a wrong clock.

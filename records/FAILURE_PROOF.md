@@ -9,7 +9,7 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 83 of 83 passed, run by this program on Dec 31, 2026, server files 11d1a8b0ec01bc8c.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 9ec2accdb5589dcc, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 1fa1148a9cb0070b, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1310,4 +1310,8 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “a test copy sends nothing as long as nobody has said what day it is” in `app/test/widget_test.dart`: NOT RUN YET
   - “a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet” in `app/test/widget_test.dart`: NOT RUN YET
+  - “tester expiry advances despite wall clock rollback” in `app/test/widget_test.dart`: NOT RUN YET
+  - “tester refresh fails closed and rejects stale dates” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the time counts from an address that points elsewhere, and a company whose clock is a little fast locks nobody out” in `app/test/widget_test.dart`: NOT RUN YET
+  - “after the device has slept, the internet is asked for the time before anything goes out” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** A new run of the app’s tests.

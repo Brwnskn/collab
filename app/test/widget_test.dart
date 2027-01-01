@@ -1461,6 +1461,105 @@ void main() {
       expect((asked, late.step), (1, TesterStep.ended));
     });
 
+    test('tester expiry advances despite wall clock rollback', () async {
+      var wall = DateTime(2027, 3, 1, 23, 59);
+      var elapsed = Duration.zero;
+      final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => wall, elapsed: () => elapsed);
+      await l.begin();
+      addTearDown(l.dispose);
+      var asked = 0;
+      final client = l.client(MockClient((r) async {
+        if (r.method != 'HEAD') asked++;
+        return http.Response('', 200, headers: {'date': HttpDate.format(DateTime(2027, 3, 1, 23, 59))});
+      }));
+      addTearDown(client.close);
+      final ai = Uri.parse('https://ai.test/');
+      await client.get(ai);
+      wall = DateTime(2027, 1, 1);
+      elapsed = const Duration(minutes: 2);
+      await expectLater(client.get(ai), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'test_ended')));
+      expect(asked, 1);
+    });
+
+    test('tester refresh fails closed and rejects stale dates', () async {
+      final day = DateTime(2027, 1, 5);
+      var elapsed = Duration.zero;
+      final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => day, elapsed: () => elapsed);
+      await l.begin();
+      addTearDown(l.dispose);
+      var asked = 0;
+      var date = HttpDate.format(day);
+      final client = l.client(MockClient((r) async {
+        if (r.method != 'HEAD') asked++;
+        return http.Response('', 200, headers: {if (date.isNotEmpty) 'date': date});
+      }));
+      addTearDown(client.close);
+      final ai = Uri.parse('https://ai.test/');
+      await client.get(ai);
+      elapsed = const Duration(minutes: 11);
+      final offline = throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'offline'));
+      await expectLater(client.get(ai), offline);
+      date = '';
+      await expectLater(client.get(ai), offline);
+      expect(asked, 1);
+      date = HttpDate.format(day.add(elapsed));
+      await client.get(ai);
+      expect(asked, 2);
+    });
+
+    test('the time counts from an address that points elsewhere, and a company whose clock is a little fast locks nobody out', () async {
+      final day = DateTime(2027, 1, 5);
+      var elapsed = Duration.zero, asked = 0;
+      final heads = <String>[];
+      final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => day, elapsed: () => elapsed)..ownHost = (h) => h == 'mine.test';
+      await l.begin();
+      addTearDown(l.dispose);
+      final client = l.client(MockClient((r) async {
+        r.method == 'HEAD' ? heads.add(r.url.host) : asked++;
+        final clock = r.url.host.contains('cloudflare');
+        // The second address really answers like this (looked at on Dec 31, 2026).
+        return http.Response('', clock ? 302 : 200, headers: {
+          if (clock) 'location': 'https://elsewhere.test/family/',
+          'date': HttpDate.format(day.add(elapsed).add(r.url.host == 'fast.test' ? const Duration(minutes: 2) : Duration.zero)),
+        });
+      }));
+      addTearDown(client.close);
+      // An AI on the user's own computer has only the second address to ask.
+      await client.get(Uri.parse('http://192.168.1.5/'));
+      expect((asked, heads), (1, ['family.cloudflare-dns.com']), reason: 'it goes nowhere else');
+      await client.get(Uri.parse('https://fast.test/'));
+      elapsed = const Duration(minutes: 11);
+      await client.get(Uri.parse('https://right.test/'));
+      expect((asked, heads.last), (3, 'right.test'));
+      // Every answer with a good time counts, so in a talk nobody waits for this again.
+      elapsed = const Duration(minutes: 20);
+      await client.get(Uri.parse('https://right.test/'));
+      elapsed = const Duration(minutes: 29);
+      await client.get(Uri.parse('https://right.test/'));
+      expect((asked, heads), (5, hasLength(2)));
+    });
+
+    test('after the device has slept, the internet is asked for the time before anything goes out', () async {
+      var wall = DateTime(2027, 3, 1, 22), real = DateTime(2027, 3, 1, 22), asked = 0;
+      final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => wall, elapsed: () => Duration.zero);
+      await l.begin();
+      addTearDown(l.dispose);
+      final client = l.client(MockClient((r) async {
+        if (r.method != 'HEAD') asked++;
+        return http.Response('', 200, headers: {'date': HttpDate.format(real)});
+      }));
+      addTearDown(client.close);
+      final ai = Uri.parse('https://ai.test/');
+      await client.get(ai);
+      // Six hours later. The app's own count stood still, and the clock was turned back.
+      real = DateTime(2027, 3, 2, 4);
+      wall = DateTime(2027, 1, 1);
+      await l.look();
+      expect(l.step, TesterStep.open, reason: 'nobody has told it yet');
+      await expectLater(client.get(ai), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'test_ended')));
+      expect((asked, l.step), (1, TesterStep.ended));
+    });
+
     testWidgets('somebody who is signed out signs in after the end and can still save the work', (tester) async {
       final world = await open(tester, signIn: true);
       await say(tester, world, 'Look at my shop');
