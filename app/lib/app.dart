@@ -651,7 +651,7 @@ class _Logo extends StatelessWidget {
       );
 }
 
-/// On a device with too little memory for three AIs. Carl, Dec 31, 2026: then the software can't be loaded.
+/// On a device whose memory or processor can't take three AIs. Carl, Dec 31, 2026: then the software can't be loaded.
 class TooSmallApp extends StatelessWidget {
   const TooSmallApp({super.key});
 

@@ -49,7 +49,7 @@ Your assignment, point by point:
 3.9 A store that is down takes nothing away from a buyer.
 3.10 Google is told that a purchase arrived only after it is saved. (Google gives the money back after 3 days otherwise.)
 3.11 Microsoft's key runs out, so it is renewed early.
-3.12 Prices unchanged: $2.50 a month, India $1.50, South America $1.00. The app shows the store's own price when it has one.
+3.12 Prices (since Dec 31, 2026: $5 a month in place of $2.50): $2.50 a month, India $1.50, South America $1.00. The app shows the store's own price when it has one.
 Server files changed: stores.js (new), app.js, worker.js, config.js, schema.sql (columns proof and checked_at), wrangler.toml (the list of settings, a job every hour at :07).
 New server addresses: POST /v1/billing/store-start, /v1/billing/google-news, /v1/billing/apple-news. Changed: /v1/billing/store.
 App files: pay.dart (new), api.dart, main.dart, panels.dart, screen.dart, session.dart, device.dart.
@@ -131,7 +131,7 @@ Building
 =====================================================================
 8. ALREADY BUILT BEFORE TODAY'S AUDIT. DON'T BUILD AGAIN
 =====================================================================
-- The Round Table: user in the center, AIs around, a lead AI, up to 3 AIs free and 8 paid, a color and face for each.
+- The Round Table: user in the center, AIs around, a lead AI, up to 3 AIs free and 8 paid (since Dec 31, 2026 the device decides, the same on both plans), a color and face for each.
 - One screen at a time on small screens. Open and close on windows.
 - Group chat, asking one AI, private talk with one AI, extra rounds, shared plan with a yes for every change.
 - Bots, teams, dispatcher and false-information filter.
@@ -153,7 +153,7 @@ Building
 - Not wanted: answer again, thumbs up and down, chat archive, search inside a chat, CollabRater's own voice, showing chats inside the AI companies' own apps.
 - B² keeps no user files, chats or backups.
 - No card at sign-up. The app always asks before it replaces an AI.
-- Free: 10 hours a week, 20 messages a day. Paid: $2.50 (India $1.50, South America $1.00).
+- Free: 10 hours a week, 20 messages a day. Paid: $5 since Dec 31, 2026, before that $2.50 (India $1.50, South America $1.00).
 - Android 9 and newer. iPhones from 2018. Ubuntu 22.04 and newer. Fire tablets later.
 - The name is CollabRater, with a capital C and a capital R. The address in the Legal notice stays.
 - The page that makes tester codes stays private with Carl. The store signing key never goes into the project or a chat.

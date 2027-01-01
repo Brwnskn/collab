@@ -607,7 +607,8 @@ class _UpgradeState extends State<_Upgrade> {
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
-          row(t.rowSeats, '3', '∞'),
+          // The same on both plans: the device decides, not the money.
+          row(t.rowSeats, '${widget.w.seatLimit}', '${widget.w.seatLimit}'),
           row(t.rowKeys, t.yes, t.yes),
           row(t.rowTime, t.freeHours, t.noTimeLimit),
           row(t.rowMessages, t.freeMessages, t.noMessageCap),

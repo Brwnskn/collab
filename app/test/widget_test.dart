@@ -758,6 +758,8 @@ void main() {
       expect(find.textContaining(RegExp(r'\bads?\b', caseSensitive: false)), findsNothing);
       expect(tester.widget<FilledButton>(find.byKey(const Key('pay'))).onPressed, isNull);
       expect(find.textContaining('not the AI models'), findsOneWidget);
+      expect(find.text('∞'), findsNothing, reason: 'the table is the same on both plans, and no device seats AIs without end');
+      expect(find.text('${world.w.seatLimit}'), findsNWidgets(2));
       expect(find.textContaining('unlimited plan with an AI company'), findsOneWidget);
       await tap(tester, find.text('\$5.00 a month').last);
       await tap(tester, find.byKey(const Key('pay')));
