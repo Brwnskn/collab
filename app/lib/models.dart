@@ -107,9 +107,10 @@ class Attachment {
 
   /// A fingerprint of the contents.
   String get mark {
-    if (_mark case final mark?) return mark;
     final here = _here;
-    return here == null ? '' : _mark = sha256.convert(here).toString();
+    // What is only in the memory can still change, so its mark is made anew each time. What is kept on the device stays as it is.
+    if (here == null || _read != null) return _mark ?? '';
+    return sha256.convert(here).toString();
   }
 
   /// True once the contents are on the device, and only the number has to be saved with the chats.

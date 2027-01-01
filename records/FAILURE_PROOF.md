@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-191 failures:
+192 failures:
 - 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 58 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 59 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 94928b585187f967, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 98139f1030efe6b9, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1609,3 +1609,14 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “a scheduled item starts once, also when it is called several times at once” in `app/test/widget_test.dart`: NOT RUN YET
   - “the copy without a screen stops when the app opens, writes everything, and the work is done again” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** None needed beyond the test.
+
+## F192: NOT PROVEN
+- **How to see it:** Change a file of the same length and make a backup.
+- **Cause:** The automatic backup saw no change.
+- **Files:** app/lib/models.dart, app/lib/panels.dart
+- **Test results:**
+  - “same-length attachment edits trigger automatic backups in every chat and project” in `app/test/backup_attachment_test.dart`: NOT RUN YET
+  - “a same-size edit triggers the next daily reminder and old size markers migrate safely” in `app/test/backup_attachment_test.dart`: NOT RUN YET
+  - “an AI that fails offers Replace, and asks if you are sure before anyone takes over” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the link of an AI leads to its key, and with the key straight to the table” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** None needed beyond the tests.

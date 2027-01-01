@@ -85,14 +85,16 @@ class AiLink extends StatelessWidget {
   final String? replace;
 
   @override
-  Widget build(BuildContext context) => Align(
-        alignment: AlignmentDirectional.centerStart,
-        child: Semantics(
-          link: true,
-          child: InkWell(
-            onTap: () => goToAi(context, w, ai, onTable: onTable, replace: replace),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 12),
+  Widget build(BuildContext context) => Semantics(
+        link: true,
+        // The whole width can be tapped, and not only the letters.
+        child: InkWell(
+          onTap: () => goToAi(context, w, ai, onTable: onTable, replace: replace),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 12),
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              heightFactor: 1,
               child: Text(
                 ai.name,
                 style: TextStyle(color: linkBlue(context), fontWeight: FontWeight.bold, decoration: TextDecoration.underline, decorationColor: linkBlue(context)),

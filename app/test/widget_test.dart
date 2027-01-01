@@ -192,6 +192,18 @@ Future<void> close(WidgetTester tester, World world) async {
   world.w.dispose();
 }
 
+/// A pretend AI company with many AIs behind one key.
+http.Client routerClient(List<String> asked, {int chat = 200, String only = '', Future<void> Function()? wait}) => MockClient.streaming((r, b) async {
+      final sent = await b.bytesToString();
+      await wait?.call();
+      asked.add('${r.method} ${r.url.host}${r.url.path} ${r.method == 'POST' && sent.startsWith('{') ? (jsonDecode(sent) as Map)['model'] ?? '' : ''}'.trim());
+      if (r.method == 'GET') {
+        return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'qwen/qwen3.8-27b', 'house-1']) {'id': m}]}))), 200);
+      }
+      if (chat != 200 && (only.isEmpty || sent.contains(only))) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"no"}}')), chat);
+      return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
+    });
+
 Future<void> tap(WidgetTester tester, Finder finder) async {
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
@@ -862,13 +874,13 @@ void main() {
       tester.view.physicalSize = const Size(1280, 800);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
-      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero);
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, makeClient: () => routerClient([]), practicePause: Duration.zero);
       await w.open();
       w.settings
         ..paymentNoticeSeen = true
         ..setUp = true;
       await w.addKey('gpt-oss', 'groq-key');
-      await w.addKey('grok', 'x-key');
+      await w.addKey('nemotron', 'router-key');
       w.current!.seats = [Seat('gpt-oss')];
       await tester.pumpWidget(MaterialApp(
         localizationsDelegates: T.localizationsDelegates,
@@ -883,13 +895,13 @@ void main() {
       await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
       // It has a key: straight to the table, and every page is closed.
-      await tap(tester, find.byKey(const Key('link-grok')));
-      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'grok']);
-      expect(find.byKey(const Key('link-grok')), findsNothing);
+      await tap(tester, find.byKey(const Key('link-nemotron')));
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron']);
+      expect(find.byKey(const Key('link-nemotron')), findsNothing);
       // Replace works the same way: with a key it takes the place, and without one its key comes first.
-      unawaited(showKeys(tester.element(find.text('keys')), w, replace: 'grok'));
+      unawaited(showKeys(tester.element(find.text('keys')), w, replace: 'nemotron'));
       await tester.pumpAndSettle();
-      expect(find.byKey(const Key('link-grok')), findsNothing);
+      expect(find.byKey(const Key('link-nemotron')), findsNothing);
       await tap(tester, find.byKey(const Key('link-claude')));
       expect(find.byKey(const Key('key-claude')), findsOneWidget);
       await tester.binding.handlePopRoute();
@@ -898,7 +910,7 @@ void main() {
       await tester.pumpAndSettle();
       // Its key can still be changed or taken away.
       await tap(tester, find.text('keys'));
-      await tap(tester, find.byKey(const Key('edit-grok')));
+      await tap(tester, find.byKey(const Key('edit-nemotron')));
       expect(find.text('Remove this key'), findsOneWidget);
       expect(tester.takeException(), isNull);
       await tester.pumpWidget(const SizedBox());
@@ -3417,10 +3429,12 @@ void main() {
       unawaited(makeBackup(tester.element(find.byKey(const Key('message'))), w));
       await tester.pumpAndSettle();
       await tap(tester, find.byKey(const Key('yes')));
-      expect(find.textContaining('door.png'), findsOneWidget);
+      // The name stands in the chat and beside it too, so the question itself is looked for.
+      final question = find.descendant(of: find.byType(AlertDialog), matching: find.textContaining('be read on this device: door.png'));
+      expect(question, findsOneWidget);
       expect(find.text('Save without them'), findsOneWidget);
       await tap(tester, find.text('Cancel').last);
-      expect(find.textContaining('door.png'), findsNothing);
+      expect(question, findsNothing);
       expect(w.settings.backupFingerprint, isEmpty, reason: 'nothing counts as a backup');
       await menu(tester, more: false);
       await tap(tester, find.byKey(const Key('scheduled')));
@@ -3939,16 +3953,7 @@ void main() {
 
   group('the field with every AI', () {
     // Each company's own address answers, the way it did when it was tried for real.
-    http.Client company(List<String> asked, {int chat = 200, String only = '', Future<void> Function()? wait}) => MockClient.streaming((r, b) async {
-          final sent = await b.bytesToString();
-          await wait?.call();
-          asked.add('${r.method} ${r.url.host}${r.url.path} ${r.method == 'POST' && sent.startsWith('{') ? (jsonDecode(sent) as Map)['model'] ?? '' : ''}'.trim());
-          if (r.method == 'GET') {
-            return http.StreamedResponse(Stream.value(utf8.encode(jsonEncode({'data': [for (final m in ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-paid', 'google/gemma-4-31b-it:free', 'openai/gpt-oss-20b', 'whisper-large-v3-turbo', 'qwen/qwen3.8-27b', 'house-1']) {'id': m}]}))), 200);
-          }
-          if (chat != 200 && (only.isEmpty || sent.contains(only))) return http.StreamedResponse(Stream.value(utf8.encode('{"error":{"message":"no"}}')), chat);
-          return sse([{'choices': [{'delta': {'content': sent.contains('You check a chat') ? '{"level":"green","category":"none"}' : 'Hello'}}]}]);
-        });
+    const company = routerClient;
 
     testWidgets('a key that comes in after its page was closed, or for a bot, is saved and changes nothing at the table', (tester) async {
       tester.view.physicalSize = const Size(1280, 800);
@@ -4950,18 +4955,20 @@ void main() {
       world.w.docs.insert(0, Doc(title: 'Plan for the shop', content: [{'insert': 'Open in March\n'}], chat: c.id));
       world.w.changed();
       await tester.pumpAndSettle();
+      // The list of documents and files beside the chat has the same names, so only the Library is looked at.
+      Finder here(Finder what) => find.descendant(of: find.byType(Dialog), matching: what);
       await tap(tester, find.byKey(const Key('galleryPart-docs')));
-      expect(find.text('Plan for the shop'), findsOneWidget);
-      expect(find.byTooltip('Save as PDF: Plan for the shop'), findsOneWidget);
+      expect(here(find.text('Plan for the shop')), findsOneWidget);
+      expect(here(find.byTooltip('Save as PDF: Plan for the shop')), findsOneWidget);
       await tap(tester, find.byKey(const Key('galleryPart-files')));
-      expect(find.byTooltip('Save as PDF: Order form.docx'), findsOneWidget);
-      expect(find.byTooltip('Save: bill.pdf'), findsOneWidget);
-      expect(find.text('shop.png'), findsNothing, reason: 'a picture is with the pictures');
+      expect(here(find.byTooltip('Save as PDF: Order form.docx')), findsOneWidget);
+      expect(here(find.byTooltip('Save: bill.pdf')), findsOneWidget);
+      expect(here(find.text('shop.png')), findsNothing, reason: 'a picture is with the pictures');
       await tap(tester, find.byKey(const Key('galleryPart-chats')));
-      expect(find.text(c.title), findsWidgets);
-      expect(find.byKey(const Key('cloud-Dropbox')), findsOneWidget);
-      expect(find.textContaining('saved on this device shows here'), findsOneWidget);
-      expect(find.textContaining('does not pay for your cloud storage'), findsNWidgets(2), reason: 'at the beginning and at the end');
+      expect(here(find.text(c.title)), findsWidgets);
+      expect(here(find.byKey(const Key('cloud-Dropbox'))), findsOneWidget);
+      expect(here(find.textContaining('saved on this device shows here')), findsOneWidget);
+      expect(here(find.textContaining('does not pay for your cloud storage')), findsNWidgets(2), reason: 'at the beginning and at the end');
       c.messages.first.files.removeRange(1, 3);
       world.w.docs.removeAt(0);
       world.w.changed();

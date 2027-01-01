@@ -16,7 +16,8 @@ void main() {
     final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, makeClient: () => raw);
     addTearDown(w.dispose);
     final heard = <String, String>{};
-    final own = [...keyPages.keys.where((a) => a != 'ollama')];
+    // Gemini Flash only exists in the practice copy, and nobody can give a key for it. Google is asked as 'gemini'.
+    final own = [...keyPages.keys.where((a) => !const {'ollama', 'gemini-flash'}.contains(a))];
     for (final id in {...own, for (final a in fieldAis) a.id}) {
       try {
         await w.addKey(id, 'not-a-real-key', trial: true).timeout(const Duration(seconds: 40));
