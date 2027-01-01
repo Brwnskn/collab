@@ -82,6 +82,7 @@ Pod nimi są boty tej AI oraz Zamień i Kolor.
 Otwórz menu, dotknij nazwy AI, dotknij Zamień i wybierz inną AI. Nowa AI przejmuje miejsce i zadanie. Nie musisz zaczynać od nowa. Rozmowa pokazuje, kto odszedł i kto dołączył, a wszystko, co napisała poprzednia AI, zostaje na miejscu, w jej kolorze.
 Nowa AI dostaje wcześniejszą rozmowę grupy, tyle, ile zdoła przyjąć. Jeśli rozmowa jest za długa, jedna linijka mówi ci, że AI dostała tylko najnowszą część. Cała rozmowa zawsze zostaje na twoim urządzeniu. Nowa AI poznaje nazwy plików dodanych przez ciebie wcześniej, ale nie ich treść. Aby wysłać plik, dotknij przycisku plus, a potem Źródła. Przy płatnej AI wysłanie wcześniejszej rozmowy może zwiększyć twój koszt.
 Dotknij nazwy AI. Z kluczem trafia od razu do stołu, a bez klucza najpierw otwiera się strona jej klucza.
+Zanim jedna AI zajmie miejsce innej, aplikacja zawsze pyta, czy na pewno tego chcesz.
 
 # Twój zespół AI
 ## Nie wszystkie AI są takie same

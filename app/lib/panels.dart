@@ -53,9 +53,16 @@ Future<void> goToAi(BuildContext context, Workspace w, AiInfo a, {VoidCallback? 
   if (!w.usable(a.id)) return showKeys(context, w, only: a.id, replace: replace);
   if (onTable != null) return onTable();
   final t = T.of(context);
+  if (replace != null && (!await _sure(context, replace, a) || !context.mounted)) return;
   if (!_sit(w, a.id, replace)) return tell(context, t.tableFull(a.name));
   tell(context, t.atTable(a.name));
   Navigator.of(context).popUntil((r) => r.isFirst);
+}
+
+/// Carl, Jan 1, 2027: the app always asks before one AI takes the place of another.
+Future<bool> _sure(BuildContext context, String old, AiInfo a) {
+  final t = T.of(context);
+  return confirm(context, '${aiById(old).name} → ${a.name}\n\n${t.replaceNote}', t.replace);
 }
 
 /// Gives an AI a seat: a free one, or the one of the AI that it replaces.
@@ -452,8 +459,11 @@ class _KeysState extends State<_Keys> {
     try {
       await w.addKey(a.id, key ?? _fields[a.id]!.text, trial: true);
       if (mounted) _fields[a.id]!.clear();
-      final seated = !w.mustSetUp && _sit(w, a.id, widget.replace);
-      result = '${t.keyWorks} ${w.mustSetUp ? '' : seated ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
+      // The key is saved by now. Whether the AI takes the other one's place is still the user's choice.
+      final old = widget.replace;
+      final yes = old == null || (mounted && await _sure(context, old, a));
+      final seated = yes && !w.mustSetUp && _sit(w, a.id, old);
+      result = '${t.keyWorks} ${w.mustSetUp || !yes ? '' : seated ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
       // With its key the AI sits at the table, so that is where the user goes.
       if (seated && !widget.stay && mounted) {
         tell(context, result);

@@ -82,6 +82,7 @@ Po jais yra DI botai, taip pat „Pakeisti“ ir „Spalva“.
 Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujasis DI perima vietą ir užduotį. Nereikia pradėti iš naujo. Pokalbis rodo, kas išėjo ir kas atėjo, o viskas, ką parašė senasis DI, lieka savo vietoje ir savo spalvos.
 Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalbis per ilgas, viena eilutė tau pasako, kad jis gavo tik naujausią dalį. Visas pokalbis visada lieka tavo įrenginyje. Naujasis DI sužino anksčiau pridėtų failų pavadinimus, bet ne jų turinį. Kad kurį nors nusiųstum, paliesk pliuso mygtuką, tada Šaltiniai. Naudojant mokamą DI, ankstesnio pokalbio siuntimas gali padidinti tavo išlaidas.
 Paliesk DI pavadinimą. Su raktu jis iškart atsiduria prie stalo, o be rakto pirmiausia atsidaro jo rakto puslapis.
+Prieš vienam DI užimant kito vietą, programėlė visada paklausia, ar tikrai to nori.
 
 # Tavo DI komanda
 ## Ne visi DI yra vienodi

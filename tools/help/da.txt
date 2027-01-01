@@ -82,6 +82,7 @@ Under dem er AI’ens bots samt Udskift og Farve.
 Åbn menuen, tryk på AI’ens navn, tryk på Udskift, og vælg en anden AI. Den nye AI overtager pladsen og opgaven. Du behøver ikke begynde forfra. Samtalen viser, hvem der gik, og hvem der kom, og alt, hvad den gamle AI skrev, bliver, hvor det var, i dens egen farve.
 Den nye AI får den tidligere gruppesamtale, så meget den kan rumme. Er samtalen for lang, står der en linje om, at den kun fik den nyeste del. Hele samtalen bliver altid på din enhed. Den nye AI får navnene på de filer, du tilføjede tidligere, men ikke deres indhold. Vil du sende en, så tryk på plusknappen og derefter på Kilder. Med en betalt AI kan det øge din udgift at sende den tidligere samtale.
 Tryk på navnet på en AI. Med en nøgle kommer den direkte til bordet, og uden åbnes dens nøgleside først.
+Før en AI tager en andens plads, spørger appen altid, om du er sikker.
 
 # Dit AI-hold
 ## AI’er er ikke ens

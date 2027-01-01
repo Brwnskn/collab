@@ -82,6 +82,7 @@ Ispod njih su botovi AI-ja te Zamijeni i Boja.
 Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Novi AI preuzima mjesto i zadatak. Ne moraš počinjati ispočetka. Razgovor pokazuje tko je otišao, a tko došao, i sve što je stara AI napisala ostaje gdje je bilo, u svojoj boji.
 Nova AI dobiva raniji skupni razgovor, koliko može primiti. Ako je razgovor predug, jedan redak ti kaže da je dobila samo najnoviji dio. Cijeli razgovor uvijek ostaje na tvojem uređaju. Nova AI saznaje imena datoteka koje su ranije dodane, ali ne i što je u njima. Da neku pošalješ, dodirni gumb plus, a zatim Izvori. S plaćenom AI slanje ranijeg razgovora može ti povećati trošak.
 Dodirni naziv AI-ja. S ključem ide ravno za stol, a bez ključa se najprije otvara stranica njegova ključa.
+Prije nego što jedan AI zauzme mjesto drugoga, aplikacija uvijek pita jesi li siguran.
 
 # Tvoj AI tim
 ## Nisu sve AI iste

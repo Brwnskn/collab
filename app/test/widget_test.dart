@@ -673,7 +673,7 @@ void main() {
       expect(c.lead, 'mistral-small');
     });
 
-    testWidgets('an AI that fails offers Replace, and the one you tap takes the place', (tester) async {
+    testWidgets('an AI that fails offers Replace, and asks if you are sure before anyone takes over', (tester) async {
       final world = await open(tester, signIn: true);
       final w = world.w..settings.watchdog = false;
       final first = w.current!.lead;
@@ -688,6 +688,8 @@ void main() {
       expect(w.current!.lead, first, reason: 'nobody takes over by itself');
       expect(find.byKey(Key('link-$first')), findsNothing, reason: 'it is the one that goes');
       await tap(tester, find.byKey(Key('link-$next')));
+      expect(w.current!.lead, first, reason: 'it asks first');
+      await tap(tester, find.widgetWithText(FilledButton, 'Replace'));
       expect(w.current!.lead, next);
       expect(w.current!.seats.map((s) => s.ai), [next]);
       expect(find.byKey(Key('link-$next')), findsNothing, reason: 'the user is back at the table');

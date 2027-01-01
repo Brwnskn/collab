@@ -82,6 +82,7 @@ Por baixo estão os bots da IA, e Substituir e Cor.
 Abre o menu, toca no nome da IA, toca em Substituir e escolhe outra IA. A nova IA fica com o lugar e a tarefa. Não tens de começar de novo. A conversa mostra quem saiu e quem entrou, e tudo o que a IA antiga escreveu fica onde estava, com a cor dela.
 A nova IA recebe a conversa anterior do grupo, até onde conseguir. Se a conversa for demasiado longa, uma linha diz-te que ela só recebeu a parte mais recente. A conversa completa fica sempre no teu dispositivo. A nova IA fica a saber os nomes dos ficheiros que adicionaste antes, mas não o que contêm. Para enviares um, toca no botão mais e depois em Fontes. Com uma IA paga, enviar a conversa anterior pode aumentar o teu custo.
 Toca no nome de uma IA. Com chave vai diretamente para a mesa, e sem chave abre-se primeiro a página da chave.
+Antes de uma IA tomar o lugar de outra, a aplicação pergunta sempre se tens a certeza.
 
 # A tua equipa de IA
 ## As IA não são todas iguais

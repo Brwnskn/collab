@@ -82,6 +82,7 @@ Under dem finns AI:ns botar, samt Byt ut och Färg.
 Öppna menyn, tryck på AI:ns namn, tryck på Byt ut och välj en annan AI. Den nya AI:n tar över platsen och uppgiften. Du behöver inte börja om. Samtalet visar vem som lämnade och vem som kom, och allt som den gamla AI:n skrev finns kvar där det var, i sin egen färg.
 Den nya AI:n får det tidigare gruppsamtalet, så mycket den kan ta emot. Om samtalet är för långt säger en rad att den bara fick den senaste delen. Hela samtalet finns alltid kvar på din enhet. Den nya AI:n får veta namnen på filer som du lagt till tidigare, men inte vad som står i dem. Vill du skicka en trycker du på plusknappen och sedan på Källor. Med en betald AI kan det höja din kostnad att skicka det tidigare samtalet.
 Tryck på namnet på en AI. Med en nyckel går den direkt till bordet, och utan öppnas dess nyckelsida först.
+Innan en AI tar en annans plats frågar appen alltid om du är säker.
 
 # Ditt AI-team
 ## Alla AI:er är inte likadana

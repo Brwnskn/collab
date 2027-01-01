@@ -82,6 +82,7 @@ En dessous se trouvent les bots de l’IA, puis Remplacer et Couleur.
 Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre. La nouvelle IA prend la place et la tâche. Tu n’as pas à recommencer. La conversation montre qui est parti et qui est arrivé, et tout ce que l’ancienne IA a écrit reste à sa place, dans sa couleur.
 La nouvelle IA reçoit la conversation de groupe précédente, autant qu’elle peut en prendre. Si elle est trop longue, une ligne t’indique qu’elle n’a reçu que la partie la plus récente. La conversation entière reste toujours sur ton appareil. La nouvelle IA connaît le nom des fichiers ajoutés avant, mais pas leur contenu. Pour en envoyer un, touche le bouton plus, puis Sources. Avec une IA payante, envoyer la conversation précédente peut augmenter le coût.
 Touche le nom d’une IA. Avec une clé, elle va directement à la table. Sans clé, sa page de clé s’ouvre d’abord.
+Avant qu’une IA prenne la place d’une autre, l’application te demande toujours si tu es sûr.
 # Ton équipe d’IA
 ## Les IA ne sont pas toutes pareilles
 Chacune a des points forts et des points faibles. Réfléchis à ce dont tu as besoin, puis choisis les IA les mieux adaptées à la tâche.

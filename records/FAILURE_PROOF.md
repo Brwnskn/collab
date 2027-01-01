@@ -3,13 +3,13 @@ Written by tools/check_proof.py from records/failure_proof.txt and from real tes
 
 165 failures:
 - 30 PROVEN for exactly these files: every test named passed now.
-- 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 33 NOT PROVEN: at least one test named has not run, was skipped or failed.
-- 24 WITHOUT an automatic test.
+- 76 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 31 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 25 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 3c7ac383b2004280.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 69ec39595c367c2a, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 4cdc80442229aa73, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -135,12 +135,11 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “Stop ends the waiting at once” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F15: NOT PROVEN
+## F15: PROVEN FOR AN OLDER VERSION
 - **How to see it:** Let an AI fail and look for another one.
 - **Cause:** There was no button for it.
 - **Files:** app/lib/bots.dart, app/lib/workspace.dart
 - **Test results:**
-  - “an AI that fails offers Replace, and the one you tap takes the place” in `app/test/widget_test.dart`: NOT RUN YET
   - “no AI takes over by itself, also on the paid plan” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
@@ -574,12 +573,11 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:** none.
 - **Still needed:** No test with its own name was found in this search.
 
-## F67: NOT PROVEN
+## F67: NO AUTOMATIC TEST
 - **How to see it:** Tap Replace and look for an AI from the field.
 - **Cause:** As F66.
 - **Files:** app/lib/bots.dart
-- **Test results:**
-  - “an AI that fails offers Replace, and the one you tap takes the place” in `app/test/widget_test.dart`: NOT RUN YET
+- **Test results:** none.
 - **Still needed:** A try with an AI from the field.
 
 ## F68: PROVEN FOR AN OLDER VERSION
@@ -1387,5 +1385,4 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “the link of an AI leads to its key, and with the key straight to the table” in `app/test/widget_test.dart`: NOT RUN YET
   - “an AI joins the table with its key, and one key opens the others of that company” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
-  - “an AI that fails offers Replace, and the one you tap takes the place” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Add a real free key on a phone and see the AI at the table.

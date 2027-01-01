@@ -82,6 +82,7 @@ Pod njimi so boti te UI ter Zamenjaj in Barva.
 Odpri meni, tapni ime UI, tapni Zamenjaj in izberi drugo UI. Nova UI prevzame mesto in nalogo. Ni ti treba začeti znova. Pogovor pokaže, kdo je odšel in kdo prišel, vse, kar je napisala stara UI, pa ostane tam, kjer je bilo, v njeni barvi.
 Nova UI dobi prejšnji skupinski pogovor, kolikor ga lahko sprejme. Če je pogovor predolg, ti vrstica pove, da je dobila samo zadnji del. Celoten pogovor vedno ostane v tvoji napravi. Nova UI izve imena datotek, ki so bile dodane prej, ne pa tudi, kaj je v njih. Če želiš katero poslati, tapni gumb plus in nato Viri. Pri plačljivi UI lahko pošiljanje prejšnjega pogovora poveča tvoj strošek.
 Tapni ime UI. S ključem gre naravnost k mizi, brez ključa pa se najprej odpre stran njenega ključa.
+Preden ena UI prevzame mesto druge, aplikacija vedno vpraša, ali to res želiš.
 
 # Tvoja ekipa UI
 ## Niso vsi UI enaki

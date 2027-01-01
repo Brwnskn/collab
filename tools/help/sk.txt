@@ -82,6 +82,7 @@ Pod nimi sú boti tejto AI a Vymeniť a Farba.
 Otvor ponuku, ťukni na meno AI, ťukni na Vymeniť a vyber inú AI. Nová AI prevezme miesto a úlohu. Nemusíš začínať odznova. V rozhovore vidno, kto odišiel a kto prišiel, a všetko, čo stará AI napísala, zostane na svojom mieste vo svojej farbe.
 Nová AI dostane skorší skupinový rozhovor, koľko toho zvládne. Ak je príliš dlhý, jeden riadok ti povie, že dostala iba najnovšiu časť. Celý rozhovor vždy zostáva na tvojom zariadení. Nová AI sa dozvie názvy súborov, ktoré boli pridané skôr, ale nie ich obsah. Ak chceš niektorý poslať, ťukni na tlačidlo plus a potom na Zdroje. Pri platenej AI môže odoslanie skoršieho rozhovoru zvýšiť tvoje náklady.
 Ťukni na názov AI. S kľúčom ide rovno k stolu, bez kľúča sa najprv otvorí stránka jej kľúča.
+Skôr než jedna AI zaujme miesto inej, aplikácia sa vždy opýta, či to naozaj chceš.
 
 # Tvoj tím AI
 ## Nie všetky AI sú rovnaké

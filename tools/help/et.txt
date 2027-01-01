@@ -82,6 +82,7 @@ Nende all on tehisintellekti botid ning Asenda ja Värv.
 Ava menüü, puuduta TI nime, puuduta Asenda ja vali teine TI. Uus tehisintellekt võtab üle koha ja ülesande. Sa ei pea otsast alustama. Vestlus näitab, kes lahkus ja kes tuli, ning kõik, mida vana TI kirjutas, jääb oma kohale ja oma värvi.
 Uus TI saab senise rühmavestluse nii suures ulatuses, kui ta suudab vastu võtta. Kui vestlus on liiga pikk, ütleb üks rida sulle, et ta sai ainult viimase osa. Kogu vestlus jääb alati sinu seadmesse. Uus TI saab teada varem lisatud failide nimed, kuid mitte nende sisu. Faili saatmiseks puuduta plussnuppu ja seejärel Allikad. Tasulise TI puhul võib senise vestluse saatmine sinu kulu suurendada.
 Puuduta TI nime. Võtmega läheb see otse lauda, ilma võtmeta avaneb kõigepealt selle võtmeleht.
+Enne kui üks TI teise koha võtab, küsib rakendus alati, kas oled kindel.
 
 # Sinu TI-meeskond
 ## Kõik TI-d ei ole ühesugused

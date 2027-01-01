@@ -82,6 +82,7 @@ Pod nimi jsou boti této AI a Vyměnit a Barva.
 Otevři nabídku, klepni na jméno AI, klepni na Vyměnit a vyber jinou AI. Nová AI převezme místo a úkol. Nemusíš začínat znovu. V rozhovoru je vidět, kdo odešel a kdo přišel, a všechno, co stará AI napsala, zůstane na svém místě ve své barvě.
 Nová AI dostane dřívější skupinový rozhovor, kolik toho pobere. Pokud je příliš dlouhý, jeden řádek ti řekne, že dostala jen nejnovější část. Celý rozhovor vždy zůstává na tvém zařízení. Nová AI se dozví názvy souborů, které byly přidány dřív, ale ne jejich obsah. Chceš-li některý poslat, klepni na tlačítko plus a pak na Zdroje. U placené AI může odeslání dřívějšího rozhovoru zvýšit tvoje náklady.
 Klepni na název AI. S klíčem jde rovnou ke stolu, bez klíče se nejdřív otevře stránka jejího klíče.
+Než jedna AI zaujme místo jiné, aplikace se vždy zeptá, jestli to opravdu chceš.
 
 # Tvůj tým AI
 ## Ne všechny AI jsou stejné

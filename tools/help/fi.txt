@@ -82,6 +82,7 @@ Niiden alla ovat tekoälyn botit sekä Vaihda ja Väri.
 Avaa valikko, napauta tekoälyn nimeä, napauta Vaihda ja valitse toinen tekoäly. Uusi tekoäly ottaa paikan ja tehtävän. Sinun ei tarvitse aloittaa alusta. Keskustelu näyttää, kuka lähti ja kuka tuli, ja kaikki vanhan tekoälyn kirjoittama pysyy paikallaan omassa värissään.
 Uusi tekoäly saa aiemman ryhmäkeskustelun niin suurelta osin kuin se pystyy ottamaan vastaan. Jos keskustelu on liian pitkä, yksi rivi kertoo, että se sai vain viimeisimmän osan. Koko keskustelu pysyy aina laitteellasi. Uusi tekoäly saa tietää aiemmin lisäämiesi tiedostojen nimet mutta ei niiden sisältöä. Lähetä tiedosto napauttamalla pluspainiketta ja sitten Lähteet. Maksullisella tekoälyllä aiemman keskustelun lähettäminen voi lisätä kustannuksiasi.
 Napauta tekoälyn nimeä. Avaimen kanssa se tulee suoraan pöytään, ja ilman avainta sen avainsivu avautuu ensin.
+Ennen kuin tekoäly ottaa toisen paikan, sovellus kysyy aina, oletko varma.
 
 # Tekoälytiimisi
 ## Kaikki tekoälyt eivät ole samanlaisia

@@ -82,6 +82,7 @@ Altlarında yapay zekânın botları ile Değiştir ve Renk bulunur.
 Menüyü aç, yapay zekânın adına dokun, Değiştir’e dokun ve başka bir yapay zekâ seç. Yeni yapay zekâ yeri ve görevi devralır. Baştan başlaman gerekmez. Konuşma kimin ayrıldığını ve kimin katıldığını gösterir, eski yapay zekânın yazdığı her şey kendi renginde, olduğu yerde kalır.
 Yeni yapay zekâ önceki grup konuşmasını alabildiği kadarıyla alır. Konuşma çok uzunsa bir satır sana yalnızca en son bölümü aldığını söyler. Konuşmanın tamamı her zaman cihazında kalır. Yeni yapay zekâya daha önce eklediğin dosyaların adları söylenir, içlerinde ne olduğu söylenmez. Birini göndermek için artı düğmesine, sonra Kaynaklar’a dokun. Ücretli bir yapay zekâda önceki konuşmayı göndermek maliyetini artırabilir.
 Bir yapay zekânın adına dokun. Anahtarı varsa doğrudan masaya gelir, yoksa önce anahtar sayfası açılır.
+Bir yapay zekâ başka birinin yerini almadan önce uygulama her zaman emin olup olmadığını sorar.
 
 # Yapay zekâ ekibin
 ## Yapay zekâların hepsi aynı değildir

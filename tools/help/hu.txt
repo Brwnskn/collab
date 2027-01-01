@@ -82,6 +82,7 @@ Alattuk vannak az MI botjai, valamint a(z) Csere és a(z) Szín.
 Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válassz másik MI-t. Az új MI átveszi a helyet és a feladatot. Nem kell elölről kezdened. A beszélgetés mutatja, ki ment el és ki érkezett, és minden, amit a régi MI írt, a helyén marad, a saját színében.
 Az új MI megkapja a korábbi csoportos beszélgetést, amennyit be tud fogadni belőle. Ha a beszélgetés túl hosszú, egy sor jelzi, hogy csak a legutóbbi részt kapta meg. A teljes beszélgetés mindig az eszközödön marad. Az új MI megtudja a korábban hozzáadott fájlok nevét, de azt nem, hogy mi van bennük. Fájl küldéséhez koppints a plusz gombra, majd a Források pontra. Fizetős MI esetén a korábbi beszélgetés elküldése növelheti a költségedet.
 Koppints egy MI nevére. Kulccsal egyenesen az asztalhoz kerül, kulcs nélkül előbb a kulcsoldala nyílik meg.
+Mielőtt egy MI átveszi egy másik helyét, az alkalmazás mindig megkérdezi, hogy biztos vagy-e benne.
 
 # Az MI-csapatod
 ## Nem minden MI egyforma
