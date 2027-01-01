@@ -343,7 +343,10 @@ test('real AI formats are read, including split lines, limits and refusals', asy
   await assert.rejects(webAi({ url: '', key: '', model: '' }, async () => new Response('', { status: 429 })).open(ask), { name: 'limit' });
   await assert.rejects(collect(await cloudflareAi({ run: async () => stream('data: {"choices":[{"delta":{},"finish_reason":"content_filter"}]}\n') }, 'm').open(ask)), { name: 'declined' });
   assert.deepEqual(Object.keys(aisFrom({})), []);
-  assert.deepEqual(Object.keys(aisFrom({ AI: {}, GEMINI_API_KEY: 'k' })), ['gpt-oss', 'mistral-small', 'sea-lion', 'gemini-flash']);
+  assert.deepEqual(Object.keys(aisFrom({ BUILT_IN_AIS: 'on', AI: {}, GEMINI_API_KEY: 'k' })), ['gpt-oss', 'mistral-small', 'sea-lion', 'gemini-flash']);
+  // No key, no seat: an AI that is connected by accident still answers nobody.
+  assert.deepEqual(Object.keys(aisFrom({ AI: {}, GEMINI_API_KEY: 'k', SEA_LION_API_KEY: 'k' })), []);
+  for (const almost of ['', 'off', 'true', 'ON', undefined]) assert.deepEqual(aisFrom({ BUILT_IN_AIS: almost, AI: {} }), {});
 });
 
 test('a broken answer from an AI company ends as a plain refusal, and the server carries on', async () => {

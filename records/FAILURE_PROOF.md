@@ -1,14 +1,14 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-162 failures:
-- 29 PROVEN for exactly these files: every test named passed now.
+163 failures:
+- 30 PROVEN for exactly these files: every test named passed now.
 - 77 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
 - 29 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 8c3324e041b1197c.
+Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 9e5f5381de932ee0.
 App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 92117053893f4372, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
@@ -1361,3 +1361,11 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “every AI in the lists has the address of its key page” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Tap each guide on a real device.
+
+## F163: PROVEN
+- **How to see it:** Send a question to /v1/turn with a changed app and no key.
+- **Cause:** The server had Cloudflare's AIs connected.
+- **Files:** server/src/relay.js, server/wrangler.toml
+- **Test results:**
+  - “real AI formats are read, including split lines, limits and refusals” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** Try it once on the real server.

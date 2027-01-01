@@ -85,9 +85,12 @@ export const webAi = ({ url, key, model }, fetcher = (...a) => fetch(...a)) => (
   },
 });
 
-// Turns on whichever AIs have been set up.
+// Carl, Jan 1, 2027: nobody sits at the table without a key of their own, so B² never pays for an answer.
+// The app already refuses. This makes the server refuse too, also for somebody who changed the app.
+// Only the setting BUILT_IN_AIS = "on" turns the built-in AIs on. Without it, no key and no binding does.
 export function aisFrom(env) {
   const ais = {};
+  if (env.BUILT_IN_AIS !== 'on') return ais;
   if (env.AI) {
     ais['gpt-oss'] = cloudflareAi(env.AI, env.GPT_OSS_MODEL ?? '@cf/openai/gpt-oss-20b');
     ais['mistral-small'] = cloudflareAi(env.AI, env.MISTRAL_MODEL ?? '@cf/mistralai/mistral-small-3.1-24b-instruct');
