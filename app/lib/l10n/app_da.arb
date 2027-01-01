@@ -313,7 +313,7 @@
   "errEmailFailed": "E-mailen kunne ikke sendes. Prøv igen om et minut.",
   "builtInUsedUp": "De begrænsede gratis AI’er har nået en grænse sat af de firmaer, der driver dem. Prøv igen senere, eller brug din egen nøgle.",
   "builtInNotOpen": "De begrænsede gratis AI’er er ikke åbne endnu. Du kan bruge din egen nøgle.",
-  "freeUsedUp": "Du har brugt alt det, du får gratis, for nu. Du kan bruge din egen nøgle eller se abonnementerne.",
+  "freeUsedUp": "Du har brugt alt det, du får gratis, for nu. Du kan fortsætte, når det begynder igen, eller se abonnementerne.",
   "defaultFont": "Skrifttype til dokumenter",
   "fromPhone": "Fra denne enhed",
   "noVoicesPhone": "Enheden har ingen stemmer, som appen kan bruge.",

@@ -313,7 +313,7 @@
   "errEmailFailed": "Die E-Mail konnte nicht gesendet werden. Versuch es in einer Minute erneut.",
   "builtInUsedUp": "Die begrenzten kostenlosen KIs haben eine Grenze ihrer Betreiber erreicht. Versuch es später erneut oder nutze deinen eigenen Schlüssel.",
   "builtInNotOpen": "Die begrenzten kostenlosen KIs sind noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.",
-  "freeUsedUp": "Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst deinen eigenen Schlüssel nutzen oder dir die Tarife ansehen.",
+  "freeUsedUp": "Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst weitermachen, wenn es neu beginnt, oder dir die Tarife ansehen.",
   "defaultFont": "Schriftart für Dokumente",
   "fromPhone": "Von diesem Gerät",
   "noVoicesPhone": "Dieses Gerät hat keine Stimmen, die die App nutzen kann.",

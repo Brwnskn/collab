@@ -256,7 +256,7 @@ errNeedsPerson|This account was blocked by a person, so a person has to look at 
 errEmailFailed|The email could not be sent. Try again in a minute.|Die E-Mail konnte nicht gesendet werden. Versuch es in einer Minute erneut.
 builtInUsedUp|The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.|Die begrenzten kostenlosen KIs haben eine Grenze ihrer Betreiber erreicht. Versuch es später erneut oder nutze deinen eigenen Schlüssel.
 builtInNotOpen|The limited free AIs aren’t open yet. You can use your own key.|Die begrenzten kostenlosen KIs sind noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.
-freeUsedUp|You’ve used up your free allowance for now. You can use your own key, or view the plans.|Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst deinen eigenen Schlüssel nutzen oder dir die Tarife ansehen.
+freeUsedUp|You’ve used up your free allowance for now. You can go on when it starts again, or view the plans.|Dein kostenloses Kontingent ist vorerst verbraucht. Du kannst weitermachen, wenn es neu beginnt, oder dir die Tarife ansehen.
 defaultFont|Font for documents|Schriftart für Dokumente
 fromPhone|From this device|Von diesem Gerät
 noVoicesPhone|This device has no voices the app can use.|Dieses Gerät hat keine Stimmen, die die App nutzen kann.

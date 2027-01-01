@@ -313,7 +313,7 @@
   "errEmailFailed": "Kirja ei õnnestunud saata. Proovi minuti pärast uuesti.",
   "builtInUsedUp": "Piiratud tasuta TI-d on jõudnud neid haldavate ettevõtete piirini. Proovi hiljem või kasuta oma võtit.",
   "builtInNotOpen": "Piiratud tasuta TI-d pole veel saadaval. Võid kasutada oma võtit.",
-  "freeUsedUp": "Oled praeguseks kõik tasuta saadava ära kasutanud. Võid kasutada oma võtit või vaadata pakette.",
+  "freeUsedUp": "Oled praeguseks kõik tasuta saadava ära kasutanud. Saad jätkata, kui see uuesti algab, või vaadata pakette.",
   "defaultFont": "Dokumentide font",
   "fromPhone": "Sellest seadmest",
   "noVoicesPhone": "Selles seadmes pole hääli, mida rakendus saaks kasutada.",

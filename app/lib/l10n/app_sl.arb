@@ -313,7 +313,7 @@
   "errEmailFailed": "E-pošte ni bilo mogoče poslati. Poskusi znova čez minuto.",
   "builtInUsedUp": "Omejene brezplačne UI so dosegle omejitev podjetij, ki jih upravljajo. Poskusi pozneje ali uporabi svoj ključ.",
   "builtInNotOpen": "Omejene brezplačne UI še niso na voljo. Uporabiš lahko svoj ključ.",
-  "freeUsedUp": "Za zdaj si porabil vse, kar imaš brezplačno. Uporabiš lahko svoj ključ ali si ogledaš pakete.",
+  "freeUsedUp": "Za zdaj si porabil vse, kar imaš brezplačno. Nadaljuješ lahko, ko se začne znova, ali si ogledaš pakete.",
   "defaultFont": "Pisava za dokumente",
   "fromPhone": "Iz te naprave",
   "noVoicesPhone": "Ta naprava nima glasov, ki bi jih aplikacija lahko uporabila.",

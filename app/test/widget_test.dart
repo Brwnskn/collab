@@ -1160,6 +1160,25 @@ void main() {
       expect(seen, ['/v1/chat gpt-oss', '/v1/check'], reason: 'the tools carry on from the same message, and are checked too');
     });
 
+    test('the server\'s count never wipes out the messages with own keys', () {
+      final u = Usage()..refresh(DateTime(2026, 12, 25, 12));
+      for (var i = 0; i < 5; i++) {
+        u.sentAlone();
+      }
+      expect(u.messagesLeft, 15);
+      const count = {'day': '2026-12-25', 'week': '2026-12-21', 'messages': 7, 'seconds': 60};
+      u
+        ..take(count)
+        ..take(count);
+      expect((u.messages, u.own, u.messagesLeft), (12, 5, 8), reason: '7 on the server and 5 with own keys, however often the server answers');
+      final again = Usage.fromJson(jsonDecode(jsonEncode(u.toJson())));
+      expect((again.messages, again.own), (12, 5), reason: 'closing the app forgets nothing');
+      again.take({...count, 'day': '2026-12-26', 'messages': 1});
+      expect((again.messages, again.own), (1, 0), reason: 'a new day starts again');
+      u.refresh(DateTime(2026, 12, 26));
+      expect((u.messages, u.own), (0, 0));
+    });
+
     test('nothing goes to an AI when the server says no', () async {
       for (final (result, why) in [('harm', 'safety_harm'), ('hate', 'safety_hate'), ('hours', 'hours'), ('messages', 'messages')]) {
         final (w, seen) = await online(result: result);
@@ -1597,8 +1616,6 @@ void main() {
       expect(groq['key'], 'Bearer groq-key');
       expect(sent.firstWhere((s) => s['host'] == 'api.mistral.ai')['path'], '/v1/chat/completions');
       expect(w.usage.messages, greaterThan(0), reason: 'LIST-26: every message of the free plan counts');
-      // F154: Help says the same as the count does.
-      expect([for (final s in helpWords['en']!) for (final t in s.topics) t.text].join('\n'), allOf(contains('Every message you send counts, with your own key too.'), isNot(contains('count only for the limited free AIs'))));
     });
 
     test('when one free key is used up, another AI does the safety check', () async {
@@ -3459,6 +3476,24 @@ void main() {
       expect(film.mime, 'video/mp4');
       expect(Gemini('k', () => MockClient((_) async => http.Response('', 200))).canRead(film), isTrue);
       expect(() => readFile('walk.mp4', Uint8List(videoLimit + 1)), throwsA(isA<FileProblem>()));
+    });
+
+    test('Help says about the 20 messages what the count does', () {
+      // F154: Help says the same as the count does.
+      expect([for (final s in helpWords['en']!) for (final t in s.topics) t.text].join('\n'), allOf(contains('Every message you send counts, with your own key too.'), isNot(contains('count only for the limited free AIs'))));
+    });
+
+    testWidgets('no key is offered when the messages or the hours are used up', (tester) async {
+      final world = await open(tester, signIn: true);
+      // F155: when the 20 are used up, another key changes nothing, so the app doesn't offer one.
+      for (final why in ['messages', 'hours']) {
+        world.w.blockedBy = why;
+        world.w.changed();
+        await tester.pumpAndSettle();
+        expect(find.text('View plans'), findsWidgets);
+        expect(find.text('Add your own key'), findsNothing);
+      }
+      await close(tester, world);
     });
 
     testWidgets('the box says which one is running out', (tester) async {

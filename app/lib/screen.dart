@@ -1985,9 +1985,9 @@ class _MainScreenState extends State<MainScreen> {
 
   Widget _blocked(BuildContext context, T t, String why) {
     final day = MaterialLocalizations.of(context).formatMediumDate(w.hoursReturn);
+    // No key helps here, because every message and every hour counts, with the user's own key too.
     final buttons = Wrap(spacing: 8, children: [
       TextButton(onPressed: () => showUpgrade(context, w), child: Text(t.viewPlans)),
-      if (why == 'messages') TextButton(onPressed: () => showKeys(context, w), child: Text(t.addOwnKey)),
     ]);
     return switch (why) {
       'hours' => Note(t.hoursUsed(day), icon: Icons.schedule, action: buttons),

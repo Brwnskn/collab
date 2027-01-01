@@ -519,9 +519,11 @@ export function createApp({
     await limit(`turn:${me.account_id}`, 40, 10 * MINUTE);
     const paid = await unlimited(me.account_id);
     const row = await beat(me.account_id, body.offset);
+    // Messages with the person's own keys never pass here, so the app says how many there were today. They count too.
+    const own = Math.min(config.freeMessagesPerDay, Math.max(0, Math.trunc(Number(body.own)) || 0));
     const over = paid ? null
       : row.ms >= config.freeSecondsPerWeek * 1000 ? 'hours'
-        : row.messages >= config.freeMessagesPerDay ? 'messages' : null;
+        : row.messages + own >= config.freeMessagesPerDay ? 'messages' : null;
     const care = `care:${me.account_id}`;
     let inCare = await isMarked(care);
     // Someone over the limit is still listened to a few times a day, in case they are in crisis.
@@ -543,7 +545,7 @@ export function createApp({
     let now = row;
     if (!paid) {
       now = await one('UPDATE usage SET messages = messages + 1 WHERE account_id = ? AND (messages < ? OR ?) RETURNING *',
-        me.account_id, config.freeMessagesPerDay, inCare ? 1 : 0);
+        me.account_id, config.freeMessagesPerDay - own, inCare ? 1 : 0);
       // Two devices sending the 20th message together: only one gets it.
       if (!now) return { result: 'messages', usage: viewOf(row) };
     }

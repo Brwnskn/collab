@@ -313,7 +313,7 @@
   "errEmailFailed": "Az e-mailt nem sikerült elküldeni. Próbáld újra egy perc múlva.",
   "builtInUsedUp": "A korlátozott ingyenes MI-k elérték az üzemeltető cégek korlátját. Próbáld később, vagy használd a saját kulcsodat.",
   "builtInNotOpen": "A korlátozott ingyenes MI-k még nem érhetők el. Használhatod a saját kulcsodat.",
-  "freeUsedUp": "Egyelőre elhasználtad mindazt, amit ingyen kapsz. Használhatod a saját kulcsodat, vagy megnézheted a csomagokat.",
+  "freeUsedUp": "Egyelőre elhasználtad mindazt, amit ingyen kapsz. Folytathatod, amikor újraindul, vagy megnézheted a csomagokat.",
   "defaultFont": "Dokumentumok betűtípusa",
   "fromPhone": "Erről az eszközről",
   "noVoicesPhone": "Ezen az eszközön nincs az alkalmazás által használható hang.",

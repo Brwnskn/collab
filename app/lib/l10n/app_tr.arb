@@ -313,7 +313,7 @@
   "errEmailFailed": "E-posta gönderilemedi. Bir dakika sonra tekrar dene.",
   "builtInUsedUp": "Sınırlı ücretsiz yapay zekâlar, onları çalıştıran şirketlerin sınırına ulaştı. Daha sonra dene veya kendi anahtarını kullan.",
   "builtInNotOpen": "Sınırlı ücretsiz yapay zekâlar henüz açık değil. Kendi anahtarını kullanabilirsin.",
-  "freeUsedUp": "Ücretsiz hakkını şimdilik kullandın. Kendi anahtarını kullanabilir veya planlara bakabilirsin.",
+  "freeUsedUp": "Ücretsiz hakkını şimdilik kullandın. Yeniden başladığında devam edebilir veya planlara bakabilirsin.",
   "defaultFont": "Belge yazı tipi",
   "fromPhone": "Bu cihazdan",
   "noVoicesPhone": "Bu cihazda uygulamanın kullanabileceği ses yok.",

@@ -313,7 +313,7 @@
   "errEmailFailed": "Sähköpostia ei voitu lähettää. Yritä uudelleen minuutin kuluttua.",
   "builtInUsedUp": "Rajoitetut ilmaiset tekoälyt ovat saavuttaneet niitä ylläpitävien yritysten rajan. Yritä myöhemmin tai käytä omaa avaintasi.",
   "builtInNotOpen": "Rajoitetut ilmaiset tekoälyt eivät ole vielä käytössä. Voit käyttää omaa avaintasi.",
-  "freeUsedUp": "Olet toistaiseksi käyttänyt kaiken, minkä saat ilmaiseksi. Voit käyttää omaa avaintasi tai katsoa tilauksia.",
+  "freeUsedUp": "Olet toistaiseksi käyttänyt kaiken, minkä saat ilmaiseksi. Voit jatkaa, kun se alkaa uudelleen, tai katsoa tilauksia.",
   "defaultFont": "Asiakirjojen fontti",
   "fromPhone": "Tästä laitteesta",
   "noVoicesPhone": "Laitteessa ei ole ääniä, joita sovellus voisi käyttää.",

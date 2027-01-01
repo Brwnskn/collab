@@ -313,7 +313,7 @@
   "errEmailFailed": "E-pastu neizdevās nosūtīt. Mēģini vēlreiz pēc minūtes.",
   "builtInUsedUp": "Ierobežotie bezmaksas MI ir sasnieguši to uzturētāju robežu. Mēģini vēlāk vai izmanto savu atslēgu.",
   "builtInNotOpen": "Ierobežotie bezmaksas MI vēl nav pieejami. Vari lietot savu atslēgu.",
-  "freeUsedUp": "Pagaidām esi izmantojis visu, kas tev ir bez maksas. Vari lietot savu atslēgu vai apskatīt plānus.",
+  "freeUsedUp": "Pagaidām esi izmantojis visu, kas tev ir bez maksas. Vari turpināt, kad tas sāksies no jauna, vai apskatīt plānus.",
   "defaultFont": "Dokumentu fonts",
   "fromPhone": "No šīs ierīces",
   "noVoicesPhone": "Šajā ierīcē nav balsu, ko lietotne varētu izmantot.",

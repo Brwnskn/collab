@@ -538,7 +538,7 @@
   "errEmailFailed": "The email could not be sent. Try again in a minute.",
   "builtInUsedUp": "The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.",
   "builtInNotOpen": "The limited free AIs aren’t open yet. You can use your own key.",
-  "freeUsedUp": "You’ve used up your free allowance for now. You can use your own key, or view the plans.",
+  "freeUsedUp": "You’ve used up your free allowance for now. You can go on when it starts again, or view the plans.",
   "defaultFont": "Font for documents",
   "fromPhone": "From this device",
   "noVoicesPhone": "This device has no voices the app can use.",

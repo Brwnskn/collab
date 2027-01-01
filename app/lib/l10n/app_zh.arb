@@ -313,7 +313,7 @@
   "errEmailFailed": "邮件无法发送，请一分钟后重试。",
   "builtInUsedUp": "免费 AI 已达到其运营公司设定的上限。请稍后再试，或使用自己的密钥。",
   "builtInNotOpen": "有限额的免费 AI 尚未开放。你可以使用自己的密钥。",
-  "freeUsedUp": "你的免费额度暂时用完了。可以使用自己的密钥，或查看方案。",
+  "freeUsedUp": "你的免费额度暂时用完了。可以等它重新开始后继续，或查看方案。",
   "defaultFont": "文档字体",
   "fromPhone": "从此设备选择",
   "noVoicesPhone": "此设备没有应用可用的语音。",

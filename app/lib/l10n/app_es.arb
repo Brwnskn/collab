@@ -313,7 +313,7 @@
   "errEmailFailed": "No se pudo enviar el correo. Inténtalo de nuevo en un minuto.",
   "builtInUsedUp": "Las IA gratuitas limitadas han llegado a un límite de las empresas que las gestionan. Inténtalo más tarde o usa tu propia clave.",
   "builtInNotOpen": "Las IA gratuitas limitadas aún no están disponibles. Puedes usar tu propia clave.",
-  "freeUsedUp": "Has agotado por ahora lo que tienes gratis. Puedes usar tu propia clave o ver los planes.",
+  "freeUsedUp": "Has agotado por ahora lo que tienes gratis. Puedes seguir cuando empiece de nuevo o ver los planes.",
   "defaultFont": "Fuente para los documentos",
   "fromPhone": "De este dispositivo",
   "noVoicesPhone": "Este dispositivo no tiene voces que la app pueda usar.",

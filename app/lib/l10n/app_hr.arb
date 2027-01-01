@@ -313,7 +313,7 @@
   "errEmailFailed": "E-pošta se nije mogla poslati. Pokušaj ponovno za minutu.",
   "builtInUsedUp": "Ograničene besplatne AI dosegnule su ograničenje tvrtki koje ih vode. Pokušaj kasnije ili koristi vlastiti ključ.",
   "builtInNotOpen": "Ograničene besplatne AI još nisu dostupne. Možeš koristiti vlastiti ključ.",
-  "freeUsedUp": "Zasad si potrošio sve što imaš besplatno. Možeš koristiti vlastiti ključ ili pogledati pakete.",
+  "freeUsedUp": "Zasad si potrošio sve što imaš besplatno. Možeš nastaviti kad počne ispočetka ili pogledati pakete.",
   "defaultFont": "Font za dokumente",
   "fromPhone": "S ovog uređaja",
   "noVoicesPhone": "Ovaj uređaj nema glasove koje aplikacija može koristiti.",

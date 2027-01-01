@@ -313,7 +313,7 @@
   "errEmailFailed": "Laiško išsiųsti nepavyko. Bandyk dar kartą po minutės.",
   "builtInUsedUp": "Riboti nemokami DI pasiekė juos valdančių įmonių nustatytą ribą. Bandyk vėliau arba naudok savo raktą.",
   "builtInNotOpen": "Riboti nemokami DI dar neveikia. Gali naudoti savo raktą.",
-  "freeUsedUp": "Kol kas išnaudojai viską, ką turi nemokamai. Gali naudoti savo raktą arba peržiūrėti planus.",
+  "freeUsedUp": "Kol kas išnaudojai viską, ką turi nemokamai. Gali tęsti, kai jis prasidės iš naujo, arba peržiūrėti planus.",
   "defaultFont": "Dokumentų šriftas",
   "fromPhone": "Iš šio įrenginio",
   "noVoicesPhone": "Šiame įrenginyje nėra balsų, kuriuos programėlė galėtų naudoti.",

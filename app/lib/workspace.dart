@@ -906,7 +906,7 @@ class Workspace extends ChangeNotifier {
     }
     final Turn t;
     try {
-      t = await way.turn('${_transcript(of ?? c.messages)}\n\nUser: ${words.replaceAll('\n', ' ')}');
+      t = await way.turn('${_transcript(of ?? c.messages)}\n\nUser: ${words.replaceAll('\n', ' ')}', own: usage.own);
     } on AiProblem catch (e) {
       blockedBy = const {'limit', 'not_open', 'offline'}.contains(e.name) ? e.name : 'safety_failed';
       return false;
@@ -1204,7 +1204,7 @@ class Workspace extends ChangeNotifier {
         final first = words.isEmpty ? files.first.name : words.split('\n').first;
         c.title = first.length > 48 ? '${first.substring(0, 48)}…' : first;
       }
-      if (!paid && !byRelay) usage.messages++;
+      if (!paid && !byRelay) usage.sentAlone();
       changed();
       // The dispatcher asked something, so this is its answer.
       if (to == null && (c.team?.asking ?? false)) {
@@ -1313,7 +1313,7 @@ class Workspace extends ChangeNotifier {
         if (!_letIn(c, ahead, _mayGo(c, await _checkSafety(c, words, only: ai)))) return false;
       }
       said.add(user);
-      if (!paid && !byRelay) usage.messages++;
+      if (!paid && !byRelay) usage.sentAlone();
       changed();
       await _speak(c, ai, Ask.answer, _private, into: said);
       return true;
@@ -1778,7 +1778,7 @@ class Workspace extends ChangeNotifier {
     _stopped = false;
     _checkFailed = false;
     if (!hasKey(ai) && !practice) {
-      final t = await relay!.turn('The user asks for help with grammar and spelling in this text.\n\nUser: $text');
+      final t = await relay!.turn('The user asks for help with grammar and spelling in this text.\n\nUser: $text', own: usage.own);
       if (t.usage case final u?) usage.take(u);
       if (t.result != 'ok') throw AiProblem(const {'hours', 'messages'}.contains(t.result) ? t.result : 'declined');
       _turn = t.id;

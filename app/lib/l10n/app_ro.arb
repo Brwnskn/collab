@@ -313,7 +313,7 @@
   "errEmailFailed": "E-mailul nu a putut fi trimis. Încearcă din nou peste un minut.",
   "builtInUsedUp": "IA-urile gratuite limitate au atins o limită stabilită de companiile care le administrează. Încearcă mai târziu sau folosește propria ta cheie.",
   "builtInNotOpen": "IA-urile gratuite limitate nu sunt încă disponibile. Poți folosi propria ta cheie.",
-  "freeUsedUp": "Deocamdată ai consumat tot ce ai gratuit. Poți folosi propria ta cheie sau poți vedea abonamentele.",
+  "freeUsedUp": "Deocamdată ai consumat tot ce ai gratuit. Poți continua când o ia de la capăt sau poți vedea abonamentele.",
   "defaultFont": "Fontul documentelor",
   "fromPhone": "De pe acest dispozitiv",
   "noVoicesPhone": "Acest dispozitiv nu are voci pe care aplicația să le poată folosi.",

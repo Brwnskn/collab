@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-154 failures:
+156 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
-- 63 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 36 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 62 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 39 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 23 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files ff24d51573413571.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 6c571844c77f9f74, so the app has changed since.
+Server tests: 83 of 83 passed, run by this program on Dec 31, 2026, server files 11d1a8b0ec01bc8c.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 8339d21eaa54c81a, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -17,7 +17,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Cause:** Numbered database values are not read the same way by every version of Node.
 - **Files:** server/src/sqlite.js
 - **Test results:**
-  - All 82 server tests: PASSED now, on exactly these files
+  - All 83 server tests: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
 ## F02: PROVEN
@@ -25,7 +25,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Cause:** The same cause as F01.
 - **Files:** server/src/sqlite.js
 - **Test results:**
-  - All 82 server tests: PASSED now, on exactly these files
+  - All 83 server tests: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
 ## F03: PROVEN
@@ -1278,10 +1278,27 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “the plans page picks nothing for you, says nothing of ads, and paying opens the plan” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F154: PROVEN FOR AN OLDER VERSION
+## F154: NOT PROVEN
 - **How to see it:** Open Help and read the part about the free limits.
 - **Cause:** Nobody read Help again after F51.
 - **Files:** tools/help, app/test/widget_test.dart
 - **Test results:**
-  - “free AIs answer on the user\'s own key, and nothing answers without one” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa. OLDER: the app has changed since, so it has to run again
+  - “Help says about the 20 messages what the count does” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F155: NOT PROVEN
+- **How to see it:** Use up the 20 messages and look for a button about keys.
+- **Cause:** No test looked at the buttons there.
+- **Files:** app/lib/screen.dart, tools/words.txt
+- **Test results:**
+  - “no key is offered when the messages or the hours are used up” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F156: NOT PROVEN
+- **How to see it:** Send messages with your own key while the real server is on, and watch the number left.
+- **Cause:** There was no real server to try it with.
+- **Files:** app/lib/models.dart, app/lib/workspace.dart, app/lib/relay.dart, server/src/app.js
+- **Test results:**
+  - “messages with a person\'s own keys count toward the 20, and no number from the app wins anything” in `server/test/complete.test.js`: PASSED now, on exactly these files
+  - “the server\'s count never wipes out the messages with own keys” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** A new run of the app’s tests.

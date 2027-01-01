@@ -568,12 +568,16 @@ class Usage {
   factory Usage.fromJson(Json j) => Usage()
     ..day = j['day'] ?? ''
     ..messages = j['messages'] ?? 0
+    ..own = j['own'] ?? 0
     ..week = j['week'] ?? ''
     ..seconds = j['seconds'] ?? 0;
   static const messagesPerDay = 20;
   static const secondsPerWeek = 10 * 3600;
   String day = '';
   int messages = 0;
+
+  /// How many of them went out with the user's own keys. The server never sees those, so the app adds them to its count.
+  int own = 0;
   String week = '';
   int seconds = 0;
 
@@ -586,7 +590,7 @@ class Usage {
     final thisWeek = _date(monday(now));
     if (day != today) {
       day = today;
-      messages = 0;
+      messages = own = 0;
     }
     if (week != thisWeek) {
       week = thisWeek;
@@ -594,11 +598,19 @@ class Usage {
     }
   }
 
-  /// Takes over the server's count, which is the one that decides.
+  /// A message with the user's own key. It counts like every other.
+  void sentAlone() {
+    messages++;
+    own++;
+  }
+
+  /// Takes over the server's count, which is the one that decides, and adds what went out with the user's own keys.
   void take(Json count) {
-    day = count['day'] as String? ?? day;
+    final theirs = count['day'] as String? ?? day;
+    if (theirs != day) own = 0;
+    day = theirs;
     week = count['week'] as String? ?? week;
-    messages = (count['messages'] as num?)?.toInt() ?? messages;
+    if (count['messages'] case final num n) messages = n.toInt() + own;
     seconds = (count['seconds'] as num?)?.toInt() ?? seconds;
   }
 
@@ -608,6 +620,7 @@ class Usage {
   Json toJson() => {
         'day': day,
         'messages': messages,
+        'own': own,
         'week': week,
         'seconds': seconds,
       };

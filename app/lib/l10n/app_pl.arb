@@ -313,7 +313,7 @@
   "errEmailFailed": "Nie udało się wysłać e-maila. Spróbuj ponownie za minutę.",
   "builtInUsedUp": "Ograniczone darmowe AI osiągnęły limit firm, które je prowadzą. Spróbuj później lub użyj własnego klucza.",
   "builtInNotOpen": "Ograniczone darmowe AI nie są jeszcze dostępne. Możesz użyć własnego klucza.",
-  "freeUsedUp": "Na razie wykorzystano wszystko, co masz za darmo. Możesz użyć własnego klucza lub zobaczyć plany.",
+  "freeUsedUp": "Na razie wykorzystano wszystko, co masz za darmo. Możesz kontynuować, gdy zacznie się od nowa, lub zobaczyć plany.",
   "defaultFont": "Czcionka dokumentów",
   "fromPhone": "Z tego urządzenia",
   "noVoicesPhone": "To urządzenie nie ma głosów, których aplikacja może użyć.",

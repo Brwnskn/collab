@@ -97,6 +97,18 @@ test('20 free messages a day, two devices cannot share the last one, and changin
   assert.equal((await w.turn(me)).usage.messages, 1);
 });
 
+test('messages with a person\'s own keys count toward the 20, and no number from the app wins anything', async () => {
+  const w = setup();
+  const me = await w.join('a@example.com');
+  const send = (own) => { w.now += 20_000; return w.call('POST', '/v1/turn', { text: 'User: hi', offset: 0, own }, me.token); };
+  for (let i = 0; i < 5; i++) assert.equal((await send(14)).result, 'ok');
+  for (let i = 0; i < 2; i++) assert.equal((await send(15)).result, 'messages', '5 here and 15 with own keys are 20');
+  assert.equal((await send(14)).result, 'ok');
+  assert.equal((await send(14)).result, 'messages', '6 here and 14 with own keys are 20');
+  for (const own of [-50, 'x', null, undefined, -Infinity]) assert.equal((await send(own)).result, 'ok', 'a bad number counts as none');
+  assert.equal((await send(1e9)).result, 'messages');
+});
+
 test('10 free hours a week, counting only active time', async () => {
   const w = setup();
   const me = await w.join('a@example.com');

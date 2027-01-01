@@ -313,7 +313,7 @@
   "errEmailFailed": "E-mail se nepodařilo odeslat. Zkus to znovu za minutu.",
   "builtInUsedUp": "Omezené AI zdarma dosáhly limitu firem, které je provozují. Zkus to později nebo použij vlastní klíč.",
   "builtInNotOpen": "Omezené AI zdarma zatím nejsou dostupné. Můžeš použít vlastní klíč.",
-  "freeUsedUp": "Prozatím jsi vyčerpal všechno, co máš zdarma. Můžeš použít vlastní klíč nebo se podívat na tarify.",
+  "freeUsedUp": "Prozatím jsi vyčerpal všechno, co máš zdarma. Můžeš pokračovat, až začne znovu, nebo se podívat na tarify.",
   "defaultFont": "Písmo dokumentů",
   "fromPhone": "Z tohoto zařízení",
   "noVoicesPhone": "Toto zařízení nemá hlasy, které by aplikace mohla použít.",

@@ -68,8 +68,9 @@ class Relay {
     }
   }
 
-  Future<Turn> turn(String text) async {
-    final j = await _call('/v1/turn', {'text': text, 'offset': offset});
+  /// [own] is how many messages went out today with the user's own keys. Only the number, never the words.
+  Future<Turn> turn(String text, {int own = 0}) async {
+    final j = await _call('/v1/turn', {'text': text, 'offset': offset, 'own': own});
     return Turn('${j['result']}',
         id: j['turn'] as String?, care: j['care'] == true, usage: (j['usage'] as Map?)?.cast<String, dynamic>());
   }

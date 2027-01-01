@@ -1078,6 +1078,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
                 onPressed: () {
                   w.usage
                     ..messages = 0
+                    ..own = 0
                     ..seconds = 0;
                   PracticeAi.usedUp.clear();
                   w

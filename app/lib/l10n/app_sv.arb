@@ -313,7 +313,7 @@
   "errEmailFailed": "Mejlet gick inte att skicka. Försök igen om en minut.",
   "builtInUsedUp": "De begränsade gratis-AI:erna har nått en gräns som satts av företagen som driver dem. Försök senare eller använd din egen nyckel.",
   "builtInNotOpen": "De begränsade gratis-AI:erna är inte öppna än. Du kan använda din egen nyckel.",
-  "freeUsedUp": "Du har för tillfället använt allt du får gratis. Du kan använda din egen nyckel eller titta på abonnemangen.",
+  "freeUsedUp": "Du har för tillfället använt allt du får gratis. Du kan fortsätta när det börjar om, eller titta på abonnemangen.",
   "defaultFont": "Typsnitt för dokument",
   "fromPhone": "Från den här enheten",
   "noVoicesPhone": "Enheten har inga röster som appen kan använda.",
