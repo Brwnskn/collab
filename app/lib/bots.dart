@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import 'ai.dart';
-import 'colors.dart';
 import 'models.dart';
 import 'panels.dart' show showKeys;
 import 'ui.dart';

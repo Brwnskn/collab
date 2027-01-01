@@ -71,7 +71,7 @@ Future<void> whileAway() async {
   _away.setMethodCallHandler((call) async {
     if (call.method == 'stop') {
       stop = true;
-      mine?.cutOff();
+      mine?.cutShort();
     }
     return null;
   });
@@ -79,7 +79,7 @@ Future<void> whileAway() async {
     // Nobody looks at the table now, so the most that an Android device can have is enough.
     final (:session, :workspace, :lock) = await _make(4);
     mine = workspace;
-    if (stop) workspace.cutOff();
+    if (stop) workspace.cutShort();
     await Future.wait([session.begin(), workspace.open(), if (lock != null) lock.begin()]);
     if (session.account?.email case final who?) await workspace.openFor(who);
     // It waits until everything is written. Only then may Android end this copy.

@@ -268,7 +268,7 @@ class Workspace extends ChangeNotifier {
   /// True when Android wants the copy without a screen to end. What it had begun is done again later.
   bool _cut = false;
   bool get wasCut => _cut;
-  void cutOff() {
+  void cutShort() {
     _cut = true;
     stop();
   }
@@ -1046,7 +1046,7 @@ class Workspace extends ChangeNotifier {
         due.tries = 2;
       }
       doneNow.add(due.copy());
-      _plan();
+      _planNext();
       return true;
     }
     // A chat of its own, so a chat that the user has prepared stays as it is. From here to the question there is no wait.
@@ -1083,11 +1083,11 @@ class Workspace extends ChangeNotifier {
       due.tries = 2;
     }
     doneNow.add(due.copy());
-    _plan();
+    _planNext();
     return true;
   }
 
-  void _plan() {
+  void _planNext() {
     scheduled.sort((a, b) => a.at.compareTo(b.at));
     onPlan?.call(nextPlanned);
     changed(now: true);
@@ -1096,12 +1096,12 @@ class Workspace extends ChangeNotifier {
   /// Adds one, or keeps the changes to one that is there.
   void schedule(Scheduled x) {
     if (!scheduled.contains(x)) scheduled = [...scheduled, x];
-    _plan();
+    _planNext();
   }
 
   void unschedule(Scheduled x) {
     scheduled.remove(x);
-    _plan();
+    _planNext();
   }
 
   void addMoney(Entry x) {

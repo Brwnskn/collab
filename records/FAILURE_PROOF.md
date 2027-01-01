@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-190 failures:
+191 failures:
 - 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 57 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 58 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 7e1a9f663445fcf1, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 94928b585187f967, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1600,3 +1600,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “scrolling through many photos again and again does not fill the store of opened pictures” in `app/test/widget_test.dart`: NOT RUN YET
   - “a month with many photos opens only those near the screen” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Scroll through 300 photos on a small phone and look at the memory.
+
+## F191: NOT PROVEN
+- **How to see it:** Compile the app.
+- **Cause:** Three places stopped it.
+- **Files:** app/lib/workspace.dart, app/lib/main.dart, app/lib/screen.dart
+- **Test results:**
+  - “a scheduled item starts once, also when it is called several times at once” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the copy without a screen stops when the app opens, writes everything, and the work is done again” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** None needed beyond the test.

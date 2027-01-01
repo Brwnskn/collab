@@ -1467,7 +1467,7 @@ class _MainScreenState extends State<MainScreen> {
     return [
       for (final c in found) if (c.pinned) row(c),
       for (final name in sections) ...[
-        Padding(padding: const EdgeInsets.fromLTRB(14, 10, 14, 2), child: Text(name, style: soft(context).copyWith(fontWeight: FontWeight.bold))),
+        Padding(padding: const EdgeInsets.fromLTRB(14, 10, 14, 2), child: Text(name, style: soft(context)?.copyWith(fontWeight: FontWeight.bold))),
         for (final c in found) if (!c.pinned && c.section == name) row(c),
       ],
       if (sections.isNotEmpty) const Divider(height: 12),

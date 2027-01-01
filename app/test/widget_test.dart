@@ -3298,7 +3298,7 @@ void main() {
       final lost = awayReport(t, w, done, saved: false), fine = awayReport(t, w, done, saved: true);
       expect([fine['state'], fine['title']], ['saved', t.schedReady]);
       expect([lost['state'], lost['title']], ['unsaved', t.schedFailed]);
-      w.cutOff();
+      w.cutShort();
       final cut = awayReport(t, w, done, saved: true);
       expect([cut['state'], cut['title']], ['stopped', null]);
       expect(await w.settle(), isFalse, reason: 'the last save failed, and it says so');
@@ -3387,7 +3387,7 @@ void main() {
       while (!away.busy) {
         await Future<void>.delayed(const Duration(milliseconds: 1));
       }
-      away.cutOff();
+      away.cutShort();
       expect(await run, isTrue);
       expect(timesAsked(away, 'Cut off'), 0, reason: 'half an answer is no answer');
       expect((away.scheduled.single.tries, away.scheduled.single.last, away.nextPlanned), (1, null, now));
