@@ -35,6 +35,7 @@ import 'package:collabrater/screen.dart' show whyNoAnswer;
 import 'package:collabrater/ui.dart' show T, folderFor, freeName, legalCover, saveForTests;
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
+import 'package:collabrater/voice.dart' show InsideVoice, insideVoice;
 import 'package:flutter_quill/flutter_quill.dart' show FlutterQuillLocalizations;
 import 'package:collabrater/windows.dart' show AiWindows, seatFont, tableSeats;
 import 'package:collabrater/workspace.dart';
@@ -1595,7 +1596,8 @@ void main() {
       for (final ai in ['gemini', 'gpt-oss', 'mistral-small']) {
         await tap(tester, find.byKey(Key('get-$ai')));
         if (ai == 'gemini') {
-          expect(find.textContaining('isn’t responsible for them'), findsOneWidget);
+          // The page behind the window says it too.
+          expect(find.descendant(of: find.byType(AlertDialog), matching: find.textContaining('isn’t responsible for them')), findsOneWidget);
           await tap(tester, find.byKey(const Key('yes')));
         }
         expect(find.textContaining('Copy the key right away'), findsOneWidget);
@@ -3716,6 +3718,9 @@ void main() {
   testWidgets('a new person picks the language first, and is asked only once', (tester) async {
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
     tester.platformDispatcher.localesTestValue = [const Locale('de', 'DE')];
+    // Each screen test has a clock of its own, and it stops with the test. What the voice began under an earlier test's clock
+    // would never end here, and the button waits for it.
+    insideVoice = InsideVoice();
     final store = MemoryStore();
     final german = await AppLocalizations.delegate.load(const Locale('de')), greek = await AppLocalizations.delegate.load(const Locale('el'));
     Future<s.Session> start() async {
@@ -3737,6 +3742,7 @@ void main() {
     await tester.ensureVisible(find.text('Ελληνικά').last);
     await tester.tap(find.text('Ελληνικά').last);
     await tester.pumpAndSettle();
+    expect(tester.widget<FilledButton>(find.byKey(const Key('firstNext'))).onPressed, isNotNull, reason: 'the button is ready');
     await tester.tap(find.byKey(const Key('firstNext')));
     await tester.pumpAndSettle();
     expect(find.text(greek.welcomeTitle), findsOneWidget);

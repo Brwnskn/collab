@@ -92,7 +92,7 @@ void main() {
     await press(tester, find.byKey(const Key('yes')));
     await picture(tester, '8-setup-5');
     // No real provider traffic in this controlled test.
-    for (final ai in ['gemini', 'groq']) {
+    for (final ai in ['gemini', 'gpt-oss']) {
       final said = await tester.runAsync(() async {
         try {
           await w.addKey(ai, 'not-a-real-key', trial: true);

@@ -854,6 +854,8 @@ class PlainChatAi extends KeyedAi {
     final found = await get(Uri.https(host, '$path/models'));
     // Typhoon sends the bare list.
     final list = found is List ? found : (found as Map)['data'] as List;
+    // A list with nothing in it is a broken answer. It does not say that this one AI is gone.
+    if (list.isEmpty) throw const AiProblem('failed');
     return {for (final m in list) if (wanted((m as Map)['id'] as String)) m['id'] as String}.toList();
   }
 }

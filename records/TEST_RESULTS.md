@@ -140,3 +140,12 @@ Runs 53062475167 (app, Linux and Mac) and 53062475593 (calls), each once, as Car
 - What did run on Linux passed: 21 tests, among them all 8 for listening on Linux, and all 76 with the real voice and ear.
 - On the Mac 20 passed. The rest did not start for the same reason.
 - The call tests and the real video calls did not start, because of one name in the test itself (F133).
+
+## GitHub, Dec 31, 2026, version 1407004: 5 tests fail
+Runs 53063842321 (app, Linux and Mac) and 53063842293 (calls), each once, as Carl approved.
+- App, Linux: 249 passed, 5 failed, 77 skipped. Mac: 247 passed, the same 5 failed, 79 skipped.
+- Skipped on Linux: 71 tests with the real voice, which have a step of their own: 76 of 76 passed there. The 6 others make pictures of the home page and only run in the picture check.
+- Calls: all 13 tests passed, real calls between three people passed, and the real call in the app's own window passed.
+- The whole app, used like a person would: 4 passed, 1 failed (F139).
+- Real AI companies, asked with a made-up key: all in the app's main list say that the key is wrong, as they should. Two others answer differently: Jamba's company says that the AI no longer exists, and Bielik's gives an answer the app does not understand.
+- One of the five was a mistake in the app (F135). The four others, and F139, were mistakes in the tests.

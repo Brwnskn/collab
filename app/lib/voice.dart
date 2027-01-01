@@ -420,7 +420,8 @@ class InsideVoice {
 }
 
 /// The app has one ear and one voice.
-final insideVoice = InsideVoice();
+/// Only a test ever puts another one here.
+InsideVoice insideVoice = InsideVoice();
 
 /// The sound in a wav file that Ear.kt made: 16,000 numbers a second, after 44 letters of heading.
 Float32List soundOf(Uint8List wav) {

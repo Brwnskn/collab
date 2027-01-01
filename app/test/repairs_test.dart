@@ -76,7 +76,7 @@ void main() {
     addTearDown(() => messenger.setMockMethodCallHandler(device, null));
     Object? answer;
     messenger.setMockMethodCallHandler(device, (call) async {
-      expect((call.method, call.arguments), ('pack', {'name': 'ear_world'}));
+      expect([call.method, call.arguments], ['pack', {'name': 'ear_world'}]);
       return answer;
     });
     answer = {'got': 91000000, 'all': 365000000};
@@ -124,7 +124,7 @@ void main() {
         asked.add('${r.url}');
         return good(r);
       });
-      expect((p.names, p.sizeOf('voice_ga'), p.begun('voice_ga', folder.path)), ({'voice_ga'}, 6, false));
+      expect([p.names, p.sizeOf('voice_ga'), p.begun('voice_ga', folder.path)], [{'voice_ga'}, 6, false]);
       expect(await p.fetch('voice_ga', folder.path, (got, all) => told.add((got, all))), isTrue);
       expect(file().readAsBytesSync(), [...first, ...second]);
       expect(asked, ['https://voices.test/2/voice_ga/voice-ga.onnx.aaa', 'https://voices.test/2/voice_ga/voice-ga.onnx.aab']);
