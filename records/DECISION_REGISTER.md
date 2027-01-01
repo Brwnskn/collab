@@ -57,3 +57,4 @@
 - **Dec 31, 2026, found by ChatGPT:** A backup without a password must not reach a cloud, because the privacy statement promises a lock. So Back up to my cloud always asks for a password. For backups on the device the user still decides, as Carl said.
 - **Dec 31, 2026, chosen by Claude, for Carl to confirm:** Video calls for more than 4 people stop at 8 and stay free, straight from device to device. The other way, a company's video server, holds more people and costs money above its free amount.
 - **Dec 31, 2026, Carl:** Saving, the shorter sign-up and email go into the real code once ChatGPT passes them. ChatGPT passed draft 3beeb58 the same day. No build was started.
+- **Dec 31, 2026, Carl by voice:** The paid plan costs $5 a month (D07 said $2.50).

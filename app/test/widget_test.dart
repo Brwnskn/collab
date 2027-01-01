@@ -67,7 +67,7 @@ class _FakeShop implements Shop {
   @override
   Stream<Sale> get sales => talk.stream;
   @override
-  Future<String?> price() async => open ? r'$2.50' : null;
+  Future<String?> price() async => open ? r'$5.00' : null;
   @override
   Future<bool> buy(String owner, {String ticket = ''}) async {
     this.owner = owner;
@@ -609,7 +609,7 @@ void main() {
       w.startSelling();
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('sellNews')), findsOneWidget);
-      expect(find.textContaining('2.50'), findsWidgets);
+      expect(find.textContaining('5.00'), findsWidgets);
       await tap(tester, find.byKey(const Key('sellNewsOk')));
       expect(w.paid, isFalse);
       w.changed();
@@ -756,7 +756,7 @@ void main() {
       expect(tester.widget<FilledButton>(find.byKey(const Key('pay'))).onPressed, isNull);
       expect(find.textContaining('not the AI models'), findsOneWidget);
       expect(find.textContaining('unlimited plan with an AI company'), findsOneWidget);
-      await tap(tester, find.text('\$2.50 a month').last);
+      await tap(tester, find.text('\$5.00 a month').last);
       await tap(tester, find.byKey(const Key('pay')));
       expect(world.w.paid, isTrue);
       await close(tester, world);
@@ -1734,7 +1734,7 @@ void main() {
       final pay = Pay(api, () => 'token', shop: shop, onPaid: () async => opened++);
       addTearDown(pay.dispose);
       await pay.lookUpPrice();
-      expect(pay.price, r'$2.50');
+      expect(pay.price, r'$5.00');
       await pay.buy();
       expect(shop.owner, 'owner-1');
       expect(pay.news, PayNews.busy);
@@ -1776,7 +1776,7 @@ void main() {
     testWidgets('Windows: Microsoft\'s own payment window for a Store copy, and the website for any other', (tester) async {
       const device = MethodChannel('collabrater/device');
       final asked = <String>[];
-      String? price = r'$2.50', bought = 'bought', key = 'a-key', owns;
+      String? price = r'$5.00', bought = 'bought', key = 'a-key', owns;
       tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(device, (call) async {
         asked.add(call.method);
         if (call.method == 'storeKey') expect(call.arguments, {'ticket': 'ticket-1', 'owner': 'owner-1'});

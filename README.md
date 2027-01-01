@@ -43,7 +43,7 @@ There are no passwords.
 | Red alerts | Save the kind of danger and the account, never the words, and email the owner. At most 5 alert emails a day |
 | Reports | One per person per account. A report alone blocks nobody |
 | Blocking | Under 18: undone by email code plus a $2 card charge. Blocked by the owner: only the owner can undo it |
-| Country prices | India $1.50, South America $1, everywhere else $2.50. Change with `COUNTRY_PRICES`. Each app store must be set to the same prices |
+| Country prices | India $1.50, South America $1, everywhere else $5. Change with `COUNTRY_PRICES`. Each app store must be set to the same prices |
 | Daily backup | Account records only, locked with `BACKUP_KEY`, kept 14 days. `server/tools/restore.js` brings one back, without anyone who deleted their account |
 
 ### Private dashboard

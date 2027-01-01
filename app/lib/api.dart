@@ -35,7 +35,7 @@ class SignInResult {
 }
 
 class Account {
-  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 250, this.usage, this.selling = true});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true});
   final String email;
   final bool paid;
 
@@ -170,7 +170,7 @@ class HttpApi extends Api {
       selling: data['selling'] as bool? ?? true,
       country: data['country'] as String? ?? 'US',
       region: data['region'] as String? ?? 'us',
-      cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 250,
+      cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 500,
       usage: (data['usage'] as Map?)?.cast<String, dynamic>(),
     );
   }

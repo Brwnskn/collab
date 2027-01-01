@@ -104,7 +104,7 @@ class Workspace extends ChangeNotifier {
   Pay? pay;
   String region = 'us';
   String country = 'US';
-  int cents = 250;
+  int cents = 500;
   Account? _account;
   bool ready = false;
   bool damaged = false;

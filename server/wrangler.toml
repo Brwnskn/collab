@@ -54,5 +54,5 @@ SITE_URL = ""
 #   https://YOUR-SITE/v1/billing/google-news?key=THAT-WORD  and  https://YOUR-SITE/v1/billing/apple-news?key=THAT-WORD
 # STORE_CHECKS = how many purchases are looked at again each hour, 8 if left out. That is enough for about 190 buyers. Raise it as buyers grow.
 # STORE_TESTS = "yes" also takes the stores' pretend purchases. Never on the real server.
-# Leave out to use the built-in list: India $1.50, South America $1, everywhere else $2.50.
+# Leave out to use the built-in list: India $1.50, South America $1, everywhere else $5.
 # COUNTRY_PRICES = "IN=1.50,BR=1.00"

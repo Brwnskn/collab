@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- The paid plan costs $5 a month in place of $2.50, as Carl decided. India stays $1.50 and South America $1. Nobody is charged yet. NOT run yet.
 - The app from Google Play asks too before it downloads the voice for a language, and says how large it is, as Carl decided. Before, it came by itself there. Help says so in 33 languages. The Google Play version has never been built. NOT run yet.
 - Help says that the app follows the language of the device, and that an app from the store then fetches the voice for that language only, which saves space, as Carl asked. 33 languages.
 - A test copy works for 60 days after it is made, on any device and without a code, and then stops everywhere, as Carl decided. Its first page shows the last day, and says that the account made there signs nobody up for CollabRater. The tester guide says so too. 33 languages. After that day a page says that the copy no longer works and that nothing can be saved in it, and one button turns the person's chats, documents, pictures and files into Word files and ordinary files in one ZIP. It asks the AIs nothing more. A finished copy for the stores has no last day. NOT run yet.

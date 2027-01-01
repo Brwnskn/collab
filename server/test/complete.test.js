@@ -282,7 +282,7 @@ test('the real server does not sell without its own address and an owner', async
 
 test('prices follow the country', async () => {
   const config = loadConfig({ CODE_SECRET: 'x'.repeat(32) });
-  assert.deepEqual(['US', 'IN', 'BR', 'DE', undefined].map((c) => priceFor(config, c).cents), [250, 150, 100, 250, 250]);
+  assert.deepEqual(['US', 'IN', 'BR', 'DE', undefined].map((c) => priceFor(config, c).cents), [500, 150, 100, 500, 500]);
   assert.throws(() => loadConfig({ CODE_SECRET: 'x'.repeat(32), COUNTRY_PRICES: 'IN=cheap' }));
   const w = setup();
   w.where = { country: 'IN', network: 'n' };

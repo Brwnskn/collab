@@ -39,7 +39,7 @@ void main() {
   test('sign up, chat with the built-in AIs, and be counted by the server', () async {
     final (session, w) = await join('one@example.com');
     expect(await log.readAsString(), contains('Tu código de CollabRater'), reason: 'the email comes in the language of the app');
-    expect((w.country, w.region, w.cents), ('US', 'us', 250));
+    expect((w.country, w.region, w.cents), ('US', 'us', 500));
     expect(await w.send('hello'), isTrue);
     expect(w.current!.messages.map((m) => m.problem), everyElement(isNull));
     expect(w.current!.messages[1].text, 'Pretend answer from gpt-oss.');
