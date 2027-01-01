@@ -659,7 +659,7 @@
 602|Vse v eni datoteki: besedilo, viri, slike in datoteke
 603|Samo besedilo in viri, za lepljenje drugam
 604|Datoteka z vsem zavzame približno {size} v tej napravi.
-605|Galerija
+605|Knjižnica
 606|Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.
 607|Samo slike in diagrami, kot datoteke
 608|Slika je kopirana. Zdaj jo lahko prilepiš.
@@ -670,7 +670,7 @@
 675|Enkrat
 676|Vsak dan
 677|Vsak teden
-678|CollabRater to naredi ob tem času, če je aplikacija odprta. Če je zaprta, to naredi, ko jo naslednjič odpreš. Odgovor je v novem klepetu.
+678|V sistemu Android CollabRater dela približno ob izbranem času, tudi ko je zaprt, in ti pošlje obvestilo. V drugih napravah mora biti aplikacija odprta. Če je bila zaprta, delo opravi, ko jo odpreš. Odgovor je v novem klepetu.
 679|Osebne finance
 680|Znesek
 681|Za kaj?
@@ -721,4 +721,15 @@
 726|CollabRater potrebuje vsaj 3 GB pomnilnika in procesor z vsaj 2 jedroma. Ta naprava ima manj.
 727|Kako dobiš ključ: vodnik podjetja {company}
 728|Dostopni ključi
-729|Galerija hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo.
+729|Knjižnica hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo. Varnostno kopijo imej v dveh napravah.
+730|Knjižnica sama hrani tvoje slike, dokumente in datoteke. Dokumenti in obrazci Word se prenesejo kot PDF.
+731|Od ponedeljka do petka
+732|Vsak mesec
+733|Kdo to naredi?
+734|Naredi zdaj
+735|Odgovor je pripravljen
+736|Tega ni bilo mogoče narediti
+737|CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš.
+738|CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
+739|Ne uporabljamo piškotkov. Spletna stran si zapomni samo tvoj jezik in prijavo, v tvojem brskalniku. Tvojih klepetov, fotografij in datotek ne shranjujemo. Hranimo samo to, kar potrebuje tvoj račun, na primer e-poštni naslov. Če plačaš, ima podatke o kartici plačilno podjetje, ne mi.
+740|Tvoja shramba v oblaku

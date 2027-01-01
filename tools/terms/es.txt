@@ -8,6 +8,7 @@ No puedes usar CollabRater para amenazar a nadie ni para planear o causar daño.
 ## Planes y precio
 El plan gratis da 10 horas de tiempo activo a la semana. El tiempo sin usar no se acumula, y las horas empiezan de nuevo el lunes. El plan de pago no tiene límite de tiempo semanal. El precio completo se muestra antes de que pagues. Se renueva cada mes hasta que canceles.
 ## Tus propias claves y lo que cuestan las IA
+CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas. CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.
 Las claves las dan las empresas de IA, no nosotros. Tu clave es un acuerdo entre tú y esa empresa. Tú eliges las empresas de IA y les pagas directamente, según sus precios y reglas. CollabRater no vende IA, no fija esos precios y no controla ni paga esos cargos. Los precios pueden cambiar en cualquier momento.
 ## Equipos de bots
 Los bots funcionan solo con tu propia clave, los créditos de tu propio plan o tu propio ordenador. Más bots significan más uso. Fija un límite de gasto en cada empresa de IA antes de iniciar un equipo.
@@ -52,6 +53,8 @@ Si hablas en lugar de escribir, tu voz se convierte en texto. En Android y Linux
 Una videollamada se hace en el servicio que elijas, como Google Meet, Microsoft Teams o Zoom. Esa empresa recibe la llamada y sigue su propia política de privacidad. La llamada nunca pasa por B².
 ## Leer mi correo
 Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón. Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
+## Cookies
+No usamos cookies. El sitio web solo recuerda tu idioma y tu inicio de sesión, en tu propio navegador. No guardamos tus chats, fotos ni archivos. Solo conservamos lo que tu cuenta necesita, como tu correo electrónico. Si pagas, la empresa de pagos guarda los datos de tu tarjeta, no nosotros.
 ## Almacenamiento en la nube
 Si guardas una copia de seguridad en un servicio en la nube, esa empresa gestiona el almacenamiento con sus propias condiciones y precios. El archivo se bloquea con tu contraseña antes de salir de la app.
 ## Tus opciones

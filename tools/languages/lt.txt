@@ -659,7 +659,7 @@
 602|Viskas viename faile: tekstas, šaltiniai, paveikslėliai ir failai
 603|Tik tekstas ir šaltiniai, įklijuoti kitur
 604|Failas su viskuo šiame įrenginyje užima apie {size}.
-605|Galerija
+605|Biblioteka
 606|Paveikslėlių dar nėra. Čia bus rodomi tavo pridėti ir DI sukurti paveikslėliai.
 607|Tik paveikslėliai ir schemos, kaip failai
 608|Paveikslėlis nukopijuotas. Dabar gali jį įklijuoti.
@@ -670,7 +670,7 @@
 675|Vieną kartą
 676|Kasdien
 677|Kas savaitę
-678|„CollabRater“ tai padaro tuo metu, jei programa atidaryta. Jei uždaryta, padaro kitą kartą ją atidarius. Atsakymas yra naujame pokalbyje.
+678|„Android“ įrenginiuose „CollabRater“ dirba maždaug pasirinktu laiku, net kai programa uždaryta, ir atsiunčia pranešimą. Kituose įrenginiuose programa turi būti atidaryta. Jei ji buvo uždaryta, darbą padaro, kai ją atidarai. Atsakymas yra naujame pokalbyje.
 679|Asmeniniai finansai
 680|Suma
 681|Kam?
@@ -721,4 +721,15 @@
 726|„CollabRater“ reikia bent 3 GB atminties ir procesoriaus su bent 2 branduoliais. Šiame įrenginyje jų mažiau.
 727|Kaip gauti raktą: {company} vadovas
 728|Prieigos raktai
-729|Galerijoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje.
+729|Bibliotekoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje. Laikyk atsarginę kopiją dviejuose įrenginiuose.
+730|Biblioteka pati saugo tavo paveikslėlius, dokumentus ir failus. Dokumentai ir „Word“ formos atsisiunčiami kaip PDF.
+731|Nuo pirmadienio iki penktadienio
+732|Kas mėnesį
+733|Kas tai daro?
+734|Daryti dabar
+735|Atsakymas paruoštas
+736|To padaryti nepavyko
+737|„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.
+738|„CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
+739|Slapukų nenaudojame. Svetainė prisimena tik tavo kalbą ir prisijungimą, tavo paties naršyklėje. Neišsaugome tavo pokalbių, nuotraukų ir failų. Laikome tik tai, ko reikia tavo paskyrai, pavyzdžiui, el. pašto adresą. Jei moki, kortelės duomenis saugo mokėjimų įmonė, o ne mes.
+740|Tavo debesies saugykla

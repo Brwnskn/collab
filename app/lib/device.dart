@@ -173,4 +173,24 @@ Future<bool> saveInFolder(String name, String folder, {Uint8List? bytes, String?
     await _device.invokeMethod<bool>('saveInFolder', {'name': name, 'folder': folder, 'bytes': bytes, 'path': path, 'replace': replace}) ?? false;
 
 /// Keeps the screen on during a video call.
+/// Android can start the app without a screen for a scheduled item. Other devices can't, so there it waits until the app is open.
+Future<void> wakeAt(DateTime? at) async {
+  if (defaultTargetPlatform != TargetPlatform.android) return;
+  try {
+    await _device.invokeMethod<void>('wakeAt', {'at': at?.millisecondsSinceEpoch});
+  } catch (_) {
+    // Then it is done the next time the app is open.
+  }
+}
+
+/// Asks once whether the app may show a notice when a scheduled item is done.
+Future<void> askNotices() async {
+  if (defaultTargetPlatform != TargetPlatform.android) return;
+  try {
+    await _device.invokeMethod<void>('askNotices');
+  } catch (_) {
+    // The work is done anyway, only without a notice.
+  }
+}
+
 Future<void> keepAwake(bool on) => _device.invokeMethod('awake', {'on': on});

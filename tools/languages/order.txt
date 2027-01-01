@@ -727,3 +727,14 @@ tooSmall
 keyGuide
 passKeys
 galleryFull
+galleryKeeps
+schedWorkdays
+schedMonthly
+schedWho
+schedNow
+schedReady
+schedFailed
+payKeys
+payCloud
+noCookies
+ownCloud

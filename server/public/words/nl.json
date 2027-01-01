@@ -32,6 +32,7 @@
 "freeHours": "10 uur per week",
 "freeMessages": "20 berichten per dag",
 "haveAccount": "Ik heb al een account",
+"help": "Hulp",
 "helpAdd": [
 "Een sleutel toevoegen",
 "1. Open Instellingen en daarna Sleutel toevoegen.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Wat een sleutel is",
+"CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.",
 "CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.",
 "Met een sleutel kan die AI aan jouw tafel zitten. Je kunt vragen stellen, hardop met de AI praten en samen met de andere je werk laten schrijven en controleren. De sleutel is van jou. Je vragen gaan rechtstreeks naar dat AI-bedrijf, en CollabRater telt niets bij de prijs op.",
-"Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord."
+"Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord.",
+"CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt."
 ],
 "helpWhere": [
 "Waar je elke sleutel krijgt",
@@ -74,6 +77,7 @@
 "manage": "Opzeggen, kaart wijzigen of bonnen bekijken",
 "month": "Maand",
 "next": "Doorgaan",
+"noCookies": "Wij gebruiken geen cookies. De website onthoudt alleen je taal en je aanmelding, in je eigen browser. We slaan je chats, foto’s en bestanden niet op. We bewaren alleen wat je account nodig heeft, zoals je e-mailadres. Als je betaalt, bewaart het betaalbedrijf je kaartgegevens, niet wij.",
 "noMessageCap": "Geen maximum van 20 berichten per dag",
 "noTimeLimit": "Geen tijdslimiet",
 "noticeTitle": "Voordat je begint",
@@ -83,6 +87,7 @@
 "passKeys": "Toegangssleutels",
 "payFailed": "De betaling is niet gelukt. Probeer het zo nog eens.",
 "payFor": "CollabRater geeft je AI’s één gedeelde plek om samen te werken. Ze zien elkaars antwoorden, elk spreekt voor zichzelf, en de wijzigingen die jij goedkeurt komen in één gedeeld plan.",
+"payKeys": "CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.",
 "payWaiting": "De betaling wordt nog bevestigd. Het betaalde abonnement gaat open zodra die binnen is.",
 "planPaid": "Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag.",
 "plansTitle": "Abonnementen",

@@ -32,6 +32,7 @@
 "freeHours": "10 tuntia viikossa",
 "freeMessages": "20 viestiä päivässä",
 "haveAccount": "Minulla on jo tili",
+"help": "Ohje",
 "helpAdd": [
 "Lisää avain",
 "1. Avaa Asetukset ja sitten Lisää avain.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Mikä avain on",
+"CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät.",
 "CollabRater ei toimi ilman avainta. Avain on tekoäly-yritykseltä saatava pitkä koodi, joka yhdistää CollabRaterin kyseisen yrityksen tekoälyyn. Esimerkiksi ChatGPT Plus -tilaus ei sisällä avainta. Avaimet luodaan erikseen yrityksen avainsivulla.",
 "Avaimella tuo tekoäly voi istua pöytääsi. Voit kysyä siltä, puhua sen kanssa ääneen ja antaa sen kirjoittaa ja tarkistaa työtäsi muiden kanssa. Avain on sinun. Kysymyksesi menevät suoraan tuolle tekoäly-yritykselle, eikä CollabRater lisää hintaan mitään.",
-"Luot avaimen kerran yritystä kohti, et jokaista kysymystä varten. Se on lukittuna laitteellasi eikä koskaan mene CollabRaterille. Jos haluat lopettaa, poista avain yrityksen verkkosivustolla. Silloin se ei toimi enää missään. Tämä ei ole se passkey, jolla puhelimissa kirjaudutaan ilman salasanaa."
+"Luot avaimen kerran yritystä kohti, et jokaista kysymystä varten. Se on lukittuna laitteellasi eikä koskaan mene CollabRaterille. Jos haluat lopettaa, poista avain yrityksen verkkosivustolla. Silloin se ei toimi enää missään. Tämä ei ole se passkey, jolla puhelimissa kirjaudutaan ilman salasanaa.",
+"CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät."
 ],
 "helpWhere": [
 "Mistä mikäkin avain saadaan",
@@ -74,6 +77,7 @@
 "manage": "Peruuta, vaihda kortti tai katso kuitit",
 "month": "Kuukausi",
 "next": "Jatka",
+"noCookies": "Emme käytä evästeitä. Sivusto muistaa vain kielesi ja kirjautumisesi, omassa selaimessasi. Emme tallenna keskustelujasi, kuviasi tai tiedostojasi. Säilytämme vain sen, mitä tilisi tarvitsee, kuten sähköpostiosoitteesi. Jos maksat, korttitietosi ovat maksuyrityksellä, eivät meillä.",
 "noMessageCap": "Ei 20 viestin päivärajaa",
 "noTimeLimit": "Ei aikarajaa",
 "noticeTitle": "Ennen kuin aloitat",
@@ -83,6 +87,7 @@
 "passKeys": "Pääsyavaimet",
 "payFailed": "Maksu ei mennyt läpi. Yritä hetken päästä uudelleen.",
 "payFor": "CollabRater antaa tekoälyillesi yhden yhteisen paikan työskennellä. Ne näkevät toistensa vastaukset, jokainen puhuu omasta puolestaan, ja hyväksymäsi muutokset menevät yhteen yhteiseen suunnitelmaan.",
+"payKeys": "CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät.",
 "payWaiting": "Maksua vahvistetaan vielä. Maksullinen paketti avautuu heti, kun maksu on perillä.",
 "planPaid": "Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa.",
 "plansTitle": "Tilaukset",

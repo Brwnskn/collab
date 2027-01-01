@@ -25,6 +25,7 @@ import 'languages.dart';
 import 'media.dart';
 import 'models.dart';
 import 'panels.dart';
+import 'picture.dart';
 import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
@@ -522,6 +523,11 @@ class _MainScreenState extends State<MainScreen> {
       _asked = null;
     });
     final sent = await sending;
+    if (sent) {
+      for (final f in files) {
+        f.letGo();
+      }
+    }
     if (!mounted || sent) return;
     // Nothing was sent, so give the words back.
     if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
@@ -904,7 +910,11 @@ class _MainScreenState extends State<MainScreen> {
     if (kind != null && mounted) _openBoard(kind);
   }
 
-  void _use(Attachment file) => setState(() => _files.add(file));
+  void _use(Attachment file) {
+    // It stays in the memory until it is sent, also when its old chat is deleted meanwhile.
+    unawaited(file.hold());
+    setState(() => _files.add(file));
+  }
 
   Future<void> _boardChats() async {
     if (w.busy || _private != null) return;
@@ -965,7 +975,7 @@ class _MainScreenState extends State<MainScreen> {
     }
     if (file != null && mounted) {
       setState(() => _files.add(file!));
-      if (file.bytes.length > 1024 * 1024 && w.current!.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
+      if (file.size > 1024 * 1024 && w.current!.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
     }
   }
 
@@ -1320,6 +1330,8 @@ class _MainScreenState extends State<MainScreen> {
             item(Icons.add, t.newChat, w.busy ? null : w.newChat, key: 'newChat'),
             item(Icons.visibility_off_outlined, t.temporaryChat, w.busy ? null : () => w.newChat(temporary: true)),
             item(Icons.folder_outlined, t.projects, () => showProjects(home, w, openDoc: _openEditor)),
+            item(Icons.local_library_outlined, t.gallery, () => showGallery(home, w, onDoc: (d) => _openBoard('editor', doc: d, list: true)), key: 'gallery'),
+            item(Icons.event_repeat_outlined, t.scheduled, () => showScheduled(home, w), key: 'scheduled'),
             item(Icons.inventory_2_outlined, t.finishedWork, () => _side && _board == null ? setState(() => _workShut = false) : _openBoard('work'), key: 'workMenu'),
             fold('attachments', Icons.extension_outlined, Text(t.attachments, style: const TextStyle(fontSize: 15))),
             if (_folder == 'attachments')
@@ -1337,9 +1349,7 @@ class _MainScreenState extends State<MainScreen> {
             fold('more', Icons.more_horiz, Text(t.more, style: const TextStyle(fontSize: 15))),
             if (_folder == 'more') ...[
               item(Icons.smart_toy_outlined, t.ais, () => showPicker(home, w, showPaid: true), key: 'ais', indent: 14),
-              item(Icons.photo_library_outlined, t.gallery, () => showGallery(home, w), key: 'gallery', indent: 14),
               item(Icons.palette_outlined, t.colorsTitle, () => showColorPage(home, w), key: 'colorPage', indent: 14),
-              item(Icons.event_repeat_outlined, t.scheduled, () => showScheduled(home, w), key: 'scheduled', indent: 14),
               item(Icons.savings_outlined, t.finances, () => showFinances(home, w), key: 'finances', indent: 14),
               item(Icons.code, t.devTools, () => showDeveloperTools(home), key: 'devTools', indent: 14),
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
@@ -1510,8 +1520,14 @@ class _MainScreenState extends State<MainScreen> {
     final t = T.of(context);
     final title = c.title.isEmpty ? 'CollabRater' : c.title;
     final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf);
-    final all = zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled, cover: legalCover(context));
-    final pictures = zipPictures(c.messages, untitled: t.untitled);
+    final cover = legalCover(context);
+    final (all, pictures) = await Attachment.open(
+        [for (final m in c.messages) ...m.files],
+        () async => (
+              zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled, cover: cover),
+              zipPictures(c.messages, untitled: t.untitled),
+            ));
+    if (!mounted) return;
     Widget choice(BuildContext context, String id, String words) =>
         SimpleDialogOption(key: Key('copy-$id'), onPressed: () => Navigator.pop(context, id), child: Text(words));
     final pick = await showDialog<String>(
@@ -1934,14 +1950,14 @@ class _MainScreenState extends State<MainScreen> {
                     borderRadius: BorderRadius.circular(12),
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(maxHeight: 420),
-                      child: Image.memory(f.bytes, fit: BoxFit.contain, semanticLabel: f.name, errorBuilder: (_, __, ___) => Text(t.fileDamaged, style: TextStyle(color: color))),
+                      child: PictureOf(f, fit: BoxFit.contain, damaged: Text(t.fileDamaged, style: TextStyle(color: color))),
                     ),
                   ),
                   inked(context, color, Wrap(children: [
                     TextButton.icon(
                       key: const Key('savePicture'),
                       onPressed: () async {
-                        if (await saveFile(f.name, f.bytes, made: true) && context.mounted) tell(context, savedWords(t));
+                        if (await saveFile(f.name, await f.load(), made: true) && context.mounted) tell(context, savedWords(t));
                       },
                       icon: const Icon(Icons.download, size: 18),
                       label: Text(t.download),
@@ -2027,7 +2043,10 @@ class _MainScreenState extends State<MainScreen> {
         if (_files.isNotEmpty || _way.isNotEmpty)
           Wrap(spacing: 6, children: [
             if (_way.isNotEmpty) InputChip(key: const Key('way'), avatar: Icon(_wayName(t, _way).$1, size: 18), label: Text(_wayName(t, _way).$2), onDeleted: () => setState(() => _way = '')),
-            for (final f in _files) InputChip(label: Text(f.name), onDeleted: () => setState(() => _files.remove(f))),
+            for (final f in _files) InputChip(label: Text(f.name), onDeleted: () {
+              f.letGo();
+              setState(() => _files.remove(f));
+            }),
           ]),
         Container(
           padding: tight ? EdgeInsets.zero : const EdgeInsets.all(5),

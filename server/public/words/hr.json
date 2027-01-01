@@ -32,6 +32,7 @@
 "freeHours": "10 sati tjedno",
 "freeMessages": "20 poruka dnevno",
 "haveAccount": "Već imam račun",
+"help": "Pomoć",
 "helpAdd": [
 "Dodaj ključ",
 "1. Otvori Postavke, a zatim Dodaj ključ.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Što je ključ",
+"CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.",
 "CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.",
 "S ključem ta AI može sjesti za tvoj stol. Možeš joj postavljati pitanja, razgovarati s njom naglas i pustiti je da s ostalima piše i provjerava tvoj rad. Ključ je tvoj. Tvoja pitanja idu izravno toj AI tvrtki, a CollabRater na njezinu cijenu ne dodaje ništa.",
-"Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke."
+"Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke.",
+"CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš."
 ],
 "helpWhere": [
 "Gdje nabaviti koji ključ",
@@ -74,6 +77,7 @@
 "manage": "Otkaži, promijeni karticu ili pogledaj račune",
 "month": "Mjesec",
 "next": "Nastavi",
+"noCookies": "Ne koristimo kolačiće. Web-stranica pamti samo tvoj jezik i prijavu, u tvom pregledniku. Ne spremamo tvoje razgovore, fotografije ni datoteke. Čuvamo samo ono što treba tvom računu, na primjer adresu e-pošte. Ako plaćaš, podatke o kartici čuva tvrtka za plaćanje, a ne mi.",
 "noMessageCap": "Bez granice od 20 poruka dnevno",
 "noTimeLimit": "Bez vremenskog ograničenja",
 "noticeTitle": "Prije nego počneš",
@@ -83,6 +87,7 @@
 "passKeys": "Pristupni ključevi",
 "payFailed": "Plaćanje nije prošlo. Pokušaj ponovno za koji trenutak.",
 "payFor": "CollabRater tvojim AI-jevima daje jedno zajedničko mjesto za rad. Vide odgovore jedni drugih, svaki govori u svoje ime, a promjene koje odobriš idu u jedan zajednički plan.",
+"payKeys": "CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.",
 "payWaiting": "Plaćanje se još potvrđuje. Plaćeni plan otvara se čim stigne.",
 "planPaid": "Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno.",
 "plansTitle": "Paketi",

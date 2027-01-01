@@ -659,7 +659,7 @@
 602|Allt i en fil: text, källor, bilder och filer
 603|Bara text och källor, för att klistra in någon annanstans
 604|Filen med allt tar ungefär {size} på den här enheten.
-605|Galleri
+605|Bibliotek
 606|Det finns inga bilder än. Bilder du lägger till och bilder som AI:erna gör visas här.
 607|Bara bilder och diagram, som filer
 608|Bilden är kopierad. Du kan klistra in den nu.
@@ -670,7 +670,7 @@
 675|En gång
 676|Varje dag
 677|Varje vecka
-678|CollabRater gör det vid den tiden om appen är öppen. Är den stängd görs det nästa gång du öppnar den. Svaret finns i en ny chatt.
+678|På Android arbetar CollabRater ungefär vid den valda tiden, även när appen är stängd, och skickar en avisering. På andra enheter måste appen vara öppen. Var den stängd gör den arbetet när du öppnar den. Svaret finns i en ny chatt.
 679|Privatekonomi
 680|Belopp
 681|Till vad?
@@ -721,4 +721,15 @@
 726|CollabRater behöver minst 3 GB minne och en processor med minst 2 kärnor. Den här enheten har mindre.
 727|Så får du nyckeln: guide från {company}
 728|Åtkomstnycklar
-729|Galleriet rymmer mycket och fylls snabbt. Många bilder kan göra din enhet långsam. Det är bäst att spara dem på en annan enhet.
+729|Biblioteket rymmer mycket och fylls snabbt. Många bilder kan göra din enhet långsam. Det är bäst att spara dem på en annan enhet. Ha en säkerhetskopia på två enheter.
+730|Biblioteket sparar själv dina bilder, dokument och filer. Dokument och Word-formulär laddas ner som PDF.
+731|Måndag till fredag
+732|Varje månad
+733|Vem gör det?
+734|Gör det nu
+735|Svaret är klart
+736|Det gick inte
+737|CollabRater betalar inte dina åtkomstnycklar. Du får dem från AI-företagen och betalar dem för det du använder.
+738|CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.
+739|Vi använder inga cookies. Webbplatsen minns bara ditt språk och din inloggning, i din egen webbläsare. Vi sparar inte dina chattar, foton eller filer. Vi behåller bara det ditt konto behöver, till exempel din e-postadress. Om du betalar har betalföretaget dina kortuppgifter, inte vi.
+740|Din egen molnlagring

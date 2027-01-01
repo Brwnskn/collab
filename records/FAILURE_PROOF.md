@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-165 failures:
+167 failures:
 - 30 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 33 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 35 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 3c7ac383b2004280.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are a1836faca13209b5, so the app has changed since.
+Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 7dfb618eb358a453.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are e5606c9dfef44cbd, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1389,3 +1389,22 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “an AI joins the table with its key, and one key opens the others of that company” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
   - “an AI that fails offers Replace, and asks if you are sure before anyone takes over” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Add a real free key on a phone and see the AI at the table.
+
+## F166: NOT PROVEN
+- **How to see it:** Put many photos in the chats, then write one message.
+- **Cause:** The whole file with every photo was written again.
+- **Files:** app/lib/vault.dart, app/lib/models.dart, app/lib/workspace.dart, app/lib/picture.dart
+- **Test results:**
+  - “photos and files are kept apart from the chats, locked, and written only once” in `app/test/widget_test.dart`: NOT RUN YET
+  - “photos from an older copy move out of the chats, and nothing is lost” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a photo that an AI needs is in the memory just as long as it takes” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Put 300 photos on a small phone and see that the app stays quick.
+
+## F167: NOT PROVEN
+- **How to see it:** Schedule something, close the app and wait.
+- **Cause:** Nothing happened until the app was opened again.
+- **Files:** app/platform/android/kotlin/Away.kt, app/platform/android/kotlin/MainActivity.kt, app/lib/main.dart, app/lib/workspace.dart, app/lib/planner.dart
+- **Test results:**
+  - “a scheduled item repeats on the right days, is done by the chosen AI, and is never started again and again” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the form for a scheduled item has what, when, how often and who” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Schedule something for ten minutes from now on a real phone, close the app, lock the phone and wait for the notice.

@@ -108,7 +108,11 @@ Daaronder staan alle andere AI’s. Tik op een regio om alleen de AI’s daarvan
 Tik op een AI, haal de sleutel op, plak die en tik op Testen en opslaan. Is de tafel vol, haal dan eerst een andere AI weg.
 CollabRater is geen AI-bedrijf en betaalt niet voor AI-diensten. Eventuele kosten zijn tussen jou en dat bedrijf.
 ## Geplande taken
-CollabRater doet het op die tijd als de app open is. Is de app dicht, dan gebeurt het de volgende keer dat je hem opent. Het antwoord staat in een nieuwe chat.
+Plannen betekent dat de AI’s iets doen op een tijd die jij kiest, bijvoorbeeld elke ochtend een samenvatting.
+Open het menu en tik op Geplande taken. In het formulier geef je aan wat er moet gebeuren, wanneer, hoe vaak en wie het doet: de hele tafel of één AI. Later kun je het wijzigen, uitzetten, meteen starten of verwijderen.
+Op Android werkt CollabRater ongeveer op de gekozen tijd, ook als de app dicht is, en stuurt je een melding. Op andere apparaten moet de app open zijn. Was hij dicht, dan doet hij het werk zodra je hem opent. Het antwoord staat in een nieuwe chat.
+Niet alle apps werken hetzelfde. Sommige werken op de achtergrond door, andere stoppen zodra je ze sluit. Het hangt ook van het apparaat af.
+Je kunt het controleren in de instellingen van je telefoon, onder Apps en dan CollabRater. Het batterijgebruik mag niet beperkt zijn en meldingen moeten toegestaan zijn. De telefoon moet aan staan en internet hebben. Heb je je sleutels met een wachtwoord vergrendeld, dan wacht het werk tot je de app opent.
 ## Persoonlijke financiën
 Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.
 ## Een andere AI toevoegen
@@ -124,9 +128,11 @@ De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat j
 
 # Je eigen sleutels
 ## Wat een sleutel is
+CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.
 CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.
 Met een sleutel kan die AI aan jouw tafel zitten. Je kunt vragen stellen, hardop met de AI praten en samen met de andere je werk laten schrijven en controleren. De sleutel is van jou. Je vragen gaan rechtstreeks naar dat AI-bedrijf, en CollabRater telt niets bij de prijs op.
 Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord.
+CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.
 ## Een sleutel toevoegen
 1. Open Instellingen en daarna Sleutel toevoegen.
 2. Zoek de AI die je wilt en tik op de knop die de sleutelpagina opent.
@@ -211,9 +217,13 @@ Je chats staan in het menu links. Wil je er een vinden, tik dan op het vergrootg
 ## Een chat opslaan als Word of PDF
 Tik op de drie puntjes naast de chat en daarna op Opslaan als Word of Opslaan als PDF.
 Hele chat kopiëren: kies alleen de tekst en bronnen, alleen de afbeeldingen, of alles. Alles wordt als één ZIP-bestand bij je downloads opgeslagen, met de afbeeldingen, bestanden en het afgeronde werk. De app laat eerst zien hoeveel ruimte het inneemt. Privégesprekken zitten er niet bij.
-## Galerij
-Open het menu, tik op Meer en daarna op Galerij. Je ziet daar de afbeeldingen die je hebt toegevoegd en die de AI’s hebben gemaakt, uit al je chats. Tik onder een afbeelding op Kopiëren om die ergens anders te plakken, of op Opslaan om die bij je downloads te zetten. Als een apparaat geen afbeeldingen kan kopiëren, slaat de app de afbeelding op.
-De galerij bevat veel en raakt snel vol. Veel afbeeldingen kunnen je apparaat trager maken. Bewaar ze het liefst op een ander apparaat.
+## Bibliotheek
+CollabRater betaalt je cloudopslag niet. Je kiest die zelf, en als het iets kost, betaal je dat bedrijf.
+De bibliotheek bewaart je afbeeldingen, documenten en bestanden vanzelf. Documenten en Word-formulieren download je als PDF.
+Open het menu en tik op Bibliotheek. Je ziet daar de afbeeldingen die je hebt toegevoegd en die de AI’s hebben gemaakt, uit al je chats. Tik onder een afbeelding op Kopiëren om die ergens anders te plakken, of op Opslaan om die bij je downloads te zetten. Als een apparaat geen afbeeldingen kan kopiëren, slaat de app de afbeelding op.
+Alles staat op jaar, maand en dag. Bovenaan kies je foto’s, afgerond werk, bestanden of chats. Met de knop voor opslaan in een maand bewaar je die hele maand in één bestand, bijvoorbeeld op een aparte schijf.
+De bibliotheek bevat veel en raakt snel vol. Veel afbeeldingen kunnen je apparaat trager maken. Bewaar ze het liefst op een ander apparaat. Bewaar een back-up op twee apparaten.
+CollabRater betaalt je cloudopslag niet. Je kiest die zelf, en als het iets kost, betaal je dat bedrijf.
 ## Waar je downloads terechtkomen
 Downloads gaan naar een map met de naam CollabRater, in Downloads op je eigen apparaat. De app maakt de mappen zelf:
 Pictures bevat Created, voor afbeeldingen die een AI heeft gemaakt, en Added, voor die van jou. Documents bevat Word, PDF en tekst. Audio, Video en Backups bevatten de rest.
@@ -316,7 +326,7 @@ Doe je niets, dan sluit het. Je werk wordt altijd bewaard, en er stopt niets.
 Als je tikt, scrolt of schrijft, beginnen de 30 seconden opnieuw. Een venster dat je zelf hebt geopend, sluit nooit vanzelf. Wil je de tijd veranderen, open dan Instellingen en zoek Vensterbeheer. Je kunt kiezen van 10 seconden tot 30 minuten.
 ## Bronnen
 Bronnen zijn de bestanden die je hebt toegevoegd en wat de AI’s van jou moesten onthouden. Op schermen groter dan 8 inch staan ze onder je voltooide werk. Bij meer dan vijf voltooide werken gaan ze opzij. Op elk apparaat heeft de plusknop ze allemaal.
-Boven het voltooide werk openen vier knoppen Bronnen, Recente chats, Galerij en Gedeeld plan.
+Boven het voltooide werk openen vier knoppen Bronnen, Recente chats, Bibliotheek en Gedeeld plan.
 ## Hulpmiddelen
 Hulpmiddelen zet je op het bord wanneer je ze nodig hebt. Open het menu en tik op Hulpmiddelen. Tik op een hulpmiddel om het op het bord te zetten en op de X om het weg te halen.
 In de lijst staan de teksteditor, het mengpaneel, de geluidseditor, de video-editor en de knoppen voor videogesprekken met Google Meet, Microsoft Teams en Zoom.

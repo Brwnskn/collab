@@ -659,7 +659,7 @@
 602|Všetko v jednom súbore: text, zdroje, obrázky a súbory
 603|Iba text a zdroje, na vloženie inam
 604|Súbor so všetkým zaberie v tomto zariadení asi {size}.
-605|Galéria
+605|Knižnica
 606|Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.
 607|Iba obrázky a diagramy, ako súbory
 608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.
@@ -670,7 +670,7 @@
 675|Raz
 676|Každý deň
 677|Každý týždeň
-678|CollabRater to urobí v tom čase, ak je aplikácia otvorená. Ak je zatvorená, urobí to pri ďalšom otvorení. Odpoveď je v novom čete.
+678|Na Androide CollabRater pracuje približne vo zvolenom čase, aj keď je zatvorený, a pošle ti oznámenie. Na iných zariadeniach musí byť aplikácia otvorená. Ak bola zatvorená, urobí prácu, keď ju otvoríš. Odpoveď je v novom čete.
 679|Osobné financie
 680|Suma
 681|Na čo?
@@ -721,4 +721,15 @@
 726|CollabRater potrebuje aspoň 3 GB pamäte a procesor aspoň s 2 jadrami. Toto zariadenie má menej.
 727|Ako získať kľúč: návod {company}
 728|Prístupové kľúče
-729|Galéria toho pojme veľa a rýchlo sa plní. Veľa obrázkov môže tvoje zariadenie spomaliť. Najlepšie je ukladať ich na iné zariadenie.
+729|Knižnica toho pojme veľa a rýchlo sa plní. Veľa obrázkov môže tvoje zariadenie spomaliť. Najlepšie je ukladať ich na iné zariadenie. Maj zálohu na dvoch zariadeniach.
+730|Knižnica sama uchováva tvoje obrázky, dokumenty a súbory. Dokumenty a formuláre Word sa sťahujú ako PDF.
+731|Od pondelka do piatka
+732|Každý mesiac
+733|Kto to urobí?
+734|Urobiť hneď
+735|Odpoveď je hotová
+736|Toto sa nepodarilo
+737|CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ.
+738|CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
+739|Nepoužívame cookies. Web si pamätá len tvoj jazyk a prihlásenie, v tvojom vlastnom prehliadači. Neukladáme tvoje čety, fotky ani súbory. Uchovávame len to, čo potrebuje tvoj účet, napríklad e-mailovú adresu. Keď platíš, údaje o karte má platobná spoločnosť, nie my.
+740|Tvoje vlastné cloudové úložisko

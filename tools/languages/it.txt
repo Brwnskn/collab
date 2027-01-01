@@ -663,7 +663,7 @@
 602|Tutto in un solo file: testo, fonti, immagini e file
 603|Solo il testo e le fonti, da incollare altrove
 604|Il file con tutto occupa circa {size} su questo dispositivo.
-605|Galleria
+605|Libreria
 606|Non ci sono ancora immagini. Qui compariranno le immagini che aggiungi e quelle create dalle IA.
 607|Solo le immagini e i diagrammi, come file
 608|L’immagine è stata copiata. Ora puoi incollarla.
@@ -674,7 +674,7 @@
 675|Una volta
 676|Ogni giorno
 677|Ogni settimana
-678|CollabRater lo fa a quell’ora se l’app è aperta. Se è chiusa, lo fa la prossima volta che la apri. La risposta è in una nuova chat.
+678|Su Android CollabRater lavora più o meno all’ora scelta, anche quando è chiuso, e ti manda una notifica. Sugli altri dispositivi l’app deve essere aperta. Se era chiusa, fa il lavoro quando la apri. La risposta è in una nuova chat.
 679|Finanze personali
 680|Importo
 681|Per cosa?
@@ -725,4 +725,15 @@
 726|CollabRater ha bisogno di almeno 3 GB di memoria e di un processore con almeno 2 core. Questo dispositivo ne ha meno.
 727|Come ottenere la chiave: guida di {company}
 728|Chiavi di accesso
-729|La galleria contiene molto e si riempie in fretta. Tante immagini possono rallentare il tuo dispositivo. È meglio conservarle su un altro dispositivo.
+729|La libreria contiene molto e si riempie in fretta. Tante immagini possono rallentare il tuo dispositivo. È meglio conservarle su un altro dispositivo. Conserva un backup su due dispositivi.
+730|La libreria conserva da sola le tue immagini, i documenti e i file. I documenti e i moduli Word si scaricano in PDF.
+731|Dal lunedì al venerdì
+732|Ogni mese
+733|Chi lo fa?
+734|Fallo ora
+735|La risposta è pronta
+736|Non è stato possibile
+737|CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi.
+738|CollabRater non paga il tuo spazio cloud. Lo scegli tu e, se costa qualcosa, paghi quell’azienda.
+739|Non usiamo cookie. Il sito ricorda solo la lingua e l’accesso, nel tuo browser. Non salviamo le tue chat, le foto o i file. Conserviamo solo ciò che serve al tuo account, come l’indirizzo e-mail. Se paghi, i dati della carta li conserva l’azienda di pagamento, non noi.
+740|Il tuo spazio cloud

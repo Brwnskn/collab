@@ -8,6 +8,7 @@ Nie wolno używać CollabRater do grożenia komukolwiek ani do planowania lub wy
 ## Plany i cena
 Darmowy plan daje 10 godzin aktywnego czasu tygodniowo. Niewykorzystany czas nie przechodzi dalej, a godziny zaczynają się od nowa w poniedziałek. Płatny plan nie ma tygodniowego limitu czasu. Pełna cena jest pokazana, zanim zapłacisz. Plan odnawia się co miesiąc, dopóki z niego nie zrezygnujesz.
 ## Twoje własne klucze i koszt AI
+CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz. CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
 Klucze pochodzą od firm AI, a nie od nas. Twój klucz to umowa między tobą a tą firmą. Ty wybierasz firmy AI i płacisz im bezpośrednio, według ich cen i zasad. CollabRater nie sprzedaje AI, nie ustala tych cen oraz nie śledzi tych opłat i ich nie pokrywa. Ceny mogą się zmienić w każdej chwili.
 ## Zespoły botów
 Boty działają tylko na twoim własnym kluczu, na środkach z twojego własnego planu lub na twoim własnym komputerze. Więcej botów to większe zużycie. Zanim uruchomisz zespół, ustaw limit wydatków w każdej firmie AI.
@@ -52,6 +53,8 @@ Jeśli mówisz zamiast pisać, twój głos jest zamieniany na tekst. Na Androidz
 Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B².
 ## Czytaj moje e-maile
 Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce. W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.
+## Pliki cookie
+Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.
 ## Przechowywanie w chmurze
 Jeśli zapiszesz kopię zapasową w usłudze chmurowej, przechowywaniem zajmuje się tamta firma według własnych warunków i cen. Plik jest blokowany twoim hasłem, zanim opuści aplikację.
 ## Twoje możliwości

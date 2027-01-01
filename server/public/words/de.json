@@ -32,6 +32,7 @@
 "freeHours": "10 Stunden pro Woche",
 "freeMessages": "20 Nachrichten am Tag",
 "haveAccount": "Ich habe schon ein Konto",
+"help": "Hilfe",
 "helpAdd": [
 "Einen Schlüssel hinzufügen",
 "1. Öffne die Einstellungen und dann „Schlüssel hinzufügen“.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Was ein Schlüssel ist",
+"CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt.",
 "CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.",
 "Mit einem Schlüssel kann sich diese KI an deinen Tisch setzen. Du kannst ihr Fragen stellen, laut mit ihr reden und sie mit den anderen deine Arbeit schreiben und prüfen lassen. Der Schlüssel gehört dir. Deine Fragen gehen direkt an dieses KI-Unternehmen, und CollabRater schlägt nichts auf den Preis auf.",
-"Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet."
+"Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet.",
+"CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt."
 ],
 "helpWhere": [
 "Wo du jeden Schlüssel bekommst",
@@ -74,6 +77,7 @@
 "manage": "Kündigen, Karte ändern oder Belege ansehen",
 "month": "Monat",
 "next": "Weiter",
+"noCookies": "Wir verwenden keine Cookies. Die Website merkt sich nur deine Sprache und deine Anmeldung, in deinem eigenen Browser. Wir speichern deine Chats, Fotos und Dateien nicht. Wir behalten nur, was dein Konto braucht, zum Beispiel deine E-Mail-Adresse. Wenn du bezahlst, hat das Zahlungsunternehmen deine Kartendaten, nicht wir.",
 "noMessageCap": "Keine Grenze von 20 Nachrichten am Tag",
 "noTimeLimit": "Kein Zeitlimit",
 "noticeTitle": "Bevor es losgeht",
@@ -83,6 +87,7 @@
 "passKeys": "Zugangsschlüssel",
 "payFailed": "Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.",
 "payFor": "CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, jede spricht für sich selbst, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.",
+"payKeys": "CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt.",
 "payWaiting": "Deine Zahlung wird noch bestätigt. Der bezahlte Tarif öffnet sich, sobald sie da ist.",
 "planPaid": "Tarif: Bezahlt. Kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag.",
 "plansTitle": "Tarife",

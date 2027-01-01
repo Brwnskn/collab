@@ -8,6 +8,7 @@ A CollabRatert nem használhatod arra, hogy bárkit fenyegess, ártást tervezz 
 ## Csomagok és ár
 Az ingyenes csomag hetente 10 óra aktív időt ad. A fel nem használt idő nem vihető át, és az órák hétfőn indulnak újra. A fizetős csomagban nincs heti időkorlát. A teljes ár fizetés előtt látható. A csomag minden hónapban megújul, amíg le nem mondod.
 ## A saját kulcsaid és az MI ára
+A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz. A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
 A kulcsok az MI-cégektől származnak, nem tőlünk. A kulcsod megállapodás közted és az adott cég között. Te választod ki az MI-cégeket, és közvetlenül nekik fizetsz, az ő áraik és szabályaik szerint. A CollabRater nem árul MI-t, nem szabja meg ezeket az árakat, és nem követi vagy fizeti ezeket a díjakat. Az árak bármikor változhatnak.
 ## Botcsapatok
 A botok csak a saját kulcsoddal, a saját csomagod keretével vagy a saját számítógépeden működnek. Több bot többet fogyaszt. Mielőtt elindítasz egy csapatot, állíts be költési korlátot minden MI-cégnél.
@@ -52,6 +53,8 @@ Ha gépelés helyett beszélsz, a hangod szöveggé alakul. Androidon és Linuxo
 A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n.
 ## E-mailjeim olvasása
 Az eszközöd közvetlenül az e-mail-szolgáltatóddal beszél, és a B² ebből semmit sem lát. A jelszó zárolva marad ezen az eszközön, és nincs benne a biztonsági mentésben. Az MI-k csak akkor látnak egy e-mailt, ha hozzáadod egy üzenethez. Az itteni olvasás semmit sem változtat a postafiókodban. A Microsoftnál a saját oldalukon jelentkezel be, és a CollabRater soha nem látja a jelszavadat.
+## Sütik
+Nem használunk sütiket. A webhely csak a nyelvedet és a bejelentkezésedet jegyzi meg, a saját böngésződben. Nem mentjük el a csevegéseidet, fotóidat és fájljaidat. Csak azt őrizzük meg, amire a fiókodnak szüksége van, például az e-mail-címedet. Ha fizetsz, a kártyaadataidat a fizetési cég őrzi, nem mi.
 ## Felhőtárhely
 Ha felhőszolgáltatásba mentesz biztonsági másolatot, a tárhelyet az adott cég működteti, a saját feltételei és árai szerint. A fájlt a jelszavaddal zároljuk, mielőtt elhagyja az alkalmazást.
 ## A lehetőségeid

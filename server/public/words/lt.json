@@ -32,6 +32,7 @@
 "freeHours": "10 valandų per savaitę",
 "freeMessages": "20 žinučių per dieną",
 "haveAccount": "Jau turiu paskyrą",
+"help": "Pagalba",
 "helpAdd": [
 "Pridėk raktą",
 "1. Atidaryk Nustatymai, tada Pridėti raktą.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Kas yra raktas",
+"„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.",
 "CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.",
 "Su raktu šis DI gali atsisėsti prie tavo stalo. Gali jo klausti, kalbėtis su juo balsu ir leisti jam kartu su kitais rašyti bei tikrinti tavo darbą. Raktas yra tavo. Tavo klausimai keliauja tiesiai į tą DI įmonę, o CollabRater prie kainos nieko neprideda.",
-"Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio."
+"Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio.",
+"„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji."
 ],
 "helpWhere": [
 "Kur gauti kiekvieną raktą",
@@ -74,6 +77,7 @@
 "manage": "Atšaukti, pakeisti kortelę ar peržiūrėti kvitus",
 "month": "Mėnuo",
 "next": "Tęsti",
+"noCookies": "Slapukų nenaudojame. Svetainė prisimena tik tavo kalbą ir prisijungimą, tavo paties naršyklėje. Neišsaugome tavo pokalbių, nuotraukų ir failų. Laikome tik tai, ko reikia tavo paskyrai, pavyzdžiui, el. pašto adresą. Jei moki, kortelės duomenis saugo mokėjimų įmonė, o ne mes.",
 "noMessageCap": "Be 20 žinučių dienos ribos",
 "noTimeLimit": "Be laiko ribos",
 "noticeTitle": "Prieš pradedant",
@@ -83,6 +87,7 @@
 "passKeys": "Prieigos raktai",
 "payFailed": "Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.",
 "payFor": "CollabRater suteikia tavo DI vieną bendrą vietą dirbti kartu. Jie mato vienas kito atsakymus, kiekvienas kalba už save, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.",
+"payKeys": "„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.",
 "payWaiting": "Mokėjimas dar tvirtinamas. Mokamas planas atsidarys, kai tik jis bus gautas.",
 "planPaid": "Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos.",
 "plansTitle": "Planai",

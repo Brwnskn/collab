@@ -108,7 +108,11 @@ Debajo están todas las demás IA. Toca una región para ver solo las IA de all�
 Toca una IA, consigue su clave, pégala y toca Probar y guardar. Si la mesa está llena, quita antes otra IA.
 CollabRater no es una empresa de IA y no paga los servicios de IA. Los cobros son entre tú y esa empresa.
 ## Tareas programadas
-CollabRater lo hace a esa hora si la aplicación está abierta. Si está cerrada, lo hace la próxima vez que la abras. La respuesta está en un chat nuevo.
+Programar significa que las IA hacen algo a la hora que tú eliges, por ejemplo un resumen cada mañana.
+Abre el menú y toca Tareas programadas. En el formulario dices qué hay que hacer, cuándo, con qué frecuencia y quién lo hace: toda la mesa o una sola IA. Después puedes cambiarlo, apagarlo, iniciarlo enseguida o borrarlo.
+En Android, CollabRater trabaja más o menos a la hora elegida, aunque esté cerrado, y te envía un aviso. En otros dispositivos la aplicación tiene que estar abierta. Si estaba cerrada, hace el trabajo cuando la abres. La respuesta está en un chat nuevo.
+No todas las aplicaciones funcionan igual. Algunas siguen trabajando en segundo plano y otras se detienen en cuanto las cierras. También depende del dispositivo.
+Puedes comprobarlo en los ajustes de tu teléfono, en Aplicaciones y luego CollabRater. El uso de la batería no debe estar restringido y las notificaciones deben estar permitidas. El teléfono tiene que estar encendido y con internet. Si bloqueaste tus claves con una contraseña, el trabajo espera hasta que abras la aplicación.
 ## Finanzas personales
 Solo tú ves esto. Se queda en este dispositivo y ninguna IA lo lee.
 ## Añadir cualquier IA
@@ -124,9 +128,11 @@ Las Rondas adicionales entre las IA deciden cuánto debaten las IA antes de que 
 
 # Tus propias claves
 ## Qué es una clave
+CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.
 CollabRater no puede funcionar sin una clave. Una clave es un código largo de una empresa de IA, y conecta CollabRater con la IA de esa empresa. Una suscripción como ChatGPT Plus no incluye una clave. Las claves se crean aparte, en la página de claves de la empresa.
 Con una clave, esa IA puede sentarse a tu mesa. Puedes hacerle preguntas, hablar con ella en voz alta y dejar que escriba y revise tu trabajo con las demás. La clave es tuya. Tus preguntas van directamente a esa empresa de IA, y CollabRater no añade nada a su precio.
 Creas una clave una sola vez por empresa, no por cada pregunta. Se guarda bloqueada en tu dispositivo y nunca llega a CollabRater. Si quieres dejarlo, borra la clave en el sitio web de la empresa. Entonces deja de funcionar en todas partes. No es la «passkey» que usan los teléfonos para entrar sin contraseña.
+CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.
 ## Añadir una clave
 1. Abre Ajustes y luego Añadir clave.
 2. Busca la IA que quieres y toca el botón que abre su página de claves.
@@ -211,9 +217,13 @@ Tus chats aparecen en el menú de la izquierda. Para encontrar uno, toca la lupa
 ## Guardar un chat como Word o PDF
 Toca los tres puntos junto al chat y luego Guardar como Word o Guardar como PDF.
 Copiar todo el chat: elige solo el texto y las fuentes, solo las imágenes o todo. Todo se guarda como un único archivo ZIP en tus descargas, con las imágenes, los archivos y el trabajo terminado. La app muestra antes cuánto espacio ocupa. Las conversaciones privadas no se incluyen.
-## Galería
-Abre el menú, toca Más y luego Galería. Muestra las imágenes que has añadido y las que han creado las IA, de todos tus chats. Debajo de una imagen, toca Copiar para pegarla en otro sitio o Guardar para guardarla en tus descargas. Si un dispositivo no puede copiar imágenes, la app guarda la imagen.
-La galería guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo.
+## Biblioteca
+CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.
+La biblioteca guarda sola tus imágenes, documentos y archivos. Los documentos y los formularios de Word se descargan en PDF.
+Abre el menú y toca Biblioteca. Muestra las imágenes que has añadido y las que han creado las IA, de todos tus chats. Debajo de una imagen, toca Copiar para pegarla en otro sitio o Guardar para guardarla en tus descargas. Si un dispositivo no puede copiar imágenes, la app guarda la imagen.
+Todo está ordenado por año, mes y día. Arriba eliges fotos, trabajos terminados, archivos o chats. Con el botón de guardar dentro de un mes guardas todo ese mes en un solo archivo, por ejemplo en un disco aparte.
+La biblioteca guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo. Guarda una copia de seguridad en dos dispositivos.
+CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.
 ## Adónde van tus descargas
 Las descargas van a una carpeta llamada CollabRater, dentro de Descargas en tu propio dispositivo. La app crea las carpetas por sí sola:
 Pictures contiene Created, para las imágenes hechas por una IA, y Added, para las tuyas. Documents contiene Word, PDF y texto. Audio, Video y Backups guardan lo demás.
@@ -316,7 +326,7 @@ Si no haces nada, se cierra. Tu trabajo siempre se conserva y nada deja de funci
 Tocar, desplazarte o escribir reinicia los 30 segundos. Una ventana que abriste tú nunca se cierra sola. Para cambiar el tiempo, abre Ajustes y busca Gestión de ventanas. Puedes elegir entre 10 segundos y 30 minutos.
 ## Fuentes
 Las fuentes son los archivos que añadiste y lo que pediste a las IA que recordaran. En pantallas de más de 8 pulgadas aparecen debajo de tus trabajos terminados. Con más de cinco trabajos terminados, se apartan para dejar sitio. En todos los dispositivos, el botón más las tiene todas.
-Encima de los trabajos terminados, cuatro botones abren Fuentes, Chats recientes, Galería y Plan común.
+Encima de los trabajos terminados, cuatro botones abren Fuentes, Chats recientes, Biblioteca y Plan común.
 ## Herramientas
 Las herramientas se ponen en el tablero cuando las necesitas. Abre el menú y toca Herramientas. Toca una para llevarla al tablero y toca su X para quitarla.
 En la lista están el editor de textos, la mesa de mezclas, el editor de audio, el editor de vídeo y los botones para videollamadas con Google Meet, Microsoft Teams y Zoom.

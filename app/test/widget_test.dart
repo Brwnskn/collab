@@ -2402,6 +2402,80 @@ void main() {
       expect(folder.listSync().where((f) => f.path.contains('unreadable')).length, 1);
     });
 
+    test('photos and files are kept apart from the chats, locked, and written only once', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w');
+      List<File> on(String kind) => Directory('${file.path}-$kind').existsSync() ? Directory('${file.path}-$kind').listSync().whereType<File>().toList() : [];
+      final photo = Uint8List.fromList([for (var i = 0; i < 300000; i++) (i * 7919) >> 3 & 255]), form = Uint8List.fromList(utf8.encode('%PDF- a form'));
+      final w = await workspace(vault: Vault(file, store));
+      w.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [
+        Attachment(name: 'shop.png', mime: 'image/png', bytes: photo),
+        Attachment(name: 'form.pdf', mime: 'application/pdf', bytes: form),
+      ]));
+      await w.save();
+      expect(w.damaged, isFalse);
+      expect([on('photos').length, on('files').length, on('videos').length], [1, 1, 0]);
+      expect(await file.length(), lessThan(50000), reason: 'the photo is not in the file with the chats');
+      expect(await on('files').single.readAsBytes(), isNot(containsAllInOrder(form)), reason: 'it is locked');
+      final [shop, paper] = w.current!.messages.single.files;
+      expect(shop.here, isNull, reason: 'it does not stay in the memory');
+      expect(shop.size, photo.length);
+      expect(await shop.load(), photo);
+      // A small change writes the chats again, and not the photo.
+      final before = on('photos').single.lastModifiedSync();
+      await Future<void>.delayed(const Duration(milliseconds: 1100));
+      w.current!.title = 'Shop';
+      await w.save();
+      expect(on('photos').single.lastModifiedSync(), before);
+      // After closing the app, both come back, and a backup still holds everything.
+      final again = await workspace(vault: Vault(file, store));
+      final back = again.search('my shop').single.messages.single.files;
+      expect(back.first.here, isNull);
+      expect([await back.first.load(), await back.last.load()], [photo, form]);
+      expect([back.first.mark, back.last.mark], [shop.mark, paper.mark]);
+      final other = await workspace();
+      await other.restoreBackup(await again.backup('word'), 'word');
+      expect(other.search('my shop').single.messages.single.files.first.bytes, photo);
+      expect(back.first.here, isNull, reason: 'the backup gives the memory back');
+      // One lost photo does not close the chats.
+      await on('photos').single.writeAsBytes([1, 2, 3]);
+      final hurt = await workspace(vault: Vault(file, store));
+      expect(hurt.damaged, isFalse);
+      expect(await hurt.search('my shop').single.messages.single.files.first.load(), isEmpty);
+      // Without the chat, its photo and its form go too.
+      hurt.deleteChat(hurt.search('my shop').single);
+      await hurt.save();
+      expect([on('photos'), on('files')], [isEmpty, isEmpty]);
+    });
+
+    test('photos from an older copy move out of the chats, and nothing is lost', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w');
+      // This is how copies before January 2027 saved them: everything in one file.
+      final old = Chat(title: 'Old', seats: [Seat('gpt-oss')], lead: 'gpt-oss', messages: [Message(who: 'user', name: '', text: 'old photo')]).toJson();
+      (old['messages'] as List).first['files'] = [{'name': 'old.jpg', 'mime': 'image/jpeg', 'bytes': base64Encode([5, 6, 7, 8]), 'text': null}];
+      await Vault(file, store).save({'chats': [old]});
+      final w = await workspace(vault: Vault(file, store));
+      expect(w.damaged, isFalse);
+      await w.save();
+      expect(Directory('${file.path}-photos').listSync(), hasLength(1));
+      final again = await workspace(vault: Vault(file, store));
+      expect(await again.search('old photo').single.messages.single.files.single.load(), [5, 6, 7, 8]);
+    });
+
+    test('a photo that an AI needs is in the memory just as long as it takes', () async {
+      final f = Attachment(name: 'a.png', mime: 'image/png', bytes: Uint8List.fromList([1, 2, 3]));
+      f.keptBy((_) async => Uint8List.fromList([1, 2, 3]));
+      expect(f.here, isNull);
+      expect(() => f.bytes, throwsStateError);
+      await Attachment.open([f, f], () async => expect(f.bytes, [1, 2, 3]));
+      expect(f.here, isNull);
+      await expectLater(Attachment.open([f], () async => throw const FormatException()), throwsFormatException);
+      expect(f.here, isNull, reason: 'also when it went wrong');
+    });
+
     test('the app speaks about backups once a day, only when there is something new', () async {
       var now = DateTime(2026, 12, 25, 12);
       final w = await workspace(clock: () => now);
@@ -2884,6 +2958,65 @@ void main() {
       w.mayRun = true;
       await w.runDue();
       expect(w.scheduled, hasLength(1));
+    });
+
+    test('a scheduled item repeats on the right days, is done by the chosen AI, and is never started again and again', () async {
+      final friday = DateTime(2027, 1, 1, 9);
+      expect(Scheduled(text: 'x', at: friday, every: 'workday').after(friday), DateTime(2027, 1, 4, 9), reason: 'no Saturday and no Sunday');
+      final last = Scheduled(text: 'x', at: DateTime(2027, 1, 31, 9), every: 'month');
+      last.at = last.after(DateTime(2027, 2, 1))!;
+      expect(last.at, DateTime(2027, 2, 28, 9));
+      expect(Scheduled.fromJson((jsonDecode(jsonEncode(last.toJson())) as Map).cast()).after(DateTime(2027, 3, 1)), DateTime(2027, 3, 31, 9), reason: 'the 31st comes back');
+
+      var now = friday;
+      final w = await workspace(clock: () => now);
+      final planned = <DateTime?>[];
+      w.onPlan = planned.add;
+      final only = w.builtIn.last.id;
+      w.schedule(Scheduled(text: 'News for me', at: DateTime(2027, 1, 1, 10), every: 'day', ai: only));
+      expect(planned.last, DateTime(2027, 1, 1, 10), reason: 'the device hears when to wake the app');
+      now = DateTime(2027, 1, 1, 10, 1);
+      expect(await w.runDue(away: true), isTrue);
+      expect(w.current!.seats.map((s) => s.ai), [only]);
+      expect((w.scheduled.single.ok, w.scheduled.single.chat, planned.last), (true, w.current!.id, DateTime(2027, 1, 2, 10)));
+      expect(w.doneNow.single.text, 'News for me');
+      // Switched off, it waits.
+      w.scheduled.single.on = false;
+      w.schedule(w.scheduled.single);
+      expect(planned.last, isNull);
+      now = DateTime(2027, 1, 3, 11);
+      expect(await w.runDue(away: true), isFalse);
+      // One that was cut off twice is not started a third time. It stays on the list.
+      final cut = Scheduled(text: 'Cut off', at: DateTime(2027, 1, 3, 10));
+      expect([for (final n in [0, 1, 2]) (cut..tries = n).isDue(now)], [true, true, false]);
+    });
+
+    testWidgets('the form for a scheduled item has what, when, how often and who', (tester) async {
+      final world = await open(tester, signIn: true);
+      await menu(tester, more: false);
+      await tap(tester, find.byKey(const Key('scheduled')));
+      await tester.enterText(find.byKey(const Key('schedWhat')), 'Plan my week');
+      await tap(tester, find.byKey(const Key('every-workday')));
+      await tap(tester, find.byKey(const Key('schedAdd')));
+      final x = world.w.scheduled.single;
+      expect((x.text, x.every, x.ai), ('Plan my week', 'workday', ''));
+      await tap(tester, find.byKey(Key('schedEdit-${x.id}')));
+      await tester.enterText(find.byKey(const Key('schedWhat')), 'Plan my month');
+      await tap(tester, find.byKey(const Key('every-month')));
+      await tap(tester, find.byKey(const Key('schedAdd')));
+      expect(world.w.scheduled, hasLength(1), reason: 'a change is no second one');
+      expect((x.text, x.every), ('Plan my month', 'month'));
+      await tap(tester, find.byKey(Key('schedDelete-${x.id}')));
+      expect(world.w.scheduled, isEmpty);
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
+    test('the Library is sorted by year, month and day, newest first', () {
+      final sorted = byMonth([(DateTime(2027, 1, 2), 'a'), (DateTime(2027, 1, 1), 'b'), (DateTime(2026, 12, 31, 9), 'c'), (DateTime(2026, 12, 31, 8), 'd')]);
+      expect([for (final (year, _) in sorted) year], [2027, 2026], reason: 'a new year begins by itself');
+      expect([for (final (_, days) in sorted.first.$2) for (final (day, list) in days) (day.day, list.join())], [(2, 'a'), (1, 'b')]);
+      expect(sorted.last.$2.single.$2.single.$2, ['c', 'd']);
     });
 
     testWidgets('LIST-24 personal finances add up, and no AI gets them', (tester) async {
@@ -4081,8 +4214,30 @@ void main() {
       await tap(tester, find.byKey(const Key('gallery')));
       expect(find.byKey(const Key('galleryFull')), findsOneWidget, reason: 'people have to know that pictures add up');
       expect(find.textContaining('store them on a separate device'), findsOneWidget);
-      expect(find.byKey(const Key('galleryCopy-0')), findsOneWidget);
-      expect(find.byKey(const Key('gallerySave-0')), findsOneWidget);
+      expect(find.byKey(const Key('galleryCopy-shop.png')), findsOneWidget);
+      expect(find.byKey(const Key('gallerySave-shop.png')), findsOneWidget);
+      // The documents and the files are in the Gallery too, by themselves. Documents and Word forms come down as PDF.
+      c.messages.first.files.addAll([
+        Attachment(name: 'Order form.docx', mime: 'text/plain', bytes: Uint8List.fromList([1]), text: 'Name'),
+        Attachment(name: 'bill.pdf', mime: 'application/pdf', bytes: Uint8List.fromList([1, 2])),
+      ]);
+      world.w.docs.insert(0, Doc(title: 'Plan for the shop', content: [{'insert': 'Open in March\n'}], chat: c.id));
+      world.w.changed();
+      await tester.pumpAndSettle();
+      await tap(tester, find.byKey(const Key('galleryPart-docs')));
+      expect(find.text('Plan for the shop'), findsOneWidget);
+      expect(find.byTooltip('Save as PDF: Plan for the shop'), findsOneWidget);
+      await tap(tester, find.byKey(const Key('galleryPart-files')));
+      expect(find.byTooltip('Save as PDF: Order form.docx'), findsOneWidget);
+      expect(find.byTooltip('Save: bill.pdf'), findsOneWidget);
+      expect(find.text('shop.png'), findsNothing, reason: 'a picture is with the pictures');
+      await tap(tester, find.byKey(const Key('galleryPart-chats')));
+      expect(find.text(c.title), findsWidgets);
+      expect(find.byKey(const Key('cloud-Dropbox')), findsOneWidget);
+      expect(find.textContaining('does not pay for your cloud storage'), findsNWidgets(2), reason: 'at the beginning and at the end');
+      c.messages.first.files.removeRange(1, 3);
+      world.w.docs.removeAt(0);
+      world.w.changed();
       await tap(tester, find.byTooltip('Close').last);
       await menu(tester, more: false);
       // The device is played by the test: it takes the words and the files, and the test looks inside.

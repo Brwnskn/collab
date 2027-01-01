@@ -8,6 +8,7 @@ Ní féidir leat CollabRater a úsáid chun bagairt ar aon duine, chun dochar a 
 ## Pleananna agus praghas
 Tugann an plean saor in aisce 10 n-uaire an chloig d’am gníomhach sa tseachtain. Ní thugtar am nár úsáideadh ar aghaidh, agus tosaíonn na huaireanta arís Dé Luain. Níl teorainn ama sheachtainiúil ar an bplean íoctha. Taispeántar an praghas iomlán sula n-íocann tú. Athnuaitear an plean gach mí go dtí go gcealaíonn tú é.
 ## D’eochracha féin agus costas na IS
+Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú. Ní íocann CollabRater as do stóras néil. Roghnaíonn tú féin é, agus má tá costas air, íocann tú an comhlacht sin.
 Tagann eochracha ó na comhlachtaí IS, ní uainne. Is comhaontú idir tusa agus an comhlacht sin í d’eochair. Roghnaíonn tusa na comhlachtaí IS agus íocann tú go díreach iad, de réir a bpraghsanna agus a rialacha. Ní dhíolann CollabRater IS, ní shocraíonn sé na praghsanna sin, agus ní leanann ná ní íocann sé na táillí sin. Is féidir le praghsanna athrú am ar bith.
 ## Foirne botanna
 Ní ritheann botanna ach ar d’eochair féin, ar chreidmheasanna do phlean féin nó ar do ríomhaire féin. Úsáideann níos mó botanna níos mó. Sula dtosaíonn tú foireann, socraigh teorainn chaiteachais le gach comhlacht IS.
@@ -52,6 +53,8 @@ Má labhraíonn tú in ionad clóscríobh, athraítear do ghuth go téacs. Ar An
 Tarlaíonn físghlao sa tseirbhís a roghnaíonn tú, ar nós Google Meet, Microsoft Teams nó Zoom. Faigheann an comhlacht sin an glao agus leanann sé a rialacha príobháideachais féin. Ní théann an glao trí B² riamh.
 ## Léigh mo ríomhphost
 Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist. Le Microsoft, síníonn tú isteach ar leathanach Microsoft féin, agus ní fheiceann CollabRater do phasfhocal riamh.
+## Fianáin
+Ní úsáidimid fianáin. Ní choinníonn an suíomh ach do theanga agus do shíniú isteach, i do bhrabhsálaí féin. Ní shábhálaimid do chomhráite, do ghrianghraif ná do chomhaid. Ní choinnímid ach an méid atá de dhíth ar do chuntas, mar shampla do sheoladh ríomhphoist. Má íocann tú, is ag an gcomhlacht íocaíochta atá sonraí do chárta, ní againne.
 ## Stóras néil
 Má shábhálann tú cúltaca i seirbhís néil, is é an comhlacht sin a ritheann an stóras, faoina théarmaí agus a phraghsanna féin. Cuirtear an comhad faoi ghlas le do phasfhocal sula bhfágann sé an aip.
 ## Do roghanna

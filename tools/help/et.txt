@@ -108,7 +108,11 @@ Nende all on kõik teised TI-d. Puuduta piirkonda, et näha ainult sealseid TI-s
 Puuduta TI-d, hangi selle võti, kleebi see ja puuduta Proovi ja salvesta. Kui laud on täis, eemalda enne mõni teine TI.
 CollabRater ei ole TI-ettevõte ega maksa TI-teenuste eest. Võimalikud kulud on sinu ja selle ettevõtte vahel.
 ## Ajastatud tööd
-CollabRater teeb selle sel ajal, kui rakendus on avatud. Kui see on suletud, teeb ta selle järgmisel avamisel. Vastus on uues vestluses.
+Ajastamine tähendab, et TI-d teevad midagi sinu valitud ajal, näiteks igal hommikul kokkuvõtte.
+Ava menüü ja puuduta Ajastatud tööd. Vormis ütled, mida teha, millal, kui tihti ja kes seda teeb: kogu laud või üks TI. Hiljem saad seda muuta, välja lülitada, kohe käivitada või kustutada.
+Androidis töötab CollabRater umbes valitud ajal ka siis, kui rakendus on suletud, ja saadab sulle teate. Teistes seadmetes peab rakendus olema avatud. Kui see oli suletud, teeb ta töö ära siis, kui sa selle avad. Vastus on uues vestluses.
+Kõik rakendused ei tööta ühtemoodi. Mõned töötavad taustal edasi ja mõned peatuvad kohe, kui sa need sulged. See sõltub ka seadmest.
+Saad seda kontrollida telefoni seadetes jaotises Rakendused ja siis CollabRater. Aku kasutus ei tohi olla piiratud ja märguanded peavad olema lubatud. Telefon peab olema sees ja internetis. Kui lukustasid oma võtmed parooliga, ootab töö, kuni sa rakenduse avad.
 ## Isiklik raha
 Seda näed ainult sina. See jääb sellesse seadmesse ja ükski TI ei loe seda.
 ## Lisa ükskõik milline TI
@@ -124,9 +128,11 @@ Lisaringid TI-de vahel määravad, kui kaua TI-d arutavad, enne kui saad vastuse
 
 # Sinu enda võtmed
 ## Mis on võti
+CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.
 CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.
 Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.
 Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse.
+CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.
 ## Lisa võti
 1. Ava Seaded ja seejärel Lisa võti.
 2. Otsi üles soovitud TI ja puuduta nuppu, mis avab tema võtmete lehe.
@@ -211,9 +217,13 @@ Sinu vestlused on vasakul menüüs. Vestluse leidmiseks puuduta luupi, mille kõ
 ## Salvesta vestlus Wordi või PDF-ina
 Puuduta vestluse kõrval kolme punkti ja seejärel Salvesta Wordina või Salvesta PDF-ina.
 Kopeeri kogu vestlus: vali ainult tekst ja allikad, ainult pildid või kõik. Kõik salvestatakse ühe ZIP-failina sinu allalaadimiste hulka koos piltide, failide ja valmis tööga. Rakendus näitab enne, kui palju ruumi see võtab. Privaatseid vestlusi seal ei ole.
-## Galerii
-Ava menüü, puuduta Veel ja siis Galerii. Seal on sinu lisatud pildid ja TI-de tehtud pildid kõigist sinu vestlustest. Pildi all puuduta Kopeeri, et see mujale kleepida, või Salvesta, et see läheks sinu allalaadimiste hulka. Kui seade ei saa pilte kopeerida, salvestab rakendus pildi.
-Galerii mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes.
+## Raamatukogu
+CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
+Raamatukogu hoiab sinu pilte, dokumente ja faile ise alles. Dokumendid ja Wordi vormid laaditakse alla PDF-ina.
+Ava menüü ja puuduta Raamatukogu. Seal on sinu lisatud pildid ja TI-de tehtud pildid kõigist sinu vestlustest. Pildi all puuduta Kopeeri, et see mujale kleepida, või Salvesta, et see läheks sinu allalaadimiste hulka. Kui seade ei saa pilte kopeerida, salvestab rakendus pildi.
+Kõik on järjestatud aasta, kuu ja päeva järgi. Ülal valid fotod, valmis tööd, failid või vestlused. Kuu salvestusnupuga salvestad kogu selle kuu ühte faili, näiteks eraldi kettale.
+Raamatukogu mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes. Hoia varukoopiat kahes seadmes.
+CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
 ## Kuhu lähevad allalaaditud failid
 Allalaaditud failid lähevad kausta nimega CollabRater sinu seadme allalaadimiste kaustas. Rakendus loob kaustad ise:
 Pictures sisaldab kausta Created TI tehtud piltide ja kausta Added sinu enda piltide jaoks. Documents sisaldab Wordi, PDF-i ja tekstifaile. Audio, Video ja Backups sisaldavad ülejäänut.
@@ -316,7 +326,7 @@ Kui sa ei tee midagi, siis see sulgub. Sinu töö on alati salvestatud ja miski 
 Puudutamine, kerimine või kirjutamine alustab 30 sekundit otsast. Aken, mille avad ise, ei sulgu kunagi iseenesest. Aja muutmiseks ava Seaded ja otsi üles Akende haldus. Valida saad 10 sekundist 30 minutini.
 ## Allikad
 Allikad on failid, mida lisad, ja asjad, mida palud TI-del meeles pidada. Suurematel kui 8-tollistel ekraanidel on need loetletud sinu valmis tööde all. Kui valmis töid on üle viie, tõmbuvad allikad eest ära. Igas seadmes on need kõik plussnupu all.
-Valmis tööde kohal avavad neli nuppu Allikad, Hiljutised vestlused, Galerii ja Ühine plaan.
+Valmis tööde kohal avavad neli nuppu Allikad, Hiljutised vestlused, Raamatukogu ja Ühine plaan.
 ## Tööriistad
 Tööriistad on asjad, mille paned tahvlile, kui neid vajad. Ava menüü ja puuduta Tööriistad. Puuduta mõnda, et see tahvlile panna, ja selle X-i, et see ära panna.
 Loendis on tekstiredaktor, mikser, heliredaktor, videoredaktor ning nupud Google Meeti, Microsoft Teamsi ja Zoomi videokõnedeks.

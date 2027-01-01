@@ -32,6 +32,7 @@
 "freeHours": "10 stundas nedēļā",
 "freeMessages": "20 ziņas dienā",
 "haveAccount": "Man jau ir konts",
+"help": "Palīdzība",
 "helpAdd": [
 "Pievieno atslēgu",
 "1. Atver Iestatījumi un tad Pievienot atslēgu.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Kas ir atslēga",
+"CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.",
 "CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.",
 "Ar atslēgu šis MI var sēsties pie tava galda. Tu vari tam uzdot jautājumus, runāt ar to balsī un ļaut tam kopā ar pārējiem rakstīt un pārbaudīt tavu darbu. Atslēga pieder tev. Tavi jautājumi nonāk tieši pie šī MI uzņēmuma, un CollabRater cenai neko nepieskaita.",
-"Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles."
+"Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles.",
+"CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto."
 ],
 "helpWhere": [
 "Kur dabūt katru atslēgu",
@@ -74,6 +77,7 @@
 "manage": "Atcelt, mainīt karti vai skatīt čekus",
 "month": "Mēnesis",
 "next": "Turpināt",
+"noCookies": "Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.",
 "noMessageCap": "Bez 20 ziņu dienas robežas",
 "noTimeLimit": "Bez laika ierobežojuma",
 "noticeTitle": "Pirms sāc",
@@ -83,6 +87,7 @@
 "passKeys": "Piekļuves atslēgas",
 "payFailed": "Maksājums neizdevās. Mēģini vēlreiz pēc brīža.",
 "payFor": "CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, katrs runā pats par sevi, un izmaiņas, ko tu apstiprini, nonāk vienā kopīgā plānā.",
+"payKeys": "CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.",
 "payWaiting": "Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.",
 "planPaid": "Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas.",
 "plansTitle": "Plāni",

@@ -8,6 +8,7 @@ CollabRaterit ei tohi kasutada kellegi ähvardamiseks, kahju kavandamiseks ega k
 ## Paketid ja hind
 Tasuta pakett annab 10 tundi aktiivset aega nädalas. Kasutamata aeg edasi ei kandu ja tunnid algavad uuesti esmaspäeval. Tasulises paketis pole nädalast ajapiirangut. Täishinda näidatakse enne maksmist. Pakett uueneb iga kuu, kuni sa sellest loobud.
 ## Sinu enda võtmed ja TI hind
+CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad. CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
 Võtmed tulevad TI-ettevõtetelt, mitte meilt. Sinu võti on kokkulepe sinu ja selle ettevõtte vahel. Sina valid TI-ettevõtted ja maksad neile otse, nende hindade ja reeglite järgi. CollabRater ei müü TI-d, ei määra neid hindu ega jälgi või maksa neid tasusid. Hinnad võivad igal ajal muutuda.
 ## Bottide meeskonnad
 Botid töötavad ainult sinu enda võtmega, sinu enda paketi krediidiga või sinu enda arvutis. Rohkem botte kulutab rohkem. Enne meeskonna käivitamist määra igas TI-ettevõttes kulupiir.
@@ -52,6 +53,8 @@ Kui räägid kirjutamise asemel, muudetakse su hääl tekstiks. Androidis ja Lin
 Videokõne toimub sinu valitud teenuses, näiteks Google Meetis, Microsoft Teamsis või Zoomis. See ettevõte saab kõne ja järgib oma privaatsusreegleid. Kõne ei lähe kunagi läbi B².
 ## Loe minu e-kirju
 Sinu seade suhtleb otse sinu e-posti ettevõttega ja B² ei näe sellest midagi. Parool jääb lukustatult sellesse seadmesse ega ole varukoopias. TI-d näevad e-kirja ainult siis, kui lisad selle sõnumile. Siin lugemine ei muuda sinu postkastis midagi. Microsofti puhul logid sisse Microsofti enda lehel ja CollabRater ei näe sinu parooli kunagi.
+## Küpsised
+Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.
 ## Pilvesalvestus
 Kui salvestad varukoopia pilveteenusesse, haldab salvestusruumi see ettevõte oma tingimuste ja hindadega. Fail lukustatakse sinu parooliga, enne kui see rakendusest lahkub.
 ## Sinu valikud

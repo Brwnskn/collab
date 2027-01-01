@@ -659,7 +659,7 @@
 602|Sve u jednoj datoteci: tekst, izvori, slike i datoteke
 603|Samo tekst i izvori, za lijepljenje drugdje
 604|Datoteka sa svime zauzima oko {size} na ovom uređaju.
-605|Galerija
+605|Knjižnica
 606|Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.
 607|Samo slike i dijagrami, kao datoteke
 608|Slika je kopirana. Sada je možeš zalijepiti.
@@ -670,7 +670,7 @@
 675|Jednom
 676|Svaki dan
 677|Svaki tjedan
-678|CollabRater to napravi u to vrijeme ako je aplikacija otvorena. Ako je zatvorena, napravi to kad je sljedeći put otvoriš. Odgovor je u novom razgovoru.
+678|Na Androidu CollabRater radi otprilike u odabrano vrijeme, i kad je zatvoren, i šalje ti obavijest. Na drugim uređajima aplikacija mora biti otvorena. Ako je bila zatvorena, posao obavi kad je otvoriš. Odgovor je u novom razgovoru.
 679|Osobne financije
 680|Iznos
 681|Za što?
@@ -721,4 +721,15 @@
 726|CollabRater treba najmanje 3 GB memorije i procesor s najmanje 2 jezgre. Ovaj uređaj ima manje.
 727|Kako dobiti ključ: vodič tvrtke {company}
 728|Pristupni ključevi
-729|Galerija sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj.
+729|Knjižnica sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj. Drži sigurnosnu kopiju na dva uređaja.
+730|Knjižnica sama čuva tvoje slike, dokumente i datoteke. Dokumenti i Word obrasci preuzimaju se kao PDF.
+731|Od ponedjeljka do petka
+732|Svaki mjesec
+733|Tko to radi?
+734|Napravi sada
+735|Odgovor je spreman
+736|Ovo nije uspjelo
+737|CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.
+738|CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
+739|Ne koristimo kolačiće. Web-stranica pamti samo tvoj jezik i prijavu, u tvom pregledniku. Ne spremamo tvoje razgovore, fotografije ni datoteke. Čuvamo samo ono što treba tvom računu, na primjer adresu e-pošte. Ako plaćaš, podatke o kartici čuva tvrtka za plaćanje, a ne mi.
+740|Tvoja pohrana u oblaku

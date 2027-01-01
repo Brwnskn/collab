@@ -32,6 +32,7 @@
 "freeHours": "10 godzin tygodniowo",
 "freeMessages": "20 wiadomości dziennie",
 "haveAccount": "Mam już konto",
+"help": "Pomoc",
 "helpAdd": [
 "Dodawanie klucza",
 "1. Otwórz Ustawienia, a potem Dodaj klucz.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Czym jest klucz",
+"CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.",
 "CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy.",
 "Z kluczem ta AI może usiąść przy twoim stole. Możesz zadawać jej pytania, rozmawiać z nią na głos i pozwolić, by razem z innymi pisała i sprawdzała twoją pracę. Klucz jest twój. Twoje pytania trafiają prosto do tej firmy AI, a CollabRater nic nie dolicza do jej ceny.",
-"Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła."
+"Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła.",
+"CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz."
 ],
 "helpWhere": [
 "Skąd wziąć każdy klucz",
@@ -74,6 +77,7 @@
 "manage": "Anuluj, zmień kartę lub zobacz rachunki",
 "month": "Miesiąc",
 "next": "Dalej",
+"noCookies": "Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.",
 "noMessageCap": "Bez limitu 20 wiadomości dziennie",
 "noTimeLimit": "Bez limitu czasu",
 "noticeTitle": "Zanim zaczniesz",
@@ -83,6 +87,7 @@
 "passKeys": "Klucze dostępu",
 "payFailed": "Płatność się nie powiodła. Spróbuj ponownie za chwilę.",
 "payFor": "CollabRater daje twoim AI jedno wspólne miejsce do pracy. Widzą nawzajem swoje odpowiedzi, każda mówi za siebie, a zmiany, które zatwierdzisz, trafiają do jednego wspólnego planu.",
+"payKeys": "CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.",
 "payWaiting": "Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.",
 "planPaid": "Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie.",
 "plansTitle": "Plany",

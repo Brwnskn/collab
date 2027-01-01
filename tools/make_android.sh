@@ -9,7 +9,7 @@ own=platform/android
 flutter create --platforms=android --org com.bsquared --project-name collabrater .
 main=android/app/src/main
 cp "$own/AndroidManifest.xml" "$main/AndroidManifest.xml"
-find "$main/kotlin" -name MainActivity.kt -execdir cp "$PWD/$own/kotlin/MainActivity.kt" "$PWD/$own/kotlin/Ear.kt" "$PWD/$own/kotlin/Packs.kt" . \;
+find "$main/kotlin" -name MainActivity.kt -execdir cp "$PWD/$own/kotlin/MainActivity.kt" "$PWD/$own/kotlin/Ear.kt" "$PWD/$own/kotlin/Packs.kt" "$PWD/$own/kotlin/Away.kt" . \;
 cp -r "$own/res/." "$main/res/"
 mkdir -p android/app/src/androidTest/java/com/bsquared/collabrater
 cp "$own/MainActivityTest.java" android/app/src/androidTest/java/com/bsquared/collabrater/

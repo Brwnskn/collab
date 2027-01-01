@@ -8,6 +8,7 @@ CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsob
 ## Tarify a cena
 Tarif zdarma dává 10 hodin aktivního času týdně. Nevyužitý čas se nepřevádí a hodiny začínají znovu v pondělí. Placený tarif nemá týdenní časový limit. Celá cena se ukáže, než zaplatíš. Tarif se obnovuje každý měsíc, dokud ho nezrušíš.
 ## Tvoje vlastní klíče a kolik stojí AI
+CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ. CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
 Klíče pocházejí od firem, které AI provozují, ne od nás. Tvůj klíč je dohoda mezi tebou a tou firmou. Firmy si vybíráš a platíš jim přímo podle jejich cen a pravidel. CollabRater AI neprodává, tyto ceny neurčuje a tyto poplatky nesleduje ani neplatí. Ceny se mohou kdykoli změnit.
 ## Týmy botů
 Boti běží jen na tvém vlastním klíči, na kreditu z tvého vlastního tarifu nebo na tvém vlastním počítači. Více botů znamená větší spotřebu. Než spustíš tým, nastav si u každé firmy s AI limit útraty.
@@ -52,6 +53,8 @@ Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu a Linu
 Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B².
 ## Číst moje e-maily
 Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění. U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.
+## Cookies
+Nepoužíváme cookies. Web si pamatuje jen tvůj jazyk a přihlášení, ve tvém vlastním prohlížeči. Neukládáme tvé chaty, fotky ani soubory. Uchováváme jen to, co potřebuje tvůj účet, například e-mailovou adresu. Když platíš, údaje o kartě má platební společnost, ne my.
 ## Cloudové úložiště
 Pokud uložíš zálohu do cloudové služby, úložiště provozuje ta firma podle svých vlastních podmínek a cen. Soubor se zamkne tvým heslem dřív, než opustí aplikaci.
 ## Tvoje možnosti

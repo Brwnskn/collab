@@ -8,6 +8,7 @@ Non puoi usare CollabRater per minacciare qualcuno, né per pianificare o causar
 ## Piani e prezzo
 Il piano gratuito dà 10 ore di tempo attivo alla settimana. Il tempo non usato non si accumula, e le ore ripartono il lunedì. Il piano a pagamento non ha limiti di tempo settimanali. Il prezzo completo viene mostrato prima che tu paghi. Si rinnova ogni mese finché non disdici.
 ## Le tue chiavi e il costo delle IA
+CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi. CollabRater non paga il tuo spazio cloud. Lo scegli tu e, se costa qualcosa, paghi quell’azienda.
 Le chiavi vengono dalle aziende di IA, non da noi. La tua chiave è un accordo tra te e quell’azienda. Scegli tu le aziende di IA e le paghi direttamente, secondo i loro prezzi e le loro regole. CollabRater non vende IA, non stabilisce quei prezzi e non tiene traccia di quei costi né li paga. I prezzi possono cambiare in qualsiasi momento.
 ## Squadre di bot
 I bot funzionano solo con la tua chiave, con i crediti del tuo piano o sul tuo computer. Più bot significano più consumo. Imposta un limite di spesa presso ogni azienda di IA prima di avviare una squadra.
@@ -52,6 +53,8 @@ Se parli invece di scrivere, la tua voce viene trasformata in testo. Su Android 
 Una videochiamata avviene nel servizio che scegli, come Google Meet, Microsoft Teams o Zoom. Quell’azienda riceve la chiamata e segue la propria informativa sulla privacy. La chiamata non passa mai da B².
 ## Leggi le mie email
 Il tuo dispositivo parla direttamente con la tua società di posta, e B² non ne vede nulla. La password resta bloccata su questo dispositivo e non è in nessun backup. Le IA vedono un’email solo quando la aggiungi a un messaggio. Leggere qui non cambia nulla nella tua casella. Con Microsoft accedi sulla pagina di Microsoft, e CollabRater non vede mai la tua password.
+## Cookie
+Non usiamo cookie. Il sito ricorda solo la lingua e l’accesso, nel tuo browser. Non salviamo le tue chat, le foto o i file. Conserviamo solo ciò che serve al tuo account, come l’indirizzo e-mail. Se paghi, i dati della carta li conserva l’azienda di pagamento, non noi.
 ## Archiviazione cloud
 Se salvi un backup in un servizio cloud, quell’azienda gestisce l’archiviazione secondo le proprie condizioni e i propri prezzi. Il file viene bloccato con la tua password prima di lasciare l’app.
 ## Le tue scelte

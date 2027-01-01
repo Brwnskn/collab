@@ -8,6 +8,7 @@ CollabRater ne smiješ koristiti za prijetnje ikome ni za planiranje ili nanoše
 ## Paketi i cijena
 Besplatni paket daje 10 sati aktivnog vremena tjedno. Neiskorišteno se vrijeme ne prenosi, a sati kreću ispočetka u ponedjeljak. Plaćeni paket nema tjednog vremenskog ograničenja. Puna se cijena prikazuje prije nego što platiš. Paket se obnavlja svaki mjesec dok ga ne otkažeš.
 ## Tvoji vlastiti ključevi i cijena AI
+CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš. CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
 Ključevi dolaze od AI tvrtki, a ne od nas. Tvoj je ključ dogovor između tebe i te tvrtke. Ti biraš AI tvrtke i plaćaš im izravno, po njihovim cijenama i pravilima. CollabRater ne prodaje AI, ne određuje te cijene te ne prati i ne plaća te troškove. Cijene se mogu promijeniti u bilo kojem trenutku.
 ## Timovi botova
 Botovi rade samo s tvojim vlastitim ključem, s kreditima iz tvojeg vlastitog paketa ili na tvojem vlastitom računalu. Više botova znači veću potrošnju. Prije nego što pokreneš tim, postavi ograničenje potrošnje kod svake AI tvrtke.
@@ -52,6 +53,8 @@ Ako govoriš umjesto da tipkaš, tvoj se glas pretvara u tekst. Na Androidu i Li
 Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B².
 ## Čitaj moju e-poštu
 Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću. Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
+## Kolačići
+Ne koristimo kolačiće. Web-stranica pamti samo tvoj jezik i prijavu, u tvom pregledniku. Ne spremamo tvoje razgovore, fotografije ni datoteke. Čuvamo samo ono što treba tvom računu, na primjer adresu e-pošte. Ako plaćaš, podatke o kartici čuva tvrtka za plaćanje, a ne mi.
 ## Pohrana u oblaku
 Ako sigurnosnu kopiju spremiš u uslugu u oblaku, pohranu vodi ta tvrtka po svojim uvjetima i cijenama. Datoteka se zaključa tvojom lozinkom prije nego što napusti aplikaciju.
 ## Tvoje mogućnosti

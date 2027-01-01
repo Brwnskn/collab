@@ -8,6 +8,7 @@ Du må ikke bruge CollabRater til at true nogen eller til at planlægge eller fo
 ## Abonnementer og pris
 Det gratis abonnement giver 10 timers aktiv tid om ugen. Ubrugt tid føres ikke videre, og timerne begynder igen på mandag. Det betalte abonnement har ingen ugentlig tidsgrænse. Hele prisen vises, før du betaler. Det fornyes hver måned, indtil du opsiger det.
 ## Dine egne nøgler, og hvad AI’erne koster
+CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger. CollabRater betaler ikke for din cloudlagring. Du vælger den selv, og koster den noget, betaler du det firma.
 Nøglerne kommer fra AI-firmaerne, ikke fra os. Din nøgle er en aftale mellem dig og det firma. Du vælger AI-firmaerne og betaler dem direkte efter deres priser og regler. CollabRater sælger ikke AI, bestemmer ikke de priser og hverken holder øje med eller betaler de udgifter. Priser kan ændre sig når som helst.
 ## Hold af botter
 Botter kører kun på din egen nøgle, på kreditterne i dit eget abonnement eller på din egen computer. Flere botter betyder mere forbrug. Sæt en forbrugsgrænse hos hvert AI-firma, før du starter et hold.
@@ -52,6 +53,8 @@ Hvis du taler i stedet for at skrive, bliver din stemme lavet om til tekst. På 
 Et videoopkald foregår i den tjeneste, du vælger, for eksempel Google Meet, Microsoft Teams eller Zoom. Det firma modtager opkaldet og følger sin egen privatlivspolitik. Opkaldet går aldrig gennem B².
 ## Læs mine e-mails
 Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse. Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.
+## Cookies
+Vi bruger ikke cookies. Hjemmesiden husker kun dit sprog og din login, i din egen browser. Vi gemmer ikke dine chats, billeder eller filer. Vi beholder kun det, din konto har brug for, for eksempel din e-mailadresse. Hvis du betaler, er det betalingsfirmaet, der har dine kortoplysninger, ikke os.
 ## Lagring i skyen
 Hvis du gemmer en sikkerhedskopi i en skytjeneste, står det firma for lagringen efter sine egne vilkår og priser. Filen bliver låst med din adgangskode, før den forlader appen.
 ## Dine valg

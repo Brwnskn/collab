@@ -1,28 +1,56 @@
 import 'package:flutter/material.dart';
 import 'package:file_selector/file_selector.dart';
+import 'package:intl/intl.dart' show DateFormat;
 import 'package:quill_native_bridge/quill_native_bridge.dart';
 
+import 'ai.dart' show aiById;
+import 'board.dart' show saveSource;
+import 'export.dart';
 import 'l10n/app_localizations.dart';
 import 'files.dart';
 import 'device.dart' show onPhone;
 import 'models.dart';
+import 'picture.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
-bool isPicture(Attachment f) => f.mime.startsWith('image/') && f.bytes.isNotEmpty;
+bool isPicture(Attachment f) => f.mime.startsWith('image/') && f.size > 0;
+
+/// Files with the time they came into a chat, newest first.
+List<(DateTime, Attachment)> _filesIn(Iterable<Chat> chats, bool includePrivate, bool Function(Attachment) wanted) => [
+      for (final c in chats)
+        if (!c.temporary)
+          for (final m in [...c.messages, if (includePrivate) for (final p in c.privates.values) ...p])
+            for (final f in m.files)
+              if (wanted(f)) (m.time, f),
+    ]..sort((a, b) => b.$1.compareTo(a.$1));
 
 /// Every picture in the user's chats, newest first. A temporary chat leaves nothing behind, so it is not here.
-List<Attachment> galleryPictures(Iterable<Chat> chats, {bool includePrivate = true}) {
-  final found = [
-    for (final c in chats)
-      if (!c.temporary)
-        for (final m in [...c.messages, if (includePrivate) for (final p in c.privates.values) ...p])
-          for (final f in m.files)
-            if (isPicture(f)) (m.time, f),
-  ];
-  found.sort((a, b) => b.$1.compareTo(a.$1));
-  return [for (final (_, f) in found) f];
+List<Attachment> galleryPictures(Iterable<Chat> chats, {bool includePrivate = true}) => [for (final (_, f) in _filesIn(chats, includePrivate, isPicture)) f];
+
+/// Every other file: PDFs, Word and Excel files, videos and the rest. A file that was used again shows once.
+List<(DateTime, Attachment)> _otherFiles(Workspace w, bool includePrivate) {
+  final seen = <String>{};
+  return [for (final x in _filesIn(w.chats, includePrivate, (f) => !isPicture(f))) if (seen.add(x.$2.id)) x];
 }
+
+/// Everything in order: the years, in each its months, in each its days. Newest first.
+List<(int, List<(DateTime, List<(DateTime, List<V>)>)>)> byMonth<V>(List<(DateTime, V)> all) {
+  final years = <int, Map<DateTime, Map<DateTime, List<V>>>>{};
+  for (final (time, what) in all) {
+    ((years[time.year] ??= {})[DateTime(time.year, time.month)] ??= {}).putIfAbsent(DateTime(time.year, time.month, time.day), () => []).add(what);
+  }
+  return [
+    for (final MapEntry(key: year, value: months) in years.entries)
+      (year, [for (final MapEntry(key: month, value: days) in months.entries) (month, [for (final MapEntry(key: day, value: list) in days.entries) (day, list)])]),
+  ];
+}
+
+/// Every document, newest first: what the AIs finished and what the user wrote. An empty page is not one yet.
+List<Doc> galleryDocs(Workspace w) => [
+      for (final d in w.docs)
+        if (!w.chats.any((c) => c.temporary && c.id == d.chat) && (d.title.trim().isNotEmpty || blocksToText(blocksFromDoc(d.content)).isNotEmpty)) d,
+    ]..sort((a, b) => b.made.compareTo(a.made));
 
 /// Copies a picture. Where the device can't, it is saved instead, and the words say which of the two happened.
 Future<void> copyPicture(BuildContext context, Attachment f) async {
@@ -30,7 +58,7 @@ Future<void> copyPicture(BuildContext context, Attachment f) async {
   try {
     final device = QuillNativeBridge();
     if (await device.isSupported(QuillNativeBridgeFeature.copyImageToClipboard)) {
-      await device.copyImageToClipboard(f.bytes);
+      await device.copyImageToClipboard(await f.load());
       if (context.mounted) tell(context, t.pictureCopied);
       return;
     }
@@ -43,55 +71,232 @@ Future<void> copyPicture(BuildContext context, Attachment f) async {
 Future<void> savePicture(BuildContext context, Attachment f) async {
   final t = AppLocalizations.of(context);
   try {
-    if (await saveFile(f.name, f.bytes, made: f.made) && context.mounted) tell(context, savedWords(t));
+    if (await saveFile(f.name, await f.load(), made: f.made) && context.mounted) tell(context, savedWords(t));
   } catch (_) {
     if (context.mounted) tell(context, t.saveFailed);
   }
 }
 
-Future<void> showGallery(BuildContext context, Workspace w, {bool includePrivate = true}) => showPanel(
+/// Carl, Jan 1, 2027: this is the Library. It keeps everything by itself: the pictures, the documents, the files and the chats,
+/// by year, month and day. Documents and forms come down as PDF.
+Future<void> showGallery(BuildContext context, Workspace w, {bool includePrivate = true, ValueChanged<Doc>? onDoc}) => showPanel(
       context,
       AppLocalizations.of(context).gallery,
       width: 760,
-      (_) => ListenableBuilder(
+      (_) => _Gallery(w, includePrivate: includePrivate, onDoc: onDoc),
+    );
+
+class _Gallery extends StatefulWidget {
+  const _Gallery(this.w, {required this.includePrivate, this.onDoc});
+  final Workspace w;
+  final bool includePrivate;
+
+  /// Opens a document.
+  final ValueChanged<Doc>? onDoc;
+  @override
+  State<_Gallery> createState() => _GalleryState();
+}
+
+/// Storage that the user may have already. The user chooses, and B² has nothing to do with it.
+const clouds = [
+  ('Google Drive', 'https://drive.google.com/'),
+  ('OneDrive', 'https://onedrive.live.com/'),
+  ('Dropbox', 'https://www.dropbox.com/'),
+  ('iCloud', 'https://www.icloud.com/'),
+];
+
+class _GalleryState extends State<_Gallery> {
+  String _part = 'photos';
+  Workspace get w => widget.w;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
         listenable: w,
         builder: (context, _) {
           final t = AppLocalizations.of(context);
-          final all = galleryPictures(w.chats, includePrivate: includePrivate);
-          if (all.isEmpty) return Text(t.galleryEmpty, key: const Key('galleryEmpty'));
+          final pictures = _filesIn(w.chats, widget.includePrivate, isPicture), files = _otherFiles(w, widget.includePrivate);
+          final docs = [for (final d in galleryDocs(w)) (d.made, d)];
+          final chats = [for (final c in w.chats) if (!c.temporary && c.messages.isNotEmpty) (c.messages.last.time, c)]..sort((a, b) => b.$1.compareTo(a.$1));
+          // Files in a project have no date of their own.
+          final kept = [for (final p in w.projects) ...p.files];
           return Gap([
-            // Carl, Jan 1, 2027: people have to know that pictures add up.
-            Note(t.galleryFull, key: const Key('galleryFull'), icon: Icons.info_outline),
-            Wrap(spacing: 12, runSpacing: 12, children: [
-              for (final (i, f) in all.indexed)
-                SizedBox(
-                  width: 220,
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(12),
-                      // Drawn small, so many pictures never fill the memory.
-                      child: Image.memory(f.bytes,
-                          width: 220, height: 160, cacheWidth: 440, fit: BoxFit.cover, semanticLabel: f.name, errorBuilder: (_, __, ___) => SizedBox(height: 160, child: Text(t.fileDamaged))),
-                    ),
-                    Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
-                    Wrap(children: [
-                      TextButton.icon(key: Key('galleryCopy-$i'), onPressed: () => copyPicture(context, f), icon: const Icon(Icons.copy, size: 18), label: Text(t.copy)),
-                      TextButton.icon(key: Key('gallerySave-$i'), onPressed: () => savePicture(context, f), icon: const Icon(Icons.download, size: 18), label: Text(t.save)),
-                    ]),
-                  ]),
+            Text(t.galleryKeeps),
+            Text(t.payCloud, style: const TextStyle(fontWeight: FontWeight.bold)),
+            Wrap(spacing: 8, runSpacing: 4, children: [
+              for (final (id, words, count) in [
+                ('photos', t.photos, pictures.length),
+                ('docs', t.finishedWork, docs.length),
+                ('files', t.files, files.length + kept.length),
+                ('chats', t.chat, chats.length),
+              ])
+                ChoiceChip(
+                  key: Key('galleryPart-$id'),
+                  label: Text('$words · $count'),
+                  selected: _part == id,
+                  onSelected: (_) => setState(() => _part = id),
                 ),
             ]),
+            if (pictures.isNotEmpty || files.isNotEmpty) Note(t.galleryFull, key: const Key('galleryFull'), icon: Icons.info_outline),
+            if (_part == 'photos' && pictures.isEmpty) Text(t.galleryEmpty, key: const Key('galleryEmpty')),
+            ...switch (_part) {
+              'docs' => _dated(t, docs, (day) => [for (final d in day) _doc(t, d)]),
+              'files' => [
+                  ..._dated(t, files, (day) => [for (final f in day) _file(t, f)]),
+                  if (kept.isNotEmpty) heading(context, t.projects),
+                  for (final f in kept) _file(t, f),
+                ],
+              'chats' => _dated(t, chats, (day) => [for (final c in day) _chat(t, c)]),
+              _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final f in day) _picture(t, f)])]),
+            },
+            heading(context, t.ownCloud),
+            Wrap(spacing: 8, runSpacing: 4, children: [
+              for (final (name, link) in clouds)
+                OutlinedButton.icon(key: Key('cloud-$name'), onPressed: () => openLink(link), icon: const Icon(Icons.open_in_new, size: 18), label: Text(name)),
+            ]),
+            // At the beginning and at the end, so nobody can miss it.
+            Text(t.payCloud, style: const TextStyle(fontWeight: FontWeight.bold)),
           ]);
         },
-      ),
-    );
+      );
 
+  /// The years, with a fold for each month. The newest month is open.
+  List<Widget> _dated<V>(AppLocalizations t, List<(DateTime, V)> all, List<Widget> Function(List<V> day) show) {
+    final language = Localizations.localeOf(context).toString();
+    final month = DateFormat.MMMM(language), day = DateFormat.MMMEd(language);
+    final years = byMonth(all);
+    return [
+      for (final (year, months) in years) ...[
+        heading(context, '$year'),
+        for (final (m, days) in months)
+          ExpansionTile(
+            key: PageStorageKey('library-$_part-${m.year}-${m.month}'),
+            tilePadding: EdgeInsets.zero,
+            shape: const Border(),
+            initiallyExpanded: m == years.first.$2.first.$1,
+            expandedCrossAxisAlignment: CrossAxisAlignment.start,
+            title: Text('${month.format(m)} · ${days.fold(0, (n, d) => n + d.$2.length)}', style: const TextStyle(fontWeight: FontWeight.bold)),
+            children: [
+              if (_part != 'chats')
+                TextButton.icon(
+                  key: Key('librarySave-${m.year}-${m.month}'),
+                  onPressed: () => _saveMonth(t, m),
+                  icon: const Icon(Icons.save_alt, size: 18),
+                  label: Text('${t.save}: ${month.format(m)} ${m.year}'),
+                ),
+              for (final (d, list) in days) ...[
+                Padding(padding: const EdgeInsets.symmetric(vertical: 8), child: Text(day.format(d), style: soft(context))),
+                ...show(list),
+              ],
+            ],
+          ),
+      ],
+    ];
+  }
+
+  /// All pictures, documents and files of one month in one file, for example for a separate disk.
+  Future<void> _saveMonth(AppLocalizations t, DateTime month) async {
+    bool inside(DateTime time) => time.year == month.year && time.month == month.month;
+    final cover = legalCover(context);
+    final files = [for (final (time, f) in [..._filesIn(w.chats, widget.includePrivate, isPicture), ..._otherFiles(w, widget.includePrivate)]) if (inside(time)) f];
+    final docs = [for (final d in galleryDocs(w)) if (inside(d.made)) d];
+    var words = t.saveFailed;
+    try {
+      final bytes = await Attachment.open(files, () => zipLibrary(files, docs, untitled: t.untitled, cover: cover));
+      if (!await saveFile('CollabRater ${month.year}-${'${month.month}'.padLeft(2, '0')}.zip', bytes)) return;
+      words = savedWords(t);
+    } catch (_) {
+      // The words above say so.
+    }
+    if (mounted) tell(context, words);
+  }
+
+  Widget _picture(AppLocalizations t, Attachment f) => SizedBox(
+        width: 220,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          ClipRRect(
+            borderRadius: BorderRadius.circular(12),
+            // Drawn small, so many pictures never fill the memory.
+            child: PictureOf(f, width: 220, height: 160, cacheWidth: 440, fit: BoxFit.cover, damaged: Text(t.fileDamaged)),
+          ),
+          Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+          Wrap(children: [
+            TextButton.icon(key: Key('galleryCopy-${f.name}'), onPressed: () => copyPicture(context, f), icon: const Icon(Icons.copy, size: 18), label: Text(t.copy)),
+            TextButton.icon(key: Key('gallerySave-${f.name}'), onPressed: () => savePicture(context, f), icon: const Icon(Icons.download, size: 18), label: Text(t.save)),
+          ]),
+        ]),
+      );
+
+  Widget _doc(AppLocalizations t, Doc d) {
+    final name = d.title.trim().isEmpty ? t.untitled : d.title;
+    return _line(
+      Icons.description_outlined,
+      name,
+      d.by.isEmpty ? null : aiById(d.by).name,
+      t.savePdf,
+      () => exportBlocks(context, name, blocksFromDoc(d.content, font: w.settings.editorFont), pdf: true),
+      onTap: widget.onDoc == null
+          ? null
+          : () {
+              Navigator.pop(context);
+              widget.onDoc!(d);
+            },
+    );
+  }
+
+  Widget _file(AppLocalizations t, Attachment f) => _line(
+        f.mime.startsWith('video/') ? Icons.movie_outlined : f.mime == 'application/pdf' ? Icons.picture_as_pdf_outlined : Icons.insert_drive_file_outlined,
+        f.name,
+        sizeWords(f.size > 0 ? f.size : (f.text ?? '').length),
+        _asPdf(f) ? t.savePdf : t.save,
+        () => _saveFile(t, f),
+      );
+
+  Widget _chat(AppLocalizations t, Chat c) => ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: const Icon(Icons.chat_bubble_outline),
+        title: Text(c.title.isEmpty ? t.newChat : c.title),
+        onTap: () {
+          w.select(c);
+          Navigator.pop(context);
+        },
+      );
+
+  /// A Word file, such as a form, comes down as PDF.
+  static bool _asPdf(Attachment f) => f.text != null && f.name.toLowerCase().endsWith('.docx');
+
+  Future<void> _saveFile(AppLocalizations t, Attachment f) async {
+    if (_asPdf(f)) {
+      final blocks = [for (final line in f.text!.split('\n')) Block([Run(line)])];
+      return exportBlocks(context, f.name.substring(0, f.name.length - 5), blocks, pdf: true);
+    }
+    var words = t.saveFailed;
+    try {
+      if (!await saveSource(f)) return;
+      words = savedWords(t);
+    } catch (_) {
+      // The words above say so.
+    }
+    if (mounted) tell(context, words);
+  }
+
+  Widget _line(IconData icon, String name, String? about, String save, VoidCallback onSave, {VoidCallback? onTap}) => ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: Icon(icon),
+        title: Text(name),
+        subtitle: about == null ? null : Text(about),
+        onTap: onTap,
+        trailing: IconButton(tooltip: '$save: $name', icon: const Icon(Icons.download), onPressed: onSave),
+      );
+}
 
 /// Only locally stored GIFs; a public composer never searches private messages.
 /// No queries or pictures are transmitted to a third-party GIF service.
-bool isGif(Attachment f) =>
-    f.mime == 'image/gif' && f.bytes.length >= 6 && f.bytes.length <= fileLimit &&
-    (String.fromCharCodes(f.bytes.take(6)) == 'GIF87a' || String.fromCharCodes(f.bytes.take(6)) == 'GIF89a');
+bool isGif(Attachment f) {
+  if (f.mime != 'image/gif' || f.size < 6 || f.size > fileLimit) return false;
+  // One that is not in the memory now was looked at when it came in.
+  final bytes = f.here;
+  return bytes == null || const ['GIF87a', 'GIF89a'].contains(String.fromCharCodes(bytes.take(6)));
+}
 
 List<Attachment> matchingGifs(Iterable<Chat> chats, String query, {String? privateAi}) {
   final words = query.trim().toLowerCase();
@@ -144,8 +349,7 @@ Future<Attachment?> showGifPicker(BuildContext context, Workspace w, {String? pr
         for (final (i, f) in cards.take(40).indexed)
           ListTile(
             key: Key('gifResult-$i'),
-            leading: Image.memory(f.bytes, width: 56, height: 48, fit: BoxFit.contain,
-                cacheWidth: 112, errorBuilder: (_, __, ___) => const Icon(Icons.broken_image_outlined)),
+            leading: PictureOf(f, width: 56, height: 48, fit: BoxFit.contain, cacheWidth: 112, damaged: const Icon(Icons.broken_image_outlined)),
             title: Text(f.name),
             trailing: const Icon(Icons.add),
             onTap: () => Navigator.pop(panel, f),

@@ -108,7 +108,11 @@ Po jais yra visi kiti DI. Paliesk regioną, kad matytum tik DI iš ten. Nemokami
 Paliesk DI, gauk jo raktą, įklijuok jį ir paliesk Išbandyti ir išsaugoti. Jei stalas pilnas, pirmiausia pašalink kitą DI.
 CollabRater nėra DI įmonė ir nemoka už DI paslaugas. Galimi mokesčiai yra tarp tavęs ir tos įmonės.
 ## Suplanuoti darbai
-„CollabRater“ tai padaro tuo metu, jei programa atidaryta. Jei uždaryta, padaro kitą kartą ją atidarius. Atsakymas yra naujame pokalbyje.
+Planuoti reiškia, kad DI ką nors daro tavo pasirinktu laiku, pavyzdžiui, kas rytą parengia santrauką.
+Atidaryk meniu ir paliesk Suplanuoti darbai. Formoje nurodai, ką daryti, kada, kaip dažnai ir kas tai daro: visas stalas ar vienas DI. Vėliau gali tai pakeisti, išjungti, iškart paleisti arba ištrinti.
+„Android“ įrenginiuose „CollabRater“ dirba maždaug pasirinktu laiku, net kai programa uždaryta, ir atsiunčia pranešimą. Kituose įrenginiuose programa turi būti atidaryta. Jei ji buvo uždaryta, darbą padaro, kai ją atidarai. Atsakymas yra naujame pokalbyje.
+Ne visos programos veikia vienodai. Vienos toliau dirba fone, kitos sustoja, kai tik jas uždarai. Tai priklauso ir nuo įrenginio.
+Tai gali patikrinti telefono nustatymuose, skiltyje „Programos“, tada „CollabRater“. Akumuliatoriaus naudojimas neturi būti ribojamas, o pranešimai turi būti leidžiami. Telefonas turi būti įjungtas ir turėti internetą. Jei raktus užrakinai slaptažodžiu, darbas laukia, kol atidarysi programą.
 ## Asmeniniai finansai
 Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
@@ -124,9 +128,11 @@ Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakym�
 
 # Tavo paties raktai
 ## Kas yra raktas
+„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.
 CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.
 Su raktu šis DI gali atsisėsti prie tavo stalo. Gali jo klausti, kalbėtis su juo balsu ir leisti jam kartu su kitais rašyti bei tikrinti tavo darbą. Raktas yra tavo. Tavo klausimai keliauja tiesiai į tą DI įmonę, o CollabRater prie kainos nieko neprideda.
 Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio.
+„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.
 ## Pridėk raktą
 1. Atidaryk Nustatymai, tada Pridėti raktą.
 2. Susirask norimą DI ir paliesk mygtuką, kuris atidaro jo raktų puslapį.
@@ -211,9 +217,13 @@ Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, paliesk didinamąjį s
 ## Išsaugok pokalbį kaip „Word“ arba PDF
 Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti kaip PDF.
 Kopijuoti visą pokalbį: pasirink tik tekstą ir šaltinius, tik paveikslėlius arba viską. Viskas išsaugoma kaip vienas ZIP failas tavo atsisiuntimuose, su paveikslėliais, failais ir baigtais darbais. Programėlė pirma parodo, kiek vietos jis užima. Privatūs pokalbiai neįtraukiami.
-## Galerija
-Atidaryk meniu, paliesk Daugiau, tada Galerija. Ten yra tavo pridėti ir DI sukurti paveikslėliai iš visų tavo pokalbių. Po paveikslėliu paliesk Kopijuoti, kad jį įklijuotum kitur, arba Išsaugoti, kad jis atsidurtų atsisiuntimuose. Jei įrenginys negali kopijuoti paveikslėlių, programėlė paveikslėlį išsaugo.
-Galerijoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje.
+## Biblioteka
+„CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
+Biblioteka pati saugo tavo paveikslėlius, dokumentus ir failus. Dokumentai ir „Word“ formos atsisiunčiami kaip PDF.
+Atidaryk meniu ir paliesk Biblioteka. Ten yra tavo pridėti ir DI sukurti paveikslėliai iš visų tavo pokalbių. Po paveikslėliu paliesk Kopijuoti, kad jį įklijuotum kitur, arba Išsaugoti, kad jis atsidurtų atsisiuntimuose. Jei įrenginys negali kopijuoti paveikslėlių, programėlė paveikslėlį išsaugo.
+Viskas surikiuota pagal metus, mėnesį ir dieną. Viršuje pasirenki nuotraukas, baigtus darbus, failus arba pokalbius. Mėnesio išsaugojimo mygtuku išsaugai visą tą mėnesį viename faile, pavyzdžiui, atskirame diske.
+Bibliotekoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje. Laikyk atsarginę kopiją dviejuose įrenginiuose.
+„CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
 ## Kur keliauja atsisiųsti failai
 Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:
 Aplanke Pictures yra Created, skirtas DI sukurtiems paveikslėliams, ir Added, skirtas tavo paties paveikslėliams. Aplanke Documents yra „Word“, PDF ir tekstas. Aplankuose Audio, Video ir Backups yra visa kita.
@@ -316,7 +326,7 @@ Jei nieko nedarai, jis užsidaro. Tavo darbas visada išsaugotas, ir niekas nenu
 Palietimas, slinkimas ar rašymas 30 sekundžių pradeda iš naujo. Langas, kurį atidarai tu, niekada neužsidaro pats. Kad pakeistum laiką, atidaryk Nustatymai ir susirask Langų valdymas. Gali rinktis nuo 10 sekundžių iki 30 minučių.
 ## Šaltiniai
 Šaltiniai yra tavo pridėti failai ir tai, ką DI turi įsiminti. Didesniuose nei 8 colių ekranuose jie išvardyti po tavo baigtais darbais. Kai baigtų darbų daugiau nei penki, šaltiniai pasitraukia. Bet kuriame įrenginyje visi jie yra pliuso mygtuke.
-Virš baigtų darbų keturi mygtukai atidaro: Šaltiniai, Naujausi pokalbiai, Galerija ir Bendras planas.
+Virš baigtų darbų keturi mygtukai atidaro: Šaltiniai, Naujausi pokalbiai, Biblioteka ir Bendras planas.
 ## Įrankiai
 Įrankiai yra tai, ką padedi lentoje, kai prireikia. Atidaryk meniu ir paliesk Įrankiai. Paliesk kurį nors, kad padėtum jį lentoje, ir jo X, kad nuimtum.
 Sąraše yra teksto rengyklė, mikšeris, garso rengyklė, vaizdo rengyklė ir „Google Meet“, „Microsoft Teams“ bei „Zoom“ vaizdo skambučių mygtukai.

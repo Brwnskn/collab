@@ -659,7 +659,7 @@
 602|Vše v jednom souboru: text, zdroje, obrázky a soubory
 603|Jen text a zdroje, k vložení jinam
 604|Soubor se vším zabere v tomto zařízení asi {size}.
-605|Galerie
+605|Knihovna
 606|Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.
 607|Jen obrázky a diagramy, jako soubory
 608|Obrázek je zkopírovaný. Teď ho můžeš vložit.
@@ -670,7 +670,7 @@
 675|Jednou
 676|Každý den
 677|Každý týden
-678|CollabRater to udělá v tu dobu, pokud je aplikace otevřená. Když je zavřená, udělá to při dalším otevření. Odpověď je v novém chatu.
+678|Na Androidu CollabRater pracuje přibližně ve zvolený čas, i když je zavřený, a pošle ti oznámení. Na jiných zařízeních musí být aplikace otevřená. Pokud byla zavřená, udělá práci, až ji otevřeš. Odpověď je v novém chatu.
 679|Osobní finance
 680|Částka
 681|Za co?
@@ -721,4 +721,15 @@
 726|CollabRater potřebuje aspoň 3 GB paměti a procesor aspoň se 2 jádry. Toto zařízení má méně.
 727|Jak získat klíč: návod {company}
 728|Přístupové klíče
-729|Galerie toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení.
+729|Knihovna toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení. Měj zálohu na dvou zařízeních.
+730|Knihovna sama uchovává tvé obrázky, dokumenty a soubory. Dokumenty a formuláře Word se stahují jako PDF.
+731|Od pondělí do pátku
+732|Každý měsíc
+733|Kdo to udělá?
+734|Udělat hned
+735|Odpověď je hotová
+736|Tohle se nepovedlo
+737|CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.
+738|CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
+739|Nepoužíváme cookies. Web si pamatuje jen tvůj jazyk a přihlášení, ve tvém vlastním prohlížeči. Neukládáme tvé chaty, fotky ani soubory. Uchováváme jen to, co potřebuje tvůj účet, například e-mailovou adresu. Když platíš, údaje o kartě má platební společnost, ne my.
+740|Tvoje vlastní cloudové úložiště

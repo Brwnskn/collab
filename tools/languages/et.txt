@@ -659,7 +659,7 @@
 602|Kõik ühes failis: tekst, allikad, pildid ja failid
 603|Ainult tekst ja allikad, mujale kleepimiseks
 604|Kõigega fail võtab selles seadmes umbes {size} ruumi.
-605|Galerii
+605|Raamatukogu
 606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
 607|Ainult pildid ja joonised, failidena
 608|Pilt on kopeeritud. Nüüd saad selle kleepida.
@@ -670,7 +670,7 @@
 675|Üks kord
 676|Iga päev
 677|Iga nädal
-678|CollabRater teeb selle sel ajal, kui rakendus on avatud. Kui see on suletud, teeb ta selle järgmisel avamisel. Vastus on uues vestluses.
+678|Androidis töötab CollabRater umbes valitud ajal ka siis, kui rakendus on suletud, ja saadab sulle teate. Teistes seadmetes peab rakendus olema avatud. Kui see oli suletud, teeb ta töö ära siis, kui sa selle avad. Vastus on uues vestluses.
 679|Isiklik raha
 680|Summa
 681|Mille eest?
@@ -721,4 +721,15 @@
 726|CollabRater vajab vähemalt 3 GB mälu ja vähemalt 2 tuumaga protsessorit. Selles seadmes on vähem.
 727|Kuidas võtit saada: ettevõtte {company} juhend
 728|Ligipääsuvõtmed
-729|Galerii mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes.
+729|Raamatukogu mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes. Hoia varukoopiat kahes seadmes.
+730|Raamatukogu hoiab sinu pilte, dokumente ja faile ise alles. Dokumendid ja Wordi vormid laaditakse alla PDF-ina.
+731|Esmaspäevast reedeni
+732|Iga kuu
+733|Kes seda teeb?
+734|Tee kohe
+735|Vastus on valmis
+736|See ei õnnestunud
+737|CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.
+738|CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
+739|Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.
+740|Sinu enda pilveruum

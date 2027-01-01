@@ -32,6 +32,7 @@
 "freeHours": "Heti 10 óra",
 "freeMessages": "Napi 20 üzenet",
 "haveAccount": "Már van fiókom",
+"help": "Súgó",
 "helpAdd": [
 "Kulcs hozzáadása",
 "1. Nyisd meg a Beállítások, majd a Kulcs hozzáadása részt.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Mi az a kulcs",
+"A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.",
 "A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.",
 "Kulccsal ez az MI leülhet az asztalodhoz. Kérdezhetsz tőle, beszélgethetsz vele hangosan, és a többiekkel együtt megírhatja és ellenőrizheti a munkádat. A kulcs a tiéd. A kérdéseid egyenesen ahhoz az MI-céghez mennek, és a CollabRater semmit sem tesz rá az árára.",
-"Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be."
+"Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be.",
+"A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz."
 ],
 "helpWhere": [
 "Hol szerezhetők be a kulcsok",
@@ -74,6 +77,7 @@
 "manage": "Lemondás, kártyacsere vagy nyugták",
 "month": "Hónap",
 "next": "Tovább",
+"noCookies": "Nem használunk sütiket. A webhely csak a nyelvedet és a bejelentkezésedet jegyzi meg, a saját böngésződben. Nem mentjük el a csevegéseidet, fotóidat és fájljaidat. Csak azt őrizzük meg, amire a fiókodnak szüksége van, például az e-mail-címedet. Ha fizetsz, a kártyaadataidat a fizetési cég őrzi, nem mi.",
 "noMessageCap": "Nincs napi 20 üzenetes határ",
 "noTimeLimit": "Nincs időkorlát",
 "noticeTitle": "Mielőtt elkezded",
@@ -83,6 +87,7 @@
 "passKeys": "Hozzáférési kulcsok",
 "payFailed": "A fizetés nem sikerült. Próbáld újra kicsit később.",
 "payFor": "A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgoznak. Látják egymás válaszait, mindegyik a saját nevében beszél, és az általad jóváhagyott változások egy közös tervbe kerülnek.",
+"payKeys": "A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.",
 "payWaiting": "A fizetés megerősítése még tart. A fizetős csomag megnyílik, amint megérkezik.",
 "planPaid": "Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ.",
 "plansTitle": "Csomagok",

@@ -663,7 +663,7 @@
 602|Alles in één bestand: tekst, bronnen, afbeeldingen en bestanden
 603|Alleen de tekst en bronnen, om ergens anders te plakken
 604|Het bestand met alles neemt ongeveer {size} in op dit apparaat.
-605|Galerij
+605|Bibliotheek
 606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
 607|Alleen de afbeeldingen en diagrammen, als bestanden
 608|De afbeelding is gekopieerd. Je kunt die nu plakken.
@@ -674,7 +674,7 @@
 675|Eén keer
 676|Elke dag
 677|Elke week
-678|CollabRater doet het op die tijd als de app open is. Is de app dicht, dan gebeurt het de volgende keer dat je hem opent. Het antwoord staat in een nieuwe chat.
+678|Op Android werkt CollabRater ongeveer op de gekozen tijd, ook als de app dicht is, en stuurt je een melding. Op andere apparaten moet de app open zijn. Was hij dicht, dan doet hij het werk zodra je hem opent. Het antwoord staat in een nieuwe chat.
 679|Persoonlijke financiën
 680|Bedrag
 681|Waarvoor?
@@ -725,4 +725,15 @@
 726|CollabRater heeft minstens 3 GB geheugen en een processor met minstens 2 kernen nodig. Dit apparaat heeft minder.
 727|Zo krijg je de sleutel: handleiding van {company}
 728|Toegangssleutels
-729|De galerij bevat veel en raakt snel vol. Veel afbeeldingen kunnen je apparaat trager maken. Bewaar ze het liefst op een ander apparaat.
+729|De bibliotheek bevat veel en raakt snel vol. Veel afbeeldingen kunnen je apparaat trager maken. Bewaar ze het liefst op een ander apparaat. Bewaar een back-up op twee apparaten.
+730|De bibliotheek bewaart je afbeeldingen, documenten en bestanden vanzelf. Documenten en Word-formulieren download je als PDF.
+731|Maandag tot en met vrijdag
+732|Elke maand
+733|Wie doet het?
+734|Nu doen
+735|Het antwoord is klaar
+736|Dit is niet gelukt
+737|CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.
+738|CollabRater betaalt je cloudopslag niet. Je kiest die zelf, en als het iets kost, betaal je dat bedrijf.
+739|Wij gebruiken geen cookies. De website onthoudt alleen je taal en je aanmelding, in je eigen browser. We slaan je chats, foto’s en bestanden niet op. We bewaren alleen wat je account nodig heeft, zoals je e-mailadres. Als je betaalt, bewaart het betaalbedrijf je kaartgegevens, niet wij.
+740|Je eigen cloudopslag

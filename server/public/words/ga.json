@@ -32,6 +32,7 @@
 "freeHours": "10 n-uaire an chloig sa tseachtain",
 "freeMessages": "20 teachtaireacht sa lá",
 "haveAccount": "Tá cuntas agam cheana",
+"help": "Cabhair",
 "helpAdd": [
 "Cuir eochair leis",
 "1. Oscail Socruithe, ansin Cuir eochair leis.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Cad is eochair ann",
+"Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú.",
 "Ní féidir le CollabRater rith gan eochair. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta.",
 "Le heochair, is féidir leis an IS sin suí ag do bhord. Is féidir leat ceisteanna a chur uirthi, labhairt léi os ard, agus ligean di do chuid oibre a scríobh agus a sheiceáil leis na cinn eile. Is leatsa an eochair. Téann do cheisteanna díreach chuig an gcomhlacht IS sin, agus ní chuireann CollabRater aon rud lena phraghas.",
-"Cruthaíonn tú eochair uair amháin do gach comhlacht, ní do gach ceist. Coinnítear faoi ghlas ar do ghléas í agus ní théann sí chuig CollabRater choíche. Más mian leat stopadh, scrios an eochair ar shuíomh an chomhlachta. Ní oibríonn sí áit ar bith ansin. Ní hí seo an passkey a úsáideann fóin chun síniú isteach gan pasfhocal."
+"Cruthaíonn tú eochair uair amháin do gach comhlacht, ní do gach ceist. Coinnítear faoi ghlas ar do ghléas í agus ní théann sí chuig CollabRater choíche. Más mian leat stopadh, scrios an eochair ar shuíomh an chomhlachta. Ní oibríonn sí áit ar bith ansin. Ní hí seo an passkey a úsáideann fóin chun síniú isteach gan pasfhocal.",
+"Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú."
 ],
 "helpWhere": [
 "Cá bhfaighidh tú gach eochair",
@@ -74,6 +77,7 @@
 "manage": "Cealaigh, athraigh cárta nó féach ar admhálacha",
 "month": "Mí",
 "next": "Lean ar aghaidh",
+"noCookies": "Ní úsáidimid fianáin. Ní choinníonn an suíomh ach do theanga agus do shíniú isteach, i do bhrabhsálaí féin. Ní shábhálaimid do chomhráite, do ghrianghraif ná do chomhaid. Ní choinnímid ach an méid atá de dhíth ar do chuntas, mar shampla do sheoladh ríomhphoist. Má íocann tú, is ag an gcomhlacht íocaíochta atá sonraí do chárta, ní againne.",
 "noMessageCap": "Gan uasmhéid 20 teachtaireacht sa lá",
 "noTimeLimit": "Gan teorainn ama",
 "noticeTitle": "Sula dtosaíonn tú",
@@ -83,6 +87,7 @@
 "passKeys": "Eochracha rochtana",
 "payFailed": "Níor éirigh leis an íocaíocht. Bain triail eile as i gceann tamaill.",
 "payFor": "Tugann CollabRater áit roinnte amháin do do IS-anna le hoibriú le chéile. Feiceann siad freagraí a chéile, labhraíonn gach ceann ar a shon féin, agus téann na hathruithe a cheadaíonn tú isteach i bplean roinnte amháin.",
+"payKeys": "Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú.",
 "payWaiting": "Tá an íocaíocht á deimhniú fós. Osclaítear an plean íoctha a luaithe a thagann sí.",
 "planPaid": "Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá.",
 "plansTitle": "Pleananna",

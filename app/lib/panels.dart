@@ -514,6 +514,8 @@ class _KeysState extends State<_Keys> {
           final t = T.of(context);
           return Gap([
             const PassKeysNote(title: false),
+            // At the beginning and at the end, so nobody can miss it.
+            Text(t.payKeys, style: const TextStyle(fontWeight: FontWeight.bold)),
             if (widget.replace != null) Text(t.replaceNote),
             if (widget.only == null) ..._links(t),
             if (widget.only != null) Text(t.keysBody),
@@ -597,6 +599,7 @@ class _KeysState extends State<_Keys> {
                 },
                 child: Text(w.keysHavePassword ? t.removeKeyPassword : t.keyPassword),
               ),
+            Text(t.payKeys, style: const TextStyle(fontWeight: FontWeight.bold)),
           ]);
         },
       );
@@ -963,7 +966,8 @@ Future<void> saveWork(BuildContext context, Workspace w) async {
         add('$title, ${aiById(p.key).name}', p.value, const []);
       }
     }
-    final bytes = zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover);
+    final bytes = await Attachment.open(
+        w.allFiles, () async => zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover));
     if (!await saveFile('CollabRater.zip', bytes)) return;
     words = savedWords(t);
   } catch (_) {

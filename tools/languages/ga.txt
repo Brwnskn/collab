@@ -659,7 +659,7 @@
 602|Gach rud in aon chomhad amháin: téacs, foinsí, pictiúir agus comhaid
 603|An téacs agus na foinsí amháin, le greamú in áit eile
 604|Tógann an comhad ina bhfuil gach rud thart ar {size} ar an ngléas seo.
-605|Gailearaí
+605|Leabharlann
 606|Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.
 607|Na pictiúir agus na léaráidí amháin, mar chomhaid
 608|Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.
@@ -670,7 +670,7 @@
 675|Uair amháin
 676|Gach lá
 677|Gach seachtain
-678|Déanann CollabRater é ag an am sin má tá an aip oscailte. Má tá sí dúnta, déanann sé é an chéad uair eile a osclaíonn tú í. Bíonn an freagra i gcomhrá nua.
+678|Ar Android, oibríonn CollabRater timpeall an ama a roghnaigh tú, fiú nuair atá sé dúnta, agus cuireann sé foláireamh chugat. Ar ghléasanna eile caithfidh an aip a bheith oscailte. Má bhí sí dúnta, déanann sí an obair nuair a osclaíonn tú í. Tá an freagra i gcomhrá nua.
 679|Airgeadas pearsanta
 680|Méid
 681|Cad chuige?
@@ -721,4 +721,15 @@
 726|Teastaíonn 3 GB cuimhne ar a laghad agus próiseálaí le 2 chroí ar a laghad ó CollabRater. Tá níos lú ag an ngléas seo.
 727|Conas an eochair a fháil: treoir {company}
 728|Eochracha rochtana
-729|Coinníonn an gailearaí go leor agus líonann sé go tapa. Is féidir le go leor pictiúr do ghléas a mhoilliú. Is fearr iad a stóráil ar ghléas eile.
+729|Coinníonn an leabharlann go leor agus líonann sí go tapa. Is féidir le go leor pictiúr do ghléas a mhoilliú. Is fearr iad a stóráil ar ghléas eile. Coinnigh cúltaca ar dhá ghléas.
+730|Coinníonn an leabharlann do phictiúir, do dhoiciméid agus do chomhaid uaithi féin. Íoslódáiltear doiciméid agus foirmeacha Word mar PDF.
+731|Luan go hAoine
+732|Gach mí
+733|Cé a dhéanann é?
+734|Déan anois é
+735|Tá an freagra réidh
+736|Níorbh fhéidir é seo a dhéanamh
+737|Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú.
+738|Ní íocann CollabRater as do stóras néil. Roghnaíonn tú féin é, agus má tá costas air, íocann tú an comhlacht sin.
+739|Ní úsáidimid fianáin. Ní choinníonn an suíomh ach do theanga agus do shíniú isteach, i do bhrabhsálaí féin. Ní shábhálaimid do chomhráite, do ghrianghraif ná do chomhaid. Ní choinnímid ach an méid atá de dhíth ar do chuntas, mar shampla do sheoladh ríomhphoist. Má íocann tú, is ag an gcomhlacht íocaíochta atá sonraí do chárta, ní againne.
+740|Do stóras néil féin

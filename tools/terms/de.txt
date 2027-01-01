@@ -8,6 +8,7 @@ Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu p
 ## Tarife und Preis
 Der kostenlose Tarif enthält 10 Stunden aktive Zeit pro Woche. Nicht genutzte Zeit wird nicht übertragen, und die Stunden beginnen am Montag neu. Der bezahlte Tarif hat kein wöchentliches Zeitlimit. Der volle Preis wird vor dem Bezahlen angezeigt. Der Tarif verlängert sich jeden Monat, bis du kündigst.
 ## Deine eigenen Schlüssel und was die KIs kosten
+CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt. CollabRater bezahlt deinen Cloud-Speicher nicht. Du wählst ihn selbst aus, und wenn er etwas kostet, bezahlst du das Unternehmen.
 Die Schlüssel kommen von den KI-Unternehmen, nicht von uns. Dein Schlüssel ist eine Vereinbarung zwischen dir und diesem Unternehmen. Du wählst die KI-Unternehmen aus und bezahlst sie direkt, nach ihren Preisen und Regeln. CollabRater verkauft keine KI, legt diese Preise nicht fest und erfasst oder bezahlt diese Kosten nicht. Preise können sich jederzeit ändern.
 ## Teams aus Bots
 Bots laufen nur über deinen eigenen Schlüssel, das Guthaben deines eigenen Tarifs oder deinen eigenen Computer. Mehr Bots bedeuten mehr Verbrauch. Lege bei jedem KI-Unternehmen ein Ausgabenlimit fest, bevor du ein Team startest.
@@ -52,6 +53,8 @@ Wenn du sprichst, statt zu tippen, wird deine Stimme in Text umgewandelt. Auf An
 Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B².
 ## Meine E-Mails lesen
 Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach. Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
+## Cookies
+Wir verwenden keine Cookies. Die Website merkt sich nur deine Sprache und deine Anmeldung, in deinem eigenen Browser. Wir speichern deine Chats, Fotos und Dateien nicht. Wir behalten nur, was dein Konto braucht, zum Beispiel deine E-Mail-Adresse. Wenn du bezahlst, hat das Zahlungsunternehmen deine Kartendaten, nicht wir.
 ## Cloud-Speicher
 Wenn du eine Sicherung in einer Cloud ablegst, betreibt dieses Unternehmen den Speicher zu seinen eigenen Bedingungen und Preisen. Die Datei wird mit deinem Passwort verschlüsselt, bevor sie die App verlässt.
 ## Deine Möglichkeiten

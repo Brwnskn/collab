@@ -6,6 +6,9 @@
     <uses-permission android:name="android.permission.CAMERA"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!-- Scheduled items: a notice when one is done, and going on after the phone was switched off. Android asks the user about notices. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
@@ -34,6 +37,8 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- Does scheduled items while the app is closed. Only Android itself can start it. -->
+        <service android:name=".Away" android:exported="false" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <!-- Hands a copied picture to the app it is pasted into, and nothing else. -->
         <provider
             android:name="androidx.core.content.FileProvider"

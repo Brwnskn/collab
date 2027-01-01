@@ -46,11 +46,49 @@ class MainActivity : FlutterActivity() {
         result?.success(done)
     }
 
+    private var away: MethodChannel? = null
+
+    override fun onCreate(savedInstanceState: android.os.Bundle?) {
+        // Before this app reads the chats, the copy without a screen has to be gone.
+        Away.stop()
+        here = this
+        super.onCreate(savedInstanceState)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        seen = true
+    }
+
+    override fun onPause() {
+        seen = false
+        super.onPause()
+    }
+
+    /** Something scheduled is due while this app is in the background. */
+    fun due(done: (Map<*, *>?) -> Unit) {
+        val to = away ?: return done(null)
+        to.invokeMethod("due", null, object : MethodChannel.Result {
+            override fun success(result: Any?) = done(result as? Map<*, *>)
+            override fun error(code: String, message: String?, details: Any?) = done(null)
+            override fun notImplemented() = done(null)
+        })
+    }
+
+    companion object {
+        /** This app while it is open, also in the background. */
+        var here: MainActivity? = null
+
+        /** True while the user looks at it. */
+        var seen = false
+    }
+
     private var waiting: MethodChannel.Result? = null
     private var bytes: ByteArray? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        away = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, Away.CHANNEL)
         device = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "collabrater/device")
         device?.setMethodCallHandler { call, result ->
             when (call.method) {
@@ -206,6 +244,15 @@ class MainActivity : FlutterActivity() {
                     val chromebook = packageManager.hasSystemFeature("org.chromium.arc") || packageManager.hasSystemFeature("org.chromium.arc.device_management")
                     result.success(mapOf("bytes" to about.totalMem, "chromebook" to chromebook))
                 }
+                // When the next scheduled item is due, or nothing when there is none.
+                "wakeAt" -> {
+                    Away.plan(applicationContext, call.argument<Number>("at")?.toLong())
+                    result.success(null)
+                }
+                "askNotices" -> {
+                    if (Build.VERSION.SDK_INT >= 33) requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 7105)
+                    result.success(null)
+                }
                 "id" -> result.success(Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID))
                 "sound" -> {
                     try {
@@ -358,6 +405,7 @@ class MainActivity : FlutterActivity() {
     }
 
     override fun onDestroy() {
+        if (here === this) here = null
         ear.stop()
         hush()
         super.onDestroy()

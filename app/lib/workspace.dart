@@ -200,7 +200,14 @@ class Workspace extends ChangeNotifier {
     damaged = false;
     try {
       final data = await vault.load();
-      if (data != null) _restore(data);
+      if (data != null) {
+        _restore(data);
+        if (vault.shelf case final shelf?) {
+          for (final f in allFiles) {
+            if (f.here == null) f.keptBy(shelf.read);
+          }
+        }
+      }
     } on StoreShut {
       // The file is fine, only its key can't be reached right now. It stays where it is, and nothing is written over it.
       damaged = true;
@@ -213,6 +220,7 @@ class Workspace extends ChangeNotifier {
     if (chats.isEmpty) newChat(notify: false);
     current = chats.first;
     ready = true;
+    onPlan?.call(nextPlanned);
     _timer?.cancel();
     _timer = Timer.periodic(const Duration(seconds: 5), (_) => tick(5));
     notifyListeners();
@@ -263,6 +271,12 @@ class Workspace extends ChangeNotifier {
       country = countryIn(region, PlatformDispatcher.instance.locale.countryCode ?? '');
     }
   }
+
+  /// Every photo, video and file in the chats and the projects.
+  Iterable<Attachment> get allFiles => [
+        for (final c in chats) for (final m in [...c.messages, for (final p in c.privates.values) ...p]) ...m.files,
+        for (final p in projects) ...p.files,
+      ];
 
   Json _content() => {
         'chats': [for (final c in chats) if (!c.temporary) c.toJson()],
@@ -807,32 +821,78 @@ class Workspace extends ChangeNotifier {
   /// False while nobody is signed in. Then nothing goes out by itself.
   bool mayRun = true;
 
+  /// Tells the device when it has to wake the app, or nothing when nothing is planned.
+  void Function(DateTime? next)? onPlan;
+  DateTime? get nextPlanned => scheduled.where((x) => x.on && x.tries < 2).map((x) => x.at).fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
+
+  /// What was done since somebody last asked. The notice on the phone is made from this.
+  final doneNow = <Scheduled>[];
+
   /// Starts what is due. It waits while the AIs are at work or the user has just written something.
-  Future<void> runDue() async {
+  /// With [away] nobody is there, and with [only] the user wants this one now. True when something was started.
+  Future<bool> runDue({bool away = false, Scheduled? only}) async {
     final now = _clock();
-    if (!ready || !mayRun || busy || keysLocked || mustSetUp) return;
-    if (_lastActive case final last? when now.difference(last) < const Duration(seconds: 30)) return;
-    final due = scheduled.where((x) => !x.at.isAfter(now)).firstOrNull;
-    if (due == null) return;
-    // Moved on first, so a fault can never start the same thing again and again.
-    if (due.after(now) case final next?) {
-      due.at = next;
-    } else {
-      scheduled.remove(due);
+    if (!ready || !mayRun || busy || keysLocked || mustSetUp) return false;
+    if (_lastActive case final last? when !away && only == null && now.difference(last) < const Duration(seconds: 30)) return false;
+    final due = only ?? scheduled.where((x) => x.isDue(now)).firstOrNull;
+    if (due == null) return false;
+    if (only == null) {
+      // Moved on and counted first, so a fault can never start the same thing again and again.
+      if (due.every.isNotEmpty && !due.at.isAfter(now)) {
+        due
+          ..at = due.after(now)!
+          ..tries = 1;
+      } else {
+        due.tries++;
+      }
     }
     newChat();
-    await send(due.text);
+    final c = current!;
+    if (due.ai.isNotEmpty && usable(due.ai)) {
+      c
+        ..seats = [Seat(due.ai)]
+        ..lead = due.ai;
+    }
+    await save();
+    var ok = false;
+    try {
+      ok = await send(due.text) && c.messages.any((m) => m.isAi && m.who != 'watchdog' && m.problem == null && m.text.isNotEmpty);
+    } catch (_) {
+      // It says below that it was not done.
+    }
+    if (_gone) return true;
+    due
+      ..last = _clock()
+      ..ok = ok
+      ..chat = c.messages.isEmpty ? null : c.id;
+    if (due.every.isNotEmpty) {
+      due.tries = 0;
+    } else if (ok && only == null) {
+      scheduled.remove(due);
+    } else if (only == null) {
+      // It stays on the list, so the user sees that it was not done and can start it himself.
+      due.tries = 2;
+    }
+    doneNow.add(due);
+    _plan();
+    return true;
+  }
+
+  void _plan() {
+    scheduled.sort((a, b) => a.at.compareTo(b.at));
+    onPlan?.call(nextPlanned);
     changed(now: true);
   }
 
+  /// Adds one, or keeps the changes to one that is there.
   void schedule(Scheduled x) {
-    scheduled = [...scheduled, x]..sort((a, b) => a.at.compareTo(b.at));
-    changed(now: true);
+    if (!scheduled.contains(x)) scheduled = [...scheduled, x];
+    _plan();
   }
 
   void unschedule(Scheduled x) {
     scheduled.remove(x);
-    changed(now: true);
+    _plan();
   }
 
   void addMoney(Entry x) {
@@ -1566,8 +1626,8 @@ class Workspace extends ChangeNotifier {
           if (words.length > letters) continue;
           letters -= words.length;
         } else {
-          if (f.bytes.length > bytes) continue;
-          bytes -= f.bytes.length;
+          if (f.size > bytes) continue;
+          bytes -= f.size;
         }
         found.insert(0, f);
       }
@@ -1596,7 +1656,7 @@ class Workspace extends ChangeNotifier {
     return (
       earlier: earlierFiles(said, question, ai),
       cut: cut,
-      answer: (earlier) => _ask(
+      answer: (earlier) => Attachment.open([...earlier, ...question.files], () => _ask(
         ai,
         (model) => AiRequest(
           ask: ask,
@@ -1620,7 +1680,7 @@ class Workspace extends ChangeNotifier {
                 live = message;
                 _soon();
               },
-      ),
+      )),
     );
   }
 
@@ -1835,7 +1895,7 @@ class Workspace extends ChangeNotifier {
   // --- Backup. Keys are never included. ---
 
   /// Without a password anyone who has the file can read it.
-  Future<String> backup(String? password) => Vault.lockWithPassword(_content(), password);
+  Future<String> backup(String? password) => Attachment.open(allFiles, () => Vault.lockWithPassword(_content(), password));
 
   /// Match the attachment data actually written by Attachment.toJson().
   /// Hash bytes directly, without making a large base64 copy for this check.
@@ -1844,7 +1904,7 @@ class Workspace extends ChangeNotifier {
         f.mime,
         f.made,
         if (f.text case final text?) ...['text', sha256.convert(utf8.encode(text)).toString()]
-        else ...['bytes', sha256.convert(f.bytes).toString()],
+        else ...['bytes', f.mark],
       ];
 
   static List<Object?> _messageMark(Message m) =>

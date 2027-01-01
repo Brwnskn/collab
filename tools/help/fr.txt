@@ -107,7 +107,11 @@ En dessous se trouvent toutes les autres IA. Touche une région pour voir seulem
 Touche une IA, obtiens sa clé, colle-la et touche Tester et enregistrer. Si la table est pleine, retire d’abord une autre IA.
 CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
 ## Tâches planifiées
-CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+Programmer veut dire que les IA font quelque chose à l’heure que tu choisis, par exemple un résumé chaque matin.
+Ouvre le menu et touche Tâches planifiées. Dans le formulaire, tu indiques quoi faire, quand, à quelle fréquence et qui le fait : toute la table ou une seule IA. Ensuite, tu peux le modifier, le désactiver, le lancer tout de suite ou le supprimer.
+Sur Android, CollabRater travaille à peu près à l’heure choisie, même fermé, et t’envoie une notification. Sur les autres appareils, l’application doit être ouverte. Si elle était fermée, elle fait le travail quand tu l’ouvres. La réponse est dans une nouvelle discussion.
+Toutes les applications ne fonctionnent pas pareil. Certaines continuent en arrière-plan, d’autres s’arrêtent dès que tu les fermes. Cela dépend aussi de l’appareil.
+Tu peux le vérifier dans les réglages de ton téléphone, sous Applications, puis CollabRater. L’utilisation de la batterie ne doit pas être limitée et les notifications doivent être autorisées. Le téléphone doit être allumé et avoir Internet. Si tes clés sont verrouillées par un mot de passe, le travail attend que tu ouvres l’application.
 ## Finances personnelles
 Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
@@ -123,9 +127,11 @@ Les tours supplémentaires entre les IA décident combien de temps elles discute
 
 # Tes propres clés
 ## Ce qu’est une clé
+CollabRater ne paie pas tes clés d’accès. Tu les obtiens auprès des entreprises d’IA et tu leur paies ce que tu utilises.
 CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par une entreprise d’IA, qui relie CollabRater à son IA. Un abonnement comme ChatGPT Plus ne comprend pas de clé. Les clés se créent à part, sur la page des clés de l’entreprise.
 Avec une clé, cette IA peut s’asseoir à ta table. Tu peux lui poser des questions, lui parler à voix haute et la laisser écrire et vérifier ton travail avec les autres. La clé est à toi. Tes questions vont directement à cette entreprise d’IA, et CollabRater n’ajoute rien à son prix.
 Tu crées une clé une seule fois par entreprise, pas pour chaque question. Elle est gardée verrouillée sur ton appareil et n’est jamais envoyée à CollabRater. Si tu veux arrêter, supprime la clé sur le site de l’entreprise. Elle ne marche alors plus nulle part. Ce n’est pas le « passkey » qui sert à se connecter sans mot de passe sur un téléphone.
+CollabRater ne paie pas tes clés d’accès. Tu les obtiens auprès des entreprises d’IA et tu leur paies ce que tu utilises.
 ## Ajouter une clé
 1. Ouvre Réglages, puis Ajouter une clé.
 2. Trouve l’IA voulue et touche le bouton qui ouvre sa page des clés.
@@ -210,9 +216,13 @@ Tes discussions sont listées dans le menu à gauche. Pour en trouver une, touch
 ## Enregistrer une discussion en Word ou en PDF
 Touche les trois points à côté de la discussion, puis Enregistrer en Word ou Enregistrer en PDF.
 Copier toute la discussion : choisis seulement le texte et les sources, seulement les images, ou tout. Tout est enregistré dans un seul fichier ZIP dans tes téléchargements, avec les images, les fichiers et le travail terminé. L’application montre d’abord la place que cela prend. Les conversations privées n’y sont pas.
-## Galerie
-Ouvre le menu, touche Plus, puis Galerie. On y voit les images que tu as ajoutées et celles que les IA ont créées, de toutes tes discussions. Sous une image, touche Copier pour la coller ailleurs, ou Enregistrer pour la mettre dans tes téléchargements. Si un appareil ne peut pas copier les images, l’application enregistre l’image.
-La galerie contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil.
+## Bibliothèque
+CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.
+La bibliothèque garde toute seule tes images, tes documents et tes fichiers. Les documents et les formulaires Word se téléchargent en PDF.
+Ouvre le menu et touche Bibliothèque. On y voit les images que tu as ajoutées et celles que les IA ont créées, de toutes tes discussions. Sous une image, touche Copier pour la coller ailleurs, ou Enregistrer pour la mettre dans tes téléchargements. Si un appareil ne peut pas copier les images, l’application enregistre l’image.
+Tout est classé par année, mois et jour. En haut, tu choisis les photos, les travaux terminés, les fichiers ou les discussions. Le bouton d’enregistrement dans un mois garde tout ce mois dans un seul fichier, par exemple sur un disque séparé.
+La bibliothèque contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil. Garde une sauvegarde sur deux appareils.
+CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.
 ## Où vont tes téléchargements
 Les téléchargements vont dans un dossier nommé CollabRater, dans le dossier Téléchargements de ton propre appareil. L’application crée les dossiers toute seule :
 Pictures contient Created, pour les images créées par une IA, et Added, pour les tiennes. Documents contient Word, PDF et texte. Audio, Video et Backups contiennent le reste.
@@ -315,7 +325,7 @@ Si tu ne fais rien, elle se ferme. Ton travail est toujours conservé, et rien n
 Toucher, faire défiler ou écrire relance les 30 secondes. Une fenêtre que tu as ouverte toi-même ne se ferme jamais toute seule. Pour changer la durée, ouvre Réglages et cherche Gestion des fenêtres. Tu peux choisir de 10 secondes à 30 minutes.
 ## Sources
 Les sources sont les fichiers et les photos que tu as ajoutés et ce que tu as demandé aux IA de retenir. Sur les écrans de plus de 8 pouces, elles sont listées sous tes travaux terminés. Au-delà de cinq travaux terminés, elles laissent la place. Sur chaque appareil, le bouton plus les contient toutes.
-Au-dessus des travaux terminés, quatre boutons ouvrent Sources, Discussions récentes, Galerie et Plan commun.
+Au-dessus des travaux terminés, quatre boutons ouvrent Sources, Discussions récentes, Bibliothèque et Plan commun.
 ## Outils joints
 Ce sont des outils que tu mets sur le tableau quand tu en as besoin. Ouvre le menu et touche Outils joints. Touche un outil pour le mettre sur le tableau, et son X pour l’enlever.
 La liste contient l’éditeur de texte, la table de mixage, l’éditeur audio, l’éditeur vidéo et les boutons d’appel vidéo Google Meet, Microsoft Teams et Zoom.

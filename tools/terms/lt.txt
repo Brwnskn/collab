@@ -8,6 +8,7 @@ CollabRater negalima naudoti bet kam grasinti, planuoti žalą ar ją daryti. Jo
 ## Planai ir kaina
 Nemokamas planas suteikia 10 valandų aktyvaus laiko per savaitę. Nepanaudotas laikas nepersikelia, o valandos prasideda iš naujo pirmadienį. Mokamame plane nėra savaitės laiko ribos. Visa kaina parodoma prieš mokant. Planas atnaujinamas kas mėnesį, kol jo atsisakai.
 ## Tavo paties raktai ir DI kaina
+„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji. „CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
 Raktus duoda DI įmonės, o ne mes. Tavo raktas yra susitarimas tarp tavęs ir tos įmonės. Tu pasirenki DI įmones ir moki joms tiesiogiai pagal jų kainas ir taisykles. CollabRater neparduoda DI, nenustato šių kainų, neseka ir nemoka šių mokesčių. Kainos gali bet kada keistis.
 ## Botų komandos
 Botai veikia tik su tavo paties raktu, tavo paties plano kreditais arba tavo paties kompiuteryje. Daugiau botų sunaudoja daugiau. Prieš paleidžiant komandą, kiekvienoje DI įmonėje nustatyk išlaidų ribą.
@@ -52,6 +53,8 @@ Jei kalbi, užuot rašęs, tavo balsas paverčiamas tekstu. „Android“ ir „
 Vaizdo skambutis vyksta tavo pasirinktoje paslaugoje, pavyzdžiui, „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ta įmonė gauna skambutį ir laikosi savo privatumo taisyklių. Skambutis niekada neina per B².
 ## Skaityti mano el. paštą
 Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje. Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
+## Slapukai
+Slapukų nenaudojame. Svetainė prisimena tik tavo kalbą ir prisijungimą, tavo paties naršyklėje. Neišsaugome tavo pokalbių, nuotraukų ir failų. Laikome tik tai, ko reikia tavo paskyrai, pavyzdžiui, el. pašto adresą. Jei moki, kortelės duomenis saugo mokėjimų įmonė, o ne mes.
 ## Debesijos saugykla
 Jei atsarginę kopiją išsaugai debesijos paslaugoje, saugyklą valdo ta įmonė pagal savo sąlygas ir kainas. Failas užrakinamas tavo slaptažodžiu, prieš jam paliekant programėlę.
 ## Tavo galimybės

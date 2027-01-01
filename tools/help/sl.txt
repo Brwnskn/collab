@@ -108,7 +108,11 @@ Pod njimi so vse druge UI. Tapni območje, da vidiš samo UI od tam. Brezplačne
 Tapni UI, pridobi njen ključ, ga prilepi in tapni Preizkusi in shrani. Če je miza polna, najprej odstrani drugo UI.
 CollabRater ni podjetje za UI in ne plačuje storitev UI. Morebitni stroški so med tabo in tistim podjetjem.
 ## Načrtovana opravila
-CollabRater to naredi ob tem času, če je aplikacija odprta. Če je zaprta, to naredi, ko jo naslednjič odpreš. Odgovor je v novem klepetu.
+Načrtovanje pomeni, da UI nekaj naredijo ob času, ki ga izbereš, na primer vsako jutro povzetek.
+Odpri meni in tapni Načrtovana opravila. V obrazcu poveš, kaj je treba narediti, kdaj, kako pogosto in kdo to naredi: vsa miza ali ena UI. Pozneje lahko to spremeniš, izklopiš, takoj zaženeš ali izbrišeš.
+V sistemu Android CollabRater dela približno ob izbranem času, tudi ko je zaprt, in ti pošlje obvestilo. V drugih napravah mora biti aplikacija odprta. Če je bila zaprta, delo opravi, ko jo odpreš. Odgovor je v novem klepetu.
+Vse aplikacije ne delujejo enako. Nekatere delajo naprej v ozadju, druge se ustavijo takoj, ko jih zapreš. Odvisno je tudi od naprave.
+To lahko preveriš v nastavitvah telefona, pod Aplikacije in nato CollabRater. Poraba baterije ne sme biti omejena, obvestila pa morajo biti dovoljena. Telefon mora biti vklopljen in imeti internet. Če so tvoji ključi zaklenjeni z geslom, delo počaka, da odpreš aplikacijo.
 ## Osebne finance
 To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.
 ## Dodaj katero koli UI
@@ -124,9 +128,11 @@ Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovo
 
 # Tvoji lastni ključi
 ## Kaj je ključ
+CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš.
 CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju.
 S ključem lahko ta UI sede za tvojo mizo. Lahko jo sprašuješ, se z njo na glas pogovarjaš in ji pustiš, da z drugimi piše in preverja tvoje delo. Ključ je tvoj. Tvoja vprašanja gredo naravnost temu podjetju za UI, CollabRater pa k njegovi ceni ne doda ničesar.
 Ključ ustvariš enkrat za vsako podjetje, ne za vsako vprašanje. Zaklenjen je v tvoji napravi in nikoli ne pride do CollabRater. Če želiš prenehati, ključ izbriši na spletni strani podjetja. Potem ne deluje več nikjer. To ni passkey, s katerim se na telefonu prijaviš brez gesla.
+CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš.
 ## Dodaj ključ
 1. Odpri Nastavitve in nato Dodaj ključ.
 2. Poišči UI, ki jo želiš, in tapni gumb, ki odpre njeno stran s ključi.
@@ -211,9 +217,13 @@ Tvoji klepeti so v meniju na levi. Če želiš katerega najti, tapni povečevaln
 ## Shrani klepet kot Word ali PDF
 Tapni tri pike ob klepetu in nato Shrani kot Word ali Shrani kot PDF.
 Kopiraj ves klepet: izberi samo besedilo in vire, samo slike ali vse. Vse se shrani kot ena datoteka ZIP med tvoje prenose, skupaj s slikami, datotekami in končanim delom. Aplikacija najprej pokaže, koliko prostora zavzame. Zasebni pogovori niso vključeni.
-## Galerija
-Odpri meni, tapni Več in nato Galerija. Tam so slike, ki jih dodajaš, in slike, ki so jih naredili UI, iz vseh tvojih klepetov. Pod sliko tapni Kopiraj, da jo prilepiš drugam, ali Shrani, da jo shraniš med prenose. Če naprava ne more kopirati slik, aplikacija sliko shrani.
-Galerija hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo.
+## Knjižnica
+CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
+Knjižnica sama hrani tvoje slike, dokumente in datoteke. Dokumenti in obrazci Word se prenesejo kot PDF.
+Odpri meni in tapni Knjižnica. Tam so slike, ki jih dodajaš, in slike, ki so jih naredili UI, iz vseh tvojih klepetov. Pod sliko tapni Kopiraj, da jo prilepiš drugam, ali Shrani, da jo shraniš med prenose. Če naprava ne more kopirati slik, aplikacija sliko shrani.
+Vse je razvrščeno po letu, mesecu in dnevu. Zgoraj izbereš fotografije, končano delo, datoteke ali klepete. Z gumbom za shranjevanje v mesecu shraniš ves mesec v eno datoteko, na primer na ločen disk.
+Knjižnica hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo. Varnostno kopijo imej v dveh napravah.
+CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
 ## Kam gredo tvoji prenosi
 Prenosi gredo v mapo z imenom CollabRater, znotraj mape s prenosi v tvoji napravi. Aplikacija mape ustvari sama:
 Pictures vsebuje Created za slike, ki jih je naredila UI, in Added za tvoje lastne. Documents vsebuje Word, PDF in besedilo. Audio, Video in Backups vsebujejo ostalo.
@@ -316,7 +326,7 @@ Zapri: zapre se takoj.
 Dotik, drsenje ali tipkanje 30 sekund začne znova. Okno, ki ga odpreš ti, se nikoli ne zapre samo. Če želiš spremeniti čas, odpri Nastavitve in poišči Upravljanje oken. Izbereš lahko od 10 sekund do 30 minut.
 ## Viri
 Viri so datoteke, ki jih dodaš, in stvari, ki jih UI naročiš, naj si jih zapomnijo. Na zaslonih, večjih od 8 palcev, so navedeni pod tvojim končanim delom. Ko je končanih del več kot pet, se umaknejo. V vsaki napravi so vsi v gumbu plus.
-Nad končanim delom štirje gumbi odprejo Viri, Nedavni klepeti, Galerija in Skupni načrt.
+Nad končanim delom štirje gumbi odprejo Viri, Nedavni klepeti, Knjižnica in Skupni načrt.
 ## Orodja
 Orodja postaviš na ploščo, ko jih potrebuješ. Odpri meni in tapni Orodja. Tapni katero, da ga postaviš na ploščo, in njegov X, da ga pospraviš.
 Na seznamu so urejevalnik besedila, mešalna miza, urejevalnik zvoka, urejevalnik videa in gumbi za videoklice v Google Meet, Microsoft Teams in Zoom.

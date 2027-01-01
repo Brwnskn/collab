@@ -32,6 +32,7 @@
 "freeHours": "10 ore a settimana",
 "freeMessages": "20 messaggi al giorno",
 "haveAccount": "Ho già un account",
+"help": "Aiuto",
 "helpAdd": [
 "Aggiungere una chiave",
 "1. Apri Impostazioni e poi Aggiungi chiave.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Che cos’è una chiave",
+"CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi.",
 "CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.",
 "Con una chiave, quell’IA può sedersi al tuo tavolo. Puoi farle domande, parlarle a voce e farle scrivere e controllare il tuo lavoro insieme alle altre. La chiave è tua. Le tue domande vanno direttamente a quell’azienda di IA, e CollabRater non aggiunge nulla al suo prezzo.",
-"Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password."
+"Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password.",
+"CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi."
 ],
 "helpWhere": [
 "Dove trovare ogni chiave",
@@ -74,6 +77,7 @@
 "manage": "Disdici, cambia carta o vedi le ricevute",
 "month": "Mese",
 "next": "Continua",
+"noCookies": "Non usiamo cookie. Il sito ricorda solo la lingua e l’accesso, nel tuo browser. Non salviamo le tue chat, le foto o i file. Conserviamo solo ciò che serve al tuo account, come l’indirizzo e-mail. Se paghi, i dati della carta li conserva l’azienda di pagamento, non noi.",
 "noMessageCap": "Nessun tetto di 20 messaggi al giorno",
 "noTimeLimit": "Nessun limite di tempo",
 "noticeTitle": "Prima di iniziare",
@@ -83,6 +87,7 @@
 "passKeys": "Chiavi di accesso",
 "payFailed": "Il pagamento non è andato a buon fine. Riprova tra poco.",
 "payFor": "CollabRater dà alle tue IA un unico spazio per lavorare insieme. Vedono le risposte delle altre, ognuna parla per sé, e le modifiche che approvi entrano in un piano comune.",
+"payKeys": "CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi.",
 "payWaiting": "Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.",
 "planPaid": "Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno.",
 "plansTitle": "Piani",

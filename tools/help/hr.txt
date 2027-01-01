@@ -108,7 +108,11 @@ Ispod njih su sve ostale AI. Dodirni područje da vidiš samo AI odande. Besplat
 Dodirni AI, nabavi njezin ključ, zalijepi ga i dodirni Isprobaj i spremi. Ako je stol pun, najprije ukloni neku drugu AI.
 CollabRater nije tvrtka za AI i ne plaća usluge AI-ja. Mogući troškovi su između tebe i te tvrtke.
 ## Zakazani zadaci
-CollabRater to napravi u to vrijeme ako je aplikacija otvorena. Ako je zatvorena, napravi to kad je sljedeći put otvoriš. Odgovor je u novom razgovoru.
+Zakazivanje znači da AI-ji nešto naprave u vrijeme koje odabereš, na primjer sažetak svako jutro.
+Otvori izbornik i dodirni Zakazani zadaci. U obrascu navodiš što treba napraviti, kada, koliko često i tko to radi: cijeli stol ili jedan AI. Poslije to možeš promijeniti, isključiti, odmah pokrenuti ili izbrisati.
+Na Androidu CollabRater radi otprilike u odabrano vrijeme, i kad je zatvoren, i šalje ti obavijest. Na drugim uređajima aplikacija mora biti otvorena. Ako je bila zatvorena, posao obavi kad je otvoriš. Odgovor je u novom razgovoru.
+Ne rade sve aplikacije jednako. Neke nastavljaju raditi u pozadini, a neke stanu čim ih zatvoriš. Ovisi i o uređaju.
+Možeš provjeriti u postavkama telefona, pod Aplikacije, a zatim CollabRater. Potrošnja baterije ne smije biti ograničena, a obavijesti moraju biti dopuštene. Telefon mora biti uključen i imati internet. Ako su ti ključevi zaključani lozinkom, posao čeka dok ne otvoriš aplikaciju.
 ## Osobne financije
 Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.
 ## Dodaj bilo koji AI
@@ -124,9 +128,11 @@ Dodatni krugovi između AI određuju koliko dugo AI raspravljaju prije nego što
 
 # Tvoji vlastiti ključevi
 ## Što je ključ
+CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.
 CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.
 S ključem ta AI može sjesti za tvoj stol. Možeš joj postavljati pitanja, razgovarati s njom naglas i pustiti je da s ostalima piše i provjerava tvoj rad. Ključ je tvoj. Tvoja pitanja idu izravno toj AI tvrtki, a CollabRater na njezinu cijenu ne dodaje ništa.
 Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke.
+CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.
 ## Dodaj ključ
 1. Otvori Postavke, a zatim Dodaj ključ.
 2. Pronađi AI koju želiš i dodirni gumb koji otvara njezinu stranicu s ključevima.
@@ -211,9 +217,13 @@ Tvoji su razgovori u izborniku lijevo. Da pronađeš jedan, dodirni povećalo po
 ## Spremi razgovor kao Word ili PDF
 Dodirni tri točke pokraj razgovora, a zatim Spremi kao Word ili Spremi kao PDF.
 Kopiraj cijeli razgovor: odaberi samo tekst i izvore, samo slike ili sve. Sve se sprema kao jedna ZIP datoteka među tvoja preuzimanja, sa slikama, datotekama i gotovim radom. Aplikacija najprije pokaže koliko mjesta zauzima. Privatni razgovori nisu uključeni.
-## Galerija
-Otvori izbornik, dodirni Više, a zatim Galerija. Prikazuje slike koje dodaješ i slike koje su napravile AI, iz svih tvojih razgovora. Ispod slike dodirni Kopiraj da je zalijepiš drugdje ili Spremi da je staviš među preuzimanja. Ako uređaj ne može kopirati slike, aplikacija sprema sliku.
-Galerija sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj.
+## Knjižnica
+CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
+Knjižnica sama čuva tvoje slike, dokumente i datoteke. Dokumenti i Word obrasci preuzimaju se kao PDF.
+Otvori izbornik i dodirni Knjižnica. Prikazuje slike koje dodaješ i slike koje su napravile AI, iz svih tvojih razgovora. Ispod slike dodirni Kopiraj da je zalijepiš drugdje ili Spremi da je staviš među preuzimanja. Ako uređaj ne može kopirati slike, aplikacija sprema sliku.
+Sve je poredano po godini, mjesecu i danu. Na vrhu biraš fotografije, gotov rad, datoteke ili razgovore. Gumbom za spremanje unutar mjeseca spremaš cijeli mjesec u jednu datoteku, na primjer na zaseban disk.
+Knjižnica sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj. Drži sigurnosnu kopiju na dva uređaja.
+CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
 ## Kamo idu tvoja preuzimanja
 Preuzimanja idu u mapu koja se zove CollabRater, unutar mape s preuzimanjima na tvojem uređaju. Aplikacija sama izrađuje mape:
 Pictures sadrži Created, za slike koje je izradila AI, i Added, za tvoje vlastite. Documents sadrži Word, PDF i tekst. Audio, Video i Backups sadrže ostalo.
@@ -316,7 +326,7 @@ Ako ništa ne učiniš, zatvara se. Tvoj rad uvijek ostaje sačuvan i ništa ne 
 Dodirivanje, pomicanje ili pisanje ponovno pokreće 30 sekundi. Prozor koji ti otvoriš nikad se ne zatvara sam. Da promijeniš vrijeme, otvori Postavke i potraži Upravljanje prozorima. Možeš odabrati od 10 sekundi do 30 minuta.
 ## Izvori
 Izvori su datoteke koje dodaš i ono što kažeš AI da zapamte. Na zaslonima većima od 8 inča navedeni su ispod tvojih gotovih radova. Kad je gotovih radova više od pet, sklone se u stranu. Na svakom uređaju gumb plus ima ih sve.
-Iznad gotovih radova četiri gumba otvaraju Izvori, Nedavni razgovori, Galerija i Zajednički plan.
+Iznad gotovih radova četiri gumba otvaraju Izvori, Nedavni razgovori, Knjižnica i Zajednički plan.
 ## Alati
 Alate stavljaš na ploču kad ti trebaju. Otvori izbornik i dodirni Alati. Dodirni jedan da ga staviš na ploču, a njegov X da ga makneš.
 Na popisu su uređivač teksta, mikser, uređivač zvuka, uređivač videa i gumbi za videopozive uslugama Google Meet, Microsoft Teams i Zoom.

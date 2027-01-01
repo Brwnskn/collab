@@ -108,7 +108,11 @@ Alattuk van az összes többi MI. Koppints egy régióra, hogy csak az ottani MI
 Koppints egy MI-re, szerezd meg a kulcsát, illeszd be, és koppints a Kipróbálás és mentés gombra. Ha az asztal megtelt, előbb távolíts el egy másik MI-t.
 A CollabRater nem MI-cég, és nem fizet az MI-szolgáltatásokért. Az esetleges díjak rád és arra a cégre tartoznak.
 ## Ütemezett feladatok
-A CollabRater akkor csinálja meg, ha az alkalmazás nyitva van. Ha be van zárva, a következő megnyitáskor. A válasz egy új csevegésben lesz.
+Az ütemezés azt jelenti, hogy az MI-k az általad választott időben csinálnak valamit, például minden reggel egy összefoglalót.
+Nyisd meg a menüt, és koppints ide: „Ütemezett feladatok”. Az űrlapon megadod, mit kell csinálni, mikor, milyen gyakran, és ki csinálja: az egész asztal vagy egyetlen MI. Később módosíthatod, kikapcsolhatod, azonnal elindíthatod vagy törölheted.
+Androidon a CollabRater nagyjából a megadott időben dolgozik, akkor is, ha be van zárva, és értesítést küld. Más eszközökön az alkalmazásnak nyitva kell lennie. Ha be volt zárva, akkor végzi el a munkát, amikor megnyitod. A válasz egy új csevegésben lesz.
+Nem minden alkalmazás működik egyformán. Van, amelyik a háttérben tovább dolgozik, és van, amelyik leáll, amint bezárod. Ez az eszköztől is függ.
+Ezt a telefon beállításaiban ellenőrizheted, az Alkalmazások, majd a CollabRater résznél. Az akkumulátorhasználat ne legyen korlátozva, és az értesítések legyenek engedélyezve. A telefonnak bekapcsolva kell lennie, internettel. Ha jelszóval zártad le a kulcsaidat, a munka megvárja, amíg megnyitod az alkalmazást.
 ## Személyes pénzügyek
 Ezt csak te látod. Ezen az eszközön marad, és egyetlen MI sem olvassa.
 ## Bármilyen MI hozzáadása
@@ -124,9 +128,11 @@ A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg
 
 # A saját kulcsaid
 ## Mi az a kulcs
+A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.
 A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.
 Kulccsal ez az MI leülhet az asztalodhoz. Kérdezhetsz tőle, beszélgethetsz vele hangosan, és a többiekkel együtt megírhatja és ellenőrizheti a munkádat. A kulcs a tiéd. A kérdéseid egyenesen ahhoz az MI-céghez mennek, és a CollabRater semmit sem tesz rá az árára.
 Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be.
+A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.
 ## Kulcs hozzáadása
 1. Nyisd meg a Beállítások, majd a Kulcs hozzáadása részt.
 2. Keresd meg a kívánt MI-t, és koppints a gombra, amely megnyitja a kulcsoldalát.
@@ -211,9 +217,13 @@ A csevegéseid a bal oldali menüben vannak. Kereséshez koppints a Legutóbbi c
 ## Csevegés mentése Wordként vagy PDF-ként
 Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Mentés PDF-ként pontra.
 Teljes csevegés másolása: válaszd csak a szöveget és a forrásokat, csak a képeket, vagy mindent. Minden egyetlen ZIP-fájlként kerül a letöltéseid közé, a képekkel, a fájlokkal és a kész munkákkal együtt. Az alkalmazás előbb megmutatja, mennyi helyet foglal. A privát beszélgetések nincsenek benne.
-## Galéria
-Nyisd meg a menüt, koppints ide: „Több”, majd ide: „Galéria”. Itt vannak az általad hozzáadott képek és az MI-k által készített képek az összes csevegésedből. A kép alatt a „Másolás” gombbal máshová beillesztheted, a „Mentés” gombbal pedig a letöltéseid közé teheted. Ha egy eszköz nem tud képet másolni, az alkalmazás elmenti a képet.
-A galériában sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket.
+## Könyvtár
+A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
+A könyvtár magától megőrzi a képeidet, dokumentumaidat és fájljaidat. A dokumentumok és a Word-űrlapok PDF-ként tölthetők le.
+Nyisd meg a menüt, és koppints ide: „Könyvtár”. Itt vannak az általad hozzáadott képek és az MI-k által készített képek az összes csevegésedből. A kép alatt a „Másolás” gombbal máshová beillesztheted, a „Mentés” gombbal pedig a letöltéseid közé teheted. Ha egy eszköz nem tud képet másolni, az alkalmazás elmenti a képet.
+Minden év, hónap és nap szerint van rendezve. Fent választasz a fotók, a kész munkák, a fájlok és a csevegések között. Egy hónap mentés gombjával az egész hónapot egyetlen fájlba mented, például egy külön lemezre.
+A könyvtárban sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket. Tarts biztonsági másolatot két eszközön.
+A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
 ## Hová kerülnek a letöltéseid
 A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:
 A Pictures mappában a Created az MI által készített képeké, az Added a sajátjaidé. A Documents Word-, PDF- és szövegfájlokat tartalmaz. Az Audio, a Video és a Backups a többit.
@@ -316,7 +326,7 @@ Ha nem teszel semmit, bezárul. A munkád mindig el van mentve, és semmi sem ha
 Érintés, görgetés vagy gépelés újraindítja a 30 másodpercet. Az az ablak, amelyet te nyitsz meg, soha nem zárul be magától. Az idő módosításához nyisd meg a Beállításokat, és keresd meg az Ablakok kezelése részt. 10 másodperctől 30 percig választhatsz.
 ## Források
 A források az általad hozzáadott fájlok és azok a dolgok, amelyeket az MI-kkel megjegyeztetsz. 8 hüvelyknél nagyobb képernyőn a kész munkáid alatt vannak felsorolva. Ha ötnél több kész munkád van, félrehúzódnak. A plusz gombban minden eszközön mind megtalálható.
-A kész munkák fölött négy gomb nyitja meg ezeket: Források, Legutóbbi csevegések, Galéria és Közös terv.
+A kész munkák fölött négy gomb nyitja meg ezeket: Források, Legutóbbi csevegések, Könyvtár és Közös terv.
 ## Eszközök
 Az eszközöket akkor teszed a táblára, amikor szükséged van rájuk. Nyisd meg a menüt, és koppints az Eszközök pontra. Koppints az egyikre, hogy a táblára kerüljön, és az X-ére, ha eltennéd.
 A listán a szövegszerkesztő, a keverőpult, a hangszerkesztő, a videószerkesztő, valamint a Google Meet, a Microsoft Teams és a Zoom videóhívásgombjai szerepelnek.

@@ -32,6 +32,7 @@
 "freeHours": "Haftada 10 saat",
 "freeMessages": "Günde 20 mesaj",
 "haveAccount": "Zaten hesabım var",
+"help": "Yardım",
 "helpAdd": [
 "Anahtar ekle",
 "1. Ayarlar’ı, sonra Anahtar ekle’ı aç.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Anahtar nedir",
+"CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.",
 "CollabRater anahtar olmadan çalışamaz. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur.",
 "Anahtarla o yapay zekâ masana oturabilir. Ona soru sorabilir, onunla sesli konuşabilir ve diğerleriyle birlikte işini yazmasını ve kontrol etmesini sağlayabilirsin. Anahtar senindir. Soruların doğrudan o yapay zekâ şirketine gider ve CollabRater fiyatına hiçbir şey eklemez.",
-"Anahtarı her soru için değil, her şirket için bir kez oluşturursun. Cihazında kilitli durur ve CollabRater’a hiç gitmez. Bırakmak istersen anahtarı şirketin sitesinde sil. O zaman artık hiçbir yerde çalışmaz. Bu, telefonların parolasız giriş için kullandığı passkey değildir."
+"Anahtarı her soru için değil, her şirket için bir kez oluşturursun. Cihazında kilitli durur ve CollabRater’a hiç gitmez. Bırakmak istersen anahtarı şirketin sitesinde sil. O zaman artık hiçbir yerde çalışmaz. Bu, telefonların parolasız giriş için kullandığı passkey değildir.",
+"CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin."
 ],
 "helpWhere": [
 "Her anahtar nereden alınır",
@@ -74,6 +77,7 @@
 "manage": "İptal et, kart değiştir veya makbuzları gör",
 "month": "Ay",
 "next": "Devam",
+"noCookies": "Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.",
 "noMessageCap": "Günde 20 mesaj sınırı yok",
 "noTimeLimit": "Süre sınırı yok",
 "noticeTitle": "Başlamadan önce",
@@ -83,6 +87,7 @@
 "passKeys": "Erişim anahtarları",
 "payFailed": "Ödeme tamamlanmadı. Biraz sonra yeniden dene.",
 "payFor": "CollabRater, yapay zekâlarına birlikte çalışacakları tek bir ortak alan verir. Birbirlerinin yanıtlarını görürler, her biri kendi adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.",
+"payKeys": "CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.",
 "payWaiting": "Ödeme hâlâ onaylanıyor. Ulaşır ulaşmaz ücretli plan açılır.",
 "planPaid": "Plan: Ücretli. Süre sınırı yok, günde 20 mesaj sınırı yok.",
 "plansTitle": "Planlar",

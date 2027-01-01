@@ -32,6 +32,7 @@
 "freeHours": "10 timer om ugen",
 "freeMessages": "20 beskeder om dagen",
 "haveAccount": "Jeg har allerede en konto",
+"help": "Hjælp",
 "helpAdd": [
 "Tilføj en nøgle",
 "1. Åbn Indstillinger og derefter Tilføj nøgle.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Hvad en nøgle er",
+"CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.",
 "CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.",
 "Med en nøgle kan den AI få en plads ved dit bord. Du kan stille den spørgsmål, tale højt med den og lade den skrive og tjekke dit arbejde sammen med de andre. Nøglen er din. Dine spørgsmål går direkte til det AI-firma, og CollabRater lægger intet oven i prisen.",
-"Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode."
+"Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode.",
+"CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger."
 ],
 "helpWhere": [
 "Hvor du får hver nøgle",
@@ -74,6 +77,7 @@
 "manage": "Opsig, skift kort eller se kvitteringer",
 "month": "Måned",
 "next": "Fortsæt",
+"noCookies": "Vi bruger ikke cookies. Hjemmesiden husker kun dit sprog og din login, i din egen browser. Vi gemmer ikke dine chats, billeder eller filer. Vi beholder kun det, din konto har brug for, for eksempel din e-mailadresse. Hvis du betaler, er det betalingsfirmaet, der har dine kortoplysninger, ikke os.",
 "noMessageCap": "Ingen grænse på 20 beskeder om dagen",
 "noTimeLimit": "Ingen tidsgrænse",
 "noticeTitle": "Før du begynder",
@@ -83,6 +87,7 @@
 "passKeys": "Adgangsnøgler",
 "payFailed": "Betalingen gik ikke igennem. Prøv igen om lidt.",
 "payFor": "CollabRater giver dine AI’er ét fælles sted at arbejde sammen. De ser hinandens svar, hver taler for sig selv, og de ændringer, du godkender, kommer i én fælles plan.",
+"payKeys": "CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.",
 "payWaiting": "Betalingen er stadig ved at blive bekræftet. Betalingsplanen åbner, så snart den er kommet.",
 "planPaid": "Abonnement: betalt. Ingen tidsgrænse, ingen grænse på 20 beskeder om dagen.",
 "plansTitle": "Abonnementer",

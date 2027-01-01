@@ -8,6 +8,7 @@ CollabRater nedrīkst izmantot, lai kādam draudētu, plānotu ļaunumu vai noda
 ## Plāni un cena
 Bezmaksas plāns dod 10 stundas aktīva laika nedēļā. Neizmantotais laiks netiek pārnests, un stundas sākas no jauna pirmdien. Maksas plānā nav nedēļas laika ierobežojuma. Pilna cena tiek parādīta, pirms maksā. Plāns atjaunojas katru mēnesi, līdz tu to atcel.
 ## Tavas paša atslēgas un MI cena
+CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto. CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
 Atslēgas nāk no MI uzņēmumiem, nevis no mums. Tava atslēga ir vienošanās starp tevi un šo uzņēmumu. MI uzņēmumus izvēlies tu un maksā tiem tieši pēc to cenām un noteikumiem. CollabRater nepārdod MI, nenosaka šīs cenas, neseko šīm maksām un tās nemaksā. Cenas var mainīties jebkurā laikā.
 ## Botu komandas
 Boti darbojas tikai ar tavu paša atslēgu, ar tava paša plāna kredītu vai tavā paša datorā. Vairāk botu patērē vairāk. Pirms palaid komandu, pie katra MI uzņēmuma nosaki tēriņu ierobežojumu.
@@ -52,6 +53,8 @@ Ja runā, nevis raksti, tava balss tiek pārvērsta tekstā. Android un Linux ie
 Videozvans notiek tevis izvēlētajā pakalpojumā, piemēram, Google Meet, Microsoft Teams vai Zoom. Šis uzņēmums saņem zvanu un ievēro savus privātuma noteikumus. Zvans nekad neiet caur B².
 ## Lasīt manu e-pastu
 Tava ierīce runā tieši ar tavu e-pasta uzņēmumu, un B² no tā neredz neko. Parole paliek slēgta šajā ierīcē un nav dublējumā. MI redz e-pastu tikai tad, kad to pievieno ziņai. Lasīšana šeit neko nemaina tavā pastkastē. Ar Microsoft tu pieraksties pašas Microsoft lapā, un CollabRater nekad neredz tavu paroli.
+## Sīkdatnes
+Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.
 ## Mākoņkrātuve
 Ja saglabā rezerves kopiju mākoņpakalpojumā, krātuvi uztur šis uzņēmums pēc saviem noteikumiem un cenām. Fails tiek aizslēgts ar tavu paroli, pirms tas atstāj lietotni.
 ## Tavas izvēles

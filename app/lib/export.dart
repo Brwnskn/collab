@@ -92,6 +92,23 @@ Uint8List zipWork(List<({String title, List<Block> blocks, List<Message> message
   return zip.done();
 }
 
+/// A part of the Library in one file, for another disk or another device. The documents are PDFs.
+Future<Uint8List> zipLibrary(List<Attachment> files, List<Doc> docs, {required String untitled, List<Block> cover = const []}) async {
+  final zip = _Zip(untitled);
+  for (final f in files) {
+    final folder = f.mime.startsWith('image/') ? 'Pictures/' : 'Files/';
+    if (f.bytes.isNotEmpty) {
+      zip.add(folder, f.name, f.bytes);
+    } else if (f.text case final words?) {
+      zip.add(folder, f.name.toLowerCase().endsWith('.txt') ? f.name : '${f.name}.txt', utf8.encode(words));
+    }
+  }
+  for (final d in docs) {
+    zip.add('Documents/', '${d.title.trim().isEmpty ? untitled : d.title}.pdf', await toPdf([...blocksFromDoc(d.content), ...cover]));
+  }
+  return zip.done();
+}
+
 /// Only the pictures and diagrams of a chat, with nothing else around them. Empty when there are none.
 Uint8List zipPictures(List<Message> messages, {required String untitled}) {
   final found = [for (final m in messages) for (final f in m.files) if (f.mime.startsWith('image/') && f.bytes.isNotEmpty) f];

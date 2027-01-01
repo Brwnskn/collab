@@ -6,7 +6,7 @@ import 'ui.dart';
 import 'workspace.dart';
 
 /// Changes whenever the words below change. Everyone is then asked once more.
-const agreementVersion = 'draft-2026-12-31';
+const agreementVersion = 'draft-2027-01-01';
 
 /// The terms and the privacy statement in the app's language, or in English.
 (List<(String, String)>, List<(String, String)>) _own(BuildContext context) =>
@@ -48,6 +48,9 @@ class _AgreementPageState extends State<AgreementPage> {
                 Row(children: [widget.logo, const SizedBox(width: 12), const Flexible(child: Text('CollabRater', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20)))]),
                 Semantics(header: true, child: Text(t.agreeTitle, style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold))),
                 Text(t.agreeBody),
+                // Carl, Jan 1, 2027: said at the beginning and again at the end, so nobody can miss it.
+                Note('${t.payKeys}\n\n${t.payCloud}', icon: Icons.info_outline),
+                Text(t.noCookies),
                 OutlinedButton(key: const Key('readTerms'), onPressed: () => showTerms(context), child: Text(t.terms)),
                 OutlinedButton(key: const Key('readPrivacy'), onPressed: () => showPrivacy(context), child: Text(t.privacyPolicy)),
                 CheckboxListTile(
@@ -58,6 +61,7 @@ class _AgreementPageState extends State<AgreementPage> {
                   onChanged: (v) => setState(() => _yes = v!),
                   title: Text(t.agreeWords),
                 ),
+                Text('${t.payKeys} ${t.payCloud}', style: const TextStyle(fontWeight: FontWeight.bold)),
                 FilledButton(key: const Key('agreeTerms'), onPressed: _yes ? () => widget.w.agree(agreementVersion, widget.who) : null, child: Text(t.agreeButton)),
                 TextButton(key: const Key('declineTerms'), onPressed: widget.onDecline, child: Text(t.declineButton)),
               ]),

@@ -677,7 +677,7 @@
 602|Tout dans un seul fichier : texte, sources, images et fichiers
 603|Seulement le texte et les sources, à coller ailleurs
 604|Le fichier avec tout prend environ {size} sur cet appareil.
-605|Galerie
+605|Bibliothèque
 606|Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.
 607|Seulement les images et les schémas, en fichiers
 608|L’image est copiée. Tu peux la coller maintenant.
@@ -688,7 +688,7 @@
 675|Une fois
 676|Chaque jour
 677|Chaque semaine
-678|CollabRater le fait à cette heure si l’application est ouverte. Si elle est fermée, il le fait à la prochaine ouverture. La réponse est dans une nouvelle discussion.
+678|Sur Android, CollabRater travaille à peu près à l’heure choisie, même fermé, et t’envoie une notification. Sur les autres appareils, l’application doit être ouverte. Si elle était fermée, elle fait le travail quand tu l’ouvres. La réponse est dans une nouvelle discussion.
 679|Finances personnelles
 680|Montant
 681|Pour quoi ?
@@ -739,4 +739,15 @@
 726|CollabRater a besoin d’au moins 3 Go de mémoire et d’un processeur d’au moins 2 cœurs. Cet appareil en a moins.
 727|Comment obtenir la clé : guide de {company}
 728|Clés d’accès
-729|La galerie contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil.
+729|La bibliothèque contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil. Garde une sauvegarde sur deux appareils.
+730|La bibliothèque garde toute seule tes images, tes documents et tes fichiers. Les documents et les formulaires Word se téléchargent en PDF.
+731|Du lundi au vendredi
+732|Tous les mois
+733|Qui le fait ?
+734|Le faire maintenant
+735|La réponse est prête
+736|Cela n’a pas pu être fait
+737|CollabRater ne paie pas tes clés d’accès. Tu les obtiens auprès des entreprises d’IA et tu leur paies ce que tu utilises.
+738|CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.
+739|Nous n’utilisons pas de cookies. Le site retient seulement ta langue et ta connexion, dans ton propre navigateur. Nous n’enregistrons pas tes discussions, tes photos ni tes fichiers. Nous gardons seulement ce qu’il faut pour ton compte, comme ton adresse e-mail. Si tu paies, c’est l’entreprise de paiement qui garde les données de ta carte, pas nous.
+740|Ton propre stockage cloud

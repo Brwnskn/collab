@@ -108,7 +108,11 @@ Zem tiem ir visi pārējie MI. Pieskaries reģionam, lai redzētu tikai MI no tu
 Pieskaries MI, iegūsti tā atslēgu, ielīmē to un pieskaries Izmēģināt un saglabāt. Ja galds ir pilns, vispirms noņem citu MI.
 CollabRater nav MI uzņēmums un nemaksā par MI pakalpojumiem. Iespējamie maksājumi ir starp tevi un to uzņēmumu.
 ## Ieplānotie darbi
-CollabRater to izdara šajā laikā, ja lietotne ir atvērta. Ja tā ir aizvērta, tas notiek nākamajā atvēršanas reizē. Atbilde ir jaunā čatā.
+Plānot nozīmē, ka MI kaut ko dara tavā izvēlētajā laikā, piemēram, katru rītu sagatavo kopsavilkumu.
+Atver izvēlni un pieskaries Ieplānotie darbi. Veidlapā norādi, kas jādara, kad, cik bieži un kas to dara: viss galds vai viens MI. Vēlāk to var mainīt, izslēgt, sākt uzreiz vai dzēst.
+Android ierīcēs CollabRater strādā aptuveni izvēlētajā laikā, arī kad lietotne ir aizvērta, un nosūta tev paziņojumu. Citās ierīcēs lietotnei jābūt atvērtai. Ja tā bija aizvērta, tā paveic darbu, kad to atver. Atbilde ir jaunā čatā.
+Ne visas lietotnes darbojas vienādi. Dažas turpina strādāt fonā, citas apstājas, tiklīdz tās aizver. Tas ir atkarīgs arī no ierīces.
+To var pārbaudīt tālruņa iestatījumos, sadaļā Lietotnes un tad CollabRater. Akumulatora lietojums nedrīkst būt ierobežots, un paziņojumiem jābūt atļautiem. Tālrunim jābūt ieslēgtam un ar internetu. Ja atslēgas ir aizslēgtas ar paroli, darbs gaida, līdz atver lietotni.
 ## Personīgās finanses
 To redzi tikai tu. Tas paliek šajā ierīcē, un neviens MI to nelasa.
 ## Pievienot jebkuru MI
@@ -124,9 +128,11 @@ Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. 
 
 # Tavas paša atslēgas
 ## Kas ir atslēga
+CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.
 CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.
 Ar atslēgu šis MI var sēsties pie tava galda. Tu vari tam uzdot jautājumus, runāt ar to balsī un ļaut tam kopā ar pārējiem rakstīt un pārbaudīt tavu darbu. Atslēga pieder tev. Tavi jautājumi nonāk tieši pie šī MI uzņēmuma, un CollabRater cenai neko nepieskaita.
 Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles.
+CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.
 ## Pievieno atslēgu
 1. Atver Iestatījumi un tad Pievienot atslēgu.
 2. Atrodi vajadzīgo MI un pieskaries pogai, kas atver tā atslēgu lapu.
@@ -211,9 +217,13 @@ Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, pieskaries lupai bla
 ## Saglabā čatu kā Word vai PDF
 Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt kā PDF.
 Kopēt visu čatu: izvēlies tikai tekstu un avotus, tikai attēlus vai visu. Viss tiek saglabāts kā viens ZIP fails tavās lejupielādēs, kopā ar attēliem, failiem un pabeigtajiem darbiem. Lietotne vispirms parāda, cik daudz vietas tas aizņem. Privātās sarunas nav iekļautas.
-## Galerija
-Atver izvēlni, pieskaries Vairāk un tad Galerija. Tur ir tevis pievienotie un MI izveidotie attēli no visiem taviem čatiem. Zem attēla pieskaries Kopēt, lai to ielīmētu citur, vai Saglabāt, lai to ieliktu lejupielādēs. Ja ierīce nevar kopēt attēlus, lietotne attēlu saglabā.
-Galerijā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē.
+## Bibliotēka
+CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
+Bibliotēka pati glabā tavus attēlus, dokumentus un failus. Dokumenti un Word veidlapas tiek lejupielādētas kā PDF.
+Atver izvēlni un pieskaries Bibliotēka. Tur ir tevis pievienotie un MI izveidotie attēli no visiem taviem čatiem. Zem attēla pieskaries Kopēt, lai to ielīmētu citur, vai Saglabāt, lai to ieliktu lejupielādēs. Ja ierīce nevar kopēt attēlus, lietotne attēlu saglabā.
+Viss ir sakārtots pa gadiem, mēnešiem un dienām. Augšā izvēlies fotoattēlus, pabeigtos darbus, failus vai čatus. Ar saglabāšanas pogu mēnesī tu saglabā visu mēnesi vienā failā, piemēram, atsevišķā diskā.
+Bibliotēkā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē. Glabā rezerves kopiju divās ierīcēs.
+CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
 ## Kur nonāk lejupielādes
 Lejupielādes nonāk mapē CollabRater tavas ierīces lejupielāžu mapē. Lietotne mapes izveido pati:
 Mapē Pictures ir Created MI veidotajiem attēliem un Added taviem paša attēliem. Mapē Documents ir Word, PDF un teksts. Mapēs Audio, Video un Backups ir pārējais.
@@ -316,7 +326,7 @@ Ja neko nedari, tas aizveras. Tavs darbs vienmēr ir saglabāts, un nekas nepār
 Pieskāriens, ritināšana vai rakstīšana 30 sekundes sāk no jauna. Logs, ko atver tu, nekad neaizveras pats. Lai mainītu laiku, atver Iestatījumi un atrodi Logu pārvaldība. Vari izvēlēties no 10 sekundēm līdz 30 minūtēm.
 ## Avoti
 Avoti ir faili, ko pievieno, un lietas, ko lūdz MI atcerēties. Ekrānos, kas lielāki par 8 collām, tie ir uzskaitīti zem taviem pabeigtajiem darbiem. Kad pabeigto darbu ir vairāk nekā pieci, avoti tiek paslēpti. Jebkurā ierīcē tie visi ir pluszīmes pogā.
-Virs pabeigtajiem darbiem četras pogas atver: Avoti, Nesenās sarunas, Galerija un Kopīgais plāns.
+Virs pabeigtajiem darbiem četras pogas atver: Avoti, Nesenās sarunas, Bibliotēka un Kopīgais plāns.
 ## Rīki
 Rīkus novieto uz tāfeles, kad tie vajadzīgi. Atver izvēlni un pieskaries Rīki. Pieskaries kādam, lai to novietotu uz tāfeles, un tā X, lai to noliktu.
 Sarakstā ir teksta redaktors, mikseris, skaņas redaktors, video redaktors un pogas Google Meet, Microsoft Teams un Zoom videozvaniem.

@@ -8,6 +8,7 @@ CollabRaterja ne smeš uporabljati za grožnje komur koli ali za načrtovanje oz
 ## Paketi in cena
 Brezplačni paket daje 10 ur aktivnega časa na teden. Neporabljen čas se ne prenese naprej, ure pa se začnejo znova v ponedeljek. Plačljivi paket nima tedenske časovne omejitve. Polna cena je prikazana, preden plačaš. Paket se obnavlja vsak mesec, dokler ga ne odpoveš.
 ## Tvoji lastni ključi in cena UI
+CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš. CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
 Ključi so od podjetij za UI, ne od nas. Tvoj ključ je dogovor med tabo in tistim podjetjem. Podjetja za UI izbereš ti in jim plačaš neposredno, po njihovih cenah in pravilih. CollabRater ne prodaja UI, ne določa teh cen ter teh stroškov ne spremlja in ne plačuje. Cene se lahko kadar koli spremenijo.
 ## Ekipe botov
 Boti delajo samo s tvojim lastnim ključem, z dobroimetjem iz tvojega lastnega paketa ali na tvojem lastnem računalniku. Več botov pomeni večjo porabo. Preden zaženeš ekipo, pri vsakem podjetju za UI nastavi omejitev porabe.
@@ -52,6 +53,8 @@ V sporočilih se preverjajo grožnje, škodovanje otrokom, življenjska nevarnos
 Videoklic poteka v storitvi, ki jo izbereš, kot so Google Meet, Microsoft Teams ali Zoom. Tisto podjetje prejme klic in upošteva svoja pravila o zasebnosti. Klic nikoli ne gre prek B².
 ## Beri mojo e-pošto
 Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar. Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
+## Piškotki
+Ne uporabljamo piškotkov. Spletna stran si zapomni samo tvoj jezik in prijavo, v tvojem brskalniku. Tvojih klepetov, fotografij in datotek ne shranjujemo. Hranimo samo to, kar potrebuje tvoj račun, na primer e-poštni naslov. Če plačaš, ima podatke o kartici plačilno podjetje, ne mi.
 ## Shramba v oblaku
 Če varnostno kopijo shraniš v storitev v oblaku, shrambo vodi tisto podjetje po svojih pogojih in cenah. Datoteka se zaklene s tvojim geslom, preden zapusti aplikacijo.
 ## Tvoje možnosti

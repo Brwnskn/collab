@@ -112,7 +112,11 @@ Below them are all the other AIs. Tap a region to see only the AIs from there. T
 Tap an AI, get its key, paste it and tap Test and save. If the table is full, remove another AI first.
 CollabRater is not an AI company and does not pay for AI services. Any charges are between you and that company.
 ## Scheduled items
-CollabRater does it at that time if the app is open. If it is closed, it does it the next time you open it. The answer is in a new chat.
+Scheduling means that the AIs do something at a time you choose, for example a summary every morning.
+Open the menu and tap Scheduled items. In the form you say what to do, when, how often, and who does it: the whole table or one AI. Later you can change it, switch it off, start it right away or delete it.
+On Android, CollabRater works at about the set time, even when it is closed, and sends you a notice. On other devices the app has to be open. If it was closed, it does the work when you open it. The answer is in a new chat.
+Not all apps work the same. Some keep working in the background, and some stop as soon as you close them. It also depends on the device.
+You can check it in your phone’s settings, under Apps, then CollabRater. Battery use must not be restricted, and notifications must be allowed. The phone has to be on and have internet. If you locked your keys with a password, the work waits until you open the app.
 ## Personal finances
 Only you see this. It stays on this device and no AI reads it.
 ## Add any AI
@@ -129,9 +133,11 @@ AI-to-AI follow-up rounds decide how long the AIs discuss before you get the ans
 
 # Your own keys
 ## What a key is
+CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.
 CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.
 With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.
 You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password.
+CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.
 ## Add a key
 1. Open Settings, then Add key.
 2. Find the AI you want, and tap the button that opens its key page.
@@ -220,9 +226,13 @@ Your chats are listed in the menu on the left. To find one, tap the magnifying g
 ## Save a chat as Word or PDF
 Tap the three dots beside the chat, then Save as Word or Save as PDF.
 Copy whole chat: choose only the words and sources, only the pictures, or everything. Everything is saved as one ZIP file in your downloads, with the pictures, files and finished work. The app first shows how much space it takes up. Private conversations are not included.
-## Gallery
-Open the menu, tap More, then Gallery. It shows the pictures you added and the pictures the AIs made, from all your chats. Under a picture, tap Copy to paste it somewhere else, or Save to put it in your downloads. Where a device can’t copy pictures, the app saves the picture instead.
-The Gallery holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device.
+## Library
+CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
+The Library keeps your pictures, documents and files by itself. Documents and Word forms come down as PDF.
+Open the menu and tap Library. It shows the pictures you added and the pictures the AIs made, from all your chats. Under a picture, tap Copy to paste it somewhere else, or Save to put it in your downloads. Where a device can’t copy pictures, the app saves the picture instead.
+Everything is sorted by year, month and day. At the top you choose photos, finished work, files or chats. With Save inside a month you save all of that month in one file, for example to a separate disk.
+The Library holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device. Keep a backup on two devices.
+CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 ## Where your downloads go
 Downloads go into a folder named CollabRater, inside Downloads on your own device. The app makes the folders by itself:
 Pictures has Created, for pictures an AI made, and Added, for your own. Documents has Word, PDF and text. Audio, Video and Backups have the rest.
@@ -328,7 +338,7 @@ If you do nothing, it closes. Your work is always kept, and nothing stops workin
 Touching, scrolling or writing starts the 30 seconds again. A window you opened yourself never closes by itself. To change the time, open Settings and find Window management. You can choose from 10 seconds to 30 minutes.
 ## Sources
 Sources are the files you added and what you told the AIs to remember. On screens larger than 8 inches, they are listed under your finished work. With more than five pieces of finished work, they move out of the way. On every device, the plus button has them all.
-At the top of the finished work, four buttons open Sources, Recent chats, Gallery and Shared plan.
+At the top of the finished work, four buttons open Sources, Recent chats, Library and Shared plan.
 ## Attachments
 Attachments are tools you put on the board when you need them. Open the menu and tap Attachments. Tap one to bring it onto the board, and tap its X to take it off.
 The list has the writing editor, the mixer, the audio editor, the video editor, and the buttons for video calls with Google Meet, Microsoft Teams and Zoom.

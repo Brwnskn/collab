@@ -659,7 +659,7 @@
 602|Wszystko w jednym pliku: tekst, źródła, obrazy i pliki
 603|Tylko tekst i źródła, do wklejenia gdzie indziej
 604|Plik ze wszystkim zajmuje około {size} na tym urządzeniu.
-605|Galeria
+605|Biblioteka
 606|Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.
 607|Tylko obrazy i diagramy, jako pliki
 608|Obraz został skopiowany. Możesz go teraz wkleić.
@@ -670,7 +670,7 @@
 675|Raz
 676|Codziennie
 677|Co tydzień
-678|CollabRater zrobi to o tej porze, jeśli aplikacja jest otwarta. Jeśli jest zamknięta, zrobi to przy następnym otwarciu. Odpowiedź jest w nowym czacie.
+678|Na Androidzie CollabRater pracuje mniej więcej o wybranej porze, nawet gdy jest zamknięty, i wysyła ci powiadomienie. Na innych urządzeniach aplikacja musi być otwarta. Jeśli była zamknięta, zrobi to, gdy ją otworzysz. Odpowiedź jest w nowym czacie.
 679|Finanse osobiste
 680|Kwota
 681|Na co?
@@ -721,4 +721,15 @@
 726|CollabRater potrzebuje co najmniej 3 GB pamięci i procesora z co najmniej 2 rdzeniami. To urządzenie ma mniej.
 727|Jak zdobyć klucz: poradnik {company}
 728|Klucze dostępu
-729|Galeria mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu.
+729|Biblioteka mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu. Trzymaj kopię zapasową na dwóch urządzeniach.
+730|Biblioteka sama przechowuje twoje obrazy, dokumenty i pliki. Dokumenty i formularze Word pobierasz jako PDF.
+731|Od poniedziałku do piątku
+732|Co miesiąc
+733|Kto to robi?
+734|Zrób teraz
+735|Odpowiedź jest gotowa
+736|Nie udało się tego zrobić
+737|CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.
+738|CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
+739|Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.
+740|Twoje miejsce w chmurze

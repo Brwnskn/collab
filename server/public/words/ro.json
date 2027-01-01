@@ -32,6 +32,7 @@
 "freeHours": "10 ore pe săptămână",
 "freeMessages": "20 de mesaje pe zi",
 "haveAccount": "Am deja un cont",
+"help": "Ajutor",
 "helpAdd": [
 "Adaugă o cheie",
 "1. Deschide Setări, apoi Adaugă cheia.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Ce este o cheie",
+"CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.",
 "CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.",
 "Cu o cheie, acel IA se poate așeza la masa ta. Îi poți pune întrebări, poți vorbi cu el cu voce tare și îl poți lăsa să scrie și să verifice munca ta împreună cu celelalte. Cheia este a ta. Întrebările tale merg direct la acea companie de IA, iar CollabRater nu adaugă nimic la prețul ei.",
-"Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă."
+"Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă.",
+"CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești."
 ],
 "helpWhere": [
 "De unde iei fiecare cheie",
@@ -74,6 +77,7 @@
 "manage": "Anulează, schimbă cardul sau vezi chitanțele",
 "month": "Luna",
 "next": "Continuă",
+"noCookies": "Nu folosim cookie-uri. Site-ul ține minte doar limba și autentificarea ta, în propriul tău browser. Nu salvăm conversațiile, fotografiile sau fișierele tale. Păstrăm doar ce are nevoie contul tău, de exemplu adresa de e-mail. Dacă plătești, datele cardului sunt la compania de plăți, nu la noi.",
 "noMessageCap": "Fără plafonul de 20 de mesaje pe zi",
 "noTimeLimit": "Fără limită de timp",
 "noticeTitle": "Înainte să începi",
@@ -83,6 +87,7 @@
 "passKeys": "Chei de acces",
 "payFailed": "Plata nu a reușit. Încearcă din nou peste puțin timp.",
 "payFor": "CollabRater le oferă IA-urilor tale un singur loc comun în care să lucreze împreună. Își văd răspunsurile, fiecare vorbește în numele său, iar schimbările pe care le aprobi intră într-un plan comun.",
+"payKeys": "CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.",
 "payWaiting": "Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.",
 "planPaid": "Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi.",
 "plansTitle": "Abonamente",

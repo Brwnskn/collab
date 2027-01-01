@@ -108,7 +108,11 @@ Sub ele sunt toate celelalte IA-uri. Apasă pe o regiune ca să vezi doar IA-uri
 Apasă pe un IA, ia-i cheia, lipește-o și apasă pe Testează și salvează. Dacă masa e plină, elimină mai întâi alt IA.
 CollabRater nu este o companie de IA și nu plătește serviciile de IA. Eventualele costuri sunt între tine și acea companie.
 ## Sarcini programate
-CollabRater o face la acea oră dacă aplicația este deschisă. Dacă este închisă, o face data viitoare când o deschizi. Răspunsul este într-o conversație nouă.
+A programa înseamnă că IA-urile fac ceva la ora aleasă de tine, de exemplu un rezumat în fiecare dimineață.
+Deschide meniul și apasă pe Sarcini programate. În formular spui ce este de făcut, când, cât de des și cine o face: toată masa sau un singur IA. Mai târziu poți să modifici, să oprești, să pornești imediat sau să ștergi.
+Pe Android, CollabRater lucrează cam la ora aleasă, chiar dacă este închis, și îți trimite o notificare. Pe alte dispozitive aplicația trebuie să fie deschisă. Dacă era închisă, face treaba când o deschizi. Răspunsul este într-o conversație nouă.
+Nu toate aplicațiile funcționează la fel. Unele lucrează mai departe în fundal, altele se opresc imediat ce le închizi. Depinde și de dispozitiv.
+Poți verifica în setările telefonului, la Aplicații, apoi CollabRater. Utilizarea bateriei nu trebuie să fie restricționată, iar notificările trebuie să fie permise. Telefonul trebuie să fie pornit și să aibă internet. Dacă ți-ai blocat cheile cu o parolă, treaba așteaptă până deschizi aplicația.
 ## Finanțe personale
 Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.
 ## Adaugă orice IA
@@ -124,9 +128,11 @@ Rundele suplimentare între IA-uri stabilesc cât discută IA-urile înainte să
 
 # Propriile tale chei
 ## Ce este o cheie
+CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.
 CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.
 Cu o cheie, acel IA se poate așeza la masa ta. Îi poți pune întrebări, poți vorbi cu el cu voce tare și îl poți lăsa să scrie și să verifice munca ta împreună cu celelalte. Cheia este a ta. Întrebările tale merg direct la acea companie de IA, iar CollabRater nu adaugă nimic la prețul ei.
 Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă.
+CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.
 ## Adaugă o cheie
 1. Deschide Setări, apoi Adaugă cheia.
 2. Găsește IA-ul dorit și apasă pe butonul care îi deschide pagina de chei.
@@ -211,9 +217,13 @@ Conversațiile tale sunt în meniul din stânga. Ca să găsești una, apasă pe
 ## Salvează o conversație ca Word sau PDF
 Apasă pe cele trei puncte de lângă conversație, apoi pe Salvează ca Word sau Salvează ca PDF.
 Copiază toată conversația: alege doar textul și sursele, doar imaginile sau totul. Totul se salvează ca un singur fișier ZIP în descărcările tale, cu imaginile, fișierele și lucrările terminate. Aplicația arată mai întâi cât spațiu ocupă. Conversațiile private nu sunt incluse.
-## Galerie
-Deschide meniul, apasă pe Mai mult, apoi pe Galerie. Vezi acolo imaginile adăugate de tine și cele create de IA-uri, din toate conversațiile tale. Sub o imagine, apasă pe Copiază ca să o lipești în altă parte sau pe Salvează ca să o pui în descărcări. Dacă un dispozitiv nu poate copia imagini, aplicația salvează imaginea.
-Galeria ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv.
+## Bibliotecă
+CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.
+Biblioteca îți păstrează singură imaginile, documentele și fișierele. Documentele și formularele Word se descarcă în PDF.
+Deschide meniul și apasă pe Bibliotecă. Vezi acolo imaginile adăugate de tine și cele create de IA-uri, din toate conversațiile tale. Sub o imagine, apasă pe Copiază ca să o lipești în altă parte sau pe Salvează ca să o pui în descărcări. Dacă un dispozitiv nu poate copia imagini, aplicația salvează imaginea.
+Totul este ordonat după an, lună și zi. Sus alegi fotografii, lucrări terminate, fișiere sau conversații. Cu butonul de salvare dintr-o lună salvezi toată luna într-un singur fișier, de exemplu pe un disc separat.
+Biblioteca ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv. Ține o copie de rezervă pe două dispozitive.
+CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.
 ## Unde ajung descărcările tale
 Descărcările ajung într-un folder numit CollabRater, în folderul de descărcări al dispozitivului tău. Aplicația creează singură folderele:
 Pictures conține Created, pentru imagini făcute de un IA, și Added, pentru ale tale. Documents conține Word, PDF și text. Audio, Video și Backups conțin restul.
@@ -316,7 +326,7 @@ Dacă nu faci nimic, se închide. Munca ta se păstrează mereu și nimic nu în
 Dacă atingi, derulezi sau scrii, cele 30 de secunde o iau de la capăt. O fereastră deschisă de tine nu se închide niciodată singură. Ca să schimbi durata, deschide Setări și caută Gestionarea ferestrelor. Poți alege între 10 secunde și 30 de minute.
 ## Surse
 Sursele sunt fișierele adăugate de tine și ce le-ai spus IA-urilor să țină minte. Pe ecranele mai mari de 8 inchi apar sub lucrările tale finalizate. Când ai mai mult de cinci lucrări finalizate, se dau la o parte. Pe orice dispozitiv, butonul plus le are pe toate.
-Deasupra lucrărilor finalizate, patru butoane deschid Surse, Conversații recente, Galerie și Plan comun.
+Deasupra lucrărilor finalizate, patru butoane deschid Surse, Conversații recente, Bibliotecă și Plan comun.
 ## Instrumente
 Instrumentele se pun pe tablă când ai nevoie de ele. Deschide meniul și apasă pe Instrumente. Apasă pe unul ca să-l aduci pe tablă și pe X-ul lui ca să-l iei de acolo.
 În listă sunt editorul de text, mixerul, editorul audio, editorul video și butoanele pentru apeluri video cu Google Meet, Microsoft Teams și Zoom.

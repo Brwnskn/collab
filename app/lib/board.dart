@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'ai.dart';
 import 'export.dart';
 import 'models.dart';
+import 'picture.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
@@ -186,18 +187,24 @@ Future<void> showSources(BuildContext context, Workspace w, ValueChanged<Attachm
       }),
     );
 
+/// Saves a file from a chat. After a restart the app has only the words of a file that it could read, so those are saved as text.
+Future<bool> saveSource(Attachment f) async {
+  final bytes = await f.load();
+  final words = bytes.isEmpty;
+  return saveFile(words && !f.name.endsWith('.txt') ? '${f.name}.txt' : f.name, words ? Uint8List.fromList(utf8.encode(f.text ?? '')) : bytes, made: f.made);
+}
+
 Future<void> showSource(BuildContext context, Attachment f, ValueChanged<Attachment> onFile) => showPanel(
       context,
       f.name,
       (panel) {
         final t = T.of(panel);
         // A file the app could read is kept as words, so its picture or layout is not here.
-        final kept = f.bytes.isEmpty ? utf8.encode(f.text ?? '') : f.bytes;
         return Gap([
           if (f.text case final words?)
             SelectableText(words.length > 20000 ? '${words.substring(0, 20000)}…' : words)
           else if (f.mime.startsWith('image/'))
-            Image.memory(f.bytes, errorBuilder: (_, __, ___) => Text(t.fileDamaged)),
+            PictureOf(f, damaged: Text(t.fileDamaged)),
           Wrap(spacing: 8, runSpacing: 4, children: [
             FilledButton(
               onPressed: () {
@@ -208,8 +215,7 @@ Future<void> showSource(BuildContext context, Attachment f, ValueChanged<Attachm
             ),
             OutlinedButton(
               onPressed: () async {
-                final done = await saveFile(f.bytes.isEmpty && !f.name.endsWith('.txt') ? '${f.name}.txt' : f.name, Uint8List.fromList(kept), made: f.made);
-                if (done && panel.mounted) tell(panel, savedWords(t));
+                if (await saveSource(f) && panel.mounted) tell(panel, savedWords(t));
               },
               child: Text(t.saveCopy),
             ),

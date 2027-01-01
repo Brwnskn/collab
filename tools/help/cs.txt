@@ -108,7 +108,11 @@ Pod nimi jsou všechny ostatní AI. Klepni na oblast a uvidíš jen AI odtamtud.
 Klepni na AI, získej její klíč, vlož ho a klepni na Vyzkoušet a uložit. Je-li stůl plný, nejdřív odeber jinou AI.
 CollabRater není firma vyrábějící AI a za služby AI neplatí. Případné poplatky jsou mezi tebou a tou firmou.
 ## Naplánované úkoly
-CollabRater to udělá v tu dobu, pokud je aplikace otevřená. Když je zavřená, udělá to při dalším otevření. Odpověď je v novém chatu.
+Plánování znamená, že AI něco udělají v čase, který zvolíš, třeba každé ráno souhrn.
+Otevři nabídku a klepni na Naplánované úkoly. Ve formuláři zadáš, co se má udělat, kdy, jak často a kdo to udělá: celý stůl, nebo jedna AI. Později to můžeš změnit, vypnout, hned spustit nebo smazat.
+Na Androidu CollabRater pracuje přibližně ve zvolený čas, i když je zavřený, a pošle ti oznámení. Na jiných zařízeních musí být aplikace otevřená. Pokud byla zavřená, udělá práci, až ji otevřeš. Odpověď je v novém chatu.
+Ne všechny aplikace fungují stejně. Některé pracují dál na pozadí a jiné se zastaví, jakmile je zavřeš. Záleží to i na zařízení.
+Můžeš to zkontrolovat v nastavení telefonu, v části Aplikace a pak CollabRater. Využití baterie nesmí být omezené a oznámení musí být povolená. Telefon musí být zapnutý a mít internet. Pokud máš klíče zamčené heslem, práce počká, až aplikaci otevřeš.
 ## Osobní finance
 Vidíš to jen ty. Zůstává to v tomto zařízení a žádná AI to nečte.
 ## Přidat jakoukoli AI
@@ -124,9 +128,11 @@ Další kola mezi AI určují, jak dlouho AI diskutují, než dostaneš odpově�
 
 # Tvoje vlastní klíče
 ## Co je klíč
+CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.
 CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.
 S klíčem si tahle AI může sednout k tvému stolu. Můžeš se jí ptát, mluvit s ní nahlas a nechat ji s ostatními psát a kontrolovat tvou práci. Klíč je tvůj. Tvé otázky jdou přímo té AI firmě a CollabRater k její ceně nic nepřidává.
 Klíč vytvoříš jednou pro každou firmu, ne pro každou otázku. Je zamčený ve tvém zařízení a nikdy se nedostane ke CollabRater. Když chceš přestat, smaž klíč na webu firmy. Pak už nikde nefunguje. Není to passkey, kterým se na telefonu přihlašuje bez hesla.
+CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.
 ## Přidání klíče
 1. Otevři Nastavení a pak Přidat klíč.
 2. Najdi AI, kterou chceš, a klepni na tlačítko, které otevře její stránku klíčů.
@@ -211,9 +217,13 @@ Tvoje chaty jsou v nabídce vlevo. Chceš-li některý najít, klepni na lupu ve
 ## Uložení chatu jako Word nebo PDF
 Klepni na tři tečky vedle chatu a pak na Uložit jako Word nebo Uložit jako PDF.
 Kopírovat celý chat: vyber jen text a zdroje, jen obrázky, nebo vše. Vše se uloží jako jeden soubor ZIP do stažených souborů, i s obrázky, soubory a hotovou prací. Aplikace předem ukáže, kolik místa zabere. Soukromé rozhovory v něm nejsou.
-## Galerie
-Otevři nabídku, klepni na Více a pak na Galerie. Jsou tam obrázky, které přidáváš, i obrázky, které vytvořily AI, ze všech tvých chatů. Pod obrázkem klepni na Kopírovat, chceš-li ho vložit jinam, nebo na Uložit, aby se uložil do stažených souborů. Kde zařízení neumí obrázky kopírovat, aplikace obrázek uloží.
-Galerie toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení.
+## Knihovna
+CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
+Knihovna sama uchovává tvé obrázky, dokumenty a soubory. Dokumenty a formuláře Word se stahují jako PDF.
+Otevři nabídku a klepni na Knihovna. Jsou tam obrázky, které přidáváš, i obrázky, které vytvořily AI, ze všech tvých chatů. Pod obrázkem klepni na Kopírovat, chceš-li ho vložit jinam, nebo na Uložit, aby se uložil do stažených souborů. Kde zařízení neumí obrázky kopírovat, aplikace obrázek uloží.
+Vše je seřazené podle roku, měsíce a dne. Nahoře vybereš fotky, hotovou práci, soubory nebo chaty. Tlačítkem pro uložení v měsíci uložíš celý měsíc do jednoho souboru, třeba na samostatný disk.
+Knihovna toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení. Měj zálohu na dvou zařízeních.
+CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
 ## Kam se ukládají stažené soubory
 Stažené soubory se ukládají do složky CollabRater ve složce stažených souborů na tvém zařízení. Aplikace si složky vytvoří sama:
 Pictures obsahuje Created pro obrázky vytvořené AI a Added pro tvoje vlastní. Documents obsahuje Word, PDF a text. Audio, Video a Backups obsahují zbytek.
@@ -316,7 +326,7 @@ Když neuděláš nic, zavře se. Tvoje práce se vždy uchová a nic nepřestan
 Dotyk, posouvání nebo psaní spustí 30 sekund znovu. Okno, které otevřeš ty, se nikdy nezavře samo. Chceš-li čas změnit, otevři Nastavení a najdi Správa oken. Můžeš vybrat od 10 sekund do 30 minut.
 ## Zdroje
 Zdroje jsou soubory, které přidáš, a to, co si mají AI podle tebe pamatovat. Na obrazovkách větších než 8 palců jsou uvedené pod hotovými pracemi. Když je hotových prací víc než pět, ustoupí stranou. Na každém zařízení je všechny najdeš pod tlačítkem plus.
-Nad hotovou prací otevírají čtyři tlačítka Zdroje, Nedávné chaty, Galerie a Společný plán.
+Nad hotovou prací otevírají čtyři tlačítka Zdroje, Nedávné chaty, Knihovna a Společný plán.
 ## Nástroje
 Nástroje si dáváš na tabuli, když je potřebuješ. Otevři nabídku a klepni na Nástroje. Klepnutím nástroj přeneseš na tabuli a klepnutím na jeho X ho odebereš.
 V seznamu jsou textový editor, mixážní pult, editor zvuku, editor videa a tlačítka pro videohovory přes Google Meet, Microsoft Teams a Zoom.

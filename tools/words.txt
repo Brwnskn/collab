@@ -525,7 +525,7 @@ chatTooLong|This chat is too long to copy. Save it as Word or PDF instead.|Diese
 copyAll|Everything in one file: words, sources, pictures and files|Alles in einer Datei: Text, Quellen, Bilder und Dateien
 copyWords|Only the words and sources, to paste somewhere else|Nur Text und Quellen, zum Einfügen an anderer Stelle
 copySpace|The file with everything takes up about {size} on this device.|Die Datei mit allem braucht auf diesem Gerät etwa {size} Platz.
-gallery|Gallery|Galerie
+gallery|Library|Bibliothek
 galleryEmpty|There are no pictures yet. Pictures you add and pictures the AIs make will show here.|Es gibt noch keine Bilder. Bilder, die du hinzufügst, und Bilder, die die KIs machen, erscheinen hier.
 copyPictures|Only the pictures and diagrams, as files|Nur die Bilder und Diagramme, als Dateien
 pictureCopied|The picture is copied. You can paste it now.|Das Bild ist kopiert. Du kannst es jetzt einfügen.
@@ -598,7 +598,7 @@ schedWhen|When|Wann
 schedOnce|Once|Einmal
 schedDaily|Every day|Jeden Tag
 schedWeekly|Every week|Jede Woche
-schedNote|CollabRater does it at that time if the app is open. If it is closed, it does it the next time you open it. The answer is in a new chat.|CollabRater macht es zu dieser Zeit, wenn die App offen ist. Ist sie zu, macht es CollabRater, sobald du sie wieder öffnest. Die Antwort steht in einem neuen Chat.
+schedNote|On Android, CollabRater works at about the set time, even when it is closed, and sends you a notice. On other devices the app has to be open. If it was closed, it does the work when you open it. The answer is in a new chat.|Auf Android arbeitet CollabRater ungefähr zur gewählten Zeit, auch wenn die App geschlossen ist, und schickt dir eine Mitteilung. Auf anderen Geräten muss die App offen sein. War sie geschlossen, macht sie die Arbeit, sobald du sie öffnest. Die Antwort steht in einem neuen Chat.
 finances|Personal finances|Persönliche Finanzen
 finAmount|Amount|Betrag
 finWhat|What for?|Wofür?
@@ -649,4 +649,15 @@ endedSave|Save my work as files|Meine Arbeit als Dateien speichern
 tooSmall|CollabRater needs at least 3 GB of memory and a processor with at least 2 cores. This device has less.|CollabRater braucht mindestens 3 GB Arbeitsspeicher und einen Prozessor mit mindestens 2 Kernen. Dieses Gerät hat weniger.
 keyGuide|How to get the key: {company}’s guide|So bekommst du den Schlüssel: Anleitung von {company}
 passKeys|Pass keys|Zugangsschlüssel
-galleryFull|The Gallery holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device.|In die Galerie passt viel, und sie füllt sich schnell. Viele Bilder können dein Gerät langsamer machen. Am besten speicherst du sie auf einem anderen Gerät.
+galleryFull|The Library holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device. Keep a backup on two devices.|In die Bibliothek passt viel, und sie füllt sich schnell. Viele Bilder können dein Gerät langsamer machen. Am besten speicherst du sie auf einem anderen Gerät. Bewahre eine Sicherung auf zwei Geräten auf.
+galleryKeeps|The Library keeps your pictures, documents and files by itself. Documents and Word forms come down as PDF.|Die Bibliothek bewahrt deine Bilder, Dokumente und Dateien von selbst auf. Dokumente und Word-Formulare lädst du als PDF herunter.
+schedWorkdays|Monday to Friday|Montag bis Freitag
+schedMonthly|Every month|Jeden Monat
+schedWho|Who does it?|Wer macht es?
+schedNow|Do it now|Jetzt machen
+schedReady|The answer is ready|Die Antwort ist fertig
+schedFailed|This could not be done|Das hat nicht geklappt
+payKeys|CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.|CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt.
+payCloud|CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.|CollabRater bezahlt deinen Cloud-Speicher nicht. Du wählst ihn selbst aus, und wenn er etwas kostet, bezahlst du das Unternehmen.
+noCookies|We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.|Wir verwenden keine Cookies. Die Website merkt sich nur deine Sprache und deine Anmeldung, in deinem eigenen Browser. Wir speichern deine Chats, Fotos und Dateien nicht. Wir behalten nur, was dein Konto braucht, zum Beispiel deine E-Mail-Adresse. Wenn du bezahlst, hat das Zahlungsunternehmen deine Kartendaten, nicht wir.
+ownCloud|Your own cloud storage|Dein eigener Cloud-Speicher

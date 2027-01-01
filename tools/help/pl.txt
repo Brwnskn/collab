@@ -108,7 +108,11 @@ Pod nimi są wszystkie pozostałe AI. Dotknij regionu, aby zobaczyć tylko AI st
 Dotknij AI, zdobądź jej klucz, wklej go i dotknij Sprawdź i zapisz. Jeśli stół jest pełny, najpierw usuń inną AI.
 CollabRater nie jest firmą AI i nie płaci za usługi AI. Ewentualne opłaty są między tobą a tą firmą.
 ## Zaplanowane zadania
-CollabRater zrobi to o tej porze, jeśli aplikacja jest otwarta. Jeśli jest zamknięta, zrobi to przy następnym otwarciu. Odpowiedź jest w nowym czacie.
+Planowanie oznacza, że AI robią coś o wybranej przez ciebie porze, na przykład podsumowanie każdego ranka.
+Otwórz menu i dotknij Zaplanowane zadania. W formularzu podajesz, co zrobić, kiedy, jak często i kto to zrobi: cały stół czy jedna AI. Później możesz to zmienić, wyłączyć, uruchomić od razu albo usunąć.
+Na Androidzie CollabRater pracuje mniej więcej o wybranej porze, nawet gdy jest zamknięty, i wysyła ci powiadomienie. Na innych urządzeniach aplikacja musi być otwarta. Jeśli była zamknięta, zrobi to, gdy ją otworzysz. Odpowiedź jest w nowym czacie.
+Nie wszystkie aplikacje działają tak samo. Jedne pracują dalej w tle, a inne zatrzymują się, gdy tylko je zamkniesz. Zależy to też od urządzenia.
+Możesz to sprawdzić w ustawieniach telefonu: Aplikacje, a potem CollabRater. Zużycie baterii nie może być ograniczone, a powiadomienia muszą być dozwolone. Telefon musi być włączony i mieć internet. Jeśli twoje klucze są zablokowane hasłem, praca czeka, aż otworzysz aplikację.
 ## Finanse osobiste
 Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.
 ## Dodaj dowolną AI
@@ -124,9 +128,11 @@ Dodatkowe rundy między AI decydują, jak długo AI dyskutują, zanim dostaniesz
 
 # Twoje własne klucze
 ## Czym jest klucz
+CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.
 CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy.
 Z kluczem ta AI może usiąść przy twoim stole. Możesz zadawać jej pytania, rozmawiać z nią na głos i pozwolić, by razem z innymi pisała i sprawdzała twoją pracę. Klucz jest twój. Twoje pytania trafiają prosto do tej firmy AI, a CollabRater nic nie dolicza do jej ceny.
 Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła.
+CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.
 ## Dodawanie klucza
 1. Otwórz Ustawienia, a potem Dodaj klucz.
 2. Znajdź AI, którą chcesz, i dotknij przycisku otwierającego jej stronę kluczy.
@@ -211,9 +217,13 @@ Twoje czaty są na liście w menu po lewej. Aby znaleźć czat, dotknij lupy obo
 ## Zapisywanie czatu jako Word lub PDF
 Dotknij trzech kropek obok czatu, a potem Zapisz jako Word lub Zapisz jako PDF.
 Kopiuj cały czat: wybierz tylko tekst i źródła, tylko obrazy albo wszystko. Wszystko zapisuje się jako jeden plik ZIP w pobranych plikach, razem z obrazami, plikami i gotową pracą. Aplikacja najpierw pokazuje, ile miejsca to zajmie. Prywatne rozmowy nie są dołączane.
-## Galeria
-Otwórz menu, dotknij Więcej, a potem Galeria. Są tam obrazy dodane przez ciebie i stworzone przez AI, ze wszystkich twoich czatów. Pod obrazem dotknij Kopiuj, aby wkleić go gdzie indziej, albo Zapisz, aby trafił do pobranych plików. Jeśli urządzenie nie potrafi kopiować obrazów, aplikacja zapisze obraz.
-Galeria mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu.
+## Biblioteka
+CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
+Biblioteka sama przechowuje twoje obrazy, dokumenty i pliki. Dokumenty i formularze Word pobierasz jako PDF.
+Otwórz menu i dotknij Biblioteka. Są tam obrazy dodane przez ciebie i stworzone przez AI, ze wszystkich twoich czatów. Pod obrazem dotknij Kopiuj, aby wkleić go gdzie indziej, albo Zapisz, aby trafił do pobranych plików. Jeśli urządzenie nie potrafi kopiować obrazów, aplikacja zapisze obraz.
+Wszystko jest ułożone według roku, miesiąca i dnia. Na górze wybierasz zdjęcia, gotowe prace, pliki albo czaty. Przyciskiem zapisu w danym miesiącu zapisujesz cały miesiąc w jednym pliku, na przykład na osobnym dysku.
+Biblioteka mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu. Trzymaj kopię zapasową na dwóch urządzeniach.
+CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
 ## Gdzie trafiają pobrane pliki
 Pobrane pliki trafiają do folderu CollabRater w folderze pobranych plików na twoim urządzeniu. Aplikacja sama tworzy foldery:
 Pictures zawiera Created, czyli obrazy utworzone przez AI, i Added, czyli twoje własne. Documents zawiera pliki Word, PDF i tekst. Audio, Video i Backups zawierają resztę.
@@ -316,7 +326,7 @@ Jeśli nic nie zrobisz, zamknie się. Twoja praca zawsze zostaje zachowana i nic
 Dotykanie, przewijanie lub pisanie zaczyna 30 sekund od nowa. Okno otwarte przez ciebie nigdy nie zamyka się samo. Aby zmienić czas, otwórz Ustawienia i znajdź Zarządzanie oknami. Możesz wybrać od 10 sekund do 30 minut.
 ## Źródła
 Źródła to dodane przez ciebie pliki i to, co AI mają zapamiętać na twoją prośbę. Na ekranach większych niż 8 cali są wymienione pod gotowymi pracami. Gdy gotowych prac jest więcej niż pięć, ustępują im miejsca. Na każdym urządzeniu wszystkie są pod przyciskiem plus.
-Nad gotowymi pracami cztery przyciski otwierają: Źródła, Ostatnie czaty, Galeria i Wspólny plan.
+Nad gotowymi pracami cztery przyciski otwierają: Źródła, Ostatnie czaty, Biblioteka i Wspólny plan.
 ## Narzędzia
 Narzędzia kładziesz na tablicy, gdy ich potrzebujesz. Otwórz menu i dotknij Narzędzia. Dotknij jednego, aby umieścić je na tablicy, i dotknij jego X, aby je zdjąć.
 Na liście są edytor tekstu, mikser, edytor dźwięku, edytor wideo oraz przyciski do rozmów wideo przez Google Meet, Microsoft Teams i Zoom.

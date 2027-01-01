@@ -655,7 +655,7 @@
 602|Her şey tek dosyada: metin, kaynaklar, resimler ve dosyalar
 603|Yalnızca metin ve kaynaklar, başka yere yapıştırmak için
 604|Her şeyi içeren dosya bu cihazda yaklaşık {size} yer kaplar.
-605|Galeri
+605|Kitaplık
 606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
 607|Yalnızca resimler ve diyagramlar, dosya olarak
 608|Resim kopyalandı. Şimdi yapıştırabilirsin.
@@ -666,7 +666,7 @@
 675|Bir kez
 676|Her gün
 677|Her hafta
-678|Uygulama açıksa CollabRater bunu o saatte yapar. Kapalıysa bir sonraki açışında yapar. Yanıt yeni bir sohbette olur.
+678|Android’de CollabRater, kapalı olsa bile aşağı yukarı seçtiğin saatte çalışır ve sana bildirim gönderir. Diğer cihazlarda uygulamanın açık olması gerekir. Kapalıysa işi sen açtığında yapar. Yanıt yeni bir sohbettedir.
 679|Kişisel finans
 680|Tutar
 681|Ne için?
@@ -717,4 +717,15 @@
 726|CollabRater en az 3 GB bellek ve en az 2 çekirdekli bir işlemci ister. Bu cihazda daha az var.
 727|Anahtar nasıl alınır: {company} kılavuzu
 728|Erişim anahtarları
-729|Galeri çok şey tutar ve çabuk dolar. Çok sayıda resim cihazını yavaşlatabilir. En iyisi onları başka bir cihazda saklamaktır.
+729|Kitaplık çok şey tutar ve çabuk dolar. Çok sayıda resim cihazını yavaşlatabilir. En iyisi onları başka bir cihazda saklamaktır. İki cihazda yedek bulundur.
+730|Kitaplık resimlerini, belgelerini ve dosyalarını kendiliğinden saklar. Belgeler ve Word formları PDF olarak iner.
+731|Pazartesiden cumaya
+732|Her ay
+733|Kim yapacak?
+734|Şimdi yap
+735|Yanıt hazır
+736|Bu yapılamadı
+737|CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.
+738|CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.
+739|Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.
+740|Kendi bulut depolaman

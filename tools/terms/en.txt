@@ -8,6 +8,7 @@ You may not use CollabRater to threaten anyone, or to plan or cause harm. You ma
 ## Plans and price
 The free plan gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no weekly time limit. The full price shows before you pay. It renews every month until you cancel.
 ## Your own keys and what the AIs cost
+CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use. CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 Keys come from the AI companies, not from us. Your key is an agreement between you and that company. You choose the AI companies and you pay them directly, under their prices and rules. CollabRater does not sell AI, does not set those prices, and does not track or pay those charges. Prices can change at any time.
 ## Teams of bots
 Bots run only on your own key, your own plan credits or your own computer. More bots mean more use. Set a spending limit with each AI company before you start a team.
@@ -52,6 +53,8 @@ If you speak instead of typing, your voice is turned into text. On Android and L
 A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B².
 ## Read my email
 Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox. With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.
+## Cookies
+We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.
 ## Cloud storage
 If you save a backup to a cloud service, that company runs the storage under its own terms and prices. The file is locked with your password before it leaves the app.
 ## Your choices

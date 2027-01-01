@@ -32,6 +32,7 @@
 "freeHours": "10 horas a la semana",
 "freeMessages": "20 mensajes al día",
 "haveAccount": "Ya tengo una cuenta",
+"help": "Ayuda",
 "helpAdd": [
 "Añadir una clave",
 "1. Abre Ajustes y luego Añadir clave.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Qué es una clave",
+"CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.",
 "CollabRater no puede funcionar sin una clave. Una clave es un código largo de una empresa de IA, y conecta CollabRater con la IA de esa empresa. Una suscripción como ChatGPT Plus no incluye una clave. Las claves se crean aparte, en la página de claves de la empresa.",
 "Con una clave, esa IA puede sentarse a tu mesa. Puedes hacerle preguntas, hablar con ella en voz alta y dejar que escriba y revise tu trabajo con las demás. La clave es tuya. Tus preguntas van directamente a esa empresa de IA, y CollabRater no añade nada a su precio.",
-"Creas una clave una sola vez por empresa, no por cada pregunta. Se guarda bloqueada en tu dispositivo y nunca llega a CollabRater. Si quieres dejarlo, borra la clave en el sitio web de la empresa. Entonces deja de funcionar en todas partes. No es la «passkey» que usan los teléfonos para entrar sin contraseña."
+"Creas una clave una sola vez por empresa, no por cada pregunta. Se guarda bloqueada en tu dispositivo y nunca llega a CollabRater. Si quieres dejarlo, borra la clave en el sitio web de la empresa. Entonces deja de funcionar en todas partes. No es la «passkey» que usan los teléfonos para entrar sin contraseña.",
+"CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas."
 ],
 "helpWhere": [
 "Dónde conseguir cada clave",
@@ -74,6 +77,7 @@
 "manage": "Cancelar, cambiar la tarjeta o ver los recibos",
 "month": "Mes",
 "next": "Continuar",
+"noCookies": "No usamos cookies. El sitio web solo recuerda tu idioma y tu inicio de sesión, en tu propio navegador. No guardamos tus chats, fotos ni archivos. Solo conservamos lo que tu cuenta necesita, como tu correo electrónico. Si pagas, la empresa de pagos guarda los datos de tu tarjeta, no nosotros.",
 "noMessageCap": "Sin tope de 20 mensajes al día",
 "noTimeLimit": "Sin límite de tiempo",
 "noticeTitle": "Antes de empezar",
@@ -83,6 +87,7 @@
 "passKeys": "Claves de acceso",
 "payFailed": "El pago no se completó. Inténtalo de nuevo en un momento.",
 "payFor": "CollabRater da a tus IA un solo espacio para trabajar juntas. Ven las respuestas de las demás, cada una habla por sí misma, y los cambios que apruebas entran en un plan compartido.",
+"payKeys": "CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.",
 "payWaiting": "El pago todavía se está confirmando. El plan de pago se abre en cuanto llegue.",
 "planPaid": "Plan: de pago. Sin límite de tiempo ni tope de 20 mensajes al día.",
 "plansTitle": "Planes",

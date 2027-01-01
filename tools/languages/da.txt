@@ -659,7 +659,7 @@
 602|Alt i én fil: tekst, kilder, billeder og filer
 603|Kun tekst og kilder, til at sætte ind et andet sted
 604|Filen med det hele fylder cirka {size} på denne enhed.
-605|Galleri
+605|Bibliotek
 606|Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.
 607|Kun billeder og diagrammer, som filer
 608|Billedet er kopieret. Du kan sætte det ind nu.
@@ -670,7 +670,7 @@
 675|Én gang
 676|Hver dag
 677|Hver uge
-678|CollabRater gør det på det tidspunkt, hvis appen er åben. Er den lukket, sker det, næste gang du åbner den. Svaret står i en ny chat.
+678|På Android arbejder CollabRater omkring det valgte tidspunkt, også når appen er lukket, og sender dig en besked. På andre enheder skal appen være åben. Var den lukket, gør den arbejdet, når du åbner den. Svaret er i en ny chat.
 679|Privatøkonomi
 680|Beløb
 681|Hvad er det til?
@@ -721,4 +721,15 @@
 726|CollabRater kræver mindst 3 GB hukommelse og en processor med mindst 2 kerner. Denne enhed har mindre.
 727|Sådan får du nøglen: vejledning fra {company}
 728|Adgangsnøgler
-729|Galleriet rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed.
+729|Biblioteket rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed. Hav en sikkerhedskopi på to enheder.
+730|Biblioteket gemmer selv dine billeder, dokumenter og filer. Dokumenter og Word-formularer hentes som PDF.
+731|Mandag til fredag
+732|Hver måned
+733|Hvem gør det?
+734|Gør det nu
+735|Svaret er klar
+736|Det lykkedes ikke
+737|CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.
+738|CollabRater betaler ikke for din cloudlagring. Du vælger den selv, og koster den noget, betaler du det firma.
+739|Vi bruger ikke cookies. Hjemmesiden husker kun dit sprog og din login, i din egen browser. Vi gemmer ikke dine chats, billeder eller filer. Vi beholder kun det, din konto har brug for, for eksempel din e-mailadresse. Hvis du betaler, er det betalingsfirmaet, der har dine kortoplysninger, ikke os.
+740|Din egen cloudlagring

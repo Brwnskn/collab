@@ -8,6 +8,7 @@ Du får inte använda CollabRater för att hota någon, eller för att planera e
 ## Abonnemang och pris
 Gratisabonnemanget ger 10 timmar aktiv tid i veckan. Oanvänd tid förs inte över, och timmarna börjar om på måndag. Betalabonnemanget har ingen tidsgräns per vecka. Hela priset visas innan du betalar. Det förnyas varje månad tills du säger upp det.
 ## Dina egna nycklar och vad AI:erna kostar
+CollabRater betalar inte dina åtkomstnycklar. Du får dem från AI-företagen och betalar dem för det du använder. CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.
 Nycklarna kommer från AI-företagen, inte från oss. Din nyckel är ett avtal mellan dig och det företaget. Du väljer AI-företagen och betalar dem direkt, enligt deras priser och regler. CollabRater säljer inte AI, bestämmer inte de priserna och varken följer eller betalar de avgifterna. Priserna kan ändras när som helst.
 ## Team av botar
 Botar körs bara på din egen nyckel, på krediterna i ditt eget abonnemang eller på din egen dator. Fler botar innebär mer användning. Sätt en utgiftsgräns hos varje AI-företag innan du startar ett team.
@@ -52,6 +53,8 @@ Om du talar i stället för att skriva görs din röst om till text. På Android
 Ett videosamtal sker i tjänsten du väljer, till exempel Google Meet, Microsoft Teams eller Zoom. Det företaget tar emot samtalet och följer sin egen integritetspolicy. Samtalet går aldrig genom B².
 ## Läs min e-post
 Din enhet pratar direkt med ditt e-postföretag, och B² ser inget av det. Lösenordet stannar låst på den här enheten och finns inte i någon säkerhetskopia. AI:erna ser ett mejl bara när du lägger till det i ett meddelande. Att läsa här ändrar inget i din brevlåda. Med Microsoft loggar du in på Microsofts egen sida, och CollabRater ser aldrig ditt lösenord.
+## Cookies
+Vi använder inga cookies. Webbplatsen minns bara ditt språk och din inloggning, i din egen webbläsare. Vi sparar inte dina chattar, foton eller filer. Vi behåller bara det ditt konto behöver, till exempel din e-postadress. Om du betalar har betalföretaget dina kortuppgifter, inte vi.
 ## Molnlagring
 Om du sparar en säkerhetskopia i en molntjänst sköter det företaget lagringen enligt sina egna villkor och priser. Filen låses med ditt lösenord innan den lämnar appen.
 ## Dina val

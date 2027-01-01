@@ -8,6 +8,7 @@ CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için k
 ## Planlar ve fiyat
 Ücretsiz plan haftada 10 saat etkin süre verir. Kullanılmayan süre aktarılmaz, saatler pazartesi yeniden başlar. Ücretli planda haftalık süre sınırı yoktur. Tam fiyat, ödemeden önce gösterilir. Plan, sen iptal edene kadar her ay yenilenir.
 ## Kendi anahtarların ve yapay zekânın maliyeti
+CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin. CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.
 Anahtarlar bizden değil, yapay zekâ şirketlerinden gelir. Anahtarın, seninle o şirket arasındaki bir anlaşmadır. Yapay zekâ şirketlerini sen seçer ve onlara kendi fiyatları ve kurallarıyla doğrudan ödersin. CollabRater yapay zekâ satmaz, bu fiyatları belirlemez, bu ücretleri izlemez ve ödemez. Fiyatlar her an değişebilir.
 ## Bot ekipleri
 Botlar yalnızca kendi anahtarınla, kendi planının kredileriyle veya kendi bilgisayarında çalışır. Daha fazla bot daha fazla kullanır. Bir ekibi başlatmadan önce her yapay zekâ şirketinde bir harcama sınırı belirle.
@@ -52,6 +53,8 @@ Yazmak yerine konuşursan sesin metne dönüştürülür. Android ve Linux’ta 
 Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez.
 ## E-postalarımı oku
 Cihazın doğrudan e-posta şirketinle konuşur ve B² bunun hiçbirini görmez. Parola bu cihazda kilitli kalır ve yedekte yer almaz. Yapay zekâlar bir e-postayı yalnızca sen onu bir mesaja eklediğinde görür. Burada okumak posta kutunda hiçbir şeyi değiştirmez. Microsoft’ta, Microsoft’un kendi sayfasında oturum açarsın ve CollabRater parolanı hiçbir zaman görmez.
+## Çerezler
+Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.
 ## Bulut depolama
 Yedeği bir bulut hizmetine kaydedersen depolamayı kendi koşulları ve fiyatlarıyla o şirket yürütür. Dosya, uygulamadan çıkmadan önce parolanla kilitlenir.
 ## Seçeneklerin

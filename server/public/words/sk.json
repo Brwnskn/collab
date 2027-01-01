@@ -32,6 +32,7 @@
 "freeHours": "10 hodín týždenne",
 "freeMessages": "20 správ denne",
 "haveAccount": "Účet už mám",
+"help": "Pomoc",
 "helpAdd": [
 "Pridanie kľúča",
 "1. Otvor Nastavenia a potom Pridať kľúč.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Čo je kľúč",
+"CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ.",
 "CollabRater bez kľúča nefunguje. Kľúč je dlhý kód od firmy, ktorá prevádzkuje AI, a spája CollabRater s AI tej firmy. Predplatné ako ChatGPT Plus kľúč nezahŕňa. Kľúče sa vytvárajú osobitne, na stránke kľúčov danej firmy.",
 "S kľúčom si táto AI môže sadnúť k tvojmu stolu. Môžeš sa jej pýtať, hovoriť s ňou nahlas a nechať ju s ostatnými písať a kontrolovať tvoju prácu. Kľúč je tvoj. Tvoje otázky idú priamo tej AI firme a CollabRater k jej cene nič nepridáva.",
-"Kľúč vytvoríš raz pre každú firmu, nie pre každú otázku. Je zamknutý v tvojom zariadení a nikdy sa nedostane ku CollabRater. Ak chceš prestať, zmaž kľúč na webe firmy. Potom už nikde nefunguje. Nie je to passkey, ktorým sa na telefóne prihlasuje bez hesla."
+"Kľúč vytvoríš raz pre každú firmu, nie pre každú otázku. Je zamknutý v tvojom zariadení a nikdy sa nedostane ku CollabRater. Ak chceš prestať, zmaž kľúč na webe firmy. Potom už nikde nefunguje. Nie je to passkey, ktorým sa na telefóne prihlasuje bez hesla.",
+"CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ."
 ],
 "helpWhere": [
 "Kde získaš jednotlivé kľúče",
@@ -74,6 +77,7 @@
 "manage": "Zrušiť, zmeniť kartu alebo zobraziť účtenky",
 "month": "Mesiac",
 "next": "Pokračovať",
+"noCookies": "Nepoužívame cookies. Web si pamätá len tvoj jazyk a prihlásenie, v tvojom vlastnom prehliadači. Neukladáme tvoje čety, fotky ani súbory. Uchovávame len to, čo potrebuje tvoj účet, napríklad e-mailovú adresu. Keď platíš, údaje o karte má platobná spoločnosť, nie my.",
 "noMessageCap": "Bez limitu 20 správ denne",
 "noTimeLimit": "Bez časového limitu",
 "noticeTitle": "Skôr než začneš",
@@ -83,6 +87,7 @@
 "passKeys": "Prístupové kľúče",
 "payFailed": "Platba neprešla. Skús to o chvíľu znova.",
 "payFor": "CollabRater dáva tvojim AI jeden spoločný priestor na prácu. Vidia odpovede ostatných, každá hovorí sama za seba a zmeny, ktoré schváliš, idú do jedného spoločného plánu.",
+"payKeys": "CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ.",
 "payWaiting": "Platba sa ešte potvrdzuje. Platený plán sa otvorí hneď, ako príde.",
 "planPaid": "Program: platený. Bez časového limitu, bez limitu 20 správ denne.",
 "plansTitle": "Programy",

@@ -2,12 +2,14 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:isolate';
 import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
 
+import 'models.dart' show Attachment, FileBytes;
 import 'store.dart';
 
-/// Keeps chats, documents and settings in one locked file on this device.
+/// Keeps chats, documents and settings in one locked file on this device. Photos, videos and files are on the [Shelf] beside it.
 /// The key to it stays in the system's own protected storage.
 class Vault {
   Vault(this._first, this._store) : _file = _first;
@@ -49,6 +51,15 @@ class Vault {
   }
   Future<void> _saving = Future.value();
 
+  Shelf? _shelf;
+
+  /// Where the photos, videos and files of the open person are. Null in tests that write nothing.
+  Shelf? get shelf {
+    final home = _file?.path;
+    if (home == null) return null;
+    return _shelf?.home == home ? _shelf : _shelf = Shelf(home, () => _key(create: false));
+  }
+
   static List<int> _bytes(int n) {
     final random = Random.secure();
     return List.generate(n, (_) => random.nextInt(256));
@@ -87,17 +98,30 @@ class Vault {
 
   /// Saves one at a time, and swaps files at the end so a crash cannot leave half a file.
   Future<void> save(Map<String, dynamic> data) {
-    final text = jsonEncode(data);
+    // Carl, Jan 1, 2027: photos and files are kept apart from the chats. So a small change never writes them all again.
+    final files = <Attachment>[];
+    final text = jsonEncode(data, toEncodable: (o) {
+      if (o is! FileBytes || _file == null) return (o as dynamic).toJson();
+      files.add(o.file);
+      return '';
+    });
     return _saving = _saving.catchError((_) {}).then((_) async {
       final file = _file;
       if (file == null) return;
       if (_shut) throw const StoreShut();
       await file.parent.create(recursive: true);
       final key = await _key(create: true);
+      final shelf = this.shelf!;
+      // The photos and files first. If there is no room for one, the chats stay as they were, with everything still in them.
+      for (final f in files) {
+        await shelf.keep(f, key);
+      }
       final locked = await _lockAway(text, key);
       final next = File('${file.path}.new');
       await next.writeAsBytes(locked, flush: true);
       await next.rename(file.path);
+      // Only now is it sure that nothing needs the rest any more.
+      await shelf.clear({for (final f in files) f.id});
     });
   }
 
@@ -110,7 +134,10 @@ class Vault {
   Future<void> setAside() async {
     final file = _file;
     if (file != null && await file.exists()) {
-      await file.rename('${file.path}.unreadable-${DateTime.now().millisecondsSinceEpoch}');
+      final to = '${file.path}.unreadable-${DateTime.now().millisecondsSinceEpoch}';
+      // The photos and files go along. Otherwise the next save would take them for leftovers.
+      await shelf?.setAside(to);
+      await file.rename(to);
     }
   }
 
@@ -161,4 +188,85 @@ class Vault {
         final data = base64Decode(j['data'] as String), salt = j['salt'] as String?;
         return jsonDecode(_whole(salt == null ? data : await _open(data, await _fromPassword(password, base64Decode(salt)))));
       });
+}
+
+/// Photos, videos and files, each locked in a file of its own, in a folder for each kind.
+class Shelf {
+  Shelf(this.home, this._key);
+
+  /// The file with the chats. The folders stand beside it and begin with its name.
+  final String home;
+  final Future<List<int>> Function() _key;
+  static const kinds = ['photos', 'videos', 'files'];
+  static String kindOf(Attachment f) => f.mime.startsWith('image/') ? 'photos' : f.mime.startsWith('video/') ? 'videos' : 'files';
+
+  Directory _folder(String kind) => Directory('$home-$kind');
+
+  /// Where each one is, by its number.
+  Map<String, File>? _all;
+  Future<Map<String, File>> _there() async {
+    if (_all case final all?) return all;
+    final found = <String, File>{};
+    for (final kind in kinds) {
+      final folder = _folder(kind);
+      if (!await folder.exists()) continue;
+      await for (final f in folder.list()) {
+        if (f is File) found[f.uri.pathSegments.last] = f;
+      }
+    }
+    return _all = found;
+  }
+
+  /// Puts a file here once. After that, only its number is saved with the chats.
+  Future<void> keep(Attachment f, List<int> key) async {
+    final all = await _there();
+    if (!all.containsKey(f.id)) {
+      final bytes = f.here;
+      // It was lost before, for example when somebody emptied the folder. There is nothing to write.
+      if (bytes == null || bytes.isEmpty) return;
+      final folder = await _folder(kindOf(f)).create(recursive: true);
+      final file = File('${folder.path}${Platform.pathSeparator}${f.id}'), next = File('${file.path}.new');
+      await next.writeAsBytes(await _lockBytes(bytes, key), flush: true);
+      await next.rename(file.path);
+      all[f.id] = file;
+    }
+    f.keptBy(read);
+  }
+
+  /// The contents again, or nothing when they are gone or damaged. One lost photo never closes the chats.
+  Future<Uint8List> read(String id) async {
+    try {
+      final file = (await _there())[id];
+      if (file == null) return Uint8List(0);
+      return await _openBytes(await file.readAsBytes(), await _key());
+    } catch (_) {
+      return Uint8List(0);
+    }
+  }
+
+  // On their own, so nothing but these values travels along.
+  static Future<List<int>> _lockBytes(Uint8List bytes, List<int> key) => Isolate.run(() => Vault._lock(bytes, SecretKey(key)));
+  static Future<Uint8List> _openBytes(List<int> locked, List<int> key) =>
+      Isolate.run(() async => Uint8List.fromList(await Vault._open(locked, SecretKey(key))));
+
+  /// Takes away what no chat and no project has any more.
+  Future<void> clear(Set<String> used) async {
+    final all = await _there();
+    for (final id in [...all.keys.where((id) => !used.contains(id))]) {
+      try {
+        await all[id]!.delete();
+        all.remove(id);
+      } catch (_) {
+        // It goes next time.
+      }
+    }
+  }
+
+  Future<void> setAside(String to) async {
+    for (final kind in kinds) {
+      final folder = _folder(kind);
+      if (await folder.exists()) await folder.rename('$to-$kind');
+    }
+    _all = null;
+  }
 }

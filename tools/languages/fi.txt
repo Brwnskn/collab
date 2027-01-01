@@ -659,7 +659,7 @@
 602|Kaikki yhdessä tiedostossa: teksti, lähteet, kuvat ja tiedostot
 603|Vain teksti ja lähteet, muualle liitettäväksi
 604|Kaiken sisältävä tiedosto vie tällä laitteella noin {size}.
-605|Galleria
+605|Kirjasto
 606|Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.
 607|Vain kuvat ja kaaviot tiedostoina
 608|Kuva on kopioitu. Voit nyt liittää sen.
@@ -670,7 +670,7 @@
 675|Kerran
 676|Joka päivä
 677|Joka viikko
-678|CollabRater tekee sen silloin, jos sovellus on auki. Jos se on kiinni, se tehdään, kun avaat sovelluksen seuraavan kerran. Vastaus on uudessa keskustelussa.
+678|Androidilla CollabRater työskentelee suunnilleen valittuun aikaan, vaikka sovellus olisi suljettu, ja lähettää sinulle ilmoituksen. Muilla laitteilla sovelluksen on oltava auki. Jos se oli suljettu, se tekee työn, kun avaat sen. Vastaus on uudessa keskustelussa.
 679|Omat raha-asiat
 680|Summa
 681|Mihin?
@@ -721,4 +721,15 @@
 726|CollabRater tarvitsee vähintään 3 Gt muistia ja vähintään 2-ytimisen suorittimen. Tässä laitteessa on vähemmän.
 727|Näin saat avaimen: ohje, {company}
 728|Pääsyavaimet
-729|Galleriaan mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle.
+729|Kirjastoon mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle. Pidä varmuuskopio kahdella laitteella.
+730|Kirjasto säilyttää kuvasi, asiakirjasi ja tiedostosi itsestään. Asiakirjat ja Word-lomakkeet ladataan PDF-tiedostoina.
+731|Maanantaista perjantaihin
+732|Joka kuukausi
+733|Kuka sen tekee?
+734|Tee nyt
+735|Vastaus on valmis
+736|Tämä ei onnistunut
+737|CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät.
+738|CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.
+739|Emme käytä evästeitä. Sivusto muistaa vain kielesi ja kirjautumisesi, omassa selaimessasi. Emme tallenna keskustelujasi, kuviasi tai tiedostojasi. Säilytämme vain sen, mitä tilisi tarvitsee, kuten sähköpostiosoitteesi. Jos maksat, korttitietosi ovat maksuyrityksellä, eivät meillä.
+740|Oma pilvitallennustilasi

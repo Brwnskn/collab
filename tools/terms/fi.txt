@@ -8,6 +8,7 @@ Et saa käyttää CollabRateria kenenkään uhkailuun, vahingon suunnitteluun ta
 ## Tilaukset ja hinta
 Ilmainen tilaus antaa 10 tuntia aktiivista aikaa viikossa. Käyttämätön aika ei siirry eteenpäin, ja tunnit alkavat alusta maanantaina. Maksullisessa tilauksessa ei ole viikoittaista aikarajaa. Koko hinta näytetään ennen kuin maksat. Tilaus uusiutuu joka kuukausi, kunnes perut sen.
 ## Omat avaimesi ja tekoälyjen hinta
+CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät. CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.
 Avaimet tulevat tekoäly-yrityksiltä, eivät meiltä. Avaimesi on sopimus sinun ja kyseisen yrityksen välillä. Sinä valitset tekoäly-yritykset ja maksat niille suoraan niiden hintojen ja sääntöjen mukaan. CollabRater ei myy tekoälyä, ei päätä näistä hinnoista eikä seuraa tai maksa näitä kuluja. Hinnat voivat muuttua milloin tahansa.
 ## Bottitiimit
 Botit toimivat vain omalla avaimellasi, oman tilauksesi saldolla tai omalla tietokoneellasi. Useampi botti kuluttaa enemmän. Aseta kuluraja jokaisessa tekoäly-yrityksessä ennen kuin käynnistät tiimin.
@@ -52,6 +53,8 @@ Jos puhut kirjoittamisen sijaan, äänesi muutetaan tekstiksi. Androidissa ja Li
 Videopuhelu käydään valitsemassasi palvelussa, kuten Google Meetissä, Microsoft Teamsissa tai Zoomissa. Kyseinen yritys saa puhelun ja noudattaa omia tietosuojasääntöjään. Puhelu ei koskaan kulje B²:n kautta.
 ## Lue sähköpostini
 Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi. Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
+## Evästeet
+Emme käytä evästeitä. Sivusto muistaa vain kielesi ja kirjautumisesi, omassa selaimessasi. Emme tallenna keskustelujasi, kuviasi tai tiedostojasi. Säilytämme vain sen, mitä tilisi tarvitsee, kuten sähköpostiosoitteesi. Jos maksat, korttitietosi ovat maksuyrityksellä, eivät meillä.
 ## Pilvitallennus
 Jos tallennat varmuuskopion pilvipalveluun, tallennustilaa ylläpitää kyseinen yritys omilla ehdoillaan ja hinnoillaan. Tiedosto lukitaan salasanallasi ennen kuin se lähtee sovelluksesta.
 ## Valintasi

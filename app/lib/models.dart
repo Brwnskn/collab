@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'package:crypto/crypto.dart' show sha256;
+
 final _random = Random.secure();
 String newId() => List.generate(16, (_) => _random.nextInt(16).toRadixString(16)).join();
 
@@ -31,20 +33,109 @@ class Source {
   Json toJson() => {'title': title, 'url': url};
 }
 
+/// The contents of a file on the way to being saved. A backup writes them out in full.
+/// On this device they are kept apart from the chats, and then only the file's number stays with the chat.
+class FileBytes {
+  const FileBytes(this.file);
+  final Attachment file;
+  String toJson() => base64Encode(file.bytes);
+}
+
 class Attachment {
-  Attachment({required this.name, required this.mime, required this.bytes, this.text, this.made = false});
-  factory Attachment.fromJson(Json j) =>
-      Attachment(name: j['name'], mime: j['mime'], bytes: base64Decode(j['bytes']), text: j['text'], made: j['made'] ?? false);
+  Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, String? id})
+      : id = id ?? newId(),
+        _here = bytes;
+  factory Attachment.fromJson(Json j) {
+    final raw = j['bytes'];
+    final bytes = raw is FileBytes ? raw.file.bytes : base64Decode(raw as String? ?? '');
+    final file = Attachment(id: j['id'], name: j['name'], mime: j['mime'], bytes: bytes, text: j['text'], made: j['made'] ?? false);
+    final size = j['size'] as int? ?? 0;
+    if (bytes.isEmpty && file.text == null && size > 0) {
+      file
+        .._here = null
+        .._size = size
+        .._mark = j['mark'] as String?;
+    }
+    return file;
+  }
+
+  /// Its number on the shelf. The contents behind a number never change.
+  final String id;
   final String name;
   final String mime;
-  final Uint8List bytes;
 
   /// The words inside, for files the app can read by itself.
   final String? text;
 
   /// True for a picture an AI made.
   final bool made;
-  Json toJson() => {if (made) 'made': true, 'name': name, 'mime': mime, 'bytes': text == null ? base64Encode(bytes) : '', 'text': text};
+
+  // Photos, videos and files are kept on the device, each in a file of its own. They are in the memory only while somebody needs them.
+  Uint8List? _here;
+  Future<Uint8List> Function(String id)? _read;
+  int _size = 0, _users = 0;
+  String? _mark;
+
+  /// The contents, or null when they are not in the memory now.
+  Uint8List? get here => _here;
+
+  /// The contents. Ask for them with [load], or inside [open]. Anywhere else they may not be in the memory.
+  Uint8List get bytes => _here ?? (throw StateError('$name is not in the memory'));
+
+  int get size => _here?.length ?? _size;
+
+  /// A fingerprint of the contents.
+  String get mark => _mark ?? (_here == null ? '' : sha256.convert(bytes).toString());
+
+  Future<Uint8List> load() async => _here ?? await _read?.call(id) ?? Uint8List(0);
+
+  /// Keeps the contents in the memory until [letGo].
+  Future<void> hold() async {
+    _users++;
+    final bytes = await load();
+    _here ??= bytes;
+  }
+
+  void letGo() {
+    if (_users > 0) _users--;
+    if (_users == 0 && _read != null) _here = null;
+  }
+
+  /// From now on the contents are on the device, and [read] brings them back.
+  void keptBy(Future<Uint8List> Function(String id) read) {
+    if (_here case final bytes? when _read == null) {
+      _size = bytes.length;
+      _mark = sha256.convert(bytes).toString();
+    }
+    _read = read;
+    if (_users == 0) _here = null;
+  }
+
+  /// Does something with the contents of these files. Afterwards they leave the memory again.
+  static Future<R> open<R>(Iterable<Attachment> files, Future<R> Function() act) async {
+    final held = <Attachment>[];
+    try {
+      for (final f in Set<Attachment>.identity()..addAll(files)) {
+        held.add(f);
+        await f.hold();
+      }
+      return await act();
+    } finally {
+      for (final f in held) {
+        f.letGo();
+      }
+    }
+  }
+
+  Json toJson() => {
+        'id': id,
+        if (made) 'made': true,
+        'name': name,
+        'mime': mime,
+        'bytes': text == null && size > 0 ? FileBytes(this) : '',
+        if (text == null && size > 0) ...{'size': size, 'mark': mark},
+        'text': text,
+      };
 }
 
 class Message {
@@ -351,24 +442,71 @@ class Doc {
 
 /// Something the AIs do at a set time.
 class Scheduled {
-  Scheduled({required this.text, required this.at, this.every = '', String? id}) : id = id ?? newId();
-  factory Scheduled.fromJson(Json j) => Scheduled(id: j['id'], text: j['text'], at: DateTime.parse(j['at']), every: j['every'] ?? '');
+  Scheduled({required this.text, required this.at, this.every = '', this.ai = '', this.on = true, int? day, String? id})
+      : id = id ?? newId(),
+        day = day ?? at.day;
+  factory Scheduled.fromJson(Json j) => Scheduled(
+      id: j['id'], text: j['text'], at: DateTime.parse(j['at']), every: j['every'] ?? '', ai: j['ai'] ?? '', on: j['on'] ?? true, day: j['day'])
+    ..tries = j['tries'] ?? 0
+    ..last = j['last'] == null ? null : DateTime.parse(j['last'])
+    ..ok = j['ok'] ?? true
+    ..chat = j['chat'];
   final String id;
-  final String text;
+  String text;
   DateTime at;
 
-  /// '' for once, 'day' or 'week'.
-  final String every;
-  Json toJson() => {'id': id, 'text': text, 'at': at.toIso8601String(), 'every': every};
+  /// '' for once, 'day', 'workday', 'week' or 'month'.
+  String every;
+
+  /// The AI that does it, or nothing for everyone at the table.
+  String ai;
+
+  /// False while the user has switched it off.
+  bool on;
+
+  /// The day of the month it began on, so the 31st comes back after a short month.
+  int day;
+
+  /// How often it was started without coming to an end, for example because the phone was switched off.
+  int tries = 0;
+
+  /// When it was done last, whether that worked, and the chat with the answer.
+  DateTime? last;
+  bool ok = true;
+  String? chat;
+
+  Json toJson() => {
+        'id': id,
+        'text': text,
+        'at': at.toIso8601String(),
+        'every': every,
+        if (ai.isNotEmpty) 'ai': ai,
+        if (!on) 'on': false,
+        'day': day,
+        if (tries > 0) 'tries': tries,
+        if (last != null) ...{'last': last!.toIso8601String(), 'ok': ok, 'chat': chat},
+      };
+
+  /// True when its time has come. One that was cut off is tried once more, and never again and again.
+  bool isDue(DateTime now) => on && (every.isEmpty ? tries < 2 && !at.isAfter(now) : tries == 1 || !at.isAfter(now));
 
   /// The next time after [now], at the same hour, or null when it was for once.
   DateTime? after(DateTime now) {
     if (every.isEmpty) return null;
     var next = at;
     while (!next.isAfter(now)) {
-      next = DateTime(next.year, next.month, next.day + (every == 'day' ? 1 : 7), next.hour, next.minute);
+      next = switch (every) {
+        'month' => _month(next),
+        'workday' => DateTime(next.year, next.month, next.day + (next.weekday >= DateTime.friday ? 8 - next.weekday : 1), next.hour, next.minute),
+        _ => DateTime(next.year, next.month, next.day + (every == 'day' ? 1 : 7), next.hour, next.minute),
+      };
     }
     return next;
+  }
+
+  DateTime _month(DateTime from) {
+    final last = DateTime(from.year, from.month + 2, 0).day;
+    return DateTime(from.year, from.month + 1, min(day, last), from.hour, from.minute);
   }
 }
 

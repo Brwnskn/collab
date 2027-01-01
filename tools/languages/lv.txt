@@ -659,7 +659,7 @@
 602|Viss vienā failā: teksts, avoti, attēli un faili
 603|Tikai teksts un avoti, ielīmēšanai citur
 604|Fails ar visu šajā ierīcē aizņem apmēram {size}.
-605|Galerija
+605|Bibliotēka
 606|Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.
 607|Tikai attēli un diagrammas, kā faili
 608|Attēls ir nokopēts. Tagad vari to ielīmēt.
@@ -670,7 +670,7 @@
 675|Vienreiz
 676|Katru dienu
 677|Katru nedēļu
-678|CollabRater to izdara šajā laikā, ja lietotne ir atvērta. Ja tā ir aizvērta, tas notiek nākamajā atvēršanas reizē. Atbilde ir jaunā čatā.
+678|Android ierīcēs CollabRater strādā aptuveni izvēlētajā laikā, arī kad lietotne ir aizvērta, un nosūta tev paziņojumu. Citās ierīcēs lietotnei jābūt atvērtai. Ja tā bija aizvērta, tā paveic darbu, kad to atver. Atbilde ir jaunā čatā.
 679|Personīgās finanses
 680|Summa
 681|Kam?
@@ -721,4 +721,15 @@
 726|CollabRater vajag vismaz 3 GB atmiņas un procesoru ar vismaz 2 kodoliem. Šajā ierīcē ir mazāk.
 727|Kā iegūt atslēgu: {company} ceļvedis
 728|Piekļuves atslēgas
-729|Galerijā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē.
+729|Bibliotēkā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē. Glabā rezerves kopiju divās ierīcēs.
+730|Bibliotēka pati glabā tavus attēlus, dokumentus un failus. Dokumenti un Word veidlapas tiek lejupielādētas kā PDF.
+731|No pirmdienas līdz piektdienai
+732|Katru mēnesi
+733|Kas to dara?
+734|Darīt tagad
+735|Atbilde ir gatava
+736|To neizdevās izdarīt
+737|CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.
+738|CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
+739|Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.
+740|Tava mākoņkrātuve

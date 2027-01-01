@@ -8,6 +8,7 @@ CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôso
 ## Programy a cena
 Bezplatný program dáva 10 hodín aktívneho času týždenne. Nevyužitý čas sa neprenáša a hodiny sa začínajú znova v pondelok. Platený program nemá týždenný časový limit. Celá cena sa ukáže, skôr než zaplatíš. Program sa obnovuje každý mesiac, kým ho nezrušíš.
 ## Tvoje vlastné kľúče a koľko stoja AI
+CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ. CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
 Kľúče pochádzajú od firiem, ktoré AI prevádzkujú, nie od nás. Tvoj kľúč je dohoda medzi tebou a tou firmou. Firmy si vyberáš a platíš im priamo podľa ich cien a pravidiel. CollabRater AI nepredáva, tieto ceny neurčuje a tieto poplatky nesleduje ani neplatí. Ceny sa môžu kedykoľvek zmeniť.
 ## Tímy botov
 Boti bežia iba na tvojom vlastnom kľúči, na kredite z tvojho vlastného programu alebo na tvojom vlastnom počítači. Viac botov znamená väčšiu spotrebu. Skôr než spustíš tím, nastav si v každej firme s AI limit výdavkov.
@@ -52,6 +53,8 @@ Ak hovoríš namiesto písania, tvoj hlas sa zmení na text. V Androide a Linuxe
 Videohovor prebieha v službe, ktorú si vyberieš, napríklad Google Meet, Microsoft Teams alebo Zoom. Hovor prijíma tá firma a riadi sa vlastnými zásadami ochrany súkromia. Hovor nikdy nejde cez B².
 ## Čítať moje e-maily
 Tvoje zariadenie hovorí priamo s tvojou e-mailovou spoločnosťou a B² z toho nič nevidí. Heslo zostáva zamknuté v tomto zariadení a nie je v zálohe. AI vidia e-mail, len keď ho pridáš k správe. Čítanie tu v tvojej schránke nič nezmení. Pri Microsofte sa prihlasuješ na jeho vlastnej stránke a CollabRater tvoje heslo nikdy nevidí.
+## Cookies
+Nepoužívame cookies. Web si pamätá len tvoj jazyk a prihlásenie, v tvojom vlastnom prehliadači. Neukladáme tvoje čety, fotky ani súbory. Uchovávame len to, čo potrebuje tvoj účet, napríklad e-mailovú adresu. Keď platíš, údaje o karte má platobná spoločnosť, nie my.
 ## Cloudové úložisko
 Ak uložíš zálohu do cloudovej služby, úložisko prevádzkuje tá firma podľa svojich vlastných podmienok a cien. Súbor sa zamkne tvojím heslom skôr, než opustí aplikáciu.
 ## Tvoje možnosti

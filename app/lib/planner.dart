@@ -1,6 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' show DateFormat, NumberFormat;
 
+import 'ai.dart' show aiById;
+import 'device.dart' show askNotices;
 import 'models.dart';
 import 'ui.dart';
 import 'workspace.dart';
@@ -21,7 +25,11 @@ class _ScheduledPanel extends StatefulWidget {
 class _ScheduledPanelState extends State<_ScheduledPanel> {
   final _what = TextEditingController();
   late DateTime _at = widget.w.today.add(const Duration(hours: 1));
-  String _every = '';
+  String _every = '', _ai = '';
+
+  /// The one that is being changed, or nothing while a new one is written.
+  Scheduled? _old;
+  Workspace get w => widget.w;
 
   @override
   void dispose() {
@@ -30,7 +38,7 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
   }
 
   Future<void> _pick() async {
-    final today = widget.w.today;
+    final today = w.today;
     final day = await showDatePicker(context: context, initialDate: _at.isBefore(today) ? today : _at, firstDate: DateTime(today.year, today.month, today.day), lastDate: DateTime(today.year + 2));
     if (day == null || !mounted) return;
     final time = await showTimePicker(context: context, initialTime: TimeOfDay.fromDateTime(_at));
@@ -38,42 +46,122 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
     setState(() => _at = DateTime(day.year, day.month, day.day, time.hour, time.minute));
   }
 
+  void _change(Scheduled x) => setState(() {
+        _old = x;
+        _what.text = x.text;
+        _at = x.at;
+        _every = x.every;
+        _ai = x.ai;
+      });
+
+  void _keep() {
+    final words = _what.text.trim();
+    if (_old case final x? when w.scheduled.contains(x)) {
+      x
+        ..text = words
+        ..at = _at
+        ..day = _at.day
+        ..every = _every
+        ..ai = _ai
+        ..tries = 0;
+      w.schedule(x);
+    } else {
+      w.schedule(Scheduled(text: words, at: _at, every: _every, ai: _ai));
+    }
+    unawaited(askNotices());
+    setState(() {
+      _old = null;
+      _what.clear();
+      _ai = '';
+    });
+  }
+
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: widget.w,
+        listenable: w,
         builder: (context, _) {
           final t = T.of(context);
           final when = DateFormat.yMMMEd(Localizations.localeOf(context).toString()).add_jm();
-          final every = {'': t.schedOnce, 'day': t.schedDaily, 'week': t.schedWeekly};
+          final every = {'': t.schedOnce, 'day': t.schedDaily, 'workday': t.schedWorkdays, 'week': t.schedWeekly, 'month': t.schedMonthly};
+          final ready = {for (final a in [...w.builtIn, ...w.freeKey, ...w.ownKey, ...w.joined]) if (w.usable(a.id) && !w.isGone(a.id)) a.id: a.name};
           return Gap([
             Text(t.schedNote),
-            for (final x in widget.w.scheduled)
-              ListTile(
-                key: Key('scheduled-${x.id}'),
-                contentPadding: EdgeInsets.zero,
-                leading: const Icon(Icons.event_repeat_outlined),
-                title: Text(x.text),
-                subtitle: Text('${when.format(x.at)} · ${every[x.every]}'),
-                trailing: IconButton(tooltip: t.delete, icon: const Icon(Icons.close), onPressed: () => widget.w.unschedule(x)),
-              ),
+            for (final x in w.scheduled) _item(context, t, x, when, every),
             TextField(key: const Key('schedWhat'), controller: _what, minLines: 1, maxLines: 5, decoration: InputDecoration(labelText: t.schedWhat), onChanged: (_) => setState(() {})),
             OutlinedButton.icon(key: const Key('schedWhen'), onPressed: _pick, icon: const Icon(Icons.schedule), label: Text('${t.schedWhen}: ${when.format(_at)}', textAlign: TextAlign.center)),
             Wrap(spacing: 8, runSpacing: 4, children: [
               for (final e in every.entries) ChoiceChip(key: Key('every-${e.key}'), label: Text(e.value), selected: _every == e.key, onSelected: (_) => setState(() => _every = e.key)),
             ]),
-            FilledButton(
-              key: const Key('schedAdd'),
-              onPressed: _what.text.trim().isEmpty
-                  ? null
-                  : () {
-                      widget.w.schedule(Scheduled(text: _what.text.trim(), at: _at, every: _every));
-                      setState(_what.clear);
-                    },
-              child: Text(t.add),
+            DropdownButtonFormField<String>(
+              key: ValueKey('schedWho-${_old?.id}-$_ai'),
+              isExpanded: true,
+              decoration: InputDecoration(labelText: t.schedWho),
+              initialValue: ready.containsKey(_ai) ? _ai : '',
+              items: [
+                DropdownMenuItem(value: '', child: Text(t.roundTable)),
+                for (final a in ready.entries) DropdownMenuItem(value: a.key, child: Text(a.value, overflow: TextOverflow.ellipsis)),
+              ],
+              onChanged: (v) => setState(() => _ai = v ?? ''),
             ),
+            FilledButton(key: const Key('schedAdd'), onPressed: _what.text.trim().isEmpty ? null : _keep, child: Text(_old == null ? t.add : t.save)),
           ]);
         },
       );
+
+  Widget _item(BuildContext context, T t, Scheduled x, DateFormat when, Map<String, String> every) {
+    final chat = w.chats.where((c) => c.id == x.chat).firstOrNull;
+    return Card.outlined(
+      key: Key('scheduled-${x.id}'),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(14, 8, 8, 8),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            Expanded(child: Text(x.text, maxLines: 3, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.bold))),
+            Semantics(
+              label: x.text,
+              child: Switch(
+                key: Key('schedOn-${x.id}'),
+                value: x.on,
+                onChanged: (on) {
+                  x.on = on;
+                  // What was missed while it was off is not done afterwards.
+                  if (on && !x.at.isAfter(w.today)) {
+                    if (x.after(w.today) case final next?) x.at = next;
+                  }
+                  w.schedule(x);
+                },
+              ),
+            ),
+          ]),
+          Text('${when.format(x.at)} · ${every[x.every]} · ${x.ai.isEmpty ? t.roundTable : aiById(x.ai).name}'),
+          if (x.last case final last?) Text('${x.ok ? t.schedReady : t.schedFailed} · ${when.format(last)}', style: soft(context)),
+          Wrap(children: [
+            if (chat != null)
+              TextButton(
+                key: Key('schedOpen-${x.id}'),
+                onPressed: () {
+                  w.select(chat);
+                  Navigator.of(context).popUntil((r) => r.isFirst);
+                },
+                child: Text(t.open),
+              ),
+            TextButton(
+              key: Key('schedNow-${x.id}'),
+              onPressed: w.busy
+                  ? null
+                  : () {
+                      unawaited(w.runDue(only: x));
+                      Navigator.of(context).popUntil((r) => r.isFirst);
+                    },
+              child: Text(t.schedNow),
+            ),
+            TextButton(key: Key('schedEdit-${x.id}'), onPressed: () => _change(x), child: Text(t.edit)),
+            TextButton(key: Key('schedDelete-${x.id}'), onPressed: () => w.unschedule(x), child: Text(t.delete)),
+          ]),
+        ]),
+      ),
+    );
+  }
 }
 
 /// Reads an amount as people write it: 12.50, 12,50 or 1,234.50. Null when it is no amount.

@@ -32,6 +32,7 @@
 "freeHours": "10 hours a week",
 "freeMessages": "20 messages a day",
 "haveAccount": "I already have an account",
+"help": "Help",
 "helpAdd": [
 "Add a key",
 "1. Open Settings, then Add key.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "What a key is",
+"CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
 "CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.",
 "With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.",
-"You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password."
+"You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password.",
+"CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use."
 ],
 "helpWhere": [
 "Where to get each key",
@@ -74,6 +77,7 @@
 "manage": "Cancel, change card or see receipts",
 "month": "Month",
 "next": "Continue",
+"noCookies": "We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.",
 "noMessageCap": "No 20-message daily cap",
 "noTimeLimit": "No time limit",
 "noticeTitle": "Before you start",
@@ -83,6 +87,7 @@
 "passKeys": "Pass keys",
 "payFailed": "The payment did not go through. Try again in a moment.",
 "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.",
+"payKeys": "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
 "payWaiting": "Your payment is still being confirmed. The paid plan opens as soon as it arrives.",
 "planPaid": "Plan: Paid. No time limit, no 20-message daily cap.",
 "plansTitle": "Plans",

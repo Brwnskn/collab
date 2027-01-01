@@ -108,7 +108,11 @@ Pod nimi sú všetky ostatné AI. Ťukni na oblasť a uvidíš iba AI odtiaľ. B
 Ťukni na AI, získaj jej kľúč, vlož ho a ťukni na Vyskúšať a uložiť. Ak je stôl plný, najprv odstráň inú AI.
 CollabRater nie je firma vyrábajúca AI a za služby AI neplatí. Prípadné poplatky sú medzi tebou a tou firmou.
 ## Naplánované úlohy
-CollabRater to urobí v tom čase, ak je aplikácia otvorená. Ak je zatvorená, urobí to pri ďalšom otvorení. Odpoveď je v novom čete.
+Plánovanie znamená, že AI niečo urobia v čase, ktorý si zvolíš, napríklad každé ráno zhrnutie.
+Otvor ponuku a ťukni na Naplánované úlohy. Vo formulári zadáš, čo sa má urobiť, kedy, ako často a kto to urobí: celý stôl alebo jedna AI. Neskôr to môžeš zmeniť, vypnúť, hneď spustiť alebo zmazať.
+Na Androide CollabRater pracuje približne vo zvolenom čase, aj keď je zatvorený, a pošle ti oznámenie. Na iných zariadeniach musí byť aplikácia otvorená. Ak bola zatvorená, urobí prácu, keď ju otvoríš. Odpoveď je v novom čete.
+Nie všetky aplikácie fungujú rovnako. Niektoré pracujú ďalej na pozadí a iné sa zastavia, len čo ich zatvoríš. Záleží to aj od zariadenia.
+Môžeš to skontrolovať v nastaveniach telefónu, v časti Aplikácie a potom CollabRater. Využitie batérie nesmie byť obmedzené a oznámenia musia byť povolené. Telefón musí byť zapnutý a mať internet. Ak máš kľúče zamknuté heslom, práca počká, kým aplikáciu otvoríš.
 ## Osobné financie
 Vidíš to len ty. Zostáva to v tomto zariadení a žiadna AI to nečíta.
 ## Pridať akúkoľvek AI
@@ -124,9 +128,11 @@ Otvor ponuku, ťukni na meno AI pod Okrúhlym stolom a potom na Pokyny. Napíš 
 
 # Tvoje vlastné kľúče
 ## Čo je kľúč
+CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ.
 CollabRater bez kľúča nefunguje. Kľúč je dlhý kód od firmy, ktorá prevádzkuje AI, a spája CollabRater s AI tej firmy. Predplatné ako ChatGPT Plus kľúč nezahŕňa. Kľúče sa vytvárajú osobitne, na stránke kľúčov danej firmy.
 S kľúčom si táto AI môže sadnúť k tvojmu stolu. Môžeš sa jej pýtať, hovoriť s ňou nahlas a nechať ju s ostatnými písať a kontrolovať tvoju prácu. Kľúč je tvoj. Tvoje otázky idú priamo tej AI firme a CollabRater k jej cene nič nepridáva.
 Kľúč vytvoríš raz pre každú firmu, nie pre každú otázku. Je zamknutý v tvojom zariadení a nikdy sa nedostane ku CollabRater. Ak chceš prestať, zmaž kľúč na webe firmy. Potom už nikde nefunguje. Nie je to passkey, ktorým sa na telefóne prihlasuje bez hesla.
+CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ.
 ## Pridanie kľúča
 1. Otvor Nastavenia a potom Pridať kľúč.
 2. Nájdi AI, ktorú chceš, a ťukni na tlačidlo, ktoré otvorí jej stránku kľúčov.
@@ -211,9 +217,13 @@ Tvoje čety sú v ponuke vľavo. Ak chceš niektorý nájsť, ťukni na lupu ved
 ## Uloženie četu ako Word alebo PDF
 Ťukni na tri bodky vedľa četu a potom na Uložiť ako Word alebo Uložiť ako PDF.
 Kopírovať celý čet: vyber iba text a zdroje, iba obrázky alebo všetko. Všetko sa uloží ako jeden súbor ZIP medzi stiahnuté súbory, aj s obrázkami, súbormi a hotovou prácou. Aplikácia vopred ukáže, koľko miesta zaberie. Súkromné rozhovory v ňom nie sú.
-## Galéria
-Otvor ponuku, ťukni na Viac a potom na Galéria. Sú tam obrázky, ktoré pridávaš, aj obrázky, ktoré vytvorili AI, zo všetkých tvojich četov. Pod obrázkom ťukni na Kopírovať, ak ho chceš vložiť inam, alebo na Uložiť, aby sa uložil medzi stiahnuté súbory. Ak zariadenie nevie kopírovať obrázky, aplikácia obrázok uloží.
-Galéria toho pojme veľa a rýchlo sa plní. Veľa obrázkov môže tvoje zariadenie spomaliť. Najlepšie je ukladať ich na iné zariadenie.
+## Knižnica
+CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
+Knižnica sama uchováva tvoje obrázky, dokumenty a súbory. Dokumenty a formuláre Word sa sťahujú ako PDF.
+Otvor ponuku a ťukni na Knižnica. Sú tam obrázky, ktoré pridávaš, aj obrázky, ktoré vytvorili AI, zo všetkých tvojich četov. Pod obrázkom ťukni na Kopírovať, ak ho chceš vložiť inam, alebo na Uložiť, aby sa uložil medzi stiahnuté súbory. Ak zariadenie nevie kopírovať obrázky, aplikácia obrázok uloží.
+Všetko je zoradené podľa roka, mesiaca a dňa. Hore vyberieš fotky, hotovú prácu, súbory alebo čety. Tlačidlom na uloženie v mesiaci uložíš celý mesiac do jedného súboru, napríklad na samostatný disk.
+Knižnica toho pojme veľa a rýchlo sa plní. Veľa obrázkov môže tvoje zariadenie spomaliť. Najlepšie je ukladať ich na iné zariadenie. Maj zálohu na dvoch zariadeniach.
+CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
 ## Kam sa ukladajú stiahnuté súbory
 Stiahnuté súbory sa ukladajú do priečinka CollabRater v priečinku stiahnutých súborov na tvojom zariadení. Aplikácia si priečinky vytvorí sama:
 Pictures obsahuje Created pre obrázky vytvorené AI a Added pre tvoje vlastné. Documents obsahuje Word, PDF a text. Audio, Video a Backups obsahujú zvyšok.
@@ -316,7 +326,7 @@ Keď neurobíš nič, zavrie sa. Tvoja práca sa vždy uchová a nič neprestane
 Dotyk, posúvanie alebo písanie spustí 30 sekúnd odznova. Okno, ktoré otvoríš ty, sa nikdy nezavrie samo. Ak chceš čas zmeniť, otvor Nastavenia a nájdi Správa okien. Môžeš vybrať od 10 sekúnd do 30 minút.
 ## Zdroje
 Zdroje sú súbory, ktoré pridáš, a to, čo si majú AI podľa teba pamätať. Na obrazovkách väčších ako 8 palcov sú uvedené pod hotovými prácami. Keď je hotových prác viac ako päť, ustúpia nabok. Na každom zariadení ich všetky nájdeš pod tlačidlom plus.
-Nad hotovou prácou otvárajú štyri tlačidlá Zdroje, Nedávne čety, Galéria a Spoločný plán.
+Nad hotovou prácou otvárajú štyri tlačidlá Zdroje, Nedávne čety, Knižnica a Spoločný plán.
 ## Nástroje
 Nástroje si dávaš na tabuľu, keď ich potrebuješ. Otvor ponuku a ťukni na Nástroje. Ťuknutím nástroj prenesieš na tabuľu a ťuknutím na jeho X ho odstrániš.
 V zozname sú textový editor, mixážny pult, editor zvuku, editor videa a tlačidlá na videohovory cez Google Meet, Microsoft Teams a Zoom.

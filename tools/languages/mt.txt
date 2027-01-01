@@ -659,7 +659,7 @@
 602|Kollox f’fajl wieħed: test, sorsi, stampi u fajls
 603|It-test u s-sorsi biss, biex twaħħalhom x’imkien ieħor
 604|Il-fajl b’kollox jieħu madwar {size} fuq dan it-tagħmir.
-605|Gallerija
+605|Librerija
 606|Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.
 607|L-istampi u d-dijagrammi biss, bħala fajls
 608|L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.
@@ -670,7 +670,7 @@
 675|Darba
 676|Kuljum
 677|Kull ġimgħa
-678|CollabRater jagħmlu f’dak il-ħin jekk l-app tkun miftuħa. Jekk tkun magħluqa, jagħmlu d-darba li jmiss li tiftaħha. Ir-risposta tkun f’chat ġdida.
+678|Fuq Android, CollabRater jaħdem bejn wieħed u ieħor fil-ħin magħżul, anke meta jkun magħluq, u jibgħatlek avviż. Fuq tagħmir ieħor l-app trid tkun miftuħa. Jekk kienet magħluqa, tagħmel ix-xogħol meta tiftaħha. Ir-risposta tkun f’chat ġdida.
 679|Finanzi personali
 680|Ammont
 681|Għal xiex?
@@ -721,4 +721,15 @@
 726|CollabRater jeħtieġ mill-inqas 3 GB ta’ memorja u proċessur b’mill-inqas 2 cores. Dan l-apparat għandu inqas.
 727|Kif tikseb iċ-ċavetta: il-gwida ta’ {company}
 728|Ċwievet tal-aċċess
-729|Il-gallerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor.
+729|Il-librerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor. Żomm backup fuq żewġ tagħmiriet.
+730|Il-librerija żżomm waħedha l-istampi, id-dokumenti u l-fajls tiegħek. Id-dokumenti u l-formoli Word jitniżżlu bħala PDF.
+731|Mit-Tnejn sal-Ġimgħa
+732|Kull xahar
+733|Min jagħmilha?
+734|Agħmilha issa
+735|Ir-risposta lesta
+736|Dan ma setax isir
+737|CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.
+738|CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.
+739|Ma nużawx cookies. Is-sit jiftakar biss il-lingwa u d-dħul tiegħek, fil-browser tiegħek stess. Ma nissejvjawx iċ-chats, ir-ritratti jew il-fajls tiegħek. Inżommu biss dak li jeħtieġ il-kont tiegħek, bħall-indirizz tal-email. Jekk tħallas, id-dettalji tal-karta jżommhom il-kumpanija tal-ħlas, mhux aħna.
+740|Il-ħażna cloud tiegħek

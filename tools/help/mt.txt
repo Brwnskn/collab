@@ -108,7 +108,11 @@ Taħthom hemm l-IA l-oħra kollha. Agħfas fuq reġjun biex tara biss l-IA minn 
 Agħfas fuq IA, ġib iċ-ċavetta tagħha, waħħalha u agħfas Ipprova u żomm. Jekk il-mejda hija mimlija, l-ewwel neħħi IA oħra.
 CollabRater mhix kumpanija tal-IA u ma tħallasx għas-servizzi tal-IA. Kull ħlas huwa bejnek u bejn dik il-kumpanija.
 ## Xogħol skedat
-CollabRater jagħmlu f’dak il-ħin jekk l-app tkun miftuħa. Jekk tkun magħluqa, jagħmlu d-darba li jmiss li tiftaħha. Ir-risposta tkun f’chat ġdida.
+Li tiskeda jfisser li l-IA jagħmlu xi ħaġa fil-ħin li tagħżel int, pereżempju sommarju kull filgħodu.
+Iftaħ il-menu u agħfas Xogħol skedat. Fil-formola tgħid x’għandu jsir, meta, kemm-il darba u min jagħmlu: il-mejda kollha jew IA waħda. Aktar tard tista’ tibdlu, titfih, tibdih mill-ewwel jew tħassru.
+Fuq Android, CollabRater jaħdem bejn wieħed u ieħor fil-ħin magħżul, anke meta jkun magħluq, u jibgħatlek avviż. Fuq tagħmir ieħor l-app trid tkun miftuħa. Jekk kienet magħluqa, tagħmel ix-xogħol meta tiftaħha. Ir-risposta tkun f’chat ġdida.
+Mhux l-apps kollha jaħdmu l-istess. Xi wħud ikomplu jaħdmu fl-isfond, u oħrajn jieqfu hekk kif tagħlaqhom. Jiddependi wkoll mit-tagħmir.
+Tista’ tiċċekkjaha fis-settings tat-telefon, taħt Apps u mbagħad CollabRater. L-użu tal-batterija ma jridx ikun ristrett, u n-notifiki jridu jkunu permessi. It-telefon irid ikun mixgħul u jkollu l-internet. Jekk illokkjajt iċ-ċwievet b’password, ix-xogħol jistenna sakemm tiftaħ l-app.
 ## Finanzi personali
 Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.
 ## Żid kwalunkwe IA
@@ -124,9 +128,11 @@ Ir-rawnds żejda bejn l-IA jiddeċiedu kemm idumu jiddiskutu l-IA qabel ma tieħ
 
 # Iċ-ċwievet tiegħek stess
 ## X’inhi ċavetta
+CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.
 CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija.
 B’ċavetta, dik l-IA tista’ tpoġġi bilqiegħda fuq il-mejda tiegħek. Tista’ tagħmlilha mistoqsijiet, titkellem magħha b’leħen għoli, u tħalliha tikteb u tiċċekkja xogħlok mal-oħrajn. Iċ-ċavetta hija tiegħek. Il-mistoqsijiet tiegħek imorru direttament għand dik il-kumpanija tal-IA, u CollabRater ma jżid xejn mal-prezz tagħha.
 Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password.
+CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.
 ## Żid ċavetta
 1. Iftaħ is-Settings, imbagħad Żid ċavetta.
 2. Sib l-IA li trid, u agħfas il-buttuna li tiftaħ il-paġna taċ-ċwievet tagħha.
@@ -210,9 +216,13 @@ Iċ-chats tiegħek huma elenkati fil-menu fuq ix-xellug. Biex issib waħda, agħ
 ## Żomm chat bħala Word jew PDF
 Agħfas it-tliet tikek ħdejn iċ-chat, imbagħad Żomm bħala Word jew Żomm bħala PDF.
 Ikkopja ċ-chat kollha: agħżel it-test u s-sorsi biss, l-istampi biss, jew kollox. Kollox jinżamm bħala fajl ZIP wieħed fid-downloads tiegħek, bl-istampi, il-fajls u x-xogħol lest. L-app l-ewwel turi kemm jieħu spazju. Il-konversazzjonijiet privati mhumiex inklużi.
-## Gallerija
-Iftaħ il-menu, agħfas Aktar, imbagħad Gallerija. Turi l-istampi li żidt int u l-istampi li għamlet l-IA, miċ-chats kollha tiegħek. Taħt stampa, agħfas Ikkopja biex twaħħalha x’imkien ieħor, jew Żomm biex tpoġġiha fid-downloads tiegħek. Fejn tagħmir ma jistax jikkopja stampi, l-app iżżomm l-istampa minflok.
-Il-gallerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor.
+## Librerija
+CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.
+Il-librerija żżomm waħedha l-istampi, id-dokumenti u l-fajls tiegħek. Id-dokumenti u l-formoli Word jitniżżlu bħala PDF.
+Iftaħ il-menu u agħfas Librerija. Turi l-istampi li żidt int u l-istampi li għamlet l-IA, miċ-chats kollha tiegħek. Taħt stampa, agħfas Ikkopja biex twaħħalha x’imkien ieħor, jew Żomm biex tpoġġiha fid-downloads tiegħek. Fejn tagħmir ma jistax jikkopja stampi, l-app iżżomm l-istampa minflok.
+Kollox hu rranġat skont is-sena, ix-xahar u l-jum. Fuq nett tagħżel ritratti, xogħol lest, fajls jew chats. Bil-buttuna tas-salvataġġ f’xahar tissejvja x-xahar kollu f’fajl wieħed, pereżempju fuq disk separat.
+Il-librerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor. Żomm backup fuq żewġ tagħmiriet.
+CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.
 ## Fejn imorru l-fajls li tniżżel
 Dak li tniżżel imur f’folder jismu CollabRater, ġol-folder tad-downloads tal-apparat tiegħek. L-app toħloq il-folders għalik:
 Pictures fih Created, għall-istampi magħmula minn IA, u Added, għal tiegħek. Documents fih Word, PDF u test. Audio, Video u Backups fihom il-bqija.
@@ -315,7 +325,7 @@ Jekk ma tagħmel xejn, tingħalaq. Xogħlok dejjem jinżamm, u xejn ma jieqaf ja
 Jekk tmiss, tiskrollja jew tikteb, it-30 sekonda jerġgħu jibdew. Tieqa li tiftaħ int qatt ma tingħalaq waħedha. Biex tibdel il-ħin, iftaħ is-Settings u sib Ġestjoni tat-twieqi. Tista’ tagħżel minn 10 sekondi sa 30 minuta.
 ## Sorsi
 Is-sorsi huma l-fajls li żżid u l-affarijiet li tgħid lill-IA jiftakru. Fuq skrins akbar minn 8 pulzieri huma elenkati taħt ix-xogħol lest tiegħek. Meta jkollok aktar minn ħames xogħlijiet lesti, jitwarrbu. Fuq kull apparat, il-buttuna plus fiha kollha.
-Fuq ix-xogħol lest, erba’ buttuni jiftħu Sorsi, Chats riċenti, Gallerija u Pjan komuni.
+Fuq ix-xogħol lest, erba’ buttuni jiftħu Sorsi, Chats riċenti, Librerija u Pjan komuni.
 ## Għodod
 L-għodod huma affarijiet li tpoġġi fuq il-bord meta jkollok bżonnhom. Iftaħ il-menu u agħfas Għodod. Agħfas fuq wieħed biex tpoġġih fuq il-bord, u l-X tiegħu biex twarrbu.
 Il-lista fiha l-editur tat-test, il-mikser, l-editur tal-ħoss, l-editur tal-vidjow, u buttuni għal sejħiet bil-vidjow b’Google Meet, Microsoft Teams u Zoom.

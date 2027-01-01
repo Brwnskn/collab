@@ -108,7 +108,11 @@ Under dem er alle de andre AI’er. Tryk på et område for kun at se AI’erne 
 Tryk på en AI, hent dens nøgle, indsæt den, og tryk på Test og gem. Er bordet fuldt, så fjern først en anden AI.
 CollabRater er ikke et AI-firma og betaler ikke for AI-tjenester. Eventuelle udgifter er mellem dig og det firma.
 ## Planlagte opgaver
-CollabRater gør det på det tidspunkt, hvis appen er åben. Er den lukket, sker det, næste gang du åbner den. Svaret står i en ny chat.
+At planlægge betyder, at AI’erne gør noget på et tidspunkt, du vælger, for eksempel et resumé hver morgen.
+Åbn menuen, og tryk på Planlagte opgaver. I formularen skriver du, hvad der skal gøres, hvornår, hvor ofte, og hvem der gør det: hele bordet eller én AI. Senere kan du ændre det, slå det fra, starte det med det samme eller slette det.
+På Android arbejder CollabRater omkring det valgte tidspunkt, også når appen er lukket, og sender dig en besked. På andre enheder skal appen være åben. Var den lukket, gør den arbejdet, når du åbner den. Svaret er i en ny chat.
+Ikke alle apps virker ens. Nogle arbejder videre i baggrunden, og andre stopper, så snart du lukker dem. Det afhænger også af enheden.
+Du kan se det i telefonens indstillinger under Apps og derefter CollabRater. Batteriforbruget må ikke være begrænset, og notifikationer skal være tilladt. Telefonen skal være tændt og have internet. Har du låst dine nøgler med en adgangskode, venter arbejdet, til du åbner appen.
 ## Privatøkonomi
 Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det.
 ## Tilføj en hvilken som helst AI
@@ -124,9 +128,11 @@ Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, 
 
 # Dine egne nøgler
 ## Hvad en nøgle er
+CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.
 CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.
 Med en nøgle kan den AI få en plads ved dit bord. Du kan stille den spørgsmål, tale højt med den og lade den skrive og tjekke dit arbejde sammen med de andre. Nøglen er din. Dine spørgsmål går direkte til det AI-firma, og CollabRater lægger intet oven i prisen.
 Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode.
+CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.
 ## Tilføj en nøgle
 1. Åbn Indstillinger og derefter Tilføj nøgle.
 2. Find den AI, du vil have, og tryk på knappen, der åbner dens nøgleside.
@@ -211,9 +217,13 @@ Dine chats står i menuen til venstre. Vil du finde en, så tryk på luppen ved 
 ## Gem en chat som Word eller PDF
 Tryk på de tre prikker ved siden af chatten og derefter på Gem som Word eller Gem som PDF.
 Kopiér hele chatten: vælg kun tekst og kilder, kun billederne eller alt. Alt bliver gemt som én ZIP-fil i dine downloads, med billeder, filer og færdigt arbejde. Appen viser først, hvor meget den fylder. Private samtaler er ikke med.
-## Galleri
-Åbn menuen, tryk på Mere og så på Galleri. Den viser de billeder, du har tilføjet, og de billeder, AI’erne har lavet, fra alle dine chats. Tryk på Kopiér under et billede for at sætte det ind et andet sted, eller på Gem for at lægge det i dine downloads. Hvor en enhed ikke kan kopiere billeder, gemmer appen billedet i stedet.
-Galleriet rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed.
+## Bibliotek
+CollabRater betaler ikke for din cloudlagring. Du vælger den selv, og koster den noget, betaler du det firma.
+Biblioteket gemmer selv dine billeder, dokumenter og filer. Dokumenter og Word-formularer hentes som PDF.
+Åbn menuen, og tryk på Bibliotek. Den viser de billeder, du har tilføjet, og de billeder, AI’erne har lavet, fra alle dine chats. Tryk på Kopiér under et billede for at sætte det ind et andet sted, eller på Gem for at lægge det i dine downloads. Hvor en enhed ikke kan kopiere billeder, gemmer appen billedet i stedet.
+Alt er ordnet efter år, måned og dag. Øverst vælger du fotos, færdigt arbejde, filer eller chats. Med gemmeknappen i en måned gemmer du hele måneden i én fil, for eksempel på en separat disk.
+Biblioteket rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed. Hav en sikkerhedskopi på to enheder.
+CollabRater betaler ikke for din cloudlagring. Du vælger den selv, og koster den noget, betaler du det firma.
 ## Hvor dine downloads havner
 Downloads kommer i en mappe, der hedder CollabRater, inde i mappen med downloads på din egen enhed. Appen laver selv mapperne:
 Pictures har Created til billeder, som en AI har lavet, og Added til dine egne. Documents har Word, PDF og tekst. Audio, Video og Backups har resten.
@@ -316,7 +326,7 @@ Gør du ingenting, lukker det. Dit arbejde bliver altid gemt, og intet holder op
 Når du trykker, ruller eller skriver, begynder de 30 sekunder forfra. Et vindue, du selv har åbnet, lukker aldrig af sig selv. Vil du ændre tiden, så åbn Indstillinger, og find Styring af vinduer. Du kan vælge fra 10 sekunder til 30 minutter.
 ## Kilder
 Kilder er de filer, du har tilføjet, og det, du har bedt AI’erne huske. På skærme større end 8 tommer står de under dit færdige arbejde. Med mere end fem færdige arbejder flytter de sig af vejen. På alle enheder har plusknappen dem alle sammen.
-Over det færdige arbejde åbner fire knapper Kilder, Seneste chats, Galleri og Fælles plan.
+Over det færdige arbejde åbner fire knapper Kilder, Seneste chats, Bibliotek og Fælles plan.
 ## Værktøjer
 Værktøjer er noget, du lægger på tavlen, når du har brug for det. Åbn menuen, og tryk på Værktøjer. Tryk på et for at få det op på tavlen, og tryk på dets X for at fjerne det.
 På listen er teksteditoren, mixerpulten, lydeditoren, videoeditoren og knapperne til videoopkald med Google Meet, Microsoft Teams og Zoom.

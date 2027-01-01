@@ -32,6 +32,7 @@
 "freeHours": "10 sigħat fil-ġimgħa",
 "freeMessages": "20 messaġġ kuljum",
 "haveAccount": "Diġà għandi kont",
+"help": "Għajnuna",
 "helpAdd": [
 "Żid ċavetta",
 "1. Iftaħ is-Settings, imbagħad Żid ċavetta.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "X’inhi ċavetta",
+"CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.",
 "CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija.",
 "B’ċavetta, dik l-IA tista’ tpoġġi bilqiegħda fuq il-mejda tiegħek. Tista’ tagħmlilha mistoqsijiet, titkellem magħha b’leħen għoli, u tħalliha tikteb u tiċċekkja xogħlok mal-oħrajn. Iċ-ċavetta hija tiegħek. Il-mistoqsijiet tiegħek imorru direttament għand dik il-kumpanija tal-IA, u CollabRater ma jżid xejn mal-prezz tagħha.",
-"Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password."
+"Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password.",
+"CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża."
 ],
 "helpWhere": [
 "Minn fejn tieħu kull ċavetta",
@@ -74,6 +77,7 @@
 "manage": "Ikkanċella, ibdel il-karta jew ara l-irċevuti",
 "month": "Xahar",
 "next": "Kompli",
+"noCookies": "Ma nużawx cookies. Is-sit jiftakar biss il-lingwa u d-dħul tiegħek, fil-browser tiegħek stess. Ma nissejvjawx iċ-chats, ir-ritratti jew il-fajls tiegħek. Inżommu biss dak li jeħtieġ il-kont tiegħek, bħall-indirizz tal-email. Jekk tħallas, id-dettalji tal-karta jżommhom il-kumpanija tal-ħlas, mhux aħna.",
 "noMessageCap": "Mingħajr il-limitu ta’ 20 messaġġ kuljum",
 "noTimeLimit": "Mingħajr limitu ta’ ħin",
 "noticeTitle": "Qabel tibda",
@@ -83,6 +87,7 @@
 "passKeys": "Ċwievet tal-aċċess",
 "payFailed": "Il-ħlas ma għaddiex. Erġa’ pprova ftit ieħor.",
 "payFor": "CollabRater jagħti lill-AIs tiegħek post wieħed komuni fejn jaħdmu flimkien. Jaraw ir-risposti ta’ xulxin, kull wieħed jitkellem għalih innifsu, u l-bidliet li tapprova jidħlu fi pjan komuni wieħed.",
+"payKeys": "CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.",
 "payWaiting": "Il-ħlas għadu qed jiġi kkonfermat. Il-pjan imħallas jinfetaħ hekk kif jasal.",
 "planPaid": "Pjan: imħallas. Mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum.",
 "plansTitle": "Pjanijiet",

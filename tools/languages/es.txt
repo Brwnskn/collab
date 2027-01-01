@@ -663,7 +663,7 @@
 602|Todo en un archivo: texto, fuentes, imágenes y archivos
 603|Solo el texto y las fuentes, para pegarlos en otro sitio
 604|El archivo con todo ocupa unos {size} en este dispositivo.
-605|Galería
+605|Biblioteca
 606|Todavía no hay imágenes. Aquí aparecerán las imágenes que añadas y las que creen las IA.
 607|Solo las imágenes y los diagramas, como archivos
 608|La imagen se ha copiado. Ya puedes pegarla.
@@ -674,7 +674,7 @@
 675|Una vez
 676|Cada día
 677|Cada semana
-678|CollabRater lo hace a esa hora si la aplicación está abierta. Si está cerrada, lo hace la próxima vez que la abras. La respuesta está en un chat nuevo.
+678|En Android, CollabRater trabaja más o menos a la hora elegida, aunque esté cerrado, y te envía un aviso. En otros dispositivos la aplicación tiene que estar abierta. Si estaba cerrada, hace el trabajo cuando la abres. La respuesta está en un chat nuevo.
 679|Finanzas personales
 680|Importe
 681|¿Para qué?
@@ -725,4 +725,15 @@
 726|CollabRater necesita al menos 3 GB de memoria y un procesador de al menos 2 núcleos. Este dispositivo tiene menos.
 727|Cómo conseguir la clave: guía de {company}
 728|Claves de acceso
-729|La galería guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo.
+729|La biblioteca guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo. Guarda una copia de seguridad en dos dispositivos.
+730|La biblioteca guarda sola tus imágenes, documentos y archivos. Los documentos y los formularios de Word se descargan en PDF.
+731|De lunes a viernes
+732|Cada mes
+733|¿Quién lo hace?
+734|Hacerlo ahora
+735|La respuesta está lista
+736|No se pudo hacer
+737|CollabRater no paga tus claves de acceso. Las obtienes de las empresas de IA y les pagas a ellas lo que usas.
+738|CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.
+739|No usamos cookies. El sitio web solo recuerda tu idioma y tu inicio de sesión, en tu propio navegador. No guardamos tus chats, fotos ni archivos. Solo conservamos lo que tu cuenta necesita, como tu correo electrónico. Si pagas, la empresa de pagos guarda los datos de tu tarjeta, no nosotros.
+740|Tu propio almacenamiento en la nube

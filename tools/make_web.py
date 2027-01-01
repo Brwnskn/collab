@@ -8,7 +8,7 @@ arb = pathlib.Path('app/lib/l10n')
 site = pathlib.Path('server/public')
 page = ''.join((site / f'{n}.html').read_text() for n in ('index', 'keys', 'legal'))
 used = set(re.findall(r'data-t(?:-help)?="(\w+)"', page)) | set(re.findall(r"\bT\('(\w+)'", (site / 'site.js').read_text())) | set(re.findall(r": '@(\w+)'", (site / 'site.js').read_text()))
-HELP = {'helpWhat': 'What a key is', 'helpAdd': 'Add a key', 'helpWhere': 'Where to get each key', 'helpWhose': 'Who is responsible for your keys', 'helpSafe': 'Keep your keys safe'}
+HELP = {'helpWhat': 'What a key is', 'helpAdd': 'Add a key', 'helpWhere': 'Where to get each key', 'helpWhose': 'Who is responsible for your keys', 'helpSafe': 'Keep your keys safe', 'helpSchedule': 'Scheduled items', 'helpLibrary': 'Library'}
 
 
 def topics(code):
@@ -63,7 +63,7 @@ for code in codes:
 if set(picker) != set(codes):
     bad.append('the list of languages does not match')
 # Nothing on the pages may be in English only.
-for name in ('index.html', 'keys.html', 'legal.html'):
+for name in ('index.html', 'keys.html', 'help.html', 'legal.html'):
     text = re.sub(r'(?s)<title>.*?</title>|<!--.*?-->', '', (site / name).read_text())
     for tag, words in re.findall(r'<([^<>]+)>([^<>]*[A-Za-z]{2}[^<>]*)<', text):
         if words.strip() != 'CollabRater':

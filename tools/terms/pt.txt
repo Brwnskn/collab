@@ -8,6 +8,7 @@ Não podes usar o CollabRater para ameaçar alguém, nem para planear ou causar 
 ## Planos e preço
 O plano grátis dá 10 horas de tempo ativo por semana. O tempo não usado não passa para a semana seguinte, e as horas recomeçam na segunda-feira. O plano pago não tem limite de tempo semanal. O preço total aparece antes de pagares. Renova-se todos os meses até cancelares.
 ## As tuas próprias chaves e o custo das IA
+O CollabRater não paga as tuas chaves de acesso. Obténs as chaves junto das empresas de IA e pagas-lhes o que usas. O CollabRater não paga o teu armazenamento na nuvem. És tu que o escolhes e, se custar alguma coisa, pagas a essa empresa.
 As chaves vêm das empresas de IA, não de nós. A tua chave é um acordo entre ti e essa empresa. És tu quem escolhe as empresas de IA e pagas-lhes diretamente, segundo os preços e as regras delas. O CollabRater não vende IA, não define esses preços e não acompanha nem paga esses custos. Os preços podem mudar a qualquer momento.
 ## Equipas de bots
 Os bots funcionam apenas com a tua própria chave, com os créditos do teu próprio plano ou no teu próprio computador. Mais bots significam mais utilização. Define um limite de gastos em cada empresa de IA antes de iniciares uma equipa.
@@ -52,6 +53,8 @@ Se falares em vez de escreveres, a tua voz é transformada em texto. No Android 
 Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B².
 ## Ler o meu email
 O teu dispositivo fala diretamente com a tua empresa de email, e a B² não vê nada disso. A palavra-passe fica bloqueada neste dispositivo e não está em nenhuma cópia de segurança. As IA só veem um email quando o adicionas a uma mensagem. Ler aqui não muda nada na tua caixa de correio. Com a Microsoft, inicias sessão na própria página da Microsoft, e o CollabRater nunca vê a tua palavra-passe.
+## Cookies
+Não usamos cookies. O site só guarda o teu idioma e a tua sessão, no teu próprio navegador. Não guardamos os teus chats, fotos nem ficheiros. Guardamos apenas o que a tua conta precisa, como o teu e-mail. Se pagares, quem guarda os dados do cartão é a empresa de pagamentos, não nós.
 ## Armazenamento na nuvem
 Se guardares uma cópia de segurança num serviço na nuvem, essa empresa gere o armazenamento segundo os seus próprios termos e preços. O ficheiro é bloqueado com a tua palavra-passe antes de sair da app.
 ## As tuas escolhas

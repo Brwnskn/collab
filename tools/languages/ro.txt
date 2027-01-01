@@ -659,7 +659,7 @@
 602|Totul într-un singur fișier: text, surse, imagini și fișiere
 603|Doar textul și sursele, pentru a le lipi în altă parte
 604|Fișierul cu totul ocupă aproximativ {size} pe acest dispozitiv.
-605|Galerie
+605|Bibliotecă
 606|Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.
 607|Doar imaginile și diagramele, ca fișiere
 608|Imaginea a fost copiată. O poți lipi acum.
@@ -670,7 +670,7 @@
 675|O dată
 676|În fiecare zi
 677|În fiecare săptămână
-678|CollabRater o face la acea oră dacă aplicația este deschisă. Dacă este închisă, o face data viitoare când o deschizi. Răspunsul este într-o conversație nouă.
+678|Pe Android, CollabRater lucrează cam la ora aleasă, chiar dacă este închis, și îți trimite o notificare. Pe alte dispozitive aplicația trebuie să fie deschisă. Dacă era închisă, face treaba când o deschizi. Răspunsul este într-o conversație nouă.
 679|Finanțe personale
 680|Sumă
 681|Pentru ce?
@@ -721,4 +721,15 @@
 726|CollabRater are nevoie de cel puțin 3 GB de memorie și de un procesor cu cel puțin 2 nuclee. Acest dispozitiv are mai puțin.
 727|Cum obții cheia: ghidul {company}
 728|Chei de acces
-729|Galeria ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv.
+729|Biblioteca ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv. Ține o copie de rezervă pe două dispozitive.
+730|Biblioteca îți păstrează singură imaginile, documentele și fișierele. Documentele și formularele Word se descarcă în PDF.
+731|De luni până vineri
+732|În fiecare lună
+733|Cine o face?
+734|Fă acum
+735|Răspunsul este gata
+736|Nu s-a putut face
+737|CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.
+738|CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.
+739|Nu folosim cookie-uri. Site-ul ține minte doar limba și autentificarea ta, în propriul tău browser. Nu salvăm conversațiile, fotografiile sau fișierele tale. Păstrăm doar ce are nevoie contul tău, de exemplu adresa de e-mail. Dacă plătești, datele cardului sunt la compania de plăți, nu la noi.
+740|Propriul tău spațiu în cloud

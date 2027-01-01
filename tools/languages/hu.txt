@@ -659,7 +659,7 @@
 602|Minden egy fájlban: szöveg, források, képek és fájlok
 603|Csak a szöveg és a források, máshová beillesztéshez
 604|A mindent tartalmazó fájl körülbelül {size} helyet foglal ezen az eszközön.
-605|Galéria
+605|Könyvtár
 606|Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.
 607|Csak a képek és az ábrák, fájlként
 608|A kép másolva. Most már beillesztheted.
@@ -670,7 +670,7 @@
 675|Egyszer
 676|Minden nap
 677|Minden héten
-678|A CollabRater akkor csinálja meg, ha az alkalmazás nyitva van. Ha be van zárva, a következő megnyitáskor. A válasz egy új csevegésben lesz.
+678|Androidon a CollabRater nagyjából a megadott időben dolgozik, akkor is, ha be van zárva, és értesítést küld. Más eszközökön az alkalmazásnak nyitva kell lennie. Ha be volt zárva, akkor végzi el a munkát, amikor megnyitod. A válasz egy új csevegésben lesz.
 679|Személyes pénzügyek
 680|Összeg
 681|Mire?
@@ -721,4 +721,15 @@
 726|A CollabRaternek legalább 3 GB memória és legalább 2 magos processzor kell. Ebben az eszközben kevesebb van.
 727|Így kapod meg a kulcsot: {company} útmutatója
 728|Hozzáférési kulcsok
-729|A galériában sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket.
+729|A könyvtárban sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket. Tarts biztonsági másolatot két eszközön.
+730|A könyvtár magától megőrzi a képeidet, dokumentumaidat és fájljaidat. A dokumentumok és a Word-űrlapok PDF-ként tölthetők le.
+731|Hétfőtől péntekig
+732|Minden hónapban
+733|Ki csinálja?
+734|Csináld most
+735|Kész a válasz
+736|Ez nem sikerült
+737|A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.
+738|A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
+739|Nem használunk sütiket. A webhely csak a nyelvedet és a bejelentkezésedet jegyzi meg, a saját böngésződben. Nem mentjük el a csevegéseidet, fotóidat és fájljaidat. Csak azt őrizzük meg, amire a fiókodnak szüksége van, például az e-mail-címedet. Ha fizetsz, a kártyaadataidat a fizetési cég őrzi, nem mi.
+740|A saját felhőtárhelyed

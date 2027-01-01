@@ -32,6 +32,7 @@
 "freeHours": "10 tundi nädalas",
 "freeMessages": "20 sõnumit päevas",
 "haveAccount": "Mul on juba konto",
+"help": "Abi",
 "helpAdd": [
 "Lisa võti",
 "1. Ava Seaded ja seejärel Lisa võti.",
@@ -47,9 +48,11 @@
 ],
 "helpWhat": [
 "Mis on võti",
+"CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.",
 "CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.",
 "Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.",
-"Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse."
+"Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse.",
+"CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad."
 ],
 "helpWhere": [
 "Kust iga võtme saab",
@@ -74,6 +77,7 @@
 "manage": "Tühista, vaheta kaarti või vaata kviitungeid",
 "month": "Kuu",
 "next": "Jätka",
+"noCookies": "Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.",
 "noMessageCap": "20 sõnumi päevapiiri pole",
 "noTimeLimit": "Ajapiirangut pole",
 "noticeTitle": "Enne alustamist",
@@ -83,6 +87,7 @@
 "passKeys": "Ligipääsuvõtmed",
 "payFailed": "Makse ei läinud läbi. Proovi varsti uuesti.",
 "payFor": "CollabRater annab sinu tehisintellektidele ühise koha koos töötamiseks. Nad näevad üksteise vastuseid, igaüks räägib enda eest ja sinu heakskiidetud muudatused lähevad ühte ühisesse plaani.",
+"payKeys": "CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.",
 "payWaiting": "Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.",
 "planPaid": "Pakett: tasuline. Ajapiirangut ega 20 sõnumi päevapiiri pole.",
 "plansTitle": "Paketid",

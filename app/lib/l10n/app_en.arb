@@ -1022,7 +1022,7 @@
       }
     }
   },
-  "gallery": "Gallery",
+  "gallery": "Library",
   "galleryEmpty": "There are no pictures yet. Pictures you add and pictures the AIs make will show here.",
   "copyPictures": "Only the pictures and diagrams, as files",
   "pictureCopied": "The picture is copied. You can paste it now.",
@@ -1167,7 +1167,7 @@
   "schedOnce": "Once",
   "schedDaily": "Every day",
   "schedWeekly": "Every week",
-  "schedNote": "CollabRater does it at that time if the app is open. If it is closed, it does it the next time you open it. The answer is in a new chat.",
+  "schedNote": "On Android, CollabRater works at about the set time, even when it is closed, and sends you a notice. On other devices the app has to be open. If it was closed, it does the work when you open it. The answer is in a new chat.",
   "finances": "Personal finances",
   "finAmount": "Amount",
   "finWhat": "What for?",
@@ -1276,5 +1276,16 @@
     }
   },
   "passKeys": "Pass keys",
-  "galleryFull": "The Gallery holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device."
+  "galleryFull": "The Library holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device. Keep a backup on two devices.",
+  "galleryKeeps": "The Library keeps your pictures, documents and files by itself. Documents and Word forms come down as PDF.",
+  "schedWorkdays": "Monday to Friday",
+  "schedMonthly": "Every month",
+  "schedWho": "Who does it?",
+  "schedNow": "Do it now",
+  "schedReady": "The answer is ready",
+  "schedFailed": "This could not be done",
+  "payKeys": "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
+  "payCloud": "CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.",
+  "noCookies": "We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.",
+  "ownCloud": "Your own cloud storage"
 }
