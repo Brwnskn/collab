@@ -40,9 +40,15 @@
 "4. Vrať se, vlož klíč a klepni na Vyzkoušet a uložit.",
 "CollabRater klíč vyzkouší, než ho uloží. Aplikace ukáže kroky ve tvém jazyce a odkaz na návod firmy, pokud nějaký má. Mnohé z těch návodů jsou jen v angličtině."
 ],
+"helpSafe": [
+"Udrž své klíče v bezpečí",
+"Tvoje klíče zůstávají zamčené na tomto zařízení a nikdy se nedostanou k CollabRateru. Pro větší ochranu klepni na Zamknout moje klíče heslem. Pak ho zadáš jednou při každém otevření aplikace. Ztracené heslo nejde obnovit, ale klíče můžeš přidat znovu. Klíč nikdy s nikým nesdílej."
+],
 "helpWhat": [
 "Co je klíč",
-"CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy."
+"CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.",
+"S klíčem si tahle AI může sednout k tvému stolu. Můžeš se jí ptát, mluvit s ní nahlas a nechat ji s ostatními psát a kontrolovat tvou práci. Klíč je tvůj. Tvé otázky jdou přímo té AI firmě a CollabRater k její ceně nic nepřidává.",
+"Klíč vytvoříš jednou pro každou firmu, ne pro každou otázku. Je zamčený ve tvém zařízení a nikdy se nedostane ke CollabRater. Když chceš přestat, smaž klíč na webu firmy. Pak už nikde nefunguje. Není to passkey, kterým se na telefonu přihlašuje bez hesla."
 ],
 "helpWhere": [
 "Kde získáš jednotlivé klíče",
@@ -73,6 +79,7 @@
 "otherEmail": "Použít jiný e-mail nebo poslat nový kód",
 "paidShort": "Placený tarif: bez časového limitu",
 "paidWith": "Placeno přes: {store}",
+"passKeys": "Přístupové klíče",
 "payFailed": "Platba neprošla. Zkus to za chvíli znovu.",
 "payFor": "CollabRater dává tvým AI jeden společný prostor k práci. Vidí odpovědi ostatních, každá mluví sama za sebe a změny, které schválíš, jdou do jednoho společného plánu.",
 "payWaiting": "Platba se ještě potvrzuje. Placený tarif se otevře, jakmile dorazí.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktivní čas chatu",
 "safetyNotice": "CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy komukoli. Chaty kontrolujeme kvůli bezpečnosti. Pokud uvidíme vážné riziko, zaznamenáme jen jeho druh, nikdy tvá slova. Tento záznam může posoudit člověk a můžeme to oznámit policii nebo jinému úřadu. CollabRater není tísňová služba a nesleduje každý chat. Pokud jsi v nebezpečí ty nebo někdo jiný, zavolej na místní tísňovou linku.",
 "sendCode": "Poslat kód",
-"setupKeys": "Získej klíče",
 "signIn": "Přihlásit se",
 "signInAgain": "Přihlas se prosím znovu.",
 "signOut": "Odhlásit se",

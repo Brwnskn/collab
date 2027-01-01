@@ -123,6 +123,8 @@ Las Rondas adicionales entre las IA deciden cuánto debaten las IA antes de que 
 # Tus propias claves
 ## Qué es una clave
 CollabRater no puede funcionar sin una clave. Una clave es un código largo de una empresa de IA, y conecta CollabRater con la IA de esa empresa. Una suscripción como ChatGPT Plus no incluye una clave. Las claves se crean aparte, en la página de claves de la empresa.
+Con una clave, esa IA puede sentarse a tu mesa. Puedes hacerle preguntas, hablar con ella en voz alta y dejar que escriba y revise tu trabajo con las demás. La clave es tuya. Tus preguntas van directamente a esa empresa de IA, y CollabRater no añade nada a su precio.
+Creas una clave una sola vez por empresa, no por cada pregunta. Se guarda bloqueada en tu dispositivo y nunca llega a CollabRater. Si quieres dejarlo, borra la clave en el sitio web de la empresa. Entonces deja de funcionar en todas partes. No es la «passkey» que usan los teléfonos para entrar sin contraseña.
 ## Añadir una clave
 1. Abre Ajustes y luego Claves.
 2. Busca la IA que quieres y toca el botón que abre su página de claves.

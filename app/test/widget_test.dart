@@ -812,6 +812,25 @@ void main() {
       await close(tester, world);
     });
 
+    test('the page about pass keys finds its topics', () {
+      final titles = [for (final s in helpWords['en']!) for (final t in s.topics) t.title];
+      expect(titles, containsAll(passKeyTopics));
+      for (final MapEntry(key: language, value: sections) in helpWords.entries) {
+        expect(sections.fold(0, (n, s) => n + s.topics.length), titles.length, reason: language);
+      }
+    });
+
+    testWidgets('Settings says in one short paragraph what a pass key is, with a button for more', (tester) async {
+      final world = await open(tester, signIn: true);
+      await menu(tester);
+      await tap(tester, find.byKey(const Key('settings')));
+      expect(find.byKey(const Key('passKeys')), findsOneWidget);
+      await tap(tester, find.byKey(const Key('passKeys')));
+      expect(find.textContaining('Your questions go straight to that AI company'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
     test('every AI in the lists has the address of its key page', () {
       for (final a in [...allAis, ...fieldAis]) {
         // EuroLLM only exists in the automatic tests, and nobody gives a key for it.
@@ -2113,6 +2132,15 @@ void main() {
 
       expect(find.text('Step 1 of 2'), findsOneWidget);
       expect(find.textContaining('One free key is enough to start'), findsOneWidget);
+      // One short paragraph on what a pass key is, and a button for the rest.
+      expect(find.text('Pass keys'), findsOneWidget);
+      expect(find.textContaining('A key is a long password'), findsOneWidget);
+      await tap(tester, find.byKey(const Key('passKeys')));
+      expect(find.textContaining('that AI can take a seat at your table'), findsOneWidget);
+      expect(find.textContaining('not the passkey that phones use'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
       expect(w.settings.place, 'us', reason: 'the app takes over what it knows');
       expect(tester.widget<FilledButton>(find.byKey(const Key('setupNext'))).onPressed, isNull, reason: 'no key, no going on');
       await everyLanguage('keys');

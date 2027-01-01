@@ -68,3 +68,4 @@
 - **Jan 1, 2027, Carl by voice:** CollabRater is sold in the stores only: Google Play, the App Store, the Microsoft Store and the Amazon Appstore. Linux is sold on B²'s own site. The website sends people to the store of their device.
 - **Jan 1, 2027, Carl by voice:** Kindle (Amazon Fire) tablets are in now. D19 said later.
 - **Jan 1, 2027, Carl by voice:** The voices are add-ons, the same way for Microsoft, Apple, Amazon and Linux.
+- **Jan 1, 2027, Carl by voice:** The keys are called pass keys. One page tells all about them, on the website and in the Help. The start and Settings have a short paragraph that breaks off, with a blue More right behind it. The pictures for the Help are put to the side until Carl says so.

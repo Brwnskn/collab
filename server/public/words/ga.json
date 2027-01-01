@@ -40,9 +40,15 @@
 "4. Tar ar ais, greamaigh an eochair agus tapáil Triail agus sábháil.",
 "Triaileann CollabRater an eochair sula sábhálann sé í. Taispeánann an aip na céimeanna i do theanga féin, agus nasc chuig treoir an chomhlachta má tá ceann ann. Is i mBéarla amháin atá go leor de na treoracha sin."
 ],
+"helpSafe": [
+"Coinnigh d’eochracha slán",
+"Fanann d’eochracha faoi ghlas ar an ngléas seo agus ní théann siad chuig CollabRater riamh. Le haghaidh cosaint bhreise, tapáil Cuir pasfhocal ar m’eochracha. Ansin cuireann tú isteach é uair amháin gach uair a osclaíonn tú an aip. Ní féidir pasfhocal caillte a fháil ar ais, ach is féidir leat d’eochracha a chur leis arís. Ná roinn eochair le haon duine riamh."
+],
 "helpWhat": [
 "Cad is eochair ann",
-"Ní féidir le CollabRater rith gan eochair. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta."
+"Ní féidir le CollabRater rith gan eochair. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta.",
+"Le heochair, is féidir leis an IS sin suí ag do bhord. Is féidir leat ceisteanna a chur uirthi, labhairt léi os ard, agus ligean di do chuid oibre a scríobh agus a sheiceáil leis na cinn eile. Is leatsa an eochair. Téann do cheisteanna díreach chuig an gcomhlacht IS sin, agus ní chuireann CollabRater aon rud lena phraghas.",
+"Cruthaíonn tú eochair uair amháin do gach comhlacht, ní do gach ceist. Coinnítear faoi ghlas ar do ghléas í agus ní théann sí chuig CollabRater choíche. Más mian leat stopadh, scrios an eochair ar shuíomh an chomhlachta. Ní oibríonn sí áit ar bith ansin. Ní hí seo an passkey a úsáideann fóin chun síniú isteach gan pasfhocal."
 ],
 "helpWhere": [
 "Cá bhfaighidh tú gach eochair",
@@ -73,6 +79,7 @@
 "otherEmail": "Úsáid ríomhphost eile nó seol cód nua",
 "paidShort": "Plean íoctha: gan teorainn ama",
 "paidWith": "Íoctha trí: {store}",
+"passKeys": "Eochracha rochtana",
 "payFailed": "Níor éirigh leis an íocaíocht. Bain triail eile as i gceann tamaill.",
 "payFor": "Tugann CollabRater áit roinnte amháin do do IS-anna le hoibriú le chéile. Feiceann siad freagraí a chéile, labhraíonn gach ceann ar a shon féin, agus téann na hathruithe a cheadaíonn tú isteach i bplean roinnte amháin.",
 "payWaiting": "Tá an íocaíocht á deimhniú fós. Osclaítear an plean íoctha a luaithe a thagann sí.",
@@ -89,7 +96,6 @@
 "rowTime": "Am comhrá gníomhach",
 "safetyNotice": "Níl cead agat CollabRater a úsáid chun bagairt ar aon duine, ná chun dochar a phleanáil ná a dhéanamh. Seiceálaimid comhráite ar mhaithe le sábháilteacht. Má fheicimid baol tromchúiseach, ní nótálaimid ach an cineál baoil atá ann, agus ní nótálaimid d’fhocail riamh. Féadfaidh duine féachaint ar an nóta sin, agus féadfaimid na póilíní nó údarás eile a chur ar an eolas. Ní seirbhís éigeandála é CollabRater agus ní fhaireann sé gach comhrá. Má tá tusa nó duine eile i mbaol, glaoigh ar an uimhir éigeandála áitiúil.",
 "sendCode": "Seol mo chód",
-"setupKeys": "Faigh d’eochracha",
 "signIn": "Sínigh isteach",
 "signInAgain": "Sínigh isteach arís, le do thoil.",
 "signOut": "Sínigh amach",

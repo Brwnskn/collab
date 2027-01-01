@@ -122,6 +122,8 @@ Unter einer Antwort kannst du bei dieser KI nachfragen oder auf „Diese Antwort
 # Deine eigenen Schlüssel
 ## Was ein Schlüssel ist
 CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.
+Mit einem Schlüssel kann sich diese KI an deinen Tisch setzen. Du kannst ihr Fragen stellen, laut mit ihr reden und sie mit den anderen deine Arbeit schreiben und prüfen lassen. Der Schlüssel gehört dir. Deine Fragen gehen direkt an dieses KI-Unternehmen, und CollabRater schlägt nichts auf den Preis auf.
+Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet.
 ## Einen Schlüssel hinzufügen
 1. Öffne die Einstellungen und dann „Deine Schlüssel“.
 2. Such die gewünschte KI und tippe auf die Taste, die ihre Schlüsselseite öffnet.

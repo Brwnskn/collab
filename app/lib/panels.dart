@@ -15,6 +15,7 @@ import 'device.dart';
 import 'export.dart';
 import 'languages.dart';
 import 'files.dart';
+import 'help.dart' show PassKeysNote;
 import 'models.dart';
 import 'pay.dart';
 import 'safety.dart';
@@ -759,6 +760,7 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () { Navigator.pop(context); onAccount(); }, child: Text(t.accountTitle)),
                 OutlinedButton(onPressed: () => showUpgrade(context, w), child: Text(t.plansTitle)),
+                const PassKeysNote(),
                 OutlinedButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle)),
               ]),
               heading(context, t.chat),

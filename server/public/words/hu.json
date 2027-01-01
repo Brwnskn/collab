@@ -40,9 +40,15 @@
 "4. Gyere vissza, illeszd be a kulcsot, és koppints a Kipróbálás és mentés gombra.",
 "A CollabRater kipróbálja a kulcsot, mielőtt elmenti. Az alkalmazás a te nyelveden mutatja a lépéseket, és linket ad a cég saját útmutatójához, ha van ilyen. Sok ilyen útmutató csak angolul érhető el."
 ],
+"helpSafe": [
+"Vigyázz a kulcsaidra",
+"A kulcsaid zárolva maradnak ezen az eszközön, és soha nem kerülnek a CollabRaterhez. További védelemért koppints a Kulcsaim zárolása jelszóval gombra. Ezután a jelszót az alkalmazás minden megnyitásakor egyszer be kell írnod. Az elveszett jelszó nem állítható vissza, de a kulcsaidat újra hozzáadhatod. Soha ne oszd meg a kulcsodat senkivel."
+],
 "helpWhat": [
 "Mi az a kulcs",
-"A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán."
+"A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.",
+"Kulccsal ez az MI leülhet az asztalodhoz. Kérdezhetsz tőle, beszélgethetsz vele hangosan, és a többiekkel együtt megírhatja és ellenőrizheti a munkádat. A kulcs a tiéd. A kérdéseid egyenesen ahhoz az MI-céghez mennek, és a CollabRater semmit sem tesz rá az árára.",
+"Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be."
 ],
 "helpWhere": [
 "Hol szerezhetők be a kulcsok",
@@ -73,6 +79,7 @@
 "otherEmail": "Másik e-mail-cím vagy új kód küldése",
 "paidShort": "Fizetős csomag: nincs időkorlát",
 "paidWith": "Fizetés helye: {store}",
+"passKeys": "Hozzáférési kulcsok",
 "payFailed": "A fizetés nem sikerült. Próbáld újra kicsit később.",
 "payFor": "A CollabRater egy közös teret ad az MI-idnek, ahol együtt dolgoznak. Látják egymás válaszait, mindegyik a saját nevében beszél, és az általad jóváhagyott változások egy közös tervbe kerülnek.",
 "payWaiting": "A fizetés megerősítése még tart. A fizetős csomag megnyílik, amint megérkezik.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktív csevegési idő",
 "safetyNotice": "A CollabRatert nem használhatod fenyegetésre, sem arra, hogy bárkinek ártó dolgot tervezz vagy kárt okozz. A csevegéseket a biztonság érdekében ellenőrizzük. Ha komoly veszélyt látunk, csak azt jegyezzük fel, milyen fajta, a szavaidat soha. Ezt a feljegyzést egy ember megnézheti, és értesíthetjük a rendőrséget vagy más hatóságot. A CollabRater nem segélyszolgálat, és nem figyel minden csevegést. Ha te vagy valaki más veszélyben van, hívd a helyi segélyhívó számot.",
 "sendCode": "Kérem a kódot",
-"setupKeys": "Szerezd be a kulcsaidat",
 "signIn": "Bejelentkezés",
 "signInAgain": "Kérjük, jelentkezz be újra.",
 "signOut": "Kijelentkezés",

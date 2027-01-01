@@ -40,9 +40,15 @@
 "4. Vrni se, prilepi ključ in tapni Preizkusi in shrani.",
 "CollabRater ključ preizkusi, preden ga shrani. Aplikacija pokaže korake v tvojem jeziku in povezavo do vodnika podjetja, če ga ima. Veliko teh vodnikov je samo v angleščini."
 ],
+"helpSafe": [
+"Varuj svoje ključe",
+"Tvoji ključi ostanejo zaklenjeni v tej napravi in nikoli ne gredo v CollabRater. Za dodatno zaščito tapni Zakleni moje ključe z geslom. Potem geslo vpišeš enkrat ob vsakem odprtju aplikacije. Izgubljenega gesla ni mogoče obnoviti, ključe pa lahko dodaš znova. Ključa nikoli ne deli z nikomer."
+],
 "helpWhat": [
 "Kaj je ključ",
-"CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju."
+"CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju.",
+"S ključem lahko ta UI sede za tvojo mizo. Lahko jo sprašuješ, se z njo na glas pogovarjaš in ji pustiš, da z drugimi piše in preverja tvoje delo. Ključ je tvoj. Tvoja vprašanja gredo naravnost temu podjetju za UI, CollabRater pa k njegovi ceni ne doda ničesar.",
+"Ključ ustvariš enkrat za vsako podjetje, ne za vsako vprašanje. Zaklenjen je v tvoji napravi in nikoli ne pride do CollabRater. Če želiš prenehati, ključ izbriši na spletni strani podjetja. Potem ne deluje več nikjer. To ni passkey, s katerim se na telefonu prijaviš brez gesla."
 ],
 "helpWhere": [
 "Kje dobiš posamezni ključ",
@@ -73,6 +79,7 @@
 "otherEmail": "Uporabi drug e-naslov ali pošlji novo kodo",
 "paidShort": "Plačljiv paket: brez časovne omejitve",
 "paidWith": "Plačano prek: {store}",
+"passKeys": "Dostopni ključi",
 "payFailed": "Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.",
 "payFor": "CollabRater da tvojim UI en skupen prostor za sodelovanje. Vidijo odgovore drug drugega, vsaka govori v svojem imenu, spremembe, ki jih odobriš, pa gredo v en skupen načrt.",
 "payWaiting": "Plačilo se še potrjuje. Plačljivi paket se odpre takoj, ko prispe.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktivni čas klepeta",
 "safetyNotice": "CollabRaterja ne smeš uporabljati za grožnje ali za načrtovanje ali povzročanje škode komurkoli. Klepete preverjamo zaradi varnosti. Če opazimo resno tveganje, zabeležimo samo, kakšne vrste je, nikoli tvojih besed. To zabeležko lahko pregleda človek in lahko obvestimo policijo ali drug organ. CollabRater ni služba za nujno pomoč in ne spremlja vsakega klepeta. Če si ti ali kdo drug v nevarnosti, pokliči lokalno številko za klic v sili.",
 "sendCode": "Pošlji mi kodo",
-"setupKeys": "Pridobi ključe",
 "signIn": "Prijava",
 "signInAgain": "Prosimo, prijavi se znova.",
 "signOut": "Odjava",

@@ -40,9 +40,15 @@
 "4. Reviens, colle la clé et touche Tester et enregistrer.",
 "CollabRater teste la clé avant de l’enregistrer. L’application montre les étapes dans ta langue, et un lien vers le guide de l’entreprise s’il existe. Beaucoup de ces guides sont seulement en anglais."
 ],
+"helpSafe": [
+"Protéger tes clés",
+"Tes clés restent verrouillées sur cet appareil et ne vont jamais à CollabRater. Pour plus de protection, touche Verrouiller mes clés avec un mot de passe. Tu l’entres alors à chaque ouverture de l’application. Un mot de passe perdu ne peut pas être récupéré, mais tu peux ajouter tes clés de nouveau. Ne partage jamais une clé."
+],
 "helpWhat": [
 "Ce qu’est une clé",
-"CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par une entreprise d’IA, qui relie CollabRater à son IA. Un abonnement comme ChatGPT Plus ne comprend pas de clé. Les clés se créent à part, sur la page des clés de l’entreprise."
+"CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par une entreprise d’IA, qui relie CollabRater à son IA. Un abonnement comme ChatGPT Plus ne comprend pas de clé. Les clés se créent à part, sur la page des clés de l’entreprise.",
+"Avec une clé, cette IA peut s’asseoir à ta table. Tu peux lui poser des questions, lui parler à voix haute et la laisser écrire et vérifier ton travail avec les autres. La clé est à toi. Tes questions vont directement à cette entreprise d’IA, et CollabRater n’ajoute rien à son prix.",
+"Tu crées une clé une seule fois par entreprise, pas pour chaque question. Elle est gardée verrouillée sur ton appareil et n’est jamais envoyée à CollabRater. Si tu veux arrêter, supprime la clé sur le site de l’entreprise. Elle ne marche alors plus nulle part. Ce n’est pas le « passkey » qui sert à se connecter sans mot de passe sur un téléphone."
 ],
 "helpWhere": [
 "Où obtenir chaque clé",
@@ -73,6 +79,7 @@
 "otherEmail": "Utiliser une autre adresse ou envoyer un nouveau code",
 "paidShort": "Forfait payant : pas de limite de temps",
 "paidWith": "Payé via : {store}",
+"passKeys": "Clés d’accès",
 "payFailed": "Le paiement n’a pas abouti. Réessaie dans un moment.",
 "payFor": "CollabRater donne à tes IA un seul espace pour travailler ensemble. Elles voient les réponses des autres, chacune parle pour elle-même, et les changements que tu approuves entrent dans un plan commun.",
 "payWaiting": "Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.",
@@ -89,7 +96,6 @@
 "rowTime": "Temps de discussion actif",
 "safetyNotice": "Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, préparer un acte nuisible ou faire du mal à qui que ce soit. Nous vérifions les discussions pour la sécurité. Si nous voyons un risque grave, nous notons seulement de quel type il est, jamais tes mots. Une personne peut consulter cette note, et nous pouvons prévenir la police ou une autre autorité. CollabRater n’est pas un service d’urgence et ne surveille pas toutes les discussions. Si toi ou quelqu’un d’autre êtes en danger, appelle le numéro d’urgence local.",
 "sendCode": "Envoyer mon code",
-"setupKeys": "Obtiens tes clés",
 "signIn": "Se connecter",
 "signInAgain": "Reconnecte-toi, s’il te plaît.",
 "signOut": "Se déconnecter",

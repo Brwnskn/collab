@@ -123,6 +123,8 @@ I Giri aggiuntivi tra le IA stabiliscono quanto le IA discutono prima che tu ric
 # Le tue chiavi
 ## Che cos’è una chiave
 CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.
+Con una chiave, quell’IA può sedersi al tuo tavolo. Puoi farle domande, parlarle a voce e farle scrivere e controllare il tuo lavoro insieme alle altre. La chiave è tua. Le tue domande vanno direttamente a quell’azienda di IA, e CollabRater non aggiunge nulla al suo prezzo.
+Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password.
 ## Aggiungere una chiave
 1. Apri Impostazioni e poi Chiavi.
 2. Trova l’IA che vuoi e tocca il pulsante che apre la sua pagina delle chiavi.

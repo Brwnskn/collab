@@ -122,6 +122,8 @@ Les tours supplémentaires entre les IA décident combien de temps elles discute
 # Tes propres clés
 ## Ce qu’est une clé
 CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par une entreprise d’IA, qui relie CollabRater à son IA. Un abonnement comme ChatGPT Plus ne comprend pas de clé. Les clés se créent à part, sur la page des clés de l’entreprise.
+Avec une clé, cette IA peut s’asseoir à ta table. Tu peux lui poser des questions, lui parler à voix haute et la laisser écrire et vérifier ton travail avec les autres. La clé est à toi. Tes questions vont directement à cette entreprise d’IA, et CollabRater n’ajoute rien à son prix.
+Tu crées une clé une seule fois par entreprise, pas pour chaque question. Elle est gardée verrouillée sur ton appareil et n’est jamais envoyée à CollabRater. Si tu veux arrêter, supprime la clé sur le site de l’entreprise. Elle ne marche alors plus nulle part. Ce n’est pas le « passkey » qui sert à se connecter sans mot de passe sur un téléphone.
 ## Ajouter une clé
 1. Ouvre Réglages, puis Clés.
 2. Trouve l’IA voulue et touche le bouton qui ouvre sa page des clés.

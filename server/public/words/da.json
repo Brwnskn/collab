@@ -40,9 +40,15 @@
 "4. Kom tilbage, sæt nøglen ind, og tryk på Test og gem.",
 "CollabRater tester nøglen, før den gemmes. Appen viser trinene på dit sprog og et link til firmaets egen vejledning, hvis der er en. Mange af de vejledninger findes kun på engelsk."
 ],
+"helpSafe": [
+"Pas på dine nøgler",
+"Dine nøgler ligger låst på denne enhed og kommer aldrig til CollabRater. Vil du have ekstra beskyttelse, så tryk på Lås mine nøgler med en adgangskode. Så skriver du den én gang, hver gang du åbner appen. En mistet adgangskode kan ikke genskabes, men du kan tilføje dine nøgler igen. Del aldrig en nøgle med nogen."
+],
 "helpWhat": [
 "Hvad en nøgle er",
-"CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside."
+"CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.",
+"Med en nøgle kan den AI få en plads ved dit bord. Du kan stille den spørgsmål, tale højt med den og lade den skrive og tjekke dit arbejde sammen med de andre. Nøglen er din. Dine spørgsmål går direkte til det AI-firma, og CollabRater lægger intet oven i prisen.",
+"Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode."
 ],
 "helpWhere": [
 "Hvor du får hver nøgle",
@@ -73,6 +79,7 @@
 "otherEmail": "Brug en anden e-mail, eller send en ny kode",
 "paidShort": "Betalt abonnement: ingen tidsgrænse",
 "paidWith": "Betalt gennem: {store}",
+"passKeys": "Adgangsnøgler",
 "payFailed": "Betalingen gik ikke igennem. Prøv igen om lidt.",
 "payFor": "CollabRater giver dine AI’er ét fælles sted at arbejde sammen. De ser hinandens svar, hver taler for sig selv, og de ændringer, du godkender, kommer i én fælles plan.",
 "payWaiting": "Betalingen er stadig ved at blive bekræftet. Betalingsplanen åbner, så snart den er kommet.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktiv chattid",
 "safetyNotice": "Du må ikke bruge CollabRater til at true nogen eller til at planlægge eller forvolde skade. Vi tjekker chats af hensyn til sikkerheden. Hvis vi ser en alvorlig risiko, noterer vi kun, hvilken slags det er, aldrig dine ord. Et menneske kan se på notatet, og vi kan underrette politiet eller en anden myndighed. CollabRater er ikke en alarmtjeneste og overvåger ikke alle chats. Hvis du eller en anden er i fare, så ring til det lokale alarmnummer.",
 "sendCode": "Send min kode",
-"setupKeys": "Få dine nøgler",
 "signIn": "Log ind",
 "signInAgain": "Log venligst ind igen.",
 "signOut": "Log ud",

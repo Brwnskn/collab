@@ -703,5 +703,7 @@
   "endedTwo": "Du kan lave dit arbejde om til filer, du kan bruge, for eksempel Word-filer.",
   "endedSave": "Gem mit arbejde som filer",
   "tooSmall": "CollabRater kræver mindst 3 GB hukommelse og en processor med mindst 2 kerner. Denne enhed har mindre.",
-  "keyGuide": "Sådan får du nøglen: vejledning fra {company}"
+  "keyGuide": "Sådan får du nøglen: vejledning fra {company}",
+  "passKeys": "Adgangsnøgler",
+  "moreInfo": "More information"
 }

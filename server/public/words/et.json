@@ -40,9 +40,15 @@
 "4. Tule tagasi, kleebi võti ja puuduta Proovi ja salvesta.",
 "CollabRater proovib võtme läbi, enne kui selle salvestab. Rakendus näitab samme sinu keeles ja linki ettevõtte enda juhendile, kui see on olemas. Paljud neist juhenditest on ainult inglise keeles."
 ],
+"helpSafe": [
+"Hoia oma võtmed turvaliselt",
+"Sinu võtmed jäävad sellesse seadmesse lukustatuks ega jõua kunagi CollabRaterini. Lisakaitseks puuduta Lukusta minu võtmed parooliga. Siis sisestad selle üks kord iga kord, kui rakenduse avad. Kadunud parooli ei saa taastada, kuid saad oma võtmed uuesti lisada. Ära kunagi jaga võtit kellegagi."
+],
 "helpWhat": [
 "Mis on võti",
-"CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel."
+"CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.",
+"Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.",
+"Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse."
 ],
 "helpWhere": [
 "Kust iga võtme saab",
@@ -73,6 +79,7 @@
 "otherEmail": "Kasuta teist aadressi või saada uus kood",
 "paidShort": "Tasuline pakett: ajapiirangut pole",
 "paidWith": "Makstud: {store}",
+"passKeys": "Ligipääsuvõtmed",
 "payFailed": "Makse ei läinud läbi. Proovi varsti uuesti.",
 "payFor": "CollabRater annab sinu tehisintellektidele ühise koha koos töötamiseks. Nad näevad üksteise vastuseid, igaüks räägib enda eest ja sinu heakskiidetud muudatused lähevad ühte ühisesse plaani.",
 "payWaiting": "Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktiivne vestlusaeg",
 "safetyNotice": "CollabRaterit ei tohi kasutada kellegi ähvardamiseks ega kahju kavandamiseks või tekitamiseks. Kontrollime vestlusi turvalisuse huvides. Kui näeme tõsist ohtu, märgime üles ainult selle liigi, mitte kunagi sinu sõnu. Inimene võib seda märget vaadata ja me võime teavitada politseid või muud asutust. CollabRater ei ole hädaabiteenus ega jälgi iga vestlust. Kui sina või keegi teine on ohus, helista kohalikule hädaabinumbrile.",
 "sendCode": "Saada mulle kood",
-"setupKeys": "Hangi võtmed",
 "signIn": "Logi sisse",
 "signInAgain": "Palun logi uuesti sisse.",
 "signOut": "Logi välja",

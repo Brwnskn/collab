@@ -40,9 +40,15 @@
 "4. Erġa’ lura, waħħal iċ-ċavetta u agħfas Ipprova u żomm.",
 "CollabRater jipprova ċ-ċavetta qabel iżommha. L-app turi l-passi bil-lingwa tiegħek, u link għall-gwida tal-kumpanija jekk ikollha waħda. Ħafna minn dawk il-gwidi huma bl-Ingliż biss."
 ],
+"helpSafe": [
+"Żomm iċ-ċwievet tiegħek fis-sigur",
+"Iċ-ċwievet tiegħek jibqgħu msakkra f’dan l-apparat u qatt ma jmorru għand CollabRater. Għal aktar protezzjoni, agħfas Sakkar iċ-ċwievet tiegħi b’password. Imbagħad iddaħħalha darba kull meta tiftaħ l-app. Password mitlufa ma tistax tinġieb lura, iżda tista’ terġa’ żżid iċ-ċwievet tiegħek. Qatt m’għandek taqsam ċavetta ma’ ħadd."
+],
 "helpWhat": [
 "X’inhi ċavetta",
-"CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija."
+"CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija.",
+"B’ċavetta, dik l-IA tista’ tpoġġi bilqiegħda fuq il-mejda tiegħek. Tista’ tagħmlilha mistoqsijiet, titkellem magħha b’leħen għoli, u tħalliha tikteb u tiċċekkja xogħlok mal-oħrajn. Iċ-ċavetta hija tiegħek. Il-mistoqsijiet tiegħek imorru direttament għand dik il-kumpanija tal-IA, u CollabRater ma jżid xejn mal-prezz tagħha.",
+"Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password."
 ],
 "helpWhere": [
 "Minn fejn tieħu kull ċavetta",
@@ -73,6 +79,7 @@
 "otherEmail": "Uża email ieħor jew ibgħat kodiċi ġdid",
 "paidShort": "Pjan imħallas: mingħajr limitu ta’ ħin",
 "paidWith": "Imħallas permezz ta’: {store}",
+"passKeys": "Ċwievet tal-aċċess",
 "payFailed": "Il-ħlas ma għaddiex. Erġa’ pprova ftit ieħor.",
 "payFor": "CollabRater jagħti lill-AIs tiegħek post wieħed komuni fejn jaħdmu flimkien. Jaraw ir-risposti ta’ xulxin, kull wieħed jitkellem għalih innifsu, u l-bidliet li tapprova jidħlu fi pjan komuni wieħed.",
 "payWaiting": "Il-ħlas għadu qed jiġi kkonfermat. Il-pjan imħallas jinfetaħ hekk kif jasal.",
@@ -89,7 +96,6 @@
 "rowTime": "Ħin attiv taċ-chat",
 "safetyNotice": "Ma tistax tuża CollabRater biex thedded, tippjana jew tagħmel ħsara lil xi ħadd. Niċċekkjaw iċ-chats għas-sigurtà. Jekk naraw riskju serju, inniżżlu biss x’tip ta’ riskju hu, qatt kliemek. Persuna tista’ tara din in-nota, u nistgħu ngħarrfu lill-pulizija jew lil awtorità oħra. CollabRater mhuwiex servizz ta’ emerġenza u ma jarax kull chat. Jekk int jew xi ħadd ieħor fil-periklu, ċempel in-numru lokali tal-emerġenza.",
 "sendCode": "Ibgħatli l-kodiċi",
-"setupKeys": "Ġib iċ-ċwievet tiegħek",
 "signIn": "Idħol",
 "signInAgain": "Jekk jogħġbok erġa’ idħol.",
 "signOut": "Oħroġ",

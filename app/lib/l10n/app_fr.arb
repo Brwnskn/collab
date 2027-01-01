@@ -703,5 +703,7 @@
   "endedTwo": "Tu peux transformer ton travail en fichiers utilisables, par exemple des fichiers Word.",
   "endedSave": "Enregistrer mon travail en fichiers",
   "tooSmall": "CollabRater a besoin d’au moins 3 Go de mémoire et d’un processeur d’au moins 2 cœurs. Cet appareil en a moins.",
-  "keyGuide": "Comment obtenir la clé : guide de {company}"
+  "keyGuide": "Comment obtenir la clé : guide de {company}",
+  "passKeys": "Clés d’accès",
+  "moreInfo": "More information"
 }

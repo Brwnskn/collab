@@ -8,7 +8,7 @@ arb = pathlib.Path('app/lib/l10n')
 site = pathlib.Path('server/public')
 page = ''.join((site / f'{n}.html').read_text() for n in ('index', 'keys', 'legal'))
 used = set(re.findall(r'data-t(?:-help)?="(\w+)"', page)) | set(re.findall(r"\bT\('(\w+)'", (site / 'site.js').read_text())) | set(re.findall(r": '@(\w+)'", (site / 'site.js').read_text()))
-HELP = {'helpWhat': 'What a key is', 'helpAdd': 'Add a key', 'helpWhere': 'Where to get each key', 'helpWhose': 'Who is responsible for your keys'}
+HELP = {'helpWhat': 'What a key is', 'helpAdd': 'Add a key', 'helpWhere': 'Where to get each key', 'helpWhose': 'Who is responsible for your keys', 'helpSafe': 'Keep your keys safe'}
 
 
 def topics(code):

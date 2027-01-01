@@ -123,6 +123,8 @@ Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, 
 # Dine egne nøgler
 ## Hvad en nøgle er
 CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.
+Med en nøgle kan den AI få en plads ved dit bord. Du kan stille den spørgsmål, tale højt med den og lade den skrive og tjekke dit arbejde sammen med de andre. Nøglen er din. Dine spørgsmål går direkte til det AI-firma, og CollabRater lægger intet oven i prisen.
+Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode.
 ## Tilføj en nøgle
 1. Åbn Indstillinger og derefter Nøgler.
 2. Find den AI, du vil have, og tryk på knappen, der åbner dens nøgleside.

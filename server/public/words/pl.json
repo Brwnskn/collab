@@ -40,9 +40,15 @@
 "4. Wróć, wklej klucz i dotknij Sprawdź i zapisz.",
 "CollabRater sprawdza klucz, zanim go zapisze. Aplikacja pokazuje kroki w twoim języku oraz link do poradnika firmy, jeśli go ma. Wiele z tych poradników jest tylko po angielsku."
 ],
+"helpSafe": [
+"Dbaj o bezpieczeństwo kluczy",
+"Twoje klucze są zablokowane na tym urządzeniu i nigdy nie trafiają do CollabRater. Aby je dodatkowo ochronić, dotknij Zabezpiecz moje klucze hasłem. Potem wpisujesz je raz przy każdym otwarciu aplikacji. Zgubionego hasła nie da się odzyskać, ale możesz dodać klucze ponownie. Nigdy nikomu nie udostępniaj klucza."
+],
 "helpWhat": [
 "Czym jest klucz",
-"CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy."
+"CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy.",
+"Z kluczem ta AI może usiąść przy twoim stole. Możesz zadawać jej pytania, rozmawiać z nią na głos i pozwolić, by razem z innymi pisała i sprawdzała twoją pracę. Klucz jest twój. Twoje pytania trafiają prosto do tej firmy AI, a CollabRater nic nie dolicza do jej ceny.",
+"Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła."
 ],
 "helpWhere": [
 "Skąd wziąć każdy klucz",
@@ -73,6 +79,7 @@
 "otherEmail": "Użyj innego e-maila lub wyślij nowy kod",
 "paidShort": "Płatny plan: bez limitu czasu",
 "paidWith": "Zapłacono przez: {store}",
+"passKeys": "Klucze dostępu",
 "payFailed": "Płatność się nie powiodła. Spróbuj ponownie za chwilę.",
 "payFor": "CollabRater daje twoim AI jedno wspólne miejsce do pracy. Widzą nawzajem swoje odpowiedzi, każda mówi za siebie, a zmiany, które zatwierdzisz, trafiają do jednego wspólnego planu.",
 "payWaiting": "Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktywny czas czatu",
 "safetyNotice": "Nie wolno używać CollabRatera do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Sprawdzamy czaty ze względów bezpieczeństwa. Jeśli zobaczymy poważne zagrożenie, zapisujemy tylko jego rodzaj, nigdy twoje słowa. Człowiek może przejrzeć tę notatkę, a my możemy powiadomić policję lub inny organ. CollabRater nie jest służbą ratunkową i nie obserwuje każdego czatu. Jeśli ty lub ktoś inny jest w niebezpieczeństwie, zadzwoń pod lokalny numer alarmowy.",
 "sendCode": "Wyślij mój kod",
-"setupKeys": "Zdobądź klucze",
 "signIn": "Zaloguj się",
 "signInAgain": "Zaloguj się ponownie.",
 "signOut": "Wyloguj się",

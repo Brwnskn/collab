@@ -703,5 +703,7 @@
   "endedTwo": "Je kunt je werk omzetten in bestanden die je kunt gebruiken, zoals Word-bestanden.",
   "endedSave": "Mijn werk opslaan als bestanden",
   "tooSmall": "CollabRater heeft minstens 3 GB geheugen en een processor met minstens 2 kernen nodig. Dit apparaat heeft minder.",
-  "keyGuide": "Zo krijg je de sleutel: handleiding van {company}"
+  "keyGuide": "Zo krijg je de sleutel: handleiding van {company}",
+  "passKeys": "Toegangssleutels",
+  "moreInfo": "More information"
 }

@@ -703,5 +703,7 @@
   "endedTwo": "Saad oma töö muuta failideks, mida saad kasutada, näiteks Wordi failideks.",
   "endedSave": "Salvesta minu töö failidena",
   "tooSmall": "CollabRater vajab vähemalt 3 GB mälu ja vähemalt 2 tuumaga protsessorit. Selles seadmes on vähem.",
-  "keyGuide": "Kuidas võtit saada: ettevõtte {company} juhend"
+  "keyGuide": "Kuidas võtit saada: ettevõtte {company} juhend",
+  "passKeys": "Ligipääsuvõtmed",
+  "moreInfo": "More information"
 }

@@ -40,9 +40,15 @@
 "4. Come back, paste the key and tap Test and save.",
 "CollabRater tests the key before it saves it. The app shows the steps in your language, and a link to the company’s own guide if it has one. Many of those guides are only in English."
 ],
+"helpSafe": [
+"Keep your keys safe",
+"Your keys stay locked on this device and never go to CollabRater. For extra protection, tap Lock my keys with a password. You then enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again. Never share a key with anyone."
+],
 "helpWhat": [
 "What a key is",
-"CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page."
+"CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.",
+"With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.",
+"You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password."
 ],
 "helpWhere": [
 "Where to get each key",
@@ -73,6 +79,7 @@
 "otherEmail": "Use another email or send a new code",
 "paidShort": "Paid plan: no time limit",
 "paidWith": "Paid through: {store}",
+"passKeys": "Pass keys",
 "payFailed": "The payment did not go through. Try again in a moment.",
 "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.",
 "payWaiting": "Your payment is still being confirmed. The paid plan opens as soon as it arrives.",
@@ -89,7 +96,6 @@
 "rowTime": "Active chat time",
 "safetyNotice": "You may not use CollabRater to threaten, plan or cause harm to anyone. We check chats for safety. If we see a serious risk, we note only what kind it is, never your words. A person may look at that note, and we may tell the police or another authority. CollabRater is not an emergency service and does not watch every chat. If you or someone else is in danger, call your local emergency number.",
 "sendCode": "Send my code",
-"setupKeys": "Get your keys",
 "signIn": "Sign in",
 "signInAgain": "Please sign in again.",
 "signOut": "Sign out",

@@ -128,6 +128,8 @@ AI-to-AI follow-up rounds decide how long the AIs discuss before you get the ans
 # Your own keys
 ## What a key is
 CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.
+With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.
+You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password.
 ## Add a key
 1. Open Settings, then Your keys.
 2. Find the AI you want, and tap the button that opens its key page.

@@ -40,9 +40,15 @@
 "4. Grįžk, įklijuok raktą ir paliesk Išbandyti ir išsaugoti.",
 "CollabRater išbando raktą prieš jį išsaugant. Programa rodo veiksmus tavo kalba ir nuorodą į pačios įmonės vadovą, jei jis yra. Daugelis tokių vadovų yra tik anglų kalba."
 ],
+"helpSafe": [
+"Saugok savo raktus",
+"Tavo raktai lieka užrakinti šiame įrenginyje ir niekada nepatenka į CollabRater. Papildomai apsaugai paliesk Užrakinti mano raktus slaptažodžiu. Tada slaptažodį įvesi vieną kartą kaskart atidarant programėlę. Pamesto slaptažodžio atkurti negalima, bet raktus gali pridėti iš naujo. Niekada su niekuo nesidalyk raktu."
+],
 "helpWhat": [
 "Kas yra raktas",
-"CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje."
+"CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.",
+"Su raktu šis DI gali atsisėsti prie tavo stalo. Gali jo klausti, kalbėtis su juo balsu ir leisti jam kartu su kitais rašyti bei tikrinti tavo darbą. Raktas yra tavo. Tavo klausimai keliauja tiesiai į tą DI įmonę, o CollabRater prie kainos nieko neprideda.",
+"Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio."
 ],
 "helpWhere": [
 "Kur gauti kiekvieną raktą",
@@ -73,6 +79,7 @@
 "otherEmail": "Naudoti kitą el. paštą arba siųsti naują kodą",
 "paidShort": "Mokamas planas: be laiko ribos",
 "paidWith": "Sumokėta per: {store}",
+"passKeys": "Prieigos raktai",
 "payFailed": "Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.",
 "payFor": "CollabRater suteikia tavo DI vieną bendrą vietą dirbti kartu. Jie mato vienas kito atsakymus, kiekvienas kalba už save, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.",
 "payWaiting": "Mokėjimas dar tvirtinamas. Mokamas planas atsidarys, kai tik jis bus gautas.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktyvus pokalbių laikas",
 "safetyNotice": "CollabRater negalima naudoti grasinimams ar siekiant planuoti arba padaryti žalą bet kam. Pokalbius tikriname dėl saugumo. Jei pamatysime rimtą pavojų, užsirašysime tik jo rūšį, niekada tavo žodžių. Šį įrašą gali peržiūrėti žmogus, ir galime apie tai pranešti policijai ar kitai institucijai. CollabRater nėra pagalbos tarnyba ir nestebi kiekvieno pokalbio. Jei tau ar kam nors kitam gresia pavojus, skambink vietos pagalbos numeriu.",
 "sendCode": "Siųsti man kodą",
-"setupKeys": "Gauk raktus",
 "signIn": "Prisijungti",
 "signInAgain": "Prisijunk dar kartą.",
 "signOut": "Atsijungti",

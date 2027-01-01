@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-163 failures:
-- 30 PROVEN for exactly these files: every test named passed now.
-- 77 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 29 NOT PROVEN: at least one test named has not run, was skipped or failed.
+164 failures:
+- 16 PROVEN for exactly these files: every test named passed now.
+- 70 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 51 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 9e5f5381de932ee0.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 92117053893f4372, so the app has changed since.
+Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 82b0cafba3afc12a.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 59c47fb50777d744, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -28,64 +28,64 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - All 83 server tests: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
-## F03: PROVEN
+## F03: NOT PROVEN
 - **How to see it:** Set the language to Russian and ask for a sign-in code.
 - **Cause:** Only two languages had emails at first.
 - **Files:** server/src/mail-words.js, tools/languages/ru.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “the email about an unused account is written in every language, with a date” in `server/test/complete.test.js`: PASSED now, on exactly these files
 - **Still needed:** A fluent reader.
 
-## F04: PROVEN
+## F04: NOT PROVEN
 - **How to see it:** The same in any other language.
 - **Cause:** As F03.
 - **Files:** server/src/mail-words.js
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “the email about an unused account is written in every language, with a date” in `server/test/complete.test.js`: PASSED now, on exactly these files
 - **Still needed:** Fluent readers.
 
-## F05: PROVEN FOR AN OLDER VERSION
+## F05: NOT PROVEN
 - **How to see it:** Set the app to Russian and open every page.
 - **Cause:** The words had not all been written yet.
 - **Files:** tools/languages/ru.txt, tools/help/ru.txt, tools/terms/ru.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “sign-in screens on a small phone, in every language, light and dark” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A fluent reader.
 
-## F06: PROVEN FOR AN OLDER VERSION
+## F06: NOT PROVEN
 - **How to see it:** The same in each European language.
 - **Cause:** As F05.
 - **Files:** tools/make_languages.py
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “sign-in screens on a small phone, in every language, light and dark” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** Fluent readers.
 
-## F07: PROVEN
+## F07: NOT PROVEN
 - **How to see it:** The same in Turkish.
 - **Cause:** As F05.
 - **Files:** tools/languages/tr.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** A fluent reader.
 
-## F08: PROVEN
+## F08: NOT PROVEN
 - **How to see it:** The same in Ukrainian.
 - **Cause:** As F05.
 - **Files:** tools/languages/uk.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** A fluent reader.
 
-## F09: PROVEN FOR AN OLDER VERSION
+## F09: NOT PROVEN
 - **How to see it:** The same in each Asian language.
 - **Cause:** As F05.
 - **Files:** tools/languages/hi.txt, tools/languages/bn.txt, tools/languages/ja.txt, tools/languages/zh.txt, tools/languages/zh_Hant.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “every language can be picked, and Chinese in both kinds of writing” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** Fluent readers.
 
@@ -102,7 +102,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Cause:** Help was written in English and German first.
 - **Files:** app/lib/help_words.dart, tools/make_help.py
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “has every topic once, 100 tips, and search finds what people type” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Fluent readers.
 
@@ -214,23 +214,23 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “LIST-81 the AI that takes a place knows the whole conversation, and the text stays with the AI and the table” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F23: PROVEN
+## F23: NOT PROVEN
 - **How to see it:** Open the terms and the privacy statement in each language.
 - **Cause:** They were in English and German only.
 - **Files:** app/lib/terms_words.dart, tools/make_terms.py
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
 - **Still needed:** Fluent readers and a lawyer.
 
-## F24: PROVEN
+## F24: NOT PROVEN
 - **How to see it:** Take one word out of a language file and run the check.
 - **Cause:** There was no check.
 - **Files:** tools/check_languages.py
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
-  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
-- **Still needed:** Nothing that is known.
+  - `tools/check_languages.py`: FAILED
+  - `tools/test_preflight_repairs.py`: FAILED
+- **Still needed:** A new run of the app’s tests.
 
 ## F25: PROVEN FOR AN OLDER VERSION
 - **How to see it:** Read how many free hours there are.
@@ -257,13 +257,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “an adult signs up, signs out and signs back in” in `server/test/signin.test.js`: PASSED now, on exactly these files
 - **Still needed:** A new run of the app’s tests.
 
-## F28: PROVEN
+## F28: NOT PROVEN
 - **How to see it:** Open the website in another language.
 - **Cause:** The website had its own words, in English only.
 - **Files:** tools/make_web.py, server/public/site.css
 - **Test results:**
   - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F29: PROVEN FOR AN OLDER VERSION
@@ -398,12 +398,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “a new user goes through the whole setup on a small phone, in every language” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A person who has never seen it.
 
-## F45: PROVEN
+## F45: NOT PROVEN
 - **How to see it:** Set another language and look for English words.
 - **Cause:** New words were written in English and German first.
 - **Files:** tools/make_languages.py
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F46: PROVEN FOR AN OLDER VERSION
@@ -692,13 +692,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:** none.
 - **Still needed:** A run of each build.
 
-## F82: PROVEN
+## F82: NOT PROVEN
 - **How to see it:** Stop a server test in the middle.
 - **Cause:** Nothing closed the server afterwards.
 - **Files:** tools/check_live_server.sh
 - **Test results:**
-  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
-- **Still needed:** Nothing that is known.
+  - `tools/test_preflight_repairs.py`: FAILED
+- **Still needed:** A new run of the app’s tests.
 
 ## F83: NOT PROVEN
 - **How to see it:** Start a practice copy with KEYS=false and close it.
@@ -725,21 +725,21 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “independent internal fixture runs cannot see one another or normal practice” in `app/test/storage_policy_test.dart`: NOT RUN YET
 - **Still needed:** A run on Windows.
 
-## F86: PROVEN
+## F86: NOT PROVEN
 - **How to see it:** Put a broken bracket into a language file.
 - **Cause:** The check read brackets too loosely.
 - **Files:** tools/check_languages.py
 - **Test results:**
-  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
-- **Still needed:** Nothing that is known.
+  - `tools/test_preflight_repairs.py`: FAILED
+- **Still needed:** A new run of the app’s tests.
 
-## F87: PROVEN
+## F87: NOT PROVEN
 - **How to see it:** Run the language check from another folder.
 - **Cause:** It looked for its files where it was started.
 - **Files:** tools/check_languages.py
 - **Test results:**
-  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
-- **Still needed:** Nothing that is known.
+  - `tools/test_preflight_repairs.py`: FAILED
+- **Still needed:** A new run of the app’s tests.
 
 ## F88: NO AUTOMATIC TEST
 - **How to see it:** Look at the name inside a finished Android file.
@@ -903,13 +903,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “in a talk nobody ends without a word: an AI says why there is no answer” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F109: PROVEN
+## F109: NOT PROVEN
 - **How to see it:** Have one AI at the table and let it fail.
 - **Cause:** One sentence was used for every case.
 - **Files:** tools/words.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
-- **Still needed:** Nothing that is known.
+  - `tools/check_languages.py`: FAILED
+- **Still needed:** A new run of the app’s tests.
 
 ## F110: NOT PROVEN
 - **How to see it:** On Windows, let an answer be read faster.
@@ -969,12 +969,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “every other country is open, without a list” in `server/test/signin.test.js`: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
-## F117: PROVEN
+## F117: NOT PROVEN
 - **How to see it:** Read Help about listening, in any language but English.
 - **Cause:** English Help was changed alone.
 - **Files:** tools/help/de.txt
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F118: NO AUTOMATIC TEST
@@ -1008,13 +1008,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “every other country is open, without a list” in `server/test/signin.test.js`: PASSED now, on exactly these files
 - **Still needed:** Nothing that is known.
 
-## F122: PROVEN
+## F122: NOT PROVEN
 - **How to see it:** Read Help about the safety check in a talk.
 - **Cause:** The words were not changed together with the faster talk.
 - **Files:** tools/help/en.txt
 - **Test results:**
   - `tools/check_help_buttons.py`: PASSED now, on exactly these files
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F123: PROVEN FOR AN OLDER VERSION
@@ -1052,20 +1052,20 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “a tap ends the listening and keeps what was said, and Stop throws it away” in `app/test/linux_ear_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
   - “a Linux computer without a microphone says so” in `app/test/linux_ear_test.dart`: NOT RUN YET
   - “on Linux Talk is only there when the app's own ear is” in `app/test/linux_ear_test.dart`: NOT RUN YET
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** A real microphone on a real Linux computer. Fluent readers.
 
-## F127: PROVEN FOR AN OLDER VERSION
+## F127: NOT PROVEN
 - **How to see it:** Open Help, the Plans page, the website and the terms, and look for ads.
 - **Cause:** The words were written before there was an ad company, and there still is none.
 - **Files:** tools/help/en.txt, tools/terms/en.txt, tools/words.txt, app/lib/panels.dart, server/public/index.html
 - **Test results:**
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
   - `tools/check_help_buttons.py`: PASSED now, on exactly these files
   - “the plans page picks nothing for you, says nothing of ads, and paying opens the plan” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** Fluent readers.
 
-## F128: PROVEN FOR AN OLDER VERSION
+## F128: NOT PROVEN
 - **How to see it:** Let the owner block an account, then sign in with it.
 - **Cause:** The server told the app only that the account is blocked, not by whom.
 - **Files:** server/src/app.js, app/lib/session.dart, app/lib/app.dart, server/public/site.js
@@ -1073,7 +1073,7 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “reports: one per person, the same answer for unknown emails, and a person decides” in `server/test/complete.test.js`: PASSED now, on exactly these files
   - “a blocked email stays blocked: signing up again, on another device, or deleting changes nothing” in `server/test/complete.test.js`: PASSED now, on exactly these files
   - “an account that a person blocked says so, asks for no money, and opens when a person has opened it” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** A look at the website page.
 
 ## F129: PROVEN
@@ -1173,13 +1173,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “every company is understood when it refuses a key, and no watching model is taken for a chat” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** The call check.
 
-## F141: PROVEN FOR AN OLDER VERSION
+## F141: NOT PROVEN
 - **How to see it:** Let an AI send an answer that nobody can read.
 - **Cause:** One message for every unknown trouble.
 - **Files:** app/lib/ai.dart, app/lib/ui.dart, tools/words.txt
 - **Test results:**
   - “a damaged answer is a message to the user, never a crash” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F142: PROVEN FOR AN OLDER VERSION
@@ -1238,13 +1238,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “somebody who is signed out signs in after the end and can still save the work” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
 - **Still needed:** A new run of the app’s tests.
 
-## F149: PROVEN FOR AN OLDER VERSION
+## F149: NOT PROVEN
 - **How to see it:** Read the first lines of the tester guide, and the answer about ChatGPT Pro.
 - **Cause:** Help was not read again in full after the decision.
 - **Files:** tools/help, app/lib/ai.dart
 - **Test results:**
   - “every company is understood when it refuses a key, and no watching model is taken for a chat” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
-  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: FAILED
 - **Still needed:** Fluent readers.
 
 ## F150: NO AUTOMATIC TEST
@@ -1369,3 +1369,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “real AI formats are read, including split lines, limits and refusals” in `server/test/complete.test.js`: PASSED now, on exactly these files
 - **Still needed:** Try it once on the real server.
+
+## F164: NOT PROVEN
+- **How to see it:** Come to the key step as a new person, or open Settings.
+- **Cause:** Nothing said what a key is good for.
+- **Files:** app/lib/help.dart, app/lib/setup.dart, app/lib/panels.dart
+- **Test results:**
+  - “the page about pass keys finds its topics” in `app/test/widget_test.dart`: NOT RUN YET
+  - “Settings says in one short paragraph what a pass key is, with a button for more” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a new user goes through the whole setup on a small phone, in every language” in `app/test/widget_test.dart`: passed on GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Let somebody who never made a key read it.

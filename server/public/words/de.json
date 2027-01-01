@@ -40,9 +40,15 @@
 "4. Komm zurück, füge den Schlüssel ein und tippe auf „Testen und speichern“.",
 "CollabRater testet den Schlüssel, bevor es ihn speichert. Die App zeigt dir die Schritte in deiner Sprache und einen Link zur Anleitung des Unternehmens, wenn es eine gibt. Viele dieser Anleitungen gibt es nur auf Englisch."
 ],
+"helpSafe": [
+"Deine Schlüssel schützen",
+"Deine Schlüssel bleiben verschlüsselt auf diesem Gerät und gehen nie an CollabRater. Für mehr Schutz tippe auf „Meine Schlüssel mit Passwort sperren“. Dann gibst du es bei jedem Öffnen der App einmal ein. Ein verlorenes Passwort lässt sich nicht wiederherstellen, aber du kannst deine Schlüssel neu hinzufügen. Gib einen Schlüssel niemandem."
+],
 "helpWhat": [
 "Was ein Schlüssel ist",
-"CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein."
+"CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.",
+"Mit einem Schlüssel kann sich diese KI an deinen Tisch setzen. Du kannst ihr Fragen stellen, laut mit ihr reden und sie mit den anderen deine Arbeit schreiben und prüfen lassen. Der Schlüssel gehört dir. Deine Fragen gehen direkt an dieses KI-Unternehmen, und CollabRater schlägt nichts auf den Preis auf.",
+"Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet."
 ],
 "helpWhere": [
 "Wo du jeden Schlüssel bekommst",
@@ -73,6 +79,7 @@
 "otherEmail": "Andere E-Mail nutzen oder neuen Code senden",
 "paidShort": "Bezahlter Tarif: kein Zeitlimit",
 "paidWith": "Bezahlt über: {store}",
+"passKeys": "Zugangsschlüssel",
 "payFailed": "Die Zahlung hat nicht geklappt. Versuche es gleich noch einmal.",
 "payFor": "CollabRater gibt deinen KIs einen gemeinsamen Raum zum Zusammenarbeiten. Sie sehen die Antworten der anderen, jede spricht für sich selbst, und die Änderungen, die du genehmigst, kommen in einen gemeinsamen Plan.",
 "payWaiting": "Deine Zahlung wird noch bestätigt. Der bezahlte Tarif öffnet sich, sobald sie da ist.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktive Chatzeit",
 "safetyNotice": "Du darfst CollabRater nicht nutzen, um jemandem zu drohen, Schaden zu planen oder zuzufügen. Wir prüfen Chats aus Sicherheitsgründen. Wenn wir ein ernstes Risiko sehen, halten wir nur fest, welcher Art es ist, niemals deine Worte. Eine Person kann sich diesen Vermerk ansehen, und wir können die Polizei oder eine andere Behörde informieren. CollabRater ist kein Notdienst und überwacht nicht jeden Chat. Wenn du oder jemand anderes in Gefahr ist, ruf die örtliche Notrufnummer an.",
 "sendCode": "Code senden",
-"setupKeys": "Hol dir deine Schlüssel",
 "signIn": "Anmelden",
 "signInAgain": "Bitte melde dich noch einmal an.",
 "signOut": "Abmelden",

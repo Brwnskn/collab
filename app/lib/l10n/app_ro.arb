@@ -703,5 +703,7 @@
   "endedTwo": "Îți poți transforma munca în fișiere pe care le poți folosi, de exemplu fișiere Word.",
   "endedSave": "Salvează munca mea ca fișiere",
   "tooSmall": "CollabRater are nevoie de cel puțin 3 GB de memorie și de un procesor cu cel puțin 2 nuclee. Acest dispozitiv are mai puțin.",
-  "keyGuide": "Cum obții cheia: ghidul {company}"
+  "keyGuide": "Cum obții cheia: ghidul {company}",
+  "passKeys": "Chei de acces",
+  "moreInfo": "More information"
 }

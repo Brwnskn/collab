@@ -40,9 +40,15 @@
 "4. Întoarce-te, lipește cheia și apasă pe Testează și salvează.",
 "CollabRater testează cheia înainte să o salveze. Aplicația arată pașii în limba ta și un link către ghidul companiei, dacă are unul. Multe dintre aceste ghiduri sunt doar în engleză."
 ],
+"helpSafe": [
+"Păstrează-ți cheile în siguranță",
+"Cheile tale rămân blocate pe acest dispozitiv și nu ajung niciodată la CollabRater. Pentru protecție suplimentară, apasă pe Protejează-mi cheile cu o parolă. Apoi o scrii o dată de fiecare dată când deschizi aplicația. O parolă pierdută nu poate fi recuperată, dar îți poți adăuga din nou cheile. Nu da niciodată o cheie nimănui."
+],
 "helpWhat": [
 "Ce este o cheie",
-"CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei."
+"CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.",
+"Cu o cheie, acel IA se poate așeza la masa ta. Îi poți pune întrebări, poți vorbi cu el cu voce tare și îl poți lăsa să scrie și să verifice munca ta împreună cu celelalte. Cheia este a ta. Întrebările tale merg direct la acea companie de IA, iar CollabRater nu adaugă nimic la prețul ei.",
+"Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă."
 ],
 "helpWhere": [
 "De unde iei fiecare cheie",
@@ -73,6 +79,7 @@
 "otherEmail": "Folosește alt e-mail sau trimite un cod nou",
 "paidShort": "Abonament plătit: fără limită de timp",
 "paidWith": "Plătit prin: {store}",
+"passKeys": "Chei de acces",
 "payFailed": "Plata nu a reușit. Încearcă din nou peste puțin timp.",
 "payFor": "CollabRater le oferă IA-urilor tale un singur loc comun în care să lucreze împreună. Își văd răspunsurile, fiecare vorbește în numele său, iar schimbările pe care le aprobi intră într-un plan comun.",
 "payWaiting": "Plata este încă în curs de confirmare. Planul plătit se deschide imediat ce ajunge.",
@@ -89,7 +96,6 @@
 "rowTime": "Timp activ de conversație",
 "safetyNotice": "Nu ai voie să folosești CollabRater pentru a amenința, a plănui sau a face rău cuiva. Verificăm conversațiile din motive de siguranță. Dacă vedem un risc grav, notăm doar ce fel de risc este, niciodată cuvintele tale. O persoană poate vedea nota, iar noi putem anunța poliția sau altă autoritate. CollabRater nu este un serviciu de urgență și nu urmărește fiecare conversație. Dacă tu sau altcineva sunteți în pericol, sună la numărul local de urgență.",
 "sendCode": "Trimite-mi codul",
-"setupKeys": "Obține-ți cheile",
 "signIn": "Conectează-te",
 "signInAgain": "Conectează-te din nou, te rugăm.",
 "signOut": "Deconectează-te",

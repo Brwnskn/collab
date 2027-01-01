@@ -143,7 +143,7 @@ class _SetupPageState extends State<SetupPage> {
       );
 
   List<Widget> _keys(T t) => [
-        Text(t.keyWhat),
+        const PassKeysNote(),
         Note(t.setupOne, icon: Icons.key),
         _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
             {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,

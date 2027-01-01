@@ -40,9 +40,15 @@
 "4. Torna indietro, incolla la chiave e tocca Prova e salva.",
 "CollabRater prova la chiave prima di salvarla. L’app mostra i passaggi nella tua lingua e un link alla guida dell’azienda, se ne ha una. Molte di queste guide sono solo in inglese."
 ],
+"helpSafe": [
+"Tenere al sicuro le tue chiavi",
+"Le tue chiavi restano bloccate su questo dispositivo e non arrivano mai a CollabRater. Per una protezione in più, tocca Proteggi le mie chiavi con una password. Poi la scrivi una volta ogni volta che apri l’app. Una password persa non si può recuperare, ma puoi aggiungere di nuovo le tue chiavi. Non condividere mai una chiave con nessuno."
+],
 "helpWhat": [
 "Che cos’è una chiave",
-"CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda."
+"CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.",
+"Con una chiave, quell’IA può sedersi al tuo tavolo. Puoi farle domande, parlarle a voce e farle scrivere e controllare il tuo lavoro insieme alle altre. La chiave è tua. Le tue domande vanno direttamente a quell’azienda di IA, e CollabRater non aggiunge nulla al suo prezzo.",
+"Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password."
 ],
 "helpWhere": [
 "Dove trovare ogni chiave",
@@ -73,6 +79,7 @@
 "otherEmail": "Usa un’altra email o invia un nuovo codice",
 "paidShort": "Piano a pagamento: nessun limite di tempo",
 "paidWith": "Pagato tramite: {store}",
+"passKeys": "Chiavi di accesso",
 "payFailed": "Il pagamento non è andato a buon fine. Riprova tra poco.",
 "payFor": "CollabRater dà alle tue IA un unico spazio per lavorare insieme. Vedono le risposte delle altre, ognuna parla per sé, e le modifiche che approvi entrano in un piano comune.",
 "payWaiting": "Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.",
@@ -89,7 +96,6 @@
 "rowTime": "Tempo di chat attivo",
 "safetyNotice": "Non puoi usare CollabRater per minacciare qualcuno, né per pianificare o causare danni. Controlliamo le chat per sicurezza. Se vediamo un rischio grave, annotiamo solo di che tipo è, mai le tue parole. Una persona può vedere questa nota e possiamo avvisare la polizia o un’altra autorità. CollabRater non è un servizio di emergenza e non sorveglia ogni chat. Se tu o qualcun altro siete in pericolo, chiama il numero di emergenza locale.",
 "sendCode": "Invia il mio codice",
-"setupKeys": "Ottieni le tue chiavi",
 "signIn": "Accedi",
 "signInAgain": "Accedi di nuovo, per favore.",
 "signOut": "Esci",

@@ -123,6 +123,8 @@ De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat j
 # Je eigen sleutels
 ## Wat een sleutel is
 CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.
+Met een sleutel kan die AI aan jouw tafel zitten. Je kunt vragen stellen, hardop met de AI praten en samen met de andere je werk laten schrijven en controleren. De sleutel is van jou. Je vragen gaan rechtstreeks naar dat AI-bedrijf, en CollabRater telt niets bij de prijs op.
+Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord.
 ## Een sleutel toevoegen
 1. Open Instellingen en daarna Sleutels.
 2. Zoek de AI die je wilt en tik op de knop die de sleutelpagina opent.

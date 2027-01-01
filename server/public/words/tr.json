@@ -40,9 +40,15 @@
 "4. Geri dön, anahtarı yapıştır ve Test et ve kaydet’e dokun.",
 "CollabRater anahtarı kaydetmeden önce test eder. Uygulama adımları kendi dilinde gösterir, şirketin kendi kılavuzu varsa bağlantısını da verir. Bu kılavuzların çoğu yalnızca İngilizcedir."
 ],
+"helpSafe": [
+"Anahtarlarını güvende tut",
+"Anahtarların bu cihazda kilitli kalır ve asla CollabRater’a gitmez. Ek koruma için Anahtarlarımı parolayla kilitle’ye dokun. Bundan sonra uygulamayı her açtığında parolayı bir kez girersin. Kaybolan parola kurtarılamaz ama anahtarlarını yeniden ekleyebilirsin. Anahtarını asla kimseyle paylaşma."
+],
 "helpWhat": [
 "Anahtar nedir",
-"CollabRater anahtar olmadan çalışamaz. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur."
+"CollabRater anahtar olmadan çalışamaz. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur.",
+"Anahtarla o yapay zekâ masana oturabilir. Ona soru sorabilir, onunla sesli konuşabilir ve diğerleriyle birlikte işini yazmasını ve kontrol etmesini sağlayabilirsin. Anahtar senindir. Soruların doğrudan o yapay zekâ şirketine gider ve CollabRater fiyatına hiçbir şey eklemez.",
+"Anahtarı her soru için değil, her şirket için bir kez oluşturursun. Cihazında kilitli durur ve CollabRater’a hiç gitmez. Bırakmak istersen anahtarı şirketin sitesinde sil. O zaman artık hiçbir yerde çalışmaz. Bu, telefonların parolasız giriş için kullandığı passkey değildir."
 ],
 "helpWhere": [
 "Her anahtar nereden alınır",
@@ -73,6 +79,7 @@
 "otherEmail": "Başka bir e-posta kullan veya yeni kod gönder",
 "paidShort": "Ücretli plan: süre sınırı yok",
 "paidWith": "Ödeme yeri: {store}",
+"passKeys": "Erişim anahtarları",
 "payFailed": "Ödeme tamamlanmadı. Biraz sonra yeniden dene.",
 "payFor": "CollabRater, yapay zekâlarına birlikte çalışacakları tek bir ortak alan verir. Birbirlerinin yanıtlarını görürler, her biri kendi adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.",
 "payWaiting": "Ödeme hâlâ onaylanıyor. Ulaşır ulaşmaz ücretli plan açılır.",
@@ -89,7 +96,6 @@
 "rowTime": "Etkin sohbet süresi",
 "safetyNotice": "CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. Sohbetleri güvenlik için kontrol ederiz. Ciddi bir tehlike görürsek yalnızca ne tür bir tehlike olduğunu not ederiz, sözlerini asla. Bu nota bir kişi bakabilir ve polise ya da başka bir makama haber verebiliriz. CollabRater bir acil durum hizmeti değildir ve her sohbeti izlemez. Sen veya bir başkası tehlikedeyse yerel acil numarayı ara.",
 "sendCode": "Kodu gönder",
-"setupKeys": "Anahtarlarını al",
 "signIn": "Giriş yap",
 "signInAgain": "Lütfen yeniden oturum aç.",
 "signOut": "Çıkış yap",

@@ -123,6 +123,8 @@ As Rondas extra entre as IA decidem quanto tempo as IA debatem antes de recebere
 # As tuas próprias chaves
 ## O que é uma chave
 O CollabRater não funciona sem uma chave. Uma chave é um código longo de uma empresa de IA, e liga o CollabRater à IA dessa empresa. Uma subscrição como o ChatGPT Plus não inclui uma chave. As chaves são criadas à parte, na página de chaves da empresa.
+Com uma chave, essa IA pode sentar-se à tua mesa. Podes fazer-lhe perguntas, falar com ela em voz alta e deixá-la escrever e verificar o teu trabalho com as outras. A chave é tua. As tuas perguntas vão diretamente para essa empresa de IA, e a CollabRater não acrescenta nada ao preço dela.
+Crias uma chave uma só vez por empresa, não por cada pergunta. Fica bloqueada no teu dispositivo e nunca vai para a CollabRater. Se quiseres parar, apaga a chave no site da empresa. Deixa então de funcionar em todo o lado. Não é a passkey que os telemóveis usam para entrar sem palavra-passe.
 ## Adicionar uma chave
 1. Abre as Definições e depois Chaves.
 2. Procura a IA que queres e toca no botão que abre a página de chaves dela.

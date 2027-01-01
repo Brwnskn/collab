@@ -123,6 +123,8 @@ Socraíonn na babhtaí breise idir na IS cé chomh fada is a phléann na IS an s
 # D’eochracha féin
 ## Cad is eochair ann
 Ní féidir le CollabRater rith gan eochair. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta.
+Le heochair, is féidir leis an IS sin suí ag do bhord. Is féidir leat ceisteanna a chur uirthi, labhairt léi os ard, agus ligean di do chuid oibre a scríobh agus a sheiceáil leis na cinn eile. Is leatsa an eochair. Téann do cheisteanna díreach chuig an gcomhlacht IS sin, agus ní chuireann CollabRater aon rud lena phraghas.
+Cruthaíonn tú eochair uair amháin do gach comhlacht, ní do gach ceist. Coinnítear faoi ghlas ar do ghléas í agus ní théann sí chuig CollabRater choíche. Más mian leat stopadh, scrios an eochair ar shuíomh an chomhlachta. Ní oibríonn sí áit ar bith ansin. Ní hí seo an passkey a úsáideann fóin chun síniú isteach gan pasfhocal.
 ## Cuir eochair leis
 1. Oscail Socruithe, ansin Eochracha.
 2. Aimsigh an IS atá uait, agus tapáil an cnaipe a osclaíonn a leathanach eochracha.

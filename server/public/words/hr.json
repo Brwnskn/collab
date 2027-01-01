@@ -40,9 +40,15 @@
 "4. Vrati se, zalijepi ključ i dodirni Isprobaj i spremi.",
 "CollabRater isproba ključ prije nego što ga spremi. Aplikacija pokazuje korake na tvojem jeziku i poveznicu na vodič tvrtke, ako postoji. Mnogi su od tih vodiča samo na engleskom."
 ],
+"helpSafe": [
+"Čuvaj svoje ključeve",
+"Tvoji ključevi ostaju zaključani na ovom uređaju i nikad ne dolaze do CollabRatera. Za dodatnu zaštitu dodirni Zaključaj moje ključeve lozinkom. Tada je upisuješ jednom pri svakom otvaranju aplikacije. Izgubljena lozinka ne može se vratiti, ali ključeve možeš ponovno dodati. Nikad ni s kim ne dijeli ključ."
+],
 "helpWhat": [
 "Što je ključ",
-"CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke."
+"CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.",
+"S ključem ta AI može sjesti za tvoj stol. Možeš joj postavljati pitanja, razgovarati s njom naglas i pustiti je da s ostalima piše i provjerava tvoj rad. Ključ je tvoj. Tvoja pitanja idu izravno toj AI tvrtki, a CollabRater na njezinu cijenu ne dodaje ništa.",
+"Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke."
 ],
 "helpWhere": [
 "Gdje nabaviti koji ključ",
@@ -73,6 +79,7 @@
 "otherEmail": "Koristi drugu e-poštu ili pošalji novi kod",
 "paidShort": "Plaćeni paket: bez vremenskog ograničenja",
 "paidWith": "Plaćeno putem: {store}",
+"passKeys": "Pristupni ključevi",
 "payFailed": "Plaćanje nije prošlo. Pokušaj ponovno za koji trenutak.",
 "payFor": "CollabRater tvojim AI-jevima daje jedno zajedničko mjesto za rad. Vide odgovore jedni drugih, svaki govori u svoje ime, a promjene koje odobriš idu u jedan zajednički plan.",
 "payWaiting": "Plaćanje se još potvrđuje. Plaćeni plan otvara se čim stigne.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktivno vrijeme razgovora",
 "safetyNotice": "CollabRater ne smiješ koristiti za prijetnje ni za planiranje ili nanošenje štete bilo kome. Razgovore provjeravamo radi sigurnosti. Ako uočimo ozbiljan rizik, bilježimo samo koje je vrste, nikad tvoje riječi. Tu bilješku može pregledati osoba i možemo obavijestiti policiju ili drugo tijelo. CollabRater nije hitna služba i ne nadzire svaki razgovor. Ako si ti ili netko drugi u opasnosti, nazovi lokalni broj za hitne slučajeve.",
 "sendCode": "Pošalji mi kod",
-"setupKeys": "Nabavi ključeve",
 "signIn": "Prijavi se",
 "signInAgain": "Prijavi se ponovno.",
 "signOut": "Odjavi se",

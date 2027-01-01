@@ -1274,5 +1274,7 @@
         "type": "String"
       }
     }
-  }
+  },
+  "passKeys": "Pass keys",
+  "moreInfo": "More information"
 }

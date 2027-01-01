@@ -40,9 +40,15 @@
 "4. Kom terug, plak de sleutel en tik op Testen en opslaan.",
 "CollabRater test de sleutel voordat die wordt opgeslagen. De app toont de stappen in jouw taal, en een link naar de handleiding van het bedrijf als die er is. Veel van die handleidingen zijn alleen in het Engels."
 ],
+"helpSafe": [
+"Je sleutels veilig houden",
+"Je sleutels blijven vergrendeld op dit apparaat en gaan nooit naar CollabRater. Voor extra bescherming tik je op Mijn sleutels beveiligen met een wachtwoord. Je vult het dan één keer in, elke keer dat je de app opent. Een verloren wachtwoord is niet te herstellen, maar je kunt je sleutels opnieuw toevoegen. Deel een sleutel nooit met iemand."
+],
 "helpWhat": [
 "Wat een sleutel is",
-"CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf."
+"CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.",
+"Met een sleutel kan die AI aan jouw tafel zitten. Je kunt vragen stellen, hardop met de AI praten en samen met de andere je werk laten schrijven en controleren. De sleutel is van jou. Je vragen gaan rechtstreeks naar dat AI-bedrijf, en CollabRater telt niets bij de prijs op.",
+"Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord."
 ],
 "helpWhere": [
 "Waar je elke sleutel krijgt",
@@ -73,6 +79,7 @@
 "otherEmail": "Ander e-mailadres gebruiken of nieuwe code sturen",
 "paidShort": "Betaald abonnement: geen tijdslimiet",
 "paidWith": "Betaald via: {store}",
+"passKeys": "Toegangssleutels",
 "payFailed": "De betaling is niet gelukt. Probeer het zo nog eens.",
 "payFor": "CollabRater geeft je AI’s één gedeelde plek om samen te werken. Ze zien elkaars antwoorden, elk spreekt voor zichzelf, en de wijzigingen die jij goedkeurt komen in één gedeeld plan.",
 "payWaiting": "De betaling wordt nog bevestigd. Het betaalde abonnement gaat open zodra die binnen is.",
@@ -89,7 +96,6 @@
 "rowTime": "Actieve chattijd",
 "safetyNotice": "Je mag CollabRater niet gebruiken om iemand te bedreigen of om iemand schade te doen of dat te plannen. We controleren chats op veiligheid. Als we een ernstig risico zien, noteren we alleen wat voor risico het is, nooit je woorden. Een persoon kan die notitie bekijken, en we kunnen de politie of een andere instantie inlichten. CollabRater is geen hulpdienst en houdt niet elke chat in de gaten. Ben jij of is iemand anders in gevaar, bel dan het lokale alarmnummer.",
 "sendCode": "Stuur mijn code",
-"setupKeys": "Haal je sleutels op",
 "signIn": "Inloggen",
 "signInAgain": "Log opnieuw in.",
 "signOut": "Uitloggen",

@@ -123,6 +123,8 @@ Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovo
 # Tvoji lastni ključi
 ## Kaj je ključ
 CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju.
+S ključem lahko ta UI sede za tvojo mizo. Lahko jo sprašuješ, se z njo na glas pogovarjaš in ji pustiš, da z drugimi piše in preverja tvoje delo. Ključ je tvoj. Tvoja vprašanja gredo naravnost temu podjetju za UI, CollabRater pa k njegovi ceni ne doda ničesar.
+Ključ ustvariš enkrat za vsako podjetje, ne za vsako vprašanje. Zaklenjen je v tvoji napravi in nikoli ne pride do CollabRater. Če želiš prenehati, ključ izbriši na spletni strani podjetja. Potem ne deluje več nikjer. To ni passkey, s katerim se na telefonu prijaviš brez gesla.
 ## Dodaj ključ
 1. Odpri Nastavitve in nato Ključi.
 2. Poišči UI, ki jo želiš, in tapni gumb, ki odpre njeno stran s ključi.

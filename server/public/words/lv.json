@@ -40,9 +40,15 @@
 "4. Atgriezies, ielīmē atslēgu un pieskaries Izmēģināt un saglabāt.",
 "CollabRater izmēģina atslēgu, pirms to saglabā. Lietotne rāda soļus tavā valodā un saiti uz uzņēmuma ceļvedi, ja tāds ir. Daudzi no šiem ceļvežiem ir tikai angļu valodā."
 ],
+"helpSafe": [
+"Sargā savas atslēgas",
+"Tavas atslēgas paliek aizslēgtas šajā ierīcē un nekad nenonāk CollabRater. Papildu aizsardzībai pieskaries Aizslēgt manas atslēgas ar paroli. Tad to ievadi vienreiz ikreiz, kad atver lietotni. Pazaudētu paroli nevar atgūt, bet atslēgas vari pievienot vēlreiz. Nekad ne ar vienu nedalies ar atslēgu."
+],
 "helpWhat": [
 "Kas ir atslēga",
-"CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā."
+"CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.",
+"Ar atslēgu šis MI var sēsties pie tava galda. Tu vari tam uzdot jautājumus, runāt ar to balsī un ļaut tam kopā ar pārējiem rakstīt un pārbaudīt tavu darbu. Atslēga pieder tev. Tavi jautājumi nonāk tieši pie šī MI uzņēmuma, un CollabRater cenai neko nepieskaita.",
+"Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles."
 ],
 "helpWhere": [
 "Kur dabūt katru atslēgu",
@@ -73,6 +79,7 @@
 "otherEmail": "Izmantot citu e-pastu vai nosūtīt jaunu kodu",
 "paidShort": "Maksas plāns: bez laika ierobežojuma",
 "paidWith": "Samaksāts caur: {store}",
+"passKeys": "Piekļuves atslēgas",
 "payFailed": "Maksājums neizdevās. Mēģini vēlreiz pēc brīža.",
 "payFor": "CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, katrs runā pats par sevi, un izmaiņas, ko tu apstiprini, nonāk vienā kopīgā plānā.",
 "payWaiting": "Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.",
@@ -89,7 +96,6 @@
 "rowTime": "Aktīvais čata laiks",
 "safetyNotice": "CollabRater nedrīkst izmantot, lai kādam draudētu vai plānotu vai nodarītu kaitējumu. Mēs pārbaudām čatus drošības dēļ. Ja redzam nopietnu risku, mēs pierakstām tikai tā veidu, nekad tavus vārdus. Šo piezīmi var apskatīt cilvēks, un mēs varam informēt policiju vai citu iestādi. CollabRater nav ārkārtas dienests un neuzrauga katru čatu. Ja tu vai kāds cits ir briesmās, zvani uz vietējo ārkārtas numuru.",
 "sendCode": "Nosūtīt man kodu",
-"setupKeys": "Iegūsti atslēgas",
 "signIn": "Pieteikties",
 "signInAgain": "Lūdzu, pieraksties vēlreiz.",
 "signOut": "Izrakstīties",
