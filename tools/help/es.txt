@@ -227,6 +227,7 @@ Abre el menú y toca Biblioteca. Muestra las imágenes que has añadido y las qu
 Todo está ordenado por año, mes y día. Arriba eliges fotos, trabajos terminados, archivos o chats. Con el botón de guardar dentro de un mes guardas todo ese mes en un solo archivo, por ejemplo en un disco aparte.
 La biblioteca guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo. Guarda una copia de seguridad en dos dispositivos.
 Toca Seleccionar, elige lo que ya no necesitas y bórralo. La aplicación pregunta antes. Si borras una imagen o un archivo, el chat se queda.
+Si una imagen o un archivo se usa también en otro lugar, la app lo dice. Tú eliges si se borra solo aquí o en todas partes.
 CollabRater no paga tu almacenamiento en la nube. Lo eliges tú y, si cuesta algo, le pagas a esa empresa.
 ## Adónde van tus descargas
 Las descargas van a una carpeta llamada CollabRater, dentro de Descargas en tu propio dispositivo. La app crea las carpetas por sí sola:

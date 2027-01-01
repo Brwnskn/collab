@@ -236,6 +236,7 @@ Open the menu and tap Library. It shows the pictures you added and the pictures 
 Everything is sorted by year, month and day. At the top you choose photos, finished work, files or chats. With Save inside a month you save all of that month in one file, for example to a separate disk.
 The Library holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device. Keep a backup on two devices.
 Tap Select, choose what you no longer need and tap Delete. The app asks first. If you delete a picture or a file, the chat stays.
+If a picture or file is also used somewhere else, the app says so. You choose whether it goes only here or everywhere.
 CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 ## Where your downloads go
 Downloads go into a folder named CollabRater, inside Downloads on your own device. The app makes the folders by itself:

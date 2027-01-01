@@ -729,5 +729,8 @@
   "filesLost": "Selles seadmes ei saa lugeda: {names}.",
   "partBackup": "Ilma nendeta pole varukoopia täielik. Kas salvestada siiski?",
   "saveWithout": "Salvesta ilma nendeta",
-  "schedNoAi": "{ai} polnud valmis, seega jäi see tegemata. Ükski teine AI ei asunud asemele."
+  "schedNoAi": "{ai} polnud valmis, seega jäi see tegemata. Ükski teine AI ei asunud asemele.",
+  "alsoElsewhere": "{n} valitud. Mõnda kasutatakse ka teistes vestlustes või projektides. „Ainult siit“ jätab need alles. „Kõik koopiad“ kustutab need igalt poolt jäädavalt.",
+  "onlyHere": "Ainult siit",
+  "everyCopy": "Kõik koopiad"
 }

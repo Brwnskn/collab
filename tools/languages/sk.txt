@@ -746,3 +746,6 @@
 751|Bez nich nie je záloha úplná. Aj tak uložiť?
 752|Uložiť bez nich
 753|{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila.
+754|Vybrané: {n}. Niektoré sa používajú aj v iných chatoch alebo projektoch. „Len tu“ ich nechá na pokoji. „Všetky kópie“ ich vymaže všade a navždy.
+755|Len tu
+756|Všetky kópie

@@ -227,6 +227,7 @@ Otevři nabídku a klepni na Knihovna. Jsou tam obrázky, které přidáváš, i
 Vše je seřazené podle roku, měsíce a dne. Nahoře vybereš fotky, hotovou práci, soubory nebo chaty. Tlačítkem pro uložení v měsíci uložíš celý měsíc do jednoho souboru, třeba na samostatný disk.
 Knihovna toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení. Měj zálohu na dvou zařízeních.
 Klepni na Vybrat, označ, co už nepotřebuješ, a smaž to. Aplikace se nejdřív zeptá. Když smažeš obrázek nebo soubor, chat zůstane.
+Když se obrázek nebo soubor používá i jinde, aplikace to řekne. Ty zvolíš, jestli zmizí jen tady, nebo všude.
 CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
 ## Kam se ukládají stažené soubory
 Stažené soubory se ukládají do složky CollabRater ve složce stažených souborů na tvém zařízení. Aplikace si složky vytvoří sama:

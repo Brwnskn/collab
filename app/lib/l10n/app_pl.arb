@@ -729,5 +729,8 @@
   "filesLost": "Nie można odczytać na tym urządzeniu: {names}.",
   "partBackup": "Bez nich kopia zapasowa nie jest pełna. Zapisać mimo to?",
   "saveWithout": "Zapisz bez nich",
-  "schedNoAi": "{ai} nie było gotowe, więc tego nie zrobiono. Żadne inne AI nie zajęło miejsca."
+  "schedNoAi": "{ai} nie było gotowe, więc tego nie zrobiono. Żadne inne AI nie zajęło miejsca.",
+  "alsoElsewhere": "Wybrano: {n}. Niektóre są używane też w innych czatach lub projektach. „Tylko tutaj” ich nie rusza. „Każda kopia” usuwa je wszędzie i na zawsze.",
+  "onlyHere": "Tylko tutaj",
+  "everyCopy": "Każda kopia"
 }

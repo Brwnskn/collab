@@ -227,6 +227,7 @@ Biblioteket sparar själv dina bilder, dokument och filer. Dokument och Word-for
 Allt är ordnat efter år, månad och dag. Överst väljer du foton, färdigt arbete, filer eller chattar. Med sparaknappen i en månad sparar du hela månaden i en fil, till exempel på en separat disk.
 Biblioteket rymmer mycket och fylls snabbt. Många bilder kan göra din enhet långsam. Det är bäst att spara dem på en annan enhet. Ha en säkerhetskopia på två enheter.
 Tryck på Välj, välj det du inte längre behöver och ta bort det. Appen frågar först. Tar du bort en bild eller fil finns chatten kvar.
+Om en bild eller fil också används någon annanstans säger appen det. Du väljer om den försvinner bara här eller överallt.
 CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.
 ## Var dina nedladdningar hamnar
 Nedladdningar hamnar i en mapp som heter CollabRater, i mappen för hämtade filer på din egen enhet. Appen skapar mapparna själv:

@@ -746,3 +746,6 @@
 751|Ilman niitä varmuuskopio ei ole täydellinen. Tallennetaanko silti?
 752|Tallenna ilman niitä
 753|{ai} ei ollut valmis, joten tätä ei tehty. Mikään muu tekoäly ei tullut tilalle.
+754|{n} valittu. Osaa käytetään myös muissa keskusteluissa tai projekteissa. ”Vain täältä” jättää ne rauhaan. ”Kaikki kopiot” poistaa ne kaikkialta lopullisesti.
+755|Vain täältä
+756|Kaikki kopiot

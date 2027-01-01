@@ -729,5 +729,8 @@
   "filesLost": "Ma jistgħux jinqraw fuq dan l-apparat: {names}.",
   "partBackup": "Mingħajrhom il-backup mhux komplut. Issalvah xorta?",
   "saveWithout": "Issalva mingħajrhom",
-  "schedNoAi": "{ai} ma kinitx lesta, għalhekk dan ma sarx. L-ebda AI oħra ma ħadet postha."
+  "schedNoAi": "{ai} ma kinitx lesta, għalhekk dan ma sarx. L-ebda AI oħra ma ħadet postha.",
+  "alsoElsewhere": "{n} magħżula. Xi wħud jintużaw ukoll f’chats jew proġetti oħra. “Hawn biss” ma tmissx lil dawk. “Kull kopja” tħassarhom kullimkien, għal dejjem.",
+  "onlyHere": "Hawn biss",
+  "everyCopy": "Kull kopja"
 }

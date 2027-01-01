@@ -746,3 +746,6 @@
 751|Be jų atsarginė kopija nepilna. Vis tiek išsaugoti?
 752|Išsaugoti be jų
 753|{ai} nebuvo pasirengęs, todėl tai nepadaryta. Joks kitas DI neužėmė jo vietos.
+754|Pasirinkta: {n}. Kai kurie naudojami ir kituose pokalbiuose ar projektuose. „Tik čia“ jų nepaliečia. „Visas kopijas“ ištrina juos visur ir visam laikui.
+755|Tik čia
+756|Visas kopijas

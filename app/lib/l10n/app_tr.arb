@@ -729,5 +729,8 @@
   "filesLost": "Bu cihazda okunamıyor: {names}.",
   "partBackup": "Bunlar olmadan yedek tam değil. Yine de kaydedilsin mi?",
   "saveWithout": "Bunlar olmadan kaydet",
-  "schedNoAi": "{ai} hazır değildi, bu yüzden bu yapılmadı. Yerine başka bir yapay zekâ geçmedi."
+  "schedNoAi": "{ai} hazır değildi, bu yüzden bu yapılmadı. Yerine başka bir yapay zekâ geçmedi.",
+  "alsoElsewhere": "{n} öğe seçildi. Bazıları başka sohbetlerde veya projelerde de kullanılıyor. “Yalnızca burada” onlara dokunmaz. “Her kopya” onları her yerden kalıcı olarak siler.",
+  "onlyHere": "Yalnızca burada",
+  "everyCopy": "Her kopya"
 }

@@ -729,5 +729,8 @@
   "filesLost": "Ezen az eszközön nem olvasható: {names}.",
   "partBackup": "Ezek nélkül a biztonsági mentés nem teljes. Mégis mented?",
   "saveWithout": "Mentés nélkülük",
-  "schedNoAi": "{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére."
+  "schedNoAi": "{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére.",
+  "alsoElsewhere": "{n} kiválasztva. Némelyiket más csevegések vagy projektek is használják. A „Csak itt” azokat békén hagyja. A „Minden példány” mindenhonnan végleg törli őket.",
+  "onlyHere": "Csak itt",
+  "everyCopy": "Minden példány"
 }

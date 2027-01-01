@@ -28,7 +28,8 @@ import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
 import 'package:collabrater/panels.dart' show makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
-import 'package:collabrater/planner.dart' show centsFrom;
+import 'package:collabrater/picture.dart' show PictureOf;
+import 'package:collabrater/planner.dart' show awayReport, centsFrom;
 import 'package:collabrater/sound.dart';
 import 'package:collabrater/speech.dart';
 import 'package:collabrater/table_size.dart';
@@ -49,6 +50,18 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_tts/flutter_tts.dart' show FlutterTts;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+
+/// A device that is full for a while.
+class _FullVault extends Vault {
+  _FullVault(super.file, super.store);
+  bool full = false;
+  var tried = 0;
+  @override
+  Future<void> save(Map<String, dynamic> data) {
+    tried++;
+    return full ? Future.error(const FileSystemException('no room')) : super.save(data);
+  }
+}
 
 /// Protected storage that sometimes does not answer, like a phone that is still starting.
 class _MoodyStore extends MemoryStore {
@@ -2495,6 +2508,109 @@ void main() {
       expect(utf8.decode(await good.search('my shop').single.messages.single.files.first.load()), 'a photo called door.png');
     });
 
+    test('a backup belongs to one person from beginning to end, also when that person goes and comes back', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final w = await workspace(vault: Vault(File('${folder.path}/w'), MemoryStore()));
+      await w.openFor('a@example.com');
+      late Completer<void> gate;
+      Attachment slow() {
+        final bytes = Uint8List.fromList([1, 2, 3, 4]);
+        return Attachment(name: 'slow.png', mime: 'image/png', bytes: bytes)..keptBy((_, _) async {
+            await gate.future;
+            return bytes;
+          });
+      }
+
+      void fill() {
+        gate = Completer<void>();
+        w.current!.messages.add(Message(who: 'user', name: '', text: 'secret of a', files: [slow()]));
+      }
+
+      fill();
+      // Somebody else signs in while the photos are being read.
+      final first = expectLater(w.backup('word-of-a'), throwsA(isA<AccountChanged>()));
+      await w.openFor('b@example.com');
+      w.current!.messages.add(Message(who: 'user', name: '', text: 'secret of b'));
+      gate.complete();
+      await first;
+      // And the first person is back before it is done.
+      await w.openFor('a@example.com');
+      fill();
+      final second = expectLater(w.backup('word-of-a'), throwsA(isA<AccountChanged>()));
+      await w.openFor('b@example.com');
+      await w.openFor('a@example.com');
+      gate.complete();
+      await second;
+      // The automatic one writes nothing then, and nothing of it is noted for the next person.
+      fill();
+      w.backedUp('word-of-a');
+      w.settings.autoFingerprint = '';
+      final kept = <String>[];
+      final own = w.backUpItself((_, text) async {
+        kept.add(text);
+        return false;
+      });
+      await w.openFor('b@example.com');
+      w.backedUp('word-of-b');
+      gate.complete();
+      expect(await own, isTrue);
+      expect([kept, w.backsUpItself], [isEmpty, true], reason: 'the failure of one person does not switch it off for the other');
+      // What is written while a backup is being made is not in it, and still counts as new.
+      final c = w.current!;
+      final bytes = Uint8List.fromList([9, 9]);
+      gate = Completer<void>();
+      c.messages.add(Message(who: 'user', name: '', text: 'before', files: [Attachment(name: 'x.png', mime: 'image/png', bytes: bytes)..keptBy((_, _) async {
+            await gate.future;
+            return bytes;
+          })]));
+      final making = w.makeOne('word-of-b');
+      c.messages.add(Message(who: 'user', name: '', text: 'written meanwhile'));
+      gate.complete();
+      final made = await making;
+      final inside = jsonEncode(await Vault.openWithPassword(made.text, 'word-of-b'));
+      expect([inside.contains('before'), inside.contains('written meanwhile'), inside.contains('secret of a')], [true, false, false]);
+      w.settings.backupDay = '2026-12-01';
+      w.backedUp('word-of-b', of: made);
+      w.settings.backupDay = '2026-12-01';
+      expect(w.remindOfBackup(), isTrue, reason: 'the last message is not backed up yet');
+    });
+
+    test('a damaged or missing photo comes back from the backup, in the same chat, and is checked before it counts', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final store = MemoryStore(), file = File('${folder.path}/w');
+      Attachment photo(String name) => Attachment(name: name, mime: 'image/png', bytes: Uint8List.fromList(utf8.encode('a photo called $name')));
+      final first = await workspace(vault: Vault(file, store));
+      first.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [photo('door.png'), photo('sign.png'), photo('roof.png')]));
+      await first.save();
+      final whole = await first.backup('correct horse');
+      final [door, sign, _] = first.current!.messages.single.files;
+      File on(Attachment f) => File('${file.path}-photos/${f.id}');
+      await on(door).delete();
+      await on(sign).writeAsBytes([1, 2, 3]);
+      final w = await workspace(vault: Vault(file, store));
+      List<Attachment> here(Workspace w) => w.search('my shop').single.messages.single.files;
+      await expectLater(here(w)[0].load(), throwsA(isA<FileLost>()));
+      await expectLater(here(w)[1].load(), throwsA(isA<FileLost>()));
+      // The damaged ones were here all the time. The chat is the same one.
+      expect(await w.restoreBackup(whole, 'correct horse'), 2);
+      expect(w.search('my shop'), hasLength(1));
+      await w.save();
+      expect(here(w).map((f) => f.here), everyElement(isNull), reason: 'they are on the device again');
+      final again = await workspace(vault: Vault(file, store));
+      expect([for (final f in here(again)) utf8.decode(await f.load())], ['a photo called door.png', 'a photo called sign.png', 'a photo called roof.png']);
+      // A file of the right length with other contents is not taken for the photo.
+      final shelf = again.vault.shelf!, a = here(again)[0], other = Attachment(id: 'other', name: 'o', mime: 'image/png', bytes: Uint8List.fromList(List.filled(a.size, 7)));
+      await shelf.keep(other, base64Decode((await store.read('vaultKey'))!));
+      await File('${file.path}-photos/other').copy(on(a).path);
+      await expectLater(a.load(), throwsA(isA<FileLost>().having((e) => e.why, 'why', 'damaged')));
+      // Saving good contents under a number that is taken by something damaged puts the good ones there.
+      final good = Attachment(id: a.id, name: a.name, mime: a.mime, bytes: Uint8List.fromList(utf8.encode('a photo called door.png')));
+      await shelf.keep(good, base64Decode((await store.read('vaultKey'))!));
+      expect(utf8.decode(await a.load()), 'a photo called door.png');
+    });
+
     test('a save that waits goes to the person it belongs to, also when somebody else signs in meanwhile', () async {
       final folder = await Directory.systemTemp.createTemp();
       addTearDown(() => folder.delete(recursive: true));
@@ -2553,7 +2669,7 @@ void main() {
 
     test('a photo that an AI needs is in the memory just as long as it takes', () async {
       final f = Attachment(name: 'a.png', mime: 'image/png', bytes: Uint8List.fromList([1, 2, 3]));
-      f.keptBy((_) async => Uint8List.fromList([1, 2, 3]));
+      f.keptBy((_, _) async => Uint8List.fromList([1, 2, 3]));
       expect(f.here, isNull);
       expect(() => f.bytes, throwsStateError);
       await Attachment.open([f, f], () async => expect(f.bytes, [1, 2, 3]));
@@ -3103,6 +3219,38 @@ void main() {
       expect(w.search('My own question').single.messages.any((m) => m.text == 'After the user'), isFalse, reason: 'it has a chat of its own');
     });
 
+    test('no AI is asked before the start is really written down, and an answer that was not saved is never called ready', () async {
+      final folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      var now = DateTime(2027, 1, 1, 10, 1);
+      final v = _FullVault(File('${folder.path}/w'), MemoryStore());
+      final w = await workspace(vault: v, clock: () => now);
+      final x = Scheduled(text: 'Every day', at: DateTime(2027, 1, 1, 10), every: 'day');
+      w.schedule(x);
+      v.full = true;
+      expect(await w.runDue(away: true), isFalse);
+      expect((timesAsked(w, 'Every day'), x.tries, x.at), (0, 0, DateTime(2027, 1, 1, 10)), reason: 'nobody was asked, and it keeps its try');
+      final tried = v.tried;
+      expect(await w.runDue(away: true), isFalse);
+      expect(v.tried, tried, reason: 'it does not try again every few seconds');
+      now = DateTime(2027, 1, 1, 10, 10);
+      v.full = false;
+      expect(await w.runDue(away: true), isTrue);
+      expect(timesAsked(w, 'Every day'), 1);
+      // What the phone hears.
+      final t = lookupAppLocalizations(const Locale('en'));
+      final done = [...w.doneNow];
+      v.full = true;
+      expect(await w.save(), isFalse);
+      final lost = awayReport(t, w, done, saved: false), fine = awayReport(t, w, done, saved: true);
+      expect([fine['state'], fine['title']], ['saved', t.schedReady]);
+      expect([lost['state'], lost['title']], ['unsaved', t.schedFailed]);
+      w.cutOff();
+      final cut = awayReport(t, w, done, saved: true);
+      expect([cut['state'], cut['title']], ['stopped', null]);
+      expect(await w.settle(), isFalse, reason: 'the last save failed, and it says so');
+    });
+
     test('no other AI does what the chosen one was asked to do, and a prepared chat stays as it is', () async {
       final now = DateTime(2027, 1, 1, 10, 1);
       final w = await workspace(clock: () => now);
@@ -3223,6 +3371,102 @@ void main() {
       expect(w.chats, contains(c), reason: 'the chat stays');
       expect(tester.takeException(), isNull);
       await close(tester, world);
+    });
+
+    testWidgets('a picture that is used in two chats goes from one of them, or from both when the user says so', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w;
+      final photo = Attachment(name: 'a.pdf', mime: 'application/pdf', bytes: Uint8List(2000));
+      Chat chat(String title, DateTime time) => Chat(title: title, seats: [Seat('gpt-oss')], lead: 'gpt-oss', messages: [Message(who: 'user', name: '', text: title, time: time, files: [photo])]);
+      final old = chat('Old', DateTime(2026, 12, 1)), fresh = chat('New', DateTime(2026, 12, 20));
+      w.chats.addAll([old, fresh]);
+      w.projects.add(Project(name: 'Shop', files: [photo]));
+      w.changed();
+      await menu(tester, more: false);
+      await tap(tester, find.byKey(const Key('gallery')));
+      Future<void> pick() async {
+        await tap(tester, find.byKey(const Key('galleryPart-files')));
+        await tap(tester, find.byKey(const Key('librarySelect')));
+        await tap(tester, find.byKey(const Key('tick-a.pdf')).first);
+        await tap(tester, find.byKey(const Key('libraryDelete')));
+      }
+
+      int at(Chat c) => c.messages.single.files.length;
+      await pick();
+      expect(find.textContaining('also used in other chats or projects'), findsOneWidget);
+      await tap(tester, find.text('Cancel').last);
+      expect([at(old), at(fresh), w.projects.single.files.length], [1, 1, 1]);
+      await tap(tester, find.byKey(const Key('libraryDelete')));
+      await tap(tester, find.byKey(const Key('onlyHere')));
+      expect([at(old), at(fresh), w.projects.single.files.length], [1, 0, 1], reason: 'only the place that was picked');
+      await pick();
+      await tap(tester, find.byKey(const Key('everyCopy')));
+      expect([at(old), at(fresh), w.projects.single.files.length], [0, 0, 0]);
+      expect(w.chats, containsAll([old, fresh]), reason: 'the chats stay');
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
+    testWidgets('a month with many photos opens only those near the screen', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w;
+      final asked = <String>{};
+      final dot = base64Decode('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
+      w.current!.messages.add(Message(who: 'user', name: '', text: 'many', files: [
+        for (var i = 0; i < 300; i++)
+          Attachment(id: 'p$i', name: 'p$i.gif', mime: 'image/gif', bytes: dot)
+            ..keptBy((id, _) async {
+              asked.add(id);
+              return dot;
+            }),
+      ]));
+      w.changed();
+      await menu(tester, more: false);
+      await tap(tester, find.byKey(const Key('gallery')));
+      expect(find.descendant(of: find.byType(Dialog), matching: find.byType(PictureOf, skipOffstage: false), skipOffstage: false), findsNWidgets(300));
+      expect(asked, isNotEmpty);
+      expect(asked.length, lessThan(60), reason: 'two or three screens, and not the whole month');
+      final seen = {...asked};
+      final list = find.descendant(of: find.byType(Dialog), matching: find.byType(Scrollable)).first;
+      tester.state<ScrollableState>(list).position.jumpTo(9000);
+      await tester.pumpAndSettle();
+      expect(asked.difference(seen), isNotEmpty, reason: 'those that come near are fetched then');
+      expect(find.descendant(of: find.byType(Dialog), matching: find.byType(Image, skipOffstage: false), skipOffstage: false).evaluate().length, lessThan(70), reason: 'those far away have left the memory');
+      expect(asked.length, lessThan(150));
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
+    test('a Word form is a PDF in the file of a month too', () async {
+      final form = Attachment(name: 'Order.docx', mime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', bytes: Uint8List.fromList([80, 75, 3, 4]), text: 'Name:\nDate:');
+      final zip = ZipDecoder().decodeBytes(await zipLibrary([form, Attachment(name: 'n.txt', mime: 'text/plain', bytes: Uint8List(0), text: 'words')], const [], untitled: 'x'));
+      expect([for (final f in zip) if (f.isFile) f.name], containsAll(['Files/Order.pdf', 'Files/n.txt']));
+      expect([for (final f in zip) f.name].where((n) => n.contains('docx')), isEmpty);
+      expect(String.fromCharCodes((zip.findFile('Files/Order.pdf')!.content as List<int>).take(5)), '%PDF-');
+    });
+
+    testWidgets('More about pass keys opens the built-in Help when the website does not answer', (tester) async {
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: const Scaffold(body: Text('home')),
+      ));
+      final asked = <String>[];
+      for (final down in <http.Client Function()>[
+        () => MockClient((r) async => throw http.ClientException('no internet')),
+        () => MockClient((r) async {
+              asked.add('${r.method} ${r.url}');
+              return http.Response('', 503);
+            }),
+      ]) {
+        unawaited(showPassKeys(tester.element(find.text('home')), site: 'https://site.test', client: down));
+        await tester.pumpAndSettle();
+        expect(find.textContaining('that AI can take a seat at your table'), findsOneWidget);
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+      }
+      expect(asked, ['HEAD https://site.test/keys.html']);
+      expect(await answers('https://site.test/keys.html', client: () => MockClient((_) async => http.Response('', 200))), isTrue);
     });
 
     testWidgets('the menu shows the newest chats, and the user can put one under a heading of his own', (tester) async {

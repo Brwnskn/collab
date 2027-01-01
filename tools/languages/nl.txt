@@ -750,3 +750,6 @@
 751|Zonder deze is de back-up niet volledig. Toch opslaan?
 752|Zonder deze opslaan
 753|{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in.
+754|{n} geselecteerd. Sommige worden ook in andere chats of projecten gebruikt. ‘Alleen hier’ laat die met rust. ‘Elke kopie’ verwijdert ze overal, voorgoed.
+755|Alleen hier
+756|Elke kopie

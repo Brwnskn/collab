@@ -17,21 +17,21 @@ import 'workspace.dart';
 bool isPicture(Attachment f) => f.mime.startsWith('image/') && f.size > 0;
 
 /// Files with the time they came into a chat, newest first.
-List<(DateTime, Attachment)> _filesIn(Iterable<Chat> chats, bool includePrivate, bool Function(Attachment) wanted) => [
+List<(DateTime, FilePlace)> _filesIn(Iterable<Chat> chats, bool includePrivate, bool Function(Attachment) wanted) => [
       for (final c in chats)
         if (!c.temporary)
           for (final m in [...c.messages, if (includePrivate) for (final p in c.privates.values) ...p])
             for (final f in m.files)
-              if (wanted(f)) (m.time, f),
+              if (wanted(f)) (m.time, (at: m.files, file: f)),
     ]..sort((a, b) => b.$1.compareTo(a.$1));
 
 /// Every picture in the user's chats, newest first. A temporary chat leaves nothing behind, so it is not here.
-List<Attachment> galleryPictures(Iterable<Chat> chats, {bool includePrivate = true}) => [for (final (_, f) in _filesIn(chats, includePrivate, isPicture)) f];
+List<Attachment> galleryPictures(Iterable<Chat> chats, {bool includePrivate = true}) => [for (final (_, p) in _filesIn(chats, includePrivate, isPicture)) p.file];
 
 /// Every other file: PDFs, Word and Excel files, videos and the rest. A file that was used again shows once.
-List<(DateTime, Attachment)> _otherFiles(Workspace w, bool includePrivate) {
+List<(DateTime, FilePlace)> _otherFiles(Workspace w, bool includePrivate) {
   final seen = <String>{};
-  return [for (final x in _filesIn(w.chats, includePrivate, (f) => !isPicture(f))) if (seen.add(x.$2.id)) x];
+  return [for (final x in _filesIn(w.chats, includePrivate, (f) => !isPicture(f))) if (seen.add(x.$2.file.id)) x];
 }
 
 /// Everything in order: the years, in each its months, in each its days. Newest first.
@@ -133,8 +133,29 @@ class _GalleryState extends State<_Gallery> {
 
   Future<void> _delete(AppLocalizations t) async {
     final picked = _picked!;
-    if (!await confirm(context, t.deleteManyAsk('${picked.length}'), t.delete) || !mounted) return;
-    w.removeFromLibrary(picked);
+    final mine = w.visit;
+    var everywhere = false;
+    if (w.elsewhere(picked) == 0) {
+      if (!await confirm(context, t.deleteManyAsk('${picked.length}'), t.delete)) return;
+    } else {
+      // ChatGPT's check, Jan 1, 2027: a picture that is used in other chats too never goes from there without the user saying so.
+      final answer = await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+          scrollable: true,
+          content: Text(t.alsoElsewhere('${picked.length}')),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+            TextButton(key: const Key('everyCopy'), onPressed: () => Navigator.pop(context, true), child: Text(t.everyCopy)),
+            FilledButton(key: const Key('onlyHere'), onPressed: () => Navigator.pop(context, false), child: Text(t.onlyHere)),
+          ],
+        ),
+      );
+      if (answer == null) return;
+      everywhere = answer;
+    }
+    if (!mounted || w.visit != mine) return;
+    w.removeFromLibrary(picked, everywhere: everywhere);
     setState(() => _picked = null);
   }
 
@@ -160,7 +181,7 @@ class _GalleryState extends State<_Gallery> {
           }
           chats.sort((a, b) => b.$1.compareTo(a.$1));
           // Files in a project have no date of their own.
-          final kept = [for (final p in w.projects) ...p.files];
+          final kept = <FilePlace>[for (final p in w.projects) for (final f in p.files) (at: p.files, file: f)];
           return Gap([
             Text('${t.galleryKeeps} ${t.galleryHere}'),
             Text(t.payCloud, style: const TextStyle(fontWeight: FontWeight.bold)),
@@ -203,15 +224,15 @@ class _GalleryState extends State<_Gallery> {
             ...switch (_part) {
               'docs' => _dated(t, docs, (day) => [for (final d in day) _tick(d, d.title, _doc(t, d))]),
               'files' => [
-                  ..._dated(t, files, (day) => [for (final f in day) _tick(f, f.name, _file(t, f))]),
+                  ..._dated(t, files, (day) => [for (final p in day) _tick(p, p.file.name, _file(t, p.file))]),
                   if (kept.isNotEmpty) heading(context, t.projects),
-                  for (final f in kept) _tick(f, f.name, _file(t, f)),
+                  for (final p in kept) _tick(p, p.file.name, _file(t, p.file)),
                 ],
               'chats' => [
                   for (final c in unwritten) _tick(c, c.title, _chat(t, c)),
                   ..._dated(t, chats, (day) => [for (final c in day) _tick(c, c.title, _chat(t, c))]),
                 ],
-              _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final f in day) _tick(f, f.name, _picture(t, f), above: true)])]),
+              _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final p in day) _tick(p, p.file.name, _picture(t, p.file), above: true)])]),
             },
             heading(context, t.ownCloud),
             Wrap(spacing: 8, runSpacing: 4, children: [
@@ -233,7 +254,13 @@ class _GalleryState extends State<_Gallery> {
       for (final (year, months) in years) ...[
         heading(context, '$year'),
         for (final (m, days) in months)
-          ExpansionTile(
+          // When a month opens or closes, what stands below it moves, and other pictures come into view.
+          NotificationListener<SizeChangedLayoutNotification>(
+            onNotification: (_) {
+              picturesMoved.ring();
+              return false;
+            },
+            child: SizeChangedLayoutNotifier(child: ExpansionTile(
             key: PageStorageKey('library-$_part-${m.year}-${m.month}'),
             tilePadding: EdgeInsets.zero,
             shape: const Border(),
@@ -253,7 +280,7 @@ class _GalleryState extends State<_Gallery> {
                 ...show(list),
               ],
             ],
-          ),
+          ))),
       ],
     ];
   }
@@ -262,11 +289,13 @@ class _GalleryState extends State<_Gallery> {
   Future<void> _saveMonth(AppLocalizations t, DateTime month) async {
     bool inside(DateTime time) => time.year == month.year && time.month == month.month;
     final cover = legalCover(context);
-    final files = [for (final (time, f) in [..._filesIn(w.chats, widget.includePrivate, isPicture), ..._otherFiles(w, widget.includePrivate)]) if (inside(time)) f];
+    final mine = w.visit;
+    final files = [for (final (time, p) in [..._filesIn(w.chats, widget.includePrivate, isPicture), ..._otherFiles(w, widget.includePrivate)]) if (inside(time)) p.file];
     final docs = [for (final d in galleryDocs(w)) if (inside(d.made)) d];
     var words = t.saveFailed;
     try {
       final bytes = await Attachment.open(files, without: true, () => zipLibrary(files, docs, untitled: t.untitled, cover: cover));
+      if (w.visit != mine) throw const AccountChanged();
       if (!await saveFile('CollabRater ${month.year}-${'${month.month}'.padLeft(2, '0')}.zip', bytes)) return;
       words = '${savedWords(t)} ${lostWords(t, files)}'.trim();
     } catch (_) {
@@ -312,7 +341,7 @@ class _GalleryState extends State<_Gallery> {
         f.mime.startsWith('video/') ? Icons.movie_outlined : f.mime == 'application/pdf' ? Icons.picture_as_pdf_outlined : Icons.insert_drive_file_outlined,
         f.name,
         sizeWords(f.size > 0 ? f.size : (f.text ?? '').length),
-        _asPdf(f) ? t.savePdf : t.save,
+        formBlocks(f) != null ? t.savePdf : t.save,
         () => _saveFile(t, f),
       );
 
@@ -326,14 +355,8 @@ class _GalleryState extends State<_Gallery> {
         },
       );
 
-  /// A Word file, such as a form, comes down as PDF.
-  static bool _asPdf(Attachment f) => f.text != null && f.name.toLowerCase().endsWith('.docx');
-
   Future<void> _saveFile(AppLocalizations t, Attachment f) async {
-    if (_asPdf(f)) {
-      final blocks = [for (final line in f.text!.split('\n')) Block([Run(line)])];
-      return exportBlocks(context, f.name.substring(0, f.name.length - 5), blocks, pdf: true);
-    }
+    if (formBlocks(f) case final form?) return exportBlocks(context, formName(f), form, pdf: true);
     var words = t.saveFailed;
     try {
       if (!await saveSource(f)) return;

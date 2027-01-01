@@ -746,3 +746,6 @@
 751|Ezek nélkül a biztonsági mentés nem teljes. Mégis mented?
 752|Mentés nélkülük
 753|{ai} nem állt készen, ezért ez nem készült el. Más MI nem lépett a helyére.
+754|{n} kiválasztva. Némelyiket más csevegések vagy projektek is használják. A „Csak itt” azokat békén hagyja. A „Minden példány” mindenhonnan végleg törli őket.
+755|Csak itt
+756|Minden példány

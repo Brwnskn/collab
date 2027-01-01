@@ -23,6 +23,18 @@ import 'vault.dart';
 part 'team.dart';
 
 /// Everything a signed-in user works with: chats, AIs, plans, documents and limits.
+/// Somebody else signed in while something was still going on for the person before. It ends without a result.
+class AccountChanged implements Exception {
+  const AccountChanged();
+}
+
+/// A finished backup, with a mark of what is in it and for whom it was made.
+class Backup {
+  const Backup._(this.text, this.mark, this.visit);
+  final String text, mark;
+  final int visit;
+}
+
 class Workspace extends ChangeNotifier {
   Workspace(
     this.vault, {
@@ -160,8 +172,13 @@ class Workspace extends ChangeNotifier {
   /// Everyone who signs in on this device has chats of their own. The first one keeps the chats that were here already.
   String? _whose;
 
-  /// Whose chats are open. What took a while checks first that it is still the same person.
-  String? get whose => _whose;
+  /// Counts every change of person. What took a while checks first that this is still the same number.
+  /// ChatGPT's check, Jan 1, 2027: the name alone is not enough, because somebody can go and come back meanwhile.
+  int get visit => _visit;
+  int _visit = 0;
+  void _same(int visit) {
+    if (_gone || visit != _visit) throw const AccountChanged();
+  }
 
   /// True while the chats of one person go and those of another come. Nothing is saved then.
   bool _moving = false;
@@ -171,6 +188,7 @@ class Workspace extends ChangeNotifier {
     final who = email.trim().toLowerCase();
     if (who.isEmpty || who == _whose) return _opening;
     _whose = who;
+    _visit++;
     // Nothing of the person before may show, not even for a moment.
     ready = false;
     notifyListeners();
@@ -244,19 +262,22 @@ class Workspace extends ChangeNotifier {
 
   /// True when Android wants the copy without a screen to end. What it had begun is done again later.
   bool _cut = false;
+  bool get wasCut => _cut;
   void cutOff() {
     _cut = true;
     stop();
   }
 
   /// Saves for the last time and waits until all of it is written. After that this copy writes nothing more.
-  Future<void> settle() async {
+  /// True when it really was written.
+  Future<bool> settle() async {
     await _opening.catchError((_) {});
     _saveLater?.cancel();
     final last = ready ? save() : null;
     _closed = true;
-    await last;
+    final written = await last ?? false;
     await vault.settled();
+    return written;
   }
 
   @override
@@ -334,14 +355,17 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Saves everything. If that can't be done, the user is told, because work that is not kept looks the same on the screen.
-  Future<void> save() async {
-    if (_moving || _closed) return;
+  /// True only when it is really written.
+  Future<bool> save() async {
+    if (_moving || _closed) return false;
     try {
       await _save();
+      return true;
     } catch (_) {
-      if (damaged || _gone) return;
+      if (damaged || _gone) return false;
       damaged = true;
       notifyListeners();
+      return false;
     }
   }
 
@@ -513,9 +537,9 @@ class Workspace extends ChangeNotifier {
   Future<void> addKey(String ai, String key, {String? password, bool trial = false}) async {
     if (keysLocked) throw const AiProblem('bad_key');
     // Another person may sign in while the company answers. The key is not theirs.
-    final who = _whose;
+    final mine = _visit;
     void same() {
-      if (_gone || who != _whose) throw const AiProblem('stopped');
+      if (_gone || mine != _visit) throw const AiProblem('stopped');
     }
 
     var clean = key.trim();
@@ -539,6 +563,7 @@ class Workspace extends ChangeNotifier {
     // Carl, Jan 1, 2027: free time starts when the first key is in.
     if (first) _started = _clock();
     if (_lockedKeys != null) await _relock();
+    same();
     changed(now: true);
   }
 
@@ -562,11 +587,11 @@ class Workspace extends ChangeNotifier {
 
   /// Asks the company what it has now. True when that gives another model than the [old] one.
   Future<bool> _findNewer(String ai, String old) async {
-    final key = _keys[ai];
+    final key = _keys[ai], mine = _visit;
     if (key == null) return false;
     try {
       final found = [for (final m in await soundly(() => keyedAi(ai, key, _makeClient).models())) if (m != old) m];
-      if (found.isEmpty) return false;
+      if (found.isEmpty || _gone || mine != _visit) return false;
       keyModels[ai] = found;
       settings.models.remove(ai);
       changed();
@@ -593,7 +618,11 @@ class Workspace extends ChangeNotifier {
   }
 
   String? _password;
-  Future<void> _relock() async => _lockedKeys = await Vault.lockWithPassword(_keys, _password!);
+  Future<void> _relock() async {
+    final mine = _visit, locked = await Vault.lockWithPassword(_keys, _password!);
+    // The keys of one person never come to lie with the next one.
+    if (!_gone && mine == _visit) _lockedKeys = locked;
+  }
 
   Future<void> removeKey(String ai) async {
     _keys.remove(ai);
@@ -624,8 +653,11 @@ class Workspace extends ChangeNotifier {
   }
 
   Future<bool> unlockKeys(String password) async {
+    final mine = _visit;
     try {
-      _keys = ((await Vault.openWithPassword(_lockedKeys!, password)) as Map).cast<String, String>()..removeWhere((ai, _) => takenOut.containsKey(ai));
+      final opened = ((await Vault.openWithPassword(_lockedKeys!, password)) as Map).cast<String, String>()..removeWhere((ai, _) => takenOut.containsKey(ai));
+      _same(mine);
+      _keys = opened;
       _password = password;
       notifyListeners();
       return true;
@@ -712,9 +744,30 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 
-  /// Takes pictures, files, documents and chats away for good. Without its picture or file, a chat stays.
-  void removeFromLibrary(Set<Object> picked) {
-    final files = {for (final f in picked.whereType<Attachment>()) f.id};
+  /// In how many other places the picked pictures and files are used as well. The same one can be in several chats and projects.
+  int elsewhere(Set<Object> picked) {
+    final places = picked.whereType<FilePlace>().toSet(), ids = {for (final p in places) p.file.id};
+    return {
+      for (final at in _lists)
+        for (final f in at)
+          if (ids.contains(f.id) && !places.contains((at: at, file: f))) (at: at, file: f),
+    }.length;
+  }
+
+  /// Every list of files there is: one for each message and each project.
+  Iterable<List<Attachment>> get _lists => [
+        for (final c in chats) for (final m in [...c.messages, for (final p in c.privates.values) ...p]) m.files,
+        for (final p in projects) p.files,
+      ];
+
+  /// Takes what was picked away: pictures and files, documents and chats. Without its picture or file, a chat stays.
+  /// A picture goes only from the place where it was picked. With [everywhere], every copy of it goes.
+  void removeFromLibrary(Set<Object> picked, {bool everywhere = false}) {
+    final places = picked.whereType<FilePlace>();
+    for (final p in places) {
+      p.at.removeWhere((f) => identical(f, p.file));
+    }
+    final files = {if (everywhere) for (final p in places) p.file.id};
     bool wanted(Attachment f) => files.contains(f.id);
     for (final c in chats) {
       for (final m in [...c.messages, for (final p in c.privates.values) ...p]) {
@@ -899,6 +952,7 @@ class Workspace extends ChangeNotifier {
     final now = _clock();
     if (_starting || _cut || !ready || !mayRun || busy || keysLocked || mustSetUp) return false;
     if (!away && only == null && _justActive) return false;
+    if (_noRoom case final until? when only == null && now.isBefore(until)) return false;
     final due = only ?? scheduled.where((x) => x.isDue(now)).firstOrNull;
     if (due == null) return false;
     // ChatGPT's check, Jan 1, 2027: shut before the first wait, so nobody else can start the same thing meanwhile.
@@ -912,13 +966,16 @@ class Workspace extends ChangeNotifier {
 
   /// True from the moment something scheduled is chosen until it is over.
   bool _starting = false;
+
+  /// After a save that failed, the clock starts nothing before this time.
+  DateTime? _noRoom;
   bool get _justActive => switch (_lastActive) {
         null => false,
         final last => _clock().difference(last) < const Duration(seconds: 30),
       };
 
   Future<bool> _doScheduled(Scheduled due, DateTime now, {required bool away, required bool byHand}) async {
-    final who = _whose, at = due.at, tries = due.tries;
+    final mine = _visit, at = due.at, tries = due.tries;
     if (!byHand) {
       // Moved on and counted first, so a fault can never start the same thing again and again.
       if (due.every.isNotEmpty && !due.at.isAfter(now)) {
@@ -930,10 +987,12 @@ class Workspace extends ChangeNotifier {
       }
     }
     // Written down before anything is asked. So a fault or a closed app can't do it again and again.
-    await save();
-    if (_gone || who != _whose) return false;
+    // ChatGPT's check, Jan 1, 2027: no AI is asked unless it really is written. A full device would otherwise ask and pay every few seconds.
+    final written = await save();
+    if (_gone || mine != _visit) return false;
+    _noRoom = written ? null : _clock().add(const Duration(minutes: 5));
     // While it was written, the user may have begun something, taken this off the list or signed out. Then it waits for its next turn.
-    if (_cut || busy || !ready || !mayRun || keysLocked || mustSetUp || !scheduled.contains(due) || (!byHand && !due.on) || (!byHand && !away && _justActive)) {
+    if (!written || _cut || busy || !ready || !mayRun || keysLocked || mustSetUp || !scheduled.contains(due) || (!byHand && !due.on) || (!byHand && !away && _justActive)) {
       due
         ..at = at
         ..tries = tries;
@@ -969,7 +1028,7 @@ class Workspace extends ChangeNotifier {
     } catch (_) {
       // It says below that it was not done.
     }
-    if (_gone || who != _whose) return true;
+    if (_gone || mine != _visit) return true;
     if (_cut) {
       // Half an answer is no answer. It keeps its try, and is done again when the app is open.
       chats.remove(c);
@@ -2016,12 +2075,26 @@ class Workspace extends ChangeNotifier {
   /// Without a password anyone who has the file can read it.
   /// Throws [FilesLost] when a photo or file can't be read, so nobody takes half a backup for a whole one.
   /// With [without], the user has said yes to one that leaves them out. Their names are in it.
-  Future<String> backup(String? password, {bool without = false}) {
-    final files = allFiles;
-    return Attachment.open(files, without: without, () {
+  Future<String> backup(String? password, {bool without = false}) async => (await makeOne(password, without: without)).text;
+
+  /// ChatGPT's check, Jan 1, 2027: the chats, the files and what counts as backed up are all taken in the same moment, before any wait.
+  /// Throws [AccountChanged] when somebody else signs in before it is done, also when the first person is back by then.
+  Future<Backup> makeOne(String? password, {bool without = false}) {
+    final mine = _visit, files = [...allFiles], content = _still(_content()) as Map<String, dynamic>, mark = _backupFingerprint;
+    return Attachment.open(files, without: without, () async {
+      _same(mine);
       final lost = [for (final f in files) if (f.lost) f.name];
-      return Vault.lockWithPassword({..._content(), if (lost.isNotEmpty) 'lost': lost}, password);
+      final text = await Vault.lockWithPassword({...content, if (lost.isNotEmpty) 'lost': lost}, password);
+      _same(mine);
+      return Backup._(text, mark, mine);
     });
+  }
+
+  /// The same again, in maps and lists of its own. What changes afterwards does not change this.
+  static Object? _still(Object? x) {
+    if (x is Map) return <String, dynamic>{for (final e in x.entries) '${e.key}': _still(e.value)};
+    if (x is List) return [for (final y in x) _still(y)];
+    return x;
   }
 
   /// The photos and files that kept the last automatic backup from being whole. The backup before it is still there.
@@ -2088,9 +2161,11 @@ class Workspace extends ChangeNotifier {
   }
 
   /// Remembers that the user saved a backup. From then on the app makes its own with the same password.
-  void backedUp(String? password) {
+  /// [of] is the backup that was saved. Another person's counts for nobody here, and what was written since then still has to be backed up.
+  void backedUp(String? password, {Backup? of}) {
+    if (of != null && of.visit != _visit) return;
     settings.backupDay = _today;
-    settings.backupFingerprint = _backupFingerprint;
+    settings.backupFingerprint = of?.mark ?? _backupFingerprint;
     if (settings.autoBackup) {
       // A password for the cloud only is not used for the backups on this device.
       _backupPassword = settings.lockBackups ? password : null;
@@ -2125,21 +2200,27 @@ class Workspace extends ChangeNotifier {
   /// Returns false if it could not be saved, for example when the device is full. The last one is still there then.
   Future<bool> backUpItself(Future<bool> Function(String name, String text) keep) async {
     if (!ready || !backsUpItself || _backingUp || _nothingToSave) return true;
-    final fingerprint = _backupFingerprint;
-    if (fingerprint == settings.autoFingerprint) return true;
-    final password = _backupPassword;
+    if (_backupFingerprint == settings.autoFingerprint) return true;
+    final password = _backupPassword, name = settings.autoName, mine = _visit;
     _backingUp = true;
     notBackedUp = const [];
     try {
-      if (!await keep(settings.autoName, await backup(password))) {
+      final made = await makeOne(password);
+      final kept = await keep(name, made.text);
+      if (_gone || mine != _visit) return true;
+      if (!kept) {
         stopBackingUp();
         return true;
       }
-      if (_gone || !backsUpItself) return true;
-      settings.autoFingerprint = fingerprint;
+      if (!backsUpItself) return true;
+      settings.autoFingerprint = made.mark;
       changed();
       return true;
+    } on AccountChanged {
+      // Nothing was written. This person's backup is made the next time they are here.
+      return true;
     } on FilesLost catch (e) {
+      if (mine != _visit) return true;
       notBackedUp = e.names;
       return false;
     } catch (_) {
@@ -2151,13 +2232,33 @@ class Workspace extends ChangeNotifier {
 
   /// Adds what is in the backup and removes nothing. Returns how many things came back.
   Future<int> restoreBackup(String text, String password) async {
+    final mine = _visit;
     final d = ((await Vault.openWithPassword(text, password)) as Map).cast<String, dynamic>();
+    _same(mine);
     // Everything is read first, so a damaged part can't leave half a backup behind.
     final newChats = _all(d['chats'], Chat.fromJson), newProjects = _all(d['projects'], Project.fromJson);
     final newDocs = _all(d['docs'], Doc.fromJson), newBots = _all(d['bots'], Bot.fromJson);
     final newWords = ((d['vocabulary'] as List?) ?? []).cast<String>().toList();
     final newPlans = _all(d['scheduled'], Scheduled.fromJson), newMoney = _all(d['money'], Entry.fromJson);
-    var added = 0;
+    // ChatGPT's check, Jan 1, 2027: a photo that is damaged or missing here comes back from the backup, also when its chat is still here.
+    final good = <String, Uint8List>{
+      for (final said in [for (final c in newChats) ...[c.messages, ...c.privates.values]]) for (final m in said) for (final f in m.files) if (f.text == null && f.size > 0) if (f.here case final bytes?) f.mark: bytes,
+      for (final p in newProjects) for (final f in p.files) if (f.text == null && f.size > 0) if (f.here case final bytes?) f.mark: bytes,
+    };
+    final mended = <String>{};
+    for (final f in [...allFiles]) {
+      final bytes = f.here == null ? good[f.mark] : null;
+      if (bytes == null) continue;
+      try {
+        await f.load();
+      } on FileLost {
+        _same(mine);
+        f.mend(bytes);
+        mended.add(f.id);
+      }
+    }
+    _same(mine);
+    var added = mended.length;
     // [both] brings in what the same thing has more of in the backup, for example a chat that went on on the other device.
     void merge<T>(List<T> into, List<T> from, String Function(T) id, bool Function(T here, T there) both) {
       for (final x in from) {

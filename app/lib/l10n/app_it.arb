@@ -729,5 +729,8 @@
   "filesLost": "Non leggibili su questo dispositivo: {names}.",
   "partBackup": "Senza di essi il backup non è completo. Salvarlo lo stesso?",
   "saveWithout": "Salva senza",
-  "schedNoAi": "{ai} non era pronta, quindi non è stato fatto. Nessun’altra IA ha preso il suo posto."
+  "schedNoAi": "{ai} non era pronta, quindi non è stato fatto. Nessun’altra IA ha preso il suo posto.",
+  "alsoElsewhere": "{n} selezionati. Alcuni sono usati anche in altre chat o progetti. «Solo qui» non tocca quelli. «Tutte le copie» li elimina ovunque, per sempre.",
+  "onlyHere": "Solo qui",
+  "everyCopy": "Tutte le copie"
 }

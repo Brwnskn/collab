@@ -456,8 +456,8 @@ class _KeysState extends State<_Keys> {
     final t = T.of(context);
     setState(() => _testing = a.id);
     // The page can be closed and another chat opened while the company answers.
-    final chat = w.current, old = widget.replace;
-    bool here() => mounted && !widget.stay && !w.mustSetUp && identical(w.current, chat) && (old == null || (chat?.seats.any((s) => s.ai == old) ?? false));
+    final chat = w.current, old = widget.replace, mine = w.visit;
+    bool here() => mounted && w.visit == mine && !widget.stay && !w.mustSetUp && identical(w.current, chat) && (old == null || (chat?.seats.any((s) => s.ai == old) ?? false));
     String result;
     try {
       await w.addKey(a.id, key ?? _fields[a.id]!.text, trial: true);
@@ -951,7 +951,7 @@ bool hasWork(Workspace w) =>
 
 /// Carl, Dec 31, 2026: when a test copy has ended, people can still turn their work into files they can use.
 Future<void> saveWork(BuildContext context, Workspace w) async {
-  final t = T.of(context);
+  final t = T.of(context), mine = w.visit;
   final cover = legalCover(context);
   var words = t.saveFailed;
   try {
@@ -973,6 +973,7 @@ Future<void> saveWork(BuildContext context, Workspace w) async {
     final files = w.allFiles;
     final bytes = await Attachment.open(
         files, without: true, () async => zipWork(chats, [for (final d in w.docs) if (!w.chats.any((c) => c.id == d.chat)) d], w.projects, untitled: t.untitled, cover: cover));
+    if (w.visit != mine) throw const AccountChanged();
     if (!await saveFile('CollabRater.zip', bytes)) return;
     words = '${savedWords(t)} ${lostWords(t, files)}'.trim();
   } catch (_) {
@@ -982,7 +983,8 @@ Future<void> saveWork(BuildContext context, Workspace w) async {
 }
 
 Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async {
-  final t = T.of(context);
+  // All of it is for the person who is here now. When somebody else signs in, it ends.
+  final t = T.of(context), mine = w.visit;
   String? password;
   // A backup that goes to a cloud always has a password. On the device the user decides.
   if (w.settings.lockBackups || note != null) {
@@ -994,19 +996,24 @@ Future<void> makeBackup(BuildContext context, Workspace w, {String? note}) async
   } else if (!await confirm(context, '${t.noBackups}\n\n${t.backupOpen}', t.backUp)) {
     return;
   }
+  if (w.visit != mine) return;
   var lost = const <String>[];
-  String text;
+  Backup made;
   try {
-    text = await w.backup(password);
-  } on FilesLost catch (e) {
-    lost = e.names;
-    if (!context.mounted || !await confirm(context, '${t.filesLost(lost.join(', '))}\n\n${t.partBackup}', t.saveWithout)) return;
-    text = await w.backup(password, without: true);
+    try {
+      made = await w.makeOne(password);
+    } on FilesLost catch (e) {
+      lost = e.names;
+      if (w.visit != mine || !context.mounted || !await confirm(context, '${t.filesLost(lost.join(', '))}\n\n${t.partBackup}', t.saveWithout) || w.visit != mine) return;
+      made = await w.makeOne(password, without: true);
+    }
+  } on AccountChanged {
+    return;
   }
-  final done = await saveFile('CollabRater backup.collabrater', utf8.encode(text), ask: note != null);
+  final done = await saveFile('CollabRater backup.collabrater', utf8.encode(made.text), ask: note != null);
   // One that is not complete does not count as the backup, so the app goes on asking for it.
-  if (done && lost.isEmpty) {
-    w.backedUp(password);
+  if (done && lost.isEmpty && w.visit == mine) {
+    w.backedUp(password, of: made);
     unawaited(w.backUpItself(replaceBackup));
   }
   if (done && context.mounted) tell(context, lost.isEmpty ? savedWords(t) : '${savedWords(t)} ${t.filesLost(lost.join(', '))}');
@@ -1036,7 +1043,7 @@ Future<void> askForBackup(BuildContext context, Workspace w) async {
 }
 
 Future<void> bringBack(BuildContext context, Workspace w) async {
-  final t = T.of(context);
+  final t = T.of(context), mine = w.visit;
   final file = await openFile(
       // Android does not know this kind of file, so there every file can be picked.
       acceptedTypeGroups: onPhone ? const [] : const [XTypeGroup(label: 'CollabRater', extensions: ['collabrater'])]);
@@ -1045,7 +1052,7 @@ Future<void> bringBack(BuildContext context, Workspace w) async {
     final text = await file.readAsString();
     if (!context.mounted) return;
     final password = Vault.hasLock(text) ? await askText(context, t.restore, secret: true, note: t.restoreNote, button: t.restore) : '';
-    if (password == null) return;
+    if (password == null || w.visit != mine) return;
     final n = await w.restoreBackup(text, password);
     if (context.mounted) tell(context, t.restored('$n'));
   } catch (_) {

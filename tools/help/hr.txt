@@ -227,6 +227,7 @@ Otvori izbornik i dodirni Knjižnica. Prikazuje slike koje dodaješ i slike koje
 Sve je poredano po godini, mjesecu i danu. Na vrhu biraš fotografije, gotov rad, datoteke ili razgovore. Gumbom za spremanje unutar mjeseca spremaš cijeli mjesec u jednu datoteku, na primjer na zaseban disk.
 Knjižnica sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj. Drži sigurnosnu kopiju na dva uređaja.
 Dodirni Odaberi, označi ono što ti više ne treba i izbriši. Aplikacija prvo pita. Ako izbrišeš sliku ili datoteku, razgovor ostaje.
+Ako se slika ili datoteka koristi i drugdje, aplikacija to kaže. Ti biraš nestaje li samo ovdje ili svugdje.
 CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
 ## Kamo idu tvoja preuzimanja
 Preuzimanja idu u mapu koja se zove CollabRater, unutar mape s preuzimanjima na tvojem uređaju. Aplikacija sama izrađuje mape:

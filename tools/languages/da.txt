@@ -746,3 +746,6 @@
 751|Uden dem er sikkerhedskopien ikke komplet. Gem den alligevel?
 752|Gem uden dem
 753|{ai} var ikke klar, så dette blev ikke gjort. Ingen anden AI tog dens plads.
+754|{n} valgt. Nogle bruges også i andre chats eller projekter. "Kun her" rører ikke dem. "Alle kopier" sletter dem overalt, for altid.
+755|Kun her
+756|Alle kopier

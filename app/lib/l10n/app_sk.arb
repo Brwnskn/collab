@@ -729,5 +729,8 @@
   "filesLost": "Na tomto zariadení sa nedá prečítať: {names}.",
   "partBackup": "Bez nich nie je záloha úplná. Aj tak uložiť?",
   "saveWithout": "Uložiť bez nich",
-  "schedNoAi": "{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila."
+  "schedNoAi": "{ai} nebola pripravená, takže sa to neurobilo. Žiadna iná AI ju nenahradila.",
+  "alsoElsewhere": "Vybrané: {n}. Niektoré sa používajú aj v iných chatoch alebo projektoch. „Len tu“ ich nechá na pokoji. „Všetky kópie“ ich vymaže všade a navždy.",
+  "onlyHere": "Len tu",
+  "everyCopy": "Všetky kópie"
 }

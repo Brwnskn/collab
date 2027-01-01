@@ -13,6 +13,7 @@ import 'device.dart' show wakeAt;
 import 'l10n/app_localizations.dart';
 import 'opening.dart';
 import 'pay.dart';
+import 'planner.dart' show awayReport;
 import 'relay.dart';
 import 'session.dart' as session_steps show Step;
 import 'session.dart' hide Step;
@@ -39,7 +40,7 @@ Future<void> main() async {
   final (:session, :workspace, :lock) = await _make(table.seats);
   workspace.onPlan = (next) => unawaited(wakeAt(next));
   // Android wakes the app for something scheduled while it is open in the background.
-  _away.setMethodCallHandler((call) async => call.method == 'due' ? await _doDue(session, workspace) : null);
+  _away.setMethodCallHandler((call) async => call.method == 'due' ? await _doDue(session, workspace, workspace.save) : null);
   final speech = Speech();
   runApp(CollabRaterApp(session: session, workspace: workspace, speech: speech, opening: openingTime, lock: lock));
   await Future.wait([session.begin(), workspace.open(), speech.begin(), if (lock != null) lock.begin()]);
@@ -79,33 +80,30 @@ Future<void> whileAway() async {
     if (stop) workspace.cutOff();
     await Future.wait([session.begin(), workspace.open(), if (lock != null) lock.begin()]);
     if (session.account?.email case final who?) await workspace.openFor(who);
-    said = await _doDue(session, workspace);
+    // It waits until everything is written. Only then may Android end this copy.
+    said = await _doDue(session, workspace, workspace.settle);
   } catch (_) {
-    // Nothing is lost: it is done the next time the app is open.
-  }
-  try {
-    // Only after this may Android end this copy.
-    await mine?.settle();
-  } catch (_) {
-    // The file from before is still whole, because a new one only takes its place at the end.
+    // It is done the next time the app is open. What is there so far is written, and the file from before stays whole if that fails.
+    said = const {'state': 'failed'};
+    try {
+      await mine?.settle();
+    } catch (_) {
+      // Android hears below that it failed.
+    }
   }
   await _away.invokeMethod<void>('done', said);
 }
 
-/// Does everything that is due, and says what was done and when the next one is.
-Future<Map<String, Object?>> _doDue(Session session, Workspace w) async {
+/// Does everything that is due, writes it with [write], and says how that ended and when the next one is.
+Future<Map<String, Object?>> _doDue(Session session, Workspace w, Future<bool> Function() write) async {
   // While somebody is using the app, it waits for a quiet moment.
   final away = WidgetsBinding.instance.lifecycleState != AppLifecycleState.resumed;
   for (var i = 0; i < 5 && await w.runDue(away: away); i++) {}
+  final saved = await write();
   final done = [for (final x in w.doneNow) if (DateTime.now().difference(x.last!) < const Duration(minutes: 15)) x];
   w.doneNow.clear();
   final wanted = session.locale ?? PlatformDispatcher.instance.locale;
-  final t = lookupAppLocalizations(AppLocalizations.delegate.isSupported(wanted) ? wanted : const Locale('en'));
-  return {
-    'next': w.nextPlanned?.millisecondsSinceEpoch,
-    'group': t.scheduled,
-    if (done.isNotEmpty) ...{'title': done.every((x) => x.ok) ? t.schedReady : t.schedFailed, 'text': done.map((x) => x.text).join(' · ')},
-  };
+  return awayReport(lookupAppLocalizations(AppLocalizations.delegate.isSupported(wanted) ? wanted : const Locale('en')), w, done, saved: saved);
 }
 
 /// The sign-in, the chats and the lock of a test copy, tied together. With a screen or without one.

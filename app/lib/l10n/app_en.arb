@@ -1335,5 +1335,15 @@
         "type": "String"
       }
     }
-  }
+  },
+  "alsoElsewhere": "{n} selected. Some are also used in other chats or projects. Only here leaves those alone. Every copy deletes them everywhere, for good.",
+  "@alsoElsewhere": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "onlyHere": "Only here",
+  "everyCopy": "Every copy"
 }

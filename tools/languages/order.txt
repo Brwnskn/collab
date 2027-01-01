@@ -751,3 +751,6 @@ filesLost
 partBackup
 saveWithout
 schedNoAi
+alsoElsewhere
+onlyHere
+everyCopy

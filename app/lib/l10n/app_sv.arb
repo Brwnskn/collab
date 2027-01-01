@@ -729,5 +729,8 @@
   "filesLost": "Går inte att läsa på den här enheten: {names}.",
   "partBackup": "Utan dem är säkerhetskopian inte fullständig. Spara den ändå?",
   "saveWithout": "Spara utan dem",
-  "schedNoAi": "{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats."
+  "schedNoAi": "{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats.",
+  "alsoElsewhere": "{n} valda. Några används också i andra chattar eller projekt. ”Bara här” rör inte dem. ”Alla kopior” tar bort dem överallt, för alltid.",
+  "onlyHere": "Bara här",
+  "everyCopy": "Alla kopior"
 }

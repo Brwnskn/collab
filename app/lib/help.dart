@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 
 import 'help_words.dart';
 import 'languages.dart';
@@ -23,9 +24,22 @@ const passKeyTopics = ['What a key is', 'Where to get each key', 'Add a key', 'K
 /// The website of CollabRater. Empty in a test copy, because there is no website yet.
 const _site = String.fromEnvironment('SERVER_URL');
 
-/// Everything about pass keys: on the website, and from the Help as long as there is no website.
-Future<void> showPassKeys(BuildContext context) async {
-  if (_site.startsWith('https://')) return openLink('$_site/keys.html');
+/// True when this page really answers. The browser would show only an error otherwise.
+Future<bool> answers(String url, {http.Client Function() client = http.Client.new}) async {
+  final asking = client();
+  try {
+    return (await asking.head(Uri.parse(url)).timeout(const Duration(seconds: 4))).statusCode == 200;
+  } catch (_) {
+    return false;
+  } finally {
+    asking.close();
+  }
+}
+
+/// Everything about pass keys: on the website, and from the Help when there is no website or it can't be reached.
+Future<void> showPassKeys(BuildContext context, {String site = _site, http.Client Function() client = http.Client.new}) async {
+  if (site.startsWith('https://') && await answers('$site/keys.html', client: client)) return openLink('$site/keys.html');
+  if (!context.mounted) return;
   final english = [for (final s in helpWords['en']!) ...s.topics];
   final own = [for (final s in helpWords[languageOf(context)] ?? helpWords['en']!) ...s.topics];
   await showPanel(

@@ -79,3 +79,4 @@
 - **Jan 1, 2027, Carl by voice:** Removing things, picking several, the room used, the short list of chats and sections are done together. Archive stays out. Explore stays out until there are add-ons to show. There is no Create button: New project is inside Projects, and New chat is at the top.
 - **Jan 1, 2027, Carl by voice:** The app says that the email address is kept on file, and why. Payment goes through the app store, so B² has no card details. Each project has a line of its own in the menu.
 - **Jan 1, 2027:** Carl had the code checked by ChatGPT. All eight findings were right and are corrected (F169 to F176). Each one has a test. Nothing was sent to GitHub.
+- **Jan 1, 2027:** ChatGPT checked the corrections. All ten new findings were right and are corrected (F177 to F185), each with a test. Nothing was sent to GitHub.

@@ -227,6 +227,7 @@ Deschide meniul și apasă pe Bibliotecă. Vezi acolo imaginile adăugate de tin
 Totul este ordonat după an, lună și zi. Sus alegi fotografii, lucrări terminate, fișiere sau conversații. Cu butonul de salvare dintr-o lună salvezi toată luna într-un singur fișier, de exemplu pe un disc separat.
 Biblioteca ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv. Ține o copie de rezervă pe două dispozitive.
 Apasă pe Selectează, alege ce nu-ți mai trebuie și șterge. Aplicația întreabă mai întâi. Dacă ștergi o imagine sau un fișier, conversația rămâne.
+Dacă o imagine sau un fișier este folosit și în altă parte, aplicația o spune. Tu alegi dacă dispare doar aici sau peste tot.
 CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.
 ## Unde ajung descărcările tale
 Descărcările ajung într-un folder numit CollabRater, în folderul de descărcări al dispozitivului tău. Aplicația creează singură folderele:

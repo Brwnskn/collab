@@ -166,6 +166,21 @@ class _ScheduledPanelState extends State<_ScheduledPanel> {
   }
 }
 
+/// What the phone hears after the work: how it ended, when the next one is due, and the words for the notice.
+/// ChatGPT's check, Jan 1, 2027: an answer that could not be saved is never called ready. It is done again later.
+Map<String, Object?> awayReport(T t, Workspace w, List<Scheduled> done, {required bool saved}) {
+  final state = w.wasCut ? 'stopped' : saved ? 'saved' : 'unsaved';
+  return {
+    'state': state,
+    'next': w.nextPlanned?.millisecondsSinceEpoch,
+    'group': t.scheduled,
+    if (done.isNotEmpty && state != 'stopped') ...{
+      'title': saved && done.every((x) => x.ok) ? t.schedReady : t.schedFailed,
+      'text': done.map((x) => x.text).join(' · '),
+    },
+  };
+}
+
 /// Reads an amount as people write it: 12.50, 12,50 or 1,234.50. Null when it is no amount.
 int? centsFrom(String typed) {
   var words = typed.replaceAll(RegExp(r'[^0-9.,]'), '');

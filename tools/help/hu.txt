@@ -227,6 +227,7 @@ Nyisd meg a menüt, és koppints ide: „Könyvtár”. Itt vannak az általad h
 Minden év, hónap és nap szerint van rendezve. Fent választasz a fotók, a kész munkák, a fájlok és a csevegések között. Egy hónap mentés gombjával az egész hónapot egyetlen fájlba mented, például egy külön lemezre.
 A könyvtárban sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket. Tarts biztonsági másolatot két eszközön.
 Koppints a Kijelölés gombra, jelöld ki, amire már nincs szükséged, és töröld. Az alkalmazás előbb megkérdezi. Ha képet vagy fájlt törölsz, a csevegés megmarad.
+Ha egy képet vagy fájlt máshol is használsz, az alkalmazás szól. Te döntöd el, hogy csak innen vagy mindenhonnan tűnjön el.
 A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
 ## Hová kerülnek a letöltéseid
 A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:

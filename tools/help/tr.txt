@@ -227,6 +227,7 @@ Menüyü aç ve “Kitaplık” seçeneğine dokun. Tüm sohbetlerindeki, ekledi
 Her şey yıla, aya ve güne göre sıralıdır. Üstte fotoğrafları, biten işleri, dosyaları ya da sohbetleri seçersin. Bir ayın içindeki kaydet düğmesiyle o ayın tamamını tek bir dosyada, örneğin ayrı bir diske kaydedersin.
 Kitaplık çok şey tutar ve çabuk dolar. Çok sayıda resim cihazını yavaşlatabilir. En iyisi onları başka bir cihazda saklamaktır. İki cihazda yedek bulundur.
 “Seç” seçeneğine dokun, artık ihtiyacın olmayanları işaretle ve sil. Uygulama önce sorar. Bir resmi ya da dosyayı silersen sohbet kalır.
+Bir resim ya da dosya başka yerde de kullanılıyorsa uygulama bunu söyler. Yalnızca buradan mı yoksa her yerden mi silineceğini sen seçersin.
 CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.
 ## İndirdiklerin nereye gider
 İndirilenler, cihazının indirilenler klasörünün içindeki CollabRater adlı klasöre gider. Uygulama klasörleri senin için oluşturur:

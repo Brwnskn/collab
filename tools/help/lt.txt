@@ -227,6 +227,7 @@ Atidaryk meniu ir paliesk Biblioteka. Ten yra tavo pridėti ir DI sukurti paveik
 Viskas surikiuota pagal metus, mėnesį ir dieną. Viršuje pasirenki nuotraukas, baigtus darbus, failus arba pokalbius. Mėnesio išsaugojimo mygtuku išsaugai visą tą mėnesį viename faile, pavyzdžiui, atskirame diske.
 Bibliotekoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje. Laikyk atsarginę kopiją dviejuose įrenginiuose.
 Paliesk Pasirinkti, pažymėk tai, ko nebereikia, ir ištrink. Programa pirmiausia paklausia. Jei ištrini paveikslėlį ar failą, pokalbis lieka.
+Jei paveikslėlis ar failas naudojamas ir kitur, programėlė tai pasako. Tu pasirenki, ar jis dingsta tik čia, ar visur.
 „CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
 ## Kur keliauja atsisiųsti failai
 Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:

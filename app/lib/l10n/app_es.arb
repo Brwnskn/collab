@@ -729,5 +729,8 @@
   "filesLost": "No se pueden leer en este dispositivo: {names}.",
   "partBackup": "Sin ellos, la copia de seguridad no está completa. ¿Guardarla de todos modos?",
   "saveWithout": "Guardar sin ellos",
-  "schedNoAi": "{ai} no estaba lista, así que esto no se hizo. Ninguna otra IA ocupó su lugar."
+  "schedNoAi": "{ai} no estaba lista, así que esto no se hizo. Ninguna otra IA ocupó su lugar.",
+  "alsoElsewhere": "{n} seleccionados. Algunos se usan también en otros chats o proyectos. «Solo aquí» no toca esos. «Todas las copias» los borra en todas partes, para siempre.",
+  "onlyHere": "Solo aquí",
+  "everyCopy": "Todas las copias"
 }

@@ -746,3 +746,6 @@
 751|Utan dem är säkerhetskopian inte fullständig. Spara den ändå?
 752|Spara utan dem
 753|{ai} var inte redo, så detta blev inte gjort. Ingen annan AI tog dess plats.
+754|{n} valda. Några används också i andra chattar eller projekt. ”Bara här” rör inte dem. ”Alla kopior” tar bort dem överallt, för alltid.
+755|Bara här
+756|Alla kopior

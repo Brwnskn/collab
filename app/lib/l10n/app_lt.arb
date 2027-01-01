@@ -729,5 +729,8 @@
   "filesLost": "Šiame įrenginyje negalima perskaityti: {names}.",
   "partBackup": "Be jų atsarginė kopija nepilna. Vis tiek išsaugoti?",
   "saveWithout": "Išsaugoti be jų",
-  "schedNoAi": "{ai} nebuvo pasirengęs, todėl tai nepadaryta. Joks kitas DI neužėmė jo vietos."
+  "schedNoAi": "{ai} nebuvo pasirengęs, todėl tai nepadaryta. Joks kitas DI neužėmė jo vietos.",
+  "alsoElsewhere": "Pasirinkta: {n}. Kai kurie naudojami ir kituose pokalbiuose ar projektuose. „Tik čia“ jų nepaliečia. „Visas kopijas“ ištrina juos visur ir visam laikui.",
+  "onlyHere": "Tik čia",
+  "everyCopy": "Visas kopijas"
 }

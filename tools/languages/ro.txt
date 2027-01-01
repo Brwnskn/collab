@@ -746,3 +746,6 @@
 751|Fără ele, copia de rezervă nu este completă. O salvezi oricum?
 752|Salvează fără ele
 753|{ai} nu era gata, așa că nu s-a făcut. Niciun alt AI nu i-a luat locul.
+754|{n} selectate. Unele sunt folosite și în alte chaturi sau proiecte. „Doar aici” nu le atinge pe acelea. „Toate copiile” le șterge peste tot, definitiv.
+755|Doar aici
+756|Toate copiile

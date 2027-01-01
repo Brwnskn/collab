@@ -227,6 +227,7 @@ Avaa valikko ja napauta Kirjasto. Siellä ovat lisäämäsi kuvat ja tekoälyjen
 Kaikki on järjestetty vuoden, kuukauden ja päivän mukaan. Ylhäältä valitset kuvat, valmiit työt, tiedostot tai keskustelut. Kuukauden tallennuspainikkeella tallennat koko kuukauden yhteen tiedostoon, esimerkiksi erilliselle levylle.
 Kirjastoon mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle. Pidä varmuuskopio kahdella laitteella.
 Napauta Valitse, valitse se, mitä et enää tarvitse, ja poista se. Sovellus kysyy ensin. Jos poistat kuvan tai tiedoston, keskustelu säilyy.
+Jos kuvaa tai tiedostoa käytetään myös muualla, sovellus kertoo sen. Sinä valitset, poistuuko se vain täältä vai kaikkialta.
 CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.
 ## Minne lataukset menevät
 Lataukset menevät CollabRater-nimiseen kansioon laitteesi latauskansiossa. Sovellus luo kansiot puolestasi:

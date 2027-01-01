@@ -746,3 +746,6 @@
 751|Brez njih varnostna kopija ni popolna. Jo vseeno shranim?
 752|Shrani brez njih
 753|{ai} ni bil pripravljen, zato to ni bilo narejeno. Noben drug UI ni stopil na njegovo mesto.
+754|Izbrano: {n}. Nekateri se uporabljajo tudi v drugih klepetih ali projektih. »Samo tukaj« teh ne spremeni. »Vse kopije« jih izbriše povsod in za vedno.
+755|Samo tukaj
+756|Vse kopije

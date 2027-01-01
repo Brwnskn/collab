@@ -729,5 +729,8 @@
   "filesLost": "這台裝置上無法讀取：{names}。",
   "partBackup": "少了它們，備份就不完整。仍要儲存嗎？",
   "saveWithout": "不含它們儲存",
-  "schedNoAi": "{ai} 沒有準備好，所以沒有完成。沒有其他 AI 代替它。"
+  "schedNoAi": "{ai} 沒有準備好，所以沒有完成。沒有其他 AI 代替它。",
+  "alsoElsewhere": "已選取 {n} 項。其中一些也用在其他聊天或專案中。「僅此處」不會動那些。「所有副本」會從所有地方永久刪除。",
+  "onlyHere": "僅此處",
+  "everyCopy": "所有副本"
 }

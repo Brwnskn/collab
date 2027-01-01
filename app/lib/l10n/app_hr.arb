@@ -729,5 +729,8 @@
   "filesLost": "Ne može se pročitati na ovom uređaju: {names}.",
   "partBackup": "Bez njih sigurnosna kopija nije potpuna. Ipak spremiti?",
   "saveWithout": "Spremi bez njih",
-  "schedNoAi": "{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio."
+  "schedNoAi": "{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio.",
+  "alsoElsewhere": "Odabrano: {n}. Neki se koriste i u drugim razgovorima ili projektima. „Samo ovdje” njih ne dira. „Sve kopije” briše ih svugdje i zauvijek.",
+  "onlyHere": "Samo ovdje",
+  "everyCopy": "Sve kopije"
 }

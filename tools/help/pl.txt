@@ -227,6 +227,7 @@ Otwórz menu i dotknij Biblioteka. Są tam obrazy dodane przez ciebie i stworzon
 Wszystko jest ułożone według roku, miesiąca i dnia. Na górze wybierasz zdjęcia, gotowe prace, pliki albo czaty. Przyciskiem zapisu w danym miesiącu zapisujesz cały miesiąc w jednym pliku, na przykład na osobnym dysku.
 Biblioteka mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu. Trzymaj kopię zapasową na dwóch urządzeniach.
 Dotknij Wybierz, zaznacz to, czego już nie potrzebujesz, i usuń. Aplikacja najpierw pyta. Jeśli usuniesz obraz lub plik, czat zostaje.
+Jeśli zdjęcie lub plik jest używany też gdzie indziej, aplikacja o tym mówi. Ty wybierasz, czy znika tylko tutaj, czy wszędzie.
 CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
 ## Gdzie trafiają pobrane pliki
 Pobrane pliki trafiają do folderu CollabRater w folderze pobranych plików na twoim urządzeniu. Aplikacja sama tworzy foldery:

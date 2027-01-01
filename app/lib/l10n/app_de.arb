@@ -729,5 +729,8 @@
   "filesLost": "Auf diesem Gerät nicht lesbar: {names}.",
   "partBackup": "Ohne sie ist das Backup nicht vollständig. Trotzdem speichern?",
   "saveWithout": "Ohne sie speichern",
-  "schedNoAi": "{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen."
+  "schedNoAi": "{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen.",
+  "alsoElsewhere": "{n} ausgewählt. Manche werden auch in anderen Chats oder Projekten benutzt. „Nur hier“ lässt diese in Ruhe. „Jede Kopie“ löscht sie überall und für immer.",
+  "onlyHere": "Nur hier",
+  "everyCopy": "Jede Kopie"
 }

@@ -729,5 +729,8 @@
   "filesLost": "Näitä ei voi lukea tällä laitteella: {names}.",
   "partBackup": "Ilman niitä varmuuskopio ei ole täydellinen. Tallennetaanko silti?",
   "saveWithout": "Tallenna ilman niitä",
-  "schedNoAi": "{ai} ei ollut valmis, joten tätä ei tehty. Mikään muu tekoäly ei tullut tilalle."
+  "schedNoAi": "{ai} ei ollut valmis, joten tätä ei tehty. Mikään muu tekoäly ei tullut tilalle.",
+  "alsoElsewhere": "{n} valittu. Osaa käytetään myös muissa keskusteluissa tai projekteissa. ”Vain täältä” jättää ne rauhaan. ”Kaikki kopiot” poistaa ne kaikkialta lopullisesti.",
+  "onlyHere": "Vain täältä",
+  "everyCopy": "Kaikki kopiot"
 }

@@ -90,14 +90,24 @@ class Away : JobService() {
         if (running === this) running = null
     }
 
-    /** The work is over and everything is written. */
-    private fun finish(said: Map<*, *>?) {
+    /** How the work ended. Only SAVED is a success, and only Dart can say so, after the last save was written. */
+    private enum class End { SAVED, UNSAVED, STOPPED, FAILED, FORCED }
+
+    private fun endOf(said: Map<*, *>?) = when (said?.get("state")) {
+        "saved" -> End.SAVED
+        "unsaved" -> End.UNSAVED
+        "stopped" -> End.STOPPED
+        else -> End.FAILED
+    }
+
+    /** The work is over, one way or another. */
+    private fun finish(said: Map<*, *>?, end: End = endOf(said)) {
         val params = doing
         close()
         if (params != null) {
             if (job === params) job = null
             jobFinished(params, false)
-            report(said)
+            report(said, end)
         }
         // Whoever waited for this copy to be gone goes on now.
         val then = waiting.toList()
@@ -105,13 +115,14 @@ class Away : JobService() {
         then.forEach { it() }
     }
 
-    private fun report(said: Map<*, *>?) {
-        val title = said?.get("title") as? String
-        if (title != null && !MainActivity.seen) tell(title, said["text"] as? String ?: "", said["group"] as? String ?: title)
-        // What could not be done now, for example because the keys are locked, is not tried over and over.
+    private fun report(said: Map<*, *>?, end: End) {
+        // For UNSAVED the title says that it was not done. STOPPED, FAILED and FORCED say nothing, because it is done again.
+        val title = if (end == End.SAVED || end == End.UNSAVED) said?.get("title") as? String else null
+        if (title != null && !MainActivity.seen) tell(title, said?.get("text") as? String ?: "", said?.get("group") as? String ?: title)
+        // What was not saved or not finished is tried again in half an hour. What can't be done now, for example because the keys are locked, too.
         val later = System.currentTimeMillis() + 30 * 60 * 1000
         val next = (said?.get("next") as? Number)?.toLong()
-        plan(applicationContext, if (said == null) later else if (next != null && next <= System.currentTimeMillis()) later else next)
+        plan(applicationContext, if (end != End.SAVED || (next != null && next <= System.currentTimeMillis())) later else next)
     }
 
     /** A notice that the work is done. Without the user's permission Android shows none. */
@@ -154,7 +165,7 @@ class Away : JobService() {
             if (stopping) return
             stopping = true
             away.channel?.invokeMethod("stop", null)
-            away.main.postDelayed({ if (away.engine === engine) away.finish(null) }, LONGEST)
+            away.main.postDelayed({ if (away.engine === engine) away.finish(null, End.FORCED) }, LONGEST)
         }
 
         /** Asks Android to wake the app. Null when nothing is planned. */

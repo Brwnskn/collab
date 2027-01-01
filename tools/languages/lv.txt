@@ -746,3 +746,6 @@
 751|Bez tiem dublējums nav pilnīgs. Vai tomēr saglabāt?
 752|Saglabāt bez tiem
 753|{ai} nebija gatavs, tāpēc tas netika izdarīts. Neviens cits MI nestājās vietā.
+754|Atlasīti {n}. Dažus izmanto arī citās sarunās vai projektos. “Tikai šeit” tos neaiztiek. “Visas kopijas” izdzēš tos visur uz visiem laikiem.
+755|Tikai šeit
+756|Visas kopijas

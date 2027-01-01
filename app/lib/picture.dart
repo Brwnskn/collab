@@ -1,6 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 
 import 'models.dart';
 
@@ -19,28 +20,105 @@ class PictureOf extends StatefulWidget {
   State<PictureOf> createState() => _PictureOfState();
 }
 
+/// Rings when pictures may have moved without anybody scrolling, for example because a month above them was opened.
+final picturesMoved = PicturesMoved();
+
+class PicturesMoved extends ChangeNotifier {
+  void ring() => notifyListeners();
+}
+
 class _PictureOfState extends State<PictureOf> {
   Uint8List? _bytes;
+
+  /// ChatGPT's check, Jan 1, 2027: a month with hundreds of photos opened all of them at once. Where the size is known beforehand,
+  /// a photo is fetched only when it is on the screen or close to it, and leaves the memory again when it is far away.
+  bool get _patient => widget.width != null && widget.height != null;
+  ScrollPosition? _scroll;
+  bool _asked = false, _looking = false;
 
   @override
   void initState() {
     super.initState();
-    _fetch();
+    picturesMoved.addListener(_moved);
+    if (!_patient) _fetch();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!_patient) return;
+    final scroll = Scrollable.maybeOf(context)?.position;
+    if (!identical(scroll, _scroll)) {
+      _scroll?.removeListener(_soon);
+      _scroll = scroll?..addListener(_soon);
+    }
+    _soon();
+  }
+
+  @override
+  void dispose() {
+    picturesMoved.removeListener(_moved);
+    _scroll?.removeListener(_soon);
+    super.dispose();
   }
 
   @override
   void didUpdateWidget(PictureOf old) {
     super.didUpdateWidget(old);
-    if (old.file.id != widget.file.id) _fetch();
+    if (old.file.id == widget.file.id) return;
+    _bytes = null;
+    _asked = false;
+    _patient ? _soon() : _fetch();
+  }
+
+  void _moved() {
+    if (_patient) _soon();
+  }
+
+  /// Looks once after this frame, however often it is called.
+  void _soon() {
+    if (_looking) return;
+    _looking = true;
+    WidgetsBinding.instance
+      ..addPostFrameCallback((_) {
+        _looking = false;
+        if (mounted) _look();
+      })
+      ..ensureVisualUpdate();
+  }
+
+  void _look() {
+    final near = _isNear();
+    if (near == _asked) return;
+    if (near) {
+      _fetch();
+      if (_bytes != null) setState(() {});
+    } else {
+      setState(() {
+        _asked = false;
+        _bytes = null;
+      });
+    }
+  }
+
+  /// Within one screen above or below what can be seen.
+  bool _isNear() {
+    final scroll = _scroll, box = context.findRenderObject();
+    if (scroll == null || !scroll.hasPixels || !scroll.hasViewportDimension || box is! RenderBox || !box.hasSize) return true;
+    final view = RenderAbstractViewport.maybeOf(box);
+    if (view == null) return true;
+    final top = view.getOffsetToReveal(box, 0).offset, screen = scroll.viewportDimension;
+    return top + box.size.height > scroll.pixels - screen && top < scroll.pixels + 2 * screen;
   }
 
   void _fetch() {
     final file = widget.file;
+    _asked = true;
     _bytes = file.here;
     if (_bytes != null) return;
     file.load().catchError((Object _) => Uint8List(0)).then((bytes) {
       // Nothing to show: the words for a damaged picture stand in its place.
-      if (mounted && widget.file.id == file.id) setState(() => _bytes = bytes);
+      if (mounted && _asked && widget.file.id == file.id) setState(() => _bytes = bytes);
     });
   }
 

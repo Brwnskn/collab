@@ -746,3 +746,6 @@
 751|Bez njih sigurnosna kopija nije potpuna. Ipak spremiti?
 752|Spremi bez njih
 753|{ai} nije bio spreman, pa ovo nije napravljeno. Nijedan drugi AI nije uskočio.
+754|Odabrano: {n}. Neki se koriste i u drugim razgovorima ili projektima. „Samo ovdje” njih ne dira. „Sve kopije” briše ih svugdje i zauvijek.
+755|Samo ovdje
+756|Sve kopije

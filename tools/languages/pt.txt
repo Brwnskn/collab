@@ -750,3 +750,6 @@
 751|Sem eles, a cópia de segurança não está completa. Guardar mesmo assim?
 752|Guardar sem eles
 753|{ai} não estava pronta, por isso isto não foi feito. Nenhuma outra IA ocupou o lugar.
+754|{n} selecionados. Alguns também são usados noutros chats ou projetos. «Só aqui» não mexe nesses. «Todas as cópias» apaga-os em todo o lado, para sempre.
+755|Só aqui
+756|Todas as cópias

@@ -226,6 +226,7 @@ Ouvre le menu et touche Bibliothèque. On y voit les images que tu as ajoutées 
 Tout est classé par année, mois et jour. En haut, tu choisis les photos, les travaux terminés, les fichiers ou les discussions. Le bouton d’enregistrement dans un mois garde tout ce mois dans un seul fichier, par exemple sur un disque séparé.
 La bibliothèque contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil. Garde une sauvegarde sur deux appareils.
 Touche Sélectionner, choisis ce dont tu n’as plus besoin, puis supprime-le. L’application demande d’abord. Si tu supprimes une image ou un fichier, la discussion reste.
+Si une image ou un fichier sert aussi ailleurs, l’appli le dit. Tu choisis s’il disparaît seulement ici ou partout.
 CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.
 ## Où vont tes téléchargements
 Les téléchargements vont dans un dossier nommé CollabRater, dans le dossier Téléchargements de ton propre appareil. L’application crée les dossiers toute seule :

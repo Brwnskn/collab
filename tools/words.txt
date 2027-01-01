@@ -674,3 +674,6 @@ filesLost|These can’t be read on this device: {names}.|Auf diesem Gerät nicht
 partBackup|Without them, the backup is not complete. Save it anyway?|Ohne sie ist das Backup nicht vollständig. Trotzdem speichern?
 saveWithout|Save without them|Ohne sie speichern
 schedNoAi|{ai} was not ready, so this was not done. No other AI took its place.|{ai} war nicht bereit, deshalb wurde das nicht gemacht. Keine andere KI ist eingesprungen.
+alsoElsewhere|{n} selected. Some are also used in other chats or projects. Only here leaves those alone. Every copy deletes them everywhere, for good.|{n} ausgewählt. Manche werden auch in anderen Chats oder Projekten benutzt. „Nur hier“ lässt diese in Ruhe. „Jede Kopie“ löscht sie überall und für immer.
+onlyHere|Only here|Nur hier
+everyCopy|Every copy|Jede Kopie

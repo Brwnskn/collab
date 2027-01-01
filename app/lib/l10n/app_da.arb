@@ -729,5 +729,8 @@
   "filesLost": "Kan ikke læses på denne enhed: {names}.",
   "partBackup": "Uden dem er sikkerhedskopien ikke komplet. Gem den alligevel?",
   "saveWithout": "Gem uden dem",
-  "schedNoAi": "{ai} var ikke klar, så dette blev ikke gjort. Ingen anden AI tog dens plads."
+  "schedNoAi": "{ai} var ikke klar, så dette blev ikke gjort. Ingen anden AI tog dens plads.",
+  "alsoElsewhere": "{n} valgt. Nogle bruges også i andre chats eller projekter. \"Kun her\" rører ikke dem. \"Alle kopier\" sletter dem overalt, for altid.",
+  "onlyHere": "Kun her",
+  "everyCopy": "Alle kopier"
 }

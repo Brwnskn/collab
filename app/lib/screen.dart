@@ -1552,7 +1552,7 @@ class _MainScreenState extends State<MainScreen> {
     final title = c.title.isEmpty ? 'CollabRater' : c.title;
     final blocks = blocksFromMessages(title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf);
     final cover = legalCover(context);
-    final files = [for (final m in c.messages) ...m.files];
+    final files = [for (final m in c.messages) ...m.files], mine = w.visit;
     final (all, pictures) = await Attachment.open(
         files,
         without: true,
@@ -1560,7 +1560,7 @@ class _MainScreenState extends State<MainScreen> {
               zipChat(title, blocks, c.messages, [for (final d in w.docs) if (d.chat == c.id) d], untitled: t.untitled, cover: cover),
               zipPictures(c.messages, untitled: t.untitled),
             ));
-    if (!mounted) return;
+    if (!mounted || w.visit != mine) return;
     final lost = lostWords(t, files);
     Widget choice(BuildContext context, String id, String words) =>
         SimpleDialogOption(key: Key('copy-$id'), onPressed: () => Navigator.pop(context, id), child: Text(words));
@@ -1575,7 +1575,7 @@ class _MainScreenState extends State<MainScreen> {
         SimpleDialogOption(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
       ]),
     );
-    if (pick == null || !mounted) return;
+    if (pick == null || !mounted || w.visit != mine) return;
     var words = '';
     if (pick != 'words') {
       try {

@@ -92,12 +92,19 @@ Uint8List zipWork(List<({String title, List<Block> blocks, List<Message> message
   return zip.done();
 }
 
+/// A Word file, such as a form, comes down as PDF: on its own and in the file of a month. Null for every other file.
+List<Block>? formBlocks(Attachment f) =>
+    f.text == null || !f.name.toLowerCase().endsWith('.docx') ? null : [for (final line in f.text!.split('\n')) Block([Run(line)])];
+String formName(Attachment f) => f.name.substring(0, f.name.length - 5);
+
 /// A part of the Library in one file, for another disk or another device. The documents are PDFs.
 Future<Uint8List> zipLibrary(List<Attachment> files, List<Doc> docs, {required String untitled, List<Block> cover = const []}) async {
   final zip = _Zip(untitled);
   for (final f in files) {
     final folder = f.mime.startsWith('image/') ? 'Pictures/' : 'Files/';
-    if (f.bytes.isNotEmpty) {
+    if (formBlocks(f) case final form?) {
+      zip.add(folder, '${formName(f)}.pdf', await toPdf([...form, ...cover]));
+    } else if (f.bytes.isNotEmpty) {
       zip.add(folder, f.name, f.bytes);
     } else if (f.text case final words?) {
       zip.add(folder, f.name.toLowerCase().endsWith('.txt') ? f.name : '${f.name}.txt', utf8.encode(words));

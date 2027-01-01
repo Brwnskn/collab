@@ -227,6 +227,7 @@ Ava menüü ja puuduta Raamatukogu. Seal on sinu lisatud pildid ja TI-de tehtud 
 Kõik on järjestatud aasta, kuu ja päeva järgi. Ülal valid fotod, valmis tööd, failid või vestlused. Kuu salvestusnupuga salvestad kogu selle kuu ühte faili, näiteks eraldi kettale.
 Raamatukogu mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes. Hoia varukoopiat kahes seadmes.
 Puuduta Vali, vali see, mida sa enam ei vaja, ja kustuta. Rakendus küsib enne. Kui kustutad pildi või faili, jääb vestlus alles.
+Kui pilti või faili kasutatakse ka mujal, ütleb rakendus seda. Sina valid, kas see kaob ainult siit või igalt poolt.
 CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
 ## Kuhu lähevad allalaaditud failid
 Allalaaditud failid lähevad kausta nimega CollabRater sinu seadme allalaadimiste kaustas. Rakendus loob kaustad ise:

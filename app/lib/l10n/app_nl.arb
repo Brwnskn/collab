@@ -729,5 +729,8 @@
   "filesLost": "Niet te lezen op dit apparaat: {names}.",
   "partBackup": "Zonder deze is de back-up niet volledig. Toch opslaan?",
   "saveWithout": "Zonder deze opslaan",
-  "schedNoAi": "{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in."
+  "schedNoAi": "{ai} was niet klaar, dus dit is niet gedaan. Geen andere AI nam de plaats in.",
+  "alsoElsewhere": "{n} geselecteerd. Sommige worden ook in andere chats of projecten gebruikt. ‘Alleen hier’ laat die met rust. ‘Elke kopie’ verwijdert ze overal, voorgoed.",
+  "onlyHere": "Alleen hier",
+  "everyCopy": "Elke kopie"
 }

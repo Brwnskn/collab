@@ -55,6 +55,9 @@ class FilesLost implements Exception {
   final List<String> names;
 }
 
+/// A file in one place: in the list of a message or of a project. The same file can be in several.
+typedef FilePlace = ({List<Attachment> at, Attachment file});
+
 class Attachment {
   Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, String? id})
       : id = id ?? newId(),
@@ -86,7 +89,7 @@ class Attachment {
 
   // Photos, videos and files are kept on the device, each in a file of its own. They are in the memory only while somebody needs them.
   Uint8List? _here;
-  Future<Uint8List> Function(String id)? _read;
+  Future<Uint8List> Function(String id, String mark)? _read;
   int _size = 0, _users = 0;
   String? _mark;
 
@@ -103,7 +106,14 @@ class Attachment {
   int get size => _here?.length ?? _size;
 
   /// A fingerprint of the contents.
-  String get mark => _mark ?? (_here == null ? '' : sha256.convert(bytes).toString());
+  String get mark {
+    if (_mark case final mark?) return mark;
+    final here = _here;
+    return here == null ? '' : _mark = sha256.convert(here).toString();
+  }
+
+  /// True once the contents are on the device, and only the number has to be saved with the chats.
+  bool get isKept => _read != null;
 
   /// Throws [FileLost] when it had contents and they can't be read now.
   Future<Uint8List> load() async {
@@ -113,7 +123,8 @@ class Attachment {
     try {
       final read = _read;
       if (read == null) throw FileLost(id, 'missing');
-      final bytes = await read(id);
+      // Whoever brings them compares the fingerprint too. That happens away from the screen.
+      final bytes = await read(id, _mark ?? '');
       if (bytes.length != _size) throw FileLost(id, 'damaged');
       lost = false;
       return bytes;
@@ -141,13 +152,20 @@ class Attachment {
   }
 
   /// From now on the contents are on the device, and [read] brings them back.
-  void keptBy(Future<Uint8List> Function(String id) read) {
+  void keptBy(Future<Uint8List> Function(String id, String mark) read) {
     if (_here case final bytes? when _read == null) {
       _size = bytes.length;
-      _mark = sha256.convert(bytes).toString();
+      _mark = mark;
     }
     _read = read;
     if (_users == 0) _here = null;
+  }
+
+  /// Gives a lost one its contents back. They stay in the memory until they are kept on the device again.
+  void mend(Uint8List bytes) {
+    _here = bytes;
+    _read = null;
+    lost = false;
   }
 
   /// Does something with the contents of these files. Afterwards they leave the memory again.

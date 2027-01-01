@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-176 failures:
+185 failures:
 - 31 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 43 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 52 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 84 of 84 passed, run by this program on Jan 01, 2027, server files 424be2ba6a664e60.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are b464f1208c4f68b5, so the app has changed since.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 34c0fb41fdd7135a, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1485,3 +1485,77 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “the copy without a screen stops when the app opens, writes everything, and the work is done again” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Open the app on a real phone in the same minute in which something is being done, ten times.
+
+## F177: NOT PROVEN
+- **How to see it:** Start a backup and sign in as somebody else before it is done.
+- **Cause:** The chats of the second person could be in it.
+- **Files:** app/lib/workspace.dart, app/lib/panels.dart
+- **Test results:**
+  - “a backup belongs to one person from beginning to end, also when that person goes and comes back” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a key that one person is adding never ends up with the next person on this device” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Switch accounts on a real phone during a backup with 300 photos.
+
+## F178: NOT PROVEN
+- **How to see it:** Damage a kept photo and restore a good backup into the same chats.
+- **Cause:** The damaged one stayed.
+- **Files:** app/lib/vault.dart, app/lib/models.dart, app/lib/workspace.dart
+- **Test results:**
+  - “a damaged or missing photo comes back from the backup, in the same chat, and is checked before it counts” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Restore a backup on a real phone.
+
+## F179: NOT PROVEN
+- **How to see it:** Fill the device and let something scheduled come due.
+- **Cause:** The AI was asked all the same.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “no AI is asked before the start is really written down, and an answer that was not saved is never called ready” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Try it on a phone that is full.
+
+## F180: NOT PROVEN
+- **How to see it:** Fill the device while the phone does scheduled work.
+- **Cause:** The notice said that the answer is ready.
+- **Files:** app/lib/main.dart, app/lib/planner.dart, app/lib/workspace.dart, app/platform/android/kotlin/Away.kt
+- **Test results:**
+  - “no AI is asked before the start is really written down, and an answer that was not saved is never called ready” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the copy without a screen stops when the app opens, writes everything, and the work is done again” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Read the notice on a phone that is full.
+
+## F181: NOT PROVEN
+- **How to see it:** Put another photo of the same size in the place of a kept one.
+- **Cause:** It was shown as the first one.
+- **Files:** app/lib/vault.dart, app/lib/models.dart
+- **Test results:**
+  - “a damaged or missing photo comes back from the backup, in the same chat, and is checked before it counts” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** None needed beyond the test.
+
+## F182: NOT PROVEN
+- **How to see it:** Use one picture in two chats and delete it in the Library.
+- **Cause:** It went from both.
+- **Files:** app/lib/workspace.dart, app/lib/gallery.dart
+- **Test results:**
+  - “a picture that is used in two chats goes from one of them, or from both when the user says so” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Delete one on a phone and look at the other chat.
+
+## F183: NOT PROVEN
+- **How to see it:** Open a month with 300 photos.
+- **Cause:** All 300 were opened at once.
+- **Files:** app/lib/picture.dart, app/lib/gallery.dart
+- **Test results:**
+  - “a month with many photos opens only those near the screen” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Scroll through 300 photos on a small phone.
+
+## F184: NOT PROVEN
+- **How to see it:** Save a month with a Word form in it.
+- **Cause:** The form came down as text.
+- **Files:** app/lib/export.dart, app/lib/gallery.dart
+- **Test results:**
+  - “a Word form is a PDF in the file of a month too” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Open the PDF on a phone.
+
+## F185: NOT PROVEN
+- **How to see it:** Switch off the internet and tap More about pass keys.
+- **Cause:** The browser showed an error.
+- **Files:** app/lib/help.dart
+- **Test results:**
+  - “More about pass keys opens the built-in Help when the website does not answer” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Try it on a phone without internet.

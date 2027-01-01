@@ -4,6 +4,7 @@ import 'dart:isolate';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'package:crypto/crypto.dart' show sha256;
 import 'package:cryptography/cryptography.dart';
 
 import 'models.dart' show Attachment, FileBytes, FileLost;
@@ -111,14 +112,14 @@ class Vault {
     // Carl, Jan 1, 2027: photos and files are kept apart from the chats. So a small change never writes them all again.
     // ChatGPT's check, Jan 1, 2027: where it goes is settled now, together with what it says. Another person can sign in while it waits.
     final file = _file, shelf = this.shelf;
+    if (file == null || shelf == null) return Future.value();
     final files = <Attachment>[];
     final text = jsonEncode(data, toEncodable: (o) {
-      if (o is! FileBytes || file == null) return (o as dynamic).toJson();
+      if (o is! FileBytes) return (o as dynamic).toJson();
       files.add(o.file);
       return '';
     });
     return _saving = _saving.catchError((_) {}).then((_) async {
-      if (file == null || shelf == null) return;
       if (_shut) throw const StoreShut();
       await file.parent.create(recursive: true);
       final key = await _key(create: true);
@@ -229,23 +230,39 @@ class Shelf {
 
   /// Puts a file here once. After that, only its number is saved with the chats.
   Future<void> keep(Attachment f, List<int> key) async {
-    final all = await _there();
-    if (!all.containsKey(f.id)) {
-      final bytes = f.here;
+    if (!f.isKept) {
+      final all = await _there(), bytes = f.here, mark = f.mark;
       // It was lost before, for example when somebody emptied the folder. There is nothing to write.
       if (bytes == null || bytes.isEmpty) return;
-      final folder = await _folder(kindOf(f)).create(recursive: true);
-      final file = File('${folder.path}${Platform.pathSeparator}${f.id}'), next = File('${file.path}.new');
-      await next.writeAsBytes(await _lockBytes(bytes, key), flush: true);
-      await next.rename(file.path);
-      all[f.id] = file;
+      // ChatGPT's check, Jan 1, 2027: a file with this number may be there and be damaged. Only one that can be read and is the same stays.
+      var whole = false;
+      if (all.containsKey(f.id)) {
+        try {
+          await read(f.id, mark);
+          whole = true;
+        } on FileLost {
+          // The good contents take its place below.
+        }
+      }
+      if (!whole) await _write(f, bytes, mark, key, all);
     }
     f.keptBy(read);
   }
 
+  Future<void> _write(Attachment f, Uint8List bytes, String mark, List<int> key, Map<String, File> all) async {
+    final folder = await _folder(kindOf(f)).create(recursive: true);
+    final file = File('${folder.path}${Platform.pathSeparator}${f.id}'), next = File('${file.path}.new');
+    await next.writeAsBytes(await _lockBytes(bytes, key), flush: true);
+    // Read back before it counts, and before the contents leave the memory.
+    await _openBytes(await next.readAsBytes(), key, mark);
+    await next.rename(file.path);
+    all[f.id] = file;
+  }
+
   /// The contents again. Throws [FileLost] with the reason: 'missing', 'damaged', or 'shut' when the device does not hand it out now.
   /// ChatGPT's check, Jan 1, 2027: an empty answer looked like an empty file, and a backup went on without the photo.
-  Future<Uint8List> read(String id) async {
+  /// With [mark], what comes back also has to have this fingerprint.
+  Future<Uint8List> read(String id, [String mark = '']) async {
     final List<int> locked, key;
     try {
       final file = (await _there())[id];
@@ -258,7 +275,7 @@ class Shelf {
       throw FileLost(id, 'shut');
     }
     try {
-      return await _openBytes(locked, key);
+      return await _openBytes(locked, key, mark);
     } catch (_) {
       throw FileLost(id, 'damaged');
     }
@@ -266,8 +283,11 @@ class Shelf {
 
   // On their own, so nothing but these values travels along.
   static Future<List<int>> _lockBytes(Uint8List bytes, List<int> key) => Isolate.run(() => Vault._lock(bytes, SecretKey(key)));
-  static Future<Uint8List> _openBytes(List<int> locked, List<int> key) =>
-      Isolate.run(() async => Uint8List.fromList(await Vault._open(locked, SecretKey(key))));
+  static Future<Uint8List> _openBytes(List<int> locked, List<int> key, String mark) => Isolate.run(() async {
+        final bytes = Uint8List.fromList(await Vault._open(locked, SecretKey(key)));
+        if (mark.isNotEmpty && sha256.convert(bytes).toString() != mark) throw const FormatException('not the same file');
+        return bytes;
+      });
 
   /// Takes away what no chat and no project has any more.
   Future<void> clear(Set<String> used) async {

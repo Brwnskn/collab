@@ -742,3 +742,6 @@
 751|Bunlar olmadan yedek tam değil. Yine de kaydedilsin mi?
 752|Bunlar olmadan kaydet
 753|{ai} hazır değildi, bu yüzden bu yapılmadı. Yerine başka bir yapay zekâ geçmedi.
+754|{n} öğe seçildi. Bazıları başka sohbetlerde veya projelerde de kullanılıyor. “Yalnızca burada” onlara dokunmaz. “Her kopya” onları her yerden kalıcı olarak siler.
+755|Yalnızca burada
+756|Her kopya

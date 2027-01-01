@@ -746,3 +746,6 @@
 751|Bez nich kopia zapasowa nie jest pełna. Zapisać mimo to?
 752|Zapisz bez nich
 753|{ai} nie było gotowe, więc tego nie zrobiono. Żadne inne AI nie zajęło miejsca.
+754|Wybrano: {n}. Niektóre są używane też w innych czatach lub projektach. „Tylko tutaj” ich nie rusza. „Każda kopia” usuwa je wszędzie i na zawsze.
+755|Tylko tutaj
+756|Każda kopia
