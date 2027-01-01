@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
+import 'ai.dart' show ownAis;
 import 'api.dart';
 import 'app.dart';
 import 'opening.dart';
@@ -48,7 +49,7 @@ Future<void> main() async {
     makeClient: lock?.client,
   );
   workspace.seatLimit = table.seats;
-  lock?.ownHost = (host) => workspace.ownAis.any((a) => Uri.parse(a.address).host == host);
+  lock?.ownHost = (host) => ownAis.any((a) => Uri.parse(a.address).host == host);
   // The testers get everything for free, until Carl starts selling.
   if (_practice) workspace.selling = false;
   if (!_practice) {

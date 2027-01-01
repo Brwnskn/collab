@@ -1453,7 +1453,8 @@ void main() {
             return http.Response('ok', 200, headers: {if (r.url.host != 'ai.test') 'date': HttpDate.format(day)});
           });
       expect((await l.client(second(DateTime(2027, 1, 5))).get(ai)).body, 'ok');
-      expect((asked, heads), (1, [TesterLock.clocks.first]));
+      expect(asked, 1);
+      expect(heads, [TesterLock.clocks.first]);
       final late = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 1, 5));
       await late.begin();
       addTearDown(late.dispose);
@@ -1526,18 +1527,19 @@ void main() {
       addTearDown(client.close);
       // An AI on the user's own computer has only the second address to ask.
       await client.get(Uri.parse('http://192.168.1.5/'));
-      expect((asked, heads), (1, [TesterLock.clocks.first]), reason: 'it goes nowhere else');
+      expect(asked, 1);
+      expect(heads, [TesterLock.clocks.first], reason: 'it goes nowhere else');
       await client.get(Uri.parse('https://fast.test/'));
       elapsed = const Duration(minutes: 11);
       await client.get(Uri.parse('https://right.test/'));
-      expect((asked, heads), (3, hasLength(2)), reason: 'after ten minutes the time is asked for again');
+      expect((asked, heads.length), (3, 2), reason: 'after ten minutes the time is asked for again');
       // The normal answers of the companies have a good time too, but they never put off the next check.
       elapsed = const Duration(minutes: 20);
       await client.get(Uri.parse('https://right.test/'));
-      expect((asked, heads), (4, hasLength(2)));
+      expect((asked, heads.length), (4, 2));
       elapsed = const Duration(minutes: 22);
       await client.get(Uri.parse('https://right.test/'));
-      expect((asked, heads), (5, hasLength(3)));
+      expect((asked, heads.length), (5, 3));
     });
 
     test('one wrong clock on the internet never ends a copy, and two that agree do', () async {
@@ -1727,9 +1729,8 @@ void main() {
       expect(find.byKey(const Key('testerCode')), findsNothing);
       expect(find.textContaining('no longer works'), findsOneWidget);
       expect(find.byKey(const Key('saveWork')), findsNothing, reason: 'nobody is signed in and there is no work');
-      await tester.pumpWidget(const SizedBox());
+      await close(tester, world);
       lock.dispose();
-      await tester.pump(const Duration(seconds: 1));
     });
 
     testWidgets('LIST-88 a test copy that has ended still turns the work into files people can use', (tester) async {
@@ -3010,6 +3011,8 @@ void main() {
       w.settings
         ..paymentNoticeSeen = true
         ..setUp = true;
+      // A small device, so the table is full with three.
+      w.seatLimit = 3;
       await w.addKey('gpt-oss', 'groq-key');
       w.current!.seats = [Seat('gpt-oss')];
       await tester.pumpWidget(MaterialApp(
@@ -3145,7 +3148,8 @@ void main() {
       await w.open();
       expect([w.hasKey('bielik'), w.hasKey('jamba'), w.hasKey('grok')], [false, false, true]);
       final c = w.chats.single;
-      expect((c.seats.map((s) => s.ai).toList(), c.lead), (['grok'], 'grok'));
+      expect(c.seats.map((s) => s.ai), ['grok']);
+      expect(c.lead, 'grok');
       expect((c.messages.first.text, c.messages.last.name, c.messages.last.problem), ('I was here', 'Bielik', 'left'));
       expect(w.newChat().seats.map((s) => s.ai), isNot(contains('bielik')));
     });
