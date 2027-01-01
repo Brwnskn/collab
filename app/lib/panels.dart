@@ -355,7 +355,14 @@ class _KeysState extends State<_Keys> {
   Workspace get w => widget.w;
 
   @override
+  void initState() {
+    super.initState();
+    w.gettingKey++;
+  }
+
+  @override
   void dispose() {
+    w.gettingKey--;
     for (final f in _fields.values) {
       f.dispose();
     }

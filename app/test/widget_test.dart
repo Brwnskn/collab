@@ -26,7 +26,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
-import 'package:collabrater/panels.dart' show showPicker;
+import 'package:collabrater/panels.dart' show showKeys, showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/planner.dart' show centsFrom;
 import 'package:collabrater/sound.dart';
@@ -748,6 +748,74 @@ void main() {
       now = now.add(const Duration(minutes: 2));
       w.tick(60);
       expect(w.usage.seconds, 60);
+    });
+
+    test('getting a key and putting it in uses up no free time, and work that goes on meanwhile does', () async {
+      var now = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => now);
+      await w.send('hello');
+      now = now.add(const Duration(minutes: 1));
+      w.tick(60);
+      expect(w.usage.seconds, 60);
+      w.gettingKey++;
+      now = now.add(const Duration(minutes: 2));
+      w.tick(120);
+      expect(w.usage.seconds, 60, reason: 'the key page is open');
+      final sending = w.send('a question while the key page is open');
+      expect(w.busy, isTrue);
+      w.tick(5);
+      expect(w.usage.seconds, 65, reason: 'an AI is at work');
+      await sending;
+      w.gettingKey--;
+      w.tick(60);
+      expect(w.usage.seconds, 125);
+    });
+
+    test('free time starts when the first key is in, and pauses after 10 quiet minutes', () async {
+      var now = DateTime(2026, 12, 25, 12);
+      final w = await workspace(clock: () => now, client: () => MockClient((_) async => http.Response(jsonEncode({'data': [{'id': 'openai/gpt-oss-20b'}]}), 200)));
+      now = now.add(const Duration(minutes: 30));
+      w.tick(60);
+      expect(w.usage.seconds, 0, reason: 'there is no key yet');
+      w.gettingKey++;
+      await w.addKey('gpt-oss', 'groq-key');
+      w.tick(60);
+      expect(w.usage.seconds, 0, reason: 'the key page is still open');
+      w.gettingKey--;
+      w.tick(60);
+      expect(w.usage.seconds, 60);
+      now = now.add(const Duration(minutes: 11));
+      w.tick(60);
+      expect(w.usage.seconds, 60);
+      // A second key later starts nothing.
+      await w.addKey('gpt-oss', 'another-key');
+      w.tick(60);
+      expect(w.usage.seconds, 60);
+    });
+
+    testWidgets('the key page stops the clock while it is open, and every AI at the table links to its page', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w;
+      await menu(tester, more: false);
+      for (final s in w.current!.seats) {
+        expect(tester.widget<IconButton>(find.byKey(Key('site-${s.ai}'))).onPressed, isNotNull);
+      }
+      expect(w.gettingKey, 0);
+      w.settings.paymentNoticeSeen = true;
+      unawaited(showKeys(tester.element(find.byKey(Key('site-${w.current!.seats.first.ai}'))), w));
+      await tester.pumpAndSettle();
+      expect(w.gettingKey, 1);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(w.gettingKey, 0);
+      await close(tester, world);
+    });
+
+    test('every AI in the lists has the address of its key page', () {
+      for (final a in [...allAis, ...fieldAis]) {
+        expect(Uri.tryParse(keyPage(a) ?? '')?.scheme, 'https', reason: a.id);
+      }
+      expect(freeKeysIn('us').first, 'gemini', reason: 'the free ones come first');
     });
 
     testWidgets('the plans page picks nothing for you, says nothing of ads, and paying opens the plan', (tester) async {

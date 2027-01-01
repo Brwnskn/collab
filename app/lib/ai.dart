@@ -1011,6 +1011,7 @@ const keyPages = {
   'chatgpt': 'https://platform.openai.com/api-keys',
   'claude': 'https://platform.claude.com/settings/keys',
   'gemini': 'https://aistudio.google.com/apikey',
+  'gemini-flash': 'https://aistudio.google.com/apikey',
   'perplexity': 'https://www.perplexity.ai/account/api/keys',
   'gpt-oss': 'https://console.groq.com/keys',
   'mistral-small': 'https://console.mistral.ai/api-keys',

@@ -130,6 +130,9 @@ class Workspace extends ChangeNotifier {
   /// Called when a team's work is finished and saved.
   void Function(Chat, Doc)? onWork;
   DateTime? _lastActive;
+
+  /// When the first key went in. Apart from [_lastActive], because nothing was asked then and planned work need not wait for it.
+  DateTime? _started;
   Timer? _timer;
   Timer? _saveLater;
   void Function(Message)? onFinished;
@@ -476,7 +479,10 @@ class Workspace extends ChangeNotifier {
     keyModels[ai] = found;
     if (!found.contains(settings.models[ai])) settings.models.remove(ai);
     if (works != null && works != startingModel(ai, found)) settings.models[ai] = works;
+    final first = !hasAnyKey;
     _keys[ai] = clean;
+    // Carl, Jan 1, 2027: free time starts when the first key is in.
+    if (first) _started = _clock();
     if (_lockedKeys != null) await _relock();
     changed(now: true);
   }
@@ -847,13 +853,17 @@ class Workspace extends ChangeNotifier {
 
   DateTime get today => _clock();
 
+  /// How many key pages are open. Carl, Jan 1, 2027: getting a key and putting it in never uses up free time.
+  int gettingKey = 0;
+
   void tick(int seconds) {
     final now = _clock();
     unawaited(runDue());
     final before = usage.week;
     usage.refresh(now);
-    final last = _lastActive;
-    if (!paid && last != null && (busy || teamGoing || now.difference(last) < const Duration(minutes: 10))) {
+    var last = _lastActive;
+    if (_started case final key? when last == null || key.isAfter(last)) last = key;
+    if (!paid && last != null && (busy || teamGoing || (gettingKey == 0 && now.difference(last) < const Duration(minutes: 10)))) {
       usage.seconds += seconds;
       _sinceBeat += seconds;
       if (relay != null && _sinceBeat >= 60) {
