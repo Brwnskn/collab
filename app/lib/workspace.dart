@@ -1045,7 +1045,7 @@ class Workspace extends ChangeNotifier {
       } else if (!byHand) {
         due.tries = 2;
       }
-      doneNow.add(due);
+      doneNow.add(due.copy());
       _plan();
       return true;
     }
@@ -1082,7 +1082,7 @@ class Workspace extends ChangeNotifier {
       // It stays on the list, so the user sees that it was not done and can start it himself.
       due.tries = 2;
     }
-    doneNow.add(due);
+    doneNow.add(due.copy());
     _plan();
     return true;
   }

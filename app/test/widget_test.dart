@@ -3327,6 +3327,11 @@ void main() {
       w.schedule(Scheduled(text: 'Secret of a', at: DateTime(2027, 1, 1, 10)));
       expect(await w.runDue(away: true), isTrue);
       expect(w.doneNow, hasLength(1));
+      // Changed afterwards, the notice still says what was really done.
+      w.schedule(Scheduled(text: 'First words', at: DateTime(2027, 1, 1, 10), every: 'day'));
+      expect(await w.runDue(away: true), isTrue);
+      w.scheduled.firstWhere((x) => x.text == 'First words').text = 'Other words';
+      expect([for (final x in w.doneNow) x.text], ['Secret of a', 'First words']);
       await w.openFor('b@example.com');
       expect(w.doneNow, isEmpty);
       expect((await w.finishDue(away: true)).done, isEmpty);
@@ -3357,7 +3362,7 @@ void main() {
       expect(await w.runDue(away: true), isTrue);
       expect((timesAsked(w, 'Only for Claude'), w.chats.length), (0, chats), reason: 'nobody was asked');
       expect((daily.ok, daily.noAi, daily.chat, daily.last, daily.at), (false, true, null, now, DateTime(2027, 1, 2, 10)));
-      expect(w.doneNow.single, daily, reason: 'the notice says that it was not done');
+      expect((w.doneNow.single.text, w.doneNow.single.noAi), ('Only for Claude', true), reason: 'the notice says that it was not done');
       expect(Scheduled.fromJson((jsonDecode(jsonEncode(daily.toJson())) as Map).cast()).noAi, isTrue);
       final once = Scheduled(text: 'Once for Claude', at: DateTime(2027, 1, 1, 10), ai: 'claude');
       w.schedule(once);

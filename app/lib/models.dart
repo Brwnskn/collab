@@ -559,6 +559,9 @@ class Scheduled {
         if (last != null) ...{'last': last!.toIso8601String(), 'ok': ok, if (noAi) 'noAi': true, 'chat': chat},
       };
 
+  /// As it is now. What the user changes afterwards does not change this one.
+  Scheduled copy() => Scheduled.fromJson(toJson());
+
   /// True when its time has come. One that was cut off is tried once more, and never again and again.
   bool isDue(DateTime now) => on && (every.isEmpty ? tries < 2 && !at.isAfter(now) : tries == 1 || !at.isAfter(now));
 
