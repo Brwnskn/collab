@@ -71,7 +71,7 @@ Future<void> main() async {
     mayRun();
     if (lock.step == TesterStep.ended) workspace.stop();
   });
-  if (lock != null) AppLifecycleListener(onResume: () => unawaited(lock.look()));
+  if (lock != null) watchTester(lock);
   // Another person on the same device never sees the chats of the one before.
   session.addListener(() {
     mayRun();

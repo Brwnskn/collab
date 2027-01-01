@@ -1392,7 +1392,7 @@ void main() {
       now = DateTime(2027, 3, 2);
       // No check in between: the question itself finds out.
       await expectLater(one.client(inner()).get(ai), ended);
-      expect((asked, heads, one.step), (1, 1, TesterStep.ended), reason: 'nothing went out');
+      expect((asked, heads, one.step), (1, 2, TesterStep.ended), reason: 'nothing went out, and a time far from the device\'s own was asked for twice');
       // Closed, the clock turned back, and opened again: it stays shut.
       await pumpEventQueue();
       now = DateTime(2027, 1, 5);
@@ -1447,13 +1447,13 @@ void main() {
         await expectLater(l.client(inner()).get(home), offline);
       }
       expect((asked, l.step), (0, TesterStep.open), reason: 'not one question went out, and the copy has not ended either');
-      // The company does not say the time, and the second address does. Then the question goes out.
+      // The company does not say the time, and that does not matter.
       http.Client second(DateTime day) => MockClient((r) async {
             r.method == 'HEAD' ? heads.add(r.url.host) : asked++;
             return http.Response('ok', 200, headers: {if (r.url.host != 'ai.test') 'date': HttpDate.format(day)});
           });
       expect((await l.client(second(DateTime(2027, 1, 5))).get(ai)).body, 'ok');
-      expect((asked, heads), (1, ['ai.test', 'family.cloudflare-dns.com']));
+      expect((asked, heads), (1, [TesterLock.clocks.first]));
       final late = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 1, 5));
       await late.begin();
       addTearDown(late.dispose);
@@ -1526,17 +1526,83 @@ void main() {
       addTearDown(client.close);
       // An AI on the user's own computer has only the second address to ask.
       await client.get(Uri.parse('http://192.168.1.5/'));
-      expect((asked, heads), (1, ['family.cloudflare-dns.com']), reason: 'it goes nowhere else');
+      expect((asked, heads), (1, [TesterLock.clocks.first]), reason: 'it goes nowhere else');
       await client.get(Uri.parse('https://fast.test/'));
       elapsed = const Duration(minutes: 11);
       await client.get(Uri.parse('https://right.test/'));
-      expect((asked, heads.last), (3, 'right.test'));
+      expect((asked, heads), (3, hasLength(2)), reason: 'after ten minutes the time is asked for again');
       // Every answer with a good time counts, so in a talk nobody waits for this again.
       elapsed = const Duration(minutes: 20);
       await client.get(Uri.parse('https://right.test/'));
       elapsed = const Duration(minutes: 29);
       await client.get(Uri.parse('https://right.test/'));
       expect((asked, heads), (5, hasLength(2)));
+    });
+
+    test('one wrong clock on the internet never ends a copy, and two that agree do', () async {
+      final day = DateTime(2027, 1, 5), wrong = DateTime(2031);
+      Future<(int, TesterStep)> ask(Map<String, DateTime> says) async {
+        var asked = 0;
+        final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => day, elapsed: () => Duration.zero);
+        await l.begin();
+        addTearDown(l.dispose);
+        final client = l.client(MockClient((r) async {
+          if (r.method != 'HEAD') asked++;
+          return http.Response('', 200, headers: {if (says[r.url.host] case final at?) 'date': HttpDate.format(at)});
+        }));
+        addTearDown(client.close);
+        for (var i = 0; i < 2; i++) {
+          try {
+            await client.get(Uri.parse('https://ai.test/'));
+          } on AiProblem {
+            // Counted below.
+          }
+        }
+        return (asked, l.step);
+      }
+
+      final [one, two] = TesterLock.clocks;
+      expect(await ask({one: day, two: day, 'ai.test': wrong}), (2, TesterStep.open), reason: 'the AI company\'s clock is wrong');
+      expect(await ask({one: wrong, two: day, 'ai.test': day}), (2, TesterStep.open), reason: 'the first address is wrong');
+      expect(await ask({two: day, 'ai.test': wrong}), (2, TesterStep.open), reason: 'the first address can\'t be reached');
+      expect(await ask({one: wrong}), (0, TesterStep.open), reason: 'nothing goes out, but one alone ends nothing either');
+      expect(await ask({'ai.test': day}), (2, TesterStep.open), reason: 'neither address can be reached');
+      expect(await ask({one: wrong, two: wrong}), (0, TesterStep.ended));
+      expect(await ask({two: wrong, 'ai.test': wrong}), (0, TesterStep.ended));
+    });
+
+    testWidgets('when the app comes back to the front, the time is asked for again', (tester) async {
+      var asked = 0, heads = 0;
+      late TesterLock l;
+      late http.Client client;
+      final ai = Uri.parse('https://ai.test/'), day = DateTime(2027, 1, 5);
+      await tester.runAsync(() async {
+        l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => day, elapsed: () => Duration.zero);
+        await l.begin();
+        client = l.client(MockClient((r) async {
+          r.method == 'HEAD' ? heads++ : asked++;
+          return http.Response('', 200, headers: {'date': HttpDate.format(day)});
+        }));
+        await client.get(ai);
+        await client.get(ai);
+      });
+      expect((asked, heads), (2, 1));
+      // The very listener that main.dart uses. These are the steps of a device that goes to sleep and wakes up.
+      final watch = watchTester(l);
+      for (final state in const [
+        AppLifecycleState.inactive, AppLifecycleState.hidden, AppLifecycleState.paused, AppLifecycleState.hidden, AppLifecycleState.inactive, AppLifecycleState.resumed,
+      ]) {
+        tester.binding.handleAppLifecycleStateChanged(state);
+      }
+      await tester.runAsync(() async {
+        await pumpEventQueue();
+        await client.get(ai);
+      });
+      expect((asked, heads), (3, 2));
+      expect(File('lib/main.dart').readAsStringSync(), contains('watchTester(lock)'));
+      watch.dispose();
+      client.close();
+      l.dispose();
     });
 
     test('after the device has slept, the internet is asked for the time before anything goes out', () async {

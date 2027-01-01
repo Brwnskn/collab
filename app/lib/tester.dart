@@ -45,7 +45,7 @@ class TesterLock extends ChangeNotifier {
   Duration? _realAt, _verifiedAt;
   static const _refreshAfter = Duration(minutes: 10);
 
-  /// The clocks of two companies may differ by this much. An older time than that is no answer.
+  /// Two clocks that are this near to each other say the same time.
   static const _apart = Duration(minutes: 5);
 
   /// The time from the internet, and it goes on by itself whatever the device's clock says.
@@ -61,7 +61,7 @@ class TesterLock extends ChangeNotifier {
   Timer? _last;
   bool _gone = false;
 
-  /// The latest time this copy has seen on this device, and the time in an answer from the internet.
+  /// The latest time this copy has seen on this device, and the time the internet said.
   DateTime? _seen, _real;
 
   /// The first moment after the last day.
@@ -89,52 +89,68 @@ class TesterLock extends ChangeNotifier {
     return step == TesterStep.open;
   }
 
-  /// Every answer from the internet says what time it is. So a copy that was removed and put back with the clock turned back still ends.
-  /// It is kept, so closing the app and opening it again with the clock turned back wins nothing either.
-  void heard(String? date, {String host = ''}) {
-    if (date == null || ownHost(host)) return;
+  static bool _near(DateTime a, DateTime b) => a.difference(b).abs() <= _apart;
+
+  static DateTime? _read(String? date) {
     try {
-      final at = HttpDate.parse(date).toLocal();
-      final previous = _advancedReal;
-      if (previous != null && at.isBefore(previous.subtract(_apart))) return;
-      if (previous == null || at.isAfter(previous)) {
-        _real = at;
-        _realAt = _elapsed();
-      }
-      _verifiedAt = _elapsed();
-      unawaited(_keep());
+      return date == null ? null : HttpDate.parse(date).toLocal();
     } catch (_) {
-      // Not a date.
+      return null; // Not a date.
     }
   }
 
-  /// Asked for the time when the company's own address doesn't say it, and for an AI on the user's own computer. The app asks this one about links too.
-  static const _clockAt = 'family.cloudflare-dns.com';
+  /// A normal answer from an AI company. Its clock may be wrong, so it never sets the time and never ends a copy.
+  /// It only says that the time we know is still right, so nobody waits for another check in the middle of a talk.
+  void heard(String? date, {String host = ''}) {
+    final at = _read(date), known = _advancedReal;
+    if (at == null || known == null || ownHost(host) || !_near(at, known)) return;
+    _verifiedAt = _elapsed();
+  }
 
-  /// Before the first question after the app was opened, and when nobody has said the time for ten minutes, the internet is asked for it. Nothing is sent with it: no key, no question.
-  /// So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
+  /// The two addresses that are asked for the time. They belong to two different companies, and the app knows both already.
+  static const clocks = ['family.cloudflare-dns.com', 'github.com'];
+
+  /// Before the first question after the app was opened, and when nobody has said the time for ten minutes, the internet is asked for it.
+  /// Nothing is sent with it: no key, no question. So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
+  /// A time near the one we expect is taken at once. Any other time only counts when a second address says the same, so one wrong clock can't end a copy.
+  /// The AI company's own address comes last, for places where one of the two can't be reached. Without an answer nothing goes out.
   Future<void>? _first;
   Future<void> _tellTime(Uri to, http.Client by) => _first ??= () async {
         await null; // So that the end below never comes before this is written down.
+        final odd = <DateTime>[];
         try {
-          for (final host in [if (to.scheme == 'https' && !ownHost(to.host)) to.host, _clockAt]) {
+          for (final host in {...clocks, if (to.scheme == 'https') to.host}) {
             if (ownHost(host)) continue;
-            try {
-              final request = http.Request('HEAD', Uri(scheme: 'https', host: host, path: '/'))
-                ..followRedirects = false;
-              final answer = await by.send(request).timeout(const Duration(seconds: 10));
-              await answer.stream.drain<void>().timeout(const Duration(seconds: 10));
-              // An address that only points to another one says its own time all the same. [_clockAt] is one of those.
-              heard(answer.headers['date'], host: host);
-            } catch (_) {
-              // This one can't be reached. Perhaps the next one can.
+            final at = await _ask(host, by), known = _advancedReal;
+            if (at == null) continue;
+            // Older than what we know for certain: an old answer that somebody kept.
+            if (known != null && at.isBefore(known.subtract(_apart))) continue;
+            if (!_near(at, _now) && !odd.any((o) => _near(o, at))) {
+              odd.add(at);
+              continue;
             }
-            if (_fresh) break;
+            _real = known != null && known.isAfter(at) ? known : at;
+            _verifiedAt = _realAt = _elapsed();
+            // It is kept, so closing the app and opening it again with the clock turned back wins nothing either.
+            await _keep();
+            return;
           }
         } finally {
           _first = null; // The next time it is asked anew.
         }
       }();
+
+  /// The time this address says. One that only points to another address says it all the same, and the app does not go there.
+  Future<DateTime?> _ask(String host, http.Client by) async {
+    try {
+      final request = http.Request('HEAD', Uri(scheme: 'https', host: host, path: '/'))..followRedirects = false;
+      final answer = await by.send(request).timeout(const Duration(seconds: 5));
+      await answer.stream.drain<void>().timeout(const Duration(seconds: 5));
+      return _read(answer.headers['date']);
+    } catch (_) {
+      return null; // It can't be reached. Perhaps the next one can.
+    }
+  }
 
   /// What everything that goes to an AI goes through in a test copy.
   http.Client client([http.Client? inner]) => _TesterClient(this, inner ?? http.Client());
@@ -218,6 +234,9 @@ class TesterLock extends ChangeNotifier {
     super.dispose();
   }
 }
+
+/// Every time the app comes back to the front, also after the device has slept, the time has to be asked for again.
+AppLifecycleListener watchTester(TesterLock lock) => AppLifecycleListener(onResume: () => unawaited(lock.look()));
 
 /// Lets nothing out once the test has ended, and hears the time from every answer.
 class _TesterClient extends http.BaseClient {
