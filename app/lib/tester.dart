@@ -87,16 +87,22 @@ class TesterLock extends ChangeNotifier {
     }
   }
 
-  /// Before the first question after the app was opened, the company's own address is asked for the time. Nothing is sent with it: no key, no question.
+  /// Asked for the time when the company's own address doesn't say it, and for an AI on the user's own computer. The app asks this one about links too.
+  static const _clockAt = 'family.cloudflare-dns.com';
+
+  /// Before the first question after the app was opened, the internet is asked for the time. Nothing is sent with it: no key, no question.
   /// So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
   Future<void>? _first;
   Future<void> _tellTime(Uri to, http.Client by) => _first ??= () async {
         await null; // So that a failure below is never written down before this is.
-        try {
-          final answer = await by.head(Uri(scheme: 'https', host: to.host, path: '/')).timeout(const Duration(seconds: 10));
-          heard(answer.headers['date'], host: to.host);
-        } catch (_) {
-          // No connection. The question itself will find that out.
+        for (final host in [if (to.scheme == 'https' && !ownHost(to.host)) to.host, _clockAt]) {
+          try {
+            final answer = await by.head(Uri(scheme: 'https', host: host, path: '/')).timeout(const Duration(seconds: 10));
+            heard(answer.headers['date'], host: host);
+          } catch (_) {
+            // This one can't be reached. Perhaps the next one can.
+          }
+          if (_real != null) break;
         }
         if (_real == null) _first = null; // Nobody has said the time yet, so the next question asks again.
       }();
@@ -189,9 +195,11 @@ class _TesterClient extends http.BaseClient {
   @override
   Future<http.StreamedResponse> send(http.BaseRequest request) async {
     if (!_lock.mayAsk) throw const AiProblem('test_ended');
-    if (request.url.scheme == 'https' && !_lock.ownHost(request.url.host)) {
+    if (_lock._real == null) {
       await _lock._tellTime(request.url, _inner);
       if (!_lock.mayAsk) throw const AiProblem('test_ended');
+      // As long as nobody has said what day it is, nothing goes out, whatever the reason.
+      if (_lock._real == null) throw const AiProblem('offline');
     }
     final answer = await _inner.send(request);
     // A computer in the same home may have a wrong clock.

@@ -1375,7 +1375,8 @@ void main() {
       http.Client inner() => MockClient((r) async {
             r.method == 'HEAD' ? heads++ : asked++;
             if (r.method == 'HEAD') expect((r.url.path, r.headers.containsKey('authorization'), r.body), ('/', false, ''), reason: 'nothing goes with it');
-            return http.Response('ok', 200, headers: {'date': date});
+            // The user's own computer has a wrong clock.
+            return http.Response('ok', 200, headers: {'date': r.url.host == 'mine.test' ? HttpDate.format(DateTime(2029)) : date});
           });
       var store = MemoryStore();
       Future<TesterLock> lock() async {
@@ -1411,14 +1412,53 @@ void main() {
       await pumpEventQueue();
       expect((await lock()).step, TesterStep.ended);
 
-      // A computer at home, or an address the user typed in, may have a wrong clock, and not every answer has a date.
+      // An AI on the user's own computer waits for the real time too, and that computer's own clock counts for nothing.
       store = MemoryStore();
+      asked = heads = 0;
       final three = (await lock())..ownHost = (h) => h == 'mine.test';
-      await three.client(inner()).get(Uri.parse('https://mine.test/'));
-      await three.client(inner()).get(Uri.parse('http://192.168.1.5/'));
+      await expectLater(three.client(inner()).get(Uri.parse('http://192.168.1.5/')), ended);
+      expect((asked, three.step), (0, TesterStep.ended));
+      store = MemoryStore();
+      date = HttpDate.format(DateTime(2027, 1, 5));
+      final four = (await lock())..ownHost = (h) => h == 'mine.test';
+      await four.client(inner()).get(Uri.parse('https://mine.test/'));
+      await four.client(inner()).get(Uri.parse('http://192.168.1.5/'));
+      // Once the time is known, an answer without a date changes nothing.
       date = 'no date';
-      await three.client(inner()).get(ai);
-      expect(three.step, TesterStep.open);
+      await four.client(inner()).get(ai);
+      expect((asked, four.step), (3, TesterStep.open));
+    });
+
+    test('a test copy sends nothing as long as nobody has said what day it is', () async {
+      final l = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 1, 5));
+      await l.begin();
+      addTearDown(l.dispose);
+      final ai = Uri.parse('https://ai.test/'), home = Uri.parse('http://192.168.1.5/'), offline = throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'offline'));
+      var asked = 0;
+      final heads = <String>[];
+      // How the time is refused: no line, an answer without a date, or a date that is none.
+      for (final how in ['broken', 'none', 'nonsense']) {
+        http.Client inner() => MockClient((r) async {
+              if (r.method != 'HEAD') asked++;
+              if (how == 'broken') throw http.ClientException('no line');
+              return http.Response('', 200, headers: {if (how == 'nonsense') 'date': 'yesterday'});
+            });
+        await expectLater(l.client(inner()).get(ai), offline);
+        await expectLater(l.client(inner()).get(home), offline);
+      }
+      expect((asked, l.step), (0, TesterStep.open), reason: 'not one question went out, and the copy has not ended either');
+      // The company does not say the time, and the second address does. Then the question goes out.
+      http.Client second(DateTime day) => MockClient((r) async {
+            r.method == 'HEAD' ? heads.add(r.url.host) : asked++;
+            return http.Response('ok', 200, headers: {if (r.url.host != 'ai.test') 'date': HttpDate.format(day)});
+          });
+      expect((await l.client(second(DateTime(2027, 1, 5))).get(ai)).body, 'ok');
+      expect((asked, heads), (1, ['ai.test', 'family.cloudflare-dns.com']));
+      final late = TesterLock(MemoryStore(), ends: '2027-03-01', clock: () => DateTime(2027, 1, 5));
+      await late.begin();
+      addTearDown(late.dispose);
+      await expectLater(late.client(second(DateTime(2027, 4, 1))).get(ai), throwsA(isA<AiProblem>().having((e) => e.name, 'name', 'test_ended')));
+      expect((asked, late.step), (1, TesterStep.ended));
     });
 
     testWidgets('somebody who is signed out signs in after the end and can still save the work', (tester) async {

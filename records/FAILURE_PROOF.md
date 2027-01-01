@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-156 failures:
+157 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
 - 62 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 39 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 40 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 23 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 83 of 83 passed, run by this program on Dec 31, 2026, server files 11d1a8b0ec01bc8c.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 8339d21eaa54c81a, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 9ec2accdb5589dcc, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1301,4 +1301,13 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Test results:**
   - “messages with a person\'s own keys count toward the 20, and no number from the app wins anything” in `server/test/complete.test.js`: PASSED now, on exactly these files
   - “the server\'s count never wipes out the messages with own keys” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F157: NOT PROVEN
+- **How to see it:** Remove a test copy, turn the clock back, block the time check, put it on again and ask an AI.
+- **Cause:** The code let the question out when the time could not be had, and the test even expected it.
+- **Files:** app/lib/tester.dart
+- **Test results:**
+  - “a test copy sends nothing as long as nobody has said what day it is” in `app/test/widget_test.dart`: NOT RUN YET
+  - “a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** A new run of the app’s tests.

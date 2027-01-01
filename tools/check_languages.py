@@ -83,7 +83,7 @@ for g, name in NAMES.items():
         lost.append(name)
 out.parent.mkdir(exist_ok=True)
 with out.open('w', newline='') as f:
-    table = csv.DictWriter(f, rows[0])
+    table = csv.DictWriter(f, rows[0], lineterminator='\n')
     table.writeheader()
     table.writerows(rows)
 for r in rows:
