@@ -518,6 +518,7 @@ Ei. CollabRater on täiskasvanutele alates 18. eluaastast. Me ei ole lapsevanem 
 CollabRater ei ava linke teadaolevatele täiskasvanute saitidele. Ükski loend ei tunne kõiki saite ja meil pole kontrolli selle üle, mida inimesed teevad oma brauseris või toovad oma seadmest. Me blokeerime saidid, mitte inimesed.
 ## Mis keeli see räägib?
 Rakendus on saadaval 33 keeles: kõigis 24 Euroopa Liidu ametlikus keeles ning araabia, bengali, lihtsustatud ja traditsioonilises hiina, hindi, jaapani, türgi, ukraina ja vene keeles. Keele vahetamiseks ava menüü, puuduta Veel, seejärel Seaded ja Keel. TI-de vastuste jaoks saad valida palju rohkemate keelte seast.
+Rakendus kasutab seadme keelt. Muuda keelt seadme seadetes ja rakendus muutub kaasa. Kui ei muutu, on keel valitud rakenduses: vali seal „Sama mis seadmes“. Poest saadud rakendus laadib siis alla ainult selle keele hääle ja nii säästad ruumi. Ainult asukoha muutmine ei muuda midagi.
 ## Kuidas ma loobun?
 Poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni.
 ## Kuidas rakendust uuendada?

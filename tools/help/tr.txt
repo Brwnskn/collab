@@ -518,6 +518,7 @@ Hayır. CollabRater 18 yaş ve üzeri yetişkinler içindir. Biz ebeveyn değili
 CollabRater bilinen yetişkin sitelerinin bağlantılarını açmaz. Hiçbir liste her siteyi bilmez ve insanların kendi tarayıcılarında ne yaptığını ya da kendi cihazlarından ne getirdiğini denetleyemeyiz. Siteleri engelleriz, insanları değil.
 ## Hangi dilleri konuşuyor?
 Uygulama 33 dilde sunulur: Avrupa Birliği’nin 24 resmî dilinin tamamı ile Arapça, Basitleştirilmiş Çince, Bengalce, Geleneksel Çince, Hintçe, Japonca, Rusça, Türkçe ve Ukraynaca. Dili değiştirmek için menüyü aç, Diğer’e, sonra Ayarlar’a, sonra Dil’e dokun. Yapay zekâların yanıtları için çok daha fazla dil arasından seçebilirsin.
+Uygulama cihazının dilini kullanır. Dili cihazın ayarlarından değiştirirsen uygulama da değişir. Değişmezse uygulamada bir dil seçilmiştir: orada “Cihazla aynı” seçeneğini seç. Mağazadan alınan uygulama o zaman yalnızca o dilin sesini indirir, bu da yer kazandırır. Yalnızca konumu değiştirmek hiçbir şeyi değiştirmez.
 ## Nasıl iptal ederim?
 Ödeme yaptığın mağazada. Ücretli plan ay sonuna kadar senindir.
 ## Uygulamayı nasıl güncellerim?

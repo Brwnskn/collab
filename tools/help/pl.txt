@@ -518,6 +518,7 @@ Nie. CollabRater jest dla dorosłych od 18 lat. Nie jesteśmy rodzicem i nie wid
 CollabRater nie otwiera linków do znanych stron dla dorosłych. Żadna lista nie zna wszystkich stron, a my nie mamy kontroli nad tym, co ludzie robią we własnej przeglądarce lub przynoszą z własnego urządzenia. Blokujemy strony, nie ludzi.
 ## W jakich językach to działa?
 Aplikacja jest w 33 językach: wszystkich 24 językach urzędowych Unii Europejskiej oraz arabskim, bengalskim, chińskim uproszczonym i tradycyjnym, hindi, japońskim, rosyjskim, tureckim i ukraińskim. Aby zmienić język, otwórz menu, dotknij Więcej, potem Ustawienia, a następnie Język. Do odpowiedzi AI możesz wybrać spośród wielu innych.
+Aplikacja używa języka twojego urządzenia. Zmień język w ustawieniach urządzenia, a aplikacja zmieni się razem z nim. Jeśli nie, język wybrano w aplikacji: wybierz tam „Tak jak to urządzenie”. Aplikacja ze sklepu pobiera wtedy tylko głos dla tego języka, co oszczędza miejsce. Sama zmiana lokalizacji niczego nie zmienia.
 ## Jak zrezygnować?
 W sklepie, przez który płacisz. Płatny plan masz do końca miesiąca.
 ## Jak zaktualizować aplikację?

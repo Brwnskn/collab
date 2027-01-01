@@ -518,6 +518,7 @@ Ei. CollabRater on tarkoitettu 18 vuotta täyttäneille. Emme ole vanhempi emmek
 CollabRater ei avaa linkkejä tunnetuille aikuisviihdesivustoille. Mikään luettelo ei tunne kaikkia sivustoja, emmekä voi hallita, mitä ihmiset tekevät omassa selaimessaan tai tuovat omalta laitteeltaan. Estämme sivustot, emme ihmisiä.
 ## Mitä kieliä se osaa?
 Sovellus on saatavilla 33 kielellä: kaikilla Euroopan unionin 24 virallisella kielellä sekä arabiaksi, bengaliksi, hindiksi, japaniksi, yksinkertaistetulla ja perinteisellä kiinalla, turkiksi, ukrainaksi ja venäjäksi. Vaihda kieli avaamalla valikko ja napauttamalla Lisää, sitten Asetukset ja Kieli. Tekoälyjen vastauksille voit valita paljon useammista kielistä.
+Sovellus käyttää laitteesi kieltä. Vaihda kieli laitteen asetuksissa, niin sovellus vaihtuu mukana. Jos ei vaihdu, kieli on valittu sovelluksessa: valitse siellä ”Sama kuin laitteessa”. Kaupasta ladattu sovellus hakee silloin vain sen kielen äänen, mikä säästää tilaa. Pelkän sijainnin vaihtaminen ei muuta mitään.
 ## Miten perun tilauksen?
 Kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun.
 ## Miten päivitän sovelluksen?

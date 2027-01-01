@@ -518,6 +518,7 @@ Nu. CollabRater este pentru adulți de la 18 ani. Noi nu suntem părintele și n
 CollabRater nu deschide linkuri către site-uri pentru adulți cunoscute. Nicio listă nu cunoaște toate site-urile și nu controlăm ce fac oamenii în propriul browser sau ce aduc de pe propriul dispozitiv. Blocăm site-urile, nu oamenii.
 ## Ce limbi vorbește?
 Aplicația există în 33 de limbi: toate cele 24 de limbi oficiale ale Uniunii Europene, precum și arabă, bengaleză, chineză simplificată și tradițională, hindi, japoneză, rusă, turcă și ucraineană. Ca să o schimbi, deschide meniul, apasă pe Mai mult, apoi pe Setări, apoi pe Limbă. Pentru răspunsurile IA-urilor poți alege dintre multe altele.
+Aplicația folosește limba dispozitivului tău. Schimbă limba în setările dispozitivului și aplicația se schimbă odată cu ea. Dacă nu, a fost aleasă o limbă în aplicație: alege acolo „Ca pe acest dispozitiv”. Aplicația din magazin descarcă atunci numai vocea pentru acea limbă, ceea ce economisește spațiu. Schimbarea doar a locației nu schimbă nimic.
 ## Cum renunț la abonament?
 În magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii.
 ## Cum actualizez aplicația?

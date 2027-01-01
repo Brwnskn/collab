@@ -536,6 +536,7 @@ No. CollabRater is for adults 18 and over. We are not the parent, and we cannot 
 CollabRater does not open links to known adult sites. No list knows every site, and we have no control over what people do in their own browser or bring in from their own device. We block the sites, not the people.
 ## Which languages does it speak?
 The app comes in 33 languages: all 24 official languages of the European Union, and Arabic, Bengali, Simplified and Traditional Chinese, Hindi, Japanese, Russian, Turkish and Ukrainian. To change it, open the menu, tap More, then Settings, then Language. You can choose from many more for the AIs’ answers.
+The app uses the language of your device. Change the language in your device’s settings, and the app changes with it. If it doesn’t, a language was chosen in the app: choose “Same as this device” there. An app from the store then gets the voice for that language only, which saves space. Changing the location alone changes nothing.
 ## How do I cancel?
 In the store you paid through. You keep the paid plan until the month ends.
 ## How do I update the app?

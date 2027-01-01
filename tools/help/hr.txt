@@ -518,6 +518,7 @@ Ne. CollabRater je za odrasle od 18 godina. Mi nismo roditelj i ne vidimo tko ko
 CollabRater ne otvara poveznice na poznate stranice za odrasle. Nijedan popis ne poznaje sve stranice i nemamo nadzor nad time što ljudi rade u svom pregledniku ili donesu sa svog uređaja. Blokiramo stranice, a ne ljude.
 ## Koje jezike govori?
 Aplikacija postoji na 33 jezika: na sva 24 službena jezika Europske unije te na arapskom, bengalskom, pojednostavljenom i tradicionalnom kineskom, hindskom, japanskom, ruskom, turskom i ukrajinskom. Da promijeniš jezik, otvori izbornik, dodirni Više, zatim Postavke, pa Jezik. Za odgovore AI možeš birati među mnogo više jezika.
+Aplikacija koristi jezik tvog uređaja. Promijeni jezik u postavkama uređaja i aplikacija se mijenja s njim. Ako se ne promijeni, jezik je odabran u aplikaciji: ondje odaberi „Isto kao ovaj uređaj”. Aplikacija iz trgovine tada preuzima samo glas za taj jezik, što štedi prostor. Sama promjena lokacije ne mijenja ništa.
 ## Kako da otkažem?
 U trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca.
 ## Kako da ažuriram aplikaciju?

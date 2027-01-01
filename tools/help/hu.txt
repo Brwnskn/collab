@@ -518,6 +518,7 @@ Nem. A CollabRater 18 éven felülieknek szól. Mi nem vagyunk a szülő, és ne
 A CollabRater nem nyit meg ismert felnőttoldalakra mutató hivatkozásokat. Egyetlen lista sem ismer minden oldalt, és nincs ráhatásunk arra, mit tesznek az emberek a saját böngészőjükben, vagy mit hoznak be a saját eszközükről. Az oldalakat tiltjuk, nem az embereket.
 ## Milyen nyelveken beszél?
 Az alkalmazás 33 nyelven érhető el: az Európai Unió mind a 24 hivatalos nyelvén, valamint arabul, bengáliul, egyszerűsített és hagyományos kínaiul, hindiül, japánul, oroszul, törökül és ukránul. A nyelv váltásához nyisd meg a menüt, koppints a Több, majd a Beállítások, végül a Nyelv pontra. Az MI-k válaszaihoz sokkal több nyelv közül választhatsz.
+Az alkalmazás az eszközöd nyelvét használja. Ha az eszköz beállításaiban nyelvet váltasz, az alkalmazás is vált. Ha nem, akkor az alkalmazásban van kiválasztva egy nyelv: ott válaszd ezt: „Mint ezen az eszközön”. Az áruházból telepített alkalmazás ekkor csak annak a nyelvnek a hangját tölti le, és ez helyet takarít meg. A hely megváltoztatása önmagában semmit sem változtat.
 ## Hogyan mondhatom le?
 Abban a boltban, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad.
 ## Hogyan frissíthetem az alkalmazást?
