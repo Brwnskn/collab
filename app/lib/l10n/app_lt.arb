@@ -704,5 +704,6 @@
   "endedSave": "Išsaugoti mano darbą kaip failus",
   "tooSmall": "„CollabRater“ reikia bent 3 GB atminties ir procesoriaus su bent 2 branduoliais. Šiame įrenginyje jų mažiau.",
   "keyGuide": "Kaip gauti raktą: {company} vadovas",
-  "passKeys": "Prieigos raktai"
+  "passKeys": "Prieigos raktai",
+  "galleryFull": "Galerijoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje."
 }

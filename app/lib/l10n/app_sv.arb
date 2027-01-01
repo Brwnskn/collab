@@ -704,5 +704,6 @@
   "endedSave": "Spara mitt arbete som filer",
   "tooSmall": "CollabRater behöver minst 3 GB minne och en processor med minst 2 kärnor. Den här enheten har mindre.",
   "keyGuide": "Så får du nyckeln: guide från {company}",
-  "passKeys": "Åtkomstnycklar"
+  "passKeys": "Åtkomstnycklar",
+  "galleryFull": "Galleriet rymmer mycket och fylls snabbt. Många bilder kan göra din enhet långsam. Det är bäst att spara dem på en annan enhet."
 }

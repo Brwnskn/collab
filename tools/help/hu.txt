@@ -213,6 +213,7 @@ Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Men
 Teljes csevegés másolása: válaszd csak a szöveget és a forrásokat, csak a képeket, vagy mindent. Minden egyetlen ZIP-fájlként kerül a letöltéseid közé, a képekkel, a fájlokkal és a kész munkákkal együtt. Az alkalmazás előbb megmutatja, mennyi helyet foglal. A privát beszélgetések nincsenek benne.
 ## Galéria
 Nyisd meg a menüt, koppints ide: „Több”, majd ide: „Galéria”. Itt vannak az általad hozzáadott képek és az MI-k által készített képek az összes csevegésedből. A kép alatt a „Másolás” gombbal máshová beillesztheted, a „Mentés” gombbal pedig a letöltéseid közé teheted. Ha egy eszköz nem tud képet másolni, az alkalmazás elmenti a képet.
+A galériában sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket.
 ## Hová kerülnek a letöltéseid
 A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:
 A Pictures mappában a Created az MI által készített képeké, az Added a sajátjaidé. A Documents Word-, PDF- és szövegfájlokat tartalmaz. Az Audio, a Video és a Backups a többit.

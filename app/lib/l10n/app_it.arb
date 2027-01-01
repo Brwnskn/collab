@@ -704,5 +704,6 @@
   "endedSave": "Salva il mio lavoro come file",
   "tooSmall": "CollabRater ha bisogno di almeno 3 GB di memoria e di un processore con almeno 2 core. Questo dispositivo ne ha meno.",
   "keyGuide": "Come ottenere la chiave: guida di {company}",
-  "passKeys": "Chiavi di accesso"
+  "passKeys": "Chiavi di accesso",
+  "galleryFull": "La galleria contiene molto e si riempie in fretta. Tante immagini possono rallentare il tuo dispositivo. È meglio conservarle su un altro dispositivo."
 }

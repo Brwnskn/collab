@@ -213,6 +213,7 @@ Toca los tres puntos junto al chat y luego Guardar como Word o Guardar como PDF.
 Copiar todo el chat: elige solo el texto y las fuentes, solo las imágenes o todo. Todo se guarda como un único archivo ZIP en tus descargas, con las imágenes, los archivos y el trabajo terminado. La app muestra antes cuánto espacio ocupa. Las conversaciones privadas no se incluyen.
 ## Galería
 Abre el menú, toca Más y luego Galería. Muestra las imágenes que has añadido y las que han creado las IA, de todos tus chats. Debajo de una imagen, toca Copiar para pegarla en otro sitio o Guardar para guardarla en tus descargas. Si un dispositivo no puede copiar imágenes, la app guarda la imagen.
+La galería guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo.
 ## Adónde van tus descargas
 Las descargas van a una carpeta llamada CollabRater, dentro de Descargas en tu propio dispositivo. La app crea las carpetas por sí sola:
 Pictures contiene Created, para las imágenes hechas por una IA, y Added, para las tuyas. Documents contiene Word, PDF y texto. Audio, Video y Backups guardan lo demás.

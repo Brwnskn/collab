@@ -704,5 +704,6 @@
   "endedSave": "Tallenna työni tiedostoina",
   "tooSmall": "CollabRater tarvitsee vähintään 3 Gt muistia ja vähintään 2-ytimisen suorittimen. Tässä laitteessa on vähemmän.",
   "keyGuide": "Näin saat avaimen: ohje, {company}",
-  "passKeys": "Pääsyavaimet"
+  "passKeys": "Pääsyavaimet",
+  "galleryFull": "Galleriaan mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle."
 }

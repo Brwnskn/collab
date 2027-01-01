@@ -649,3 +649,4 @@ endedSave|Save my work as files|Meine Arbeit als Dateien speichern
 tooSmall|CollabRater needs at least 3 GB of memory and a processor with at least 2 cores. This device has less.|CollabRater braucht mindestens 3 GB Arbeitsspeicher und einen Prozessor mit mindestens 2 Kernen. Dieses Gerät hat weniger.
 keyGuide|How to get the key: {company}’s guide|So bekommst du den Schlüssel: Anleitung von {company}
 passKeys|Pass keys|Zugangsschlüssel
+galleryFull|The Gallery holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device.|In die Galerie passt viel, und sie füllt sich schnell. Viele Bilder können dein Gerät langsamer machen. Am besten speicherst du sie auf einem anderen Gerät.

@@ -212,6 +212,7 @@ Touche les trois points à côté de la discussion, puis Enregistrer en Word ou 
 Copier toute la discussion : choisis seulement le texte et les sources, seulement les images, ou tout. Tout est enregistré dans un seul fichier ZIP dans tes téléchargements, avec les images, les fichiers et le travail terminé. L’application montre d’abord la place que cela prend. Les conversations privées n’y sont pas.
 ## Galerie
 Ouvre le menu, touche Plus, puis Galerie. On y voit les images que tu as ajoutées et celles que les IA ont créées, de toutes tes discussions. Sous une image, touche Copier pour la coller ailleurs, ou Enregistrer pour la mettre dans tes téléchargements. Si un appareil ne peut pas copier les images, l’application enregistre l’image.
+La galerie contient beaucoup de choses et se remplit vite. Beaucoup d’images peuvent ralentir ton appareil. Le mieux est de les garder sur un autre appareil.
 ## Où vont tes téléchargements
 Les téléchargements vont dans un dossier nommé CollabRater, dans le dossier Téléchargements de ton propre appareil. L’application crée les dossiers toute seule :
 Pictures contient Created, pour les images créées par une IA, et Added, pour les tiennes. Documents contient Word, PDF et texte. Audio, Video et Backups contiennent le reste.

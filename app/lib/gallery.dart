@@ -59,24 +59,28 @@ Future<void> showGallery(BuildContext context, Workspace w, {bool includePrivate
           final t = AppLocalizations.of(context);
           final all = galleryPictures(w.chats, includePrivate: includePrivate);
           if (all.isEmpty) return Text(t.galleryEmpty, key: const Key('galleryEmpty'));
-          return Wrap(spacing: 12, runSpacing: 12, children: [
-            for (final (i, f) in all.indexed)
-              SizedBox(
-                width: 220,
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(12),
-                    // Drawn small, so many pictures never fill the memory.
-                    child: Image.memory(f.bytes,
-                        width: 220, height: 160, cacheWidth: 440, fit: BoxFit.cover, semanticLabel: f.name, errorBuilder: (_, __, ___) => SizedBox(height: 160, child: Text(t.fileDamaged))),
-                  ),
-                  Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
-                  Wrap(children: [
-                    TextButton.icon(key: Key('galleryCopy-$i'), onPressed: () => copyPicture(context, f), icon: const Icon(Icons.copy, size: 18), label: Text(t.copy)),
-                    TextButton.icon(key: Key('gallerySave-$i'), onPressed: () => savePicture(context, f), icon: const Icon(Icons.download, size: 18), label: Text(t.save)),
+          return Gap([
+            // Carl, Jan 1, 2027: people have to know that pictures add up.
+            Note(t.galleryFull, key: const Key('galleryFull'), icon: Icons.info_outline),
+            Wrap(spacing: 12, runSpacing: 12, children: [
+              for (final (i, f) in all.indexed)
+                SizedBox(
+                  width: 220,
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(12),
+                      // Drawn small, so many pictures never fill the memory.
+                      child: Image.memory(f.bytes,
+                          width: 220, height: 160, cacheWidth: 440, fit: BoxFit.cover, semanticLabel: f.name, errorBuilder: (_, __, ___) => SizedBox(height: 160, child: Text(t.fileDamaged))),
+                    ),
+                    Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    Wrap(children: [
+                      TextButton.icon(key: Key('galleryCopy-$i'), onPressed: () => copyPicture(context, f), icon: const Icon(Icons.copy, size: 18), label: Text(t.copy)),
+                      TextButton.icon(key: Key('gallerySave-$i'), onPressed: () => savePicture(context, f), icon: const Icon(Icons.download, size: 18), label: Text(t.save)),
+                    ]),
                   ]),
-                ]),
-              ),
+                ),
+            ]),
           ]);
         },
       ),

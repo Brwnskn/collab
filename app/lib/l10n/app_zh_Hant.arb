@@ -704,5 +704,6 @@
   "endedSave": "將我的作品儲存為檔案",
   "tooSmall": "CollabRater 至少需要 3 GB 記憶體和 2 核處理器。這台裝置達不到要求。",
   "keyGuide": "如何取得金鑰：{company} 的指南",
-  "passKeys": "存取金鑰"
+  "passKeys": "存取金鑰",
+  "galleryFull": "圖庫能存很多內容，也很容易越積越多。圖片太多會讓你的裝置變慢。最好把它們存到另一台裝置上。"
 }

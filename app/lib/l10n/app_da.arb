@@ -704,5 +704,6 @@
   "endedSave": "Gem mit arbejde som filer",
   "tooSmall": "CollabRater kræver mindst 3 GB hukommelse og en processor med mindst 2 kerner. Denne enhed har mindre.",
   "keyGuide": "Sådan får du nøglen: vejledning fra {company}",
-  "passKeys": "Adgangsnøgler"
+  "passKeys": "Adgangsnøgler",
+  "galleryFull": "Galleriet rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed."
 }

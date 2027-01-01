@@ -213,6 +213,7 @@ Toca nos três pontos ao lado do chat e depois em Guardar como Word ou Guardar c
 Copiar o chat todo: escolhe só o texto e as fontes, só as imagens, ou tudo. Tudo é guardado num único ficheiro ZIP nas tuas transferências, com as imagens, os ficheiros e o trabalho terminado. A app mostra primeiro quanto espaço ocupa. As conversas privadas não são incluídas.
 ## Galeria
 Abre o menu, toca em Mais e depois em Galeria. Mostra as imagens que adicionaste e as que as IA criaram, de todos os teus chats. Por baixo de uma imagem, toca em Copiar para a colar noutro sítio, ou em Guardar para a pôr nas tuas transferências. Se um dispositivo não puder copiar imagens, a app guarda a imagem.
+A galeria guarda muita coisa e enche depressa. Muitas imagens podem tornar o teu dispositivo lento. O melhor é guardá-las noutro dispositivo.
 ## Para onde vão as tuas transferências
 As transferências vão para uma pasta chamada CollabRater, dentro de Transferências no teu próprio dispositivo. A app cria as pastas sozinha:
 Pictures tem Created, para imagens feitas por uma IA, e Added, para as tuas. Documents tem Word, PDF e texto. Audio, Video e Backups têm o resto.

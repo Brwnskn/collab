@@ -4079,6 +4079,8 @@ void main() {
       c.temporary = false;
       await menu(tester);
       await tap(tester, find.byKey(const Key('gallery')));
+      expect(find.byKey(const Key('galleryFull')), findsOneWidget, reason: 'people have to know that pictures add up');
+      expect(find.textContaining('store them on a separate device'), findsOneWidget);
       expect(find.byKey(const Key('galleryCopy-0')), findsOneWidget);
       expect(find.byKey(const Key('gallerySave-0')), findsOneWidget);
       await tap(tester, find.byTooltip('Close').last);

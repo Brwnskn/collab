@@ -704,5 +704,6 @@
   "endedSave": "Spremi moj rad kao datoteke",
   "tooSmall": "CollabRater treba najmanje 3 GB memorije i procesor s najmanje 2 jezgre. Ovaj uređaj ima manje.",
   "keyGuide": "Kako dobiti ključ: vodič tvrtke {company}",
-  "passKeys": "Pristupni ključevi"
+  "passKeys": "Pristupni ključevi",
+  "galleryFull": "Galerija sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj."
 }

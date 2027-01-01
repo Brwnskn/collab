@@ -213,6 +213,7 @@ Tryk på de tre prikker ved siden af chatten og derefter på Gem som Word eller 
 Kopiér hele chatten: vælg kun tekst og kilder, kun billederne eller alt. Alt bliver gemt som én ZIP-fil i dine downloads, med billeder, filer og færdigt arbejde. Appen viser først, hvor meget den fylder. Private samtaler er ikke med.
 ## Galleri
 Åbn menuen, tryk på Mere og så på Galleri. Den viser de billeder, du har tilføjet, og de billeder, AI’erne har lavet, fra alle dine chats. Tryk på Kopiér under et billede for at sætte det ind et andet sted, eller på Gem for at lægge det i dine downloads. Hvor en enhed ikke kan kopiere billeder, gemmer appen billedet i stedet.
+Galleriet rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed.
 ## Hvor dine downloads havner
 Downloads kommer i en mappe, der hedder CollabRater, inde i mappen med downloads på din egen enhed. Appen laver selv mapperne:
 Pictures har Created til billeder, som en AI har lavet, og Added til dine egne. Documents har Word, PDF og tekst. Audio, Video og Backups har resten.

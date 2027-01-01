@@ -213,6 +213,7 @@ Napauta keskustelun vieressä olevia kolmea pistettä ja sitten Tallenna Word-ti
 Kopioi koko keskustelu: valitse vain teksti ja lähteet, vain kuvat tai kaikki. Kaikki tallennetaan yhtenä ZIP-tiedostona latauksiisi, mukana kuvat, tiedostot ja valmiit työt. Sovellus näyttää ensin, kuinka paljon tilaa se vie. Yksityiset keskustelut eivät ole mukana.
 ## Galleria
 Avaa valikko, napauta Lisää ja sitten Galleria. Siellä ovat lisäämäsi kuvat ja tekoälyjen tekemät kuvat kaikista keskusteluistasi. Napauta kuvan alla Kopioi, jos haluat liittää sen muualle, tai Tallenna, jos haluat sen latauksiisi. Jos laite ei voi kopioida kuvia, sovellus tallentaa kuvan.
+Galleriaan mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle.
 ## Minne lataukset menevät
 Lataukset menevät CollabRater-nimiseen kansioon laitteesi latauskansiossa. Sovellus luo kansiot puolestasi:
 Pictures sisältää kansiot Created tekoälyn tekemille kuville ja Added omillesi. Documents sisältää Word-, PDF- ja tekstitiedostot. Audio, Video ja Backups sisältävät loput.

@@ -1275,5 +1275,6 @@
       }
     }
   },
-  "passKeys": "Pass keys"
+  "passKeys": "Pass keys",
+  "galleryFull": "The Gallery holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device."
 }

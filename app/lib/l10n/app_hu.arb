@@ -704,5 +704,6 @@
   "endedSave": "Munkám mentése fájlokként",
   "tooSmall": "A CollabRaternek legalább 3 GB memória és legalább 2 magos processzor kell. Ebben az eszközben kevesebb van.",
   "keyGuide": "Így kapod meg a kulcsot: {company} útmutatója",
-  "passKeys": "Hozzáférési kulcsok"
+  "passKeys": "Hozzáférési kulcsok",
+  "galleryFull": "A galériában sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket."
 }

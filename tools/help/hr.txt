@@ -213,6 +213,7 @@ Dodirni tri točke pokraj razgovora, a zatim Spremi kao Word ili Spremi kao PDF.
 Kopiraj cijeli razgovor: odaberi samo tekst i izvore, samo slike ili sve. Sve se sprema kao jedna ZIP datoteka među tvoja preuzimanja, sa slikama, datotekama i gotovim radom. Aplikacija najprije pokaže koliko mjesta zauzima. Privatni razgovori nisu uključeni.
 ## Galerija
 Otvori izbornik, dodirni Više, a zatim Galerija. Prikazuje slike koje dodaješ i slike koje su napravile AI, iz svih tvojih razgovora. Ispod slike dodirni Kopiraj da je zalijepiš drugdje ili Spremi da je staviš među preuzimanja. Ako uređaj ne može kopirati slike, aplikacija sprema sliku.
+Galerija sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj.
 ## Kamo idu tvoja preuzimanja
 Preuzimanja idu u mapu koja se zove CollabRater, unutar mape s preuzimanjima na tvojem uređaju. Aplikacija sama izrađuje mape:
 Pictures sadrži Created, za slike koje je izradila AI, i Added, za tvoje vlastite. Documents sadrži Word, PDF i tekst. Audio, Video i Backups sadrže ostalo.

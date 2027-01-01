@@ -213,6 +213,7 @@ Puuduta vestluse kõrval kolme punkti ja seejärel Salvesta Wordina või Salvest
 Kopeeri kogu vestlus: vali ainult tekst ja allikad, ainult pildid või kõik. Kõik salvestatakse ühe ZIP-failina sinu allalaadimiste hulka koos piltide, failide ja valmis tööga. Rakendus näitab enne, kui palju ruumi see võtab. Privaatseid vestlusi seal ei ole.
 ## Galerii
 Ava menüü, puuduta Veel ja siis Galerii. Seal on sinu lisatud pildid ja TI-de tehtud pildid kõigist sinu vestlustest. Pildi all puuduta Kopeeri, et see mujale kleepida, või Salvesta, et see läheks sinu allalaadimiste hulka. Kui seade ei saa pilte kopeerida, salvestab rakendus pildi.
+Galerii mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes.
 ## Kuhu lähevad allalaaditud failid
 Allalaaditud failid lähevad kausta nimega CollabRater sinu seadme allalaadimiste kaustas. Rakendus loob kaustad ise:
 Pictures sisaldab kausta Created TI tehtud piltide ja kausta Added sinu enda piltide jaoks. Documents sisaldab Wordi, PDF-i ja tekstifaile. Audio, Video ja Backups sisaldavad ülejäänut.

@@ -213,6 +213,7 @@ Klepni na tři tečky vedle chatu a pak na Uložit jako Word nebo Uložit jako P
 Kopírovat celý chat: vyber jen text a zdroje, jen obrázky, nebo vše. Vše se uloží jako jeden soubor ZIP do stažených souborů, i s obrázky, soubory a hotovou prací. Aplikace předem ukáže, kolik místa zabere. Soukromé rozhovory v něm nejsou.
 ## Galerie
 Otevři nabídku, klepni na Více a pak na Galerie. Jsou tam obrázky, které přidáváš, i obrázky, které vytvořily AI, ze všech tvých chatů. Pod obrázkem klepni na Kopírovat, chceš-li ho vložit jinam, nebo na Uložit, aby se uložil do stažených souborů. Kde zařízení neumí obrázky kopírovat, aplikace obrázek uloží.
+Galerie toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení.
 ## Kam se ukládají stažené soubory
 Stažené soubory se ukládají do složky CollabRater ve složce stažených souborů na tvém zařízení. Aplikace si složky vytvoří sama:
 Pictures obsahuje Created pro obrázky vytvořené AI a Added pro tvoje vlastní. Documents obsahuje Word, PDF a text. Audio, Video a Backups obsahují zbytek.

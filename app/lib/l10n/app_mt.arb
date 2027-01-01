@@ -704,5 +704,6 @@
   "endedSave": "Issejvja xogħli bħala fajls",
   "tooSmall": "CollabRater jeħtieġ mill-inqas 3 GB ta’ memorja u proċessur b’mill-inqas 2 cores. Dan l-apparat għandu inqas.",
   "keyGuide": "Kif tikseb iċ-ċavetta: il-gwida ta’ {company}",
-  "passKeys": "Ċwievet tal-aċċess"
+  "passKeys": "Ċwievet tal-aċċess",
+  "galleryFull": "Il-gallerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor."
 }

@@ -704,5 +704,6 @@
   "endedSave": "Guardar mi trabajo como archivos",
   "tooSmall": "CollabRater necesita al menos 3 GB de memoria y un procesador de al menos 2 núcleos. Este dispositivo tiene menos.",
   "keyGuide": "Cómo conseguir la clave: guía de {company}",
-  "passKeys": "Claves de acceso"
+  "passKeys": "Claves de acceso",
+  "galleryFull": "La galería guarda mucho y se llena rápido. Muchas imágenes pueden volver lento tu dispositivo. Lo mejor es guardarlas en otro dispositivo."
 }

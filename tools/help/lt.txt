@@ -213,6 +213,7 @@ Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti 
 Kopijuoti visą pokalbį: pasirink tik tekstą ir šaltinius, tik paveikslėlius arba viską. Viskas išsaugoma kaip vienas ZIP failas tavo atsisiuntimuose, su paveikslėliais, failais ir baigtais darbais. Programėlė pirma parodo, kiek vietos jis užima. Privatūs pokalbiai neįtraukiami.
 ## Galerija
 Atidaryk meniu, paliesk Daugiau, tada Galerija. Ten yra tavo pridėti ir DI sukurti paveikslėliai iš visų tavo pokalbių. Po paveikslėliu paliesk Kopijuoti, kad jį įklijuotum kitur, arba Išsaugoti, kad jis atsidurtų atsisiuntimuose. Jei įrenginys negali kopijuoti paveikslėlių, programėlė paveikslėlį išsaugo.
+Galerijoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje.
 ## Kur keliauja atsisiųsti failai
 Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:
 Aplanke Pictures yra Created, skirtas DI sukurtiems paveikslėliams, ir Added, skirtas tavo paties paveikslėliams. Aplanke Documents yra „Word“, PDF ir tekstas. Aplankuose Audio, Video ir Backups yra visa kita.

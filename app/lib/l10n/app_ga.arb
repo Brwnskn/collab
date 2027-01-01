@@ -704,5 +704,6 @@
   "endedSave": "Sábháil mo chuid oibre mar chomhaid",
   "tooSmall": "Teastaíonn 3 GB cuimhne ar a laghad agus próiseálaí le 2 chroí ar a laghad ó CollabRater. Tá níos lú ag an ngléas seo.",
   "keyGuide": "Conas an eochair a fháil: treoir {company}",
-  "passKeys": "Eochracha rochtana"
+  "passKeys": "Eochracha rochtana",
+  "galleryFull": "Coinníonn an gailearaí go leor agus líonann sé go tapa. Is féidir le go leor pictiúr do ghléas a mhoilliú. Is fearr iad a stóráil ar ghléas eile."
 }

@@ -213,6 +213,7 @@ Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt k
 Kopēt visu čatu: izvēlies tikai tekstu un avotus, tikai attēlus vai visu. Viss tiek saglabāts kā viens ZIP fails tavās lejupielādēs, kopā ar attēliem, failiem un pabeigtajiem darbiem. Lietotne vispirms parāda, cik daudz vietas tas aizņem. Privātās sarunas nav iekļautas.
 ## Galerija
 Atver izvēlni, pieskaries Vairāk un tad Galerija. Tur ir tevis pievienotie un MI izveidotie attēli no visiem taviem čatiem. Zem attēla pieskaries Kopēt, lai to ielīmētu citur, vai Saglabāt, lai to ieliktu lejupielādēs. Ja ierīce nevar kopēt attēlus, lietotne attēlu saglabā.
+Galerijā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē.
 ## Kur nonāk lejupielādes
 Lejupielādes nonāk mapē CollabRater tavas ierīces lejupielāžu mapē. Lietotne mapes izveido pati:
 Mapē Pictures ir Created MI veidotajiem attēliem un Added taviem paša attēliem. Mapē Documents ir Word, PDF un teksts. Mapēs Audio, Video un Backups ir pārējais.
