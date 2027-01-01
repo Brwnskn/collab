@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'ai.dart';
 import 'colors.dart';
 import 'models.dart';
-import 'panels.dart' show SiteLink, showKeys;
+import 'panels.dart' show showKeys;
 import 'ui.dart';
 import 'workspace.dart';
 
@@ -291,7 +291,7 @@ class _AddBotState extends State<_AddBot> {
             _ => t.keyBotsNone(name),
           },
           icon: _found == 'none' ? Icons.warning_amber : Icons.key,
-          action: _found == 'none' ? TextButton(onPressed: () => showKeys(context, w, only: _ai).then((_) => _check()), child: Text(t.addKey)) : null,
+          action: _found == 'none' ? TextButton(onPressed: () => showKeys(context, w, only: _ai, stay: true).then((_) => _check()), child: Text(t.addKey)) : null,
         ),
       ),
       if (_found == 'paid' && keyPages[_ai] != null)
@@ -386,38 +386,6 @@ String dispatcherWords(T t, Workspace w, Message m) => switch (m.problem) {
       _ => problemWords(t, m.text, m.name),
     };
 
-/// A person's choice of another AI for one that is at the table.
-Future<void> showReplace(BuildContext context, Workspace w, String old) => showPanel(
-      context,
-      '${T.of(context).replace} · ${aiById(old).name}',
-      width: 480,
-      (context) {
-        final t = T.of(context);
-        final c = w.current!;
-        bool free(AiInfo a) => !a.own || a.id == 'ollama' || w.isFree(a);
-        final ready = [for (final a in allAis.followedBy(w.joined)) if (w.usable(a.id) && !c.seats.any((s) => s.ai == a.id)) a];
-        // Free ones come first.
-        final here = ready.where((a) => !w.isGone(a.id));
-        // One that can't be found any more is not offered instead.
-        final others = [...here.where(free), ...here.where((a) => !free(a))];
-        return Gap(space: 4, [
-          Text(t.replaceNote),
-          Text(t.priceCovers, style: soft(context)),
-          if (others.isEmpty) Note(t.replaceNone, icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
-          for (final a in others)
-            ListTile(
-              key: Key('replaceWith-${a.id}'),
-              contentPadding: EdgeInsets.zero,
-              leading: CircleAvatar(radius: 12, backgroundColor: aiColor(a.id, w.settings.colors)),
-              title: Text(a.name),
-              subtitle: Text('${a.maker} · ${free(a) ? t.free : t.paidKeys}'),
-              trailing: SiteLink(a, key: Key('link-${a.id}')),
-              onTap: () async {
-                if (!await confirm(context, '${aiById(old).name} → ${a.name}\n\n${t.replaceNote}', t.replace) || !context.mounted) return;
-                w.replaceAi(c, old, a.id);
-                Navigator.pop(context);
-              },
-            ),
-        ]);
-      },
-    );
+/// A person's choice of another AI for one that is at the table. It is the page about pass keys: an AI with a key takes the
+/// place right away, and one without a key needs it first.
+Future<void> showReplace(BuildContext context, Workspace w, String old) => showKeys(context, w, replace: old);

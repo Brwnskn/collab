@@ -34,11 +34,12 @@
 "haveAccount": "Man jau ir konts",
 "helpAdd": [
 "Pievieno atslēgu",
-"1. Atver Iestatījumi un tad Atslēgas.",
+"1. Atver Iestatījumi un tad Pievienot atslēgu.",
 "2. Atrodi vajadzīgo MI un pieskaries pogai, kas atver tā atslēgu lapu.",
 "3. Piesakies tur, izveido jaunu atslēgu un nokopē to.",
 "4. Atgriezies, ielīmē atslēgu un pieskaries Izmēģināt un saglabāt.",
-"CollabRater izmēģina atslēgu, pirms to saglabā. Lietotne rāda soļus tavā valodā un saiti uz uzņēmuma ceļvedi, ja tāds ir. Daudzi no šiem ceļvežiem ir tikai angļu valodā."
+"CollabRater izmēģina atslēgu, pirms to saglabā. Lietotne rāda soļus tavā valodā un saiti uz uzņēmuma ceļvedi, ja tāds ir. Daudzi no šiem ceļvežiem ir tikai angļu valodā.",
+"Pieskaries MI nosaukumam. Ar atslēgu tas nonāk uzreiz pie galda, bet bez tās vispirms atveras tā atslēgas lapa."
 ],
 "helpSafe": [
 "Sargā savas atslēgas",

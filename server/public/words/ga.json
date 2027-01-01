@@ -34,11 +34,12 @@
 "haveAccount": "Tá cuntas agam cheana",
 "helpAdd": [
 "Cuir eochair leis",
-"1. Oscail Socruithe, ansin Eochracha.",
+"1. Oscail Socruithe, ansin Cuir eochair leis.",
 "2. Aimsigh an IS atá uait, agus tapáil an cnaipe a osclaíonn a leathanach eochracha.",
 "3. Sínigh isteach ansin, déan eochair nua agus cóipeáil í.",
 "4. Tar ar ais, greamaigh an eochair agus tapáil Triail agus sábháil.",
-"Triaileann CollabRater an eochair sula sábhálann sé í. Taispeánann an aip na céimeanna i do theanga féin, agus nasc chuig treoir an chomhlachta má tá ceann ann. Is i mBéarla amháin atá go leor de na treoracha sin."
+"Triaileann CollabRater an eochair sula sábhálann sé í. Taispeánann an aip na céimeanna i do theanga féin, agus nasc chuig treoir an chomhlachta má tá ceann ann. Is i mBéarla amháin atá go leor de na treoracha sin.",
+"Tapáil ainm IS. Le heochair téann sí díreach chuig an mbord, agus gan eochair osclaíonn leathanach a heochrach ar dtús."
 ],
 "helpSafe": [
 "Coinnigh d’eochracha slán",

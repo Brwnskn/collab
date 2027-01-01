@@ -34,11 +34,12 @@
 "haveAccount": "I already have an account",
 "helpAdd": [
 "Add a key",
-"1. Open Settings, then Your keys.",
+"1. Open Settings, then Add key.",
 "2. Find the AI you want, and tap the button that opens its key page.",
 "3. Sign in there, make a new key and copy it.",
 "4. Come back, paste the key and tap Test and save.",
-"CollabRater tests the key before it saves it. The app shows the steps in your language, and a link to the company’s own guide if it has one. Many of those guides are only in English."
+"CollabRater tests the key before it saves it. The app shows the steps in your language, and a link to the company’s own guide if it has one. Many of those guides are only in English.",
+"Tap an AI’s name. With a key it goes straight to the table, and without one its key page opens first."
 ],
 "helpSafe": [
 "Keep your keys safe",

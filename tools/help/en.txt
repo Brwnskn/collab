@@ -85,6 +85,7 @@ Below them are the AI's bots, and Replace and Color.
 ## What happens when you replace an AI?
 Open the menu, tap the AI's name, tap Replace and choose another AI. The new AI takes over the place and the job. You don't have to start over. The conversation shows who left and who joined, and everything the old AI wrote stays where it was, in its own color.
 The new AI receives the earlier group conversation, as much as it can take. If the conversation is too long, a line tells you that it got only the latest part. The whole conversation always stays on your device. The new AI is told the names of files you added earlier, but not what is in them. To send one, tap the plus button, then Sources. With a paid AI, sending the earlier conversation can add to your cost.
+Tap an AI’s name. With a key it goes straight to the table, and without one its key page opens first.
 # Your AI team
 ## Not all AIs are the same
 Each one has strengths and weaknesses. Think about what you need, then choose the AIs that best suit the job.
@@ -131,11 +132,12 @@ CollabRater can’t run without a key. A key is a long code from an AI company, 
 With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.
 You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password.
 ## Add a key
-1. Open Settings, then Your keys.
+1. Open Settings, then Add key.
 2. Find the AI you want, and tap the button that opens its key page.
 3. Sign in there, make a new key and copy it.
 4. Come back, paste the key and tap Test and save.
 CollabRater tests the key before it saves it. The app shows the steps in your language, and a link to the company’s own guide if it has one. Many of those guides are only in English.
+Tap an AI’s name. With a key it goes straight to the table, and without one its key page opens first.
 ## Where to get each key
 Gemini: aistudio.google.com/apikey. Free outside Europe, the UK and Switzerland.
 GPT-OSS 20B: console.groq.com/keys. Free. The company is Groq.
@@ -150,14 +152,14 @@ Claude Max, Ultra and Team plans include credits you can use here: $100 a month 
 1. In a web browser, open claude.ai, then Settings, then Billing. On a Team plan, an owner opens Organization settings, then Billing.
 2. Under API credits, choose Link organization. Pick your Claude Console organization or make one. Only Claude’s support team can change it later.
 3. Open platform.claude.com/settings/keys and make a key in that same organization.
-4. In CollabRater, open Settings, then Your keys. Paste the key under Claude and tap Test and save.
+4. In CollabRater, open Settings, then Add key. Paste the key under Claude and tap Test and save.
 Leave auto-reload off on Claude’s billing page. Then the work stops when the credits run out, instead of charging you. Credits you bought yourself are used next. What you don’t use does not carry over.
 ## Use your Google AI plan’s credits
 Google AI Pro includes $10 a month in Gemini credits, and Ultra includes $40 or $100. They work here with a paid Gemini key.
 1. Open aistudio.google.com with the personal Google account that pays for the plan.
 2. Follow the steps to claim your credits. Google usually asks for a $5 deposit.
 3. Make a paid key there, and set a monthly spending cap.
-4. In CollabRater, open Settings, then Your keys. Paste the key under Gemini and tap Test and save.
+4. In CollabRater, open Settings, then Add key. Paste the key under Gemini and tap Test and save.
 When the credits run out, Google uses your deposit next.
 ## Spend less on your own key
 Use the free AIs for small jobs and keep a paid AI for the hard part, such as leading the group. Short chats cost less than long ones, because earlier messages are sent again each time.
@@ -297,7 +299,7 @@ Ollama is a free program that runs AIs on your own computer. Nobody charges you 
 1. Install Ollama from ollama.com on your computer. The computer needs about 16 GB of memory.
 2. In Ollama, download an AI such as gpt-oss:20b.
 3. In Ollama's settings, allow access from your network.
-4. In CollabRater, open Settings, then Your keys, and find Ollama. Type your computer's address, such as 192.168.1.20, and tap Test and save.
+4. In CollabRater, open Settings, then Add key, and find Ollama. Type your computer's address, such as 192.168.1.20, and tap Test and save.
 Your phone and the computer must be on the same Wi-Fi. Bots there take turns, so they are slower.
 
 # Private conversations

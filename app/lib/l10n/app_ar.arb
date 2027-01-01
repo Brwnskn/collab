@@ -704,6 +704,5 @@
   "endedSave": "حفظ عملي كملفات",
   "tooSmall": "يحتاج CollabRater إلى ذاكرة لا تقل عن 3 GB ومعالج بنواتين على الأقل. إمكانات هذا الجهاز أقل.",
   "keyGuide": "كيف تحصل على المفتاح: دليل {company}",
-  "passKeys": "مفاتيح الوصول",
-  "moreInfo": "More information"
+  "passKeys": "مفاتيح الوصول"
 }

@@ -34,11 +34,12 @@
 "haveAccount": "Zaten hesabım var",
 "helpAdd": [
 "Anahtar ekle",
-"1. Ayarlar’ı, sonra Anahtarların’ı aç.",
+"1. Ayarlar’ı, sonra Anahtar ekle’ı aç.",
 "2. İstediğin yapay zekâyı bul ve anahtar sayfasını açan düğmeye dokun.",
 "3. Orada giriş yap, yeni bir anahtar oluştur ve kopyala.",
 "4. Geri dön, anahtarı yapıştır ve Test et ve kaydet’e dokun.",
-"CollabRater anahtarı kaydetmeden önce test eder. Uygulama adımları kendi dilinde gösterir, şirketin kendi kılavuzu varsa bağlantısını da verir. Bu kılavuzların çoğu yalnızca İngilizcedir."
+"CollabRater anahtarı kaydetmeden önce test eder. Uygulama adımları kendi dilinde gösterir, şirketin kendi kılavuzu varsa bağlantısını da verir. Bu kılavuzların çoğu yalnızca İngilizcedir.",
+"Bir yapay zekânın adına dokun. Anahtarı varsa doğrudan masaya gelir, yoksa önce anahtar sayfası açılır."
 ],
 "helpSafe": [
 "Anahtarlarını güvende tut",

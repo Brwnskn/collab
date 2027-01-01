@@ -673,21 +673,24 @@ void main() {
       expect(c.lead, 'mistral-small');
     });
 
-    testWidgets('an AI that fails offers Replace, and asks before anyone takes over', (tester) async {
+    testWidgets('an AI that fails offers Replace, and the one you tap takes the place', (tester) async {
       final world = await open(tester, signIn: true);
       final w = world.w..settings.watchdog = false;
       final first = w.current!.lead;
       final table = [for (final s in w.current!.seats) s.ai];
+      w.settings.paymentNoticeSeen = true;
       w.current!.seats = [Seat(first)];
       w.changed();
       PracticeAi.usedUp.add(first);
       await say(tester, world, 'Hello');
       await tap(tester, find.byKey(Key('offerReplace-$first')));
       final next = table.firstWhere((a) => a != first);
-      await tap(tester, find.byKey(Key('replaceWith-$next')));
-      expect(w.current!.lead, first, reason: 'it asks first');
-      await tap(tester, find.widgetWithText(FilledButton, 'Replace'));
+      expect(w.current!.lead, first, reason: 'nobody takes over by itself');
+      expect(find.byKey(Key('link-$first')), findsNothing, reason: 'it is the one that goes');
+      await tap(tester, find.byKey(Key('link-$next')));
       expect(w.current!.lead, next);
+      expect(w.current!.seats.map((s) => s.ai), [next]);
+      expect(find.byKey(Key('link-$next')), findsNothing, reason: 'the user is back at the table');
       expect(tester.takeException(), isNull);
       await close(tester, world);
     });
@@ -820,15 +823,72 @@ void main() {
       }
     });
 
-    testWidgets('Settings says in one short paragraph what a pass key is, with a button for more', (tester) async {
+    testWidgets('Settings says in one short paragraph what a pass key is, and Add leads to one link for every AI', (tester) async {
       final world = await open(tester, signIn: true);
       await menu(tester);
       await tap(tester, find.byKey(const Key('settings')));
       expect(find.byKey(const Key('passKeys')), findsOneWidget);
       await tap(tester, find.byKey(const Key('passKeys')));
       expect(find.textContaining('Your questions go straight to that AI company'), findsOneWidget);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      world.w.settings.paymentNoticeSeen = true;
+      await tap(tester, find.byKey(const Key('addKeys')));
+      for (final free in [true, false]) {
+        for (final a in world.w.byRegion(free: free).values.expand((l) => l)) {
+          expect(find.byKey(Key('link-${a.id}')), findsOneWidget, reason: a.id);
+        }
+      }
       expect(tester.takeException(), isNull);
       await close(tester, world);
+    });
+
+    testWidgets('the link of an AI leads to its key, and with the key straight to the table', (tester) async {
+      tester.view.physicalSize = const Size(1280, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero);
+      await w.open();
+      w.settings
+        ..paymentNoticeSeen = true
+        ..setUp = true;
+      await w.addKey('gpt-oss', 'groq-key');
+      await w.addKey('grok', 'x-key');
+      w.current!.seats = [Seat('gpt-oss')];
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: T.localizationsDelegates,
+        supportedLocales: T.supportedLocales,
+        home: Builder(builder: (context) => Scaffold(body: TextButton(onPressed: () => showKeys(context, w), child: const Text('keys')))),
+      ));
+      await tap(tester, find.text('keys'));
+      // No key yet: the page about pass keys, at this AI.
+      await tap(tester, find.byKey(const Key('link-claude')));
+      expect(find.byKey(const Key('key-claude')), findsOneWidget);
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss']);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      // It has a key: straight to the table, and every page is closed.
+      await tap(tester, find.byKey(const Key('link-grok')));
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'grok']);
+      expect(find.byKey(const Key('link-grok')), findsNothing);
+      // Replace works the same way: with a key it takes the place, and without one its key comes first.
+      unawaited(showKeys(tester.element(find.text('keys')), w, replace: 'grok'));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('link-grok')), findsNothing);
+      await tap(tester, find.byKey(const Key('link-claude')));
+      expect(find.byKey(const Key('key-claude')), findsOneWidget);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      // Its key can still be changed or taken away.
+      await tap(tester, find.text('keys'));
+      await tap(tester, find.byKey(const Key('edit-grok')));
+      expect(find.text('Remove this key'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      w.dispose();
     });
 
     test('every AI in the lists has the address of its key page', () {
@@ -3132,11 +3192,11 @@ void main() {
       expect(tester.getTopLeft(find.byKey(const Key('join-nemotron'))).dy, inExclusiveRange(free, paid));
       expect(tester.getTopLeft(find.byKey(const Key('join-deepseek'))).dy, greaterThan(paid));
       expect(find.byKey(const Key('join-gpt-oss')), findsNothing, reason: 'it is at the table already, so it is not on a list too');
-      // Every AI in the free list and in the paid list is a link to its company.
+      // Every AI in the free list and in the paid list is a link.
       final inLists = [for (final free in [true, false]) ...w.byRegion(free: free).values.expand((l) => l)];
       expect(inLists.length, greaterThan(30));
       for (final a in inLists) {
-        expect(find.descendant(of: find.byKey(Key('link-${a.id}')), matching: find.byIcon(Icons.open_in_new)), findsOneWidget, reason: a.id);
+        expect(tester.widget<InkWell>(find.byKey(Key('join-${a.id}'))).onTap, isNotNull, reason: a.id);
       }
       await tap(tester, find.byKey(const Key('join-nemotron')));
       await tester.enterText(find.byKey(const Key('key-nemotron')), 'router-key');
@@ -3145,14 +3205,13 @@ void main() {
       expect(asked, contains('POST openrouter.ai/api/v1/chat/completions nvidia/nemotron-3-ultra-550b-a55b:free'), reason: 'a key only counts when the AI really answers');
       expect(w.keyModels['nemotron'], ['nvidia/nemotron-3-ultra-550b-a55b:free'], reason: 'the free ones only');
       expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron']);
-      await tester.tap(find.byTooltip('Close').last);
-      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('field')), findsNothing, reason: 'with its key it goes straight to the table');
+      await tap(tester, find.text('field'));
       await tap(tester, find.byKey(const Key('join-gemma')));
       await tap(tester, find.byKey(const Key('useKey-gemma')));
       await online(tester);
       expect(w.current!.seats.map((s) => s.ai), ['gpt-oss', 'nemotron', 'gemma']);
-      await tester.tap(find.byTooltip('Close').last);
-      await tester.pumpAndSettle();
+      await tap(tester, find.text('field'));
       // Any other AI, by its address. The table is full now, and the app says so.
       await tap(tester, find.byKey(const Key('anyAi')));
       await tester.enterText(find.byKey(const Key('anyName')), 'House AI');

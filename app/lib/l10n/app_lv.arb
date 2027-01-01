@@ -704,6 +704,5 @@
   "endedSave": "Saglabāt manu darbu kā failus",
   "tooSmall": "CollabRater vajag vismaz 3 GB atmiņas un procesoru ar vismaz 2 kodoliem. Šajā ierīcē ir mazāk.",
   "keyGuide": "Kā iegūt atslēgu: {company} ceļvedis",
-  "passKeys": "Piekļuves atslēgas",
-  "moreInfo": "More information"
+  "passKeys": "Piekļuves atslēgas"
 }

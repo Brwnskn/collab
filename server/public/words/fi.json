@@ -34,11 +34,12 @@
 "haveAccount": "Minulla on jo tili",
 "helpAdd": [
 "Lisää avain",
-"1. Avaa Asetukset ja sitten Avaimet.",
+"1. Avaa Asetukset ja sitten Lisää avain.",
 "2. Etsi haluamasi tekoäly ja napauta painiketta, joka avaa sen avainsivun.",
 "3. Kirjaudu siellä sisään, luo uusi avain ja kopioi se.",
 "4. Palaa takaisin, liitä avain ja napauta Testaa ja tallenna.",
-"CollabRater testaa avaimen ennen kuin tallentaa sen. Sovellus näyttää vaiheet omalla kielelläsi ja linkin yrityksen omaan ohjeeseen, jos sellainen on. Monet niistä ovat vain englanniksi."
+"CollabRater testaa avaimen ennen kuin tallentaa sen. Sovellus näyttää vaiheet omalla kielelläsi ja linkin yrityksen omaan ohjeeseen, jos sellainen on. Monet niistä ovat vain englanniksi.",
+"Napauta tekoälyn nimeä. Avaimen kanssa se tulee suoraan pöytään, ja ilman avainta sen avainsivu avautuu ensin."
 ],
 "helpSafe": [
 "Pidä avaimesi turvassa",

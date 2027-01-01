@@ -81,6 +81,7 @@ Darunter stehen die Bots der KI und „Austauschen“ und „Farbe“.
 ## Was passiert, wenn du eine KI austauschst?
 Öffne das Menü, tippe auf den Namen der KI, dann auf „Austauschen“, und wähle eine andere KI. Die neue KI übernimmt den Platz und die Aufgabe. Du musst nicht von vorn anfangen. Das Gespräch zeigt, wer gegangen und wer gekommen ist. Alles, was die alte KI geschrieben hat, bleibt an seinem Platz und in seiner Farbe.
 Die neue KI bekommt das bisherige Gruppengespräch, so viel sie aufnehmen kann. Ist es zu lang, sagt dir eine Zeile, dass sie nur den neuesten Teil bekommen hat. Das ganze Gespräch bleibt immer auf deinem Gerät. Die neue KI erfährt die Namen der Dateien, die du früher hinzugefügt hast, aber nicht ihren Inhalt. Um eine zu schicken, tippe auf die Plustaste und dann auf „Quellen“. Bei einer bezahlten KI kann das Senden des bisherigen Gesprächs deine Kosten erhöhen.
+Tippe auf den Namen einer KI. Mit Schlüssel kommt sie direkt an den Tisch, ohne Schlüssel öffnet sich zuerst ihre Schlüsselseite.
 # Dein KI-Team
 ## Nicht alle KIs sind gleich
 Jede hat Stärken und Schwächen. Überleg dir, was du brauchst, und wähle dann die KIs, die am besten zur Aufgabe passen.
@@ -125,11 +126,12 @@ CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von
 Mit einem Schlüssel kann sich diese KI an deinen Tisch setzen. Du kannst ihr Fragen stellen, laut mit ihr reden und sie mit den anderen deine Arbeit schreiben und prüfen lassen. Der Schlüssel gehört dir. Deine Fragen gehen direkt an dieses KI-Unternehmen, und CollabRater schlägt nichts auf den Preis auf.
 Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet.
 ## Einen Schlüssel hinzufügen
-1. Öffne die Einstellungen und dann „Deine Schlüssel“.
+1. Öffne die Einstellungen und dann „Schlüssel hinzufügen“.
 2. Such die gewünschte KI und tippe auf die Taste, die ihre Schlüsselseite öffnet.
 3. Melde dich dort an, erstelle einen neuen Schlüssel und kopiere ihn.
 4. Komm zurück, füge den Schlüssel ein und tippe auf „Testen und speichern“.
 CollabRater testet den Schlüssel, bevor es ihn speichert. Die App zeigt dir die Schritte in deiner Sprache und einen Link zur Anleitung des Unternehmens, wenn es eine gibt. Viele dieser Anleitungen gibt es nur auf Englisch.
+Tippe auf den Namen einer KI. Mit Schlüssel kommt sie direkt an den Tisch, ohne Schlüssel öffnet sich zuerst ihre Schlüsselseite.
 ## Wo du jeden Schlüssel bekommst
 Gemini: aistudio.google.com/apikey. Kostenlos außerhalb von Europa, Großbritannien und der Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Kostenlos. Das Unternehmen heißt Groq.
@@ -144,14 +146,14 @@ Die Tarife Claude Max, Ultra und Team enthalten Guthaben, das du hier nutzen kan
 1. Öffne im Webbrowser claude.ai, dann „Settings“, dann „Billing“. In einem Team-Tarif öffnet ein Eigentümer „Organization settings“ und dann „Billing“.
 2. Wähle unter „API credits“ die Taste „Link organization“. Such deine Organisation in der Claude Console aus oder erstelle eine. Später kann das nur der Support von Claude ändern.
 3. Öffne platform.claude.com/settings/keys und erstelle in derselben Organisation einen Schlüssel.
-4. Öffne in CollabRater die Einstellungen und dann „Deine Schlüssel“. Füge den Schlüssel unter Claude ein und tippe auf „Testen und speichern“.
+4. Öffne in CollabRater die Einstellungen und dann „Schlüssel hinzufügen“. Füge den Schlüssel unter Claude ein und tippe auf „Testen und speichern“.
 Lass „auto-reload“ auf der Abrechnungsseite von Claude ausgeschaltet. Dann hört die Arbeit auf, wenn das Guthaben verbraucht ist, und es entstehen keine Kosten. Danach wird Guthaben verwendet, das du selbst gekauft hast. Was du nicht nutzt, wird nicht übertragen.
 ## Das Guthaben deines Google-KI-Tarifs nutzen
 Google AI Pro enthält 10 $ Gemini-Guthaben im Monat, Ultra 40 $ oder 100 $. Es funktioniert hier mit einem bezahlten Gemini-Schlüssel.
 1. Öffne aistudio.google.com mit dem privaten Google-Konto, das den Tarif bezahlt.
 2. Folge den Schritten, um dein Guthaben zu aktivieren. Google verlangt meist eine Einzahlung von 5 $.
 3. Erstelle dort einen bezahlten Schlüssel und lege ein monatliches Ausgabenlimit fest.
-4. Öffne in CollabRater die Einstellungen und dann „Deine Schlüssel“. Füge den Schlüssel unter Gemini ein und tippe auf „Testen und speichern“.
+4. Öffne in CollabRater die Einstellungen und dann „Schlüssel hinzufügen“. Füge den Schlüssel unter Gemini ein und tippe auf „Testen und speichern“.
 Ist das Guthaben verbraucht, nimmt Google als Nächstes deine Einzahlung.
 ## Mit deinem Schlüssel weniger ausgeben
 Nutze die kostenlosen KIs für kleine Aufgaben und behalte eine bezahlte für den schwierigen Teil, zum Beispiel die Leitung der Gruppe. Kurze Chats kosten weniger als lange, weil frühere Nachrichten jedes Mal mitgeschickt werden.
@@ -283,7 +285,7 @@ Ollama ist ein kostenloses Programm, das KIs auf deinem eigenen Computer ausfüh
 1. Installiere Ollama von ollama.com auf deinem Computer. Er braucht etwa 16 GB Arbeitsspeicher.
 2. Lade in Ollama eine KI herunter, zum Beispiel gpt-oss:20b.
 3. Erlaube in den Einstellungen von Ollama den Zugriff aus deinem Netz.
-4. Öffne in CollabRater die Einstellungen, dann „Deine Schlüssel“, und such Ollama. Gib die Adresse deines Computers ein, zum Beispiel 192.168.1.20, und tippe auf „Testen und speichern“.
+4. Öffne in CollabRater die Einstellungen, dann „Schlüssel hinzufügen“, und such Ollama. Gib die Adresse deines Computers ein, zum Beispiel 192.168.1.20, und tippe auf „Testen und speichern“.
 Handy und Computer müssen im selben WLAN sein. Bots arbeiten dort nacheinander und sind deshalb langsamer.
 
 # Private Gespräche

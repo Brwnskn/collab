@@ -34,11 +34,12 @@
 "haveAccount": "Mam już konto",
 "helpAdd": [
 "Dodawanie klucza",
-"1. Otwórz Ustawienia, a potem Klucze.",
+"1. Otwórz Ustawienia, a potem Dodaj klucz.",
 "2. Znajdź AI, którą chcesz, i dotknij przycisku otwierającego jej stronę kluczy.",
 "3. Zaloguj się tam, utwórz nowy klucz i skopiuj go.",
 "4. Wróć, wklej klucz i dotknij Sprawdź i zapisz.",
-"CollabRater sprawdza klucz, zanim go zapisze. Aplikacja pokazuje kroki w twoim języku oraz link do poradnika firmy, jeśli go ma. Wiele z tych poradników jest tylko po angielsku."
+"CollabRater sprawdza klucz, zanim go zapisze. Aplikacja pokazuje kroki w twoim języku oraz link do poradnika firmy, jeśli go ma. Wiele z tych poradników jest tylko po angielsku.",
+"Dotknij nazwy AI. Z kluczem trafia od razu do stołu, a bez klucza najpierw otwiera się strona jej klucza."
 ],
 "helpSafe": [
 "Dbaj o bezpieczeństwo kluczy",

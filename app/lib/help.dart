@@ -43,13 +43,17 @@ Future<void> showPassKeys(BuildContext context) async {
 
 /// What a pass key is, in one short paragraph, and a blue More for the rest. It stands at the start and in Settings.
 class PassKeysNote extends StatelessWidget {
-  const PassKeysNote({super.key});
+  const PassKeysNote({super.key, this.title = true});
+
+  /// Without its heading on the page that is called Pass keys already.
+  final bool title;
+
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final dark = Theme.of(context).brightness == Brightness.dark;
+    final blue = linkBlue(context);
     return Gap(space: 4, [
-      heading(context, t.passKeys),
+      if (title) heading(context, t.passKeys),
       // As in a search result: the paragraph breaks off, and a blue More stands right behind it.
       Text.rich(TextSpan(children: [
         TextSpan(text: '${t.keyWhat} … '),
@@ -65,10 +69,10 @@ class PassKeysNote extends StatelessWidget {
                 child: Text(
                   t.more,
                   style: TextStyle(
-                    color: dark ? const Color(0xff8ab4f8) : const Color(0xff1a56db),
+                    color: blue,
                     fontWeight: FontWeight.bold,
                     decoration: TextDecoration.underline,
-                    decorationColor: dark ? const Color(0xff8ab4f8) : const Color(0xff1a56db),
+                    decorationColor: blue,
                   ),
                 ),
               ),

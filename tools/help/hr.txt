@@ -81,6 +81,7 @@ Ispod njih su botovi AI-ja te Zamijeni i Boja.
 ## Što se događa kad zamijeniš AI?
 Otvori izbornik, dodirni ime AI, dodirni Zamijeni i odaberi drugu AI. Novi AI preuzima mjesto i zadatak. Ne moraš počinjati ispočetka. Razgovor pokazuje tko je otišao, a tko došao, i sve što je stara AI napisala ostaje gdje je bilo, u svojoj boji.
 Nova AI dobiva raniji skupni razgovor, koliko može primiti. Ako je razgovor predug, jedan redak ti kaže da je dobila samo najnoviji dio. Cijeli razgovor uvijek ostaje na tvojem uređaju. Nova AI saznaje imena datoteka koje su ranije dodane, ali ne i što je u njima. Da neku pošalješ, dodirni gumb plus, a zatim Izvori. S plaćenom AI slanje ranijeg razgovora može ti povećati trošak.
+Dodirni naziv AI-ja. S ključem ide ravno za stol, a bez ključa se najprije otvara stranica njegova ključa.
 
 # Tvoj AI tim
 ## Nisu sve AI iste
@@ -126,11 +127,12 @@ CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i p
 S ključem ta AI može sjesti za tvoj stol. Možeš joj postavljati pitanja, razgovarati s njom naglas i pustiti je da s ostalima piše i provjerava tvoj rad. Ključ je tvoj. Tvoja pitanja idu izravno toj AI tvrtki, a CollabRater na njezinu cijenu ne dodaje ništa.
 Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke.
 ## Dodaj ključ
-1. Otvori Postavke, a zatim Ključevi.
+1. Otvori Postavke, a zatim Dodaj ključ.
 2. Pronađi AI koju želiš i dodirni gumb koji otvara njezinu stranicu s ključevima.
 3. Ondje se prijavi, izradi novi ključ i kopiraj ga.
 4. Vrati se, zalijepi ključ i dodirni Isprobaj i spremi.
 CollabRater isproba ključ prije nego što ga spremi. Aplikacija pokazuje korake na tvojem jeziku i poveznicu na vodič tvrtke, ako postoji. Mnogi su od tih vodiča samo na engleskom.
+Dodirni naziv AI-ja. S ključem ide ravno za stol, a bez ključa se najprije otvara stranica njegova ključa.
 ## Gdje nabaviti koji ključ
 Gemini: aistudio.google.com/apikey. Besplatno izvan Europe, Ujedinjenog Kraljevstva i Švicarske.
 GPT-OSS 20B: console.groq.com/keys. Besplatno. Tvrtka je Groq.
@@ -145,14 +147,14 @@ Paketi Claude Max, Ultra i Team uključuju kredite koje možeš koristiti ovdje:
 1. U web-pregledniku otvori claude.ai, zatim Settings, pa Billing. U paketu Team vlasnik otvara Organization settings, a zatim Billing.
 2. Pod API credits odaberi Link organization. Odaberi svoju organizaciju u Claude Consoleu ili je izradi. Poslije je može promijeniti samo Claudeova podrška.
 3. Otvori platform.claude.com/settings/keys i izradi ključ u toj istoj organizaciji.
-4. U CollabRateru otvori Postavke, a zatim Ključevi. Zalijepi ključ pod Claude i dodirni Isprobaj i spremi.
+4. U CollabRateru otvori Postavke, a zatim Dodaj ključ. Zalijepi ključ pod Claude i dodirni Isprobaj i spremi.
 Automatsko nadopunjavanje (auto-reload) na Claudeovoj stranici za naplatu ostavi isključeno. Tada rad stane kad se krediti potroše, umjesto da ti se naplati. Nakon toga troše se krediti iz vlastite kupnje. Ono što ne potrošiš ne prenosi se.
 ## Iskoristi kredite iz svojeg paketa Google AI
 Google AI Pro uključuje 10 dolara mjesečno u Gemini kreditima, a Ultra uključuje 40 ili 100 dolara. Ovdje rade s plaćenim ključem za Gemini.
 1. Otvori aistudio.google.com s osobnim Google računom koji plaća paket.
 2. Slijedi korake da preuzmeš svoje kredite. Google obično traži polog od 5 dolara.
 3. Ondje izradi plaćeni ključ i postavi mjesečnu gornju granicu potrošnje.
-4. U CollabRateru otvori Postavke, a zatim Ključevi. Zalijepi ključ pod Gemini i dodirni Isprobaj i spremi.
+4. U CollabRateru otvori Postavke, a zatim Dodaj ključ. Zalijepi ključ pod Gemini i dodirni Isprobaj i spremi.
 Kad se krediti potroše, Google zatim koristi tvoj polog.
 ## Troši manje s vlastitim ključem
 Za male zadatke koristi besplatne AI, a plaćenu ostavi za teži dio, na primjer za vođenje skupine. Kratki razgovori stoje manje od dugih jer se ranije poruke svaki put ponovno šalju.
@@ -285,7 +287,7 @@ Ollama je besplatan program koji pokreće AI na tvojem vlastitom računalu. Nitk
 1. Instaliraj Ollamu s ollama.com na svoje računalo. Računalu treba oko 16 GB memorije.
 2. U Ollami preuzmi AI kao što je gpt-oss:20b.
 3. U postavkama Ollame dopusti pristup iz svoje mreže.
-4. U CollabRateru otvori Postavke, zatim Ključevi, i pronađi Ollamu. Upiši adresu svojeg računala, na primjer 192.168.1.20, i dodirni Isprobaj i spremi.
+4. U CollabRateru otvori Postavke, zatim Dodaj ključ, i pronađi Ollamu. Upiši adresu svojeg računala, na primjer 192.168.1.20, i dodirni Isprobaj i spremi.
 Telefon i računalo moraju biti na istom Wi-Fiju. Botovi ondje rade jedan po jedan, pa su sporiji.
 
 # Privatni razgovori

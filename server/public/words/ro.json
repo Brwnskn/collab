@@ -34,11 +34,12 @@
 "haveAccount": "Am deja un cont",
 "helpAdd": [
 "Adaugă o cheie",
-"1. Deschide Setări, apoi Chei.",
+"1. Deschide Setări, apoi Adaugă cheia.",
 "2. Găsește IA-ul dorit și apasă pe butonul care îi deschide pagina de chei.",
 "3. Autentifică-te acolo, creează o cheie nouă și copiaz-o.",
 "4. Întoarce-te, lipește cheia și apasă pe Testează și salvează.",
-"CollabRater testează cheia înainte să o salveze. Aplicația arată pașii în limba ta și un link către ghidul companiei, dacă are unul. Multe dintre aceste ghiduri sunt doar în engleză."
+"CollabRater testează cheia înainte să o salveze. Aplicația arată pașii în limba ta și un link către ghidul companiei, dacă are unul. Multe dintre aceste ghiduri sunt doar în engleză.",
+"Atinge numele unui IA. Cu cheie merge direct la masă, iar fără cheie se deschide mai întâi pagina cheii lui."
 ],
 "helpSafe": [
 "Păstrează-ți cheile în siguranță",

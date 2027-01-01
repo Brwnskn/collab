@@ -704,6 +704,5 @@
   "endedSave": "Uložit mou práci jako soubory",
   "tooSmall": "CollabRater potřebuje aspoň 3 GB paměti a procesor aspoň se 2 jádry. Toto zařízení má méně.",
   "keyGuide": "Jak získat klíč: návod {company}",
-  "passKeys": "Přístupové klíče",
-  "moreInfo": "More information"
+  "passKeys": "Přístupové klíče"
 }

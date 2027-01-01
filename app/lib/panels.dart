@@ -29,38 +29,71 @@ import 'workspace.dart';
 
 // --- Choosing AIs ---
 
-/// Opens the page of the AI's company, where its key comes from. Carl, Jan 1, 2027: every AI is a link, at the table and in every list.
+/// The link to the company of an AI that sits at the table.
 class SiteLink extends StatelessWidget {
-  const SiteLink(this.ai, {super.key, this.ink, this.maker = false});
+  const SiteLink(this.ai, {super.key, this.ink});
   final AiInfo ai;
   final Color? ink;
-
-  /// Shows the company's name as the link, where there is no room for an arrow beside the AI's name.
-  final bool maker;
 
   @override
   Widget build(BuildContext context) {
     final page = keyPage(ai);
-    if (page == null) return maker ? Text(ai.maker) : const SizedBox.shrink();
-    final words = ai.id == 'ollama' ? 'ollama.com' : T.of(context).openKeyPage(keyCompany(ai));
-    if (!maker) {
-      return IconButton(tooltip: words, icon: Icon(Icons.open_in_new, color: ink, size: 20), onPressed: () => openLink(page));
-    }
-    return Tooltip(
-      message: words,
-      child: InkWell(
-        onTap: () => openLink(page),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          child: Row(mainAxisSize: MainAxisSize.min, children: [
-            Flexible(child: Text(ai.maker, style: const TextStyle(decoration: TextDecoration.underline))),
-            const SizedBox(width: 6),
-            const Icon(Icons.open_in_new, size: 16),
-          ]),
-        ),
-      ),
+    if (page == null) return const SizedBox.shrink();
+    return IconButton(
+      tooltip: ai.id == 'ollama' ? 'ollama.com' : T.of(context).openKeyPage(keyCompany(ai)),
+      icon: Icon(Icons.open_in_new, color: ink, size: 20),
+      onPressed: () => openLink(page),
     );
   }
+}
+
+/// Carl, Jan 1, 2027: one link for each AI, the same one everywhere. With its key the AI goes straight to the table.
+/// Without one the link leads to the page about pass keys, at this AI.
+Future<void> goToAi(BuildContext context, Workspace w, AiInfo a, {VoidCallback? onTable, String? replace}) async {
+  if (!w.usable(a.id)) return showKeys(context, w, only: a.id, replace: replace);
+  if (onTable != null) return onTable();
+  final t = T.of(context);
+  if (!_sit(w, a.id, replace)) return tell(context, t.tableFull(a.name));
+  tell(context, t.atTable(a.name));
+  Navigator.of(context).popUntil((r) => r.isFirst);
+}
+
+/// Gives an AI a seat: a free one, or the one of the AI that it replaces.
+bool _sit(Workspace w, String ai, String? replace) {
+  if (replace == null) return w.seat(ai);
+  w.replaceAi(w.current!, replace, ai);
+  return w.current!.seats.any((s) => s.ai == ai);
+}
+
+/// An AI's name as that link.
+class AiLink extends StatelessWidget {
+  const AiLink(this.w, this.ai, {super.key, this.onTable, this.replace});
+  final Workspace w;
+  final AiInfo ai;
+
+  /// What to do instead of going to the table, where there is no table yet.
+  final VoidCallback? onTable;
+
+  /// The AI at the table whose place this one takes.
+  final String? replace;
+
+  @override
+  Widget build(BuildContext context) => Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: Semantics(
+          link: true,
+          child: InkWell(
+            onTap: () => goToAi(context, w, ai, onTable: onTable, replace: replace),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 12),
+              child: Text(
+                ai.name,
+                style: TextStyle(color: linkBlue(context), fontWeight: FontWeight.bold, decoration: TextDecoration.underline, decorationColor: linkBlue(context)),
+              ),
+            ),
+          ),
+        ),
+      );
 }
 
 class AiPicker extends StatelessWidget {
@@ -124,10 +157,10 @@ class AiPicker extends StatelessWidget {
         title: Row(children: [
           SeatMark(a.name, aiColor(a.id, w.settings.colors), size: 22),
           const SizedBox(width: 8),
-          Expanded(child: Text(a.name)),
+          Expanded(child: AiLink(w, a, key: Key('link-${a.id}'))),
         ]),
         subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          SiteLink(a, key: Key('link-${a.id}'), maker: true),
+          Text(a.maker),
           Text(strengths(t, a)),
         ]),
         // Narrow enough to leave room for the name on the smallest phone. Long words go on two lines.
@@ -284,14 +317,13 @@ class _FieldState extends State<_Field> {
           child: Row(children: [
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(a.name == a.maker ? a.name : '${a.name} · ${a.maker}', style: TextStyle(color: ink, fontWeight: FontWeight.bold)),
+                Text(a.name == a.maker ? a.name : '${a.name} · ${a.maker}', style: TextStyle(color: ink, fontWeight: FontWeight.bold, decoration: TextDecoration.underline, decorationColor: ink)),
                 Text(t.goodFor(a.good.map((g) => goodWord(t, g)).join(', ')), style: TextStyle(color: ink, fontSize: 13)),
                 if (canSearch(a.id) && a.id != 'gemini') Text(t.canSearch, style: TextStyle(color: ink, fontSize: 13)),
               ]),
             ),
             const SizedBox(width: 8),
             if (w.isFree(a)) Padding(padding: const EdgeInsetsDirectional.only(end: 6), child: Text(t.free, style: TextStyle(color: ink, fontWeight: FontWeight.bold, fontSize: 13))),
-            SiteLink(a, key: Key('link-${a.id}'), ink: ink),
             Icon(Icons.add_circle_outline, color: ink, semanticLabel: t.getKey),
           ]),
         ),
@@ -358,7 +390,10 @@ String keyNote(T t, AiInfo a, {required bool free}) => a.id == 'ollama'
         _ => t.noteSea,
       };
 
-Future<void> showKeys(BuildContext context, Workspace w, {String? only}) async {
+/// The page about pass keys: for one AI, or with a link for every AI. Every Add button leads here.
+/// With [replace] the chosen AI takes the place of that one at the table.
+/// With [stay] the user comes back to where he was, and not to the table.
+Future<void> showKeys(BuildContext context, Workspace w, {String? only, bool stay = false, String? replace}) async {
   final t = T.of(context);
   if (w.keysLocked) {
     final password = await askText(context, t.unlockKeys, secret: true, button: t.unlock);
@@ -375,13 +410,15 @@ Future<void> showKeys(BuildContext context, Workspace w, {String? only}) async {
     w.changed();
     if (!context.mounted) return;
   }
-  await showPanel(context, t.keysTitle, (_) => _Keys(w, only: only));
+  await showPanel(context, replace == null ? t.passKeys : '${t.replace} · ${aiById(replace).name}', (_) => _Keys(w, only: only, stay: stay, replace: replace));
 }
 
 class _Keys extends StatefulWidget {
-  const _Keys(this.w, {this.only});
+  const _Keys(this.w, {this.only, this.stay = false, this.replace});
   final Workspace w;
   final String? only;
+  final bool stay;
+  final String? replace;
   @override
   State<_Keys> createState() => _KeysState();
 }
@@ -414,8 +451,15 @@ class _KeysState extends State<_Keys> {
     String result;
     try {
       await w.addKey(a.id, key ?? _fields[a.id]!.text, trial: true);
-      _fields[a.id]!.clear();
-      result = '${t.keyWorks} ${w.mustSetUp ? '' : w.seat(a.id) ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
+      if (mounted) _fields[a.id]!.clear();
+      final seated = !w.mustSetUp && _sit(w, a.id, widget.replace);
+      result = '${t.keyWorks} ${w.mustSetUp ? '' : seated ? t.atTable(a.name) : t.tableFull(a.name)}'.trim();
+      // With its key the AI sits at the table, so that is where the user goes.
+      if (seated && !widget.stay && mounted) {
+        tell(context, result);
+        Navigator.of(context).popUntil((r) => r.isFirst);
+        return;
+      }
     } on AiProblem catch (e) {
       result = problemWords(t, e.name, a.name);
     }
@@ -427,15 +471,44 @@ class _KeysState extends State<_Keys> {
     }
   }
 
+  /// One link for every AI: the ones with a key first, then the free ones, then the paid ones.
+  List<Widget> _links(T t) {
+    Widget row(AiInfo a, {bool has = false}) => Row(key: Key('keyRow-${a.id}'), children: [
+          SeatMark(a.name, aiColor(a.id, w.settings.colors), size: 22),
+          const SizedBox(width: 10),
+          Expanded(child: AiLink(w, a, key: Key('link-${a.id}'), replace: widget.replace)),
+          if (has && w.hasKey(a.id)) ...[
+            Icon(Icons.check_circle, size: 20, color: Theme.of(context).colorScheme.primary, semanticLabel: t.keyReady),
+            // The version, and taking the key away.
+            IconButton(key: Key('edit-${a.id}'), tooltip: '${t.edit}: ${a.name}', icon: const Icon(Icons.edit_outlined, size: 20), onPressed: () => showKeys(context, w, only: a.id)),
+          ],
+        ]);
+    final all = {
+      for (final a in [...w.builtIn, ...w.freeKey, ...w.ownKey, ...w.joined, ...w.inField])
+        // To replace one, only the AIs that are not at the table yet.
+        if (widget.replace == null || !w.current!.seats.any((s) => s.ai == a.id)) a.id: a,
+    }.values;
+    return [
+      for (final a in all) if (w.usable(a.id) && (widget.replace == null || !w.isGone(a.id))) row(a, has: true),
+      for (final free in [true, false]) ...[
+        heading(context, free ? t.freeKeys : t.paidKeys),
+        for (final a in all) if (!w.usable(a.id) && !w.isGone(a.id) && w.isFree(a) == free) row(a),
+      ],
+    ];
+  }
+
   @override
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: w,
         builder: (context, _) {
           final t = T.of(context);
           return Gap([
-            Text(t.keysBody),
+            const PassKeysNote(title: false),
+            if (widget.replace != null) Text(t.replaceNote),
+            if (widget.only == null) ..._links(t),
+            if (widget.only != null) Text(t.keysBody),
             for (final a in _all)
-              if (widget.only == null || widget.only == a.id)
+              if (widget.only == a.id)
                 Card.outlined(
                   child: Padding(
                     padding: const EdgeInsets.all(14),
@@ -760,9 +833,12 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
               Wrap(spacing: 8, runSpacing: 8, children: [
                 OutlinedButton(onPressed: () { Navigator.pop(context); onAccount(); }, child: Text(t.accountTitle)),
                 OutlinedButton(onPressed: () => showUpgrade(context, w), child: Text(t.plansTitle)),
-                const PassKeysNote(),
-                OutlinedButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle)),
               ]),
+              const PassKeysNote(),
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: FilledButton.icon(key: const Key('addKeys'), onPressed: () => showKeys(context, w), icon: const Icon(Icons.add), label: Text(t.addKey)),
+              ),
               heading(context, t.chat),
               pick(t.answerLanguage, s.answerLanguage, {'': t.sameAsWrite, for (final l in answerLanguages) l: l}, (v) => s.answerLanguage = v),
               pick(t.replyLength, s.length, {'short': t.short, 'medium': t.medium, 'long': t.long}, (v) => s.length = v),

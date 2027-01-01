@@ -81,6 +81,7 @@ Pod njimi so boti te UI ter Zamenjaj in Barva.
 ## Kaj se zgodi, ko zamenjaš UI?
 Odpri meni, tapni ime UI, tapni Zamenjaj in izberi drugo UI. Nova UI prevzame mesto in nalogo. Ni ti treba začeti znova. Pogovor pokaže, kdo je odšel in kdo prišel, vse, kar je napisala stara UI, pa ostane tam, kjer je bilo, v njeni barvi.
 Nova UI dobi prejšnji skupinski pogovor, kolikor ga lahko sprejme. Če je pogovor predolg, ti vrstica pove, da je dobila samo zadnji del. Celoten pogovor vedno ostane v tvoji napravi. Nova UI izve imena datotek, ki so bile dodane prej, ne pa tudi, kaj je v njih. Če želiš katero poslati, tapni gumb plus in nato Viri. Pri plačljivi UI lahko pošiljanje prejšnjega pogovora poveča tvoj strošek.
+Tapni ime UI. S ključem gre naravnost k mizi, brez ključa pa se najprej odpre stran njenega ključa.
 
 # Tvoja ekipa UI
 ## Niso vsi UI enaki
@@ -126,11 +127,12 @@ CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, 
 S ključem lahko ta UI sede za tvojo mizo. Lahko jo sprašuješ, se z njo na glas pogovarjaš in ji pustiš, da z drugimi piše in preverja tvoje delo. Ključ je tvoj. Tvoja vprašanja gredo naravnost temu podjetju za UI, CollabRater pa k njegovi ceni ne doda ničesar.
 Ključ ustvariš enkrat za vsako podjetje, ne za vsako vprašanje. Zaklenjen je v tvoji napravi in nikoli ne pride do CollabRater. Če želiš prenehati, ključ izbriši na spletni strani podjetja. Potem ne deluje več nikjer. To ni passkey, s katerim se na telefonu prijaviš brez gesla.
 ## Dodaj ključ
-1. Odpri Nastavitve in nato Ključi.
+1. Odpri Nastavitve in nato Dodaj ključ.
 2. Poišči UI, ki jo želiš, in tapni gumb, ki odpre njeno stran s ključi.
 3. Tam se prijavi, ustvari nov ključ in ga kopiraj.
 4. Vrni se, prilepi ključ in tapni Preizkusi in shrani.
 CollabRater ključ preizkusi, preden ga shrani. Aplikacija pokaže korake v tvojem jeziku in povezavo do vodnika podjetja, če ga ima. Veliko teh vodnikov je samo v angleščini.
+Tapni ime UI. S ključem gre naravnost k mizi, brez ključa pa se najprej odpre stran njenega ključa.
 ## Kje dobiš posamezni ključ
 Gemini: aistudio.google.com/apikey. Brezplačno zunaj Evrope, Združenega kraljestva in Švice.
 GPT-OSS 20B: console.groq.com/keys. Brezplačno. Podjetje je Groq.
@@ -145,14 +147,14 @@ Paketi Claude Max, Ultra in Team vključujejo dobroimetje, ki ga lahko uporabiš
 1. V spletnem brskalniku odpri claude.ai, nato Settings in Billing. V paketu Team lastnik odpre Organization settings in nato Billing.
 2. Pod API credits izberi Link organization. Izberi svojo organizacijo v Claude Console ali jo ustvari. Pozneje jo lahko spremeni samo Claudova podpora.
 3. Odpri platform.claude.com/settings/keys in v isti organizaciji ustvari ključ.
-4. V CollabRaterju odpri Nastavitve in nato Ključi. Prilepi ključ pod Claude in tapni Preizkusi in shrani.
+4. V CollabRaterju odpri Nastavitve in nato Dodaj ključ. Prilepi ključ pod Claude in tapni Preizkusi in shrani.
 Samodejno polnjenje (auto-reload) na Claudovi strani za obračun pusti izklopljeno. Potem se delo ustavi, ko dobroimetja zmanjka, namesto da bi ti kaj zaračunali. Za njim se porabi dobroimetje, ki ga kupiš posebej. Česar ne porabiš, se ne prenese naprej.
 ## Uporabi dobroimetje iz svojega paketa Google AI
 Google AI Pro vključuje 10 dolarjev na mesec dobroimetja za Gemini, Ultra pa 40 ali 100 dolarjev. Tukaj deluje s plačljivim ključem za Gemini.
 1. Odpri aistudio.google.com z osebnim Googlovim računom, ki plačuje paket.
 2. Sledi korakom za prevzem dobroimetja. Google običajno zahteva polog 5 dolarjev.
 3. Tam ustvari plačljiv ključ in nastavi mesečno zgornjo mejo porabe.
-4. V CollabRaterju odpri Nastavitve in nato Ključi. Prilepi ključ pod Gemini in tapni Preizkusi in shrani.
+4. V CollabRaterju odpri Nastavitve in nato Dodaj ključ. Prilepi ključ pod Gemini in tapni Preizkusi in shrani.
 Ko dobroimetja zmanjka, Google porablja tvoj polog.
 ## Porabi manj s svojim ključem
 Za majhne naloge uporabi brezplačne UI, plačljivo pa prihrani za težji del, na primer za vodenje skupine. Kratki klepeti stanejo manj kot dolgi, ker se prejšnja sporočila vsakič znova pošljejo.
@@ -285,7 +287,7 @@ Ollama je brezplačen program, ki poganja UI na tvojem lastnem računalniku. Nih
 1. Na svoj računalnik namesti Ollamo z ollama.com. Računalnik potrebuje približno 16 GB pomnilnika.
 2. V Ollami prenesi UI, kot je gpt-oss:20b.
 3. V nastavitvah Ollame dovoli dostop iz svojega omrežja.
-4. V CollabRaterju odpri Nastavitve, nato Ključi, in poišči Ollamo. Vpiši naslov svojega računalnika, na primer 192.168.1.20, in tapni Preizkusi in shrani.
+4. V CollabRaterju odpri Nastavitve, nato Dodaj ključ, in poišči Ollamo. Vpiši naslov svojega računalnika, na primer 192.168.1.20, in tapni Preizkusi in shrani.
 Telefon in računalnik morata biti v istem omrežju Wi-Fi. Boti tam delajo drug za drugim, zato so počasnejši.
 
 # Zasebni pogovori

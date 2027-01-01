@@ -34,11 +34,12 @@
 "haveAccount": "Ik heb al een account",
 "helpAdd": [
 "Een sleutel toevoegen",
-"1. Open Instellingen en daarna Sleutels.",
+"1. Open Instellingen en daarna Sleutel toevoegen.",
 "2. Zoek de AI die je wilt en tik op de knop die de sleutelpagina opent.",
 "3. Log daar in, maak een nieuwe sleutel en kopieer die.",
 "4. Kom terug, plak de sleutel en tik op Testen en opslaan.",
-"CollabRater test de sleutel voordat die wordt opgeslagen. De app toont de stappen in jouw taal, en een link naar de handleiding van het bedrijf als die er is. Veel van die handleidingen zijn alleen in het Engels."
+"CollabRater test de sleutel voordat die wordt opgeslagen. De app toont de stappen in jouw taal, en een link naar de handleiding van het bedrijf als die er is. Veel van die handleidingen zijn alleen in het Engels.",
+"Tik op de naam van een AI. Met een sleutel gaat ze meteen naar de tafel, zonder sleutel opent eerst haar sleutelpagina."
 ],
 "helpSafe": [
 "Je sleutels veilig houden",

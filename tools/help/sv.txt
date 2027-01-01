@@ -81,6 +81,7 @@ Under dem finns AI:ns botar, samt Byt ut och Färg.
 ## Vad händer när du byter ut en AI?
 Öppna menyn, tryck på AI:ns namn, tryck på Byt ut och välj en annan AI. Den nya AI:n tar över platsen och uppgiften. Du behöver inte börja om. Samtalet visar vem som lämnade och vem som kom, och allt som den gamla AI:n skrev finns kvar där det var, i sin egen färg.
 Den nya AI:n får det tidigare gruppsamtalet, så mycket den kan ta emot. Om samtalet är för långt säger en rad att den bara fick den senaste delen. Hela samtalet finns alltid kvar på din enhet. Den nya AI:n får veta namnen på filer som du lagt till tidigare, men inte vad som står i dem. Vill du skicka en trycker du på plusknappen och sedan på Källor. Med en betald AI kan det höja din kostnad att skicka det tidigare samtalet.
+Tryck på namnet på en AI. Med en nyckel går den direkt till bordet, och utan öppnas dess nyckelsida först.
 
 # Ditt AI-team
 ## Alla AI:er är inte likadana
@@ -126,11 +127,12 @@ CollabRater fungerar inte utan nyckel. En nyckel är en lång kod från ett AI-f
 Med en nyckel kan den AI:n ta plats vid ditt bord. Du kan ställa frågor till den, prata högt med den och låta den skriva och granska ditt arbete tillsammans med de andra. Nyckeln är din. Dina frågor går direkt till det AI-företaget, och CollabRater lägger inget på priset.
 Du skapar en nyckel en gång för varje företag, inte för varje fråga. Den ligger låst på din enhet och kommer aldrig till CollabRater. Vill du sluta tar du bort nyckeln på företagets webbplats. Då fungerar den ingenstans längre. Det är inte den passkey som telefoner använder för att logga in utan lösenord.
 ## Lägg till en nyckel
-1. Öppna Inställningar och sedan Nycklar.
+1. Öppna Inställningar och sedan Lägg till nyckel.
 2. Leta upp AI:n du vill ha och tryck på knappen som öppnar dess nyckelsida.
 3. Logga in där, skapa en ny nyckel och kopiera den.
 4. Kom tillbaka, klistra in nyckeln och tryck på Testa och spara.
 CollabRater testar nyckeln innan den sparas. Appen visar stegen på ditt språk och en länk till företagets egen guide, om det finns en. Många av de guiderna finns bara på engelska.
+Tryck på namnet på en AI. Med en nyckel går den direkt till bordet, och utan öppnas dess nyckelsida först.
 ## Var du får varje nyckel
 Gemini: aistudio.google.com/apikey. Gratis utanför Europa, Storbritannien och Schweiz.
 GPT-OSS 20B: console.groq.com/keys. Gratis. Företaget heter Groq.
@@ -145,14 +147,14 @@ I Claude-abonnemangen Max, Ultra och Team ingår krediter som du kan använda h�
 1. Öppna claude.ai i en webbläsare, sedan Settings och sedan Billing. I ett Team-abonnemang öppnar en ägare Organization settings och sedan Billing.
 2. Under API credits väljer du Link organization. Välj din organisation i Claude Console eller skapa en. Senare kan bara Claudes support ändra den.
 3. Öppna platform.claude.com/settings/keys och skapa en nyckel i samma organisation.
-4. Öppna Inställningar i CollabRater och sedan Nycklar. Klistra in nyckeln under Claude och tryck på Testa och spara.
+4. Öppna Inställningar i CollabRater och sedan Lägg till nyckel. Klistra in nyckeln under Claude och tryck på Testa och spara.
 Låt automatisk påfyllning (auto-reload) vara avstängd på Claudes betalningssida. Då stannar arbetet när krediterna tar slut, i stället för att du debiteras. Därefter används krediter som du har köpt själv. Det du inte använder förs inte över.
 ## Använd krediterna i ditt Google AI-abonnemang
 I Google AI Pro ingår 10 dollar i månaden i Gemini-krediter, och i Ultra ingår 40 eller 100 dollar. De fungerar här med en betald Gemini-nyckel.
 1. Öppna aistudio.google.com med det personliga Google-konto som betalar abonnemanget.
 2. Följ stegen för att hämta dina krediter. Google brukar be om en insättning på 5 dollar.
 3. Skapa en betald nyckel där och sätt ett utgiftstak per månad.
-4. Öppna Inställningar i CollabRater och sedan Nycklar. Klistra in nyckeln under Gemini och tryck på Testa och spara.
+4. Öppna Inställningar i CollabRater och sedan Lägg till nyckel. Klistra in nyckeln under Gemini och tryck på Testa och spara.
 När krediterna är slut använder Google därefter din insättning.
 ## Lägg ut mindre med din egen nyckel
 Använd de kostnadsfria AI:erna till små uppgifter och spara en betald AI till det svåra, som att leda gruppen. Korta chattar kostar mindre än långa, eftersom tidigare meddelanden skickas på nytt varje gång.
@@ -285,7 +287,7 @@ Ollama är ett gratisprogram som kör AI:er på din egen dator. Ingen tar betalt
 1. Installera Ollama från ollama.com på din dator. Datorn behöver ungefär 16 GB minne.
 2. Ladda ner en AI i Ollama, till exempel gpt-oss:20b.
 3. Tillåt åtkomst från ditt nätverk i Ollamas inställningar.
-4. Öppna Inställningar i CollabRater, sedan Nycklar, och leta upp Ollama. Skriv datorns adress, till exempel 192.168.1.20, och tryck på Testa och spara.
+4. Öppna Inställningar i CollabRater, sedan Lägg till nyckel, och leta upp Ollama. Skriv datorns adress, till exempel 192.168.1.20, och tryck på Testa och spara.
 Telefonen och datorn måste vara på samma Wi-Fi. Botar turas om där, så de är långsammare.
 
 # Privata samtal

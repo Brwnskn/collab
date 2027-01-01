@@ -81,6 +81,7 @@ Pod nimi jsou boti této AI a Vyměnit a Barva.
 ## Co se stane, když AI vyměníš?
 Otevři nabídku, klepni na jméno AI, klepni na Vyměnit a vyber jinou AI. Nová AI převezme místo a úkol. Nemusíš začínat znovu. V rozhovoru je vidět, kdo odešel a kdo přišel, a všechno, co stará AI napsala, zůstane na svém místě ve své barvě.
 Nová AI dostane dřívější skupinový rozhovor, kolik toho pobere. Pokud je příliš dlouhý, jeden řádek ti řekne, že dostala jen nejnovější část. Celý rozhovor vždy zůstává na tvém zařízení. Nová AI se dozví názvy souborů, které byly přidány dřív, ale ne jejich obsah. Chceš-li některý poslat, klepni na tlačítko plus a pak na Zdroje. U placené AI může odeslání dřívějšího rozhovoru zvýšit tvoje náklady.
+Klepni na název AI. S klíčem jde rovnou ke stolu, bez klíče se nejdřív otevře stránka jejího klíče.
 
 # Tvůj tým AI
 ## Ne všechny AI jsou stejné
@@ -126,11 +127,12 @@ CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provo
 S klíčem si tahle AI může sednout k tvému stolu. Můžeš se jí ptát, mluvit s ní nahlas a nechat ji s ostatními psát a kontrolovat tvou práci. Klíč je tvůj. Tvé otázky jdou přímo té AI firmě a CollabRater k její ceně nic nepřidává.
 Klíč vytvoříš jednou pro každou firmu, ne pro každou otázku. Je zamčený ve tvém zařízení a nikdy se nedostane ke CollabRater. Když chceš přestat, smaž klíč na webu firmy. Pak už nikde nefunguje. Není to passkey, kterým se na telefonu přihlašuje bez hesla.
 ## Přidání klíče
-1. Otevři Nastavení a pak Klíče.
+1. Otevři Nastavení a pak Přidat klíč.
 2. Najdi AI, kterou chceš, a klepni na tlačítko, které otevře její stránku klíčů.
 3. Přihlas se tam, vytvoř nový klíč a zkopíruj ho.
 4. Vrať se, vlož klíč a klepni na Vyzkoušet a uložit.
 CollabRater klíč vyzkouší, než ho uloží. Aplikace ukáže kroky ve tvém jazyce a odkaz na návod firmy, pokud nějaký má. Mnohé z těch návodů jsou jen v angličtině.
+Klepni na název AI. S klíčem jde rovnou ke stolu, bez klíče se nejdřív otevře stránka jejího klíče.
 ## Kde získáš jednotlivé klíče
 Gemini: aistudio.google.com/apikey. Zdarma mimo Evropu, Spojené království a Švýcarsko.
 GPT-OSS 20B: console.groq.com/keys. Zdarma. Firma se jmenuje Groq.
@@ -145,14 +147,14 @@ Tarify Claude Max, Ultra a Team zahrnují kredit, který tu můžeš použít: 1
 1. Ve webovém prohlížeči otevři claude.ai, pak Settings a pak Billing. U tarifu Team otevře vlastník Organization settings a pak Billing.
 2. V části API credits zvol Link organization. Vyber svou organizaci v Claude Console, nebo ji vytvoř. Později ji může změnit jen podpora Claude.
 3. Otevři platform.claude.com/settings/keys a vytvoř klíč ve stejné organizaci.
-4. V CollabRateru otevři Nastavení a pak Klíče. Vlož klíč u Claude a klepni na Vyzkoušet a uložit.
+4. V CollabRateru otevři Nastavení a pak Přidat klíč. Vlož klíč u Claude a klepni na Vyzkoušet a uložit.
 Automatické dobíjení (auto-reload) nech na stránce plateb Claude vypnuté. Když pak kredit dojde, práce se zastaví, místo aby ti naúčtovala peníze. Potom se používá kredit, který sis koupil(a). Co nevyužiješ, se nepřevádí.
 ## Využití kreditu z tarifu Google AI
 Google AI Pro zahrnuje 10 dolarů měsíčně v kreditu Gemini a Ultra 40 nebo 100 dolarů. Tady funguje s placeným klíčem Gemini.
 1. Otevři aistudio.google.com s osobním účtem Google, který tarif platí.
 2. Podle kroků si vyžádej svůj kredit. Google obvykle chce zálohu 5 dolarů.
 3. Vytvoř tam placený klíč a nastav měsíční strop útraty.
-4. V CollabRateru otevři Nastavení a pak Klíče. Vlož klíč u Gemini a klepni na Vyzkoušet a uložit.
+4. V CollabRateru otevři Nastavení a pak Přidat klíč. Vlož klíč u Gemini a klepni na Vyzkoušet a uložit.
 Když kredit dojde, Google potom použije tvou zálohu.
 ## Jak s vlastním klíčem utrácet míň
 Na drobné úkoly používej AI zdarma a placenou si nech na to těžké, třeba na vedení skupiny. Krátké chaty stojí méně než dlouhé, protože dřívější zprávy se pokaždé posílají znovu.
@@ -285,7 +287,7 @@ Ollama je bezplatný program, který spouští AI na tvém vlastním počítači
 1. Nainstaluj si na počítač program Ollama z ollama.com. Počítač potřebuje asi 16 GB paměti.
 2. V programu Ollama stáhni AI, třeba gpt-oss:20b.
 3. V nastavení programu Ollama povol přístup ze své sítě.
-4. V CollabRateru otevři Nastavení, pak Klíče a najdi Ollama. Napiš adresu svého počítače, například 192.168.1.20, a klepni na Vyzkoušet a uložit.
+4. V CollabRateru otevři Nastavení, pak Přidat klíč a najdi Ollama. Napiš adresu svého počítače, například 192.168.1.20, a klepni na Vyzkoušet a uložit.
 Telefon a počítač musí být na stejné Wi-Fi. Boti se tam střídají, takže jsou pomalejší.
 
 # Soukromé rozhovory

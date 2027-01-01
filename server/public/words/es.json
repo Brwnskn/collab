@@ -34,11 +34,12 @@
 "haveAccount": "Ya tengo una cuenta",
 "helpAdd": [
 "Añadir una clave",
-"1. Abre Ajustes y luego Claves.",
+"1. Abre Ajustes y luego Añadir clave.",
 "2. Busca la IA que quieres y toca el botón que abre su página de claves.",
 "3. Inicia sesión allí, crea una clave nueva y cópiala.",
 "4. Vuelve, pega la clave y toca Probar y guardar.",
-"CollabRater prueba la clave antes de guardarla. La app muestra los pasos en tu idioma y un enlace a la guía de la empresa, si la tiene. Muchas de esas guías están solo en inglés."
+"CollabRater prueba la clave antes de guardarla. La app muestra los pasos en tu idioma y un enlace a la guía de la empresa, si la tiene. Muchas de esas guías están solo en inglés.",
+"Toca el nombre de una IA. Con clave va directamente a la mesa, y sin clave se abre primero su página de clave."
 ],
 "helpSafe": [
 "Mantener seguras tus claves",

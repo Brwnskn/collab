@@ -81,6 +81,7 @@ En dessous se trouvent les bots de l’IA, puis Remplacer et Couleur.
 ## Que se passe-t-il quand tu remplaces une IA ?
 Ouvre le menu, touche le nom de l’IA, touche Remplacer et choisis-en une autre. La nouvelle IA prend la place et la tâche. Tu n’as pas à recommencer. La conversation montre qui est parti et qui est arrivé, et tout ce que l’ancienne IA a écrit reste à sa place, dans sa couleur.
 La nouvelle IA reçoit la conversation de groupe précédente, autant qu’elle peut en prendre. Si elle est trop longue, une ligne t’indique qu’elle n’a reçu que la partie la plus récente. La conversation entière reste toujours sur ton appareil. La nouvelle IA connaît le nom des fichiers ajoutés avant, mais pas leur contenu. Pour en envoyer un, touche le bouton plus, puis Sources. Avec une IA payante, envoyer la conversation précédente peut augmenter le coût.
+Touche le nom d’une IA. Avec une clé, elle va directement à la table. Sans clé, sa page de clé s’ouvre d’abord.
 # Ton équipe d’IA
 ## Les IA ne sont pas toutes pareilles
 Chacune a des points forts et des points faibles. Réfléchis à ce dont tu as besoin, puis choisis les IA les mieux adaptées à la tâche.
@@ -125,11 +126,12 @@ CollabRater ne fonctionne pas sans clé. Une clé est un long code donné par un
 Avec une clé, cette IA peut s’asseoir à ta table. Tu peux lui poser des questions, lui parler à voix haute et la laisser écrire et vérifier ton travail avec les autres. La clé est à toi. Tes questions vont directement à cette entreprise d’IA, et CollabRater n’ajoute rien à son prix.
 Tu crées une clé une seule fois par entreprise, pas pour chaque question. Elle est gardée verrouillée sur ton appareil et n’est jamais envoyée à CollabRater. Si tu veux arrêter, supprime la clé sur le site de l’entreprise. Elle ne marche alors plus nulle part. Ce n’est pas le « passkey » qui sert à se connecter sans mot de passe sur un téléphone.
 ## Ajouter une clé
-1. Ouvre Réglages, puis Clés.
+1. Ouvre Réglages, puis Ajouter une clé.
 2. Trouve l’IA voulue et touche le bouton qui ouvre sa page des clés.
 3. Connecte-toi là-bas, crée une nouvelle clé et copie-la.
 4. Reviens, colle la clé et touche Tester et enregistrer.
 CollabRater teste la clé avant de l’enregistrer. L’application montre les étapes dans ta langue, et un lien vers le guide de l’entreprise s’il existe. Beaucoup de ces guides sont seulement en anglais.
+Touche le nom d’une IA. Avec une clé, elle va directement à la table. Sans clé, sa page de clé s’ouvre d’abord.
 ## Où obtenir chaque clé
 Gemini : aistudio.google.com/apikey. Gratuit hors d’Europe, du Royaume-Uni et de la Suisse.
 GPT-OSS 20B : console.groq.com/keys. Gratuit. L’entreprise s’appelle Groq.
@@ -144,14 +146,14 @@ Les forfaits Claude Max, Ultra et Team comprennent des crédits utilisables ici 
 1. Dans un navigateur, ouvre claude.ai, puis Settings, puis Billing. Avec un forfait Team, un propriétaire ouvre Organization settings, puis Billing.
 2. Sous API credits, choisis Link organization. Prends ton organisation Claude Console ou crées-en une. Ensuite, seule l’assistance de Claude peut la changer.
 3. Ouvre platform.claude.com/settings/keys et crée une clé dans cette même organisation.
-4. Dans CollabRater, ouvre Réglages, puis Clés. Colle la clé sous Claude et touche Tester et enregistrer.
+4. Dans CollabRater, ouvre Réglages, puis Ajouter une clé. Colle la clé sous Claude et touche Tester et enregistrer.
 Laisse auto-reload désactivé sur la page de facturation de Claude. Ainsi, le travail s’arrête quand les crédits sont épuisés, au lieu de te facturer. Les crédits que tu as achetés toi-même servent ensuite. Ce que tu n’utilises pas n’est pas reporté.
 ## Utiliser les crédits de ton forfait Google AI
 Google AI Pro comprend 10 $ par mois de crédits Gemini, et Ultra 40 $ ou 100 $. Ils fonctionnent ici avec une clé Gemini payante.
 1. Ouvre aistudio.google.com avec le compte Google personnel qui paie le forfait.
 2. Suis les étapes pour obtenir tes crédits. Google demande en général un dépôt de 5 $.
 3. Crées-y une clé payante et fixe un plafond de dépenses mensuel.
-4. Dans CollabRater, ouvre Réglages, puis Clés. Colle la clé sous Gemini et touche Tester et enregistrer.
+4. Dans CollabRater, ouvre Réglages, puis Ajouter une clé. Colle la clé sous Gemini et touche Tester et enregistrer.
 Quand les crédits sont épuisés, Google utilise ensuite ton dépôt.
 ## Dépenser moins avec ta propre clé
 Utilise les IA gratuites pour les petites tâches et garde une IA payante pour le plus difficile, comme diriger le groupe. Les discussions courtes coûtent moins que les longues, car les messages précédents sont renvoyés à chaque fois.
@@ -284,7 +286,7 @@ Ollama est un programme gratuit qui fait fonctionner des IA sur ton ordinateur. 
 1. Installe Ollama depuis ollama.com sur ton ordinateur. Il lui faut environ 16 Go de mémoire.
 2. Dans Ollama, télécharge une IA, par exemple gpt-oss:20b.
 3. Dans les réglages d’Ollama, autorise l’accès depuis ton réseau.
-4. Dans CollabRater, ouvre Réglages, puis Clés, et trouve Ollama. Écris l’adresse de ton ordinateur, par exemple 192.168.1.20, et touche Tester et enregistrer.
+4. Dans CollabRater, ouvre Réglages, puis Ajouter une clé, et trouve Ollama. Écris l’adresse de ton ordinateur, par exemple 192.168.1.20, et touche Tester et enregistrer.
 Ton téléphone et l’ordinateur doivent être sur le même Wi-Fi. Là, les bots travaillent chacun leur tour, donc plus lentement.
 
 # Conversations privées

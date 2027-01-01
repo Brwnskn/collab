@@ -81,6 +81,7 @@ Niiden alla ovat tekoälyn botit sekä Vaihda ja Väri.
 ## Mitä tapahtuu, kun vaihdat tekoälyn?
 Avaa valikko, napauta tekoälyn nimeä, napauta Vaihda ja valitse toinen tekoäly. Uusi tekoäly ottaa paikan ja tehtävän. Sinun ei tarvitse aloittaa alusta. Keskustelu näyttää, kuka lähti ja kuka tuli, ja kaikki vanhan tekoälyn kirjoittama pysyy paikallaan omassa värissään.
 Uusi tekoäly saa aiemman ryhmäkeskustelun niin suurelta osin kuin se pystyy ottamaan vastaan. Jos keskustelu on liian pitkä, yksi rivi kertoo, että se sai vain viimeisimmän osan. Koko keskustelu pysyy aina laitteellasi. Uusi tekoäly saa tietää aiemmin lisäämiesi tiedostojen nimet mutta ei niiden sisältöä. Lähetä tiedosto napauttamalla pluspainiketta ja sitten Lähteet. Maksullisella tekoälyllä aiemman keskustelun lähettäminen voi lisätä kustannuksiasi.
+Napauta tekoälyn nimeä. Avaimen kanssa se tulee suoraan pöytään, ja ilman avainta sen avainsivu avautuu ensin.
 
 # Tekoälytiimisi
 ## Kaikki tekoälyt eivät ole samanlaisia
@@ -126,11 +127,12 @@ CollabRater ei toimi ilman avainta. Avain on tekoäly-yritykseltä saatava pitk�
 Avaimella tuo tekoäly voi istua pöytääsi. Voit kysyä siltä, puhua sen kanssa ääneen ja antaa sen kirjoittaa ja tarkistaa työtäsi muiden kanssa. Avain on sinun. Kysymyksesi menevät suoraan tuolle tekoäly-yritykselle, eikä CollabRater lisää hintaan mitään.
 Luot avaimen kerran yritystä kohti, et jokaista kysymystä varten. Se on lukittuna laitteellasi eikä koskaan mene CollabRaterille. Jos haluat lopettaa, poista avain yrityksen verkkosivustolla. Silloin se ei toimi enää missään. Tämä ei ole se passkey, jolla puhelimissa kirjaudutaan ilman salasanaa.
 ## Lisää avain
-1. Avaa Asetukset ja sitten Avaimet.
+1. Avaa Asetukset ja sitten Lisää avain.
 2. Etsi haluamasi tekoäly ja napauta painiketta, joka avaa sen avainsivun.
 3. Kirjaudu siellä sisään, luo uusi avain ja kopioi se.
 4. Palaa takaisin, liitä avain ja napauta Testaa ja tallenna.
 CollabRater testaa avaimen ennen kuin tallentaa sen. Sovellus näyttää vaiheet omalla kielelläsi ja linkin yrityksen omaan ohjeeseen, jos sellainen on. Monet niistä ovat vain englanniksi.
+Napauta tekoälyn nimeä. Avaimen kanssa se tulee suoraan pöytään, ja ilman avainta sen avainsivu avautuu ensin.
 ## Mistä mikäkin avain saadaan
 Gemini: aistudio.google.com/apikey. Ilmainen Euroopan, Ison-Britannian ja Sveitsin ulkopuolella.
 GPT-OSS 20B: console.groq.com/keys. Ilmainen. Yritys on Groq.
@@ -145,14 +147,14 @@ Claude Max-, Ultra- ja Team-tilauksiin kuuluu saldoa, jota voit käyttää tää
 1. Avaa verkkoselaimessa claude.ai, sitten Settings ja Billing. Team-tilauksessa omistaja avaa kohdan Organization settings ja sitten Billing.
 2. Valitse kohdassa API credits vaihtoehto Link organization. Valitse Claude Console -organisaatiosi tai luo sellainen. Myöhemmin sen voi vaihtaa vain Clauden tukitiimi.
 3. Avaa platform.claude.com/settings/keys ja luo avain samaan organisaatioon.
-4. Avaa CollabRaterissa Asetukset ja sitten Avaimet. Liitä avain kohtaan Claude ja napauta Testaa ja tallenna.
+4. Avaa CollabRaterissa Asetukset ja sitten Lisää avain. Liitä avain kohtaan Claude ja napauta Testaa ja tallenna.
 Pidä automaattinen lataus (auto-reload) pois päältä Clauden laskutussivulla. Silloin työ pysähtyy, kun saldo loppuu, eikä sinua veloiteta. Seuraavaksi käytetään itse ostamaasi saldoa. Käyttämättä jäänyt osa ei siirry eteenpäin.
 ## Käytä Google AI -tilauksesi saldoa
 Google AI Pro sisältää 10 dollaria kuukaudessa Gemini-saldoa ja Ultra 40 tai 100 dollaria. Se toimii täällä maksullisella Gemini-avaimella.
 1. Avaa aistudio.google.com sillä henkilökohtaisella Google-tilillä, jolla tilaus maksetaan.
 2. Lunasta saldosi ohjeiden mukaan. Google pyytää yleensä 5 dollarin talletuksen.
 3. Luo siellä maksullinen avain ja aseta kuukausittainen kulukatto.
-4. Avaa CollabRaterissa Asetukset ja sitten Avaimet. Liitä avain kohtaan Gemini ja napauta Testaa ja tallenna.
+4. Avaa CollabRaterissa Asetukset ja sitten Lisää avain. Liitä avain kohtaan Gemini ja napauta Testaa ja tallenna.
 Kun saldo loppuu, Google käyttää seuraavaksi talletustasi.
 ## Kuluta vähemmän omalla avaimella
 Käytä ilmaisia tekoälyjä pieniin tehtäviin ja säästä maksullinen tekoäly vaikeaan osaan, kuten ryhmän johtamiseen. Lyhyet keskustelut maksavat vähemmän kuin pitkät, koska aiemmat viestit lähetetään joka kerta uudelleen.
@@ -285,7 +287,7 @@ Ollama on ilmainen ohjelma, joka pyörittää tekoälyjä omalla tietokoneellasi
 1. Asenna Ollama tietokoneellesi osoitteesta ollama.com. Tietokone tarvitsee noin 16 Gt muistia.
 2. Lataa Ollamassa tekoäly, esimerkiksi gpt-oss:20b.
 3. Salli Ollaman asetuksissa pääsy omasta verkostasi.
-4. Avaa CollabRaterissa Asetukset, sitten Avaimet, ja etsi Ollama. Kirjoita tietokoneesi osoite, esimerkiksi 192.168.1.20, ja napauta Testaa ja tallenna.
+4. Avaa CollabRaterissa Asetukset, sitten Lisää avain, ja etsi Ollama. Kirjoita tietokoneesi osoite, esimerkiksi 192.168.1.20, ja napauta Testaa ja tallenna.
 Puhelimen ja tietokoneen on oltava samassa Wi-Fi-verkossa. Botit työskentelevät siellä yksi kerrallaan, joten ne ovat hitaampia.
 
 # Yksityiset keskustelut

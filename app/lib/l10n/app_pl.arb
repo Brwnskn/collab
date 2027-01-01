@@ -704,6 +704,5 @@
   "endedSave": "Zapisz moją pracę jako pliki",
   "tooSmall": "CollabRater potrzebuje co najmniej 3 GB pamięci i procesora z co najmniej 2 rdzeniami. To urządzenie ma mniej.",
   "keyGuide": "Jak zdobyć klucz: poradnik {company}",
-  "passKeys": "Klucze dostępu",
-  "moreInfo": "More information"
+  "passKeys": "Klucze dostępu"
 }

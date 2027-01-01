@@ -1,34 +1,34 @@
 language,locale,app_phrases_required,app_phrases_done,app_phrases_left,same_as_english,approved_same_as_english,broken_placeholders,help_missing,tips_missing,terms_missing,emails_missing,in_language_list,written_percent,fluent_review,verified
-Arabic,ar,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Bengali,bn,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Bulgarian,bg,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Chinese (Simplified),zh,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Chinese (Traditional),zh_Hant,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Croatian,hr,706,705,1,3,2,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Czech,cs,706,705,1,7,6,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Danish,da,706,705,1,13,12,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Dutch,nl,706,705,1,14,13,0,0,0,0,0,yes,99.9,NOT DONE,NO
-English,en,706,706,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Estonian,et,706,705,1,3,2,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Finnish,fi,706,705,1,2,1,0,0,0,0,0,yes,99.9,NOT DONE,NO
-French,fr,706,705,1,10,9,0,0,0,0,0,yes,99.9,NOT DONE,NO
-German,de,706,706,0,10,10,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Greek,el,706,705,1,2,1,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Hindi,hi,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Hungarian,hu,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Irish,ga,706,705,1,2,1,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Italian,it,706,705,1,9,8,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Japanese,ja,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Latvian,lv,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Lithuanian,lt,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Maltese,mt,706,705,1,5,4,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Polish,pl,706,705,1,4,3,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Portuguese,pt,706,705,1,8,7,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Romanian,ro,706,705,1,10,9,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Russian,ru,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Slovak,sk,706,705,1,7,6,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Slovenian,sl,706,705,1,3,2,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Spanish,es,706,705,1,8,7,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Swedish,sv,706,705,1,5,4,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Turkish,tr,706,705,1,4,3,0,0,0,0,0,yes,99.9,NOT DONE,NO
-Ukrainian,uk,706,705,1,1,0,0,0,0,0,0,yes,99.9,NOT DONE,NO
+Arabic,ar,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Bengali,bn,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Bulgarian,bg,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Chinese (Simplified),zh,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Chinese (Traditional),zh_Hant,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Croatian,hr,705,705,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Czech,cs,705,705,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Danish,da,705,705,0,12,12,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Dutch,nl,705,705,0,13,13,0,0,0,0,0,yes,100.0,NOT DONE,NO
+English,en,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Estonian,et,705,705,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Finnish,fi,705,705,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+French,fr,705,705,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
+German,de,705,705,0,10,10,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Greek,el,705,705,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Hindi,hi,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Hungarian,hu,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Irish,ga,705,705,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Italian,it,705,705,0,8,8,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Japanese,ja,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Latvian,lv,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Lithuanian,lt,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Maltese,mt,705,705,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Polish,pl,705,705,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Portuguese,pt,705,705,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Romanian,ro,705,705,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Russian,ru,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Slovak,sk,705,705,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Slovenian,sl,705,705,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Spanish,es,705,705,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Swedish,sv,705,705,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Turkish,tr,705,705,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Ukrainian,uk,705,705,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO

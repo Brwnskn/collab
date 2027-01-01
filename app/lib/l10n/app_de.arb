@@ -704,6 +704,5 @@
   "endedSave": "Meine Arbeit als Dateien speichern",
   "tooSmall": "CollabRater braucht mindestens 3 GB Arbeitsspeicher und einen Prozessor mit mindestens 2 Kernen. Dieses Gerät hat weniger.",
   "keyGuide": "So bekommst du den Schlüssel: Anleitung von {company}",
-  "passKeys": "Zugangsschlüssel",
-  "moreInfo": "Mehr Informationen"
+  "passKeys": "Zugangsschlüssel"
 }

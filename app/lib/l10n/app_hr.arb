@@ -704,6 +704,5 @@
   "endedSave": "Spremi moj rad kao datoteke",
   "tooSmall": "CollabRater treba najmanje 3 GB memorije i procesor s najmanje 2 jezgre. Ovaj uređaj ima manje.",
   "keyGuide": "Kako dobiti ključ: vodič tvrtke {company}",
-  "passKeys": "Pristupni ključevi",
-  "moreInfo": "More information"
+  "passKeys": "Pristupni ključevi"
 }

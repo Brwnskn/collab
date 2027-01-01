@@ -1997,8 +1997,8 @@ class _MainScreenState extends State<MainScreen> {
       'safety_failed' => Note(t.safetyFailed, icon: Icons.info_outline),
       'limit' when w.needsKeys => Note(t.keyLimit, icon: Icons.schedule),
       'key_failed' || 'needs_key' => Note(why == 'needs_key' ? t.needKeyFirst : t.keyFailed,
-          icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
-      'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.keysTitle))),
+          icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
+      'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
       'gone' => Note(t.problemGone(aiById(w.goneAi).name), icon: Icons.search_off, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),
       'limit' || 'not_open' => Note(

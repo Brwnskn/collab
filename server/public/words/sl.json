@@ -34,11 +34,12 @@
 "haveAccount": "Račun že imam",
 "helpAdd": [
 "Dodaj ključ",
-"1. Odpri Nastavitve in nato Ključi.",
+"1. Odpri Nastavitve in nato Dodaj ključ.",
 "2. Poišči UI, ki jo želiš, in tapni gumb, ki odpre njeno stran s ključi.",
 "3. Tam se prijavi, ustvari nov ključ in ga kopiraj.",
 "4. Vrni se, prilepi ključ in tapni Preizkusi in shrani.",
-"CollabRater ključ preizkusi, preden ga shrani. Aplikacija pokaže korake v tvojem jeziku in povezavo do vodnika podjetja, če ga ima. Veliko teh vodnikov je samo v angleščini."
+"CollabRater ključ preizkusi, preden ga shrani. Aplikacija pokaže korake v tvojem jeziku in povezavo do vodnika podjetja, če ga ima. Veliko teh vodnikov je samo v angleščini.",
+"Tapni ime UI. S ključem gre naravnost k mizi, brez ključa pa se najprej odpre stran njenega ključa."
 ],
 "helpSafe": [
 "Varuj svoje ključe",

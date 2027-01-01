@@ -81,6 +81,7 @@ Nende all on tehisintellekti botid ning Asenda ja Värv.
 ## Mis juhtub, kui asendad TI?
 Ava menüü, puuduta TI nime, puuduta Asenda ja vali teine TI. Uus tehisintellekt võtab üle koha ja ülesande. Sa ei pea otsast alustama. Vestlus näitab, kes lahkus ja kes tuli, ning kõik, mida vana TI kirjutas, jääb oma kohale ja oma värvi.
 Uus TI saab senise rühmavestluse nii suures ulatuses, kui ta suudab vastu võtta. Kui vestlus on liiga pikk, ütleb üks rida sulle, et ta sai ainult viimase osa. Kogu vestlus jääb alati sinu seadmesse. Uus TI saab teada varem lisatud failide nimed, kuid mitte nende sisu. Faili saatmiseks puuduta plussnuppu ja seejärel Allikad. Tasulise TI puhul võib senise vestluse saatmine sinu kulu suurendada.
+Puuduta TI nime. Võtmega läheb see otse lauda, ilma võtmeta avaneb kõigepealt selle võtmeleht.
 
 # Sinu TI-meeskond
 ## Kõik TI-d ei ole ühesugused
@@ -126,11 +127,12 @@ CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk ko
 Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.
 Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse.
 ## Lisa võti
-1. Ava Seaded ja seejärel Võtmed.
+1. Ava Seaded ja seejärel Lisa võti.
 2. Otsi üles soovitud TI ja puuduta nuppu, mis avab tema võtmete lehe.
 3. Logi seal sisse, loo uus võti ja kopeeri see.
 4. Tule tagasi, kleebi võti ja puuduta Proovi ja salvesta.
 CollabRater proovib võtme läbi, enne kui selle salvestab. Rakendus näitab samme sinu keeles ja linki ettevõtte enda juhendile, kui see on olemas. Paljud neist juhenditest on ainult inglise keeles.
+Puuduta TI nime. Võtmega läheb see otse lauda, ilma võtmeta avaneb kõigepealt selle võtmeleht.
 ## Kust iga võtme saab
 Gemini: aistudio.google.com/apikey. Tasuta väljaspool Euroopat, Ühendkuningriiki ja Šveitsi.
 GPT-OSS 20B: console.groq.com/keys. Tasuta. Ettevõte on Groq.
@@ -145,14 +147,14 @@ Claude Maxi, Ultra ja Teami paketid sisaldavad krediiti, mida saad siin kasutada
 1. Ava veebibrauseris claude.ai, seejärel Settings ja Billing. Teami paketis avab omanik Organization settings ja seejärel Billing.
 2. Vali jaotises API credits Link organization. Vali oma Claude Console'i organisatsioon või loo see. Hiljem saab seda muuta ainult Claude'i klienditugi.
 3. Ava platform.claude.com/settings/keys ja loo võti samas organisatsioonis.
-4. Ava CollabRateris Seaded ja seejärel Võtmed. Kleebi võti Claude'i alla ja puuduta Proovi ja salvesta.
+4. Ava CollabRateris Seaded ja seejärel Lisa võti. Kleebi võti Claude'i alla ja puuduta Proovi ja salvesta.
 Jäta automaatne laadimine (auto-reload) Claude'i arvelduslehel välja lülitatuks. Siis töö peatub, kui krediit otsa saab, ja sinult ei võeta raha. Järgmisena kasutatakse krediiti, mille oled ise ostnud. Kasutamata osa edasi ei kandu.
 ## Kasuta oma Google AI paketi krediiti
 Google AI Pro sisaldab Gemini krediiti 10 dollarit kuus ja Ultra 40 või 100 dollarit. Siin töötab see tasulise Gemini võtmega.
 1. Ava aistudio.google.com selle isikliku Google'i kontoga, mis paketi eest maksab.
 2. Järgi krediidi kättesaamise juhiseid. Tavaliselt küsib Google 5-dollarilist ettemaksu.
 3. Loo seal tasuline võti ja määra kuine kulupiir.
-4. Ava CollabRateris Seaded ja seejärel Võtmed. Kleebi võti Gemini alla ja puuduta Proovi ja salvesta.
+4. Ava CollabRateris Seaded ja seejärel Lisa võti. Kleebi võti Gemini alla ja puuduta Proovi ja salvesta.
 Kui krediit otsa saab, kasutab Google järgmisena sinu ettemaksu.
 ## Kuluta oma võtmega vähem
 Kasuta väikeste ülesannete jaoks tasuta TI-sid ja hoia tasuline TI raskema osa jaoks, näiteks rühma juhtimiseks. Lühikesed vestlused maksavad vähem kui pikad, sest varasemad sõnumid saadetakse iga kord uuesti.
@@ -285,7 +287,7 @@ Ollama on tasuta programm, mis käitab TI-sid sinu enda arvutis. Keegi ei võta 
 1. Paigalda Ollama oma arvutisse aadressilt ollama.com. Arvuti vajab umbes 16 GB mälu.
 2. Laadi Ollamas alla TI, näiteks gpt-oss:20b.
 3. Luba Ollama seadetes juurdepääs oma võrgust.
-4. Ava CollabRateris Seaded, seejärel Võtmed, ja otsi üles Ollama. Sisesta oma arvuti aadress, näiteks 192.168.1.20, ja puuduta Proovi ja salvesta.
+4. Ava CollabRateris Seaded, seejärel Lisa võti, ja otsi üles Ollama. Sisesta oma arvuti aadress, näiteks 192.168.1.20, ja puuduta Proovi ja salvesta.
 Telefon ja arvuti peavad olema samas Wi-Fi-võrgus. Seal töötavad botid ükshaaval, nii et nad on aeglasemad.
 
 # Privaatsed vestlused

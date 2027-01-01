@@ -34,11 +34,12 @@
 "haveAccount": "Účet už mám",
 "helpAdd": [
 "Pridanie kľúča",
-"1. Otvor Nastavenia a potom Kľúče.",
+"1. Otvor Nastavenia a potom Pridať kľúč.",
 "2. Nájdi AI, ktorú chceš, a ťukni na tlačidlo, ktoré otvorí jej stránku kľúčov.",
 "3. Prihlás sa tam, vytvor nový kľúč a skopíruj ho.",
 "4. Vráť sa, vlož kľúč a ťukni na Vyskúšať a uložiť.",
-"CollabRater kľúč vyskúša, skôr než ho uloží. Aplikácia ukáže kroky v tvojom jazyku a odkaz na návod firmy, ak nejaký má. Mnohé z tých návodov sú len v angličtine."
+"CollabRater kľúč vyskúša, skôr než ho uloží. Aplikácia ukáže kroky v tvojom jazyku a odkaz na návod firmy, ak nejaký má. Mnohé z tých návodov sú len v angličtine.",
+"Ťukni na názov AI. S kľúčom ide rovno k stolu, bez kľúča sa najprv otvorí stránka jej kľúča."
 ],
 "helpSafe": [
 "Udrž svoje kľúče v bezpečí",

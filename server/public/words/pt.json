@@ -34,11 +34,12 @@
 "haveAccount": "Já tenho conta",
 "helpAdd": [
 "Adicionar uma chave",
-"1. Abre as Definições e depois Chaves.",
+"1. Abre as Definições e depois Adicionar chave.",
 "2. Procura a IA que queres e toca no botão que abre a página de chaves dela.",
 "3. Inicia sessão lá, cria uma chave nova e copia-a.",
 "4. Volta aqui, cola a chave e toca em Testar e guardar.",
-"O CollabRater testa a chave antes de a guardar. A app mostra os passos na tua língua e uma ligação para o guia da empresa, se existir. Muitos desses guias estão só em inglês."
+"O CollabRater testa a chave antes de a guardar. A app mostra os passos na tua língua e uma ligação para o guia da empresa, se existir. Muitos desses guias estão só em inglês.",
+"Toca no nome de uma IA. Com chave vai diretamente para a mesa, e sem chave abre-se primeiro a página da chave."
 ],
 "helpSafe": [
 "Manter as tuas chaves seguras",

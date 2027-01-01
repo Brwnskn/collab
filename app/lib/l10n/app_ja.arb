@@ -704,6 +704,5 @@
   "endedSave": "作ったものをファイルとして保存",
   "tooSmall": "CollabRaterには3GB以上のメモリと2コア以上のプロセッサが必要です。この端末は条件を満たしていません。",
   "keyGuide": "キーの取得方法：{company} のガイド",
-  "passKeys": "アクセスキー",
-  "moreInfo": "More information"
+  "passKeys": "アクセスキー"
 }

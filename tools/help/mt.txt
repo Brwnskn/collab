@@ -81,6 +81,7 @@ Taħthom hemm il-bots tal-AI, u Ibdel u Kulur.
 ## X’jiġri meta tibdel IA?
 Iftaħ il-menu, agħfas fuq isem l-IA, agħfas Ibdel u agħżel IA oħra. L-AI l-ġdid jieħu l-post u x-xogħol. M’għandekx għalfejn terġa’ tibda mill-bidu. Il-konversazzjoni turi min telaq u min ingħaqad, u dak kollu li kitbet l-IA l-qadima jibqa’ fejn kien, bil-kulur tiegħu.
 L-IA l-ġdida tirċievi l-konversazzjoni tal-grupp ta’ qabel, kemm tista’ tieħu minnha. Jekk il-konversazzjoni tkun twila wisq, linja tgħidlek li rċeviet biss l-aħħar parti. Il-konversazzjoni kollha dejjem tibqa’ fuq l-apparat tiegħek. L-IA l-ġdida tkun taf l-ismijiet tal-fajls li żidt qabel, iżda mhux x’fihom. Biex tibgħat wieħed, agħfas il-buttuna plus, imbagħad Sorsi. B’IA mħallsa, li tibgħat il-konversazzjoni ta’ qabel jista’ jżid l-ispiża tiegħek.
+Agħfas l-isem ta’ IA. B’ċavetta tmur dritt fuq il-mejda, u mingħajrha l-ewwel tinfetaħ il-paġna taċ-ċavetta tagħha.
 
 # It-tim tal-IA tiegħek
 ## Mhux l-IA kollha huma l-istess
@@ -126,11 +127,12 @@ CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil min
 B’ċavetta, dik l-IA tista’ tpoġġi bilqiegħda fuq il-mejda tiegħek. Tista’ tagħmlilha mistoqsijiet, titkellem magħha b’leħen għoli, u tħalliha tikteb u tiċċekkja xogħlok mal-oħrajn. Iċ-ċavetta hija tiegħek. Il-mistoqsijiet tiegħek imorru direttament għand dik il-kumpanija tal-IA, u CollabRater ma jżid xejn mal-prezz tagħha.
 Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password.
 ## Żid ċavetta
-1. Iftaħ is-Settings, imbagħad Ċwievet.
+1. Iftaħ is-Settings, imbagħad Żid ċavetta.
 2. Sib l-IA li trid, u agħfas il-buttuna li tiftaħ il-paġna taċ-ċwievet tagħha.
 3. Idħol hemm, oħloq ċavetta ġdida u kkopjaha.
 4. Erġa’ lura, waħħal iċ-ċavetta u agħfas Ipprova u żomm.
 CollabRater jipprova ċ-ċavetta qabel iżommha. L-app turi l-passi bil-lingwa tiegħek, u link għall-gwida tal-kumpanija jekk ikollha waħda. Ħafna minn dawk il-gwidi huma bl-Ingliż biss.
+Agħfas l-isem ta’ IA. B’ċavetta tmur dritt fuq il-mejda, u mingħajrha l-ewwel tinfetaħ il-paġna taċ-ċavetta tagħha.
 ## Minn fejn tieħu kull ċavetta
 Gemini: aistudio.google.com/apikey. B’xejn barra l-Ewropa, ir-Renju Unit u l-Iżvizzera.
 GPT-OSS 20B: console.groq.com/keys. B’xejn. Il-kumpanija hija Groq.
@@ -145,14 +147,14 @@ Il-pjanijiet Claude Max, Ultra u Team jinkludu krediti li tista’ tuża hawn: 1
 1. F’brawżer tal-web, iftaħ claude.ai, imbagħad Settings, imbagħad Billing. Fuq pjan Team, is-sid jiftaħ Organization settings, imbagħad Billing.
 2. Taħt API credits, agħżel Link organization. Agħżel l-organizzazzjoni tiegħek ta’ Claude Console jew oħloq waħda. Wara, it-tim ta’ għajnuna ta’ Claude biss jista’ jibdilha.
 3. Iftaħ platform.claude.com/settings/keys u oħloq ċavetta f’dik l-istess organizzazzjoni.
-4. F’CollabRater, iftaħ is-Settings, imbagħad Ċwievet. Waħħal iċ-ċavetta taħt Claude u agħfas Ipprova u żomm.
+4. F’CollabRater, iftaħ is-Settings, imbagħad Żid ċavetta. Waħħal iċ-ċavetta taħt Claude u agħfas Ipprova u żomm.
 Ħalli l-mili awtomatiku (auto-reload) mitfi fuq il-paġna tal-ħlas ta’ Claude. Hekk ix-xogħol jieqaf meta jispiċċaw il-krediti, minflok ma jintalab ħlas mingħandek. Wara jintużaw il-krediti li tixtri int stess. Dak li ma tużax ma jgħaddix għax-xahar ta’ wara.
 ## Uża l-krediti tal-pjan Google AI tiegħek
 Google AI Pro jinkludi 10 dollari fix-xahar fi krediti ta’ Gemini, u Ultra jinkludi 40 jew 100 dollaru. Hawn jaħdmu b’ċavetta mħallsa ta’ Gemini.
 1. Iftaħ aistudio.google.com bil-kont personali ta’ Google li jħallas għall-pjan.
 2. Segwi l-passi biex tieħu l-krediti tiegħek. Google normalment titlob depożitu ta’ 5 dollari.
 3. Oħloq ċavetta mħallsa hemm, u stabbilixxi limitu massimu ta’ nfiq fix-xahar.
-4. F’CollabRater, iftaħ is-Settings, imbagħad Ċwievet. Waħħal iċ-ċavetta taħt Gemini u agħfas Ipprova u żomm.
+4. F’CollabRater, iftaħ is-Settings, imbagħad Żid ċavetta. Waħħal iċ-ċavetta taħt Gemini u agħfas Ipprova u żomm.
 Meta jispiċċaw il-krediti, Google tkompli billi tuża d-depożitu tiegħek.
 ## Onfoq inqas biċ-ċavetta tiegħek
 Uża l-IA b’xejn għal xogħlijiet żgħar u żomm IA mħallsa għall-parti l-iebsa, bħat-tmexxija tal-grupp. Chats qosra jiswew inqas minn dawk twal, għax il-messaġġi ta’ qabel jerġgħu jintbagħtu kull darba.
@@ -284,7 +286,7 @@ Ollama huwa programm b’xejn li jħaddem IA fuq il-kompjuter tiegħek stess. Ħ
 1. Installa Ollama minn ollama.com fuq il-kompjuter tiegħek. Il-kompjuter għandu bżonn madwar 16 GB ta’ memorja.
 2. F’Ollama, niżżel IA bħal gpt-oss:20b.
 3. Fis-settings ta’ Ollama, ħalli l-aċċess min-netwerk tiegħek.
-4. F’CollabRater, iftaħ is-Settings, imbagħad Ċwievet, u sib Ollama. Ikteb l-indirizz tal-kompjuter tiegħek, pereżempju 192.168.1.20, u agħfas Ipprova u żomm.
+4. F’CollabRater, iftaħ is-Settings, imbagħad Żid ċavetta, u sib Ollama. Ikteb l-indirizz tal-kompjuter tiegħek, pereżempju 192.168.1.20, u agħfas Ipprova u żomm.
 It-telefown u l-kompjuter iridu jkunu fuq l-istess Wi-Fi. Hemm il-bots jaħdmu wieħed wieħed, għalhekk huma aktar bil-mod.
 
 # Konversazzjonijiet privati

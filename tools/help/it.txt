@@ -81,6 +81,7 @@ Sotto ci sono i bot dell’IA, poi Sostituisci e Colore.
 ## Che cosa succede quando sostituisci un’IA?
 Apri il menu, tocca il nome dell’IA, tocca Sostituisci e scegli un’altra IA. La nuova IA prende il posto e il compito. Non devi ricominciare da capo. La conversazione mostra chi è uscito e chi è entrato, e tutto quello che ha scritto la vecchia IA resta dov’era, con il suo colore.
 La nuova IA riceve la conversazione precedente del gruppo, fin dove riesce a contenerla. Se la conversazione è troppo lunga, una riga ti dice che ha ricevuto solo la parte più recente. L’intera conversazione resta sempre sul tuo dispositivo. Alla nuova IA vengono detti i nomi dei file che hai aggiunto prima, ma non il loro contenuto. Per inviarne uno, tocca il pulsante più e poi Fonti. Con un’IA a pagamento, inviare la conversazione precedente può aumentare i tuoi costi.
+Tocca il nome di un’IA. Con una chiave va subito al tavolo, senza si apre prima la sua pagina della chiave.
 
 # La tua squadra di IA
 ## Le IA non sono tutte uguali
@@ -126,11 +127,12 @@ CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice 
 Con una chiave, quell’IA può sedersi al tuo tavolo. Puoi farle domande, parlarle a voce e farle scrivere e controllare il tuo lavoro insieme alle altre. La chiave è tua. Le tue domande vanno direttamente a quell’azienda di IA, e CollabRater non aggiunge nulla al suo prezzo.
 Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password.
 ## Aggiungere una chiave
-1. Apri Impostazioni e poi Chiavi.
+1. Apri Impostazioni e poi Aggiungi chiave.
 2. Trova l’IA che vuoi e tocca il pulsante che apre la sua pagina delle chiavi.
 3. Accedi lì, crea una nuova chiave e copiala.
 4. Torna indietro, incolla la chiave e tocca Prova e salva.
 CollabRater prova la chiave prima di salvarla. L’app mostra i passaggi nella tua lingua e un link alla guida dell’azienda, se ne ha una. Molte di queste guide sono solo in inglese.
+Tocca il nome di un’IA. Con una chiave va subito al tavolo, senza si apre prima la sua pagina della chiave.
 ## Dove trovare ogni chiave
 Gemini: aistudio.google.com/apikey. Gratis fuori da Europa, Regno Unito e Svizzera.
 GPT-OSS 20B: console.groq.com/keys. Gratis. L’azienda è Groq.
@@ -145,14 +147,14 @@ I piani Max, Ultra e Team di Claude includono crediti che puoi usare qui: 100 do
 1. In un browser web, apri claude.ai, poi Settings, poi Billing. Con un piano Team, un proprietario apre Organization settings, poi Billing.
 2. In API credits, scegli Link organization. Scegli la tua organizzazione di Claude Console o creane una. In seguito solo l’assistenza di Claude può cambiarla.
 3. Apri platform.claude.com/settings/keys e crea una chiave in quella stessa organizzazione.
-4. In CollabRater, apri Impostazioni e poi Chiavi. Incolla la chiave sotto Claude e tocca Prova e salva.
+4. In CollabRater, apri Impostazioni e poi Aggiungi chiave. Incolla la chiave sotto Claude e tocca Prova e salva.
 Lascia disattivata la ricarica automatica (auto-reload) nella pagina di fatturazione di Claude. Così il lavoro si ferma quando i crediti finiscono, invece di farti pagare. Dopo vengono usati i crediti che hai comprato tu. Quello che non usi non passa al mese successivo.
 ## Usare i crediti del tuo piano Google AI
 Google AI Pro include 10 dollari al mese in crediti Gemini, e Ultra ne include 40 o 100. Qui funzionano con una chiave Gemini a pagamento.
 1. Apri aistudio.google.com con l’account Google personale che paga il piano.
 2. Segui i passaggi per richiedere i tuoi crediti. Di solito Google chiede un deposito di 5 dollari.
 3. Crea lì una chiave a pagamento e imposta un tetto di spesa mensile.
-4. In CollabRater, apri Impostazioni e poi Chiavi. Incolla la chiave sotto Gemini e tocca Prova e salva.
+4. In CollabRater, apri Impostazioni e poi Aggiungi chiave. Incolla la chiave sotto Gemini e tocca Prova e salva.
 Quando i crediti finiscono, Google usa poi il tuo deposito.
 ## Spendere meno con la tua chiave
 Usa le IA gratuite per i lavori piccoli e tieni un’IA a pagamento per la parte difficile, come guidare il gruppo. Le chat brevi costano meno di quelle lunghe, perché i messaggi precedenti vengono inviati di nuovo ogni volta.
@@ -285,7 +287,7 @@ Ollama è un programma gratuito che fa funzionare le IA sul tuo computer. Nessun
 1. Installa Ollama da ollama.com sul tuo computer. Al computer servono circa 16 GB di memoria.
 2. In Ollama, scarica un’IA come gpt-oss:20b.
 3. Nelle impostazioni di Ollama, consenti l’accesso dalla tua rete.
-4. In CollabRater, apri Impostazioni, poi Chiavi, e trova Ollama. Scrivi l’indirizzo del tuo computer, come 192.168.1.20, e tocca Prova e salva.
+4. In CollabRater, apri Impostazioni, poi Aggiungi chiave, e trova Ollama. Scrivi l’indirizzo del tuo computer, come 192.168.1.20, e tocca Prova e salva.
 Il telefono e il computer devono essere sulla stessa rete Wi-Fi. I bot lì lavorano a turno, quindi sono più lenti.
 
 # Conversazioni private

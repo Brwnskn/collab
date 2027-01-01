@@ -88,6 +88,9 @@ class Note extends StatelessWidget {
 Color warmColor(BuildContext context) =>
     Theme.of(context).brightness == Brightness.dark ? const Color(0xFF3B3018) : const Color(0xFFFFF4D9);
 
+/// The blue of a link, in both looks.
+Color linkBlue(BuildContext context) => Theme.of(context).brightness == Brightness.dark ? const Color(0xff8ab4f8) : const Color(0xff1a56db);
+
 Widget heading(BuildContext context, String text) => Semantics(
       header: true,
       child: Text(text, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold)),

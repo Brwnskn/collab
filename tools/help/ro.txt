@@ -81,6 +81,7 @@ Sub ele sunt boții IA-ului, apoi Înlocuiește și Culoare.
 ## Ce se întâmplă când înlocuiești un IA?
 Deschide meniul, apasă pe numele IA-ului, apasă pe Înlocuiește și alege alt IA. Noua IA preia locul și sarcina. Nu trebuie să o iei de la capăt. Conversația arată cine a plecat și cine a venit, iar tot ce a scris vechiul IA rămâne unde era, în culoarea lui.
 Noul IA primește conversația anterioară a grupului, atât cât poate cuprinde. Dacă este prea lungă, un rând îți spune că a primit doar partea cea mai recentă. Întreaga conversație rămâne mereu pe dispozitivul tău. Noul IA află numele fișierelor adăugate de tine mai devreme, dar nu și conținutul lor. Ca să trimiți unul, apasă pe butonul plus, apoi pe Surse. Cu un IA plătit, trimiterea conversației anterioare îți poate mări costul.
+Atinge numele unui IA. Cu cheie merge direct la masă, iar fără cheie se deschide mai întâi pagina cheii lui.
 
 # Echipa ta de IA
 ## Nu toate IA-urile sunt la fel
@@ -126,11 +127,12 @@ CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o c
 Cu o cheie, acel IA se poate așeza la masa ta. Îi poți pune întrebări, poți vorbi cu el cu voce tare și îl poți lăsa să scrie și să verifice munca ta împreună cu celelalte. Cheia este a ta. Întrebările tale merg direct la acea companie de IA, iar CollabRater nu adaugă nimic la prețul ei.
 Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă.
 ## Adaugă o cheie
-1. Deschide Setări, apoi Chei.
+1. Deschide Setări, apoi Adaugă cheia.
 2. Găsește IA-ul dorit și apasă pe butonul care îi deschide pagina de chei.
 3. Autentifică-te acolo, creează o cheie nouă și copiaz-o.
 4. Întoarce-te, lipește cheia și apasă pe Testează și salvează.
 CollabRater testează cheia înainte să o salveze. Aplicația arată pașii în limba ta și un link către ghidul companiei, dacă are unul. Multe dintre aceste ghiduri sunt doar în engleză.
+Atinge numele unui IA. Cu cheie merge direct la masă, iar fără cheie se deschide mai întâi pagina cheii lui.
 ## De unde iei fiecare cheie
 Gemini: aistudio.google.com/apikey. Gratuit în afara Europei, Regatului Unit și Elveției.
 GPT-OSS 20B: console.groq.com/keys. Gratuit. Compania este Groq.
@@ -145,14 +147,14 @@ Abonamentele Claude Max, Ultra și Team includ credite pe care le poți folosi a
 1. Într-un browser web, deschide claude.ai, apoi Settings, apoi Billing. La un abonament Team, un proprietar deschide Organization settings, apoi Billing.
 2. La API credits, alege Link organization. Alege organizația ta din Claude Console sau creează una. Mai târziu, doar echipa de asistență Claude o poate schimba.
 3. Deschide platform.claude.com/settings/keys și creează o cheie în aceeași organizație.
-4. În CollabRater, deschide Setări, apoi Chei. Lipește cheia la Claude și apasă pe Testează și salvează.
+4. În CollabRater, deschide Setări, apoi Adaugă cheia. Lipește cheia la Claude și apasă pe Testează și salvează.
 Lasă dezactivată reîncărcarea automată (auto-reload) pe pagina de facturare Claude. Astfel munca se oprește când se termină creditele, în loc să ți se ceară bani. Apoi se folosesc creditele cumpărate de tine. Ce nu folosești nu se reportează.
 ## Folosește creditele abonamentului tău Google AI
 Google AI Pro include 10 dolari pe lună în credite Gemini, iar Ultra include 40 sau 100 de dolari. Aici funcționează cu o cheie Gemini plătită.
 1. Deschide aistudio.google.com cu contul Google personal care plătește abonamentul.
 2. Urmează pașii ca să-ți revendici creditele. De obicei, Google cere un depozit de 5 dolari.
 3. Creează acolo o cheie plătită și setează un plafon lunar de cheltuieli.
-4. În CollabRater, deschide Setări, apoi Chei. Lipește cheia la Gemini și apasă pe Testează și salvează.
+4. În CollabRater, deschide Setări, apoi Adaugă cheia. Lipește cheia la Gemini și apasă pe Testează și salvează.
 Când se termină creditele, Google folosește apoi depozitul tău.
 ## Cheltuiește mai puțin cu propria ta cheie
 Folosește IA-urile gratuite pentru sarcini mici și păstrează un IA plătit pentru partea grea, cum ar fi conducerea grupului. Conversațiile scurte costă mai puțin decât cele lungi, pentru că mesajele anterioare se trimit din nou de fiecare dată.
@@ -285,7 +287,7 @@ Ollama este un program gratuit care rulează IA-uri pe computerul tău. Nimeni n
 1. Instalează Ollama de pe ollama.com pe computerul tău. Computerul are nevoie de circa 16 GB de memorie.
 2. În Ollama, descarcă un IA, de exemplu gpt-oss:20b.
 3. În setările Ollama, permite accesul din rețeaua ta.
-4. În CollabRater, deschide Setări, apoi Chei, și caută Ollama. Scrie adresa computerului tău, de exemplu 192.168.1.20, și apasă pe Testează și salvează.
+4. În CollabRater, deschide Setări, apoi Adaugă cheia, și caută Ollama. Scrie adresa computerului tău, de exemplu 192.168.1.20, și apasă pe Testează și salvează.
 Telefonul și computerul trebuie să fie pe același Wi-Fi. Boții lucrează acolo pe rând, deci sunt mai lenți.
 
 # Discuții private

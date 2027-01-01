@@ -34,11 +34,12 @@
 "haveAccount": "Jag har redan ett konto",
 "helpAdd": [
 "Lägg till en nyckel",
-"1. Öppna Inställningar och sedan Nycklar.",
+"1. Öppna Inställningar och sedan Lägg till nyckel.",
 "2. Leta upp AI:n du vill ha och tryck på knappen som öppnar dess nyckelsida.",
 "3. Logga in där, skapa en ny nyckel och kopiera den.",
 "4. Kom tillbaka, klistra in nyckeln och tryck på Testa och spara.",
-"CollabRater testar nyckeln innan den sparas. Appen visar stegen på ditt språk och en länk till företagets egen guide, om det finns en. Många av de guiderna finns bara på engelska."
+"CollabRater testar nyckeln innan den sparas. Appen visar stegen på ditt språk och en länk till företagets egen guide, om det finns en. Många av de guiderna finns bara på engelska.",
+"Tryck på namnet på en AI. Med en nyckel går den direkt till bordet, och utan öppnas dess nyckelsida först."
 ],
 "helpSafe": [
 "Håll dina nycklar säkra",

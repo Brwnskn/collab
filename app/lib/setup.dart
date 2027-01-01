@@ -176,10 +176,10 @@ class _SetupPageState extends State<SetupPage> {
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Gap(space: 6, [
-          Row(children: [
-            Expanded(child: Text(a.name, style: const TextStyle(fontWeight: FontWeight.bold))),
-            SiteLink(a, key: Key('link-${a.id}')),
-          ]),
+          // There is no table yet, so with a key the link leads on to the first question.
+          AiLink(w, a, key: Key('link-${a.id}'), onTable: () {
+            if (w.settings.place.isNotEmpty) _go(1);
+          }),
           Text(strengths(t, a)),
           Text(keyNote(t, a, free: free), style: soft(context)),
           Align(

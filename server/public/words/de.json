@@ -34,11 +34,12 @@
 "haveAccount": "Ich habe schon ein Konto",
 "helpAdd": [
 "Einen Schlüssel hinzufügen",
-"1. Öffne die Einstellungen und dann „Deine Schlüssel“.",
+"1. Öffne die Einstellungen und dann „Schlüssel hinzufügen“.",
 "2. Such die gewünschte KI und tippe auf die Taste, die ihre Schlüsselseite öffnet.",
 "3. Melde dich dort an, erstelle einen neuen Schlüssel und kopiere ihn.",
 "4. Komm zurück, füge den Schlüssel ein und tippe auf „Testen und speichern“.",
-"CollabRater testet den Schlüssel, bevor es ihn speichert. Die App zeigt dir die Schritte in deiner Sprache und einen Link zur Anleitung des Unternehmens, wenn es eine gibt. Viele dieser Anleitungen gibt es nur auf Englisch."
+"CollabRater testet den Schlüssel, bevor es ihn speichert. Die App zeigt dir die Schritte in deiner Sprache und einen Link zur Anleitung des Unternehmens, wenn es eine gibt. Viele dieser Anleitungen gibt es nur auf Englisch.",
+"Tippe auf den Namen einer KI. Mit Schlüssel kommt sie direkt an den Tisch, ohne Schlüssel öffnet sich zuerst ihre Schlüsselseite."
 ],
 "helpSafe": [
 "Deine Schlüssel schützen",

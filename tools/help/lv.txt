@@ -81,6 +81,7 @@ Zem tiem ir MI boti, kā arī Aizstāt un Krāsa.
 ## Kas notiek, kad aizstāj MI?
 Atver izvēlni, pieskaries MI vārdam, pieskaries Aizstāt un izvēlies citu MI. Jaunais MI pārņem vietu un uzdevumu. Tev nav jāsāk no sākuma. Saruna parāda, kurš aizgāja un kurš pievienojās, un viss, ko rakstīja vecais MI, paliek savā vietā un savā krāsā.
 Jaunais MI saņem iepriekšējo grupas sarunu, cik vien spēj uzņemt. Ja saruna ir pārāk gara, viena rinda tev pasaka, ka tas saņēma tikai pēdējo daļu. Visa saruna vienmēr paliek tavā ierīcē. Jaunais MI uzzina iepriekš pievienoto failu nosaukumus, bet ne to, kas tajos ir. Lai kādu nosūtītu, pieskaries pluszīmes pogai un tad Avoti. Maksas MI gadījumā iepriekšējās sarunas nosūtīšana var palielināt tavas izmaksas.
+Pieskaries MI nosaukumam. Ar atslēgu tas nonāk uzreiz pie galda, bet bez tās vispirms atveras tā atslēgas lapa.
 
 # Tava MI komanda
 ## Ne visi MI ir vienādi
@@ -126,11 +127,12 @@ CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods,
 Ar atslēgu šis MI var sēsties pie tava galda. Tu vari tam uzdot jautājumus, runāt ar to balsī un ļaut tam kopā ar pārējiem rakstīt un pārbaudīt tavu darbu. Atslēga pieder tev. Tavi jautājumi nonāk tieši pie šī MI uzņēmuma, un CollabRater cenai neko nepieskaita.
 Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles.
 ## Pievieno atslēgu
-1. Atver Iestatījumi un tad Atslēgas.
+1. Atver Iestatījumi un tad Pievienot atslēgu.
 2. Atrodi vajadzīgo MI un pieskaries pogai, kas atver tā atslēgu lapu.
 3. Piesakies tur, izveido jaunu atslēgu un nokopē to.
 4. Atgriezies, ielīmē atslēgu un pieskaries Izmēģināt un saglabāt.
 CollabRater izmēģina atslēgu, pirms to saglabā. Lietotne rāda soļus tavā valodā un saiti uz uzņēmuma ceļvedi, ja tāds ir. Daudzi no šiem ceļvežiem ir tikai angļu valodā.
+Pieskaries MI nosaukumam. Ar atslēgu tas nonāk uzreiz pie galda, bet bez tās vispirms atveras tā atslēgas lapa.
 ## Kur dabūt katru atslēgu
 Gemini: aistudio.google.com/apikey. Bez maksas ārpus Eiropas, Apvienotās Karalistes un Šveices.
 GPT-OSS 20B: console.groq.com/keys. Bez maksas. Uzņēmums ir Groq.
@@ -145,14 +147,14 @@ Claude Max, Ultra un Team plāni ietver kredītu, ko vari izmantot šeit: 100 do
 1. Tīmekļa pārlūkā atver claude.ai, tad Settings un Billing. Team plānā īpašnieks atver Organization settings un tad Billing.
 2. Sadaļā API credits izvēlies Link organization. Izvēlies savu Claude Console organizāciju vai izveido to. Vēlāk to var mainīt tikai Claude atbalsta komanda.
 3. Atver platform.claude.com/settings/keys un izveido atslēgu tajā pašā organizācijā.
-4. CollabRater lietotnē atver Iestatījumi un tad Atslēgas. Ielīmē atslēgu zem Claude un pieskaries Izmēģināt un saglabāt.
+4. CollabRater lietotnē atver Iestatījumi un tad Pievienot atslēgu. Ielīmē atslēgu zem Claude un pieskaries Izmēģināt un saglabāt.
 Claude norēķinu lapā automātisko papildināšanu (auto-reload) atstāj izslēgtu. Tad darbs apstājas, kad kredīts beidzas, un no tevis neko neiekasē. Pēc tam tiek izmantots atsevišķi pirktais kredīts. Neizmantotais netiek pārnests.
 ## Izmanto sava Google AI plāna kredītu
 Google AI Pro ietver 10 dolārus mēnesī Gemini kredītā, bet Ultra ietver 40 vai 100 dolārus. Šeit tas darbojas ar Gemini maksas atslēgu.
 1. Atver aistudio.google.com ar personīgo Google kontu, kas maksā par plānu.
 2. Izpildi soļus, lai saņemtu kredītu. Parasti Google prasa 5 dolāru iemaksu.
 3. Izveido tur maksas atslēgu un nosaki mēneša tēriņu griestus.
-4. CollabRater lietotnē atver Iestatījumi un tad Atslēgas. Ielīmē atslēgu zem Gemini un pieskaries Izmēģināt un saglabāt.
+4. CollabRater lietotnē atver Iestatījumi un tad Pievienot atslēgu. Ielīmē atslēgu zem Gemini un pieskaries Izmēģināt un saglabāt.
 Kad kredīts beidzas, Google tālāk izmanto tavu iemaksu.
 ## Tērē mazāk ar savu atslēgu
 Maziem uzdevumiem izmanto bezmaksas MI, bet maksas MI pataupi grūtajai daļai, piemēram, grupas vadīšanai. Īsi čati maksā mazāk nekā gari, jo iepriekšējās ziņas katru reizi tiek sūtītas vēlreiz.
@@ -285,7 +287,7 @@ Ollama ir bezmaksas programma, kas darbina MI tavā paša datorā. Neviens par t
 1. Instalē datorā Ollama no ollama.com. Datoram vajag apmēram 16 GB atmiņas.
 2. Programmā Ollama lejupielādē MI, piemēram, gpt-oss:20b.
 3. Ollama iestatījumos atļauj piekļuvi no sava tīkla.
-4. CollabRater lietotnē atver Iestatījumi, tad Atslēgas, un atrodi Ollama. Ievadi sava datora adresi, piemēram, 192.168.1.20, un pieskaries Izmēģināt un saglabāt.
+4. CollabRater lietotnē atver Iestatījumi, tad Pievienot atslēgu, un atrodi Ollama. Ievadi sava datora adresi, piemēram, 192.168.1.20, un pieskaries Izmēģināt un saglabāt.
 Tālrunim un datoram jābūt vienā Wi-Fi tīklā. Boti tur strādā pa vienam, tāpēc ir lēnāki.
 
 # Privātas sarunas

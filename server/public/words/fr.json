@@ -34,11 +34,12 @@
 "haveAccount": "J’ai déjà un compte",
 "helpAdd": [
 "Ajouter une clé",
-"1. Ouvre Réglages, puis Clés.",
+"1. Ouvre Réglages, puis Ajouter une clé.",
 "2. Trouve l’IA voulue et touche le bouton qui ouvre sa page des clés.",
 "3. Connecte-toi là-bas, crée une nouvelle clé et copie-la.",
 "4. Reviens, colle la clé et touche Tester et enregistrer.",
-"CollabRater teste la clé avant de l’enregistrer. L’application montre les étapes dans ta langue, et un lien vers le guide de l’entreprise s’il existe. Beaucoup de ces guides sont seulement en anglais."
+"CollabRater teste la clé avant de l’enregistrer. L’application montre les étapes dans ta langue, et un lien vers le guide de l’entreprise s’il existe. Beaucoup de ces guides sont seulement en anglais.",
+"Touche le nom d’une IA. Avec une clé, elle va directement à la table. Sans clé, sa page de clé s’ouvre d’abord."
 ],
 "helpSafe": [
 "Protéger tes clés",

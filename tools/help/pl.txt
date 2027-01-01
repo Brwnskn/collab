@@ -81,6 +81,7 @@ Pod nimi są boty tej AI oraz Zamień i Kolor.
 ## Co się dzieje, gdy zamieniasz AI?
 Otwórz menu, dotknij nazwy AI, dotknij Zamień i wybierz inną AI. Nowa AI przejmuje miejsce i zadanie. Nie musisz zaczynać od nowa. Rozmowa pokazuje, kto odszedł i kto dołączył, a wszystko, co napisała poprzednia AI, zostaje na miejscu, w jej kolorze.
 Nowa AI dostaje wcześniejszą rozmowę grupy, tyle, ile zdoła przyjąć. Jeśli rozmowa jest za długa, jedna linijka mówi ci, że AI dostała tylko najnowszą część. Cała rozmowa zawsze zostaje na twoim urządzeniu. Nowa AI poznaje nazwy plików dodanych przez ciebie wcześniej, ale nie ich treść. Aby wysłać plik, dotknij przycisku plus, a potem Źródła. Przy płatnej AI wysłanie wcześniejszej rozmowy może zwiększyć twój koszt.
+Dotknij nazwy AI. Z kluczem trafia od razu do stołu, a bez klucza najpierw otwiera się strona jej klucza.
 
 # Twój zespół AI
 ## Nie wszystkie AI są takie same
@@ -126,11 +127,12 @@ CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łą
 Z kluczem ta AI może usiąść przy twoim stole. Możesz zadawać jej pytania, rozmawiać z nią na głos i pozwolić, by razem z innymi pisała i sprawdzała twoją pracę. Klucz jest twój. Twoje pytania trafiają prosto do tej firmy AI, a CollabRater nic nie dolicza do jej ceny.
 Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła.
 ## Dodawanie klucza
-1. Otwórz Ustawienia, a potem Klucze.
+1. Otwórz Ustawienia, a potem Dodaj klucz.
 2. Znajdź AI, którą chcesz, i dotknij przycisku otwierającego jej stronę kluczy.
 3. Zaloguj się tam, utwórz nowy klucz i skopiuj go.
 4. Wróć, wklej klucz i dotknij Sprawdź i zapisz.
 CollabRater sprawdza klucz, zanim go zapisze. Aplikacja pokazuje kroki w twoim języku oraz link do poradnika firmy, jeśli go ma. Wiele z tych poradników jest tylko po angielsku.
+Dotknij nazwy AI. Z kluczem trafia od razu do stołu, a bez klucza najpierw otwiera się strona jej klucza.
 ## Skąd wziąć każdy klucz
 Gemini: aistudio.google.com/apikey. Za darmo poza Europą, Wielką Brytanią i Szwajcarią.
 GPT-OSS 20B: console.groq.com/keys. Za darmo. Ta firma to Groq.
@@ -145,14 +147,14 @@ Plany Claude Max, Ultra i Team obejmują środki, których możesz tu używać: 
 1. W przeglądarce otwórz claude.ai, potem Settings, a następnie Billing. W planie Team właściciel otwiera Organization settings, a potem Billing.
 2. W części API credits wybierz Link organization. Wybierz swoją organizację w Claude Console albo utwórz nową. Później może ją zmienić tylko pomoc techniczna Claude.
 3. Otwórz platform.claude.com/settings/keys i utwórz klucz w tej samej organizacji.
-4. W CollabRater otwórz Ustawienia, a potem Klucze. Wklej klucz przy Claude i dotknij Sprawdź i zapisz.
+4. W CollabRater otwórz Ustawienia, a potem Dodaj klucz. Wklej klucz przy Claude i dotknij Sprawdź i zapisz.
 Zostaw wyłączone automatyczne doładowanie (auto-reload) na stronie płatności Claude. Wtedy praca zatrzyma się, gdy środki się skończą, zamiast obciążać cię kosztami. Następnie używane są środki kupione przez ciebie. Niewykorzystane środki nie przechodzą na kolejny miesiąc.
 ## Korzystanie ze środków z planu Google AI
 Google AI Pro obejmuje 10 dolarów miesięcznie w środkach Gemini, a Ultra 40 lub 100 dolarów. Działają tutaj z płatnym kluczem Gemini.
 1. Otwórz aistudio.google.com na osobistym koncie Google, które opłaca plan.
 2. Wykonaj kroki, aby odebrać środki. Google zwykle prosi o wpłatę 5 dolarów.
 3. Utwórz tam płatny klucz i ustaw miesięczny limit wydatków.
-4. W CollabRater otwórz Ustawienia, a potem Klucze. Wklej klucz przy Gemini i dotknij Sprawdź i zapisz.
+4. W CollabRater otwórz Ustawienia, a potem Dodaj klucz. Wklej klucz przy Gemini i dotknij Sprawdź i zapisz.
 Gdy środki się skończą, Google używa następnie twojej wpłaty.
 ## Jak wydawać mniej na własnym kluczu
 Do drobnych zadań używaj darmowych AI, a płatną zostaw na to, co trudne, na przykład na prowadzenie grupy. Krótkie czaty kosztują mniej niż długie, bo wcześniejsze wiadomości są za każdym razem wysyłane ponownie.
@@ -285,7 +287,7 @@ Ollama to darmowy program, który uruchamia AI na twoim własnym komputerze. Nik
 1. Zainstaluj Ollamę z ollama.com na swoim komputerze. Komputer potrzebuje około 16 GB pamięci.
 2. W Ollamie pobierz AI, na przykład gpt-oss:20b.
 3. W ustawieniach Ollamy zezwól na dostęp z twojej sieci.
-4. W CollabRater otwórz Ustawienia, potem Klucze i znajdź Ollamę. Wpisz adres swojego komputera, na przykład 192.168.1.20, i dotknij Sprawdź i zapisz.
+4. W CollabRater otwórz Ustawienia, potem Dodaj klucz i znajdź Ollamę. Wpisz adres swojego komputera, na przykład 192.168.1.20, i dotknij Sprawdź i zapisz.
 Telefon i komputer muszą być w tej samej sieci Wi-Fi. Boty pracują tam po kolei, więc są wolniejsze.
 
 # Rozmowy prywatne

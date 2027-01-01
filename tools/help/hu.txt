@@ -81,6 +81,7 @@ Alattuk vannak az MI botjai, valamint a(z) Csere és a(z) Szín.
 ## Mi történik, ha lecserélsz egy MI-t?
 Nyisd meg a menüt, koppints az MI nevére, koppints a Csere gombra, és válassz másik MI-t. Az új MI átveszi a helyet és a feladatot. Nem kell elölről kezdened. A beszélgetés mutatja, ki ment el és ki érkezett, és minden, amit a régi MI írt, a helyén marad, a saját színében.
 Az új MI megkapja a korábbi csoportos beszélgetést, amennyit be tud fogadni belőle. Ha a beszélgetés túl hosszú, egy sor jelzi, hogy csak a legutóbbi részt kapta meg. A teljes beszélgetés mindig az eszközödön marad. Az új MI megtudja a korábban hozzáadott fájlok nevét, de azt nem, hogy mi van bennük. Fájl küldéséhez koppints a plusz gombra, majd a Források pontra. Fizetős MI esetén a korábbi beszélgetés elküldése növelheti a költségedet.
+Koppints egy MI nevére. Kulccsal egyenesen az asztalhoz kerül, kulcs nélkül előbb a kulcsoldala nyílik meg.
 
 # Az MI-csapatod
 ## Nem minden MI egyforma
@@ -126,11 +127,12 @@ A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-
 Kulccsal ez az MI leülhet az asztalodhoz. Kérdezhetsz tőle, beszélgethetsz vele hangosan, és a többiekkel együtt megírhatja és ellenőrizheti a munkádat. A kulcs a tiéd. A kérdéseid egyenesen ahhoz az MI-céghez mennek, és a CollabRater semmit sem tesz rá az árára.
 Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be.
 ## Kulcs hozzáadása
-1. Nyisd meg a Beállítások, majd a Kulcsok részt.
+1. Nyisd meg a Beállítások, majd a Kulcs hozzáadása részt.
 2. Keresd meg a kívánt MI-t, és koppints a gombra, amely megnyitja a kulcsoldalát.
 3. Jelentkezz be ott, hozz létre egy új kulcsot, és másold ki.
 4. Gyere vissza, illeszd be a kulcsot, és koppints a Kipróbálás és mentés gombra.
 A CollabRater kipróbálja a kulcsot, mielőtt elmenti. Az alkalmazás a te nyelveden mutatja a lépéseket, és linket ad a cég saját útmutatójához, ha van ilyen. Sok ilyen útmutató csak angolul érhető el.
+Koppints egy MI nevére. Kulccsal egyenesen az asztalhoz kerül, kulcs nélkül előbb a kulcsoldala nyílik meg.
 ## Hol szerezhetők be a kulcsok
 Gemini: aistudio.google.com/apikey. Európán, az Egyesült Királyságon és Svájcon kívül ingyenes.
 GPT-OSS 20B: console.groq.com/keys. Ingyenes. A cég neve Groq.
@@ -145,14 +147,14 @@ A Claude Max, Ultra és Team csomag olyan keretet tartalmaz, amelyet itt felhasz
 1. Egy webböngészőben nyisd meg a claude.ai oldalt, majd a Settings és a Billing részt. Team csomagnál a tulajdonos az Organization settings, majd a Billing részt nyitja meg.
 2. Az API credits alatt válaszd a Link organization lehetőséget. Válaszd ki a Claude Console-szervezetedet, vagy hozz létre egyet. Később csak a Claude ügyfélszolgálata tudja megváltoztatni.
 3. Nyisd meg a platform.claude.com/settings/keys oldalt, és hozz létre kulcsot ugyanabban a szervezetben.
-4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt. Illeszd be a kulcsot a Claude alá, és koppints a Kipróbálás és mentés gombra.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcs hozzáadása részt. Illeszd be a kulcsot a Claude alá, és koppints a Kipróbálás és mentés gombra.
 Az automatikus feltöltést (auto-reload) hagyd kikapcsolva a Claude számlázási oldalán. Így a munka leáll, amikor a keret elfogy, és nem terhelnek meg. Ezután a külön megvásárolt kereted fogy. Amit nem használsz fel, az nem vihető át.
 ## Használd a Google AI-csomagod keretét
 A Google AI Pro havi 10 dollár Gemini-keretet tartalmaz, az Ultra 40 vagy 100 dollárt. Itt fizetős Gemini-kulccsal működik.
 1. Nyisd meg az aistudio.google.com oldalt azzal a személyes Google-fiókkal, amelyik a csomagot fizeti.
 2. Kövesd a keret igénylésének lépéseit. A Google általában 5 dollár letétet kér.
 3. Hozz létre ott egy fizetős kulcsot, és állíts be havi költési plafont.
-4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt. Illeszd be a kulcsot a Gemini alá, és koppints a Kipróbálás és mentés gombra.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcs hozzáadása részt. Illeszd be a kulcsot a Gemini alá, és koppints a Kipróbálás és mentés gombra.
 Amikor a keret elfogy, a Google utána a letétedet használja.
 ## Költs kevesebbet a saját kulcsoddal
 Kis feladatokra használd az ingyenes MI-ket, a fizetőst pedig tartsd meg a nehéz részre, például a csoport vezetésére. A rövid csevegések kevesebbe kerülnek a hosszúaknál, mert a korábbi üzeneteket minden alkalommal újra elküldjük.
@@ -285,7 +287,7 @@ Az Ollama ingyenes program, amely a saját számítógépeden futtat MI-ket. Sen
 1. Telepítsd az Ollamát az ollama.com oldalról a számítógépedre. A gépnek körülbelül 16 GB memória kell.
 2. Tölts le az Ollamában egy MI-t, például a gpt-oss:20b-t.
 3. Az Ollama beállításaiban engedélyezd a hozzáférést a saját hálózatodról.
-4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcsok részt, és keresd meg az Ollamát. Írd be a számítógéped címét, például 192.168.1.20, és koppints a Kipróbálás és mentés gombra.
+4. A CollabRaterben nyisd meg a Beállítások, majd a Kulcs hozzáadása részt, és keresd meg az Ollamát. Írd be a számítógéped címét, például 192.168.1.20, és koppints a Kipróbálás és mentés gombra.
 A telefonnak és a számítógépnek ugyanazon a Wi-Fi-hálózaton kell lennie. Ott a botok egyesével dolgoznak, ezért lassabbak.
 
 # Privát beszélgetések

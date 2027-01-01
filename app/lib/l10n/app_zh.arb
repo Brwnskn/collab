@@ -704,6 +704,5 @@
   "endedSave": "将我的作品保存为文件",
   "tooSmall": "CollabRater 至少需要 3 GB 内存和 2 核处理器。这台设备达不到要求。",
   "keyGuide": "如何获取密钥：{company} 的指南",
-  "passKeys": "访问密钥",
-  "moreInfo": "More information"
+  "passKeys": "访问密钥"
 }

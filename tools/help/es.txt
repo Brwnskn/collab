@@ -81,6 +81,7 @@ Debajo están los bots de la IA, y Sustituir y Color.
 ## ¿Qué pasa cuando sustituyes una IA?
 Abre el menú, toca el nombre de la IA, toca Sustituir y elige otra IA. La nueva IA ocupa el lugar y la tarea. No tienes que empezar de nuevo. La conversación muestra quién se fue y quién llegó, y todo lo que escribió la IA anterior se queda donde estaba, con su propio color.
 La IA nueva recibe la conversación anterior del grupo, hasta donde le quepa. Si la conversación es demasiado larga, una línea te avisa de que solo recibió la parte más reciente. La conversación completa siempre se queda en tu dispositivo. A la IA nueva se le dicen los nombres de los archivos que añadiste antes, pero no lo que contienen. Para enviar uno, toca el botón más y luego Fuentes. Con una IA de pago, enviar la conversación anterior puede aumentar tu gasto.
+Toca el nombre de una IA. Con clave va directamente a la mesa, y sin clave se abre primero su página de clave.
 
 # Tu equipo de IA
 ## No todas las IA son iguales
@@ -126,11 +127,12 @@ CollabRater no puede funcionar sin una clave. Una clave es un código largo de u
 Con una clave, esa IA puede sentarse a tu mesa. Puedes hacerle preguntas, hablar con ella en voz alta y dejar que escriba y revise tu trabajo con las demás. La clave es tuya. Tus preguntas van directamente a esa empresa de IA, y CollabRater no añade nada a su precio.
 Creas una clave una sola vez por empresa, no por cada pregunta. Se guarda bloqueada en tu dispositivo y nunca llega a CollabRater. Si quieres dejarlo, borra la clave en el sitio web de la empresa. Entonces deja de funcionar en todas partes. No es la «passkey» que usan los teléfonos para entrar sin contraseña.
 ## Añadir una clave
-1. Abre Ajustes y luego Claves.
+1. Abre Ajustes y luego Añadir clave.
 2. Busca la IA que quieres y toca el botón que abre su página de claves.
 3. Inicia sesión allí, crea una clave nueva y cópiala.
 4. Vuelve, pega la clave y toca Probar y guardar.
 CollabRater prueba la clave antes de guardarla. La app muestra los pasos en tu idioma y un enlace a la guía de la empresa, si la tiene. Muchas de esas guías están solo en inglés.
+Toca el nombre de una IA. Con clave va directamente a la mesa, y sin clave se abre primero su página de clave.
 ## Dónde conseguir cada clave
 Gemini: aistudio.google.com/apikey. Gratis fuera de Europa, el Reino Unido y Suiza.
 GPT-OSS 20B: console.groq.com/keys. Gratis. La empresa es Groq.
@@ -145,14 +147,14 @@ Los planes Max, Ultra y Team de Claude incluyen créditos que puedes usar aquí:
 1. En un navegador web, abre claude.ai, luego Settings y luego Billing. En un plan Team, un propietario abre Organization settings y luego Billing.
 2. En API credits, elige Link organization. Elige tu organización de Claude Console o crea una. Después solo el equipo de soporte de Claude puede cambiarla.
 3. Abre platform.claude.com/settings/keys y crea una clave en esa misma organización.
-4. En CollabRater, abre Ajustes y luego Claves. Pega la clave en Claude y toca Probar y guardar.
+4. En CollabRater, abre Ajustes y luego Añadir clave. Pega la clave en Claude y toca Probar y guardar.
 Deja desactivada la recarga automática (auto-reload) en la página de facturación de Claude. Así el trabajo se detiene cuando se acaban los créditos, en lugar de cobrarte. Después se usan los créditos que hayas comprado tú. Lo que no uses no se acumula.
 ## Usar los créditos de tu plan de Google AI
 Google AI Pro incluye 10 dólares al mes en créditos de Gemini, y Ultra incluye 40 o 100. Aquí funcionan con una clave de pago de Gemini.
 1. Abre aistudio.google.com con la cuenta personal de Google que paga el plan.
 2. Sigue los pasos para reclamar tus créditos. Google suele pedir un depósito de 5 dólares.
 3. Crea allí una clave de pago y fija un tope de gasto mensual.
-4. En CollabRater, abre Ajustes y luego Claves. Pega la clave en Gemini y toca Probar y guardar.
+4. En CollabRater, abre Ajustes y luego Añadir clave. Pega la clave en Gemini y toca Probar y guardar.
 Cuando se acaban los créditos, Google usa después tu depósito.
 ## Gastar menos con tu propia clave
 Usa las IA gratis para las tareas pequeñas y reserva una IA de pago para lo difícil, como dirigir el grupo. Los chats cortos cuestan menos que los largos, porque los mensajes anteriores se envían de nuevo cada vez.
@@ -285,7 +287,7 @@ Ollama es un programa gratis que ejecuta IA en tu propio ordenador. Nadie te cob
 1. Instala Ollama desde ollama.com en tu ordenador. El ordenador necesita unos 16 GB de memoria.
 2. En Ollama, descarga una IA como gpt-oss:20b.
 3. En los ajustes de Ollama, permite el acceso desde tu red.
-4. En CollabRater, abre Ajustes, luego Claves, y busca Ollama. Escribe la dirección de tu ordenador, como 192.168.1.20, y toca Probar y guardar.
+4. En CollabRater, abre Ajustes, luego Añadir clave, y busca Ollama. Escribe la dirección de tu ordenador, como 192.168.1.20, y toca Probar y guardar.
 Tu teléfono y el ordenador deben estar en la misma red wifi. Los bots trabajan allí por turnos, así que son más lentos.
 
 # Conversaciones privadas

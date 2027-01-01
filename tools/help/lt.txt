@@ -81,6 +81,7 @@ Po jais yra DI botai, taip pat „Pakeisti“ ir „Spalva“.
 ## Kas nutinka, kai pakeiti DI?
 Atidaryk meniu, paliesk DI vardą, paliesk Pakeisti ir pasirink kitą DI. Naujasis DI perima vietą ir užduotį. Nereikia pradėti iš naujo. Pokalbis rodo, kas išėjo ir kas atėjo, o viskas, ką parašė senasis DI, lieka savo vietoje ir savo spalvos.
 Naujasis DI gauna ankstesnį grupės pokalbį, kiek tik gali priimti. Jei pokalbis per ilgas, viena eilutė tau pasako, kad jis gavo tik naujausią dalį. Visas pokalbis visada lieka tavo įrenginyje. Naujasis DI sužino anksčiau pridėtų failų pavadinimus, bet ne jų turinį. Kad kurį nors nusiųstum, paliesk pliuso mygtuką, tada Šaltiniai. Naudojant mokamą DI, ankstesnio pokalbio siuntimas gali padidinti tavo išlaidas.
+Paliesk DI pavadinimą. Su raktu jis iškart atsiduria prie stalo, o be rakto pirmiausia atsidaro jo rakto puslapis.
 
 # Tavo DI komanda
 ## Ne visi DI yra vienodi
@@ -126,11 +127,12 @@ CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungia
 Su raktu šis DI gali atsisėsti prie tavo stalo. Gali jo klausti, kalbėtis su juo balsu ir leisti jam kartu su kitais rašyti bei tikrinti tavo darbą. Raktas yra tavo. Tavo klausimai keliauja tiesiai į tą DI įmonę, o CollabRater prie kainos nieko neprideda.
 Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio.
 ## Pridėk raktą
-1. Atidaryk Nustatymai, tada Raktai.
+1. Atidaryk Nustatymai, tada Pridėti raktą.
 2. Susirask norimą DI ir paliesk mygtuką, kuris atidaro jo raktų puslapį.
 3. Ten prisijunk, sukurk naują raktą ir jį nukopijuok.
 4. Grįžk, įklijuok raktą ir paliesk Išbandyti ir išsaugoti.
 CollabRater išbando raktą prieš jį išsaugant. Programa rodo veiksmus tavo kalba ir nuorodą į pačios įmonės vadovą, jei jis yra. Daugelis tokių vadovų yra tik anglų kalba.
+Paliesk DI pavadinimą. Su raktu jis iškart atsiduria prie stalo, o be rakto pirmiausia atsidaro jo rakto puslapis.
 ## Kur gauti kiekvieną raktą
 Gemini: aistudio.google.com/apikey. Nemokamai už Europos, Jungtinės Karalystės ir Šveicarijos ribų.
 GPT-OSS 20B: console.groq.com/keys. Nemokamai. Įmonė yra „Groq“.
@@ -145,14 +147,14 @@ Visi kiti DI: paliesk juos sąraše Pasirink savo DI. Mygtukas ten atveria jų r
 1. Žiniatinklio naršyklėje atidaryk claude.ai, tada Settings ir Billing. Turint „Team“ planą, savininkas atidaro Organization settings, tada Billing.
 2. Ties API credits pasirink Link organization. Pasirink savo „Claude Console“ organizaciją arba ją sukurk. Vėliau ją pakeisti gali tik „Claude“ pagalbos komanda.
 3. Atidaryk platform.claude.com/settings/keys ir sukurk raktą toje pačioje organizacijoje.
-4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai. Įklijuok raktą ties „Claude“ ir paliesk Išbandyti ir išsaugoti.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Pridėti raktą. Įklijuok raktą ties „Claude“ ir paliesk Išbandyti ir išsaugoti.
 „Claude“ atsiskaitymo puslapyje automatinį papildymą (auto-reload) palik išjungtą. Tada, kai kreditai baigsis, darbas sustos, o ne iš tavęs bus imamas mokestis. Toliau naudojami atskirai nusipirkti kreditai. Nepanaudota dalis nepersikelia.
 ## Naudok savo „Google AI“ plano kreditus
 „Google AI Pro“ apima 10 dolerių per mėnesį „Gemini“ kreditų, o „Ultra“ apima 40 arba 100 dolerių. Čia jie veikia su mokamu „Gemini“ raktu.
 1. Atidaryk aistudio.google.com su asmenine „Google“ paskyra, kuri moka už planą.
 2. Atlik žingsnius kreditams atsiimti. Paprastai „Google“ prašo 5 dolerių užstato.
 3. Sukurk ten mokamą raktą ir nustatyk mėnesio išlaidų lubas.
-4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai. Įklijuok raktą ties „Gemini“ ir paliesk Išbandyti ir išsaugoti.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Pridėti raktą. Įklijuok raktą ties „Gemini“ ir paliesk Išbandyti ir išsaugoti.
 Kai kreditai baigiasi, „Google“ toliau naudoja tavo užstatą.
 ## Išleisk mažiau su savo raktu
 Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, vadovauti grupei. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
@@ -285,7 +287,7 @@ Kad išleistum mažiau, vadovu paskirk stiprų DI, o botams duok nemokamą rakt�
 1. Iš ollama.com įdiek „Ollama“ savo kompiuteryje. Kompiuteriui reikia apie 16 GB atminties.
 2. Programoje „Ollama“ atsisiųsk DI, pavyzdžiui, gpt-oss:20b.
 3. „Ollama“ nustatymuose leisk prieigą iš savo tinklo.
-4. CollabRater programėlėje atidaryk Nustatymai, tada Raktai, ir susirask „Ollama“. Įvesk savo kompiuterio adresą, pavyzdžiui, 192.168.1.20, ir paliesk Išbandyti ir išsaugoti.
+4. CollabRater programėlėje atidaryk Nustatymai, tada Pridėti raktą, ir susirask „Ollama“. Įvesk savo kompiuterio adresą, pavyzdžiui, 192.168.1.20, ir paliesk Išbandyti ir išsaugoti.
 Telefonas ir kompiuteris turi būti tame pačiame „Wi-Fi“ tinkle. Ten botai dirba po vieną, todėl yra lėtesni.
 
 # Privatūs pokalbiai
