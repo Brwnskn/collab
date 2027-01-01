@@ -702,5 +702,5 @@
   "endedOne": "Ši bandomoji kopija nebeveikia. Joje nebegali nieko išsaugoti.",
   "endedTwo": "Savo darbą gali paversti failais, kuriuos galėsi naudoti, pavyzdžiui, „Word“ failais.",
   "endedSave": "Išsaugoti mano darbą kaip failus",
-  "tooSmall": "„CollabRater“ reikia bent 3 GB atminties. Šiame įrenginyje jos mažiau."
+  "tooSmall": "„CollabRater“ reikia bent 3 GB atminties ir procesoriaus su bent 2 branduoliais. Šiame įrenginyje jų mažiau."
 }

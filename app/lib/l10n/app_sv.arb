@@ -702,5 +702,5 @@
   "endedOne": "Den här testkopian fungerar inte längre. Du kan inte spara något i den längre.",
   "endedTwo": "Du kan göra om ditt arbete till filer som du kan använda, till exempel Word-filer.",
   "endedSave": "Spara mitt arbete som filer",
-  "tooSmall": "CollabRater behöver minst 3 GB minne. Den här enheten har mindre."
+  "tooSmall": "CollabRater behöver minst 3 GB minne och en processor med minst 2 kärnor. Den här enheten har mindre."
 }

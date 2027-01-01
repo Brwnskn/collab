@@ -1,6 +1,6 @@
 import 'dart:ffi';
 import 'dart:io';
-import 'dart:math' show max, min;
+import 'dart:math' show min;
 
 import 'package:ffi/ffi.dart';
 import 'package:flutter/services.dart' show MethodChannel;
@@ -19,13 +19,13 @@ class TableSize {
 
   static const least = 3, mostOnAndroid = 4, usual = 8;
 
-  bool get canRun => (gigabytes ?? least) >= least;
+  /// One AI for each gigabyte, and no more than two for each core of the processor.
+  int get _fits => min(gigabytes ?? usual, processors * 2);
 
-  /// One AI for each gigabyte, and no more than two for each processor.
-  int get seats {
-    final fits = max(least, min(gigabytes ?? usual, processors * 2));
-    return android && !chromebook ? min(fits, mostOnAndroid) : fits;
-  }
+  bool get canRun => _fits >= least;
+
+  /// Where the app can't run at all there is no table, so nobody sees this number there.
+  int get seats => android && !chromebook ? min(_fits, mostOnAndroid) : _fits;
 
   /// Nothing of this leaves the device.
   static Future<TableSize> read() async {

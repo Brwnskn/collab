@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-150 failures:
+152 failures:
 - 29 PROVEN for exactly these files: every test named passed now.
 - 61 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 34 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 36 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 23 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
 Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files 55f1ab90c81aeaf6.
-App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 3f0f9656ab5f8b37, so the app has changed since.
+App tests: 330 passed, 77 skipped, 0 failed. 207 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53068214290, version 02e9caa, app files 11c2989cf9e01e1f. The app files here are 2aa3f1484bb257cf, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1253,3 +1253,19 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
 - **Files:** tools/android_check.sh, .github/workflows/android-test-copy.yml
 - **Test results:** none.
 - **Still needed:** The next Android build.
+
+## F151: NOT PROVEN
+- **How to see it:** Open the app on a device with one processor core.
+- **Cause:** The rule was only tried with 4 and more cores.
+- **Files:** app/lib/table_size.dart
+- **Test results:**
+  - “LIST-28 the device decides how many AIs fit at the table, and the plan does not” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F152: NOT PROVEN
+- **How to see it:** Open old work with a key for Bielik in it.
+- **Cause:** Nobody thought of keys that were already saved.
+- **Files:** app/lib/workspace.dart, app/lib/ai.dart
+- **Test results:**
+  - “a key and a seat of an AI that was taken out do not come back with old work” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.

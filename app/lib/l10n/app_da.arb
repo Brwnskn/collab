@@ -702,5 +702,5 @@
   "endedOne": "Denne testkopi virker ikke længere. Du kan ikke gemme noget i den mere.",
   "endedTwo": "Du kan lave dit arbejde om til filer, du kan bruge, for eksempel Word-filer.",
   "endedSave": "Gem mit arbejde som filer",
-  "tooSmall": "CollabRater kræver mindst 3 GB hukommelse. Denne enhed har mindre."
+  "tooSmall": "CollabRater kræver mindst 3 GB hukommelse og en processor med mindst 2 kerner. Denne enhed har mindre."
 }

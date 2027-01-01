@@ -714,4 +714,4 @@
 723|Bu test kopyası artık çalışmıyor. İçine artık hiçbir şey kaydedemezsin.
 724|Çalışmanı kullanabileceğin dosyalara, örneğin Word dosyalarına dönüştürebilirsin.
 725|Çalışmamı dosya olarak kaydet
-726|CollabRater en az 3 GB bellek ister. Bu cihazda daha az var.
+726|CollabRater en az 3 GB bellek ve en az 2 çekirdekli bir işlemci ister. Bu cihazda daha az var.

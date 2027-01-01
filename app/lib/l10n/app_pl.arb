@@ -702,5 +702,5 @@
   "endedOne": "Ta kopia testowa już nie działa. Nie możesz w niej już nic zapisać.",
   "endedTwo": "Możesz zamienić swoją pracę na pliki, których możesz używać, na przykład pliki Word.",
   "endedSave": "Zapisz moją pracę jako pliki",
-  "tooSmall": "CollabRater potrzebuje co najmniej 3 GB pamięci. To urządzenie ma mniej."
+  "tooSmall": "CollabRater potrzebuje co najmniej 3 GB pamięci i procesora z co najmniej 2 rdzeniami. To urządzenie ma mniej."
 }

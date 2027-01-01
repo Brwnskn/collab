@@ -244,7 +244,7 @@ class Workspace extends ChangeNotifier {
     vocabulary = ((d['vocabulary'] as List?) ?? []).cast<String>();
     _keys = ((d['keys'] as Map?) ?? {}).cast<String, String>();
     // Qwen's key came from Alibaba before Dec 29, 2026. It must never travel to Groq.
-    _keys.removeWhere((ai, key) => ai == 'qwen' && !key.startsWith('gsk_'));
+    _keys.removeWhere((ai, key) => ai == 'qwen' && !key.startsWith('gsk_') || takenOut.containsKey(ai));
     _lockedKeys = d['lockedKeys'] as String?;
     _backupPassword = d['backupPassword'] as String?;
     _mail = d['mail'] == null ? null : MailAccount.fromJson((d['mail'] as Map).cast());
@@ -493,6 +493,7 @@ class Workspace extends ChangeNotifier {
 
   /// True while it stays off the list. After 30 days it may show itself again, in case the company has brought it back.
   bool isGone(String ai) {
+    if (takenOut.containsKey(ai)) return true;
     if (!settings.gone.contains(ai)) return false;
     final since = DateTime.tryParse(settings.goneAt[ai] ?? '');
     return since == null || _clock().difference(since) < const Duration(days: 30);
@@ -563,7 +564,7 @@ class Workspace extends ChangeNotifier {
 
   Future<bool> unlockKeys(String password) async {
     try {
-      _keys = ((await Vault.openWithPassword(_lockedKeys!, password)) as Map).cast<String, String>();
+      _keys = ((await Vault.openWithPassword(_lockedKeys!, password)) as Map).cast<String, String>()..removeWhere((ai, _) => takenOut.containsKey(ai));
       _password = password;
       notifyListeners();
       return true;
@@ -676,6 +677,13 @@ class Workspace extends ChangeNotifier {
   /// A chat from a larger device may have more AIs than fit here. Those without a key leave first, then the last ones. The one that leads stays.
   /// Everything they said stays in the chat, and the chat says who left.
   void _fitTable(Chat c) {
+    for (final s in [...c.seats]) {
+      if (!takenOut.containsKey(s.ai)) continue;
+      c.seats.remove(s);
+      _note(c, s.ai, 'left');
+    }
+    if (c.seats.isEmpty) c.seats.add(Seat(_firstAi));
+    if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
     while (c.seats.length > seatLimit) {
       var out = c.seats.lastIndexWhere((s) => s.ai != c.lead && !usable(s.ai));
       if (out < 0) out = c.seats.lastIndexWhere((s) => s.ai != c.lead);

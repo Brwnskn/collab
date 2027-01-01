@@ -14,7 +14,7 @@ voices_back() { find "$aside" -type f -exec mv {} "$voice/" \; ; }
 try() { timeout --kill-after=30s 20m "$@"; }
 # The copy goes to the phone first and is put on from there.
 put_on() {
-  adb push "$1" /data/local/tmp/copy.apk
+  timeout --kill-after=30s 15m adb push "$1" /data/local/tmp/copy.apk
   timeout --kill-after=30s 15m adb shell pm install -r /data/local/tmp/copy.apk | tee /tmp/put-on.txt
   grep -q '^Success' /tmp/put-on.txt
   adb shell rm /data/local/tmp/copy.apk

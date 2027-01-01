@@ -718,4 +718,4 @@
 723|Tato testovací kopie už nefunguje. Už v ní nemůžeš nic uložit.
 724|Svou práci můžeš převést na soubory, které použiješ jinde, například na soubory Wordu.
 725|Uložit mou práci jako soubory
-726|CollabRater potřebuje aspoň 3 GB paměti. Toto zařízení má méně.
+726|CollabRater potřebuje aspoň 3 GB paměti a procesor aspoň se 2 jádry. Toto zařízení má méně.

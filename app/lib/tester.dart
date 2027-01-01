@@ -87,6 +87,20 @@ class TesterLock extends ChangeNotifier {
     }
   }
 
+  /// Before the first question after the app was opened, the company's own address is asked for the time. Nothing is sent with it: no key, no question.
+  /// So a copy that was put on again with the clock turned back sends nothing to an AI before it knows what day it is.
+  Future<void>? _first;
+  Future<void> _tellTime(Uri to, http.Client by) => _first ??= () async {
+        await null; // So that a failure below is never written down before this is.
+        try {
+          final answer = await by.head(Uri(scheme: 'https', host: to.host, path: '/')).timeout(const Duration(seconds: 10));
+          heard(answer.headers['date'], host: to.host);
+        } catch (_) {
+          // No connection. The question itself will find that out.
+        }
+        if (_real == null) _first = null; // Nobody has said the time yet, so the next question asks again.
+      }();
+
   /// What everything that goes to an AI goes through in a test copy.
   http.Client client([http.Client? inner]) => _TesterClient(this, inner ?? http.Client());
 
@@ -175,6 +189,10 @@ class _TesterClient extends http.BaseClient {
   @override
   Future<http.StreamedResponse> send(http.BaseRequest request) async {
     if (!_lock.mayAsk) throw const AiProblem('test_ended');
+    if (request.url.scheme == 'https' && !_lock.ownHost(request.url.host)) {
+      await _lock._tellTime(request.url, _inner);
+      if (!_lock.mayAsk) throw const AiProblem('test_ended');
+    }
     final answer = await _inner.send(request);
     // A computer in the same home may have a wrong clock.
     if (request.url.scheme == 'https') _lock.heard(answer.headers['date'], host: request.url.host);

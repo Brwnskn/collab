@@ -718,4 +718,4 @@
 723|Den här testkopian fungerar inte längre. Du kan inte spara något i den längre.
 724|Du kan göra om ditt arbete till filer som du kan använda, till exempel Word-filer.
 725|Spara mitt arbete som filer
-726|CollabRater behöver minst 3 GB minne. Den här enheten har mindre.
+726|CollabRater behöver minst 3 GB minne och en processor med minst 2 kärnor. Den här enheten har mindre.

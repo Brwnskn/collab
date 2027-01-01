@@ -702,5 +702,5 @@
   "endedOne": "Šī izmēģinājuma kopija vairs nedarbojas. Tajā vairs neko nevar saglabāt.",
   "endedTwo": "Savu darbu vari pārvērst failos, kurus vari izmantot, piemēram, Word failos.",
   "endedSave": "Saglabāt manu darbu kā failus",
-  "tooSmall": "CollabRater vajag vismaz 3 GB atmiņas. Šajā ierīcē ir mazāk."
+  "tooSmall": "CollabRater vajag vismaz 3 GB atmiņas un procesoru ar vismaz 2 kodoliem. Šajā ierīcē ir mazāk."
 }

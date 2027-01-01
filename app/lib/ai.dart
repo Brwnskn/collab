@@ -208,7 +208,10 @@ const developerModels = [('Falcon', 'Technology Innovation Institute'), ('Inkuba
 /// Every AI the app has a name and a color for.
 Iterable<AiInfo> get everyAi => allAis.followedBy(fieldAis).followedBy(laterAis);
 
-AiInfo aiById(String id) => everyAi.followedBy(ownAis.map((a) => a.info)).firstWhere((a) => a.id == id, orElse: () => AiInfo(id, id, '', const {Good.general}));
+/// AIs that were in the list once. Old chats still say their names, but nobody can sit at a table with them, also not with a key from before.
+const takenOut = {'jamba': 'Jamba', 'bielik': 'Bielik'};
+
+AiInfo aiById(String id) => everyAi.followedBy(ownAis.map((a) => a.info)).firstWhere((a) => a.id == id, orElse: () => AiInfo(id, takenOut[id] ?? id, '', const {Good.general}));
 
 class AiRequest {
   const AiRequest({

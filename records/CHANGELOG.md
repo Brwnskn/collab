@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- After ChatGPT's third check: a device needs 2 processor cores as well as 3 GB, a test copy asks for the time before its first question, and old keys and seats of Bielik and Jamba are dropped. Help and the message say the first in 33 languages. NOT run yet.
 - Bielik is out of the list, as Carl decided. NOT run yet.
 - After ChatGPT's second check: a test copy that has ended stays shut when the app is closed and opened with the clock turned back, and no fallback brings back an AI that is gone. NOT run yet.
 - The Android build stood still while the first pretend phone put the app on. The tests on the phone get a smaller app again, and the finished copy is put on in another way. Every test stays. NOT run yet.

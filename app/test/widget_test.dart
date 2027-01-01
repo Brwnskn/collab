@@ -1350,9 +1350,10 @@ void main() {
 
     test('a test copy that has ended lets nothing out to an AI, to the second, and hears the time from the internet', () async {
       var now = DateTime(2027, 3, 1, 23, 59, 59);
-      var date = HttpDate.format(DateTime(2027, 1, 5)), asked = 0;
+      var date = HttpDate.format(DateTime(2027, 1, 5)), asked = 0, heads = 0;
       http.Client inner() => MockClient((r) async {
-            asked++;
+            r.method == 'HEAD' ? heads++ : asked++;
+            if (r.method == 'HEAD') expect((r.url.path, r.headers.containsKey('authorization'), r.body), ('/', false, ''), reason: 'nothing goes with it');
             return http.Response('ok', 200, headers: {'date': date});
           });
       var store = MemoryStore();
@@ -1369,13 +1370,13 @@ void main() {
       now = DateTime(2027, 3, 2);
       // No check in between: the question itself finds out.
       await expectLater(one.client(inner()).get(ai), ended);
-      expect((asked, one.step), (1, TesterStep.ended), reason: 'nothing went out');
+      expect((asked, heads, one.step), (1, 1, TesterStep.ended), reason: 'nothing went out');
       // Closed, the clock turned back, and opened again: it stays shut.
       await pumpEventQueue();
       now = DateTime(2027, 1, 5);
       expect((await lock()).step, TesterStep.ended);
 
-      // Removed, the clock turned back, and put back on: nothing is remembered, but the first answer tells the time.
+      // Removed, the clock turned back, and put back on: nothing is remembered, but the time is asked for before the first question.
       store = MemoryStore();
       date = HttpDate.format(DateTime(2027, 4, 1));
       final two = await lock();
@@ -1383,7 +1384,7 @@ void main() {
       await expectLater(two.client(inner()).get(ai), ended);
       expect(two.step, TesterStep.ended);
       await expectLater(two.client(inner()).get(ai), ended);
-      expect(asked, 2, reason: 'only the one that told the time');
+      expect(asked, 1, reason: 'not one question went out');
 
       // The time from the internet is kept as well.
       await pumpEventQueue();
@@ -2517,8 +2518,10 @@ void main() {
       expect(seats(16, processors: 4), 8, reason: 'and by its processor');
       expect(seats(8, android: true, chromebook: true), 8, reason: 'a Chromebook counts as a computer');
       expect([seats(null), seats(null, android: true)], [8, 4]);
-      bool runs(int? gb) => TableSize(gigabytes: gb, processors: 8).canRun;
+      bool runs(int? gb, [int processors = 8]) => TableSize(gigabytes: gb, processors: processors).canRun;
       expect([runs(2), runs(3), runs(null)], [false, true, true]);
+      expect([runs(8, 1), runs(null, 1), runs(8, 2)], [false, false, true], reason: 'one core only seats two, so the app can\'t run there');
+      expect(seats(8, processors: 2), 4);
       expect([for (final b in [1900000000, 2900000000, 3900000000, 8250000000, 0, null]) TableSize.gigabytesOf(b)], [2, 3, 4, 8, null, null]);
       for (final paid in [false, true]) {
         final w = await workspace();
@@ -2852,6 +2855,25 @@ void main() {
       now = now.add(const Duration(days: 31));
       expect(listed(), contains('sabia'));
       expect({for (final a in everyAi) a.id}, isNot(anyOf(contains('jamba'), contains('bielik'))), reason: 'the company of one has closed it, and Carl took the other out');
+    });
+
+    test('a key and a seat of an AI that was taken out do not come back with old work', () async {
+      final store = MemoryStore(), folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final file = File('${folder.path}/work');
+      await Vault(file, store).save({
+        'chats': [(Chat(title: 'Old', seats: [Seat('bielik'), Seat('grok')], lead: 'bielik')..messages.add(Message(who: 'bielik', name: 'Bielik', text: 'I was here'))).toJson()],
+        'keys': {'bielik': 'k', 'jamba': 'k', 'grok': 'k'},
+        'settings': (Settings()..team = ['bielik', 'grok']).toJson(),
+      });
+      final w = Workspace(Vault(file, store), practice: true, needsKeys: true, practicePause: Duration.zero);
+      addTearDown(w.dispose);
+      await w.open();
+      expect([w.hasKey('bielik'), w.hasKey('jamba'), w.hasKey('grok')], [false, false, true]);
+      final c = w.chats.single;
+      expect((c.seats.map((s) => s.ai).toList(), c.lead), (['grok'], 'grok'));
+      expect((c.messages.first.text, c.messages.last.name, c.messages.last.problem), ('I was here', 'Bielik', 'left'));
+      expect(w.newChat().seats.map((s) => s.ai), isNot(contains('bielik')));
     });
 
     test('an AI without credit says so when its key is added, not at the table', () async {
