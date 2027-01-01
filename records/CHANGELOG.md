@@ -2,6 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Dec 31, 2026. Branch regions
+- The Android build may take 150 minutes in place of 60, because the app with every voice in it is more than three times as large. Every test stays. NOT run yet.
 - Help said that no ChatGPT plan can be used at the table. OpenAI now gives credits with ChatGPT Pro and Business, and a key in the linked organization uses them. Help says how, in 33 languages.
 - The whole table is free: the free plan has as many AIs as the paid one, for 10 hours a week, and $5 a month takes away the limit on time. The device decides how many fit: four at most on an Android phone or tablet, and by memory and processor on a computer or Chromebook, about eight on an ordinary laptop. With less than 3 GB of memory the app says that it can't run. As Carl decided. Help and the tips say so in 33 languages. NOT run yet.
 - The paid plan costs $5 a month in place of $2.50, as Carl decided. India stays $1.50 and South America $1. Nobody is charged yet. NOT run yet.

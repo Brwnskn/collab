@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' show max, min;
 import 'dart:ui' show PlatformDispatcher;
 
 import 'package:crypto/crypto.dart' show sha256;
@@ -406,7 +407,7 @@ class Workspace extends ChangeNotifier {
     final c = current!;
     final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id)) a.id];
     final keep = [for (final s in c.seats) if (hasKey(s.ai)) s];
-    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(_toBegin).toList();
+    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(min(seatLimit, max(_toBegin, keep.length))).toList();
     _fixTeam(c);
     // GPT-OSS can search the web and answers often on a free key, so it takes the first seat at a new table.
     if (c.messages.isEmpty && c.seats.any((s) => s.ai == 'gpt-oss')) c.lead = 'gpt-oss';
@@ -591,6 +592,7 @@ class Workspace extends ChangeNotifier {
   List<String> _defaultTeam() {
     final team = [for (final a in settings.team) if (usable(a) && !isGone(a)) a].take(seatLimit).toList();
     for (final a in builtIn) {
+      if (team.length >= seatLimit) break;
       if (!team.contains(a.id) && settings.team.length > team.length) team.add(a.id);
     }
     return team.isEmpty ? [_firstAi] : team;

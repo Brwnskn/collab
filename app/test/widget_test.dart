@@ -2451,6 +2451,11 @@ void main() {
           if (!c.seats.any((s) => s.ai == a.id)) w.toggleAi(c, a.id);
         }
         expect(c.seats, hasLength(min(4, w.builtIn.length)));
+        // A bigger table from a computer does not come back on a phone.
+        w.settings.team = ['gpt-oss', 'gemini-flash', 'mistral-small'];
+        w.seatLimit = 2;
+        await w.send('hello');
+        expect(w.newChat().seats.length, lessThanOrEqualTo(2));
       }
       expect((await TableSize.read()).seats, greaterThanOrEqualTo(3), reason: 'read from this computer itself');
     });
