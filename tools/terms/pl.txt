@@ -6,7 +6,7 @@ Musisz mieć co najmniej 18 lat, gdziekolwiek mieszkasz. Swój wiek potwierdzasz
 ## Co jest niedozwolone
 Nie wolno używać CollabRater do grożenia komukolwiek ani do planowania lub wyrządzania krzywdy. Nie wolno używać go do treści seksualnych z udziałem osób poniżej 18 lat, do oszustw, do włamywania się gdziekolwiek ani do zakłócania działania usługi. Mroczna lub brutalna fikcja jest dozwolona, ale prawdziwe instrukcje krzywdzenia ludzi nie. Możemy zablokować konto, które łamie te zasady lub wydaje się należeć do osoby poniżej 18 lat. Aplikacja pokazuje, jak poprosić o ponowne sprawdzenie.
 ## Plany i cena
-Darmowy plan pokazuje reklamy i daje 10 godzin aktywnego czasu tygodniowo. Niewykorzystany czas nie przechodzi dalej, a godziny zaczynają się od nowa w poniedziałek. Płatny plan nie ma reklam ani tygodniowego limitu czasu. Pełna cena jest pokazana, zanim zapłacisz. Plan odnawia się co miesiąc, dopóki z niego nie zrezygnujesz.
+Darmowy plan daje 10 godzin aktywnego czasu tygodniowo. Niewykorzystany czas nie przechodzi dalej, a godziny zaczynają się od nowa w poniedziałek. Płatny plan nie ma tygodniowego limitu czasu. Pełna cena jest pokazana, zanim zapłacisz. Plan odnawia się co miesiąc, dopóki z niego nie zrezygnujesz.
 ## Twoje własne klucze i koszt AI
 Klucze pochodzą od firm AI, a nie od nas. Twój klucz to umowa między tobą a tą firmą. Ty wybierasz firmy AI i płacisz im bezpośrednio, według ich cen i zasad. CollabRater nie sprzedaje AI, nie ustala tych cen oraz nie śledzi tych opłat i ich nie pokrywa. Ceny mogą się zmienić w każdej chwili.
 ## Zespoły botów
@@ -47,7 +47,7 @@ Każda firma AI, z której korzystasz, dostaje to, co wysyłasz do jej AI, i sto
 ## Bezpieczeństwo
 Wiadomości są sprawdzane pod kątem gróźb, krzywdy dzieci, zagrożenia życia i oznak, że użytkownik ma mniej niż 18 lat. Gdy zagrożenie jest poważne, może zostać zachowany zapis o jego rodzaju, może go sprawdzić człowiek, a władze mogą zostać powiadomione tam, gdzie prawo tego wymaga lub na to pozwala. Jeśli dowiemy się o materiałach seksualnych z udziałem osób poniżej 18 lat, zgłaszamy je władzom. W Stanach Zjednoczonych robimy to przez CyberTipline organizacji National Center for Missing & Exploited Children.
 ## Głos
-Jeśli mówisz zamiast pisać, twój głos jest zamieniany na tekst. Na Androidzie robi to sam CollabRater na twoim urządzeniu, a dźwięk nigdy go nie opuszcza. Na innych urządzeniach robi to usługa producenta, na przykład Microsoft lub Apple, i może wysłać dźwięk do tej firmy. Gdy CollabRater czyta odpowiedzi własnym głosem, dźwięk powstaje na twoim urządzeniu. Nigdy nie nagrywamy ani nie przechowujemy twojego głosu.
+Jeśli mówisz zamiast pisać, twój głos jest zamieniany na tekst. Na Androidzie i Linuxie robi to sam CollabRater na twoim urządzeniu, a dźwięk nigdy go nie opuszcza. Na innych urządzeniach robi to usługa producenta, na przykład Microsoft lub Apple, i może wysłać dźwięk do tej firmy. Gdy CollabRater czyta odpowiedzi własnym głosem, dźwięk powstaje na twoim urządzeniu. Nigdy nie nagrywamy ani nie przechowujemy twojego głosu.
 ## Rozmowy wideo
 Rozmowa wideo odbywa się w wybranej przez ciebie usłudze, na przykład Google Meet, Microsoft Teams lub Zoom. Tamta firma odbiera rozmowę i stosuje własną politykę prywatności. Rozmowa nigdy nie przechodzi przez B².
 ## Czytaj moje e-maile

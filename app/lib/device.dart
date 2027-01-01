@@ -29,11 +29,15 @@ Future<bool> saveOnPhone(String name, Uint8List bytes) async {
   return await _device.invokeMethod<bool>('save', {'name': name, 'bytes': bytes}) ?? false;
 }
 
-/// Records one thing the user says, on Android, and returns the sound as a wav file, or null if nothing was said. No window opens.
+/// Records one thing the user says, on Android and Linux, and returns the sound as a wav file, or null if nothing was said. No window opens.
 /// It is never written to the device. Throws a [PlatformException] when the microphone is not allowed or not there.
 /// With [over] it listens while an AI speaks, and [whenCutIn] is told the moment the user does too.
 /// It gives null at once on a device without an echo filter.
-Future<Uint8List?> hearHere({bool over = false, bool talk = false}) => _device.invokeMethod<Uint8List>('hear', {'over': over, 'talk': talk});
+/// Not every Linux computer has such a filter, so there the user cuts in with a tap.
+Future<Uint8List?> hearHere({bool over = false, bool talk = false}) async => Platform.isLinux
+    ? (over ? null : await _linuxMicrophone.hear(talk: talk))
+    : await _device.invokeMethod<Uint8List>('hear', {'over': over, 'talk': talk});
+final _linuxMicrophone = LinuxMicrophone();
 
 /// A voice or an ear that Google Play keeps for us: its folder when it is here, or how many MB of it are. Null when it can't be had.
 Future<({String? place, int got, int all})?> packState(String name) async {
@@ -68,6 +72,7 @@ Future<String?> listenHere(String language) => _device.invokeMethod<String>('lis
 
 /// Lets go of the microphone at once.
 Future<void> stopListening() async {
+  if (Platform.isLinux) _linuxMicrophone.stop();
   if (!const {TargetPlatform.android, TargetPlatform.iOS, TargetPlatform.macOS, TargetPlatform.windows}.contains(defaultTargetPlatform)) return;
   try {
     await _device.invokeMethod<void>('stopListening');
@@ -78,6 +83,7 @@ Future<void> stopListening() async {
 
 /// Ends the listening, and still gives back what was said until now.
 Future<void> finishListening() async {
+  if (Platform.isLinux && _linuxMicrophone.finish()) return;
   try {
     await _device.invokeMethod<void>('finishListening');
   } catch (_) {

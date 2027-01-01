@@ -58,8 +58,8 @@
       }
     }
   },
-  "planFree": "Plan: Free. 10 hours a week and 20 messages a day on the built-in AIs, with ads.",
-  "planPaid": "Plan: Paid. No time limit, no 20-message daily cap, no ads.",
+  "planFree": "Plan: Free. 10 hours a week and 20 messages a day on the built-in AIs.",
+  "planPaid": "Plan: Paid. No time limit, no 20-message daily cap.",
   "devices": "Signed-in devices",
   "thisDevice": "This device",
   "signOut": "Sign out",
@@ -103,7 +103,7 @@
   "backupNote": "Choose a password of 8 or more characters. A lost password cannot be recovered. Your AI keys are not in the backup.",
   "bigFile": "Large files cost more on your own key.",
   "blockedTitle": "This account is blocked",
-  "blockedBody": "CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time 50-cent card charge to unblock it. If you are in danger, call your local emergency number.",
+  "blockedBody": "CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time card charge of $2 to unblock it. If you are in danger, call your local emergency number.",
   "unblock": "Unblock my account",
   "cancelNote": "You can cancel at any time in the store you paid through. You keep the paid plan until the month ends.",
   "chat": "Chat",
@@ -234,7 +234,7 @@
   "light": "Light",
   "listen": "Listen",
   "load2": "ChatGPT, Claude, Gemini and Perplexity need your own key.",
-  "load3": "{price} a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.",
+  "load3": "{price} a month: no time limit, no 20-message daily cap. The AIs are separate.",
   "load4": "No key yet? Start with the limited free AIs.",
   "long": "Long",
   "look": "Look",
@@ -533,8 +533,8 @@
       }
     }
   },
-  "unblockNext": "Your email is confirmed. If you are an adult, pay the one-time 50-cent card charge, then come back and tap the button again.",
-  "errNeedsPerson": "This account was blocked by a person, so a person has to look at it.",
+  "unblockNext": "Your email is confirmed. If you are an adult, pay the one-time card charge of $2, then come back and tap the button again.",
+  "errNeedsPerson": "This account was blocked by a person, so a person has to look at it. Paying the $2 does not open it.",
   "errEmailFailed": "The email could not be sent. Try again in a minute.",
   "builtInUsedUp": "The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.",
   "builtInNotOpen": "The limited free AIs aren’t open yet. You can use your own key.",
@@ -1124,7 +1124,7 @@
     }
   },
   "ownCall": "Video call",
-  "ownCallNote": "Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.",
+  "ownCallNote": "Up to 8 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it. With more than 4 people the pictures get smaller, so that every device keeps up.",
   "callInvite": "Send this invitation to the others. It works for 12 hours.",
   "callPaste": "Paste the invitation you got",
   "callHangUp": "Hang up",
@@ -1132,7 +1132,7 @@
   "callFlip": "Other camera",
   "callWaiting": "Nobody else is here yet.",
   "callConnecting": "Connecting…",
-  "callFull": "This call is full. No more than 4 people can join.",
+  "callFull": "This call is full. No more than 8 people can join.",
   "callOver": "This invitation doesn’t work any more. Ask for a new one.",
   "callNoWay": "The devices can’t reach each other. Try another internet connection.",
   "callNoDevice": "CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.",

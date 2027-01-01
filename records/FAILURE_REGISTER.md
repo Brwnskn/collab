@@ -1,5 +1,5 @@
 # Failures and gaps
-Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
+Cause, files and proof for each number: FAILURE_PROOF.md. Status words: FIXED (proof given), NOT REPRODUCED, OPEN, BLOCKED.
 
 | ID | What | Status | Proof or next step |
 | --- | --- | --- | --- |
@@ -73,13 +73,13 @@ Tests, Dec 29, 2026, 02:40: 142 of 142 app tests pass on Linux, 66 of 66 server 
 | F56 | The safety notice says a person may review messages. Nobody can, because they are not kept | OPEN. |
 | F57 | Someone blocked or waiting can't delete their own account | OPEN. |
 | F58 | A changed copy of the app could skip the safety check | OPEN. |
-| F59 | The 50-cent charge that unblocks an account is not connected | OPEN. |
+| F59 | The $2 charge that unblocks an account is not connected | OPEN. Carl made it $2 on Dec 31 (it was 50 cents). During the tests a blocked tester stays blocked. |
 | F60 | Files from earlier messages are not sent again to the AIs later | OPEN. |
 | F61 | Very long chats redraw completely and may get slow | OPEN. |
 | F62 | The versions of the building parts are not pinned, so two builds can differ | OPEN. |
 | F63 | Scheduled items, personal finances and GIFs are missing | OPEN. |
 | F64 | Four of the records ChatGPT's plan asked for were never made: test results, changelog, release checklist, known limitations | FIXED Dec 29, 2026. They are in records/. |
-| F65 | The plan asked for steps to repeat, cause, files and test output for every failure. Most entries here have only a short proof | OPEN. |
+| F65 | The plan asked for steps to repeat, cause, files and test output for every failure. Most entries here have only a short proof | WRITTEN Dec 31, 2026 for all 125: records/FAILURE_PROOF.md. The first checker (Claude's mistake) wrote "run" beside a server test without looking at its result; ChatGPT showed it with a broken test. Now tools/check_proof.py runs the server tests and checks itself, and takes the app's results from the log of the last run, tied to the code that was tested. tools/test_check_proof.py breaks things on purpose: 20 of 20 noticed. ChatGPT's second check found two more: the reader of the log could count a test that never ended as passed, and native files, `pubspec.yaml` and `package-lock.json` were not in the fingerprint. Both corrected. |
 
 ## Found while reading line by line, Dec 29, 2026
 | ID | What | Status |
@@ -161,10 +161,16 @@ WRITTEN means the code is there. The next check decides.
 | F119 | A010: an AI that its company no longer offers only said that it could not answer | Every unknown refusal was one message | WRITTEN, NOT RUN in the app: it says that the AI cannot be found, on the list too, and first looks for a newer version. |
 | F120 | Number 10: all voices and ears together are about 1.1 GB, too much for one app on Google Play | Everything was inside | WRITTEN, NOT RUN in the app: tools/make_packs.sh makes six packs in one loop, and one piece of code fetches what a language needs. The packing was tried with the real files. Google's part was not: its servers can't be reached from Claude's workspace. |
 | F123 | In every store but Google Play the app would have been a download of more than 1 GB | Only Google Play has packs that come when they are needed. Amazon has none | WRITTEN, NOT RUN in the app: the app fetches the packs itself from CollabRater's own address, in pieces with a fingerprint each. The packing was tried with the real files. The address does not exist yet. |
-| F124 | The Windows, Apple and Linux copies carried about 580 MB of ears that no part of them uses | The second ear became the default for every copy (F115), and the app's own ear is used on Android only | WRITTEN, NOT BUILT: these copies are made without any ear (EARS=0). |
+| F124 | The Windows, Apple and Linux copies carried about 580 MB of ears that no part of them uses | The second ear became the default for every copy (F115), and the app's own ear is used on Android only | WRITTEN, NOT BUILT: these copies are made without any ear (EARS=0). Since F126 the Linux copy has the ears again, because it uses them now. |
 | F125 | A person whose device is set to another language than the one they want had to find the switch themselves | The app took the device's language without asking | WRITTEN with a test, NOT RUN: the first page asks for the language, starting with the device's own, before any voice is downloaded. |
 | F121 | Russia and Belarus were closed | Claude had said that US law asks for it. The US sanctions there are about certain people, banks and goods | PASSED here: open, as Carl decided on Dec 31. Server tests passed. |
 | F122 | With the faster talk, Help and two messages were no longer true: the first AI gets the user's words while they are still being checked | The draft was written without looking at what the app says about the check | WRITTEN in 33 languages: Help says so, and the two messages say that there is no answer instead of that nothing was sent. No fluent reader has checked it. |
+| F126 | Talk and voice typing were missing on Linux | Linux has no speech recognition of its own, and the app used its own ear on Android only | WRITTEN, NOT RUN in the app: `LinuxMicrophone` and `SpeechFinder` in `app/lib/linux.dart`. The app's own ear listens there in all 33 languages, and no sound leaves the computer. Tried in Claude's workspace with a copy of the finder's rules and the real English ear. Not tried with a real microphone. |
+| F127 | Help, the Plans page, the opening line, the website and the terms said that the free plan has ads | The words were written for the plan with an ad company. None is connected, and the app shows no ad | WRITTEN: Carl decided on Dec 31 to take them all out. Gone in 33 languages, everywhere a user can read. |
+| F128 | Someone whose account a person had blocked was first asked to pay, and only heard after the tap that paying does not open it | The server told the app only that the account is blocked, not by whom | WRITTEN, NOT RUN in the app: the app, the website and Help say so at once, and no payment is offered. Server test passed. |
+| F129 | The server on a developer's own computer let only 4 people into a call, while the app and Cloudflare allow 8 | The number 4 stood a second time in `server/src/local-calls.js` | PASSED here: found and repaired by ChatGPT, with a test over 9 real connections. Without the repair the test fails. |
+| F130 | Settings still said "with ads" and "no ads" after Claude had reported that the ads were out | Claude had looked for the words in two lists, and the English and German lines stand in a third place | PASSED here: gone in 33 languages. `tools/test_no_ads.py` now looks at everything a user can read, in each language. |
+| F131 | On Linux, a microphone that was pulled out counted as a user who says nothing, so a talk ended without a word | The program's own end was not told apart from silence | WRITTEN with tests, NOT RUN: it says that the device can't listen. What was said before still counts. ChatGPT found the second half: a program that stays open but gives no more sound would have kept the app listening until the user tapped. Now 5 seconds without any sound end it. |
 
 F98 measured with the app's own voice and ear, on this computer, not a tablet. "How many miles is it from Nashville to Atlanta?":
 

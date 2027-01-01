@@ -6,7 +6,7 @@ Du musst mindestens 18 Jahre alt sein, egal wo du lebst. Du bestätigst dein Alt
 ## Was nicht erlaubt ist
 Du darfst CollabRater nicht nutzen, um jemanden zu bedrohen oder um Schaden zu planen oder anzurichten. Nicht erlaubt sind auch sexuelle Inhalte mit Personen unter 18, Betrug, das Eindringen in fremde Systeme und Störungen des Dienstes. Düstere oder gewalttätige Geschichten sind erlaubt, echte Anleitungen zum Verletzen von Menschen nicht. Wir können ein Konto sperren, das gegen diese Regeln verstößt oder jemandem unter 18 zu gehören scheint. Die App zeigt, wie du eine Überprüfung verlangst.
 ## Tarife und Preis
-Der kostenlose Tarif zeigt Anzeigen und enthält 10 Stunden aktive Zeit pro Woche. Nicht genutzte Zeit wird nicht übertragen, und die Stunden beginnen am Montag neu. Der bezahlte Tarif hat keine Anzeigen und kein wöchentliches Zeitlimit. Der volle Preis wird vor dem Bezahlen angezeigt. Der Tarif verlängert sich jeden Monat, bis du kündigst.
+Der kostenlose Tarif enthält 10 Stunden aktive Zeit pro Woche. Nicht genutzte Zeit wird nicht übertragen, und die Stunden beginnen am Montag neu. Der bezahlte Tarif hat kein wöchentliches Zeitlimit. Der volle Preis wird vor dem Bezahlen angezeigt. Der Tarif verlängert sich jeden Monat, bis du kündigst.
 ## Deine eigenen Schlüssel und was die KIs kosten
 Die Schlüssel kommen von den KI-Unternehmen, nicht von uns. Dein Schlüssel ist eine Vereinbarung zwischen dir und diesem Unternehmen. Du wählst die KI-Unternehmen aus und bezahlst sie direkt, nach ihren Preisen und Regeln. CollabRater verkauft keine KI, legt diese Preise nicht fest und erfasst oder bezahlt diese Kosten nicht. Preise können sich jederzeit ändern.
 ## Teams aus Bots
@@ -47,7 +47,7 @@ Jedes KI-Unternehmen, das du nutzt, erhält, was du seiner KI schickst, und folg
 ## Sicherheit
 Nachrichten werden auf Drohungen, Schaden für Kinder, Lebensgefahr und Anzeichen dafür geprüft, dass jemand unter 18 ist. Bei einer ernsten Gefahr kann die Art der Gefahr festgehalten und von einem Menschen geprüft werden, und die Behörden können informiert werden, wo das Gesetz es verlangt oder erlaubt. Wenn wir von sexuellem Material mit Personen unter 18 erfahren, melden wir es den Behörden. In den USA tun wir das über die CyberTipline des National Center for Missing & Exploited Children.
 ## Stimme
-Wenn du sprichst, statt zu tippen, wird deine Stimme in Text umgewandelt. Auf Android macht CollabRater das selbst auf deinem Gerät, und der Ton verlässt es nie. Auf anderen Geräten macht es der Dienst des Geräteherstellers, zum Beispiel Microsoft oder Apple, und er sendet den Ton vielleicht an diese Firma. Wenn CollabRater Antworten mit eigener Stimme vorliest, entsteht der Ton auf deinem Gerät. Wir nehmen deine Stimme nie auf und behalten sie nie.
+Wenn du sprichst, statt zu tippen, wird deine Stimme in Text umgewandelt. Auf Android und Linux macht CollabRater das selbst auf deinem Gerät, und der Ton verlässt es nie. Auf anderen Geräten macht es der Dienst des Geräteherstellers, zum Beispiel Microsoft oder Apple, und er sendet den Ton vielleicht an diese Firma. Wenn CollabRater Antworten mit eigener Stimme vorliest, entsteht der Ton auf deinem Gerät. Wir nehmen deine Stimme nie auf und behalten sie nie.
 ## Videoanrufe
 Ein Videoanruf läuft in dem Dienst, den du wählst, zum Beispiel Google Meet, Microsoft Teams oder Zoom. Dieses Unternehmen erhält den Anruf und folgt seiner eigenen Datenschutzerklärung. Der Anruf läuft nie über B².
 ## Meine E-Mails lesen

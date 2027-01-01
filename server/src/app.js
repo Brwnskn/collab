@@ -53,7 +53,7 @@ function cleanDevice(value) {
 // stripe is missing until the Stripe account is connected.
 // stores holds the app stores that are set up. See stores.js: each one asks the store itself what was bought.
 // ais holds the built-in AIs that are set up. backups is missing until its storage is connected.
-// cardCheck takes the 50-cent charge that unblocks an account: { start({ id, email }) => url, paid(id) => true or false }.
+// cardCheck takes the $2 charge that unblocks an account: { start({ id, email }) => url, paid(id) => true or false }.
 export function createApp({
   db, config, sendEmail, place, stripe = null, stores = {}, ais = {}, backups = null, cardCheck = null, clock = Date.now, iceServers = finder(),
 }) {
@@ -207,8 +207,13 @@ export function createApp({
         `INSERT INTO accounts (id, email, adult, status, notice_version, language, created_at, last_seen)
          VALUES (?1, ?2, 1, ?3, ?4, ?5, ?6, ?6)`, account.id, email, status, signup.notice, signup.language, clock());
     }
-    // Signing in by code is the email half of unblocking. The ticket lets them pay the 50 cents next.
-    if (account.status === 'blocked') return { status: 'blocked', ticket: await openTicket(account.id) };
+    // Signing in by code is the email half of unblocking. The ticket lets them pay the $2 next.
+    if (account.status === 'blocked') {
+      // The $2 only opens a block about age. Where a person blocked the account, the user hears that before any payment.
+      const { block_reason: reason } = await one('SELECT block_reason FROM accounts WHERE id = ?', account.id);
+      if (reason !== 'age') return { status: 'blocked', person: true };
+      return { status: 'blocked', ticket: await openTicket(account.id) };
+    }
     // Someone who waits, or whose sign-up is being looked at, can take it back. The ticket shows that the email is theirs.
     if (account.status !== 'active') return { status: account.status, ticket: await openTicket(account.id, 'leave') };
     await seen(account.id);
@@ -676,7 +681,7 @@ export function createApp({
     return { done: true };
   }
 
-  // The email was confirmed by the code. Now the 50-cent card charge, checked with the payment company.
+  // The email was confirmed by the code. Now the $2 card charge, checked with the payment company.
   async function unblock(request) {
     const { ticket } = await readBody(request);
     await limit(`unblock:${place(request).network}`, 60, HOUR);

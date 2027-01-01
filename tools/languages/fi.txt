@@ -35,8 +35,8 @@
 35|Jotkin maatasi koskevat tiedot eivät täsmänneet. Ihminen tarkistaa asian.
 36|Tilisi
 37|Kirjautuneena: {email}
-38|Tilaus: ilmainen. 10 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä, mainoksilla.
-39|Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa, ei mainoksia.
+38|Tilaus: ilmainen. 10 tuntia viikossa ja 20 viestiä päivässä sisäänrakennetuilla tekoälyillä.
+39|Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa.
 40|Kirjautuneet laitteet
 41|Tämä laite
 42|Kirjaudu ulos
@@ -75,7 +75,7 @@
 75|Valitse vähintään 8 merkin salasana. Kadonnutta salasanaa ei voi palauttaa. Tekoälyavaimesi eivät ole varmuuskopiossa.
 76|Suuret tiedostot maksavat enemmän omalla avaimella.
 77|Tämä tili on estetty
-78|CollabRater on tarkoitettu 18 vuotta täyttäneille, ja tämä tili saattaa kuulua nuoremmalle. Jos olet aikuinen, vahvista sähköpostitse ja maksa kortilla kerran 50 senttiä, niin esto poistuu. Jos olet vaarassa, soita paikalliseen hätänumeroon.
+78|CollabRater on tarkoitettu 18 vuotta täyttäneille, ja tämä tili saattaa kuulua nuoremmalle. Jos olet aikuinen, vahvista sähköpostitse ja maksa kortilla kerran 2 Yhdysvaltain dollaria, niin esto poistuu. Jos olet vaarassa, soita paikalliseen hätänumeroon.
 79|Poista tilini esto
 80|Voit perua milloin tahansa kaupassa, jossa maksoit. Maksullinen tilaus jatkuu kuukauden loppuun.
 81|Keskustelu
@@ -155,7 +155,7 @@
 157|Vaalea
 158|Kuuntele
 159|ChatGPT, Claude, Gemini ja Perplexity tarvitsevat oman avaimesi.
-160|{price} kuukaudessa: ei aikarajaa, ei 20 viestin päivärajaa, ei mainoksia. Tekoälyt ovat erikseen.
+160|{price} kuukaudessa: ei aikarajaa, ei 20 viestin päivärajaa. Tekoälyt ovat erikseen.
 161|Eikö sinulla ole vielä avainta? Aloita rajoitetuilla ilmaisilla tekoälyillä.
 162|Pitkä
 163|Ulkoasu
@@ -316,8 +316,8 @@
 321|Gemini Flash on ilmainen, koska Google voi käyttää viestejäsi tuotteidensa parantamiseen ja siellä ihmiset voivat lukea niitä. Älä lähetä mitään yksityistä.
 322|Luodaan jotain yhdessä
 323|CollabRater käynnistyy… {seconds} s
-324|Sähköpostisi on vahvistettu. Jos olet aikuinen, maksa kortilla kerran 50 senttiä, palaa sitten tänne ja napauta painiketta uudelleen.
-325|Ihminen esti tämän tilin, joten ihmisen on tarkistettava se.
+324|Sähköpostisi on vahvistettu. Jos olet aikuinen, maksa kortilla kerran 2 Yhdysvaltain dollaria, palaa sitten tänne ja napauta painiketta uudelleen.
+325|Ihminen esti tämän tilin, joten ihmisen on tarkistettava se. Kahden dollarin maksaminen ei avaa sitä.
 326|Sähköpostia ei voitu lähettää. Yritä uudelleen minuutin kuluttua.
 327|Rajoitetut ilmaiset tekoälyt ovat saavuttaneet niitä ylläpitävien yritysten rajan. Yritä myöhemmin tai käytä omaa avaintasi.
 328|Rajoitetut ilmaiset tekoälyt eivät ole vielä käytössä. Voit käyttää omaa avaintasi.
@@ -622,7 +622,7 @@
 646|Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
 647|Viimeisin puhekeskustelu, sekunteina siitä, kun lopetit puhumisen. Sanasi: {words}. Ensimmäinen vastaus: {answer}. Ensimmäinen ääni: {sound}.
 648|Videopuhelu
-649|Enintään 4 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään.
+649|Enintään 8 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään. Kun ihmisiä on yli 4, kuvat pienenevät, jotta jokainen laite pysyy mukana.
 650|Lähetä tämä kutsu muille. Se on voimassa 12 tuntia.
 651|Liitä saamasi kutsu
 652|Lopeta puhelu
@@ -630,7 +630,7 @@
 654|Toinen kamera
 655|Täällä ei ole vielä muita.
 656|Yhdistetään…
-657|Puhelu on täynnä. Mukaan mahtuu enintään 4 ihmistä.
+657|Puhelu on täynnä. Mukaan mahtuu enintään 8 ihmistä.
 658|Tämä kutsu ei ole enää voimassa. Pyydä uusi.
 659|Laitteet eivät saa yhteyttä toisiinsa. Kokeile toista internetyhteyttä.
 660|CollabRater ei voi käyttää kameraa tai mikrofonia. Salli ne laitteesi asetuksissa. Näet ja kuulet muut silti.

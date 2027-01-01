@@ -7,7 +7,7 @@ import WebSocket from 'ws';
 import { createApp } from '../src/app.js';
 import { loadConfig } from '../src/config.js';
 import { openDatabase } from '../src/sqlite.js';
-import { Room, finder, invite, roomOf } from '../src/calls.js';
+import { MOST, Room, finder, invite, roomOf } from '../src/calls.js';
 import { callsOn } from '../src/local-calls.js';
 import { CallRoom } from '../src/worker.js';
 import { WORLD_REGIONS, regionRelays } from '../src/regions.js';
@@ -42,8 +42,8 @@ test('messages go to one person only, and the server writes who sent them', () =
   assert.deepEqual(b.got.at(-1), { kind: 'left', who: ic });
 });
 
-test('nobody can give another device orders, flood it, or be the fifth', () => {
-  const room = new Room(), people = [person(), person(), person(), person()];
+test('nobody can give another device orders, flood it, or be one too many', () => {
+  const room = new Room(), people = Array.from({ length: MOST }, person);
   const ids = people.map((p) => room.enter(p, []));
   assert.equal(room.enter(person(), []), null);
   const before = people[0].got.length;
@@ -149,4 +149,58 @@ test('only people with an account get in, over a real connection', async (t) => 
   await once(a, 'close');
   await new Promise((r) => setTimeout(r, 50));
   assert.equal(rooms.size, 0);
+});
+
+test('local WebSocket admission agrees with the eight-person room limit', { timeout: 10000 }, async (t) => {
+  // Authentication and invitation checking have their own transport test above.
+  // Exercise the real local WebSocket upgrade, not just Room.enter().
+  const server = createServer();
+  const rooms = await callsOn(server, {
+    joinCall: async () => ({ room: 'capacity-test', iceServers: [] }),
+  });
+  const sockets = [];
+  t.after(async () => {
+    for (const ws of sockets) ws.terminate();
+    await new Promise(resolve => server.close(resolve));
+  });
+  server.listen(0, '127.0.0.1');
+  await once(server, 'listening');
+
+  const connect = () => new Promise((resolve, reject) => {
+    const ws = new WebSocket(`ws://127.0.0.1:${server.address().port}/v1/call`);
+    sockets.push(ws);
+    ws.once('message', data => resolve({ ws, status: 101, welcome: JSON.parse(data) }));
+    ws.once('unexpected-response', (_, response) => {
+      response.resume();
+      resolve({ ws, status: response.statusCode });
+      ws.terminate();
+    });
+    ws.on('error', reject);
+  });
+
+  assert.equal(MOST, 8);
+  const ids = [];
+  for (let i = 0; i < MOST; i++) {
+    const { status, welcome } = await connect();
+    assert.equal(status, 101, `participant ${i + 1} must be admitted`);
+    assert.equal(welcome.kind, 'welcome');
+    assert.deepEqual(welcome.people, ids);
+    ids.push(welcome.you);
+  }
+  assert.equal(new Set(ids).size, MOST);
+  assert.equal(rooms.get('capacity-test').size, MOST);
+  assert.equal((await connect()).status, 409, 'the ninth participant must be refused');
+
+  const departing = sockets[0];
+  const closed = once(departing, 'close');
+  departing.close();
+  await closed;
+  for (let i = 0; i < 100 && rooms.get('capacity-test').size === MOST; i++) {
+    await new Promise(resolve => setTimeout(resolve, 10));
+  }
+  assert.equal(rooms.get('capacity-test').size, MOST - 1);
+  const replacement = await connect();
+  assert.equal(replacement.status, 101);
+  assert.deepEqual(replacement.welcome.people, ids.slice(1));
+  assert.equal(rooms.get('capacity-test').size, MOST);
 });

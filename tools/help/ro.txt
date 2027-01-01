@@ -21,7 +21,7 @@ Nu scrie nimic privat. Cu o cheie gratuită, compania poate folosi ce scrii.
 5. Fă o copie de rezervă, apoi restaureaz-o.
 6. Întoarce telefonul pe lat și încearcă modul întunecat și textul mai mare.
 7. Citește meniurile, ajutorul și termenii în limba ta. Notează fiecare cuvânt greșit, ciudat sau rămas în engleză.
-Conversația vocală cu IA-urile merge peste tot, în afară de Linux. Mixerul și editoarele de sunet și video merg deocamdată numai pe Android.
+Conversația vocală cu IA-urile merge peste tot. Mixerul și editoarele de sunet și video merg deocamdată numai pe Android.
 ## Cum raportezi o problemă
 Trimite-i lui Carl un mesaj pe aceeași cale pe care ai primit această copie, câte unul pentru fiecare problemă. Aplicația nu raportează nimic singură. Spune-i:
 1. Ce ai făcut și ce s-a întâmplat.
@@ -179,7 +179,7 @@ GIF, în același meniu, găsește imagini animate pe care le-ai folosit deja sa
 Doar Gemini cu propria ta cheie poate urmări un videoclip. Orice alt IA îți spune că nu poate citi fișierul. Videoclipul merge direct de pe dispozitivul tău la compania de IA, niciodată prin noi.
 ## Vorbește în loc să scrii
 Apasă pe microfonul din caseta de mesaj și vorbește. Când te oprești, cuvintele tale sunt în casetă. Nu se trimite nimic până nu apeși pe Trimite. Ca să termini mai devreme, apasă din nou pe microfon.
-Pe Android, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
+Pe Android și Linux, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul.
 ## Ascultă răspunsurile
 Apasă pe Ascultă sub un răspuns. Ca să auzi totul, apasă pe butonul cu reglaje de lângă Plan comun, apoi pe Ascultă toată conversația. Fiecare IA are propria voce dacă dispozitivul tău are destule voci. Poți alege vocile și viteza de citire în Setări. Apasă pe Oprește vocile ca să se oprească.
 Android: Răspunsurile sunt citite pe acest dispozitiv de o voce creată de calculator.
@@ -320,7 +320,7 @@ Mixerul are 3, 5, 7, 11, 17 sau 19 canale. Deschide un sunet pe un canal, apoi s
 ## Taie un sunet sau un videoclip
 În editorul audio poți tăia ambele capete ale unui sunet, îi poți schimba volumul și îl poți face să intre și să iasă treptat. În editorul video poți tăia ambele capete ale unui videoclip și îi poți elimina sunetul. O tăietură poate începe cu o clipă mai devreme decât ai ales, pentru că un videoclip poate începe doar la o imagine întreagă. Fișierele tale nu se schimbă niciodată. Ambele funcționează pe telefoane și tablete Android.
 ## Apel video: CollabRater
-Până la 4 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe drum. CollabRater nu poate vedea sau auzi apelul și nu păstrează nimic din el.
+Până la 8 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe drum. CollabRater nu poate vedea sau auzi apelul și nu păstrează nimic din el. Când sunt mai mult de 4 persoane, imaginile devin mai mici, ca fiecare dispozitiv să facă față.
 1. Deschide meniul și apasă pe Instrumente.
 2. Atinge Apel video, apoi Începe un apel nou.
 3. Atinge Copiază și trimite invitația celorlalți.
@@ -352,13 +352,13 @@ Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține teams
 4. În Zoom, copiază linkul de invitație și trimite-l celorlalți.
 Ca să intri în apelul altcuiva, copiază linkul din invitație. Conține zoom.us. Lipește-l în CollabRater și apasă pe Intră în apel.
 ## Vorbește cu IA-urile tale
-Merge pe Android, iPhone, iPad, Mac și Windows. Nu merge pe Linux.
+Merge pe Android, iPhone, iPad, Mac, Windows și Linux.
 1. Apasă pe Vorbește, sub caseta de mesaj.
 2. Spune ce vrei. Când te oprești din vorbit, se trimite.
 3. IA-urile răspund cu voce tare, fiecare cu vocea lui. Apoi e din nou rândul tău.
 Pe Android poți și să întrerupi: începe pur și simplu să vorbești, iar IA se oprește și ascultă. Pentru asta, microfonul rămâne pornit până închei discuția. Pe orice dispozitiv poți atinge microfonul în timp ce o IA vorbește. Se oprește și e rândul tău.
 Dacă nicio IA nu poate răspunde, una dintre ele spune de ce, apoi este din nou rândul tău.
-După o scurtă pauză, e rândul IA-urilor. „Hm” sau „Un moment” înseamnă că te-au auzit și că răspunsul vine. Dacă voiai să mai spui ceva, apasă pe microfon. Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul. Prima dată, aplicația din Google Play descarcă singură vocea pentru limba ta. Merge cel mai bine prin Wi-Fi. Toate celelalte copii te întreabă mai întâi și spun cât de mare este. Pe prima pagină îți alegi limba, iar în Setări poți alege oricând alta.
+După o scurtă pauză, e rândul IA-urilor. „Hm” sau „Un moment” înseamnă că te-au auzit și că răspunsul vine. Dacă voiai să mai spui ceva, apasă pe microfon. Ca să termini, apasă pe Încheie discuția sau nu spune nimic când îți vine rândul. Fiecare cuvânt este scris și în conversație. Pe Android și Linux, CollabRater ascultă singur, pe dispozitivul tău, în toate cele 33 de limbi. Nu are nevoie pentru asta nici de cheie, nici de internet, iar sunetul nu părăsește niciodată dispozitivul. Cele mai multe greșeli le face în irlandeză și malteză. Pe alte dispozitive, acest lucru îl face serviciul vocal de la Windows sau Apple. Nu păstrăm niciodată sunetul. Prima dată, aplicația din Google Play descarcă singură vocea pentru limba ta. Merge cel mai bine prin Wi-Fi. Toate celelalte copii te întreabă mai întâi și spun cât de mare este. Pe prima pagină îți alegi limba, iar în Setări poți alege oricând alta.
 ## Conectează Google Drive, Google Docs, Google Calendar, OneDrive și GitHub
 Apasă pe plusul de lângă caseta de mesaj, apoi pe Conexiuni. Le găsești și în meniu, la Instrumente. Apasă pe una, apoi pe Deschide. Se deschide în contul tău. CollabRater nu se autentifică niciodată în el.
 Ca IA-urile tale să citească un document Google, o foaie de calcul Google sau un fișier de pe GitHub:
@@ -393,13 +393,13 @@ Ca să muți o conversație, apasă pe cele trei puncte de lângă ea, apoi pe M
 
 # Abonamente și limite
 ## Ce îți oferă abonamentul gratuit
-Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești. Pot apărea și reclame.
+Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești.
 ## Când se termină mesajele sau timpul
 Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai puține și când mai ai o oră sau mai puțin. Când se epuizează unul dintre ele, caseta spune care. Mesajele o iau de la capăt a doua zi, iar timpul o ia de la capăt luni. Cele 20 de mesaje se numără doar pentru IA-urile gratuite limitate. Abonamentul plătit nu are niciuna dintre limite.
 ## Cum se socotește timpul activ
 Timpul curge cât conversezi, o singură dată pentru toate. O oră cu treizeci de boți este tot o oră. Se oprește când nu s-a întâmplat nimic timp de 10 minute. Citirea conversațiilor și planurilor vechi este mereu posibilă, chiar și când orele s-au terminat.
 ## Ce îți oferă abonamentul plătit
-Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi, nici reclame și are loc pentru oricâte IA-uri vrei la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
+Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi și are loc pentru oricâte IA-uri vrei la masă în loc de trei. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
 ## Renunță la abonament
 Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
 
@@ -431,7 +431,7 @@ Sună la numărul de urgență local. CollabRater nu este un serviciu de urgenț
 ## Raportează un cont
 Dacă ai impresia că un cont aparține cuiva sub 18 ani, deschide Setări și apasă pe Raportează un cont. O persoană analizează fiecare raport.
 ## Dacă îți este blocat contul
-Un cont poate fi blocat dacă pare să aparțină cuiva sub 18 ani. Dacă ești adult, apasă pe Deblochează contul meu, confirmă prin e-mail și plătește o singură dată 50 de cenți americani cu cardul. Dacă o persoană a blocat contul, o persoană trebuie să se uite din nou la el.
+Un cont poate fi blocat dacă pare să aparțină cuiva sub 18 ani. Dacă ești adult, apasă pe Deblochează contul meu, confirmă prin e-mail și plătește o singură dată 2 dolari americani cu cardul. Dacă o persoană a blocat contul, o persoană trebuie să se uite din nou la el. Plata celor 2 dolari nu îl deblochează.
 
 # Setări
 ## Potrivește-l pentru tine
@@ -485,7 +485,7 @@ Conversațiile rămân pe dispozitivul pe care le-ai creat, iar conversațiile t
 ## CollabRater este un IA?
 Nu. CollabRater este locul în care lucrează împreună IA-uri de la companii diferite. Acele companii creează și administrează IA-urile.
 ## Este gratuit?
-Există un abonament gratuit cu limite și reclame. Abonamentul plătit elimină limita de timp, plafonul zilnic de mesaje și reclamele.
+Există un abonament gratuit cu limite. Abonamentul plătit elimină limita de timp și plafonul zilnic de mesaje.
 ## Am nevoie de un card de credit ca să încep?
 Nu. Te înscrii cu adresa de e-mail și confirmi că ai 18 ani sau mai mult. Ai nevoie de o modalitate de plată doar dacă alegi abonamentul plătit. Companiile de IA pot cere ele însele un card pentru cheile plătite.
 ## De ce să folosesc mai multe IA-uri?
@@ -521,7 +521,5 @@ CollabRater nu deschide linkuri către site-uri pentru adulți cunoscute. Nicio 
 Aplicația există în 33 de limbi: toate cele 24 de limbi oficiale ale Uniunii Europene, precum și arabă, bengaleză, chineză simplificată și tradițională, hindi, japoneză, rusă, turcă și ucraineană. Ca să o schimbi, deschide meniul, apasă pe Mai mult, apoi pe Setări, apoi pe Limbă. Pentru răspunsurile IA-urilor poți alege dintre multe altele.
 ## Cum renunț la abonament?
 În magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii.
-## Cum scap de reclame?
-Abonamentul plătit nu are reclame.
 ## Cum actualizez aplicația?
 Deschide magazinul tău de aplicații, găsește CollabRater și alege Actualizează. Conversațiile tale rămân.

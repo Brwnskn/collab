@@ -6,7 +6,7 @@ Nerede yaşarsan yaşa, 18 yaşında veya daha büyük olmalısın. Yaşını ka
 ## Neye izin verilmez
 CollabRater’ı kimseyi tehdit etmek, zarar planlamak veya zarar vermek için kullanamazsın. 18 yaşından küçüklerle ilgili cinsel içerik, dolandırıcılık, herhangi bir yere izinsiz girme veya hizmeti bozma amacıyla kullanamazsın. Karanlık veya şiddet içeren kurguya izin vardır, insanlara zarar vermeye yönelik gerçek talimatlara yoktur. Bu kuralları çiğneyen veya 18 yaşından küçük birine ait görünen bir hesabı engelleyebiliriz. Uygulama, yeniden incelemenin nasıl isteneceğini gösterir.
 ## Planlar ve fiyat
-Ücretsiz plan reklam gösterir ve haftada 10 saat etkin süre verir. Kullanılmayan süre aktarılmaz, saatler pazartesi yeniden başlar. Ücretli planda reklam ve haftalık süre sınırı yoktur. Tam fiyat, ödemeden önce gösterilir. Plan, sen iptal edene kadar her ay yenilenir.
+Ücretsiz plan haftada 10 saat etkin süre verir. Kullanılmayan süre aktarılmaz, saatler pazartesi yeniden başlar. Ücretli planda haftalık süre sınırı yoktur. Tam fiyat, ödemeden önce gösterilir. Plan, sen iptal edene kadar her ay yenilenir.
 ## Kendi anahtarların ve yapay zekânın maliyeti
 Anahtarlar bizden değil, yapay zekâ şirketlerinden gelir. Anahtarın, seninle o şirket arasındaki bir anlaşmadır. Yapay zekâ şirketlerini sen seçer ve onlara kendi fiyatları ve kurallarıyla doğrudan ödersin. CollabRater yapay zekâ satmaz, bu fiyatları belirlemez, bu ücretleri izlemez ve ödemez. Fiyatlar her an değişebilir.
 ## Bot ekipleri
@@ -47,7 +47,7 @@ Kullandığın her yapay zekâ şirketi, yapay zekâsına gönderdiklerini alır
 ## Güvenlik
 Mesajlar; tehditler, çocuklara zarar, hayati tehlike ve kullanıcının 18 yaşından küçük olduğuna dair işaretler için kontrol edilir. Ciddi bir tehlike olduğunda tehlikenin türüne ilişkin bir kayıt tutulabilir, bir insan bunu inceleyebilir ve yasanın gerektirdiği veya izin verdiği yerlerde yetkililere bilgi verilebilir. 18 yaşından küçük birini içeren cinsel materyalden haberdar olursak bunu yetkililere bildiririz. Amerika Birleşik Devletleri’nde bunu National Center for Missing & Exploited Children kuruluşunun CyberTipline hattı üzerinden yaparız.
 ## Ses
-Yazmak yerine konuşursan sesin metne dönüştürülür. Android’de bunu CollabRater cihazında kendisi yapar ve ses cihazından asla çıkmaz. Diğer cihazlarda bunu Microsoft veya Apple gibi üreticinin hizmeti yapar ve sesi o şirkete gönderebilir. CollabRater yanıtları kendi sesiyle okuduğunda ses cihazında oluşturulur. Sesini asla kaydetmeyiz ve saklamayız.
+Yazmak yerine konuşursan sesin metne dönüştürülür. Android ve Linux’ta bunu CollabRater cihazında kendisi yapar ve ses cihazından asla çıkmaz. Diğer cihazlarda bunu Microsoft veya Apple gibi üreticinin hizmeti yapar ve sesi o şirkete gönderebilir. CollabRater yanıtları kendi sesiyle okuduğunda ses cihazında oluşturulur. Sesini asla kaydetmeyiz ve saklamayız.
 ## Görüntülü aramalar
 Görüntülü arama, Google Meet, Microsoft Teams veya Zoom gibi seçtiğin hizmette yapılır. Aramayı o şirket alır ve kendi gizlilik kurallarına uyar. Arama asla B² üzerinden geçmez.
 ## E-postalarımı oku

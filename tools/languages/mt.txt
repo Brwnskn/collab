@@ -35,8 +35,8 @@
 35|Xi dettalji dwar pajjiżek ma qablux. Persuna se tarahom.
 36|Il-kont tiegħek
 37|Dħalt bħala {email}
-38|Pjan: b’xejn. 10 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati, b’reklami.
-39|Pjan: imħallas. Mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum, mingħajr reklami.
+38|Pjan: b’xejn. 10 sigħat fil-ġimgħa u 20 messaġġ kuljum bl-IA inkorporati.
+39|Pjan: imħallas. Mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum.
 40|Apparati li dħalt fihom
 41|Dan l-apparat
 42|Oħroġ
@@ -75,7 +75,7 @@
 75|Agħżel password ta’ 8 karattri jew aktar. Password mitlufa ma tistax tinġieb lura. Iċ-ċwievet tal-IA tiegħek mhumiex fil-kopja.
 76|Fajls kbar jiswew aktar biċ-ċavetta tiegħek.
 77|Dan il-kont huwa mblukkat
-78|CollabRater huwa għall-adulti minn 18-il sena ’l fuq, u dan il-kont jista’ jkun ta’ xi ħadd iżgħar. Jekk int adult, ikkonferma bl-email u ħallas darba 50 ċenteżmu bil-karta biex tneħħi l-imblukkar. Jekk int fil-periklu, ċempel in-numru lokali tal-emerġenza.
+78|CollabRater huwa għall-adulti minn 18-il sena ’l fuq, u dan il-kont jista’ jkun ta’ xi ħadd iżgħar. Jekk int adult, ikkonferma bl-email u ħallas darba żewġ dollari Amerikani bil-karta biex tneħħi l-imblukkar. Jekk int fil-periklu, ċempel in-numru lokali tal-emerġenza.
 79|Neħħi l-imblukkar mill-kont tiegħi
 80|Tista’ tikkanċella meta trid fil-ħanut li ħallast minnu. Iżżomm il-pjan imħallas sa tmiem ix-xahar.
 81|Chat
@@ -155,7 +155,7 @@
 157|Ċar
 158|Isma’
 159|ChatGPT, Claude, Gemini u Perplexity jeħtieġu ċ-ċavetta tiegħek.
-160|{price} fix-xahar: mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum, mingħajr reklami. L-IA huma separati.
+160|{price} fix-xahar: mingħajr limitu ta’ ħin, mingħajr il-limitu ta’ 20 messaġġ kuljum. L-IA huma separati.
 161|Għad m’għandekx ċavetta? Ibda bl-IA limitati b’xejn.
 162|Twila
 163|Dehra
@@ -316,8 +316,8 @@
 321|Gemini Flash huwa b’xejn għax Google jista’ juża l-messaġġi tiegħek biex itejjeb il-prodotti tiegħu, u n-nies hemmhekk jistgħu jaqrawhom. Tibgħatlu xejn privat.
 322|Ejja noħolqu xi ħaġa flimkien
 323|CollabRater qed jibda… {seconds} s
-324|L-email tiegħek ġie kkonfermat. Jekk int adult, ħallas darba 50 ċenteżmu bil-karta, imbagħad erġa’ lura u agħfas il-buttuna mill-ġdid.
-325|Dan il-kont ġie mblukkat minn persuna, għalhekk trid tarah persuna.
+324|L-email tiegħek ġie kkonfermat. Jekk int adult, ħallas darba żewġ dollari Amerikani bil-karta, imbagħad erġa’ lura u agħfas il-buttuna mill-ġdid.
+325|Dan il-kont ġie mblukkat minn persuna, għalhekk trid tarah persuna. Il-ħlas ta’ żewġ dollari ma jiftħux.
 326|L-email ma setax jintbagħat. Erġa’ pprova f’minuta.
 327|L-IA limitati b’xejn laħqu limitu tal-kumpaniji li jħaddmuhom. Ipprova aktar tard, jew uża ċ-ċavetta tiegħek.
 328|L-IA limitati b’xejn għadhom mhumiex disponibbli. Tista’ tuża ċ-ċavetta tiegħek.
@@ -622,7 +622,7 @@
 646|Ir-risposti jinqraw fuq dan l-apparat minn leħen magħmul minn kompjuter.
 647|L-aħħar taħdita, f’sekondi wara li waqaft titkellem. Kliemek: {words}. L-ewwel risposta: {answer}. L-ewwel ħoss: {sound}.
 648|Sejħa bil-vidjow
-649|Sa 4 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha.
+649|Sa 8 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha. B’aktar minn 4 persuni l-istampi jiċkienu, biex kull apparat ilaħħaq.
 650|Ibgħat din l-istedina lill-oħrajn. Tiswa għal 12-il siegħa.
 651|Waħħal l-istedina li rċevejt
 652|Aqta’ s-sejħa
@@ -630,7 +630,7 @@
 654|Kamera oħra
 655|Għad m’hemm ħadd ieħor hawn.
 656|Qed jaqbad…
-657|Din is-sejħa hija mimlija. Ma jistgħux jidħlu aktar minn 4 persuni.
+657|Din is-sejħa hija mimlija. Ma jistgħux jidħlu aktar minn 8 persuni.
 658|Din l-istedina m’għadhiex tiswa. Itlob waħda ġdida.
 659|L-apparati ma jistgħux jilħqu lil xulxin. Ipprova konnessjoni oħra tal-internet.
 660|CollabRater ma jistax juża l-kamera jew il-mikrofonu. Ippermettihom fis-settings tal-apparat tiegħek. Xorta tista’ tara u tisma’ lill-oħrajn.

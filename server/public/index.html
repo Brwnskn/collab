@@ -77,7 +77,6 @@
       <tr><th scope="row" data-t="rowKeys"></th><td data-t="yes"></td><td data-t="yes"></td></tr>
       <tr><th scope="row" data-t="rowTime"></th><td data-t="freeHours"></td><td data-t="noTimeLimit"></td></tr>
       <tr><th scope="row" data-t="rowMessages"></th><td data-t="freeMessages"></td><td data-t="noMessageCap"></td></tr>
-      <tr><th scope="row" data-t="rowAds"></th><td data-t="yes"></td><td data-t="none"></td></tr>
     </table>
     <p data-t="providerNotice"></p>
     <p data-t="priceCovers"></p>
@@ -99,7 +98,8 @@
 
 <section id="blocked" hidden>
   <h1 data-t="blockedTitle"></h1>
-  <p id="blockedWhy" data-t="unblockNext"></p>
+  <p class="byAge" data-t="unblockNext"></p>
+  <p class="byPerson" data-t="errNeedsPerson" hidden></p>
   <p data-t="emergencyOther"></p>
   <button class="main" id="unblock" data-t="unblock"></button>
 </section>

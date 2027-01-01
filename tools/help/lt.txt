@@ -21,7 +21,7 @@ Nerašyk nieko privataus. Jei raktas nemokamas, įmonė gali naudoti tai, ką ra
 5. Pasidaryk atsarginę kopiją, o tada ją atkurk.
 6. Pasuk telefoną horizontaliai, išbandyk tamsų režimą ir didesnį tekstą.
 7. Perskaityk meniu, pagalbą ir sąlygas savo kalba. Užsirašyk kiekvieną žodį, kuris neteisingas, keistas ar vis dar angliškas.
-Pokalbis su DI balsu veikia visur, išskyrus „Linux“. Garso maišytuvas ir garso bei vaizdo rengyklės kol kas veikia tik „Android“.
+Pokalbis su DI balsu veikia visur. Garso maišytuvas ir garso bei vaizdo rengyklės kol kas veikia tik „Android“.
 ## Kaip pranešti apie problemą
 Parašyk Carlui tuo pačiu būdu, kuriuo gavai šią kopiją, apie kiekvieną problemą atskirai. Pati programėlė nieko nepraneša. Parašyk jam:
 1. Ką darei ir kas įvyko.
@@ -179,7 +179,7 @@ GIF tame pačiame meniu randa judančius paveikslėlius, kuriuos jau naudojai, a
 Vaizdo įrašą gali žiūrėti tik „Gemini“ su tavo paties raktu. Bet kuris kitas DI pasako, kad negali perskaityti failo. Vaizdo įrašas keliauja tiesiai iš tavo įrenginio DI įmonei, niekada ne per mus.
 ## Kalbėk vietoj rašymo
 Paliesk mikrofoną žinutės lauke ir kalbėk. Kai baigsi, tavo žodžiai bus lauke. Niekas nesiunčiama, kol nepaliesi Siųsti. Kad baigtum anksčiau, dar kartą paliesk mikrofoną.
-„Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
+„Android“ ir „Linux“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome.
 ## Klausykis atsakymų
 Paliesk Klausyti po atsakymu. Kad išgirstum viską, paliesk slankiklių mygtuką šalia Bendras planas, tada Išklausyti visą pokalbį. Kiekvienas DI turi savo balsą, jei tavo įrenginyje balsų pakanka. Balsus ir skaitymo greitį gali pasirinkti Nustatymuose. Kad nutiltų, paliesk Stabdyti balsus.
 Android: Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
@@ -320,7 +320,7 @@ Mikšeris turi 3, 5, 7, 11, 17 arba 19 kanalų. Kanale atidaryk garsą, tada nus
 ## Apkarpyk garsą arba vaizdo įrašą
 Garso rengyklėje gali apkarpyti abu garso galus, pakeisti jo garsumą ir pridėti laipsnišką pradžią bei pabaigą. Vaizdo rengyklėje gali apkarpyti abu vaizdo įrašo galus ir pašalinti jo garsą. Kirpimas gali prasidėti akimirka anksčiau, nei pasirinkai, nes vaizdo įrašas gali prasidėti tik nuo viso kadro. Tavo paties failai niekada nekeičiami. Abi veikia „Android“ telefonuose ir planšetėse.
 ## Vaizdo skambutis: CollabRater
-Iki 4 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo.
+Iki 8 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo. Kai žmonių daugiau nei 4, vaizdai sumažėja, kad spėtų kiekvienas įrenginys.
 1. Atidaryk meniu ir paliesk Įrankiai.
 2. Bakstelėk „Vaizdo skambutis“, tada „Pradėti naują skambutį“.
 3. Bakstelėk „Kopijuoti“ ir nusiųsk kvietimą kitiems.
@@ -352,13 +352,13 @@ Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo
 4. „Zoom“ nukopijuok kvietimo nuorodą ir nusiųsk ją kitiems.
 Kad prisijungtum prie kito žmogaus skambučio, nukopijuok nuorodą iš kvietimo. Joje yra zoom.us. Įklijuok ją į CollabRater ir paliesk Prisijungti prie skambučio.
 ## Kalbėkis su savo DI balsu
-Tai veikia „Android“, „iPhone“, „iPad“, „Mac“ ir „Windows“. „Linux“ neveikia.
+Tai veikia „Android“, „iPhone“, „iPad“, „Mac“, „Windows“ ir „Linux“.
 1. Paliesk Kalbėtis po žinutės lauku.
 2. Pasakyk, ko nori. Kai nustoji kalbėti, tai išsiunčiama.
 3. DI atsako balsu, kiekvienas savo. Tada vėl tavo eilė.
 „Android“ įrenginyje gali ir įsiterpti: tiesiog pradėk kalbėti, ir DI nutils bei klausysis. Todėl mikrofonas lieka įjungtas, kol baigsi pokalbį. Kiekviename įrenginyje gali paliesti mikrofoną, kol DI kalba. Jis nutils, ir bus tavo eilė.
 Jei nė vienas DI negali atsakyti, vienas jų pasako kodėl, ir tada vėl tavo eilė.
-Po trumpos pauzės eilė DI. „Hm“ arba „Minutėlę“ reiškia, kad jie tave išgirdo ir atsakymas jau pakeliui. Jei norėjai pasakyti daugiau, paliesk mikrofoną. Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome. Programa iš „Google Play“ pirmą kartą pati atsisiunčia tavo kalbos balsą. Geriausia per „Wi-Fi“. Visos kitos kopijos pirmiausia paklausia ir pasako, koks jis didelis. Pirmame puslapyje pasirenki savo kalbą, o Nustatymuose bet kada gali pasirinkti kitą.
+Po trumpos pauzės eilė DI. „Hm“ arba „Minutėlę“ reiškia, kad jie tave išgirdo ir atsakymas jau pakeliui. Jei norėjai pasakyti daugiau, paliesk mikrofoną. Kad baigtum, paliesk Baigti pokalbį arba per savo eilę nieko nesakyk. Kiekvienas žodis taip pat užrašomas pokalbyje. „Android“ ir „Linux“ įrenginyje CollabRater klausosi pats, tavo įrenginyje, visomis 33 kalbomis. Tam nereikia nei rakto, nei interneto, o garsas niekada nepalieka įrenginio. Daugiausia klaidų daro airių ir maltiečių kalbomis. Kituose įrenginiuose tai daro „Windows“ arba „Apple“ balso paslauga. Garso niekada nesaugome. Programa iš „Google Play“ pirmą kartą pati atsisiunčia tavo kalbos balsą. Geriausia per „Wi-Fi“. Visos kitos kopijos pirmiausia paklausia ir pasako, koks jis didelis. Pirmame puslapyje pasirenki savo kalbą, o Nustatymuose bet kada gali pasirinkti kitą.
 ## Prijunk „Google Drive“, „Google Docs“, „Google Calendar“, „OneDrive“ ir „GitHub“
 Paliesk pliusą šalia žinutės lauko, tada Ryšiai. Jie yra ir meniu, ties Įrankiai. Paliesk vieną, tada Atidaryti. Jis atsidaro tavo paties paskyroje. CollabRater prie jos niekada neprisijungia.
 Kad tavo DI perskaitytų „Google“ dokumentą, „Google“ skaičiuoklę arba „GitHub“ failą:
@@ -393,13 +393,13 @@ Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projekt
 
 # Planai ir ribos
 ## Ką suteikia nemokamas planas
-Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja. Gali matyti ir reklamų.
+Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja.
 ## Kai baigiasi žinutės arba laikas
 Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir kai lieka valanda ar mažiau. Kai vienas iš jų baigiasi, langelis pasako, kuris. Žinutės prasideda iš naujo kitą dieną, laikas pirmadienį. Tos 20 žinučių skaičiuojamos tik ribotiems nemokamiems DI. Mokamame plane nėra nė vienos iš šių ribų.
 ## Kaip skaičiuojamas aktyvus laikas
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
-Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, nėra reklamos, o prie stalo vietoj trijų telpa tiek DI, kiek nori. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+Mokamame plane nėra laiko ribos, nėra 20 žinučių dienos ribos, o prie stalo vietoj trijų telpa tiek DI, kiek nori. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 
@@ -431,7 +431,7 @@ Skambink vietos pagalbos numeriu. CollabRater nėra pagalbos tarnyba, ir niekas 
 ## Pranešk apie paskyrą
 Jei manai, kad paskyra priklauso jaunesniam nei 18 metų asmeniui, atidaryk Nustatymai ir paliesk Pranešti apie paskyrą. Kiekvieną pranešimą peržiūri žmogus.
 ## Jei tavo paskyra užblokuota
-Paskyra gali būti užblokuota, jei atrodo, kad ji priklauso jaunesniam nei 18 metų asmeniui. Jei tau 18 metų ar daugiau, paliesk Atblokuoti mano paskyrą, patvirtink el. paštu ir kortele vieną kartą sumokėk 50 JAV centų. Jei paskyrą užblokavo žmogus, žmogus turi ją peržiūrėti iš naujo.
+Paskyra gali būti užblokuota, jei atrodo, kad ji priklauso jaunesniam nei 18 metų asmeniui. Jei tau 18 metų ar daugiau, paliesk Atblokuoti mano paskyrą, patvirtink el. paštu ir kortele vieną kartą sumokėk 2 JAV dolerius. Jei paskyrą užblokavo žmogus, žmogus turi ją peržiūrėti iš naujo. Sumokėjus 2 dolerius, ji neatblokuojama.
 
 # Nustatymai
 ## Prisitaikyk sau
@@ -485,7 +485,7 @@ Pokalbiai lieka įrenginyje, kuriame buvo sukurti, o laikini pokalbiai niekada n
 ## Ar CollabRater yra DI?
 Ne. CollabRater yra vieta, kur kartu dirba skirtingų įmonių DI. Tos įmonės DI kuria ir valdo.
 ## Ar tai nemokama?
-Yra nemokamas planas su ribomis ir reklama. Mokamas planas panaikina laiko ribą, dienos žinučių ribą ir reklamą.
+Yra nemokamas planas su ribomis. Mokamas planas panaikina laiko ribą ir dienos žinučių ribą.
 ## Ar pradžiai man reikia kredito kortelės?
 Ne. Prisijungi savo el. paštu ir patvirtini, kad tau 18 metų ar daugiau. Mokėjimo būdo reikia tik pasirinkus mokamą planą. DI įmonės mokamiems raktams gali prašyti savo kortelės.
 ## Kodėl naudoti daugiau nei vieną DI?
@@ -521,7 +521,5 @@ CollabRater neatidaro nuorodų į žinomas suaugusiųjų svetaines. Joks sąraš
 Programėlė veikia 33 kalbomis: visomis 24 oficialiomis Europos Sąjungos kalbomis, taip pat arabų, bengalų, hindi, japonų, rusų, supaprastinta ir tradicine kinų, turkų ir ukrainiečių. Kad pakeistum kalbą, atidaryk meniu, paliesk Daugiau, tada Nustatymai ir Kalba. DI atsakymams gali rinktis iš daug daugiau kalbų.
 ## Kaip atsisakyti plano?
 Parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos.
-## Kaip atsikratyti reklamos?
-Mokamame plane reklamos nėra.
 ## Kaip atnaujinti programėlę?
 Atidaryk savo programėlių parduotuvę, susirask CollabRater ir pasirink Atnaujinti. Tavo pokalbiai lieka.

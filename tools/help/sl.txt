@@ -21,7 +21,7 @@ Ne piši ničesar zasebnega. Pri brezplačnem ključu lahko podjetje uporabi to,
 5. Naredi varnostno kopijo in jo nato obnovi.
 6. Obrni telefon ležeče ter preizkusi temni način in večje besedilo.
 7. Preberi menije, pomoč in pogoje v svojem jeziku. Zapiši vsako besedo, ki je napačna, čudna ali še vedno v angleščini.
-Glasovni pogovor z UI deluje povsod razen v Linuxu. Mešalnik ter urejevalnika zvoka in videa za zdaj delujejo samo v Androidu.
+Glasovni pogovor z UI deluje povsod. Mešalnik ter urejevalnika zvoka in videa za zdaj delujejo samo v Androidu.
 ## Kako sporočiti težavo
 Pošlji Carlu sporočilo po isti poti, po kateri je prišla ta kopija, za vsako težavo posebej. Aplikacija sama ne sporoča ničesar. Povej mu:
 1. Kakšni so bili tvoji koraki in kaj se je zgodilo.
@@ -179,7 +179,7 @@ GIF v istem meniju najde gibljive slike, ki si jih že uporabil, ali eno v tvoji
 Videoposnetek si lahko ogleda samo Gemini s tvojim lastnim ključem. Vsaka druga UI ti pove, da datoteke ne more prebrati. Videoposnetek gre naravnost iz tvoje naprave podjetju za UI, nikoli prek nas.
 ## Govori, namesto da tipkaš
 Tapni mikrofon v polju za sporočilo in govori. Ko nehaš, so tvoje besede v polju. Nič se ne pošlje, dokler ne tapneš Pošlji. Če želiš končati prej, znova tapni mikrofon.
-V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
+V Androidu in Linuxu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo.
 ## Poslušaj odgovore
 Tapni Poslušaj pod odgovorom. Če želiš slišati vse, tapni gumb z drsniki ob Skupni načrt in nato Poslušaj cel klepet. Vsaka UI ima svoj glas, če jih ima tvoja naprava dovolj. Glasove in hitrost branja lahko izbereš v Nastavitvah. Tapni Ustavi glasove, da utihnejo.
 Android: Odgovore v tej napravi bere glas, ki ga je ustvaril računalnik.
@@ -320,7 +320,7 @@ Mešalna miza ima 3, 5, 7, 11, 17 ali 19 kanalov. Na kanalu odpri zvok, nato nas
 ## Skrajšaj zvok ali videoposnetek
 V urejevalniku zvoka lahko odrežeš oba konca zvoka, spremeniš glasnost ter dodaš postopno naraščanje in pojemanje. V urejevalniku videa lahko odrežeš oba konca videoposnetka in odstraniš njegov zvok. Rez se lahko začne trenutek prej, kot je izbrano, ker se videoposnetek lahko začne samo pri celi sliki. Tvoje lastne datoteke se nikoli ne spremenijo. Oba delujeta v telefonih in tablicah Android.
 ## Videoklic: CollabRater
-Do 4 osebe se vidijo in slišijo. Slika in zvok sta na poti šifrirana. CollabRater klica ne more videti ali slišati in od njega ničesar ne hrani.
+Do 8 oseb se vidi in sliši. Slika in zvok sta na poti šifrirana. CollabRater klica ne more videti ali slišati in od njega ničesar ne hrani. Pri več kot 4 osebah se slike zmanjšajo, da vsaka naprava dohaja.
 1. Odpri meni in tapni Orodja.
 2. Tapni Videoklic in nato Začni nov klic.
 3. Tapni Kopiraj in pošlji vabilo drugim.
@@ -352,13 +352,13 @@ Ti gumbi odprejo Google Meet, Microsoft Teams ali Zoom. Tam uporabljaš svoj ra�
 4. V Zoomu kopiraj povezavo vabila in jo pošlji drugim.
 Če se želiš pridružiti klicu nekoga drugega, kopiraj povezavo iz vabila. Vsebuje zoom.us. Prilepi jo v CollabRater in tapni Pridruži se klicu.
 ## Na glas se pogovarjaj s svojimi UI
-To deluje v sistemih Android in Windows ter v napravah iPhone, iPad in Mac. V Linuxu ne deluje.
+To deluje v sistemih Android, Windows in Linux ter v napravah iPhone, iPad in Mac.
 1. Tapni Pogovor pod poljem za sporočilo.
 2. Povej, kaj želiš. Ko nehaš govoriti, se to pošlje.
 3. UI odgovorijo na glas, vsaka s svojim glasom. Nato si spet na vrsti ti.
 V Androidu lahko tudi prekineš: preprosto začni govoriti in UI utihne ter posluša. Zato mikrofon ostane vklopljen, dokler pogovora ne končaš. Na vsaki napravi se lahko dotakneš mikrofona, medtem ko UI govori. Utihne in na vrsti si ti.
 Če nobena UI ne more odgovoriti, ena od njih pove, zakaj, nato si spet na vrsti ti.
-Po kratkem premoru so na vrsti UI. »Hm« ali »Trenutek« pomeni, da so te slišale in da odgovor prihaja. Če želiš povedati še kaj, tapni mikrofon. Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo. Aplikacija iz Google Play glas za tvoj jezik prvič prenese sama. Najbolje gre prek Wi-Fi. Vsaka druga kopija te najprej vpraša in pove, kako velik je. Na prvi strani izbereš svoj jezik, v Nastavitvah pa lahko kadar koli izbereš drugega.
+Po kratkem premoru so na vrsti UI. »Hm« ali »Trenutek« pomeni, da so te slišale in da odgovor prihaja. Če želiš povedati še kaj, tapni mikrofon. Če želiš končati, tapni Končaj pogovor ali ne reci nič, ko si na vrsti. Vsaka beseda je tudi zapisana v klepetu. V Androidu in Linuxu CollabRater posluša sam, v tvoji napravi, v vseh 33 jezikih. Za to ne potrebuje ključa ne interneta in zvok nikoli ne zapusti naprave. Največ napak dela v irščini in malteščini. V drugih napravah to naredi glasovna storitev Windows ali Apple. Zvoka nikoli ne hranimo. Aplikacija iz Google Play glas za tvoj jezik prvič prenese sama. Najbolje gre prek Wi-Fi. Vsaka druga kopija te najprej vpraša in pove, kako velik je. Na prvi strani izbereš svoj jezik, v Nastavitvah pa lahko kadar koli izbereš drugega.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive in GitHub
 Tapni plus ob polju za sporočilo in nato Povezave. So tudi v meniju pod Orodja. Tapni eno in nato Odpri. Odpre se v tvojem lastnem računu. CollabRater se vanj nikoli ne prijavi.
 Če želiš, da tvoje UI preberejo Googlov dokument, Googlovo preglednico ali datoteko na GitHubu:
@@ -393,13 +393,13 @@ Odpri Projekti in tapni Nov projekt. Projekt vsebuje klepete, dokumente in datot
 
 # Paketi in omejitve
 ## Kaj dobiš z brezplačnim paketom
-Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje. Prikažejo se ti lahko tudi oglasi.
+Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje.
 ## Ko ti zmanjka sporočil ali časa
 Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in ko ostane ena ura ali manj. Ko se eno od tega porabi, okvir pove, katero. Sporočila se začnejo znova naslednji dan, čas pa v ponedeljek. Teh 20 sporočil se šteje samo za omejene brezplačne UI. Plačljivi paket nima nobene od teh omejitev.
 ## Kako se šteje aktivni čas
 Čas se šteje, medtem ko klepetaš, enkrat za vse. Ura s tridesetimi boti je še vedno ena ura. Ustavi se, ko se 10 minut nič ne zgodi. Stare klepete in načrte lahko vedno bereš, tudi ko so ure porabljene.
 ## Kaj dobiš s plačljivim paketom
-Plačljivi paket nima časovne omejitve, nima dnevne omejitve 20 sporočil, nima oglasov in ima za mizo prostor za kolikor želiš UI namesto treh. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
+Plačljivi paket nima časovne omejitve, nima dnevne omejitve 20 sporočil in ima za mizo prostor za kolikor želiš UI namesto treh. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
 ## Odpovej
 Odpovej v trgovini, prek katere plačuješ. Plačljivi paket obdržiš do konca meseca. Brisanje računa CollabRater ne ustavi plačil v trgovini, zato najprej odpovej tam.
 
@@ -431,7 +431,7 @@ Pokliči lokalno številko za klic v sili. CollabRater ni nujna služba in nihč
 ## Prijavi račun
 Če misliš, da račun pripada osebi, mlajši od 18 let, odpri Nastavitve in tapni Prijavi račun. Vsako prijavo pregleda človek.
 ## Če je tvoj račun blokiran
-Račun je lahko blokiran, če se zdi, da pripada osebi, mlajši od 18 let. Če imaš 18 let ali več, tapni Odblokiraj moj račun, potrdi po e-pošti in s kartico enkratno plačaj 50 ameriških centov. Če je račun blokiral človek, ga mora človek znova pregledati.
+Račun je lahko blokiran, če se zdi, da pripada osebi, mlajši od 18 let. Če imaš 18 let ali več, tapni Odblokiraj moj račun, potrdi po e-pošti in s kartico enkratno plačaj 2 ameriška dolarja. Če je račun blokiral človek, ga mora človek znova pregledati. Plačilo 2 dolarjev ga ne odblokira.
 
 # Nastavitve
 ## Prilagodi si ga
@@ -485,7 +485,7 @@ Klepeti ostanejo v napravi, v kateri so nastali, začasni klepeti pa se nikoli n
 ## Ali je CollabRater UI?
 Ne. CollabRater je prostor, v katerem skupaj delajo UI različnih podjetij. Ta podjetja UI izdelujejo in upravljajo.
 ## Ali je brezplačen?
-Na voljo je brezplačen paket z omejitvami in oglasi. Plačljivi paket odpravi časovno omejitev, dnevno omejitev sporočil in oglase.
+Na voljo je brezplačen paket z omejitvami. Plačljivi paket odpravi časovno omejitev in dnevno omejitev sporočil.
 ## Ali za začetek potrebujem kreditno kartico?
 Ne. Prijaviš se s svojim e-naslovom in potrdiš, da imaš 18 let ali več. Plačilno sredstvo potrebuješ samo, če izbereš plačljivi paket. Podjetja za UI lahko za plačljive ključe zahtevajo svojo kartico.
 ## Zakaj uporabljati več kot eno UI?
@@ -521,7 +521,5 @@ CollabRater ne odpira povezav do znanih strani za odrasle. Noben seznam ne pozna
 Aplikacija je na voljo v 33 jezikih: v vseh 24 uradnih jezikih Evropske unije ter v arabščini, bengalščini, poenostavljeni in tradicionalni kitajščini, hindijščini, japonščini, ruščini, turščini in ukrajinščini. Če želiš zamenjati jezik, odpri meni, tapni Več, nato Nastavitve in Jezik. Za odgovore UI lahko izbiraš med veliko več jeziki.
 ## Kako odpovem?
 V trgovini, prek katere plačuješ. Plačljivi paket obdržiš do konca meseca.
-## Kako odstranim oglase?
-Plačljivi paket nima oglasov.
 ## Kako posodobim aplikacijo?
 Odpri svojo trgovino z aplikacijami, poišči CollabRater in izberi Posodobi. Tvoji klepeti ostanejo.

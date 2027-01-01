@@ -6,7 +6,7 @@ Moraš imati 18 ili više godina, gdje god živiš. Dob potvrđuješ pri registr
 ## Što nije dopušteno
 CollabRater ne smiješ koristiti za prijetnje ikome ni za planiranje ili nanošenje štete. Ne smiješ ga koristiti za seksualni sadržaj koji uključuje osobe mlađe od 18 godina, za prijevaru, za provaljivanje bilo kamo ni za ometanje usluge. Mračna ili nasilna fikcija dopuštena je, ali stvarne upute za ozljeđivanje ljudi nisu. Možemo blokirati račun koji krši ova pravila ili za koji se čini da pripada osobi mlađoj od 18 godina. Aplikacija pokazuje kako zatražiti ponovni pregled.
 ## Paketi i cijena
-Besplatni paket prikazuje oglase i daje 10 sati aktivnog vremena tjedno. Neiskorišteno se vrijeme ne prenosi, a sati kreću ispočetka u ponedjeljak. Plaćeni paket nema oglasa ni tjednog vremenskog ograničenja. Puna se cijena prikazuje prije nego što platiš. Paket se obnavlja svaki mjesec dok ga ne otkažeš.
+Besplatni paket daje 10 sati aktivnog vremena tjedno. Neiskorišteno se vrijeme ne prenosi, a sati kreću ispočetka u ponedjeljak. Plaćeni paket nema tjednog vremenskog ograničenja. Puna se cijena prikazuje prije nego što platiš. Paket se obnavlja svaki mjesec dok ga ne otkažeš.
 ## Tvoji vlastiti ključevi i cijena AI
 Ključevi dolaze od AI tvrtki, a ne od nas. Tvoj je ključ dogovor između tebe i te tvrtke. Ti biraš AI tvrtke i plaćaš im izravno, po njihovim cijenama i pravilima. CollabRater ne prodaje AI, ne određuje te cijene te ne prati i ne plaća te troškove. Cijene se mogu promijeniti u bilo kojem trenutku.
 ## Timovi botova
@@ -47,7 +47,7 @@ Svaka AI tvrtka koju koristiš prima ono što šalješ njezinoj AI i slijedi vla
 ## Sigurnost
 U porukama se provjeravaju prijetnje, nanošenje štete djeci, opasnost po život i znakovi da je korisnik mlađi od 18 godina. Kad postoji ozbiljna opasnost, može se sačuvati zapis o vrsti opasnosti, može ga pregledati čovjek, a nadležna tijela mogu biti obaviještena ondje gdje to zakon zahtijeva ili dopušta. Ako saznamo za seksualni materijal s osobama mlađima od 18 godina, prijavljujemo ga nadležnim tijelima. U Sjedinjenim Državama to činimo putem CyberTipline organizacije National Center for Missing & Exploited Children.
 ## Glas
-Ako govoriš umjesto da tipkaš, tvoj se glas pretvara u tekst. Na Androidu to radi sam CollabRater na tvom uređaju i zvuk ga nikad ne napušta. Na drugim uređajima to radi usluga proizvođača, na primjer Microsofta ili Applea, i može poslati zvuk toj tvrtki. Kad CollabRater čita odgovore vlastitim glasom, zvuk nastaje na tvom uređaju. Tvoj glas nikad ne snimamo i ne čuvamo.
+Ako govoriš umjesto da tipkaš, tvoj se glas pretvara u tekst. Na Androidu i Linuxu to radi sam CollabRater na tvom uređaju i zvuk ga nikad ne napušta. Na drugim uređajima to radi usluga proizvođača, na primjer Microsofta ili Applea, i može poslati zvuk toj tvrtki. Kad CollabRater čita odgovore vlastitim glasom, zvuk nastaje na tvom uređaju. Tvoj glas nikad ne snimamo i ne čuvamo.
 ## Videopozivi
 Videopoziv se odvija u usluzi koju odabereš, kao što su Google Meet, Microsoft Teams ili Zoom. Ta tvrtka prima poziv i slijedi vlastita pravila o privatnosti. Poziv nikad ne ide preko B².
 ## Čitaj moju e-poštu

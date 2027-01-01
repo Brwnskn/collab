@@ -1,5 +1,5 @@
 // Lets calls work on your own computer, the way worker.js does it on Cloudflare. For testing only.
-import { Room } from './calls.js';
+import { MOST, Room } from './calls.js';
 
 export async function callsOn(server, app) {
   const { WebSocketServer } = await import('ws');
@@ -12,7 +12,7 @@ export async function callsOn(server, app) {
     if (problem) return no(problem.status, await problem.text());
     const room = rooms.get(name) ?? new Room();
     rooms.set(name, room);
-    if (room.size >= 4) return no(409, '{"error":"call_full"}');
+    if (room.size >= MOST) return no(409, '{"error":"call_full"}');
     doors.handleUpgrade(req, socket, head, (ws) => {
       const id = room.enter({ send: (t) => ws.send(t), close: (c) => ws.close(c) }, iceServers);
       if (!id) return ws.close(1013);

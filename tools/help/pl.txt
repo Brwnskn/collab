@@ -21,7 +21,7 @@ Nie wpisuj niczego prywatnego. Przy darmowym kluczu firma może korzystać z teg
 5. Zrób kopię zapasową, a potem ją przywróć.
 6. Obróć telefon poziomo, wypróbuj tryb ciemny i większy tekst.
 7. Przeczytaj menu, pomoc i warunki w swoim języku. Zapisz każde słowo, które jest błędne, dziwne albo nadal po angielsku.
-Rozmowa głosowa z AI działa wszędzie oprócz Linuxa. Mikser oraz edytory dźwięku i wideo działają na razie tylko na Androidzie.
+Rozmowa głosowa z AI działa wszędzie. Mikser oraz edytory dźwięku i wideo działają na razie tylko na Androidzie.
 ## Jak zgłosić problem
 Wyślij Carlowi wiadomość tą samą drogą, którą przyszła do ciebie ta kopia, osobną o każdym problemie. Aplikacja sama niczego nie zgłasza. Napisz mu:
 1. Jakie były twoje kroki i co się stało.
@@ -179,7 +179,7 @@ GIF w tym samym menu znajduje ruchome obrazki, których już używasz, albo jede
 Tylko Gemini na twoim własnym kluczu może obejrzeć film. Każda inna AI powie ci, że nie może odczytać pliku. Film idzie prosto z twojego urządzenia do firmy AI, nigdy przez nas.
 ## Mów zamiast pisać
 Dotknij mikrofonu w polu wiadomości i mów. Gdy skończysz, twoje słowa będą w polu. Nic nie zostanie wysłane, dopóki nie dotkniesz Wyślij. Aby skończyć wcześniej, dotknij mikrofonu jeszcze raz.
-Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
+Na Androidzie i Linuxie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku.
 ## Słuchanie odpowiedzi
 Dotknij Posłuchaj pod odpowiedzią. Aby usłyszeć wszystko, dotknij przycisku z suwakami obok Wspólny plan, a potem Odsłuchaj cały czat. Każda AI ma własny głos, jeśli twoje urządzenie ma dość głosów. Głosy i szybkość czytania wybierzesz w Ustawieniach. Aby przerwać, dotknij Zatrzymaj głosy.
 Android: Odpowiedzi czyta na tym urządzeniu głos stworzony przez komputer.
@@ -320,7 +320,7 @@ Mikser ma 3, 5, 7, 11, 17 lub 19 kanałów. Otwórz dźwięk w kanale, a potem u
 ## Przycinanie dźwięku lub filmu
 W edytorze dźwięku możesz przyciąć oba końce dźwięku, zmienić głośność oraz dodać łagodne wejście i wyjście. W edytorze wideo możesz przyciąć oba końce filmu i usunąć dźwięk. Cięcie może zacząć się chwilę wcześniej, niż wybierzesz, bo film może się zaczynać tylko od pełnego obrazu. Twoje własne pliki nigdy się nie zmieniają. Oba działają na telefonach i tabletach z Androidem.
 ## Wideorozmowa: CollabRater
-Do 4 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfrowane. CollabRater nie widzi ani nie słyszy rozmowy i niczego z niej nie zachowuje.
+Do 8 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfrowane. CollabRater nie widzi ani nie słyszy rozmowy i niczego z niej nie zachowuje. Gdy jest więcej niż 4 osoby, obrazy się zmniejszają, żeby każde urządzenie nadążało.
 1. Otwórz menu i dotknij Narzędzia.
 2. Dotknij Wideorozmowa, a potem Rozpocznij nową rozmowę wideo.
 3. Dotknij Kopiuj i wyślij zaproszenie pozostałym.
@@ -352,13 +352,13 @@ Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera teams.m
 4. W Zoom skopiuj link z zaproszeniem i wyślij go innym.
 Aby dołączyć do czyjejś rozmowy, skopiuj link z zaproszenia. Zawiera zoom.us. Wklej go w CollabRater i dotknij Dołącz do rozmowy.
 ## Rozmawianie z AI na głos
-To działa na Androidzie, iPhonie, iPadzie, Macu i w Windows. Nie działa na Linuxie.
+To działa na Androidzie, iPhonie, iPadzie, Macu, w Windows i na Linuxie.
 1. Dotknij Rozmowa głosowa pod polem wiadomości.
 2. Powiedz, czego chcesz. Gdy przestaniesz mówić, wiadomość zostanie wysłana.
 3. AI odpowiadają na głos, każda własnym. Potem znowu twoja kolej.
 Na Androidzie możesz też przerwać: po prostu zacznij mówić, a AI przestanie i posłucha. Dlatego mikrofon jest włączony, dopóki nie zakończysz rozmowy. Na każdym urządzeniu możesz dotknąć mikrofonu, gdy AI mówi. Przestanie i będzie twoja kolej.
 Jeśli żadna AI nie może odpowiedzieć, jedna z nich mówi dlaczego, a potem znów twoja kolej.
-Po krótkiej przerwie kolej na AI. „Hm” albo „Chwileczkę” znaczy, że cię usłyszały i odpowiedź jest w drodze. Jeśli chcesz powiedzieć coś jeszcze, dotknij mikrofonu. Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku. Aplikacja z Google Play za pierwszym razem sama pobiera głos dla twojego języka. Najlepiej przez Wi-Fi. Każda inna kopia najpierw cię pyta i mówi, jaki jest duży. Na pierwszej stronie wybierasz język, a w Ustawieniach możesz w każdej chwili wybrać inny.
+Po krótkiej przerwie kolej na AI. „Hm” albo „Chwileczkę” znaczy, że cię usłyszały i odpowiedź jest w drodze. Jeśli chcesz powiedzieć coś jeszcze, dotknij mikrofonu. Aby skończyć, dotknij Zakończ rozmowę albo nic nie mów, gdy przyjdzie twoja kolej. Każde słowo jest też zapisane w czacie. Na Androidzie i Linuxie CollabRater słucha samodzielnie, na twoim urządzeniu, we wszystkich 33 językach. Nie potrzebuje do tego klucza ani internetu, a dźwięk nigdy nie opuszcza urządzenia. Najwięcej błędów robi po irlandzku i maltańsku. Na innych urządzeniach robi to usługa głosowa Windows lub Apple. Nigdy nie przechowujemy dźwięku. Aplikacja z Google Play za pierwszym razem sama pobiera głos dla twojego języka. Najlepiej przez Wi-Fi. Każda inna kopia najpierw cię pyta i mówi, jaki jest duży. Na pierwszej stronie wybierasz język, a w Ustawieniach możesz w każdej chwili wybrać inny.
 ## Łączenie z Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dotknij plusa obok pola wiadomości, a potem Połączenia. Są też w menu, w części Narzędzia. Dotknij jednego, a potem Otwórz. Otworzy się na twoim własnym koncie. CollabRater nigdy się na nie nie loguje.
 Aby twoje AI przeczytały Dokument Google, Arkusz Google lub plik na GitHubie:
@@ -393,13 +393,13 @@ Aby przenieść czat, dotknij trzech kropek obok niego, a potem Przenieś do pro
 
 # Plany i limity
 ## Co daje darmowy plan
-Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania. Mogą też pojawiać się reklamy.
+Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania.
 ## Gdy kończą się wiadomości lub czas
 Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mniej oraz gdy zostanie godzina lub mniej. Gdy jedno z nich się skończy, pole mówi, które. Wiadomości zaczynają się od nowa następnego dnia, a czas od nowa w poniedziałek. 20 wiadomości liczy się tylko dla ograniczonych darmowych AI. Płatny plan nie ma żadnego z tych limitów.
 ## Jak liczony jest aktywny czas
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan
-Płatny plan nie ma limitu czasu, dziennego limitu 20 wiadomości ani reklam, a przy stole jest miejsce dla tylu AI, ile chcesz, zamiast trzech. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
+Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości, a przy stole jest miejsce dla tylu AI, ile chcesz, zamiast trzech. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 
@@ -431,7 +431,7 @@ Zadzwoń pod lokalny numer alarmowy. CollabRater nie jest służbą ratunkową i
 ## Zgłaszanie konta
 Jeśli myślisz, że konto należy do osoby poniżej 18 lat, otwórz Ustawienia i dotknij Zgłoś konto. Każde zgłoszenie sprawdza człowiek.
 ## Jeśli twoje konto jest zablokowane
-Konto może zostać zablokowane, jeśli wygląda na to, że należy do osoby poniżej 18 lat. Jeśli jesteś osobą dorosłą, dotknij Odblokuj moje konto, potwierdź e-mailem i zapłać kartą jednorazowo 50 centów amerykańskich. Jeśli konto zablokował człowiek, człowiek musi sprawdzić je ponownie.
+Konto może zostać zablokowane, jeśli wygląda na to, że należy do osoby poniżej 18 lat. Jeśli jesteś osobą dorosłą, dotknij Odblokuj moje konto, potwierdź e-mailem i zapłać kartą jednorazowo 2 dolary amerykańskie. Jeśli konto zablokował człowiek, człowiek musi sprawdzić je ponownie. Zapłacenie 2 dolarów go nie odblokuje.
 
 # Ustawienia
 ## Ustaw po swojemu
@@ -485,7 +485,7 @@ Czaty zostają na urządzeniu, na którym powstały, a czaty tymczasowe nigdy ni
 ## Czy CollabRater to AI?
 Nie. CollabRater to miejsce, w którym AI różnych firm pracują razem. To te firmy tworzą i prowadzą AI.
 ## Czy to jest darmowe?
-Jest darmowy plan z limitami i reklamami. Płatny plan usuwa limit czasu, dzienny limit wiadomości i reklamy.
+Jest darmowy plan z limitami. Płatny plan usuwa limit czasu i dzienny limit wiadomości.
 ## Czy na początek potrzebuję karty kredytowej?
 Nie. Rejestrujesz się e-mailem i potwierdzasz, że masz co najmniej 18 lat. Sposób płatności jest potrzebny tylko wtedy, gdy wybierzesz płatny plan. Firmy AI mogą prosić o własną kartę do płatnych kluczy.
 ## Po co używać więcej niż jednej AI?
@@ -521,7 +521,5 @@ CollabRater nie otwiera linków do znanych stron dla dorosłych. Żadna lista ni
 Aplikacja jest w 33 językach: wszystkich 24 językach urzędowych Unii Europejskiej oraz arabskim, bengalskim, chińskim uproszczonym i tradycyjnym, hindi, japońskim, rosyjskim, tureckim i ukraińskim. Aby zmienić język, otwórz menu, dotknij Więcej, potem Ustawienia, a następnie Język. Do odpowiedzi AI możesz wybrać spośród wielu innych.
 ## Jak zrezygnować?
 W sklepie, przez który płacisz. Płatny plan masz do końca miesiąca.
-## Jak usunąć reklamy?
-W płatnym planie nie ma reklam.
 ## Jak zaktualizować aplikację?
 Otwórz swój sklep z aplikacjami, znajdź CollabRater i wybierz Aktualizuj. Twoje czaty zostają.

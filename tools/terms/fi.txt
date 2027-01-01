@@ -6,7 +6,7 @@ Sinun on oltava vähintään 18-vuotias asuinpaikastasi riippumatta. Vahvistat i
 ## Mikä ei ole sallittua
 Et saa käyttää CollabRateria kenenkään uhkailuun, vahingon suunnitteluun tai vahingon aiheuttamiseen. Et saa käyttää sitä seksuaaliseen sisältöön, jossa on alle 18-vuotiaita, petokseen, mihinkään murtautumiseen tai palvelun häiritsemiseen. Synkkä tai väkivaltainen kaunokirjallisuus on sallittua, mutta todelliset ohjeet ihmisten satuttamiseen eivät ole. Voimme estää tilin, joka rikkoo näitä sääntöjä tai näyttää kuuluvan alle 18-vuotiaalle. Sovellus näyttää, miten voit pyytää uutta tarkistusta.
 ## Tilaukset ja hinta
-Ilmainen tilaus näyttää mainoksia ja antaa 10 tuntia aktiivista aikaa viikossa. Käyttämätön aika ei siirry eteenpäin, ja tunnit alkavat alusta maanantaina. Maksullisessa tilauksessa ei ole mainoksia eikä viikoittaista aikarajaa. Koko hinta näytetään ennen kuin maksat. Tilaus uusiutuu joka kuukausi, kunnes perut sen.
+Ilmainen tilaus antaa 10 tuntia aktiivista aikaa viikossa. Käyttämätön aika ei siirry eteenpäin, ja tunnit alkavat alusta maanantaina. Maksullisessa tilauksessa ei ole viikoittaista aikarajaa. Koko hinta näytetään ennen kuin maksat. Tilaus uusiutuu joka kuukausi, kunnes perut sen.
 ## Omat avaimesi ja tekoälyjen hinta
 Avaimet tulevat tekoäly-yrityksiltä, eivät meiltä. Avaimesi on sopimus sinun ja kyseisen yrityksen välillä. Sinä valitset tekoäly-yritykset ja maksat niille suoraan niiden hintojen ja sääntöjen mukaan. CollabRater ei myy tekoälyä, ei päätä näistä hinnoista eikä seuraa tai maksa näitä kuluja. Hinnat voivat muuttua milloin tahansa.
 ## Bottitiimit
@@ -47,7 +47,7 @@ Jokainen käyttämäsi tekoäly-yritys saa sen, mitä lähetät sen tekoälylle,
 ## Turvallisuus
 Viesteistä tarkistetaan uhkaukset, lapsiin kohdistuva vahinko, hengenvaara ja merkit siitä, että käyttäjä on alle 18-vuotias. Vakavan vaaran yhteydessä voidaan säilyttää merkintä vaaran laadusta, ihminen voi tarkastella sitä ja viranomaisille voidaan ilmoittaa silloin, kun laki sitä edellyttää tai sen sallii. Jos saamme tietää alle 18-vuotiaita koskevasta seksuaalisesta aineistosta, ilmoitamme siitä viranomaisille. Yhdysvalloissa teemme sen National Center for Missing & Exploited Children -järjestön CyberTiplinen kautta.
 ## Ääni
-Jos puhut kirjoittamisen sijaan, äänesi muutetaan tekstiksi. Androidissa CollabRater tekee sen itse laitteellasi, eikä ääni koskaan poistu siitä. Muilla laitteilla sen tekee valmistajan palvelu, kuten Microsoft tai Apple, ja se voi lähettää äänen kyseiselle yritykselle. Kun CollabRater lukee vastauksia omalla äänellään, ääni luodaan laitteellasi. Emme koskaan nauhoita tai säilytä ääntäsi.
+Jos puhut kirjoittamisen sijaan, äänesi muutetaan tekstiksi. Androidissa ja Linuxissa CollabRater tekee sen itse laitteellasi, eikä ääni koskaan poistu siitä. Muilla laitteilla sen tekee valmistajan palvelu, kuten Microsoft tai Apple, ja se voi lähettää äänen kyseiselle yritykselle. Kun CollabRater lukee vastauksia omalla äänellään, ääni luodaan laitteellasi. Emme koskaan nauhoita tai säilytä ääntäsi.
 ## Videopuhelut
 Videopuhelu käydään valitsemassasi palvelussa, kuten Google Meetissä, Microsoft Teamsissa tai Zoomissa. Kyseinen yritys saa puhelun ja noudattaa omia tietosuojasääntöjään. Puhelu ei koskaan kulje B²:n kautta.
 ## Lue sähköpostini

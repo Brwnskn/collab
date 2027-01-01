@@ -16,7 +16,7 @@ fetch() { # name, folder, fingerprint
 }
 ear=sherpa-onnx-moonshine-base-en-quantized-2026-02-27
 voice=sherpa-onnx-supertonic-3-tts-int8-2026-05-11
-# The app listens itself on Android only. EARS=0 leaves the ears out of every other copy, which makes it about 580 MB smaller.
+# The app listens itself on Android and Linux. EARS=0 leaves the ears out of the Windows and Apple copies, which makes them about 580 MB smaller.
 [ "${EARS:-1}" = 1 ] || WORLD_EAR=0
 if [ "${EARS:-1}" = 1 ]; then fetch $ear asr-models 43232c1d13013d37317163baec3135bd771a186a4356f28c889bab453bb0e891; fi
 fetch $voice tts-models 82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427

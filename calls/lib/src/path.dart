@@ -10,9 +10,9 @@ class PathChoice implements TopologyTransitionStrategy {
 
   final int failuresBeforeRelay;
 
-  /// Everyone sends to everyone, so more than four is too much for a phone.
+  /// Everyone sends to everyone. With more than four people each device sends smaller pictures, see [PictureSize].
   /// The server holds the same line.
-  static const mostPeople = 4;
+  static const mostPeople = 8;
 
   @override
   TransportMode? evaluateNextMode({
@@ -40,8 +40,8 @@ class PathChoice implements TopologyTransitionStrategy {
       case TransportMode.p2pMesh:
         await negotiator.restartIce();
       case TransportMode.sfuRelay:
-        // Calls with more than four people need a server in the middle, and that isn't built.
-        throw UnsupportedError('Calls with more than $mostPeople people are not built yet');
+        // A company's server in the middle would cost money for each GB and could look inside, so calls go without one.
+        throw UnsupportedError('Calls go from device to device, for up to $mostPeople people');
     }
   }
 }

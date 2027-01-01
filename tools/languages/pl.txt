@@ -35,8 +35,8 @@
 35|Niektóre dane o twoim kraju się nie zgadzały. Sprawdzi to człowiek.
 36|Twoje konto
 37|Zalogowano jako {email}
-38|Plan: darmowy. 10 godzin tygodniowo i 20 wiadomości dziennie z wbudowanymi AI, z reklamami.
-39|Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie, bez reklam.
+38|Plan: darmowy. 10 godzin tygodniowo i 20 wiadomości dziennie z wbudowanymi AI.
+39|Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie.
 40|Zalogowane urządzenia
 41|To urządzenie
 42|Wyloguj się
@@ -75,7 +75,7 @@
 75|Wybierz hasło z co najmniej 8 znaków. Utraconego hasła nie da się odzyskać. Twoich kluczy AI nie ma w kopii.
 76|Duże pliki kosztują więcej z własnym kluczem.
 77|To konto jest zablokowane
-78|CollabRater jest dla dorosłych od 18 lat, a to konto może należeć do kogoś młodszego. Jeśli jesteś dorosły, potwierdź to e-mailem i zapłać jednorazowo 50 centów kartą, aby je odblokować. Jeśli jesteś w niebezpieczeństwie, zadzwoń pod lokalny numer alarmowy.
+78|CollabRater jest dla dorosłych od 18 lat, a to konto może należeć do kogoś młodszego. Jeśli jesteś dorosły, potwierdź to e-mailem i zapłać jednorazowo 2 dolary amerykańskie kartą, aby je odblokować. Jeśli jesteś w niebezpieczeństwie, zadzwoń pod lokalny numer alarmowy.
 79|Odblokuj moje konto
 80|Możesz zrezygnować w każdej chwili w sklepie, w którym płaciłeś. Zachowasz płatny plan do końca miesiąca.
 81|Czat
@@ -155,7 +155,7 @@
 157|Jasny
 158|Posłuchaj
 159|ChatGPT, Claude, Gemini i Perplexity wymagają twojego klucza.
-160|{price} miesięcznie: bez limitu czasu, bez limitu 20 wiadomości dziennie, bez reklam. AI są osobno.
+160|{price} miesięcznie: bez limitu czasu, bez limitu 20 wiadomości dziennie. AI są osobno.
 161|Nie masz jeszcze klucza? Zacznij od ograniczonych darmowych AI.
 162|Długa
 163|Wygląd
@@ -316,8 +316,8 @@
 321|Gemini Flash jest darmowy, bo Google może używać twoich wiadomości do ulepszania swoich produktów, a ludzie mogą je tam czytać. Nie wysyłaj niczego prywatnego.
 322|Stwórzmy coś razem
 323|Uruchamianie CollabRatera… {seconds} s
-324|Twój e-mail jest potwierdzony. Jeśli jesteś dorosły, zapłać jednorazowo 50 centów kartą, a potem wróć i dotknij przycisku ponownie.
-325|To konto zablokował człowiek, więc człowiek musi je sprawdzić.
+324|Twój e-mail jest potwierdzony. Jeśli jesteś dorosły, zapłać jednorazowo 2 dolary amerykańskie kartą, a potem wróć i dotknij przycisku ponownie.
+325|To konto zablokował człowiek, więc człowiek musi je sprawdzić. Zapłacenie 2 dolarów go nie odblokuje.
 326|Nie udało się wysłać e-maila. Spróbuj ponownie za minutę.
 327|Ograniczone darmowe AI osiągnęły limit firm, które je prowadzą. Spróbuj później lub użyj własnego klucza.
 328|Ograniczone darmowe AI nie są jeszcze dostępne. Możesz użyć własnego klucza.
@@ -622,7 +622,7 @@
 646|Odpowiedzi czyta na tym urządzeniu głos stworzony przez komputer.
 647|Ostatnia rozmowa, w sekundach od chwili, gdy przestajesz mówić. Twoje słowa: {words}. Pierwsza odpowiedź: {answer}. Pierwszy dźwięk: {sound}.
 648|Wideorozmowa
-649|Do 4 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfrowane. CollabRater nie widzi ani nie słyszy rozmowy i niczego z niej nie zachowuje.
+649|Do 8 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfrowane. CollabRater nie widzi ani nie słyszy rozmowy i niczego z niej nie zachowuje. Gdy jest więcej niż 4 osoby, obrazy się zmniejszają, żeby każde urządzenie nadążało.
 650|Wyślij to zaproszenie pozostałym. Działa przez 12 godzin.
 651|Wklej otrzymane zaproszenie
 652|Rozłącz się
@@ -630,7 +630,7 @@
 654|Druga kamera
 655|Nikogo innego jeszcze tu nie ma.
 656|Łączenie…
-657|Ta rozmowa jest pełna. Mogą w niej być najwyżej 4 osoby.
+657|Ta rozmowa jest pełna. Może w niej być najwyżej 8 osób.
 658|To zaproszenie już nie działa. Poproś o nowe.
 659|Urządzenia nie mogą się ze sobą połączyć. Spróbuj innego połączenia z internetem.
 660|CollabRater nie może użyć kamery lub mikrofonu. Zezwól na nie w ustawieniach swojego urządzenia. Pozostałych i tak możesz widzieć i słyszeć.

@@ -21,7 +21,7 @@ Neraksti neko privātu. Ja atslēga ir bez maksas, uzņēmums var izmantot to, k
 5. Izveido rezerves kopiju un tad to atjauno.
 6. Pagriez tālruni uz sāniem un izmēģini tumšo režīmu un lielāku tekstu.
 7. Izlasi izvēlnes, palīdzību un noteikumus savā valodā. Pieraksti katru vārdu, kas ir nepareizs, dīvains vai joprojām angliski.
-Saruna ar MI balsī darbojas visur, izņemot Linux. Mikseris un skaņas un video redaktori pagaidām darbojas tikai Android ierīcēs.
+Saruna ar MI balsī darbojas visur. Mikseris un skaņas un video redaktori pagaidām darbojas tikai Android ierīcēs.
 ## Kā ziņot par problēmu
 Raksti Karlam tādā pašā veidā, kā saņēmi šo kopiju, par katru problēmu atsevišķi. Lietotne pati neko neziņo. Pasaki viņam:
 1. Ko tu darīji un kas notika.
@@ -179,7 +179,7 @@ GIF tajā pašā izvēlnē atrod kustīgos attēlus, ko jau esi lietojis, vai k�
 Video var skatīties tikai Gemini ar tavu paša atslēgu. Jebkurš cits MI tev pasaka, ka nevar nolasīt failu. Video iet tieši no tavas ierīces uz MI uzņēmumu, nekad caur mums.
 ## Runā, nevis raksti
 Pieskaries mikrofonam ziņas laukā un runā. Kad beigsi, tavi vārdi būs laukā. Nekas netiek nosūtīts, kamēr nepieskaries Sūtīt. Lai beigtu agrāk, vēlreiz pieskaries mikrofonam.
-Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
+Android un Linux ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam.
 ## Klausies atbildes
 Pieskaries Klausīties zem atbildes. Lai dzirdētu visu, pieskaries slīdņu pogai blakus Kopīgais plāns, tad Noklausīties visu čatu. Katram MI ir sava balss, ja tavā ierīcē balsu pietiek. Balsis un lasīšanas ātrumu vari izvēlēties sadaļā Iestatījumi. Lai beigtu, pieskaries Apturēt balsis.
 Android: Atbildes šajā ierīcē nolasa datora radīta balss.
@@ -320,7 +320,7 @@ Mikserim ir 3, 5, 7, 11, 17 vai 19 kanāli. Kanālā atver skaņu un tad iestati
 ## Apgriez skaņu vai video
 Skaņas redaktorā vari apgriezt abus skaņas galus, mainīt tās skaļumu un pievienot pakāpenisku sākumu un beigas. Video redaktorā vari apgriezt abus video galus un noņemt tā skaņu. Griezums var sākties mirkli agrāk nekā izvēlēts, jo video var sākties tikai ar pilnu kadru. Tavi paša faili nekad netiek mainīti. Abi darbojas Android tālruņos un planšetēs.
 ## Videozvans: CollabRater
-Līdz 4 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā.
+Līdz 8 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā. Ja cilvēku ir vairāk par 4, attēli kļūst mazāki, lai katra ierīce tiktu līdzi.
 1. Atver izvēlni un pieskaries Rīki.
 2. Pieskaries Videozvans, tad Sākt jaunu zvanu.
 3. Pieskaries Kopēt un nosūti ielūgumu pārējiem.
@@ -352,13 +352,13 @@ Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir teams
 4. Zoom lietotnē nokopē ielūguma saiti un nosūti to pārējiem.
 Lai pievienotos cita cilvēka zvanam, nokopē saiti no ielūguma. Tajā ir zoom.us. Ielīmē to CollabRater un pieskaries Pievienoties zvanam.
 ## Runā skaļi ar saviem MI
-Tas darbojas Android, iPhone, iPad, Mac un Windows ierīcēs. Linux tas nedarbojas.
+Tas darbojas Android, iPhone, iPad, Mac, Windows un Linux ierīcēs.
 1. Pieskaries Runāt zem ziņas lauka.
 2. Pasaki, ko vēlies. Kad beidz runāt, tas tiek nosūtīts.
 3. MI atbild skaļi, katrs savā balsī. Tad atkal ir tava kārta.
 Android ierīcē vari arī pārtraukt: vienkārši sāc runāt, un MI apklust un klausās. Tāpēc mikrofons paliek ieslēgts, līdz tu beidz sarunu. Jebkurā ierīcē vari pieskarties mikrofonam, kamēr MI runā. Tas apklust, un ir tava kārta.
 Ja neviens MI nevar atbildēt, viens no tiem pasaka, kāpēc, un tad atkal ir tava kārta.
-Pēc īsas pauzes ir MI kārta. “Hm” vai “Vienu mirkli” nozīmē, ka tie tevi dzirdēja un atbilde nāk. Ja gribēji teikt vēl kaut ko, pieskaries mikrofonam. Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam. Lietotne no Google Play pirmajā reizē pati lejupielādē tavas valodas balsi. Vislabāk ar Wi-Fi. Visas citas kopijas vispirms pajautā un pasaka, cik tā ir liela. Pirmajā lapā izvēlies savu valodu, un Iestatījumos jebkurā laikā vari izvēlēties citu.
+Pēc īsas pauzes ir MI kārta. “Hm” vai “Vienu mirkli” nozīmē, ka tie tevi dzirdēja un atbilde nāk. Ja gribēji teikt vēl kaut ko, pieskaries mikrofonam. Lai beigtu, pieskaries Beigt sarunu vai savā kārtā neko nesaki. Katrs vārds tiek arī pierakstīts čatā. Android un Linux ierīcē CollabRater klausās pats, tavā ierīcē, visās 33 valodās. Tam nevajag ne atslēgu, ne internetu, un skaņa nekad neatstāj ierīci. Visvairāk kļūdu tas pieļauj īru un maltiešu valodā. Citās ierīcēs to dara Windows vai Apple balss pakalpojums. Mēs skaņu nekad neglabājam. Lietotne no Google Play pirmajā reizē pati lejupielādē tavas valodas balsi. Vislabāk ar Wi-Fi. Visas citas kopijas vispirms pajautā un pasaka, cik tā ir liela. Pirmajā lapā izvēlies savu valodu, un Iestatījumos jebkurā laikā vari izvēlēties citu.
 ## Savieno Google Drive, Google Docs, Google Calendar, OneDrive un GitHub
 Pieskaries plusam blakus ziņas laukam un tad Savienojumi. Tie ir arī izvēlnē zem Rīki. Pieskaries vienam un tad Atvērt. Tas atveras tavā paša kontā. CollabRater tajā nekad nepiesakās.
 Lai tavi MI izlasītu Google dokumentu, Google izklājlapu vai failu no GitHub:
@@ -393,13 +393,13 @@ Lai pārvietotu čatu, pieskaries trim punktiem tam blakus un tad Pārvietot uz 
 
 # Plāni un ierobežojumi
 ## Ko dod bezmaksas plāns
-Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto. Vari redzēt arī reklāmas.
+Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto.
 ## Kad beidzas ziņas vai laiks
 Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un kad atlikusi stunda vai mazāk. Kad viens no tiem beidzas, lodziņš pasaka, kurš. Ziņas sākas no jauna nākamajā dienā, laiks pirmdien. Šīs 20 ziņas skaitās tikai ierobežotajiem bezmaksas MI. Maksas plānā nav neviena no šiem ierobežojumiem.
 ## Kā skaita aktīvo laiku
 Laiks tiek skaitīts, kamēr čato, vienreiz par visiem kopā. Stunda ar trīsdesmit botiem joprojām ir viena stunda. Tas apstājas, kad 10 minūtes nekas nenotiek. Vecos čatus un plānus vienmēr vari lasīt, arī tad, kad stundas ir izlietotas.
 ## Ko dod maksas plāns
-Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, nav reklāmu, un pie galda ir vieta tik daudziem MI, cik vēlies, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
+Maksas plānā nav laika ierobežojuma, nav 20 ziņu dienas robežas, un pie galda ir vieta tik daudziem MI, cik vēlies, nevis trim. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 
@@ -431,7 +431,7 @@ Zvani uz vietējo ārkārtas palīdzības numuru. CollabRater nav ārkārtas die
 ## Ziņo par kontu
 Ja domā, ka konts pieder kādam, kas jaunāks par 18 gadiem, atver Iestatījumi un pieskaries Ziņot par kontu. Katru ziņojumu izskata cilvēks.
 ## Ja tavs konts ir bloķēts
-Kontu var bloķēt, ja šķiet, ka tas pieder kādam, kas jaunāks par 18 gadiem. Ja tev ir 18 gadu vai vairāk, pieskaries Atbloķēt manu kontu, apstiprini pa e-pastu un ar karti vienreiz samaksā 50 ASV centus. Ja kontu bloķēja cilvēks, cilvēkam tas ir jāizskata vēlreiz.
+Kontu var bloķēt, ja šķiet, ka tas pieder kādam, kas jaunāks par 18 gadiem. Ja tev ir 18 gadu vai vairāk, pieskaries Atbloķēt manu kontu, apstiprini pa e-pastu un ar karti vienreiz samaksā 2 ASV dolārus. Ja kontu bloķēja cilvēks, cilvēkam tas ir jāizskata vēlreiz. 2 dolāru samaksa to neatbloķē.
 
 # Iestatījumi
 ## Pielāgo sev
@@ -485,7 +485,7 @@ Palielini multivides skaļumu. Ja ierīcē nav balsu, pievieno kādu tās teksta
 ## Vai CollabRater ir MI?
 Nē. CollabRater ir vieta, kur kopā strādā dažādu uzņēmumu MI. Šie uzņēmumi MI veido un uztur.
 ## Vai tas ir bez maksas?
-Ir bezmaksas plāns ar ierobežojumiem un reklāmām. Maksas plāns noņem laika ierobežojumu, dienas ziņu robežu un reklāmas.
+Ir bezmaksas plāns ar ierobežojumiem. Maksas plāns noņem laika ierobežojumu un dienas ziņu robežu.
 ## Vai man vajag kredītkarti, lai sāktu?
 Nē. Tu piesakies ar savu e-pastu un apstiprini, ka tev ir 18 gadu vai vairāk. Maksāšanas veids vajadzīgs tikai tad, ja izvēlies maksas plānu. MI uzņēmumi maksas atslēgām var prasīt karti paši.
 ## Kāpēc izmantot vairāk nekā vienu MI?
@@ -521,7 +521,5 @@ CollabRater neatver saites uz zināmām pieaugušo vietnēm. Neviens saraksts ne
 Lietotne ir pieejama 33 valodās: visās 24 Eiropas Savienības oficiālajās valodās, kā arī arābu, bengāļu, hindi, japāņu, krievu, turku, ukraiņu, vienkāršotajā ķīniešu un tradicionālajā ķīniešu valodā. Lai mainītu valodu, atver izvēlni, pieskaries Vairāk, tad Iestatījumi un Valoda. MI atbildēm vari izvēlēties no daudz vairāk valodām.
 ## Kā atcelt plānu?
 Veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām.
-## Kā noņemt reklāmas?
-Maksas plānā reklāmu nav.
 ## Kā atjaunināt lietotni?
 Atver savu lietotņu veikalu, atrodi CollabRater un izvēlies Atjaunināt. Tavi čati paliek.

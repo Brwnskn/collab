@@ -217,6 +217,7 @@ class _MainScreenState extends State<MainScreen> {
   @override
   void initState() {
     super.initState();
+    speech.hearsHere = () => _inside && insideVoice.hears(_voiceOf);
     // Only a copy that was built with the voice in it has one. Then no other company speaks, on any system.
     unawaited(insideVoice.here.then((here) {
       if (!mounted || !here) return;
@@ -461,8 +462,11 @@ class _MainScreenState extends State<MainScreen> {
             : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
   }
 
-  /// True when this copy of the app has its own ear and voice in it. The ear is used on Android only.
+  /// True when this copy of the app has its own voice in it, and on Android and Linux its own ear too.
   bool _inside = false;
+
+  /// True when the app listens by itself. On Android always, there with the user's own key where the ear is missing.
+  bool _listensItself(String code) => Platform.isAndroid || (Platform.isLinux && _inside && insideVoice.hears(code));
 
   Future<void> _read(List<Message> messages) {
     _ownVoice();
@@ -549,7 +553,8 @@ class _MainScreenState extends State<MainScreen> {
   Future<String?>? _over;
   bool _cut = false;
 
-  /// From here on the user can cut in. On Android only: there the app has a microphone of its own.
+  /// From here on the user can cut in by voice. On Android only: there the microphone leaves out what the device itself plays.
+  /// On the other devices, Linux too, the user taps.
   void _watchTurns(String language) {
     speech.onStart = (ai) {
       _turns.onAiSpeechStarted(aiAgentPeerId: ai);
@@ -587,17 +592,17 @@ class _MainScreenState extends State<MainScreen> {
     if (w.busy) w.stopAnswers();
   }
 
-  /// Listens to one thing, without any window of Google's. On Android the user's own AI key turns the sound into words,
-  /// and nothing else can: Google's listener is not in the app. Other devices use their own.
+  /// Listens to one thing, without any window of Google's. On Android and Linux the app's own ear turns the sound into words,
+  /// on Android the user's own AI key where the ear can't. Google's listener is not in the app. Other devices use their own.
   Future<String?> _hear(String language, {bool over = false}) async {
     final code = language.split('-').first;
-    if (!Platform.isAndroid) return listenHere(language);
+    if (!_listensItself(code)) return listenHere(language);
     final alone = _inside && insideVoice.hears(code);
     if (!alone && w.hearing(code) == null) return null;
     if (_inside) insideVoice.wake(code, voice: _talking);
     final sound = await hearHere(over: over, talk: _talking);
     if (sound == null) return null;
-    // Ear.kt waits for that much quiet before it hands over the sound.
+    // Ear.kt and linux.dart wait for that much quiet before they hand over the sound.
     talkTimes.stopped(Duration(milliseconds: _talking ? 500 : 900));
     if (alone) {
       final words = await insideVoice.words(sound, language: language);
@@ -623,7 +628,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<bool> _voiceNotice() async {
     final t = T.of(context);
     final code = Localizations.localeOf(context).languageCode;
-    final hears = Platform.isAndroid && _inside && insideVoice.hears(code), speaks = _inside && insideVoice.speaks(code);
+    final hears = InsideVoice.listens && _inside && insideVoice.hears(code), speaks = _inside && insideVoice.speaks(code);
     final ear = Platform.isAndroid && !hears ? w.hearing(code) : null;
     if (Platform.isAndroid && !hears && ear == null) {
       if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);
@@ -764,7 +769,7 @@ class _MainScreenState extends State<MainScreen> {
     // The microphone would hear the AIs.
     await speech.stop();
     // Windows has a typing window of its own, which writes straight into the box.
-    if (!Platform.isWindows && (!Platform.isLinux || speech.talkForTests)) {
+    if (!Platform.isWindows && (!Platform.isLinux || speech.canTalk)) {
       if (!mounted) return;
       final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
       try {
@@ -2102,7 +2107,7 @@ class _MainScreenState extends State<MainScreen> {
               )]),
             ),
           ),
-          // Linux has no voice typing of its own to open.
+          // Linux has no voice typing of its own to open, so there it takes the app's own ear.
           // One tap, and what the user says is written in the box.
           if (speech.canTalk || !Platform.isLinux)
             IconButton(key: const Key('mic'), tooltip: t.typeWhatISay, color: Colors.black, icon: Icon(!_talking && speech.speaking.value == 'user' ? Icons.mic : Icons.mic_none), onPressed: _canTapIn ? () => _cutIn(tapped: true) : _talking ? null : _mic),

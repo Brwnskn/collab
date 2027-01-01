@@ -21,7 +21,7 @@ Skriv ikke noget privat. Med en gratis nøgle må firmaet måske bruge det, du s
 5. Lav en sikkerhedskopi, og gendan den bagefter.
 6. Vend telefonen på siden, og prøv mørk tilstand og større tekst.
 7. Læs menuerne, hjælpen og vilkårene på dit sprog. Notér hvert ord, der er forkert, mærkeligt eller stadig på engelsk.
-Samtale med AI’erne med stemmen virker overalt undtagen på Linux. Mixeren og lyd- og videoredigering virker foreløbig kun på Android.
+Samtale med AI’erne med stemmen virker overalt. Mixeren og lyd- og videoredigering virker foreløbig kun på Android.
 ## Sådan melder du et problem
 Send Carl en besked på samme måde, som du fik denne kopi, én besked for hvert problem. Appen melder ikke selv noget. Fortæl ham:
 1. Hvad du gjorde, og hvad der skete.
@@ -179,7 +179,7 @@ GIF, i samme menu, finder levende billeder, du har brugt før, eller et på din 
 Kun Gemini på din egen nøgle kan se en video. Alle andre AI’er siger, at de ikke kan læse filen. Videoen går direkte fra din enhed til AI-firmaet, aldrig gennem os.
 ## Tal i stedet for at skrive
 Tryk på mikrofonen i beskedfeltet, og tal. Når du holder op, står dine ord i feltet. Intet bliver sendt, før du trykker på Send. Vil du slutte før, så tryk på mikrofonen igen.
-På Android lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
+På Android og Linux lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden.
 ## Hør svarene
 Tryk på Lyt under et svar. Vil du høre det hele, så tryk på knappen med skydere ved siden af Fælles plan og derefter på Hør hele chatten. Hver AI har sin egen stemme, når din enhed har nok stemmer. Du kan vælge stemmerne og læsehastigheden i Indstillinger. Tryk på Stop stemmerne for at stoppe.
 Android: Svarene bliver læst op på denne enhed af en computerskabt stemme.
@@ -320,7 +320,7 @@ Mixerpulten har 3, 5, 7, 11, 17 eller 19 kanaler. Åbn en lyd i en kanal, og ind
 ## Klip en lyd eller en video
 I lydeditoren kan du klippe begge ender af en lyd, ændre lydstyrken og lade den tone ind og ud. I videoeditoren kan du klippe begge ender af en video og fjerne lyden. Et klip kan begynde et øjeblik tidligere, end du valgte, fordi en video kun kan starte på et helt billede. Dine egne filer bliver aldrig ændret. Begge virker på Android-telefoner og Android-tablets.
 ## Videoopkald: CollabRater
-Op til 4 personer ser og hører hinanden. Billede og lyd er krypteret undervejs. CollabRater kan ikke se eller høre opkaldet og gemmer intet af det.
+Op til 8 personer ser og hører hinanden. Billede og lyd er krypteret undervejs. CollabRater kan ikke se eller høre opkaldet og gemmer intet af det. Med mere end 4 personer bliver billederne mindre, så alle enheder kan følge med.
 1. Åbn menuen, og tryk på Værktøjer.
 2. Tryk på Videoopkald og så på Start et nyt opkald.
 3. Tryk på Kopiér, og send invitationen til de andre.
@@ -352,13 +352,13 @@ Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeh
 4. Kopier invitationslinket i Zoom, og send det til de andre.
 Vil du deltage i en andens opkald, så kopier linket fra invitationen. Det indeholder zoom.us. Sæt det ind i CollabRater, og tryk på Deltag i opkaldet.
 ## Tal med dine AI’er
-Det virker på Android, iPhone, iPad, Mac og Windows. Det virker ikke på Linux.
+Det virker på Android, iPhone, iPad, Mac, Windows og Linux.
 1. Tryk på Tal sammen under beskedfeltet.
 2. Sig det, du vil. Når du holder op med at tale, bliver det sendt.
 3. AI’erne svarer højt, hver med sin egen stemme. Så er det din tur igen.
 På Android kan du også afbryde: Begynd bare at tale, så stopper AI'en og lytter. Derfor er mikrofonen tændt, indtil du afslutter samtalen. På alle enheder kan du trykke på mikrofonen, mens en AI taler. Den stopper, og så er det din tur.
 Hvis ingen AI kan svare, siger en af dem hvorfor, og så er det din tur igen.
-Efter en kort pause er det AI’ernes tur. Et “Hm” eller “Et øjeblik” betyder, at de har hørt dig, og at svaret er på vej. Ville du sige mere, så tryk på mikrofonen. Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden. Appen fra Google Play henter selv stemmen til dit sprog første gang. Det går bedst på wi-fi. Alle andere kopier spørger dig først og siger, hvor stor den er. På den første side vælger du dit sprog, og i Indstillinger kan du altid vælge et andet.
+Efter en kort pause er det AI’ernes tur. Et “Hm” eller “Et øjeblik” betyder, at de har hørt dig, og at svaret er på vej. Ville du sige mere, så tryk på mikrofonen. Vil du slutte, så tryk på Afslut samtalen, eller sig ingenting, når det er din tur. Hvert ord bliver også skrevet i chatten. På Android og Linux lytter CollabRater selv, på din enhed, på alle 33 sprog. Det kræver hverken nøgle eller internet, og lyden forlader aldrig enheden. Den laver flest fejl på irsk og maltesisk. På andre enheder gør stemmetjenesten fra Windows eller Apple det. Vi gemmer aldrig lyden. Appen fra Google Play henter selv stemmen til dit sprog første gang. Det går bedst på wi-fi. Alle andere kopier spørger dig først og siger, hvor stor den er. På den første side vælger du dit sprog, og i Indstillinger kan du altid vælge et andet.
 ## Forbind Google Drive, Google Docs, Google Calendar, OneDrive og GitHub
 Tryk på plusset ved siden af beskedfeltet og derefter på Forbindelser. De er også i menuen under Værktøjer. Tryk på en og derefter på Åbn. Den åbner på din egen konto. CollabRater logger aldrig ind på den.
 Sådan lader du dine AI’er læse et Google-dokument, et Google-regneark eller en fil på GitHub:
@@ -393,13 +393,13 @@ Vil du flytte en chat, så tryk på de tre prikker ved siden af den og derefter 
 
 # Abonnementer og grænser
 ## Hvad det gratis abonnement giver dig
-Du får 10 timers aktiv tid om ugen på dine egne nøgler. Tiden tæller også, mens et hold af botter arbejder for dig. Brug dem alle på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt op, stopper chatten til mandag. De beskeder og den tid, du har tilbage, vises i én boks på hver sin linje. Begge tæller ned, mens du bruger dem. Du kan også se reklamer.
+Du får 10 timers aktiv tid om ugen på dine egne nøgler. Tiden tæller også, mens et hold af botter arbejder for dig. Brug dem alle på én gang eller cirka 1 time og 26 minutter om dagen. Når de er brugt op, stopper chatten til mandag. De beskeder og den tid, du har tilbage, vises i én boks på hver sin linje. Begge tæller ned, mens du bruger dem.
 ## Når beskeder eller tid slipper op
 Boksen under beskedfeltet advarer dig, når der er fem beskeder eller færre tilbage, og når der er en time eller mindre tilbage. Når en af delene er brugt op, siger boksen hvilken. Beskeder begynder igen dagen efter, og tiden begynder igen på mandag. De 20 beskeder tæller kun for de begrænsede gratis AI’er. Det betalte abonnement har ingen af de to grænser.
 ## Sådan tælles aktiv tid
 Tiden tæller, mens du chatter, én gang for det hele. En time med tredive botter er stadig én time. Den holder pause, når der ikke er sket noget i 10 minutter. Du kan altid læse gamle chats og planer, også når timerne er brugt op.
 ## Hvad det betalte abonnement giver dig
-Det betalte abonnement har ingen tidsgrænse, intet dagligt loft på 20 beskeder, ingen annoncer og plads til så mange AI’er ved bordet, du vil, i stedet for tre. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
+Det betalte abonnement har ingen tidsgrænse, intet dagligt loft på 20 beskeder og plads til så mange AI’er ved bordet, du vil, i stedet for tre. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
 ## Opsig
 Opsig i den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter. Butikkens betalinger stopper ikke, fordi du sletter din CollabRater-konto, så opsig dér først.
 
@@ -431,7 +431,7 @@ Ring til dit lokale alarmnummer. CollabRater er ikke en alarmtjeneste, og ingen 
 ## Anmeld en konto
 Hvis du tror, at en konto tilhører en person under 18 år, så åbn Indstillinger, og tryk på Anmeld en konto. Et menneske gennemgår hver anmeldelse.
 ## Hvis din konto er spærret
-En konto kan blive spærret, hvis den ser ud til at tilhøre en person under 18 år. Er du voksen, så tryk på Åbn min konto igen, bekræft via e-mail, og betal et engangsbeløb på 50 amerikanske cent med kort. Hvis et menneske har spærret kontoen, skal et menneske se på den igen.
+En konto kan blive spærret, hvis den ser ud til at tilhøre en person under 18 år. Er du voksen, så tryk på Åbn min konto igen, bekræft via e-mail, og betal et engangsbeløb på 2 amerikanske dollar med kort. Hvis et menneske har spærret kontoen, skal et menneske se på den igen. Den bliver ikke åbnet, fordi du betaler 2 dollar.
 
 # Indstillinger
 ## Gør det til dit eget
@@ -485,7 +485,7 @@ Chats bliver på den enhed, hvor du lavede dem, og midlertidige chats bliver ald
 ## Er CollabRater en AI?
 Nej. CollabRater er stedet, hvor AI’er fra forskellige firmaer arbejder sammen. Det er de firmaer, der laver og driver AI’erne.
 ## Er det gratis?
-Der er et gratis abonnement med grænser og annoncer. Det betalte abonnement fjerner tidsgrænsen, det daglige loft over beskeder og annoncerne.
+Der er et gratis abonnement med grænser. Det betalte abonnement fjerner tidsgrænsen og det daglige loft over beskeder.
 ## Skal jeg bruge et kreditkort for at begynde?
 Nej. Du opretter dig med din e-mail og bekræfter, at du er 18 år eller ældre. Du skal kun bruge en betalingsmåde, hvis du vælger det betalte abonnement. AI-firmaerne kan selv bede om et kort til betalte nøgler.
 ## Hvorfor bruge mere end én AI?
@@ -521,7 +521,5 @@ CollabRater åbner ikke links til kendte pornosider. Ingen liste kender alle sid
 Appen findes på 33 sprog: alle 24 officielle sprog i Den Europæiske Union samt arabisk, bengali, forenklet og traditionelt kinesisk, hindi, japansk, russisk, tyrkisk og ukrainsk. Vil du skifte, så åbn menuen, tryk på Mere, derefter på Indstillinger og så på Sprog. Til AI’ernes svar kan du vælge mellem mange flere.
 ## Hvordan opsiger jeg?
 I den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter.
-## Hvordan slipper jeg for annoncerne?
-Det betalte abonnement har ingen annoncer.
 ## Hvordan opdaterer jeg appen?
 Åbn din appbutik, find CollabRater, og vælg Opdater. Dine chats bliver.

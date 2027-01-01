@@ -21,7 +21,7 @@ Ne piši ništa privatno. Uz besplatan ključ tvrtka može koristiti ono što na
 5. Napravi sigurnosnu kopiju, a zatim je vrati.
 6. Okreni telefon vodoravno te isprobaj tamni način i veći tekst.
 7. Pročitaj izbornike, pomoć i uvjete na svom jeziku. Zapiši svaku riječ koja je pogrešna, čudna ili još na engleskom.
-Glasovni razgovor s AI radi svugdje osim na Linuxu. Mikser te uređivači zvuka i videa zasad rade samo na Androidu.
+Glasovni razgovor s AI radi svugdje. Mikser te uređivači zvuka i videa zasad rade samo na Androidu.
 ## Kako prijaviti problem
 Pošalji Carlu poruku istim putem kojim je stigla ova kopija, za svaki problem posebno. Aplikacija sama ništa ne prijavljuje. Reci mu:
 1. Koji su bili tvoji koraci i što se dogodilo.
@@ -179,7 +179,7 @@ GIF u istom izborniku pronalazi pokretne slike koje si već koristio ili neku na
 Videozapis može gledati samo Gemini s tvojim vlastitim ključem. Svaka druga AI kaže ti da ne može pročitati datoteku. Videozapis ide izravno s tvojeg uređaja AI tvrtki, nikad preko nas.
 ## Govori umjesto da pišeš
 Dodirni mikrofon u polju za poruku i govori. Kad prestaneš, tvoje su riječi u polju. Ništa se ne šalje dok ne dodirneš Pošalji. Ako želiš završiti ranije, ponovno dodirni mikrofon.
-Na Androidu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
+Na Androidu i Linuxu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo.
 ## Poslušaj odgovore
 Dodirni Poslušaj ispod odgovora. Ako želiš čuti sve, dodirni gumb s klizačima pokraj Zajednički plan, a zatim Poslušaj cijeli razgovor. Svaka AI ima svoj glas ako ih tvoj uređaj ima dovoljno. Glasove i brzinu čitanja možeš odabrati u Postavkama. Dodirni Zaustavi glasove da prestanu.
 Android: Odgovore na ovom uređaju čita glas koji je stvorilo računalo.
@@ -320,7 +320,7 @@ Mikser ima 3, 5, 7, 11, 17 ili 19 kanala. Na kanalu otvori zvuk, a zatim postavi
 ## Skrati zvuk ili videozapis
 U uređivaču zvuka možeš odrezati oba kraja zvuka, promijeniti glasnoću te dodati postupno pojačavanje i stišavanje. U uređivaču videa možeš odrezati oba kraja videozapisa i ukloniti mu zvuk. Rez može početi trenutak ranije nego što je odabrano jer videozapis može početi samo na cijeloj slici. Tvoje se vlastite datoteke nikad ne mijenjaju. Oba rade na Android telefonima i tabletima.
 ## Videopoziv: CollabRater
-Do 4 osobe vide se i čuju. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega.
+Do 8 osoba vidi se i čuje. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega. Kad je više od 4 osobe, slike postaju manje kako bi svaki uređaj mogao pratiti.
 1. Otvori izbornik i dodirni Alati.
 2. Dodirni Videopoziv, zatim Započni novi poziv.
 3. Dodirni Kopiraj i pošalji pozivnicu ostalima.
@@ -352,13 +352,13 @@ Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži teams.m
 4. U Zoomu kopiraj poveznicu pozivnice i pošalji je ostalima.
 Da se pridružiš tuđem pozivu, kopiraj poveznicu iz pozivnice. Sadrži zoom.us. Zalijepi je u CollabRater i dodirni Pridruži se pozivu.
 ## Razgovaraj naglas sa svojim AI
-Ovo radi na Androidu, iPhoneu, iPadu, Macu i Windowsima. Ne radi na Linuxu.
+Ovo radi na Androidu, iPhoneu, iPadu, Macu, Windowsima i Linuxu.
 1. Dodirni Razgovaraj ispod polja za poruku.
 2. Reci što želiš. Kad prestaneš govoriti, to se šalje.
 3. AI odgovaraju naglas, svaka svojim glasom. Zatim si opet na redu ti.
 Na Androidu možeš i upasti u riječ: samo počni govoriti, a AI stane i sluša. Zato mikrofon ostaje uključen dok ne završiš razgovor. Na svakom uređaju možeš dodirnuti mikrofon dok AI govori. On stane i ti si na redu.
 Ako nijedan AI ne može odgovoriti, jedan od njih kaže zašto i onda si opet ti na redu.
-Nakon kratke stanke na redu su AI. „Hm“ ili „Trenutak“ znači da su te čule i da odgovor stiže. Ako želiš reći još nešto, dodirni mikrofon. Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo. Aplikacija iz Google Playa prvi put sama preuzima glas za tvoj jezik. Najbolje ide preko Wi-Fi mreže. Svaka druga kopija prvo te pita i kaže koliko je velik. Na prvoj stranici biraš svoj jezik, a u Postavkama u svakom trenutku možeš odabrati drugi.
+Nakon kratke stanke na redu su AI. „Hm“ ili „Trenutak“ znači da su te čule i da odgovor stiže. Ako želiš reći još nešto, dodirni mikrofon. Da završiš, dodirni Završi razgovor ili ne reci ništa kad dođeš na red. Svaka je riječ i zapisana u razgovoru. Na Androidu i Linuxu CollabRater sluša sam, na tvojem uređaju, na sva 33 jezika. Za to mu ne treba ni ključ ni internet, a zvuk nikad ne napušta uređaj. Najviše griješi na irskom i malteškom. Na drugim uređajima to radi glasovna usluga Windowsa ili Applea. Zvuk nikad ne čuvamo. Aplikacija iz Google Playa prvi put sama preuzima glas za tvoj jezik. Najbolje ide preko Wi-Fi mreže. Svaka druga kopija prvo te pita i kaže koliko je velik. Na prvoj stranici biraš svoj jezik, a u Postavkama u svakom trenutku možeš odabrati drugi.
 ## Poveži Google Drive, Google Docs, Google Calendar, OneDrive i GitHub
 Dodirni plus pokraj polja za poruku, a zatim Veze. Ima ih i u izborniku, pod Alati. Dodirni jednu, a zatim Otvori. Otvara se u tvojem vlastitom računu. CollabRater se u njega nikad ne prijavljuje.
 Da tvoje AI pročitaju Google dokument, Google tablicu ili datoteku na GitHubu:
@@ -393,13 +393,13 @@ Da premjestiš razgovor, dodirni tri točke pokraj njega, a zatim Premjesti u pr
 
 # Paketi i ograničenja
 ## Što dobivaš besplatnim paketom
-Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš. Možeš vidjeti i oglase.
+Dobivaš 10 sati aktivnog vremena tjedno, s vlastitim ključevima. Vrijeme se broji i dok za tebe radi tim botova. Potroši ih odjednom ili otprilike 1 sat i 26 minuta dnevno. Kad isteku, razgovor staje do ponedjeljka. Preostale poruke i vrijeme prikazani su u jednom okviru, svako u svojem retku. Oboje se smanjuje dok ih trošiš.
 ## Kad ponestane poruka ili vremena
 Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i kad preostane sat ili manje. Kad se jedno od toga potroši, okvir kaže koje. Poruke kreću ispočetka sljedeći dan, a vrijeme u ponedjeljak. Tih 20 poruka broji se samo za ograničene besplatne AI. Plaćeni paket nema nijedno od tih ograničenja.
 ## Kako se broji aktivno vrijeme
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom
-Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka, nema oglasa i ima mjesta za koliko god želiš AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+Plaćeni paket nema vremensko ograničenje, nema dnevnu granicu od 20 poruka i ima mjesta za koliko god želiš AI za stolom umjesto za tri. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 
@@ -431,7 +431,7 @@ Nazovi lokalni broj za hitne slučajeve. CollabRater nije hitna služba i nitko 
 ## Prijavi račun
 Ako misliš da račun pripada osobi mlađoj od 18 godina, otvori Postavke i dodirni Prijavi račun. Svaku prijavu pregledava čovjek.
 ## Ako je tvoj račun blokiran
-Račun može biti blokiran ako se čini da pripada osobi mlađoj od 18 godina. Ako si punoljetan ili punoljetna, dodirni Deblokiraj moj račun, potvrdi e-poštom i plati karticom jednokratno 50 američkih centi. Ako je račun blokirao čovjek, čovjek ga mora ponovno pregledati.
+Račun može biti blokiran ako se čini da pripada osobi mlađoj od 18 godina. Ako si punoljetan ili punoljetna, dodirni Deblokiraj moj račun, potvrdi e-poštom i plati karticom jednokratno 2 američka dolara. Ako je račun blokirao čovjek, čovjek ga mora ponovno pregledati. Plaćanje 2 dolara ne deblokira ga.
 
 # Postavke
 ## Prilagodi ga sebi
@@ -485,7 +485,7 @@ Razgovori ostaju na uređaju na kojem su nastali, a privremeni se razgovori nika
 ## Je li CollabRater AI?
 Ne. CollabRater je mjesto na kojem zajedno rade AI različitih tvrtki. Te tvrtke izrađuju i vode AI.
 ## Je li besplatan?
-Postoji besplatan paket s ograničenjima i oglasima. Plaćeni paket uklanja vremensko ograničenje, dnevnu granicu poruka i oglase.
+Postoji besplatan paket s ograničenjima. Plaćeni paket uklanja vremensko ograničenje i dnevnu granicu poruka.
 ## Treba li mi kreditna kartica za početak?
 Ne. Prijaviš se svojom e-poštom i potvrdiš da imaš 18 ili više godina. Način plaćanja treba ti samo ako odabereš plaćeni paket. AI tvrtke za plaćene ključeve mogu tražiti vlastitu karticu.
 ## Zašto koristiti više od jedne AI?
@@ -521,7 +521,5 @@ CollabRater ne otvara poveznice na poznate stranice za odrasle. Nijedan popis ne
 Aplikacija postoji na 33 jezika: na sva 24 službena jezika Europske unije te na arapskom, bengalskom, pojednostavljenom i tradicionalnom kineskom, hindskom, japanskom, ruskom, turskom i ukrajinskom. Da promijeniš jezik, otvori izbornik, dodirni Više, zatim Postavke, pa Jezik. Za odgovore AI možeš birati među mnogo više jezika.
 ## Kako da otkažem?
 U trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca.
-## Kako da uklonim oglase?
-Plaćeni paket nema oglasa.
 ## Kako da ažuriram aplikaciju?
 Otvori svoju trgovinu aplikacija, pronađi CollabRater i odaberi Ažuriraj. Tvoji razgovori ostaju.

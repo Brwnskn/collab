@@ -38,15 +38,18 @@ const _ticket = '0123456789abcdef0123456789abcdef.1798609057249.0123456789abcdef
 
 /// Three others are already in.
 class _Full extends OwnCall {
-  _Full({MediaStream? own}) : super(server: () => Uri.parse('https://x'), token: () => 't', invite: () async => _ticket) {
+  _Full({MediaStream? own, this.more = 0}) : super(server: () => Uri.parse('https://x'), token: () => 't', invite: () async => _ticket) {
     stage = CallStage.inside;
     connected = true;
     invitation = _ticket;
     mine = own;
     devicesRefused = own == null;
   }
+
+  /// Even more others.
+  final int more;
   @override
-  Map<String, MediaStream?> get others => {'a': _Stream(), 'b': _Stream(), 'c': null};
+  Map<String, MediaStream?> get others => {'a': _Stream(), 'b': _Stream(), 'c': null, for (var i = 0; i < more; i++) 'd$i': _Stream()};
 }
 
 void main() {
@@ -78,6 +81,16 @@ void main() {
         }
         expect(t.takeException(), isNull, reason: '$l');
       }
+    });
+  }
+
+  for (final (wide, beside) in const [(360.0, 2), (700.0, 2), (1200.0, 3)]) {
+    testWidgets('eight people fit, $beside beside each other at ${wide.toInt()} wide', (t) async {
+      await show(t, _Full(own: _Stream(), more: 4), const Locale('en'), Size(wide, 3000));
+      expect(t.takeException(), isNull);
+      expect(find.byType(AspectRatio), findsNWidgets(8));
+      final top = t.getTopLeft(find.byType(AspectRatio).first).dy;
+      expect([for (var i = 0; i < 8; i++) if (t.getTopLeft(find.byType(AspectRatio).at(i)).dy == top) i], hasLength(beside));
     });
   }
 

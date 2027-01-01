@@ -3,8 +3,8 @@
 import { hmac, randomToken, sameText } from './crypto.js';
 import { regionRelays, relaysFor } from './regions.js';
 
-// Everyone sends to everyone, so with more than four a phone would run out of breath.
-export const MOST = 4;
+// Everyone sends to everyone. With more than four people the app sends smaller pictures, and with more than eight a phone would run out of breath.
+export const MOST = 8;
 const HOURS = 12;
 const LARGEST = 64_000; // Letters. A description of one connection has a few thousand.
 

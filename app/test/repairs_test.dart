@@ -32,8 +32,8 @@ void main() {
     addTearDown(() => folder.delete(recursive: true));
     final without = InsideVoice(folder: folder.path);
     await without.here;
-    expect([for (final l in ['en', 'de', 'hi']) without.hears(l)], [true, false, false]);
-    for (final p in worldParts) {
+    expect([for (final l in ['en', 'de', 'hi']) without.hears(l)], [false, false, false]);
+    for (final p in [...earParts, ...worldParts]) {
       File('${folder.path}/$p').writeAsStringSync('1');
     }
     final withIt = InsideVoice(folder: folder.path);

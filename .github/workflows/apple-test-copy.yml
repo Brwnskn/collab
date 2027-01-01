@@ -47,7 +47,7 @@ jobs:
       - run: ruby -e 'require "xcodeproj"' || sudo gem install xcodeproj --no-document
       - run: bash ../tools/get_voice.sh
         env:
-          EARS: '0' # Only Android uses them.
+          EARS: '0' # Only Android and Linux use them.
       # Once Carl's address for the voice packs is set, this copy fetches its extra voices from there and gets smaller.
       - if: vars.PACKS_FROM != ''
         run: bash ../tools/make_packs.sh

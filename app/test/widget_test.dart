@@ -745,11 +745,12 @@ void main() {
       expect(w.usage.seconds, 60);
     });
 
-    testWidgets('the plans page picks nothing for you, and paying removes ads', (tester) async {
+    testWidgets('the plans page picks nothing for you, says nothing of ads, and paying opens the plan', (tester) async {
       final world = await open(tester, signIn: true);
       expect(find.byKey(const Key('ad')), findsNothing, reason: 'there is no ad company yet, so nothing pretends to be an ad');
       await menu(tester);
       await tap(tester, find.byKey(const Key('plans')));
+      expect(find.textContaining(RegExp(r'\bads?\b', caseSensitive: false)), findsNothing);
       expect(tester.widget<FilledButton>(find.byKey(const Key('pay'))).onPressed, isNull);
       expect(find.textContaining('not the AI models'), findsOneWidget);
       expect(find.textContaining('unlimited plan with an AI company'), findsOneWidget);
@@ -1214,6 +1215,38 @@ void main() {
       await session.unblock();
       expect(session.step, s.Step.welcome);
     });
+  });
+
+  test('an account that a person blocked says so, asks for no money, and opens when a person has opened it', () async {
+    var open = false;
+    final paths = <String>[], pages = <String>[];
+    final api = HttpApi(Uri.parse('https://server.test'), client: MockClient((r) async {
+      paths.add(r.url.path);
+      return http.Response(
+          jsonEncode(switch (r.url.path) {
+            '/v1/verify' => open ? {'status': 'waiting', 'ticket': 'abc'} : {'status': 'blocked', 'person': true},
+            '/v1/start' => {'noticeVersion': 'draft-1'},
+            _ => {'sent': true},
+          }),
+          200);
+    }));
+    final store = MemoryStore();
+    final session = s.Session(api, store, openPage: pages.add);
+    await session.sendCode('a@example.com', 'en');
+    await session.submitCode('123456', 'Windows');
+    expect((session.step, session.blockedByPerson, session.emailConfirmed), (s.Step.blocked, true, false));
+    // Also after the app was closed.
+    final later = s.Session(api, store, openPage: pages.add);
+    await later.begin();
+    expect((later.step, later.blockedByPerson), (s.Step.blocked, true));
+    await later.unblock();
+    expect(later.step, s.Step.email);
+    expect(paths, isNot(contains('/v1/unblock')));
+    expect(pages, isEmpty);
+    open = true;
+    await later.sendCode('a@example.com', 'en');
+    await later.submitCode('123456', 'Windows');
+    expect(later.step, isNot(s.Step.blocked));
   });
 
   test('Android voices: the right language, on the device, nearest country first', () {
@@ -2355,6 +2388,26 @@ void main() {
       await again.openFor('someone@example.com');
       expect(again.search('second person'), hasLength(1));
       expect(again.search('secret garden'), isEmpty);
+    });
+
+    testWidgets('F26 a new chat after a long one opens at its start, without an error', (tester) async {
+      final world = await open(tester, signIn: true);
+      final long = world.w.current!;
+      for (var i = 0; i < 120; i++) {
+        long.messages.add(Message(who: i.isEven ? 'user' : 'gpt-oss', name: 'GPT-OSS', text: 'number $i end'));
+      }
+      world.w.changed();
+      await tester.pumpAndSettle();
+      expect(find.textContaining('number 119 end', findRichText: true), findsWidgets);
+      world.w.newChat();
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(world.w.current, isNot(long));
+      expect(find.textContaining('number 119 end', findRichText: true), findsNothing);
+      await say(tester, world, 'hello again');
+      expect(find.textContaining('hello again', findRichText: true), findsWidgets);
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
     });
 
     testWidgets('LIST-37 a very long chat draws only its newest messages', (tester) async {

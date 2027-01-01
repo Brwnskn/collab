@@ -21,7 +21,7 @@ Nepiš nic soukromého. S klíčem zdarma může společnost použít to, co pí
 5. Udělej zálohu a pak ji obnov.
 6. Otoč telefon na šířku a vyzkoušej tmavý režim a větší text.
 7. Přečti si nabídky, nápovědu a podmínky ve svém jazyce. Zapiš každé slovo, které je špatně, divné nebo pořád anglicky.
-Hlasový rozhovor s AI funguje všude kromě Linuxu. Mixážní pult a editory zvuku a videa zatím fungují jen na Androidu.
+Hlasový rozhovor s AI funguje všude. Mixážní pult a editory zvuku a videa zatím fungují jen na Androidu.
 ## Jak nahlásit problém
 Pošli Carlovi zprávu stejnou cestou, jakou k tobě přišla tato kopie, pro každý problém zvlášť. Aplikace sama nic nehlásí. Napiš mu:
 1. Jaké byly tvoje kroky a co se stalo.
@@ -179,7 +179,7 @@ GIF ve stejné nabídce najde pohyblivé obrázky, které už jsi použil, nebo 
 Video dokáže zhlédnout jen Gemini na tvém vlastním klíči. Každá jiná AI ti řekne, že soubor nedokáže přečíst. Video jde přímo z tvého zařízení k firmě, která AI provozuje, nikdy přes nás.
 ## Mluvení místo psaní
 Klepni na mikrofon v poli pro zprávu a mluv. Až skončíš, budou tvoje slova v poli. Nic se neodešle, dokud neklepneš na Odeslat. Chceš-li skončit dřív, klepni na mikrofon znovu.
-Na Androidu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
+Na Androidu a Linuxu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme.
 ## Poslech odpovědí
 Klepni na Poslechnout pod odpovědí. Chceš-li slyšet všechno, klepni na tlačítko s posuvníky vedle Společný plán a pak na Poslechnout celý chat. Každá AI má vlastní hlas, pokud jich má tvoje zařízení dost. Hlasy a rychlost čtení si vybereš v Nastavení. Klepnutím na Zastavit hlasy čtení ukončíš.
 Android: Odpovědi se čtou v tomto zařízení hlasem vytvořeným počítačem.
@@ -320,7 +320,7 @@ Mixážní pult má 3, 5, 7, 11, 17 nebo 19 kanálů. Otevři v kanálu zvuk a n
 ## Zkrácení zvuku nebo videa
 V editoru zvuku můžeš oříznout oba konce zvuku, změnit hlasitost a přidat postupný náběh a doznění. V editoru videa můžeš oříznout oba konce videa a odstranit zvuk. Střih může začínat o chvilku dřív, než sis zvolil(a), protože video může začít jen celým obrázkem. Tvoje vlastní soubory se nikdy nemění. Obojí funguje na telefonech a tabletech s Androidem.
 ## Videohovor: CollabRater
-Až 4 lidé se navzájem vidí a slyší. Obraz a zvuk jsou cestou zašifrované. CollabRater hovor nevidí ani neslyší a nic z něj neuchovává.
+Až 8 lidí se navzájem vidí a slyší. Obraz a zvuk jsou cestou zašifrované. CollabRater hovor nevidí ani neslyší a nic z něj neuchovává. Při více než 4 lidech se obraz zmenší, aby to zvládlo každé zařízení.
 1. Otevři nabídku a klepni na Nástroje.
 2. Klepni na Videohovor a pak na Zahájit nový hovor.
 3. Klepni na Kopírovat a pošli pozvánku ostatním.
@@ -352,13 +352,13 @@ Chceš-li se připojit k hovoru někoho jiného, zkopíruj odkaz z pozvánky. Ob
 4. V Zoomu zkopíruj odkaz na pozvánku a pošli ho ostatním.
 Chceš-li se připojit k hovoru někoho jiného, zkopíruj odkaz z pozvánky. Obsahuje zoom.us. Vlož ho do CollabRateru a klepni na Připojit se k hovoru.
 ## Mluvený rozhovor s AI
-Funguje to na Androidu, iPhonu, iPadu, Macu a Windows. Na Linuxu ne.
+Funguje to na Androidu, iPhonu, iPadu, Macu, Windows a Linuxu.
 1. Klepni na Rozhovor pod polem zprávy.
 2. Řekni, co chceš. Když přestaneš mluvit, odešle se to.
 3. AI odpovídají nahlas, každá vlastním hlasem. Pak jsi zase na řadě ty.
 Na Androidu můžeš AI i skočit do řeči: prostě začni mluvit a AI přestane a poslouchá. Mikrofon proto zůstává zapnutý, dokud rozhovor neukončíš. Na každém zařízení můžeš klepnout na mikrofon, když AI mluví. Přestane a jsi na řadě ty.
 Když žádná AI nemůže odpovědět, jedna z nich řekne proč a pak jsi zase na řadě ty.
-Po krátké pauze jsou na řadě AI. „Hm“ nebo „Okamžik“ znamená, že tě slyšely a odpověď už je na cestě. Pokud jsi chtěl(a) říct víc, klepni na mikrofon. Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme. Aplikace z Google Play si hlas pro tvůj jazyk poprvé stáhne sama. Nejlépe přes Wi-Fi. Každá jiná kopie se tě nejdřív zeptá a řekne, jak je velký. Na první stránce si vybereš jazyk a v Nastavení si kdykoli můžeš vybrat jiný.
+Po krátké pauze jsou na řadě AI. „Hm“ nebo „Okamžik“ znamená, že tě slyšely a odpověď už je na cestě. Pokud jsi chtěl(a) říct víc, klepni na mikrofon. Skončíš klepnutím na Ukončit rozhovor, nebo když budeš na řadě a nic neřekneš. Každé slovo je i napsané v chatu. Na Androidu a Linuxu poslouchá CollabRater sám, ve tvém zařízení, ve všech 33 jazycích. Nepotřebuje k tomu klíč ani internet a zvuk zařízení nikdy neopustí. Nejvíc chyb dělá v irštině a maltštině. Na jiných zařízeních to dělá hlasová služba Windows nebo Apple. Zvuk nikdy neuchováváme. Aplikace z Google Play si hlas pro tvůj jazyk poprvé stáhne sama. Nejlépe přes Wi-Fi. Každá jiná kopie se tě nejdřív zeptá a řekne, jak je velký. Na první stránce si vybereš jazyk a v Nastavení si kdykoli můžeš vybrat jiný.
 ## Propojení s Google Drive, Google Docs, Google Calendar, OneDrive a GitHubem
 Klepni na plus vedle pole zprávy a pak na Připojení. Najdeš je i v nabídce pod Nástroji. Klepni na jedno a pak na Otevřít. Otevře se ve tvém vlastním účtu. CollabRater se do něj nikdy nepřihlašuje.
 Aby si tvoje AI mohly přečíst Dokument Google, Tabulku Google nebo soubor na GitHubu:
@@ -393,13 +393,13 @@ Chceš-li přesunout chat, klepni na tři tečky vedle něj a pak na Přesunout 
 
 # Tarify a limity
 ## Co ti dává tarif zdarma
-Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá. Mohou se ti zobrazit i reklamy.
+Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá.
 ## Když dojdou zprávy nebo čas
 Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně a když zbývá hodina nebo méně. Když se jedno z toho vyčerpá, rámeček řekne které. Zprávy začnou znovu další den a čas začne znovu v pondělí. Těch 20 zpráv se počítá jen u omezených AI zdarma. Placený tarif nemá ani jeden z těchto limitů.
 ## Jak se počítá aktivní čas
 Čas se počítá, když chatuješ, jednou za všechno. Hodina se třiceti boty je pořád jedna hodina. Zastaví se, když se 10 minut nic neděje. Číst staré chaty a plány můžeš vždy, i když hodiny došly.
 ## Co ti dává placený tarif
-Placený tarif nemá časový limit, denní strop 20 zpráv ani reklamy a u stolu má místo pro tolik AI, kolik chceš, místo tří. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
+Placený tarif nemá časový limit ani denní strop 20 zpráv a u stolu má místo pro tolik AI, kolik chceš, místo tří. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
 ## Zrušení
 Zruš tarif v obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce. Smazání účtu CollabRater platby v obchodě nezastaví, proto to nejdřív zruš tam.
 
@@ -431,7 +431,7 @@ Zavolej na místní číslo tísňového volání. CollabRater není tísňová 
 ## Nahlášení účtu
 Pokud si myslíš, že účet patří někomu mladšímu 18 let, otevři Nastavení a klepni na Nahlásit účet. Každé nahlášení posoudí člověk.
 ## Když je tvůj účet zablokovaný
-Účet může být zablokován, pokud to vypadá, že patří někomu mladšímu 18 let. Pokud jsi dospělý nebo dospělá, klepni na Odblokovat můj účet, potvrď to e-mailem a zaplať kartou jednorázově 50 amerických centů. Pokud účet zablokoval člověk, musí ho znovu posoudit člověk.
+Účet může být zablokován, pokud to vypadá, že patří někomu mladšímu 18 let. Pokud jsi dospělý nebo dospělá, klepni na Odblokovat můj účet, potvrď to e-mailem a zaplať kartou jednorázově 2 americké dolary. Pokud účet zablokoval člověk, musí ho znovu posoudit člověk. Zaplacení 2 dolarů ho neodblokuje.
 
 # Nastavení
 ## Nastav si to po svém
@@ -485,7 +485,7 @@ Chaty zůstávají na zařízení, kde vznikly, a dočasné chaty se nikdy neukl
 ## Je CollabRater AI?
 Ne. CollabRater je místo, kde spolupracují AI od různých firem. Ty firmy AI vytvářejí a provozují.
 ## Je to zdarma?
-Existuje tarif zdarma s limity a reklamami. Placený tarif ruší časový limit, denní strop zpráv i reklamy.
+Existuje tarif zdarma s limity. Placený tarif ruší časový limit i denní strop zpráv.
 ## Potřebuju na začátek platební kartu?
 Ne. Zaregistruješ se e-mailem a potvrdíš, že je ti 18 nebo víc let. Způsob platby potřebuješ jen tehdy, když si zvolíš placený tarif. Firmy s AI mohou pro placené klíče chtít kartu samy.
 ## Proč používat víc než jednu AI?
@@ -521,7 +521,5 @@ CollabRater neotevírá odkazy na známé stránky pro dospělé. Žádný sezna
 Aplikace je ve 33 jazycích: ve všech 24 úředních jazycích Evropské unie a také v arabštině, bengálštině, zjednodušené a tradiční čínštině, hindštině, japonštině, ruštině, turečtině a ukrajinštině. Chceš-li jazyk změnit, otevři nabídku, klepni na Více, pak na Nastavení a pak na Jazyk. Pro odpovědi AI si můžeš vybrat z mnoha dalších.
 ## Jak to zruším?
 V obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce.
-## Jak se zbavím reklam?
-Placený tarif je bez reklam.
 ## Jak aplikaci aktualizuju?
 Otevři svůj obchod s aplikacemi, najdi CollabRater a zvol Aktualizovat. Tvoje chaty zůstanou.

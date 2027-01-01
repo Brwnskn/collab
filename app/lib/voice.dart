@@ -160,14 +160,20 @@ class InsideVoice {
   int _next = 0;
   Timer? _rest;
 
-  /// True when this copy of the app has a voice in it, and on Android the ear too.
+  /// The devices on which the app listens by itself. The others have a listener of their own.
+  static final listens = Platform.isAndroid || Platform.isLinux;
+
+  /// True when this copy of the app has a voice in it, and on Android the ear too. On Linux [hears] says whether the ear is there.
   Future<bool> get here async => await (_place ??= _unpack()) != null;
 
   /// The larger ears that are in this copy.
   final _ears = <String>{};
   static const _earParts = {'world': worldParts, 'bengali': bengaliParts};
   static String? _earFor(String language) => language == 'bn' ? 'bengali' : worldHears.contains(language) ? 'world' : null;
-  bool hears(String language) => hearsInside.contains(language) || _ears.contains(_earFor(language));
+  bool hears(String language) => hearsInside.contains(language) ? _english : _ears.contains(_earFor(language));
+
+  /// The English ear is in this copy. On Android it always is.
+  bool _english = Platform.isAndroid;
 
   /// The extra voices that are in this copy.
   final _extra = <String>{};
@@ -254,9 +260,9 @@ class InsideVoice {
 
   static int _mb(int bytes) => (bytes / 1000000).round();
 
-  /// What this language needs besides what is in every copy. The ear is used on Android only, so no other device fetches one.
+  /// What this language needs besides what is in every copy. Only a device on which the app listens by itself fetches an ear.
   List<String> _needs(String language) => [
-        if (Platform.isAndroid && !hearsInside.contains(language) && _earFor(language) != null) 'ear-${_earFor(language)}',
+        if (listens && !hearsInside.contains(language) && _earFor(language) != null) 'ear-${_earFor(language)}',
         if (extraVoices.containsKey(language)) language,
       ];
 
@@ -296,21 +302,24 @@ class InsideVoice {
   /// The engine reads files, so the parts are copied out of the app once.
   Future<String?> _unpack() async {
     if (folder != null) {
+      _english = earParts.every((p) => File('$folder/$p').existsSync());
       _ears.addAll([for (final e in _earParts.entries) if (e.value.every((p) => File('$folder/$p').existsSync())) e.key]);
       _extra.addAll([for (final v in extraVoices.entries) if (v.value.every((p) => File('$folder/$p').existsSync())) v.key]);
       return folder;
     }
     try {
       final inside = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().toSet();
-      // Only Android uses the ear, so the other copies come without it.
-      final all = [if (Platform.isAndroid) ...earParts, ...voiceParts];
+      // Only where the app listens by itself is there an ear in the copy. A copy for Linux that was made without one still speaks.
+      _english = listens && earParts.every((p) => inside.contains('assets/voice/$p'));
+      final all = [if (Platform.isAndroid || _english) ...earParts, ...voiceParts];
       if (!all.every((p) => inside.contains('assets/voice/$p'))) return null;
       final home = (await getApplicationSupportDirectory()).path;
       // The number goes up when a part changes. Otherwise a device that has the app would keep the old ear.
       final to = Directory('$home/voice-2'), old = Directory('$home/voice-1');
       if (await old.exists()) await old.delete(recursive: true);
       final done = File('${to.path}/done');
-      if (!await done.exists()) {
+      // Also when an older copy without the ear has been here.
+      if (!await done.exists() || !all.every((p) => File('${to.path}/$p').existsSync())) {
         await to.create(recursive: true);
         for (final p in all) {
           final data = await rootBundle.load('assets/voice/$p');

@@ -6,7 +6,7 @@ A CollabRater Team™ a CollabRater márkája, amelyet a B² működtet. A Colla
 ## Mi nem megengedett
 A CollabRatert nem használhatod arra, hogy bárkit fenyegess, ártást tervezz vagy kárt okozz. Nem használhatod 18 év alattiakat érintő szexuális tartalomra, csalásra, bárhová való behatolásra vagy a szolgáltatás megzavarására. A sötét vagy erőszakos kitalált történet megengedett, de az emberek bántására vonatkozó valódi útmutatás nem. Letilthatjuk azt a fiókot, amelyik megszegi ezeket a szabályokat, vagy úgy tűnik, hogy 18 év alattihoz tartozik. Az alkalmazás megmutatja, hogyan kérhetsz újabb felülvizsgálatot.
 ## Csomagok és ár
-Az ingyenes csomag hirdetéseket jelenít meg, és hetente 10 óra aktív időt ad. A fel nem használt idő nem vihető át, és az órák hétfőn indulnak újra. A fizetős csomagban nincsenek hirdetések, és nincs heti időkorlát. A teljes ár fizetés előtt látható. A csomag minden hónapban megújul, amíg le nem mondod.
+Az ingyenes csomag hetente 10 óra aktív időt ad. A fel nem használt idő nem vihető át, és az órák hétfőn indulnak újra. A fizetős csomagban nincs heti időkorlát. A teljes ár fizetés előtt látható. A csomag minden hónapban megújul, amíg le nem mondod.
 ## A saját kulcsaid és az MI ára
 A kulcsok az MI-cégektől származnak, nem tőlünk. A kulcsod megállapodás közted és az adott cég között. Te választod ki az MI-cégeket, és közvetlenül nekik fizetsz, az ő áraik és szabályaik szerint. A CollabRater nem árul MI-t, nem szabja meg ezeket az árakat, és nem követi vagy fizeti ezeket a díjakat. Az árak bármikor változhatnak.
 ## Botcsapatok
@@ -47,7 +47,7 @@ Minden MI-cég, amelyet használsz, megkapja, amit az MI-jének küldesz, és a 
 ## Biztonság
 Az üzenetekben fenyegetést, gyermekek bántalmazását, életveszélyt és arra utaló jeleket keresünk, hogy a felhasználó 18 év alatti. Súlyos veszély esetén megőrizhető egy bejegyzés a veszély fajtájáról, ember átnézheti, és a hatóságok értesíthetők ott, ahol a törvény ezt előírja vagy megengedi. Ha 18 év alattiakat érintő szexuális tartalomról szerzünk tudomást, jelentjük a hatóságoknak. Az Egyesült Államokban ezt a National Center for Missing & Exploited Children CyberTipline szolgálatán keresztül tesszük.
 ## Hang
-Ha gépelés helyett beszélsz, a hangod szöveggé alakul. Androidon ezt maga a CollabRater végzi az eszközödön, és a hang soha nem hagyja el azt. Más eszközökön a gyártó szolgáltatása végzi, például a Microsofté vagy az Apple-é, és elküldheti a hangot annak a cégnek. Amikor a CollabRater a saját hangján olvas fel válaszokat, a hang az eszközödön készül. Soha nem vesszük fel és nem őrizzük meg a hangodat.
+Ha gépelés helyett beszélsz, a hangod szöveggé alakul. Androidon és Linuxon ezt maga a CollabRater végzi az eszközödön, és a hang soha nem hagyja el azt. Más eszközökön a gyártó szolgáltatása végzi, például a Microsofté vagy az Apple-é, és elküldheti a hangot annak a cégnek. Amikor a CollabRater a saját hangján olvas fel válaszokat, a hang az eszközödön készül. Soha nem vesszük fel és nem őrizzük meg a hangodat.
 ## Videóhívások
 A videóhívás az általad választott szolgáltatásban zajlik, például a Google Meetben, a Microsoft Teamsben vagy a Zoomban. Az adott cég kapja meg a hívást, és a saját adatvédelmi szabályait követi. A hívás soha nem megy át a B²-n.
 ## E-mailjeim olvasása

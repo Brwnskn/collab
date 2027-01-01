@@ -6,7 +6,7 @@ Pead olema 18-aastane või vanem, ükskõik kus sa elad. Kinnitad oma vanust reg
 ## Mis ei ole lubatud
 CollabRaterit ei tohi kasutada kellegi ähvardamiseks, kahju kavandamiseks ega kahju tekitamiseks. Seda ei tohi kasutada seksuaalseks sisuks, milles on alla 18-aastased, pettuseks, kuhugi sissemurdmiseks ega teenuse häirimiseks. Sünge või vägivaldne ilukirjandus on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole. Võime blokeerida konto, mis rikub neid reegleid või mis näib kuuluvat alla 18-aastasele. Rakendus näitab, kuidas uut ülevaatust taotleda.
 ## Paketid ja hind
-Tasuta pakett näitab reklaame ja annab 10 tundi aktiivset aega nädalas. Kasutamata aeg edasi ei kandu ja tunnid algavad uuesti esmaspäeval. Tasulises paketis pole reklaame ega nädalast ajapiirangut. Täishinda näidatakse enne maksmist. Pakett uueneb iga kuu, kuni sa sellest loobud.
+Tasuta pakett annab 10 tundi aktiivset aega nädalas. Kasutamata aeg edasi ei kandu ja tunnid algavad uuesti esmaspäeval. Tasulises paketis pole nädalast ajapiirangut. Täishinda näidatakse enne maksmist. Pakett uueneb iga kuu, kuni sa sellest loobud.
 ## Sinu enda võtmed ja TI hind
 Võtmed tulevad TI-ettevõtetelt, mitte meilt. Sinu võti on kokkulepe sinu ja selle ettevõtte vahel. Sina valid TI-ettevõtted ja maksad neile otse, nende hindade ja reeglite järgi. CollabRater ei müü TI-d, ei määra neid hindu ega jälgi või maksa neid tasusid. Hinnad võivad igal ajal muutuda.
 ## Bottide meeskonnad
@@ -47,7 +47,7 @@ Iga TI-ettevõte, mida kasutad, saab selle, mida tema TI-le saadad, ja järgib o
 ## Turvalisus
 Sõnumeid kontrollitakse ähvarduste, laste kahjustamise, eluohu ja märkide suhtes, et kasutaja on alla 18-aastane. Tõsise ohu korral võidakse säilitada märge ohu liigi kohta, inimene võib selle läbi vaadata ja ametiasutusi võidakse teavitada seal, kus seadus seda nõuab või lubab. Kui saame teada alla 18-aastastega seotud seksuaalsest materjalist, teatame sellest ametivõimudele. Ameerika Ühendriikides teeme seda organisatsiooni National Center for Missing & Exploited Children CyberTipline’i kaudu.
 ## Hääl
-Kui räägid kirjutamise asemel, muudetakse su hääl tekstiks. Androidis teeb seda CollabRater ise sinu seadmes ja heli ei lahku sealt kunagi. Teistes seadmetes teeb seda tootja teenus, näiteks Microsoft või Apple, ja see võib heli sellele ettevõttele saata. Kui CollabRater loeb vastuseid oma häälega, luuakse heli sinu seadmes. Me ei salvesta ega säilita su häält kunagi.
+Kui räägid kirjutamise asemel, muudetakse su hääl tekstiks. Androidis ja Linuxis teeb seda CollabRater ise sinu seadmes ja heli ei lahku sealt kunagi. Teistes seadmetes teeb seda tootja teenus, näiteks Microsoft või Apple, ja see võib heli sellele ettevõttele saata. Kui CollabRater loeb vastuseid oma häälega, luuakse heli sinu seadmes. Me ei salvesta ega säilita su häält kunagi.
 ## Videokõned
 Videokõne toimub sinu valitud teenuses, näiteks Google Meetis, Microsoft Teamsis või Zoomis. See ettevõte saab kõne ja järgib oma privaatsusreegleid. Kõne ei lähe kunagi läbi B².
 ## Loe minu e-kirju

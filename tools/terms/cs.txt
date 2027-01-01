@@ -6,7 +6,7 @@ Musí ti být 18 nebo víc let, ať žiješ kdekoli. Věk potvrzuješ při regis
 ## Co není dovoleno
 CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy. Nesmíš ho používat pro sexuální obsah s kýmkoli mladším 18 let, k podvodům, k vloupání či neoprávněnému přístupu kamkoli ani k narušování služby. Temná nebo násilná fikce je dovolená, skutečné návody, jak ublížit lidem, ne. Můžeme zablokovat účet, který tato pravidla poruší nebo který podle všeho patří někomu mladšímu 18 let. Aplikace ukazuje, jak požádat o přezkoumání.
 ## Tarify a cena
-Tarif zdarma ukazuje reklamy a dává 10 hodin aktivního času týdně. Nevyužitý čas se nepřevádí a hodiny začínají znovu v pondělí. Placený tarif nemá reklamy ani týdenní časový limit. Celá cena se ukáže, než zaplatíš. Tarif se obnovuje každý měsíc, dokud ho nezrušíš.
+Tarif zdarma dává 10 hodin aktivního času týdně. Nevyužitý čas se nepřevádí a hodiny začínají znovu v pondělí. Placený tarif nemá týdenní časový limit. Celá cena se ukáže, než zaplatíš. Tarif se obnovuje každý měsíc, dokud ho nezrušíš.
 ## Tvoje vlastní klíče a kolik stojí AI
 Klíče pocházejí od firem, které AI provozují, ne od nás. Tvůj klíč je dohoda mezi tebou a tou firmou. Firmy si vybíráš a platíš jim přímo podle jejich cen a pravidel. CollabRater AI neprodává, tyto ceny neurčuje a tyto poplatky nesleduje ani neplatí. Ceny se mohou kdykoli změnit.
 ## Týmy botů
@@ -47,7 +47,7 @@ Každá firma, jejíž AI používáš, dostane to, co její AI pošleš, a ří
 ## Bezpečnost
 Ve zprávách se kontrolují výhrůžky, ubližování dětem, ohrožení života a známky, že je uživatel mladší 18 let. Při vážném nebezpečí může být uchován záznam o druhu nebezpečí, může ho posoudit člověk a mohou být informovány úřady, pokud to zákon vyžaduje nebo dovoluje. Když se dozvíme o sexuálním materiálu s osobami mladšími 18 let, nahlásíme ho úřadům. Ve Spojených státech to děláme přes CyberTipline organizace National Center for Missing & Exploited Children.
 ## Hlas
-Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu to dělá sám CollabRater ve tvém zařízení a zvuk ho nikdy neopustí. Na jiných zařízeních to dělá služba výrobce, například Microsoft nebo Apple, a může zvuk poslat této firmě. Když CollabRater čte odpovědi vlastním hlasem, zvuk vzniká ve tvém zařízení. Tvůj hlas nikdy nenahráváme ani neuchováváme.
+Když mluvíš místo psaní, tvůj hlas se převede na text. Na Androidu a Linuxu to dělá sám CollabRater ve tvém zařízení a zvuk ho nikdy neopustí. Na jiných zařízeních to dělá služba výrobce, například Microsoft nebo Apple, a může zvuk poslat této firmě. Když CollabRater čte odpovědi vlastním hlasem, zvuk vzniká ve tvém zařízení. Tvůj hlas nikdy nenahráváme ani neuchováváme.
 ## Videohovory
 Videohovor probíhá ve službě, kterou si vybereš, například Google Meet, Microsoft Teams nebo Zoom. Hovor přijímá ta firma a řídí se vlastními zásadami ochrany soukromí. Hovor nikdy nejde přes B².
 ## Číst moje e-maily

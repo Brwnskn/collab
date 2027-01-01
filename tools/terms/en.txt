@@ -6,7 +6,7 @@ You must be 18 or older, wherever you live. You confirm your age when you regist
 ## What is not allowed
 You may not use CollabRater to threaten anyone, or to plan or cause harm. You may not use it for sexual content involving anyone under 18, for fraud, for breaking into anything, or to interfere with the service. Dark or violent fiction is allowed, but not real instructions for hurting people. We may block an account that breaks these rules or seems to belong to someone under 18. The app shows how to ask for a review.
 ## Plans and price
-The free plan shows ads and gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no ads and no weekly time limit. The full price shows before you pay. It renews every month until you cancel.
+The free plan gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no weekly time limit. The full price shows before you pay. It renews every month until you cancel.
 ## Your own keys and what the AIs cost
 Keys come from the AI companies, not from us. Your key is an agreement between you and that company. You choose the AI companies and you pay them directly, under their prices and rules. CollabRater does not sell AI, does not set those prices, and does not track or pay those charges. Prices can change at any time.
 ## Teams of bots
@@ -47,7 +47,7 @@ Every AI company you use receives what you send to its AI and follows its own pr
 ## Safety
 Messages are checked for threats, harm to children, danger to life and signs that the user is under 18. When there is a serious danger, a record of the kind of danger may be kept, a person may review it, and the authorities may be told where the law requires or allows it. If we learn of sexual material involving anyone under 18, we report it to the authorities. In the United States we do that through the CyberTipline of the National Center for Missing & Exploited Children.
 ## Voice
-If you speak instead of typing, your voice is turned into text. On Android, CollabRater does this by itself on your device, and the sound never leaves it. On other devices, the service of the device’s maker does it, such as Microsoft or Apple, and it may send the sound to that company. When CollabRater reads answers aloud with its own voice, the sound is made on your device. We never record or keep your voice.
+If you speak instead of typing, your voice is turned into text. On Android and Linux, CollabRater does this by itself on your device, and the sound never leaves it. On other devices, the service of the device’s maker does it, such as Microsoft or Apple, and it may send the sound to that company. When CollabRater reads answers aloud with its own voice, the sound is made on your device. We never record or keep your voice.
 ## Video calls
 A video call runs in the service you choose, such as Google Meet, Microsoft Teams or Zoom. That company receives the call and follows its own privacy policy. The call never goes through B².
 ## Read my email

@@ -18,7 +18,7 @@ backUp|Back up|Sichern
 backupNote|Choose a password of 8 or more characters. A lost password cannot be recovered. Your AI keys are not in the backup.|Wähle ein Passwort mit mindestens 8 Zeichen. Ein verlorenes Passwort lässt sich nicht wiederherstellen. Deine KI-Schlüssel sind nicht in der Sicherung.
 bigFile|Large files cost more on your own key.|Große Dateien kosten mit eigenem Schlüssel mehr.
 blockedTitle|This account is blocked|Dieses Konto ist gesperrt
-blockedBody|CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time 50-cent card charge to unblock it. If you are in danger, call your local emergency number.|CollabRater ist für Erwachsene ab 18, und dieses Konto gehört vielleicht jemand Jüngerem. Wenn du erwachsen bist, bestätige per E-Mail und zahle einmalig 50 Cent per Karte, um es zu entsperren. Wenn du in Gefahr bist, ruf die örtliche Notrufnummer an.
+blockedBody|CollabRater is for adults 18 and over, and this account may belong to someone younger. If you are an adult, confirm by email and pay a one-time card charge of $2 to unblock it. If you are in danger, call your local emergency number.|CollabRater ist für Erwachsene ab 18, und dieses Konto gehört vielleicht jemand Jüngerem. Wenn du erwachsen bist, bestätige per E-Mail und zahle einmalig 2 US-Dollar per Karte, um es zu entsperren. Wenn du in Gefahr bist, ruf die örtliche Notrufnummer an.
 unblock|Unblock my account|Mein Konto entsperren
 cancelNote|You can cancel at any time in the store you paid through. You keep the paid plan until the month ends.|Du kannst jederzeit in dem Store kündigen, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Monatsende weiter.
 chat|Chat|Chat
@@ -95,7 +95,7 @@ leftNow|{messages} of 20 messages left today / {hours} h {minutes} min left this
 light|Light|Hell
 listen|Listen|Anhören
 load2|ChatGPT, Claude, Gemini and Perplexity need your own key.|ChatGPT, Claude, Gemini und Perplexity brauchen deinen eigenen Schlüssel.
-load3|{price} a month: no time limit, no 20-message daily cap, no ads. The AIs are separate.|{price} im Monat: kein Zeitlimit, keine Grenze von 20 Nachrichten, keine Werbung. Die KIs sind getrennt.
+load3|{price} a month: no time limit, no 20-message daily cap. The AIs are separate.|{price} im Monat: kein Zeitlimit, keine Grenze von 20 Nachrichten. Die KIs sind getrennt.
 load4|No key yet? Start with the limited free AIs.|Noch kein Schlüssel? Beginne mit den begrenzten kostenlosen KIs.
 long|Long|Lang
 look|Look|Aussehen
@@ -251,8 +251,8 @@ problemRemoved|This reply was removed because it breaks our safety rules.|Diese 
 geminiNote|Gemini Flash is free because Google may use your messages to improve its products, and people there may read them. Don’t send it anything private.|Gemini Flash ist kostenlos, weil Google deine Nachrichten zur Verbesserung seiner Produkte nutzen darf und Menschen dort sie lesen können. Sende nichts Privates.
 openingLine|Let’s create something together|Lass uns gemeinsam etwas erschaffen
 openingTime|Starting CollabRater… {seconds} s|CollabRater startet … {seconds} s
-unblockNext|Your email is confirmed. If you are an adult, pay the one-time 50-cent card charge, then come back and tap the button again.|Deine E-Mail-Adresse ist bestätigt. Wenn du erwachsen bist, zahle einmalig 50 Cent per Karte. Komm dann zurück und tippe erneut auf die Schaltfläche.
-errNeedsPerson|This account was blocked by a person, so a person has to look at it.|Dieses Konto wurde von einer Person gesperrt, daher muss eine Person es prüfen.
+unblockNext|Your email is confirmed. If you are an adult, pay the one-time card charge of $2, then come back and tap the button again.|Deine E-Mail-Adresse ist bestätigt. Wenn du erwachsen bist, zahle einmalig 2 US-Dollar per Karte. Komm dann zurück und tippe erneut auf die Schaltfläche.
+errNeedsPerson|This account was blocked by a person, so a person has to look at it. Paying the $2 does not open it.|Dieses Konto wurde von einer Person gesperrt, daher muss eine Person es prüfen. Die Zahlung von 2 US-Dollar entsperrt es nicht.
 errEmailFailed|The email could not be sent. Try again in a minute.|Die E-Mail konnte nicht gesendet werden. Versuch es in einer Minute erneut.
 builtInUsedUp|The limited free AIs have reached a limit set by the companies that run them. Try again later, or use your own key.|Die begrenzten kostenlosen KIs haben eine Grenze ihrer Betreiber erreicht. Versuch es später erneut oder nutze deinen eigenen Schlüssel.
 builtInNotOpen|The limited free AIs aren’t open yet. You can use your own key.|Die begrenzten kostenlosen KIs sind noch nicht verfügbar. Du kannst deinen eigenen Schlüssel nutzen.
@@ -569,7 +569,7 @@ hearInside|CollabRater turns your voice into words on this device. The sound nev
 speakInside|The answers are spoken on this device, by a voice made by a computer.|Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
 talkTimes|Last talk, in seconds after you stopped speaking. Your words: {words}. First answer: {answer}. First sound: {sound}.|Letztes Gespräch, in Sekunden nach deinem letzten Wort. Deine Worte: {words}. Erste Antwort: {answer}. Erster Ton: {sound}.
 ownCall|Video call|Videoanruf
-ownCallNote|Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.|Bis zu 4 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon.
+ownCallNote|Up to 8 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it. With more than 4 people the pictures get smaller, so that every device keeps up.|Bis zu 8 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon. Bei mehr als 4 Personen werden die Bilder kleiner, damit jedes Gerät mitkommt.
 callInvite|Send this invitation to the others. It works for 12 hours.|Schick diese Einladung den anderen. Sie gilt 12 Stunden.
 callPaste|Paste the invitation you got|Erhaltene Einladung einfügen
 callHangUp|Hang up|Auflegen
@@ -577,7 +577,7 @@ callMic|Microphone|Mikrofon
 callFlip|Other camera|Andere Kamera
 callWaiting|Nobody else is here yet.|Noch ist niemand sonst da.
 callConnecting|Connecting…|Verbindung wird aufgebaut …
-callFull|This call is full. No more than 4 people can join.|Dieser Anruf ist voll. Mehr als 4 Personen können nicht teilnehmen.
+callFull|This call is full. No more than 8 people can join.|Dieser Anruf ist voll. Mehr als 8 Personen können nicht teilnehmen.
 callOver|This invitation doesn’t work any more. Ask for a new one.|Diese Einladung gilt nicht mehr. Bitte um eine neue.
 callNoWay|The devices can’t reach each other. Try another internet connection.|Die Geräte erreichen einander nicht. Versuch eine andere Internetverbindung.
 callNoDevice|CollabRater can’t use the camera or the microphone. Allow them in the settings of your device. You can still see and hear the others.|CollabRater kann Kamera oder Mikrofon nicht benutzen. Erlaube sie in den Einstellungen deines Geräts. Die anderen kannst du trotzdem sehen und hören.

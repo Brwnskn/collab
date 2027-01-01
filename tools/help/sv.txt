@@ -21,7 +21,7 @@ Skriv inget privat. Med en gratisnyckel kan företaget använda det du skriver.
 5. Gör en säkerhetskopia och återställ den sedan.
 6. Vrid telefonen på sidan och prova mörkt läge och större text.
 7. Läs menyerna, hjälpen och villkoren på ditt språk. Anteckna varje ord som är fel, konstigt eller fortfarande på engelska.
-Röstsamtal med AI:erna fungerar överallt utom på Linux. Mixern och ljud- och videoredigeringen fungerar tills vidare bara på Android.
+Röstsamtal med AI:erna fungerar överallt. Mixern och ljud- och videoredigeringen fungerar tills vidare bara på Android.
 ## Så rapporterar du ett problem
 Skicka ett meddelande till Carl på samma sätt som du fick den här kopian, ett för varje problem. Appen rapporterar inget själv. Berätta för honom:
 1. Vad du gjorde och vad som hände.
@@ -179,7 +179,7 @@ GIF, i samma meny, hittar rörliga bilder som du har använt förut, eller en p�
 Bara Gemini med din egen nyckel kan titta på en video. Alla andra AI:er säger att de inte kan läsa filen. Videon går direkt från din enhet till AI-företaget, aldrig genom oss.
 ## Prata i stället för att skriva
 Tryck på mikrofonen i meddelanderutan och tala. När du slutar står dina ord i rutan. Inget skickas förrän du trycker på Skicka. Vill du sluta tidigare trycker du på mikrofonen igen.
-På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
+På Android och Linux lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet.
 ## Lyssna på svaren
 Tryck på Lyssna under ett svar. Vill du höra allt trycker du på knappen med reglage bredvid Gemensam plan och sedan på Lyssna på hela chatten. Varje AI har sin egen röst när din enhet har tillräckligt många. Du väljer rösterna och läshastigheten i Inställningar. Tryck på Stoppa rösterna för att sluta.
 Android: Svaren läses upp på den här enheten av en datorskapad röst.
@@ -320,7 +320,7 @@ Mixerbordet har 3, 5, 7, 11, 17 eller 19 kanaler. Öppna ett ljud i en kanal och
 ## Klipp ett ljud eller en video
 I ljudredigeraren kan du klippa bort båda ändarna av ett ljud, ändra volymen och tona in och ut det. I videoredigeraren kan du klippa bort båda ändarna av en video och ta bort ljudet. Ett klipp kan börja ett ögonblick tidigare än du valde, eftersom en video bara kan börja på en hel bild. Dina egna filer ändras aldrig. Båda fungerar på Android-telefoner och Android-surfplattor.
 ## Videosamtal: CollabRater
-Upp till 4 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det.
+Upp till 8 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det. Med fler än 4 personer blir bilderna mindre, så att alla enheter hänger med.
 1. Öppna menyn och tryck på Verktyg.
 2. Tryck på Videosamtal och sedan på Starta ett nytt samtal.
 3. Tryck på Kopiera och skicka inbjudan till de andra.
@@ -352,13 +352,13 @@ Vill du gå med i någon annans samtal kopierar du länken från inbjudan. Den i
 4. Kopiera inbjudningslänken i Zoom och skicka den till de andra.
 Vill du gå med i någon annans samtal kopierar du länken från inbjudan. Den innehåller zoom.us. Klistra in den i CollabRater och tryck på Anslut till samtalet.
 ## Prata med dina AI:er
-Det fungerar på Android, iPhone, iPad, Mac och Windows. Det fungerar inte på Linux.
+Det fungerar på Android, iPhone, iPad, Mac, Windows och Linux.
 1. Tryck på Prata, under meddelanderutan.
 2. Säg det du vill. När du slutar prata skickas det.
 3. AI:erna svarar högt, var och en med sin egen röst. Sedan är det din tur igen.
 På Android kan du också avbryta: börja bara prata, så slutar AI:n och lyssnar. Därför är mikrofonen på tills du avslutar samtalet. På alla enheter kan du trycka på mikrofonen medan en AI talar. Den slutar, och det är din tur.
 Om ingen AI kan svara säger en av dem varför, och sedan är det din tur igen.
-Efter en kort paus är det AI:ernas tur. Ett ”Hm” eller ”Ett ögonblick” betyder att de har hört dig och att svaret är på väg. Ville du säga mer trycker du på mikrofonen. Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet. Appen från Google Play hämtar själv rösten för ditt språk första gången. Det går bäst via wifi. Alla andra kopior frågar dig först och säger hur stor den är. På första sidan väljer du ditt språk, och i Inställningar kan du välja ett annat när som helst.
+Efter en kort paus är det AI:ernas tur. Ett ”Hm” eller ”Ett ögonblick” betyder att de har hört dig och att svaret är på väg. Ville du säga mer trycker du på mikrofonen. Vill du sluta trycker du på Avsluta samtalet, eller säger inget när det är din tur. Varje ord skrivs också i chatten. På Android och Linux lyssnar CollabRater själv, på din enhet, på alla 33 språk. Det kräver varken nyckel eller internet, och ljudet lämnar aldrig enheten. Flest fel gör den på iriska och maltesiska. På andra enheter gör rösttjänsten från Windows eller Apple det. Vi sparar aldrig ljudet. Appen från Google Play hämtar själv rösten för ditt språk första gången. Det går bäst via wifi. Alla andra kopior frågar dig först och säger hur stor den är. På första sidan väljer du ditt språk, och i Inställningar kan du välja ett annat när som helst.
 ## Anslut Google Drive, Google Docs, Google Calendar, OneDrive och GitHub
 Tryck på plusset bredvid meddelanderutan och sedan på Anslutningar. De finns också i menyn under Verktyg. Tryck på en och sedan på Öppna. Den öppnas i ditt eget konto. CollabRater loggar aldrig in där.
 Så låter du dina AI:er läsa ett Google-dokument, ett Google-kalkylark eller en fil på GitHub:
@@ -393,13 +393,13 @@ Vill du flytta en chatt trycker du på de tre prickarna bredvid den och sedan p�
 
 # Abonnemang och gränser
 ## Vad gratisabonnemanget ger dig
-Du får 10 timmar aktiv tid i veckan, med dina egna nycklar. Tiden räknas också medan ett team av botar arbetar åt dig. Använd allt på en gång, eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag. Meddelandena och tiden du har kvar visas i en ruta, på varsin rad. Båda räknas ner när du använder dem. Du kan också få se annonser.
+Du får 10 timmar aktiv tid i veckan, med dina egna nycklar. Tiden räknas också medan ett team av botar arbetar åt dig. Använd allt på en gång, eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag. Meddelandena och tiden du har kvar visas i en ruta, på varsin rad. Båda räknas ner när du använder dem.
 ## När meddelanden eller tid tar slut
 Rutan under meddelanderutan varnar dig när fem meddelanden eller färre är kvar, och när en timme eller mindre är kvar. När något av dem är slut säger rutan vilket. Meddelandena börjar om nästa dag, och tiden börjar om på måndag. De 20 meddelandena gäller bara de begränsade gratis-AI:erna. Betalabonnemanget har ingen av gränserna.
 ## Hur aktiv tid räknas
 Tiden räknas medan du chattar, en gång för allt. En timme med trettio botar är fortfarande en timme. Den pausas när inget har hänt på 10 minuter. Du kan alltid läsa gamla chattar och planer, även när timmarna är slut.
 ## Vad betalabonnemanget ger dig
-Betalabonnemanget har ingen tidsgräns, inget dagligt tak på 20 meddelanden, inga annonser och plats för så många AI:er du vill vid bordet i stället för tre. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
+Betalabonnemanget har ingen tidsgräns, inget dagligt tak på 20 meddelanden och plats för så många AI:er du vill vid bordet i stället för tre. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 
@@ -431,7 +431,7 @@ Ring ditt lokala nödnummer. CollabRater är ingen larmtjänst, och ingen bevaka
 ## Anmäl ett konto
 Om du tror att ett konto tillhör någon under 18 år öppnar du Inställningar och trycker på Anmäl ett konto. En människa granskar varje anmälan.
 ## Om ditt konto är blockerat
-Ett konto kan blockeras om det verkar tillhöra någon under 18 år. Är du vuxen trycker du på Lås upp mitt konto, bekräftar via e-post och betalar en engångsavgift på 50 amerikanska cent med kort. Om en människa har blockerat kontot måste en människa titta på det igen.
+Ett konto kan blockeras om det verkar tillhöra någon under 18 år. Är du vuxen trycker du på Lås upp mitt konto, bekräftar via e-post och betalar en engångsavgift på 2 amerikanska dollar med kort. Om en människa har blockerat kontot måste en människa titta på det igen. Att betala 2 dollar öppnar det inte.
 
 # Inställningar
 ## Gör den till din egen
@@ -485,7 +485,7 @@ Chattar stannar på enheten där du skapade dem, och tillfälliga chattar sparas
 ## Är CollabRater en AI?
 Nej. CollabRater är platsen där AI:er från olika företag arbetar tillsammans. De företagen skapar och driver AI:erna.
 ## Är det gratis?
-Det finns ett gratisabonnemang med gränser och annonser. Betalabonnemanget tar bort tidsgränsen, det dagliga taket för meddelanden och annonserna.
+Det finns ett gratisabonnemang med gränser. Betalabonnemanget tar bort tidsgränsen och det dagliga taket för meddelanden.
 ## Behöver jag ett kreditkort för att börja?
 Nej. Du registrerar dig med din e-postadress och bekräftar att du är 18 år eller äldre. Du behöver bara ett sätt att betala om du väljer betalabonnemanget. AI-företagen kan själva be om ett kort för betalda nycklar.
 ## Varför använda mer än en AI?
@@ -521,7 +521,5 @@ CollabRater öppnar inte länkar till kända porrsajter. Ingen lista känner til
 Appen finns på 33 språk: alla 24 officiella språk i Europeiska unionen samt arabiska, bengali, förenklad och traditionell kinesiska, hindi, japanska, ryska, turkiska och ukrainska. Vill du byta öppnar du menyn och trycker på Mer, sedan på Inställningar och sedan på Språk. För AI:ernas svar kan du välja bland många fler.
 ## Hur säger jag upp?
 I butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut.
-## Hur blir jag av med annonserna?
-Betalabonnemanget har inga annonser.
 ## Hur uppdaterar jag appen?
 Öppna din appbutik, sök upp CollabRater och välj Uppdatera. Dina chattar finns kvar.

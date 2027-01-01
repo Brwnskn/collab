@@ -35,8 +35,8 @@
 35|Kai kurie duomenys apie tavo šalį nesutapo. Juos peržiūrės žmogus.
 36|Tavo paskyra
 37|Prisijungta kaip {email}
-38|Planas: nemokamas. 10 valandų per savaitę ir 20 žinučių per dieną su įdiegtais DI, su reklama.
-39|Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos, be reklamos.
+38|Planas: nemokamas. 10 valandų per savaitę ir 20 žinučių per dieną su įdiegtais DI.
+39|Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos.
 40|Prijungti įrenginiai
 41|Šis įrenginys
 42|Atsijungti
@@ -75,7 +75,7 @@
 75|Pasirink bent 8 ženklų slaptažodį. Pamesto slaptažodžio atkurti negalima. Tavo DI raktų kopijoje nėra.
 76|Dideli failai su savo raktu kainuoja daugiau.
 77|Ši paskyra užblokuota
-78|CollabRater skirtas suaugusiesiems nuo 18 metų, o ši paskyra gali priklausyti jaunesniam žmogui. Jei esi suaugęs, patvirtink el. paštu ir vieną kartą sumokėk 50 centų kortele, kad ją atblokuotum. Jei tau gresia pavojus, skambink vietos pagalbos numeriu.
+78|CollabRater skirtas suaugusiesiems nuo 18 metų, o ši paskyra gali priklausyti jaunesniam žmogui. Jei esi suaugęs, patvirtink el. paštu ir vieną kartą sumokėk 2 JAV dolerius kortele, kad ją atblokuotum. Jei tau gresia pavojus, skambink vietos pagalbos numeriu.
 79|Atblokuoti mano paskyrą
 80|Atšaukti gali bet kada toje parduotuvėje, kurioje mokėjai. Mokamas planas lieka iki mėnesio pabaigos.
 81|Pokalbis
@@ -155,7 +155,7 @@
 157|Šviesi
 158|Klausyti
 159|ChatGPT, Claude, Gemini ir Perplexity reikia tavo paties rakto.
-160|{price} per mėnesį: be laiko ribos, be 20 žinučių dienos ribos, be reklamos. DI yra atskirai.
+160|{price} per mėnesį: be laiko ribos, be 20 žinučių dienos ribos. DI yra atskirai.
 161|Dar neturi rakto? Pradėk nuo ribotų nemokamų DI.
 162|Ilgas
 163|Išvaizda
@@ -316,8 +316,8 @@
 321|Gemini Flash nemokamas, nes „Google“ gali naudoti tavo žinutes savo produktams tobulinti, o ten jas gali skaityti žmonės. Nesiųsk nieko asmeniško.
 322|Sukurkime ką nors kartu
 323|Paleidžiamas CollabRater… {seconds} s
-324|Tavo el. paštas patvirtintas. Jei esi suaugęs, vieną kartą sumokėk 50 centų kortele, tada grįžk ir vėl paliesk mygtuką.
-325|Šią paskyrą užblokavo žmogus, todėl ją turi peržiūrėti žmogus.
+324|Tavo el. paštas patvirtintas. Jei esi suaugęs, vieną kartą sumokėk 2 JAV dolerius kortele, tada grįžk ir vėl paliesk mygtuką.
+325|Šią paskyrą užblokavo žmogus, todėl ją turi peržiūrėti žmogus. Sumokėjus 2 dolerius, ji neatblokuojama.
 326|Laiško išsiųsti nepavyko. Bandyk dar kartą po minutės.
 327|Riboti nemokami DI pasiekė juos valdančių įmonių nustatytą ribą. Bandyk vėliau arba naudok savo raktą.
 328|Riboti nemokami DI dar neveikia. Gali naudoti savo raktą.
@@ -622,7 +622,7 @@
 646|Atsakymus šiame įrenginyje skaito kompiuterio sukurtas balsas.
 647|Paskutinis pokalbis, sekundėmis po to, kai nustojai kalbėti. Tavo žodžiai: {words}. Pirmas atsakymas: {answer}. Pirmas garsas: {sound}.
 648|Vaizdo skambutis
-649|Iki 4 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo.
+649|Iki 8 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti. CollabRater nemato ir negirdi skambučio ir nieko iš jo nesaugo. Kai žmonių daugiau nei 4, vaizdai sumažėja, kad spėtų kiekvienas įrenginys.
 650|Nusiųsk šį kvietimą kitiems. Jis galioja 12 valandų.
 651|Įklijuok gautą kvietimą
 652|Baigti skambutį
@@ -630,7 +630,7 @@
 654|Kita kamera
 655|Čia dar nieko kito nėra.
 656|Jungiamasi…
-657|Šis skambutis pilnas. Gali prisijungti ne daugiau kaip 4 žmonės.
+657|Šis skambutis pilnas. Gali prisijungti ne daugiau kaip 8 žmonės.
 658|Šis kvietimas nebegalioja. Paprašyk naujo.
 659|Įrenginiai negali susisiekti. Pabandyk kitą interneto ryšį.
 660|CollabRater negali naudoti kameros arba mikrofono. Leisk juos savo įrenginio nustatymuose. Kitus vis tiek gali matyti ir girdėti.

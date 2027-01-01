@@ -6,7 +6,7 @@ Tens de ter 18 anos ou mais, vivas onde viveres. Confirmas a tua idade quando te
 ## O que não é permitido
 Não podes usar o CollabRater para ameaçar alguém, nem para planear ou causar danos. Não o podes usar para conteúdo sexual que envolva alguém com menos de 18 anos, para fraude, para entrar ilegalmente seja onde for, nem para interferir com o serviço. É permitida ficção sombria ou violenta, mas não instruções reais para magoar pessoas. Podemos bloquear uma conta que quebre estas regras ou que pareça pertencer a alguém com menos de 18 anos. A app mostra como pedir uma revisão.
 ## Planos e preço
-O plano grátis mostra anúncios e dá 10 horas de tempo ativo por semana. O tempo não usado não passa para a semana seguinte, e as horas recomeçam na segunda-feira. O plano pago não tem anúncios nem limite de tempo semanal. O preço total aparece antes de pagares. Renova-se todos os meses até cancelares.
+O plano grátis dá 10 horas de tempo ativo por semana. O tempo não usado não passa para a semana seguinte, e as horas recomeçam na segunda-feira. O plano pago não tem limite de tempo semanal. O preço total aparece antes de pagares. Renova-se todos os meses até cancelares.
 ## As tuas próprias chaves e o custo das IA
 As chaves vêm das empresas de IA, não de nós. A tua chave é um acordo entre ti e essa empresa. És tu quem escolhe as empresas de IA e pagas-lhes diretamente, segundo os preços e as regras delas. O CollabRater não vende IA, não define esses preços e não acompanha nem paga esses custos. Os preços podem mudar a qualquer momento.
 ## Equipas de bots
@@ -47,7 +47,7 @@ Cada empresa de IA que usas recebe o que envias à IA dela e segue a sua própri
 ## Segurança
 As mensagens são verificadas à procura de ameaças, danos a crianças, perigo de vida e sinais de que o utilizador tem menos de 18 anos. Quando há um perigo grave, pode ser guardado um registo do tipo de perigo, uma pessoa pode analisá-lo e as autoridades podem ser informadas onde a lei o exigir ou permitir. Se soubermos de material sexual que envolva menores de 18 anos, comunicamo-lo às autoridades. Nos Estados Unidos, fazemo-lo através da CyberTipline do National Center for Missing & Exploited Children.
 ## Voz
-Se falares em vez de escreveres, a tua voz é transformada em texto. No Android, é o próprio CollabRater que o faz no teu dispositivo, e o som nunca sai dele. Noutros dispositivos, é o serviço do fabricante que o faz, como a Microsoft ou a Apple, e pode enviar o som para essa empresa. Quando o CollabRater lê respostas com a sua própria voz, o som é criado no teu dispositivo. Nunca gravamos nem guardamos a tua voz.
+Se falares em vez de escreveres, a tua voz é transformada em texto. No Android e no Linux, é o próprio CollabRater que o faz no teu dispositivo, e o som nunca sai dele. Noutros dispositivos, é o serviço do fabricante que o faz, como a Microsoft ou a Apple, e pode enviar o som para essa empresa. Quando o CollabRater lê respostas com a sua própria voz, o som é criado no teu dispositivo. Nunca gravamos nem guardamos a tua voz.
 ## Videochamadas
 Uma videochamada decorre no serviço que escolheres, como o Google Meet, o Microsoft Teams ou o Zoom. Essa empresa recebe a chamada e segue a sua própria política de privacidade. A chamada nunca passa pela B².
 ## Ler o meu email

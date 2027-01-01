@@ -35,8 +35,8 @@
 35|Några uppgifter om ditt land stämde inte. En person granskar det.
 36|Ditt konto
 37|Inloggad som {email}
-38|Abonnemang: gratis. 10 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna, med annonser.
-39|Abonnemang: betalt. Ingen tidsgräns, ingen gräns på 20 meddelanden om dagen, inga annonser.
+38|Abonnemang: gratis. 10 timmar i veckan och 20 meddelanden om dagen med de inbyggda AI:erna.
+39|Abonnemang: betalt. Ingen tidsgräns, ingen gräns på 20 meddelanden om dagen.
 40|Inloggade enheter
 41|Den här enheten
 42|Logga ut
@@ -75,7 +75,7 @@
 75|Välj ett lösenord med minst 8 tecken. Ett borttappat lösenord går inte att återställa. Dina AI-nycklar finns inte i säkerhetskopian.
 76|Stora filer kostar mer med din egen nyckel.
 77|Kontot är spärrat
-78|CollabRater är för vuxna från 18 år, och kontot kanske tillhör någon yngre. Om du är vuxen, bekräfta via e-post och betala 50 cent en gång med kort för att låsa upp det. Om du är i fara, ring det lokala nödnumret.
+78|CollabRater är för vuxna från 18 år, och kontot kanske tillhör någon yngre. Om du är vuxen, bekräfta via e-post och betala 2 amerikanska dollar en gång med kort för att låsa upp det. Om du är i fara, ring det lokala nödnumret.
 79|Lås upp mitt konto
 80|Du kan säga upp när som helst i butiken där du betalade. Du behåller det betalda abonnemanget månaden ut.
 81|Chatt
@@ -155,7 +155,7 @@
 157|Ljust
 158|Lyssna
 159|ChatGPT, Claude, Gemini och Perplexity kräver din egen nyckel.
-160|{price} i månaden: ingen tidsgräns, ingen gräns på 20 meddelanden om dagen, inga annonser. AI:erna är separata.
+160|{price} i månaden: ingen tidsgräns, ingen gräns på 20 meddelanden om dagen. AI:erna är separata.
 161|Ingen nyckel än? Börja med de begränsade gratis-AI:erna.
 162|Långt
 163|Utseende
@@ -316,8 +316,8 @@
 321|Gemini Flash är gratis eftersom Google får använda dina meddelanden för att förbättra sina produkter, och personer där kan läsa dem. Skicka inget privat.
 322|Låt oss skapa något tillsammans
 323|Startar CollabRater… {seconds} s
-324|Din e-post är bekräftad. Om du är vuxen, betala 50 cent en gång med kort. Kom sedan tillbaka och tryck på knappen igen.
-325|Kontot spärrades av en person, så en person måste titta på det.
+324|Din e-post är bekräftad. Om du är vuxen, betala 2 amerikanska dollar en gång med kort. Kom sedan tillbaka och tryck på knappen igen.
+325|Kontot spärrades av en person, så en person måste titta på det. Att betala 2 dollar öppnar det inte.
 326|Mejlet gick inte att skicka. Försök igen om en minut.
 327|De begränsade gratis-AI:erna har nått en gräns som satts av företagen som driver dem. Försök senare eller använd din egen nyckel.
 328|De begränsade gratis-AI:erna är inte öppna än. Du kan använda din egen nyckel.
@@ -622,7 +622,7 @@
 646|Svaren läses upp på den här enheten av en datorskapad röst.
 647|Senaste samtalet, i sekunder efter att du slutade tala. Dina ord: {words}. Första svaret: {answer}. Första ljudet: {sound}.
 648|Videosamtal
-649|Upp till 4 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det.
+649|Upp till 8 personer ser och hör varandra. Bild och ljud är krypterade på vägen. CollabRater kan inte se eller höra samtalet och sparar inget av det. Med fler än 4 personer blir bilderna mindre, så att alla enheter hänger med.
 650|Skicka den här inbjudan till de andra. Den gäller i 12 timmar.
 651|Klistra in inbjudan du fick
 652|Lägg på
@@ -630,7 +630,7 @@
 654|Annan kamera
 655|Ingen annan är här än.
 656|Ansluter…
-657|Samtalet är fullt. Högst 4 personer kan vara med.
+657|Samtalet är fullt. Högst 8 personer kan vara med.
 658|Inbjudan gäller inte längre. Be om en ny.
 659|Enheterna når inte varandra. Prova en annan internetanslutning.
 660|CollabRater kan inte använda kameran eller mikrofonen. Tillåt dem i enhetens inställningar. Du kan ändå se och höra de andra.

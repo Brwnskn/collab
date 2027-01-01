@@ -35,8 +35,8 @@
 35|Az országodra vonatkozó néhány adat nem egyezett. Egy ember átnézi.
 36|A fiókod
 37|Bejelentkezve: {email}
-38|Csomag: ingyenes. Heti 10 óra és napi 20 üzenet a beépített MI-kkel, hirdetésekkel.
-39|Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések.
+38|Csomag: ingyenes. Heti 10 óra és napi 20 üzenet a beépített MI-kkel.
+39|Csomag: fizetős. Nincs időkorlát, nincs napi 20 üzenetes határ.
 40|Bejelentkezett eszközök
 41|Ez az eszköz
 42|Kijelentkezés
@@ -75,7 +75,7 @@
 75|Válassz legalább 8 karakteres jelszót. Az elveszett jelszó nem állítható vissza. Az MI-kulcsaid nincsenek a mentésben.
 76|A nagy fájlok saját kulccsal többe kerülnek.
 77|Ez a fiók le van tiltva
-78|A CollabRater 18 éven felülieknek szól, és ez a fiók talán egy fiatalabbé. Ha felnőtt vagy, erősítsd meg e-mailben, és fizess egyszer 50 centet kártyával a feloldáshoz. Ha veszélyben vagy, hívd a helyi segélyhívó számot.
+78|A CollabRater 18 éven felülieknek szól, és ez a fiók talán egy fiatalabbé. Ha felnőtt vagy, erősítsd meg e-mailben, és fizess egyszer 2 amerikai dollárt kártyával a feloldáshoz. Ha veszélyben vagy, hívd a helyi segélyhívó számot.
 79|Fiókom feloldása
 80|Bármikor lemondhatod abban az áruházban, ahol fizettél. A fizetős csomag a hónap végéig megmarad.
 81|Csevegés
@@ -155,7 +155,7 @@
 157|Világos
 158|Meghallgatás
 159|A ChatGPT, a Claude, a Gemini és a Perplexity a saját kulcsodat kéri.
-160|{price} havonta: nincs időkorlát, nincs napi 20 üzenetes határ, nincsenek hirdetések. Az MI-k külön vannak.
+160|{price} havonta: nincs időkorlát, nincs napi 20 üzenetes határ. Az MI-k külön vannak.
 161|Még nincs kulcsod? Kezdd a korlátozott ingyenes MI-kkel.
 162|Hosszú
 163|Megjelenés
@@ -316,8 +316,8 @@
 321|A Gemini Flash azért ingyenes, mert a Google a termékei fejlesztésére használhatja az üzeneteidet, és ott emberek is elolvashatják. Ne küldj neki semmi személyeset.
 322|Alkossunk valamit együtt
 323|A CollabRater indul… {seconds} s
-324|Az e-mail-címed megerősítve. Ha felnőtt vagy, fizess egyszer 50 centet kártyával, majd gyere vissza, és koppints újra a gombra.
-325|Ezt a fiókot egy ember tiltotta le, ezért egy embernek kell átnéznie.
+324|Az e-mail-címed megerősítve. Ha felnőtt vagy, fizess egyszer 2 amerikai dollárt kártyával, majd gyere vissza, és koppints újra a gombra.
+325|Ezt a fiókot egy ember tiltotta le, ezért egy embernek kell átnéznie. A 2 dollár befizetése nem oldja fel.
 326|Az e-mailt nem sikerült elküldeni. Próbáld újra egy perc múlva.
 327|A korlátozott ingyenes MI-k elérték az üzemeltető cégek korlátját. Próbáld később, vagy használd a saját kulcsodat.
 328|A korlátozott ingyenes MI-k még nem érhetők el. Használhatod a saját kulcsodat.
@@ -622,7 +622,7 @@
 646|A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
 647|Utolsó beszélgetés, másodpercben azután, hogy abbahagytad a beszédet. A szavaid: {words}. Első válasz: {answer}. Első hang: {sound}.
 648|Videóhívás
-649|Legfeljebb 4 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle.
+649|Legfeljebb 8 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle. 4 embernél többnél a képek kisebbek lesznek, hogy minden eszköz bírja.
 650|Küldd el ezt a meghívót a többieknek. 12 óráig érvényes.
 651|Illeszd be a kapott meghívót
 652|Hívás befejezése
@@ -630,7 +630,7 @@
 654|Másik kamera
 655|Még nincs itt más.
 656|Kapcsolódás…
-657|Ez a hívás megtelt. Legfeljebb 4 ember vehet részt benne.
+657|Ez a hívás megtelt. Legfeljebb 8 ember vehet részt benne.
 658|Ez a meghívó már nem érvényes. Kérj egy újat.
 659|Az eszközök nem érik el egymást. Próbálj másik internetkapcsolatot.
 660|A CollabRater nem tudja használni a kamerát vagy a mikrofont. Engedélyezd őket az eszközöd beállításaiban. A többieket így is látod és hallod.

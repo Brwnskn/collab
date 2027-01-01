@@ -21,7 +21,7 @@ Don’t type anything private. With a free key, the company may use what you typ
 5. Make a backup, then restore it.
 6. Turn your phone sideways, and try dark mode and larger text.
 7. Read the menus, Help and terms in your language. Note every word that is wrong, strange or still in English.
-Talking with the AIs by voice works everywhere except on Linux. The mixer and the sound and video editors work only on Android for now.
+Talking with the AIs by voice works everywhere. The mixer and the sound and video editors work only on Android for now.
 ## How to report a problem
 Send Carl a message the same way you got this copy, one message for each problem. The app reports nothing by itself. Tell him:
 1. What you did, and what happened.
@@ -186,7 +186,7 @@ GIF, in the same menu, finds moving pictures you used before, or one on your dev
 Only Gemini on your own key can watch a video. Any other AI tells you that it can’t read the file. The video goes straight from your device to the AI company, never through us.
 ## Speak instead of typing
 Tap the microphone in the message box and speak. When you stop, your words are in the box. Nothing is sent until you tap Send. To finish sooner, tap the microphone again.
-On Android, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
+On Android and Linux, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound.
 ## Hear the answers
 Tap Listen under an answer. To hear everything, tap the controls button beside Shared plan, then Hear the whole chat. Each AI has its own voice when your device has enough voices. You can choose the voices and the reading speed in Settings. Tap Stop voices to stop.
 Android: The answers are spoken on this device, by a voice made by a computer.
@@ -333,7 +333,7 @@ The mixer has 3, 5, 7, 11, 17 or 19 channels. Open a sound in a channel, then se
 In the audio editor you can cut both ends of a sound, change how loud it is, and fade it in and out. In the video editor you can cut both ends of a video and drop its sound. A cut can begin a moment earlier than you chose, because a video can only start on a whole picture. Your own files are never changed. Both work on Android phones and tablets.
 
 ## Video call: CollabRater
-Up to 4 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it.
+Up to 8 people see and hear each other. Picture and sound are locked on the way. CollabRater can’t see or hear the call and keeps nothing of it. With more than 4 people the pictures get smaller, so that every device keeps up.
 1. Open the menu and tap Attachments.
 2. Tap Video call, then Start a new call.
 3. Tap Copy and send the invitation to the others.
@@ -365,13 +365,13 @@ To join someone else’s call, copy the link from the invitation. It has teams.m
 4. In Zoom, copy the invitation link and send it to the others.
 To join someone else’s call, copy the link from the invitation. It has zoom.us in it. Paste it in CollabRater and tap Join the call.
 ## Talk with your AIs
-This works on Android, iPhone, iPad, Mac and Windows. It does not work on Linux.
+This works on Android, iPhone, iPad, Mac, Windows and Linux.
 1. Tap Talk, below the message box.
 2. Say what you want. When you stop speaking, it is sent.
 3. The AIs answer aloud, each in its own voice. Then it is your turn again.
 On Android you can also cut in: just start to speak, and the AI stops and listens. For that, the microphone stays on until you end the talk. On every device you can tap the microphone while an AI speaks. It stops, and it is your turn.
 If no AI can answer, one of them says why, and then it is your turn again.
-After a short pause, it is the AIs’ turn. A “Hmm” or “One moment” means that they have heard you and the answer is coming. If you wanted to say more, tap the microphone. To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound. The app from Google Play brings the voice for your language by itself the first time. That works best on Wi-Fi. Every other copy asks you first and says how large it is. The first page lets you pick your language, and in Settings you can pick another at any time.
+After a short pause, it is the AIs’ turn. A “Hmm” or “One moment” means that they have heard you and the answer is coming. If you wanted to say more, tap the microphone. To finish, tap End the talk, or say nothing when it is your turn. Every word is also written in the chat. On Android and Linux, CollabRater listens by itself, on your device, in all 33 languages. It needs no key and no internet for that, and the sound never leaves the device. It makes the most mistakes in Irish and Maltese. On other devices, the voice service of Windows or Apple does this. We never keep the sound. The app from Google Play brings the voice for your language by itself the first time. That works best on Wi-Fi. Every other copy asks you first and says how large it is. The first page lets you pick your language, and in Settings you can pick another at any time.
 ## Connect Google Drive, Google Docs, Google Calendar, OneDrive and GitHub
 Tap the plus beside the message box, then Connections. They are also in the menu under Attachments. Tap one, then Open. It opens in your own account. CollabRater never signs in to it.
 To let your AIs read a Google Doc, a Google Sheet or a file on GitHub:
@@ -408,14 +408,14 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 
 # Plans and limits
 ## What the free plan gives you
-You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them. You may also see ads.
+You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them.
 ## When messages or time run out
 The box under the message box warns you when five messages or fewer are left, and when an hour or less is left. When one of them is used up, the box says which one. Messages start again the next day, and time starts again on Monday. The 20 messages count only for the limited free AIs. The paid plan has neither limit.
 ## How active time is counted
 Time counts while you chat, once for everything. An hour with thirty bots is still one hour. It pauses when nothing has happened for 10 minutes. Reading old chats and plans is always open, even when the hours are used up.
 ## What the paid plan gives you
-The paid plan has no time limit, no 20-message daily cap, no ads, and room for as many AIs at the table as you want instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
-! Free and paid: Two simple columns with a clock, a message bubble and an ad sign in each. The paid column shows them with "no limit", "no daily cap" and "no ads".
+The paid plan has no time limit, no 20-message daily cap, and room for as many AIs at the table as you want instead of three. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
+! Free and paid: Two simple columns with a clock and a message bubble in each. The paid column shows them with "no limit" and "no daily cap".
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
 
@@ -448,7 +448,7 @@ Call your local emergency number. CollabRater is not an emergency service, and n
 ## Report an account
 If you think an account belongs to someone under 18, open Settings and tap Report an account. A person reviews every report.
 ## If your account is blocked
-An account may be blocked if it seems to belong to someone under 18. If you are an adult, tap Unblock my account, confirm by email, and pay a one-time 50-cent card charge. If a person blocked the account, a person has to look at it again.
+An account may be blocked if it seems to belong to someone under 18. If you are an adult, tap Unblock my account, confirm by email, and pay a one-time card charge of $2. If a person blocked the account, a person has to look at it again. Paying the $2 does not open it.
 
 # Settings
 ## Make it yours
@@ -503,7 +503,7 @@ Chats stay on the device where you made them, and temporary chats are never save
 ## Is CollabRater an AI?
 No. CollabRater is the place where AIs from different companies work together. Those companies make and run the AIs.
 ## Is it free?
-There is a free plan with limits and ads. The paid plan removes the time limit, the daily message cap and the ads.
+There is a free plan with limits. The paid plan removes the time limit and the daily message cap.
 ## Do I need a credit card to start?
 No. You sign up with your email and confirm that you are 18 or older. You need a way to pay only if you choose the paid plan. The AI companies may ask for a card of their own for paid keys.
 ## Why use more than one AI?
@@ -539,7 +539,5 @@ CollabRater does not open links to known adult sites. No list knows every site, 
 The app comes in 33 languages: all 24 official languages of the European Union, and Arabic, Bengali, Simplified and Traditional Chinese, Hindi, Japanese, Russian, Turkish and Ukrainian. To change it, open the menu, tap More, then Settings, then Language. You can choose from many more for the AIs’ answers.
 ## How do I cancel?
 In the store you paid through. You keep the paid plan until the month ends.
-## How do I remove the ads?
-The paid plan has no ads.
 ## How do I update the app?
 Open your app store, find CollabRater and choose Update. Your chats stay.

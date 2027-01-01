@@ -21,7 +21,7 @@ Gib nichts Privates ein. Bei einem kostenlosen Schlüssel darf das Unternehmen d
 5. Mach eine Sicherung und stelle sie wieder her.
 6. Dreh dein Handy quer und probiere das dunkle Design und größere Schrift aus.
 7. Lies die Menüs, die Hilfe und die Bedingungen in deiner Sprache. Notiere jedes Wort, das falsch, seltsam oder noch auf Englisch ist.
-Sprachgespräche mit den KIs funktionieren überall außer auf Linux. Das Mischpult sowie der Ton- und der Videoeditor funktionieren vorerst nur auf Android.
+Sprachgespräche mit den KIs funktionieren überall. Das Mischpult sowie der Ton- und der Videoeditor funktionieren vorerst nur auf Android.
 ## So meldest du ein Problem
 Schick Carl eine Nachricht auf demselben Weg, auf dem du diese Version bekommen hast, für jedes Problem eine eigene. Die App meldet von selbst nichts. Schreib ihm:
 1. Was du gemacht hast und was passiert ist.
@@ -178,7 +178,7 @@ GIF, im selben Menü, findet bewegte Bilder, die du schon benutzt hast, oder ein
 Nur Gemini über deinen eigenen Schlüssel kann ein Video ansehen. Jede andere KI sagt dir, dass sie die Datei nicht lesen kann. Das Video geht direkt von deinem Gerät an das KI-Unternehmen, nie über uns.
 ## Sprechen statt tippen
 Tippe auf das Mikrofon im Nachrichtenfeld und sprich. Wenn du aufhörst, stehen deine Worte im Feld. Nichts wird gesendet, bis du auf „Senden“ tippst. Willst du früher fertig sein, tippe noch einmal auf das Mikrofon.
-Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
+Auf Android und Linux hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf.
 ## Die Antworten anhören
 Tippe unter einer Antwort auf „Anhören“. Um alles zu hören, tippe auf die Taste mit den Reglern neben „Gemeinsamer Plan“ und dann auf „Ganzen Chat anhören“. Jede KI hat eine eigene Stimme, wenn dein Gerät genug Stimmen hat. Stimmen und Lesetempo wählst du in den Einstellungen. Mit „Stimmen stoppen“ hört es auf.
 Android: Die Antworten werden auf diesem Gerät gesprochen, von einer Computerstimme.
@@ -318,7 +318,7 @@ Das Mischpult hat 3, 5, 7, 11, 17 oder 19 Kanäle. Öffne in einem Kanal einen T
 ## Einen Ton oder ein Video schneiden
 Im Audio-Editor kannst du beide Enden eines Tons abschneiden, die Lautstärke ändern und ihn ein- und ausblenden. Im Video-Editor kannst du beide Enden eines Videos abschneiden und den Ton weglassen. Ein Schnitt kann etwas früher beginnen als gewählt, weil ein Video nur an einem ganzen Bild anfangen kann. Deine eigenen Dateien werden nie verändert. Beide funktionieren auf Android-Handys und -Tablets.
 ## Videoanruf: CollabRater
-Bis zu 4 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon.
+Bis zu 8 Personen sehen und hören einander. Bild und Ton sind unterwegs verschlüsselt. CollabRater kann den Anruf nicht sehen oder hören und behält nichts davon. Bei mehr als 4 Personen werden die Bilder kleiner, damit jedes Gerät mitkommt.
 1. Öffne das Menü und tippe auf „Zusätze“.
 2. Tippe auf „Videoanruf“, dann auf „Neuen Anruf starten“.
 3. Tippe auf „Kopieren“ und schick die Einladung den anderen.
@@ -350,13 +350,13 @@ Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht 
 4. Kopiere in Zoom den Einladungslink und schick ihn den anderen.
 Um an einem Anruf teilzunehmen, kopiere den Link aus der Einladung. Darin steht zoom.us. Füge ihn in CollabRater ein und tippe auf „Am Anruf teilnehmen“.
 ## Mit deinen KIs sprechen
-Das geht auf Android, iPhone, iPad, Mac und Windows. Auf Linux geht es nicht.
+Das geht auf Android, iPhone, iPad, Mac, Windows und Linux.
 1. Tippe auf „Sprechen“ unter dem Nachrichtenfeld.
 2. Sag, was du möchtest. Wenn du aufhörst zu sprechen, wird es gesendet.
 3. Die KIs antworten laut, jede mit ihrer eigenen Stimme. Dann bist du wieder dran.
 Auf Android kannst du auch dazwischenreden: Sprich einfach los, und die KI hört auf und hört dir zu. Dafür bleibt das Mikrofon an, bis du das Gespräch beendest. Auf jedem Gerät kannst du auf das Mikrofon tippen, während eine KI spricht. Sie hört auf, und du bist dran.
 Kann keine KI antworten, sagt eine von ihnen, warum, und dann bist du wieder dran.
-Nach einer kurzen Pause sind die KIs dran. Ein „Hm“ oder „Einen Moment“ heißt: Sie haben dich gehört, und die Antwort kommt. Wolltest du noch mehr sagen, tippe auf das Mikrofon. Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf. Die App von Google Play holt die Stimme für deine Sprache beim ersten Mal von selbst. Am besten geht das im WLAN. Jede andere Kopie fragt dich vorher und sagt, wie groß sie ist. Auf der ersten Seite wählst du deine Sprache, und in den Einstellungen jederzeit eine andere.
+Nach einer kurzen Pause sind die KIs dran. Ein „Hm“ oder „Einen Moment“ heißt: Sie haben dich gehört, und die Antwort kommt. Wolltest du noch mehr sagen, tippe auf das Mikrofon. Zum Beenden tippe auf „Gespräch beenden“ oder sag nichts, wenn du dran bist. Jedes Wort steht auch im Chat. Auf Android und Linux hört CollabRater selbst zu, auf deinem Gerät, in allen 33 Sprachen. Es braucht dafür keinen Schlüssel und kein Internet, und der Ton verlässt das Gerät nie. Die meisten Fehler macht es auf Irisch und Maltesisch. Auf anderen Geräten übernimmt das der Sprachdienst von Windows oder Apple. Wir bewahren den Ton nie auf. Die App von Google Play holt die Stimme für deine Sprache beim ersten Mal von selbst. Am besten geht das im WLAN. Jede andere Kopie fragt dich vorher und sagt, wie groß sie ist. Auf der ersten Seite wählst du deine Sprache, und in den Einstellungen jederzeit eine andere.
 ## Google Drive, Google Docs, Google Kalender, OneDrive und GitHub verbinden
 Tippe auf das Plus neben dem Nachrichtenfeld, dann auf „Verbindungen“. Du findest sie auch im Menü unter „Zusätze“. Tippe auf einen Dienst, dann auf „Öffnen“. Er öffnet sich in deinem eigenen Konto. CollabRater meldet sich dort nie an.
 So lesen deine KIs ein Google-Dokument, eine Google-Tabelle oder eine Datei auf GitHub:
@@ -391,13 +391,13 @@ Um einen Chat zu verschieben, tippe auf die drei Punkte daneben und dann auf „
 
 # Tarife und Limits
 ## Was der kostenlose Tarif enthält
-Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt. Es kann auch Werbung erscheinen.
+Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt.
 ## Wenn Nachrichten oder Zeit zu Ende gehen
 Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten oder weniger übrig sind und wenn nur noch eine Stunde oder weniger übrig ist. Ist eines von beiden verbraucht, steht dort, welches. Nachrichten beginnen am nächsten Tag neu, die Zeit am Montag. Die 20 Nachrichten zählen nur für die begrenzten kostenlosen KIs. Der bezahlte Tarif hat keines dieser Limits.
 ## Wie aktive Zeit gezählt wird
 Die Zeit zählt, während du chattest, und zwar einmal für alles. Eine Stunde mit dreißig Bots ist trotzdem eine Stunde. Sie pausiert, wenn 10 Minuten lang nichts passiert ist. Alte Chats und Pläne kannst du immer lesen, auch wenn die Stunden verbraucht sind.
 ## Was der bezahlte Tarif enthält
-Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag, keine Anzeigen und statt drei so viele Plätze für KIs am Tisch, wie du willst. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
+Der bezahlte Tarif hat kein Zeitlimit, keine Grenze von 20 Nachrichten am Tag und statt drei so viele Plätze für KIs am Tisch, wie du willst. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
 ## Kündigen
 Kündige in dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats. Wenn du dein CollabRater-Konto löschst, laufen die Zahlungen im Store weiter. Kündige also zuerst dort.
 
@@ -429,7 +429,7 @@ Ruf die Notrufnummer an deinem Ort an. CollabRater ist kein Notdienst, und niema
 ## Ein Konto melden
 Wenn du glaubst, dass ein Konto jemandem unter 18 gehört, öffne die Einstellungen und tippe auf „Konto melden“. Ein Mensch sieht sich jede Meldung an.
 ## Wenn dein Konto gesperrt ist
-Ein Konto kann gesperrt werden, wenn es jemandem unter 18 zu gehören scheint. Wenn du erwachsen bist, tippe auf „Mein Konto entsperren“, bestätige per E-Mail und bezahle einmalig 50 Cent mit einer Karte. Hat ein Mensch das Konto gesperrt, muss auch ein Mensch es noch einmal ansehen.
+Ein Konto kann gesperrt werden, wenn es jemandem unter 18 zu gehören scheint. Wenn du erwachsen bist, tippe auf „Mein Konto entsperren“, bestätige per E-Mail und bezahle einmalig 2 US-Dollar mit einer Karte. Hat ein Mensch das Konto gesperrt, muss auch ein Mensch es noch einmal ansehen. Die Zahlung von 2 US-Dollar entsperrt es nicht.
 
 # Einstellungen
 ## An dich anpassen
@@ -483,7 +483,7 @@ Chats bleiben auf dem Gerät, auf dem du sie erstellt hast, und temporäre Chats
 ## Ist CollabRater eine KI?
 Nein. CollabRater ist der Ort, an dem KIs verschiedener Unternehmen zusammenarbeiten. Diese Unternehmen bauen und betreiben die KIs.
 ## Ist es kostenlos?
-Es gibt einen kostenlosen Tarif mit Limits und Anzeigen. Der bezahlte Tarif hebt das Zeitlimit und die tägliche Nachrichtengrenze auf und hat keine Anzeigen.
+Es gibt einen kostenlosen Tarif mit Limits. Der bezahlte Tarif hebt das Zeitlimit und die tägliche Nachrichtengrenze auf.
 ## Brauche ich am Anfang eine Kreditkarte?
 Nein. Du registrierst dich mit deiner E-Mail-Adresse und bestätigst, dass du mindestens 18 bist. Bezahlen musst du nur, wenn du den kostenpflichtigen Tarif wählst. Für kostenpflichtige Schlüssel verlangen die KI-Unternehmen vielleicht eine eigene Karte.
 ## Warum mehr als eine KI?
@@ -519,7 +519,5 @@ CollabRater öffnet keine Links zu bekannten Pornoseiten. Keine Liste kennt jede
 Die App gibt es in 33 Sprachen: in allen 24 Amtssprachen der Europäischen Union sowie auf Arabisch, Bengalisch, Chinesisch in vereinfachter und traditioneller Schrift, Hindi, Japanisch, Russisch, Türkisch und Ukrainisch. Zum Ändern öffne das Menü und tippe auf „Mehr“, dann auf „Einstellungen“, dann auf „Sprache“. Für die Antworten der KIs stehen noch viele mehr zur Wahl.
 ## Wie kündige ich?
 In dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats.
-## Wie werde ich die Anzeigen los?
-Der bezahlte Tarif hat keine Anzeigen.
 ## Wie aktualisiere ich die App?
 Öffne deinen App-Store, such CollabRater und wähle „Aktualisieren“. Deine Chats bleiben.

@@ -21,7 +21,7 @@ Typ niets wat privé is. Met een gratis sleutel mag het bedrijf misschien gebrui
 5. Maak een back-up en zet die daarna terug.
 6. Houd je telefoon dwars, en probeer de donkere modus en grotere tekst.
 7. Lees de menu’s, de hulp en de voorwaarden in jouw taal. Noteer elk woord dat fout, vreemd of nog Engels is.
-Praten met de AI’s werkt overal behalve op Linux. De mixer en de geluids- en video-editor werken voorlopig alleen op Android.
+Praten met de AI’s werkt overal. De mixer en de geluids- en video-editor werken voorlopig alleen op Android.
 ## Zo meld je een probleem
 Stuur Carl een bericht op dezelfde manier als je deze versie hebt gekregen, één bericht per probleem. De app meldt zelf niets. Vertel hem:
 1. Wat je deed en wat er gebeurde.
@@ -179,7 +179,7 @@ GIF, in hetzelfde menu, vindt bewegende plaatjes die je al gebruikt hebt, of een
 Alleen Gemini met je eigen sleutel kan een video bekijken. Elke andere AI vertelt je dat die het bestand niet kan lezen. De video gaat rechtstreeks van je apparaat naar het AI-bedrijf, nooit via ons.
 ## Praten in plaats van typen
 Tik op de microfoon in het berichtvak en praat. Als je stopt, staan je woorden in het vak. Er wordt niets verzonden tot je op Versturen tikt. Wil je eerder klaar zijn, tik dan nog eens op de microfoon.
-Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
+Op Android en Linux luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit.
 ## De antwoorden horen
 Tik op Luisteren onder een antwoord. Wil je alles horen, tik dan op de knop met de schuifjes naast Gedeeld plan en dan op De hele chat beluisteren. Elke AI heeft een eigen stem als je apparaat genoeg stemmen heeft. Je kiest de stemmen en de leessnelheid in Instellingen. Tik op Stemmen stoppen om te stoppen.
 Android: De antwoorden worden op dit apparaat voorgelezen door een computerstem.
@@ -320,7 +320,7 @@ Het mengpaneel heeft 3, 5, 7, 11, 17 of 19 kanalen. Open een geluid in een kanaa
 ## Een geluid of video knippen
 In de geluidseditor kun je beide uiteinden van een geluid afknippen, het volume veranderen en het geluid laten in- en uitfaden. In de video-editor kun je beide uiteinden van een video afknippen en het geluid weglaten. Een knip kan een moment eerder beginnen dan je koos, omdat een video alleen op een heel beeld kan beginnen. Je eigen bestanden worden nooit gewijzigd. Beide werken op Android-telefoons en -tablets.
 ## Videogesprek: CollabRater
-Tot 4 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van.
+Tot 8 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van. Bij meer dan 4 mensen worden de beelden kleiner, zodat elk apparaat het bijhoudt.
 1. Open het menu en tik op Hulpmiddelen.
 2. Tik op Videogesprek en dan op Nieuw gesprek starten.
 3. Tik op Kopiëren en stuur de uitnodiging naar de anderen.
@@ -352,13 +352,13 @@ Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uit
 4. Kopieer in Zoom de uitnodigingslink en stuur die naar de anderen.
 Wil je meedoen aan het gesprek van iemand anders, kopieer dan de link uit de uitnodiging. Daar staat zoom.us in. Plak de link in CollabRater en tik op Deelnemen aan het gesprek.
 ## Met je AI’s praten
-Dit werkt op Android, iPhone, iPad, Mac en Windows. Het werkt niet op Linux.
+Dit werkt op Android, iPhone, iPad, Mac, Windows en Linux.
 1. Tik op Praten, onder het berichtvak.
 2. Zeg wat je wilt. Als je ophoudt met praten, wordt het verstuurd.
 3. De AI’s antwoorden hardop, elk met een eigen stem. Daarna ben jij weer aan de beurt.
 Op Android kun je ook onderbreken: begin gewoon te praten, en de AI stopt en luistert. Daarvoor blijft de microfoon aan tot je het gesprek beëindigt. Op elk apparaat kun je op de microfoon tikken terwijl een AI praat. Die stopt, en dan ben jij aan de beurt.
 Kan geen enkele AI antwoorden, dan zegt een van hen waarom, en daarna ben jij weer aan de beurt.
-Na een korte pauze zijn de AI’s aan de beurt. Een ‘Hm’ of ‘Een moment’ betekent dat ze je hebben gehoord en dat het antwoord komt. Wilde je nog meer zeggen, tik dan op de microfoon. Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit. De app uit Google Play haalt de stem voor jouw taal de eerste keer zelf op. Dat gaat het best via wifi. Elke andere kopie vraagt het je eerst en zegt hoe groot die is. Op de eerste pagina kies je je taal, en bij Instellingen kun je altijd een andere kiezen.
+Na een korte pauze zijn de AI’s aan de beurt. Een ‘Hm’ of ‘Een moment’ betekent dat ze je hebben gehoord en dat het antwoord komt. Wilde je nog meer zeggen, tik dan op de microfoon. Wil je stoppen, tik dan op Gesprek beëindigen, of zeg niets als jij aan de beurt bent. Elk woord staat ook in de chat. Op Android en Linux luistert CollabRater zelf, op je apparaat, in alle 33 talen. Daar is geen sleutel en geen internet voor nodig, en het geluid verlaat het apparaat nooit. In het Iers en het Maltees maakt het de meeste fouten. Op andere apparaten doet de spraakdienst van Windows of Apple dit. Wij bewaren het geluid nooit. De app uit Google Play haalt de stem voor jouw taal de eerste keer zelf op. Dat gaat het best via wifi. Elke andere kopie vraagt het je eerst en zegt hoe groot die is. Op de eerste pagina kies je je taal, en bij Instellingen kun je altijd een andere kiezen.
 ## Google Drive, Google Docs, Google Calendar, OneDrive en GitHub verbinden
 Tik op de plus naast het berichtvak en daarna op Verbindingen. Ze staan ook in het menu onder Hulpmiddelen. Tik op een ervan en dan op Openen. Het opent in je eigen account. CollabRater logt er nooit in.
 Zo laat je je AI’s een Google-document, een Google-spreadsheet of een bestand op GitHub lezen:
@@ -393,13 +393,13 @@ Wil je een chat verplaatsen, tik dan op de drie puntjes ernaast en daarna op Naa
 
 # Abonnementen en limieten
 ## Wat je krijgt met het gratis abonnement
-Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt. Je kunt ook advertenties zien.
+Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt.
 ## Als berichten of tijd opraken
 Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder over zijn, en als er nog een uur of minder over is. Is een van de twee op, dan zegt het vak welke. Berichten beginnen de volgende dag opnieuw en de tijd begint maandag opnieuw. De 20 berichten gelden alleen voor de beperkte gratis AI’s. Het betaalde abonnement heeft geen van beide limieten.
 ## Hoe actieve tijd wordt geteld
 De tijd telt terwijl je chat, één keer voor alles. Een uur met dertig bots is nog steeds één uur. De tijd pauzeert als er 10 minuten niets is gebeurd. Oude chats en plannen lezen kan altijd, ook als de uren op zijn.
 ## Wat je krijgt met het betaalde abonnement
-Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten, geen advertenties en plaats voor zoveel AI’s aan tafel als je wilt in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
+Het betaalde abonnement heeft geen tijdslimiet, geen daglimiet van 20 berichten en plaats voor zoveel AI’s aan tafel als je wilt in plaats van drie. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
 ## Opzeggen
 Zeg op in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand. Als je je CollabRater-account verwijdert, stoppen de betalingen van de winkel niet, dus zeg eerst daar op.
 
@@ -431,7 +431,7 @@ Bel je plaatselijke alarmnummer. CollabRater is geen hulpdienst en niemand kijkt
 ## Een account melden
 Denk je dat een account van iemand onder de 18 is, open dan Instellingen en tik op Een account melden. Een mens bekijkt elke melding.
 ## Als je account geblokkeerd is
-Een account kan worden geblokkeerd als het van iemand onder de 18 lijkt te zijn. Ben je volwassen, tik dan op Mijn account deblokkeren, bevestig per e-mail en betaal eenmalig 50 dollarcent met een kaart. Heeft een mens het account geblokkeerd, dan moet een mens er opnieuw naar kijken.
+Een account kan worden geblokkeerd als het van iemand onder de 18 lijkt te zijn. Ben je volwassen, tik dan op Mijn account deblokkeren, bevestig per e-mail en betaal eenmalig 2 Amerikaanse dollar met een kaart. Heeft een mens het account geblokkeerd, dan moet een mens er opnieuw naar kijken. Door 2 dollar te betalen gaat het niet open.
 
 # Instellingen
 ## Maak het je eigen
@@ -485,7 +485,7 @@ Chats blijven op het apparaat waarop je ze hebt gemaakt, en tijdelijke chats wor
 ## Is CollabRater een AI?
 Nee. CollabRater is de plek waar AI’s van verschillende bedrijven samenwerken. Die bedrijven maken en beheren de AI’s.
 ## Is het gratis?
-Er is een gratis abonnement met limieten en advertenties. Met het betaalde abonnement vervallen de tijdslimiet, de daglimiet voor berichten en de advertenties.
+Er is een gratis abonnement met limieten. Met het betaalde abonnement vervallen de tijdslimiet en de daglimiet voor berichten.
 ## Heb ik een creditcard nodig om te beginnen?
 Nee. Je meldt je aan met je e-mailadres en bevestigt dat je 18 jaar of ouder bent. Je hebt alleen een betaalmiddel nodig als je het betaalde abonnement kiest. De AI-bedrijven kunnen voor betaalde sleutels zelf om een kaart vragen.
 ## Waarom zou ik meer dan één AI gebruiken?
@@ -521,7 +521,5 @@ CollabRater opent geen links naar bekende pornosites. Geen enkele lijst kent all
 De app is er in 33 talen: alle 24 officiële talen van de Europese Unie, plus Arabisch, Bengaals, vereenvoudigd en traditioneel Chinees, Hindi, Japans, Russisch, Turks en Oekraïens. Wil je de taal veranderen, open dan het menu en tik op Meer, dan op Instellingen en dan op Taal. Voor de antwoorden van de AI’s kun je uit nog veel meer talen kiezen.
 ## Hoe zeg ik op?
 In de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand.
-## Hoe kom ik van de advertenties af?
-Het betaalde abonnement heeft geen advertenties.
 ## Hoe werk ik de app bij?
 Open je appwinkel, zoek CollabRater en kies Bijwerken. Je chats blijven.

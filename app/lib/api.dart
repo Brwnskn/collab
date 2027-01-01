@@ -21,7 +21,7 @@ class Birth {
 }
 
 class SignInResult {
-  const SignInResult(this.status, this.token, {this.ticket});
+  const SignInResult(this.status, this.token, {this.ticket, this.byPerson = false});
 
   /// 'active', 'waiting', 'review' or 'blocked'. Only 'active' comes with a token.
   final String status;
@@ -29,6 +29,9 @@ class SignInResult {
 
   /// Shows that a blocked person has confirmed their email.
   final String? ticket;
+
+  /// A person blocked the account. Then paying does not open it.
+  final bool byPerson;
 }
 
 class Account {
@@ -77,7 +80,7 @@ abstract class Api {
   Future<void> report(String? token, String who);
   Future<void> blockForAge(String token);
 
-  /// Checks the 50-cent card charge. Returns the payment page to open, or null once the account is unblocked.
+  /// Checks the $2 card charge. Returns the payment page to open, or null once the account is unblocked.
   Future<String?> unblock(String? ticket);
 
   /// Before the app store's payment window opens. Returns the number that ties the purchase to this account, and for
@@ -155,7 +158,7 @@ class HttpApi extends Api {
   @override
   Future<SignInResult> verify(String email, String code, String deviceName) async {
     final data = await _call('POST', '/v1/verify', body: {'email': email, 'code': code, 'deviceName': deviceName});
-    return SignInResult(data['status'] as String, data['token'] as String?, ticket: data['ticket'] as String?);
+    return SignInResult(data['status'] as String, data['token'] as String?, ticket: data['ticket'] as String?, byPerson: data['person'] == true);
   }
 
   @override

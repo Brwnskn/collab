@@ -35,8 +35,8 @@
 35|Sommige gegevens over je land klopten niet. Een persoon bekijkt het.
 36|Je account
 37|Ingelogd als {email}
-38|Abonnement: gratis. 10 uur per week en 20 berichten per dag met de ingebouwde AI’s, met advertenties.
-39|Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties.
+38|Abonnement: gratis. 10 uur per week en 20 berichten per dag met de ingebouwde AI’s.
+39|Abonnement: betaald. Geen tijdslimiet, geen maximum van 20 berichten per dag.
 40|Ingelogde apparaten
 41|Dit apparaat
 42|Uitloggen
@@ -75,7 +75,7 @@
 75|Kies een wachtwoord van 8 of meer tekens. Een verloren wachtwoord is niet te herstellen. Je AI-sleutels zitten niet in de back-up.
 76|Grote bestanden kosten meer met je eigen sleutel.
 77|Dit account is geblokkeerd
-78|CollabRater is voor volwassenen van 18 jaar en ouder, en dit account is misschien van iemand die jonger is. Ben je volwassen, bevestig dan via e-mail en betaal eenmalig 50 cent met een kaart om het te deblokkeren. Ben je in gevaar, bel dan het lokale alarmnummer.
+78|CollabRater is voor volwassenen van 18 jaar en ouder, en dit account is misschien van iemand die jonger is. Ben je volwassen, bevestig dan via e-mail en betaal eenmalig 2 Amerikaanse dollar met een kaart om het te deblokkeren. Ben je in gevaar, bel dan het lokale alarmnummer.
 79|Mijn account deblokkeren
 80|Je kunt altijd opzeggen in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand.
 81|Chat
@@ -155,7 +155,7 @@
 157|Licht
 158|Luisteren
 159|ChatGPT, Claude, Gemini en Perplexity hebben je eigen sleutel nodig.
-160|{price} per maand: geen tijdslimiet, geen maximum van 20 berichten per dag, geen advertenties. De AI’s staan los daarvan.
+160|{price} per maand: geen tijdslimiet, geen maximum van 20 berichten per dag. De AI’s staan los daarvan.
 161|Nog geen sleutel? Begin met de beperkte gratis AI’s.
 162|Lang
 163|Uiterlijk
@@ -316,8 +316,8 @@
 321|Gemini Flash is gratis omdat Google je berichten mag gebruiken om zijn producten te verbeteren, en mensen daar kunnen ze lezen. Stuur niets privé.
 322|Laten we samen iets maken
 323|CollabRater start… {seconds} s
-324|Je e-mail is bevestigd. Ben je volwassen, betaal dan eenmalig 50 cent met een kaart. Kom daarna terug en tik opnieuw op de knop.
-325|Dit account is door een persoon geblokkeerd, dus een persoon moet ernaar kijken.
+324|Je e-mail is bevestigd. Ben je volwassen, betaal dan eenmalig 2 Amerikaanse dollar met een kaart. Kom daarna terug en tik opnieuw op de knop.
+325|Dit account is door een persoon geblokkeerd, dus een persoon moet ernaar kijken. Door 2 dollar te betalen gaat het niet open.
 326|De e-mail kon niet worden verstuurd. Probeer het over een minuut opnieuw.
 327|De beperkte gratis AI’s hebben een limiet bereikt van de bedrijven die ze aanbieden. Probeer het later opnieuw of gebruik je eigen sleutel.
 328|De beperkte gratis AI’s zijn nog niet beschikbaar. Je kunt je eigen sleutel gebruiken.
@@ -626,7 +626,7 @@
 646|De antwoorden worden op dit apparaat voorgelezen door een computerstem.
 647|Laatste gesprek, in seconden nadat je ophield met praten. Je woorden: {words}. Eerste antwoord: {answer}. Eerste geluid: {sound}.
 648|Videogesprek
-649|Tot 4 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van.
+649|Tot 8 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. CollabRater kan het gesprek niet zien of horen en bewaart er niets van. Bij meer dan 4 mensen worden de beelden kleiner, zodat elk apparaat het bijhoudt.
 650|Stuur deze uitnodiging naar de anderen. Ze werkt 12 uur.
 651|Plak de uitnodiging die je kreeg
 652|Ophangen
@@ -634,7 +634,7 @@
 654|Andere camera
 655|Er is nog niemand anders.
 656|Verbinden…
-657|Dit gesprek is vol. Er kunnen niet meer dan 4 mensen meedoen.
+657|Dit gesprek is vol. Er kunnen niet meer dan 8 mensen meedoen.
 658|Deze uitnodiging werkt niet meer. Vraag om een nieuwe.
 659|De apparaten kunnen elkaar niet bereiken. Probeer een andere internetverbinding.
 660|CollabRater kan de camera of de microfoon niet gebruiken. Sta ze toe in de instellingen van je apparaat. Je kunt de anderen toch zien en horen.

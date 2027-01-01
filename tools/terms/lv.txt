@@ -6,7 +6,7 @@ Tev jābūt vismaz 18 gadiem neatkarīgi no dzīvesvietas. Vecumu apstiprini re�
 ## Kas nav atļauts
 CollabRater nedrīkst izmantot, lai kādam draudētu, plānotu ļaunumu vai nodarītu ļaunumu. To nedrīkst izmantot seksuālam saturam ar personām, kas jaunākas par 18 gadiem, krāpšanai, ielaušanās mēģinājumiem jebkur vai pakalpojuma traucēšanai. Drūma vai vardarbīga daiļliteratūra ir atļauta, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav. Mēs varam bloķēt kontu, kas pārkāpj šos noteikumus vai šķiet piederam personai, kas jaunāka par 18 gadiem. Lietotne parāda, kā lūgt atkārtotu izskatīšanu.
 ## Plāni un cena
-Bezmaksas plāns rāda reklāmas un dod 10 stundas aktīva laika nedēļā. Neizmantotais laiks netiek pārnests, un stundas sākas no jauna pirmdien. Maksas plānā nav reklāmu un nav nedēļas laika ierobežojuma. Pilna cena tiek parādīta, pirms maksā. Plāns atjaunojas katru mēnesi, līdz tu to atcel.
+Bezmaksas plāns dod 10 stundas aktīva laika nedēļā. Neizmantotais laiks netiek pārnests, un stundas sākas no jauna pirmdien. Maksas plānā nav nedēļas laika ierobežojuma. Pilna cena tiek parādīta, pirms maksā. Plāns atjaunojas katru mēnesi, līdz tu to atcel.
 ## Tavas paša atslēgas un MI cena
 Atslēgas nāk no MI uzņēmumiem, nevis no mums. Tava atslēga ir vienošanās starp tevi un šo uzņēmumu. MI uzņēmumus izvēlies tu un maksā tiem tieši pēc to cenām un noteikumiem. CollabRater nepārdod MI, nenosaka šīs cenas, neseko šīm maksām un tās nemaksā. Cenas var mainīties jebkurā laikā.
 ## Botu komandas
@@ -47,7 +47,7 @@ Katrs MI uzņēmums, ko izmanto, saņem to, ko sūti tā MI, un ievēro savus pr
 ## Drošība
 Ziņās tiek meklēti draudi, kaitējums bērniem, briesmas dzīvībai un pazīmes, ka lietotājs ir jaunāks par 18 gadiem. Nopietnu briesmu gadījumā var tikt saglabāts ieraksts par briesmu veidu, cilvēks to var izskatīt, un iestādēm var tikt ziņots tur, kur likums to prasa vai atļauj. Ja uzzinām par seksuālu materiālu, kas saistīts ar personām līdz 18 gadu vecumam, ziņojam par to iestādēm. Amerikas Savienotajās Valstīs to darām ar National Center for Missing & Exploited Children dienesta CyberTipline starpniecību.
 ## Balss
-Ja runā, nevis raksti, tava balss tiek pārvērsta tekstā. Android ierīcēs to dara pats CollabRater tavā ierīcē, un skaņa to nekad nepamet. Citās ierīcēs to dara ražotāja pakalpojums, piemēram, Microsoft vai Apple, un tas var nosūtīt skaņu šim uzņēmumam. Kad CollabRater lasa atbildes savā balsī, skaņa tiek radīta tavā ierīcē. Mēs nekad neierakstām un neglabājam tavu balsi.
+Ja runā, nevis raksti, tava balss tiek pārvērsta tekstā. Android un Linux ierīcēs to dara pats CollabRater tavā ierīcē, un skaņa to nekad nepamet. Citās ierīcēs to dara ražotāja pakalpojums, piemēram, Microsoft vai Apple, un tas var nosūtīt skaņu šim uzņēmumam. Kad CollabRater lasa atbildes savā balsī, skaņa tiek radīta tavā ierīcē. Mēs nekad neierakstām un neglabājam tavu balsi.
 ## Videozvani
 Videozvans notiek tevis izvēlētajā pakalpojumā, piemēram, Google Meet, Microsoft Teams vai Zoom. Šis uzņēmums saņem zvanu un ievēro savus privātuma noteikumus. Zvans nekad neiet caur B².
 ## Lasīt manu e-pastu

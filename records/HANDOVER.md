@@ -173,7 +173,7 @@ Faults and risks
 10.7 The safety notice says a person may review the messages. The server never keeps the words, so there is nothing to review.
 10.8 Someone blocked or waiting can't delete their own account.
 10.9 A changed copy of the app could skip the safety check, because the checked words are not compared with the words sent to the AI.
-10.10 The 50-cent card charge that unblocks an account is not connected on the real server.
+10.10 The $2 card charge that unblocks an account is not connected on the real server.
 10.11 Files from earlier messages are not sent again to the AIs in later ones.
 10.12 Very long chats redraw completely and may get slow. All work is kept in one file.
 10.13 The exact versions of the building parts are not pinned, so two builds can differ.

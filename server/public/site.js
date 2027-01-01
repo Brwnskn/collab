@@ -100,6 +100,9 @@ onSubmit('emailForm', async () => {
 onSubmit('codeForm', async () => {
   const result = await call('POST', '/v1/verify', { email, code: $('digits').value, deviceName: 'Website' });
   ticket = result.ticket ?? null;
+  // Where a person blocked the account, there is nothing to pay.
+  for (const e of document.querySelectorAll('.byPerson')) e.hidden = !result.person;
+  for (const e of document.querySelectorAll('.byAge, #unblock')) e.hidden = Boolean(result.person);
   if (result.status !== 'active') { show(result.status); return; }
   token = result.token;
   store.set('token', token);

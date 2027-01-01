@@ -32,7 +32,7 @@ jobs:
       - run: git clone --depth 1 -b 3.50.4 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter" && echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
         working-directory: .
       - run: flutter --version && flutter pub get && flutter gen-l10n
-      - run: python3 tools/check_languages.py && python3 tools/test_preflight_repairs.py && python3 tools/check_help_buttons.py && python3 tools/make_web.py && git diff --exit-code server/public
+      - run: python3 tools/check_languages.py && python3 tools/test_preflight_repairs.py && python3 tools/check_help_buttons.py && python3 tools/test_no_ads.py && python3 tools/make_web.py && git diff --exit-code server/public
         working-directory: .
       # Both always run, so one round shows every mistake.
       - id: read
@@ -40,14 +40,21 @@ jobs:
         run: flutter analyze --no-fatal-infos
       - id: test
         continue-on-error: true
-        run: flutter test --reporter expanded --dart-define=MADE_ON=today
+        run: flutter test --reporter expanded --file-reporter "json:$RUNNER_TEMP/app-tests.json" --dart-define=MADE_ON=today
       # The real engine speaks sentences and hears them again. No pretend parts.
       - id: voice
         if: matrix.os == 'ubuntu-latest'
         continue-on-error: true
         run: |
           ../tools/get_voice.sh "$RUNNER_TEMP/voice"
-          VOICE="$RUNNER_TEMP/voice" flutter test --reporter expanded test/voice_test.dart
+          VOICE="$RUNNER_TEMP/voice" flutter test --reporter expanded --file-reporter "json:$RUNNER_TEMP/voice-tests.json" test/voice_test.dart
+      # The result of every single test, for tools/record_app_run.py and the proof of every failure.
+      - if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: test-results-${{ matrix.os }}
+          path: ${{ runner.temp }}/*-tests.json
+          if-no-files-found: warn
       - name: The exact versions used
         run: cat pubspec.lock
       - if: steps.read.outcome == 'failure' || steps.test.outcome == 'failure' || steps.voice.outcome == 'failure'

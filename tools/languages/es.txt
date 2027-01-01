@@ -35,8 +35,8 @@
 35|Algunos datos sobre tu país no coincidían. Una persona los revisará.
 36|Tu cuenta
 37|Sesión iniciada como {email}
-38|Plan: gratis. 10 horas a la semana y 20 mensajes al día con las IA integradas, con anuncios.
-39|Plan: de pago. Sin límite de tiempo, sin tope de 20 mensajes al día y sin anuncios.
+38|Plan: gratis. 10 horas a la semana y 20 mensajes al día con las IA integradas.
+39|Plan: de pago. Sin límite de tiempo ni tope de 20 mensajes al día.
 40|Dispositivos con sesión iniciada
 41|Este dispositivo
 42|Cerrar sesión
@@ -75,7 +75,7 @@
 75|Elige una contraseña de 8 caracteres o más. Una contraseña perdida no se puede recuperar. Tus claves de IA no están en la copia.
 76|Los archivos grandes cuestan más con tu propia clave.
 77|Esta cuenta está bloqueada
-78|CollabRater es para adultos de 18 años o más, y esta cuenta puede ser de alguien más joven. Si eres adulto, confírmalo por correo y paga un único cargo de 50 centavos con tarjeta para desbloquearla. Si estás en peligro, llama al número de emergencias local.
+78|CollabRater es para adultos de 18 años o más, y esta cuenta puede ser de alguien más joven. Si eres adulto, confírmalo por correo y paga un único cargo de 2 dólares estadounidenses con tarjeta para desbloquearla. Si estás en peligro, llama al número de emergencias local.
 79|Desbloquear mi cuenta
 80|Puedes cancelar en cualquier momento en la tienda con la que pagaste. Conservas el plan de pago hasta que acabe el mes.
 81|Chat
@@ -155,7 +155,7 @@
 157|Claro
 158|Escuchar
 159|ChatGPT, Claude, Gemini y Perplexity necesitan tu propia clave.
-160|{price} al mes: sin límite de tiempo, sin tope de 20 mensajes al día y sin anuncios. Las IA van aparte.
+160|{price} al mes: sin límite de tiempo ni tope de 20 mensajes al día. Las IA van aparte.
 161|¿Aún no tienes clave? Empieza con las IA gratuitas limitadas.
 162|Larga
 163|Aspecto
@@ -316,8 +316,8 @@
 321|Gemini Flash es gratis porque Google puede usar tus mensajes para mejorar sus productos, y allí puede leerlos alguien. No le envíes nada privado.
 322|Creemos algo juntos
 323|Iniciando CollabRater… {seconds} s
-324|Tu correo está confirmado. Si eres adulto, paga el único cargo de 50 centavos con tarjeta, vuelve y toca el botón otra vez.
-325|Una persona bloqueó esta cuenta, así que tiene que revisarla una persona.
+324|Tu correo está confirmado. Si eres adulto, paga el único cargo de 2 dólares estadounidenses con tarjeta, vuelve y toca el botón otra vez.
+325|Una persona bloqueó esta cuenta, así que tiene que revisarla una persona. Pagar 2 dólares no la desbloquea.
 326|No se pudo enviar el correo. Inténtalo de nuevo en un minuto.
 327|Las IA gratuitas limitadas han llegado a un límite de las empresas que las gestionan. Inténtalo más tarde o usa tu propia clave.
 328|Las IA gratuitas limitadas aún no están disponibles. Puedes usar tu propia clave.
@@ -626,7 +626,7 @@
 646|Las respuestas se leen en este dispositivo con una voz creada por ordenador.
 647|Última conversación, en segundos desde que dejaste de hablar. Tus palabras: {words}. Primera respuesta: {answer}. Primer sonido: {sound}.
 648|Videollamada
-649|Hasta 4 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella.
+649|Hasta 8 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella. Con más de 4 personas, las imágenes se hacen más pequeñas para que todos los dispositivos aguanten.
 650|Envía esta invitación a los demás. Vale durante 12 horas.
 651|Pega la invitación que recibiste
 652|Colgar
@@ -634,7 +634,7 @@
 654|Otra cámara
 655|Todavía no hay nadie más.
 656|Conectando…
-657|Esta llamada está llena. No pueden entrar más de 4 personas.
+657|Esta llamada está llena. No pueden entrar más de 8 personas.
 658|Esta invitación ya no vale. Pide una nueva.
 659|Los dispositivos no logran conectarse entre sí. Prueba con otra conexión a internet.
 660|CollabRater no puede usar la cámara o el micrófono. Permítelos en los ajustes de tu dispositivo. Aun así puedes ver y oír a los demás.

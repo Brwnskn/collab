@@ -21,7 +21,7 @@ Ne írj be semmi személyeset. Ingyenes kulcs esetén a cég felhasználhatja, a
 5. Készíts biztonsági mentést, majd állítsd vissza.
 6. Fordítsd oldalra a telefont, és próbáld ki a sötét módot és a nagyobb betűket.
 7. Olvasd el a menüket, a súgót és a feltételeket a nyelveden. Írj fel minden szót, amely hibás, furcsa vagy még angolul van.
-A hangos beszélgetés az MI-kkel mindenhol működik, kivéve Linuxon. A keverő, valamint a hang- és videószerkesztő egyelőre csak Androidon működik.
+A hangos beszélgetés az MI-kkel mindenhol működik. A keverő, valamint a hang- és videószerkesztő egyelőre csak Androidon működik.
 ## Hogyan jelents egy hibát
 Írj Carlnak ugyanott, ahol ezt a példányt kaptad, minden hibáról külön üzenetet. Az alkalmazás magától semmit sem jelent. Írd meg neki:
 1. Mit csináltál, és mi történt.
@@ -179,7 +179,7 @@ A GIF ugyanebben a menüben megtalálja a már használt mozgóképeket, vagy eg
 Videót csak a Gemini tud megnézni, a saját kulcsoddal. Minden más MI jelzi, hogy nem tudja elolvasni a fájlt. A videó közvetlenül az eszközödről megy az MI-céghez, soha nem rajtunk keresztül.
 ## Gépelés helyett beszélj
 Koppints az üzenetmezőben a mikrofonra, és beszélj. Amikor abbahagyod, a szavaid ott vannak a mezőben. Semmi nem megy el, amíg meg nem koppintod a Küldés gombot. Ha előbb végeznél, koppints újra a mikrofonra.
-Androidon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
+Androidon és Linuxon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg.
 ## Hallgasd meg a válaszokat
 Koppints egy válasz alatt a Meghallgatás gombra. Ha mindent hallani szeretnél, koppints a Közös terv melletti csúszkás gombra, majd erre: A teljes csevegés meghallgatása. Minden MI-nek saját hangja van, ha az eszközödön van elég hang. A hangokat és a felolvasás sebességét a Beállításokban választhatod ki. A leállításhoz koppints a Hangok leállítása gombra.
 Android: A válaszokat ezen az eszközön egy számítógéppel készült hang olvassa fel.
@@ -320,7 +320,7 @@ A keverőpult 3, 5, 7, 11, 17 vagy 19 csatornás. Nyiss meg egy hangot egy csato
 ## Hang vagy videó vágása
 A hangszerkesztőben levághatod a hang mindkét végét, módosíthatod a hangerejét, és hozzáadhatsz fel- és lekeverést. A videószerkesztőben levághatod a videó mindkét végét, és eltávolíthatod a hangját. A vágás egy pillanattal a választott pont előtt kezdődhet, mert egy videó csak teljes képkockánál kezdődhet. A saját fájljaid soha nem változnak meg. Mindkettő androidos telefonokon és táblagépeken működik.
 ## Videóhívás: CollabRater
-Legfeljebb 4 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle.
+Legfeljebb 8 ember látja és hallja egymást. A kép és a hang útközben titkosítva van. A CollabRater nem látja és nem hallja a hívást, és semmit sem őriz meg belőle. 4 embernél többnél a képek kisebbek lesznek, hogy minden eszköz bírja.
 1. Nyisd meg a menüt, és koppints az Eszközök pontra.
 2. Koppints a(z) Videóhívás, majd a(z) Új hívás indítása gombra.
 3. Koppints a(z) Másolás gombra, és küldd el a meghívót a többieknek.
@@ -352,13 +352,13 @@ Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkoz
 4. A Zoomban másold ki a meghívó hivatkozását, és küldd el a többieknek.
 Ha valaki más hívásához csatlakoznál, másold ki a meghívóból a hivatkozást. Ez szerepel benne: zoom.us. Illeszd be a CollabRaterbe, és koppints a Csatlakozás a híváshoz gombra.
 ## Beszélj hangosan az MI-iddel
-Ez Androidon, iPhone-on, iPaden, Macen és Windowson működik. Linuxon nem.
+Ez Androidon, iPhone-on, iPaden, Macen, Windowson és Linuxon működik.
 1. Koppints a Beszélgetés hangban gombra az üzenetmező alatt.
 2. Mondd el, mit szeretnél. Amikor abbahagyod a beszédet, elküldjük.
 3. Az MI-k hangosan válaszolnak, mindegyik a saját hangján. Aztán megint te jössz.
 Androidon közbe is vághatsz: csak kezdj el beszélni, és az MI elhallgat és figyel. Ehhez a mikrofon bekapcsolva marad, amíg be nem fejezed a beszélgetést. Minden eszközön megérintheted a mikrofont, miközben egy MI beszél. Elhallgat, és te jössz.
 Ha egyik MI sem tud válaszolni, az egyik megmondja, miért, aztán újra te jössz.
-Rövid szünet után az MI-k következnek. A „Hm” vagy az „Egy pillanat” azt jelenti, hogy hallottak téged, és jön a válasz. Ha még mondanál valamit, koppints a mikrofonra. A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg. A Google Playről telepített app az első alkalommal magától letölti a nyelved hangját. Wi-Fin megy a legjobban. Minden más példány előbb megkérdez, és megmondja, mekkora. Az első oldalon kiválasztod a nyelvedet, a Beállításokban pedig bármikor választhatsz másikat.
+Rövid szünet után az MI-k következnek. A „Hm” vagy az „Egy pillanat” azt jelenti, hogy hallottak téged, és jön a válasz. Ha még mondanál valamit, koppints a mikrofonra. A befejezéshez koppints a Beszélgetés befejezése gombra, vagy ne mondj semmit, amikor te következel. Minden szó a csevegésbe is bekerül írásban. Androidon és Linuxon a CollabRater maga hallgat, a te eszközödön, mind a 33 nyelven. Ehhez nem kell sem kulcs, sem internet, és a hang soha nem hagyja el az eszközt. A legtöbbet írül és máltaiul hibázik. Más eszközökön ezt a Windows vagy az Apple beszédszolgáltatása végzi. A hangot soha nem őrizzük meg. A Google Playről telepített app az első alkalommal magától letölti a nyelved hangját. Wi-Fin megy a legjobban. Minden más példány előbb megkérdez, és megmondja, mekkora. Az első oldalon kiválasztod a nyelvedet, a Beállításokban pedig bármikor választhatsz másikat.
 ## Google Drive, Google Docs, Google Calendar, OneDrive és GitHub csatlakoztatása
 Koppints az üzenetmező melletti pluszra, majd a Kapcsolatok pontra. A menüben is ott vannak, az Eszközök alatt. Koppints az egyikre, majd a Megnyitás gombra. A saját fiókodban nyílik meg. A CollabRater soha nem jelentkezik be oda.
 Ha azt szeretnéd, hogy az MI-id elolvassanak egy Google-dokumentumot, egy Google-táblázatot vagy egy GitHub-fájlt:
@@ -393,13 +393,13 @@ Csevegés áthelyezéséhez koppints mellette a három pontra, majd az Áthelyez
 
 # Csomagok és korlátok
 ## Mit ad az ingyenes csomag
-Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod. Hirdetéseket is láthatsz.
+Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod.
 ## Ha elfogynak az üzeneteid vagy az időd
 Az üzenetmező alatti doboz figyelmeztet, ha öt vagy kevesebb üzeneted, illetve ha egy óra vagy kevesebb időd maradt. Ha valamelyik elfogy, a doboz jelzi, melyik. Az üzenetek másnap indulnak újra, az idő hétfőn. A 20 üzenet csak a korlátozott ingyenes MI-knél számít. A fizetős csomagban egyik korlát sincs.
 ## Hogyan számít az aktív idő
 Az idő csevegés közben telik, mindenkire együtt egyszer. Egy óra harminc bottal is egy óra. Szünetel, ha 10 percig semmi sem történik. A régi csevegéseket és terveket mindig elolvashatod, akkor is, ha elfogytak az óráid.
 ## Mit ad a fizetős csomag
-A fizetős csomagban nincs időkorlát, nincs napi 20 üzenetes korlát, nincsenek hirdetések, és az asztalnál három helyett annyi MI-nek van hely, amennyit szeretnél. Az árhoz nyisd meg a Beállítások, majd a Csomagok részt. A bolt fizetés előtt megmutatja a pontos végösszeget. Az ár a CollabRater szolgáltatást fedezi, az MI-modelleket nem. Az MI-cégek továbbra is maguk szabják meg a korlátaikat és díjaikat.
+A fizetős csomagban nincs időkorlát, nincs napi 20 üzenetes korlát, és az asztalnál három helyett annyi MI-nek van hely, amennyit szeretnél. Az árhoz nyisd meg a Beállítások, majd a Csomagok részt. A bolt fizetés előtt megmutatja a pontos végösszeget. Az ár a CollabRater szolgáltatást fedezi, az MI-modelleket nem. Az MI-cégek továbbra is maguk szabják meg a korlátaikat és díjaikat.
 ## Lemondás
 Abban a boltban mondd le, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad. A CollabRater-fiók törlése nem állítja le a bolt terheléseit, ezért előbb ott mondd le.
 
@@ -431,7 +431,7 @@ Hívd a helyi segélyhívó számot. A CollabRater nem segélyszolgálat, és se
 ## Fiók bejelentése
 Ha úgy gondolod, hogy egy fiók 18 év alattihoz tartozik, nyisd meg a Beállításokat, és koppints a Fiók bejelentése gombra. Minden bejelentést ember néz át.
 ## Ha a fiókodat letiltották
-Egy fiók letiltható, ha úgy tűnik, hogy 18 év alattihoz tartozik. Ha 18 éves vagy idősebb vagy, koppints a Fiókom feloldása gombra, erősítsd meg e-mailben, és fizess kártyával egyszeri 50 amerikai centet. Ha a fiókot ember tiltotta le, embernek kell újra átnéznie.
+Egy fiók letiltható, ha úgy tűnik, hogy 18 év alattihoz tartozik. Ha 18 éves vagy idősebb vagy, koppints a Fiókom feloldása gombra, erősítsd meg e-mailben, és fizess kártyával egyszeri 2 amerikai dollárt. Ha a fiókot ember tiltotta le, embernek kell újra átnéznie. A 2 dollár befizetése nem oldja fel.
 
 # Beállítások
 ## Alakítsd a magadévá
@@ -485,7 +485,7 @@ A csevegések azon az eszközön maradnak, amelyen készültek, az ideiglenes cs
 ## A CollabRater MI?
 Nem. A CollabRater az a hely, ahol különböző cégek MI-jei együtt dolgoznak. Az MI-ket ezek a cégek készítik és működtetik.
 ## Ingyenes?
-Van ingyenes csomag, korlátokkal és hirdetésekkel. A fizetős csomag megszünteti az időkorlátot, a napi üzenetkorlátot és a hirdetéseket.
+Van ingyenes csomag, korlátokkal. A fizetős csomag megszünteti az időkorlátot és a napi üzenetkorlátot.
 ## Kell bankkártya az induláshoz?
 Nem. Az e-mail-címeddel jelentkezel be, és megerősíted, hogy 18 éves vagy idősebb vagy. Fizetési mód csak akkor kell, ha a fizetős csomagot választod. Az MI-cégek a fizetős kulcsokhoz saját maguk is kérhetnek kártyát.
 ## Miért használjak egynél több MI-t?
@@ -521,7 +521,5 @@ A CollabRater nem nyit meg ismert felnőttoldalakra mutató hivatkozásokat. Egy
 Az alkalmazás 33 nyelven érhető el: az Európai Unió mind a 24 hivatalos nyelvén, valamint arabul, bengáliul, egyszerűsített és hagyományos kínaiul, hindiül, japánul, oroszul, törökül és ukránul. A nyelv váltásához nyisd meg a menüt, koppints a Több, majd a Beállítások, végül a Nyelv pontra. Az MI-k válaszaihoz sokkal több nyelv közül választhatsz.
 ## Hogyan mondhatom le?
 Abban a boltban, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad.
-## Hogyan tüntethetem el a hirdetéseket?
-A fizetős csomagban nincsenek hirdetések.
 ## Hogyan frissíthetem az alkalmazást?
 Nyisd meg az alkalmazásboltodat, keresd meg a CollabRatert, és válaszd a Frissítés lehetőséget. A csevegéseid megmaradnak.

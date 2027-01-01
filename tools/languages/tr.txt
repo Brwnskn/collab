@@ -35,8 +35,8 @@
 35|Ülkenle ilgili bazı bilgiler uyuşmadı. Bir kişi inceleyecek.
 36|Hesabın
 37|{email} olarak giriş yapıldı
-38|Plan: Ücretsiz. Yerleşik yapay zekâlarda haftada 10 saat ve günde 20 mesaj, reklamlı.
-39|Plan: Ücretli. Süre sınırı yok, günde 20 mesaj sınırı yok, reklam yok.
+38|Plan: Ücretsiz. Yerleşik yapay zekâlarda haftada 10 saat ve günde 20 mesaj.
+39|Plan: Ücretli. Süre sınırı yok, günde 20 mesaj sınırı yok.
 40|Giriş yapılan cihazlar
 41|Bu cihaz
 42|Çıkış yap
@@ -75,7 +75,7 @@
 75|En az 8 karakterlik bir parola seç. Kaybolan parola kurtarılamaz. Yapay zekâ anahtarların yedekte yer almaz.
 76|Büyük dosyalar kendi anahtarında daha pahalıdır.
 77|Bu hesap engellendi
-78|CollabRater 18 yaş ve üzeri yetişkinler içindir ve bu hesap daha küçük birine ait olabilir. Yetişkinsen engeli kaldırmak için e-postayla onayla ve kartla bir kez 50 sent öde. Tehlikedeysen yerel acil numarayı ara.
+78|CollabRater 18 yaş ve üzeri yetişkinler içindir ve bu hesap daha küçük birine ait olabilir. Yetişkinsen engeli kaldırmak için e-postayla onayla ve kartla bir kez 2 ABD doları öde. Tehlikedeysen yerel acil numarayı ara.
 79|Hesabımın engelini kaldır
 80|Ödeme yaptığın mağazada istediğin zaman iptal edebilirsin. Ücretli plan ay sonuna kadar sürer.
 81|Sohbet
@@ -152,7 +152,7 @@
 157|Açık
 158|Dinle
 159|ChatGPT, Claude, Gemini ve Perplexity için kendi anahtarın gerekir.
-160|Ayda {price}: süre sınırı yok, günde 20 mesaj sınırı yok, reklam yok. Yapay zekâ ücretleri ayrıdır.
+160|Ayda {price}: süre sınırı yok, günde 20 mesaj sınırı yok. Yapay zekâ ücretleri ayrıdır.
 161|Henüz anahtarın yok mu? Sınırlı ücretsiz yapay zekâlarla başla.
 162|Uzun
 163|Görünüm
@@ -308,8 +308,8 @@
 321|Gemini Flash ücretsizdir çünkü Google ürünlerini geliştirmek için mesajlarını kullanabilir ve oradaki kişiler okuyabilir. Özel hiçbir şey gönderme.
 322|Hadi birlikte bir şey yaratalım
 323|CollabRater başlıyor… {seconds} sn
-324|E-postan onaylandı. Yetişkinsen kartla bir kez 50 sent öde, sonra geri gelip düğmeye tekrar dokun.
-325|Bu hesabı bir kişi engelledi, bu yüzden bir kişinin incelemesi gerekir.
+324|E-postan onaylandı. Yetişkinsen kartla bir kez 2 ABD doları öde, sonra geri gelip düğmeye tekrar dokun.
+325|Bu hesabı bir kişi engelledi, bu yüzden bir kişinin incelemesi gerekir. 2 dolar ödemek hesabı açmaz.
 326|E-posta gönderilemedi. Bir dakika sonra tekrar dene.
 327|Sınırlı ücretsiz yapay zekâlar, onları çalıştıran şirketlerin sınırına ulaştı. Daha sonra dene veya kendi anahtarını kullan.
 328|Sınırlı ücretsiz yapay zekâlar henüz açık değil. Kendi anahtarını kullanabilirsin.
@@ -618,7 +618,7 @@
 646|Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
 647|Son konuşma, sen sustuktan sonra saniye olarak. Sözlerin: {words}. İlk yanıt: {answer}. İlk ses: {sound}.
 648|Görüntülü arama
-649|En fazla 4 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz.
+649|En fazla 8 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz. 4 kişiden fazla olunca her cihaz yetişebilsin diye görüntüler küçülür.
 650|Bu daveti diğerlerine gönder. 12 saat geçerlidir.
 651|Aldığın daveti yapıştır
 652|Aramayı bitir
@@ -626,7 +626,7 @@
 654|Diğer kamera
 655|Burada henüz başka kimse yok.
 656|Bağlanıyor…
-657|Bu arama dolu. En fazla 4 kişi katılabilir.
+657|Bu arama dolu. En fazla 8 kişi katılabilir.
 658|Bu davet artık geçerli değil. Yenisini iste.
 659|Cihazlar birbirine ulaşamıyor. Başka bir internet bağlantısı dene.
 660|CollabRater kamerayı veya mikrofonu kullanamıyor. Cihazının ayarlarından izin ver. Diğerlerini yine de görüp duyabilirsin.

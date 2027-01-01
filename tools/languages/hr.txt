@@ -35,8 +35,8 @@
 35|Neki podaci o tvojoj zemlji nisu se podudarali. Pregledat će ih osoba.
 36|Tvoj račun
 37|Prijavljen kao {email}
-38|Paket: besplatan. 10 sati tjedno i 20 poruka dnevno s ugrađenim AI, uz oglase.
-39|Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa.
+38|Paket: besplatan. 10 sati tjedno i 20 poruka dnevno s ugrađenim AI.
+39|Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno.
 40|Prijavljeni uređaji
 41|Ovaj uređaj
 42|Odjavi se
@@ -75,7 +75,7 @@
 75|Odaberi lozinku od najmanje 8 znakova. Izgubljena lozinka ne može se vratiti. Tvoji AI ključevi nisu u kopiji.
 76|Velike datoteke stoje više s vlastitim ključem.
 77|Ovaj račun je blokiran
-78|CollabRater je za odrasle od 18 godina naviše, a ovaj račun možda pripada nekome mlađem. Ako si odrasla osoba, potvrdi e-poštom i jednokratno plati 50 centi karticom da ga deblokiraš. Ako si u opasnosti, nazovi lokalni broj za hitne slučajeve.
+78|CollabRater je za odrasle od 18 godina naviše, a ovaj račun možda pripada nekome mlađem. Ako si odrasla osoba, potvrdi e-poštom i jednokratno plati 2 američka dolara karticom da ga deblokiraš. Ako si u opasnosti, nazovi lokalni broj za hitne slučajeve.
 79|Deblokiraj moj račun
 80|Možeš otkazati bilo kada u trgovini u kojoj si platio. Plaćeni paket ostaje ti do kraja mjeseca.
 81|Razgovor
@@ -155,7 +155,7 @@
 157|Svijetlo
 158|Poslušaj
 159|ChatGPT, Claude, Gemini i Perplexity trebaju tvoj vlastiti ključ.
-160|{price} mjesečno: bez vremenskog ograničenja, bez granice od 20 poruka dnevno, bez oglasa. AI su zasebno.
+160|{price} mjesečno: bez vremenskog ograničenja, bez granice od 20 poruka dnevno. AI su zasebno.
 161|Još nemaš ključ? Počni s ograničenim besplatnim AI.
 162|Dugačko
 163|Izgled
@@ -316,8 +316,8 @@
 321|Gemini Flash je besplatan jer Google može koristiti tvoje poruke za poboljšanje svojih proizvoda, a ljudi ih ondje mogu čitati. Ne šalji ništa privatno.
 322|Stvorimo nešto zajedno
 323|Pokretanje CollabRatera… {seconds} s
-324|Tvoja je e-pošta potvrđena. Ako si odrasla osoba, jednokratno plati 50 centi karticom, zatim se vrati i ponovno dodirni gumb.
-325|Ovaj je račun blokirala osoba, pa ga mora pregledati osoba.
+324|Tvoja je e-pošta potvrđena. Ako si odrasla osoba, jednokratno plati 2 američka dolara karticom, zatim se vrati i ponovno dodirni gumb.
+325|Ovaj je račun blokirala osoba, pa ga mora pregledati osoba. Plaćanje 2 dolara ne deblokira ga.
 326|E-pošta se nije mogla poslati. Pokušaj ponovno za minutu.
 327|Ograničene besplatne AI dosegnule su ograničenje tvrtki koje ih vode. Pokušaj kasnije ili koristi vlastiti ključ.
 328|Ograničene besplatne AI još nisu dostupne. Možeš koristiti vlastiti ključ.
@@ -622,7 +622,7 @@
 646|Odgovore na ovom uređaju čita glas koji je stvorilo računalo.
 647|Zadnji razgovor, u sekundama nakon što prestaneš govoriti. Tvoje riječi: {words}. Prvi odgovor: {answer}. Prvi zvuk: {sound}.
 648|Videopoziv
-649|Do 4 osobe vide se i čuju. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega.
+649|Do 8 osoba vidi se i čuje. Slika i zvuk putem su šifrirani. CollabRater ne može vidjeti ni čuti poziv i ne čuva ništa od njega. Kad je više od 4 osobe, slike postaju manje kako bi svaki uređaj mogao pratiti.
 650|Pošalji ovu pozivnicu ostalima. Vrijedi 12 sati.
 651|Zalijepi pozivnicu koju imaš
 652|Prekini vezu
@@ -630,7 +630,7 @@
 654|Druga kamera
 655|Još nema nikoga drugog.
 656|Povezivanje…
-657|Ovaj je poziv pun. Ne mogu se pridružiti više od 4 osobe.
+657|Ovaj je poziv pun. Ne može se pridružiti više od 8 osoba.
 658|Ova pozivnica više ne vrijedi. Zatraži novu.
 659|Uređaji se ne mogu povezati. Pokušaj s drugom internetskom vezom.
 660|CollabRater ne može koristiti kameru ili mikrofon. Dopusti ih u postavkama svojeg uređaja. Ostale i dalje možeš vidjeti i čuti.

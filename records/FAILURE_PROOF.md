@@ -1,0 +1,1102 @@
+# The proof for every failure
+Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
+
+131 failures:
+- 29 PROVEN for exactly these files: every test named passed now.
+- 46 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
+- 33 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 20 WITHOUT an automatic test.
+- 3 OPEN: not solved yet, whatever their tests say.
+
+Server tests: 82 of 82 passed, run by this program on Dec 31, 2026, server files fb7ba0dd6bb06d8f.
+App tests: 190 passed, 6 skipped, 3 failed. 177 of the passed ones are named in the log, and only those count here. GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d, app files df4f5fabdb599921. The app files here are 4fc38c30e5013bca, so the app has changed since.
+A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
+
+## F01: PROVEN
+- **How to see it:** Run the server tests on Node 22.16.
+- **Cause:** Numbered database values are not read the same way by every version of Node.
+- **Files:** server/src/sqlite.js
+- **Test results:**
+  - All 82 server tests: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F02: PROVEN
+- **How to see it:** Run the server tests.
+- **Cause:** The same cause as F01.
+- **Files:** server/src/sqlite.js
+- **Test results:**
+  - All 82 server tests: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F03: PROVEN
+- **How to see it:** Set the language to Russian and ask for a sign-in code.
+- **Cause:** Only two languages had emails at first.
+- **Files:** server/src/mail-words.js, tools/languages/ru.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “the email about an unused account is written in every language, with a date” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** A fluent reader.
+
+## F04: PROVEN
+- **How to see it:** The same in any other language.
+- **Cause:** As F03.
+- **Files:** server/src/mail-words.js
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “the email about an unused account is written in every language, with a date” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F05: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Set the app to Russian and open every page.
+- **Cause:** The words had not all been written yet.
+- **Files:** tools/languages/ru.txt, tools/help/ru.txt, tools/terms/ru.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “sign-in screens on a small phone, in every language, light and dark” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A fluent reader.
+
+## F06: PROVEN FOR AN OLDER VERSION
+- **How to see it:** The same in each European language.
+- **Cause:** As F05.
+- **Files:** tools/make_languages.py
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “sign-in screens on a small phone, in every language, light and dark” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Fluent readers.
+
+## F07: PROVEN
+- **How to see it:** The same in Turkish.
+- **Cause:** As F05.
+- **Files:** tools/languages/tr.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** A fluent reader.
+
+## F08: PROVEN
+- **How to see it:** The same in Ukrainian.
+- **Cause:** As F05.
+- **Files:** tools/languages/uk.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** A fluent reader.
+
+## F09: PROVEN FOR AN OLDER VERSION
+- **How to see it:** The same in each Asian language.
+- **Cause:** As F05.
+- **Files:** tools/languages/hi.txt, tools/languages/bn.txt, tools/languages/ja.txt, tools/languages/zh.txt, tools/languages/zh_Hant.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “every language can be picked, and Chinese in both kinds of writing” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Fluent readers.
+
+## F10: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Set another language and open the writing editor.
+- **Cause:** The editor's own buttons came from a part that knows fewer languages.
+- **Files:** app/lib/editor_words.dart
+- **Test results:**
+  - “the writing editor names its buttons in every language” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Fluent readers.
+
+## F11: NOT PROVEN
+- **How to see it:** Open Help in any language.
+- **Cause:** Help was written in English and German first.
+- **Files:** app/lib/help_words.dart, tools/make_help.py
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “has every topic once, 100 tips, and search finds what people type” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Fluent readers.
+
+## F12: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Install on a device set to German.
+- **Cause:** No fault is written down. It was on the list because the test for it had not run yet (first list, Dec 28, 2026).
+- **Files:** app/lib/app.dart, app/lib/languages.dart
+- **Test results:**
+  - “a new person sees the first page in the language of the device, before any email is asked for” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a device in a language the app does not have gets English” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F13: PROVEN FOR AN OLDER VERSION
+- **How to see it:** An AI company sends half an answer or nonsense.
+- **Cause:** The app and the server believed that every answer is whole.
+- **Files:** app/lib/ai.dart, server/src/relay.js
+- **Test results:**
+  - “a damaged answer is a message to the user, never a crash” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a broken answer from an AI company ends as a plain refusal, and the server carries on” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** A new run of the app’s tests.
+
+## F14: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Ask a question while an AI company is busy.
+- **Cause:** The app asked only once.
+- **Files:** app/lib/ai.dart
+- **Test results:**
+  - “a busy AI is asked again by itself, and then answers” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “it stops trying when the time is up, and says so” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a wrong key, an empty account and a used-up day are not asked again” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “Stop ends the waiting at once” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F15: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Let an AI fail and look for another one.
+- **Cause:** There was no button for it.
+- **Files:** app/lib/bots.dart, app/lib/workspace.dart
+- **Test results:**
+  - “an AI that fails offers Replace, and asks before anyone takes over” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “no AI takes over by itself, also on the paid plan” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F16: NOT PROVEN
+- **How to see it:** Open the keys, the plans, the bots and Replace.
+- **Cause:** The notices were missing in some places.
+- **Files:** app/lib/panels.dart, app/lib/bots.dart
+- **Test results:**
+  - “the plans page picks nothing for you, says nothing of ads, and paying opens the plan” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Somebody reads each notice.
+
+## F17: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Accept the terms, then look at what the server keeps.
+- **Cause:** Only the device kept it.
+- **Files:** server/src/app.js, app/lib/app.dart
+- **Test results:**
+  - “the server keeps which terms were accepted and when, and forgets it with the account” in `server/test/signin.test.js`: PASSED now, on exactly these files
+  - “an adult signs up, reaches the chat, signs out and back in, and deletes the account” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “someone else on the same device is asked for the terms too” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F18: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Tap the plus button and open every tool.
+- **Cause:** Not every tool had been opened by a test.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “the plus button has every tool, at ${size.width.toInt()} wide” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Pictures with a real company.
+
+## F19: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Buy the plan in a store.
+- **Cause:** The stores were not connected.
+- **Files:** server/src/stores.js, app/lib/pay.dart, app/platform/windows/windows_help.cpp
+- **Test results:**
+  - “app stores: checked with the store, one purchase per account” in `server/test/billing.test.js`: PASSED now, on exactly these files
+  - “a purchase counts only for the account that made it, and only once” in `server/test/stores.test.js`: PASSED now, on exactly these files
+  - “Apple: buying, restoring, grace, payment trouble and money back” in `server/test/stores.test.js`: PASSED now, on exactly these files
+  - “Microsoft: the ticket, the purchase, and renewals and refunds found by looking again” in `server/test/stores.test.js`: PASSED now, on exactly these files
+  - “the plan opens only after the server has checked the purchase, and only then is the store told” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Store accounts and a real purchase.
+
+## F20: NOT PROVEN
+- **How to see it:** Make a backup on one device, change something on both, and bring it back on the other.
+- **Cause:** Things with a known number were skipped, parts were added before all was read, only the amount was compared, and scheduled items and finances were never read back.
+- **Files:** app/lib/workspace.dart, app/lib/vault.dart
+- **Test results:**
+  - “a chat that went on elsewhere brings its new messages, and nothing comes twice” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a document changed on both devices is kept twice, once” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a damaged part brings back nothing at all, and a newer kind of backup is refused” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a backup brings back what is scheduled and the finances, and both count as something new” in `app/test/widget_test.dart`: NOT RUN YET
+  - “same-length attachment edits trigger automatic backups in every chat and project” in `app/test/backup_attachment_test.dart`: NOT RUN YET
+  - “when everything was deleted, the last automatic backup stays” in `app/test/backup_attachment_test.dart`: NOT RUN YET
+- **Still needed:** Two real devices.
+
+## F21: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Tap Talk on each kind of device and let a long answer be read.
+- **Cause:** Two-way talk was written for Android only, Android refuses more than 4,000 letters at once, and signs were read out like words.
+- **Files:** app/lib/speech.dart, app/platform/windows/windows_help.cpp, app/platform/apple/Ear.swift
+- **Test results:**
+  - “answers are read the way they should sound, in pieces a phone accepts” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a long answer is read to the end, Stop ends it, and a broken voice loses nothing” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “when the microphone is not allowed, Talk ends and says why” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A real microphone and speaker.
+
+## F22: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Replace an AI in the middle of a chat.
+- **Cause:** No fault is written down. It was on the list as something that had to be tested (first list, Dec 28, 2026).
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “replacing an AI keeps its place, job and lead, and says when history was cut” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “LIST-81 the AI that takes a place knows the whole conversation, and the text stays with the AI and the table” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F23: PROVEN
+- **How to see it:** Open the terms and the privacy statement in each language.
+- **Cause:** They were in English and German only.
+- **Files:** app/lib/terms_words.dart, tools/make_terms.py
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers and a lawyer.
+
+## F24: PROVEN
+- **How to see it:** Take one word out of a language file and run the check.
+- **Cause:** There was no check.
+- **Files:** tools/check_languages.py
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F25: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Read how many free hours there are.
+- **Cause:** The words still had an older number.
+- **Files:** tools/words.txt
+- **Test results:**
+  - “free stops at 20 messages a day and 10 hours a week, and paid does not” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F26: NOT PROVEN
+- **How to see it:** Read a long chat, then start a new one.
+- **Cause:** Not known. It was fixed before the first saved version of the code, and nobody wrote the cause down.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “F26 a new chat after a long one opens at its start, without an error” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F27: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Sign up and look for a card.
+- **Cause:** An earlier rule asked for one.
+- **Files:** app/lib/session.dart
+- **Test results:**
+  - “an adult signs up, reaches the chat, signs out and back in, and deletes the account” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “an adult signs up, signs out and signs back in” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** A new run of the app’s tests.
+
+## F28: PROVEN
+- **How to see it:** Open the website in another language.
+- **Cause:** The website had its own words, in English only.
+- **Files:** tools/make_web.py, server/public/site.css
+- **Test results:**
+  - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F29: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Run the app tests on a Mac.
+- **Cause:** The fonts for PDF files are added after the tests run, and the test allowed for that on Linux only.
+- **Files:** app/lib/export.dart
+- **Test results:**
+  - “Word and PDF files are real, and Word files read back” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F30: NO AUTOMATIC TEST
+- **How to see it:** Make the files for Google's test phones.
+- **Cause:** Two test helpers asked for different versions.
+- **Files:** tools/make_android.sh, tools/phone_test_files.sh
+- **Test results:** none.
+- **Still needed:** The whole step runs in the next build.
+
+## F31: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Install the test copy anew and tap "I already have an account".
+- **Cause:** A new copy knew no account, so it sent no code.
+- **Files:** app/lib/api.dart
+- **Test results:**
+  - “after a new install, someone who already has an account still gets a practice code” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl on his tablet.
+
+## F32: NO AUTOMATIC TEST
+- **How to see it:** Compare the blue on the icon with the blue in the app.
+- **Cause:** Not known. Carl has not said yet which blue he means.
+- **Files:** None.
+- **Test results:** none.
+- **Still needed:** Carl shows where.
+
+## F33: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Hold a tablet upright and open a chat.
+- **Cause:** The table only showed on screens at least 1080 wide.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “a tablet shows the Round Table with the user in the middle, ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “on a big screen the user sits in the middle of the table, with a face for each AI” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl on his tablet.
+
+## F34: NOT PROVEN
+- **How to see it:** Compare the home page with the approved picture.
+- **Cause:** The page was built from words and not from the picture.
+- **Files:** app/lib/screen.dart, app/lib/windows.dart
+- **Test results:**
+  - “home ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: SKIPPED in the last run, so it proves nothing
+- **Still needed:** Carl's eyes.
+
+## F35: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Look for the list of AIs to add.
+- **Cause:** The list was not built.
+- **Files:** app/lib/ai.dart, app/lib/panels.dart
+- **Test results:**
+  - “LIST-63 LIST-64 LIST-67 one free and one paid list by region, and no AI is on both” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “an AI joins the table with its key, and one key opens the others of that company” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Real keys.
+
+## F36: NOT PROVEN
+- **How to see it:** Tap the microphone on Android.
+- **Cause:** The app used Android's own listener, which is Google's.
+- **Files:** app/lib/voice.dart, app/platform/android/kotlin/MainActivity.kt
+- **Test results:**
+  - “the ear hears every word: $said” in `app/test/voice_test.dart`: NOT RUN YET
+  - “understands $tag without a key” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** Carl talks to it.
+
+## F37: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Look for the Talk button.
+- **Cause:** Talk was only behind the microphone button.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “Talk sends what is heard and listens again, at ${size.width.toInt()} wide” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a spoken conversation goes back and forth until the user is quiet or ends it” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl uses it.
+
+## F38: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Ask for tomorrow's weather.
+- **Cause:** Google's free key has no web search, and the app did not say so.
+- **Files:** app/lib/ai.dart, app/lib/workspace.dart
+- **Test results:**
+  - “live facts: the search tool goes with the question, and a key without search still gets an answer” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A real key.
+
+## F39: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Ask several questions on a free key.
+- **Cause:** Hidden requests used up the free limit.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “when one free key is used up, another AI does the safety check” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Real keys.
+
+## F40: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Let the first AI at the table fail.
+- **Cause:** The others waited for the lead AI.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “when the lead can not answer, the next AI at the table does” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “stop works, and one AI failing does not stop the others” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F41: NOT PROVEN
+- **How to see it:** Talk and count the seconds until the answer.
+- **Cause:** Quiet time, answer, safety check and voice came one after the other.
+- **Files:** app/lib/workspace.dart, app/lib/speech.dart
+- **Test results:**
+  - “in a talk the first sentence is checked and handed over while the rest is still being checked” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the clock counts from the moment the user stopped speaking” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A real talk with a clock.
+
+## F42: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Add a key of an account without credit.
+- **Cause:** The key was only tried at the first question.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “an AI without credit says so when its key is added, not at the table” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A real account without credit.
+
+## F43: NOT PROVEN
+- **How to see it:** Look at the home page of the free plan.
+- **Cause:** A made-up ad stood where a real one was planned.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “home ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: SKIPPED in the last run, so it proves nothing
+- **Still needed:** Carl decides about ads. Help still says that the free plan has them.
+
+## F44: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Give the app to somebody who has never seen it.
+- **Cause:** Too many pages and too much to read before the first question.
+- **Files:** app/lib/app.dart, app/lib/setup.dart
+- **Test results:**
+  - “a new user goes through the whole setup on a small phone, in every language” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A person who has never seen it.
+
+## F45: PROVEN
+- **How to see it:** Set another language and look for English words.
+- **Cause:** New words were written in English and German first.
+- **Files:** tools/make_languages.py
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F46: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Count the pages before the first chat.
+- **Cause:** Email, age, welcome and five setup steps each had a page. 12 in all.
+- **Files:** app/lib/app.dart, app/lib/session.dart, app/lib/setup.dart
+- **Test results:**
+  - “an adult signs up, reaches the chat, signs out and back in, and deletes the account” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “a new user goes through the whole setup on a small phone, in every language” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F47: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Add a newer AI and look at its face.
+- **Cause:** The faces were made for the first AIs only.
+- **Files:** tools/make_faces.py, app/lib/windows.dart
+- **Test results:**
+  - “LIST-21 every AI has a face” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F48: NO AUTOMATIC TEST
+- **How to see it:** Sign up in the test copy and wait for an email.
+- **Cause:** There is no real server, email service or store account yet.
+- **Files:** server/src/worker.js, server/src/email.js
+- **Test results:** none.
+- **Still needed:** The real server, an email service and store accounts.
+
+## F49: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Let an answer be read on Android.
+- **Cause:** The app used the voice of the device.
+- **Files:** app/lib/voice.dart, app/lib/speech.dart
+- **Test results:**
+  - “answers are spoken in CollabRater\'s own voice, and the device reads on only where that stops” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “the voice goes to a key the user has, and never in a language that company does not know” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl listens to it.
+
+## F50: NOT PROVEN
+- **How to see it:** Turn off the internet and all keys, then let the app speak.
+- **Cause:** No voice was inside the app.
+- **Files:** app/lib/voice.dart, tools/get_voice.sh
+- **Test results:**
+  - “speaks $language” in `app/test/voice_test.dart`: NOT RUN YET
+  - “the ear hears every word: $said” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A device, and the reading of all voices by people.
+
+## F51: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Send three messages on your own key and look at the number left.
+- **Cause:** Messages on own keys were not counted.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “the box says which one is running out” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl looks at the number.
+
+## F52: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Sign out and sign in as someone else.
+- **Cause:** All chats on a device were in one file.
+- **Files:** app/lib/workspace.dart, app/lib/main.dart
+- **Test results:**
+  - “LIST-27 another person on the same device never sees the chats” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F53: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Put a ninth AI at the table on the paid plan.
+- **Cause:** The number of seats was fixed at 8.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “LIST-28 a paying user puts as many AIs at the table as he wishes” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F54: PROVEN
+- **How to see it:** Compare the icon on Apple devices and the website with the Android icon.
+- **Cause:** They were made before the color was changed.
+- **Files:** server/public/site.css, tools/make_apple.py
+- **Test results:**
+  - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** The Apple icon has to be seen on a device.
+
+## F55: PROVEN
+- **How to see it:** Scroll to the end of the website.
+- **Cause:** The pages were made after the website.
+- **Files:** server/public/index.html
+- **Test results:**
+  - “LIST-29 LIST-31 the website is indigo and links to the terms and the privacy statement” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F56: PROVEN
+- **How to see it:** Read the safety notice.
+- **Cause:** The notice was written before it was decided that no words are kept.
+- **Files:** tools/words.txt
+- **Test results:**
+  - “LIST-32 the safety notice says that no words are kept” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F57: PROVEN
+- **How to see it:** Be on the waiting list and try to delete the account.
+- **Cause:** Deleting needed a sign-in, which a waiting person does not have.
+- **Files:** server/src/app.js, app/lib/app.dart
+- **Test results:**
+  - “someone who waits can delete the account, and a blocked one cannot” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** A blocked person first confirms the email.
+
+## F58: OPEN, NOT SOLVED
+- **How to see it:** Change the app so that it leaves out the check, and use the built-in AIs.
+- **Cause:** The server cannot see whether the checked words are the ones that are sent.
+- **Files:** server/src/app.js
+- **Test results:**
+  - “no sign-in, no turn, someone else’s turn and a used-up turn are all refused” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** OPEN. The checked words are not compared yet.
+
+## F59: OPEN, NOT SOLVED
+- **How to see it:** Unblock an account on the real server.
+- **Cause:** No card company is connected for it.
+- **Files:** server/src/app.js
+- **Test results:**
+  - “someone who says they are under 18 is blocked, then unblocked by email and 2 dollars” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** OPEN on the real server. It works with a pretend card.
+
+## F60: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Send a file, chat a while, then ask about it.
+- **Cause:** A file went along with its own message only.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “LIST-36 the AIs still know a file from earlier in the chat” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F61: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Open a chat with 500 messages.
+- **Cause:** Every message was drawn again each time.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “LIST-37 a very long chat draws only its newest messages” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Speed on an old phone.
+
+## F62: NO AUTOMATIC TEST
+- **How to see it:** Make two builds on different days.
+- **Cause:** The builds took the newest parts of that day.
+- **Files:** app/pubspec.lock, codemagic.yaml
+- **Test results:** none.
+- **Still needed:** Two builds have to be compared.
+
+## F63: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Look for scheduled items, finances and GIFs.
+- **Cause:** They were not built.
+- **Files:** app/lib/planner.dart, app/lib/gallery.dart
+- **Test results:**
+  - “LIST-23 a scheduled item is done at its time, also after the app was closed” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “LIST-24 personal finances add up, and no AI gets them” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “common board and public GIF search never include private attachments” in `app/test/repairs_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F64: NO AUTOMATIC TEST
+- **How to see it:** Look for the four records.
+- **Cause:** They were never made.
+- **Files:** records/TEST_RESULTS.md, records/CHANGELOG.md, records/RELEASE_CHECKLIST.md, records/KNOWN_LIMITATIONS.md
+- **Test results:** none.
+- **Still needed:** Nothing that is known.
+
+## F65: NO AUTOMATIC TEST
+- **How to see it:** Pick a number on this list and look for cause and proof.
+- **Cause:** Most entries had one short sentence.
+- **Files:** records/failure_proof.txt, tools/check_proof.py, tools/record_app_run.py, tools/test_check_proof.py
+- **Test results:** none.
+- **Still needed:** tools/test_check_proof.py breaks things on purpose and looks whether the check notices. It is not run from here, because it runs this check itself.
+
+## F66: NO AUTOMATIC TEST
+- **How to see it:** Add an AI from the field and make a bot for it.
+- **Cause:** The bots looked for AIs in the older list only.
+- **Files:** app/lib/bots.dart, app/lib/team.dart
+- **Test results:** none.
+- **Still needed:** No test with its own name was found in this search.
+
+## F67: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Tap Replace and look for an AI from the field.
+- **Cause:** As F66.
+- **Files:** app/lib/bots.dart
+- **Test results:**
+  - “an AI that fails offers Replace, and asks before anyone takes over” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A try with an AI from the field.
+
+## F68: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Let an AI from the field hand out the jobs.
+- **Cause:** As F66.
+- **Files:** app/lib/screen.dart, app/lib/team.dart
+- **Test results:**
+  - “the dispatcher asks twice, waits for a yes, and the filter checks the work” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F69: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Tap the microphone, speak, and tap again.
+- **Cause:** The second tap stopped the listener and threw its words away.
+- **Files:** app/lib/screen.dart, app/platform/apple/Ear.swift
+- **Test results:**
+  - “a second tap on the microphone keeps what was said” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A real microphone.
+
+## F70: NOT PROVEN
+- **How to see it:** Open a test copy.
+- **Cause:** The test tools had a yellow bar on every page.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “home ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: SKIPPED in the last run, so it proves nothing
+- **Still needed:** A new run of the app’s tests.
+
+## F71: NOT PROVEN
+- **How to see it:** Compare the home page with the approved picture, part by part.
+- **Cause:** As F34.
+- **Files:** app/lib/screen.dart, app/lib/windows.dart
+- **Test results:**
+  - “home ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: SKIPPED in the last run, so it proves nothing
+- **Still needed:** Carl's yes.
+
+## F72: NOT PROVEN
+- **How to see it:** Hold a tablet sideways.
+- **Cause:** The three parts started at 1240 wide.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “home ${size.width.toInt()} by ${size.height.toInt()}” in `app/test/widget_test.dart`: SKIPPED in the last run, so it proves nothing
+- **Still needed:** A new run of the app’s tests.
+
+## F73: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Look for the AIs of one region.
+- **Cause:** There was one long list.
+- **Files:** app/lib/panels.dart
+- **Test results:**
+  - “South America has its own AI, and a region without one does not show” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F74: PROVEN
+- **How to see it:** Follow Help step by step.
+- **Cause:** Help was not changed when the app was.
+- **Files:** tools/help/en.txt, tools/check_help_buttons.py
+- **Test results:**
+  - `tools/check_help_buttons.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F75: NOT PROVEN
+- **How to see it:** Turn off all keys and talk to the app on Android.
+- **Cause:** As F50.
+- **Files:** app/lib/voice.dart
+- **Test results:**
+  - “the ear hears every word: $said” in `app/test/voice_test.dart`: NOT RUN YET
+  - “speaks $language” in `app/test/voice_test.dart`: NOT RUN YET
+  - “understands $tag without a key” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A person on a tablet.
+
+## F76: NOT PROVEN
+- **How to see it:** Look for the length of the wait.
+- **Cause:** Nothing measured it.
+- **Files:** app/lib/speech.dart, app/lib/panels.dart
+- **Test results:**
+  - “the first sound counts from when it is heard, not from when the player is asked” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A real talk.
+
+## F77: OPEN, NOT SOLVED
+- **How to see it:** Read our terms for the limits that the voice's license asks for.
+- **Cause:** The license was read after the terms were written.
+- **Files:** tools/terms/en.txt
+- **Test results:** none.
+- **Still needed:** OPEN. Needed before the app is sold.
+
+## F78: PROVEN
+- **How to see it:** Compare what was said with what the installed copy does.
+- **Cause:** "Done" was said about the code and not about the app. The copy was older than every fix.
+- **Files:** app/lib/tester.dart, records/TEST_RESULTS.md
+- **Test results:**
+  - `tools/check_list.py`: PASSED now, on exactly these files
+- **Still needed:** Carl decides with a new copy.
+
+## F79: NO AUTOMATIC TEST
+- **How to see it:** Look at the name of the file and the number in the app.
+- **Cause:** Every copy had the same name and number.
+- **Files:** app/lib/tester.dart, app/lib/screen.dart, codemagic.yaml
+- **Test results:** none.
+- **Still needed:** The next build shows it.
+
+## F80: NO AUTOMATIC TEST
+- **How to see it:** On Android 9, open a video's sound in the mixer.
+- **Cause:** The system reports 45,158 samples of silence at the start where there are about 2,000.
+- **Files:** app/platform/android/kotlin/MainActivity.kt
+- **Test results:** none.
+- **Still needed:** A sound was tried on a pretend phone with Android 9, Dec 29. No real phone.
+
+## F81: NO AUTOMATIC TEST
+- **How to see it:** Read the build files.
+- **Cause:** They pointed to names that can change, not to exact versions.
+- **Files:** .github/workflows/app-checks.yml
+- **Test results:** none.
+- **Still needed:** A run of each build.
+
+## F82: PROVEN
+- **How to see it:** Stop a server test in the middle.
+- **Cause:** Nothing closed the server afterwards.
+- **Files:** tools/check_live_server.sh
+- **Test results:**
+  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F83: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Start a practice copy with KEYS=false and close it.
+- **Cause:** The switch chose the keys but not the place where things are kept.
+- **Files:** app/lib/storage_policy.dart
+- **Test results:**
+  - “KEYS=false cannot persist keys or workspace” in `app/test/storage_policy_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F84: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Run tests on a device that also has a practice copy.
+- **Cause:** Both used the same names.
+- **Files:** app/lib/storage_policy.dart
+- **Test results:**
+  - “independent internal fixture runs cannot see one another or normal practice” in `app/test/storage_policy_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+  - “an update keeps the chats and keys an earlier copy saved” in `app/test/storage_policy_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl decides about old practice work, see F94.
+
+## F85: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Run the Windows check twice.
+- **Cause:** It removed a whole folder that others use too.
+- **Files:** app/lib/storage_policy.dart, .github/workflows/device-checks.yml
+- **Test results:**
+  - “independent internal fixture runs cannot see one another or normal practice” in `app/test/storage_policy_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A run on Windows.
+
+## F86: PROVEN
+- **How to see it:** Put a broken bracket into a language file.
+- **Cause:** The check read brackets too loosely.
+- **Files:** tools/check_languages.py
+- **Test results:**
+  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F87: PROVEN
+- **How to see it:** Run the language check from another folder.
+- **Cause:** It looked for its files where it was started.
+- **Files:** tools/check_languages.py
+- **Test results:**
+  - `tools/test_preflight_repairs.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F88: NO AUTOMATIC TEST
+- **How to see it:** Look at the name inside a finished Android file.
+- **Cause:** Nobody compared it.
+- **Files:** .github/workflows/android-test-copy.yml
+- **Test results:** none.
+- **Still needed:** An Android build.
+
+## F89: NO AUTOMATIC TEST
+- **How to see it:** Follow how a finished copy is handed over.
+- **Cause:** It was put on a branch without being looked at first.
+- **Files:** .github/workflows/android-test-copy.yml, .github/workflows/windows-test-copy.yml
+- **Test results:** none.
+- **Still needed:** A build on each.
+
+## F90: NO AUTOMATIC TEST
+- **How to see it:** Look for the pictures after a failed check.
+- **Cause:** They were not kept.
+- **Files:** .github/workflows/device-checks.yml
+- **Test results:** none.
+- **Still needed:** A run.
+
+## F91: NO AUTOMATIC TEST
+- **How to see it:** Let a build fail and look at what repairs itself.
+- **Cause:** A job could change the code by itself, and it waited for names that do not exist.
+- **Files:** .github/workflows/ci-triage.yml
+- **Test results:** none.
+- **Still needed:** It is off until Carl turns it on.
+
+## F92: NO AUTOMATIC TEST
+- **How to see it:** Push to a branch that builds.
+- **Cause:** A push alone started a build.
+- **Files:** .github/workflows/app-checks.yml
+- **Test results:** none.
+- **Still needed:** Carl's settings on GitHub.
+
+## F93: NO AUTOMATIC TEST
+- **How to see it:** Run the system test without internet.
+- **Cause:** It asked the real companies.
+- **Files:** app/integration_test/system_test.dart, app/test_live/companies_test.dart
+- **Test results:** none.
+- **Still needed:** A run on GitHub.
+
+## F94: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Update a practice copy that has chats in it.
+- **Cause:** See F84.
+- **Files:** app/lib/storage_policy.dart
+- **Test results:**
+  - “an update keeps the chats and keys an earlier copy saved” in `app/test/storage_policy_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Carl decides.
+
+## F95: PROVEN FOR AN OLDER VERSION
+- **How to see it:** On a screen 360 wide, open a folder in the menu and wait.
+- **Cause:** The test's own finger moved ten pixels, which counts as a tap.
+- **Files:** app/test/widget_test.dart
+- **Test results:**
+  - “one is open at a time, and the AIs come back, ${size.width.toInt()} wide” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F96: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Scroll far down in a folder and wait.
+- **Cause:** The menu kept its place.
+- **Files:** app/lib/screen.dart
+- **Test results:**
+  - “one is open at a time, and the AIs come back, ${size.width.toInt()} wide” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A phone.
+
+## F97: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Copy a chat in each of the three ways.
+- **Cause:** The test tapped More twice.
+- **Files:** app/test/widget_test.dart, app/lib/ui.dart
+- **Test results:**
+  - “a chat can be copied three ways, and its pictures show in the Gallery” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** Saving on a device.
+
+## F98: NOT PROVEN
+- **How to see it:** Let the voice say "to Atlanta" and let the ear hear it.
+- **Cause:** The voice is a little different each time, and the small ear gets little words wrong.
+- **Files:** app/lib/voice.dart, tools/get_voice.sh
+- **Test results:**
+  - “the ear hears every word: $said” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F99: NOT PROVEN
+- **How to see it:** Let one language fail and look for the others.
+- **Cause:** All languages were in one test.
+- **Files:** app/test/voice_test.dart
+- **Test results:**
+  - “speaks $language” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F100: NOT PROVEN
+- **How to see it:** Run the voice tests.
+- **Cause:** Claude gave a time limit to a part that takes none, so the file could not be read.
+- **Files:** app/test/voice_test.dart
+- **Test results:**
+  - “silence is no word” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F101: NOT PROVEN
+- **How to see it:** Let the safety check fail and look at the answer.
+- **Cause:** One check came after all the AIs had finished, and every failure counted as good.
+- **Files:** app/lib/workspace.dart, app/lib/team.dart, app/lib/relay.dart
+- **Test results:**
+  - “nobody sees or hears an answer before it is checked” in `app/test/widget_test.dart`: NOT RUN YET
+  - “an answer nobody can check stays hidden, and can be checked again” in `app/test/widget_test.dart`: NOT RUN YET
+  - “an answer that breaks the rules never reaches the next AI” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F102: NO AUTOMATIC TEST
+- **How to see it:** Let a check fail while a Codemagic copy is made.
+- **Cause:** Carl wants to look at the copy, so this stays.
+- **Files:** codemagic.yaml
+- **Test results:** none.
+- **Still needed:** Nothing. Carl decided it.
+
+## F103: PROVEN
+- **How to see it:** Start the real server without its address.
+- **Cause:** Nothing looked at these settings.
+- **Files:** server/src/config.js
+- **Test results:**
+  - “the real server does not sell without its own address and an owner” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F104: NO AUTOMATIC TEST
+- **How to see it:** Make a store version and look at its signature.
+- **Cause:** Flutter signs with the test key unless told otherwise.
+- **Files:** tools/make_android.sh
+- **Test results:** none.
+- **Still needed:** Tried Dec 30 with a stand-in for Android's parts. No real store version was made.
+
+## F105: PROVEN
+- **How to see it:** Give the list check an empty list.
+- **Cause:** It divided by the number of lines.
+- **Files:** tools/check_list.py
+- **Test results:**
+  - `tools/check_list.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F106: NOT PROVEN
+- **How to see it:** Tap Stop while an answer is being written.
+- **Cause:** A stopped check counted as a failed one. Claude's mistake in F101.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “an answer the user stops leaves no false message about the safety check” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F107: NOT PROVEN
+- **How to see it:** Let the safety check hang.
+- **Cause:** The last AI kept trying as long as for an answer.
+- **Files:** app/lib/workspace.dart
+- **Test results:**
+  - “the user waits for a check that does not work once, and not again for every answer” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F108: NOT PROVEN
+- **How to see it:** Talk while no AI can answer.
+- **Cause:** The talk ended when there was nothing to read.
+- **Files:** app/lib/workspace.dart, app/lib/screen.dart
+- **Test results:**
+  - “in a talk nobody ends without a word: an AI says why there is no answer” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F109: PROVEN
+- **How to see it:** Have one AI at the table and let it fail.
+- **Cause:** One sentence was used for every case.
+- **Files:** tools/words.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F110: NOT PROVEN
+- **How to see it:** On Windows, let an answer be read faster.
+- **Cause:** The player was made faster, and with it the voice got higher.
+- **Files:** app/lib/desktop_voice.dart
+- **Test results:**
+  - “faster and slower change how long it speaks” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** Somebody listens on a computer.
+
+## F111: PROVEN
+- **How to see it:** Ask for the most rounds, then use four tools.
+- **Cause:** Each answer now takes a check as well.
+- **Files:** server/src/relay.js, server/src/app.js
+- **Test results:**
+  - “no sign-in, no turn, someone else’s turn and a used-up turn are all refused” in `server/test/complete.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F112: PROVEN FOR AN OLDER VERSION
+- **How to see it:** Read Help about AIs with a free key.
+- **Cause:** Only the list was changed when Groq shut Compound down.
+- **Files:** app/lib/ai.dart, tools/help/en.txt
+- **Test results:**
+  - “LIST-63 LIST-64 LIST-67 one free and one paid list by region, and no AI is on both” in `app/test/widget_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A new run of the app’s tests.
+
+## F113: NOT PROVEN
+- **How to see it:** Look at the time of the first sound.
+- **Cause:** The time was taken one step too early.
+- **Files:** app/lib/voice.dart, app/lib/speech.dart
+- **Test results:**
+  - “the first sound counts from when it is heard, not from when the player is asked” in `app/test/voice_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F114: NOT PROVEN
+- **How to see it:** Talk and count to three.
+- **Cause:** As F41.
+- **Files:** app/lib/workspace.dart, app/lib/speech.dart
+- **Test results:**
+  - “the first sentence is spoken on its own, so it comes sooner, and no word is lost” in `app/test/voice_test.dart`: NOT RUN YET
+  - “an answer begun early is thrown away when the user\'s own words may not go out” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A real talk with a clock.
+
+## F115: NOT PROVEN
+- **How to see it:** Without a key, speak German to the app on Android.
+- **Cause:** The second ear was left out because of its size.
+- **Files:** app/lib/voice.dart, tools/get_voice.sh
+- **Test results:**
+  - “understands $tag without a key” in `app/test/voice_test.dart`: NOT RUN YET
+  - “a language is only promised when its ear is there” in `app/test/repairs_test.dart`: passed on GitHub, Linux, Dec 30, 2026, run 52730152724, version eadfd6d. OLDER: the app has changed since, so it has to run again
+- **Still needed:** A person on a device. Windows, Apple and Linux.
+
+## F116: PROVEN
+- **How to see it:** Sign up from Germany.
+- **Cause:** A setting named the United States as the only country.
+- **Files:** server/wrangler.toml, server/src/country.js
+- **Test results:**
+  - “every other country is open, without a list” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F117: PROVEN
+- **How to see it:** Read Help about listening, in any language but English.
+- **Cause:** English Help was changed alone.
+- **Files:** tools/help/de.txt
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F118: NO AUTOMATIC TEST
+- **How to see it:** Update a device that has the older ear.
+- **Cause:** The parts were copied once, into a folder that kept its name.
+- **Files:** app/lib/voice.dart
+- **Test results:** none.
+- **Still needed:** An update on a device.
+
+## F119: NOT PROVEN
+- **How to see it:** Ask an AI that its company has shut down.
+- **Cause:** Every refusal had the same words.
+- **Files:** app/lib/ai.dart, app/lib/workspace.dart
+- **Test results:**
+  - “an AI that no longer exists says so, and one with a newer version simply answers” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F120: NOT PROVEN
+- **How to see it:** Put the finished app on Google Play.
+- **Cause:** All voices and ears were inside, about 1.1 GB.
+- **Files:** tools/make_packs.sh, app/lib/packs.dart, app/lib/voice.dart
+- **Test results:**
+  - “a pack from Google Play: where it is, how far it is, and that it can not be had” in `app/test/repairs_test.dart`: NOT RUN YET
+- **Still needed:** A build and Google's own check.
+
+## F121: PROVEN
+- **How to see it:** Sign up from Russia or Belarus.
+- **Cause:** Claude had said that US law asks for it. That was wrong.
+- **Files:** server/src/country.js, server/wrangler.toml
+- **Test results:**
+  - “every other country is open, without a list” in `server/test/signin.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F122: PROVEN
+- **How to see it:** Read Help about the safety check in a talk.
+- **Cause:** The words were not changed together with the faster talk.
+- **Files:** tools/help/en.txt
+- **Test results:**
+  - `tools/check_help_buttons.py`: PASSED now, on exactly these files
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F123: NOT PROVEN
+- **How to see it:** Download the app from another store.
+- **Cause:** Only Google Play has its own packs.
+- **Files:** app/lib/packs.dart, tools/make_packs.sh
+- **Test results:**
+  - “the pieces are put together in order, from the right address” in `app/test/repairs_test.dart`: NOT RUN YET
+  - “after a broken download it goes on from there, and a half piece is taken off” in `app/test/repairs_test.dart`: NOT RUN YET
+  - “a file that somebody swapped is refused” in `app/test/repairs_test.dart`: NOT RUN YET
+- **Still needed:** The address for the packs, and a real download.
+
+## F124: NO AUTOMATIC TEST
+- **How to see it:** Look at the size of the Windows, Apple and Linux copies.
+- **Cause:** The second ear became the usual one for every copy, and only Android uses it.
+- **Files:** tools/get_voice.sh
+- **Test results:** none.
+- **Still needed:** A build of each.
+
+## F125: NOT PROVEN
+- **How to see it:** Install on a device whose language is not the one you want.
+- **Cause:** The app took the language of the device without asking.
+- **Files:** app/lib/app.dart, app/lib/session.dart
+- **Test results:**
+  - “a new person picks the language first, and is asked only once” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** A new run of the app’s tests.
+
+## F126: NOT PROVEN
+- **How to see it:** Open the app on Linux and look for Talk and the microphone button.
+- **Cause:** Linux has no speech recognition of its own, and the app used its own ear on Android only.
+- **Files:** app/lib/linux.dart, app/lib/device.dart, app/lib/voice.dart, app/lib/speech.dart, app/lib/screen.dart, .github/workflows/linux-test-copy.yml
+- **Test results:**
+  - “one sentence is found in the sound, with the moment before it and without the quiet after it” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - “the microphone on Linux hands over what was said, and stops the program” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - “a tap ends the listening and keeps what was said, and Stop throws it away” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - “a Linux computer without a microphone says so” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - “on Linux Talk is only there when the app's own ear is” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** A real microphone on a real Linux computer. Fluent readers.
+
+## F127: NOT PROVEN
+- **How to see it:** Open Help, the Plans page, the website and the terms, and look for ads.
+- **Cause:** The words were written before there was an ad company, and there still is none.
+- **Files:** tools/help/en.txt, tools/terms/en.txt, tools/words.txt, app/lib/panels.dart, server/public/index.html
+- **Test results:**
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+  - `tools/check_help_buttons.py`: PASSED now, on exactly these files
+  - “the plans page picks nothing for you, says nothing of ads, and paying opens the plan” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Fluent readers.
+
+## F128: NOT PROVEN
+- **How to see it:** Let the owner block an account, then sign in with it.
+- **Cause:** The server told the app only that the account is blocked, not by whom.
+- **Files:** server/src/app.js, app/lib/session.dart, app/lib/app.dart, server/public/site.js
+- **Test results:**
+  - “reports: one per person, the same answer for unknown emails, and a person decides” in `server/test/complete.test.js`: PASSED now, on exactly these files
+  - “a blocked email stays blocked: signing up again, on another device, or deleting changes nothing” in `server/test/complete.test.js`: PASSED now, on exactly these files
+  - “an account that a person blocked says so, asks for no money, and opens when a person has opened it” in `app/test/widget_test.dart`: NOT RUN YET
+  - `tools/check_languages.py`: PASSED now, on exactly these files
+- **Still needed:** A look at the website page.
+
+## F129: PROVEN
+- **How to see it:** Start the server on your own computer and let a fifth person into a call.
+- **Cause:** The number 4 stood a second time, in the part that is only for a developer's own computer.
+- **Files:** server/src/local-calls.js, server/test/calls.test.js
+- **Test results:**
+  - “local WebSocket admission agrees with the eight-person room limit” in `server/test/calls.test.js`: PASSED now, on exactly these files
+- **Still needed:** Nothing that is known.
+
+## F130: PROVEN
+- **How to see it:** Open Settings and read the line about your plan.
+- **Cause:** The words were looked for in two lists, and the English and German lines stand in a third place.
+- **Files:** app/lib/l10n/app_en.arb, app/lib/l10n/app_de.arb, tools/test_no_ads.py
+- **Test results:**
+  - `tools/test_no_ads.py`: PASSED now, on exactly these files
+- **Still needed:** Fluent readers.
+
+## F131: NOT PROVEN
+- **How to see it:** On Linux, pull the microphone out before you say anything.
+- **Cause:** The program's own end was not told apart from a user who says nothing.
+- **Files:** app/lib/linux.dart
+- **Test results:**
+  - “a Linux computer without a microphone says so” in `app/test/linux_ear_test.dart`: NOT RUN YET
+  - “a microphone that stalls after audio has started times out and releases the helper” in `app/test/linux_ear_test.dart`: NOT RUN YET
+- **Still needed:** A real microphone.

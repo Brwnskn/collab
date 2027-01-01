@@ -35,8 +35,8 @@
 35|Dažas ziņas par tavu valsti nesakrita. Tās izskatīs cilvēks.
 36|Tavs konts
 37|Pieteicies kā {email}
-38|Plāns: bezmaksas. 10 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI, ar reklāmām.
-39|Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām.
+38|Plāns: bezmaksas. 10 stundas nedēļā un 20 ziņas dienā ar iebūvētajiem MI.
+39|Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas.
 40|Ierīces, kurās esi pieteicies
 41|Šī ierīce
 42|Izrakstīties
@@ -75,7 +75,7 @@
 75|Izvēlies vismaz 8 zīmju paroli. Pazaudētu paroli nevar atgūt. Tavas MI atslēgas nav dublējumā.
 76|Lieli faili ar savu atslēgu maksā vairāk.
 77|Šis konts ir bloķēts
-78|CollabRater ir paredzēts pieaugušajiem no 18 gadu vecuma, un šis konts, iespējams, pieder kādam jaunākam. Ja esi pieaudzis, apstiprini to e-pastā un vienreiz samaksā 50 centus ar karti, lai to atbloķētu. Ja esi briesmās, zvani uz vietējo ārkārtas numuru.
+78|CollabRater ir paredzēts pieaugušajiem no 18 gadu vecuma, un šis konts, iespējams, pieder kādam jaunākam. Ja esi pieaudzis, apstiprini to e-pastā un vienreiz samaksā 2 ASV dolārus ar karti, lai to atbloķētu. Ja esi briesmās, zvani uz vietējo ārkārtas numuru.
 79|Atbloķēt manu kontu
 80|Vari atcelt jebkurā laikā veikalā, kurā maksāji. Maksas plāns paliek līdz mēneša beigām.
 81|Čats
@@ -155,7 +155,7 @@
 157|Gaišs
 158|Klausīties
 159|ChatGPT, Claude, Gemini un Perplexity vajag tavu paša atslēgu.
-160|{price} mēnesī: bez laika ierobežojuma, bez 20 ziņu dienas robežas, bez reklāmām. MI ir atsevišķi.
+160|{price} mēnesī: bez laika ierobežojuma, bez 20 ziņu dienas robežas. MI ir atsevišķi.
 161|Vēl nav atslēgas? Sāc ar ierobežotajiem bezmaksas MI.
 162|Gara
 163|Izskats
@@ -316,8 +316,8 @@
 321|Gemini Flash ir bez maksas, jo Google var izmantot tavas ziņas savu produktu uzlabošanai, un tur tās var lasīt cilvēki. Nesūti neko privātu.
 322|Radīsim kaut ko kopā
 323|CollabRater startē… {seconds} s
-324|Tavs e-pasts ir apstiprināts. Ja esi pieaudzis, vienreiz samaksā 50 centus ar karti, tad atgriezies un vēlreiz pieskaries pogai.
-325|Šo kontu bloķēja cilvēks, tāpēc tas jāizskata cilvēkam.
+324|Tavs e-pasts ir apstiprināts. Ja esi pieaudzis, vienreiz samaksā 2 ASV dolārus ar karti, tad atgriezies un vēlreiz pieskaries pogai.
+325|Šo kontu bloķēja cilvēks, tāpēc tas jāizskata cilvēkam. 2 dolāru samaksa to neatbloķē.
 326|E-pastu neizdevās nosūtīt. Mēģini vēlreiz pēc minūtes.
 327|Ierobežotie bezmaksas MI ir sasnieguši to uzturētāju robežu. Mēģini vēlāk vai izmanto savu atslēgu.
 328|Ierobežotie bezmaksas MI vēl nav pieejami. Vari lietot savu atslēgu.
@@ -622,7 +622,7 @@
 646|Atbildes šajā ierīcē nolasa datora radīta balss.
 647|Pēdējā saruna, sekundēs pēc tam, kad beidzi runāt. Tavi vārdi: {words}. Pirmā atbilde: {answer}. Pirmā skaņa: {sound}.
 648|Videozvans
-649|Līdz 4 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā.
+649|Līdz 8 cilvēkiem redz un dzird cits citu. Attēls un skaņa ceļā ir šifrēti. CollabRater nevar redzēt vai dzirdēt zvanu un neko no tā nesaglabā. Ja cilvēku ir vairāk par 4, attēli kļūst mazāki, lai katra ierīce tiktu līdzi.
 650|Nosūti šo ielūgumu pārējiem. Tas der 12 stundas.
 651|Ielīmē saņemto ielūgumu
 652|Beigt zvanu
@@ -630,7 +630,7 @@
 654|Otra kamera
 655|Šeit vēl neviena cita nav.
 656|Savienojas…
-657|Šis zvans ir pilns. Var pievienoties ne vairāk kā 4 cilvēki.
+657|Šis zvans ir pilns. Var pievienoties ne vairāk kā 8 cilvēki.
 658|Šis ielūgums vairs neder. Palūdz jaunu.
 659|Ierīces nevar sasniegt viena otru. Pamēģini citu interneta savienojumu.
 660|CollabRater nevar izmantot kameru vai mikrofonu. Atļauj tos savas ierīces iestatījumos. Pārējos tu tāpat vari redzēt un dzirdēt.

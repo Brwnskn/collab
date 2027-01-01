@@ -21,7 +21,7 @@ CollabRater ei ota testissä vastaan maksuja, vaikka valitsisit maksullisen pake
 5. Tee varmuuskopio ja palauta se sitten.
 6. Käännä puhelin sivuttain ja kokeile tummaa tilaa ja suurempaa tekstiä.
 7. Lue valikot, ohje ja ehdot omalla kielelläsi. Kirjoita muistiin jokainen sana, joka on väärin, outo tai yhä englanniksi.
-Puhekeskustelu tekoälyjen kanssa toimii kaikkialla paitsi Linuxissa. Mikseri sekä ääni- ja videoeditori toimivat toistaiseksi vain Androidissa.
+Puhekeskustelu tekoälyjen kanssa toimii kaikkialla. Mikseri sekä ääni- ja videoeditori toimivat toistaiseksi vain Androidissa.
 ## Näin ilmoitat ongelmasta
 Lähetä Carlille viesti samaa kautta kuin sait tämän version, yksi viesti kustakin ongelmasta. Sovellus ei ilmoita mitään itse. Kerro hänelle:
 1. Mitä teit ja mitä tapahtui.
@@ -179,7 +179,7 @@ GIF samassa valikossa löytää liikkuvat kuvat, joita olet jo käyttänyt, tai 
 Vain Gemini omalla avaimellasi voi katsoa videon. Muut tekoälyt kertovat, etteivät ne pysty lukemaan tiedostoa. Video menee suoraan laitteeltasi tekoäly-yritykselle, ei koskaan meidän kauttamme.
 ## Puhu kirjoittamisen sijaan
 Napauta viestikentän mikrofonia ja puhu. Kun lopetat, sanasi ovat kentässä. Mitään ei lähetetä, ennen kuin napautat Lähetä. Jos haluat lopettaa aiemmin, napauta mikrofonia uudelleen.
-Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
+Androidissa ja Linuxissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä.
 ## Kuuntele vastaukset
 Napauta Kuuntele vastauksen alla. Jos haluat kuulla kaiken, napauta säätöpainiketta kohdan Yhteinen suunnitelma vieressä ja sitten Kuuntele koko keskustelu. Jokaisella tekoälyllä on oma äänensä, kun laitteessasi on tarpeeksi ääniä. Voit valita äänet ja lukunopeuden Asetuksissa. Lopeta napauttamalla Pysäytä äänet.
 Android: Vastaukset luetaan tässä laitteessa tietokoneen luomalla äänellä.
@@ -320,7 +320,7 @@ Mikserissä on 3, 5, 7, 11, 17 tai 19 kanavaa. Avaa ääni kanavalle ja säädä
 ## Leikkaa ääntä tai videota
 Äänieditorissa voit leikata äänen molempia päitä, muuttaa sen voimakkuutta ja lisätä häivytyksen alkuun ja loppuun. Videoeditorissa voit leikata videon molempia päitä ja poistaa sen äänen. Leikkaus voi alkaa hetkeä valittua aikaisemmin, koska video voi alkaa vain kokonaisesta kuvasta. Omia tiedostojasi ei koskaan muuteta. Molemmat toimivat Android-puhelimissa ja -tableteissa.
 ## Videopuhelu: CollabRater
-Enintään 4 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään.
+Enintään 8 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla salattuja. CollabRater ei voi nähdä tai kuulla puhelua eikä säilytä siitä mitään. Kun ihmisiä on yli 4, kuvat pienenevät, jotta jokainen laite pysyy mukana.
 1. Avaa valikko ja napauta Työkalut.
 2. Napauta Videopuhelu ja sitten Aloita uusi puhelu.
 3. Napauta Kopioi ja lähetä kutsu muille.
@@ -352,13 +352,13 @@ Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on te
 4. Kopioi Zoomissa kutsun linkki ja lähetä se muille.
 Kun haluat liittyä jonkun toisen puheluun, kopioi linkki kutsusta. Siinä on zoom.us. Liitä se CollabRateriin ja napauta Liity puheluun.
 ## Puhu ääneen tekoälyillesi
-Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa ja Windowsissa. Linuxissa se ei toimi.
+Tämä toimii Androidissa, iPhonessa, iPadissa, Macissa, Windowsissa ja Linuxissa.
 1. Napauta Puhu viestikentän alla.
 2. Sano, mitä haluat. Kun lopetat puhumisen, se lähetetään.
 3. Tekoälyt vastaavat ääneen, kukin omalla äänellään. Sitten on taas sinun vuorosi.
 Androidissa voit myös keskeyttää: ala vain puhua, niin tekoäly lopettaa ja kuuntelee. Siksi mikrofoni pysyy päällä, kunnes lopetat keskustelun. Joka laitteella voit napauttaa mikrofonia tekoälyn puhuessa. Se lopettaa, ja on sinun vuorosi.
 Jos mikään tekoäly ei voi vastata, yksi niistä kertoo syyn, ja sitten on taas sinun vuorosi.
-Lyhyen tauon jälkeen on tekoälyjen vuoro. ”Hm” tai ”Hetkinen” tarkoittaa, että ne kuulivat sinut ja vastaus on tulossa. Jos halusit sanoa vielä jotain, napauta mikrofonia. Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä. Google Playsta asennettu sovellus lataa kielesi äänen ensimmäisellä kerralla itse. Se sujuu parhaiten Wi-Fillä. Kaikki muut kopiot kysyvät ensin ja kertovat sen koon. Ensimmäisellä sivulla valitset kielesi, ja asetuksissa voit valita toisen milloin tahansa.
+Lyhyen tauon jälkeen on tekoälyjen vuoro. ”Hm” tai ”Hetkinen” tarkoittaa, että ne kuulivat sinut ja vastaus on tulossa. Jos halusit sanoa vielä jotain, napauta mikrofonia. Lopeta napauttamalla Lopeta puhuminen tai olemalla hiljaa omalla vuorollasi. Jokainen sana kirjataan myös keskusteluun. Androidissa ja Linuxissa CollabRater kuuntelee itse, omalla laitteellasi, kaikilla 33 kielellä. Se ei tarvitse siihen avainta eikä internetiä, eikä ääni koskaan poistu laitteesta. Eniten virheitä se tekee iirissä ja maltassa. Muissa laitteissa tämän tekee Windowsin tai Applen puhepalvelu. Emme koskaan säilytä ääntä. Google Playsta asennettu sovellus lataa kielesi äänen ensimmäisellä kerralla itse. Se sujuu parhaiten Wi-Fillä. Kaikki muut kopiot kysyvät ensin ja kertovat sen koon. Ensimmäisellä sivulla valitset kielesi, ja asetuksissa voit valita toisen milloin tahansa.
 ## Yhdistä Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Napauta viestikentän vieressä olevaa plussaa ja sitten Yhteydet. Ne ovat myös valikossa kohdassa Työkalut. Napauta yhtä ja sitten Avaa. Se avautuu omalla tililläsi. CollabRater ei koskaan kirjaudu sille.
 Näin annat tekoälyjesi lukea Google-asiakirjan, Google-laskentataulukon tai GitHub-tiedoston:
@@ -393,13 +393,13 @@ Siirrä keskustelu napauttamalla sen vieressä olevia kolmea pistettä ja sitten
 
 # Tilaukset ja rajat
 ## Mitä ilmainen tilaus sisältää
-Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana. Voit nähdä myös mainoksia.
+Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana.
 ## Kun viestit tai aika loppuvat
 Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai vähemmän ja kun jäljellä on tunti tai vähemmän. Kun jompikumpi loppuu, ruutu kertoo kumpi. Viestit alkavat alusta seuraavana päivänä ja aika maanantaina. Nuo 20 viestiä lasketaan vain rajoitetuilla ilmaisilla tekoälyillä. Maksullisessa tilauksessa ei ole kumpaakaan rajaa.
 ## Miten aktiivinen aika lasketaan
 Aika kuluu, kun keskustelet, kerran kaikkien osalta. Tunti kolmenkymmenen botin kanssa on silti yksi tunti. Se pysähtyy, kun 10 minuuttiin ei tapahdu mitään. Voit aina lukea vanhoja keskusteluja ja suunnitelmia, vaikka tunnit olisivat loppu.
 ## Mitä maksullinen tilaus sisältää
-Maksullisessa tilauksessa ei ole aikarajaa, 20 viestin päivärajaa eikä mainoksia, ja pöydässä on tilaa niin monelle tekoälylle kuin haluat kolmen sijaan. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
+Maksullisessa tilauksessa ei ole aikarajaa eikä 20 viestin päivärajaa, ja pöydässä on tilaa niin monelle tekoälylle kuin haluat kolmen sijaan. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 
@@ -431,7 +431,7 @@ Soita paikalliseen hätänumeroon. CollabRater ei ole hätäpalvelu, eikä kukaa
 ## Ilmoita tilistä
 Jos epäilet, että tili kuuluu alle 18-vuotiaalle, avaa Asetukset ja napauta Ilmoita tilistä. Ihminen käy läpi jokaisen ilmoituksen.
 ## Jos tilisi on estetty
-Tili voidaan estää, jos se näyttää kuuluvan alle 18-vuotiaalle. Jos olet vähintään 18-vuotias, napauta Poista tilini esto, vahvista sähköpostilla ja maksa kortilla kertamaksuna 50 Yhdysvaltain senttiä. Jos tilin esti ihminen, ihmisen on tarkistettava se uudelleen.
+Tili voidaan estää, jos se näyttää kuuluvan alle 18-vuotiaalle. Jos olet vähintään 18-vuotias, napauta Poista tilini esto, vahvista sähköpostilla ja maksa kortilla kertamaksuna 2 Yhdysvaltain dollaria. Jos tilin esti ihminen, ihmisen on tarkistettava se uudelleen. Kahden dollarin maksaminen ei avaa sitä.
 
 # Asetukset
 ## Tee siitä omasi
@@ -485,7 +485,7 @@ Keskustelut pysyvät laitteella, jolla ne on tehty, eikä väliaikaisia keskuste
 ## Onko CollabRater tekoäly?
 Ei. CollabRater on paikka, jossa eri yritysten tekoälyt työskentelevät yhdessä. Nämä yritykset tekevät ja ylläpitävät tekoälyt.
 ## Onko se ilmainen?
-Saatavilla on ilmainen tilaus, jossa on rajoja ja mainoksia. Maksullinen tilaus poistaa aikarajan, päivittäisen viestirajan ja mainokset.
+Saatavilla on ilmainen tilaus, jossa on rajoja. Maksullinen tilaus poistaa aikarajan ja päivittäisen viestirajan.
 ## Tarvitsenko luottokortin aloittaakseni?
 Et. Kirjaudut sähköpostiosoitteellasi ja vahvistat, että olet vähintään 18-vuotias. Maksutavan tarvitset vain, jos valitset maksullisen tilauksen. Tekoäly-yritykset voivat pyytää maksullisia avaimia varten omaa korttia.
 ## Miksi käyttää useampaa kuin yhtä tekoälyä?
@@ -521,7 +521,5 @@ CollabRater ei avaa linkkejä tunnetuille aikuisviihdesivustoille. Mikään luet
 Sovellus on saatavilla 33 kielellä: kaikilla Euroopan unionin 24 virallisella kielellä sekä arabiaksi, bengaliksi, hindiksi, japaniksi, yksinkertaistetulla ja perinteisellä kiinalla, turkiksi, ukrainaksi ja venäjäksi. Vaihda kieli avaamalla valikko ja napauttamalla Lisää, sitten Asetukset ja Kieli. Tekoälyjen vastauksille voit valita paljon useammista kielistä.
 ## Miten perun tilauksen?
 Kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun.
-## Miten pääsen eroon mainoksista?
-Maksullisessa tilauksessa ei ole mainoksia.
 ## Miten päivitän sovelluksen?
 Avaa sovelluskauppasi, etsi CollabRater ja valitse Päivitä. Keskustelusi säilyvät.

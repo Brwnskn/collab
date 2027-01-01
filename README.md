@@ -42,7 +42,7 @@ There are no passwords.
 | Counting | 20 messages a day and 10 active hours a week on the free plan. The server's count decides. Someone in crisis is never cut off |
 | Red alerts | Save the kind of danger and the account, never the words, and email the owner. At most 5 alert emails a day |
 | Reports | One per person per account. A report alone blocks nobody |
-| Blocking | Under 18: undone by email code plus a 50-cent card charge. Blocked by the owner: only the owner can undo it |
+| Blocking | Under 18: undone by email code plus a $2 card charge. Blocked by the owner: only the owner can undo it |
 | Country prices | India $1.50, South America $1, everywhere else $2.50. Change with `COUNTRY_PRICES`. Each app store must be set to the same prices |
 | Daily backup | Account records only, locked with `BACKUP_KEY`, kept 14 days. `server/tools/restore.js` brings one back, without anyone who deleted their account |
 
@@ -113,7 +113,7 @@ GitHub builds it from "Linux test copy" under Actions. Download `CollabRater-Lin
 
 - **Passwords and keys** go in the system's own password storage. If there is none, they go in a file only that user's account can open, which is weaker.
 - **Reading aloud** uses Speech Dispatcher, which most Linux desktops come with.
-- **Voice typing** is left out, because Linux has none of its own to open. The microphone button is hidden there.
+- **Talk and voice typing** use the app's own ear. The sound never leaves the computer. The microphone needs `arecord` from the package alsa-utils, which the installer brings along, or `parecord`. A copy made without the ears hides both buttons.
 - **Payment** is the Stripe one described above, and is switched off.
 
 `tools/make_linux.py` makes the project fresh each time and packs the installer.
@@ -134,9 +134,9 @@ The free Cloudflare plan gives 10,000 "neurons" a day for all users together. By
 
 ## Not built yet
 
-- Taking the 50-cent unblock charge. The rest of unblocking is built and tested with a pretend card
+- Taking the $2 unblock charge. The rest of unblocking is built and tested with a pretend card
 - Real purchases in Google Play, Apple and Microsoft. The code is written, the developer accounts are missing
 - Stripe for the website and Linux: built, switched off, and left for last
-- A real ad service. The app shows a sample ad
+- A real ad service. Until there is one, nothing in the app speaks of ads. `tools/test_no_ads.py` checks that
 - EuroLLM and Apertus, which need a company that hosts them. They are only for Europe, which isn't open yet
 - The owner's private dashboard is in English only, on purpose. The website is in all 33 languages

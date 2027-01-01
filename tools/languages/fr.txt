@@ -35,8 +35,8 @@
 35|Certaines informations sur ton pays ne correspondaient pas. Une personne va les vérifier.
 36|Ton compte
 37|Connecté avec {email}
-38|Forfait : gratuit. 10 heures par semaine et 20 messages par jour avec les IA intégrées, avec publicités.
-39|Forfait : payant. Pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité.
+38|Forfait : gratuit. 10 heures par semaine et 20 messages par jour avec les IA intégrées.
+39|Forfait : payant. Pas de limite de temps, pas de plafond de 20 messages par jour.
 40|Appareils connectés
 41|Cet appareil
 42|Se déconnecter
@@ -75,7 +75,7 @@
 75|Choisis un mot de passe de 8 caractères ou plus. Un mot de passe perdu ne peut pas être récupéré. Tes clés d’IA ne sont pas dans la sauvegarde.
 76|Les gros fichiers coûtent plus cher avec ta propre clé.
 77|Ce compte est bloqué
-78|CollabRater est réservé aux adultes de 18 ans et plus, et ce compte appartient peut-être à quelqu’un de plus jeune. Si tu es adulte, confirme par e-mail et paie une seule fois 50 cents par carte pour le débloquer. Si tu es en danger, appelle le numéro d’urgence local.
+78|CollabRater est réservé aux adultes de 18 ans et plus, et ce compte appartient peut-être à quelqu’un de plus jeune. Si tu es adulte, confirme par e-mail et paie une seule fois 2 dollars américains par carte pour le débloquer. Si tu es en danger, appelle le numéro d’urgence local.
 79|Débloquer mon compte
 80|Tu peux résilier à tout moment dans la boutique où tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois.
 81|Discussion
@@ -155,7 +155,7 @@
 157|Clair
 158|Écouter
 159|ChatGPT, Claude, Gemini et Perplexity ont besoin de ta propre clé.
-160|{price} par mois : pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité. Les IA sont à part.
+160|{price} par mois : pas de limite de temps, pas de plafond de 20 messages par jour. Les IA sont à part.
 161|Pas encore de clé ? Commence avec les IA gratuites limitées.
 162|Longue
 163|Apparence
@@ -316,8 +316,8 @@
 321|Gemini Flash est gratuit parce que Google peut utiliser tes messages pour améliorer ses produits, et des personnes peuvent les y lire. Ne lui envoie rien de privé.
 322|Créons quelque chose ensemble
 323|Démarrage de CollabRater… {seconds} s
-324|Ton e-mail est confirmé. Si tu es adulte, paie une seule fois 50 cents par carte, puis reviens et touche à nouveau le bouton.
-325|Ce compte a été bloqué par une personne, une personne doit donc l’examiner.
+324|Ton e-mail est confirmé. Si tu es adulte, paie une seule fois 2 dollars américains par carte, puis reviens et touche à nouveau le bouton.
+325|Ce compte a été bloqué par une personne, une personne doit donc l’examiner. Payer 2 dollars ne le débloque pas.
 326|L’e-mail n’a pas pu être envoyé. Réessaie dans une minute.
 327|Les IA gratuites limitées ont atteint une limite fixée par les entreprises qui les gèrent. Réessaie plus tard ou utilise ta propre clé.
 328|Les IA gratuites limitées ne sont pas encore disponibles. Tu peux utiliser ta propre clé.
@@ -394,7 +394,7 @@
 646|Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
 647|Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}.
 648|Appel vidéo
-649|Jusqu’à 4 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien.
+649|Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien. À plus de 4 personnes, les images deviennent plus petites pour que chaque appareil suive.
 650|Envoie cette invitation aux autres. Elle est valable 12 heures.
 651|Colle l’invitation reçue
 652|Raccrocher
@@ -402,7 +402,7 @@
 654|Autre caméra
 655|Il n’y a encore personne d’autre.
 656|Connexion…
-657|Cet appel est complet. Pas plus de 4 personnes peuvent participer.
+657|Cet appel est complet. Pas plus de 8 personnes peuvent participer.
 658|Cette invitation n’est plus valable. Demandes-en une nouvelle.
 659|Les appareils n’arrivent pas à se joindre. Essaie une autre connexion Internet.
 660|CollabRater ne peut pas utiliser la caméra ou le micro. Autorise-les dans les réglages de ton appareil. Tu peux quand même voir et entendre les autres.

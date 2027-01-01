@@ -163,8 +163,9 @@ class Speech {
 
   bool get works => _tts != null || own != null;
 
-  /// These four can say when the user has finished. Linux has no speech recognition of its own.
-  bool get canTalk => talkForTests || (!Platform.isLinux && works);
+  /// True where the app itself can hear the user. Only Linux needs to know, because it has no speech recognition of its own.
+  bool Function() hearsHere = () => false;
+  bool get canTalk => talkForTests || (Platform.isLinux ? hearsHere() : works);
   bool talkForTests = false;
   List<String> get voiceNames => [for (final v in _voices) v['name']!];
 

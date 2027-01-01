@@ -8,6 +8,26 @@ import 'signaling.dart';
 
 typedef MakeConnection = Future<RTCPeerConnection> Function(Map<String, dynamic> settings);
 
+/// How large the picture is that goes to each of the others. A device sends its own picture once for every other person,
+/// so with more people each one gets a smaller one. The sound stays as it is.
+class PictureSize {
+  const PictureSize(this.height, this.framesPerSecond, this.bitsPerSecond);
+  final int height, framesPerSecond, bitsPerSecond;
+
+  /// As large as the camera and the line allow.
+  static const full = PictureSize(0, 30, 4000000);
+
+  /// With eight people that is seven times 250,000 bits a second, less than 2 million, which a usual mobile line can send.
+  static PictureSize forOthers(int others) => others <= 3
+      ? full
+      : others <= 5
+      ? const PictureSize(360, 20, 450000)
+      : const PictureSize(270, 15, 250000);
+
+  /// By how much a camera of this height is made smaller. The engine can't make a picture larger.
+  double scaleFrom(int camera) => height == 0 || camera <= height ? 1 : camera / height;
+}
+
 class _Link {
   _Link(this.id, this.pc, {required this.iCalled});
   final String id;
@@ -15,6 +35,9 @@ class _Link {
   final bool iCalled;
   bool described = false, failed = false, gone = false;
   String? theirs;
+
+  /// The size my picture has on this connection. Null as long as nothing was changed.
+  PictureSize? size;
   final early = <RTCIceCandidate>[];
 }
 
@@ -92,6 +115,8 @@ class Links implements SdpIceNegotiator {
     pc.onConnectionState = (s) {
       if (link.gone) return;
       link.failed = s == RTCPeerConnectionState.RTCPeerConnectionStateFailed;
+      // Some engines only know their settings once the connection stands.
+      if (s == RTCPeerConnectionState.RTCPeerConnectionStateConnected) unawaited(_inOrder(_fit));
       _states.add((id, s));
     };
     final own = mine?.getTracks() ?? const <MediaStreamTrack>[];
@@ -106,6 +131,43 @@ class Links implements SdpIceNegotiator {
       }
     }
     return link;
+  }
+
+  /// The shorter side of what my camera gives, as far as the engine says it.
+  int get _camera {
+    try {
+      final s = mine!.getVideoTracks().first.getSettings();
+      final sides = [for (final n in [s['width'], s['height']]) if (n is num && n > 0) n.toInt()]..sort();
+      if (sides.isNotEmpty) return sides.first;
+    } on Object {
+      // Not every engine tells.
+    }
+    return 720;
+  }
+
+  /// Gives my picture the size that suits the number of people, on every connection. Called whenever somebody comes or goes.
+  Future<void> _fit() async {
+    if (_closed || (mine?.getVideoTracks().isEmpty ?? true)) return;
+    final size = PictureSize.forOthers(_links.length);
+    for (final link in _links.values.toList()) {
+      if (link.gone || link.size == size || (link.size == null && size == PictureSize.full)) continue;
+      try {
+        for (final sender in await link.pc.getSenders()) {
+          if (sender.track?.kind != 'video') continue;
+          final p = sender.parameters, parts = p.encodings;
+          if (parts == null || parts.isEmpty) continue;
+          for (final e in parts) {
+            e
+              ..maxBitrate = size.bitsPerSecond
+              ..maxFramerate = size.framesPerSecond
+              ..scaleResolutionDownBy = size.scaleFrom(_camera);
+          }
+          if (await sender.setParameters(p)) link.size = size;
+        }
+      } on Object {
+        // The engine makes the picture smaller by itself when the line can't keep up. The call goes on.
+      }
+    }
   }
 
   /// With [comesBack] the person stays in the call and only the connection is made new.
@@ -154,6 +216,7 @@ class Links implements SdpIceNegotiator {
       final link = await _link(id, iCalled: true);
       await _describe(link, await link.pc.createOffer());
     }
+    await _fit();
   });
 
   @override
@@ -169,6 +232,7 @@ class Links implements SdpIceNegotiator {
     final link = known != null && !again ? known : await _link(id, iCalled: false);
     await _heard(link, offer);
     await _describe(link, await link.pc.createAnswer());
+    await _fit();
   });
 
   @override
@@ -176,6 +240,7 @@ class Links implements SdpIceNegotiator {
     final link = _links[answer.fromPeerId];
     if (link == null || !link.iCalled) return;
     await _heard(link, answer);
+    await _fit();
   });
 
   @override
@@ -206,7 +271,10 @@ class Links implements SdpIceNegotiator {
   });
 
   @override
-  Future<void> peerLeft(String peerId) => _inOrder(() => _drop(peerId));
+  Future<void> peerLeft(String peerId) => _inOrder(() async {
+    await _drop(peerId);
+    await _fit();
+  });
 
   @override
   Future<void> close() => _inOrder(() async {

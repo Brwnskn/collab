@@ -6,7 +6,7 @@ Trebuie să ai 18 ani sau mai mult, oriunde ai locui. Îți confirmi vârsta la 
 ## Ce nu este permis
 Nu ai voie să folosești CollabRater ca să ameninți pe cineva sau ca să plănuiești ori să faci rău. Nu ai voie să-l folosești pentru conținut sexual care implică pe cineva sub 18 ani, pentru fraudă, pentru a pătrunde ilegal undeva sau pentru a perturba serviciul. Ficțiunea sumbră sau violentă este permisă, dar nu și instrucțiuni reale pentru a răni oameni. Putem bloca un cont care încalcă aceste reguli sau care pare să aparțină cuiva sub 18 ani. Aplicația arată cum poți cere o reanalizare.
 ## Abonamente și preț
-Abonamentul gratuit arată reclame și oferă 10 ore de timp activ pe săptămână. Timpul nefolosit nu se reportează, iar orele o iau de la capăt luni. Abonamentul plătit nu are reclame și nici limită săptămânală de timp. Prețul întreg apare înainte să plătești. Se reînnoiește în fiecare lună până renunți la el.
+Abonamentul gratuit oferă 10 ore de timp activ pe săptămână. Timpul nefolosit nu se reportează, iar orele o iau de la capăt luni. Abonamentul plătit nu are limită săptămânală de timp. Prețul întreg apare înainte să plătești. Se reînnoiește în fiecare lună până renunți la el.
 ## Propriile tale chei și cât costă IA-urile
 Cheile vin de la companiile de IA, nu de la noi. Cheia ta este o înțelegere între tine și acea companie. Tu alegi companiile de IA și le plătești direct, după prețurile și regulile lor. CollabRater nu vinde IA, nu stabilește acele prețuri și nici nu urmărește sau plătește acele costuri. Prețurile se pot schimba oricând.
 ## Echipe de boți
@@ -47,7 +47,7 @@ Fiecare companie de IA folosită de tine primește ce îi trimiți IA-ului ei ș
 ## Siguranță
 Mesajele sunt verificate pentru amenințări, vătămarea copiilor, pericol de moarte și semne că utilizatorul are sub 18 ani. Când există un pericol grav, se poate păstra o notă despre felul pericolului, o persoană o poate analiza, iar autoritățile pot fi anunțate acolo unde legea o cere sau o permite. Dacă aflăm de materiale sexuale care implică persoane sub 18 ani, le raportăm autorităților. În Statele Unite facem asta prin CyberTipline a organizației National Center for Missing & Exploited Children.
 ## Voce
-Dacă vorbești în loc să scrii, vocea ta este transformată în text. Pe Android, CollabRater face asta singur pe dispozitivul tău, iar sunetul nu îl părăsește niciodată. Pe alte dispozitive o face serviciul producătorului, cum ar fi Microsoft sau Apple, și poate trimite sunetul acelei companii. Când CollabRater citește răspunsuri cu vocea lui, sunetul este creat pe dispozitivul tău. Nu îți înregistrăm și nu îți păstrăm niciodată vocea.
+Dacă vorbești în loc să scrii, vocea ta este transformată în text. Pe Android și Linux, CollabRater face asta singur pe dispozitivul tău, iar sunetul nu îl părăsește niciodată. Pe alte dispozitive o face serviciul producătorului, cum ar fi Microsoft sau Apple, și poate trimite sunetul acelei companii. Când CollabRater citește răspunsuri cu vocea lui, sunetul este creat pe dispozitivul tău. Nu îți înregistrăm și nu îți păstrăm niciodată vocea.
 ## Apeluri video
 Un apel video are loc în serviciul ales de tine, cum ar fi Google Meet, Microsoft Teams sau Zoom. Acea companie primește apelul și își urmează propria politică de confidențialitate. Apelul nu trece niciodată prin B².
 ## Citește e-mailurile mele

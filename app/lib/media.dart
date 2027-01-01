@@ -494,7 +494,9 @@ class _OwnCallToolState extends State<OwnCallTool> {
           for (final o in others.entries) KeyedSubtree(key: ValueKey(o.key), child: tile(o.value)),
           KeyedSubtree(key: const ValueKey('own'), child: tile(c.mine, own: true)),
         ];
-        final width = room.maxWidth >= 480 && all.length > 1 ? (room.maxWidth - 12) / 2 : room.maxWidth;
+        // Two beside each other where there is room, or where one under the other would get too long. Three on a large screen.
+        final beside = all.length > 4 && room.maxWidth >= 900 ? 3 : all.length > 4 || (room.maxWidth >= 480 && all.length > 1) ? 2 : 1;
+        final width = ((room.maxWidth - 12 * (beside - 1)) / beside).floorToDouble();
         return Wrap(spacing: 12, runSpacing: 12, children: [for (final a in all) SizedBox(key: a.key, width: width, child: a)]);
       }),
       Wrap(spacing: 12, runSpacing: 12, alignment: WrapAlignment.center, children: [

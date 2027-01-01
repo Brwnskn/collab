@@ -21,7 +21,7 @@ Tiktibx affarijiet privati. B’ċavetta b’xejn, il-kumpanija tista’ tuża d
 5. Agħmel kopja ta’ riżerva, imbagħad ġibha lura.
 6. Dawwar it-telefon fuq in-naħa, u pprova d-dehra skura u test akbar.
 7. Aqra l-menus, l-għajnuna u t-termini bil-lingwa tiegħek. Ikteb kull kelma li hi ħażina, stramba jew għadha bl-Ingliż.
-It-taħdit bil-vuċi mal-IA jaħdem kullimkien ħlief fuq Linux. Il-mixer u l-edituri tal-ħoss u tal-vidjo għalissa jaħdmu fuq Android biss.
+It-taħdit bil-vuċi mal-IA jaħdem kullimkien. Il-mixer u l-edituri tal-ħoss u tal-vidjo għalissa jaħdmu fuq Android biss.
 ## Kif tirrapporta problema
 Ibgħat messaġġ lil Carl bl-istess mod kif irċivejt din il-kopja, wieħed għal kull problema. L-app ma tirrapporta xejn waħedha. Għidlu:
 1. X’għamilt u x’ġara.
@@ -179,7 +179,7 @@ GIF, fl-istess menu, isib stampi jiċċaqilqu li diġà użajt, jew waħda fuq l
 Gemini biss, biċ-ċavetta tiegħek stess, tista’ tara vidjow. Kull IA oħra tgħidlek li ma tistax taqra l-fajl. Il-vidjow imur dritt mill-apparat tiegħek għand il-kumpanija tal-IA, qatt minn għandna.
 ## Tkellem minflok tikteb
 Agħfas il-mikrofonu fil-kaxxa tal-messaġġ u tkellem. Meta tieqaf, kliemek ikun fil-kaxxa. Ma jintbagħat xejn sakemm tagħfas Ibgħat. Biex tispiċċa qabel, erġa’ agħfas il-mikrofonu.
-Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
+Fuq Android u Linux, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss.
 ## Isma’ r-risposti
 Agħfas Isma’ taħt risposta. Biex tisma’ kollox, agħfas il-buttuna tal-kontrolli ħdejn Pjan komuni, imbagħad Isma’ ċ-chat kollha. Kull IA għandha leħinha meta l-apparat tiegħek ikollu biżżejjed vuċijiet. Tista’ tagħżel il-vuċijiet u l-ħeffa tal-qari fis-Settings. Agħfas Waqqaf il-vuċijiet biex jieqfu.
 ## Fittex fuq il-web
@@ -319,7 +319,7 @@ Il-mikser għandu 3, 5, 7, 11, 17 jew 19-il kanal. Iftaħ ħoss fuq kanal, imbag
 ## Qassar ħoss jew vidjow
 Fl-editur tal-ħoss tista’ taqta’ ż-żewġt itruf ta’ ħoss, tibdel kemm ikun għoli, u żżid bidu u tmiem gradwali. Fl-editur tal-vidjow tista’ taqta’ ż-żewġt itruf ta’ vidjow u tneħħilu l-ħoss. Il-qatgħa tista’ tibda mument qabel ma għażilt, għax vidjow jista’ jibda biss fuq stampa sħiħa. Il-fajls tiegħek stess qatt ma jinbidlu. It-tnejn jaħdmu fuq telefowns u tablets Android.
 ## Sejħa bil-vidjow: CollabRater
-Sa 4 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha.
+Sa 8 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit-triq. CollabRater ma jistax jara jew jisma’ s-sejħa u ma jżomm xejn minnha. B’aktar minn 4 persuni l-istampi jiċkienu, biex kull apparat ilaħħaq.
 1. Iftaħ il-menu u agħfas Għodod.
 2. Agħfas Sejħa bil-vidjow, imbagħad Ibda sejħa ġdida.
 3. Agħfas Ikkopja u ibgħat l-istedina lill-oħrajn.
@@ -351,13 +351,13 @@ Biex tingħaqad ma’ sejħa ta’ ħaddieħor, ikkopja l-link mill-istedina. Fi
 4. F’Zoom, ikkopja l-link tal-istedina u ibgħatu lill-oħrajn.
 Biex tingħaqad ma’ sejħa ta’ ħaddieħor, ikkopja l-link mill-istedina. Fih zoom.us. Waħħlu f’CollabRater u agħfas Ingħaqad mas-sejħa.
 ## Tkellem bil-vuċi mal-IA tiegħek
-Dan jaħdem fuq Android, iPhone, iPad, Mac u Windows. Ma jaħdimx fuq Linux.
+Dan jaħdem fuq Android, iPhone, iPad, Mac, Windows u Linux.
 1. Agħfas Tkellem, taħt il-kaxxa tal-messaġġ.
 2. Għid x’tixtieq. Meta tieqaf titkellem, jintbagħat.
 3. L-IA jirrispondu bil-vuċi, kull waħda b’leħinha. Imbagħad jerġa’ jmiss lilek.
 Fuq Android tista’ wkoll tinterrompi: ibda tkellem, u l-IA tieqaf u tisma’. Għalhekk il-mikrofonu jibqa’ mixgħul sakemm ittemm it-taħdita. Fuq kull apparat tista’ tagħfas il-mikrofonu waqt li IA tkun qed titkellem. Tieqaf, u jmiss lilek.
 Jekk l-ebda AI ma tista’ tirrispondi, waħda minnhom tgħid għaliex, u mbagħad jerġa’ jmiss lilek.
-Wara waqfa qasira jmiss lill-IA. “Mument wieħed” ifisser li semgħuk u li r-risposta ġejja. Jekk ridt tgħid iktar, agħfas il-mikrofonu. Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss. L-ewwel darba, l-app minn Google Play tniżżel waħedha l-vuċi għal-lingwa tiegħek. L-aħjar bil-Wi-Fi. Kull kopja oħra tistaqsik l-ewwel u tgħidlek kemm hi kbira. Fl-ewwel paġna tagħżel il-lingwa tiegħek, u fis-Settings tista’ tagħżel oħra meta trid.
+Wara waqfa qasira jmiss lill-IA. “Mument wieħed” ifisser li semgħuk u li r-risposta ġejja. Jekk ridt tgħid iktar, agħfas il-mikrofonu. Biex tispiċċa, agħfas Temm il-konversazzjoni, jew tgħid xejn meta jmiss lilek. Kull kelma tinkiteb ukoll fiċ-chat. Fuq Android u Linux, CollabRater jisma’ waħdu, fuq it-tagħmir tiegħek, fit-33 lingwa kollha. Għal dan ma jeħtieġ la ċavetta u lanqas internet, u l-ħoss qatt ma joħroġ mit-tagħmir. L-aktar li jiżbalja huwa bl-Irlandiż u bil-Malti. Fuq apparat ieħor, dan jagħmlu s-servizz tal-vuċi ta’ Windows jew ta’ Apple. Qatt ma nżommu l-ħoss. L-ewwel darba, l-app minn Google Play tniżżel waħedha l-vuċi għal-lingwa tiegħek. L-aħjar bil-Wi-Fi. Kull kopja oħra tistaqsik l-ewwel u tgħidlek kemm hi kbira. Fl-ewwel paġna tagħżel il-lingwa tiegħek, u fis-Settings tista’ tagħżel oħra meta trid.
 ## Qabbad Google Drive, Google Docs, Google Calendar, OneDrive u GitHub
 Agħfas il-plus ħdejn il-kaxxa tal-messaġġ, imbagħad Konnessjonijiet. Qegħdin ukoll fil-menu, taħt Għodod. Agħfas fuq wieħed, imbagħad Iftaħ. Jinfetaħ fil-kont tiegħek stess. CollabRater qatt ma jidħol fih.
 Biex tħalli lill-IA tiegħek jaqraw dokument ta’ Google, spreadsheet ta’ Google jew fajl fuq GitHub:
@@ -392,13 +392,13 @@ Biex tmexxi chat, agħfas it-tliet tikek ħdejha, imbagħad Mexxi għal proġett
 
 # Pjanijiet u limiti
 ## X’jagħtik il-pjan b’xejn
-Tieħu 10 sigħat ta’ ħin attiv fil-ġimgħa, biċ-ċwievet tiegħek stess. Il-ħin jgħodd ukoll waqt li tim ta’ bots ikun qed jaħdem għalik. Użah kollu f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċa, iċ-chat tieqaf sat-Tnejn. Il-messaġġi u l-ħin li fadallek jidhru f’kaxxa waħda, kull wieħed fil-linja tiegħu. It-tnejn jonqsu hekk kif tużahom. Tista’ tara wkoll ir-reklami.
+Tieħu 10 sigħat ta’ ħin attiv fil-ġimgħa, biċ-ċwievet tiegħek stess. Il-ħin jgħodd ukoll waqt li tim ta’ bots ikun qed jaħdem għalik. Użah kollu f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċa, iċ-chat tieqaf sat-Tnejn. Il-messaġġi u l-ħin li fadallek jidhru f’kaxxa waħda, kull wieħed fil-linja tiegħu. It-tnejn jonqsu hekk kif tużahom.
 ## Meta jispiċċawlek il-messaġġi jew il-ħin
 Il-kaxxa taħt il-kaxxa tal-messaġġ twissik meta jibqa’ ħames messaġġi jew inqas, u meta tibqa’ siegħa jew inqas. Meta wieħed minnhom jispiċċa, il-kaxxa tgħid liema. Il-messaġġi jerġgħu jibdew l-għada, u l-ħin jerġa’ jibda t-Tnejn. Dawk l-20 messaġġ jgħoddu biss għall-IA limitati b’xejn. Il-pjan imħallas m’għandu l-ebda wieħed minn dawn il-limiti.
 ## Kif jingħadd il-ħin attiv
 Il-ħin jgħodd waqt li tkun qed tiċċettja, darba għal kulħadd. Siegħa bi tletin bot xorta hija siegħa waħda. Jieqaf għal ftit meta ma jiġri xejn għal 10 minuti. Dejjem tista’ taqra ċ-chats u l-pjanijiet qodma, anke meta s-sigħat ikunu spiċċaw.
 ## X’jagħtik il-pjan imħallas
-Il-pjan imħallas m’għandux limitu ta’ ħin, m’għandux il-limitu ta’ 20 messaġġ kuljum, m’għandux reklami, u għandu post għal kemm trid IA fuq il-mejda minflok tlieta. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
+Il-pjan imħallas m’għandux limitu ta’ ħin, m’għandux il-limitu ta’ 20 messaġġ kuljum, u għandu post għal kemm trid IA fuq il-mejda minflok tlieta. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 
@@ -430,7 +430,7 @@ Kull risposta miktuba tiġi ċċekkjata wkoll qabel taraha jew tismagħha, għal
 ## Irrapporta kont
 Jekk taħseb li kont huwa ta’ xi ħadd taħt it-18-il sena, iftaħ is-Settings u agħfas Irrapporta kont. Persuna tirrevedi kull rapport.
 ## Jekk il-kont tiegħek ikun imblukkat
-Kont jista’ jiġi mblukkat jekk jidher li huwa ta’ xi ħadd taħt it-18-il sena. Jekk għandek 18-il sena jew aktar, agħfas Neħħi l-imblukkar mill-kont tiegħi, ikkonferma bl-email, u ħallas darba 50 ċenteżmu Amerikan b’karta. Jekk il-kont ġie mblukkat minn persuna, persuna trid terġa’ tirrevedih.
+Kont jista’ jiġi mblukkat jekk jidher li huwa ta’ xi ħadd taħt it-18-il sena. Jekk għandek 18-il sena jew aktar, agħfas Neħħi l-imblukkar mill-kont tiegħi, ikkonferma bl-email, u ħallas darba żewġ dollari Amerikani b’karta. Jekk il-kont ġie mblukkat minn persuna, persuna trid terġa’ tirrevedih. Il-ħlas ta’ żewġ dollari ma jiftħux.
 
 # Settings
 ## Agħmlu tiegħek
@@ -484,7 +484,7 @@ Iċ-chats jibqgħu fuq l-apparat li saru fuqu, u ċ-chats temporanji qatt ma jin
 ## CollabRater huwa IA?
 Le. CollabRater huwa l-post fejn IA ta’ kumpaniji differenti jaħdmu flimkien. Dawk il-kumpaniji jagħmlu u jmexxu l-IA.
 ## Huwa b’xejn?
-Hemm pjan b’xejn, b’limiti u reklami. Il-pjan imħallas ineħħi l-limitu ta’ ħin, il-limitu ta’ messaġġi kuljum u r-reklami.
+Hemm pjan b’xejn, b’limiti. Il-pjan imħallas ineħħi l-limitu ta’ ħin u l-limitu ta’ messaġġi kuljum.
 ## Għandi bżonn karta tal-kreditu biex nibda?
 Le. Tidħol bl-email tiegħek u tikkonferma li għandek 18-il sena jew aktar. Mezz ta’ ħlas għandek bżonnu biss jekk tagħżel il-pjan imħallas. Il-kumpaniji tal-IA jistgħu jitolbu karta tagħhom għal ċwievet imħallsa.
 ## Għaliex nuża aktar minn IA waħda?
@@ -520,7 +520,5 @@ CollabRater ma jiftaħx links għal siti magħrufa għall-adulti. L-ebda lista m
 L-app tiġi fi 33 lingwa: l-24 lingwa uffiċjali kollha tal-Unjoni Ewropea, flimkien mal-Għarbi, il-Bengali, iċ-Ċiniż Simplifikat, iċ-Ċiniż Tradizzjonali, il-Ġappuniż, il-Ħindi, ir-Russu, it-Tork u l-Ukren. Biex tibdel il-lingwa, iftaħ il-menu, agħfas Aktar, imbagħad Settings, imbagħad Lingwa. Għar-risposti tal-IA tista’ tagħżel minn ħafna aktar lingwi.
 ## Kif nikkanċella?
 Fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar.
-## Kif neħħi r-reklami?
-Il-pjan imħallas m’għandux reklami.
 ## Kif naġġorna l-app?
 Iftaħ il-ħanut tal-apps tiegħek, sib CollabRater u agħżel Aġġorna. Iċ-chats tiegħek jibqgħu.

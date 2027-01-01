@@ -21,7 +21,7 @@ No escribas nada privado. Con una clave gratis, la empresa puede usar lo que esc
 5. Haz una copia de seguridad y luego restáurala.
 6. Pon el teléfono de lado y prueba el modo oscuro y el texto más grande.
 7. Lee los menús, la ayuda y las condiciones en tu idioma. Anota cada palabra incorrecta, rara o que siga en inglés.
-La conversación por voz con las IA funciona en todas partes menos en Linux. El mezclador y los editores de sonido y de vídeo funcionan por ahora solo en Android.
+La conversación por voz con las IA funciona en todas partes. El mezclador y los editores de sonido y de vídeo funcionan por ahora solo en Android.
 ## Cómo avisar de un problema
 Envía un mensaje a Carl por el mismo medio por el que recibiste esta copia, uno por cada problema. La app no avisa de nada por sí sola. Dile:
 1. Qué hiciste y qué pasó.
@@ -179,7 +179,7 @@ GIF, en el mismo menú, encuentra imágenes en movimiento que ya has usado o una
 Solo Gemini con tu propia clave puede ver un vídeo. Cualquier otra IA te dice que no puede leer el archivo. El vídeo va directamente de tu dispositivo a la empresa de IA, nunca a través de nosotros.
 ## Hablar en lugar de escribir
 Toca el micrófono del cuadro de mensaje y habla. Cuando paras, tus palabras están en el cuadro. No se envía nada hasta que tocas Enviar. Para terminar antes, toca otra vez el micrófono.
-En Android, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
+En Android y Linux, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido.
 ## Escuchar las respuestas
 Toca Escuchar debajo de una respuesta. Para oírlo todo, toca el botón de controles junto a Plan común y luego Escuchar todo el chat. Cada IA tiene su propia voz si tu dispositivo tiene suficientes voces. Puedes elegir las voces y la velocidad de lectura en Ajustes. Toca Detener las voces para parar.
 Android: Las respuestas se leen en este dispositivo con una voz creada por ordenador.
@@ -320,7 +320,7 @@ La mesa de mezclas tiene 3, 5, 7, 11, 17 o 19 canales. Abre un sonido en un cana
 ## Recortar un sonido o un vídeo
 En el editor de audio puedes recortar los dos extremos de un sonido, cambiar su volumen y hacer que entre y salga poco a poco. En el editor de vídeo puedes recortar los dos extremos de un vídeo y quitarle el sonido. Un corte puede empezar un instante antes de lo que elegiste, porque un vídeo solo puede empezar en una imagen completa. Tus propios archivos nunca cambian. Los dos funcionan en teléfonos y tabletas Android.
 ## Videollamada: CollabRater
-Hasta 4 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella.
+Hasta 8 personas se ven y se oyen. La imagen y el sonido van cifrados por el camino. CollabRater no puede ver ni oír la llamada y no guarda nada de ella. Con más de 4 personas, las imágenes se hacen más pequeñas para que todos los dispositivos aguanten.
 1. Abre el menú y toca Herramientas.
 2. Toca Videollamada y después Iniciar una llamada nueva.
 3. Toca Copiar y envía la invitación a los demás.
@@ -352,13 +352,13 @@ Para unirte a la llamada de otra persona, copia el enlace de la invitación. Con
 4. En Zoom, copia el enlace de invitación y envíalo a los demás.
 Para unirte a la llamada de otra persona, copia el enlace de la invitación. Contiene zoom.us. Pégalo en CollabRater y toca Unirse a la llamada.
 ## Hablar con tus IA
-Funciona en Android, iPhone, iPad, Mac y Windows. No funciona en Linux.
+Funciona en Android, iPhone, iPad, Mac, Windows y Linux.
 1. Toca Hablar, debajo del cuadro de mensaje.
 2. Di lo que quieras. Cuando dejas de hablar, se envía.
 3. Las IA responden en voz alta, cada una con su propia voz. Después te toca a ti otra vez.
 En Android también puedes interrumpir: empieza a hablar y la IA se calla y escucha. Para eso, el micrófono sigue encendido hasta que termines la charla. En cualquier dispositivo puedes tocar el micrófono mientras habla una IA. Se calla y es tu turno.
 Si ninguna IA puede responder, una de ellas dice por qué y luego vuelve a ser tu turno.
-Después de una breve pausa, les toca a las IA. Un «Mmm» o «Un momento» significa que te han oído y que la respuesta está en camino. Si querías decir más, toca el micrófono. Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido. La primera vez, la app de Google Play descarga por sí misma la voz de tu idioma. Funciona mejor con wifi. Las demás copias te preguntan antes y te dicen cuánto ocupa. En la primera página eliges tu idioma, y en Ajustes puedes elegir otro cuando quieras.
+Después de una breve pausa, les toca a las IA. Un «Mmm» o «Un momento» significa que te han oído y que la respuesta está en camino. Si querías decir más, toca el micrófono. Para acabar, toca Terminar de hablar o no digas nada cuando sea tu turno. Cada palabra queda también escrita en el chat. En Android y Linux, CollabRater escucha por sí mismo, en tu dispositivo, en los 33 idiomas. Para eso no necesita clave ni internet, y el sonido nunca sale del dispositivo. Donde más se equivoca es en irlandés y maltés. En otros dispositivos lo hace el servicio de voz de Windows o de Apple. Nunca guardamos el sonido. La primera vez, la app de Google Play descarga por sí misma la voz de tu idioma. Funciona mejor con wifi. Las demás copias te preguntan antes y te dicen cuánto ocupa. En la primera página eliges tu idioma, y en Ajustes puedes elegir otro cuando quieras.
 ## Conectar Google Drive, Google Docs, Google Calendar, OneDrive y GitHub
 Toca el más junto al cuadro de mensaje y luego Conexiones. También están en el menú, en Herramientas. Toca una y luego Abrir. Se abre en tu propia cuenta. CollabRater nunca inicia sesión en ella.
 Para que tus IA lean un documento de Google Docs, una hoja de Google o un archivo de GitHub:
@@ -393,13 +393,13 @@ Para mover un chat, toca los tres puntos de al lado y luego Mover a un proyecto.
 
 # Planes y límites
 ## Qué te da el plan gratis
-Tienes 10 horas de tiempo activo a la semana, con tus propias claves. El tiempo también cuenta mientras un equipo de bots trabaja para ti. Úsalas todas seguidas, o alrededor de 1 hora y 26 minutos al día. Cuando se acaban, el chat se detiene hasta el lunes. Los mensajes y el tiempo que te quedan aparecen en un recuadro, cada uno en su línea. Los dos van bajando a medida que los usas. También puede aparecer publicidad.
+Tienes 10 horas de tiempo activo a la semana, con tus propias claves. El tiempo también cuenta mientras un equipo de bots trabaja para ti. Úsalas todas seguidas, o alrededor de 1 hora y 26 minutos al día. Cuando se acaban, el chat se detiene hasta el lunes. Los mensajes y el tiempo que te quedan aparecen en un recuadro, cada uno en su línea. Los dos van bajando a medida que los usas.
 ## Cuando se acaban los mensajes o el tiempo
 El recuadro debajo del cuadro de mensaje te avisa cuando quedan cinco mensajes o menos, y cuando queda una hora o menos. Cuando uno de los dos se agota, el recuadro dice cuál. Los mensajes empiezan de nuevo al día siguiente y el tiempo empieza de nuevo el lunes. Los 20 mensajes cuentan solo para las IA gratis limitadas. El plan de pago no tiene ninguno de los dos límites.
 ## Cómo se cuenta el tiempo activo
 El tiempo cuenta mientras chateas, una sola vez para todo. Una hora con treinta bots sigue siendo una hora. Se pone en pausa cuando no pasa nada durante 10 minutos. Leer chats y planes antiguos siempre es posible, incluso cuando se acaban las horas.
 ## Qué te da el plan de pago
-El plan de pago no tiene límite de tiempo, ni tope de 20 mensajes al día, ni anuncios, y tiene sitio para tantas IA como quieras en la mesa en lugar de tres. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
+El plan de pago no tiene límite de tiempo, ni tope de 20 mensajes al día, y tiene sitio para tantas IA como quieras en la mesa en lugar de tres. Abre Ajustes y luego Planes para ver el precio. La tienda muestra el total exacto antes de que pagues. El precio cubre el servicio de CollabRater, no los modelos de IA. Las empresas de IA siguen fijando sus propios límites y cargos.
 ## Cancelar
 Cancela en la tienda donde pagaste. Conservas el plan de pago hasta que termine el mes. Eliminar tu cuenta de CollabRater no detiene los pagos de la tienda, así que cancela primero allí.
 
@@ -431,7 +431,7 @@ Llama al número de emergencias de tu zona. CollabRater no es un servicio de eme
 ## Denunciar una cuenta
 Si crees que una cuenta es de alguien menor de 18 años, abre Ajustes y toca Denunciar una cuenta. Una persona revisa cada denuncia.
 ## Si tu cuenta está bloqueada
-Una cuenta puede bloquearse si parece ser de alguien menor de 18 años. Si eres mayor de edad, toca Desbloquear mi cuenta, confirma por correo y paga un único cargo de 50 centavos de dólar con tarjeta. Si una persona bloqueó la cuenta, una persona tiene que volver a revisarla.
+Una cuenta puede bloquearse si parece ser de alguien menor de 18 años. Si eres mayor de edad, toca Desbloquear mi cuenta, confirma por correo y paga un único cargo de 2 dólares estadounidenses con tarjeta. Si una persona bloqueó la cuenta, una persona tiene que volver a revisarla. Pagar 2 dólares no la desbloquea.
 
 # Ajustes
 ## Hazlo a tu gusto
@@ -485,7 +485,7 @@ Los chats se quedan en el dispositivo donde los creaste, y los chats temporales 
 ## ¿CollabRater es una IA?
 No. CollabRater es el lugar donde trabajan juntas IA de distintas empresas. Esas empresas crean y gestionan las IA.
 ## ¿Es gratis?
-Hay un plan gratis con límites y anuncios. El plan de pago quita el límite de tiempo, el tope diario de mensajes y los anuncios.
+Hay un plan gratis con límites. El plan de pago quita el límite de tiempo y el tope diario de mensajes.
 ## ¿Necesito una tarjeta de crédito para empezar?
 No. Te registras con tu correo y confirmas que tienes 18 años o más. Solo necesitas una forma de pago si eliges el plan de pago. Puede que las empresas de IA pidan una tarjeta para sus claves de pago.
 ## ¿Por qué usar más de una IA?
@@ -521,7 +521,5 @@ CollabRater no abre enlaces a sitios para adultos conocidos. Ninguna lista conoc
 La app está en 33 idiomas: los 24 idiomas oficiales de la Unión Europea, además de árabe, bengalí, chino simplificado y tradicional, hindi, japonés, ruso, turco y ucraniano. Para cambiarlo, abre el menú, toca Más, luego Ajustes y luego Idioma. Para las respuestas de las IA puedes elegir entre muchos más.
 ## ¿Cómo cancelo?
 En la tienda donde pagaste. Conservas el plan de pago hasta que termine el mes.
-## ¿Cómo quito los anuncios?
-El plan de pago no tiene anuncios.
 ## ¿Cómo actualizo la app?
 Abre tu tienda de aplicaciones, busca CollabRater y elige Actualizar. Tus chats se quedan.

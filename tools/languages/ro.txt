@@ -35,8 +35,8 @@
 35|Unele detalii despre țara ta nu s-au potrivit. O persoană le va verifica.
 36|Contul tău
 37|Conectat ca {email}
-38|Abonament: gratuit. 10 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate, cu reclame.
-39|Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame.
+38|Abonament: gratuit. 10 ore pe săptămână și 20 de mesaje pe zi cu IA-urile integrate.
+39|Abonament: plătit. Fără limită de timp, fără plafonul de 20 de mesaje pe zi.
 40|Dispozitive conectate
 41|Acest dispozitiv
 42|Deconectează-te
@@ -75,7 +75,7 @@
 75|Alege o parolă de cel puțin 8 caractere. O parolă pierdută nu poate fi recuperată. Cheile tale de IA nu sunt în copie.
 76|Fișierele mari costă mai mult cu propria ta cheie.
 77|Acest cont este blocat
-78|CollabRater este pentru adulți de la 18 ani în sus, iar acest cont poate aparține cuiva mai tânăr. Dacă ești adult, confirmă prin e-mail și plătește o singură dată 50 de cenți cu cardul ca să îl deblochezi. Dacă ești în pericol, sună la numărul local de urgență.
+78|CollabRater este pentru adulți de la 18 ani în sus, iar acest cont poate aparține cuiva mai tânăr. Dacă ești adult, confirmă prin e-mail și plătește o singură dată 2 dolari americani cu cardul ca să îl deblochezi. Dacă ești în pericol, sună la numărul local de urgență.
 79|Deblochează contul meu
 80|Poți anula oricând în magazinul în care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii.
 81|Conversație
@@ -155,7 +155,7 @@
 157|Luminos
 158|Ascultă
 159|ChatGPT, Claude, Gemini și Perplexity au nevoie de propria ta cheie.
-160|{price} pe lună: fără limită de timp, fără plafonul de 20 de mesaje pe zi, fără reclame. IA-urile sunt separate.
+160|{price} pe lună: fără limită de timp, fără plafonul de 20 de mesaje pe zi. IA-urile sunt separate.
 161|Nu ai încă o cheie? Începe cu IA-urile gratuite limitate.
 162|Lung
 163|Aspect
@@ -316,8 +316,8 @@
 321|Gemini Flash este gratuit pentru că Google poate folosi mesajele tale ca să-și îmbunătățească produsele, iar oamenii de acolo le pot citi. Nu trimite nimic personal.
 322|Hai să creăm ceva împreună
 323|Pornește CollabRater… {seconds} s
-324|E-mailul tău este confirmat. Dacă ești adult, plătește o singură dată 50 de cenți cu cardul, apoi revino și atinge din nou butonul.
-325|Acest cont a fost blocat de o persoană, deci trebuie verificat de o persoană.
+324|E-mailul tău este confirmat. Dacă ești adult, plătește o singură dată 2 dolari americani cu cardul, apoi revino și atinge din nou butonul.
+325|Acest cont a fost blocat de o persoană, deci trebuie verificat de o persoană. Plata celor 2 dolari nu îl deblochează.
 326|E-mailul nu a putut fi trimis. Încearcă din nou peste un minut.
 327|IA-urile gratuite limitate au atins o limită stabilită de companiile care le administrează. Încearcă mai târziu sau folosește propria ta cheie.
 328|IA-urile gratuite limitate nu sunt încă disponibile. Poți folosi propria ta cheie.
@@ -622,7 +622,7 @@
 646|Răspunsurile sunt citite pe acest dispozitiv de o voce creată de calculator.
 647|Ultima convorbire, în secunde după ce te-ai oprit din vorbit. Cuvintele tale: {words}. Primul răspuns: {answer}. Primul sunet: {sound}.
 648|Apel video
-649|Până la 4 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe drum. CollabRater nu poate vedea sau auzi apelul și nu păstrează nimic din el.
+649|Până la 8 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe drum. CollabRater nu poate vedea sau auzi apelul și nu păstrează nimic din el. Când sunt mai mult de 4 persoane, imaginile devin mai mici, ca fiecare dispozitiv să facă față.
 650|Trimite această invitație celorlalți. Este valabilă 12 ore.
 651|Lipește invitația primită
 652|Închide apelul
@@ -630,7 +630,7 @@
 654|Altă cameră
 655|Încă nu mai e nimeni aici.
 656|Se conectează…
-657|Acest apel este plin. Nu pot intra mai mult de 4 persoane.
+657|Acest apel este plin. Nu pot intra mai mult de 8 persoane.
 658|Această invitație nu mai este valabilă. Cere una nouă.
 659|Dispozitivele nu se pot conecta între ele. Încearcă altă conexiune la internet.
 660|CollabRater nu poate folosi camera sau microfonul. Permite-le în setările dispozitivului tău. Pe ceilalți îi poți vedea și auzi oricum.

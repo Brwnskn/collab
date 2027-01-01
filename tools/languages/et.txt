@@ -35,8 +35,8 @@
 35|Mõned andmed sinu riigi kohta ei klappinud. Inimene vaatab need üle.
 36|Sinu konto
 37|Sisse logitud: {email}
-38|Pakett: tasuta. 10 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega, reklaamidega.
-39|Pakett: tasuline. Ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole.
+38|Pakett: tasuta. 10 tundi nädalas ja 20 sõnumit päevas sisseehitatud TI-dega.
+39|Pakett: tasuline. Ajapiirangut ega 20 sõnumi päevapiiri pole.
 40|Sisse logitud seadmed
 41|See seade
 42|Logi välja
@@ -75,7 +75,7 @@
 75|Vali vähemalt 8 märgiga parool. Kadunud parooli ei saa taastada. Sinu TI-võtmed ei ole varukoopias.
 76|Suured failid maksavad oma võtmega rohkem.
 77|See konto on blokeeritud
-78|CollabRater on mõeldud täiskasvanutele alates 18. eluaastast ja see konto võib kuuluda kellelegi nooremale. Kui oled täiskasvanu, kinnita see e-postiga ja maksa blokeeringu eemaldamiseks kaardiga ühekordselt 50 senti. Kui oled ohus, helista kohalikule hädaabinumbrile.
+78|CollabRater on mõeldud täiskasvanutele alates 18. eluaastast ja see konto võib kuuluda kellelegi nooremale. Kui oled täiskasvanu, kinnita see e-postiga ja maksa blokeeringu eemaldamiseks kaardiga ühekordselt 2 USA dollarit. Kui oled ohus, helista kohalikule hädaabinumbrile.
 79|Eemalda konto blokeering
 80|Saad igal ajal tühistada poes, kus maksid. Tasuline pakett kehtib kuu lõpuni.
 81|Vestlus
@@ -155,7 +155,7 @@
 157|Hele
 158|Kuula
 159|ChatGPT, Claude, Gemini ja Perplexity vajavad sinu enda võtit.
-160|{price} kuus: ajapiirangut, 20 sõnumi päevapiiri ega reklaame pole. TI-d on eraldi.
+160|{price} kuus: ajapiirangut ega 20 sõnumi päevapiiri pole. TI-d on eraldi.
 161|Võtit veel pole? Alusta piiratud tasuta TI-dega.
 162|Pikk
 163|Välimus
@@ -316,8 +316,8 @@
 321|Gemini Flash on tasuta, sest Google võib kasutada su sõnumeid oma toodete parandamiseks ja sealsed inimesed võivad neid lugeda. Ära saada midagi isiklikku.
 322|Loome koos midagi
 323|CollabRater käivitub… {seconds} s
-324|Sinu e-post on kinnitatud. Kui oled täiskasvanu, maksa kaardiga ühekordselt 50 senti, tule siis tagasi ja puuduta nuppu uuesti.
-325|Selle konto blokeeris inimene, seega peab selle üle vaatama inimene.
+324|Sinu e-post on kinnitatud. Kui oled täiskasvanu, maksa kaardiga ühekordselt 2 USA dollarit, tule siis tagasi ja puuduta nuppu uuesti.
+325|Selle konto blokeeris inimene, seega peab selle üle vaatama inimene. 2 dollari maksmine seda ei ava.
 326|Kirja ei õnnestunud saata. Proovi minuti pärast uuesti.
 327|Piiratud tasuta TI-d on jõudnud neid haldavate ettevõtete piirini. Proovi hiljem või kasuta oma võtit.
 328|Piiratud tasuta TI-d pole veel saadaval. Võid kasutada oma võtit.
@@ -622,7 +622,7 @@
 646|Vastused loeb selles seadmes ette arvutihääl.
 647|Viimane jutuajamine, sekundites pärast seda, kui lõpetasid rääkimise. Sinu sõnad: {words}. Esimene vastus: {answer}. Esimene heli: {sound}.
 648|Videokõne
-649|Kuni 4 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi.
+649|Kuni 8 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi. Kui inimesi on üle 4, muutuvad pildid väiksemaks, et iga seade jaksaks kaasas käia.
 650|Saada see kutse teistele. See kehtib 12 tundi.
 651|Kleebi saadud kutse
 652|Lõpeta kõne
@@ -630,7 +630,7 @@
 654|Teine kaamera
 655|Kedagi teist siin veel ei ole.
 656|Ühendamine…
-657|See kõne on täis. Liituda saab kuni 4 inimest.
+657|See kõne on täis. Liituda saab kuni 8 inimest.
 658|See kutse enam ei kehti. Palu uus.
 659|Seadmed ei saa omavahel ühendust. Proovi teist internetiühendust.
 660|CollabRater ei saa kaamerat või mikrofoni kasutada. Luba need oma seadme seadetes. Teisi näed ja kuuled ikkagi.

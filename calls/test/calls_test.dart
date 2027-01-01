@@ -35,12 +35,60 @@ class FakePc implements RTCPeerConnection {
   Future<void> close() async => log.add('closed');
   @override
   Future<void> dispose() async {}
+  final senders = <FakeSender>[];
+  @override
+  Future<RTCRtpSender> addTrack(MediaStreamTrack track, [MediaStream? stream]) async {
+    senders.add(FakeSender(track));
+    return senders.last;
+  }
+
+  @override
+  Future<List<RTCRtpSender>> getSenders() async => senders;
   @override
   Future<RTCRtpTransceiver> addTransceiver({MediaStreamTrack? track, RTCRtpMediaType? kind, RTCRtpTransceiverInit? init}) async {
     log.add('ready for ${kind == RTCRtpMediaType.RTCRtpMediaTypeAudio ? 'audio' : 'video'}');
     return _NoTransceiver();
   }
 
+  @override
+  dynamic noSuchMethod(Invocation i) => super.noSuchMethod(i);
+}
+
+class FakeSender implements RTCRtpSender {
+  FakeSender(this.track);
+  @override
+  final MediaStreamTrack track;
+  @override
+  final RTCRtpParameters parameters = RTCRtpParameters(encodings: [RTCRtpEncoding()]);
+  int changes = 0;
+  @override
+  Future<bool> setParameters(RTCRtpParameters p) async {
+    changes++;
+    return true;
+  }
+
+  @override
+  dynamic noSuchMethod(Invocation i) => super.noSuchMethod(i);
+}
+
+class FakeTrack implements MediaStreamTrack {
+  FakeTrack(this.kind);
+  @override
+  final String kind;
+  @override
+  Map<String, dynamic> getSettings() => {'width': 1920, 'height': 1080};
+  @override
+  dynamic noSuchMethod(Invocation i) => super.noSuchMethod(i);
+}
+
+class FakeStream implements MediaStream {
+  final sound = FakeTrack('audio'), picture = FakeTrack('video');
+  @override
+  List<MediaStreamTrack> getTracks() => [sound, picture];
+  @override
+  List<MediaStreamTrack> getAudioTracks() => [sound];
+  @override
+  List<MediaStreamTrack> getVideoTracks() => [picture];
   @override
   dynamic noSuchMethod(Invocation i) => super.noSuchMethod(i);
 }
@@ -139,6 +187,43 @@ void main() {
     pcs.first.onIceCandidate!(RTCIceCandidate('mine', '0', 0));
     await settle();
     expect(desk.got.last, {'kind': 'ice', 'candidate': 'mine', 'sdpMid': '0', 'sdpMLineIndex': 0, 'to': 'b'});
+  });
+
+  test('with more than four people my picture gets smaller, and large again when they leave', () async {
+    await call.hangUp();
+    call = Call.create(
+      mine: FakeStream(),
+      line: ServerLine(pause: (_) => const Duration(milliseconds: 10)),
+      make: (s) async {
+        pcs.add(FakePc(s));
+        return pcs.last;
+      },
+    );
+    await join();
+    await welcome(['b', 'c', 'd']);
+    expect(pcs.expand((p) => p.senders).map((s) => s.changes), everyElement(0), reason: 'four people stay as they were');
+    Iterable<(int?, int?, double?)> pictures() => [
+      for (final id in call.links.people)
+        for (final s in (call.links.connection(id)! as FakePc).senders)
+          if (s.track.kind == 'video') (s.parameters.encodings!.single.maxBitrate, s.parameters.encodings!.single.maxFramerate, s.parameters.encodings!.single.scaleResolutionDownBy),
+    ];
+    Future<void> come(String who) async {
+      desk.say({'kind': 'sdp', 'type': 'offer', 'sdp': 'o', 'from': who, 'to': 'me'});
+      await settle();
+    }
+
+    await come('e');
+    expect(pictures(), List.filled(4, (450000, 20, 3.0)));
+    await come('f');
+    await come('g');
+    await come('h');
+    expect(pictures(), List.filled(7, (250000, 15, 4.0)));
+    expect(pcs.expand((p) => p.senders).where((s) => s.track.kind == 'audio').map((s) => s.changes), everyElement(0), reason: 'the sound stays as it is');
+    for (final who in ['d', 'e', 'f', 'g']) {
+      desk.say({'kind': 'left', 'who': who});
+    }
+    await settle();
+    expect(pictures(), List.filled(3, (4000000, 30, 1.0)));
   });
 
   test('someone who comes in later is answered, and closed when they leave', () async {

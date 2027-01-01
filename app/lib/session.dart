@@ -46,6 +46,9 @@ class Session extends ChangeNotifier {
   /// True once a blocked person has confirmed their email.
   bool get emailConfirmed => _ticket != null;
 
+  /// True when a person blocked the account. Then only a person opens it again, and the app asks for no money.
+  bool blockedByPerson = false;
+
   Future<void> begin() async {
     step = Step.loading;
     error = null;
@@ -62,7 +65,9 @@ class Session extends ChangeNotifier {
       await store.write('device', _deviceId);
     }
     _token = await store.read('token');
-    if (await store.read('blocked') != null) {
+    final blocked = await store.read('blocked');
+    blockedByPerson = blocked == 'person';
+    if (blocked != null) {
       _go(Step.blocked);
       return;
     }
@@ -219,7 +224,8 @@ class Session extends ChangeNotifier {
         _birth = null;
         if (result.status == 'blocked') {
           _ticket = result.ticket;
-          await store.write('blocked', 'yes');
+          blockedByPerson = result.byPerson;
+          await store.write('blocked', blockedByPerson ? 'person' : 'yes');
           _go(Step.blocked);
           return;
         }
@@ -266,11 +272,13 @@ class Session extends ChangeNotifier {
         // Block on this device even if the message did not get through.
       }
     }
+    blockedByPerson = false;
     await store.write('blocked', 'yes');
     _go(Step.blocked);
   }
 
   /// First the email is confirmed by signing in, then the card charge is made and checked.
+  /// Where a person blocked the account, signing in again shows whether a person has opened it.
   Future<void> unblock() async {
     if (!practice && _ticket == null) {
       _birth = null;

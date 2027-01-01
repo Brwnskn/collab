@@ -35,8 +35,8 @@
 35|Alcuni dati sul tuo Paese non corrispondevano. Li controllerà una persona.
 36|Il tuo account
 37|Accesso come {email}
-38|Piano: gratuito. 10 ore a settimana e 20 messaggi al giorno con le IA integrate, con pubblicità.
-39|Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno, nessuna pubblicità.
+38|Piano: gratuito. 10 ore a settimana e 20 messaggi al giorno con le IA integrate.
+39|Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno.
 40|Dispositivi collegati
 41|Questo dispositivo
 42|Esci
@@ -75,7 +75,7 @@
 75|Scegli una password di almeno 8 caratteri. Una password persa non si può recuperare. Le tue chiavi IA non sono nel backup.
 76|I file grandi costano di più con la tua chiave.
 77|Questo account è bloccato
-78|CollabRater è per adulti dai 18 anni in su, e questo account potrebbe essere di qualcuno più giovane. Se sei adulto, conferma via email e paga una sola volta 50 centesimi con carta per sbloccarlo. Se sei in pericolo, chiama il numero di emergenza locale.
+78|CollabRater è per adulti dai 18 anni in su, e questo account potrebbe essere di qualcuno più giovane. Se sei adulto, conferma via email e paga una sola volta 2 dollari statunitensi con carta per sbloccarlo. Se sei in pericolo, chiama il numero di emergenza locale.
 79|Sblocca il mio account
 80|Puoi annullare in qualsiasi momento nello store con cui hai pagato. Il piano a pagamento resta fino a fine mese.
 81|Chat
@@ -155,7 +155,7 @@
 157|Chiaro
 158|Ascolta
 159|ChatGPT, Claude, Gemini e Perplexity richiedono la tua chiave.
-160|{price} al mese: nessun limite di tempo, nessun tetto di 20 messaggi al giorno, nessuna pubblicità. Le IA sono a parte.
+160|{price} al mese: nessun limite di tempo, nessun tetto di 20 messaggi al giorno. Le IA sono a parte.
 161|Non hai ancora una chiave? Inizia con le IA gratuite limitate.
 162|Lunga
 163|Aspetto
@@ -316,8 +316,8 @@
 321|Gemini Flash è gratis perché Google può usare i tuoi messaggi per migliorare i suoi prodotti, e lì qualcuno può leggerli. Non inviare nulla di privato.
 322|Creiamo qualcosa insieme
 323|Avvio di CollabRater… {seconds} s
-324|La tua email è confermata. Se sei adulto, paga una sola volta 50 centesimi con carta, poi torna qui e tocca di nuovo il pulsante.
-325|Questo account è stato bloccato da una persona, quindi deve esaminarlo una persona.
+324|La tua email è confermata. Se sei adulto, paga una sola volta 2 dollari statunitensi con carta, poi torna qui e tocca di nuovo il pulsante.
+325|Questo account è stato bloccato da una persona, quindi deve esaminarlo una persona. Pagare 2 dollari non lo sblocca.
 326|Non è stato possibile inviare l’email. Riprova tra un minuto.
 327|Le IA gratuite limitate hanno raggiunto un limite delle aziende che le gestiscono. Riprova più tardi o usa la tua chiave.
 328|Le IA gratuite limitate non sono ancora disponibili. Puoi usare la tua chiave.
@@ -626,7 +626,7 @@
 646|Le risposte vengono lette su questo dispositivo da una voce creata dal computer.
 647|Ultima conversazione, in secondi da quando hai smesso di parlare. Le tue parole: {words}. Prima risposta: {answer}. Primo suono: {sound}.
 648|Videochiamata
-649|Fino a 4 persone si vedono e si sentono. Immagine e suono sono cifrati lungo il percorso. CollabRater non può vedere né sentire la chiamata e non ne conserva nulla.
+649|Fino a 8 persone si vedono e si sentono. Immagine e suono sono cifrati lungo il percorso. CollabRater non può vedere né sentire la chiamata e non ne conserva nulla. Con più di 4 persone le immagini diventano più piccole, così ogni dispositivo riesce a stare al passo.
 650|Manda questo invito agli altri. Vale 12 ore.
 651|Incolla l’invito ricevuto
 652|Riaggancia
@@ -634,7 +634,7 @@
 654|Altra fotocamera
 655|Non c’è ancora nessun altro.
 656|Connessione…
-657|Questa chiamata è al completo. Non possono partecipare più di 4 persone.
+657|Questa chiamata è al completo. Non possono partecipare più di 8 persone.
 658|Questo invito non è più valido. Chiedine uno nuovo.
 659|I dispositivi non riescono a raggiungersi. Prova un’altra connessione a Internet.
 660|CollabRater non può usare la fotocamera o il microfono. Consentili nelle impostazioni del tuo dispositivo. Puoi comunque vedere e sentire gli altri.

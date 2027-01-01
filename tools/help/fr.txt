@@ -21,7 +21,7 @@ N’écris rien de privé. Avec une clé gratuite, l’entreprise peut utiliser 
 5. Fais une sauvegarde, puis restaure-la.
 6. Tourne ton téléphone sur le côté, et essaie le mode sombre et un texte plus grand.
 7. Lis les menus, l’aide et les conditions dans ta langue. Note chaque mot faux, étrange ou encore en anglais.
-La conversation vocale avec les IA marche partout sauf sur Linux. La table de mixage et les éditeurs de son et de vidéo marchent seulement sur Android pour l’instant.
+La conversation vocale avec les IA marche partout. La table de mixage et les éditeurs de son et de vidéo marchent seulement sur Android pour l’instant.
 ## Comment signaler un problème
 Envoie un message à Carl par le même moyen que celui par lequel tu as reçu cette copie, un message par problème. L’application ne signale rien d’elle-même. Dis-lui :
 1. Ce que tu as fait et ce qui s’est passé.
@@ -178,7 +178,7 @@ GIF, dans le même menu, trouve les images animées que tu as déjà utilisées,
 Seul Gemini, avec ta propre clé, peut regarder une vidéo. Toute autre IA te dit qu’elle ne peut pas lire le fichier. La vidéo va directement de ton appareil à l’entreprise d’IA, jamais par nous.
 ## Parler au lieu d’écrire
 Touche le micro dans la zone de message et parle. Quand tu t’arrêtes, tes mots sont dans la zone. Rien n’est envoyé tant que tu ne touches pas Envoyer. Pour finir plus tôt, touche encore le micro.
-Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
+Sur Android et Linux, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son.
 ## Écouter les réponses
 Touche Écouter sous une réponse. Pour tout écouter, touche le bouton des réglages de discussion à côté de Plan commun, puis Écouter toute la discussion. Chaque IA a sa propre voix si ton appareil en a assez. Tu choisis les voix et la vitesse de lecture dans Réglages. Touche Arrêter les voix pour arrêter.
 Android: Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
@@ -319,7 +319,7 @@ La table de mixage a 3, 5, 7, 11, 17 ou 19 canaux. Ouvre un son dans un canal, p
 ## Couper un son ou une vidéo
 Dans l’éditeur audio, tu peux couper les deux bouts d’un son, changer son volume et ajouter un fondu au début et à la fin. Dans l’éditeur vidéo, tu peux couper les deux bouts d’une vidéo et enlever le son. Une coupe peut commencer un instant plus tôt que prévu, car une vidéo ne peut démarrer que sur une image entière. Tes propres fichiers ne changent jamais. Les deux fonctionnent sur les téléphones et tablettes Android.
 ## Appel vidéo: CollabRater
-Jusqu’à 4 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien.
+Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien. À plus de 4 personnes, les images deviennent plus petites pour que chaque appareil suive.
 1. Ouvre le menu et touche Outils joints.
 2. Touche Appel vidéo, puis Lancer un nouvel appel.
 3. Touche Copier et envoie l’invitation aux autres.
@@ -351,13 +351,13 @@ Pour rejoindre l’appel de quelqu’un d’autre, copie le lien de l’invitati
 4. Dans Zoom, copie le lien d’invitation et envoie-le aux autres.
 Pour rejoindre l’appel de quelqu’un d’autre, copie le lien de l’invitation. Il contient zoom.us. Colle-le dans CollabRater et touche Rejoindre l’appel.
 ## Parler avec tes IA
-Cela marche sur Android, iPhone, iPad, Mac et Windows. Cela ne marche pas sur Linux.
+Cela marche sur Android, iPhone, iPad, Mac, Windows et Linux.
 1. Touche Conversation vocale, sous la zone de message.
 2. Dis ce que tu veux. Quand tu arrêtes de parler, c’est envoyé.
 3. Les IA répondent à voix haute, chacune avec sa propre voix. Puis c’est de nouveau à toi.
 Sur Android, tu peux aussi couper la parole : commence simplement à parler, et l’IA s’arrête et écoute. Pour cela, le micro reste allumé jusqu’à la fin de la conversation. Sur tous les appareils, tu peux toucher le micro pendant qu’une IA parle. Elle s’arrête, et c’est ton tour.
 Si aucune IA ne peut répondre, l’une d’elles dit pourquoi, puis c’est de nouveau à toi.
-Après une courte pause, c’est au tour des IA. Un « Hum » ou « Un instant » veut dire qu’elles t’ont entendu et que la réponse arrive. Si tu voulais en dire plus, touche le micro. Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son. La première fois, l’app de Google Play télécharge d’elle-même la voix de ta langue. C’est mieux en Wi-Fi. Les autres copies te demandent d’abord et indiquent sa taille. Sur la première page, tu choisis ta langue, et dans les réglages tu peux en choisir une autre à tout moment.
+Après une courte pause, c’est au tour des IA. Un « Hum » ou « Un instant » veut dire qu’elles t’ont entendu et que la réponse arrive. Si tu voulais en dire plus, touche le micro. Pour finir, touche Terminer la conversation, ou ne dis rien quand c’est ton tour. Chaque mot est aussi écrit dans la discussion. Sur Android et Linux, CollabRater écoute lui-même, sur ton appareil, dans les 33 langues. Il n’a besoin pour cela ni de clé ni d’internet, et le son ne quitte jamais l’appareil. C’est en irlandais et en maltais qu’il se trompe le plus. Sur les autres appareils, c’est le service vocal de Windows ou d’Apple qui le fait. Nous ne gardons jamais le son. La première fois, l’app de Google Play télécharge d’elle-même la voix de ta langue. C’est mieux en Wi-Fi. Les autres copies te demandent d’abord et indiquent sa taille. Sur la première page, tu choisis ta langue, et dans les réglages tu peux en choisir une autre à tout moment.
 ## Connecter Google Drive, Google Docs, Google Agenda, OneDrive et GitHub
 Touche le plus à côté de la zone de message, puis Connexions. Elles sont aussi dans le menu, sous Outils joints. Touche un service, puis Ouvrir. Il s’ouvre dans ton propre compte. CollabRater ne s’y connecte jamais.
 Pour que tes IA lisent un Google Doc, un Google Sheet ou un fichier sur GitHub :
@@ -392,13 +392,13 @@ Pour déplacer une discussion, touche les trois points à côté, puis Déplacer
 
 # Forfaits et limites
 ## Ce que donne le forfait gratuit
-Tu as 10 heures de temps actif par semaine, avec tes propres clés. Le temps compte aussi pendant qu’une équipe de bots travaille pour toi. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi. Les messages et le temps qui te restent s’affichent dans un même cadre, chacun sur sa ligne. Les deux diminuent quand tu les utilises. Des publicités peuvent aussi s’afficher.
+Tu as 10 heures de temps actif par semaine, avec tes propres clés. Le temps compte aussi pendant qu’une équipe de bots travaille pour toi. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi. Les messages et le temps qui te restent s’affichent dans un même cadre, chacun sur sa ligne. Les deux diminuent quand tu les utilises.
 ## Quand les messages ou le temps sont épuisés
 Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moins, et quand il reste une heure ou moins. Quand l’un des deux est épuisé, le cadre dit lequel. Les messages reviennent le lendemain, et le temps le lundi. Les 20 messages comptent seulement pour les IA gratuites limitées. Le forfait payant n’a aucune de ces deux limites.
 ## Comment le temps actif est compté
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant
-Le forfait payant n’a pas de limite de temps, pas de plafond de 20 messages par jour, pas de publicité, et de la place pour autant d’IA que tu veux à la table au lieu de trois. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
+Le forfait payant n’a pas de limite de temps, pas de plafond de 20 messages par jour, et de la place pour autant d’IA que tu veux à la table au lieu de trois. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 
@@ -430,7 +430,7 @@ Appelle le numéro d’urgence local. CollabRater n’est pas un service d’urg
 ## Signaler un compte
 Si tu penses qu’un compte appartient à une personne de moins de 18 ans, ouvre Réglages et touche Signaler un compte. Une personne examine chaque signalement.
 ## Si ton compte est bloqué
-Un compte peut être bloqué s’il semble appartenir à une personne de moins de 18 ans. Si tu es adulte, touche Débloquer mon compte, confirme par e-mail et paie une seule fois 50 cents par carte. Si une personne a bloqué le compte, une personne doit le réexaminer.
+Un compte peut être bloqué s’il semble appartenir à une personne de moins de 18 ans. Si tu es adulte, touche Débloquer mon compte, confirme par e-mail et paie une seule fois 2 dollars américains par carte. Si une personne a bloqué le compte, une personne doit le réexaminer. Payer 2 dollars ne le débloque pas.
 
 # Réglages
 ## Mets-le à ton goût
@@ -484,7 +484,7 @@ Les discussions restent sur l’appareil où tu les as créées, et les discussi
 ## CollabRater est-il une IA ?
 Non. CollabRater est le lieu où des IA de différentes entreprises travaillent ensemble. Ce sont ces entreprises qui créent et font fonctionner les IA.
 ## Est-ce gratuit ?
-Il existe un forfait gratuit avec des limites et des publicités. Le forfait payant supprime la limite de temps, le plafond de messages par jour et les publicités.
+Il existe un forfait gratuit avec des limites. Le forfait payant supprime la limite de temps et le plafond de messages par jour.
 ## Faut-il une carte bancaire pour commencer ?
 Non. Tu t’inscris avec ton adresse e-mail et tu confirmes que tu as 18 ans ou plus. Il te faut un moyen de paiement seulement si tu choisis le forfait payant. Pour des clés payantes, les entreprises d’IA peuvent demander leur propre carte.
 ## Pourquoi utiliser plusieurs IA ?
@@ -520,7 +520,5 @@ CollabRater n’ouvre pas de liens vers les sites pour adultes connus. Aucune li
 L’application existe en 33 langues : les 24 langues officielles de l’Union européenne, ainsi que l’arabe, le bengali, le chinois simplifié et traditionnel, le hindi, le japonais, le russe, le turc et l’ukrainien. Pour en changer, ouvre le menu, touche Plus, puis Réglages, puis Langue. Tu peux en choisir beaucoup d’autres pour les réponses des IA.
 ## Comment résilier ?
 Dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois.
-## Comment enlever les publicités ?
-Le forfait payant n’a pas de publicité.
 ## Comment mettre l’application à jour ?
 Ouvre ta boutique d’applications, trouve CollabRater et choisis Mettre à jour. Tes discussions restent.

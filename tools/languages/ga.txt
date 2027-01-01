@@ -35,8 +35,8 @@
 35|Níor mheaitseáil roinnt sonraí faoi do thír. Déanfaidh duine athbhreithniú orthu.
 36|Do chuntas
 37|Sínithe isteach mar {email}
-38|Plean: saor in aisce. 10 n-uaire an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite, le fógraí.
-39|Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí.
+38|Plean: saor in aisce. 10 n-uaire an chloig sa tseachtain agus 20 teachtaireacht sa lá leis na IS ionsuite.
+39|Plean: íoctha. Gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá.
 40|Gléasanna atá sínithe isteach
 41|An gléas seo
 42|Sínigh amach
@@ -75,7 +75,7 @@
 75|Roghnaigh pasfhocal 8 gcarachtar nó níos mó. Ní féidir pasfhocal caillte a fháil ar ais. Níl d’eochracha IS sa chúltaca.
 76|Cosnaíonn comhaid mhóra níos mó ar d’eochair féin.
 77|Tá an cuntas seo bactha
-78|Is do dhaoine fásta 18 mbliana d’aois agus níos sine é CollabRater, agus b’fhéidir gur le duine níos óige an cuntas seo. Más duine fásta thú, deimhnigh é le ríomhphost agus íoc 50 cent uair amháin le cárta chun é a dhíbhacadh. Má tá tú i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
+78|Is do dhaoine fásta 18 mbliana d’aois agus níos sine é CollabRater, agus b’fhéidir gur le duine níos óige an cuntas seo. Más duine fásta thú, deimhnigh é le ríomhphost agus íoc 2 dhollar Mheiriceánacha uair amháin le cárta chun é a dhíbhacadh. Má tá tú i mbaol, glaoigh ar an uimhir éigeandála áitiúil.
 79|Díbhac mo chuntas
 80|Is féidir leat cealú am ar bith sa siopa inar íoc tú. Coinníonn tú an plean íoctha go deireadh na míosa.
 81|Comhrá
@@ -155,7 +155,7 @@
 157|Geal
 158|Éist
 159|Teastaíonn d’eochair féin ó ChatGPT, Claude, Gemini agus Perplexity.
-160|{price} sa mhí: gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá, gan fógraí. Tá na IS ar leithligh.
+160|{price} sa mhí: gan teorainn ama, gan uasmhéid 20 teachtaireacht sa lá. Tá na IS ar leithligh.
 161|Gan eochair fós? Tosaigh leis na IS teoranta saor in aisce.
 162|Fada
 163|Cuma
@@ -316,8 +316,8 @@
 321|Tá Gemini Flash saor in aisce mar go bhféadfadh Google do theachtaireachtaí a úsáid chun a tháirgí a fheabhsú, agus d’fhéadfadh daoine ansin iad a léamh. Ná seol aon rud príobháideach chuige.
 322|Cruthaímis rud éigin le chéile
 323|CollabRater ag tosú… {seconds} s
-324|Tá do ríomhphost deimhnithe. Más duine fásta thú, íoc 50 cent uair amháin le cárta, ansin tar ar ais agus tapáil an cnaipe arís.
-325|Bhac duine an cuntas seo, mar sin caithfidh duine féachaint air.
+324|Tá do ríomhphost deimhnithe. Más duine fásta thú, íoc 2 dhollar Mheiriceánacha uair amháin le cárta, ansin tar ar ais agus tapáil an cnaipe arís.
+325|Bhac duine an cuntas seo, mar sin caithfidh duine féachaint air. Ní dhíbhacann íocaíocht 2 dhollar é.
 326|Níorbh fhéidir an ríomhphost a sheoladh. Bain triail eile as i gceann nóiméid.
 327|Tá teorainn de chuid na gcomhlachtaí a reáchtálann iad sroichte ag na IS teoranta saor in aisce. Bain triail as níos déanaí, nó úsáid d’eochair féin.
 328|Níl na IS teoranta saor in aisce oscailte fós. Is féidir leat d’eochair féin a úsáid.
@@ -622,7 +622,7 @@
 646|Léitear na freagraí os ard ar an ngléas seo le guth a rinne ríomhaire.
 647|An chaint dheireanach, i soicindí tar éis duit stopadh ag labhairt. Do chuid focal: {words}. An chéad fhreagra: {answer}. An chéad fhuaim: {sound}.
 648|Físghlao
-649|Feiceann agus cloiseann suas le 4 dhuine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de.
+649|Feiceann agus cloiseann suas le 8 nduine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de. Nuair a bhíonn níos mó ná 4 dhuine ann, éiríonn na pictiúir níos lú, ionas go mbeidh gach gléas in ann coinneáil suas.
 650|Seol an cuireadh seo chuig na daoine eile. Oibríonn sé ar feadh 12 uair an chloig.
 651|Greamaigh an cuireadh a fuair tú
 652|Croch suas
@@ -630,7 +630,7 @@
 654|Ceamara eile
 655|Níl aon duine eile anseo fós.
 656|Ag nascadh…
-657|Tá an glao seo lán. Ní féidir le níos mó ná 4 dhuine páirt a ghlacadh.
+657|Tá an glao seo lán. Ní féidir le níos mó ná 8 nduine páirt a ghlacadh.
 658|Ní oibríonn an cuireadh seo a thuilleadh. Iarr ceann nua.
 659|Ní féidir leis na gléasanna teacht ar a chéile. Bain triail as nasc idirlín eile.
 660|Ní féidir le CollabRater an ceamara ná an micreafón a úsáid. Ceadaigh iad i socruithe do ghléis. Is féidir leat na daoine eile a fheiceáil agus a chloisteáil fós.

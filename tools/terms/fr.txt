@@ -6,7 +6,7 @@ Tu dois avoir 18 ans ou plus, où que tu vives. Tu confirmes ton âge à l’ins
 ## Ce qui est interdit
 Tu ne peux pas utiliser CollabRater pour menacer quelqu’un, ni pour préparer ou causer du mal. Tu ne peux pas l’utiliser pour du contenu sexuel impliquant une personne de moins de 18 ans, pour une fraude, pour un piratage ou pour perturber le service. La fiction sombre ou violente est permise, mais pas de vraies instructions pour blesser des gens. Nous pouvons bloquer un compte qui enfreint ces règles ou qui semble appartenir à une personne de moins de 18 ans. L’application montre comment demander un réexamen.
 ## Forfaits et prix
-Le forfait gratuit affiche des publicités et donne 10 heures de temps actif par semaine. Le temps non utilisé n’est pas reporté, et les heures reviennent le lundi. Le forfait payant n’a ni publicité ni limite de temps hebdomadaire. Le prix complet s’affiche avant le paiement. Il se renouvelle chaque mois jusqu’à ce que tu l’annules.
+Le forfait gratuit donne 10 heures de temps actif par semaine. Le temps non utilisé n’est pas reporté, et les heures reviennent le lundi. Le forfait payant n’a pas de limite de temps hebdomadaire. Le prix complet s’affiche avant le paiement. Il se renouvelle chaque mois jusqu’à ce que tu l’annules.
 ## Tes propres clés et le coût des IA
 Les clés viennent des entreprises d’IA, pas de nous. Ta clé est un accord entre toi et cette entreprise. Tu choisis les entreprises d’IA et tu les paies directement, selon leurs prix et leurs règles. CollabRater ne vend pas d’IA, ne fixe pas ces prix, et ne suit ni ne paie ces frais. Les prix peuvent changer à tout moment.
 ## Équipes de bots
@@ -47,7 +47,7 @@ Chaque entreprise d’IA que tu utilises reçoit ce que tu envoies à son IA et 
 ## Sécurité
 Les messages sont contrôlés pour repérer les menaces, les violences envers les enfants, les dangers de mort et les signes que l’utilisateur a moins de 18 ans. En cas de danger grave, une trace du type de danger peut être conservée, une personne peut l’examiner, et les autorités peuvent être prévenues lorsque la loi l’exige ou le permet. Si nous apprenons l’existence de contenus sexuels impliquant une personne de moins de 18 ans, nous les signalons aux autorités. Aux États-Unis, nous le faisons par la CyberTipline du National Center for Missing & Exploited Children.
 ## Voix
-Si tu parles au lieu d’écrire, ta voix est transformée en texte. Sur Android, CollabRater le fait lui-même sur ton appareil, et le son ne le quitte jamais. Sur les autres appareils, c’est le service du fabricant qui le fait, comme Microsoft ou Apple, et il peut envoyer le son à cette entreprise. Quand CollabRater lit des réponses avec sa propre voix, le son est créé sur ton appareil. Nous n’enregistrons et ne gardons jamais ta voix.
+Si tu parles au lieu d’écrire, ta voix est transformée en texte. Sur Android et Linux, CollabRater le fait lui-même sur ton appareil, et le son ne le quitte jamais. Sur les autres appareils, c’est le service du fabricant qui le fait, comme Microsoft ou Apple, et il peut envoyer le son à cette entreprise. Quand CollabRater lit des réponses avec sa propre voix, le son est créé sur ton appareil. Nous n’enregistrons et ne gardons jamais ta voix.
 ## Appels vidéo
 Un appel vidéo se passe dans le service que tu choisis, comme Google Meet, Microsoft Teams ou Zoom. Cette entreprise reçoit l’appel et suit sa propre politique de confidentialité. L’appel ne passe jamais par B².
 ## Lire mes e-mails

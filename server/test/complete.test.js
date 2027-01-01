@@ -156,7 +156,7 @@ test('without a clear safety answer nothing is sent, and another AI is tried fir
   assert.equal((await empty.turn(await empty.join('a@example.com'))).error, 'not_open');
 });
 
-test('someone who says they are under 18 is blocked, then unblocked by email and 50 cents', async () => {
+test('someone who says they are under 18 is blocked, then unblocked by email and 2 dollars', async () => {
   const w = setup();
   const me = await w.join('a@example.com');
   assert.equal((await w.turn(me, 'User: test under 18')).result, 'underage');
@@ -174,6 +174,22 @@ test('someone who says they are under 18 is blocked, then unblocked by email and
   const b = await off.join('b@example.com');
   await off.call('POST', '/v1/block-for-age', {}, b.token);
   assert.equal((await off.call('POST', '/v1/unblock', { ticket: (await off.signIn('b@example.com')).ticket })).error, 'payment_not_connected');
+});
+
+test('a blocked email stays blocked: signing up again, on another device, or deleting changes nothing', async () => {
+  const w = setup();
+  const me = await w.join('a@example.com');
+  w.db.raw.prepare("UPDATE accounts SET status = 'blocked', block_reason = 'owner' WHERE email = 'a@example.com'").run();
+  for (const again of ['a@example.com', ' A@Example.com ']) {
+    w.now += 2 * MIN;
+    const signup = { birthYear: 1980, birthMonth: 1, acceptedNotice: 'draft-1' };
+    assert.equal((await w.call('POST', '/v1/code', { email: again, deviceId: 'another-device-xxxxxxxx', signup })).sent, true);
+    const back = await w.verify(again);
+    assert.deepEqual([back.status, back.person, back.token], ['blocked', true, undefined]);
+  }
+  assert.notEqual((await w.call('DELETE', '/v1/account', null, me.token)).http, 200);
+  assert.notEqual((await w.call('POST', '/v1/leave', { ticket: 'made-up' })).http, 200);
+  assert.deepEqual(w.db.raw.prepare('SELECT email, status FROM accounts').all().map((r) => [r.email, r.status]), [['a@example.com', 'blocked']]);
 });
 
 test('reports: one per person, the same answer for unknown emails, and a person decides', async () => {
@@ -198,7 +214,17 @@ test('reports: one per person, the same answer for unknown emails, and a person 
   assert.equal((await act('unblock', kid.id)).done, true);
   await act('block', a.id);
   w.cardPaid = true;
-  assert.equal((await w.call('POST', '/v1/unblock', { ticket: (await w.signIn('a@example.com')).ticket })).error, 'needs_person');
+  // The user is told so at once, and there is nothing to pay with.
+  const { status, person, ticket, token } = await w.signIn('a@example.com');
+  assert.deepEqual([status, person, ticket, token], ['blocked', true, undefined, undefined]);
+  // Blocked for age first, and by a person while the payment page was open: the charge does not open it either.
+  await act('block-age', b.id);
+  const paying = await w.signIn('b@example.com');
+  assert.equal(paying.person, undefined);
+  w.db.raw.prepare("UPDATE accounts SET block_reason = 'owner' WHERE id = ?").run(b.id);
+  assert.equal((await w.call('POST', '/v1/unblock', { ticket: paying.ticket })).error, 'needs_person');
+  assert.equal((await act('unblock', a.id)).done, true);
+  assert.equal((await w.signIn('a@example.com')).status, 'active', 'only a person opens it again');
 });
 
 test('the dashboard is hidden from everyone else and asks to sign in again after 12 hours', async () => {

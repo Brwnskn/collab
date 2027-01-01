@@ -612,7 +612,6 @@ class _UpgradeState extends State<_Upgrade> {
           row(t.rowKeys, t.yes, t.yes),
           row(t.rowTime, t.freeHours, t.noTimeLimit),
           row(t.rowMessages, t.freeMessages, t.noMessageCap),
-          row(t.rowAds, t.yes, t.none),
         ]),
         Text(t.providerNotice),
         Text(t.priceCovers),

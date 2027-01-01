@@ -128,3 +128,8 @@ Outside the app, with the app's own voice speaking. A sentence counts as wrong w
 | 150 times "Atlanta", loud noise 5 dB | 24, "to Atlanta" itself 4 | 9, "to Atlanta" itself 2 |
 Time for a sentence: 0.04 s before, 0.08 s now, on this computer. A phone was not measured.
 Also tried on 76 sentences, quiet and 10 dB: Parakeet 110M (2 and 2 or 3), Canary 180M (5 and 4), Whisper base (0 and 2, but 0.3 s), Parakeet 0.6B v2 (1 and 2, 0.3 s, 660 MB). NOT tested: a person, a real microphone, accents.
+
+## Listening on Linux, tried in Claude's workspace, Dec 31, 2026
+The rules of `SpeechFinder` were copied into Python, because Dart can't run there. The app's own voice spoke 8 sentences (5 English, 1 German, 1 Spanish, 1 French), in a quiet room and with a fan, for typing and for a talk: 32 tries.
+The app's real ears then turned what was found into words. 30 of 32 were right, word for word. Two in a talk had one wrong letter each: "weter" for "Wetter", "ará" for "hará".
+8 seconds of silence ended the listening, with nothing said. NOT tried: the Dart code itself, a person's voice, a real microphone, arecord, a Linux computer.

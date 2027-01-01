@@ -21,7 +21,7 @@ CollabRater ei võta testis vastu ühtegi makset, isegi kui valid tasulise paket
 5. Tee varukoopia ja taasta see seejärel.
 6. Pööra telefon külili ning proovi tumedat režiimi ja suuremat teksti.
 7. Loe menüüsid, abi ja tingimusi oma keeles. Märgi üles iga sõna, mis on vale, imelik või ikka veel inglise keeles.
-Häälvestlus TI-dega töötab kõikjal peale Linuxi. Mikser ning heli- ja videoredaktor töötavad praegu ainult Androidis.
+Häälvestlus TI-dega töötab kõikjal. Mikser ning heli- ja videoredaktor töötavad praegu ainult Androidis.
 ## Kuidas probleemist teatada
 Saada Carlile sõnum samal viisil, nagu selle koopia said, iga probleemi kohta eraldi. Rakendus ise ei teata midagi. Ütle talle:
 1. Mida sa tegid ja mis juhtus.
@@ -179,7 +179,7 @@ GIF samas menüüs leiab liikuvad pildid, mida oled juba kasutanud, või mõne s
 Videot saab vaadata ainult Gemini sinu enda võtmega. Iga teine TI ütleb sulle, et ta ei saa faili lugeda. Video läheb otse sinu seadmest TI-ettevõttele, mitte kunagi meie kaudu.
 ## Räägi kirjutamise asemel
 Puuduta sõnumikastis mikrofoni ja räägi. Kui lõpetad, on su sõnad kastis. Midagi ei saadeta enne, kui puudutad Saada. Varem lõpetamiseks puuduta uuesti mikrofoni.
-Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
+Androidis ja Linuxis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi.
 ## Kuula vastuseid
 Puuduta vastuse all Kuula. Kõige kuulamiseks puuduta liuguritega nuppu, mille kõrval on Ühine plaan, ja siis Kuula kogu vestlust. Igal TI-l on oma hääl, kui sinu seadmes on piisavalt hääli. Hääli ja lugemiskiirust saad valida Seadetes. Lõpetamiseks puuduta Peata hääled.
 Android: Vastused loeb selles seadmes ette arvutihääl.
@@ -320,7 +320,7 @@ Mikseril on 3, 5, 7, 11, 17 või 19 kanalit. Ava kanalil heli ja määra siis, k
 ## Lõika heli või videot
 Heliredaktoris saad lõigata heli mõlemat otsa, muuta selle valjust ning lisada sujuva alguse ja lõpu. Videoredaktoris saad lõigata video mõlemat otsa ja eemaldada selle heli. Lõige võib alata hetk varem, kui valisid, sest video saab alata ainult täispildist. Sinu enda faile ei muudeta kunagi. Mõlemad töötavad Androidi telefonides ja tahvelarvutites.
 ## Videokõne: CollabRater
-Kuni 4 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi.
+Kuni 8 inimest näevad ja kuulevad üksteist. Pilt ja heli on teel krüpteeritud. CollabRater ei näe ega kuule kõnet ega säilita sellest midagi. Kui inimesi on üle 4, muutuvad pildid väiksemaks, et iga seade jaksaks kaasas käia.
 1. Ava menüü ja puuduta Tööriistad.
 2. Puuduta Videokõne ja siis Alusta uut kõnet.
 3. Puuduta Kopeeri ja saada kutse teistele.
@@ -352,13 +352,13 @@ Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on teams.microsof
 4. Kopeeri Zoomis kutse link ja saada see teistele.
 Kellegi teise kõnega liitumiseks kopeeri link kutsest. Selles on zoom.us. Kleebi see CollabRaterisse ja puuduta Liitu kõnega.
 ## Räägi oma TI-dega valjusti
-See töötab Androidis, iPhone’is, iPadis, Macis ja Windowsis. Linuxis see ei tööta.
+See töötab Androidis, iPhone’is, iPadis, Macis, Windowsis ja Linuxis.
 1. Puuduta Räägi sõnumivälja all.
 2. Ütle, mida soovid. Kui rääkimise lõpetad, saadetakse see ära.
 3. TI-d vastavad valjusti, igaüks oma häälega. Siis on jälle sinu kord.
 Androidis saad ka vahele rääkida: hakka lihtsalt rääkima ning tehisaru jääb vait ja kuulab. Selleks jääb mikrofon sisse, kuni vestluse lõpetad. Igas seadmes saad puudutada mikrofoni, kui tehisaru räägib. See jääb vait ja on sinu kord.
 Kui ükski TI ei saa vastata, ütleb üks neist, miks, ja siis on jälle sinu kord.
-Pärast lühikest pausi on TI-de kord. „Hm“ või „Üks hetk“ tähendab, et nad kuulsid sind ja vastus on tulemas. Kui tahtsid veel midagi öelda, puuduta mikrofoni. Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi. Google Play rakendus laadib sinu keele hääle esimesel korral ise alla. Kõige paremini Wi-Fi kaudu. Kõik teised koopiad küsivad enne ja ütlevad, kui suur see on. Esimesel lehel valid oma keele ja seadetes saad igal ajal valida teise.
+Pärast lühikest pausi on TI-de kord. „Hm“ või „Üks hetk“ tähendab, et nad kuulsid sind ja vastus on tulemas. Kui tahtsid veel midagi öelda, puuduta mikrofoni. Lõpetamiseks puuduta Lõpeta rääkimine või ole oma korra ajal vait. Iga sõna kirjutatakse ka vestlusse. Androidis ja Linuxis kuulab CollabRater ise, sinu seadmes, kõigis 33 keeles. Selleks pole vaja võtit ega internetti ja heli ei lahku seadmest kunagi. Kõige rohkem vigu teeb ta iiri ja malta keeles. Teistes seadmetes teeb seda Windowsi või Apple’i kõneteenus. Me ei säilita heli kunagi. Google Play rakendus laadib sinu keele hääle esimesel korral ise alla. Kõige paremini Wi-Fi kaudu. Kõik teised koopiad küsivad enne ja ütlevad, kui suur see on. Esimesel lehel valid oma keele ja seadetes saad igal ajal valida teise.
 ## Ühenda Google Drive, Google Docs, Google Calendar, OneDrive ja GitHub
 Puuduta sõnumivälja kõrval plussi ja seejärel Ühendused. Need on ka menüüs jaotises Tööriistad. Puuduta üht ja seejärel Ava. See avaneb sinu enda kontol. CollabRater ei logi sinna kunagi sisse.
 Et lasta oma TI-del lugeda Google'i dokumenti, Google'i tabelit või GitHubi faili:
@@ -393,13 +393,13 @@ Vestluse üleviimiseks puuduta selle kõrval kolme punkti ja seejärel Vii proje
 
 # Paketid ja piirangud
 ## Mida annab tasuta pakett
-Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus. Võid näha ka reklaame.
+Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus.
 ## Kui sõnumid või aeg saavad otsa
 Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja kui alles on tund või vähem. Kui üks neist otsa saab, ütleb kast, kumb. Sõnumid algavad uuesti järgmisel päeval, aeg esmaspäeval. Neid 20 sõnumit arvestatakse ainult piiratud tasuta TI-de puhul. Tasulises paketis pole kumbagi piirangut.
 ## Kuidas aktiivset aega arvestatakse
 Aega arvestatakse vestlemise ajal, ühe korra kõigi peale. Tund kolmekümne botiga on ikkagi üks tund. See peatub, kui 10 minutit midagi ei toimu. Vanu vestlusi ja plaane saad alati lugeda, ka siis, kui tunnid on otsas.
 ## Mida annab tasuline pakett
-Tasulises paketis pole ajapiirangut, päevast 20 sõnumi piiri ega reklaame ning laua taga on kolme asemel ruumi nii mitmele TI-le, kui soovid. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
+Tasulises paketis pole ajapiirangut ega päevast 20 sõnumi piiri ning laua taga on kolme asemel ruumi nii mitmele TI-le, kui soovid. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
 ## Loobu paketist
 Loobu poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni. CollabRateri konto kustutamine ei peata poe makseid, nii et loobu kõigepealt seal.
 
@@ -431,7 +431,7 @@ Helista kohalikul hädaabinumbril. CollabRater ei ole hädaabiteenus ja keegi ei
 ## Teata kontost
 Kui arvad, et konto kuulub alla 18-aastasele, ava Seaded ja puuduta Teata kontost. Iga teate vaatab läbi inimene.
 ## Kui sinu konto on blokeeritud
-Konto võidakse blokeerida, kui näib, et see kuulub alla 18-aastasele. Kui oled 18-aastane või vanem, puuduta Eemalda konto blokeering, kinnita e-posti teel ja maksa kaardiga ühekordselt 50 USA senti. Kui konto blokeeris inimene, peab inimene selle uuesti üle vaatama.
+Konto võidakse blokeerida, kui näib, et see kuulub alla 18-aastasele. Kui oled 18-aastane või vanem, puuduta Eemalda konto blokeering, kinnita e-posti teel ja maksa kaardiga ühekordselt 2 USA dollarit. Kui konto blokeeris inimene, peab inimene selle uuesti üle vaatama. 2 dollari maksmine seda ei ava.
 
 # Seaded
 ## Kohanda endale sobivaks
@@ -485,7 +485,7 @@ Vestlused jäävad seadmesse, kus need loodi, ja ajutisi vestlusi ei salvestata 
 ## Kas CollabRater on TI?
 Ei. CollabRater on koht, kus eri ettevõtete TI-d koos töötavad. Need ettevõtted loovad ja haldavad TI-sid.
 ## Kas see on tasuta?
-Olemas on tasuta pakett piirangute ja reklaamidega. Tasuline pakett kaotab ajapiirangu, päevase sõnumipiiri ja reklaamid.
+Olemas on tasuta pakett piirangutega. Tasuline pakett kaotab ajapiirangu ja päevase sõnumipiiri.
 ## Kas mul on alustamiseks vaja krediitkaarti?
 Ei. Logid sisse oma e-postiga ja kinnitad, et oled 18-aastane või vanem. Makseviisi vajad ainult siis, kui valid tasulise paketi. TI-ettevõtted võivad tasuliste võtmete jaoks küsida oma kaarti.
 ## Miks kasutada rohkem kui üht TI-d?
@@ -521,7 +521,5 @@ CollabRater ei ava linke teadaolevatele täiskasvanute saitidele. Ükski loend e
 Rakendus on saadaval 33 keeles: kõigis 24 Euroopa Liidu ametlikus keeles ning araabia, bengali, lihtsustatud ja traditsioonilises hiina, hindi, jaapani, türgi, ukraina ja vene keeles. Keele vahetamiseks ava menüü, puuduta Veel, seejärel Seaded ja Keel. TI-de vastuste jaoks saad valida palju rohkemate keelte seast.
 ## Kuidas ma loobun?
 Poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni.
-## Kuidas reklaamidest lahti saada?
-Tasulises paketis reklaame ei ole.
 ## Kuidas rakendust uuendada?
 Ava oma rakendustepood, otsi üles CollabRater ja vali Uuenda. Sinu vestlused jäävad alles.

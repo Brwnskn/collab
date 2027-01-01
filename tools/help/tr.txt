@@ -21,7 +21,7 @@ CollabRater, ücretli planı seçsen bile testte ödeme almaz. E-posta gönderil
 5. Yedek al, sonra geri yükle.
 6. Telefonunu yan çevir, koyu görünümü ve daha büyük yazıyı dene.
 7. Menüleri, yardımı ve koşulları kendi dilinde oku. Yanlış, tuhaf veya hâlâ İngilizce olan her sözcüğü not et.
-Yapay zekâlarla sesli konuşma Linux dışında her yerde çalışır. Mikser ve ses ile video düzenleyicileri şimdilik yalnızca Android’de çalışır.
+Yapay zekâlarla sesli konuşma her yerde çalışır. Mikser ve ses ile video düzenleyicileri şimdilik yalnızca Android’de çalışır.
 ## Sorun nasıl bildirilir
 Bu kopyayı nasıl aldıysan aynı yoldan Carl’a yaz, her sorun için ayrı bir mesaj gönder. Uygulama kendiliğinden hiçbir şey bildirmez. Ona şunları söyle:
 1. Ne yaptığını ve ne olduğunu.
@@ -179,7 +179,7 @@ Aynı menüdeki GIF, daha önce kullandığın hareketli resimleri ya da cihazı
 Bir videoyu yalnızca kendi anahtarınla çalışan Gemini izleyebilir. Diğer yapay zekâlar sana dosyayı okuyamadıklarını söyler. Video doğrudan cihazından yapay zekâ şirketine gider, asla bizim üzerimizden geçmez.
 ## Yazmak yerine konuş
 Mesaj kutusundaki mikrofona dokun ve konuş. Durduğunda sözlerin kutuda olur. Gönder düğmesine dokunana kadar hiçbir şey gönderilmez. Daha erken bitirmek için mikrofona yeniden dokun.
-Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
+Android ve Linux’ta CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız.
 ## Yanıtları dinle
 Bir yanıtın altındaki Dinle düğmesine dokun. Hepsini duymak için Ortak plan yanındaki denetim düğmesine, sonra Tüm sohbeti dinle düğmesine dokun. Cihazında yeterince ses varsa her yapay zekânın kendi sesi olur. Sesleri ve okuma hızını Ayarlar’da seçebilirsin. Susturmak için Sesleri durdur’a dokun.
 Android: Yanıtlar bu cihazda, bilgisayarın ürettiği bir sesle okunur.
@@ -320,7 +320,7 @@ Ses karıştırıcının 3, 5, 7, 11, 17 veya 19 kanalı vardır. Bir kanalda se
 ## Ses veya video kes
 Ses düzenleyicide bir sesin iki ucunu da kesebilir, yüksekliğini değiştirebilir, yavaşça açılıp kısılmasını sağlayabilirsin. Video düzenleyicide bir videonun iki ucunu da kesebilir ve sesini kaldırabilirsin. Video yalnızca tam bir karede başlayabildiği için kesim, seçtiğin yerden bir an önce başlayabilir. Kendi dosyaların asla değiştirilmez. İkisi de Android telefonlarda ve tabletlerde çalışır.
 ## Görüntülü arama: CollabRater
-En fazla 4 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz.
+En fazla 8 kişi birbirini görür ve duyar. Görüntü ve ses yolda şifrelidir. CollabRater aramayı göremez, duyamaz ve ondan hiçbir şey saklamaz. 4 kişiden fazla olunca her cihaz yetişebilsin diye görüntüler küçülür.
 1. Menüyü aç ve Ek araçlar’a dokun.
 2. Görüntülü arama düğmesine, sonra Yeni arama başlat düğmesine dokun.
 3. Kopyala düğmesine dokun ve daveti diğerlerine gönder.
@@ -352,13 +352,13 @@ Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçin
 4. Zoom’da davet bağlantısını kopyala ve diğerlerine gönder.
 Başkasının aramasına katılmak için davetteki bağlantıyı kopyala. İçinde zoom.us bulunur. CollabRater’a yapıştır ve Aramaya katıl’a dokun.
 ## Yapay zekâlarınla sesli konuş
-Bu, Android, iPhone, iPad, Mac ve Windows’ta çalışır. Linux’ta çalışmaz.
+Bu, Android, iPhone, iPad, Mac, Windows ve Linux’ta çalışır.
 1. Mesaj kutusunun altındaki Konuşma’ya dokun.
 2. Ne istediğini söyle. Konuşmayı bıraktığında gönderilir.
 3. Yapay zekâlar her biri kendi sesiyle, sesli yanıt verir. Sonra sıra yine sendedir.
 Android’de araya da girebilirsin: konuşmaya başla, yapay zekâ susup dinler. Bunun için mikrofon, konuşmayı bitirene kadar açık kalır. Her cihazda bir yapay zekâ konuşurken mikrofona dokunabilirsin. Susar ve sıra sana gelir.
 Hiçbir yapay zekâ yanıt veremezse biri nedenini söyler, sonra sıra yine sana gelir.
-Kısa bir duraklamadan sonra sıra yapay zekâlardadır. “Hmm” veya “Bir dakika”, seni duydukları ve yanıtın yolda olduğu anlamına gelir. Daha fazlasını söylemek istediysen mikrofona dokun. Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android’de CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız. Google Play’den gelen uygulama, dilinin sesini ilk seferde kendisi indirir. En iyisi Wi-Fi ile olur. Diğer tüm kopyalar önce sana sorar ve ne kadar büyük olduğunu söyler. İlk sayfada dilini seçersin, Ayarlar’da istediğin zaman başka birini seçebilirsin.
+Kısa bir duraklamadan sonra sıra yapay zekâlardadır. “Hmm” veya “Bir dakika”, seni duydukları ve yanıtın yolda olduğu anlamına gelir. Daha fazlasını söylemek istediysen mikrofona dokun. Bitirmek için Konuşmayı bitir’e dokun veya sıran geldiğinde hiçbir şey söyleme. Her kelime sohbete de yazılır. Android ve Linux’ta CollabRater kendisi dinler; cihazında ve 33 dilin hepsinde. Bunun için ne anahtar ne de internet gerekir ve ses cihazdan hiç çıkmaz. En çok hatayı İrlandaca ve Maltacada yapar. Diğer cihazlarda bunu Windows’un veya Apple’ın ses hizmeti yapar. Sesi hiçbir zaman saklamayız. Google Play’den gelen uygulama, dilinin sesini ilk seferde kendisi indirir. En iyisi Wi-Fi ile olur. Diğer tüm kopyalar önce sana sorar ve ne kadar büyük olduğunu söyler. İlk sayfada dilini seçersin, Ayarlar’da istediğin zaman başka birini seçebilirsin.
 ## Google Drive, Google Docs, Google Calendar, OneDrive ve GitHub’ı bağla
 Mesaj kutusunun yanındaki artıya, sonra Bağlantılar’a dokun. Menüde Ek araçlar altında da bulunurlar. Birine, sonra Aç’a dokun. Kendi hesabında açılır. CollabRater ona asla giriş yapmaz.
 Yapay zekâlarının bir Google belgesini, Google tablosunu veya GitHub’daki bir dosyayı okuması için:
@@ -393,13 +393,13 @@ Bir sohbeti taşımak için yanındaki üç noktaya, sonra Projeye taşı’ya d
 
 # Planlar ve sınırlar
 ## Ücretsiz plan sana ne verir
-Kendi anahtarlarınla haftada 10 saat etkin süren olur. Süre, bir bot ekibi senin için çalışırken de sayılır. Hepsini bir kerede veya günde yaklaşık 1 saat 26 dakika olarak kullan. Bittiğinde sohbet pazartesiye kadar durur. Kalan mesajların ve süren tek bir kutuda, her biri kendi satırındadır. İkisi de kullandıkça azalır. Reklam da görebilirsin.
+Kendi anahtarlarınla haftada 10 saat etkin süren olur. Süre, bir bot ekibi senin için çalışırken de sayılır. Hepsini bir kerede veya günde yaklaşık 1 saat 26 dakika olarak kullan. Bittiğinde sohbet pazartesiye kadar durur. Kalan mesajların ve süren tek bir kutuda, her biri kendi satırındadır. İkisi de kullandıkça azalır.
 ## Mesajların veya süren bittiğinde
 Mesaj kutusunun altındaki kutu, beş veya daha az mesaj kaldığında ve bir saat veya daha az süre kaldığında seni uyarır. Biri bittiğinde kutu hangisi olduğunu söyler. Mesajlar ertesi gün, süre pazartesi yeniden başlar. Bu 20 mesaj yalnızca sınırlı ücretsiz yapay zekâlar için sayılır. Ücretli planda bu sınırların ikisi de yoktur.
 ## Etkin süre nasıl sayılır
 Süre, sen sohbet ederken herkes için bir kez sayılır. Otuz botla geçen bir saat yine bir saattir. 10 dakika boyunca hiçbir şey olmadığında duraklar. Saatlerin bitmiş olsa bile eski sohbetleri ve planları her zaman okuyabilirsin.
 ## Ücretli plan sana ne verir
-Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur, reklam yoktur ve masada üç yerine istediğin kadar yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
+Ücretli planda süre sınırı yoktur, günlük 20 mesaj sınırı yoktur ve masada üç yerine istediğin kadar yapay zekâya yer vardır. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
 ## İptal et
 Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
 
@@ -431,7 +431,7 @@ Bulunduğun yerdeki acil durum numarasını ara. CollabRater bir acil durum hizm
 ## Hesap bildir
 Bir hesabın 18 yaşından küçük birine ait olduğunu düşünüyorsan Ayarlar’ı aç ve Hesap bildir’e dokun. Her bildirimi bir insan inceler.
 ## Hesabın engellendiyse
-Bir hesap, 18 yaşından küçük birine ait görünüyorsa engellenebilir. 18 yaşında veya daha büyüksen Hesabımın engelini kaldır’a dokun, e-postayla onayla ve kartla bir kez 50 ABD senti öde. Hesabı bir insan engellediyse yeniden bir insanın incelemesi gerekir.
+Bir hesap, 18 yaşından küçük birine ait görünüyorsa engellenebilir. 18 yaşında veya daha büyüksen Hesabımın engelini kaldır’a dokun, e-postayla onayla ve kartla bir kez 2 ABD doları öde. Hesabı bir insan engellediyse yeniden bir insanın incelemesi gerekir. 2 dolar ödemek hesabı açmaz.
 
 # Ayarlar
 ## Kendine göre ayarla
@@ -485,7 +485,7 @@ Sohbetler oluşturuldukları cihazda kalır, geçici sohbetler ise asla kaydedil
 ## CollabRater bir yapay zekâ mı?
 Hayır. CollabRater, farklı şirketlerin yapay zekâlarının birlikte çalıştığı yerdir. Yapay zekâları o şirketler yapar ve işletir.
 ## Ücretsiz mi?
-Sınırları ve reklamları olan ücretsiz bir plan vardır. Ücretli plan süre sınırını, günlük mesaj sınırını ve reklamları kaldırır.
+Sınırları olan ücretsiz bir plan vardır. Ücretli plan süre sınırını ve günlük mesaj sınırını kaldırır.
 ## Başlamak için kredi kartı gerekiyor mu?
 Hayır. E-postanla giriş yapar ve 18 yaşında veya daha büyük olduğunu onaylarsın. Ödeme yöntemi yalnızca ücretli planı seçersen gerekir. Yapay zekâ şirketleri ücretli anahtarlar için kendi adlarına kart isteyebilir.
 ## Neden birden fazla yapay zekâ kullanayım?
@@ -521,7 +521,5 @@ CollabRater bilinen yetişkin sitelerinin bağlantılarını açmaz. Hiçbir lis
 Uygulama 33 dilde sunulur: Avrupa Birliği’nin 24 resmî dilinin tamamı ile Arapça, Basitleştirilmiş Çince, Bengalce, Geleneksel Çince, Hintçe, Japonca, Rusça, Türkçe ve Ukraynaca. Dili değiştirmek için menüyü aç, Diğer’e, sonra Ayarlar’a, sonra Dil’e dokun. Yapay zekâların yanıtları için çok daha fazla dil arasından seçebilirsin.
 ## Nasıl iptal ederim?
 Ödeme yaptığın mağazada. Ücretli plan ay sonuna kadar senindir.
-## Reklamları nasıl kaldırırım?
-Ücretli planda reklam yoktur.
 ## Uygulamayı nasıl güncellerim?
 Uygulama mağazanı aç, CollabRater’ı bul ve Güncelle’yi seç. Sohbetlerin kalır.

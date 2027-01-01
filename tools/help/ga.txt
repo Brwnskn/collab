@@ -21,7 +21,7 @@ Ná scríobh aon rud príobháideach. Le heochair saor in aisce, féadfaidh an c
 5. Déan cúltaca, ansin tabhair ar ais é.
 6. Cas an fón ar a thaobh, agus bain triail as an gcuma dhorcha agus as téacs níos mó.
 7. Léigh na roghchláir, an chabhair agus na téarmaí i do theanga. Scríobh síos gach focal atá mícheart, aisteach nó fós i mBéarla.
-Oibríonn comhrá gutha leis na IS gach áit seachas ar Linux. Ar Android amháin a oibríonn an meascthóir agus na heagarthóirí fuaime agus físe faoi láthair.
+Oibríonn comhrá gutha leis na IS i ngach áit. Ar Android amháin a oibríonn an meascthóir agus na heagarthóirí fuaime agus físe faoi láthair.
 ## Conas fadhb a thuairisciú
 Seol teachtaireacht chuig Carl ar an mbealach céanna a bhfuair tú an chóip seo, ceann do gach fadhb. Ní thuairiscíonn an aip aon rud uaithi féin. Inis dó:
 1. Cad a rinne tú agus cad a tharla.
@@ -179,7 +179,7 @@ Aimsíonn GIF, sa roghchlár céanna, pictiúir bheo a d’úsáid tú cheana, n
 Ní féidir ach le Gemini ar d’eochair féin féachaint ar fhíseán. Insíonn aon IS eile duit nach féidir léi an comhad a léamh. Téann an físeán díreach ó do ghléas chuig an gcomhlacht IS, ní trínne riamh.
 ## Labhair in ionad scríobh
 Tapáil an micreafón sa bhosca teachtaireachta agus labhair. Nuair a stopann tú, bíonn do chuid focal sa bhosca. Ní sheoltar aon rud go dtí go dtapálann tú Seol. Chun críochnú níos luaithe, tapáil an micreafón arís.
-Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
+Ar Android agus Linux, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh.
 ## Éist leis na freagraí
 Tapáil Éist faoi fhreagra. Chun gach rud a chloisteáil, tapáil an cnaipe rialtán in aice le Plean comhroinnte, ansin Éist leis an gcomhrá ar fad. Tá a guth féin ag gach IS nuair a bhíonn dóthain guthanna ar do ghléas. Is féidir leat na guthanna agus an luas léitheoireachta a roghnú in Socruithe. Tapáil Stop na guthanna chun stopadh.
 ## Cuardaigh an gréasán
@@ -319,7 +319,7 @@ Tá 3, 5, 7, 11, 17 nó 19 gcainéal ag an meascthóir. Oscail fuaim ar chainéa
 ## Gearr fuaim nó físeán
 San eagarthóir fuaime is féidir leat dhá cheann fuaime a ghearradh, a hairde a athrú, agus í a ardú agus a ísliú de réir a chéile. San eagarthóir físe is féidir leat dhá cheann físeáin a ghearradh agus a fhuaim a bhaint. Is féidir le gearradh tosú nóiméidín níos luaithe ná mar a roghnaigh tú, mar ní féidir le físeán tosú ach ag pictiúr iomlán. Ní athraítear do chomhaid féin riamh. Oibríonn an dá cheann ar ghutháin agus ar tháibléid Android.
 ## Físghlao: CollabRater
-Feiceann agus cloiseann suas le 4 dhuine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de.
+Feiceann agus cloiseann suas le 8 nduine a chéile. Tá an pictiúr agus an fhuaim criptithe ar an mbealach. Ní féidir le CollabRater an glao a fheiceáil ná a chloisteáil agus ní choinníonn sé aon rud de. Nuair a bhíonn níos mó ná 4 dhuine ann, éiríonn na pictiúir níos lú, ionas go mbeidh gach gléas in ann coinneáil suas.
 1. Oscail an roghchlár agus tapáil Uirlisí.
 2. Tapáil Físghlao, ansin Tosaigh glao nua.
 3. Tapáil Cóipeáil agus seol an cuireadh chuig na daoine eile.
@@ -351,13 +351,13 @@ Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá
 4. In Zoom, cóipeáil nasc an chuiridh agus seol chuig na daoine eile é.
 Chun páirt a ghlacadh i nglao duine eile, cóipeáil an nasc ón gcuireadh. Tá zoom.us ann. Greamaigh in CollabRater é agus tapáil Glac páirt sa ghlao.
 ## Labhair os ard le do chuid IS
-Oibríonn sé seo ar Android, iPhone, iPad, Mac agus Windows. Ní oibríonn sé ar Linux.
+Oibríonn sé seo ar Android, iPhone, iPad, Mac, Windows agus Linux.
 1. Tapáil Caint, faoin mbosca teachtaireachta.
 2. Abair an rud atá uait. Nuair a stopann tú de bheith ag caint, seoltar é.
 3. Freagraíonn na IS os ard, gach ceann ina guth féin. Ansin is é do sheal arís é.
 Ar Android is féidir leat briseadh isteach freisin: tosaigh ag caint, agus stopann an IS agus éisteann sí. Chuige sin fanann an micreafón ar siúl go dtí go gcuireann tú deireadh leis an gcomhrá. Ar gach gléas is féidir leat an micreafón a thapáil agus IS ag caint. Stopann sí, agus is é do shealsa é.
 Mura féidir le haon IS freagra a thabhairt, deir ceann acu cén fáth, agus ansin is é do shealsa arís é.
-Tar éis sos gearr, is é seal na IS é. Ciallaíonn “Nóiméad amháin” gur chuala siad thú agus go bhfuil an freagra ag teacht. Más mian leat níos mó a rá, tapáil an micreafón. Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh. An chéad uair, íoslódálann an aip ó Google Play guth do theanga féin uaithi féin. Is fearr é ar Wi-Fi. Fiafraíonn gach cóip eile díot ar dtús agus deir sí cé chomh mór is atá sé. Ar an gcéad leathanach roghnaíonn tú do theanga, agus sna Socruithe is féidir ceann eile a roghnú am ar bith.
+Tar éis sos gearr, is é seal na IS é. Ciallaíonn “Nóiméad amháin” gur chuala siad thú agus go bhfuil an freagra ag teacht. Más mian leat níos mó a rá, tapáil an micreafón. Chun críochnú, tapáil Cuir deireadh leis an gcaint, nó ná habair aon rud nuair is é do sheal é. Scríobhtar gach focal sa chomhrá freisin. Ar Android agus Linux, éisteann CollabRater leis féin, ar do ghléas, sna 33 teanga go léir. Ní theastaíonn eochair ná idirlíon uaidh chuige sin, agus ní fhágann an fhuaim an gléas riamh. Is i nGaeilge agus i Máltais is mó a dhéanann sé botúin. Ar ghléasanna eile, déanann seirbhís gutha Windows nó Apple é seo. Ní choinnímid an fhuaim riamh. An chéad uair, íoslódálann an aip ó Google Play guth do theanga féin uaithi féin. Is fearr é ar Wi-Fi. Fiafraíonn gach cóip eile díot ar dtús agus deir sí cé chomh mór is atá sé. Ar an gcéad leathanach roghnaíonn tú do theanga, agus sna Socruithe is féidir ceann eile a roghnú am ar bith.
 ## Nasc Google Drive, Google Docs, Google Calendar, OneDrive agus GitHub
 Tapáil an móide in aice leis an mbosca teachtaireachta, ansin Naisc. Tá siad sa roghchlár freisin, faoi Uirlisí. Tapáil ceann, ansin Oscail. Osclaíonn sé i do chuntas féin. Ní shíníonn CollabRater isteach ann riamh.
 Chun ligean do do chuid IS cáipéis Google, scarbhileog Google nó comhad ar GitHub a léamh:
@@ -392,13 +392,13 @@ Chun comhrá a bhogadh, tapáil na trí phonc in aice leis, ansin Bog go tionsca
 
 # Pleananna agus teorainneacha
 ## Cad a thugann an plean saor in aisce duit
-Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad. D’fhéadfá fógraí a fheiceáil freisin.
+Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad.
 ## Nuair a ritheann do theachtaireachtaí nó d’am amach
 Tugann an bosca faoin mbosca teachtaireachta rabhadh duit nuair atá cúig theachtaireacht nó níos lú fágtha, agus nuair atá uair an chloig nó níos lú fágtha. Nuair a ritheann ceann acu amach, deir an bosca cé acu. Tosaíonn teachtaireachtaí arís an lá dár gcionn, agus tosaíonn an t-am arís Dé Luain. Ní áirítear na 20 teachtaireacht sin ach do na IS teoranta saor in aisce. Níl ceachtar den dá theorainn sa phlean íoctha.
 ## Conas a áirítear am gníomhach
 Áirítear am fad is atá tú ag comhrá, uair amháin do chách. Uair an chloig le tríocha bota, is uair an chloig amháin fós í. Cuirtear ar sos é nuair nach dtarlaíonn aon rud ar feadh 10 nóiméad. Is féidir leat seanchomhráite agus seanphleananna a léamh i gcónaí, fiú nuair atá na huaireanta caite.
 ## Cad a thugann an plean íoctha duit
-Níl teorainn ama ar an bplean íoctha, níl uasmhéid 20 teachtaireacht sa lá air, níl fógraí air, agus tá áit don oiread IS agus is mian leat ag an mbord in ionad trí cinn. Oscail Socruithe, ansin Pleananna, chun an praghas a fheiceáil. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú. Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Socraíonn na comhlachtaí IS a dteorainneacha agus a dtáillí féin i gcónaí.
+Níl teorainn ama ar an bplean íoctha, níl uasmhéid 20 teachtaireacht sa lá air, agus tá áit don oiread IS agus is mian leat ag an mbord in ionad trí cinn. Oscail Socruithe, ansin Pleananna, chun an praghas a fheiceáil. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú. Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Socraíonn na comhlachtaí IS a dteorainneacha agus a dtáillí féin i gcónaí.
 ## Cealaigh
 Cealaigh sa siopa ina n-íocann tú. Is leat an plean íoctha go deireadh na míosa. Ní stopann scriosadh do chuntais CollabRater íocaíochtaí an tsiopa, mar sin cealaigh ansin ar dtús.
 
@@ -430,7 +430,7 @@ Glaoigh ar an uimhir éigeandála áitiúil. Ní seirbhís éigeandála é Colla
 ## Tuairiscigh cuntas
 Má cheapann tú gur le duine faoi 18 cuntas, oscail Socruithe agus tapáil Tuairiscigh cuntas. Déanann duine athbhreithniú ar gach tuairisc.
 ## Má tá do chuntas bactha
-Is féidir cuntas a bhac má tá an chuma air gur le duine faoi 18 é. Má tá tú 18 mbliana d’aois nó níos sine, tapáil Díbhac mo chuntas, deimhnigh le ríomhphost, agus íoc 50 cent Meiriceánach uair amháin le cárta. Más duine a bhac an cuntas, caithfidh duine athbhreithniú a dhéanamh air arís.
+Is féidir cuntas a bhac má tá an chuma air gur le duine faoi 18 é. Má tá tú 18 mbliana d’aois nó níos sine, tapáil Díbhac mo chuntas, deimhnigh le ríomhphost, agus íoc 2 dhollar Mheiriceánacha uair amháin le cárta. Más duine a bhac an cuntas, caithfidh duine athbhreithniú a dhéanamh air arís. Ní dhíbhacann íocaíocht 2 dhollar é.
 
 # Socruithe
 ## Cuir in oiriúint duit féin é
@@ -484,7 +484,7 @@ Fanann comhráite ar an ngléas a ndearnadh orthu iad, agus ní shábháiltear c
 ## An IS é CollabRater?
 Ní hea. Is é CollabRater an áit a n-oibríonn IS ó chomhlachtaí éagsúla le chéile. Is iad na comhlachtaí sin a dhéanann agus a ritheann na IS.
 ## An bhfuil sé saor in aisce?
-Tá plean saor in aisce ann, le teorainneacha agus fógraí. Baineann an plean íoctha an teorainn ama, an uasmhéid laethúil teachtaireachtaí agus na fógraí.
+Tá plean saor in aisce ann, le teorainneacha. Baineann an plean íoctha an teorainn ama agus an uasmhéid laethúil teachtaireachtaí.
 ## An dteastaíonn cárta creidmheasa uaim chun tosú?
 Ní theastaíonn. Síníonn tú isteach le do ríomhphost agus deimhníonn tú go bhfuil tú 18 mbliana d’aois nó níos sine. Ní theastaíonn modh íocaíochta uait ach má roghnaíonn tú an plean íoctha. Féadfaidh na comhlachtaí IS cárta dá gcuid féin a iarraidh d’eochracha íoctha.
 ## Cén fáth a n-úsáidfinn níos mó ná IS amháin?
@@ -520,7 +520,5 @@ Ní osclaíonn CollabRater naisc chuig suíomhanna aitheanta do dhaoine fásta. 
 Tá an aip ar fáil i 33 theanga: gach ceann de 24 theanga oifigiúla an Aontais Eorpaigh, mar aon le hAraibis, Beangáilis, Hiondúis, Rúisis, Seapáinis, Sínis Shimplithe, Sínis Thraidisiúnta, Tuircis agus Úcráinis. Chun an teanga a athrú, oscail an roghchlár, tapáil Tuilleadh, ansin Socruithe, ansin Teanga. Do fhreagraí na IS is féidir leat rogha a dhéanamh as i bhfad níos mó teangacha.
 ## Conas a chealaím?
 Sa siopa ina n-íocann tú. Is leat an plean íoctha go deireadh na míosa.
-## Conas a bhainim na fógraí?
-Níl aon fhógraí ar an bplean íoctha.
 ## Conas a nuashonraím an aip?
 Oscail do shiopa aipeanna, aimsigh CollabRater agus roghnaigh Nuashonraigh. Fanann do chomhráite.

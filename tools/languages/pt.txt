@@ -35,8 +35,8 @@
 35|Alguns dados sobre o teu país não coincidiam. Uma pessoa vai verificá-los.
 36|A tua conta
 37|Sessão iniciada como {email}
-38|Plano: grátis. 10 horas por semana e 20 mensagens por dia nas IA integradas, com anúncios.
-39|Plano: pago. Sem limite de tempo, sem o máximo de 20 mensagens por dia, sem anúncios.
+38|Plano: grátis. 10 horas por semana e 20 mensagens por dia nas IA integradas.
+39|Plano: pago. Sem limite de tempo, sem o máximo de 20 mensagens por dia.
 40|Dispositivos com sessão iniciada
 41|Este dispositivo
 42|Terminar sessão
@@ -75,7 +75,7 @@
 75|Escolhe uma palavra-passe com 8 ou mais caracteres. Uma palavra-passe perdida não pode ser recuperada. As tuas chaves de IA não estão na cópia.
 76|Ficheiros grandes custam mais com a tua própria chave.
 77|Esta conta está bloqueada
-78|O CollabRater é para adultos com 18 anos ou mais, e esta conta pode ser de alguém mais novo. Se és adulto, confirma por e-mail e paga uma única vez 50 cêntimos com cartão para a desbloquear. Se estás em perigo, liga para o número de emergência local.
+78|O CollabRater é para adultos com 18 anos ou mais, e esta conta pode ser de alguém mais novo. Se és adulto, confirma por e-mail e paga uma única vez 2 dólares americanos com cartão para a desbloquear. Se estás em perigo, liga para o número de emergência local.
 79|Desbloquear a minha conta
 80|Podes cancelar a qualquer momento na loja onde pagaste. Manténs o plano pago até ao fim do mês.
 81|Chat
@@ -155,7 +155,7 @@
 157|Claro
 158|Ouvir
 159|ChatGPT, Claude, Gemini e Perplexity precisam da tua própria chave.
-160|{price} por mês: sem limite de tempo, sem o máximo de 20 mensagens por dia, sem anúncios. As IA são à parte.
+160|{price} por mês: sem limite de tempo, sem o máximo de 20 mensagens por dia. As IA são à parte.
 161|Ainda não tens chave? Começa com as IA grátis limitadas.
 162|Longa
 163|Aspeto
@@ -316,8 +316,8 @@
 321|O Gemini Flash é grátis porque a Google pode usar as tuas mensagens para melhorar os seus produtos, e há pessoas lá que as podem ler. Não envies nada privado.
 322|Vamos criar algo juntos
 323|A iniciar o CollabRater… {seconds} s
-324|O teu e-mail está confirmado. Se és adulto, paga uma única vez 50 cêntimos com cartão, depois volta e toca de novo no botão.
-325|Esta conta foi bloqueada por uma pessoa, por isso tem de ser uma pessoa a analisá-la.
+324|O teu e-mail está confirmado. Se és adulto, paga uma única vez 2 dólares americanos com cartão, depois volta e toca de novo no botão.
+325|Esta conta foi bloqueada por uma pessoa, por isso tem de ser uma pessoa a analisá-la. Pagar 2 dólares não a desbloqueia.
 326|Não foi possível enviar o e-mail. Tenta de novo daqui a um minuto.
 327|As IA grátis limitadas chegaram a um limite das empresas que as gerem. Tenta mais tarde ou usa a tua própria chave.
 328|As IA grátis limitadas ainda não estão disponíveis. Podes usar a tua própria chave.
@@ -626,7 +626,7 @@
 646|As respostas são lidas neste dispositivo por uma voz criada por computador.
 647|Última conversa, em segundos depois de parares de falar. As tuas palavras: {words}. Primeira resposta: {answer}. Primeiro som: {sound}.
 648|Videochamada
-649|Até 4 pessoas veem-se e ouvem-se. A imagem e o som vão encriptados pelo caminho. O CollabRater não consegue ver nem ouvir a chamada e não guarda nada dela.
+649|Até 8 pessoas veem-se e ouvem-se. A imagem e o som vão encriptados pelo caminho. O CollabRater não consegue ver nem ouvir a chamada e não guarda nada dela. Com mais de 4 pessoas, as imagens ficam mais pequenas para que todos os dispositivos acompanhem.
 650|Envia este convite aos outros. É válido durante 12 horas.
 651|Cola o convite que recebeste
 652|Desligar
@@ -634,7 +634,7 @@
 654|Outra câmara
 655|Ainda não está aqui mais ninguém.
 656|A ligar…
-657|Esta chamada está cheia. Não podem entrar mais de 4 pessoas.
+657|Esta chamada está cheia. Não podem entrar mais de 8 pessoas.
 658|Este convite já não é válido. Pede um novo.
 659|Os dispositivos não conseguem ligar-se um ao outro. Experimenta outra ligação à Internet.
 660|O CollabRater não consegue usar a câmara ou o microfone. Permite-os nas definições do teu dispositivo. Mesmo assim, podes ver e ouvir os outros.
