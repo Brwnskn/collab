@@ -717,5 +717,13 @@
   "payCloud": "CollabRater bezahlt deinen Cloud-Speicher nicht. Du wählst ihn selbst aus, und wenn er etwas kostet, bezahlst du das Unternehmen.",
   "noCookies": "Wir verwenden keine Cookies. Die Website merkt sich nur deine Sprache und deine Anmeldung, in deinem eigenen Browser. Wir speichern deine Chats, Fotos und Dateien nicht. Wir behalten nur, was dein Konto braucht, zum Beispiel deine E-Mail-Adresse. Wenn du bezahlst, hat das Zahlungsunternehmen deine Kartendaten, nicht wir.",
   "ownCloud": "Dein eigener Cloud-Speicher",
-  "galleryHere": "Hier erscheint nur, was auf diesem Gerät gespeichert ist."
+  "galleryHere": "Hier erscheint nur, was auf diesem Gerät gespeichert ist.",
+  "selectMany": "Auswählen",
+  "deleteMany": "Ausgewählte löschen ({n})",
+  "deleteManyAsk": "{n} ausgewählte löschen? Sie verschwinden für immer von diesem Gerät.",
+  "roomUsed": "Belegt {size} auf diesem Gerät",
+  "showAll": "Alle ansehen",
+  "toSection": "In einen Abschnitt verschieben",
+  "sectionName": "Name des Abschnitts. Leer lassen, um den Chat herauszunehmen.",
+  "whyEmail": "Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir."
 }

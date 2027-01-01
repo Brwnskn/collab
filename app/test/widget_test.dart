@@ -3012,6 +3012,54 @@ void main() {
       await close(tester, world);
     });
 
+    testWidgets('several things can be picked in the Library and deleted, and the app asks first', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w, c = w.current!;
+      c.title = 'Shop';
+      c.messages.add(Message(who: 'user', name: '', text: 'two files', files: [
+        for (final n in ['a', 'b']) Attachment(name: '$n.pdf', mime: 'application/pdf', bytes: Uint8List(2000)),
+      ]));
+      w.changed();
+      await menu(tester, more: false);
+      await tap(tester, find.byKey(const Key('gallery')));
+      expect(tester.widget<Text>(find.byKey(const Key('roomUsed'))).data, contains(sizeWords(4000)));
+      await tap(tester, find.byKey(const Key('galleryPart-files')));
+      await tap(tester, find.byKey(const Key('librarySelect')));
+      await tap(tester, find.byKey(const Key('tick-a.pdf')));
+      await tap(tester, find.byKey(const Key('libraryDelete')));
+      expect(c.messages.single.files, hasLength(2), reason: 'it asks first');
+      await tap(tester, find.byKey(const Key('yes')));
+      expect([for (final f in c.messages.single.files) f.name], ['b.pdf']);
+      expect(w.chats, contains(c), reason: 'the chat stays');
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
+    testWidgets('the menu shows the newest chats, and the user can put one under a heading of his own', (tester) async {
+      final world = await open(tester, signIn: true);
+      final w = world.w;
+      for (var i = 0; i < 14; i++) {
+        w.newChat();
+        w.current!
+          ..title = 'Chat $i'
+          ..messages.add(Message(who: 'user', name: '', text: 'words $i'));
+      }
+      w.chats.last.section = 'Work';
+      w.projects.addAll([Project(name: 'My shop'), Project(name: 'Garden')]);
+      w.changed();
+      await tester.pumpAndSettle();
+      await menu(tester, more: false);
+      expect(find.text('Work', skipOffstage: false), findsOneWidget);
+      expect(find.byKey(const Key('allChats'), skipOffstage: false), findsOneWidget);
+      expect(Chat.fromJson((jsonDecode(jsonEncode(w.chats.last.toJson())) as Map).cast()).section, 'Work');
+      await tap(tester, find.byKey(Key('project-${w.projects.first.id}')));
+      Finder inside(String name) => find.descendant(of: find.byType(Dialog), matching: find.text(name));
+      expect(inside('My shop'), findsOneWidget);
+      expect(inside('Garden'), findsNothing, reason: 'only this project opens');
+      expect(tester.takeException(), isNull);
+      await close(tester, world);
+    });
+
     test('the Library is sorted by year, month and day, newest first', () {
       final sorted = byMonth([(DateTime(2027, 1, 2), 'a'), (DateTime(2027, 1, 1), 'b'), (DateTime(2026, 12, 31, 9), 'c'), (DateTime(2026, 12, 31, 8), 'd')]);
       expect([for (final (year, _) in sorted) year], [2027, 2026], reason: 'a new year begins by itself');

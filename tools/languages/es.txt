@@ -738,3 +738,11 @@
 739|No usamos cookies. El sitio web solo recuerda tu idioma y tu inicio de sesión, en tu propio navegador. No guardamos tus chats, fotos ni archivos. Solo conservamos lo que tu cuenta necesita, como tu correo electrónico. Si pagas, la empresa de pagos guarda los datos de tu tarjeta, no nosotros.
 740|Tu propio almacenamiento en la nube
 741|Aquí solo aparece lo que está guardado en este dispositivo.
+742|Seleccionar
+743|Borrar lo seleccionado ({n})
+744|¿Borrar {n} seleccionados? Desaparecen para siempre de este dispositivo.
+745|Ocupa {size} en este dispositivo
+746|Mostrar todo
+747|Mover a una sección
+748|Nombre de la sección. Déjalo vacío para sacar el chat.
+749|Guardamos tu correo electrónico. Con él inicias sesión, y une tu cuenta con tu plan. Pagas a través de tu tienda de aplicaciones, así que ella tiene los datos de tu tarjeta y nosotros no.

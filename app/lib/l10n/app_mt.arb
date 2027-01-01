@@ -717,5 +717,13 @@
   "payCloud": "CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.",
   "noCookies": "Ma nużawx cookies. Is-sit jiftakar biss il-lingwa u d-dħul tiegħek, fil-browser tiegħek stess. Ma nissejvjawx iċ-chats, ir-ritratti jew il-fajls tiegħek. Inżommu biss dak li jeħtieġ il-kont tiegħek, bħall-indirizz tal-email. Jekk tħallas, id-dettalji tal-karta jżommhom il-kumpanija tal-ħlas, mhux aħna.",
   "ownCloud": "Il-ħażna cloud tiegħek",
-  "galleryHere": "Hawn jidher biss dak li hu ssejvjat fuq dan it-tagħmir."
+  "galleryHere": "Hawn jidher biss dak li hu ssejvjat fuq dan it-tagħmir.",
+  "selectMany": "Agħżel",
+  "deleteMany": "Ħassar magħżula ({n})",
+  "deleteManyAsk": "Tħassar {n} magħżula? Jitilqu għal dejjem minn dan it-tagħmir.",
+  "roomUsed": "Jieħu {size} fuq dan it-tagħmir",
+  "showAll": "Uri kollox",
+  "toSection": "Mexxi għal taqsima",
+  "sectionName": "Isem it-taqsima. Ħallih vojt biex toħroġ iċ-chat.",
+  "whyEmail": "Inżommu l-indirizz tal-email tiegħek. Bih tidħol, u jorbot il-kont mal-pjan tiegħek. Tħallas mill-ħanut tal-apps, għalhekk id-dettalji tal-karta għandu l-ħanut u mhux aħna."
 }

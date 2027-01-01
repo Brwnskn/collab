@@ -734,3 +734,11 @@
 739|Vi använder inga cookies. Webbplatsen minns bara ditt språk och din inloggning, i din egen webbläsare. Vi sparar inte dina chattar, foton eller filer. Vi behåller bara det ditt konto behöver, till exempel din e-postadress. Om du betalar har betalföretaget dina kortuppgifter, inte vi.
 740|Din egen molnlagring
 741|Här visas bara det som är sparat på den här enheten.
+742|Välj
+743|Ta bort valda ({n})
+744|Ta bort {n} valda? De försvinner för alltid från den här enheten.
+745|Tar {size} på den här enheten
+746|Visa alla
+747|Flytta till en sektion
+748|Sektionens namn. Lämna tomt för att ta ut chatten.
+749|Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi.

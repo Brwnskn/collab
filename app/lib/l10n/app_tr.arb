@@ -717,5 +717,13 @@
   "payCloud": "CollabRater bulut depolamanın parasını ödemez. Onu sen seçersin, ücreti varsa o şirkete ödersin.",
   "noCookies": "Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.",
   "ownCloud": "Kendi bulut depolaman",
-  "galleryHere": "Burada yalnızca bu cihazda kayıtlı olanlar görünür."
+  "galleryHere": "Burada yalnızca bu cihazda kayıtlı olanlar görünür.",
+  "selectMany": "Seç",
+  "deleteMany": "Seçilenleri sil ({n})",
+  "deleteManyAsk": "Seçilen {n} öğe silinsin mi? Bu cihazdan kalıcı olarak silinirler.",
+  "roomUsed": "Bu cihazda {size} yer kaplıyor",
+  "showAll": "Tümünü göster",
+  "toSection": "Bölüme taşı",
+  "sectionName": "Bölümün adı. Sohbeti çıkarmak için boş bırak.",
+  "whyEmail": "E-posta adresini saklıyoruz. Onunla oturum açarsın ve hesabını planına bağlar. Uygulama mağazan üzerinden ödersin, bu yüzden kart bilgilerin mağazadadır, bizde değil."
 }

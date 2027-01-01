@@ -717,5 +717,13 @@
   "payCloud": "CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.",
   "noCookies": "Ne uporabljamo piškotkov. Spletna stran si zapomni samo tvoj jezik in prijavo, v tvojem brskalniku. Tvojih klepetov, fotografij in datotek ne shranjujemo. Hranimo samo to, kar potrebuje tvoj račun, na primer e-poštni naslov. Če plačaš, ima podatke o kartici plačilno podjetje, ne mi.",
   "ownCloud": "Tvoja shramba v oblaku",
-  "galleryHere": "Tu je prikazano samo to, kar je shranjeno v tej napravi."
+  "galleryHere": "Tu je prikazano samo to, kar je shranjeno v tej napravi.",
+  "selectMany": "Izberi",
+  "deleteMany": "Izbriši izbrano ({n})",
+  "deleteManyAsk": "Izbrišem izbrano ({n})? Iz te naprave izgine za vedno.",
+  "roomUsed": "V tej napravi zasede {size}",
+  "showAll": "Pokaži vse",
+  "toSection": "Premakni v razdelek",
+  "sectionName": "Ime razdelka. Pusti prazno, če želiš klepet vzeti ven.",
+  "whyEmail": "Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi."
 }

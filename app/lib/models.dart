@@ -370,7 +370,7 @@ class Chat {
         },
         quick: _list(j['quick'], Job.fromJson),
         team: j['team'] == null ? null : TeamRun.fromJson((j['team'] as Map).cast()),
-      );
+      )..section = j['section'] ?? '';
   final String id;
   String title;
   /// In the order they sit: the one across from the user first. No one leads.
@@ -397,6 +397,9 @@ class Chat {
   /// Stays at the top of the recent chats.
   bool pinned;
   String? project;
+
+  /// The user's own heading in the menu that it stands under, or nothing.
+  String section = '';
   Json toJson() => {
         'id': id,
         'title': title,
@@ -407,6 +410,7 @@ class Chat {
         'web': web,
         'crisis': crisis,
         'pinned': pinned,
+        if (section.isNotEmpty) 'section': section,
         'project': project,
         'privates': {for (final e in privates.entries) e.key: [for (final m in e.value) m.toJson()]},
         'quick': [for (final q in quick) q.toJson()],

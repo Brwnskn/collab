@@ -734,3 +734,11 @@
 739|Nepoužívame cookies. Web si pamätá len tvoj jazyk a prihlásenie, v tvojom vlastnom prehliadači. Neukladáme tvoje čety, fotky ani súbory. Uchovávame len to, čo potrebuje tvoj účet, napríklad e-mailovú adresu. Keď platíš, údaje o karte má platobná spoločnosť, nie my.
 740|Tvoje vlastné cloudové úložisko
 741|Tu sa zobrazuje len to, čo je uložené v tomto zariadení.
+742|Vybrať
+743|Zmazať vybrané ({n})
+744|Zmazať vybrané ({n})? Z tohto zariadenia zmiznú navždy.
+745|Zaberá {size} v tomto zariadení
+746|Zobraziť všetko
+747|Presunúť do sekcie
+748|Názov sekcie. Nechaj prázdne, ak chceš čet vybrať von.
+749|Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my.

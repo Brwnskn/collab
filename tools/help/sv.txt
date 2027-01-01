@@ -214,6 +214,8 @@ Vakthunden kan missa ett fel eller ifrågasätta något som är rätt, så att i
 Tryck på Tillfällig chatt för något du inte vill spara. Den sparas inte och är borta när du stänger appen.
 ## Hitta, byt namn på och ta bort chattar
 Dina chattar finns i menyn till vänster. Vill du hitta en trycker du på förstoringsglaset bredvid Senaste chattar och skriver. Tryck på de tre prickarna bredvid en chatt för att byta namn på den, flytta den till ett projekt, spara den eller ta bort den. Det går inte att ångra en borttagning.
+Menyn visar dina senaste chattar. Visa alla öppnar alla chattar i biblioteket. Med Flytta till en sektion, i menyn med tre punkter, lägger du en chatt under en egen rubrik.
+Varje projekt har också en egen rad i menyn. Tryck på den för att gå direkt till projektet.
 ## Spara en chatt som Word eller PDF
 Tryck på de tre prickarna bredvid chatten och sedan på Spara som Word eller Spara som PDF.
 Kopiera hela chatten: välj bara text och källor, bara bilderna eller allt. Allt sparas som en ZIP-fil bland dina hämtade filer, med bilder, filer och färdigt arbete. Appen visar först hur mycket plats den tar. Privata samtal ingår inte.
@@ -223,6 +225,7 @@ Biblioteket sparar själv dina bilder, dokument och filer. Dokument och Word-for
 Öppna menyn och tryck på Bibliotek. Där finns bilderna du har lagt till och bilderna som AI:erna har gjort, från alla dina chattar. Tryck på Kopiera under en bild för att klistra in den någon annanstans, eller på Spara för att lägga den bland dina hämtade filer. Om en enhet inte kan kopiera bilder sparar appen bilden i stället.
 Allt är ordnat efter år, månad och dag. Överst väljer du foton, färdigt arbete, filer eller chattar. Med sparaknappen i en månad sparar du hela månaden i en fil, till exempel på en separat disk.
 Biblioteket rymmer mycket och fylls snabbt. Många bilder kan göra din enhet långsam. Det är bäst att spara dem på en annan enhet. Ha en säkerhetskopia på två enheter.
+Tryck på Välj, välj det du inte längre behöver och ta bort det. Appen frågar först. Tar du bort en bild eller fil finns chatten kvar.
 CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.
 ## Var dina nedladdningar hamnar
 Nedladdningar hamnar i en mapp som heter CollabRater, i mappen för hämtade filer på din egen enhet. Appen skapar mapparna själv:
@@ -513,6 +516,7 @@ Ja, om krediter ingår i ditt abonnemang. Det gör de i Claude Max, Ultra och Te
 Ja, med ChatGPT Pro eller Business: i de abonnemangen ingår krediter. Öppna inställningarna i ChatGPT, sedan Billing, och hämta API-krediterna. Skapa sedan en nyckel på platform.openai.com i samma organisation och klistra in den i CollabRater under ChatGPT. Alla får dem inte: du måste äga både abonnemanget eller Business-arbetsytan och API-organisationen, använda samma e-postadress för båda, och det betalda abonnemanget måste vara minst sju dagar gammalt. Gratis provperioder räknas inte. ChatGPT Plus har inga krediter, så nyckeln betalas separat. Skriv aldrig ditt ChatGPT-lösenord i CollabRater.
 ## Kan ni se mina chattar?
 Nej. Dina chattar sparas på din enhet, inte hos oss. Dina meddelanden går direkt till AI-företagen vars nycklar du har lagt till. En av de AI:erna kontrollerar dem först av säkerhetsskäl.
+Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi.
 ## Ser AI-företagen mina chattar?
 Ja. Varje AI du använder får chatten, annars skulle den inte kunna svara. Varje företag har sin egen integritetspolicy.
 ## Fungerar det utan internet?

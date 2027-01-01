@@ -734,3 +734,11 @@
 739|Nem használunk sütiket. A webhely csak a nyelvedet és a bejelentkezésedet jegyzi meg, a saját böngésződben. Nem mentjük el a csevegéseidet, fotóidat és fájljaidat. Csak azt őrizzük meg, amire a fiókodnak szüksége van, például az e-mail-címedet. Ha fizetsz, a kártyaadataidat a fizetési cég őrzi, nem mi.
 740|A saját felhőtárhelyed
 741|Itt csak az látszik, ami ezen az eszközön van mentve.
+742|Kijelölés
+743|Kijelöltek törlése ({n})
+744|Törlöd a kijelölteket ({n})? Végleg eltűnnek erről az eszközről.
+745|{size} helyet foglal ezen az eszközön
+746|Összes megjelenítése
+747|Áthelyezés szakaszba
+748|A szakasz neve. Hagyd üresen, ha ki akarod venni a csevegést.
+749|Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk.

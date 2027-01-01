@@ -213,6 +213,8 @@ D’fhéadfadh an Faireoir botún a chailleadh nó amhras a chaitheamh ar rud at
 Tapáil Comhrá sealadach do rud nach dteastaíonn uait a choinneáil. Ní shábháiltear é, agus imíonn sé nuair a dhúnann tú an aip.
 ## Aimsigh, athainmnigh agus scrios comhráite
 Tá do chomhráite liostaithe sa roghchlár ar chlé. Chun ceann a aimsiú, tapáil an gloine formhéadúcháin in aice le Comhráite le déanaí agus scríobh. Tapáil na trí phonc in aice le comhrá chun é a athainmniú, a bhogadh go tionscadal, a shábháil nó a scriosadh. Ní féidir scriosadh a chealú.
+Taispeánann an roghchlár na comhráite is nuaí. Osclaíonn Taispeáin gach rud gach comhrá sa leabharlann. Le Bog go rannóg, sa roghchlár trí phonc, cuireann tú comhrá faoi do cheannteideal féin.
+Tá a líne féin sa roghchlár ag gach tionscadal freisin. Tapáil í chun dul díreach isteach sa tionscadal sin.
 ## Sábháil comhrá mar Word nó PDF
 Tapáil na trí phonc in aice leis an gcomhrá, ansin Sábháil mar Word nó Sábháil mar PDF.
 Cóipeáil an comhrá ar fad: roghnaigh an téacs agus na foinsí amháin, na pictiúir amháin, nó gach rud. Sábháiltear gach rud mar aon chomhad ZIP amháin i d’íoslódálacha, leis na pictiúir, na comhaid agus an obair chríochnaithe. Taispeánann an aip ar dtús cé mhéad spáis a thógann sé. Níl comhráite príobháideacha ann.
@@ -222,6 +224,7 @@ Coinníonn an leabharlann do phictiúir, do dhoiciméid agus do chomhaid uaithi 
 Oscail an roghchlár agus tapáil Leabharlann. Taispeánann sé na pictiúir a chuir tú leis agus na pictiúir a rinne na IS, ó do chomhráite go léir. Faoi phictiúr, tapáil Cóipeáil chun é a ghreamú in áit eile, nó Sábháil chun é a chur i d’íoslódálacha. Mura féidir le gléas pictiúir a chóipeáil, sábhálann an aip an pictiúr.
 Tá gach rud curtha in ord de réir bliana, míosa agus lae. Ag an mbarr roghnaíonn tú grianghraif, obair chríochnaithe, comhaid nó comhráite. Leis an gcnaipe sábhála laistigh de mhí, sábhálann tú an mhí ar fad in aon chomhad amháin, mar shampla ar dhiosca ar leith.
 Coinníonn an leabharlann go leor agus líonann sí go tapa. Is féidir le go leor pictiúr do ghléas a mhoilliú. Is fearr iad a stóráil ar ghléas eile. Coinnigh cúltaca ar dhá ghléas.
+Tapáil Roghnaigh, marcáil an rud nach bhfuil uait a thuilleadh agus scrios é. Fiafraíonn an aip ar dtús. Má scriosann tú pictiúr nó comhad, fanann an comhrá.
 Ní íocann CollabRater as do stóras néil. Roghnaíonn tú féin é, agus má tá costas air, íocann tú an comhlacht sin.
 ## Cá dtéann d’íoslódálacha
 Téann íoslódálacha chuig fillteán darb ainm CollabRater, taobh istigh d’fhillteán íoslódálacha do ghléis. Déanann an aip na fillteáin duit:
@@ -512,6 +515,7 @@ Is féidir, má thagann creidmheasanna le do phlean. Tagann siad le Claude Max, 
 Is féidir, le ChatGPT Pro nó Business: tá creidmheasanna sna pleananna sin. In ChatGPT, oscail Socruithe, ansin Billing, agus éiligh na creidmheasanna API. Ansin déan eochair ag platform.openai.com san eagraíocht chéanna agus greamaigh í in CollabRater faoi ChatGPT. Ní fhaigheann gach duine iad: caithfidh tú a bheith i d’úinéir ar an síntiús nó ar an spás oibre Business agus ar an eagraíocht API freisin, an seoladh ríomhphoist céanna a úsáid don dá cheann, agus síntiús íoctha atá seacht lá d’aois ar a laghad a bheith agat. Ní áirítear trialacha saor in aisce. Níl aon chreidmheas in ChatGPT Plus, mar sin gearrtar táille ar leith ar an eochair. Ná clóscríobh do phasfhocal ChatGPT in CollabRater riamh.
 ## An féidir libh mo chomhráite a fheiceáil?
 Ní féidir. Stóráiltear do chomhráite ar do ghléas, ní againne. Téann do theachtaireachtaí díreach chuig na comhlachtaí IS ar chuir tú a n-eochracha leis. Seiceálann ceann de na IS sin iad ar dtús ar mhaithe le sábháilteacht.
+Coinnímid do sheoladh ríomhphoist. Síníonn tú isteach leis, agus nascann sé do chuntas le do phlean. Íocann tú trí do shiopa aipeanna, mar sin is ag an siopa atá sonraí do chárta, ní againne.
 ## An bhfeiceann na comhlachtaí IS mo chomhráite?
 Feiceann. Faigheann gach IS a úsáideann tú an comhrá, nó ní fhéadfadh sí freagairt. Tá a rialacha príobháideachais féin ag gach comhlacht.
 ## An oibríonn sé gan idirlíon?

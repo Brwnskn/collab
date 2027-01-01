@@ -213,6 +213,8 @@ Der Wachhund kann einen Fehler übersehen oder etwas Richtiges anzweifeln. Kein 
 Tippe auf „Temporärer Chat“ für etwas, das du nicht behalten willst. Er wird nicht gespeichert und ist weg, wenn du die App schließt.
 ## Chats finden, umbenennen und löschen
 Deine Chats stehen links im Menü. Um einen zu finden, tippe auf die Lupe neben „Letzte Chats“ und schreib etwas. Tippe auf die drei Punkte neben einem Chat, um ihn umzubenennen, in ein Projekt zu verschieben, zu speichern oder zu löschen. Löschen lässt sich nicht rückgängig machen.
+Das Menü zeigt deine neuesten Chats. „Alle ansehen“ öffnet jeden Chat in der Bibliothek. Mit „In einen Abschnitt verschieben“ im Drei-Punkte-Menü setzt du einen Chat unter eine eigene Überschrift.
+Jedes Projekt hat auch eine eigene Zeile im Menü. Tippe darauf, um direkt in dieses Projekt zu gehen.
 ## Einen Chat als Word oder PDF speichern
 Tippe neben dem Chat auf die drei Punkte, dann auf „Als Word speichern“ oder „Als PDF speichern“.
 „Ganzen Chat kopieren“: Wähle nur Text und Quellen, nur die Bilder oder alles. Alles wird als eine ZIP-Datei in deinen Downloads gespeichert, mit Bildern, Dateien und fertigen Arbeiten. Die App zeigt vorher, wie viel Platz das braucht. Private Gespräche sind nicht dabei.
@@ -222,6 +224,7 @@ Die Bibliothek bewahrt deine Bilder, Dokumente und Dateien von selbst auf. Dokum
 Öffne das Menü und tippe auf „Bibliothek“. Dort sind die Bilder, die du hinzugefügt hast, und die Bilder, die die KIs gemacht haben, aus allen deinen Chats. Tippe unter einem Bild auf „Kopieren“, um es woanders einzufügen, oder auf „Speichern“, um es in deine Downloads zu legen. Wo ein Gerät keine Bilder kopieren kann, speichert die App das Bild stattdessen.
 Alles ist nach Jahr, Monat und Tag geordnet. Oben wählst du Fotos, fertige Arbeiten, Dateien oder Chats. Mit „Speichern“ in einem Monat sicherst du den ganzen Monat in einer Datei, zum Beispiel auf einer eigenen Festplatte.
 In die Bibliothek passt viel, und sie füllt sich schnell. Viele Bilder können dein Gerät langsamer machen. Am besten speicherst du sie auf einem anderen Gerät. Bewahre eine Sicherung auf zwei Geräten auf.
+Tippe auf „Auswählen“, wähle, was du nicht mehr brauchst, und lösche es. Die App fragt vorher nach. Löschst du ein Bild oder eine Datei, bleibt der Chat.
 CollabRater bezahlt deinen Cloud-Speicher nicht. Du wählst ihn selbst aus, und wenn er etwas kostet, bezahlst du das Unternehmen.
 ## Wo deine Downloads landen
 Downloads kommen in einen Ordner namens CollabRater, im Ordner „Downloads“ auf deinem eigenen Gerät. Die App legt die Ordner selbst an:
@@ -511,6 +514,7 @@ Ja, wenn dein Tarif Guthaben enthält. Das gilt für Claude Max, Ultra und Team 
 Ja, mit ChatGPT Pro oder Business: Diese Tarife enthalten Guthaben. Öffne in ChatGPT die Einstellungen, dann Billing, und fordere die API-Credits an. Erstelle danach auf platform.openai.com in derselben Organisation einen Schlüssel und füge ihn in CollabRater unter ChatGPT ein. Das bekommt nicht jeder: Das Abo oder der Business-Arbeitsbereich und die API-Organisation müssen dir gehören, beide brauchen dieselbe E-Mail-Adresse, und das bezahlte Abo muss mindestens sieben Tage alt sein. Kostenlose Testphasen zählen nicht. ChatGPT Plus enthält kein Guthaben, daher wird der Schlüssel dort extra berechnet. Gib dein ChatGPT-Passwort nie in CollabRater ein.
 ## Könnt ihr meine Chats sehen?
 Nein. Deine Chats sind auf deinem Gerät gespeichert, nicht bei uns. Deine Nachrichten gehen direkt an die KI-Unternehmen, deren Schlüssel du hinzugefügt hast. Eine dieser KIs prüft sie vorher auf Sicherheit.
+Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir.
 ## Sehen die KI-Unternehmen meine Chats?
 Ja. Jede KI, die du nutzt, bekommt den Chat, sonst könnte sie nicht antworten. Jedes Unternehmen hat seine eigene Datenschutzerklärung.
 ## Funktioniert es ohne Internet?

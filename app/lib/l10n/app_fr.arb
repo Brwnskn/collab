@@ -717,5 +717,13 @@
   "payCloud": "CollabRater ne paie pas ton stockage cloud. Tu le choisis toi-même et, s’il coûte quelque chose, tu paies cette entreprise.",
   "noCookies": "Nous n’utilisons pas de cookies. Le site retient seulement ta langue et ta connexion, dans ton propre navigateur. Nous n’enregistrons pas tes discussions, tes photos ni tes fichiers. Nous gardons seulement ce qu’il faut pour ton compte, comme ton adresse e-mail. Si tu paies, c’est l’entreprise de paiement qui garde les données de ta carte, pas nous.",
   "ownCloud": "Ton propre stockage cloud",
-  "galleryHere": "Seul ce qui est enregistré sur cet appareil apparaît ici."
+  "galleryHere": "Seul ce qui est enregistré sur cet appareil apparaît ici.",
+  "selectMany": "Sélectionner",
+  "deleteMany": "Supprimer la sélection ({n})",
+  "deleteManyAsk": "Supprimer les {n} éléments sélectionnés ? Ils quittent cet appareil pour toujours.",
+  "roomUsed": "Occupe {size} sur cet appareil",
+  "showAll": "Tout afficher",
+  "toSection": "Déplacer dans une section",
+  "sectionName": "Nom de la section. Laisse vide pour en sortir la discussion.",
+  "whyEmail": "Nous gardons ton adresse e-mail. Elle te sert à te connecter et relie ton compte à ton forfait. Tu paies par ta boutique d’applications : c’est elle qui a les données de ta carte, pas nous."
 }

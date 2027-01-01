@@ -734,3 +734,11 @@
 739|Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.
 740|Twoje miejsce w chmurze
 741|Tutaj widać tylko to, co jest zapisane na tym urządzeniu.
+742|Wybierz
+743|Usuń wybrane ({n})
+744|Usunąć wybrane ({n})? Znikną z tego urządzenia na zawsze.
+745|Zajmuje {size} na tym urządzeniu
+746|Pokaż wszystko
+747|Przenieś do sekcji
+748|Nazwa sekcji. Zostaw puste, aby wyjąć czat.
+749|Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my.

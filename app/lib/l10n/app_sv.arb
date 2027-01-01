@@ -717,5 +717,13 @@
   "payCloud": "CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.",
   "noCookies": "Vi använder inga cookies. Webbplatsen minns bara ditt språk och din inloggning, i din egen webbläsare. Vi sparar inte dina chattar, foton eller filer. Vi behåller bara det ditt konto behöver, till exempel din e-postadress. Om du betalar har betalföretaget dina kortuppgifter, inte vi.",
   "ownCloud": "Din egen molnlagring",
-  "galleryHere": "Här visas bara det som är sparat på den här enheten."
+  "galleryHere": "Här visas bara det som är sparat på den här enheten.",
+  "selectMany": "Välj",
+  "deleteMany": "Ta bort valda ({n})",
+  "deleteManyAsk": "Ta bort {n} valda? De försvinner för alltid från den här enheten.",
+  "roomUsed": "Tar {size} på den här enheten",
+  "showAll": "Visa alla",
+  "toSection": "Flytta till en sektion",
+  "sectionName": "Sektionens namn. Lämna tomt för att ta ut chatten.",
+  "whyEmail": "Vi sparar din e-postadress. Du loggar in med den, och den kopplar ditt konto till din plan. Du betalar via din appbutik, så den har dina kortuppgifter och inte vi."
 }

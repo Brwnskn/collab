@@ -1,15 +1,15 @@
 # The proof for every failure
 Written by tools/check_proof.py from records/failure_proof.txt and from real test results. Do not change it by hand.
 
-167 failures:
+168 failures:
 - 30 PROVEN for exactly these files: every test named passed now.
 - 75 PROVEN FOR AN OLDER VERSION only: every test named passed, but the app was changed after that.
-- 35 NOT PROVEN: at least one test named has not run, was skipped or failed.
+- 36 NOT PROVEN: at least one test named has not run, was skipped or failed.
 - 24 WITHOUT an automatic test.
 - 3 OPEN: not solved yet, whatever their tests say.
 
-Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 7dfb618eb358a453.
-App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 3a6bdcd6ac62fd9c, so the app has changed since.
+Server tests: 83 of 83 passed, run by this program on Jan 01, 2027, server files 37f5fa858e328613.
+App tests: 351 passed, 77 skipped, 0 failed. 231 of the passed ones are named in the log, and only those count here. GitHub, Linux, 2026-12-31, run 53095729315, version 874c4f9, app files 18b0899e432637a0. The app files here are 3bfa312bb563908b, so the app has changed since.
 A proof shows what a test looks at. "Still needed" is what no test can show. What each failure is, and its status, stands in FAILURE_REGISTER.md.
 
 ## F01: PROVEN
@@ -1408,3 +1408,12 @@ A proof shows what a test looks at. "Still needed" is what no test can show. Wha
   - “a scheduled item repeats on the right days, is done by the chosen AI, and is never started again and again” in `app/test/widget_test.dart`: NOT RUN YET
   - “the form for a scheduled item has what, when, how often and who” in `app/test/widget_test.dart`: NOT RUN YET
 - **Still needed:** Schedule something for ten minutes from now on a real phone, close the app, lock the phone and wait for the notice.
+
+## F168: NOT PROVEN
+- **How to see it:** Try to remove one picture, or ten old chats.
+- **Cause:** Only a whole chat could be deleted, one at a time.
+- **Files:** app/lib/gallery.dart, app/lib/screen.dart, app/lib/workspace.dart
+- **Test results:**
+  - “several things can be picked in the Library and deleted, and the app asks first” in `app/test/widget_test.dart`: NOT RUN YET
+  - “the menu shows the newest chats, and the user can put one under a heading of his own” in `app/test/widget_test.dart`: NOT RUN YET
+- **Still needed:** Delete three pictures on a phone and see that their chats are still there.

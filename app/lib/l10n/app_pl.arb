@@ -717,5 +717,13 @@
   "payCloud": "CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.",
   "noCookies": "Nie używamy plików cookie. Strona pamięta tylko twój język i logowanie, w twojej własnej przeglądarce. Nie zapisujemy twoich czatów, zdjęć ani plików. Zachowujemy tylko to, czego potrzebuje twoje konto, na przykład adres e-mail. Jeśli płacisz, dane karty ma firma płatnicza, a nie my.",
   "ownCloud": "Twoje miejsce w chmurze",
-  "galleryHere": "Tutaj widać tylko to, co jest zapisane na tym urządzeniu."
+  "galleryHere": "Tutaj widać tylko to, co jest zapisane na tym urządzeniu.",
+  "selectMany": "Wybierz",
+  "deleteMany": "Usuń wybrane ({n})",
+  "deleteManyAsk": "Usunąć wybrane ({n})? Znikną z tego urządzenia na zawsze.",
+  "roomUsed": "Zajmuje {size} na tym urządzeniu",
+  "showAll": "Pokaż wszystko",
+  "toSection": "Przenieś do sekcji",
+  "sectionName": "Nazwa sekcji. Zostaw puste, aby wyjąć czat.",
+  "whyEmail": "Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my."
 }

@@ -213,6 +213,8 @@ L-Għassies jista’ ma jindunax bi żball jew jiddubita minn xi ħaġa tajba, g
 Agħfas Chat temporanja għal xi ħaġa li ma tridx iżżomm. Ma tinżammx, u tmur meta tagħlaq l-app.
 ## Sib, semmi mill-ġdid u ħassar chats
 Iċ-chats tiegħek huma elenkati fil-menu fuq ix-xellug. Biex issib waħda, agħfas il-lenti ħdejn Chats riċenti u ikteb. Agħfas it-tliet tikek ħdejn chat biex tibdlilha isimha, tmexxiha għal proġett, iżżommha jew tħassarha. It-tħassir ma jistax jitreġġa’ lura.
+Il-menu juri l-aktar chats ġodda. Uri kollox jiftaħ kull chat fil-librerija. B’Mexxi għal taqsima, fil-menu bi tliet tikek, tpoġġi chat taħt titlu tiegħek.
+Kull proġett għandu wkoll ringiela tiegħu fil-menu. Missha biex tidħol dritt f’dak il-proġett.
 ## Żomm chat bħala Word jew PDF
 Agħfas it-tliet tikek ħdejn iċ-chat, imbagħad Żomm bħala Word jew Żomm bħala PDF.
 Ikkopja ċ-chat kollha: agħżel it-test u s-sorsi biss, l-istampi biss, jew kollox. Kollox jinżamm bħala fajl ZIP wieħed fid-downloads tiegħek, bl-istampi, il-fajls u x-xogħol lest. L-app l-ewwel turi kemm jieħu spazju. Il-konversazzjonijiet privati mhumiex inklużi.
@@ -222,6 +224,7 @@ Il-librerija żżomm waħedha l-istampi, id-dokumenti u l-fajls tiegħek. Id-dok
 Iftaħ il-menu u agħfas Librerija. Turi l-istampi li żidt int u l-istampi li għamlet l-IA, miċ-chats kollha tiegħek. Taħt stampa, agħfas Ikkopja biex twaħħalha x’imkien ieħor, jew Żomm biex tpoġġiha fid-downloads tiegħek. Fejn tagħmir ma jistax jikkopja stampi, l-app iżżomm l-istampa minflok.
 Kollox hu rranġat skont is-sena, ix-xahar u l-jum. Fuq nett tagħżel ritratti, xogħol lest, fajls jew chats. Bil-buttuna tas-salvataġġ f’xahar tissejvja x-xahar kollu f’fajl wieħed, pereżempju fuq disk separat.
 Il-librerija żżomm ħafna u timtela malajr. Ħafna stampi jistgħu jnaqqsu l-veloċità tat-tagħmir tiegħek. L-aħjar li taħżinhom fuq tagħmir ieħor. Żomm backup fuq żewġ tagħmiriet.
+Agħfas Agħżel, immarka dak li m’għandekx bżonn aktar u ħassru. L-app l-ewwel tistaqsi. Jekk tħassar stampa jew fajl, iċ-chat tibqa’.
 CollabRater ma jħallasx għall-ħażna cloud tiegħek. Tagħżilha int, u jekk tiswa xi ħaġa, tħallas lil dik il-kumpanija.
 ## Fejn imorru l-fajls li tniżżel
 Dak li tniżżel imur f’folder jismu CollabRater, ġol-folder tad-downloads tal-apparat tiegħek. L-app toħloq il-folders għalik:
@@ -512,6 +515,7 @@ Iva, jekk il-pjan tiegħek jinkludi krediti. Claude Max, Ultra u Team jinkluduho
 Iva, b’ChatGPT Pro jew Business: dawn il-pjanijiet jinkludu krediti. F’ChatGPT iftaħ is-Settings, imbagħad Billing, u itlob il-krediti tal-API. Imbagħad oħloq ċavetta fuq platform.openai.com fl-istess organizzazzjoni u waħħalha f’CollabRater taħt ChatGPT. Mhux kulħadd jeħodhom: trid tkun is-sid tal-abbonament jew tal-ispazju tax-xogħol Business u anke tal-organizzazzjoni tal-API, tuża l-istess indirizz tal-email għat-tnejn, u jkollok abbonament imħallas li ilu għaddej mill-inqas sebat ijiem. Il-provi bla ħlas ma jgħoddux. ChatGPT Plus ma jinkludix krediti, għalhekk iċ-ċavetta titħallas għaliha. Qatt tikteb il-password ta’ ChatGPT f’CollabRater.
 ## Tistgħu taraw iċ-chats tiegħi?
 Le. Iċ-chats tiegħek jinżammu fuq l-apparat tiegħek, mhux għandna. Il-messaġġi tiegħek imorru dritt għand il-kumpaniji tal-IA li żidt iċ-ċwievet tagħhom. Waħda minn dawk l-IA l-ewwel tiċċekkjahom għas-sigurtà.
+Inżommu l-indirizz tal-email tiegħek. Bih tidħol, u jorbot il-kont mal-pjan tiegħek. Tħallas mill-ħanut tal-apps, għalhekk id-dettalji tal-karta għandu l-ħanut u mhux aħna.
 ## Il-kumpaniji tal-IA jaraw iċ-chats tiegħi?
 Iva. Kull IA li tuża tirċievi l-konversazzjoni, inkella ma tkunx tista’ tirrispondi. Kull kumpanija għandha r-regoli tagħha dwar il-privatezza.
 ## Jaħdem mingħajr internet?

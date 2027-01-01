@@ -223,6 +223,8 @@ The Watchdog can miss a mistake or question something that is right, so no box d
 Tap Temporary chat for something you don’t want to keep. It is not saved, and it is gone when you close the app.
 ## Find, rename and delete chats
 Your chats are listed in the menu on the left. To find one, tap the magnifying glass beside Recent chats and type. Tap the three dots beside a chat to rename it, move it to a project, save it or delete it. Deleting cannot be undone.
+The menu shows your newest chats. Show all opens every chat in the Library. With Move to a section, in the three-dot menu, you put a chat under a heading of your own.
+Each project also has its own line in the menu. Tap it to go straight into that project.
 ## Save a chat as Word or PDF
 Tap the three dots beside the chat, then Save as Word or Save as PDF.
 Copy whole chat: choose only the words and sources, only the pictures, or everything. Everything is saved as one ZIP file in your downloads, with the pictures, files and finished work. The app first shows how much space it takes up. Private conversations are not included.
@@ -232,6 +234,7 @@ The Library keeps your pictures, documents and files by itself. Documents and Wo
 Open the menu and tap Library. It shows the pictures you added and the pictures the AIs made, from all your chats. Under a picture, tap Copy to paste it somewhere else, or Save to put it in your downloads. Where a device can’t copy pictures, the app saves the picture instead.
 Everything is sorted by year, month and day. At the top you choose photos, finished work, files or chats. With Save inside a month you save all of that month in one file, for example to a separate disk.
 The Library holds a lot, and it fills up quickly. Many pictures can slow your device down. It’s best to store them on a separate device. Keep a backup on two devices.
+Tap Select, choose what you no longer need and tap Delete. The app asks first. If you delete a picture or a file, the chat stays.
 CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 ## Where your downloads go
 Downloads go into a folder named CollabRater, inside Downloads on your own device. The app makes the folders by itself:
@@ -531,6 +534,7 @@ Yes, if your plan includes credits. Claude Max, Ultra and Team do, and so do Goo
 Yes, with ChatGPT Pro or Business: these plans include credits. In ChatGPT, open Settings, then Billing, and claim the API credits. Then make a key at platform.openai.com in the same organization and paste it in CollabRater under ChatGPT. Not everyone gets them: you must own the subscription or the Business workspace and also the API organization, use the same email address for both, and have a paid subscription that is at least seven days old. Free trials don’t count. ChatGPT Plus includes no credits, so its key is billed separately. Never type your ChatGPT password into CollabRater.
 ## Can you see my chats?
 No. Your chats are saved on your device, not with us. Your messages go straight to the AI companies whose keys you added. One of those AIs checks them for safety first.
+We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not.
 ## Do the AI companies see my chats?
 Yes. Each AI you use receives the chat, or it could not answer. Each company has its own privacy policy.
 ## Does it work without internet?

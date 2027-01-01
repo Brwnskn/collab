@@ -214,6 +214,8 @@ Primer: UI pravi, da popravilo stane 300 $, a ne navede vira. Čuvaj ti svetuje,
 Tapni Začasni klepet za nekaj, česar ne želiš obdržati. Ne shrani se in izgine, ko zapreš aplikacijo.
 ## Poišči, preimenuj in izbriši klepete
 Tvoji klepeti so v meniju na levi. Če želiš katerega najti, tapni povečevalno steklo ob Nedavni klepeti in piši. Tapni tri pike ob klepetu, da ga preimenuješ, premakneš v projekt, shraniš ali izbrišeš. Brisanja ni mogoče razveljaviti.
+Meni kaže najnovejše klepete. Pokaži vse odpre vse klepete v knjižnici. Z možnostjo Premakni v razdelek, v meniju s tremi pikami, daš klepet pod svoj naslov.
+Vsak projekt ima v meniju tudi svojo vrstico. Tapni jo in pojdi naravnost v ta projekt.
 ## Shrani klepet kot Word ali PDF
 Tapni tri pike ob klepetu in nato Shrani kot Word ali Shrani kot PDF.
 Kopiraj ves klepet: izberi samo besedilo in vire, samo slike ali vse. Vse se shrani kot ena datoteka ZIP med tvoje prenose, skupaj s slikami, datotekami in končanim delom. Aplikacija najprej pokaže, koliko prostora zavzame. Zasebni pogovori niso vključeni.
@@ -223,6 +225,7 @@ Knjižnica sama hrani tvoje slike, dokumente in datoteke. Dokumenti in obrazci W
 Odpri meni in tapni Knjižnica. Tam so slike, ki jih dodajaš, in slike, ki so jih naredili UI, iz vseh tvojih klepetov. Pod sliko tapni Kopiraj, da jo prilepiš drugam, ali Shrani, da jo shraniš med prenose. Če naprava ne more kopirati slik, aplikacija sliko shrani.
 Vse je razvrščeno po letu, mesecu in dnevu. Zgoraj izbereš fotografije, končano delo, datoteke ali klepete. Z gumbom za shranjevanje v mesecu shraniš ves mesec v eno datoteko, na primer na ločen disk.
 Knjižnica hrani veliko in se hitro napolni. Veliko slik lahko upočasni tvojo napravo. Najbolje jih je shraniti na drugo napravo. Varnostno kopijo imej v dveh napravah.
+Tapni Izberi, označi, česar ne potrebuješ več, in izbriši. Aplikacija prej vpraša. Če izbrišeš sliko ali datoteko, klepet ostane.
 CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
 ## Kam gredo tvoji prenosi
 Prenosi gredo v mapo z imenom CollabRater, znotraj mape s prenosi v tvoji napravi. Aplikacija mape ustvari sama:
@@ -513,6 +516,7 @@ Da, če tvoj paket vključuje dobroimetje. Claude Max, Ultra in Team ga vključu
 Da, s ChatGPT Pro ali Business: ta paketa vključujeta dobroimetje. V ChatGPT odpri nastavitve, nato Billing, in prevzemi dobroimetje za API. Nato na platform.openai.com v isti organizaciji ustvari ključ in ga prilepi v CollabRater pod ChatGPT. Ne dobi ga vsak: biti moraš lastnik naročnine ali delovnega prostora Business in tudi organizacije API, za oboje uporabljati isti e-poštni naslov, plačljiva naročnina pa mora biti stara vsaj sedem dni. Brezplačni preizkusi ne štejejo. ChatGPT Plus ne vključuje dobroimetja, zato se ključ zaračuna posebej. Gesla za ChatGPT nikoli ne vpiši v CollabRater.
 ## Ali lahko vidite moje klepete?
 Ne. Tvoji klepeti so shranjeni v tvoji napravi, ne pri nas. Tvoja sporočila gredo naravnost podjetjem za UI, katerih ključi so dodani. Ena od teh UI jih najprej varnostno preveri.
+Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi.
 ## Ali podjetja za UI vidijo moje klepete?
 Da. Vsaka UI, ki jo uporabljaš, prejme pogovor, sicer ne bi mogla odgovoriti. Vsako podjetje ima svoja pravila o zasebnosti.
 ## Ali deluje brez interneta?

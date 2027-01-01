@@ -739,3 +739,11 @@ payCloud
 noCookies
 ownCloud
 galleryHere
+selectMany
+deleteMany
+deleteManyAsk
+roomUsed
+showAll
+toSection
+sectionName
+whyEmail

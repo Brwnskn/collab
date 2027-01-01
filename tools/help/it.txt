@@ -214,6 +214,8 @@ Il Guardiano può non notare un errore o mettere in dubbio qualcosa di giusto, q
 Tocca Chat temporanea per qualcosa che non vuoi conservare. Non viene salvata e sparisce quando chiudi l’app.
 ## Trovare, rinominare ed eliminare le chat
 Le tue chat sono elencate nel menu a sinistra. Per trovarne una, tocca la lente accanto a Chat recenti e scrivi. Tocca i tre puntini accanto a una chat per rinominarla, spostarla in un progetto, salvarla o eliminarla. L’eliminazione non si può annullare.
+Il menu mostra le chat più recenti. Mostra tutto apre tutte le chat nella libreria. Con Sposta in una sezione, nel menu con i tre punti, metti una chat sotto un titolo tuo.
+Ogni progetto ha anche una sua riga nel menu. Toccala per entrare direttamente in quel progetto.
 ## Salvare una chat come Word o PDF
 Tocca i tre puntini accanto alla chat, poi Salva come Word o Salva come PDF.
 Copia tutta la chat: scegli solo il testo e le fonti, solo le immagini oppure tutto. Tutto viene salvato in un unico file ZIP nei tuoi download, con le immagini, i file e il lavoro finito. L’app mostra prima quanto spazio occupa. Le conversazioni private non sono incluse.
@@ -223,6 +225,7 @@ La libreria conserva da sola le tue immagini, i documenti e i file. I documenti 
 Apri il menu e tocca Libreria. Mostra le immagini che hai aggiunto e quelle create dalle IA, da tutte le tue chat. Sotto un’immagine, tocca Copia per incollarla altrove o Salva per metterla nei tuoi download. Se un dispositivo non può copiare le immagini, l’app salva l’immagine.
 Tutto è ordinato per anno, mese e giorno. In alto scegli foto, lavori finiti, file o chat. Con il pulsante di salvataggio dentro un mese salvi tutto quel mese in un unico file, per esempio su un disco separato.
 La libreria contiene molto e si riempie in fretta. Tante immagini possono rallentare il tuo dispositivo. È meglio conservarle su un altro dispositivo. Conserva un backup su due dispositivi.
+Tocca Seleziona, scegli ciò che non ti serve più ed eliminalo. L’app chiede prima. Se elimini un’immagine o un file, la chat resta.
 CollabRater non paga il tuo spazio cloud. Lo scegli tu e, se costa qualcosa, paghi quell’azienda.
 ## Dove vanno i file scaricati
 I file scaricati vanno in una cartella chiamata CollabRater, dentro la cartella dei download del tuo dispositivo. L’app crea le cartelle da sola:
@@ -513,6 +516,7 @@ Sì, se il tuo piano include crediti. Claude Max, Ultra e Team li includono, e a
 Sì, con ChatGPT Pro o Business: questi piani includono crediti. In ChatGPT apri Impostazioni, poi Billing, e richiedi i crediti API. Poi crea una chiave su platform.openai.com nella stessa organizzazione e incollala in CollabRater sotto ChatGPT. Non li ricevono tutti: devi essere proprietario dell’abbonamento o dello spazio di lavoro Business e anche dell’organizzazione API, usare lo stesso indirizzo email per entrambi e avere un abbonamento a pagamento da almeno sette giorni. Le prove gratuite non contano. ChatGPT Plus non include crediti, quindi la sua chiave si paga a parte. Non scrivere mai la password di ChatGPT in CollabRater.
 ## Potete vedere le mie chat?
 No. Le tue chat sono salvate sul tuo dispositivo, non da noi. I tuoi messaggi vanno direttamente alle aziende di IA di cui hai aggiunto le chiavi. Una di quelle IA li controlla prima per la sicurezza.
+Conserviamo il tuo indirizzo e-mail. Ti serve per accedere e collega il tuo account al tuo piano. Paghi tramite il tuo app store, quindi i dati della carta li ha lo store e non noi.
 ## Le aziende di IA vedono le mie chat?
 Sì. Ogni IA che usi riceve la chat, altrimenti non potrebbe rispondere. Ogni azienda ha la propria informativa sulla privacy.
 ## Funziona senza internet?

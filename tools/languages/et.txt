@@ -734,3 +734,11 @@
 739|Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.
 740|Sinu enda pilveruum
 741|Siin on näha ainult see, mis on salvestatud sellesse seadmesse.
+742|Vali
+743|Kustuta valitud ({n})
+744|Kas kustutada {n} valitut? Need kaovad sellest seadmest jäädavalt.
+745|Võtab selles seadmes {size}
+746|Näita kõiki
+747|Liiguta jaotisse
+748|Jaotise nimi. Jäta tühjaks, et vestlus välja võtta.
+749|Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil.

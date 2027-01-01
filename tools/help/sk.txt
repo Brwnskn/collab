@@ -214,6 +214,8 @@ Strážca môže chybu prehliadnuť alebo spochybniť niečo správne, takže ak
 Ťukni na Dočasný čet, keď si niečo nechceš nechať. Neukladá sa a po zavretí aplikácie zmizne.
 ## Hľadanie, premenovanie a mazanie četov
 Tvoje čety sú v ponuke vľavo. Ak chceš niektorý nájsť, ťukni na lupu vedľa Nedávne čety a píš. Ťuknutím na tri bodky vedľa četu ho môžeš premenovať, presunúť do projektu, uložiť alebo vymazať. Vymazanie sa nedá vrátiť.
+Ponuka ukazuje najnovšie čety. Zobraziť všetko otvorí všetky čety v knižnici. Voľbou Presunúť do sekcie, v ponuke s tromi bodkami, dáš čet pod vlastný nadpis.
+Každý projekt má v ponuke aj vlastný riadok. Ťukni naň a dostaneš sa rovno do projektu.
 ## Uloženie četu ako Word alebo PDF
 Ťukni na tri bodky vedľa četu a potom na Uložiť ako Word alebo Uložiť ako PDF.
 Kopírovať celý čet: vyber iba text a zdroje, iba obrázky alebo všetko. Všetko sa uloží ako jeden súbor ZIP medzi stiahnuté súbory, aj s obrázkami, súbormi a hotovou prácou. Aplikácia vopred ukáže, koľko miesta zaberie. Súkromné rozhovory v ňom nie sú.
@@ -223,6 +225,7 @@ Knižnica sama uchováva tvoje obrázky, dokumenty a súbory. Dokumenty a formul
 Otvor ponuku a ťukni na Knižnica. Sú tam obrázky, ktoré pridávaš, aj obrázky, ktoré vytvorili AI, zo všetkých tvojich četov. Pod obrázkom ťukni na Kopírovať, ak ho chceš vložiť inam, alebo na Uložiť, aby sa uložil medzi stiahnuté súbory. Ak zariadenie nevie kopírovať obrázky, aplikácia obrázok uloží.
 Všetko je zoradené podľa roka, mesiaca a dňa. Hore vyberieš fotky, hotovú prácu, súbory alebo čety. Tlačidlom na uloženie v mesiaci uložíš celý mesiac do jedného súboru, napríklad na samostatný disk.
 Knižnica toho pojme veľa a rýchlo sa plní. Veľa obrázkov môže tvoje zariadenie spomaliť. Najlepšie je ukladať ich na iné zariadenie. Maj zálohu na dvoch zariadeniach.
+Ťukni na Vybrať, označ, čo už nepotrebuješ, a zmaž to. Aplikácia sa najprv opýta. Ak zmažeš obrázok alebo súbor, čet zostane.
 CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
 ## Kam sa ukladajú stiahnuté súbory
 Stiahnuté súbory sa ukladajú do priečinka CollabRater v priečinku stiahnutých súborov na tvojom zariadení. Aplikácia si priečinky vytvorí sama:
@@ -513,6 +516,7 @@ Za službu: spoločný priestor, kde tvoje AI spolupracujú. Za modely AI neúč
 Áno, s ChatGPT Pro alebo Business: tieto programy obsahujú kredity. V ChatGPT otvor Nastavenia, potom Billing, a vyžiadaj si API kredity. Potom si na platform.openai.com v tej istej organizácii vytvor kľúč a vlož ho v CollabRateri pod ChatGPT. Nedostane ich každý: musíš byť vlastníkom predplatného alebo pracovného priestoru Business aj organizácie API, pri oboch používať rovnaký e-mail a platené predplatné musí trvať aspoň sedem dní. Bezplatné skúšobné verzie sa nepočítajú. ChatGPT Plus žiadne kredity neobsahuje, takže sa kľúč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávaj.
 ## Vidíte moje čety?
 Nie. Tvoje čety sú uložené na tvojom zariadení, nie u nás. Tvoje správy idú priamo k firmám, ktorých kľúče k AI si pridal(a). Jedna z tých AI ich najprv skontroluje kvôli bezpečnosti.
+Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my.
 ## Vidia firmy s AI moje čety?
 Áno. Každá AI, ktorú používaš, dostane čet, inak by nemohla odpovedať. Každá firma má vlastné zásady ochrany súkromia.
 ## Funguje to bez internetu?

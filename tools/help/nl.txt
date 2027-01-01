@@ -214,6 +214,8 @@ De Waakhond kan een fout missen of iets juists in twijfel trekken, dus geen vak 
 Tik op Tijdelijke chat voor iets wat je niet wilt bewaren. De chat wordt niet opgeslagen en is weg als je de app sluit.
 ## Chats vinden, hernoemen en verwijderen
 Je chats staan in het menu links. Wil je er een vinden, tik dan op het vergrootglas naast Recente chats en typ. Tik op de drie puntjes naast een chat om de naam te wijzigen, de chat naar een project te verplaatsen, op te slaan of te verwijderen. Verwijderen kun je niet ongedaan maken.
+Het menu toont je nieuwste chats. Alles tonen opent elke chat in de bibliotheek. Met Naar een sectie verplaatsen, in het menu met drie puntjes, zet je een chat onder een eigen kop.
+Elk project heeft ook een eigen regel in het menu. Tik erop om meteen naar dat project te gaan.
 ## Een chat opslaan als Word of PDF
 Tik op de drie puntjes naast de chat en daarna op Opslaan als Word of Opslaan als PDF.
 Hele chat kopiëren: kies alleen de tekst en bronnen, alleen de afbeeldingen, of alles. Alles wordt als één ZIP-bestand bij je downloads opgeslagen, met de afbeeldingen, bestanden en het afgeronde werk. De app laat eerst zien hoeveel ruimte het inneemt. Privégesprekken zitten er niet bij.
@@ -223,6 +225,7 @@ De bibliotheek bewaart je afbeeldingen, documenten en bestanden vanzelf. Documen
 Open het menu en tik op Bibliotheek. Je ziet daar de afbeeldingen die je hebt toegevoegd en die de AI’s hebben gemaakt, uit al je chats. Tik onder een afbeelding op Kopiëren om die ergens anders te plakken, of op Opslaan om die bij je downloads te zetten. Als een apparaat geen afbeeldingen kan kopiëren, slaat de app de afbeelding op.
 Alles staat op jaar, maand en dag. Bovenaan kies je foto’s, afgerond werk, bestanden of chats. Met de knop voor opslaan in een maand bewaar je die hele maand in één bestand, bijvoorbeeld op een aparte schijf.
 De bibliotheek bevat veel en raakt snel vol. Veel afbeeldingen kunnen je apparaat trager maken. Bewaar ze het liefst op een ander apparaat. Bewaar een back-up op twee apparaten.
+Tik op Selecteren, kies wat je niet meer nodig hebt en verwijder het. De app vraagt het eerst. Verwijder je een afbeelding of bestand, dan blijft de chat.
 CollabRater betaalt je cloudopslag niet. Je kiest die zelf, en als het iets kost, betaal je dat bedrijf.
 ## Waar je downloads terechtkomen
 Downloads gaan naar een map met de naam CollabRater, in Downloads op je eigen apparaat. De app maakt de mappen zelf:
@@ -513,6 +516,7 @@ Ja, als er tegoed bij je abonnement zit. Dat is zo bij Claude Max, Ultra en Team
 Ja, met ChatGPT Pro of Business: bij die abonnementen zit tegoed. Open in ChatGPT de instellingen, dan Billing, en vraag het API-tegoed aan. Maak daarna op platform.openai.com in dezelfde organisatie een sleutel en plak die in CollabRater bij ChatGPT. Niet iedereen krijgt het: je moet eigenaar zijn van het abonnement of de Business-werkruimte en ook van de API-organisatie, voor beide hetzelfde e-mailadres gebruiken, en het betaalde abonnement moet minstens zeven dagen oud zijn. Gratis proefperioden tellen niet mee. Bij ChatGPT Plus zit geen tegoed, dus die sleutel betaal je apart. Typ je ChatGPT-wachtwoord nooit in CollabRater.
 ## Kunnen jullie mijn chats zien?
 Nee. Je chats staan op jouw apparaat, niet bij ons. Je berichten gaan rechtstreeks naar de AI-bedrijven waarvan je de sleutels hebt toegevoegd. Een van die AI’s controleert ze eerst op veiligheid.
+We bewaren je e-mailadres. Je meldt je ermee aan en het koppelt je account aan je abonnement. Je betaalt via je appwinkel, dus die heeft je kaartgegevens en wij niet.
 ## Zien de AI-bedrijven mijn chats?
 Ja. Elke AI die je gebruikt, krijgt de chat, anders zou die niet kunnen antwoorden. Elk bedrijf heeft zijn eigen privacybeleid.
 ## Werkt het zonder internet?

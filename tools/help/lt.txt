@@ -214,6 +214,8 @@ Sargas gali nepastebėti klaidos arba suabejoti teisingu dalyku, todėl jei lauk
 Paliesk Laikinas pokalbis, jei ko nors nenori pasilikti. Jis neišsaugomas ir dingsta, kai uždarai programėlę.
 ## Rask, pervadink ir ištrink pokalbius
 Tavo pokalbiai yra meniu kairėje. Kad kurį nors rastum, paliesk didinamąjį stiklą šalia Naujausi pokalbiai ir rašyk. Paliesk tris taškus šalia pokalbio, kad jį pervadintum, perkeltum į projektą, išsaugotum arba ištrintum. Ištrynimo atšaukti negalima.
+Meniu rodomi naujausi pokalbiai. Rodyti viską atidaro visus pokalbius bibliotekoje. Su Perkelti į skiltį, trijų taškų meniu, pokalbį padedi po savo antrašte.
+Kiekvienas projektas meniu turi ir savo eilutę. Bakstelėk ją ir iškart pateksi į tą projektą.
 ## Išsaugok pokalbį kaip „Word“ arba PDF
 Paliesk tris taškus šalia pokalbio, tada Išsaugoti kaip Word arba Išsaugoti kaip PDF.
 Kopijuoti visą pokalbį: pasirink tik tekstą ir šaltinius, tik paveikslėlius arba viską. Viskas išsaugoma kaip vienas ZIP failas tavo atsisiuntimuose, su paveikslėliais, failais ir baigtais darbais. Programėlė pirma parodo, kiek vietos jis užima. Privatūs pokalbiai neįtraukiami.
@@ -223,6 +225,7 @@ Biblioteka pati saugo tavo paveikslėlius, dokumentus ir failus. Dokumentai ir �
 Atidaryk meniu ir paliesk Biblioteka. Ten yra tavo pridėti ir DI sukurti paveikslėliai iš visų tavo pokalbių. Po paveikslėliu paliesk Kopijuoti, kad jį įklijuotum kitur, arba Išsaugoti, kad jis atsidurtų atsisiuntimuose. Jei įrenginys negali kopijuoti paveikslėlių, programėlė paveikslėlį išsaugo.
 Viskas surikiuota pagal metus, mėnesį ir dieną. Viršuje pasirenki nuotraukas, baigtus darbus, failus arba pokalbius. Mėnesio išsaugojimo mygtuku išsaugai visą tą mėnesį viename faile, pavyzdžiui, atskirame diske.
 Bibliotekoje telpa daug, ir ji greitai prisipildo. Daug paveikslėlių gali sulėtinti tavo įrenginį. Geriausia juos laikyti kitame įrenginyje. Laikyk atsarginę kopiją dviejuose įrenginiuose.
+Paliesk Pasirinkti, pažymėk tai, ko nebereikia, ir ištrink. Programa pirmiausia paklausia. Jei ištrini paveikslėlį ar failą, pokalbis lieka.
 „CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
 ## Kur keliauja atsisiųsti failai
 Atsisiųsti failai patenka į aplanką CollabRater, esantį tavo įrenginio atsisiuntimų aplanke. Programėlė aplankus sukuria pati:
@@ -513,6 +516,7 @@ Taip, jei tavo planas apima kreditus. „Claude Max“, „Ultra“ ir „Team�
 Taip, su „ChatGPT Pro“ arba „Business“: šie planai apima kreditus. „ChatGPT“ atidaryk nustatymus, tada „Billing“, ir pasiimk API kreditus. Tada svetainėje platform.openai.com toje pačioje organizacijoje sukurk raktą ir įklijuok jį „CollabRater“ prie „ChatGPT“. Juos gauna ne visi: turi būti ir prenumeratos arba „Business“ darbo srities, ir API organizacijos savininkas, abiem naudoti tą patį el. pašto adresą, o mokama prenumerata turi būti bent septynių dienų senumo. Nemokami bandomieji laikotarpiai neįskaitomi. „ChatGPT Plus“ kreditų neapima, todėl už raktą mokama atskirai. Niekada nevesk savo „ChatGPT“ slaptažodžio į „CollabRater“.
 ## Ar galite matyti mano pokalbius?
 Ne. Tavo pokalbiai saugomi tavo įrenginyje, o ne pas mus. Tavo žinutės keliauja tiesiai DI įmonėms, kurių raktai pridėti. Vienas iš tų DI pirmiausia patikrina jas dėl saugumo.
+Saugome tavo el. pašto adresą. Juo prisijungi, ir jis susieja tavo paskyrą su planu. Moki per programėlių parduotuvę, todėl kortelės duomenis turi parduotuvė, o ne mes.
 ## Ar DI įmonės mato mano pokalbius?
 Taip. Kiekvienas DI, kurį naudoji, gauna pokalbį, kitaip negalėtų atsakyti. Kiekviena įmonė turi savo privatumo taisykles.
 ## Ar tai veikia be interneto?

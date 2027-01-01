@@ -214,6 +214,8 @@ Sargs var nepamanīt kļūdu vai apšaubīt kaut ko pareizu, tāpēc, ja lodziņ
 Pieskaries Pagaidu čats, ja kaut ko nevēlies paturēt. Tas netiek saglabāts un pazūd, kad aizver lietotni.
 ## Atrodi, pārdēvē un dzēs čatus
 Tavi čati ir izvēlnē kreisajā pusē. Lai kādu atrastu, pieskaries lupai blakus Nesenās sarunas un raksti. Pieskaries trim punktiem blakus čatam, lai to pārdēvētu, pārvietotu uz projektu, saglabātu vai dzēstu. Dzēšanu nevar atsaukt.
+Izvēlnē ir tavi jaunākie čati. Rādīt visu atver visus čatus bibliotēkā. Ar Pārvietot uz sadaļu trīs punktu izvēlnē tu noliec čatu zem sava virsraksta.
+Katram projektam izvēlnē ir arī sava rinda. Pieskaries tai, lai uzreiz atvērtu šo projektu.
 ## Saglabā čatu kā Word vai PDF
 Pieskaries trim punktiem blakus čatam un tad Saglabāt kā Word vai Saglabāt kā PDF.
 Kopēt visu čatu: izvēlies tikai tekstu un avotus, tikai attēlus vai visu. Viss tiek saglabāts kā viens ZIP fails tavās lejupielādēs, kopā ar attēliem, failiem un pabeigtajiem darbiem. Lietotne vispirms parāda, cik daudz vietas tas aizņem. Privātās sarunas nav iekļautas.
@@ -223,6 +225,7 @@ Bibliotēka pati glabā tavus attēlus, dokumentus un failus. Dokumenti un Word 
 Atver izvēlni un pieskaries Bibliotēka. Tur ir tevis pievienotie un MI izveidotie attēli no visiem taviem čatiem. Zem attēla pieskaries Kopēt, lai to ielīmētu citur, vai Saglabāt, lai to ieliktu lejupielādēs. Ja ierīce nevar kopēt attēlus, lietotne attēlu saglabā.
 Viss ir sakārtots pa gadiem, mēnešiem un dienām. Augšā izvēlies fotoattēlus, pabeigtos darbus, failus vai čatus. Ar saglabāšanas pogu mēnesī tu saglabā visu mēnesi vienā failā, piemēram, atsevišķā diskā.
 Bibliotēkā glabājas daudz, un tā ātri piepildās. Daudz attēlu var palēnināt tavu ierīci. Vislabāk tos glabāt citā ierīcē. Glabā rezerves kopiju divās ierīcēs.
+Pieskaries Atlasīt, izvēlies to, kas vairs nav vajadzīgs, un dzēs. Lietotne vispirms pajautā. Ja dzēs attēlu vai failu, čats paliek.
 CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
 ## Kur nonāk lejupielādes
 Lejupielādes nonāk mapē CollabRater tavas ierīces lejupielāžu mapē. Lietotne mapes izveido pati:
@@ -513,6 +516,7 @@ Jā, ja tavs plāns ietver kredītu. Claude Max, Ultra un Team to ietver, tāpat
 Jā, ar ChatGPT Pro vai Business: šajos plānos ir iekļauti kredīti. ChatGPT atver iestatījumus, tad Billing, un saņem API kredītus. Pēc tam vietnē platform.openai.com tajā pašā organizācijā izveido atslēgu un ielīmē to CollabRater pie ChatGPT. Tos nesaņem visi: tev jābūt gan abonementa vai Business darbvietas, gan API organizācijas īpašniekam, abiem jālieto viena un tā pati e-pasta adrese, un maksas abonementam jābūt vismaz septiņas dienas vecam. Bezmaksas izmēģinājumi netiek ieskaitīti. ChatGPT Plus kredītu nav, tāpēc par atslēgu jāmaksā atsevišķi. Nekad neraksti savu ChatGPT paroli CollabRater.
 ## Vai jūs varat redzēt manus čatus?
 Nē. Tavi čati glabājas tavā ierīcē, nevis pie mums. Tavas ziņas iet tieši uz MI uzņēmumiem, kuru atslēgas ir pievienotas. Viens no šiem MI vispirms tās pārbauda drošības dēļ.
+Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums.
 ## Vai MI uzņēmumi redz manus čatus?
 Jā. Katrs MI, ko izmanto, saņem sarunu, citādi tas nevarētu atbildēt. Katram uzņēmumam ir savi privātuma noteikumi.
 ## Vai tas darbojas bez interneta?

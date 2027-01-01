@@ -589,6 +589,7 @@ class _AccountPage extends StatelessWidget {
     final off = session.busy;
     return _Page(t.accountTitle, body: t.signedInAs(account.email), session: session, children: [
       Text(account.paid || workspace.paid ? t.planPaid : t.planFree),
+      Text(t.whyEmail, key: const Key('whyEmail')),
       Text(t.providerNotice),
       const Divider(),
       Text(t.devices, style: Theme.of(context).textTheme.titleMedium),

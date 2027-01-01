@@ -717,5 +717,13 @@
   "payCloud": "CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.",
   "noCookies": "Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.",
   "ownCloud": "Tava mākoņkrātuve",
-  "galleryHere": "Šeit redzams tikai tas, kas saglabāts šajā ierīcē."
+  "galleryHere": "Šeit redzams tikai tas, kas saglabāts šajā ierīcē.",
+  "selectMany": "Atlasīt",
+  "deleteMany": "Dzēst atlasītos ({n})",
+  "deleteManyAsk": "Vai dzēst {n} atlasītos? Tie uz visiem laikiem pazudīs no šīs ierīces.",
+  "roomUsed": "Šajā ierīcē aizņem {size}",
+  "showAll": "Rādīt visu",
+  "toSection": "Pārvietot uz sadaļu",
+  "sectionName": "Sadaļas nosaukums. Atstāj tukšu, lai izņemtu čatu.",
+  "whyEmail": "Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums."
 }

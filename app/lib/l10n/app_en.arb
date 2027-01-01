@@ -1288,5 +1288,34 @@
   "payCloud": "CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.",
   "noCookies": "We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.",
   "ownCloud": "Your own cloud storage",
-  "galleryHere": "Only what’s saved on this device shows here."
+  "galleryHere": "Only what’s saved on this device shows here.",
+  "selectMany": "Select",
+  "deleteMany": "Delete selected ({n})",
+  "@deleteMany": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteManyAsk": "Delete {n} selected? They leave this device for good.",
+  "@deleteManyAsk": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "roomUsed": "Takes up {size} on this device",
+  "@roomUsed": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "showAll": "Show all",
+  "toSection": "Move to a section",
+  "sectionName": "Name of the section. Leave it empty to take the chat out.",
+  "whyEmail": "We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not."
 }

@@ -717,5 +717,13 @@
   "payCloud": "CollabRater non paga il tuo spazio cloud. Lo scegli tu e, se costa qualcosa, paghi quell’azienda.",
   "noCookies": "Non usiamo cookie. Il sito ricorda solo la lingua e l’accesso, nel tuo browser. Non salviamo le tue chat, le foto o i file. Conserviamo solo ciò che serve al tuo account, come l’indirizzo e-mail. Se paghi, i dati della carta li conserva l’azienda di pagamento, non noi.",
   "ownCloud": "Il tuo spazio cloud",
-  "galleryHere": "Qui appare solo ciò che è salvato su questo dispositivo."
+  "galleryHere": "Qui appare solo ciò che è salvato su questo dispositivo.",
+  "selectMany": "Seleziona",
+  "deleteMany": "Elimina selezionati ({n})",
+  "deleteManyAsk": "Eliminare {n} elementi selezionati? Spariscono per sempre da questo dispositivo.",
+  "roomUsed": "Occupa {size} su questo dispositivo",
+  "showAll": "Mostra tutto",
+  "toSection": "Sposta in una sezione",
+  "sectionName": "Nome della sezione. Lascia vuoto per togliere la chat.",
+  "whyEmail": "Conserviamo il tuo indirizzo e-mail. Ti serve per accedere e collega il tuo account al tuo piano. Paghi tramite il tuo app store, quindi i dati della carta li ha lo store e non noi."
 }

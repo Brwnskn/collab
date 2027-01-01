@@ -214,6 +214,8 @@ Primjer: jedna AI kaže da popravak stoji 300 $, ali ne navodi izvor. Čuvar ti 
 Dodirni Privremeni razgovor za nešto što ne želiš zadržati. Ne sprema se i nestaje kad zatvoriš aplikaciju.
 ## Pronađi, preimenuj i izbriši razgovore
 Tvoji su razgovori u izborniku lijevo. Da pronađeš jedan, dodirni povećalo pokraj Nedavni razgovori i piši. Dodirni tri točke pokraj razgovora da ga preimenuješ, premjestiš u projekt, spremiš ili izbrišeš. Brisanje se ne može poništiti.
+Izbornik prikazuje najnovije razgovore. Prikaži sve otvara sve razgovore u knjižnici. S Premjesti u odjeljak, u izborniku s tri točke, stavljaš razgovor pod svoj naslov.
+Svaki projekt ima i svoj redak u izborniku. Dodirni ga i idi ravno u taj projekt.
 ## Spremi razgovor kao Word ili PDF
 Dodirni tri točke pokraj razgovora, a zatim Spremi kao Word ili Spremi kao PDF.
 Kopiraj cijeli razgovor: odaberi samo tekst i izvore, samo slike ili sve. Sve se sprema kao jedna ZIP datoteka među tvoja preuzimanja, sa slikama, datotekama i gotovim radom. Aplikacija najprije pokaže koliko mjesta zauzima. Privatni razgovori nisu uključeni.
@@ -223,6 +225,7 @@ Knjižnica sama čuva tvoje slike, dokumente i datoteke. Dokumenti i Word obrasc
 Otvori izbornik i dodirni Knjižnica. Prikazuje slike koje dodaješ i slike koje su napravile AI, iz svih tvojih razgovora. Ispod slike dodirni Kopiraj da je zalijepiš drugdje ili Spremi da je staviš među preuzimanja. Ako uređaj ne može kopirati slike, aplikacija sprema sliku.
 Sve je poredano po godini, mjesecu i danu. Na vrhu biraš fotografije, gotov rad, datoteke ili razgovore. Gumbom za spremanje unutar mjeseca spremaš cijeli mjesec u jednu datoteku, na primjer na zaseban disk.
 Knjižnica sadrži mnogo i brzo se puni. Mnogo slika može usporiti tvoj uređaj. Najbolje ih je spremiti na drugi uređaj. Drži sigurnosnu kopiju na dva uređaja.
+Dodirni Odaberi, označi ono što ti više ne treba i izbriši. Aplikacija prvo pita. Ako izbrišeš sliku ili datoteku, razgovor ostaje.
 CollabRater ne plaća tvoju pohranu u oblaku. Biraš je sam, a ako nešto košta, plaćaš toj tvrtki.
 ## Kamo idu tvoja preuzimanja
 Preuzimanja idu u mapu koja se zove CollabRater, unutar mape s preuzimanjima na tvojem uređaju. Aplikacija sama izrađuje mape:
@@ -513,6 +516,7 @@ Da, ako tvoj paket uključuje kredite. Claude Max, Ultra i Team ih uključuju, a
 Da, uz ChatGPT Pro ili Business: ti paketi uključuju kredite. U ChatGPT-u otvori Postavke, zatim Billing, i zatraži API kredite. Zatim na platform.openai.com u istoj organizaciji izradi ključ i zalijepi ga u CollabRater pod ChatGPT. Ne dobivaju ih svi: moraš biti vlasnik pretplate ili radnog prostora Business i vlasnik API organizacije, za oboje koristiti istu e-adresu, a plaćena pretplata mora biti stara barem sedam dana. Besplatna probna razdoblja ne računaju se. ChatGPT Plus ne uključuje kredite pa se ključ naplaćuje posebno. Nikada ne upisuj svoju lozinku za ChatGPT u CollabRater.
 ## Možete li vidjeti moje razgovore?
 Ne. Tvoji su razgovori spremljeni na tvojem uređaju, a ne kod nas. Tvoje poruke idu izravno AI tvrtkama čiji su ključevi dodani. Jedna od tih AI najprije ih provjerava radi sigurnosti.
+Čuvamo tvoju adresu e-pošte. Njome se prijavljuješ i ona povezuje tvoj račun s tvojim planom. Plaćaš preko trgovine aplikacija, pa podatke o kartici ima trgovina, a ne mi.
 ## Vide li AI tvrtke moje razgovore?
 Da. Svaka AI koju koristiš prima razgovor jer inače ne bi mogla odgovoriti. Svaka tvrtka ima vlastita pravila o privatnosti.
 ## Radi li bez interneta?

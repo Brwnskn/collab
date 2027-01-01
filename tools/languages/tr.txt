@@ -730,3 +730,11 @@
 739|Çerez kullanmıyoruz. Site yalnızca dilini ve oturumunu, kendi tarayıcında hatırlar. Sohbetlerini, fotoğraflarını ve dosyalarını kaydetmeyiz. Yalnızca hesabının gerektirdiğini, örneğin e-posta adresini tutarız. Ödeme yaparsan kart bilgilerin bizde değil, ödeme şirketinde kalır.
 740|Kendi bulut depolaman
 741|Burada yalnızca bu cihazda kayıtlı olanlar görünür.
+742|Seç
+743|Seçilenleri sil ({n})
+744|Seçilen {n} öğe silinsin mi? Bu cihazdan kalıcı olarak silinirler.
+745|Bu cihazda {size} yer kaplıyor
+746|Tümünü göster
+747|Bölüme taşı
+748|Bölümün adı. Sohbeti çıkarmak için boş bırak.
+749|E-posta adresini saklıyoruz. Onunla oturum açarsın ve hesabını planına bağlar. Uygulama mağazan üzerinden ödersin, bu yüzden kart bilgilerin mağazadadır, bizde değil.

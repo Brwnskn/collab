@@ -214,6 +214,8 @@ Vahtikoiralta voi jäädä virhe huomaamatta tai se voi epäillä jotain oikeaa,
 Napauta Väliaikainen keskustelu, kun et halua säilyttää jotakin. Sitä ei tallenneta, ja se katoaa, kun suljet sovelluksen.
 ## Etsi, nimeä uudelleen ja poista keskusteluja
 Keskustelusi ovat vasemmalla olevassa valikossa. Etsi keskustelu napauttamalla suurennuslasia kohdan Viimeisimmät keskustelut vieressä ja kirjoittamalla. Napauta keskustelun vieressä olevia kolmea pistettä, niin voit nimetä sen uudelleen, siirtää sen projektiin, tallentaa sen tai poistaa sen. Poistamista ei voi kumota.
+Valikossa näkyvät uusimmat keskustelusi. Näytä kaikki avaa kaikki keskustelut kirjastossa. Kolmen pisteen valikon kohdalla Siirrä osioon laitat keskustelun oman otsikkosi alle.
+Jokaisella projektilla on myös oma rivinsä valikossa. Napauta sitä, niin pääset suoraan projektiin.
 ## Tallenna keskustelu Word- tai PDF-tiedostona
 Napauta keskustelun vieressä olevia kolmea pistettä ja sitten Tallenna Word-tiedostona tai Tallenna PDF-tiedostona.
 Kopioi koko keskustelu: valitse vain teksti ja lähteet, vain kuvat tai kaikki. Kaikki tallennetaan yhtenä ZIP-tiedostona latauksiisi, mukana kuvat, tiedostot ja valmiit työt. Sovellus näyttää ensin, kuinka paljon tilaa se vie. Yksityiset keskustelut eivät ole mukana.
@@ -223,6 +225,7 @@ Kirjasto säilyttää kuvasi, asiakirjasi ja tiedostosi itsestään. Asiakirjat 
 Avaa valikko ja napauta Kirjasto. Siellä ovat lisäämäsi kuvat ja tekoälyjen tekemät kuvat kaikista keskusteluistasi. Napauta kuvan alla Kopioi, jos haluat liittää sen muualle, tai Tallenna, jos haluat sen latauksiisi. Jos laite ei voi kopioida kuvia, sovellus tallentaa kuvan.
 Kaikki on järjestetty vuoden, kuukauden ja päivän mukaan. Ylhäältä valitset kuvat, valmiit työt, tiedostot tai keskustelut. Kuukauden tallennuspainikkeella tallennat koko kuukauden yhteen tiedostoon, esimerkiksi erilliselle levylle.
 Kirjastoon mahtuu paljon, ja se täyttyy nopeasti. Monet kuvat voivat hidastaa laitettasi. Ne kannattaa tallentaa toiselle laitteelle. Pidä varmuuskopio kahdella laitteella.
+Napauta Valitse, valitse se, mitä et enää tarvitse, ja poista se. Sovellus kysyy ensin. Jos poistat kuvan tai tiedoston, keskustelu säilyy.
 CollabRater ei maksa pilvitallennustilaasi. Valitset sen itse, ja jos se maksaa jotain, maksat sille yritykselle.
 ## Minne lataukset menevät
 Lataukset menevät CollabRater-nimiseen kansioon laitteesi latauskansiossa. Sovellus luo kansiot puolestasi:
@@ -513,6 +516,7 @@ Voit, jos tilaukseesi kuuluu saldoa. Claude Maxiin, Ultraan ja Teamiin kuuluu, s
 Kyllä, jos sinulla on ChatGPT Pro tai Business: niihin sisältyy krediittejä. Avaa ChatGPT:ssä Asetukset, sitten Billing, ja lunasta API-krediitit. Luo sitten avain osoitteessa platform.openai.com samassa organisaatiossa ja liitä se CollabRaterissa ChatGPT:n kohdalle. Kaikki eivät saa niitä: sinun on omistettava tilaus tai Business-työtila ja myös API-organisaatio, käytettävä molemmissa samaa sähköpostiosoitetta, ja maksullisen tilauksen on oltava vähintään seitsemän päivää vanha. Ilmaisia kokeiluja ei lasketa. ChatGPT Plus ei sisällä krediittejä, joten avaimen käyttö laskutetaan erikseen. Älä koskaan kirjoita ChatGPT-salasanaasi CollabRateriin.
 ## Näettekö keskusteluni?
 Emme. Keskustelusi tallennetaan laitteellesi, ei meille. Viestisi menevät suoraan niille tekoäly-yrityksille, joiden avaimet on lisätty. Yksi näistä tekoälyistä tarkistaa ne ensin turvallisuuden vuoksi.
+Säilytämme sähköpostiosoitteesi. Kirjaudut sillä sisään, ja se yhdistää tilisi tilaukseesi. Maksat sovelluskauppasi kautta, joten korttitietosi ovat kaupalla eivätkä meillä.
 ## Näkevätkö tekoäly-yritykset keskusteluni?
 Kyllä. Jokainen käyttämäsi tekoäly saa keskustelun, muuten se ei voisi vastata. Jokaisella yrityksellä on omat tietosuojasääntönsä.
 ## Toimiiko se ilman internetiä?

@@ -752,3 +752,11 @@
 739|Nous n’utilisons pas de cookies. Le site retient seulement ta langue et ta connexion, dans ton propre navigateur. Nous n’enregistrons pas tes discussions, tes photos ni tes fichiers. Nous gardons seulement ce qu’il faut pour ton compte, comme ton adresse e-mail. Si tu paies, c’est l’entreprise de paiement qui garde les données de ta carte, pas nous.
 740|Ton propre stockage cloud
 741|Seul ce qui est enregistré sur cet appareil apparaît ici.
+742|Sélectionner
+743|Supprimer la sélection ({n})
+744|Supprimer les {n} éléments sélectionnés ? Ils quittent cet appareil pour toujours.
+745|Occupe {size} sur cet appareil
+746|Tout afficher
+747|Déplacer dans une section
+748|Nom de la section. Laisse vide pour en sortir la discussion.
+749|Nous gardons ton adresse e-mail. Elle te sert à te connecter et relie ton compte à ton forfait. Tu paies par ta boutique d’applications : c’est elle qui a les données de ta carte, pas nous.

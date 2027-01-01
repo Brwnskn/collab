@@ -670,6 +670,28 @@ class Workspace extends ChangeNotifier {
     changed(now: true);
   }
 
+  /// Takes pictures, files, documents and chats away for good. Without its picture or file, a chat stays.
+  void removeFromLibrary(Set<Object> picked) {
+    final files = {for (final f in picked.whereType<Attachment>()) f.id};
+    bool wanted(Attachment f) => files.contains(f.id);
+    for (final c in chats) {
+      for (final m in [...c.messages, for (final p in c.privates.values) ...p]) {
+        if (m.files.any(wanted)) m.files.removeWhere(wanted);
+      }
+    }
+    for (final p in projects) {
+      if (p.files.any(wanted)) p.files.removeWhere(wanted);
+    }
+    docs.removeWhere(picked.contains);
+    // A chat in which the AIs are at work now stays.
+    chats.removeWhere((c) => picked.contains(c) && !(busy && c == current) && !(c.team?.going ?? false));
+    if (!chats.contains(current)) {
+      if (chats.isEmpty) newChat(notify: false);
+      current = chats.first;
+    }
+    changed(now: true);
+  }
+
   void deleteAllChats() {
     if (busy || teamGoing) return;
     chats.clear();

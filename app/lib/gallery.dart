@@ -79,15 +79,18 @@ Future<void> savePicture(BuildContext context, Attachment f) async {
 
 /// Carl, Jan 1, 2027: this is the Library. It keeps everything by itself: the pictures, the documents, the files and the chats,
 /// by year, month and day. Documents and forms come down as PDF.
-Future<void> showGallery(BuildContext context, Workspace w, {bool includePrivate = true, ValueChanged<Doc>? onDoc}) => showPanel(
+Future<void> showGallery(BuildContext context, Workspace w, {bool includePrivate = true, ValueChanged<Doc>? onDoc, String part = 'photos'}) => showPanel(
       context,
       AppLocalizations.of(context).gallery,
       width: 760,
-      (_) => _Gallery(w, includePrivate: includePrivate, onDoc: onDoc),
+      (_) => _Gallery(w, includePrivate: includePrivate, onDoc: onDoc, part: part),
     );
 
 class _Gallery extends StatefulWidget {
-  const _Gallery(this.w, {required this.includePrivate, this.onDoc});
+  const _Gallery(this.w, {required this.includePrivate, this.onDoc, required this.part});
+
+  /// What shows first: photos, docs, files or chats.
+  final String part;
   final Workspace w;
   final bool includePrivate;
 
@@ -106,7 +109,33 @@ const clouds = [
 ];
 
 class _GalleryState extends State<_Gallery> {
-  String _part = 'photos';
+  late String _part = widget.part;
+
+  /// What the user has picked to delete, or null while nothing is being picked.
+  Set<Object>? _picked;
+
+  /// Puts a box to tick beside something while the user picks.
+  Widget _tick(Object what, String name, Widget child, {bool above = false}) {
+    final picked = _picked;
+    if (picked == null) return child;
+    final box = Semantics(
+      label: name,
+      child: Checkbox(
+        key: Key('tick-$name'),
+        value: picked.contains(what),
+        onChanged: (yes) => setState(() => yes! ? picked.add(what) : picked.remove(what)),
+      ),
+    );
+    return above ? Column(crossAxisAlignment: CrossAxisAlignment.start, children: [box, child]) : Row(children: [box, Expanded(child: child)]);
+  }
+
+  Future<void> _delete(AppLocalizations t) async {
+    final picked = _picked!;
+    if (!await confirm(context, t.deleteManyAsk('${picked.length}'), t.delete) || !mounted) return;
+    w.removeFromLibrary(picked);
+    setState(() => _picked = null);
+  }
+
   Workspace get w => widget.w;
 
   @override
@@ -133,20 +162,40 @@ class _GalleryState extends State<_Gallery> {
                   key: Key('galleryPart-$id'),
                   label: Text('$words · $count'),
                   selected: _part == id,
-                  onSelected: (_) => setState(() => _part = id),
+                  onSelected: (_) => setState(() {
+                    _part = id;
+                    // Nothing is deleted that is out of sight.
+                    _picked?.clear();
+                  }),
+                ),
+            ]),
+            Text(t.roomUsed(sizeWords({for (final f in w.allFiles) f.id: f.size}.values.fold(0, (a, b) => a + b))), key: const Key('roomUsed'), style: soft(context)),
+            Wrap(spacing: 8, runSpacing: 4, children: [
+              OutlinedButton.icon(
+                key: const Key('librarySelect'),
+                onPressed: () => setState(() => _picked = _picked == null ? {} : null),
+                icon: Icon(_picked == null ? Icons.checklist : Icons.close, size: 18),
+                label: Text(_picked == null ? t.selectMany : t.cancel),
+              ),
+              if (_picked case final picked?)
+                FilledButton.icon(
+                  key: const Key('libraryDelete'),
+                  onPressed: picked.isEmpty ? null : () => _delete(t),
+                  icon: const Icon(Icons.delete_outline, size: 18),
+                  label: Text(t.deleteMany('${picked.length}')),
                 ),
             ]),
             if (pictures.isNotEmpty || files.isNotEmpty) Note(t.galleryFull, key: const Key('galleryFull'), icon: Icons.info_outline),
             if (_part == 'photos' && pictures.isEmpty) Text(t.galleryEmpty, key: const Key('galleryEmpty')),
             ...switch (_part) {
-              'docs' => _dated(t, docs, (day) => [for (final d in day) _doc(t, d)]),
+              'docs' => _dated(t, docs, (day) => [for (final d in day) _tick(d, d.title, _doc(t, d))]),
               'files' => [
-                  ..._dated(t, files, (day) => [for (final f in day) _file(t, f)]),
+                  ..._dated(t, files, (day) => [for (final f in day) _tick(f, f.name, _file(t, f))]),
                   if (kept.isNotEmpty) heading(context, t.projects),
-                  for (final f in kept) _file(t, f),
+                  for (final f in kept) _tick(f, f.name, _file(t, f)),
                 ],
-              'chats' => _dated(t, chats, (day) => [for (final c in day) _chat(t, c)]),
-              _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final f in day) _picture(t, f)])]),
+              'chats' => _dated(t, chats, (day) => [for (final c in day) _tick(c, c.title, _chat(t, c))]),
+              _ => _dated(t, pictures, (day) => [Wrap(spacing: 12, runSpacing: 12, children: [for (final f in day) _tick(f, f.name, _picture(t, f), above: true)])]),
             },
             heading(context, t.ownCloud),
             Wrap(spacing: 8, runSpacing: 4, children: [

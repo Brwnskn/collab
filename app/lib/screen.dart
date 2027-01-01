@@ -1318,6 +1318,22 @@ class _MainScreenState extends State<MainScreen> {
           onTap: () => _openFolder(key),
         );
     final home = this.context;
+    Widget chatRow(Chat c) => ListTile(
+          selected: c == w.current,
+          dense: true,
+          visualDensity: near,
+          contentPadding: const EdgeInsetsDirectional.only(start: 24, end: 4),
+          selectedColor: Theme.of(context).colorScheme.onSurface,
+          selectedTileColor: dark ? Theme.of(context).colorScheme.surfaceContainerHighest : const Color(0xFFEBE6E2),
+          leading: c.pinned ? const Icon(Icons.push_pin_outlined, size: 18) : null,
+          title: Text(c.title.isEmpty ? t.newChat : _shown(c.title), maxLines: 1, overflow: TextOverflow.ellipsis),
+          subtitle: c.temporary ? Text(t.temporary) : null,
+          onTap: () {
+            w.select(c);
+            leave();
+          },
+          trailing: _chatMenu(context, t, c),
+        );
 
     return Listener(onPointerDown: (_) => _touchFolder(), onPointerMove: (_) => _touchFolder(), onPointerSignal: (_) => _touchFolder(), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Expanded(
@@ -1330,6 +1346,8 @@ class _MainScreenState extends State<MainScreen> {
             item(Icons.add, t.newChat, w.busy ? null : w.newChat, key: 'newChat'),
             item(Icons.visibility_off_outlined, t.temporaryChat, w.busy ? null : () => w.newChat(temporary: true)),
             item(Icons.folder_outlined, t.projects, () => showProjects(home, w, openDoc: _openEditor)),
+            // Carl, Jan 1, 2027: each project has a line of its own, one tap away.
+            for (final p in w.projects) item(Icons.folder_open, p.name, () => showProjects(home, w, openDoc: _openEditor, only: p.id), key: 'project-${p.id}', indent: 14),
             item(Icons.local_library_outlined, t.gallery, () => showGallery(home, w, onDoc: (d) => _openBoard('editor', doc: d, list: true)), key: 'gallery'),
             item(Icons.event_repeat_outlined, t.scheduled, () => showScheduled(home, w), key: 'scheduled'),
             item(Icons.inventory_2_outlined, t.finishedWork, () => _side && _board == null ? setState(() => _workShut = false) : _openBoard('work'), key: 'workMenu'),
@@ -1423,26 +1441,33 @@ class _MainScreenState extends State<MainScreen> {
               ]),
             ),
           ]),
-          for (final c in w.search(_search.text))
-            ListTile(
-              selected: c == w.current,
-              dense: true,
-              visualDensity: near,
-              contentPadding: const EdgeInsetsDirectional.only(start: 24, end: 4),
-              selectedColor: Theme.of(context).colorScheme.onSurface,
-              selectedTileColor: dark ? Theme.of(context).colorScheme.surfaceContainerHighest : const Color(0xFFEBE6E2),
-              leading: c.pinned ? const Icon(Icons.push_pin_outlined, size: 18) : null,
-              title: Text(c.title.isEmpty ? t.newChat : _shown(c.title), maxLines: 1, overflow: TextOverflow.ellipsis),
-              subtitle: c.temporary ? Text(t.temporary) : null,
-              onTap: () {
-                w.select(c);
-                leave();
-              },
-              trailing: _chatMenu(context, t, c),
-            ),
+          ..._chats(t, chatRow),
+          if (_search.text.trim().isEmpty && w.chats.length > _newest)
+            item(Icons.unfold_more, t.showAll, () => showGallery(home, w, part: 'chats', onDoc: (d) => _openBoard('editor', doc: d, list: true)), key: 'allChats'),
         ]),
       ),
     ]));
+  }
+
+  /// The menu shows this many chats. All of them are in the Library.
+  static const _newest = 10;
+
+  /// The pinned chats, the user's own sections, and then the newest ones. A search looks through all of them.
+  List<Widget> _chats(T t, Widget Function(Chat) row) {
+    final found = w.search(_search.text);
+    if (_search.text.trim().isNotEmpty) return [for (final c in found) row(c)];
+    final sections = {for (final c in found) if (!c.pinned && c.section.isNotEmpty) c.section}.toList()..sort();
+    final rest = [for (final c in found) if (!c.pinned && c.section.isEmpty) c];
+    return [
+      for (final c in found) if (c.pinned) row(c),
+      for (final name in sections) ...[
+        Padding(padding: const EdgeInsets.fromLTRB(14, 10, 14, 2), child: Text(name, style: soft(context).copyWith(fontWeight: FontWeight.bold))),
+        for (final c in found) if (!c.pinned && c.section == name) row(c),
+      ],
+      if (sections.isNotEmpty) const Divider(height: 12),
+      // The open chat always shows, also when it is an old one.
+      for (final (i, c) in rest.indexed) if (i < _newest || c == w.current) row(c),
+    ];
   }
 
   BoxDecoration _box(BuildContext context, Color fill) =>
@@ -1576,6 +1601,12 @@ class _MainScreenState extends State<MainScreen> {
               if (name != null) w.renameChat(c, name);
             case 'move':
               await _toProject(c);
+            case 'section':
+              final name = await askText(context, t.toSection, start: c.section, note: t.sectionName);
+              if (name != null) {
+                c.section = name.trim();
+                w.changed(now: true);
+              }
             case 'word' || 'pdf':
               await exportBlocks(context, c.title.isEmpty ? 'CollabRater' : c.title,
                   blocksFromMessages(c.title, c.messages, t.you, (m) => _title(t, m), fillOf: _fillOf), pdf: v == 'pdf');
@@ -1589,6 +1620,7 @@ class _MainScreenState extends State<MainScreen> {
           PopupMenuItem(key: const Key('pin'), value: 'pin', child: Text(c.pinned ? t.unpin : t.pin)),
           PopupMenuItem(value: 'rename', child: Text(t.rename)),
           PopupMenuItem(value: 'move', child: Text(t.moveToProject)),
+          PopupMenuItem(key: const Key('toSection'), value: 'section', child: Text(t.toSection)),
           PopupMenuItem(key: const Key('copyChat'), value: 'copy', child: Text(t.copyChat)),
           PopupMenuItem(value: 'word', child: Text(t.saveWord)),
           PopupMenuItem(value: 'pdf', child: Text(t.savePdf)),

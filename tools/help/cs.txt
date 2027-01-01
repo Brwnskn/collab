@@ -214,6 +214,8 @@ Hlídač může chybu přehlédnout nebo zpochybnit něco správného, takže kd
 Klepni na Dočasný chat, když si něco nechceš nechat. Neukládá se a po zavření aplikace zmizí.
 ## Hledání, přejmenování a mazání chatů
 Tvoje chaty jsou v nabídce vlevo. Chceš-li některý najít, klepni na lupu vedle Nedávné chaty a piš. Klepnutím na tři tečky vedle chatu ho můžeš přejmenovat, přesunout do projektu, uložit nebo smazat. Smazání nejde vrátit.
+Nabídka ukazuje nejnovější chaty. Zobrazit vše otevře všechny chaty v knihovně. Volbou Přesunout do sekce, v nabídce se třemi tečkami, dáš chat pod vlastní nadpis.
+Každý projekt má v nabídce také vlastní řádek. Klepni na něj a dostaneš se rovnou do projektu.
 ## Uložení chatu jako Word nebo PDF
 Klepni na tři tečky vedle chatu a pak na Uložit jako Word nebo Uložit jako PDF.
 Kopírovat celý chat: vyber jen text a zdroje, jen obrázky, nebo vše. Vše se uloží jako jeden soubor ZIP do stažených souborů, i s obrázky, soubory a hotovou prací. Aplikace předem ukáže, kolik místa zabere. Soukromé rozhovory v něm nejsou.
@@ -223,6 +225,7 @@ Knihovna sama uchovává tvé obrázky, dokumenty a soubory. Dokumenty a formul�
 Otevři nabídku a klepni na Knihovna. Jsou tam obrázky, které přidáváš, i obrázky, které vytvořily AI, ze všech tvých chatů. Pod obrázkem klepni na Kopírovat, chceš-li ho vložit jinam, nebo na Uložit, aby se uložil do stažených souborů. Kde zařízení neumí obrázky kopírovat, aplikace obrázek uloží.
 Vše je seřazené podle roku, měsíce a dne. Nahoře vybereš fotky, hotovou práci, soubory nebo chaty. Tlačítkem pro uložení v měsíci uložíš celý měsíc do jednoho souboru, třeba na samostatný disk.
 Knihovna toho pojme hodně a rychle se plní. Mnoho obrázků může tvé zařízení zpomalit. Nejlepší je ukládat je na jiné zařízení. Měj zálohu na dvou zařízeních.
+Klepni na Vybrat, označ, co už nepotřebuješ, a smaž to. Aplikace se nejdřív zeptá. Když smažeš obrázek nebo soubor, chat zůstane.
 CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
 ## Kam se ukládají stažené soubory
 Stažené soubory se ukládají do složky CollabRater ve složce stažených souborů na tvém zařízení. Aplikace si složky vytvoří sama:
@@ -513,6 +516,7 @@ Ano, pokud tvůj tarif zahrnuje kredit. Claude Max, Ultra a Team ho zahrnují a 
 Ano, s ChatGPT Pro nebo Business: tyto tarify obsahují kredity. V ChatGPT otevři Nastavení, pak Billing, a vyžádej si API kredity. Potom si na platform.openai.com ve stejné organizaci vytvoř klíč a vlož ho v CollabRateru pod ChatGPT. Nedostane je každý: musíš být vlastníkem předplatného nebo pracovního prostoru Business i organizace API, u obou používat stejný e-mail a placené předplatné musí trvat aspoň sedm dní. Bezplatné zkušební verze se nepočítají. ChatGPT Plus žádné kredity neobsahuje, takže se klíč účtuje zvlášť. Heslo k ChatGPT do CollabRateru nikdy nezadávej.
 ## Vidíte moje chaty?
 Ne. Tvoje chaty jsou uložené na tvém zařízení, ne u nás. Tvoje zprávy jdou přímo k firmám, jejichž klíče k AI jsi přidal(a). Jedna z těch AI je nejdřív zkontroluje kvůli bezpečnosti.
+Uchováváme tvou e-mailovou adresu. Přihlašuješ se s ní a spojuje tvůj účet s tvým tarifem. Platíš přes obchod s aplikacemi, takže údaje o kartě má obchod, ne my.
 ## Vidí firmy s AI moje chaty?
 Ano. Každá AI, kterou používáš, dostane chat, jinak by nemohla odpovědět. Každá firma má vlastní zásady ochrany soukromí.
 ## Funguje to bez internetu?

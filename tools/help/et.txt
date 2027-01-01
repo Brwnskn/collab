@@ -214,6 +214,8 @@ Valvur võib vea märkamata jätta või kahelda milleski õiges, seega kasti puu
 Puuduta Ajutine vestlus, kui sa ei soovi midagi alles hoida. Seda ei salvestata ja see kaob, kui rakenduse sulged.
 ## Otsi, nimeta ümber ja kustuta vestlusi
 Sinu vestlused on vasakul menüüs. Vestluse leidmiseks puuduta luupi, mille kõrval on Hiljutised vestlused, ja kirjuta. Puuduta vestluse kõrval kolme punkti, et see ümber nimetada, projekti viia, salvestada või kustutada. Kustutamist ei saa tagasi võtta.
+Menüüs on sinu uusimad vestlused. Näita kõiki avab raamatukogus kõik vestlused. Kolme punkti menüü valikuga Liiguta jaotisse paned vestluse oma pealkirja alla.
+Igal projektil on menüüs ka oma rida. Puuduta seda, et minna otse sellesse projekti.
 ## Salvesta vestlus Wordi või PDF-ina
 Puuduta vestluse kõrval kolme punkti ja seejärel Salvesta Wordina või Salvesta PDF-ina.
 Kopeeri kogu vestlus: vali ainult tekst ja allikad, ainult pildid või kõik. Kõik salvestatakse ühe ZIP-failina sinu allalaadimiste hulka koos piltide, failide ja valmis tööga. Rakendus näitab enne, kui palju ruumi see võtab. Privaatseid vestlusi seal ei ole.
@@ -223,6 +225,7 @@ Raamatukogu hoiab sinu pilte, dokumente ja faile ise alles. Dokumendid ja Wordi 
 Ava menüü ja puuduta Raamatukogu. Seal on sinu lisatud pildid ja TI-de tehtud pildid kõigist sinu vestlustest. Pildi all puuduta Kopeeri, et see mujale kleepida, või Salvesta, et see läheks sinu allalaadimiste hulka. Kui seade ei saa pilte kopeerida, salvestab rakendus pildi.
 Kõik on järjestatud aasta, kuu ja päeva järgi. Ülal valid fotod, valmis tööd, failid või vestlused. Kuu salvestusnupuga salvestad kogu selle kuu ühte faili, näiteks eraldi kettale.
 Raamatukogu mahutab palju ja täitub kiiresti. Paljud pildid võivad su seadme aeglaseks teha. Kõige parem on hoida neid teises seadmes. Hoia varukoopiat kahes seadmes.
+Puuduta Vali, vali see, mida sa enam ei vaja, ja kustuta. Rakendus küsib enne. Kui kustutad pildi või faili, jääb vestlus alles.
 CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
 ## Kuhu lähevad allalaaditud failid
 Allalaaditud failid lähevad kausta nimega CollabRater sinu seadme allalaadimiste kaustas. Rakendus loob kaustad ise:
@@ -513,6 +516,7 @@ Jah, kui sinu pakett sisaldab krediiti. Claude Max, Ultra ja Team sisaldavad sed
 Jah, kui sul on ChatGPT Pro või Business: nendes pakettides on krediit sees. Ava ChatGPT-s Seaded, siis Billing, ja võta API krediit välja. Seejärel loo aadressil platform.openai.com samas organisatsioonis võti ja kleebi see CollabRateris ChatGPT alla. Kõik seda ei saa: sa pead olema nii tellimuse või Businessi tööruumi kui ka API organisatsiooni omanik, kasutama mõlemas sama e-posti aadressi ja tasuline tellimus peab olema vähemalt seitse päeva vana. Tasuta prooviajad ei lähe arvesse. ChatGPT Plusis krediiti ei ole, seega tuleb võtme eest eraldi maksta. Ära kunagi sisesta CollabRaterisse oma ChatGPT parooli.
 ## Kas te näete minu vestlusi?
 Ei. Sinu vestlused on salvestatud sinu seadmes, mitte meie juures. Sinu sõnumid lähevad otse TI-ettevõtetele, mille võtmed on lisatud. Üks neist TI-dest kontrollib neid enne turvalisuse huvides.
+Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil.
 ## Kas TI-ettevõtted näevad minu vestlusi?
 Jah. Iga TI, mida kasutad, saab vestluse, muidu ei saaks ta vastata. Igal ettevõttel on oma privaatsusreeglid.
 ## Kas see töötab ilma internetita?

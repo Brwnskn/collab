@@ -734,3 +734,11 @@
 739|Mēs neizmantojam sīkdatnes. Vietne atceras tikai tavu valodu un pieteikšanos, tavā paša pārlūkā. Mēs nesaglabājam tavus čatus, fotoattēlus un failus. Mēs glabājam tikai to, kas vajadzīgs kontam, piemēram, tavu e-pasta adresi. Ja tu maksā, kartes datus glabā maksājumu uzņēmums, nevis mēs.
 740|Tava mākoņkrātuve
 741|Šeit redzams tikai tas, kas saglabāts šajā ierīcē.
+742|Atlasīt
+743|Dzēst atlasītos ({n})
+744|Vai dzēst {n} atlasītos? Tie uz visiem laikiem pazudīs no šīs ierīces.
+745|Šajā ierīcē aizņem {size}
+746|Rādīt visu
+747|Pārvietot uz sadaļu
+748|Sadaļas nosaukums. Atstāj tukšu, lai izņemtu čatu.
+749|Mēs glabājam tavu e-pasta adresi. Ar to tu piesakies, un tā saista tavu kontu ar tavu plānu. Tu maksā caur lietotņu veikalu, tāpēc kartes dati ir veikalam, nevis mums.

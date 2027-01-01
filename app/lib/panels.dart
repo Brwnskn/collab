@@ -1055,7 +1055,8 @@ Future<void> showReport(BuildContext context, Session session) async {
 
 // --- Projects ---
 
-Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc}) => showPanel(
+/// All projects, or only the one the user tapped in the menu.
+Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc, String? only}) => showPanel(
       context,
       T.of(context).projects,
       (_) => ListenableBuilder(
@@ -1064,7 +1065,7 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
           final t = T.of(context);
           return Gap([
             Text(t.projectsBody),
-            FilledButton(
+            if (only == null) FilledButton(
               onPressed: () async {
                 final name = await askText(context, t.newProject);
                 if (name != null && name.trim().isNotEmpty) {
@@ -1075,7 +1076,7 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
               child: Text(t.newProject),
             ),
             for (final p in w.projects)
-              Card.outlined(
+              if (only == null || p.id == only) Card.outlined(
                 child: Padding(
                   padding: const EdgeInsets.all(14),
                   child: Gap(space: 6, [

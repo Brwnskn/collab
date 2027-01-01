@@ -214,6 +214,8 @@ Paznicul poate să scape o greșeală sau să pună la îndoială ceva corect, a
 Apasă pe Conversație temporară pentru ceva ce nu vrei să păstrezi. Nu se salvează și dispare când închizi aplicația.
 ## Găsește, redenumește și șterge conversații
 Conversațiile tale sunt în meniul din stânga. Ca să găsești una, apasă pe lupa de lângă Conversații recente și scrie. Apasă pe cele trei puncte de lângă o conversație ca să o redenumești, să o muți într-un proiect, să o salvezi sau să o ștergi. Ștergerea nu poate fi anulată.
+Meniul arată cele mai noi conversații. Arată tot deschide toate conversațiile în bibliotecă. Cu Mută într-o secțiune, din meniul cu trei puncte, pui o conversație sub un titlu al tău.
+Fiecare proiect are și un rând al lui în meniu. Atinge-l ca să intri direct în acel proiect.
 ## Salvează o conversație ca Word sau PDF
 Apasă pe cele trei puncte de lângă conversație, apoi pe Salvează ca Word sau Salvează ca PDF.
 Copiază toată conversația: alege doar textul și sursele, doar imaginile sau totul. Totul se salvează ca un singur fișier ZIP în descărcările tale, cu imaginile, fișierele și lucrările terminate. Aplicația arată mai întâi cât spațiu ocupă. Conversațiile private nu sunt incluse.
@@ -223,6 +225,7 @@ Biblioteca îți păstrează singură imaginile, documentele și fișierele. Doc
 Deschide meniul și apasă pe Bibliotecă. Vezi acolo imaginile adăugate de tine și cele create de IA-uri, din toate conversațiile tale. Sub o imagine, apasă pe Copiază ca să o lipești în altă parte sau pe Salvează ca să o pui în descărcări. Dacă un dispozitiv nu poate copia imagini, aplicația salvează imaginea.
 Totul este ordonat după an, lună și zi. Sus alegi fotografii, lucrări terminate, fișiere sau conversații. Cu butonul de salvare dintr-o lună salvezi toată luna într-un singur fișier, de exemplu pe un disc separat.
 Biblioteca ține multe și se umple repede. Multe imagini îți pot încetini dispozitivul. Cel mai bine este să le păstrezi pe alt dispozitiv. Ține o copie de rezervă pe două dispozitive.
+Apasă pe Selectează, alege ce nu-ți mai trebuie și șterge. Aplicația întreabă mai întâi. Dacă ștergi o imagine sau un fișier, conversația rămâne.
 CollabRater nu plătește spațiul tău în cloud. Îl alegi tu, iar dacă are un cost, plătești acelei companii.
 ## Unde ajung descărcările tale
 Descărcările ajung într-un folder numit CollabRater, în folderul de descărcări al dispozitivului tău. Aplicația creează singură folderele:
@@ -513,6 +516,7 @@ Da, dacă abonamentul tău include credite. Claude Max, Ultra și Team includ, l
 Da, cu ChatGPT Pro sau Business: aceste abonamente includ credite. În ChatGPT deschide Setări, apoi Billing, și revendică creditele API. Apoi creează o cheie pe platform.openai.com în aceeași organizație și lipește-o în CollabRater la ChatGPT. Nu le primește oricine: trebuie să fii proprietarul abonamentului sau al spațiului de lucru Business și al organizației API, să folosești aceeași adresă de e-mail pentru ambele și să ai un abonament plătit de cel puțin șapte zile. Perioadele de probă gratuite nu se pun la socoteală. ChatGPT Plus nu include credite, așa că cheia se plătește separat. Nu scrie niciodată parola ta ChatGPT în CollabRater.
 ## Îmi puteți vedea conversațiile?
 Nu. Conversațiile tale sunt salvate pe dispozitivul tău, nu la noi. Mesajele merg direct la companiile de IA ale căror chei le-ai adăugat. Unul dintre acele IA-uri le verifică mai întâi pentru siguranță.
+Păstrăm adresa ta de e-mail. Cu ea te autentifici și ea leagă contul de planul tău. Plătești prin magazinul de aplicații, așa că datele cardului sunt la magazin, nu la noi.
 ## Companiile de IA îmi văd conversațiile?
 Da. Fiecare IA folosit de tine primește conversația, altfel nu ar putea răspunde. Fiecare companie are propria politică de confidențialitate.
 ## Funcționează fără internet?

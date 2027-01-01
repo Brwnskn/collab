@@ -214,6 +214,8 @@ Strażnik może przeoczyć błąd albo podważyć coś prawidłowego, więc brak
 Dotknij Czat tymczasowy, gdy nie chcesz czegoś zachować. Nie jest zapisywany i znika, gdy zamkniesz aplikację.
 ## Znajdowanie, zmiana nazwy i usuwanie czatów
 Twoje czaty są na liście w menu po lewej. Aby znaleźć czat, dotknij lupy obok Ostatnie czaty i pisz. Dotknij trzech kropek obok czatu, aby zmienić jego nazwę, przenieść go do projektu, zapisać lub usunąć. Usunięcia nie można cofnąć.
+Menu pokazuje najnowsze czaty. Pokaż wszystko otwiera każdy czat w bibliotece. Opcją Przenieś do sekcji, w menu z trzema kropkami, umieszczasz czat pod własnym nagłówkiem.
+Każdy projekt ma też własny wiersz w menu. Dotknij go, aby od razu przejść do tego projektu.
 ## Zapisywanie czatu jako Word lub PDF
 Dotknij trzech kropek obok czatu, a potem Zapisz jako Word lub Zapisz jako PDF.
 Kopiuj cały czat: wybierz tylko tekst i źródła, tylko obrazy albo wszystko. Wszystko zapisuje się jako jeden plik ZIP w pobranych plikach, razem z obrazami, plikami i gotową pracą. Aplikacja najpierw pokazuje, ile miejsca to zajmie. Prywatne rozmowy nie są dołączane.
@@ -223,6 +225,7 @@ Biblioteka sama przechowuje twoje obrazy, dokumenty i pliki. Dokumenty i formula
 Otwórz menu i dotknij Biblioteka. Są tam obrazy dodane przez ciebie i stworzone przez AI, ze wszystkich twoich czatów. Pod obrazem dotknij Kopiuj, aby wkleić go gdzie indziej, albo Zapisz, aby trafił do pobranych plików. Jeśli urządzenie nie potrafi kopiować obrazów, aplikacja zapisze obraz.
 Wszystko jest ułożone według roku, miesiąca i dnia. Na górze wybierasz zdjęcia, gotowe prace, pliki albo czaty. Przyciskiem zapisu w danym miesiącu zapisujesz cały miesiąc w jednym pliku, na przykład na osobnym dysku.
 Biblioteka mieści dużo i szybko się zapełnia. Wiele obrazów może spowolnić twoje urządzenie. Najlepiej przechowywać je na innym urządzeniu. Trzymaj kopię zapasową na dwóch urządzeniach.
+Dotknij Wybierz, zaznacz to, czego już nie potrzebujesz, i usuń. Aplikacja najpierw pyta. Jeśli usuniesz obraz lub plik, czat zostaje.
 CollabRater nie płaci za twoje miejsce w chmurze. Sam je wybierasz, a jeśli coś kosztuje, płacisz tej firmie.
 ## Gdzie trafiają pobrane pliki
 Pobrane pliki trafiają do folderu CollabRater w folderze pobranych plików na twoim urządzeniu. Aplikacja sama tworzy foldery:
@@ -513,6 +516,7 @@ Tak, jeśli twój plan obejmuje środki. Obejmują je Claude Max, Ultra i Team, 
 Tak, z ChatGPT Pro lub Business: te plany zawierają środki. W ChatGPT otwórz Ustawienia, potem Billing, i odbierz środki na API. Następnie utwórz klucz na platform.openai.com w tej samej organizacji i wklej go w CollabRater przy ChatGPT. Nie każdy je dostaje: musisz być właścicielem subskrypcji lub obszaru roboczego Business oraz organizacji API, używać w obu tego samego adresu e-mail, a płatna subskrypcja musi trwać co najmniej siedem dni. Bezpłatne okresy próbne się nie liczą. ChatGPT Plus nie zawiera środków, więc klucz jest płatny osobno. Nigdy nie wpisuj hasła do ChatGPT w CollabRater.
 ## Czy widzicie moje czaty?
 Nie. Twoje czaty są zapisane na twoim urządzeniu, a nie u nas. Twoje wiadomości idą prosto do firm AI, których klucze dodano. Jedna z tych AI najpierw sprawdza je pod kątem bezpieczeństwa.
+Przechowujemy twój adres e-mail. Służy do logowania i łączy twoje konto z twoim planem. Płacisz przez sklep z aplikacjami, więc dane karty ma sklep, a nie my.
 ## Czy firmy AI widzą moje czaty?
 Tak. Każda używana przez ciebie AI dostaje czat, bo inaczej nie mogłaby odpowiedzieć. Każda firma ma własną politykę prywatności.
 ## Czy to działa bez internetu?

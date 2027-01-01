@@ -662,3 +662,11 @@ payCloud|CollabRater does not pay for your cloud storage. You choose it yourself
 noCookies|We use no cookies. The website remembers only your language and your sign-in, in your own browser. We do not save your chats, photos or files. We keep only what your account needs, such as your email address. If you pay, the payment company keeps your card details, not us.|Wir verwenden keine Cookies. Die Website merkt sich nur deine Sprache und deine Anmeldung, in deinem eigenen Browser. Wir speichern deine Chats, Fotos und Dateien nicht. Wir behalten nur, was dein Konto braucht, zum Beispiel deine E-Mail-Adresse. Wenn du bezahlst, hat das Zahlungsunternehmen deine Kartendaten, nicht wir.
 ownCloud|Your own cloud storage|Dein eigener Cloud-Speicher
 galleryHere|Only what’s saved on this device shows here.|Hier erscheint nur, was auf diesem Gerät gespeichert ist.
+selectMany|Select|Auswählen
+deleteMany|Delete selected ({n})|Ausgewählte löschen ({n})
+deleteManyAsk|Delete {n} selected? They leave this device for good.|{n} ausgewählte löschen? Sie verschwinden für immer von diesem Gerät.
+roomUsed|Takes up {size} on this device|Belegt {size} auf diesem Gerät
+showAll|Show all|Alle ansehen
+toSection|Move to a section|In einen Abschnitt verschieben
+sectionName|Name of the section. Leave it empty to take the chat out.|Name des Abschnitts. Leer lassen, um den Chat herauszunehmen.
+whyEmail|We keep your email address on file. It is your sign-in, and it ties your account to your plan. You pay through your app store, so the store has your card details and we do not.|Wir bewahren deine E-Mail-Adresse auf. Mit ihr meldest du dich an, und sie verbindet dein Konto mit deinem Tarif. Du bezahlst über deinen App-Store, deshalb hat er deine Kartendaten und nicht wir.

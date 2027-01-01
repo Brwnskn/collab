@@ -717,5 +717,13 @@
   "payCloud": "A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.",
   "noCookies": "Nem használunk sütiket. A webhely csak a nyelvedet és a bejelentkezésedet jegyzi meg, a saját böngésződben. Nem mentjük el a csevegéseidet, fotóidat és fájljaidat. Csak azt őrizzük meg, amire a fiókodnak szüksége van, például az e-mail-címedet. Ha fizetsz, a kártyaadataidat a fizetési cég őrzi, nem mi.",
   "ownCloud": "A saját felhőtárhelyed",
-  "galleryHere": "Itt csak az látszik, ami ezen az eszközön van mentve."
+  "galleryHere": "Itt csak az látszik, ami ezen az eszközön van mentve.",
+  "selectMany": "Kijelölés",
+  "deleteMany": "Kijelöltek törlése ({n})",
+  "deleteManyAsk": "Törlöd a kijelölteket ({n})? Végleg eltűnnek erről az eszközről.",
+  "roomUsed": "{size} helyet foglal ezen az eszközön",
+  "showAll": "Összes megjelenítése",
+  "toSection": "Áthelyezés szakaszba",
+  "sectionName": "A szakasz neve. Hagyd üresen, ha ki akarod venni a csevegést.",
+  "whyEmail": "Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk."
 }

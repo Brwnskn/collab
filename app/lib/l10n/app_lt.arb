@@ -717,5 +717,13 @@
   "payCloud": "„CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.",
   "noCookies": "Slapukų nenaudojame. Svetainė prisimena tik tavo kalbą ir prisijungimą, tavo paties naršyklėje. Neišsaugome tavo pokalbių, nuotraukų ir failų. Laikome tik tai, ko reikia tavo paskyrai, pavyzdžiui, el. pašto adresą. Jei moki, kortelės duomenis saugo mokėjimų įmonė, o ne mes.",
   "ownCloud": "Tavo debesies saugykla",
-  "galleryHere": "Čia rodoma tik tai, kas išsaugota šiame įrenginyje."
+  "galleryHere": "Čia rodoma tik tai, kas išsaugota šiame įrenginyje.",
+  "selectMany": "Pasirinkti",
+  "deleteMany": "Ištrinti pasirinktus ({n})",
+  "deleteManyAsk": "Ištrinti {n} pasirinktus? Jie visam laikui dings iš šio įrenginio.",
+  "roomUsed": "Šiame įrenginyje užima {size}",
+  "showAll": "Rodyti viską",
+  "toSection": "Perkelti į skiltį",
+  "sectionName": "Skilties pavadinimas. Palik tuščią, kad pokalbį išimtum.",
+  "whyEmail": "Saugome tavo el. pašto adresą. Juo prisijungi, ir jis susieja tavo paskyrą su planu. Moki per programėlių parduotuvę, todėl kortelės duomenis turi parduotuvė, o ne mes."
 }

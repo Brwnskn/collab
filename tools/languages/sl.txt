@@ -734,3 +734,11 @@
 739|Ne uporabljamo piškotkov. Spletna stran si zapomni samo tvoj jezik in prijavo, v tvojem brskalniku. Tvojih klepetov, fotografij in datotek ne shranjujemo. Hranimo samo to, kar potrebuje tvoj račun, na primer e-poštni naslov. Če plačaš, ima podatke o kartici plačilno podjetje, ne mi.
 740|Tvoja shramba v oblaku
 741|Tu je prikazano samo to, kar je shranjeno v tej napravi.
+742|Izberi
+743|Izbriši izbrano ({n})
+744|Izbrišem izbrano ({n})? Iz te naprave izgine za vedno.
+745|V tej napravi zasede {size}
+746|Pokaži vse
+747|Premakni v razdelek
+748|Ime razdelka. Pusti prazno, če želiš klepet vzeti ven.
+749|Hranimo tvoj e-poštni naslov. Z njim se prijaviš in povezuje tvoj račun s tvojim paketom. Plačaš prek trgovine z aplikacijami, zato ima podatke o kartici trgovina in ne mi.

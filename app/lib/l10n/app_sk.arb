@@ -717,5 +717,13 @@
   "payCloud": "CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.",
   "noCookies": "Nepoužívame cookies. Web si pamätá len tvoj jazyk a prihlásenie, v tvojom vlastnom prehliadači. Neukladáme tvoje čety, fotky ani súbory. Uchovávame len to, čo potrebuje tvoj účet, napríklad e-mailovú adresu. Keď platíš, údaje o karte má platobná spoločnosť, nie my.",
   "ownCloud": "Tvoje vlastné cloudové úložisko",
-  "galleryHere": "Tu sa zobrazuje len to, čo je uložené v tomto zariadení."
+  "galleryHere": "Tu sa zobrazuje len to, čo je uložené v tomto zariadení.",
+  "selectMany": "Vybrať",
+  "deleteMany": "Zmazať vybrané ({n})",
+  "deleteManyAsk": "Zmazať vybrané ({n})? Z tohto zariadenia zmiznú navždy.",
+  "roomUsed": "Zaberá {size} v tomto zariadení",
+  "showAll": "Zobraziť všetko",
+  "toSection": "Presunúť do sekcie",
+  "sectionName": "Názov sekcie. Nechaj prázdne, ak chceš čet vybrať von.",
+  "whyEmail": "Uchovávame tvoju e-mailovú adresu. Prihlasuješ sa s ňou a spája tvoj účet s tvojím plánom. Platíš cez obchod s aplikáciami, takže údaje o karte má obchod, nie my."
 }

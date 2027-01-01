@@ -717,5 +717,13 @@
   "payCloud": "CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.",
   "noCookies": "Me ei kasuta küpsiseid. Veebileht jätab meelde ainult sinu keele ja sisselogimise, sinu enda brauseris. Me ei salvesta sinu vestlusi, fotosid ega faile. Hoiame alles ainult selle, mida su konto vajab, näiteks e-posti aadressi. Kui maksad, on kaardi andmed makseettevõttel, mitte meil.",
   "ownCloud": "Sinu enda pilveruum",
-  "galleryHere": "Siin on näha ainult see, mis on salvestatud sellesse seadmesse."
+  "galleryHere": "Siin on näha ainult see, mis on salvestatud sellesse seadmesse.",
+  "selectMany": "Vali",
+  "deleteMany": "Kustuta valitud ({n})",
+  "deleteManyAsk": "Kas kustutada {n} valitut? Need kaovad sellest seadmest jäädavalt.",
+  "roomUsed": "Võtab selles seadmes {size}",
+  "showAll": "Näita kõiki",
+  "toSection": "Liiguta jaotisse",
+  "sectionName": "Jaotise nimi. Jäta tühjaks, et vestlus välja võtta.",
+  "whyEmail": "Hoiame alles sinu e-posti aadressi. Sellega logid sisse ja see seob su konto sinu paketiga. Maksad rakendustepoe kaudu, seega on kaardi andmed poel, mitte meil."
 }

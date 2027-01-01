@@ -214,6 +214,8 @@ Vagthunden kan overse en fejl eller tvivle på noget, der er rigtigt, så intet 
 Tryk på Midlertidig chat til noget, du ikke vil gemme. Den bliver ikke gemt, og den er væk, når du lukker appen.
 ## Find, omdøb og slet chats
 Dine chats står i menuen til venstre. Vil du finde en, så tryk på luppen ved siden af Seneste chats, og skriv. Tryk på de tre prikker ved siden af en chat for at omdøbe den, flytte den til et projekt, gemme den eller slette den. En sletning kan ikke fortrydes.
+Menuen viser dine nyeste chats. Vis alle åbner alle chats i biblioteket. Med Flyt til en sektion i menuen med tre prikker sætter du en chat under din egen overskrift.
+Hvert projekt har også sin egen linje i menuen. Tryk på den for at gå direkte ind i projektet.
 ## Gem en chat som Word eller PDF
 Tryk på de tre prikker ved siden af chatten og derefter på Gem som Word eller Gem som PDF.
 Kopiér hele chatten: vælg kun tekst og kilder, kun billederne eller alt. Alt bliver gemt som én ZIP-fil i dine downloads, med billeder, filer og færdigt arbejde. Appen viser først, hvor meget den fylder. Private samtaler er ikke med.
@@ -223,6 +225,7 @@ Biblioteket gemmer selv dine billeder, dokumenter og filer. Dokumenter og Word-f
 Åbn menuen, og tryk på Bibliotek. Den viser de billeder, du har tilføjet, og de billeder, AI’erne har lavet, fra alle dine chats. Tryk på Kopiér under et billede for at sætte det ind et andet sted, eller på Gem for at lægge det i dine downloads. Hvor en enhed ikke kan kopiere billeder, gemmer appen billedet i stedet.
 Alt er ordnet efter år, måned og dag. Øverst vælger du fotos, færdigt arbejde, filer eller chats. Med gemmeknappen i en måned gemmer du hele måneden i én fil, for eksempel på en separat disk.
 Biblioteket rummer meget og fyldes hurtigt. Mange billeder kan gøre din enhed langsom. Det er bedst at gemme dem på en anden enhed. Hav en sikkerhedskopi på to enheder.
+Tryk på Vælg, vælg det, du ikke længere har brug for, og slet det. Appen spørger først. Sletter du et billede eller en fil, bliver chatten.
 CollabRater betaler ikke for din cloudlagring. Du vælger den selv, og koster den noget, betaler du det firma.
 ## Hvor dine downloads havner
 Downloads kommer i en mappe, der hedder CollabRater, inde i mappen med downloads på din egen enhed. Appen laver selv mapperne:
@@ -513,6 +516,7 @@ Ja, hvis dit abonnement indeholder kreditter. Det gør Claude Max, Ultra og Team
 Ja, med ChatGPT Pro eller Business: de abonnementer indeholder kreditter. Åbn Indstillinger i ChatGPT, derefter Billing, og hent API-kreditterne. Lav så en nøgle på platform.openai.com i samme organisation, og indsæt den i CollabRater under ChatGPT. Ikke alle får dem: Du skal være ejer af abonnementet eller Business-arbejdsområdet og af API-organisationen, bruge den samme e-mail til begge dele, og det betalte abonnement skal være mindst syv dage gammelt. Gratis prøveperioder tæller ikke. ChatGPT Plus indeholder ingen kreditter, så der betales særskilt for nøglen. Skriv aldrig din ChatGPT-adgangskode i CollabRater.
 ## Kan I se mine chats?
 Nej. Dine chats ligger på din enhed, ikke hos os. Dine beskeder går direkte til de AI-firmaer, hvis nøgler du har tilføjet. En af de AI’er tjekker dem først af hensyn til sikkerheden.
+Vi gemmer din e-mailadresse. Den bruger du til at logge ind, og den knytter din konto til dit abonnement. Du betaler gennem din appbutik, så den har dine kortoplysninger, og det har vi ikke.
 ## Ser AI-firmaerne mine chats?
 Ja. Hver AI, du bruger, får chatten, ellers kunne den ikke svare. Hvert firma har sin egen privatlivspolitik.
 ## Virker det uden internet?

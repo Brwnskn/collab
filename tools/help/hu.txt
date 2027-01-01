@@ -214,6 +214,8 @@ Az Őrszem figyelmét elkerülheti egy hiba, vagy megkérdőjelezhet valamit, am
 Koppints az Ideiglenes csevegés gombra, ha valamit nem szeretnél megtartani. Nem mentjük el, és eltűnik, amikor bezárod az alkalmazást.
 ## Csevegések keresése, átnevezése és törlése
 A csevegéseid a bal oldali menüben vannak. Kereséshez koppints a Legutóbbi csevegések melletti nagyítóra, és írj. Koppints egy csevegés mellett a három pontra, ha átneveznéd, projektbe helyeznéd, elmentenéd vagy törölnéd. A törlés nem vonható vissza.
+A menü a legújabb csevegéseidet mutatja. Az Összes megjelenítése minden csevegést megnyit a könyvtárban. A hárompontos menü Áthelyezés szakaszba pontjával saját címsor alá teszel egy csevegést.
+Minden projektnek saját sora is van a menüben. Koppints rá, és egyenesen abba a projektbe jutsz.
 ## Csevegés mentése Wordként vagy PDF-ként
 Koppints a csevegés melletti három pontra, majd a Mentés Wordként vagy a Mentés PDF-ként pontra.
 Teljes csevegés másolása: válaszd csak a szöveget és a forrásokat, csak a képeket, vagy mindent. Minden egyetlen ZIP-fájlként kerül a letöltéseid közé, a képekkel, a fájlokkal és a kész munkákkal együtt. Az alkalmazás előbb megmutatja, mennyi helyet foglal. A privát beszélgetések nincsenek benne.
@@ -223,6 +225,7 @@ A könyvtár magától megőrzi a képeidet, dokumentumaidat és fájljaidat. A 
 Nyisd meg a menüt, és koppints ide: „Könyvtár”. Itt vannak az általad hozzáadott képek és az MI-k által készített képek az összes csevegésedből. A kép alatt a „Másolás” gombbal máshová beillesztheted, a „Mentés” gombbal pedig a letöltéseid közé teheted. Ha egy eszköz nem tud képet másolni, az alkalmazás elmenti a képet.
 Minden év, hónap és nap szerint van rendezve. Fent választasz a fotók, a kész munkák, a fájlok és a csevegések között. Egy hónap mentés gombjával az egész hónapot egyetlen fájlba mented, például egy külön lemezre.
 A könyvtárban sok minden elfér, és gyorsan megtelik. A sok kép lelassíthatja az eszközödet. A legjobb, ha egy másik eszközön tárolod őket. Tarts biztonsági másolatot két eszközön.
+Koppints a Kijelölés gombra, jelöld ki, amire már nincs szükséged, és töröld. Az alkalmazás előbb megkérdezi. Ha képet vagy fájlt törölsz, a csevegés megmarad.
 A CollabRater nem fizeti a felhőtárhelyedet. Te választod ki, és ha pénzbe kerül, annak a cégnek fizetsz.
 ## Hová kerülnek a letöltéseid
 A letöltések egy CollabRater nevű mappába kerülnek, az eszközöd letöltési mappáján belül. Az alkalmazás magától létrehozza a mappákat:
@@ -513,6 +516,7 @@ Igen, ha a csomagod tartalmaz keretet. A Claude Max, Ultra és Team tartalmaz, a
 Igen, ChatGPT Pro vagy Business csomaggal: ezekben van kredit. A ChatGPT-ben nyisd meg a Beállításokat, majd a Billing részt, és igényeld az API-krediteket. Ezután készíts kulcsot a platform.openai.com oldalon ugyanabban a szervezetben, és illeszd be a CollabRaterben a ChatGPT alá. Nem mindenki kapja meg: a tiéd kell legyen az előfizetés vagy a Business-munkaterület és az API-szervezet is, mindkettőhöz ugyanazt az e-mail-címet kell használnod, és a fizetős előfizetésnek legalább hétnaposnak kell lennie. Az ingyenes próbaidőszak nem számít. A ChatGPT Plus nem tartalmaz kreditet, ezért ott a kulcsot külön számlázzák. Soha ne írd be a ChatGPT-jelszavadat a CollabRaterbe.
 ## Látjátok a csevegéseimet?
 Nem. A csevegéseidet a te eszközöd tárolja, nem mi. Az üzeneteid közvetlenül azokhoz az MI-cégekhez mennek, amelyek kulcsát hozzáadtad. Ezeknek az MI-knek az egyike előbb biztonsági szempontból ellenőrzi őket.
+Megőrizzük az e-mail-címedet. Ezzel jelentkezel be, és ez köti össze a fiókodat a csomagoddal. Az alkalmazásboltodon keresztül fizetsz, ezért a kártyaadataid az áruháznál vannak, nem nálunk.
 ## Látják az MI-cégek a csevegéseimet?
 Igen. Minden MI, amelyet használsz, megkapja a beszélgetést, különben nem tudna válaszolni. Minden cégnek saját adatvédelmi szabályai vannak.
 ## Működik internet nélkül?

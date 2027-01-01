@@ -734,3 +734,11 @@
 739|Emme käytä evästeitä. Sivusto muistaa vain kielesi ja kirjautumisesi, omassa selaimessasi. Emme tallenna keskustelujasi, kuviasi tai tiedostojasi. Säilytämme vain sen, mitä tilisi tarvitsee, kuten sähköpostiosoitteesi. Jos maksat, korttitietosi ovat maksuyrityksellä, eivät meillä.
 740|Oma pilvitallennustilasi
 741|Tässä näkyy vain se, mikä on tallennettu tälle laitteelle.
+742|Valitse
+743|Poista valitut ({n})
+744|Poistetaanko {n} valittua? Ne katoavat tältä laitteelta pysyvästi.
+745|Vie {size} tällä laitteella
+746|Näytä kaikki
+747|Siirrä osioon
+748|Osion nimi. Jätä tyhjäksi, jos haluat ottaa keskustelun pois.
+749|Säilytämme sähköpostiosoitteesi. Kirjaudut sillä sisään, ja se yhdistää tilisi tilaukseesi. Maksat sovelluskauppasi kautta, joten korttitietosi ovat kaupalla eivätkä meillä.

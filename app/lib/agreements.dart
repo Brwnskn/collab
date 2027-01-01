@@ -51,6 +51,7 @@ class _AgreementPageState extends State<AgreementPage> {
                 // Carl, Jan 1, 2027: said at the beginning and again at the end, so nobody can miss it.
                 Note('${t.payKeys}\n\n${t.payCloud}', icon: Icons.info_outline),
                 Text(t.noCookies),
+                Text(t.whyEmail),
                 OutlinedButton(key: const Key('readTerms'), onPressed: () => showTerms(context), child: Text(t.terms)),
                 OutlinedButton(key: const Key('readPrivacy'), onPressed: () => showPrivacy(context), child: Text(t.privacyPolicy)),
                 CheckboxListTile(
