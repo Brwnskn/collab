@@ -263,6 +263,8 @@ export function createApp({
       sub.status === 'ended' ? 0 : sub.paidUntil ?? 0, clock(), sub.paidUntil ?? null, sub.proof ?? null);
     // One purchase belongs to one account and cannot be shared around.
     if (!row) throw new Refusal(409, 'purchase_in_use');
+    // It has arrived. From here the subscription itself keeps a second one away.
+    if (sub.status !== 'ended') await all('DELETE FROM purchase_holds WHERE account_id = ? AND store = ?', accountId, source);
     // Looking again at the same failure keeps its number. Once it is paid or over, the next failure gets a new one.
     if (sub.status === 'problem') {
       await all('INSERT INTO failed_renewals (source, external_id, account_id, since) VALUES (?, ?, ?, ?) ON CONFLICT (source, external_id) DO NOTHING',
@@ -303,18 +305,42 @@ export function createApp({
     return stripe;
   }
 
+  // Rule 1, for every store and the website: one open purchase for each account. It is reserved first and looked at after,
+  // so of two devices that tap at the same moment only one gets a payment window.
+  async function reserve(me, store) {
+    const mine = await one(
+      `INSERT INTO purchase_holds (account_id, store, session_id, until) VALUES (?1, ?2, ?3, ?4)
+       ON CONFLICT (account_id) DO UPDATE SET store = ?2, session_id = ?3, until = ?4
+         WHERE proof IS NULL AND (until <= ?5 OR (store = ?2 AND session_id = ?3))
+       RETURNING account_id`, me.account_id, store, me.id, clock() + HOUR, clock());
+    if (!mine) throw new Refusal(409, await paidRow(me.account_id) ? 'already_paid' : 'purchase_open');
+    if (await paidRow(me.account_id) || await unresolvedRow(me.account_id)) {
+      await letGo(me.account_id, me.id);
+      throw new Refusal(409, 'already_paid');
+    }
+  }
+  const letGo = (accountId, sessionId) => all('DELETE FROM purchase_holds WHERE account_id = ? AND session_id = ? AND proof IS NULL', accountId, sessionId);
+
+  // The user closed the store's window without buying. Not for the website: its page could still be open somewhere.
+  async function release(request) {
+    const me = await signedIn(request);
+    await all("DELETE FROM purchase_holds WHERE account_id = ? AND session_id = ? AND proof IS NULL AND store != 'stripe'", me.account_id, me.id);
+    return { released: true };
+  }
+
   // Website and Linux: opens Stripe's own payment page.
   async function checkout(request) {
     if (!config.selling) throw new Refusal(409, 'not_selling');
     const pay = needStripe();
     const me = await signedIn(request);
-    // Nobody pays twice, whichever store they paid through first.
-    if (await paidRow(me.account_id) || await unresolvedRow(me.account_id)) throw new Refusal(409, 'already_paid');
     await limit(`pay:${me.account_id}`, 10, HOUR);
     // Two quick taps open the same payment page instead of two.
-    const attempt = await hmac(config.secret, `pay:${me.account_id}:${Math.floor(clock() / (10 * MINUTE))}`);
+    const turn = Math.floor(clock() / (10 * MINUTE));
+    const attempt = await hmac(config.secret, `pay:${me.account_id}:${turn}`);
+    await reserve(me, 'stripe');
     try {
-      return { url: (await pay.checkout({ id: me.account_id, email: me.email }, attempt)).url };
+      // The page closes before the reservation does, so nobody can pay there after it is given to another store.
+      return { url: (await pay.checkout({ id: me.account_id, email: me.email }, attempt, (turn * 10 + 50) * MINUTE)).url };
     } catch { throw new Refusal(503, 'payment_unavailable'); }
   }
 
@@ -376,7 +402,15 @@ export function createApp({
     if (!Object.hasOwn(stores, body.store ?? '')) throw new Refusal(503, 'store_not_connected');
     await limit(`store:${me.account_id}`, 30, HOUR);
     const sub = await askStore(body.store, body.proof, me.email);
-    if (!sub) throw new Refusal(402, 'purchase_not_valid');
+    // The store is still waiting for the money. Nothing opens, and nothing else can be bought until the store says how it went.
+    if (sub?.pending) {
+      await all(
+        `INSERT INTO purchase_holds (account_id, store, session_id, until, proof) VALUES (?1, ?2, ?3, ?4, ?5)
+         ON CONFLICT (account_id) DO UPDATE SET store = ?2, session_id = ?3, until = ?4, proof = ?5 WHERE proof IS NULL`,
+        me.account_id, body.store, me.id, clock(), body.proof);
+      return planFor(me.account_id);
+    }
+    if (!sub || sub.gone) throw new Refusal(402, 'purchase_not_valid');
     await keepSale(body.store, me.account_id, sub);
     return planFor(me.account_id);
   }
@@ -405,10 +439,10 @@ export function createApp({
     const me = await signedIn(request);
     const { store } = await readBody(request);
     if (!Object.hasOwn(stores, store ?? '')) throw new Refusal(503, 'store_not_connected');
-    if (await paidRow(me.account_id) || await unresolvedRow(me.account_id)) throw new Refusal(409, 'already_paid');
     await limit(`store-start:${me.account_id}`, 30, HOUR);
+    await reserve(me, store);
     let ticket;
-    try { ticket = await stores[store].ticket?.(); } catch { throw new Refusal(503, 'payment_unavailable'); }
+    try { ticket = await stores[store].ticket?.(); } catch { await letGo(me.account_id, me.id); throw new Refusal(503, 'payment_unavailable'); }
     return { owner: await ownerNumber(config.secret, me.email), ...(ticket && { ticket }) };
   }
 
@@ -419,12 +453,6 @@ export function createApp({
     // A store that is down, or doesn't know the purchase just now, takes nothing away. Refunds and endings are always said in words,
     // and without a yes from the store the plan ends by itself when the paid time is over.
     if (!sub) {
-      // The store answered that it doesn't know the purchase, 60 days after the last paid day. No store tries a card for longer,
-      // and it must not keep the user from buying again for ever.
-      if (sub === null) {
-        await all("UPDATE subscriptions SET status = 'ended', renews = 0 WHERE source = ? AND external_id = ? AND paid_until < ?",
-          row.source, row.external_id, clock() - 60 * DAY);
-      }
       await all('UPDATE subscriptions SET checked_at = ? WHERE source = ? AND external_id = ?', clock(), row.source, row.external_id);
       return sub !== false;
     }
@@ -453,6 +481,18 @@ export function createApp({
   // This is how renewals and refunds arrive when a store's message got lost, and the only way with Microsoft.
   async function recheck() {
     const now = clock();
+    // Purchases the store was still waiting for.
+    for (const h of await all(
+      `SELECT h.account_id, h.store, h.proof, a.email FROM purchase_holds h JOIN accounts a ON a.id = h.account_id
+       WHERE h.proof IS NOT NULL AND h.store IN (SELECT value FROM json_each(?)) ORDER BY h.until LIMIT ?`, JSON.stringify(Object.keys(stores)), config.storeChecks)) {
+      let sub;
+      try { sub = await askStore(h.store, h.proof, h.email); } catch { continue; }
+      if (sub?.pending) await all('UPDATE purchase_holds SET until = ? WHERE account_id = ?', now, h.account_id);
+      else {
+        if (sub && !sub.gone) await keepSale(h.store, h.account_id, sub);
+        await all('DELETE FROM purchase_holds WHERE account_id = ? AND proof = ?', h.account_id, h.proof);
+      }
+    }
     const rows = await all(
       `SELECT s.source, s.external_id, s.account_id, s.proof, a.email FROM subscriptions s JOIN accounts a ON a.id = s.account_id
        WHERE s.proof IS NOT NULL AND s.status != 'ended' AND s.source IN (SELECT value FROM json_each(?1))
@@ -478,7 +518,7 @@ export function createApp({
       unusedSince === null
         ? db.prepare('DELETE FROM accounts WHERE id = ? RETURNING id').bind(accountId)
         : db.prepare('DELETE FROM accounts WHERE id = ? AND last_seen <= ? AND warned_at IS NOT NULL RETURNING id').bind(accountId, unusedSince),
-      ...['sessions', 'subscriptions', 'failed_renewals', 'payments', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
+      ...['sessions', 'subscriptions', 'failed_renewals', 'payments', 'purchase_holds', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
         db.prepare(`DELETE FROM ${table} WHERE account_id = ?1 AND ${gone}`).bind(accountId)),
       db.prepare(`DELETE FROM reports WHERE (account_id = ?1 OR reporter_id = ?1) AND ${gone}`).bind(accountId),
       db.prepare(`DELETE FROM codes WHERE email = ?2 AND ${gone}`).bind(accountId, email),
@@ -890,6 +930,7 @@ export function createApp({
     'POST /v1/billing/checkout': checkout,
     'POST /v1/billing/manage': manage,
     'GET /v1/billing/history': history,
+    'POST /v1/billing/release': release,
     'POST /v1/billing/stripe-news': stripeNews,
     'POST /v1/billing/store': storePurchase,
     'POST /v1/billing/store-start': storeStart,

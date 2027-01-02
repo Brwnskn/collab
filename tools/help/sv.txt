@@ -470,6 +470,7 @@ Om en betalning inte går igenom säger CollabRater det till dig. Öppna Abonnem
 Ett abonnemang ändras där det köptes. Saknas knappen, öppna CollabRater på en enhet med den butiken. Om du betalade på vår webbplats, logga in där.
 Tryck på ”Betalningshistorik” där för att se vad du har betalat. Listan visar varje betalning med datum och butik, och beloppet när butiken berättar det för oss. En betalning som inte gick igenom finns också med. Skatt, återbetalningar och kvitton finns på butikens egen sida.
 Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
+Bara en betalning kan vara öppen åt gången på alla dina enheter, så att du inte betalar två gånger. Om en redan är öppen, slutför den där eller vänta en timme.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 

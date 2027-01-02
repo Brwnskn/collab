@@ -692,3 +692,4 @@ billNone|No payments yet.|Noch keine Zahlungen.
 billNotPaid|Not paid|Nicht bezahlt
 billNote|Tax, refunds and receipts are on the store’s own page.|Steuer, Erstattungen und Belege findest du auf der Seite des Stores.
 billStore|If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.|Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.
+payOpen|A payment is already open on another device or in another store. Finish it there, or try again in an hour.|Auf einem anderen Gerät oder in einem anderen Store ist schon eine Zahlung offen. Schließe sie dort ab oder versuche es in einer Stunde noch einmal.

@@ -39,8 +39,9 @@ export async function ownerNumber(secret, email) {
 }
 
 function caller(fetcher) {
-  return async (url, { missing = [404], ...options } = {}) => {
+  return async (url, { missing = [404], over = [], ...options } = {}) => {
     const response = await fetcher(url, { ...options, signal: AbortSignal.timeout(15_000) });
+    if (over.includes(response.status)) return { gone: true };
     if (missing.includes(response.status)) return null;
     // Never include what was sent: it may hold a proof of purchase.
     if (!response.ok) throw new Error(`The store answered ${response.status}`);
@@ -84,13 +85,16 @@ export function createGoogle({ packageName, productId, email, privateKey, allowT
     async look({ proof, owner }) {
       if (typeof proof !== 'string' || !/^[\w.-]{20,1000}$/.test(proof)) return null;
       const headers = { authorization: `Bearer ${await token()}` };
-      const p = await call(`${base}/subscriptionsv2/tokens/${encodeURIComponent(proof)}`, { headers, missing: [400, 404, 410] });
+      const p = await call(`${base}/subscriptionsv2/tokens/${encodeURIComponent(proof)}`, { headers, missing: [400, 404], over: [410] });
+      // Google's own word for a subscription that has been over for a long time. Not finding one (404) is no such word.
+      if (p?.gone) return { gone: true, externalId: proof, status: 'ended', renews: false, paidUntil: 0 };
       const line = p?.lineItems?.find((l) => l.productId === productId);
       if (!line || (p.testPurchase && !allowTests)) return null;
       sameOwner(p.externalAccountIdentifiers?.obfuscatedExternalAccountId, owner);
       const until = Date.parse(line.expiryTime ?? '') || 0;
       const state = String(p.subscriptionState).replace('SUBSCRIPTION_STATE_', '');
       // Not paid yet, for example cash at a shop. Nothing opens before the money is there.
+      if (state === 'PENDING') return { pending: true };
       if (state.startsWith('PENDING') || state === 'UNSPECIFIED') return null;
       const open = ['ACTIVE', 'IN_GRACE_PERIOD', 'CANCELED'].includes(state) && until > clock();
       return {

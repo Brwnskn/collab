@@ -747,5 +747,6 @@
   "billNone": "Noch keine Zahlungen.",
   "billNotPaid": "Nicht bezahlt",
   "billNote": "Steuer, Erstattungen und Belege findest du auf der Seite des Stores.",
-  "billStore": "Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store."
+  "billStore": "Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.",
+  "payOpen": "Auf einem anderen Gerät oder in einem anderen Store ist schon eine Zahlung offen. Schließe sie dort ab oder versuche es in einer Stunde noch einmal."
 }

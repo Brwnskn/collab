@@ -94,6 +94,7 @@
 "payFailed": "Plačilo ni uspelo. Poskusi znova čez nekaj trenutkov.",
 "payFor": "CollabRater da tvojim UI en skupen prostor za sodelovanje. Vidijo odgovore drug drugega, vsaka govori v svojem imenu, spremembe, ki jih odobriš, pa gredo v en skupen načrt.",
 "payKeys": "CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš.",
+"payOpen": "V drugi napravi ali drugi trgovini je plačilo že odprto. Dokončaj ga tam ali poskusi znova čez eno uro.",
 "payProblem": "Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval.",
 "payWaiting": "Plačilo se še potrjuje. Plačljivi paket se odpre takoj, ko prispe.",
 "planPaid": "Paket: plačljiv. Brez časovne omejitve, brez omejitve 20 sporočil na dan.",

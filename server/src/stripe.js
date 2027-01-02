@@ -46,13 +46,14 @@ export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock
   }
 
   return {
-    async checkout(account, attempt) {
+    async checkout(account, attempt, closes) {
       const session = await call('POST', 'checkout/sessions', {
         mode: 'subscription',
         'line_items[0][price]': priceId,
         'line_items[0][quantity]': '1',
         customer_email: account.email,
         'subscription_data[metadata][account_id]': account.id,
+        expires_at: String(Math.floor(closes / 1000)),
         // Tax is added on top of the price.
         'automatic_tax[enabled]': 'true',
         billing_address_collection: 'required',

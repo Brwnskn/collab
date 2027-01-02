@@ -747,5 +747,6 @@
   "billNone": "Maksājumu vēl nav.",
   "billNotPaid": "Nav samaksāts",
   "billNote": "Nodokļi, atmaksas un čeki ir paša veikala lapā.",
-  "billStore": "Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu."
+  "billStore": "Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.",
+  "payOpen": "Citā ierīcē vai citā veikalā jau ir iesākts maksājums. Pabeidz to tur vai mēģini vēlreiz pēc stundas."
 }

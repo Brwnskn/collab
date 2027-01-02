@@ -747,5 +747,6 @@
   "billNone": "Još nema plaćanja.",
   "billNotPaid": "Nije plaćeno",
   "billNote": "Porez, povrati novca i računi nalaze se na stranici same trgovine.",
-  "billStore": "Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini."
+  "billStore": "Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.",
+  "payOpen": "Na drugom uređaju ili u drugoj trgovini već je otvoreno plaćanje. Dovrši ga ondje ili pokušaj ponovno za sat vremena."
 }

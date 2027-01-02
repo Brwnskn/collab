@@ -18,7 +18,7 @@ const note = (body) => ['e30', Buffer.from(JSON.stringify(body)).toString('base6
 const SECRET = 'x'.repeat(32);
 const TOKEN = 'google-token-aaaaaaaaaaaaaaaa';
 
-function setup({ allowTests = false } = {}) {
+function setup({ allowTests = false, selling } = {}) {
   const w = { now: Date.UTC(2026, 11, 25), google: {}, apple: {}, microsoft: {}, asked: [], down: false };
   const clock = () => w.now;
   const fetcher = async (url, { method = 'GET', headers = {}, body } = {}) => {
@@ -26,7 +26,7 @@ function setup({ allowTests = false } = {}) {
     w.asked.push({ url, method, headers, body });
     if (url.includes('oauth2')) return Response.json({ access_token: `t:${new URLSearchParams(body).get('resource') ?? 'google'}`, expires_in: 3600 });
     if (url.endsWith(':acknowledge')) { w.google[TOKEN].acknowledgementState = 'ACKNOWLEDGEMENT_STATE_ACKNOWLEDGED'; return new Response(null, { status: 204 }); }
-    if (url.includes('androidpublisher')) { const p = w.google[decodeURIComponent(url.split('/tokens/')[1])]; return p ? Response.json(p) : new Response('', { status: 404 }); }
+    if (url.includes('androidpublisher')) { const p = w.google[decodeURIComponent(url.split('/tokens/')[1])]; if (p === 'gone') return new Response('', { status: 410 }); return p ? Response.json(p) : new Response('', { status: 404 }); }
     if (url.includes('storekit')) { const p = w.apple[url.split('/').at(-1)]; return p ? Response.json(p) : new Response('', { status: 404 }); }
     if (url.endsWith('/keys/renew')) return Response.json({ key: w.renewed ?? JSON.parse(body).key });
     return Response.json({ items: w.microsoft[JSON.parse(body).b2bKey] ?? [] });
@@ -40,7 +40,7 @@ function setup({ allowTests = false } = {}) {
   w.mail = [];
   w.app = createApp({
     db: w.db, stores, clock, place: () => ({ country: 'US', network: 'n' }), sendEmail: async (m) => w.mail.push(m),
-    config: loadConfig({ CODE_SECRET: SECRET, STORE_NEWS_KEY: 'news-key' }),
+    config: loadConfig({ CODE_SECRET: SECRET, STORE_NEWS_KEY: 'news-key', ...(selling && { SELLING: selling }) }),
   });
   w.call = async (method, path, body, token) => {
     const r = await w.app.handle(new Request(`http://x${path}`, { method, body: body && JSON.stringify(body), headers: token ? { authorization: `Bearer ${token}` } : {} }));
@@ -121,7 +121,7 @@ test('unpaid and pretend purchases open nothing on the real server', async () =>
   const w = setup();
   const a = await w.join('a@example.com');
   w.google[TOKEN] = w.googleSale(a.owner, { subscriptionState: 'SUBSCRIPTION_STATE_PENDING' });
-  assert.equal((await w.buy(a, 'google', TOKEN)).error, 'purchase_not_valid');
+  assert.equal((await w.buy(a, 'google', TOKEN)).plan, 'free', 'not paid yet: nothing opens');
   w.google[TOKEN] = w.googleSale(a.owner, { testPurchase: {} });
   assert.equal((await w.buy(a, 'google', TOKEN)).error, 'purchase_not_valid');
   w.apple['100'] = w.appleSale(a.owner, { environment: 'Sandbox' });
@@ -351,7 +351,7 @@ test('one failed renewal keeps one number however often it is looked at, and the
   assert.equal(w.db.raw.prepare('SELECT count(*) AS n FROM failed_renewals').get().n, 0);
 });
 
-test('a purchase the store no longer knows stops being in the way after 60 days, and not before', async () => {
+test('only the store ends a subscription: not finding it is no end, however long ago, and its own word is', async () => {
   const w = setup();
   const a = await w.join('a@example.com');
   w.google[TOKEN] = w.googleSale(a.owner);
@@ -359,12 +359,15 @@ test('a purchase the store no longer knows stops being in the way after 60 days,
   w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_ON_HOLD';
   await w.googleNews(TOKEN);
   delete w.google[TOKEN];
-  w.now += 59 * DAY;
+  w.now += 61 * DAY;
   await w.app.recheck();
   assert.equal((await w.plan(a)).unresolved, 'google');
+  w.google[TOKEN] = 'gone';
   w.now += 2 * DAY;
   await w.app.recheck();
   assert.equal((await w.plan(a)).unresolved, undefined);
+  const b = await w.join('b@example.com');
+  assert.equal((await w.buy(b, 'google', TOKEN)).error, 'purchase_not_valid');
 });
 
 test('billing history from the stores: one line for each month, with the amount where the store tells it', async () => {
@@ -395,4 +398,57 @@ test('billing history from the stores: one line for each month, with the amount 
   await w.buy(c, 'microsoft', key);
   await w.buy(c, 'microsoft', key);
   assert.deepEqual(await list(c), [['microsoft', false, null, null]]);
+});
+
+const second = async (w, email) => {
+  w.now += 61_000;
+  await w.call('POST', '/v1/code', { email, deviceId: 'device-second-xxxxxxxxx' });
+  return { token: (await w.call('POST', '/v1/verify', { email, code: /\d{6}/.exec(w.mail.at(-1).text)[0] })).token };
+};
+
+test('one open purchase for each account, whichever device and store ask, and it is given back', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  const tablet = await second(w, 'a@example.com');
+  const start = (who, store) => w.call('POST', '/v1/billing/store-start', { store }, who.token);
+  // Two taps at the same moment: one window.
+  const both = await Promise.all([start(a, 'google'), start(tablet, 'apple')]);
+  assert.deepEqual(both.map((r) => r.error ?? 'open').sort(), ['open', 'purchase_open']);
+  const [first, other, store] = both[0].owner ? [a, tablet, 'google'] : [tablet, a, 'apple'];
+  assert.ok((await start(first, store)).owner, 'the same one may tap again');
+  await w.call('POST', '/v1/billing/release', {}, other.token);
+  assert.equal((await start(other, 'microsoft')).error, 'purchase_open', 'another sign-in cannot give it back');
+  await w.call('POST', '/v1/billing/release', {}, first.token);
+  assert.ok((await start(other, 'google')).owner);
+  w.now += 61 * 60_000;
+  assert.ok((await start(first, 'apple')).owner, 'forgotten windows end by themselves');
+  // Somebody else is never in the way.
+  assert.ok((await start(await w.join('b@example.com'), 'google')).owner);
+});
+
+test('a purchase that Google still waits for keeps the place until Google says how it went', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  const start = (store) => w.call('POST', '/v1/billing/store-start', { store }, a.token);
+  for (const [end, plan] of [['PENDING_PURCHASE_CANCELED', 'free'], ['ACTIVE', 'paid']]) {
+    await start('google');
+    w.google[TOKEN] = w.googleSale(a.owner, { subscriptionState: 'SUBSCRIPTION_STATE_PENDING' });
+    assert.equal((await w.buy(a, 'google', TOKEN)).plan, 'free');
+    w.now += 3 * DAY;
+    await w.app.recheck();
+    assert.equal((await start('apple')).error, 'purchase_open');
+    w.google[TOKEN].subscriptionState = `SUBSCRIPTION_STATE_${end}`;
+    await w.app.recheck();
+    assert.equal((await w.plan(a)).plan, plan);
+    assert.equal((await start('apple')).error, plan === 'paid' ? 'already_paid' : undefined);
+    await w.call('POST', '/v1/billing/release', {}, a.token);
+  }
+});
+
+test('while nothing is sold, no store and no website opens a payment', async () => {
+  const w = setup({ selling: 'no' });
+  const a = await w.join('a@example.com');
+  assert.equal((await w.plan(a)).selling, false);
+  for (const store of ['google', 'apple', 'microsoft']) assert.equal((await w.call('POST', '/v1/billing/store-start', { store }, a.token)).error, 'not_selling');
+  assert.equal((await w.call('POST', '/v1/billing/checkout', {}, a.token)).error, 'not_selling');
 });

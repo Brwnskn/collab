@@ -470,6 +470,7 @@ Hvis en betaling ikke går igennem, siger CollabRater det til dig. Åbn Abonneme
 Et abonnement ændres der, hvor det blev købt. Mangler knappen, så åbn CollabRater på en enhed med den butik. Har du betalt på vores hjemmeside, så log ind der.
 Tryk på “Betalingshistorik” samme sted for at se, hvad du har betalt. Listen viser hver betaling med dato og butik, og beløbet, når butikken fortæller os det. En betaling, der ikke gik igennem, står der også. Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.
 Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.
+Kun én betaling kan være i gang ad gangen på alle dine enheder tilsammen, så du ikke betaler to gange. Er der allerede en, så gør den færdig dér, eller vent en time.
 ## Opsig
 Opsig i den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter. Butikkens betalinger stopper ikke, fordi du sletter din CollabRater-konto, så opsig dér først.
 

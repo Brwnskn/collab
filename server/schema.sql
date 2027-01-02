@@ -73,6 +73,16 @@ CREATE TABLE IF NOT EXISTS failed_renewals (
   PRIMARY KEY (source, external_id)
 );
 
+-- One open payment window per account. It is taken before the window opens, so two devices can't buy at the same time.
+-- A purchase that the store is still waiting for (proof) keeps it until the store says how it went.
+CREATE TABLE IF NOT EXISTS purchase_holds (
+  account_id TEXT PRIMARY KEY,
+  store TEXT NOT NULL,
+  session_id TEXT NOT NULL,
+  until INTEGER NOT NULL,
+  proof TEXT
+);
+
 -- The billing history each user can see: paid and failed renewals. No card details, ever.
 -- millis is a thousandth of the money's main unit, so $5.00 is 5000. It is empty when the store does not say how much.
 CREATE TABLE IF NOT EXISTS payments (

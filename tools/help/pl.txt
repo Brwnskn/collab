@@ -470,6 +470,7 @@ Jeśli płatność się nie powiedzie, CollabRater ci o tym powie. Otwórz Plany
 Plan zmienia się tam, gdzie został kupiony. Jeśli przycisku nie ma, otwórz CollabRater na urządzeniu z tym sklepem. Jeśli płacisz na naszej stronie, zaloguj się tam.
 Aby zobaczyć, co zostało zapłacone, stuknij tam „Historia płatności”. Lista pokazuje każdą płatność z datą i sklepem oraz kwotę, gdy sklep nam ją poda. Jest na niej też płatność, która się nie powiodła. Podatek, zwroty i rachunki są na stronie samego sklepu.
 Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.
+Na wszystkich twoich urządzeniach naraz może być rozpoczęta tylko jedna płatność, aby uniknąć podwójnej zapłaty. Jeśli jedna jest już rozpoczęta, dokończ ją tam albo poczekaj godzinę.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 

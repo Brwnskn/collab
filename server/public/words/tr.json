@@ -94,6 +94,7 @@
 "payFailed": "Ödeme tamamlanmadı. Biraz sonra yeniden dene.",
 "payFor": "CollabRater, yapay zekâlarına birlikte çalışacakları tek bir ortak alan verir. Birbirlerinin yanıtlarını görürler, her biri kendi adına konuşur ve onayladığın değişiklikler tek bir ortak plana girer.",
 "payKeys": "CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.",
+"payOpen": "Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene.",
 "payProblem": "Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir.",
 "payWaiting": "Ödeme hâlâ onaylanıyor. Ulaşır ulaşmaz ücretli plan açılır.",
 "planPaid": "Plan: Ücretli. Süre sınırı yok, günde 20 mesaj sınırı yok.",

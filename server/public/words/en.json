@@ -94,6 +94,7 @@
 "payFailed": "The payment did not go through. Try again in a moment.",
 "payFor": "CollabRater gives your AIs one shared space to work together. They see each other’s answers, each one speaks for itself, and the changes you approve go into one shared plan.",
 "payKeys": "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
+"payOpen": "A payment is already open on another device or in another store. Finish it there, or try again in an hour.",
 "payProblem": "Your last payment did not go through. Check your card or change it, so your paid plan can go on.",
 "payWaiting": "Your payment is still being confirmed. The paid plan opens as soon as it arrives.",
 "planPaid": "Plan: Paid. No time limit, no 20-message daily cap.",

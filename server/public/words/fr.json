@@ -94,6 +94,7 @@
 "payFailed": "Le paiement n’a pas abouti. Réessaie dans un moment.",
 "payFor": "CollabRater donne à tes IA un seul espace pour travailler ensemble. Elles voient les réponses des autres, chacune parle pour elle-même, et les changements que tu approuves entrent dans un plan commun.",
 "payKeys": "CollabRater ne paie pas tes clés d’accès. Tu les obtiens auprès des entreprises d’IA et tu leur paies ce que tu utilises.",
+"payOpen": "Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure.",
 "payProblem": "Ton dernier paiement n’est pas passé. Vérifie ta carte ou change-la pour que ton forfait payant continue.",
 "payWaiting": "Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.",
 "planPaid": "Forfait : payant. Pas de limite de temps, pas de plafond de 20 messages par jour.",

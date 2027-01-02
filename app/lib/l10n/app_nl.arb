@@ -747,5 +747,6 @@
   "billNone": "Nog geen betalingen.",
   "billNotPaid": "Niet betaald",
   "billNote": "Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.",
-  "billStore": "Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel."
+  "billStore": "Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.",
+  "payOpen": "Er staat al een betaling open op een ander apparaat of in een andere winkel. Rond die daar af, of probeer het over een uur opnieuw."
 }

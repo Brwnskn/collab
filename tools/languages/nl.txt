@@ -760,6 +760,7 @@
 769|Niet betaald
 770|Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.
 771|Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.
+772|Er staat al een betaling open op een ander apparaat of in een andere winkel. Rond die daar af, of probeer het over een uur opnieuw.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

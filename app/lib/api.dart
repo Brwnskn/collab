@@ -112,6 +112,9 @@ abstract class Api {
   /// Microsoft also a ticket, with which Windows makes the proof of purchase.
   Future<({String owner, String ticket})> storeStart(String token, String store) async => throw ApiError('store_not_connected');
 
+  /// The store's window was closed without buying, so another device or store may open one.
+  Future<void> storeRelease(String token) async {}
+
   /// Hands the store's proof to our server, which asks the store itself. True when the paid plan is open now.
   Future<bool> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
 
@@ -244,6 +247,9 @@ class HttpApi extends Api {
     final j = await _call('POST', '/v1/billing/store-start', body: {'store': store}, token: token);
     return (owner: j['owner'] as String, ticket: j['ticket'] as String? ?? '');
   }
+
+  @override
+  Future<void> storeRelease(String token) => _call('POST', '/v1/billing/release', body: const {}, token: token);
 
   @override
   Future<bool> storeBuy(String token, String store, String proof) async =>

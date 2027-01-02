@@ -756,6 +756,7 @@
 769|Nav samaksāts
 770|Nodokļi, atmaksas un čeki ir paša veikala lapā.
 771|Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
+772|Citā ierīcē vai citā veikalā jau ir iesākts maksājums. Pabeidz to tur vai mēģini vēlreiz pēc stundas.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

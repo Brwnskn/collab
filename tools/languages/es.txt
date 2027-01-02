@@ -760,6 +760,7 @@
 769|No pagado
 770|Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.
 771|Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.
+772|Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

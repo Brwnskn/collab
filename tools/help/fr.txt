@@ -469,6 +469,7 @@ Si un paiement ne passe pas, CollabRater te le dit. Ouvre Forfaits et touche « 
 Un forfait se modifie là où il a été acheté. Si le bouton n’est pas là, ouvre CollabRater sur un appareil qui a cette boutique. Si tu as payé sur notre site, connecte-toi là-bas.
 Pour voir ce que tu as payé, touche « Historique des paiements » au même endroit. La liste montre chaque paiement avec sa date et sa boutique, et le montant quand la boutique nous le donne. Un paiement qui n’est pas passé y figure aussi. Les taxes, les remboursements et les reçus sont sur la page de la boutique.
 Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.
+Un seul paiement peut être ouvert à la fois sur tous tes appareils, pour que tu ne paies pas deux fois. S’il y en a déjà un, termine-le là-bas ou attends une heure.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 

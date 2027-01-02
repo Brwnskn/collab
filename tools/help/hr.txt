@@ -470,6 +470,7 @@ Ako plaćanje ne prođe, CollabRater ti to kaže. Otvori Paketi i dodirni „Otk
 Paket se mijenja ondje gdje je kupljen. Ako gumba nema, otvori CollabRater na uređaju s tom trgovinom. Ako plaćaš na našoj web-stranici, prijavi se ondje.
 Što je plaćeno vidiš kad ondje dodirneš „Povijest plaćanja“. Popis pokazuje svako plaćanje s datumom i trgovinom te iznos kad nam ga trgovina kaže. Tu je i plaćanje koje nije prošlo. Porez, povrati novca i računi nalaze se na stranici same trgovine.
 Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.
+Na svim tvojim uređajima zajedno može biti otvoreno samo jedno plaćanje, da ne platiš dvaput. Ako je jedno već otvoreno, dovrši ga ondje ili pričekaj sat vremena.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 

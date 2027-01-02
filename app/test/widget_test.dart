@@ -110,6 +110,9 @@ class _PayApi extends PracticeApi {
   }
 
   @override
+  Future<void> storeRelease(String token) async => released.add(token);
+  final released = <String>[];
+  @override
   Future<List<Payment>> payments(String token) async => refuse == null ? paidSoFar : throw ApiError(refuse!);
   List<Payment> paidSoFar = const [];
 
@@ -2495,6 +2498,25 @@ void main() {
       expect(w.payNews, isTrue, reason: 'the same store and time, but another person');
       w.payNewsSeen(w.payTrouble!, w.visit - 1);
       expect(w.payNews, isTrue, reason: 'it was shown to the person before');
+    });
+
+    test('a closed or failed payment window gives the place back for the one who opened it, and a taken place is told', () async {
+      final shop = _FakeShop(), api = _PayApi();
+      var who = 'token-a';
+      final pay = Pay(api, () => who, shop: shop, onPaid: () async {});
+      addTearDown(pay.dispose);
+      await pay.buy();
+      who = 'token-b';
+      shop.talk.add(const Sale('stopped'));
+      await pumpEventQueue();
+      expect((api.released, pay.news), (['token-a'], PayNews.stopped));
+      await pay.buy();
+      shop.talk.add(const Sale('waiting', proof: 'later'));
+      await pumpEventQueue();
+      expect((api.proofs, api.released, pay.news), (['later'], ['token-a'], PayNews.waiting));
+      api.refuse = 'purchase_open';
+      await pay.buy();
+      expect(pay.news, PayNews.open);
     });
 
     test('a payment page that arrives after somebody else signed in is not opened', () async {

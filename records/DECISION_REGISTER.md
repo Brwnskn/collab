@@ -86,3 +86,4 @@
 - **Jan 1, 2027, Carl:** The Help function goes in now, in all 33 languages: CollabRater teaches the table and its functions aloud from the first start, and an AI at the table explains them when the user asks.
 - **Jan 1, 2027, chosen by Claude, for Carl to confirm:** The lesson starts with a tap and not by itself, so a phone does not suddenly speak in public.
 - **Jan 1, 2027, Carl:** The billing history shows in the app. The store makes the charge, so the app says that CollabRater has no control over billing disputes. Claude limited that sentence to app stores, because on the website B² is the seller itself.
+- **Jan 1, 2027, Carl (from ChatGPT):** One open purchase for each account, only the store ends a subscription, and every billing request belongs to one sign-in. Testers go on without purchases (SELLING = "no"). One program.

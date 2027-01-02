@@ -747,5 +747,6 @@
   "billNone": "Ei vielä maksuja.",
   "billNotPaid": "Ei maksettu",
   "billNote": "Verot, palautukset ja kuitit ovat kaupan omalla sivulla.",
-  "billStore": "Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan."
+  "billStore": "Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.",
+  "payOpen": "Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua."
 }

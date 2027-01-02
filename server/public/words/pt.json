@@ -94,6 +94,7 @@
 "payFailed": "O pagamento não foi concluído. Tenta de novo daqui a pouco.",
 "payFor": "O CollabRater dá às tuas IA um único espaço para trabalharem juntas. Veem as respostas umas das outras, cada uma fala por si, e as alterações que aprovas entram num plano comum.",
 "payKeys": "O CollabRater não paga as tuas chaves de acesso. Obténs as chaves junto das empresas de IA e pagas-lhes o que usas.",
+"payOpen": "Já há um pagamento aberto noutro dispositivo ou noutra loja. Termina-o lá ou tenta de novo daqui a uma hora.",
 "payProblem": "O teu último pagamento não foi aceite. Verifica o teu cartão ou muda-o, para o plano pago poder continuar.",
 "payWaiting": "O pagamento ainda está a ser confirmado. O plano pago abre assim que chegar.",
 "planPaid": "Plano: pago. Sem limite de tempo, sem o máximo de 20 mensagens por dia.",

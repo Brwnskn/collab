@@ -486,6 +486,7 @@ If a payment does not go through, CollabRater tells you. Open Plans and tap “C
 A plan is changed where it was bought. If the button is not there, open CollabRater on a device with that store. If you paid on our website, sign in there.
 To see what you have paid, tap “Billing history” there. It lists each payment with its date and store, and the amount when the store tells us. A payment that failed is listed too. Tax, refunds and receipts are on the store’s own page.
 If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.
+Only one payment can be open at a time, on all your devices together, so that you do not pay twice. If one is open already, finish it there or wait an hour.
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
 

@@ -756,6 +756,7 @@
 769|Neapmokėta
 770|Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
 771|Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
+772|Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

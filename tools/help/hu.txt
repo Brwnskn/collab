@@ -470,6 +470,7 @@ Ha egy fizetés nem sikerül, a CollabRater szól. Nyisd meg ezt: Csomagok, és 
 A csomagot ott lehet módosítani, ahol vetted. Ha nincs ott a gomb, nyisd meg a CollabRatert egy olyan eszközön, amelyen az a bolt elérhető. Ha a weboldalunkon fizettél, ott jelentkezz be.
 Hogy lásd, mit fizettél eddig, koppints ott erre: „Fizetési előzmények”. A lista minden fizetést mutat a dátummal és a bolttal, az összeget pedig akkor, ha a bolt közli velünk. A sikertelen fizetés is szerepel benne. Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
 Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
+Az összes eszközödön egyszerre csak egy fizetés lehet folyamatban, hogy ne fizess kétszer. Ha már van egy, fejezd be ott, vagy várj egy órát.
 ## Lemondás
 Abban a boltban mondd le, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad. A CollabRater-fiók törlése nem állítja le a bolt terheléseit, ezért előbb ott mondd le.
 

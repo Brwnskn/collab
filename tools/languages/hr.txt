@@ -756,6 +756,7 @@
 769|Nije plaćeno
 770|Porez, povrati novca i računi nalaze se na stranici same trgovine.
 771|Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.
+772|Na drugom uređaju ili u drugoj trgovini već je otvoreno plaćanje. Dovrši ga ondje ili pokušaj ponovno za sat vremena.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

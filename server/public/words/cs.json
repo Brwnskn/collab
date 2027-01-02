@@ -94,6 +94,7 @@
 "payFailed": "Platba neprošla. Zkus to za chvíli znovu.",
 "payFor": "CollabRater dává tvým AI jeden společný prostor k práci. Vidí odpovědi ostatních, každá mluví sama za sebe a změny, které schválíš, jdou do jednoho společného plánu.",
 "payKeys": "CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.",
+"payOpen": "Na jiném zařízení nebo v jiném obchodě už je otevřená platba. Dokonči ji tam, nebo to zkus znovu za hodinu.",
 "payProblem": "Poslední platba neprošla. Zkontroluj kartu nebo ji změň, aby tvůj placený tarif mohl pokračovat.",
 "payWaiting": "Platba se ještě potvrzuje. Placený tarif se otevře, jakmile dorazí.",
 "planPaid": "Tarif: placený. Bez časového limitu, bez limitu 20 zpráv denně.",

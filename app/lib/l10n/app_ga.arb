@@ -747,5 +747,6 @@
   "billNone": "Níl aon íocaíocht ann fós.",
   "billNotPaid": "Níor íocadh",
   "billNote": "Tá cáin, aisíocaíochtaí agus admhálacha ar leathanach an tsiopa féin.",
-  "billStore": "Má íocann tú trí shiopa aipeanna, is é an siopa a ghearrann an táille ort, ní CollabRater. Is é an siopa a láimhseálann díospóidí billeála, agus níl aon smacht ag CollabRater orthu. Déan teagmháil leis an siopa, le do thoil."
+  "billStore": "Má íocann tú trí shiopa aipeanna, is é an siopa a ghearrann an táille ort, ní CollabRater. Is é an siopa a láimhseálann díospóidí billeála, agus níl aon smacht ag CollabRater orthu. Déan teagmháil leis an siopa, le do thoil.",
+  "payOpen": "Tá íocaíocht oscailte cheana féin ar ghléas eile nó i siopa eile. Críochnaigh ansin í, nó triail arís i gceann uaire."
 }

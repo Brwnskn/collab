@@ -94,6 +94,7 @@
 "payFailed": "Mokėjimas nepavyko. Pabandyk dar kartą po akimirkos.",
 "payFor": "CollabRater suteikia tavo DI vieną bendrą vietą dirbti kartu. Jie mato vienas kito atsakymus, kiekvienas kalba už save, o tavo patvirtinti pakeitimai patenka į vieną bendrą planą.",
 "payKeys": "„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.",
+"payOpen": "Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos.",
 "payProblem": "Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis.",
 "payWaiting": "Mokėjimas dar tvirtinamas. Mokamas planas atsidarys, kai tik jis bus gautas.",
 "planPaid": "Planas: mokamas. Be laiko ribos, be 20 žinučių dienos ribos.",

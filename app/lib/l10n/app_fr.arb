@@ -747,5 +747,6 @@
   "billNone": "Aucun paiement pour l’instant.",
   "billNotPaid": "Non payé",
   "billNote": "Les taxes, les remboursements et les reçus sont sur la page de la boutique.",
-  "billStore": "Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique."
+  "billStore": "Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.",
+  "payOpen": "Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure."
 }

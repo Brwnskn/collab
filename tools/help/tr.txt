@@ -470,6 +470,7 @@ Bir ödeme gerçekleşmezse CollabRater sana söyler. Planlar bölümünü aç v
 Plan, satın alındığı yerde değiştirilir. Düğme yoksa CollabRater’ı o mağazanın bulunduğu bir cihazda aç. Web sitemizde ödediysen orada oturum aç.
 Ne ödediğini görmek için orada “Ödeme geçmişi” düğmesine dokun. Liste her ödemeyi tarihi ve mağazasıyla, mağaza bize bildirdiğinde tutarıyla gösterir. Gerçekleşmeyen bir ödeme de listede yer alır. Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.
 Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.
+İki kez ödememen için tüm cihazlarında aynı anda yalnızca bir ödeme açık olabilir. Zaten açık bir ödeme varsa onu orada tamamla veya bir saat bekle.
 ## İptal et
 Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
 

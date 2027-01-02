@@ -470,6 +470,7 @@ Jos maksu ei mene läpi, CollabRater kertoo siitä. Avaa Tilaukset ja napauta �
 Tilausta muutetaan siellä, mistä se ostettiin. Jos painiketta ei ole, avaa CollabRater laitteella, jossa on se kauppa. Jos maksoit verkkosivustollamme, kirjaudu sisään siellä.
 Näet maksamasi maksut, kun napautat siellä ”Maksuhistoria”. Luettelossa on jokaisen maksun päivä ja kauppa sekä summa, kun kauppa kertoo sen meille. Myös epäonnistunut maksu näkyy siinä. Verot, palautukset ja kuitit ovat kaupan omalla sivulla.
 Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.
+Vain yksi maksu voi olla kesken kerrallaan kaikilla laitteillasi yhteensä, jotta et maksa kahdesti. Jos maksu on jo kesken, tee se loppuun siellä tai odota tunti.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 

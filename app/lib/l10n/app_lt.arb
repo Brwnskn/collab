@@ -747,5 +747,6 @@
   "billNone": "Mokėjimų dar nėra.",
   "billNotPaid": "Neapmokėta",
   "billNote": "Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.",
-  "billStore": "Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę."
+  "billStore": "Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.",
+  "payOpen": "Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos."
 }

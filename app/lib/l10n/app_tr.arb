@@ -747,5 +747,6 @@
   "billNone": "Henüz ödeme yok.",
   "billNotPaid": "Ödenmedi",
   "billNote": "Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.",
-  "billStore": "Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç."
+  "billStore": "Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.",
+  "payOpen": "Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene."
 }

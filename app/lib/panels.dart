@@ -927,6 +927,7 @@ String? payWords(T t, PayNews news) => switch (news) {
       PayNews.inUse => t.payInUse,
       PayNews.nothing => t.payNothing,
       PayNews.notOpen => t.storeNotConnected,
+      PayNews.open => t.payOpen,
     };
 
 // --- Settings ---

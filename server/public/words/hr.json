@@ -94,6 +94,7 @@
 "payFailed": "Plaćanje nije prošlo. Pokušaj ponovno za koji trenutak.",
 "payFor": "CollabRater tvojim AI-jevima daje jedno zajedničko mjesto za rad. Vide odgovore jedni drugih, svaki govori u svoje ime, a promjene koje odobriš idu u jedan zajednički plan.",
 "payKeys": "CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.",
+"payOpen": "Na drugom uređaju ili u drugoj trgovini već je otvoreno plaćanje. Dovrši ga ondje ili pokušaj ponovno za sat vremena.",
 "payProblem": "Zadnje plaćanje nije prošlo. Provjeri karticu ili je promijeni da se tvoj plaćeni paket nastavi.",
 "payWaiting": "Plaćanje se još potvrđuje. Plaćeni plan otvara se čim stigne.",
 "planPaid": "Paket: plaćeni. Bez vremenskog ograničenja, bez granice od 20 poruka dnevno.",

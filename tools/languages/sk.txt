@@ -756,6 +756,7 @@
 769|Nezaplatené
 770|Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.
 771|Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
+772|Na inom zariadení alebo v inom obchode je už otvorená platba. Dokonči ju tam alebo to skús znova o hodinu.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

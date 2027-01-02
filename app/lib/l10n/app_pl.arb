@@ -747,5 +747,6 @@
   "billNone": "Nie ma jeszcze płatności.",
   "billNotPaid": "Nie zapłacono",
   "billNote": "Podatek, zwroty i rachunki są na stronie samego sklepu.",
-  "billStore": "Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem."
+  "billStore": "Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.",
+  "payOpen": "Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę."
 }

@@ -94,6 +94,7 @@
 "payFailed": "Płatność się nie powiodła. Spróbuj ponownie za chwilę.",
 "payFor": "CollabRater daje twoim AI jedno wspólne miejsce do pracy. Widzą nawzajem swoje odpowiedzi, każda mówi za siebie, a zmiany, które zatwierdzisz, trafiają do jednego wspólnego planu.",
 "payKeys": "CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.",
+"payOpen": "Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę.",
 "payProblem": "Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej.",
 "payWaiting": "Płatność jest jeszcze potwierdzana. Płatny plan otworzy się, gdy tylko dotrze.",
 "planPaid": "Plan: płatny. Bez limitu czasu, bez limitu 20 wiadomości dziennie.",

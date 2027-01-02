@@ -756,6 +756,7 @@
 769|Ei maksettu
 770|Verot, palautukset ja kuitit ovat kaupan omalla sivulla.
 771|Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.
+772|Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

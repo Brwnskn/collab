@@ -747,5 +747,6 @@
   "billNone": "Ingen betalinger endnu.",
   "billNotPaid": "Ikke betalt",
   "billNote": "Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.",
-  "billStore": "Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken."
+  "billStore": "Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.",
+  "payOpen": "Der er allerede en betaling i gang på en anden enhed eller i en anden butik. Gør den færdig dér, eller prøv igen om en time."
 }

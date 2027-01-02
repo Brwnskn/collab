@@ -470,6 +470,7 @@ Ja maksājums neizdodas, CollabRater tev to pasaka. Atver Plāni un pieskaries �
 Plānu maina tur, kur tas nopirkts. Ja pogas nav, atver CollabRater ierīcē, kurā ir tas veikals. Ja maksāji mūsu vietnē, pieraksties tur.
 Lai redzētu, ko esi samaksājis, pieskaries tur “Maksājumu vēsture”. Sarakstā ir katra maksājuma datums un veikals, kā arī summa, ja veikals mums to paziņo. Tur ir arī neizdevies maksājums. Nodokļi, atmaksas un čeki ir paša veikala lapā.
 Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
+Visās tavās ierīcēs kopā vienlaikus var būt iesākts tikai viens maksājums, lai tu nesamaksātu divreiz. Ja viens jau ir iesākts, pabeidz to tur vai pagaidi stundu.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 

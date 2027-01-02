@@ -747,5 +747,6 @@
   "billNone": "Ainda não há pagamentos.",
   "billNotPaid": "Não pago",
   "billNote": "Os impostos, os reembolsos e os recibos estão na página da própria loja.",
-  "billStore": "Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja."
+  "billStore": "Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja.",
+  "payOpen": "Já há um pagamento aberto noutro dispositivo ou noutra loja. Termina-o lá ou tenta de novo daqui a uma hora."
 }

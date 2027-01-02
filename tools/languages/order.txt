@@ -769,3 +769,4 @@ billNone
 billNotPaid
 billNote
 billStore
+payOpen

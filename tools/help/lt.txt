@@ -470,6 +470,7 @@ Jei mokėjimas nepavyksta, CollabRater tau pasako. Atverk Planai ir paliesk „A
 Planas keičiamas ten, kur buvo nupirktas. Jei mygtuko nėra, atverk CollabRater įrenginyje su ta parduotuve. Jei mokėjai mūsų svetainėje, prisijunk ten.
 Kad pamatytum, ką sumokėjai, paliesk ten „Mokėjimų istorija“. Sąraše yra kiekvieno mokėjimo data ir parduotuvė, o suma – kai parduotuvė ją mums praneša. Nepavykęs mokėjimas taip pat rodomas. Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
 Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
+Visuose tavo įrenginiuose vienu metu gali būti pradėtas tik vienas mokėjimas, kad nesumokėtum du kartus. Jei vienas jau pradėtas, užbaik jį ten arba palauk valandą.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 

@@ -94,6 +94,7 @@
 "payFailed": "Maksājums neizdevās. Mēģini vēlreiz pēc brīža.",
 "payFor": "CollabRater dod taviem MI vienu kopīgu vietu, kur strādāt kopā. Tie redz cits cita atbildes, katrs runā pats par sevi, un izmaiņas, ko tu apstiprini, nonāk vienā kopīgā plānā.",
 "payKeys": "CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.",
+"payOpen": "Citā ierīcē vai citā veikalā jau ir iesākts maksājums. Pabeidz to tur vai mēģini vēlreiz pēc stundas.",
 "payProblem": "Pēdējais maksājums neizdevās. Pārbaudi vai nomaini karti, lai maksas plāns turpinātos.",
 "payWaiting": "Maksājums vēl tiek apstiprināts. Maksas plāns atvērsies, tiklīdz tas pienāks.",
 "planPaid": "Plāns: maksas. Bez laika ierobežojuma, bez 20 ziņu dienas robežas.",

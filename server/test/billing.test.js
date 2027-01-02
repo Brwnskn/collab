@@ -117,6 +117,9 @@ test('nobody pays twice, and two quick taps share one payment page', async () =>
   await w.call('POST', '/v1/billing/checkout', {}, me.token);
   await w.call('POST', '/v1/billing/checkout', {}, me.token);
   assert.equal(w.calls[0].key, w.calls[1].key);
+  assert.deepEqual(w.calls[0].fields, w.calls[1].fields, 'Stripe refuses the same key with other words');
+  const closes = Number(w.calls[0].fields.expires_at) * 1000;
+  assert.ok(closes > w.now + 30 * 60_000 && closes < w.now + 3_600_000, 'longer than Stripe asks for, shorter than the reservation');
   await w.sub(me.id);
   assert.equal((await w.call('POST', '/v1/billing/checkout', {}, me.token)).error, 'already_paid');
 });

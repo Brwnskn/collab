@@ -747,5 +747,6 @@
   "billNone": "Zatiaľ žiadne platby.",
   "billNotPaid": "Nezaplatené",
   "billNote": "Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.",
-  "billStore": "Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod."
+  "billStore": "Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.",
+  "payOpen": "Na inom zariadení alebo v inom obchode je už otvorená platba. Dokonči ju tam alebo to skús znova o hodinu."
 }

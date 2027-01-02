@@ -760,6 +760,7 @@
 769|Non pagato
 770|Tasse, rimborsi e ricevute sono sulla pagina dello store.
 771|Se paghi tramite uno store di app, l’addebito lo fa lo store, non CollabRater. Le contestazioni sugli addebiti sono gestite dallo store e CollabRater non ha alcun controllo su di esse. Contatta lo store.
+772|C’è già un pagamento aperto su un altro dispositivo o in un altro store. Completalo lì, oppure riprova tra un’ora.
 1001|Il tuo codice CollabRater
 1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
 1003|Accesso a CollabRater

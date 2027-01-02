@@ -1381,5 +1381,6 @@
   "billNone": "No payments yet.",
   "billNotPaid": "Not paid",
   "billNote": "Tax, refunds and receipts are on the store’s own page.",
-  "billStore": "If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store."
+  "billStore": "If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.",
+  "payOpen": "A payment is already open on another device or in another store. Finish it there, or try again in an hour."
 }

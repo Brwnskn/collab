@@ -760,6 +760,7 @@
 769|Non payé
 770|Les taxes, les remboursements et les reçus sont sur la page de la boutique.
 771|Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.
+772|Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

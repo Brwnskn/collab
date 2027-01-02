@@ -94,6 +94,7 @@
 "payFailed": "Betalingen gik ikke igennem. Prøv igen om lidt.",
 "payFor": "CollabRater giver dine AI’er ét fælles sted at arbejde sammen. De ser hinandens svar, hver taler for sig selv, og de ændringer, du godkender, kommer i én fælles plan.",
 "payKeys": "CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.",
+"payOpen": "Der er allerede en betaling i gang på en anden enhed eller i en anden butik. Gør den færdig dér, eller prøv igen om en time.",
 "payProblem": "Din sidste betaling gik ikke igennem. Tjek dit kort, eller skift det, så dit betalte abonnement kan fortsætte.",
 "payWaiting": "Betalingen er stadig ved at blive bekræftet. Betalingsplanen åbner, så snart den er kommet.",
 "planPaid": "Abonnement: betalt. Ingen tidsgrænse, ingen grænse på 20 beskeder om dagen.",

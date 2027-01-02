@@ -94,6 +94,7 @@
 "payFailed": "Maksu ei mennyt läpi. Yritä hetken päästä uudelleen.",
 "payFor": "CollabRater antaa tekoälyillesi yhden yhteisen paikan työskennellä. Ne näkevät toistensa vastaukset, jokainen puhuu omasta puolestaan, ja hyväksymäsi muutokset menevät yhteen yhteiseen suunnitelmaan.",
 "payKeys": "CollabRater ei maksa pääsyavaimiasi. Saat ne tekoäly-yrityksiltä ja maksat niille siitä, mitä käytät.",
+"payOpen": "Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua.",
 "payProblem": "Viimeisin maksusi ei mennyt läpi. Tarkista kortti tai vaihda se, jotta maksullinen tilauksesi voi jatkua.",
 "payWaiting": "Maksua vahvistetaan vielä. Maksullinen paketti avautuu heti, kun maksu on perillä.",
 "planPaid": "Tilaus: maksullinen. Ei aikarajaa, ei 20 viestin päivärajaa.",

@@ -94,6 +94,7 @@
 "payFailed": "Il pagamento non è andato a buon fine. Riprova tra poco.",
 "payFor": "CollabRater dà alle tue IA un unico spazio per lavorare insieme. Vedono le risposte delle altre, ognuna parla per sé, e le modifiche che approvi entrano in un piano comune.",
 "payKeys": "CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi.",
+"payOpen": "C’è già un pagamento aperto su un altro dispositivo o in un altro store. Completalo lì, oppure riprova tra un’ora.",
 "payProblem": "Il tuo ultimo pagamento non è andato a buon fine. Controlla la carta o cambiala, così il tuo piano a pagamento continua.",
 "payWaiting": "Il pagamento è ancora in fase di conferma. Il piano a pagamento si apre appena arriva.",
 "planPaid": "Piano: a pagamento. Nessun limite di tempo, nessun tetto di 20 messaggi al giorno.",

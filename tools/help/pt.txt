@@ -470,6 +470,7 @@ Se um pagamento não for aceite, o CollabRater avisa-te. Abre Planos e toca em �
 Um plano muda-se onde foi comprado. Se o botão não aparecer, abre o CollabRater num dispositivo com essa loja. Se pagaste no nosso site, inicia sessão lá.
 Para veres o que pagaste, toca lá em “Histórico de pagamentos”. A lista mostra cada pagamento com a data e a loja, e o valor quando a loja nos diz. Um pagamento que não foi aceite também aparece. Os impostos, os reembolsos e os recibos estão na página da própria loja.
 Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja.
+Só pode haver um pagamento aberto de cada vez em todos os teus dispositivos, para não pagares duas vezes. Se já houver um aberto, termina-o lá ou espera uma hora.
 ## Cancelar
 Cancela na loja através da qual pagaste. Ficas com o plano pago até ao fim do mês. Eliminar a tua conta do CollabRater não para os pagamentos da loja, por isso cancela primeiro lá.
 

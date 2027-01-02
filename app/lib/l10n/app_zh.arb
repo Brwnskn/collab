@@ -747,5 +747,6 @@
   "billNone": "还没有付款。",
   "billNotPaid": "未付款",
   "billNote": "税费、退款和收据在商店自己的页面上。",
-  "billStore": "如果你通过应用商店付款，向你收费的是商店，而不是 CollabRater。账单争议由商店处理，CollabRater 无法控制。请联系该商店。"
+  "billStore": "如果你通过应用商店付款，向你收费的是商店，而不是 CollabRater。账单争议由商店处理，CollabRater 无法控制。请联系该商店。",
+  "payOpen": "另一台设备或另一个商店中已有一笔付款正在进行。请在那里完成，或一小时后再试。"
 }

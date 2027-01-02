@@ -9,7 +9,7 @@ let ticket = null;
 // What the server says, and the words for it.
 const PROBLEMS = {
   adults_only: '@errAdults', bad_birth: '@errBirth', bad_email: '@errEmail', bad_code: '@errCode', emails_used_up: '@errEmailsUsed',
-  email_failed: '@errEmailFailed', payment_not_connected: '@storeNotConnected', payment_unavailable: '@payFailed', already_paid: '@planPaid',
+  email_failed: '@errEmailFailed', payment_not_connected: '@storeNotConnected', payment_unavailable: '@payFailed', already_paid: '@planPaid', purchase_open: '@payOpen',
   signed_out: '@signInAgain', confirm_email: '@signInAgain', needs_person: '@errNeedsPerson', slow_down: '@errWait',
 };
 const say = (text) => { $('message').textContent = text ?? ''; $('message').hidden = !text; };

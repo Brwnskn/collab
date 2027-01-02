@@ -12,7 +12,7 @@ import 'device.dart' show microsoftStore;
 const planProduct = String.fromEnvironment('STORE_PRODUCT', defaultValue: 'collabrater_monthly');
 
 /// How a purchase is going, for the words on the screen.
-enum PayNews { none, busy, paid, waiting, stopped, failed, inUse, nothing, notOpen, alreadyPaid, noPage }
+enum PayNews { none, busy, paid, waiting, stopped, failed, inUse, nothing, notOpen, alreadyPaid, noPage, open }
 
 /// Something the store told us: bought (also when restored), waiting, stopped or failed.
 class Sale {
@@ -56,7 +56,8 @@ class DeviceShop implements Shop {
 
   @override
   late final Stream<Sale> sales = _shop.purchaseStream.expand((all) => all).where((p) => p.productID == planProduct).map((p) => switch (p.status) {
-        PurchaseStatus.pending => const Sale('waiting'),
+        // Google's proof is there already, so our server can ask Google until it is paid or called off.
+        PurchaseStatus.pending => Sale('waiting', proof: Platform.isAndroid ? p.verificationData.serverVerificationData : ''),
         PurchaseStatus.canceled => const Sale('stopped'),
         PurchaseStatus.error => Sale('failed', done: () => _finish(p)),
         PurchaseStatus.purchased || PurchaseStatus.restored => Sale('bought',
@@ -240,6 +241,7 @@ class Pay extends ChangeNotifier {
 
   static PayNews _why(ApiError e) => switch (e.name) {
         'already_paid' => PayNews.alreadyPaid,
+        'purchase_open' => PayNews.open,
         'store_not_connected' || 'payment_not_connected' => PayNews.notOpen,
         'purchase_in_use' => PayNews.inUse,
         _ => PayNews.failed,
@@ -270,8 +272,13 @@ class Pay extends ChangeNotifier {
       }
       if (s == null) return _tell(PayNews.notOpen);
       final start = await api.storeStart(who, s.store);
+      // Rule 3: whatever was asked for one person is never opened for the next.
       if (_gone || token() != who) return _tell(PayNews.none);
-      if (!await s.buy(start.owner, ticket: start.ticket)) _tell(PayNews.notOpen);
+      _buyer = who;
+      if (!await s.buy(start.owner, ticket: start.ticket)) {
+        await _release();
+        _tell(PayNews.notOpen);
+      }
     } on ApiError catch (e) {
       // There is a plan already, or a renewal to put right. The screen shows which once the account is fetched.
       if (e.name == 'already_paid') await onPaid().catchError((Object _) {});
@@ -302,15 +309,28 @@ class Pay extends ChangeNotifier {
     }
   }
 
+  /// Who opened the store's window, so the reservation is given back by the same sign-in and by no other.
+  String? _buyer;
+  Future<void> _release() async {
+    final who = _buyer;
+    _buyer = null;
+    // If it can't be told now, the reservation ends by itself within the hour.
+    if (who != null) await api.storeRelease(who).catchError((Object _) {});
+  }
+
   Future<void> _sale(Sale sale) async {
     final quiet = !_asked;
     switch (sale.state) {
       case 'waiting':
+        final buyer = _buyer ?? token();
+        if (buyer != null && sale.proof.isNotEmpty) await api.storeBuy(buyer, shop!.store, sale.proof).then<void>((_) {}).catchError((Object _) {});
         return _tell(PayNews.waiting);
       case 'stopped':
+        await _release();
         return _tell(PayNews.stopped);
       case 'failed':
         await sale.done?.call();
+        await _release();
         return _tell(PayNews.failed);
     }
     final who = token();

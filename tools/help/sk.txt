@@ -470,6 +470,7 @@ Ak platba neprejde, CollabRater ti to povie. Otvor Programy a ťukni na „Zruš
 Program sa mení tam, kde bol kúpený. Ak tlačidlo chýba, otvor CollabRater na zariadení s týmto obchodom. Ak platíš na našom webe, prihlás sa tam.
 Čo je už zaplatené, uvidíš, keď tam ťukneš na „História platieb“. Zoznam ukazuje každú platbu s dátumom a obchodom a sumu, ak nám ju obchod oznámi. Je v ňom aj platba, ktorá neprešla. Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.
 Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
+Na všetkých tvojich zariadeniach spolu môže byť otvorená len jedna platba, aby sa neplatilo dvakrát. Ak už je nejaká otvorená, dokonči ju tam alebo hodinu počkaj.
 ## Zrušenie
 Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
 

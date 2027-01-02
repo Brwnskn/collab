@@ -94,6 +94,7 @@
 "payFailed": "Makse ei läinud läbi. Proovi varsti uuesti.",
 "payFor": "CollabRater annab sinu tehisintellektidele ühise koha koos töötamiseks. Nad näevad üksteise vastuseid, igaüks räägib enda eest ja sinu heakskiidetud muudatused lähevad ühte ühisesse plaani.",
 "payKeys": "CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.",
+"payOpen": "Teises seadmes või teises poes on makse juba pooleli. Lõpeta see seal või proovi tunni aja pärast uuesti.",
 "payProblem": "Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.",
 "payWaiting": "Makset alles kinnitatakse. Tasuline pakett avaneb kohe, kui makse on kohal.",
 "planPaid": "Pakett: tasuline. Ajapiirangut ega 20 sõnumi päevapiiri pole.",

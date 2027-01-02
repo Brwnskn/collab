@@ -756,6 +756,7 @@
 769|Nincs kifizetve
 770|Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
 771|Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
+772|Egy másik eszközön vagy egy másik boltban már folyamatban van egy fizetés. Fejezd be ott, vagy próbáld újra egy óra múlva.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

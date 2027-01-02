@@ -747,5 +747,6 @@
   "billNone": "Għadhom ma sarux ħlasijiet.",
   "billNotPaid": "Mhux imħallas",
   "billNote": "It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.",
-  "billStore": "Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut."
+  "billStore": "Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut.",
+  "payOpen": "Diġà hemm ħlas miftuħ fuq apparat ieħor jew f’ħanut ieħor. Lestih hemm, jew erġa’ pprova wara siegħa."
 }

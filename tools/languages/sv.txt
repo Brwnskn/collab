@@ -756,6 +756,7 @@
 769|Inte betald
 770|Skatt, återbetalningar och kvitton finns på butikens egen sida.
 771|Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
+772|En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

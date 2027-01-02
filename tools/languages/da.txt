@@ -756,6 +756,7 @@
 769|Ikke betalt
 770|Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.
 771|Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.
+772|Der er allerede en betaling i gang på en anden enhed eller i en anden butik. Gør den færdig dér, eller prøv igen om en time.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

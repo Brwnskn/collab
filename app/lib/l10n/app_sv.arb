@@ -747,5 +747,6 @@
   "billNone": "Inga betalningar än.",
   "billNotPaid": "Inte betald",
   "billNote": "Skatt, återbetalningar och kvitton finns på butikens egen sida.",
-  "billStore": "Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken."
+  "billStore": "Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.",
+  "payOpen": "En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme."
 }
