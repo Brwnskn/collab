@@ -19,6 +19,7 @@
 "deleteQuestion": "Delete your account? This cannot be undone.",
 "deletedStore": "One more step: open the store you paid through and cancel the subscription there, or it can keep charging you.",
 "deletedTitle": "Your account is deleted",
+"download": "Download",
 "dueToday": "Due today: {price} plus any tax. It renews every month at the same price until you cancel. The store shows the exact total before you pay.",
 "email": "Email",
 "emailBody": "We’ll send you a 6-digit code. There is no password.",

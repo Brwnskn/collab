@@ -19,6 +19,7 @@
 "deleteQuestion": "Ștergi contul? Nu se poate anula.",
 "deletedStore": "Încă un pas: deschide magazinul în care ai plătit și anulează acolo abonamentul, altfel te poate taxa în continuare.",
 "deletedTitle": "Contul tău a fost șters",
+"download": "Descarcă",
 "dueToday": "De plată astăzi: {price} plus eventualele taxe. Se reînnoiește lunar la același preț până anulezi. Magazinul arată totalul exact înainte să plătești.",
 "email": "E-mail",
 "emailBody": "Îți trimitem un cod din 6 cifre. Nu există parolă.",

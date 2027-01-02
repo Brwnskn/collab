@@ -19,6 +19,7 @@
 "deleteQuestion": "Izbrišem tvoj račun? Tega ni mogoče razveljaviti.",
 "deletedStore": "Še en korak: odpri trgovino, v kateri si plačal, in tam prekliči naročnino, sicer ti lahko še naprej zaračunava.",
 "deletedTitle": "Tvoj račun je izbrisan",
+"download": "Prenesi",
 "dueToday": "Za plačilo danes: {price} in morebitni davek. Obnavlja se vsak mesec po isti ceni, dokler ne prekličeš. Trgovina pred plačilom pokaže točen znesek.",
 "email": "E-naslov",
 "emailBody": "Poslali ti bomo 6-mestno kodo. Gesla ni.",

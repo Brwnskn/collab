@@ -19,6 +19,7 @@
 "deleteQuestion": "Törlöd a fiókodat? Ez nem vonható vissza.",
 "deletedStore": "Még egy lépés: nyisd meg az áruházat, ahol fizettél, és mondd le ott az előfizetést, különben továbbra is terhelhet.",
 "deletedTitle": "A fiókod törölve",
+"download": "Letöltés",
 "dueToday": "Ma fizetendő: {price} és az esetleges adó. Minden hónapban ugyanazon az áron újul meg, amíg le nem mondod. Az áruház fizetés előtt mutatja a pontos összeget.",
 "email": "E-mail",
 "emailBody": "Küldünk egy 6 számjegyű kódot. Jelszó nincs.",

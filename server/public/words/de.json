@@ -19,6 +19,7 @@
 "deleteQuestion": "Konto löschen? Das lässt sich nicht rückgängig machen.",
 "deletedStore": "Noch ein Schritt: Öffne den Store, über den du bezahlt hast, und kündige dort das Abo. Sonst kann weiter abgebucht werden.",
 "deletedTitle": "Dein Konto ist gelöscht",
+"download": "Herunterladen",
 "dueToday": "Heute fällig: {price} zuzüglich Steuern. Verlängert sich monatlich zum gleichen Preis, bis du kündigst. Der Store zeigt den genauen Betrag vor der Zahlung.",
 "email": "E-Mail",
 "emailBody": "Wir senden dir einen 6-stelligen Code. Es gibt kein Passwort.",

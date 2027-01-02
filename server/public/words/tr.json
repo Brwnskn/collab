@@ -19,6 +19,7 @@
 "deleteQuestion": "Hesabın silinsin mi? Bu geri alınamaz.",
 "deletedStore": "Bir adım daha: ödeme yaptığın mağazayı aç ve aboneliği orada iptal et, yoksa ücret alınmaya devam edebilir.",
 "deletedTitle": "Hesabın silindi",
+"download": "İndir",
 "dueToday": "Bugün ödenecek: {price} ve varsa vergi. İptal edene kadar her ay aynı fiyatla yenilenir. Mağaza, ödemeden önce kesin toplamı gösterir.",
 "email": "E-posta",
 "emailBody": "Sana 6 haneli bir kod göndereceğiz. Parola yok.",

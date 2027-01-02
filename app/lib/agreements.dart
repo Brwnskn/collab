@@ -1,18 +1,25 @@
 import 'package:flutter/material.dart';
 
 import 'languages.dart';
+import 'legal_acknowledgements.dart';
 import 'terms_words.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
 /// Changes whenever the words below change. Everyone is then asked once more.
-const agreementVersion = 'draft-2027-01-01b';
+const agreementVersion = 'draft-2027-01-02b';
+const legalUpdateDate = '2027-01-02';
+
+(String, String) _legalText(BuildContext context) =>
+    legalAcknowledgements[languageOf(context)] ?? legalAcknowledgements['en']!;
+String _updated(BuildContext context) => '${_legalText(context).$2}: $legalUpdateDate';
 
 /// The terms and the privacy statement in the app's language, or in English.
 (List<(String, String)>, List<(String, String)>) _own(BuildContext context) =>
     termsWords[languageOf(context)] ?? termsWords['en']!;
 
 Widget _words(BuildContext context, List<(String, String)> parts) => Gap([
+      Text(_updated(context)),
       for (final (title, words) in parts) ...[heading(context, title), SelectableText(words)],
     ]);
 
@@ -54,13 +61,14 @@ class _AgreementPageState extends State<AgreementPage> {
                 Text(t.whyEmail),
                 OutlinedButton(key: const Key('readTerms'), onPressed: () => showTerms(context), child: Text(t.terms)),
                 OutlinedButton(key: const Key('readPrivacy'), onPressed: () => showPrivacy(context), child: Text(t.privacyPolicy)),
+                OutlinedButton(key: const Key('readLegalNotice'), onPressed: () => showLegalNotice(context), child: Text(t.legalNotice)),
                 CheckboxListTile(
                   key: const Key('agreeBox'),
                   contentPadding: EdgeInsets.zero,
                   controlAffinity: ListTileControlAffinity.leading,
                   value: _yes,
                   onChanged: (v) => setState(() => _yes = v!),
-                  title: Text(t.agreeWords),
+                  title: Text(_legalText(context).$1),
                 ),
                 Text('${t.payKeys} ${t.payCloud}', style: const TextStyle(fontWeight: FontWeight.bold)),
                 FilledButton(key: const Key('agreeTerms'), onPressed: _yes ? () => widget.w.agree(agreementVersion, widget.who) : null, child: Text(t.agreeButton)),
@@ -82,6 +90,7 @@ Future<void> showLegalNotice(BuildContext context) => showPanel(
       context,
       T.of(context).legalNotice,
       (context) => Gap([
+        Text(_updated(context)),
         const Text('CollabRater Team™', style: TextStyle(fontWeight: FontWeight.bold)),
         Text(T.of(context).legalOperator),
         const Text(businessAddress),

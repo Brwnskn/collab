@@ -19,6 +19,7 @@
 "deleteQuestion": "Vymazať účet? Nedá sa to vrátiť späť.",
 "deletedStore": "Ešte jeden krok: otvor obchod, v ktorom si platil, a zruš tam predplatné, inak ti môže ďalej účtovať peniaze.",
 "deletedTitle": "Tvoj účet je vymazaný",
+"download": "Stiahnuť",
 "dueToday": "Dnes na úhradu: {price} plus prípadná daň. Obnovuje sa každý mesiac za rovnakú cenu, kým to nezrušíš. Obchod ukáže presnú sumu pred zaplatením.",
 "email": "E-mail",
 "emailBody": "Pošleme ti šesťmiestny kód. Heslo nie je potrebné.",

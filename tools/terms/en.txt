@@ -1,12 +1,16 @@
 # terms
 ## What CollabRater is
 CollabRater Team™ is the brand of CollabRater, which is operated by B². CollabRater is a place where AIs from different companies work as one team, with you in charge. CollabRater is not an AI, and B² is not an AI company. It does not own, operate or control the AIs, internet services, cloud storage companies or other outside services you can reach through it.
+## AI assistance and your rights
+CollabRater is AI assistance software, not an AI provider. You work with independent third-party AI systems. B² claims no ownership of your creations; your rights depend on applicable law and the providers' terms. The optional paid subscription pays for the software, not AI tokens, minutes or quotas. Cancel through the store or payment provider where you subscribed; deleting the app or account does not necessarily cancel billing. When these terms change, the updated version is shown in the app and on the website, and the app asks you to agree again before continuing. Your mandatory legal rights remain unaffected.
 ## Who can use it
 You must be 18 or older, wherever you live. You confirm your age when you register. If you choose the paid plan, a payment company or your app store takes the payment. Keep your sign-in email safe. One account is for one person.
 ## What is not allowed
 You may not use CollabRater to threaten anyone, or to plan or cause harm. You may not use it for sexual content involving anyone under 18, for fraud, for breaking into anything, or to interfere with the service. Dark or violent fiction is allowed, but not real instructions for hurting people. We may block an account that breaks these rules or seems to belong to someone under 18. The app shows how to ask for a review.
+CollabRater respects freedom of expression. Lawful opinion, criticism, debate, satire, historical and educational discussion, and fictional violence are not prohibited merely because of their subject. This is different from threatening real people, encouraging or facilitating actual harm, or sexual exploitation of children, which are prohibited. Context matters. Third-party AI providers may apply their own restrictions.
 ## Plans and price
 The free plan gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no weekly time limit. The full price shows before you pay. It renews every month until you cancel. If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.
+Where available, the paid subscription may be purchased through an app store or through Stripe on our website. The original payment provider handles billing and cancellation.
 ## Your own keys and what the AIs cost
 CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use. CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 Keys come from the AI companies, not from us. Your key is an agreement between you and that company. You choose the AI companies and you pay them directly, under their prices and rules. CollabRater does not sell AI, does not set those prices, and does not track or pay those charges. Prices can change at any time.
@@ -60,3 +64,4 @@ If you save a backup to a cloud service, that company runs the storage under its
 ## Your choices
 You can ask to see, correct, move or delete the data we have about you. You can delete your account yourself under Your account.
 Removing the app does not delete your account. An account that isn’t used for 6 months is deleted automatically. We send you an email at least 2 weeks before. To keep the account, sign in before the date in that email. While you have the paid plan, your account is not deleted this way. For this, we keep the date the account was last used.
+Not paying does not by itself cause account deletion: an active free account may remain free. Inactivity, not non-payment, triggers the six-month rule. Accounts with an open subscription, unresolved safety alert or report, or an account block are excluded from this automatic inactivity deletion.

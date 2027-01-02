@@ -1,0 +1,167 @@
+{
+  "en": {
+    "acknowledgement": "I confirm that I have read the Terms of Service, Privacy Notice and Legal Disclosures, and I agree to the Terms of Service.",
+    "updatedLabel": "Last updated",
+    "unavailable": "Downloads are not available yet."
+  },
+  "ar": {
+    "acknowledgement": "أقر بأنني قرأت شروط الخدمة وإشعار الخصوصية والإفصاحات القانونية، وأوافق على شروط الخدمة.",
+    "updatedLabel": "آخر تحديث",
+    "unavailable": "التنزيلات غير متاحة بعد."
+  },
+  "bg": {
+    "acknowledgement": "Потвърждавам, че прочетох условията на услугата, уведомлението за поверителност и правните разкрития, и приемам условията на услугата.",
+    "updatedLabel": "Последна актуализация",
+    "unavailable": "Изтеглянията още не са налични."
+  },
+  "bn": {
+    "acknowledgement": "আমি নিশ্চিত করছি যে পরিষেবার শর্ত, গোপনীয়তা বিজ্ঞপ্তি ও আইনি প্রকাশনা পড়েছি এবং পরিষেবার শর্তে সম্মত।",
+    "updatedLabel": "শেষ হালনাগাদ",
+    "unavailable": "ডাউনলোড এখনও উপলব্ধ নয়।"
+  },
+  "cs": {
+    "acknowledgement": "Potvrzuji, že jsem si přečetl(a) podmínky služby, oznámení o soukromí a právní informace a souhlasím s podmínkami služby.",
+    "updatedLabel": "Poslední aktualizace",
+    "unavailable": "Stažení zatím není k dispozici."
+  },
+  "da": {
+    "acknowledgement": "Jeg bekræfter, at jeg har læst tjenestevilkårene, privatlivsmeddelelsen og de juridiske oplysninger, og accepterer tjenestevilkårene.",
+    "updatedLabel": "Senest opdateret",
+    "unavailable": "Downloads er endnu ikke tilgængelige."
+  },
+  "de": {
+    "acknowledgement": "Ich bestätige, dass ich die Nutzungsbedingungen, den Datenschutzhinweis und die rechtlichen Informationen gelesen habe, und stimme den Nutzungsbedingungen zu.",
+    "updatedLabel": "Zuletzt aktualisiert",
+    "unavailable": "Downloads sind noch nicht verfügbar."
+  },
+  "el": {
+    "acknowledgement": "Επιβεβαιώνω ότι διάβασα τους όρους παροχής υπηρεσιών, τη δήλωση απορρήτου και τις νομικές γνωστοποιήσεις και αποδέχομαι τους όρους.",
+    "updatedLabel": "Τελευταία ενημέρωση",
+    "unavailable": "Οι λήψεις δεν είναι ακόμη διαθέσιμες."
+  },
+  "es": {
+    "acknowledgement": "Confirmo que he leído los términos del servicio, el aviso de privacidad y las declaraciones legales, y acepto los términos del servicio.",
+    "updatedLabel": "Última actualización",
+    "unavailable": "Las descargas aún no están disponibles."
+  },
+  "et": {
+    "acknowledgement": "Kinnitan, et olen lugenud teenusetingimusi, privaatsusteadet ja õiguslikku teavet ning nõustun teenusetingimustega.",
+    "updatedLabel": "Viimati uuendatud",
+    "unavailable": "Allalaadimine pole veel saadaval."
+  },
+  "fi": {
+    "acknowledgement": "Vahvistan lukeneeni palveluehdot, tietosuojailmoituksen ja oikeudelliset tiedot ja hyväksyn palveluehdot.",
+    "updatedLabel": "Viimeksi päivitetty",
+    "unavailable": "Lataukset eivät ole vielä saatavilla."
+  },
+  "fr": {
+    "acknowledgement": "Je confirme avoir lu les conditions de service, l’avis de confidentialité et les mentions légales, et j’accepte les conditions de service.",
+    "updatedLabel": "Dernière mise à jour",
+    "unavailable": "Les téléchargements ne sont pas encore disponibles."
+  },
+  "ga": {
+    "acknowledgement": "Deimhním gur léigh mé na téarmaí seirbhíse, an fógra príobháideachais agus na nochtuithe dlíthiúla, agus glacaim leis na téarmaí seirbhíse.",
+    "updatedLabel": "Nuashonraithe go deireanach",
+    "unavailable": "Níl íoslódálacha ar fáil fós."
+  },
+  "hi": {
+    "acknowledgement": "मैं पुष्टि करता/करती हूँ कि मैंने सेवा की शर्तें, गोपनीयता सूचना और कानूनी खुलासे पढ़े हैं और सेवा की शर्तों से सहमत हूँ।",
+    "updatedLabel": "अंतिम अपडेट",
+    "unavailable": "डाउनलोड अभी उपलब्ध नहीं हैं।"
+  },
+  "hr": {
+    "acknowledgement": "Potvrđujem da sam pročitao/la uvjete usluge, obavijest o privatnosti i pravne objave te prihvaćam uvjete usluge.",
+    "updatedLabel": "Posljednje ažuriranje",
+    "unavailable": "Preuzimanja još nisu dostupna."
+  },
+  "hu": {
+    "acknowledgement": "Megerősítem, hogy elolvastam a szolgáltatási feltételeket, az adatvédelmi tájékoztatót és a jogi közleményeket, és elfogadom a szolgáltatási feltételeket.",
+    "updatedLabel": "Utolsó frissítés",
+    "unavailable": "A letöltések még nem érhetők el."
+  },
+  "it": {
+    "acknowledgement": "Confermo di aver letto i termini di servizio, l’informativa sulla privacy e le informazioni legali e accetto i termini di servizio.",
+    "updatedLabel": "Ultimo aggiornamento",
+    "unavailable": "I download non sono ancora disponibili."
+  },
+  "ja": {
+    "acknowledgement": "サービス利用規約、プライバシー通知および法的開示を読んだことを確認し、サービス利用規約に同意します。",
+    "updatedLabel": "最終更新",
+    "unavailable": "ダウンロードはまだ利用できません。"
+  },
+  "lt": {
+    "acknowledgement": "Patvirtinu, kad perskaičiau paslaugų sąlygas, privatumo pranešimą ir teisinę informaciją, ir sutinku su paslaugų sąlygomis.",
+    "updatedLabel": "Paskutinį kartą atnaujinta",
+    "unavailable": "Atsisiuntimai dar nepasiekiami."
+  },
+  "lv": {
+    "acknowledgement": "Apstiprinu, ka esmu izlasījis pakalpojumu noteikumus, privātuma paziņojumu un juridisko informāciju, un piekrītu pakalpojumu noteikumiem.",
+    "updatedLabel": "Pēdējoreiz atjaunināts",
+    "unavailable": "Lejupielādes vēl nav pieejamas."
+  },
+  "mt": {
+    "acknowledgement": "Nikkonferma li qrajt it-termini tas-servizz, l-avviż tal-privatezza u d-dikjarazzjonijiet legali, u naċċetta t-termini tas-servizz.",
+    "updatedLabel": "Aġġornat l-aħħar",
+    "unavailable": "It-tniżżil għadu mhux disponibbli."
+  },
+  "nl": {
+    "acknowledgement": "Ik bevestig dat ik de servicevoorwaarden, privacyverklaring en juridische mededelingen heb gelezen en ga akkoord met de servicevoorwaarden.",
+    "updatedLabel": "Laatst bijgewerkt",
+    "unavailable": "Downloads zijn nog niet beschikbaar."
+  },
+  "pl": {
+    "acknowledgement": "Potwierdzam, że przeczytałem(-am) warunki świadczenia usług, informację o prywatności i informacje prawne oraz akceptuję warunki świadczenia usług.",
+    "updatedLabel": "Ostatnia aktualizacja",
+    "unavailable": "Pliki do pobrania nie są jeszcze dostępne."
+  },
+  "pt": {
+    "acknowledgement": "Confirmo que li os termos de serviço, o aviso de privacidade e as informações legais e aceito os termos de serviço.",
+    "updatedLabel": "Última atualização",
+    "unavailable": "As transferências ainda não estão disponíveis."
+  },
+  "ro": {
+    "acknowledgement": "Confirm că am citit condițiile serviciului, notificarea de confidențialitate și informările juridice și accept condițiile serviciului.",
+    "updatedLabel": "Ultima actualizare",
+    "unavailable": "Descărcările nu sunt încă disponibile."
+  },
+  "ru": {
+    "acknowledgement": "Подтверждаю, что прочитал(а) условия обслуживания, уведомление о конфиденциальности и правовую информацию, и принимаю условия обслуживания.",
+    "updatedLabel": "Последнее обновление",
+    "unavailable": "Загрузки пока недоступны."
+  },
+  "sk": {
+    "acknowledgement": "Potvrdzujem, že som si prečítal(a) podmienky služby, oznámenie o ochrane súkromia a právne informácie, a súhlasím s podmienkami služby.",
+    "updatedLabel": "Posledná aktualizácia",
+    "unavailable": "Sťahovanie zatiaľ nie je dostupné."
+  },
+  "sl": {
+    "acknowledgement": "Potrjujem, da sem prebral(a) pogoje storitve, obvestilo o zasebnosti in pravna razkritja ter sprejemam pogoje storitve.",
+    "updatedLabel": "Zadnja posodobitev",
+    "unavailable": "Prenosi še niso na voljo."
+  },
+  "sv": {
+    "acknowledgement": "Jag bekräftar att jag har läst användarvillkoren, integritetsmeddelandet och de juridiska upplysningarna samt godkänner användarvillkoren.",
+    "updatedLabel": "Senast uppdaterad",
+    "unavailable": "Nedladdningar är ännu inte tillgängliga."
+  },
+  "tr": {
+    "acknowledgement": "Hizmet Koşullarını, Gizlilik Bildirimini ve Yasal Açıklamaları okuduğumu onaylıyor ve Hizmet Koşullarını kabul ediyorum.",
+    "updatedLabel": "Son güncelleme",
+    "unavailable": "İndirmeler henüz kullanılamıyor."
+  },
+  "uk": {
+    "acknowledgement": "Підтверджую, що прочитав(-ла) умови обслуговування, повідомлення про конфіденційність і правові розкриття, та приймаю умови обслуговування.",
+    "updatedLabel": "Останнє оновлення",
+    "unavailable": "Завантаження ще недоступні."
+  },
+  "zh": {
+    "acknowledgement": "我确认已阅读服务条款、隐私通知和法律披露，并同意服务条款。",
+    "updatedLabel": "最后更新",
+    "unavailable": "下载尚未开放。"
+  },
+  "zh_Hant": {
+    "acknowledgement": "我確認已閱讀服務條款、隱私通知及法律揭露，並同意服務條款。",
+    "updatedLabel": "最後更新",
+    "unavailable": "下載尚未開放。"
+  }
+}

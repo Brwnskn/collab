@@ -19,6 +19,7 @@
 "deleteQuestion": "Ištrinti paskyrą? To atšaukti negalima.",
 "deletedStore": "Dar vienas žingsnis: atidaryk parduotuvę, kurioje mokėjai, ir ten atšauk prenumeratą, kitaip ji gali toliau imti mokestį.",
 "deletedTitle": "Tavo paskyra ištrinta",
+"download": "Atsisiųsti",
 "dueToday": "Šiandien mokėti: {price} ir galimas mokestis. Atsinaujina kas mėnesį ta pačia kaina, kol atšauksi. Parduotuvė parodo tikslią sumą prieš mokant.",
 "email": "El. paštas",
 "emailBody": "Atsiųsime 6 skaitmenų kodą. Slaptažodžio nėra.",

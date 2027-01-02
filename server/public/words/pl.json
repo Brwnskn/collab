@@ -19,6 +19,7 @@
 "deleteQuestion": "Usunąć konto? Tego nie można cofnąć.",
 "deletedStore": "Jeszcze jeden krok: otwórz sklep, w którym płaciłeś, i anuluj tam subskrypcję, inaczej może dalej pobierać opłaty.",
 "deletedTitle": "Twoje konto zostało usunięte",
+"download": "Pobierz",
 "dueToday": "Do zapłaty dziś: {price} plus ewentualny podatek. Odnawia się co miesiąc w tej samej cenie, dopóki nie zrezygnujesz. Sklep pokaże dokładną kwotę przed zapłatą.",
 "email": "E-mail",
 "emailBody": "Wyślemy ci 6-cyfrowy kod. Nie ma hasła.",
