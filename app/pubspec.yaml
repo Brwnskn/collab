@@ -41,6 +41,11 @@ dependencies:
   url_launcher: ^6.3.0
   xml: ^6.5.0
 
+# The tutor's engine asks for a newer image, which it only uses for models that look at pictures. We have none of those, and a newer
+# image does not match the zip package that pdf needs. So ours stays.
+dependency_overrides:
+  image: '>=4.3.0 <4.9.0'
+
 dev_dependencies:
   flutter_lints: ^5.0.0
   flutter_test:
