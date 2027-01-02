@@ -455,6 +455,31 @@ Nyisd meg a Projektek részt, és koppints az Új projekt gombra. Egy projekt eg
 ## Áthelyezés vagy törlés
 Csevegés áthelyezéséhez koppints mellette a három pontra, majd az Áthelyezés projektbe pontra. Egy projekt törlése eltávolítja a fájljait, de a csevegései és dokumentumai megmaradnak.
 
+# Közös projektfájlok
+## ZIP fájl behozása
+1. Nyisd meg ezt: Projektek, és válaszd ki a projektedet.
+2. Koppints erre: „Fájl hozzáadása (ZIP)”, és válaszd ki a ZIP fájlt.
+3. Nézd meg, hány fájlt talált, és mekkorák. A mentéshez koppints erre: „Fájl hozzáadása”.
+A ZIP a te eszközödön nyílik meg. Egyetlen MI sem kapja meg, és semmi sem indul el belőle. Csak szöveg és kód jön be. A képek és más fájlok kimaradnak. Ha a ZIP túl nagy vagy nem olvasható, semmi sem mentődik.
+## Fájlok megosztása az MI-kkel
+1. Itt: Projektek, nyisd meg a projektedet, és koppints erre: „Új csevegés”.
+2. Koppints a plusz gombra, majd erre: „Fájlok”, majd erre: „ZIP: Kijelölés”.
+3. Jelöld be a fájlokat. A felső számok mutatják, mennyi hely van felhasználva.
+4. Koppints erre: „Hozzáadás az üzenetemhez”, írd meg a kérdésed, és küldd el.
+Minden válaszoló MI a bejelölt fájlokat kapja meg, és semmi mást. A hosszú fájl részekben jön, ezért jelöld be a szükséges részeket. A fájlok csak ezzel az egy üzenettel mennek. A következő kérdéshez jelöld be őket újra.
+## MI által írt kód mentése
+Az MI válasza alatt koppints erre: „Projektek: Mentés”. Adj neki kiterjesztéses nevet, például answer.md vagy main.dart. A teljes válasz pontosan úgy marad a projektben, ahogy az MI írta. Ezután jelöld be a következő üzenetedben, és egy másik MI ellenőrizheti. Ez csak olyan csevegésben működik, amely egy projekthez tartozik.
+## Két változat összehasonlítása
+Minden ZIP fájlnak és mentett válasznak van egy ujjlenyomata, a SHA-256: betűk és számok sora. Az azonos ujjlenyomat azt jelenti, hogy semmi sem változott. Az új változat soha nem írja felül a régit. Az alkalmazás nem jelöli meg helyetted a különbségeket. Jelöld be a régi és az új részt egy üzenetben, és kérdezz meg egy MI-t, mi változott.
+## Mennyibe kerülnek a megosztott fájlok
+A fájlok behozása, mentése és kiválasztása ingyenes. Ha elküldöd őket, minden válaszoló MI a te kulcsoddal olvassa el, és a cége díjat számíthat fel. Több fájl és több MI többe kerül, ezért csak azt jelöld be, ami kell. A CollabRater nem állít be költési korlátot. Nézd meg a fiókodat az MI-cégnél, és ott állíts be korlátot, ha lehet.
+## Titkos fájlok védelme
+Az alkalmazás kihagyja azokat a fájlokat, amelyekben gyakran vannak titkok, például a .env és a kulcsfájlokat, és azokat is, amelyekben bizonyos kulcsokat talál. Nem talál meg minden titkot. Küldés előtt nézd meg, van-e a fájlban jelszó, név vagy cím. A fájlok zárolva maradnak ezen az eszközön, amíg el nem küldöd őket egy MI-nek.
+## Minden változást te hagysz jóvá
+Egyetlen MI sem módosíthatja a fájljaidat. A válasz csak javaslat. Olvasd el, ellenőriztesd egy másik MI-vel, és dönts. Ha kell, mentsd új változatként. A régi megmarad. Ha a valódi projektedben akarod használni, koppints erre: Másolás, és illeszd be oda.
+## Kérdezd meg egy MI-től, hogyan működik
+Kérdezz meg bármelyik MI-t az asztalnál a saját szavaiddal, például: „Hogyan hozok be egy ZIP fájlt?” A CollabRater a kérdéseddel együtt átadja az MI-nek ezt a súgót, ő pedig lépésről lépésre elmagyarázza. Itt bármelyik témánál koppinthatsz erre is: Meghallgatás, és a CollabRater MI nélkül felolvassa.
+
 # Csomagok és korlátok
 ## Mit ad az ingyenes csomag
 Hetente 10 óra aktív időt kapsz, a saját kulcsaiddal. Az idő akkor is számít, amikor egy botcsapat dolgozik neked. Használd fel egyszerre, vagy naponta körülbelül 1 óra 26 percet. Amikor elfogy, a csevegés hétfőig szünetel. A megmaradt üzenetek és idő egy dobozban vannak, külön sorban. Mindkettő csökken, ahogy használod.

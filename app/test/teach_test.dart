@@ -158,6 +158,28 @@ void main() {
     }
   });
 
+  test('Shared project files: eight topics in every language, and an AI that is asked about ZIP files gets the right one', () {
+    final at = helpWords['en']!.indexWhere((s) => s.title == 'Shared project files');
+    expect([for (final t in helpWords['en']![at].topics) t.title], [
+      'Bring in a ZIP file', 'Share files with your AIs', 'Save code that an AI wrote', 'Compare two versions',
+      'What shared files cost', 'Keep secret files safe', 'You approve every change', 'Ask an AI how this works',
+    ]);
+    for (final code in appLanguages.keys) {
+      expect(helpWords[code]![at].topics.length, 8, reason: code);
+    }
+    for (final (code, words) in [
+      ('en', 'How do I bring in a ZIP file?'),
+      ('de', 'Wie hole ich eine ZIP-Datei herein?'),
+      ('ru', 'Как добавить файл ZIP?'),
+      ('ja', 'ZIPファイルはどうやって取り込むの？'),
+      ('zh', '怎么导入ZIP文件？'),
+      ('ar', 'كيف أُدخل ملف ZIP؟'),
+    ]) {
+      expect(asksAboutApp(words, code, signsIn(code)), isTrue, reason: words);
+      expect(helpFor(words, code), contains('## ${helpWords[code]![at].topics.first.title}'), reason: words);
+    }
+  });
+
   test('an AI gets the Help with a question about the app, and not with another one', () async {
     final sent = <String>[];
     final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero, makeClient: () => MockClient((r) async {

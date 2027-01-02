@@ -745,7 +745,7 @@
 758|Magyarázd el az asztalt
 759|Hallgasd meg újra
 760|Kérdezz a CollabRaterről
-761|ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI
+761|ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI;ZIP;projektek
 762|Megújul ekkor: {date}.
 763|Véget ér ekkor: {date}.
 764|Fizetés helye: {store}

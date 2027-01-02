@@ -737,7 +737,7 @@
   "teachMe": "Razloži mi mizo",
   "teachAgain": "Poslušaj znova",
   "teachAsk": "Vprašaj o CollabRaterju",
-  "helpSigns": "ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI",
+  "helpSigns": "ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI;ZIP;projekti",
   "renewsOn": "Podaljša se {date}.",
   "endsOn": "Konča se {date}.",
   "paidWith": "Plačano prek: {store}",

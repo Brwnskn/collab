@@ -737,7 +737,7 @@
   "teachMe": "Izskaidro man galdu",
   "teachAgain": "Klausīties vēlreiz",
   "teachAsk": "Jautāt par CollabRater",
-  "helpSigns": "šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI",
+  "helpSigns": "šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI;ZIP;projekti",
   "renewsOn": "Atjaunosies {date}.",
   "endsOn": "Beigsies {date}.",
   "paidWith": "Samaksāts caur: {store}",

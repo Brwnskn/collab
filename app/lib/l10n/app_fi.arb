@@ -737,7 +737,7 @@
   "teachMe": "Opeta minulle pöytä",
   "teachAgain": "Kuuntele uudelleen",
   "teachAsk": "Kysy CollabRaterista",
-  "helpSigns": "tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly",
+  "helpSigns": "tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly;ZIP;projektit",
   "renewsOn": "Uusiutuu {date}.",
   "endsOn": "Päättyy {date}.",
   "paidWith": "Maksettu: {store}",

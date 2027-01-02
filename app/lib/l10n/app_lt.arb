@@ -737,7 +737,7 @@
   "teachMe": "Paaiškink man stalą",
   "teachAgain": "Klausyti dar kartą",
   "teachAsk": "Klausti apie CollabRater",
-  "helpSigns": "ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI",
+  "helpSigns": "ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI;ZIP;projektai",
   "renewsOn": "Atsinaujina {date}.",
   "endsOn": "Baigiasi {date}.",
   "paidWith": "Sumokėta per: {store}",

@@ -1,6 +1,10 @@
 # Changes
 The full list is the git history of the branch next-build.
 
+## Jan 1, 2027, night. Branch shared-workspace, a draft that is in no other version
+- Shared project workspace: ChatGPT's draft, unchanged. Not compiled.
+- Help for it: the section Shared project files with eight topics in 33 languages, each with Listen. An AI at the table gets it when somebody asks about ZIP or project files. It describes the draft as it is: the app marks no differences between versions, and sets no spending limit. NOT run yet.
+
 ## Jan 1, 2027. Branch help-teaches, from regions at 744da3b
 - Next on the language page works at once at the very first start. Before, it was grey until the voice had been put in place, and that stopped the Android run on both pretend phones (F195). NOT run yet.
 - Renewing: the Plans page and the account page show when the paid plan renews or ends, through which store it is paid, and one button to cancel, change the card or see receipts on the store's own page. When a renewal is not paid, the app says so once, and the Plans page keeps saying it until it is put right. Nobody who pays already is offered a second plan. A phone opens only its own store's page. 33 languages, with a Help topic. The server part is tested; the app part is NOT run yet.

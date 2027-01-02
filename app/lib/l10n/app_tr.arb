@@ -737,7 +737,7 @@
   "teachMe": "Bana masayı öğret",
   "teachAgain": "Yeniden dinle",
   "teachAsk": "CollabRater hakkında sor",
-  "helpSigns": "bu uygulama;uygulama;düğme;buton;ekran;menü;yuvarlak masa;masa;mikrofon;anahtar;ortak plan;bekçi;yapay zek",
+  "helpSigns": "bu uygulama;uygulama;düğme;buton;ekran;menü;yuvarlak masa;masa;mikrofon;anahtar;ortak plan;bekçi;yapay zek;ZIP;projeler",
   "renewsOn": "Yenilenme tarihi: {date}.",
   "endsOn": "Bitiş tarihi: {date}.",
   "paidWith": "Ödeme yeri: {store}",

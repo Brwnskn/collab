@@ -455,6 +455,31 @@ Otvor Projekty a ťukni na Nový projekt. Projekt obsahuje čety, dokumenty a s�
 ## Presunutie alebo vymazanie
 Ak chceš presunúť čet, ťukni na tri bodky vedľa neho a potom na Presunúť do projektu. Vymazaním projektu zmiznú jeho súbory, ale jeho čety a dokumenty zostanú.
 
+# Spoločné súbory projektu
+## Pridať súbor ZIP
+1. Otvor Projekty a vyber svoj projekt.
+2. Ťukni na „Pridať súbor (ZIP)“ a vyber súbor ZIP.
+3. Pozri sa, koľko súborov sa našlo a aké sú veľké. Ťuknutím na „Pridať súbor“ ich uložíš.
+ZIP sa číta na tvojom zariadení. Žiadna AI ho nedostane a nič v ňom sa nespustí. Dnu ide len text a kód. Obrázky a iné súbory zostanú vonku. Ak je ZIP príliš veľký alebo sa nedá prečítať, neuloží sa nič.
+## Zdieľať súbory s AI
+1. V časti Projekty otvor svoj projekt a ťukni na „Nový čet“.
+2. Ťukni na tlačidlo plus, potom na „Súbory“ a potom na „ZIP: Vybrať“.
+3. Zaškrtni súbory. Čísla hore ukazujú, koľko miesta je využité.
+4. Ťukni na „Pridať do mojej správy“, napíš otázku a odošli ju.
+Každá AI, ktorá odpovedá, dostane zaškrtnuté súbory a žiadne iné. Dlhý súbor je rozdelený na časti, tak zaškrtni tie, ktoré potrebuješ. Súbory idú len s touto jednou správou. Pri ďalšej otázke ich zaškrtni znova.
+## Uložiť kód, ktorý napísala AI
+Pod odpoveďou AI ťukni na „Projekty: Uložiť“. Daj jej názov s príponou, napríklad answer.md alebo main.dart. Celá odpoveď zostane v projekte presne tak, ako ju AI napísala. Potom ju zaškrtni v ďalšej správe a iná AI ju môže skontrolovať. Funguje to len v čete, ktorý patrí k projektu.
+## Porovnať dve verzie
+Každý ZIP a každá uložená odpoveď má odtlačok nazývaný SHA-256: rad písmen a číslic. Rovnaký odtlačok znamená, že sa nič nezmenilo. Nová verzia nikdy nenahradí starú. Aplikácia rozdiely sama neoznačí. Zaškrtni starú a novú časť v jednej správe a opýtaj sa AI, čo sa zmenilo.
+## Koľko stoja zdieľané súbory
+Pridať, uložiť a vybrať súbory nič nestojí. Keď ich odošleš, každá AI, ktorá odpovedá, ich číta tvojím kľúčom a jej firma ti môže niečo účtovať. Viac súborov a viac AI stojí viac, preto zaškrtni len to, čo potrebuješ. CollabRater nenastavuje limit výdavkov. Pozri si svoj účet vo firme AI a nastav limit tam, ak sa to dá.
+## Chrániť tajné súbory
+Aplikácia vynechá súbory, v ktorých často bývajú tajné údaje, napríklad .env a súbory s kľúčmi, a súbory, v ktorých nájde určité kľúče. Všetky tajomstvá nájsť nevie. Pred odoslaním skontroluj, či v súbore nie sú heslá, mená alebo adresy. Súbory zostávajú zamknuté na tomto zariadení, kým ich nepošleš AI.
+## Každú zmenu schvaľuješ ty
+Žiadna AI nemôže zmeniť tvoje súbory. Odpoveď je len návrh. Prečítaj si ju, daj ju skontrolovať inej AI a rozhodni sa. Ak ju chceš, ulož ju ako novú verziu. Stará zostane. Ak ju chceš použiť v skutočnom projekte, ťukni na Kopírovať a vlož ju tam.
+## Opýtaj sa AI, ako to funguje
+Opýtaj sa ktorejkoľvek AI pri stole vlastnými slovami, napríklad: „Ako pridám súbor ZIP?“ CollabRater dá AI túto pomoc spolu s tvojou otázkou a AI to vysvetlí krok za krokom. Pri každej téme tu môžeš ťuknúť aj na Vypočuť a CollabRater ju prečíta nahlas bez AI.
+
 # Programy a limity
 ## Čo ti dáva bezplatný program
 Máš 10 hodín aktívneho času týždenne, na svojich vlastných kľúčoch. Čas sa počíta aj vtedy, keď pre teba pracuje tím botov. Môžeš ho využiť naraz alebo asi 1 hodinu a 26 minút denne. Keď dôjde, čet sa zastaví do pondelka. Zostávajúce správy a čas sú v jednom rámčeku, každé na svojom riadku. Oboje pri používaní ubúda.

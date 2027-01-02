@@ -745,7 +745,7 @@
 758|Objaśnij mi stół
 759|Posłuchaj jeszcze raz
 760|Zapytaj o CollabRater
-761|ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI
+761|ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI;ZIP;projekty
 762|Odnawia się {date}.
 763|Kończy się {date}.
 764|Zapłacono przez: {store}

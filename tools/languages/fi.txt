@@ -745,7 +745,7 @@
 758|Opeta minulle pöytä
 759|Kuuntele uudelleen
 760|Kysy CollabRaterista
-761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly
+761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly;ZIP;projektit
 762|Uusiutuu {date}.
 763|Päättyy {date}.
 764|Maksettu: {store}

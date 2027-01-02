@@ -745,7 +745,7 @@
 758|Múin an bord dom
 759|Éist arís leis
 760|Fiafraigh faoi CollabRater
-761|an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS
+761|an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS;ZIP;tionscadail
 762|Athnuaitear é ar {date}.
 763|Críochnaíonn sé ar {date}.
 764|Íoctha trí: {store}

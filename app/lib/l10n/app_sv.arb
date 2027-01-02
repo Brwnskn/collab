@@ -737,7 +737,7 @@
   "teachMe": "Förklara bordet för mig",
   "teachAgain": "Hör det igen",
   "teachAsk": "Fråga om CollabRater",
-  "helpSigns": "den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er",
+  "helpSigns": "den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er;ZIP;projekt",
   "renewsOn": "Förnyas den {date}.",
   "endsOn": "Slutar den {date}.",
   "paidWith": "Betalt via: {store}",

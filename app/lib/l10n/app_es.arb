@@ -737,7 +737,7 @@
   "teachMe": "Explícame la mesa",
   "teachAgain": "Escuchar otra vez",
   "teachAsk": "Preguntar sobre CollabRater",
-  "helpSigns": "esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA",
+  "helpSigns": "esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA;ZIP;proyectos",
   "renewsOn": "Se renueva el {date}.",
   "endsOn": "Termina el {date}.",
   "paidWith": "Pagado a través de: {store}",

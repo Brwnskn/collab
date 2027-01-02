@@ -745,7 +745,7 @@
 758|Objasni mi stol
 759|Poslušaj ponovno
 760|Pitaj o CollabRateru
-761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI
+761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI;ZIP;projekti
 762|Obnavlja se {date}.
 763|Završava {date}.
 764|Plaćeno putem: {store}

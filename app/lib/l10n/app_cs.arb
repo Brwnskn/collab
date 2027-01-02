@@ -737,7 +737,7 @@
   "teachMe": "Vysvětli mi stůl",
   "teachAgain": "Poslechnout znovu",
   "teachAsk": "Zeptat se na CollabRater",
-  "helpSigns": "tato aplikace;této aplikaci;aplikac;tlačítk;obrazov;menu;nabídk;kulatý stůl;stůl;stolu;stole;mikrofon;klíč;společný plán;hlídač;AI",
+  "helpSigns": "tato aplikace;této aplikaci;aplikac;tlačítk;obrazov;menu;nabídk;kulatý stůl;stůl;stolu;stole;mikrofon;klíč;společný plán;hlídač;AI;ZIP;projekty",
   "renewsOn": "Obnoví se {date}.",
   "endsOn": "Končí {date}.",
   "paidWith": "Placeno přes: {store}",

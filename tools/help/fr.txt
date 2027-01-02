@@ -454,6 +454,31 @@ Ouvre Projets et touche Nouveau projet. Un projet réunit les discussions, les d
 ## Déplacer ou supprimer
 Pour déplacer une discussion, touche les trois points à côté, puis Déplacer vers un projet. Supprimer un projet efface ses fichiers, mais ses discussions et ses documents restent.
 
+# Fichiers partagés du projet
+## Importer un fichier ZIP
+1. Ouvre Projets et choisis ton projet.
+2. Touche « Ajouter un fichier (ZIP) » et choisis le fichier ZIP.
+3. Regarde combien de fichiers ont été trouvés et leur taille. Touche « Ajouter un fichier » pour les enregistrer.
+Le ZIP est lu sur ton appareil. Aucune IA ne le reçoit et rien de ce qu’il contient n’est lancé. Seuls le texte et le code entrent. Les images et les autres fichiers restent dehors. Si le ZIP est trop grand ou illisible, rien n’est enregistré.
+## Partager des fichiers avec tes IA
+1. Dans Projets, ouvre ton projet et touche « Nouvelle discussion ».
+2. Touche le bouton plus, puis « Fichiers », puis « ZIP: Sélectionner ».
+3. Coche les fichiers. Les chiffres en haut montrent la place utilisée.
+4. Touche « Ajouter à mon message », écris ta question et envoie-la.
+Chaque IA qui répond reçoit les fichiers cochés, et aucun autre. Un long fichier arrive en plusieurs parties, alors coche celles qu’il te faut. Les fichiers partent avec ce seul message. Pour la question suivante, coche-les à nouveau.
+## Enregistrer du code écrit par une IA
+Sous la réponse de l’IA, touche « Projets: Enregistrer ». Donne-lui un nom avec une extension, comme answer.md ou main.dart. Toute la réponse reste dans le projet, exactement comme l’IA l’a écrite. Coche-la ensuite dans ton prochain message, et une autre IA pourra la vérifier. Cela marche seulement dans une discussion qui appartient à un projet.
+## Comparer deux versions
+Chaque ZIP et chaque réponse enregistrée a une empreinte, appelée SHA-256 : une suite de lettres et de chiffres. La même empreinte veut dire que rien n’a changé. Une nouvelle version ne remplace jamais une ancienne. L’app ne marque pas les différences à ta place. Coche l’ancienne et la nouvelle partie dans un même message et demande à une IA ce qui a changé.
+## Ce que coûtent les fichiers partagés
+Importer, enregistrer et choisir des fichiers est gratuit. Quand tu les envoies, chaque IA qui répond les lit avec ta propre clé, et son entreprise peut te facturer. Plus de fichiers et plus d’IA coûtent plus, alors coche seulement ce qu’il te faut. CollabRater ne fixe pas de limite de dépenses. Regarde ton compte chez l’entreprise d’IA et fixe une limite là-bas, si c’est possible.
+## Protéger les fichiers secrets
+L’app laisse de côté les fichiers qui contiennent souvent des secrets, comme .env et les fichiers de clés, et ceux où elle trouve certaines clés. Elle ne peut pas trouver tous les secrets. Avant d’envoyer un fichier, vérifie s’il contient des mots de passe, des noms ou des adresses. Les fichiers restent verrouillés sur cet appareil jusqu’à ce que tu les envoies à une IA.
+## Tu approuves chaque changement
+Aucune IA ne peut modifier tes fichiers. Une réponse n’est qu’une proposition. Lis-la, fais-la vérifier par une autre IA et décide. Si tu la veux, enregistre-la comme nouvelle version. L’ancienne reste. Pour l’utiliser dans ton vrai projet, touche Copier et place-la là-bas.
+## Demander à une IA comment faire
+Demande à n’importe quelle IA de la table avec tes mots, par exemple : « Comment importer un fichier ZIP ? » CollabRater donne à l’IA cette aide avec ta question, et elle explique pas à pas. Tu peux aussi toucher Écouter sur chaque sujet ici, et CollabRater le lit à voix haute sans IA.
+
 # Forfaits et limites
 ## Ce que donne le forfait gratuit
 Tu as 10 heures de temps actif par semaine, avec tes propres clés. Le temps compte aussi pendant qu’une équipe de bots travaille pour toi. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi. Les messages et le temps qui te restent s’affichent dans un même cadre, chacun sur sa ligne. Les deux diminuent quand tu les utilises.

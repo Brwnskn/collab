@@ -455,6 +455,31 @@ Avaa Projektit ja napauta Uusi projekti. Projekti sisältää yhden työn keskus
 ## Siirrä tai poista
 Siirrä keskustelu napauttamalla sen vieressä olevia kolmea pistettä ja sitten Siirrä projektiin. Projektin poistaminen poistaa sen tiedostot, mutta sen keskustelut ja asiakirjat säilyvät.
 
+# Projektin yhteiset tiedostot
+## Tuo ZIP-tiedosto
+1. Avaa Projektit ja valitse projektisi.
+2. Napauta ”Lisää tiedosto (ZIP)” ja valitse ZIP-tiedosto.
+3. Katso, montako tiedostoa löytyi ja kuinka suuria ne ovat. Tallenna ne napauttamalla ”Lisää tiedosto”.
+ZIP luetaan laitteellasi. Mikään tekoäly ei saa sitä, eikä mitään sen sisältä käynnistetä. Vain teksti ja koodi tuodaan. Kuvat ja muut tiedostot jäävät pois. Jos ZIP on liian suuri tai sitä ei voi lukea, mitään ei tallenneta.
+## Jaa tiedostoja tekoälyille
+1. Avaa projektisi kohdassa Projektit ja napauta ”Uusi keskustelu”.
+2. Napauta pluspainiketta, sitten ”Tiedostot” ja sitten ”ZIP: Valitse”.
+3. Merkitse tiedostot. Ylhäällä olevat luvut näyttävät, paljonko tilaa on käytetty.
+4. Napauta ”Lisää viestiini”, kirjoita kysymyksesi ja lähetä se.
+Jokainen vastaava tekoäly saa merkityt tiedostot eikä muita. Pitkä tiedosto tulee osissa, joten merkitse tarvitsemasi osat. Tiedostot kulkevat vain tämän yhden viestin mukana. Merkitse ne uudelleen seuraavaa kysymystä varten.
+## Tallenna tekoälyn kirjoittama koodi
+Napauta vastauksen alla ”Projektit: Tallenna”. Anna nimi, jossa on pääte, kuten answer.md tai main.dart. Koko vastaus säilyy projektissa täsmälleen sellaisena kuin se kirjoitettiin. Merkitse se sitten seuraavassa viestissäsi, niin toinen tekoäly voi tarkistaa sen. Tämä toimii vain keskustelussa, joka kuuluu projektiin.
+## Vertaa kahta versiota
+Jokaisella ZIP-tiedostolla ja tallennetulla vastauksella on sormenjälki nimeltä SHA-256: rivi kirjaimia ja numeroita. Sama sormenjälki tarkoittaa, että mikään ei ole muuttunut. Uusi versio ei koskaan korvaa vanhaa. Sovellus ei merkitse eroja puolestasi. Merkitse vanha ja uusi osa samaan viestiin ja kysy tekoälyltä, mikä muuttui.
+## Mitä jaetut tiedostot maksavat
+Tiedostojen tuominen, tallentaminen ja valitseminen on ilmaista. Kun lähetät ne, jokainen vastaava tekoäly lukee ne omalla avaimellasi, ja sen yritys voi veloittaa sinua. Useampi tiedosto ja useampi tekoäly maksavat enemmän, joten merkitse vain tarvitsemasi. CollabRater ei aseta kulurajaa. Katso tiliäsi tekoälyyrityksen palvelussa ja aseta raja siellä, jos se on mahdollista.
+## Suojaa salaiset tiedostot
+Sovellus jättää pois tiedostot, joissa on usein salaisuuksia, kuten .env ja avaintiedostot, sekä tiedostot, joista se löytää tiettyjä avaimia. Se ei löydä jokaista salaisuutta. Tarkista ennen lähettämistä, onko tiedostossa salasanoja, nimiä tai osoitteita. Tiedostot pysyvät lukittuina tällä laitteella, kunnes lähetät ne tekoälylle.
+## Sinä hyväksyt jokaisen muutoksen
+Mikään tekoäly ei voi muuttaa tiedostojasi. Vastaus on vain ehdotus. Lue se, anna toisen tekoälyn tarkistaa se ja päätä. Jos haluat sen, tallenna se uutena versiona. Vanha säilyy. Kun haluat käyttää sitä oikeassa projektissasi, napauta Kopioi ja liitä se sinne itse.
+## Kysy tekoälyltä, miten tämä toimii
+Kysy miltä tahansa pöydän tekoälyltä omin sanoin, esimerkiksi: ”Miten tuon ZIP-tiedoston?” CollabRater antaa tekoälylle tämän ohjeen kysymyksesi mukana, ja se selittää vaihe vaiheelta. Voit myös napauttaa Kuuntele missä tahansa aiheessa, niin CollabRater lukee sen ääneen ilman tekoälyä.
+
 # Tilaukset ja rajat
 ## Mitä ilmainen tilaus sisältää
 Saat 10 tuntia aktiivista aikaa viikossa omilla avaimillasi. Aika kuluu myös silloin, kun bottitiimi työskentelee sinulle. Käytä se kerralla tai noin 1 tunti 26 minuuttia päivässä. Kun se loppuu, keskusteleminen pysähtyy maanantaihin asti. Jäljellä olevat viestit ja aika ovat samassa ruudussa, kumpikin omalla rivillään. Molemmat vähenevät käytön mukana.

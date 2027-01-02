@@ -455,6 +455,31 @@ Atver Projekti un pieskaries Jauns projekts. Projektā ir viena darba čati, dok
 ## Pārvieto vai dzēs
 Lai pārvietotu čatu, pieskaries trim punktiem tam blakus un tad Pārvietot uz projektu. Dzēšot projektu, tiek noņemti tā faili, bet tā čati un dokumenti paliek.
 
+# Kopīgie projekta faili
+## Ievieto ZIP failu
+1. Atver Projekti un izvēlies savu projektu.
+2. Pieskaries “Pievienot failu (ZIP)” un izvēlies ZIP failu.
+3. Apskati, cik failu atrasts un cik tie lieli. Pieskaries “Pievienot failu”, lai tos saglabātu.
+ZIP tiek lasīts tavā ierīcē. Neviens MI to nesaņem, un nekas tajā netiek palaists. Ienāk tikai teksts un kods. Attēli un citi faili paliek ārā. Ja ZIP ir pārāk liels vai nav nolasāms, nekas netiek saglabāts.
+## Kopīgo failus ar MI
+1. Sadaļā Projekti atver savu projektu un pieskaries “Jauns čats”.
+2. Pieskaries plusa pogai, tad “Faili”, tad “ZIP: Atlasīt”.
+3. Atzīmē failus. Skaitļi augšā rāda, cik vietas izmantots.
+4. Pieskaries “Pievienot manai ziņai”, uzraksti jautājumu un nosūti to.
+Katrs MI, kas atbild, saņem atzīmētos failus un nevienu citu. Garš fails ir sadalīts daļās, tāpēc atzīmē vajadzīgās. Faili iet līdzi tikai šai vienai ziņai. Nākamajam jautājumam atzīmē tos vēlreiz.
+## Saglabā MI rakstītu kodu
+Zem MI atbildes pieskaries “Projekti: Saglabāt”. Dod tai nosaukumu ar paplašinājumu, piemēram, answer.md vai main.dart. Visa atbilde paliek projektā tieši tāda, kādu MI to uzrakstīja. Pēc tam atzīmē to nākamajā ziņā, un cits MI var to pārbaudīt. Tas darbojas tikai čatā, kas pieder projektam.
+## Salīdzini divas versijas
+Katram ZIP un katrai saglabātai atbildei ir pirkstu nospiedums, ko sauc par SHA-256: burtu un ciparu rinda. Vienāds nospiedums nozīmē, ka nekas nav mainīts. Jauna versija nekad neaizstāj veco. Lietotne neatzīmē atšķirības tavā vietā. Atzīmē veco un jauno daļu vienā ziņā un pajautā MI, kas mainījies.
+## Cik maksā kopīgotie faili
+Ievietot, saglabāt un izvēlēties failus ir bez maksas. Kad tos nosūti, katrs MI, kas atbild, tos lasa ar tavu atslēgu, un tā uzņēmums var prasīt samaksu. Vairāk failu un vairāk MI maksā vairāk, tāpēc atzīmē tikai vajadzīgo. CollabRater nenosaka tēriņu robežu. Apskati savu kontu MI uzņēmumā un iestati robežu tur, ja tas iespējams.
+## Sargā slepenos failus
+Lietotne izlaiž failus, kuros bieži ir noslēpumi, piemēram, .env un atslēgu failus, kā arī failus, kuros atrod noteiktas atslēgas. Visus noslēpumus tā atrast nevar. Pirms sūtīšanas pārbaudi, vai failā nav paroļu, vārdu vai adrešu. Faili paliek aizslēgti šajā ierīcē, līdz nosūti tos MI.
+## Katru izmaiņu apstiprini tu
+Neviens MI nevar mainīt tavus failus. Atbilde ir tikai ieteikums. Izlasi to, ļauj citam MI pārbaudīt un izlem. Ja to gribi, saglabā kā jaunu versiju. Vecā paliek. Lai to lietotu īstajā projektā, pieskaries Kopēt un ieliec to tur.
+## Pajautā MI, kā tas darbojas
+Pajautā jebkuram MI pie galda saviem vārdiem, piemēram: “Kā ievietot ZIP failu?” CollabRater kopā ar jautājumu iedod MI šo palīdzību, un tas paskaidro soli pa solim. Te pie katras tēmas vari pieskarties arī Klausīties, un CollabRater to nolasa skaļi bez MI.
+
 # Plāni un ierobežojumi
 ## Ko dod bezmaksas plāns
 Saņem 10 stundas aktīva laika nedēļā ar savām atslēgām. Laiks tiek skaitīts arī tad, kad tavā labā strādā botu komanda. Izmanto to visu uzreiz vai apmēram 1 stundu un 26 minūtes dienā. Kad tas beidzas, čatošana apstājas līdz pirmdienai. Atlikušās ziņas un laiks ir vienā lodziņā, katrs savā rindā. Abi samazinās, kamēr tos lieto.

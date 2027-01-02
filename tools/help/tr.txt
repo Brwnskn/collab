@@ -455,6 +455,31 @@ Projeler’i aç ve Yeni proje’ye dokun. Bir proje, tek bir işin sohbetlerini
 ## Taşı veya sil
 Bir sohbeti taşımak için yanındaki üç noktaya, sonra Projeye taşı’ya dokun. Bir projeyi silmek dosyalarını kaldırır ama sohbetleri ve belgeleri kalır.
 
+# Ortak proje dosyaları
+## ZIP dosyası getir
+1. Projeler bölümünü aç ve projeni seç.
+2. “Dosya ekle (ZIP)” düğmesine dokun ve ZIP dosyasını seç.
+3. Kaç dosya bulunduğuna ve ne kadar büyük olduklarına bak. Kaydetmek için “Dosya ekle” düğmesine dokun.
+ZIP kendi cihazında okunur. Hiçbir yapay zekâ onu almaz ve içindeki hiçbir şey çalıştırılmaz. Yalnızca metin ve kod gelir. Resimler ve diğer dosyalar dışarıda kalır. ZIP çok büyükse veya okunamıyorsa hiçbir şey kaydedilmez.
+## Dosyaları yapay zekâlarla paylaş
+1. Projeler bölümünde projeni aç ve “Yeni sohbet” düğmesine dokun.
+2. Artı düğmesine, sonra “Dosyalar”, sonra “ZIP: Seç” seçeneğine dokun.
+3. Dosyaları işaretle. Üstteki sayılar ne kadar yer kullanıldığını gösterir.
+4. “Mesajıma ekle” düğmesine dokun, sorunu yaz ve gönder.
+Cevap veren her yapay zekâ yalnızca işaretlediğin dosyaları alır. Uzun bir dosya parçalar hâlinde gelir, bu yüzden gereken parçaları işaretle. Dosyalar yalnızca bu tek mesajla gider. Sonraki soru için yeniden işaretle.
+## Yapay zekânın yazdığı kodu kaydet
+Cevabın altında “Projeler: Kaydet” düğmesine dokun. answer.md veya main.dart gibi uzantılı bir ad ver. Cevabın tamamı yazıldığı gibi projede kalır. Sonra bir sonraki mesajında onu işaretle, başka bir yapay zekâ kontrol edebilir. Bu yalnızca bir projeye ait sohbette çalışır.
+## İki sürümü karşılaştır
+Her ZIP’in ve kaydedilen her cevabın SHA-256 adlı bir parmak izi vardır: bir dizi harf ve rakam. Aynı parmak izi hiçbir şeyin değişmediği anlamına gelir. Yeni sürüm eskisinin yerine asla geçmez. Uygulama farkları senin için işaretlemez. Eski ve yeni parçayı tek mesajda işaretle ve bir yapay zekâya neyin değiştiğini sor.
+## Paylaşılan dosyalar ne kadar tutar
+Dosya getirmek, kaydetmek ve seçmek ücretsizdir. Gönderdiğinde cevap veren her yapay zekâ onları senin anahtarınla okur ve şirketi senden ücret alabilir. Daha çok dosya ve daha çok yapay zekâ daha pahalıdır, bu yüzden yalnızca gerekeni işaretle. CollabRater harcama sınırı koymaz. Yapay zekâ şirketindeki hesabına bak ve mümkünse sınırı orada koy.
+## Gizli dosyaları koru
+Uygulama, .env ve anahtar dosyaları gibi çoğu zaman sır içeren dosyaları ve belirli anahtarlar bulduğu dosyaları dışarıda bırakır. Her sırrı bulamaz. Göndermeden önce dosyada parola, ad veya adres olup olmadığına bak. Dosyalar sen bir yapay zekâya gönderene kadar bu cihazda kilitli kalır.
+## Her değişikliği sen onaylarsın
+Hiçbir yapay zekâ dosyalarını değiştiremez. Cevap yalnızca bir öneridir. Oku, başka bir yapay zekâya kontrol ettir ve karar ver. İstersen yeni sürüm olarak kaydet. Eskisi kalır. Gerçek projende kullanmak için Kopyala düğmesine dokun ve oraya kendin koy.
+## Nasıl yapıldığını yapay zekâya sor
+Masadaki herhangi bir yapay zekâya kendi sözlerinle sor, örneğin: “ZIP dosyasını nasıl getiririm?” CollabRater sorunla birlikte bu yardımı yapay zekâya verir, o da adım adım anlatır. Buradaki her konuda Dinle düğmesine de dokunabilirsin, CollabRater onu yapay zekâ olmadan sesli okur.
+
 # Planlar ve sınırlar
 ## Ücretsiz plan sana ne verir
 Kendi anahtarlarınla haftada 10 saat etkin süren olur. Süre, bir bot ekibi senin için çalışırken de sayılır. Hepsini bir kerede veya günde yaklaşık 1 saat 26 dakika olarak kullan. Bittiğinde sohbet pazartesiye kadar durur. Kalan mesajların ve süren tek bir kutuda, her biri kendi satırındadır. İkisi de kullandıkça azalır.

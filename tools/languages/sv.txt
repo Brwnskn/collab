@@ -745,7 +745,7 @@
 758|Förklara bordet för mig
 759|Hör det igen
 760|Fråga om CollabRater
-761|den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er
+761|den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er;ZIP;projekt
 762|Förnyas den {date}.
 763|Slutar den {date}.
 764|Betalt via: {store}

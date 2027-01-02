@@ -745,7 +745,7 @@
 758|Vysvetli mi stôl
 759|Vypočuť znova
 760|Opýtať sa na CollabRater
-761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI
+761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI;ZIP;projekty
 762|Obnoví sa {date}.
 763|Končí sa {date}.
 764|Zaplatené cez: {store}

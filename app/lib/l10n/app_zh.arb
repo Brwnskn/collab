@@ -737,7 +737,7 @@
   "teachMe": "教我用圆桌",
   "teachAgain": "再听一遍",
   "teachAsk": "询问 CollabRater 的用法",
-  "helpSigns": "这个应用;本应用;应用;按钮;屏幕;菜单;圆桌;麦克风;密钥;共享计划;看门狗;AI",
+  "helpSigns": "这个应用;本应用;应用;按钮;屏幕;菜单;圆桌;麦克风;密钥;共享计划;看门狗;AI;ZIP;ZIP文件;ZIP 文件;项目",
   "renewsOn": "将于 {date} 续订。",
   "endsOn": "将于 {date} 结束。",
   "paidWith": "付款渠道：{store}",

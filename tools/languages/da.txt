@@ -745,7 +745,7 @@
 758|Forklar mig bordet
 759|Hør det igen
 760|Spørg om CollabRater
-761|denne app;appen;knap;skærm;menu;runde bord;bordet;mikrofon;nøgle;fælles plan;vagthund;AI;AI’er;AI'er
+761|denne app;appen;knap;skærm;menu;runde bord;bordet;mikrofon;nøgle;fælles plan;vagthund;AI;AI’er;AI'er;ZIP;projekter
 762|Fornyes den {date}.
 763|Slutter den {date}.
 764|Betalt gennem: {store}

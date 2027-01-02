@@ -737,7 +737,7 @@
   "teachMe": "Erklär mir den Tisch",
   "teachAgain": "Noch einmal hören",
   "teachAsk": "Frag zu CollabRater",
-  "helpSigns": "diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs",
+  "helpSigns": "diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs;ZIP;projekte",
   "renewsOn": "Verlängert sich am {date}.",
   "endsOn": "Endet am {date}.",
   "paidWith": "Bezahlt über: {store}",

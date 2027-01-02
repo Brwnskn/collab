@@ -737,7 +737,7 @@
   "teachMe": "Magyarázd el az asztalt",
   "teachAgain": "Hallgasd meg újra",
   "teachAsk": "Kérdezz a CollabRaterről",
-  "helpSigns": "ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI",
+  "helpSigns": "ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI;ZIP;projektek",
   "renewsOn": "Megújul ekkor: {date}.",
   "endsOn": "Véget ér ekkor: {date}.",
   "paidWith": "Fizetés helye: {store}",
