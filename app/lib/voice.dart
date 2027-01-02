@@ -559,6 +559,12 @@ void _work((SendPort, String, String?) from) {
         ));
       case 'bn':
         bengali = sherpa.OnlineRecognizer(sherpa.OnlineRecognizerConfig(
+          // Bengali's streaming transducer is prone to committing too early
+          // to a syllable. Keep several hypotheses instead of greedy decoding.
+          // Applies equally to bn, bn-BD and bn-IN; no word substitutions,
+          // model downloads or provider calls. Bound the beam for mobile CPUs.
+          decodingMethod: 'modified_beam_search',
+          maxActivePaths: 4,
           model: sherpa.OnlineModelConfig(
             transducer: sherpa.OnlineTransducerModelConfig(
               encoder: '$place/bengali-ear-encoder.onnx',
