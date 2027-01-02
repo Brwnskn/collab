@@ -457,17 +457,17 @@ Chun comhrá a bhogadh, tapáil na trí phonc in aice leis, ansin Bog go tionsca
 # Comhaid chomhroinnte tionscadail
 ## Tabhair comhad ZIP isteach
 1. Oscail Tionscadail agus roghnaigh do thionscadal.
-2. Tapáil “Cuir comhad leis (ZIP)” agus roghnaigh an comhad ZIP.
-3. Féach cé mhéad comhad a fuarthas agus cé chomh mór is atá siad. Tapáil “Cuir comhad leis” chun iad a shábháil.
-Léitear an ZIP ar do ghléas. Ní fhaigheann IS ar bith é, agus ní thosaítear aon rud ann. Ní thagann isteach ach téacs agus cód. Fágtar pictiúir agus comhaid eile amach. Má tá an ZIP rómhór nó mura féidir é a léamh, ní shábháiltear aon rud.
+2. Tapáil “Tabhair comhad ZIP isteach” agus roghnaigh an comhad ZIP.
+3. Féach cé mhéad comhad a fuarthas agus cé chomh mór is atá siad. Tapáil “Sábháil” chun iad a shábháil.
+Léitear an ZIP ar do ghléas. Ní fhaigheann IS ar bith é, agus ní thosaítear aon rud ann. Ní thagann isteach ach téacs agus cód. Fágtar pictiúir agus comhaid eile amach. Má tá an ZIP rómhór nó mura féidir é a léamh, ní shábháiltear aon rud. Chun leagan a bhaint, tapáil an X in aice leis sa tionscadal.
 ## Comhroinn comhaid le do IS
 1. In Tionscadail, oscail do thionscadal agus tapáil “Comhrá nua”.
-2. Tapáil an cnaipe móide, ansin “Comhaid”, ansin “ZIP: Roghnaigh”.
+2. Tapáil an cnaipe móide, ansin “Comhaid”, ansin “Roghnaigh comhaid tionscadail”.
 3. Cuir tic leis na comhaid. Taispeánann na huimhreacha ag an mbarr an spás atá in úsáid.
 4. Tapáil “Cuir le mo theachtaireacht”, scríobh do cheist agus seol í.
-Faigheann gach IS a fhreagraíonn na comhaid ar chuir tú tic leo, agus gan aon cheann eile. Tagann comhad fada ina chodanna, mar sin cuir tic leis na codanna atá uait. Téann na comhaid leis an aon teachtaireacht seo. Don chéad cheist eile, cuir tic leo arís.
+Faigheann gach IS a fhreagraíonn na comhaid ar chuir tú tic leo, agus gan aon cheann eile. Tagann comhad fada ina chodanna, mar sin cuir tic leis na codanna atá uait. Téann na comhaid leis an aon teachtaireacht seo. Don chéad cheist eile, cuir tic leo arís. Braitheann an méid a luíonn isteach ar na IS ag an mbord. Glacann cuid de na cinn shaora i bhfad níos lú.
 ## Sábháil cód a scríobh IS
-Faoi fhreagra an IS, tapáil “Tionscadail: Sábháil”. Tabhair ainm le deireadh air, mar answer.md nó main.dart. Coinnítear an freagra iomlán sa tionscadal díreach mar a scríobhadh é. Ansin cuir tic leis i do chéad teachtaireacht eile, agus is féidir le IS eile é a sheiceáil. Ní oibríonn sé seo ach i gcomhrá a bhaineann le tionscadal.
+Faoi fhreagra an IS, tapáil “Sábháil sa tionscadal”. Tabhair ainm le deireadh air, mar answer.md nó main.dart. Coinnítear an freagra iomlán sa tionscadal díreach mar a scríobhadh é. Ansin cuir tic leis i do chéad teachtaireacht eile, agus is féidir le IS eile é a sheiceáil. Ní oibríonn sé seo ach i gcomhrá a bhaineann le tionscadal.
 ## Cuir dhá leagan i gcomparáid
 Tá méarlorg, SHA-256, ag gach ZIP agus gach freagra sábháilte: sraith litreacha agus uimhreacha. Ciallaíonn an méarlorg céanna nár athraíodh aon rud. Ní thagann leagan nua in áit seanleagain riamh. Ní mharcálann an aip na difríochtaí duit. Cuir tic leis an seanchuid agus leis an gcuid nua in aon teachtaireacht amháin agus fiafraigh de IS cad a d’athraigh.
 ## An costas a bhaineann le comhaid chomhroinnte

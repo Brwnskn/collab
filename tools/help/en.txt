@@ -473,17 +473,17 @@ To move a chat, tap the three dots beside it, then Move to a project. Deleting a
 # Shared project files
 ## Bring in a ZIP file
 1. Open Projects and choose your project.
-2. Tap “Add a file (ZIP)” and pick the ZIP file.
-3. Look at how many files were found and how large they are. Tap “Add a file” to save them.
-The ZIP is read on your device. No AI gets it, and nothing in it is started. Only text and code come in. Pictures and other files are left out. If the ZIP is too large or cannot be read, nothing is saved.
+2. Tap “Bring in a ZIP file” and pick the ZIP file.
+3. Look at how many files were found and how large they are. Tap “Save” to save them.
+The ZIP is read on your device. No AI gets it, and nothing in it is started. Only text and code come in. Pictures and other files are left out. If the ZIP is too large or cannot be read, nothing is saved. To remove a version, tap the X beside it in the project.
 ## Share files with your AIs
 1. In Projects, open your project and tap “New chat”.
-2. Tap the plus button, then “Files”, then “ZIP: Select”.
+2. Tap the plus button, then “Files”, then “Choose project files”.
 3. Tick the files. The numbers at the top show how much room is used.
 4. Tap “Add to my message”, write your question and send it.
-Every AI that answers gets the files you ticked, and no others. A long file comes in parts, so tick the parts you need. The files go with this one message. For the next question, tick them again.
+Every AI that answers gets the files you ticked, and no others. A long file comes in parts, so tick the parts you need. The files go with this one message. For the next question, tick them again. How much fits depends on the AIs at the table. Some free ones take much less.
 ## Save code that an AI wrote
-Under the AI’s answer, tap “Projects: Save”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
+Under the AI’s answer, tap “Save to project”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
 ## Compare two versions
 Each ZIP and each saved answer has a fingerprint, called SHA-256: a row of letters and numbers. The same fingerprint means that nothing was changed. A new version never replaces an old one. The app does not mark the differences for you. Tick the old and the new part in one message and ask an AI what changed.
 ## What shared files cost

@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
-import 'dart:math' show min;
+import 'dart:math' show max, min;
 import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
@@ -1199,86 +1199,136 @@ Future<void> showReport(BuildContext context, Session session) async {
 
 // --- Projects ---
 
-ProjectSnapshot _readProjectZip((String, Uint8List) incoming) =>
-    readProjectZip(incoming.$1, incoming.$2);
+(Attachment, int, int, int) _importZip((String, Uint8List) incoming) {
+  final all = readProjectZip(incoming.$1, incoming.$2);
+  return (packProject(all), all.files.length, all.skipped, all.bytes);
+}
+
+ProjectFiles _openVersion((String, Uint8List) kept) => unpackProject(kept.$1, kept.$2);
 
 Future<void> importProjectZip(BuildContext context, Workspace w, Project project) async {
   final visit = w.visit, t = T.of(context);
-  bool current() => context.mounted && w.ready && !w.busy &&
-      w.visit == visit && w.projects.contains(project);
+  bool current() => context.mounted && w.ready && !w.busy && w.visit == visit && w.projects.contains(project);
   if (!current()) return;
-  final picked = await openFile(acceptedTypeGroups: [
-    XTypeGroup(label: 'ZIP', extensions: ['zip'], mimeTypes: ['application/zip']),
-  ]);
+  // A phone is asked for any file, as everywhere else in the app: an iPhone refuses a list of endings.
+  final picked = await openFile(acceptedTypeGroups: onPhone ? const [] : const [XTypeGroup(label: 'ZIP', extensions: ['zip'])]);
   if (picked == null || !current()) return;
+  String tooBig() => t.projectTooBig(sizeWords(projectZipLimit), sizeWords(projectTextLimit));
   try {
     if (await picked.length() > projectZipLimit) throw const ProjectZipError('size');
-    final bytes = BytesBuilder(copy: false);
-    await for (final chunk in picked.openRead()) {
-      if (!current()) return;
-      if (bytes.length + chunk.length > projectZipLimit) throw const ProjectZipError('size');
-      bytes.add(chunk);
-    }
-    final snapshot = await compute(_readProjectZip, (picked.name, bytes.takeBytes()));
+    final bytes = await picked.readAsBytes();
+    if (bytes.length > projectZipLimit) throw const ProjectZipError('size');
+    final (version, files, skipped, size) = await compute(_importZip, (picked.name.replaceAll(RegExp(r'[\\/:\x00-\x1f\x7f]'), '_'), bytes));
     if (!current()) return;
-    // No import is sent to a provider. Review the counted and skipped entries before saving.
-    if (!await confirm(context,
-        '${t.addFile}: ${snapshot.name}\n'
-        '${t.files}: ${snapshot.included} / ${snapshot.included + snapshot.skipped}\n'
-        '${sizeWords(snapshot.bytes)}\nSHA-256: ${snapshot.digest}',
-        t.addFile) || !current()) return;
-    final saved = await w.addProjectSnapshot(project, snapshot, visit);
+    final found = t.projectFound('$files', sizeWords(size), '$skipped');
+    if (!await confirm(context, '${picked.name}\n\n$found', t.save) || !current()) return;
+    final saved = await w.addProjectVersion(project, version, visit);
     if (current()) tell(context, saved ? t.saved : t.saveFailed);
+  } on ProjectZipError catch (e) {
+    if (current()) tell(context, switch (e.reason) { 'size' => tooBig(), 'empty' => t.projectNothing, _ => t.projectBroken });
   } catch (_) {
-    if (current()) tell(context, '${t.fileDamaged} (ZIP · 32 MiB / 8 MiB / 1 MiB)');
+    if (current()) tell(context, t.projectBroken);
   }
 }
 
-/// Explicit selection only: each checked item is a complete, bounded source
-/// chunk or SHA-256 manifest from a fixed local snapshot.
-Future<List<Attachment>?> chooseProjectSources(BuildContext context, Project project, List<Attachment> draft) {
-  final options = project.files.where((f) => f.projectSource && !draft.any((a) => a.id == f.id)).toList();
-  final selected = <Attachment>{};
-  var query = '';
-  return showDialog<List<Attachment>>(
-    context: context,
-    builder: (context) => StatefulBuilder(builder: (context, build) {
-      final t = T.of(context);
-      final visible = options.where((f) => f.name.toLowerCase().contains(query.toLowerCase())).toList();
-      final used = projectPromptSize([...draft, ...selected]);
-      return AlertDialog(
-        title: Text('${t.projects}: ${t.selectMany}'),
-        content: SizedBox(width: 560, height: 350, child: Column(children: [
-          Text(t.payKeys),
-          Text('$used / $projectPromptLimit'),
-          TextField(onChanged: (value) => build(() => query = value),
-              decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: t.files)),
-          Expanded(child: ListView.builder(
-            itemCount: visible.length,
-            itemBuilder: (context, i) {
-              final file = visible[i];
-              final checked = selected.contains(file);
-              final fits = projectPromptSize([...draft, ...selected, file]) <= projectPromptLimit;
-              return CheckboxListTile(
-                value: checked, title: Text(file.name),
-                subtitle: Text('${file.text?.length ?? 0}'),
-                onChanged: checked || fits ? (value) => build(() {
-                  if (value == true) { selected.add(file); } else { selected.remove(file); }
-                }) : null,
-              );
-            },
-          )),
-        ])),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
-          FilledButton(onPressed: selected.isEmpty ? null : () => Navigator.pop(context, selected.toList()),
-              child: Text(t.useFile)),
-        ],
-      );
-    }),
-  );
+/// The user ticks whole files, or parts of a long one, from any version in the project. Nothing else goes to an AI.
+Future<List<Attachment>?> chooseProjectSources(BuildContext context, Project project, List<Attachment> draft, int room) =>
+    showDialog<List<Attachment>>(context: context, builder: (context) => ProjectPicker(project, draft, room));
+
+class ProjectPicker extends StatefulWidget {
+  const ProjectPicker(this.project, this.draft, this.room, {super.key});
+  final Project project;
+  final List<Attachment> draft;
+  final int room;
+  @override
+  State<ProjectPicker> createState() => _ProjectPickerState();
 }
 
+class _ProjectPickerState extends State<ProjectPicker> {
+  late final List<Attachment> _versions = [...widget.project.files.where((f) => f.projectSource)];
+  late Attachment _at = _versions.last;
+  final _open = <String, Future<List<(ProjectFile, (int, int), int, int)>>>{};
+  final _picked = <String, Attachment>{};
+  String _query = '';
+
+  /// The files of one version, each long one in parts that fit into a message. It is opened once, away from the screen.
+  Future<List<(ProjectFile, (int, int), int, int)>> _rows(Attachment version) => _open[version.id] ??= () async {
+        final all = await Attachment.open([version], () => compute(_openVersion, (version.name, version.bytes)));
+        // The name of a file counts too, and no name is longer than this.
+        final most = max(1000, widget.room - 600);
+        return [
+          for (final f in all.files)
+            for (final (i, part) in partsOf(f.text, most).indexed) (f, part, i + 1, partsOf(f.text, most).length),
+        ];
+      }();
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), used = projectPromptSize([...widget.draft, ..._picked.values]);
+    return AlertDialog(
+      key: const Key('projectPicker'),
+      title: Text(t.projectPick),
+      content: SizedBox(
+        width: 560,
+        height: 460,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Text(t.projectCost, style: soft(context)),
+          const SizedBox(height: 8),
+          Semantics(liveRegion: true, child: Text(t.projectRoom('$used', '${widget.room}'), key: const Key('projectRoom'))),
+          if (_versions.length > 1)
+            DropdownButton<Attachment>(
+              key: const Key('projectVersion'),
+              isExpanded: true,
+              value: _at,
+              items: [for (final v in _versions) DropdownMenuItem(value: v, child: Text(v.name, overflow: TextOverflow.ellipsis))],
+              onChanged: (v) => setState(() { _at = v ?? _at; }),
+            ),
+          TextField(
+            onChanged: (v) => setState(() { _query = v.toLowerCase(); }),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: t.files),
+          ),
+          Expanded(
+            child: FutureBuilder(
+              key: ValueKey(_at.id),
+              future: _rows(_at),
+              builder: (context, got) {
+                if (got.hasError) return Center(child: Text(t.projectBroken));
+                final rows = got.data;
+                if (rows == null) return const Center(child: CircularProgressIndicator());
+                final shown = [for (final r in rows) if (r.$1.path.toLowerCase().contains(_query)) r];
+                return ListView.builder(
+                  itemCount: shown.length,
+                  itemBuilder: (context, i) {
+                    final (file, part, number, of) = shown[i];
+                    final name = '${file.path}${of == 1 ? '' : ' [$number/$of]'}', key = '${_at.id} $name';
+                    final size = part.$2 - part.$1, on = _picked.containsKey(key);
+                    final fits = used + size + _at.name.length + name.length + 41 <= widget.room;
+                    return CheckboxListTile(
+                      dense: true,
+                      value: on,
+                      title: Text(name),
+                      // The same fingerprint in two versions means that the file was not changed.
+                      subtitle: Text('${sizeWords(size)} · SHA-256 ${file.hash.substring(0, 8)}'),
+                      onChanged: on || fits
+                          ? (v) => setState(() {
+                                v == true ? _picked[key] = projectPart(_at.name, file, part, number, of) : _picked.remove(key);
+                              })
+                          : null,
+                    );
+                  },
+                );
+              },
+            ),
+          ),
+        ]),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+        FilledButton(key: const Key('projectUse'), onPressed: _picked.isEmpty ? null : () => Navigator.pop(context, [..._picked.values]), child: Text(t.useFile)),
+      ],
+    );
+  }
+}
 
 /// All projects, or only the one the user tapped in the menu.
 Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc, String? only}) => showPanel(
@@ -1326,12 +1376,24 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           openDoc(d);
                         },
                       ),
-                    if (p.files.any((f) => f.projectSource))
+                    for (final f in p.files.where((f) => f.projectSource))
                       ListTile(
                         dense: true,
                         leading: const Icon(Icons.folder_zip_outlined),
-                        title: Text('ZIP · ${p.files.where((f) => f.projectSource).length}'),
-                        subtitle: Text(t.files),
+                        title: Text(f.name),
+                        subtitle: Text(sizeWords(f.size)),
+                        trailing: IconButton(
+                          key: Key('project-remove-${f.id}'),
+                          tooltip: t.remove,
+                          icon: const Icon(Icons.close),
+                          onPressed: w.busy
+                              ? null
+                              : () async {
+                                  if (!await confirm(context, t.projectRemove, t.remove)) return;
+                                  p.files.remove(f);
+                                  w.changed(now: true);
+                                },
+                        ),
                       ),
                     for (final f in p.files.where((f) => !f.projectSource))
                       ListTile(
@@ -1358,7 +1420,7 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                       TextButton(
                         key: Key('project-zip-${p.id}'),
                         onPressed: w.busy ? null : () => importProjectZip(context, w, p),
-                        child: Text('${t.addFile} (ZIP)'),
+                        child: Text(t.projectZip),
                       ),
                       TextButton(
                         onPressed: () async {

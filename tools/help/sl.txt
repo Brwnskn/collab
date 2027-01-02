@@ -458,17 +458,17 @@ Odpri Projekti in tapni Nov projekt. Projekt vsebuje klepete, dokumente in datot
 # Skupne datoteke projekta
 ## Dodaj datoteko ZIP
 1. Odpri Projekti in izberi svoj projekt.
-2. Tapni »Dodaj datoteko (ZIP)« in izberi datoteko ZIP.
-3. Poglej, koliko datotek je bilo najdenih in kako velike so. Tapni »Dodaj datoteko«, da jih shraniš.
-ZIP se bere v tvoji napravi. Nobena UI ga ne dobi in nič v njem se ne zažene. Noter prideta samo besedilo in koda. Slike in druge datoteke ostanejo zunaj. Če je ZIP prevelik ali ga ni mogoče prebrati, se ne shrani nič.
+2. Tapni »Dodaj datoteko ZIP« in izberi datoteko ZIP.
+3. Poglej, koliko datotek je bilo najdenih in kako velike so. Tapni »Shrani«, da jih shraniš.
+ZIP se bere v tvoji napravi. Nobena UI ga ne dobi in nič v njem se ne zažene. Noter prideta samo besedilo in koda. Slike in druge datoteke ostanejo zunaj. Če je ZIP prevelik ali ga ni mogoče prebrati, se ne shrani nič. Različico odstraniš tako, da v projektu tapneš X ob njej.
 ## Deli datoteke z UI
 1. V razdelku Projekti odpri svoj projekt in tapni »Nov klepet«.
-2. Tapni gumb plus, nato »Datoteke« in nato »ZIP: Izberi«.
+2. Tapni gumb plus, nato »Datoteke« in nato »Izberi datoteke projekta«.
 3. Označi datoteke. Številke zgoraj kažejo, koliko prostora je porabljenega.
 4. Tapni »Dodaj v moje sporočilo«, napiši vprašanje in ga pošlji.
-Vsaka UI, ki odgovarja, dobi označene datoteke in nobene druge. Dolga datoteka pride v delih, zato označi tiste, ki jih potrebuješ. Datoteke gredo samo s tem enim sporočilom. Za naslednje vprašanje jih označi znova.
+Vsaka UI, ki odgovarja, dobi označene datoteke in nobene druge. Dolga datoteka pride v delih, zato označi tiste, ki jih potrebuješ. Datoteke gredo samo s tem enim sporočilom. Za naslednje vprašanje jih označi znova. Koliko gre noter, je odvisno od UI za mizo. Nekatere brezplačne sprejmejo veliko manj.
 ## Shrani kodo, ki jo je napisala UI
-Pod odgovorom UI tapni »Projekti: Shrani«. Daj mu ime s končnico, na primer answer.md ali main.dart. Ves odgovor ostane v projektu natanko tak, kot ga je napisala UI. Nato ga označi v naslednjem sporočilu in druga UI ga lahko preveri. To deluje samo v klepetu, ki spada k projektu.
+Pod odgovorom UI tapni »Shrani v projekt«. Daj mu ime s končnico, na primer answer.md ali main.dart. Ves odgovor ostane v projektu natanko tak, kot ga je napisala UI. Nato ga označi v naslednjem sporočilu in druga UI ga lahko preveri. To deluje samo v klepetu, ki spada k projektu.
 ## Primerjaj dve različici
 Vsak ZIP in vsak shranjeni odgovor ima prstni odtis, imenovan SHA-256: vrsto črk in številk. Enak odtis pomeni, da se ni nič spremenilo. Nova različica nikoli ne zamenja stare. Aplikacija razlik ne označi namesto tebe. V enem sporočilu označi stari in novi del ter vprašaj UI, kaj se je spremenilo.
 ## Koliko stanejo deljene datoteke

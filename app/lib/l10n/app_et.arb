@@ -748,5 +748,16 @@
   "billNotPaid": "Maksmata",
   "billNote": "Maksud, tagasimaksed ja kviitungid on poe enda lehel.",
   "billStore": "Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega.",
-  "payOpen": "Teises seadmes või teises poes on makse juba pooleli. Lõpeta see seal või proovi tunni aja pärast uuesti."
+  "payOpen": "Teises seadmes või teises poes on makse juba pooleli. Lõpeta see seal või proovi tunni aja pärast uuesti.",
+  "projectZip": "ZIP-faili toomine",
+  "projectPick": "Vali projekti failid",
+  "projectSave": "Salvesta projekti",
+  "projectFound": "Leitud faile: {files}, {size}. Välja jäetud: {skipped}.",
+  "projectTooBig": "See ZIP on liiga suur. Kõige rohkem {size}, sellest {text} teksti ja koodi.",
+  "projectBroken": "Seda ZIP-faili ei saanud lugeda. See võib olla rikutud või parooliga lukus.",
+  "projectNothing": "Selles ZIP-failis ei ole teksti ega koodi.",
+  "projectRoom": "Kasutatud ruum: {used} / {most} tähte",
+  "projectName": "Anna laiendiga nimi, näiteks answer.md. Salajase võtmega vastust ei salvestata.",
+  "projectRemove": "Kas eemaldada see versioon projektist? Vestlustesse jääb alles, mis on juba saadetud.",
+  "projectCost": "Iga TI, kes vastab, loeb neid faile sinu võtmega. CollabRater ei sea kulupiiri."
 }

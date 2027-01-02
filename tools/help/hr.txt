@@ -458,17 +458,17 @@ Da premjestiš razgovor, dodirni tri točke pokraj njega, a zatim Premjesti u pr
 # Zajedničke datoteke projekta
 ## Uvezi ZIP datoteku
 1. Otvori Projekti i odaberi svoj projekt.
-2. Dodirni „Dodaj datoteku (ZIP)“ i odaberi ZIP datoteku.
-3. Pogledaj koliko je datoteka pronađeno i koliko su velike. Dodirni „Dodaj datoteku“ da ih spremiš.
-ZIP se čita na tvom uređaju. Nijedan AI ga ne dobiva i ništa u njemu se ne pokreće. Ulaze samo tekst i kod. Slike i druge datoteke ostaju vani. Ako je ZIP prevelik ili se ne može pročitati, ništa se ne sprema.
+2. Dodirni „Uvezi ZIP datoteku“ i odaberi ZIP datoteku.
+3. Pogledaj koliko je datoteka pronađeno i koliko su velike. Dodirni „Spremi“ da ih spremiš.
+ZIP se čita na tvom uređaju. Nijedan AI ga ne dobiva i ništa u njemu se ne pokreće. Ulaze samo tekst i kod. Slike i druge datoteke ostaju vani. Ako je ZIP prevelik ili se ne može pročitati, ništa se ne sprema. Za uklanjanje verzije dodirni X pokraj nje u projektu.
 ## Podijeli datoteke s AI-jima
 1. U odjeljku Projekti otvori svoj projekt i dodirni „Novi razgovor“.
-2. Dodirni gumb plus, zatim „Datoteke“, zatim „ZIP: Odaberi“.
+2. Dodirni gumb plus, zatim „Datoteke“, zatim „Odaberi datoteke projekta“.
 3. Označi datoteke. Brojevi na vrhu pokazuju koliko je mjesta iskorišteno.
 4. Dodirni „Dodaj u moju poruku“, napiši pitanje i pošalji ga.
-Svaki AI koji odgovara dobiva označene datoteke i nijednu drugu. Duga datoteka dolazi u dijelovima, pa označi one koji ti trebaju. Datoteke idu samo s ovom jednom porukom. Za sljedeće pitanje označi ih ponovno.
+Svaki AI koji odgovara dobiva označene datoteke i nijednu drugu. Duga datoteka dolazi u dijelovima, pa označi one koji ti trebaju. Datoteke idu samo s ovom jednom porukom. Za sljedeće pitanje označi ih ponovno. Koliko stane ovisi o AI-jima za stolom. Neki besplatni primaju mnogo manje.
 ## Spremi kod koji je napisao AI
-Ispod odgovora dodirni „Projekti: Spremi“. Daj mu naziv s nastavkom, na primjer answer.md ili main.dart. Cijeli odgovor ostaje u projektu točno onako kako je napisan. Zatim ga označi u sljedećoj poruci i drugi AI može ga provjeriti. To radi samo u razgovoru koji pripada projektu.
+Ispod odgovora dodirni „Spremi u projekt“. Daj mu naziv s nastavkom, na primjer answer.md ili main.dart. Cijeli odgovor ostaje u projektu točno onako kako je napisan. Zatim ga označi u sljedećoj poruci i drugi AI može ga provjeriti. To radi samo u razgovoru koji pripada projektu.
 ## Usporedi dvije verzije
 Svaki ZIP i svaki spremljeni odgovor ima otisak zvan SHA-256: niz slova i brojeva. Isti otisak znači da ništa nije promijenjeno. Nova verzija nikad ne zamjenjuje staru. Aplikacija ne označava razlike umjesto tebe. Označi stari i novi dio u jednoj poruci i pitaj AI što se promijenilo.
 ## Koliko stoje podijeljene datoteke

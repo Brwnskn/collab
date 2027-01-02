@@ -458,17 +458,17 @@ Csevegés áthelyezéséhez koppints mellette a három pontra, majd az Áthelyez
 # Közös projektfájlok
 ## ZIP fájl behozása
 1. Nyisd meg ezt: Projektek, és válaszd ki a projektedet.
-2. Koppints erre: „Fájl hozzáadása (ZIP)”, és válaszd ki a ZIP fájlt.
-3. Nézd meg, hány fájlt talált, és mekkorák. A mentéshez koppints erre: „Fájl hozzáadása”.
-A ZIP a te eszközödön nyílik meg. Egyetlen MI sem kapja meg, és semmi sem indul el belőle. Csak szöveg és kód jön be. A képek és más fájlok kimaradnak. Ha a ZIP túl nagy vagy nem olvasható, semmi sem mentődik.
+2. Koppints erre: „ZIP fájl behozása”, és válaszd ki a ZIP fájlt.
+3. Nézd meg, hány fájlt talált, és mekkorák. A mentéshez koppints erre: „Mentés”.
+A ZIP a te eszközödön nyílik meg. Egyetlen MI sem kapja meg, és semmi sem indul el belőle. Csak szöveg és kód jön be. A képek és más fájlok kimaradnak. Ha a ZIP túl nagy vagy nem olvasható, semmi sem mentődik. Egy változat eltávolításához koppints a mellette lévő X-re a projektben.
 ## Fájlok megosztása az MI-kkel
 1. Itt: Projektek, nyisd meg a projektedet, és koppints erre: „Új csevegés”.
-2. Koppints a plusz gombra, majd erre: „Fájlok”, majd erre: „ZIP: Kijelölés”.
+2. Koppints a plusz gombra, majd erre: „Fájlok”, majd erre: „Projektfájlok kiválasztása”.
 3. Jelöld be a fájlokat. A felső számok mutatják, mennyi hely van felhasználva.
 4. Koppints erre: „Hozzáadás az üzenetemhez”, írd meg a kérdésed, és küldd el.
-Minden válaszoló MI a bejelölt fájlokat kapja meg, és semmi mást. A hosszú fájl részekben jön, ezért jelöld be a szükséges részeket. A fájlok csak ezzel az egy üzenettel mennek. A következő kérdéshez jelöld be őket újra.
+Minden válaszoló MI a bejelölt fájlokat kapja meg, és semmi mást. A hosszú fájl részekben jön, ezért jelöld be a szükséges részeket. A fájlok csak ezzel az egy üzenettel mennek. A következő kérdéshez jelöld be őket újra. Hogy mennyi fér bele, az asztalnál ülő MI-ktől függ. Egyes ingyenesek sokkal kevesebbet fogadnak.
 ## MI által írt kód mentése
-Az MI válasza alatt koppints erre: „Projektek: Mentés”. Adj neki kiterjesztéses nevet, például answer.md vagy main.dart. A teljes válasz pontosan úgy marad a projektben, ahogy az MI írta. Ezután jelöld be a következő üzenetedben, és egy másik MI ellenőrizheti. Ez csak olyan csevegésben működik, amely egy projekthez tartozik.
+Az MI válasza alatt koppints erre: „Mentés a projektbe”. Adj neki kiterjesztéses nevet, például answer.md vagy main.dart. A teljes válasz pontosan úgy marad a projektben, ahogy az MI írta. Ezután jelöld be a következő üzenetedben, és egy másik MI ellenőrizheti. Ez csak olyan csevegésben működik, amely egy projekthez tartozik.
 ## Két változat összehasonlítása
 Minden ZIP fájlnak és mentett válasznak van egy ujjlenyomata, a SHA-256: betűk és számok sora. Az azonos ujjlenyomat azt jelenti, hogy semmi sem változott. Az új változat soha nem írja felül a régit. Az alkalmazás nem jelöli meg helyetted a különbségeket. Jelöld be a régi és az új részt egy üzenetben, és kérdezz meg egy MI-t, mi változott.
 ## Mennyibe kerülnek a megosztott fájlok

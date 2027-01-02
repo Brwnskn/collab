@@ -458,17 +458,17 @@ Aby przenieść czat, dotknij trzech kropek obok niego, a potem Przenieś do pro
 # Wspólne pliki projektu
 ## Dodaj plik ZIP
 1. Otwórz Projekty i wybierz swój projekt.
-2. Stuknij „Dodaj plik (ZIP)” i wybierz plik ZIP.
-3. Zobacz, ile plików znaleziono i jak są duże. Stuknij „Dodaj plik”, aby je zapisać.
-ZIP jest czytany na twoim urządzeniu. Żadna AI go nie dostaje i nic w nim nie jest uruchamiane. Wchodzą tylko tekst i kod. Obrazy i inne pliki zostają na zewnątrz. Jeśli ZIP jest za duży albo nie da się go odczytać, nic nie zostanie zapisane.
+2. Stuknij „Dodaj plik ZIP” i wybierz plik ZIP.
+3. Zobacz, ile plików znaleziono i jak są duże. Stuknij „Zapisz”, aby je zapisać.
+ZIP jest czytany na twoim urządzeniu. Żadna AI go nie dostaje i nic w nim nie jest uruchamiane. Wchodzą tylko tekst i kod. Obrazy i inne pliki zostają na zewnątrz. Jeśli ZIP jest za duży albo nie da się go odczytać, nic nie zostanie zapisane. Aby usunąć wersję, stuknij X obok niej w projekcie.
 ## Udostępnij pliki AI
 1. W części Projekty otwórz swój projekt i stuknij „Nowy czat”.
-2. Stuknij przycisk plus, potem „Pliki”, potem „ZIP: Wybierz”.
+2. Stuknij przycisk plus, potem „Pliki”, potem „Wybierz pliki projektu”.
 3. Zaznacz pliki. Liczby u góry pokazują, ile miejsca zajęto.
 4. Stuknij „Dodaj do mojej wiadomości”, napisz pytanie i wyślij je.
-Każda AI, która odpowiada, dostaje zaznaczone pliki i żadnych innych. Długi plik jest podzielony na części, więc zaznacz te, których potrzebujesz. Pliki idą tylko z tą jedną wiadomością. Do następnego pytania zaznacz je ponownie.
+Każda AI, która odpowiada, dostaje zaznaczone pliki i żadnych innych. Długi plik jest podzielony na części, więc zaznacz te, których potrzebujesz. Pliki idą tylko z tą jedną wiadomością. Do następnego pytania zaznacz je ponownie. To, ile się zmieści, zależy od AI przy stole. Niektóre darmowe przyjmują znacznie mniej.
 ## Zapisz kod napisany przez AI
-Pod odpowiedzią AI stuknij „Projekty: Zapisz”. Nadaj nazwę z rozszerzeniem, na przykład answer.md lub main.dart. Cała odpowiedź zostaje w projekcie dokładnie tak, jak ją napisano. Potem zaznacz ją w następnej wiadomości, a inna AI może ją sprawdzić. Działa to tylko w czacie, który należy do projektu.
+Pod odpowiedzią AI stuknij „Zapisz w projekcie”. Nadaj nazwę z rozszerzeniem, na przykład answer.md lub main.dart. Cała odpowiedź zostaje w projekcie dokładnie tak, jak ją napisano. Potem zaznacz ją w następnej wiadomości, a inna AI może ją sprawdzić. Działa to tylko w czacie, który należy do projektu.
 ## Porównaj dwie wersje
 Każdy ZIP i każda zapisana odpowiedź ma odcisk palca, zwany SHA-256: ciąg liter i cyfr. Ten sam odcisk oznacza, że nic się nie zmieniło. Nowa wersja nigdy nie zastępuje starej. Aplikacja nie zaznacza różnic za ciebie. Zaznacz starą i nową część w jednej wiadomości i zapytaj AI, co się zmieniło.
 ## Ile kosztują udostępnione pliki

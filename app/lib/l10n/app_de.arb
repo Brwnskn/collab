@@ -748,5 +748,16 @@
   "billNotPaid": "Nicht bezahlt",
   "billNote": "Steuer, Erstattungen und Belege findest du auf der Seite des Stores.",
   "billStore": "Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.",
-  "payOpen": "Auf einem anderen Gerät oder in einem anderen Store ist schon eine Zahlung offen. Schließe sie dort ab oder versuche es in einer Stunde noch einmal."
+  "payOpen": "Auf einem anderen Gerät oder in einem anderen Store ist schon eine Zahlung offen. Schließe sie dort ab oder versuche es in einer Stunde noch einmal.",
+  "projectZip": "Eine ZIP-Datei hereinholen",
+  "projectPick": "Projektdateien wählen",
+  "projectSave": "Im Projekt speichern",
+  "projectFound": "{files} Dateien gefunden, {size}. Weggelassen: {skipped}.",
+  "projectTooBig": "Diese ZIP-Datei ist zu groß. Erlaubt sind {size}, davon {text} Text und Code.",
+  "projectBroken": "Diese ZIP-Datei ließ sich nicht lesen. Vielleicht ist sie beschädigt oder mit einem Passwort gesperrt.",
+  "projectNothing": "In dieser ZIP-Datei wurde kein Text und kein Code gefunden.",
+  "projectRoom": "Belegt: {used} von {most} Buchstaben",
+  "projectName": "Gib ihr einen Namen mit Endung, zum Beispiel answer.md. Eine Antwort mit einem geheimen Schlüssel wird nicht gespeichert.",
+  "projectRemove": "Diese Fassung aus dem Projekt entfernen? In den Chats bleibt, was du schon gesendet hast.",
+  "projectCost": "Jede KI, die antwortet, liest diese Dateien mit deinem eigenen Schlüssel. CollabRater setzt keine Ausgabengrenze."
 }

@@ -748,5 +748,16 @@
   "billNotPaid": "Nie zapłacono",
   "billNote": "Podatek, zwroty i rachunki są na stronie samego sklepu.",
   "billStore": "Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.",
-  "payOpen": "Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę."
+  "payOpen": "Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę.",
+  "projectZip": "Dodaj plik ZIP",
+  "projectPick": "Wybierz pliki projektu",
+  "projectSave": "Zapisz w projekcie",
+  "projectFound": "Znaleziono plików: {files}, {size}. Pominięto: {skipped}.",
+  "projectTooBig": "Ten ZIP jest za duży. Najwyżej {size}, w tym {text} tekstu i kodu.",
+  "projectBroken": "Nie udało się odczytać tego pliku ZIP. Może jest uszkodzony albo zablokowany hasłem.",
+  "projectNothing": "W tym pliku ZIP nie ma tekstu ani kodu.",
+  "projectRoom": "Zajęte miejsce: {used} z {most} liter",
+  "projectName": "Nadaj nazwę z rozszerzeniem, na przykład answer.md. Odpowiedź z tajnym kluczem nie zostanie zapisana.",
+  "projectRemove": "Usunąć tę wersję z projektu? W czatach zostaje to, co już wysłano.",
+  "projectCost": "Każda AI, która odpowiada, czyta te pliki twoim kluczem. CollabRater nie ustawia limitu wydatków."
 }

@@ -748,5 +748,16 @@
   "billNotPaid": "No pagado",
   "billNote": "Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.",
   "billStore": "Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.",
-  "payOpen": "Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora."
+  "payOpen": "Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora.",
+  "projectZip": "Traer un archivo ZIP",
+  "projectPick": "Elegir archivos del proyecto",
+  "projectSave": "Guardar en el proyecto",
+  "projectFound": "{files} archivos encontrados, {size}. Omitidos: {skipped}.",
+  "projectTooBig": "Este ZIP es demasiado grande. El máximo es {size}, con {text} de texto y código.",
+  "projectBroken": "No se pudo leer este ZIP. Puede estar dañado o bloqueado con contraseña.",
+  "projectNothing": "No se encontró texto ni código en este ZIP.",
+  "projectRoom": "Espacio usado: {used} de {most} letras",
+  "projectName": "Ponle un nombre con extensión, como answer.md. Una respuesta con una clave secreta no se guarda.",
+  "projectRemove": "¿Quitar esta versión del proyecto? Los chats conservan lo que ya enviaste.",
+  "projectCost": "Cada IA que responde lee estos archivos con tu propia clave. CollabRater no pone un límite de gasto."
 }

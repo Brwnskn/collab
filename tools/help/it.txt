@@ -458,17 +458,17 @@ Per spostare una chat, tocca i tre puntini accanto e poi Sposta in un progetto. 
 # File condivisi del progetto
 ## Importare un file ZIP
 1. Apri Progetti e scegli il tuo progetto.
-2. Tocca “Aggiungi un file (ZIP)” e scegli il file ZIP.
-3. Guarda quanti file sono stati trovati e quanto sono grandi. Tocca “Aggiungi un file” per salvarli.
-Lo ZIP viene letto sul tuo dispositivo. Nessuna IA lo riceve e niente al suo interno viene avviato. Entrano solo testo e codice. Immagini e altri file restano fuori. Se lo ZIP è troppo grande o non si può leggere, non viene salvato niente.
+2. Tocca “Importare un file ZIP” e scegli il file ZIP.
+3. Guarda quanti file sono stati trovati e quanto sono grandi. Tocca “Salva” per salvarli.
+Lo ZIP viene letto sul tuo dispositivo. Nessuna IA lo riceve e niente al suo interno viene avviato. Entrano solo testo e codice. Immagini e altri file restano fuori. Se lo ZIP è troppo grande o non si può leggere, non viene salvato niente. Per togliere una versione, tocca la X accanto nel progetto.
 ## Condividere file con le tue IA
 1. In Progetti apri il tuo progetto e tocca “Nuova chat”.
-2. Tocca il pulsante più, poi “File”, poi “ZIP: Seleziona”.
+2. Tocca il pulsante più, poi “File”, poi “Scegli i file del progetto”.
 3. Spunta i file. I numeri in alto mostrano quanto spazio è usato.
 4. Tocca “Aggiungi al mio messaggio”, scrivi la domanda e inviala.
-Ogni IA che risponde riceve i file spuntati e nessun altro. Un file lungo arriva in parti, quindi spunta quelle che ti servono. I file vanno solo con questo messaggio. Per la prossima domanda, spuntali di nuovo.
+Ogni IA che risponde riceve i file spuntati e nessun altro. Un file lungo arriva in parti, quindi spunta quelle che ti servono. I file vanno solo con questo messaggio. Per la prossima domanda, spuntali di nuovo. Quanto ci sta dipende dalle IA alla tavola. Alcune gratuite accettano molto meno.
 ## Salvare il codice scritto da un’IA
-Sotto la risposta dell’IA tocca “Progetti: Salva”. Dalle un nome con un’estensione, come answer.md o main.dart. Tutta la risposta resta nel progetto, esattamente come l’ha scritta l’IA. Poi spuntala nel prossimo messaggio e un’altra IA potrà controllarla. Funziona solo in una chat che appartiene a un progetto.
+Sotto la risposta dell’IA tocca “Salva nel progetto”. Dalle un nome con un’estensione, come answer.md o main.dart. Tutta la risposta resta nel progetto, esattamente come l’ha scritta l’IA. Poi spuntala nel prossimo messaggio e un’altra IA potrà controllarla. Funziona solo in una chat che appartiene a un progetto.
 ## Confrontare due versioni
 Ogni ZIP e ogni risposta salvata ha un’impronta, chiamata SHA-256: una fila di lettere e numeri. La stessa impronta vuol dire che niente è cambiato. Una versione nuova non sostituisce mai quella vecchia. L’app non segna le differenze per te. Spunta la parte vecchia e quella nuova in un solo messaggio e chiedi a un’IA che cosa è cambiato.
 ## Quanto costano i file condivisi

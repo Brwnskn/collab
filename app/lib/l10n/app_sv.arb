@@ -748,5 +748,16 @@
   "billNotPaid": "Inte betald",
   "billNote": "Skatt, återbetalningar och kvitton finns på butikens egen sida.",
   "billStore": "Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.",
-  "payOpen": "En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme."
+  "payOpen": "En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme.",
+  "projectZip": "Hämta in en ZIP-fil",
+  "projectPick": "Välj projektfiler",
+  "projectSave": "Spara i projektet",
+  "projectFound": "{files} filer hittades, {size}. Utelämnade: {skipped}.",
+  "projectTooBig": "ZIP-filen är för stor. Högst {size}, varav {text} text och kod.",
+  "projectBroken": "ZIP-filen gick inte att läsa. Den kan vara skadad eller låst med lösenord.",
+  "projectNothing": "Ingen text eller kod hittades i ZIP-filen.",
+  "projectRoom": "Använt utrymme: {used} av {most} bokstäver",
+  "projectName": "Ge det ett namn med en filändelse, till exempel answer.md. Ett svar med en hemlig nyckel sparas inte.",
+  "projectRemove": "Ta bort den här versionen från projektet? Chattarna behåller det du redan har skickat.",
+  "projectCost": "Varje AI som svarar läser filerna med din egen nyckel. CollabRater sätter ingen gräns för utgifterna."
 }

@@ -753,6 +753,17 @@
 770|Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.
 771|Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.
 772|Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene.
+773|ZIP dosyası getir
+774|Proje dosyalarını seç
+775|Projeye kaydet
+776|{files} dosya bulundu, {size}. Dışarıda kalan: {skipped}.
+777|Bu ZIP çok büyük. En fazla {size}, içinde {text} metin ve kod olabilir.
+778|Bu ZIP okunamadı. Bozuk veya parolayla kilitli olabilir.
+779|Bu ZIP içinde metin veya kod bulunamadı.
+780|Kullanılan yer: {most} harften {used}
+781|answer.md gibi uzantılı bir ad ver. İçinde gizli anahtar olan cevap kaydedilmez.
+782|Bu sürüm projeden kaldırılsın mı? Daha önce gönderdiklerin sohbetlerde kalır.
+783|Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

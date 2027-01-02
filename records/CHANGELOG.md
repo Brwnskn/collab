@@ -2,7 +2,7 @@
 The full list is the git history of the branch next-build.
 
 ## Jan 1, 2027, night. Branch shared-workspace, a draft that is in no other version
-- Shared project workspace: ChatGPT's draft, unchanged. Not compiled.
+- Shared project workspace: ChatGPT's draft, with seven corrections by Claude. Each version is one locked file of its own, so the chats don't get larger. 64 MB of ZIP, 32 MB of text, 8 MB for one file; a larger file is left out and the rest comes in. Whole files go to the AIs, up to what the AI that takes the least can read. A version can be removed. On a phone any file can be picked, because an iPhone refuses a list of endings. Each refusal says why. The buttons have words of their own in 33 languages. Not compiled, NOT run.
 - Help for it: the section Shared project files with eight topics in 33 languages, each with Listen. An AI at the table gets it when somebody asks about ZIP or project files. It describes the draft as it is: the app marks no differences between versions, and sets no spending limit. NOT run yet.
 
 ## Jan 1, 2027. Branch help-teaches, from regions at 744da3b

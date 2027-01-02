@@ -458,17 +458,17 @@ Ak chceš presunúť čet, ťukni na tri bodky vedľa neho a potom na Presunúť
 # Spoločné súbory projektu
 ## Pridať súbor ZIP
 1. Otvor Projekty a vyber svoj projekt.
-2. Ťukni na „Pridať súbor (ZIP)“ a vyber súbor ZIP.
-3. Pozri sa, koľko súborov sa našlo a aké sú veľké. Ťuknutím na „Pridať súbor“ ich uložíš.
-ZIP sa číta na tvojom zariadení. Žiadna AI ho nedostane a nič v ňom sa nespustí. Dnu ide len text a kód. Obrázky a iné súbory zostanú vonku. Ak je ZIP príliš veľký alebo sa nedá prečítať, neuloží sa nič.
+2. Ťukni na „Pridať súbor ZIP“ a vyber súbor ZIP.
+3. Pozri sa, koľko súborov sa našlo a aké sú veľké. Ťuknutím na „Uložiť“ ich uložíš.
+ZIP sa číta na tvojom zariadení. Žiadna AI ho nedostane a nič v ňom sa nespustí. Dnu ide len text a kód. Obrázky a iné súbory zostanú vonku. Ak je ZIP príliš veľký alebo sa nedá prečítať, neuloží sa nič. Verziu odstrániš ťuknutím na X vedľa nej v projekte.
 ## Zdieľať súbory s AI
 1. V časti Projekty otvor svoj projekt a ťukni na „Nový čet“.
-2. Ťukni na tlačidlo plus, potom na „Súbory“ a potom na „ZIP: Vybrať“.
+2. Ťukni na tlačidlo plus, potom na „Súbory“ a potom na „Vybrať súbory projektu“.
 3. Zaškrtni súbory. Čísla hore ukazujú, koľko miesta je využité.
 4. Ťukni na „Pridať do mojej správy“, napíš otázku a odošli ju.
-Každá AI, ktorá odpovedá, dostane zaškrtnuté súbory a žiadne iné. Dlhý súbor je rozdelený na časti, tak zaškrtni tie, ktoré potrebuješ. Súbory idú len s touto jednou správou. Pri ďalšej otázke ich zaškrtni znova.
+Každá AI, ktorá odpovedá, dostane zaškrtnuté súbory a žiadne iné. Dlhý súbor je rozdelený na časti, tak zaškrtni tie, ktoré potrebuješ. Súbory idú len s touto jednou správou. Pri ďalšej otázke ich zaškrtni znova. Koľko sa zmestí, závisí od AI pri stole. Niektoré bezplatné zvládnu oveľa menej.
 ## Uložiť kód, ktorý napísala AI
-Pod odpoveďou AI ťukni na „Projekty: Uložiť“. Daj jej názov s príponou, napríklad answer.md alebo main.dart. Celá odpoveď zostane v projekte presne tak, ako ju AI napísala. Potom ju zaškrtni v ďalšej správe a iná AI ju môže skontrolovať. Funguje to len v čete, ktorý patrí k projektu.
+Pod odpoveďou AI ťukni na „Uložiť do projektu“. Daj jej názov s príponou, napríklad answer.md alebo main.dart. Celá odpoveď zostane v projekte presne tak, ako ju AI napísala. Potom ju zaškrtni v ďalšej správe a iná AI ju môže skontrolovať. Funguje to len v čete, ktorý patrí k projektu.
 ## Porovnať dve verzie
 Každý ZIP a každá uložená odpoveď má odtlačok nazývaný SHA-256: rad písmen a číslic. Rovnaký odtlačok znamená, že sa nič nezmenilo. Nová verzia nikdy nenahradí starú. Aplikácia rozdiely sama neoznačí. Zaškrtni starú a novú časť v jednej správe a opýtaj sa AI, čo sa zmenilo.
 ## Koľko stoja zdieľané súbory

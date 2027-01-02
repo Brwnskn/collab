@@ -458,17 +458,17 @@ Wil je een chat verplaatsen, tik dan op de drie puntjes ernaast en daarna op Naa
 # Gedeelde projectbestanden
 ## Een ZIP-bestand binnenhalen
 1. Open Projecten en kies je project.
-2. Tik op ‘Bestand toevoegen (ZIP)’ en kies het ZIP-bestand.
-3. Kijk hoeveel bestanden er zijn gevonden en hoe groot ze zijn. Tik op ‘Bestand toevoegen’ om ze op te slaan.
-De ZIP wordt op je apparaat gelezen. Geen enkele AI krijgt hem en niets erin wordt gestart. Alleen tekst en code komen binnen. Afbeeldingen en andere bestanden blijven buiten. Is de ZIP te groot of niet leesbaar, dan wordt er niets opgeslagen.
+2. Tik op ‘Een ZIP-bestand binnenhalen’ en kies het ZIP-bestand.
+3. Kijk hoeveel bestanden er zijn gevonden en hoe groot ze zijn. Tik op ‘Opslaan’ om ze op te slaan.
+De ZIP wordt op je apparaat gelezen. Geen enkele AI krijgt hem en niets erin wordt gestart. Alleen tekst en code komen binnen. Afbeeldingen en andere bestanden blijven buiten. Is de ZIP te groot of niet leesbaar, dan wordt er niets opgeslagen. Tik in het project op de X naast een versie om die te verwijderen.
 ## Bestanden delen met je AI’s
 1. Open bij Projecten je project en tik op ‘Nieuwe chat’.
-2. Tik op de plusknop, dan op ‘Bestanden’ en dan op ‘ZIP: Selecteren’.
+2. Tik op de plusknop, dan op ‘Bestanden’ en dan op ‘Projectbestanden kiezen’.
 3. Vink de bestanden aan. De getallen bovenaan laten zien hoeveel ruimte is gebruikt.
 4. Tik op ‘Aan mijn bericht toevoegen’, schrijf je vraag en verstuur die.
-Elke AI die antwoordt krijgt de aangevinkte bestanden en geen andere. Een lang bestand komt in delen, dus vink de delen aan die je nodig hebt. De bestanden gaan alleen met dit ene bericht mee. Vink ze voor de volgende vraag opnieuw aan.
+Elke AI die antwoordt krijgt de aangevinkte bestanden en geen andere. Een lang bestand komt in delen, dus vink de delen aan die je nodig hebt. De bestanden gaan alleen met dit ene bericht mee. Vink ze voor de volgende vraag opnieuw aan. Hoeveel erin past hangt af van de AI’s aan de tafel. Sommige gratis AI’s nemen veel minder.
 ## Code opslaan die een AI schreef
-Tik onder het antwoord van de AI op ‘Projecten: Opslaan’. Geef het een naam met een extensie, zoals answer.md of main.dart. Het hele antwoord blijft in het project, precies zoals de AI het schreef. Vink het daarna aan in je volgende bericht, dan kan een andere AI het controleren. Dit werkt alleen in een chat die bij een project hoort.
+Tik onder het antwoord van de AI op ‘Opslaan in project’. Geef het een naam met een extensie, zoals answer.md of main.dart. Het hele antwoord blijft in het project, precies zoals de AI het schreef. Vink het daarna aan in je volgende bericht, dan kan een andere AI het controleren. Dit werkt alleen in een chat die bij een project hoort.
 ## Twee versies vergelijken
 Elke ZIP en elk opgeslagen antwoord heeft een vingerafdruk, SHA-256 genoemd: een rij letters en cijfers. Dezelfde vingerafdruk betekent dat er niets is veranderd. Een nieuwe versie vervangt nooit een oude. De app markeert de verschillen niet voor je. Vink het oude en het nieuwe deel in één bericht aan en vraag een AI wat er is veranderd.
 ## Wat gedeelde bestanden kosten

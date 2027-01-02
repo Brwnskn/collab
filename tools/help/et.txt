@@ -458,17 +458,17 @@ Vestluse üleviimiseks puuduta selle kõrval kolme punkti ja seejärel Vii proje
 # Projekti ühised failid
 ## ZIP-faili toomine
 1. Ava Projektid ja vali oma projekt.
-2. Puuduta „Lisa fail (ZIP)“ ja vali ZIP-fail.
-3. Vaata, mitu faili leiti ja kui suured need on. Salvestamiseks puuduta „Lisa fail“.
-ZIP-faili loetakse sinu seadmes. Ükski TI seda ei saa ja midagi selles ei käivitata. Sisse tulevad ainult tekst ja kood. Pildid ja muud failid jäävad välja. Kui ZIP on liiga suur või loetamatu, ei salvestata midagi.
+2. Puuduta „ZIP-faili toomine“ ja vali ZIP-fail.
+3. Vaata, mitu faili leiti ja kui suured need on. Salvestamiseks puuduta „Salvesta“.
+ZIP-faili loetakse sinu seadmes. Ükski TI seda ei saa ja midagi selles ei käivitata. Sisse tulevad ainult tekst ja kood. Pildid ja muud failid jäävad välja. Kui ZIP on liiga suur või loetamatu, ei salvestata midagi. Versiooni eemaldamiseks puuduta projektis selle kõrval olevat X-i.
 ## Failide jagamine TI-dega
 1. Ava jaotises Projektid oma projekt ja puuduta „Uus vestlus“.
-2. Puuduta plussnuppu, siis „Failid“ ja siis „ZIP: Vali“.
+2. Puuduta plussnuppu, siis „Failid“ ja siis „Vali projekti failid“.
 3. Märgi failid. Arvud üleval näitavad, kui palju ruumi on kasutatud.
 4. Puuduta „Lisa minu sõnumile“, kirjuta küsimus ja saada see.
-Iga TI, kes vastab, saab märgitud failid ja mitte ühtegi muud. Pikk fail tuleb osadena, nii et märgi vajalikud osad. Failid lähevad kaasa ainult selle ühe sõnumiga. Järgmise küsimuse jaoks märgi need uuesti.
+Iga TI, kes vastab, saab märgitud failid ja mitte ühtegi muud. Pikk fail tuleb osadena, nii et märgi vajalikud osad. Failid lähevad kaasa ainult selle ühe sõnumiga. Järgmise küsimuse jaoks märgi need uuesti. Kui palju mahub, sõltub laua ääres olevatest TI-dest. Mõni tasuta TI võtab palju vähem.
 ## TI kirjutatud koodi salvestamine
-Puuduta TI vastuse all „Projektid: Salvesta“. Anna sellele laiendiga nimi, näiteks answer.md või main.dart. Kogu vastus jääb projekti täpselt nii, nagu TI selle kirjutas. Seejärel märgi see järgmises sõnumis ja teine TI saab seda kontrollida. See töötab ainult projekti kuuluvas vestluses.
+Puuduta TI vastuse all „Salvesta projekti“. Anna sellele laiendiga nimi, näiteks answer.md või main.dart. Kogu vastus jääb projekti täpselt nii, nagu TI selle kirjutas. Seejärel märgi see järgmises sõnumis ja teine TI saab seda kontrollida. See töötab ainult projekti kuuluvas vestluses.
 ## Kahe versiooni võrdlemine
 Igal ZIP-failil ja salvestatud vastusel on sõrmejälg nimega SHA-256: rida tähti ja numbreid. Sama sõrmejälg tähendab, et midagi ei ole muudetud. Uus versioon ei asenda kunagi vana. Rakendus ei märgi erinevusi sinu eest. Märgi vana ja uus osa samas sõnumis ja küsi TI-lt, mis muutus.
 ## Mida jagatud failid maksavad

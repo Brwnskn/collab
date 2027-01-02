@@ -781,33 +781,28 @@ class Workspace extends ChangeNotifier {
     }.length;
   }
 
+  /// How many letters of project files fit into one message. The AI that takes the least decides, and half is left for the conversation.
+  int projectRoom(Chat chat, {String? only}) =>
+      [for (final ai in only == null ? [for (final s in chat.seats) s.ai] : [only]) _roomOf(ai)].fold(200000, min) ~/ 2;
+
   /// A draft may not bring a project file into another account or project.
   bool projectSourcesAllowed(Chat chat, Iterable<Attachment> files) {
     final sources = files.where((f) => f.projectSource).toList();
     if (sources.isEmpty) return true;
     if (!ready || _moving || _gone || _closed || !identical(current, chat)) return false;
     final project = projects.where((p) => p.id == chat.project).firstOrNull;
-    return project != null && sources.every(project.files.contains);
+    return project != null && sources.every((f) => f.text != null && project.files.any((v) => v.projectSource && f.name.startsWith('${v.name}/')));
   }
 
-  /// Commit a complete local import to this account and project. Old versions
-  /// never get overwritten. This does not call an AI or upload the archive.
-  Future<bool> addProjectSnapshot(Project project, ProjectSnapshot snapshot, int during) async {
-    if (_gone || _moving || _closed || !ready || busy || during != visit ||
-        !projects.contains(project)) return false;
-    final existing = project.files.where((f) => f.projectSource).toList();
-    final names = existing.map((f) => f.name).toSet();
-    final added = snapshot.files.where((f) => !names.contains(f.name)).toList();
-    // Same archive and name: no extra storage. Never partially merge a version.
-    if (added.isEmpty) return true;
-    if (added.length != snapshot.files.length || existing.length + added.length > 3000 ||
-        [...existing, ...added].fold<int>(0, (sum, f) => sum + (f.text?.length ?? 0)) > 12 * 1024 * 1024) {
-      return false;
-    }
-    project.files.addAll(added);
+  /// Keeps a ZIP or an answer in this person's project. An older version is never replaced. No AI is asked.
+  Future<bool> addProjectVersion(Project project, Attachment version, int during) async {
+    if (_gone || _moving || _closed || !ready || busy || during != visit || !projects.contains(project)) return false;
+    // The same contents under the same name are there already.
+    if (project.files.any((f) => f.projectSource && f.name == version.name)) return true;
+    project.files.add(version);
     final saved = await save();
     if (_gone || visit != during || !projects.contains(project)) return false;
-    if (!saved) project.files.removeWhere(added.contains);
+    if (!saved) project.files.remove(version);
     notifyListeners();
     return saved;
   }
@@ -1566,7 +1561,7 @@ class Workspace extends ChangeNotifier {
   Future<bool> send(String text, {String? to, List<Attachment> files = const [], String way = ''}) async {
     final c = current;
     final words = text.trim();
-    if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectPromptLimit || !projectSourcesAllowed(c, files)) return false;
+    if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: to) || !projectSourcesAllowed(c, files)) return false;
     _fixTeam(c);
     blockedBy = null;
     final artist = way == 'picture' ? drawer(to) : null;
@@ -1691,7 +1686,7 @@ class Workspace extends ChangeNotifier {
   Future<bool> sendPrivate(String ai, String text, {List<Attachment> files = const [], String way = ''}) async {
     final c = current;
     final words = text.trim();
-    if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectPromptLimit || !projectSourcesAllowed(c, files)) return false;
+    if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: ai) || !projectSourcesAllowed(c, files)) return false;
     blockedBy = null;
     if (!usable(ai) || (!practice && files.any((f) => f.projectSource) && !hasKey(ai))) {
       blockedBy = 'needs_key';

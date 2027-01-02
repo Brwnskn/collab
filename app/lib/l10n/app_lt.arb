@@ -748,5 +748,16 @@
   "billNotPaid": "Neapmokėta",
   "billNote": "Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.",
   "billStore": "Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.",
-  "payOpen": "Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos."
+  "payOpen": "Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos.",
+  "projectZip": "Įkelk ZIP failą",
+  "projectPick": "Pasirink projekto failus",
+  "projectSave": "Išsaugok projekte",
+  "projectFound": "Rasta failų: {files}, {size}. Praleista: {skipped}.",
+  "projectTooBig": "Šis ZIP per didelis. Daugiausia {size}, iš jų {text} teksto ir kodo.",
+  "projectBroken": "Šio ZIP nepavyko perskaityti. Gal jis sugadintas arba užrakintas slaptažodžiu.",
+  "projectNothing": "Šiame ZIP nėra nei teksto, nei kodo.",
+  "projectRoom": "Panaudota vietos: {used} iš {most} raidžių",
+  "projectName": "Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md. Atsakymas su slaptu raktu neišsaugomas.",
+  "projectRemove": "Pašalinti šią versiją iš projekto? Pokalbiuose lieka tai, kas jau išsiųsta.",
+  "projectCost": "Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos."
 }

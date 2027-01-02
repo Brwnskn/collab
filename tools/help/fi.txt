@@ -458,17 +458,17 @@ Siirrä keskustelu napauttamalla sen vieressä olevia kolmea pistettä ja sitten
 # Projektin yhteiset tiedostot
 ## Tuo ZIP-tiedosto
 1. Avaa Projektit ja valitse projektisi.
-2. Napauta ”Lisää tiedosto (ZIP)” ja valitse ZIP-tiedosto.
-3. Katso, montako tiedostoa löytyi ja kuinka suuria ne ovat. Tallenna ne napauttamalla ”Lisää tiedosto”.
-ZIP luetaan laitteellasi. Mikään tekoäly ei saa sitä, eikä mitään sen sisältä käynnistetä. Vain teksti ja koodi tuodaan. Kuvat ja muut tiedostot jäävät pois. Jos ZIP on liian suuri tai sitä ei voi lukea, mitään ei tallenneta.
+2. Napauta ”Tuo ZIP-tiedosto” ja valitse ZIP-tiedosto.
+3. Katso, montako tiedostoa löytyi ja kuinka suuria ne ovat. Tallenna ne napauttamalla ”Tallenna”.
+ZIP luetaan laitteellasi. Mikään tekoäly ei saa sitä, eikä mitään sen sisältä käynnistetä. Vain teksti ja koodi tuodaan. Kuvat ja muut tiedostot jäävät pois. Jos ZIP on liian suuri tai sitä ei voi lukea, mitään ei tallenneta. Poista versio napauttamalla sen vieressä olevaa X:ää projektissa.
 ## Jaa tiedostoja tekoälyille
 1. Avaa projektisi kohdassa Projektit ja napauta ”Uusi keskustelu”.
-2. Napauta pluspainiketta, sitten ”Tiedostot” ja sitten ”ZIP: Valitse”.
+2. Napauta pluspainiketta, sitten ”Tiedostot” ja sitten ”Valitse projektin tiedostot”.
 3. Merkitse tiedostot. Ylhäällä olevat luvut näyttävät, paljonko tilaa on käytetty.
 4. Napauta ”Lisää viestiini”, kirjoita kysymyksesi ja lähetä se.
-Jokainen vastaava tekoäly saa merkityt tiedostot eikä muita. Pitkä tiedosto tulee osissa, joten merkitse tarvitsemasi osat. Tiedostot kulkevat vain tämän yhden viestin mukana. Merkitse ne uudelleen seuraavaa kysymystä varten.
+Jokainen vastaava tekoäly saa merkityt tiedostot eikä muita. Pitkä tiedosto tulee osissa, joten merkitse tarvitsemasi osat. Tiedostot kulkevat vain tämän yhden viestin mukana. Merkitse ne uudelleen seuraavaa kysymystä varten. Se, paljonko mahtuu, riippuu pöydän tekoälyistä. Jotkin ilmaiset ottavat paljon vähemmän.
 ## Tallenna tekoälyn kirjoittama koodi
-Napauta vastauksen alla ”Projektit: Tallenna”. Anna nimi, jossa on pääte, kuten answer.md tai main.dart. Koko vastaus säilyy projektissa täsmälleen sellaisena kuin se kirjoitettiin. Merkitse se sitten seuraavassa viestissäsi, niin toinen tekoäly voi tarkistaa sen. Tämä toimii vain keskustelussa, joka kuuluu projektiin.
+Napauta vastauksen alla ”Tallenna projektiin”. Anna nimi, jossa on pääte, kuten answer.md tai main.dart. Koko vastaus säilyy projektissa täsmälleen sellaisena kuin se kirjoitettiin. Merkitse se sitten seuraavassa viestissäsi, niin toinen tekoäly voi tarkistaa sen. Tämä toimii vain keskustelussa, joka kuuluu projektiin.
 ## Vertaa kahta versiota
 Jokaisella ZIP-tiedostolla ja tallennetulla vastauksella on sormenjälki nimeltä SHA-256: rivi kirjaimia ja numeroita. Sama sormenjälki tarkoittaa, että mikään ei ole muuttunut. Uusi versio ei koskaan korvaa vanhaa. Sovellus ei merkitse eroja puolestasi. Merkitse vanha ja uusi osa samaan viestiin ja kysy tekoälyltä, mikä muuttui.
 ## Mitä jaetut tiedostot maksavat

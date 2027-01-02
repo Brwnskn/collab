@@ -757,6 +757,17 @@
 770|Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
 771|Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
 772|Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos.
+773|Įkelk ZIP failą
+774|Pasirink projekto failus
+775|Išsaugok projekte
+776|Rasta failų: {files}, {size}. Praleista: {skipped}.
+777|Šis ZIP per didelis. Daugiausia {size}, iš jų {text} teksto ir kodo.
+778|Šio ZIP nepavyko perskaityti. Gal jis sugadintas arba užrakintas slaptažodžiu.
+779|Šiame ZIP nėra nei teksto, nei kodo.
+780|Panaudota vietos: {used} iš {most} raidžių
+781|Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md. Atsakymas su slaptu raktu neišsaugomas.
+782|Pašalinti šią versiją iš projekto? Pokalbiuose lieka tai, kas jau išsiųsta.
+783|Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

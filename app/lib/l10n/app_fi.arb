@@ -748,5 +748,16 @@
   "billNotPaid": "Ei maksettu",
   "billNote": "Verot, palautukset ja kuitit ovat kaupan omalla sivulla.",
   "billStore": "Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.",
-  "payOpen": "Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua."
+  "payOpen": "Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua.",
+  "projectZip": "Tuo ZIP-tiedosto",
+  "projectPick": "Valitse projektin tiedostot",
+  "projectSave": "Tallenna projektiin",
+  "projectFound": "Tiedostoja löytyi {files}, {size}. Jätetty pois: {skipped}.",
+  "projectTooBig": "Tämä ZIP on liian suuri. Enintään {size}, josta {text} tekstiä ja koodia.",
+  "projectBroken": "Tätä ZIP-tiedostoa ei voitu lukea. Se voi olla vioittunut tai lukittu salasanalla.",
+  "projectNothing": "Tästä ZIP-tiedostosta ei löytynyt tekstiä eikä koodia.",
+  "projectRoom": "Tilaa käytetty: {used} / {most} kirjainta",
+  "projectName": "Anna nimi, jossa on pääte, kuten answer.md. Vastausta, jossa on salainen avain, ei tallenneta.",
+  "projectRemove": "Poistetaanko tämä versio projektista? Keskusteluihin jää se, minkä olet jo lähettänyt.",
+  "projectCost": "Jokainen vastaava tekoäly lukee nämä tiedostot omalla avaimellasi. CollabRater ei aseta kulurajaa."
 }

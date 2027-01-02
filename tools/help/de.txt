@@ -456,17 +456,17 @@ Um einen Chat zu verschieben, tippe auf die drei Punkte daneben und dann auf „
 # Gemeinsame Projektdateien
 ## Eine ZIP-Datei hereinholen
 1. Öffne Projekte und wähle dein Projekt.
-2. Tippe auf „Datei hinzufügen (ZIP)“ und wähle die ZIP-Datei.
-3. Sieh nach, wie viele Dateien gefunden wurden und wie groß sie sind. Tippe auf „Datei hinzufügen“, um sie zu speichern.
-Die ZIP-Datei wird auf deinem Gerät gelesen. Keine KI bekommt sie, und nichts darin wird gestartet. Nur Text und Code kommen herein. Bilder und andere Dateien bleiben draußen. Ist die ZIP-Datei zu groß oder nicht lesbar, wird nichts gespeichert.
+2. Tippe auf „Eine ZIP-Datei hereinholen“ und wähle die ZIP-Datei.
+3. Sieh nach, wie viele Dateien gefunden wurden und wie groß sie sind. Tippe auf „Speichern“, um sie zu speichern.
+Die ZIP-Datei wird auf deinem Gerät gelesen. Keine KI bekommt sie, und nichts darin wird gestartet. Nur Text und Code kommen herein. Bilder und andere Dateien bleiben draußen. Ist die ZIP-Datei zu groß oder nicht lesbar, wird nichts gespeichert. Um eine Fassung zu entfernen, tippe im Projekt auf das X daneben.
 ## Dateien mit deinen KIs teilen
 1. Öffne unter Projekte dein Projekt und tippe auf „Neuer Chat“.
-2. Tippe auf die Plus-Taste, dann auf „Dateien“ und dann auf „ZIP: Auswählen“.
+2. Tippe auf die Plus-Taste, dann auf „Dateien“ und dann auf „Projektdateien wählen“.
 3. Hake die Dateien an. Die Zahlen oben zeigen, wie viel Platz belegt ist.
 4. Tippe auf „Zu meiner Nachricht hinzufügen“, schreib deine Frage und sende sie.
-Jede KI, die antwortet, bekommt die angehakten Dateien und keine anderen. Eine lange Datei kommt in Teilen, also hake die Teile an, die du brauchst. Die Dateien gehen nur mit dieser einen Nachricht mit. Hake sie für die nächste Frage wieder an.
+Jede KI, die antwortet, bekommt die angehakten Dateien und keine anderen. Eine lange Datei kommt in Teilen, also hake die Teile an, die du brauchst. Die Dateien gehen nur mit dieser einen Nachricht mit. Hake sie für die nächste Frage wieder an. Wie viel hineinpasst, hängt von den KIs am Tisch ab. Manche kostenlosen nehmen viel weniger.
 ## Code speichern, den eine KI geschrieben hat
-Tippe unter der Antwort der KI auf „Projekte: Speichern“. Gib ihr einen Namen mit Endung, zum Beispiel answer.md oder main.dart. Die ganze Antwort bleibt im Projekt, genau so, wie die KI sie geschrieben hat. Hake sie dann in deiner nächsten Nachricht an, und eine andere KI kann sie prüfen. Das geht nur in einem Chat, der zu einem Projekt gehört.
+Tippe unter der Antwort der KI auf „Im Projekt speichern“. Gib ihr einen Namen mit Endung, zum Beispiel answer.md oder main.dart. Die ganze Antwort bleibt im Projekt, genau so, wie die KI sie geschrieben hat. Hake sie dann in deiner nächsten Nachricht an, und eine andere KI kann sie prüfen. Das geht nur in einem Chat, der zu einem Projekt gehört.
 ## Zwei Fassungen vergleichen
 Jede ZIP-Datei und jede gespeicherte Antwort hat einen Fingerabdruck, SHA-256 genannt: eine Reihe aus Buchstaben und Zahlen. Der gleiche Fingerabdruck heißt, dass nichts geändert wurde. Eine neue Fassung ersetzt nie eine alte. Die App markiert die Unterschiede nicht für dich. Hake den alten und den neuen Teil in einer Nachricht an und frag eine KI, was sich geändert hat.
 ## Was geteilte Dateien kosten

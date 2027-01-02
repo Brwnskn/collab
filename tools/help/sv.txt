@@ -458,17 +458,17 @@ Vill du flytta en chatt trycker du på de tre prickarna bredvid den och sedan p�
 # Gemensamma projektfiler
 ## Hämta in en ZIP-fil
 1. Öppna Projekt och välj ditt projekt.
-2. Tryck på ”Lägg till en fil (ZIP)” och välj ZIP-filen.
-3. Se hur många filer som hittades och hur stora de är. Tryck på ”Lägg till en fil” för att spara dem.
-ZIP-filen läses på din enhet. Ingen AI får den och inget i den startas. Bara text och kod kommer in. Bilder och andra filer lämnas utanför. Om ZIP-filen är för stor eller inte går att läsa sparas ingenting.
+2. Tryck på ”Hämta in en ZIP-fil” och välj ZIP-filen.
+3. Se hur många filer som hittades och hur stora de är. Tryck på ”Spara” för att spara dem.
+ZIP-filen läses på din enhet. Ingen AI får den och inget i den startas. Bara text och kod kommer in. Bilder och andra filer lämnas utanför. Om ZIP-filen är för stor eller inte går att läsa sparas ingenting. Tryck på X bredvid en version i projektet för att ta bort den.
 ## Dela filer med dina AI:er
 1. Öppna ditt projekt under Projekt och tryck på ”Ny chatt”.
-2. Tryck på plusknappen, sedan ”Filer” och sedan ”ZIP: Välj”.
+2. Tryck på plusknappen, sedan ”Filer” och sedan ”Välj projektfiler”.
 3. Bocka för filerna. Siffrorna högst upp visar hur mycket plats som används.
 4. Tryck på ”Lägg till i mitt meddelande”, skriv din fråga och skicka den.
-Varje AI som svarar får filerna du bockat för och inga andra. En lång fil kommer i delar, så bocka för dem du behöver. Filerna följer bara med det här meddelandet. Bocka för dem igen till nästa fråga.
+Varje AI som svarar får filerna du bockat för och inga andra. En lång fil kommer i delar, så bocka för dem du behöver. Filerna följer bara med det här meddelandet. Bocka för dem igen till nästa fråga. Hur mycket som får plats beror på AI:erna vid bordet. En del gratis tar mycket mindre.
 ## Spara kod som en AI har skrivit
-Tryck på ”Projekt: Spara” under AI:ns svar. Ge det ett namn med en filändelse, till exempel answer.md eller main.dart. Hela svaret blir kvar i projektet precis som AI:n skrev det. Bocka sedan för det i nästa meddelande, så kan en annan AI kontrollera det. Det fungerar bara i en chatt som hör till ett projekt.
+Tryck på ”Spara i projektet” under AI:ns svar. Ge det ett namn med en filändelse, till exempel answer.md eller main.dart. Hela svaret blir kvar i projektet precis som AI:n skrev det. Bocka sedan för det i nästa meddelande, så kan en annan AI kontrollera det. Det fungerar bara i en chatt som hör till ett projekt.
 ## Jämför två versioner
 Varje ZIP-fil och varje sparat svar har ett fingeravtryck som kallas SHA-256: en rad bokstäver och siffror. Samma fingeravtryck betyder att inget har ändrats. En ny version ersätter aldrig en gammal. Appen markerar inte skillnaderna åt dig. Bocka för den gamla och den nya delen i ett meddelande och fråga en AI vad som har ändrats.
 ## Vad delade filer kostar

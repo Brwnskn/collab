@@ -458,17 +458,17 @@ Para moveres um chat, toca nos três pontos ao lado dele e depois em Mover para 
 # Ficheiros partilhados do projeto
 ## Trazer um ficheiro ZIP
 1. Abre Projetos e escolhe o teu projeto.
-2. Toca em “Adicionar um ficheiro (ZIP)” e escolhe o ficheiro ZIP.
-3. Vê quantos ficheiros foram encontrados e o tamanho deles. Toca em “Adicionar um ficheiro” para os guardar.
-O ZIP é lido no teu dispositivo. Nenhuma IA o recebe e nada dentro dele é executado. Só entram texto e código. Imagens e outros ficheiros ficam de fora. Se o ZIP for demasiado grande ou não puder ser lido, nada é guardado.
+2. Toca em “Trazer um ficheiro ZIP” e escolhe o ficheiro ZIP.
+3. Vê quantos ficheiros foram encontrados e o tamanho deles. Toca em “Guardar” para os guardar.
+O ZIP é lido no teu dispositivo. Nenhuma IA o recebe e nada dentro dele é executado. Só entram texto e código. Imagens e outros ficheiros ficam de fora. Se o ZIP for demasiado grande ou não puder ser lido, nada é guardado. Para remover uma versão, toca no X ao lado dela no projeto.
 ## Partilhar ficheiros com as tuas IA
 1. Em Projetos, abre o teu projeto e toca em “Novo chat”.
-2. Toca no botão mais, depois em “Ficheiros” e depois em “ZIP: Selecionar”.
+2. Toca no botão mais, depois em “Ficheiros” e depois em “Escolher ficheiros do projeto”.
 3. Marca os ficheiros. Os números em cima mostram quanto espaço está a ser usado.
 4. Toca em “Adicionar à minha mensagem”, escreve a tua pergunta e envia-a.
-Cada IA que responde recebe os ficheiros marcados e mais nenhum. Um ficheiro longo vem em partes, por isso marca as que precisas. Os ficheiros vão só com esta mensagem. Para a próxima pergunta, marca-os outra vez.
+Cada IA que responde recebe os ficheiros marcados e mais nenhum. Um ficheiro longo vem em partes, por isso marca as que precisas. Os ficheiros vão só com esta mensagem. Para a próxima pergunta, marca-os outra vez. O que cabe depende das IA à mesa. Algumas gratuitas aceitam muito menos.
 ## Guardar código escrito por uma IA
-Por baixo da resposta da IA, toca em “Projetos: Guardar”. Dá-lhe um nome com extensão, como answer.md ou main.dart. A resposta inteira fica no projeto tal como a IA a escreveu. Depois marca-a na próxima mensagem e outra IA pode verificá-la. Isto só funciona num chat que pertence a um projeto.
+Por baixo da resposta da IA, toca em “Guardar no projeto”. Dá-lhe um nome com extensão, como answer.md ou main.dart. A resposta inteira fica no projeto tal como a IA a escreveu. Depois marca-a na próxima mensagem e outra IA pode verificá-la. Isto só funciona num chat que pertence a um projeto.
 ## Comparar duas versões
 Cada ZIP e cada resposta guardada tem uma impressão digital, chamada SHA-256: uma fila de letras e números. A mesma impressão quer dizer que nada mudou. Uma versão nova nunca substitui uma antiga. A app não assinala as diferenças por ti. Marca a parte antiga e a nova numa só mensagem e pergunta a uma IA o que mudou.
 ## Quanto custam os ficheiros partilhados

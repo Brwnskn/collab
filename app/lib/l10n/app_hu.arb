@@ -748,5 +748,16 @@
   "billNotPaid": "Nincs kifizetve",
   "billNote": "Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.",
   "billStore": "Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.",
-  "payOpen": "Egy másik eszközön vagy egy másik boltban már folyamatban van egy fizetés. Fejezd be ott, vagy próbáld újra egy óra múlva."
+  "payOpen": "Egy másik eszközön vagy egy másik boltban már folyamatban van egy fizetés. Fejezd be ott, vagy próbáld újra egy óra múlva.",
+  "projectZip": "ZIP fájl behozása",
+  "projectPick": "Projektfájlok kiválasztása",
+  "projectSave": "Mentés a projektbe",
+  "projectFound": "{files} fájl található, {size}. Kihagyva: {skipped}.",
+  "projectTooBig": "Ez a ZIP túl nagy. Legfeljebb {size} lehet, benne {text} szöveg és kód.",
+  "projectBroken": "Ezt a ZIP fájlt nem sikerült beolvasni. Lehet, hogy sérült vagy jelszóval zárolt.",
+  "projectNothing": "Ebben a ZIP fájlban nincs szöveg vagy kód.",
+  "projectRoom": "Felhasznált hely: {used} / {most} betű",
+  "projectName": "Adj neki kiterjesztéses nevet, például answer.md. A titkos kulcsot tartalmazó válasz nem mentődik.",
+  "projectRemove": "Eltávolítod ezt a változatot a projektből? A csevegésekben megmarad, amit már elküldtél.",
+  "projectCost": "Minden válaszoló MI a te kulcsoddal olvassa ezeket a fájlokat. A CollabRater nem állít be költési korlátot."
 }

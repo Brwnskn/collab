@@ -2,30 +2,36 @@ import 'dart:convert';
 import 'dart:io' show ZLibDecoder;
 import 'dart:typed_data';
 
+import 'package:archive/archive.dart' show Archive, ArchiveFile, ZipEncoder;
 import 'package:crypto/crypto.dart' show sha256;
 
 import 'models.dart';
 
-/// Local ZIP import. No files are extracted onto the filesystem, no code is
-/// executed, and nothing is sent to a provider by importing a ZIP.
-const projectZipLimit = 32 * 1024 * 1024;
-const projectTextLimit = 8 * 1024 * 1024;
-const projectFileLimit = 1024 * 1024;
-const projectPromptLimit = 8000;
-const _partLimit = 6000;
-const _maxEntries = 2048;
-const _maxParts = 2048;
+/// Local ZIP import. Nothing is unpacked into the device's folders, no code is started, and nothing goes to an AI by importing.
+/// A whole project fits: CollabRater's own has 13 MB of text, and one file of almost 3 MB.
+const projectZipLimit = 64 * 1024 * 1024;
+const projectTextLimit = 32 * 1024 * 1024;
+const projectFileLimit = 8 * 1024 * 1024;
+const _maxEntries = 10000;
 
 class ProjectZipError implements Exception {
+  /// size, format or empty.
   const ProjectZipError(this.reason);
   final String reason;
 }
 
-class ProjectSnapshot {
-  const ProjectSnapshot(this.name, this.digest, this.files, this.included, this.skipped, this.bytes);
-  final String name, digest;
-  final List<Attachment> files;
-  final int included, skipped, bytes;
+/// One text or code file, exactly as it is in the ZIP.
+class ProjectFile {
+  const ProjectFile(this.path, this.text, this.hash);
+  final String path, text, hash;
+}
+
+/// What is in a ZIP or in a saved answer. [version] is its name with the beginning of its fingerprint.
+class ProjectFiles {
+  const ProjectFiles(this.version, this.digest, this.files, this.skipped, this.bytes);
+  final String version, digest;
+  final List<ProjectFile> files;
+  final int skipped, bytes;
 }
 
 bool _safePath(String path) {
@@ -90,7 +96,7 @@ class _BoundedBytes implements Sink<List<int>> {
 /// A normal single-disk ZIP with stored or deflated members. ZIP64 and
 /// encrypted members are intentionally unsupported. Bounds are checked
 /// before allocation, and actual inflation is bounded and CRC-checked.
-ProjectSnapshot readProjectZip(String name, Uint8List bytes) {
+ProjectFiles readProjectZip(String name, Uint8List bytes) {
   if (bytes.length > projectZipLimit) throw const ProjectZipError('size');
   if (bytes.length < 22 || !_safePath(name) || name.contains('/')) throw const ProjectZipError('format');
   final d = ByteData.sublistView(bytes);
@@ -108,9 +114,8 @@ ProjectSnapshot readProjectZip(String name, Uint8List bytes) {
   final count = u16(end + 10), central = u32(end + 16), centralSize = u32(end + 12);
   if (count != u16(end + 8) || count > _maxEntries || central + centralSize != end) bad();
   final digest = sha256.convert(bytes).toString();
-  final prefix = '$name@${digest.substring(0, 16)}';
-  final seen = <String>{}, files = <Attachment>[], manifest = <String>[];
-  var at = central, accepted = 0, skipped = 0, total = 0;
+  final seen = <String>{}, files = <ProjectFile>[];
+  var at = central, skipped = 0, total = 0;
   for (var n = 0; n < count; n++) {
     if (at + 46 > end || u32(at) != 0x02014b50) bad();
     final flags = u16(at + 8), method = u16(at + 10), crc = u32(at + 16);
@@ -129,10 +134,13 @@ ProjectSnapshot readProjectZip(String name, Uint8List bytes) {
       skipped++;
       continue;
     }
-    if ((flags & 0x2041) != 0 || (method != 0 && method != 8) ||
-        unpacked > projectFileLimit || total + unpacked > projectTextLimit) {
-      throw const ProjectZipError('size_or_unsupported');
+    if ((flags & 0x2041) != 0 || (method != 0 && method != 8)) bad();
+    // One very large file is left out, and the rest still comes in.
+    if (unpacked > projectFileLimit) {
+      skipped++;
+      continue;
     }
+    if (total + unpacked > projectTextLimit) throw const ProjectZipError('size');
     if (local + 30 > central || u32(local) != 0x04034b50 ||
         u16(local + 6) != flags || u16(local + 8) != method ||
         u16(local + 26) != nameLen) bad();
@@ -169,79 +177,70 @@ ProjectSnapshot readProjectZip(String name, Uint8List bytes) {
       skipped++;
       continue;
     }
-    final hash = sha256.convert(plain).toString();
-    manifest.add('$hash  $path');
-    accepted++;
-    // Keep the original code exactly, including newline and surrogate pairs.
-    final parts = <String>[];
-    for (var pos = 0; pos < code.length;) {
-      var stop = pos + _partLimit < code.length ? pos + _partLimit : code.length;
-      if (stop < code.length && code.codeUnitAt(stop - 1) >= 0xd800 &&
-          code.codeUnitAt(stop - 1) <= 0xdbff) stop--;
-      parts.add(code.substring(pos, stop));
-      pos = stop;
-    }
-    if (parts.isEmpty) parts.add('');
-    if (files.length + parts.length + 1 > _maxParts) throw const ProjectZipError('size');
-    for (var i = 0; i < parts.length; i++) {
-      files.add(Attachment(
-        name: '$prefix/$path${parts.length == 1 ? '' : ' [${i + 1}/${parts.length}]'}',
-        mime: 'text/plain', bytes: Uint8List(0), text: parts[i], projectSource: true,
-      ));
-    }
+    files.add(ProjectFile(path, code, sha256.convert(plain).toString()));
   }
   if (at != end) bad();
-  if (accepted == 0) throw const ProjectZipError('empty');
-  final index = 'ZIP SHA-256: $digest\nSource files: $accepted\nSkipped non-source or sensitive files: $skipped\n${manifest.join('\n')}';
-  // The index is also split to keep each selectable item within the budget.
-  final lines = const LineSplitter().convert(index);
-  var current = StringBuffer();
-  final indexes = <Attachment>[];
-  void flush() {
-    if (current.isEmpty) return;
-    if (files.length + indexes.length >= _maxParts) throw const ProjectZipError('size');
-    indexes.add(Attachment(
-      name: '$prefix/SHA-256 [${indexes.length + 1}]',
-      mime: 'text/plain', bytes: Uint8List(0), text: current.toString(), projectSource: true,
-    ));
-    current = StringBuffer();
-  }
-  for (final line in lines) {
-    if (current.length + line.length + 1 > _partLimit) flush();
-    current.writeln(line);
-  }
-  flush();
-  return ProjectSnapshot(name, digest, [...indexes, ...files], accepted, skipped, total);
+  if (files.isEmpty) throw const ProjectZipError('empty');
+  files.sort((a, b) => a.path.compareTo(b.path));
+  return ProjectFiles(_version(name, digest), digest, files, skipped, total);
 }
+
+String _version(String name, String digest) {
+  final base = name.toLowerCase().endsWith('.zip') ? name.substring(0, name.length - 4) : name;
+  return '${base.length > 80 ? base.substring(0, 80) : base}@${digest.substring(0, 16)}.zip';
+}
+
+/// One file for the project, which the device keeps locked by itself, like a photo. So the chats don't get larger with it.
+/// Only what may be shown to an AI is in it: pictures, secrets and everything else that was left out is not kept.
+Attachment packProject(ProjectFiles all) {
+  final zip = Archive();
+  for (final f in all.files) {
+    zip.addFile(ArchiveFile.bytes(f.path, utf8.encode(f.text)));
+  }
+  return Attachment(name: all.version, mime: 'application/zip', bytes: ZipEncoder().encodeBytes(zip), projectSource: true);
+}
+
+/// Reads what [packProject] has kept.
+ProjectFiles unpackProject(String version, Uint8List bytes) {
+  final all = readProjectZip(version, bytes);
+  return ProjectFiles(version, all.digest, all.files, 0, all.bytes);
+}
+
+/// Where a long file is cut, so that each part fits into one message: at the end of a line where there is one.
+List<(int, int)> partsOf(String text, int room) {
+  final parts = <(int, int)>[];
+  for (var from = 0; from < text.length;) {
+    var to = from + room < text.length ? from + room : text.length;
+    if (to < text.length) {
+      final line = text.lastIndexOf('\n', to - 1);
+      if (line > from + room ~/ 2) {
+        to = line + 1;
+      } else if (text.codeUnitAt(to - 1) >= 0xd800 && text.codeUnitAt(to - 1) <= 0xdbff) {
+        to--;
+      }
+    }
+    parts.add((from, to));
+    from = to;
+  }
+  return parts.isEmpty ? [(0, 0)] : parts;
+}
+
+/// A file, or a part of it, for one message.
+Attachment projectPart(String version, ProjectFile f, (int, int) part, int number, int of) => Attachment(
+    name: '$version/${f.path}${of == 1 ? '' : ' [$number/$of]'}',
+    mime: 'text/plain', bytes: Uint8List(0), text: f.text.substring(part.$1, part.$2), projectSource: true);
 
 /// A conservative limit on selected project text (including filenames).
 int projectPromptSize(Iterable<Attachment> files) =>
     files.where((f) => f.projectSource).fold(0, (sum, f) => sum + f.name.length + (f.text?.length ?? 0) + 40);
 
-/// Saves an already visible AI answer as immutable text, not an executable
-/// edit. The user can select this version in another AI's next message.
-ProjectSnapshot projectAnswerSnapshot(String name, String text) {
-  if (!_safePath(name) || name.contains('/') || !_sourcePath(name) ||
-      _secretText(text) || text.contains('\u0000') || text.trim().isEmpty) {
+/// An AI's answer as a version of its own. It changes no file, and another AI can check it in the next message.
+ProjectFiles projectAnswer(String name, String text) {
+  if (!_safePath(name) || name.contains('/') || !_sourcePath(name) || _secretText(text) || text.contains('\u0000') || text.trim().isEmpty) {
     throw const ProjectZipError('format');
   }
   final bytes = utf8.encode(text);
   if (bytes.length > projectFileLimit) throw const ProjectZipError('size');
   final digest = sha256.convert(bytes).toString();
-  final prefix = '$name@${digest.substring(0, 16)}';
-  final pieces = <String>[];
-  for (var pos = 0; pos < text.length;) {
-    var end = pos + _partLimit < text.length ? pos + _partLimit : text.length;
-    if (end < text.length && text.codeUnitAt(end - 1) >= 0xd800 &&
-        text.codeUnitAt(end - 1) <= 0xdbff) end--;
-    pieces.add(text.substring(pos, end));
-    pos = end;
-  }
-  return ProjectSnapshot(name, digest, [
-    Attachment(name: '$prefix/SHA-256 [1]', mime: 'text/plain', bytes: Uint8List(0),
-        text: '$digest  $name', projectSource: true),
-    for (var i = 0; i < pieces.length; i++)
-      Attachment(name: '$prefix/$name${pieces.length == 1 ? '' : ' [${i + 1}/${pieces.length}]'}',
-          mime: 'text/plain', bytes: Uint8List(0), text: pieces[i], projectSource: true),
-  ], 1, 0, bytes.length);
+  return ProjectFiles(_version(name, digest), digest, [ProjectFile(name, text, digest)], 0, bytes.length);
 }

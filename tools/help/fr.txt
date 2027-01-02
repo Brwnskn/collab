@@ -457,17 +457,17 @@ Pour déplacer une discussion, touche les trois points à côté, puis Déplacer
 # Fichiers partagés du projet
 ## Importer un fichier ZIP
 1. Ouvre Projets et choisis ton projet.
-2. Touche « Ajouter un fichier (ZIP) » et choisis le fichier ZIP.
-3. Regarde combien de fichiers ont été trouvés et leur taille. Touche « Ajouter un fichier » pour les enregistrer.
-Le ZIP est lu sur ton appareil. Aucune IA ne le reçoit et rien de ce qu’il contient n’est lancé. Seuls le texte et le code entrent. Les images et les autres fichiers restent dehors. Si le ZIP est trop grand ou illisible, rien n’est enregistré.
+2. Touche « Importer un fichier ZIP » et choisis le fichier ZIP.
+3. Regarde combien de fichiers ont été trouvés et leur taille. Touche « Enregistrer » pour les enregistrer.
+Le ZIP est lu sur ton appareil. Aucune IA ne le reçoit et rien de ce qu’il contient n’est lancé. Seuls le texte et le code entrent. Les images et les autres fichiers restent dehors. Si le ZIP est trop grand ou illisible, rien n’est enregistré. Pour retirer une version, touche le X à côté d’elle dans le projet.
 ## Partager des fichiers avec tes IA
 1. Dans Projets, ouvre ton projet et touche « Nouvelle discussion ».
-2. Touche le bouton plus, puis « Fichiers », puis « ZIP: Sélectionner ».
+2. Touche le bouton plus, puis « Fichiers », puis « Choisir des fichiers du projet ».
 3. Coche les fichiers. Les chiffres en haut montrent la place utilisée.
 4. Touche « Ajouter à mon message », écris ta question et envoie-la.
-Chaque IA qui répond reçoit les fichiers cochés, et aucun autre. Un long fichier arrive en plusieurs parties, alors coche celles qu’il te faut. Les fichiers partent avec ce seul message. Pour la question suivante, coche-les à nouveau.
+Chaque IA qui répond reçoit les fichiers cochés, et aucun autre. Un long fichier arrive en plusieurs parties, alors coche celles qu’il te faut. Les fichiers partent avec ce seul message. Pour la question suivante, coche-les à nouveau. La place disponible dépend des IA à la table. Certaines IA gratuites prennent beaucoup moins.
 ## Enregistrer du code écrit par une IA
-Sous la réponse de l’IA, touche « Projets: Enregistrer ». Donne-lui un nom avec une extension, comme answer.md ou main.dart. Toute la réponse reste dans le projet, exactement comme l’IA l’a écrite. Coche-la ensuite dans ton prochain message, et une autre IA pourra la vérifier. Cela marche seulement dans une discussion qui appartient à un projet.
+Sous la réponse de l’IA, touche « Enregistrer dans le projet ». Donne-lui un nom avec une extension, comme answer.md ou main.dart. Toute la réponse reste dans le projet, exactement comme l’IA l’a écrite. Coche-la ensuite dans ton prochain message, et une autre IA pourra la vérifier. Cela marche seulement dans une discussion qui appartient à un projet.
 ## Comparer deux versions
 Chaque ZIP et chaque réponse enregistrée a une empreinte, appelée SHA-256 : une suite de lettres et de chiffres. La même empreinte veut dire que rien n’a changé. Une nouvelle version ne remplace jamais une ancienne. L’app ne marque pas les différences à ta place. Coche l’ancienne et la nouvelle partie dans un même message et demande à une IA ce qui a changé.
 ## Ce que coûtent les fichiers partagés

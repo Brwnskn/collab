@@ -770,3 +770,14 @@ billNotPaid
 billNote
 billStore
 payOpen
+projectZip
+projectPick
+projectSave
+projectFound
+projectTooBig
+projectBroken
+projectNothing
+projectRoom
+projectName
+projectRemove
+projectCost

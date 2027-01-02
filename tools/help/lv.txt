@@ -458,17 +458,17 @@ Lai pārvietotu čatu, pieskaries trim punktiem tam blakus un tad Pārvietot uz 
 # Kopīgie projekta faili
 ## Ievieto ZIP failu
 1. Atver Projekti un izvēlies savu projektu.
-2. Pieskaries “Pievienot failu (ZIP)” un izvēlies ZIP failu.
-3. Apskati, cik failu atrasts un cik tie lieli. Pieskaries “Pievienot failu”, lai tos saglabātu.
-ZIP tiek lasīts tavā ierīcē. Neviens MI to nesaņem, un nekas tajā netiek palaists. Ienāk tikai teksts un kods. Attēli un citi faili paliek ārā. Ja ZIP ir pārāk liels vai nav nolasāms, nekas netiek saglabāts.
+2. Pieskaries “Ievieto ZIP failu” un izvēlies ZIP failu.
+3. Apskati, cik failu atrasts un cik tie lieli. Pieskaries “Saglabāt”, lai tos saglabātu.
+ZIP tiek lasīts tavā ierīcē. Neviens MI to nesaņem, un nekas tajā netiek palaists. Ienāk tikai teksts un kods. Attēli un citi faili paliek ārā. Ja ZIP ir pārāk liels vai nav nolasāms, nekas netiek saglabāts. Lai izņemtu versiju, projektā pieskaries X blakus tai.
 ## Kopīgo failus ar MI
 1. Sadaļā Projekti atver savu projektu un pieskaries “Jauns čats”.
-2. Pieskaries plusa pogai, tad “Faili”, tad “ZIP: Atlasīt”.
+2. Pieskaries plusa pogai, tad “Faili”, tad “Izvēlies projekta failus”.
 3. Atzīmē failus. Skaitļi augšā rāda, cik vietas izmantots.
 4. Pieskaries “Pievienot manai ziņai”, uzraksti jautājumu un nosūti to.
-Katrs MI, kas atbild, saņem atzīmētos failus un nevienu citu. Garš fails ir sadalīts daļās, tāpēc atzīmē vajadzīgās. Faili iet līdzi tikai šai vienai ziņai. Nākamajam jautājumam atzīmē tos vēlreiz.
+Katrs MI, kas atbild, saņem atzīmētos failus un nevienu citu. Garš fails ir sadalīts daļās, tāpēc atzīmē vajadzīgās. Faili iet līdzi tikai šai vienai ziņai. Nākamajam jautājumam atzīmē tos vēlreiz. Cik daudz ietilpst, atkarīgs no MI pie galda. Daži bezmaksas MI pieņem daudz mazāk.
 ## Saglabā MI rakstītu kodu
-Zem MI atbildes pieskaries “Projekti: Saglabāt”. Dod tai nosaukumu ar paplašinājumu, piemēram, answer.md vai main.dart. Visa atbilde paliek projektā tieši tāda, kādu MI to uzrakstīja. Pēc tam atzīmē to nākamajā ziņā, un cits MI var to pārbaudīt. Tas darbojas tikai čatā, kas pieder projektam.
+Zem MI atbildes pieskaries “Saglabā projektā”. Dod tai nosaukumu ar paplašinājumu, piemēram, answer.md vai main.dart. Visa atbilde paliek projektā tieši tāda, kādu MI to uzrakstīja. Pēc tam atzīmē to nākamajā ziņā, un cits MI var to pārbaudīt. Tas darbojas tikai čatā, kas pieder projektam.
 ## Salīdzini divas versijas
 Katram ZIP un katrai saglabātai atbildei ir pirkstu nospiedums, ko sauc par SHA-256: burtu un ciparu rinda. Vienāds nospiedums nozīmē, ka nekas nav mainīts. Jauna versija nekad neaizstāj veco. Lietotne neatzīmē atšķirības tavā vietā. Atzīmē veco un jauno daļu vienā ziņā un pajautā MI, kas mainījies.
 ## Cik maksā kopīgotie faili

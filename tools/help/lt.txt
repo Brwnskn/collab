@@ -458,17 +458,17 @@ Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projekt
 # Bendri projekto failai
 ## Įkelk ZIP failą
 1. Atverk Projektai ir pasirink savo projektą.
-2. Paliesk „Pridėti failą (ZIP)“ ir pasirink ZIP failą.
-3. Pažiūrėk, kiek failų rasta ir kokio jie dydžio. Paliesk „Pridėti failą“, kad juos išsaugotum.
-ZIP skaitomas tavo įrenginyje. Joks DI jo negauna ir niekas jame nepaleidžiama. Įkeliamas tik tekstas ir kodas. Paveikslėliai ir kiti failai praleidžiami. Jei ZIP per didelis arba neperskaitomas, niekas neišsaugoma.
+2. Paliesk „Įkelk ZIP failą“ ir pasirink ZIP failą.
+3. Pažiūrėk, kiek failų rasta ir kokio jie dydžio. Paliesk „Išsaugoti“, kad juos išsaugotum.
+ZIP skaitomas tavo įrenginyje. Joks DI jo negauna ir niekas jame nepaleidžiama. Įkeliamas tik tekstas ir kodas. Paveikslėliai ir kiti failai praleidžiami. Jei ZIP per didelis arba neperskaitomas, niekas neišsaugoma. Norint pašalinti versiją, projekte paliesk šalia jos esantį X.
 ## Dalykis failais su DI
 1. Skiltyje Projektai atverk savo projektą ir paliesk „Naujas pokalbis“.
-2. Paliesk pliuso mygtuką, tada „Failai“, tada „ZIP: Pasirinkti“.
+2. Paliesk pliuso mygtuką, tada „Failai“, tada „Pasirink projekto failus“.
 3. Pažymėk failus. Skaičiai viršuje rodo, kiek vietos panaudota.
 4. Paliesk „Pridėti prie mano žinutės“, parašyk klausimą ir išsiųsk.
-Kiekvienas atsakantis DI gauna pažymėtus failus ir jokių kitų. Ilgas failas padalytas į dalis, todėl pažymėk reikalingas. Failai siunčiami tik su šia viena žinute. Kitam klausimui pažymėk juos iš naujo.
+Kiekvienas atsakantis DI gauna pažymėtus failus ir jokių kitų. Ilgas failas padalytas į dalis, todėl pažymėk reikalingas. Failai siunčiami tik su šia viena žinute. Kitam klausimui pažymėk juos iš naujo. Kiek telpa, priklauso nuo DI prie stalo. Kai kurie nemokami priima daug mažiau.
 ## Išsaugok DI parašytą kodą
-Po DI atsakymu paliesk „Projektai: Išsaugoti“. Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md arba main.dart. Visas atsakymas lieka projekte tiksliai toks, kokį parašė DI. Tada pažymėk jį kitoje žinutėje, ir kitas DI galės jį patikrinti. Tai veikia tik pokalbyje, priklausančiame projektui.
+Po DI atsakymu paliesk „Išsaugok projekte“. Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md arba main.dart. Visas atsakymas lieka projekte tiksliai toks, kokį parašė DI. Tada pažymėk jį kitoje žinutėje, ir kitas DI galės jį patikrinti. Tai veikia tik pokalbyje, priklausančiame projektui.
 ## Palygink dvi versijas
 Kiekvienas ZIP ir išsaugotas atsakymas turi pirštų atspaudą, vadinamą SHA-256: raidžių ir skaičių eilutę. Toks pat atspaudas reiškia, kad niekas nepakeista. Nauja versija niekada nepakeičia senos. Programėlė skirtumų už tave nepažymi. Vienoje žinutėje pažymėk seną ir naują dalį ir paklausk DI, kas pasikeitė.
 ## Kiek kainuoja bendri failai

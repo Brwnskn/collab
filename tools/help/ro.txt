@@ -458,17 +458,17 @@ Ca să muți o conversație, apasă pe cele trei puncte de lângă ea, apoi pe M
 # Fișiere comune ale proiectului
 ## Adu un fișier ZIP
 1. Deschide Proiecte și alege proiectul tău.
-2. Atinge „Adaugă un fișier (ZIP)” și alege fișierul ZIP.
-3. Vezi câte fișiere au fost găsite și cât de mari sunt. Atinge „Adaugă un fișier” ca să le salvezi.
-Fișierul ZIP este citit pe dispozitivul tău. Nicio IA nu îl primește și nimic din el nu este pornit. Intră doar text și cod. Imaginile și alte fișiere rămân afară. Dacă ZIP-ul este prea mare sau nu poate fi citit, nu se salvează nimic.
+2. Atinge „Adu un fișier ZIP” și alege fișierul ZIP.
+3. Vezi câte fișiere au fost găsite și cât de mari sunt. Atinge „Salvează” ca să le salvezi.
+Fișierul ZIP este citit pe dispozitivul tău. Nicio IA nu îl primește și nimic din el nu este pornit. Intră doar text și cod. Imaginile și alte fișiere rămân afară. Dacă ZIP-ul este prea mare sau nu poate fi citit, nu se salvează nimic. Ca să scoți o versiune, atinge X-ul de lângă ea în proiect.
 ## Împarte fișiere cu IA-urile tale
 1. În Proiecte, deschide proiectul tău și atinge „Conversație nouă”.
-2. Atinge butonul plus, apoi „Fișiere”, apoi „ZIP: Selectează”.
+2. Atinge butonul plus, apoi „Fișiere”, apoi „Alege fișiere din proiect”.
 3. Bifează fișierele. Numerele de sus arată cât spațiu este folosit.
 4. Atinge „Adaugă la mesajul meu”, scrie întrebarea și trimite-o.
-Fiecare IA care răspunde primește fișierele bifate și niciun altul. Un fișier lung vine în părți, așa că bifează-le pe cele necesare. Fișierele merg doar cu acest mesaj. Pentru întrebarea următoare, bifează-le din nou.
+Fiecare IA care răspunde primește fișierele bifate și niciun altul. Un fișier lung vine în părți, așa că bifează-le pe cele necesare. Fișierele merg doar cu acest mesaj. Pentru întrebarea următoare, bifează-le din nou. Cât încape depinde de IA-urile de la masă. Unele gratuite primesc mult mai puțin.
 ## Salvează codul scris de o IA
-Sub răspunsul IA, atinge „Proiecte: Salvează”. Dă-i un nume cu extensie, de exemplu answer.md sau main.dart. Tot răspunsul rămâne în proiect exact cum l-a scris IA. Apoi bifează-l în mesajul următor și altă IA îl poate verifica. Merge doar într-o conversație care ține de un proiect.
+Sub răspunsul IA, atinge „Salvează în proiect”. Dă-i un nume cu extensie, de exemplu answer.md sau main.dart. Tot răspunsul rămâne în proiect exact cum l-a scris IA. Apoi bifează-l în mesajul următor și altă IA îl poate verifica. Merge doar într-o conversație care ține de un proiect.
 ## Compară două versiuni
 Fiecare ZIP și fiecare răspuns salvat are o amprentă, numită SHA-256: un șir de litere și cifre. Aceeași amprentă înseamnă că nu s-a schimbat nimic. O versiune nouă nu o înlocuiește niciodată pe cea veche. Aplicația nu marchează diferențele în locul tău. Bifează partea veche și cea nouă într-un singur mesaj și întreabă o IA ce s-a schimbat.
 ## Cât costă fișierele împărțite

@@ -748,5 +748,16 @@
   "billNotPaid": "Ödenmedi",
   "billNote": "Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.",
   "billStore": "Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.",
-  "payOpen": "Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene."
+  "payOpen": "Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene.",
+  "projectZip": "ZIP dosyası getir",
+  "projectPick": "Proje dosyalarını seç",
+  "projectSave": "Projeye kaydet",
+  "projectFound": "{files} dosya bulundu, {size}. Dışarıda kalan: {skipped}.",
+  "projectTooBig": "Bu ZIP çok büyük. En fazla {size}, içinde {text} metin ve kod olabilir.",
+  "projectBroken": "Bu ZIP okunamadı. Bozuk veya parolayla kilitli olabilir.",
+  "projectNothing": "Bu ZIP içinde metin veya kod bulunamadı.",
+  "projectRoom": "Kullanılan yer: {most} harften {used}",
+  "projectName": "answer.md gibi uzantılı bir ad ver. İçinde gizli anahtar olan cevap kaydedilmez.",
+  "projectRemove": "Bu sürüm projeden kaldırılsın mı? Daha önce gönderdiklerin sohbetlerde kalır.",
+  "projectCost": "Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz."
 }

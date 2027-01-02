@@ -748,5 +748,16 @@
   "billNotPaid": "Nezaplaceno",
   "billNote": "Daň, vrácené peníze a účtenky jsou na stránce samotného obchodu.",
   "billStore": "Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod.",
-  "payOpen": "Na jiném zařízení nebo v jiném obchodě už je otevřená platba. Dokonči ji tam, nebo to zkus znovu za hodinu."
+  "payOpen": "Na jiném zařízení nebo v jiném obchodě už je otevřená platba. Dokonči ji tam, nebo to zkus znovu za hodinu.",
+  "projectZip": "Přenést soubor ZIP",
+  "projectPick": "Vybrat soubory projektu",
+  "projectSave": "Uložit do projektu",
+  "projectFound": "Nalezeno souborů: {files}, {size}. Vynecháno: {skipped}.",
+  "projectTooBig": "Tento ZIP je příliš velký. Nejvíc {size}, z toho {text} textu a kódu.",
+  "projectBroken": "Tento ZIP nešel přečíst. Možná je poškozený nebo zamčený heslem.",
+  "projectNothing": "V tomto ZIPu není žádný text ani kód.",
+  "projectRoom": "Využité místo: {used} z {most} písmen",
+  "projectName": "Dej jí název s příponou, třeba answer.md. Odpověď s tajným klíčem se neuloží.",
+  "projectRemove": "Odebrat tuto verzi z projektu? V chatech zůstane, co už bylo odesláno.",
+  "projectCost": "Každá AI, která odpovídá, čte tyto soubory s tvým klíčem. CollabRater nenastavuje limit útraty."
 }

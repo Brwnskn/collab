@@ -1012,10 +1012,10 @@ class _MainScreenState extends State<MainScreen> {
           if (project.files.any((f) => f.projectSource))
             SimpleDialogOption(
               onPressed: () async {
-                final sources = await chooseProjectSources(context, project, [..._files]);
+                final sources = await chooseProjectSources(context, project, [..._files], w.projectRoom(chat, only: alone));
                 if (context.mounted && sources != null) Navigator.pop(context, sources);
               },
-              child: Text('ZIP: ${t.selectMany}'),
+              child: Text(t.projectPick),
             ),
           for (final f in project.files.where((f) => !f.projectSource))
             SimpleDialogOption(onPressed: () => Navigator.pop(context, [f]), child: Text(f.name)),
@@ -1033,12 +1033,10 @@ class _MainScreenState extends State<MainScreen> {
       if (file != null) picked = [file];
     }
     if (picked == null || !current()) return;
-    final additions = picked.where((f) => !_files.any((a) => a.id == f.id) &&
-        (!f.projectSource || (project?.files.contains(f) ?? false))).toList();
-    if (projectPromptSize([..._files, ...additions]) > projectPromptLimit) {
-      tell(context, '${t.addFile}: $projectPromptLimit');
-      return;
-    }
+    final additions = picked.where((f) => !_files.any((a) => a.id == f.id || (f.projectSource && a.name == f.name))).toList();
+    final used = projectPromptSize([..._files, ...additions]), most = w.projectRoom(chat, only: alone);
+    if (!w.projectSourcesAllowed(chat, additions)) return;
+    if (used > most) return tell(context, t.projectRoom('$used', '$most'));
     setState(() => _files.addAll(additions));
     if (additions.any((f) => f.size > 1024 * 1024) && chat.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
   }
@@ -1052,14 +1050,13 @@ class _MainScreenState extends State<MainScreen> {
         w.projects.contains(project) && chat.project == project.id;
     if (!current() || project == null) return;
     final text = answer.text;
-    final name = await askText(context, '${t.projects}: ${t.save}', start: 'answer.md', button: t.save);
+    final name = await askText(context, t.projectSave, start: 'answer.md', note: t.projectName, button: t.save);
     if (name == null || !current() || answer.text != text) return;
     try {
-      final snapshot = projectAnswerSnapshot(name.trim(), text);
-      final saved = await w.addProjectSnapshot(project, snapshot, visit);
+      final saved = await w.addProjectVersion(project, packProject(projectAnswer(name.trim(), text)), visit);
       if (current()) tell(context, saved ? t.saved : t.saveFailed);
     } catch (_) {
-      if (current()) tell(context, t.fileDamaged);
+      if (current()) tell(context, t.projectName);
     }
   }
 
@@ -2107,8 +2104,7 @@ class _MainScreenState extends State<MainScreen> {
                     TextButton(onPressed: () => _toEditor(m.text), child: Text(t.toEditor)),
                     if (!alone && m.isAi && m.problem == null && c.project != null && w.projects.any((p) => p.id == c.project))
                       TextButton(key: Key('project-save-answer-${m.id}'), onPressed: w.busy ? null : () => _saveProjectAnswer(c, m),
-                          child: Text('${t.projects}: ${t.save}')),
-
+                          child: Text(t.projectSave)),
                     CopyButton(m.text),
                     if (alone) TextButton(onPressed: share, child: Text(t.share)),
                     if (m.text.contains('```') && m.who != 'review' && !alone)

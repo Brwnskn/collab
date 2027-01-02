@@ -458,17 +458,17 @@ Vil du flytte en chat, så tryk på de tre prikker ved siden af den og derefter 
 # Fælles projektfiler
 ## Hent en ZIP-fil ind
 1. Åbn Projekter, og vælg dit projekt.
-2. Tryk på “Tilføj en fil (ZIP)”, og vælg ZIP-filen.
-3. Se, hvor mange filer der blev fundet, og hvor store de er. Tryk på “Tilføj en fil” for at gemme dem.
-ZIP-filen læses på din enhed. Ingen AI får den, og intet i den startes. Kun tekst og kode kommer ind. Billeder og andre filer bliver udenfor. Er ZIP-filen for stor eller kan den ikke læses, gemmes intet.
+2. Tryk på “Hent en ZIP-fil ind”, og vælg ZIP-filen.
+3. Se, hvor mange filer der blev fundet, og hvor store de er. Tryk på “Gem” for at gemme dem.
+ZIP-filen læses på din enhed. Ingen AI får den, og intet i den startes. Kun tekst og kode kommer ind. Billeder og andre filer bliver udenfor. Er ZIP-filen for stor eller kan den ikke læses, gemmes intet. Tryk på X ved siden af en version i projektet for at fjerne den.
 ## Del filer med dine AI’er
 1. Åbn dit projekt under Projekter, og tryk på “Ny chat”.
-2. Tryk på plusknappen, så “Filer” og så “ZIP: Vælg”.
+2. Tryk på plusknappen, så “Filer” og så “Vælg projektfiler”.
 3. Sæt flueben ved filerne. Tallene øverst viser, hvor meget plads der er brugt.
 4. Tryk på “Føj til min besked”, skriv dit spørgsmål, og send det.
-Hver AI, der svarer, får de valgte filer og ingen andre. En lang fil kommer i dele, så vælg de dele, du skal bruge. Filerne følger kun med denne ene besked. Vælg dem igen til det næste spørgsmål.
+Hver AI, der svarer, får de valgte filer og ingen andre. En lang fil kommer i dele, så vælg de dele, du skal bruge. Filerne følger kun med denne ene besked. Vælg dem igen til det næste spørgsmål. Hvor meget der er plads til, afhænger af AI’erne ved bordet. Nogle gratis tager meget mindre.
 ## Gem kode, som en AI har skrevet
-Tryk på “Projekter: Gem” under AI’ens svar. Giv det et navn med en endelse, for eksempel answer.md eller main.dart. Hele svaret bliver i projektet, præcis som AI’en skrev det. Vælg det så i din næste besked, og en anden AI kan tjekke det. Det virker kun i en chat, der hører til et projekt.
+Tryk på “Gem i projektet” under AI’ens svar. Giv det et navn med en endelse, for eksempel answer.md eller main.dart. Hele svaret bliver i projektet, præcis som AI’en skrev det. Vælg det så i din næste besked, og en anden AI kan tjekke det. Det virker kun i en chat, der hører til et projekt.
 ## Sammenlign to versioner
 Hver ZIP-fil og hvert gemt svar har et fingeraftryk, kaldet SHA-256: en række bogstaver og tal. Det samme fingeraftryk betyder, at intet er ændret. En ny version erstatter aldrig en gammel. Appen markerer ikke forskellene for dig. Vælg den gamle og den nye del i én besked, og spørg en AI, hvad der er ændret.
 ## Hvad delte filer koster

@@ -757,6 +757,17 @@
 770|Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
 771|Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
 772|Egy másik eszközön vagy egy másik boltban már folyamatban van egy fizetés. Fejezd be ott, vagy próbáld újra egy óra múlva.
+773|ZIP fájl behozása
+774|Projektfájlok kiválasztása
+775|Mentés a projektbe
+776|{files} fájl található, {size}. Kihagyva: {skipped}.
+777|Ez a ZIP túl nagy. Legfeljebb {size} lehet, benne {text} szöveg és kód.
+778|Ezt a ZIP fájlt nem sikerült beolvasni. Lehet, hogy sérült vagy jelszóval zárolt.
+779|Ebben a ZIP fájlban nincs szöveg vagy kód.
+780|Felhasznált hely: {used} / {most} betű
+781|Adj neki kiterjesztéses nevet, például answer.md. A titkos kulcsot tartalmazó válasz nem mentődik.
+782|Eltávolítod ezt a változatot a projektből? A csevegésekben megmarad, amit már elküldtél.
+783|Minden válaszoló MI a te kulcsoddal olvassa ezeket a fájlokat. A CollabRater nem állít be költési korlátot.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

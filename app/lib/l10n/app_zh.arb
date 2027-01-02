@@ -748,5 +748,16 @@
   "billNotPaid": "未付款",
   "billNote": "税费、退款和收据在商店自己的页面上。",
   "billStore": "如果你通过应用商店付款，向你收费的是商店，而不是 CollabRater。账单争议由商店处理，CollabRater 无法控制。请联系该商店。",
-  "payOpen": "另一台设备或另一个商店中已有一笔付款正在进行。请在那里完成，或一小时后再试。"
+  "payOpen": "另一台设备或另一个商店中已有一笔付款正在进行。请在那里完成，或一小时后再试。",
+  "projectZip": "导入 ZIP 文件",
+  "projectPick": "选择项目文件",
+  "projectSave": "保存到项目",
+  "projectFound": "找到 {files} 个文件，{size}。略过：{skipped}。",
+  "projectTooBig": "这个 ZIP 太大。最多 {size}，其中文字和代码最多 {text}。",
+  "projectBroken": "无法读取这个 ZIP。它可能已损坏或设有密码。",
+  "projectNothing": "这个 ZIP 中没有文字或代码。",
+  "projectRoom": "已用空间：{used} / {most} 个字符",
+  "projectName": "取一个带后缀的名字，例如 answer.md。含有密钥的回答不会保存。",
+  "projectRemove": "要从项目中移除这个版本吗？你已发送的内容会留在聊天中。",
+  "projectCost": "每个回答的 AI 都用你自己的密钥读取这些文件。CollabRater 不设置消费上限。"
 }

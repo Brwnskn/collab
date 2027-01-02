@@ -761,6 +761,17 @@
 770|Os impostos, os reembolsos e os recibos estão na página da própria loja.
 771|Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja.
 772|Já há um pagamento aberto noutro dispositivo ou noutra loja. Termina-o lá ou tenta de novo daqui a uma hora.
+773|Trazer um ficheiro ZIP
+774|Escolher ficheiros do projeto
+775|Guardar no projeto
+776|{files} ficheiros encontrados, {size}. Deixados de fora: {skipped}.
+777|Este ZIP é demasiado grande. O máximo é {size}, com {text} de texto e código.
+778|Não foi possível ler este ZIP. Pode estar danificado ou bloqueado com uma palavra-passe.
+779|Não foi encontrado texto nem código neste ZIP.
+780|Espaço usado: {used} de {most} letras
+781|Dá-lhe um nome com extensão, como answer.md. Uma resposta com uma chave secreta não é guardada.
+782|Remover esta versão do projeto? Os chats ficam com o que já enviaste.
+783|Cada IA que responde lê estes ficheiros com a tua própria chave. O CollabRater não põe um limite de gastos.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

@@ -748,5 +748,16 @@
   "billNotPaid": "Niet betaald",
   "billNote": "Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.",
   "billStore": "Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.",
-  "payOpen": "Er staat al een betaling open op een ander apparaat of in een andere winkel. Rond die daar af, of probeer het over een uur opnieuw."
+  "payOpen": "Er staat al een betaling open op een ander apparaat of in een andere winkel. Rond die daar af, of probeer het over een uur opnieuw.",
+  "projectZip": "Een ZIP-bestand binnenhalen",
+  "projectPick": "Projectbestanden kiezen",
+  "projectSave": "Opslaan in project",
+  "projectFound": "{files} bestanden gevonden, {size}. Weggelaten: {skipped}.",
+  "projectTooBig": "Deze ZIP is te groot. Het maximum is {size}, met {text} aan tekst en code.",
+  "projectBroken": "Deze ZIP kon niet worden gelezen. Misschien is hij beschadigd of met een wachtwoord vergrendeld.",
+  "projectNothing": "Er is geen tekst of code gevonden in deze ZIP.",
+  "projectRoom": "Ruimte gebruikt: {used} van {most} letters",
+  "projectName": "Geef het een naam met een extensie, zoals answer.md. Een antwoord met een geheime sleutel wordt niet opgeslagen.",
+  "projectRemove": "Deze versie uit het project verwijderen? In de chats blijft wat je al hebt verstuurd.",
+  "projectCost": "Elke AI die antwoordt leest deze bestanden met je eigen sleutel. CollabRater stelt geen uitgavenlimiet in."
 }
