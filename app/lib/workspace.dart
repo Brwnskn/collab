@@ -832,7 +832,10 @@ class Workspace extends ChangeNotifier {
   Future<int> reviewProject(Chat c, String question, List<List<ProjectPick>> batches, {String? to, String? alone, required String last}) async {
     final during = visit, project = projects.where((p) => p.id == c.project).firstOrNull;
     if (project == null || busy || review != null) return 0;
-    bool here() => !_gone && !_closed && ready && !busy && visit == during && identical(current, c) && projects.contains(project);
+    // The user said yes to these AIs and this many rounds. When one of them changes on the way, nothing more goes out.
+    final seats = [for (final s in c.seats) s.ai], rounds = settings.rounds;
+    bool same() => settings.rounds == rounds && c.seats.length == seats.length && c.seats.indexed.every((s) => s.$2.ai == seats[s.$1]);
+    bool here() => !_gone && !_closed && ready && !busy && visit == during && identical(current, c) && projects.contains(project) && same();
     Future<bool> one(String words, List<Attachment> files) => alone == null ? send(words, to: to, files: files) : sendPrivate(alone, words, files: files);
     bool answered() {
       final said = alone == null ? c.messages : c.privates[alone] ?? const <Message>[];
