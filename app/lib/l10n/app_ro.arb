@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} selectate. Unele sunt folosite și în alte chaturi sau proiecte. „Doar aici” nu le atinge pe acelea. „Toate copiile” le șterge peste tot, definitiv.",
   "onlyHere": "Doar aici",
   "everyCopy": "Toate copiile",
-  "restoreNotSaved": "A revenit, dar nu a putut fi salvat pe acest dispozitiv. Fă loc, apoi restaurează din nou copia de rezervă."
+  "restoreNotSaved": "A revenit, dar nu a putut fi salvat pe acest dispozitiv. Fă loc, apoi restaurează din nou copia de rezervă.",
+  "teachMe": "Explică-mi masa",
+  "teachAgain": "Ascultă din nou",
+  "teachAsk": "Întreabă despre CollabRater",
+  "helpSigns": "această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri"
 }

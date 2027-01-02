@@ -586,6 +586,17 @@
 595|Em direito ou medicina, uma resposta é só um ponto de partida. Fala com um advogado ou um médico.
 596|Estas IA têm cores parecidas. Escolhe outra cor para uma delas, para as conseguires distinguir.
 597|Esta cor é só para agora. Quando saíres desta conversa, a IA volta à sua própria cor.
+598|Verificado por {name}
+599|Copiar o chat todo
+600|O texto e as fontes foram copiados. Já os podes colar.
+601|Este chat é demasiado longo para copiar. Guarda-o antes como Word ou PDF.
+602|Tudo num só ficheiro: texto, fontes, imagens e ficheiros
+603|Só o texto e as fontes, para colar noutro sítio
+604|O ficheiro com tudo ocupa cerca de {size} neste dispositivo.
+605|Biblioteca
+606|Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.
+607|Só as imagens e os diagramas, como ficheiros
+608|A imagem foi copiada. Já a podes colar.
 609|Respeitamos a tua privacidade, por isso não guardamos os teus chats nem as tuas cópias de segurança. Se perderes este dispositivo e não tiveres a tua própria cópia, os teus chats perdem-se.
 610|Hoje ainda não fizeste uma cópia de segurança. Queres fazê-la agora? Cada cópia é um ficheiro novo, por isso apaga as antigas quando precisares de espaço.
 611|Cópia de segurança automática depois de cada conversa
@@ -648,25 +659,6 @@
 668|Questionar {ai}
 669|Aceitar esta resposta
 670|Aceitaste esta resposta
-1001|O teu código CollabRater
-1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
-1003|Início de sessão no CollabRater
-1004|Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.
-1005|A tua conta CollabRater está pronta
-1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.
-1007|A tua conta CollabRater vai ser eliminada em breve
-1008|Não usas o CollabRater há mais de 5 meses. As contas que não são usadas durante 6 meses são eliminadas.\n\nData de eliminação: {date}\n\nPara manteres a tua conta, abre o CollabRater e inicia sessão antes desse dia. Se já não a queres, não precisas de fazer nada.\n\nAs conversas no teu dispositivo não são eliminadas.
-598|Verificado por {name}
-599|Copiar o chat todo
-600|O texto e as fontes foram copiados. Já os podes colar.
-601|Este chat é demasiado longo para copiar. Guarda-o antes como Word ou PDF.
-602|Tudo num só ficheiro: texto, fontes, imagens e ficheiros
-603|Só o texto e as fontes, para colar noutro sítio
-604|O ficheiro com tudo ocupa cerca de {size} neste dispositivo.
-605|Biblioteca
-606|Ainda não há imagens. As imagens que adicionares e as que as IA criarem aparecem aqui.
-607|Só as imagens e os diagramas, como ficheiros
-608|A imagem foi copiada. Já a podes colar.
 671|Médio Oriente
 672|Tarefas agendadas
 673|O que devem as IA fazer?
@@ -754,3 +746,15 @@
 755|Só aqui
 756|Todas as cópias
 757|Voltou, mas não foi possível guardar neste dispositivo. Liberta espaço e restaura a cópia de segurança outra vez.
+758|Explica-me a mesa
+759|Ouvir outra vez
+760|Perguntar sobre o CollabRater
+761|esta aplicação;a aplicação;esta app;a app;botão;ecrã;tela;menu;mesa redonda;a mesa;microfone;chave;plano comum;vigilante;IA
+1001|O teu código CollabRater
+1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
+1003|Início de sessão no CollabRater
+1004|Alguém tentou iniciar sessão no CollabRater com este e-mail, mas ainda não tem conta.\n\nSe foste tu, abre a app e escolhe Criar conta. Se não, ignora este e-mail.
+1005|A tua conta CollabRater está pronta
+1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.
+1007|A tua conta CollabRater vai ser eliminada em breve
+1008|Não usas o CollabRater há mais de 5 meses. As contas que não são usadas durante 6 meses são eliminadas.\n\nData de eliminação: {date}\n\nPara manteres a tua conta, abre o CollabRater e inicia sessão antes desse dia. Se já não a queres, não precisas de fazer nada.\n\nAs conversas no teu dispositivo não são eliminadas.

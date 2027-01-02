@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} valittu. Osaa käytetään myös muissa keskusteluissa tai projekteissa. ”Vain täältä” jättää ne rauhaan. ”Kaikki kopiot” poistaa ne kaikkialta lopullisesti.",
   "onlyHere": "Vain täältä",
   "everyCopy": "Kaikki kopiot",
-  "restoreNotSaved": "Se palautui, mutta sitä ei voitu tallentaa tälle laitteelle. Vapauta tilaa ja palauta varmuuskopio sitten uudelleen."
+  "restoreNotSaved": "Se palautui, mutta sitä ei voitu tallentaa tälle laitteelle. Vapauta tilaa ja palauta varmuuskopio sitten uudelleen.",
+  "teachMe": "Opeta minulle pöytä",
+  "teachAgain": "Kuuntele uudelleen",
+  "teachAsk": "Kysy CollabRaterista",
+  "helpSigns": "tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly"
 }

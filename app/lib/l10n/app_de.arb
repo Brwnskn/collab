@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} ausgewählt. Manche werden auch in anderen Chats oder Projekten benutzt. „Nur hier“ lässt diese in Ruhe. „Jede Kopie“ löscht sie überall und für immer.",
   "onlyHere": "Nur hier",
   "everyCopy": "Jede Kopie",
-  "restoreNotSaved": "Es ist wieder da, ließ sich aber auf diesem Gerät nicht speichern. Schaffe Platz und stelle das Backup dann noch einmal wieder her."
+  "restoreNotSaved": "Es ist wieder da, ließ sich aber auf diesem Gerät nicht speichern. Schaffe Platz und stelle das Backup dann noch einmal wieder her.",
+  "teachMe": "Erklär mir den Tisch",
+  "teachAgain": "Noch einmal hören",
+  "teachAsk": "Frag zu CollabRater",
+  "helpSigns": "diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs"
 }

@@ -280,6 +280,9 @@ class InsideVoice {
   /// False while a voice or an ear for this language still has to come.
   bool ready(String language) => _missing(language).isEmpty;
 
+  /// False while the voice itself is missing. The voice that 28 languages share is in every copy, so it speaks before the ear is there.
+  bool canSpeak(String language) => !_missing(language).contains(language);
+
   /// False while the ear is missing. Without the voice, the device's own reads.
   bool canHear(String language) => !_missing(language).any((n) => n.startsWith('ear-'));
 
@@ -438,7 +441,23 @@ class InsideVoice {
   /// With [speed] it speaks faster or slower by itself, so the voice stays as high as it is.
   Future<Uint8List?> say(String text, String language, int who, {double speed = 1}) async =>
       // While the voice is still being downloaded, the device's own reads.
-      ready(language) && await _bringVoice(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
+      canSpeak(language) && await _bringVoice(language) ? await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List? : null;
+
+  /// Help may use the shared/bundled voice or a pack already present on disk.
+  /// Never starts a pack download, even when its previous completion marker is stale.
+  Future<Uint8List?> sayLocal(String text, String language, int who, {double speed = 1}) async {
+    final to = await (_place ??= _unpack());
+    if (to == null || !speaks(language) || !canSpeak(language)) return null;
+    final parts = extraVoices[language];
+    if (parts != null) {
+      if (folder == null && !_packs.contains(_packOf(language))) {
+        // This route copies bundled assets only, never a remote pack.
+        if (!await _bringVoice(language)) return null;
+      }
+      if (!parts.every((p) => File('$to/$p').existsSync())) return null;
+    }
+    return await _ask(['say', text, language, who, speed.clamp(.5, 2.0)]) as Uint8List?;
+  }
 
   void close() => _end();
 }

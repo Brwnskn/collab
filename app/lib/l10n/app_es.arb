@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} seleccionados. Algunos se usan también en otros chats o proyectos. «Solo aquí» no toca esos. «Todas las copias» los borra en todas partes, para siempre.",
   "onlyHere": "Solo aquí",
   "everyCopy": "Todas las copias",
-  "restoreNotSaved": "Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad."
+  "restoreNotSaved": "Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad.",
+  "teachMe": "Explícame la mesa",
+  "teachAgain": "Escuchar otra vez",
+  "teachAsk": "Preguntar sobre CollabRater",
+  "helpSigns": "esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA"
 }

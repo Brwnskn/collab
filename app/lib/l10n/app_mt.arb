@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} magħżula. Xi wħud jintużaw ukoll f’chats jew proġetti oħra. “Hawn biss” ma tmissx lil dawk. “Kull kopja” tħassarhom kullimkien, għal dejjem.",
   "onlyHere": "Hawn biss",
   "everyCopy": "Kull kopja",
-  "restoreNotSaved": "Reġa’ lura, imma ma setax jiġi ssalvat fuq dan l-apparat. Agħmel il-wisa’, u mbagħad irrestawra l-backup mill-ġdid."
+  "restoreNotSaved": "Reġa’ lura, imma ma setax jiġi ssalvat fuq dan l-apparat. Agħmel il-wisa’, u mbagħad irrestawra l-backup mill-ġdid.",
+  "teachMe": "Għallimni l-mejda",
+  "teachAgain": "Erġa’ ismagħha",
+  "teachAsk": "Staqsi dwar CollabRater",
+  "helpSigns": "din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA"
 }

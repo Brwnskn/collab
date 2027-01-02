@@ -1346,5 +1346,9 @@
   },
   "onlyHere": "Only here",
   "everyCopy": "Every copy",
-  "restoreNotSaved": "It came back, but it could not be saved on this device. Make room, and then restore the backup again."
+  "restoreNotSaved": "It came back, but it could not be saved on this device. Make room, and then restore the backup again.",
+  "teachMe": "Teach me the table",
+  "teachAgain": "Hear it again",
+  "teachAsk": "Ask about CollabRater",
+  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs"
 }

@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} sélectionnés. Certains servent aussi dans d’autres chats ou projets. « Seulement ici » ne touche pas à ceux-là. « Toutes les copies » les supprime partout, pour de bon.",
   "onlyHere": "Seulement ici",
   "everyCopy": "Toutes les copies",
-  "restoreNotSaved": "C’est revenu, mais impossible de l’enregistrer sur cet appareil. Fais de la place, puis restaure la sauvegarde encore une fois."
+  "restoreNotSaved": "C’est revenu, mais impossible de l’enregistrer sur cet appareil. Fais de la place, puis restaure la sauvegarde encore une fois.",
+  "teachMe": "Explique-moi la table",
+  "teachAgain": "Réécouter",
+  "teachAsk": "Une question sur CollabRater",
+  "helpSigns": "cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA"
 }

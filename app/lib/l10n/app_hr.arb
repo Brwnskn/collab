@@ -733,5 +733,9 @@
   "alsoElsewhere": "Odabrano: {n}. Neki se koriste i u drugim razgovorima ili projektima. „Samo ovdje” njih ne dira. „Sve kopije” briše ih svugdje i zauvijek.",
   "onlyHere": "Samo ovdje",
   "everyCopy": "Sve kopije",
-  "restoreNotSaved": "Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju."
+  "restoreNotSaved": "Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju.",
+  "teachMe": "Objasni mi stol",
+  "teachAgain": "Poslušaj ponovno",
+  "teachAsk": "Pitaj o CollabRateru",
+  "helpSigns": "ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI"
 }

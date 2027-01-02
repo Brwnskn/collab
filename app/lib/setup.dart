@@ -7,15 +7,18 @@ import 'help.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'session.dart';
+import 'speech.dart';
+import 'teach.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
 /// The first thing a new user does: a key for one AI, then a real question. Nobody reaches the chat before an AI has really answered.
 /// The look of the app is in Settings, and the job of an AI is under its Instructions. The app takes over what it knows already.
 class SetupPage extends StatefulWidget {
-  const SetupPage({super.key, required this.session, required this.w, required this.logo});
+  const SetupPage({super.key, required this.session, required this.w, required this.speech, required this.logo});
   final Session session;
   final Workspace w;
+  final Speech speech;
   final Widget logo;
   @override
   State<SetupPage> createState() => _SetupPageState();
@@ -93,7 +96,7 @@ class _SetupPageState extends State<SetupPage> {
                   const Flexible(child: Text('CollabRater', overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.bold))),
                 ]),
                 actions: [
-                  IconButton(tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context)),
+                  IconButton(tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context, w: w, speech: widget.speech)),
                   const SizedBox(width: 8),
                 ],
               ),
@@ -143,6 +146,13 @@ class _SetupPageState extends State<SetupPage> {
       );
 
   List<Widget> _keys(T t) => [
+        // The very first thing a new user can do: let CollabRater explain the table aloud. It needs no key.
+        FilledButton.tonalIcon(
+          key: const Key('teachMe'),
+          onPressed: () => showLesson(context, w, widget.speech),
+          icon: const Icon(Icons.record_voice_over_outlined),
+          label: Text(t.teachMe),
+        ),
         const PassKeysNote(),
         Note(t.setupOne, icon: Icons.key),
         _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,

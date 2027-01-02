@@ -582,6 +582,17 @@
 595|Għal-liġi jew il-mediċina, risposta hi biss punt tat-tluq. Staqsi lil avukat jew lil tabib.
 596|Dawn l-IA għandhom kuluri li jixxiebhu. Agħżel kulur ieħor għal waħda minnhom, biex tkun tista’ tagħrafhom.
 597|Dan il-kulur hu għal issa biss. Meta toħroġ minn din iċ-chat, l-IA terġa’ tieħu l-kulur tagħha.
+598|Iċċekkjat minn {name}
+599|Ikkopja ċ-chat kollha
+600|It-test u s-sorsi ġew ikkopjati. Issa tista’ twaħħalhom.
+601|Din iċ-chat hija twila wisq biex tiġi kkopjata. Minflok, żommha bħala Word jew PDF.
+602|Kollox f’fajl wieħed: test, sorsi, stampi u fajls
+603|It-test u s-sorsi biss, biex twaħħalhom x’imkien ieħor
+604|Il-fajl b’kollox jieħu madwar {size} fuq dan it-tagħmir.
+605|Librerija
+606|Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.
+607|L-istampi u d-dijagrammi biss, bħala fajls
+608|L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.
 609|Nirrispettaw il-privatezza tiegħek, għalhekk ma naħżnu la ċ-chats tiegħek u lanqas il-kopji tiegħek. Jekk titlef dan l-apparat u ma jkollokx kopja tiegħek, iċ-chats tiegħek jintilfu.
 610|Illum għadek m’għamiltx kopja. Trid tagħmilha issa? Kull kopja hija fajl ġdid, għalhekk ħassar il-qodma meta jkollok bżonn l-ispazju.
 611|Kopja awtomatika wara kull konversazzjoni
@@ -644,25 +655,6 @@
 668|Erġa’ staqsi lil {ai}
 669|Aċċetta din ir-risposta
 670|Aċċettajt din ir-risposta
-1001|Il-kodiċi CollabRater tiegħek
-1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
-1003|Dħul f’CollabRater
-1004|Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.
-1005|Il-kont CollabRater tiegħek lest
-1006|Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email.
-1007|Il-kont CollabRater tiegħek dalwaqt jitħassar
-1008|Ilek ma tuża CollabRater għal aktar minn 5 xhur. Il-kontijiet li ma jintużawx għal 6 xhur jitħassru.\n\nData tat-tħassir: {date}\n\nBiex iżżomm il-kont tiegħek, iftaħ CollabRater u idħol qabel dak il-jum. Jekk ma tridux aktar, m’għandek bżonn tagħmel xejn.\n\nIċ-chats fuq it-tagħmir tiegħek ma jitħassrux.
-598|Iċċekkjat minn {name}
-599|Ikkopja ċ-chat kollha
-600|It-test u s-sorsi ġew ikkopjati. Issa tista’ twaħħalhom.
-601|Din iċ-chat hija twila wisq biex tiġi kkopjata. Minflok, żommha bħala Word jew PDF.
-602|Kollox f’fajl wieħed: test, sorsi, stampi u fajls
-603|It-test u s-sorsi biss, biex twaħħalhom x’imkien ieħor
-604|Il-fajl b’kollox jieħu madwar {size} fuq dan it-tagħmir.
-605|Librerija
-606|Għad m’hemmx stampi. L-istampi li żżid int u l-istampi li tagħmel l-IA jidhru hawn.
-607|L-istampi u d-dijagrammi biss, bħala fajls
-608|L-istampa ġiet ikkopjata. Issa tista’ twaħħalha.
 671|Lvant Nofsani
 672|Xogħol skedat
 673|X’għandhom jagħmlu l-IA?
@@ -750,3 +742,15 @@
 755|Hawn biss
 756|Kull kopja
 757|Reġa’ lura, imma ma setax jiġi ssalvat fuq dan l-apparat. Agħmel il-wisa’, u mbagħad irrestawra l-backup mill-ġdid.
+758|Għallimni l-mejda
+759|Erġa’ ismagħha
+760|Staqsi dwar CollabRater
+761|din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA
+1001|Il-kodiċi CollabRater tiegħek
+1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
+1003|Dħul f’CollabRater
+1004|Xi ħadd ipprova jidħol f’CollabRater b’dan l-email, imma għad m’għandux kont.\n\nJekk kont int, iftaħ l-app u agħżel Oħloq kont. Jekk le, injora dan l-email.
+1005|Il-kont CollabRater tiegħek lest
+1006|Wasal imissek. Iftaħ CollabRater u idħol b’dan l-email.
+1007|Il-kont CollabRater tiegħek dalwaqt jitħassar
+1008|Ilek ma tuża CollabRater għal aktar minn 5 xhur. Il-kontijiet li ma jintużawx għal 6 xhur jitħassru.\n\nData tat-tħassir: {date}\n\nBiex iżżomm il-kont tiegħek, iftaħ CollabRater u idħol qabel dak il-jum. Jekk ma tridux aktar, m’għandek bżonn tagħmel xejn.\n\nIċ-chats fuq it-tagħmir tiegħek ma jitħassrux.

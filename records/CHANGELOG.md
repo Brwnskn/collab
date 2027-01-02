@@ -1,6 +1,13 @@
 # Changes
 The full list is the git history of the branch next-build.
 
+## Jan 1, 2027. Branch help-teaches, from regions at 744da3b
+- CollabRater teaches the table aloud: six steps, read from the Help by the app's own voice. It needs no AI and no key. The button stands on the first page after the sign-up and on top of the Help. Back, Continue, Hear it again and Stop voices are there. The home screen is unchanged. 33 languages. NOT run yet.
+- Every topic of the Help has Listen: CollabRater's own voice reads it aloud, so each function can explain itself without an AI or a key. It stops when the Help is closed. NOT run yet.
+- When somebody asks an AI about the app, in writing, in a talk or in private, the AI gets the part of the Help that fits, and the rule to teach from nothing else. Ask about CollabRater, at the end of the lesson, asks one AI only. NOT run yet.
+- Help has a section Learn the table, and five topics that were missing: where you are signed in, removing a key, why the app asks where you live, the buttons in a video call, and replying to, finding and disconnecting email. Personal finances has its steps. The last words about an AI leading the group are gone. 33 languages.
+- The voice that 28 languages share speaks before the ear for the language has been downloaded. Before, the device's own voice read until then. NOT run yet.
+
 ## Dec 31, 2026. Branch regions
 - After ChatGPT's third check: a device needs 2 processor cores as well as 3 GB, a test copy asks for the time before its first question, and old keys and seats of Bielik and Jamba are dropped. Help and the message say the first in 33 languages. NOT run yet.
 - Bielik is out of the list, as Carl decided. NOT run yet.

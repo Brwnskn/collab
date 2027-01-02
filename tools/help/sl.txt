@@ -45,11 +45,35 @@ CollabRater deluje v sistemu Windows in v Androidu 9 ali novejšem.
 Gesla si ni treba zapomniti. Ob dneh z veliko prijavami bodo novi uporabniki morda čakali na vrsto. Ko prideš na vrsto, ti pišemo po e-pošti.
 ## Prijava v drugi napravi
 Tam namesti CollabRater, izberi Račun že imam in vpiši isti e-naslov. Tvoj paket gre s tabo. Tvoji klepeti in dokumenti ne gredo, ker ostanejo v napravi, v kateri so nastali. Če jih želiš prenesti, v stari napravi uporabi Varnostno kopiraj, v novi pa Obnovi.
+## Poglej, kje si prijavljen
+Tapni malo figuro na vrhu menija, da se odpre Tvoj račun. Pod Prijavljene naprave vidiš vsako napravo, ki uporablja tvoj račun.
+Odjava odjavi to napravo. Odjava povsod odjavi vse.
 ## Tvoj prvi klepet
 1. Tapni Izberi svoje UI, nato eno od UI, in naloži njen ključ. Potem sedi za tvojo mizo.
 2. V polje za sporočilo vpiši, kaj želiš.
 3. Tapni Pošlji.
 Nobena UI ne vodi mize. Vsaka odgovori, odločaš pa ti.
+
+# Spoznaj mizo
+## Naj te nauči CollabRater
+CollabRater ti lahko mizo razloži na glas, korak za korakom. Za to ne potrebuje ne UI ne ključa.
+1. Odpri meni, tapni Več in nato Pomoč.
+2. Tapni Razloži mi mizo. Vsak korak se prebere na glas, besede pa so na zaslonu.
+3. Tapni Nadaljuj, Nazaj ali Poslušaj znova. Ustavi glasove utiša glas.
+Vsaka tema v tej pomoči ima Poslušaj. Tapni ga in CollabRater ti to funkcijo razloži na glas.
+Na koncu tapni Vprašaj o CollabRaterju in napiši svoje vprašanje. Takrat ti ena UI pri tvoji mizi to razloži iz te pomoči. Vprašaš lahko tudi kadar koli, pisno ali z glasom. Če UI pove kaj drugega kot ta pomoč, velja pomoč.
+## Ti si gostitelj
+To je tvoja miza. Ti si gostitelj in odločaš, katere UI sedijo tukaj in kaj vsaka dela. Nobena UI ne ukazuje.
+## Povabi UI k mizi
+Odpri meni in tapni Izberi svoje UI. Nato tapni eno od UI. Če še nima ključa, ti CollabRater pokaže, kako ga dobiš. Nekatera podjetja ti ga dajo brezplačno. S svojim ključem UI sede za mizo.
+## Postavi svoje vprašanje
+Piši v polje za sporočilo in tapni Pošlji. Odgovori vsaka UI pri mizi. Če želiš vprašati samo eno, najprej tapni njeno polje. Če želiš govoriti namesto pisati, tapni Pogovor.
+## Primerjaj odgovore
+Vsaka UI ima svojo barvo, zato vedno vidiš, kdo govori. Poglej vire pod odgovorom. Ko ti je kateri všeč, tapni Sprejmi ta odgovor. Z možnostjo Združi v en odgovor iz vseh narediš en odgovor.
+## Zamenjaj UI ali se pogovarjaj samo z njo
+Odpri meni in tapni ime UI. Zamenjaj da njeno mesto drugi UI, ki dobi dosedanji pogovor. Zasebno ti omogoči pogovor samo s to UI.
+## Poišči svoje delo in dobi pomoč
+V meniju najdeš Končano delo in Knjižnica s svojimi slikami in datotekami. Tvoji klepeti ostanejo na tej napravi. Če ne veš, kako kaj deluje, vprašaj UI pri svoji mizi ali odpri Pomoč pod Več.
 
 # Okrogla miza
 ## Kaj je Okrogla miza
@@ -115,6 +139,11 @@ Vse aplikacije ne delujejo enako. Nekatere delajo naprej v ozadju, druge se usta
 To lahko preveriš v nastavitvah telefona, pod Aplikacije in nato CollabRater. Poraba baterije ne sme biti omejena, obvestila pa morajo biti dovoljena. Telefon mora biti vklopljen in imeti internet. Če so tvoji ključi zaklenjeni z geslom, delo počaka, da odpreš aplikacijo.
 Če izbrani UI ni pripravljen, na primer ker manjka njegov ključ, se delo ne opravi in aplikacija to pove. Noben drug UI ne stopi na njegovo mesto.
 ## Osebne finance
+Zapisuj, kaj pride in kaj gre, in poglej, koliko ti ostane ta mesec.
+1. Odpri meni, tapni Več in nato Osebne finance.
+2. Izberi Odhodek ali Prihodek.
+3. Vpiši znesek in za kaj je bil, nato tapni Dodaj.
+Zgoraj vidiš Ostane ta mesec. Vnos izbrišeš tako, da tapneš X ob njem.
 To vidiš samo ti. Ostane na tej napravi in nobena UI tega ne bere.
 ## Dodaj katero koli UI
 Katera UI manjka? Če ima njeno podjetje naslov za aplikacije, ki deluje kot naslov OpenAI, jo lahko dodaš tukaj. Naslov in ključ najdeš na spletni strani podjetja.
@@ -165,11 +194,16 @@ Google AI Pro vključuje 10 dolarjev na mesec dobroimetja za Gemini, Ultra pa 40
 4. V CollabRaterju odpri Nastavitve in nato Dodaj ključ. Prilepi ključ pod Gemini in tapni Preizkusi in shrani.
 Ko dobroimetja zmanjka, Google porablja tvoj polog.
 ## Porabi manj s svojim ključem
-Za majhne naloge uporabi brezplačne UI, plačljivo pa prihrani za težji del, na primer za vodenje skupine. Kratki klepeti stanejo manj kot dolgi, ker se prejšnja sporočila vsakič znova pošljejo.
+Za majhne naloge uporabi brezplačne UI, plačljivo pa prihrani za težji del, na primer za preverjanje dela drugih. Kratki klepeti stanejo manj kot dolgi, ker se prejšnja sporočila vsakič znova pošljejo.
 ## Kdo je odgovoren za tvoje ključe
 Ti. CollabRater ključev ne izdaja in ni odgovoren zanje, za to, kako se uporabljajo, ali za to, koliko stanejo. Upoštevaj pravila podjetja, ki ti je dalo ključ, in ga nikoli ne deli.
 ## Varuj svoje ključe
 Tvoji ključi ostanejo zaklenjeni v tej napravi in nikoli ne gredo v CollabRater. Za dodatno zaščito tapni Zakleni moje ključe z geslom. Potem geslo vpišeš enkrat ob vsakem odprtju aplikacije. Izgubljenega gesla ni mogoče obnoviti, ključe pa lahko dodaš znova. Ključa nikoli ne deli z nikomer.
+## Odstrani ključ
+Odpri Nastavitve in nato Dodaj ključ. Poišči UI in tapni Odstrani ta ključ. Zapusti mizo, to, kar je napisala, pa ostane. Sam ključ deluje, dokler ga ne izbrišeš na spletni strani podjetja.
+Če na ključih ne želiš več gesla, na isti strani tapni Ne zaklepaj več mojih ključev.
+## Zakaj aplikacija vpraša, kje živiš
+Nekatera podjetja dajejo brezplačne ključe samo v nekaterih delih sveta. Tvoj odgovor določa, katere UI so prikazane kot brezplačne. Aplikacija nikoli ne vpraša po tvojem naslovu.
 ## Pazi, koliko porabiš
 CollabRater ne spremlja, koliko ti zaračunajo podjetja za UI, ker se njihove cene lahko kadar koli spremenijo. Svoj račun poglej na spletni strani vsakega podjetja. Večina ti tam omogoča nastaviti omejitev porabe. To naredi, preden uporabiš plačljiv ključ.
 
@@ -346,6 +380,11 @@ Do 8 oseb se vidi in sliši. Slika in zvok sta na poti šifrirana. CollabRater k
 3. Tapni Kopiraj in pošlji vabilo drugim.
 4. Drugi ga prilepijo na isto mesto in tapnejo Pridruži se klicu.
 5. Če zapreš okno, se klic konča.
+## Gumbi v videoklicu
+Mikrofon: izklopi ali vklopi tvoj zvok.
+Kamera: izklopi ali vklopi tvojo sliko.
+Druga kamera: na telefonu ali tablici preklaplja med sprednjo in zadnjo kamero.
+Prekini klic: konča klic zate.
 ## Videoklici: kako delujejo
 Ti gumbi odprejo Google Meet, Microsoft Teams ali Zoom. Tam uporabljaš svoj račun, klic pa vodi tisto podjetje po svojih pogojih in cenah.
 1. Odpri meni in tapni Orodja.
@@ -398,6 +437,11 @@ Vnesi svoj e-poštni naslov in geslo za aplikacijo, ne običajnega gesla. Gmail,
 Microsoft ne odpre tvojega nabiralnika? Na outlook.com odpri Nastavitve, Pošta, Posredovanje in IMAP ter vklopi IMAP. Nato poskusi znova.
 Tapni datoteko v e-pošti, da jo odpreš. Od tam jo lahko dodaš svojemu sporočilu ali shraniš. Datoteka, ki je aplikacija ne more prikazati, se shrani v tvojo napravo.
 Tvoja naprava govori neposredno s tvojim ponudnikom e-pošte in B² od tega ne vidi ničesar. Geslo ostane zaklenjeno v tej napravi in ni v varnostni kopiji. UI vidijo e-pošto samo, ko jo dodaš sporočilu. Branje tukaj v tvojem nabiralniku ne spremeni ničesar. Pri Microsoftu se prijaviš na njegovi lastni strani in CollabRater nikoli ne vidi tvojega gesla.
+## Odgovori, poišči starejšo e-pošto in odklopi
+Odgovori: odpre novo e-sporočilo za pošiljatelja. Dokončaš ga in pošlješ v svoji aplikaciji za e-pošto.
+Pokaži starejšo e-pošto: pokaže več iz tvojega nabiralnika.
+Preveri znova: poišče nova e-sporočila.
+Odklopi to e-pošto: iz CollabRaterja odstrani tvoj e-poštni račun in njegovo geslo. Tvoja e-sporočila ostanejo pri tvojem ponudniku e-pošte.
 
 # Delo s kodo
 ## Prosi za kodo

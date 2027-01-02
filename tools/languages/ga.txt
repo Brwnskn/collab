@@ -582,6 +582,17 @@
 595|I gcúrsaí dlí nó leighis, níl i bhfreagra ach pointe tosaigh. Cuir ceist ar dhlíodóir nó ar dhochtúir.
 596|Tá dathanna cosúla ag na IS seo. Roghnaigh dath eile do cheann acu, chun gur féidir leat iad a aithint óna chéile.
 597|Níl an dath seo ann ach anois. Nuair a fhágann tú an comhrá seo, filleann an IS ar a dath féin.
+598|Seiceáilte ag {name}
+599|Cóipeáil an comhrá ar fad
+600|Tá an téacs agus na foinsí cóipeáilte. Is féidir leat iad a ghreamú anois.
+601|Tá an comhrá seo rófhada le cóipeáil. Sábháil mar Word nó PDF é ina ionad sin.
+602|Gach rud in aon chomhad amháin: téacs, foinsí, pictiúir agus comhaid
+603|An téacs agus na foinsí amháin, le greamú in áit eile
+604|Tógann an comhad ina bhfuil gach rud thart ar {size} ar an ngléas seo.
+605|Leabharlann
+606|Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.
+607|Na pictiúir agus na léaráidí amháin, mar chomhaid
+608|Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.
 609|Tá meas againn ar do phríobháideachas, mar sin ní stórálaimid do chomhráite ná do chúltacaí. Má chailleann tú an gléas seo agus mura bhfuil do chúltaca féin agat, beidh do chomhráite caillte.
 610|Ní dhearna tú cúltaca inniu. An bhfuil fonn ort é a dhéanamh anois? Is comhad nua gach cúltaca, mar sin scrios na seanchinn nuair a bhíonn spás uait.
 611|Cúltaca uathoibríoch tar éis gach comhrá
@@ -644,25 +655,6 @@
 668|Ceistigh {ai} arís
 669|Glac leis an bhfreagra seo
 670|Ghlac tú leis an bhfreagra seo
-1001|Do chód CollabRater
-1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
-1003|Síniú isteach i CollabRater
-1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
-1005|Tá do chuntas CollabRater réidh
-1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
-1007|Scriosfar do chuntas CollabRater go luath
-1008|Níor úsáid tú CollabRater le breis agus 5 mhí. Scriostar cuntais nach n-úsáidtear ar feadh 6 mhí.\n\nDáta scriosta: {date}\n\nChun do chuntas a choinneáil, oscail CollabRater agus sínigh isteach roimh an lá sin. Mura bhfuil sé uait a thuilleadh, ní gá duit aon rud a dhéanamh.\n\nNí scriostar na comhráite ar do ghléas.
-598|Seiceáilte ag {name}
-599|Cóipeáil an comhrá ar fad
-600|Tá an téacs agus na foinsí cóipeáilte. Is féidir leat iad a ghreamú anois.
-601|Tá an comhrá seo rófhada le cóipeáil. Sábháil mar Word nó PDF é ina ionad sin.
-602|Gach rud in aon chomhad amháin: téacs, foinsí, pictiúir agus comhaid
-603|An téacs agus na foinsí amháin, le greamú in áit eile
-604|Tógann an comhad ina bhfuil gach rud thart ar {size} ar an ngléas seo.
-605|Leabharlann
-606|Níl aon phictiúir ann fós. Taispeánfar anseo na pictiúir a chuireann tú leis agus na pictiúir a dhéanann na IS.
-607|Na pictiúir agus na léaráidí amháin, mar chomhaid
-608|Tá an pictiúr cóipeáilte. Is féidir leat é a ghreamú anois.
 671|An Meánoirthear
 672|Tascanna sceidealta
 673|Cad ba cheart do na hIS a dhéanamh?
@@ -750,3 +742,15 @@
 755|Anseo amháin
 756|Gach cóip
 757|Tá sé ar ais, ach níorbh fhéidir é a shábháil ar an ngléas seo. Déan spás, agus ansin athchóirigh an cúltaca arís.
+758|Múin an bord dom
+759|Éist arís leis
+760|Fiafraigh faoi CollabRater
+761|an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS
+1001|Do chód CollabRater
+1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
+1003|Síniú isteach i CollabRater
+1004|Rinne duine iarracht síniú isteach i CollabRater leis an ríomhphost seo, ach níl cuntas aige fós.\n\nMás tusa a bhí ann, oscail an aip agus roghnaigh Cruthaigh cuntas. Murab ea, déan neamhaird den ríomhphost seo.
+1005|Tá do chuntas CollabRater réidh
+1006|Is é do shealsa é. Oscail CollabRater agus sínigh isteach leis an ríomhphost seo.
+1007|Scriosfar do chuntas CollabRater go luath
+1008|Níor úsáid tú CollabRater le breis agus 5 mhí. Scriostar cuntais nach n-úsáidtear ar feadh 6 mhí.\n\nDáta scriosta: {date}\n\nChun do chuntas a choinneáil, oscail CollabRater agus sínigh isteach roimh an lá sin. Mura bhfuil sé uait a thuilleadh, ní gá duit aon rud a dhéanamh.\n\nNí scriostar na comhráite ar do ghléas.

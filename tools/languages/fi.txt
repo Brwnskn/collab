@@ -582,6 +582,17 @@
 595|Laki- ja lääketiedeasioissa vastaus on vain lähtökohta. Kysy juristilta tai lääkäriltä.
 596|Näillä tekoälyillä on samankaltaiset värit. Valitse yhdelle niistä toinen väri, jotta erotat ne toisistaan.
 597|Tämä väri on vain nyt käytössä. Kun poistut tästä keskustelusta, tekoäly saa oman värinsä takaisin.
+598|Tarkistaja: {name}
+599|Kopioi koko keskustelu
+600|Teksti ja lähteet on kopioitu. Voit nyt liittää ne.
+601|Tämä keskustelu on liian pitkä kopioitavaksi. Tallenna se sen sijaan Word- tai PDF-tiedostona.
+602|Kaikki yhdessä tiedostossa: teksti, lähteet, kuvat ja tiedostot
+603|Vain teksti ja lähteet, muualle liitettäväksi
+604|Kaiken sisältävä tiedosto vie tällä laitteella noin {size}.
+605|Kirjasto
+606|Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.
+607|Vain kuvat ja kaaviot tiedostoina
+608|Kuva on kopioitu. Voit nyt liittää sen.
 609|Kunnioitamme yksityisyyttäsi, joten emme säilytä keskustelujasi emmekä varmuuskopioitasi. Jos kadotat tämän laitteen eikä sinulla ole omaa varmuuskopiota, keskustelusi katoavat.
 610|Et ole tehnyt varmuuskopiota tänään. Haluatko tehdä sen nyt? Jokainen varmuuskopio on uusi tiedosto, joten poista vanhat, kun tarvitset tilaa.
 611|Automaattinen varmuuskopio jokaisen keskustelun jälkeen
@@ -644,25 +655,6 @@
 668|Kysy uudelleen: {ai}
 669|Hyväksy tämä vastaus
 670|Hyväksyit tämän vastauksen
-1001|CollabRater-koodisi
-1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
-1003|Kirjautuminen CollabRateriin
-1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
-1005|CollabRater-tilisi on valmis
-1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
-1007|CollabRater-tilisi poistetaan pian
-1008|Et ole käyttänyt CollabRateria yli 5 kuukauteen. Tilit, joita ei käytetä 6 kuukauteen, poistetaan.\n\nPoistopäivä: {date}\n\nJos haluat pitää tilisi, avaa CollabRater ja kirjaudu sisään ennen tuota päivää. Jos et enää halua sitä, sinun ei tarvitse tehdä mitään.\n\nLaitteellasi olevia keskusteluja ei poisteta.
-598|Tarkistaja: {name}
-599|Kopioi koko keskustelu
-600|Teksti ja lähteet on kopioitu. Voit nyt liittää ne.
-601|Tämä keskustelu on liian pitkä kopioitavaksi. Tallenna se sen sijaan Word- tai PDF-tiedostona.
-602|Kaikki yhdessä tiedostossa: teksti, lähteet, kuvat ja tiedostot
-603|Vain teksti ja lähteet, muualle liitettäväksi
-604|Kaiken sisältävä tiedosto vie tällä laitteella noin {size}.
-605|Kirjasto
-606|Kuvia ei ole vielä. Lisäämäsi kuvat ja tekoälyjen tekemät kuvat näkyvät täällä.
-607|Vain kuvat ja kaaviot tiedostoina
-608|Kuva on kopioitu. Voit nyt liittää sen.
 671|Lähi-itä
 672|Ajastetut tehtävät
 673|Mitä tekoälyjen pitää tehdä?
@@ -750,3 +742,15 @@
 755|Vain täältä
 756|Kaikki kopiot
 757|Se palautui, mutta sitä ei voitu tallentaa tälle laitteelle. Vapauta tilaa ja palauta varmuuskopio sitten uudelleen.
+758|Opeta minulle pöytä
+759|Kuuntele uudelleen
+760|Kysy CollabRaterista
+761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly
+1001|CollabRater-koodisi
+1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
+1003|Kirjautuminen CollabRateriin
+1004|Joku yritti kirjautua CollabRateriin tällä sähköpostiosoitteella, mutta sillä ei ole vielä tiliä.\n\nJos se olit sinä, avaa sovellus ja valitse Luo tili. Muuten voit jättää tämän viestin huomiotta.
+1005|CollabRater-tilisi on valmis
+1006|On sinun vuorosi. Avaa CollabRater ja kirjaudu tällä sähköpostiosoitteella.
+1007|CollabRater-tilisi poistetaan pian
+1008|Et ole käyttänyt CollabRateria yli 5 kuukauteen. Tilit, joita ei käytetä 6 kuukauteen, poistetaan.\n\nPoistopäivä: {date}\n\nJos haluat pitää tilisi, avaa CollabRater ja kirjaudu sisään ennen tuota päivää. Jos et enää halua sitä, sinun ei tarvitse tehdä mitään.\n\nLaitteellasi olevia keskusteluja ei poisteta.

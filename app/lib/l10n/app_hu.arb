@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} kiválasztva. Némelyiket más csevegések vagy projektek is használják. A „Csak itt” azokat békén hagyja. A „Minden példány” mindenhonnan végleg törli őket.",
   "onlyHere": "Csak itt",
   "everyCopy": "Minden példány",
-  "restoreNotSaved": "Visszajött, de ezen az eszközön nem sikerült menteni. Csinálj helyet, majd állítsd vissza újra a biztonsági mentést."
+  "restoreNotSaved": "Visszajött, de ezen az eszközön nem sikerült menteni. Csinálj helyet, majd állítsd vissza újra a biztonsági mentést.",
+  "teachMe": "Magyarázd el az asztalt",
+  "teachAgain": "Hallgasd meg újra",
+  "teachAsk": "Kérdezz a CollabRaterről",
+  "helpSigns": "ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI"
 }

@@ -45,11 +45,35 @@ CollabRater fonctionne sur Windows et sur Android 9 ou plus récent.
 Il n’y a pas de mot de passe à retenir. Les jours chargés, les nouveaux attendent parfois leur tour, et nous t’écrivons quand c’est à toi.
 ## Te connecter sur un autre appareil
 Installes-y CollabRater, choisis J’ai déjà un compte et entre la même adresse e-mail. Ton forfait te suit. Tes discussions et documents ne suivent pas, car ils restent sur l’appareil où tu les as créés. Pour les déplacer, utilise Sauvegarder sur l’ancien appareil et Restaurer sur le nouveau.
+## Voir où tu es connecté
+Touche le petit personnage en haut du menu pour ouvrir Ton compte. Sous Appareils connectés, tu vois chaque appareil qui utilise ton compte.
+Se déconnecter déconnecte cet appareil. Se déconnecter partout les déconnecte tous.
 ## Ta première discussion
 1. Touche Choisis tes IA, puis une IA, et ajoute sa clé. Elle prend alors place à ta table.
 2. Écris ce que tu veux dans la zone de message.
 3. Touche Envoyer.
 Aucune IA ne dirige la table. Chacune répond, et tu décides.
+
+# Découvrir la table
+## Laisse CollabRater t’expliquer
+CollabRater peut t’expliquer la table à voix haute, étape par étape. Il n’a besoin pour cela ni d’IA ni de clé.
+1. Ouvre le menu, touche Plus, puis Aide.
+2. Touche Explique-moi la table. Chaque étape est lue à voix haute, et les mots sont à l’écran.
+3. Touche Continuer, Retour ou Réécouter. Arrêter les voix coupe le son.
+Chaque sujet de cette aide a Écouter. Touche-le, et CollabRater t’explique cette fonction à voix haute.
+À la fin, touche Une question sur CollabRater et écris ta question. Une IA de ta table te l’explique alors d’après cette aide. Tu peux aussi simplement demander à tout moment, par écrit ou à voix haute. Si une IA dit autre chose que cette aide, fie-toi à l’aide.
+## C’est toi l’hôte
+C’est ta table. Tu es l’hôte et tu décides quelles IA s’y assoient et ce que fait chacune. Aucune IA ne commande.
+## Inviter une IA à la table
+Ouvre le menu et touche Choisis tes IA. Touche ensuite une IA. Si elle n’a pas encore de clé, CollabRater te montre comment en obtenir une. Certaines entreprises t’en donnent une gratuitement. Avec sa clé, l’IA prend place.
+## Poser ta question
+Écris dans la zone de message et touche Envoyer. Chaque IA de la table répond. Pour n’en interroger qu’une, touche d’abord sa case. Pour parler au lieu d’écrire, touche Conversation vocale.
+## Comparer les réponses
+Chaque IA a sa couleur, tu vois donc toujours qui parle. Regarde les sources sous une réponse. Quand l’une te plaît, touche Accepter cette réponse. Avec Réunir en une seule réponse, tu fais une seule réponse de toutes les autres.
+## Changer d’IA, ou parler avec une seule
+Ouvre le menu et touche le nom de l’IA. Remplacer donne sa place à une autre IA, qui reçoit la conversation jusque-là. Privé te permet de parler seul à seul avec cette IA.
+## Retrouver ton travail et obtenir de l’aide
+Dans le menu, tu trouves Travaux terminés et Bibliothèque avec tes images et tes fichiers. Tes discussions restent sur cet appareil. Si tu ne sais pas comment faire quelque chose, demande à une IA de ta table, ou ouvre Aide sous Plus.
 
 # La Table ronde
 ## Comprendre la Table ronde
@@ -114,6 +138,11 @@ Toutes les applications ne fonctionnent pas pareil. Certaines continuent en arri
 Tu peux le vérifier dans les réglages de ton téléphone, sous Applications, puis CollabRater. L’utilisation de la batterie ne doit pas être limitée et les notifications doivent être autorisées. Le téléphone doit être allumé et avoir Internet. Si tes clés sont verrouillées par un mot de passe, le travail attend que tu ouvres l’application.
 Si l’IA choisie n’est pas prête, par exemple parce que sa clé n’est plus là, le travail n’est pas fait et l’appli le dit. Aucune autre IA ne la remplace.
 ## Finances personnelles
+Note ce qui rentre et ce qui sort, et vois ce qui reste ce mois-ci.
+1. Ouvre le menu, touche Plus, puis Finances personnelles.
+2. Choisis Dépense ou Rentrée.
+3. Écris le montant et à quoi il correspond, puis touche Ajouter.
+En haut, tu vois Reste ce mois-ci. Touche le X à côté d’une ligne pour la supprimer.
 Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
 Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
@@ -164,11 +193,16 @@ Google AI Pro comprend 10 $ par mois de crédits Gemini, et Ultra 40 $ ou 100 $.
 4. Dans CollabRater, ouvre Réglages, puis Ajouter une clé. Colle la clé sous Gemini et touche Tester et enregistrer.
 Quand les crédits sont épuisés, Google utilise ensuite ton dépôt.
 ## Dépenser moins avec ta propre clé
-Utilise les IA gratuites pour les petites tâches et garde une IA payante pour le plus difficile, comme diriger le groupe. Les discussions courtes coûtent moins que les longues, car les messages précédents sont renvoyés à chaque fois.
+Utilise les IA gratuites pour les petites tâches et garde une IA payante pour le plus difficile, comme vérifier le travail des autres. Les discussions courtes coûtent moins que les longues, car les messages précédents sont renvoyés à chaque fois.
 ## Qui est responsable de tes clés
 Toi. CollabRater ne fournit pas de clés et n’est responsable ni des clés, ni de leur usage, ni de leur coût. Respecte les règles de l’entreprise qui t’a donné la clé, et ne la partage jamais.
 ## Protéger tes clés
 Tes clés restent verrouillées sur cet appareil et ne vont jamais à CollabRater. Pour plus de protection, touche Verrouiller mes clés avec un mot de passe. Tu l’entres alors à chaque ouverture de l’application. Un mot de passe perdu ne peut pas être récupéré, mais tu peux ajouter tes clés de nouveau. Ne partage jamais une clé.
+## Retirer une clé
+Ouvre Réglages, puis Ajouter une clé. Trouve l’IA et touche Retirer cette clé. Elle quitte la table, et ce qu’elle a écrit reste. La clé elle-même fonctionne encore tant que tu ne l’as pas supprimée sur le site de l’entreprise.
+Si tu ne veux plus de mot de passe sur tes clés, touche Ne plus verrouiller mes clés sur la même page.
+## Pourquoi l’appli demande où tu vis
+Certaines entreprises ne donnent des clés gratuites que dans certaines parties du monde. Ta réponse décide quelles IA apparaissent comme gratuites. L’appli ne demande jamais ton adresse.
 ## Surveiller tes dépenses
 CollabRater ne suit pas ce que les entreprises d’IA te facturent, car leurs prix peuvent changer à tout moment. Regarde ta facture sur le site de chaque entreprise. La plupart permettent d’y fixer une limite de dépenses. Fais-le avant d’utiliser une clé payante.
 
@@ -345,6 +379,11 @@ Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chif
 3. Touche Copier et envoie l’invitation aux autres.
 4. Les autres la collent au même endroit et touchent Rejoindre l’appel.
 5. Si tu fermes la fenêtre, l’appel se termine.
+## Les boutons d’un appel vidéo
+Micro : coupe ou remet ton son.
+Appareil photo : coupe ou remet ton image.
+Autre caméra : passe de la caméra avant à la caméra arrière sur un téléphone ou une tablette.
+Raccrocher : met fin à l’appel pour toi.
 ## Appels vidéo : comment ça marche
 Ces boutons ouvrent Google Meet, Microsoft Teams ou Zoom. Tu y utilises ton propre compte, et cette entreprise gère l’appel selon ses conditions et ses prix.
 1. Ouvre le menu et touche Outils joints.
@@ -397,6 +436,11 @@ Saisis ton adresse e-mail et un mot de passe d’application, pas ton mot de pas
 Microsoft n’ouvre pas ta boîte ? Sur outlook.com, ouvre Paramètres, Courrier, Transfert et IMAP, puis active IMAP. Réessaie ensuite.
 Touche un fichier dans un e-mail pour l’ouvrir. De là, tu peux l’ajouter à ton message ou l’enregistrer. Un fichier que l’application ne peut pas afficher est enregistré sur ton appareil.
 Ton appareil parle directement à ton fournisseur d’e-mail, et B² n’en voit rien. Le mot de passe reste verrouillé sur cet appareil et n’est dans aucune sauvegarde. Les IA ne voient un e-mail que si tu l’ajoutes à un message. Lire ici ne change rien dans ta boîte. Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.
+## Répondre, retrouver d’anciens e-mails et déconnecter
+Répondre : ouvre un nouvel e-mail pour l’expéditeur. Tu le termines et l’envoies dans ta propre appli de messagerie.
+Afficher les e-mails plus anciens : montre davantage de ta boîte de réception.
+Vérifier à nouveau : cherche les nouveaux e-mails.
+Déconnecter cet e-mail : retire ton compte e-mail et son mot de passe de CollabRater. Tes e-mails restent chez ton fournisseur.
 
 # Travailler avec du code
 ## Demander du code

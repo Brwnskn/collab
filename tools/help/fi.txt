@@ -45,11 +45,35 @@ CollabRater toimii Windowsissa ja Android 9:ssä tai uudemmassa.
 Muistettavaa salasanaa ei ole. Vilkkaina päivinä uudet käyttäjät voivat joutua odottamaan vuoroaan. Lähetämme sinulle sähköpostia, kun on sinun vuorosi.
 ## Kirjaudu toisella laitteella
 Asenna CollabRater sinne, valitse Minulla on jo tili ja kirjoita sama sähköpostiosoite. Tilauksesi tulee mukana. Keskustelusi ja asiakirjasi eivät tule, koska ne pysyvät laitteella, jolla ne on tehty. Siirrä ne valitsemalla vanhalla laitteella Varmuuskopioi ja uudella Palauta.
+## Katso, missä olet kirjautuneena
+Napauta pientä hahmoa valikon yläosassa, niin Tilisi avautuu. Kohdassa Kirjautuneet laitteet näet jokaisen laitteen, joka käyttää tiliäsi.
+Kirjaudu ulos kirjaa ulos tämän laitteen. Kirjaudu ulos kaikkialta kirjaa ulos ne kaikki.
 ## Ensimmäinen keskustelusi
 1. Napauta Valitse tekoälysi, sitten tekoälyä, ja lataa sen avain. Sen jälkeen se istuu pöydässäsi.
 2. Kirjoita viestikenttään, mitä haluat.
 3. Napauta Lähetä.
 Mikään tekoäly ei johda pöytää. Jokainen vastaa, ja sinä päätät.
+
+# Opi tuntemaan pöytä
+## Anna CollabRaterin opettaa
+CollabRater voi selittää sinulle pöydän ääneen, vaihe vaiheelta. Siihen ei tarvita tekoälyä eikä avainta.
+1. Avaa valikko, napauta Lisää ja sitten Ohje.
+2. Napauta Opeta minulle pöytä. Jokainen vaihe luetaan ääneen, ja sanat näkyvät näytöllä.
+3. Napauta Jatka, Takaisin tai Kuuntele uudelleen. Pysäytä äänet hiljentää.
+Jokaisessa tämän ohjeen aiheessa on Kuuntele. Napauta sitä, niin CollabRater selittää sen toiminnon sinulle ääneen.
+Napauta lopuksi Kysy CollabRaterista ja kirjoita kysymyksesi. Silloin yksi pöytäsi tekoälyistä selittää asian tämän ohjeen avulla. Voit myös kysyä milloin vain, kirjoittamalla tai puhumalla. Jos tekoäly sanoo muuta kuin tämä ohje, luota ohjeeseen.
+## Sinä olet isäntä
+Tämä on sinun pöytäsi. Sinä olet isäntä ja päätät, mitkä tekoälyt istuvat tässä ja mitä kukin tekee. Mikään tekoäly ei määrää.
+## Tuo tekoäly pöytään
+Avaa valikko ja napauta Valitse tekoälysi. Napauta sitten tekoälyä. Jos sillä ei ole vielä avainta, CollabRater näyttää, miten saat sellaisen. Jotkin yritykset antavat avaimen ilmaiseksi. Avaimen kanssa tekoäly istuu pöytään.
+## Esitä kysymyksesi
+Kirjoita viestikenttään ja napauta Lähetä. Kaikki pöydän tekoälyt vastaavat. Jos haluat kysyä vain yhdeltä, napauta ensin sen ruutua. Jos haluat puhua etkä kirjoittaa, napauta Puhu.
+## Vertaa vastauksia
+Jokaisella tekoälyllä on oma värinsä, joten näet aina, kuka puhuu. Katso lähteet vastauksen alta. Kun pidät jostakin, napauta Hyväksy tämä vastaus. Toiminnolla Yhdistä yhdeksi vastaukseksi teet niistä kaikista yhden vastauksen.
+## Vaihda tekoäly tai puhu sen kanssa kahden
+Avaa valikko ja napauta tekoälyn nimeä. Vaihda antaa sen paikan toiselle tekoälylle, joka saa keskustelun siihen asti. Yksityinen antaa sinun puhua kahden tämän tekoälyn kanssa.
+## Löydä työsi ja saa apua
+Valikosta löydät kohdat Valmiit työt ja Kirjasto, jossa ovat kuvasi ja tiedostosi. Keskustelusi pysyvät tällä laitteella. Jos et tiedä, miten jokin toimii, kysy pöytäsi tekoälyltä tai avaa Ohje kohdasta Lisää.
 
 # Pyöreä pöytä
 ## Mikä Pyöreä pöytä on
@@ -115,6 +139,11 @@ Kaikki sovellukset eivät toimi samalla tavalla. Jotkut jatkavat taustalla, ja j
 Voit tarkistaa sen puhelimen asetuksista kohdasta Sovellukset ja sitten CollabRater. Akun käyttöä ei saa rajoittaa, ja ilmoitukset on sallittava. Puhelimen on oltava päällä ja yhteydessä internetiin. Jos lukitsit avaimesi salasanalla, työ odottaa, kunnes avaat sovelluksen.
 Jos valittu tekoäly ei ole valmis, esimerkiksi koska sen avain puuttuu, työtä ei tehdä ja sovellus kertoo sen. Mikään muu tekoäly ei tule tilalle.
 ## Omat raha-asiat
+Kirjoita muistiin, mitä tulee ja mitä menee, ja katso, mitä tässä kuussa on jäljellä.
+1. Avaa valikko, napauta Lisää ja sitten Omat raha-asiat.
+2. Valitse Meno tai Tulo.
+3. Kirjoita summa ja mihin se meni, ja napauta Lisää.
+Ylhäällä näet kohdan Jäljellä tässä kuussa. Poista rivi napauttamalla sen vieressä olevaa X:ää.
 Vain sinä näet tämän. Se pysyy tällä laitteella, eikä mikään tekoäly lue sitä.
 ## Lisää mikä tahansa tekoäly
 Puuttuuko jokin tekoäly? Jos sen yrityksellä on sovelluksille osoite, joka toimii kuten OpenAI:n, voit lisätä sen tähän. Osoitteen ja avaimen saat yrityksen sivustolta.
@@ -165,11 +194,16 @@ Google AI Pro sisältää 10 dollaria kuukaudessa Gemini-saldoa ja Ultra 40 tai 
 4. Avaa CollabRaterissa Asetukset ja sitten Lisää avain. Liitä avain kohtaan Gemini ja napauta Testaa ja tallenna.
 Kun saldo loppuu, Google käyttää seuraavaksi talletustasi.
 ## Kuluta vähemmän omalla avaimella
-Käytä ilmaisia tekoälyjä pieniin tehtäviin ja säästä maksullinen tekoäly vaikeaan osaan, kuten ryhmän johtamiseen. Lyhyet keskustelut maksavat vähemmän kuin pitkät, koska aiemmat viestit lähetetään joka kerta uudelleen.
+Käytä ilmaisia tekoälyjä pieniin tehtäviin ja säästä maksullinen tekoäly vaikeaan osaan, kuten muiden työn tarkistamiseen. Lyhyet keskustelut maksavat vähemmän kuin pitkät, koska aiemmat viestit lähetetään joka kerta uudelleen.
 ## Kuka vastaa avaimistasi
 Sinä. CollabRater ei anna avaimia eikä vastaa niistä, niiden käytöstä tai niiden hinnasta. Noudata avaimen antaneen yrityksen sääntöjä äläkä koskaan jaa avainta.
 ## Pidä avaimesi turvassa
 Avaimesi pysyvät lukittuina tällä laitteella eivätkä koskaan mene CollabRaterille. Saat lisäsuojaa napauttamalla Lukitse avaimeni salasanalla. Silloin kirjoitat salasanan kerran aina, kun avaat sovelluksen. Kadonnutta salasanaa ei voi palauttaa, mutta voit lisätä avaimesi uudelleen. Älä koskaan jaa avainta kenellekään.
+## Poista avain
+Avaa Asetukset ja sitten Lisää avain. Etsi tekoäly ja napauta Poista tämä avain. Se poistuu pöydästä, ja sen kirjoittama teksti jää. Itse avain toimii, kunnes poistat sen yrityksen verkkosivulla.
+Jos et enää halua salasanaa avaimillesi, napauta samalla sivulla Lopeta avainteni lukitseminen.
+## Miksi sovellus kysyy, missä asut
+Jotkin yritykset antavat ilmaisia avaimia vain joissakin osissa maailmaa. Vastauksesi ratkaisee, mitkä tekoälyt näkyvät ilmaisina. Sovellus ei koskaan kysy osoitettasi.
 ## Seuraa kulujasi
 CollabRater ei seuraa, mitä tekoäly-yritykset veloittavat sinulta, koska niiden hinnat voivat muuttua milloin tahansa. Katso laskusi kunkin yrityksen verkkosivulta. Useimmilla voit asettaa siellä kulurajan. Tee se ennen kuin käytät maksullista avainta.
 
@@ -346,6 +380,11 @@ Enintään 8 ihmistä näkee ja kuulee toisensa. Kuva ja ääni ovat matkalla sa
 3. Napauta Kopioi ja lähetä kutsu muille.
 4. Muut liittävät sen samaan paikkaan ja napauttavat Liity puheluun.
 5. Jos suljet ikkunan, puhelu päättyy.
+## Videopuhelun painikkeet
+Mikrofoni: sammuttaa tai avaa äänesi.
+Kamera: sammuttaa tai avaa kuvasi.
+Toinen kamera: vaihtaa puhelimen tai tabletin etu- ja takakameran välillä.
+Lopeta puhelu: päättää puhelun sinun osaltasi.
 ## Videopuhelut: näin ne toimivat
 Nämä painikkeet avaavat Google Meetin, Microsoft Teamsin tai Zoomin. Käytät siellä omaa tiliäsi, ja puhelun hoitaa kyseinen yritys omilla ehdoillaan ja hinnoillaan.
 1. Avaa valikko ja napauta Työkalut.
@@ -398,6 +437,11 @@ Anna sähköpostiosoitteesi ja sovellussalasana, ei tavallista salasanaasi. Gmai
 Eikö Microsoft avaa postilaatikkoasi? Avaa outlook.comissa Asetukset, Sähköposti, Edelleenlähetys ja IMAP ja ota IMAP käyttöön. Yritä sitten uudelleen.
 Avaa sähköpostin tiedosto napauttamalla sitä. Siitä voit lisätä sen viestiisi tai tallentaa sen. Tiedosto, jota sovellus ei voi näyttää, tallennetaan laitteellesi.
 Laitteesi on suoraan yhteydessä sähköpostiyhtiöösi, eikä B² näe siitä mitään. Salasana pysyy lukittuna tällä laitteella eikä ole varmuuskopiossa. Tekoälyt näkevät sähköpostin vain, kun lisäät sen viestiin. Lukeminen täällä ei muuta mitään postilaatikossasi. Microsoftin kanssa kirjaudut Microsoftin omalla sivulla, eikä CollabRater koskaan näe salasanaasi.
+## Vastaa, etsi vanhempia sähköposteja ja katkaise yhteys
+Vastaa: avaa uuden sähköpostin lähettäjälle. Kirjoitat sen valmiiksi ja lähetät sen omassa sähköpostisovelluksessasi.
+Näytä vanhemmat sähköpostit: näyttää lisää saapuneita viestejä.
+Tarkista uudelleen: etsii uusia sähköposteja.
+Katkaise tämän sähköpostin yhteys: poistaa sähköpostitilisi ja sen salasanan CollabRaterista. Sähköpostisi pysyvät sähköpostiyhtiössäsi.
 
 # Koodin kanssa työskentely
 ## Pyydä koodia

@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} valgt. Nogle bruges også i andre chats eller projekter. \"Kun her\" rører ikke dem. \"Alle kopier\" sletter dem overalt, for altid.",
   "onlyHere": "Kun her",
   "everyCopy": "Alle kopier",
-  "restoreNotSaved": "Det er tilbage, men kunne ikke gemmes på denne enhed. Gør plads, og gendan så sikkerhedskopien igen."
+  "restoreNotSaved": "Det er tilbage, men kunne ikke gemmes på denne enhed. Gør plads, og gendan så sikkerhedskopien igen.",
+  "teachMe": "Forklar mig bordet",
+  "teachAgain": "Hør det igen",
+  "teachAsk": "Spørg om CollabRater",
+  "helpSigns": "denne app;appen;knap;skærm;menu;runde bord;bordet;mikrofon;nøgle;fælles plan;vagthund;AI;AI’er;AI'er"
 }

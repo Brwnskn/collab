@@ -160,7 +160,7 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
               : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion, _who)
               ? AgreementPage(w: widget.workspace, who: _who, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp
-              ? SetupPage(session: session, w: widget.workspace, logo: const _Logo())
+              ? SetupPage(session: session, w: widget.workspace, speech: widget.speech, logo: const _Logo())
               : session.step == s.Step.account
               ? MainScreen(
                   session: session,

@@ -733,5 +733,9 @@
   "alsoElsewhere": "已選取 {n} 項。其中一些也用在其他聊天或專案中。「僅此處」不會動那些。「所有副本」會從所有地方永久刪除。",
   "onlyHere": "僅此處",
   "everyCopy": "所有副本",
-  "restoreNotSaved": "內容已經復原，但無法儲存到這台裝置。請騰出空間，然後再次還原備份。"
+  "restoreNotSaved": "內容已經復原，但無法儲存到這台裝置。請騰出空間，然後再次還原備份。",
+  "teachMe": "教我用圓桌",
+  "teachAgain": "再聽一遍",
+  "teachAsk": "詢問 CollabRater 的用法",
+  "helpSigns": "這個應用程式;這個 App;應用程式;按鈕;螢幕;選單;圓桌;麥克風;金鑰;共用計畫;看門狗;AI"
 }

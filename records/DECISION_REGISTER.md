@@ -83,3 +83,5 @@
 - **Jan 1, 2027:** Third check by ChatGPT. Five findings, all right, corrected as F186 to F190, each with a test. Nothing was sent to GitHub.
 - **Jan 1, 2027, 12:07, Carl:** "start the git hub test". One run of App checks and Call checks. No build and no distribution.
 - **Jan 1, 2027:** Carl sent ChatGPT's own correction CollabRater-F189.patch. It is in, without a change (F193).
+- **Jan 1, 2027, Carl:** The Help function goes in now, in all 33 languages: CollabRater teaches the table and its functions aloud from the first start, and an AI at the table explains them when the user asks.
+- **Jan 1, 2027, chosen by Claude, for Carl to confirm:** The lesson starts with a tap and not by itself, so a phone does not suddenly speak in public.

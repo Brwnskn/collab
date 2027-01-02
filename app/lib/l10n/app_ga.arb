@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} roghnaithe. Úsáidtear cuid acu i gcomhráite nó i dtionscadail eile freisin. Ní bhaineann “Anseo amháin” leo sin. Scriosann “Gach cóip” iad i ngach áit, go deo.",
   "onlyHere": "Anseo amháin",
   "everyCopy": "Gach cóip",
-  "restoreNotSaved": "Tá sé ar ais, ach níorbh fhéidir é a shábháil ar an ngléas seo. Déan spás, agus ansin athchóirigh an cúltaca arís."
+  "restoreNotSaved": "Tá sé ar ais, ach níorbh fhéidir é a shábháil ar an ngléas seo. Déan spás, agus ansin athchóirigh an cúltaca arís.",
+  "teachMe": "Múin an bord dom",
+  "teachAgain": "Éist arís leis",
+  "teachAsk": "Fiafraigh faoi CollabRater",
+  "helpSigns": "an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS"
 }

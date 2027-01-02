@@ -733,5 +733,9 @@
   "alsoElsewhere": "{n} geselecteerd. Sommige worden ook in andere chats of projecten gebruikt. ‘Alleen hier’ laat die met rust. ‘Elke kopie’ verwijdert ze overal, voorgoed.",
   "onlyHere": "Alleen hier",
   "everyCopy": "Elke kopie",
-  "restoreNotSaved": "Het is terug, maar kon niet op dit apparaat worden opgeslagen. Maak ruimte en zet de back-up dan nog een keer terug."
+  "restoreNotSaved": "Het is terug, maar kon niet op dit apparaat worden opgeslagen. Maak ruimte en zet de back-up dan nog een keer terug.",
+  "teachMe": "Leg me de tafel uit",
+  "teachAgain": "Nog eens horen",
+  "teachAsk": "Vraag over CollabRater",
+  "helpSigns": "deze app;de app;knop;scherm;menu;ronde tafel;de tafel;microfoon;sleutel;gedeeld plan;waakhond;AI;AI’s;AI's"
 }

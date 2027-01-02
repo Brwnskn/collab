@@ -582,6 +582,17 @@
 595|U pravu i medicini odgovor je samo polazište. Pitaj odvjetnika ili liječnika.
 596|Ove AI imaju slične boje. Odaberi drugu boju za jednu od njih kako bi se lakše razlikovale.
 597|Ova boja vrijedi samo sada. Kad napustiš ovaj razgovor, AI se vraća na svoju boju.
+598|Provjera: {name}
+599|Kopiraj cijeli razgovor
+600|Tekst i izvori su kopirani. Sada ih možeš zalijepiti.
+601|Ovaj je razgovor predug za kopiranje. Umjesto toga spremi ga kao Word ili PDF.
+602|Sve u jednoj datoteci: tekst, izvori, slike i datoteke
+603|Samo tekst i izvori, za lijepljenje drugdje
+604|Datoteka sa svime zauzima oko {size} na ovom uređaju.
+605|Knjižnica
+606|Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.
+607|Samo slike i dijagrami, kao datoteke
+608|Slika je kopirana. Sada je možeš zalijepiti.
 609|Poštujemo tvoju privatnost, zato ne spremamo ni tvoje razgovore ni tvoje sigurnosne kopije. Ako izgubiš ovaj uređaj, a nemaš vlastitu kopiju, razgovori su izgubljeni.
 610|Danas još nema sigurnosne kopije. Želiš li je napraviti sada? Svaka kopija je nova datoteka, pa izbriši stare kad ti treba mjesta.
 611|Automatska sigurnosna kopija nakon svakog razgovora
@@ -644,25 +655,6 @@
 668|Pitaj ponovno: {ai}
 669|Prihvati ovaj odgovor
 670|Ovaj je odgovor prihvaćen
-1001|Tvoj kod za CollabRater
-1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
-1003|Prijava u CollabRater
-1004|Netko se pokušao prijaviti u CollabRater s ovom e-poštom, ali ona još nema račun.\n\nAko si to bio ti, otvori aplikaciju i odaberi Izradi račun. Ako nisi, zanemari ovu poruku.
-1005|Tvoj račun za CollabRater je spreman
-1006|Na redu si. Otvori CollabRater i prijavi se ovom e-poštom.
-1007|Tvoj CollabRater račun uskoro će se izbrisati
-1008|CollabRater ne koristiš više od 5 mjeseci. Računi koji se ne koriste 6 mjeseci brišu se.\n\nDatum brisanja: {date}\n\nAko želiš zadržati račun, otvori CollabRater i prijavi se prije tog dana. Ako ga više ne želiš, ne moraš ništa učiniti.\n\nRazgovori na tvojem uređaju ne brišu se.
-598|Provjera: {name}
-599|Kopiraj cijeli razgovor
-600|Tekst i izvori su kopirani. Sada ih možeš zalijepiti.
-601|Ovaj je razgovor predug za kopiranje. Umjesto toga spremi ga kao Word ili PDF.
-602|Sve u jednoj datoteci: tekst, izvori, slike i datoteke
-603|Samo tekst i izvori, za lijepljenje drugdje
-604|Datoteka sa svime zauzima oko {size} na ovom uređaju.
-605|Knjižnica
-606|Još nema slika. Ovdje će se prikazati slike koje dodaš i slike koje AI naprave.
-607|Samo slike i dijagrami, kao datoteke
-608|Slika je kopirana. Sada je možeš zalijepiti.
 671|Bliski istok
 672|Zakazani zadaci
 673|Što AI trebaju napraviti?
@@ -750,3 +742,15 @@
 755|Samo ovdje
 756|Sve kopije
 757|Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju.
+758|Objasni mi stol
+759|Poslušaj ponovno
+760|Pitaj o CollabRateru
+761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI
+1001|Tvoj kod za CollabRater
+1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
+1003|Prijava u CollabRater
+1004|Netko se pokušao prijaviti u CollabRater s ovom e-poštom, ali ona još nema račun.\n\nAko si to bio ti, otvori aplikaciju i odaberi Izradi račun. Ako nisi, zanemari ovu poruku.
+1005|Tvoj račun za CollabRater je spreman
+1006|Na redu si. Otvori CollabRater i prijavi se ovom e-poštom.
+1007|Tvoj CollabRater račun uskoro će se izbrisati
+1008|CollabRater ne koristiš više od 5 mjeseci. Računi koji se ne koriste 6 mjeseci brišu se.\n\nDatum brisanja: {date}\n\nAko želiš zadržati račun, otvori CollabRater i prijavi se prije tog dana. Ako ga više ne želiš, ne moraš ništa učiniti.\n\nRazgovori na tvojem uređaju ne brišu se.

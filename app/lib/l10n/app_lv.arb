@@ -733,5 +733,9 @@
   "alsoElsewhere": "Atlasīti {n}. Dažus izmanto arī citās sarunās vai projektos. “Tikai šeit” tos neaiztiek. “Visas kopijas” izdzēš tos visur uz visiem laikiem.",
   "onlyHere": "Tikai šeit",
   "everyCopy": "Visas kopijas",
-  "restoreNotSaved": "Tas ir atpakaļ, bet to nevarēja saglabāt šajā ierīcē. Atbrīvo vietu un tad atjauno dublējumu vēlreiz."
+  "restoreNotSaved": "Tas ir atpakaļ, bet to nevarēja saglabāt šajā ierīcē. Atbrīvo vietu un tad atjauno dublējumu vēlreiz.",
+  "teachMe": "Izskaidro man galdu",
+  "teachAgain": "Klausīties vēlreiz",
+  "teachAsk": "Jautāt par CollabRater",
+  "helpSigns": "šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI"
 }

@@ -45,11 +45,35 @@ CollabRater veikia „Windows“ ir „Android“ 9 arba naujesnėje versijoje.
 Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmonėms gali tekti palaukti savo eilės. Kai ateis tavo eilė, parašysime tau el. paštu.
 ## Prisijunk kitame įrenginyje
 Įdiek ten CollabRater, pasirink Jau turiu paskyrą ir įvesk tą patį el. paštą. Tavo planas keliauja su tavimi. Pokalbiai ir dokumentai nekeliauja, nes lieka įrenginyje, kuriame buvo sukurti. Kad juos perkeltum, senajame įrenginyje naudok Daryti kopiją, o naujajame Atkurti.
+## Pažiūrėk, kur esi prisijungęs
+Paliesk mažą figūrėlę meniu viršuje, kad atvertum Tavo paskyra. Skiltyje Prijungti įrenginiai matai kiekvieną įrenginį, kuris naudoja tavo paskyrą.
+Atsijungti atjungia šį įrenginį. Atsijungti visur atjungia visus.
 ## Pirmasis tavo pokalbis
 1. Paliesk Pasirink savo DI, tada kurį nors DI, ir įkelk jo raktą. Po to jis sėdi prie tavo stalo.
 2. Žinutės lauke parašyk, ko nori.
 3. Paliesk Siųsti.
 Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
+
+# Susipažink su stalu
+## Leisk CollabRater tave pamokyti
+CollabRater gali garsiai paaiškinti tau stalą, žingsnis po žingsnio. Tam nereikia nei DI, nei rakto.
+1. Atverk meniu, paliesk Daugiau, tada Pagalba.
+2. Paliesk Paaiškink man stalą. Kiekvienas žingsnis skaitomas garsiai, o žodžiai yra ekrane.
+3. Paliesk Tęsti, Atgal arba Klausyti dar kartą. Stabdyti balsus nutildo.
+Kiekviena šios pagalbos tema turi Klausyti. Paliesk jį, ir CollabRater garsiai paaiškins tau tą funkciją.
+Pabaigoje paliesk Klausti apie CollabRater ir parašyk savo klausimą. Tada vienas tavo stalo DI paaiškins pagal šią pagalbą. Taip pat gali tiesiog klausti bet kada, raštu arba balsu. Jei DI sako ką nors kita nei ši pagalba, vadovaukis pagalba.
+## Tu esi šeimininkas
+Tai tavo stalas. Tu esi šeimininkas ir sprendi, kurie DI čia sėdi ir ką kiekvienas daro. Joks DI nevadovauja.
+## Pakviesk DI prie stalo
+Atverk meniu ir paliesk Pasirink savo DI. Tada paliesk kurį nors DI. Jei jis dar neturi rakto, CollabRater parodys, kaip jį gauti. Kai kurios įmonės raktą duoda nemokamai. Su savo raktu DI atsisėda prie stalo.
+## Užduok savo klausimą
+Rašyk žinutės laukelyje ir paliesk Siųsti. Atsako visi prie stalo esantys DI. Jei nori klausti tik vieno, pirma paliesk jo langelį. Jei nori kalbėti, o ne rašyti, paliesk Kalbėtis.
+## Palygink atsakymus
+Kiekvienas DI turi savo spalvą, todėl visada matai, kas kalba. Peržiūrėk šaltinius po atsakymu. Kai kuris nors patinka, paliesk Priimti šį atsakymą. Su Sujungti į vieną atsakymą iš visų padarai vieną atsakymą.
+## Pakeisk DI arba kalbėk su juo dviese
+Atverk meniu ir paliesk DI vardą. Pakeisti atiduoda jo vietą kitam DI, kuris gauna ligšiolinį pokalbį. Privačiai leidžia kalbėtis su šiuo DI dviese.
+## Rask savo darbus ir gauk pagalbos
+Meniu rasi Baigti darbai ir Biblioteka su savo nuotraukomis ir failais. Tavo pokalbiai lieka šiame įrenginyje. Jei nežinai, kaip kas nors veikia, klausk DI prie savo stalo arba atverk Pagalba skiltyje Daugiau.
 
 # Apskritasis stalas
 ## Kas yra Apskritasis stalas
@@ -115,6 +139,11 @@ Ne visos programos veikia vienodai. Vienos toliau dirba fone, kitos sustoja, kai
 Tai gali patikrinti telefono nustatymuose, skiltyje „Programos“, tada „CollabRater“. Akumuliatoriaus naudojimas neturi būti ribojamas, o pranešimai turi būti leidžiami. Telefonas turi būti įjungtas ir turėti internetą. Jei raktus užrakinai slaptažodžiu, darbas laukia, kol atidarysi programą.
 Jei pasirinktas DI nepasirengęs, pavyzdžiui, trūksta jo rakto, darbas neatliekamas ir programėlė tai pasako. Joks kitas DI neužima jo vietos.
 ## Asmeniniai finansai
+Užsirašyk, kas ateina ir kas išeina, ir pamatyk, kiek lieka šį mėnesį.
+1. Atverk meniu, paliesk Daugiau, tada Asmeniniai finansai.
+2. Pasirink Išlaidos arba Pajamos.
+3. Įrašyk sumą ir kam ji buvo skirta, tada paliesk Pridėti.
+Viršuje matai Liko šį mėnesį. Kad įrašą ištrintum, paliesk X šalia jo.
 Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
 Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
@@ -165,11 +194,16 @@ Visi kiti DI: paliesk juos sąraše Pasirink savo DI. Mygtukas ten atveria jų r
 4. CollabRater programėlėje atidaryk Nustatymai, tada Pridėti raktą. Įklijuok raktą ties „Gemini“ ir paliesk Išbandyti ir išsaugoti.
 Kai kreditai baigiasi, „Google“ toliau naudoja tavo užstatą.
 ## Išleisk mažiau su savo raktu
-Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, vadovauti grupei. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
+Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, tikrinti kitų darbą. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
 ## Kas atsako už tavo raktus
 Tu. CollabRater raktų neišduoda ir neatsako nei už juos, nei už tai, kaip jie naudojami ar kiek kainuoja. Laikykis tau raktą davusios įmonės taisyklių ir niekada juo nesidalyk.
 ## Saugok savo raktus
 Tavo raktai lieka užrakinti šiame įrenginyje ir niekada nepatenka į CollabRater. Papildomai apsaugai paliesk Užrakinti mano raktus slaptažodžiu. Tada slaptažodį įvesi vieną kartą kaskart atidarant programėlę. Pamesto slaptažodžio atkurti negalima, bet raktus gali pridėti iš naujo. Niekada su niekuo nesidalyk raktu.
+## Pašalink raktą
+Atverk Nustatymai, tada Pridėti raktą. Surask DI ir paliesk Pašalinti šį raktą. Jis palieka stalą, o tai, ką parašė, lieka. Pats raktas veikia, kol jo neištrini įmonės svetainėje.
+Jei nebenori slaptažodžio savo raktams, tame pačiame puslapyje paliesk Neberakinti mano raktų.
+## Kodėl programa klausia, kur gyveni
+Kai kurios įmonės nemokamus raktus duoda tik kai kuriose pasaulio dalyse. Tavo atsakymas lemia, kurie DI rodomi kaip nemokami. Programa niekada neklausia tavo adreso.
 ## Stebėk, kiek išleidi
 CollabRater neseka, kiek iš tavęs ima DI įmonės, nes jų kainos gali bet kada keistis. Pažiūrėk savo sąskaitą kiekvienos įmonės svetainėje. Dauguma leidžia ten nustatyti išlaidų ribą. Padaryk tai, kol dar nenaudoji mokamo rakto.
 
@@ -346,6 +380,11 @@ Iki 8 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti.
 3. Bakstelėk „Kopijuoti“ ir nusiųsk kvietimą kitiems.
 4. Kiti įklijuoja jį toje pačioje vietoje ir bakstelėja „Prisijungti prie skambučio“.
 5. Uždarius langą skambutis baigiasi.
+## Vaizdo skambučio mygtukai
+Mikrofonas: išjungia arba įjungia tavo garsą.
+Kamera: išjungia arba įjungia tavo vaizdą.
+Kita kamera: telefone ar planšetėje perjungia priekinę ir galinę kamerą.
+Baigti skambutį: užbaigia skambutį tau.
 ## Vaizdo skambučiai: kaip jie veikia
 Šie mygtukai atidaro „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ten naudoji savo paskyrą, o skambutį teikia ta įmonė pagal savo sąlygas ir kainas.
 1. Atidaryk meniu ir paliesk Įrankiai.
@@ -398,6 +437,11 @@ Atidaryk meniu, paliesk Įrankiai, tada El. paštas → Skaityti mano el. pašt�
 „Microsoft“ neatidaro tavo pašto dėžutės? Svetainėje outlook.com atidaryk Nustatymai, Paštas, Persiuntimas ir IMAP ir įjunk IMAP. Tada bandyk dar kartą.
 Bakstelėk failą laiške, kad jį atidarytum. Iš ten gali pridėti jį prie savo žinutės arba išsaugoti. Failas, kurio programa negali parodyti, išsaugomas tavo įrenginyje.
 Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje. Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
+## Atsakyk, rask senesnius laiškus ir atjunk
+Atsakyti: atveria naują laišką siuntėjui. Jį pabaigi ir išsiunti savo el. pašto programoje.
+Rodyti senesnius laiškus: rodo daugiau tavo gautų laiškų.
+Tikrinti dar kartą: ieško naujų laiškų.
+Atjungti šį el. paštą: pašalina iš CollabRater tavo el. pašto paskyrą ir jos slaptažodį. Tavo laiškai lieka tavo el. pašto įmonėje.
 
 # Darbas su kodu
 ## Paprašyk kodo

@@ -582,6 +582,17 @@
 595|Pri pravu in medicini je odgovor samo izhodišče. Vprašaj odvetnika ali zdravnika.
 596|Ti UI imajo podobne barve. Za enega izberi drugo barvo, da jih bo lahko ločiti.
 597|Ta barva velja samo zdaj. Ko zapustiš ta klepet, UI dobi nazaj svojo barvo.
+598|Preverjanje: {name}
+599|Kopiraj ves klepet
+600|Besedilo in viri so kopirani. Zdaj jih lahko prilepiš.
+601|Ta klepet je predolg za kopiranje. Raje ga shrani kot Word ali PDF.
+602|Vse v eni datoteki: besedilo, viri, slike in datoteke
+603|Samo besedilo in viri, za lepljenje drugam
+604|Datoteka z vsem zavzame približno {size} v tej napravi.
+605|Knjižnica
+606|Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.
+607|Samo slike in diagrami, kot datoteke
+608|Slika je kopirana. Zdaj jo lahko prilepiš.
 609|Spoštujemo tvojo zasebnost, zato ne shranjujemo ne tvojih klepetov ne varnostnih kopij. Če izgubiš to napravo in nimaš svoje kopije, so klepeti izgubljeni.
 610|Danes še ni varnostne kopije. Jo želiš narediti zdaj? Vsaka kopija je nova datoteka, zato izbriši stare, ko potrebuješ prostor.
 611|Samodejna varnostna kopija po vsakem pogovoru
@@ -644,25 +655,6 @@
 668|Vprašaj znova: {ai}
 669|Sprejmi ta odgovor
 670|Ta odgovor je sprejet
-1001|Tvoja koda za CollabRater
-1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
-1003|Prijava v CollabRater
-1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
-1005|Tvoj račun za CollabRater je pripravljen
-1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
-1007|Tvoj račun CollabRater bo kmalu izbrisan
-1008|CollabRater ne uporabljaš že več kot 5 mesecev. Računi, ki se ne uporabljajo 6 mesecev, se izbrišejo.\n\nDatum izbrisa: {date}\n\nČe želiš račun obdržati, odpri CollabRater in se prijavi pred tem dnem. Če ga ne želiš več, ti ni treba storiti ničesar.\n\nKlepeti v tvoji napravi se ne izbrišejo.
-598|Preverjanje: {name}
-599|Kopiraj ves klepet
-600|Besedilo in viri so kopirani. Zdaj jih lahko prilepiš.
-601|Ta klepet je predolg za kopiranje. Raje ga shrani kot Word ali PDF.
-602|Vse v eni datoteki: besedilo, viri, slike in datoteke
-603|Samo besedilo in viri, za lepljenje drugam
-604|Datoteka z vsem zavzame približno {size} v tej napravi.
-605|Knjižnica
-606|Slik še ni. Tukaj bodo prikazane slike, ki jih dodaš, in slike, ki jih naredijo UI.
-607|Samo slike in diagrami, kot datoteke
-608|Slika je kopirana. Zdaj jo lahko prilepiš.
 671|Bližnji vzhod
 672|Načrtovana opravila
 673|Kaj naj naredijo UI?
@@ -750,3 +742,15 @@
 755|Samo tukaj
 756|Vse kopije
 757|Vrnilo se je, vendar tega ni bilo mogoče shraniti v tej napravi. Sprosti prostor in nato varnostno kopijo obnovi še enkrat.
+758|Razloži mi mizo
+759|Poslušaj znova
+760|Vprašaj o CollabRaterju
+761|ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI
+1001|Tvoja koda za CollabRater
+1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
+1003|Prijava v CollabRater
+1004|Nekdo se je poskusil prijaviti v CollabRater s tem e-naslovom, vendar ta še nima računa.\n\nČe si bil to ti, odpri aplikacijo in izberi Ustvari račun. Če nisi bil, prezri to sporočilo.
+1005|Tvoj račun za CollabRater je pripravljen
+1006|Na vrsti si. Odpri CollabRater in se prijavi s tem e-naslovom.
+1007|Tvoj račun CollabRater bo kmalu izbrisan
+1008|CollabRater ne uporabljaš že več kot 5 mesecev. Računi, ki se ne uporabljajo 6 mesecev, se izbrišejo.\n\nDatum izbrisa: {date}\n\nČe želiš račun obdržati, odpri CollabRater in se prijavi pred tem dnem. Če ga ne želiš več, ti ni treba storiti ničesar.\n\nKlepeti v tvoji napravi se ne izbrišejo.

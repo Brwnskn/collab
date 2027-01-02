@@ -45,11 +45,35 @@ CollabRater funciona en Windows y en Android 9 o posterior.
 No hay ninguna contraseña que recordar. En los días de mucha actividad, puede que las personas nuevas tengan que esperar su turno. Te avisamos por correo cuando te toque.
 ## Iniciar sesión en otro dispositivo
 Instala CollabRater allí, elige Ya tengo una cuenta y escribe el mismo correo. Tu plan va contigo. Tus chats y documentos no, porque se quedan en el dispositivo donde los creaste. Para pasarlos, usa Hacer copia de seguridad en el dispositivo antiguo y Restaurar en el nuevo.
+## Ver dónde tienes la sesión iniciada
+Toca la figurita de la parte superior del menú para abrir Tu cuenta. En Dispositivos con sesión iniciada ves cada dispositivo que usa tu cuenta.
+Cerrar sesión cierra la sesión en este dispositivo. Cerrar sesión en todas partes la cierra en todos.
 ## Tu primer chat
 1. Toca Elige tus IA, luego una IA, y carga su clave. Entonces se sienta a tu mesa.
 2. Escribe lo que quieras en el cuadro de mensaje.
 3. Toca Enviar.
 Ninguna IA dirige la mesa. Cada una responde, y tú decides.
+
+# Conoce la mesa
+## Deja que CollabRater te enseñe
+CollabRater puede explicarte la mesa en voz alta, paso a paso. Para eso no necesita ninguna IA ni ninguna clave.
+1. Abre el menú, toca Más y luego Ayuda.
+2. Toca Explícame la mesa. Cada paso se lee en voz alta, y las palabras están en la pantalla.
+3. Toca Continuar, Atrás o Escuchar otra vez. Con Detener las voces se queda en silencio.
+Cada tema de esta ayuda tiene Escuchar. Tócalo y CollabRater te explica esa función en voz alta.
+Al final, toca Preguntar sobre CollabRater y escribe tu pregunta. Entonces una IA de tu mesa te lo explica a partir de esta ayuda. También puedes preguntar en cualquier momento, por escrito o de viva voz. Si una IA dice algo distinto de esta ayuda, haz caso a la ayuda.
+## Tú eres el anfitrión
+Esta es tu mesa. Tú eres el anfitrión y decides qué IA se sientan aquí y qué hace cada una. Ninguna IA manda.
+## Traer una IA a la mesa
+Abre el menú y toca Elige tus IA. Luego toca una IA. Si aún no tiene clave, CollabRater te enseña cómo conseguirla. Algunas empresas te dan una gratis. Con su clave, la IA toma asiento.
+## Haz tu pregunta
+Escribe en el cuadro de mensaje y toca Enviar. Responden todas las IA de la mesa. Para preguntar solo a una, toca antes su recuadro. Para hablar en lugar de escribir, toca Hablar.
+## Compara las respuestas
+Cada IA tiene su propio color, así siempre ves quién habla. Mira las fuentes debajo de una respuesta. Cuando te guste una, toca Aceptar esta respuesta. Con Combinar en una sola respuesta haces una sola respuesta de todas.
+## Cambiar una IA o hablar a solas con ella
+Abre el menú y toca el nombre de la IA. Sustituir da su sitio a otra IA, que recibe la conversación hasta ese momento. Privado te permite hablar a solas con esta IA.
+## Encuentra tu trabajo y pide ayuda
+En el menú encuentras Trabajos terminados y Biblioteca, con tus imágenes y archivos. Tus chats se quedan en este dispositivo. Si no sabes cómo funciona algo, pregunta a una IA de tu mesa o abre Ayuda en Más.
 
 # La Mesa redonda
 ## Qué es la Mesa redonda
@@ -115,6 +139,11 @@ No todas las aplicaciones funcionan igual. Algunas siguen trabajando en segundo 
 Puedes comprobarlo en los ajustes de tu teléfono, en Aplicaciones y luego CollabRater. El uso de la batería no debe estar restringido y las notificaciones deben estar permitidas. El teléfono tiene que estar encendido y con internet. Si bloqueaste tus claves con una contraseña, el trabajo espera hasta que abras la aplicación.
 Si la IA elegida no está lista, por ejemplo porque falta su clave, el trabajo no se hace y la app lo dice. Ninguna otra IA ocupa su lugar.
 ## Finanzas personales
+Apunta lo que entra y lo que sale, y mira lo que queda este mes.
+1. Abre el menú, toca Más y luego Finanzas personales.
+2. Elige Gasto o Ingreso.
+3. Escribe la cantidad y para qué fue, y toca Añadir.
+Arriba ves Queda este mes. Toca la X junto a una entrada para borrarla.
 Solo tú ves esto. Se queda en este dispositivo y ninguna IA lo lee.
 ## Añadir cualquier IA
 ¿Falta una IA? Si su empresa tiene una dirección para aplicaciones que funciona como la de OpenAI, puedes añadirla aquí. La web de la empresa muestra la dirección y te da la clave.
@@ -165,11 +194,16 @@ Google AI Pro incluye 10 dólares al mes en créditos de Gemini, y Ultra incluye
 4. En CollabRater, abre Ajustes y luego Añadir clave. Pega la clave en Gemini y toca Probar y guardar.
 Cuando se acaban los créditos, Google usa después tu depósito.
 ## Gastar menos con tu propia clave
-Usa las IA gratis para las tareas pequeñas y reserva una IA de pago para lo difícil, como dirigir el grupo. Los chats cortos cuestan menos que los largos, porque los mensajes anteriores se envían de nuevo cada vez.
+Usa las IA gratis para las tareas pequeñas y reserva una IA de pago para lo difícil, como revisar el trabajo de las demás. Los chats cortos cuestan menos que los largos, porque los mensajes anteriores se envían de nuevo cada vez.
 ## Quién es responsable de tus claves
 Tú. CollabRater no entrega claves y no responde por ellas, por cómo se usan ni por lo que cuestan. Sigue las reglas de la empresa que te dio la clave y no la compartas nunca.
 ## Mantener seguras tus claves
 Tus claves se quedan bloqueadas en este dispositivo y nunca llegan a CollabRater. Para más protección, toca Proteger mis claves con una contraseña. Entonces la escribes una vez cada vez que abres la app. Una contraseña perdida no se puede recuperar, pero puedes volver a añadir tus claves. No compartas nunca una clave con nadie.
+## Quitar una clave
+Abre Ajustes y luego Añadir clave. Busca la IA y toca Quitar esta clave. Deja la mesa, y lo que escribió se queda. La clave en sí sigue funcionando hasta que la borres en la web de la empresa.
+Si ya no quieres una contraseña para tus claves, toca Dejar de proteger mis claves en la misma página.
+## Por qué la aplicación pregunta dónde vives
+Algunas empresas dan claves gratis solo en algunas partes del mundo. Tu respuesta decide qué IA aparecen como gratis. La aplicación nunca pide tu dirección.
 ## Vigilar lo que gastas
 CollabRater no lleva la cuenta de lo que te cobran las empresas de IA, porque sus precios pueden cambiar en cualquier momento. Mira tu factura en el sitio web de cada empresa. La mayoría te deja fijar allí un límite de gasto. Hazlo antes de usar una clave de pago.
 
@@ -346,6 +380,11 @@ Hasta 8 personas se ven y se oyen. La imagen y el sonido van cifrados por el cam
 3. Toca Copiar y envía la invitación a los demás.
 4. Los demás la pegan en el mismo lugar y tocan Unirse a la llamada.
 5. Si cierras la ventana, la llamada termina.
+## Los botones de una videollamada
+Micrófono: apaga o enciende tu sonido.
+Cámara: apaga o enciende tu imagen.
+Otra cámara: cambia entre la cámara delantera y la trasera en un teléfono o una tableta.
+Colgar: termina la llamada para ti.
 ## Videollamadas: cómo funcionan
 Estos botones abren Google Meet, Microsoft Teams o Zoom. Allí usas tu propia cuenta, y esa empresa gestiona la llamada con sus propias condiciones y precios.
 1. Abre el menú y toca Herramientas.
@@ -398,6 +437,11 @@ Escribe tu dirección de correo y una contraseña de aplicación, no tu contrase
 ¿Microsoft no abre tu buzón? En outlook.com, abre Configuración, Correo, Reenvío e IMAP, y activa IMAP. Después inténtalo de nuevo.
 Toca un archivo en un correo para abrirlo. Desde ahí puedes añadirlo a tu mensaje o guardarlo. Un archivo que la app no puede mostrar se guarda en tu dispositivo.
 Tu dispositivo habla directamente con tu empresa de correo, y B² no ve nada. La contraseña queda bloqueada en este dispositivo y no está en ninguna copia de seguridad. Las IA solo ven un correo cuando lo añades a un mensaje. Leer aquí no cambia nada en tu buzón. Con Microsoft inicias sesión en la propia página de Microsoft, y CollabRater nunca ve tu contraseña.
+## Responder, ver correos antiguos y desconectar
+Responder: abre un correo nuevo para el remitente. Lo terminas y lo envías en tu propia aplicación de correo.
+Mostrar correos más antiguos: muestra más de tu bandeja de entrada.
+Comprobar de nuevo: busca correos nuevos.
+Desconectar este correo: quita de CollabRater tu cuenta de correo y su contraseña. Tus correos siguen en tu empresa de correo.
 
 # Trabajar con código
 ## Pedir código

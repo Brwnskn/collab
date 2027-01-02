@@ -733,5 +733,9 @@
   "alsoElsewhere": "Wybrano: {n}. Niektóre są używane też w innych czatach lub projektach. „Tylko tutaj” ich nie rusza. „Każda kopia” usuwa je wszędzie i na zawsze.",
   "onlyHere": "Tylko tutaj",
   "everyCopy": "Każda kopia",
-  "restoreNotSaved": "Wróciło, ale nie udało się tego zapisać na tym urządzeniu. Zrób miejsce, a potem przywróć kopię zapasową jeszcze raz."
+  "restoreNotSaved": "Wróciło, ale nie udało się tego zapisać na tym urządzeniu. Zrób miejsce, a potem przywróć kopię zapasową jeszcze raz.",
+  "teachMe": "Objaśnij mi stół",
+  "teachAgain": "Posłuchaj jeszcze raz",
+  "teachAsk": "Zapytaj o CollabRater",
+  "helpSigns": "ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI"
 }

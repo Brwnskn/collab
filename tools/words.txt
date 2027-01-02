@@ -678,3 +678,7 @@ alsoElsewhere|{n} selected. Some are also used in other chats or projects. Only 
 onlyHere|Only here|Nur hier
 everyCopy|Every copy|Jede Kopie
 restoreNotSaved|It came back, but it could not be saved on this device. Make room, and then restore the backup again.|Es ist wieder da, ließ sich aber auf diesem Gerät nicht speichern. Schaffe Platz und stelle das Backup dann noch einmal wieder her.
+teachMe|Teach me the table|Erklär mir den Tisch
+teachAgain|Hear it again|Noch einmal hören
+teachAsk|Ask about CollabRater|Frag zu CollabRater
+helpSigns|this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs|diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs
