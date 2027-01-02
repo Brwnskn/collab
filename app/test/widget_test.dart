@@ -133,11 +133,13 @@ class _SlowPayApi extends PracticeApi {
   Future<String> checkout(String token) => answer.future;
 }
 
-/// A phone that is still putting the voice in place.
+/// A phone that is still putting the voice in place, one where that failed, or one where it is done.
 class _SlowVoice extends InsideVoice {
+  _SlowVoice(this.answer);
+  final Future<int> Function() answer;
   final fetched = <String>[];
   @override
-  Future<int> toFetch(String language) => Completer<int>().future;
+  Future<int> toFetch(String language) => answer();
   @override
   Future<void> get(String language) async => fetched.add(language);
 }
@@ -5551,8 +5553,15 @@ void main() {
     }
   });
 
-  testWidgets('Next on the first page works at once, also while the voice is still being put in place, and downloads nothing', (tester) async {
-    final before = insideVoice, slow = _SlowVoice();
+  // ChatGPT's check, Jan 1, 2027: Next never downloads, whatever became of the voice.
+  for (final (how, answer) in <(String, Future<int> Function())>[
+    ('is still being put in place', () => Completer<int>().future),
+    ('could not be put in place', () async => throw const FileSystemException('full')),
+    ('is there', () async => 0),
+    ('has to be downloaded', () async => 40),
+  ]) {
+  testWidgets('Next on the first page works at once and downloads nothing, while the voice $how', (tester) async {
+    final before = insideVoice, slow = _SlowVoice(answer);
     insideVoice = slow;
     addTearDown(() => insideVoice = before);
     final store = MemoryStore();
@@ -5568,6 +5577,7 @@ void main() {
     expect(find.byKey(const Key('email')), findsOneWidget);
     expect(slow.fetched, isEmpty);
   });
+  }
 
   testWidgets('a new person picks the language first, and is asked only once', (tester) async {
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
