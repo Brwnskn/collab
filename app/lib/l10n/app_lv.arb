@@ -766,5 +766,12 @@
   "projectAll": "Atlasīt visus redzamos",
   "projectAsk": "Vispirms uzraksti jautājumu.",
   "autoSeatLabel": "MI jaunā sarunā",
-  "autoSeatNote": "Pēc noklusējuma viens MI ar bezmaksas atslēgas iespēju. Izvēlies no nulles līdz ierīces maksimumam. Tikai maksas MI netiek pievienoti automātiski; pakalpojuma sniedzējs var iekasēt maksu atbilstoši tavam plānam."
+  "autoSeatNote": "Pēc noklusējuma viens MI ar bezmaksas atslēgas iespēju. Izvēlies no nulles līdz ierīces maksimumam. Tikai maksas MI netiek pievienoti automātiski; pakalpojuma sniedzējs var iekasēt maksu atbilstoši tavam plānam.",
+  "projectChanges": "Skati, kas mainījies",
+  "projectOld": "Vecā versija",
+  "projectNew": "Jaunā versija",
+  "projectSame": "Nekas nav mainījies.",
+  "projectLegend": "Rindas ar + ir jaunas. Rindu ar − vairs nav.",
+  "projectFileNew": "Jauns fails",
+  "projectFileGone": "Faila vairs nav"
 }

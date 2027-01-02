@@ -470,7 +470,7 @@ Jekk timmarka aktar milli joqgħod, CollabRater jibagħtu waħdu f’diversi mes
 ## Żomm kodiċi li kitbet IA
 Taħt ir-risposta tal-IA agħfas “Żomm fil-proġett”. Agħtiha isem b’estensjoni, bħal answer.md jew main.dart. Ir-risposta kollha tibqa’ fil-proġett eżatt kif kitbitha l-IA. Imbagħad immarkaha fil-messaġġ li jmiss, u IA oħra tista’ tiċċekkjaha. Dan jaħdem biss f’chat li tkun ta’ proġett.
 ## Qabbel żewġ verżjonijiet
-Kull ZIP u kull risposta miżmuma għandha marka tas-swaba’, imsejħa SHA-256: ringiela ta’ ittri u numri. L-istess marka tfisser li ma nbidel xejn. Verżjoni ġdida qatt ma tieħu post waħda qadima. L-app ma timmarkax id-differenzi għalik. Immarka l-parti l-qadima u l-ġdida f’messaġġ wieħed u staqsi lil IA x’inbidel.
+Kull ZIP u kull risposta miżmuma għandha marka tas-swaba’, imsejħa SHA-256: ringiela ta’ ittri u numri. L-istess marka tfisser li ma nbidel xejn. Verżjoni ġdida qatt ma tieħu post waħda qadima. Biex tara l-bidliet, iftaħ il-proġett u agħfas “Ara x’inbidel”. Il-linji b’+ huma ġodda. Il-linji b’− m’għadhomx hemm. L-ebda IA ma tiġi mistoqsija, għalhekk ma jiswa xejn. Immarka l-parti l-qadima u l-ġdida f’messaġġ wieħed u staqsi lil IA x’inbidel.
 ## Kemm jiswew il-fajls maqsuma
 Li ddaħħal, iżżomm u tagħżel fajls hu b’xejn. Meta tibgħathom, kull IA li tirrispondi taqrahom biċ-ċavetta tiegħek, u l-kumpanija tagħha tista’ titolbok flus. Aktar fajls u aktar IA jiswew aktar, għalhekk immarka biss dak li għandek bżonn. CollabRater ma jpoġġix limitu fuq l-infiq. Ara l-kont tiegħek mal-kumpanija tal-IA, u poġġi limitu hemm jekk tista’.
 ## Żomm il-fajls sigrieti sikuri

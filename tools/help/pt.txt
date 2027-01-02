@@ -471,7 +471,7 @@ Se marcares mais do que cabe, o CollabRater envia-o sozinho em várias mensagens
 ## Guardar código escrito por uma IA
 Por baixo da resposta da IA, toca em “Guardar no projeto”. Dá-lhe um nome com extensão, como answer.md ou main.dart. A resposta inteira fica no projeto tal como a IA a escreveu. Depois marca-a na próxima mensagem e outra IA pode verificá-la. Isto só funciona num chat que pertence a um projeto.
 ## Comparar duas versões
-Cada ZIP e cada resposta guardada tem uma impressão digital, chamada SHA-256: uma fila de letras e números. A mesma impressão quer dizer que nada mudou. Uma versão nova nunca substitui uma antiga. A app não assinala as diferenças por ti. Marca a parte antiga e a nova numa só mensagem e pergunta a uma IA o que mudou.
+Cada ZIP e cada resposta guardada tem uma impressão digital, chamada SHA-256: uma fila de letras e números. A mesma impressão quer dizer que nada mudou. Uma versão nova nunca substitui uma antiga. Para ver as mudanças, abre o projeto e toca em “Ver o que mudou”. As linhas com + são novas. As linhas com − desapareceram. Nenhuma IA é consultada, por isso não custa nada. Marca a parte antiga e a nova numa só mensagem e pergunta a uma IA o que mudou.
 ## Quanto custam os ficheiros partilhados
 Trazer, guardar e escolher ficheiros é grátis. Quando os envias, cada IA que responde lê-os com a tua própria chave, e a empresa dela pode cobrar-te. Mais ficheiros e mais IA custam mais, por isso marca só o que precisas. O CollabRater não põe um limite de gastos. Vê a tua conta na empresa da IA e define lá um limite, se for possível.
 ## Proteger os ficheiros secretos

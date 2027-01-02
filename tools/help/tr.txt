@@ -471,7 +471,7 @@ Sığandan fazlasını işaretlersen CollabRater bunu kendiliğinden birbiri ard
 ## Yapay zekânın yazdığı kodu kaydet
 Cevabın altında “Projeye kaydet” düğmesine dokun. answer.md veya main.dart gibi uzantılı bir ad ver. Cevabın tamamı yazıldığı gibi projede kalır. Sonra bir sonraki mesajında onu işaretle, başka bir yapay zekâ kontrol edebilir. Bu yalnızca bir projeye ait sohbette çalışır.
 ## İki sürümü karşılaştır
-Her ZIP’in ve kaydedilen her cevabın SHA-256 adlı bir parmak izi vardır: bir dizi harf ve rakam. Aynı parmak izi hiçbir şeyin değişmediği anlamına gelir. Yeni sürüm eskisinin yerine asla geçmez. Uygulama farkları senin için işaretlemez. Eski ve yeni parçayı tek mesajda işaretle ve bir yapay zekâya neyin değiştiğini sor.
+Her ZIP’in ve kaydedilen her cevabın SHA-256 adlı bir parmak izi vardır: bir dizi harf ve rakam. Aynı parmak izi hiçbir şeyin değişmediği anlamına gelir. Yeni sürüm eskisinin yerine asla geçmez. Değişiklikleri görmek için projeyi aç ve “Neyin değiştiğini gör” düğmesine dokun. + işaretli satırlar yeni. − işaretli satırlar artık yok. Hiçbir yapay zekâya sorulmaz, bu yüzden ücreti yoktur. Eski ve yeni parçayı tek mesajda işaretle ve bir yapay zekâya neyin değiştiğini sor.
 ## Paylaşılan dosyalar ne kadar tutar
 Dosya getirmek, kaydetmek ve seçmek ücretsizdir. Gönderdiğinde cevap veren her yapay zekâ onları senin anahtarınla okur ve şirketi senden ücret alabilir. Daha çok dosya ve daha çok yapay zekâ daha pahalıdır, bu yüzden yalnızca gerekeni işaretle. CollabRater harcama sınırı koymaz. Yapay zekâ şirketindeki hesabına bak ve mümkünse sınırı orada koy.
 ## Gizli dosyaları koru

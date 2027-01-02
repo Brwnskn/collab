@@ -22,6 +22,7 @@ import 'help.dart' show PassKeysNote;
 import 'models.dart';
 import 'pay.dart';
 import 'project_archive.dart';
+import 'project_changes.dart';
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -1450,6 +1451,12 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                         onPressed: w.busy ? null : () => importProjectZip(context, w, p),
                         child: Text(t.projectZip),
                       ),
+                      if (p.files.where((f) => f.projectSource).length > 1)
+                        TextButton(
+                          key: Key('project-changes-${p.id}'),
+                          onPressed: () => showProjectChanges(context, p),
+                          child: Text(t.projectChanges),
+                        ),
                       TextButton(
                         onPressed: () async {
                           final f = await chooseFile(context);

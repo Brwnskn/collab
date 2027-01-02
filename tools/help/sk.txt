@@ -471,7 +471,7 @@ Ak zaškrtneš viac, ako sa zmestí, CollabRater to sám pošle vo viacerých sp
 ## Uložiť kód, ktorý napísala AI
 Pod odpoveďou AI ťukni na „Uložiť do projektu“. Daj jej názov s príponou, napríklad answer.md alebo main.dart. Celá odpoveď zostane v projekte presne tak, ako ju AI napísala. Potom ju zaškrtni v ďalšej správe a iná AI ju môže skontrolovať. Funguje to len v čete, ktorý patrí k projektu.
 ## Porovnať dve verzie
-Každý ZIP a každá uložená odpoveď má odtlačok nazývaný SHA-256: rad písmen a číslic. Rovnaký odtlačok znamená, že sa nič nezmenilo. Nová verzia nikdy nenahradí starú. Aplikácia rozdiely sama neoznačí. Zaškrtni starú a novú časť v jednej správe a opýtaj sa AI, čo sa zmenilo.
+Každý ZIP a každá uložená odpoveď má odtlačok nazývaný SHA-256: rad písmen a číslic. Rovnaký odtlačok znamená, že sa nič nezmenilo. Nová verzia nikdy nenahradí starú. Ak chceš vidieť zmeny, otvor projekt a ťukni na „Zobraziť zmeny“. Riadky s + sú nové. Riadky s − už nie sú. Žiadnej AI sa pritom nič neposiela, takže to nič nestojí. Zaškrtni starú a novú časť v jednej správe a opýtaj sa AI, čo sa zmenilo.
 ## Koľko stoja zdieľané súbory
 Pridať, uložiť a vybrať súbory nič nestojí. Keď ich odošleš, každá AI, ktorá odpovedá, ich číta tvojím kľúčom a jej firma ti môže niečo účtovať. Viac súborov a viac AI stojí viac, preto zaškrtni len to, čo potrebuješ. CollabRater nenastavuje limit výdavkov. Pozri si svoj účet vo firme AI a nastav limit tam, ak sa to dá.
 ## Chrániť tajné súbory

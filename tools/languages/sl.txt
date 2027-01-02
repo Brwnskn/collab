@@ -783,3 +783,10 @@
 1008|CollabRater ne uporabljaš že več kot 5 mesecev. Računi, ki se ne uporabljajo 6 mesecev, se izbrišejo.\n\nDatum izbrisa: {date}\n\nČe želiš račun obdržati, odpri CollabRater in se prijavi pred tem dnem. Če ga ne želiš več, ti ni treba storiti ničesar.\n\nKlepeti v tvoji napravi se ne izbrišejo.
 789|UI v novem klepetu
 790|Privzeto ena UI z možnostjo brezplačnega ključa. Izberi od nič do največjega števila naprave. Izključno plačljive UI se ne dodajajo samodejno; ponudnik lahko zaračuna po tvojem paketu.
+791|Poglej, kaj se je spremenilo
+792|Stara različica
+793|Nova različica
+794|Nič se ni spremenilo.
+795|Vrstice s + so nove. Vrstic z − ni več.
+796|Nova datoteka
+797|Datoteke ni več

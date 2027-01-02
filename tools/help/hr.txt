@@ -471,7 +471,7 @@ Ako označiš više nego što stane, CollabRater to sam šalje u više poruka, j
 ## Spremi kod koji je napisao AI
 Ispod odgovora dodirni „Spremi u projekt“. Daj mu naziv s nastavkom, na primjer answer.md ili main.dart. Cijeli odgovor ostaje u projektu točno onako kako je napisan. Zatim ga označi u sljedećoj poruci i drugi AI može ga provjeriti. To radi samo u razgovoru koji pripada projektu.
 ## Usporedi dvije verzije
-Svaki ZIP i svaki spremljeni odgovor ima otisak zvan SHA-256: niz slova i brojeva. Isti otisak znači da ništa nije promijenjeno. Nova verzija nikad ne zamjenjuje staru. Aplikacija ne označava razlike umjesto tebe. Označi stari i novi dio u jednoj poruci i pitaj AI što se promijenilo.
+Svaki ZIP i svaki spremljeni odgovor ima otisak zvan SHA-256: niz slova i brojeva. Isti otisak znači da ništa nije promijenjeno. Nova verzija nikad ne zamjenjuje staru. Za prikaz promjena otvori projekt i dodirni „Pogledaj što se promijenilo“. Redci s + su novi. Redaka s − više nema. Ne pita se nijedna AI, pa ne košta ništa. Označi stari i novi dio u jednoj poruci i pitaj AI što se promijenilo.
 ## Koliko stoje podijeljene datoteke
 Uvoz, spremanje i odabir datoteka je besplatan. Kad ih pošalješ, svaki AI koji odgovara čita ih tvojim ključem i njegova tvrtka ti može naplatiti. Više datoteka i više AI-ja stoji više, pa označi samo ono što trebaš. CollabRater ne postavlja granicu potrošnje. Pogledaj svoj račun kod AI tvrtke i ondje postavi granicu ako je moguće.
 ## Zaštiti tajne datoteke

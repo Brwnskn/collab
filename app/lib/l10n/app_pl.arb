@@ -766,5 +766,12 @@
   "projectAll": "Zaznacz wszystkie widoczne",
   "projectAsk": "Najpierw napisz pytanie.",
   "autoSeatLabel": "AI w nowym czacie",
-  "autoSeatNote": "Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu."
+  "autoSeatNote": "Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu.",
+  "projectChanges": "Zobacz, co się zmieniło",
+  "projectOld": "Stara wersja",
+  "projectNew": "Nowa wersja",
+  "projectSame": "Nic się nie zmieniło.",
+  "projectLegend": "Wiersze z + są nowe. Wierszy z − już nie ma.",
+  "projectFileNew": "Nowy plik",
+  "projectFileGone": "Pliku już nie ma"
 }

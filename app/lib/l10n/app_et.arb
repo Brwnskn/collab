@@ -766,5 +766,12 @@
   "projectAll": "Vali kõik näidatud",
   "projectAsk": "Kirjuta kõigepealt oma küsimus.",
   "autoSeatLabel": "TI-d uues vestluses",
-  "autoSeatNote": "Vaikimisi üks tasuta võtme võimalusega TI. Vali nullist seadme maksimumini. Tasulisi TI-sid ei lisata automaatselt; teenusepakkuja võib sinu paketi alusel tasu võtta."
+  "autoSeatNote": "Vaikimisi üks tasuta võtme võimalusega TI. Vali nullist seadme maksimumini. Tasulisi TI-sid ei lisata automaatselt; teenusepakkuja võib sinu paketi alusel tasu võtta.",
+  "projectChanges": "Vaata, mis muutus",
+  "projectOld": "Vana versioon",
+  "projectNew": "Uus versioon",
+  "projectSame": "Midagi ei muutunud.",
+  "projectLegend": "Read märgiga + on uued. Ridu märgiga − enam ei ole.",
+  "projectFileNew": "Uus fail",
+  "projectFileGone": "Faili enam ei ole"
 }

@@ -471,7 +471,7 @@ Jos merkitset enemmän kuin mahtuu, CollabRater lähettää sen itse useassa vie
 ## Tallenna tekoälyn kirjoittama koodi
 Napauta vastauksen alla ”Tallenna projektiin”. Anna nimi, jossa on pääte, kuten answer.md tai main.dart. Koko vastaus säilyy projektissa täsmälleen sellaisena kuin se kirjoitettiin. Merkitse se sitten seuraavassa viestissäsi, niin toinen tekoäly voi tarkistaa sen. Tämä toimii vain keskustelussa, joka kuuluu projektiin.
 ## Vertaa kahta versiota
-Jokaisella ZIP-tiedostolla ja tallennetulla vastauksella on sormenjälki nimeltä SHA-256: rivi kirjaimia ja numeroita. Sama sormenjälki tarkoittaa, että mikään ei ole muuttunut. Uusi versio ei koskaan korvaa vanhaa. Sovellus ei merkitse eroja puolestasi. Merkitse vanha ja uusi osa samaan viestiin ja kysy tekoälyltä, mikä muuttui.
+Jokaisella ZIP-tiedostolla ja tallennetulla vastauksella on sormenjälki nimeltä SHA-256: rivi kirjaimia ja numeroita. Sama sormenjälki tarkoittaa, että mikään ei ole muuttunut. Uusi versio ei koskaan korvaa vanhaa. Näet muutokset avaamalla projektin ja napauttamalla ”Katso, mikä muuttui”. Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu. Tekoälyltä ei kysytä mitään, joten se ei maksa mitään. Merkitse vanha ja uusi osa samaan viestiin ja kysy tekoälyltä, mikä muuttui.
 ## Mitä jaetut tiedostot maksavat
 Tiedostojen tuominen, tallentaminen ja valitseminen on ilmaista. Kun lähetät ne, jokainen vastaava tekoäly lukee ne omalla avaimellasi, ja sen yritys voi veloittaa sinua. Useampi tiedosto ja useampi tekoäly maksavat enemmän, joten merkitse vain tarvitsemasi. CollabRater ei aseta kulurajaa. Katso tiliäsi tekoälyyrityksen palvelussa ja aseta raja siellä, jos se on mahdollista.
 ## Suojaa salaiset tiedostot

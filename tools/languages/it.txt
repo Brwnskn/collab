@@ -787,3 +787,10 @@
 1008|Non usi CollabRater da più di 5 mesi. Gli account che non vengono usati per 6 mesi vengono eliminati.\n\nData di eliminazione: {date}\n\nPer conservare il tuo account, apri CollabRater e accedi prima di quel giorno. Se non lo vuoi più, non devi fare nulla.\n\nLe chat sul tuo dispositivo non vengono eliminate.
 789|IA automatiche nelle nuove chat
 790|Per impostazione predefinita, un’IA con opzione di chiave gratuita. Scegli da zero al massimo del dispositivo. Le IA solo a pagamento non vengono aggiunte automaticamente; il fornitore può addebitare costi in base al tuo piano.
+791|Vedi cosa è cambiato
+792|Versione vecchia
+793|Versione nuova
+794|Non è cambiato nulla.
+795|Le righe con + sono nuove. Le righe con − non ci sono più.
+796|File nuovo
+797|Il file non c’è più

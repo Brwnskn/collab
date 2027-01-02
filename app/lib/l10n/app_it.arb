@@ -766,5 +766,12 @@
   "projectAll": "Seleziona tutti quelli mostrati",
   "projectAsk": "Scrivi prima la tua domanda.",
   "autoSeatLabel": "IA automatiche nelle nuove chat",
-  "autoSeatNote": "Per impostazione predefinita, un’IA con opzione di chiave gratuita. Scegli da zero al massimo del dispositivo. Le IA solo a pagamento non vengono aggiunte automaticamente; il fornitore può addebitare costi in base al tuo piano."
+  "autoSeatNote": "Per impostazione predefinita, un’IA con opzione di chiave gratuita. Scegli da zero al massimo del dispositivo. Le IA solo a pagamento non vengono aggiunte automaticamente; il fornitore può addebitare costi in base al tuo piano.",
+  "projectChanges": "Vedi cosa è cambiato",
+  "projectOld": "Versione vecchia",
+  "projectNew": "Versione nuova",
+  "projectSame": "Non è cambiato nulla.",
+  "projectLegend": "Le righe con + sono nuove. Le righe con − non ci sono più.",
+  "projectFileNew": "File nuovo",
+  "projectFileGone": "Il file non c’è più"
 }

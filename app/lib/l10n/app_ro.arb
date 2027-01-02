@@ -766,5 +766,12 @@
   "projectAll": "Selectează tot ce se vede",
   "projectAsk": "Scrie mai întâi întrebarea.",
   "autoSeatLabel": "IA în conversații noi",
-  "autoSeatNote": "Implicit, un IA cu opțiune de cheie gratuită. Alege de la zero la maximul dispozitivului. IA disponibile doar contra cost nu sunt adăugate automat; furnizorul poate percepe taxe conform planului tău."
+  "autoSeatNote": "Implicit, un IA cu opțiune de cheie gratuită. Alege de la zero la maximul dispozitivului. IA disponibile doar contra cost nu sunt adăugate automat; furnizorul poate percepe taxe conform planului tău.",
+  "projectChanges": "Vezi ce s-a schimbat",
+  "projectOld": "Versiunea veche",
+  "projectNew": "Versiunea nouă",
+  "projectSame": "Nu s-a schimbat nimic.",
+  "projectLegend": "Rândurile cu + sunt noi. Rândurile cu − nu mai sunt.",
+  "projectFileNew": "Fișier nou",
+  "projectFileGone": "Fișierul nu mai este"
 }

@@ -766,5 +766,12 @@
   "projectLast": "Füge jetzt alle Teile zusammen.",
   "projectPartly": "Nach {done} von {all} Teilen angehalten.",
   "projectAll": "Alle angezeigten auswählen",
-  "projectAsk": "Schreib zuerst deine Frage."
+  "projectAsk": "Schreib zuerst deine Frage.",
+  "projectChanges": "Änderungen ansehen",
+  "projectOld": "Alte Fassung",
+  "projectNew": "Neue Fassung",
+  "projectSame": "Nichts hat sich geändert.",
+  "projectLegend": "Zeilen mit + sind neu. Zeilen mit − sind weg.",
+  "projectFileNew": "Neue Datei",
+  "projectFileGone": "Datei ist weg"
 }

@@ -766,5 +766,12 @@
   "projectAll": "Görünenlerin hepsini seç",
   "projectAsk": "Önce sorunu yaz.",
   "autoSeatLabel": "Yeni sohbetlerde otomatik yapay zekâ sayısı",
-  "autoSeatNote": "Varsayılan olarak ücretsiz anahtar seçeneği olan bir yapay zekâ. Sıfırdan cihazın üst sınırına kadar seç. Yalnızca ücretli yapay zekâlar otomatik eklenmez; sağlayıcın planına göre ücret alabilir."
+  "autoSeatNote": "Varsayılan olarak ücretsiz anahtar seçeneği olan bir yapay zekâ. Sıfırdan cihazın üst sınırına kadar seç. Yalnızca ücretli yapay zekâlar otomatik eklenmez; sağlayıcın planına göre ücret alabilir.",
+  "projectChanges": "Neyin değiştiğini gör",
+  "projectOld": "Eski sürüm",
+  "projectNew": "Yeni sürüm",
+  "projectSame": "Hiçbir şey değişmedi.",
+  "projectLegend": "+ işaretli satırlar yeni. − işaretli satırlar artık yok.",
+  "projectFileNew": "Yeni dosya",
+  "projectFileGone": "Dosya artık yok"
 }

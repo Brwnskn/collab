@@ -766,5 +766,12 @@
   "projectAll": "Alles wat zichtbaar is selecteren",
   "projectAsk": "Schrijf eerst je vraag.",
   "autoSeatLabel": "Automatische AI’s in nieuwe chats",
-  "autoSeatNote": "Standaard één AI met een gratis sleuteloptie. Kies van nul tot het maximum van je apparaat. Uitsluitend betaalde AI’s worden niet automatisch toegevoegd; je aanbieder kan kosten rekenen volgens je abonnement."
+  "autoSeatNote": "Standaard één AI met een gratis sleuteloptie. Kies van nul tot het maximum van je apparaat. Uitsluitend betaalde AI’s worden niet automatisch toegevoegd; je aanbieder kan kosten rekenen volgens je abonnement.",
+  "projectChanges": "Bekijk wat er is veranderd",
+  "projectOld": "Oude versie",
+  "projectNew": "Nieuwe versie",
+  "projectSame": "Er is niets veranderd.",
+  "projectLegend": "Regels met + zijn nieuw. Regels met − zijn weg.",
+  "projectFileNew": "Nieuw bestand",
+  "projectFileGone": "Bestand is weg"
 }

@@ -471,7 +471,7 @@ Vink je meer aan dan er past, dan verstuurt CollabRater het vanzelf in meerdere 
 ## Code opslaan die een AI schreef
 Tik onder het antwoord van de AI op ‘Opslaan in project’. Geef het een naam met een extensie, zoals answer.md of main.dart. Het hele antwoord blijft in het project, precies zoals de AI het schreef. Vink het daarna aan in je volgende bericht, dan kan een andere AI het controleren. Dit werkt alleen in een chat die bij een project hoort.
 ## Twee versies vergelijken
-Elke ZIP en elk opgeslagen antwoord heeft een vingerafdruk, SHA-256 genoemd: een rij letters en cijfers. Dezelfde vingerafdruk betekent dat er niets is veranderd. Een nieuwe versie vervangt nooit een oude. De app markeert de verschillen niet voor je. Vink het oude en het nieuwe deel in één bericht aan en vraag een AI wat er is veranderd.
+Elke ZIP en elk opgeslagen antwoord heeft een vingerafdruk, SHA-256 genoemd: een rij letters en cijfers. Dezelfde vingerafdruk betekent dat er niets is veranderd. Een nieuwe versie vervangt nooit een oude. Open het project en tik op ‘Bekijk wat er is veranderd’ om de wijzigingen te zien. Regels met + zijn nieuw. Regels met − zijn weg. Er wordt geen AI gevraagd, dus het kost niets. Vink het oude en het nieuwe deel in één bericht aan en vraag een AI wat er is veranderd.
 ## Wat gedeelde bestanden kosten
 Bestanden binnenhalen, opslaan en kiezen is gratis. Als je ze verstuurt, leest elke AI die antwoordt ze met je eigen sleutel, en het bedrijf erachter kan kosten rekenen. Meer bestanden en meer AI’s kosten meer, dus vink alleen aan wat je nodig hebt. CollabRater stelt geen uitgavenlimiet in. Kijk in je account bij het AI-bedrijf en stel daar een limiet in als dat kan.
 ## Geheime bestanden beschermen

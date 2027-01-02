@@ -783,3 +783,10 @@
 1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.
 789|AI v novom chate
 790|Predvolene jedna AI s možnosťou bezplatného kľúča. Vyber od nuly po maximum zariadenia. Výlučne platené AI sa nepridávajú automaticky; poskytovateľ môže účtovať poplatky podľa tvojho plánu.
+791|Zobraziť zmeny
+792|Stará verzia
+793|Nová verzia
+794|Nič sa nezmenilo.
+795|Riadky s + sú nové. Riadky s − už nie sú.
+796|Nový súbor
+797|Súbor už nie je

@@ -766,5 +766,12 @@
   "projectAll": "选择所有显示的文件",
   "projectAsk": "请先写下你的问题。",
   "autoSeatLabel": "新聊天自动加入的 AI 数量",
-  "autoSeatNote": "默认加入一个提供免费密钥选项的 AI。可选择零到设备上限。仅限付费的 AI 不会自动加入；密钥提供商仍可能按你的套餐收费。"
+  "autoSeatNote": "默认加入一个提供免费密钥选项的 AI。可选择零到设备上限。仅限付费的 AI 不会自动加入；密钥提供商仍可能按你的套餐收费。",
+  "projectChanges": "查看更改",
+  "projectOld": "旧版本",
+  "projectNew": "新版本",
+  "projectSame": "没有任何更改。",
+  "projectLegend": "带 + 的行是新增的。带 − 的行已删除。",
+  "projectFileNew": "新文件",
+  "projectFileGone": "文件已删除"
 }

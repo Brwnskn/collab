@@ -766,5 +766,12 @@
   "projectAll": "Izberi vse prikazane",
   "projectAsk": "Najprej napiši vprašanje.",
   "autoSeatLabel": "UI v novem klepetu",
-  "autoSeatNote": "Privzeto ena UI z možnostjo brezplačnega ključa. Izberi od nič do največjega števila naprave. Izključno plačljive UI se ne dodajajo samodejno; ponudnik lahko zaračuna po tvojem paketu."
+  "autoSeatNote": "Privzeto ena UI z možnostjo brezplačnega ključa. Izberi od nič do največjega števila naprave. Izključno plačljive UI se ne dodajajo samodejno; ponudnik lahko zaračuna po tvojem paketu.",
+  "projectChanges": "Poglej, kaj se je spremenilo",
+  "projectOld": "Stara različica",
+  "projectNew": "Nova različica",
+  "projectSame": "Nič se ni spremenilo.",
+  "projectLegend": "Vrstice s + so nove. Vrstic z − ni več.",
+  "projectFileNew": "Nova datoteka",
+  "projectFileGone": "Datoteke ni več"
 }

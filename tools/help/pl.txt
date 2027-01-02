@@ -471,7 +471,7 @@ Jeśli zaznaczysz więcej, niż się zmieści, CollabRater sam wyśle to w kilku
 ## Zapisz kod napisany przez AI
 Pod odpowiedzią AI stuknij „Zapisz w projekcie”. Nadaj nazwę z rozszerzeniem, na przykład answer.md lub main.dart. Cała odpowiedź zostaje w projekcie dokładnie tak, jak ją napisano. Potem zaznacz ją w następnej wiadomości, a inna AI może ją sprawdzić. Działa to tylko w czacie, który należy do projektu.
 ## Porównaj dwie wersje
-Każdy ZIP i każda zapisana odpowiedź ma odcisk palca, zwany SHA-256: ciąg liter i cyfr. Ten sam odcisk oznacza, że nic się nie zmieniło. Nowa wersja nigdy nie zastępuje starej. Aplikacja nie zaznacza różnic za ciebie. Zaznacz starą i nową część w jednej wiadomości i zapytaj AI, co się zmieniło.
+Każdy ZIP i każda zapisana odpowiedź ma odcisk palca, zwany SHA-256: ciąg liter i cyfr. Ten sam odcisk oznacza, że nic się nie zmieniło. Nowa wersja nigdy nie zastępuje starej. Aby zobaczyć zmiany, otwórz projekt i stuknij „Zobacz, co się zmieniło”. Wiersze z + są nowe. Wierszy z − już nie ma. Żadna AI nie jest pytana, więc nic to nie kosztuje. Zaznacz starą i nową część w jednej wiadomości i zapytaj AI, co się zmieniło.
 ## Ile kosztują udostępnione pliki
 Dodawanie, zapisywanie i wybieranie plików jest bezpłatne. Gdy je wyślesz, każda AI, która odpowiada, czyta je twoim kluczem, a jej firma może pobrać opłatę. Więcej plików i więcej AI kosztuje więcej, więc zaznaczaj tylko to, co potrzebne. CollabRater nie ustawia limitu wydatków. Zajrzyj na swoje konto w firmie AI i ustaw limit tam, jeśli to możliwe.
 ## Chroń tajne pliki

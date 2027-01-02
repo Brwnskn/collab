@@ -471,7 +471,7 @@ Dacă bifezi mai mult decât încape, CollabRater îl trimite singur în mai mul
 ## Salvează codul scris de o IA
 Sub răspunsul IA, atinge „Salvează în proiect”. Dă-i un nume cu extensie, de exemplu answer.md sau main.dart. Tot răspunsul rămâne în proiect exact cum l-a scris IA. Apoi bifează-l în mesajul următor și altă IA îl poate verifica. Merge doar într-o conversație care ține de un proiect.
 ## Compară două versiuni
-Fiecare ZIP și fiecare răspuns salvat are o amprentă, numită SHA-256: un șir de litere și cifre. Aceeași amprentă înseamnă că nu s-a schimbat nimic. O versiune nouă nu o înlocuiește niciodată pe cea veche. Aplicația nu marchează diferențele în locul tău. Bifează partea veche și cea nouă într-un singur mesaj și întreabă o IA ce s-a schimbat.
+Fiecare ZIP și fiecare răspuns salvat are o amprentă, numită SHA-256: un șir de litere și cifre. Aceeași amprentă înseamnă că nu s-a schimbat nimic. O versiune nouă nu o înlocuiește niciodată pe cea veche. Ca să vezi schimbările, deschide proiectul și atinge „Vezi ce s-a schimbat”. Rândurile cu + sunt noi. Rândurile cu − nu mai sunt. Nicio IA nu este întrebată, deci nu costă nimic. Bifează partea veche și cea nouă într-un singur mesaj și întreabă o IA ce s-a schimbat.
 ## Cât costă fișierele împărțite
 Aducerea, salvarea și alegerea fișierelor sunt gratuite. Când le trimiți, fiecare IA care răspunde le citește cu cheia ta, iar compania ei îți poate cere bani. Mai multe fișiere și mai multe IA-uri costă mai mult, așa că bifează doar ce ai nevoie. CollabRater nu pune o limită de cheltuieli. Uită-te la contul tău la compania IA și pune o limită acolo, dacă se poate.
 ## Protejează fișierele secrete

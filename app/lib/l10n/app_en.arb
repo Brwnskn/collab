@@ -1453,5 +1453,12 @@
     }
   },
   "projectAll": "Select all that are shown",
-  "projectAsk": "Write your question first."
+  "projectAsk": "Write your question first.",
+  "projectChanges": "See what changed",
+  "projectOld": "Old version",
+  "projectNew": "New version",
+  "projectSame": "Nothing changed.",
+  "projectLegend": "Lines with + are new. Lines with − are gone.",
+  "projectFileNew": "New file",
+  "projectFileGone": "File is gone"
 }

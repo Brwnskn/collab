@@ -766,5 +766,12 @@
   "projectAll": "Roghnaigh gach ceann atá ar taispeáint",
   "projectAsk": "Scríobh do cheist ar dtús.",
   "autoSeatLabel": "IS i gcomhrá nua",
-  "autoSeatNote": "IS amháin le rogha eochrach saor in aisce de réir réamhshocraithe. Roghnaigh ó náid go huasmhéid an ghléis. Ní chuirtear IS íoctha leis go huathoibríoch; féadfaidh an soláthraí táille a ghearradh de réir do phlean."
+  "autoSeatNote": "IS amháin le rogha eochrach saor in aisce de réir réamhshocraithe. Roghnaigh ó náid go huasmhéid an ghléis. Ní chuirtear IS íoctha leis go huathoibríoch; féadfaidh an soláthraí táille a ghearradh de réir do phlean.",
+  "projectChanges": "Féach cad a d’athraigh",
+  "projectOld": "Seanleagan",
+  "projectNew": "Leagan nua",
+  "projectSame": "Níor athraigh aon rud.",
+  "projectLegend": "Tá línte le + nua. Tá línte le − imithe.",
+  "projectFileNew": "Comhad nua",
+  "projectFileGone": "Tá an comhad imithe"
 }

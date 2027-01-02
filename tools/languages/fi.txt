@@ -783,3 +783,10 @@
 1008|Et ole käyttänyt CollabRateria yli 5 kuukauteen. Tilit, joita ei käytetä 6 kuukauteen, poistetaan.\n\nPoistopäivä: {date}\n\nJos haluat pitää tilisi, avaa CollabRater ja kirjaudu sisään ennen tuota päivää. Jos et enää halua sitä, sinun ei tarvitse tehdä mitään.\n\nLaitteellasi olevia keskusteluja ei poisteta.
 789|Tekoälyt uudessa keskustelussa
 790|Oletuksena yksi tekoäly, jolle on tarjolla ilmainen avain. Valitse nollasta laitteen enimmäismäärään. Maksullisia tekoälyjä ei lisätä automaattisesti; palveluntarjoaja voi veloittaa tilauksesi mukaan.
+791|Katso, mikä muuttui
+792|Vanha versio
+793|Uusi versio
+794|Mikään ei muuttunut.
+795|Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu.
+796|Uusi tiedosto
+797|Tiedosto on poistettu

@@ -783,3 +783,10 @@
 1008|Nie korzystasz z CollabRater od ponad 5 miesięcy. Konta nieużywane przez 6 miesięcy są usuwane.\n\nData usunięcia: {date}\n\nAby zachować konto, otwórz CollabRater i zaloguj się przed tym dniem. Jeśli już go nie chcesz, nie musisz nic robić.\n\nCzaty na twoim urządzeniu nie są usuwane.
 789|AI w nowym czacie
 790|Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu.
+791|Zobacz, co się zmieniło
+792|Stara wersja
+793|Nowa wersja
+794|Nic się nie zmieniło.
+795|Wiersze z + są nowe. Wierszy z − już nie ma.
+796|Nowy plik
+797|Pliku już nie ma

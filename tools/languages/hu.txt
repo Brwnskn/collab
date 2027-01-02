@@ -783,3 +783,10 @@
 1008|Több mint 5 hónapja nem használtad a CollabRatert. A 6 hónapig nem használt fiókokat töröljük.\n\nTörlés dátuma: {date}\n\nHa meg szeretnéd tartani a fiókodat, nyisd meg a CollabRatert, és jelentkezz be e nap előtt. Ha már nincs rá szükséged, nem kell semmit tenned.\n\nAz eszközödön lévő csevegéseket nem töröljük.
 789|MI-k új beszélgetésben
 790|Alapértelmezésben egy ingyenes kulcsot kínáló MI. Válassz nullától az eszköz maximumáig. A csak fizetős MI-k nem kerülnek be automatikusan; a szolgáltató a csomagod szerint számlázhat.
+791|Változások megtekintése
+792|Régi változat
+793|Új változat
+794|Semmi sem változott.
+795|A + jelű sorok újak. A − jelű sorok eltűntek.
+796|Új fájl
+797|A fájl eltűnt

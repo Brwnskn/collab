@@ -766,5 +766,12 @@
   "projectAll": "Odaberi sve prikazane",
   "projectAsk": "Najprije napiši pitanje.",
   "autoSeatLabel": "AI u novom razgovoru",
-  "autoSeatNote": "Zadano jedna AI s mogućnošću besplatnog ključa. Odaberi od nule do maksimuma uređaja. Isključivo plaćene AI ne dodaju se automatski; pružatelj može naplatiti prema tvom planu."
+  "autoSeatNote": "Zadano jedna AI s mogućnošću besplatnog ključa. Odaberi od nule do maksimuma uređaja. Isključivo plaćene AI ne dodaju se automatski; pružatelj može naplatiti prema tvom planu.",
+  "projectChanges": "Pogledaj što se promijenilo",
+  "projectOld": "Stara verzija",
+  "projectNew": "Nova verzija",
+  "projectSame": "Ništa se nije promijenilo.",
+  "projectLegend": "Redci s + su novi. Redaka s − više nema.",
+  "projectFileNew": "Nova datoteka",
+  "projectFileGone": "Datoteke više nema"
 }

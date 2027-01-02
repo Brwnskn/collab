@@ -783,3 +783,10 @@
 1008|Nu ai folosit CollabRater de mai mult de 5 luni. Conturile care nu sunt folosite timp de 6 luni se șterg.\n\nData ștergerii: {date}\n\nCa să îți păstrezi contul, deschide CollabRater și conectează-te înainte de acea zi. Dacă nu îl mai vrei, nu trebuie să faci nimic.\n\nConversațiile de pe dispozitivul tău nu se șterg.
 789|IA în conversații noi
 790|Implicit, un IA cu opțiune de cheie gratuită. Alege de la zero la maximul dispozitivului. IA disponibile doar contra cost nu sunt adăugate automat; furnizorul poate percepe taxe conform planului tău.
+791|Vezi ce s-a schimbat
+792|Versiunea veche
+793|Versiunea nouă
+794|Nu s-a schimbat nimic.
+795|Rândurile cu + sunt noi. Rândurile cu − nu mai sunt.
+796|Fișier nou
+797|Fișierul nu mai este
