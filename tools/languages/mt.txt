@@ -783,3 +783,11 @@
 1008|Ilek ma tuża CollabRater għal aktar minn 5 xhur. Il-kontijiet li ma jintużawx għal 6 xhur jitħassru.\n\nData tat-tħassir: {date}\n\nBiex iżżomm il-kont tiegħek, iftaħ CollabRater u idħol qabel dak il-jum. Jekk ma tridux aktar, m’għandek bżonn tagħmel xejn.\n\nIċ-chats fuq it-tagħmir tiegħek ma jitħassrux.
 789|IA f’chat ġdid
 790|B’mod awtomatiku, IA waħda b’għażla ta’ ċavetta bla ħlas. Agħżel minn żero sal-massimu tal-apparat. IA bi ħlas biss ma jiżdidux awtomatikament; il-fornitur jista’ jitlob ħlas skont il-pjan tiegħek.
+791|Ara x’inbidel
+792|Verżjoni qadima
+793|Verżjoni ġdida
+794|Ma nbidel xejn.
+795|Il-linji b’+ huma ġodda. Il-linji b’− m’għadhomx hemm.
+796|Fajl ġdid
+797|Il-fajl m’għadux hemm
+798|↵ hija l-bidla tal-linja fi tmiem il-fajl. \r hija tmiem ta’ linja tal-Windows.

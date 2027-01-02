@@ -471,7 +471,7 @@ Ha többet jelölsz be, mint amennyi befér, a CollabRater magától több üzen
 ## MI által írt kód mentése
 Az MI válasza alatt koppints erre: „Mentés a projektbe”. Adj neki kiterjesztéses nevet, például answer.md vagy main.dart. A teljes válasz pontosan úgy marad a projektben, ahogy az MI írta. Ezután jelöld be a következő üzenetedben, és egy másik MI ellenőrizheti. Ez csak olyan csevegésben működik, amely egy projekthez tartozik.
 ## Két változat összehasonlítása
-Minden ZIP fájlnak és mentett válasznak van egy ujjlenyomata, a SHA-256: betűk és számok sora. Az azonos ujjlenyomat azt jelenti, hogy semmi sem változott. Az új változat soha nem írja felül a régit. Az alkalmazás nem jelöli meg helyetted a különbségeket. Jelöld be a régi és az új részt egy üzenetben, és kérdezz meg egy MI-t, mi változott.
+Minden ZIP fájlnak és mentett válasznak van egy ujjlenyomata, a SHA-256: betűk és számok sora. Az azonos ujjlenyomat azt jelenti, hogy semmi sem változott. Az új változat soha nem írja felül a régit. A változások megtekintéséhez nyisd meg a projektet, és koppints erre: „Változások megtekintése”. A + jelű sorok újak. A − jelű sorok eltűntek. A ↵ a sortörés a fájl végén. A \r a Windows sorvége. Egyetlen MI-t sem kérdez meg, ezért nem kerül semmibe. Jelöld be a régi és az új részt egy üzenetben, és kérdezz meg egy MI-t, mi változott.
 ## Mennyibe kerülnek a megosztott fájlok
 A fájlok behozása, mentése és kiválasztása ingyenes. Ha elküldöd őket, minden válaszoló MI a te kulcsoddal olvassa el, és a cége díjat számíthat fel. Több fájl és több MI többe kerül, ezért csak azt jelöld be, ami kell. A CollabRater nem állít be költési korlátot. Nézd meg a fiókodat az MI-cégnél, és ott állíts be korlátot, ha lehet.
 ## Titkos fájlok védelme

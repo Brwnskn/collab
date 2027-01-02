@@ -766,5 +766,13 @@
   "projectAll": "Vybrať všetky zobrazené",
   "projectAsk": "Najprv napíš svoju otázku.",
   "autoSeatLabel": "AI v novom chate",
-  "autoSeatNote": "Predvolene jedna AI s možnosťou bezplatného kľúča. Vyber od nuly po maximum zariadenia. Výlučne platené AI sa nepridávajú automaticky; poskytovateľ môže účtovať poplatky podľa tvojho plánu."
+  "autoSeatNote": "Predvolene jedna AI s možnosťou bezplatného kľúča. Vyber od nuly po maximum zariadenia. Výlučne platené AI sa nepridávajú automaticky; poskytovateľ môže účtovať poplatky podľa tvojho plánu.",
+  "projectChanges": "Zobraziť zmeny",
+  "projectOld": "Stará verzia",
+  "projectNew": "Nová verzia",
+  "projectSame": "Nič sa nezmenilo.",
+  "projectLegend": "Riadky s + sú nové. Riadky s − už nie sú.",
+  "projectFileNew": "Nový súbor",
+  "projectFileGone": "Súbor už nie je",
+  "projectLineEnd": "↵ je koniec riadka na konci súboru. \\r je koniec riadka vo Windows."
 }

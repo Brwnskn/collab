@@ -471,7 +471,7 @@ Om du bockar för mer än som får plats skickar CollabRater det själv i flera 
 ## Spara kod som en AI har skrivit
 Tryck på ”Spara i projektet” under AI:ns svar. Ge det ett namn med en filändelse, till exempel answer.md eller main.dart. Hela svaret blir kvar i projektet precis som AI:n skrev det. Bocka sedan för det i nästa meddelande, så kan en annan AI kontrollera det. Det fungerar bara i en chatt som hör till ett projekt.
 ## Jämför två versioner
-Varje ZIP-fil och varje sparat svar har ett fingeravtryck som kallas SHA-256: en rad bokstäver och siffror. Samma fingeravtryck betyder att inget har ändrats. En ny version ersätter aldrig en gammal. Appen markerar inte skillnaderna åt dig. Bocka för den gamla och den nya delen i ett meddelande och fråga en AI vad som har ändrats.
+Varje ZIP-fil och varje sparat svar har ett fingeravtryck som kallas SHA-256: en rad bokstäver och siffror. Samma fingeravtryck betyder att inget har ändrats. En ny version ersätter aldrig en gammal. Öppna projektet och tryck på ”Se vad som har ändrats” för att se ändringarna. Rader med + är nya. Rader med − är borta. ↵ är radbrytningen i slutet av filen. \r är ett radslut i Windows. Ingen AI tillfrågas, så det kostar ingenting. Bocka för den gamla och den nya delen i ett meddelande och fråga en AI vad som har ändrats.
 ## Vad delade filer kostar
 Det är gratis att hämta in, spara och välja filer. När du skickar dem läser varje AI som svarar dem med din egen nyckel, och företaget bakom kan ta betalt. Fler filer och fler AI:er kostar mer, så bocka bara för det du behöver. CollabRater sätter ingen gräns för utgifterna. Titta på ditt konto hos AI-företaget och sätt en gräns där om det går.
 ## Skydda hemliga filer

@@ -766,5 +766,13 @@
   "projectAll": "Välj alla som visas",
   "projectAsk": "Skriv din fråga först.",
   "autoSeatLabel": "Automatiska AI:er i nya chattar",
-  "autoSeatNote": "Som standard en AI med möjlighet till gratis nyckel. Välj från noll till enhetens maxantal. AI:er som enbart är betalda läggs inte till automatiskt; leverantören kan ta betalt enligt ditt abonnemang."
+  "autoSeatNote": "Som standard en AI med möjlighet till gratis nyckel. Välj från noll till enhetens maxantal. AI:er som enbart är betalda läggs inte till automatiskt; leverantören kan ta betalt enligt ditt abonnemang.",
+  "projectChanges": "Se vad som har ändrats",
+  "projectOld": "Gammal version",
+  "projectNew": "Ny version",
+  "projectSame": "Inget har ändrats.",
+  "projectLegend": "Rader med + är nya. Rader med − är borta.",
+  "projectFileNew": "Ny fil",
+  "projectFileGone": "Filen är borta",
+  "projectLineEnd": "↵ är radbrytningen i slutet av filen. \\r är ett radslut i Windows."
 }

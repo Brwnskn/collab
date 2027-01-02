@@ -471,7 +471,7 @@ Vsaka UI, ki odgovarja, dobi označene datoteke in nobene druge. Dolga datoteka 
 ## Shrani kodo, ki jo je napisala UI
 Pod odgovorom UI tapni »Shrani v projekt«. Daj mu ime s končnico, na primer answer.md ali main.dart. Ves odgovor ostane v projektu natanko tak, kot ga je napisala UI. Nato ga označi v naslednjem sporočilu in druga UI ga lahko preveri. To deluje samo v klepetu, ki spada k projektu.
 ## Primerjaj dve različici
-Vsak ZIP in vsak shranjeni odgovor ima prstni odtis, imenovan SHA-256: vrsto črk in številk. Enak odtis pomeni, da se ni nič spremenilo. Nova različica nikoli ne zamenja stare. Aplikacija razlik ne označi namesto tebe. V enem sporočilu označi stari in novi del ter vprašaj UI, kaj se je spremenilo.
+Vsak ZIP in vsak shranjeni odgovor ima prstni odtis, imenovan SHA-256: vrsto črk in številk. Enak odtis pomeni, da se ni nič spremenilo. Nova različica nikoli ne zamenja stare. Za ogled sprememb odpri projekt in tapni »Poglej, kaj se je spremenilo«. Vrstice s + so nove. Vrstic z − ni več. ↵ je prelom vrstice na koncu datoteke. \r je konec vrstice v sistemu Windows. Nobene UI se ne vpraša, zato ne stane nič. V enem sporočilu označi stari in novi del ter vprašaj UI, kaj se je spremenilo.
 ## Koliko stanejo deljene datoteke
 Dodajanje, shranjevanje in izbiranje datotek je brezplačno. Ko jih pošlješ, jih vsaka UI, ki odgovarja, bere s tvojim ključem, njeno podjetje pa ti lahko kaj zaračuna. Več datotek in več UI stane več, zato označi samo, kar potrebuješ. CollabRater ne nastavi omejitve porabe. Poglej svoj račun pri podjetju UI in tam nastavi omejitev, če je mogoče.
 ## Zavaruj skrivne datoteke

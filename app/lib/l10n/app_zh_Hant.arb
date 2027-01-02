@@ -766,5 +766,13 @@
   "projectAll": "選取所有顯示的檔案",
   "projectAsk": "請先寫下你的問題。",
   "autoSeatLabel": "新聊天自動加入的 AI 數量",
-  "autoSeatNote": "預設加入一個提供免費金鑰選項的 AI。可選擇零到裝置上限。僅限付費的 AI 不會自動加入；金鑰提供商仍可能按你的方案收費。"
+  "autoSeatNote": "預設加入一個提供免費金鑰選項的 AI。可選擇零到裝置上限。僅限付費的 AI 不會自動加入；金鑰提供商仍可能按你的方案收費。",
+  "projectChanges": "查看變更",
+  "projectOld": "舊版本",
+  "projectNew": "新版本",
+  "projectSame": "沒有任何變更。",
+  "projectLegend": "帶 + 的行是新增的。帶 − 的行已刪除。",
+  "projectFileNew": "新檔案",
+  "projectFileGone": "檔案已刪除",
+  "projectLineEnd": "↵ 是檔案結尾的換行。\\r 是 Windows 的行結束符號。"
 }

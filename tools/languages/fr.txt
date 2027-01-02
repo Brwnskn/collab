@@ -787,3 +787,11 @@
 1008|Tu n’as pas utilisé CollabRater depuis plus de 5 mois. Les comptes qui ne sont pas utilisés pendant 6 mois sont supprimés.\n\nDate de suppression : {date}\n\nPour garder ton compte, ouvre CollabRater et connecte-toi avant ce jour. Si tu n’en veux plus, tu n’as rien à faire.\n\nLes discussions sur ton appareil ne sont pas supprimées.
 789|IA automatiques dans les nouveaux chats
 790|Par défaut, une IA avec une option de clé gratuite. Choisis de zéro au maximum de ton appareil. Les IA uniquement payantes ne sont pas ajoutées automatiquement ; ton fournisseur peut facturer selon ton forfait.
+791|Voir ce qui a changé
+792|Ancienne version
+793|Nouvelle version
+794|Rien n’a changé.
+795|Les lignes avec + sont nouvelles. Les lignes avec − ont disparu.
+796|Nouveau fichier
+797|Le fichier a disparu
+798|↵ est le saut de ligne à la fin du fichier. \r est une fin de ligne Windows.

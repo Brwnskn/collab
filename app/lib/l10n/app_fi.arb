@@ -766,5 +766,13 @@
   "projectAll": "Valitse kaikki näkyvät",
   "projectAsk": "Kirjoita ensin kysymyksesi.",
   "autoSeatLabel": "Tekoälyt uudessa keskustelussa",
-  "autoSeatNote": "Oletuksena yksi tekoäly, jolle on tarjolla ilmainen avain. Valitse nollasta laitteen enimmäismäärään. Maksullisia tekoälyjä ei lisätä automaattisesti; palveluntarjoaja voi veloittaa tilauksesi mukaan."
+  "autoSeatNote": "Oletuksena yksi tekoäly, jolle on tarjolla ilmainen avain. Valitse nollasta laitteen enimmäismäärään. Maksullisia tekoälyjä ei lisätä automaattisesti; palveluntarjoaja voi veloittaa tilauksesi mukaan.",
+  "projectChanges": "Katso, mikä muuttui",
+  "projectOld": "Vanha versio",
+  "projectNew": "Uusi versio",
+  "projectSame": "Mikään ei muuttunut.",
+  "projectLegend": "Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu.",
+  "projectFileNew": "Uusi tiedosto",
+  "projectFileGone": "Tiedosto on poistettu",
+  "projectLineEnd": "↵ on rivinvaihto tiedoston lopussa. \\r on Windowsin rivinvaihto."
 }

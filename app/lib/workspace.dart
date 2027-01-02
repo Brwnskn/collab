@@ -697,8 +697,8 @@ class Workspace extends ChangeNotifier {
       _keys = opened;
       _password = password;
       // A new table was empty while the keys were locked.
-      if (current case final c? when c.seats.isEmpty && c.messages.isEmpty && _seatedByApp[c] != null) {
-        c.seats = [for (final a in _seatedByApp[c] = _defaultTeam()) Seat(a)];
+      if (current case final c? when c.seats.isEmpty && c.messages.isEmpty && c.byApp != null) {
+        c.seats = [for (final a in c.byApp = _defaultTeam()) Seat(a)];
         c.lead = c.seats.firstOrNull?.ai ?? '';
       }
       notifyListeners();
@@ -739,8 +739,12 @@ class Workspace extends ChangeNotifier {
     return candidates.where(_autoEligible).take(autoSeatCount).toList();
   }
 
-  /// Which AIs the app itself put at a new table.
-  final _seatedByApp = Expando<List<String>>();
+  /// True when nobody but the app put the AIs at this empty table. A table from before the app wrote that down counts when only AIs
+  /// that the app seats by itself are at it.
+  bool _appSeated(Chat c) {
+    final now = [for (final s in c.seats) s.ai];
+    return c.byApp == null ? now.every(_autoEligible) : listEquals(now, c.byApp);
+  }
 
   /// An empty chat that is still there is used again, unless it has to be a [fresh] one.
   Chat newChat({bool temporary = false, String? project, bool notify = true, bool fresh = false}) {
@@ -751,8 +755,7 @@ class Workspace extends ChangeNotifier {
         c.project == project).firstOrNull;
     // Only reuse a genuinely blank chat; do not change saved conversations. AIs that the user put there stay, or a second tap on New chat
     // would send them away. Only a table that the app filled by itself is filled again, and one that is empty or has an AI that went.
-    if (empty != null && (empty.seats.isEmpty || empty.seats.any((s) => isGone(s.ai)) ||
-        listEquals([for (final s in empty.seats) s.ai], _seatedByApp[empty]))) {
+    if (empty != null && (empty.seats.isEmpty || empty.seats.any((s) => isGone(s.ai)) || _appSeated(empty))) {
       empty.seats = [for (final a in team) Seat(a)];
       empty.lead = team.firstOrNull ?? '';
     }
@@ -766,7 +769,7 @@ class Workspace extends ChangeNotifier {
           project: project,
         );
     if (empty == null) chats.insert(0, chat);
-    if (empty == null || listEquals([for (final s in chat.seats) s.ai], team)) _seatedByApp[chat] = team;
+    if (empty == null || listEquals([for (final s in chat.seats) s.ai], team)) chat.byApp = team;
     current = chat;
     blockedBy = null;
     if (notify) changed();

@@ -439,7 +439,9 @@ class Chat {
         },
         quick: _list(j['quick'], Job.fromJson),
         team: j['team'] == null ? null : TeamRun.fromJson((j['team'] as Map).cast()),
-      )..section = j['section'] ?? '';
+      )
+        ..section = j['section'] ?? ''
+        ..byApp = (j['byApp'] as List?)?.cast<String>();
   final String id;
   String title;
   /// In the order they sit: the one across from the user first. No one leads.
@@ -469,6 +471,9 @@ class Chat {
 
   /// The user's own heading in the menu that it stands under, or nothing.
   String section = '';
+
+  /// Which AIs the app itself put at this table when it was new. Kept with the chat, so the app still knows it after a restart.
+  List<String>? byApp;
   Json toJson() => {
         'id': id,
         'title': title,
@@ -480,6 +485,7 @@ class Chat {
         'crisis': crisis,
         'pinned': pinned,
         if (section.isNotEmpty) 'section': section,
+        if (byApp != null) 'byApp': byApp,
         'project': project,
         'privates': {for (final e in privates.entries) e.key: [for (final m in e.value) m.toJson()]},
         'quick': [for (final q in quick) q.toJson()],

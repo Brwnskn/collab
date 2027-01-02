@@ -783,3 +783,11 @@
 1008|Tu neesi lietojis CollabRater vairāk nekā 5 mēnešus. Konti, kurus nelieto 6 mēnešus, tiek dzēsti.\n\nDzēšanas datums: {date}\n\nJa vēlies kontu paturēt, atver CollabRater un piesakies pirms šīs dienas. Ja tu to vairs nevēlies, nekas nav jādara.\n\nČati tavā ierīcē netiek dzēsti.
 789|MI jaunā sarunā
 790|Pēc noklusējuma viens MI ar bezmaksas atslēgas iespēju. Izvēlies no nulles līdz ierīces maksimumam. Tikai maksas MI netiek pievienoti automātiski; pakalpojuma sniedzējs var iekasēt maksu atbilstoši tavam plānam.
+791|Skati, kas mainījies
+792|Vecā versija
+793|Jaunā versija
+794|Nekas nav mainījies.
+795|Rindas ar + ir jaunas. Rindu ar − vairs nav.
+796|Jauns fails
+797|Faila vairs nav
+798|↵ ir rindas pārtraukums faila beigās. \r ir Windows rindas beigas.

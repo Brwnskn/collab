@@ -766,5 +766,13 @@
   "projectAll": "Vælg alle viste",
   "projectAsk": "Skriv dit spørgsmål først.",
   "autoSeatLabel": "AI’er i en ny chat",
-  "autoSeatNote": "Som standard én AI med mulighed for en gratis nøgle. Vælg fra nul til enhedens maksimum. Betalte AI’er tilføjes ikke automatisk; udbyderen kan opkræve betaling efter din plan."
+  "autoSeatNote": "Som standard én AI med mulighed for en gratis nøgle. Vælg fra nul til enhedens maksimum. Betalte AI’er tilføjes ikke automatisk; udbyderen kan opkræve betaling efter din plan.",
+  "projectChanges": "Se hvad der er ændret",
+  "projectOld": "Gammel version",
+  "projectNew": "Ny version",
+  "projectSame": "Intet er ændret.",
+  "projectLegend": "Linjer med + er nye. Linjer med − er væk.",
+  "projectFileNew": "Ny fil",
+  "projectFileGone": "Filen er væk",
+  "projectLineEnd": "↵ er linjeskiftet i slutningen af filen. \\r er et Windows-linjeskift."
 }

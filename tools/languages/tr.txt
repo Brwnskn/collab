@@ -779,3 +779,11 @@
 1008|5 aydan uzun süredir CollabRater’ı kullanmadın. 6 ay boyunca kullanılmayan hesaplar silinir.\n\nSilinme tarihi: {date}\n\nHesabını korumak için o günden önce CollabRater’ı aç ve giriş yap. Artık istemiyorsan bir şey yapmana gerek yok.\n\nCihazındaki sohbetler silinmez.
 789|Yeni sohbetlerde otomatik yapay zekâ sayısı
 790|Varsayılan olarak ücretsiz anahtar seçeneği olan bir yapay zekâ. Sıfırdan cihazın üst sınırına kadar seç. Yalnızca ücretli yapay zekâlar otomatik eklenmez; sağlayıcın planına göre ücret alabilir.
+791|Neyin değiştiğini gör
+792|Eski sürüm
+793|Yeni sürüm
+794|Hiçbir şey değişmedi.
+795|+ işaretli satırlar yeni. − işaretli satırlar artık yok.
+796|Yeni dosya
+797|Dosya artık yok
+798|↵ dosyanın sonundaki satır sonudur. \r bir Windows satır sonudur.

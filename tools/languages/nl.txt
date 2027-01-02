@@ -787,3 +787,11 @@
 1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.
 789|Automatische AI’s in nieuwe chats
 790|Standaard één AI met een gratis sleuteloptie. Kies van nul tot het maximum van je apparaat. Uitsluitend betaalde AI’s worden niet automatisch toegevoegd; je aanbieder kan kosten rekenen volgens je abonnement.
+791|Bekijk wat er is veranderd
+792|Oude versie
+793|Nieuwe versie
+794|Er is niets veranderd.
+795|Regels met + zijn nieuw. Regels met − zijn weg.
+796|Nieuw bestand
+797|Bestand is weg
+798|↵ is het regeleinde aan het einde van het bestand. \r is een Windows-regeleinde.

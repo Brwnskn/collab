@@ -85,6 +85,26 @@ void main() {
     expect(w.newChat().seats, hasLength(1));
   });
 
+  test('after a restart the app still knows who seated the AIs at an empty table', () async {
+    for (final chosen in [false, true]) {
+      final store = MemoryStore(), folder = await Directory.systemTemp.createTemp();
+      addTearDown(() => folder.delete(recursive: true));
+      final file = File('${folder.path}/work');
+      final w = Workspace(Vault(file, store), practice: true);
+      addTearDown(w.dispose);
+      await w.open();
+      if (chosen) expect(w.seat('mistral-small'), isTrue);
+      w.changed(now: true);
+      expect(await w.settle(), isTrue);
+      final again = Workspace(Vault(file, store), practice: true);
+      addTearDown(again.dispose);
+      await again.open();
+      expect(again.current!.seats, hasLength(chosen ? 2 : 1));
+      again.setAutoSeats(0);
+      expect(again.newChat().seats.map((s) => s.ai), chosen ? ['gpt-oss', 'mistral-small'] : isEmpty);
+    }
+  });
+
   test('scheduled work for the whole table leaves no empty chat behind when nobody is seated by itself', () async {
     final w = Workspace(Vault(null, MemoryStore()), practice: true, practicePause: Duration.zero);
     addTearDown(w.dispose);

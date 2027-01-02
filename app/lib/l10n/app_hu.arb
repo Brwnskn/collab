@@ -766,5 +766,13 @@
   "projectAll": "Az összes látható kijelölése",
   "projectAsk": "Először írd le a kérdésed.",
   "autoSeatLabel": "MI-k új beszélgetésben",
-  "autoSeatNote": "Alapértelmezésben egy ingyenes kulcsot kínáló MI. Válassz nullától az eszköz maximumáig. A csak fizetős MI-k nem kerülnek be automatikusan; a szolgáltató a csomagod szerint számlázhat."
+  "autoSeatNote": "Alapértelmezésben egy ingyenes kulcsot kínáló MI. Válassz nullától az eszköz maximumáig. A csak fizetős MI-k nem kerülnek be automatikusan; a szolgáltató a csomagod szerint számlázhat.",
+  "projectChanges": "Változások megtekintése",
+  "projectOld": "Régi változat",
+  "projectNew": "Új változat",
+  "projectSame": "Semmi sem változott.",
+  "projectLegend": "A + jelű sorok újak. A − jelű sorok eltűntek.",
+  "projectFileNew": "Új fájl",
+  "projectFileGone": "A fájl eltűnt",
+  "projectLineEnd": "A ↵ a sortörés a fájl végén. A \\r a Windows sorvége."
 }

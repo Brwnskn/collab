@@ -471,7 +471,7 @@ Kui märgid rohkem, kui mahub, saadab CollabRater selle ise mitme sõnumina üks
 ## TI kirjutatud koodi salvestamine
 Puuduta TI vastuse all „Salvesta projekti“. Anna sellele laiendiga nimi, näiteks answer.md või main.dart. Kogu vastus jääb projekti täpselt nii, nagu TI selle kirjutas. Seejärel märgi see järgmises sõnumis ja teine TI saab seda kontrollida. See töötab ainult projekti kuuluvas vestluses.
 ## Kahe versiooni võrdlemine
-Igal ZIP-failil ja salvestatud vastusel on sõrmejälg nimega SHA-256: rida tähti ja numbreid. Sama sõrmejälg tähendab, et midagi ei ole muudetud. Uus versioon ei asenda kunagi vana. Rakendus ei märgi erinevusi sinu eest. Märgi vana ja uus osa samas sõnumis ja küsi TI-lt, mis muutus.
+Igal ZIP-failil ja salvestatud vastusel on sõrmejälg nimega SHA-256: rida tähti ja numbreid. Sama sõrmejälg tähendab, et midagi ei ole muudetud. Uus versioon ei asenda kunagi vana. Muudatuste nägemiseks ava projekt ja puuduta „Vaata, mis muutus“. Read märgiga + on uued. Ridu märgiga − enam ei ole. ↵ on reavahetus faili lõpus. \r on Windowsi realõpp. Ühegi TI käest ei küsita, seega ei maksa see midagi. Märgi vana ja uus osa samas sõnumis ja küsi TI-lt, mis muutus.
 ## Mida jagatud failid maksavad
 Failide toomine, salvestamine ja valimine on tasuta. Kui need saadad, loeb iga vastav TI neid sinu võtmega ja selle firma võib sinult raha küsida. Rohkem faile ja rohkem TI-sid maksab rohkem, nii et märgi ainult vajalik. CollabRater ei sea kulupiiri. Vaata oma kontot TI-firma juures ja sea piir seal, kui see on võimalik.
 ## Salajaste failide kaitsmine

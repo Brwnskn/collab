@@ -711,3 +711,11 @@ projectAll|Select all that are shown|Alle angezeigten auswählen
 projectAsk|Write your question first.|Schreib zuerst deine Frage.
 autoSeatLabel|Automatic AI seats in new chats|KIs in einem neuen Chat
 autoSeatNote|Default: one AI with a free-key option. Choose zero up to your device’s maximum. Paid-only AIs are never added automatically; your key provider may charge according to your plan.|Standardmäßig eine KI mit kostenlosem Schlüsselangebot. Wähle null bis zum Gerätemaximum. Kostenpflichtige KIs werden nicht automatisch hinzugefügt; dein Anbieter kann je nach Tarif Gebühren berechnen.
+projectChanges|See what changed|Änderungen ansehen
+projectOld|Old version|Alte Fassung
+projectNew|New version|Neue Fassung
+projectSame|Nothing changed.|Nichts hat sich geändert.
+projectLegend|Lines with + are new. Lines with − are gone.|Zeilen mit + sind neu. Zeilen mit − sind weg.
+projectFileNew|New file|Neue Datei
+projectFileGone|File is gone|Datei ist weg
+projectLineEnd|↵ is the line break at the end of the file. \r is a Windows line ending.|↵ ist der Zeilenumbruch am Ende der Datei. \r ist ein Windows-Zeilenende.

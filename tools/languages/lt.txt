@@ -783,3 +783,11 @@
 1008|CollabRater nenaudojai daugiau kaip 5 mėnesius. Paskyros, kurios nenaudojamos 6 mėnesius, ištrinamos.\n\nIštrynimo data: {date}\n\nJei nori paskyrą išsaugoti, atidaryk CollabRater ir prisijunk iki tos dienos. Jei jos nebenori, nieko daryti nereikia.\n\nPokalbiai tavo įrenginyje neištrinami.
 789|DI naujame pokalbyje
 790|Numatyta viena DI su nemokamo rakto galimybe. Pasirink nuo nulio iki įrenginio maksimumo. Tik mokami DI automatiškai nepridedami; teikėjas gali taikyti mokesčius pagal tavo planą.
+791|Pažiūrėk, kas pasikeitė
+792|Sena versija
+793|Nauja versija
+794|Niekas nepasikeitė.
+795|Eilutės su + yra naujos. Eilučių su − nebėra.
+796|Naujas failas
+797|Failo nebėra
+798|↵ yra eilutės lūžis failo pabaigoje. \r yra „Windows“ eilutės pabaiga.

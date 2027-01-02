@@ -788,3 +788,11 @@ projectAll
 projectAsk
 autoSeatLabel
 autoSeatNote
+projectChanges
+projectOld
+projectNew
+projectSame
+projectLegend
+projectFileNew
+projectFileGone
+projectLineEnd

@@ -471,7 +471,7 @@ Vælger du mere, end der er plads til, sender CollabRater det selv i flere beske
 ## Gem kode, som en AI har skrevet
 Tryk på “Gem i projektet” under AI’ens svar. Giv det et navn med en endelse, for eksempel answer.md eller main.dart. Hele svaret bliver i projektet, præcis som AI’en skrev det. Vælg det så i din næste besked, og en anden AI kan tjekke det. Det virker kun i en chat, der hører til et projekt.
 ## Sammenlign to versioner
-Hver ZIP-fil og hvert gemt svar har et fingeraftryk, kaldet SHA-256: en række bogstaver og tal. Det samme fingeraftryk betyder, at intet er ændret. En ny version erstatter aldrig en gammel. Appen markerer ikke forskellene for dig. Vælg den gamle og den nye del i én besked, og spørg en AI, hvad der er ændret.
+Hver ZIP-fil og hvert gemt svar har et fingeraftryk, kaldet SHA-256: en række bogstaver og tal. Det samme fingeraftryk betyder, at intet er ændret. En ny version erstatter aldrig en gammel. For at se ændringerne skal du åbne projektet og trykke på “Se hvad der er ændret”. Linjer med + er nye. Linjer med − er væk. ↵ er linjeskiftet i slutningen af filen. \r er et Windows-linjeskift. Ingen AI bliver spurgt, så det koster ikke noget. Vælg den gamle og den nye del i én besked, og spørg en AI, hvad der er ændret.
 ## Hvad delte filer koster
 Det er gratis at hente, gemme og vælge filer. Når du sender dem, læser hver AI, der svarer, dem med din egen nøgle, og dens firma kan tage betaling. Flere filer og flere AI’er koster mere, så vælg kun det, du skal bruge. CollabRater sætter ingen grænse for forbruget. Se på din konto hos AI-firmaet, og sæt en grænse der, hvis det er muligt.
 ## Beskyt hemmelige filer
