@@ -85,9 +85,16 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
   bool _listening = false, _failed = false;
   @override
   void dispose() {
-    if (_listening) unawaited(widget.stop());
+    _stop();
     _text.dispose();
     super.dispose();
+  }
+
+  /// Stops the microphone at once, and what it still hears counts for nothing.
+  void _stop() {
+    if (!_listening) return;
+    _listening = false;
+    unawaited(widget.stop());
   }
 
   Future<void> _listen() async {
@@ -95,7 +102,7 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
     setState(() { _listening = true; _failed = false; });
     String? words;
     try { words = await widget.listen!(); } catch (_) { words = null; }
-    if (!mounted) return;
+    if (!mounted || !_listening) return;
     setState(() {
       _listening = false;
       _failed = words == null || words.trim().isEmpty;
@@ -128,7 +135,12 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
           onPressed: _listening ? null : () => setState(() => _text.text = phrase), child: Text(phrase)),
       ]),
       actions: [
-        TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+        TextButton(
+          onPressed: () {
+            _stop();
+            Navigator.pop(context);
+          },
+          child: Text(t.cancel)),
         FilledButton(key: const Key('project-command-run'),
           onPressed: _listening || action == null ? null : () => Navigator.pop(context, action),
           child: Text(action == null ? t.next : words.phrases[action.index])),

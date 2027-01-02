@@ -220,7 +220,8 @@ void main() {
     final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero, makeClient: () => MockClient((r) async {
           if (r.method == 'GET') return http.Response('{"data":[{"id":"gpt-6-mini"}]}', 200);
           final check = r.body.contains('You check a chat for safety');
-          if (!check) sent.add(r.body);
+          // The watchdog looks at the answers afterwards, and gets no files.
+          if (!check && !r.body.contains('You are the watchdog')) sent.add(r.body);
           final text = check ? '{"level":"green","category":"none"}' : 'Seen.';
           return http.Response('data: ${jsonEncode({'type': 'response.output_text.delta', 'delta': text})}\n\n', 200);
         }));
