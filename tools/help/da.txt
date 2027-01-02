@@ -479,6 +479,9 @@ Appen udelader filer, der ofte indeholder hemmeligheder, for eksempel .env og n�
 Ingen AI kan ændre dine filer. Et svar er kun et forslag. Læs det, lad en anden AI tjekke det, og bestem dig. Vil du have det, så gem det som en ny version. Den gamle bliver. Tryk på Kopiér, og sæt det selv ind i dit rigtige projekt for at bruge det.
 ## Spørg en AI, hvordan det virker
 Spørg en hvilken som helst AI ved bordet med dine egne ord, for eksempel: “Hvordan henter jeg en ZIP-fil ind?” CollabRater giver AI’en denne hjælp sammen med dit spørgsmål, og den forklarer det trin for trin. Du kan også trykke på Lyt ved hvert emne her, så læser CollabRater det højt uden en AI.
+## Projektets stemmekommandoer
+Åbn stemmekommandoer i plusmenuen. Sig en frase fra listen eller indtast den med tastaturets diktering. Kontrollér teksten og tryk på handlingsknappen. Valg og gennemgang åbner filvælgeren; intet sendes uden bekræftelse. Fjernelse kræver valg af version og bekræftelse. Mikrofonen bruger kun installeret lokal genkendelse; ellers skriv eller brug enhedens diktering med dens egne privatlivsvilkår. Lyt læser hjælpen højt.
+Åbn projekter · Åbn aktuelt projekt · Importer ZIP · Vælg projektfiler · Gennemgå projektfiler · Send projektfiler · Gem seneste svar · Fjern projektversion · Projekthjælp.
 
 # Abonnementer og grænser
 ## Hvad det gratis abonnement giver dig

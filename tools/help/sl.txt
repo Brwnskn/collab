@@ -479,6 +479,9 @@ Aplikacija izpusti datoteke, v katerih so pogosto skrivnosti, na primer .env in 
 Nobena UI ne more spremeniti tvojih datotek. Odgovor je samo predlog. Preberi ga, daj ga preveriti drugi UI in se odloči. Če ga želiš, ga shrani kot novo različico. Stara ostane. Za uporabo v pravem projektu tapni Kopiraj in ga vstavi tja.
 ## Vprašaj UI, kako to deluje
 Vprašaj katero koli UI za mizo s svojimi besedami, na primer: »Kako dodam datoteko ZIP?« CollabRater da UI to pomoč skupaj s tvojim vprašanjem, ona pa razloži korak za korakom. Pri vsaki temi tukaj lahko tapneš tudi Poslušaj in CollabRater jo prebere na glas brez UI.
+## Glasovni ukazi projekta
+Izgovori ali vpiši ukaz s seznama in preveri besedilo pred nadaljevanjem. Pošiljanje in odstranjevanje zahtevata potrditev. Mikrofon uporablja samo nameščeno lokalno prepoznavanje; sicer piši ali uporabi narekovanje naprave po njenih pravilih zasebnosti.
+Odpri projekte · Odpri trenutni projekt · Uvozi ZIP · Izberi datoteke projekta · Preglej datoteke projekta · Pošlji datoteke projekta · Shrani zadnji odgovor · Odstrani različico projekta · Pomoč projekta.
 
 # Paketi in omejitve
 ## Kaj dobiš z brezplačnim paketom

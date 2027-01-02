@@ -27,6 +27,9 @@ import 'models.dart';
 import 'panels.dart';
 import 'picture.dart';
 import 'project_archive.dart';
+import 'project_voice.dart';
+import 'help_find.dart' show projectWorkspaceIndex;
+import 'package:flutter/foundation.dart' show listEquals;
 import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
@@ -539,16 +542,49 @@ class _MainScreenState extends State<MainScreen> {
         speed: w.settings.speechSpeed,
       );
 
+  bool _projectConfirmOpen = false, _projectCommandOpen = false;
+
   Future<void> _send() async {
+    if (_projectConfirmOpen || _projectCommandOpen || !w.ready || w.busy || w.current == null) return;
     final words = _message.text;
     final files = [..._files];
     final way = _way;
     if (words.trim().isEmpty && (files.isEmpty || way == 'picture')) return;
-    final chat = w.current!;
+    final chat = w.current!, sendingVisit = w.visit;
     final alone = _private;
     final said = alone == null ? chat.messages : (chat.privates[alone] ?? const <Message>[]);
     final one = _asked ?? _to;
     final to = chat.seats.any((s) => s.ai == one) ? one : null;
+    if (files.any((f) => f.projectSource)) {
+      final t = T.of(context), visit = w.visit, rounds = w.settings.rounds;
+      final seats = [for (final s in chat.seats) s.ai];
+      final project = chat.project;
+      final recipients = alone == null ? seats : [alone];
+      if (!w.projectSourcesAllowed(chat, files)) return;
+      // Refuse continuous-talk sends: a spoken response never approves a send.
+      if (_talking) {
+        tell(context, projectVoiceWords(languageOf(context)).instructions);
+        return;
+      }
+      _projectConfirmOpen = true;
+      bool approved;
+      try {
+        approved = await confirm(context, [
+          t.projectCost, t.payKeys,
+          if (alone == null) '${t.rounds}: $rounds',
+          ...recipients.map((ai) => aiById(ai).name),
+          ...files.map((f) => f.name),
+        ].join('\n'), t.send);
+      } finally {
+        _projectConfirmOpen = false;
+      }
+      if (!approved || !mounted || w.visit != visit || !w.ready || w.busy ||
+          !identical(w.current, chat) || chat.project != project || _private != alone ||
+          (_asked ?? _to) != one || w.settings.rounds != rounds ||
+          !listEquals(seats, [for (final s in chat.seats) s.ai]) ||
+          _message.text != words || _way != way || !listEquals(files, _files) ||
+          !w.projectSourcesAllowed(chat, files)) return;
+    }
     _stick = true;
     final sending = alone == null ? w.send(words, to: to, files: files, way: way) : w.sendPrivate(alone, words, files: files, way: way == 'picture' ? '' : way);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
@@ -566,7 +602,7 @@ class _MainScreenState extends State<MainScreen> {
         f.letGo();
       }
     }
-    if (!mounted || sent) return;
+    if (!mounted || sent || w.visit != sendingVisit || !identical(w.current, chat)) return;
     // Nothing was sent, so give the words back.
     if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
       _message.text = words;
@@ -574,6 +610,111 @@ class _MainScreenState extends State<MainScreen> {
         _files.addAll(files);
         _way = way;
       });
+    }
+  }
+
+  Future<void> _projectVoiceCommand() async {
+    if (_projectCommandOpen || _projectConfirmOpen || _talking || w.busy ||
+        !w.ready || speech.speaking.value == 'user') return;
+    final chat = w.current, visit = w.visit, alone = _private;
+    if (chat == null) return;
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    final projectId = chat.project;
+    final t = T.of(context);
+    final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
+    final code = language.split(RegExp('[-_]')).first;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == alone && chat.project == projectId &&
+        (project == null || w.projects.contains(project));
+    Future<String?> hearCommand() async {
+      if (!current()) return null;
+      await speech.stop();
+      if (!current() || !_projectCommandOpen) return null;
+      speech.speaking.value = 'user';
+      try {
+        final wav = await hearHere();
+        if (wav == null || !current() || !_projectCommandOpen) return null;
+        final words = await insideVoice.wordsLocal(wav, language: language);
+        return current() && _projectCommandOpen ? words : null;
+      } finally {
+        if (speech.speaking.value == 'user') speech.speaking.value = null;
+      }
+    }
+    _projectCommandOpen = true;
+    ProjectVoiceAction? action;
+    try {
+      action = await showProjectVoiceDialog(context,
+        listen: InsideVoice.listens && _inside && insideVoice.hears(code) && insideVoice.canHear(code) ? hearCommand : null,
+        stop: stopListening);
+    } finally {
+      _projectCommandOpen = false;
+    }
+    if (action == null || !current()) return;
+    if (action == ProjectVoiceAction.help) {
+      await showPanel(context, projectVoiceWords(languageOf(context)).title,
+          (_) => HelpMenu(w: w, speech: speech, onlySection: projectWorkspaceIndex));
+      return;
+    }
+    if (action == ProjectVoiceAction.projects) {
+      await showProjects(context, w, openDoc: _openEditor);
+      return;
+    }
+    if (project == null) {
+      tell(context, t.noProject);
+      return;
+    }
+    switch (action) {
+      case ProjectVoiceAction.current:
+        await showProjects(context, w, openDoc: _openEditor, only: project.id);
+        return;
+      case ProjectVoiceAction.importZip:
+        await importProjectZip(context, w, project);
+        return;
+      case ProjectVoiceAction.choose:
+      case ProjectVoiceAction.review:
+        if (!project.files.any((f) => f.projectSource)) {
+          tell(context, t.projectNothing);
+          return;
+        }
+        final picked = await chooseProjectSources(context, project, [..._files], w.projectRoom(chat, only: alone));
+        if (picked == null || !current()) return;
+        final add = picked.where((f) => !_files.any((a) => a.name == f.name)).toList();
+        if (!w.projectSourcesAllowed(chat, add)) return;
+        final used = projectPromptSize([..._files, ...add]), room = w.projectRoom(chat, only: alone);
+        if (used > room) {
+          tell(context, t.projectRoom('$used', '$room'));
+          return;
+        }
+        setState(() => _files.addAll(add));
+        _messageFocus.requestFocus();
+        return;
+      case ProjectVoiceAction.send:
+        if (!_files.any((f) => f.projectSource)) {
+          tell(context, t.projectPick);
+          return;
+        }
+        if (_way == 'picture') return;
+        await _send();
+        return;
+      case ProjectVoiceAction.saveAnswer:
+        final answer = chat.messages.where((m) => m.isAi && m.problem == null && m.text.isNotEmpty).lastOrNull;
+        if (alone == null && answer != null) await _saveProjectAnswer(chat, answer);
+        return;
+      case ProjectVoiceAction.removeVersion:
+        final version = await showDialog<Attachment>(context: context, builder: (context) => SimpleDialog(
+          title: Text(t.remove), children: [
+            for (final f in project.files.where((f) => f.projectSource))
+              SimpleDialogOption(onPressed: () => Navigator.pop(context, f), child: Text(f.name)),
+            SimpleDialogOption(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+          ]));
+        if (version == null || !current() || !project.files.contains(version)) return;
+        if (!await confirm(context, '${t.projectRemove}\n${version.name}', t.remove) || !current()) return;
+        final saved = await w.removeProjectVersion(project, version, visit);
+        if (current()) tell(context, saved ? t.saved : t.saveFailed);
+        return;
+      case ProjectVoiceAction.projects:
+      case ProjectVoiceAction.help:
+        return;
     }
   }
 
@@ -730,6 +871,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _talk() async {
     final t = T.of(context);
     if (_talking) return _endTalk();
+    if (_projectCommandOpen || _projectConfirmOpen) return;
     if (w.busy || await _voiceComing() || !mounted || !await _voiceNotice() || !mounted) return;
     final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
@@ -806,6 +948,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   Future<void> _mic() async {
+    if (_projectCommandOpen || _projectConfirmOpen) return;
     final t = T.of(context);
     // A second tap means: I have finished. What was said still counts.
     if (speech.speaking.value == 'user') return finishListening();
@@ -2188,6 +2331,7 @@ class _MainScreenState extends State<MainScreen> {
               'sources' => showSources(context, w, _use),
               'connect' => _connect(),
               'project' => _toProject(c),
+              'projectVoice' => _projectVoiceCommand(),
               'picture' || 'research' || 'think' || 'study' => _pickWay(v),
               'web' => _flipWeb(c),
               'editor' => _openBoard('editor'),
@@ -2204,6 +2348,7 @@ class _MainScreenState extends State<MainScreen> {
               _plusItem('sources', Icons.folder_open, t.sources),
               _plusItem('connect', Icons.add_link, t.connectionsTitle),
               _plusItem('project', Icons.create_new_folder_outlined, t.moveToProject),
+              _plusItem('projectVoice', Icons.record_voice_over_outlined, projectVoiceWords(languageOf(context)).title),
               const PopupMenuDivider(),
               if (_private == null) _plusItem('picture', Icons.brush_outlined, t.makePicture),
               _plusItem('web', Icons.language, t.webSearch, on: c.web),

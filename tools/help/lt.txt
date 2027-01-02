@@ -479,6 +479,9 @@ Programėlė praleidžia failus, kuriuose dažnai būna paslapčių, pavyzdžiui
 Joks DI negali pakeisti tavo failų. Atsakymas yra tik pasiūlymas. Perskaityk jį, leisk kitam DI patikrinti ir nuspręsk. Jei jis tinka, išsaugok kaip naują versiją. Senoji lieka. Norėdamas naudoti tikrame projekte, paliesk Kopijuoti ir įdėk jį ten.
 ## Paklausk DI, kaip tai veikia
 Paklausk bet kurio DI prie stalo savais žodžiais, pavyzdžiui: „Kaip įkelti ZIP failą?“ CollabRater kartu su klausimu duoda DI šią pagalbą, ir jis paaiškina žingsnis po žingsnio. Čia prie kiekvienos temos gali paliesti ir Klausyti, tada CollabRater ją perskaito garsiai be DI.
+## Projekto balso komandos
+Pasakyk arba įrašyk komandą iš sąrašo ir patikrink tekstą prieš tęsiant. Siuntimui ir pašalinimui reikia patvirtinimo. Mikrofonas naudoja tik įdiegtą vietinį atpažinimą; kitu atveju rašyk arba naudok įrenginio diktavimą pagal jo privatumo taisykles.
+Atidaryk projektus · Atidaryk dabartinį projektą · Importuok ZIP · Pasirink projekto failus · Peržiūrėk projekto failus · Siųsk projekto failus · Išsaugok paskutinį atsakymą · Pašalink projekto versiją · Projekto pagalba.
 
 # Planai ir ribos
 ## Ką suteikia nemokamas planas

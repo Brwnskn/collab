@@ -479,6 +479,9 @@ Rakendus jätab välja failid, milles on sageli saladusi, näiteks .env ja võtm
 Ükski TI ei saa sinu faile muuta. Vastus on ainult ettepanek. Loe seda, lase teisel TI-l kontrollida ja otsusta. Kui tahad seda, salvesta uue versioonina. Vana jääb alles. Päris projektis kasutamiseks puuduta Kopeeri ja pane see sinna ise.
 ## Küsi TI-lt, kuidas see käib
 Küsi ükskõik milliselt TI-lt laua ääres oma sõnadega, näiteks: „Kuidas ma ZIP-faili toon?“ CollabRater annab TI-le selle abi koos sinu küsimusega ja TI selgitab samm-sammult. Võid siin iga teema juures puudutada ka Kuula ja CollabRater loeb selle ilma TI-ta ette.
+## Projekti häälkäsklused
+Ava häälkäsklused plussmenüüst. Ütle loendis olev fraas või sisesta see klaviatuuri dikteerimisega. Kontrolli tuvastatud teksti ja vajuta toimingunuppu. Valimine ja ülevaatus avavad failivalija; midagi ei saadeta ilma kinnituseta. Eemaldamine nõuab versiooni valimist ja kinnitamist. Mikrofon kasutab ainult paigaldatud kohalikku tuvastust; muidu tipi või kasuta seadme dikteerimist selle privaatsusreeglitega. Kuula loeb abi ette.
+Ava projektid · Ava praegune projekt · Impordi ZIP · Vali projektifailid · Vaata projektifailid üle · Saada projektifailid · Salvesta viimane vastus · Eemalda projekti versioon · Projekti abi.
 
 # Paketid ja piirangud
 ## Mida annab tasuta pakett

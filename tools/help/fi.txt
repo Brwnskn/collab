@@ -479,6 +479,9 @@ Sovellus jättää pois tiedostot, joissa on usein salaisuuksia, kuten .env ja a
 Mikään tekoäly ei voi muuttaa tiedostojasi. Vastaus on vain ehdotus. Lue se, anna toisen tekoälyn tarkistaa se ja päätä. Jos haluat sen, tallenna se uutena versiona. Vanha säilyy. Kun haluat käyttää sitä oikeassa projektissasi, napauta Kopioi ja liitä se sinne itse.
 ## Kysy tekoälyltä, miten tämä toimii
 Kysy miltä tahansa pöydän tekoälyltä omin sanoin, esimerkiksi: ”Miten tuon ZIP-tiedoston?” CollabRater antaa tekoälylle tämän ohjeen kysymyksesi mukana, ja se selittää vaihe vaiheelta. Voit myös napauttaa Kuuntele missä tahansa aiheessa, niin CollabRater lukee sen ääneen ilman tekoälyä.
+## Projektin äänikomennot
+Avaa äänikomennot plusvalikosta. Sano luettelon lause tai käytä näppäimistön sanelua. Tarkista tunnistettu teksti ja paina toimintopainiketta. Valinta ja tarkistus avaavat tiedostovalitsimen; mitään ei lähetetä ilman vahvistusta. Poisto vaatii version valinnan ja vahvistuksen. Mikrofoni käyttää vain asennettua paikallista tunnistusta; muuten kirjoita tai käytä laitteen sanelua sen tietosuojasäännöillä. Kuuntele lukee ohjeen ääneen.
+Avaa projektit · Avaa nykyinen projekti · Tuo ZIP · Valitse projektitiedostot · Tarkista projektitiedostot · Lähetä projektitiedostot · Tallenna viimeisin vastaus · Poista projektiversio · Projektin ohje.
 
 # Tilaukset ja rajat
 ## Mitä ilmainen tilaus sisältää

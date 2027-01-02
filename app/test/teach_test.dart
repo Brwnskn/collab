@@ -158,14 +158,14 @@ void main() {
     }
   });
 
-  test('Shared project files: eight topics in every language, and an AI that is asked about ZIP files gets the right one', () {
+  test('Shared project files: nine topics in every language, and an AI that is asked about ZIP files gets the right one', () {
     final at = helpWords['en']!.indexWhere((s) => s.title == 'Shared project files');
     expect([for (final t in helpWords['en']![at].topics) t.title], [
       'Bring in a ZIP file', 'Share files with your AIs', 'Save code that an AI wrote', 'Compare two versions',
-      'What shared files cost', 'Keep secret files safe', 'You approve every change', 'Ask an AI how this works',
+      'What shared files cost', 'Keep secret files safe', 'You approve every change', 'Ask an AI how this works', 'Workspace voice commands',
     ]);
     for (final code in appLanguages.keys) {
-      expect(helpWords[code]![at].topics.length, 8, reason: code);
+      expect(helpWords[code]![at].topics.length, 9, reason: code);
     }
     for (final (code, words) in [
       ('en', 'How do I bring in a ZIP file?'),

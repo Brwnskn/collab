@@ -4,6 +4,10 @@ import 'help_words.dart';
 
 /// The English title of the section that CollabRater reads aloud. Its first topic says what the lesson is, and the others are the lesson.
 const lessonSection = 'Learn the table';
+final projectWorkspaceIndex = helpWords['en']!.indexWhere((s) => s.title == 'Shared project files');
+List<Topic> projectWorkspaceTopics(String language) =>
+    (helpWords[language] ?? helpWords['en']!)[projectWorkspaceIndex].topics;
+bool _zipQuestion(String words) => words.length <= 300 && RegExp(r'zip', caseSensitive: false).hasMatch(words);
 
 /// The steps of the spoken lesson in this language, or in English where the app has no Help in it.
 List<Topic> lessonIn(String language) {
@@ -91,6 +95,7 @@ bool asksAboutApp(String words, String language, List<String> signs) {
   final low = words.toLowerCase();
   if (RegExp(r'col+ab+[oe]?\s?rat[eo]r').hasMatch(low)) return true;
   if (words.length > 300) return false;
+  if (_zipQuestion(words)) return true;
   bool named(String sign) {
     final s = sign.trim().toLowerCase();
     if (s.isEmpty) return false;
@@ -110,7 +115,7 @@ bool asksAboutApp(String words, String language, List<String> signs) {
 /// What an AI gets so that it can explain the app. Only the topics that fit, because a free AI can't take all of the Help.
 String helpFor(String question, String language, {int room = 6000}) {
   final out = StringBuffer();
-  for (final t in {...topicsFor(question, language), ...lessonIn(language)}) {
+  for (final t in {if (_zipQuestion(question)) projectWorkspaceTopics(language).first, ...topicsFor(question, language), ...lessonIn(language)}) {
     final part = '## ${t.title}\n${t.text}\n\n';
     if (out.length + part.length <= room) out.write(part);
   }

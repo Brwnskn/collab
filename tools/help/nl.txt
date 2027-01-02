@@ -479,6 +479,9 @@ De app laat bestanden weg waarin vaak geheimen staan, zoals .env en sleutelbesta
 Geen enkele AI kan je bestanden wijzigen. Een antwoord is alleen een voorstel. Lees het, laat een andere AI het controleren en beslis. Wil je het hebben, sla het dan op als nieuwe versie. De oude blijft. Om het in je echte project te gebruiken tik je op Kopiëren en zet je het daar zelf neer.
 ## Vraag een AI hoe dit werkt
 Vraag het elke AI aan de tafel in je eigen woorden, bijvoorbeeld: ‘Hoe haal ik een ZIP-bestand binnen?’ CollabRater geeft de AI deze hulp bij je vraag, en die legt het stap voor stap uit. Je kunt hier ook bij elk onderwerp op Luisteren tikken, dan leest CollabRater het voor zonder AI.
+## Projectspraakopdrachten
+Spreek of typ een opdracht uit de lijst en controleer de tekst voor je verdergaat. Versturen en verwijderen vragen bevestiging. De microfoon gebruikt alleen geïnstalleerde lokale herkenning; typ anders of gebruik dicteren volgens het privacybeleid van je apparaat.
+Open projecten · Open het huidige project · Importeer ZIP · Kies projectbestanden · Controleer projectbestanden · Verstuur projectbestanden · Bewaar het laatste antwoord · Verwijder een projectversie · Projecthulp.
 
 # Abonnementen en limieten
 ## Wat je krijgt met het gratis abonnement

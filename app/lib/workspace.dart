@@ -807,6 +807,19 @@ class Workspace extends ChangeNotifier {
     return saved;
   }
 
+  /// Remove only a version in this account; restore it on a failed save.
+  Future<bool> removeProjectVersion(Project project, Attachment version, int during) async {
+    if (_gone || _moving || _closed || !ready || busy || during != visit || !projects.contains(project) || !version.projectSource) return false;
+    final at = project.files.indexOf(version);
+    if (at < 0) return false;
+    project.files.removeAt(at);
+    final saved = await save();
+    if (_gone || visit != during || !projects.contains(project)) return false;
+    if (!saved && !project.files.contains(version)) project.files.insert(min(at, project.files.length), version);
+    notifyListeners();
+    return saved;
+  }
+
   /// Every list of files there is: one for each message and each project.
   Iterable<List<Attachment>> get _lists => [
         for (final c in chats) for (final m in [...c.messages, for (final p in c.privates.values) ...p]) m.files,
@@ -1562,7 +1575,15 @@ class Workspace extends ChangeNotifier {
     final c = current;
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: to) || !projectSourcesAllowed(c, files)) return false;
+    final beforeTeam = [for (final s in c.seats) s.ai];
     _fixTeam(c);
+    // Do not replace a recipient after a user has confirmed a project send.
+    if (files.any((f) => f.projectSource) &&
+        (beforeTeam.length != c.seats.length ||
+          beforeTeam.asMap().entries.any((e) => c.seats[e.key].ai != e.value))) {
+      notifyListeners();
+      return false;
+    }
     blockedBy = null;
     final artist = way == 'picture' ? drawer(to) : null;
     if (way == 'picture' && artist == null) {

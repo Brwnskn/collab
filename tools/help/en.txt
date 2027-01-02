@@ -494,6 +494,9 @@ The app leaves out files that often hold secrets, such as .env and key files, an
 No AI can change your files. An answer is only a suggestion. Read it, let another AI check it, and decide. If you want it, save it as a new version. The old one stays. To use it in your real project, tap Copy and put it there yourself.
 ## Ask an AI how this works
 Ask any AI at the table in your own words, for example: “How do I bring in a ZIP file?” CollabRater gives the AI this Help with your question, and the AI explains it step by step. You can also tap Listen on any topic here, and CollabRater reads it aloud without an AI.
+## Workspace voice commands
+Open Workspace voice commands from the plus menu. Speak one listed phrase using the microphone, or enter it using your keyboard's dictation. Check the recognized text and tap the action button. Choose or review opens the picker; nothing is sent until you confirm Send. Remove asks you to select a version and confirm. The built-in microphone uses only an installed local ear; if unavailable, type or use your device dictation. Device dictation may have its own privacy rules. The Listen button reads this Help aloud.
+Open projects · Open current project · Import ZIP · Choose project files · Review project files · Send project files · Save last AI answer · Remove project version · Workspace Help.
 
 # Plans and limits
 ## What the free plan gives you

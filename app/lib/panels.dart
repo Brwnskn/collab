@@ -1389,9 +1389,10 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           onPressed: w.busy
                               ? null
                               : () async {
-                                  if (!await confirm(context, t.projectRemove, t.remove)) return;
-                                  p.files.remove(f);
-                                  w.changed(now: true);
+                                  final visit = w.visit;
+                                  if (!await confirm(context, '${t.projectRemove}\n${f.name}', t.remove) || !context.mounted || w.visit != visit) return;
+                                  final saved = await w.removeProjectVersion(p, f, visit);
+                                  if (context.mounted && w.visit == visit) tell(context, saved ? t.saved : t.saveFailed);
                                 },
                         ),
                       ),

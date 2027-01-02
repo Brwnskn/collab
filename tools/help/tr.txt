@@ -479,6 +479,9 @@ Uygulama, .env ve anahtar dosyaları gibi çoğu zaman sır içeren dosyaları v
 Hiçbir yapay zekâ dosyalarını değiştiremez. Cevap yalnızca bir öneridir. Oku, başka bir yapay zekâya kontrol ettir ve karar ver. İstersen yeni sürüm olarak kaydet. Eskisi kalır. Gerçek projende kullanmak için Kopyala düğmesine dokun ve oraya kendin koy.
 ## Nasıl yapıldığını yapay zekâya sor
 Masadaki herhangi bir yapay zekâya kendi sözlerinle sor, örneğin: “ZIP dosyasını nasıl getiririm?” CollabRater sorunla birlikte bu yardımı yapay zekâya verir, o da adım adım anlatır. Buradaki her konuda Dinle düğmesine de dokunabilirsin, CollabRater onu yapay zekâ olmadan sesli okur.
+## Proje sesli komutları
+Listeden bir komutu söyle veya yaz ve devam etmeden önce metni kontrol et. Gönderme ve kaldırma onay gerektirir. Mikrofon yalnızca kurulu yerel tanımayı kullanır; aksi halde yaz veya cihazın gizlilik kurallarına uygun dikteyi kullan.
+Projeleri aç · Geçerli projeyi aç · ZIP içe aktar · Proje dosyalarını seç · Proje dosyalarını incele · Proje dosyalarını gönder · Son yanıtı kaydet · Proje sürümünü kaldır · Proje yardımı.
 
 # Planlar ve sınırlar
 ## Ücretsiz plan sana ne verir

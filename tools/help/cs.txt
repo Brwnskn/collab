@@ -479,6 +479,9 @@ Aplikace vynechá soubory, ve kterých často bývají tajné údaje, třeba .en
 Žádná AI nemůže změnit tvé soubory. Odpověď je jen návrh. Přečti si ji, nech ji zkontrolovat jinou AI a rozhodni se. Když ji chceš, ulož ji jako novou verzi. Stará zůstane. Chceš-li ji použít ve skutečném projektu, klepni na Kopírovat a vlož ji tam.
 ## Zeptej se AI, jak to funguje
 Zeptej se kterékoli AI u stolu vlastními slovy, třeba: „Jak přenesu soubor ZIP?“ CollabRater dá AI tuto nápovědu s tvou otázkou a AI to vysvětlí krok za krokem. U každého tématu tady můžeš taky klepnout na Poslechnout a CollabRater ho přečte nahlas bez AI.
+## Hlasové příkazy projektu
+Otevři hlasové příkazy v nabídce plus. Vyslov frázi ze seznamu nebo ji zadej diktováním klávesnice. Zkontroluj text a stiskni tlačítko akce. Výběr a kontrola otevřou výběr souborů; nic se neodešle bez potvrzení. Odebrání vyžaduje výběr verze a potvrzení. Mikrofon používá jen nainstalované místní rozpoznávání; jinak piš nebo použij diktování zařízení s jeho vlastními pravidly soukromí. Poslech přečte tuto nápovědu.
+Otevři projekty · Otevři aktuální projekt · Importuj ZIP · Vyber soubory projektu · Zkontroluj soubory projektu · Pošli soubory projektu · Ulož poslední odpověď · Odeber verzi projektu · Nápověda projektu.
 
 # Tarify a limity
 ## Co ti dává tarif zdarma

@@ -478,6 +478,9 @@ L-app tħalli barra fajls li spiss ikollhom sigrieti, bħal .env u fajls taċ-ċ
 L-ebda IA ma tista’ tibdel il-fajls tiegħek. Risposta hija biss suġġeriment. Aqraha, ħalli IA oħra tiċċekkjaha, u iddeċiedi. Jekk tridha, żommha bħala verżjoni ġdida. Il-qadima tibqa’. Biex tużaha fil-proġett veru tiegħek, agħfas Ikkopja u poġġiha hemm.
 ## Staqsi lil IA kif jaħdem dan
 Staqsi lil kwalunkwe IA fuq il-mejda bi kliemek, pereżempju: “Kif indaħħal fajl ZIP?” CollabRater jagħti lill-IA din l-għajnuna mal-mistoqsija tiegħek, u hi tispjega pass pass. Tista’ wkoll tagħfas Isma’ fuq kull suġġett hawn, u CollabRater jaqrah b’leħen għoli mingħajr IA.
+## Kmandi bil-vuċi tal-proġett
+Għid jew ikteb kmand mil-lista u ċċekkja t-test qabel tkompli. It-trażmissjoni u t-tneħħija jeħtieġu konferma. Il-mikrofonu juża biss rikonoxximent lokali installat; inkella ikteb jew uża d-dettatura tal-apparat skont ir-regoli tal-privatezza tiegħu.
+Iftaħ il-proġetti · Iftaħ il-proġett kurrenti · Importa ZIP · Agħżel il-fajls tal-proġett · Irrevedi l-fajls tal-proġett · Ibgħat il-fajls tal-proġett · Issejvja l-aħħar tweġiba · Neħħi verżjoni tal-proġett · Għajnuna tal-proġett.
 
 # Pjanijiet u limiti
 ## X’jagħtik il-pjan b’xejn
