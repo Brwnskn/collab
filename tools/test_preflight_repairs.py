@@ -98,5 +98,16 @@ class ServerCleanupTests(unittest.TestCase):
         self.simulate(7, 7)
 
 
+
+class PubspecTests(unittest.TestCase):
+    def test_the_list_of_fonts_is_last(self):
+        """make_android.sh and open_fonts.py add fonts to the end of the file, so nothing else may stand after that list."""
+        lines = [l for l in (ROOT / 'app/pubspec.yaml').read_text().splitlines() if l.strip() and not l.lstrip().startswith('#')]
+        top = [l for l in lines if not l.startswith(' ')]
+        second = [l for l in lines if re.match(r'  \S', l)]
+        self.assertEqual(top[-1], 'flutter:')
+        self.assertEqual(second[-1], '  fonts:')
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)
