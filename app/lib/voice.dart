@@ -437,6 +437,22 @@ class InsideVoice {
     return await _ask(['hear', wav, code, writesTraditional(language)]) as String?;
   }
 
+  /// Only already installed recognition; never fetch a pack or use a provider.
+  Future<String?> wordsLocal(Uint8List wav, {String language = 'en'}) async {
+    final code = language.split(RegExp('[-_]')).first;
+    final to = await (_place ??= _unpack());
+    if (to == null || !hears(code) || !canHear(code)) return null;
+    final ear = _earFor(code);
+    final parts = hearsInside.contains(code) ? earParts : _earParts[ear];
+    if (parts == null) return null;
+    if (!hearsInside.contains(code) && folder == null && !_packs.contains(_packOf('ear-$ear'))) {
+      // Only bundled assets, never a remote pack.
+      if (!await _bringEar(code)) return null;
+    }
+    if (!parts.every((p) => File('$to/$p').existsSync())) return null;
+    return await _ask(['hear', wav, code, writesTraditional(language)]) as String?;
+  }
+
   /// The sound of these words as a wav file, or null when the voice failed. Every AI at the table has its own voice.
   /// With [speed] it speaks faster or slower by itself, so the voice stays as high as it is.
   Future<Uint8List?> say(String text, String language, int who, {double speed = 1}) async =>

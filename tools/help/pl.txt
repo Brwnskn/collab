@@ -480,6 +480,9 @@ Aplikacja pomija pliki, w których często są tajne dane, takie jak .env i plik
 Żadna AI nie może zmienić twoich plików. Odpowiedź to tylko propozycja. Przeczytaj ją, daj innej AI do sprawdzenia i zdecyduj. Jeśli jej chcesz, zapisz ją jako nową wersję. Stara zostaje. Aby użyć jej w prawdziwym projekcie, stuknij Kopiuj i wstaw ją tam.
 ## Zapytaj AI, jak to działa
 Zapytaj dowolną AI przy stole własnymi słowami, na przykład: „Jak dodać plik ZIP?” CollabRater daje AI tę pomoc razem z twoim pytaniem, a ona wyjaśnia krok po kroku. Możesz też stuknąć Posłuchaj przy każdym temacie tutaj, a CollabRater przeczyta go na głos bez AI.
+## Polecenia głosowe projektu
+Stuknij przycisk plus, potem „Polecenia głosowe projektu”. Powiedz lub wpisz polecenie z listy i sprawdź tekst przed kontynuacją. Wysyłanie i usuwanie wymagają potwierdzenia. Mikrofon używa tylko zainstalowanego lokalnego rozpoznawania; inaczej pisz lub użyj dyktowania zgodnie z zasadami prywatności urządzenia. Wybieranie i przeglądanie otwierają listę plików. Przy usuwaniu najpierw wybierz wersję.
+Otwórz projekty · Otwórz bieżący projekt · Importuj ZIP · Wybierz pliki projektu · Przejrzyj pliki projektu · Wyślij pliki projektu · Zapisz ostatnią odpowiedź · Usuń wersję projektu · Pomoc projektu.
 
 # Plany i limity
 ## Co daje darmowy plan

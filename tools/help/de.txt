@@ -478,6 +478,9 @@ Die App lässt Dateien weg, in denen oft Geheimnisse stehen, zum Beispiel .env u
 Keine KI kann deine Dateien ändern. Eine Antwort ist nur ein Vorschlag. Lies sie, lass sie von einer anderen KI prüfen und entscheide. Wenn du sie willst, speichere sie als neue Fassung. Die alte bleibt. Um sie in deinem echten Projekt zu verwenden, tippe auf Kopieren und setz sie dort selbst ein.
 ## Eine KI fragen, wie das geht
 Frag irgendeine KI am Tisch in deinen eigenen Worten, zum Beispiel: „Wie hole ich eine ZIP-Datei herein?“ CollabRater gibt der KI diese Hilfe mit deiner Frage, und sie erklärt es Schritt für Schritt. Du kannst hier auch bei jedem Thema auf Anhören tippen, dann liest CollabRater es ohne KI vor.
+## Sprachbefehle für Projekte
+Öffne die Sprachbefehle im Plusmenü. Sprich eine angezeigte Phrase ins Mikrofon oder nutze die Tastaturdiktierfunktion. Prüfe den erkannten Text und tippe auf die Aktionstaste. Auswählen und Prüfen öffnen die Dateiauswahl; nichts wird ohne Sendebestätigung übertragen. Entfernen verlangt Versionsauswahl und Bestätigung. Das Mikrofon nutzt nur installierte lokale Erkennung; sonst tippe oder nutze die Gerätediktierfunktion mit deren Datenschutzregeln. Anhören liest diese Hilfe vor.
+Projekte öffnen · Aktuelles Projekt öffnen · ZIP importieren · Projektdateien auswählen · Projektdateien prüfen · Projektdateien senden · Letzte Antwort speichern · Projektversion entfernen · Projekthilfe.
 
 # Tarife und Limits
 ## Was der kostenlose Tarif enthält

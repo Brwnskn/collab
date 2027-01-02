@@ -479,6 +479,9 @@ Fágann an aip amach comhaid a mbíonn rúin iontu go minic, mar .env agus comha
 Ní féidir le IS ar bith do chomhaid a athrú. Níl i bhfreagra ach moladh. Léigh é, lig do IS eile é a sheiceáil, agus déan cinneadh. Má tá sé uait, sábháil é mar leagan nua. Fanann an seancheann. Chun é a úsáid i do thionscadal féin, tapáil Cóipeáil agus cuir ansin é.
 ## Fiafraigh de IS conas a oibríonn sé seo
 Fiafraigh d’aon IS ag an mbord i d’fhocail féin, mar shampla: “Conas a thugaim comhad ZIP isteach?” Tugann CollabRater an chabhair seo don IS le do cheist, agus míníonn sé céim ar chéim é. Is féidir leat Éist a thapáil ar aon ábhar anseo freisin, agus léann CollabRater os ard é gan IS.
+## Orduithe gutha tionscadail
+Tapáil an cnaipe móide, ansin “Orduithe gutha tionscadail”. Roghnaigh ordú ón liosta. Abair nó clóscríobh é agus seiceáil an téacs sula leanann tú ar aghaidh. Ní sheoltar comhaid ná ní scriostar leagan gan deimhniú. Úsáidtear aitheantas áitiúil suiteáilte amháin; is féidir deachtú an ghléis a úsáid faoi rialacha príobháideachais an ghléis. Osclaíonn “Roghnaigh” agus “Athbhreithnigh” liosta na gcomhad. Nuair a bhaineann tú leagan, roghnaíonn tú ar dtús é.
+Oscail tionscadail · Oscail an tionscadal reatha · Iompórtáil ZIP · Roghnaigh comhaid tionscadail · Athbhreithnigh comhaid tionscadail · Seol comhaid tionscadail · Sábháil an freagra deireanach · Bain leagan tionscadail · Cabhair tionscadail.
 
 # Pleananna agus teorainneacha
 ## Cad a thugann an plean saor in aisce duit

@@ -480,6 +480,9 @@ Aplikácia vynechá súbory, v ktorých často bývajú tajné údaje, napríkla
 Žiadna AI nemôže zmeniť tvoje súbory. Odpoveď je len návrh. Prečítaj si ju, daj ju skontrolovať inej AI a rozhodni sa. Ak ju chceš, ulož ju ako novú verziu. Stará zostane. Ak ju chceš použiť v skutočnom projekte, ťukni na Kopírovať a vlož ju tam.
 ## Opýtaj sa AI, ako to funguje
 Opýtaj sa ktorejkoľvek AI pri stole vlastnými slovami, napríklad: „Ako pridám súbor ZIP?“ CollabRater dá AI túto pomoc spolu s tvojou otázkou a AI to vysvetlí krok za krokom. Pri každej téme tu môžeš ťuknúť aj na Vypočuť a CollabRater ju prečíta nahlas bez AI.
+## Hlasové príkazy projektu
+Ťukni na tlačidlo plus, potom na „Hlasové príkazy projektu“. Vyslov alebo napíš príkaz zo zoznamu a pred pokračovaním skontroluj text. Odoslanie a odstránenie vyžadujú potvrdenie. Mikrofón používa iba nainštalované miestne rozpoznávanie; inak píš alebo použi diktovanie zariadenia podľa jeho pravidiel súkromia. Výber a kontrola otvoria zoznam súborov. Pri odstraňovaní najprv vyber verziu.
+Otvor projekty · Otvor aktuálny projekt · Importuj ZIP · Vyber súbory projektu · Skontroluj súbory projektu · Odošli súbory projektu · Ulož poslednú odpoveď · Odstráň verziu projektu · Pomoc projektu.
 
 # Programy a limity
 ## Čo ti dáva bezplatný program

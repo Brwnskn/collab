@@ -479,6 +479,9 @@ L’app laisse de côté les fichiers qui contiennent souvent des secrets, comme
 Aucune IA ne peut modifier tes fichiers. Une réponse n’est qu’une proposition. Lis-la, fais-la vérifier par une autre IA et décide. Si tu la veux, enregistre-la comme nouvelle version. L’ancienne reste. Pour l’utiliser dans ton vrai projet, touche Copier et place-la là-bas.
 ## Demander à une IA comment faire
 Demande à n’importe quelle IA de la table avec tes mots, par exemple : « Comment importer un fichier ZIP ? » CollabRater donne à l’IA cette aide avec ta question, et elle explique pas à pas. Tu peux aussi toucher Écouter sur chaque sujet ici, et CollabRater le lit à voix haute sans IA.
+## Commandes vocales du projet
+Ouvre les commandes vocales dans le menu plus. Prononce une phrase affichée ou utilise la dictée du clavier. Vérifie le texte reconnu et appuie sur le bouton d’action. Choisir ou vérifier ouvre le sélecteur ; rien n’est envoyé sans confirmation. Supprimer demande de choisir une version et de confirmer. Le microphone utilise uniquement la reconnaissance locale installée ; sinon saisis le texte ou utilise la dictée de l’appareil selon ses règles de confidentialité. Écouter lit cette aide.
+Ouvre les projets · Ouvre le projet actuel · Importe un ZIP · Choisis les fichiers du projet · Vérifie les fichiers du projet · Envoie les fichiers du projet · Enregistre la dernière réponse · Supprime une version du projet · Aide du projet.
 
 # Forfaits et limites
 ## Ce que donne le forfait gratuit

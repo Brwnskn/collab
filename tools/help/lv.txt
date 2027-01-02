@@ -480,6 +480,9 @@ Lietotne izlaiž failus, kuros bieži ir noslēpumi, piemēram, .env un atslēgu
 Neviens MI nevar mainīt tavus failus. Atbilde ir tikai ieteikums. Izlasi to, ļauj citam MI pārbaudīt un izlem. Ja to gribi, saglabā kā jaunu versiju. Vecā paliek. Lai to lietotu īstajā projektā, pieskaries Kopēt un ieliec to tur.
 ## Pajautā MI, kā tas darbojas
 Pajautā jebkuram MI pie galda saviem vārdiem, piemēram: “Kā ievietot ZIP failu?” CollabRater kopā ar jautājumu iedod MI šo palīdzību, un tas paskaidro soli pa solim. Te pie katras tēmas vari pieskarties arī Klausīties, un CollabRater to nolasa skaļi bez MI.
+## Projekta balss komandas
+Pieskaries plusa pogai, tad “Projekta balss komandas”. Pasaki vai ieraksti komandu no saraksta un pārbaudi tekstu pirms turpināšanas. Sūtīšanai un noņemšanai vajadzīgs apstiprinājums. Mikrofons izmanto tikai instalētu vietējo atpazīšanu; citādi raksti vai izmanto ierīces diktēšanu atbilstoši tās privātuma noteikumiem. Izvēle un pārskatīšana atver failu sarakstu. Lai noņemtu, vispirms izvēlies versiju.
+Atver projektus · Atver pašreizējo projektu · Importē ZIP · Izvēlies projekta failus · Pārskati projekta failus · Sūti projekta failus · Saglabā pēdējo atbildi · Noņem projekta versiju · Projekta palīdzība.
 
 # Plāni un ierobežojumi
 ## Ko dod bezmaksas plāns

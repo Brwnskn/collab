@@ -480,6 +480,9 @@ Aplikacija izostavlja datoteke u kojima su često tajne, poput .env i datoteka s
 Nijedan AI ne može mijenjati tvoje datoteke. Odgovor je samo prijedlog. Pročitaj ga, daj ga drugom AI-ju na provjeru i odluči. Ako ga želiš, spremi ga kao novu verziju. Stara ostaje. Za korištenje u pravom projektu dodirni Kopiraj i stavi ga ondje.
 ## Pitaj AI kako ovo radi
 Pitaj bilo koji AI za stolom svojim riječima, na primjer: „Kako da uvezem ZIP datoteku?“ CollabRater daje AI-ju ovu pomoć uz tvoje pitanje, a on objašnjava korak po korak. Možeš i dodirnuti Poslušaj na svakoj temi ovdje i CollabRater je čita naglas bez AI-ja.
+## Glasovne naredbe projekta
+Dodirni gumb plus, zatim „Glasovne naredbe projekta“. Izgovori ili upiši naredbu s popisa pa provjeri tekst prije nastavka. Slanje datoteka i uklanjanje verzije traže potvrdu. Mikrofon koristi samo instalirano lokalno prepoznavanje; inače koristi tipkanje ili diktiranje uređaja prema njegovim pravilima privatnosti. Odabir i pregled otvaraju popis datoteka. Kod uklanjanja najprije odaberi verziju.
+Otvori projekte · Otvori trenutni projekt · Uvezi ZIP · Odaberi datoteke projekta · Pregledaj datoteke projekta · Pošalji datoteke projekta · Spremi posljednji odgovor · Ukloni verziju projekta · Pomoć za projekt.
 
 # Paketi i ograničenja
 ## Što dobivaš besplatnim paketom

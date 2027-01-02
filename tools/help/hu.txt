@@ -480,6 +480,9 @@ Az alkalmazás kihagyja azokat a fájlokat, amelyekben gyakran vannak titkok, p�
 Egyetlen MI sem módosíthatja a fájljaidat. A válasz csak javaslat. Olvasd el, ellenőriztesd egy másik MI-vel, és dönts. Ha kell, mentsd új változatként. A régi megmarad. Ha a valódi projektedben akarod használni, koppints erre: Másolás, és illeszd be oda.
 ## Kérdezd meg egy MI-től, hogyan működik
 Kérdezz meg bármelyik MI-t az asztalnál a saját szavaiddal, például: „Hogyan hozok be egy ZIP fájlt?” A CollabRater a kérdéseddel együtt átadja az MI-nek ezt a súgót, ő pedig lépésről lépésre elmagyarázza. Itt bármelyik témánál koppinthatsz erre is: Meghallgatás, és a CollabRater MI nélkül felolvassa.
+## Projekt hangparancsok
+Koppints a plusz gombra, majd erre: „Projekt hangparancsok”. Mondd ki vagy írd be a listában szereplő parancsot, majd ellenőrizd a szöveget. Küldéshez és eltávolításhoz megerősítés szükséges. A mikrofon csak telepített helyi felismerést használ; egyébként gépelj vagy használd az eszköz diktálását annak adatvédelmi szabályai szerint. A kiválasztás és az ellenőrzés megnyitja a fájlok listáját. Eltávolításkor előbb válaszd ki a verziót.
+Projektek megnyitása · Aktuális projekt megnyitása · ZIP importálása · Projektfájlok kiválasztása · Projektfájlok ellenőrzése · Projektfájlok küldése · Utolsó válasz mentése · Projektverzió eltávolítása · Projekt súgó.
 
 # Csomagok és korlátok
 ## Mit ad az ingyenes csomag

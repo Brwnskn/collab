@@ -1632,7 +1632,15 @@ class Workspace extends ChangeNotifier {
     final c = current;
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: to) || !projectSourcesAllowed(c, files)) return false;
+    final beforeTeam = [for (final s in c.seats) s.ai];
     _fixTeam(c);
+    // Do not replace a recipient after a user has confirmed a project send.
+    if (files.any((f) => f.projectSource) &&
+        (beforeTeam.length != c.seats.length ||
+          beforeTeam.asMap().entries.any((e) => c.seats[e.key].ai != e.value))) {
+      notifyListeners();
+      return false;
+    }
     blockedBy = null;
     final artist = way == 'picture' ? drawer(to) : null;
     if (way == 'picture' && artist == null) {

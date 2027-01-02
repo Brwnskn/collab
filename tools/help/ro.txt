@@ -480,6 +480,9 @@ Aplicația lasă afară fișierele care conțin des secrete, cum sunt .env și f
 Nicio IA nu îți poate schimba fișierele. Un răspuns este doar o sugestie. Citește-l, lasă altă IA să îl verifice și hotărăște. Dacă îl vrei, salvează-l ca versiune nouă. Cea veche rămâne. Ca să îl folosești în proiectul tău real, atinge Copiază și pune-l acolo.
 ## Întreabă o IA cum merge
 Întreabă orice IA de la masă cu cuvintele tale, de exemplu: „Cum aduc un fișier ZIP?” CollabRater îi dă IA acest ajutor împreună cu întrebarea ta, iar ea explică pas cu pas. Poți atinge și Ascultă la orice subiect de aici, iar CollabRater îl citește cu voce tare fără IA.
+## Comenzi vocale pentru proiect
+Atinge butonul plus, apoi „Comenzi vocale pentru proiect”. Rostește sau scrie o comandă din listă și verifică textul înainte de a continua. Trimiterea și eliminarea cer confirmare. Microfonul folosește doar recunoașterea locală instalată; altfel scrie sau folosește dictarea dispozitivului conform regulilor sale de confidențialitate. Alegerea și verificarea deschid lista de fișiere. La eliminare, alege mai întâi versiunea.
+Deschide proiectele · Deschide proiectul curent · Importă ZIP · Alege fișierele proiectului · Verifică fișierele proiectului · Trimite fișierele proiectului · Salvează ultimul răspuns · Elimină o versiune a proiectului · Ajutor pentru proiect.
 
 # Abonamente și limite
 ## Ce îți oferă abonamentul gratuit

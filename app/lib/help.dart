@@ -107,7 +107,8 @@ class PassKeysNote extends StatelessWidget {
 
 /// The help menu. It is part of the app, so it works without internet.
 class HelpMenu extends StatefulWidget {
-  const HelpMenu({super.key, this.w, this.speech, this.onAsk});
+  const HelpMenu({super.key, this.w, this.speech, this.onAsk, this.onlySection});
+  final int? onlySection;
   final Workspace? w;
   final Speech? speech;
   final VoidCallback? onAsk;
@@ -130,13 +131,14 @@ class _HelpMenuState extends State<HelpMenu> {
   Widget build(BuildContext context) {
     final t = T.of(context);
     final own = helpWords[languageOf(context)];
-    final sections = own ?? helpWords['en']!;
+    final all = own ?? helpWords['en']!;
+    final sections = widget.onlySection == null ? all : [all[widget.onlySection!]];
     final searching = _words.trim().isNotEmpty;
     final found = searching ? searchHelp(sections, _words) : const <Topic>[];
     final w = widget.w, speech = widget.speech;
     Widget? listen(Topic topic) => w == null || speech == null ? null : ListenToTopic(w, speech, topic);
     return Gap([
-      if (w != null && speech != null)
+      if (widget.onlySection == null && w != null && speech != null)
         FilledButton.icon(
           key: const Key('teachMe'),
           onPressed: () => showLesson(context, w, speech, onAsk: widget.onAsk),
@@ -160,6 +162,7 @@ class _HelpMenuState extends State<HelpMenu> {
             for (final s in sections)
               ExpansionTile(
                 key: ValueKey(s.title),
+                initiallyExpanded: widget.onlySection != null,
                 tilePadding: EdgeInsets.zero,
                 childrenPadding: const EdgeInsetsDirectional.only(start: 14),
                 shape: const Border(),

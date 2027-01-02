@@ -161,8 +161,10 @@ void main() {
     expect(await workspace.send('do not send', files: [part]), isFalse);
     workspace.newChat(project: project.id);
     expect(await workspace.removeProjectVersion(project, version, workspace.visit - 1), isFalse);
+    expect(project.files, [version]);
     expect(await workspace.removeProjectVersion(project, version, workspace.visit), isTrue);
     expect(project.files, isEmpty);
+    expect(await workspace.removeProjectVersion(project, version, workspace.visit), isFalse);
     expect(workspace.projectSourcesAllowed(workspace.current!, [part]), isFalse);
   });
 

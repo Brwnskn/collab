@@ -480,6 +480,9 @@ L’app lascia fuori i file che spesso contengono segreti, come .env e i file de
 Nessuna IA può modificare i tuoi file. Una risposta è solo un suggerimento. Leggila, falla controllare a un’altra IA e decidi. Se la vuoi, salvala come nuova versione. Quella vecchia resta. Per usarla nel tuo vero progetto, tocca Copia e mettila lì.
 ## Chiedi a un’IA come funziona
 Chiedi a qualsiasi IA alla tavola con parole tue, per esempio: “Come importo un file ZIP?” CollabRater dà all’IA questa guida insieme alla tua domanda, e lei spiega passo dopo passo. Puoi anche toccare Ascolta su ogni argomento qui, e CollabRater lo legge ad alta voce senza IA.
+## Comandi vocali del progetto
+Tocca il pulsante più, poi “Comandi vocali del progetto”. Pronuncia o scrivi un comando dell'elenco e controlla il testo prima di continuare. Invio e rimozione richiedono conferma. Il microfono usa solo il riconoscimento locale installato; altrimenti digita o usa la dettatura del dispositivo secondo le sue regole sulla privacy. Seleziona e Rivedi aprono l’elenco dei file. Per rimuovere, scegli prima la versione.
+Apri i progetti · Apri il progetto corrente · Importa ZIP · Seleziona i file del progetto · Rivedi i file del progetto · Invia i file del progetto · Salva l'ultima risposta · Rimuovi una versione del progetto · Aiuto del progetto.
 
 # Piani e limiti
 ## Che cosa ti dà il piano gratuito
