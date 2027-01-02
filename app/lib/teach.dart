@@ -166,7 +166,7 @@ class _LessonViewState extends State<LessonView> {
                   key: const Key('lessonVoice'),
                   onPressed: () {
                     unawaited(insideVoice.get(language));
-                    setState(() => _size = Future.value(0));
+                    setState(() { _size = Future.value(0); });
                   },
                   child: Text(t.download),
                 ),

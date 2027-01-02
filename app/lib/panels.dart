@@ -799,7 +799,7 @@ class _BillingHistoryState extends State<BillingHistory> {
         if (got.hasError) {
           return Gap([
             Semantics(liveRegion: true, child: Text(t.errOffline)),
-            OutlinedButton(key: const Key('billAgain'), onPressed: () => setState(() => _found = _get()), child: Text(t.tryAgain)),
+            OutlinedButton(key: const Key('billAgain'), onPressed: () => setState(() { _found = _get(); }), child: Text(t.tryAgain)),
           ]);
         }
         final all = widget.pay.token() == _who ? got.data! : const <Payment>[];
