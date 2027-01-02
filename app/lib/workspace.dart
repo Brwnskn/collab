@@ -11,6 +11,7 @@ import 'ai.dart';
 import 'api.dart';
 import 'colors.dart';
 import 'help_find.dart';
+import 'local_tutor.dart';
 import 'mail.dart' show MailAccount;
 import 'models.dart';
 import 'pay.dart';
@@ -54,6 +55,7 @@ class Workspace extends ChangeNotifier {
     this.practicePause = const Duration(milliseconds: 18),
     this.recovery = Duration.zero,
     this.onUnderage,
+    this.starterTutor,
   })  : _clock = clock ?? DateTime.now,
         _makeClient = makeClient ?? http.Client.new;
 
@@ -62,6 +64,9 @@ class Workspace extends ChangeNotifier {
 
   /// Every AI runs on the user's own key. Nothing is built in and there are no practice answers.
   final bool needsKeys;
+  final StarterTutor? starterTutor;
+  bool get tutorReady => starterTutor?.ready ?? false;
+  bool get setupReady => tutorReady || hasAnyKey;
   final DateTime Function() _clock;
   final ClientMaker _makeClient;
   final Duration practicePause;
@@ -310,6 +315,7 @@ class Workspace extends ChangeNotifier {
   @override
   void dispose() {
     _gone = true;
+    starterTutor?.cancel();
     _timer?.cancel();
     _saveLater?.cancel();
     for (final crew in [..._crews]) {
@@ -438,7 +444,7 @@ class Workspace extends ChangeNotifier {
     };
   }
 
-  bool isFree(AiInfo a) => freeKey.any((f) => f.id == a.id) || (a.from.isNotEmpty && !a.own);
+  bool isFree(AiInfo a) => a.id == localTutorId || freeKey.any((f) => f.id == a.id) || (a.from.isNotEmpty && !a.own);
 
   /// A key the user already has that opens this AI too, such as one OpenRouter key for many AIs.
   String? familyKey(String ai) => _keys.entries.where((e) => keyFamily(e.key) == keyFamily(ai)).firstOrNull?.value;
@@ -448,7 +454,7 @@ class Workspace extends ChangeNotifier {
     final c = current!;
     if (c.seats.any((s) => s.ai == ai)) return true;
     // A seat whose AI has no key is an empty one.
-    if (needsKeys) c.seats.removeWhere((s) => !hasKey(s.ai));
+    if (needsKeys) c.seats.removeWhere((s) => !usable(s.ai));
     if (busy || c.seats.length >= seatLimit || !usable(ai)) return false;
     toggleAi(c, ai);
     return true;
@@ -495,11 +501,11 @@ class Workspace extends ChangeNotifier {
   /// The user cut in while this AI was speaking, and what the user had heard by then. For the next message only.
   ({String ai, String heard})? cutOff;
   bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;
-  bool get mustSetUp => needsKeys && ready && (!settings.setUp || !hasAnyKey);
+  bool get mustSetUp => needsKeys && ready && (!settings.setUp || !setupReady);
   /// Automatic seating is limited to the built-in choices or the region's
   /// free-key providers. A free-key provider may still bill a user's paid key.
   bool _autoEligible(String ai) => !isGone(ai) && usable(ai) &&
-      (needsKeys ? freeKeysIn(region).contains(ai) : builtIn.any((a) => a.id == ai));
+      (ai == localTutorId ? tutorReady : needsKeys ? freeKeysIn(region).contains(ai) : builtIn.any((a) => a.id == ai));
 
   int get autoSeatCount => settings.autoSeats.clamp(0, seatLimit).toInt();
 
@@ -522,10 +528,12 @@ class Workspace extends ChangeNotifier {
   void seatKeyed() {
     final c = current!;
     if (busy || review != null) return;
-    final keep = [for (final s in c.seats) if (usable(s.ai) && !isGone(s.ai)) s];
+    final auto = c.seats.isEmpty || _appSeated(c);
+    final keep = [for (final s in c.seats) if (usable(s.ai) && !isGone(s.ai) && (!auto || _autoEligible(s.ai))) s];
     c.seats = [...keep, for (final a in _defaultTeam()) if (!keep.any((s) => s.ai == a)) Seat(a)]
-        .take(min(seatLimit, max(autoSeatCount, keep.length))).toList();
+        .take(min(seatLimit, max(autoSeatCount + (tutorReady ? 1 : 0), keep.length))).toList();
     _fixTeam(c);
+    if (auto) c.byApp = [for (final s in c.seats) s.ai];
     settings.team = [for (final s in c.inOrder) s.ai];
     changed();
   }
@@ -559,7 +567,7 @@ class Workspace extends ChangeNotifier {
   bool hasKey(String ai) => _keys.containsKey(ai);
   bool get keysLocked => _lockedKeys != null && _keys.isEmpty;
   bool get keysHavePassword => _lockedKeys != null;
-  bool usable(String ai) => builtIn.any((a) => a.id == ai) || hasKey(ai);
+  bool usable(String ai) => ai == localTutorId ? tutorReady : builtIn.any((a) => a.id == ai) || hasKey(ai);
   String modelOf(String ai) => settings.models[ai] ?? startingModel(ai, keyModels[ai] ?? const ['']);
 
   /// Shows only the end of a saved key.
@@ -730,13 +738,14 @@ class Workspace extends ChangeNotifier {
   // --- Chats ---
 
   List<String> _defaultTeam() {
+    // The tutor comes first and takes nobody's place. With zero, nobody comes by himself, and neither does the tutor.
     final candidates = <String>{
-      ...settings.team,
+      ...settings.team.where((a) => a != localTutorId),
       'gpt-oss',
       ...freeKeysIn(region),
       for (final a in builtIn) a.id,
     };
-    return candidates.where(_autoEligible).take(autoSeatCount).toList();
+    return [if (tutorReady && autoSeatCount > 0) localTutorId, ...candidates.where(_autoEligible).take(autoSeatCount)].take(seatLimit).toList();
   }
 
   /// True when nobody but the app put the AIs at this empty table. A table from before the app wrote that down counts when only AIs
@@ -757,13 +766,13 @@ class Workspace extends ChangeNotifier {
     // would send them away. Only a table that the app filled by itself is filled again, and one that is empty or has an AI that went.
     if (empty != null && (empty.seats.isEmpty || empty.seats.any((s) => isGone(s.ai)) || _appSeated(empty))) {
       empty.seats = [for (final a in team) Seat(a)];
-      empty.lead = team.firstOrNull ?? '';
+      empty.lead = team.where((a) => a != localTutorId).firstOrNull ?? team.firstOrNull ?? '';
     }
     final chat = empty ??
         Chat(
           title: '',
           seats: [for (final a in team) Seat(a)],
-          lead: team.firstOrNull ?? '',
+          lead: team.where((a) => a != localTutorId).firstOrNull ?? team.firstOrNull ?? '',
           web: settings.web,
           temporary: temporary,
           project: project,
@@ -811,7 +820,7 @@ class Workspace extends ChangeNotifier {
 
   /// How many letters of project files fit into one message. The AI that takes the least decides, and half is left for the conversation.
   int projectRoom(Chat chat, {String? only}) =>
-      [for (final ai in only == null ? [for (final s in chat.seats) s.ai] : [only]) _roomOf(ai)].fold(200000, min) ~/ 2;
+      [for (final ai in only == null ? [for (final s in talkers(chat)) s.ai] : [only]) _roomOf(ai)].fold(200000, min) ~/ 2;
 
   /// A draft may not bring a project file into another account or project.
   bool projectSourcesAllowed(Chat chat, Iterable<Attachment> files) {
@@ -968,7 +977,8 @@ class Workspace extends ChangeNotifier {
       c.seats.remove(s);
       _note(c, s.ai, 'left');
     }
-    if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.firstOrNull?.ai ?? '';
+    // The one that puts answers together has to be one that can do it.
+    if (!talkers(c).any((s) => s.ai == c.lead)) c.lead = talkers(c).firstOrNull?.ai ?? c.seats.firstOrNull?.ai ?? '';
     while (c.seats.length > seatLimit) {
       var out = c.seats.lastIndexWhere((s) => s.ai != c.lead && !usable(s.ai));
       if (out < 0) out = c.seats.lastIndexWhere((s) => s.ai != c.lead);
@@ -978,6 +988,27 @@ class Workspace extends ChangeNotifier {
 
   /// How many AIs fit at the table on this device, the same on every plan. main.dart asks the device: table_size.dart.
   int seatLimit = TableSize.usual;
+
+  /// The AIs that work on what the user asks. The tutor on the device only explains the app, so it is not one of them.
+  List<Seat> talkers(Chat c) => [for (final s in c.seats) if (s.ai != localTutorId) s];
+
+  /// The model of the tutor has just come onto this device. It joins a new table by itself, and never one that the user has set or is using.
+  void tutorArrived() {
+    if (_gone) return;
+    final c = current;
+    if (c != null && !busy && c.messages.isEmpty && _appSeated(c)) {
+      c.seats = [for (final a in c.byApp = _defaultTeam()) Seat(a)];
+      _fixTeam(c);
+    }
+    changed();
+  }
+
+  /// The user took it off the device again.
+  void tutorGone() {
+    if (_gone) return;
+    chats.forEach(_fixTeam);
+    changed(now: true);
+  }
 
   /// Adds or removes an AI, including the last one.
   void toggleAi(Chat c, String ai) {
@@ -1211,13 +1242,16 @@ class Workspace extends ChangeNotifier {
       completed(ok: false, noAi: true);
       return true;
     }
-    if (run.ai.isEmpty && _defaultTeam().isEmpty) {
+    if (run.ai == localTutorId || (run.ai.isEmpty && _defaultTeam().where((a) => a != localTutorId).isEmpty)) {
       // Nobody comes to a new table by himself. So it was not done, and no empty chat is left behind each time.
       completed(ok: false);
       return true;
     }
     // A chat of its own, so a chat that the user has prepared stays as it is. From here to the question there is no wait.
     final c = newChat(fresh: true);
+    // The tutor only explains the app, so it has no part in this work.
+    c.seats.removeWhere((s) => s.ai == localTutorId);
+    c.lead = c.seats.firstOrNull?.ai ?? '';
     if (run.ai.isNotEmpty) {
       c
         ..seats = [Seat(run.ai)]
@@ -1496,7 +1530,7 @@ class Workspace extends ChangeNotifier {
       ].join('\n');
 
   String _team(Chat c) => [
-        for (final s in c.seats)
+        for (final s in talkers(c))
           '${_nameOf(s.ai)}: at the table${s.job.trim().isEmpty ? '' : ', working on: ${s.job.trim()}'}',
       ].join('\n');
 
@@ -1625,6 +1659,7 @@ class Workspace extends ChangeNotifier {
   /// Stops only the answers to the last message. A team in the background works on.
   void stopAnswers() {
     _stopped = true;
+    starterTutor?.cancel();
     for (final client in _open) {
       client.close();
     }
@@ -1652,6 +1687,43 @@ class Workspace extends ChangeNotifier {
     return true;
   }
 
+  /// The starter tutor is a Help-only participant, not a cloud AI. Only
+  /// reviewed Help can be returned, and there is never a paid fallback.
+  Future<bool> _teachLocally(Chat c, String words, {List<Message>? into}) async {
+    if (!ready || !mayRun || _closed || busy || !tutorReady || words.isEmpty) return false;
+    final mine = visit;
+    _busy = true;
+    _stopped = false;
+    blockedBy = null;
+    thinking = localTutorId;
+    notifyListeners();
+    try {
+      final answer = await starterTutor!.answer(words, helpLanguage);
+      if (_gone || visit != mine || !ready || _stopped || !mayRun || !identical(current, c)) return false;
+      if (answer == null || answer.isEmpty) {
+        blockedBy = 'tutor_no_answer';
+        return false;
+      }
+      // There is no AI here that could tell that somebody is in danger. When the question leads to that topic of the Help, the crisis line shows.
+      if (answer.startsWith('${dangerTopic(helpLanguage).title}\n')) c.crisis = true;
+      final said = into ?? c.messages;
+      said.add(Message(who: 'user', name: '', text: words));
+      final message = Message(who: localTutorId, name: localTutorName, text: answer);
+      said.add(message);
+      if (into == null && c.title.isEmpty) c.title = words.length > 48 ? '${words.substring(0, 48)}…' : words;
+      onFinished?.call(message);
+      return true;
+    } finally {
+      if (!_gone && visit == mine) {
+        _done();
+      } else if (!_gone && thinking == localTutorId) {
+        _busy = false;
+        thinking = null;
+        notifyListeners();
+      }
+    }
+  }
+
   /// Sends the user's message. [to] is one AI, or null for the whole group.
   /// [way] is a tool from the plus button for this one message: research, think, study, or picture.
   Future<bool> send(String text, {String? to, List<Attachment> files = const [], String way = ''}) async {
@@ -1673,21 +1745,34 @@ class Workspace extends ChangeNotifier {
       notifyListeners();
       return false;
     }
+    final tutorSeated = c.seats.any((s) => s.ai == localTutorId);
+    final others = talkers(c);
+    // A question about the app is the tutor's, and costs nothing. Everything else goes to the other AIs as if the tutor were not there:
+    // files, tools, the parts of a large project, and an answer that a team of bots waits for.
+    final plain = files.isEmpty && const {'', 'help'}.contains(way) && _reviewing.isEmpty && !(c.team?.asking ?? false);
+    if (to == localTutorId || (to == null && tutorSeated && (others.isEmpty || (plain && (way == 'help' || asksAboutApp(words, helpLanguage, helpSigns)))))) {
+      if (!plain) {
+        blockedBy = 'tutor_no_answer';
+        notifyListeners();
+        return false;
+      }
+      return _teachLocally(c, words);
+    }
     final artist = way == 'picture' ? drawer(to) : null;
     if (way == 'picture' && artist == null) {
       blockedBy = 'picture_key';
       notifyListeners();
       return false;
     }
-    if ((needsKeys || (!practice && files.any((f) => f.projectSource))) && !c.seats.every((s) => hasKey(s.ai))) {
+    if ((needsKeys || (!practice && files.any((f) => f.projectSource))) && !others.every((s) => hasKey(s.ai))) {
       blockedBy = 'needs_key';
       notifyListeners();
       return false;
     }
     // One AI explains the app. Three saying the same would only use up the limits.
-    if (way == 'help' && !(c.team?.asking ?? false)) to ??= c.inOrder.first.ai;
+    if (way == 'help' && !(c.team?.asking ?? false)) to ??= c.inOrder.firstWhere((s) => s.ai != localTutorId).ai;
     usage.refresh(_clock());
-    final asked = to == null ? [for (final s in c.seats) s.ai] : [to];
+    final asked = to == null ? [for (final s in others) s.ai] : [to];
     final usesBuiltIn = asked.any((a) => !hasKey(a));
     final byRelay = usesBuiltIn && !practice;
     // Someone in crisis is never cut off by a limit. The server decides for the built-in AIs.
@@ -1705,7 +1790,7 @@ class Workspace extends ChangeNotifier {
         if (!await _openTurn(c, words) || _stopped) return false;
       } else {
         final direct = c.seats.isNotEmpty && artist == null && !(to == null && (c.team?.asking ?? false));
-        final ahead = direct ? _lookAhead(c, to ?? c.inOrder.first.ai, to == null ? _asEquals : _onlyYou, [...c.messages, user]) : null;
+        final ahead = direct ? _lookAhead(c, to ?? c.inOrder.firstWhere((s) => s.ai != localTutorId).ai, to == null ? _asEquals : _onlyYou, [...c.messages, user]) : null;
         if (!_letIn(c, ahead, _mayGo(c, await _checkSafety(c, words)))) return false;
       }
       c.messages.add(user);
@@ -1797,6 +1882,14 @@ class Workspace extends ChangeNotifier {
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: ai) || !projectSourcesAllowed(c, files)) return false;
     blockedBy = null;
+    if (ai == localTutorId) {
+      if (files.isNotEmpty || !const {'', 'help'}.contains(way)) {
+        blockedBy = 'tutor_no_answer';
+        notifyListeners();
+        return false;
+      }
+      return _teachLocally(c, words, into: c.privates.putIfAbsent(ai, () => []));
+    }
     if (!usable(ai) || (!practice && files.any((f) => f.projectSource) && !hasKey(ai))) {
       blockedBy = 'needs_key';
       notifyListeners();
@@ -2040,10 +2133,10 @@ class Workspace extends ChangeNotifier {
       for (final s in c.inOrder) {
         if (_stopped) return;
         // Someone who left the table in the meantime says nothing more.
-        if (!c.seats.contains(s)) continue;
+        if (!c.seats.contains(s) || s.ai == localTutorId) continue;
         await _speak(c, s.ai, Ask.answer, round == 0 ? _asEquals : _goOn);
       }
-      if (c.seats.length < 2) return;
+      if (talkers(c).length < 2) return;
     }
   }
 
@@ -2219,7 +2312,7 @@ class Workspace extends ChangeNotifier {
 
   /// Checks and reviews prefer a different AI from the one that wrote the answer.
   String _checker(Chat c, String notThis) =>
-      _roomiest([for (final s in c.seats) if (s.ai != notThis) s.ai]).firstOrNull ?? notThis;
+      _roomiest([for (final s in talkers(c)) if (s.ai != notThis) s.ai]).firstOrNull ?? notThis;
 
   Future<void> _tool(Chat c, Ask ask, String who, String ai, String part) async {
     final message = Message(who: who, name: _nameOf(ai));
@@ -2264,7 +2357,7 @@ class Workspace extends ChangeNotifier {
   Future<void> _run(Future<void> Function(Chat) job) async {
     final c = current;
     if (c == null || busy) return;
-    if (c.seats.isEmpty) {
+    if (talkers(c).isEmpty) {
       blockedBy = 'no_ai';
       notifyListeners();
       return;
@@ -2277,7 +2370,7 @@ class Workspace extends ChangeNotifier {
     notifyListeners();
     try {
       // These tools carry on from the last message, or count as a new one when that was a while ago.
-      final builtInHelps = !practice && c.seats.any((s) => !hasKey(s.ai));
+      final builtInHelps = !practice && talkers(c).any((s) => !hasKey(s.ai));
       if (builtInHelps && !_turnStillGood(c) && !await _openTurn(c, '')) return;
       await job(c);
     } finally {

@@ -774,5 +774,6 @@
   "projectLegend": "Read märgiga + on uued. Ridu märgiga − enam ei ole.",
   "projectFileNew": "Uus fail",
   "projectFileGone": "Faili enam ei ole",
-  "projectLineEnd": "↵ on reavahetus faili lõpus. \\r on Windowsi realõpp."
+  "projectLineEnd": "↵ on reavahetus faili lõpus. \\r on Windowsi realõpp.",
+  "tutorNotice": "Tasuta seadmes töötav TI-õpetaja CollabRateri abi jaoks. API-võtit ega TI kasutustasu pole. Mudeli valikuline allalaadimine umbes 491 MB; internetiteenuse pakkuja võib andmeside eest tasu võtta. Vajalik on ühilduv seade. Üldiste ülesannete jaoks vali ise teine TI."
 }

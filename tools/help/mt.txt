@@ -155,6 +155,9 @@ Taħt risposta tista’ terġa’ tistaqsi lil dak l-AI, jew tagħfas Aċċetta 
 Iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, imbagħad Istruzzjonijiet. Ikteb xogħol qasir hemm, bħal “iċċekkja n-numri” jew “ikteb għal min għadu jibda”. Mhuwiex obbligatorju, u tista’ tibdlu meta trid.
 ## Ħalli lill-IA jiddiskutu
 Ir-rawnds żejda bejn l-IA jiddeċiedu kemm idumu jiddiskutu l-IA qabel ma tieħu r-risposta. B’0, kull AI jirrispondi darba. B’1, 2 jew 3, l-ewwel jaqsmu l-ħsibijiet bejniethom. Aktar rawnds idumu aktar, jużaw aktar messaġġi, u jiswew aktar biċ-ċavetta tiegħek.
+## CollabRater Tutor
+Tutor tal-IA b’xejn fuq it-tagħmir għall-għajnuna ta’ CollabRater. Mingħajr ċavetta API jew ħlas għall-użu tal-IA. Tniżżil fakultattiv tal-mudell: madwar 491 MB; il-fornitur tal-internet jista’ jitlob ħlas għad-data. Jeħtieġ tagħmir kompatibbli. Għal xogħol ġenerali agħżel IA oħra.
+Issibu taħt “Agħżel l-IA tiegħek”. Ifittex is-suġġett tal-għajnuna li jaqbel mal-mistoqsija tiegħek u jurih kelma b’kelma. Kull ħaġa oħra li tistaqsi tmur għand l-IA l-oħra tiegħek. Tista’ tneħħih minn hemm ukoll biex tillibera l-ispazju.
 
 # Iċ-ċwievet tiegħek stess
 ## X’inhi ċavetta

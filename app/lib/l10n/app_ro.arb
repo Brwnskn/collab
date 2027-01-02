@@ -774,5 +774,6 @@
   "projectLegend": "Rândurile cu + sunt noi. Rândurile cu − nu mai sunt.",
   "projectFileNew": "Fișier nou",
   "projectFileGone": "Fișierul nu mai este",
-  "projectLineEnd": "↵ este trecerea la rând nou de la sfârșitul fișierului. \\r este un sfârșit de rând Windows."
+  "projectLineEnd": "↵ este trecerea la rând nou de la sfârșitul fișierului. \\r este un sfârșit de rând Windows.",
+  "tutorNotice": "Tutor IA gratuit pe dispozitiv pentru ajutorul CollabRater. Fără cheie API sau taxe de utilizare IA. Descărcare opțională a modelului: aproximativ 491 MB; furnizorul de internet poate taxa datele. Necesită un dispozitiv compatibil. Pentru sarcini generale, alege altă IA."
 }

@@ -791,3 +791,4 @@
 796|Nový súbor
 797|Súbor už nie je
 798|↵ je koniec riadka na konci súboru. \r je koniec riadka vo Windows.
+799|Bezplatný AI sprievodca na zariadení pre pomoc CollabRater. Bez kľúča API a poplatkov za AI. Voliteľné stiahnutie modelu: asi 491 MB; poskytovateľ internetu môže účtovať dáta. Vyžaduje kompatibilné zariadenie. Na všeobecné úlohy si vyber inú AI.

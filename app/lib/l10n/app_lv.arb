@@ -774,5 +774,6 @@
   "projectLegend": "Rindas ar + ir jaunas. Rindu ar − vairs nav.",
   "projectFileNew": "Jauns fails",
   "projectFileGone": "Faila vairs nav",
-  "projectLineEnd": "↵ ir rindas pārtraukums faila beigās. \\r ir Windows rindas beigas."
+  "projectLineEnd": "↵ ir rindas pārtraukums faila beigās. \\r ir Windows rindas beigas.",
+  "tutorNotice": "Bezmaksas ierīcē darbojošs MI skolotājs CollabRater palīdzībai. Nav API atslēgas vai MI lietošanas maksas. Neobligāta modeļa lejupielāde: aptuveni 491 MB; interneta pakalpojumu sniedzējs var iekasēt maksu par datiem. Vajadzīga saderīga ierīce. Vispārīgiem uzdevumiem izvēlies citu MI."
 }

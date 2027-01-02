@@ -774,5 +774,6 @@
   "projectLegend": "Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu.",
   "projectFileNew": "Uusi tiedosto",
   "projectFileGone": "Tiedosto on poistettu",
-  "projectLineEnd": "↵ on rivinvaihto tiedoston lopussa. \\r on Windowsin rivinvaihto."
+  "projectLineEnd": "↵ on rivinvaihto tiedoston lopussa. \\r on Windowsin rivinvaihto.",
+  "tutorNotice": "Maksuton laitteessa toimiva tekoälyopastaja CollabRaterin ohjeisiin. Ei API-avainta eikä tekoälyn käyttömaksuja. Valinnainen mallin lataus noin 491 Mt; operaattori voi veloittaa datasta. Vaatii yhteensopivan laitteen. Valitse itse toinen tekoäly yleisiin tehtäviin."
 }

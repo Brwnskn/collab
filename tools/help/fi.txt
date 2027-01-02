@@ -155,6 +155,9 @@ Vastauksen alla voit kysyä siltä tekoälyltä uudelleen tai napauttaa Hyväksy
 Avaa valikko, napauta tekoälyn nimeä Pyöreän pöydän alla ja sitten Ohjeet. Kirjoita siihen lyhyt tehtävä, esimerkiksi ”tarkista luvut” tai ”kirjoita aloittelijoille”. Se ei ole pakollinen, ja voit muuttaa sitä milloin tahansa.
 ## Anna tekoälyjen keskustella asiasta
 Lisäkierrokset tekoälyjen kesken määräävät, kuinka kauan tekoälyt keskustelevat ennen kuin saat vastauksen. Kun valitset 0, jokainen tekoäly vastaa kerran. Arvolla 1, 2 tai 3 ne vaihtavat ensin ajatuksia. Useampi kierros kestää pidempään, käyttää enemmän viestejä ja maksaa enemmän omalla avaimella.
+## CollabRater Tutor
+Maksuton laitteessa toimiva tekoälyopastaja CollabRaterin ohjeisiin. Ei API-avainta eikä tekoälyn käyttömaksuja. Valinnainen mallin lataus noin 491 Mt; operaattori voi veloittaa datasta. Vaatii yhteensopivan laitteen. Valitse itse toinen tekoäly yleisiin tehtäviin.
+Löydät sen kohdasta ”Valitse tekoälysi”. Se etsii kysymykseesi sopivan ohjeen aiheen ja näyttää sen sanasta sanaan. Kaikki muu, mitä kysyt, menee muille tekoälyillesi. Voit myös poistaa sen sieltä ja vapauttaa tilaa.
 
 # Omat avaimesi
 ## Mikä avain on

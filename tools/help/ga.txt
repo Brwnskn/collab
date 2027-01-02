@@ -155,6 +155,9 @@ Faoi fhreagra is féidir leat an IS sin a cheistiú arís, nó Glac leis an bhfr
 Oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, ansin Treoracha. Scríobh jab gearr ansin, mar shampla “seiceáil na huimhreacha” nó “scríobh do thosaitheoirí”. Níl sé riachtanach, agus is féidir leat é a athrú am ar bith.
 ## Lig do na IS é a phlé
 Socraíonn na babhtaí breise idir na IS cé chomh fada is a phléann na IS an scéal sula bhfaigheann tú an freagra. Le 0, freagraíonn gach IS uair amháin. Le 1, 2 nó 3, malartaíonn siad smaointe ar dtús. Tógann níos mó babhtaí níos faide, úsáideann siad níos mó teachtaireachtaí, agus cosnaíonn siad níos mó ar d’eochair féin.
+## CollabRater Tutor
+Teagascóir IS saor in aisce ar do ghléas do chabhair CollabRater. Gan eochair API ná táille úsáide IS. Íoslódáil roghnach an mhúnla: thart ar 491 MB; seans go ngearrfaidh do sholáthraí idirlín táille sonraí. Gléas comhoiriúnach de dhíth. Roghnaigh IS eile do ghnáthobair.
+Gheobhaidh tú é faoi “Roghnaigh do chuid IS”. Aimsíonn sé an t-ábhar cabhrach a oireann do do cheist agus taispeánann sé é focal ar fhocal. Téann gach rud eile a fhiafraíonn tú chuig do chuid IS eile. Is féidir leat é a bhaint ansin arís chun spás a shaoradh.
 
 # D’eochracha féin
 ## Cad is eochair ann

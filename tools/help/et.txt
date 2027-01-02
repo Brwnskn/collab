@@ -155,6 +155,9 @@ Vastuse all saad sellelt tehisintellektilt uuesti küsida või puudutada Võta s
 Ava menüü, puuduta Ümarlaua all TI nime ja seejärel Juhised. Kirjuta sinna lühike ülesanne, näiteks „kontrolli arve” või „kirjuta algajatele”. See ei ole kohustuslik ja saad seda igal ajal muuta.
 ## Lase TI-del asja arutada
 Lisaringid TI-de vahel määravad, kui kaua TI-d arutavad, enne kui saad vastuse. 0 korral vastab iga tehisintellekt korra. Kui valid 1, 2 või 3, vahetavad nad enne mõtteid. Rohkem ringe võtab kauem aega, kasutab rohkem sõnumeid ja maksab oma võtmega rohkem.
+## CollabRater Tutor
+Tasuta seadmes töötav TI-õpetaja CollabRateri abi jaoks. API-võtit ega TI kasutustasu pole. Mudeli valikuline allalaadimine umbes 491 MB; internetiteenuse pakkuja võib andmeside eest tasu võtta. Vajalik on ühilduv seade. Üldiste ülesannete jaoks vali ise teine TI.
+Leiad selle valikust „Vali oma TI-d“. See otsib abi teema, mis sobib sinu küsimusega, ja näitab seda sõna-sõnalt. Kõik muu, mida küsid, läheb sinu teistele TI-dele. Sealt saad selle ka eemaldada, et ruumi vabastada.
 
 # Sinu enda võtmed
 ## Mis on võti

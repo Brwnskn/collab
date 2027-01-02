@@ -28,7 +28,7 @@ import 'panels.dart';
 import 'picture.dart';
 import 'project_archive.dart';
 import 'project_voice.dart';
-import 'help_find.dart' show projectWorkspaceIndex;
+import 'help_find.dart' show dangerTopic, projectWorkspaceIndex, safetySection;
 import 'package:flutter/foundation.dart' show listEquals;
 import 'pay.dart' show PayNews;
 import 'safety.dart';
@@ -40,6 +40,7 @@ import 'voice.dart';
 import 'windows.dart';
 import 'planner.dart';
 import 'teach.dart';
+import 'local_tutor.dart';
 import 'workspace.dart';
 
 /// The main screen: chats on the left, the conversation in the middle, the AI team on the right.
@@ -543,12 +544,29 @@ class _MainScreenState extends State<MainScreen> {
     });
   }
 
-  Future<void> _readWords(List<({String ai, String text})> lines) => speech.read(
-        lines,
-        team: [for (final s in w.current!.seats) s.ai],
-        chosen: w.settings.voices,
-        speed: w.settings.speechSpeed,
-      );
+  /// True when the user can only mean the tutor on the device.
+  bool get _onlyTutor => _private == localTutorId || (_private == null && w.current != null && w.current!.seats.isNotEmpty && w.talkers(w.current!).isEmpty);
+
+  Future<void> _readWords(List<({String ai, String text})> lines) async {
+    if (!lines.any((line) => line.ai == localTutorId)) {
+      await speech.read(lines, team: [for (final s in w.current!.seats) s.ai],
+        chosen: w.settings.voices, speed: w.settings.speechSpeed);
+      return;
+    }
+    for (final line in lines) {
+      if (line.ai == localTutorId) {
+        final locale = Localizations.localeOf(context);
+        await speech.readHelp(localTutorId, line.text, locale,
+          speed: w.settings.speechSpeed,
+          localVoice: helpVoice(w, locale.languageCode, inside: _inside));
+      } else {
+        _ownVoice();
+        await speech.read([line], team: [for (final s in w.current!.seats) s.ai],
+          chosen: w.settings.voices, speed: w.settings.speechSpeed);
+      }
+      if (!mounted) return;
+    }
+  }
 
   bool _projectConfirmOpen = false, _projectCommandOpen = false;
 
@@ -564,7 +582,7 @@ class _MainScreenState extends State<MainScreen> {
     // A spoken word in a talk never sends files.
     if (_talking) return tell(context, projectVoiceWords(languageOf(context)).instructions);
     final rounds = w.settings.rounds, seats = [for (final s in chat.seats) s.ai];
-    final recipients = [if (alone != null) alone else if (to != null) to else ...seats];
+    final recipients = [if (alone != null) alone else if (to != null) to else ...seats.where((a) => a != localTutorId)];
     _projectConfirmOpen = true;
     bool approved;
     try {
@@ -623,7 +641,7 @@ class _MainScreenState extends State<MainScreen> {
       final t = T.of(context), visit = w.visit, rounds = w.settings.rounds;
       final seats = [for (final s in chat.seats) s.ai];
       final project = chat.project;
-      final recipients = [if (alone != null) alone else if (to != null) to else ...seats];
+      final recipients = [if (alone != null) alone else if (to != null) to else ...seats.where((a) => a != localTutorId)];
       if (!w.projectSourcesAllowed(chat, files)) return;
       // Refuse continuous-talk sends: a spoken response never approves a send.
       if (_talking) {
@@ -842,6 +860,11 @@ class _MainScreenState extends State<MainScreen> {
     final code = language.split('-').first;
     if (!_listensItself(code)) return listenHere(language);
     final alone = _inside && insideVoice.hears(code);
+    // With nobody but the tutor here, no company may be asked to listen.
+    if (!alone && _onlyTutor) {
+      if (mounted) tell(context, T.of(context).cannotListen);
+      return null;
+    }
     if (!alone && w.hearing(code) == null) return null;
     if (_inside) insideVoice.wake(code, voice: _talking);
     final sound = await hearHere(over: over, talk: _talking);
@@ -873,6 +896,10 @@ class _MainScreenState extends State<MainScreen> {
     final t = T.of(context);
     final code = Localizations.localeOf(context).languageCode;
     final hears = InsideVoice.listens && _inside && insideVoice.hears(code), speaks = _inside && insideVoice.speaks(code);
+    if (_onlyTutor && !hears) {
+      tell(context, t.cannotListen);
+      return false;
+    }
     final ear = Platform.isAndroid && !hears ? w.hearing(code) : null;
     if (Platform.isAndroid && !hears && ear == null) {
       if (await confirm(context, t.voiceKey, t.chooseAis) && mounted) await showPicker(context, w);
@@ -2374,6 +2401,15 @@ class _MainScreenState extends State<MainScreen> {
       'key_failed' || 'needs_key' => Note(why == 'needs_key' ? t.needKeyFirst : t.keyFailed,
           icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
       'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
+      // Somebody in danger must find help here too, although no AI has read the words.
+      'tutor_no_answer' => Note(t.helpNothing, icon: Icons.info_outline, action: Wrap(spacing: 8, children: [
+          TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis)),
+          TextButton(
+            key: const Key('tutorDanger'),
+            onPressed: () => showPanel(context, t.help, (_) => HelpMenu(w: w, speech: speech, onlySection: safetySection)),
+            child: Text(dangerTopic(languageOf(context)).title),
+          ),
+        ])),
       'no_ai' => Note(t.chooseAis, icon: Icons.groups_outlined, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
       'gone' => Note(t.problemGone(aiById(w.goneAi).name), icon: Icons.search_off, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),

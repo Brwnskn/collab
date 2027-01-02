@@ -155,6 +155,9 @@ Pod odpovědí se můžeš té AI zeptat znovu, nebo klepnout na Přijmout tuto 
 Otevři nabídku, klepni na jméno AI pod Kulatým stolem a pak na Pokyny. Napiš tam krátký úkol, třeba „kontroluj čísla“ nebo „piš pro začátečníky“. Není to nutné a kdykoli to můžeš změnit.
 ## Nech AI, ať to proberou
 Další kola mezi AI určují, jak dlouho AI diskutují, než dostaneš odpověď. S 0 odpoví každá AI jednou. Při 1, 2 nebo 3 si nejdřív vymění názory. Víc kol trvá déle, spotřebuje víc zpráv a s vlastním klíčem stojí víc.
+## CollabRater Tutor
+Bezplatný AI průvodce nápovědou CollabRater přímo v zařízení. Bez klíče API a poplatků za AI. Volitelné stažení modelu: asi 491 MB; poskytovatel internetu může účtovat data. Vyžaduje kompatibilní zařízení. Pro obecné úkoly si vyber jinou AI.
+Najdeš ho pod „Vyber si AI“. Hledá téma nápovědy, které odpovídá tvé otázce, a ukáže ho slovo od slova. Vše ostatní, na co se ptáš, jde tvým dalším AI. Tam ho můžeš i odebrat a uvolnit místo.
 
 # Tvoje vlastní klíče
 ## Co je klíč

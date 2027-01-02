@@ -154,6 +154,9 @@ Sous une réponse, tu peux questionner de nouveau cette IA, ou toucher Accepter 
 Ouvre le menu, touche le nom de l’IA sous la Table ronde, puis Consignes. Écris-y une courte tâche, comme « vérifie les chiffres » ou « écris pour des débutants ». C’est facultatif, et tu peux la changer à tout moment.
 ## Laisser les IA en discuter
 Les tours supplémentaires entre les IA décident combien de temps elles discutent avant que tu reçoives la réponse. Avec 0, chaque IA répond une fois. Avec 1, 2 ou 3, elles échangent d’abord. Plus de tours prennent plus de temps, utilisent plus de messages et coûtent plus avec ta propre clé.
+## CollabRater Tutor
+Tuteur IA gratuit sur ton appareil pour l’aide de CollabRater. Sans clé API ni frais d’utilisation de l’IA. Téléchargement facultatif du modèle : environ 491 Mo ; ton fournisseur internet peut facturer les données. Appareil compatible requis. Pour les tâches générales, choisis toi-même une autre IA.
+Tu le trouves sous « Choisis tes IA ». Il cherche le sujet de l’aide qui correspond à ta question et l’affiche mot pour mot. Tout ce que tu demandes d’autre va à tes autres IA. Tu peux aussi l’y supprimer pour libérer de la place.
 
 # Tes propres clés
 ## Ce qu’est une clé

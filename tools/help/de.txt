@@ -154,6 +154,9 @@ Unter einer Antwort kannst du bei dieser KI nachfragen oder auf „Diese Antwort
 Öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI und dann auf „Anweisungen“. Schreib dort eine kurze Aufgabe hin, zum Beispiel „prüfe die Zahlen“ oder „schreib für Anfänger“. Das ist freiwillig, und du kannst es jederzeit ändern.
 ## Die KIs sich absprechen lassen
 „Weitere Runden zwischen den KIs“ legt fest, wie lange sich die KIs besprechen, bevor du die Antwort bekommst. Bei 0 antwortet jede KI einmal. Bei 1, 2 oder 3 tauschen sie sich vorher aus. Mehr Runden dauern länger, verbrauchen mehr Nachrichten und kosten mit deinem eigenen Schlüssel mehr.
+## CollabRater Tutor
+Kostenloser KI-Helfer auf deinem Gerät für die CollabRater-Hilfe. Kein API-Schlüssel und keine KI-Nutzungsgebühren. Optionaler Modelldownload: etwa 491 MB; dein Internetanbieter kann Datengebühren berechnen. Ein kompatibles Gerät ist nötig. Wähle für allgemeine KI-Aufgaben selbst eine andere KI.
+Du findest ihn unter „Wähle deine KIs“. Er sucht das Hilfethema, das zu deiner Frage passt, und zeigt es Wort für Wort. Alles andere, was du fragst, geht an deine anderen KIs. Dort kannst du ihn auch wieder entfernen, damit der Platz frei wird.
 
 # Deine eigenen Schlüssel
 ## Was ein Schlüssel ist

@@ -5,6 +5,18 @@ import 'help_words.dart';
 /// The English title of the section that CollabRater reads aloud. Its first topic says what the lesson is, and the others are the lesson.
 const lessonSection = 'Learn the table';
 final projectWorkspaceIndex = helpWords['en']!.indexWhere((s) => s.title == 'Shared project files');
+final _dangerAt = () {
+  for (final (i, s) in helpWords['en']!.indexed) {
+    for (final (j, t) in s.topics.indexed) {
+      if (t.title == 'If you or someone else is in danger') return (i, j);
+    }
+  }
+  throw StateError('The Help has no topic about danger');
+}();
+
+/// The section of the Help about safety, and its topic about danger in this language.
+int get safetySection => _dangerAt.$1;
+Topic dangerTopic(String language) => (helpWords[language] ?? helpWords['en']!)[_dangerAt.$1].topics[_dangerAt.$2];
 List<Topic> projectWorkspaceTopics(String language) =>
     (helpWords[language] ?? helpWords['en']!)[projectWorkspaceIndex].topics;
 

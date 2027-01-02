@@ -155,6 +155,9 @@ Under et svar kan du spørge den AI igen eller trykke på Godtag dette svar, nå
 Åbn menuen, tryk på AI’ens navn under Det runde bord og derefter på Instruktioner. Skriv en kort opgave dér, for eksempel “tjek tallene” eller “skriv til begyndere”. Det er valgfrit, og du kan ændre det når som helst.
 ## Lad AI’erne tale det igennem
 Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, før du får svaret. Med 0 svarer hver AI én gang. Med 1, 2 eller 3 taler de frem og tilbage først. Flere runder tager længere tid, bruger flere beskeder og koster mere med din egen nøgle.
+## CollabRater Tutor
+Gratis AI-vejleder på enheden til CollabRaters hjælp. Ingen API-nøgle eller AI-gebyrer. Valgfri modeldownload på ca. 491 MB; din internetudbyder kan opkræve betaling for data. Kræver en kompatibel enhed. Vælg selv en anden AI til almindelige opgaver.
+Du finder den under “Vælg dine AI’er”. Den finder det emne i hjælpen, der passer til dit spørgsmål, og viser det ord for ord. Alt andet, du spørger om, går til dine andre AI’er. Du kan også fjerne den der igen for at frigøre plads.
 
 # Dine egne nøgler
 ## Hvad en nøgle er

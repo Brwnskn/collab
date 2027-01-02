@@ -774,5 +774,6 @@
   "projectLegend": "Le righe con + sono nuove. Le righe con − non ci sono più.",
   "projectFileNew": "File nuovo",
   "projectFileGone": "Il file non c’è più",
-  "projectLineEnd": "↵ è l’a capo alla fine del file. \\r è una fine riga di Windows."
+  "projectLineEnd": "↵ è l’a capo alla fine del file. \\r è una fine riga di Windows.",
+  "tutorNotice": "Tutor IA gratuito sul dispositivo per la guida di CollabRater. Nessuna chiave API né costo di utilizzo IA. Download facoltativo del modello: circa 491 MB; il gestore internet può addebitare i dati. Serve un dispositivo compatibile. Per le attività generali scegli tu un’altra IA."
 }

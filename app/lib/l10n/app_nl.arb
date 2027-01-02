@@ -774,5 +774,6 @@
   "projectLegend": "Regels met + zijn nieuw. Regels met − zijn weg.",
   "projectFileNew": "Nieuw bestand",
   "projectFileGone": "Bestand is weg",
-  "projectLineEnd": "↵ is het regeleinde aan het einde van het bestand. \\r is een Windows-regeleinde."
+  "projectLineEnd": "↵ is het regeleinde aan het einde van het bestand. \\r is een Windows-regeleinde.",
+  "tutorNotice": "Gratis AI-tutor op je apparaat voor de hulp van CollabRater. Geen API-sleutel of AI-gebruikskosten. Optionele modeldownload: ongeveer 491 MB; je internetprovider kan datakosten rekenen. Een geschikt apparaat is vereist. Kies voor algemene taken zelf een andere AI."
 }

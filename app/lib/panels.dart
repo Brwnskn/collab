@@ -17,6 +17,7 @@ import 'colors.dart';
 import 'device.dart';
 import 'export.dart';
 import 'languages.dart';
+import 'local_tutor_ui.dart';
 import 'files.dart';
 import 'help.dart' show PassKeysNote;
 import 'models.dart';
@@ -134,6 +135,7 @@ class AiPicker extends StatelessWidget {
             Text(t.aisCare, style: soft(context)),
             Text(t.pickBody),
             if (w.needsKeys) ...[
+              LocalTutorTile(w),
               // The AIs that are ready. All others are on the two lists below, so none is there twice.
               for (final a in [...w.freeKey, ...w.ownKey, ...w.joined]) if (w.hasKey(a.id)) _row(context, t, c, a),
             ] else ...[

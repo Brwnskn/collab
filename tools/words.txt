@@ -719,3 +719,4 @@ projectLegend|Lines with + are new. Lines with − are gone.|Zeilen mit + sind n
 projectFileNew|New file|Neue Datei
 projectFileGone|File is gone|Datei ist weg
 projectLineEnd|↵ is the line break at the end of the file. \r is a Windows line ending.|↵ ist der Zeilenumbruch am Ende der Datei. \r ist ein Windows-Zeilenende.
+tutorNotice|Free on-device AI tutor for CollabRater Help. No API key or AI usage charge. Optional model download: about 491 MB; your internet provider may charge for data. Requires a compatible device. For general AI work, choose another AI yourself.|Kostenloser KI-Helfer auf deinem Gerät für die CollabRater-Hilfe. Kein API-Schlüssel und keine KI-Nutzungsgebühren. Optionaler Modelldownload: etwa 491 MB; dein Internetanbieter kann Datengebühren berechnen. Ein kompatibles Gerät ist nötig. Wähle für allgemeine KI-Aufgaben selbst eine andere KI.

@@ -155,6 +155,9 @@ Bir yanıtın altında o yapay zekâya yeniden sorabilir ya da istediğin yanıt
 Menüyü aç, Yuvarlak Masa’nın altında yapay zekânın adına, sonra Talimatlar’a dokun. Oraya “sayıları kontrol et” veya “yeni başlayanlar için yaz” gibi kısa bir iş yaz. Zorunlu değildir ve istediğin zaman değiştirebilirsin.
 ## Yapay zekâlar aralarında konuşsun
 Yapay zekâlar arası ek turlar, yanıtı almadan önce yapay zekâların ne kadar tartışacağını belirler. 0 seçilirse her yapay zekâ bir kez yanıt verir. 1, 2 veya 3’te önce kendi aralarında görüşürler. Daha fazla tur daha uzun sürer, daha fazla mesaj kullanır ve kendi anahtarında daha pahalıya gelir.
+## CollabRater Tutor
+CollabRater yardımı için cihazda ücretsiz yapay zekâ öğretmeni. API anahtarı veya yapay zekâ kullanım ücreti yoktur. İsteğe bağlı model indirme yaklaşık 491 MB; internet sağlayıcın veri ücreti alabilir. Uyumlu cihaz gerekir. Genel işler için başka bir yapay zekâyı kendin seç.
+Onu “Yapay zekâlarını seç” altında bulursun. Sorunla eşleşen yardım konusunu bulur ve kelimesi kelimesine gösterir. Sorduğun diğer her şey öteki yapay zekâlarına gider. Yer açmak için onu oradan kaldırabilirsin.
 
 # Kendi anahtarların
 ## Anahtar nedir

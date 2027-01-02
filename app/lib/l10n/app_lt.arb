@@ -774,5 +774,6 @@
   "projectLegend": "Eilutės su + yra naujos. Eilučių su − nebėra.",
   "projectFileNew": "Naujas failas",
   "projectFileGone": "Failo nebėra",
-  "projectLineEnd": "↵ yra eilutės lūžis failo pabaigoje. \\r yra „Windows“ eilutės pabaiga."
+  "projectLineEnd": "↵ yra eilutės lūžis failo pabaigoje. \\r yra „Windows“ eilutės pabaiga.",
+  "tutorNotice": "Nemokamas įrenginyje veikiantis DI mokytojas, skirtas „CollabRater“ pagalbai. Nereikia API rakto ar DI naudojimo mokesčio. Pasirenkamas modelio atsisiuntimas: apie 491 MB; interneto tiekėjas gali apmokestinti duomenis. Reikia suderinamo įrenginio. Bendroms užduotims pasirink kitą DI."
 }

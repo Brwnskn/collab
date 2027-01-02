@@ -774,5 +774,6 @@
   "projectLegend": "+の行は新しい行です。−の行はなくなった行です。",
   "projectFileNew": "新しいファイル",
   "projectFileGone": "ファイルがなくなりました",
-  "projectLineEnd": "↵はファイルの最後の改行です。\\rはWindowsの行末です。"
+  "projectLineEnd": "↵はファイルの最後の改行です。\\rはWindowsの行末です。",
+  "tutorNotice": "CollabRaterのヘルプを案内する端末内の無料AIチューターです。APIキーやAI利用料は不要です。モデルのダウンロードは任意で約491 MB、通信料がかかる場合があります。対応端末が必要です。一般的な作業には別のAIを自分で選んでください。"
 }

@@ -787,3 +787,4 @@
 796|Yeni dosya
 797|Dosya artık yok
 798|↵ dosyanın sonundaki satır sonudur. \r bir Windows satır sonudur.
+799|CollabRater yardımı için cihazda ücretsiz yapay zekâ öğretmeni. API anahtarı veya yapay zekâ kullanım ücreti yoktur. İsteğe bağlı model indirme yaklaşık 491 MB; internet sağlayıcın veri ücreti alabilir. Uyumlu cihaz gerekir. Genel işler için başka bir yapay zekâyı kendin seç.

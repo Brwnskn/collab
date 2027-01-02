@@ -774,5 +774,6 @@
   "projectLegend": "A + jelű sorok újak. A − jelű sorok eltűntek.",
   "projectFileNew": "Új fájl",
   "projectFileGone": "A fájl eltűnt",
-  "projectLineEnd": "A ↵ a sortörés a fájl végén. A \\r a Windows sorvége."
+  "projectLineEnd": "A ↵ a sortörés a fájl végén. A \\r a Windows sorvége.",
+  "tutorNotice": "Ingyenes, készüléken futó MI-oktató a CollabRater súgójához. Nincs API-kulcs vagy MI-használati díj. A modell letöltése választható, kb. 491 MB; az internetszolgáltató adatdíjat számíthat fel. Kompatibilis készülék szükséges. Általános feladatokhoz válassz másik MI-t."
 }

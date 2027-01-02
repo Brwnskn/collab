@@ -155,6 +155,9 @@ A válasz alatt újra megkérdezheted azt az MI-t, vagy a(z) Válasz elfogadása
 Nyisd meg a menüt, koppints az MI nevére a Kerekasztal alatt, majd az Utasítások gombra. Írj oda egy rövid feladatot, például „ellenőrizd a számokat” vagy „írj kezdőknek”. Nem kötelező, és bármikor módosíthatod.
 ## Hagyd, hogy az MI-k megbeszéljék
 A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg az MI-k a kérdést, mielőtt választ kapsz. 0 esetén mindegyik MI egyszer válaszol. 1, 2 vagy 3 esetén előbb véleményt cserélnek. Több kör tovább tart, több üzenetet használ, és saját kulccsal többe kerül.
+## CollabRater Tutor
+Ingyenes, készüléken futó MI-oktató a CollabRater súgójához. Nincs API-kulcs vagy MI-használati díj. A modell letöltése választható, kb. 491 MB; az internetszolgáltató adatdíjat számíthat fel. Kompatibilis készülék szükséges. Általános feladatokhoz válassz másik MI-t.
+Itt találod: „Válaszd ki az MI-idet”. Megkeresi a kérdésedhez illő súgótémát, és szóról szóra megmutatja. Minden más kérdésed a többi MI-hez kerül. Ugyanott el is távolíthatod, hogy helyet szabadíts fel.
 
 # A saját kulcsaid
 ## Mi az a kulcs
