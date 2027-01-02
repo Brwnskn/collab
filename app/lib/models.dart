@@ -59,13 +59,13 @@ class FilesLost implements Exception {
 typedef FilePlace = ({List<Attachment> at, Attachment file});
 
 class Attachment {
-  Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, String? id})
+  Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, this.projectSource = false, String? id})
       : id = id ?? newId(),
         _here = bytes;
   factory Attachment.fromJson(Json j) {
     final raw = j['bytes'];
     final bytes = raw is FileBytes ? raw.file.bytes : base64Decode(raw as String? ?? '');
-    final file = Attachment(id: j['id'], name: j['name'], mime: j['mime'], bytes: bytes, text: j['text'], made: j['made'] ?? false);
+    final file = Attachment(id: j['id'], name: j['name'], mime: j['mime'], bytes: bytes, text: j['text'], made: j['made'] ?? false, projectSource: j['projectSource'] == true);
     final size = j['size'] as int? ?? 0;
     if (bytes.isEmpty && file.text == null && size > 0) {
       file
@@ -86,6 +86,9 @@ class Attachment {
 
   /// True for a picture an AI made.
   final bool made;
+
+  /// Versioned source imported into a project; never automatically resent.
+  final bool projectSource;
 
   // Photos, videos and files are kept on the device, each in a file of its own. They are in the memory only while somebody needs them.
   Uint8List? _here;
@@ -195,6 +198,7 @@ class Attachment {
   Json toJson() => {
         'id': id,
         if (made) 'made': true,
+        if (projectSource) 'projectSource': true,
         'name': name,
         'mime': mime,
         'bytes': text == null && size > 0 ? FileBytes(this) : '',

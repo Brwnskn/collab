@@ -26,6 +26,7 @@ import 'media.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'picture.dart';
+import 'project_archive.dart';
 import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
@@ -435,6 +436,10 @@ class _MainScreenState extends State<MainScreen> {
       unawaited(_tellSelling());
     } else if (w.payNews) {
       unawaited(_tellPayProblem());
+    }
+    if (!w.ready || _open != w.current) {
+      // Never carry a project-source draft into a different account or chat.
+      _files.removeWhere((f) => f.projectSource);
     }
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
@@ -993,29 +998,68 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   Future<void> _attach() async {
-    final t = T.of(context);
-    final project = w.projects.where((p) => p.id == w.current!.project).firstOrNull;
-    Attachment? file;
+    final t = T.of(context), visit = w.visit, chat = w.current, alone = _private;
+    if (chat == null || w.busy || !w.ready) return;
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == alone &&
+        (project == null || (w.projects.contains(project) && chat.project == project.id));
+    List<Attachment>? picked;
     if (project != null && project.files.isNotEmpty) {
-      file = await showDialog<Attachment>(
+      picked = await showDialog<List<Attachment>>(
         context: context,
         builder: (context) => SimpleDialog(title: Text(t.addFile), children: [
-          for (final f in project.files) SimpleDialogOption(onPressed: () => Navigator.pop(context, f), child: Text(f.name)),
+          if (project.files.any((f) => f.projectSource))
+            SimpleDialogOption(
+              onPressed: () async {
+                final sources = await chooseProjectSources(context, project, [..._files]);
+                if (context.mounted && sources != null) Navigator.pop(context, sources);
+              },
+              child: Text('ZIP: ${t.selectMany}'),
+            ),
+          for (final f in project.files.where((f) => !f.projectSource))
+            SimpleDialogOption(onPressed: () => Navigator.pop(context, [f]), child: Text(f.name)),
           SimpleDialogOption(
             onPressed: () async {
               final f = await chooseFile(context);
-              if (context.mounted) Navigator.pop(context, f);
+              if (context.mounted && f != null) Navigator.pop(context, [f]);
             },
             child: Text(onPhone ? t.fromPhone : t.fromComputer),
           ),
         ]),
       );
     } else {
-      file = await chooseFile(context);
+      final file = await chooseFile(context);
+      if (file != null) picked = [file];
     }
-    if (file != null && mounted) {
-      setState(() => _files.add(file!));
-      if (file.size > 1024 * 1024 && w.current!.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
+    if (picked == null || !current()) return;
+    final additions = picked.where((f) => !_files.any((a) => a.id == f.id) &&
+        (!f.projectSource || (project?.files.contains(f) ?? false))).toList();
+    if (projectPromptSize([..._files, ...additions]) > projectPromptLimit) {
+      tell(context, '${t.addFile}: $projectPromptLimit');
+      return;
+    }
+    setState(() => _files.addAll(additions));
+    if (additions.any((f) => f.size > 1024 * 1024) && chat.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
+  }
+
+  Future<void> _saveProjectAnswer(Chat chat, Message answer) async {
+    final visit = w.visit, t = T.of(context);
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == null && chat.messages.contains(answer) &&
+        answer.isAi && answer.problem == null && project != null &&
+        w.projects.contains(project) && chat.project == project.id;
+    if (!current() || project == null) return;
+    final text = answer.text;
+    final name = await askText(context, '${t.projects}: ${t.save}', start: 'answer.md', button: t.save);
+    if (name == null || !current() || answer.text != text) return;
+    try {
+      final snapshot = projectAnswerSnapshot(name.trim(), text);
+      final saved = await w.addProjectSnapshot(project, snapshot, visit);
+      if (current()) tell(context, saved ? t.saved : t.saveFailed);
+    } catch (_) {
+      if (current()) tell(context, t.fileDamaged);
     }
   }
 
@@ -2061,6 +2105,10 @@ class _MainScreenState extends State<MainScreen> {
                     ],
                     if (speech.works) TextButton(onPressed: () => _read([m]), child: Text(t.listen)),
                     TextButton(onPressed: () => _toEditor(m.text), child: Text(t.toEditor)),
+                    if (!alone && m.isAi && m.problem == null && c.project != null && w.projects.any((p) => p.id == c.project))
+                      TextButton(key: Key('project-save-answer-${m.id}'), onPressed: w.busy ? null : () => _saveProjectAnswer(c, m),
+                          child: Text('${t.projects}: ${t.save}')),
+
                     CopyButton(m.text),
                     if (alone) TextButton(onPressed: share, child: Text(t.share)),
                     if (m.text.contains('```') && m.who != 'review' && !alone)

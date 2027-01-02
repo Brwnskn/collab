@@ -2,9 +2,11 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
 import 'dart:math' show min;
+import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show compute;
 import 'package:intl/intl.dart' show DateFormat, NumberFormat;
 
 import 'agreements.dart';
@@ -19,6 +21,7 @@ import 'files.dart';
 import 'help.dart' show PassKeysNote;
 import 'models.dart';
 import 'pay.dart';
+import 'project_archive.dart';
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -1196,6 +1199,87 @@ Future<void> showReport(BuildContext context, Session session) async {
 
 // --- Projects ---
 
+ProjectSnapshot _readProjectZip((String, Uint8List) incoming) =>
+    readProjectZip(incoming.$1, incoming.$2);
+
+Future<void> importProjectZip(BuildContext context, Workspace w, Project project) async {
+  final visit = w.visit, t = T.of(context);
+  bool current() => context.mounted && w.ready && !w.busy &&
+      w.visit == visit && w.projects.contains(project);
+  if (!current()) return;
+  final picked = await openFile(acceptedTypeGroups: [
+    XTypeGroup(label: 'ZIP', extensions: ['zip'], mimeTypes: ['application/zip']),
+  ]);
+  if (picked == null || !current()) return;
+  try {
+    if (await picked.length() > projectZipLimit) throw const ProjectZipError('size');
+    final bytes = BytesBuilder(copy: false);
+    await for (final chunk in picked.openRead()) {
+      if (!current()) return;
+      if (bytes.length + chunk.length > projectZipLimit) throw const ProjectZipError('size');
+      bytes.add(chunk);
+    }
+    final snapshot = await compute(_readProjectZip, (picked.name, bytes.takeBytes()));
+    if (!current()) return;
+    // No import is sent to a provider. Review the counted and skipped entries before saving.
+    if (!await confirm(context,
+        '${t.addFile}: ${snapshot.name}\n'
+        '${t.files}: ${snapshot.included} / ${snapshot.included + snapshot.skipped}\n'
+        '${sizeWords(snapshot.bytes)}\nSHA-256: ${snapshot.digest}',
+        t.addFile) || !current()) return;
+    final saved = await w.addProjectSnapshot(project, snapshot, visit);
+    if (current()) tell(context, saved ? t.saved : t.saveFailed);
+  } catch (_) {
+    if (current()) tell(context, '${t.fileDamaged} (ZIP · 32 MiB / 8 MiB / 1 MiB)');
+  }
+}
+
+/// Explicit selection only: each checked item is a complete, bounded source
+/// chunk or SHA-256 manifest from a fixed local snapshot.
+Future<List<Attachment>?> chooseProjectSources(BuildContext context, Project project, List<Attachment> draft) {
+  final options = project.files.where((f) => f.projectSource && !draft.any((a) => a.id == f.id)).toList();
+  final selected = <Attachment>{};
+  var query = '';
+  return showDialog<List<Attachment>>(
+    context: context,
+    builder: (context) => StatefulBuilder(builder: (context, build) {
+      final t = T.of(context);
+      final visible = options.where((f) => f.name.toLowerCase().contains(query.toLowerCase())).toList();
+      final used = projectPromptSize([...draft, ...selected]);
+      return AlertDialog(
+        title: Text('${t.projects}: ${t.selectMany}'),
+        content: SizedBox(width: 560, height: 350, child: Column(children: [
+          Text(t.payKeys),
+          Text('$used / $projectPromptLimit'),
+          TextField(onChanged: (value) => build(() => query = value),
+              decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: t.files)),
+          Expanded(child: ListView.builder(
+            itemCount: visible.length,
+            itemBuilder: (context, i) {
+              final file = visible[i];
+              final checked = selected.contains(file);
+              final fits = projectPromptSize([...draft, ...selected, file]) <= projectPromptLimit;
+              return CheckboxListTile(
+                value: checked, title: Text(file.name),
+                subtitle: Text('${file.text?.length ?? 0}'),
+                onChanged: checked || fits ? (value) => build(() {
+                  if (value == true) { selected.add(file); } else { selected.remove(file); }
+                }) : null,
+              );
+            },
+          )),
+        ])),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+          FilledButton(onPressed: selected.isEmpty ? null : () => Navigator.pop(context, selected.toList()),
+              child: Text(t.useFile)),
+        ],
+      );
+    }),
+  );
+}
+
+
 /// All projects, or only the one the user tapped in the menu.
 Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc, String? only}) => showPanel(
       context,
@@ -1242,7 +1326,14 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           openDoc(d);
                         },
                       ),
-                    for (final f in p.files)
+                    if (p.files.any((f) => f.projectSource))
+                      ListTile(
+                        dense: true,
+                        leading: const Icon(Icons.folder_zip_outlined),
+                        title: Text('ZIP · ${p.files.where((f) => f.projectSource).length}'),
+                        subtitle: Text(t.files),
+                      ),
+                    for (final f in p.files.where((f) => !f.projectSource))
                       ListTile(
                         dense: true,
                         leading: const Icon(Icons.attach_file),
@@ -1263,6 +1354,11 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           Navigator.pop(context);
                         },
                         child: Text(t.newChat),
+                      ),
+                      TextButton(
+                        key: Key('project-zip-${p.id}'),
+                        onPressed: w.busy ? null : () => importProjectZip(context, w, p),
+                        child: Text('${t.addFile} (ZIP)'),
                       ),
                       TextButton(
                         onPressed: () async {
