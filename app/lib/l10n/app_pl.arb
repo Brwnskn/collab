@@ -759,5 +759,10 @@
   "projectRoom": "Zajęte miejsce: {used} z {most} liter",
   "projectName": "Nadaj nazwę z rozszerzeniem, na przykład answer.md. Odpowiedź z tajnym kluczem nie zostanie zapisana.",
   "projectRemove": "Usunąć tę wersję z projektu? W czatach zostaje to, co już wysłano.",
-  "projectCost": "Każda AI, która odpowiada, czyta te pliki twoim kluczem. CollabRater nie ustawia limitu wydatków."
+  "projectCost": "Każda AI, która odpowiada, czyta te pliki twoim kluczem. CollabRater nie ustawia limitu wydatków.",
+  "projectMany": "{letters} liter zostanie wysłanych w {messages} wiadomościach, jedna po drugiej. Każda AI, która odpowiada, czyta wszystkie twoim kluczem, a każda wiadomość się liczy.",
+  "projectLast": "Teraz połącz wszystkie części.",
+  "projectPartly": "Zatrzymano po {done} z {all} części.",
+  "projectAll": "Zaznacz wszystkie widoczne",
+  "projectAsk": "Najpierw napisz pytanie."
 }

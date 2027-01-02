@@ -467,6 +467,7 @@ De ZIP wordt op je apparaat gelezen. Geen enkele AI krijgt hem en niets erin wor
 3. Vink de bestanden aan. De getallen bovenaan laten zien hoeveel ruimte is gebruikt.
 4. Tik op ‘Aan mijn bericht toevoegen’, schrijf je vraag en verstuur die.
 Elke AI die antwoordt krijgt de aangevinkte bestanden en geen andere. Een lang bestand komt in delen, dus vink de delen aan die je nodig hebt. De bestanden gaan alleen met dit ene bericht mee. Vink ze voor de volgende vraag opnieuw aan. Hoeveel erin past hangt af van de AI’s aan de tafel. Sommige gratis AI’s nemen veel minder.
+Vink je meer aan dan er past, dan verstuurt CollabRater het vanzelf in meerdere berichten na elkaar en vraagt daarna om één antwoord op alles. Eerst zie je het aantal berichten. Tik op Stop om eerder te stoppen.
 ## Code opslaan die een AI schreef
 Tik onder het antwoord van de AI op ‘Opslaan in project’. Geef het een naam met een extensie, zoals answer.md of main.dart. Het hele antwoord blijft in het project, precies zoals de AI het schreef. Vink het daarna aan in je volgende bericht, dan kan een andere AI het controleren. Dit werkt alleen in een chat die bij een project hoort.
 ## Twee versies vergelijken

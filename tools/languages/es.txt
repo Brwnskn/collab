@@ -772,6 +772,11 @@
 781|Ponle un nombre con extensión, como answer.md. Una respuesta con una clave secreta no se guarda.
 782|¿Quitar esta versión del proyecto? Los chats conservan lo que ya enviaste.
 783|Cada IA que responde lee estos archivos con tu propia clave. CollabRater no pone un límite de gasto.
+784|{letters} letras salen en {messages} mensajes, uno tras otro. Cada IA que responde los lee todos con tu propia clave, y cada mensaje cuenta.
+785|Ahora junta todas las partes.
+786|Se detuvo después de {done} de {all} partes.
+787|Seleccionar todo lo que se ve
+788|Escribe primero tu pregunta.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

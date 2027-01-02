@@ -781,3 +781,8 @@ projectRoom
 projectName
 projectRemove
 projectCost
+projectMany
+projectLast
+projectPartly
+projectAll
+projectAsk

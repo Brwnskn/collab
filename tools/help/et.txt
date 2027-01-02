@@ -467,6 +467,7 @@ ZIP-faili loetakse sinu seadmes. Ükski TI seda ei saa ja midagi selles ei käiv
 3. Märgi failid. Arvud üleval näitavad, kui palju ruumi on kasutatud.
 4. Puuduta „Lisa minu sõnumile“, kirjuta küsimus ja saada see.
 Iga TI, kes vastab, saab märgitud failid ja mitte ühtegi muud. Pikk fail tuleb osadena, nii et märgi vajalikud osad. Failid lähevad kaasa ainult selle ühe sõnumiga. Järgmise küsimuse jaoks märgi need uuesti. Kui palju mahub, sõltub laua ääres olevatest TI-dest. Mõni tasuta TI võtab palju vähem.
+Kui märgid rohkem, kui mahub, saadab CollabRater selle ise mitme sõnumina üksteise järel ja palub siis ühe vastuse kõigele. Enne näitab ta sõnumite arvu. Varem lõpetamiseks puuduta Peata.
 ## TI kirjutatud koodi salvestamine
 Puuduta TI vastuse all „Salvesta projekti“. Anna sellele laiendiga nimi, näiteks answer.md või main.dart. Kogu vastus jääb projekti täpselt nii, nagu TI selle kirjutas. Seejärel märgi see järgmises sõnumis ja teine TI saab seda kontrollida. See töötab ainult projekti kuuluvas vestluses.
 ## Kahe versiooni võrdlemine

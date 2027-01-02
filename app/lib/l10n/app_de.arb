@@ -759,5 +759,10 @@
   "projectRoom": "Belegt: {used} von {most} Buchstaben",
   "projectName": "Gib ihr einen Namen mit Endung, zum Beispiel answer.md. Eine Antwort mit einem geheimen Schlüssel wird nicht gespeichert.",
   "projectRemove": "Diese Fassung aus dem Projekt entfernen? In den Chats bleibt, was du schon gesendet hast.",
-  "projectCost": "Jede KI, die antwortet, liest diese Dateien mit deinem eigenen Schlüssel. CollabRater setzt keine Ausgabengrenze."
+  "projectCost": "Jede KI, die antwortet, liest diese Dateien mit deinem eigenen Schlüssel. CollabRater setzt keine Ausgabengrenze.",
+  "projectMany": "{letters} Buchstaben gehen in {messages} Nachrichten hinaus, eine nach der anderen. Jede KI, die antwortet, liest alle mit deinem eigenen Schlüssel, und jede Nachricht zählt.",
+  "projectLast": "Füge jetzt alle Teile zusammen.",
+  "projectPartly": "Nach {done} von {all} Teilen angehalten.",
+  "projectAll": "Alle angezeigten auswählen",
+  "projectAsk": "Schreib zuerst deine Frage."
 }

@@ -759,5 +759,10 @@
   "projectRoom": "使用量：{most}文字中{used}文字",
   "projectName": "answer.mdのように拡張子のある名前を付けてください。秘密のキーを含む答えは保存されません。",
   "projectRemove": "このバージョンをプロジェクトから外しますか？すでに送った分はチャットに残ります。",
-  "projectCost": "答えるAIは、それぞれあなたのキーでこれらのファイルを読みます。CollabRaterは利用額の上限を設定しません。"
+  "projectCost": "答えるAIは、それぞれあなたのキーでこれらのファイルを読みます。CollabRaterは利用額の上限を設定しません。",
+  "projectMany": "{letters}文字を{messages}件のメッセージに分けて順番に送ります。答えるAIはすべてをあなたのキーで読み、メッセージは1件ずつ数えられます。",
+  "projectLast": "では、すべての部分をまとめてください。",
+  "projectPartly": "{all}個のうち{done}個の部分で止まりました。",
+  "projectAll": "表示中のものをすべて選ぶ",
+  "projectAsk": "先に質問を書いてください。"
 }

@@ -759,5 +759,10 @@
   "projectRoom": "Porabljen prostor: {used} od {most} črk",
   "projectName": "Daj mu ime s končnico, na primer answer.md. Odgovor s skrivnim ključem se ne shrani.",
   "projectRemove": "Odstranim to različico iz projekta? V klepetih ostane, kar je že poslano.",
-  "projectCost": "Vsaka UI, ki odgovarja, bere te datoteke s tvojim ključem. CollabRater ne nastavi omejitve porabe."
+  "projectCost": "Vsaka UI, ki odgovarja, bere te datoteke s tvojim ključem. CollabRater ne nastavi omejitve porabe.",
+  "projectMany": "{letters} črk gre ven v {messages} sporočilih, eno za drugim. Vsaka UI, ki odgovarja, bere vsa s tvojim ključem in vsako sporočilo šteje.",
+  "projectLast": "Zdaj združi vse dele.",
+  "projectPartly": "Ustavljeno po {done} od {all} delov.",
+  "projectAll": "Izberi vse prikazane",
+  "projectAsk": "Najprej napiši vprašanje."
 }

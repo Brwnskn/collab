@@ -759,5 +759,10 @@
   "projectRoom": "Place utilisée : {used} sur {most} lettres",
   "projectName": "Donne-lui un nom avec une extension, comme answer.md. Une réponse qui contient une clé secrète n’est pas enregistrée.",
   "projectRemove": "Retirer cette version du projet ? Les discussions gardent ce que tu as déjà envoyé.",
-  "projectCost": "Chaque IA qui répond lit ces fichiers avec ta propre clé. CollabRater ne fixe pas de limite de dépenses."
+  "projectCost": "Chaque IA qui répond lit ces fichiers avec ta propre clé. CollabRater ne fixe pas de limite de dépenses.",
+  "projectMany": "{letters} lettres partent en {messages} messages, l’un après l’autre. Chaque IA qui répond les lit tous avec ta propre clé, et chaque message compte.",
+  "projectLast": "Rassemble maintenant toutes les parties.",
+  "projectPartly": "Arrêté après {done} parties sur {all}.",
+  "projectAll": "Tout sélectionner dans la liste",
+  "projectAsk": "Écris d’abord ta question."
 }

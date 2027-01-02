@@ -759,5 +759,10 @@
   "projectRoom": "Využité místo: {used} z {most} písmen",
   "projectName": "Dej jí název s příponou, třeba answer.md. Odpověď s tajným klíčem se neuloží.",
   "projectRemove": "Odebrat tuto verzi z projektu? V chatech zůstane, co už bylo odesláno.",
-  "projectCost": "Každá AI, která odpovídá, čte tyto soubory s tvým klíčem. CollabRater nenastavuje limit útraty."
+  "projectCost": "Každá AI, která odpovídá, čte tyto soubory s tvým klíčem. CollabRater nenastavuje limit útraty.",
+  "projectMany": "{letters} písmen odejde v {messages} zprávách, jedna po druhé. Každá AI, která odpovídá, je čte všechny s tvým klíčem a každá zpráva se počítá.",
+  "projectLast": "Teď dej všechny části dohromady.",
+  "projectPartly": "Zastaveno po {done} z {all} částí.",
+  "projectAll": "Vybrat všechny zobrazené",
+  "projectAsk": "Nejdřív napiš svou otázku."
 }

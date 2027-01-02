@@ -759,5 +759,10 @@
   "projectRoom": "已用空间：{used} / {most} 个字符",
   "projectName": "取一个带后缀的名字，例如 answer.md。含有密钥的回答不会保存。",
   "projectRemove": "要从项目中移除这个版本吗？你已发送的内容会留在聊天中。",
-  "projectCost": "每个回答的 AI 都用你自己的密钥读取这些文件。CollabRater 不设置消费上限。"
+  "projectCost": "每个回答的 AI 都用你自己的密钥读取这些文件。CollabRater 不设置消费上限。",
+  "projectMany": "{letters} 个字符将分成 {messages} 条消息依次发送。每个回答的 AI 都会用你自己的密钥读取全部内容，每条消息都计数。",
+  "projectLast": "现在把所有部分合在一起。",
+  "projectPartly": "在 {all} 部分中的第 {done} 部分后停止。",
+  "projectAll": "选择所有显示的文件",
+  "projectAsk": "请先写下你的问题。"
 }

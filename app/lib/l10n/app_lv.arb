@@ -759,5 +759,10 @@
   "projectRoom": "Izmantotā vieta: {used} no {most} burtiem",
   "projectName": "Dod nosaukumu ar paplašinājumu, piemēram, answer.md. Atbildi ar slepenu atslēgu nesaglabā.",
   "projectRemove": "Vai izņemt šo versiju no projekta? Čatos paliek jau nosūtītais.",
-  "projectCost": "Katrs MI, kas atbild, lasa šos failus ar tavu atslēgu. CollabRater nenosaka tēriņu robežu."
+  "projectCost": "Katrs MI, kas atbild, lasa šos failus ar tavu atslēgu. CollabRater nenosaka tēriņu robežu.",
+  "projectMany": "{letters} burti tiek nosūtīti {messages} ziņās, cita pēc citas. Katrs MI, kas atbild, tās visas lasa ar tavu atslēgu, un katra ziņa tiek skaitīta.",
+  "projectLast": "Tagad saliec visas daļas kopā.",
+  "projectPartly": "Apturēts pēc {done} no {all} daļām.",
+  "projectAll": "Atlasīt visus redzamos",
+  "projectAsk": "Vispirms uzraksti jautājumu."
 }

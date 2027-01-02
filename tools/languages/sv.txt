@@ -768,6 +768,11 @@
 781|Ge det ett namn med en filändelse, till exempel answer.md. Ett svar med en hemlig nyckel sparas inte.
 782|Ta bort den här versionen från projektet? Chattarna behåller det du redan har skickat.
 783|Varje AI som svarar läser filerna med din egen nyckel. CollabRater sätter ingen gräns för utgifterna.
+784|{letters} bokstäver skickas i {messages} meddelanden, ett efter ett. Varje AI som svarar läser alla med din egen nyckel, och varje meddelande räknas.
+785|Sätt nu ihop alla delar.
+786|Stoppade efter {done} av {all} delar.
+787|Välj alla som visas
+788|Skriv din fråga först.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

@@ -467,6 +467,7 @@ ZIP luetaan laitteellasi. Mikään tekoäly ei saa sitä, eikä mitään sen sis
 3. Merkitse tiedostot. Ylhäällä olevat luvut näyttävät, paljonko tilaa on käytetty.
 4. Napauta ”Lisää viestiini”, kirjoita kysymyksesi ja lähetä se.
 Jokainen vastaava tekoäly saa merkityt tiedostot eikä muita. Pitkä tiedosto tulee osissa, joten merkitse tarvitsemasi osat. Tiedostot kulkevat vain tämän yhden viestin mukana. Merkitse ne uudelleen seuraavaa kysymystä varten. Se, paljonko mahtuu, riippuu pöydän tekoälyistä. Jotkin ilmaiset ottavat paljon vähemmän.
+Jos merkitset enemmän kuin mahtuu, CollabRater lähettää sen itse useassa viestissä peräkkäin ja pyytää sitten yhden vastauksen kaikkeen. Se näyttää viestien määrän ensin. Lopeta aiemmin napauttamalla Pysäytä.
 ## Tallenna tekoälyn kirjoittama koodi
 Napauta vastauksen alla ”Tallenna projektiin”. Anna nimi, jossa on pääte, kuten answer.md tai main.dart. Koko vastaus säilyy projektissa täsmälleen sellaisena kuin se kirjoitettiin. Merkitse se sitten seuraavassa viestissäsi, niin toinen tekoäly voi tarkistaa sen. Tämä toimii vain keskustelussa, joka kuuluu projektiin.
 ## Vertaa kahta versiota

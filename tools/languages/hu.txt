@@ -768,6 +768,11 @@
 781|Adj neki kiterjesztéses nevet, például answer.md. A titkos kulcsot tartalmazó válasz nem mentődik.
 782|Eltávolítod ezt a változatot a projektből? A csevegésekben megmarad, amit már elküldtél.
 783|Minden válaszoló MI a te kulcsoddal olvassa ezeket a fájlokat. A CollabRater nem állít be költési korlátot.
+784|{letters} betű megy ki {messages} üzenetben, egymás után. Minden válaszoló MI mindet elolvassa a te kulcsoddal, és minden üzenet számít.
+785|Most illeszd össze az összes részt.
+786|Leállt {done} rész után, összesen {all} volt.
+787|Az összes látható kijelölése
+788|Először írd le a kérdésed.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

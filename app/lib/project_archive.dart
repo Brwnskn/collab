@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io' show ZLibDecoder;
+import 'dart:math' show max;
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart' show Archive, ArchiveFile, ZipEncoder;
@@ -96,7 +97,8 @@ class _BoundedBytes implements Sink<List<int>> {
 /// A normal single-disk ZIP with stored or deflated members. ZIP64 and
 /// encrypted members are intentionally unsupported. Bounds are checked
 /// before allocation, and actual inflation is bounded and CRC-checked.
-ProjectFiles readProjectZip(String name, Uint8List bytes) {
+/// With [only], the other files stay packed, which saves memory.
+ProjectFiles readProjectZip(String name, Uint8List bytes, {Set<String>? only}) {
   if (bytes.length > projectZipLimit) throw const ProjectZipError('size');
   if (bytes.length < 22 || !_safePath(name) || name.contains('/')) throw const ProjectZipError('format');
   final d = ByteData.sublistView(bytes);
@@ -128,7 +130,7 @@ ProjectFiles readProjectZip(String name, Uint8List bytes) {
     final path = utf8.decode(rawName);
     at = next;
     if (!_safePath(path) || !seen.add(path.toLowerCase())) bad();
-    if (path.endsWith('/')) continue;
+    if (path.endsWith('/') || (only != null && !only.contains(path))) continue;
     // Unix links are not files; never follow them. Skip unsupported types.
     if (((attributes >>> 16) & 0xf000) == 0xa000 || !_sourcePath(path)) {
       skipped++;
@@ -200,23 +202,22 @@ Attachment packProject(ProjectFiles all) {
   return Attachment(name: all.version, mime: 'application/zip', bytes: ZipEncoder().encodeBytes(zip), projectSource: true);
 }
 
-/// Reads what [packProject] has kept.
-ProjectFiles unpackProject(String version, Uint8List bytes) {
-  final all = readProjectZip(version, bytes);
-  return ProjectFiles(version, all.digest, all.files, 0, all.bytes);
-}
-
-/// Where a long file is cut, so that each part fits into one message: at the end of a line where there is one.
-List<(int, int)> partsOf(String text, int room) {
+/// Where a long file is cut, so that each part fits into one message: at the end of a line where there is one, and never inside a sign.
+List<(int, int)> partsOf(Uint8List plain, int room) {
   final parts = <(int, int)>[];
-  for (var from = 0; from < text.length;) {
-    var to = from + room < text.length ? from + room : text.length;
-    if (to < text.length) {
-      final line = text.lastIndexOf('\n', to - 1);
-      if (line > from + room ~/ 2) {
-        to = line + 1;
-      } else if (text.codeUnitAt(to - 1) >= 0xd800 && text.codeUnitAt(to - 1) <= 0xdbff) {
-        to--;
+  for (var from = 0; from < plain.length;) {
+    var to = from + room < plain.length ? from + room : plain.length;
+    if (to < plain.length) {
+      var line = to;
+      while (line > from + room ~/ 2 && plain[line - 1] != 0x0a) {
+        line--;
+      }
+      if (plain[line - 1] == 0x0a) {
+        to = line;
+      } else {
+        while ((plain[to] & 0xc0) == 0x80) {
+          to--;
+        }
       }
     }
     parts.add((from, to));
@@ -225,14 +226,74 @@ List<(int, int)> partsOf(String text, int room) {
   return parts.isEmpty ? [(0, 0)] : parts;
 }
 
-/// A file, or a part of it, for one message.
-Attachment projectPart(String version, ProjectFile f, (int, int) part, int number, int of) => Attachment(
-    name: '$version/${f.path}${of == 1 ? '' : ' [$number/$of]'}',
-    mime: 'text/plain', bytes: Uint8List(0), text: f.text.substring(part.$1, part.$2), projectSource: true);
+/// A file, or a part of a long one, that the user can tick. It holds no words, so a list of thousands stays small.
+class ProjectPick {
+  const ProjectPick(this.version, this.path, this.from, this.to, this.number, this.of, this.hash);
+  final String version, path, hash;
+  final int from, to, number, of;
+  String get label => '$path${of == 1 ? '' : ' [$number/$of]'}';
+  String get name => '$version/$label';
+  int get size => to - from;
 
-/// A conservative limit on selected project text (including filenames).
+  /// What it takes up in a message.
+  int get cost => name.length + size + 40;
+}
+
+/// Everything in one version, each long file in parts that fit into a message with this much [room].
+List<ProjectPick> indexProject(String version, Uint8List bytes, int room) {
+  // The name of a file takes up room too, and no name is longer than this.
+  final most = max(1000, room - 600), out = <ProjectPick>[];
+  for (final f in readProjectZip(version, bytes).files) {
+    final parts = partsOf(utf8.encode(f.text), most);
+    for (final (i, part) in parts.indexed) {
+      out.add(ProjectPick(version, f.path, part.$1, part.$2, i + 1, parts.length, f.hash));
+    }
+  }
+  return out;
+}
+
+/// The ticked files themselves. Only they are unpacked.
+List<Attachment> readPicks(String version, Uint8List bytes, List<ProjectPick> picks) {
+  final files = {for (final f in readProjectZip(version, bytes, only: {for (final p in picks) p.path}).files) f.path: (f.hash, utf8.encode(f.text))};
+  return [
+    for (final p in picks)
+      switch (files[p.path]) {
+        // Kept as a file of its own, like a photo, so the chats don't get larger with it.
+        (final hash, final plain) when hash == p.hash =>
+          Attachment(name: p.name, mime: 'text/plain', bytes: Uint8List.fromList(Uint8List.sublistView(plain, p.from, p.to)), projectSource: true),
+        _ => throw const ProjectZipError('format'),
+      },
+  ];
+}
+
+/// Puts the ticked files into as few messages as they need. The same file from two versions stays together, so an AI can compare them.
+List<List<ProjectPick>> batchesOf(Iterable<ProjectPick> picks, int room) {
+  final all = [...picks]..sort((a, b) {
+      final path = a.path.compareTo(b.path);
+      if (path != 0) return path;
+      return a.number != b.number ? a.number - b.number : a.version.compareTo(b.version);
+    });
+  final out = <List<ProjectPick>>[];
+  var left = 0;
+  for (final p in all) {
+    if (out.isEmpty || p.cost > left) {
+      out.add([]);
+      left = room;
+    }
+    out.last.add(p);
+    left -= p.cost;
+  }
+  return out;
+}
+
+/// What an AI gets: the words of a project file. The file itself has to be in the memory then.
+Attachment asWords(Attachment f) => !f.projectSource || f.text != null
+    ? f
+    : Attachment(id: f.id, name: f.name, mime: f.mime, bytes: Uint8List(0), text: utf8.decode(f.bytes), projectSource: true);
+
+/// How much of a message the project files take up, with their names.
 int projectPromptSize(Iterable<Attachment> files) =>
-    files.where((f) => f.projectSource).fold(0, (sum, f) => sum + f.name.length + (f.text?.length ?? 0) + 40);
+    files.where((f) => f.projectSource).fold(0, (sum, f) => sum + f.name.length + (f.text?.length ?? f.size) + 40);
 
 /// An AI's answer as a version of its own. It changes no file, and another AI can check it in the next message.
 ProjectFiles projectAnswer(String name, String text) {

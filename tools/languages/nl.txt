@@ -772,6 +772,11 @@
 781|Geef het een naam met een extensie, zoals answer.md. Een antwoord met een geheime sleutel wordt niet opgeslagen.
 782|Deze versie uit het project verwijderen? In de chats blijft wat je al hebt verstuurd.
 783|Elke AI die antwoordt leest deze bestanden met je eigen sleutel. CollabRater stelt geen uitgavenlimiet in.
+784|{letters} letters gaan weg in {messages} berichten, een voor een. Elke AI die antwoordt leest ze allemaal met je eigen sleutel, en elk bericht telt.
+785|Voeg nu alle delen samen.
+786|Gestopt na {done} van {all} delen.
+787|Alles wat zichtbaar is selecteren
+788|Schrijf eerst je vraag.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

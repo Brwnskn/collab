@@ -466,6 +466,7 @@ Le ZIP est lu sur ton appareil. Aucune IA ne le reçoit et rien de ce qu’il co
 3. Coche les fichiers. Les chiffres en haut montrent la place utilisée.
 4. Touche « Ajouter à mon message », écris ta question et envoie-la.
 Chaque IA qui répond reçoit les fichiers cochés, et aucun autre. Un long fichier arrive en plusieurs parties, alors coche celles qu’il te faut. Les fichiers partent avec ce seul message. Pour la question suivante, coche-les à nouveau. La place disponible dépend des IA à la table. Certaines IA gratuites prennent beaucoup moins.
+Si tu coches plus que la place disponible, CollabRater l’envoie tout seul en plusieurs messages, l’un après l’autre, puis demande une seule réponse à tout. Il te montre d’abord le nombre de messages. Touche Arrêter pour arrêter plus tôt.
 ## Enregistrer du code écrit par une IA
 Sous la réponse de l’IA, touche « Enregistrer dans le projet ». Donne-lui un nom avec une extension, comme answer.md ou main.dart. Toute la réponse reste dans le projet, exactement comme l’IA l’a écrite. Coche-la ensuite dans ton prochain message, et une autre IA pourra la vérifier. Cela marche seulement dans une discussion qui appartient à un projet.
 ## Comparer deux versions

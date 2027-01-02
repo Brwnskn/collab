@@ -759,5 +759,10 @@
   "projectRoom": "Využité miesto: {used} z {most} písmen",
   "projectName": "Daj jej názov s príponou, napríklad answer.md. Odpoveď s tajným kľúčom sa neuloží.",
   "projectRemove": "Odstrániť túto verziu z projektu? V četoch zostane, čo už bolo odoslané.",
-  "projectCost": "Každá AI, ktorá odpovedá, číta tieto súbory tvojím kľúčom. CollabRater nenastavuje limit výdavkov."
+  "projectCost": "Každá AI, ktorá odpovedá, číta tieto súbory tvojím kľúčom. CollabRater nenastavuje limit výdavkov.",
+  "projectMany": "{letters} písmen odíde v {messages} správach, jedna po druhej. Každá AI, ktorá odpovedá, ich číta všetky tvojím kľúčom a každá správa sa počíta.",
+  "projectLast": "Teraz daj všetky časti dokopy.",
+  "projectPartly": "Zastavené po {done} z {all} častí.",
+  "projectAll": "Vybrať všetky zobrazené",
+  "projectAsk": "Najprv napíš svoju otázku."
 }

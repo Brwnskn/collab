@@ -759,5 +759,10 @@
   "projectRoom": "Spazju użat: {used} minn {most} ittri",
   "projectName": "Agħtiha isem b’estensjoni, bħal answer.md. Risposta b’ċavetta sigrieta ma tinżammx.",
   "projectRemove": "Trid tneħħi din il-verżjoni mill-proġett? Iċ-chats iżommu dak li diġà bgħatt.",
-  "projectCost": "Kull IA li tirrispondi taqra dawn il-fajls biċ-ċavetta tiegħek. CollabRater ma jpoġġix limitu fuq l-infiq."
+  "projectCost": "Kull IA li tirrispondi taqra dawn il-fajls biċ-ċavetta tiegħek. CollabRater ma jpoġġix limitu fuq l-infiq.",
+  "projectMany": "{letters} ittri joħorġu f’{messages} messaġġi, wieħed wara l-ieħor. Kull IA li tirrispondi taqrahom kollha biċ-ċavetta tiegħek, u kull messaġġ jingħadd.",
+  "projectLast": "Issa għaqqad il-partijiet kollha.",
+  "projectPartly": "Waqaf wara {done} minn {all} partijiet.",
+  "projectAll": "Agħżel dawk kollha li jidhru",
+  "projectAsk": "L-ewwel ikteb il-mistoqsija tiegħek."
 }

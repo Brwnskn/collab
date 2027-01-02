@@ -467,6 +467,7 @@ ZIP se čita na tvom uređaju. Nijedan AI ga ne dobiva i ništa u njemu se ne po
 3. Označi datoteke. Brojevi na vrhu pokazuju koliko je mjesta iskorišteno.
 4. Dodirni „Dodaj u moju poruku“, napiši pitanje i pošalji ga.
 Svaki AI koji odgovara dobiva označene datoteke i nijednu drugu. Duga datoteka dolazi u dijelovima, pa označi one koji ti trebaju. Datoteke idu samo s ovom jednom porukom. Za sljedeće pitanje označi ih ponovno. Koliko stane ovisi o AI-jima za stolom. Neki besplatni primaju mnogo manje.
+Ako označiš više nego što stane, CollabRater to sam šalje u više poruka, jednu za drugom, a zatim traži jedan odgovor na sve. Najprije ti pokaže broj poruka. Dodirni Zaustavi za raniji kraj.
 ## Spremi kod koji je napisao AI
 Ispod odgovora dodirni „Spremi u projekt“. Daj mu naziv s nastavkom, na primjer answer.md ili main.dart. Cijeli odgovor ostaje u projektu točno onako kako je napisan. Zatim ga označi u sljedećoj poruci i drugi AI može ga provjeriti. To radi samo u razgovoru koji pripada projektu.
 ## Usporedi dvije verzije

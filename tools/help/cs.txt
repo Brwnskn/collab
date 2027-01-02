@@ -467,6 +467,7 @@ Soubor ZIP se čte na tvém zařízení. Žádná AI ho nedostane a nic v něm s
 3. Zaškrtni soubory. Čísla nahoře ukazují, kolik místa je využito.
 4. Klepni na „Přidat do mé zprávy“, napiš otázku a odešli ji.
 Každá AI, která odpovídá, dostane zaškrtnuté soubory a žádné jiné. Dlouhý soubor je rozdělený na části, tak zaškrtni ty, které potřebuješ. Soubory jdou jen s touto jednou zprávou. Pro další otázku je zaškrtni znovu. Kolik se vejde, záleží na AI u stolu. Některé bezplatné zvládnou mnohem méně.
+Když zaškrtneš víc, než se vejde, CollabRater to sám pošle v několika zprávách po sobě a pak požádá o jednu odpověď na všechno. Nejdřív ukáže počet zpráv. Klepnutím na Stop to ukončíš dřív.
 ## Uložit kód, který napsala AI
 Pod odpovědí AI klepni na „Uložit do projektu“. Dej jí název s příponou, třeba answer.md nebo main.dart. Celá odpověď zůstane v projektu přesně tak, jak ji AI napsala. Pak ji zaškrtni v další zprávě a jiná AI ji může zkontrolovat. Funguje to jen v chatu, který patří k projektu.
 ## Porovnat dvě verze

@@ -467,6 +467,7 @@ ZIP-filen læses på din enhed. Ingen AI får den, og intet i den startes. Kun t
 3. Sæt flueben ved filerne. Tallene øverst viser, hvor meget plads der er brugt.
 4. Tryk på “Føj til min besked”, skriv dit spørgsmål, og send det.
 Hver AI, der svarer, får de valgte filer og ingen andre. En lang fil kommer i dele, så vælg de dele, du skal bruge. Filerne følger kun med denne ene besked. Vælg dem igen til det næste spørgsmål. Hvor meget der er plads til, afhænger af AI’erne ved bordet. Nogle gratis tager meget mindre.
+Vælger du mere, end der er plads til, sender CollabRater det selv i flere beskeder efter hinanden og beder så om ét svar på det hele. Antallet af beskeder vises først. Tryk på Stop for at slutte før tid.
 ## Gem kode, som en AI har skrevet
 Tryk på “Gem i projektet” under AI’ens svar. Giv det et navn med en endelse, for eksempel answer.md eller main.dart. Hele svaret bliver i projektet, præcis som AI’en skrev det. Vælg det så i din næste besked, og en anden AI kan tjekke det. Det virker kun i en chat, der hører til et projekt.
 ## Sammenlign to versioner

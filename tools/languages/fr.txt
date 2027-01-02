@@ -772,6 +772,11 @@
 781|Donne-lui un nom avec une extension, comme answer.md. Une réponse qui contient une clé secrète n’est pas enregistrée.
 782|Retirer cette version du projet ? Les discussions gardent ce que tu as déjà envoyé.
 783|Chaque IA qui répond lit ces fichiers avec ta propre clé. CollabRater ne fixe pas de limite de dépenses.
+784|{letters} lettres partent en {messages} messages, l’un après l’autre. Chaque IA qui répond les lit tous avec ta propre clé, et chaque message compte.
+785|Rassemble maintenant toutes les parties.
+786|Arrêté après {done} parties sur {all}.
+787|Tout sélectionner dans la liste
+788|Écris d’abord ta question.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

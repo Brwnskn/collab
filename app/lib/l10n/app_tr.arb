@@ -759,5 +759,10 @@
   "projectRoom": "Kullanılan yer: {most} harften {used}",
   "projectName": "answer.md gibi uzantılı bir ad ver. İçinde gizli anahtar olan cevap kaydedilmez.",
   "projectRemove": "Bu sürüm projeden kaldırılsın mı? Daha önce gönderdiklerin sohbetlerde kalır.",
-  "projectCost": "Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz."
+  "projectCost": "Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz.",
+  "projectMany": "{letters} harf {messages} mesajla, birbiri ardına gider. Cevap veren her yapay zekâ hepsini senin anahtarınla okur ve her mesaj sayılır.",
+  "projectLast": "Şimdi bütün parçaları bir araya getir.",
+  "projectPartly": "{all} parçadan {done} tanesinden sonra durdu.",
+  "projectAll": "Görünenlerin hepsini seç",
+  "projectAsk": "Önce sorunu yaz."
 }

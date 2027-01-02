@@ -467,6 +467,7 @@ ZIP jest czytany na twoim urządzeniu. Żadna AI go nie dostaje i nic w nim nie 
 3. Zaznacz pliki. Liczby u góry pokazują, ile miejsca zajęto.
 4. Stuknij „Dodaj do mojej wiadomości”, napisz pytanie i wyślij je.
 Każda AI, która odpowiada, dostaje zaznaczone pliki i żadnych innych. Długi plik jest podzielony na części, więc zaznacz te, których potrzebujesz. Pliki idą tylko z tą jedną wiadomością. Do następnego pytania zaznacz je ponownie. To, ile się zmieści, zależy od AI przy stole. Niektóre darmowe przyjmują znacznie mniej.
+Jeśli zaznaczysz więcej, niż się zmieści, CollabRater sam wyśle to w kilku wiadomościach, jedna po drugiej, a potem poprosi o jedną odpowiedź na wszystko. Najpierw pokaże liczbę wiadomości. Stuknij Stop, aby zakończyć wcześniej.
 ## Zapisz kod napisany przez AI
 Pod odpowiedzią AI stuknij „Zapisz w projekcie”. Nadaj nazwę z rozszerzeniem, na przykład answer.md lub main.dart. Cała odpowiedź zostaje w projekcie dokładnie tak, jak ją napisano. Potem zaznacz ją w następnej wiadomości, a inna AI może ją sprawdzić. Działa to tylko w czacie, który należy do projektu.
 ## Porównaj dwie wersje

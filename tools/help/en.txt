@@ -482,6 +482,7 @@ The ZIP is read on your device. No AI gets it, and nothing in it is started. Onl
 3. Tick the files. The numbers at the top show how much room is used.
 4. Tap “Add to my message”, write your question and send it.
 Every AI that answers gets the files you ticked, and no others. A long file comes in parts, so tick the parts you need. The files go with this one message. For the next question, tick them again. How much fits depends on the AIs at the table. Some free ones take much less.
+If you tick more than fits, CollabRater sends it in several messages by itself, one after another, and then asks for one answer to everything. It shows you the number of messages first. Tap Stop to end it early.
 ## Save code that an AI wrote
 Under the AI’s answer, tap “Save to project”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
 ## Compare two versions

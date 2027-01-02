@@ -768,6 +768,11 @@
 781|Nadaj nazwę z rozszerzeniem, na przykład answer.md. Odpowiedź z tajnym kluczem nie zostanie zapisana.
 782|Usunąć tę wersję z projektu? W czatach zostaje to, co już wysłano.
 783|Każda AI, która odpowiada, czyta te pliki twoim kluczem. CollabRater nie ustawia limitu wydatków.
+784|{letters} liter zostanie wysłanych w {messages} wiadomościach, jedna po drugiej. Każda AI, która odpowiada, czyta wszystkie twoim kluczem, a każda wiadomość się liczy.
+785|Teraz połącz wszystkie części.
+786|Zatrzymano po {done} z {all} części.
+787|Zaznacz wszystkie widoczne
+788|Najpierw napisz pytanie.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

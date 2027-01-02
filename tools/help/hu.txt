@@ -467,6 +467,7 @@ A ZIP a te eszközödön nyílik meg. Egyetlen MI sem kapja meg, és semmi sem i
 3. Jelöld be a fájlokat. A felső számok mutatják, mennyi hely van felhasználva.
 4. Koppints erre: „Hozzáadás az üzenetemhez”, írd meg a kérdésed, és küldd el.
 Minden válaszoló MI a bejelölt fájlokat kapja meg, és semmi mást. A hosszú fájl részekben jön, ezért jelöld be a szükséges részeket. A fájlok csak ezzel az egy üzenettel mennek. A következő kérdéshez jelöld be őket újra. Hogy mennyi fér bele, az asztalnál ülő MI-ktől függ. Egyes ingyenesek sokkal kevesebbet fogadnak.
+Ha többet jelölsz be, mint amennyi befér, a CollabRater magától több üzenetben, egymás után küldi el, majd egyetlen választ kér az egészre. Előbb megmutatja az üzenetek számát. Ha előbb be akarod fejezni, koppints erre: Leállítás.
 ## MI által írt kód mentése
 Az MI válasza alatt koppints erre: „Mentés a projektbe”. Adj neki kiterjesztéses nevet, például answer.md vagy main.dart. A teljes válasz pontosan úgy marad a projektben, ahogy az MI írta. Ezután jelöld be a következő üzenetedben, és egy másik MI ellenőrizheti. Ez csak olyan csevegésben működik, amely egy projekthez tartozik.
 ## Két változat összehasonlítása

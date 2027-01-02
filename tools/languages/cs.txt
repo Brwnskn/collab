@@ -768,6 +768,11 @@
 781|Dej jí název s příponou, třeba answer.md. Odpověď s tajným klíčem se neuloží.
 782|Odebrat tuto verzi z projektu? V chatech zůstane, co už bylo odesláno.
 783|Každá AI, která odpovídá, čte tyto soubory s tvým klíčem. CollabRater nenastavuje limit útraty.
+784|{letters} písmen odejde v {messages} zprávách, jedna po druhé. Každá AI, která odpovídá, je čte všechny s tvým klíčem a každá zpráva se počítá.
+785|Teď dej všechny části dohromady.
+786|Zastaveno po {done} z {all} částí.
+787|Vybrat všechny zobrazené
+788|Nejdřív napiš svou otázku.
 1001|Tvůj kód CollabRater
 1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
 1003|Přihlášení do CollabRateru

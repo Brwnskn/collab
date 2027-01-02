@@ -768,6 +768,11 @@
 781|Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md. Atsakymas su slaptu raktu neišsaugomas.
 782|Pašalinti šią versiją iš projekto? Pokalbiuose lieka tai, kas jau išsiųsta.
 783|Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos.
+784|{letters} raidžių išsiunčiama per {messages} žinutes, vieną po kitos. Kiekvienas atsakantis DI jas visas skaito tavo raktu, ir kiekviena žinutė skaičiuojama.
+785|Dabar sujunk visas dalis.
+786|Sustota po {done} iš {all} dalių.
+787|Pasirinkti visus rodomus
+788|Pirmiausia parašyk klausimą.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

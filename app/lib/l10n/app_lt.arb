@@ -759,5 +759,10 @@
   "projectRoom": "Panaudota vietos: {used} iš {most} raidžių",
   "projectName": "Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md. Atsakymas su slaptu raktu neišsaugomas.",
   "projectRemove": "Pašalinti šią versiją iš projekto? Pokalbiuose lieka tai, kas jau išsiųsta.",
-  "projectCost": "Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos."
+  "projectCost": "Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos.",
+  "projectMany": "{letters} raidžių išsiunčiama per {messages} žinutes, vieną po kitos. Kiekvienas atsakantis DI jas visas skaito tavo raktu, ir kiekviena žinutė skaičiuojama.",
+  "projectLast": "Dabar sujunk visas dalis.",
+  "projectPartly": "Sustota po {done} iš {all} dalių.",
+  "projectAll": "Pasirinkti visus rodomus",
+  "projectAsk": "Pirmiausia parašyk klausimą."
 }

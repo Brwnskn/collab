@@ -759,5 +759,10 @@
   "projectRoom": "Använt utrymme: {used} av {most} bokstäver",
   "projectName": "Ge det ett namn med en filändelse, till exempel answer.md. Ett svar med en hemlig nyckel sparas inte.",
   "projectRemove": "Ta bort den här versionen från projektet? Chattarna behåller det du redan har skickat.",
-  "projectCost": "Varje AI som svarar läser filerna med din egen nyckel. CollabRater sätter ingen gräns för utgifterna."
+  "projectCost": "Varje AI som svarar läser filerna med din egen nyckel. CollabRater sätter ingen gräns för utgifterna.",
+  "projectMany": "{letters} bokstäver skickas i {messages} meddelanden, ett efter ett. Varje AI som svarar läser alla med din egen nyckel, och varje meddelande räknas.",
+  "projectLast": "Sätt nu ihop alla delar.",
+  "projectPartly": "Stoppade efter {done} av {all} delar.",
+  "projectAll": "Välj alla som visas",
+  "projectAsk": "Skriv din fråga först."
 }

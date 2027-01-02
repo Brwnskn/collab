@@ -759,5 +759,10 @@
   "projectRoom": "Spazio usato: {used} di {most} lettere",
   "projectName": "Dalle un nome con un’estensione, come answer.md. Una risposta con una chiave segreta non viene salvata.",
   "projectRemove": "Togliere questa versione dal progetto? Nelle chat resta quello che hai già inviato.",
-  "projectCost": "Ogni IA che risponde legge questi file con la tua chiave. CollabRater non mette un limite di spesa."
+  "projectCost": "Ogni IA che risponde legge questi file con la tua chiave. CollabRater non mette un limite di spesa.",
+  "projectMany": "{letters} lettere partono in {messages} messaggi, uno dopo l’altro. Ogni IA che risponde li legge tutti con la tua chiave, e ogni messaggio conta.",
+  "projectLast": "Ora metti insieme tutte le parti.",
+  "projectPartly": "Fermato dopo {done} parti su {all}.",
+  "projectAll": "Seleziona tutti quelli mostrati",
+  "projectAsk": "Scrivi prima la tua domanda."
 }

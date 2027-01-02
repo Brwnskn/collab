@@ -768,6 +768,11 @@
 781|Dod nosaukumu ar paplašinājumu, piemēram, answer.md. Atbildi ar slepenu atslēgu nesaglabā.
 782|Vai izņemt šo versiju no projekta? Čatos paliek jau nosūtītais.
 783|Katrs MI, kas atbild, lasa šos failus ar tavu atslēgu. CollabRater nenosaka tēriņu robežu.
+784|{letters} burti tiek nosūtīti {messages} ziņās, cita pēc citas. Katrs MI, kas atbild, tās visas lasa ar tavu atslēgu, un katra ziņa tiek skaitīta.
+785|Tagad saliec visas daļas kopā.
+786|Apturēts pēc {done} no {all} daļām.
+787|Atlasīt visus redzamos
+788|Vispirms uzraksti jautājumu.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

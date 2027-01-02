@@ -73,6 +73,9 @@ class _MainScreenState extends State<MainScreen> {
   bool _far = false;
   Chat? _open;
   final _files = <Attachment>[];
+
+  /// Project files that are too many for one message. They go out in several, once the question is written.
+  List<ProjectPick>? _review;
   String? _to;
 
   /// The AI whose answer the user is questioning. The next message goes to it alone.
@@ -101,6 +104,7 @@ class _MainScreenState extends State<MainScreen> {
       _drafts[_private ?? ''] = (_message.text, [..._files]);
       final (words, files) = _drafts.remove(ai ?? '') ?? ('', const <Attachment>[]);
       _message.text = words;
+      _review = null;
       _files
         ..clear()
         ..addAll(files);
@@ -440,6 +444,7 @@ class _MainScreenState extends State<MainScreen> {
     if (!w.ready || _open != w.current) {
       // Never carry a project-source draft into a different account or chat.
       _files.removeWhere((f) => f.projectSource);
+      _review = null;
     }
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
@@ -539,7 +544,41 @@ class _MainScreenState extends State<MainScreen> {
         speed: w.settings.speechSpeed,
       );
 
+  /// Sends many project files in several messages. The number is shown first, because each one counts and may cost money.
+  Future<void> _sendReview(List<ProjectPick> picks) async {
+    final t = T.of(context), chat = w.current!, alone = _private, visit = w.visit, words = _message.text.trim();
+    if (w.busy || w.review != null) return;
+    if (words.isEmpty) return tell(context, t.projectAsk);
+    final one = _asked ?? _to, to = alone == null && chat.seats.any((s) => s.ai == one) ? one : null;
+    final batches = batchesOf(picks, w.projectRoom(chat, only: alone ?? to));
+    bool current() => mounted && w.visit == visit && identical(w.current, chat) && _private == alone;
+    final letters = picks.fold<int>(0, (sum, p) => sum + p.cost);
+    if (!await confirm(context, t.projectMany('$letters', '${batches.length + 1}'), t.send) || !current() || w.busy) return;
+    _stick = true;
+    _message.clear();
+    if (onPhone) FocusManager.instance.primaryFocus?.unfocus();
+    setState(() {
+      _review = null;
+      _asked = null;
+    });
+    var done = 0;
+    try {
+      done = await w.reviewProject(chat, words, batches, to: to, alone: alone, last: t.projectLast);
+      if (current() && done <= batches.length) tell(context, t.projectPartly('$done', '${batches.length}'));
+    } catch (_) {
+      if (current()) tell(context, t.projectBroken);
+    }
+    // Nothing went out, so give the question and the files back.
+    if (done == 0 && current() && _message.text.isEmpty) {
+      _message.text = words;
+      setState(() {
+        _review = picks;
+      });
+    }
+  }
+
   Future<void> _send() async {
+    if (_review case final picks?) return _sendReview(picks);
     final words = _message.text;
     final files = [..._files];
     final way = _way;
@@ -1004,39 +1043,58 @@ class _MainScreenState extends State<MainScreen> {
     bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
         identical(w.current, chat) && _private == alone &&
         (project == null || (w.projects.contains(project) && chat.project == project.id));
+    final room = w.projectRoom(chat, only: alone), used = projectPromptSize(_files);
     List<Attachment>? picked;
     if (project != null && project.files.isNotEmpty) {
-      picked = await showDialog<List<Attachment>>(
+      final chosen = await showDialog<(List<Attachment>, List<ProjectPick>)>(
         context: context,
         builder: (context) => SimpleDialog(title: Text(t.addFile), children: [
           if (project.files.any((f) => f.projectSource))
             SimpleDialogOption(
               onPressed: () async {
-                final sources = await chooseProjectSources(context, project, [..._files], w.projectRoom(chat, only: alone));
-                if (context.mounted && sources != null) Navigator.pop(context, sources);
+                final sources = await chooseProjectSources(context, project, used, room);
+                if (context.mounted && sources != null) Navigator.pop(context, (const <Attachment>[], sources));
               },
               child: Text(t.projectPick),
             ),
           for (final f in project.files.where((f) => !f.projectSource))
-            SimpleDialogOption(onPressed: () => Navigator.pop(context, [f]), child: Text(f.name)),
+            SimpleDialogOption(onPressed: () => Navigator.pop(context, ([f], const <ProjectPick>[])), child: Text(f.name)),
           SimpleDialogOption(
             onPressed: () async {
               final f = await chooseFile(context);
-              if (context.mounted && f != null) Navigator.pop(context, [f]);
+              if (context.mounted && f != null) Navigator.pop(context, ([f], const <ProjectPick>[]));
             },
             child: Text(onPhone ? t.fromPhone : t.fromComputer),
           ),
         ]),
       );
+      if (chosen == null || !current()) return;
+      picked = chosen.$1;
+      final picks = [for (final p in chosen.$2) if (!_files.any((f) => f.projectSource && f.name == p.name)) p];
+      if (picks.isNotEmpty) {
+        if (used + picks.fold<int>(0, (sum, p) => sum + p.cost) > room) {
+          setState(() {
+            _files.removeWhere((f) => f.projectSource);
+            _review = chosen.$2;
+          });
+          return;
+        }
+        try {
+          picked = await w.projectParts(project, picks);
+        } catch (_) {
+          if (current()) tell(context, t.projectBroken);
+          return;
+        }
+      }
     } else {
       final file = await chooseFile(context);
       if (file != null) picked = [file];
     }
     if (picked == null || !current()) return;
     final additions = picked.where((f) => !_files.any((a) => a.id == f.id || (f.projectSource && a.name == f.name))).toList();
-    final used = projectPromptSize([..._files, ...additions]), most = w.projectRoom(chat, only: alone);
     if (!w.projectSourcesAllowed(chat, additions)) return;
-    if (used > most) return tell(context, t.projectRoom('$used', '$most'));
+    final now = projectPromptSize([..._files, ...additions]);
+    if (now > room) return tell(context, t.projectRoom('$now', '$room'));
     setState(() => _files.addAll(additions));
     if (additions.any((f) => f.size > 1024 * 1024) && chat.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
   }
@@ -2158,8 +2216,17 @@ class _MainScreenState extends State<MainScreen> {
   static final _pill = FilledButton.styleFrom(minimumSize: const Size(48, 40), padding: const EdgeInsets.symmetric(horizontal: 14));
 
   Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        if (_files.isNotEmpty || _way.isNotEmpty)
+        if (_files.isNotEmpty || _way.isNotEmpty || _review != null)
           Wrap(spacing: 6, children: [
+            if (_review case final picks?)
+              InputChip(
+                key: const Key('projectReview'),
+                avatar: const Icon(Icons.folder_zip_outlined, size: 18),
+                label: Text('${t.files}: ${picks.length}'),
+                onDeleted: () => setState(() {
+                  _review = null;
+                }),
+              ),
             if (_way.isNotEmpty) InputChip(key: const Key('way'), avatar: Icon(_wayName(t, _way).$1, size: 18), label: Text(_wayName(t, _way).$2), onDeleted: () => setState(() => _way = '')),
             for (final f in _files) InputChip(label: Text(f.name), onDeleted: () {
               f.letGo();

@@ -759,5 +759,10 @@
   "projectRoom": "Iskorišteno mjesta: {used} od {most} slova",
   "projectName": "Daj naziv s nastavkom, na primjer answer.md. Odgovor s tajnim ključem ne sprema se.",
   "projectRemove": "Ukloniti ovu verziju iz projekta? U razgovorima ostaje ono što je već poslano.",
-  "projectCost": "Svaki AI koji odgovara čita ove datoteke tvojim ključem. CollabRater ne postavlja granicu potrošnje."
+  "projectCost": "Svaki AI koji odgovara čita ove datoteke tvojim ključem. CollabRater ne postavlja granicu potrošnje.",
+  "projectMany": "{letters} slova odlazi u {messages} poruka, jedna za drugom. Svaki AI koji odgovara čita ih sve tvojim ključem i svaka se poruka broji.",
+  "projectLast": "Sada spoji sve dijelove.",
+  "projectPartly": "Zaustavljeno nakon {done} od {all} dijelova.",
+  "projectAll": "Odaberi sve prikazane",
+  "projectAsk": "Najprije napiši pitanje."
 }

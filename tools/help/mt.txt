@@ -466,6 +466,7 @@ Iż-ZIP jinqara fuq it-tagħmir tiegħek. L-ebda IA ma tirċevih, u xejn li hemm
 3. Immarka l-fajls. In-numri fuq nett juru kemm intuża spazju.
 4. Agħfas “Żid mal-messaġġ tiegħi”, ikteb il-mistoqsija u ibgħatha.
 Kull IA li tirrispondi tirċievi l-fajls immarkati u l-ebda oħra. Fajl twil jiġi f’partijiet, għalhekk immarka dawk li għandek bżonn. Il-fajls imorru biss ma’ dan il-messaġġ. Għall-mistoqsija li jmiss, erġa’ mmarkahom. Kemm joqgħod jiddependi mill-IA fuq il-mejda. Xi wħud b’xejn jieħdu ħafna inqas.
+Jekk timmarka aktar milli joqgħod, CollabRater jibagħtu waħdu f’diversi messaġġi, wieħed wara l-ieħor, u mbagħad jitlob risposta waħda għal kollox. L-ewwel jurik in-numru ta’ messaġġi. Agħfas Waqqaf biex itemmu qabel.
 ## Żomm kodiċi li kitbet IA
 Taħt ir-risposta tal-IA agħfas “Żomm fil-proġett”. Agħtiha isem b’estensjoni, bħal answer.md jew main.dart. Ir-risposta kollha tibqa’ fil-proġett eżatt kif kitbitha l-IA. Imbagħad immarkaha fil-messaġġ li jmiss, u IA oħra tista’ tiċċekkjaha. Dan jaħdem biss f’chat li tkun ta’ proġett.
 ## Qabbel żewġ verżjonijiet

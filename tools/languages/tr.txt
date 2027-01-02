@@ -764,6 +764,11 @@
 781|answer.md gibi uzantılı bir ad ver. İçinde gizli anahtar olan cevap kaydedilmez.
 782|Bu sürüm projeden kaldırılsın mı? Daha önce gönderdiklerin sohbetlerde kalır.
 783|Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz.
+784|{letters} harf {messages} mesajla, birbiri ardına gider. Cevap veren her yapay zekâ hepsini senin anahtarınla okur ve her mesaj sayılır.
+785|Şimdi bütün parçaları bir araya getir.
+786|{all} parçadan {done} tanesinden sonra durdu.
+787|Görünenlerin hepsini seç
+788|Önce sorunu yaz.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

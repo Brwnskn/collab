@@ -768,6 +768,11 @@
 781|Daj mu ime s končnico, na primer answer.md. Odgovor s skrivnim ključem se ne shrani.
 782|Odstranim to različico iz projekta? V klepetih ostane, kar je že poslano.
 783|Vsaka UI, ki odgovarja, bere te datoteke s tvojim ključem. CollabRater ne nastavi omejitve porabe.
+784|{letters} črk gre ven v {messages} sporočilih, eno za drugim. Vsaka UI, ki odgovarja, bere vsa s tvojim ključem in vsako sporočilo šteje.
+785|Zdaj združi vse dele.
+786|Ustavljeno po {done} od {all} delov.
+787|Izberi vse prikazane
+788|Najprej napiši vprašanje.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

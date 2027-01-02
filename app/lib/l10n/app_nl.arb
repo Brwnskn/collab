@@ -759,5 +759,10 @@
   "projectRoom": "Ruimte gebruikt: {used} van {most} letters",
   "projectName": "Geef het een naam met een extensie, zoals answer.md. Een antwoord met een geheime sleutel wordt niet opgeslagen.",
   "projectRemove": "Deze versie uit het project verwijderen? In de chats blijft wat je al hebt verstuurd.",
-  "projectCost": "Elke AI die antwoordt leest deze bestanden met je eigen sleutel. CollabRater stelt geen uitgavenlimiet in."
+  "projectCost": "Elke AI die antwoordt leest deze bestanden met je eigen sleutel. CollabRater stelt geen uitgavenlimiet in.",
+  "projectMany": "{letters} letters gaan weg in {messages} berichten, een voor een. Elke AI die antwoordt leest ze allemaal met je eigen sleutel, en elk bericht telt.",
+  "projectLast": "Voeg nu alle delen samen.",
+  "projectPartly": "Gestopt na {done} van {all} delen.",
+  "projectAll": "Alles wat zichtbaar is selecteren",
+  "projectAsk": "Schrijf eerst je vraag."
 }

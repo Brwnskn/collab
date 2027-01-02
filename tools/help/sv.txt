@@ -467,6 +467,7 @@ ZIP-filen läses på din enhet. Ingen AI får den och inget i den startas. Bara 
 3. Bocka för filerna. Siffrorna högst upp visar hur mycket plats som används.
 4. Tryck på ”Lägg till i mitt meddelande”, skriv din fråga och skicka den.
 Varje AI som svarar får filerna du bockat för och inga andra. En lång fil kommer i delar, så bocka för dem du behöver. Filerna följer bara med det här meddelandet. Bocka för dem igen till nästa fråga. Hur mycket som får plats beror på AI:erna vid bordet. En del gratis tar mycket mindre.
+Om du bockar för mer än som får plats skickar CollabRater det själv i flera meddelanden efter varandra och ber sedan om ett svar på allt. Först visas antalet meddelanden. Tryck på Stopp för att avsluta tidigare.
 ## Spara kod som en AI har skrivit
 Tryck på ”Spara i projektet” under AI:ns svar. Ge det ett namn med en filändelse, till exempel answer.md eller main.dart. Hela svaret blir kvar i projektet precis som AI:n skrev det. Bocka sedan för det i nästa meddelande, så kan en annan AI kontrollera det. Det fungerar bara i en chatt som hör till ett projekt.
 ## Jämför två versioner

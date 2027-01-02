@@ -759,5 +759,10 @@
   "projectRoom": "Plads brugt: {used} af {most} bogstaver",
   "projectName": "Giv det et navn med en endelse, for eksempel answer.md. Et svar med en hemmelig nøgle gemmes ikke.",
   "projectRemove": "Fjern denne version fra projektet? Chatsene beholder det, du allerede har sendt.",
-  "projectCost": "Hver AI, der svarer, læser filerne med din egen nøgle. CollabRater sætter ingen grænse for forbruget."
+  "projectCost": "Hver AI, der svarer, læser filerne med din egen nøgle. CollabRater sætter ingen grænse for forbruget.",
+  "projectMany": "{letters} bogstaver sendes i {messages} beskeder, én efter én. Hver AI, der svarer, læser dem alle med din egen nøgle, og hver besked tæller.",
+  "projectLast": "Saml nu alle delene.",
+  "projectPartly": "Stoppet efter {done} af {all} dele.",
+  "projectAll": "Vælg alle viste",
+  "projectAsk": "Skriv dit spørgsmål først."
 }

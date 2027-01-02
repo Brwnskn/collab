@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
-import 'dart:math' show max, min;
+import 'dart:math' show min;
 import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
@@ -1204,7 +1204,7 @@ Future<void> showReport(BuildContext context, Session session) async {
   return (packProject(all), all.files.length, all.skipped, all.bytes);
 }
 
-ProjectFiles _openVersion((String, Uint8List) kept) => unpackProject(kept.$1, kept.$2);
+List<ProjectPick> _indexVersion((String, Uint8List, int) kept) => indexProject(kept.$1, kept.$2, kept.$3);
 
 Future<void> importProjectZip(BuildContext context, Workspace w, Project project) async {
   final visit = w.visit, t = T.of(context);
@@ -1231,15 +1231,14 @@ Future<void> importProjectZip(BuildContext context, Workspace w, Project project
   }
 }
 
-/// The user ticks whole files, or parts of a long one, from any version in the project. Nothing else goes to an AI.
-Future<List<Attachment>?> chooseProjectSources(BuildContext context, Project project, List<Attachment> draft, int room) =>
-    showDialog<List<Attachment>>(context: context, builder: (context) => ProjectPicker(project, draft, room));
+/// The user ticks files from any version in the project. Nothing else goes to an AI. [used] is what the message holds already.
+Future<List<ProjectPick>?> chooseProjectSources(BuildContext context, Project project, int used, int room) =>
+    showDialog<List<ProjectPick>>(context: context, builder: (context) => ProjectPicker(project, used, room));
 
 class ProjectPicker extends StatefulWidget {
-  const ProjectPicker(this.project, this.draft, this.room, {super.key});
+  const ProjectPicker(this.project, this.used, this.room, {super.key});
   final Project project;
-  final List<Attachment> draft;
-  final int room;
+  final int used, room;
   @override
   State<ProjectPicker> createState() => _ProjectPickerState();
 }
@@ -1247,73 +1246,99 @@ class ProjectPicker extends StatefulWidget {
 class _ProjectPickerState extends State<ProjectPicker> {
   late final List<Attachment> _versions = [...widget.project.files.where((f) => f.projectSource)];
   late Attachment _at = _versions.last;
-  final _open = <String, Future<List<(ProjectFile, (int, int), int, int)>>>{};
-  final _picked = <String, Attachment>{};
+
+  /// The list of the version on the screen: names and sizes, and none of the words in the files. Another version takes its place.
+  late Future<List<ProjectPick>> _rows = _read(_at);
+  final _picked = <String, ProjectPick>{};
   String _query = '';
 
-  /// The files of one version, each long one in parts that fit into a message. It is opened once, away from the screen.
-  Future<List<(ProjectFile, (int, int), int, int)>> _rows(Attachment version) => _open[version.id] ??= () async {
-        final all = await Attachment.open([version], () => compute(_openVersion, (version.name, version.bytes)));
-        // The name of a file counts too, and no name is longer than this.
-        final most = max(1000, widget.room - 600);
-        return [
-          for (final f in all.files)
-            for (final (i, part) in partsOf(f.text, most).indexed) (f, part, i + 1, partsOf(f.text, most).length),
-        ];
-      }();
+  Future<List<ProjectPick>> _read(Attachment version) =>
+      Attachment.open([version], () => compute(_indexVersion, (version.name, version.bytes, widget.room)));
 
   @override
   Widget build(BuildContext context) {
-    final t = T.of(context), used = projectPromptSize([...widget.draft, ..._picked.values]);
+    final t = T.of(context), chosen = _picked.values.fold<int>(0, (sum, p) => sum + p.cost), used = widget.used + chosen;
     return AlertDialog(
       key: const Key('projectPicker'),
       title: Text(t.projectPick),
       content: SizedBox(
         width: 560,
-        height: 460,
+        height: 480,
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text(t.projectCost, style: soft(context)),
-          const SizedBox(height: 8),
-          Semantics(liveRegion: true, child: Text(t.projectRoom('$used', '${widget.room}'), key: const Key('projectRoom'))),
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              used <= widget.room
+                  ? '${t.projectRoom('$used', '${widget.room}')}\n${t.projectCost}'
+                  : t.projectMany('$chosen', '${batchesOf(_picked.values, widget.room).length + 1}'),
+              key: const Key('projectRoom'),
+              style: soft(context),
+            ),
+          ),
           if (_versions.length > 1)
             DropdownButton<Attachment>(
               key: const Key('projectVersion'),
               isExpanded: true,
               value: _at,
               items: [for (final v in _versions) DropdownMenuItem(value: v, child: Text(v.name, overflow: TextOverflow.ellipsis))],
-              onChanged: (v) => setState(() { _at = v ?? _at; }),
+              onChanged: (v) {
+                if (v == null || identical(v, _at)) return;
+                setState(() {
+                  _at = v;
+                  _rows = _read(v);
+                });
+              },
             ),
           TextField(
-            onChanged: (v) => setState(() { _query = v.toLowerCase(); }),
+            key: const Key('projectSearch'),
+            onChanged: (v) => setState(() {
+              _query = v.toLowerCase();
+            }),
             decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: t.files),
           ),
           Expanded(
-            child: FutureBuilder(
-              key: ValueKey(_at.id),
-              future: _rows(_at),
+            child: FutureBuilder<List<ProjectPick>>(
+              future: _rows,
               builder: (context, got) {
+                if (got.connectionState != ConnectionState.done) return const Center(child: CircularProgressIndicator());
                 if (got.hasError) return Center(child: Text(t.projectBroken));
-                final rows = got.data;
-                if (rows == null) return const Center(child: CircularProgressIndicator());
-                final shown = [for (final r in rows) if (r.$1.path.toLowerCase().contains(_query)) r];
+                final shown = [for (final p in got.data!) if (p.path.toLowerCase().contains(_query)) p];
                 return ListView.builder(
-                  itemCount: shown.length,
+                  itemCount: shown.length + 1,
                   itemBuilder: (context, i) {
-                    final (file, part, number, of) = shown[i];
-                    final name = '${file.path}${of == 1 ? '' : ' [$number/$of]'}', key = '${_at.id} $name';
-                    final size = part.$2 - part.$1, on = _picked.containsKey(key);
-                    final fits = used + size + _at.name.length + name.length + 41 <= widget.room;
+                    if (i == 0) {
+                      return CheckboxListTile(
+                        key: const Key('projectAll'),
+                        dense: true,
+                        value: shown.isNotEmpty && shown.every((p) => _picked.containsKey(p.name)),
+                        title: Text(t.projectAll),
+                        onChanged: shown.isEmpty
+                            ? null
+                            : (v) => setState(() {
+                                  for (final p in shown) {
+                                    if (v == true) {
+                                      _picked[p.name] = p;
+                                    } else {
+                                      _picked.remove(p.name);
+                                    }
+                                  }
+                                }),
+                      );
+                    }
+                    final p = shown[i - 1];
                     return CheckboxListTile(
                       dense: true,
-                      value: on,
-                      title: Text(name),
+                      value: _picked.containsKey(p.name),
+                      title: Text(p.label),
                       // The same fingerprint in two versions means that the file was not changed.
-                      subtitle: Text('${sizeWords(size)} · SHA-256 ${file.hash.substring(0, 8)}'),
-                      onChanged: on || fits
-                          ? (v) => setState(() {
-                                v == true ? _picked[key] = projectPart(_at.name, file, part, number, of) : _picked.remove(key);
-                              })
-                          : null,
+                      subtitle: Text('${sizeWords(p.size)} · SHA-256 ${p.hash.substring(0, 8)}'),
+                      onChanged: (v) => setState(() {
+                        if (v == true) {
+                          _picked[p.name] = p;
+                        } else {
+                          _picked.remove(p.name);
+                        }
+                      }),
                     );
                   },
                 );
@@ -1389,9 +1414,10 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           onPressed: w.busy
                               ? null
                               : () async {
+                                  final visit = w.visit;
                                   if (!await confirm(context, t.projectRemove, t.remove)) return;
-                                  p.files.remove(f);
-                                  w.changed(now: true);
+                                  final gone = await w.removeProjectVersion(p, f, visit);
+                                  if (!gone && context.mounted && w.visit == visit) tell(context, t.saveFailed);
                                 },
                         ),
                       ),

@@ -466,6 +466,7 @@ Léitear an ZIP ar do ghléas. Ní fhaigheann IS ar bith é, agus ní thosaítea
 3. Cuir tic leis na comhaid. Taispeánann na huimhreacha ag an mbarr an spás atá in úsáid.
 4. Tapáil “Cuir le mo theachtaireacht”, scríobh do cheist agus seol í.
 Faigheann gach IS a fhreagraíonn na comhaid ar chuir tú tic leo, agus gan aon cheann eile. Tagann comhad fada ina chodanna, mar sin cuir tic leis na codanna atá uait. Téann na comhaid leis an aon teachtaireacht seo. Don chéad cheist eile, cuir tic leo arís. Braitheann an méid a luíonn isteach ar na IS ag an mbord. Glacann cuid de na cinn shaora i bhfad níos lú.
+Má chuireann tú tic le níos mó ná mar a luíonn isteach, seolann CollabRater é leis féin i roinnt teachtaireachtaí, ceann i ndiaidh a chéile, agus iarrann sé aon fhreagra amháin ar gach rud ansin. Taispeánann sé líon na dteachtaireachtaí ar dtús. Tapáil Stop chun é a chríochnú go luath.
 ## Sábháil cód a scríobh IS
 Faoi fhreagra an IS, tapáil “Sábháil sa tionscadal”. Tabhair ainm le deireadh air, mar answer.md nó main.dart. Coinnítear an freagra iomlán sa tionscadal díreach mar a scríobhadh é. Ansin cuir tic leis i do chéad teachtaireacht eile, agus is féidir le IS eile é a sheiceáil. Ní oibríonn sé seo ach i gcomhrá a bhaineann le tionscadal.
 ## Cuir dhá leagan i gcomparáid

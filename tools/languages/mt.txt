@@ -768,6 +768,11 @@
 781|Agħtiha isem b’estensjoni, bħal answer.md. Risposta b’ċavetta sigrieta ma tinżammx.
 782|Trid tneħħi din il-verżjoni mill-proġett? Iċ-chats iżommu dak li diġà bgħatt.
 783|Kull IA li tirrispondi taqra dawn il-fajls biċ-ċavetta tiegħek. CollabRater ma jpoġġix limitu fuq l-infiq.
+784|{letters} ittri joħorġu f’{messages} messaġġi, wieħed wara l-ieħor. Kull IA li tirrispondi taqrahom kollha biċ-ċavetta tiegħek, u kull messaġġ jingħadd.
+785|Issa għaqqad il-partijiet kollha.
+786|Waqaf wara {done} minn {all} partijiet.
+787|Agħżel dawk kollha li jidhru
+788|L-ewwel ikteb il-mistoqsija tiegħek.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

@@ -768,6 +768,11 @@
 781|Anna nimi, jossa on pääte, kuten answer.md. Vastausta, jossa on salainen avain, ei tallenneta.
 782|Poistetaanko tämä versio projektista? Keskusteluihin jää se, minkä olet jo lähettänyt.
 783|Jokainen vastaava tekoäly lukee nämä tiedostot omalla avaimellasi. CollabRater ei aseta kulurajaa.
+784|{letters} kirjainta lähtee {messages} viestissä, yksi toisensa jälkeen. Jokainen vastaava tekoäly lukee ne kaikki omalla avaimellasi, ja jokainen viesti lasketaan.
+785|Kokoa nyt kaikki osat yhteen.
+786|Pysähtyi, kun {done} osaa {all}:sta oli tehty.
+787|Valitse kaikki näkyvät
+788|Kirjoita ensin kysymyksesi.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

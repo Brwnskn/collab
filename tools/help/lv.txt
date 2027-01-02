@@ -467,6 +467,7 @@ ZIP tiek lasīts tavā ierīcē. Neviens MI to nesaņem, un nekas tajā netiek p
 3. Atzīmē failus. Skaitļi augšā rāda, cik vietas izmantots.
 4. Pieskaries “Pievienot manai ziņai”, uzraksti jautājumu un nosūti to.
 Katrs MI, kas atbild, saņem atzīmētos failus un nevienu citu. Garš fails ir sadalīts daļās, tāpēc atzīmē vajadzīgās. Faili iet līdzi tikai šai vienai ziņai. Nākamajam jautājumam atzīmē tos vēlreiz. Cik daudz ietilpst, atkarīgs no MI pie galda. Daži bezmaksas MI pieņem daudz mazāk.
+Ja atzīmē vairāk, nekā ietilpst, CollabRater pats to nosūta vairākās ziņās, citu pēc citas, un tad lūdz vienu atbildi par visu. Vispirms tas parāda ziņu skaitu. Lai beigtu ātrāk, pieskaries Apturēt.
 ## Saglabā MI rakstītu kodu
 Zem MI atbildes pieskaries “Saglabā projektā”. Dod tai nosaukumu ar paplašinājumu, piemēram, answer.md vai main.dart. Visa atbilde paliek projektā tieši tāda, kādu MI to uzrakstīja. Pēc tam atzīmē to nākamajā ziņā, un cits MI var to pārbaudīt. Tas darbojas tikai čatā, kas pieder projektam.
 ## Salīdzini divas versijas

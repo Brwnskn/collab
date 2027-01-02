@@ -759,5 +759,10 @@
   "projectRoom": "Felhasznált hely: {used} / {most} betű",
   "projectName": "Adj neki kiterjesztéses nevet, például answer.md. A titkos kulcsot tartalmazó válasz nem mentődik.",
   "projectRemove": "Eltávolítod ezt a változatot a projektből? A csevegésekben megmarad, amit már elküldtél.",
-  "projectCost": "Minden válaszoló MI a te kulcsoddal olvassa ezeket a fájlokat. A CollabRater nem állít be költési korlátot."
+  "projectCost": "Minden válaszoló MI a te kulcsoddal olvassa ezeket a fájlokat. A CollabRater nem állít be költési korlátot.",
+  "projectMany": "{letters} betű megy ki {messages} üzenetben, egymás után. Minden válaszoló MI mindet elolvassa a te kulcsoddal, és minden üzenet számít.",
+  "projectLast": "Most illeszd össze az összes részt.",
+  "projectPartly": "Leállt {done} rész után, összesen {all} volt.",
+  "projectAll": "Az összes látható kijelölése",
+  "projectAsk": "Először írd le a kérdésed."
 }

@@ -465,6 +465,7 @@ Die ZIP-Datei wird auf deinem Gerät gelesen. Keine KI bekommt sie, und nichts d
 3. Hake die Dateien an. Die Zahlen oben zeigen, wie viel Platz belegt ist.
 4. Tippe auf „Zu meiner Nachricht hinzufügen“, schreib deine Frage und sende sie.
 Jede KI, die antwortet, bekommt die angehakten Dateien und keine anderen. Eine lange Datei kommt in Teilen, also hake die Teile an, die du brauchst. Die Dateien gehen nur mit dieser einen Nachricht mit. Hake sie für die nächste Frage wieder an. Wie viel hineinpasst, hängt von den KIs am Tisch ab. Manche kostenlosen nehmen viel weniger.
+Wenn du mehr anhakst, als hineinpasst, sendet CollabRater es von selbst in mehreren Nachrichten nacheinander und bittet dann um eine Antwort auf alles. Die Zahl der Nachrichten siehst du vorher. Tippe auf Stopp, um früher aufzuhören.
 ## Code speichern, den eine KI geschrieben hat
 Tippe unter der Antwort der KI auf „Im Projekt speichern“. Gib ihr einen Namen mit Endung, zum Beispiel answer.md oder main.dart. Die ganze Antwort bleibt im Projekt, genau so, wie die KI sie geschrieben hat. Hake sie dann in deiner nächsten Nachricht an, und eine andere KI kann sie prüfen. Das geht nur in einem Chat, der zu einem Projekt gehört.
 ## Zwei Fassungen vergleichen

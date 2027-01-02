@@ -768,6 +768,11 @@
 781|Anna laiendiga nimi, näiteks answer.md. Salajase võtmega vastust ei salvestata.
 782|Kas eemaldada see versioon projektist? Vestlustesse jääb alles, mis on juba saadetud.
 783|Iga TI, kes vastab, loeb neid faile sinu võtmega. CollabRater ei sea kulupiiri.
+784|{letters} tähte läheb välja {messages} sõnumiga, üksteise järel. Iga vastav TI loeb need kõik sinu võtmega ja iga sõnum läheb arvesse.
+785|Pane nüüd kõik osad kokku.
+786|Peatatud pärast {done}. osa {all}-st.
+787|Vali kõik näidatud
+788|Kirjuta kõigepealt oma küsimus.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

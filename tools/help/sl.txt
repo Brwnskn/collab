@@ -467,6 +467,7 @@ ZIP se bere v tvoji napravi. Nobena UI ga ne dobi in nič v njem se ne zažene. 
 3. Označi datoteke. Številke zgoraj kažejo, koliko prostora je porabljenega.
 4. Tapni »Dodaj v moje sporočilo«, napiši vprašanje in ga pošlji.
 Vsaka UI, ki odgovarja, dobi označene datoteke in nobene druge. Dolga datoteka pride v delih, zato označi tiste, ki jih potrebuješ. Datoteke gredo samo s tem enim sporočilom. Za naslednje vprašanje jih označi znova. Koliko gre noter, je odvisno od UI za mizo. Nekatere brezplačne sprejmejo veliko manj.
+Če označiš več, kot gre noter, CollabRater to sam pošlje v več sporočilih, eno za drugim, in nato prosi za en odgovor na vse. Najprej ti pokaže število sporočil. Tapni Ustavi, če želiš končati prej.
 ## Shrani kodo, ki jo je napisala UI
 Pod odgovorom UI tapni »Shrani v projekt«. Daj mu ime s končnico, na primer answer.md ali main.dart. Ves odgovor ostane v projektu natanko tak, kot ga je napisala UI. Nato ga označi v naslednjem sporočilu in druga UI ga lahko preveri. To deluje samo v klepetu, ki spada k projektu.
 ## Primerjaj dve različici

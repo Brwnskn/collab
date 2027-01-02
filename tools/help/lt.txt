@@ -467,6 +467,7 @@ ZIP skaitomas tavo įrenginyje. Joks DI jo negauna ir niekas jame nepaleidžiama
 3. Pažymėk failus. Skaičiai viršuje rodo, kiek vietos panaudota.
 4. Paliesk „Pridėti prie mano žinutės“, parašyk klausimą ir išsiųsk.
 Kiekvienas atsakantis DI gauna pažymėtus failus ir jokių kitų. Ilgas failas padalytas į dalis, todėl pažymėk reikalingas. Failai siunčiami tik su šia viena žinute. Kitam klausimui pažymėk juos iš naujo. Kiek telpa, priklauso nuo DI prie stalo. Kai kurie nemokami priima daug mažiau.
+Jei pažymi daugiau, nei telpa, CollabRater pats tai išsiunčia keliomis žinutėmis, vieną po kitos, ir tada prašo vieno atsakymo į viską. Pirmiausia parodo žinučių skaičių. Norėdamas baigti anksčiau, paliesk Stabdyti.
 ## Išsaugok DI parašytą kodą
 Po DI atsakymu paliesk „Išsaugok projekte“. Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md arba main.dart. Visas atsakymas lieka projekte tiksliai toks, kokį parašė DI. Tada pažymėk jį kitoje žinutėje, ir kitas DI galės jį patikrinti. Tai veikia tik pokalbyje, priklausančiame projektui.
 ## Palygink dvi versijas

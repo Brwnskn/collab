@@ -759,5 +759,10 @@
   "projectRoom": "Spás in úsáid: {used} as {most} litir",
   "projectName": "Tabhair ainm le deireadh air, mar answer.md. Ní shábháiltear freagra a bhfuil eochair rúnda ann.",
   "projectRemove": "An leagan seo a bhaint den tionscadal? Coinníonn na comhráite an méid a sheol tú cheana.",
-  "projectCost": "Léann gach IS a fhreagraíonn na comhaid seo le d’eochair féin. Ní shocraíonn CollabRater teorainn chaiteachais."
+  "projectCost": "Léann gach IS a fhreagraíonn na comhaid seo le d’eochair féin. Ní shocraíonn CollabRater teorainn chaiteachais.",
+  "projectMany": "Téann {letters} litir amach i {messages} teachtaireacht, ceann i ndiaidh a chéile. Léann gach IS a fhreagraíonn iad go léir le d’eochair féin, agus áirítear gach teachtaireacht.",
+  "projectLast": "Cuir na codanna go léir le chéile anois.",
+  "projectPartly": "Stoptha tar éis {done} as {all} cuid.",
+  "projectAll": "Roghnaigh gach ceann atá ar taispeáint",
+  "projectAsk": "Scríobh do cheist ar dtús."
 }

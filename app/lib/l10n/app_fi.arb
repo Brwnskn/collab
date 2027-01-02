@@ -759,5 +759,10 @@
   "projectRoom": "Tilaa käytetty: {used} / {most} kirjainta",
   "projectName": "Anna nimi, jossa on pääte, kuten answer.md. Vastausta, jossa on salainen avain, ei tallenneta.",
   "projectRemove": "Poistetaanko tämä versio projektista? Keskusteluihin jää se, minkä olet jo lähettänyt.",
-  "projectCost": "Jokainen vastaava tekoäly lukee nämä tiedostot omalla avaimellasi. CollabRater ei aseta kulurajaa."
+  "projectCost": "Jokainen vastaava tekoäly lukee nämä tiedostot omalla avaimellasi. CollabRater ei aseta kulurajaa.",
+  "projectMany": "{letters} kirjainta lähtee {messages} viestissä, yksi toisensa jälkeen. Jokainen vastaava tekoäly lukee ne kaikki omalla avaimellasi, ja jokainen viesti lasketaan.",
+  "projectLast": "Kokoa nyt kaikki osat yhteen.",
+  "projectPartly": "Pysähtyi, kun {done} osaa {all}:sta oli tehty.",
+  "projectAll": "Valitse kaikki näkyvät",
+  "projectAsk": "Kirjoita ensin kysymyksesi."
 }

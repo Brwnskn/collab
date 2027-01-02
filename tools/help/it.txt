@@ -467,6 +467,7 @@ Lo ZIP viene letto sul tuo dispositivo. Nessuna IA lo riceve e niente al suo int
 3. Spunta i file. I numeri in alto mostrano quanto spazio è usato.
 4. Tocca “Aggiungi al mio messaggio”, scrivi la domanda e inviala.
 Ogni IA che risponde riceve i file spuntati e nessun altro. Un file lungo arriva in parti, quindi spunta quelle che ti servono. I file vanno solo con questo messaggio. Per la prossima domanda, spuntali di nuovo. Quanto ci sta dipende dalle IA alla tavola. Alcune gratuite accettano molto meno.
+Se spunti più di quanto ci sta, CollabRater lo invia da solo in più messaggi, uno dopo l’altro, e poi chiede una sola risposta a tutto. Prima ti mostra il numero dei messaggi. Tocca Ferma per finire prima.
 ## Salvare il codice scritto da un’IA
 Sotto la risposta dell’IA tocca “Salva nel progetto”. Dalle un nome con un’estensione, come answer.md o main.dart. Tutta la risposta resta nel progetto, esattamente come l’ha scritta l’IA. Poi spuntala nel prossimo messaggio e un’altra IA potrà controllarla. Funziona solo in una chat che appartiene a un progetto.
 ## Confrontare due versioni

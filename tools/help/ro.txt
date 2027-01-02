@@ -467,6 +467,7 @@ Fișierul ZIP este citit pe dispozitivul tău. Nicio IA nu îl primește și nim
 3. Bifează fișierele. Numerele de sus arată cât spațiu este folosit.
 4. Atinge „Adaugă la mesajul meu”, scrie întrebarea și trimite-o.
 Fiecare IA care răspunde primește fișierele bifate și niciun altul. Un fișier lung vine în părți, așa că bifează-le pe cele necesare. Fișierele merg doar cu acest mesaj. Pentru întrebarea următoare, bifează-le din nou. Cât încape depinde de IA-urile de la masă. Unele gratuite primesc mult mai puțin.
+Dacă bifezi mai mult decât încape, CollabRater îl trimite singur în mai multe mesaje, unul după altul, apoi cere un singur răspuns la tot. Mai întâi îți arată numărul de mesaje. Atinge Oprește ca să închei mai devreme.
 ## Salvează codul scris de o IA
 Sub răspunsul IA, atinge „Salvează în proiect”. Dă-i un nume cu extensie, de exemplu answer.md sau main.dart. Tot răspunsul rămâne în proiect exact cum l-a scris IA. Apoi bifează-l în mesajul următor și altă IA îl poate verifica. Merge doar într-o conversație care ține de un proiect.
 ## Compară două versiuni

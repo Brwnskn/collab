@@ -467,6 +467,7 @@ ZIP kendi cihazında okunur. Hiçbir yapay zekâ onu almaz ve içindeki hiçbir 
 3. Dosyaları işaretle. Üstteki sayılar ne kadar yer kullanıldığını gösterir.
 4. “Mesajıma ekle” düğmesine dokun, sorunu yaz ve gönder.
 Cevap veren her yapay zekâ yalnızca işaretlediğin dosyaları alır. Uzun bir dosya parçalar hâlinde gelir, bu yüzden gereken parçaları işaretle. Dosyalar yalnızca bu tek mesajla gider. Sonraki soru için yeniden işaretle. Ne kadar sığacağı masadaki yapay zekâlara bağlıdır. Bazı ücretsizler çok daha az alır.
+Sığandan fazlasını işaretlersen CollabRater bunu kendiliğinden birbiri ardına birkaç mesajla gönderir, sonra hepsi için tek bir cevap ister. Önce mesaj sayısını gösterir. Erken bitirmek için Durdur düğmesine dokun.
 ## Yapay zekânın yazdığı kodu kaydet
 Cevabın altında “Projeye kaydet” düğmesine dokun. answer.md veya main.dart gibi uzantılı bir ad ver. Cevabın tamamı yazıldığı gibi projede kalır. Sonra bir sonraki mesajında onu işaretle, başka bir yapay zekâ kontrol edebilir. Bu yalnızca bir projeye ait sohbette çalışır.
 ## İki sürümü karşılaştır

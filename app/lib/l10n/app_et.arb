@@ -759,5 +759,10 @@
   "projectRoom": "Kasutatud ruum: {used} / {most} tähte",
   "projectName": "Anna laiendiga nimi, näiteks answer.md. Salajase võtmega vastust ei salvestata.",
   "projectRemove": "Kas eemaldada see versioon projektist? Vestlustesse jääb alles, mis on juba saadetud.",
-  "projectCost": "Iga TI, kes vastab, loeb neid faile sinu võtmega. CollabRater ei sea kulupiiri."
+  "projectCost": "Iga TI, kes vastab, loeb neid faile sinu võtmega. CollabRater ei sea kulupiiri.",
+  "projectMany": "{letters} tähte läheb välja {messages} sõnumiga, üksteise järel. Iga vastav TI loeb need kõik sinu võtmega ja iga sõnum läheb arvesse.",
+  "projectLast": "Pane nüüd kõik osad kokku.",
+  "projectPartly": "Peatatud pärast {done}. osa {all}-st.",
+  "projectAll": "Vali kõik näidatud",
+  "projectAsk": "Kirjuta kõigepealt oma küsimus."
 }

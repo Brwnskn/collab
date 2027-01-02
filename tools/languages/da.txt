@@ -768,6 +768,11 @@
 781|Giv det et navn med en endelse, for eksempel answer.md. Et svar med en hemmelig nøgle gemmes ikke.
 782|Fjern denne version fra projektet? Chatsene beholder det, du allerede har sendt.
 783|Hver AI, der svarer, læser filerne med din egen nøgle. CollabRater sætter ingen grænse for forbruget.
+784|{letters} bogstaver sendes i {messages} beskeder, én efter én. Hver AI, der svarer, læser dem alle med din egen nøgle, og hver besked tæller.
+785|Saml nu alle delene.
+786|Stoppet efter {done} af {all} dele.
+787|Vælg alle viste
+788|Skriv dit spørgsmål først.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater
