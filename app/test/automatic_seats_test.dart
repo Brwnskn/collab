@@ -70,6 +70,33 @@ void main() {
     expect(w.current!.seats, isEmpty);
   });
 
+  test('a second tap on New chat keeps the AIs that the user put at the empty table', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true);
+    addTearDown(w.dispose);
+    await w.open();
+    final chat = w.newChat();
+    expect(w.seat('mistral-small'), isTrue);
+    expect(w.newChat(), same(chat));
+    expect(chat.seats.map((s) => s.ai), ['gpt-oss', 'mistral-small']);
+    // Nobody is left, so the next new chat begins as usual.
+    w
+      ..toggleAi(chat, 'gpt-oss')
+      ..toggleAi(chat, 'mistral-small');
+    expect(w.newChat().seats, hasLength(1));
+  });
+
+  test('scheduled work for the whole table leaves no empty chat behind when nobody is seated by itself', () async {
+    final w = Workspace(Vault(null, MemoryStore()), practice: true, practicePause: Duration.zero);
+    addTearDown(w.dispose);
+    await w.open();
+    w.setAutoSeats(0);
+    final before = w.chats.length, job = Scheduled(text: 'Morning news', at: DateTime.now().add(const Duration(days: 1)));
+    w.schedule(job);
+    expect(await w.runDue(only: job), isTrue);
+    expect(job.ok, isFalse);
+    expect(w.chats, hasLength(before));
+  });
+
   test('selected zero survives a local save and reopen', () async {
     final store = MemoryStore(), folder = await Directory.systemTemp.createTemp();
     addTearDown(() => folder.delete(recursive: true));

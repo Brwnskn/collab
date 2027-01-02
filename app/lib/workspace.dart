@@ -696,6 +696,11 @@ class Workspace extends ChangeNotifier {
       _same(mine);
       _keys = opened;
       _password = password;
+      // A new table was empty while the keys were locked.
+      if (current case final c? when c.seats.isEmpty && c.messages.isEmpty && _seatedByApp[c] != null) {
+        c.seats = [for (final a in _seatedByApp[c] = _defaultTeam()) Seat(a)];
+        c.lead = c.seats.firstOrNull?.ai ?? '';
+      }
       notifyListeners();
       return true;
     } catch (_) {
@@ -734,6 +739,9 @@ class Workspace extends ChangeNotifier {
     return candidates.where(_autoEligible).take(autoSeatCount).toList();
   }
 
+  /// Which AIs the app itself put at a new table.
+  final _seatedByApp = Expando<List<String>>();
+
   /// An empty chat that is still there is used again, unless it has to be a [fresh] one.
   Chat newChat({bool temporary = false, String? project, bool notify = true, bool fresh = false}) {
     final team = _defaultTeam();
@@ -741,8 +749,10 @@ class Workspace extends ChangeNotifier {
         c.plan.isEmpty && c.quick.isEmpty && c.team == null && c.title.isEmpty && !c.pinned &&
         c.seats.every((s) => s.job.trim().isEmpty) && c.temporary == temporary &&
         c.project == project).firstOrNull;
-    // Only reuse a genuinely blank chat; do not change saved conversations.
-    if (empty != null) {
+    // Only reuse a genuinely blank chat; do not change saved conversations. AIs that the user put there stay, or a second tap on New chat
+    // would send them away. Only a table that the app filled by itself is filled again, and one that is empty or has an AI that went.
+    if (empty != null && (empty.seats.isEmpty || empty.seats.any((s) => isGone(s.ai)) ||
+        listEquals([for (final s in empty.seats) s.ai], _seatedByApp[empty]))) {
       empty.seats = [for (final a in team) Seat(a)];
       empty.lead = team.firstOrNull ?? '';
     }
@@ -756,6 +766,7 @@ class Workspace extends ChangeNotifier {
           project: project,
         );
     if (empty == null) chats.insert(0, chat);
+    if (empty == null || listEquals([for (final s in chat.seats) s.ai], team)) _seatedByApp[chat] = team;
     current = chat;
     blockedBy = null;
     if (notify) changed();
@@ -1195,6 +1206,11 @@ class Workspace extends ChangeNotifier {
     if (run.ai.isNotEmpty && (!usable(run.ai) || isGone(run.ai))) {
       // The user chose this AI. Another one may cost something else, and nobody said yes to it.
       completed(ok: false, noAi: true);
+      return true;
+    }
+    if (run.ai.isEmpty && _defaultTeam().isEmpty) {
+      // Nobody comes to a new table by himself. So it was not done, and no empty chat is left behind each time.
+      completed(ok: false);
       return true;
     }
     // A chat of its own, so a chat that the user has prepared stays as it is. From here to the question there is no wait.
