@@ -68,7 +68,8 @@ class _SetupPageState extends State<SetupPage> {
   }
 
   List<Message> get _answers => [for (final m in w.current!.messages) if (m.isAi && m.who != 'watchdog') m];
-  bool get _works => _answers.any((m) => m.text.isNotEmpty && m.problem == null);
+  // Only an AI with a key that works ends the setup. The tutor never counts as one.
+  bool get _works => _answers.any((m) => m.who != localTutorId && (!w.needsKeys || w.hasKey(m.who)) && m.text.isNotEmpty && m.problem == null);
 
   Future<void> _try() async {
     final words = _question.text.trim();
@@ -78,7 +79,8 @@ class _SetupPageState extends State<SetupPage> {
     final before = w.settings.rounds;
     w.settings.rounds = w.current!.seats.length > 1 ? 1 : 0;
     w.helpLanguage = languageOf(context);
-    await w.send(words, to: _onlyTutor ? localTutorId : null);
+    w.helpSigns = T.of(context).helpSigns.split(';');
+    await w.send(words, to: _onlyTutor ? localTutorId : null, way: _onlyTutor ? 'help' : '', teach: _onlyTutor);
     w.settings.rounds = before;
     w.changed();
     if (mounted) setState(() => _tried = true);
@@ -128,7 +130,7 @@ class _SetupPageState extends State<SetupPage> {
                         if (_at < 1)
                           FilledButton(
                             key: const Key('setupNext'),
-                            onPressed: w.settings.place.isEmpty || !w.setupReady ? null : () => _go(_at + 1),
+                            onPressed: w.settings.place.isEmpty || !w.canLearnInSetup ? null : () => _go(_at + 1),
                             child: Text(t.next),
                           ),
                         if (_at > 0) OutlinedButton(onPressed: w.busy ? null : () => _go(_at - 1), child: Text(t.back)),
@@ -162,7 +164,7 @@ class _SetupPageState extends State<SetupPage> {
         ),
         LocalTutorTile(w),
         const PassKeysNote(),
-        if (!w.tutorReady) Note(t.setupOne, icon: Icons.key),
+        Note(t.setupOne, icon: Icons.key),
         _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
             {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,
             key: ValueKey('place-${w.settings.place}'), note: t.setupPlaceNote),
@@ -220,7 +222,8 @@ class _SetupPageState extends State<SetupPage> {
     final live = w.live;
     return [
       Text(_onlyTutor ? t.tutorNotice : t.setupTryBody),
-      if (w.current!.seats.isEmpty)
+      if (!w.setupReady) Text(t.needKeyFirst),
+      if (w.current!.seats.isEmpty || _onlyTutor)
         OutlinedButton(onPressed: () => showPicker(context, w, showPaid: true), child: Text(t.chooseAis)),
       TextField(key: const Key('tryQuestion'), controller: _question, minLines: 1, maxLines: 4),
       FilledButton.tonal(
@@ -261,7 +264,7 @@ class _SetupPageState extends State<SetupPage> {
                 },
           icon: _works ? Icons.check_circle_outline : Icons.info_outline,
         ),
-      if (_works && !w.busy)
+      if (_works && !w.busy && (!w.needsKeys || w.hasActiveTableKey))
         FilledButton(key: const Key('setupDone'), onPressed: w.finishSetup, child: Text(t.startUsing)),
     ];
   }

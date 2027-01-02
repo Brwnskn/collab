@@ -158,6 +158,7 @@ Lisäkierrokset tekoälyjen kesken määräävät, kuinka kauan tekoälyt keskus
 ## CollabRater Tutor
 Maksuton laitteessa toimiva tekoälyopastaja CollabRaterin ohjeisiin. Ei API-avainta eikä tekoälyn käyttömaksuja. Valinnainen mallin lataus noin 491 Mt; operaattori voi veloittaa datasta. Vaatii yhteensopivan laitteen. Valitse itse toinen tekoäly yleisiin tehtäviin.
 Löydät sen kohdasta ”Valitse tekoälysi”. Se etsii kysymykseesi sopivan ohjeen aiheen ja näyttää sen sanasta sanaan. Kaikki muu, mitä kysyt, menee muille tekoälyillesi. Voit myös poistaa sen sieltä ja vapauttaa tilaa.
+Yksi ilmainen avain riittää alkuun. Valitse tekoäly, seuraa vaiheita ja kysy sitten ensimmäinen kysymyksesi.
 
 # Omat avaimesi
 ## Mikä avain on

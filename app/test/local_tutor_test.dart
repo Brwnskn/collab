@@ -1,9 +1,11 @@
 import 'dart:async';
 import 'dart:convert';
 
+import 'package:collabrater/ai.dart';
+import 'package:collabrater/local_tutor.dart';
 import 'package:collabrater/help_find.dart';
 import 'package:collabrater/languages.dart';
-import 'package:collabrater/local_tutor.dart';
+import 'package:collabrater/models.dart';
 import 'package:collabrater/store.dart';
 import 'package:collabrater/vault.dart';
 import 'package:collabrater/workspace.dart';
@@ -15,12 +17,18 @@ class _Tutor implements StarterTutor {
   @override
   bool ready = true;
   int calls = 0;
-  String? result = 'Approved Help';
+  bool refuse = false;
+  String? overrideResult;
   Completer<String?>? pending;
   @override
   Future<String?> answer(String question, String language) async {
     calls++;
-    return pending == null ? result : await pending!.future;
+    if (pending != null) return await pending!.future;
+    if (refuse) return null;
+    if (overrideResult != null) return overrideResult;
+    final topics = topicsFor(question, language, most: 5);
+    if (topics.isEmpty) return null;
+    return '${topics.first.title}\n\n${topics.first.text}';
   }
   @override
   void cancel() {}
@@ -49,9 +57,16 @@ void main() {
     await w.open();
     expect(w.current!.seats.single.ai, localTutorId);
     expect(w.hasAnyKey, isFalse);
-    expect(w.setupReady, isTrue);
-    expect(await w.send('How do I use the table?'), isTrue);
-    expect(w.current!.messages.last.text, 'Approved Help');
+    expect(w.setupReady, isFalse);
+    expect(w.canLearnInSetup, isTrue);
+    expect(w.mustSetUp, isTrue);
+    final question = 'How do I use the table?';
+    final topic = topicsFor(question, 'en', most: 5).first;
+    expect(await w.send(question, way: 'help'), isTrue);
+    expect(w.current!.messages.last.text, '${topic.title}\n\n${topic.text}');
+    w.finishSetup();
+    expect(w.settings.setUp, isFalse);
+    expect(w.mustSetUp, isTrue);
     expect(network, 0);
     expect(tutor.calls, 1);
     w.setAutoSeats(0);
@@ -61,7 +76,7 @@ void main() {
   });
 
   test('tutor cannot fail over to an external AI', () async {
-    final tutor = _Tutor()..result = null;
+    final tutor = _Tutor()..refuse = true;
     var network = 0;
     final w = Workspace(Vault(null, MemoryStore()), needsKeys: true,
       starterTutor: tutor, makeClient: () => MockClient((_) async {
@@ -70,7 +85,7 @@ void main() {
       }));
     addTearDown(w.dispose);
     await w.open();
-    expect(await w.send('What is the weather?'), isFalse);
+    expect(await w.send('How do I use the table?', way: 'help'), isFalse);
     expect(w.current!.messages, isEmpty);
     expect(w.blockedBy, 'tutor_no_answer');
     expect(network, 0);
@@ -81,7 +96,7 @@ void main() {
     final w = Workspace(Vault(null, MemoryStore()), needsKeys: true, starterTutor: tutor);
     addTearDown(w.dispose);
     await w.open();
-    final future = w.send('How do I open Help?');
+    final future = w.send('How do I open Help?', way: 'help');
     w.stopAnswers();
     tutor.pending!.complete('Late answer');
     expect(await future, isFalse);
@@ -100,6 +115,71 @@ void main() {
     expect(w.current!.byApp, [localTutorId]);
     w.setAutoSeats(0);
     expect(w.newChat().seats, isEmpty);
+  });
+  test('general requests and search cannot run in a keyless Help-only table', () async {
+    final tutor = _Tutor();
+    var network = 0;
+    final w = Workspace(Vault(null, MemoryStore()), needsKeys: true,
+      starterTutor: tutor, makeClient: () => MockClient((_) async {
+        network++;
+        return http.Response('unexpected', 500);
+      }));
+    addTearDown(w.dispose);
+    await w.open();
+    for (final way in ['', 'research', 'think', 'study', 'picture']) {
+      expect(await w.send('What is the weather?', way: way), isFalse);
+      expect(await w.sendPrivate(localTutorId, 'What is the weather?', way: way), isFalse);
+    }
+    expect(await w.send('Search the web for CollabRater', way: 'research'), isFalse);
+    expect(await w.send('What is the weather?', to: 'chatgpt'), isFalse);
+    expect(await w.sendPrivate('chatgpt', 'What is the weather?'), isFalse);
+    expect(tutor.calls, 0);
+    expect(network, 0);
+    expect(w.current!.messages, isEmpty);
+    expect(w.paid, isFalse);
+  });
+
+  test('the tutor cannot release text outside the approved manual', () async {
+    final tutor = _Tutor()..overrideResult = 'The stock market will rise tomorrow.';
+    final w = Workspace(Vault(null, MemoryStore()), needsKeys: true, starterTutor: tutor);
+    addTearDown(w.dispose);
+    await w.open();
+    expect(await w.send('How do I use the table?', way: 'help'), isFalse);
+    expect(w.blockedBy, 'tutor_no_answer');
+    expect(w.current!.messages, isEmpty);
+  });
+
+  test('exhausted collaboration quota still allows only local Help without changing entitlement', () async {
+    final tutor = _Tutor();
+    final w = Workspace(Vault(null, MemoryStore()), needsKeys: true, starterTutor: tutor);
+    addTearDown(w.dispose);
+    await w.open();
+    w.usage.refresh(DateTime.now());
+    w.usage.messages = Usage.messagesPerDay;
+    w.usage.seconds = Usage.secondsPerWeek;
+    final before = w.usage.toJson();
+    expect(await w.send('How do I use the table?', way: 'help'), isTrue);
+    expect(w.usage.toJson(), before);
+    expect(w.paid, isFalse);
+    expect(w.mustSetUp, isTrue);
+    expect(await w.send('Write me a business plan'), isFalse);
+  });
+
+  test('unsupported hardware is not a free-table entitlement', () async {
+    var network = 0;
+    final w = Workspace(Vault(null, MemoryStore()), needsKeys: true,
+      makeClient: () => MockClient((_) async {
+        network++;
+        return http.Response('unexpected', 500);
+      }));
+    addTearDown(w.dispose);
+    await w.open();
+    w.finishSetup();
+    expect(w.settings.setUp, isFalse);
+    expect(w.mustSetUp, isTrue);
+    expect(await w.send('Search the internet', way: 'research'), isFalse);
+    expect(await w.sendPrivate('chatgpt', 'General question'), isFalse);
+    expect(network, 0);
   });
 
   Future<(Workspace, _Tutor, List<String>)> mixed() async {
@@ -160,13 +240,26 @@ void main() {
   test('when the question leads to the topic about danger, the crisis line shows, in every language', () async {
     for (final code in appLanguages.keys) {
       final danger = dangerTopic(code);
-      expect(danger.title, isNotEmpty, reason: code);
-      final tutor = _Tutor()..result = '${danger.title}\n\n${danger.text}';
+      final tutor = _Tutor()..overrideResult = '${danger.title}\n\n${danger.text}';
       final w = Workspace(Vault(null, MemoryStore()), needsKeys: true, starterTutor: tutor)..helpLanguage = code;
       await w.open();
-      expect(await w.send('x'), isTrue, reason: code);
+      expect(await w.send(danger.title, way: 'help'), isTrue, reason: code);
       expect(w.current!.crisis, isTrue, reason: code);
       w.dispose();
     }
+  });
+
+  test('the setup tries out the key and not the tutor, also with a question about the app', () async {
+    final (w, tutor, sent) = await mixed();
+    expect(await w.send('How does CollabRater work?', teach: false), isTrue);
+    expect(tutor.calls, 0);
+    expect(sent, hasLength(1));
+    expect(w.current!.messages.last.who, 'chatgpt');
+  });
+
+  test('a key with the tutor’s name is refused', () async {
+    final (w, _, _) = await mixed();
+    await expectLater(w.addKey(localTutorId, 'a-key'), throwsA(isA<AiProblem>()));
+    expect(w.hasKey(localTutorId), isFalse);
   });
 }

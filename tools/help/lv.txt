@@ -158,6 +158,7 @@ Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. 
 ## CollabRater Tutor
 Bezmaksas ierīcē darbojošs MI skolotājs CollabRater palīdzībai. Nav API atslēgas vai MI lietošanas maksas. Neobligāta modeļa lejupielāde: aptuveni 491 MB; interneta pakalpojumu sniedzējs var iekasēt maksu par datiem. Vajadzīga saderīga ierīce. Vispārīgiem uzdevumiem izvēlies citu MI.
 To atradīsi sadaļā “Izvēlies savus MI”. Tas meklē palīdzības tēmu, kas atbilst tavam jautājumam, un parāda to vārdu pa vārdam. Viss pārējais, ko jautā, nonāk pie taviem citiem MI. Turpat vari to arī noņemt, lai atbrīvotu vietu.
+Sākumam pietiek ar vienu bezmaksas atslēgu. Izvēlies MI, izpildi soļus un tad uzdod savu pirmo jautājumu.
 
 # Tavas paša atslēgas
 ## Kas ir atslēga

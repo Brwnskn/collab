@@ -158,6 +158,7 @@ Ekstra runder mellem AI’erne bestemmer, hvor længe AI’erne drøfter sagen, 
 ## CollabRater Tutor
 Gratis AI-vejleder på enheden til CollabRaters hjælp. Ingen API-nøgle eller AI-gebyrer. Valgfri modeldownload på ca. 491 MB; din internetudbyder kan opkræve betaling for data. Kræver en kompatibel enhed. Vælg selv en anden AI til almindelige opgaver.
 Du finder den under “Vælg dine AI’er”. Den finder det emne i hjælpen, der passer til dit spørgsmål, og viser det ord for ord. Alt andet, du spørger om, går til dine andre AI’er. Du kan også fjerne den der igen for at frigøre plads.
+Én gratis nøgle er nok til at begynde. Vælg en AI, følg trinnene, og stil så dit første spørgsmål.
 
 # Dine egne nøgler
 ## Hvad en nøgle er

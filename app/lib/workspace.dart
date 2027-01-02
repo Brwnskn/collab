@@ -66,7 +66,12 @@ class Workspace extends ChangeNotifier {
   final bool needsKeys;
   final StarterTutor? starterTutor;
   bool get tutorReady => starterTutor?.ready ?? false;
-  bool get setupReady => tutorReady || hasAnyKey;
+
+  /// Carl, Jan 2, 2027: the tutor teaches CollabRater and nothing else. Its model is no key, no plan and no proof that an AI works,
+  /// on no kind of device. So it can teach during the setup, and the setup still ends with a key that works.
+  bool get setupReady => hasAnyKey;
+  bool get canLearnInSetup => tutorReady || setupReady;
+  bool get hasActiveTableKey => _keys.keys.any(hasKey);
   final DateTime Function() _clock;
   final ClientMaker _makeClient;
   final Duration practicePause;
@@ -500,7 +505,7 @@ class Workspace extends ChangeNotifier {
 
   /// The user cut in while this AI was speaking, and what the user had heard by then. For the next message only.
   ({String ai, String heard})? cutOff;
-  bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;
+  bool get hasAnyKey => hasActiveTableKey || _lockedKeys != null;
   bool get mustSetUp => needsKeys && ready && (!settings.setUp || !setupReady);
   /// Automatic seating is limited to the built-in choices or the region's
   /// free-key providers. A free-key provider may still bill a user's paid key.
@@ -560,11 +565,16 @@ class Workspace extends ChangeNotifier {
   }
 
   void finishSetup() {
+    if (needsKeys && !hasActiveTableKey) {
+      blockedBy = 'needs_key';
+      notifyListeners();
+      return;
+    }
     settings.setUp = true;
     chats.forEach(_fixTeam);
     changed(now: true);
   }
-  bool hasKey(String ai) => _keys.containsKey(ai);
+  bool hasKey(String ai) => ai != localTutorId && (_keys[ai]?.isNotEmpty ?? false);
   bool get keysLocked => _lockedKeys != null && _keys.isEmpty;
   bool get keysHavePassword => _lockedKeys != null;
   bool usable(String ai) => ai == localTutorId ? tutorReady : builtIn.any((a) => a.id == ai) || hasKey(ai);
@@ -580,7 +590,7 @@ class Workspace extends ChangeNotifier {
 
   /// With [trial], the AI also has to answer one tiny question, so an empty account shows now and not at the table.
   Future<void> addKey(String ai, String key, {String? password, bool trial = false}) async {
-    if (keysLocked) throw const AiProblem('bad_key');
+    if (ai == localTutorId || keysLocked) throw const AiProblem('bad_key');
     // Another person may sign in while the company answers. The key is not theirs.
     final mine = _visit;
     void same() {
@@ -724,6 +734,8 @@ class Workspace extends ChangeNotifier {
       return client;
     }
 
+    // Never to a company, not even when a changed backup holds a key with the tutor's name.
+    if (ai == localTutorId) throw const AiProblem('needs_key');
     if (hasKey(ai)) {
       return keyedAi(ai, _keys[ai]!, () => crew == null ? open() : crew.open(_makeClient()));
     }
@@ -1337,7 +1349,8 @@ class Workspace extends ChangeNotifier {
     usage.refresh(now);
     var last = _lastActive;
     if (_started case final key? when last == null || key.isAfter(last)) last = key;
-    if (!paid && last != null && (busy || teamGoing || (gettingKey == 0 && now.difference(last) < const Duration(minutes: 10)))) {
+    // Learning the app on the device takes nothing from the free hours.
+    if (!paid && last != null && (teamGoing || thinking != localTutorId) && (busy || teamGoing || (gettingKey == 0 && now.difference(last) < const Duration(minutes: 10)))) {
       usage.seconds += seconds;
       _sinceBeat += seconds;
       if (relay != null && _sinceBeat >= 60) {
@@ -1687,10 +1700,22 @@ class Workspace extends ChangeNotifier {
     return true;
   }
 
+  bool _notForTutor() {
+    blockedBy = 'tutor_no_answer';
+    notifyListeners();
+    return false;
+  }
+
   /// The starter tutor is a Help-only participant, not a cloud AI. Only
   /// reviewed Help can be returned, and there is never a paid fallback.
-  Future<bool> _teachLocally(Chat c, String words, {List<Message>? into}) async {
+  Future<bool> _teachLocally(Chat c, String words, {required String way, List<Message>? into}) async {
     if (!ready || !mayRun || _closed || busy || !tutorReady || words.isEmpty) return false;
+    final language = helpLanguage;
+    // Only a question about the app. And whatever the model or its adapter says, nothing but a whole topic of our own Help comes out.
+    final ours = way != 'help' && !asksAboutApp(words, language, helpSigns)
+        ? const <String>{}
+        : {for (final t in topicsFor(words, language, most: 5)) '${t.title}\n\n${t.text}'};
+    if (ours.isEmpty) return _notForTutor();
     final mine = visit;
     _busy = true;
     _stopped = false;
@@ -1698,14 +1723,14 @@ class Workspace extends ChangeNotifier {
     thinking = localTutorId;
     notifyListeners();
     try {
-      final answer = await starterTutor!.answer(words, helpLanguage);
+      final answer = await starterTutor!.answer(words, language);
       if (_gone || visit != mine || !ready || _stopped || !mayRun || !identical(current, c)) return false;
-      if (answer == null || answer.isEmpty) {
+      if (answer == null || !ours.contains(answer)) {
         blockedBy = 'tutor_no_answer';
         return false;
       }
       // There is no AI here that could tell that somebody is in danger. When the question leads to that topic of the Help, the crisis line shows.
-      if (answer.startsWith('${dangerTopic(helpLanguage).title}\n')) c.crisis = true;
+      if (answer.startsWith('${dangerTopic(language).title}\n')) c.crisis = true;
       final said = into ?? c.messages;
       said.add(Message(who: 'user', name: '', text: words));
       final message = Message(who: localTutorId, name: localTutorName, text: answer);
@@ -1715,7 +1740,7 @@ class Workspace extends ChangeNotifier {
       return true;
     } finally {
       if (!_gone && visit == mine) {
-        _done();
+        _done(active: false);
       } else if (!_gone && thinking == localTutorId) {
         _busy = false;
         thinking = null;
@@ -1726,7 +1751,8 @@ class Workspace extends ChangeNotifier {
 
   /// Sends the user's message. [to] is one AI, or null for the whole group.
   /// [way] is a tool from the plus button for this one message: research, think, study, or picture.
-  Future<bool> send(String text, {String? to, List<Attachment> files = const [], String way = ''}) async {
+  /// With [teach] off, the tutor leaves even a question about the app to the others: the setup tries out their keys.
+  Future<bool> send(String text, {String? to, List<Attachment> files = const [], String way = '', bool teach = true}) async {
     final c = current;
     final words = text.trim();
     if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: to) || !projectSourcesAllowed(c, files)) return false;
@@ -1750,13 +1776,14 @@ class Workspace extends ChangeNotifier {
     // A question about the app is the tutor's, and costs nothing. Everything else goes to the other AIs as if the tutor were not there:
     // files, tools, the parts of a large project, and an answer that a team of bots waits for.
     final plain = files.isEmpty && const {'', 'help'}.contains(way) && _reviewing.isEmpty && !(c.team?.asking ?? false);
-    if (to == localTutorId || (to == null && tutorSeated && (others.isEmpty || (plain && (way == 'help' || asksAboutApp(words, helpLanguage, helpSigns)))))) {
-      if (!plain) {
-        blockedBy = 'tutor_no_answer';
-        notifyListeners();
-        return false;
-      }
-      return _teachLocally(c, words);
+    if (to == localTutorId || (to == null && tutorSeated && (others.isEmpty || (teach && plain && (way == 'help' || asksAboutApp(words, helpLanguage, helpSigns)))))) {
+      return plain ? _teachLocally(c, words, way: way) : _notForTutor();
+    }
+    // Whoever is asked needs a key of the user's own, before anything else starts: a search, a picture or a file as well.
+    if ((needsKeys || starterTutor != null) && (!others.every((s) => hasKey(s.ai)) || (to != null && !hasKey(to)))) {
+      blockedBy = 'needs_key';
+      notifyListeners();
+      return false;
     }
     final artist = way == 'picture' ? drawer(to) : null;
     if (way == 'picture' && artist == null) {
@@ -1764,7 +1791,7 @@ class Workspace extends ChangeNotifier {
       notifyListeners();
       return false;
     }
-    if ((needsKeys || (!practice && files.any((f) => f.projectSource))) && !others.every((s) => hasKey(s.ai))) {
+    if (!practice && files.any((f) => f.projectSource) && !others.every((s) => hasKey(s.ai))) {
       blockedBy = 'needs_key';
       notifyListeners();
       return false;
@@ -1883,14 +1910,10 @@ class Workspace extends ChangeNotifier {
     if (c == null || busy || (words.isEmpty && files.isEmpty) || projectPromptSize(files) > projectRoom(c, only: ai) || !projectSourcesAllowed(c, files)) return false;
     blockedBy = null;
     if (ai == localTutorId) {
-      if (files.isNotEmpty || !const {'', 'help'}.contains(way)) {
-        blockedBy = 'tutor_no_answer';
-        notifyListeners();
-        return false;
-      }
-      return _teachLocally(c, words, into: c.privates.putIfAbsent(ai, () => []));
+      if (files.isNotEmpty || !const {'', 'help'}.contains(way)) return _notForTutor();
+      return _teachLocally(c, words, way: way, into: c.privates.putIfAbsent(ai, () => []));
     }
-    if (!usable(ai) || (!practice && files.any((f) => f.projectSource) && !hasKey(ai))) {
+    if (!usable(ai) || ((needsKeys || starterTutor != null || (!practice && files.any((f) => f.projectSource))) && !hasKey(ai))) {
       blockedBy = 'needs_key';
       notifyListeners();
       return false;
@@ -1958,7 +1981,7 @@ class Workspace extends ChangeNotifier {
     onFinished?.call(message);
   }
 
-  void _done() {
+  void _done({bool active = true}) {
     _busy = false;
     _ahead = null;
     _open.clear();
@@ -1967,7 +1990,7 @@ class Workspace extends ChangeNotifier {
     alone = null;
     thinking = null;
     live = null;
-    _active();
+    if (active) _active();
     changed(now: true);
   }
 

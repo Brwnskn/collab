@@ -158,6 +158,7 @@ Yapay zekâlar arası ek turlar, yanıtı almadan önce yapay zekâların ne kad
 ## CollabRater Tutor
 CollabRater yardımı için cihazda ücretsiz yapay zekâ öğretmeni. API anahtarı veya yapay zekâ kullanım ücreti yoktur. İsteğe bağlı model indirme yaklaşık 491 MB; internet sağlayıcın veri ücreti alabilir. Uyumlu cihaz gerekir. Genel işler için başka bir yapay zekâyı kendin seç.
 Onu “Yapay zekâlarını seç” altında bulursun. Sorunla eşleşen yardım konusunu bulur ve kelimesi kelimesine gösterir. Sorduğun diğer her şey öteki yapay zekâlarına gider. Yer açmak için onu oradan kaldırabilirsin.
+Başlamak için bir ücretsiz anahtar yeter. Bir yapay zekâ seç, adımları izle, sonra ilk sorunu sor.
 
 # Kendi anahtarların
 ## Anahtar nedir

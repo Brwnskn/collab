@@ -158,6 +158,7 @@ Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovo
 ## CollabRater Tutor
 Brezplačni UI učitelj na napravi za pomoč CollabRater. Brez ključa API ali stroškov uporabe UI. Izbirni prenos modela: približno 491 MB; ponudnik interneta lahko zaračuna podatke. Potrebna je združljiva naprava. Za splošna opravila izberi drugo UI.
 Najdeš ga pod »Izberi svoje UI«. Poišče temo pomoči, ki ustreza tvojemu vprašanju, in jo pokaže od besede do besede. Vse drugo, kar vprašaš, gre tvojim drugim UI. Tam ga lahko tudi odstraniš in sprostiš prostor.
+Za začetek zadostuje en brezplačen ključ. Izberi UI, sledi korakom in nato postavi svoje prvo vprašanje.
 
 # Tvoji lastni ključi
 ## Kaj je ključ

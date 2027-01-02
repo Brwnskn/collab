@@ -158,6 +158,7 @@ Extra rundor mellan AI:erna bestämmer hur länge AI:erna diskuterar innan du f�
 ## CollabRater Tutor
 Gratis AI-handledare på enheten för CollabRaters hjälp. Ingen API-nyckel eller avgift för AI-användning. Valfri modellhämtning: cirka 491 MB; internetleverantören kan ta betalt för data. Kräver en kompatibel enhet. Välj själv en annan AI för allmänna uppgifter.
 Du hittar den under ”Välj dina AI:er”. Den letar upp det hjälpämne som passar din fråga och visar det ord för ord. Allt annat du frågar går till dina andra AI:er. Där kan du också ta bort den för att frigöra plats.
+En gratis nyckel räcker för att börja. Välj en AI, följ stegen och ställ sedan din första fråga.
 
 # Dina egna nycklar
 ## Vad en nyckel är

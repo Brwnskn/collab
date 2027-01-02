@@ -158,6 +158,7 @@ A további körök az MI-k között határozzák meg, mennyi ideig vitatják meg
 ## CollabRater Tutor
 Ingyenes, készüléken futó MI-oktató a CollabRater súgójához. Nincs API-kulcs vagy MI-használati díj. A modell letöltése választható, kb. 491 MB; az internetszolgáltató adatdíjat számíthat fel. Kompatibilis készülék szükséges. Általános feladatokhoz válassz másik MI-t.
 Itt találod: „Válaszd ki az MI-idet”. Megkeresi a kérdésedhez illő súgótémát, és szóról szóra megmutatja. Minden más kérdésed a többi MI-hez kerül. Ugyanott el is távolíthatod, hogy helyet szabadíts fel.
+Egy ingyenes kulcs elég a kezdéshez. Válassz egy MI-t, kövesd a lépéseket, majd tedd fel az első kérdésed.
 
 # A saját kulcsaid
 ## Mi az a kulcs

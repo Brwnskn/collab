@@ -158,6 +158,7 @@ Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakym�
 ## CollabRater Tutor
 Nemokamas įrenginyje veikiantis DI mokytojas, skirtas „CollabRater“ pagalbai. Nereikia API rakto ar DI naudojimo mokesčio. Pasirenkamas modelio atsisiuntimas: apie 491 MB; interneto tiekėjas gali apmokestinti duomenis. Reikia suderinamo įrenginio. Bendroms užduotims pasirink kitą DI.
 Jį rasi skiltyje „Pasirink savo DI“. Jis ieško pagalbos temos, kuri tinka tavo klausimui, ir parodo ją žodis žodin. Visi kiti tavo klausimai keliauja kitiems DI. Ten pat gali jį pašalinti ir atlaisvinti vietos.
+Pradžiai užtenka vieno nemokamo rakto. Pasirink DI, atlik veiksmus ir užduok pirmąjį klausimą.
 
 # Tavo paties raktai
 ## Kas yra raktas

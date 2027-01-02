@@ -157,6 +157,7 @@ Unter einer Antwort kannst du bei dieser KI nachfragen oder auf „Diese Antwort
 ## CollabRater Tutor
 Kostenloser KI-Helfer auf deinem Gerät für die CollabRater-Hilfe. Kein API-Schlüssel und keine KI-Nutzungsgebühren. Optionaler Modelldownload: etwa 491 MB; dein Internetanbieter kann Datengebühren berechnen. Ein kompatibles Gerät ist nötig. Wähle für allgemeine KI-Aufgaben selbst eine andere KI.
 Du findest ihn unter „Wähle deine KIs“. Er sucht das Hilfethema, das zu deiner Frage passt, und zeigt es Wort für Wort. Alles andere, was du fragst, geht an deine anderen KIs. Dort kannst du ihn auch wieder entfernen, damit der Platz frei wird.
+Ein kostenloser Schlüssel reicht für den Anfang. Wähle eine KI, folge den Schritten und stelle dann deine erste Frage.
 
 # Deine eigenen Schlüssel
 ## Was ein Schlüssel ist
