@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 import 'package:flutter/material.dart';
 import 'languages.dart';
 import 'ui.dart';
@@ -65,6 +66,37 @@ ProjectVoiceAction? parseProjectVoice(String text, String language, {Map<String,
   return null;
 }
 
+/// How many of 100 letters are the same.
+int _alike(String a, String b) {
+  final from = a.replaceAll(' ', '').runes.toList(), to = b.replaceAll(' ', '').runes.toList();
+  if (from.isEmpty) return 0;
+  var row = [for (var i = 0; i <= to.length; i++) i];
+  for (var i = 1; i <= from.length; i++) {
+    final next = [i];
+    for (var j = 1; j <= to.length; j++) {
+      next.add([row[j] + 1, next[j - 1] + 1, row[j - 1] + (from[i - 1] == to[j - 1] ? 0 : 1)].reduce(min));
+    }
+    row = next;
+  }
+  return max(0, (100 * (1 - row.last / from.length)).round());
+}
+
+/// What the microphone heard, or the command that was clearly meant. The Bengali ear often gets a letter or two wrong, and then a command
+/// that has to match exactly is never found. This is for Bengali only: in other languages "don't" can be one small part of a word.
+/// It only fills in the words. The user still sees the command and taps it, and sending and removing still ask.
+String meantCommand(String heard, String language) {
+  if (language != 'bn') return heard;
+  final said = _normalized(heard), count = said.split(' ').length;
+  // "Don't" comes last in Bengali, as a word of its own or at the end of one.
+  if (said.endsWith('না') || said.endsWith('নি')) return heard;
+  final found = [
+    for (final p in projectVoiceWords(language).phrases)
+      if (_normalized(p).split(' ').length == count) (_alike(_normalized(p), said), p),
+  ]..sort((a, b) => b.$1.compareTo(a.$1));
+  if (found.isEmpty || found.first.$1 < 75 || (found.length > 1 && found.first.$1 - found[1].$1 < 15)) return heard;
+  return found.first.$2;
+}
+
 Future<ProjectVoiceAction?> showProjectVoiceDialog(BuildContext context, {
   Future<String?> Function()? listen, required Future<void> Function() stop,
 }) => showDialog<ProjectVoiceAction>(
@@ -106,7 +138,7 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
     setState(() {
       _listening = false;
       _failed = words == null || words.trim().isEmpty;
-      if (!_failed) _text.text = words!;
+      if (!_failed) _text.text = meantCommand(words!, languageOf(context));
     });
   }
 
