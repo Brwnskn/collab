@@ -733,5 +733,20 @@
   "alsoElsewhere": "Odabrano: {n}. Neki se koriste i u drugim razgovorima ili projektima. „Samo ovdje” njih ne dira. „Sve kopije” briše ih svugdje i zauvijek.",
   "onlyHere": "Samo ovdje",
   "everyCopy": "Sve kopije",
-  "restoreNotSaved": "Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju."
+  "restoreNotSaved": "Vratilo se, ali se nije moglo spremiti na ovom uređaju. Oslobodi prostor pa ponovno vrati sigurnosnu kopiju.",
+  "teachMe": "Objasni mi stol",
+  "teachAgain": "Poslušaj ponovno",
+  "teachAsk": "Pitaj o CollabRateru",
+  "helpSigns": "ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI",
+  "renewsOn": "Obnavlja se {date}.",
+  "endsOn": "Završava {date}.",
+  "paidWith": "Plaćeno putem: {store}",
+  "managePlan": "Otkaži, promijeni karticu ili pogledaj račune",
+  "payProblem": "Zadnje plaćanje nije prošlo. Provjeri karticu ili je promijeni da se tvoj plaćeni paket nastavi.",
+  "billHistory": "Povijest plaćanja",
+  "billNone": "Još nema plaćanja.",
+  "billNotPaid": "Nije plaćeno",
+  "billNote": "Porez, povrati novca i računi nalaze se na stranici same trgovine.",
+  "billStore": "Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.",
+  "payOpen": "Na drugom uređaju ili u drugoj trgovini već je otvoreno plaćanje. Dovrši ga ondje ili pokušaj ponovno za sat vremena."
 }

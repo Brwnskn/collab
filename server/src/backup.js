@@ -5,7 +5,7 @@ import { sha256 } from './crypto.js';
 const KEEP_SECONDS = 14 * 86_400;
 const ROWS = 1000;
 export const backedUp = {
-  accounts: 'id', agreements: 'rowid', subscriptions: 'rowid', reports: 'id', alerts: 'id', owner_log: 'id',
+  accounts: 'id', agreements: 'rowid', subscriptions: 'rowid', payments: 'rowid', reports: 'id', alerts: 'id', owner_log: 'id',
 };
 const bytes = (hex) => Uint8Array.from(hex.match(/../g), (b) => parseInt(b, 16));
 const keyFrom = (hex) => crypto.subtle.importKey('raw', bytes(hex), 'AES-GCM', false, ['encrypt', 'decrypt']);
@@ -69,7 +69,7 @@ export async function readBackup({ box, secret, day }) {
   for (const { id } of tables.accounts ?? []) if (await box.get(`gone/${await sha256(id)}`)) gone.add(id);
   // Someone may have come back after this backup, so everyone gets a new email before an unused account goes.
   tables.accounts = (tables.accounts ?? []).filter((r) => !gone.has(r.id)).map((r) => ({ ...r, warned_at: null }));
-  for (const table of ['agreements', 'subscriptions', 'reports', 'alerts']) {
+  for (const table of ['agreements', 'subscriptions', 'payments', 'reports', 'alerts']) {
     tables[table] = (tables[table] ?? []).filter((r) => !gone.has(r.account_id));
   }
   return tables;

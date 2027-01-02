@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} valda. Några används också i andra chattar eller projekt. ”Bara här” rör inte dem. ”Alla kopior” tar bort dem överallt, för alltid.",
   "onlyHere": "Bara här",
   "everyCopy": "Alla kopior",
-  "restoreNotSaved": "Det är tillbaka, men kunde inte sparas på den här enheten. Gör plats och återställ sedan säkerhetskopian igen."
+  "restoreNotSaved": "Det är tillbaka, men kunde inte sparas på den här enheten. Gör plats och återställ sedan säkerhetskopian igen.",
+  "teachMe": "Förklara bordet för mig",
+  "teachAgain": "Hör det igen",
+  "teachAsk": "Fråga om CollabRater",
+  "helpSigns": "den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er",
+  "renewsOn": "Förnyas den {date}.",
+  "endsOn": "Slutar den {date}.",
+  "paidWith": "Betalt via: {store}",
+  "managePlan": "Säg upp, byt kort eller se kvitton",
+  "payProblem": "Din senaste betalning gick inte igenom. Kontrollera ditt kort eller byt det, så att betalabonnemanget kan fortsätta.",
+  "billHistory": "Betalningshistorik",
+  "billNone": "Inga betalningar än.",
+  "billNotPaid": "Inte betald",
+  "billNote": "Skatt, återbetalningar och kvitton finns på butikens egen sida.",
+  "billStore": "Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.",
+  "payOpen": "En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme."
 }

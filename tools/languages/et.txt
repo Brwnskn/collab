@@ -582,6 +582,17 @@
 595|Õiguse ja meditsiini puhul on vastus ainult lähtepunkt. Küsi juristilt või arstilt.
 596|Nendel TI-del on sarnased värvid. Vali ühele neist teine värv, et saaksid neil vahet teha.
 597|See värv kehtib ainult praegu. Kui sellest vestlusest lahkud, saab TI oma värvi tagasi.
+598|Kontrollis {name}
+599|Kopeeri kogu vestlus
+600|Tekst ja allikad on kopeeritud. Nüüd saad need kleepida.
+601|See vestlus on kopeerimiseks liiga pikk. Salvesta see hoopis Wordi või PDF-ina.
+602|Kõik ühes failis: tekst, allikad, pildid ja failid
+603|Ainult tekst ja allikad, mujale kleepimiseks
+604|Kõigega fail võtab selles seadmes umbes {size} ruumi.
+605|Raamatukogu
+606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
+607|Ainult pildid ja joonised, failidena
+608|Pilt on kopeeritud. Nüüd saad selle kleepida.
 609|Me austame sinu privaatsust, seepärast ei hoia me sinu vestlusi ega varukoopiaid. Kui kaotad selle seadme ja sul ei ole oma varukoopiat, on vestlused kadunud.
 610|Sa ei ole täna varukoopiat teinud. Kas teed selle nüüd? Iga varukoopia on uus fail, seega kustuta vanad, kui vajad ruumi.
 611|Automaatne varukoopia pärast iga vestlust
@@ -644,25 +655,6 @@
 668|Küsi uuesti: {ai}
 669|Võta see vastus vastu
 670|Võtsid selle vastuse vastu
-1001|Sinu CollabRateri kood
-1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
-1003|CollabRaterisse sisselogimine
-1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
-1005|Sinu CollabRateri konto on valmis
-1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
-1007|Sinu CollabRateri konto kustutatakse peagi
-1008|Sa ei ole CollabRaterit üle 5 kuu kasutanud. Kontod, mida ei kasutata 6 kuud, kustutatakse.\n\nKustutamise päev: {date}\n\nKui soovid konto alles jätta, ava CollabRater ja logi enne seda päeva sisse. Kui sa seda enam ei soovi, ei pea sa midagi tegema.\n\nSinu seadmes olevaid vestlusi ei kustutata.
-598|Kontrollis {name}
-599|Kopeeri kogu vestlus
-600|Tekst ja allikad on kopeeritud. Nüüd saad need kleepida.
-601|See vestlus on kopeerimiseks liiga pikk. Salvesta see hoopis Wordi või PDF-ina.
-602|Kõik ühes failis: tekst, allikad, pildid ja failid
-603|Ainult tekst ja allikad, mujale kleepimiseks
-604|Kõigega fail võtab selles seadmes umbes {size} ruumi.
-605|Raamatukogu
-606|Pilte veel ei ole. Siia ilmuvad sinu lisatud pildid ja TI-de tehtud pildid.
-607|Ainult pildid ja joonised, failidena
-608|Pilt on kopeeritud. Nüüd saad selle kleepida.
 671|Lähis-Ida
 672|Ajastatud tööd
 673|Mida peavad TI-d tegema?
@@ -750,3 +742,26 @@
 755|Ainult siit
 756|Kõik koopiad
 757|See on tagasi, kuid seda ei saanud sellesse seadmesse salvestada. Tee ruumi ja taasta varukoopia siis uuesti.
+758|Õpeta mulle lauda
+759|Kuula uuesti
+760|Küsi CollabRateri kohta
+761|see rakendus;selles rakenduses;rakendus;nupp;ekraan;menüü;ümarlaud;laud;laua;mikrofon;võti;võtme;ühine plaan;valvur;TI;TI-d
+762|Pikeneb {date}.
+763|Lõpeb {date}.
+764|Makstud: {store}
+765|Tühista, vaheta kaarti või vaata kviitungeid
+766|Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.
+767|Maksete ajalugu
+768|Makseid veel ei ole.
+769|Maksmata
+770|Maksud, tagasimaksed ja kviitungid on poe enda lehel.
+771|Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega.
+772|Teises seadmes või teises poes on makse juba pooleli. Lõpeta see seal või proovi tunni aja pärast uuesti.
+1001|Sinu CollabRateri kood
+1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
+1003|CollabRaterisse sisselogimine
+1004|Keegi proovis selle e-posti aadressiga CollabRaterisse sisse logida, aga sellel pole veel kontot.\n\nKui see olid sina, ava rakendus ja vali Loo konto. Kui mitte, jäta see kiri tähelepanuta.
+1005|Sinu CollabRateri konto on valmis
+1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
+1007|Sinu CollabRateri konto kustutatakse peagi
+1008|Sa ei ole CollabRaterit üle 5 kuu kasutanud. Kontod, mida ei kasutata 6 kuud, kustutatakse.\n\nKustutamise päev: {date}\n\nKui soovid konto alles jätta, ava CollabRater ja logi enne seda päeva sisse. Kui sa seda enam ei soovi, ei pea sa midagi tegema.\n\nSinu seadmes olevaid vestlusi ei kustutata.

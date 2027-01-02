@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Turns the result of an app check into records/test_runs/app.json: the result of every single test, tied to the exact code that was tested.
-Use: record_app_run.py RESULT_FILE FOLDER_WITH_THAT_CODE REVISION RUN DATE
+Use: record_app_run.py RESULT_FILES FOLDER_WITH_THAT_CODE REVISION RUN DATE
+RESULT_FILES are the results of one run on the same code, with commas between them: Linux, Mac, and the real voice.
+A log of one test file alone does not name that file. Write it in front then: app/test/voice_test.dart=LOG
 RESULT_FILE is what `flutter test --file-reporter json:FILE` writes (the app check keeps it since Dec 31, 2026), or the log of `--reporter expanded`.
 A test only gets a result that the file proves for that one test. Everything else is "unclear", and that is no proof."""
 import json, pathlib, re, sys
@@ -94,13 +96,27 @@ def read_log(text):
     return results, total
 
 
-def read(text):
+def read(text, alone=''):
+    if alone:
+        text = re.sub(r'(?m)^(.*?\d\d:\d\d \+\d+(?: ~\d+)?(?: -\d+)?: )(?!loading |All tests passed|Some tests failed|\(|\S*/?app/test/)', lambda m: f'{m[1]}{alone}: ', text)
     return read_json(text) if text.lstrip().startswith('{') else read_log(text)
 
 
+def together(parts):
+    """Several results of the same code. A test that failed anywhere has failed. One that passed somewhere has passed, when it was only skipped
+    or had no name in the others: the log on Linux does not name every test, and some need a part that only one computer has."""
+    order = ('unclear', 'skipped', 'passed', 'failed')
+    results = {}
+    for part in parts:
+        for name, state in part.items():
+            results[name] = max(state, results.get(name, 'unclear'), key=order.index)
+    return results
+
+
 if __name__ == '__main__':
-    log, code, revision, run, date = sys.argv[1:]
-    results, total = read(pathlib.Path(log).read_text(errors='replace'))
+    logs, code, revision, run, date = sys.argv[1:]
+    results = together(read(pathlib.Path(log.split('=')[-1]).read_text(errors='replace'), log.rpartition('=')[0])[0] for log in logs.split(','))
+    total = {k: list(results.values()).count(k) for k in ('passed', 'skipped', 'failed', 'unclear')}
     out = pathlib.Path(__file__).resolve().parent.parent / 'records/test_runs/app.json'
-    out.write_text(json.dumps({'revision': revision, 'run': run, 'date': date, 'machine': 'GitHub, Linux', 'fingerprint': fingerprint(pathlib.Path(code), APP), 'total': total, 'results': results}, indent=1, ensure_ascii=False) + '\n')
+    out.write_text(json.dumps({'revision': revision, 'run': run, 'date': date, 'machine': 'GitHub, Linux and Mac', 'fingerprint': fingerprint(pathlib.Path(code), APP), 'total': total, 'results': results}, indent=1, ensure_ascii=False) + '\n')
     print(total, 'with a name:', {k: list(results.values()).count(k) for k in WORST})

@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} selezionati. Alcuni sono usati anche in altre chat o progetti. «Solo qui» non tocca quelli. «Tutte le copie» li elimina ovunque, per sempre.",
   "onlyHere": "Solo qui",
   "everyCopy": "Tutte le copie",
-  "restoreNotSaved": "È tornato, ma non è stato possibile salvarlo su questo dispositivo. Fai spazio e poi ripristina di nuovo il backup."
+  "restoreNotSaved": "È tornato, ma non è stato possibile salvarlo su questo dispositivo. Fai spazio e poi ripristina di nuovo il backup.",
+  "teachMe": "Spiegami la tavola",
+  "teachAgain": "Riascolta",
+  "teachAsk": "Chiedi di CollabRater",
+  "helpSigns": "questa app;l’app;l'app;pulsante;schermo;menu;tavola rotonda;la tavola;microfono;chiave;piano comune;guardiano;IA",
+  "renewsOn": "Si rinnova il {date}.",
+  "endsOn": "Termina il {date}.",
+  "paidWith": "Pagato tramite: {store}",
+  "managePlan": "Disdici, cambia carta o vedi le ricevute",
+  "payProblem": "Il tuo ultimo pagamento non è andato a buon fine. Controlla la carta o cambiala, così il tuo piano a pagamento continua.",
+  "billHistory": "Cronologia dei pagamenti",
+  "billNone": "Ancora nessun pagamento.",
+  "billNotPaid": "Non pagato",
+  "billNote": "Tasse, rimborsi e ricevute sono sulla pagina dello store.",
+  "billStore": "Se paghi tramite uno store di app, l’addebito lo fa lo store, non CollabRater. Le contestazioni sugli addebiti sono gestite dallo store e CollabRater non ha alcun controllo su di esse. Contatta lo store.",
+  "payOpen": "C’è già un pagamento aperto su un altro dispositivo o in un altro store. Completalo lì, oppure riprova tra un’ora."
 }

@@ -733,5 +733,20 @@
   "alsoElsewhere": "Wybrano: {n}. Niektóre są używane też w innych czatach lub projektach. „Tylko tutaj” ich nie rusza. „Każda kopia” usuwa je wszędzie i na zawsze.",
   "onlyHere": "Tylko tutaj",
   "everyCopy": "Każda kopia",
-  "restoreNotSaved": "Wróciło, ale nie udało się tego zapisać na tym urządzeniu. Zrób miejsce, a potem przywróć kopię zapasową jeszcze raz."
+  "restoreNotSaved": "Wróciło, ale nie udało się tego zapisać na tym urządzeniu. Zrób miejsce, a potem przywróć kopię zapasową jeszcze raz.",
+  "teachMe": "Objaśnij mi stół",
+  "teachAgain": "Posłuchaj jeszcze raz",
+  "teachAsk": "Zapytaj o CollabRater",
+  "helpSigns": "ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI",
+  "renewsOn": "Odnawia się {date}.",
+  "endsOn": "Kończy się {date}.",
+  "paidWith": "Zapłacono przez: {store}",
+  "managePlan": "Anuluj, zmień kartę lub zobacz rachunki",
+  "payProblem": "Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej.",
+  "billHistory": "Historia płatności",
+  "billNone": "Nie ma jeszcze płatności.",
+  "billNotPaid": "Nie zapłacono",
+  "billNote": "Podatek, zwroty i rachunki są na stronie samego sklepu.",
+  "billStore": "Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.",
+  "payOpen": "Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę."
 }

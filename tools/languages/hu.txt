@@ -582,6 +582,17 @@
 595|Jogi vagy orvosi kérdésben a válasz csak kiindulópont. Kérdezz meg egy ügyvédet vagy orvost.
 596|Ezeknek az MI-knek hasonló a színük. Válassz másik színt az egyiknek, hogy meg tudd különböztetni őket.
 597|Ez a szín csak most érvényes. Ha kilépsz ebből a csevegésből, az MI visszakapja a saját színét.
+598|Ellenőrizte: {name}
+599|Teljes csevegés másolása
+600|A szöveg és a források másolva. Most már beillesztheted.
+601|Ez a csevegés túl hosszú a másoláshoz. Mentsd inkább Wordként vagy PDF-ként.
+602|Minden egy fájlban: szöveg, források, képek és fájlok
+603|Csak a szöveg és a források, máshová beillesztéshez
+604|A mindent tartalmazó fájl körülbelül {size} helyet foglal ezen az eszközön.
+605|Könyvtár
+606|Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.
+607|Csak a képek és az ábrák, fájlként
+608|A kép másolva. Most már beillesztheted.
 609|Tiszteletben tartjuk a magánszférádat, ezért sem a csevegéseidet, sem a biztonsági mentéseidet nem tároljuk. Ha elveszíted ezt az eszközt, és nincs saját mentésed, a csevegéseid elvesznek.
 610|Ma még nem készítettél biztonsági mentést. Elkészíted most? Minden mentés új fájl, ezért töröld a régieket, ha helyre van szükséged.
 611|Automatikus biztonsági mentés minden beszélgetés után
@@ -644,25 +655,6 @@
 668|Kérdezd újra: {ai}
 669|Válasz elfogadása
 670|Elfogadtad ezt a választ
-1001|A CollabRater-kódod
-1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
-1003|Bejelentkezés a CollabRaterbe
-1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
-1005|A CollabRater-fiókod készen áll
-1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
-1007|A CollabRater-fiókodat hamarosan töröljük
-1008|Több mint 5 hónapja nem használtad a CollabRatert. A 6 hónapig nem használt fiókokat töröljük.\n\nTörlés dátuma: {date}\n\nHa meg szeretnéd tartani a fiókodat, nyisd meg a CollabRatert, és jelentkezz be e nap előtt. Ha már nincs rá szükséged, nem kell semmit tenned.\n\nAz eszközödön lévő csevegéseket nem töröljük.
-598|Ellenőrizte: {name}
-599|Teljes csevegés másolása
-600|A szöveg és a források másolva. Most már beillesztheted.
-601|Ez a csevegés túl hosszú a másoláshoz. Mentsd inkább Wordként vagy PDF-ként.
-602|Minden egy fájlban: szöveg, források, képek és fájlok
-603|Csak a szöveg és a források, máshová beillesztéshez
-604|A mindent tartalmazó fájl körülbelül {size} helyet foglal ezen az eszközön.
-605|Könyvtár
-606|Még nincsenek képek. Itt jelennek meg az általad hozzáadott képek és az MI-k által készített képek.
-607|Csak a képek és az ábrák, fájlként
-608|A kép másolva. Most már beillesztheted.
 671|Közel-Kelet
 672|Ütemezett feladatok
 673|Mit csináljanak az MI-k?
@@ -750,3 +742,26 @@
 755|Csak itt
 756|Minden példány
 757|Visszajött, de ezen az eszközön nem sikerült menteni. Csinálj helyet, majd állítsd vissza újra a biztonsági mentést.
+758|Magyarázd el az asztalt
+759|Hallgasd meg újra
+760|Kérdezz a CollabRaterről
+761|ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI
+762|Megújul ekkor: {date}.
+763|Véget ér ekkor: {date}.
+764|Fizetés helye: {store}
+765|Lemondás, kártyacsere vagy nyugták
+766|A legutóbbi fizetésed nem sikerült. Ellenőrizd vagy cseréld le a kártyádat, hogy a fizetős csomagod folytatódhasson.
+767|Fizetési előzmények
+768|Még nincs fizetés.
+769|Nincs kifizetve
+770|Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
+771|Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
+772|Egy másik eszközön vagy egy másik boltban már folyamatban van egy fizetés. Fejezd be ott, vagy próbáld újra egy óra múlva.
+1001|A CollabRater-kódod
+1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
+1003|Bejelentkezés a CollabRaterbe
+1004|Valaki megpróbált bejelentkezni a CollabRaterbe ezzel az e-mail-címmel, de még nincs hozzá fiók.\n\nHa te voltál, nyisd meg az alkalmazást, és válaszd a Fiók létrehozása lehetőséget. Ha nem, hagyd figyelmen kívül ezt az e-mailt.
+1005|A CollabRater-fiókod készen áll
+1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
+1007|A CollabRater-fiókodat hamarosan töröljük
+1008|Több mint 5 hónapja nem használtad a CollabRatert. A 6 hónapig nem használt fiókokat töröljük.\n\nTörlés dátuma: {date}\n\nHa meg szeretnéd tartani a fiókodat, nyisd meg a CollabRatert, és jelentkezz be e nap előtt. Ha már nincs rá szükséged, nem kell semmit tenned.\n\nAz eszközödön lévő csevegéseket nem töröljük.

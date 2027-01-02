@@ -1346,5 +1346,41 @@
   },
   "onlyHere": "Only here",
   "everyCopy": "Every copy",
-  "restoreNotSaved": "It came back, but it could not be saved on this device. Make room, and then restore the backup again."
+  "restoreNotSaved": "It came back, but it could not be saved on this device. Make room, and then restore the backup again.",
+  "teachMe": "Teach me the table",
+  "teachAgain": "Hear it again",
+  "teachAsk": "Ask about CollabRater",
+  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs",
+  "renewsOn": "Renews on {date}.",
+  "@renewsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "endsOn": "Ends on {date}.",
+  "@endsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paidWith": "Paid through: {store}",
+  "@paidWith": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "managePlan": "Cancel, change card or see receipts",
+  "payProblem": "Your last payment did not go through. Check your card or change it, so your paid plan can go on.",
+  "billHistory": "Billing history",
+  "billNone": "No payments yet.",
+  "billNotPaid": "Not paid",
+  "billNote": "Tax, refunds and receipts are on the store’s own page.",
+  "billStore": "If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.",
+  "payOpen": "A payment is already open on another device or in another store. Finish it there, or try again in an hour."
 }

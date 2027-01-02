@@ -45,11 +45,35 @@ CollabRater funguje ve Windows a na Androidu 9 nebo novějším.
 Žádné heslo si pamatovat nemusíš. V rušných dnech mohou noví lidé čekat, až na ně přijde řada. Až přijde na tebe, pošleme ti e-mail.
 ## Přihlášení na jiném zařízení
 Nainstaluj tam CollabRater, zvol Účet už mám a zadej stejný e-mail. Tvůj tarif jde s tebou. Tvoje chaty a dokumenty ne, protože zůstávají na zařízení, kde vznikly. Chceš-li je přenést, použij Zálohovat na starém zařízení a Obnovit na novém.
+## Podívej se, kde máš přihlášení
+Klepni na malou postavu nahoře v nabídce a otevře se Tvůj účet. V části Přihlášená zařízení vidíš každé zařízení, které používá tvůj účet.
+Odhlásit se odhlásí toto zařízení. Odhlásit se všude odhlásí všechna.
 ## Tvůj první chat
 1. Klepni na Vyber si AI, pak na některou AI, a načti její klíč. Potom sedí u tvého stolu.
 2. Do pole zprávy napiš, co chceš.
 3. Klepni na Odeslat.
 Žádná AI stůl nevede. Každá odpoví a rozhoduješ ty.
+
+# Poznej stůl
+## Nech se učit od CollabRateru
+CollabRater ti může stůl vysvětlit nahlas, krok za krokem. Nepotřebuje k tomu žádnou AI ani klíč.
+1. Otevři nabídku, klepni na Více a pak na Nápověda.
+2. Klepni na Vysvětli mi stůl. Každý krok se přečte nahlas a slova jsou na obrazovce.
+3. Klepni na Pokračovat, Zpět nebo Poslechnout znovu. Zastavit hlasy ztiší hlas.
+Každé téma v této nápovědě má Poslechnout. Klepni na něj a CollabRater ti tu funkci vysvětlí nahlas.
+Nakonec klepni na Zeptat se na CollabRater a napiš svou otázku. Jedna AI u tvého stolu ti to pak vysvětlí podle této nápovědy. Můžeš se také kdykoli jednoduše zeptat, písemně nebo hlasem. Když AI říká něco jiného než tato nápověda, řiď se nápovědou.
+## Ty jsi hostitel
+Tohle je tvůj stůl. Ty jsi hostitel a rozhoduješ, které AI tu sedí a co která dělá. Žádná AI nevelí.
+## Přiveď AI ke stolu
+Otevři nabídku a klepni na Vyber si AI. Pak klepni na některou AI. Pokud ještě nemá klíč, CollabRater ti ukáže, jak ho získat. Některé firmy ti dají klíč zdarma. Se svým klíčem se AI posadí.
+## Polož svou otázku
+Piš do pole zprávy a klepni na Odeslat. Odpoví každá AI u stolu. Chceš-li se zeptat jen jedné, klepni nejdřív na její pole. Chceš-li mluvit místo psaní, klepni na Rozhovor.
+## Porovnej odpovědi
+Každá AI má svou barvu, takže vždy vidíš, kdo mluví. Podívej se na zdroje pod odpovědí. Když se ti některá líbí, klepni na Přijmout tuto odpověď. Pomocí Spojit do jedné odpovědi uděláš ze všech jednu odpověď.
+## Vyměň AI, nebo s ní mluv o samotě
+Otevři nabídku a klepni na jméno AI. Vyměnit dá její místo jiné AI, která dostane dosavadní rozhovor. Soukromě ti umožní mluvit s touto AI o samotě.
+## Najdi svou práci a získej pomoc
+V nabídce najdeš Hotové práce a Knihovna s obrázky a soubory. Tvé chaty zůstávají v tomto zařízení. Když nevíš, jak něco funguje, zeptej se AI u svého stolu, nebo otevři Nápověda pod Více.
 
 # Kulatý stůl
 ## Co je Kulatý stůl
@@ -115,6 +139,11 @@ Ne všechny aplikace fungují stejně. Některé pracují dál na pozadí a jin�
 Můžeš to zkontrolovat v nastavení telefonu, v části Aplikace a pak CollabRater. Využití baterie nesmí být omezené a oznámení musí být povolená. Telefon musí být zapnutý a mít internet. Pokud máš klíče zamčené heslem, práce počká, až aplikaci otevřeš.
 Když vybraná AI není připravena, třeba protože chybí její klíč, práce se neudělá a aplikace to řekne. Žádná jiná AI ji nenahradí.
 ## Osobní finance
+Zapisuj si, co přichází a co odchází, a podívej se, kolik ti tento měsíc zbývá.
+1. Otevři nabídku, klepni na Více a pak na Osobní finance.
+2. Vyber Výdaj nebo Příjem.
+3. Napiš částku a za co byla, pak klepni na Přidat.
+Nahoře vidíš Zbývá tento měsíc. Záznam smažeš klepnutím na X vedle něj.
 Vidíš to jen ty. Zůstává to v tomto zařízení a žádná AI to nečte.
 ## Přidat jakoukoli AI
 Chybí některá AI? Pokud má její firma adresu pro aplikace, která funguje jako adresa OpenAI, můžeš ji přidat tady. Adresu i klíč najdeš na webu firmy.
@@ -165,11 +194,16 @@ Google AI Pro zahrnuje 10 dolarů měsíčně v kreditu Gemini a Ultra 40 nebo 1
 4. V CollabRateru otevři Nastavení a pak Přidat klíč. Vlož klíč u Gemini a klepni na Vyzkoušet a uložit.
 Když kredit dojde, Google potom použije tvou zálohu.
 ## Jak s vlastním klíčem utrácet míň
-Na drobné úkoly používej AI zdarma a placenou si nech na to těžké, třeba na vedení skupiny. Krátké chaty stojí méně než dlouhé, protože dřívější zprávy se pokaždé posílají znovu.
+Na drobné úkoly používej AI zdarma a placenou si nech na to těžké, třeba na kontrolu práce ostatních. Krátké chaty stojí méně než dlouhé, protože dřívější zprávy se pokaždé posílají znovu.
 ## Kdo odpovídá za tvoje klíče
 Ty. CollabRater klíče nevydává a neodpovídá za ně, za to, jak se používají, ani za to, kolik stojí. Dodržuj pravidla firmy, která ti klíč dala, a nikdy ho nesdílej.
 ## Udrž své klíče v bezpečí
 Tvoje klíče zůstávají zamčené na tomto zařízení a nikdy se nedostanou k CollabRateru. Pro větší ochranu klepni na Zamknout moje klíče heslem. Pak ho zadáš jednou při každém otevření aplikace. Ztracené heslo nejde obnovit, ale klíče můžeš přidat znovu. Klíč nikdy s nikým nesdílej.
+## Odeber klíč
+Otevři Nastavení a pak Přidat klíč. Najdi AI a klepni na Odebrat tento klíč. Odejde od stolu a to, co napsala, zůstane. Samotný klíč funguje dál, dokud ho nesmažeš na webu firmy.
+Pokud už nechceš mít klíče pod heslem, klepni na téže stránce na Přestat zamykat moje klíče.
+## Proč se aplikace ptá, kde žiješ
+Některé firmy dávají klíče zdarma jen v některých částech světa. Tvá odpověď rozhoduje, které AI se ukážou jako bezplatné. Na tvou adresu se aplikace nikdy neptá.
 ## Hlídej si útratu
 CollabRater nesleduje, kolik ti firmy s AI účtují, protože jejich ceny se mohou kdykoli změnit. Podívej se na svůj účet na webu každé firmy. U většiny si tam můžeš nastavit limit útraty. Udělej to dřív, než použiješ placený klíč.
 
@@ -346,6 +380,11 @@ Až 8 lidí se navzájem vidí a slyší. Obraz a zvuk jsou cestou zašifrované
 3. Klepni na Kopírovat a pošli pozvánku ostatním.
 4. Ostatní ji vloží na stejné místo a klepnou na Připojit se k hovoru.
 5. Když okno zavřeš, hovor skončí.
+## Tlačítka ve videohovoru
+Mikrofon: vypne nebo zapne tvůj zvuk.
+Fotoaparát: vypne nebo zapne tvůj obraz.
+Druhá kamera: na telefonu nebo tabletu přepíná přední a zadní kameru.
+Zavěsit: ukončí hovor pro tebe.
 ## Videohovory: jak fungují
 Tato tlačítka otevírají Google Meet, Microsoft Teams nebo Zoom. Používáš tam svůj vlastní účet a hovor zajišťuje daná firma podle svých podmínek a cen.
 1. Otevři nabídku a klepni na Nástroje.
@@ -398,6 +437,11 @@ Zadej svou e-mailovou adresu a heslo pro aplikaci, ne své běžné heslo. V Gma
 Microsoft neotevírá tvou schránku? Na outlook.com otevři Nastavení, Pošta, Přeposílání a IMAP a zapni IMAP. Pak to zkus znovu.
 Klepni na soubor v e-mailu a otevře se. Odtud ho můžeš přidat ke své zprávě nebo uložit. Soubor, který aplikace neumí zobrazit, se uloží do tvého zařízení.
 Tvoje zařízení mluví přímo s tvou e-mailovou společností a B² z toho nic nevidí. Heslo zůstává zamčené v tomto zařízení a není v záloze. AI vidí e-mail, jen když ho přidáš ke zprávě. Čtení tady ve tvé schránce nic nezmění. U Microsoftu se přihlašuješ na jeho vlastní stránce a CollabRater tvé heslo nikdy nevidí.
+## Odpověz, najdi starší e-maily a odpoj se
+Odpovědět: otevře nový e-mail odesílateli. Dopíšeš ho a odešleš ve své e-mailové aplikaci.
+Zobrazit starší e-maily: ukáže víc z tvé schránky.
+Zkontrolovat znovu: hledá nové e-maily.
+Odpojit tento e-mail: odebere z CollabRateru tvůj e-mailový účet a jeho heslo. Tvé e-maily zůstanou u tvé e-mailové firmy.
 
 # Práce s kódem
 ## Žádost o kód
@@ -420,6 +464,13 @@ Rámeček pod polem zprávy tě upozorní, když zbývá pět zpráv nebo méně
 Čas se počítá, když chatuješ, jednou za všechno. Hodina se třiceti boty je pořád jedna hodina. Zastaví se, když se 10 minut nic neděje. Číst staré chaty a plány můžeš vždy, i když hodiny došly.
 ## Co ti dává placený tarif
 Placený tarif nemá časový limit ani denní strop 20 zpráv. Otevři Nastavení a pak Tarify a uvidíš cenu. Obchod ukáže přesnou celkovou částku, než zaplatíš. Cena zahrnuje službu CollabRater, ne modely AI. Firmy, které AI provozují, si dál určují vlastní limity a poplatky.
+## Obnovení každý měsíc
+Placený tarif se každý měsíc obnoví sám přes obchod, ve kterém platíš. Datum najdeš, když otevřeš Nastavení a pak Tarify. Je tam, kdy se tarif obnoví, nebo kdy končí, pokud ho zrušíš.
+Když platba neprojde, CollabRater ti to řekne. Otevři Tarify a klepni na „Zrušit, změnit kartu nebo zobrazit účtenky“. Otevře se stránka samotného obchodu a tam můžeš kartu změnit nebo tarif zrušit. CollabRater číslo tvé karty nikdy nevidí. Po změně karty může chvíli trvat, než to obchod zkusí znovu.
+Tarif se mění tam, kde byl koupen. Pokud tlačítko chybí, otevři CollabRater na zařízení s tímto obchodem. Pokud platíš na našem webu, přihlas se tam.
+Co už je zaplaceno, uvidíš, když tam klepneš na „Historie plateb“. Seznam ukazuje každou platbu s datem a obchodem a částku, pokud nám ji obchod sdělí. Je v něm i platba, která neprošla. Daň, vrácené peníze a účtenky jsou na stránce samotného obchodu.
+Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod.
+Na všech tvých zařízeních dohromady může být otevřená jen jedna platba, abys neplatil(a) dvakrát. Pokud už nějaká otevřená je, dokonči ji tam nebo hodinu počkej.
 ## Zrušení
 Zruš tarif v obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce. Smazání účtu CollabRater platby v obchodě nezastaví, proto to nejdřív zruš tam.
 

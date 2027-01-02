@@ -39,8 +39,9 @@ export async function ownerNumber(secret, email) {
 }
 
 function caller(fetcher) {
-  return async (url, { missing = [404], ...options } = {}) => {
+  return async (url, { missing = [404], over = [], ...options } = {}) => {
     const response = await fetcher(url, { ...options, signal: AbortSignal.timeout(15_000) });
+    if (over.includes(response.status)) return { gone: true };
     if (missing.includes(response.status)) return null;
     // Never include what was sent: it may hold a proof of purchase.
     if (!response.ok) throw new Error(`The store answered ${response.status}`);
@@ -79,23 +80,38 @@ export function createGoogle({ packageName, productId, email, privateKey, allowT
     return { token: got.access_token, seconds: got.expires_in };
   });
   return {
+    // Google's own page for this one subscription: the card, and cancelling.
+    manageUrl: `https://play.google.com/store/account/subscriptions?${new URLSearchParams({ sku: productId, package: packageName })}`,
     async look({ proof, owner }) {
       if (typeof proof !== 'string' || !/^[\w.-]{20,1000}$/.test(proof)) return null;
       const headers = { authorization: `Bearer ${await token()}` };
-      const p = await call(`${base}/subscriptionsv2/tokens/${encodeURIComponent(proof)}`, { headers, missing: [400, 404, 410] });
+      const p = await call(`${base}/subscriptionsv2/tokens/${encodeURIComponent(proof)}`, { headers, missing: [400, 404], over: [410] });
+      // Google's own word for a subscription that has been over for a long time. Not finding one (404) is no such word.
+      if (p?.gone) return { gone: true, externalId: proof, status: 'ended', renews: false, paidUntil: 0 };
       const line = p?.lineItems?.find((l) => l.productId === productId);
       if (!line || (p.testPurchase && !allowTests)) return null;
       sameOwner(p.externalAccountIdentifiers?.obfuscatedExternalAccountId, owner);
       const until = Date.parse(line.expiryTime ?? '') || 0;
       const state = String(p.subscriptionState).replace('SUBSCRIPTION_STATE_', '');
       // Not paid yet, for example cash at a shop. Nothing opens before the money is there.
+      if (state === 'PENDING') return { pending: true };
       if (state.startsWith('PENDING') || state === 'UNSPECIFIED') return null;
       const open = ['ACTIVE', 'IN_GRACE_PERIOD', 'CANCELED'].includes(state) && until > clock();
       return {
         externalId: proof, proof,
-        status: open ? 'active' : ['ON_HOLD', 'PAUSED'].includes(state) ? 'problem' : 'ended',
+        // In the days of grace the plan stays open, but the user has to hear that the payment failed.
+        // A pause is the user's own wish, not a failed payment: nothing is open, and it is looked at again until it goes on.
+        status: ['IN_GRACE_PERIOD', 'ON_HOLD'].includes(state) ? 'problem' : open || state === 'PAUSED' ? 'active' : 'ended',
         renews: open && state !== 'CANCELED' && line.autoRenewingPlan?.autoRenewEnabled !== false,
         paidUntil: open ? until : Math.min(until, clock()),
+        // Google counts every renewal with an order number of its own. After a failure the last one may be the failed one.
+        payment: ['ACTIVE', 'CANCELED'].includes(state) ? {
+          id: line.latestSuccessfulOrderId ?? p.latestOrderId ?? `${proof}:${until}`,
+          ...(line.autoRenewingPlan?.recurringPrice?.currencyCode && {
+            millis: Number(line.autoRenewingPlan.recurringPrice.units ?? 0) * 1000 + Math.round((line.autoRenewingPlan.recurringPrice.nanos ?? 0) / 1e6),
+            currency: line.autoRenewingPlan.recurringPrice.currencyCode,
+          }),
+        } : null,
         // Someone who subscribes again gets a new number. The old one must not count as a second plan.
         replaces: p.linkedPurchaseToken ?? null,
         // Google gives the money back after three days unless we say the purchase arrived.
@@ -127,6 +143,7 @@ export function createApple({
     };
   });
   return {
+    manageUrl: 'https://apps.apple.com/account/subscriptions',
     async look({ proof, owner }) {
       // The app sends Apple's signed note, or only its number when a purchase is looked at again.
       const number = /^\d{1,32}$/.test(String(proof)) ? String(proof) : String(readSigned(proof)?.originalTransactionId ?? readSigned(proof)?.transactionId ?? '');
@@ -151,9 +168,14 @@ export function createApple({
       const open = [1, 4].includes(status) && !sale.revocationDate && until > clock();
       return {
         externalId: sale.originalTransactionId, proof: sale.originalTransactionId,
-        status: open ? 'active' : status === 3 && !sale.revocationDate ? 'problem' : 'ended',
+        status: [3, 4].includes(status) && !sale.revocationDate ? 'problem' : open ? 'active' : 'ended',
         renews: open && next?.autoRenewStatus === 1,
         paidUntil: open ? until : Math.min(until, sale.revocationDate ?? Infinity, clock()),
+        // Apple's last sale is always one that was paid.
+        payment: sale.transactionId ? {
+          id: sale.transactionId, at: sale.purchaseDate,
+          ...(sale.currency && Number.isFinite(sale.price) && { millis: sale.price, currency: sale.currency }),
+        } : null,
         replaces: null, finish: null,
       };
     },
@@ -190,6 +212,7 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
   return {
     // The app trades this for a key that says who bought. It can do nothing else.
     ticket,
+    manageUrl: 'https://account.microsoft.com/services',
     async look({ proof, owner }) {
       const key = readSigned(proof);
       if (typeof proof !== 'string' || proof.length > 8000 || !key) return null;
@@ -215,8 +238,10 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
       const open = ['Active', 'InDunning', 'None'].includes(best.recurrenceState) && until > clock();
       return {
         externalId: best.id, proof: await fresh(proof, key),
-        status: open ? 'active' : 'ended',
+        status: open ? best.recurrenceState === 'InDunning' ? 'problem' : 'active' : 'ended',
         renews: open && best.autoRenew === true,
+        // Microsoft gives no order number and no amount. Every paid month has an end of its own.
+        payment: open && best.recurrenceState !== 'InDunning' ? { id: `${best.id}:${best.expirationTime}` } : null,
         paidUntil: open ? until : Math.min(until, clock()),
         replaces: null, finish: null,
       };

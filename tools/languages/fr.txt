@@ -333,111 +333,6 @@
 338|L’aide est en anglais pour l’instant.
 339|Astuce : {words}
 340|IA
-577|Copie de test privée
-578|Ce test est terminé
-579|Cette copie s’ouvre seulement sur un appareil que Carl a approuvé. Envoie-lui ce numéro et il t’enverra un code.
-580|Colle ton code
-581|Ce code n’est pas pour cet appareil, ou il a expiré.
-582|Ouvrir CollabRater
-583|Les IA ne sont pas toutes pareilles
-584|Chacune a des points forts et des points faibles. Réfléchis à ce dont tu as besoin, puis choisis les IA les mieux adaptées à la tâche.
-585|droit
-586|médecine
-587|Exemple : {what}
-588|résoudre un problème de maths difficile étape par étape
-589|créer une application en Flutter ou retravailler un long rapport
-590|expliquer un sujet de maths ou de sciences
-591|trouver les nouvelles du jour, avec les sources
-592|corriger un petit morceau de code
-593|traduire une lettre
-594|écrire en thaï, en indonésien ou en vietnamien
-595|Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.
-596|Ces IA ont des couleurs qui se ressemblent. Choisis une autre couleur pour l’une d’elles afin de bien les distinguer.
-597|Cette couleur ne vaut que pour maintenant. Quand tu quittes cette discussion, l’IA reprend sa propre couleur.
-609|Nous respectons ta vie privée, c’est pourquoi nous ne conservons ni tes discussions ni tes sauvegardes. Si tu perds cet appareil et que tu n’as pas ta propre sauvegarde, tes discussions sont perdues.
-610|Tu n’as pas fait de sauvegarde aujourd’hui. Veux-tu la faire maintenant ? Chaque sauvegarde est un nouveau fichier, alors supprime les anciennes quand tu as besoin de place.
-611|Sauvegarde automatique après chaque conversation
-612|Après chaque conversation, l’application fait elle-même une sauvegarde et la verrouille avec le mot de passe de sauvegarde. C’est un seul fichier sur cet appareil, dans Downloads/CollabRater/Backups, et chaque nouvelle sauvegarde remplace la précédente. S’il n’y a pas assez de place, la précédente reste. Si tu perds l’appareil, tu perds aussi ce fichier, alors garde une copie ailleurs.
-613|Restaurer les achats
-614|Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.
-615|Le paiement n’a pas abouti. Réessaie dans un moment.
-616|Cet achat appartient à un autre compte CollabRater. Connecte-toi avec ce compte.
-617|Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil.
-618|Cet appareil ne peut pas écouter pour le moment. Dans ses réglages, autorise le micro et la reconnaissance vocale pour CollabRater, et vérifie que ta langue est installée.
-619|J’écoute. Parle maintenant.
-620|CollabRater écoute lui-même. Il envoie le son à {company} avec ta propre clé, uniquement pour le transformer en texte. CollabRater ne le garde jamais.
-621|{all} IA au choix. {free} ont une clé gratuite.
-622|Touche une IA, obtiens sa clé, et elle rejoint ta table. CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
-623|Seulement avec une clé gratuite
-624|Amérique du Nord
-625|Europe
-626|Chine
-627|Japon et Corée
-628|Inde et Asie du Sud-Est
-629|Ajoutées par toi
-630|Ajouter n’importe quelle IA
-631|Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
-632|Nom de l’IA
-633|Adresse, commençant par https://
-634|Tu as déjà une clé pour {company}. Elle ouvre aussi cette IA.
-635|Utiliser ma clé
-636|{ai} est prête, mais la table est pleine. Retire une IA, puis ajoute {ai}.
-637|{ai} est à ta table.
-638|{company} donne une clé gratuite avec une limite par jour.
-639|Une seule clé gratuite d’OpenRouter ouvre beaucoup d’IA. Ensemble, les gratuites répondent environ 50 fois par jour.
-640|Peut chercher sur le web
-641|La météo, les nouvelles et les prix demandent une IA qui sait chercher : GPT-OSS (gratuite), ChatGPT, Claude, Perplexity, ou Gemini avec une clé payante. Avec une clé payante, une recherche peut coûter un supplément.
-642|1. Choisis tes IA.\n2. Écris ta question, ou touche Conversation vocale et pose-la.\n3. Les IA répondent ici. Le travail terminé s’affiche à droite, ou derrière le bouton en forme de boîte sur un téléphone.
-643|Mistral transforme aussi les réponses en parole, avec ta clé.
-644|Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite.
-645|CollabRater transforme ta voix en mots sur cet appareil. Le son n’en sort jamais.
-646|Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
-647|Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}.
-648|Appel vidéo
-649|Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien. À plus de 4 personnes, les images deviennent plus petites pour que chaque appareil suive.
-650|Envoie cette invitation aux autres. Elle est valable 12 heures.
-651|Colle l’invitation reçue
-652|Raccrocher
-653|Micro
-654|Autre caméra
-655|Il n’y a encore personne d’autre.
-656|Connexion…
-657|Cet appel est complet. Pas plus de 8 personnes peuvent participer.
-658|Cette invitation n’est plus valable. Demandes-en une nouvelle.
-659|Les appareils n’arrivent pas à se joindre. Essaie une autre connexion Internet.
-660|CollabRater ne peut pas utiliser la caméra ou le micro. Autorise-les dans les réglages de ton appareil. Tu peux quand même voir et entendre les autres.
-661|Les appels vidéo dans CollabRater ont besoin de notre serveur, qui ne fonctionne pas encore. En attendant, utilise Google Meet, Microsoft Teams ou Zoom.
-662|Pour que les autres te voient pendant un appel vidéo. CollabRater n’en garde aucune image.
-663|Pas de source. Cela vient de la mémoire de l’IA, alors vérifie.
-664|Gratuit pour tout le monde en ce moment. Personne ne paie.
-665|CollabRater a maintenant une formule payante
-666|La formule payante coûte {price} par mois. Tu ne paies que si tu la choisis. La formule gratuite reste, avec 10 heures par semaine.
-667|Activer le paiement pour voir le message
-668|Questionner {ai}
-669|Accepter cette réponse
-670|Tu as accepté cette réponse
-1001|Ton code CollabRater
-1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
-1003|Connexion à CollabRater
-1004|Quelqu’un a essayé de se connecter à CollabRater avec cette adresse, mais elle n’a pas encore de compte.\n\nSi c’était toi, ouvre l’app et choisis Créer un compte. Sinon, ignore cet e-mail.
-1005|Ton compte CollabRater est prêt
-1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
-1007|Ton compte CollabRater sera bientôt supprimé
-1008|Tu n’as pas utilisé CollabRater depuis plus de 5 mois. Les comptes qui ne sont pas utilisés pendant 6 mois sont supprimés.\n\nDate de suppression : {date}\n\nPour garder ton compte, ouvre CollabRater et connecte-toi avant ce jour. Si tu n’en veux plus, tu n’as rien à faire.\n\nLes discussions sur ton appareil ne sont pas supprimées.
-378|Tu as 10 heures gratuites chaque semaine. Utilise-les en une fois, ou environ 1 heure 26 par jour. Quand elles sont épuisées, la discussion s’arrête jusqu’à lundi, sauf si tu as le forfait payant.
-379|Couleur
-380|Plus
-381|Table ronde
-382|Hôte
-383|Discussions récentes
-384|{ai} a rejoint la table ronde.
-385|{ai} a quitté la table ronde.
-386|Couleurs des chatbots, couleurs d’identification
-387|Chaque chatbot a sa propre couleur, pour que vous sachiez toujours qui parle. Cette page les montre toutes. Touchez un chatbot pour changer sa couleur.
-388|Outils pour développeurs
-389|Ce sont des modèles utilisés par les développeurs, pas des chatbots prêts à l’emploi.
-390|Pas encore dans CollabRater
-391|Il y a plus de place si vous tenez le téléphone à la verticale.
 341|Copie de test. Les réponses de tes IA sont réelles. Aucun e-mail n’est envoyé et CollabRater ne prend aucun paiement.
 342|Étape {n} sur {all}
 343|D’abord, il te faut une clé d’IA
@@ -670,6 +565,27 @@
 574|Enregistré dans {place}
 575|Pour créer une image, il te faut ta propre clé ChatGPT ou Gemini. Cette entreprise te facture chaque image.
 576|L’entreprise derrière {ai} veut vérifier ton compte avant de créer des images. Tu peux le faire sur son site, là où tu as obtenu ta clé.
+577|Copie de test privée
+578|Ce test est terminé
+579|Cette copie s’ouvre seulement sur un appareil que Carl a approuvé. Envoie-lui ce numéro et il t’enverra un code.
+580|Colle ton code
+581|Ce code n’est pas pour cet appareil, ou il a expiré.
+582|Ouvrir CollabRater
+583|Les IA ne sont pas toutes pareilles
+584|Chacune a des points forts et des points faibles. Réfléchis à ce dont tu as besoin, puis choisis les IA les mieux adaptées à la tâche.
+585|droit
+586|médecine
+587|Exemple : {what}
+588|résoudre un problème de maths difficile étape par étape
+589|créer une application en Flutter ou retravailler un long rapport
+590|expliquer un sujet de maths ou de sciences
+591|trouver les nouvelles du jour, avec les sources
+592|corriger un petit morceau de code
+593|traduire une lettre
+594|écrire en thaï, en indonésien ou en vietnamien
+595|Pour le droit ou la médecine, une réponse n’est qu’un point de départ. Demande à un avocat ou à un médecin.
+596|Ces IA ont des couleurs qui se ressemblent. Choisis une autre couleur pour l’une d’elles afin de bien les distinguer.
+597|Cette couleur ne vaut que pour maintenant. Quand tu quittes cette discussion, l’IA reprend sa propre couleur.
 598|Contrôlé par {name}
 599|Copier toute la discussion
 600|Le texte et les sources sont copiés. Tu peux les coller maintenant.
@@ -681,6 +597,68 @@
 606|Il n’y a pas encore d’images. Les images que tu ajoutes et celles que les IA créent s’afficheront ici.
 607|Seulement les images et les schémas, en fichiers
 608|L’image est copiée. Tu peux la coller maintenant.
+609|Nous respectons ta vie privée, c’est pourquoi nous ne conservons ni tes discussions ni tes sauvegardes. Si tu perds cet appareil et que tu n’as pas ta propre sauvegarde, tes discussions sont perdues.
+610|Tu n’as pas fait de sauvegarde aujourd’hui. Veux-tu la faire maintenant ? Chaque sauvegarde est un nouveau fichier, alors supprime les anciennes quand tu as besoin de place.
+611|Sauvegarde automatique après chaque conversation
+612|Après chaque conversation, l’application fait elle-même une sauvegarde et la verrouille avec le mot de passe de sauvegarde. C’est un seul fichier sur cet appareil, dans Downloads/CollabRater/Backups, et chaque nouvelle sauvegarde remplace la précédente. S’il n’y a pas assez de place, la précédente reste. Si tu perds l’appareil, tu perds aussi ce fichier, alors garde une copie ailleurs.
+613|Restaurer les achats
+614|Le paiement est encore en cours de confirmation. Le forfait payant s’ouvre dès qu’il arrive.
+615|Le paiement n’a pas abouti. Réessaie dans un moment.
+616|Cet achat appartient à un autre compte CollabRater. Connecte-toi avec ce compte.
+617|Aucun achat n’a été trouvé dans le compte de la boutique de cet appareil.
+618|Cet appareil ne peut pas écouter pour le moment. Dans ses réglages, autorise le micro et la reconnaissance vocale pour CollabRater, et vérifie que ta langue est installée.
+619|J’écoute. Parle maintenant.
+620|CollabRater écoute lui-même. Il envoie le son à {company} avec ta propre clé, uniquement pour le transformer en texte. CollabRater ne le garde jamais.
+621|{all} IA au choix. {free} ont une clé gratuite.
+622|Touche une IA, obtiens sa clé, et elle rejoint ta table. CollabRater n’est pas une entreprise d’IA et ne paie pas les services d’IA. Les frais éventuels sont entre toi et cette entreprise.
+623|Seulement avec une clé gratuite
+624|Amérique du Nord
+625|Europe
+626|Chine
+627|Japon et Corée
+628|Inde et Asie du Sud-Est
+629|Ajoutées par toi
+630|Ajouter n’importe quelle IA
+631|Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
+632|Nom de l’IA
+633|Adresse, commençant par https://
+634|Tu as déjà une clé pour {company}. Elle ouvre aussi cette IA.
+635|Utiliser ma clé
+636|{ai} est prête, mais la table est pleine. Retire une IA, puis ajoute {ai}.
+637|{ai} est à ta table.
+638|{company} donne une clé gratuite avec une limite par jour.
+639|Une seule clé gratuite d’OpenRouter ouvre beaucoup d’IA. Ensemble, les gratuites répondent environ 50 fois par jour.
+640|Peut chercher sur le web
+641|La météo, les nouvelles et les prix demandent une IA qui sait chercher : GPT-OSS (gratuite), ChatGPT, Claude, Perplexity, ou Gemini avec une clé payante. Avec une clé payante, une recherche peut coûter un supplément.
+642|1. Choisis tes IA.\n2. Écris ta question, ou touche Conversation vocale et pose-la.\n3. Les IA répondent ici. Le travail terminé s’affiche à droite, ou derrière le bouton en forme de boîte sur un téléphone.
+643|Mistral transforme aussi les réponses en parole, avec ta clé.
+644|Pour t’entendre, CollabRater a besoin d’une clé pour GPT-OSS. Elle est gratuite.
+645|CollabRater transforme ta voix en mots sur cet appareil. Le son n’en sort jamais.
+646|Les réponses sont lues sur cet appareil par une voix créée par ordinateur.
+647|Dernière conversation, en secondes après la fin de ta phrase. Tes mots : {words}. Première réponse : {answer}. Premier son : {sound}.
+648|Appel vidéo
+649|Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chiffrés en chemin. CollabRater ne peut ni voir ni entendre l’appel et n’en garde rien. À plus de 4 personnes, les images deviennent plus petites pour que chaque appareil suive.
+650|Envoie cette invitation aux autres. Elle est valable 12 heures.
+651|Colle l’invitation reçue
+652|Raccrocher
+653|Micro
+654|Autre caméra
+655|Il n’y a encore personne d’autre.
+656|Connexion…
+657|Cet appel est complet. Pas plus de 8 personnes peuvent participer.
+658|Cette invitation n’est plus valable. Demandes-en une nouvelle.
+659|Les appareils n’arrivent pas à se joindre. Essaie une autre connexion Internet.
+660|CollabRater ne peut pas utiliser la caméra ou le micro. Autorise-les dans les réglages de ton appareil. Tu peux quand même voir et entendre les autres.
+661|Les appels vidéo dans CollabRater ont besoin de notre serveur, qui ne fonctionne pas encore. En attendant, utilise Google Meet, Microsoft Teams ou Zoom.
+662|Pour que les autres te voient pendant un appel vidéo. CollabRater n’en garde aucune image.
+663|Pas de source. Cela vient de la mémoire de l’IA, alors vérifie.
+664|Gratuit pour tout le monde en ce moment. Personne ne paie.
+665|CollabRater a maintenant une formule payante
+666|La formule payante coûte {price} par mois. Tu ne paies que si tu la choisis. La formule gratuite reste, avec 10 heures par semaine.
+667|Activer le paiement pour voir le message
+668|Questionner {ai}
+669|Accepter cette réponse
+670|Tu as accepté cette réponse
 671|Moyen-Orient
 672|Tâches planifiées
 673|Que doivent faire les IA ?
@@ -768,3 +746,26 @@
 755|Seulement ici
 756|Toutes les copies
 757|C’est revenu, mais impossible de l’enregistrer sur cet appareil. Fais de la place, puis restaure la sauvegarde encore une fois.
+758|Explique-moi la table
+759|Réécouter
+760|Une question sur CollabRater
+761|cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA
+762|Se renouvelle le {date}.
+763|Se termine le {date}.
+764|Payé via : {store}
+765|Résilier, changer de carte ou voir les reçus
+766|Ton dernier paiement n’est pas passé. Vérifie ta carte ou change-la pour que ton forfait payant continue.
+767|Historique des paiements
+768|Aucun paiement pour l’instant.
+769|Non payé
+770|Les taxes, les remboursements et les reçus sont sur la page de la boutique.
+771|Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.
+772|Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure.
+1001|Ton code CollabRater
+1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
+1003|Connexion à CollabRater
+1004|Quelqu’un a essayé de se connecter à CollabRater avec cette adresse, mais elle n’a pas encore de compte.\n\nSi c’était toi, ouvre l’app et choisis Créer un compte. Sinon, ignore cet e-mail.
+1005|Ton compte CollabRater est prêt
+1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
+1007|Ton compte CollabRater sera bientôt supprimé
+1008|Tu n’as pas utilisé CollabRater depuis plus de 5 mois. Les comptes qui ne sont pas utilisés pendant 6 mois sont supprimés.\n\nDate de suppression : {date}\n\nPour garder ton compte, ouvre CollabRater et connecte-toi avant ce jour. Si tu n’en veux plus, tu n’as rien à faire.\n\nLes discussions sur ton appareil ne sont pas supprimées.

@@ -45,11 +45,35 @@ CollabRater virker på Windows og på Android 9 eller nyere.
 Der er ingen adgangskode at huske. På travle dage kan nye brugere komme til at vente på deres tur, og vi sender dig en e-mail, når det er din.
 ## Log ind på en anden enhed
 Installer CollabRater dér, vælg Jeg har allerede en konto, og skriv den samme e-mail. Dit abonnement følger med dig. Det gør dine chats og dokumenter ikke, for de bliver på den enhed, hvor du lavede dem. Vil du flytte dem, så brug Sikkerhedskopiér på den gamle enhed og Gendan på den nye.
+## Se, hvor du er logget ind
+Tryk på den lille figur øverst i menuen for at åbne Din konto. Under Enheder, der er logget ind ser du hver enhed, der bruger din konto.
+Log ud logger denne enhed ud. Log ud overalt logger dem alle ud.
 ## Din første chat
 1. Tryk på Vælg dine AI’er, så på en AI, og indlæs dens nøgle. Så sidder den ved dit bord.
 2. Skriv det, du vil, i beskedfeltet.
 3. Tryk på Send.
 Ingen AI leder bordet. Hver svarer, og du beslutter.
+
+# Lær bordet at kende
+## Lad CollabRater lære dig det
+CollabRater kan forklare dig bordet højt, trin for trin. Det kræver ingen AI og ingen nøgle.
+1. Åbn menuen, tryk på Mere og derefter Hjælp.
+2. Tryk på Forklar mig bordet. Hvert trin læses højt, og ordene står på skærmen.
+3. Tryk på Fortsæt, Tilbage eller Hør det igen. Stop stemmerne gør der stille.
+Hvert emne i denne hjælp har Lyt. Tryk på det, så forklarer CollabRater dig den funktion højt.
+Til sidst trykker du på Spørg om CollabRater og skriver dit spørgsmål. Så forklarer en AI ved dit bord det ud fra denne hjælp. Du kan også bare spørge når som helst, på skrift eller med stemmen. Siger en AI noget andet end denne hjælp, så gælder hjælpen.
+## Du er værten
+Det her er dit bord. Du er værten, og du bestemmer, hvilke AI’er der sidder her, og hvad hver af dem laver. Ingen AI bestemmer.
+## Få en AI til bordet
+Åbn menuen og tryk på Vælg dine AI’er. Tryk så på en AI. Har den ingen nøgle endnu, viser CollabRater dig, hvordan du får en. Nogle firmaer giver dig en gratis. Med sin nøgle sætter AI’en sig.
+## Stil dit spørgsmål
+Skriv i beskedfeltet og tryk på Send. Alle AI’er ved bordet svarer. Vil du kun spørge én, så tryk først på dens felt. Vil du tale i stedet for at skrive, så tryk på Tal sammen.
+## Sammenlign svarene
+Hver AI har sin egen farve, så du altid ser, hvem der taler. Se på kilderne under et svar. Når du kan lide et, så tryk på Godtag dette svar. Med Saml til ét svar laver du ét svar ud af dem alle.
+## Skift en AI ud, eller tal alene med den
+Åbn menuen og tryk på AI’ens navn. Udskift giver dens plads til en anden AI, som får samtalen indtil nu. Privat lader dig tale alene med denne AI.
+## Find dit arbejde og få hjælp
+I menuen finder du Færdigt arbejde og Bibliotek med dine billeder og filer. Dine chats bliver på denne enhed. Ved du ikke, hvordan noget virker, så spørg en AI ved dit bord, eller åbn Hjælp under Mere.
 
 # Det runde bord
 ## Hvad Det runde bord er
@@ -115,6 +139,11 @@ Ikke alle apps virker ens. Nogle arbejder videre i baggrunden, og andre stopper,
 Du kan se det i telefonens indstillinger under Apps og derefter CollabRater. Batteriforbruget må ikke være begrænset, og notifikationer skal være tilladt. Telefonen skal være tændt og have internet. Har du låst dine nøgler med en adgangskode, venter arbejdet, til du åbner appen.
 Hvis den valgte AI ikke er klar, for eksempel fordi dens nøgle mangler, bliver arbejdet ikke gjort, og appen siger det. Ingen anden AI tager dens plads.
 ## Privatøkonomi
+Skriv op, hvad der kommer ind, og hvad der går ud, og se, hvad der er tilbage i denne måned.
+1. Åbn menuen, tryk på Mere og derefter Privatøkonomi.
+2. Vælg Udgift eller Indtægt.
+3. Skriv beløbet, og hvad det var til, og tryk på Tilføj.
+Øverst ser du Tilbage i denne måned. Tryk på X’et ved siden af en linje for at slette den.
 Kun du ser dette. Det bliver på denne enhed, og ingen AI læser det.
 ## Tilføj en hvilken som helst AI
 Mangler der en AI? Hvis firmaet har en adresse til apps, der virker som OpenAI’s, kan du tilføje den her. Firmaets hjemmeside viser adressen og giver dig nøglen.
@@ -165,11 +194,16 @@ Google AI Pro indeholder 10 dollars om måneden i Gemini-kreditter, og Ultra ind
 4. Åbn Indstillinger i CollabRater og derefter Tilføj nøgle. Sæt nøglen ind under Gemini, og tryk på Test og gem.
 Når kreditterne er brugt op, bruger Google derefter dit indskud.
 ## Brug færre penge på din egen nøgle
-Brug de gratis AI’er til små opgaver, og gem en betalt AI til det svære, for eksempel at lede gruppen. Korte chats koster mindre end lange, fordi tidligere beskeder sendes igen hver gang.
+Brug de gratis AI’er til små opgaver, og gem en betalt AI til det svære, for eksempel at tjekke de andres arbejde. Korte chats koster mindre end lange, fordi tidligere beskeder sendes igen hver gang.
 ## Hvem har ansvaret for dine nøgler
 Det har du. CollabRater udleverer ikke nøgler og er ikke ansvarlig for dem, for hvordan de bruges, eller for hvad de koster. Følg reglerne hos det firma, der gav dig nøglen, og del den aldrig.
 ## Pas på dine nøgler
 Dine nøgler ligger låst på denne enhed og kommer aldrig til CollabRater. Vil du have ekstra beskyttelse, så tryk på Lås mine nøgler med en adgangskode. Så skriver du den én gang, hver gang du åbner appen. En mistet adgangskode kan ikke genskabes, men du kan tilføje dine nøgler igen. Del aldrig en nøgle med nogen.
+## Fjern en nøgle
+Åbn Indstillinger og derefter Tilføj nøgle. Find AI’en og tryk på Fjern denne nøgle. Den forlader bordet, og det, den har skrevet, bliver. Selve nøglen virker stadig, indtil du sletter den på firmaets hjemmeside.
+Vil du ikke længere have en adgangskode på dine nøgler, så tryk på Stop med at låse mine nøgler på samme side.
+## Hvorfor appen spørger, hvor du bor
+Nogle firmaer giver kun gratis nøgler i visse dele af verden. Dit svar afgør, hvilke AI’er der vises som gratis. Appen spørger aldrig om din adresse.
 ## Hold øje med, hvad du bruger
 CollabRater holder ikke regnskab med, hvad AI-firmaerne opkræver, fordi deres priser kan ændre sig når som helst. Se din regning på hvert firmas hjemmeside. Hos de fleste kan du sætte en forbrugsgrænse dér. Gør det, før du bruger en betalt nøgle.
 
@@ -346,6 +380,11 @@ Op til 8 personer ser og hører hinanden. Billede og lyd er krypteret undervejs.
 3. Tryk på Kopiér, og send invitationen til de andre.
 4. De andre indsætter den samme sted og trykker på Deltag i opkaldet.
 5. Hvis du lukker vinduet, slutter opkaldet.
+## Knapperne i et videoopkald
+Mikrofon: slår din lyd fra eller til.
+Kamera: slår dit billede fra eller til.
+Andet kamera: skifter mellem kameraet foran og bagpå på en telefon eller tablet.
+Læg på: afslutter opkaldet for dig.
 ## Videoopkald: sådan virker de
 Disse knapper åbner Google Meet, Microsoft Teams eller Zoom. Du bruger din egen konto dér, og det firma står for opkaldet efter sine egne vilkår og priser.
 1. Åbn menuen, og tryk på Værktøjer.
@@ -398,6 +437,11 @@ Indtast din e-mailadresse og en app-adgangskode, ikke din normale adgangskode. G
 Åbner Microsoft ikke din indbakke? På outlook.com skal du åbne Indstillinger, Mail, Videresendelse og IMAP og slå IMAP til. Prøv så igen.
 Tryk på en fil i en e-mail for at åbne den. Derfra kan du føje den til din besked eller gemme den. En fil, som appen ikke kan vise, gemmes på din enhed.
 Din enhed taler direkte med dit e-mailfirma, og B² ser intet af det. Adgangskoden forbliver låst på denne enhed og er ikke i en sikkerhedskopi. AI’erne ser kun en e-mail, når du føjer den til en besked. At læse her ændrer intet i din postkasse. Med Microsoft logger du ind på Microsofts egen side, og CollabRater ser aldrig din adgangskode.
+## Svar, find ældre e-mails og afbryd
+Svar: åbner en ny e-mail til afsenderen. Du skriver den færdig og sender den i din egen e-mailapp.
+Vis ældre e-mails: viser mere af din indbakke.
+Tjek igen: leder efter nye e-mails.
+Afbryd denne e-mail: fjerner din e-mailkonto og dens adgangskode fra CollabRater. Dine e-mails bliver hos dit e-mailfirma.
 
 # Arbejd med kode
 ## Bed om kode
@@ -420,6 +464,13 @@ Boksen under beskedfeltet advarer dig, når der er fem beskeder eller færre til
 Tiden tæller, mens du chatter, én gang for det hele. En time med tredive botter er stadig én time. Den holder pause, når der ikke er sket noget i 10 minutter. Du kan altid læse gamle chats og planer, også når timerne er brugt op.
 ## Hvad det betalte abonnement giver dig
 Det betalte abonnement har ingen tidsgrænse og intet dagligt loft på 20 beskeder. Åbn Indstillinger og derefter Abonnementer for at se prisen. Butikken viser det præcise beløb, før du betaler. Prisen dækker tjenesten CollabRater, ikke AI-modellerne. AI-firmaerne sætter stadig deres egne grænser og priser.
+## Fornyelse hver måned
+Det betalte abonnement fornyes af sig selv hver måned gennem den butik, du betalte i. Se datoen ved at åbne Indstillinger og så Abonnementer. Der står, hvornår abonnementet fornyes, eller hvornår det slutter, hvis du har opsagt det.
+Hvis en betaling ikke går igennem, siger CollabRater det til dig. Åbn Abonnementer, og tryk på “Opsig, skift kort eller se kvitteringer”. Butikkens egen side åbner, og der kan du skifte kort eller opsige. CollabRater ser aldrig dit kortnummer. Når du har skiftet kort, kan der gå lidt tid, før butikken prøver igen.
+Et abonnement ændres der, hvor det blev købt. Mangler knappen, så åbn CollabRater på en enhed med den butik. Har du betalt på vores hjemmeside, så log ind der.
+Tryk på “Betalingshistorik” samme sted for at se, hvad du har betalt. Listen viser hver betaling med dato og butik, og beløbet, når butikken fortæller os det. En betaling, der ikke gik igennem, står der også. Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.
+Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.
+Kun én betaling kan være i gang ad gangen på alle dine enheder tilsammen, så du ikke betaler to gange. Er der allerede en, så gør den færdig dér, eller vent en time.
 ## Opsig
 Opsig i den butik, du betalte gennem. Du beholder det betalte abonnement, indtil måneden slutter. Butikkens betalinger stopper ikke, fordi du sletter din CollabRater-konto, så opsig dér først.
 

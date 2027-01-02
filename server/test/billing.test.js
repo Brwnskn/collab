@@ -14,7 +14,7 @@ function setup({ stores } = {}) {
   const w = { now: Date.UTC(2026, 11, 25), subs: {}, calls: [], down: false, mail: [] };
   const fetcher = async (url, { method, body, headers }) => {
     if (w.down) return new Response('', { status: 500 });
-    const path = url.replace('https://api.stripe.com/v1/', '');
+    const path = url.replace('https://api.stripe.com/v1/', '').split('?')[0];
     w.calls.push({ method, path, fields: Object.fromEntries(new URLSearchParams(body ?? '')), key: headers['idempotency-key'] });
     if (path === 'checkout/sessions') return Response.json({ id: 'cs_1', url: 'https://checkout.stripe.com/x' });
     if (path === 'billing_portal/sessions') return Response.json({ url: 'https://billing.stripe.com/x' });
@@ -117,6 +117,9 @@ test('nobody pays twice, and two quick taps share one payment page', async () =>
   await w.call('POST', '/v1/billing/checkout', {}, me.token);
   await w.call('POST', '/v1/billing/checkout', {}, me.token);
   assert.equal(w.calls[0].key, w.calls[1].key);
+  assert.deepEqual(w.calls[0].fields, w.calls[1].fields, 'Stripe refuses the same key with other words');
+  const closes = Number(w.calls[0].fields.expires_at) * 1000;
+  assert.ok(closes > w.now + 30 * 60_000 && closes < w.now + 3_600_000, 'longer than Stripe asks for, shorter than the reservation');
   await w.sub(me.id);
   assert.equal((await w.call('POST', '/v1/billing/checkout', {}, me.token)).error, 'already_paid');
 });
@@ -151,4 +154,51 @@ test('app stores: checked with the store, one purchase per account', async () =>
 test('billing needs a sign-in', async () => {
   const w = setup();
   for (const path of ['checkout', 'manage', 'store']) assert.equal((await w.call('POST', `/v1/billing/${path}`, {})).error, 'signed_out');
+});
+
+test('the date, a renewal that failed, and the page to change the card', async () => {
+  const w = setup();
+  const me = await w.join('a@example.com');
+  const plan = () => w.call('GET', '/v1/me', null, me.token);
+  assert.equal((await plan()).problem, undefined);
+  assert.equal((await w.call('POST', '/v1/billing/manage', {}, me.token)).error, 'nothing_to_manage');
+  await w.sub(me.id, { status: 'incomplete' });
+  assert.equal((await plan()).problem, undefined, 'a first payment that failed is no failed renewal');
+  const until = w.now + 30 * DAY;
+  await w.sub(me.id);
+  assert.deepEqual([(await plan()).until, (await plan()).renews, (await plan()).problem], [until, true, undefined]);
+  w.now += 30 * DAY - 1000;
+  await w.sub(me.id, { status: 'past_due' });
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', { store: 'stripe', since: until - 1000 }]);
+  w.now += 2000;
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', { store: 'stripe', since: until - 1000 }]);
+  assert.equal((await w.call('POST', '/v1/billing/manage', {}, me.token)).url, 'https://billing.stripe.com/x');
+  await w.sub(me.id);
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', undefined], 'the card was changed');
+  await w.sub(me.id, { status: 'past_due' });
+  await w.sub(me.id, { status: 'canceled' });
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', undefined], 'it ended, so there is nothing to put right');
+});
+
+test('billing history: what was really paid, each payment once, failures too, and only the own ones', async () => {
+  const w = setup();
+  const me = await w.join('a@example.com');
+  const other = await w.join('b@example.com');
+  const list = async (who) => (await w.call('GET', '/v1/billing/history', null, who.token)).payments;
+  const bill = (id, more = {}) => ({ latest_invoice: { id, status: 'paid', amount_paid: 549, currency: 'usd', created: sec(w.now), status_transitions: { paid_at: sec(w.now) }, ...more } });
+  assert.deepEqual(await list(me), []);
+  await w.sub(me.id, { status: 'incomplete', ...bill('in_0', { status: 'open', amount_paid: 0 }) });
+  assert.deepEqual(await list(me), [], 'a first payment that failed bought nothing');
+  const first = w.now;
+  await w.sub(me.id, bill('in_1'));
+  await w.sub(me.id, bill('in_1'));
+  assert.deepEqual(await list(me), [{ store: 'stripe', at: first, failed: false, millis: 5490, currency: 'USD' }]);
+  w.now += 30 * DAY;
+  for (let i = 0; i < 2; i++) { await w.sub(me.id, { status: 'past_due', ...bill('in_2', { status: 'open', amount_paid: 0 }) }); w.now += DAY; }
+  await w.sub(me.id, bill('in_2', { amount_paid: 500, currency: 'jpy' }));
+  assert.deepEqual((await list(me)).map((p) => [p.failed, p.millis, p.currency]), [[false, 500000, 'JPY'], [true, null, null], [false, 5490, 'USD']]);
+  assert.deepEqual(await list(other), []);
+  assert.equal((await w.call('GET', '/v1/billing/history')).error, 'signed_out');
+  await w.call('DELETE', '/v1/account', null, me.token);
+  assert.equal(w.db.raw.prepare('SELECT count(*) AS n FROM payments').get().n, 0);
 });

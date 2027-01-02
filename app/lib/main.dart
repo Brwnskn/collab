@@ -134,7 +134,7 @@ Future<({Session session, Workspace workspace, TesterLock? lock})> _make(int sea
     workspace.pay = Pay(session.api, () => session.token,
         shop: DeviceShop.here ? DeviceShop() : Platform.isWindows ? MicrosoftShop() : null,
         // Google and Apple allow no payment page of our own.
-        openPage: DeviceShop.here ? null : openLink, onPaid: () => session.refresh(always: true));
+        openPage: DeviceShop.here ? null : openLink, openStore: openLink, onPaid: () => session.refresh(always: true));
     var caughtUp = false;
     session.addListener(() {
       if (caughtUp || session.step != session_steps.Step.account || (session.account?.paid ?? true)) return;

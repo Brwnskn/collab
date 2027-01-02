@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} valitud. Mõnda kasutatakse ka teistes vestlustes või projektides. „Ainult siit“ jätab need alles. „Kõik koopiad“ kustutab need igalt poolt jäädavalt.",
   "onlyHere": "Ainult siit",
   "everyCopy": "Kõik koopiad",
-  "restoreNotSaved": "See on tagasi, kuid seda ei saanud sellesse seadmesse salvestada. Tee ruumi ja taasta varukoopia siis uuesti."
+  "restoreNotSaved": "See on tagasi, kuid seda ei saanud sellesse seadmesse salvestada. Tee ruumi ja taasta varukoopia siis uuesti.",
+  "teachMe": "Õpeta mulle lauda",
+  "teachAgain": "Kuula uuesti",
+  "teachAsk": "Küsi CollabRateri kohta",
+  "helpSigns": "see rakendus;selles rakenduses;rakendus;nupp;ekraan;menüü;ümarlaud;laud;laua;mikrofon;võti;võtme;ühine plaan;valvur;TI;TI-d",
+  "renewsOn": "Pikeneb {date}.",
+  "endsOn": "Lõpeb {date}.",
+  "paidWith": "Makstud: {store}",
+  "managePlan": "Tühista, vaheta kaarti või vaata kviitungeid",
+  "payProblem": "Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.",
+  "billHistory": "Maksete ajalugu",
+  "billNone": "Makseid veel ei ole.",
+  "billNotPaid": "Maksmata",
+  "billNote": "Maksud, tagasimaksed ja kviitungid on poe enda lehel.",
+  "billStore": "Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega.",
+  "payOpen": "Teises seadmes või teises poes on makse juba pooleli. Lõpeta see seal või proovi tunni aja pärast uuesti."
 }

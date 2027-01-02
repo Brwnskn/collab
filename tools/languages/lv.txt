@@ -582,6 +582,17 @@
 595|Tiesību un medicīnas jautājumos atbilde ir tikai sākums. Jautā juristam vai ārstam.
 596|Šiem MI ir līdzīgas krāsas. Izvēlies vienam no tiem citu krāsu, lai varētu tos atšķirt.
 597|Šī krāsa ir tikai šobrīd. Kad iziesi no šīs sarunas, MI atgūs savu krāsu.
+598|Pārbaudīja {name}
+599|Kopēt visu čatu
+600|Teksts un avoti ir nokopēti. Tagad vari tos ielīmēt.
+601|Šis čats ir pārāk garš kopēšanai. Labāk saglabā to kā Word vai PDF.
+602|Viss vienā failā: teksts, avoti, attēli un faili
+603|Tikai teksts un avoti, ielīmēšanai citur
+604|Fails ar visu šajā ierīcē aizņem apmēram {size}.
+605|Bibliotēka
+606|Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.
+607|Tikai attēli un diagrammas, kā faili
+608|Attēls ir nokopēts. Tagad vari to ielīmēt.
 609|Mēs cienām tavu privātumu, tāpēc neglabājam ne tavus čatus, ne dublējumus. Ja pazaudēsi šo ierīci un tev nebūs sava dublējuma, čati būs zuduši.
 610|Šodien vēl nav rezerves kopijas. Vai vēlies to izveidot tagad? Katra kopija ir jauns fails, tāpēc izdzēs vecās, kad vajag vietu.
 611|Automātiska rezerves kopija pēc katras sarunas
@@ -644,25 +655,6 @@
 668|Pajautā vēlreiz: {ai}
 669|Pieņemt šo atbildi
 670|Tu pieņēmi šo atbildi
-1001|Tavs CollabRater kods
-1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
-1003|Pieteikšanās CollabRater
-1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
-1005|Tavs CollabRater konts ir gatavs
-1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.
-1007|Tavs CollabRater konts drīz tiks dzēsts
-1008|Tu neesi lietojis CollabRater vairāk nekā 5 mēnešus. Konti, kurus nelieto 6 mēnešus, tiek dzēsti.\n\nDzēšanas datums: {date}\n\nJa vēlies kontu paturēt, atver CollabRater un piesakies pirms šīs dienas. Ja tu to vairs nevēlies, nekas nav jādara.\n\nČati tavā ierīcē netiek dzēsti.
-598|Pārbaudīja {name}
-599|Kopēt visu čatu
-600|Teksts un avoti ir nokopēti. Tagad vari tos ielīmēt.
-601|Šis čats ir pārāk garš kopēšanai. Labāk saglabā to kā Word vai PDF.
-602|Viss vienā failā: teksts, avoti, attēli un faili
-603|Tikai teksts un avoti, ielīmēšanai citur
-604|Fails ar visu šajā ierīcē aizņem apmēram {size}.
-605|Bibliotēka
-606|Attēlu vēl nav. Šeit parādīsies attēli, ko pievieno tu, un attēli, ko izveido MI.
-607|Tikai attēli un diagrammas, kā faili
-608|Attēls ir nokopēts. Tagad vari to ielīmēt.
 671|Tuvie Austrumi
 672|Ieplānotie darbi
 673|Kas MI jādara?
@@ -750,3 +742,26 @@
 755|Tikai šeit
 756|Visas kopijas
 757|Tas ir atpakaļ, bet to nevarēja saglabāt šajā ierīcē. Atbrīvo vietu un tad atjauno dublējumu vēlreiz.
+758|Izskaidro man galdu
+759|Klausīties vēlreiz
+760|Jautāt par CollabRater
+761|šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI
+762|Atjaunosies {date}.
+763|Beigsies {date}.
+764|Samaksāts caur: {store}
+765|Atcelt, mainīt karti vai skatīt čekus
+766|Pēdējais maksājums neizdevās. Pārbaudi vai nomaini karti, lai maksas plāns turpinātos.
+767|Maksājumu vēsture
+768|Maksājumu vēl nav.
+769|Nav samaksāts
+770|Nodokļi, atmaksas un čeki ir paša veikala lapā.
+771|Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
+772|Citā ierīcē vai citā veikalā jau ir iesākts maksājums. Pabeidz to tur vai mēģini vēlreiz pēc stundas.
+1001|Tavs CollabRater kods
+1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
+1003|Pieteikšanās CollabRater
+1004|Kāds mēģināja pieteikties CollabRater ar šo e-pastu, bet tam vēl nav konta.\n\nJa tas biji tu, atver lietotni un izvēlies Izveidot kontu. Ja ne, neņem vērā šo e-pastu.
+1005|Tavs CollabRater konts ir gatavs
+1006|Pienākusi tava kārta. Atver CollabRater un piesakies ar šo e-pastu.
+1007|Tavs CollabRater konts drīz tiks dzēsts
+1008|Tu neesi lietojis CollabRater vairāk nekā 5 mēnešus. Konti, kurus nelieto 6 mēnešus, tiek dzēsti.\n\nDzēšanas datums: {date}\n\nJa vēlies kontu paturēt, atver CollabRater un piesakies pirms šīs dienas. Ja tu to vairs nevēlies, nekas nav jādara.\n\nČati tavā ierīcē netiek dzēsti.

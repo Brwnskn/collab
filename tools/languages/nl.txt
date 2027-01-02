@@ -586,6 +586,17 @@
 595|Bij recht of geneeskunde is een antwoord alleen een beginpunt. Vraag het aan een advocaat of een arts.
 596|Deze AI’s hebben kleuren die op elkaar lijken. Kies voor een ervan een andere kleur, zodat je ze uit elkaar kunt houden.
 597|Deze kleur is alleen voor nu. Als je deze chat verlaat, krijgt de AI de eigen kleur terug.
+598|Gecontroleerd door {name}
+599|Hele chat kopiëren
+600|De tekst en bronnen zijn gekopieerd. Je kunt ze nu plakken.
+601|Deze chat is te lang om te kopiëren. Sla hem in plaats daarvan op als Word of PDF.
+602|Alles in één bestand: tekst, bronnen, afbeeldingen en bestanden
+603|Alleen de tekst en bronnen, om ergens anders te plakken
+604|Het bestand met alles neemt ongeveer {size} in op dit apparaat.
+605|Bibliotheek
+606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
+607|Alleen de afbeeldingen en diagrammen, als bestanden
+608|De afbeelding is gekopieerd. Je kunt die nu plakken.
 609|We respecteren je privacy, daarom bewaren we je chats en je back-ups niet. Als je dit apparaat kwijtraakt en zelf geen back-up hebt, ben je je chats kwijt.
 610|Je hebt vandaag nog geen back-up gemaakt. Wil je dat nu doen? Elke back-up is een nieuw bestand, dus verwijder de oude als je ruimte nodig hebt.
 611|Automatische back-up na elk gesprek
@@ -648,25 +659,6 @@
 668|{ai} verder vragen
 669|Dit antwoord aannemen
 670|Je hebt dit antwoord aangenomen
-1001|Je CollabRater-code
-1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
-1003|Inloggen bij CollabRater
-1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
-1005|Je CollabRater-account is klaar
-1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
-1007|Je CollabRater-account wordt binnenkort verwijderd
-1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.
-598|Gecontroleerd door {name}
-599|Hele chat kopiëren
-600|De tekst en bronnen zijn gekopieerd. Je kunt ze nu plakken.
-601|Deze chat is te lang om te kopiëren. Sla hem in plaats daarvan op als Word of PDF.
-602|Alles in één bestand: tekst, bronnen, afbeeldingen en bestanden
-603|Alleen de tekst en bronnen, om ergens anders te plakken
-604|Het bestand met alles neemt ongeveer {size} in op dit apparaat.
-605|Bibliotheek
-606|Er zijn nog geen afbeeldingen. Afbeeldingen die je toevoegt en die de AI’s maken, verschijnen hier.
-607|Alleen de afbeeldingen en diagrammen, als bestanden
-608|De afbeelding is gekopieerd. Je kunt die nu plakken.
 671|Midden-Oosten
 672|Geplande taken
 673|Wat moeten de AI’s doen?
@@ -754,3 +746,26 @@
 755|Alleen hier
 756|Elke kopie
 757|Het is terug, maar kon niet op dit apparaat worden opgeslagen. Maak ruimte en zet de back-up dan nog een keer terug.
+758|Leg me de tafel uit
+759|Nog eens horen
+760|Vraag over CollabRater
+761|deze app;de app;knop;scherm;menu;ronde tafel;de tafel;microfoon;sleutel;gedeeld plan;waakhond;AI;AI’s;AI's
+762|Wordt verlengd op {date}.
+763|Eindigt op {date}.
+764|Betaald via: {store}
+765|Opzeggen, kaart wijzigen of bonnen bekijken
+766|Je laatste betaling is niet gelukt. Controleer je kaart of wijzig die, zodat je betaalde abonnement door kan gaan.
+767|Betalingsgeschiedenis
+768|Nog geen betalingen.
+769|Niet betaald
+770|Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.
+771|Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.
+772|Er staat al een betaling open op een ander apparaat of in een andere winkel. Rond die daar af, of probeer het over een uur opnieuw.
+1001|Je CollabRater-code
+1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
+1003|Inloggen bij CollabRater
+1004|Iemand probeerde met dit e-mailadres in te loggen bij CollabRater, maar er is nog geen account.\n\nWas jij het, open dan de app en kies Account maken. Zo niet, negeer deze e-mail.
+1005|Je CollabRater-account is klaar
+1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
+1007|Je CollabRater-account wordt binnenkort verwijderd
+1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.

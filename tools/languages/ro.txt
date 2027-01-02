@@ -582,6 +582,17 @@
 595|În drept sau medicină, un răspuns este doar un punct de plecare. Întreabă un avocat sau un medic.
 596|Aceste IA-uri au culori asemănătoare. Alege altă culoare pentru unul dintre ele, ca să le poți deosebi.
 597|Această culoare este doar pentru acum. Când ieși din această conversație, IA-ul revine la culoarea lui.
+598|Verificat de {name}
+599|Copiază toată conversația
+600|Textul și sursele au fost copiate. Le poți lipi acum.
+601|Această conversație este prea lungă pentru copiere. Salveaz-o mai bine ca Word sau PDF.
+602|Totul într-un singur fișier: text, surse, imagini și fișiere
+603|Doar textul și sursele, pentru a le lipi în altă parte
+604|Fișierul cu totul ocupă aproximativ {size} pe acest dispozitiv.
+605|Bibliotecă
+606|Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.
+607|Doar imaginile și diagramele, ca fișiere
+608|Imaginea a fost copiată. O poți lipi acum.
 609|Îți respectăm confidențialitatea, așa că nu păstrăm nici conversațiile, nici copiile tale de rezervă. Dacă pierzi acest dispozitiv și nu ai propria copie, conversațiile tale se pierd.
 610|Azi nu ai făcut o copie de rezervă. Vrei să o faci acum? Fiecare copie este un fișier nou, așa că șterge-le pe cele vechi când ai nevoie de spațiu.
 611|Copie de rezervă automată după fiecare discuție
@@ -644,25 +655,6 @@
 668|Întreabă din nou: {ai}
 669|Acceptă acest răspuns
 670|Ai acceptat acest răspuns
-1001|Codul tău CollabRater
-1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
-1003|Conectare la CollabRater
-1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
-1005|Contul tău CollabRater este gata
-1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.
-1007|Contul tău CollabRater va fi șters în curând
-1008|Nu ai folosit CollabRater de mai mult de 5 luni. Conturile care nu sunt folosite timp de 6 luni se șterg.\n\nData ștergerii: {date}\n\nCa să îți păstrezi contul, deschide CollabRater și conectează-te înainte de acea zi. Dacă nu îl mai vrei, nu trebuie să faci nimic.\n\nConversațiile de pe dispozitivul tău nu se șterg.
-598|Verificat de {name}
-599|Copiază toată conversația
-600|Textul și sursele au fost copiate. Le poți lipi acum.
-601|Această conversație este prea lungă pentru copiere. Salveaz-o mai bine ca Word sau PDF.
-602|Totul într-un singur fișier: text, surse, imagini și fișiere
-603|Doar textul și sursele, pentru a le lipi în altă parte
-604|Fișierul cu totul ocupă aproximativ {size} pe acest dispozitiv.
-605|Bibliotecă
-606|Încă nu există imagini. Imaginile pe care le adaugi și cele create de IA-uri vor apărea aici.
-607|Doar imaginile și diagramele, ca fișiere
-608|Imaginea a fost copiată. O poți lipi acum.
 671|Orientul Mijlociu
 672|Sarcini programate
 673|Ce să facă IA-urile?
@@ -750,3 +742,26 @@
 755|Doar aici
 756|Toate copiile
 757|A revenit, dar nu a putut fi salvat pe acest dispozitiv. Fă loc, apoi restaurează din nou copia de rezervă.
+758|Explică-mi masa
+759|Ascultă din nou
+760|Întreabă despre CollabRater
+761|această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri
+762|Se reînnoiește pe {date}.
+763|Se încheie pe {date}.
+764|Plătit prin: {store}
+765|Anulează, schimbă cardul sau vezi chitanțele
+766|Ultima ta plată nu a reușit. Verifică-ți cardul sau schimbă-l, ca abonamentul plătit să continue.
+767|Istoricul plăților
+768|Nu există încă plăți.
+769|Neplătit
+770|Taxele, rambursările și chitanțele sunt pe pagina magazinului.
+771|Dacă plătești printr-un magazin de aplicații, magazinul îți ia banii, nu CollabRater. Magazinul se ocupă de disputele privind plățile, iar CollabRater nu are niciun control asupra lor. Te rugăm să contactezi magazinul.
+772|Există deja o plată deschisă pe alt dispozitiv sau în alt magazin. Finalizeaz-o acolo sau încearcă din nou peste o oră.
+1001|Codul tău CollabRater
+1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
+1003|Conectare la CollabRater
+1004|Cineva a încercat să se conecteze la CollabRater cu acest e-mail, dar nu are încă un cont.\n\nDacă ai fost tu, deschide aplicația și alege Creează cont. Dacă nu, ignoră acest e-mail.
+1005|Contul tău CollabRater este gata
+1006|Este rândul tău. Deschide CollabRater și conectează-te cu acest e-mail.
+1007|Contul tău CollabRater va fi șters în curând
+1008|Nu ai folosit CollabRater de mai mult de 5 luni. Conturile care nu sunt folosite timp de 6 luni se șterg.\n\nData ștergerii: {date}\n\nCa să îți păstrezi contul, deschide CollabRater și conectează-te înainte de acea zi. Dacă nu îl mai vrei, nu trebuie să faci nimic.\n\nConversațiile de pe dispozitivul tău nu se șterg.

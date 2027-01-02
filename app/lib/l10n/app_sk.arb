@@ -733,5 +733,20 @@
   "alsoElsewhere": "Vybrané: {n}. Niektoré sa používajú aj v iných chatoch alebo projektoch. „Len tu“ ich nechá na pokoji. „Všetky kópie“ ich vymaže všade a navždy.",
   "onlyHere": "Len tu",
   "everyCopy": "Všetky kópie",
-  "restoreNotSaved": "Je to späť, ale na tomto zariadení sa to nepodarilo uložiť. Uvoľni miesto a potom zálohu obnov znova."
+  "restoreNotSaved": "Je to späť, ale na tomto zariadení sa to nepodarilo uložiť. Uvoľni miesto a potom zálohu obnov znova.",
+  "teachMe": "Vysvetli mi stôl",
+  "teachAgain": "Vypočuť znova",
+  "teachAsk": "Opýtať sa na CollabRater",
+  "helpSigns": "táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI",
+  "renewsOn": "Obnoví sa {date}.",
+  "endsOn": "Končí sa {date}.",
+  "paidWith": "Zaplatené cez: {store}",
+  "managePlan": "Zrušiť, zmeniť kartu alebo zobraziť účtenky",
+  "payProblem": "Posledná platba neprešla. Skontroluj kartu alebo ju zmeň, aby tvoj platený program mohol pokračovať.",
+  "billHistory": "História platieb",
+  "billNone": "Zatiaľ žiadne platby.",
+  "billNotPaid": "Nezaplatené",
+  "billNote": "Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.",
+  "billStore": "Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.",
+  "payOpen": "Na inom zariadení alebo v inom obchode je už otvorená platba. Dokonči ju tam alebo to skús znova o hodinu."
 }

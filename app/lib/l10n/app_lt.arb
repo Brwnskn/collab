@@ -733,5 +733,20 @@
   "alsoElsewhere": "Pasirinkta: {n}. Kai kurie naudojami ir kituose pokalbiuose ar projektuose. „Tik čia“ jų nepaliečia. „Visas kopijas“ ištrina juos visur ir visam laikui.",
   "onlyHere": "Tik čia",
   "everyCopy": "Visas kopijas",
-  "restoreNotSaved": "Tai grįžo, bet nepavyko išsaugoti šiame įrenginyje. Atlaisvink vietos ir tada dar kartą atkurk atsarginę kopiją."
+  "restoreNotSaved": "Tai grįžo, bet nepavyko išsaugoti šiame įrenginyje. Atlaisvink vietos ir tada dar kartą atkurk atsarginę kopiją.",
+  "teachMe": "Paaiškink man stalą",
+  "teachAgain": "Klausyti dar kartą",
+  "teachAsk": "Klausti apie CollabRater",
+  "helpSigns": "ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI",
+  "renewsOn": "Atsinaujina {date}.",
+  "endsOn": "Baigiasi {date}.",
+  "paidWith": "Sumokėta per: {store}",
+  "managePlan": "Atšaukti, pakeisti kortelę ar peržiūrėti kvitus",
+  "payProblem": "Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis.",
+  "billHistory": "Mokėjimų istorija",
+  "billNone": "Mokėjimų dar nėra.",
+  "billNotPaid": "Neapmokėta",
+  "billNote": "Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.",
+  "billStore": "Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.",
+  "payOpen": "Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos."
 }

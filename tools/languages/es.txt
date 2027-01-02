@@ -586,6 +586,17 @@
 595|En derecho o medicina, una respuesta es solo un punto de partida. Consulta a un abogado o a un médico.
 596|Estas IA tienen colores parecidos. Elige otro color para una de ellas y así podrás distinguirlas.
 597|Este color es solo para ahora. Cuando salgas de este chat, la IA vuelve a su propio color.
+598|Revisado por {name}
+599|Copiar todo el chat
+600|El texto y las fuentes se han copiado. Ya puedes pegarlos.
+601|Este chat es demasiado largo para copiarlo. Guárdalo como Word o PDF.
+602|Todo en un archivo: texto, fuentes, imágenes y archivos
+603|Solo el texto y las fuentes, para pegarlos en otro sitio
+604|El archivo con todo ocupa unos {size} en este dispositivo.
+605|Biblioteca
+606|Todavía no hay imágenes. Aquí aparecerán las imágenes que añadas y las que creen las IA.
+607|Solo las imágenes y los diagramas, como archivos
+608|La imagen se ha copiado. Ya puedes pegarla.
 609|Respetamos tu privacidad, por eso no guardamos tus chats ni tus copias de seguridad. Si pierdes este dispositivo y no tienes tu propia copia, tus chats se pierden.
 610|Hoy no has hecho una copia de seguridad. ¿Quieres hacerla ahora? Cada copia es un archivo nuevo, así que borra las antiguas cuando necesites espacio.
 611|Copia de seguridad automática después de cada conversación
@@ -648,25 +659,6 @@
 668|Preguntar otra vez a {ai}
 669|Aceptar esta respuesta
 670|Aceptaste esta respuesta
-1001|Tu código de CollabRater
-1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
-1003|Inicio de sesión en CollabRater
-1004|Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.
-1005|Tu cuenta de CollabRater está lista
-1006|Es tu turno. Abre CollabRater e inicia sesión con este correo.
-1007|Tu cuenta de CollabRater se eliminará pronto
-1008|No has usado CollabRater desde hace más de 5 meses. Las cuentas que no se usan durante 6 meses se eliminan.\n\nFecha de eliminación: {date}\n\nPara conservar tu cuenta, abre CollabRater e inicia sesión antes de ese día. Si ya no la quieres, no tienes que hacer nada.\n\nLos chats de tu dispositivo no se eliminan.
-598|Revisado por {name}
-599|Copiar todo el chat
-600|El texto y las fuentes se han copiado. Ya puedes pegarlos.
-601|Este chat es demasiado largo para copiarlo. Guárdalo como Word o PDF.
-602|Todo en un archivo: texto, fuentes, imágenes y archivos
-603|Solo el texto y las fuentes, para pegarlos en otro sitio
-604|El archivo con todo ocupa unos {size} en este dispositivo.
-605|Biblioteca
-606|Todavía no hay imágenes. Aquí aparecerán las imágenes que añadas y las que creen las IA.
-607|Solo las imágenes y los diagramas, como archivos
-608|La imagen se ha copiado. Ya puedes pegarla.
 671|Oriente Medio
 672|Tareas programadas
 673|¿Qué deben hacer las IA?
@@ -754,3 +746,26 @@
 755|Solo aquí
 756|Todas las copias
 757|Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad.
+758|Explícame la mesa
+759|Escuchar otra vez
+760|Preguntar sobre CollabRater
+761|esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA
+762|Se renueva el {date}.
+763|Termina el {date}.
+764|Pagado a través de: {store}
+765|Cancelar, cambiar la tarjeta o ver los recibos
+766|Tu último pago no se completó. Revisa tu tarjeta o cámbiala para que tu plan de pago continúe.
+767|Historial de pagos
+768|Todavía no hay pagos.
+769|No pagado
+770|Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.
+771|Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.
+772|Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora.
+1001|Tu código de CollabRater
+1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
+1003|Inicio de sesión en CollabRater
+1004|Alguien ha intentado iniciar sesión en CollabRater con este correo, pero aún no tiene cuenta.\n\nSi has sido tú, abre la app y elige Crear cuenta. Si no, ignora este correo.
+1005|Tu cuenta de CollabRater está lista
+1006|Es tu turno. Abre CollabRater e inicia sesión con este correo.
+1007|Tu cuenta de CollabRater se eliminará pronto
+1008|No has usado CollabRater desde hace más de 5 meses. Las cuentas que no se usan durante 6 meses se eliminan.\n\nFecha de eliminación: {date}\n\nPara conservar tu cuenta, abre CollabRater e inicia sesión antes de ese día. Si ya no la quieres, no tienes que hacer nada.\n\nLos chats de tu dispositivo no se eliminan.

@@ -45,11 +45,35 @@ CollabRater funcționează pe Windows și pe Android 9 sau mai nou.
 Nu ai nicio parolă de ținut minte. În zilele aglomerate, persoanele noi s-ar putea să-și aștepte rândul. Îți trimitem un e-mail când vine al tău.
 ## Conectează-te pe alt dispozitiv
 Instalează CollabRater acolo, alege Am deja un cont și scrie aceeași adresă de e-mail. Abonamentul vine cu tine. Conversațiile și documentele nu, pentru că rămân pe dispozitivul pe care le-ai creat. Ca să le muți, folosește Fă o copie de rezervă pe dispozitivul vechi și Restaurează pe cel nou.
+## Vezi unde ești conectat
+Atinge figurina din partea de sus a meniului ca să deschizi Contul tău. Sub Dispozitive conectate vezi fiecare dispozitiv care îți folosește contul.
+Deconectează-te deconectează acest dispozitiv. Deconectează-te peste tot le deconectează pe toate.
 ## Prima ta conversație
 1. Apasă pe Alege-ți IA-urile, apoi pe un IA, și încarcă-i cheia. După aceea stă la masa ta.
 2. Scrie ce vrei în caseta de mesaj.
 3. Apasă pe Trimite.
 Nicio IA nu conduce masa. Fiecare răspunde, iar tu decizi.
+
+# Cunoaște masa
+## Lasă CollabRater să te învețe
+CollabRater îți poate explica masa cu voce tare, pas cu pas. Pentru asta nu are nevoie de niciun IA și de nicio cheie.
+1. Deschide meniul, atinge Mai mult, apoi Ajutor.
+2. Atinge Explică-mi masa. Fiecare pas este citit cu voce tare, iar cuvintele sunt pe ecran.
+3. Atinge Continuă, Înapoi sau Ascultă din nou. Oprește vocile face liniște.
+Fiecare subiect din acest ajutor are Ascultă. Atinge-l, iar CollabRater îți explică acea funcție cu voce tare.
+La final, atinge Întreabă despre CollabRater și scrie întrebarea ta. Atunci un IA de la masa ta îți explică pe baza acestui ajutor. Poți și să întrebi pur și simplu oricând, în scris sau cu vocea. Dacă un IA spune altceva decât acest ajutor, ia-te după ajutor.
+## Tu ești gazda
+Aceasta este masa ta. Tu ești gazda și tu hotărăști ce IA-uri stau aici și ce face fiecare. Niciun IA nu conduce.
+## Adu un IA la masă
+Deschide meniul și atinge Alege-ți IA-urile. Apoi atinge un IA. Dacă nu are încă o cheie, CollabRater îți arată cum să obții una. Unele companii îți dau o cheie gratuit. Cu cheia lui, IA-ul ia loc.
+## Pune întrebarea ta
+Scrie în caseta de mesaj și atinge Trimite. Răspunde fiecare IA de la masă. Ca să întrebi doar unul, atinge mai întâi caseta lui. Ca să vorbești în loc să scrii, atinge Vorbește.
+## Compară răspunsurile
+Fiecare IA are culoarea lui, așa că vezi mereu cine vorbește. Uită-te la sursele de sub un răspuns. Când îți place unul, atinge Acceptă acest răspuns. Cu Combină într-un singur răspuns faci din toate un singur răspuns.
+## Schimbă un IA sau vorbește doar cu el
+Deschide meniul și atinge numele IA-ului. Înlocuiește îi dă locul altui IA, care primește conversația de până atunci. Privat te lasă să vorbești doar cu acest IA.
+## Găsește-ți lucrările și cere ajutor
+În meniu găsești Lucrări finalizate și Bibliotecă, cu imaginile și fișierele tale. Conversațiile tale rămân pe acest dispozitiv. Dacă nu știi cum funcționează ceva, întreabă un IA de la masa ta sau deschide Ajutor sub Mai mult.
 
 # Masa rotundă
 ## Ce este Masa rotundă
@@ -115,6 +139,11 @@ Nu toate aplicațiile funcționează la fel. Unele lucrează mai departe în fun
 Poți verifica în setările telefonului, la Aplicații, apoi CollabRater. Utilizarea bateriei nu trebuie să fie restricționată, iar notificările trebuie să fie permise. Telefonul trebuie să fie pornit și să aibă internet. Dacă ți-ai blocat cheile cu o parolă, treaba așteaptă până deschizi aplicația.
 Dacă AI-ul ales nu este gata, de exemplu pentru că îi lipsește cheia, lucrul nu se face și aplicația o spune. Niciun alt AI nu îi ia locul.
 ## Finanțe personale
+Notează ce intră și ce iese și vezi ce rămâne luna aceasta.
+1. Deschide meniul, atinge Mai mult, apoi Finanțe personale.
+2. Alege Cheltuială sau Venit.
+3. Scrie suma și pentru ce a fost, apoi atinge Adaugă.
+Sus vezi Rămas luna aceasta. Atinge X-ul de lângă o intrare ca să o ștergi.
 Doar tu vezi asta. Rămâne pe acest dispozitiv și niciun IA nu o citește.
 ## Adaugă orice IA
 Lipsește un IA? Dacă firma lui are o adresă pentru aplicații care funcționează ca aceea a OpenAI, îl poți adăuga aici. Site-ul firmei arată adresa și îți dă cheia.
@@ -165,11 +194,16 @@ Google AI Pro include 10 dolari pe lună în credite Gemini, iar Ultra include 4
 4. În CollabRater, deschide Setări, apoi Adaugă cheia. Lipește cheia la Gemini și apasă pe Testează și salvează.
 Când se termină creditele, Google folosește apoi depozitul tău.
 ## Cheltuiește mai puțin cu propria ta cheie
-Folosește IA-urile gratuite pentru sarcini mici și păstrează un IA plătit pentru partea grea, cum ar fi conducerea grupului. Conversațiile scurte costă mai puțin decât cele lungi, pentru că mesajele anterioare se trimit din nou de fiecare dată.
+Folosește IA-urile gratuite pentru sarcini mici și păstrează un IA plătit pentru partea grea, cum ar fi verificarea muncii celorlalte. Conversațiile scurte costă mai puțin decât cele lungi, pentru că mesajele anterioare se trimit din nou de fiecare dată.
 ## Cine răspunde de cheile tale
 Tu. CollabRater nu dă chei și nu răspunde pentru ele, pentru felul în care sunt folosite sau pentru cât costă. Respectă regulile companiei care ți-a dat cheia și nu o da nimănui.
 ## Păstrează-ți cheile în siguranță
 Cheile tale rămân blocate pe acest dispozitiv și nu ajung niciodată la CollabRater. Pentru protecție suplimentară, apasă pe Protejează-mi cheile cu o parolă. Apoi o scrii o dată de fiecare dată când deschizi aplicația. O parolă pierdută nu poate fi recuperată, dar îți poți adăuga din nou cheile. Nu da niciodată o cheie nimănui.
+## Elimină o cheie
+Deschide Setări, apoi Adaugă cheia. Găsește IA-ul și atinge Elimină această cheie. El pleacă de la masă, iar ce a scris rămâne. Cheia în sine funcționează mai departe până o ștergi pe site-ul companiei.
+Dacă nu mai vrei o parolă pentru cheile tale, atinge Nu-mi mai proteja cheile pe aceeași pagină.
+## De ce întreabă aplicația unde locuiești
+Unele companii dau chei gratuite doar în anumite părți ale lumii. Răspunsul tău hotărăște ce IA-uri apar ca gratuite. Aplicația nu îți cere niciodată adresa.
 ## Urmărește ce cheltuiești
 CollabRater nu ține evidența sumelor cerute de companiile de IA, pentru că prețurile lor se pot schimba oricând. Uită-te la factura ta pe site-ul fiecărei companii. Cele mai multe îți permit să setezi acolo o limită de cheltuieli. Fă asta înainte să folosești o cheie plătită.
 
@@ -346,6 +380,11 @@ Până la 8 persoane se văd și se aud. Imaginea și sunetul sunt criptate pe d
 3. Atinge Copiază și trimite invitația celorlalți.
 4. Ceilalți o lipesc în același loc și ating Intră în apel.
 5. Dacă închizi fereastra, apelul se termină.
+## Butoanele dintr-un apel video
+Microfon: îți oprește sau îți pornește sunetul.
+Cameră: îți oprește sau îți pornește imaginea.
+Altă cameră: trece de la camera din față la cea din spate pe telefon sau tabletă.
+Închide apelul: încheie apelul pentru tine.
 ## Apeluri video: cum funcționează
 Aceste butoane deschid Google Meet, Microsoft Teams sau Zoom. Acolo folosești contul tău, iar acea companie se ocupă de apel după propriii termeni și propriile prețuri.
 1. Deschide meniul și apasă pe Instrumente.
@@ -398,6 +437,11 @@ Introdu adresa ta de e-mail și o parolă de aplicație, nu parola obișnuită. 
 Microsoft nu îți deschide căsuța? Pe outlook.com, deschide Setări, E-mail, Redirecționare și IMAP și activează IMAP. Apoi încearcă din nou.
 Atinge un fișier dintr-un e-mail ca să-l deschizi. De acolo îl poți adăuga la mesajul tău sau îl poți salva. Un fișier pe care aplicația nu îl poate arăta se salvează pe dispozitivul tău.
 Dispozitivul tău vorbește direct cu compania ta de e-mail, iar B² nu vede nimic. Parola rămâne blocată pe acest dispozitiv și nu este în nicio copie de rezervă. IA-urile văd un e-mail doar când îl adaugi la un mesaj. Cititul aici nu schimbă nimic în căsuța ta. Cu Microsoft te conectezi pe pagina proprie a Microsoft, iar CollabRater nu îți vede niciodată parola.
+## Răspunde, găsește e-mailuri mai vechi și deconectează
+Răspunde: deschide un e-mail nou către expeditor. Îl termini și îl trimiți în propria aplicație de e-mail.
+Arată e-mailurile mai vechi: arată mai mult din mesajele primite.
+Verifică din nou: caută e-mailuri noi.
+Deconectează acest e-mail: elimină din CollabRater contul tău de e-mail și parola lui. E-mailurile tale rămân la compania ta de e-mail.
 
 # Lucrul cu codul
 ## Cere cod
@@ -420,6 +464,13 @@ Caseta de sub caseta de mesaj te avertizează când mai ai cinci mesaje sau mai 
 Timpul curge cât conversezi, o singură dată pentru toate. O oră cu treizeci de boți este tot o oră. Se oprește când nu s-a întâmplat nimic timp de 10 minute. Citirea conversațiilor și planurilor vechi este mereu posibilă, chiar și când orele s-au terminat.
 ## Ce îți oferă abonamentul plătit
 Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi. Deschide Setări, apoi Abonamente, ca să vezi prețul. Magazinul arată totalul exact înainte să plătești. Prețul acoperă serviciul CollabRater, nu modelele de IA. Companiile de IA își stabilesc în continuare propriile limite și costuri.
+## Reînnoire în fiecare lună
+Abonamentul plătit se reînnoiește singur în fiecare lună, prin magazinul în care ai plătit. Ca să vezi data, deschide Setări, apoi Abonamente. Acolo scrie când se reînnoiește abonamentul sau când se încheie, dacă ai renunțat.
+Dacă o plată nu reușește, CollabRater îți spune. Deschide Abonamente și atinge „Anulează, schimbă cardul sau vezi chitanțele”. Se deschide pagina magazinului, unde poți schimba cardul sau poți renunța. CollabRater nu vede niciodată numărul cardului tău. După schimbarea cardului poate dura puțin până când magazinul încearcă din nou.
+Un abonament se schimbă acolo unde a fost cumpărat. Dacă butonul lipsește, deschide CollabRater pe un dispozitiv cu acel magazin. Dacă ai plătit pe site-ul nostru, conectează-te acolo.
+Ca să vezi ce ai plătit, atinge acolo „Istoricul plăților”. Lista arată fiecare plată cu data și magazinul, și suma când magazinul ne-o spune. Apare și o plată care nu a reușit. Taxele, rambursările și chitanțele sunt pe pagina magazinului.
+Dacă plătești printr-un magazin de aplicații, magazinul îți ia banii, nu CollabRater. Magazinul se ocupă de disputele privind plățile, iar CollabRater nu are niciun control asupra lor. Te rugăm să contactezi magazinul.
+Pe toate dispozitivele tale poate fi deschisă o singură plată odată, ca să nu plătești de două ori. Dacă există deja una, finalizeaz-o acolo sau așteaptă o oră.
 ## Renunță la abonament
 Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
 

@@ -27,6 +27,15 @@ Future<void> press(WidgetTester tester, Finder finder) async {
     await tester.pump(const Duration(milliseconds: 400));
     if (finder.first.hitTestable().evaluate().isNotEmpty) break;
   }
+  // A grey button does nothing. A person waits until it can be pressed, so this does too, for 30 seconds at most.
+  bool grey() => switch (finder.evaluate().firstOrNull?.widget) { final ButtonStyleButton b => !b.enabled, final IconButton b => b.onPressed == null, _ => false };
+  for (var i = 0; i < 300 && grey(); i++) {
+    await tester.pump(const Duration(milliseconds: 100));
+  }
+  if (grey()) {
+    await picture(tester, '0-grey');
+    fail('This button stayed grey: $finder');
+  }
   await tester.tap(finder.first);
   await tester.pump(const Duration(milliseconds: 600));
 }
@@ -90,6 +99,7 @@ Future<void> firstUse(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 1500));
   await picture(tester, '0-language');
   await press(tester, find.byKey(const Key('firstNext')));
+  await waitFor(tester, find.byKey(const Key('email')));
   await picture(tester, '0-first');
   await tester.enterText(find.byKey(const Key('email')), 'test@example.com');
   await press(tester, find.byKey(const Key('month')));

@@ -733,5 +733,20 @@
   "alsoElsewhere": "Izbrano: {n}. Nekateri se uporabljajo tudi v drugih klepetih ali projektih. »Samo tukaj« teh ne spremeni. »Vse kopije« jih izbriše povsod in za vedno.",
   "onlyHere": "Samo tukaj",
   "everyCopy": "Vse kopije",
-  "restoreNotSaved": "Vrnilo se je, vendar tega ni bilo mogoče shraniti v tej napravi. Sprosti prostor in nato varnostno kopijo obnovi še enkrat."
+  "restoreNotSaved": "Vrnilo se je, vendar tega ni bilo mogoče shraniti v tej napravi. Sprosti prostor in nato varnostno kopijo obnovi še enkrat.",
+  "teachMe": "Razloži mi mizo",
+  "teachAgain": "Poslušaj znova",
+  "teachAsk": "Vprašaj o CollabRaterju",
+  "helpSigns": "ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI",
+  "renewsOn": "Podaljša se {date}.",
+  "endsOn": "Konča se {date}.",
+  "paidWith": "Plačano prek: {store}",
+  "managePlan": "Prekliči, zamenjaj kartico ali si oglej račune",
+  "payProblem": "Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval.",
+  "billHistory": "Zgodovina plačil",
+  "billNone": "Plačil še ni.",
+  "billNotPaid": "Ni plačano",
+  "billNote": "Davek, vračila in računi so na strani same trgovine.",
+  "billStore": "Če plačuješ prek trgovine z aplikacijami, ti denar zaračuna trgovina, ne CollabRater. Spore glede plačil rešuje trgovina in CollabRater nanje nima vpliva. Obrni se na trgovino.",
+  "payOpen": "V drugi napravi ali drugi trgovini je plačilo že odprto. Dokončaj ga tam ali poskusi znova čez eno uro."
 }

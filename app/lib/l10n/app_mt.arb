@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} magħżula. Xi wħud jintużaw ukoll f’chats jew proġetti oħra. “Hawn biss” ma tmissx lil dawk. “Kull kopja” tħassarhom kullimkien, għal dejjem.",
   "onlyHere": "Hawn biss",
   "everyCopy": "Kull kopja",
-  "restoreNotSaved": "Reġa’ lura, imma ma setax jiġi ssalvat fuq dan l-apparat. Agħmel il-wisa’, u mbagħad irrestawra l-backup mill-ġdid."
+  "restoreNotSaved": "Reġa’ lura, imma ma setax jiġi ssalvat fuq dan l-apparat. Agħmel il-wisa’, u mbagħad irrestawra l-backup mill-ġdid.",
+  "teachMe": "Għallimni l-mejda",
+  "teachAgain": "Erġa’ ismagħha",
+  "teachAsk": "Staqsi dwar CollabRater",
+  "helpSigns": "din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA",
+  "renewsOn": "Jiġġedded fi {date}.",
+  "endsOn": "Jispiċċa fi {date}.",
+  "paidWith": "Imħallas permezz ta’: {store}",
+  "managePlan": "Ikkanċella, ibdel il-karta jew ara l-irċevuti",
+  "payProblem": "L-aħħar ħlas tiegħek ma għaddiex. Iċċekkja l-karta jew ibdilha, biex il-pjan imħallas tiegħek ikompli.",
+  "billHistory": "Storja tal-ħlasijiet",
+  "billNone": "Għadhom ma sarux ħlasijiet.",
+  "billNotPaid": "Mhux imħallas",
+  "billNote": "It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.",
+  "billStore": "Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut.",
+  "payOpen": "Diġà hemm ħlas miftuħ fuq apparat ieħor jew f’ħanut ieħor. Lestih hemm, jew erġa’ pprova wara siegħa."
 }

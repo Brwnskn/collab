@@ -11,7 +11,7 @@ import 'help.dart';
 import 'l10n/app_localizations.dart';
 import 'languages.dart';
 import 'opening.dart';
-import 'panels.dart' show hasWork, saveWork;
+import 'panels.dart' show BillingButton, PlanFacts, hasWork, saveWork;
 import 'screen.dart';
 import 'session.dart' as s;
 import 'setup.dart';
@@ -160,7 +160,7 @@ class _CollabRaterAppState extends State<CollabRaterApp> {
               : session.step == s.Step.account && widget.workspace.mustAgree(agreementVersion, _who)
               ? AgreementPage(w: widget.workspace, who: _who, logo: const _Logo(), onDecline: session.signOut)
               : session.step == s.Step.account && widget.workspace.mustSetUp
-              ? SetupPage(session: session, w: widget.workspace, logo: const _Logo())
+              ? SetupPage(session: session, w: widget.workspace, speech: widget.speech, logo: const _Logo())
               : session.step == s.Step.account
               ? MainScreen(
                   session: session,
@@ -332,7 +332,10 @@ class _LanguagePage extends StatelessWidget {
             FilledButton(key: const Key('firstDownload'), onPressed: () => _on(language), child: Text(t.download)),
             OutlinedButton(key: const Key('firstNext'), onPressed: session.languageChosen, child: Text(t.next)),
           ] else
-            FilledButton(key: const Key('firstNext'), onPressed: size.connectionState == ConnectionState.done ? () => _on(language) : null, child: Text(t.next)),
+            // At the very first start the voice is still being put in place, which takes seconds on a slow phone. Nobody waits for that here:
+            // Next goes on at once. It never downloads anything, also not when the size could not be found out. Only Download does that,
+            // and if a voice has to come, the app asks when it is needed.
+            FilledButton(key: const Key('firstNext'), onPressed: session.languageChosen, child: Text(t.next)),
         ]);
       },
     );
@@ -589,6 +592,8 @@ class _AccountPage extends StatelessWidget {
     final off = session.busy;
     return _Page(t.accountTitle, body: t.signedInAs(account.email), session: session, children: [
       Text(account.paid || workspace.paid ? t.planPaid : t.planFree),
+      PlanFacts(workspace),
+      BillingButton(workspace),
       Text(t.whyEmail, key: const Key('whyEmail')),
       Text(t.providerNotice),
       const Divider(),

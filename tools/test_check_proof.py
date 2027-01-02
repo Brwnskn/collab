@@ -5,7 +5,7 @@ import json, pathlib, re, shutil, subprocess, sys, tempfile, unittest
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'tools'))
 from check_proof import APP, SERVER, fingerprint
-from record_app_run import read
+from record_app_run import read, together
 
 
 def check(folder, *more):
@@ -177,6 +177,14 @@ class FingerprintTests(unittest.TestCase):
             self.skipTest('no git here')
         from check_proof import FRESH_FILES, FRESH_FOLDERS
         self.assertEqual([f for f in r.stdout.splitlines() if FRESH_FOLDERS & set(f.split('/')[:-1]) or FRESH_FILES.search(f)], [])
+
+    def test_the_results_of_several_computers_go_together(self):
+        linux = {'a': 'passed', 'b': 'skipped', 'c': 'failed', 'd': 'unclear'}
+        mac = {'a': 'failed', 'b': 'passed', 'c': 'passed', 'd': 'passed', 'e': 'skipped'}
+        self.assertEqual(together([linux, mac]), {'a': 'failed', 'b': 'passed', 'c': 'failed', 'd': 'passed', 'e': 'skipped'})
+        self.assertEqual(together([mac, linux]), together([linux, mac]))
+        alone = read('00:00 +0: speaks\n00:01 +1: hears\n00:02 +2: All tests passed!\n', 'app/test/voice_test.dart')[0]
+        self.assertEqual(alone, {'app/test/voice_test.dart: speaks': 'passed', 'app/test/voice_test.dart: hears': 'passed'})
 
 
 if __name__ == '__main__':

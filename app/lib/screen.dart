@@ -35,6 +35,7 @@ import 'ui.dart';
 import 'voice.dart';
 import 'windows.dart';
 import 'planner.dart';
+import 'teach.dart';
 import 'workspace.dart';
 
 /// The main screen: chats on the left, the conversation in the middle, the AI team on the right.
@@ -229,7 +230,8 @@ class _MainScreenState extends State<MainScreen> {
       onInactive: () => _away = DateTime.now(),
       onResume: () {
         // Back from the payment page on the website, or from being offline.
-        unawaited(widget.session.refresh(always: w.pay?.news == PayNews.waiting));
+        unawaited(widget.session.refresh(always: w.pay?.news == PayNews.waiting || (w.pay?.wentOut ?? false)));
+        w.pay?.wentOut = false;
         // Coming back from the camera or a file window is not a new visit.
         if (_away != null && DateTime.now().difference(_away!) > const Duration(minutes: 5)) _remind();
       },
@@ -278,6 +280,9 @@ class _MainScreenState extends State<MainScreen> {
   void didChangeDependencies() {
     super.didChangeDependencies();
     speech.use(Localizations.localeOf(context));
+    w
+      ..helpLanguage = languageOf(context)
+      ..helpSigns = T.of(context).helpSigns.split(';');
     // Also when the user picks another language. Then its voice can come too.
     final language = Localizations.localeOf(context).languageCode, before = _voiceOf;
     _voiceOf = language;
@@ -397,8 +402,40 @@ class _MainScreenState extends State<MainScreen> {
     if (look == true && mounted) unawaited(showUpgrade(context, w));
   }
 
+  /// A renewal was not paid. It is told once, and never in the middle of a talk, an answer or something else that is open.
+  Future<void> _tellPayProblem() async {
+    if (_telling || _talking || w.busy || _message.text.isNotEmpty || !w.ready || (w.current?.crisis ?? false)) return;
+    _telling = true;
+    await WidgetsBinding.instance.endOfFrame;
+    if (!mounted) return;
+    if (!w.payNews || !(ModalRoute.of(context)?.isCurrent ?? true)) {
+      _telling = false;
+      return;
+    }
+    final t = T.of(context), shown = w.payTrouble!, visit = w.visit;
+    final look = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        key: const Key('payProblemNews'),
+        scrollable: true,
+        content: Text(t.payProblem),
+        actions: [
+          TextButton(key: const Key('payProblemPlans'), onPressed: () => Navigator.pop(context, true), child: Text(t.viewPlans)),
+          FilledButton(key: const Key('payProblemOk'), onPressed: () => Navigator.pop(context, false), child: Text(t.close)),
+        ],
+      ),
+    );
+    _telling = false;
+    w.payNewsSeen(shown, visit);
+    if (look == true && mounted && visit == w.visit) unawaited(showUpgrade(context, w));
+  }
+
   void _follow() {
-    if (w.sellNews) unawaited(_tellSelling());
+    if (w.sellNews) {
+      unawaited(_tellSelling());
+    } else if (w.payNews) {
+      unawaited(_tellPayProblem());
+    }
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
       _open = w.current;
@@ -448,19 +485,15 @@ class _MainScreenState extends State<MainScreen> {
   String _shown(String text) => w.settings.languageBlock ? hideSwearing(text) : text;
 
   /// On Android, answers are spoken with the user's Mistral key where it knows the language, so Google's voice stays out of it.
-  void _ownVoice() {
-    final language = Localizations.localeOf(context).languageCode;
-    final voice = Platform.isAndroid ? w.voiceFor(language) : null;
-    speech.own = _inside && insideVoice.speaks(language)
-        ? (
-            // A computer's player can only turn the sound itself faster, which makes the voice higher. So the voice does it there.
-            make: (text, who) => insideVoice.say(text, language, who, speed: onPhone ? 1 : w.settings.speechSpeed),
-            play: (sound, speed) => speakSound(sound, onPhone ? speed : 1),
-            stop: stopPlaying,
-          )
-        : voice == null
-            ? null
-            : (make: (text, who) => voice.say(text, language, who), play: speakSound, stop: stopPlaying);
+  void _ownVoice() => useOwnVoice(speech, w, Localizations.localeOf(context).languageCode, inside: _inside);
+
+  /// The Help, and in it the lesson that CollabRater reads aloud. From its last step the user goes on and asks the AIs.
+  void _openHelp(BuildContext home) {
+    if (_talking) _endTalk();
+    unawaited(showHelp(home, w: w, speech: speech, onAsk: () {
+      Navigator.of(home).popUntil((r) => r.isFirst);
+      if (mounted) _pickWay('help');
+    }));
   }
 
   /// True when this copy of the app has its own voice in it, and on Android and Linux its own ear too.
@@ -853,13 +886,14 @@ class _MainScreenState extends State<MainScreen> {
     w.changed();
   }
 
-  /// A tool from the plus button that goes with the next message: picture, research, think or study.
+  /// A tool that goes with the next message: picture, research, think or study from the plus button, or help from the lesson.
   String _way = '';
 
   (IconData, String) _wayName(T t, String way) => switch (way) {
         'picture' => (Icons.brush_outlined, t.makePicture),
         'research' => (Icons.travel_explore, t.deepResearch),
         'think' => (Icons.lightbulb_outline, t.thinkLonger),
+        'help' => (Icons.help_outline, t.teachAsk),
         _ => (Icons.school_outlined, t.studyLearn),
       };
 
@@ -1379,7 +1413,7 @@ class _MainScreenState extends State<MainScreen> {
               item(dark ? Icons.light_mode : Icons.dark_mode, t.lightDark, () => widget.session.setTheme(dark ? ThemeMode.light : ThemeMode.dark), indent: 14),
               item(Icons.settings_outlined, t.settings, () => showSettings(home, w, widget.session, speech, onAccount: widget.onAccount), key: 'settings', indent: 14),
               item(Icons.workspace_premium_outlined, t.viewPlans, () => showUpgrade(home, w), key: 'plans', indent: 14),
-              item(Icons.help_outline, t.help, () => showHelp(home), key: 'help', indent: 14),
+              item(Icons.help_outline, t.help, () => _openHelp(home), key: 'help', indent: 14),
               if (w.practice) item(Icons.science_outlined, t.testTools, () => showTestTools(home, w), key: 'testTools', indent: 14),
               if (madeOn.isNotEmpty)
                 Padding(

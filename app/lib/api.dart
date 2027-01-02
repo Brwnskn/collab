@@ -35,7 +35,7 @@ class SignInResult {
 }
 
 class Account {
-  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true, this.store, this.renews = false, this.until, this.problem, this.unresolved});
   final String email;
   final bool paid;
 
@@ -49,6 +49,31 @@ class Account {
 
   /// What the server has counted so far.
   final Map<String, dynamic>? usage;
+
+  /// Who takes the money for the paid plan: google, apple, microsoft, or stripe for our website. Null on the free plan.
+  final String? store;
+  final bool renews;
+
+  /// The day the plan renews, or ends when it was canceled.
+  final DateTime? until;
+
+  /// A renewal that was not paid: through which store, and until when the last payment counted. Null when all is well.
+  final ({String store, int since})? problem;
+
+  /// The store with a subscription that is unpaid or paused but not over. Nothing else is sold until it is settled.
+  final String? unresolved;
+}
+
+/// One line of the billing history.
+class Payment {
+  const Payment(this.store, this.at, {this.failed = false, this.millis, this.currency});
+  final String store;
+  final DateTime at;
+  final bool failed;
+
+  /// A thousandth of the money's main unit, so \$5.00 is 5000. Null when the store does not say.
+  final int? millis;
+  final String? currency;
 }
 
 class SignedInDevice {
@@ -87,11 +112,20 @@ abstract class Api {
   /// Microsoft also a ticket, with which Windows makes the proof of purchase.
   Future<({String owner, String ticket})> storeStart(String token, String store) async => throw ApiError('store_not_connected');
 
+  /// The store's window was closed without buying, so another device or store may open one.
+  Future<void> storeRelease(String token) async {}
+
   /// Hands the store's proof to our server, which asks the store itself. True when the paid plan is open now.
   Future<bool> storeBuy(String token, String store, String proof) async => throw ApiError('store_not_connected');
 
   /// The payment page on the website, for Windows and Linux.
   Future<String> checkout(String token) async => throw ApiError('payment_not_connected');
+
+  /// The store's own page to cancel, change the card or see receipts.
+  Future<String> manage(String token) async => throw ApiError('payment_not_connected');
+
+  /// What this account has paid, newest first.
+  Future<List<Payment>> payments(String token) async => const [];
 
   /// Where video calls are introduced. Null as long as there is no server.
   Uri? get callServer => null;
@@ -172,6 +206,11 @@ class HttpApi extends Api {
       region: data['region'] as String? ?? 'us',
       cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 500,
       usage: (data['usage'] as Map?)?.cast<String, dynamic>(),
+      store: data['paidThrough'] as String?,
+      renews: data['renews'] == true,
+      until: switch (data['until']) { final num ms => DateTime.fromMillisecondsSinceEpoch(ms.toInt()), _ => null },
+      problem: switch (data['problem']) { {'store': final String store, 'since': final num since} => (store: store, since: since.toInt()), _ => null },
+      unresolved: data['unresolved'] as String?,
     );
   }
 
@@ -210,11 +249,24 @@ class HttpApi extends Api {
   }
 
   @override
+  Future<void> storeRelease(String token) => _call('POST', '/v1/billing/release', body: const {}, token: token);
+
+  @override
   Future<bool> storeBuy(String token, String store, String proof) async =>
       (await _call('POST', '/v1/billing/store', body: {'store': store, 'proof': proof}, token: token))['plan'] == 'paid';
 
   @override
   Future<String> checkout(String token) async => (await _call('POST', '/v1/billing/checkout', body: const {}, token: token))['url'] as String;
+
+  @override
+  Future<String> manage(String token) async => (await _call('POST', '/v1/billing/manage', body: const {}, token: token))['url'] as String;
+
+  @override
+  Future<List<Payment>> payments(String token) async => [
+        for (final p in ((await _call('GET', '/v1/billing/history', token: token))['payments'] as List).cast<Map>())
+          Payment(p['store'] as String, DateTime.fromMillisecondsSinceEpoch((p['at'] as num).toInt()),
+              failed: p['failed'] == true, millis: (p['millis'] as num?)?.toInt(), currency: p['currency'] as String?),
+      ];
 
   @override
   Future<void> leave(String ticket) => _call('POST', '/v1/leave', body: {'ticket': ticket});

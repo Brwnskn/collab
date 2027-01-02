@@ -733,5 +733,20 @@
   "alsoElsewhere": "已选择 {n} 项。其中一些也用在其他聊天或项目中。“仅此处”不会动那些。“所有副本”会从所有地方永久删除。",
   "onlyHere": "仅此处",
   "everyCopy": "所有副本",
-  "restoreNotSaved": "内容已经恢复，但无法保存到这台设备。请腾出空间，然后再次恢复备份。"
+  "restoreNotSaved": "内容已经恢复，但无法保存到这台设备。请腾出空间，然后再次恢复备份。",
+  "teachMe": "教我用圆桌",
+  "teachAgain": "再听一遍",
+  "teachAsk": "询问 CollabRater 的用法",
+  "helpSigns": "这个应用;本应用;应用;按钮;屏幕;菜单;圆桌;麦克风;密钥;共享计划;看门狗;AI",
+  "renewsOn": "将于 {date} 续订。",
+  "endsOn": "将于 {date} 结束。",
+  "paidWith": "付款渠道：{store}",
+  "managePlan": "取消、更换银行卡或查看收据",
+  "payProblem": "你上次的付款没有成功。请检查或更换银行卡，让付费方案继续有效。",
+  "billHistory": "付款记录",
+  "billNone": "还没有付款。",
+  "billNotPaid": "未付款",
+  "billNote": "税费、退款和收据在商店自己的页面上。",
+  "billStore": "如果你通过应用商店付款，向你收费的是商店，而不是 CollabRater。账单争议由商店处理，CollabRater 无法控制。请联系该商店。",
+  "payOpen": "另一台设备或另一个商店中已有一笔付款正在进行。请在那里完成，或一小时后再试。"
 }

@@ -582,6 +582,17 @@
 595|V práve a medicíne je odpoveď len východiskový bod. Opýtaj sa právnika alebo lekára.
 596|Tieto AI majú podobné farby. Vyber pre jednu z nich inú farbu, aby sa dali rozoznať.
 597|Táto farba platí len teraz. Keď z tohto chatu odídeš, AI dostane späť svoju vlastnú farbu.
+598|Kontrola: {name}
+599|Kopírovať celý čet
+600|Text a zdroje sú skopírované. Teraz ich môžeš vložiť.
+601|Tento čet je na kopírovanie príliš dlhý. Ulož ho radšej ako Word alebo PDF.
+602|Všetko v jednom súbore: text, zdroje, obrázky a súbory
+603|Iba text a zdroje, na vloženie inam
+604|Súbor so všetkým zaberie v tomto zariadení asi {size}.
+605|Knižnica
+606|Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.
+607|Iba obrázky a diagramy, ako súbory
+608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.
 609|Rešpektujeme tvoje súkromie, preto neukladáme tvoje čety ani zálohy. Ak o toto zariadenie prídeš a nemáš vlastnú zálohu, prídeš aj o čety.
 610|Dnes ešte nemáš zálohu. Chceš ju vytvoriť teraz? Každá záloha je nový súbor, takže keď potrebuješ miesto, vymaž staré.
 611|Automatická záloha po každom rozhovore
@@ -644,25 +655,6 @@
 668|Opýtať sa znova: {ai}
 669|Prijať túto odpoveď
 670|Túto odpoveď máš prijatú
-1001|Tvoj kód CollabRater
-1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
-1003|Prihlásenie do CollabRatera
-1004|Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.
-1005|Tvoj účet CollabRater je pripravený
-1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.
-1007|Tvoj účet CollabRater bude čoskoro vymazaný
-1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.
-598|Kontrola: {name}
-599|Kopírovať celý čet
-600|Text a zdroje sú skopírované. Teraz ich môžeš vložiť.
-601|Tento čet je na kopírovanie príliš dlhý. Ulož ho radšej ako Word alebo PDF.
-602|Všetko v jednom súbore: text, zdroje, obrázky a súbory
-603|Iba text a zdroje, na vloženie inam
-604|Súbor so všetkým zaberie v tomto zariadení asi {size}.
-605|Knižnica
-606|Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré pridáš, a obrázky, ktoré vytvoria AI.
-607|Iba obrázky a diagramy, ako súbory
-608|Obrázok je skopírovaný. Teraz ho môžeš vložiť.
 671|Blízky východ
 672|Naplánované úlohy
 673|Čo majú AI urobiť?
@@ -750,3 +742,26 @@
 755|Len tu
 756|Všetky kópie
 757|Je to späť, ale na tomto zariadení sa to nepodarilo uložiť. Uvoľni miesto a potom zálohu obnov znova.
+758|Vysvetli mi stôl
+759|Vypočuť znova
+760|Opýtať sa na CollabRater
+761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI
+762|Obnoví sa {date}.
+763|Končí sa {date}.
+764|Zaplatené cez: {store}
+765|Zrušiť, zmeniť kartu alebo zobraziť účtenky
+766|Posledná platba neprešla. Skontroluj kartu alebo ju zmeň, aby tvoj platený program mohol pokračovať.
+767|História platieb
+768|Zatiaľ žiadne platby.
+769|Nezaplatené
+770|Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.
+771|Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
+772|Na inom zariadení alebo v inom obchode je už otvorená platba. Dokonči ju tam alebo to skús znova o hodinu.
+1001|Tvoj kód CollabRater
+1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
+1003|Prihlásenie do CollabRatera
+1004|Niekto sa pokúsil prihlásiť do CollabRatera s týmto e-mailom, ale ten zatiaľ nemá účet.\n\nAk si to bol ty, otvor aplikáciu a zvoľ Vytvoriť účet. Ak nie, tento e-mail ignoruj.
+1005|Tvoj účet CollabRater je pripravený
+1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.
+1007|Tvoj účet CollabRater bude čoskoro vymazaný
+1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.

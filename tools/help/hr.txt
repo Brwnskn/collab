@@ -45,11 +45,35 @@ CollabRater radi na Windowsima i na Androidu 9 ili novijem.
 Ne moraš pamtiti nikakvu lozinku. U danima velike gužve novi korisnici možda će čekati svoj red. Kad dođe tvoj, javit ćemo ti e-poštom.
 ## Prijava na drugom uređaju
 Ondje instaliraj CollabRater, odaberi Već imam račun i upiši istu e-poštu. Tvoj paket ide s tobom. Tvoji razgovori i dokumenti ne idu jer ostaju na uređaju na kojem su nastali. Da ih prebaciš, upotrijebi Napravi sigurnosnu kopiju na starom uređaju i Vrati na novom.
+## Pogledaj gdje si prijavljen
+Dodirni mali lik na vrhu izbornika da se otvori Tvoj račun. Pod Prijavljeni uređaji vidiš svaki uređaj koji koristi tvoj račun.
+Odjavi se odjavljuje ovaj uređaj. Odjavi se svugdje odjavljuje sve.
 ## Tvoj prvi razgovor
 1. Dodirni Odaberi svoje AI, zatim neku AI, i učitaj njezin ključ. Nakon toga sjedi za tvojim stolom.
 2. U polje za poruku upiši što želiš.
 3. Dodirni Pošalji.
 Nijedan AI ne vodi stol. Svaki odgovara, a ti odlučuješ.
+
+# Upoznaj stol
+## Neka te CollabRater nauči
+CollabRater ti može stol objasniti naglas, korak po korak. Za to ne treba ni AI ni ključ.
+1. Otvori izbornik, dodirni Više, zatim Pomoć.
+2. Dodirni Objasni mi stol. Svaki se korak čita naglas, a riječi su na zaslonu.
+3. Dodirni Nastavi, Natrag ili Poslušaj ponovno. Zaustavi glasove utišava glas.
+Svaka tema u ovoj pomoći ima Poslušaj. Dodirni ga i CollabRater će ti tu funkciju objasniti naglas.
+Na kraju dodirni Pitaj o CollabRateru i napiši svoje pitanje. Tada ti jedna AI za tvojim stolom to objasni iz ove pomoći. Možeš i jednostavno pitati u svakom trenutku, pisano ili glasom. Ako AI kaže nešto drukčije od ove pomoći, vjeruj pomoći.
+## Ti si domaćin
+Ovo je tvoj stol. Ti si domaćin i odlučuješ koje AI ovdje sjede i što svaka radi. Nijedna AI ne zapovijeda.
+## Dovedi AI za stol
+Otvori izbornik i dodirni Odaberi svoje AI. Zatim dodirni jednu AI. Ako još nema ključ, CollabRater ti pokaže kako ga dobiti. Neke tvrtke daju ključ besplatno. Sa svojim ključem AI sjeda za stol.
+## Postavi svoje pitanje
+Piši u polje za poruku i dodirni Pošalji. Odgovara svaka AI za stolom. Da pitaš samo jednu, prvo dodirni njezino polje. Da govoriš umjesto da pišeš, dodirni Razgovaraj.
+## Usporedi odgovore
+Svaka AI ima svoju boju, pa uvijek vidiš tko govori. Pogledaj izvore ispod odgovora. Kad ti se neki sviđa, dodirni Prihvati ovaj odgovor. Uz Spoji u jedan odgovor od svih napraviš jedan odgovor.
+## Zamijeni AI ili razgovaraj samo s njom
+Otvori izbornik i dodirni ime AI. Zamijeni daje njezino mjesto drugoj AI, koja dobiva dosadašnji razgovor. Privatno ti omogućuje razgovor samo s ovom AI.
+## Pronađi svoj rad i dobij pomoć
+U izborniku nalaziš Gotovi radovi i Knjižnica sa svojim slikama i datotekama. Tvoji razgovori ostaju na ovom uređaju. Ako ne znaš kako nešto radi, pitaj AI za svojim stolom ili otvori Pomoć pod Više.
 
 # Okrugli stol
 ## Što je Okrugli stol
@@ -115,6 +139,11 @@ Ne rade sve aplikacije jednako. Neke nastavljaju raditi u pozadini, a neke stanu
 Možeš provjeriti u postavkama telefona, pod Aplikacije, a zatim CollabRater. Potrošnja baterije ne smije biti ograničena, a obavijesti moraju biti dopuštene. Telefon mora biti uključen i imati internet. Ako su ti ključevi zaključani lozinkom, posao čeka dok ne otvoriš aplikaciju.
 Ako odabrani AI nije spreman, na primjer jer nedostaje njegov ključ, posao se ne obavlja i aplikacija to kaže. Nijedan drugi AI ne uskače.
 ## Osobne financije
+Zapiši što dolazi i što odlazi i pogledaj koliko ostaje ovaj mjesec.
+1. Otvori izbornik, dodirni Više, zatim Osobne financije.
+2. Odaberi Trošak ili Prihod.
+3. Upiši iznos i za što je bio, zatim dodirni Dodaj.
+Gore vidiš Preostalo ovaj mjesec. Za brisanje unosa dodirni X pokraj njega.
 Ovo vidiš samo ti. Ostaje na ovom uređaju i nijedna AI to ne čita.
 ## Dodaj bilo koji AI
 Nedostaje neki AI? Ako njegova tvrtka ima adresu za aplikacije koja radi kao adresa OpenAI-ja, možeš ga dodati ovdje. Adresu i ključ naći ćeš na web-stranici tvrtke.
@@ -165,11 +194,16 @@ Google AI Pro uključuje 10 dolara mjesečno u Gemini kreditima, a Ultra uključ
 4. U CollabRateru otvori Postavke, a zatim Dodaj ključ. Zalijepi ključ pod Gemini i dodirni Isprobaj i spremi.
 Kad se krediti potroše, Google zatim koristi tvoj polog.
 ## Troši manje s vlastitim ključem
-Za male zadatke koristi besplatne AI, a plaćenu ostavi za teži dio, na primjer za vođenje skupine. Kratki razgovori stoje manje od dugih jer se ranije poruke svaki put ponovno šalju.
+Za male zadatke koristi besplatne AI, a plaćenu ostavi za teži dio, na primjer za provjeru rada drugih. Kratki razgovori stoje manje od dugih jer se ranije poruke svaki put ponovno šalju.
 ## Tko je odgovoran za tvoje ključeve
 Ti. CollabRater ne daje ključeve i nije odgovoran za njih, za način na koji se koriste ni za njihovu cijenu. Poštuj pravila tvrtke koja ti je dala ključ i nikad ga ne dijeli.
 ## Čuvaj svoje ključeve
 Tvoji ključevi ostaju zaključani na ovom uređaju i nikad ne dolaze do CollabRatera. Za dodatnu zaštitu dodirni Zaključaj moje ključeve lozinkom. Tada je upisuješ jednom pri svakom otvaranju aplikacije. Izgubljena lozinka ne može se vratiti, ali ključeve možeš ponovno dodati. Nikad ni s kim ne dijeli ključ.
+## Ukloni ključ
+Otvori Postavke, zatim Dodaj ključ. Pronađi AI i dodirni Ukloni ovaj ključ. Ona odlazi od stola, a ono što je napisala ostaje. Sam ključ i dalje radi dok ga ne izbrišeš na web-stranici tvrtke.
+Ako više ne želiš lozinku na svojim ključevima, na istoj stranici dodirni Prestani zaključavati moje ključeve.
+## Zašto aplikacija pita gdje živiš
+Neke tvrtke daju besplatne ključeve samo u nekim dijelovima svijeta. Tvoj odgovor određuje koje se AI prikazuju kao besplatne. Aplikacija nikad ne pita za tvoju adresu.
 ## Pazi koliko trošiš
 CollabRater ne prati koliko ti AI tvrtke naplaćuju jer se njihove cijene mogu promijeniti u bilo kojem trenutku. Pogledaj svoj račun na stranici svake tvrtke. Većina ti omogućuje da ondje postaviš ograničenje potrošnje. Učini to prije nego što upotrijebiš plaćeni ključ.
 
@@ -346,6 +380,11 @@ Do 8 osoba vidi se i čuje. Slika i zvuk putem su šifrirani. CollabRater ne mo�
 3. Dodirni Kopiraj i pošalji pozivnicu ostalima.
 4. Ostali je zalijepe na isto mjesto i dodirnu Pridruži se pozivu.
 5. Ako zatvoriš prozor, poziv završava.
+## Gumbi u videopozivu
+Mikrofon: isključuje ili uključuje tvoj zvuk.
+Kamera: isključuje ili uključuje tvoju sliku.
+Druga kamera: na telefonu ili tabletu mijenja prednju i stražnju kameru.
+Prekini vezu: završava poziv za tebe.
 ## Videopozivi: kako rade
 Ovi gumbi otvaraju Google Meet, Microsoft Teams ili Zoom. Ondje koristiš vlastiti račun, a poziv vodi ta tvrtka, po svojim uvjetima i cijenama.
 1. Otvori izbornik i dodirni Alati.
@@ -398,6 +437,11 @@ Upiši svoju adresu e-pošte i lozinku za aplikaciju, a ne običnu lozinku. Gmai
 Microsoft ne otvara tvoj sandučić? Na outlook.com otvori Postavke, Pošta, Prosljeđivanje i IMAP te uključi IMAP. Zatim pokušaj ponovno.
 Dodirni datoteku u e-poruci da je otvoriš. Odatle je možeš dodati svojoj poruci ili spremiti. Datoteka koju aplikacija ne može prikazati sprema se na tvoj uređaj.
 Tvoj uređaj razgovara izravno s tvojom tvrtkom za e-poštu i B² od toga ne vidi ništa. Lozinka ostaje zaključana na ovom uređaju i nije u sigurnosnoj kopiji. AI-jevi vide e-poruku samo kad je dodaš poruci. Čitanje ovdje ništa ne mijenja u tvom sandučiću. Kod Microsofta se prijavljuješ na njegovoj vlastitoj stranici i CollabRater nikad ne vidi tvoju lozinku.
+## Odgovori, pronađi starije e-poruke i odspoji
+Odgovori: otvara novu e-poruku pošiljatelju. Dovršiš je i pošalješ u svojoj aplikaciji za e-poštu.
+Prikaži starije e-poruke: pokazuje više iz tvojeg sandučića.
+Provjeri ponovno: traži nove e-poruke.
+Odspoji ovu e-poštu: uklanja iz CollabRatera tvoj račun e-pošte i njegovu lozinku. Tvoje e-poruke ostaju kod tvojeg davatelja e-pošte.
 
 # Rad s kodom
 ## Zatraži kod
@@ -420,6 +464,13 @@ Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i ka
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom
 Plaćeni paket nema vremensko ograničenje ni dnevnu granicu od 20 poruka. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+## Obnavljanje svaki mjesec
+Plaćeni paket obnavlja se sam svaki mjesec preko trgovine u kojoj plaćaš. Za datum otvori Postavke, zatim Paketi. Tamo piše kada se paket obnavlja ili kada završava ako ga otkažeš.
+Ako plaćanje ne prođe, CollabRater ti to kaže. Otvori Paketi i dodirni „Otkaži, promijeni karticu ili pogledaj račune“. Otvara se stranica same trgovine i ondje možeš promijeniti karticu ili otkazati. CollabRater nikada ne vidi broj tvoje kartice. Nakon promjene može proći neko vrijeme dok trgovina ne pokuša ponovno.
+Paket se mijenja ondje gdje je kupljen. Ako gumba nema, otvori CollabRater na uređaju s tom trgovinom. Ako plaćaš na našoj web-stranici, prijavi se ondje.
+Što je plaćeno vidiš kad ondje dodirneš „Povijest plaćanja“. Popis pokazuje svako plaćanje s datumom i trgovinom te iznos kad nam ga trgovina kaže. Tu je i plaćanje koje nije prošlo. Porez, povrati novca i računi nalaze se na stranici same trgovine.
+Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.
+Na svim tvojim uređajima zajedno može biti otvoreno samo jedno plaćanje, da ne platiš dvaput. Ako je jedno već otvoreno, dovrši ga ondje ili pričekaj sat vremena.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 

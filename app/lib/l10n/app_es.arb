@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} seleccionados. Algunos se usan también en otros chats o proyectos. «Solo aquí» no toca esos. «Todas las copias» los borra en todas partes, para siempre.",
   "onlyHere": "Solo aquí",
   "everyCopy": "Todas las copias",
-  "restoreNotSaved": "Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad."
+  "restoreNotSaved": "Ha vuelto, pero no se pudo guardar en este dispositivo. Haz sitio y vuelve a restaurar la copia de seguridad.",
+  "teachMe": "Explícame la mesa",
+  "teachAgain": "Escuchar otra vez",
+  "teachAsk": "Preguntar sobre CollabRater",
+  "helpSigns": "esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA",
+  "renewsOn": "Se renueva el {date}.",
+  "endsOn": "Termina el {date}.",
+  "paidWith": "Pagado a través de: {store}",
+  "managePlan": "Cancelar, cambiar la tarjeta o ver los recibos",
+  "payProblem": "Tu último pago no se completó. Revisa tu tarjeta o cámbiala para que tu plan de pago continúe.",
+  "billHistory": "Historial de pagos",
+  "billNone": "Todavía no hay pagos.",
+  "billNotPaid": "No pagado",
+  "billNote": "Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.",
+  "billStore": "Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.",
+  "payOpen": "Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora."
 }

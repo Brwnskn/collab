@@ -582,6 +582,17 @@
 595|När det gäller juridik eller medicin är ett svar bara en utgångspunkt. Fråga en jurist eller en läkare.
 596|De här AI:erna har färger som liknar varandra. Välj en annan färg till en av dem så att du kan skilja dem åt.
 597|Den här färgen gäller bara just nu. När du lämnar chatten får AI:n tillbaka sin egen färg.
+598|Kontrollerat av {name}
+599|Kopiera hela chatten
+600|Texten och källorna är kopierade. Du kan klistra in dem nu.
+601|Den här chatten är för lång för att kopieras. Spara den som Word eller PDF i stället.
+602|Allt i en fil: text, källor, bilder och filer
+603|Bara text och källor, för att klistra in någon annanstans
+604|Filen med allt tar ungefär {size} på den här enheten.
+605|Bibliotek
+606|Det finns inga bilder än. Bilder du lägger till och bilder som AI:erna gör visas här.
+607|Bara bilder och diagram, som filer
+608|Bilden är kopierad. Du kan klistra in den nu.
 609|Vi respekterar din integritet, så vi sparar varken dina chattar eller dina säkerhetskopior. Om du blir av med den här enheten och inte har en egen säkerhetskopia är dina chattar borta.
 610|Du har inte gjort någon säkerhetskopia i dag. Vill du göra det nu? Varje kopia är en ny fil, så ta bort de gamla när du behöver plats.
 611|Automatisk säkerhetskopia efter varje samtal
@@ -644,25 +655,6 @@
 668|Fråga {ai} igen
 669|Godta det här svaret
 670|Du har godtagit det här svaret
-1001|Din CollabRater-kod
-1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
-1003|Inloggning i CollabRater
-1004|Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.
-1005|Ditt CollabRater-konto är klart
-1006|Det är din tur. Öppna CollabRater och logga in med den här e-postadressen.
-1007|Ditt CollabRater-konto raderas snart
-1008|Du har inte använt CollabRater på mer än 5 månader. Konton som inte används på 6 månader raderas.\n\nRaderingsdatum: {date}\n\nVill du behålla ditt konto öppnar du CollabRater och loggar in före den dagen. Vill du inte ha det längre behöver du inte göra något.\n\nChattarna på din enhet raderas inte.
-598|Kontrollerat av {name}
-599|Kopiera hela chatten
-600|Texten och källorna är kopierade. Du kan klistra in dem nu.
-601|Den här chatten är för lång för att kopieras. Spara den som Word eller PDF i stället.
-602|Allt i en fil: text, källor, bilder och filer
-603|Bara text och källor, för att klistra in någon annanstans
-604|Filen med allt tar ungefär {size} på den här enheten.
-605|Bibliotek
-606|Det finns inga bilder än. Bilder du lägger till och bilder som AI:erna gör visas här.
-607|Bara bilder och diagram, som filer
-608|Bilden är kopierad. Du kan klistra in den nu.
 671|Mellanöstern
 672|Schemalagda uppgifter
 673|Vad ska AI:erna göra?
@@ -750,3 +742,26 @@
 755|Bara här
 756|Alla kopior
 757|Det är tillbaka, men kunde inte sparas på den här enheten. Gör plats och återställ sedan säkerhetskopian igen.
+758|Förklara bordet för mig
+759|Hör det igen
+760|Fråga om CollabRater
+761|den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er
+762|Förnyas den {date}.
+763|Slutar den {date}.
+764|Betalt via: {store}
+765|Säg upp, byt kort eller se kvitton
+766|Din senaste betalning gick inte igenom. Kontrollera ditt kort eller byt det, så att betalabonnemanget kan fortsätta.
+767|Betalningshistorik
+768|Inga betalningar än.
+769|Inte betald
+770|Skatt, återbetalningar och kvitton finns på butikens egen sida.
+771|Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
+772|En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme.
+1001|Din CollabRater-kod
+1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
+1003|Inloggning i CollabRater
+1004|Någon försökte logga in i CollabRater med den här e-postadressen, men den har inget konto än.\n\nOm det var du, öppna appen och välj Skapa konto. Annars kan du bortse från mejlet.
+1005|Ditt CollabRater-konto är klart
+1006|Det är din tur. Öppna CollabRater och logga in med den här e-postadressen.
+1007|Ditt CollabRater-konto raderas snart
+1008|Du har inte använt CollabRater på mer än 5 månader. Konton som inte används på 6 månader raderas.\n\nRaderingsdatum: {date}\n\nVill du behålla ditt konto öppnar du CollabRater och loggar in före den dagen. Vill du inte ha det längre behöver du inte göra något.\n\nChattarna på din enhet raderas inte.

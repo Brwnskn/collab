@@ -733,5 +733,20 @@
   "alsoElsewhere": "{n} sélectionnés. Certains servent aussi dans d’autres chats ou projets. « Seulement ici » ne touche pas à ceux-là. « Toutes les copies » les supprime partout, pour de bon.",
   "onlyHere": "Seulement ici",
   "everyCopy": "Toutes les copies",
-  "restoreNotSaved": "C’est revenu, mais impossible de l’enregistrer sur cet appareil. Fais de la place, puis restaure la sauvegarde encore une fois."
+  "restoreNotSaved": "C’est revenu, mais impossible de l’enregistrer sur cet appareil. Fais de la place, puis restaure la sauvegarde encore une fois.",
+  "teachMe": "Explique-moi la table",
+  "teachAgain": "Réécouter",
+  "teachAsk": "Une question sur CollabRater",
+  "helpSigns": "cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA",
+  "renewsOn": "Se renouvelle le {date}.",
+  "endsOn": "Se termine le {date}.",
+  "paidWith": "Payé via : {store}",
+  "managePlan": "Résilier, changer de carte ou voir les reçus",
+  "payProblem": "Ton dernier paiement n’est pas passé. Vérifie ta carte ou change-la pour que ton forfait payant continue.",
+  "billHistory": "Historique des paiements",
+  "billNone": "Aucun paiement pour l’instant.",
+  "billNotPaid": "Non payé",
+  "billNote": "Les taxes, les remboursements et les reçus sont sur la page de la boutique.",
+  "billStore": "Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.",
+  "payOpen": "Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure."
 }

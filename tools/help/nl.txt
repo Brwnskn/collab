@@ -45,11 +45,35 @@ CollabRater werkt op Windows en op Android 9 of nieuwer.
 Je hoeft geen wachtwoord te onthouden. Op drukke dagen moeten nieuwe mensen soms op hun beurt wachten. We mailen je als jij aan de beurt bent.
 ## Inloggen op een ander apparaat
 Installeer CollabRater daar, kies Ik heb al een account en vul hetzelfde e-mailadres in. Je abonnement gaat met je mee. Je chats en documenten niet, want die blijven op het apparaat waarop je ze hebt gemaakt. Wil je ze overzetten, gebruik dan Back-up maken op het oude apparaat en Terugzetten op het nieuwe.
+## Zien waar je bent ingelogd
+Tik boven in het menu op het poppetje om Je account te openen. Onder Ingelogde apparaten zie je elk apparaat dat je account gebruikt.
+Uitloggen logt dit apparaat uit. Overal uitloggen logt ze allemaal uit.
 ## Je eerste chat
 1. Tik op Kies je AI’s, dan op een AI, en laad de sleutel. Daarna zit die AI aan je tafel.
 2. Typ wat je wilt in het berichtvak.
 3. Tik op Versturen.
 Geen enkele AI leidt de tafel. Elk antwoordt, en jij beslist.
+
+# De tafel leren kennen
+## Laat CollabRater het je leren
+CollabRater kan je de tafel hardop uitleggen, stap voor stap. Daar is geen AI en geen sleutel voor nodig.
+1. Open het menu, tik op Meer en dan op Hulp.
+2. Tik op Leg me de tafel uit. Elke stap wordt voorgelezen, en de woorden staan op het scherm.
+3. Tik op Doorgaan, Terug of Nog eens horen. Met Stemmen stoppen wordt het stil.
+Elk onderwerp in deze hulp heeft Luisteren. Tik erop en CollabRater legt je die functie hardop uit.
+Tik aan het eind op Vraag over CollabRater en typ je vraag. Een AI aan je tafel legt het dan uit met deze hulp. Je kunt het ook altijd gewoon vragen, met tekst of met je stem. Zegt een AI iets anders dan deze hulp, ga dan uit van de hulp.
+## Jij bent de gastheer
+Dit is jouw tafel. Jij bent de gastheer en bepaalt welke AI’s hier zitten en wat elke AI doet. Geen enkele AI is de baas.
+## Een AI aan tafel halen
+Open het menu en tik op Kies je AI’s. Tik dan op een AI. Heeft die nog geen sleutel, dan laat CollabRater zien hoe je er een krijgt. Sommige bedrijven geven je er gratis een. Met zijn sleutel gaat de AI zitten.
+## Stel je vraag
+Typ in het berichtvak en tik op Versturen. Elke AI aan tafel antwoordt. Wil je er maar één vragen, tik dan eerst op zijn vak. Wil je praten in plaats van typen, tik dan op Praten.
+## De antwoorden vergelijken
+Elke AI heeft een eigen kleur, dus je ziet altijd wie er praat. Bekijk de bronnen onder een antwoord. Bevalt er een, tik dan op Dit antwoord aannemen. Met Samenvoegen tot één antwoord maak je van allemaal één antwoord.
+## Een AI vervangen of er alleen mee praten
+Open het menu en tik op de naam van de AI. Vervangen geeft de plaats aan een andere AI, die het gesprek tot dan toe krijgt. Met Privé praat je alleen met deze AI.
+## Je werk vinden en hulp krijgen
+In het menu vind je Voltooid werk en Bibliotheek, met je foto’s en bestanden. Je chats blijven op dit apparaat. Weet je niet hoe iets werkt, vraag het dan aan een AI aan je tafel of open Hulp onder Meer.
 
 # De Ronde tafel
 ## Wat de Ronde tafel is
@@ -115,6 +139,11 @@ Niet alle apps werken hetzelfde. Sommige werken op de achtergrond door, andere s
 Je kunt het controleren in de instellingen van je telefoon, onder Apps en dan CollabRater. Het batterijgebruik mag niet beperkt zijn en meldingen moeten toegestaan zijn. De telefoon moet aan staan en internet hebben. Heb je je sleutels met een wachtwoord vergrendeld, dan wacht het werk tot je de app opent.
 Is de gekozen AI niet klaar, bijvoorbeeld omdat de sleutel weg is, dan wordt het werk niet gedaan en zegt de app dat. Geen andere AI neemt de plaats in.
 ## Persoonlijke financiën
+Schrijf op wat er binnenkomt en wat eruit gaat, en zie wat er deze maand overblijft.
+1. Open het menu, tik op Meer en dan op Persoonlijke financiën.
+2. Kies Uitgave of Inkomsten.
+3. Typ het bedrag en waarvoor het was, en tik op Toevoegen.
+Bovenaan zie je Over deze maand. Tik op de X naast een regel om die te verwijderen.
 Alleen jij ziet dit. Het blijft op dit apparaat en geen AI leest het.
 ## Een andere AI toevoegen
 Ontbreekt er een AI? Als het bedrijf een adres voor apps heeft dat werkt zoals dat van OpenAI, kun je hem hier toevoegen. Op de website van het bedrijf vind je het adres en de sleutel.
@@ -165,11 +194,16 @@ Bij Google AI Pro zit 10 dollar per maand aan Gemini-tegoed, en bij Ultra zit 40
 4. Open in CollabRater Instellingen en daarna Sleutel toevoegen. Plak de sleutel onder Gemini en tik op Testen en opslaan.
 Als het tegoed op is, gebruikt Google daarna je storting.
 ## Minder uitgeven met je eigen sleutel
-Gebruik de gratis AI’s voor kleine klussen en bewaar een betaalde AI voor het moeilijke deel, zoals de leiding over de groep. Korte chats kosten minder dan lange, omdat eerdere berichten elke keer opnieuw worden verstuurd.
+Gebruik de gratis AI’s voor kleine klussen en bewaar een betaalde AI voor het moeilijke deel, zoals het nakijken van de anderen. Korte chats kosten minder dan lange, omdat eerdere berichten elke keer opnieuw worden verstuurd.
 ## Wie verantwoordelijk is voor je sleutels
 Dat ben jij. CollabRater geeft geen sleutels uit en is er niet verantwoordelijk voor, ook niet voor hoe ze worden gebruikt of wat ze kosten. Houd je aan de regels van het bedrijf dat je de sleutel gaf, en deel de sleutel nooit.
 ## Je sleutels veilig houden
 Je sleutels blijven vergrendeld op dit apparaat en gaan nooit naar CollabRater. Voor extra bescherming tik je op Mijn sleutels beveiligen met een wachtwoord. Je vult het dan één keer in, elke keer dat je de app opent. Een verloren wachtwoord is niet te herstellen, maar je kunt je sleutels opnieuw toevoegen. Deel een sleutel nooit met iemand.
+## Een sleutel verwijderen
+Open Instellingen en dan Sleutel toevoegen. Zoek de AI en tik op Deze sleutel verwijderen. De AI gaat van tafel, en wat die schreef blijft staan. De sleutel zelf blijft werken tot je hem op de website van het bedrijf verwijdert.
+Wil je geen wachtwoord meer op je sleutels, tik dan op dezelfde pagina op Mijn sleutels niet meer beveiligen.
+## Waarom de app vraagt waar je woont
+Sommige bedrijven geven alleen in bepaalde delen van de wereld gratis sleutels. Je antwoord bepaalt welke AI’s als gratis worden getoond. De app vraagt nooit om je adres.
 ## In de gaten houden wat je uitgeeft
 CollabRater houdt niet bij wat de AI-bedrijven je in rekening brengen, omdat hun prijzen op elk moment kunnen veranderen. Bekijk je rekening op de website van elk bedrijf. Bij de meeste kun je daar een uitgavenlimiet instellen. Doe dat voordat je een betaalde sleutel gebruikt.
 
@@ -346,6 +380,11 @@ Tot 8 mensen zien en horen elkaar. Beeld en geluid zijn onderweg versleuteld. Co
 3. Tik op Kopiëren en stuur de uitnodiging naar de anderen.
 4. De anderen plakken ze op dezelfde plek en tikken op Deelnemen aan het gesprek.
 5. Als je het venster sluit, stopt het gesprek.
+## De knoppen in een videogesprek
+Microfoon: zet je geluid uit of aan.
+Camera: zet je beeld uit of aan.
+Andere camera: wisselt op een telefoon of tablet tussen de camera voor en achter.
+Ophangen: beëindigt het gesprek voor jou.
 ## Videogesprekken: hoe het werkt
 Deze knoppen openen Google Meet, Microsoft Teams of Zoom. Je gebruikt daar je eigen account, en dat bedrijf verzorgt het gesprek onder zijn eigen voorwaarden en prijzen.
 1. Open het menu en tik op Hulpmiddelen.
@@ -398,6 +437,11 @@ Vul je e-mailadres en een app-wachtwoord in, niet je gewone wachtwoord. Bij Gmai
 Opent Microsoft je mailbox niet? Open op outlook.com Instellingen, E-mail, Doorsturen en IMAP, en zet IMAP aan. Probeer het dan opnieuw.
 Tik op een bestand in een e-mail om het te openen. Daar kun je het aan je bericht toevoegen of opslaan. Een bestand dat de app niet kan tonen, wordt op je apparaat opgeslagen.
 Je apparaat praat rechtstreeks met je e-mailbedrijf, en B² ziet daar niets van. Het wachtwoord blijft vergrendeld op dit apparaat en zit niet in een back-up. De AI’s zien een e-mail alleen als je die aan een bericht toevoegt. Hier lezen verandert niets in je mailbox. Bij Microsoft meld je je aan op de eigen pagina van Microsoft, en CollabRater ziet je wachtwoord nooit.
+## Antwoorden, oudere e-mails vinden en loskoppelen
+Beantwoorden: opent een nieuwe e-mail aan de afzender. Je maakt hem af en verstuurt hem in je eigen e-mailapp.
+Oudere e-mails tonen: toont meer van je inbox.
+Opnieuw controleren: zoekt naar nieuwe e-mails.
+Deze e-mail loskoppelen: haalt je e-mailaccount en het wachtwoord uit CollabRater. Je e-mails blijven bij je e-mailbedrijf.
 
 # Werken met code
 ## Om code vragen
@@ -420,6 +464,13 @@ Het vak onder het berichtvak waarschuwt je als er nog vijf berichten of minder o
 De tijd telt terwijl je chat, één keer voor alles. Een uur met dertig bots is nog steeds één uur. De tijd pauzeert als er 10 minuten niets is gebeurd. Oude chats en plannen lezen kan altijd, ook als de uren op zijn.
 ## Wat je krijgt met het betaalde abonnement
 Het betaalde abonnement heeft geen tijdslimiet en geen daglimiet van 20 berichten. Open Instellingen en daarna Abonnementen om de prijs te zien. De winkel toont het exacte totaal voordat je betaalt. De prijs is voor de dienst van CollabRater, niet voor de AI-modellen. De AI-bedrijven bepalen nog steeds hun eigen limieten en kosten.
+## Elke maand verlengen
+Het betaalde abonnement wordt elke maand vanzelf verlengd, via de winkel waar je hebt betaald. Open Instellingen en dan Abonnementen om de datum te zien. Daar staat wanneer het abonnement wordt verlengd, of wanneer het eindigt als je hebt opgezegd.
+Als een betaling niet lukt, zegt CollabRater het je. Open Abonnementen en tik op ‘Opzeggen, kaart wijzigen of bonnen bekijken’. De eigen pagina van de winkel gaat open en daar kun je je kaart wijzigen of opzeggen. CollabRater ziet je kaartnummer nooit. Nadat je de kaart hebt gewijzigd, kan het even duren voordat de winkel het opnieuw probeert.
+Een abonnement wijzig je waar je het hebt gekocht. Is de knop er niet, open CollabRater dan op een apparaat met die winkel. Heb je op onze website betaald, log dan daar in.
+Tik daar op ‘Betalingsgeschiedenis’ om te zien wat je hebt betaald. De lijst toont elke betaling met de datum en de winkel, en het bedrag als de winkel het ons vertelt. Ook een mislukte betaling staat erin. Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.
+Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.
+Op al je apparaten samen kan maar één betaling tegelijk openstaan, zodat je niet twee keer betaalt. Staat er al een open, rond die daar dan af of wacht een uur.
 ## Opzeggen
 Zeg op in de winkel waar je hebt betaald. Je houdt het betaalde abonnement tot het einde van de maand. Als je je CollabRater-account verwijdert, stoppen de betalingen van de winkel niet, dus zeg eerst daar op.
 
