@@ -32,6 +32,23 @@ void main() {
     expect(parseProjectVoice('Bring in a ZIP file', 'en', buttons: {'Bring in a ZIP file': ProjectVoiceAction.importZip}), ProjectVoiceAction.importZip);
   });
 
+  test('Bengali: a letter heard wrong still finds the command, and "do not" finds none', () {
+    ProjectVoiceAction? meant(String heard, [String language = 'bn']) => parseProjectVoice(meantCommand(heard, language), language);
+    // What the real ear wrote down for a spoken command.
+    expect(meant('প্রজ্ঞাপের ফাইল পাঠাও'), ProjectVoiceAction.send);
+    expect(meant('শেষ উত্তর সংরক্ষণ কর'), ProjectVoiceAction.saveAnswer);
+    expect(meant('প্রকল্পগুলো খুলো'), ProjectVoiceAction.projects);
+    for (final words in ['প্রকল্পের ফাইল পাঠাও না', 'প্রকল্পের ফাইল পাঠিও না', 'প্রকল্পের ফাইল পাঠিওনা', 'প্রকল্পের সংস্করণ সরিও না',
+      'শেষ উত্তর কী ছিল', 'প্রকল্পের ফাইল কী', 'আজ খুব গরম', '']) {
+      expect(meant(words), isNull, reason: words);
+    }
+    for (final phrase in projectVoiceWords('bn').phrases) {
+      expect(meantCommand(phrase, 'bn'), phrase);
+    }
+    // Every other language stays exact.
+    expect(meant('Send project file', 'en'), isNull);
+  });
+
   testWidgets('recognition only fills text; a separate tap chooses the action', (tester) async {
     ProjectVoiceAction? result;
     await tester.pumpWidget(MaterialApp(

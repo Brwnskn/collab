@@ -188,6 +188,31 @@ void main() {
       }, timeout: patience);
     }
 
+    // Keep the original Bengali weather test and its unchanged 85% threshold.
+    // Exercise both regional tags and ordinary vocabulary (pani/jol can occur
+    // in either country). The bundled voice is the same for both; these are
+    // synthetic regressions, not evidence of authentic regional accents.
+    for (final (tag, said, speed) in const [
+      ('bn-BD', 'আজ খুব গরম। আমি একটু পানি খেতে চাই।', .95),
+      ('bn-IN', 'আজ খুব গরম। আমি একটু জল খেতে চাই।', 1.05),
+    ]) {
+      test('Bengali $tag conversation and local commands use the ear', () async {
+        final wav = await v.say(said, 'bn', 1, speed: speed);
+        expect(wav, isNotNull);
+        final samples = _asRecorded(wav!);
+        final clock = Stopwatch()..start();
+        final heard = await v.words(samples, language: tag);
+        // ignore: avoid_print
+        print('$tag normal ${_right(said, heard ?? '')} of 100, ${clock.elapsedMilliseconds} ms: $heard');
+        expect(_right(said, heard ?? ''), greaterThanOrEqualTo(85));
+        clock.reset();
+        final local = await v.wordsLocal(samples, language: tag);
+        // ignore: avoid_print
+        print('$tag local ${_right(said, local ?? '')} of 100, ${clock.elapsedMilliseconds} ms: $local');
+        expect(_right(said, local ?? ''), greaterThanOrEqualTo(85));
+      }, timeout: patience);
+    }
+
     test('faster and slower change how long it speaks', () async {
       const said = 'Help me plan a Saturday sale for a bike shop.';
       final slow = await v.say(said, 'en', 1, speed: .75), fast = await v.say(said, 'en', 1, speed: 1.3);
