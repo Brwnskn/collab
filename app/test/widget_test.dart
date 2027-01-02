@@ -116,6 +116,16 @@ class _PayApi extends PracticeApi {
   Future<String> manage(String token) async => refuse == null ? 'https://store.test/card' : throw ApiError(refuse!);
 }
 
+/// A server that takes its time, so somebody else can sign in meanwhile.
+class _SlowPayApi extends PracticeApi {
+  _SlowPayApi() : super(MemoryStore());
+  final answer = Completer<String>();
+  @override
+  Future<String> manage(String token) => answer.future;
+  @override
+  Future<String> checkout(String token) => answer.future;
+}
+
 class _FakeVoice extends FlutterTts {
   final said = <String>[];
   Future<void> Function()? onSpeak;
@@ -2459,13 +2469,44 @@ void main() {
       expect((pages, pay.news), (isEmpty, PayNews.noPage));
       expect(w.payNews, isTrue);
       w
-        ..payNewsSeen()
+        ..payNewsSeen(w.payTrouble!, w.visit)
         ..applyAccount(account(paid: false, problem: (store: 'google', since: 7)));
       expect(w.payNews, isFalse);
       w.applyAccount(account());
       w.applyAccount(account(paid: false, problem: (store: 'google', since: 8)));
       expect(w.payNews, isTrue, reason: 'another month, another failure');
       await end(tester, w, pay);
+    });
+
+    // ChatGPT's check, Jan 1, 2027.
+    test('closing one warning leaves a newer one, and another person\'s, unread', () {
+      final w = Workspace(Vault(null, MemoryStore()));
+      addTearDown(w.dispose);
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 7)));
+      final shown = w.payTrouble!, visit = w.visit;
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 8)));
+      w.payNewsSeen(shown, visit);
+      expect(w.payNews, isTrue, reason: 'the newer one was never on the screen');
+      w.applyAccount(const Account('b@example.com', paid: false, problem: (store: 'google', since: 7)));
+      expect(w.payNews, isTrue, reason: 'the same store and time, but another person');
+      w.payNewsSeen(w.payTrouble!, w.visit - 1);
+      expect(w.payNews, isTrue, reason: 'it was shown to the person before');
+    });
+
+    test('a payment page that arrives after somebody else signed in is not opened', () async {
+      final pages = <String>[];
+      var who = 'token-a';
+      for (final job in [(Pay p) => p.manage(), (Pay p) => p.buy()]) {
+        who = 'token-a';
+        final api = _SlowPayApi();
+        final pay = Pay(api, () => who, openPage: pages.add, openStore: pages.add, onPaid: () async {});
+        final doing = job(pay);
+        who = 'token-b';
+        api.answer.complete('https://pay.test/a');
+        await doing;
+        expect((pages, pay.news, pay.wentOut), (isEmpty, PayNews.none, false));
+        pay.dispose();
+      }
     });
 
     testWidgets('a phone opens only its own store, and a computer opens every one', (tester) async {

@@ -306,3 +306,63 @@ test('a failed renewal in a store is told, a pause is not, and each store opens 
   await w.app.recheck();
   assert.deepEqual([(await w.plan(c)).plan, (await w.plan(c)).problem.store], ['paid', 'microsoft']);
 });
+
+// ChatGPT's check, Jan 1, 2027.
+test('with a plan unpaid or paused in one store, no other store and not the website can sell a second one', async () => {
+  for (const state of ['IN_GRACE_PERIOD', 'ON_HOLD', 'PAUSED']) {
+    const w = setup();
+    const a = await w.join('a@example.com');
+    w.google[TOKEN] = w.googleSale(a.owner);
+    await w.buy(a, 'google', TOKEN);
+    w.google[TOKEN].subscriptionState = `SUBSCRIPTION_STATE_${state}`;
+    await w.googleNews(TOKEN);
+    for (const store of ['apple', 'microsoft', 'google']) {
+      assert.equal((await w.call('POST', '/v1/billing/store-start', { store }, a.token)).error, 'already_paid', `${state} ${store}`);
+    }
+    if (state !== 'IN_GRACE_PERIOD') assert.equal((await w.plan(a)).unresolved, 'google');
+    w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_EXPIRED';
+    await w.googleNews(TOKEN);
+    assert.equal((await w.plan(a)).unresolved, undefined);
+    assert.ok((await w.call('POST', '/v1/billing/store-start', { store: 'apple' }, a.token)).owner, 'it is over, so they can buy again');
+  }
+});
+
+test('one failed renewal keeps one number however often it is looked at, and the next failure gets another', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.buy(a, 'google', TOKEN);
+  const seen = [];
+  for (const state of ['IN_GRACE_PERIOD', 'ON_HOLD', 'ON_HOLD', 'ON_HOLD']) {
+    w.now += 2 * DAY;
+    w.google[TOKEN].subscriptionState = `SUBSCRIPTION_STATE_${state}`;
+    state === 'ON_HOLD' ? await w.app.recheck() : await w.googleNews(TOKEN);
+    seen.push((await w.plan(a)).problem.since);
+  }
+  assert.equal(new Set(seen).size, 1);
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.googleNews(TOKEN);
+  assert.equal((await w.plan(a)).problem, undefined);
+  w.now += DAY;
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_ON_HOLD';
+  await w.googleNews(TOKEN);
+  assert.notEqual((await w.plan(a)).problem.since, seen[0]);
+  assert.deepEqual((await w.call('DELETE', '/v1/account', null, a.token)).cancelInStore, ['google'], 'Google may still charge');
+  assert.equal(w.db.raw.prepare('SELECT count(*) AS n FROM failed_renewals').get().n, 0);
+});
+
+test('a purchase the store no longer knows stops being in the way after 60 days, and not before', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.buy(a, 'google', TOKEN);
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_ON_HOLD';
+  await w.googleNews(TOKEN);
+  delete w.google[TOKEN];
+  w.now += 59 * DAY;
+  await w.app.recheck();
+  assert.equal((await w.plan(a)).unresolved, 'google');
+  w.now += 2 * DAY;
+  await w.app.recheck();
+  assert.equal((await w.plan(a)).unresolved, undefined);
+});

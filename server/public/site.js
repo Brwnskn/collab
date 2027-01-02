@@ -65,11 +65,11 @@ function accountWords() {
 async function account() {
   me = await call('GET', '/v1/me');
   const paid = me.plan === 'paid';
-  // With a website payment to put right, a second one is refused. So there is the button for the card, and nothing to buy.
-  $('free').hidden = paid || me.problem?.store === 'stripe';
+  // A plan that is unpaid or paused, in any store, comes first. Until it is settled there is nothing else to buy.
+  $('free').hidden = paid || Boolean(me.unresolved);
   $('paid').hidden = !paid;
   $('problem').hidden = !me.problem;
-  $('manage').hidden = !paid && !me.problem;
+  $('manage').hidden = !paid && !me.unresolved;
   $('cancelNote').hidden = me.paidThrough === 'stripe';
   accountWords();
   show('account');

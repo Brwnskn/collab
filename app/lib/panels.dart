@@ -729,7 +729,7 @@ class PlanFacts extends StatelessWidget {
         listenable: Listenable.merge([w, w.pay]),
         builder: (context, _) {
           final t = T.of(context), plan = w.plan, problem = plan?.problem, pay = w.pay;
-          final store = problem?.store ?? plan?.store;
+          final store = problem?.store ?? plan?.store ?? plan?.unresolved;
           if (!w.selling || plan == null || store == null) return const SizedBox.shrink();
           final until = plan.paid ? plan.until : null;
           return Gap([
@@ -784,9 +784,10 @@ class _UpgradeState extends State<_Upgrade> {
         final price = _pay?.price ?? priceWords(context, widget.w.cents);
         // Nothing to buy yet.
         if (!widget.w.selling) return Gap([Text(t.payFor), Note(t.freeNow, key: const Key('freeNow'), icon: Icons.favorite_outline), Text(t.providerNotice)]);
-        // Whoever pays already has nothing to buy here. A website payment has to be put right, because a second one is refused.
-        final plan = widget.w.plan, problem = plan?.problem;
-        final buys = widget.w.practice || !((plan?.paid ?? false) || (problem != null && (problem.store == 'stripe' || (_pay?.canManage(problem.store) ?? false))));
+        // Whoever pays already has nothing to buy here. Neither has somebody whose plan in any store is unpaid or paused:
+        // that store may still charge, so it is settled there first.
+        final plan = widget.w.plan;
+        final buys = widget.w.practice || !((plan?.paid ?? false) || plan?.problem != null || plan?.unresolved != null);
         return Gap([
         PlanFacts(widget.w),
         Text(t.payFor),
@@ -834,7 +835,7 @@ class _UpgradeState extends State<_Upgrade> {
         ],
         if (_pay case final pay?) ...[
           if (pay.news == PayNews.busy) const LinearProgressIndicator(),
-          if (pay.news == PayNews.alreadyPaid && !widget.w.paid ? (problem == null ? t.payProblem : null) : payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
+          if (pay.news == PayNews.alreadyPaid && !widget.w.paid ? (buys ? t.errOther : null) : payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
           OutlinedButton(key: const Key('restorePlan'), onPressed: pay.news == PayNews.busy ? null : pay.restore, child: Text(t.payRestore)),
         ],
         Text(t.cancelNote, style: soft(context)),

@@ -35,7 +35,7 @@ class SignInResult {
 }
 
 class Account {
-  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true, this.store, this.renews = false, this.until, this.problem});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true, this.store, this.renews = false, this.until, this.problem, this.unresolved});
   final String email;
   final bool paid;
 
@@ -59,6 +59,9 @@ class Account {
 
   /// A renewal that was not paid: through which store, and until when the last payment counted. Null when all is well.
   final ({String store, int since})? problem;
+
+  /// The store with a subscription that is unpaid or paused but not over. Nothing else is sold until it is settled.
+  final String? unresolved;
 }
 
 class SignedInDevice {
@@ -189,6 +192,7 @@ class HttpApi extends Api {
       renews: data['renews'] == true,
       until: switch (data['until']) { final num ms => DateTime.fromMillisecondsSinceEpoch(ms.toInt()), _ => null },
       problem: switch (data['problem']) { {'store': final String store, 'since': final num since} => (store: store, since: since.toInt()), _ => null },
+      unresolved: data['unresolved'] as String?,
     );
   }
 

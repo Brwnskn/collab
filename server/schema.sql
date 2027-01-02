@@ -64,6 +64,15 @@ CREATE TABLE IF NOT EXISTS subscriptions (
   checked_at INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (source, external_id)
 );
+-- When a renewal was first found unpaid. It stays the same until the payment is put right, so the user is told once.
+CREATE TABLE IF NOT EXISTS failed_renewals (
+  source TEXT NOT NULL,
+  external_id TEXT NOT NULL,
+  account_id TEXT NOT NULL,
+  since INTEGER NOT NULL,
+  PRIMARY KEY (source, external_id)
+);
+
 CREATE INDEX IF NOT EXISTS subscriptions_account ON subscriptions (account_id, paid_until);
 
 -- How much of the free plan each account has used. One row each, no history.

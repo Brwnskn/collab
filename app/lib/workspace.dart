@@ -113,10 +113,16 @@ class Workspace extends ChangeNotifier {
 
   /// The failed renewal the user has already heard about, so each one is told once.
   String? _payTold;
-  String? get _payTrouble => switch (_account?.problem) { final p? => '${p.store} ${p.since}', _ => null };
-  bool get payNews => selling && _payTrouble != null && _payTrouble != _payTold;
-  void payNewsSeen() {
-    _payTold = _payTrouble;
+
+  /// This one failed renewal of this one person.
+  String? get payTrouble => switch (_account) { Account(:final email, problem: final p?) => '${email.trim().toLowerCase()} ${p.store} ${p.since}', _ => null };
+  bool get payNews => selling && payTrouble != null && payTrouble != _payTold;
+
+  /// Only the warning that was on the screen counts as seen. A newer one, or another person's, is still told.
+  /// [during] is [visit] from when it was shown.
+  void payNewsSeen(String shown, int during) {
+    if (during != visit) return;
+    _payTold = shown;
     changed(now: true);
   }
 
@@ -2500,6 +2506,7 @@ class Workspace extends ChangeNotifier {
     ownAis = [];
     usage = Usage();
     _paid = false;
+    _payTold = null;
     _voice = null;
     current = null;
     // What was only in the memory goes too. Nothing of one person is there for the next.

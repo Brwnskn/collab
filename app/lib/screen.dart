@@ -412,7 +412,7 @@ class _MainScreenState extends State<MainScreen> {
       _telling = false;
       return;
     }
-    final t = T.of(context);
+    final t = T.of(context), shown = w.payTrouble!, visit = w.visit;
     final look = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
@@ -426,8 +426,8 @@ class _MainScreenState extends State<MainScreen> {
       ),
     );
     _telling = false;
-    w.payNewsSeen();
-    if (look == true && mounted) unawaited(showUpgrade(context, w));
+    w.payNewsSeen(shown, visit);
+    if (look == true && mounted && visit == w.visit) unawaited(showUpgrade(context, w));
   }
 
   void _follow() {

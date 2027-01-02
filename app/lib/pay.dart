@@ -194,6 +194,8 @@ class Pay extends ChangeNotifier {
     _tell(PayNews.busy);
     try {
       final url = await api.manage(who);
+      // Somebody else signed in, or nobody is signed in, while the server answered. This page belongs to the person before.
+      if (_gone || token() != who) return _tell(PayNews.none);
       wentOut = true;
       open(url);
       _tell(PayNews.none);
@@ -261,11 +263,14 @@ class Pay extends ChangeNotifier {
       final s = shop;
       final page = openPage;
       if (page != null && (s == null || (price ??= await s.price()) == null)) {
-        page(await api.checkout(who));
+        final url = await api.checkout(who);
+        if (_gone || token() != who) return _tell(PayNews.none);
+        page(url);
         return _tell(PayNews.waiting);
       }
       if (s == null) return _tell(PayNews.notOpen);
       final start = await api.storeStart(who, s.store);
+      if (_gone || token() != who) return _tell(PayNews.none);
       if (!await s.buy(start.owner, ticket: start.ticket)) _tell(PayNews.notOpen);
     } on ApiError catch (e) {
       // There is a plan already, or a renewal to put right. The screen shows which once the account is fetched.

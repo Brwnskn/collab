@@ -166,9 +166,9 @@ test('the date, a renewal that failed, and the page to change the card', async (
   assert.deepEqual([(await plan()).until, (await plan()).renews, (await plan()).problem], [until, true, undefined]);
   w.now += 30 * DAY - 1000;
   await w.sub(me.id, { status: 'past_due' });
-  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', { store: 'stripe', since: until }]);
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', { store: 'stripe', since: until - 1000 }]);
   w.now += 2000;
-  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', { store: 'stripe', since: until }]);
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', { store: 'stripe', since: until - 1000 }]);
   assert.equal((await w.call('POST', '/v1/billing/manage', {}, me.token)).url, 'https://billing.stripe.com/x');
   await w.sub(me.id);
   assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', undefined], 'the card was changed');
