@@ -155,6 +155,9 @@ Sotto una risposta puoi chiedere ancora a quell’IA, o toccare Accetta questa r
 Apri il menu, tocca il nome dell’IA sotto Tavola rotonda e poi Istruzioni. Scrivi lì un compito breve, come «controlla i numeri» o «scrivi per principianti». È facoltativo e puoi cambiarlo quando vuoi.
 ## Lasciare che le IA ne discutano
 I Giri aggiuntivi tra le IA stabiliscono quanto le IA discutono prima che tu riceva la risposta. Con 0, ogni IA risponde una volta. Con 1, 2 o 3, prima si confrontano. Più giri richiedono più tempo, usano più messaggi e costano di più con la tua chiave.
+## CollabRater Tutor
+Tutor IA gratuito sul dispositivo per la guida di CollabRater. Nessuna chiave API né costo di utilizzo IA. Download facoltativo del modello: circa 491 MB; il gestore internet può addebitare i dati. Serve un dispositivo compatibile. Per le attività generali scegli tu un’altra IA.
+Lo trovi in “Scegli le tue IA”. Cerca l’argomento della guida adatto alla tua domanda e lo mostra parola per parola. Tutto il resto che chiedi va alle tue altre IA. Da lì puoi anche rimuoverlo per liberare spazio.
 
 # Le tue chiavi
 ## Che cos’è una chiave

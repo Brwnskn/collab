@@ -155,6 +155,9 @@ Po atsakymu gali to DI paklausti dar kartą arba bakstelėti „Priimti šį ats
 Atidaryk meniu, po Apskrituoju stalu paliesk DI vardą, tada Nurodymai. Įrašyk ten trumpą užduotį, pavyzdžiui, „tikrink skaičius“ arba „rašyk pradedantiesiems“. Tai neprivaloma, ir gali ją bet kada pakeisti.
 ## Leisk DI pasitarti
 Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakymą. Kai 0, kiekvienas DI atsako vieną kartą. Esant 1, 2 ar 3, jie pirmiausia apsikeičia mintimis. Daugiau ratų trunka ilgiau, sunaudoja daugiau žinučių ir su savo raktu kainuoja daugiau.
+## CollabRater Tutor
+Nemokamas įrenginyje veikiantis DI mokytojas, skirtas „CollabRater“ pagalbai. Nereikia API rakto ar DI naudojimo mokesčio. Pasirenkamas modelio atsisiuntimas: apie 491 MB; interneto tiekėjas gali apmokestinti duomenis. Reikia suderinamo įrenginio. Bendroms užduotims pasirink kitą DI.
+Jį rasi skiltyje „Pasirink savo DI“. Jis ieško pagalbos temos, kuri tinka tavo klausimui, ir parodo ją žodis žodin. Visi kiti tavo klausimai keliauja kitiems DI. Ten pat gali jį pašalinti ir atlaisvinti vietos.
 
 # Tavo paties raktai
 ## Kas yra raktas

@@ -774,5 +774,6 @@
   "projectLegend": "Vrstice s + so nove. Vrstic z − ni več.",
   "projectFileNew": "Nova datoteka",
   "projectFileGone": "Datoteke ni več",
-  "projectLineEnd": "↵ je prelom vrstice na koncu datoteke. \\r je konec vrstice v sistemu Windows."
+  "projectLineEnd": "↵ je prelom vrstice na koncu datoteke. \\r je konec vrstice v sistemu Windows.",
+  "tutorNotice": "Brezplačni UI učitelj na napravi za pomoč CollabRater. Brez ključa API ali stroškov uporabe UI. Izbirni prenos modela: približno 491 MB; ponudnik interneta lahko zaračuna podatke. Potrebna je združljiva naprava. Za splošna opravila izberi drugo UI."
 }

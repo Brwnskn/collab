@@ -155,6 +155,9 @@ Under ett svar kan du fråga den AI:n igen, eller trycka på Godta det här svar
 Öppna menyn, tryck på AI:ns namn under Runda bordet och sedan på Instruktioner. Skriv en kort uppgift där, till exempel ”kontrollera siffrorna” eller ”skriv för nybörjare”. Det är frivilligt, och du kan ändra det när som helst.
 ## Låt AI:erna diskutera
 Extra rundor mellan AI:erna bestämmer hur länge AI:erna diskuterar innan du får svaret. Med 0 svarar varje AI en gång. Med 1, 2 eller 3 pratar de fram och tillbaka först. Fler rundor tar längre tid, använder fler meddelanden och kostar mer med din egen nyckel.
+## CollabRater Tutor
+Gratis AI-handledare på enheten för CollabRaters hjälp. Ingen API-nyckel eller avgift för AI-användning. Valfri modellhämtning: cirka 491 MB; internetleverantören kan ta betalt för data. Kräver en kompatibel enhet. Välj själv en annan AI för allmänna uppgifter.
+Du hittar den under ”Välj dina AI:er”. Den letar upp det hjälpämne som passar din fråga och visar det ord för ord. Allt annat du frågar går till dina andra AI:er. Där kan du också ta bort den för att frigöra plats.
 
 # Dina egna nycklar
 ## Vad en nyckel är

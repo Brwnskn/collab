@@ -791,3 +791,4 @@
 796|Új fájl
 797|A fájl eltűnt
 798|A ↵ a sortörés a fájl végén. A \r a Windows sorvége.
+799|Ingyenes, készüléken futó MI-oktató a CollabRater súgójához. Nincs API-kulcs vagy MI-használati díj. A modell letöltése választható, kb. 491 MB; az internetszolgáltató adatdíjat számíthat fel. Kompatibilis készülék szükséges. Általános feladatokhoz válassz másik MI-t.

@@ -791,3 +791,4 @@
 796|Uusi tiedosto
 797|Tiedosto on poistettu
 798|↵ on rivinvaihto tiedoston lopussa. \r on Windowsin rivinvaihto.
+799|Maksuton laitteessa toimiva tekoälyopastaja CollabRaterin ohjeisiin. Ei API-avainta eikä tekoälyn käyttömaksuja. Valinnainen mallin lataus noin 491 Mt; operaattori voi veloittaa datasta. Vaatii yhteensopivan laitteen. Valitse itse toinen tekoäly yleisiin tehtäviin.

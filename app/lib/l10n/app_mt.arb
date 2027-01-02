@@ -774,5 +774,6 @@
   "projectLegend": "Il-linji b’+ huma ġodda. Il-linji b’− m’għadhomx hemm.",
   "projectFileNew": "Fajl ġdid",
   "projectFileGone": "Il-fajl m’għadux hemm",
-  "projectLineEnd": "↵ hija l-bidla tal-linja fi tmiem il-fajl. \\r hija tmiem ta’ linja tal-Windows."
+  "projectLineEnd": "↵ hija l-bidla tal-linja fi tmiem il-fajl. \\r hija tmiem ta’ linja tal-Windows.",
+  "tutorNotice": "Tutor tal-IA b’xejn fuq it-tagħmir għall-għajnuna ta’ CollabRater. Mingħajr ċavetta API jew ħlas għall-użu tal-IA. Tniżżil fakultattiv tal-mudell: madwar 491 MB; il-fornitur tal-internet jista’ jitlob ħlas għad-data. Jeħtieġ tagħmir kompatibbli. Għal xogħol ġenerali agħżel IA oħra."
 }

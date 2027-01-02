@@ -774,5 +774,6 @@
   "projectLegend": "Linjer med + er nye. Linjer med − er væk.",
   "projectFileNew": "Ny fil",
   "projectFileGone": "Filen er væk",
-  "projectLineEnd": "↵ er linjeskiftet i slutningen af filen. \\r er et Windows-linjeskift."
+  "projectLineEnd": "↵ er linjeskiftet i slutningen af filen. \\r er et Windows-linjeskift.",
+  "tutorNotice": "Gratis AI-vejleder på enheden til CollabRaters hjælp. Ingen API-nøgle eller AI-gebyrer. Valgfri modeldownload på ca. 491 MB; din internetudbyder kan opkræve betaling for data. Kræver en kompatibel enhed. Vælg selv en anden AI til almindelige opgaver."
 }

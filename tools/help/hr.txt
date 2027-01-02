@@ -155,6 +155,9 @@ Ispod odgovora možeš ponovno pitati taj AI ili dodirnuti Prihvati ovaj odgovor
 Otvori izbornik, dodirni ime AI ispod Okruglog stola, a zatim Upute. Ondje upiši kratak zadatak, na primjer „provjeravaj brojke” ili „piši za početnike”. Nije obavezno, a možeš ga promijeniti kad god želiš.
 ## Pusti AI da rasprave
 Dodatni krugovi između AI određuju koliko dugo AI raspravljaju prije nego što dobiješ odgovor. Uz 0 svaki AI odgovara jednom. Uz 1, 2 ili 3 najprije razmijene mišljenja. Više krugova traje dulje, troši više poruka i stoji više s vlastitim ključem.
+## CollabRater Tutor
+Besplatan AI vodič na uređaju za pomoć u CollabRateru. Bez API ključa i naknade za AI. Neobavezno preuzimanje modela oko 491 MB; pružatelj interneta može naplatiti podatke. Potreban je kompatibilan uređaj. Za opće zadatke odaberi drugi AI.
+Pronaći ćeš ga pod „Odaberi svoje AI“. Traži temu pomoći koja odgovara tvom pitanju i prikazuje je od riječi do riječi. Sve ostalo što pitaš ide tvojim drugim AI. Ondje ga možeš i ukloniti da oslobodiš prostor.
 
 # Tvoji vlastiti ključevi
 ## Što je ključ

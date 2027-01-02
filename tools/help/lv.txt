@@ -155,6 +155,9 @@ Zem atbildes vari šim MI pajautāt vēlreiz vai pieskarties Pieņemt šo atbild
 Atver izvēlni, zem Apaļā galda pieskaries MI vārdam un tad Norādījumi. Ieraksti tur īsu uzdevumu, piemēram, “pārbaudi skaitļus” vai “raksti iesācējiem”. Tas nav obligāti, un to vari mainīt jebkurā laikā.
 ## Ļauj MI to apspriest
 Papildu kārtas starp MI nosaka, cik ilgi MI apspriežas, pirms saņem atbildi. Ar 0 katrs MI atbild vienreiz. Ar 1, 2 vai 3 tie vispirms apmainās domām. Vairāk kārtu aizņem vairāk laika, izmanto vairāk ziņu un ar savu atslēgu maksā vairāk.
+## CollabRater Tutor
+Bezmaksas ierīcē darbojošs MI skolotājs CollabRater palīdzībai. Nav API atslēgas vai MI lietošanas maksas. Neobligāta modeļa lejupielāde: aptuveni 491 MB; interneta pakalpojumu sniedzējs var iekasēt maksu par datiem. Vajadzīga saderīga ierīce. Vispārīgiem uzdevumiem izvēlies citu MI.
+To atradīsi sadaļā “Izvēlies savus MI”. Tas meklē palīdzības tēmu, kas atbilst tavam jautājumam, un parāda to vārdu pa vārdam. Viss pārējais, ko jautā, nonāk pie taviem citiem MI. Turpat vari to arī noņemt, lai atbrīvotu vietu.
 
 # Tavas paša atslēgas
 ## Kas ir atslēga

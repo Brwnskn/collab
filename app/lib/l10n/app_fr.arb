@@ -774,5 +774,6 @@
   "projectLegend": "Les lignes avec + sont nouvelles. Les lignes avec − ont disparu.",
   "projectFileNew": "Nouveau fichier",
   "projectFileGone": "Le fichier a disparu",
-  "projectLineEnd": "↵ est le saut de ligne à la fin du fichier. \\r est une fin de ligne Windows."
+  "projectLineEnd": "↵ est le saut de ligne à la fin du fichier. \\r est une fin de ligne Windows.",
+  "tutorNotice": "Tuteur IA gratuit sur ton appareil pour l’aide de CollabRater. Sans clé API ni frais d’utilisation de l’IA. Téléchargement facultatif du modèle : environ 491 Mo ; ton fournisseur internet peut facturer les données. Appareil compatible requis. Pour les tâches générales, choisis toi-même une autre IA."
 }

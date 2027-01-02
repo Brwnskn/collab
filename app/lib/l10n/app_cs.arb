@@ -774,5 +774,6 @@
   "projectLegend": "Řádky s + jsou nové. Řádky s − už nejsou.",
   "projectFileNew": "Nový soubor",
   "projectFileGone": "Soubor už není",
-  "projectLineEnd": "↵ je konec řádku na konci souboru. \\r je konec řádku ve Windows."
+  "projectLineEnd": "↵ je konec řádku na konci souboru. \\r je konec řádku ve Windows.",
+  "tutorNotice": "Bezplatný AI průvodce nápovědou CollabRater přímo v zařízení. Bez klíče API a poplatků za AI. Volitelné stažení modelu: asi 491 MB; poskytovatel internetu může účtovat data. Vyžaduje kompatibilní zařízení. Pro obecné úkoly si vyber jinou AI."
 }

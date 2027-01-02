@@ -155,6 +155,9 @@ Pod odpowiedzią możesz dopytać tę AI albo dotknąć Przyjmij tę odpowiedź,
 Otwórz menu, dotknij nazwy AI pod Okrągły stół, a potem Instrukcje. Wpisz tam krótkie zadanie, na przykład „sprawdzaj liczby” albo „pisz dla początkujących”. Nie jest to konieczne i możesz to zmienić w każdej chwili.
 ## Pozwól AI to omówić
 Dodatkowe rundy między AI decydują, jak długo AI dyskutują, zanim dostaniesz odpowiedź. Przy 0 każda AI odpowiada raz. Przy 1, 2 lub 3 najpierw wymieniają się uwagami. Więcej rund trwa dłużej, zużywa więcej wiadomości i kosztuje więcej z własnym kluczem.
+## CollabRater Tutor
+Bezpłatny nauczyciel AI na urządzeniu do pomocy CollabRater. Bez klucza API i opłat za AI. Opcjonalne pobranie modelu: około 491 MB; dostawca internetu może naliczyć opłaty za dane. Wymagane zgodne urządzenie. Do ogólnych zadań wybierz samodzielnie inną AI.
+Znajdziesz go w „Wybierz swoje AI”. Szuka tematu pomocy, który pasuje do twojego pytania, i pokazuje go słowo w słowo. Wszystko inne, o co pytasz, trafia do twoich pozostałych AI. Tam możesz go też usunąć, aby zwolnić miejsce.
 
 # Twoje własne klucze
 ## Czym jest klucz

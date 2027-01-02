@@ -155,6 +155,9 @@ Pod odgovorom lahko to UI vprašaš znova ali tapneš Sprejmi ta odgovor, ko je 
 Odpri meni, pod Okroglo mizo tapni ime UI in nato Navodila. Tja napiši kratko nalogo, na primer »preverjaj številke« ali »piši za začetnike«. Ni obvezno, spremeniš pa jo lahko kadar koli.
 ## Naj se UI pogovorijo med sabo
 Dodatni krogi med UI določajo, kako dolgo UI razpravljajo, preden dobiš odgovor. Pri 0 vsaka UI odgovori enkrat. Pri 1, 2 ali 3 si najprej izmenjajo mnenja. Več krogov traja dlje, porabi več sporočil in s tvojim lastnim ključem stane več.
+## CollabRater Tutor
+Brezplačni UI učitelj na napravi za pomoč CollabRater. Brez ključa API ali stroškov uporabe UI. Izbirni prenos modela: približno 491 MB; ponudnik interneta lahko zaračuna podatke. Potrebna je združljiva naprava. Za splošna opravila izberi drugo UI.
+Najdeš ga pod »Izberi svoje UI«. Poišče temo pomoči, ki ustreza tvojemu vprašanju, in jo pokaže od besede do besede. Vse drugo, kar vprašaš, gre tvojim drugim UI. Tam ga lahko tudi odstraniš in sprostiš prostor.
 
 # Tvoji lastni ključi
 ## Kaj je ključ

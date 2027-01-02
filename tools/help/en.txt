@@ -160,6 +160,9 @@ Open the menu, tap the AI's name under the Round Table, then Instructions. Write
 ## Let the AIs talk it over
 AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, each AI answers once. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
 ! Follow-up rounds: A simple loop of three arrows between three AIs, with a counter going 1, 2, 3, and one final answer coming out.
+## CollabRater Tutor
+Free on-device AI tutor for CollabRater Help. No API key or AI usage charge. Optional model download: about 491 MB; your internet provider may charge for data. Requires a compatible device. For general AI work, choose another AI yourself.
+You find it under “Choose your AIs”. It looks for the Help topic that fits your question and shows it word for word. Everything else you ask goes to your other AIs. You can remove it there again to free the space.
 
 # Your own keys
 ## What a key is

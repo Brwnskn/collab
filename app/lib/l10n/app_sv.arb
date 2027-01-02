@@ -774,5 +774,6 @@
   "projectLegend": "Rader med + är nya. Rader med − är borta.",
   "projectFileNew": "Ny fil",
   "projectFileGone": "Filen är borta",
-  "projectLineEnd": "↵ är radbrytningen i slutet av filen. \\r är ett radslut i Windows."
+  "projectLineEnd": "↵ är radbrytningen i slutet av filen. \\r är ett radslut i Windows.",
+  "tutorNotice": "Gratis AI-handledare på enheten för CollabRaters hjälp. Ingen API-nyckel eller avgift för AI-användning. Valfri modellhämtning: cirka 491 MB; internetleverantören kan ta betalt för data. Kräver en kompatibel enhet. Välj själv en annan AI för allmänna uppgifter."
 }

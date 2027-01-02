@@ -791,3 +791,4 @@
 796|Nova datoteka
 797|Datoteke ni več
 798|↵ je prelom vrstice na koncu datoteke. \r je konec vrstice v sistemu Windows.
+799|Brezplačni UI učitelj na napravi za pomoč CollabRater. Brez ključa API ali stroškov uporabe UI. Izbirni prenos modela: približno 491 MB; ponudnik interneta lahko zaračuna podatke. Potrebna je združljiva naprava. Za splošna opravila izberi drugo UI.

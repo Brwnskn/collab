@@ -774,5 +774,6 @@
   "projectLegend": "Zeilen mit + sind neu. Zeilen mit − sind weg.",
   "projectFileNew": "Neue Datei",
   "projectFileGone": "Datei ist weg",
-  "projectLineEnd": "↵ ist der Zeilenumbruch am Ende der Datei. \\r ist ein Windows-Zeilenende."
+  "projectLineEnd": "↵ ist der Zeilenumbruch am Ende der Datei. \\r ist ein Windows-Zeilenende.",
+  "tutorNotice": "Kostenloser KI-Helfer auf deinem Gerät für die CollabRater-Hilfe. Kein API-Schlüssel und keine KI-Nutzungsgebühren. Optionaler Modelldownload: etwa 491 MB; dein Internetanbieter kann Datengebühren berechnen. Ein kompatibles Gerät ist nötig. Wähle für allgemeine KI-Aufgaben selbst eine andere KI."
 }

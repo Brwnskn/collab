@@ -774,5 +774,6 @@
   "projectLegend": "带 + 的行是新增的。带 − 的行已删除。",
   "projectFileNew": "新文件",
   "projectFileGone": "文件已删除",
-  "projectLineEnd": "↵ 是文件末尾的换行。\\r 是 Windows 的行结束符。"
+  "projectLineEnd": "↵ 是文件末尾的换行。\\r 是 Windows 的行结束符。",
+  "tutorNotice": "CollabRater 帮助的免费设备端 AI 导师。无需 API 密钥或 AI 使用费。可选模型下载约 491 MB，网络运营商可能收取流量费。需要兼容设备。进行一般任务时，请自行选择其他 AI。"
 }

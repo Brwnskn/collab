@@ -1461,5 +1461,6 @@
   "projectLegend": "Lines with + are new. Lines with − are gone.",
   "projectFileNew": "New file",
   "projectFileGone": "File is gone",
-  "projectLineEnd": "↵ is the line break at the end of the file. \\r is a Windows line ending."
+  "projectLineEnd": "↵ is the line break at the end of the file. \\r is a Windows line ending.",
+  "tutorNotice": "Free on-device AI tutor for CollabRater Help. No API key or AI usage charge. Optional model download: about 491 MB; your internet provider may charge for data. Requires a compatible device. For general AI work, choose another AI yourself."
 }

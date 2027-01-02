@@ -774,5 +774,6 @@
   "projectLegend": "Tá línte le + nua. Tá línte le − imithe.",
   "projectFileNew": "Comhad nua",
   "projectFileGone": "Tá an comhad imithe",
-  "projectLineEnd": "Is é ↵ an briseadh líne ag deireadh an chomhaid. Is deireadh líne Windows é \\r."
+  "projectLineEnd": "Is é ↵ an briseadh líne ag deireadh an chomhaid. Is deireadh líne Windows é \\r.",
+  "tutorNotice": "Teagascóir IS saor in aisce ar do ghléas do chabhair CollabRater. Gan eochair API ná táille úsáide IS. Íoslódáil roghnach an mhúnla: thart ar 491 MB; seans go ngearrfaidh do sholáthraí idirlín táille sonraí. Gléas comhoiriúnach de dhíth. Roghnaigh IS eile do ghnáthobair."
 }

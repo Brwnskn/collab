@@ -155,6 +155,9 @@ Onder een antwoord kun je die AI verder vragen, of op Dit antwoord aannemen tikk
 Open het menu, tik op de naam van de AI onder Ronde tafel en daarna op Instructies. Schrijf daar een korte taak, zoals “controleer de cijfers” of “schrijf voor beginners”. Het hoeft niet, en je kunt het altijd veranderen.
 ## De AI’s laten overleggen
 De Extra rondes tussen de AI’s bepalen hoe lang de AI’s overleggen voordat jij het antwoord krijgt. Met 0 antwoordt elke AI één keer. Bij 1, 2 of 3 wisselen ze eerst van gedachten. Meer rondes duren langer, gebruiken meer berichten en kosten meer met je eigen sleutel.
+## CollabRater Tutor
+Gratis AI-tutor op je apparaat voor de hulp van CollabRater. Geen API-sleutel of AI-gebruikskosten. Optionele modeldownload: ongeveer 491 MB; je internetprovider kan datakosten rekenen. Een geschikt apparaat is vereist. Kies voor algemene taken zelf een andere AI.
+Je vindt hem onder ‘Kies je AI’s’. Hij zoekt het onderwerp in de hulp dat bij je vraag past en toont het woord voor woord. Al het andere dat je vraagt gaat naar je andere AI’s. Je kunt hem daar ook weer verwijderen om ruimte vrij te maken.
 
 # Je eigen sleutels
 ## Wat een sleutel is

@@ -155,6 +155,9 @@ Por baixo de uma resposta podes questionar de novo essa IA, ou tocar em Aceitar 
 Abre o menu, toca no nome da IA por baixo de Mesa redonda e depois em Instruções. Escreve lá uma tarefa curta, como «verifica os números» ou «escreve para principiantes». É opcional, e podes mudá-la quando quiseres.
 ## Deixar as IA conversarem entre si
 As Rondas extra entre as IA decidem quanto tempo as IA debatem antes de receberes a resposta. Com 0, cada IA responde uma vez. Com 1, 2 ou 3, trocam ideias primeiro. Mais rondas demoram mais, usam mais mensagens e custam mais com a tua própria chave.
+## CollabRater Tutor
+Tutor de IA gratuito no dispositivo para a ajuda do CollabRater. Sem chave API nem taxas de utilização de IA. Download opcional do modelo: cerca de 491 MB; o fornecedor de internet pode cobrar pelos dados. Requer dispositivo compatível. Para tarefas gerais, escolhe outra IA.
+Encontra-lo em “Escolhe as tuas IA”. Procura o tema da ajuda que corresponde à tua pergunta e mostra-o palavra por palavra. Tudo o resto que perguntas vai para as tuas outras IA. Também o podes remover aí para libertar espaço.
 
 # As tuas próprias chaves
 ## O que é uma chave
