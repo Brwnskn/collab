@@ -32,21 +32,82 @@ void main() {
     expect(parseProjectVoice('Bring in a ZIP file', 'en', buttons: {'Bring in a ZIP file': ProjectVoiceAction.importZip}), ProjectVoiceAction.importZip);
   });
 
-  test('Bengali: a letter heard wrong still finds the command, and "do not" finds none', () {
-    ProjectVoiceAction? meant(String heard, [String language = 'bn']) => parseProjectVoice(meantCommand(heard, language), language);
-    // What the real ear wrote down for a spoken command.
-    expect(meant('প্রজ্ঞাপের ফাইল পাঠাও'), ProjectVoiceAction.send);
-    expect(meant('শেষ উত্তর সংরক্ষণ কর'), ProjectVoiceAction.saveAnswer);
-    expect(meant('প্রকল্পগুলো খুলো'), ProjectVoiceAction.projects);
-    for (final words in ['প্রকল্পের ফাইল পাঠাও না', 'প্রকল্পের ফাইল পাঠিও না', 'প্রকল্পের ফাইল পাঠিওনা', 'প্রকল্পের সংস্করণ সরিও না',
-      'শেষ উত্তর কী ছিল', 'প্রকল্পের ফাইল কী', 'আজ খুব গরম', '']) {
-      expect(meant(words), isNull, reason: words);
+  test('Bengali similarity offers suggestions only, not executable commands', () {
+    for (final (heard, action) in [
+      ('প্রজ্ঞাপের ফাইল পাঠাও', ProjectVoiceAction.send),
+      ('শেষ উত্তর সংরক্ষণ কর', ProjectVoiceAction.saveAnswer),
+      ('প্রকল্পগুলো খুলো', ProjectVoiceAction.projects),
+    ]) {
+      expect(parseProjectVoice(heard, 'bn'), isNull);
+      expect(suggestProjectVoiceCommand(heard, 'bn'), projectVoiceWords('bn').phrases[action.index]);
+    }
+    for (final words in [
+      'প্রকল্পের ফাইল পাঠাও না', 'প্রকল্পের ফাইল পাঠিও না', 'প্রকল্পের ফাইল পাঠিওনা',
+      'প্রকল্পের সংস্করণ সরিও না', 'প্রকল্পের ফাইল না পাঠাও',
+      'শেষ উত্তর কী ছিল', 'প্রকল্পের ফাইল কী', 'আজ খুব গরম', '',
+      'প্রকল্পের ফাইল পাঠাব?', 'প্রকল্পের সংস্করণ সরাব?',
+      'প্রকল্পের ফাইল পাঠাও?', 'প্রকল্পের সংস্করণ সরাও?',
+    ]) {
+      expect(parseProjectVoice(words, 'bn'), isNull, reason: words);
+      expect(suggestProjectVoiceCommand(words, 'bn'), isNull, reason: words);
     }
     for (final phrase in projectVoiceWords('bn').phrases) {
-      expect(meantCommand(phrase, 'bn'), phrase);
+      expect(parseProjectVoice(phrase, 'bn'), isNotNull);
+      expect(suggestProjectVoiceCommand(phrase, 'bn'), isNull);
     }
-    // Every other language stays exact.
-    expect(meant('Send project file', 'en'), isNull);
+    expect(suggestProjectVoiceCommand('Send project file', 'en'), isNull);
+    expect(parseProjectVoice('Send project files?', 'en'), isNull);
+  });
+
+  testWidgets('Bengali suggestion preserves raw speech and requires explicit selection', (tester) async {
+    ProjectVoiceAction? result;
+    const heard = 'প্রজ্ঞাপের ফাইল পাঠাও';
+    await tester.pumpWidget(MaterialApp(
+      supportedLocales: appLocales, localizationsDelegates: languageDelegates,
+      locale: const Locale('bn'),
+      home: Scaffold(body: Builder(builder: (context) => TextButton(
+        onPressed: () async {
+          result = await showProjectVoiceDialog(context,
+            listen: () async => heard, stop: () async {});
+        }, child: const Text('open command')))),
+    ));
+    await tester.tap(find.text('open command'));
+    await tester.pumpAndSettle();
+    final mic = find.byKey(const Key('project-command-mic'));
+    await tester.ensureVisible(mic);
+    await tester.tap(mic);
+    await tester.pumpAndSettle();
+    final input = find.byKey(const Key('project-command-text'));
+    final suggestion = find.byKey(const Key('project-command-suggestion'));
+    final run = find.byKey(const Key('project-command-run'));
+    expect(tester.widget<TextField>(input).controller!.text, heard);
+    expect(tester.widget<FilledButton>(run).onPressed, isNull);
+    expect(result, isNull);
+
+    await tester.ensureVisible(suggestion);
+    await tester.tap(suggestion);
+    await tester.pumpAndSettle();
+    // The raw transcript remains visible even after the user selects a guess.
+    expect(tester.widget<TextField>(input).controller!.text, heard);
+    expect(tester.widget<FilledButton>(run).onPressed, isNotNull);
+    expect(result, isNull);
+    // Editing invalidates the selection rather than retaining an old guess.
+    await tester.ensureVisible(input);
+    await tester.enterText(input, 'আজ খুব গরম');
+    await tester.pumpAndSettle();
+    expect(suggestion, findsNothing);
+    expect(tester.widget<FilledButton>(run).onPressed, isNull);
+
+    await tester.ensureVisible(mic);
+    await tester.tap(mic);
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(suggestion);
+    await tester.tap(suggestion);
+    await tester.pumpAndSettle();
+    await tester.tap(run);
+    await tester.pumpAndSettle();
+    expect(result, ProjectVoiceAction.send);
+    // Choosing a command still is not consent to send the files.
   });
 
   testWidgets('recognition only fills text; a separate tap chooses the action', (tester) async {

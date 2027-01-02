@@ -54,9 +54,14 @@ String _normalized(String text) => text.toLowerCase()
     .replaceAll(RegExp(r'[\p{P}\p{S}]', unicode: true), ' ')
     .replaceAll(RegExp(r'\s+'), ' ').trim();
 
+// A question is not an instruction, even when punctuation is all that
+// distinguishes it from a command. Do not erase this signal in normalization.
+bool _isQuestion(String text) => RegExp(r'[?？؟]').hasMatch(text);
+
 /// Closed vocabulary: no command embedded in another sentence is executed.
 /// With [buttons], the names on the app's own buttons count as well.
 ProjectVoiceAction? parseProjectVoice(String text, String language, {Map<String, ProjectVoiceAction> buttons = const {}}) {
+  if (_isQuestion(text)) return null;
   final words = projectVoiceWords(language), said = _normalized(text);
   final at = words.phrases.indexWhere((p) => _normalized(p) == said);
   if (at >= 0) return ProjectVoiceAction.values[at];
@@ -81,19 +86,25 @@ int _alike(String a, String b) {
   return max(0, (100 * (1 - row.last / from.length)).round());
 }
 
-/// What the microphone heard, or the command that was clearly meant. The Bengali ear often gets a letter or two wrong, and then a command
-/// that has to match exactly is never found. This is for Bengali only: in other languages "don't" can be one small part of a word.
-/// It only fills in the words. The user still sees the command and taps it, and sending and removing still ask.
-String meantCommand(String heard, String language) {
-  if (language != 'bn') return heard;
-  final said = _normalized(heard), count = said.split(' ').length;
-  // "Don't" comes last in Bengali, as a word of its own or at the end of one.
-  if (said.endsWith('না') || said.endsWith('নি')) return heard;
+/// A possible Bengali command, never an executable command or a replacement
+/// transcript. The recognizer can mishear even a negation. An approximate
+/// match must be consciously selected in the dialog before it can be used.
+String? suggestProjectVoiceCommand(String heard, String language) {
+  if (language != 'bn' || _isQuestion(heard) ||
+      parseProjectVoice(heard, language) != null) return null;
+  final said = _normalized(heard);
+  if (said.isEmpty || said.runes.length > 160) return null;
+  final tokens = said.split(' ');
+  // Handle common explicit negations, including common joined forms. This is
+  // not a complete grammar or a guarantee of recognizing every negation.
+  if (tokens.any((w) => const {'না', 'নি', 'নয়', 'নয়', 'নেই', 'নাহয়'}.contains(w)) ||
+      said.endsWith('না') || said.endsWith('নি')) return null;
   final found = [
     for (final p in projectVoiceWords(language).phrases)
-      if (_normalized(p).split(' ').length == count) (_alike(_normalized(p), said), p),
+      if (_normalized(p).split(' ').length == tokens.length) (_alike(_normalized(p), said), p),
   ]..sort((a, b) => b.$1.compareTo(a.$1));
-  if (found.isEmpty || found.first.$1 < 75 || (found.length > 1 && found.first.$1 - found[1].$1 < 15)) return heard;
+  if (found.isEmpty || found.first.$1 < 75 ||
+      (found.length > 1 && found.first.$1 - found[1].$1 < 15)) return null;
   return found.first.$2;
 }
 
@@ -115,6 +126,13 @@ class _ProjectVoiceDialog extends StatefulWidget {
 class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
   final _text = TextEditingController();
   bool _listening = false, _failed = false;
+  String? _suggestedPhrase;
+  bool _suggestionSelected = false;
+
+  void _clearSuggestion() {
+    _suggestedPhrase = null;
+    _suggestionSelected = false;
+  }
   @override
   void dispose() {
     _stop();
@@ -131,21 +149,34 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
 
   Future<void> _listen() async {
     if (_listening || widget.listen == null) return;
-    setState(() { _listening = true; _failed = false; });
+    setState(() {
+      _listening = true;
+      _failed = false;
+      _clearSuggestion();
+      _text.clear();
+    });
     String? words;
     try { words = await widget.listen!(); } catch (_) { words = null; }
     if (!mounted || !_listening) return;
     setState(() {
       _listening = false;
       _failed = words == null || words.trim().isEmpty;
-      if (!_failed) _text.text = meantCommand(words!, languageOf(context));
+      if (!_failed) {
+        // Preserve the recognizer's actual words. Only offer a separate
+        // suggestion; the action remains disabled until it is selected.
+        _text.text = words!;
+        _suggestedPhrase = suggestProjectVoiceCommand(words!, languageOf(context));
+      }
     });
   }
 
   @override
   Widget build(BuildContext context) {
     final t = T.of(context), language = languageOf(context);
-    final words = projectVoiceWords(language), action = parseProjectVoice(_text.text, language, buttons: {
+    final words = projectVoiceWords(language);
+    final actionText = _suggestionSelected && _suggestedPhrase != null
+        ? _suggestedPhrase! : _text.text;
+    final action = parseProjectVoice(actionText, language, buttons: {
       t.projectZip: ProjectVoiceAction.importZip,
       t.projectPick: ProjectVoiceAction.choose,
       t.projectSave: ProjectVoiceAction.saveAnswer,
@@ -157,14 +188,27 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
         Text(words.instructions),
         const SizedBox(height: 12),
         TextField(key: const Key('project-command-text'), controller: _text, enabled: !_listening,
-          onChanged: (_) => setState(() {}), decoration: InputDecoration(labelText: words.title)),
+          onChanged: (_) => setState(_clearSuggestion), decoration: InputDecoration(labelText: words.title)),
+        if (language == 'bn' && !_listening && _suggestedPhrase != null) ...[
+          const SizedBox(height: 8),
+          const Text('আপনি কি এই কমান্ডটি বলতে চেয়েছেন?'),
+          ChoiceChip(
+            key: const Key('project-command-suggestion'),
+            label: Text(_suggestedPhrase!),
+            selected: _suggestionSelected,
+            onSelected: (selected) => setState(() => _suggestionSelected = selected),
+          ),
+        ],
         if (widget.listen != null) IconButton(
           key: const Key('project-command-mic'), tooltip: t.listen,
           onPressed: _listening ? null : _listen, icon: const Icon(Icons.mic)),
         if (_listening) const LinearProgressIndicator(),
         if (_failed) Text(t.cannotListen),
         for (final phrase in words.phrases) TextButton(
-          onPressed: _listening ? null : () => setState(() => _text.text = phrase), child: Text(phrase)),
+          onPressed: _listening ? null : () => setState(() {
+            _clearSuggestion();
+            _text.text = phrase;
+          }), child: Text(phrase)),
       ]),
       actions: [
         TextButton(
