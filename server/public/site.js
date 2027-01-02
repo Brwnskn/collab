@@ -9,7 +9,7 @@ let ticket = null;
 // What the server says, and the words for it.
 const PROBLEMS = {
   adults_only: '@errAdults', bad_birth: '@errBirth', bad_email: '@errEmail', bad_code: '@errCode', emails_used_up: '@errEmailsUsed',
-  email_failed: '@errEmailFailed', payment_not_connected: '@storeNotConnected', payment_unavailable: '@payFailed', already_paid: '@planPaid',
+  email_failed: '@errEmailFailed', payment_not_connected: '@storeNotConnected', payment_unavailable: '@payFailed', already_paid: '@planPaid', purchase_open: '@payOpen',
   signed_out: '@signInAgain', confirm_email: '@signInAgain', needs_person: '@errNeedsPerson', slow_down: '@errWait',
 };
 const say = (text) => { $('message').textContent = text ?? ''; $('message').hidden = !text; };
@@ -58,16 +58,32 @@ function accountWords() {
   $('priceMonth').textContent = T('priceMonth', { price });
   $('dueToday').textContent = T('dueToday', { price });
   if (me.plan === 'paid') {
-    $('until').textContent = `${T('paidWith', { store: STORES[me.paidThrough] ?? me.paidThrough })} · ${T(me.renews ? 'renewsOn' : 'endsOn', { date: dateWords(me.until) })}`;
+    $('until').textContent = `${T('paidWith', { store: STORES[me.paidThrough] ?? me.paidThrough })} · ${me.renews && !me.problem ? T('renewsOn', { date: dateWords(me.until) }) : T('endsOn', { date: dateWords(me.until) })}`;
   }
 }
 
+// Every payment on a line of its own: the day, the amount, the store, and whether it failed.
+let bills = null;
+function showBills() {
+  $('billList').hidden = !bills;
+  if (!bills) return;
+  const line = (words) => Object.assign(document.createElement('p'), { textContent: words });
+  const amount = (b) => (b.millis === null ? null : (b.millis / 1000).toLocaleString(tag(), { style: 'currency', currency: b.currency }));
+  $('billList').replaceChildren(
+    ...(bills.length ? bills.map((b) => line([dateWords(b.at), amount(b), STORES[b.store] ?? b.store, b.failed && T('billNotPaid')].filter(Boolean).join(' · '))) : [line(T('billNone'))]),
+    line(T('billStore')), line(T('billNote')));
+}
+
 async function account() {
+  bills = null;
+  showBills();
   me = await call('GET', '/v1/me');
   const paid = me.plan === 'paid';
-  $('free').hidden = paid;
+  // A plan that is unpaid or paused, in any store, comes first. Until it is settled there is nothing else to buy.
+  $('free').hidden = paid || Boolean(me.unresolved);
   $('paid').hidden = !paid;
-  $('manage').hidden = me.paidThrough !== 'stripe';
+  $('problem').hidden = !me.problem;
+  $('manage').hidden = !paid && !me.unresolved;
   $('cancelNote').hidden = me.paidThrough === 'stripe';
   accountWords();
   show('account');
@@ -79,7 +95,7 @@ function months() {
   $('month').replaceChildren(...Array.from({ length: 12 }, (_, i) => new Option(new Date(2000, i, 1).toLocaleDateString(tag(), { month: 'long' }), i + 1)));
   if (picked) $('month').value = picked;
 }
-document.addEventListener('language', () => { months(); accountWords(); $('remove').dataset.sure = ''; });
+document.addEventListener('language', () => { months(); accountWords(); showBills(); $('remove').dataset.sure = ''; });
 document.querySelectorAll('[data-go]').forEach((button) => button.addEventListener('click', () => {
   if (button.closest('#welcome')) signup = null;
   show(button.dataset.go);
@@ -111,6 +127,7 @@ onSubmit('codeForm', async () => {
 });
 onClick('pay', async () => { location.assign((await call('POST', '/v1/billing/checkout', {})).url); });
 onClick('manage', async () => { location.assign((await call('POST', '/v1/billing/manage', {})).url); });
+onClick('bills', async () => { bills = bills ? null : (await call('GET', '/v1/billing/history')).payments; showBills(); });
 onClick('unblock', async () => {
   const result = await call('POST', '/v1/unblock', { ticket });
   if (result.url) { location.assign(result.url); return; }

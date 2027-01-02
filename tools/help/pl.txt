@@ -45,11 +45,35 @@ CollabRater działa w systemie Windows oraz na Androidzie 9 i nowszym.
 Nie musisz pamiętać żadnego hasła. W dni dużego ruchu nowe osoby mogą czekać na swoją kolej. Gdy przyjdzie twoja, wyślemy ci e-mail.
 ## Logowanie na innym urządzeniu
 Zainstaluj tam CollabRater, wybierz Mam już konto i wpisz ten sam e-mail. Twój plan przechodzi razem z tobą. Twoje czaty i dokumenty nie, bo zostają na urządzeniu, na którym powstały. Aby je przenieść, użyj Utwórz kopię zapasową na starym urządzeniu i Przywróć na nowym.
+## Zobacz, gdzie jesteś zalogowany
+Dotknij małej postaci u góry menu, aby otworzyć Twoje konto. W części Zalogowane urządzenia widzisz każde urządzenie, które używa twojego konta.
+Wyloguj się wylogowuje to urządzenie. Wyloguj się wszędzie wylogowuje wszystkie.
 ## Twój pierwszy czat
 1. Dotknij Wybierz swoje AI, potem wybranej AI, i wczytaj jej klucz. Wtedy zasiądzie przy twoim stole.
 2. Wpisz, czego chcesz, w polu wiadomości.
 3. Dotknij Wyślij.
 Żadna AI nie kieruje stołem. Każda odpowiada, a ty decydujesz.
+
+# Poznaj stół
+## Niech CollabRater cię nauczy
+CollabRater może objaśnić ci stół na głos, krok po kroku. Nie potrzebuje do tego żadnej AI ani klucza.
+1. Otwórz menu, dotknij Więcej, a potem Pomoc.
+2. Dotknij Objaśnij mi stół. Każdy krok jest czytany na głos, a słowa są na ekranie.
+3. Dotknij Dalej, Wstecz albo Posłuchaj jeszcze raz. Zatrzymaj głosy wycisza.
+Każdy temat w tej pomocy ma Posłuchaj. Dotknij tego, a CollabRater objaśni ci tę funkcję na głos.
+Na końcu dotknij Zapytaj o CollabRater i napisz swoje pytanie. Wtedy jedna AI przy twoim stole wyjaśni to na podstawie tej pomocy. Możesz też po prostu zapytać w każdej chwili, pisemnie lub głosem. Jeśli AI mówi coś innego niż ta pomoc, kieruj się pomocą.
+## Ty jesteś gospodarzem
+To jest twój stół. Ty jesteś gospodarzem i decydujesz, które AI tu siedzą i co każda robi. Żadna AI nie rządzi.
+## Zaproś AI do stołu
+Otwórz menu i dotknij Wybierz swoje AI. Potem dotknij jednej z AI. Jeśli nie ma jeszcze klucza, CollabRater pokaże ci, jak go zdobyć. Niektóre firmy dają klucz za darmo. Ze swoim kluczem AI zajmuje miejsce.
+## Zadaj pytanie
+Pisz w polu wiadomości i dotknij Wyślij. Odpowiada każda AI przy stole. Aby zapytać tylko jedną, dotknij najpierw jej pola. Aby mówić zamiast pisać, dotknij Rozmowa głosowa.
+## Porównaj odpowiedzi
+Każda AI ma swój kolor, więc zawsze widzisz, kto mówi. Spójrz na źródła pod odpowiedzią. Gdy któraś ci się podoba, dotknij Przyjmij tę odpowiedź. Dzięki Połącz w jedną odpowiedź zrobisz z nich wszystkich jedną odpowiedź.
+## Zamień AI albo porozmawiaj z nią sam na sam
+Otwórz menu i dotknij nazwy AI. Zamień oddaje jej miejsce innej AI, która dostaje dotychczasową rozmowę. Prywatnie pozwala ci rozmawiać z tą AI sam na sam.
+## Znajdź swoją pracę i uzyskaj pomoc
+W menu znajdziesz Gotowe prace oraz Biblioteka ze swoimi zdjęciami i plikami. Twoje czaty zostają na tym urządzeniu. Jeśli nie wiesz, jak coś działa, zapytaj AI przy swoim stole albo otwórz Pomoc w Więcej.
 
 # Okrągły stół
 ## Czym jest Okrągły stół
@@ -70,7 +94,7 @@ Małe twarze na górze mają te same kolory. Są narysowane, to nie są prawdziw
 Aby zmienić kolor AI, otwórz menu, dotknij nazwy AI pod Okrągły stół, dotknij Kolor i wybierz jeden ze 160. Aby zobaczyć kolor każdego chatbota, otwórz menu, dotknij Więcej, a potem Kolory chatbotów. Wiadomości, które AI już napisała, zachowują dawny kolor.
 Gdy dwa AI przy stole są podobne, aplikacja robi jedno jaśniejsze, a drugie ciemniejsze. Przy trzech lub więcej prosi o wybranie innego koloru dla jednego z nich. Po wyjściu z czatu każde AI wraca do swojego koloru.
 ## Dodawanie lub usuwanie AI
-Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Jedna AI zawsze zostaje. Najpierw poczekaj, aż AI skończą odpowiadać. Na telefonie lub tablecie z Androidem są cztery miejsca dla AI, żeby nie czekać zbyt długo na odpowiedzi. Na komputerze lub Chromebooku aplikacja sprawdza pamięć i procesor i sama wybiera liczbę, około ośmiu na zwykłym laptopie. Przy 3 GB pamięci są trzy miejsca. Przy mniejszej CollabRater nie działa. Potrzebny jest też procesor z co najmniej 2 rdzeniami. Dotyczy to każdego planu, także darmowego. Jeśli w czacie z większego urządzenia jest więcej AI, niż się tu mieści, ostatnie odchodzą od stołu. To, co powiedziały, zostaje w czacie. Dotknij strzałki obok nazwy AI, aby otworzyć stronę jej firmy, na której dostaniesz klucz.
+Aby dodać AI, dotknij Wybierz swoje AI pod Okrągły stół i zaznacz ją. AI bez klucza potrzebuje najpierw swojego klucza. Aby ją usunąć, dotknij X w jej ramce. Ustawienia — AI w nowym czacie: Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu. Najpierw poczekaj, aż AI skończą odpowiadać. Na telefonie lub tablecie z Androidem są cztery miejsca dla AI, żeby nie czekać zbyt długo na odpowiedzi. Na komputerze lub Chromebooku aplikacja sprawdza pamięć i procesor i sama wybiera liczbę, około ośmiu na zwykłym laptopie. Przy 3 GB pamięci są trzy miejsca. Przy mniejszej CollabRater nie działa. Potrzebny jest też procesor z co najmniej 2 rdzeniami. Dotyczy to każdego planu, także darmowego. Jeśli w czacie z większego urządzenia jest więcej AI, niż się tu mieści, ostatnie odchodzą od stołu. To, co powiedziały, zostaje w czacie. Dotknij strzałki obok nazwy AI, aby otworzyć stronę jej firmy, na której dostaniesz klucz.
 ## Cztery przyciski pod nazwą AI
 Otwórz menu i dotknij nazwy AI pod Okrągły stół. Rozwiną się cztery przyciski. Zobaczysz je też po otwarciu ramki AI.
 Instrukcje: powiedz AI, jakie ma zadanie w tym czacie.
@@ -115,6 +139,11 @@ Nie wszystkie aplikacje działają tak samo. Jedne pracują dalej w tle, a inne 
 Możesz to sprawdzić w ustawieniach telefonu: Aplikacje, a potem CollabRater. Zużycie baterii nie może być ograniczone, a powiadomienia muszą być dozwolone. Telefon musi być włączony i mieć internet. Jeśli twoje klucze są zablokowane hasłem, praca czeka, aż otworzysz aplikację.
 Jeśli wybrane AI nie jest gotowe, na przykład brakuje jego klucza, praca nie zostaje wykonana i aplikacja o tym mówi. Żadne inne AI nie zajmuje miejsca.
 ## Finanse osobiste
+Zapisuj, co przychodzi, a co wychodzi, i sprawdzaj, ile zostaje w tym miesiącu.
+1. Otwórz menu, dotknij Więcej, a potem Finanse osobiste.
+2. Wybierz Wydatek albo Wpływ.
+3. Wpisz kwotę i na co była, a potem dotknij Dodaj.
+U góry widzisz Zostało w tym miesiącu. Aby usunąć wpis, dotknij X obok niego.
 Widzisz to tylko ty. Zostaje na tym urządzeniu i żadna AI tego nie czyta.
 ## Dodaj dowolną AI
 Brakuje jakiejś AI? Jeśli jej firma ma adres dla aplikacji, który działa jak adres OpenAI, możesz ją tu dodać. Adres i klucz znajdziesz na stronie firmy.
@@ -126,6 +155,9 @@ Pod odpowiedzią możesz dopytać tę AI albo dotknąć Przyjmij tę odpowiedź,
 Otwórz menu, dotknij nazwy AI pod Okrągły stół, a potem Instrukcje. Wpisz tam krótkie zadanie, na przykład „sprawdzaj liczby” albo „pisz dla początkujących”. Nie jest to konieczne i możesz to zmienić w każdej chwili.
 ## Pozwól AI to omówić
 Dodatkowe rundy między AI decydują, jak długo AI dyskutują, zanim dostaniesz odpowiedź. Przy 0 każda AI odpowiada raz. Przy 1, 2 lub 3 najpierw wymieniają się uwagami. Więcej rund trwa dłużej, zużywa więcej wiadomości i kosztuje więcej z własnym kluczem.
+## CollabRater Tutor
+Bezpłatny nauczyciel AI na urządzeniu do pomocy CollabRater. Bez klucza API i opłat za AI. Opcjonalne pobranie modelu: około 491 MB; dostawca internetu może naliczyć opłaty za dane. Wymagane zgodne urządzenie. Do ogólnych zadań wybierz samodzielnie inną AI.
+Znajdziesz go w „Wybierz swoje AI”. Szuka tematu pomocy, który pasuje do twojego pytania, i pokazuje go słowo w słowo. Wszystko inne, o co pytasz, trafia do twoich pozostałych AI. Tam możesz go też usunąć, aby zwolnić miejsce.
 
 # Twoje własne klucze
 ## Czym jest klucz
@@ -165,11 +197,16 @@ Google AI Pro obejmuje 10 dolarów miesięcznie w środkach Gemini, a Ultra 40 l
 4. W CollabRater otwórz Ustawienia, a potem Dodaj klucz. Wklej klucz przy Gemini i dotknij Sprawdź i zapisz.
 Gdy środki się skończą, Google używa następnie twojej wpłaty.
 ## Jak wydawać mniej na własnym kluczu
-Do drobnych zadań używaj darmowych AI, a płatną zostaw na to, co trudne, na przykład na prowadzenie grupy. Krótkie czaty kosztują mniej niż długie, bo wcześniejsze wiadomości są za każdym razem wysyłane ponownie.
+Do drobnych zadań używaj darmowych AI, a płatną zostaw na to, co trudne, na przykład na sprawdzanie pracy innych. Krótkie czaty kosztują mniej niż długie, bo wcześniejsze wiadomości są za każdym razem wysyłane ponownie.
 ## Kto odpowiada za twoje klucze
 Ty. CollabRater nie wydaje kluczy i nie odpowiada za nie, za sposób ich użycia ani za ich koszt. Przestrzegaj zasad firmy, która dała ci klucz, i nigdy go nie udostępniaj.
 ## Dbaj o bezpieczeństwo kluczy
 Twoje klucze są zablokowane na tym urządzeniu i nigdy nie trafiają do CollabRater. Aby je dodatkowo ochronić, dotknij Zabezpiecz moje klucze hasłem. Potem wpisujesz je raz przy każdym otwarciu aplikacji. Zgubionego hasła nie da się odzyskać, ale możesz dodać klucze ponownie. Nigdy nikomu nie udostępniaj klucza.
+## Usuń klucz
+Otwórz Ustawienia, a potem Dodaj klucz. Znajdź AI i dotknij Usuń ten klucz. Odejdzie od stołu, a to, co napisała, zostanie. Sam klucz działa dalej, dopóki nie usuniesz go na stronie firmy.
+Jeśli nie chcesz już hasła do swoich kluczy, dotknij Nie zabezpieczaj już moich kluczy na tej samej stronie.
+## Dlaczego aplikacja pyta, gdzie mieszkasz
+Niektóre firmy dają darmowe klucze tylko w niektórych częściach świata. Twoja odpowiedź decyduje, które AI są pokazane jako darmowe. Aplikacja nigdy nie pyta o twój adres.
 ## Pilnuj wydatków
 CollabRater nie śledzi, ile pobierają od ciebie firmy AI, bo ich ceny mogą się zmienić w każdej chwili. Sprawdzaj rachunek na stronie każdej firmy. Większość z nich pozwala ustawić tam limit wydatków. Zrób to, zanim użyjesz płatnego klucza.
 
@@ -346,6 +383,11 @@ Do 8 osób widzi się i słyszy nawzajem. Obraz i dźwięk są po drodze zaszyfr
 3. Dotknij Kopiuj i wyślij zaproszenie pozostałym.
 4. Pozostali wklejają je w tym samym miejscu i dotykają Dołącz do rozmowy.
 5. Gdy zamkniesz okno, rozmowa się kończy.
+## Przyciski w rozmowie wideo
+Mikrofon: wyłącza lub włącza twój dźwięk.
+Aparat: wyłącza lub włącza twój obraz.
+Druga kamera: przełącza między przednią a tylną kamerą w telefonie lub tablecie.
+Rozłącz się: kończy rozmowę po twojej stronie.
 ## Rozmowy wideo: jak działają
 Te przyciski otwierają Google Meet, Microsoft Teams lub Zoom. Używasz tam własnego konta, a rozmowę prowadzi ta firma, według własnych warunków i cen.
 1. Otwórz menu i dotknij Narzędzia.
@@ -398,6 +440,11 @@ Wpisz swój adres e-mail i hasło aplikacji, a nie zwykłe hasło. Gmail, Yahoo 
 Microsoft nie otwiera twojej skrzynki? Na outlook.com otwórz Ustawienia, Poczta, Przesyłanie dalej i IMAP, a potem włącz IMAP. Następnie spróbuj ponownie.
 Dotknij pliku w e-mailu, aby go otworzyć. Stamtąd możesz dodać go do swojej wiadomości albo zapisać. Plik, którego aplikacja nie może pokazać, zostaje zapisany na twoim urządzeniu.
 Twoje urządzenie rozmawia bezpośrednio z twoją firmą pocztową, a B² niczego z tego nie widzi. Hasło pozostaje zablokowane na tym urządzeniu i nie ma go w kopii zapasowej. AI widzą e-mail tylko wtedy, gdy dodasz go do wiadomości. Czytanie tutaj niczego nie zmienia w twojej skrzynce. W przypadku Microsoftu logujesz się na jego własnej stronie, a CollabRater nigdy nie widzi twojego hasła.
+## Odpowiedz, znajdź starsze e-maile i odłącz
+Odpowiedz: otwiera nowy e-mail do nadawcy. Kończysz go i wysyłasz we własnej aplikacji pocztowej.
+Pokaż starsze e-maile: pokazuje więcej z twojej skrzynki.
+Sprawdź ponownie: szuka nowych e-maili.
+Odłącz ten e-mail: usuwa z CollabRater twoje konto e-mail i jego hasło. Twoje e-maile zostają u twojego dostawcy poczty.
 
 # Praca z kodem
 ## Prośba o kod
@@ -411,6 +458,35 @@ Otwórz Projekty i dotknij Nowy projekt. Projekt zawiera czaty, dokumenty i plik
 ## Przenoszenie lub usuwanie
 Aby przenieść czat, dotknij trzech kropek obok niego, a potem Przenieś do projektu. Usunięcie projektu usuwa jego pliki, ale czaty i dokumenty zostają.
 
+# Wspólne pliki projektu
+## Dodaj plik ZIP
+1. Otwórz Projekty i wybierz swój projekt.
+2. Stuknij „Dodaj plik ZIP” i wybierz plik ZIP.
+3. Zobacz, ile plików znaleziono i jak są duże. Stuknij „Zapisz”, aby je zapisać.
+ZIP jest czytany na twoim urządzeniu. Żadna AI go nie dostaje i nic w nim nie jest uruchamiane. Wchodzą tylko tekst i kod. Obrazy i inne pliki zostają na zewnątrz. Jeśli ZIP jest za duży albo nie da się go odczytać, nic nie zostanie zapisane. Aby usunąć wersję, stuknij X obok niej w projekcie.
+## Udostępnij pliki AI
+1. W części Projekty otwórz swój projekt i stuknij „Nowy czat”.
+2. Stuknij przycisk plus, potem „Pliki”, potem „Wybierz pliki projektu”.
+3. Zaznacz pliki. Liczby u góry pokazują, ile miejsca zajęto.
+4. Stuknij „Dodaj do mojej wiadomości”, napisz pytanie i wyślij je.
+Każda AI, która odpowiada, dostaje zaznaczone pliki i żadnych innych. Długi plik jest podzielony na części, więc zaznacz te, których potrzebujesz. Pliki idą tylko z tą jedną wiadomością. Do następnego pytania zaznacz je ponownie. To, ile się zmieści, zależy od AI przy stole. Niektóre darmowe przyjmują znacznie mniej.
+Jeśli zaznaczysz więcej, niż się zmieści, CollabRater sam wyśle to w kilku wiadomościach, jedna po drugiej, a potem poprosi o jedną odpowiedź na wszystko. Najpierw pokaże liczbę wiadomości. Stuknij Stop, aby zakończyć wcześniej.
+## Zapisz kod napisany przez AI
+Pod odpowiedzią AI stuknij „Zapisz w projekcie”. Nadaj nazwę z rozszerzeniem, na przykład answer.md lub main.dart. Cała odpowiedź zostaje w projekcie dokładnie tak, jak ją napisano. Potem zaznacz ją w następnej wiadomości, a inna AI może ją sprawdzić. Działa to tylko w czacie, który należy do projektu.
+## Porównaj dwie wersje
+Każdy ZIP i każda zapisana odpowiedź ma odcisk palca, zwany SHA-256: ciąg liter i cyfr. Ten sam odcisk oznacza, że nic się nie zmieniło. Nowa wersja nigdy nie zastępuje starej. Aby zobaczyć zmiany, otwórz projekt i stuknij „Zobacz, co się zmieniło”. Wiersze z + są nowe. Wierszy z − już nie ma. ↵ to znak nowego wiersza na końcu pliku. \r to zakończenie wiersza w Windows. Żadna AI nie jest pytana, więc nic to nie kosztuje. Zaznacz starą i nową część w jednej wiadomości i zapytaj AI, co się zmieniło.
+## Ile kosztują udostępnione pliki
+Dodawanie, zapisywanie i wybieranie plików jest bezpłatne. Gdy je wyślesz, każda AI, która odpowiada, czyta je twoim kluczem, a jej firma może pobrać opłatę. Więcej plików i więcej AI kosztuje więcej, więc zaznaczaj tylko to, co potrzebne. CollabRater nie ustawia limitu wydatków. Zajrzyj na swoje konto w firmie AI i ustaw limit tam, jeśli to możliwe.
+## Chroń tajne pliki
+Aplikacja pomija pliki, w których często są tajne dane, takie jak .env i pliki z kluczami, oraz pliki, w których znajdzie określone klucze. Nie znajdzie każdej tajemnicy. Przed wysłaniem sprawdź, czy w pliku nie ma haseł, nazwisk lub adresów. Pliki pozostają zablokowane na tym urządzeniu, dopóki nie wyślesz ich do AI.
+## Ty zatwierdzasz każdą zmianę
+Żadna AI nie może zmienić twoich plików. Odpowiedź to tylko propozycja. Przeczytaj ją, daj innej AI do sprawdzenia i zdecyduj. Jeśli jej chcesz, zapisz ją jako nową wersję. Stara zostaje. Aby użyć jej w prawdziwym projekcie, stuknij Kopiuj i wstaw ją tam.
+## Zapytaj AI, jak to działa
+Zapytaj dowolną AI przy stole własnymi słowami, na przykład: „Jak dodać plik ZIP?” CollabRater daje AI tę pomoc razem z twoim pytaniem, a ona wyjaśnia krok po kroku. Możesz też stuknąć Posłuchaj przy każdym temacie tutaj, a CollabRater przeczyta go na głos bez AI.
+## Polecenia głosowe projektu
+Stuknij przycisk plus, potem „Polecenia głosowe projektu”. Powiedz lub wpisz polecenie z listy i sprawdź tekst przed kontynuacją. Wysyłanie i usuwanie wymagają potwierdzenia. Mikrofon używa tylko zainstalowanego lokalnego rozpoznawania; inaczej pisz lub użyj dyktowania zgodnie z zasadami prywatności urządzenia. Wybieranie i przeglądanie otwierają listę plików. Przy usuwaniu najpierw wybierz wersję.
+Otwórz projekty · Otwórz bieżący projekt · Importuj ZIP · Wybierz pliki projektu · Przejrzyj pliki projektu · Wyślij pliki projektu · Zapisz ostatnią odpowiedź · Usuń wersję projektu · Pomoc projektu.
+
 # Plany i limity
 ## Co daje darmowy plan
 Masz 10 godzin aktywnego czasu tygodniowo, na własnych kluczach. Czas liczy się także wtedy, gdy pracuje dla ciebie zespół botów. Możesz wykorzystać wszystko naraz albo około 1 godziny i 26 minut dziennie. Gdy czas się skończy, czat zatrzymuje się do poniedziałku. Pozostałe wiadomości i czas są w jednym polu, każde w osobnej linii. Obie wartości maleją w miarę używania.
@@ -420,6 +496,13 @@ Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mn
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan
 Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
+## Odnawianie co miesiąc
+Płatny plan odnawia się sam co miesiąc przez sklep, w którym płacisz. Aby zobaczyć datę, otwórz Ustawienia, potem Plany. Jest tam napisane, kiedy plan się odnowi albo kiedy się skończy, jeśli z niego zrezygnujesz.
+Jeśli płatność się nie powiedzie, CollabRater ci o tym powie. Otwórz Plany i stuknij „Anuluj, zmień kartę lub zobacz rachunki”. Otworzy się strona samego sklepu, gdzie możesz zmienić kartę lub zrezygnować. CollabRater nigdy nie widzi numeru twojej karty. Po zmianie karty może minąć trochę czasu, zanim sklep spróbuje ponownie.
+Plan zmienia się tam, gdzie został kupiony. Jeśli przycisku nie ma, otwórz CollabRater na urządzeniu z tym sklepem. Jeśli płacisz na naszej stronie, zaloguj się tam.
+Aby zobaczyć, co zostało zapłacone, stuknij tam „Historia płatności”. Lista pokazuje każdą płatność z datą i sklepem oraz kwotę, gdy sklep nam ją poda. Jest na niej też płatność, która się nie powiodła. Podatek, zwroty i rachunki są na stronie samego sklepu.
+Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.
+Na wszystkich twoich urządzeniach naraz może być rozpoczęta tylko jedna płatność, aby uniknąć podwójnej zapłaty. Jeśli jedna jest już rozpoczęta, dokończ ją tam albo poczekaj godzinę.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 

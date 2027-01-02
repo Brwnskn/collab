@@ -5,7 +5,7 @@ import 'dart:math' show min;
 import 'package:ffi/ffi.dart';
 import 'package:flutter/services.dart' show MethodChannel;
 
-/// How many AIs fit at the table. Carl, Dec 31, 2026: the memory and the processor decide the most, not the plan. The user can always have fewer, down to one.
+/// How many AIs fit at the table. Carl, Dec 31, 2026: the memory and the processor decide the most, not the plan. The user can always have fewer, down to zero.
 /// An Android phone or tablet never seats more than four. A Chromebook counts as a computer.
 /// A device that can't seat three can't run the app.
 class TableSize {

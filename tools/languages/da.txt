@@ -582,6 +582,17 @@
 595|Ved jura eller medicin er et svar kun et udgangspunkt. Spørg en advokat eller en læge.
 596|Disse AI’er har farver, der ligner hinanden. Vælg en anden farve til en af dem, så du kan kende forskel.
 597|Denne farve gælder kun lige nu. Når du forlader denne chat, får AI’en sin egen farve igen.
+598|Tjekket af {name}
+599|Kopiér hele chatten
+600|Tekst og kilder er kopieret. Du kan sætte dem ind nu.
+601|Denne chat er for lang til at kopiere. Gem den i stedet som Word eller PDF.
+602|Alt i én fil: tekst, kilder, billeder og filer
+603|Kun tekst og kilder, til at sætte ind et andet sted
+604|Filen med det hele fylder cirka {size} på denne enhed.
+605|Bibliotek
+606|Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.
+607|Kun billeder og diagrammer, som filer
+608|Billedet er kopieret. Du kan sætte det ind nu.
 609|Vi respekterer dit privatliv, så vi gemmer hverken dine chats eller dine sikkerhedskopier. Hvis du mister denne enhed og ikke selv har en sikkerhedskopi, er dine chats væk.
 610|Du har ikke lavet en sikkerhedskopi i dag. Vil du gøre det nu? Hver kopi er en ny fil, så slet de gamle, når du mangler plads.
 611|Automatisk sikkerhedskopi efter hver samtale
@@ -644,25 +655,6 @@
 668|Spørg {ai} igen
 669|Godtag dette svar
 670|Du har godtaget dette svar
-1001|Din CollabRater-kode
-1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
-1003|Login til CollabRater
-1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
-1005|Din CollabRater-konto er klar
-1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
-1007|Din CollabRater-konto bliver snart slettet
-1008|Du har ikke brugt CollabRater i mere end 5 måneder. Konti, der ikke bruges i 6 måneder, bliver slettet.\n\nSlettedato: {date}\n\nVil du beholde din konto, så åbn CollabRater og log ind før den dag. Vil du ikke have den mere, behøver du ikke gøre noget.\n\nChatsene på din enhed bliver ikke slettet.
-598|Tjekket af {name}
-599|Kopiér hele chatten
-600|Tekst og kilder er kopieret. Du kan sætte dem ind nu.
-601|Denne chat er for lang til at kopiere. Gem den i stedet som Word eller PDF.
-602|Alt i én fil: tekst, kilder, billeder og filer
-603|Kun tekst og kilder, til at sætte ind et andet sted
-604|Filen med det hele fylder cirka {size} på denne enhed.
-605|Bibliotek
-606|Der er ingen billeder endnu. Billeder, du tilføjer, og billeder, AI’erne laver, vises her.
-607|Kun billeder og diagrammer, som filer
-608|Billedet er kopieret. Du kan sætte det ind nu.
 671|Mellemøsten
 672|Planlagte opgaver
 673|Hvad skal AI’erne gøre?
@@ -750,3 +742,53 @@
 755|Kun her
 756|Alle kopier
 757|Det er tilbage, men kunne ikke gemmes på denne enhed. Gør plads, og gendan så sikkerhedskopien igen.
+758|Forklar mig bordet
+759|Hør det igen
+760|Spørg om CollabRater
+761|denne app;appen;knap;skærm;menu;runde bord;bordet;mikrofon;nøgle;fælles plan;vagthund;AI;AI’er;AI'er;ZIP;projekter
+762|Fornyes den {date}.
+763|Slutter den {date}.
+764|Betalt gennem: {store}
+765|Opsig, skift kort eller se kvitteringer
+766|Din sidste betaling gik ikke igennem. Tjek dit kort, eller skift det, så dit betalte abonnement kan fortsætte.
+767|Betalingshistorik
+768|Ingen betalinger endnu.
+769|Ikke betalt
+770|Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.
+771|Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.
+772|Der er allerede en betaling i gang på en anden enhed eller i en anden butik. Gør den færdig dér, eller prøv igen om en time.
+773|Hent en ZIP-fil ind
+774|Vælg projektfiler
+775|Gem i projektet
+776|{files} filer fundet, {size}. Udeladt: {skipped}.
+777|ZIP-filen er for stor. Højst {size}, heraf {text} tekst og kode.
+778|ZIP-filen kunne ikke læses. Måske er den beskadiget eller låst med en adgangskode.
+779|Der blev ikke fundet tekst eller kode i ZIP-filen.
+780|Plads brugt: {used} af {most} bogstaver
+781|Giv det et navn med en endelse, for eksempel answer.md. Et svar med en hemmelig nøgle gemmes ikke.
+782|Fjern denne version fra projektet? Chatsene beholder det, du allerede har sendt.
+783|Hver AI, der svarer, læser filerne med din egen nøgle. CollabRater sætter ingen grænse for forbruget.
+784|{letters} bogstaver sendes i {messages} beskeder, én efter én. Hver AI, der svarer, læser dem alle med din egen nøgle, og hver besked tæller.
+785|Saml nu alle delene.
+786|Stoppet efter {done} af {all} dele.
+787|Vælg alle viste
+788|Skriv dit spørgsmål først.
+1001|Din CollabRater-kode
+1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
+1003|Login til CollabRater
+1004|Nogen forsøgte at logge ind på CollabRater med denne e-mail, men den har ingen konto endnu.\n\nHvis det var dig, så åbn appen, og vælg Opret konto. Ellers kan du se bort fra denne e-mail.
+1005|Din CollabRater-konto er klar
+1006|Det er din tur. Åbn CollabRater, og log ind med denne e-mail.
+1007|Din CollabRater-konto bliver snart slettet
+1008|Du har ikke brugt CollabRater i mere end 5 måneder. Konti, der ikke bruges i 6 måneder, bliver slettet.\n\nSlettedato: {date}\n\nVil du beholde din konto, så åbn CollabRater og log ind før den dag. Vil du ikke have den mere, behøver du ikke gøre noget.\n\nChatsene på din enhed bliver ikke slettet.
+789|AI’er i en ny chat
+790|Som standard én AI med mulighed for en gratis nøgle. Vælg fra nul til enhedens maksimum. Betalte AI’er tilføjes ikke automatisk; udbyderen kan opkræve betaling efter din plan.
+791|Se hvad der er ændret
+792|Gammel version
+793|Ny version
+794|Intet er ændret.
+795|Linjer med + er nye. Linjer med − er væk.
+796|Ny fil
+797|Filen er væk
+798|↵ er linjeskiftet i slutningen af filen. \r er et Windows-linjeskift.
+799|Gratis AI-vejleder på enheden til CollabRaters hjælp. Ingen API-nøgle eller AI-gebyrer. Valgfri modeldownload på ca. 491 MB; din internetudbyder kan opkræve betaling for data. Kræver en kompatibel enhed. Vælg selv en anden AI til almindelige opgaver.

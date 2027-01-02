@@ -133,6 +133,7 @@ Future<bool> confirm(BuildContext context, String question, String yes) async =>
     await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
+        scrollable: true,
         content: Text(question),
         actions: [
           TextButton(onPressed: () => Navigator.pop(context, false), child: Text(T.of(context).cancel)),
@@ -275,7 +276,8 @@ List<Block> legalCover(BuildContext context) {
   return [
     const Block([Run('')]),
     const Block([Run('CollabRater Team™', bold: true, size: 8)]),
-    for (final part in const [8, 9]) Block([Run('${terms[part].$1}: ', bold: true, size: 8), Run(terms[part].$2.replaceAll('\n', ' '), size: 8)]),
+    // Who is responsible, and that B² is not. Their places change when a section is added to the terms before them.
+    for (final part in const [9, 10]) Block([Run('${terms[part].$1}: ', bold: true, size: 8), Run(terms[part].$2.replaceAll('\n', ' '), size: 8)]),
   ];
 }
 

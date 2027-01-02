@@ -582,6 +582,17 @@
 595|W sprawach prawa i medycyny odpowiedź to tylko punkt wyjścia. Zapytaj prawnika lub lekarza.
 596|Te AI mają podobne kolory. Wybierz inny kolor dla jednego z nich, żeby łatwo je odróżnić.
 597|Ten kolor jest tylko na teraz. Po wyjściu z tego czatu AI wróci do swojego koloru.
+598|Sprawdzenie: {name}
+599|Kopiuj cały czat
+600|Tekst i źródła zostały skopiowane. Możesz je teraz wkleić.
+601|Ten czat jest za długi, żeby go skopiować. Zapisz go zamiast tego jako Word lub PDF.
+602|Wszystko w jednym pliku: tekst, źródła, obrazy i pliki
+603|Tylko tekst i źródła, do wklejenia gdzie indziej
+604|Plik ze wszystkim zajmuje około {size} na tym urządzeniu.
+605|Biblioteka
+606|Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.
+607|Tylko obrazy i diagramy, jako pliki
+608|Obraz został skopiowany. Możesz go teraz wkleić.
 609|Szanujemy twoją prywatność, dlatego nie przechowujemy twoich czatów ani kopii zapasowych. Jeśli stracisz to urządzenie i nie masz własnej kopii, stracisz też czaty.
 610|Dziś nie ma jeszcze kopii zapasowej. Chcesz ją zrobić teraz? Każda kopia to nowy plik, więc usuwaj stare, gdy potrzebujesz miejsca.
 611|Automatyczna kopia zapasowa po każdej rozmowie
@@ -644,25 +655,6 @@
 668|Dopytaj: {ai}
 669|Przyjmij tę odpowiedź
 670|Ta odpowiedź jest przyjęta
-1001|Twój kod CollabRater
-1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
-1003|Logowanie do CollabRatera
-1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
-1005|Twoje konto CollabRater jest gotowe
-1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
-1007|Twoje konto CollabRater zostanie wkrótce usunięte
-1008|Nie korzystasz z CollabRater od ponad 5 miesięcy. Konta nieużywane przez 6 miesięcy są usuwane.\n\nData usunięcia: {date}\n\nAby zachować konto, otwórz CollabRater i zaloguj się przed tym dniem. Jeśli już go nie chcesz, nie musisz nic robić.\n\nCzaty na twoim urządzeniu nie są usuwane.
-598|Sprawdzenie: {name}
-599|Kopiuj cały czat
-600|Tekst i źródła zostały skopiowane. Możesz je teraz wkleić.
-601|Ten czat jest za długi, żeby go skopiować. Zapisz go zamiast tego jako Word lub PDF.
-602|Wszystko w jednym pliku: tekst, źródła, obrazy i pliki
-603|Tylko tekst i źródła, do wklejenia gdzie indziej
-604|Plik ze wszystkim zajmuje około {size} na tym urządzeniu.
-605|Biblioteka
-606|Nie ma jeszcze obrazów. Tu pojawią się obrazy, które dodasz, i obrazy, które stworzą AI.
-607|Tylko obrazy i diagramy, jako pliki
-608|Obraz został skopiowany. Możesz go teraz wkleić.
 671|Bliski Wschód
 672|Zaplanowane zadania
 673|Co mają zrobić AI?
@@ -750,3 +742,53 @@
 755|Tylko tutaj
 756|Każda kopia
 757|Wróciło, ale nie udało się tego zapisać na tym urządzeniu. Zrób miejsce, a potem przywróć kopię zapasową jeszcze raz.
+758|Objaśnij mi stół
+759|Posłuchaj jeszcze raz
+760|Zapytaj o CollabRater
+761|ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI;ZIP;projekty
+762|Odnawia się {date}.
+763|Kończy się {date}.
+764|Zapłacono przez: {store}
+765|Anuluj, zmień kartę lub zobacz rachunki
+766|Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej.
+767|Historia płatności
+768|Nie ma jeszcze płatności.
+769|Nie zapłacono
+770|Podatek, zwroty i rachunki są na stronie samego sklepu.
+771|Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.
+772|Na innym urządzeniu lub w innym sklepie jest już rozpoczęta płatność. Dokończ ją tam albo spróbuj ponownie za godzinę.
+773|Dodaj plik ZIP
+774|Wybierz pliki projektu
+775|Zapisz w projekcie
+776|Znaleziono plików: {files}, {size}. Pominięto: {skipped}.
+777|Ten ZIP jest za duży. Najwyżej {size}, w tym {text} tekstu i kodu.
+778|Nie udało się odczytać tego pliku ZIP. Może jest uszkodzony albo zablokowany hasłem.
+779|W tym pliku ZIP nie ma tekstu ani kodu.
+780|Zajęte miejsce: {used} z {most} liter
+781|Nadaj nazwę z rozszerzeniem, na przykład answer.md. Odpowiedź z tajnym kluczem nie zostanie zapisana.
+782|Usunąć tę wersję z projektu? W czatach zostaje to, co już wysłano.
+783|Każda AI, która odpowiada, czyta te pliki twoim kluczem. CollabRater nie ustawia limitu wydatków.
+784|{letters} liter zostanie wysłanych w {messages} wiadomościach, jedna po drugiej. Każda AI, która odpowiada, czyta wszystkie twoim kluczem, a każda wiadomość się liczy.
+785|Teraz połącz wszystkie części.
+786|Zatrzymano po {done} z {all} części.
+787|Zaznacz wszystkie widoczne
+788|Najpierw napisz pytanie.
+1001|Twój kod CollabRater
+1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
+1003|Logowanie do CollabRatera
+1004|Ktoś próbował zalogować się do CollabRatera tym adresem, ale nie ma on jeszcze konta.\n\nJeśli to ty, otwórz aplikację i wybierz Utwórz konto. Jeśli nie, zignoruj tę wiadomość.
+1005|Twoje konto CollabRater jest gotowe
+1006|Twoja kolej. Otwórz CollabRatera i zaloguj się tym adresem.
+1007|Twoje konto CollabRater zostanie wkrótce usunięte
+1008|Nie korzystasz z CollabRater od ponad 5 miesięcy. Konta nieużywane przez 6 miesięcy są usuwane.\n\nData usunięcia: {date}\n\nAby zachować konto, otwórz CollabRater i zaloguj się przed tym dniem. Jeśli już go nie chcesz, nie musisz nic robić.\n\nCzaty na twoim urządzeniu nie są usuwane.
+789|AI w nowym czacie
+790|Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu.
+791|Zobacz, co się zmieniło
+792|Stara wersja
+793|Nowa wersja
+794|Nic się nie zmieniło.
+795|Wiersze z + są nowe. Wierszy z − już nie ma.
+796|Nowy plik
+797|Pliku już nie ma
+798|↵ to znak nowego wiersza na końcu pliku. \r to zakończenie wiersza w Windows.
+799|Bezpłatny nauczyciel AI na urządzeniu do pomocy CollabRater. Bez klucza API i opłat za AI. Opcjonalne pobranie modelu: około 491 MB; dostawca internetu może naliczyć opłaty za dane. Wymagane zgodne urządzenie. Do ogólnych zadań wybierz samodzielnie inną AI.

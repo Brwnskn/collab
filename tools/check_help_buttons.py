@@ -2,7 +2,7 @@
 It compares names only. Whether an instruction is still right has to be read by a person."""
 import json, pathlib, sys
 KEYS = ['chooseAis', 'anyAi', 'testAndSave', 'free', 'sharedPlan', 'hearAll', 'combine', 'checkClaims', 'recentChats', 'talkEnd', 'copy', 'askAgain', 'listen', 'send',
-        'textSize', 'defaultFont', 'vocabulary', 'readAloud', 'speechSpeed', 'doneSound', 'languageBlock', 'webDefault', 'shortcuts', 'legalNotice', 'pin', 'toNewest', 'devTools', 'canSearch', 'memory', 'saveText', 'mute', 'finances', 'signOutAll', 'payRestore', 'attachments', 'more', 'gallery', 'sources', 'checkAgain']
+        'textSize', 'defaultFont', 'vocabulary', 'readAloud', 'speechSpeed', 'doneSound', 'languageBlock', 'webDefault', 'shortcuts', 'legalNotice', 'pin', 'toNewest', 'devTools', 'canSearch', 'memory', 'saveText', 'mute', 'finances', 'signOutAll', 'payRestore', 'attachments', 'more', 'gallery', 'sources', 'checkAgain', 'projectZip', 'projectPick', 'projectSave', 'projectChanges', 'autoSeatLabel']
 bad = []
 for arb in sorted(pathlib.Path('app/lib/l10n').glob('app_*.arb')):
     code = arb.stem[4:]

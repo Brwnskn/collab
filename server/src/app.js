@@ -263,11 +263,39 @@ export function createApp({
       sub.status === 'ended' ? 0 : sub.paidUntil ?? 0, clock(), sub.paidUntil ?? null, sub.proof ?? null);
     // One purchase belongs to one account and cannot be shared around.
     if (!row) throw new Refusal(409, 'purchase_in_use');
+    // It has arrived. From here the subscription itself keeps a second one away.
+    if (sub.status !== 'ended') await all('DELETE FROM purchase_holds WHERE account_id = ? AND store = ?', accountId, source);
+    // Looking again at the same failure keeps its number. Once it is paid or over, the next failure gets a new one.
+    if (sub.status === 'problem') {
+      await all('INSERT INTO failed_renewals (source, external_id, account_id, since) VALUES (?, ?, ?, ?) ON CONFLICT (source, external_id) DO NOTHING',
+        source, sub.externalId, accountId, clock());
+      // Only a renewal: a first payment that failed bought nothing.
+      const failure = await one(
+        `SELECT f.since FROM failed_renewals f JOIN subscriptions s ON s.source = f.source AND s.external_id = f.external_id
+         WHERE f.source = ? AND f.external_id = ? AND s.paid_until > 0`, source, sub.externalId);
+      if (failure) await keepPayment(source, accountId, { id: `failed:${sub.externalId}:${failure.since}`, at: failure.since }, true);
+    } else await all('DELETE FROM failed_renewals WHERE source = ? AND external_id = ?', source, sub.externalId);
+    if (sub.payment) await keepPayment(source, accountId, sub.payment);
+  }
+
+  // One line in the billing history. The same payment is written down once, however often the store tells of it.
+  const keepPayment = (source, accountId, p, failed = false) => all(
+    'INSERT INTO payments (source, payment_id, account_id, at, failed, millis, currency) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (source, payment_id) DO NOTHING',
+    source, p.id, accountId, p.at ?? clock(), failed ? 1 : 0, p.millis ?? null, p.currency ?? null);
+
+  // What the user paid, newest first. Ten years of months.
+  async function history(request) {
+    const me = await signedIn(request);
+    const rows = await all('SELECT source, at, failed, millis, currency FROM payments WHERE account_id = ? ORDER BY at DESC, failed LIMIT 120', me.account_id);
+    return { payments: rows.map((r) => ({ store: r.source, at: r.at, failed: Boolean(r.failed), millis: r.millis, currency: r.currency })) };
   }
 
   const paidRow = (accountId) => one(
     'SELECT source, status, renews, paid_until FROM subscriptions WHERE account_id = ? AND paid_until > ? ORDER BY paid_until DESC LIMIT 1',
     accountId, clock());
+  // Any subscription that is not over, whichever store it is in: unpaid, on hold or paused. That store may still charge for it.
+  const unresolvedRow = (accountId) => one(
+    "SELECT source FROM subscriptions WHERE account_id = ? AND status != 'ended' ORDER BY status = 'problem' DESC, paid_until DESC LIMIT 1", accountId);
   const openRow = (accountId, source) => one(
     "SELECT external_id, customer_id FROM subscriptions WHERE account_id = ? AND source = ? AND status != 'ended' LIMIT 1",
     accountId, source);
@@ -277,25 +305,73 @@ export function createApp({
     return stripe;
   }
 
+  // Rule 1, for every store and the website: one open purchase for each account. It is reserved first and looked at after,
+  // so of two devices that tap at the same moment only one gets a payment window.
+  async function reserve(me, store) {
+    const mine = await one(
+      `INSERT INTO purchase_holds (account_id, store, session_id, until) VALUES (?1, ?2, ?3, ?4)
+       ON CONFLICT (account_id) DO UPDATE SET store = ?2, session_id = ?3, until = ?4
+         WHERE proof IS NULL AND (until <= ?5 OR (store = ?2 AND session_id = ?3))
+       RETURNING account_id`, me.account_id, store, me.id, clock() + HOUR, clock());
+    if (!mine) throw new Refusal(409, await paidRow(me.account_id) ? 'already_paid' : 'purchase_open');
+    if (await paidRow(me.account_id) || await unresolvedRow(me.account_id)) {
+      await letGo(me.account_id, me.id);
+      throw new Refusal(409, 'already_paid');
+    }
+  }
+  const letGo = (accountId, sessionId) => all('DELETE FROM purchase_holds WHERE account_id = ? AND session_id = ? AND proof IS NULL', accountId, sessionId);
+
+  // The user closed the store's window without buying. Not for the website: its page could still be open somewhere.
+  async function release(request) {
+    const me = await signedIn(request);
+    await all("DELETE FROM purchase_holds WHERE account_id = ? AND session_id = ? AND proof IS NULL AND store != 'stripe'", me.account_id, me.id);
+    return { released: true };
+  }
+
   // Website and Linux: opens Stripe's own payment page.
   async function checkout(request) {
     if (!config.selling) throw new Refusal(409, 'not_selling');
     const pay = needStripe();
     const me = await signedIn(request);
-    // Nobody pays twice, whichever store they paid through first.
-    if (await paidRow(me.account_id) || await openRow(me.account_id, 'stripe')) throw new Refusal(409, 'already_paid');
     await limit(`pay:${me.account_id}`, 10, HOUR);
     // Two quick taps open the same payment page instead of two.
-    const attempt = await hmac(config.secret, `pay:${me.account_id}:${Math.floor(clock() / (10 * MINUTE))}`);
+    const turn = Math.floor(clock() / (10 * MINUTE));
+    const attempt = await hmac(config.secret, `pay:${me.account_id}:${turn}`);
+    await reserve(me, 'stripe');
     try {
-      return { url: (await pay.checkout({ id: me.account_id, email: me.email }, attempt)).url };
+      // The page closes before the reservation does, so nobody can pay there after it is given to another store.
+      return { url: (await pay.checkout({ id: me.account_id, email: me.email }, attempt, (turn * 10 + 50) * MINUTE)).url };
     } catch { throw new Refusal(503, 'payment_unavailable'); }
   }
 
-  // Stripe's page to cancel, change the card or see receipts.
+  // A renewal that was not paid, unless another plan is paid and fine. A first payment that failed (paid_until 0) is no renewal.
+  const problemRow = (accountId) => one(
+    `SELECT s.source, coalesce(f.since, s.paid_until) AS since FROM subscriptions s
+       LEFT JOIN failed_renewals f ON f.source = s.source AND f.external_id = s.external_id
+     WHERE s.account_id = ?1 AND s.status = 'problem' AND s.paid_until > 0
+       AND NOT EXISTS (SELECT 1 FROM subscriptions WHERE account_id = ?1 AND status = 'active' AND paid_until > ?2)
+     ORDER BY s.paid_until DESC LIMIT 1`, accountId, clock());
+
+  // What the app and the website show about the plan.
+  async function planFor(accountId) {
+    const [problem, paid, open] = [await problemRow(accountId), await paidRow(accountId), await unresolvedRow(accountId)];
+    return {
+      ...planOf(paid),
+      ...(problem && { problem: { store: problem.source, since: problem.since } }),
+      // Not paid now, but not over either. Nothing else is sold until it is.
+      ...(!paid && open && { unresolved: open.source }),
+    };
+  }
+
+  // Where the user cancels, changes the card or sees receipts: always the store that takes the money. We never see a card.
   async function manage(request) {
-    const pay = needStripe();
     const me = await signedIn(request);
+    const source = ((await problemRow(me.account_id)) ?? (await paidRow(me.account_id)) ?? (await unresolvedRow(me.account_id)))?.source ?? 'stripe';
+    if (source !== 'stripe') {
+      if (!stores[source]?.manageUrl) throw new Refusal(503, 'store_not_connected');
+      return { url: stores[source].manageUrl };
+    }
+    const pay = needStripe();
     const row = await one(
       "SELECT customer_id FROM subscriptions WHERE account_id = ? AND source = 'stripe' AND customer_id IS NOT NULL ORDER BY paid_until DESC LIMIT 1",
       me.account_id);
@@ -326,9 +402,17 @@ export function createApp({
     if (!Object.hasOwn(stores, body.store ?? '')) throw new Refusal(503, 'store_not_connected');
     await limit(`store:${me.account_id}`, 30, HOUR);
     const sub = await askStore(body.store, body.proof, me.email);
-    if (!sub) throw new Refusal(402, 'purchase_not_valid');
+    // The store is still waiting for the money. Nothing opens, and nothing else can be bought until the store says how it went.
+    if (sub?.pending) {
+      await all(
+        `INSERT INTO purchase_holds (account_id, store, session_id, until, proof) VALUES (?1, ?2, ?3, ?4, ?5)
+         ON CONFLICT (account_id) DO UPDATE SET store = ?2, session_id = ?3, until = ?4, proof = ?5 WHERE proof IS NULL`,
+        me.account_id, body.store, me.id, clock(), body.proof);
+      return planFor(me.account_id);
+    }
+    if (!sub || sub.gone) throw new Refusal(402, 'purchase_not_valid');
     await keepSale(body.store, me.account_id, sub);
-    return planOf(await paidRow(me.account_id));
+    return planFor(me.account_id);
   }
 
   async function askStore(store, proof, email) {
@@ -355,10 +439,10 @@ export function createApp({
     const me = await signedIn(request);
     const { store } = await readBody(request);
     if (!Object.hasOwn(stores, store ?? '')) throw new Refusal(503, 'store_not_connected');
-    if (await paidRow(me.account_id) || await openRow(me.account_id, 'stripe')) throw new Refusal(409, 'already_paid');
     await limit(`store-start:${me.account_id}`, 30, HOUR);
+    await reserve(me, store);
     let ticket;
-    try { ticket = await stores[store].ticket?.(); } catch { throw new Refusal(503, 'payment_unavailable'); }
+    try { ticket = await stores[store].ticket?.(); } catch { await letGo(me.account_id, me.id); throw new Refusal(503, 'payment_unavailable'); }
     return { owner: await ownerNumber(config.secret, me.email), ...(ticket && { ticket }) };
   }
 
@@ -397,6 +481,18 @@ export function createApp({
   // This is how renewals and refunds arrive when a store's message got lost, and the only way with Microsoft.
   async function recheck() {
     const now = clock();
+    // Purchases the store was still waiting for.
+    for (const h of await all(
+      `SELECT h.account_id, h.store, h.proof, a.email FROM purchase_holds h JOIN accounts a ON a.id = h.account_id
+       WHERE h.proof IS NOT NULL AND h.store IN (SELECT value FROM json_each(?)) ORDER BY h.until LIMIT ?`, JSON.stringify(Object.keys(stores)), config.storeChecks)) {
+      let sub;
+      try { sub = await askStore(h.store, h.proof, h.email); } catch { continue; }
+      if (sub?.pending) await all('UPDATE purchase_holds SET until = ? WHERE account_id = ?', now, h.account_id);
+      else {
+        if (sub && !sub.gone) await keepSale(h.store, h.account_id, sub);
+        await all('DELETE FROM purchase_holds WHERE account_id = ? AND proof = ?', h.account_id, h.proof);
+      }
+    }
     const rows = await all(
       `SELECT s.source, s.external_id, s.account_id, s.proof, a.email FROM subscriptions s JOIN accounts a ON a.id = s.account_id
        WHERE s.proof IS NOT NULL AND s.status != 'ended' AND s.source IN (SELECT value FROM json_each(?1))
@@ -422,7 +518,7 @@ export function createApp({
       unusedSince === null
         ? db.prepare('DELETE FROM accounts WHERE id = ? RETURNING id').bind(accountId)
         : db.prepare('DELETE FROM accounts WHERE id = ? AND last_seen <= ? AND warned_at IS NOT NULL RETURNING id').bind(accountId, unusedSince),
-      ...['sessions', 'subscriptions', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
+      ...['sessions', 'subscriptions', 'failed_renewals', 'payments', 'purchase_holds', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
         db.prepare(`DELETE FROM ${table} WHERE account_id = ?1 AND ${gone}`).bind(accountId)),
       db.prepare(`DELETE FROM reports WHERE (account_id = ?1 OR reporter_id = ?1) AND ${gone}`).bind(accountId),
       db.prepare(`DELETE FROM codes WHERE email = ?2 AND ${gone}`).bind(accountId, email),
@@ -442,7 +538,7 @@ export function createApp({
     }
     // Only the buyer can cancel a store subscription, so the app must tell them where.
     const stillCharging = (await all(
-      "SELECT source FROM subscriptions WHERE account_id = ? AND source != 'stripe' AND renews = 1 AND paid_until > ?",
+      "SELECT source FROM subscriptions WHERE account_id = ? AND source != 'stripe' AND (status = 'problem' OR (status = 'active' AND (renews = 1 OR paid_until <= ?)))",
       me.account_id, clock())).map((r) => r.source);
     await erase(me.account_id, me.email);
     return { done: true, cancelInStore: stillCharging };
@@ -810,7 +906,7 @@ export function createApp({
       const me = await signedIn(request);
       const country = place(request).country ?? 'US';
       return {
-        email: me.email, selling: config.selling, ...planOf(await paidRow(me.account_id)), country, region: regionOf(country),
+        email: me.email, selling: config.selling, ...await planFor(me.account_id), country, region: regionOf(country),
         price: priceFor(config, country), usage: await usageOf(me.account_id, new URL(request.url).searchParams.get('offset')),
       };
     },
@@ -833,6 +929,8 @@ export function createApp({
     'POST /v1/leave': leave,
     'POST /v1/billing/checkout': checkout,
     'POST /v1/billing/manage': manage,
+    'GET /v1/billing/history': history,
+    'POST /v1/billing/release': release,
     'POST /v1/billing/stripe-news': stripeNews,
     'POST /v1/billing/store': storePurchase,
     'POST /v1/billing/store-start': storeStart,

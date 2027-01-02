@@ -45,11 +45,35 @@ CollabRater fonctionne sur Windows et sur Android 9 ou plus récent.
 Il n’y a pas de mot de passe à retenir. Les jours chargés, les nouveaux attendent parfois leur tour, et nous t’écrivons quand c’est à toi.
 ## Te connecter sur un autre appareil
 Installes-y CollabRater, choisis J’ai déjà un compte et entre la même adresse e-mail. Ton forfait te suit. Tes discussions et documents ne suivent pas, car ils restent sur l’appareil où tu les as créés. Pour les déplacer, utilise Sauvegarder sur l’ancien appareil et Restaurer sur le nouveau.
+## Voir où tu es connecté
+Touche le petit personnage en haut du menu pour ouvrir Ton compte. Sous Appareils connectés, tu vois chaque appareil qui utilise ton compte.
+Se déconnecter déconnecte cet appareil. Se déconnecter partout les déconnecte tous.
 ## Ta première discussion
 1. Touche Choisis tes IA, puis une IA, et ajoute sa clé. Elle prend alors place à ta table.
 2. Écris ce que tu veux dans la zone de message.
 3. Touche Envoyer.
 Aucune IA ne dirige la table. Chacune répond, et tu décides.
+
+# Découvrir la table
+## Laisse CollabRater t’expliquer
+CollabRater peut t’expliquer la table à voix haute, étape par étape. Il n’a besoin pour cela ni d’IA ni de clé.
+1. Ouvre le menu, touche Plus, puis Aide.
+2. Touche Explique-moi la table. Chaque étape est lue à voix haute, et les mots sont à l’écran.
+3. Touche Continuer, Retour ou Réécouter. Arrêter les voix coupe le son.
+Chaque sujet de cette aide a Écouter. Touche-le, et CollabRater t’explique cette fonction à voix haute.
+À la fin, touche Une question sur CollabRater et écris ta question. Une IA de ta table te l’explique alors d’après cette aide. Tu peux aussi simplement demander à tout moment, par écrit ou à voix haute. Si une IA dit autre chose que cette aide, fie-toi à l’aide.
+## C’est toi l’hôte
+C’est ta table. Tu es l’hôte et tu décides quelles IA s’y assoient et ce que fait chacune. Aucune IA ne commande.
+## Inviter une IA à la table
+Ouvre le menu et touche Choisis tes IA. Touche ensuite une IA. Si elle n’a pas encore de clé, CollabRater te montre comment en obtenir une. Certaines entreprises t’en donnent une gratuitement. Avec sa clé, l’IA prend place.
+## Poser ta question
+Écris dans la zone de message et touche Envoyer. Chaque IA de la table répond. Pour n’en interroger qu’une, touche d’abord sa case. Pour parler au lieu d’écrire, touche Conversation vocale.
+## Comparer les réponses
+Chaque IA a sa couleur, tu vois donc toujours qui parle. Regarde les sources sous une réponse. Quand l’une te plaît, touche Accepter cette réponse. Avec Réunir en une seule réponse, tu fais une seule réponse de toutes les autres.
+## Changer d’IA, ou parler avec une seule
+Ouvre le menu et touche le nom de l’IA. Remplacer donne sa place à une autre IA, qui reçoit la conversation jusque-là. Privé te permet de parler seul à seul avec cette IA.
+## Retrouver ton travail et obtenir de l’aide
+Dans le menu, tu trouves Travaux terminés et Bibliothèque avec tes images et tes fichiers. Tes discussions restent sur cet appareil. Si tu ne sais pas comment faire quelque chose, demande à une IA de ta table, ou ouvre Aide sous Plus.
 
 # La Table ronde
 ## Comprendre la Table ronde
@@ -70,7 +94,7 @@ Les petits visages en haut ont les mêmes couleurs. Ils sont dessinés, ce ne so
 Pour changer la couleur d’une IA, ouvre le menu, touche son nom sous la Table ronde, touche Couleur et choisis-en une parmi 160. Pour voir la couleur de tous les chatbots, ouvre le menu, touche Plus, puis Couleurs des chatbots. Les messages déjà écrits gardent leur couleur.
 Quand deux IA à la table se ressemblent, l’application en rend une plus claire et une plus foncée. À partir de trois, elle te demande de choisir une autre couleur pour l’une d’elles. Quand tu quittes la discussion, chaque IA reprend sa propre couleur.
 ## Ajouter ou retirer une IA
-Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Une IA reste toujours. Attends d’abord que les IA aient fini de répondre. Sur un téléphone ou une tablette Android, il y a quatre places pour les IA, pour que tu n’attendes pas trop les réponses. Sur un ordinateur ou un Chromebook, l’application regarde la mémoire et le processeur et choisit elle-même le nombre, environ huit sur un portable ordinaire. Avec 3 Go de mémoire, il y a trois places. Avec moins, CollabRater ne fonctionne pas. Il faut aussi un processeur d’au moins 2 cœurs. C’est vrai pour chaque forfait, même le gratuit. Si une discussion venue d’un appareil plus puissant compte plus d’IA qu’il n’y a de places ici, les dernières quittent la table. Ce qu’elles ont dit reste dans la discussion. Touche la flèche à côté du nom d’une IA pour ouvrir le site de son entreprise, où tu obtiens sa clé.
+Pour en ajouter une, touche Choisis tes IA sous la Table ronde et coche-la. Une IA sans clé a d’abord besoin de sa clé. Pour en retirer une, touche le X dans sa case. Réglages — IA automatiques dans les nouveaux chats: Par défaut, une IA avec une option de clé gratuite. Choisis de zéro au maximum de ton appareil. Les IA uniquement payantes ne sont pas ajoutées automatiquement ; ton fournisseur peut facturer selon ton forfait. Attends d’abord que les IA aient fini de répondre. Sur un téléphone ou une tablette Android, il y a quatre places pour les IA, pour que tu n’attendes pas trop les réponses. Sur un ordinateur ou un Chromebook, l’application regarde la mémoire et le processeur et choisit elle-même le nombre, environ huit sur un portable ordinaire. Avec 3 Go de mémoire, il y a trois places. Avec moins, CollabRater ne fonctionne pas. Il faut aussi un processeur d’au moins 2 cœurs. C’est vrai pour chaque forfait, même le gratuit. Si une discussion venue d’un appareil plus puissant compte plus d’IA qu’il n’y a de places ici, les dernières quittent la table. Ce qu’elles ont dit reste dans la discussion. Touche la flèche à côté du nom d’une IA pour ouvrir le site de son entreprise, où tu obtiens sa clé.
 ## Les quatre boutons sous le nom d’une IA
 Ouvre le menu et touche le nom d’une IA sous la Table ronde. Quatre boutons apparaissent. Tu les vois aussi quand tu ouvres la case d’une IA.
 Consignes : dis à l’IA quel est son rôle dans cette discussion.
@@ -114,6 +138,11 @@ Toutes les applications ne fonctionnent pas pareil. Certaines continuent en arri
 Tu peux le vérifier dans les réglages de ton téléphone, sous Applications, puis CollabRater. L’utilisation de la batterie ne doit pas être limitée et les notifications doivent être autorisées. Le téléphone doit être allumé et avoir Internet. Si tes clés sont verrouillées par un mot de passe, le travail attend que tu ouvres l’application.
 Si l’IA choisie n’est pas prête, par exemple parce que sa clé n’est plus là, le travail n’est pas fait et l’appli le dit. Aucune autre IA ne la remplace.
 ## Finances personnelles
+Note ce qui rentre et ce qui sort, et vois ce qui reste ce mois-ci.
+1. Ouvre le menu, touche Plus, puis Finances personnelles.
+2. Choisis Dépense ou Rentrée.
+3. Écris le montant et à quoi il correspond, puis touche Ajouter.
+En haut, tu vois Reste ce mois-ci. Touche le X à côté d’une ligne pour la supprimer.
 Toi seul vois ceci. Cela reste sur cet appareil et aucune IA ne le lit.
 ## Ajouter n’importe quelle IA
 Il manque une IA ? Si son entreprise a une adresse pour applications qui fonctionne comme celle d’OpenAI, tu peux l’ajouter ici. Tu trouveras l’adresse et la clé sur le site de l’entreprise.
@@ -125,6 +154,9 @@ Sous une réponse, tu peux questionner de nouveau cette IA, ou toucher Accepter 
 Ouvre le menu, touche le nom de l’IA sous la Table ronde, puis Consignes. Écris-y une courte tâche, comme « vérifie les chiffres » ou « écris pour des débutants ». C’est facultatif, et tu peux la changer à tout moment.
 ## Laisser les IA en discuter
 Les tours supplémentaires entre les IA décident combien de temps elles discutent avant que tu reçoives la réponse. Avec 0, chaque IA répond une fois. Avec 1, 2 ou 3, elles échangent d’abord. Plus de tours prennent plus de temps, utilisent plus de messages et coûtent plus avec ta propre clé.
+## CollabRater Tutor
+Tuteur IA gratuit sur ton appareil pour l’aide de CollabRater. Sans clé API ni frais d’utilisation de l’IA. Téléchargement facultatif du modèle : environ 491 Mo ; ton fournisseur internet peut facturer les données. Appareil compatible requis. Pour les tâches générales, choisis toi-même une autre IA.
+Tu le trouves sous « Choisis tes IA ». Il cherche le sujet de l’aide qui correspond à ta question et l’affiche mot pour mot. Tout ce que tu demandes d’autre va à tes autres IA. Tu peux aussi l’y supprimer pour libérer de la place.
 
 # Tes propres clés
 ## Ce qu’est une clé
@@ -164,11 +196,16 @@ Google AI Pro comprend 10 $ par mois de crédits Gemini, et Ultra 40 $ ou 100 $.
 4. Dans CollabRater, ouvre Réglages, puis Ajouter une clé. Colle la clé sous Gemini et touche Tester et enregistrer.
 Quand les crédits sont épuisés, Google utilise ensuite ton dépôt.
 ## Dépenser moins avec ta propre clé
-Utilise les IA gratuites pour les petites tâches et garde une IA payante pour le plus difficile, comme diriger le groupe. Les discussions courtes coûtent moins que les longues, car les messages précédents sont renvoyés à chaque fois.
+Utilise les IA gratuites pour les petites tâches et garde une IA payante pour le plus difficile, comme vérifier le travail des autres. Les discussions courtes coûtent moins que les longues, car les messages précédents sont renvoyés à chaque fois.
 ## Qui est responsable de tes clés
 Toi. CollabRater ne fournit pas de clés et n’est responsable ni des clés, ni de leur usage, ni de leur coût. Respecte les règles de l’entreprise qui t’a donné la clé, et ne la partage jamais.
 ## Protéger tes clés
 Tes clés restent verrouillées sur cet appareil et ne vont jamais à CollabRater. Pour plus de protection, touche Verrouiller mes clés avec un mot de passe. Tu l’entres alors à chaque ouverture de l’application. Un mot de passe perdu ne peut pas être récupéré, mais tu peux ajouter tes clés de nouveau. Ne partage jamais une clé.
+## Retirer une clé
+Ouvre Réglages, puis Ajouter une clé. Trouve l’IA et touche Retirer cette clé. Elle quitte la table, et ce qu’elle a écrit reste. La clé elle-même fonctionne encore tant que tu ne l’as pas supprimée sur le site de l’entreprise.
+Si tu ne veux plus de mot de passe sur tes clés, touche Ne plus verrouiller mes clés sur la même page.
+## Pourquoi l’appli demande où tu vis
+Certaines entreprises ne donnent des clés gratuites que dans certaines parties du monde. Ta réponse décide quelles IA apparaissent comme gratuites. L’appli ne demande jamais ton adresse.
 ## Surveiller tes dépenses
 CollabRater ne suit pas ce que les entreprises d’IA te facturent, car leurs prix peuvent changer à tout moment. Regarde ta facture sur le site de chaque entreprise. La plupart permettent d’y fixer une limite de dépenses. Fais-le avant d’utiliser une clé payante.
 
@@ -345,6 +382,11 @@ Jusqu’à 8 personnes se voient et s’entendent. L’image et le son sont chif
 3. Touche Copier et envoie l’invitation aux autres.
 4. Les autres la collent au même endroit et touchent Rejoindre l’appel.
 5. Si tu fermes la fenêtre, l’appel se termine.
+## Les boutons d’un appel vidéo
+Micro : coupe ou remet ton son.
+Appareil photo : coupe ou remet ton image.
+Autre caméra : passe de la caméra avant à la caméra arrière sur un téléphone ou une tablette.
+Raccrocher : met fin à l’appel pour toi.
 ## Appels vidéo : comment ça marche
 Ces boutons ouvrent Google Meet, Microsoft Teams ou Zoom. Tu y utilises ton propre compte, et cette entreprise gère l’appel selon ses conditions et ses prix.
 1. Ouvre le menu et touche Outils joints.
@@ -397,6 +439,11 @@ Saisis ton adresse e-mail et un mot de passe d’application, pas ton mot de pas
 Microsoft n’ouvre pas ta boîte ? Sur outlook.com, ouvre Paramètres, Courrier, Transfert et IMAP, puis active IMAP. Réessaie ensuite.
 Touche un fichier dans un e-mail pour l’ouvrir. De là, tu peux l’ajouter à ton message ou l’enregistrer. Un fichier que l’application ne peut pas afficher est enregistré sur ton appareil.
 Ton appareil parle directement à ton fournisseur d’e-mail, et B² n’en voit rien. Le mot de passe reste verrouillé sur cet appareil et n’est dans aucune sauvegarde. Les IA ne voient un e-mail que si tu l’ajoutes à un message. Lire ici ne change rien dans ta boîte. Avec Microsoft, tu te connectes sur la page de Microsoft, et CollabRater ne voit jamais ton mot de passe.
+## Répondre, retrouver d’anciens e-mails et déconnecter
+Répondre : ouvre un nouvel e-mail pour l’expéditeur. Tu le termines et l’envoies dans ta propre appli de messagerie.
+Afficher les e-mails plus anciens : montre davantage de ta boîte de réception.
+Vérifier à nouveau : cherche les nouveaux e-mails.
+Déconnecter cet e-mail : retire ton compte e-mail et son mot de passe de CollabRater. Tes e-mails restent chez ton fournisseur.
 
 # Travailler avec du code
 ## Demander du code
@@ -410,6 +457,35 @@ Ouvre Projets et touche Nouveau projet. Un projet réunit les discussions, les d
 ## Déplacer ou supprimer
 Pour déplacer une discussion, touche les trois points à côté, puis Déplacer vers un projet. Supprimer un projet efface ses fichiers, mais ses discussions et ses documents restent.
 
+# Fichiers partagés du projet
+## Importer un fichier ZIP
+1. Ouvre Projets et choisis ton projet.
+2. Touche « Importer un fichier ZIP » et choisis le fichier ZIP.
+3. Regarde combien de fichiers ont été trouvés et leur taille. Touche « Enregistrer » pour les enregistrer.
+Le ZIP est lu sur ton appareil. Aucune IA ne le reçoit et rien de ce qu’il contient n’est lancé. Seuls le texte et le code entrent. Les images et les autres fichiers restent dehors. Si le ZIP est trop grand ou illisible, rien n’est enregistré. Pour retirer une version, touche le X à côté d’elle dans le projet.
+## Partager des fichiers avec tes IA
+1. Dans Projets, ouvre ton projet et touche « Nouvelle discussion ».
+2. Touche le bouton plus, puis « Fichiers », puis « Choisir des fichiers du projet ».
+3. Coche les fichiers. Les chiffres en haut montrent la place utilisée.
+4. Touche « Ajouter à mon message », écris ta question et envoie-la.
+Chaque IA qui répond reçoit les fichiers cochés, et aucun autre. Un long fichier arrive en plusieurs parties, alors coche celles qu’il te faut. Les fichiers partent avec ce seul message. Pour la question suivante, coche-les à nouveau. La place disponible dépend des IA à la table. Certaines IA gratuites prennent beaucoup moins.
+Si tu coches plus que la place disponible, CollabRater l’envoie tout seul en plusieurs messages, l’un après l’autre, puis demande une seule réponse à tout. Il te montre d’abord le nombre de messages. Touche Arrêter pour arrêter plus tôt.
+## Enregistrer du code écrit par une IA
+Sous la réponse de l’IA, touche « Enregistrer dans le projet ». Donne-lui un nom avec une extension, comme answer.md ou main.dart. Toute la réponse reste dans le projet, exactement comme l’IA l’a écrite. Coche-la ensuite dans ton prochain message, et une autre IA pourra la vérifier. Cela marche seulement dans une discussion qui appartient à un projet.
+## Comparer deux versions
+Chaque ZIP et chaque réponse enregistrée a une empreinte, appelée SHA-256 : une suite de lettres et de chiffres. La même empreinte veut dire que rien n’a changé. Une nouvelle version ne remplace jamais une ancienne. Pour voir les changements, ouvre le projet et touche « Voir ce qui a changé ». Les lignes avec + sont nouvelles. Les lignes avec − ont disparu. ↵ est le saut de ligne à la fin du fichier. \r est une fin de ligne Windows. Aucune IA n’est interrogée, donc cela ne coûte rien. Coche l’ancienne et la nouvelle partie dans un même message et demande à une IA ce qui a changé.
+## Ce que coûtent les fichiers partagés
+Importer, enregistrer et choisir des fichiers est gratuit. Quand tu les envoies, chaque IA qui répond les lit avec ta propre clé, et son entreprise peut te facturer. Plus de fichiers et plus d’IA coûtent plus, alors coche seulement ce qu’il te faut. CollabRater ne fixe pas de limite de dépenses. Regarde ton compte chez l’entreprise d’IA et fixe une limite là-bas, si c’est possible.
+## Protéger les fichiers secrets
+L’app laisse de côté les fichiers qui contiennent souvent des secrets, comme .env et les fichiers de clés, et ceux où elle trouve certaines clés. Elle ne peut pas trouver tous les secrets. Avant d’envoyer un fichier, vérifie s’il contient des mots de passe, des noms ou des adresses. Les fichiers restent verrouillés sur cet appareil jusqu’à ce que tu les envoies à une IA.
+## Tu approuves chaque changement
+Aucune IA ne peut modifier tes fichiers. Une réponse n’est qu’une proposition. Lis-la, fais-la vérifier par une autre IA et décide. Si tu la veux, enregistre-la comme nouvelle version. L’ancienne reste. Pour l’utiliser dans ton vrai projet, touche Copier et place-la là-bas.
+## Demander à une IA comment faire
+Demande à n’importe quelle IA de la table avec tes mots, par exemple : « Comment importer un fichier ZIP ? » CollabRater donne à l’IA cette aide avec ta question, et elle explique pas à pas. Tu peux aussi toucher Écouter sur chaque sujet ici, et CollabRater le lit à voix haute sans IA.
+## Commandes vocales du projet
+Ouvre les commandes vocales dans le menu plus. Prononce une phrase affichée ou utilise la dictée du clavier. Vérifie le texte reconnu et appuie sur le bouton d’action. Choisir ou vérifier ouvre le sélecteur ; rien n’est envoyé sans confirmation. Supprimer demande de choisir une version et de confirmer. Le microphone utilise uniquement la reconnaissance locale installée ; sinon saisis le texte ou utilise la dictée de l’appareil selon ses règles de confidentialité. Écouter lit cette aide.
+Ouvre les projets · Ouvre le projet actuel · Importe un ZIP · Choisis les fichiers du projet · Vérifie les fichiers du projet · Envoie les fichiers du projet · Enregistre la dernière réponse · Supprime une version du projet · Aide du projet.
+
 # Forfaits et limites
 ## Ce que donne le forfait gratuit
 Tu as 10 heures de temps actif par semaine, avec tes propres clés. Le temps compte aussi pendant qu’une équipe de bots travaille pour toi. Utilise-les d’un coup, ou environ 1 heure 26 par jour. Quand elles sont finies, la discussion s’arrête jusqu’à lundi. Les messages et le temps qui te restent s’affichent dans un même cadre, chacun sur sa ligne. Les deux diminuent quand tu les utilises.
@@ -419,6 +495,13 @@ Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moi
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant
 Le forfait payant n’a pas de limite de temps ni de plafond de 20 messages par jour. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
+## Renouvellement chaque mois
+Le forfait payant se renouvelle tout seul chaque mois, par la boutique où tu as payé. Pour voir la date, ouvre Réglages, puis Forfaits. Tu y vois quand le forfait se renouvelle, ou quand il se termine si tu as résilié.
+Si un paiement ne passe pas, CollabRater te le dit. Ouvre Forfaits et touche « Résilier, changer de carte ou voir les reçus ». La page de la boutique elle-même s’ouvre, et tu peux y changer de carte ou résilier. CollabRater ne voit jamais le numéro de ta carte. Après le changement, la boutique peut mettre un peu de temps à réessayer.
+Un forfait se modifie là où il a été acheté. Si le bouton n’est pas là, ouvre CollabRater sur un appareil qui a cette boutique. Si tu as payé sur notre site, connecte-toi là-bas.
+Pour voir ce que tu as payé, touche « Historique des paiements » au même endroit. La liste montre chaque paiement avec sa date et sa boutique, et le montant quand la boutique nous le donne. Un paiement qui n’est pas passé y figure aussi. Les taxes, les remboursements et les reçus sont sur la page de la boutique.
+Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.
+Un seul paiement peut être ouvert à la fois sur tous tes appareils, pour que tu ne paies pas deux fois. S’il y en a déjà un, termine-le là-bas ou attends une heure.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 

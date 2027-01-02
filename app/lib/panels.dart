@@ -2,9 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
 import 'dart:math' show min;
+import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show compute;
+import 'package:intl/intl.dart' show DateFormat, NumberFormat;
 
 import 'agreements.dart';
 import 'ai.dart';
@@ -14,10 +17,13 @@ import 'colors.dart';
 import 'device.dart';
 import 'export.dart';
 import 'languages.dart';
+import 'local_tutor_ui.dart';
 import 'files.dart';
 import 'help.dart' show PassKeysNote;
 import 'models.dart';
 import 'pay.dart';
+import 'project_archive.dart';
+import 'project_changes.dart';
 import 'safety.dart';
 import 'session.dart';
 import 'speech.dart';
@@ -129,6 +135,7 @@ class AiPicker extends StatelessWidget {
             Text(t.aisCare, style: soft(context)),
             Text(t.pickBody),
             if (w.needsKeys) ...[
+              LocalTutorTile(w),
               // The AIs that are ready. All others are on the two lists below, so none is there twice.
               for (final a in [...w.freeKey, ...w.ownKey, ...w.joined]) if (w.hasKey(a.id)) _row(context, t, c, a),
             ] else ...[
@@ -715,6 +722,112 @@ class ProposalCard extends StatelessWidget {
 
 Future<void> showUpgrade(BuildContext context, Workspace w) => showPanel(context, T.of(context).plansTitle, (_) => _Upgrade(w));
 
+/// The stores by the names people know. They are the same in every language.
+const storeNames = {'google': 'Google Play', 'apple': 'App Store', 'microsoft': 'Microsoft Store', 'stripe': 'CollabRater'};
+
+/// When the plan renews or ends, a renewal that was not paid, and the one button to cancel or change the card.
+class PlanFacts extends StatelessWidget {
+  const PlanFacts(this.w, {super.key});
+  final Workspace w;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: Listenable.merge([w, w.pay]),
+        builder: (context, _) {
+          final t = T.of(context), plan = w.plan, problem = plan?.problem, pay = w.pay;
+          final store = problem?.store ?? plan?.store ?? plan?.unresolved;
+          if (!w.selling || plan == null || store == null) return const SizedBox.shrink();
+          final until = plan.paid ? plan.until : null;
+          return Gap([
+            if (problem != null) Semantics(liveRegion: true, child: Note(t.payProblem, key: const Key('payProblem'), icon: Icons.credit_card_off_outlined)),
+            Text(t.paidWith(storeNames[store] ?? store)),
+            if (until != null)
+              Text(
+                  switch (DateFormat.yMMMMd(dateLanguage(context)).format(until)) {
+                    final date => plan.renews && problem == null ? t.renewsOn(date) : t.endsOn(date),
+                  },
+                  key: const Key('planDate')),
+            if (pay != null && pay.canManage(store)) ...[
+              OutlinedButton(key: const Key('managePlan'), onPressed: pay.news == PayNews.busy ? null : pay.manage, child: Text(t.managePlan)),
+              if (pay.news == PayNews.noPage) Semantics(liveRegion: true, child: Text(t.errOther)),
+            ],
+          ]);
+        },
+      );
+}
+
+/// Opens what this person has paid. It is there for former members too.
+class BillingButton extends StatelessWidget {
+  const BillingButton(this.w, {super.key});
+  final Workspace w;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), pay = w.pay;
+    if (!w.selling || pay == null || pay.token() == null) return const SizedBox.shrink();
+    return OutlinedButton.icon(
+      key: const Key('billHistory'),
+      onPressed: () => showPanel<void>(context, t.billHistory, (_) => BillingHistory(pay)),
+      icon: const Icon(Icons.receipt_long_outlined),
+      label: Text(t.billHistory),
+    );
+  }
+}
+
+class BillingHistory extends StatefulWidget {
+  const BillingHistory(this.pay, {super.key});
+  final Pay pay;
+  @override
+  State<BillingHistory> createState() => _BillingHistoryState();
+}
+
+class _BillingHistoryState extends State<BillingHistory> {
+  /// Whose history this is. If somebody else signs in, nothing of it shows any more.
+  late final String? _who = widget.pay.token();
+  late Future<List<Payment>> _found = _get();
+
+  Future<List<Payment>> _get() async {
+    final who = _who;
+    return who == null ? const [] : await widget.pay.api.payments(who);
+  }
+
+  String? _amount(BuildContext context, Payment p) => p.millis == null || p.currency == null
+      ? null
+      : NumberFormat.simpleCurrency(locale: dateLanguage(context), name: p.currency).format(p.millis! / 1000);
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return FutureBuilder<List<Payment>>(
+      future: _found,
+      builder: (context, got) {
+        if (got.connectionState != ConnectionState.done) return const LinearProgressIndicator();
+        if (got.hasError) {
+          return Gap([
+            Semantics(liveRegion: true, child: Text(t.errOffline)),
+            OutlinedButton(key: const Key('billAgain'), onPressed: () => setState(() { _found = _get(); }), child: Text(t.tryAgain)),
+          ]);
+        }
+        final all = widget.pay.token() == _who ? got.data! : const <Payment>[];
+        final day = DateFormat.yMMMMd(dateLanguage(context));
+        return Gap([
+          if (all.isEmpty) Text(t.billNone),
+          for (final p in all)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: Icon(p.failed ? Icons.credit_card_off_outlined : Icons.check_circle_outline),
+              title: Text(day.format(p.at)),
+              subtitle: Text([storeNames[p.store] ?? p.store, if (p.failed) t.billNotPaid].join(' · ')),
+              trailing: switch (_amount(context, p)) { final a? => Text(a), _ => null },
+            ),
+          Text(t.billStore, key: const Key('billStore')),
+          Text(t.billNote, style: soft(context)),
+        ]);
+      },
+    );
+  }
+}
+
 class _Upgrade extends StatefulWidget {
   const _Upgrade(this.w);
   final Workspace w;
@@ -749,7 +862,13 @@ class _UpgradeState extends State<_Upgrade> {
         final price = _pay?.price ?? priceWords(context, widget.w.cents);
         // Nothing to buy yet.
         if (!widget.w.selling) return Gap([Text(t.payFor), Note(t.freeNow, key: const Key('freeNow'), icon: Icons.favorite_outline), Text(t.providerNotice)]);
+        // Whoever pays already has nothing to buy here. Neither has somebody whose plan in any store is unpaid or paused:
+        // that store may still charge, so it is settled there first.
+        final plan = widget.w.plan;
+        final buys = widget.w.practice || !((plan?.paid ?? false) || plan?.problem != null || plan?.unresolved != null);
         return Gap([
+        PlanFacts(widget.w),
+        BillingButton(widget.w),
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
@@ -762,6 +881,7 @@ class _UpgradeState extends State<_Upgrade> {
         Text(t.providerNotice),
         Text(t.priceCovers),
         Text(t.unlimitedNotice),
+        if (buys) ...[
         SegmentedButton<bool>(
           emptySelectionAllowed: true,
           segments: [
@@ -791,9 +911,10 @@ class _UpgradeState extends State<_Upgrade> {
                 },
           child: Text(t.next),
         ),
+        ],
         if (_pay case final pay?) ...[
           if (pay.news == PayNews.busy) const LinearProgressIndicator(),
-          if (payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
+          if (pay.news == PayNews.alreadyPaid && !widget.w.paid ? (buys ? t.errOther : null) : payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
           OutlinedButton(key: const Key('restorePlan'), onPressed: pay.news == PayNews.busy ? null : pay.restore, child: Text(t.payRestore)),
         ],
         Text(t.cancelNote, style: soft(context)),
@@ -805,13 +926,14 @@ class _UpgradeState extends State<_Upgrade> {
 
 /// What the user hears about a payment. Null when there is nothing to say.
 String? payWords(T t, PayNews news) => switch (news) {
-      PayNews.none || PayNews.busy || PayNews.stopped => null,
+      PayNews.none || PayNews.busy || PayNews.stopped || PayNews.noPage => null,
       PayNews.paid || PayNews.alreadyPaid => t.planPaid,
       PayNews.waiting => t.payWaiting,
       PayNews.failed => t.payFailed,
       PayNews.inUse => t.payInUse,
       PayNews.nothing => t.payNothing,
       PayNews.notOpen => t.storeNotConnected,
+      PayNews.open => t.payOpen,
     };
 
 // --- Settings ---
@@ -858,6 +980,8 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                 child: FilledButton.icon(key: const Key('addKeys'), onPressed: () => showKeys(context, w), icon: const Icon(Icons.add), label: Text(t.addKey)),
               ),
               heading(context, t.chat),
+              pick(t.autoSeatLabel, w.autoSeatCount, {for (var n = 0; n <= w.seatLimit; n++) n: '$n'}, w.setAutoSeats),
+              Text(t.autoSeatNote, style: soft(context)),
               pick(t.answerLanguage, s.answerLanguage, {'': t.sameAsWrite, for (final l in answerLanguages) l: l}, (v) => s.answerLanguage = v),
               pick(t.replyLength, s.length, {'short': t.short, 'medium': t.medium, 'long': t.long}, (v) => s.length = v),
               pick(t.rounds, s.rounds, {0: t.rounds0, 1: '1', 2: '2', 3: '3'}, (v) => s.rounds = v),
@@ -1080,6 +1204,162 @@ Future<void> showReport(BuildContext context, Session session) async {
 
 // --- Projects ---
 
+(Attachment, int, int, int) _importZip((String, Uint8List) incoming) {
+  final all = readProjectZip(incoming.$1, incoming.$2);
+  return (packProject(all), all.files.length, all.skipped, all.bytes);
+}
+
+List<ProjectPick> _indexVersion((String, Uint8List, int) kept) => indexProject(kept.$1, kept.$2, kept.$3);
+
+Future<void> importProjectZip(BuildContext context, Workspace w, Project project) async {
+  final visit = w.visit, t = T.of(context);
+  bool current() => context.mounted && w.ready && !w.busy && w.visit == visit && w.projects.contains(project);
+  if (!current()) return;
+  // A phone is asked for any file, as everywhere else in the app: an iPhone refuses a list of endings.
+  final picked = await openFile(acceptedTypeGroups: onPhone ? const [] : const [XTypeGroup(label: 'ZIP', extensions: ['zip'])]);
+  if (picked == null || !current()) return;
+  String tooBig() => t.projectTooBig(sizeWords(projectZipLimit), sizeWords(projectTextLimit));
+  try {
+    if (await picked.length() > projectZipLimit) throw const ProjectZipError('size');
+    final bytes = await picked.readAsBytes();
+    if (bytes.length > projectZipLimit) throw const ProjectZipError('size');
+    final (version, files, skipped, size) = await compute(_importZip, (picked.name.replaceAll(RegExp(r'[\\/:\x00-\x1f\x7f]'), '_'), bytes));
+    if (!current()) return;
+    final found = t.projectFound('$files', sizeWords(size), '$skipped');
+    if (!await confirm(context, '${picked.name}\n\n$found', t.save) || !current()) return;
+    final saved = await w.addProjectVersion(project, version, visit);
+    if (current()) tell(context, saved ? t.saved : t.saveFailed);
+  } on ProjectZipError catch (e) {
+    if (current()) tell(context, switch (e.reason) { 'size' => tooBig(), 'empty' => t.projectNothing, _ => t.projectBroken });
+  } catch (_) {
+    if (current()) tell(context, t.projectBroken);
+  }
+}
+
+/// The user ticks files from any version in the project. Nothing else goes to an AI. [used] is what the message holds already.
+Future<List<ProjectPick>?> chooseProjectSources(BuildContext context, Project project, int used, int room) =>
+    showDialog<List<ProjectPick>>(context: context, builder: (context) => ProjectPicker(project, used, room));
+
+class ProjectPicker extends StatefulWidget {
+  const ProjectPicker(this.project, this.used, this.room, {super.key});
+  final Project project;
+  final int used, room;
+  @override
+  State<ProjectPicker> createState() => _ProjectPickerState();
+}
+
+class _ProjectPickerState extends State<ProjectPicker> {
+  late final List<Attachment> _versions = [...widget.project.files.where((f) => f.projectSource)];
+  late Attachment _at = _versions.last;
+
+  /// The list of the version on the screen: names and sizes, and none of the words in the files. Another version takes its place.
+  late Future<List<ProjectPick>> _rows = _read(_at);
+  final _picked = <String, ProjectPick>{};
+  String _query = '';
+
+  Future<List<ProjectPick>> _read(Attachment version) =>
+      Attachment.open([version], () => compute(_indexVersion, (version.name, version.bytes, widget.room)));
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), chosen = _picked.values.fold<int>(0, (sum, p) => sum + p.cost), used = widget.used + chosen;
+    return AlertDialog(
+      key: const Key('projectPicker'),
+      title: Text(t.projectPick),
+      content: SizedBox(
+        width: 560,
+        height: 480,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              used <= widget.room
+                  ? '${t.projectRoom('$used', '${widget.room}')}\n${t.projectCost}'
+                  : t.projectMany('$chosen', '${batchesOf(_picked.values, widget.room).length + 1}'),
+              key: const Key('projectRoom'),
+              style: soft(context),
+            ),
+          ),
+          if (_versions.length > 1)
+            DropdownButton<Attachment>(
+              key: const Key('projectVersion'),
+              isExpanded: true,
+              value: _at,
+              items: [for (final v in _versions) DropdownMenuItem(value: v, child: Text(v.name, overflow: TextOverflow.ellipsis))],
+              onChanged: (v) {
+                if (v == null || identical(v, _at)) return;
+                setState(() {
+                  _at = v;
+                  _rows = _read(v);
+                });
+              },
+            ),
+          TextField(
+            key: const Key('projectSearch'),
+            onChanged: (v) => setState(() {
+              _query = v.toLowerCase();
+            }),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: t.files),
+          ),
+          Expanded(
+            child: FutureBuilder<List<ProjectPick>>(
+              future: _rows,
+              builder: (context, got) {
+                if (got.connectionState != ConnectionState.done) return const Center(child: CircularProgressIndicator());
+                if (got.hasError) return Center(child: Text(t.projectBroken));
+                final shown = [for (final p in got.data!) if (p.path.toLowerCase().contains(_query)) p];
+                return ListView.builder(
+                  itemCount: shown.length + 1,
+                  itemBuilder: (context, i) {
+                    if (i == 0) {
+                      return CheckboxListTile(
+                        key: const Key('projectAll'),
+                        dense: true,
+                        value: shown.isNotEmpty && shown.every((p) => _picked.containsKey(p.name)),
+                        title: Text(t.projectAll),
+                        onChanged: shown.isEmpty
+                            ? null
+                            : (v) => setState(() {
+                                  for (final p in shown) {
+                                    if (v == true) {
+                                      _picked[p.name] = p;
+                                    } else {
+                                      _picked.remove(p.name);
+                                    }
+                                  }
+                                }),
+                      );
+                    }
+                    final p = shown[i - 1];
+                    return CheckboxListTile(
+                      dense: true,
+                      value: _picked.containsKey(p.name),
+                      title: Text(p.label),
+                      // The same fingerprint in two versions means that the file was not changed.
+                      subtitle: Text('${sizeWords(p.size)} · SHA-256 ${p.hash.substring(0, 8)}'),
+                      onChanged: (v) => setState(() {
+                        if (v == true) {
+                          _picked[p.name] = p;
+                        } else {
+                          _picked.remove(p.name);
+                        }
+                      }),
+                    );
+                  },
+                );
+              },
+            ),
+          ),
+        ]),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+        FilledButton(key: const Key('projectUse'), onPressed: _picked.isEmpty ? null : () => Navigator.pop(context, [..._picked.values]), child: Text(t.useFile)),
+      ],
+    );
+  }
+}
+
 /// All projects, or only the one the user tapped in the menu.
 Future<void> showProjects(BuildContext context, Workspace w, {required void Function(Doc) openDoc, String? only}) => showPanel(
       context,
@@ -1126,7 +1406,27 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                           openDoc(d);
                         },
                       ),
-                    for (final f in p.files)
+                    for (final f in p.files.where((f) => f.projectSource))
+                      ListTile(
+                        dense: true,
+                        leading: const Icon(Icons.folder_zip_outlined),
+                        title: Text(f.name),
+                        subtitle: Text(sizeWords(f.size)),
+                        trailing: IconButton(
+                          key: Key('project-remove-${f.id}'),
+                          tooltip: t.remove,
+                          icon: const Icon(Icons.close),
+                          onPressed: w.busy
+                              ? null
+                              : () async {
+                                  final visit = w.visit;
+                                  if (!await confirm(context, '${t.projectRemove}\n${f.name}', t.remove) || !context.mounted || w.visit != visit) return;
+                                  final saved = await w.removeProjectVersion(p, f, visit);
+                                  if (context.mounted && w.visit == visit) tell(context, saved ? t.saved : t.saveFailed);
+                                },
+                        ),
+                      ),
+                    for (final f in p.files.where((f) => !f.projectSource))
                       ListTile(
                         dense: true,
                         leading: const Icon(Icons.attach_file),
@@ -1148,6 +1448,17 @@ Future<void> showProjects(BuildContext context, Workspace w, {required void Func
                         },
                         child: Text(t.newChat),
                       ),
+                      TextButton(
+                        key: Key('project-zip-${p.id}'),
+                        onPressed: w.busy ? null : () => importProjectZip(context, w, p),
+                        child: Text(t.projectZip),
+                      ),
+                      if (p.files.where((f) => f.projectSource).length > 1)
+                        TextButton(
+                          key: Key('project-changes-${p.id}'),
+                          onPressed: () => showProjectChanges(context, p),
+                          child: Text(t.projectChanges),
+                        ),
                       TextButton(
                         onPressed: () async {
                           final f = await chooseFile(context);
@@ -1230,7 +1541,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
         listenable: w,
         builder: (context, _) {
           final t = T.of(context);
-          final first = w.current!.seats.first.ai;
+          final first = w.current!.seats.firstOrNull?.ai;
           return Gap([
             Text(t.testToolsBody),
             if (talkTimes.words != null) Text(t.talkTimes(_seconds(talkTimes.words), _seconds(talkTimes.answer), _seconds(talkTimes.sound)), key: const Key('talkTimes')),
@@ -1259,7 +1570,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
                 },
                 child: Text(t.testReset)),
             OutlinedButton(
-                onPressed: () {
+                onPressed: first == null ? null : () {
                   PracticeAi.usedUp.add(first);
                   tell(context, t.testRanOut(aiById(first).name));
                 },

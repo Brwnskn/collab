@@ -45,11 +45,35 @@ CollabRater veikia „Windows“ ir „Android“ 9 arba naujesnėje versijoje.
 Jokio slaptažodžio įsiminti nereikia. Itin užimtomis dienomis naujiems žmonėms gali tekti palaukti savo eilės. Kai ateis tavo eilė, parašysime tau el. paštu.
 ## Prisijunk kitame įrenginyje
 Įdiek ten CollabRater, pasirink Jau turiu paskyrą ir įvesk tą patį el. paštą. Tavo planas keliauja su tavimi. Pokalbiai ir dokumentai nekeliauja, nes lieka įrenginyje, kuriame buvo sukurti. Kad juos perkeltum, senajame įrenginyje naudok Daryti kopiją, o naujajame Atkurti.
+## Pažiūrėk, kur esi prisijungęs
+Paliesk mažą figūrėlę meniu viršuje, kad atvertum Tavo paskyra. Skiltyje Prijungti įrenginiai matai kiekvieną įrenginį, kuris naudoja tavo paskyrą.
+Atsijungti atjungia šį įrenginį. Atsijungti visur atjungia visus.
 ## Pirmasis tavo pokalbis
 1. Paliesk Pasirink savo DI, tada kurį nors DI, ir įkelk jo raktą. Po to jis sėdi prie tavo stalo.
 2. Žinutės lauke parašyk, ko nori.
 3. Paliesk Siųsti.
 Nė vienas DI nevadovauja stalui. Kiekvienas atsako, o tu sprendi.
+
+# Susipažink su stalu
+## Leisk CollabRater tave pamokyti
+CollabRater gali garsiai paaiškinti tau stalą, žingsnis po žingsnio. Tam nereikia nei DI, nei rakto.
+1. Atverk meniu, paliesk Daugiau, tada Pagalba.
+2. Paliesk Paaiškink man stalą. Kiekvienas žingsnis skaitomas garsiai, o žodžiai yra ekrane.
+3. Paliesk Tęsti, Atgal arba Klausyti dar kartą. Stabdyti balsus nutildo.
+Kiekviena šios pagalbos tema turi Klausyti. Paliesk jį, ir CollabRater garsiai paaiškins tau tą funkciją.
+Pabaigoje paliesk Klausti apie CollabRater ir parašyk savo klausimą. Tada vienas tavo stalo DI paaiškins pagal šią pagalbą. Taip pat gali tiesiog klausti bet kada, raštu arba balsu. Jei DI sako ką nors kita nei ši pagalba, vadovaukis pagalba.
+## Tu esi šeimininkas
+Tai tavo stalas. Tu esi šeimininkas ir sprendi, kurie DI čia sėdi ir ką kiekvienas daro. Joks DI nevadovauja.
+## Pakviesk DI prie stalo
+Atverk meniu ir paliesk Pasirink savo DI. Tada paliesk kurį nors DI. Jei jis dar neturi rakto, CollabRater parodys, kaip jį gauti. Kai kurios įmonės raktą duoda nemokamai. Su savo raktu DI atsisėda prie stalo.
+## Užduok savo klausimą
+Rašyk žinutės laukelyje ir paliesk Siųsti. Atsako visi prie stalo esantys DI. Jei nori klausti tik vieno, pirma paliesk jo langelį. Jei nori kalbėti, o ne rašyti, paliesk Kalbėtis.
+## Palygink atsakymus
+Kiekvienas DI turi savo spalvą, todėl visada matai, kas kalba. Peržiūrėk šaltinius po atsakymu. Kai kuris nors patinka, paliesk Priimti šį atsakymą. Su Sujungti į vieną atsakymą iš visų padarai vieną atsakymą.
+## Pakeisk DI arba kalbėk su juo dviese
+Atverk meniu ir paliesk DI vardą. Pakeisti atiduoda jo vietą kitam DI, kuris gauna ligšiolinį pokalbį. Privačiai leidžia kalbėtis su šiuo DI dviese.
+## Rask savo darbus ir gauk pagalbos
+Meniu rasi Baigti darbai ir Biblioteka su savo nuotraukomis ir failais. Tavo pokalbiai lieka šiame įrenginyje. Jei nežinai, kaip kas nors veikia, klausk DI prie savo stalo arba atverk Pagalba skiltyje Daugiau.
 
 # Apskritasis stalas
 ## Kas yra Apskritasis stalas
@@ -70,7 +94,7 @@ Mažų veidelių viršuje spalvos tokios pačios. Jie nupiešti, tai ne tikri ž
 Kad pakeistum DI spalvą, atidaryk meniu, paliesk DI vardą po Apskrituoju stalu, paliesk Spalva ir pasirink vieną iš 160. Kad pamatytum visų pokalbių robotų spalvas, atidaryk meniu, paliesk Daugiau, tada Pokalbių robotų spalvos. Jau parašytos žinutės išlaiko ankstesnę spalvą.
 Kai du DI prie stalo atrodo panašiai, programėlė vieną pašviesina, o kitą patamsina. Jei jų trys ar daugiau, ji paprašo vienam iš jų pasirinkti kitą spalvą. Kai išeini iš pokalbio, kiekvienas DI vėl būna savo spalvos.
 ## Pridėk arba pašalink DI
-Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Vienas DI visada lieka. Pirmiausia palauk, kol DI baigs atsakinėti. „Android“ telefone ar planšetėje yra keturios vietos DI, kad nereikėtų per ilgai laukti atsakymų. Kompiuteryje arba „Chromebook“ programėlė pažiūri į atmintį ir procesorių ir pati parenka skaičių, įprastame nešiojamajame apie aštuonis. Su 3 GB atminties yra trys vietos. Su mažiau „CollabRater“ neveikia. Taip pat reikia procesoriaus su bent 2 branduoliais. Tai galioja kiekvienam planui, ir nemokamam. Jei pokalbyje iš didesnio įrenginio yra daugiau DI, nei čia telpa, paskutiniai palieka stalą. Tai, ką jie pasakė, lieka pokalbyje. Paliesk rodyklę šalia DI pavadinimo, kad atidarytum jo įmonės svetainę, kurioje gausi raktą.
+Kad pridėtum, po Apskrituoju stalu paliesk Pasirink savo DI ir pažymėk norimą. DI be rakto pirmiausia reikia jo rakto. Kad pašalintum, paliesk X jo langelyje. Nustatymai — DI naujame pokalbyje: Numatyta viena DI su nemokamo rakto galimybe. Pasirink nuo nulio iki įrenginio maksimumo. Tik mokami DI automatiškai nepridedami; teikėjas gali taikyti mokesčius pagal tavo planą. Pirmiausia palauk, kol DI baigs atsakinėti. „Android“ telefone ar planšetėje yra keturios vietos DI, kad nereikėtų per ilgai laukti atsakymų. Kompiuteryje arba „Chromebook“ programėlė pažiūri į atmintį ir procesorių ir pati parenka skaičių, įprastame nešiojamajame apie aštuonis. Su 3 GB atminties yra trys vietos. Su mažiau „CollabRater“ neveikia. Taip pat reikia procesoriaus su bent 2 branduoliais. Tai galioja kiekvienam planui, ir nemokamam. Jei pokalbyje iš didesnio įrenginio yra daugiau DI, nei čia telpa, paskutiniai palieka stalą. Tai, ką jie pasakė, lieka pokalbyje. Paliesk rodyklę šalia DI pavadinimo, kad atidarytum jo įmonės svetainę, kurioje gausi raktą.
 ## Keturi mygtukai po DI vardu
 Atidaryk meniu ir po Apskrituoju stalu paliesk DI vardą. Išsiskleidžia keturi mygtukai. Jie matomi ir atidarius DI langelį.
 Nurodymai: pasakyk DI, kokia jo užduotis šiame pokalbyje.
@@ -115,6 +139,11 @@ Ne visos programos veikia vienodai. Vienos toliau dirba fone, kitos sustoja, kai
 Tai gali patikrinti telefono nustatymuose, skiltyje „Programos“, tada „CollabRater“. Akumuliatoriaus naudojimas neturi būti ribojamas, o pranešimai turi būti leidžiami. Telefonas turi būti įjungtas ir turėti internetą. Jei raktus užrakinai slaptažodžiu, darbas laukia, kol atidarysi programą.
 Jei pasirinktas DI nepasirengęs, pavyzdžiui, trūksta jo rakto, darbas neatliekamas ir programėlė tai pasako. Joks kitas DI neužima jo vietos.
 ## Asmeniniai finansai
+Užsirašyk, kas ateina ir kas išeina, ir pamatyk, kiek lieka šį mėnesį.
+1. Atverk meniu, paliesk Daugiau, tada Asmeniniai finansai.
+2. Pasirink Išlaidos arba Pajamos.
+3. Įrašyk sumą ir kam ji buvo skirta, tada paliesk Pridėti.
+Viršuje matai Liko šį mėnesį. Kad įrašą ištrintum, paliesk X šalia jo.
 Tai matai tik tu. Tai lieka šiame įrenginyje ir joks DI to neskaito.
 ## Pridėti bet kurį DI
 Trūksta kurio nors DI? Jei jo įmonė turi programėlėms skirtą adresą, veikiantį kaip „OpenAI“ adresas, gali jį pridėti čia. Adresą ir raktą rasi įmonės svetainėje.
@@ -126,6 +155,9 @@ Po atsakymu gali to DI paklausti dar kartą arba bakstelėti „Priimti šį ats
 Atidaryk meniu, po Apskrituoju stalu paliesk DI vardą, tada Nurodymai. Įrašyk ten trumpą užduotį, pavyzdžiui, „tikrink skaičius“ arba „rašyk pradedantiesiems“. Tai neprivaloma, ir gali ją bet kada pakeisti.
 ## Leisk DI pasitarti
 Papildomi DI tarpusavio ratai nustato, kiek ilgai DI tariasi, kol gauni atsakymą. Kai 0, kiekvienas DI atsako vieną kartą. Esant 1, 2 ar 3, jie pirmiausia apsikeičia mintimis. Daugiau ratų trunka ilgiau, sunaudoja daugiau žinučių ir su savo raktu kainuoja daugiau.
+## CollabRater Tutor
+Nemokamas įrenginyje veikiantis DI mokytojas, skirtas „CollabRater“ pagalbai. Nereikia API rakto ar DI naudojimo mokesčio. Pasirenkamas modelio atsisiuntimas: apie 491 MB; interneto tiekėjas gali apmokestinti duomenis. Reikia suderinamo įrenginio. Bendroms užduotims pasirink kitą DI.
+Jį rasi skiltyje „Pasirink savo DI“. Jis ieško pagalbos temos, kuri tinka tavo klausimui, ir parodo ją žodis žodin. Visi kiti tavo klausimai keliauja kitiems DI. Ten pat gali jį pašalinti ir atlaisvinti vietos.
 
 # Tavo paties raktai
 ## Kas yra raktas
@@ -165,11 +197,16 @@ Visi kiti DI: paliesk juos sąraše Pasirink savo DI. Mygtukas ten atveria jų r
 4. CollabRater programėlėje atidaryk Nustatymai, tada Pridėti raktą. Įklijuok raktą ties „Gemini“ ir paliesk Išbandyti ir išsaugoti.
 Kai kreditai baigiasi, „Google“ toliau naudoja tavo užstatą.
 ## Išleisk mažiau su savo raktu
-Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, vadovauti grupei. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
+Mažoms užduotims naudok nemokamus DI, o mokamą pasilik sunkiajai daliai, pavyzdžiui, tikrinti kitų darbą. Trumpi pokalbiai kainuoja mažiau nei ilgi, nes ankstesnės žinutės kaskart siunčiamos iš naujo.
 ## Kas atsako už tavo raktus
 Tu. CollabRater raktų neišduoda ir neatsako nei už juos, nei už tai, kaip jie naudojami ar kiek kainuoja. Laikykis tau raktą davusios įmonės taisyklių ir niekada juo nesidalyk.
 ## Saugok savo raktus
 Tavo raktai lieka užrakinti šiame įrenginyje ir niekada nepatenka į CollabRater. Papildomai apsaugai paliesk Užrakinti mano raktus slaptažodžiu. Tada slaptažodį įvesi vieną kartą kaskart atidarant programėlę. Pamesto slaptažodžio atkurti negalima, bet raktus gali pridėti iš naujo. Niekada su niekuo nesidalyk raktu.
+## Pašalink raktą
+Atverk Nustatymai, tada Pridėti raktą. Surask DI ir paliesk Pašalinti šį raktą. Jis palieka stalą, o tai, ką parašė, lieka. Pats raktas veikia, kol jo neištrini įmonės svetainėje.
+Jei nebenori slaptažodžio savo raktams, tame pačiame puslapyje paliesk Neberakinti mano raktų.
+## Kodėl programa klausia, kur gyveni
+Kai kurios įmonės nemokamus raktus duoda tik kai kuriose pasaulio dalyse. Tavo atsakymas lemia, kurie DI rodomi kaip nemokami. Programa niekada neklausia tavo adreso.
 ## Stebėk, kiek išleidi
 CollabRater neseka, kiek iš tavęs ima DI įmonės, nes jų kainos gali bet kada keistis. Pažiūrėk savo sąskaitą kiekvienos įmonės svetainėje. Dauguma leidžia ten nustatyti išlaidų ribą. Padaryk tai, kol dar nenaudoji mokamo rakto.
 
@@ -346,6 +383,11 @@ Iki 8 žmonių mato ir girdi vieni kitus. Vaizdas ir garsas kelyje užšifruoti.
 3. Bakstelėk „Kopijuoti“ ir nusiųsk kvietimą kitiems.
 4. Kiti įklijuoja jį toje pačioje vietoje ir bakstelėja „Prisijungti prie skambučio“.
 5. Uždarius langą skambutis baigiasi.
+## Vaizdo skambučio mygtukai
+Mikrofonas: išjungia arba įjungia tavo garsą.
+Kamera: išjungia arba įjungia tavo vaizdą.
+Kita kamera: telefone ar planšetėje perjungia priekinę ir galinę kamerą.
+Baigti skambutį: užbaigia skambutį tau.
 ## Vaizdo skambučiai: kaip jie veikia
 Šie mygtukai atidaro „Google Meet“, „Microsoft Teams“ arba „Zoom“. Ten naudoji savo paskyrą, o skambutį teikia ta įmonė pagal savo sąlygas ir kainas.
 1. Atidaryk meniu ir paliesk Įrankiai.
@@ -398,6 +440,11 @@ Atidaryk meniu, paliesk Įrankiai, tada El. paštas → Skaityti mano el. pašt�
 „Microsoft“ neatidaro tavo pašto dėžutės? Svetainėje outlook.com atidaryk Nustatymai, Paštas, Persiuntimas ir IMAP ir įjunk IMAP. Tada bandyk dar kartą.
 Bakstelėk failą laiške, kad jį atidarytum. Iš ten gali pridėti jį prie savo žinutės arba išsaugoti. Failas, kurio programa negali parodyti, išsaugomas tavo įrenginyje.
 Tavo įrenginys kalbasi tiesiai su tavo el. pašto įmone, ir B² nieko iš to nemato. Slaptažodis lieka užrakintas šiame įrenginyje ir nėra atsarginėje kopijoje. DI mato laišką tik tada, kai pridedi jį prie žinutės. Skaitymas čia nieko nekeičia tavo pašto dėžutėje. Naudodamas „Microsoft“, prisijungi pačios „Microsoft“ puslapyje, ir „CollabRater“ niekada nemato tavo slaptažodžio.
+## Atsakyk, rask senesnius laiškus ir atjunk
+Atsakyti: atveria naują laišką siuntėjui. Jį pabaigi ir išsiunti savo el. pašto programoje.
+Rodyti senesnius laiškus: rodo daugiau tavo gautų laiškų.
+Tikrinti dar kartą: ieško naujų laiškų.
+Atjungti šį el. paštą: pašalina iš CollabRater tavo el. pašto paskyrą ir jos slaptažodį. Tavo laiškai lieka tavo el. pašto įmonėje.
 
 # Darbas su kodu
 ## Paprašyk kodo
@@ -411,6 +458,35 @@ Atidaryk Projektai ir paliesk Naujas projektas. Projekte laikomi vieno darbo pok
 ## Perkelk arba ištrink
 Kad perkeltum pokalbį, paliesk tris taškus šalia jo, tada Perkelti į projektą. Ištrynus projektą pašalinami jo failai, bet pokalbiai ir dokumentai lieka.
 
+# Bendri projekto failai
+## Įkelk ZIP failą
+1. Atverk Projektai ir pasirink savo projektą.
+2. Paliesk „Įkelk ZIP failą“ ir pasirink ZIP failą.
+3. Pažiūrėk, kiek failų rasta ir kokio jie dydžio. Paliesk „Išsaugoti“, kad juos išsaugotum.
+ZIP skaitomas tavo įrenginyje. Joks DI jo negauna ir niekas jame nepaleidžiama. Įkeliamas tik tekstas ir kodas. Paveikslėliai ir kiti failai praleidžiami. Jei ZIP per didelis arba neperskaitomas, niekas neišsaugoma. Norint pašalinti versiją, projekte paliesk šalia jos esantį X.
+## Dalykis failais su DI
+1. Skiltyje Projektai atverk savo projektą ir paliesk „Naujas pokalbis“.
+2. Paliesk pliuso mygtuką, tada „Failai“, tada „Pasirink projekto failus“.
+3. Pažymėk failus. Skaičiai viršuje rodo, kiek vietos panaudota.
+4. Paliesk „Pridėti prie mano žinutės“, parašyk klausimą ir išsiųsk.
+Kiekvienas atsakantis DI gauna pažymėtus failus ir jokių kitų. Ilgas failas padalytas į dalis, todėl pažymėk reikalingas. Failai siunčiami tik su šia viena žinute. Kitam klausimui pažymėk juos iš naujo. Kiek telpa, priklauso nuo DI prie stalo. Kai kurie nemokami priima daug mažiau.
+Jei pažymi daugiau, nei telpa, CollabRater pats tai išsiunčia keliomis žinutėmis, vieną po kitos, ir tada prašo vieno atsakymo į viską. Pirmiausia parodo žinučių skaičių. Norėdamas baigti anksčiau, paliesk Stabdyti.
+## Išsaugok DI parašytą kodą
+Po DI atsakymu paliesk „Išsaugok projekte“. Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md arba main.dart. Visas atsakymas lieka projekte tiksliai toks, kokį parašė DI. Tada pažymėk jį kitoje žinutėje, ir kitas DI galės jį patikrinti. Tai veikia tik pokalbyje, priklausančiame projektui.
+## Palygink dvi versijas
+Kiekvienas ZIP ir išsaugotas atsakymas turi pirštų atspaudą, vadinamą SHA-256: raidžių ir skaičių eilutę. Toks pat atspaudas reiškia, kad niekas nepakeista. Nauja versija niekada nepakeičia senos. Kad pamatytum pakeitimus, atidaryk projektą ir paliesk „Pažiūrėk, kas pasikeitė“. Eilutės su + yra naujos. Eilučių su − nebėra. ↵ yra eilutės lūžis failo pabaigoje. \r yra „Windows“ eilutės pabaiga. Joks DI neklausiamas, todėl tai nieko nekainuoja. Vienoje žinutėje pažymėk seną ir naują dalį ir paklausk DI, kas pasikeitė.
+## Kiek kainuoja bendri failai
+Įkelti, išsaugoti ir pasirinkti failus nieko nekainuoja. Kai juos išsiunti, kiekvienas atsakantis DI skaito juos tavo raktu, ir jo įmonė gali imti mokestį. Daugiau failų ir daugiau DI kainuoja daugiau, todėl žymėk tik tai, ko reikia. CollabRater nenustato išlaidų ribos. Pažiūrėk savo paskyrą DI įmonėje ir nustatyk ribą ten, jei galima.
+## Saugok slaptus failus
+Programėlė praleidžia failus, kuriuose dažnai būna paslapčių, pavyzdžiui, .env ir raktų failus, taip pat failus, kuriuose randa tam tikrų raktų. Visų paslapčių ji rasti negali. Prieš siųsdamas failą patikrink, ar jame nėra slaptažodžių, vardų ar adresų. Failai lieka užrakinti šiame įrenginyje, kol jų neišsiunti DI.
+## Kiekvieną pakeitimą patvirtini tu
+Joks DI negali pakeisti tavo failų. Atsakymas yra tik pasiūlymas. Perskaityk jį, leisk kitam DI patikrinti ir nuspręsk. Jei jis tinka, išsaugok kaip naują versiją. Senoji lieka. Norėdamas naudoti tikrame projekte, paliesk Kopijuoti ir įdėk jį ten.
+## Paklausk DI, kaip tai veikia
+Paklausk bet kurio DI prie stalo savais žodžiais, pavyzdžiui: „Kaip įkelti ZIP failą?“ CollabRater kartu su klausimu duoda DI šią pagalbą, ir jis paaiškina žingsnis po žingsnio. Čia prie kiekvienos temos gali paliesti ir Klausyti, tada CollabRater ją perskaito garsiai be DI.
+## Projekto balso komandos
+Paliesk pliuso mygtuką, tada „Projekto balso komandos“. Pasakyk arba įrašyk komandą iš sąrašo ir patikrink tekstą prieš tęsiant. Siuntimui ir pašalinimui reikia patvirtinimo. Mikrofonas naudoja tik įdiegtą vietinį atpažinimą; kitu atveju rašyk arba naudok įrenginio diktavimą pagal jo privatumo taisykles. Pasirinkimas ir peržiūra atveria failų sąrašą. Šalindamas pirmiausia pasirink versiją.
+Atidaryk projektus · Atidaryk dabartinį projektą · Importuok ZIP · Pasirink projekto failus · Peržiūrėk projekto failus · Siųsk projekto failus · Išsaugok paskutinį atsakymą · Pašalink projekto versiją · Projekto pagalba.
+
 # Planai ir ribos
 ## Ką suteikia nemokamas planas
 Gauni 10 valandų aktyvaus laiko per savaitę su savo raktais. Laikas skaičiuojamas ir tada, kai tau dirba botų komanda. Išnaudok jį iš karto arba maždaug po 1 valandą ir 26 minutes per dieną. Kai jis baigiasi, pokalbiai sustoja iki pirmadienio. Likusios žinutės ir laikas rodomi viename langelyje, kiekvienas savo eilutėje. Naudojant abu mažėja.
@@ -420,6 +496,13 @@ Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
 Mokamame plane nėra nei laiko ribos, nei 20 žinučių dienos ribos. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+## Atnaujinimas kas mėnesį
+Mokamas planas kas mėnesį atsinaujina pats per parduotuvę, kurioje sumokėjai. Kad pamatytum datą, atverk Nustatymai, tada Planai. Ten parašyta, kada planas atsinaujina arba kada baigiasi, jei jo atsisakei.
+Jei mokėjimas nepavyksta, CollabRater tau pasako. Atverk Planai ir paliesk „Atšaukti, pakeisti kortelę ar peržiūrėti kvitus“. Atsidaro pačios parduotuvės puslapis, ten gali pakeisti kortelę arba atsisakyti plano. CollabRater niekada nemato tavo kortelės numerio. Pakeitus kortelę gali praeiti šiek tiek laiko, kol parduotuvė pabandys dar kartą.
+Planas keičiamas ten, kur buvo nupirktas. Jei mygtuko nėra, atverk CollabRater įrenginyje su ta parduotuve. Jei mokėjai mūsų svetainėje, prisijunk ten.
+Kad pamatytum, ką sumokėjai, paliesk ten „Mokėjimų istorija“. Sąraše yra kiekvieno mokėjimo data ir parduotuvė, o suma – kai parduotuvė ją mums praneša. Nepavykęs mokėjimas taip pat rodomas. Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
+Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
+Visuose tavo įrenginiuose vienu metu gali būti pradėtas tik vienas mokėjimas, kad nesumokėtum du kartus. Jei vienas jau pradėtas, užbaik jį ten arba palauk valandą.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 

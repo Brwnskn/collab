@@ -1,12 +1,16 @@
 # terms
 ## Kaj je CollabRater
 CollabRater Team™ je znamka CollabRaterja, ki ga upravlja B². CollabRater je prostor, v katerem UI različnih podjetij delajo kot ena ekipa, vodiš pa jo ti. CollabRater ni UI in B² ni podjetje za UI. UI, internetnih storitev, podjetij za shranjevanje v oblaku in drugih zunanjih storitev, ki jih lahko dosežeš prek njega, nima v lasti, jih ne upravlja in ne nadzira.
+## Pomoč UI in tvoje pravice
+CollabRater je programska oprema za pomoč z UI, ne ponudnik UI. Delaš z neodvisnimi sistemi tretjih oseb. B² ne zahteva lastništva tvojih stvaritev; tvoje pravice so odvisne od zakona in pogojev ponudnikov. Neobvezna plačljiva naročnina je za programsko opremo, ne za žetone, minute ali kvote UI. Prekliči jo pri trgovini ali ponudniku plačil, kjer si jo sklenil(a); izbris aplikacije ali računa ne ustavi nujno zaračunavanja. Spremenjeni pogoji so prikazani v aplikaciji in na spletu, aplikacija pa znova zahteva sprejem. Tvoje obvezne zakonske pravice ostanejo nedotaknjene.
 ## Kdo ga sme uporabljati
 Imeti moraš 18 let ali več, kjer koli živiš. Starost potrdiš ob registraciji. Če izbereš plačljivi paket, plačilo sprejme podjetje za plačila ali tvoja trgovina z aplikacijami. Varuj e-naslov, s katerim se prijavljaš. En račun je za eno osebo.
 ## Kaj ni dovoljeno
 CollabRaterja ne smeš uporabljati za grožnje komur koli ali za načrtovanje oziroma povzročanje škode. Ne smeš ga uporabljati za spolne vsebine, ki vključujejo osebe, mlajše od 18 let, za goljufije, za vdiranje kamor koli ali za motenje storitve. Temačno ali nasilno leposlovje je dovoljeno, resnična navodila za poškodovanje ljudi pa ne. Račun, ki krši ta pravila ali za katerega se zdi, da pripada osebi, mlajši od 18 let, lahko blokiramo. Aplikacija pokaže, kako zahtevaš ponovni pregled.
+CollabRater spoštuje svobodo izražanja. Zakonita mnenja, kritika, razprava, satira, zgodovinske in izobraževalne razprave ter izmišljeno nasilje niso prepovedani zgolj zaradi teme. Prepovedani so grožnje resničnim osebam, spodbujanje ali omogočanje dejanske škode in spolno izkoriščanje otrok. Kontekst je pomemben. Ponudniki UI lahko uporabljajo lastne omejitve.
 ## Paketi in cena
-Brezplačni paket daje 10 ur aktivnega časa na teden. Neporabljen čas se ne prenese naprej, ure pa se začnejo znova v ponedeljek. Plačljivi paket nima tedenske časovne omejitve. Polna cena je prikazana, preden plačaš. Paket se obnavlja vsak mesec, dokler ga ne odpoveš.
+Brezplačni paket daje 10 ur aktivnega časa na teden. Neporabljen čas se ne prenese naprej, ure pa se začnejo znova v ponedeljek. Plačljivi paket nima tedenske časovne omejitve. Polna cena je prikazana, preden plačaš. Paket se obnavlja vsak mesec, dokler ga ne odpoveš. Če plačuješ prek trgovine z aplikacijami, ti denar zaračuna trgovina, ne CollabRater. Spore glede plačil rešuje trgovina in CollabRater nanje nima vpliva. Obrni se na trgovino.
+Kjer je na voljo, je plačljivo naročnino mogoče kupiti v trgovini z aplikacijami ali prek Stripe na naši spletni strani. Prvotni ponudnik plačil obravnava obračun in preklic.
 ## Tvoji lastni ključi in cena UI
 CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš. CollabRater ne plačuje tvoje shrambe v oblaku. Izbereš jo sam, in če kaj stane, plačaš tistemu podjetju.
 Ključi so od podjetij za UI, ne od nas. Tvoj ključ je dogovor med tabo in tistim podjetjem. Podjetja za UI izbereš ti in jim plačaš neposredno, po njihovih cenah in pravilih. CollabRater ne prodaja UI, ne določa teh cen ter teh stroškov ne spremlja in ne plačuje. Cene se lahko kadar koli spremenijo.
@@ -40,7 +44,7 @@ CollabRater je samo za odrasle. Ob registraciji potrdiš, da imaš 18 let ali ve
 ## Kaj ostane v tvoji napravi
 Tvoji klepeti, zasebni pogovori, boti, dokumenti, projekti in ključi UI so zaklenjeni shranjeni v tvoji lastni napravi. B² ne hrani trajne kopije običajnih klepetov ali datotek. Če narediš varnostno kopijo, ti izbereš, kje jo hraniš.
 ## Kaj hranimo mi
-Hranimo lahko to, kar je potrebno za delovanje storitve: tvoj e-naslov, jezik, datum registracije, to, da si odrasla oseba, imena naprav, v katerih je tvoj račun prijavljen, koliko brezplačnega paketa je porabljenega, samo kot številke, tvoj paket in njegovo plačilno oznako ter to, katera različica teh pogojev je bila sprejeta in kdaj. Če plačaš, številko tvoje kartice hrani podjetje za plačila. Mi je nikoli ne vidimo in ne shranimo.
+Hranimo lahko to, kar je potrebno za delovanje storitve: tvoj e-naslov, jezik, datum registracije, to, da si odrasla oseba, imena naprav, v katerih je tvoj račun prijavljen, koliko brezplačnega paketa je porabljenega, samo kot številke, tvoj paket in njegovo plačilno oznako ter to, katera različica teh pogojev je bila sprejeta in kdaj. Če plačaš, številko tvoje kartice hrani podjetje za plačila. Mi je nikoli ne vidimo in ne shranimo. Hranimo tudi seznam tvojih plačil z datumom, zneskom in trgovino, da lahko vidiš svojo zgodovino plačil.
 ## Kaj se zgodi s tvojimi sporočili
 S tvojimi lastnimi ključi gredo sporočila naravnost iz tvoje naprave tistim podjetjem za UI. Ena od njih opravi varnostno preverjanje. Zasebni pogovor gre samo tej eni UI. Če je v klepetu vgrajena brezplačna UI, gre sporočilo prek naše storitve in se ne shrani. Preden se odpre spletna povezava pod odgovorom, CollabRater vpraša Cloudflare, ali gre za stran za odrasle. Cloudflare dobi ime strani in tvoj internetni naslov, nič drugega.
 ## Podjetja za UI
@@ -60,3 +64,4 @@ Ne uporabljamo piškotkov. Spletna stran si zapomni samo tvoj jezik in prijavo, 
 ## Tvoje možnosti
 Zahtevaš lahko vpogled v podatke, ki jih imamo o tebi, njihov popravek, prenos ali izbris. Račun lahko izbrišeš tudi brez nas, pod Tvoj račun.
 Z odstranitvijo aplikacije se tvoj račun ne izbriše. Račun, ki se ne uporablja 6 mesecev, se izbriše samodejno. Vsaj 2 tedna prej ti pošljemo e-pošto. Če želiš račun obdržati, se prijavi pred datumom v tem e-poštnem sporočilu. Dokler imaš plačljivi paket, se tvoj račun ne izbriše na ta način. Zato hranimo datum, ko je bil račun nazadnje uporabljen.
+Neplačilo samo ne povzroči izbrisa; aktiven brezplačen račun lahko ostane brezplačen. Pravilo šestih mesecev zadeva neaktivnost, ne neplačilo. Računi z odprto naročnino, nerešenim varnostnim opozorilom ali prijavo ali blokado so izvzeti iz tega samodejnega izbrisa.

@@ -108,6 +108,23 @@ String? firstSentence(String written) {
   return null;
 }
 
+/// A synthesizer and player. Help receives a local-only instance separately from ordinary AI voices.
+typedef SpeechVoice = ({Future<Uint8List?> Function(String text, int who) make, Future<bool> Function(Uint8List sound, double speed) play, Future<void> Function() stop});
+
+enum HelpSpeechResult { completed, unavailable, cancelled }
+
+/// Android exposes whether each installed voice requires the network. Unknown is not offline.
+/// Never ask the device to choose another voice when no verified offline voice fits.
+Map<String, String>? offlineHelpVoice(List<Map<String, String>> all, Locale locale) {
+  final local = all.where((v) {
+    final network = (v['network_required'] ?? '').trim().toLowerCase();
+    final features = (v['features'] ?? '').toLowerCase();
+    return (network == '0' || network == 'false') && !features.contains('notinstalled');
+  }).toList();
+  final matching = nearVoices(local, locale);
+  return matching.firstOrNull;
+}
+
 /// Reads replies aloud with the device's own voices, one for each AI.
 class Speech {
   Speech([this._tts]);
@@ -119,7 +136,8 @@ class Speech {
   int _reading = 0;
 
   /// CollabRater's own voice, where there is one: it makes the sound for some words and for the AI at that place, and plays it.
-  ({Future<Uint8List?> Function(String text, int who) make, Future<bool> Function(Uint8List sound, double speed) play, Future<void> Function() stop})? own;
+  SpeechVoice? own;
+  SpeechVoice? _activeHelpVoice;
 
   /// Sound that is made before it may be played, by its words and its voice.
   final _ready = <(String, int), Future<Uint8List?>>{};
@@ -260,6 +278,76 @@ class Speech {
     }
   }
 
+  /// Reads Help with an explicitly local synthesizer. Never uses [own], the prepared
+  /// AI audio cache, a provider key, or an unverified system voice. Only Android
+  /// advertises the offline status of installed device voices in this app.
+  Future<HelpSpeechResult> readHelp(String who, String text, Locale locale, {required double speed, SpeechVoice? localVoice}) async {
+    final mine = ++_reading;
+    _filling = null;
+    _ready.clear();
+    _stopped = true;
+    await _stopPlayback();
+    bool current() => mine == _reading;
+    if (!current()) return HelpSpeechResult.cancelled;
+    _stopped = false;
+    _activeHelpVoice = localVoice;
+    final tts = _tts;
+    final deviceVoice = Platform.isAndroid ? offlineHelpVoice(_all, locale) : null;
+    var deviceSelected = false;
+    bool ok(dynamic result) => result == 1 || result == true;
+    try {
+      final parts = pieces(text);
+      if (parts.isEmpty) return HelpSpeechResult.unavailable;
+      _says(who);
+      // The next piece is made while this one plays, so there is no gap between sentences.
+      Future<Uint8List?>? next;
+      for (final (i, part) in parts.indexed) {
+        if (!current()) return HelpSpeechResult.cancelled;
+        var played = false;
+        if (localVoice != null) {
+          try {
+            final making = next ?? localVoice.make(part, 0);
+            next = null;
+            final sound = await making;
+            if (!current()) return HelpSpeechResult.cancelled;
+            if (sound != null && i + 1 < parts.length) next = localVoice.make(parts[i + 1], 0)..ignore();
+            if (sound != null) played = await localVoice.play(sound, speed);
+          } catch (_) {
+            // Try only an explicitly offline device voice, never an AI provider.
+          }
+        }
+        if (!current()) return HelpSpeechResult.cancelled;
+        if (played) continue;
+        if (tts == null || deviceVoice == null) return HelpSpeechResult.unavailable;
+        if (!deviceSelected) {
+          if (!ok(await tts.setVoice({'name': deviceVoice['name']!, 'locale': deviceVoice['locale']!}))) {
+            return HelpSpeechResult.unavailable;
+          }
+          if (!current()) return HelpSpeechResult.cancelled;
+          await tts.setPitch(1.0);
+          if (!current()) return HelpSpeechResult.cancelled;
+          await tts.setSpeechRate((0.5 * speed).clamp(0.1, 1.0));
+          if (!current()) return HelpSpeechResult.cancelled;
+          deviceSelected = true;
+        }
+        final result = await tts.speak(part).timeout(
+          Duration(seconds: 20 + (part.length / 5 / speed.clamp(0.25, 2.0)).ceil()),
+          onTimeout: () async { await tts.stop(); return 0; },
+        );
+        if (!current()) return HelpSpeechResult.cancelled;
+        if (!ok(result)) return HelpSpeechResult.unavailable;
+      }
+      return HelpSpeechResult.completed;
+    } catch (_) {
+      return current() ? HelpSpeechResult.unavailable : HelpSpeechResult.cancelled;
+    } finally {
+      if (current()) {
+        _activeHelpVoice = null;
+        if (speaking.value == who) speaking.value = null;
+      }
+    }
+  }
+
   /// Short pieces, so the first words come soon.
   static const _short = 220;
 
@@ -304,6 +392,13 @@ class Speech {
   }
 
   Future<void> _stopPlayback() async {
+    final help = _activeHelpVoice;
+    _activeHelpVoice = null;
+    if (help != null) {
+      try {
+        await help.stop();
+      } catch (_) {}
+    }
     try {
       await own?.stop();
     } catch (_) {}

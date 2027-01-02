@@ -26,5 +26,14 @@ for f in sorted(pathlib.Path('tools/terms').glob('*.txt'), key=lambda f: (f.stem
         out.append('    ],')
     out.append('  ),')
 pathlib.Path('app/lib/terms_words.dart').write_text('\n'.join(out + ['};']) + '\n')
+ack = json.loads(pathlib.Path('tools/legal_acknowledgements.json').read_text())
+codes = {f.stem for f in pathlib.Path('tools/terms').glob('*.txt')}
+if set(ack) != codes or any(set(v) != {'acknowledgement', 'updatedLabel', 'unavailable'} or not all(isinstance(x, str) and x.strip() for x in v.values()) for v in ack.values()):
+    bad.append('Legal acknowledgement language coverage or fields do not match')
+lines = ['// Made by tools/make_terms.py from tools/legal_acknowledgements.json.',
+         'const legalAcknowledgements = <String, (String, String)>{']
+for code, v in sorted(ack.items()):
+    lines.append(f"  {quote(code)}: ({quote(v['acknowledgement'])}, {quote(v['updatedLabel'])}),")
+pathlib.Path('app/lib/legal_acknowledgements.dart').write_text('\n'.join(lines + ['};']) + '\n')
 print('\n'.join(bad) or 'terms: ' + str(shape))
 sys.exit(1 if bad else 0)

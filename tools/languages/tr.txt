@@ -578,6 +578,17 @@
 595|Hukuk ve tıp konularında yanıt yalnızca bir başlangıç noktasıdır. Bir avukata veya doktora danış.
 596|Bu yapay zekâların renkleri birbirine benziyor. Onları ayırt edebilmek için birine başka bir renk seç.
 597|Bu renk yalnızca şimdilik geçerli. Bu sohbetten çıktığında yapay zekâ kendi rengine döner.
+598|Kontrol eden: {name}
+599|Tüm sohbeti kopyala
+600|Metin ve kaynaklar kopyalandı. Şimdi yapıştırabilirsin.
+601|Bu sohbet kopyalanamayacak kadar uzun. Bunun yerine Word veya PDF olarak kaydet.
+602|Her şey tek dosyada: metin, kaynaklar, resimler ve dosyalar
+603|Yalnızca metin ve kaynaklar, başka yere yapıştırmak için
+604|Her şeyi içeren dosya bu cihazda yaklaşık {size} yer kaplar.
+605|Kitaplık
+606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
+607|Yalnızca resimler ve diyagramlar, dosya olarak
+608|Resim kopyalandı. Şimdi yapıştırabilirsin.
 609|Gizliliğine saygı duyuyoruz, bu yüzden sohbetlerini de yedeklerini de saklamıyoruz. Bu cihazı kaybedersen ve kendi yedeğin yoksa sohbetlerin kaybolur.
 610|Bugün yedek almadın. Şimdi almak ister misin? Her yedek yeni bir dosyadır, bu yüzden yer gerektiğinde eskileri sil.
 611|Her konuşmadan sonra otomatik yedek
@@ -640,25 +651,6 @@
 668|Yeniden sor: {ai}
 669|Bu yanıtı kabul et
 670|Bu yanıtı kabul ettin
-1001|CollabRater kodun
-1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
-1003|CollabRater girişi
-1004|Biri bu e-postayla CollabRater’a girmeye çalıştı ama henüz bir hesabı yok.\n\nBu sensen uygulamayı aç ve Hesap oluştur’u seç. Değilse bu e-postayı dikkate alma.
-1005|CollabRater hesabın hazır
-1006|Sıra sende. CollabRater’ı aç ve bu e-postayla giriş yap.
-1007|CollabRater hesabın yakında silinecek
-1008|5 aydan uzun süredir CollabRater’ı kullanmadın. 6 ay boyunca kullanılmayan hesaplar silinir.\n\nSilinme tarihi: {date}\n\nHesabını korumak için o günden önce CollabRater’ı aç ve giriş yap. Artık istemiyorsan bir şey yapmana gerek yok.\n\nCihazındaki sohbetler silinmez.
-598|Kontrol eden: {name}
-599|Tüm sohbeti kopyala
-600|Metin ve kaynaklar kopyalandı. Şimdi yapıştırabilirsin.
-601|Bu sohbet kopyalanamayacak kadar uzun. Bunun yerine Word veya PDF olarak kaydet.
-602|Her şey tek dosyada: metin, kaynaklar, resimler ve dosyalar
-603|Yalnızca metin ve kaynaklar, başka yere yapıştırmak için
-604|Her şeyi içeren dosya bu cihazda yaklaşık {size} yer kaplar.
-605|Kitaplık
-606|Henüz resim yok. Eklediğin resimler ve yapay zekâların yaptığı resimler burada görünecek.
-607|Yalnızca resimler ve diyagramlar, dosya olarak
-608|Resim kopyalandı. Şimdi yapıştırabilirsin.
 671|Orta Doğu
 672|Zamanlanmış işler
 673|Yapay zekâlar ne yapsın?
@@ -746,3 +738,53 @@
 755|Yalnızca burada
 756|Her kopya
 757|Geri geldi ama bu cihaza kaydedilemedi. Yer aç ve sonra yedeği yeniden geri yükle.
+758|Bana masayı öğret
+759|Yeniden dinle
+760|CollabRater hakkında sor
+761|bu uygulama;uygulama;düğme;buton;ekran;menü;yuvarlak masa;masa;mikrofon;anahtar;ortak plan;bekçi;yapay zek;ZIP;projeler
+762|Yenilenme tarihi: {date}.
+763|Bitiş tarihi: {date}.
+764|Ödeme yeri: {store}
+765|İptal et, kart değiştir veya makbuzları gör
+766|Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir.
+767|Ödeme geçmişi
+768|Henüz ödeme yok.
+769|Ödenmedi
+770|Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.
+771|Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.
+772|Başka bir cihazda veya başka bir mağazada zaten açık bir ödeme var. Onu orada tamamla veya bir saat sonra yeniden dene.
+773|ZIP dosyası getir
+774|Proje dosyalarını seç
+775|Projeye kaydet
+776|{files} dosya bulundu, {size}. Dışarıda kalan: {skipped}.
+777|Bu ZIP çok büyük. En fazla {size}, içinde {text} metin ve kod olabilir.
+778|Bu ZIP okunamadı. Bozuk veya parolayla kilitli olabilir.
+779|Bu ZIP içinde metin veya kod bulunamadı.
+780|Kullanılan yer: {most} harften {used}
+781|answer.md gibi uzantılı bir ad ver. İçinde gizli anahtar olan cevap kaydedilmez.
+782|Bu sürüm projeden kaldırılsın mı? Daha önce gönderdiklerin sohbetlerde kalır.
+783|Cevap veren her yapay zekâ bu dosyaları senin anahtarınla okur. CollabRater harcama sınırı koymaz.
+784|{letters} harf {messages} mesajla, birbiri ardına gider. Cevap veren her yapay zekâ hepsini senin anahtarınla okur ve her mesaj sayılır.
+785|Şimdi bütün parçaları bir araya getir.
+786|{all} parçadan {done} tanesinden sonra durdu.
+787|Görünenlerin hepsini seç
+788|Önce sorunu yaz.
+1001|CollabRater kodun
+1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
+1003|CollabRater girişi
+1004|Biri bu e-postayla CollabRater’a girmeye çalıştı ama henüz bir hesabı yok.\n\nBu sensen uygulamayı aç ve Hesap oluştur’u seç. Değilse bu e-postayı dikkate alma.
+1005|CollabRater hesabın hazır
+1006|Sıra sende. CollabRater’ı aç ve bu e-postayla giriş yap.
+1007|CollabRater hesabın yakında silinecek
+1008|5 aydan uzun süredir CollabRater’ı kullanmadın. 6 ay boyunca kullanılmayan hesaplar silinir.\n\nSilinme tarihi: {date}\n\nHesabını korumak için o günden önce CollabRater’ı aç ve giriş yap. Artık istemiyorsan bir şey yapmana gerek yok.\n\nCihazındaki sohbetler silinmez.
+789|Yeni sohbetlerde otomatik yapay zekâ sayısı
+790|Varsayılan olarak ücretsiz anahtar seçeneği olan bir yapay zekâ. Sıfırdan cihazın üst sınırına kadar seç. Yalnızca ücretli yapay zekâlar otomatik eklenmez; sağlayıcın planına göre ücret alabilir.
+791|Neyin değiştiğini gör
+792|Eski sürüm
+793|Yeni sürüm
+794|Hiçbir şey değişmedi.
+795|+ işaretli satırlar yeni. − işaretli satırlar artık yok.
+796|Yeni dosya
+797|Dosya artık yok
+798|↵ dosyanın sonundaki satır sonudur. \r bir Windows satır sonudur.
+799|CollabRater yardımı için cihazda ücretsiz yapay zekâ öğretmeni. API anahtarı veya yapay zekâ kullanım ücreti yoktur. İsteğe bağlı model indirme yaklaşık 491 MB; internet sağlayıcın veri ücreti alabilir. Uyumlu cihaz gerekir. Genel işler için başka bir yapay zekâyı kendin seç.

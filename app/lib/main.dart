@@ -11,6 +11,7 @@ import 'api.dart';
 import 'app.dart';
 import 'device.dart' show wakeAt;
 import 'l10n/app_localizations.dart';
+import 'local_tutor.dart';
 import 'opening.dart';
 import 'picture.dart' show boundPictures;
 import 'pay.dart';
@@ -39,7 +40,7 @@ Future<void> main() async {
   final table = await TableSize.read();
   if (!table.canRun) return runApp(const TooSmallApp());
   await _mayOpen();
-  final (:session, :workspace, :lock) = await _make(table.seats);
+  final (:session, :workspace, :lock) = await _make(table.seats, screen: true);
   workspace.onPlan = (next) => unawaited(wakeAt(next));
   // Android wakes the app for something scheduled while it is open in the background.
   _away.setMethodCallHandler((call) async => call.method == 'due' ? await _doDue(session, workspace) : null);
@@ -106,7 +107,7 @@ Future<Map<String, Object?>> _doDue(Session session, Workspace w, {bool last = f
 }
 
 /// The sign-in, the chats and the lock of a test copy, tied together. With a screen or without one.
-Future<({Session session, Workspace workspace, TesterLock? lock})> _make(int seats) async {
+Future<({Session session, Workspace workspace, TesterLock? lock})> _make(int seats, {bool screen = false}) async {
   if (!_practice && !_server.startsWith('https://')) {
     throw StateError('Build with PRACTICE=true, or with SERVER_URL set to an https address.');
   }
@@ -120,6 +121,8 @@ Future<({Session session, Workspace workspace, TesterLock? lock})> _make(int sea
     storage.vault,
     practice: _practice,
     needsKeys: _needsKeys,
+    // Nobody asks the tutor anything while the app is closed.
+    starterTutor: _needsKeys && screen ? await DeviceTutor.open(seats: seats) : null,
     recovery: const Duration(seconds: 60),
     onUnderage: session.blockForAge,
     makeClient: lock?.client,
@@ -134,7 +137,7 @@ Future<({Session session, Workspace workspace, TesterLock? lock})> _make(int sea
     workspace.pay = Pay(session.api, () => session.token,
         shop: DeviceShop.here ? DeviceShop() : Platform.isWindows ? MicrosoftShop() : null,
         // Google and Apple allow no payment page of our own.
-        openPage: DeviceShop.here ? null : openLink, onPaid: () => session.refresh(always: true));
+        openPage: DeviceShop.here ? null : openLink, openStore: openLink, onPaid: () => session.refresh(always: true));
     var caughtUp = false;
     session.addListener(() {
       if (caughtUp || session.step != session_steps.Step.account || (session.account?.paid ?? true)) return;

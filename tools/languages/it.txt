@@ -586,6 +586,17 @@
 595|Per il diritto o la medicina, una risposta è solo un punto di partenza. Chiedi a un avvocato o a un medico.
 596|Queste IA hanno colori simili. Scegli un altro colore per una di loro, così puoi distinguerle.
 597|Questo colore vale solo per ora. Quando esci da questa chat, l’IA torna al suo colore.
+598|Controllo di {name}
+599|Copia tutta la chat
+600|Il testo e le fonti sono stati copiati. Ora puoi incollarli.
+601|Questa chat è troppo lunga per essere copiata. Salvala invece come Word o PDF.
+602|Tutto in un solo file: testo, fonti, immagini e file
+603|Solo il testo e le fonti, da incollare altrove
+604|Il file con tutto occupa circa {size} su questo dispositivo.
+605|Libreria
+606|Non ci sono ancora immagini. Qui compariranno le immagini che aggiungi e quelle create dalle IA.
+607|Solo le immagini e i diagrammi, come file
+608|L’immagine è stata copiata. Ora puoi incollarla.
 609|Rispettiamo la tua privacy, quindi non conserviamo né le tue chat né i tuoi backup. Se perdi questo dispositivo e non hai un tuo backup, le tue chat vanno perse.
 610|Oggi non hai fatto un backup. Vuoi farlo ora? Ogni backup è un nuovo file, quindi elimina quelli vecchi quando ti serve spazio.
 611|Backup automatico dopo ogni conversazione
@@ -648,25 +659,6 @@
 668|Chiedi ancora a {ai}
 669|Accetta questa risposta
 670|Hai accettato questa risposta
-1001|Il tuo codice CollabRater
-1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
-1003|Accesso a CollabRater
-1004|Qualcuno ha provato ad accedere a CollabRater con questa email, ma non ha ancora un account.\n\nSe eri tu, apri l’app e scegli Crea account. Altrimenti ignora questa email.
-1005|Il tuo account CollabRater è pronto
-1006|È il tuo turno. Apri CollabRater e accedi con questa email.
-1007|Il tuo account CollabRater verrà presto eliminato
-1008|Non usi CollabRater da più di 5 mesi. Gli account che non vengono usati per 6 mesi vengono eliminati.\n\nData di eliminazione: {date}\n\nPer conservare il tuo account, apri CollabRater e accedi prima di quel giorno. Se non lo vuoi più, non devi fare nulla.\n\nLe chat sul tuo dispositivo non vengono eliminate.
-598|Controllo di {name}
-599|Copia tutta la chat
-600|Il testo e le fonti sono stati copiati. Ora puoi incollarli.
-601|Questa chat è troppo lunga per essere copiata. Salvala invece come Word o PDF.
-602|Tutto in un solo file: testo, fonti, immagini e file
-603|Solo il testo e le fonti, da incollare altrove
-604|Il file con tutto occupa circa {size} su questo dispositivo.
-605|Libreria
-606|Non ci sono ancora immagini. Qui compariranno le immagini che aggiungi e quelle create dalle IA.
-607|Solo le immagini e i diagrammi, come file
-608|L’immagine è stata copiata. Ora puoi incollarla.
 671|Medio Oriente
 672|Attività programmate
 673|Che cosa devono fare le IA?
@@ -754,3 +746,53 @@
 755|Solo qui
 756|Tutte le copie
 757|È tornato, ma non è stato possibile salvarlo su questo dispositivo. Fai spazio e poi ripristina di nuovo il backup.
+758|Spiegami la tavola
+759|Riascolta
+760|Chiedi di CollabRater
+761|questa app;l’app;l'app;pulsante;schermo;menu;tavola rotonda;la tavola;microfono;chiave;piano comune;guardiano;IA;ZIP;progetti
+762|Si rinnova il {date}.
+763|Termina il {date}.
+764|Pagato tramite: {store}
+765|Disdici, cambia carta o vedi le ricevute
+766|Il tuo ultimo pagamento non è andato a buon fine. Controlla la carta o cambiala, così il tuo piano a pagamento continua.
+767|Cronologia dei pagamenti
+768|Ancora nessun pagamento.
+769|Non pagato
+770|Tasse, rimborsi e ricevute sono sulla pagina dello store.
+771|Se paghi tramite uno store di app, l’addebito lo fa lo store, non CollabRater. Le contestazioni sugli addebiti sono gestite dallo store e CollabRater non ha alcun controllo su di esse. Contatta lo store.
+772|C’è già un pagamento aperto su un altro dispositivo o in un altro store. Completalo lì, oppure riprova tra un’ora.
+773|Importare un file ZIP
+774|Scegli i file del progetto
+775|Salva nel progetto
+776|{files} file trovati, {size}. Lasciati fuori: {skipped}.
+777|Questo ZIP è troppo grande. Il massimo è {size}, con {text} di testo e codice.
+778|Non è stato possibile leggere questo ZIP. Può essere danneggiato o bloccato con una password.
+779|In questo ZIP non c’è né testo né codice.
+780|Spazio usato: {used} di {most} lettere
+781|Dalle un nome con un’estensione, come answer.md. Una risposta con una chiave segreta non viene salvata.
+782|Togliere questa versione dal progetto? Nelle chat resta quello che hai già inviato.
+783|Ogni IA che risponde legge questi file con la tua chiave. CollabRater non mette un limite di spesa.
+784|{letters} lettere partono in {messages} messaggi, uno dopo l’altro. Ogni IA che risponde li legge tutti con la tua chiave, e ogni messaggio conta.
+785|Ora metti insieme tutte le parti.
+786|Fermato dopo {done} parti su {all}.
+787|Seleziona tutti quelli mostrati
+788|Scrivi prima la tua domanda.
+1001|Il tuo codice CollabRater
+1002|Il tuo codice CollabRater è {code}\n\nVale per {minutes} minuti. Non condividerlo con nessuno.\n\nSe non hai chiesto questo codice, ignora questa email.
+1003|Accesso a CollabRater
+1004|Qualcuno ha provato ad accedere a CollabRater con questa email, ma non ha ancora un account.\n\nSe eri tu, apri l’app e scegli Crea account. Altrimenti ignora questa email.
+1005|Il tuo account CollabRater è pronto
+1006|È il tuo turno. Apri CollabRater e accedi con questa email.
+1007|Il tuo account CollabRater verrà presto eliminato
+1008|Non usi CollabRater da più di 5 mesi. Gli account che non vengono usati per 6 mesi vengono eliminati.\n\nData di eliminazione: {date}\n\nPer conservare il tuo account, apri CollabRater e accedi prima di quel giorno. Se non lo vuoi più, non devi fare nulla.\n\nLe chat sul tuo dispositivo non vengono eliminate.
+789|IA automatiche nelle nuove chat
+790|Per impostazione predefinita, un’IA con opzione di chiave gratuita. Scegli da zero al massimo del dispositivo. Le IA solo a pagamento non vengono aggiunte automaticamente; il fornitore può addebitare costi in base al tuo piano.
+791|Vedi cosa è cambiato
+792|Versione vecchia
+793|Versione nuova
+794|Non è cambiato nulla.
+795|Le righe con + sono nuove. Le righe con − non ci sono più.
+796|File nuovo
+797|Il file non c’è più
+798|↵ è l’a capo alla fine del file. \r è una fine riga di Windows.
+799|Tutor IA gratuito sul dispositivo per la guida di CollabRater. Nessuna chiave API né costo di utilizzo IA. Download facoltativo del modello: circa 491 MB; il gestore internet può addebitare i dati. Serve un dispositivo compatibile. Per le attività generali scegli tu un’altra IA.

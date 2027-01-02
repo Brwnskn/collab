@@ -26,7 +26,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
-import 'package:collabrater/panels.dart' show makeBackup, showKeys, showPicker;
+import 'package:collabrater/panels.dart' show BillingHistory, PlanFacts, makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/picture.dart' show PictureOf, boundPictures;
 import 'package:collabrater/planner.dart' show awayReport, centsFrom;
@@ -109,9 +109,39 @@ class _PayApi extends PracticeApi {
     return !old;
   }
 
+  @override
+  Future<void> storeRelease(String token) async => released.add(token);
+  final released = <String>[];
+  @override
+  Future<List<Payment>> payments(String token) async => refuse == null ? paidSoFar : throw ApiError(refuse!);
+  List<Payment> paidSoFar = const [];
+
   bool old = false;
   @override
   Future<String> checkout(String token) async => 'https://pay.test/';
+  @override
+  Future<String> manage(String token) async => refuse == null ? 'https://store.test/card' : throw ApiError(refuse!);
+}
+
+/// A server that takes its time, so somebody else can sign in meanwhile.
+class _SlowPayApi extends PracticeApi {
+  _SlowPayApi() : super(MemoryStore());
+  final answer = Completer<String>();
+  @override
+  Future<String> manage(String token) => answer.future;
+  @override
+  Future<String> checkout(String token) => answer.future;
+}
+
+/// A phone that is still putting the voice in place, one where that failed, or one where it is done.
+class _SlowVoice extends InsideVoice {
+  _SlowVoice(this.answer);
+  final Future<int> Function() answer;
+  final fetched = <String>[];
+  @override
+  Future<int> toFetch(String language) => answer();
+  @override
+  Future<void> get(String language) async => fetched.add(language);
 }
 
 class _FakeVoice extends FlutterTts {
@@ -153,6 +183,11 @@ Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Va
   final w = Workspace(vault ?? Vault(null, MemoryStore()),
       practice: true, clock: clock ?? () => DateTime(2026, 12, 25, 12), makeClient: client, practicePause: Duration.zero);
   await w.open();
+  // These legacy group-chat tests request three AIs explicitly.
+  if (vault == null) {
+    w.setAutoSeats(3);
+    w.newChat(notify: false);
+  }
   addTearDown(w.dispose);
   return w;
 }
@@ -174,14 +209,21 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
     for (final ai in ['chatgpt', 'claude', 'gemini']) {
       await world.w.addKey(ai, 'a-key');
     }
-    world.w
-      ..seatKeyed()
-      ..finishSetup();
+    // Explicitly seat the paid participants for group tests.
+    for (final ai in ['chatgpt', 'claude', 'gemini']) {
+      world.w.seat(ai);
+    }
+    world.w.finishSetup();
     world.w.current!.lead = 'chatgpt';
   }
   if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
   await tester.pumpAndSettle();
+  if (!keys) {
+    world.w.setAutoSeats(3);
+    world.w.newChat();
+    await tester.pumpAndSettle();
+  }
   return world;
 }
 
@@ -570,7 +612,9 @@ void main() {
       expect(c.seats.length, 2, reason: 'an AI without a key cannot join');
       w.toggleAi(c, 'mistral-small');
       w.toggleAi(c, 'gpt-oss');
-      expect(c.seats.length, 1, reason: 'a chat always keeps one AI');
+      expect(c.seats, isEmpty, reason: 'the last AI can be removed');
+      expect(await w.send('No AI is seated'), isFalse);
+      expect(w.blockedBy, 'no_ai');
     });
 
     test('stop works, and one AI failing does not stop the others', () async {
@@ -1325,8 +1369,10 @@ void main() {
           });
       final w = Workspace(Vault(null, MemoryStore()), clock: () => DateTime(2026, 12, 25, 12), makeClient: client)
         ..relay = Relay(Uri.parse('https://server.test'), () => 't', client);
-      w.settings.watchdog = false;
       await w.open();
+      w.setAutoSeats(3);
+      w.newChat(notify: false);
+      w.settings.watchdog = false;
       addTearDown(w.dispose);
       return (w, seen);
     }
@@ -2030,7 +2076,7 @@ void main() {
       expect(w.builtIn, isEmpty);
       expect(w.mustSetUp, isTrue);
       expect(await w.send('Hello'), isFalse);
-      expect(w.blockedBy, 'needs_key');
+      expect(w.blockedBy, 'no_ai');
       expect(w.current!.messages, isEmpty, reason: 'no canned answers');
 
       await w.addKey('gpt-oss', 'groq-key');
@@ -2040,6 +2086,8 @@ void main() {
       expect(w.modelOf('mistral-small'), 'mistral-small-latest');
       expect(w.keyModels['mistral-small'], ['mistral-large-latest', 'mistral-small-latest']);
       w.seatKeyed();
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss']);
+      expect(w.seat('mistral-small'), isTrue); // Explicit selection, not automatic.
       w.settings
         ..rounds = 1
         ..watchdog = false;
@@ -2063,7 +2111,7 @@ void main() {
       expect(await w.send('Hello'), isFalse);
       expect(w.blockedBy, 'limit');
       await w.addKey('mistral-small', 'b');
-      w.seatKeyed();
+      expect(w.seat('mistral-small'), isTrue);
       expect(await w.send('Hello'), isTrue);
     });
 
@@ -2250,7 +2298,11 @@ void main() {
         await tester.pumpAndSettle();
       }
       await tap(tester, find.byKey(const Key('setupNext')));
-      expect(w.current!.seats.map((s) => s.ai), ['gemini', 'gpt-oss', 'mistral-small']);
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss']);
+      // Test all three companies after explicitly selecting them.
+      expect(w.seat('gemini'), isTrue);
+      expect(w.seat('mistral-small'), isTrue);
+      await tester.pumpAndSettle();
       expect(find.byKey(const Key('setupDone')), findsNothing, reason: 'nobody goes on before an AI has answered');
       await everyLanguage('try');
       await tester.ensureVisible(find.byKey(const Key('tryIt')));
@@ -2403,6 +2455,170 @@ void main() {
       addTearDown(computer.dispose);
       await computer.buy();
       expect(pages, ['https://pay.test/']);
+    });
+  });
+
+  group('renewing', () {
+    Account account({bool paid = true, bool renews = true, String? store = 'google', ({String store, int since})? problem}) =>
+        Account('a@example.com', paid: paid, store: paid ? store : null, renews: renews, until: paid ? DateTime(2027, 2, 1) : null, problem: problem);
+
+    Future<(Workspace, Pay, List<String>)> show(WidgetTester tester, Account a, {bool computer = false, _PayApi? api}) async {
+      final w = Workspace(Vault(null, MemoryStore()));
+      final pages = <String>[];
+      final pay = Pay(api ?? _PayApi(), () => 'token', shop: computer ? null : _FakeShop(), openPage: computer ? pages.add : null, openStore: pages.add, onPaid: () async {});
+      w
+        ..pay = pay
+        ..applyAccount(a);
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        home: Scaffold(body: SingleChildScrollView(child: PlanFacts(w))),
+      ));
+      await tester.pumpAndSettle();
+      return (w, pay, pages);
+    }
+
+    Future<void> end(WidgetTester tester, Workspace w, Pay pay) async {
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      pay.dispose();
+      w.dispose();
+    }
+
+    testWidgets('the date is there, and the button opens the store\'s own page', (tester) async {
+      final (w, pay, pages) = await show(tester, account());
+      expect(find.text('Renews on February 1, 2027.'), findsOneWidget);
+      expect(find.text('Paid through: Google Play'), findsOneWidget);
+      expect(find.byKey(const Key('payProblem')), findsNothing);
+      await tester.tap(find.byKey(const Key('managePlan')));
+      await tester.pumpAndSettle();
+      expect(pages, ['https://store.test/card']);
+      expect(pay.wentOut, isTrue);
+      w.applyAccount(account(renews: false));
+      await tester.pumpAndSettle();
+      expect(find.text('Ends on February 1, 2027.'), findsOneWidget);
+      await end(tester, w, pay);
+    });
+
+    testWidgets('a payment that failed is told once for each time, and a page that does not open says so', (tester) async {
+      final api = _PayApi()..refuse = 'offline';
+      final (w, pay, pages) = await show(tester, account(paid: false, problem: (store: 'google', since: 7)), api: api);
+      expect(find.byKey(const Key('payProblem')), findsOneWidget);
+      await tester.tap(find.byKey(const Key('managePlan')));
+      await tester.pumpAndSettle();
+      expect(pages, isEmpty);
+      expect(pay.news, PayNews.noPage);
+      expect(w.payNews, isTrue);
+      w
+        ..payNewsSeen(w.payTrouble!, w.visit)
+        ..applyAccount(account(paid: false, problem: (store: 'google', since: 7)));
+      expect(w.payNews, isFalse);
+      w.applyAccount(account());
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 8)));
+      expect(w.payNews, isTrue, reason: 'another month, another failure');
+      await end(tester, w, pay);
+    });
+
+    // ChatGPT's check, Jan 1, 2027.
+    test('closing one warning leaves a newer one, and another person\'s, unread', () {
+      final w = Workspace(Vault(null, MemoryStore()));
+      addTearDown(w.dispose);
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 7)));
+      final shown = w.payTrouble!, visit = w.visit;
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 8)));
+      w.payNewsSeen(shown, visit);
+      expect(w.payNews, isTrue, reason: 'the newer one was never on the screen');
+      w.applyAccount(const Account('b@example.com', paid: false, problem: (store: 'google', since: 7)));
+      expect(w.payNews, isTrue, reason: 'the same store and time, but another person');
+      w.payNewsSeen(w.payTrouble!, w.visit - 1);
+      expect(w.payNews, isTrue, reason: 'it was shown to the person before');
+    });
+
+    test('a closed or failed payment window gives the place back for the one who opened it, and a taken place is told', () async {
+      final shop = _FakeShop(), api = _PayApi();
+      var who = 'token-a';
+      final pay = Pay(api, () => who, shop: shop, onPaid: () async {});
+      addTearDown(pay.dispose);
+      await pay.buy();
+      who = 'token-b';
+      shop.talk.add(const Sale('stopped'));
+      await pumpEventQueue();
+      expect(api.released, ['token-a']);
+      expect(pay.news, PayNews.stopped);
+      await pay.buy();
+      shop.talk.add(const Sale('waiting', proof: 'later'));
+      await pumpEventQueue();
+      expect(api.proofs, ['later']);
+      expect(api.released, ['token-a']);
+      expect(pay.news, PayNews.waiting);
+      api.refuse = 'purchase_open';
+      await pay.buy();
+      expect(pay.news, PayNews.open);
+    });
+
+    test('a payment page that arrives after somebody else signed in is not opened', () async {
+      final pages = <String>[];
+      var who = 'token-a';
+      for (final job in [(Pay p) => p.manage(), (Pay p) => p.buy()]) {
+        who = 'token-a';
+        final api = _SlowPayApi();
+        final pay = Pay(api, () => who, openPage: pages.add, openStore: pages.add, onPaid: () async {});
+        final doing = job(pay);
+        who = 'token-b';
+        api.answer.complete('https://pay.test/a');
+        await doing;
+        expect(pages, isEmpty);
+        expect((pay.news, pay.wentOut), (PayNews.none, false));
+        pay.dispose();
+      }
+    });
+
+    testWidgets('billing history shows every payment, a failed one too, and nothing of it to the next person', (tester) async {
+      final api = _PayApi()..refuse = 'offline';
+      var who = 'token-a';
+      final pay = Pay(api, () => who, onPaid: () async {});
+      addTearDown(pay.dispose);
+      Widget page(Key key) => MaterialApp(
+            key: key,
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            locale: const Locale('en'),
+            home: Scaffold(body: SingleChildScrollView(child: BillingHistory(pay))),
+          );
+      await tester.pumpWidget(page(const Key('a')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('billAgain')), findsOneWidget);
+      api
+        ..refuse = null
+        ..paidSoFar = [
+          Payment('google', DateTime(2027, 2, 1), failed: true),
+          Payment('google', DateTime(2027, 1, 1), millis: 5490, currency: 'USD'),
+        ];
+      await tester.tap(find.byKey(const Key('billAgain')));
+      await tester.pumpAndSettle();
+      expect(find.text('January 1, 2027'), findsOneWidget);
+      expect(find.text(r'$5.49'), findsOneWidget);
+      expect(find.text('Google Play · Not paid'), findsOneWidget);
+      expect(find.byKey(const Key('billStore')), findsOneWidget);
+      who = 'token-b';
+      await tester.pumpWidget(page(const Key('a')));
+      await tester.pumpAndSettle();
+      expect(find.text(r'$5.49'), findsNothing);
+      api.paidSoFar = const [];
+      await tester.pumpWidget(page(const Key('b')));
+      await tester.pumpAndSettle();
+      expect(find.text('No payments yet.'), findsOneWidget);
+    });
+
+    testWidgets('a phone opens only its own store, and a computer opens every one', (tester) async {
+      final (w, pay, _) = await show(tester, account(store: 'stripe'));
+      expect(find.byKey(const Key('managePlan')), findsNothing);
+      expect(find.text('Renews on February 1, 2027.'), findsOneWidget);
+      await end(tester, w, pay);
+      final (w2, pay2, _) = await show(tester, account(store: 'stripe'), computer: true);
+      expect(find.byKey(const Key('managePlan')), findsOneWidget);
+      await end(tester, w2, pay2);
     });
   });
 
@@ -5364,6 +5580,32 @@ void main() {
       await close(tester, world);
     }
   });
+
+  // ChatGPT's check, Jan 1, 2027: Next never downloads, whatever became of the voice.
+  for (final (how, answer) in <(String, Future<int> Function())>[
+    ('is still being put in place', () => Completer<int>().future),
+    ('could not be put in place', () async => throw const FileSystemException('full')),
+    ('is there', () async => 0),
+    ('has to be downloaded', () async => 40),
+  ]) {
+  testWidgets('Next on the first page works at once and downloads nothing, while the voice $how', (tester) async {
+    final before = insideVoice, slow = _SlowVoice(answer);
+    insideVoice = slow;
+    addTearDown(() => insideVoice = before);
+    final store = MemoryStore();
+    final session = s.Session(PracticeApi(store), store, practice: true, languageFirst: true);
+    final w = Workspace(Vault(null, store), practice: true, practicePause: Duration.zero);
+    addTearDown(w.dispose);
+    await tester.pumpWidget(CollabRaterApp(key: UniqueKey(), session: session, workspace: w, speech: Speech()));
+    await w.open();
+    await session.begin();
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('firstNext')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('email')), findsOneWidget);
+    expect(slow.fetched, isEmpty);
+  });
+  }
 
   testWidgets('a new person picks the language first, and is asked only once', (tester) async {
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);

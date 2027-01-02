@@ -1,12 +1,16 @@
 # terms
 ## Mis on CollabRater
 CollabRater Team™ on CollabRateri kaubamärk ja CollabRaterit haldab B². CollabRater on koht, kus eri ettevõtete TI-d töötavad ühe meeskonnana ja sina juhid seda. CollabRater ei ole TI ja B² ei ole TI-ettevõte. Ta ei oma, ei halda ega kontrolli TI-sid, internetiteenuseid, pilvesalvestuse ettevõtteid ega muid väliseid teenuseid, milleni selle kaudu jõuad.
+## Tehisaru abi ja sinu õigused
+CollabRater on tehisaru abistav tarkvara, mitte tehisaru teenusepakkuja. Töötad sõltumatute kolmandate isikute süsteemidega. B² ei nõua omandiõigust sinu loomingule; õigused sõltuvad seadusest ja teenusepakkujate tingimustest. Vabatahtlik tasuline tellimus katab tarkvara, mitte tehisaru tokeneid, minuteid ega kvoote. Tühista tellimus poes või makseteenuse pakkuja juures, kus selle sõlmisid; rakenduse või konto kustutamine ei pruugi arveldamist lõpetada. Muudetud tingimused kuvatakse rakenduses ja veebisaidil ning rakendus küsib uuesti nõusolekut. Kohustuslikud seaduslikud õigused jäävad kehtima.
 ## Kes võib seda kasutada
 Pead olema 18-aastane või vanem, ükskõik kus sa elad. Kinnitad oma vanust registreerumisel. Kui valid tasulise paketi, võtab makse vastu makseettevõte või sinu rakendustepood. Hoia e-post, millega sisse logid, turvaliselt. Üks konto on ühele inimesele.
 ## Mis ei ole lubatud
 CollabRaterit ei tohi kasutada kellegi ähvardamiseks, kahju kavandamiseks ega kahju tekitamiseks. Seda ei tohi kasutada seksuaalseks sisuks, milles on alla 18-aastased, pettuseks, kuhugi sissemurdmiseks ega teenuse häirimiseks. Sünge või vägivaldne ilukirjandus on lubatud, kuid tegelikud juhised inimeste vigastamiseks ei ole. Võime blokeerida konto, mis rikub neid reegleid või mis näib kuuluvat alla 18-aastasele. Rakendus näitab, kuidas uut ülevaatust taotleda.
+CollabRater austab väljendusvabadust. Seaduslikud arvamused, kriitika, arutelu, satiir, ajalooline ja hariduslik arutelu ning väljamõeldud vägivald ei ole keelatud pelgalt teema tõttu. Keelatud on tegelike inimeste ähvardamine, tegeliku kahju õhutamine või hõlbustamine ja laste seksuaalne ärakasutamine. Kontekst loeb. Tehisaru teenusepakkujatel võivad olla oma piirangud.
 ## Paketid ja hind
-Tasuta pakett annab 10 tundi aktiivset aega nädalas. Kasutamata aeg edasi ei kandu ja tunnid algavad uuesti esmaspäeval. Tasulises paketis pole nädalast ajapiirangut. Täishinda näidatakse enne maksmist. Pakett uueneb iga kuu, kuni sa sellest loobud.
+Tasuta pakett annab 10 tundi aktiivset aega nädalas. Kasutamata aeg edasi ei kandu ja tunnid algavad uuesti esmaspäeval. Tasulises paketis pole nädalast ajapiirangut. Täishinda näidatakse enne maksmist. Pakett uueneb iga kuu, kuni sa sellest loobud. Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega.
+Kui see on saadaval, saab tasulise tellimuse osta rakendusepoest või meie veebisaidil Stripe'i kaudu. Algne makseteenuse pakkuja tegeleb arveldamise ja tühistamisega.
 ## Sinu enda võtmed ja TI hind
 CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad. CollabRater ei maksa sinu pilveruumi eest. Valid selle ise, ja kui see midagi maksab, maksad sellele ettevõttele.
 Võtmed tulevad TI-ettevõtetelt, mitte meilt. Sinu võti on kokkulepe sinu ja selle ettevõtte vahel. Sina valid TI-ettevõtted ja maksad neile otse, nende hindade ja reeglite järgi. CollabRater ei müü TI-d, ei määra neid hindu ega jälgi või maksa neid tasusid. Hinnad võivad igal ajal muutuda.
@@ -40,7 +44,7 @@ CollabRater on ainult täiskasvanutele. Registreerumisel kinnitad, et oled 18-aa
 ## Mis jääb sinu seadmesse
 Sinu vestlused, privaatsed vestlused, botid, dokumendid, projektid ja TI-võtmed on lukustatult salvestatud sinu enda seadmes. B² ei hoia tavalistest vestlustest ega failidest püsivat koopiat. Kui teed varukoopia, valid sina, kus seda hoiad.
 ## Mida hoiame meie
-Võime hoida seda, mida on teenuse toimimiseks vaja: sinu e-posti aadress, keel, registreerumise päev, see, et oled täiskasvanu, nende seadmete nimed, kus sinu kontole on sisse logitud, kui palju tasuta paketist on kasutatud, ainult arvudena, sinu pakett ja selle maksetunnus ning see, milline nende tingimuste versioon on vastu võetud ja millal. Kui maksad, hoiab sinu kaardi numbrit makseettevõte. Meie ei näe ega salvesta seda kunagi.
+Võime hoida seda, mida on teenuse toimimiseks vaja: sinu e-posti aadress, keel, registreerumise päev, see, et oled täiskasvanu, nende seadmete nimed, kus sinu kontole on sisse logitud, kui palju tasuta paketist on kasutatud, ainult arvudena, sinu pakett ja selle maksetunnus ning see, milline nende tingimuste versioon on vastu võetud ja millal. Kui maksad, hoiab sinu kaardi numbrit makseettevõte. Meie ei näe ega salvesta seda kunagi. Hoiame ka sinu maksete loendit koos kuupäeva, summa ja poega, et saaksid oma maksete ajalugu näha.
 ## Mis sinu sõnumitega juhtub
 Sinu enda võtmetega lähevad sõnumid otse sinu seadmest nendele TI-ettevõtetele. Üks neist teeb turvakontrolli. Privaatne vestlus läheb ainult sellele ühele TI-le. Kui vestluses on sisseehitatud tasuta TI, läheb sõnum läbi meie teenuse ja seda ei salvestata. Enne vastuse all oleva veebilingi avamist küsib CollabRater Cloudflare’ilt, kas see on täiskasvanute sait. Cloudflare saab saidi nime ja sinu internetiaadressi, mitte midagi muud.
 ## TI-ettevõtted
@@ -60,3 +64,4 @@ Kui salvestad varukoopia pilveteenusesse, haldab salvestusruumi see ettevõte om
 ## Sinu valikud
 Võid paluda näha, parandada, üle viia või kustutada andmeid, mis meil sinu kohta on. Konto saad kustutada ka ilma meieta jaotises Sinu konto.
 Rakenduse eemaldamine ei kustuta sinu kontot. Konto, mida ei kasutata 6 kuud, kustutatakse automaatselt. Saadame sulle vähemalt 2 nädalat varem e-kirja. Konto alles jätmiseks logi sisse enne selles e-kirjas olevat kuupäeva. Kuni sul on tasuline pakett, sinu kontot nii ei kustutata. Selleks säilitame kuupäeva, millal kontot viimati kasutati.
+Maksmata jätmine üksi ei põhjusta konto kustutamist; aktiivne tasuta konto võib jääda tasuta. Kuue kuu reegel puudutab tegevusetust, mitte maksmata jätmist. Avatud tellimuse, lahendamata turvahoiatuse või teate või blokeeringuga kontod on sellest automaatsest kustutamisest vabastatud.

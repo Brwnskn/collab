@@ -45,11 +45,35 @@ CollabRater jaħdem fuq Windows u fuq Android 9 jew aktar ġdid.
 M’hemm l-ebda password x’tiftakar. Fi ġranet impenjattivi, nies ġodda jistgħu jkollhom jistennew imisshom. Meta jmiss lilek, nibagħtulek email.
 ## Idħol minn apparat ieħor
 Installa CollabRater hemm, agħżel Diġà għandi kont, u daħħal l-istess email. Il-pjan tiegħek jiġi miegħek. Iċ-chats u d-dokumenti tiegħek ma jiġux, għax jibqgħu fuq l-apparat li saru fuqu. Biex tmexxihom, uża Agħmel kopja fuq l-apparat il-qadim u Ġib lura fuq il-ġdid.
+## Ara fejn int dħalt
+Tektek il-figura ż-żgħira fin-naħa ta’ fuq tal-menu biex tiftaħ Il-kont tiegħek. Taħt Apparati li dħalt fihom tara kull apparat li juża l-kont tiegħek.
+Oħroġ joħorġok minn dan l-apparat. Oħroġ minn kullimkien joħorġok minn kollha.
 ## L-ewwel chat tiegħek
 1. Agħfas Agħżel l-IA tiegħek, imbagħad IA, u daħħal iċ-ċavetta tagħha. Wara tkun bilqiegħda mal-mejda tiegħek.
 2. Ikteb x’tixtieq fil-kaxxa tal-messaġġ.
 3. Agħfas Ibgħat.
 L-ebda AI ma jmexxi l-mejda. Kull wieħed jirrispondi, u tiddeċiedi int.
+
+# Sir af il-mejda
+## Ħalli lil CollabRater jgħallmek
+CollabRater jista’ jispjegalek il-mejda b’leħen għoli, pass pass. Għal dan ma għandux bżonn la IA u lanqas ċavetta.
+1. Iftaħ il-menu, tektek Aktar, imbagħad Għajnuna.
+2. Tektek Għallimni l-mejda. Kull pass jinqara b’leħen għoli, u l-kliem jidher fuq l-iskrin.
+3. Tektek Kompli, Lura jew Erġa’ ismagħha. Waqqaf il-vuċijiet iġib is-skiet.
+Kull suġġett f’din l-għajnuna għandu Isma’. Tektku, u CollabRater jispjegalek dik il-funzjoni b’leħen għoli.
+Fl-aħħar, tektek Staqsi dwar CollabRater u ikteb il-mistoqsija tiegħek. Imbagħad IA waħda fuq il-mejda tiegħek tispjegahielek minn din l-għajnuna. Tista’ wkoll tistaqsi fi kwalunkwe ħin, bil-miktub jew bil-vuċi. Jekk IA tgħid xi ħaġa differenti minn din l-għajnuna, imxi mal-għajnuna.
+## Int is-sid tad-dar
+Din hija l-mejda tiegħek. Int is-sid tad-dar u tiddeċiedi liema IA joqogħdu hawn u x’tagħmel kull waħda. L-ebda IA ma tikkmanda.
+## Ġib IA fuq il-mejda
+Iftaħ il-menu u tektek Agħżel l-IA tiegħek. Imbagħad tektek IA. Jekk għad m’għandhiex ċavetta, CollabRater jurik kif iġġib waħda. Xi kumpaniji jagħtuk waħda b’xejn. Biċ-ċavetta tagħha, l-IA tieħu postha.
+## Staqsi l-mistoqsija tiegħek
+Ikteb fil-kaxxa tal-messaġġ u tektek Ibgħat. Kull IA fuq il-mejda twieġeb. Biex tistaqsi lil waħda biss, l-ewwel tektek il-kaxxa tagħha. Biex titkellem minflok tikteb, tektek Tkellem.
+## Qabbel ir-risposti
+Kull IA għandha l-kulur tagħha, għalhekk dejjem tara min qed jitkellem. Ħares lejn is-sorsi taħt risposta. Meta togħġbok waħda, tektek Aċċetta din ir-risposta. B’Għaqqad f’risposta waħda tagħmel risposta waħda minnhom kollha.
+## Ibdel IA, jew tkellem magħha waħdek
+Iftaħ il-menu u tektek isem l-IA. Ibdel jagħti postha lil IA oħra, li tirċievi l-konversazzjoni sa dak il-ħin. Privat iħallik titkellem waħdek ma’ din l-IA.
+## Sib xogħlok u ikseb għajnuna
+Fil-menu ssib Xogħol lest u Librerija bl-istampi u l-fajls tiegħek. Iċ-chats tiegħek jibqgħu fuq dan l-apparat. Jekk ma tafx kif taħdem xi ħaġa, staqsi lil IA fuq il-mejda tiegħek, jew iftaħ Għajnuna taħt Aktar.
 
 # Il-Mejda tonda
 ## X’inhi l-Mejda tonda
@@ -70,7 +94,7 @@ L-uċuħ iż-żgħar fin-naħa ta’ fuq għandhom l-istess kuluri. Huma mpinġi
 Biex tibdel il-kulur ta’ IA, iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, agħfas Kulur u agħżel wieħed minn 160. Biex tara l-kulur ta’ kull chatbot, iftaħ il-menu, agħfas Aktar, imbagħad Il-kuluri taċ-chatbots. Il-messaġġi li diġà kitbet iżommu l-kulur li kellhom.
 Meta żewġ IA mal-mejda jixxiebhu, l-app tagħmel waħda iktar ċara u l-oħra iktar skura. Jekk ikunu tlieta jew aktar, titolbok tagħżel kulur ieħor għal waħda minnhom. Meta toħroġ miċ-chat, kull IA terġa’ tieħu l-kulur tagħha.
 ## Żid jew neħħi IA
-Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. IA waħda dejjem tibqa’. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Fuq telefown jew tablet Android hemm erba’ postijiet għall-IA, biex ma ddumx tistenna wisq għar-risposti. Fuq kompjuter jew Chromebook, l-app tħares lejn il-memorja u l-proċessur u tagħżel in-numru hi stess, madwar tmienja fuq laptop normali. B’3 GB ta’ memorja hemm tliet postijiet. B’inqas, CollabRater ma jaħdimx. Jeħtieġ ukoll proċessur b’mill-inqas 2 cores. Dan jgħodd għal kull pjan, anke dak b’xejn. Jekk chat minn apparat akbar ikollha aktar AIs milli jesgħu hawn, l-aħħar waħdiet jitilqu mill-mejda. Dak li qalu jibqa’ fiċ-chat. Agħfas il-vleġġa ħdejn l-isem ta’ IA biex tiftaħ is-sit tal-kumpanija tagħha, fejn tikseb iċ-ċavetta.
+Biex iżżid waħda, agħfas Agħżel l-IA tiegħek taħt il-Mejda tonda u mmarkaha. IA mingħajr ċavetta l-ewwel teħtieġ iċ-ċavetta tagħha. Biex tneħħi waħda, agħfas l-X fil-kaxxa tagħha. Settings — IA f’chat ġdid: B’mod awtomatiku, IA waħda b’għażla ta’ ċavetta bla ħlas. Agħżel minn żero sal-massimu tal-apparat. IA bi ħlas biss ma jiżdidux awtomatikament; il-fornitur jista’ jitlob ħlas skont il-pjan tiegħek. L-ewwel stenna sakemm l-IA jispiċċaw jirrispondu. Fuq telefown jew tablet Android hemm erba’ postijiet għall-IA, biex ma ddumx tistenna wisq għar-risposti. Fuq kompjuter jew Chromebook, l-app tħares lejn il-memorja u l-proċessur u tagħżel in-numru hi stess, madwar tmienja fuq laptop normali. B’3 GB ta’ memorja hemm tliet postijiet. B’inqas, CollabRater ma jaħdimx. Jeħtieġ ukoll proċessur b’mill-inqas 2 cores. Dan jgħodd għal kull pjan, anke dak b’xejn. Jekk chat minn apparat akbar ikollha aktar AIs milli jesgħu hawn, l-aħħar waħdiet jitilqu mill-mejda. Dak li qalu jibqa’ fiċ-chat. Agħfas il-vleġġa ħdejn l-isem ta’ IA biex tiftaħ is-sit tal-kumpanija tagħha, fejn tikseb iċ-ċavetta.
 ## L-erba’ buttuni taħt isem IA
 Iftaħ il-menu u agħfas fuq isem IA taħt il-Mejda tonda. Jinfetħu erba’ buttuni. Tarahom ukoll meta tiftaħ il-kaxxa ta’ IA.
 Istruzzjonijiet: għid lill-IA x’inhu xogħolha f’din iċ-chat.
@@ -115,6 +139,11 @@ Mhux l-apps kollha jaħdmu l-istess. Xi wħud ikomplu jaħdmu fl-isfond, u oħra
 Tista’ tiċċekkjaha fis-settings tat-telefon, taħt Apps u mbagħad CollabRater. L-użu tal-batterija ma jridx ikun ristrett, u n-notifiki jridu jkunu permessi. It-telefon irid ikun mixgħul u jkollu l-internet. Jekk illokkjajt iċ-ċwievet b’password, ix-xogħol jistenna sakemm tiftaħ l-app.
 Jekk l-AI li għażilt mhix lesta, pereżempju għax iċ-ċavetta tagħha tilfet, ix-xogħol ma jsirx u l-app tgħid dan. L-ebda AI oħra ma tieħu postha.
 ## Finanzi personali
+Ikteb x’jidħol u x’joħroġ, u ara x’jibqa’ dan ix-xahar.
+1. Iftaħ il-menu, tektek Aktar, imbagħad Finanzi personali.
+2. Agħżel Infiq jew Dħul.
+3. Ikteb l-ammont u għal xiex kien, imbagħad tektek Żid.
+Fuq nett tara Fadal dan ix-xahar. Tektek l-X ħdejn entrata biex tħassarha.
 Int biss tara dan. Jibqa’ fuq dan l-apparat u l-ebda IA ma taqrah.
 ## Żid kwalunkwe IA
 Hemm xi IA nieqsa? Jekk il-kumpanija tagħha għandha indirizz għall-apps li jaħdem bħal dak ta’ OpenAI, tista’ żżidha hawn. Is-sit tal-kumpanija juri l-indirizz u jagħtik iċ-ċavetta.
@@ -126,6 +155,9 @@ Taħt risposta tista’ terġa’ tistaqsi lil dak l-AI, jew tagħfas Aċċetta 
 Iftaħ il-menu, agħfas fuq isem l-IA taħt il-Mejda tonda, imbagħad Istruzzjonijiet. Ikteb xogħol qasir hemm, bħal “iċċekkja n-numri” jew “ikteb għal min għadu jibda”. Mhuwiex obbligatorju, u tista’ tibdlu meta trid.
 ## Ħalli lill-IA jiddiskutu
 Ir-rawnds żejda bejn l-IA jiddeċiedu kemm idumu jiddiskutu l-IA qabel ma tieħu r-risposta. B’0, kull AI jirrispondi darba. B’1, 2 jew 3, l-ewwel jaqsmu l-ħsibijiet bejniethom. Aktar rawnds idumu aktar, jużaw aktar messaġġi, u jiswew aktar biċ-ċavetta tiegħek.
+## CollabRater Tutor
+Tutor tal-IA b’xejn fuq it-tagħmir għall-għajnuna ta’ CollabRater. Mingħajr ċavetta API jew ħlas għall-użu tal-IA. Tniżżil fakultattiv tal-mudell: madwar 491 MB; il-fornitur tal-internet jista’ jitlob ħlas għad-data. Jeħtieġ tagħmir kompatibbli. Għal xogħol ġenerali agħżel IA oħra.
+Issibu taħt “Agħżel l-IA tiegħek”. Ifittex is-suġġett tal-għajnuna li jaqbel mal-mistoqsija tiegħek u jurih kelma b’kelma. Kull ħaġa oħra li tistaqsi tmur għand l-IA l-oħra tiegħek. Tista’ tneħħih minn hemm ukoll biex tillibera l-ispazju.
 
 # Iċ-ċwievet tiegħek stess
 ## X’inhi ċavetta
@@ -165,11 +197,16 @@ Google AI Pro jinkludi 10 dollari fix-xahar fi krediti ta’ Gemini, u Ultra jin
 4. F’CollabRater, iftaħ is-Settings, imbagħad Żid ċavetta. Waħħal iċ-ċavetta taħt Gemini u agħfas Ipprova u żomm.
 Meta jispiċċaw il-krediti, Google tkompli billi tuża d-depożitu tiegħek.
 ## Onfoq inqas biċ-ċavetta tiegħek
-Uża l-IA b’xejn għal xogħlijiet żgħar u żomm IA mħallsa għall-parti l-iebsa, bħat-tmexxija tal-grupp. Chats qosra jiswew inqas minn dawk twal, għax il-messaġġi ta’ qabel jerġgħu jintbagħtu kull darba.
+Uża l-IA b’xejn għal xogħlijiet żgħar u żomm IA mħallsa għall-parti l-iebsa, bħall-iċċekkjar tax-xogħol tal-oħrajn. Chats qosra jiswew inqas minn dawk twal, għax il-messaġġi ta’ qabel jerġgħu jintbagħtu kull darba.
 ## Min hu responsabbli għaċ-ċwievet tiegħek
 Int. CollabRater ma jagħtix ċwievet u mhuwiex responsabbli għalihom, għal kif jintużaw jew għal kemm jiswew. Segwi r-regoli tal-kumpanija li tatek iċ-ċavetta, u qatt m’għandek taqsamha ma’ ħadd.
 ## Żomm iċ-ċwievet tiegħek fis-sigur
 Iċ-ċwievet tiegħek jibqgħu msakkra f’dan l-apparat u qatt ma jmorru għand CollabRater. Għal aktar protezzjoni, agħfas Sakkar iċ-ċwievet tiegħi b’password. Imbagħad iddaħħalha darba kull meta tiftaħ l-app. Password mitlufa ma tistax tinġieb lura, iżda tista’ terġa’ żżid iċ-ċwievet tiegħek. Qatt m’għandek taqsam ċavetta ma’ ħadd.
+## Neħħi ċavetta
+Iftaħ Settings, imbagħad Żid ċavetta. Sib l-IA u tektek Neħħi din iċ-ċavetta. Titlaq mill-mejda, u dak li kitbet jibqa’. Iċ-ċavetta nnifisha tibqa’ taħdem sakemm tħassarha fuq is-sit tal-kumpanija.
+Jekk ma tridx aktar password fuq iċ-ċwievet tiegħek, tektek Ieqaf sakkar iċ-ċwievet tiegħi fuq l-istess paġna.
+## Għaliex l-app tistaqsi fejn tgħix
+Xi kumpaniji jagħtu ċwievet b’xejn biss f’xi partijiet tad-dinja. Ir-risposta tiegħek tiddeċiedi liema IA jidhru bħala b’xejn. L-app qatt ma titlob l-indirizz tiegħek.
 ## Żomm għajnejk fuq kemm tonfoq
 CollabRater ma jsegwix kemm jitolbuk il-kumpaniji tal-IA, għax il-prezzijiet tagħhom jistgħu jinbidlu f’kull ħin. Ara l-kont tiegħek fuq is-sit ta’ kull kumpanija. Il-biċċa l-kbira jħalluk tistabbilixxi limitu ta’ nfiq hemm. Agħmel dan qabel tuża ċavetta mħallsa.
 
@@ -345,6 +382,11 @@ Sa 8 persuni jaraw u jisimgħu lil xulxin. L-istampa u l-ħoss huma kriptati fit
 3. Agħfas Ikkopja u ibgħat l-istedina lill-oħrajn.
 4. L-oħrajn iwaħħluha fl-istess post u jagħfsu Ingħaqad mas-sejħa.
 5. Jekk tagħlaq it-tieqa, is-sejħa tintemm.
+## Il-buttuni f’sejħa bil-vidjo
+Mikrofonu: jitfi jew jixgħel il-ħoss tiegħek.
+Kamera: jitfi jew jixgħel l-istampa tiegħek.
+Kamera oħra: jaqleb bejn il-kamera ta’ quddiem u dik ta’ wara fuq mowbajl jew tablet.
+Aqta’ s-sejħa: itemm is-sejħa għalik.
 ## Sejħiet bil-vidjow: kif jaħdmu
 Dawn il-buttuni jiftħu Google Meet, Microsoft Teams jew Zoom. Hemm tuża l-kont tiegħek stess, u s-sejħa tmexxiha dik il-kumpanija, skont it-termini u l-prezzijiet tagħha.
 1. Iftaħ il-menu u agħfas Għodod.
@@ -397,6 +439,11 @@ Daħħal l-indirizz tal-email tiegħek u password tal-app, mhux il-password norm
 Microsoft mhix tiftaħ il-kaxxa tal-posta tiegħek? Fuq outlook.com, iftaħ Settings, Mail, Forwarding u IMAP, u ixgħel IMAP. Imbagħad erġa’ pprova.
 Taptap fuq fajl f’email biex tiftħu. Minn hemm tista’ żżidu mal-messaġġ tiegħek jew issalvah. Fajl li l-app ma tistax turi jiġi ssalvat fuq l-apparat tiegħek.
 L-apparat tiegħek jitkellem direttament mal-kumpanija tal-email tiegħek, u B² ma tara xejn minn dan. Il-password tibqa’ msakkra fuq dan l-apparat u mhix f’backup. L-IA jaraw email biss meta żżidha ma’ messaġġ. Il-qari hawn ma jibdel xejn fil-kaxxa tal-posta tiegħek. B’Microsoft, tidħol fuq il-paġna ta’ Microsoft stess, u CollabRater qatt ma jara l-password tiegħek.
+## Irrispondi, sib emails eqdem u aqta’ l-konnessjoni
+Irrispondi: jiftaħ email ġdida lil min bagħatha. Tlestiha u tibgħatha fl-app tal-email tiegħek stess.
+Uri emails eqdem: juri aktar mill-inbox tiegħek.
+Erġa’ ċċekkja: ifittex emails ġodda.
+Aqta’ din l-email: ineħħi minn CollabRater il-kont tal-email tiegħek u l-password tiegħu. L-emails tiegħek jibqgħu għand il-kumpanija tal-email tiegħek.
 
 # Xogħol bil-kodiċi
 ## Itlob kodiċi
@@ -410,6 +457,35 @@ Iftaħ Proġetti u agħfas Proġett ġdid. Proġett iżomm iċ-chats, id-dokumen
 ## Mexxi jew ħassar
 Biex tmexxi chat, agħfas it-tliet tikek ħdejha, imbagħad Mexxi għal proġett. Meta tħassar proġett jitneħħew il-fajls tiegħu, iżda ċ-chats u d-dokumenti tiegħu jibqgħu.
 
+# Fajls komuni tal-proġett
+## Daħħal fajl ZIP
+1. Iftaħ Proġetti u agħżel il-proġett tiegħek.
+2. Agħfas “Daħħal fajl ZIP” u agħżel il-fajl ZIP.
+3. Ara kemm instabu fajls u kemm huma kbar. Agħfas “Żomm” biex iżżommhom.
+Iż-ZIP jinqara fuq it-tagħmir tiegħek. L-ebda IA ma tirċevih, u xejn li hemm fih ma jinbeda. Jidħlu biss test u kodiċi. L-istampi u fajls oħra jitħallew barra. Jekk iż-ZIP ikun kbir wisq jew ma jistax jinqara, ma jinżamm xejn. Biex tneħħi verżjoni, agħfas l-X ħdejha fil-proġett.
+## Aqsam fajls mal-IA tiegħek
+1. F’Proġetti, iftaħ il-proġett tiegħek u agħfas “Chat ġdida”.
+2. Agħfas il-buttuna plus, imbagħad “Fajls”, imbagħad “Agħżel fajls tal-proġett”.
+3. Immarka l-fajls. In-numri fuq nett juru kemm intuża spazju.
+4. Agħfas “Żid mal-messaġġ tiegħi”, ikteb il-mistoqsija u ibgħatha.
+Kull IA li tirrispondi tirċievi l-fajls immarkati u l-ebda oħra. Fajl twil jiġi f’partijiet, għalhekk immarka dawk li għandek bżonn. Il-fajls imorru biss ma’ dan il-messaġġ. Għall-mistoqsija li jmiss, erġa’ mmarkahom. Kemm joqgħod jiddependi mill-IA fuq il-mejda. Xi wħud b’xejn jieħdu ħafna inqas.
+Jekk timmarka aktar milli joqgħod, CollabRater jibagħtu waħdu f’diversi messaġġi, wieħed wara l-ieħor, u mbagħad jitlob risposta waħda għal kollox. L-ewwel jurik in-numru ta’ messaġġi. Agħfas Waqqaf biex itemmu qabel.
+## Żomm kodiċi li kitbet IA
+Taħt ir-risposta tal-IA agħfas “Żomm fil-proġett”. Agħtiha isem b’estensjoni, bħal answer.md jew main.dart. Ir-risposta kollha tibqa’ fil-proġett eżatt kif kitbitha l-IA. Imbagħad immarkaha fil-messaġġ li jmiss, u IA oħra tista’ tiċċekkjaha. Dan jaħdem biss f’chat li tkun ta’ proġett.
+## Qabbel żewġ verżjonijiet
+Kull ZIP u kull risposta miżmuma għandha marka tas-swaba’, imsejħa SHA-256: ringiela ta’ ittri u numri. L-istess marka tfisser li ma nbidel xejn. Verżjoni ġdida qatt ma tieħu post waħda qadima. Biex tara l-bidliet, iftaħ il-proġett u agħfas “Ara x’inbidel”. Il-linji b’+ huma ġodda. Il-linji b’− m’għadhomx hemm. ↵ hija l-bidla tal-linja fi tmiem il-fajl. \r hija tmiem ta’ linja tal-Windows. L-ebda IA ma tiġi mistoqsija, għalhekk ma jiswa xejn. Immarka l-parti l-qadima u l-ġdida f’messaġġ wieħed u staqsi lil IA x’inbidel.
+## Kemm jiswew il-fajls maqsuma
+Li ddaħħal, iżżomm u tagħżel fajls hu b’xejn. Meta tibgħathom, kull IA li tirrispondi taqrahom biċ-ċavetta tiegħek, u l-kumpanija tagħha tista’ titolbok flus. Aktar fajls u aktar IA jiswew aktar, għalhekk immarka biss dak li għandek bżonn. CollabRater ma jpoġġix limitu fuq l-infiq. Ara l-kont tiegħek mal-kumpanija tal-IA, u poġġi limitu hemm jekk tista’.
+## Żomm il-fajls sigrieti sikuri
+L-app tħalli barra fajls li spiss ikollhom sigrieti, bħal .env u fajls taċ-ċwievet, u fajls li fihom issib ċerti ċwievet. Ma tistax issib kull sigriet. Qabel tibgħat fajl, iċċekkja jekk fihx passwords, ismijiet jew indirizzi. Il-fajls jibqgħu msakkra fuq dan it-tagħmir sakemm tibgħathom lil IA.
+## Int tapprova kull bidla
+L-ebda IA ma tista’ tibdel il-fajls tiegħek. Risposta hija biss suġġeriment. Aqraha, ħalli IA oħra tiċċekkjaha, u iddeċiedi. Jekk tridha, żommha bħala verżjoni ġdida. Il-qadima tibqa’. Biex tużaha fil-proġett veru tiegħek, agħfas Ikkopja u poġġiha hemm.
+## Staqsi lil IA kif jaħdem dan
+Staqsi lil kwalunkwe IA fuq il-mejda bi kliemek, pereżempju: “Kif indaħħal fajl ZIP?” CollabRater jagħti lill-IA din l-għajnuna mal-mistoqsija tiegħek, u hi tispjega pass pass. Tista’ wkoll tagħfas Isma’ fuq kull suġġett hawn, u CollabRater jaqrah b’leħen għoli mingħajr IA.
+## Kmandi bil-vuċi tal-proġett
+Agħfas il-buttuna plus, imbagħad “Kmandi bil-vuċi tal-proġett”. Għid jew ikteb kmand mil-lista u ċċekkja t-test qabel tkompli. It-trażmissjoni u t-tneħħija jeħtieġu konferma. Il-mikrofonu juża biss rikonoxximent lokali installat; inkella ikteb jew uża d-dettatura tal-apparat skont ir-regoli tal-privatezza tiegħu. L-għażla u r-reviżjoni jiftħu l-lista tal-fajls. Biex tneħħi, l-ewwel agħżel il-verżjoni.
+Iftaħ il-proġetti · Iftaħ il-proġett kurrenti · Importa ZIP · Agħżel il-fajls tal-proġett · Irrevedi l-fajls tal-proġett · Ibgħat il-fajls tal-proġett · Issejvja l-aħħar tweġiba · Neħħi verżjoni tal-proġett · Għajnuna tal-proġett.
+
 # Pjanijiet u limiti
 ## X’jagħtik il-pjan b’xejn
 Tieħu 10 sigħat ta’ ħin attiv fil-ġimgħa, biċ-ċwievet tiegħek stess. Il-ħin jgħodd ukoll waqt li tim ta’ bots ikun qed jaħdem għalik. Użah kollu f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċa, iċ-chat tieqaf sat-Tnejn. Il-messaġġi u l-ħin li fadallek jidhru f’kaxxa waħda, kull wieħed fil-linja tiegħu. It-tnejn jonqsu hekk kif tużahom.
@@ -419,6 +495,13 @@ Il-kaxxa taħt il-kaxxa tal-messaġġ twissik meta jibqa’ ħames messaġġi je
 Il-ħin jgħodd waqt li tkun qed tiċċettja, darba għal kulħadd. Siegħa bi tletin bot xorta hija siegħa waħda. Jieqaf għal ftit meta ma jiġri xejn għal 10 minuti. Dejjem tista’ taqra ċ-chats u l-pjanijiet qodma, anke meta s-sigħat ikunu spiċċaw.
 ## X’jagħtik il-pjan imħallas
 Il-pjan imħallas m’għandux limitu ta’ ħin, u m’għandux il-limitu ta’ 20 messaġġ kuljum. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
+## Tiġdid kull xahar
+Il-pjan imħallas jiġġedded waħdu kull xahar, permezz tal-ħanut li ħallast minnu. Biex tara d-data, iftaħ Settings, imbagħad Pjanijiet. Hemm miktub meta jiġġedded il-pjan, jew meta jispiċċa jekk ikkanċellajtu.
+Jekk ħlas ma jgħaddix, CollabRater jgħidlek. Iftaħ Pjanijiet u agħfas “Ikkanċella, ibdel il-karta jew ara l-irċevuti”. Tinfetaħ il-paġna tal-ħanut stess, u hemm tista’ tibdel il-karta jew tikkanċella. CollabRater qatt ma jara n-numru tal-karta tiegħek. Wara li tibdel il-karta, jista’ jgħaddi ftit ħin qabel il-ħanut jerġa’ jipprova.
+Pjan jinbidel fejn inxtara. Jekk il-buttuna mhix hemm, iftaħ CollabRater fuq apparat li għandu dak il-ħanut. Jekk ħallast fuq is-sit tagħna, idħol hemm.
+Biex tara x’ħallast, agħfas “Storja tal-ħlasijiet” hemm. Il-lista turi kull ħlas bid-data u l-ħanut, u l-ammont meta l-ħanut jgħidulna. Ħlas li ma għaddiex jidher ukoll. It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.
+Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut.
+Jista’ jkun hemm ħlas wieħed biss miftuħ kull darba fuq it-tagħmir kollu tiegħek, biex ma tħallasx darbtejn. Jekk diġà hemm wieħed miftuħ, lestih hemm jew stenna siegħa.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 

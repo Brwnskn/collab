@@ -45,11 +45,35 @@ Oibríonn CollabRater ar Windows agus ar Android 9 nó níos nuaí.
 Níl aon phasfhocal le cuimhneamh air. Ar laethanta gnóthacha seans go mbeidh ar dhaoine nua fanacht lena seal. Seolaimid ríomhphost chugat nuair a thagann do sheal.
 ## Sínigh isteach ar ghléas eile
 Suiteáil CollabRater ansin, roghnaigh Tá cuntas agam cheana, agus cuir isteach an ríomhphost céanna. Tagann do phlean leat. Ní thagann do chomhráite ná do cháipéisí, mar fanann siad ar an ngléas a ndearnadh orthu iad. Chun iad a bhogadh, úsáid Déan cúltaca ar an seanghléas agus Tabhair ar ais ar an ngléas nua.
+## Féach cá bhfuil tú sínithe isteach
+Tapáil an fíor beag ag barr an roghchláir chun Do chuntas a oscailt. Faoi Gléasanna atá sínithe isteach feiceann tú gach gléas a úsáideann do chuntas.
+Síníonn Sínigh amach an gléas seo amach. Síníonn Sínigh amach gach áit gach ceann acu amach.
 ## Do chéad chomhrá
 1. Tapáil Roghnaigh do chuid IS, ansin IS, agus lódáil a heochair. Suíonn sí ag do bhord ansin.
 2. Scríobh an rud atá uait sa bhosca teachtaireachta.
 3. Tapáil Seol.
 Níl aon IS i gceannas ar an mbord. Freagraíonn gach ceann, agus socraíonn tusa.
+
+# Cuir aithne ar an mbord
+## Lig do CollabRater tú a mhúineadh
+Is féidir le CollabRater an bord a mhíniú duit os ard, céim ar chéim. Níl IS ná eochair ag teastáil chuige sin.
+1. Oscail an roghchlár, tapáil Tuilleadh, ansin Cabhair.
+2. Tapáil Múin an bord dom. Léitear gach céim os ard, agus tá na focail ar an scáileán.
+3. Tapáil Lean ar aghaidh, Siar nó Éist arís leis. Cuireann Stop na guthanna ciúnas ann.
+Tá Éist ag gach ábhar sa chabhair seo. Tapáil é, agus míneoidh CollabRater an fheidhm sin duit os ard.
+Ag an deireadh, tapáil Fiafraigh faoi CollabRater agus scríobh do cheist. Ansin míníonn IS amháin ag do bhord é ón gcabhair seo. Is féidir leat ceist a chur am ar bith freisin, i scríbhinn nó le do ghuth. Má deir IS rud éigin eile seachas an chabhair seo, creid an chabhair.
+## Is tusa an t-óstach
+Seo é do bhord. Is tusa an t-óstach, agus socraíonn tú cé na IS a shuíonn anseo agus cad a dhéanann gach ceann. Níl aon IS i gceannas.
+## Tabhair IS chun boird
+Oscail an roghchlár agus tapáil Roghnaigh do chuid IS. Ansin tapáil IS. Mura bhfuil eochair aici fós, taispeánann CollabRater duit conas ceann a fháil. Tugann roinnt comhlachtaí eochair duit saor in aisce. Lena heochair, suíonn an IS síos.
+## Cuir do cheist
+Scríobh sa bhosca teachtaireachta agus tapáil Seol. Freagraíonn gach IS ag an mbord. Chun ceist a chur ar cheann amháin, tapáil a bosca ar dtús. Chun labhairt in ionad scríobh, tapáil Caint.
+## Cuir na freagraí i gcomparáid
+Tá a dath féin ag gach IS, mar sin feiceann tú i gcónaí cé atá ag caint. Féach ar na foinsí faoi fhreagra. Nuair a thaitníonn ceann leat, tapáil Glac leis an bhfreagra seo. Le Cuir le chéile in aon fhreagra amháin déanann tú freagra amháin astu go léir.
+## Athraigh IS, nó labhair léi i d’aonar
+Oscail an roghchlár agus tapáil ainm na IS. Tugann Athraigh amach a háit do IS eile, a fhaigheann an comhrá go dtí sin. Ligeann Príobháideach duit labhairt leis an IS seo amháin.
+## Aimsigh do chuid oibre agus faigh cabhair
+Sa roghchlár tá Obair chríochnaithe agus Leabharlann le do phictiúir agus do chomhaid. Fanann do chomhráite ar an ngléas seo. Mura bhfuil a fhios agat conas a oibríonn rud, fiafraigh de IS ag do bhord, nó oscail Cabhair faoi Tuilleadh.
 
 # An Bord cruinn
 ## Cad é an Bord cruinn
@@ -70,7 +94,7 @@ Tá na dathanna céanna ar na haghaidheanna beaga ag an mbarr. Líníochtaí at�
 Chun dath IS a athrú, oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, tapáil Dath agus roghnaigh ceann de 160. Chun dath gach comhrábhota a fheiceáil, oscail an roghchlár, tapáil Tuilleadh, ansin Dathanna na gcomhrábhotanna. Coinníonn teachtaireachtaí a scríobh sí cheana an dath a bhí orthu.
 Nuair a bhíonn dhá IS ag an mbord cosúil lena chéile, déanann an aip ceann acu níos gile agus an ceann eile níos dorcha. Má tá trí cinn nó níos mó ann, iarrann sí ort dath eile a roghnú do cheann acu. Nuair a fhágann tú an comhrá, filleann gach IS ar a dath féin.
 ## Cuir IS leis nó bain amach í
-Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Fanann IS amháin i gcónaí. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Ar ghuthán nó ar tháibléad Android tá ceithre áit do IS, ionas nach mbeidh tú ag fanacht rófhada leis na freagraí. Ar ríomhaire nó Chromebook, féachann an aip ar an gcuimhne agus ar an bpróiseálaí agus roghnaíonn sí an líon í féin, timpeall a hocht ar ghnáth-ríomhaire glúine. Le 3 GB cuimhne tá trí áit ann. Le níos lú, ní ritheann CollabRater. Teastaíonn próiseálaí le 2 chroí ar a laghad freisin. Baineann sé sin le gach plean, fiú an plean saor in aisce. Má tá níos mó AI i gcomhrá ó ghléas níos mó ná mar a bhfuil spás dóibh anseo, fágann na cinn dheireanacha an bord. Fanann an méid a dúirt siad sa chomhrá. Tapáil an tsaighead in aice le hainm IS chun suíomh gréasáin a comhlachta a oscailt, áit a bhfaigheann tú an eochair.
+Chun ceann a chur leis, tapáil Roghnaigh do chuid IS faoin mBord cruinn agus cuir tic léi. Teastaíonn a heochair féin ar dtús ó IS nach bhfuil eochair aici. Chun ceann a bhaint, tapáil an X ina bosca. Socruithe — IS i gcomhrá nua: IS amháin le rogha eochrach saor in aisce de réir réamhshocraithe. Roghnaigh ó náid go huasmhéid an ghléis. Ní chuirtear IS íoctha leis go huathoibríoch; féadfaidh an soláthraí táille a ghearradh de réir do phlean. Fan go mbeidh na IS críochnaithe ag freagairt ar dtús. Ar ghuthán nó ar tháibléad Android tá ceithre áit do IS, ionas nach mbeidh tú ag fanacht rófhada leis na freagraí. Ar ríomhaire nó Chromebook, féachann an aip ar an gcuimhne agus ar an bpróiseálaí agus roghnaíonn sí an líon í féin, timpeall a hocht ar ghnáth-ríomhaire glúine. Le 3 GB cuimhne tá trí áit ann. Le níos lú, ní ritheann CollabRater. Teastaíonn próiseálaí le 2 chroí ar a laghad freisin. Baineann sé sin le gach plean, fiú an plean saor in aisce. Má tá níos mó AI i gcomhrá ó ghléas níos mó ná mar a bhfuil spás dóibh anseo, fágann na cinn dheireanacha an bord. Fanann an méid a dúirt siad sa chomhrá. Tapáil an tsaighead in aice le hainm IS chun suíomh gréasáin a comhlachta a oscailt, áit a bhfaigheann tú an eochair.
 ## Na ceithre chnaipe faoi ainm IS
 Oscail an roghchlár agus tapáil ainm IS faoin mBord cruinn. Osclaíonn ceithre chnaipe. Feiceann tú iad freisin nuair a osclaíonn tú bosca IS.
 Treoracha: inis don IS cad é a jab sa chomhrá seo.
@@ -115,6 +139,11 @@ Ní oibríonn gach aip mar an gcéanna. Leanann cuid acu ag obair sa chúlra, ag
 Is féidir leat é a sheiceáil i socruithe an fhóin, faoi Aipeanna agus ansin CollabRater. Ní mór gan srian a bheith ar úsáid na ceallraí, agus foláirimh a bheith ceadaithe. Caithfidh an fón a bheith ar siúl agus idirlíon a bheith aige. Má chuir tú glas ar d’eochracha le pasfhocal, fanann an obair go dtí go n-osclaíonn tú an aip.
 Mura bhfuil an AI a roghnaigh tú réidh, mar shampla toisc go bhfuil a eochair ar iarraidh, ní dhéantar an obair agus deir an aip é. Ní ghlacann aon AI eile a áit.
 ## Airgeadas pearsanta
+Scríobh síos cad a thagann isteach agus cad a théann amach, agus féach cad atá fágtha an mhí seo.
+1. Oscail an roghchlár, tapáil Tuilleadh, ansin Airgeadas pearsanta.
+2. Roghnaigh Airgead amach nó Airgead isteach.
+3. Scríobh an méid agus cad chuige a raibh sé, ansin tapáil Cuir leis.
+Ag an mbarr feiceann tú Fágtha an mhí seo. Tapáil an X in aice le hiontráil chun í a scriosadh.
 Tusa amháin a fheiceann é seo. Fanann sé ar an ngléas seo agus ní léann aon IS é.
 ## Cuir aon IS leis
 An bhfuil IS ar iarraidh? Má tá seoladh d’aipeanna ag a comhlacht a oibríonn mar sheoladh OpenAI, is féidir leat í a chur leis anseo. Taispeánann suíomh an chomhlachta an seoladh agus tugann sé an eochair duit.
@@ -126,6 +155,9 @@ Faoi fhreagra is féidir leat an IS sin a cheistiú arís, nó Glac leis an bhfr
 Oscail an roghchlár, tapáil ainm na IS faoin mBord cruinn, ansin Treoracha. Scríobh jab gearr ansin, mar shampla “seiceáil na huimhreacha” nó “scríobh do thosaitheoirí”. Níl sé riachtanach, agus is féidir leat é a athrú am ar bith.
 ## Lig do na IS é a phlé
 Socraíonn na babhtaí breise idir na IS cé chomh fada is a phléann na IS an scéal sula bhfaigheann tú an freagra. Le 0, freagraíonn gach IS uair amháin. Le 1, 2 nó 3, malartaíonn siad smaointe ar dtús. Tógann níos mó babhtaí níos faide, úsáideann siad níos mó teachtaireachtaí, agus cosnaíonn siad níos mó ar d’eochair féin.
+## CollabRater Tutor
+Teagascóir IS saor in aisce ar do ghléas do chabhair CollabRater. Gan eochair API ná táille úsáide IS. Íoslódáil roghnach an mhúnla: thart ar 491 MB; seans go ngearrfaidh do sholáthraí idirlín táille sonraí. Gléas comhoiriúnach de dhíth. Roghnaigh IS eile do ghnáthobair.
+Gheobhaidh tú é faoi “Roghnaigh do chuid IS”. Aimsíonn sé an t-ábhar cabhrach a oireann do do cheist agus taispeánann sé é focal ar fhocal. Téann gach rud eile a fhiafraíonn tú chuig do chuid IS eile. Is féidir leat é a bhaint ansin arís chun spás a shaoradh.
 
 # D’eochracha féin
 ## Cad is eochair ann
@@ -165,11 +197,16 @@ Tagann $10 sa mhí i gcreidmheasanna Gemini le Google AI Pro, agus $40 nó $100 
 4. In CollabRater, oscail Socruithe, ansin Cuir eochair leis. Greamaigh an eochair faoi Gemini agus tapáil Triail agus sábháil.
 Nuair a ritheann na creidmheasanna amach, úsáideann Google d’éarlais ina dhiaidh sin.
 ## Caith níos lú ar d’eochair féin
-Úsáid na IS saor in aisce do jabanna beaga agus coinnigh IS íoctha don chuid dheacair, ar nós an grúpa a threorú. Cosnaíonn comhráite gearra níos lú ná cinn fhada, mar seoltar teachtaireachtaí roimhe seo arís gach uair.
+Úsáid na IS saor in aisce do jabanna beaga agus coinnigh IS íoctha don chuid dheacair, ar nós obair na gceann eile a sheiceáil. Cosnaíonn comhráite gearra níos lú ná cinn fhada, mar seoltar teachtaireachtaí roimhe seo arís gach uair.
 ## Cé atá freagrach as d’eochracha
 Tusa. Ní thugann CollabRater eochracha amach agus níl sé freagrach astu, as an gcaoi a n-úsáidtear iad ná as an méid a chosnaíonn siad. Lean rialacha an chomhlachta a thug an eochair duit, agus ná roinn riamh í.
 ## Coinnigh d’eochracha slán
 Fanann d’eochracha faoi ghlas ar an ngléas seo agus ní théann siad chuig CollabRater riamh. Le haghaidh cosaint bhreise, tapáil Cuir pasfhocal ar m’eochracha. Ansin cuireann tú isteach é uair amháin gach uair a osclaíonn tú an aip. Ní féidir pasfhocal caillte a fháil ar ais, ach is féidir leat d’eochracha a chur leis arís. Ná roinn eochair le haon duine riamh.
+## Bain eochair
+Oscail Socruithe, ansin Cuir eochair leis. Aimsigh an IS agus tapáil Bain an eochair seo. Fágann sí an bord, agus fanann an méid a scríobh sí. Oibríonn an eochair féin fós go dtí go scriosann tú í ar shuíomh an chomhlachta.
+Mura dteastaíonn focal faire ar d’eochracha a thuilleadh, tapáil Stop ag cur glais ar m’eochracha ar an leathanach céanna.
+## Cén fáth a bhfiafraíonn an aip cá gcónaíonn tú
+Ní thugann roinnt comhlachtaí eochracha saor in aisce ach i gcodanna áirithe den domhan. Socraíonn do fhreagra cé na IS a thaispeántar mar shaor in aisce. Ní iarrann an aip do sheoladh riamh.
 ## Coinnigh súil ar do chaiteachas
 Ní choinníonn CollabRater cuntas ar an méid a ghearrann na comhlachtaí IS ort, mar is féidir lena bpraghsanna athrú am ar bith. Féach ar do bhille ar shuíomh gach comhlachta. Ligeann a bhformhór duit teorainn chaiteachais a shocrú ansin. Déan é sin sula n-úsáideann tú eochair íoctha.
 
@@ -345,6 +382,11 @@ Feiceann agus cloiseann suas le 8 nduine a chéile. Tá an pictiúr agus an fhua
 3. Tapáil Cóipeáil agus seol an cuireadh chuig na daoine eile.
 4. Greamaíonn na daoine eile é san áit chéanna agus tapálann siad Glac páirt sa ghlao.
 5. Má dhúnann tú an fhuinneog, críochnaíonn an glao.
+## Na cnaipí i bhfísghlao
+Micreafón: múchann nó casann air d’fhuaim.
+Ceamara: múchann nó casann air do phictiúr.
+Ceamara eile: athraíonn idir an ceamara tosaigh agus an ceamara cúil ar ghuthán nó ar tháibléad.
+Croch suas: críochnaíonn an glao duitse.
 ## Físghlaonna: conas a oibríonn siad
 Osclaíonn na cnaipí seo Google Meet, Microsoft Teams nó Zoom. Úsáideann tú do chuntas féin ansin, agus is é an comhlacht sin a ritheann an glao, faoina théarmaí agus a phraghsanna féin.
 1. Oscail an roghchlár agus tapáil Uirlisí.
@@ -397,6 +439,11 @@ Cuir isteach do sheoladh ríomhphoist agus pasfhocal aipe, ní do ghnáthphasfho
 Nach n-osclaíonn Microsoft do bhosca isteach? Ar outlook.com, oscail Socruithe, Ríomhphost, Cur ar aghaidh agus IMAP, agus cuir IMAP ar siúl. Ansin bain triail eile as.
 Tapáil comhad i ríomhphost chun é a oscailt. As sin is féidir leat é a chur le do theachtaireacht nó é a shábháil. Sábháiltear ar do ghléas comhad nach féidir leis an aip a thaispeáint.
 Labhraíonn do ghléas go díreach le do chuideachta ríomhphoist, agus ní fheiceann B² aon chuid de. Fanann an pasfhocal faoi ghlas ar an ngléas seo agus níl sé i gcúltaca. Ní fheiceann na IS ríomhphost ach nuair a chuireann tú le teachtaireacht é. Ní athraíonn léamh anseo aon rud i do bhosca poist. Le Microsoft, síníonn tú isteach ar leathanach Microsoft féin, agus ní fheiceann CollabRater do phasfhocal riamh.
+## Freagair, aimsigh ríomhphoist níos sine agus dícheangail
+Freagair: osclaíonn ríomhphost nua chuig an seoltóir. Críochnaíonn tú é agus seolann tú é i d’aip ríomhphoist féin.
+Taispeáin ríomhphoist níos sine: taispeánann níos mó de do bhosca isteach.
+Seiceáil arís: cuardaíonn ríomhphoist nua.
+Dícheangail an ríomhphost seo: baineann do chuntas ríomhphoist agus a fhocal faire as CollabRater. Fanann do ríomhphoist ag do chomhlacht ríomhphoist.
 
 # Ag obair le cód
 ## Iarr cód
@@ -410,6 +457,35 @@ Oscail Tionscadail agus tapáil Tionscadal nua. Coinníonn tionscadal comhráite
 ## Bog nó scrios
 Chun comhrá a bhogadh, tapáil na trí phonc in aice leis, ansin Bog go tionscadal. Nuair a scriostar tionscadal baintear a chomhaid, ach fanann a chomhráite agus a cháipéisí.
 
+# Comhaid chomhroinnte tionscadail
+## Tabhair comhad ZIP isteach
+1. Oscail Tionscadail agus roghnaigh do thionscadal.
+2. Tapáil “Tabhair comhad ZIP isteach” agus roghnaigh an comhad ZIP.
+3. Féach cé mhéad comhad a fuarthas agus cé chomh mór is atá siad. Tapáil “Sábháil” chun iad a shábháil.
+Léitear an ZIP ar do ghléas. Ní fhaigheann IS ar bith é, agus ní thosaítear aon rud ann. Ní thagann isteach ach téacs agus cód. Fágtar pictiúir agus comhaid eile amach. Má tá an ZIP rómhór nó mura féidir é a léamh, ní shábháiltear aon rud. Chun leagan a bhaint, tapáil an X in aice leis sa tionscadal.
+## Comhroinn comhaid le do IS
+1. In Tionscadail, oscail do thionscadal agus tapáil “Comhrá nua”.
+2. Tapáil an cnaipe móide, ansin “Comhaid”, ansin “Roghnaigh comhaid tionscadail”.
+3. Cuir tic leis na comhaid. Taispeánann na huimhreacha ag an mbarr an spás atá in úsáid.
+4. Tapáil “Cuir le mo theachtaireacht”, scríobh do cheist agus seol í.
+Faigheann gach IS a fhreagraíonn na comhaid ar chuir tú tic leo, agus gan aon cheann eile. Tagann comhad fada ina chodanna, mar sin cuir tic leis na codanna atá uait. Téann na comhaid leis an aon teachtaireacht seo. Don chéad cheist eile, cuir tic leo arís. Braitheann an méid a luíonn isteach ar na IS ag an mbord. Glacann cuid de na cinn shaora i bhfad níos lú.
+Má chuireann tú tic le níos mó ná mar a luíonn isteach, seolann CollabRater é leis féin i roinnt teachtaireachtaí, ceann i ndiaidh a chéile, agus iarrann sé aon fhreagra amháin ar gach rud ansin. Taispeánann sé líon na dteachtaireachtaí ar dtús. Tapáil Stop chun é a chríochnú go luath.
+## Sábháil cód a scríobh IS
+Faoi fhreagra an IS, tapáil “Sábháil sa tionscadal”. Tabhair ainm le deireadh air, mar answer.md nó main.dart. Coinnítear an freagra iomlán sa tionscadal díreach mar a scríobhadh é. Ansin cuir tic leis i do chéad teachtaireacht eile, agus is féidir le IS eile é a sheiceáil. Ní oibríonn sé seo ach i gcomhrá a bhaineann le tionscadal.
+## Cuir dhá leagan i gcomparáid
+Tá méarlorg, SHA-256, ag gach ZIP agus gach freagra sábháilte: sraith litreacha agus uimhreacha. Ciallaíonn an méarlorg céanna nár athraíodh aon rud. Ní thagann leagan nua in áit seanleagain riamh. Chun na hathruithe a fheiceáil, oscail an tionscadal agus tapáil “Féach cad a d’athraigh”. Tá línte le + nua. Tá línte le − imithe. Is é ↵ an briseadh líne ag deireadh an chomhaid. Is deireadh líne Windows é \r. Ní chuirtear ceist ar aon IS, mar sin ní chosnaíonn sé aon rud. Cuir tic leis an seanchuid agus leis an gcuid nua in aon teachtaireacht amháin agus fiafraigh de IS cad a d’athraigh.
+## An costas a bhaineann le comhaid chomhroinnte
+Tá sé saor in aisce comhaid a thabhairt isteach, a shábháil agus a roghnú. Nuair a sheolann tú iad, léann gach IS a fhreagraíonn iad le d’eochair féin, agus d’fhéadfadh a chomhlacht táille a ghearradh ort. Cosnaíonn níos mó comhad agus níos mó IS níos mó, mar sin ná cuir tic ach leis an méid atá uait. Ní shocraíonn CollabRater teorainn chaiteachais. Féach ar do chuntas leis an gcomhlacht IS, agus socraigh teorainn ansin más féidir.
+## Coinnigh comhaid rúnda slán
+Fágann an aip amach comhaid a mbíonn rúin iontu go minic, mar .env agus comhaid eochrach, agus comhaid ina bhfaigheann sí eochracha áirithe. Ní féidir léi gach rún a aimsiú. Sula seolann tú comhad, seiceáil é le haghaidh pasfhocal, ainmneacha agus seoltaí. Fanann na comhaid faoi ghlas ar an ngléas seo go dtí go seolann tú chuig IS iad.
+## Ceadaíonn tusa gach athrú
+Ní féidir le IS ar bith do chomhaid a athrú. Níl i bhfreagra ach moladh. Léigh é, lig do IS eile é a sheiceáil, agus déan cinneadh. Má tá sé uait, sábháil é mar leagan nua. Fanann an seancheann. Chun é a úsáid i do thionscadal féin, tapáil Cóipeáil agus cuir ansin é.
+## Fiafraigh de IS conas a oibríonn sé seo
+Fiafraigh d’aon IS ag an mbord i d’fhocail féin, mar shampla: “Conas a thugaim comhad ZIP isteach?” Tugann CollabRater an chabhair seo don IS le do cheist, agus míníonn sé céim ar chéim é. Is féidir leat Éist a thapáil ar aon ábhar anseo freisin, agus léann CollabRater os ard é gan IS.
+## Orduithe gutha tionscadail
+Tapáil an cnaipe móide, ansin “Orduithe gutha tionscadail”. Roghnaigh ordú ón liosta. Abair nó clóscríobh é agus seiceáil an téacs sula leanann tú ar aghaidh. Ní sheoltar comhaid ná ní scriostar leagan gan deimhniú. Úsáidtear aitheantas áitiúil suiteáilte amháin; is féidir deachtú an ghléis a úsáid faoi rialacha príobháideachais an ghléis. Osclaíonn “Roghnaigh” agus “Athbhreithnigh” liosta na gcomhad. Nuair a bhaineann tú leagan, roghnaíonn tú ar dtús é.
+Oscail tionscadail · Oscail an tionscadal reatha · Iompórtáil ZIP · Roghnaigh comhaid tionscadail · Athbhreithnigh comhaid tionscadail · Seol comhaid tionscadail · Sábháil an freagra deireanach · Bain leagan tionscadail · Cabhair tionscadail.
+
 # Pleananna agus teorainneacha
 ## Cad a thugann an plean saor in aisce duit
 Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad.
@@ -419,6 +495,13 @@ Tugann an bosca faoin mbosca teachtaireachta rabhadh duit nuair atá cúig theac
 Áirítear am fad is atá tú ag comhrá, uair amháin do chách. Uair an chloig le tríocha bota, is uair an chloig amháin fós í. Cuirtear ar sos é nuair nach dtarlaíonn aon rud ar feadh 10 nóiméad. Is féidir leat seanchomhráite agus seanphleananna a léamh i gcónaí, fiú nuair atá na huaireanta caite.
 ## Cad a thugann an plean íoctha duit
 Níl teorainn ama ar an bplean íoctha, agus níl uasmhéid 20 teachtaireacht sa lá air. Oscail Socruithe, ansin Pleananna, chun an praghas a fheiceáil. Taispeánann an siopa an t-iomlán cruinn sula n-íocann tú. Clúdaíonn an praghas seirbhís CollabRater, ní na samhlacha IS. Socraíonn na comhlachtaí IS a dteorainneacha agus a dtáillí féin i gcónaí.
+## Athnuachan gach mí
+Athnuaitear an plean íoctha leis féin gach mí, tríd an siopa inar íoc tú. Chun an dáta a fheiceáil, oscail Socruithe, ansin Pleananna. Deir sé ansin cathain a athnuaitear an plean, nó cathain a chríochnaíonn sé má chealaigh tú é.
+Mura n-éiríonn le híocaíocht, insíonn CollabRater duit é. Oscail Pleananna agus tapáil “Cealaigh, athraigh cárta nó féach ar admhálacha”. Osclaítear leathanach an tsiopa féin, agus is féidir leat an cárta a athrú nó cealú ansin. Ní fheiceann CollabRater uimhir do chárta riamh. Tar éis duit an cárta a athrú, seans go dtógfaidh sé tamall sula dtriailfidh an siopa arís.
+Athraítear plean san áit ar ceannaíodh é. Mura bhfuil an cnaipe ann, oscail CollabRater ar ghléas a bhfuil an siopa sin air. Má d’íoc tú ar ár suíomh gréasáin, sínigh isteach ansin.
+Chun a fheiceáil cad a d’íoc tú, tapáil “Stair íocaíochtaí” ansin. Taispeánann an liosta gach íocaíocht lena dáta agus a siopa, agus an méid nuair a insíonn an siopa dúinn é. Bíonn íocaíocht nár éirigh léi ann freisin. Tá cáin, aisíocaíochtaí agus admhálacha ar leathanach an tsiopa féin.
+Má íocann tú trí shiopa aipeanna, is é an siopa a ghearrann an táille ort, ní CollabRater. Is é an siopa a láimhseálann díospóidí billeála, agus níl aon smacht ag CollabRater orthu. Déan teagmháil leis an siopa, le do thoil.
+Ní féidir ach íocaíocht amháin a bheith oscailte ag an am ar do ghléasanna go léir, ionas nach n-íocfaidh tú faoi dhó. Má tá ceann oscailte cheana, críochnaigh ansin í nó fan uair an chloig.
 ## Cealaigh
 Cealaigh sa siopa ina n-íocann tú. Is leat an plean íoctha go deireadh na míosa. Ní stopann scriosadh do chuntais CollabRater íocaíochtaí an tsiopa, mar sin cealaigh ansin ar dtús.
 

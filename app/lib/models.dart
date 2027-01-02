@@ -59,13 +59,13 @@ class FilesLost implements Exception {
 typedef FilePlace = ({List<Attachment> at, Attachment file});
 
 class Attachment {
-  Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, String? id})
+  Attachment({required this.name, required this.mime, required Uint8List bytes, this.text, this.made = false, this.projectSource = false, String? id})
       : id = id ?? newId(),
         _here = bytes;
   factory Attachment.fromJson(Json j) {
     final raw = j['bytes'];
     final bytes = raw is FileBytes ? raw.file.bytes : base64Decode(raw as String? ?? '');
-    final file = Attachment(id: j['id'], name: j['name'], mime: j['mime'], bytes: bytes, text: j['text'], made: j['made'] ?? false);
+    final file = Attachment(id: j['id'], name: j['name'], mime: j['mime'], bytes: bytes, text: j['text'], made: j['made'] ?? false, projectSource: j['projectSource'] == true);
     final size = j['size'] as int? ?? 0;
     if (bytes.isEmpty && file.text == null && size > 0) {
       file
@@ -86,6 +86,9 @@ class Attachment {
 
   /// True for a picture an AI made.
   final bool made;
+
+  /// Versioned source imported into a project; never automatically resent.
+  final bool projectSource;
 
   // Photos, videos and files are kept on the device, each in a file of its own. They are in the memory only while somebody needs them.
   Uint8List? _here;
@@ -195,6 +198,7 @@ class Attachment {
   Json toJson() => {
         'id': id,
         if (made) 'made': true,
+        if (projectSource) 'projectSource': true,
         'name': name,
         'mime': mime,
         'bytes': text == null && size > 0 ? FileBytes(this) : '',
@@ -435,7 +439,9 @@ class Chat {
         },
         quick: _list(j['quick'], Job.fromJson),
         team: j['team'] == null ? null : TeamRun.fromJson((j['team'] as Map).cast()),
-      )..section = j['section'] ?? '';
+      )
+        ..section = j['section'] ?? ''
+        ..byApp = (j['byApp'] as List?)?.cast<String>();
   final String id;
   String title;
   /// In the order they sit: the one across from the user first. No one leads.
@@ -465,6 +471,9 @@ class Chat {
 
   /// The user's own heading in the menu that it stands under, or nothing.
   String section = '';
+
+  /// Which AIs the app itself put at this table when it was new. Kept with the chat, so the app still knows it after a restart.
+  List<String>? byApp;
   Json toJson() => {
         'id': id,
         'title': title,
@@ -476,6 +485,7 @@ class Chat {
         'crisis': crisis,
         'pinned': pinned,
         if (section.isNotEmpty) 'section': section,
+        if (byApp != null) 'byApp': byApp,
         'project': project,
         'privates': {for (final e in privates.entries) e.key: [for (final m in e.value) m.toJson()]},
         'quick': [for (final q in quick) q.toJson()],
@@ -612,6 +622,7 @@ class Project {
 class Settings {
   Settings();
   factory Settings.fromJson(Json j) => Settings()
+    ..autoSeats = j['autoSeats'] is int ? (j['autoSeats'] as int).clamp(0, 0x7fffffff).toInt() : 1
     ..rounds = j['rounds'] ?? 0
     ..length = j['length'] ?? 'medium'
     ..style = j['style'] ?? ''
@@ -656,6 +667,7 @@ class Settings {
     ..autoFingerprint = j['autoFingerprint'] as String? ?? ''
     ..place = j['place'] ?? ''
     ..ownAis = [for (final a in (j['ownAis'] as List?) ?? const []) (a as Map).cast<String, String>()];
+  int autoSeats = 1;
   int rounds = 0;
   String length = 'medium';
 
@@ -731,6 +743,7 @@ class Settings {
   /// The font new documents are written in. Empty means the app's own.
   String editorFont = '';
   Json toJson() => {
+        'autoSeats': autoSeats,
         'rounds': rounds,
         'length': length,
         'style': style,

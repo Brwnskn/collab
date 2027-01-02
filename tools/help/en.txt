@@ -48,12 +48,36 @@ There is no password to remember. On busy days new people may wait their turn, a
 ## Sign in on another device
 Install CollabRater there, choose I already have an account, and enter the same email. Your plan comes with you. Your chats and documents do not, because they stay on the device where you made them. To move them, use Back up on the old device and Restore on the new one.
 ! Two devices: A laptop and a phone. A small file with a padlock travels from one to the other, labeled "Backup".
+## See where you are signed in
+Tap the small figure at the top of the menu to open Your account. Under Signed-in devices you see every device that uses your account.
+Sign out signs out this device. Sign out everywhere signs out all of them.
 ## Your first chat
 1. Tap Choose your AIs, tap an AI and load its key. It then sits at your table.
 2. Type what you want in the message box.
 3. Tap Send.
 No AI leads at the table. Each one answers, and you decide.
 ! The main screen: The full CollabRater screen with labels on the menu, the Round Table, the Shared plan button, the message box, the plus button, the microphone and the Send button. This is the most useful picture in the whole help menu.
+
+# Learn the table
+## Let CollabRater teach you
+CollabRater can explain the table to you out loud, step by step. It needs no AI and no key for this.
+1. Open the menu, tap More, then Help.
+2. Tap Teach me the table. Each step is read aloud, and the words are on the screen.
+3. Tap Continue, Back or Hear it again. Stop voices makes it quiet.
+Every topic in this Help has Listen. Tap it, and CollabRater explains that function to you out loud.
+At the end, tap Ask about CollabRater and type your question. One AI at your table then explains it from this Help. You can also simply ask at any time, in writing or by voice. If an AI says something different from this Help, go by the Help.
+## You are the host
+This is your table. You are the host, and you decide which AIs sit here and what each one does. No AI is in charge.
+## Bring an AI to the table
+Open the menu and tap Choose your AIs. Then tap an AI. If it has no key yet, CollabRater shows you how to get one. Some companies give you a key for free. With its key, the AI takes a seat.
+## Ask your question
+Type in the message box and tap Send. Every AI at the table answers. To ask only one, tap its box first. To speak instead of typing, tap Talk.
+## Compare the answers
+Each AI has its own color, so you always see who is speaking. Look at the sources under an answer. When you like one, tap Accept this answer. With Combine into one answer you make one answer out of all of them.
+## Swap an AI, or talk with one alone
+Open the menu and tap the AI’s name. Replace gives its seat to another AI, which gets the conversation so far. Private lets you talk with this AI alone.
+## Find your work and get help
+In the menu you find Finished work, and Library with your pictures and files. Your chats stay on this device. If you don’t know how something works, ask an AI at your table, or open Help under More.
 
 # The Round Table
 ## Understand the Round Table
@@ -74,7 +98,7 @@ The small faces at the top have the same colors. They are drawn, not real people
 To change an AI's color, open the menu, tap the AI's name under the Round Table, tap Color and choose one of 160. To see every chatbot's color, open the menu, tap More, then Chatbot colors. Messages it has already written keep the color they had.
 When two AIs at the table look alike, the app makes one lighter and one darker. With three or more, it asks you to pick another color for one of them. When you leave the chat, each AI goes back to its own color.
 ## Add or remove an AI
-To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. One AI always stays. Wait until the AIs have finished answering first. On an Android phone or tablet there are four places for AIs, so you don’t wait too long for the answers. On a computer or a Chromebook, the app looks at the memory and the processor and chooses the number itself, about eight on an ordinary laptop. With 3 GB of memory there are three places. With less, CollabRater doesn’t run. It also needs a processor with at least 2 cores. That goes for every plan, the free one too. If a chat from a bigger device has more AIs than fit here, the last ones leave the table. What they said stays in the chat. Tap the arrow beside an AI’s name to open its company’s website, where you get its key.
+To add one, tap Choose your AIs under the Round Table and tick it. An AI without a key needs its key first. To remove one, tap the X in its box. Settings — Automatic AI seats in new chats: Default: one AI with a free-key option. Choose zero up to your device’s maximum. Paid-only AIs are never added automatically; your key provider may charge according to your plan. Wait until the AIs have finished answering first. On an Android phone or tablet there are four places for AIs, so you don’t wait too long for the answers. On a computer or a Chromebook, the app looks at the memory and the processor and chooses the number itself, about eight on an ordinary laptop. With 3 GB of memory there are three places. With less, CollabRater doesn’t run. It also needs a processor with at least 2 cores. That goes for every plan, the free one too. If a chat from a bigger device has more AIs than fit here, the last ones leave the table. What they said stays in the chat. Tap the arrow beside an AI’s name to open its company’s website, where you get its key.
 ## The four buttons under an AI's name
 Open the menu and tap an AI's name under the Round Table. Four buttons drop down. You also see them when you open an AI's box.
 Instructions: tell the AI what its job is in this chat.
@@ -119,6 +143,11 @@ Not all apps work the same. Some keep working in the background, and some stop a
 You can check it in your phone’s settings, under Apps, then CollabRater. Battery use must not be restricted, and notifications must be allowed. The phone has to be on and have internet. If you locked your keys with a password, the work waits until you open the app.
 If the AI you chose is not ready, for example because its key is gone, the work is not done and the app says so. No other AI takes its place.
 ## Personal finances
+Write down what comes in and what goes out, and see what is left this month.
+1. Open the menu, tap More, then Personal finances.
+2. Choose Money out or Money in.
+3. Type the amount and what it was for, then tap Add.
+At the top you see Left this month. Tap the X beside an entry to delete it.
 Only you see this. It stays on this device and no AI reads it.
 ## Add any AI
 Is an AI missing? If its company has an address for apps that works like OpenAI’s, you can add it here. The company’s website shows the address and gives you the key.
@@ -131,6 +160,9 @@ Open the menu, tap the AI's name under the Round Table, then Instructions. Write
 ## Let the AIs talk it over
 AI-to-AI follow-up rounds decide how long the AIs discuss before you get the answer. With 0, each AI answers once. With 1, 2 or 3, they go back and forth first. More rounds take longer, use more messages, and cost more on your own key.
 ! Follow-up rounds: A simple loop of three arrows between three AIs, with a counter going 1, 2, 3, and one final answer coming out.
+## CollabRater Tutor
+Free on-device AI tutor for CollabRater Help. No API key or AI usage charge. Optional model download: about 491 MB; your internet provider may charge for data. Requires a compatible device. For general AI work, choose another AI yourself.
+You find it under “Choose your AIs”. It looks for the Help topic that fits your question and shows it word for word. Everything else you ask goes to your other AIs. You can remove it there again to free the space.
 
 # Your own keys
 ## What a key is
@@ -170,12 +202,17 @@ Google AI Pro includes $10 a month in Gemini credits, and Ultra includes $40 or 
 4. In CollabRater, open Settings, then Add key. Paste the key under Gemini and tap Test and save.
 When the credits run out, Google uses your deposit next.
 ## Spend less on your own key
-Use the free AIs for small jobs and keep a paid AI for the hard part, such as leading the group. Short chats cost less than long ones, because earlier messages are sent again each time.
+Use the free AIs for small jobs and keep a paid AI for the hard part, such as checking the others’ work. Short chats cost less than long ones, because earlier messages are sent again each time.
 ## Who is responsible for your keys
 You are. CollabRater doesn’t give out keys and isn’t responsible for them, for how they are used or for what they cost. Follow the rules of the company that gave you the key, and never share it.
 ! Adding a key: Four small pictures. The company’s website, a key being copied, the key pasted into CollabRater, and a green check mark.
 ## Keep your keys safe
 Your keys stay locked on this device and never go to CollabRater. For extra protection, tap Lock my keys with a password. You then enter it once each time you open the app. A lost password cannot be recovered, but you can add your keys again. Never share a key with anyone.
+## Remove a key
+Open Settings, then Add key. Find the AI and tap Remove this key. It leaves the table, and what it wrote stays. The key itself still works until you delete it on the company’s website.
+If you no longer want a password on your keys, tap Stop locking my keys on the same page.
+## Why the app asks where you live
+Some companies give free keys only in some parts of the world. Your answer decides which AIs show as free. The app never asks for your address.
 ## Watch what you spend
 CollabRater does not track what the AI companies charge you, because their prices can change at any time. Look at your bill on each company's website. Most of them let you set a spending limit there. Do that before you use a paid key.
 
@@ -359,6 +396,11 @@ Up to 8 people see and hear each other. Picture and sound are locked on the way.
 3. Tap Copy and send the invitation to the others.
 4. The others paste it in the same place and tap Join the call.
 5. If you close the window, the call ends.
+## The buttons in a video call
+Microphone: turns your sound off or on.
+Camera: turns your picture off or on.
+Other camera: switches between the front and the back camera on a phone or tablet.
+Hang up: ends the call for you.
 ## Video calls: how they work
 These buttons open Google Meet, Microsoft Teams or Zoom. You use your own account there, and that company runs the call under its own terms and prices.
 1. Open the menu and tap Attachments.
@@ -411,6 +453,11 @@ Enter your email address and an app password, not your normal password. Gmail, Y
 Is Microsoft not opening your inbox? On outlook.com, open Settings, Mail, Forwarding and IMAP, and turn IMAP on. Then try again.
 Tap a file in an email to open it. From there you can add it to your message or save it. A kind of file the app cannot show is saved on your device.
 Your device talks straight to your email company, and B² sees none of it. The password stays locked on this device and is not in a backup. The AIs see an email only when you add it to a message. Reading here changes nothing in your mailbox. With Microsoft, you sign in on Microsoft’s own page, and CollabRater never sees your password.
+## Reply, find older emails and disconnect
+Reply: opens a new email to the sender. You finish it and send it in your own email app.
+Show older emails: shows more of your inbox.
+Check again: looks for new emails.
+Disconnect this email: removes your email account and its password from CollabRater. Your emails stay with your email company.
 
 # Working with code
 ## Ask for code
@@ -426,6 +473,35 @@ Open Projects and tap New project. A project holds the chats, documents and file
 ## Move or delete
 To move a chat, tap the three dots beside it, then Move to a project. Deleting a project removes its files, but its chats and documents stay.
 
+# Shared project files
+## Bring in a ZIP file
+1. Open Projects and choose your project.
+2. Tap “Bring in a ZIP file” and pick the ZIP file.
+3. Look at how many files were found and how large they are. Tap “Save” to save them.
+The ZIP is read on your device. No AI gets it, and nothing in it is started. Only text and code come in. Pictures and other files are left out. If the ZIP is too large or cannot be read, nothing is saved. To remove a version, tap the X beside it in the project.
+## Share files with your AIs
+1. In Projects, open your project and tap “New chat”.
+2. Tap the plus button, then “Files”, then “Choose project files”.
+3. Tick the files. The numbers at the top show how much room is used.
+4. Tap “Add to my message”, write your question and send it.
+Every AI that answers gets the files you ticked, and no others. A long file comes in parts, so tick the parts you need. The files go with this one message. For the next question, tick them again. How much fits depends on the AIs at the table. Some free ones take much less.
+If you tick more than fits, CollabRater sends it in several messages by itself, one after another, and then asks for one answer to everything. It shows you the number of messages first. Tap Stop to end it early.
+## Save code that an AI wrote
+Under the AI’s answer, tap “Save to project”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
+## Compare two versions
+Each ZIP and each saved answer has a fingerprint, called SHA-256: a row of letters and numbers. The same fingerprint means that nothing was changed. A new version never replaces an old one. To see the changes, open the project and tap “See what changed”. Lines with + are new. Lines with − are gone. ↵ is the line break at the end of the file. \r is a Windows line ending. No AI is asked, so it costs nothing. Tick the old and the new part in one message and ask an AI what changed.
+## What shared files cost
+Bringing in, saving and picking files is free. When you send them, each AI that answers reads them with your own pass key, and its company may charge you. More files and more AIs cost more, so tick only what you need. CollabRater does not set a spending limit. Look at your account with the AI company, and set a limit there if it offers one.
+## Keep secret files safe
+The app leaves out files that often hold secrets, such as .env and key files, and files in which it finds certain keys. It cannot find every secret. Before you send a file, check it for passwords, names and addresses. The files stay locked on this device until you send them to an AI.
+## You approve every change
+No AI can change your files. An answer is only a suggestion. Read it, let another AI check it, and decide. If you want it, save it as a new version. The old one stays. To use it in your real project, tap Copy and put it there yourself.
+## Ask an AI how this works
+Ask any AI at the table in your own words, for example: “How do I bring in a ZIP file?” CollabRater gives the AI this Help with your question, and the AI explains it step by step. You can also tap Listen on any topic here, and CollabRater reads it aloud without an AI.
+## Workspace voice commands
+Open Workspace voice commands from the plus menu. Speak one listed phrase using the microphone, or enter it using your keyboard's dictation. Check the recognized text and tap the action button. Choose or review opens the picker; nothing is sent until you confirm Send. Remove asks you to select a version and confirm. The built-in microphone uses only an installed local ear; if unavailable, type or use your device dictation. Device dictation may have its own privacy rules. The Listen button reads this Help aloud.
+Open projects · Open current project · Import ZIP · Choose project files · Review project files · Send project files · Save last AI answer · Remove project version · Workspace Help.
+
 # Plans and limits
 ## What the free plan gives you
 You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them.
@@ -436,6 +512,13 @@ Time counts while you chat, once for everything. An hour with thirty bots is sti
 ## What the paid plan gives you
 The paid plan has no time limit and no 20-message daily cap. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock and a message bubble in each. The paid column shows them with "no limit" and "no daily cap".
+## Renewing every month
+The paid plan renews by itself every month, through the store you paid with. To see the date, open Settings, then Plans. It says when the plan renews, or when it ends if you canceled.
+If a payment does not go through, CollabRater tells you. Open Plans and tap “Cancel, change card or see receipts”. The store’s own page opens, and there you can change your card or cancel. CollabRater never sees your card number. After you change the card, it can take a while until the store tries again.
+A plan is changed where it was bought. If the button is not there, open CollabRater on a device with that store. If you paid on our website, sign in there.
+To see what you have paid, tap “Billing history” there. It lists each payment with its date and store, and the amount when the store tells us. A payment that failed is listed too. Tax, refunds and receipts are on the store’s own page.
+If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.
+Only one payment can be open at a time, on all your devices together, so that you do not pay twice. If one is open already, finish it there or wait an hour.
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
 

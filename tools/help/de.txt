@@ -45,11 +45,35 @@ CollabRater läuft auf Windows und ab Android 9.
 Du musst dir kein Passwort merken. An vollen Tagen müssen neue Leute vielleicht warten. Wir schreiben dir eine E-Mail, wenn du an der Reihe bist.
 ## Auf einem anderen Gerät anmelden
 Installiere CollabRater dort, wähle „Ich habe schon ein Konto“ und gib dieselbe E-Mail-Adresse ein. Dein Tarif gilt auch dort. Deine Chats und Dokumente kommen nicht mit, denn sie bleiben auf dem Gerät, auf dem du sie erstellt hast. Um sie mitzunehmen, nutze „Sichern“ auf dem alten Gerät und „Wiederherstellen“ auf dem neuen.
+## Sehen, wo du angemeldet bist
+Tippe oben im Menü auf die kleine Figur, um Dein Konto zu öffnen. Unter Angemeldete Geräte siehst du jedes Gerät, das dein Konto benutzt.
+Abmelden meldet dieses Gerät ab. Überall abmelden meldet alle ab.
 ## Dein erster Chat
 1. Tippe auf „Wähle deine KIs“, dann auf eine KI, und lade ihren Schlüssel. Danach sitzt sie an deinem Tisch.
 2. Schreib ins Nachrichtenfeld, was du möchtest.
 3. Tippe auf „Senden“.
 Keine KI leitet den Tisch. Jede antwortet, und du entscheidest.
+
+# Den Tisch kennenlernen
+## Lass es dir von CollabRater erklären
+CollabRater kann dir den Tisch laut erklären, Schritt für Schritt. Dafür braucht es keine KI und keinen Schlüssel.
+1. Öffne das Menü, tippe auf Mehr und dann auf Hilfe.
+2. Tippe auf Erklär mir den Tisch. Jeder Schritt wird vorgelesen, und die Worte stehen auf dem Bildschirm.
+3. Tippe auf Weiter, Zurück oder Noch einmal hören. Mit Stimmen stoppen wird es still.
+Jedes Thema in dieser Hilfe hat Anhören. Tippe darauf, und CollabRater erklärt dir diese Funktion laut.
+Am Ende tippst du auf Frag zu CollabRater und schreibst deine Frage. Dann erklärt es dir eine KI an deinem Tisch aus dieser Hilfe. Du kannst auch jederzeit einfach fragen, schriftlich oder mit der Stimme. Sagt eine KI etwas anderes als diese Hilfe, dann gilt die Hilfe.
+## Du bist der Gastgeber
+Das ist dein Tisch. Du bist der Gastgeber und entscheidest, welche KIs hier sitzen und was jede tut. Keine KI hat das Sagen.
+## Eine KI an den Tisch holen
+Öffne das Menü und tippe auf Wähle deine KIs. Tippe dann auf eine KI. Hat sie noch keinen Schlüssel, zeigt dir CollabRater, wie du einen bekommst. Manche Unternehmen geben dir einen kostenlos. Mit ihrem Schlüssel nimmt die KI Platz.
+## Deine Frage stellen
+Schreib in das Nachrichtenfeld und tippe auf Senden. Jede KI am Tisch antwortet. Willst du nur eine fragen, tippe zuerst auf ihr Feld. Willst du sprechen statt tippen, tippe auf Sprechen.
+## Die Antworten vergleichen
+Jede KI hat ihre eigene Farbe, so siehst du immer, wer spricht. Schau dir die Quellen unter einer Antwort an. Gefällt dir eine, tippe auf Diese Antwort annehmen. Mit Zu einer Antwort zusammenfassen machst du aus allen eine einzige Antwort.
+## Eine KI austauschen oder allein mit ihr reden
+Öffne das Menü und tippe auf den Namen der KI. Austauschen gibt ihren Platz einer anderen KI, die das bisherige Gespräch bekommt. Mit Privat redest du allein mit dieser KI.
+## Deine Arbeit finden und Hilfe bekommen
+Im Menü findest du Fertige Arbeit und Bibliothek mit deinen Bildern und Dateien. Deine Chats bleiben auf diesem Gerät. Weißt du nicht, wie etwas geht, frag eine KI an deinem Tisch oder öffne Hilfe unter Mehr.
 
 # Der Runde Tisch
 ## Den Runden Tisch verstehen
@@ -70,7 +94,7 @@ Die kleinen Gesichter oben haben dieselben Farben. Sie sind gezeichnet und zeige
 Um die Farbe einer KI zu ändern, öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI, dann auf „Farbe“, und wähle eine von 160. Die Farben aller Chatbots siehst du im Menü unter „Mehr“ und dann „Chatbot-Farben“. Nachrichten, die schon geschrieben sind, behalten ihre Farbe.
 Wenn zwei KIs am Tisch ähnlich aussehen, macht die App eine heller und eine dunkler. Bei drei oder mehr bittet sie dich, für eine davon eine andere Farbe zu wählen. Wenn du den Chat verlässt, bekommt jede KI ihre eigene Farbe zurück.
 ## Eine KI hinzufügen oder entfernen
-Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Eine KI bleibt immer. Warte vorher, bis die KIs fertig geantwortet haben. Auf einem Android-Handy oder -Tablet gibt es vier Plätze für KIs, damit du nicht zu lange auf die Antworten wartest. Am Computer oder Chromebook schaut die App auf den Arbeitsspeicher und den Prozessor und wählt die Zahl selbst, auf einem normalen Laptop etwa acht. Mit 3 GB Arbeitsspeicher gibt es drei Plätze. Mit weniger läuft CollabRater nicht. Außerdem braucht es einen Prozessor mit mindestens 2 Kernen. Das gilt für jeden Tarif, auch den kostenlosen. Wenn in einem Chat von einem größeren Gerät mehr KIs sitzen, als hier Platz haben, verlassen die letzten den Tisch. Was sie gesagt haben, bleibt im Chat. Tippe auf den Pfeil neben dem Namen einer KI, um die Website ihres Unternehmens zu öffnen. Dort bekommst du ihren Schlüssel.
+Zum Hinzufügen tippe unter dem Runden Tisch auf „Wähle deine KIs“ und setze einen Haken. Eine KI ohne Schlüssel braucht zuerst ihren Schlüssel. Zum Entfernen tippe auf das X in ihrem Feld. Einstellungen — KIs in einem neuen Chat: Standardmäßig eine KI mit kostenlosem Schlüsselangebot. Wähle null bis zum Gerätemaximum. Kostenpflichtige KIs werden nicht automatisch hinzugefügt; dein Anbieter kann je nach Tarif Gebühren berechnen. Warte vorher, bis die KIs fertig geantwortet haben. Auf einem Android-Handy oder -Tablet gibt es vier Plätze für KIs, damit du nicht zu lange auf die Antworten wartest. Am Computer oder Chromebook schaut die App auf den Arbeitsspeicher und den Prozessor und wählt die Zahl selbst, auf einem normalen Laptop etwa acht. Mit 3 GB Arbeitsspeicher gibt es drei Plätze. Mit weniger läuft CollabRater nicht. Außerdem braucht es einen Prozessor mit mindestens 2 Kernen. Das gilt für jeden Tarif, auch den kostenlosen. Wenn in einem Chat von einem größeren Gerät mehr KIs sitzen, als hier Platz haben, verlassen die letzten den Tisch. Was sie gesagt haben, bleibt im Chat. Tippe auf den Pfeil neben dem Namen einer KI, um die Website ihres Unternehmens zu öffnen. Dort bekommst du ihren Schlüssel.
 ## Die vier Tasten unter dem Namen einer KI
 Öffne das Menü und tippe unter dem Runden Tisch auf den Namen einer KI. Vier Tasten klappen auf. Du siehst sie auch, wenn du das Feld einer KI öffnest.
 Anweisungen: Sag der KI, was ihre Aufgabe in diesem Chat ist.
@@ -114,6 +138,11 @@ Nicht alle Apps arbeiten gleich. Manche laufen im Hintergrund weiter, andere hö
 Du kannst es in den Einstellungen deines Handys prüfen, unter Apps und dann CollabRater. Der Akkuverbrauch darf nicht eingeschränkt sein, und Mitteilungen müssen erlaubt sein. Das Handy muss an sein und Internet haben. Hast du deine Schlüssel mit einem Passwort gesperrt, wartet die Arbeit, bis du die App öffnest.
 Ist die gewählte KI nicht bereit, zum Beispiel weil ihr Schlüssel fehlt, wird die Arbeit nicht gemacht, und die App sagt es. Keine andere KI springt ein.
 ## Persönliche Finanzen
+Schreib auf, was hereinkommt und was hinausgeht, und sieh, was in diesem Monat übrig ist.
+1. Öffne das Menü, tippe auf Mehr und dann auf Persönliche Finanzen.
+2. Wähle Ausgabe oder Einnahme.
+3. Gib den Betrag ein und wofür er war, dann tippe auf Hinzufügen.
+Oben siehst du Übrig in diesem Monat. Tippe auf das X neben einem Eintrag, um ihn zu löschen.
 Nur du siehst das. Es bleibt auf diesem Gerät, und keine KI liest es.
 ## Beliebige KI hinzufügen
 Fehlt eine KI? Wenn ihr Unternehmen eine Adresse für Apps hat, die wie die von OpenAI funktioniert, kannst du sie hier hinzufügen. Die Adresse und den Schlüssel bekommst du auf der Website des Unternehmens.
@@ -125,6 +154,9 @@ Unter einer Antwort kannst du bei dieser KI nachfragen oder auf „Diese Antwort
 Öffne das Menü, tippe unter dem Runden Tisch auf den Namen der KI und dann auf „Anweisungen“. Schreib dort eine kurze Aufgabe hin, zum Beispiel „prüfe die Zahlen“ oder „schreib für Anfänger“. Das ist freiwillig, und du kannst es jederzeit ändern.
 ## Die KIs sich absprechen lassen
 „Weitere Runden zwischen den KIs“ legt fest, wie lange sich die KIs besprechen, bevor du die Antwort bekommst. Bei 0 antwortet jede KI einmal. Bei 1, 2 oder 3 tauschen sie sich vorher aus. Mehr Runden dauern länger, verbrauchen mehr Nachrichten und kosten mit deinem eigenen Schlüssel mehr.
+## CollabRater Tutor
+Kostenloser KI-Helfer auf deinem Gerät für die CollabRater-Hilfe. Kein API-Schlüssel und keine KI-Nutzungsgebühren. Optionaler Modelldownload: etwa 491 MB; dein Internetanbieter kann Datengebühren berechnen. Ein kompatibles Gerät ist nötig. Wähle für allgemeine KI-Aufgaben selbst eine andere KI.
+Du findest ihn unter „Wähle deine KIs“. Er sucht das Hilfethema, das zu deiner Frage passt, und zeigt es Wort für Wort. Alles andere, was du fragst, geht an deine anderen KIs. Dort kannst du ihn auch wieder entfernen, damit der Platz frei wird.
 
 # Deine eigenen Schlüssel
 ## Was ein Schlüssel ist
@@ -164,11 +196,16 @@ Google AI Pro enthält 10 $ Gemini-Guthaben im Monat, Ultra 40 $ oder 100 $. Es 
 4. Öffne in CollabRater die Einstellungen und dann „Schlüssel hinzufügen“. Füge den Schlüssel unter Gemini ein und tippe auf „Testen und speichern“.
 Ist das Guthaben verbraucht, nimmt Google als Nächstes deine Einzahlung.
 ## Mit deinem Schlüssel weniger ausgeben
-Nutze die kostenlosen KIs für kleine Aufgaben und behalte eine bezahlte für den schwierigen Teil, zum Beispiel die Leitung der Gruppe. Kurze Chats kosten weniger als lange, weil frühere Nachrichten jedes Mal mitgeschickt werden.
+Nutze die kostenlosen KIs für kleine Aufgaben und behalte eine bezahlte für den schwierigen Teil, zum Beispiel das Prüfen der anderen. Kurze Chats kosten weniger als lange, weil frühere Nachrichten jedes Mal mitgeschickt werden.
 ## Wer für deine Schlüssel verantwortlich ist
 Du selbst. CollabRater gibt keine Schlüssel aus und ist nicht dafür verantwortlich, wie sie genutzt werden oder was sie kosten. Halte dich an die Regeln des Unternehmens, von dem du den Schlüssel hast, und gib ihn nie weiter.
 ## Deine Schlüssel schützen
 Deine Schlüssel bleiben verschlüsselt auf diesem Gerät und gehen nie an CollabRater. Für mehr Schutz tippe auf „Meine Schlüssel mit Passwort sperren“. Dann gibst du es bei jedem Öffnen der App einmal ein. Ein verlorenes Passwort lässt sich nicht wiederherstellen, aber du kannst deine Schlüssel neu hinzufügen. Gib einen Schlüssel niemandem.
+## Einen Schlüssel entfernen
+Öffne Einstellungen, dann Schlüssel hinzufügen. Such die KI und tippe auf Diesen Schlüssel entfernen. Sie verlässt den Tisch, und was sie geschrieben hat, bleibt. Der Schlüssel selbst funktioniert weiter, bis du ihn auf der Website des Unternehmens löschst.
+Willst du kein Passwort mehr für deine Schlüssel, tippe auf derselben Seite auf Schlüssel nicht mehr sperren.
+## Warum die App fragt, wo du wohnst
+Manche Unternehmen geben kostenlose Schlüssel nur in manchen Teilen der Welt. Deine Antwort entscheidet, welche KIs als kostenlos erscheinen. Nach deiner Adresse fragt die App nie.
 ## Deine Ausgaben im Blick behalten
 CollabRater erfasst nicht, was die KI-Unternehmen dir berechnen, weil sich ihre Preise jederzeit ändern können. Sieh dir deine Rechnung auf der Website des Unternehmens an. Bei den meisten kannst du dort ein Ausgabenlimit festlegen. Mach das, bevor du einen bezahlten Schlüssel nutzt.
 
@@ -344,6 +381,11 @@ Bis zu 8 Personen sehen und hören einander. Bild und Ton sind unterwegs verschl
 3. Tippe auf „Kopieren“ und schick die Einladung den anderen.
 4. Die anderen fügen sie an derselben Stelle ein und tippen auf „Am Anruf teilnehmen“.
 5. Wenn du das Fenster schließt, endet der Anruf.
+## Die Tasten in einem Videoanruf
+Mikrofon: schaltet deinen Ton aus oder ein.
+Kamera: schaltet dein Bild aus oder ein.
+Andere Kamera: wechselt auf Handy oder Tablet zwischen der vorderen und der hinteren Kamera.
+Auflegen: beendet den Anruf für dich.
 ## Videoanrufe: So funktionieren sie
 Diese Tasten öffnen Google Meet, Microsoft Teams oder Zoom. Dort nutzt du dein eigenes Konto, und das jeweilige Unternehmen führt den Anruf zu seinen Bedingungen und Preisen aus.
 1. Öffne das Menü und tippe auf „Zusätze“.
@@ -396,6 +438,11 @@ Gib deine E-Mail-Adresse und ein App-Passwort ein, nicht dein normales Passwort.
 Öffnet Microsoft dein Postfach nicht? Öffne auf outlook.com Einstellungen, E-Mail, Weiterleitung und IMAP und schalte IMAP ein. Versuche es dann erneut.
 Tippe in einer E-Mail auf eine Datei, um sie zu öffnen. Von dort kannst du sie zu deiner Nachricht hinzufügen oder speichern. Dateien, die die App nicht zeigen kann, werden auf deinem Gerät gespeichert.
 Dein Gerät spricht direkt mit deinem E-Mail-Anbieter, und B² sieht nichts davon. Das Passwort bleibt gesperrt auf diesem Gerät und ist in keiner Sicherung. Die KIs sehen eine E-Mail nur, wenn du sie zu einer Nachricht hinzufügst. Das Lesen hier ändert nichts in deinem Postfach. Bei Microsoft meldest du dich auf der eigenen Seite von Microsoft an, und CollabRater sieht dein Passwort nie.
+## Antworten, ältere E-Mails finden und trennen
+Antworten: öffnet eine neue E-Mail an den Absender. Du schreibst sie fertig und sendest sie in deiner eigenen E-Mail-App.
+Ältere E-Mails zeigen: zeigt mehr aus deinem Posteingang.
+Erneut abrufen: schaut nach neuen E-Mails.
+Diese E-Mail trennen: entfernt dein E-Mail-Konto und sein Passwort aus CollabRater. Deine E-Mails bleiben bei deinem E-Mail-Anbieter.
 
 # Mit Code arbeiten
 ## Um Code bitten
@@ -409,6 +456,35 @@ Tippe unter einer Antwort mit Code auf „Diesen Code prüfen“. Der Code wird 
 ## Verschieben oder löschen
 Um einen Chat zu verschieben, tippe auf die drei Punkte daneben und dann auf „In ein Projekt verschieben“. Beim Löschen eines Projekts werden seine Dateien entfernt, seine Chats und Dokumente bleiben.
 
+# Gemeinsame Projektdateien
+## Eine ZIP-Datei hereinholen
+1. Öffne Projekte und wähle dein Projekt.
+2. Tippe auf „Eine ZIP-Datei hereinholen“ und wähle die ZIP-Datei.
+3. Sieh nach, wie viele Dateien gefunden wurden und wie groß sie sind. Tippe auf „Speichern“, um sie zu speichern.
+Die ZIP-Datei wird auf deinem Gerät gelesen. Keine KI bekommt sie, und nichts darin wird gestartet. Nur Text und Code kommen herein. Bilder und andere Dateien bleiben draußen. Ist die ZIP-Datei zu groß oder nicht lesbar, wird nichts gespeichert. Um eine Fassung zu entfernen, tippe im Projekt auf das X daneben.
+## Dateien mit deinen KIs teilen
+1. Öffne unter Projekte dein Projekt und tippe auf „Neuer Chat“.
+2. Tippe auf die Plus-Taste, dann auf „Dateien“ und dann auf „Projektdateien wählen“.
+3. Hake die Dateien an. Die Zahlen oben zeigen, wie viel Platz belegt ist.
+4. Tippe auf „Zu meiner Nachricht hinzufügen“, schreib deine Frage und sende sie.
+Jede KI, die antwortet, bekommt die angehakten Dateien und keine anderen. Eine lange Datei kommt in Teilen, also hake die Teile an, die du brauchst. Die Dateien gehen nur mit dieser einen Nachricht mit. Hake sie für die nächste Frage wieder an. Wie viel hineinpasst, hängt von den KIs am Tisch ab. Manche kostenlosen nehmen viel weniger.
+Wenn du mehr anhakst, als hineinpasst, sendet CollabRater es von selbst in mehreren Nachrichten nacheinander und bittet dann um eine Antwort auf alles. Die Zahl der Nachrichten siehst du vorher. Tippe auf Stopp, um früher aufzuhören.
+## Code speichern, den eine KI geschrieben hat
+Tippe unter der Antwort der KI auf „Im Projekt speichern“. Gib ihr einen Namen mit Endung, zum Beispiel answer.md oder main.dart. Die ganze Antwort bleibt im Projekt, genau so, wie die KI sie geschrieben hat. Hake sie dann in deiner nächsten Nachricht an, und eine andere KI kann sie prüfen. Das geht nur in einem Chat, der zu einem Projekt gehört.
+## Zwei Fassungen vergleichen
+Jede ZIP-Datei und jede gespeicherte Antwort hat einen Fingerabdruck, SHA-256 genannt: eine Reihe aus Buchstaben und Zahlen. Der gleiche Fingerabdruck heißt, dass nichts geändert wurde. Eine neue Fassung ersetzt nie eine alte. Um die Änderungen zu sehen, öffne das Projekt und tippe auf „Änderungen ansehen“. Zeilen mit + sind neu. Zeilen mit − sind weg. ↵ ist der Zeilenumbruch am Ende der Datei. \r ist ein Windows-Zeilenende. Dabei wird keine KI gefragt, es kostet also nichts. Hake den alten und den neuen Teil in einer Nachricht an und frag eine KI, was sich geändert hat.
+## Was geteilte Dateien kosten
+Dateien hereinholen, speichern und auswählen kostet nichts. Wenn du sie sendest, liest jede KI, die antwortet, sie mit deinem eigenen Schlüssel, und ihre Firma kann dir etwas berechnen. Mehr Dateien und mehr KIs kosten mehr, also hake nur an, was du brauchst. CollabRater setzt keine Ausgabengrenze. Sieh in deinem Konto bei der KI-Firma nach und setz dort eine Grenze, wenn es geht.
+## Geheime Dateien schützen
+Die App lässt Dateien weg, in denen oft Geheimnisse stehen, zum Beispiel .env und Schlüsseldateien, und Dateien, in denen sie bestimmte Schlüssel findet. Sie kann nicht jedes Geheimnis finden. Sieh vor dem Senden nach, ob Passwörter, Namen oder Adressen darin stehen. Die Dateien bleiben verschlossen auf diesem Gerät, bis du sie einer KI sendest.
+## Du bestimmst über jede Änderung
+Keine KI kann deine Dateien ändern. Eine Antwort ist nur ein Vorschlag. Lies sie, lass sie von einer anderen KI prüfen und entscheide. Wenn du sie willst, speichere sie als neue Fassung. Die alte bleibt. Um sie in deinem echten Projekt zu verwenden, tippe auf Kopieren und setz sie dort selbst ein.
+## Eine KI fragen, wie das geht
+Frag irgendeine KI am Tisch in deinen eigenen Worten, zum Beispiel: „Wie hole ich eine ZIP-Datei herein?“ CollabRater gibt der KI diese Hilfe mit deiner Frage, und sie erklärt es Schritt für Schritt. Du kannst hier auch bei jedem Thema auf Anhören tippen, dann liest CollabRater es ohne KI vor.
+## Sprachbefehle für Projekte
+Öffne die Sprachbefehle im Plusmenü. Sprich eine angezeigte Phrase ins Mikrofon oder nutze die Tastaturdiktierfunktion. Prüfe den erkannten Text und tippe auf die Aktionstaste. Auswählen und Prüfen öffnen die Dateiauswahl; nichts wird ohne Sendebestätigung übertragen. Entfernen verlangt Versionsauswahl und Bestätigung. Das Mikrofon nutzt nur installierte lokale Erkennung; sonst tippe oder nutze die Gerätediktierfunktion mit deren Datenschutzregeln. Anhören liest diese Hilfe vor.
+Projekte öffnen · Aktuelles Projekt öffnen · ZIP importieren · Projektdateien auswählen · Projektdateien prüfen · Projektdateien senden · Letzte Antwort speichern · Projektversion entfernen · Projekthilfe.
+
 # Tarife und Limits
 ## Was der kostenlose Tarif enthält
 Du bekommst 10 Stunden aktive Zeit pro Woche, mit deinen eigenen Schlüsseln. Die Zeit zählt auch, während ein Team aus Bots für dich arbeitet. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Ist sie verbraucht, pausiert der Chat bis Montag. Die übrigen Nachrichten und die übrige Zeit stehen in einem Feld, jede in ihrer eigenen Zeile. Beide zählen herunter, während du sie nutzt.
@@ -418,6 +494,13 @@ Das Feld unter dem Nachrichtenfeld warnt dich, wenn nur noch fünf Nachrichten o
 Die Zeit zählt, während du chattest, und zwar einmal für alles. Eine Stunde mit dreißig Bots ist trotzdem eine Stunde. Sie pausiert, wenn 10 Minuten lang nichts passiert ist. Alte Chats und Pläne kannst du immer lesen, auch wenn die Stunden verbraucht sind.
 ## Was der bezahlte Tarif enthält
 Der bezahlte Tarif hat kein Zeitlimit und keine Grenze von 20 Nachrichten am Tag. Den Preis siehst du in den Einstellungen unter „Tarife“. Der Store zeigt den genauen Betrag, bevor du bezahlst. Der Preis gilt für den Dienst CollabRater, nicht für die KI-Modelle. Die KI-Unternehmen haben weiterhin eigene Limits und Kosten.
+## Jeden Monat verlängern
+Der bezahlte Tarif verlängert sich jeden Monat von selbst, über den Store, in dem du bezahlt hast. Das Datum siehst du unter Einstellungen und dann Tarife. Dort steht, wann sich der Tarif verlängert oder wann er endet, wenn du gekündigt hast.
+Wenn eine Zahlung nicht klappt, sagt CollabRater es dir. Öffne Tarife und tippe auf „Kündigen, Karte ändern oder Belege ansehen“. Dann öffnet sich die Seite des Stores, wo du die Karte ändern oder kündigen kannst. CollabRater sieht deine Kartennummer nie. Nach dem Ändern der Karte kann es etwas dauern, bis der Store es noch einmal versucht.
+Ein Tarif wird dort geändert, wo er gekauft wurde. Fehlt der Knopf, öffne CollabRater auf einem Gerät mit diesem Store. Wenn du auf unserer Website bezahlt hast, melde dich dort an.
+Was du bezahlt hast, siehst du dort unter „Zahlungsverlauf“. Die Liste zeigt jede Zahlung mit Datum und Store und den Betrag, wenn der Store ihn uns nennt. Auch eine fehlgeschlagene Zahlung steht darin. Steuer, Erstattungen und Belege findest du auf der Seite des Stores.
+Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.
+Auf all deinen Geräten zusammen kann immer nur eine Zahlung offen sein, damit du nicht doppelt bezahlst. Ist schon eine offen, schließe sie dort ab oder warte eine Stunde.
 ## Kündigen
 Kündige in dem Store, über den du bezahlt hast. Der bezahlte Tarif gilt bis zum Ende des Monats. Wenn du dein CollabRater-Konto löschst, laufen die Zahlungen im Store weiter. Kündige also zuerst dort.
 

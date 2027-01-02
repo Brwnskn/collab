@@ -582,6 +582,17 @@
 595|V právu a medicíně je odpověď jen výchozí bod. Zeptej se právníka nebo lékaře.
 596|Tyto AI mají podobné barvy. Vyber pro jednu z nich jinou barvu, ať se dají snadno rozeznat.
 597|Tato barva platí jen teď. Až z tohoto chatu odejdeš, AI dostane zpět svou vlastní barvu.
+598|Kontrola: {name}
+599|Kopírovat celý chat
+600|Text a zdroje jsou zkopírované. Teď je můžeš vložit.
+601|Tento chat je na kopírování příliš dlouhý. Ulož ho raději jako Word nebo PDF.
+602|Vše v jednom souboru: text, zdroje, obrázky a soubory
+603|Jen text a zdroje, k vložení jinam
+604|Soubor se vším zabere v tomto zařízení asi {size}.
+605|Knihovna
+606|Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.
+607|Jen obrázky a diagramy, jako soubory
+608|Obrázek je zkopírovaný. Teď ho můžeš vložit.
 609|Respektujeme tvoje soukromí, proto neukládáme tvoje chaty ani zálohy. Pokud o toto zařízení přijdeš a nemáš vlastní zálohu, přijdeš i o chaty.
 610|Dnes ještě nemáš zálohu. Chceš ji vytvořit teď? Každá záloha je nový soubor, takže když potřebuješ místo, smaž staré.
 611|Automatická záloha po každém rozhovoru
@@ -644,25 +655,6 @@
 668|Zeptat se znovu: {ai}
 669|Přijmout tuto odpověď
 670|Tuto odpověď máš přijatou
-1001|Tvůj kód CollabRater
-1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
-1003|Přihlášení do CollabRateru
-1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
-1005|Tvůj účet CollabRater je připravený
-1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.
-1007|Tvůj účet CollabRater bude brzy smazán
-1008|CollabRater nepoužíváš už déle než 5 měsíců. Účty, které se 6 měsíců nepoužívají, se mažou.\n\nDatum smazání: {date}\n\nPokud si chceš účet nechat, otevři CollabRater a přihlas se před tímto dnem. Pokud ho už nechceš, nemusíš dělat nic.\n\nChaty na tvém zařízení se nesmažou.
-598|Kontrola: {name}
-599|Kopírovat celý chat
-600|Text a zdroje jsou zkopírované. Teď je můžeš vložit.
-601|Tento chat je na kopírování příliš dlouhý. Ulož ho raději jako Word nebo PDF.
-602|Vše v jednom souboru: text, zdroje, obrázky a soubory
-603|Jen text a zdroje, k vložení jinam
-604|Soubor se vším zabere v tomto zařízení asi {size}.
-605|Knihovna
-606|Zatím tu nejsou žádné obrázky. Objeví se tu obrázky, které přidáš, a obrázky, které vytvoří AI.
-607|Jen obrázky a diagramy, jako soubory
-608|Obrázek je zkopírovaný. Teď ho můžeš vložit.
 671|Blízký východ
 672|Naplánované úkoly
 673|Co mají AI udělat?
@@ -750,3 +742,53 @@
 755|Jen tady
 756|Všechny kopie
 757|Je to zpátky, ale na tomto zařízení se to nepodařilo uložit. Uvolni místo a pak zálohu obnov znovu.
+758|Vysvětli mi stůl
+759|Poslechnout znovu
+760|Zeptat se na CollabRater
+761|tato aplikace;této aplikaci;aplikac;tlačítk;obrazov;menu;nabídk;kulatý stůl;stůl;stolu;stole;mikrofon;klíč;společný plán;hlídač;AI;ZIP;projekty
+762|Obnoví se {date}.
+763|Končí {date}.
+764|Placeno přes: {store}
+765|Zrušit, změnit kartu nebo zobrazit účtenky
+766|Poslední platba neprošla. Zkontroluj kartu nebo ji změň, aby tvůj placený tarif mohl pokračovat.
+767|Historie plateb
+768|Zatím žádné platby.
+769|Nezaplaceno
+770|Daň, vrácené peníze a účtenky jsou na stránce samotného obchodu.
+771|Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod.
+772|Na jiném zařízení nebo v jiném obchodě už je otevřená platba. Dokonči ji tam, nebo to zkus znovu za hodinu.
+773|Přenést soubor ZIP
+774|Vybrat soubory projektu
+775|Uložit do projektu
+776|Nalezeno souborů: {files}, {size}. Vynecháno: {skipped}.
+777|Tento ZIP je příliš velký. Nejvíc {size}, z toho {text} textu a kódu.
+778|Tento ZIP nešel přečíst. Možná je poškozený nebo zamčený heslem.
+779|V tomto ZIPu není žádný text ani kód.
+780|Využité místo: {used} z {most} písmen
+781|Dej jí název s příponou, třeba answer.md. Odpověď s tajným klíčem se neuloží.
+782|Odebrat tuto verzi z projektu? V chatech zůstane, co už bylo odesláno.
+783|Každá AI, která odpovídá, čte tyto soubory s tvým klíčem. CollabRater nenastavuje limit útraty.
+784|{letters} písmen odejde v {messages} zprávách, jedna po druhé. Každá AI, která odpovídá, je čte všechny s tvým klíčem a každá zpráva se počítá.
+785|Teď dej všechny části dohromady.
+786|Zastaveno po {done} z {all} částí.
+787|Vybrat všechny zobrazené
+788|Nejdřív napiš svou otázku.
+1001|Tvůj kód CollabRater
+1002|Tvůj kód CollabRater je {code}\n\nPlatí {minutes} minut. S nikým ho nesdílej.\n\nPokud sis o kód neřekl, tento e-mail ignoruj.
+1003|Přihlášení do CollabRateru
+1004|Někdo se pokusil přihlásit do CollabRateru s tímto e-mailem, ale ten zatím nemá účet.\n\nPokud jsi to byl ty, otevři aplikaci a zvol Vytvořit účet. Pokud ne, tento e-mail ignoruj.
+1005|Tvůj účet CollabRater je připravený
+1006|Jsi na řadě. Otevři CollabRater a přihlas se tímto e-mailem.
+1007|Tvůj účet CollabRater bude brzy smazán
+1008|CollabRater nepoužíváš už déle než 5 měsíců. Účty, které se 6 měsíců nepoužívají, se mažou.\n\nDatum smazání: {date}\n\nPokud si chceš účet nechat, otevři CollabRater a přihlas se před tímto dnem. Pokud ho už nechceš, nemusíš dělat nic.\n\nChaty na tvém zařízení se nesmažou.
+789|AI v novém chatu
+790|Výchozí je jedna AI s možností bezplatného klíče. Vyber od nuly po maximum zařízení. Placené AI se nepřidávají automaticky; poskytovatel může účtovat podle tvého tarifu.
+791|Zobrazit změny
+792|Stará verze
+793|Nová verze
+794|Nic se nezměnilo.
+795|Řádky s + jsou nové. Řádky s − už nejsou.
+796|Nový soubor
+797|Soubor už není
+798|↵ je konec řádku na konci souboru. \r je konec řádku ve Windows.
+799|Bezplatný AI průvodce nápovědou CollabRater přímo v zařízení. Bez klíče API a poplatků za AI. Volitelné stažení modelu: asi 491 MB; poskytovatel internetu může účtovat data. Vyžaduje kompatibilní zařízení. Pro obecné úkoly si vyber jinou AI.

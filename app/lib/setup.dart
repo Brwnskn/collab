@@ -4,18 +4,24 @@ import 'package:flutter/material.dart';
 
 import 'ai.dart';
 import 'help.dart';
+import 'languages.dart';
+import 'local_tutor.dart';
+import 'local_tutor_ui.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'session.dart';
+import 'speech.dart';
+import 'teach.dart';
 import 'ui.dart';
 import 'workspace.dart';
 
 /// The first thing a new user does: a key for one AI, then a real question. Nobody reaches the chat before an AI has really answered.
 /// The look of the app is in Settings, and the job of an AI is under its Instructions. The app takes over what it knows already.
 class SetupPage extends StatefulWidget {
-  const SetupPage({super.key, required this.session, required this.w, required this.logo});
+  const SetupPage({super.key, required this.session, required this.w, required this.speech, required this.logo});
   final Session session;
   final Workspace w;
+  final Speech speech;
   final Widget logo;
   @override
   State<SetupPage> createState() => _SetupPageState();
@@ -28,6 +34,9 @@ class _SetupPageState extends State<SetupPage> {
   final _scroll = ScrollController();
   bool _tried = false;
   Workspace get w => widget.w;
+
+  /// Nobody with a key is here, so there is no key to try out.
+  bool get _onlyTutor => w.current!.seats.isNotEmpty && w.talkers(w.current!).isEmpty;
 
   @override
   void initState() {
@@ -68,7 +77,8 @@ class _SetupPageState extends State<SetupPage> {
     // One round of talk, so every AI shows that it works and not only the lead AI.
     final before = w.settings.rounds;
     w.settings.rounds = w.current!.seats.length > 1 ? 1 : 0;
-    await w.send(words);
+    w.helpLanguage = languageOf(context);
+    await w.send(words, to: _onlyTutor ? localTutorId : null);
     w.settings.rounds = before;
     w.changed();
     if (mounted) setState(() => _tried = true);
@@ -93,7 +103,7 @@ class _SetupPageState extends State<SetupPage> {
                   const Flexible(child: Text('CollabRater', overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.bold))),
                 ]),
                 actions: [
-                  IconButton(tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context)),
+                  IconButton(tooltip: t.help, icon: const Icon(Icons.help_outline), onPressed: () => showHelp(context, w: w, speech: widget.speech)),
                   const SizedBox(width: 8),
                 ],
               ),
@@ -118,7 +128,7 @@ class _SetupPageState extends State<SetupPage> {
                         if (_at < 1)
                           FilledButton(
                             key: const Key('setupNext'),
-                            onPressed: w.settings.place.isEmpty || !w.hasAnyKey ? null : () => _go(_at + 1),
+                            onPressed: w.settings.place.isEmpty || !w.setupReady ? null : () => _go(_at + 1),
                             child: Text(t.next),
                           ),
                         if (_at > 0) OutlinedButton(onPressed: w.busy ? null : () => _go(_at - 1), child: Text(t.back)),
@@ -143,8 +153,16 @@ class _SetupPageState extends State<SetupPage> {
       );
 
   List<Widget> _keys(T t) => [
+        // The very first thing a new user can do: let CollabRater explain the table aloud. It needs no key.
+        FilledButton.tonalIcon(
+          key: const Key('teachMe'),
+          onPressed: () => showLesson(context, w, widget.speech),
+          icon: const Icon(Icons.record_voice_over_outlined),
+          label: Text(t.teachMe),
+        ),
+        LocalTutorTile(w),
         const PassKeysNote(),
-        Note(t.setupOne, icon: Icons.key),
+        if (!w.tutorReady) Note(t.setupOne, icon: Icons.key),
         _pick(t.setupPlace, w.settings.place.isEmpty ? null : w.settings.place,
             {'us': t.placeUs, 'eu': t.placeEu, 'sea': t.placeSea, 'other': t.placeOther}, w.setPlace,
             key: ValueKey('place-${w.settings.place}'), note: t.setupPlaceNote),
@@ -160,7 +178,7 @@ class _SetupPageState extends State<SetupPage> {
           children: _list(t, free: false),
         ),
         Text(t.keyDuty, style: soft(context)),
-        if (!w.hasAnyKey) Text(t.needKeyFirst, style: soft(context)),
+        if (!w.setupReady) Text(t.needKeyFirst, style: soft(context)),
       ];
 
   List<Widget> _list(T t, {required bool free}) => [
@@ -198,14 +216,16 @@ class _SetupPageState extends State<SetupPage> {
   }
 
   List<Widget> _tryIt(T t) {
-    if (_question.text.isEmpty && !_tried) _question.text = t.tryQuestion;
+    if (_question.text.isEmpty && !_tried) _question.text = _onlyTutor ? t.teachMe : t.tryQuestion;
     final live = w.live;
     return [
-      Text(t.setupTryBody),
+      Text(_onlyTutor ? t.tutorNotice : t.setupTryBody),
+      if (w.current!.seats.isEmpty)
+        OutlinedButton(onPressed: () => showPicker(context, w, showPaid: true), child: Text(t.chooseAis)),
       TextField(key: const Key('tryQuestion'), controller: _question, minLines: 1, maxLines: 4),
       FilledButton.tonal(
         key: const Key('tryIt'),
-        onPressed: w.busy ? null : _try,
+        onPressed: w.busy || w.current!.seats.isEmpty ? null : _try,
         child: Text(w.busy ? (w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name)) : t.send),
       ),
       for (final m in [..._answers, if (live != null && live.text.isNotEmpty && !_answers.contains(live)) live])
@@ -216,6 +236,13 @@ class _SetupPageState extends State<SetupPage> {
               Text(m.name, style: const TextStyle(fontWeight: FontWeight.bold)),
               if (m.problem case final p?) Text(problemWords(t, p, m.name)),
               if (m.text.isNotEmpty) RichWords(m.text),
+              if (m.who == localTutorId && m.text.isNotEmpty)
+                TextButton.icon(icon: const Icon(Icons.volume_up), label: Text(t.listen),
+                  onPressed: () async {
+                    final locale = Localizations.localeOf(context);
+                    await widget.speech.readHelp(localTutorId, m.text, locale,
+                      speed: w.settings.speechSpeed, localVoice: helpVoice(w, locale.languageCode, inside: true));
+                  }),
             ]),
           ),
         ),

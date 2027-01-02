@@ -27,7 +27,8 @@ const app = createApp({
 });
 
 const pages = { '/': ['index.html', 'text/html'], '/site.js': ['site.js', 'text/javascript'], '/site.css': ['site.css', 'text/css'],
-  '/legal.html': ['legal.html', 'text/html'], '/legal.js': ['legal.js', 'text/javascript'],
+  '/legal.html': ['legal.html', 'text/html'], '/legal.js': ['legal.js', 'text/javascript'], '/download.html': ['download.html', 'text/html'],
+  '/download.js': ['download.js', 'text/javascript'], '/download-targets.json': ['download-targets.json', 'application/json'],
   '/words.js': ['words.js', 'text/javascript'], '/keys.html': ['keys.html', 'text/html'], '/help.html': ['help.html', 'text/html'],
   '/owner': ['owner.html', 'text/html'], '/owner.js': ['owner.js', 'text/javascript'] };
 

@@ -1,9 +1,14 @@
+import 'dart:async' show unawaited;
+
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 import 'help_words.dart';
 import 'languages.dart';
+import 'speech.dart';
+import 'teach.dart';
 import 'ui.dart';
+import 'workspace.dart';
 
 /// Every topic that holds all of the searched words, the ones with a matching title first.
 List<Topic> searchHelp(List<Section> sections, String words) {
@@ -16,7 +21,9 @@ List<Topic> searchHelp(List<Section> sections, String words) {
   ];
 }
 
-Future<void> showHelp(BuildContext context) => showPanel(context, T.of(context).help, (_) => const HelpMenu());
+/// With [w] and [speech], the spoken lesson stands on top. Before the sign-in there is no table to teach yet.
+Future<void> showHelp(BuildContext context, {Workspace? w, Speech? speech, VoidCallback? onAsk}) =>
+    showPanel(context, T.of(context).help, (_) => HelpMenu(w: w, speech: speech, onAsk: onAsk));
 
 /// The topics on the page about pass keys, by their English titles. The website's page has the same ones.
 const passKeyTopics = ['What a key is', 'Where to get each key', 'Add a key', 'Keep your keys safe', 'Who is responsible for your keys'];
@@ -100,7 +107,11 @@ class PassKeysNote extends StatelessWidget {
 
 /// The help menu. It is part of the app, so it works without internet.
 class HelpMenu extends StatefulWidget {
-  const HelpMenu({super.key});
+  const HelpMenu({super.key, this.w, this.speech, this.onAsk, this.onlySection});
+  final int? onlySection;
+  final Workspace? w;
+  final Speech? speech;
+  final VoidCallback? onAsk;
   @override
   State<HelpMenu> createState() => _HelpMenuState();
 }
@@ -108,14 +119,32 @@ class HelpMenu extends StatefulWidget {
 class _HelpMenuState extends State<HelpMenu> {
   String _words = '';
 
+  /// Nothing goes on reading when the Help is closed.
+  @override
+  void dispose() {
+    final speech = widget.speech;
+    if (speech?.speaking.value?.startsWith(topicVoice) ?? false) unawaited(speech!.stop());
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
     final own = helpWords[languageOf(context)];
-    final sections = own ?? helpWords['en']!;
+    final all = own ?? helpWords['en']!;
+    final sections = widget.onlySection == null ? all : [all[widget.onlySection!]];
     final searching = _words.trim().isNotEmpty;
     final found = searching ? searchHelp(sections, _words) : const <Topic>[];
+    final w = widget.w, speech = widget.speech;
+    Widget? listen(Topic topic) => w == null || speech == null ? null : ListenToTopic(w, speech, topic);
     return Gap([
+      if (widget.onlySection == null && w != null && speech != null)
+        FilledButton.icon(
+          key: const Key('teachMe'),
+          onPressed: () => showLesson(context, w, speech, onAsk: widget.onAsk),
+          icon: const Icon(Icons.record_voice_over_outlined),
+          label: Text(t.teachMe),
+        ),
       if (own == null) Note(t.helpEnglish, icon: Icons.translate),
       TextField(
         key: const Key('searchHelp'),
@@ -128,16 +157,17 @@ class _HelpMenuState extends State<HelpMenu> {
         child: Gap(space: 0, [
           if (searching && found.isEmpty) Text(t.helpNothing),
           if (searching)
-            for (final topic in found) _Topic(topic, key: ValueKey('found ${topic.title}'), open: found.length == 1)
+            for (final topic in found) _Topic(topic, key: ValueKey('found ${topic.title}'), open: found.length == 1, listen: listen(topic))
           else
             for (final s in sections)
               ExpansionTile(
                 key: ValueKey(s.title),
+                initiallyExpanded: widget.onlySection != null,
                 tilePadding: EdgeInsets.zero,
                 childrenPadding: const EdgeInsetsDirectional.only(start: 14),
                 shape: const Border(),
                 title: heading(context, s.title),
-                children: [for (final topic in s.topics) _Topic(topic)],
+                children: [for (final topic in s.topics) _Topic(topic, listen: listen(topic))],
               ),
         ]),
       ),
@@ -146,8 +176,11 @@ class _HelpMenuState extends State<HelpMenu> {
 }
 
 class _Topic extends StatelessWidget {
-  const _Topic(this.topic, {super.key, this.open = false});
+  const _Topic(this.topic, {super.key, this.open = false, this.listen});
   final Topic topic;
+
+  /// Reads this topic aloud.
+  final Widget? listen;
   final bool open;
 
   @override
@@ -159,7 +192,7 @@ class _Topic extends StatelessWidget {
         childrenPadding: const EdgeInsets.only(bottom: 14),
         expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Gap(space: 8, [for (final line in topic.text.split('\n')) SelectableText(line, style: const TextStyle(height: 1.5))]),
+          Gap(space: 8, [if (listen != null) listen!, for (final line in topic.text.split('\n')) SelectableText(line, style: const TextStyle(height: 1.5))]),
         ],
       );
 }
