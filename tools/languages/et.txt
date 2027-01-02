@@ -781,3 +781,5 @@
 1006|On sinu kord. Ava CollabRater ja logi selle e-posti aadressiga sisse.
 1007|Sinu CollabRateri konto kustutatakse peagi
 1008|Sa ei ole CollabRaterit üle 5 kuu kasutanud. Kontod, mida ei kasutata 6 kuud, kustutatakse.\n\nKustutamise päev: {date}\n\nKui soovid konto alles jätta, ava CollabRater ja logi enne seda päeva sisse. Kui sa seda enam ei soovi, ei pea sa midagi tegema.\n\nSinu seadmes olevaid vestlusi ei kustutata.
+789|TI-d uues vestluses
+790|Vaikimisi üks tasuta võtme võimalusega TI. Vali nullist seadme maksimumini. Tasulisi TI-sid ei lisata automaatselt; teenusepakkuja võib sinu paketi alusel tasu võtta.

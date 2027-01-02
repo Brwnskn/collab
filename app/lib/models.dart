@@ -616,6 +616,7 @@ class Project {
 class Settings {
   Settings();
   factory Settings.fromJson(Json j) => Settings()
+    ..autoSeats = j['autoSeats'] is int ? (j['autoSeats'] as int).clamp(0, 0x7fffffff).toInt() : 1
     ..rounds = j['rounds'] ?? 0
     ..length = j['length'] ?? 'medium'
     ..style = j['style'] ?? ''
@@ -660,6 +661,7 @@ class Settings {
     ..autoFingerprint = j['autoFingerprint'] as String? ?? ''
     ..place = j['place'] ?? ''
     ..ownAis = [for (final a in (j['ownAis'] as List?) ?? const []) (a as Map).cast<String, String>()];
+  int autoSeats = 1;
   int rounds = 0;
   String length = 'medium';
 
@@ -735,6 +737,7 @@ class Settings {
   /// The font new documents are written in. Empty means the app's own.
   String editorFont = '';
   Json toJson() => {
+        'autoSeats': autoSeats,
         'rounds': rounds,
         'length': length,
         'style': style,

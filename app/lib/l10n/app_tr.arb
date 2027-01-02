@@ -764,5 +764,7 @@
   "projectLast": "Şimdi bütün parçaları bir araya getir.",
   "projectPartly": "{all} parçadan {done} tanesinden sonra durdu.",
   "projectAll": "Görünenlerin hepsini seç",
-  "projectAsk": "Önce sorunu yaz."
+  "projectAsk": "Önce sorunu yaz.",
+  "autoSeatLabel": "Yeni sohbetlerde otomatik yapay zekâ sayısı",
+  "autoSeatNote": "Varsayılan olarak ücretsiz anahtar seçeneği olan bir yapay zekâ. Sıfırdan cihazın üst sınırına kadar seç. Yalnızca ücretli yapay zekâlar otomatik eklenmez; sağlayıcın planına göre ücret alabilir."
 }

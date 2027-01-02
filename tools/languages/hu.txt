@@ -781,3 +781,5 @@
 1006|Te következel. Nyisd meg a CollabRatert, és jelentkezz be ezzel az e-mail-címmel.
 1007|A CollabRater-fiókodat hamarosan töröljük
 1008|Több mint 5 hónapja nem használtad a CollabRatert. A 6 hónapig nem használt fiókokat töröljük.\n\nTörlés dátuma: {date}\n\nHa meg szeretnéd tartani a fiókodat, nyisd meg a CollabRatert, és jelentkezz be e nap előtt. Ha már nincs rá szükséged, nem kell semmit tenned.\n\nAz eszközödön lévő csevegéseket nem töröljük.
+789|MI-k új beszélgetésben
+790|Alapértelmezésben egy ingyenes kulcsot kínáló MI. Válassz nullától az eszköz maximumáig. A csak fizetős MI-k nem kerülnek be automatikusan; a szolgáltató a csomagod szerint számlázhat.

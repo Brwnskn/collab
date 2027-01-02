@@ -781,3 +781,5 @@
 1006|Det är din tur. Öppna CollabRater och logga in med den här e-postadressen.
 1007|Ditt CollabRater-konto raderas snart
 1008|Du har inte använt CollabRater på mer än 5 månader. Konton som inte används på 6 månader raderas.\n\nRaderingsdatum: {date}\n\nVill du behålla ditt konto öppnar du CollabRater och loggar in före den dagen. Vill du inte ha det längre behöver du inte göra något.\n\nChattarna på din enhet raderas inte.
+789|Automatiska AI:er i nya chattar
+790|Som standard en AI med möjlighet till gratis nyckel. Välj från noll till enhetens maxantal. AI:er som enbart är betalda läggs inte till automatiskt; leverantören kan ta betalt enligt ditt abonnemang.

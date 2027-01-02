@@ -606,6 +606,9 @@ class _MainScreenState extends State<MainScreen> {
 
   Future<void> _send() async {
     if (_projectConfirmOpen || _projectCommandOpen || !w.ready || w.busy || w.current == null) return;
+    if (_private == null && w.current!.seats.isEmpty) {
+      return showPicker(context, w);
+    }
     if (_review case final picks?) return _sendReview(picks);
     final words = _message.text;
     final files = [..._files];
@@ -903,7 +906,9 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _makeFillers(T t, String? alone) async {
     _fillers = [];
     final talk = _talks;
-    final ai = _fillerOf = alone ?? _to ?? w.current!.inOrder.first.ai;
+    final ai = alone ?? _to ?? w.current?.inOrder.firstOrNull?.ai;
+    if (ai == null) return;
+    _fillerOf = ai;
     if (w.settings.voices[ai] != null) return;
     _ownVoice();
     final voice = speech.own;
@@ -928,10 +933,15 @@ class _MainScreenState extends State<MainScreen> {
     final t = T.of(context);
     if (_talking) return _endTalk();
     if (_projectCommandOpen || _projectConfirmOpen) return;
+    if (_private == null && (w.current?.seats.isEmpty ?? true)) {
+      await showPicker(context, w);
+      return;
+    }
     if (w.busy || await _voiceComing() || !mounted || !await _voiceNotice() || !mounted) return;
     final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
     final alone = _private;
+    if (alone == null && chat.seats.isEmpty) return;
     // A talk that was ended may still be finishing. Only the newest one goes on.
     final mine = ++_talks;
     setState(() => _talking = true);
@@ -945,7 +955,7 @@ class _MainScreenState extends State<MainScreen> {
     try {
       await converse<Message>(
         // Help comes first in a crisis, and a voice never talks over it.
-        going: () => mounted && _talking && mine == _talks && w.current == chat && _private == alone && !chat.crisis,
+        going: () => mounted && _talking && mine == _talks && w.current == chat && _private == alone && !chat.crisis && (alone != null || chat.seats.isNotEmpty),
         cutIn: () => _cut,
         listen: () async {
           final over = _over;
@@ -1821,8 +1831,7 @@ class _MainScreenState extends State<MainScreen> {
             ),
           ),
           SiteLink(aiById(seat.ai), key: Key('site-${seat.ai}'), ink: ink),
-          if (c.seats.length > 1)
-            IconButton(
+          IconButton(
               key: Key('remove-${seat.ai}'),
               tooltip: '${t.remove} $name',
               icon: Icon(Icons.close, color: ink),
@@ -2365,6 +2374,7 @@ class _MainScreenState extends State<MainScreen> {
       'key_failed' || 'needs_key' => Note(why == 'needs_key' ? t.needKeyFirst : t.keyFailed,
           icon: Icons.key, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
       'picture_key' => Note(t.pictureKey, icon: Icons.brush_outlined, action: TextButton(onPressed: () => showKeys(context, w), child: Text(t.addKey))),
+      'no_ai' => Note(t.chooseAis, icon: Icons.groups_outlined, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),
       'offline' => Note(t.errOffline, icon: Icons.wifi_off),
       'gone' => Note(t.problemGone(aiById(w.goneAi).name), icon: Icons.search_off, action: TextButton(onPressed: () => showPicker(context, w), child: Text(t.chooseAis))),
       'limit' || 'not_open' => Note(

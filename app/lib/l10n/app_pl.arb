@@ -764,5 +764,7 @@
   "projectLast": "Teraz połącz wszystkie części.",
   "projectPartly": "Zatrzymano po {done} z {all} części.",
   "projectAll": "Zaznacz wszystkie widoczne",
-  "projectAsk": "Najpierw napisz pytanie."
+  "projectAsk": "Najpierw napisz pytanie.",
+  "autoSeatLabel": "AI w nowym czacie",
+  "autoSeatNote": "Domyślnie jedna AI z opcją darmowego klucza. Wybierz od zera do maksimum urządzenia. AI dostępne wyłącznie odpłatnie nie są dodawane automatycznie; dostawca może naliczać opłaty według twojego planu."
 }

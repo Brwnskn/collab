@@ -16,7 +16,7 @@ const projectVoiceLanguages = <String, ProjectVoiceWords>{
   "en": ProjectVoiceWords("Workspace voice commands", ["Open projects", "Open current project", "Import ZIP", "Choose project files", "Review project files", "Send project files", "Save last AI answer", "Remove project version", "Workspace Help"], "Open Workspace voice commands from the plus menu. Speak one listed phrase using the microphone, or enter it using your keyboard's dictation. Check the recognized text and tap the action button. Choose or review opens the picker; nothing is sent until you confirm Send. Remove asks you to select a version and confirm. The built-in microphone uses only an installed local ear; if unavailable, type or use your device dictation. Device dictation may have its own privacy rules. The Listen button reads this Help aloud."),
   "ar": ProjectVoiceWords("أوامر المشروع الصوتية", ["افتح المشاريع", "افتح المشروع الحالي", "استورد ZIP", "اختر ملفات المشروع", "راجع ملفات المشروع", "أرسل ملفات المشروع", "احفظ آخر إجابة", "أزل نسخة المشروع", "مساعدة المشروع"], "افتح أوامر المشروع الصوتية من قائمة الزائد. انطق عبارة من القائمة بالميكروفون أو أدخلها بإملاء لوحة المفاتيح. تحقق من النص واضغط زر التنفيذ. الاختيار والمراجعة يفتحان منتقي الملفات؛ لا إرسال قبل تأكيدك. الإزالة تتطلب تحديد نسخة وتأكيدها. الميكروفون المدمج يستخدم التعرف المحلي المثبت فقط؛ إن لم يتوفر فاكتب أو استخدم إملاء الجهاز وفق قواعد خصوصيته. يقرأ زر الاستماع هذه المساعدة."),
   "bg": ProjectVoiceWords("Гласови команди за проекта", ["Отвори проектите", "Отвори текущия проект", "Импортирай ZIP", "Избери проектни файлове", "Прегледай проектни файлове", "Изпрати проектни файлове", "Запази последния отговор", "Премахни версия на проекта", "Помощ за проекта"], "Отвори гласовите команди от менюто плюс. Кажи фраза от списъка или я въведи чрез диктовка на клавиатурата. Провери разпознатия текст и натисни бутона за действие. Изборът и прегледът отварят файловия избор; изпращане става само след потвърждение. Премахването изисква избор и потвърждение. Микрофонът използва само инсталирано локално разпознаване; иначе пиши или използвай диктовката на устройството с неговите правила за поверителност. Слушай чете помощта."),
-  "bn": ProjectVoiceWords("প্রকল্পের ভয়েস কমান্ড", ["প্রকল্পগুলো খোলো", "বর্তমান প্রকল্প খোলো", "ZIP আমদানি করো", "প্রকল্পের ফাইল বাছো", "প্রকল্পের ফাইল পর্যালোচনা করো", "প্রকল্পের ফাইল পাঠাও", "শেষ উত্তর সংরক্ষণ করো", "প্রকল্পের সংস্করণ সরাও", "প্রকল্পের সাহায্য"], "প্লাস মেনু থেকে ভয়েস কমান্ড খোলো। তালিকার বাক্য মাইক্রোফোনে বলো বা কিবোর্ডের ডিক্টেশন দিয়ে লেখো। চিনে নেওয়া লেখা যাচাই করে কাজের বোতাম চাপো। বাছাই বা পর্যালোচনায় ফাইল বাছাই খুলবে; পাঠানোর আগে নিশ্চিত করতে হবে। সরানোর জন্য সংস্করণ বেছে নিশ্চিত করো। মাইক্রোফোন শুধু ইনস্টল করা স্থানীয় শ্রবণ ব্যবহার করে; না থাকলে টাইপ করো বা ডিভাইসের নিজস্ব গোপনীয়তার নিয়মসহ ডিক্টেশন ব্যবহার করো। শুনুন বোতামে সাহায্য পড়া হয়।"),
+  "bn": ProjectVoiceWords("প্রকল্পের ভয়েস কমান্ড", ["প্রকল্পগুলো খোলো", "বর্তমান প্রকল্প খোলো", "ZIP আমদানি করো", "প্রকল্পের ফাইল বাছো", "প্রকল্পের ফাইল পর্যালোচনা করো", "প্রকল্পের ফাইল পাঠাও", "শেষ উত্তর সংরক্ষণ করো", "প্রকল্পের সংস্করণ সরাও", "প্রকল্পের সাহায্য"], "প্লাস মেনু থেকে ভয়েস কমান্ড খোলো। তালিকার বাক্য মাইক্রোফোনে বলো বা কিবোর্ডের ডিক্টেশন দিয়ে লেখো। চিনে নেওয়া লেখা যাচাই করে কাজের বোতাম চাপো। বাছাই বা পর্যালোচনায় ফাইল বাছাই খুলবে; পাঠানোর আগে নিশ্চিত করতে হবে। সরানোর জন্য সংস্করণ বেছে নিশ্চিত করো। মাইক্রোফোন শুধু ইনস্টল করা স্থানীয় শ্রবণ ব্যবহার করে; না থাকলে টাইপ করো বা ডিভাইসের নিজস্ব গোপনীয়তার নিয়মসহ ডিক্টেশন ব্যবহার করো। শুনুন বোতামে সাহায্য পড়া হয়। কোনো শব্দ ভুল শোনা গেলে অ্যাপ কাছাকাছি একটি কমান্ড আলাদা করে দেখায়; সেটি ঠিক হলে বেছে নাও, না হলে আবার বলো।"),
   "cs": ProjectVoiceWords("Hlasové příkazy projektu", ["Otevři projekty", "Otevři aktuální projekt", "Importuj ZIP", "Vyber soubory projektu", "Zkontroluj soubory projektu", "Pošli soubory projektu", "Ulož poslední odpověď", "Odeber verzi projektu", "Nápověda projektu"], "Otevři hlasové příkazy v nabídce plus. Vyslov frázi ze seznamu nebo ji zadej diktováním klávesnice. Zkontroluj text a stiskni tlačítko akce. Výběr a kontrola otevřou výběr souborů; nic se neodešle bez potvrzení. Odebrání vyžaduje výběr verze a potvrzení. Mikrofon používá jen nainstalované místní rozpoznávání; jinak piš nebo použij diktování zařízení s jeho vlastními pravidly soukromí. Poslech přečte tuto nápovědu."),
   "da": ProjectVoiceWords("Projektets stemmekommandoer", ["Åbn projekter", "Åbn aktuelt projekt", "Importer ZIP", "Vælg projektfiler", "Gennemgå projektfiler", "Send projektfiler", "Gem seneste svar", "Fjern projektversion", "Projekthjælp"], "Åbn stemmekommandoer i plusmenuen. Sig en frase fra listen eller indtast den med tastaturets diktering. Kontrollér teksten og tryk på handlingsknappen. Valg og gennemgang åbner filvælgeren; intet sendes uden bekræftelse. Fjernelse kræver valg af version og bekræftelse. Mikrofonen bruger kun installeret lokal genkendelse; ellers skriv eller brug enhedens diktering med dens egne privatlivsvilkår. Lyt læser hjælpen højt."),
   "de": ProjectVoiceWords("Sprachbefehle für Projekte", ["Projekte öffnen", "Aktuelles Projekt öffnen", "ZIP importieren", "Projektdateien auswählen", "Projektdateien prüfen", "Projektdateien senden", "Letzte Antwort speichern", "Projektversion entfernen", "Projekthilfe"], "Öffne die Sprachbefehle im Plusmenü. Sprich eine angezeigte Phrase ins Mikrofon oder nutze die Tastaturdiktierfunktion. Prüfe den erkannten Text und tippe auf die Aktionstaste. Auswählen und Prüfen öffnen die Dateiauswahl; nichts wird ohne Sendebestätigung übertragen. Entfernen verlangt Versionsauswahl und Bestätigung. Das Mikrofon nutzt nur installierte lokale Erkennung; sonst tippe oder nutze die Gerätediktierfunktion mit deren Datenschutzregeln. Anhören liest diese Hilfe vor."),
@@ -54,9 +54,14 @@ String _normalized(String text) => text.toLowerCase()
     .replaceAll(RegExp(r'[\p{P}\p{S}]', unicode: true), ' ')
     .replaceAll(RegExp(r'\s+'), ' ').trim();
 
+// A question is not an instruction, even when punctuation is all that
+// distinguishes it from a command. Do not erase this signal in normalization.
+bool _isQuestion(String text) => RegExp(r'[?？؟]').hasMatch(text);
+
 /// Closed vocabulary: no command embedded in another sentence is executed.
 /// With [buttons], the names on the app's own buttons count as well.
 ProjectVoiceAction? parseProjectVoice(String text, String language, {Map<String, ProjectVoiceAction> buttons = const {}}) {
+  if (_isQuestion(text)) return null;
   final words = projectVoiceWords(language), said = _normalized(text);
   final at = words.phrases.indexWhere((p) => _normalized(p) == said);
   if (at >= 0) return ProjectVoiceAction.values[at];
@@ -81,19 +86,25 @@ int _alike(String a, String b) {
   return max(0, (100 * (1 - row.last / from.length)).round());
 }
 
-/// What the microphone heard, or the command that was clearly meant. The Bengali ear often gets a letter or two wrong, and then a command
-/// that has to match exactly is never found. This is for Bengali only: in other languages "don't" can be one small part of a word.
-/// It only fills in the words. The user still sees the command and taps it, and sending and removing still ask.
-String meantCommand(String heard, String language) {
-  if (language != 'bn') return heard;
-  final said = _normalized(heard), count = said.split(' ').length;
-  // "Don't" comes last in Bengali, as a word of its own or at the end of one.
-  if (said.endsWith('না') || said.endsWith('নি')) return heard;
+/// A possible Bengali command, never an executable command or a replacement
+/// transcript. The recognizer can mishear even a negation. An approximate
+/// match must be consciously selected in the dialog before it can be used.
+String? suggestProjectVoiceCommand(String heard, String language) {
+  if (language != 'bn' || _isQuestion(heard) ||
+      parseProjectVoice(heard, language) != null) return null;
+  final said = _normalized(heard);
+  if (said.isEmpty || said.runes.length > 160) return null;
+  final tokens = said.split(' ');
+  // Handle common explicit negations, including common joined forms. This is
+  // not a complete grammar or a guarantee of recognizing every negation.
+  if (tokens.any((w) => const {'না', 'নি', 'নয়', 'নয়', 'নেই', 'নাহয়'}.contains(w)) ||
+      said.endsWith('না') || said.endsWith('নি')) return null;
   final found = [
     for (final p in projectVoiceWords(language).phrases)
-      if (_normalized(p).split(' ').length == count) (_alike(_normalized(p), said), p),
+      if (_normalized(p).split(' ').length == tokens.length) (_alike(_normalized(p), said), p),
   ]..sort((a, b) => b.$1.compareTo(a.$1));
-  if (found.isEmpty || found.first.$1 < 75 || (found.length > 1 && found.first.$1 - found[1].$1 < 15)) return heard;
+  if (found.isEmpty || found.first.$1 < 75 ||
+      (found.length > 1 && found.first.$1 - found[1].$1 < 15)) return null;
   return found.first.$2;
 }
 
@@ -115,6 +126,13 @@ class _ProjectVoiceDialog extends StatefulWidget {
 class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
   final _text = TextEditingController();
   bool _listening = false, _failed = false;
+  String? _suggestedPhrase;
+  bool _suggestionSelected = false;
+
+  void _clearSuggestion() {
+    _suggestedPhrase = null;
+    _suggestionSelected = false;
+  }
   @override
   void dispose() {
     _stop();
@@ -131,21 +149,34 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
 
   Future<void> _listen() async {
     if (_listening || widget.listen == null) return;
-    setState(() { _listening = true; _failed = false; });
+    setState(() {
+      _listening = true;
+      _failed = false;
+      _clearSuggestion();
+      _text.clear();
+    });
     String? words;
     try { words = await widget.listen!(); } catch (_) { words = null; }
     if (!mounted || !_listening) return;
     setState(() {
       _listening = false;
       _failed = words == null || words.trim().isEmpty;
-      if (!_failed) _text.text = meantCommand(words!, languageOf(context));
+      if (!_failed) {
+        // Preserve the recognizer's actual words. Only offer a separate
+        // suggestion; the action remains disabled until it is selected.
+        _text.text = words!;
+        _suggestedPhrase = suggestProjectVoiceCommand(_text.text, languageOf(context));
+      }
     });
   }
 
   @override
   Widget build(BuildContext context) {
     final t = T.of(context), language = languageOf(context);
-    final words = projectVoiceWords(language), action = parseProjectVoice(_text.text, language, buttons: {
+    final words = projectVoiceWords(language);
+    final actionText = _suggestionSelected && _suggestedPhrase != null
+        ? _suggestedPhrase! : _text.text;
+    final action = parseProjectVoice(actionText, language, buttons: {
       t.projectZip: ProjectVoiceAction.importZip,
       t.projectPick: ProjectVoiceAction.choose,
       t.projectSave: ProjectVoiceAction.saveAnswer,
@@ -157,14 +188,27 @@ class _ProjectVoiceDialogState extends State<_ProjectVoiceDialog> {
         Text(words.instructions),
         const SizedBox(height: 12),
         TextField(key: const Key('project-command-text'), controller: _text, enabled: !_listening,
-          onChanged: (_) => setState(() {}), decoration: InputDecoration(labelText: words.title)),
+          onChanged: (_) => setState(_clearSuggestion), decoration: InputDecoration(labelText: words.title)),
+        if (language == 'bn' && !_listening && _suggestedPhrase != null) ...[
+          const SizedBox(height: 8),
+          const Text('আপনি কি এই কমান্ডটি বলতে চেয়েছেন?'),
+          ChoiceChip(
+            key: const Key('project-command-suggestion'),
+            label: Text(_suggestedPhrase!),
+            selected: _suggestionSelected,
+            onSelected: (selected) => setState(() => _suggestionSelected = selected),
+          ),
+        ],
         if (widget.listen != null) IconButton(
           key: const Key('project-command-mic'), tooltip: t.listen,
           onPressed: _listening ? null : _listen, icon: const Icon(Icons.mic)),
         if (_listening) const LinearProgressIndicator(),
         if (_failed) Text(t.cannotListen),
         for (final phrase in words.phrases) TextButton(
-          onPressed: _listening ? null : () => setState(() => _text.text = phrase), child: Text(phrase)),
+          onPressed: _listening ? null : () => setState(() {
+            _clearSuggestion();
+            _text.text = phrase;
+          }), child: Text(phrase)),
       ]),
       actions: [
         TextButton(

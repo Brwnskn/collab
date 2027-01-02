@@ -764,5 +764,7 @@
   "projectLast": "Rassemble maintenant toutes les parties.",
   "projectPartly": "Arrêté après {done} parties sur {all}.",
   "projectAll": "Tout sélectionner dans la liste",
-  "projectAsk": "Écris d’abord ta question."
+  "projectAsk": "Écris d’abord ta question.",
+  "autoSeatLabel": "IA automatiques dans les nouveaux chats",
+  "autoSeatNote": "Par défaut, une IA avec une option de clé gratuite. Choisis de zéro au maximum de ton appareil. Les IA uniquement payantes ne sont pas ajoutées automatiquement ; ton fournisseur peut facturer selon ton forfait."
 }

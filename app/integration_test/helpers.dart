@@ -118,6 +118,11 @@ Future<void> firstUse(WidgetTester tester) async {
   await press(tester, find.byKey(const Key('agreeTerms')));
   await waitFor(tester, find.text('What should they work on?'));
   await picture(tester, '1-new');
+  // A new table starts with one AI. This integration exercise needs three.
+  await press(tester, find.byKey(const Key('openField')));
+  await press(tester, find.byKey(const Key('ai-gemini-flash')));
+  await press(tester, find.byKey(const Key('ai-mistral-small')));
+  await closePanel(tester);
 
   await say(tester, 'Plan a sale for a bike shop');
   await waitFor(tester, find.textContaining('with no source'));

@@ -76,6 +76,11 @@ extension TeamWork on Workspace {
   void startTeam() {
     final c = current!;
     if (busy || (c.team?.going ?? false)) return;
+    if (c.seats.isEmpty) {
+      blockedBy = 'no_ai';
+      changed();
+      return;
+    }
     blockedBy = null;
     if (!canRunBots(dispatcherOf(c))) {
       blockedBy = 'needs_key';

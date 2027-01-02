@@ -764,5 +764,7 @@
   "projectLast": "Pane nüüd kõik osad kokku.",
   "projectPartly": "Peatatud pärast {done}. osa {all}-st.",
   "projectAll": "Vali kõik näidatud",
-  "projectAsk": "Kirjuta kõigepealt oma küsimus."
+  "projectAsk": "Kirjuta kõigepealt oma küsimus.",
+  "autoSeatLabel": "TI-d uues vestluses",
+  "autoSeatNote": "Vaikimisi üks tasuta võtme võimalusega TI. Vali nullist seadme maksimumini. Tasulisi TI-sid ei lisata automaatselt; teenusepakkuja võib sinu paketi alusel tasu võtta."
 }

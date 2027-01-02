@@ -764,5 +764,7 @@
   "projectLast": "Teraz daj všetky časti dokopy.",
   "projectPartly": "Zastavené po {done} z {all} častí.",
   "projectAll": "Vybrať všetky zobrazené",
-  "projectAsk": "Najprv napíš svoju otázku."
+  "projectAsk": "Najprv napíš svoju otázku.",
+  "autoSeatLabel": "AI v novom chate",
+  "autoSeatNote": "Predvolene jedna AI s možnosťou bezplatného kľúča. Vyber od nuly po maximum zariadenia. Výlučne platené AI sa nepridávajú automaticky; poskytovateľ môže účtovať poplatky podľa tvojho plánu."
 }

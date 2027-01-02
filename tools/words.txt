@@ -709,3 +709,5 @@ projectLast|Now bring all the parts together.|Füge jetzt alle Teile zusammen.
 projectPartly|Stopped after {done} of {all} parts.|Nach {done} von {all} Teilen angehalten.
 projectAll|Select all that are shown|Alle angezeigten auswählen
 projectAsk|Write your question first.|Schreib zuerst deine Frage.
+autoSeatLabel|Automatic AI seats in new chats|KIs in einem neuen Chat
+autoSeatNote|Default: one AI with a free-key option. Choose zero up to your device’s maximum. Paid-only AIs are never added automatically; your key provider may charge according to your plan.|Standardmäßig eine KI mit kostenlosem Schlüsselangebot. Wähle null bis zum Gerätemaximum. Kostenpflichtige KIs werden nicht automatisch hinzugefügt; dein Anbieter kann je nach Tarif Gebühren berechnen.

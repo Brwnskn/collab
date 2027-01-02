@@ -183,6 +183,11 @@ Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Va
   final w = Workspace(vault ?? Vault(null, MemoryStore()),
       practice: true, clock: clock ?? () => DateTime(2026, 12, 25, 12), makeClient: client, practicePause: Duration.zero);
   await w.open();
+  // These legacy group-chat tests request three AIs explicitly.
+  if (vault == null) {
+    w.setAutoSeats(3);
+    w.newChat(notify: false);
+  }
   addTearDown(w.dispose);
   return w;
 }
@@ -204,14 +209,21 @@ Future<World> open(WidgetTester tester, {Size size = const Size(1400, 950), bool
     for (final ai in ['chatgpt', 'claude', 'gemini']) {
       await world.w.addKey(ai, 'a-key');
     }
-    world.w
-      ..seatKeyed()
-      ..finishSetup();
+    // Explicitly seat the paid participants for group tests.
+    for (final ai in ['chatgpt', 'claude', 'gemini']) {
+      world.w.seat(ai);
+    }
+    world.w.finishSetup();
     world.w.current!.lead = 'chatgpt';
   }
   if (signIn) world.w.settings.agreed = agreementVersion;
   await world.session.begin();
   await tester.pumpAndSettle();
+  if (!keys) {
+    world.w.setAutoSeats(3);
+    world.w.newChat();
+    await tester.pumpAndSettle();
+  }
   return world;
 }
 
@@ -600,7 +612,9 @@ void main() {
       expect(c.seats.length, 2, reason: 'an AI without a key cannot join');
       w.toggleAi(c, 'mistral-small');
       w.toggleAi(c, 'gpt-oss');
-      expect(c.seats.length, 1, reason: 'a chat always keeps one AI');
+      expect(c.seats, isEmpty, reason: 'the last AI can be removed');
+      expect(await w.send('No AI is seated'), isFalse);
+      expect(w.blockedBy, 'no_ai');
     });
 
     test('stop works, and one AI failing does not stop the others', () async {
@@ -1355,8 +1369,10 @@ void main() {
           });
       final w = Workspace(Vault(null, MemoryStore()), clock: () => DateTime(2026, 12, 25, 12), makeClient: client)
         ..relay = Relay(Uri.parse('https://server.test'), () => 't', client);
-      w.settings.watchdog = false;
       await w.open();
+      w.setAutoSeats(3);
+      w.newChat(notify: false);
+      w.settings.watchdog = false;
       addTearDown(w.dispose);
       return (w, seen);
     }
@@ -2060,7 +2076,7 @@ void main() {
       expect(w.builtIn, isEmpty);
       expect(w.mustSetUp, isTrue);
       expect(await w.send('Hello'), isFalse);
-      expect(w.blockedBy, 'needs_key');
+      expect(w.blockedBy, 'no_ai');
       expect(w.current!.messages, isEmpty, reason: 'no canned answers');
 
       await w.addKey('gpt-oss', 'groq-key');
@@ -2070,6 +2086,8 @@ void main() {
       expect(w.modelOf('mistral-small'), 'mistral-small-latest');
       expect(w.keyModels['mistral-small'], ['mistral-large-latest', 'mistral-small-latest']);
       w.seatKeyed();
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss']);
+      expect(w.seat('mistral-small'), isTrue); // Explicit selection, not automatic.
       w.settings
         ..rounds = 1
         ..watchdog = false;
@@ -2093,7 +2111,7 @@ void main() {
       expect(await w.send('Hello'), isFalse);
       expect(w.blockedBy, 'limit');
       await w.addKey('mistral-small', 'b');
-      w.seatKeyed();
+      expect(w.seat('mistral-small'), isTrue);
       expect(await w.send('Hello'), isTrue);
     });
 
@@ -2280,7 +2298,11 @@ void main() {
         await tester.pumpAndSettle();
       }
       await tap(tester, find.byKey(const Key('setupNext')));
-      expect(w.current!.seats.map((s) => s.ai), ['gemini', 'gpt-oss', 'mistral-small']);
+      expect(w.current!.seats.map((s) => s.ai), ['gpt-oss']);
+      // Test all three companies after explicitly selecting them.
+      expect(w.seat('gemini'), isTrue);
+      expect(w.seat('mistral-small'), isTrue);
+      await tester.pumpAndSettle();
       expect(find.byKey(const Key('setupDone')), findsNothing, reason: 'nobody goes on before an AI has answered');
       await everyLanguage('try');
       await tester.ensureVisible(find.byKey(const Key('tryIt')));

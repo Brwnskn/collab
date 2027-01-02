@@ -764,5 +764,7 @@
   "projectLast": "Most illeszd össze az összes részt.",
   "projectPartly": "Leállt {done} rész után, összesen {all} volt.",
   "projectAll": "Az összes látható kijelölése",
-  "projectAsk": "Először írd le a kérdésed."
+  "projectAsk": "Először írd le a kérdésed.",
+  "autoSeatLabel": "MI-k új beszélgetésben",
+  "autoSeatNote": "Alapértelmezésben egy ingyenes kulcsot kínáló MI. Válassz nullától az eszköz maximumáig. A csak fizetős MI-k nem kerülnek be automatikusan; a szolgáltató a csomagod szerint számlázhat."
 }

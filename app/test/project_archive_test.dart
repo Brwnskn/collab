@@ -207,6 +207,20 @@ void main() {
     });
     expect(await workspace.reviewProject(chat, 'Again', batches, last: 'Now all together.'), lessThan(3));
     expect(chat.messages.where((m) => m.text == 'Again\nNow all together.'), isEmpty);
+    // An AI that comes to the table on the way was not in the question, so no more files go out.
+    var joined = false;
+    void join() {
+      if (joined || workspace.review != (2, 3) || workspace.busy) return;
+      joined = true;
+      chat.seats.add(Seat(['claude', 'grok', 'chatgpt', 'gemini'].firstWhere((a) => !chat.seats.any((s) => s.ai == a))));
+    }
+
+    workspace.addListener(join);
+    expect(await workspace.reviewProject(chat, 'Somebody new', batches, last: 'Now all together.'), 1);
+    expect(joined, isTrue);
+    expect(chat.messages.where((m) => m.text == 'Somebody new (2/3)'), isEmpty);
+    workspace.removeListener(join);
+    chat.seats.removeLast();
     // A version that is gone sends nothing.
     await workspace.removeProjectVersion(project, version, workspace.visit);
     final before = chat.messages.length;
@@ -228,6 +242,7 @@ void main() {
     addTearDown(w.dispose);
     await w.open();
     await w.addKey('chatgpt', 'a-key');
+    expect(w.seat('chatgpt'), isTrue);
     w
       ..seatKeyed()
       ..finishSetup();
