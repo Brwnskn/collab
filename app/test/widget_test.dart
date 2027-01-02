@@ -182,7 +182,8 @@ class World {
 Future<void> _sweep(Directory folder) async {
   for (var i = 0; i < 20; i++) {
     try {
-      return await folder.delete(recursive: true);
+      await folder.delete(recursive: true);
+      return;
     } on FileSystemException {
       await Future<void>.delayed(const Duration(milliseconds: 100));
     }
