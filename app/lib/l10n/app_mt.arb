@@ -764,5 +764,7 @@
   "projectLast": "Issa għaqqad il-partijiet kollha.",
   "projectPartly": "Waqaf wara {done} minn {all} partijiet.",
   "projectAll": "Agħżel dawk kollha li jidhru",
-  "projectAsk": "L-ewwel ikteb il-mistoqsija tiegħek."
+  "projectAsk": "L-ewwel ikteb il-mistoqsija tiegħek.",
+  "autoSeatLabel": "IA f’chat ġdid",
+  "autoSeatNote": "B’mod awtomatiku, IA waħda b’għażla ta’ ċavetta bla ħlas. Agħżel minn żero sal-massimu tal-apparat. IA bi ħlas biss ma jiżdidux awtomatikament; il-fornitur jista’ jitlob ħlas skont il-pjan tiegħek."
 }

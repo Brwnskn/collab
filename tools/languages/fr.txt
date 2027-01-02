@@ -785,3 +785,5 @@
 1006|C’est ton tour. Ouvre CollabRater et connecte-toi avec cette adresse.
 1007|Ton compte CollabRater sera bientôt supprimé
 1008|Tu n’as pas utilisé CollabRater depuis plus de 5 mois. Les comptes qui ne sont pas utilisés pendant 6 mois sont supprimés.\n\nDate de suppression : {date}\n\nPour garder ton compte, ouvre CollabRater et connecte-toi avant ce jour. Si tu n’en veux plus, tu n’as rien à faire.\n\nLes discussions sur ton appareil ne sont pas supprimées.
+789|IA automatiques dans les nouveaux chats
+790|Par défaut, une IA avec une option de clé gratuite. Choisis de zéro au maximum de ton appareil. Les IA uniquement payantes ne sont pas ajoutées automatiquement ; ton fournisseur peut facturer selon ton forfait.

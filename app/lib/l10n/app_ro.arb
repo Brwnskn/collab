@@ -764,5 +764,7 @@
   "projectLast": "Acum pune toate părțile împreună.",
   "projectPartly": "Oprit după {done} din {all} părți.",
   "projectAll": "Selectează tot ce se vede",
-  "projectAsk": "Scrie mai întâi întrebarea."
+  "projectAsk": "Scrie mai întâi întrebarea.",
+  "autoSeatLabel": "IA în conversații noi",
+  "autoSeatNote": "Implicit, un IA cu opțiune de cheie gratuită. Alege de la zero la maximul dispozitivului. IA disponibile doar contra cost nu sunt adăugate automat; furnizorul poate percepe taxe conform planului tău."
 }

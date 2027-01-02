@@ -212,10 +212,12 @@ class _SetupPageState extends State<SetupPage> {
     final live = w.live;
     return [
       Text(t.setupTryBody),
+      if (w.current!.seats.isEmpty)
+        OutlinedButton(onPressed: () => showPicker(context, w, showPaid: true), child: Text(t.chooseAis)),
       TextField(key: const Key('tryQuestion'), controller: _question, minLines: 1, maxLines: 4),
       FilledButton.tonal(
         key: const Key('tryIt'),
-        onPressed: w.busy ? null : _try,
+        onPressed: w.busy || w.current!.seats.isEmpty ? null : _try,
         child: Text(w.busy ? (w.thinking == null ? t.checking : t.isThinking(aiById(w.thinking!).name)) : t.send),
       ),
       for (final m in [..._answers, if (live != null && live.text.isNotEmpty && !_answers.contains(live)) live])

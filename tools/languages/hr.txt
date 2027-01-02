@@ -781,3 +781,5 @@
 1006|Na redu si. Otvori CollabRater i prijavi se ovom e-poštom.
 1007|Tvoj CollabRater račun uskoro će se izbrisati
 1008|CollabRater ne koristiš više od 5 mjeseci. Računi koji se ne koriste 6 mjeseci brišu se.\n\nDatum brisanja: {date}\n\nAko želiš zadržati račun, otvori CollabRater i prijavi se prije tog dana. Ako ga više ne želiš, ne moraš ništa učiniti.\n\nRazgovori na tvojem uređaju ne brišu se.
+789|AI u novom razgovoru
+790|Zadano jedna AI s mogućnošću besplatnog ključa. Odaberi od nule do maksimuma uređaja. Isključivo plaćene AI ne dodaju se automatski; pružatelj može naplatiti prema tvom planu.

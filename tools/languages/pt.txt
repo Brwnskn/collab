@@ -785,3 +785,5 @@
 1006|É a tua vez. Abre o CollabRater e inicia sessão com este e-mail.
 1007|A tua conta CollabRater vai ser eliminada em breve
 1008|Não usas o CollabRater há mais de 5 meses. As contas que não são usadas durante 6 meses são eliminadas.\n\nData de eliminação: {date}\n\nPara manteres a tua conta, abre o CollabRater e inicia sessão antes desse dia. Se já não a queres, não precisas de fazer nada.\n\nAs conversas no teu dispositivo não são eliminadas.
+789|IA automáticas em novas conversas
+790|Por predefinição, uma IA com opção de chave gratuita. Escolhe de zero ao máximo do dispositivo. IA exclusivamente pagas não são adicionadas automaticamente; o fornecedor pode cobrar conforme o teu plano.

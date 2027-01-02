@@ -785,3 +785,5 @@
 1006|Je bent aan de beurt. Open CollabRater en log in met dit e-mailadres.
 1007|Je CollabRater-account wordt binnenkort verwijderd
 1008|Je hebt CollabRater al meer dan 5 maanden niet gebruikt. Accounts die 6 maanden niet worden gebruikt, worden verwijderd.\n\nVerwijderdatum: {date}\n\nWil je je account houden, open dan CollabRater en meld je vóór die dag aan. Wil je het niet meer, dan hoef je niets te doen.\n\nDe chats op je apparaat worden niet verwijderd.
+789|Automatische AI’s in nieuwe chats
+790|Standaard één AI met een gratis sleuteloptie. Kies van nul tot het maximum van je apparaat. Uitsluitend betaalde AI’s worden niet automatisch toegevoegd; je aanbieder kan kosten rekenen volgens je abonnement.

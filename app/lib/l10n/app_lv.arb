@@ -764,5 +764,7 @@
   "projectLast": "Tagad saliec visas daļas kopā.",
   "projectPartly": "Apturēts pēc {done} no {all} daļām.",
   "projectAll": "Atlasīt visus redzamos",
-  "projectAsk": "Vispirms uzraksti jautājumu."
+  "projectAsk": "Vispirms uzraksti jautājumu.",
+  "autoSeatLabel": "MI jaunā sarunā",
+  "autoSeatNote": "Pēc noklusējuma viens MI ar bezmaksas atslēgas iespēju. Izvēlies no nulles līdz ierīces maksimumam. Tikai maksas MI netiek pievienoti automātiski; pakalpojuma sniedzējs var iekasēt maksu atbilstoši tavam plānam."
 }

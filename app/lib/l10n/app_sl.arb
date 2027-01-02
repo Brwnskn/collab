@@ -764,5 +764,7 @@
   "projectLast": "Zdaj združi vse dele.",
   "projectPartly": "Ustavljeno po {done} od {all} delov.",
   "projectAll": "Izberi vse prikazane",
-  "projectAsk": "Najprej napiši vprašanje."
+  "projectAsk": "Najprej napiši vprašanje.",
+  "autoSeatLabel": "UI v novem klepetu",
+  "autoSeatNote": "Privzeto ena UI z možnostjo brezplačnega ključa. Izberi od nič do največjega števila naprave. Izključno plačljive UI se ne dodajajo samodejno; ponudnik lahko zaračuna po tvojem paketu."
 }

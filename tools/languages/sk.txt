@@ -781,3 +781,5 @@
 1006|Si na rade. Otvor CollabRater a prihlás sa týmto e-mailom.
 1007|Tvoj účet CollabRater bude čoskoro vymazaný
 1008|CollabRater nepoužívaš už viac ako 5 mesiacov. Účty, ktoré sa 6 mesiacov nepoužívajú, sa vymazávajú.\n\nDátum vymazania: {date}\n\nAk si chceš účet nechať, otvor CollabRater a prihlás sa pred týmto dňom. Ak ho už nechceš, nemusíš robiť nič.\n\nČety na tvojom zariadení sa nevymažú.
+789|AI v novom chate
+790|Predvolene jedna AI s možnosťou bezplatného kľúča. Vyber od nuly po maximum zariadenia. Výlučne platené AI sa nepridávajú automaticky; poskytovateľ môže účtovať poplatky podľa tvojho plánu.

@@ -242,6 +242,7 @@ void main() {
     addTearDown(w.dispose);
     await w.open();
     await w.addKey('chatgpt', 'a-key');
+    expect(w.seat('chatgpt'), isTrue);
     w
       ..seatKeyed()
       ..finishSetup();

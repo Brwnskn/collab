@@ -365,6 +365,8 @@
   "freeTip": "Du hast jede Woche 10 kostenlose Stunden. Nutze sie auf einmal oder etwa 1 Stunde und 26 Minuten am Tag. Wenn sie aufgebraucht sind, stoppt der Chat bis Montag, außer du hast den bezahlten Tarif.",
   "color": "Farbe",
   "more": "Mehr",
+  "autoSeatLabel": "KIs in einem neuen Chat",
+  "autoSeatNote": "Standardmäßig eine KI mit kostenlosem Schlüsselangebot. Wähle null bis zum Gerätemaximum. Kostenpflichtige KIs werden nicht automatisch hinzugefügt; dein Anbieter kann je nach Tarif Gebühren berechnen.",
   "roundTable": "Runder Tisch",
   "host": "Gastgeber",
   "recentChats": "Letzte Chats",

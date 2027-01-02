@@ -764,5 +764,7 @@
   "projectLast": "Kokoa nyt kaikki osat yhteen.",
   "projectPartly": "Pysähtyi, kun {done} osaa {all}:sta oli tehty.",
   "projectAll": "Valitse kaikki näkyvät",
-  "projectAsk": "Kirjoita ensin kysymyksesi."
+  "projectAsk": "Kirjoita ensin kysymyksesi.",
+  "autoSeatLabel": "Tekoälyt uudessa keskustelussa",
+  "autoSeatNote": "Oletuksena yksi tekoäly, jolle on tarjolla ilmainen avain. Valitse nollasta laitteen enimmäismäärään. Maksullisia tekoälyjä ei lisätä automaattisesti; palveluntarjoaja voi veloittaa tilauksesi mukaan."
 }

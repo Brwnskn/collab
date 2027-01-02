@@ -192,6 +192,7 @@ void main() {
     addTearDown(w.dispose);
     await w.open();
     await w.addKey('chatgpt', 'a-key');
+    expect(w.seat('chatgpt'), isTrue);
     w
       ..seatKeyed()
       ..finishSetup()
@@ -202,6 +203,7 @@ void main() {
     expect(sent.join(), contains(rule));
     sent.clear();
     w.newChat();
+    expect(w.seat('chatgpt'), isTrue);
     await w.send('Write a poem about my dog');
     expect(sent.where((s) => !s.contains('You check a chat for safety')), isNotEmpty, reason: 'the AI was really asked');
     expect(sent.join(), isNot(contains(rule)));

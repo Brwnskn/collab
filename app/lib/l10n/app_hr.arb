@@ -764,5 +764,7 @@
   "projectLast": "Sada spoji sve dijelove.",
   "projectPartly": "Zaustavljeno nakon {done} od {all} dijelova.",
   "projectAll": "Odaberi sve prikazane",
-  "projectAsk": "Najprije napiši pitanje."
+  "projectAsk": "Najprije napiši pitanje.",
+  "autoSeatLabel": "AI u novom razgovoru",
+  "autoSeatNote": "Zadano jedna AI s mogućnošću besplatnog ključa. Odaberi od nule do maksimuma uređaja. Isključivo plaćene AI ne dodaju se automatski; pružatelj može naplatiti prema tvom planu."
 }

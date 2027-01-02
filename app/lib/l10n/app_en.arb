@@ -628,6 +628,8 @@
   "freeTip": "You have 10 free hours every week. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday, unless you have the paid plan.",
   "color": "Color",
   "more": "More",
+  "autoSeatLabel": "Automatic AI seats in new chats",
+  "autoSeatNote": "Default: one AI with a free-key option. Choose zero up to your device’s maximum. Paid-only AIs are never added automatically; your key provider may charge according to your plan.",
   "roundTable": "Round Table",
   "host": "Host",
   "recentChats": "Recent chats",

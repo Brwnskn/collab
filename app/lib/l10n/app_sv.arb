@@ -764,5 +764,7 @@
   "projectLast": "Sätt nu ihop alla delar.",
   "projectPartly": "Stoppade efter {done} av {all} delar.",
   "projectAll": "Välj alla som visas",
-  "projectAsk": "Skriv din fråga först."
+  "projectAsk": "Skriv din fråga först.",
+  "autoSeatLabel": "Automatiska AI:er i nya chattar",
+  "autoSeatNote": "Som standard en AI med möjlighet till gratis nyckel. Välj från noll till enhetens maxantal. AI:er som enbart är betalda läggs inte till automatiskt; leverantören kan ta betalt enligt ditt abonnemang."
 }

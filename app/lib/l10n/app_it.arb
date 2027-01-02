@@ -764,5 +764,7 @@
   "projectLast": "Ora metti insieme tutte le parti.",
   "projectPartly": "Fermato dopo {done} parti su {all}.",
   "projectAll": "Seleziona tutti quelli mostrati",
-  "projectAsk": "Scrivi prima la tua domanda."
+  "projectAsk": "Scrivi prima la tua domanda.",
+  "autoSeatLabel": "IA automatiche nelle nuove chat",
+  "autoSeatNote": "Per impostazione predefinita, un’IA con opzione di chiave gratuita. Scegli da zero al massimo del dispositivo. Le IA solo a pagamento non vengono aggiunte automaticamente; il fornitore può addebitare costi in base al tuo piano."
 }

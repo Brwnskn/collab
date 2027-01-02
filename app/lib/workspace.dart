@@ -496,10 +496,18 @@ class Workspace extends ChangeNotifier {
   ({String ai, String heard})? cutOff;
   bool get hasAnyKey => _keys.isNotEmpty || _lockedKeys != null;
   bool get mustSetUp => needsKeys && ready && (!settings.setUp || !hasAnyKey);
-  /// The AI at a table where nobody else can sit. One that its company has taken away never is.
-  String get _firstAi => needsKeys
-      ? [..._keys.keys, 'gemini', for (final a in everyAi) a.id].firstWhere((a) => !isGone(a), orElse: () => 'gemini')
-      : [for (final a in [...builtIn, ...everyAi]) a.id].firstWhere((a) => !isGone(a), orElse: () => builtIn.first.id);
+  /// Automatic seating is limited to the built-in choices or the region's
+  /// free-key providers. A free-key provider may still bill a user's paid key.
+  bool _autoEligible(String ai) => !isGone(ai) && usable(ai) &&
+      (needsKeys ? freeKeysIn(region).contains(ai) : builtIn.any((a) => a.id == ai));
+
+  int get autoSeatCount => settings.autoSeats.clamp(0, seatLimit).toInt();
+
+  void setAutoSeats(int count) {
+    if (busy || review != null) return;
+    settings.autoSeats = count.clamp(0, seatLimit).toInt();
+    changed(now: true);
+  }
 
   /// Where the user lives. The country itself is only known when the device says so.
   void setPlace(String place) {
@@ -509,16 +517,16 @@ class Workspace extends ChangeNotifier {
     changed();
   }
 
-  /// Puts the AIs that have a key into the chat, three to begin with. The user can add as many as he wants.
+  /// Called by onboarding after keys are ready. Keep explicitly chosen seats;
+  /// fill only from free-key providers, never a paid fallback.
   void seatKeyed() {
     final c = current!;
-    final have = [for (final a in [...freeKey, ...ownKey, ...joined]) if (hasKey(a.id) && !isGone(a.id)) a.id];
-    final keep = [for (final s in c.seats) if (hasKey(s.ai) && !isGone(s.ai)) s];
-    c.seats = [...keep, for (final a in have) if (!keep.any((s) => s.ai == a)) Seat(a)].take(min(seatLimit, max(_toBegin, keep.length))).toList();
+    if (busy || review != null) return;
+    final keep = [for (final s in c.seats) if (usable(s.ai) && !isGone(s.ai)) s];
+    c.seats = [...keep, for (final a in _defaultTeam()) if (!keep.any((s) => s.ai == a)) Seat(a)]
+        .take(min(seatLimit, max(autoSeatCount, keep.length))).toList();
     _fixTeam(c);
-    // GPT-OSS can search the web and answers often on a free key, so it takes the first seat at a new table.
-    if (c.messages.isEmpty && c.seats.any((s) => s.ai == 'gpt-oss')) c.lead = 'gpt-oss';
-    settings.team = [c.lead, for (final s in c.seats) if (s.ai != c.lead) s.ai];
+    settings.team = [for (final s in c.inOrder) s.ai];
     changed();
   }
 
@@ -717,28 +725,32 @@ class Workspace extends ChangeNotifier {
   // --- Chats ---
 
   List<String> _defaultTeam() {
-    final team = [for (final a in settings.team) if (usable(a) && !isGone(a)) a].take(seatLimit).toList();
-    for (final a in builtIn) {
-      if (team.length >= seatLimit) break;
-      if (!team.contains(a.id) && !isGone(a.id) && settings.team.length > team.length) team.add(a.id);
-    }
-    return team.isEmpty ? [_firstAi] : team;
+    final candidates = <String>{
+      ...settings.team,
+      'gpt-oss',
+      ...freeKeysIn(region),
+      for (final a in builtIn) a.id,
+    };
+    return candidates.where(_autoEligible).take(autoSeatCount).toList();
   }
 
   /// An empty chat that is still there is used again, unless it has to be a [fresh] one.
   Chat newChat({bool temporary = false, String? project, bool notify = true, bool fresh = false}) {
-    final empty = fresh ? null : chats.where((c) => c.messages.isEmpty && c.temporary == temporary && c.project == project).firstOrNull;
     final team = _defaultTeam();
-    // The empty chat that is still there may have been made before the AI went.
-    if (empty != null && empty.seats.any((s) => isGone(s.ai))) {
+    final empty = fresh ? null : chats.where((c) => c.messages.isEmpty && c.privates.isEmpty &&
+        c.plan.isEmpty && c.quick.isEmpty && c.team == null && c.title.isEmpty && !c.pinned &&
+        c.seats.every((s) => s.job.trim().isEmpty) && c.temporary == temporary &&
+        c.project == project).firstOrNull;
+    // Only reuse a genuinely blank chat; do not change saved conversations.
+    if (empty != null) {
       empty.seats = [for (final a in team) Seat(a)];
-      empty.lead = team.first;
+      empty.lead = team.firstOrNull ?? '';
     }
     final chat = empty ??
         Chat(
           title: '',
           seats: [for (final a in team) Seat(a)],
-          lead: team.first,
+          lead: team.firstOrNull ?? '',
           web: settings.web,
           temporary: temporary,
           project: project,
@@ -932,8 +944,6 @@ class Workspace extends ChangeNotifier {
   void _fixTeam(Chat c) {
     c.seats.removeWhere((s) => !usable(s.ai) && !((needsKeys || aiById(s.ai).own) && keysLocked));
     _fitTable(c);
-    if (c.seats.isEmpty) c.seats.add(Seat(_firstAi));
-    if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
   }
 
   /// A chat from a larger device may have more AIs than fit here. Those without a key leave first, then the last ones. The one that leads stays.
@@ -944,8 +954,7 @@ class Workspace extends ChangeNotifier {
       c.seats.remove(s);
       _note(c, s.ai, 'left');
     }
-    if (c.seats.isEmpty) c.seats.add(Seat(_firstAi));
-    if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.first.ai;
+    if (!c.seats.any((s) => s.ai == c.lead)) c.lead = c.seats.firstOrNull?.ai ?? '';
     while (c.seats.length > seatLimit) {
       var out = c.seats.lastIndexWhere((s) => s.ai != c.lead && !usable(s.ai));
       if (out < 0) out = c.seats.lastIndexWhere((s) => s.ai != c.lead);
@@ -953,21 +962,16 @@ class Workspace extends ChangeNotifier {
     }
   }
 
-  /// A new table begins with this many AIs.
-  static const _toBegin = 3;
-
   /// How many AIs fit at the table on this device, the same on every plan. main.dart asks the device: table_size.dart.
   int seatLimit = TableSize.usual;
 
-  /// Adds or removes an AI. A chat always keeps one.
+  /// Adds or removes an AI, including the last one.
   void toggleAi(Chat c, String ai) {
     if (busy) return;
     final at = c.seats.indexWhere((s) => s.ai == ai);
     if (at >= 0) {
-      if (c.seats.length > 1) {
-        c.seats.removeAt(at);
-        _note(c, ai, 'left');
-      }
+      c.seats.removeAt(at);
+      _note(c, ai, 'left');
     } else if (c.seats.length < seatLimit && usable(ai)) {
       c.seats.add(Seat(ai));
       _note(c, ai, 'joined');
@@ -1645,6 +1649,11 @@ class Workspace extends ChangeNotifier {
       return false;
     }
     blockedBy = null;
+    if (c.seats.isEmpty) {
+      blockedBy = 'no_ai';
+      notifyListeners();
+      return false;
+    }
     final artist = way == 'picture' ? drawer(to) : null;
     if (way == 'picture' && artist == null) {
       blockedBy = 'picture_key';
@@ -2236,6 +2245,11 @@ class Workspace extends ChangeNotifier {
   Future<void> _run(Future<void> Function(Chat) job) async {
     final c = current;
     if (c == null || busy) return;
+    if (c.seats.isEmpty) {
+      blockedBy = 'no_ai';
+      notifyListeners();
+      return;
+    }
     _busy = true;
     _stopped = false;
     _checkFailed = false;
@@ -2382,6 +2396,7 @@ class Workspace extends ChangeNotifier {
             ],
         // The AIs the user last chose for the table. A new chat that nobody touched changes nothing here.
         settings.team,
+        settings.autoSeats,
         [for (final d in docs) [d.id, d.title, d.content, d.project]],
         [for (final p in projects) [p.id, p.name, [for (final f in p.files) _fileMark(f)]]],
         [for (final b in bots) b.toJson()],

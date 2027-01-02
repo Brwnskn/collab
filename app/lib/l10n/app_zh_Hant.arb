@@ -764,5 +764,7 @@
   "projectLast": "現在把所有部分合在一起。",
   "projectPartly": "在 {all} 部分中的第 {done} 部分後停止。",
   "projectAll": "選取所有顯示的檔案",
-  "projectAsk": "請先寫下你的問題。"
+  "projectAsk": "請先寫下你的問題。",
+  "autoSeatLabel": "新聊天自動加入的 AI 數量",
+  "autoSeatNote": "預設加入一個提供免費金鑰選項的 AI。可選擇零到裝置上限。僅限付費的 AI 不會自動加入；金鑰提供商仍可能按你的方案收費。"
 }

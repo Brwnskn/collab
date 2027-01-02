@@ -977,6 +977,8 @@ Future<void> showSettings(BuildContext context, Workspace w, Session session, Sp
                 child: FilledButton.icon(key: const Key('addKeys'), onPressed: () => showKeys(context, w), icon: const Icon(Icons.add), label: Text(t.addKey)),
               ),
               heading(context, t.chat),
+              pick(t.autoSeatLabel, w.autoSeatCount, {for (var n = 0; n <= w.seatLimit; n++) n: '$n'}, w.setAutoSeats),
+              Text(t.autoSeatNote, style: soft(context)),
               pick(t.answerLanguage, s.answerLanguage, {'': t.sameAsWrite, for (final l in answerLanguages) l: l}, (v) => s.answerLanguage = v),
               pick(t.replyLength, s.length, {'short': t.short, 'medium': t.medium, 'long': t.long}, (v) => s.length = v),
               pick(t.rounds, s.rounds, {0: t.rounds0, 1: '1', 2: '2', 3: '3'}, (v) => s.rounds = v),
@@ -1530,7 +1532,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
         listenable: w,
         builder: (context, _) {
           final t = T.of(context);
-          final first = w.current!.seats.first.ai;
+          final first = w.current!.seats.firstOrNull?.ai;
           return Gap([
             Text(t.testToolsBody),
             if (talkTimes.words != null) Text(t.talkTimes(_seconds(talkTimes.words), _seconds(talkTimes.answer), _seconds(talkTimes.sound)), key: const Key('talkTimes')),
@@ -1559,7 +1561,7 @@ Future<void> showTestTools(BuildContext context, Workspace w) => showPanel(
                 },
                 child: Text(t.testReset)),
             OutlinedButton(
-                onPressed: () {
+                onPressed: first == null ? null : () {
                   PracticeAi.usedUp.add(first);
                   tell(context, t.testRanOut(aiById(first).name));
                 },

@@ -764,5 +764,7 @@
   "projectLast": "Cuir na codanna go léir le chéile anois.",
   "projectPartly": "Stoptha tar éis {done} as {all} cuid.",
   "projectAll": "Roghnaigh gach ceann atá ar taispeáint",
-  "projectAsk": "Scríobh do cheist ar dtús."
+  "projectAsk": "Scríobh do cheist ar dtús.",
+  "autoSeatLabel": "IS i gcomhrá nua",
+  "autoSeatNote": "IS amháin le rogha eochrach saor in aisce de réir réamhshocraithe. Roghnaigh ó náid go huasmhéid an ghléis. Ní chuirtear IS íoctha leis go huathoibríoch; féadfaidh an soláthraí táille a ghearradh de réir do phlean."
 }
