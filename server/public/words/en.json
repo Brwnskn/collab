@@ -56,7 +56,7 @@
 "helpWhat": [
 "What a key is",
 "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use.",
-"CollabRater can’t run without a key. A key is a long code from an AI company, and it connects CollabRater to that company’s AI. A subscription such as ChatGPT Plus does not include a key. Keys are set up separately, on the company’s key page.",
+"The free CollabRater Tutor requires no API key and answers only questions related to using CollabRater. For general AI work, you must activate your own API key. A key is a code from an AI company that connects CollabRater to that company's AI. A subscription such as ChatGPT Plus does not include an API key. Keys are set up separately through the AI provider.",
 "With a key, that AI can take a seat at your table. You can ask it questions, talk with it out loud, and have it write and check your work with the others. The key is yours. Your questions go straight to that AI company, and CollabRater adds nothing to its price.",
 "You make a key once for each company, not for each question. It is stored locked on your device and never goes to CollabRater. If you want to stop, delete the key on the company’s website. Then it no longer works anywhere. This is not the passkey that phones use for signing in without a password.",
 "CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use."
@@ -76,7 +76,7 @@
 "Who is responsible for your keys",
 "You are. CollabRater doesn’t give out keys and isn’t responsible for them, for how they are used or for what they cost. Follow the rules of the company that gave you the key, and never share it."
 ],
-"keyNeeded": "CollabRater can’t run without a key. Every AI here works on your own key, which you get from the company that runs it.",
+"keyNeeded": "The free CollabRater Tutor helps you learn the application without an API key. For general AI work, you must activate your own API key, obtained from your chosen AI provider.",
 "language": "Language",
 "leftPay": "You left before paying. You have not been charged.",
 "legalNotice": "Legal notice",

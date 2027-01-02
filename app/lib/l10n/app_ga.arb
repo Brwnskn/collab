@@ -328,7 +328,7 @@
   "testCopyKeys": "Cóip thástála. Is fíorfhreagraí iad freagraí do chuid IS. Ní sheoltar aon ríomhphost agus ní ghlacann CollabRater le híocaíochtaí.",
   "setupStep": "Céim {n} as {all}",
   "setupLesson": "Ar dtús teastaíonn eochair IS uait",
-  "keyNeeded": "Ní oibríonn CollabRater gan eochair. Úsáideann gach IS anseo d’eochair féin, a fhaigheann tú ón gcomhlacht a ritheann í.",
+  "keyNeeded": "Múineann teagascóir saor in aisce CollabRater duit conas an aip a úsáid agus ní fhreagraíonn sé ach ceisteanna faoin gcabhair, gan eochair API. Le haghaidh obair ghinearálta IS, gníomhachtaigh d’eochair API féin ón soláthraí IS a roghnaíonn tú.",
   "keyWhat": "Is pasfhocal fada í eochair a nascann CollabRater le IS. Cruthaíonn tú í uair amháin ar shuíomh an chomhlachta, cóipeálann tú í agus greamaíonn tú anseo í. Tugann roinnt comhlachtaí saor in aisce í. Gearrann comhlachtaí eile táille ar an méid a úsáideann tú.",
   "keyDuty": "Is leatsa do chuid eochracha. Ní eisíonn CollabRater eochracha agus níl sé freagrach astu, as a n-úsáid ná as a gcostas. Lean rialacha an chomhlachta a thug an eochair duit agus ná roinn riamh í.",
   "setupLook": "Cuir in oiriúint duit féin é",

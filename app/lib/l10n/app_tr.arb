@@ -328,7 +328,7 @@
   "testCopyKeys": "Test kopyası. Yapay zekâlarının yanıtları gerçektir. E-posta gönderilmez ve CollabRater ödeme almaz.",
   "setupStep": "Adım {n} / {all}",
   "setupLesson": "Önce bir yapay zekâ anahtarına ihtiyacın var",
-  "keyNeeded": "CollabRater anahtarsız çalışmaz. Buradaki her yapay zekâ, onu işleten şirketten aldığın kendi anahtarınla çalışır.",
+  "keyNeeded": "CollabRater’ın ücretsiz öğreticisi uygulamayı kullanmayı öğretir ve API anahtarı olmadan yalnızca yardımla ilgili soruları yanıtlar. Genel yapay zekâ görevleri için seçtiğin yapay zekâ sağlayıcısından aldığın kendi API anahtarını etkinleştir.",
   "keyWhat": "Anahtar, CollabRater’ı bir yapay zekâya bağlayan uzun bir paroladır. Şirketin web sitesinde bir kez oluşturur, kopyalar ve buraya yapıştırırsın. Bazı şirketler ücretsiz verir. Diğerleri kullandığın kadar ücret alır.",
   "keyDuty": "Anahtarların sana aittir. CollabRater anahtar vermez; anahtarlardan, kullanımlarından veya maliyetlerinden sorumlu değildir. Anahtarı veren şirketin kurallarına uy ve anahtarı asla paylaşma.",
   "setupLook": "Kendine göre ayarla",

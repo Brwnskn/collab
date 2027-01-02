@@ -56,7 +56,7 @@
 "helpWhat": [
 "Wat een sleutel is",
 "CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt.",
-"CollabRater werkt niet zonder sleutel. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.",
+"De gratis CollabRater-tutor leert je de app te gebruiken en beantwoordt zonder API-sleutel alleen vragen over de Help. Voor algemene AI-taken activeer je je eigen API-sleutel van de AI-aanbieder die je kiest. Een sleutel is een lange code van een AI-bedrijf en verbindt CollabRater met de AI van dat bedrijf. Bij een abonnement zoals ChatGPT Plus zit geen sleutel. Sleutels maak je apart aan, op de sleutelpagina van het bedrijf.",
 "Met een sleutel kan die AI aan jouw tafel zitten. Je kunt vragen stellen, hardop met de AI praten en samen met de andere je werk laten schrijven en controleren. De sleutel is van jou. Je vragen gaan rechtstreeks naar dat AI-bedrijf, en CollabRater telt niets bij de prijs op.",
 "Je maakt een sleutel één keer per bedrijf, niet voor elke vraag. Hij staat vergrendeld op je apparaat en gaat nooit naar CollabRater. Wil je stoppen, verwijder de sleutel dan op de website van het bedrijf. Dan werkt hij nergens meer. Dit is niet de passkey waarmee je op een telefoon inlogt zonder wachtwoord.",
 "CollabRater betaalt je toegangssleutels niet. Je krijgt ze van de AI-bedrijven en betaalt die voor wat je gebruikt."
@@ -76,7 +76,7 @@
 "Wie verantwoordelijk is voor je sleutels",
 "Dat ben jij. CollabRater geeft geen sleutels uit en is er niet verantwoordelijk voor, ook niet voor hoe ze worden gebruikt of wat ze kosten. Houd je aan de regels van het bedrijf dat je de sleutel gaf, en deel de sleutel nooit."
 ],
-"keyNeeded": "CollabRater werkt niet zonder sleutel. Elke AI hier werkt met je eigen sleutel, die je krijgt van het bedrijf dat de AI aanbiedt.",
+"keyNeeded": "De gratis CollabRater-tutor leert je de app te gebruiken en beantwoordt zonder API-sleutel alleen vragen over de Help. Voor algemene AI-taken activeer je je eigen API-sleutel van de AI-aanbieder die je kiest.",
 "language": "Taal",
 "leftPay": "Je bent weggegaan voordat je betaalde. Er is niets in rekening gebracht.",
 "legalNotice": "Juridische kennisgeving",

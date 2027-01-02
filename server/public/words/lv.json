@@ -56,7 +56,7 @@
 "helpWhat": [
 "Kas ir atslēga",
 "CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto.",
-"CollabRater bez atslēgas nevar darboties. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.",
+"CollabRater bezmaksas palīgs māca lietot lietotni un bez API atslēgas atbild tikai uz palīdzības jautājumiem. Vispārīgiem MI uzdevumiem aktivizē savu API atslēgu no izvēlētā MI pakalpojumu sniedzēja. Atslēga ir garš MI uzņēmuma kods, kas savieno CollabRater ar šī uzņēmuma MI. Tāds abonements kā ChatGPT Plus atslēgu neietver. Atslēgas izveido atsevišķi, uzņēmuma atslēgu lapā.",
 "Ar atslēgu šis MI var sēsties pie tava galda. Tu vari tam uzdot jautājumus, runāt ar to balsī un ļaut tam kopā ar pārējiem rakstīt un pārbaudīt tavu darbu. Atslēga pieder tev. Tavi jautājumi nonāk tieši pie šī MI uzņēmuma, un CollabRater cenai neko nepieskaita.",
 "Atslēgu katram uzņēmumam izveido vienreiz, nevis katram jautājumam. Tā glabājas aizslēgta tavā ierīcē un nekad nenonāk pie CollabRater. Ja gribi pārtraukt, izdzēs atslēgu uzņēmuma vietnē. Tad tā vairs nekur nedarbojas. Tā nav passkey, ar ko tālruņos piesakās bez paroles.",
 "CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto."
@@ -76,7 +76,7 @@
 "Kas atbild par tavām atslēgām",
 "Tu. CollabRater neizsniedz atslēgas un neatbild par tām, par to lietošanu vai izmaksām. Ievēro tā uzņēmuma noteikumus, kas tev deva atslēgu, un nekad ar to nedalies."
 ],
-"keyNeeded": "CollabRater bez atslēgas nedarbojas. Katrs MI šeit strādā ar tavu paša atslēgu, ko tu saņem no uzņēmuma, kas to uztur.",
+"keyNeeded": "CollabRater bezmaksas palīgs māca lietot lietotni un bez API atslēgas atbild tikai uz palīdzības jautājumiem. Vispārīgiem MI uzdevumiem aktivizē savu API atslēgu no izvēlētā MI pakalpojumu sniedzēja.",
 "language": "Valoda",
 "leftPay": "Tu aizgāji pirms samaksas. No tevis nekas nav iekasēts.",
 "legalNotice": "Juridiskā informācija",

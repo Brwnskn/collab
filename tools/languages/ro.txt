@@ -336,7 +336,7 @@
 341|Copie de test. Răspunsurile IA-urilor tale sunt reale. Nu se trimit e-mailuri, iar CollabRater nu încasează plăți.
 342|Pasul {n} din {all}
 343|Mai întâi ai nevoie de o cheie IA
-344|CollabRater nu funcționează fără cheie. Fiecare IA de aici folosește cheia ta, pe care o primești de la compania care îl administrează.
+344|Tutorele gratuit CollabRater te învață să folosești aplicația și răspunde doar la întrebări despre ajutor, fără cheie API. Pentru sarcini generale de IA, activează propria cheie API de la furnizorul de IA ales.
 345|O cheie este o parolă lungă care leagă CollabRater de un IA. O creezi o singură dată pe site-ul companiei, o copiezi și o lipești aici. Unele companii o dau gratuit. Altele cer bani pentru cât folosești.
 346|Cheile tale sunt ale tale. CollabRater nu eliberează chei și nu răspunde pentru ele, pentru folosirea lor sau pentru cât costă. Respectă regulile companiei care ți-a dat cheia și nu o da nimănui.
 347|Potrivește-l pentru tine

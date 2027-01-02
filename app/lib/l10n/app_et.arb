@@ -328,7 +328,7 @@
   "testCopyKeys": "Proovikoopia. Sinu TI-de vastused on ehtsad. E-kirju ei saadeta ja CollabRater ei võta makseid vastu.",
   "setupStep": "Samm {n}/{all}",
   "setupLesson": "Kõigepealt vajad TI võtit",
-  "keyNeeded": "CollabRater ei tööta ilma võtmeta. Iga TI kasutab siin sinu enda võtit, mille saad seda haldavalt ettevõttelt.",
+  "keyNeeded": "CollabRateri tasuta juhendaja õpetab rakendust kasutama ja vastab ilma API-võtmeta ainult abi puudutavatele küsimustele. Üldiste TI-ülesannete jaoks aktiveeri valitud TI-teenusepakkujalt saadud oma API-võti.",
   "keyWhat": "Võti on pikk parool, mis ühendab CollabRateri TI-ga. Lood selle ettevõtte veebilehel üks kord, kopeerid ja kleebid siia. Mõni ettevõte annab selle tasuta. Teised võtavad kasutuse eest raha.",
   "keyDuty": "Sinu võtmed kuuluvad sulle. CollabRater ei väljasta võtmeid ega vastuta nende, nende kasutamise ega hinna eest. Järgi võtme andnud ettevõtte reegleid ja ära kunagi jaga võtit.",
   "setupLook": "Kohanda endale sobivaks",

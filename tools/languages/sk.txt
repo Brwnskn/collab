@@ -336,7 +336,7 @@
 341|Testovacia kópia. Odpovede tvojich AI sú skutočné. Neposielajú sa žiadne e-maily a CollabRater neprijíma platby.
 342|Krok {n} z {all}
 343|Najprv potrebuješ kľúč k AI
-344|CollabRater bez kľúča nefunguje. Každá AI tu pracuje s tvojím vlastným kľúčom, ktorý dostaneš od firmy, ktorá ju prevádzkuje.
+344|Bezplatný sprievodca CollabRater ťa učí používať aplikáciu a bez API kľúča odpovedá iba na otázky k pomocníkovi. Na všeobecné úlohy s AI aktivuj vlastný API kľúč od vybraného poskytovateľa AI.
 345|Kľúč je dlhé heslo, ktoré spája CollabRater s AI. Vytvoríš ho raz na webe firmy, skopíruješ a vložíš sem. Niektoré firmy ho dávajú zadarmo. Iné účtujú to, čo využiješ.
 346|Tvoje kľúče patria tebe. CollabRater kľúče nevydáva a nezodpovedá za ne, za ich používanie ani za ich cenu. Dodržiavaj pravidlá firmy, ktorá ti kľúč dala, a nikdy ho nezdieľaj.
 347|Nastav si to po svojom

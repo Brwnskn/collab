@@ -336,7 +336,7 @@
 341|Copie de test. Les réponses de tes IA sont réelles. Aucun e-mail n’est envoyé et CollabRater ne prend aucun paiement.
 342|Étape {n} sur {all}
 343|D’abord, il te faut une clé d’IA
-344|CollabRater ne fonctionne pas sans clé. Ici, chaque IA utilise ta propre clé, que tu obtiens auprès de l’entreprise qui la fait fonctionner.
+344|Le tuteur gratuit de CollabRater t’apprend à utiliser l’application et répond uniquement aux questions sur l’aide, sans clé API. Pour les tâches générales d’IA, active ta propre clé API obtenue auprès du fournisseur d’IA de ton choix.
 345|Une clé est un long mot de passe qui relie CollabRater à une IA. Tu la crées une fois sur le site de l’entreprise, tu la copies et tu la colles ici. Certaines entreprises la donnent gratuitement. D’autres te facturent ce que tu utilises.
 346|Tes clés t’appartiennent. CollabRater ne fournit pas de clés et n’est responsable ni des clés, ni de leur usage, ni de leur coût. Respecte les règles de l’entreprise qui t’a donné la clé, et ne la partage jamais.
 347|À ton goût

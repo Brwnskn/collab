@@ -162,7 +162,7 @@ Leiad selle valikust „Vali oma TI-d“. See otsib abi teema, mis sobib sinu k�
 # Sinu enda võtmed
 ## Mis on võti
 CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.
-CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.
+CollabRateri tasuta juhendaja õpetab rakendust kasutama ja vastab ilma API-võtmeta ainult abi puudutavatele küsimustele. Üldiste TI-ülesannete jaoks aktiveeri valitud TI-teenusepakkujalt saadud oma API-võti. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.
 Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.
 Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse.
 CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.

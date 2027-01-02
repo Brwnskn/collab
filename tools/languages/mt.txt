@@ -336,7 +336,7 @@
 341|Kopja għall-prova. Ir-risposti tal-IA tiegħek huma veri. Ma jintbagħtu l-ebda emails, u CollabRater ma jieħu l-ebda ħlas.
 342|Pass {n} minn {all}
 343|L-ewwel għandek bżonn ċavetta tal-IA
-344|CollabRater ma jaħdimx mingħajr ċavetta. Kull IA hawn taħdem biċ-ċavetta tiegħek stess, li tieħu mingħand il-kumpanija li tmexxiha.
+344|It-tutur b’xejn ta’ CollabRater jgħallmek tuża l-app u jwieġeb biss mistoqsijiet dwar l-għajnuna, mingħajr ċavetta API. Għal xogħol ġenerali bl-IA, attiva ċ-ċavetta API tiegħek mingħand il-fornitur tal-IA li tagħżel.
 345|Ċavetta hija password twila li tgħaqqad CollabRater ma’ IA. Toħloqha darba fuq is-sit tal-kumpanija, tikkopjaha u twaħħalha hawn. Xi kumpaniji jagħtuha b’xejn. Oħrajn jitolbu ħlas għal dak li tuża.
 346|Iċ-ċwievet tiegħek huma tiegħek. CollabRater ma joħroġx ċwievet u mhux responsabbli għalihom, għall-użu tagħhom jew għal kemm jiswew. Segwi r-regoli tal-kumpanija li tatek iċ-ċavetta, u qatt taqsamha ma’ ħadd.
 347|Agħmlu tiegħek

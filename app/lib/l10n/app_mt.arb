@@ -328,7 +328,7 @@
   "testCopyKeys": "Kopja għall-prova. Ir-risposti tal-IA tiegħek huma veri. Ma jintbagħtu l-ebda emails, u CollabRater ma jieħu l-ebda ħlas.",
   "setupStep": "Pass {n} minn {all}",
   "setupLesson": "L-ewwel għandek bżonn ċavetta tal-IA",
-  "keyNeeded": "CollabRater ma jaħdimx mingħajr ċavetta. Kull IA hawn taħdem biċ-ċavetta tiegħek stess, li tieħu mingħand il-kumpanija li tmexxiha.",
+  "keyNeeded": "It-tutur b’xejn ta’ CollabRater jgħallmek tuża l-app u jwieġeb biss mistoqsijiet dwar l-għajnuna, mingħajr ċavetta API. Għal xogħol ġenerali bl-IA, attiva ċ-ċavetta API tiegħek mingħand il-fornitur tal-IA li tagħżel.",
   "keyWhat": "Ċavetta hija password twila li tgħaqqad CollabRater ma’ IA. Toħloqha darba fuq is-sit tal-kumpanija, tikkopjaha u twaħħalha hawn. Xi kumpaniji jagħtuha b’xejn. Oħrajn jitolbu ħlas għal dak li tuża.",
   "keyDuty": "Iċ-ċwievet tiegħek huma tiegħek. CollabRater ma joħroġx ċwievet u mhux responsabbli għalihom, għall-użu tagħhom jew għal kemm jiswew. Segwi r-regoli tal-kumpanija li tatek iċ-ċavetta, u qatt taqsamha ma’ ħadd.",
   "setupLook": "Agħmlu tiegħek",

@@ -56,7 +56,7 @@
 "helpWhat": [
 "X’inhi ċavetta",
 "CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża.",
-"CollabRater ma jistax jaħdem mingħajr ċavetta. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija.",
+"It-tutur b’xejn ta’ CollabRater jgħallmek tuża l-app u jwieġeb biss mistoqsijiet dwar l-għajnuna, mingħajr ċavetta API. Għal xogħol ġenerali bl-IA, attiva ċ-ċavetta API tiegħek mingħand il-fornitur tal-IA li tagħżel. Ċavetta hija kodiċi twil minn kumpanija tal-IA, u tgħaqqad CollabRater mal-IA ta’ dik il-kumpanija. Abbonament bħal ChatGPT Plus ma jinkludix ċavetta. Iċ-ċwievet isiru separatament, fuq il-paġna taċ-ċwievet tal-kumpanija.",
 "B’ċavetta, dik l-IA tista’ tpoġġi bilqiegħda fuq il-mejda tiegħek. Tista’ tagħmlilha mistoqsijiet, titkellem magħha b’leħen għoli, u tħalliha tikteb u tiċċekkja xogħlok mal-oħrajn. Iċ-ċavetta hija tiegħek. Il-mistoqsijiet tiegħek imorru direttament għand dik il-kumpanija tal-IA, u CollabRater ma jżid xejn mal-prezz tagħha.",
 "Toħloq ċavetta darba għal kull kumpanija, mhux għal kull mistoqsija. Tinżamm imsakkra fuq it-tagħmir tiegħek u qatt ma tmur għand CollabRater. Jekk trid tieqaf, ħassar iċ-ċavetta fuq is-sit tal-kumpanija. Imbagħad ma taħdem imkien aktar. Din mhix il-passkey li t-telefowns jużaw biex tidħol mingħajr password.",
 "CollabRater ma jħallasx għaċ-ċwievet tal-aċċess tiegħek. Tiksibhom mingħand il-kumpaniji tal-IA, u tħallas lilhom għal dak li tuża."
@@ -76,7 +76,7 @@
 "Min hu responsabbli għaċ-ċwievet tiegħek",
 "Int. CollabRater ma jagħtix ċwievet u mhuwiex responsabbli għalihom, għal kif jintużaw jew għal kemm jiswew. Segwi r-regoli tal-kumpanija li tatek iċ-ċavetta, u qatt m’għandek taqsamha ma’ ħadd."
 ],
-"keyNeeded": "CollabRater ma jaħdimx mingħajr ċavetta. Kull IA hawn taħdem biċ-ċavetta tiegħek stess, li tieħu mingħand il-kumpanija li tmexxiha.",
+"keyNeeded": "It-tutur b’xejn ta’ CollabRater jgħallmek tuża l-app u jwieġeb biss mistoqsijiet dwar l-għajnuna, mingħajr ċavetta API. Għal xogħol ġenerali bl-IA, attiva ċ-ċavetta API tiegħek mingħand il-fornitur tal-IA li tagħżel.",
 "language": "Lingwa",
 "leftPay": "Tlaqt qabel ma ħallast. Ma tħallast xejn mingħandek.",
 "legalNotice": "Avviż legali",

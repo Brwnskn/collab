@@ -56,7 +56,7 @@
 "helpWhat": [
 "Što je ključ",
 "CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš.",
-"CollabRater ne može raditi bez ključa. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.",
+"Besplatni vodič CollabRater uči te koristiti aplikaciju i bez API ključa odgovara samo na pitanja o pomoći. Za opće AI zadatke aktiviraj svoj API ključ od odabranog pružatelja AI usluge. Ključ je dugačak kod od AI tvrtke i povezuje CollabRater s AI te tvrtke. Pretplata kao što je ChatGPT Plus ne uključuje ključ. Ključevi se izrađuju zasebno, na stranici s ključevima te tvrtke.",
 "S ključem ta AI može sjesti za tvoj stol. Možeš joj postavljati pitanja, razgovarati s njom naglas i pustiti je da s ostalima piše i provjerava tvoj rad. Ključ je tvoj. Tvoja pitanja idu izravno toj AI tvrtki, a CollabRater na njezinu cijenu ne dodaje ništa.",
 "Ključ izradiš jednom za svaku tvrtku, a ne za svako pitanje. Zaključan je na tvojem uređaju i nikad ne dolazi do CollabRatera. Ako želiš prestati, izbriši ključ na web-stranici tvrtke. Tada više nigdje ne radi. To nije passkey kojim se na telefonu prijavljuje bez lozinke.",
 "CollabRater ne plaća tvoje pristupne ključeve. Dobivaš ih od tvrtki za AI i njima plaćaš ono što koristiš."
@@ -76,7 +76,7 @@
 "Tko je odgovoran za tvoje ključeve",
 "Ti. CollabRater ne daje ključeve i nije odgovoran za njih, za način na koji se koriste ni za njihovu cijenu. Poštuj pravila tvrtke koja ti je dala ključ i nikad ga ne dijeli."
 ],
-"keyNeeded": "CollabRater ne radi bez ključa. Svaka AI ovdje radi s tvojim vlastitim ključem, koji dobivaš od tvrtke koja je vodi.",
+"keyNeeded": "Besplatni vodič CollabRater uči te koristiti aplikaciju i bez API ključa odgovara samo na pitanja o pomoći. Za opće AI zadatke aktiviraj svoj API ključ od odabranog pružatelja AI usluge.",
 "language": "Jezik",
 "leftPay": "Otišao si prije plaćanja. Ništa ti nije naplaćeno.",
 "legalNotice": "Pravne informacije",

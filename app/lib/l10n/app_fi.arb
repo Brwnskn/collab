@@ -328,7 +328,7 @@
   "testCopyKeys": "Testiversio. Tekoälyjesi vastaukset ovat aitoja. Sähköposteja ei lähetetä, eikä CollabRater ota vastaan maksuja.",
   "setupStep": "Vaihe {n}/{all}",
   "setupLesson": "Tarvitset ensin tekoälyavaimen",
-  "keyNeeded": "CollabRater ei toimi ilman avainta. Jokainen tekoäly käyttää täällä omaa avaintasi, jonka saat sitä ylläpitävältä yritykseltä.",
+  "keyNeeded": "CollabRaterin ilmainen opastaja opettaa käyttämään sovellusta ja vastaa vain ohjeisiin liittyviin kysymyksiin ilman API-avainta. Yleisiin tekoälytehtäviin aktivoi oma API-avaimesi valitsemaltasi tekoälypalveluntarjoajalta.",
   "keyWhat": "Avain on pitkä salasana, joka yhdistää CollabRaterin tekoälyyn. Luot sen kerran yrityksen verkkosivulla, kopioit sen ja liität sen tähän. Jotkin yritykset antavat sen ilmaiseksi. Toiset veloittavat käytöstäsi.",
   "keyDuty": "Avaimesi ovat sinun. CollabRater ei myönnä avaimia eikä vastaa niistä, niiden käytöstä tai niiden hinnasta. Noudata avaimen antaneen yrityksen sääntöjä äläkä koskaan jaa avainta.",
   "setupLook": "Tee siitä omasi",

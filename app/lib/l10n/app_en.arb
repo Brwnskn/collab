@@ -570,7 +570,7 @@
     }
   },
   "setupLesson": "First, you need an AI key",
-  "keyNeeded": "CollabRater can’t run without a key. Every AI here works on your own key, which you get from the company that runs it.",
+  "keyNeeded": "The free CollabRater Tutor helps you learn the application without an API key. For general AI work, you must activate your own API key, obtained from your chosen AI provider.",
   "keyWhat": "A key is a long password that connects CollabRater to an AI. You make it once on the company’s website, copy it and paste it here. Some companies give one for free. Others charge you for what you use.",
   "keyDuty": "Your keys are yours. CollabRater doesn’t give out keys and isn’t responsible for them, for how they are used or for what they cost. Follow the rules of the company that gave you the key, and never share it.",
   "setupLook": "Make it yours",

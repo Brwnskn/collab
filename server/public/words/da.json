@@ -56,7 +56,7 @@
 "helpWhat": [
 "Hvad en nøgle er",
 "CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger.",
-"CollabRater kan ikke køre uden en nøgle. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.",
+"CollabRaters gratis vejleder lærer dig at bruge appen og svarer kun på spørgsmål om hjælpen uden en API-nøgle. Til almindeligt AI-arbejde skal du aktivere din egen API-nøgle fra den AI-udbyder, du vælger. En nøgle er en lang kode fra et AI-firma, og den forbinder CollabRater med firmaets AI. Et abonnement som ChatGPT Plus indeholder ikke en nøgle. Nøgler laves for sig på firmaets nøgleside.",
 "Med en nøgle kan den AI få en plads ved dit bord. Du kan stille den spørgsmål, tale højt med den og lade den skrive og tjekke dit arbejde sammen med de andre. Nøglen er din. Dine spørgsmål går direkte til det AI-firma, og CollabRater lægger intet oven i prisen.",
 "Du laver en nøgle én gang for hvert firma, ikke for hvert spørgsmål. Den ligger låst på din enhed og kommer aldrig til CollabRater. Vil du stoppe, så slet nøglen på firmaets hjemmeside. Så virker den ingen steder mere. Det er ikke den passkey, som telefoner bruger til at logge ind uden adgangskode.",
 "CollabRater betaler ikke for dine adgangsnøgler. Du får dem fra AI-firmaerne og betaler dem for det, du bruger."
@@ -76,7 +76,7 @@
 "Hvem har ansvaret for dine nøgler",
 "Det har du. CollabRater udleverer ikke nøgler og er ikke ansvarlig for dem, for hvordan de bruges, eller for hvad de koster. Følg reglerne hos det firma, der gav dig nøglen, og del den aldrig."
 ],
-"keyNeeded": "CollabRater virker ikke uden en nøgle. Hver AI her bruger din egen nøgle, som du får af det firma, der driver den.",
+"keyNeeded": "CollabRaters gratis vejleder lærer dig at bruge appen og svarer kun på spørgsmål om hjælpen uden en API-nøgle. Til almindeligt AI-arbejde skal du aktivere din egen API-nøgle fra den AI-udbyder, du vælger.",
 "language": "Sprog",
 "leftPay": "Du gik, før du betalte. Der er ikke trukket noget.",
 "legalNotice": "Juridiske oplysninger",

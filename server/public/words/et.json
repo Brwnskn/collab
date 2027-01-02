@@ -56,7 +56,7 @@
 "helpWhat": [
 "Mis on võti",
 "CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad.",
-"CollabRater ei saa ilma võtmeta töötada. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.",
+"CollabRateri tasuta juhendaja õpetab rakendust kasutama ja vastab ilma API-võtmeta ainult abi puudutavatele küsimustele. Üldiste TI-ülesannete jaoks aktiveeri valitud TI-teenusepakkujalt saadud oma API-võti. Võti on TI-ettevõtte antud pikk kood, mis ühendab CollabRateri selle ettevõtte TI-ga. Tellimus nagu ChatGPT Plus võtit ei sisalda. Võtmed luuakse eraldi ettevõtte võtmete lehel.",
 "Võtmega saab see TI sinu laua taga koha. Saad temalt küsida, temaga valjusti rääkida ning lasta tal koos teistega sinu tööd kirjutada ja kontrollida. Võti on sinu oma. Sinu küsimused lähevad otse sellele TI-ettevõttele ja CollabRater ei lisa hinnale midagi.",
 "Võtme lood iga ettevõtte jaoks üks kord, mitte iga küsimuse jaoks. See on lukustatult sinu seadmes ega jõua kunagi CollabRaterini. Kui tahad lõpetada, kustuta võti ettevõtte veebilehel. Siis ei tööta see enam kusagil. See ei ole passkey, millega telefonis ilma paroolita sisse logitakse.",
 "CollabRater ei maksa sinu ligipääsuvõtmete eest. Saad need TI-ettevõtetelt ja maksad neile selle eest, mida kasutad."
@@ -76,7 +76,7 @@
 "Kes vastutab sinu võtmete eest",
 "Sina. CollabRater ei anna võtmeid ega vastuta nende eest, nende kasutamise eest ega selle eest, mis need maksavad. Järgi võtme andnud ettevõtte reegleid ja ära kunagi jaga võtit."
 ],
-"keyNeeded": "CollabRater ei tööta ilma võtmeta. Iga TI kasutab siin sinu enda võtit, mille saad seda haldavalt ettevõttelt.",
+"keyNeeded": "CollabRateri tasuta juhendaja õpetab rakendust kasutama ja vastab ilma API-võtmeta ainult abi puudutavatele küsimustele. Üldiste TI-ülesannete jaoks aktiveeri valitud TI-teenusepakkujalt saadud oma API-võti.",
 "language": "Keel",
 "leftPay": "Lahkusid enne maksmist. Sinult ei võetud midagi.",
 "legalNotice": "Juriidiline teave",

@@ -336,7 +336,7 @@
 341|Cóip thástála. Is fíorfhreagraí iad freagraí do chuid IS. Ní sheoltar aon ríomhphost agus ní ghlacann CollabRater le híocaíochtaí.
 342|Céim {n} as {all}
 343|Ar dtús teastaíonn eochair IS uait
-344|Ní oibríonn CollabRater gan eochair. Úsáideann gach IS anseo d’eochair féin, a fhaigheann tú ón gcomhlacht a ritheann í.
+344|Múineann teagascóir saor in aisce CollabRater duit conas an aip a úsáid agus ní fhreagraíonn sé ach ceisteanna faoin gcabhair, gan eochair API. Le haghaidh obair ghinearálta IS, gníomhachtaigh d’eochair API féin ón soláthraí IS a roghnaíonn tú.
 345|Is pasfhocal fada í eochair a nascann CollabRater le IS. Cruthaíonn tú í uair amháin ar shuíomh an chomhlachta, cóipeálann tú í agus greamaíonn tú anseo í. Tugann roinnt comhlachtaí saor in aisce í. Gearrann comhlachtaí eile táille ar an méid a úsáideann tú.
 346|Is leatsa do chuid eochracha. Ní eisíonn CollabRater eochracha agus níl sé freagrach astu, as a n-úsáid ná as a gcostas. Lean rialacha an chomhlachta a thug an eochair duit agus ná roinn riamh í.
 347|Cuir in oiriúint duit féin é

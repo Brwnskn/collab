@@ -162,7 +162,7 @@ Onu “Yapay zekâlarını seç” altında bulursun. Sorunla eşleşen yardım 
 # Kendi anahtarların
 ## Anahtar nedir
 CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.
-CollabRater anahtar olmadan çalışamaz. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur.
+CollabRater’ın ücretsiz öğreticisi uygulamayı kullanmayı öğretir ve API anahtarı olmadan yalnızca yardımla ilgili soruları yanıtlar. Genel yapay zekâ görevleri için seçtiğin yapay zekâ sağlayıcısından aldığın kendi API anahtarını etkinleştir. Anahtar, bir yapay zekâ şirketinden aldığın uzun bir koddur ve CollabRater’ı o şirketin yapay zekâsına bağlar. ChatGPT Plus gibi bir abonelik anahtar içermez. Anahtarlar ayrıca, şirketin anahtar sayfasında oluşturulur.
 Anahtarla o yapay zekâ masana oturabilir. Ona soru sorabilir, onunla sesli konuşabilir ve diğerleriyle birlikte işini yazmasını ve kontrol etmesini sağlayabilirsin. Anahtar senindir. Soruların doğrudan o yapay zekâ şirketine gider ve CollabRater fiyatına hiçbir şey eklemez.
 Anahtarı her soru için değil, her şirket için bir kez oluşturursun. Cihazında kilitli durur ve CollabRater’a hiç gitmez. Bırakmak istersen anahtarı şirketin sitesinde sil. O zaman artık hiçbir yerde çalışmaz. Bu, telefonların parolasız giriş için kullandığı passkey değildir.
 CollabRater erişim anahtarlarının parasını ödemez. Onları yapay zekâ şirketlerinden alırsın ve kullandığın kadarını o şirketlere ödersin.

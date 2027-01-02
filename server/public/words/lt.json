@@ -56,7 +56,7 @@
 "helpWhat": [
 "Kas yra raktas",
 "„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji.",
-"CollabRater be rakto veikti negali. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.",
+"Nemokamas „CollabRater“ mokytojas moko naudotis programa ir be API rakto atsako tik į klausimus apie žinyną. Bendroms DI užduotims aktyvink savo API raktą, gautą iš pasirinkto DI paslaugų teikėjo. Raktas yra ilgas DI įmonės kodas, sujungiantis CollabRater su tos įmonės DI. Tokia prenumerata kaip „ChatGPT Plus“ rakto neapima. Raktai kuriami atskirai, įmonės raktų puslapyje.",
 "Su raktu šis DI gali atsisėsti prie tavo stalo. Gali jo klausti, kalbėtis su juo balsu ir leisti jam kartu su kitais rašyti bei tikrinti tavo darbą. Raktas yra tavo. Tavo klausimai keliauja tiesiai į tą DI įmonę, o CollabRater prie kainos nieko neprideda.",
 "Raktą kiekvienai įmonei sukuri vieną kartą, o ne kiekvienam klausimui. Jis užrakintas laikomas tavo įrenginyje ir niekada nepatenka į CollabRater. Jei nori nustoti, ištrink raktą įmonės svetainėje. Tada jis niekur nebeveikia. Tai nėra passkey, kuriuo telefonuose prisijungiama be slaptažodžio.",
 "„CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji."
@@ -76,7 +76,7 @@
 "Kas atsako už tavo raktus",
 "Tu. CollabRater raktų neišduoda ir neatsako nei už juos, nei už tai, kaip jie naudojami ar kiek kainuoja. Laikykis tau raktą davusios įmonės taisyklių ir niekada juo nesidalyk."
 ],
-"keyNeeded": "CollabRater be rakto neveikia. Kiekvienas DI čia dirba su tavo paties raktu, kurį gauni iš jį valdančios įmonės.",
+"keyNeeded": "Nemokamas „CollabRater“ mokytojas moko naudotis programa ir be API rakto atsako tik į klausimus apie žinyną. Bendroms DI užduotims aktyvink savo API raktą, gautą iš pasirinkto DI paslaugų teikėjo.",
 "language": "Kalba",
 "leftPay": "Išėjai prieš sumokėdamas. Nieko nenuskaičiuota.",
 "legalNotice": "Teisinė informacija",

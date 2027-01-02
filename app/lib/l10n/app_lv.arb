@@ -328,7 +328,7 @@
   "testCopyKeys": "Izmēģinājuma kopija. Tavu MI atbildes ir īstas. E-pasti netiek sūtīti, un CollabRater nepieņem maksājumus.",
   "setupStep": "{n}. solis no {all}",
   "setupLesson": "Vispirms tev vajag MI atslēgu",
-  "keyNeeded": "CollabRater bez atslēgas nedarbojas. Katrs MI šeit strādā ar tavu paša atslēgu, ko tu saņem no uzņēmuma, kas to uztur.",
+  "keyNeeded": "CollabRater bezmaksas palīgs māca lietot lietotni un bez API atslēgas atbild tikai uz palīdzības jautājumiem. Vispārīgiem MI uzdevumiem aktivizē savu API atslēgu no izvēlētā MI pakalpojumu sniedzēja.",
   "keyWhat": "Atslēga ir gara parole, kas savieno CollabRater ar MI. Tu to vienreiz izveido uzņēmuma tīmekļa vietnē, nokopē un ielīmē šeit. Daži uzņēmumi to dod bez maksas. Citi prasa maksu par to, ko izmanto.",
   "keyDuty": "Tavas atslēgas pieder tev. CollabRater neizsniedz atslēgas un neatbild par tām, to lietošanu vai cenu. Ievēro tā uzņēmuma noteikumus, kas tev deva atslēgu, un nekad nedalies ar to.",
   "setupLook": "Pielāgo sev",

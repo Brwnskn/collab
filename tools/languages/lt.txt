@@ -336,7 +336,7 @@
 341|Bandomoji kopija. Tavo DI atsakymai yra tikri. El. laiškai nesiunčiami, o CollabRater nepriima mokėjimų.
 342|{n} žingsnis iš {all}
 343|Pirmiausia tau reikia DI rakto
-344|CollabRater be rakto neveikia. Kiekvienas DI čia dirba su tavo paties raktu, kurį gauni iš jį valdančios įmonės.
+344|Nemokamas „CollabRater“ mokytojas moko naudotis programa ir be API rakto atsako tik į klausimus apie žinyną. Bendroms DI užduotims aktyvink savo API raktą, gautą iš pasirinkto DI paslaugų teikėjo.
 345|Raktas yra ilgas slaptažodis, jungiantis CollabRater su DI. Vieną kartą jį sukuri įmonės svetainėje, nukopijuoji ir įklijuoji čia. Kai kurios įmonės jį duoda nemokamai. Kitos ima mokestį už tai, ką sunaudoji.
 346|Tavo raktai priklauso tau. CollabRater raktų neišduoda ir neatsako už juos, jų naudojimą ar kainą. Laikykis raktą davusios įmonės taisyklių ir niekada juo nesidalyk.
 347|Prisitaikyk sau

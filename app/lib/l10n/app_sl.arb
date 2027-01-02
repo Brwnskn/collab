@@ -328,7 +328,7 @@
   "testCopyKeys": "Preizkusna kopija. Odgovori tvojih UI so resnični. E-pošta se ne pošilja in CollabRater ne sprejema plačil.",
   "setupStep": "Korak {n} od {all}",
   "setupLesson": "Najprej potrebuješ ključ za UI",
-  "keyNeeded": "CollabRater brez ključa ne deluje. Vsaka UI tukaj dela s tvojim lastnim ključem, ki ga dobiš od podjetja, ki jo upravlja.",
+  "keyNeeded": "Brezplačni vodnik CollabRater te uči uporabljati aplikacijo in brez ključa API odgovarja samo na vprašanja o pomoči. Za splošne naloge z UI aktiviraj svoj ključ API izbranega ponudnika UI.",
   "keyWhat": "Ključ je dolgo geslo, ki poveže CollabRater z UI. Ustvariš ga enkrat na spletni strani podjetja, ga kopiraš in prilepiš sem. Nekatera podjetja ga dajo brezplačno. Druga zaračunajo, kar porabiš.",
   "keyDuty": "Tvoji ključi so tvoji. CollabRater ključev ne izdaja in ne odgovarja zanje, za njihovo uporabo ali za njihovo ceno. Upoštevaj pravila podjetja, ki ti je dalo ključ, in ga nikoli ne deli.",
   "setupLook": "Prilagodi si ga",

@@ -328,7 +328,7 @@
   "testCopyKeys": "Testkopi. Svarene fra dine AI’er er ægte. Der sendes ingen e-mails, og CollabRater tager ikke imod betaling.",
   "setupStep": "Trin {n} af {all}",
   "setupLesson": "Først skal du bruge en AI-nøgle",
-  "keyNeeded": "CollabRater virker ikke uden en nøgle. Hver AI her bruger din egen nøgle, som du får af det firma, der driver den.",
+  "keyNeeded": "CollabRaters gratis vejleder lærer dig at bruge appen og svarer kun på spørgsmål om hjælpen uden en API-nøgle. Til almindeligt AI-arbejde skal du aktivere din egen API-nøgle fra den AI-udbyder, du vælger.",
   "keyWhat": "En nøgle er en lang adgangskode, der forbinder CollabRater med en AI. Du laver den én gang på firmaets hjemmeside, kopierer den og sætter den ind her. Nogle firmaer giver den gratis. Andre tager betaling for det, du bruger.",
   "keyDuty": "Dine nøgler er dine. CollabRater udleverer ikke nøgler og er ikke ansvarlig for dem, for brugen af dem eller for, hvad de koster. Følg reglerne hos det firma, der gav dig nøglen, og del den aldrig.",
   "setupLook": "Gør det til dit eget",

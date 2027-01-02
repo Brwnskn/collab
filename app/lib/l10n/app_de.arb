@@ -328,7 +328,7 @@
   "testCopyKeys": "Testversion. Die Antworten deiner KIs sind echt. Es werden keine E-Mails gesendet, und CollabRater nimmt keine Zahlung.",
   "setupStep": "Schritt {n} von {all}",
   "setupLesson": "Zuerst brauchst du einen KI-Schlüssel",
-  "keyNeeded": "CollabRater läuft nicht ohne Schlüssel. Jede KI arbeitet hier mit deinem eigenen Schlüssel, den du von dem Unternehmen bekommst, das sie betreibt.",
+  "keyNeeded": "Der kostenlose CollabRater-Helfer erklärt dir die Bedienung der App und beantwortet nur Fragen zur Hilfe, ohne API-Schlüssel. Für allgemeine KI-Aufgaben musst du deinen eigenen API-Schlüssel des gewählten KI-Anbieters aktivieren.",
   "keyWhat": "Ein Schlüssel ist ein langes Passwort, das CollabRater mit einer KI verbindet. Du erstellst ihn einmal auf der Website des Unternehmens, kopierst ihn und fügst ihn hier ein. Manche Unternehmen geben ihn kostenlos. Andere berechnen dir, was du nutzt.",
   "keyDuty": "Deine Schlüssel gehören dir. CollabRater vergibt keine Schlüssel und ist nicht für sie, ihre Nutzung oder ihre Kosten verantwortlich. Halte dich an die Regeln des Unternehmens, das dir den Schlüssel gegeben hat, und gib ihn nie weiter.",
   "setupLook": "Stell es für dich ein",

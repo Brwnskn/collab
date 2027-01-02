@@ -328,7 +328,7 @@
   "testCopyKeys": "测试版。AI 的回答是真实的。不会发送邮件，CollabRater 也不收款。",
   "setupStep": "第 {n} 步，共 {all} 步",
   "setupLesson": "首先，你需要一个 AI 密钥",
-  "keyNeeded": "没有密钥，CollabRater 无法运行。这里的每个 AI 都使用你自己的密钥，密钥由运营该 AI 的公司提供。",
+  "keyNeeded": "CollabRater 的免费导师无需 API 密钥即可教你使用应用，并且只回答与帮助有关的问题。进行一般 AI 工作时，必须启用从所选 AI 提供商获取的自己的 API 密钥。",
   "keyWhat": "密钥是一长串密码，用来连接 CollabRater 和 AI。你只需在该公司的网站上创建一次，复制后粘贴到这里。有些公司免费提供，有些则按使用量收费。",
   "keyDuty": "你的密钥属于你。CollabRater 不发放密钥，也不对密钥、其使用方式或费用负责。请遵守提供密钥的公司的规则，切勿与他人共享。",
   "setupLook": "按你的喜好设置",

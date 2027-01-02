@@ -162,7 +162,7 @@ Najdeš ho pod „Vyber si AI“. Hledá téma nápovědy, které odpovídá tv�
 # Tvoje vlastní klíče
 ## Co je klíč
 CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.
-CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.
+Bezplatný průvodce CollabRater tě učí používat aplikaci a bez API klíče odpovídá pouze na otázky k nápovědě. Pro běžnou práci s AI aktivuj vlastní API klíč od vybraného poskytovatele AI. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.
 S klíčem si tahle AI může sednout k tvému stolu. Můžeš se jí ptát, mluvit s ní nahlas a nechat ji s ostatními psát a kontrolovat tvou práci. Klíč je tvůj. Tvé otázky jdou přímo té AI firmě a CollabRater k její ceně nic nepřidává.
 Klíč vytvoříš jednou pro každou firmu, ne pro každou otázku. Je zamčený ve tvém zařízení a nikdy se nedostane ke CollabRater. Když chceš přestat, smaž klíč na webu firmy. Pak už nikde nefunguje. Není to passkey, kterým se na telefonu přihlašuje bez hesla.
 CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.

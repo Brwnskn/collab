@@ -336,7 +336,7 @@
 341|Kopia testowa. Odpowiedzi twoich AI są prawdziwe. Nie są wysyłane żadne e-maile, a CollabRater nie pobiera opłat.
 342|Krok {n} z {all}
 343|Najpierw potrzebujesz klucza AI
-344|CollabRater nie działa bez klucza. Każda AI pracuje tu na twoim własnym kluczu, który dostajesz od firmy, która ją prowadzi.
+344|Bezpłatny samouczek CollabRater uczy obsługi aplikacji i bez klucza API odpowiada tylko na pytania dotyczące pomocy. Do ogólnych zadań AI aktywuj swój klucz API od wybranego dostawcy AI.
 345|Klucz to długie hasło, które łączy CollabRater z AI. Tworzysz go raz na stronie firmy, kopiujesz i wklejasz tutaj. Niektóre firmy dają go za darmo. Inne pobierają opłatę za to, czego używasz.
 346|Twoje klucze należą do ciebie. CollabRater nie wydaje kluczy i nie odpowiada za nie, za ich użycie ani za ich koszt. Przestrzegaj zasad firmy, która dała ci klucz, i nigdy go nie udostępniaj.
 347|Ustaw po swojemu

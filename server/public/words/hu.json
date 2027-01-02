@@ -56,7 +56,7 @@
 "helpWhat": [
 "Mi az a kulcs",
 "A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz.",
-"A CollabRater kulcs nélkül nem tud működni. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.",
+"A CollabRater ingyenes oktatója megtanít az alkalmazás használatára, és API-kulcs nélkül csak a súgóval kapcsolatos kérdésekre válaszol. Általános MI-feladatokhoz aktiváld a választott MI-szolgáltatótól kapott saját API-kulcsodat. A kulcs egy hosszú kód egy MI-cégtől, amely összeköti a CollabRatert az adott cég MI-jével. Az olyan előfizetés, mint a ChatGPT Plus, nem tartalmaz kulcsot. A kulcsokat külön kell létrehozni, a cég kulcsoldalán.",
 "Kulccsal ez az MI leülhet az asztalodhoz. Kérdezhetsz tőle, beszélgethetsz vele hangosan, és a többiekkel együtt megírhatja és ellenőrizheti a munkádat. A kulcs a tiéd. A kérdéseid egyenesen ahhoz az MI-céghez mennek, és a CollabRater semmit sem tesz rá az árára.",
 "Kulcsot cégenként egyszer hozol létre, nem minden kérdéshez. Zárolva van az eszközödön, és soha nem jut el a CollabRaterhez. Ha abba akarod hagyni, töröld a kulcsot a cég webhelyén. Onnantól sehol sem működik. Ez nem az a passkey, amellyel a telefonok jelszó nélkül léptetnek be.",
 "A CollabRater nem fizeti a hozzáférési kulcsaidat. Az MI-cégektől kapod őket, és nekik fizetsz azért, amit használsz."
@@ -76,7 +76,7 @@
 "Ki felel a kulcsaidért",
 "Te. A CollabRater nem ad ki kulcsokat, és nem felel értük, a használatukért vagy a költségükért. Tartsd be annak a cégnek a szabályait, amelyik a kulcsot adta, és soha ne oszd meg."
 ],
-"keyNeeded": "A CollabRater kulcs nélkül nem működik. Itt minden MI a saját kulcsoddal dolgozik, amelyet az azt működtető cégtől kapsz.",
+"keyNeeded": "A CollabRater ingyenes oktatója megtanít az alkalmazás használatára, és API-kulcs nélkül csak a súgóval kapcsolatos kérdésekre válaszol. Általános MI-feladatokhoz aktiváld a választott MI-szolgáltatótól kapott saját API-kulcsodat.",
 "language": "Nyelv",
 "leftPay": "Fizetés előtt kiléptél. Nem terheltünk meg semmivel.",
 "legalNotice": "Jogi információk",

@@ -56,7 +56,7 @@
 "helpWhat": [
 "Kaj je ključ",
 "CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš.",
-"CollabRater brez ključa ne more delovati. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju.",
+"Brezplačni vodnik CollabRater te uči uporabljati aplikacijo in brez ključa API odgovarja samo na vprašanja o pomoči. Za splošne naloge z UI aktiviraj svoj ključ API izbranega ponudnika UI. Ključ je dolga koda podjetja za UI, ki CollabRater poveže z UI tega podjetja. Naročnina, kot je ChatGPT Plus, ključa ne vključuje. Ključi se ustvarijo posebej, na strani s ključi pri podjetju.",
 "S ključem lahko ta UI sede za tvojo mizo. Lahko jo sprašuješ, se z njo na glas pogovarjaš in ji pustiš, da z drugimi piše in preverja tvoje delo. Ključ je tvoj. Tvoja vprašanja gredo naravnost temu podjetju za UI, CollabRater pa k njegovi ceni ne doda ničesar.",
 "Ključ ustvariš enkrat za vsako podjetje, ne za vsako vprašanje. Zaklenjen je v tvoji napravi in nikoli ne pride do CollabRater. Če želiš prenehati, ključ izbriši na spletni strani podjetja. Potem ne deluje več nikjer. To ni passkey, s katerim se na telefonu prijaviš brez gesla.",
 "CollabRater ne plačuje tvojih dostopnih ključev. Dobiš jih od podjetij za UI in njim plačaš, kar porabiš."
@@ -76,7 +76,7 @@
 "Kdo je odgovoren za tvoje ključe",
 "Ti. CollabRater ključev ne izdaja in ni odgovoren zanje, za to, kako se uporabljajo, ali za to, koliko stanejo. Upoštevaj pravila podjetja, ki ti je dalo ključ, in ga nikoli ne deli."
 ],
-"keyNeeded": "CollabRater brez ključa ne deluje. Vsaka UI tukaj dela s tvojim lastnim ključem, ki ga dobiš od podjetja, ki jo upravlja.",
+"keyNeeded": "Brezplačni vodnik CollabRater te uči uporabljati aplikacijo in brez ključa API odgovarja samo na vprašanja o pomoči. Za splošne naloge z UI aktiviraj svoj ključ API izbranega ponudnika UI.",
 "language": "Jezik",
 "leftPay": "Stran je bila zaprta pred plačilom. Nič ti ni bilo zaračunano.",
 "legalNotice": "Pravne informacije",

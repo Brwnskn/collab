@@ -56,7 +56,7 @@
 "helpWhat": [
 "Was ein Schlüssel ist",
 "CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt.",
-"CollabRater läuft nicht ohne Schlüssel. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.",
+"Der kostenlose CollabRater-Helfer erklärt dir die Bedienung der App und beantwortet nur Fragen zur Hilfe, ohne API-Schlüssel. Für allgemeine KI-Aufgaben musst du deinen eigenen API-Schlüssel des gewählten KI-Anbieters aktivieren. Ein Schlüssel ist ein langer Code von einem KI-Unternehmen. Er verbindet CollabRater mit der KI dieses Unternehmens. Ein Abo wie ChatGPT Plus enthält keinen Schlüssel. Schlüssel richtest du getrennt auf der Schlüsselseite des Unternehmens ein.",
 "Mit einem Schlüssel kann sich diese KI an deinen Tisch setzen. Du kannst ihr Fragen stellen, laut mit ihr reden und sie mit den anderen deine Arbeit schreiben und prüfen lassen. Der Schlüssel gehört dir. Deine Fragen gehen direkt an dieses KI-Unternehmen, und CollabRater schlägt nichts auf den Preis auf.",
 "Du erstellst einen Schlüssel einmal für jedes Unternehmen, nicht für jede Frage. Er liegt gesperrt auf deinem Gerät und geht nie an CollabRater. Wenn du aufhören willst, lösch den Schlüssel auf der Website des Unternehmens. Dann funktioniert er nirgends mehr. Das ist nicht der Passkey, mit dem man sich am Handy ohne Passwort anmeldet.",
 "CollabRater bezahlt deine Zugangsschlüssel nicht. Du bekommst sie von den KI-Unternehmen und bezahlst diese für das, was du nutzt."
@@ -76,7 +76,7 @@
 "Wer für deine Schlüssel verantwortlich ist",
 "Du selbst. CollabRater gibt keine Schlüssel aus und ist nicht dafür verantwortlich, wie sie genutzt werden oder was sie kosten. Halte dich an die Regeln des Unternehmens, von dem du den Schlüssel hast, und gib ihn nie weiter."
 ],
-"keyNeeded": "CollabRater läuft nicht ohne Schlüssel. Jede KI arbeitet hier mit deinem eigenen Schlüssel, den du von dem Unternehmen bekommst, das sie betreibt.",
+"keyNeeded": "Der kostenlose CollabRater-Helfer erklärt dir die Bedienung der App und beantwortet nur Fragen zur Hilfe, ohne API-Schlüssel. Für allgemeine KI-Aufgaben musst du deinen eigenen API-Schlüssel des gewählten KI-Anbieters aktivieren.",
 "language": "Sprache",
 "leftPay": "Du bist vor dem Bezahlen gegangen. Dir wurde nichts berechnet.",
 "legalNotice": "Impressum",

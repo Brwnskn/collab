@@ -56,7 +56,7 @@
 "helpWhat": [
 "O que é uma chave",
 "O CollabRater não paga as tuas chaves de acesso. Obténs as chaves junto das empresas de IA e pagas-lhes o que usas.",
-"O CollabRater não funciona sem uma chave. Uma chave é um código longo de uma empresa de IA, e liga o CollabRater à IA dessa empresa. Uma subscrição como o ChatGPT Plus não inclui uma chave. As chaves são criadas à parte, na página de chaves da empresa.",
+"O tutor gratuito do CollabRater ensina-te a utilizar a aplicação e responde apenas a perguntas sobre a ajuda, sem chave API. Para tarefas gerais de IA, ativa a tua própria chave API do fornecedor de IA que escolheres. Uma chave é um código longo de uma empresa de IA, e liga o CollabRater à IA dessa empresa. Uma subscrição como o ChatGPT Plus não inclui uma chave. As chaves são criadas à parte, na página de chaves da empresa.",
 "Com uma chave, essa IA pode sentar-se à tua mesa. Podes fazer-lhe perguntas, falar com ela em voz alta e deixá-la escrever e verificar o teu trabalho com as outras. A chave é tua. As tuas perguntas vão diretamente para essa empresa de IA, e a CollabRater não acrescenta nada ao preço dela.",
 "Crias uma chave uma só vez por empresa, não por cada pergunta. Fica bloqueada no teu dispositivo e nunca vai para a CollabRater. Se quiseres parar, apaga a chave no site da empresa. Deixa então de funcionar em todo o lado. Não é a passkey que os telemóveis usam para entrar sem palavra-passe.",
 "O CollabRater não paga as tuas chaves de acesso. Obténs as chaves junto das empresas de IA e pagas-lhes o que usas."
@@ -76,7 +76,7 @@
 "Quem é responsável pelas tuas chaves",
 "És tu. O CollabRater não fornece chaves e não é responsável por elas, pela forma como são usadas nem pelo que custam. Segue as regras da empresa que te deu a chave e nunca a partilhes."
 ],
-"keyNeeded": "O CollabRater não funciona sem uma chave. Aqui cada IA trabalha com a tua própria chave, que obténs da empresa que a gere.",
+"keyNeeded": "O tutor gratuito do CollabRater ensina-te a utilizar a aplicação e responde apenas a perguntas sobre a ajuda, sem chave API. Para tarefas gerais de IA, ativa a tua própria chave API do fornecedor de IA que escolheres.",
 "language": "Idioma",
 "leftPay": "Saíste antes de pagar. Não te foi cobrado nada.",
 "legalNotice": "Aviso legal",

@@ -162,7 +162,7 @@ Tutor IA gratuit pe dispozitiv pentru ajutorul CollabRater. Fără cheie API sau
 # Propriile tale chei
 ## Ce este o cheie
 CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.
-CollabRater nu poate funcționa fără cheie. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.
+Tutorele gratuit CollabRater te învață să folosești aplicația și răspunde doar la întrebări despre ajutor, fără cheie API. Pentru sarcini generale de IA, activează propria cheie API de la furnizorul de IA ales. O cheie este un cod lung de la o companie de IA și leagă CollabRater de IA-ul acelei companii. Un abonament precum ChatGPT Plus nu include o cheie. Cheile se creează separat, pe pagina de chei a companiei.
 Cu o cheie, acel IA se poate așeza la masa ta. Îi poți pune întrebări, poți vorbi cu el cu voce tare și îl poți lăsa să scrie și să verifice munca ta împreună cu celelalte. Cheia este a ta. Întrebările tale merg direct la acea companie de IA, iar CollabRater nu adaugă nimic la prețul ei.
 Creezi o cheie o singură dată pentru fiecare companie, nu pentru fiecare întrebare. Stă blocată pe dispozitivul tău și nu ajunge niciodată la CollabRater. Dacă vrei să te oprești, șterge cheia pe site-ul companiei. Atunci nu mai funcționează nicăieri. Nu este acel passkey cu care telefoanele te autentifică fără parolă.
 CollabRater nu plătește cheile tale de acces. Le primești de la companiile de IA și le plătești lor ce folosești.

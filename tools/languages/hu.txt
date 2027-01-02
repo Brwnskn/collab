@@ -336,7 +336,7 @@
 341|Tesztpéldány. Az MI-k válaszai valódiak. Nem küldünk e-maileket, és a CollabRater nem fogad el fizetést.
 342|{n}. lépés, összesen {all}
 343|Először egy MI-kulcsra van szükséged
-344|A CollabRater kulcs nélkül nem működik. Itt minden MI a saját kulcsoddal dolgozik, amelyet az azt működtető cégtől kapsz.
+344|A CollabRater ingyenes oktatója megtanít az alkalmazás használatára, és API-kulcs nélkül csak a súgóval kapcsolatos kérdésekre válaszol. Általános MI-feladatokhoz aktiváld a választott MI-szolgáltatótól kapott saját API-kulcsodat.
 345|A kulcs egy hosszú jelszó, amely összeköti a CollabRatert egy MI-vel. Egyszer létrehozod a cég weboldalán, kimásolod, és ide beilleszted. Van cég, amely ingyen adja. Mások a használatért pénzt kérnek.
 346|A kulcsaid a tieid. A CollabRater nem ad ki kulcsokat, és nem felel értük, a használatukért vagy az árukért. Tartsd be a kulcsot adó cég szabályait, és soha ne oszd meg a kulcsot.
 347|Alakítsd a magadévá

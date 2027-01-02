@@ -336,7 +336,7 @@
 341|Testkopia. Svaren från dina AI:er är äkta. Inga e-postmeddelanden skickas och CollabRater tar inte emot någon betalning.
 342|Steg {n} av {all}
 343|Först behöver du en AI-nyckel
-344|CollabRater fungerar inte utan nyckel. Varje AI här använder din egen nyckel, som du får av företaget som driver den.
+344|CollabRaters kostnadsfria handledare lär dig använda appen och svarar endast på frågor om hjälpen utan API-nyckel. För allmänna AI-uppgifter aktiverar du din egen API-nyckel från den AI-leverantör du väljer.
 345|En nyckel är ett långt lösenord som kopplar CollabRater till en AI. Du skapar den en gång på företagets webbplats, kopierar den och klistrar in den här. Vissa företag ger den gratis. Andra tar betalt för det du använder.
 346|Dina nycklar är dina. CollabRater delar inte ut nycklar och ansvarar inte för dem, för hur de används eller för vad de kostar. Följ reglerna hos företaget som gav dig nyckeln, och dela den aldrig.
 347|Gör den till din egen

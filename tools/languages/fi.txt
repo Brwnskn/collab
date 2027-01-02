@@ -336,7 +336,7 @@
 341|Testiversio. Tekoälyjesi vastaukset ovat aitoja. Sähköposteja ei lähetetä, eikä CollabRater ota vastaan maksuja.
 342|Vaihe {n}/{all}
 343|Tarvitset ensin tekoälyavaimen
-344|CollabRater ei toimi ilman avainta. Jokainen tekoäly käyttää täällä omaa avaintasi, jonka saat sitä ylläpitävältä yritykseltä.
+344|CollabRaterin ilmainen opastaja opettaa käyttämään sovellusta ja vastaa vain ohjeisiin liittyviin kysymyksiin ilman API-avainta. Yleisiin tekoälytehtäviin aktivoi oma API-avaimesi valitsemaltasi tekoälypalveluntarjoajalta.
 345|Avain on pitkä salasana, joka yhdistää CollabRaterin tekoälyyn. Luot sen kerran yrityksen verkkosivulla, kopioit sen ja liität sen tähän. Jotkin yritykset antavat sen ilmaiseksi. Toiset veloittavat käytöstäsi.
 346|Avaimesi ovat sinun. CollabRater ei myönnä avaimia eikä vastaa niistä, niiden käytöstä tai niiden hinnasta. Noudata avaimen antaneen yrityksen sääntöjä äläkä koskaan jaa avainta.
 347|Tee siitä omasi

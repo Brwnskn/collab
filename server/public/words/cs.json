@@ -56,7 +56,7 @@
 "helpWhat": [
 "Co je klíč",
 "CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ.",
-"CollabRater bez klíče nefunguje. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.",
+"Bezplatný průvodce CollabRater tě učí používat aplikaci a bez API klíče odpovídá pouze na otázky k nápovědě. Pro běžnou práci s AI aktivuj vlastní API klíč od vybraného poskytovatele AI. Klíč je dlouhý kód od firmy, která provozuje AI, a spojuje CollabRater s AI té firmy. Předplatné jako ChatGPT Plus klíč nezahrnuje. Klíče se vytvářejí zvlášť, na stránce klíčů dané firmy.",
 "S klíčem si tahle AI může sednout k tvému stolu. Můžeš se jí ptát, mluvit s ní nahlas a nechat ji s ostatními psát a kontrolovat tvou práci. Klíč je tvůj. Tvé otázky jdou přímo té AI firmě a CollabRater k její ceně nic nepřidává.",
 "Klíč vytvoříš jednou pro každou firmu, ne pro každou otázku. Je zamčený ve tvém zařízení a nikdy se nedostane ke CollabRater. Když chceš přestat, smaž klíč na webu firmy. Pak už nikde nefunguje. Není to passkey, kterým se na telefonu přihlašuje bez hesla.",
 "CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ."
@@ -76,7 +76,7 @@
 "Kdo odpovídá za tvoje klíče",
 "Ty. CollabRater klíče nevydává a neodpovídá za ně, za to, jak se používají, ani za to, kolik stojí. Dodržuj pravidla firmy, která ti klíč dala, a nikdy ho nesdílej."
 ],
-"keyNeeded": "CollabRater bez klíče nefunguje. Každá AI tu pracuje s tvým vlastním klíčem, který dostaneš od firmy, která ji provozuje.",
+"keyNeeded": "Bezplatný průvodce CollabRater tě učí používat aplikaci a bez API klíče odpovídá pouze na otázky k nápovědě. Pro běžnou práci s AI aktivuj vlastní API klíč od vybraného poskytovatele AI.",
 "language": "Jazyk",
 "leftPay": "Odešel jsi před zaplacením. Nic ti nebylo strženo.",
 "legalNotice": "Právní informace",

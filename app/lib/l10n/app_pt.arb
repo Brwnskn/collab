@@ -328,7 +328,7 @@
   "testCopyKeys": "Cópia de teste. As respostas das tuas IA são reais. Não são enviados e-mails e o CollabRater não cobra nada.",
   "setupStep": "Passo {n} de {all}",
   "setupLesson": "Primeiro, precisas de uma chave de IA",
-  "keyNeeded": "O CollabRater não funciona sem uma chave. Aqui cada IA trabalha com a tua própria chave, que obténs da empresa que a gere.",
+  "keyNeeded": "O tutor gratuito do CollabRater ensina-te a utilizar a aplicação e responde apenas a perguntas sobre a ajuda, sem chave API. Para tarefas gerais de IA, ativa a tua própria chave API do fornecedor de IA que escolheres.",
   "keyWhat": "Uma chave é uma palavra-passe longa que liga o CollabRater a uma IA. Crias uma vez no site da empresa, copias e colas aqui. Algumas empresas dão-na de graça. Outras cobram o que usas.",
   "keyDuty": "As tuas chaves são tuas. O CollabRater não dá chaves e não é responsável por elas, pelo seu uso nem pelo seu custo. Segue as regras da empresa que te deu a chave e nunca a partilhes.",
   "setupLook": "Põe ao teu gosto",

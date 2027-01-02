@@ -336,7 +336,7 @@
 341|Copia di prova. Le risposte delle tue IA sono vere. Non vengono inviate email e CollabRater non incassa pagamenti.
 342|Passo {n} di {all}
 343|Prima ti serve una chiave IA
-344|CollabRater non funziona senza una chiave. Qui ogni IA lavora con la tua chiave, che ottieni dall’azienda che la gestisce.
+344|Il tutor gratuito di CollabRater ti insegna a usare l’app e risponde soltanto alle domande sulla guida, senza chiave API. Per le attività generali con l’IA, attiva la tua chiave API del fornitore di IA che scegli.
 345|Una chiave è una lunga password che collega CollabRater a un’IA. La crei una volta sul sito dell’azienda, la copi e la incolli qui. Alcune aziende la danno gratis. Altre ti fanno pagare ciò che usi.
 346|Le tue chiavi sono tue. CollabRater non fornisce chiavi e non risponde delle chiavi, del loro uso o del loro costo. Segui le regole dell’azienda che ti ha dato la chiave e non condividerla mai.
 347|Rendilo tuo

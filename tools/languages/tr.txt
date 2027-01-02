@@ -328,7 +328,7 @@
 341|Test kopyası. Yapay zekâlarının yanıtları gerçektir. E-posta gönderilmez ve CollabRater ödeme almaz.
 342|Adım {n} / {all}
 343|Önce bir yapay zekâ anahtarına ihtiyacın var
-344|CollabRater anahtarsız çalışmaz. Buradaki her yapay zekâ, onu işleten şirketten aldığın kendi anahtarınla çalışır.
+344|CollabRater’ın ücretsiz öğreticisi uygulamayı kullanmayı öğretir ve API anahtarı olmadan yalnızca yardımla ilgili soruları yanıtlar. Genel yapay zekâ görevleri için seçtiğin yapay zekâ sağlayıcısından aldığın kendi API anahtarını etkinleştir.
 345|Anahtar, CollabRater’ı bir yapay zekâya bağlayan uzun bir paroladır. Şirketin web sitesinde bir kez oluşturur, kopyalar ve buraya yapıştırırsın. Bazı şirketler ücretsiz verir. Diğerleri kullandığın kadar ücret alır.
 346|Anahtarların sana aittir. CollabRater anahtar vermez; anahtarlardan, kullanımlarından veya maliyetlerinden sorumlu değildir. Anahtarı veren şirketin kurallarına uy ve anahtarı asla paylaşma.
 347|Kendine göre ayarla

@@ -336,7 +336,7 @@
 341|Preizkusna kopija. Odgovori tvojih UI so resnični. E-pošta se ne pošilja in CollabRater ne sprejema plačil.
 342|Korak {n} od {all}
 343|Najprej potrebuješ ključ za UI
-344|CollabRater brez ključa ne deluje. Vsaka UI tukaj dela s tvojim lastnim ključem, ki ga dobiš od podjetja, ki jo upravlja.
+344|Brezplačni vodnik CollabRater te uči uporabljati aplikacijo in brez ključa API odgovarja samo na vprašanja o pomoči. Za splošne naloge z UI aktiviraj svoj ključ API izbranega ponudnika UI.
 345|Ključ je dolgo geslo, ki poveže CollabRater z UI. Ustvariš ga enkrat na spletni strani podjetja, ga kopiraš in prilepiš sem. Nekatera podjetja ga dajo brezplačno. Druga zaračunajo, kar porabiš.
 346|Tvoji ključi so tvoji. CollabRater ključev ne izdaja in ne odgovarja zanje, za njihovo uporabo ali za njihovo ceno. Upoštevaj pravila podjetja, ki ti je dalo ključ, in ga nikoli ne deli.
 347|Prilagodi si ga

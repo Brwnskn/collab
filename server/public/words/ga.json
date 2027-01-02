@@ -56,7 +56,7 @@
 "helpWhat": [
 "Cad is eochair ann",
 "Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú.",
-"Ní féidir le CollabRater rith gan eochair. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta.",
+"Múineann teagascóir saor in aisce CollabRater duit conas an aip a úsáid agus ní fhreagraíonn sé ach ceisteanna faoin gcabhair, gan eochair API. Le haghaidh obair ghinearálta IS, gníomhachtaigh d’eochair API féin ón soláthraí IS a roghnaíonn tú. Is cód fada ó chomhlacht IS í eochair, agus nascann sí CollabRater le IS an chomhlachta sin. Ní thagann eochair le síntiús ar nós ChatGPT Plus. Socraítear eochracha ar leithligh, ar leathanach eochracha an chomhlachta.",
 "Le heochair, is féidir leis an IS sin suí ag do bhord. Is féidir leat ceisteanna a chur uirthi, labhairt léi os ard, agus ligean di do chuid oibre a scríobh agus a sheiceáil leis na cinn eile. Is leatsa an eochair. Téann do cheisteanna díreach chuig an gcomhlacht IS sin, agus ní chuireann CollabRater aon rud lena phraghas.",
 "Cruthaíonn tú eochair uair amháin do gach comhlacht, ní do gach ceist. Coinnítear faoi ghlas ar do ghléas í agus ní théann sí chuig CollabRater choíche. Más mian leat stopadh, scrios an eochair ar shuíomh an chomhlachta. Ní oibríonn sí áit ar bith ansin. Ní hí seo an passkey a úsáideann fóin chun síniú isteach gan pasfhocal.",
 "Ní íocann CollabRater as d’eochracha rochtana. Faigheann tú ó na comhlachtaí IS iad, agus íocann tú iadsan as an méid a úsáideann tú."
@@ -76,7 +76,7 @@
 "Cé atá freagrach as d’eochracha",
 "Tusa. Ní thugann CollabRater eochracha amach agus níl sé freagrach astu, as an gcaoi a n-úsáidtear iad ná as an méid a chosnaíonn siad. Lean rialacha an chomhlachta a thug an eochair duit, agus ná roinn riamh í."
 ],
-"keyNeeded": "Ní oibríonn CollabRater gan eochair. Úsáideann gach IS anseo d’eochair féin, a fhaigheann tú ón gcomhlacht a ritheann í.",
+"keyNeeded": "Múineann teagascóir saor in aisce CollabRater duit conas an aip a úsáid agus ní fhreagraíonn sé ach ceisteanna faoin gcabhair, gan eochair API. Le haghaidh obair ghinearálta IS, gníomhachtaigh d’eochair API féin ón soláthraí IS a roghnaíonn tú.",
 "language": "Teanga",
 "leftPay": "D’fhág tú sular íoc tú. Níor gearradh aon táille ort.",
 "legalNotice": "Fógra dlíthiúil",

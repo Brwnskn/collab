@@ -328,7 +328,7 @@
   "testCopyKeys": "Testversie. De antwoorden van je AI’s zijn echt. Er worden geen e-mails verstuurd en CollabRater neemt geen betaling aan.",
   "setupStep": "Stap {n} van {all}",
   "setupLesson": "Eerst heb je een AI-sleutel nodig",
-  "keyNeeded": "CollabRater werkt niet zonder sleutel. Elke AI hier werkt met je eigen sleutel, die je krijgt van het bedrijf dat de AI aanbiedt.",
+  "keyNeeded": "De gratis CollabRater-tutor leert je de app te gebruiken en beantwoordt zonder API-sleutel alleen vragen over de Help. Voor algemene AI-taken activeer je je eigen API-sleutel van de AI-aanbieder die je kiest.",
   "keyWhat": "Een sleutel is een lang wachtwoord dat CollabRater met een AI verbindt. Je maakt hem één keer op de website van het bedrijf, kopieert hem en plakt hem hier. Sommige bedrijven geven hem gratis. Andere rekenen wat je gebruikt.",
   "keyDuty": "Je sleutels zijn van jou. CollabRater geeft geen sleutels uit en is niet verantwoordelijk voor de sleutels, het gebruik of de kosten ervan. Volg de regels van het bedrijf dat je de sleutel gaf en deel hem nooit.",
   "setupLook": "Maak het je eigen",

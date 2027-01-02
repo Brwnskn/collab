@@ -56,7 +56,7 @@
 "helpWhat": [
 "Che cos’è una chiave",
 "CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi.",
-"CollabRater non può funzionare senza una chiave. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.",
+"Il tutor gratuito di CollabRater ti insegna a usare l’app e risponde soltanto alle domande sulla guida, senza chiave API. Per le attività generali con l’IA, attiva la tua chiave API del fornitore di IA che scegli. Una chiave è un lungo codice di un’azienda di IA e collega CollabRater all’IA di quell’azienda. Un abbonamento come ChatGPT Plus non include una chiave. Le chiavi si creano a parte, sulla pagina delle chiavi dell’azienda.",
 "Con una chiave, quell’IA può sedersi al tuo tavolo. Puoi farle domande, parlarle a voce e farle scrivere e controllare il tuo lavoro insieme alle altre. La chiave è tua. Le tue domande vanno direttamente a quell’azienda di IA, e CollabRater non aggiunge nulla al suo prezzo.",
 "Crei una chiave una volta sola per ogni azienda, non per ogni domanda. Resta bloccata sul tuo dispositivo e non arriva mai a CollabRater. Se vuoi smettere, elimina la chiave sul sito dell’azienda. Da quel momento non funziona più da nessuna parte. Non è la passkey che i telefoni usano per accedere senza password.",
 "CollabRater non paga le tue chiavi di accesso. Le ottieni dalle aziende di IA e paghi a loro quello che usi."
@@ -76,7 +76,7 @@
 "Chi è responsabile delle tue chiavi",
 "Tu. CollabRater non fornisce chiavi e non ne è responsabile, né del modo in cui vengono usate né di quanto costano. Segui le regole dell’azienda che ti ha dato la chiave e non condividerla mai."
 ],
-"keyNeeded": "CollabRater non funziona senza una chiave. Qui ogni IA lavora con la tua chiave, che ottieni dall’azienda che la gestisce.",
+"keyNeeded": "Il tutor gratuito di CollabRater ti insegna a usare l’app e risponde soltanto alle domande sulla guida, senza chiave API. Per le attività generali con l’IA, attiva la tua chiave API del fornitore di IA che scegli.",
 "language": "Lingua",
 "leftPay": "Sei uscito prima di pagare. Non ti è stato addebitato nulla.",
 "legalNotice": "Note legali",

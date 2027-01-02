@@ -336,7 +336,7 @@
 341|Probna kopija. Odgovori tvojih AI stvarni su. E-poruke se ne šalju, a CollabRater ne prima plaćanja.
 342|Korak {n} od {all}
 343|Prvo ti treba ključ za AI
-344|CollabRater ne radi bez ključa. Svaka AI ovdje radi s tvojim vlastitim ključem, koji dobivaš od tvrtke koja je vodi.
+344|Besplatni vodič CollabRater uči te koristiti aplikaciju i bez API ključa odgovara samo na pitanja o pomoći. Za opće AI zadatke aktiviraj svoj API ključ od odabranog pružatelja AI usluge.
 345|Ključ je duga lozinka koja povezuje CollabRater s jednom AI. Izradiš ga jednom na stranici tvrtke, kopiraš i zalijepiš ovdje. Neke ga tvrtke daju besplatno. Druge naplaćuju ono što potrošiš.
 346|Tvoji ključevi pripadaju tebi. CollabRater ne izdaje ključeve i ne odgovara za njih, za njihovo korištenje ni za njihovu cijenu. Poštuj pravila tvrtke koja ti je dala ključ i nikad ga ne dijeli.
 347|Prilagodi ga sebi

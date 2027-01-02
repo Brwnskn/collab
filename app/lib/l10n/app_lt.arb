@@ -328,7 +328,7 @@
   "testCopyKeys": "Bandomoji kopija. Tavo DI atsakymai yra tikri. El. laiškai nesiunčiami, o CollabRater nepriima mokėjimų.",
   "setupStep": "{n} žingsnis iš {all}",
   "setupLesson": "Pirmiausia tau reikia DI rakto",
-  "keyNeeded": "CollabRater be rakto neveikia. Kiekvienas DI čia dirba su tavo paties raktu, kurį gauni iš jį valdančios įmonės.",
+  "keyNeeded": "Nemokamas „CollabRater“ mokytojas moko naudotis programa ir be API rakto atsako tik į klausimus apie žinyną. Bendroms DI užduotims aktyvink savo API raktą, gautą iš pasirinkto DI paslaugų teikėjo.",
   "keyWhat": "Raktas yra ilgas slaptažodis, jungiantis CollabRater su DI. Vieną kartą jį sukuri įmonės svetainėje, nukopijuoji ir įklijuoji čia. Kai kurios įmonės jį duoda nemokamai. Kitos ima mokestį už tai, ką sunaudoji.",
   "keyDuty": "Tavo raktai priklauso tau. CollabRater raktų neišduoda ir neatsako už juos, jų naudojimą ar kainą. Laikykis raktą davusios įmonės taisyklių ir niekada juo nesidalyk.",
   "setupLook": "Prisitaikyk sau",

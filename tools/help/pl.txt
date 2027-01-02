@@ -162,7 +162,7 @@ Znajdziesz go w „Wybierz swoje AI”. Szuka tematu pomocy, który pasuje do tw
 # Twoje własne klucze
 ## Czym jest klucz
 CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.
-CollabRater nie działa bez klucza. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy.
+Bezpłatny samouczek CollabRater uczy obsługi aplikacji i bez klucza API odpowiada tylko na pytania dotyczące pomocy. Do ogólnych zadań AI aktywuj swój klucz API od wybranego dostawcy AI. Klucz to długi kod od firmy AI, który łączy CollabRater z AI tej firmy. Abonament taki jak ChatGPT Plus nie obejmuje klucza. Klucze tworzy się osobno, na stronie kluczy danej firmy.
 Z kluczem ta AI może usiąść przy twoim stole. Możesz zadawać jej pytania, rozmawiać z nią na głos i pozwolić, by razem z innymi pisała i sprawdzała twoją pracę. Klucz jest twój. Twoje pytania trafiają prosto do tej firmy AI, a CollabRater nic nie dolicza do jej ceny.
 Klucz tworzysz raz dla każdej firmy, a nie do każdego pytania. Leży zablokowany na twoim urządzeniu i nigdy nie trafia do CollabRater. Jeśli chcesz przestać, usuń klucz na stronie firmy. Wtedy nie działa już nigdzie. To nie jest passkey, którym telefony logują bez hasła.
 CollabRater nie płaci za twoje klucze dostępu. Dostajesz je od firm AI i to im płacisz za to, czego używasz.

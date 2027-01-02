@@ -328,7 +328,7 @@
   "testCopyKeys": "Tesztpéldány. Az MI-k válaszai valódiak. Nem küldünk e-maileket, és a CollabRater nem fogad el fizetést.",
   "setupStep": "{n}. lépés, összesen {all}",
   "setupLesson": "Először egy MI-kulcsra van szükséged",
-  "keyNeeded": "A CollabRater kulcs nélkül nem működik. Itt minden MI a saját kulcsoddal dolgozik, amelyet az azt működtető cégtől kapsz.",
+  "keyNeeded": "A CollabRater ingyenes oktatója megtanít az alkalmazás használatára, és API-kulcs nélkül csak a súgóval kapcsolatos kérdésekre válaszol. Általános MI-feladatokhoz aktiváld a választott MI-szolgáltatótól kapott saját API-kulcsodat.",
   "keyWhat": "A kulcs egy hosszú jelszó, amely összeköti a CollabRatert egy MI-vel. Egyszer létrehozod a cég weboldalán, kimásolod, és ide beilleszted. Van cég, amely ingyen adja. Mások a használatért pénzt kérnek.",
   "keyDuty": "A kulcsaid a tieid. A CollabRater nem ad ki kulcsokat, és nem felel értük, a használatukért vagy az árukért. Tartsd be a kulcsot adó cég szabályait, és soha ne oszd meg a kulcsot.",
   "setupLook": "Alakítsd a magadévá",
