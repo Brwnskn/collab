@@ -746,6 +746,11 @@
 759|Kuula uuesti
 760|Küsi CollabRateri kohta
 761|see rakendus;selles rakenduses;rakendus;nupp;ekraan;menüü;ümarlaud;laud;laua;mikrofon;võti;võtme;ühine plaan;valvur;TI;TI-d
+762|Pikeneb {date}.
+763|Lõpeb {date}.
+764|Makstud: {store}
+765|Tühista, vaheta kaarti või vaata kviitungeid
+766|Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

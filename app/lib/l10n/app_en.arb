@@ -1350,5 +1350,31 @@
   "teachMe": "Teach me the table",
   "teachAgain": "Hear it again",
   "teachAsk": "Ask about CollabRater",
-  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs"
+  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs",
+  "renewsOn": "Renews on {date}.",
+  "@renewsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "endsOn": "Ends on {date}.",
+  "@endsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paidWith": "Paid through: {store}",
+  "@paidWith": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "managePlan": "Cancel, change card or see receipts",
+  "payProblem": "Your last payment did not go through. Check your card or change it, so your paid plan can go on."
 }

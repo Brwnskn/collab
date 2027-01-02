@@ -737,5 +737,10 @@
   "teachMe": "Paaiškink man stalą",
   "teachAgain": "Klausyti dar kartą",
   "teachAsk": "Klausti apie CollabRater",
-  "helpSigns": "ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI"
+  "helpSigns": "ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI",
+  "renewsOn": "Atsinaujina {date}.",
+  "endsOn": "Baigiasi {date}.",
+  "paidWith": "Sumokėta per: {store}",
+  "managePlan": "Atšaukti, pakeisti kortelę ar peržiūrėti kvitus",
+  "payProblem": "Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis."
 }

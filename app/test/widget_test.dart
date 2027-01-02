@@ -26,7 +26,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
-import 'package:collabrater/panels.dart' show makeBackup, showKeys, showPicker;
+import 'package:collabrater/panels.dart' show PlanFacts, makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/picture.dart' show PictureOf, boundPictures;
 import 'package:collabrater/planner.dart' show awayReport, centsFrom;
@@ -112,6 +112,8 @@ class _PayApi extends PracticeApi {
   bool old = false;
   @override
   Future<String> checkout(String token) async => 'https://pay.test/';
+  @override
+  Future<String> manage(String token) async => refuse == null ? 'https://store.test/card' : throw ApiError(refuse!);
 }
 
 class _FakeVoice extends FlutterTts {
@@ -2403,6 +2405,77 @@ void main() {
       addTearDown(computer.dispose);
       await computer.buy();
       expect(pages, ['https://pay.test/']);
+    });
+  });
+
+  group('renewing', () {
+    Account account({bool paid = true, bool renews = true, String? store = 'google', ({String store, int since})? problem}) =>
+        Account('a@example.com', paid: paid, store: paid ? store : null, renews: renews, until: paid ? DateTime(2027, 2, 1) : null, problem: problem);
+
+    Future<(Workspace, Pay, List<String>)> show(WidgetTester tester, Account a, {bool computer = false, _PayApi? api}) async {
+      final w = Workspace(Vault(null, MemoryStore()));
+      final pages = <String>[];
+      final pay = Pay(api ?? _PayApi(), () => 'token', shop: computer ? null : _FakeShop(), openPage: computer ? pages.add : null, openStore: pages.add, onPaid: () async {});
+      w
+        ..pay = pay
+        ..applyAccount(a);
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        home: Scaffold(body: SingleChildScrollView(child: PlanFacts(w))),
+      ));
+      await tester.pumpAndSettle();
+      return (w, pay, pages);
+    }
+
+    Future<void> end(WidgetTester tester, Workspace w, Pay pay) async {
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      pay.dispose();
+      w.dispose();
+    }
+
+    testWidgets('the date is there, and the button opens the store\'s own page', (tester) async {
+      final (w, pay, pages) = await show(tester, account());
+      expect(find.text('Renews on February 1, 2027.'), findsOneWidget);
+      expect(find.text('Paid through: Google Play'), findsOneWidget);
+      expect(find.byKey(const Key('payProblem')), findsNothing);
+      await tester.tap(find.byKey(const Key('managePlan')));
+      await tester.pumpAndSettle();
+      expect((pages, pay.wentOut), (['https://store.test/card'], true));
+      w.applyAccount(account(renews: false));
+      await tester.pumpAndSettle();
+      expect(find.text('Ends on February 1, 2027.'), findsOneWidget);
+      await end(tester, w, pay);
+    });
+
+    testWidgets('a payment that failed is told once for each time, and a page that does not open says so', (tester) async {
+      final api = _PayApi()..refuse = 'offline';
+      final (w, pay, pages) = await show(tester, account(paid: false, problem: (store: 'google', since: 7)), api: api);
+      expect(find.byKey(const Key('payProblem')), findsOneWidget);
+      await tester.tap(find.byKey(const Key('managePlan')));
+      await tester.pumpAndSettle();
+      expect((pages, pay.news), (isEmpty, PayNews.noPage));
+      expect(w.payNews, isTrue);
+      w
+        ..payNewsSeen()
+        ..applyAccount(account(paid: false, problem: (store: 'google', since: 7)));
+      expect(w.payNews, isFalse);
+      w.applyAccount(account());
+      w.applyAccount(account(paid: false, problem: (store: 'google', since: 8)));
+      expect(w.payNews, isTrue, reason: 'another month, another failure');
+      await end(tester, w, pay);
+    });
+
+    testWidgets('a phone opens only its own store, and a computer opens every one', (tester) async {
+      final (w, pay, _) = await show(tester, account(store: 'stripe'));
+      expect(find.byKey(const Key('managePlan')), findsNothing);
+      expect(find.text('Renews on February 1, 2027.'), findsOneWidget);
+      await end(tester, w, pay);
+      final (w2, pay2, _) = await show(tester, account(store: 'stripe'), computer: true);
+      expect(find.byKey(const Key('managePlan')), findsOneWidget);
+      await end(tester, w2, pay2);
     });
   });
 

@@ -464,6 +464,10 @@ Viestikentän alla oleva ruutu varoittaa, kun jäljellä on viisi viestiä tai v
 Aika kuluu, kun keskustelet, kerran kaikkien osalta. Tunti kolmenkymmenen botin kanssa on silti yksi tunti. Se pysähtyy, kun 10 minuuttiin ei tapahdu mitään. Voit aina lukea vanhoja keskusteluja ja suunnitelmia, vaikka tunnit olisivat loppu.
 ## Mitä maksullinen tilaus sisältää
 Maksullisessa tilauksessa ei ole aikarajaa eikä 20 viestin päivärajaa. Katso hinta avaamalla Asetukset ja sitten Tilaukset. Kauppa näyttää tarkan loppusumman ennen kuin maksat. Hinta kattaa CollabRater-palvelun, ei tekoälymalleja. Tekoäly-yritykset asettavat edelleen omat rajansa ja maksunsa.
+## Uusiutuminen joka kuukausi
+Maksullinen tilaus uusiutuu itsestään joka kuukausi sen kaupan kautta, jossa maksoit. Näet päivän, kun avaat Asetukset ja sitten Tilaukset. Siinä lukee, milloin tilaus uusiutuu tai milloin se päättyy, jos olet perunut sen.
+Jos maksu ei mene läpi, CollabRater kertoo siitä. Avaa Tilaukset ja napauta ”Peruuta, vaihda kortti tai katso kuitit”. Kaupan oma sivu aukeaa, ja siellä voit vaihtaa kortin tai perua tilauksen. CollabRater ei koskaan näe korttisi numeroa. Kortin vaihdon jälkeen voi kestää hetki, ennen kuin kauppa yrittää uudelleen.
+Tilausta muutetaan siellä, mistä se ostettiin. Jos painiketta ei ole, avaa CollabRater laitteella, jossa on se kauppa. Jos maksoit verkkosivustollamme, kirjaudu sisään siellä.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 

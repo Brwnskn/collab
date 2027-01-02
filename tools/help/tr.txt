@@ -464,6 +464,10 @@ Mesaj kutusunun altındaki kutu, beş veya daha az mesaj kaldığında ve bir sa
 Süre, sen sohbet ederken herkes için bir kez sayılır. Otuz botla geçen bir saat yine bir saattir. 10 dakika boyunca hiçbir şey olmadığında duraklar. Saatlerin bitmiş olsa bile eski sohbetleri ve planları her zaman okuyabilirsin.
 ## Ücretli plan sana ne verir
 Ücretli planda süre sınırı ve günlük 20 mesaj sınırı yoktur. Fiyatı görmek için Ayarlar’ı, sonra Planlar’ı aç. Mağaza, ödemeden önce kesin toplamı gösterir. Fiyat, yapay zekâ modellerini değil CollabRater hizmetini kapsar. Yapay zekâ şirketleri kendi sınırlarını ve ücretlerini belirlemeyi sürdürür.
+## Her ay yenilenme
+Ücretli plan, ödeme yaptığın mağaza üzerinden her ay kendiliğinden yenilenir. Tarihi görmek için önce Ayarlar, sonra Planlar bölümünü aç. Planın ne zaman yenileneceği veya iptal ettiysen ne zaman biteceği orada yazar.
+Bir ödeme gerçekleşmezse CollabRater sana söyler. Planlar bölümünü aç ve “İptal et, kart değiştir veya makbuzları gör” düğmesine dokun. Mağazanın kendi sayfası açılır, orada kartını değiştirebilir veya iptal edebilirsin. CollabRater kart numaranı hiçbir zaman görmez. Kartı değiştirdikten sonra mağazanın yeniden denemesi biraz sürebilir.
+Plan, satın alındığı yerde değiştirilir. Düğme yoksa CollabRater’ı o mağazanın bulunduğu bir cihazda aç. Web sitemizde ödediysen orada oturum aç.
 ## İptal et
 Ödeme yaptığın mağazada iptal et. Ücretli plan ay sonuna kadar senindir. CollabRater hesabını silmek mağaza ödemelerini durdurmaz, bu yüzden önce orada iptal et.
 

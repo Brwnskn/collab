@@ -742,6 +742,11 @@
 759|Yeniden dinle
 760|CollabRater hakkında sor
 761|bu uygulama;uygulama;düğme;buton;ekran;menü;yuvarlak masa;masa;mikrofon;anahtar;ortak plan;bekçi;yapay zek
+762|Yenilenme tarihi: {date}.
+763|Bitiş tarihi: {date}.
+764|Ödeme yeri: {store}
+765|İptal et, kart değiştir veya makbuzları gör
+766|Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

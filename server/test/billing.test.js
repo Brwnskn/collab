@@ -152,3 +152,27 @@ test('billing needs a sign-in', async () => {
   const w = setup();
   for (const path of ['checkout', 'manage', 'store']) assert.equal((await w.call('POST', `/v1/billing/${path}`, {})).error, 'signed_out');
 });
+
+test('the date, a renewal that failed, and the page to change the card', async () => {
+  const w = setup();
+  const me = await w.join('a@example.com');
+  const plan = () => w.call('GET', '/v1/me', null, me.token);
+  assert.equal((await plan()).problem, undefined);
+  assert.equal((await w.call('POST', '/v1/billing/manage', {}, me.token)).error, 'nothing_to_manage');
+  await w.sub(me.id, { status: 'incomplete' });
+  assert.equal((await plan()).problem, undefined, 'a first payment that failed is no failed renewal');
+  const until = w.now + 30 * DAY;
+  await w.sub(me.id);
+  assert.deepEqual([(await plan()).until, (await plan()).renews, (await plan()).problem], [until, true, undefined]);
+  w.now += 30 * DAY - 1000;
+  await w.sub(me.id, { status: 'past_due' });
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', { store: 'stripe', since: until }]);
+  w.now += 2000;
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', { store: 'stripe', since: until }]);
+  assert.equal((await w.call('POST', '/v1/billing/manage', {}, me.token)).url, 'https://billing.stripe.com/x');
+  await w.sub(me.id);
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['paid', undefined], 'the card was changed');
+  await w.sub(me.id, { status: 'past_due' });
+  await w.sub(me.id, { status: 'canceled' });
+  assert.deepEqual([(await plan()).plan, (await plan()).problem], ['free', undefined], 'it ended, so there is nothing to put right');
+});

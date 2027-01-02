@@ -737,5 +737,10 @@
   "teachMe": "Razloži mi mizo",
   "teachAgain": "Poslušaj znova",
   "teachAsk": "Vprašaj o CollabRaterju",
-  "helpSigns": "ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI"
+  "helpSigns": "ta aplikacija;tej aplikaciji;aplikacij;gumb;zaslon;meni;okrogla miza;miza;mizi;mizo;mikrofon;ključ;skupni načrt;čuvaj;UI",
+  "renewsOn": "Podaljša se {date}.",
+  "endsOn": "Konča se {date}.",
+  "paidWith": "Plačano prek: {store}",
+  "managePlan": "Prekliči, zamenjaj kartico ali si oglej račune",
+  "payProblem": "Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval."
 }

@@ -746,6 +746,11 @@
 759|Klausyti dar kartą
 760|Klausti apie CollabRater
 761|ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI
+762|Atsinaujina {date}.
+763|Baigiasi {date}.
+764|Sumokėta per: {store}
+765|Atšaukti, pakeisti kortelę ar peržiūrėti kvitus
+766|Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

@@ -737,5 +737,10 @@
   "teachMe": "Vysvětli mi stůl",
   "teachAgain": "Poslechnout znovu",
   "teachAsk": "Zeptat se na CollabRater",
-  "helpSigns": "tato aplikace;této aplikaci;aplikac;tlačítk;obrazov;menu;nabídk;kulatý stůl;stůl;stolu;stole;mikrofon;klíč;společný plán;hlídač;AI"
+  "helpSigns": "tato aplikace;této aplikaci;aplikac;tlačítk;obrazov;menu;nabídk;kulatý stůl;stůl;stolu;stole;mikrofon;klíč;společný plán;hlídač;AI",
+  "renewsOn": "Obnoví se {date}.",
+  "endsOn": "Končí {date}.",
+  "paidWith": "Placeno přes: {store}",
+  "managePlan": "Zrušit, změnit kartu nebo zobrazit účtenky",
+  "payProblem": "Poslední platba neprošla. Zkontroluj kartu nebo ji změň, aby tvůj placený tarif mohl pokračovat."
 }

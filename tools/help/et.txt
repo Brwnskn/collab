@@ -464,6 +464,10 @@ Kast sõnumivälja all hoiatab sind, kui alles on viis sõnumit või vähem ja k
 Aega arvestatakse vestlemise ajal, ühe korra kõigi peale. Tund kolmekümne botiga on ikkagi üks tund. See peatub, kui 10 minutit midagi ei toimu. Vanu vestlusi ja plaane saad alati lugeda, ka siis, kui tunnid on otsas.
 ## Mida annab tasuline pakett
 Tasulises paketis pole ajapiirangut ega päevast 20 sõnumi piiri. Hinna nägemiseks ava Seaded ja seejärel Paketid. Pood näitab enne maksmist täpset kogusummat. Hind katab CollabRateri teenuse, mitte TI-mudelid. TI-ettevõtted määravad endiselt oma piirangud ja tasud.
+## Pikenemine iga kuu
+Tasuline pakett pikeneb iga kuu ise selle poe kaudu, kus sa maksid. Kuupäeva nägemiseks ava Seaded ja siis Paketid. Seal on kirjas, millal pakett pikeneb või millal see lõpeb, kui oled loobunud.
+Kui makse läbi ei lähe, ütleb CollabRater seda sulle. Ava Paketid ja puuduta „Tühista, vaheta kaarti või vaata kviitungeid“. Avaneb poe enda leht, kus saad kaarti vahetada või paketist loobuda. CollabRater ei näe kunagi sinu kaardi numbrit. Pärast kaardi vahetamist võib kuluda veidi aega, enne kui pood uuesti proovib.
+Paketti muudetakse seal, kust see osteti. Kui nuppu ei ole, ava CollabRater seadmes, kus see pood on. Kui maksid meie veebilehel, logi sisse seal.
 ## Loobu paketist
 Loobu poes, mille kaudu maksad. Tasuline pakett jääb sulle kuu lõpuni. CollabRateri konto kustutamine ei peata poe makseid, nii et loobu kõigepealt seal.
 

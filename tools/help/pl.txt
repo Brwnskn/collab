@@ -464,6 +464,10 @@ Pole pod polem wiadomości ostrzega cię, gdy zostanie pięć wiadomości lub mn
 Czas liczy się, gdy czatujesz, raz dla wszystkiego. Godzina z trzydziestoma botami to nadal jedna godzina. Zatrzymuje się, gdy przez 10 minut nic się nie dzieje. Stare czaty i plany można czytać zawsze, nawet gdy godziny się skończą.
 ## Co daje płatny plan
 Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości. Otwórz Ustawienia, a potem Plany, aby zobaczyć cenę. Sklep pokazuje dokładną kwotę, zanim zapłacisz. Cena obejmuje usługę CollabRater, a nie modele AI. Firmy AI nadal ustalają własne limity i opłaty.
+## Odnawianie co miesiąc
+Płatny plan odnawia się sam co miesiąc przez sklep, w którym płacisz. Aby zobaczyć datę, otwórz Ustawienia, potem Plany. Jest tam napisane, kiedy plan się odnowi albo kiedy się skończy, jeśli z niego zrezygnujesz.
+Jeśli płatność się nie powiedzie, CollabRater ci o tym powie. Otwórz Plany i stuknij „Anuluj, zmień kartę lub zobacz rachunki”. Otworzy się strona samego sklepu, gdzie możesz zmienić kartę lub zrezygnować. CollabRater nigdy nie widzi numeru twojej karty. Po zmianie karty może minąć trochę czasu, zanim sklep spróbuje ponownie.
+Plan zmienia się tam, gdzie został kupiony. Jeśli przycisku nie ma, otwórz CollabRater na urządzeniu z tym sklepem. Jeśli płacisz na naszej stronie, zaloguj się tam.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 

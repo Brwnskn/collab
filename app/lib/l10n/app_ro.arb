@@ -737,5 +737,10 @@
   "teachMe": "Explică-mi masa",
   "teachAgain": "Ascultă din nou",
   "teachAsk": "Întreabă despre CollabRater",
-  "helpSigns": "această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri"
+  "helpSigns": "această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri",
+  "renewsOn": "Se reînnoiește pe {date}.",
+  "endsOn": "Se încheie pe {date}.",
+  "paidWith": "Plătit prin: {store}",
+  "managePlan": "Anulează, schimbă cardul sau vezi chitanțele",
+  "payProblem": "Ultima ta plată nu a reușit. Verifică-ți cardul sau schimbă-l, ca abonamentul plătit să continue."
 }

@@ -737,5 +737,10 @@
   "teachMe": "Explique-moi la table",
   "teachAgain": "Réécouter",
   "teachAsk": "Une question sur CollabRater",
-  "helpSigns": "cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA"
+  "helpSigns": "cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA",
+  "renewsOn": "Se renouvelle le {date}.",
+  "endsOn": "Se termine le {date}.",
+  "paidWith": "Payé via : {store}",
+  "managePlan": "Résilier, changer de carte ou voir les reçus",
+  "payProblem": "Ton dernier paiement n’est pas passé. Vérifie ta carte ou change-la pour que ton forfait payant continue."
 }

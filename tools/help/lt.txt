@@ -464,6 +464,10 @@ Langelis po žinutės lauku perspėja, kai lieka penkios žinutės ar mažiau ir
 Laikas skaičiuojamas, kol kalbiesi, vieną kartą už visus. Valanda su trisdešimčia botų vis tiek yra viena valanda. Jis sustoja, kai 10 minučių nieko nevyksta. Senus pokalbius ir planus visada gali skaityti, net kai valandos išnaudotos.
 ## Ką suteikia mokamas planas
 Mokamame plane nėra nei laiko ribos, nei 20 žinučių dienos ribos. Kad pamatytum kainą, atidaryk Nustatymai, tada Planai. Prieš mokant parduotuvė parodo tikslią galutinę sumą. Kaina apima CollabRater paslaugą, o ne DI modelius. DI įmonės vis tiek nustato savo ribas ir mokesčius.
+## Atnaujinimas kas mėnesį
+Mokamas planas kas mėnesį atsinaujina pats per parduotuvę, kurioje sumokėjai. Kad pamatytum datą, atverk Nustatymai, tada Planai. Ten parašyta, kada planas atsinaujina arba kada baigiasi, jei jo atsisakei.
+Jei mokėjimas nepavyksta, CollabRater tau pasako. Atverk Planai ir paliesk „Atšaukti, pakeisti kortelę ar peržiūrėti kvitus“. Atsidaro pačios parduotuvės puslapis, ten gali pakeisti kortelę arba atsisakyti plano. CollabRater niekada nemato tavo kortelės numerio. Pakeitus kortelę gali praeiti šiek tiek laiko, kol parduotuvė pabandys dar kartą.
+Planas keičiamas ten, kur buvo nupirktas. Jei mygtuko nėra, atverk CollabRater įrenginyje su ta parduotuve. Jei mokėjai mūsų svetainėje, prisijunk ten.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 

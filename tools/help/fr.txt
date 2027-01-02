@@ -463,6 +463,10 @@ Le cadre sous la zone de message t’avertit quand il reste cinq messages ou moi
 Le temps compte pendant que tu discutes, une seule fois pour tout. Une heure avec trente bots reste une heure. Il se met en pause quand rien ne s’est passé pendant 10 minutes. Tu peux toujours lire tes anciennes discussions et tes plans, même quand les heures sont épuisées.
 ## Ce que donne le forfait payant
 Le forfait payant n’a pas de limite de temps ni de plafond de 20 messages par jour. Ouvre Réglages, puis Forfaits, pour voir le prix. La boutique affiche le total exact avant le paiement. Le prix couvre le service CollabRater, pas les modèles d’IA. Les entreprises d’IA fixent toujours leurs propres limites et frais.
+## Renouvellement chaque mois
+Le forfait payant se renouvelle tout seul chaque mois, par la boutique où tu as payé. Pour voir la date, ouvre Réglages, puis Forfaits. Tu y vois quand le forfait se renouvelle, ou quand il se termine si tu as résilié.
+Si un paiement ne passe pas, CollabRater te le dit. Ouvre Forfaits et touche « Résilier, changer de carte ou voir les reçus ». La page de la boutique elle-même s’ouvre, et tu peux y changer de carte ou résilier. CollabRater ne voit jamais le numéro de ta carte. Après le changement, la boutique peut mettre un peu de temps à réessayer.
+Un forfait se modifie là où il a été acheté. Si le bouton n’est pas là, ouvre CollabRater sur un appareil qui a cette boutique. Si tu as payé sur notre site, connecte-toi là-bas.
 ## Résilier
 Résilie dans la boutique par laquelle tu as payé. Tu gardes le forfait payant jusqu’à la fin du mois. Supprimer ton compte CollabRater n’arrête pas les prélèvements de la boutique, alors résilie d’abord là-bas.
 

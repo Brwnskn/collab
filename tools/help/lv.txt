@@ -464,6 +464,10 @@ Lodziņš zem ziņas lauka brīdina, kad atlikušas piecas ziņas vai mazāk un 
 Laiks tiek skaitīts, kamēr čato, vienreiz par visiem kopā. Stunda ar trīsdesmit botiem joprojām ir viena stunda. Tas apstājas, kad 10 minūtes nekas nenotiek. Vecos čatus un plānus vienmēr vari lasīt, arī tad, kad stundas ir izlietotas.
 ## Ko dod maksas plāns
 Maksas plānā nav laika ierobežojuma un nav 20 ziņu dienas robežas. Lai redzētu cenu, atver Iestatījumi un tad Plāni. Veikals parāda precīzu kopsummu, pirms maksā. Cena sedz CollabRater pakalpojumu, nevis MI modeļus. MI uzņēmumi joprojām nosaka savus ierobežojumus un maksas.
+## Atjaunošana katru mēnesi
+Maksas plāns katru mēnesi atjaunojas pats caur veikalu, kurā samaksāji. Lai redzētu datumu, atver Iestatījumi, tad Plāni. Tur rakstīts, kad plāns atjaunosies vai kad tas beigsies, ja to atcēli.
+Ja maksājums neizdodas, CollabRater tev to pasaka. Atver Plāni un pieskaries “Atcelt, mainīt karti vai skatīt čekus”. Atveras paša veikala lapa, kur vari nomainīt karti vai atcelt plānu. CollabRater nekad neredz tavas kartes numuru. Pēc kartes maiņas var paiet kāds laiks, līdz veikals mēģina vēlreiz.
+Plānu maina tur, kur tas nopirkts. Ja pogas nav, atver CollabRater ierīcē, kurā ir tas veikals. Ja maksāji mūsu vietnē, pieraksties tur.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 

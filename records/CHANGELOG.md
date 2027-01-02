@@ -2,6 +2,9 @@
 The full list is the git history of the branch next-build.
 
 ## Jan 1, 2027. Branch help-teaches, from regions at 744da3b
+- Renewing: the Plans page and the account page show when the paid plan renews or ends, through which store it is paid, and one button to cancel, change the card or see receipts on the store's own page. When a renewal is not paid, the app says so once, and the Plans page keeps saying it until it is put right. Nobody who pays already is offered a second plan. A phone opens only its own store's page. 33 languages, with a Help topic. The server part is tested; the app part is NOT run yet.
+- The website never showed the date a plan renews or ends, because the two words were not sent to it. Now it does, and it shows a failed payment too.
+- ChatGPT's correction of the verbal Help is in: only a voice on the device reads it, never a key. Added to it: the next sentence is made while one plays. NOT run yet.
 - CollabRater teaches the table aloud: six steps, read from the Help by the app's own voice. It needs no AI and no key. The button stands on the first page after the sign-up and on top of the Help. Back, Continue, Hear it again and Stop voices are there. The home screen is unchanged. 33 languages. NOT run yet.
 - Every topic of the Help has Listen: CollabRater's own voice reads it aloud, so each function can explain itself without an AI or a key. It stops when the Help is closed. NOT run yet.
 - When somebody asks an AI about the app, in writing, in a talk or in private, the AI gets the part of the Help that fits, and the rule to teach from nothing else. Ask about CollabRater, at the end of the lesson, asks one AI only. NOT run yet.

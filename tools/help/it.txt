@@ -464,6 +464,10 @@ Il riquadro sotto la casella del messaggio ti avvisa quando restano cinque messa
 Il tempo conta mentre chatti, una volta sola per tutto. Un’ora con trenta bot è sempre un’ora. Va in pausa quando non succede nulla per 10 minuti. Leggere le vecchie chat e i piani è sempre possibile, anche quando le ore sono finite.
 ## Che cosa ti dà il piano a pagamento
 Il piano a pagamento non ha limiti di tempo né il tetto di 20 messaggi al giorno. Apri Impostazioni e poi Piani per vedere il prezzo. Lo store mostra il totale esatto prima che tu paghi. Il prezzo copre il servizio di CollabRater, non i modelli di IA. Le aziende di IA stabiliscono comunque i propri limiti e costi.
+## Rinnovo ogni mese
+Il piano a pagamento si rinnova da solo ogni mese, tramite lo store in cui hai pagato. Per vedere la data, apri Impostazioni, poi Piani. Lì c’è scritto quando si rinnova il piano, o quando termina se hai disdetto.
+Se un pagamento non va a buon fine, CollabRater te lo dice. Apri Piani e tocca “Disdici, cambia carta o vedi le ricevute”. Si apre la pagina dello store, e lì puoi cambiare carta o disdire. CollabRater non vede mai il numero della tua carta. Dopo il cambio può volerci un po’ prima che lo store riprovi.
+Un piano si modifica dove è stato comprato. Se il pulsante non c’è, apri CollabRater su un dispositivo con quello store. Se hai pagato sul nostro sito, accedi lì.
 ## Disdire
 Disdici nello store in cui hai pagato. Tieni il piano a pagamento fino alla fine del mese. Eliminare il tuo account CollabRater non ferma i pagamenti dello store, quindi disdici prima lì.
 

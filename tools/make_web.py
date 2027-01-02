@@ -3,7 +3,7 @@ make_languages.py and make_help.py. Nearly all of them are the app's own words, 
 tools/web_words.txt holds the few that only the website and Apple's permission questions need: one line for each language, in this order."""
 import json, pathlib, re, sys
 
-ONLY_HERE = ['appleMicrophone', 'appleSpeech', 'renewsOn', 'endsOn', 'paidWith', 'manage', 'signInAgain', 'unblocked', 'leftPay']
+ONLY_HERE = ['appleMicrophone', 'appleSpeech', 'signInAgain', 'unblocked', 'leftPay']
 arb = pathlib.Path('app/lib/l10n')
 site = pathlib.Path('server/public')
 page = ''.join((site / f'{n}.html').read_text() for n in ('index', 'keys', 'legal'))

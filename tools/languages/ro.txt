@@ -746,6 +746,11 @@
 759|Ascultă din nou
 760|Întreabă despre CollabRater
 761|această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri
+762|Se reînnoiește pe {date}.
+763|Se încheie pe {date}.
+764|Plătit prin: {store}
+765|Anulează, schimbă cardul sau vezi chitanțele
+766|Ultima ta plată nu a reușit. Verifică-ți cardul sau schimbă-l, ca abonamentul plătit să continue.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

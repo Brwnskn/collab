@@ -58,16 +58,18 @@ function accountWords() {
   $('priceMonth').textContent = T('priceMonth', { price });
   $('dueToday').textContent = T('dueToday', { price });
   if (me.plan === 'paid') {
-    $('until').textContent = `${T('paidWith', { store: STORES[me.paidThrough] ?? me.paidThrough })} · ${T(me.renews ? 'renewsOn' : 'endsOn', { date: dateWords(me.until) })}`;
+    $('until').textContent = `${T('paidWith', { store: STORES[me.paidThrough] ?? me.paidThrough })} · ${me.renews && !me.problem ? T('renewsOn', { date: dateWords(me.until) }) : T('endsOn', { date: dateWords(me.until) })}`;
   }
 }
 
 async function account() {
   me = await call('GET', '/v1/me');
   const paid = me.plan === 'paid';
-  $('free').hidden = paid;
+  // With a website payment to put right, a second one is refused. So there is the button for the card, and nothing to buy.
+  $('free').hidden = paid || me.problem?.store === 'stripe';
   $('paid').hidden = !paid;
-  $('manage').hidden = me.paidThrough !== 'stripe';
+  $('problem').hidden = !me.problem;
+  $('manage').hidden = !paid && !me.problem;
   $('cancelNote').hidden = me.paidThrough === 'stripe';
   accountWords();
   show('account');

@@ -79,6 +79,8 @@ export function createGoogle({ packageName, productId, email, privateKey, allowT
     return { token: got.access_token, seconds: got.expires_in };
   });
   return {
+    // Google's own page for this one subscription: the card, and cancelling.
+    manageUrl: `https://play.google.com/store/account/subscriptions?${new URLSearchParams({ sku: productId, package: packageName })}`,
     async look({ proof, owner }) {
       if (typeof proof !== 'string' || !/^[\w.-]{20,1000}$/.test(proof)) return null;
       const headers = { authorization: `Bearer ${await token()}` };
@@ -93,7 +95,9 @@ export function createGoogle({ packageName, productId, email, privateKey, allowT
       const open = ['ACTIVE', 'IN_GRACE_PERIOD', 'CANCELED'].includes(state) && until > clock();
       return {
         externalId: proof, proof,
-        status: open ? 'active' : ['ON_HOLD', 'PAUSED'].includes(state) ? 'problem' : 'ended',
+        // In the days of grace the plan stays open, but the user has to hear that the payment failed.
+        // A pause is the user's own wish, not a failed payment: nothing is open, and it is looked at again until it goes on.
+        status: ['IN_GRACE_PERIOD', 'ON_HOLD'].includes(state) ? 'problem' : open || state === 'PAUSED' ? 'active' : 'ended',
         renews: open && state !== 'CANCELED' && line.autoRenewingPlan?.autoRenewEnabled !== false,
         paidUntil: open ? until : Math.min(until, clock()),
         // Someone who subscribes again gets a new number. The old one must not count as a second plan.
@@ -127,6 +131,7 @@ export function createApple({
     };
   });
   return {
+    manageUrl: 'https://apps.apple.com/account/subscriptions',
     async look({ proof, owner }) {
       // The app sends Apple's signed note, or only its number when a purchase is looked at again.
       const number = /^\d{1,32}$/.test(String(proof)) ? String(proof) : String(readSigned(proof)?.originalTransactionId ?? readSigned(proof)?.transactionId ?? '');
@@ -151,7 +156,7 @@ export function createApple({
       const open = [1, 4].includes(status) && !sale.revocationDate && until > clock();
       return {
         externalId: sale.originalTransactionId, proof: sale.originalTransactionId,
-        status: open ? 'active' : status === 3 && !sale.revocationDate ? 'problem' : 'ended',
+        status: [3, 4].includes(status) && !sale.revocationDate ? 'problem' : open ? 'active' : 'ended',
         renews: open && next?.autoRenewStatus === 1,
         paidUntil: open ? until : Math.min(until, sale.revocationDate ?? Infinity, clock()),
         replaces: null, finish: null,
@@ -190,6 +195,7 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
   return {
     // The app trades this for a key that says who bought. It can do nothing else.
     ticket,
+    manageUrl: 'https://account.microsoft.com/services',
     async look({ proof, owner }) {
       const key = readSigned(proof);
       if (typeof proof !== 'string' || proof.length > 8000 || !key) return null;
@@ -215,7 +221,7 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
       const open = ['Active', 'InDunning', 'None'].includes(best.recurrenceState) && until > clock();
       return {
         externalId: best.id, proof: await fresh(proof, key),
-        status: open ? 'active' : 'ended',
+        status: open ? best.recurrenceState === 'InDunning' ? 'problem' : 'active' : 'ended',
         renews: open && best.autoRenew === true,
         paidUntil: open ? until : Math.min(until, clock()),
         replaces: null, finish: null,

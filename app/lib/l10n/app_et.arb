@@ -737,5 +737,10 @@
   "teachMe": "Õpeta mulle lauda",
   "teachAgain": "Kuula uuesti",
   "teachAsk": "Küsi CollabRateri kohta",
-  "helpSigns": "see rakendus;selles rakenduses;rakendus;nupp;ekraan;menüü;ümarlaud;laud;laua;mikrofon;võti;võtme;ühine plaan;valvur;TI;TI-d"
+  "helpSigns": "see rakendus;selles rakenduses;rakendus;nupp;ekraan;menüü;ümarlaud;laud;laua;mikrofon;võti;võtme;ühine plaan;valvur;TI;TI-d",
+  "renewsOn": "Pikeneb {date}.",
+  "endsOn": "Lõpeb {date}.",
+  "paidWith": "Makstud: {store}",
+  "managePlan": "Tühista, vaheta kaarti või vaata kviitungeid",
+  "payProblem": "Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks."
 }

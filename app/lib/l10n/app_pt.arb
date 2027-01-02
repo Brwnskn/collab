@@ -737,5 +737,10 @@
   "teachMe": "Explica-me a mesa",
   "teachAgain": "Ouvir outra vez",
   "teachAsk": "Perguntar sobre o CollabRater",
-  "helpSigns": "esta aplicação;a aplicação;esta app;a app;botão;ecrã;tela;menu;mesa redonda;a mesa;microfone;chave;plano comum;vigilante;IA"
+  "helpSigns": "esta aplicação;a aplicação;esta app;a app;botão;ecrã;tela;menu;mesa redonda;a mesa;microfone;chave;plano comum;vigilante;IA",
+  "renewsOn": "Renova-se a {date}.",
+  "endsOn": "Termina a {date}.",
+  "paidWith": "Pago através de: {store}",
+  "managePlan": "Cancelar, mudar de cartão ou ver recibos",
+  "payProblem": "O teu último pagamento não foi aceite. Verifica o teu cartão ou muda-o, para o plano pago poder continuar."
 }

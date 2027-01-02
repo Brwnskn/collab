@@ -5,6 +5,7 @@ import 'dart:math' show min;
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart' show DateFormat;
 
 import 'agreements.dart';
 import 'ai.dart';
@@ -715,6 +716,40 @@ class ProposalCard extends StatelessWidget {
 
 Future<void> showUpgrade(BuildContext context, Workspace w) => showPanel(context, T.of(context).plansTitle, (_) => _Upgrade(w));
 
+/// The stores by the names people know. They are the same in every language.
+const storeNames = {'google': 'Google Play', 'apple': 'App Store', 'microsoft': 'Microsoft Store', 'stripe': 'CollabRater'};
+
+/// When the plan renews or ends, a renewal that was not paid, and the one button to cancel or change the card.
+class PlanFacts extends StatelessWidget {
+  const PlanFacts(this.w, {super.key});
+  final Workspace w;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: Listenable.merge([w, w.pay]),
+        builder: (context, _) {
+          final t = T.of(context), plan = w.plan, problem = plan?.problem, pay = w.pay;
+          final store = problem?.store ?? plan?.store;
+          if (!w.selling || plan == null || store == null) return const SizedBox.shrink();
+          final until = plan.paid ? plan.until : null;
+          return Gap([
+            if (problem != null) Semantics(liveRegion: true, child: Note(t.payProblem, key: const Key('payProblem'), icon: Icons.credit_card_off_outlined)),
+            Text(t.paidWith(storeNames[store] ?? store)),
+            if (until != null)
+              Text(
+                  switch (DateFormat.yMMMMd(dateLanguage(context)).format(until)) {
+                    final date => plan.renews && problem == null ? t.renewsOn(date) : t.endsOn(date),
+                  },
+                  key: const Key('planDate')),
+            if (pay != null && pay.canManage(store)) ...[
+              OutlinedButton(key: const Key('managePlan'), onPressed: pay.news == PayNews.busy ? null : pay.manage, child: Text(t.managePlan)),
+              if (pay.news == PayNews.noPage) Semantics(liveRegion: true, child: Text(t.errOther)),
+            ],
+          ]);
+        },
+      );
+}
+
 class _Upgrade extends StatefulWidget {
   const _Upgrade(this.w);
   final Workspace w;
@@ -749,7 +784,11 @@ class _UpgradeState extends State<_Upgrade> {
         final price = _pay?.price ?? priceWords(context, widget.w.cents);
         // Nothing to buy yet.
         if (!widget.w.selling) return Gap([Text(t.payFor), Note(t.freeNow, key: const Key('freeNow'), icon: Icons.favorite_outline), Text(t.providerNotice)]);
+        // Whoever pays already has nothing to buy here. A website payment has to be put right, because a second one is refused.
+        final plan = widget.w.plan, problem = plan?.problem;
+        final buys = widget.w.practice || !((plan?.paid ?? false) || (problem != null && (problem.store == 'stripe' || (_pay?.canManage(problem.store) ?? false))));
         return Gap([
+        PlanFacts(widget.w),
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),
@@ -762,6 +801,7 @@ class _UpgradeState extends State<_Upgrade> {
         Text(t.providerNotice),
         Text(t.priceCovers),
         Text(t.unlimitedNotice),
+        if (buys) ...[
         SegmentedButton<bool>(
           emptySelectionAllowed: true,
           segments: [
@@ -791,9 +831,10 @@ class _UpgradeState extends State<_Upgrade> {
                 },
           child: Text(t.next),
         ),
+        ],
         if (_pay case final pay?) ...[
           if (pay.news == PayNews.busy) const LinearProgressIndicator(),
-          if (payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
+          if (pay.news == PayNews.alreadyPaid && !widget.w.paid ? (problem == null ? t.payProblem : null) : payWords(t, pay.news) case final words?) Semantics(liveRegion: true, child: Note(words, key: const Key('payNews'), icon: Icons.info_outline)),
           OutlinedButton(key: const Key('restorePlan'), onPressed: pay.news == PayNews.busy ? null : pay.restore, child: Text(t.payRestore)),
         ],
         Text(t.cancelNote, style: soft(context)),
@@ -805,7 +846,7 @@ class _UpgradeState extends State<_Upgrade> {
 
 /// What the user hears about a payment. Null when there is nothing to say.
 String? payWords(T t, PayNews news) => switch (news) {
-      PayNews.none || PayNews.busy || PayNews.stopped => null,
+      PayNews.none || PayNews.busy || PayNews.stopped || PayNews.noPage => null,
       PayNews.paid || PayNews.alreadyPaid => t.planPaid,
       PayNews.waiting => t.payWaiting,
       PayNews.failed => t.payFailed,

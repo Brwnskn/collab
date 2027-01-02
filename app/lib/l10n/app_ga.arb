@@ -737,5 +737,10 @@
   "teachMe": "Múin an bord dom",
   "teachAgain": "Éist arís leis",
   "teachAsk": "Fiafraigh faoi CollabRater",
-  "helpSigns": "an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS"
+  "helpSigns": "an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS",
+  "renewsOn": "Athnuaitear é ar {date}.",
+  "endsOn": "Críochnaíonn sé ar {date}.",
+  "paidWith": "Íoctha trí: {store}",
+  "managePlan": "Cealaigh, athraigh cárta nó féach ar admhálacha",
+  "payProblem": "Níor éirigh leis an íocaíocht dheireanach uait. Seiceáil do chárta nó athraigh é, ionas go leanfaidh do phlean íoctha ar aghaidh."
 }

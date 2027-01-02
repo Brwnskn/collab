@@ -299,13 +299,18 @@ class Speech {
       final parts = pieces(text);
       if (parts.isEmpty) return HelpSpeechResult.unavailable;
       _says(who);
-      for (final part in parts) {
+      // The next piece is made while this one plays, so there is no gap between sentences.
+      Future<Uint8List?>? next;
+      for (final (i, part) in parts.indexed) {
         if (!current()) return HelpSpeechResult.cancelled;
         var played = false;
         if (localVoice != null) {
           try {
-            final sound = await localVoice.make(part, 0);
+            final making = next ?? localVoice.make(part, 0);
+            next = null;
+            final sound = await making;
             if (!current()) return HelpSpeechResult.cancelled;
+            if (sound != null && i + 1 < parts.length) next = localVoice.make(parts[i + 1], 0)..ignore();
             if (sound != null) played = await localVoice.play(sound, speed);
           } catch (_) {
             // Try only an explicitly offline device voice, never an AI provider.

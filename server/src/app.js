@@ -292,10 +292,27 @@ export function createApp({
     } catch { throw new Refusal(503, 'payment_unavailable'); }
   }
 
-  // Stripe's page to cancel, change the card or see receipts.
+  // A renewal that was not paid, unless another plan is paid and fine. A first payment that failed (paid_until 0) is no renewal.
+  const problemRow = (accountId) => one(
+    `SELECT source, paid_until FROM subscriptions WHERE account_id = ?1 AND status = 'problem' AND paid_until > 0
+       AND NOT EXISTS (SELECT 1 FROM subscriptions WHERE account_id = ?1 AND status = 'active' AND paid_until > ?2)
+     ORDER BY paid_until DESC LIMIT 1`, accountId, clock());
+
+  // What the app and the website show about the plan.
+  async function planFor(accountId) {
+    const problem = await problemRow(accountId);
+    return { ...planOf(await paidRow(accountId)), ...(problem && { problem: { store: problem.source, since: problem.paid_until } }) };
+  }
+
+  // Where the user cancels, changes the card or sees receipts: always the store that takes the money. We never see a card.
   async function manage(request) {
-    const pay = needStripe();
     const me = await signedIn(request);
+    const source = ((await problemRow(me.account_id)) ?? (await paidRow(me.account_id)))?.source ?? 'stripe';
+    if (source !== 'stripe') {
+      if (!stores[source]?.manageUrl) throw new Refusal(503, 'store_not_connected');
+      return { url: stores[source].manageUrl };
+    }
+    const pay = needStripe();
     const row = await one(
       "SELECT customer_id FROM subscriptions WHERE account_id = ? AND source = 'stripe' AND customer_id IS NOT NULL ORDER BY paid_until DESC LIMIT 1",
       me.account_id);
@@ -328,7 +345,7 @@ export function createApp({
     const sub = await askStore(body.store, body.proof, me.email);
     if (!sub) throw new Refusal(402, 'purchase_not_valid');
     await keepSale(body.store, me.account_id, sub);
-    return planOf(await paidRow(me.account_id));
+    return planFor(me.account_id);
   }
 
   async function askStore(store, proof, email) {
@@ -810,7 +827,7 @@ export function createApp({
       const me = await signedIn(request);
       const country = place(request).country ?? 'US';
       return {
-        email: me.email, selling: config.selling, ...planOf(await paidRow(me.account_id)), country, region: regionOf(country),
+        email: me.email, selling: config.selling, ...await planFor(me.account_id), country, region: regionOf(country),
         price: priceFor(config, country), usage: await usageOf(me.account_id, new URL(request.url).searchParams.get('offset')),
       };
     },

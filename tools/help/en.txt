@@ -480,6 +480,10 @@ Time counts while you chat, once for everything. An hour with thirty bots is sti
 ## What the paid plan gives you
 The paid plan has no time limit and no 20-message daily cap. Open Settings, then Plans, to see the price. The store shows the exact total before you pay. The price covers the CollabRater service, not the AI models. The AI companies still set their own limits and charges.
 ! Free and paid: Two simple columns with a clock and a message bubble in each. The paid column shows them with "no limit" and "no daily cap".
+## Renewing every month
+The paid plan renews by itself every month, through the store you paid with. To see the date, open Settings, then Plans. It says when the plan renews, or when it ends if you canceled.
+If a payment does not go through, CollabRater tells you. Open Plans and tap “Cancel, change card or see receipts”. The store’s own page opens, and there you can change your card or cancel. CollabRater never sees your card number. After you change the card, it can take a while until the store tries again.
+A plan is changed where it was bought. If the button is not there, open CollabRater on a device with that store. If you paid on our website, sign in there.
 ## Cancel
 Cancel in the store you paid through. You keep the paid plan until the month ends. Deleting your CollabRater account does not stop the store’s payments, so cancel there first.
 

@@ -737,5 +737,10 @@
   "teachMe": "Għallimni l-mejda",
   "teachAgain": "Erġa’ ismagħha",
   "teachAsk": "Staqsi dwar CollabRater",
-  "helpSigns": "din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA"
+  "helpSigns": "din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA",
+  "renewsOn": "Jiġġedded fi {date}.",
+  "endsOn": "Jispiċċa fi {date}.",
+  "paidWith": "Imħallas permezz ta’: {store}",
+  "managePlan": "Ikkanċella, ibdel il-karta jew ara l-irċevuti",
+  "payProblem": "L-aħħar ħlas tiegħek ma għaddiex. Iċċekkja l-karta jew ibdilha, biex il-pjan imħallas tiegħek ikompli."
 }

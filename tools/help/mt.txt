@@ -463,6 +463,10 @@ Il-kaxxa taħt il-kaxxa tal-messaġġ twissik meta jibqa’ ħames messaġġi je
 Il-ħin jgħodd waqt li tkun qed tiċċettja, darba għal kulħadd. Siegħa bi tletin bot xorta hija siegħa waħda. Jieqaf għal ftit meta ma jiġri xejn għal 10 minuti. Dejjem tista’ taqra ċ-chats u l-pjanijiet qodma, anke meta s-sigħat ikunu spiċċaw.
 ## X’jagħtik il-pjan imħallas
 Il-pjan imħallas m’għandux limitu ta’ ħin, u m’għandux il-limitu ta’ 20 messaġġ kuljum. Iftaħ is-Settings, imbagħad Pjanijiet, biex tara l-prezz. Il-ħanut juri t-total eżatt qabel tħallas. Il-prezz ikopri s-servizz CollabRater, mhux il-mudelli tal-IA. Il-kumpaniji tal-IA xorta jistabbilixxu l-limiti u l-ispejjeż tagħhom.
+## Tiġdid kull xahar
+Il-pjan imħallas jiġġedded waħdu kull xahar, permezz tal-ħanut li ħallast minnu. Biex tara d-data, iftaħ Settings, imbagħad Pjanijiet. Hemm miktub meta jiġġedded il-pjan, jew meta jispiċċa jekk ikkanċellajtu.
+Jekk ħlas ma jgħaddix, CollabRater jgħidlek. Iftaħ Pjanijiet u agħfas “Ikkanċella, ibdel il-karta jew ara l-irċevuti”. Tinfetaħ il-paġna tal-ħanut stess, u hemm tista’ tibdel il-karta jew tikkanċella. CollabRater qatt ma jara n-numru tal-karta tiegħek. Wara li tibdel il-karta, jista’ jgħaddi ftit ħin qabel il-ħanut jerġa’ jipprova.
+Pjan jinbidel fejn inxtara. Jekk il-buttuna mhix hemm, iftaħ CollabRater fuq apparat li għandu dak il-ħanut. Jekk ħallast fuq is-sit tagħna, idħol hemm.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 

@@ -464,6 +464,10 @@ Rutan under meddelanderutan varnar dig när fem meddelanden eller färre är kva
 Tiden räknas medan du chattar, en gång för allt. En timme med trettio botar är fortfarande en timme. Den pausas när inget har hänt på 10 minuter. Du kan alltid läsa gamla chattar och planer, även när timmarna är slut.
 ## Vad betalabonnemanget ger dig
 Betalabonnemanget har ingen tidsgräns och inget dagligt tak på 20 meddelanden. Öppna Inställningar och sedan Abonnemang för att se priset. Butiken visar den exakta summan innan du betalar. Priset gäller tjänsten CollabRater, inte AI-modellerna. AI-företagen bestämmer fortfarande sina egna gränser och avgifter.
+## Förnyas varje månad
+Betalabonnemanget förnyas av sig självt varje månad, genom butiken där du betalade. Öppna Inställningar och sedan Abonnemang för att se datumet. Där står när abonnemanget förnyas, eller när det slutar om du har sagt upp det.
+Om en betalning inte går igenom säger CollabRater det till dig. Öppna Abonnemang och tryck på ”Säg upp, byt kort eller se kvitton”. Butikens egen sida öppnas, och där kan du byta kort eller säga upp. CollabRater ser aldrig ditt kortnummer. När du har bytt kort kan det dröja en stund innan butiken försöker igen.
+Ett abonnemang ändras där det köptes. Saknas knappen, öppna CollabRater på en enhet med den butiken. Om du betalade på vår webbplats, logga in där.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 

@@ -746,6 +746,11 @@
 759|Poslušaj ponovno
 760|Pitaj o CollabRateru
 761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI
+762|Obnavlja se {date}.
+763|Završava {date}.
+764|Plaćeno putem: {store}
+765|Otkaži, promijeni karticu ili pogledaj račune
+766|Zadnje plaćanje nije prošlo. Provjeri karticu ili je promijeni da se tvoj plaćeni paket nastavi.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

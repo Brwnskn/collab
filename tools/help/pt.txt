@@ -464,6 +464,10 @@ A caixa por baixo da caixa de mensagem avisa-te quando restam cinco mensagens ou
 O tempo conta enquanto conversas, uma só vez para tudo. Uma hora com trinta bots continua a ser uma hora. Fica em pausa quando não acontece nada durante 10 minutos. Ler chats e planos antigos está sempre disponível, mesmo quando as horas acabaram.
 ## O que te dá o plano pago
 O plano pago não tem limite de tempo nem o limite diário de 20 mensagens. Abre as Definições e depois Planos para veres o preço. A loja mostra o total exato antes de pagares. O preço cobre o serviço do CollabRater, não os modelos de IA. As empresas de IA continuam a definir os seus próprios limites e custos.
+## Renovação todos os meses
+O plano pago renova-se sozinho todos os meses, através da loja onde pagaste. Para ver a data, abre Definições e depois Planos. Lá diz quando o plano se renova, ou quando termina se o cancelaste.
+Se um pagamento não for aceite, o CollabRater avisa-te. Abre Planos e toca em “Cancelar, mudar de cartão ou ver recibos”. Abre-se a página da própria loja, e lá podes mudar de cartão ou cancelar. O CollabRater nunca vê o número do teu cartão. Depois de mudares o cartão, a loja pode demorar um pouco a tentar de novo.
+Um plano muda-se onde foi comprado. Se o botão não aparecer, abre o CollabRater num dispositivo com essa loja. Se pagaste no nosso site, inicia sessão lá.
 ## Cancelar
 Cancela na loja através da qual pagaste. Ficas com o plano pago até ao fim do mês. Eliminar a tua conta do CollabRater não para os pagamentos da loja, por isso cancela primeiro lá.
 

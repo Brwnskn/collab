@@ -746,6 +746,11 @@
 759|Kuuntele uudelleen
 760|Kysy CollabRaterista
 761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly
+762|Uusiutuu {date}.
+763|Päättyy {date}.
+764|Maksettu: {store}
+765|Peruuta, vaihda kortti tai katso kuitit
+766|Viimeisin maksusi ei mennyt läpi. Tarkista kortti tai vaihda se, jotta maksullinen tilauksesi voi jatkua.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

@@ -230,7 +230,8 @@ class _MainScreenState extends State<MainScreen> {
       onInactive: () => _away = DateTime.now(),
       onResume: () {
         // Back from the payment page on the website, or from being offline.
-        unawaited(widget.session.refresh(always: w.pay?.news == PayNews.waiting));
+        unawaited(widget.session.refresh(always: w.pay?.news == PayNews.waiting || (w.pay?.wentOut ?? false)));
+        w.pay?.wentOut = false;
         // Coming back from the camera or a file window is not a new visit.
         if (_away != null && DateTime.now().difference(_away!) > const Duration(minutes: 5)) _remind();
       },
@@ -401,8 +402,40 @@ class _MainScreenState extends State<MainScreen> {
     if (look == true && mounted) unawaited(showUpgrade(context, w));
   }
 
+  /// A renewal was not paid. It is told once, and never in the middle of a talk, an answer or something else that is open.
+  Future<void> _tellPayProblem() async {
+    if (_telling || _talking || w.busy || _message.text.isNotEmpty || !w.ready || (w.current?.crisis ?? false)) return;
+    _telling = true;
+    await WidgetsBinding.instance.endOfFrame;
+    if (!mounted) return;
+    if (!w.payNews || !(ModalRoute.of(context)?.isCurrent ?? true)) {
+      _telling = false;
+      return;
+    }
+    final t = T.of(context);
+    final look = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        key: const Key('payProblemNews'),
+        scrollable: true,
+        content: Text(t.payProblem),
+        actions: [
+          TextButton(key: const Key('payProblemPlans'), onPressed: () => Navigator.pop(context, true), child: Text(t.viewPlans)),
+          FilledButton(key: const Key('payProblemOk'), onPressed: () => Navigator.pop(context, false), child: Text(t.close)),
+        ],
+      ),
+    );
+    _telling = false;
+    w.payNewsSeen();
+    if (look == true && mounted) unawaited(showUpgrade(context, w));
+  }
+
   void _follow() {
-    if (w.sellNews) unawaited(_tellSelling());
+    if (w.sellNews) {
+      unawaited(_tellSelling());
+    } else if (w.payNews) {
+      unawaited(_tellPayProblem());
+    }
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
       _open = w.current;

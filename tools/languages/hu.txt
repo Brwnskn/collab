@@ -746,6 +746,11 @@
 759|Hallgasd meg újra
 760|Kérdezz a CollabRaterről
 761|ez az alkalmazás;ebben az alkalmazásban;alkalmazás;gomb;képernyő;menü;kerekasztal;asztal;mikrofon;kulcs;közös terv;őrkutya;MI
+762|Megújul ekkor: {date}.
+763|Véget ér ekkor: {date}.
+764|Fizetés helye: {store}
+765|Lemondás, kártyacsere vagy nyugták
+766|A legutóbbi fizetésed nem sikerült. Ellenőrizd vagy cseréld le a kártyádat, hogy a fizetős csomagod folytatódhasson.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

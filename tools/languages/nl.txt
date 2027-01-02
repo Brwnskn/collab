@@ -750,6 +750,11 @@
 759|Nog eens horen
 760|Vraag over CollabRater
 761|deze app;de app;knop;scherm;menu;ronde tafel;de tafel;microfoon;sleutel;gedeeld plan;waakhond;AI;AI’s;AI's
+762|Wordt verlengd op {date}.
+763|Eindigt op {date}.
+764|Betaald via: {store}
+765|Opzeggen, kaart wijzigen of bonnen bekijken
+766|Je laatste betaling is niet gelukt. Controleer je kaart of wijzig die, zodat je betaalde abonnement door kan gaan.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

@@ -737,5 +737,10 @@
   "teachMe": "教我用圆桌",
   "teachAgain": "再听一遍",
   "teachAsk": "询问 CollabRater 的用法",
-  "helpSigns": "这个应用;本应用;应用;按钮;屏幕;菜单;圆桌;麦克风;密钥;共享计划;看门狗;AI"
+  "helpSigns": "这个应用;本应用;应用;按钮;屏幕;菜单;圆桌;麦克风;密钥;共享计划;看门狗;AI",
+  "renewsOn": "将于 {date} 续订。",
+  "endsOn": "将于 {date} 结束。",
+  "paidWith": "付款渠道：{store}",
+  "managePlan": "取消、更换银行卡或查看收据",
+  "payProblem": "你上次的付款没有成功。请检查或更换银行卡，让付费方案继续有效。"
 }

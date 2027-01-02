@@ -746,6 +746,11 @@
 759|Hør det igen
 760|Spørg om CollabRater
 761|denne app;appen;knap;skærm;menu;runde bord;bordet;mikrofon;nøgle;fælles plan;vagthund;AI;AI’er;AI'er
+762|Fornyes den {date}.
+763|Slutter den {date}.
+764|Betalt gennem: {store}
+765|Opsig, skift kort eller se kvitteringer
+766|Din sidste betaling gik ikke igennem. Tjek dit kort, eller skift det, så dit betalte abonnement kan fortsætte.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

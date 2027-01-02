@@ -108,6 +108,18 @@ class Workspace extends ChangeNotifier {
   /// The user has not yet been told that there is a paid plan now.
   bool sellNews = false;
 
+  /// The plan as the server told it: the date, the store, and a renewal that was not paid.
+  Account? get plan => _account;
+
+  /// The failed renewal the user has already heard about, so each one is told once.
+  String? _payTold;
+  String? get _payTrouble => switch (_account?.problem) { final p? => '${p.store} ${p.since}', _ => null };
+  bool get payNews => selling && _payTrouble != null && _payTrouble != _payTold;
+  void payNewsSeen() {
+    _payTold = _payTrouble;
+    changed(now: true);
+  }
+
   void _sells(bool now) {
     if (now && !selling) sellNews = true;
     selling = now;
@@ -324,6 +336,7 @@ class Workspace extends ChangeNotifier {
     // What was true last time, so the change is noticed after a restart too. A new install has no such note.
     if (d['selling'] is bool) selling = d['selling'];
     sellNews = d['sellNews'] as bool? ?? false;
+    _payTold = d['payTold'] as String?;
     if (needsKeys && settings.place.isNotEmpty) {
       region = settings.place;
       country = countryIn(region, PlatformDispatcher.instance.locale.countryCode ?? '');
@@ -387,6 +400,7 @@ class Workspace extends ChangeNotifier {
         'paid': _paid,
         'selling': selling,
         'sellNews': sellNews,
+        'payTold': _payTold,
       });
 
   // --- AIs and keys ---

@@ -12,7 +12,7 @@ import 'device.dart' show microsoftStore;
 const planProduct = String.fromEnvironment('STORE_PRODUCT', defaultValue: 'collabrater_monthly');
 
 /// How a purchase is going, for the words on the screen.
-enum PayNews { none, busy, paid, waiting, stopped, failed, inUse, nothing, notOpen, alreadyPaid }
+enum PayNews { none, busy, paid, waiting, stopped, failed, inUse, nothing, notOpen, alreadyPaid, noPage }
 
 /// Something the store told us: bought (also when restored), waiting, stopped or failed.
 class Sale {
@@ -165,7 +165,7 @@ class MicrosoftShop implements Shop {
 /// Other Windows copies and Linux open the payment page on the website.
 /// The plan opens only when our server says so, after it has asked the store.
 class Pay extends ChangeNotifier {
-  Pay(this.api, this.token, {required this.onPaid, this.shop, this.openPage, this.patience = const Duration(seconds: 8)}) {
+  Pay(this.api, this.token, {required this.onPaid, this.shop, this.openPage, this.openStore, this.patience = const Duration(seconds: 8)}) {
     _heard = shop?.sales.listen(_sale, onError: (Object _) => _tell(PayNews.failed));
   }
   final Api api;
@@ -177,6 +177,30 @@ class Pay extends ChangeNotifier {
 
   /// Only where a payment page outside the store is allowed.
   final void Function(String url)? openPage;
+
+  /// Opens the store's own page about the plan that is paid already. Nothing is sold there.
+  final void Function(String url)? openStore;
+
+  /// True after that page was opened, until the app has looked at the account again.
+  bool wentOut = false;
+
+  /// On a phone only its own store's page is opened: Google and Apple allow no other.
+  bool canManage(String? store) => openStore != null && store != null && (openPage != null || store == shop?.store);
+
+  Future<void> manage() async {
+    final who = token(), open = openStore;
+    if (who == null || open == null || news == PayNews.busy) return;
+    _asked = true;
+    _tell(PayNews.busy);
+    try {
+      final url = await api.manage(who);
+      wentOut = true;
+      open(url);
+      _tell(PayNews.none);
+    } catch (_) {
+      _tell(PayNews.noPage);
+    }
+  }
 
   /// How long to wait for the store to name old purchases.
   final Duration patience;
@@ -244,6 +268,8 @@ class Pay extends ChangeNotifier {
       final start = await api.storeStart(who, s.store);
       if (!await s.buy(start.owner, ticket: start.ticket)) _tell(PayNews.notOpen);
     } on ApiError catch (e) {
+      // There is a plan already, or a renewal to put right. The screen shows which once the account is fetched.
+      if (e.name == 'already_paid') await onPaid().catchError((Object _) {});
       _tell(_why(e));
     } catch (_) {
       _tell(PayNews.failed);

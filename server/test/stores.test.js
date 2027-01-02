@@ -264,3 +264,45 @@ test('a store is off until every setting is there', () => {
   assert.deepEqual(Object.keys(storesFrom({ GOOGLE_PACKAGE: 'a', GOOGLE_PRODUCT: 'b', GOOGLE_EMAIL: 'c', GOOGLE_KEY: 'd' })), ['google']);
   assert.equal(readSigned('nonsense'), null);
 });
+
+test('a failed renewal in a store is told, a pause is not, and each store opens its own page', async () => {
+  const w = setup();
+  const a = await w.join('a@example.com');
+  const manage = async (who) => (await w.call('POST', '/v1/billing/manage', {}, who.token)).url;
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.buy(a, 'google', TOKEN);
+  assert.equal((await w.plan(a)).problem, undefined);
+  const page = new URL(await manage(a));
+  assert.deepEqual([page.origin + page.pathname, page.searchParams.get('sku')], ['https://play.google.com/store/account/subscriptions', 'plan']);
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_IN_GRACE_PERIOD';
+  await w.googleNews(TOKEN);
+  assert.deepEqual([(await w.plan(a)).plan, (await w.plan(a)).problem.store], ['paid', 'google'], 'still open, but told');
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_ON_HOLD';
+  await w.googleNews(TOKEN);
+  assert.deepEqual([(await w.plan(a)).plan, (await w.plan(a)).problem.store], ['free', 'google']);
+  assert.ok((await manage(a)).startsWith('https://play.google.com/'));
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_PAUSED';
+  await w.googleNews(TOKEN);
+  assert.deepEqual([(await w.plan(a)).plan, (await w.plan(a)).problem], ['free', undefined], 'the user paused it');
+  w.google[TOKEN] = w.googleSale(a.owner);
+  await w.googleNews(TOKEN);
+  assert.deepEqual([(await w.plan(a)).plan, (await w.plan(a)).problem], ['paid', undefined]);
+
+  const b = await w.join('b@example.com');
+  w.apple['200'] = w.appleSale(b.owner, { sale: { originalTransactionId: '200' } });
+  await w.buy(b, 'apple', '200');
+  assert.equal(await manage(b), 'https://apps.apple.com/account/subscriptions');
+  w.apple['200'] = w.appleSale(b.owner, { status: 3, sale: { originalTransactionId: '200', expiresDate: w.now - 1 } });
+  await w.appleNews('200');
+  assert.deepEqual([(await w.plan(b)).plan, (await w.plan(b)).problem.store], ['free', 'apple']);
+
+  const c = await w.join('c@example.com');
+  const key = w.key(c.owner);
+  w.microsoft[key] = [w.microsoftSale()];
+  await w.buy(c, 'microsoft', key);
+  assert.equal(await manage(c), 'https://account.microsoft.com/services');
+  w.now += 30 * DAY + 1000;
+  w.microsoft[key] = [w.microsoftSale({ recurrenceState: 'InDunning', expirationTime: new Date(w.now - 1000).toISOString(), expirationTimeWithGrace: new Date(w.now + DAY).toISOString() })];
+  await w.app.recheck();
+  assert.deepEqual([(await w.plan(c)).plan, (await w.plan(c)).problem.store], ['paid', 'microsoft']);
+});

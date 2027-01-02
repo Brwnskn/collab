@@ -464,6 +464,10 @@ Rámček pod poľom správy ťa upozorní, keď zostáva päť správ alebo mene
 Čas sa počíta, keď četuješ, raz za všetko. Hodina s tridsiatimi botmi je stále jedna hodina. Zastaví sa, keď sa 10 minút nič nedeje. Čítať staré čety a plány môžeš vždy, aj keď hodiny došli.
 ## Čo ti dáva platený program
 Platený program nemá časový limit ani denný strop 20 správ. Otvor Nastavenia a potom Programy a uvidíš cenu. Obchod ukáže presnú celkovú sumu, skôr než zaplatíš. Cena zahŕňa službu CollabRater, nie modely AI. Firmy, ktoré AI prevádzkujú, si naďalej určujú vlastné limity a poplatky.
+## Obnovenie každý mesiac
+Platený program sa každý mesiac obnoví sám cez obchod, v ktorom platíš. Dátum nájdeš, keď otvoríš Nastavenia a potom Programy. Je tam, kedy sa program obnoví alebo kedy sa končí, ak ho zrušíš.
+Ak platba neprejde, CollabRater ti to povie. Otvor Programy a ťukni na „Zrušiť, zmeniť kartu alebo zobraziť účtenky“. Otvorí sa stránka samotného obchodu a tam môžeš zmeniť kartu alebo program zrušiť. CollabRater nikdy nevidí číslo tvojej karty. Po zmene karty môže chvíľu trvať, kým to obchod skúsi znova.
+Program sa mení tam, kde bol kúpený. Ak tlačidlo chýba, otvor CollabRater na zariadení s týmto obchodom. Ak platíš na našom webe, prihlás sa tam.
 ## Zrušenie
 Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
 

@@ -737,5 +737,10 @@
   "teachMe": "Objasni mi stol",
   "teachAgain": "Poslušaj ponovno",
   "teachAsk": "Pitaj o CollabRateru",
-  "helpSigns": "ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI"
+  "helpSigns": "ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI",
+  "renewsOn": "Obnavlja se {date}.",
+  "endsOn": "Završava {date}.",
+  "paidWith": "Plaćeno putem: {store}",
+  "managePlan": "Otkaži, promijeni karticu ili pogledaj račune",
+  "payProblem": "Zadnje plaćanje nije prošlo. Provjeri karticu ili je promijeni da se tvoj plaćeni paket nastavi."
 }

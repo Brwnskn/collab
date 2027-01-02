@@ -464,6 +464,10 @@ Okvir ispod polja za poruku upozorava te kad preostane pet poruka ili manje i ka
 Vrijeme se broji dok razgovaraš, jednom za sve. Sat s trideset botova i dalje je jedan sat. Pauzira se kad se 10 minuta ništa ne događa. Stare razgovore i planove uvijek možeš čitati, i kad su sati potrošeni.
 ## Što dobivaš plaćenim paketom
 Plaćeni paket nema vremensko ograničenje ni dnevnu granicu od 20 poruka. Otvori Postavke, a zatim Paketi, da vidiš cijenu. Trgovina pokazuje točan ukupni iznos prije nego što platiš. Cijena pokriva uslugu CollabRater, a ne AI modele. AI tvrtke i dalje određuju vlastita ograničenja i cijene.
+## Obnavljanje svaki mjesec
+Plaćeni paket obnavlja se sam svaki mjesec preko trgovine u kojoj plaćaš. Za datum otvori Postavke, zatim Paketi. Tamo piše kada se paket obnavlja ili kada završava ako ga otkažeš.
+Ako plaćanje ne prođe, CollabRater ti to kaže. Otvori Paketi i dodirni „Otkaži, promijeni karticu ili pogledaj račune“. Otvara se stranica same trgovine i ondje možeš promijeniti karticu ili otkazati. CollabRater nikada ne vidi broj tvoje kartice. Nakon promjene može proći neko vrijeme dok trgovina ne pokuša ponovno.
+Paket se mijenja ondje gdje je kupljen. Ako gumba nema, otvori CollabRater na uređaju s tom trgovinom. Ako plaćaš na našoj web-stranici, prijavi se ondje.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 

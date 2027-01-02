@@ -737,5 +737,10 @@
   "teachMe": "Objaśnij mi stół",
   "teachAgain": "Posłuchaj jeszcze raz",
   "teachAsk": "Zapytaj o CollabRater",
-  "helpSigns": "ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI"
+  "helpSigns": "ta aplikacja;tej aplikacji;aplikacj;przycisk;ekran;menu;okrągły stół;stół;stole;stołu;mikrofon;klucz;wspólny plan;strażnik;AI",
+  "renewsOn": "Odnawia się {date}.",
+  "endsOn": "Kończy się {date}.",
+  "paidWith": "Zapłacono przez: {store}",
+  "managePlan": "Anuluj, zmień kartę lub zobacz rachunki",
+  "payProblem": "Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej."
 }

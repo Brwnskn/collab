@@ -35,7 +35,7 @@ class SignInResult {
 }
 
 class Account {
-  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true});
+  const Account(this.email, {required this.paid, this.country = 'US', this.region = 'us', this.cents = 500, this.usage, this.selling = true, this.store, this.renews = false, this.until, this.problem});
   final String email;
   final bool paid;
 
@@ -49,6 +49,16 @@ class Account {
 
   /// What the server has counted so far.
   final Map<String, dynamic>? usage;
+
+  /// Who takes the money for the paid plan: google, apple, microsoft, or stripe for our website. Null on the free plan.
+  final String? store;
+  final bool renews;
+
+  /// The day the plan renews, or ends when it was canceled.
+  final DateTime? until;
+
+  /// A renewal that was not paid: through which store, and until when the last payment counted. Null when all is well.
+  final ({String store, int since})? problem;
 }
 
 class SignedInDevice {
@@ -92,6 +102,9 @@ abstract class Api {
 
   /// The payment page on the website, for Windows and Linux.
   Future<String> checkout(String token) async => throw ApiError('payment_not_connected');
+
+  /// The store's own page to cancel, change the card or see receipts.
+  Future<String> manage(String token) async => throw ApiError('payment_not_connected');
 
   /// Where video calls are introduced. Null as long as there is no server.
   Uri? get callServer => null;
@@ -172,6 +185,10 @@ class HttpApi extends Api {
       region: data['region'] as String? ?? 'us',
       cents: ((data['price'] as Map?)?['cents'] as num?)?.toInt() ?? 500,
       usage: (data['usage'] as Map?)?.cast<String, dynamic>(),
+      store: data['paidThrough'] as String?,
+      renews: data['renews'] == true,
+      until: switch (data['until']) { final num ms => DateTime.fromMillisecondsSinceEpoch(ms.toInt()), _ => null },
+      problem: switch (data['problem']) { {'store': final String store, 'since': final num since} => (store: store, since: since.toInt()), _ => null },
     );
   }
 
@@ -215,6 +232,9 @@ class HttpApi extends Api {
 
   @override
   Future<String> checkout(String token) async => (await _call('POST', '/v1/billing/checkout', body: const {}, token: token))['url'] as String;
+
+  @override
+  Future<String> manage(String token) async => (await _call('POST', '/v1/billing/manage', body: const {}, token: token))['url'] as String;
 
   @override
   Future<void> leave(String ticket) => _call('POST', '/v1/leave', body: {'ticket': ticket});

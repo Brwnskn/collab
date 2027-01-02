@@ -746,6 +746,11 @@
 759|Vypočuť znova
 760|Opýtať sa na CollabRater
 761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI
+762|Obnoví sa {date}.
+763|Končí sa {date}.
+764|Zaplatené cez: {store}
+765|Zrušiť, zmeniť kartu alebo zobraziť účtenky
+766|Posledná platba neprešla. Skontroluj kartu alebo ju zmeň, aby tvoj platený program mohol pokračovať.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

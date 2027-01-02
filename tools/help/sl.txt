@@ -464,6 +464,10 @@ Okvir pod poljem za sporočilo te opozori, ko ostane pet sporočil ali manj in k
 Čas se šteje, medtem ko klepetaš, enkrat za vse. Ura s tridesetimi boti je še vedno ena ura. Ustavi se, ko se 10 minut nič ne zgodi. Stare klepete in načrte lahko vedno bereš, tudi ko so ure porabljene.
 ## Kaj dobiš s plačljivim paketom
 Plačljivi paket nima časovne omejitve in nima dnevne omejitve 20 sporočil. Odpri Nastavitve in nato Paketi, da vidiš ceno. Trgovina pokaže natančen skupni znesek, preden plačaš. Cena zajema storitev CollabRater, ne modelov UI. Podjetja za UI še vedno določajo svoje omejitve in stroške.
+## Podaljšanje vsak mesec
+Plačljivi paket se vsak mesec podaljša sam prek trgovine, v kateri plačuješ. Za datum odpri Nastavitve, nato Paketi. Tam piše, kdaj se paket podaljša ali kdaj se konča, če ga odpoveš.
+Če plačilo ne uspe, ti CollabRater to pove. Odpri Paketi in tapni »Prekliči, zamenjaj kartico ali si oglej račune«. Odpre se stran same trgovine, kjer lahko zamenjaš kartico ali odpoveš paket. CollabRater nikoli ne vidi številke tvoje kartice. Po zamenjavi kartice lahko traja nekaj časa, preden trgovina poskusi znova.
+Paket se spremeni tam, kjer je bil kupljen. Če gumba ni, odpri CollabRater na napravi s to trgovino. Če plačuješ na našem spletnem mestu, se prijavi tam.
 ## Odpovej
 Odpovej v trgovini, prek katere plačuješ. Plačljivi paket obdržiš do konca meseca. Brisanje računa CollabRater ne ustavi plačil v trgovini, zato najprej odpovej tam.
 

@@ -750,6 +750,11 @@
 759|Réécouter
 760|Une question sur CollabRater
 761|cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA
+762|Se renouvelle le {date}.
+763|Se termine le {date}.
+764|Payé via : {store}
+765|Résilier, changer de carte ou voir les reçus
+766|Ton dernier paiement n’est pas passé. Vérifie ta carte ou change-la pour que ton forfait payant continue.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

@@ -737,5 +737,10 @@
   "teachMe": "Erklär mir den Tisch",
   "teachAgain": "Noch einmal hören",
   "teachAsk": "Frag zu CollabRater",
-  "helpSigns": "diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs"
+  "helpSigns": "diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs",
+  "renewsOn": "Verlängert sich am {date}.",
+  "endsOn": "Endet am {date}.",
+  "paidWith": "Bezahlt über: {store}",
+  "managePlan": "Kündigen, Karte ändern oder Belege ansehen",
+  "payProblem": "Deine letzte Zahlung hat nicht geklappt. Prüfe oder ändere deine Karte, damit dein bezahlter Tarif weiterläuft."
 }

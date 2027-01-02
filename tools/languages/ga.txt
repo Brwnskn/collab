@@ -746,6 +746,11 @@
 759|Éist arís leis
 760|Fiafraigh faoi CollabRater
 761|an aip seo;an aip;cnaipe;scáileán;roghchlár;bord cruinn;an bord;micreafón;eochair;plean comhroinnte;faire;IS
+762|Athnuaitear é ar {date}.
+763|Críochnaíonn sé ar {date}.
+764|Íoctha trí: {store}
+765|Cealaigh, athraigh cárta nó féach ar admhálacha
+766|Níor éirigh leis an íocaíocht dheireanach uait. Seiceáil do chárta nó athraigh é, ionas go leanfaidh do phlean íoctha ar aghaidh.
 1001|Do chód CollabRater
 1002|Is é {code} do chód CollabRater\n\nOibríonn sé ar feadh {minutes} nóiméad. Ná roinn le duine ar bith é.\n\nMurar iarr tú an cód seo, déan neamhaird den ríomhphost seo.
 1003|Síniú isteach i CollabRater

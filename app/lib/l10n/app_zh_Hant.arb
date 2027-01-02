@@ -737,5 +737,10 @@
   "teachMe": "教我用圓桌",
   "teachAgain": "再聽一遍",
   "teachAsk": "詢問 CollabRater 的用法",
-  "helpSigns": "這個應用程式;這個 App;應用程式;按鈕;螢幕;選單;圓桌;麥克風;金鑰;共用計畫;看門狗;AI"
+  "helpSigns": "這個應用程式;這個 App;應用程式;按鈕;螢幕;選單;圓桌;麥克風;金鑰;共用計畫;看門狗;AI",
+  "renewsOn": "將於 {date} 續訂。",
+  "endsOn": "將於 {date} 結束。",
+  "paidWith": "付款管道：{store}",
+  "managePlan": "取消、更換卡片或查看收據",
+  "payProblem": "你上次的付款沒有成功。請檢查或更換卡片，讓付費方案繼續有效。"
 }

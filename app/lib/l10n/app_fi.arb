@@ -737,5 +737,10 @@
   "teachMe": "Opeta minulle pöytä",
   "teachAgain": "Kuuntele uudelleen",
   "teachAsk": "Kysy CollabRaterista",
-  "helpSigns": "tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly"
+  "helpSigns": "tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly",
+  "renewsOn": "Uusiutuu {date}.",
+  "endsOn": "Päättyy {date}.",
+  "paidWith": "Maksettu: {store}",
+  "managePlan": "Peruuta, vaihda kortti tai katso kuitit",
+  "payProblem": "Viimeisin maksusi ei mennyt läpi. Tarkista kortti tai vaihda se, jotta maksullinen tilauksesi voi jatkua."
 }
