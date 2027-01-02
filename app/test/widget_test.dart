@@ -133,6 +133,15 @@ class _SlowPayApi extends PracticeApi {
   Future<String> checkout(String token) => answer.future;
 }
 
+/// A phone that is still putting the voice in place.
+class _SlowVoice extends InsideVoice {
+  final fetched = <String>[];
+  @override
+  Future<int> toFetch(String language) => Completer<int>().future;
+  @override
+  Future<void> get(String language) async => fetched.add(language);
+}
+
 class _FakeVoice extends FlutterTts {
   final said = <String>[];
   Future<void> Function()? onSpeak;
@@ -5540,6 +5549,24 @@ void main() {
       expect(find.text(words.create), findsOneWidget, reason: code);
       await close(tester, world);
     }
+  });
+
+  testWidgets('Next on the first page works at once, also while the voice is still being put in place, and downloads nothing', (tester) async {
+    final before = insideVoice, slow = _SlowVoice();
+    insideVoice = slow;
+    addTearDown(() => insideVoice = before);
+    final store = MemoryStore();
+    final session = s.Session(PracticeApi(store), store, practice: true, languageFirst: true);
+    final w = Workspace(Vault(null, store), practice: true, practicePause: Duration.zero);
+    addTearDown(w.dispose);
+    await tester.pumpWidget(CollabRaterApp(key: UniqueKey(), session: session, workspace: w, speech: Speech()));
+    await w.open();
+    await session.begin();
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('firstNext')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('email')), findsOneWidget);
+    expect(slow.fetched, isEmpty);
   });
 
   testWidgets('a new person picks the language first, and is asked only once', (tester) async {

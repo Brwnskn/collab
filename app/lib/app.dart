@@ -332,7 +332,9 @@ class _LanguagePage extends StatelessWidget {
             FilledButton(key: const Key('firstDownload'), onPressed: () => _on(language), child: Text(t.download)),
             OutlinedButton(key: const Key('firstNext'), onPressed: session.languageChosen, child: Text(t.next)),
           ] else
-            FilledButton(key: const Key('firstNext'), onPressed: size.connectionState == ConnectionState.done ? () => _on(language) : null, child: Text(t.next)),
+            // At the very first start the voice is still being put in place, which takes seconds on a slow phone. Nobody waits for that here:
+            // Next goes on at once. Nothing is downloaded then, and if a voice has to come, the app asks when it is needed.
+            FilledButton(key: const Key('firstNext'), onPressed: size.connectionState == ConnectionState.done ? () => _on(language) : session.languageChosen, child: Text(t.next)),
         ]);
       },
     );
