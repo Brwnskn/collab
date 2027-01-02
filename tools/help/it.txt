@@ -455,6 +455,35 @@ Apri Progetti e tocca Nuovo progetto. Un progetto raccoglie le chat, i documenti
 ## Spostare o eliminare
 Per spostare una chat, tocca i tre puntini accanto e poi Sposta in un progetto. Se elimini un progetto, i suoi file vengono tolti, ma le sue chat e i suoi documenti restano.
 
+# File condivisi del progetto
+## Importare un file ZIP
+1. Apri Progetti e scegli il tuo progetto.
+2. Tocca “Importare un file ZIP” e scegli il file ZIP.
+3. Guarda quanti file sono stati trovati e quanto sono grandi. Tocca “Salva” per salvarli.
+Lo ZIP viene letto sul tuo dispositivo. Nessuna IA lo riceve e niente al suo interno viene avviato. Entrano solo testo e codice. Immagini e altri file restano fuori. Se lo ZIP è troppo grande o non si può leggere, non viene salvato niente. Per togliere una versione, tocca la X accanto nel progetto.
+## Condividere file con le tue IA
+1. In Progetti apri il tuo progetto e tocca “Nuova chat”.
+2. Tocca il pulsante più, poi “File”, poi “Scegli i file del progetto”.
+3. Spunta i file. I numeri in alto mostrano quanto spazio è usato.
+4. Tocca “Aggiungi al mio messaggio”, scrivi la domanda e inviala.
+Ogni IA che risponde riceve i file spuntati e nessun altro. Un file lungo arriva in parti, quindi spunta quelle che ti servono. I file vanno solo con questo messaggio. Per la prossima domanda, spuntali di nuovo. Quanto ci sta dipende dalle IA alla tavola. Alcune gratuite accettano molto meno.
+Se spunti più di quanto ci sta, CollabRater lo invia da solo in più messaggi, uno dopo l’altro, e poi chiede una sola risposta a tutto. Prima ti mostra il numero dei messaggi. Tocca Ferma per finire prima.
+## Salvare il codice scritto da un’IA
+Sotto la risposta dell’IA tocca “Salva nel progetto”. Dalle un nome con un’estensione, come answer.md o main.dart. Tutta la risposta resta nel progetto, esattamente come l’ha scritta l’IA. Poi spuntala nel prossimo messaggio e un’altra IA potrà controllarla. Funziona solo in una chat che appartiene a un progetto.
+## Confrontare due versioni
+Ogni ZIP e ogni risposta salvata ha un’impronta, chiamata SHA-256: una fila di lettere e numeri. La stessa impronta vuol dire che niente è cambiato. Una versione nuova non sostituisce mai quella vecchia. L’app non segna le differenze per te. Spunta la parte vecchia e quella nuova in un solo messaggio e chiedi a un’IA che cosa è cambiato.
+## Quanto costano i file condivisi
+Importare, salvare e scegliere i file è gratis. Quando li invii, ogni IA che risponde li legge con la tua chiave, e la sua azienda può farti pagare. Più file e più IA costano di più, quindi spunta solo quello che serve. CollabRater non mette un limite di spesa. Guarda il tuo account presso l’azienda dell’IA e imposta lì un limite, se è possibile.
+## Proteggere i file segreti
+L’app lascia fuori i file che spesso contengono segreti, come .env e i file delle chiavi, e quelli in cui trova certe chiavi. Non può trovare ogni segreto. Prima di inviare un file, controlla se contiene password, nomi o indirizzi. I file restano bloccati su questo dispositivo finché non li invii a un’IA.
+## Approvi tu ogni modifica
+Nessuna IA può modificare i tuoi file. Una risposta è solo un suggerimento. Leggila, falla controllare a un’altra IA e decidi. Se la vuoi, salvala come nuova versione. Quella vecchia resta. Per usarla nel tuo vero progetto, tocca Copia e mettila lì.
+## Chiedi a un’IA come funziona
+Chiedi a qualsiasi IA alla tavola con parole tue, per esempio: “Come importo un file ZIP?” CollabRater dà all’IA questa guida insieme alla tua domanda, e lei spiega passo dopo passo. Puoi anche toccare Ascolta su ogni argomento qui, e CollabRater lo legge ad alta voce senza IA.
+## Comandi vocali del progetto
+Tocca il pulsante più, poi “Comandi vocali del progetto”. Pronuncia o scrivi un comando dell'elenco e controlla il testo prima di continuare. Invio e rimozione richiedono conferma. Il microfono usa solo il riconoscimento locale installato; altrimenti digita o usa la dettatura del dispositivo secondo le sue regole sulla privacy. Seleziona e Rivedi aprono l’elenco dei file. Per rimuovere, scegli prima la versione.
+Apri i progetti · Apri il progetto corrente · Importa ZIP · Seleziona i file del progetto · Rivedi i file del progetto · Invia i file del progetto · Salva l'ultima risposta · Rimuovi una versione del progetto · Aiuto del progetto.
+
 # Piani e limiti
 ## Che cosa ti dà il piano gratuito
 Hai 10 ore di tempo attivo alla settimana, con le tue chiavi. Il tempo conta anche mentre una squadra di bot lavora per te. Usale tutte insieme, oppure circa 1 ora e 26 minuti al giorno. Quando finiscono, la chat si ferma fino a lunedì. I messaggi e il tempo che ti restano sono in un riquadro, ognuno sulla sua riga. Entrambi diminuiscono man mano che li usi.

@@ -455,6 +455,35 @@ Odpri Projekti in tapni Nov projekt. Projekt vsebuje klepete, dokumente in datot
 ## Premakni ali izbriši
 Če želiš premakniti klepet, tapni tri pike ob njem in nato Premakni v projekt. Z brisanjem projekta se odstranijo njegove datoteke, njegovi klepeti in dokumenti pa ostanejo.
 
+# Skupne datoteke projekta
+## Dodaj datoteko ZIP
+1. Odpri Projekti in izberi svoj projekt.
+2. Tapni »Dodaj datoteko ZIP« in izberi datoteko ZIP.
+3. Poglej, koliko datotek je bilo najdenih in kako velike so. Tapni »Shrani«, da jih shraniš.
+ZIP se bere v tvoji napravi. Nobena UI ga ne dobi in nič v njem se ne zažene. Noter prideta samo besedilo in koda. Slike in druge datoteke ostanejo zunaj. Če je ZIP prevelik ali ga ni mogoče prebrati, se ne shrani nič. Različico odstraniš tako, da v projektu tapneš X ob njej.
+## Deli datoteke z UI
+1. V razdelku Projekti odpri svoj projekt in tapni »Nov klepet«.
+2. Tapni gumb plus, nato »Datoteke« in nato »Izberi datoteke projekta«.
+3. Označi datoteke. Številke zgoraj kažejo, koliko prostora je porabljenega.
+4. Tapni »Dodaj v moje sporočilo«, napiši vprašanje in ga pošlji.
+Vsaka UI, ki odgovarja, dobi označene datoteke in nobene druge. Dolga datoteka pride v delih, zato označi tiste, ki jih potrebuješ. Datoteke gredo samo s tem enim sporočilom. Za naslednje vprašanje jih označi znova. Koliko gre noter, je odvisno od UI za mizo. Nekatere brezplačne sprejmejo veliko manj.
+Če označiš več, kot gre noter, CollabRater to sam pošlje v več sporočilih, eno za drugim, in nato prosi za en odgovor na vse. Najprej ti pokaže število sporočil. Tapni Ustavi, če želiš končati prej.
+## Shrani kodo, ki jo je napisala UI
+Pod odgovorom UI tapni »Shrani v projekt«. Daj mu ime s končnico, na primer answer.md ali main.dart. Ves odgovor ostane v projektu natanko tak, kot ga je napisala UI. Nato ga označi v naslednjem sporočilu in druga UI ga lahko preveri. To deluje samo v klepetu, ki spada k projektu.
+## Primerjaj dve različici
+Vsak ZIP in vsak shranjeni odgovor ima prstni odtis, imenovan SHA-256: vrsto črk in številk. Enak odtis pomeni, da se ni nič spremenilo. Nova različica nikoli ne zamenja stare. Aplikacija razlik ne označi namesto tebe. V enem sporočilu označi stari in novi del ter vprašaj UI, kaj se je spremenilo.
+## Koliko stanejo deljene datoteke
+Dodajanje, shranjevanje in izbiranje datotek je brezplačno. Ko jih pošlješ, jih vsaka UI, ki odgovarja, bere s tvojim ključem, njeno podjetje pa ti lahko kaj zaračuna. Več datotek in več UI stane več, zato označi samo, kar potrebuješ. CollabRater ne nastavi omejitve porabe. Poglej svoj račun pri podjetju UI in tam nastavi omejitev, če je mogoče.
+## Zavaruj skrivne datoteke
+Aplikacija izpusti datoteke, v katerih so pogosto skrivnosti, na primer .env in datoteke s ključi, ter datoteke, v katerih najde določene ključe. Vseh skrivnosti ne more najti. Pred pošiljanjem preveri, ali so v datoteki gesla, imena ali naslovi. Datoteke ostanejo zaklenjene v tej napravi, dokler jih ne pošlješ UI.
+## Vsako spremembo odobriš ti
+Nobena UI ne more spremeniti tvojih datotek. Odgovor je samo predlog. Preberi ga, daj ga preveriti drugi UI in se odloči. Če ga želiš, ga shrani kot novo različico. Stara ostane. Za uporabo v pravem projektu tapni Kopiraj in ga vstavi tja.
+## Vprašaj UI, kako to deluje
+Vprašaj katero koli UI za mizo s svojimi besedami, na primer: »Kako dodam datoteko ZIP?« CollabRater da UI to pomoč skupaj s tvojim vprašanjem, ona pa razloži korak za korakom. Pri vsaki temi tukaj lahko tapneš tudi Poslušaj in CollabRater jo prebere na glas brez UI.
+## Glasovni ukazi projekta
+Tapni gumb plus, nato »Glasovni ukazi projekta«. Izgovori ali vpiši ukaz s seznama in preveri besedilo pred nadaljevanjem. Pošiljanje in odstranjevanje zahtevata potrditev. Mikrofon uporablja samo nameščeno lokalno prepoznavanje; sicer piši ali uporabi narekovanje naprave po njenih pravilih zasebnosti. Izbira in pregled odpreta seznam datotek. Pri odstranjevanju najprej izberi različico.
+Odpri projekte · Odpri trenutni projekt · Uvozi ZIP · Izberi datoteke projekta · Preglej datoteke projekta · Pošlji datoteke projekta · Shrani zadnji odgovor · Odstrani različico projekta · Pomoč projekta.
+
 # Paketi in omejitve
 ## Kaj dobiš z brezplačnim paketom
 Dobiš 10 ur aktivnega časa na teden, s svojimi lastnimi ključi. Čas se šteje tudi, ko zate dela ekipa botov. Porabi ga naenkrat ali približno 1 uro in 26 minut na dan. Ko poteče, se klepet ustavi do ponedeljka. Preostala sporočila in čas so prikazani v enem okviru, vsako v svoji vrstici. Oboje se med uporabo zmanjšuje.

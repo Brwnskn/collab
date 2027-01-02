@@ -745,7 +745,7 @@
 758|Paaiškink man stalą
 759|Klausyti dar kartą
 760|Klausti apie CollabRater
-761|ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI
+761|ši programa;šioje programoje;programėl;programa;mygtuk;ekran;meniu;apskritasis stalas;stalas;stalo;stalą;mikrofon;rakt;bendras planas;sargas;DI;ZIP;projektai
 762|Atsinaujina {date}.
 763|Baigiasi {date}.
 764|Sumokėta per: {store}
@@ -757,6 +757,22 @@
 770|Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
 771|Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
 772|Kitame įrenginyje arba kitoje parduotuvėje jau pradėtas mokėjimas. Užbaik jį ten arba pabandyk vėl po valandos.
+773|Įkelk ZIP failą
+774|Pasirink projekto failus
+775|Išsaugok projekte
+776|Rasta failų: {files}, {size}. Praleista: {skipped}.
+777|Šis ZIP per didelis. Daugiausia {size}, iš jų {text} teksto ir kodo.
+778|Šio ZIP nepavyko perskaityti. Gal jis sugadintas arba užrakintas slaptažodžiu.
+779|Šiame ZIP nėra nei teksto, nei kodo.
+780|Panaudota vietos: {used} iš {most} raidžių
+781|Duok pavadinimą su plėtiniu, pavyzdžiui, answer.md. Atsakymas su slaptu raktu neišsaugomas.
+782|Pašalinti šią versiją iš projekto? Pokalbiuose lieka tai, kas jau išsiųsta.
+783|Kiekvienas atsakantis DI skaito šiuos failus tavo raktu. CollabRater nenustato išlaidų ribos.
+784|{letters} raidžių išsiunčiama per {messages} žinutes, vieną po kitos. Kiekvienas atsakantis DI jas visas skaito tavo raktu, ir kiekviena žinutė skaičiuojama.
+785|Dabar sujunk visas dalis.
+786|Sustota po {done} iš {all} dalių.
+787|Pasirinkti visus rodomus
+788|Pirmiausia parašyk klausimą.
 1001|Tavo CollabRater kodas
 1002|Tavo CollabRater kodas yra {code}\n\nJis galioja {minutes} min. Niekam jo neduok.\n\nJei šio kodo neprašei, nekreipk dėmesio į šį laišką.
 1003|Prisijungimas prie CollabRater

@@ -749,7 +749,7 @@
 758|Explique-moi la table
 759|Réécouter
 760|Une question sur CollabRater
-761|cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA
+761|cette appli;l’appli;l'appli;l’application;l'application;bouton;écran;menu;table ronde;la table;micro;clé;plan commun;gardien;IA;ZIP;projets
 762|Se renouvelle le {date}.
 763|Se termine le {date}.
 764|Payé via : {store}
@@ -761,6 +761,22 @@
 770|Les taxes, les remboursements et les reçus sont sur la page de la boutique.
 771|Si tu paies par une boutique d’applications, c’est la boutique qui te débite, pas CollabRater. La boutique traite les litiges de facturation, et CollabRater n’a aucun contrôle sur eux. Contacte la boutique.
 772|Un paiement est déjà ouvert sur un autre appareil ou dans une autre boutique. Termine-le là-bas, ou réessaie dans une heure.
+773|Importer un fichier ZIP
+774|Choisir des fichiers du projet
+775|Enregistrer dans le projet
+776|{files} fichiers trouvés, {size}. Laissés de côté : {skipped}.
+777|Ce ZIP est trop grand. Le maximum est {size}, dont {text} de texte et de code.
+778|Ce ZIP n’a pas pu être lu. Il est peut-être endommagé ou verrouillé par un mot de passe.
+779|Aucun texte ni code n’a été trouvé dans ce ZIP.
+780|Place utilisée : {used} sur {most} lettres
+781|Donne-lui un nom avec une extension, comme answer.md. Une réponse qui contient une clé secrète n’est pas enregistrée.
+782|Retirer cette version du projet ? Les discussions gardent ce que tu as déjà envoyé.
+783|Chaque IA qui répond lit ces fichiers avec ta propre clé. CollabRater ne fixe pas de limite de dépenses.
+784|{letters} lettres partent en {messages} messages, l’un après l’autre. Chaque IA qui répond les lit tous avec ta propre clé, et chaque message compte.
+785|Rassemble maintenant toutes les parties.
+786|Arrêté après {done} parties sur {all}.
+787|Tout sélectionner dans la liste
+788|Écris d’abord ta question.
 1001|Ton code CollabRater
 1002|Ton code CollabRater est {code}\n\nIl fonctionne pendant {minutes} minutes. Ne le communique à personne.\n\nSi tu n’as pas demandé ce code, ignore cet e-mail.
 1003|Connexion à CollabRater

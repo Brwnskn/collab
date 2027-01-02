@@ -745,7 +745,7 @@
 758|Objasni mi stol
 759|Poslušaj ponovno
 760|Pitaj o CollabRateru
-761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI
+761|ova aplikacija;ovoj aplikaciji;aplikacij;gumb;zaslon;izbornik;okrugli stol;stol;stola;stolu;mikrofon;ključ;zajednički plan;čuvar;AI;ZIP;projekti
 762|Obnavlja se {date}.
 763|Završava {date}.
 764|Plaćeno putem: {store}
@@ -757,6 +757,22 @@
 770|Porez, povrati novca i računi nalaze se na stranici same trgovine.
 771|Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.
 772|Na drugom uređaju ili u drugoj trgovini već je otvoreno plaćanje. Dovrši ga ondje ili pokušaj ponovno za sat vremena.
+773|Uvezi ZIP datoteku
+774|Odaberi datoteke projekta
+775|Spremi u projekt
+776|Pronađeno datoteka: {files}, {size}. Izostavljeno: {skipped}.
+777|Ovaj ZIP je prevelik. Najviše {size}, od toga {text} teksta i koda.
+778|Ovaj ZIP nije se mogao pročitati. Možda je oštećen ili zaključan lozinkom.
+779|U ovom ZIP-u nema teksta ni koda.
+780|Iskorišteno mjesta: {used} od {most} slova
+781|Daj naziv s nastavkom, na primjer answer.md. Odgovor s tajnim ključem ne sprema se.
+782|Ukloniti ovu verziju iz projekta? U razgovorima ostaje ono što je već poslano.
+783|Svaki AI koji odgovara čita ove datoteke tvojim ključem. CollabRater ne postavlja granicu potrošnje.
+784|{letters} slova odlazi u {messages} poruka, jedna za drugom. Svaki AI koji odgovara čita ih sve tvojim ključem i svaka se poruka broji.
+785|Sada spoji sve dijelove.
+786|Zaustavljeno nakon {done} od {all} dijelova.
+787|Odaberi sve prikazane
+788|Najprije napiši pitanje.
 1001|Tvoj kod za CollabRater
 1002|Tvoj kod za CollabRater je {code}\n\nVrijedi {minutes} minuta. Ne dijeli ga ni s kim.\n\nAko nisi tražio ovaj kod, zanemari ovu poruku.
 1003|Prijava u CollabRater

@@ -745,7 +745,7 @@
 758|Għallimni l-mejda
 759|Erġa’ ismagħha
 760|Staqsi dwar CollabRater
-761|din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA
+761|din l-app;l-app;buttuna;skrin;menu;mejda tonda;il-mejda;mikrofonu;ċavetta;pjan komuni;għassies;IA;ZIP;proġetti
 762|Jiġġedded fi {date}.
 763|Jispiċċa fi {date}.
 764|Imħallas permezz ta’: {store}
@@ -757,6 +757,22 @@
 770|It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.
 771|Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut.
 772|Diġà hemm ħlas miftuħ fuq apparat ieħor jew f’ħanut ieħor. Lestih hemm, jew erġa’ pprova wara siegħa.
+773|Daħħal fajl ZIP
+774|Agħżel fajls tal-proġett
+775|Żomm fil-proġett
+776|Instabu {files} fajls, {size}. Tħallew barra: {skipped}.
+777|Dan iż-ZIP kbir wisq. L-aktar {size}, b’{text} ta’ test u kodiċi.
+778|Dan iż-ZIP ma setax jinqara. Jista’ jkun bil-ħsara jew imsakkar b’password.
+779|Ma nstab l-ebda test jew kodiċi f’dan iż-ZIP.
+780|Spazju użat: {used} minn {most} ittri
+781|Agħtiha isem b’estensjoni, bħal answer.md. Risposta b’ċavetta sigrieta ma tinżammx.
+782|Trid tneħħi din il-verżjoni mill-proġett? Iċ-chats iżommu dak li diġà bgħatt.
+783|Kull IA li tirrispondi taqra dawn il-fajls biċ-ċavetta tiegħek. CollabRater ma jpoġġix limitu fuq l-infiq.
+784|{letters} ittri joħorġu f’{messages} messaġġi, wieħed wara l-ieħor. Kull IA li tirrispondi taqrahom kollha biċ-ċavetta tiegħek, u kull messaġġ jingħadd.
+785|Issa għaqqad il-partijiet kollha.
+786|Waqaf wara {done} minn {all} partijiet.
+787|Agħżel dawk kollha li jidhru
+788|L-ewwel ikteb il-mistoqsija tiegħek.
 1001|Il-kodiċi CollabRater tiegħek
 1002|Il-kodiċi CollabRater tiegħek huwa {code}\n\nJaħdem għal {minutes} minuti. Taqsmu ma’ ħadd.\n\nJekk ma tlabtx dan il-kodiċi, injora dan l-email.
 1003|Dħul f’CollabRater

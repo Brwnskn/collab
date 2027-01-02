@@ -745,7 +745,7 @@
 758|Vysvetli mi stôl
 759|Vypočuť znova
 760|Opýtať sa na CollabRater
-761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI
+761|táto aplikácia;tejto aplikácii;aplikác;tlačidl;obrazov;menu;ponuk;okrúhly stôl;stôl;stola;stole;mikrofón;kľúč;spoločný plán;strážca;AI;ZIP;projekty
 762|Obnoví sa {date}.
 763|Končí sa {date}.
 764|Zaplatené cez: {store}
@@ -757,6 +757,22 @@
 770|Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.
 771|Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
 772|Na inom zariadení alebo v inom obchode je už otvorená platba. Dokonči ju tam alebo to skús znova o hodinu.
+773|Pridať súbor ZIP
+774|Vybrať súbory projektu
+775|Uložiť do projektu
+776|Nájdených súborov: {files}, {size}. Vynechané: {skipped}.
+777|Tento ZIP je príliš veľký. Najviac {size}, z toho {text} textu a kódu.
+778|Tento ZIP sa nedal prečítať. Možno je poškodený alebo zamknutý heslom.
+779|V tomto ZIPe nie je žiadny text ani kód.
+780|Využité miesto: {used} z {most} písmen
+781|Daj jej názov s príponou, napríklad answer.md. Odpoveď s tajným kľúčom sa neuloží.
+782|Odstrániť túto verziu z projektu? V četoch zostane, čo už bolo odoslané.
+783|Každá AI, ktorá odpovedá, číta tieto súbory tvojím kľúčom. CollabRater nenastavuje limit výdavkov.
+784|{letters} písmen odíde v {messages} správach, jedna po druhej. Každá AI, ktorá odpovedá, ich číta všetky tvojím kľúčom a každá správa sa počíta.
+785|Teraz daj všetky časti dokopy.
+786|Zastavené po {done} z {all} častí.
+787|Vybrať všetky zobrazené
+788|Najprv napíš svoju otázku.
 1001|Tvoj kód CollabRater
 1002|Tvoj kód CollabRater je {code}\n\nPlatí {minutes} minút. S nikým ho nezdieľaj.\n\nAk si si kód nevyžiadal, tento e-mail ignoruj.
 1003|Prihlásenie do CollabRatera

@@ -19,6 +19,7 @@
 "deleteQuestion": "Vil du slette din konto? Det kan ikke fortrydes.",
 "deletedStore": "Et trin mere: Åbn den butik, du betalte i, og opsig abonnementet der, ellers kan den blive ved med at opkræve betaling.",
 "deletedTitle": "Din konto er slettet",
+"download": "Download",
 "dueToday": "At betale i dag: {price} plus eventuel skat. Fornyes hver måned til samme pris, indtil du opsiger. Butikken viser det præcise beløb, før du betaler.",
 "email": "E-mail",
 "emailBody": "Vi sender dig en kode på 6 cifre. Der er ingen adgangskode.",

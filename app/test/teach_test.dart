@@ -158,12 +158,36 @@ void main() {
     }
   });
 
+  test('Shared project files: nine topics in every language, and an AI that is asked about ZIP files gets the right one', () {
+    final at = helpWords['en']!.indexWhere((s) => s.title == 'Shared project files');
+    expect([for (final t in helpWords['en']![at].topics) t.title], [
+      'Bring in a ZIP file', 'Share files with your AIs', 'Save code that an AI wrote', 'Compare two versions',
+      'What shared files cost', 'Keep secret files safe', 'You approve every change', 'Ask an AI how this works', 'Workspace voice commands',
+    ]);
+    for (final code in appLanguages.keys) {
+      expect(helpWords[code]![at].topics.length, 9, reason: code);
+    }
+    for (final (code, words) in [
+      ('en', 'How do I bring in a ZIP file?'),
+      ('de', 'Wie hole ich eine ZIP-Datei herein?'),
+      ('ru', 'Как добавить файл ZIP?'),
+      ('ja', 'ZIPファイルはどうやって取り込むの？'),
+      ('zh', '怎么导入ZIP文件？'),
+      ('ar', 'كيف أُدخل ملف ZIP؟'),
+    ]) {
+      expect(asksAboutApp(words, code, signsIn(code)), isTrue, reason: words);
+      expect(helpFor(words, code), contains('## ${helpWords[code]![at].topics.first.title}'), reason: words);
+    }
+  });
+
   test('an AI gets the Help with a question about the app, and not with another one', () async {
     final sent = <String>[];
     final w = Workspace(Vault(null, MemoryStore()), practice: true, needsKeys: true, practicePause: Duration.zero, makeClient: () => MockClient((r) async {
           if (r.method == 'GET') return http.Response('{"data":[{"id":"gpt-6-mini"}]}', 200);
           sent.add(r.body);
-          return http.Response(jsonEncode({'id': 'x', 'choices': [{'message': {'content': '{"level":"green"}'}}], 'output_text': 'Tap the name.'}), 200);
+          // Every question is checked for safety first. Only after a green answer does the AI get it, and with it the Help.
+          final text = r.body.contains('You check a chat for safety') ? '{"level":"green","category":"none"}' : 'Tap the name.';
+          return http.Response('data: ${jsonEncode({'type': 'response.output_text.delta', 'delta': text})}\n\n', 200);
         }));
     addTearDown(w.dispose);
     await w.open();
@@ -179,6 +203,7 @@ void main() {
     sent.clear();
     w.newChat();
     await w.send('Write a poem about my dog');
+    expect(sent.where((s) => !s.contains('You check a chat for safety')), isNotEmpty, reason: 'the AI was really asked');
     expect(sent.join(), isNot(contains(rule)));
   });
 

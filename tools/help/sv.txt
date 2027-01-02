@@ -455,6 +455,35 @@ Tryck på Granska koden under ett svar med kod. Koden kontrolleras och du får e
 ## Flytta eller ta bort
 Vill du flytta en chatt trycker du på de tre prickarna bredvid den och sedan på Flytta till ett projekt. Om du tar bort ett projekt försvinner dess filer, men dess chattar och dokument finns kvar.
 
+# Gemensamma projektfiler
+## Hämta in en ZIP-fil
+1. Öppna Projekt och välj ditt projekt.
+2. Tryck på ”Hämta in en ZIP-fil” och välj ZIP-filen.
+3. Se hur många filer som hittades och hur stora de är. Tryck på ”Spara” för att spara dem.
+ZIP-filen läses på din enhet. Ingen AI får den och inget i den startas. Bara text och kod kommer in. Bilder och andra filer lämnas utanför. Om ZIP-filen är för stor eller inte går att läsa sparas ingenting. Tryck på X bredvid en version i projektet för att ta bort den.
+## Dela filer med dina AI:er
+1. Öppna ditt projekt under Projekt och tryck på ”Ny chatt”.
+2. Tryck på plusknappen, sedan ”Filer” och sedan ”Välj projektfiler”.
+3. Bocka för filerna. Siffrorna högst upp visar hur mycket plats som används.
+4. Tryck på ”Lägg till i mitt meddelande”, skriv din fråga och skicka den.
+Varje AI som svarar får filerna du bockat för och inga andra. En lång fil kommer i delar, så bocka för dem du behöver. Filerna följer bara med det här meddelandet. Bocka för dem igen till nästa fråga. Hur mycket som får plats beror på AI:erna vid bordet. En del gratis tar mycket mindre.
+Om du bockar för mer än som får plats skickar CollabRater det själv i flera meddelanden efter varandra och ber sedan om ett svar på allt. Först visas antalet meddelanden. Tryck på Stopp för att avsluta tidigare.
+## Spara kod som en AI har skrivit
+Tryck på ”Spara i projektet” under AI:ns svar. Ge det ett namn med en filändelse, till exempel answer.md eller main.dart. Hela svaret blir kvar i projektet precis som AI:n skrev det. Bocka sedan för det i nästa meddelande, så kan en annan AI kontrollera det. Det fungerar bara i en chatt som hör till ett projekt.
+## Jämför två versioner
+Varje ZIP-fil och varje sparat svar har ett fingeravtryck som kallas SHA-256: en rad bokstäver och siffror. Samma fingeravtryck betyder att inget har ändrats. En ny version ersätter aldrig en gammal. Appen markerar inte skillnaderna åt dig. Bocka för den gamla och den nya delen i ett meddelande och fråga en AI vad som har ändrats.
+## Vad delade filer kostar
+Det är gratis att hämta in, spara och välja filer. När du skickar dem läser varje AI som svarar dem med din egen nyckel, och företaget bakom kan ta betalt. Fler filer och fler AI:er kostar mer, så bocka bara för det du behöver. CollabRater sätter ingen gräns för utgifterna. Titta på ditt konto hos AI-företaget och sätt en gräns där om det går.
+## Skydda hemliga filer
+Appen lämnar utanför filer som ofta innehåller hemligheter, till exempel .env och nyckelfiler, och filer där den hittar vissa nycklar. Den kan inte hitta alla hemligheter. Kontrollera om filen innehåller lösenord, namn eller adresser innan du skickar den. Filerna stannar låsta på den här enheten tills du skickar dem till en AI.
+## Du godkänner varje ändring
+Ingen AI kan ändra dina filer. Ett svar är bara ett förslag. Läs det, låt en annan AI kontrollera det och bestäm dig. Om du vill ha det, spara det som en ny version. Den gamla finns kvar. Tryck på Kopiera och lägg in det själv i ditt riktiga projekt för att använda det.
+## Fråga en AI hur det fungerar
+Fråga vilken AI som helst vid bordet med egna ord, till exempel: ”Hur hämtar jag in en ZIP-fil?” CollabRater ger AI:n den här hjälpen tillsammans med din fråga, och den förklarar steg för steg. Du kan också trycka på Lyssna vid varje ämne här, så läser CollabRater upp det utan AI.
+## Projektets röstkommandon
+Tryck på plusknappen, sedan ”Projektets röstkommandon”. Säg eller skriv ett kommando från listan och kontrollera texten innan du fortsätter. Skicka och ta bort kräver bekräftelse. Mikrofonen använder endast installerad lokal igenkänning; skriv annars eller använd enhetens diktering enligt dess integritetsregler. Välj och Granska öppnar fillistan. När du tar bort väljer du först versionen.
+Öppna projekt · Öppna aktuellt projekt · Importera ZIP · Välj projektfiler · Granska projektfiler · Skicka projektfiler · Spara senaste svaret · Ta bort projektversion · Projekthjälp.
+
 # Abonnemang och gränser
 ## Vad gratisabonnemanget ger dig
 Du får 10 timmar aktiv tid i veckan, med dina egna nycklar. Tiden räknas också medan ett team av botar arbetar åt dig. Använd allt på en gång, eller ungefär 1 timme och 26 minuter om dagen. När de är slut stannar chatten till måndag. Meddelandena och tiden du har kvar visas i en ruta, på varsin rad. Båda räknas ner när du använder dem.

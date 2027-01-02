@@ -19,6 +19,7 @@
 "deleteQuestion": "Kas kustutada konto? Seda ei saa tagasi võtta.",
 "deletedStore": "Veel üks samm: ava pood, kus maksid, ja tühista seal tellimus, muidu võib see edasi raha võtta.",
 "deletedTitle": "Sinu konto on kustutatud",
+"download": "Laadi alla",
 "dueToday": "Täna maksta: {price} ja võimalik maks. Uueneb iga kuu sama hinnaga, kuni tühistad. Pood näitab täpset summat enne maksmist.",
 "email": "E-post",
 "emailBody": "Saadame sulle 6-kohalise koodi. Parooli ei ole.",

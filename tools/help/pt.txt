@@ -455,6 +455,35 @@ Abre Projetos e toca em Novo projeto. Um projeto guarda os chats, os documentos 
 ## Mover ou eliminar
 Para moveres um chat, toca nos três pontos ao lado dele e depois em Mover para um projeto. Eliminar um projeto remove os ficheiros dele, mas os chats e documentos ficam.
 
+# Ficheiros partilhados do projeto
+## Trazer um ficheiro ZIP
+1. Abre Projetos e escolhe o teu projeto.
+2. Toca em “Trazer um ficheiro ZIP” e escolhe o ficheiro ZIP.
+3. Vê quantos ficheiros foram encontrados e o tamanho deles. Toca em “Guardar” para os guardar.
+O ZIP é lido no teu dispositivo. Nenhuma IA o recebe e nada dentro dele é executado. Só entram texto e código. Imagens e outros ficheiros ficam de fora. Se o ZIP for demasiado grande ou não puder ser lido, nada é guardado. Para remover uma versão, toca no X ao lado dela no projeto.
+## Partilhar ficheiros com as tuas IA
+1. Em Projetos, abre o teu projeto e toca em “Novo chat”.
+2. Toca no botão mais, depois em “Ficheiros” e depois em “Escolher ficheiros do projeto”.
+3. Marca os ficheiros. Os números em cima mostram quanto espaço está a ser usado.
+4. Toca em “Adicionar à minha mensagem”, escreve a tua pergunta e envia-a.
+Cada IA que responde recebe os ficheiros marcados e mais nenhum. Um ficheiro longo vem em partes, por isso marca as que precisas. Os ficheiros vão só com esta mensagem. Para a próxima pergunta, marca-os outra vez. O que cabe depende das IA à mesa. Algumas gratuitas aceitam muito menos.
+Se marcares mais do que cabe, o CollabRater envia-o sozinho em várias mensagens, uma após a outra, e depois pede uma só resposta a tudo. Primeiro mostra-te o número de mensagens. Toca em Parar para terminar mais cedo.
+## Guardar código escrito por uma IA
+Por baixo da resposta da IA, toca em “Guardar no projeto”. Dá-lhe um nome com extensão, como answer.md ou main.dart. A resposta inteira fica no projeto tal como a IA a escreveu. Depois marca-a na próxima mensagem e outra IA pode verificá-la. Isto só funciona num chat que pertence a um projeto.
+## Comparar duas versões
+Cada ZIP e cada resposta guardada tem uma impressão digital, chamada SHA-256: uma fila de letras e números. A mesma impressão quer dizer que nada mudou. Uma versão nova nunca substitui uma antiga. A app não assinala as diferenças por ti. Marca a parte antiga e a nova numa só mensagem e pergunta a uma IA o que mudou.
+## Quanto custam os ficheiros partilhados
+Trazer, guardar e escolher ficheiros é grátis. Quando os envias, cada IA que responde lê-os com a tua própria chave, e a empresa dela pode cobrar-te. Mais ficheiros e mais IA custam mais, por isso marca só o que precisas. O CollabRater não põe um limite de gastos. Vê a tua conta na empresa da IA e define lá um limite, se for possível.
+## Proteger os ficheiros secretos
+A app deixa de fora ficheiros que costumam ter segredos, como .env e ficheiros de chaves, e ficheiros onde encontra certas chaves. Não consegue encontrar todos os segredos. Antes de enviar um ficheiro, verifica se tem palavras-passe, nomes ou moradas. Os ficheiros ficam bloqueados neste dispositivo até os enviares a uma IA.
+## És tu que aprovas cada mudança
+Nenhuma IA pode mudar os teus ficheiros. Uma resposta é só uma sugestão. Lê-a, deixa outra IA verificá-la e decide. Se a quiseres, guarda-a como nova versão. A antiga fica. Para a usares no teu projeto verdadeiro, toca em Copiar e coloca-a lá.
+## Pergunta a uma IA como funciona
+Pergunta a qualquer IA à mesa com as tuas palavras, por exemplo: “Como trago um ficheiro ZIP?” O CollabRater dá à IA esta ajuda com a tua pergunta, e ela explica passo a passo. Também podes tocar em Ouvir em cada tema aqui, e o CollabRater lê-o em voz alta sem nenhuma IA.
+## Comandos de voz do projeto
+Toca no botão mais, depois em “Comandos de voz do projeto”. Diz ou escreve um comando da lista e verifica o texto antes de continuar. Enviar e remover exigem confirmação. O microfone usa apenas reconhecimento local instalado; caso contrário escreve ou usa o ditado do dispositivo segundo as suas regras de privacidade. Selecionar e rever abrem a lista de ficheiros. Para remover, escolhe primeiro a versão.
+Abrir projetos · Abrir projeto atual · Importar ZIP · Selecionar ficheiros do projeto · Rever ficheiros do projeto · Enviar ficheiros do projeto · Guardar última resposta · Remover versão do projeto · Ajuda do projeto.
+
 # Planos e limites
 ## O que te dá o plano grátis
 Tens 10 horas de tempo ativo por semana, com as tuas próprias chaves. O tempo também conta enquanto uma equipa de bots trabalha para ti. Usa-as todas de uma vez, ou cerca de 1 hora e 26 minutos por dia. Quando acabam, o chat para até segunda-feira. As mensagens e o tempo que te restam aparecem numa caixa, cada um na sua linha. Ambos vão diminuindo à medida que os usas.

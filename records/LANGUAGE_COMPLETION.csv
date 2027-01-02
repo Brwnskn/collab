@@ -1,34 +1,34 @@
 language,locale,app_phrases_required,app_phrases_done,app_phrases_left,same_as_english,approved_same_as_english,broken_placeholders,help_missing,tips_missing,terms_missing,emails_missing,in_language_list,written_percent,fluent_review,verified
-Arabic,ar,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Bengali,bn,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Bulgarian,bg,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Chinese (Simplified),zh,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Chinese (Traditional),zh_Hant,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Croatian,hr,749,749,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Czech,cs,749,749,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Danish,da,749,749,0,12,12,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Dutch,nl,749,749,0,13,13,0,0,0,0,0,yes,100.0,NOT DONE,NO
-English,en,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Estonian,et,749,749,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Finnish,fi,749,749,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
-French,fr,749,749,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
-German,de,749,749,0,10,10,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Greek,el,749,749,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Hindi,hi,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Hungarian,hu,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Irish,ga,749,749,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Italian,it,749,749,0,8,8,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Japanese,ja,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Latvian,lv,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Lithuanian,lt,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Maltese,mt,749,749,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Polish,pl,749,749,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Portuguese,pt,749,749,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Romanian,ro,749,749,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Russian,ru,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Slovak,sk,749,749,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Slovenian,sl,749,749,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Spanish,es,749,749,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Swedish,sv,749,749,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Turkish,tr,749,749,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
-Ukrainian,uk,749,749,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Arabic,ar,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Bengali,bn,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Bulgarian,bg,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Chinese (Simplified),zh,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Chinese (Traditional),zh_Hant,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Croatian,hr,765,765,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Czech,cs,765,765,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Danish,da,765,765,0,12,12,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Dutch,nl,765,765,0,13,13,0,0,0,0,0,yes,100.0,NOT DONE,NO
+English,en,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Estonian,et,765,765,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Finnish,fi,765,765,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+French,fr,765,765,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
+German,de,765,765,0,10,10,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Greek,el,765,765,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Hindi,hi,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Hungarian,hu,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Irish,ga,765,765,0,1,1,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Italian,it,765,765,0,8,8,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Japanese,ja,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Latvian,lv,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Lithuanian,lt,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Maltese,mt,765,765,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Polish,pl,765,765,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Portuguese,pt,765,765,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Romanian,ro,765,765,0,9,9,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Russian,ru,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Slovak,sk,765,765,0,6,6,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Slovenian,sl,765,765,0,2,2,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Spanish,es,765,765,0,7,7,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Swedish,sv,765,765,0,4,4,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Turkish,tr,765,765,0,3,3,0,0,0,0,0,yes,100.0,NOT DONE,NO
+Ukrainian,uk,765,765,0,0,0,0,0,0,0,0,yes,100.0,NOT DONE,NO

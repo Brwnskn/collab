@@ -2471,7 +2471,8 @@ void main() {
       expect(find.byKey(const Key('payProblem')), findsNothing);
       await tester.tap(find.byKey(const Key('managePlan')));
       await tester.pumpAndSettle();
-      expect((pages, pay.wentOut), (['https://store.test/card'], true));
+      expect(pages, ['https://store.test/card']);
+      expect(pay.wentOut, isTrue);
       w.applyAccount(account(renews: false));
       await tester.pumpAndSettle();
       expect(find.text('Ends on February 1, 2027.'), findsOneWidget);
@@ -2484,7 +2485,8 @@ void main() {
       expect(find.byKey(const Key('payProblem')), findsOneWidget);
       await tester.tap(find.byKey(const Key('managePlan')));
       await tester.pumpAndSettle();
-      expect((pages, pay.news), (isEmpty, PayNews.noPage));
+      expect(pages, isEmpty);
+      expect(pay.news, PayNews.noPage);
       expect(w.payNews, isTrue);
       w
         ..payNewsSeen(w.payTrouble!, w.visit)
@@ -2520,11 +2522,14 @@ void main() {
       who = 'token-b';
       shop.talk.add(const Sale('stopped'));
       await pumpEventQueue();
-      expect((api.released, pay.news), (['token-a'], PayNews.stopped));
+      expect(api.released, ['token-a']);
+      expect(pay.news, PayNews.stopped);
       await pay.buy();
       shop.talk.add(const Sale('waiting', proof: 'later'));
       await pumpEventQueue();
-      expect((api.proofs, api.released, pay.news), (['later'], ['token-a'], PayNews.waiting));
+      expect(api.proofs, ['later']);
+      expect(api.released, ['token-a']);
+      expect(pay.news, PayNews.waiting);
       api.refuse = 'purchase_open';
       await pay.buy();
       expect(pay.news, PayNews.open);
@@ -2541,7 +2546,8 @@ void main() {
         who = 'token-b';
         api.answer.complete('https://pay.test/a');
         await doing;
-        expect((pages, pay.news, pay.wentOut), (isEmpty, PayNews.none, false));
+        expect(pages, isEmpty);
+        expect((pay.news, pay.wentOut), (PayNews.none, false));
         pay.dispose();
       }
     });

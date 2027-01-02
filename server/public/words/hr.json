@@ -19,6 +19,7 @@
 "deleteQuestion": "Izbrisati račun? To se ne može poništiti.",
 "deletedStore": "Još jedan korak: otvori trgovinu u kojoj si platio i ondje otkaži pretplatu, inače ti može nastaviti naplaćivati.",
 "deletedTitle": "Tvoj račun je izbrisan",
+"download": "Preuzmi",
 "dueToday": "Danas za platiti: {price} plus eventualni porez. Obnavlja se svaki mjesec po istoj cijeni dok ne otkažeš. Trgovina pokazuje točan iznos prije plaćanja.",
 "email": "E-pošta",
 "emailBody": "Poslat ćemo ti šesteroznamenkasti kod. Nema lozinke.",

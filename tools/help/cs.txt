@@ -455,6 +455,35 @@ Otevři Projekty a klepni na Nový projekt. Projekt obsahuje chaty, dokumenty a 
 ## Přesunutí nebo smazání
 Chceš-li přesunout chat, klepni na tři tečky vedle něj a pak na Přesunout do projektu. Smazáním projektu zmizí jeho soubory, ale jeho chaty a dokumenty zůstanou.
 
+# Sdílené soubory projektu
+## Přenést soubor ZIP
+1. Otevři Projekty a vyber svůj projekt.
+2. Klepni na „Přenést soubor ZIP“ a vyber soubor ZIP.
+3. Podívej se, kolik souborů se našlo a jak jsou velké. Klepnutím na „Uložit“ je uložíš.
+Soubor ZIP se čte na tvém zařízení. Žádná AI ho nedostane a nic v něm se nespustí. Dovnitř jde jen text a kód. Obrázky a jiné soubory zůstanou venku. Když je ZIP příliš velký nebo nejde přečíst, neuloží se nic. Verzi odebereš klepnutím na X vedle ní v projektu.
+## Sdílet soubory s AI
+1. V části Projekty otevři svůj projekt a klepni na „Nový chat“.
+2. Klepni na tlačítko plus, pak na „Soubory“ a pak na „Vybrat soubory projektu“.
+3. Zaškrtni soubory. Čísla nahoře ukazují, kolik místa je využito.
+4. Klepni na „Přidat do mé zprávy“, napiš otázku a odešli ji.
+Každá AI, která odpovídá, dostane zaškrtnuté soubory a žádné jiné. Dlouhý soubor je rozdělený na části, tak zaškrtni ty, které potřebuješ. Soubory jdou jen s touto jednou zprávou. Pro další otázku je zaškrtni znovu. Kolik se vejde, záleží na AI u stolu. Některé bezplatné zvládnou mnohem méně.
+Když zaškrtneš víc, než se vejde, CollabRater to sám pošle v několika zprávách po sobě a pak požádá o jednu odpověď na všechno. Nejdřív ukáže počet zpráv. Klepnutím na Stop to ukončíš dřív.
+## Uložit kód, který napsala AI
+Pod odpovědí AI klepni na „Uložit do projektu“. Dej jí název s příponou, třeba answer.md nebo main.dart. Celá odpověď zůstane v projektu přesně tak, jak ji AI napsala. Pak ji zaškrtni v další zprávě a jiná AI ji může zkontrolovat. Funguje to jen v chatu, který patří k projektu.
+## Porovnat dvě verze
+Každý ZIP a každá uložená odpověď má otisk zvaný SHA-256: řadu písmen a číslic. Stejný otisk znamená, že se nic nezměnilo. Nová verze nikdy nenahradí starou. Aplikace rozdíly sama neoznačí. Zaškrtni starou a novou část v jedné zprávě a zeptej se AI, co se změnilo.
+## Kolik stojí sdílené soubory
+Přenést, uložit a vybrat soubory nic nestojí. Když je odešleš, každá AI, která odpovídá, je čte s tvým klíčem a její firma ti může něco účtovat. Víc souborů a víc AI stojí víc, tak zaškrtni jen to, co potřebuješ. CollabRater nenastavuje limit útraty. Podívej se do svého účtu u firmy a nastav limit tam, pokud to nabízí.
+## Chránit tajné soubory
+Aplikace vynechá soubory, ve kterých často bývají tajné údaje, třeba .env a soubory s klíči, a soubory, ve kterých najde určité klíče. Všechna tajemství najít neumí. Před odesláním zkontroluj, jestli v souboru nejsou hesla, jména nebo adresy. Soubory zůstávají zamčené na tomto zařízení, dokud je nepošleš AI.
+## Každou změnu schvaluješ ty
+Žádná AI nemůže změnit tvé soubory. Odpověď je jen návrh. Přečti si ji, nech ji zkontrolovat jinou AI a rozhodni se. Když ji chceš, ulož ji jako novou verzi. Stará zůstane. Chceš-li ji použít ve skutečném projektu, klepni na Kopírovat a vlož ji tam.
+## Zeptej se AI, jak to funguje
+Zeptej se kterékoli AI u stolu vlastními slovy, třeba: „Jak přenesu soubor ZIP?“ CollabRater dá AI tuto nápovědu s tvou otázkou a AI to vysvětlí krok za krokem. U každého tématu tady můžeš taky klepnout na Poslechnout a CollabRater ho přečte nahlas bez AI.
+## Hlasové příkazy projektu
+Otevři hlasové příkazy v nabídce plus. Vyslov frázi ze seznamu nebo ji zadej diktováním klávesnice. Zkontroluj text a stiskni tlačítko akce. Výběr a kontrola otevřou výběr souborů; nic se neodešle bez potvrzení. Odebrání vyžaduje výběr verze a potvrzení. Mikrofon používá jen nainstalované místní rozpoznávání; jinak piš nebo použij diktování zařízení s jeho vlastními pravidly soukromí. Poslech přečte tuto nápovědu.
+Otevři projekty · Otevři aktuální projekt · Importuj ZIP · Vyber soubory projektu · Zkontroluj soubory projektu · Pošli soubory projektu · Ulož poslední odpověď · Odeber verzi projektu · Nápověda projektu.
+
 # Tarify a limity
 ## Co ti dává tarif zdarma
 Máš 10 hodin aktivního času týdně, na svých vlastních klíčích. Čas se počítá i tehdy, když pro tebe pracuje tým botů. Můžeš ho využít najednou, nebo asi 1 hodinu a 26 minut denně. Když dojde, chat se zastaví do pondělí. Zbývající zprávy a čas jsou v jednom rámečku, každé na svém řádku. Obojí při používání ubývá.

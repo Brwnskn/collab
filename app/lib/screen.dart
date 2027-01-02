@@ -26,6 +26,10 @@ import 'media.dart';
 import 'models.dart';
 import 'panels.dart';
 import 'picture.dart';
+import 'project_archive.dart';
+import 'project_voice.dart';
+import 'help_find.dart' show projectWorkspaceIndex;
+import 'package:flutter/foundation.dart' show listEquals;
 import 'pay.dart' show PayNews;
 import 'safety.dart';
 import 'session.dart';
@@ -72,6 +76,12 @@ class _MainScreenState extends State<MainScreen> {
   bool _far = false;
   Chat? _open;
   final _files = <Attachment>[];
+
+  /// Project files that are too many for one message. They go out in several, once the question is written.
+  List<ProjectPick>? _review;
+
+  /// Which ticked project file each part in the message came from, by name. So it isn't lost when more files are ticked than one message holds.
+  final _pickedParts = <String, ProjectPick>{};
   String? _to;
 
   /// The AI whose answer the user is questioning. The next message goes to it alone.
@@ -100,6 +110,7 @@ class _MainScreenState extends State<MainScreen> {
       _drafts[_private ?? ''] = (_message.text, [..._files]);
       final (words, files) = _drafts.remove(ai ?? '') ?? ('', const <Attachment>[]);
       _message.text = words;
+      _review = null;
       _files
         ..clear()
         ..addAll(files);
@@ -436,6 +447,11 @@ class _MainScreenState extends State<MainScreen> {
     } else if (w.payNews) {
       unawaited(_tellPayProblem());
     }
+    if (!w.ready || _open != w.current) {
+      // Never carry a project-source draft into a different account or chat.
+      _files.removeWhere((f) => f.projectSource);
+      _review = null;
+    }
     if (_open != w.current) {
       if (_open != null) unawaited(_conversationOver());
       _open = w.current;
@@ -534,16 +550,102 @@ class _MainScreenState extends State<MainScreen> {
         speed: w.settings.speechSpeed,
       );
 
+  bool _projectConfirmOpen = false, _projectCommandOpen = false;
+
+  /// Sends many project files in several messages. The number is shown first, because each one counts and may cost money.
+  Future<void> _sendReview(List<ProjectPick> picks) async {
+    final t = T.of(context), chat = w.current!, alone = _private, visit = w.visit, words = _message.text.trim();
+    if (w.busy || w.review != null) return;
+    if (words.isEmpty) return tell(context, t.projectAsk);
+    final one = _asked ?? _to, to = alone == null && chat.seats.any((s) => s.ai == one) ? one : null;
+    final batches = batchesOf(picks, w.projectRoom(chat, only: alone ?? to));
+    bool current() => mounted && w.visit == visit && identical(w.current, chat) && _private == alone;
+    final letters = picks.fold<int>(0, (sum, p) => sum + p.cost);
+    // A spoken word in a talk never sends files.
+    if (_talking) return tell(context, projectVoiceWords(languageOf(context)).instructions);
+    final rounds = w.settings.rounds, seats = [for (final s in chat.seats) s.ai];
+    final recipients = [if (alone != null) alone else if (to != null) to else ...seats];
+    _projectConfirmOpen = true;
+    bool approved;
+    try {
+      approved = await confirm(context, [
+        t.projectMany('$letters', '${batches.length + 1}'),
+        t.payKeys,
+        if (alone == null && to == null) '${t.rounds}: $rounds',
+        ...recipients.map((ai) => aiById(ai).name),
+      ].join('\n'), t.send);
+    } finally {
+      _projectConfirmOpen = false;
+    }
+    if (!approved || !current() || w.busy || w.settings.rounds != rounds || (_asked ?? _to) != one ||
+        !listEquals(seats, [for (final s in chat.seats) s.ai]) || _message.text.trim() != words || !identical(_review, picks)) {
+      return;
+    }
+    _stick = true;
+    _message.clear();
+    if (onPhone) FocusManager.instance.primaryFocus?.unfocus();
+    setState(() {
+      _review = null;
+      _asked = null;
+    });
+    var done = 0;
+    try {
+      done = await w.reviewProject(chat, words, batches, to: to, alone: alone, last: t.projectLast);
+      if (current() && done <= batches.length) tell(context, t.projectPartly('$done', '${batches.length}'));
+    } catch (_) {
+      if (current()) tell(context, t.projectBroken);
+    }
+    // Nothing went out, so give the question and the files back.
+    if (done == 0 && current() && _message.text.isEmpty) {
+      _message.text = words;
+      setState(() {
+        _review = picks;
+      });
+    }
+  }
+
   Future<void> _send() async {
+    if (_projectConfirmOpen || _projectCommandOpen || !w.ready || w.busy || w.current == null) return;
+    if (_review case final picks?) return _sendReview(picks);
     final words = _message.text;
     final files = [..._files];
     final way = _way;
     if (words.trim().isEmpty && (files.isEmpty || way == 'picture')) return;
-    final chat = w.current!;
+    final chat = w.current!, sendingVisit = w.visit;
     final alone = _private;
     final said = alone == null ? chat.messages : (chat.privates[alone] ?? const <Message>[]);
     final one = _asked ?? _to;
     final to = chat.seats.any((s) => s.ai == one) ? one : null;
+    if (files.any((f) => f.projectSource)) {
+      final t = T.of(context), visit = w.visit, rounds = w.settings.rounds;
+      final seats = [for (final s in chat.seats) s.ai];
+      final project = chat.project;
+      final recipients = [if (alone != null) alone else if (to != null) to else ...seats];
+      if (!w.projectSourcesAllowed(chat, files)) return;
+      // Refuse continuous-talk sends: a spoken response never approves a send.
+      if (_talking) {
+        tell(context, projectVoiceWords(languageOf(context)).instructions);
+        return;
+      }
+      _projectConfirmOpen = true;
+      bool approved;
+      try {
+        approved = await confirm(context, [
+          t.projectCost, t.payKeys,
+          if (alone == null && to == null) '${t.rounds}: $rounds',
+          ...recipients.map((ai) => aiById(ai).name),
+          ...files.map((f) => f.name),
+        ].join('\n'), t.send);
+      } finally {
+        _projectConfirmOpen = false;
+      }
+      if (!approved || !mounted || w.visit != visit || !w.ready || w.busy ||
+          !identical(w.current, chat) || chat.project != project || _private != alone ||
+          (_asked ?? _to) != one || w.settings.rounds != rounds ||
+          !listEquals(seats, [for (final s in chat.seats) s.ai]) ||
+          _message.text != words || _way != way || !listEquals(files, _files) ||
+          !w.projectSourcesAllowed(chat, files)) return;
+    }
     _stick = true;
     final sending = alone == null ? w.send(words, to: to, files: files, way: way) : w.sendPrivate(alone, words, files: files, way: way == 'picture' ? '' : way);
     if (!w.busy) return; // A limit stopped it, so keep what was written.
@@ -561,7 +663,7 @@ class _MainScreenState extends State<MainScreen> {
         f.letGo();
       }
     }
-    if (!mounted || sent) return;
+    if (!mounted || sent || w.visit != sendingVisit || !identical(w.current, chat)) return;
     // Nothing was sent, so give the words back.
     if (_message.text.isEmpty && _private == alone && !said.any((m) => m.who == 'user' && m.text == words.trim())) {
       _message.text = words;
@@ -569,6 +671,106 @@ class _MainScreenState extends State<MainScreen> {
         _files.addAll(files);
         _way = way;
       });
+    }
+  }
+
+  Future<void> _projectVoiceCommand() async {
+    if (_projectCommandOpen || _projectConfirmOpen || _talking || w.busy ||
+        !w.ready || speech.speaking.value == 'user') return;
+    final chat = w.current, visit = w.visit, alone = _private;
+    if (chat == null) return;
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    final projectId = chat.project;
+    final t = T.of(context);
+    final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
+    final code = language.split(RegExp('[-_]')).first;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == alone && chat.project == projectId &&
+        (project == null || w.projects.contains(project));
+    Future<String?> hearCommand() async {
+      if (!current()) return null;
+      await speech.stop();
+      if (!current() || !_projectCommandOpen) return null;
+      speech.speaking.value = 'user';
+      try {
+        final wav = await hearHere();
+        if (wav == null || !current() || !_projectCommandOpen) return null;
+        final words = await insideVoice.wordsLocal(wav, language: language);
+        return current() && _projectCommandOpen ? words : null;
+      } finally {
+        if (speech.speaking.value == 'user') speech.speaking.value = null;
+      }
+    }
+    _projectCommandOpen = true;
+    ProjectVoiceAction? action;
+    try {
+      action = await showProjectVoiceDialog(context,
+        listen: InsideVoice.listens && _inside && insideVoice.hears(code) && insideVoice.canHear(code) ? hearCommand : null,
+        stop: stopListening);
+    } finally {
+      _projectCommandOpen = false;
+    }
+    if (action == null || !current()) return;
+    if (action == ProjectVoiceAction.help) {
+      await showPanel(context, projectVoiceWords(languageOf(context)).title,
+          (_) => HelpMenu(w: w, speech: speech, onlySection: projectWorkspaceIndex));
+      return;
+    }
+    if (action == ProjectVoiceAction.projects) {
+      await showProjects(context, w, openDoc: _openEditor);
+      return;
+    }
+    if (project == null) {
+      tell(context, t.noProject);
+      return;
+    }
+    switch (action) {
+      case ProjectVoiceAction.current:
+        await showProjects(context, w, openDoc: _openEditor, only: project.id);
+        return;
+      case ProjectVoiceAction.importZip:
+        await importProjectZip(context, w, project);
+        return;
+      case ProjectVoiceAction.choose:
+      case ProjectVoiceAction.review:
+        // No version yet, so name the button that brings one in.
+        if (!project.files.any((f) => f.projectSource)) {
+          tell(context, t.projectZip);
+          return;
+        }
+        final room = w.projectRoom(chat, only: alone);
+        final picks = await chooseProjectSources(context, project, projectPromptSize(_files), room);
+        if (picks == null || !current()) return;
+        await _usePicks(project, picks, room, current);
+        if (mounted) _messageFocus.requestFocus();
+        return;
+      case ProjectVoiceAction.send:
+        if (_review == null && !_files.any((f) => f.projectSource)) {
+          tell(context, t.projectPick);
+          return;
+        }
+        if (_way == 'picture') return;
+        await _send();
+        return;
+      case ProjectVoiceAction.saveAnswer:
+        final answer = chat.messages.where((m) => m.isAi && m.problem == null && m.text.isNotEmpty).lastOrNull;
+        if (alone == null && answer != null) await _saveProjectAnswer(chat, answer);
+        return;
+      case ProjectVoiceAction.removeVersion:
+        final version = await showDialog<Attachment>(context: context, builder: (context) => SimpleDialog(
+          title: Text(t.remove), children: [
+            for (final f in project.files.where((f) => f.projectSource))
+              SimpleDialogOption(onPressed: () => Navigator.pop(context, f), child: Text(f.name)),
+            SimpleDialogOption(onPressed: () => Navigator.pop(context), child: Text(t.cancel)),
+          ]));
+        if (version == null || !current() || !project.files.contains(version)) return;
+        if (!await confirm(context, '${t.projectRemove}\n${version.name}', t.remove) || !current()) return;
+        final saved = await w.removeProjectVersion(project, version, visit);
+        if (current()) tell(context, saved ? t.saved : t.saveFailed);
+        return;
+      case ProjectVoiceAction.projects:
+      case ProjectVoiceAction.help:
+        return;
     }
   }
 
@@ -725,6 +927,7 @@ class _MainScreenState extends State<MainScreen> {
   Future<void> _talk() async {
     final t = T.of(context);
     if (_talking) return _endTalk();
+    if (_projectCommandOpen || _projectConfirmOpen) return;
     if (w.busy || await _voiceComing() || !mounted || !await _voiceNotice() || !mounted) return;
     final language = speechTag(Localizations.localeOf(context), View.of(context).platformDispatcher.locale);
     final chat = w.current!;
@@ -801,6 +1004,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   Future<void> _mic() async {
+    if (_projectCommandOpen || _projectConfirmOpen) return;
     final t = T.of(context);
     // A second tap means: I have finished. What was said still counts.
     if (speech.speaking.value == 'user') return finishListening();
@@ -992,30 +1196,99 @@ class _MainScreenState extends State<MainScreen> {
     if (gif != null && mounted && !w.busy && chat == w.current && alone == _private) _use(gif);
   }
 
+  /// Puts the ticked project files into the message, or keeps them for several messages when they are too many for one.
+  /// Nothing is sent by this.
+  Future<void> _usePicks(Project project, List<ProjectPick> chosen, int room, bool Function() current) async {
+    final t = T.of(context), chat = w.current;
+    bool here(String name) => _files.any((f) => f.projectSource && f.name == name);
+    final waiting = _review ?? const <ProjectPick>[];
+    final picks = {for (final p in [...waiting, ...chosen]) if (!here(p.name)) p.name: p}.values.toList();
+    if (chat == null || picks.isEmpty) return;
+    if (projectPromptSize(_files) + picks.fold<int>(0, (sum, p) => sum + p.cost) > room) {
+      // What is in the message already goes along with the rest.
+      setState(() {
+        _review = [for (final p in _pickedParts.values) if (here(p.name)) p, ...picks];
+        _files.removeWhere((f) => f.projectSource && _pickedParts.containsKey(f.name));
+      });
+      return;
+    }
+    try {
+      final parts = await w.projectParts(project, picks);
+      if (!current() || !w.projectSourcesAllowed(chat, parts)) return;
+      setState(() {
+        _review = null;
+        _pickedParts.addAll({for (final p in picks) p.name: p});
+        _files.addAll(parts);
+      });
+    } catch (_) {
+      if (current()) tell(context, t.projectBroken);
+    }
+  }
+
   Future<void> _attach() async {
-    final t = T.of(context);
-    final project = w.projects.where((p) => p.id == w.current!.project).firstOrNull;
-    Attachment? file;
+    final t = T.of(context), visit = w.visit, chat = w.current, alone = _private;
+    if (chat == null || w.busy || !w.ready) return;
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == alone &&
+        (project == null || (w.projects.contains(project) && chat.project == project.id));
+    final room = w.projectRoom(chat, only: alone), used = projectPromptSize(_files);
+    List<Attachment>? picked;
     if (project != null && project.files.isNotEmpty) {
-      file = await showDialog<Attachment>(
+      final chosen = await showDialog<(List<Attachment>, List<ProjectPick>)>(
         context: context,
         builder: (context) => SimpleDialog(title: Text(t.addFile), children: [
-          for (final f in project.files) SimpleDialogOption(onPressed: () => Navigator.pop(context, f), child: Text(f.name)),
+          if (project.files.any((f) => f.projectSource))
+            SimpleDialogOption(
+              onPressed: () async {
+                final sources = await chooseProjectSources(context, project, used, room);
+                if (context.mounted && sources != null) Navigator.pop(context, (const <Attachment>[], sources));
+              },
+              child: Text(t.projectPick),
+            ),
+          for (final f in project.files.where((f) => !f.projectSource))
+            SimpleDialogOption(onPressed: () => Navigator.pop(context, ([f], const <ProjectPick>[])), child: Text(f.name)),
           SimpleDialogOption(
             onPressed: () async {
               final f = await chooseFile(context);
-              if (context.mounted) Navigator.pop(context, f);
+              if (context.mounted && f != null) Navigator.pop(context, ([f], const <ProjectPick>[]));
             },
             child: Text(onPhone ? t.fromPhone : t.fromComputer),
           ),
         ]),
       );
+      if (chosen == null || !current()) return;
+      if (chosen.$2.isNotEmpty) return _usePicks(project, chosen.$2, room, current);
+      picked = chosen.$1;
     } else {
-      file = await chooseFile(context);
+      final file = await chooseFile(context);
+      if (file != null) picked = [file];
     }
-    if (file != null && mounted) {
-      setState(() => _files.add(file!));
-      if (file.size > 1024 * 1024 && w.current!.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
+    if (picked == null || !current()) return;
+    final additions = picked.where((f) => !_files.any((a) => a.id == f.id || (f.projectSource && a.name == f.name))).toList();
+    if (!w.projectSourcesAllowed(chat, additions)) return;
+    final now = projectPromptSize([..._files, ...additions]);
+    if (now > room) return tell(context, t.projectRoom('$now', '$room'));
+    setState(() => _files.addAll(additions));
+    if (additions.any((f) => f.size > 1024 * 1024) && chat.seats.any((s) => aiById(s.ai).own)) tell(context, t.bigFile);
+  }
+
+  Future<void> _saveProjectAnswer(Chat chat, Message answer) async {
+    final visit = w.visit, t = T.of(context);
+    final project = w.projects.where((p) => p.id == chat.project).firstOrNull;
+    bool current() => mounted && w.ready && !w.busy && w.visit == visit &&
+        identical(w.current, chat) && _private == null && chat.messages.contains(answer) &&
+        answer.isAi && answer.problem == null && project != null &&
+        w.projects.contains(project) && chat.project == project.id;
+    if (!current() || project == null) return;
+    final text = answer.text;
+    final name = await askText(context, t.projectSave, start: 'answer.md', note: t.projectName, button: t.save);
+    if (name == null || !current() || answer.text != text) return;
+    try {
+      final saved = await w.addProjectVersion(project, packProject(projectAnswer(name.trim(), text)), visit);
+      if (current()) tell(context, saved ? t.saved : t.saveFailed);
+    } catch (_) {
+      if (current()) tell(context, t.projectName);
     }
   }
 
@@ -2061,6 +2334,9 @@ class _MainScreenState extends State<MainScreen> {
                     ],
                     if (speech.works) TextButton(onPressed: () => _read([m]), child: Text(t.listen)),
                     TextButton(onPressed: () => _toEditor(m.text), child: Text(t.toEditor)),
+                    if (!alone && m.isAi && m.problem == null && c.project != null && w.projects.any((p) => p.id == c.project))
+                      TextButton(key: Key('project-save-answer-${m.id}'), onPressed: w.busy ? null : () => _saveProjectAnswer(c, m),
+                          child: Text(t.projectSave)),
                     CopyButton(m.text),
                     if (alone) TextButton(onPressed: share, child: Text(t.share)),
                     if (m.text.contains('```') && m.who != 'review' && !alone)
@@ -2114,8 +2390,17 @@ class _MainScreenState extends State<MainScreen> {
   static final _pill = FilledButton.styleFrom(minimumSize: const Size(48, 40), padding: const EdgeInsets.symmetric(horizontal: 14));
 
   Widget _composer(BuildContext context, T t, Chat c, bool tight) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        if (_files.isNotEmpty || _way.isNotEmpty)
+        if (_files.isNotEmpty || _way.isNotEmpty || _review != null)
           Wrap(spacing: 6, children: [
+            if (_review case final picks?)
+              InputChip(
+                key: const Key('projectReview'),
+                avatar: const Icon(Icons.folder_zip_outlined, size: 18),
+                label: Text('${t.files}: ${picks.length}'),
+                onDeleted: () => setState(() {
+                  _review = null;
+                }),
+              ),
             if (_way.isNotEmpty) InputChip(key: const Key('way'), avatar: Icon(_wayName(t, _way).$1, size: 18), label: Text(_wayName(t, _way).$2), onDeleted: () => setState(() => _way = '')),
             for (final f in _files) InputChip(label: Text(f.name), onDeleted: () {
               f.letGo();
@@ -2144,6 +2429,7 @@ class _MainScreenState extends State<MainScreen> {
               'sources' => showSources(context, w, _use),
               'connect' => _connect(),
               'project' => _toProject(c),
+              'projectVoice' => _projectVoiceCommand(),
               'picture' || 'research' || 'think' || 'study' => _pickWay(v),
               'web' => _flipWeb(c),
               'editor' => _openBoard('editor'),
@@ -2160,6 +2446,7 @@ class _MainScreenState extends State<MainScreen> {
               _plusItem('sources', Icons.folder_open, t.sources),
               _plusItem('connect', Icons.add_link, t.connectionsTitle),
               _plusItem('project', Icons.create_new_folder_outlined, t.moveToProject),
+              _plusItem('projectVoice', Icons.record_voice_over_outlined, projectVoiceWords(languageOf(context)).title),
               const PopupMenuDivider(),
               if (_private == null) _plusItem('picture', Icons.brush_outlined, t.makePicture),
               _plusItem('web', Icons.language, t.webSearch, on: c.web),

@@ -1,12 +1,16 @@
 # terms
 ## Čo je CollabRater
 CollabRater Team™ je značka CollabRatera, ktorý prevádzkuje B². CollabRater je miesto, kde AI od rôznych firiem pracujú ako jeden tím a ty ho riadiš. CollabRater nie je AI a B² nie je firma vyvíjajúca AI. Nevlastní, neprevádzkuje ani neovláda AI, internetové služby, firmy s cloudovým úložiskom ani iné externé služby, ku ktorým sa jeho prostredníctvom môžeš dostať.
+## Pomoc AI a tvoje práva
+CollabRater je softvér na pomoc s AI, nie poskytovateľ AI. Pracuješ s nezávislými systémami tretích strán. B² si nenárokuje vlastníctvo tvojich výtvorov; tvoje práva závisia od zákona a podmienok poskytovateľov. Voliteľné platené predplatné je za softvér, nie za tokeny, minúty či kvóty AI. Zruš ho v obchode alebo u poskytovateľa platieb, kde si si ho objednal(a); odstránenie aplikácie alebo účtu nemusí ukončiť fakturáciu. Aktualizované podmienky sa zobrazia v aplikácii a na webe a aplikácia znovu žiada súhlas. Tvoje kogentné zákonné práva zostávajú zachované.
 ## Kto ho môže používať
 Musíš mať 18 alebo viac rokov, nech žiješ kdekoľvek. Vek potvrdzuješ pri registrácii. Ak si zvolíš platený program, platbu prijme platobná spoločnosť alebo tvoj obchod s aplikáciami. E-mail, ktorým sa prihlasuješ, maj v bezpečí. Jeden účet je pre jednu osobu.
 ## Čo nie je dovolené
 CollabRater nesmieš používať na vyhrážanie ani na plánovanie alebo spôsobenie ujmy. Nesmieš ho používať na sexuálny obsah s kýmkoľvek mladším ako 18 rokov, na podvody, na vlámanie či neoprávnený prístup kamkoľvek ani na narúšanie služby. Temná alebo násilná fikcia je dovolená, skutočné návody, ako ublížiť ľuďom, nie. Môžeme zablokovať účet, ktorý tieto pravidlá poruší alebo ktorý podľa všetkého patrí niekomu mladšiemu ako 18 rokov. Aplikácia ukazuje, ako požiadať o preskúmanie.
+CollabRater rešpektuje slobodu prejavu. Zákonné názory, kritika, diskusia, satira, historické a vzdelávacie diskusie a fiktívne násilie nie sú zakázané len pre svoju tému. Zakázané sú hrozby skutočným osobám, podnecovanie či uľahčovanie skutočnej ujmy a sexuálne vykorisťovanie detí. Kontext je dôležitý. Poskytovatelia AI môžu mať vlastné obmedzenia.
 ## Programy a cena
 Bezplatný program dáva 10 hodín aktívneho času týždenne. Nevyužitý čas sa neprenáša a hodiny sa začínajú znova v pondelok. Platený program nemá týždenný časový limit. Celá cena sa ukáže, skôr než zaplatíš. Program sa obnovuje každý mesiac, kým ho nezrušíš. Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
+Ak je to dostupné, platené predplatné možno kúpiť v obchode s aplikáciami alebo cez Stripe na našom webe. Pôvodný poskytovateľ platieb rieši fakturáciu a zrušenie.
 ## Tvoje vlastné kľúče a koľko stoja AI
 CollabRater neplatí tvoje prístupové kľúče. Dostaneš ich od firiem s AI a platíš im za to, čo využiješ. CollabRater neplatí tvoje cloudové úložisko. Vyberáš si ho ty, a ak niečo stojí, platíš tej firme.
 Kľúče pochádzajú od firiem, ktoré AI prevádzkujú, nie od nás. Tvoj kľúč je dohoda medzi tebou a tou firmou. Firmy si vyberáš a platíš im priamo podľa ich cien a pravidiel. CollabRater AI nepredáva, tieto ceny neurčuje a tieto poplatky nesleduje ani neplatí. Ceny sa môžu kedykoľvek zmeniť.
@@ -60,3 +64,4 @@ Ak uložíš zálohu do cloudovej služby, úložisko prevádzkuje tá firma pod
 ## Tvoje možnosti
 Môžeš požiadať o nahliadnutie do údajov, ktoré o tebe máme, o ich opravu, prenesenie alebo vymazanie. Účet si môžeš vymazať aj bez nás v časti Tvoj účet.
 Odstránením aplikácie sa tvoj účet nevymaže. Účet, ktorý sa 6 mesiacov nepoužíva, sa vymaže automaticky. Najmenej 2 týždne vopred ti pošleme e-mail. Ak si chceš účet nechať, prihlás sa pred dátumom uvedeným v tom e-maile. Kým máš platený program, účet sa takto nevymaže. Preto uchovávame dátum, kedy bol účet naposledy použitý.
+Samotné neplatenie nespôsobí odstránenie účtu; aktívny bezplatný účet môže zostať bezplatný. Pravidlo šiestich mesiacov sa týka neaktivity, nie neplatenia. Účty s otvoreným predplatným, nevyriešeným bezpečnostným upozornením alebo hlásením či blokovaním sú z tohto automatického odstránenia vylúčené.

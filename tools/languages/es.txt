@@ -749,7 +749,7 @@
 758|Explícame la mesa
 759|Escuchar otra vez
 760|Preguntar sobre CollabRater
-761|esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA
+761|esta aplicación;la aplicación;esta app;la app;botón;pantalla;menú;mesa redonda;la mesa;micrófono;clave;plan común;vigilante;IA;ZIP;proyectos
 762|Se renueva el {date}.
 763|Termina el {date}.
 764|Pagado a través de: {store}
@@ -761,6 +761,22 @@
 770|Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.
 771|Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.
 772|Ya hay un pago abierto en otro dispositivo o en otra tienda. Termínalo allí o vuelve a intentarlo dentro de una hora.
+773|Traer un archivo ZIP
+774|Elegir archivos del proyecto
+775|Guardar en el proyecto
+776|{files} archivos encontrados, {size}. Omitidos: {skipped}.
+777|Este ZIP es demasiado grande. El máximo es {size}, con {text} de texto y código.
+778|No se pudo leer este ZIP. Puede estar dañado o bloqueado con contraseña.
+779|No se encontró texto ni código en este ZIP.
+780|Espacio usado: {used} de {most} letras
+781|Ponle un nombre con extensión, como answer.md. Una respuesta con una clave secreta no se guarda.
+782|¿Quitar esta versión del proyecto? Los chats conservan lo que ya enviaste.
+783|Cada IA que responde lee estos archivos con tu propia clave. CollabRater no pone un límite de gasto.
+784|{letters} letras salen en {messages} mensajes, uno tras otro. Cada IA que responde los lee todos con tu propia clave, y cada mensaje cuenta.
+785|Ahora junta todas las partes.
+786|Se detuvo después de {done} de {all} partes.
+787|Seleccionar todo lo que se ve
+788|Escribe primero tu pregunta.
 1001|Tu código de CollabRater
 1002|Tu código de CollabRater es {code}\n\nFunciona durante {minutes} minutos. No lo compartas con nadie.\n\nSi no has pedido este código, ignora este correo.
 1003|Inicio de sesión en CollabRater

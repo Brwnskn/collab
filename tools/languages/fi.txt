@@ -745,7 +745,7 @@
 758|Opeta minulle pöytä
 759|Kuuntele uudelleen
 760|Kysy CollabRaterista
-761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly
+761|tämä sovellus;tässä sovelluksessa;sovellu;painike;nappi;näyttö;näytöllä;valikko;valikossa;pyöreä pöytä;pöytä;pöydässä;mikrofoni;avain;yhteinen suunnitelma;vahtikoira;tekoäly;ZIP;projektit
 762|Uusiutuu {date}.
 763|Päättyy {date}.
 764|Maksettu: {store}
@@ -757,6 +757,22 @@
 770|Verot, palautukset ja kuitit ovat kaupan omalla sivulla.
 771|Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.
 772|Maksu on jo kesken toisella laitteella tai toisessa kaupassa. Tee se loppuun siellä tai yritä uudelleen tunnin kuluttua.
+773|Tuo ZIP-tiedosto
+774|Valitse projektin tiedostot
+775|Tallenna projektiin
+776|Tiedostoja löytyi {files}, {size}. Jätetty pois: {skipped}.
+777|Tämä ZIP on liian suuri. Enintään {size}, josta {text} tekstiä ja koodia.
+778|Tätä ZIP-tiedostoa ei voitu lukea. Se voi olla vioittunut tai lukittu salasanalla.
+779|Tästä ZIP-tiedostosta ei löytynyt tekstiä eikä koodia.
+780|Tilaa käytetty: {used} / {most} kirjainta
+781|Anna nimi, jossa on pääte, kuten answer.md. Vastausta, jossa on salainen avain, ei tallenneta.
+782|Poistetaanko tämä versio projektista? Keskusteluihin jää se, minkä olet jo lähettänyt.
+783|Jokainen vastaava tekoäly lukee nämä tiedostot omalla avaimellasi. CollabRater ei aseta kulurajaa.
+784|{letters} kirjainta lähtee {messages} viestissä, yksi toisensa jälkeen. Jokainen vastaava tekoäly lukee ne kaikki omalla avaimellasi, ja jokainen viesti lasketaan.
+785|Kokoa nyt kaikki osat yhteen.
+786|Pysähtyi, kun {done} osaa {all}:sta oli tehty.
+787|Valitse kaikki näkyvät
+788|Kirjoita ensin kysymyksesi.
 1001|CollabRater-koodisi
 1002|CollabRater-koodisi on {code}\n\nSe toimii {minutes} minuuttia. Älä anna sitä kenellekään.\n\nJos et pyytänyt koodia, voit jättää tämän viestin huomiotta.
 1003|Kirjautuminen CollabRateriin

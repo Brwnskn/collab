@@ -681,7 +681,7 @@ restoreNotSaved|It came back, but it could not be saved on this device. Make roo
 teachMe|Teach me the table|Erklär mir den Tisch
 teachAgain|Hear it again|Noch einmal hören
 teachAsk|Ask about CollabRater|Frag zu CollabRater
-helpSigns|this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs|diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs
+helpSigns|this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs;ZIP;projects|diese app;die app;in der app;knopf;taste;bildschirm;menü;runden tisch;runder tisch;am tisch;mikrofon;schlüssel;wachhund;gemeinsamer plan;gemeinsamen plan;KI;KIs;ZIP;projekte
 renewsOn|Renews on {date}.|Verlängert sich am {date}.
 endsOn|Ends on {date}.|Endet am {date}.
 paidWith|Paid through: {store}|Bezahlt über: {store}
@@ -693,3 +693,19 @@ billNotPaid|Not paid|Nicht bezahlt
 billNote|Tax, refunds and receipts are on the store’s own page.|Steuer, Erstattungen und Belege findest du auf der Seite des Stores.
 billStore|If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.|Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.
 payOpen|A payment is already open on another device or in another store. Finish it there, or try again in an hour.|Auf einem anderen Gerät oder in einem anderen Store ist schon eine Zahlung offen. Schließe sie dort ab oder versuche es in einer Stunde noch einmal.
+projectZip|Bring in a ZIP file|Eine ZIP-Datei hereinholen
+projectPick|Choose project files|Projektdateien wählen
+projectSave|Save to project|Im Projekt speichern
+projectFound|{files} files found, {size}. Left out: {skipped}.|{files} Dateien gefunden, {size}. Weggelassen: {skipped}.
+projectTooBig|This ZIP is too big. The most is {size}, with {text} of text and code in it.|Diese ZIP-Datei ist zu groß. Erlaubt sind {size}, davon {text} Text und Code.
+projectBroken|This ZIP could not be read. It may be damaged or locked with a password.|Diese ZIP-Datei ließ sich nicht lesen. Vielleicht ist sie beschädigt oder mit einem Passwort gesperrt.
+projectNothing|No text or code was found in this ZIP.|In dieser ZIP-Datei wurde kein Text und kein Code gefunden.
+projectRoom|Room used: {used} of {most} letters|Belegt: {used} von {most} Buchstaben
+projectName|Give it a name with an ending, such as answer.md. An answer with a secret key in it is not saved.|Gib ihr einen Namen mit Endung, zum Beispiel answer.md. Eine Antwort mit einem geheimen Schlüssel wird nicht gespeichert.
+projectRemove|Remove this version from the project? Chats keep what you already sent.|Diese Fassung aus dem Projekt entfernen? In den Chats bleibt, was du schon gesendet hast.
+projectCost|Every AI that answers reads these files with your own pass key. CollabRater sets no spending limit.|Jede KI, die antwortet, liest diese Dateien mit deinem eigenen Schlüssel. CollabRater setzt keine Ausgabengrenze.
+projectMany|{letters} letters go out in {messages} messages, one after another. Every AI that answers reads all of them with your own pass key, and each message counts.|{letters} Buchstaben gehen in {messages} Nachrichten hinaus, eine nach der anderen. Jede KI, die antwortet, liest alle mit deinem eigenen Schlüssel, und jede Nachricht zählt.
+projectLast|Now bring all the parts together.|Füge jetzt alle Teile zusammen.
+projectPartly|Stopped after {done} of {all} parts.|Nach {done} von {all} Teilen angehalten.
+projectAll|Select all that are shown|Alle angezeigten auswählen
+projectAsk|Write your question first.|Schreib zuerst deine Frage.

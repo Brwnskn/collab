@@ -19,6 +19,7 @@
 "deleteQuestion": "Supprimer ton compte ? C’est irréversible.",
 "deletedStore": "Encore une étape : ouvre la boutique où tu as payé et résilie l’abonnement, sinon elle peut continuer à te facturer.",
 "deletedTitle": "Ton compte est supprimé",
+"download": "Télécharger",
 "dueToday": "À payer aujourd’hui : {price} plus les taxes éventuelles. Renouvelé chaque mois au même prix jusqu’à ce que tu résilies. La boutique affiche le total exact avant le paiement.",
 "email": "E-mail",
 "emailBody": "Nous t’enverrons un code à 6 chiffres. Il n’y a pas de mot de passe.",

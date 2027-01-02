@@ -1,12 +1,16 @@
 # terms
 ## Vad CollabRater är
 CollabRater Team™ är varumärket för CollabRater, som drivs av B². CollabRater är en plats där AI:er från olika företag arbetar som ett team, med dig som ledare. CollabRater är ingen AI, och B² är inget AI-företag. Det äger, driver eller styr inte AI:erna, internettjänsterna, molnlagringsföretagen eller andra utomstående tjänster som du kan nå genom det.
+## AI-hjälp och dina rättigheter
+CollabRater är programvara för AI-hjälp, inte en AI-leverantör. Du arbetar med oberoende tredjepartssystem. B² gör inte anspråk på äganderätt till dina verk; dina rättigheter beror på lag och leverantörernas villkor. Den frivilliga betalda prenumerationen gäller programvaran, inte AI-token, minuter eller kvoter. Avsluta den hos butiken eller betalningsleverantören där du tecknade den; borttagning av appen eller kontot stoppar inte nödvändigtvis debiteringen. Uppdaterade villkor visas i appen och på webbplatsen och appen begär nytt godkännande. Dina tvingande lagstadgade rättigheter påverkas inte.
 ## Vem som får använda det
 Du måste vara 18 år eller äldre, var du än bor. Du bekräftar din ålder när du registrerar dig. Om du väljer betalabonnemanget tar ett betalningsföretag eller din appbutik emot betalningen. Håll e-postadressen du loggar in med säker. Ett konto är för en person.
 ## Vad som inte är tillåtet
 Du får inte använda CollabRater för att hota någon, eller för att planera eller orsaka skada. Du får inte använda det till sexuellt innehåll där någon under 18 år förekommer, till bedrägeri, till intrång av något slag eller till att störa tjänsten. Mörk eller våldsam fiktion är tillåten, men inte verkliga instruktioner för att skada människor. Vi kan blockera ett konto som bryter mot de här reglerna eller verkar tillhöra någon under 18 år. Appen visar hur du ber om en ny granskning.
+CollabRater respekterar yttrandefriheten. Lagliga åsikter, kritik, debatt, satir, historiska och utbildningsmässiga diskussioner och fiktivt våld är inte förbjudna enbart på grund av ämnet. Hot mot verkliga personer, uppmuntran till eller underlättande av verklig skada och sexuellt utnyttjande av barn är däremot förbjudna. Sammanhanget spelar roll. AI-leverantörer kan tillämpa egna begränsningar.
 ## Abonnemang och pris
 Gratisabonnemanget ger 10 timmar aktiv tid i veckan. Oanvänd tid förs inte över, och timmarna börjar om på måndag. Betalabonnemanget har ingen tidsgräns per vecka. Hela priset visas innan du betalar. Det förnyas varje månad tills du säger upp det. Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
+Där det är tillgängligt kan den betalda prenumerationen köpas i en appbutik eller via Stripe på vår webbplats. Den ursprungliga betalningsleverantören hanterar fakturering och uppsägning.
 ## Dina egna nycklar och vad AI:erna kostar
 CollabRater betalar inte dina åtkomstnycklar. Du får dem från AI-företagen och betalar dem för det du använder. CollabRater betalar inte din molnlagring. Du väljer den själv, och kostar den något betalar du det företaget.
 Nycklarna kommer från AI-företagen, inte från oss. Din nyckel är ett avtal mellan dig och det företaget. Du väljer AI-företagen och betalar dem direkt, enligt deras priser och regler. CollabRater säljer inte AI, bestämmer inte de priserna och varken följer eller betalar de avgifterna. Priserna kan ändras när som helst.
@@ -60,3 +64,4 @@ Om du sparar en säkerhetskopia i en molntjänst sköter det företaget lagringe
 ## Dina val
 Du kan be att få se, rätta, flytta eller ta bort de uppgifter vi har om dig. Du kan själv ta bort ditt konto under Ditt konto.
 Ditt konto raderas inte när du tar bort appen. Ett konto som inte används på 6 månader raderas automatiskt. Vi skickar ett mejl till dig minst 2 veckor innan. Vill du behålla kontot loggar du in före datumet i det mejlet. Så länge du har det betalda abonnemanget raderas ditt konto inte på det här sättet. Därför sparar vi datumet då kontot senast användes.
+Utebliven betalning leder inte i sig till radering; ett aktivt gratis konto kan förbli gratis. Sexmånadersregeln gäller inaktivitet, inte utebliven betalning. Konton med öppen prenumeration, olöst säkerhetsvarning eller anmälan eller blockering undantas från denna automatiska radering.

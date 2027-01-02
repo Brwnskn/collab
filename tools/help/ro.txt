@@ -455,6 +455,35 @@ Deschide Proiecte și apasă pe Proiect nou. Un proiect conține conversațiile,
 ## Mută sau șterge
 Ca să muți o conversație, apasă pe cele trei puncte de lângă ea, apoi pe Mută într-un proiect. Ștergerea unui proiect îi elimină fișierele, dar conversațiile și documentele lui rămân.
 
+# Fișiere comune ale proiectului
+## Adu un fișier ZIP
+1. Deschide Proiecte și alege proiectul tău.
+2. Atinge „Adu un fișier ZIP” și alege fișierul ZIP.
+3. Vezi câte fișiere au fost găsite și cât de mari sunt. Atinge „Salvează” ca să le salvezi.
+Fișierul ZIP este citit pe dispozitivul tău. Nicio IA nu îl primește și nimic din el nu este pornit. Intră doar text și cod. Imaginile și alte fișiere rămân afară. Dacă ZIP-ul este prea mare sau nu poate fi citit, nu se salvează nimic. Ca să scoți o versiune, atinge X-ul de lângă ea în proiect.
+## Împarte fișiere cu IA-urile tale
+1. În Proiecte, deschide proiectul tău și atinge „Conversație nouă”.
+2. Atinge butonul plus, apoi „Fișiere”, apoi „Alege fișiere din proiect”.
+3. Bifează fișierele. Numerele de sus arată cât spațiu este folosit.
+4. Atinge „Adaugă la mesajul meu”, scrie întrebarea și trimite-o.
+Fiecare IA care răspunde primește fișierele bifate și niciun altul. Un fișier lung vine în părți, așa că bifează-le pe cele necesare. Fișierele merg doar cu acest mesaj. Pentru întrebarea următoare, bifează-le din nou. Cât încape depinde de IA-urile de la masă. Unele gratuite primesc mult mai puțin.
+Dacă bifezi mai mult decât încape, CollabRater îl trimite singur în mai multe mesaje, unul după altul, apoi cere un singur răspuns la tot. Mai întâi îți arată numărul de mesaje. Atinge Oprește ca să închei mai devreme.
+## Salvează codul scris de o IA
+Sub răspunsul IA, atinge „Salvează în proiect”. Dă-i un nume cu extensie, de exemplu answer.md sau main.dart. Tot răspunsul rămâne în proiect exact cum l-a scris IA. Apoi bifează-l în mesajul următor și altă IA îl poate verifica. Merge doar într-o conversație care ține de un proiect.
+## Compară două versiuni
+Fiecare ZIP și fiecare răspuns salvat are o amprentă, numită SHA-256: un șir de litere și cifre. Aceeași amprentă înseamnă că nu s-a schimbat nimic. O versiune nouă nu o înlocuiește niciodată pe cea veche. Aplicația nu marchează diferențele în locul tău. Bifează partea veche și cea nouă într-un singur mesaj și întreabă o IA ce s-a schimbat.
+## Cât costă fișierele împărțite
+Aducerea, salvarea și alegerea fișierelor sunt gratuite. Când le trimiți, fiecare IA care răspunde le citește cu cheia ta, iar compania ei îți poate cere bani. Mai multe fișiere și mai multe IA-uri costă mai mult, așa că bifează doar ce ai nevoie. CollabRater nu pune o limită de cheltuieli. Uită-te la contul tău la compania IA și pune o limită acolo, dacă se poate.
+## Protejează fișierele secrete
+Aplicația lasă afară fișierele care conțin des secrete, cum sunt .env și fișierele cu chei, și fișierele în care găsește anumite chei. Nu poate găsi orice secret. Înainte să trimiți un fișier, verifică dacă are parole, nume sau adrese. Fișierele rămân încuiate pe acest dispozitiv până le trimiți unei IA.
+## Tu aprobi fiecare schimbare
+Nicio IA nu îți poate schimba fișierele. Un răspuns este doar o sugestie. Citește-l, lasă altă IA să îl verifice și hotărăște. Dacă îl vrei, salvează-l ca versiune nouă. Cea veche rămâne. Ca să îl folosești în proiectul tău real, atinge Copiază și pune-l acolo.
+## Întreabă o IA cum merge
+Întreabă orice IA de la masă cu cuvintele tale, de exemplu: „Cum aduc un fișier ZIP?” CollabRater îi dă IA acest ajutor împreună cu întrebarea ta, iar ea explică pas cu pas. Poți atinge și Ascultă la orice subiect de aici, iar CollabRater îl citește cu voce tare fără IA.
+## Comenzi vocale pentru proiect
+Atinge butonul plus, apoi „Comenzi vocale pentru proiect”. Rostește sau scrie o comandă din listă și verifică textul înainte de a continua. Trimiterea și eliminarea cer confirmare. Microfonul folosește doar recunoașterea locală instalată; altfel scrie sau folosește dictarea dispozitivului conform regulilor sale de confidențialitate. Alegerea și verificarea deschid lista de fișiere. La eliminare, alege mai întâi versiunea.
+Deschide proiectele · Deschide proiectul curent · Importă ZIP · Alege fișierele proiectului · Verifică fișierele proiectului · Trimite fișierele proiectului · Salvează ultimul răspuns · Elimină o versiune a proiectului · Ajutor pentru proiect.
+
 # Abonamente și limite
 ## Ce îți oferă abonamentul gratuit
 Primești 10 ore de timp activ pe săptămână, cu propriile tale chei. Timpul se contorizează și cât lucrează pentru tine o echipă de boți. Folosește-le pe toate odată sau circa 1 oră și 26 de minute pe zi. Când se termină, conversația se oprește până luni. Mesajele și timpul rămas apar într-o casetă, fiecare pe rândul lui. Ambele scad pe măsură ce le folosești.

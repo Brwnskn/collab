@@ -455,6 +455,35 @@ Open Projecten en tik op Nieuw project. In een project zitten de chats, document
 ## Verplaatsen of verwijderen
 Wil je een chat verplaatsen, tik dan op de drie puntjes ernaast en daarna op Naar een project verplaatsen. Als je een project verwijdert, verdwijnen de bestanden ervan, maar de chats en documenten blijven.
 
+# Gedeelde projectbestanden
+## Een ZIP-bestand binnenhalen
+1. Open Projecten en kies je project.
+2. Tik op ‘Een ZIP-bestand binnenhalen’ en kies het ZIP-bestand.
+3. Kijk hoeveel bestanden er zijn gevonden en hoe groot ze zijn. Tik op ‘Opslaan’ om ze op te slaan.
+De ZIP wordt op je apparaat gelezen. Geen enkele AI krijgt hem en niets erin wordt gestart. Alleen tekst en code komen binnen. Afbeeldingen en andere bestanden blijven buiten. Is de ZIP te groot of niet leesbaar, dan wordt er niets opgeslagen. Tik in het project op de X naast een versie om die te verwijderen.
+## Bestanden delen met je AI’s
+1. Open bij Projecten je project en tik op ‘Nieuwe chat’.
+2. Tik op de plusknop, dan op ‘Bestanden’ en dan op ‘Projectbestanden kiezen’.
+3. Vink de bestanden aan. De getallen bovenaan laten zien hoeveel ruimte is gebruikt.
+4. Tik op ‘Aan mijn bericht toevoegen’, schrijf je vraag en verstuur die.
+Elke AI die antwoordt krijgt de aangevinkte bestanden en geen andere. Een lang bestand komt in delen, dus vink de delen aan die je nodig hebt. De bestanden gaan alleen met dit ene bericht mee. Vink ze voor de volgende vraag opnieuw aan. Hoeveel erin past hangt af van de AI’s aan de tafel. Sommige gratis AI’s nemen veel minder.
+Vink je meer aan dan er past, dan verstuurt CollabRater het vanzelf in meerdere berichten na elkaar en vraagt daarna om één antwoord op alles. Eerst zie je het aantal berichten. Tik op Stop om eerder te stoppen.
+## Code opslaan die een AI schreef
+Tik onder het antwoord van de AI op ‘Opslaan in project’. Geef het een naam met een extensie, zoals answer.md of main.dart. Het hele antwoord blijft in het project, precies zoals de AI het schreef. Vink het daarna aan in je volgende bericht, dan kan een andere AI het controleren. Dit werkt alleen in een chat die bij een project hoort.
+## Twee versies vergelijken
+Elke ZIP en elk opgeslagen antwoord heeft een vingerafdruk, SHA-256 genoemd: een rij letters en cijfers. Dezelfde vingerafdruk betekent dat er niets is veranderd. Een nieuwe versie vervangt nooit een oude. De app markeert de verschillen niet voor je. Vink het oude en het nieuwe deel in één bericht aan en vraag een AI wat er is veranderd.
+## Wat gedeelde bestanden kosten
+Bestanden binnenhalen, opslaan en kiezen is gratis. Als je ze verstuurt, leest elke AI die antwoordt ze met je eigen sleutel, en het bedrijf erachter kan kosten rekenen. Meer bestanden en meer AI’s kosten meer, dus vink alleen aan wat je nodig hebt. CollabRater stelt geen uitgavenlimiet in. Kijk in je account bij het AI-bedrijf en stel daar een limiet in als dat kan.
+## Geheime bestanden beschermen
+De app laat bestanden weg waarin vaak geheimen staan, zoals .env en sleutelbestanden, en bestanden waarin hij bepaalde sleutels vindt. Hij kan niet elk geheim vinden. Kijk voor het versturen of er wachtwoorden, namen of adressen in staan. De bestanden blijven vergrendeld op dit apparaat tot je ze naar een AI stuurt.
+## Jij keurt elke wijziging goed
+Geen enkele AI kan je bestanden wijzigen. Een antwoord is alleen een voorstel. Lees het, laat een andere AI het controleren en beslis. Wil je het hebben, sla het dan op als nieuwe versie. De oude blijft. Om het in je echte project te gebruiken tik je op Kopiëren en zet je het daar zelf neer.
+## Vraag een AI hoe dit werkt
+Vraag het elke AI aan de tafel in je eigen woorden, bijvoorbeeld: ‘Hoe haal ik een ZIP-bestand binnen?’ CollabRater geeft de AI deze hulp bij je vraag, en die legt het stap voor stap uit. Je kunt hier ook bij elk onderwerp op Luisteren tikken, dan leest CollabRater het voor zonder AI.
+## Projectspraakopdrachten
+Tik op de plusknop, dan op ‘Projectspraakopdrachten’. Spreek of typ een opdracht uit de lijst en controleer de tekst voor je verdergaat. Versturen en verwijderen vragen bevestiging. De microfoon gebruikt alleen geïnstalleerde lokale herkenning; typ anders of gebruik dicteren volgens het privacybeleid van je apparaat. Kiezen en controleren openen de lijst met bestanden. Bij verwijderen kies je eerst de versie.
+Open projecten · Open het huidige project · Importeer ZIP · Kies projectbestanden · Controleer projectbestanden · Verstuur projectbestanden · Bewaar het laatste antwoord · Verwijder een projectversie · Projecthulp.
+
 # Abonnementen en limieten
 ## Wat je krijgt met het gratis abonnement
 Je krijgt 10 uur actieve tijd per week, met je eigen sleutels. De tijd telt ook terwijl een team van bots voor je werkt. Gebruik alles in één keer, of ongeveer 1 uur en 26 minuten per dag. Als de tijd op is, stopt de chat tot maandag. De berichten en de tijd die je nog hebt, staan in één vak, elk op een eigen regel. Beide lopen terug terwijl je ze gebruikt.

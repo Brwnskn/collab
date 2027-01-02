@@ -19,6 +19,7 @@
 "deleteQuestion": "Eliminar a tua conta? Isto não pode ser anulado.",
 "deletedStore": "Mais um passo: abre a loja onde pagaste e cancela lá a subscrição, ou ela pode continuar a cobrar-te.",
 "deletedTitle": "A tua conta foi eliminada",
+"download": "Transferir",
 "dueToday": "A pagar hoje: {price} mais eventuais impostos. Renova-se todos os meses ao mesmo preço até cancelares. A loja mostra o total exato antes de pagares.",
 "email": "E-mail",
 "emailBody": "Vamos enviar-te um código de 6 dígitos. Não há palavra-passe.",

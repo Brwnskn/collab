@@ -745,7 +745,7 @@
 758|Explică-mi masa
 759|Ascultă din nou
 760|Întreabă despre CollabRater
-761|această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri
+761|această aplicație;aplicația;aplicaţia;buton;ecran;meniu;masa rotundă;masa;microfon;cheie;plan comun;paznic;IA;IA-uri;ZIP;proiecte
 762|Se reînnoiește pe {date}.
 763|Se încheie pe {date}.
 764|Plătit prin: {store}
@@ -757,6 +757,22 @@
 770|Taxele, rambursările și chitanțele sunt pe pagina magazinului.
 771|Dacă plătești printr-un magazin de aplicații, magazinul îți ia banii, nu CollabRater. Magazinul se ocupă de disputele privind plățile, iar CollabRater nu are niciun control asupra lor. Te rugăm să contactezi magazinul.
 772|Există deja o plată deschisă pe alt dispozitiv sau în alt magazin. Finalizeaz-o acolo sau încearcă din nou peste o oră.
+773|Adu un fișier ZIP
+774|Alege fișiere din proiect
+775|Salvează în proiect
+776|Fișiere găsite: {files}, {size}. Lăsate afară: {skipped}.
+777|Acest ZIP este prea mare. Maximum {size}, din care {text} de text și cod.
+778|Acest ZIP nu a putut fi citit. Poate este deteriorat sau încuiat cu o parolă.
+779|Nu s-a găsit text sau cod în acest ZIP.
+780|Spațiu folosit: {used} din {most} litere
+781|Dă-i un nume cu extensie, de exemplu answer.md. Un răspuns cu o cheie secretă nu se salvează.
+782|Scoți această versiune din proiect? În conversații rămâne ce ai trimis deja.
+783|Fiecare IA care răspunde citește aceste fișiere cu cheia ta. CollabRater nu pune o limită de cheltuieli.
+784|{letters} de litere pleacă în {messages} mesaje, unul după altul. Fiecare IA care răspunde le citește pe toate cu cheia ta, și fiecare mesaj se numără.
+785|Acum pune toate părțile împreună.
+786|Oprit după {done} din {all} părți.
+787|Selectează tot ce se vede
+788|Scrie mai întâi întrebarea.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

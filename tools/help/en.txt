@@ -470,6 +470,35 @@ Open Projects and tap New project. A project holds the chats, documents and file
 ## Move or delete
 To move a chat, tap the three dots beside it, then Move to a project. Deleting a project removes its files, but its chats and documents stay.
 
+# Shared project files
+## Bring in a ZIP file
+1. Open Projects and choose your project.
+2. Tap “Bring in a ZIP file” and pick the ZIP file.
+3. Look at how many files were found and how large they are. Tap “Save” to save them.
+The ZIP is read on your device. No AI gets it, and nothing in it is started. Only text and code come in. Pictures and other files are left out. If the ZIP is too large or cannot be read, nothing is saved. To remove a version, tap the X beside it in the project.
+## Share files with your AIs
+1. In Projects, open your project and tap “New chat”.
+2. Tap the plus button, then “Files”, then “Choose project files”.
+3. Tick the files. The numbers at the top show how much room is used.
+4. Tap “Add to my message”, write your question and send it.
+Every AI that answers gets the files you ticked, and no others. A long file comes in parts, so tick the parts you need. The files go with this one message. For the next question, tick them again. How much fits depends on the AIs at the table. Some free ones take much less.
+If you tick more than fits, CollabRater sends it in several messages by itself, one after another, and then asks for one answer to everything. It shows you the number of messages first. Tap Stop to end it early.
+## Save code that an AI wrote
+Under the AI’s answer, tap “Save to project”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
+## Compare two versions
+Each ZIP and each saved answer has a fingerprint, called SHA-256: a row of letters and numbers. The same fingerprint means that nothing was changed. A new version never replaces an old one. The app does not mark the differences for you. Tick the old and the new part in one message and ask an AI what changed.
+## What shared files cost
+Bringing in, saving and picking files is free. When you send them, each AI that answers reads them with your own pass key, and its company may charge you. More files and more AIs cost more, so tick only what you need. CollabRater does not set a spending limit. Look at your account with the AI company, and set a limit there if it offers one.
+## Keep secret files safe
+The app leaves out files that often hold secrets, such as .env and key files, and files in which it finds certain keys. It cannot find every secret. Before you send a file, check it for passwords, names and addresses. The files stay locked on this device until you send them to an AI.
+## You approve every change
+No AI can change your files. An answer is only a suggestion. Read it, let another AI check it, and decide. If you want it, save it as a new version. The old one stays. To use it in your real project, tap Copy and put it there yourself.
+## Ask an AI how this works
+Ask any AI at the table in your own words, for example: “How do I bring in a ZIP file?” CollabRater gives the AI this Help with your question, and the AI explains it step by step. You can also tap Listen on any topic here, and CollabRater reads it aloud without an AI.
+## Workspace voice commands
+Open Workspace voice commands from the plus menu. Speak one listed phrase using the microphone, or enter it using your keyboard's dictation. Check the recognized text and tap the action button. Choose or review opens the picker; nothing is sent until you confirm Send. Remove asks you to select a version and confirm. The built-in microphone uses only an installed local ear; if unavailable, type or use your device dictation. Device dictation may have its own privacy rules. The Listen button reads this Help aloud.
+Open projects · Open current project · Import ZIP · Choose project files · Review project files · Send project files · Save last AI answer · Remove project version · Workspace Help.
+
 # Plans and limits
 ## What the free plan gives you
 You get 10 hours of active time a week, on your own keys. Time counts while a team of bots is working for you, too. Use them all at once, or about 1 hour and 26 minutes a day. When they run out, chat stops until Monday. The messages and the time you have left show in one box, each on its own line. Both count down as you use them.

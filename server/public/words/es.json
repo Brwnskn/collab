@@ -19,6 +19,7 @@
 "deleteQuestion": "¿Eliminar tu cuenta? Esto no se puede deshacer.",
 "deletedStore": "Un paso más: abre la tienda con la que pagaste y cancela allí la suscripción, o puede seguir cobrándote.",
 "deletedTitle": "Tu cuenta se ha eliminado",
+"download": "Descargar",
 "dueToday": "A pagar hoy: {price} más los impuestos que correspondan. Se renueva cada mes al mismo precio hasta que canceles. La tienda muestra el total exacto antes de pagar.",
 "email": "Correo electrónico",
 "emailBody": "Te enviaremos un código de 6 dígitos. No hay contraseña.",

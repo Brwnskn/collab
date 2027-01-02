@@ -454,6 +454,35 @@ Iftaħ Proġetti u agħfas Proġett ġdid. Proġett iżomm iċ-chats, id-dokumen
 ## Mexxi jew ħassar
 Biex tmexxi chat, agħfas it-tliet tikek ħdejha, imbagħad Mexxi għal proġett. Meta tħassar proġett jitneħħew il-fajls tiegħu, iżda ċ-chats u d-dokumenti tiegħu jibqgħu.
 
+# Fajls komuni tal-proġett
+## Daħħal fajl ZIP
+1. Iftaħ Proġetti u agħżel il-proġett tiegħek.
+2. Agħfas “Daħħal fajl ZIP” u agħżel il-fajl ZIP.
+3. Ara kemm instabu fajls u kemm huma kbar. Agħfas “Żomm” biex iżżommhom.
+Iż-ZIP jinqara fuq it-tagħmir tiegħek. L-ebda IA ma tirċevih, u xejn li hemm fih ma jinbeda. Jidħlu biss test u kodiċi. L-istampi u fajls oħra jitħallew barra. Jekk iż-ZIP ikun kbir wisq jew ma jistax jinqara, ma jinżamm xejn. Biex tneħħi verżjoni, agħfas l-X ħdejha fil-proġett.
+## Aqsam fajls mal-IA tiegħek
+1. F’Proġetti, iftaħ il-proġett tiegħek u agħfas “Chat ġdida”.
+2. Agħfas il-buttuna plus, imbagħad “Fajls”, imbagħad “Agħżel fajls tal-proġett”.
+3. Immarka l-fajls. In-numri fuq nett juru kemm intuża spazju.
+4. Agħfas “Żid mal-messaġġ tiegħi”, ikteb il-mistoqsija u ibgħatha.
+Kull IA li tirrispondi tirċievi l-fajls immarkati u l-ebda oħra. Fajl twil jiġi f’partijiet, għalhekk immarka dawk li għandek bżonn. Il-fajls imorru biss ma’ dan il-messaġġ. Għall-mistoqsija li jmiss, erġa’ mmarkahom. Kemm joqgħod jiddependi mill-IA fuq il-mejda. Xi wħud b’xejn jieħdu ħafna inqas.
+Jekk timmarka aktar milli joqgħod, CollabRater jibagħtu waħdu f’diversi messaġġi, wieħed wara l-ieħor, u mbagħad jitlob risposta waħda għal kollox. L-ewwel jurik in-numru ta’ messaġġi. Agħfas Waqqaf biex itemmu qabel.
+## Żomm kodiċi li kitbet IA
+Taħt ir-risposta tal-IA agħfas “Żomm fil-proġett”. Agħtiha isem b’estensjoni, bħal answer.md jew main.dart. Ir-risposta kollha tibqa’ fil-proġett eżatt kif kitbitha l-IA. Imbagħad immarkaha fil-messaġġ li jmiss, u IA oħra tista’ tiċċekkjaha. Dan jaħdem biss f’chat li tkun ta’ proġett.
+## Qabbel żewġ verżjonijiet
+Kull ZIP u kull risposta miżmuma għandha marka tas-swaba’, imsejħa SHA-256: ringiela ta’ ittri u numri. L-istess marka tfisser li ma nbidel xejn. Verżjoni ġdida qatt ma tieħu post waħda qadima. L-app ma timmarkax id-differenzi għalik. Immarka l-parti l-qadima u l-ġdida f’messaġġ wieħed u staqsi lil IA x’inbidel.
+## Kemm jiswew il-fajls maqsuma
+Li ddaħħal, iżżomm u tagħżel fajls hu b’xejn. Meta tibgħathom, kull IA li tirrispondi taqrahom biċ-ċavetta tiegħek, u l-kumpanija tagħha tista’ titolbok flus. Aktar fajls u aktar IA jiswew aktar, għalhekk immarka biss dak li għandek bżonn. CollabRater ma jpoġġix limitu fuq l-infiq. Ara l-kont tiegħek mal-kumpanija tal-IA, u poġġi limitu hemm jekk tista’.
+## Żomm il-fajls sigrieti sikuri
+L-app tħalli barra fajls li spiss ikollhom sigrieti, bħal .env u fajls taċ-ċwievet, u fajls li fihom issib ċerti ċwievet. Ma tistax issib kull sigriet. Qabel tibgħat fajl, iċċekkja jekk fihx passwords, ismijiet jew indirizzi. Il-fajls jibqgħu msakkra fuq dan it-tagħmir sakemm tibgħathom lil IA.
+## Int tapprova kull bidla
+L-ebda IA ma tista’ tibdel il-fajls tiegħek. Risposta hija biss suġġeriment. Aqraha, ħalli IA oħra tiċċekkjaha, u iddeċiedi. Jekk tridha, żommha bħala verżjoni ġdida. Il-qadima tibqa’. Biex tużaha fil-proġett veru tiegħek, agħfas Ikkopja u poġġiha hemm.
+## Staqsi lil IA kif jaħdem dan
+Staqsi lil kwalunkwe IA fuq il-mejda bi kliemek, pereżempju: “Kif indaħħal fajl ZIP?” CollabRater jagħti lill-IA din l-għajnuna mal-mistoqsija tiegħek, u hi tispjega pass pass. Tista’ wkoll tagħfas Isma’ fuq kull suġġett hawn, u CollabRater jaqrah b’leħen għoli mingħajr IA.
+## Kmandi bil-vuċi tal-proġett
+Agħfas il-buttuna plus, imbagħad “Kmandi bil-vuċi tal-proġett”. Għid jew ikteb kmand mil-lista u ċċekkja t-test qabel tkompli. It-trażmissjoni u t-tneħħija jeħtieġu konferma. Il-mikrofonu juża biss rikonoxximent lokali installat; inkella ikteb jew uża d-dettatura tal-apparat skont ir-regoli tal-privatezza tiegħu. L-għażla u r-reviżjoni jiftħu l-lista tal-fajls. Biex tneħħi, l-ewwel agħżel il-verżjoni.
+Iftaħ il-proġetti · Iftaħ il-proġett kurrenti · Importa ZIP · Agħżel il-fajls tal-proġett · Irrevedi l-fajls tal-proġett · Ibgħat il-fajls tal-proġett · Issejvja l-aħħar tweġiba · Neħħi verżjoni tal-proġett · Għajnuna tal-proġett.
+
 # Pjanijiet u limiti
 ## X’jagħtik il-pjan b’xejn
 Tieħu 10 sigħat ta’ ħin attiv fil-ġimgħa, biċ-ċwievet tiegħek stess. Il-ħin jgħodd ukoll waqt li tim ta’ bots ikun qed jaħdem għalik. Użah kollu f’daqqa, jew madwar siegħa u 26 minuta kuljum. Meta jispiċċa, iċ-chat tieqaf sat-Tnejn. Il-messaġġi u l-ħin li fadallek jidhru f’kaxxa waħda, kull wieħed fil-linja tiegħu. It-tnejn jonqsu hekk kif tużahom.

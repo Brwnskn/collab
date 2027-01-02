@@ -1350,7 +1350,7 @@
   "teachMe": "Teach me the table",
   "teachAgain": "Hear it again",
   "teachAsk": "Ask about CollabRater",
-  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs",
+  "helpSigns": "this app;the app;button;screen;menu;round table;the table;microphone;pass key;Watchdog;shared plan;AI;AIs;ZIP;projects",
   "renewsOn": "Renews on {date}.",
   "@renewsOn": {
     "placeholders": {
@@ -1382,5 +1382,74 @@
   "billNotPaid": "Not paid",
   "billNote": "Tax, refunds and receipts are on the store’s own page.",
   "billStore": "If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.",
-  "payOpen": "A payment is already open on another device or in another store. Finish it there, or try again in an hour."
+  "payOpen": "A payment is already open on another device or in another store. Finish it there, or try again in an hour.",
+  "projectZip": "Bring in a ZIP file",
+  "projectPick": "Choose project files",
+  "projectSave": "Save to project",
+  "projectFound": "{files} files found, {size}. Left out: {skipped}.",
+  "@projectFound": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      },
+      "skipped": {
+        "type": "String"
+      }
+    }
+  },
+  "projectTooBig": "This ZIP is too big. The most is {size}, with {text} of text and code in it.",
+  "@projectTooBig": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "projectBroken": "This ZIP could not be read. It may be damaged or locked with a password.",
+  "projectNothing": "No text or code was found in this ZIP.",
+  "projectRoom": "Room used: {used} of {most} letters",
+  "@projectRoom": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "most": {
+        "type": "String"
+      }
+    }
+  },
+  "projectName": "Give it a name with an ending, such as answer.md. An answer with a secret key in it is not saved.",
+  "projectRemove": "Remove this version from the project? Chats keep what you already sent.",
+  "projectCost": "Every AI that answers reads these files with your own pass key. CollabRater sets no spending limit.",
+  "projectMany": "{letters} letters go out in {messages} messages, one after another. Every AI that answers reads all of them with your own pass key, and each message counts.",
+  "@projectMany": {
+    "placeholders": {
+      "letters": {
+        "type": "String"
+      },
+      "messages": {
+        "type": "String"
+      }
+    }
+  },
+  "projectLast": "Now bring all the parts together.",
+  "projectPartly": "Stopped after {done} of {all} parts.",
+  "@projectPartly": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "all": {
+        "type": "String"
+      }
+    }
+  },
+  "projectAll": "Select all that are shown",
+  "projectAsk": "Write your question first."
 }

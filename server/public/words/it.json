@@ -19,6 +19,7 @@
 "deleteQuestion": "Eliminare il tuo account? Non si può annullare.",
 "deletedStore": "Un ultimo passo: apri lo store con cui hai pagato e annulla lì l’abbonamento, altrimenti può continuare ad addebitarti.",
 "deletedTitle": "Il tuo account è stato eliminato",
+"download": "Scarica",
 "dueToday": "Da pagare oggi: {price} più eventuali tasse. Si rinnova ogni mese allo stesso prezzo finché non annulli. Lo store mostra il totale esatto prima del pagamento.",
 "email": "Email",
 "emailBody": "Ti invieremo un codice di 6 cifre. Non c’è password.",

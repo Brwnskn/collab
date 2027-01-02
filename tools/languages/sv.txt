@@ -745,7 +745,7 @@
 758|Förklara bordet för mig
 759|Hör det igen
 760|Fråga om CollabRater
-761|den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er
+761|den här appen;appen;knapp;skärm;meny;runda bordet;bordet;mikrofon;nyckel;gemensam plan;gemensamma planen;vakthund;AI;AI:er;ZIP;projekt
 762|Förnyas den {date}.
 763|Slutar den {date}.
 764|Betalt via: {store}
@@ -757,6 +757,22 @@
 770|Skatt, återbetalningar och kvitton finns på butikens egen sida.
 771|Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
 772|En betalning är redan öppen på en annan enhet eller i en annan butik. Slutför den där, eller försök igen om en timme.
+773|Hämta in en ZIP-fil
+774|Välj projektfiler
+775|Spara i projektet
+776|{files} filer hittades, {size}. Utelämnade: {skipped}.
+777|ZIP-filen är för stor. Högst {size}, varav {text} text och kod.
+778|ZIP-filen gick inte att läsa. Den kan vara skadad eller låst med lösenord.
+779|Ingen text eller kod hittades i ZIP-filen.
+780|Använt utrymme: {used} av {most} bokstäver
+781|Ge det ett namn med en filändelse, till exempel answer.md. Ett svar med en hemlig nyckel sparas inte.
+782|Ta bort den här versionen från projektet? Chattarna behåller det du redan har skickat.
+783|Varje AI som svarar läser filerna med din egen nyckel. CollabRater sätter ingen gräns för utgifterna.
+784|{letters} bokstäver skickas i {messages} meddelanden, ett efter ett. Varje AI som svarar läser alla med din egen nyckel, och varje meddelande räknas.
+785|Sätt nu ihop alla delar.
+786|Stoppade efter {done} av {all} delar.
+787|Välj alla som visas
+788|Skriv din fråga först.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

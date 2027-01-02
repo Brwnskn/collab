@@ -1,12 +1,16 @@
 # terms
 ## Kas yra CollabRater
 CollabRater Team™ yra CollabRater prekės ženklas, o CollabRater valdo B². CollabRater yra vieta, kur skirtingų įmonių DI dirba kaip viena komanda, kuriai vadovauji tu. CollabRater nėra DI, o B² nėra DI įmonė. Ji nėra DI, interneto paslaugų, debesijos saugyklų įmonių ar kitų išorinių paslaugų, kurias gali per ją pasiekti, savininkė, jų nevaldo ir nekontroliuoja.
+## DI pagalba ir tavo teisės
+CollabRater yra DI pagalbos programinė įranga, ne DI teikėjas. Dirbi su nepriklausomomis trečiųjų šalių sistemomis. B² nepretenduoja į tavo kūrinių nuosavybę; teisės priklauso nuo įstatymų ir teikėjų sąlygų. Neprivaloma mokama prenumerata skirta programinei įrangai, o ne DI žetonams, minutėms ar kvotoms. Atšauk ją parduotuvėje arba pas mokėjimų teikėją, per kurį užsisakei; programos ar paskyros ištrynimas nebūtinai nutraukia apmokestinimą. Atnaujintos sąlygos rodomos programoje ir svetainėje, o programa vėl prašo sutikimo. Privalomos įstatyminės teisės lieka nepakitusios.
 ## Kas gali naudotis
 Tau turi būti 18 metų ar daugiau, kad ir kur gyventum. Amžių patvirtini registracijos metu. Jei renkiesi mokamą planą, mokėjimą priima mokėjimų įmonė arba tavo programėlių parduotuvė. Saugok el. paštą, kuriuo prisijungi. Viena paskyra skirta vienam žmogui.
 ## Kas neleidžiama
 CollabRater negalima naudoti bet kam grasinti, planuoti žalą ar ją daryti. Jos negalima naudoti seksualiniam turiniui, kuriame yra jaunesnių nei 18 metų asmenų, sukčiavimui, įsilaužimui bet kur ar paslaugos trikdymui. Niūri ar smurtinė grožinė literatūra leidžiama, bet tikri nurodymai, kaip sužaloti žmones, ne. Galime užblokuoti paskyrą, kuri pažeidžia šias taisykles arba atrodo priklausanti jaunesniam nei 18 metų asmeniui. Programėlė parodo, kaip paprašyti peržiūrėti iš naujo.
+CollabRater gerbia saviraiškos laisvę. Teisėtos nuomonės, kritika, debatai, satyra, istorinės ir švietimo diskusijos bei išgalvotas smurtas nėra draudžiami vien dėl temos. Draudžiama grasinti tikriems žmonėms, skatinti ar palengvinti realią žalą ir seksualiai išnaudoti vaikus. Kontekstas svarbus. DI teikėjai gali taikyti savo apribojimus.
 ## Planai ir kaina
 Nemokamas planas suteikia 10 valandų aktyvaus laiko per savaitę. Nepanaudotas laikas nepersikelia, o valandos prasideda iš naujo pirmadienį. Mokamame plane nėra savaitės laiko ribos. Visa kaina parodoma prieš mokant. Planas atnaujinamas kas mėnesį, kol jo atsisakai. Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
+Kai įmanoma, mokamą prenumeratą galima įsigyti programėlių parduotuvėje arba mūsų svetainėje per Stripe. Pirminis mokėjimų teikėjas tvarko apmokestinimą ir atšaukimą.
 ## Tavo paties raktai ir DI kaina
 „CollabRater“ nemoka už tavo prieigos raktus. Juos gauni iš DI įmonių ir moki joms už tai, ką naudoji. „CollabRater“ nemoka už tavo debesies saugyklą. Ją renkiesi pats, o jei ji kainuoja, moki tai įmonei.
 Raktus duoda DI įmonės, o ne mes. Tavo raktas yra susitarimas tarp tavęs ir tos įmonės. Tu pasirenki DI įmones ir moki joms tiesiogiai pagal jų kainas ir taisykles. CollabRater neparduoda DI, nenustato šių kainų, neseka ir nemoka šių mokesčių. Kainos gali bet kada keistis.
@@ -60,3 +64,4 @@ Jei atsarginę kopiją išsaugai debesijos paslaugoje, saugyklą valdo ta įmon�
 ## Tavo galimybės
 Gali paprašyti pamatyti, ištaisyti, perkelti arba ištrinti duomenis, kuriuos apie tave turime. Paskyrą gali ištrinti ir be mūsų, ties Tavo paskyra.
 Pašalinus programėlę, tavo paskyra neištrinama. Paskyra, kuri nenaudojama 6 mėnesius, ištrinama automatiškai. Likus bent 2 savaitėms išsiunčiame tau el. laišką. Jei nori paskyrą išsaugoti, prisijunk iki tame laiške nurodytos datos. Kol turi mokamą planą, tavo paskyra šiuo būdu neištrinama. Tam saugome datą, kada paskyra naudota paskutinį kartą.
+Vien nemokėjimas nesukelia paskyros ištrynimo; aktyvi nemokama paskyra gali likti nemokama. Šešių mėnesių taisyklė taikoma neveiklumui, ne nemokėjimui. Paskyros su atvira prenumerata, neišspręstu saugos perspėjimu ar pranešimu arba blokavimu nuo šio automatinio ištrynimo atleidžiamos.

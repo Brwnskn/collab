@@ -455,6 +455,35 @@ Ava Projektid ja puuduta Uus projekt. Projekt sisaldab ühe töö vestlusi, doku
 ## Vii üle või kustuta
 Vestluse üleviimiseks puuduta selle kõrval kolme punkti ja seejärel Vii projekti. Projekti kustutamine eemaldab selle failid, kuid vestlused ja dokumendid jäävad alles.
 
+# Projekti ühised failid
+## ZIP-faili toomine
+1. Ava Projektid ja vali oma projekt.
+2. Puuduta „ZIP-faili toomine“ ja vali ZIP-fail.
+3. Vaata, mitu faili leiti ja kui suured need on. Salvestamiseks puuduta „Salvesta“.
+ZIP-faili loetakse sinu seadmes. Ükski TI seda ei saa ja midagi selles ei käivitata. Sisse tulevad ainult tekst ja kood. Pildid ja muud failid jäävad välja. Kui ZIP on liiga suur või loetamatu, ei salvestata midagi. Versiooni eemaldamiseks puuduta projektis selle kõrval olevat X-i.
+## Failide jagamine TI-dega
+1. Ava jaotises Projektid oma projekt ja puuduta „Uus vestlus“.
+2. Puuduta plussnuppu, siis „Failid“ ja siis „Vali projekti failid“.
+3. Märgi failid. Arvud üleval näitavad, kui palju ruumi on kasutatud.
+4. Puuduta „Lisa minu sõnumile“, kirjuta küsimus ja saada see.
+Iga TI, kes vastab, saab märgitud failid ja mitte ühtegi muud. Pikk fail tuleb osadena, nii et märgi vajalikud osad. Failid lähevad kaasa ainult selle ühe sõnumiga. Järgmise küsimuse jaoks märgi need uuesti. Kui palju mahub, sõltub laua ääres olevatest TI-dest. Mõni tasuta TI võtab palju vähem.
+Kui märgid rohkem, kui mahub, saadab CollabRater selle ise mitme sõnumina üksteise järel ja palub siis ühe vastuse kõigele. Enne näitab ta sõnumite arvu. Varem lõpetamiseks puuduta Peata.
+## TI kirjutatud koodi salvestamine
+Puuduta TI vastuse all „Salvesta projekti“. Anna sellele laiendiga nimi, näiteks answer.md või main.dart. Kogu vastus jääb projekti täpselt nii, nagu TI selle kirjutas. Seejärel märgi see järgmises sõnumis ja teine TI saab seda kontrollida. See töötab ainult projekti kuuluvas vestluses.
+## Kahe versiooni võrdlemine
+Igal ZIP-failil ja salvestatud vastusel on sõrmejälg nimega SHA-256: rida tähti ja numbreid. Sama sõrmejälg tähendab, et midagi ei ole muudetud. Uus versioon ei asenda kunagi vana. Rakendus ei märgi erinevusi sinu eest. Märgi vana ja uus osa samas sõnumis ja küsi TI-lt, mis muutus.
+## Mida jagatud failid maksavad
+Failide toomine, salvestamine ja valimine on tasuta. Kui need saadad, loeb iga vastav TI neid sinu võtmega ja selle firma võib sinult raha küsida. Rohkem faile ja rohkem TI-sid maksab rohkem, nii et märgi ainult vajalik. CollabRater ei sea kulupiiri. Vaata oma kontot TI-firma juures ja sea piir seal, kui see on võimalik.
+## Salajaste failide kaitsmine
+Rakendus jätab välja failid, milles on sageli saladusi, näiteks .env ja võtmefailid, ning failid, millest ta leiab teatud võtmeid. Kõiki saladusi ta ei leia. Enne faili saatmist vaata, kas selles on paroole, nimesid või aadresse. Failid jäävad sellesse seadmesse lukustatuks, kuni saadad need TI-le.
+## Sina kiidad iga muudatuse heaks
+Ükski TI ei saa sinu faile muuta. Vastus on ainult ettepanek. Loe seda, lase teisel TI-l kontrollida ja otsusta. Kui tahad seda, salvesta uue versioonina. Vana jääb alles. Päris projektis kasutamiseks puuduta Kopeeri ja pane see sinna ise.
+## Küsi TI-lt, kuidas see käib
+Küsi ükskõik milliselt TI-lt laua ääres oma sõnadega, näiteks: „Kuidas ma ZIP-faili toon?“ CollabRater annab TI-le selle abi koos sinu küsimusega ja TI selgitab samm-sammult. Võid siin iga teema juures puudutada ka Kuula ja CollabRater loeb selle ilma TI-ta ette.
+## Projekti häälkäsklused
+Ava häälkäsklused plussmenüüst. Ütle loendis olev fraas või sisesta see klaviatuuri dikteerimisega. Kontrolli tuvastatud teksti ja vajuta toimingunuppu. Valimine ja ülevaatus avavad failivalija; midagi ei saadeta ilma kinnituseta. Eemaldamine nõuab versiooni valimist ja kinnitamist. Mikrofon kasutab ainult paigaldatud kohalikku tuvastust; muidu tipi või kasuta seadme dikteerimist selle privaatsusreeglitega. Kuula loeb abi ette.
+Ava projektid · Ava praegune projekt · Impordi ZIP · Vali projektifailid · Vaata projektifailid üle · Saada projektifailid · Salvesta viimane vastus · Eemalda projekti versioon · Projekti abi.
+
 # Paketid ja piirangud
 ## Mida annab tasuta pakett
 Saad 10 tundi aktiivset aega nädalas oma võtmetega. Aeg läheb arvesse ka siis, kui bottide meeskond sinu heaks töötab. Kasuta see ära korraga või umbes 1 tund ja 26 minutit päevas. Kui see otsa saab, peatub vestlemine esmaspäevani. Järelejäänud sõnumid ja aeg on ühes kastis, kumbki omal real. Mõlemad vähenevad kasutamise käigus.

@@ -1,12 +1,16 @@
 # terms
 ## Co je CollabRater
 CollabRater Team™ je značka CollabRateru, který provozuje B². CollabRater je místo, kde AI od různých firem pracují jako jeden tým a ty ho řídíš. CollabRater není AI a B² není firma vyvíjející AI. Nevlastní, neprovozuje ani neovládá AI, internetové služby, firmy s cloudovým úložištěm ani jiné externí služby, ke kterým se jeho prostřednictvím můžeš dostat.
+## Pomoc AI a tvoje práva
+CollabRater je software pro pomoc s AI, nikoli poskytovatel AI. Pracuješ s nezávislými systémy třetích stran. B² si nenárokuje vlastnictví tvých výtvorů; tvoje práva závisí na právu a podmínkách poskytovatelů. Nepovinné placené předplatné je za software, ne za tokeny, minuty či kvóty AI. Zruš je u obchodu nebo poskytovatele plateb, kde sis je objednal(a); odstranění aplikace či účtu nemusí ukončit účtování. Změněné podmínky se zobrazí v aplikaci a na webu a aplikace znovu požádá o souhlas. Tvoje kogentní zákonná práva zůstávají zachována.
 ## Kdo ho může používat
 Musí ti být 18 nebo víc let, ať žiješ kdekoli. Věk potvrzuješ při registraci. Pokud si zvolíš placený tarif, platbu přijme platební společnost nebo tvůj obchod s aplikacemi. E-mail, kterým se přihlašuješ, měj v bezpečí. Jeden účet je pro jednu osobu.
 ## Co není dovoleno
 CollabRater nesmíš používat k vyhrožování ani k plánování nebo způsobení újmy. Nesmíš ho používat pro sexuální obsah s kýmkoli mladším 18 let, k podvodům, k vloupání či neoprávněnému přístupu kamkoli ani k narušování služby. Temná nebo násilná fikce je dovolená, skutečné návody, jak ublížit lidem, ne. Můžeme zablokovat účet, který tato pravidla poruší nebo který podle všeho patří někomu mladšímu 18 let. Aplikace ukazuje, jak požádat o přezkoumání.
+CollabRater respektuje svobodu projevu. Zákonné názory, kritika, debata, satira, historické a vzdělávací diskuse a fiktivní násilí nejsou zakázány jen kvůli tématu. Vyhrožování skutečným osobám, podněcování či usnadňování skutečné újmy a sexuální vykořisťování dětí jsou naopak zakázány. Záleží na kontextu. Poskytovatelé AI mohou uplatňovat vlastní omezení.
 ## Tarify a cena
 Tarif zdarma dává 10 hodin aktivního času týdně. Nevyužitý čas se nepřevádí a hodiny začínají znovu v pondělí. Placený tarif nemá týdenní časový limit. Celá cena se ukáže, než zaplatíš. Tarif se obnovuje každý měsíc, dokud ho nezrušíš. Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod.
+Je-li to dostupné, lze placené předplatné koupit v obchodě s aplikacemi nebo přes Stripe na našem webu. Účtování a zrušení zajišťuje původní poskytovatel plateb.
 ## Tvoje vlastní klíče a kolik stojí AI
 CollabRater neplatí tvoje přístupové klíče. Dostaneš je od firem s AI a platíš jim za to, co využiješ. CollabRater neplatí tvoje cloudové úložiště. Vybíráš si ho ty, a pokud něco stojí, platíš té firmě.
 Klíče pocházejí od firem, které AI provozují, ne od nás. Tvůj klíč je dohoda mezi tebou a tou firmou. Firmy si vybíráš a platíš jim přímo podle jejich cen a pravidel. CollabRater AI neprodává, tyto ceny neurčuje a tyto poplatky nesleduje ani neplatí. Ceny se mohou kdykoli změnit.
@@ -60,3 +64,4 @@ Pokud uložíš zálohu do cloudové služby, úložiště provozuje ta firma po
 ## Tvoje možnosti
 Můžeš požádat o nahlédnutí do údajů, které o tobě máme, o jejich opravu, přenesení nebo smazání. Účet si můžeš smazat sám nebo sama v části Tvůj účet.
 Odebráním aplikace se tvůj účet nesmaže. Účet, který se 6 měsíců nepoužívá, se smaže automaticky. Nejméně 2 týdny předem ti pošleme e-mail. Pokud si chceš účet nechat, přihlas se před datem uvedeným v tom e-mailu. Dokud máš placený tarif, účet se takto nesmaže. Proto uchováváme datum, kdy byl účet naposledy použit.
+Samotné neplacení účet nemaže; aktivní bezplatný účet může zůstat bezplatný. Šestiměsíční pravidlo se týká neaktivity, nikoli neplacení. Účty s otevřeným předplatným, nevyřešeným bezpečnostním upozorněním či hlášením nebo blokací se z tohoto automatického mazání vylučují.

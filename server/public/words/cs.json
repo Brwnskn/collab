@@ -19,6 +19,7 @@
 "deleteQuestion": "Smazat účet? Nejde to vzít zpět.",
 "deletedStore": "Ještě jeden krok: otevři obchod, ve kterém jsi platil, a zruš tam předplatné, jinak ti může dál účtovat peníze.",
 "deletedTitle": "Tvůj účet je smazaný",
+"download": "Stáhnout",
 "dueToday": "Dnes k úhradě: {price} plus případná daň. Obnovuje se každý měsíc za stejnou cenu, dokud to nezrušíš. Obchod ukáže přesnou částku před zaplacením.",
 "email": "E-mail",
 "emailBody": "Pošleme ti šestimístný kód. Žádné heslo není.",

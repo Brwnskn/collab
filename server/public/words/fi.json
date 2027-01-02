@@ -19,6 +19,7 @@
 "deleteQuestion": "Poistetaanko tilisi? Tätä ei voi perua.",
 "deletedStore": "Vielä yksi vaihe: avaa kauppa, jossa maksoit, ja peru tilaus siellä. Muuten se voi jatkaa veloittamista.",
 "deletedTitle": "Tilisi on poistettu",
+"download": "Lataa",
 "dueToday": "Maksettavaa tänään: {price} ja mahdolliset verot. Uusiutuu joka kuukausi samaan hintaan, kunnes perut. Kauppa näyttää tarkan summan ennen maksua.",
 "email": "Sähköposti",
 "emailBody": "Lähetämme sinulle 6-numeroisen koodin. Salasanaa ei ole.",

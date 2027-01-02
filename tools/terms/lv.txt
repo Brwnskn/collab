@@ -1,12 +1,16 @@
 # terms
 ## Kas ir CollabRater
 CollabRater Team™ ir CollabRater zīmols, un CollabRater uztur B². CollabRater ir vieta, kur dažādu uzņēmumu MI strādā kā viena komanda, un to vadi tu. CollabRater nav MI, un B² nav MI uzņēmums. Tam nepieder, tas neuztur un nekontrolē MI, interneta pakalpojumus, mākoņkrātuves uzņēmumus vai citus ārējos pakalpojumus, kuriem vari piekļūt ar tā starpniecību.
+## MI palīdzība un tavas tiesības
+CollabRater ir MI palīgprogrammatūra, nevis MI pakalpojumu sniedzējs. Tu strādā ar neatkarīgām trešo pušu sistēmām. B² nepretendē uz tavu darbu īpašumtiesībām; tiesības nosaka likums un pakalpojumu sniedzēju noteikumi. Brīvprātīgais maksas abonements sedz programmatūru, nevis MI marķierus, minūtes vai kvotas. Atcel to veikalā vai pie maksājumu sniedzēja, kur abonēji; lietotnes vai konta dzēšana ne vienmēr pārtrauc maksājumus. Mainītie noteikumi tiek rādīti lietotnē un vietnē, un lietotne lūdz tiem atkārtoti piekrist. Tavas obligātās likumiskās tiesības netiek skartas.
 ## Kas to drīkst lietot
 Tev jābūt vismaz 18 gadiem neatkarīgi no dzīvesvietas. Vecumu apstiprini reģistrējoties. Ja izvēlies maksas plānu, maksājumu pieņem maksājumu uzņēmums vai tavs lietotņu veikals. Sargā e-pastu, ar kuru piesakies. Viens konts ir vienam cilvēkam.
 ## Kas nav atļauts
 CollabRater nedrīkst izmantot, lai kādam draudētu, plānotu ļaunumu vai nodarītu ļaunumu. To nedrīkst izmantot seksuālam saturam ar personām, kas jaunākas par 18 gadiem, krāpšanai, ielaušanās mēģinājumiem jebkur vai pakalpojuma traucēšanai. Drūma vai vardarbīga daiļliteratūra ir atļauta, bet īsti norādījumi, kā nodarīt cilvēkiem pāri, nav. Mēs varam bloķēt kontu, kas pārkāpj šos noteikumus vai šķiet piederam personai, kas jaunāka par 18 gadiem. Lietotne parāda, kā lūgt atkārtotu izskatīšanu.
+CollabRater respektē vārda brīvību. Likumīgi viedokļi, kritika, diskusijas, satīra, vēsturiskas un izglītojošas diskusijas un izdomāta vardarbība nav aizliegtas tikai temata dēļ. Aizliegti draudi reāliem cilvēkiem, faktiska kaitējuma veicināšana vai atvieglošana un bērnu seksuāla izmantošana. Konteksts ir svarīgs. MI pakalpojumu sniedzēji var piemērot savus ierobežojumus.
 ## Plāni un cena
 Bezmaksas plāns dod 10 stundas aktīva laika nedēļā. Neizmantotais laiks netiek pārnests, un stundas sākas no jauna pirmdien. Maksas plānā nav nedēļas laika ierobežojuma. Pilna cena tiek parādīta, pirms maksā. Plāns atjaunojas katru mēnesi, līdz tu to atcel. Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
+Ja pieejams, maksas abonementu var iegādāties lietotņu veikalā vai mūsu vietnē, izmantojot Stripe. Sākotnējais maksājumu sniedzējs apstrādā rēķinus un atcelšanu.
 ## Tavas paša atslēgas un MI cena
 CollabRater nemaksā par tavām piekļuves atslēgām. Tu tās saņem no MI uzņēmumiem un maksā tiem par to, ko izmanto. CollabRater nemaksā par tavu mākoņkrātuvi. Tu to izvēlies pats, un, ja tā kaut ko maksā, tu maksā tam uzņēmumam.
 Atslēgas nāk no MI uzņēmumiem, nevis no mums. Tava atslēga ir vienošanās starp tevi un šo uzņēmumu. MI uzņēmumus izvēlies tu un maksā tiem tieši pēc to cenām un noteikumiem. CollabRater nepārdod MI, nenosaka šīs cenas, neseko šīm maksām un tās nemaksā. Cenas var mainīties jebkurā laikā.
@@ -60,3 +64,4 @@ Ja saglabā rezerves kopiju mākoņpakalpojumā, krātuvi uztur šis uzņēmums 
 ## Tavas izvēles
 Vari lūgt redzēt, labot, pārnest vai dzēst datus, kas mums ir par tevi. Kontu vari dzēst arī bez mums sadaļā Tavs konts.
 Noņemot lietotni, tavs konts netiek dzēsts. Kontu, kuru nelieto 6 mēnešus, dzēš automātiski. Vismaz 2 nedēļas iepriekš mēs tev nosūtām e-pastu. Ja vēlies kontu paturēt, piesakies pirms šajā e-pastā norādītā datuma. Kamēr tev ir maksas plāns, tavs konts šādi netiek dzēsts. Šim nolūkam mēs glabājam datumu, kad konts pēdējo reizi lietots.
+Nemaksāšana pati par sevi kontu neizdzēš; aktīvs bezmaksas konts var palikt bezmaksas. Sešu mēnešu noteikums attiecas uz neaktivitāti, nevis nemaksāšanu. Konti ar atvērtu abonementu, neatrisinātu drošības brīdinājumu vai ziņojumu vai bloķējumu ir izslēgti no šīs automātiskās dzēšanas.

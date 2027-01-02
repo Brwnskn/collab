@@ -454,6 +454,35 @@ Oscail Tionscadail agus tapáil Tionscadal nua. Coinníonn tionscadal comhráite
 ## Bog nó scrios
 Chun comhrá a bhogadh, tapáil na trí phonc in aice leis, ansin Bog go tionscadal. Nuair a scriostar tionscadal baintear a chomhaid, ach fanann a chomhráite agus a cháipéisí.
 
+# Comhaid chomhroinnte tionscadail
+## Tabhair comhad ZIP isteach
+1. Oscail Tionscadail agus roghnaigh do thionscadal.
+2. Tapáil “Tabhair comhad ZIP isteach” agus roghnaigh an comhad ZIP.
+3. Féach cé mhéad comhad a fuarthas agus cé chomh mór is atá siad. Tapáil “Sábháil” chun iad a shábháil.
+Léitear an ZIP ar do ghléas. Ní fhaigheann IS ar bith é, agus ní thosaítear aon rud ann. Ní thagann isteach ach téacs agus cód. Fágtar pictiúir agus comhaid eile amach. Má tá an ZIP rómhór nó mura féidir é a léamh, ní shábháiltear aon rud. Chun leagan a bhaint, tapáil an X in aice leis sa tionscadal.
+## Comhroinn comhaid le do IS
+1. In Tionscadail, oscail do thionscadal agus tapáil “Comhrá nua”.
+2. Tapáil an cnaipe móide, ansin “Comhaid”, ansin “Roghnaigh comhaid tionscadail”.
+3. Cuir tic leis na comhaid. Taispeánann na huimhreacha ag an mbarr an spás atá in úsáid.
+4. Tapáil “Cuir le mo theachtaireacht”, scríobh do cheist agus seol í.
+Faigheann gach IS a fhreagraíonn na comhaid ar chuir tú tic leo, agus gan aon cheann eile. Tagann comhad fada ina chodanna, mar sin cuir tic leis na codanna atá uait. Téann na comhaid leis an aon teachtaireacht seo. Don chéad cheist eile, cuir tic leo arís. Braitheann an méid a luíonn isteach ar na IS ag an mbord. Glacann cuid de na cinn shaora i bhfad níos lú.
+Má chuireann tú tic le níos mó ná mar a luíonn isteach, seolann CollabRater é leis féin i roinnt teachtaireachtaí, ceann i ndiaidh a chéile, agus iarrann sé aon fhreagra amháin ar gach rud ansin. Taispeánann sé líon na dteachtaireachtaí ar dtús. Tapáil Stop chun é a chríochnú go luath.
+## Sábháil cód a scríobh IS
+Faoi fhreagra an IS, tapáil “Sábháil sa tionscadal”. Tabhair ainm le deireadh air, mar answer.md nó main.dart. Coinnítear an freagra iomlán sa tionscadal díreach mar a scríobhadh é. Ansin cuir tic leis i do chéad teachtaireacht eile, agus is féidir le IS eile é a sheiceáil. Ní oibríonn sé seo ach i gcomhrá a bhaineann le tionscadal.
+## Cuir dhá leagan i gcomparáid
+Tá méarlorg, SHA-256, ag gach ZIP agus gach freagra sábháilte: sraith litreacha agus uimhreacha. Ciallaíonn an méarlorg céanna nár athraíodh aon rud. Ní thagann leagan nua in áit seanleagain riamh. Ní mharcálann an aip na difríochtaí duit. Cuir tic leis an seanchuid agus leis an gcuid nua in aon teachtaireacht amháin agus fiafraigh de IS cad a d’athraigh.
+## An costas a bhaineann le comhaid chomhroinnte
+Tá sé saor in aisce comhaid a thabhairt isteach, a shábháil agus a roghnú. Nuair a sheolann tú iad, léann gach IS a fhreagraíonn iad le d’eochair féin, agus d’fhéadfadh a chomhlacht táille a ghearradh ort. Cosnaíonn níos mó comhad agus níos mó IS níos mó, mar sin ná cuir tic ach leis an méid atá uait. Ní shocraíonn CollabRater teorainn chaiteachais. Féach ar do chuntas leis an gcomhlacht IS, agus socraigh teorainn ansin más féidir.
+## Coinnigh comhaid rúnda slán
+Fágann an aip amach comhaid a mbíonn rúin iontu go minic, mar .env agus comhaid eochrach, agus comhaid ina bhfaigheann sí eochracha áirithe. Ní féidir léi gach rún a aimsiú. Sula seolann tú comhad, seiceáil é le haghaidh pasfhocal, ainmneacha agus seoltaí. Fanann na comhaid faoi ghlas ar an ngléas seo go dtí go seolann tú chuig IS iad.
+## Ceadaíonn tusa gach athrú
+Ní féidir le IS ar bith do chomhaid a athrú. Níl i bhfreagra ach moladh. Léigh é, lig do IS eile é a sheiceáil, agus déan cinneadh. Má tá sé uait, sábháil é mar leagan nua. Fanann an seancheann. Chun é a úsáid i do thionscadal féin, tapáil Cóipeáil agus cuir ansin é.
+## Fiafraigh de IS conas a oibríonn sé seo
+Fiafraigh d’aon IS ag an mbord i d’fhocail féin, mar shampla: “Conas a thugaim comhad ZIP isteach?” Tugann CollabRater an chabhair seo don IS le do cheist, agus míníonn sé céim ar chéim é. Is féidir leat Éist a thapáil ar aon ábhar anseo freisin, agus léann CollabRater os ard é gan IS.
+## Orduithe gutha tionscadail
+Tapáil an cnaipe móide, ansin “Orduithe gutha tionscadail”. Roghnaigh ordú ón liosta. Abair nó clóscríobh é agus seiceáil an téacs sula leanann tú ar aghaidh. Ní sheoltar comhaid ná ní scriostar leagan gan deimhniú. Úsáidtear aitheantas áitiúil suiteáilte amháin; is féidir deachtú an ghléis a úsáid faoi rialacha príobháideachais an ghléis. Osclaíonn “Roghnaigh” agus “Athbhreithnigh” liosta na gcomhad. Nuair a bhaineann tú leagan, roghnaíonn tú ar dtús é.
+Oscail tionscadail · Oscail an tionscadal reatha · Iompórtáil ZIP · Roghnaigh comhaid tionscadail · Athbhreithnigh comhaid tionscadail · Seol comhaid tionscadail · Sábháil an freagra deireanach · Bain leagan tionscadail · Cabhair tionscadail.
+
 # Pleananna agus teorainneacha
 ## Cad a thugann an plean saor in aisce duit
 Faigheann tú 10 n-uaire an chloig d’am gníomhach sa tseachtain, ar d’eochracha féin. Áirítear am freisin fad is atá foireann botanna ag obair duit. Úsáid in aon iarraidh amháin é, nó thart ar 1 uair 26 nóiméad sa lá. Nuair a ritheann sé amach, stopann an comhrá go dtí an Luan. Tá na teachtaireachtaí agus an t-am atá fágtha i mbosca amháin, gach ceann ar a líne féin. Téann an dá cheann síos de réir mar a úsáideann tú iad.

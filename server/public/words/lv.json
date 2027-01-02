@@ -19,6 +19,7 @@
 "deleteQuestion": "Vai dzēst kontu? To nevar atsaukt.",
 "deletedStore": "Vēl viens solis: atver veikalu, kurā maksāji, un atcel tur abonementu, citādi tas var turpināt iekasēt maksu.",
 "deletedTitle": "Tavs konts ir dzēsts",
+"download": "Lejupielādēt",
 "dueToday": "Šodien jāmaksā: {price} un iespējamais nodoklis. Atjaunojas katru mēnesi par to pašu cenu, līdz atcel. Veikals parāda precīzu summu pirms maksājuma.",
 "email": "E-pasts",
 "emailBody": "Nosūtīsim tev 6 ciparu kodu. Paroles nav.",

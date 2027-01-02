@@ -745,7 +745,7 @@
 758|Izskaidro man galdu
 759|Klausīties vēlreiz
 760|Jautāt par CollabRater
-761|šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI
+761|šī lietotne;šajā lietotnē;lietotne;poga;pogu;ekrān;izvēln;apaļais galds;galds;galda;galdu;mikrofon;atslēg;kopīgais plāns;sargs;MI;ZIP;projekti
 762|Atjaunosies {date}.
 763|Beigsies {date}.
 764|Samaksāts caur: {store}
@@ -757,6 +757,22 @@
 770|Nodokļi, atmaksas un čeki ir paša veikala lapā.
 771|Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
 772|Citā ierīcē vai citā veikalā jau ir iesākts maksājums. Pabeidz to tur vai mēģini vēlreiz pēc stundas.
+773|Ievieto ZIP failu
+774|Izvēlies projekta failus
+775|Saglabā projektā
+776|Atrasti faili: {files}, {size}. Izlaisti: {skipped}.
+777|Šis ZIP ir pārāk liels. Ne vairāk kā {size}, no tiem {text} teksta un koda.
+778|Šo ZIP nevarēja nolasīt. Varbūt tas ir bojāts vai aizslēgts ar paroli.
+779|Šajā ZIP nav ne teksta, ne koda.
+780|Izmantotā vieta: {used} no {most} burtiem
+781|Dod nosaukumu ar paplašinājumu, piemēram, answer.md. Atbildi ar slepenu atslēgu nesaglabā.
+782|Vai izņemt šo versiju no projekta? Čatos paliek jau nosūtītais.
+783|Katrs MI, kas atbild, lasa šos failus ar tavu atslēgu. CollabRater nenosaka tēriņu robežu.
+784|{letters} burti tiek nosūtīti {messages} ziņās, cita pēc citas. Katrs MI, kas atbild, tās visas lasa ar tavu atslēgu, un katra ziņa tiek skaitīta.
+785|Tagad saliec visas daļas kopā.
+786|Apturēts pēc {done} no {all} daļām.
+787|Atlasīt visus redzamos
+788|Vispirms uzraksti jautājumu.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

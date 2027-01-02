@@ -19,6 +19,7 @@
 "deleteQuestion": "Ta bort ditt konto? Det går inte att ångra.",
 "deletedStore": "Ett steg till: öppna butiken där du betalade och säg upp prenumerationen där, annars kan den fortsätta ta betalt.",
 "deletedTitle": "Ditt konto är borttaget",
+"download": "Ladda ner",
 "dueToday": "Att betala i dag: {price} plus eventuell skatt. Förnyas varje månad till samma pris tills du säger upp. Butiken visar exakt summa innan du betalar.",
 "email": "E-post",
 "emailBody": "Vi skickar en 6-siffrig kod. Det finns inget lösenord.",
